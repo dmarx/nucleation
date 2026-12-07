@@ -39,7 +39,6 @@ summary: >-
   reader's computation from Dataset S1, recomputed by the filer).
 ---
 <!-- inactive-ok-file: LIT-3021 — Deferred, registered 2026-11-21 from this reading, unread -->
-<!-- inactive-ok-file: TERM-140 — Proposed; filed 2026-11-21, the term this reading corrects -->
 
 # THEORY-2165: Sloppy spectra span decades in 17 bio models
 

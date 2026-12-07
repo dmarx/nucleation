@@ -1,6 +1,6 @@
 ---
 number: 1501
-status: Proposed
+status: Active
 formerly:
 - THEORY-tmp68j1u
 promote_when: >-
@@ -20,7 +20,15 @@ statement: >-
   and the numerical discovery come from Zabusky and Kruskal's 1965 solutions
   of the KdV equation, in which solitons arose from a sine-wave initial
   condition
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". It is a premise of entries a manuscript's argument works in, and
+    the review found nothing on the record against holding it.
 tags:
 - natural-sciences
 - mathematics

@@ -34,7 +34,6 @@ summary: >-
   does not reach. Corroborates [CLAIM-677](../claims.d/CLAIM-677.md) and qualifies "without any
   rule" ([ARG-107](../arguments.d/ARG-107.md)); bounds [CLAIM-682](../claims.d/CLAIM-682.md).
 ---
-<!-- inactive-ok-file: CLAIM-677 CLAIM-682 — Proposed; cited with its standing -->
 <!-- inactive-ok-file: ARG-107 — Proposed; cited with its standing -->
 
 # THEORY-1863: Past an energy threshold, transport cuts equity

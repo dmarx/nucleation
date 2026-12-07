@@ -42,7 +42,7 @@ summary: >-
   the agent's. The wording is the assistant's (Claude, in this session);
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-916 CLAIM-915 CASE-342 — new, filed in this pull request for LEAD-053 -->
+<!-- inactive-ok-file: CLAIM-915 — new, filed in this pull request for LEAD-053 -->
 <!-- inactive-ok-file: CLAIM-367 CASE-227 — Proposed; the cases on which the two readings part, cited as open -->
 
 # CLAIM-917: Narrow reading: outside constraints are conditions

@@ -29,8 +29,6 @@ summary: >-
   the arrays at the states acquisitions reach, recovers. The wording is
   A's; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-756 — Proposed, Rejected or new; entries this filing cites as open -->
-<!-- inactive-ok-file: CLAIM-1370 — Proposed, Unfetched or new; entries this one is set against or built from -->
 
 # TERM-236: developmental interaction matrix
 

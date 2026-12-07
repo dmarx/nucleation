@@ -1,6 +1,6 @@
 ---
 number: 171
-status: Proposed
+status: Active
 formerly:
 - TERM-tmp9mag8
 title: 'agnotological character'
@@ -9,7 +9,15 @@ statement: >-
   of its organized epistemic limitations, read from its responses to probes
   as the legibility, epistemic standing, practical efficacy and revisability
   it gives a distinction; not a group character
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 complements:
 - TERM-172
 - TERM-072
@@ -32,7 +40,7 @@ summary: >-
   the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-619 CLAIM-624 CLAIM-657 CLAIM-1286 CLAIM-1140 — Proposed, Deferred or Rejected; entries filed from the exchange 'Memes, Contracts, and Systemic Normativity' and held entries it is read against, cited whatever their standing -->
+<!-- inactive-ok-file: CLAIM-624 — Proposed, Deferred or Rejected; entries filed from the exchange 'Memes, Contracts, and Systemic Normativity' and held entries it is read against, cited whatever their standing -->
 
 # TERM-171: agnotological character
 

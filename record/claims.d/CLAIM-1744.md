@@ -46,7 +46,7 @@ summary: >-
   organization of intelligent activity". The wording is A's; adopting it
   is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1625 CLAIM-1790 — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- inactive-ok-file: CLAIM-1790 — Proposed, Rejected or new; entries this filing cites as open -->
 
 # CLAIM-1744: A narrowly governed institutional purpose that acquires developmental foresight about others can come to govern the formative relationships through which they develop without becoming susceptible to the claims those transformations occasion
 

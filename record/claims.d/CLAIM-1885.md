@@ -35,7 +35,6 @@ summary: >-
   adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-1537 — Proposed; a held neighbour -->
 
 # CLAIM-1885: An independently generated answer does not keep commercial selection off the transition to the next activity
 

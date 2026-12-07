@@ -45,7 +45,7 @@ summary: >-
   corrective, developmental and normative. The wording is A's (ChatGPT, in
   the exchange of 2026-11-26); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1148 CLAIM-1389 CLAIM-1448 CLAIM-1361 — Proposed; held and filed claims cited -->
+<!-- inactive-ok-file: CLAIM-1389 CLAIM-1448 CLAIM-1361 — Proposed; held and filed claims cited -->
 
 # CLAIM-1412: Liveness is relative to roots, and partly developmental
 

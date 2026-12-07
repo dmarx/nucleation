@@ -38,7 +38,6 @@ summary: >-
   wording is the assistant's (Claude, in this session); adopting it is
   the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1269 CLAIM-1341 CLAIM-1233 — Proposed; cited in prose with their standing, whatever it is -->
 
 # LEAD-251: Take a census of established cognitive biases against the two classes of spurious sensitivity and spurious invariance, each bias with its transformation and its standard declared, counting how many fall in each class, in both, and in neither, status quo bias and motivated skepticism among them
 

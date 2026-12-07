@@ -1,9 +1,9 @@
 ---
 number: 1252
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmpa61rf
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-11-26'
@@ -12,6 +12,13 @@ history:
     its filing, under ADR-104's rule: the outline A11 §IX of the exchange
     "Alignment consequences brainstorm" uses its proposition as a step.
     No other change.
+- version: 3
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -71,7 +78,7 @@ summary: >-
   call.
 ---
 
-<!-- inactive-ok-file: CLAIM-1257 CLAIM-739 CLAIM-1287 TERM-179 ARG-243 CLAIM-1169 CLAIM-431 CLAIM-728 LIT-3220 LIT-3253 LIT-3217 LIT-3245 — Proposed or Deferred; the owner's thesis, the neighbours, the argument and the works A48 cites, unread -->
+<!-- inactive-ok-file: CLAIM-1287 ARG-243 CLAIM-431 CLAIM-728 LIT-3220 LIT-3253 LIT-3217 LIT-3245 — Proposed or Deferred; the owner's thesis, the neighbours, the argument and the works A48 cites, unread -->
 
 # CLAIM-1252: Standing constrains what an agent may optimize
 
@@ -161,7 +168,6 @@ stakeholder-oriented corporations necessarily avoid it" (A48 §14).
 
 ## Note of 2026-11-24: normative agnotology and the exchange's earlier agnotology, the closing pass
 
-<!-- inactive-ok-file: CLAIM-1286 CLAIM-1249 TERM-171 TERM-174 TERM-083 — Proposed; filed from the same exchange -->
 
 A48's "normative agnotology" is not the same idea as A6's transmitted
 agnotological character ([CLAIM-1286](CLAIM-1286.md), [TERM-171](../terms.d/TERM-171.md)), though both say

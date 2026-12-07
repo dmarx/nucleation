@@ -56,7 +56,7 @@ summary: >-
   (ChatGPT, in the exchange "Hyper Palatable Foods Explained"); adopting
   it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1559 CLAIM-276 LIT-3351 — Proposed or Deferred; filed from the same exchange, and the held claim it gives a mechanism for -->
+<!-- inactive-ok-file: CLAIM-276 LIT-3351 — Proposed or Deferred; filed from the same exchange, and the held claim it gives a mechanism for -->
 
 # CLAIM-1556: An interpretation's evidential, motivational, governance and reproductive fitness can diverge
 
@@ -109,7 +109,7 @@ evidential one. It rests on [CLAIM-1559](CLAIM-1559.md)'s selection.
 
 ## Note of 2026-12-06: the exchange "Contemporary Advertising Ecosystem", A13 §6
 
-<!-- inactive-ok-file: CLAIM-1530 CLAIM-1436 — Proposed; the entries this note of 2026-12-06 names -->
+<!-- inactive-ok-file: CLAIM-1436 — Proposed; the entries this note of 2026-12-06 names -->
 
 A13 §6 (A's voice, on the owner's U10) sets investigation against
 propaganda as two optimization problems: "An investigator must accommodate

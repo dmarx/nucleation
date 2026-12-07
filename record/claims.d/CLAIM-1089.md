@@ -61,7 +61,7 @@ summary: >-
   wording is the assistant's (Claude, in this session); adopting it is
   the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1013 CLAIM-1043 CLAIM-754 CLAIM-1011 THEORY-2290 THEORY-2077 — Proposed; the verdict this objects to, the claims it rests on, the claim the dispute concerns, and the readings it cites -->
+<!-- inactive-ok-file: CLAIM-1013 CLAIM-1043 CLAIM-1011 THEORY-2290 THEORY-2077 — Proposed; the verdict this objects to, the claims it rests on, the claim the dispute concerns, and the readings it cites -->
 
 # CLAIM-1089: Rescaling changes the procedure, not the learner
 

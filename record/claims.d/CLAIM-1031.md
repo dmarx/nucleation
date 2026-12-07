@@ -1,6 +1,6 @@
 ---
 number: 1031
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmp61i14
 title: 'Possibility as a query–target game'
@@ -8,7 +8,15 @@ statement: >-
   The organization of possibility can be treated as a game between queries
   and targets, between what can be asked of an organization and what it can
   answer
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -41,7 +49,6 @@ summary: >-
   A50's formulation is a game at all. Filed in the owner's voice.
 ---
 
-<!-- inactive-ok-file: CLAIM-1012 CLAIM-1032 CLAIM-1087 CLAIM-1053 CLAIM-1054 CLAIM-1003 CLAIM-1188 — Proposed; A50's development of this thesis and the assistant's analysis of its game, filed with it -->
 
 # CLAIM-1031: Possibility as a query–target game
 

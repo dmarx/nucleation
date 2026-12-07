@@ -59,7 +59,7 @@ summary: >-
   (Claude, in this session); adopting it is the owner's call.
 ---
 <!-- inactive-ok-file: CLAIM-1444 — new; the question and the alternative -->
-<!-- inactive-ok-file: CLAIM-276 THEORY-258 — Proposed; cited with their standing -->
+<!-- inactive-ok-file: CLAIM-276 — Proposed; cited with their standing -->
 
 # CLAIM-1419: A sycophantic dyad makes the user's own frame its attractor
 

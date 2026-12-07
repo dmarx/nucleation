@@ -58,7 +58,7 @@ bears_on:
 - QUESTION-041
 ---
 <!-- inactive-ok-file: THEORY-561 — Proposed; the account this one presupposes, filed in the same audit -->
-<!-- inactive-ok-file: THEORY-139 THEORY-147 — Proposed; named as adjacent accounts of responsibility, nothing here rests on them -->
+<!-- inactive-ok-file: THEORY-147 — Proposed; named as adjacent accounts of responsibility, nothing here rests on them -->
 <!-- inactive-ok-file: QUESTION-009 — Deferred; set aside, and cited as the question this account does not answer -->
 
 # THEORY-207: Network harms can be allocated without fault

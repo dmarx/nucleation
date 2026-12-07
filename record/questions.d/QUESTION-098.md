@@ -30,7 +30,6 @@ summary: >-
   uncertainty about future use. [QUESTION-038](QUESTION-038.md) asks how an anchor works. This asks
   when one is worth making.
 ---
-<!-- inactive-ok-file: CLAIM-185 — Proposed; open claims and accounts cited as open, nothing here rests on their being settled -->
 
 # QUESTION-098: How do the cost of keeping a filed inferential structure current and the risk of reusing it after it has gone stale change when it is worth filing, and when does the second-occurrence rule fail in each direction?
 

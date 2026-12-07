@@ -31,7 +31,6 @@ summary: >-
 <!-- inactive-ok-file: CLAIM-179 CLAIM-176 — Proposed; the claims this reading bears on, open -->
 <!-- inactive-ok-file: LIT-759 — Unavailable; Grudin 1988, the earlier paper this one widens, not read here -->
 <!-- inactive-ok-file: LIT-761 LIT-755 LIT-762 — Unavailable; design-rationale works of the batch with no lawful copy reached, named and not leaned on -->
-<!-- inactive-ok-file: THEORY-311 — Proposed; the account filed from this reading -->
 
 # NOTE-835: Grudin — Groupware and social dynamics
 

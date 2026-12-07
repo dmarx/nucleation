@@ -1,6 +1,6 @@
 ---
 number: 223
-status: Proposed
+status: Active
 formerly:
 - CASE-tmpcr92d
 title: 'Contested and accepted open-source successions'
@@ -11,7 +11,7 @@ statement: >-
   and the community's own verdict went, with the lag between a loss of
   recognized legitimacy and a loss of productive capability as the key
   measure
-version: 3
+version: 4
 history:
 - version: 2
   date: '2026-11-07'
@@ -27,6 +27,13 @@ history:
   note: >-
     Note of 2026-11-23 added: the design run on public records, and the
     results of the facts it listed to check. The study is unchanged.
+- version: 4
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". It is a premise of entries a manuscript's argument works in, and
+    the review found nothing on the record against holding it.
 standing: stipulated
 kind: proposed-study
 tags:
@@ -56,7 +63,6 @@ summary: >-
   wording of the arms and measures is A's; adopting it is the owner's
   call.
 ---
-<!-- inactive-ok-file: CLAIM-617 — filed from the same exchange, Proposed; the claim the study would test -->
 
 # CASE-223: Contested and accepted open-source successions
 
@@ -221,7 +227,7 @@ arms are not matched, and no measure has been taken.
 
 ## Note of 2026-11-23: run on public records
 
-<!-- inactive-ok-block: CASE-411 CLAIM-1041 — new, Proposed; the run and the claim on the key measure -->
+<!-- inactive-ok-block: CLAIM-1041 — new, Proposed; the run and the claim on the key measure -->
 Run as [CASE-411](CASE-411.md) on eleven cases of this study's list and the lead's
 brief; GIMP and SourceForge and `data.table` were excluded before coding,
 for the reasons this study's own text gives. Of the facts to check:

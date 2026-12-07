@@ -55,7 +55,6 @@ summary: >-
   arc consistency, was constant there. The wording is the assistant's
   (Claude, in this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CASE-389 — new; the executed study this claim is grounded in, filed by the lead run of 2026-11-23 -->
 <!-- inactive-ok-file: CLAIM-1204 — new; the post hoc predictor's claim, filed by the lead run of 2026-11-23 -->
 
 # CLAIM-1205: Non-monotone island coverage does not transfer

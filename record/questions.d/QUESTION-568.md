@@ -27,7 +27,7 @@ summary: >-
   filed. The wording is the assistant's (Claude, in this session);
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1398 CLAIM-1452 CLAIM-1463 CLAIM-1357 CLAIM-1363 CLAIM-367 CLAIM-1400 — Proposed; the thesis's ground and the material checked for a reply -->
+<!-- inactive-ok-file: CLAIM-1398 CLAIM-1452 CLAIM-1463 CLAIM-1363 CLAIM-367 — Proposed; the thesis's ground and the material checked for a reply -->
 
 # QUESTION-568: What reply can the record give to the rival that some alignment risks are distinctively artificial, new in kind and separable from the organizational problem?
 

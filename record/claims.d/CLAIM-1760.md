@@ -37,7 +37,7 @@ summary: >-
   intention and sovereignty. The wording is A's; adopting it is the
   owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1320 CLAIM-1548 CLAIM-545 CLAIM-1774 — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- inactive-ok-file: CLAIM-1774 — Proposed, Rejected or new; entries this filing cites as open -->
 
 # CLAIM-1760: Self-governability is not legitimate governability: an organization can govern its own development well while disregarding others' claims
 

@@ -57,9 +57,9 @@ summary: >-
   adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-667 TERM-167 — Proposed; the held study's claims and the kernel -->
+<!-- inactive-ok-file: TERM-167 — Proposed; the held study's claims and the kernel -->
 <!-- inactive-ok-file: TERM-180 — filed from the same exchange, Proposed or Open -->
-<!-- inactive-ok-file: CASE-364 ARG-266 — Proposed or Rejected; the run that overlaps this lead, and the argument whose critical question it answers, cited in the note of 2026-12-02 -->
+<!-- inactive-ok-file: ARG-266 — Proposed or Rejected; the run that overlaps this lead, and the argument whose critical question it answers, cited in the note of 2026-12-02 -->
 
 # LEAD-291: Run the Luria study under rising automation: periodically make the inherited ontology or evaluation criteria inadequate, and measure whether the human–AI collective still recognizes the inadequacy, authorizes, implements and stays ready for the next revision
 

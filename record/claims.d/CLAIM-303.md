@@ -109,10 +109,9 @@ summary: >-
   threshold of [CLAIM-185](CLAIM-185.md) are approximations to this trade, and can fail in both
   directions.
 ---
-<!-- inactive-ok-file: ADR-145 CLAIM-1065 CLAIM-1117 CLAIM-1672 CLAIM-630 CLAIM-1829 QUESTION-489 TERM-218 THEORY-2432 — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- inactive-ok-file: ADR-145 CLAIM-1672 CLAIM-630 CLAIM-1829 QUESTION-489 THEORY-2432 — Proposed, Rejected or new; entries this filing cites as open -->
 <!-- inactive-ok-file: THEORY-2023 — Proposed; cited in this filing of 2026-11-19 -->
 <!-- inactive-ok-file: CLAIM-603 CLAIM-731 — Proposed; cited in this filing of 2026-11-19 -->
-<!-- inactive-ok-file: CLAIM-182 CLAIM-185 — Proposed; open claims and accounts cited as open, nothing here rests on their being settled -->
 
 # CLAIM-303: Filing is worth it only when reuse covers cost
 
@@ -176,7 +175,6 @@ No status change.
 An analogy ([NOTE-2141](../notes.d/NOTE-2141.md)): Howard and Ruder's pretraining "only needs to be performed once" and serves many tasks, stored work repaid by reuse, though they do no accounting.
 
 ## Note of 2026-11-22: a general model this claim is a case of
-<!-- inactive-ok-file: CLAIM-891 — new; filed by LEAD-108's run of 2026-11-22 -->
 
 [LEAD-108](../leads.d/LEAD-108.md)'s cost model ([CASE-326](../cases.d/CASE-326.md)) reduces to this claim's inequality,
 and to [CASE-088](../cases.d/CASE-088.md)'s 45 against 34, when predictability is 1, staleness,
@@ -213,7 +211,7 @@ recovery competence", are the costs the note of 2026-11-22 on this claim
 lists as staleness, erosion and spill. No status change. The wording of this note is the assistant's (Claude, in this session), reporting A's (ChatGPT's) text; adopting what it reports is the owner's call.
 
 ## Note of 2026-11-26: the exchange "Alignment consequences brainstorm" (ChatGPT, U15–A27), from admission to availability
-<!-- inactive-ok-file: CLAIM-1403 ARG-262 CLAIM-1440 CLAIM-314 — Proposed; filed from the same exchange on 2026-11-26, and a held claim -->
+<!-- inactive-ok-file: CLAIM-1403 ARG-262 CLAIM-314 — Proposed; filed from the same exchange on 2026-11-26, and a held claim -->
 
 A27 §1 cites this claim first among the entries that "are almost directly specifications" for controlled forgetting: "Retention should be evaluated against expected reconstruction and ongoing maintenance costs." A27 §7 extends it into a cost for each availability tier, adding the attention an entry costs where it is not needed, the loss when it cannot be recovered in time, and the cost of moving it ([CLAIM-1403](CLAIM-1403.md), which rests here). [ARG-262](../arguments.d/ARG-262.md) supports the extension with one narrowing: this claim prices one entry at a time, and the attention term is not additive over entries ([CLAIM-314](CLAIM-314.md)), so the extended rule has to be stated over the set kept in easy reach. The owner's U15 ([CLAIM-1440](CLAIM-1440.md)) is the case this claim does not cover: what it prices is filing, and an entry once filed is never priced again. The note is the assistant's (Claude, in this session). No status change.
 

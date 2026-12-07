@@ -105,8 +105,7 @@ summary: >-
 bears_on:
 - QUESTION-264
 ---
-<!-- inactive-ok-file: CLAIM-1133 CLAIM-1039 TERM-161 TERM-166 CLAIM-1019 — Proposed; filed from the exchange "Explain First Contact RL" of 2026-11-22 and cited in its dated note -->
-<!-- inactive-ok-file: CLAIM-945 — new, filed by LEAD-087's run -->
+<!-- inactive-ok-file: CLAIM-1133 CLAIM-1039 TERM-166 CLAIM-1019 — Proposed; filed from the exchange "Explain First Contact RL" of 2026-11-22 and cited in its dated note -->
 <!-- inactive-ok-file: CLAIM-417 TERM-063 — Proposed; claims and terms cited as open, nothing here rests on their being settled -->
 
 # CLAIM-418: A perspective does not make an agent

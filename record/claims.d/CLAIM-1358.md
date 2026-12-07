@@ -63,7 +63,7 @@ summary: >-
   [LEAD-309](../leads.d/LEAD-309.md) would read them. The wording is the assistant's (Claude, in
   this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1424 CLAIM-1408 THEORY-225 THEORY-235 — Proposed, Open or new; the claims it rests on, the readings and lead, and the claims beside it -->
+<!-- inactive-ok-file: CLAIM-1424 CLAIM-1408 — Proposed, Open or new; the claims it rests on, the readings and lead, and the claims beside it -->
 
 # CLAIM-1358: Influence that depends on the target's load bypasses evaluation, and restoring capacity tells it apart
 

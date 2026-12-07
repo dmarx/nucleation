@@ -1,6 +1,6 @@
 ---
 number: 631
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmpt8x7l
 title: 'When frustration forces operative thwarting'
@@ -13,7 +13,7 @@ statement: >-
   requirement complex is the test when every member acts whenever its demand
   is unmet, and in a minimal such conflict each member is the unmet, acting
   one under some arrangement and none is under all
-version: 1
+version: 2
 history:
 - version: 1
   date: '2026-11-08'
@@ -24,6 +24,13 @@ history:
     Title, body, defeater, role, warrant, lines and bears_on are the
     synthesis's; its premises are `rests_on`; its standing, Proposed, is
     kept.
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 role: thesis
 warrant: demonstrated
 defeated_if: >-

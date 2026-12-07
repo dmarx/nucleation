@@ -60,7 +60,7 @@ summary: >-
   item 4 and [CLAIM-769](CLAIM-769.md) lean on. The wording is the assistant's (Claude, in
   this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: THEORY-2176 THEORY-2131 CLAIM-769 CLAIM-795 CLAIM-803 ARG-175 — Proposed or new; the readings this claim is checked against, the claims it qualifies, and the argument that says how -->
+<!-- inactive-ok-file: THEORY-2176 CLAIM-795 CLAIM-803 ARG-175 — Proposed or new; the readings this claim is checked against, the claims it qualifies, and the argument that says how -->
 
 # CLAIM-857: Power-law mixtures need weight at zero rate
 

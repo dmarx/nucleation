@@ -1,6 +1,6 @@
 ---
 number: 652
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmpavez3
 title: 'Scoring by present users'' reports expands harm'
@@ -10,7 +10,7 @@ statement: >-
   harmed leave, the recognized cost of the practice falls with their share,
   so the score favours more of it, and the failures it records grow more
   slowly than the harm it does
-version: 3
+version: 4
 history:
 - version: 2
   date: '2026-11-12'
@@ -27,6 +27,13 @@ history:
     its filing, under ADR-104's rule: the outline A11 §IX of the exchange
     "Alignment consequences brainstorm" uses its proposition as a step.
     No other change.
+- version: 4
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 role: thesis
 warrant: demonstrated
 defeated_if: >-
@@ -74,9 +81,7 @@ works:
 - organizational-origins-of-misalignment
 - governance-of-becoming
 ---
-<!-- inactive-ok-file: CLAIM-657 — Proposed; filed from the same exchange -->
-<!-- inactive-ok-file: CLAIM-655 CASE-246 ARG-092 — Proposed; filed from the exchange of 2026-11-11 and its follow-up -->
-<!-- inactive-ok-file: CLAIM-619 CLAIM-614 CLAIM-624 — Proposed; the active counter-corrective route and the owner's counter-normativity -->
+<!-- inactive-ok-file: CLAIM-614 CLAIM-624 — Proposed; the active counter-corrective route and the owner's counter-normativity -->
 
 # CLAIM-652: Scoring by present users' reports expands harm
 

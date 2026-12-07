@@ -37,7 +37,6 @@ history, and is no longer an index on judgements only.
 Not an act on a reader: that is a framing intervention ([TERM-018](TERM-018.md)). A39: "A friend
 speaking is a property of a communicative situation."
 
-<!-- inactive-ok-file: CLAIM-1243 CLAIM-1317 — Proposed; filed or cited in the note of 2026-11-24 from the exchange 'Memes, Contracts, and Systemic Normativity', cited with their standing -->
 
 ## Note of 2026-11-24: the exchange 'Memes, Contracts, and Systemic Normativity', A32
 

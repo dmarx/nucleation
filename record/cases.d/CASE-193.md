@@ -63,7 +63,6 @@ summary: >-
   frustrated arms and 1 in both compatible ones. The wording is A's, sharpened by the
   reader; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-555 — not in force; named in the line-hygiene history note as relation targets -->
 
 # CASE-193: Four model classes on a two-context task
 

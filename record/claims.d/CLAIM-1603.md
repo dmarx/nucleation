@@ -1,6 +1,6 @@
 ---
 number: 1603
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmpee999
 title: 'Revising how a principle is represented is not revising the principle'
@@ -11,7 +11,15 @@ statement: >-
   need a new representation and not a new commitment, so inquiry into a
   constitution's distinctions can serve fidelity to it rather than depart
   from it, and the two kinds of change call for separate warrant
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -41,7 +49,6 @@ summary: >-
   general. The wording is A's (ChatGPT, at A35 of the exchange "Propose
   Executive Summaries"); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1432 — Proposed; the constitutional frontier, the held neighbour -->
 
 # CLAIM-1603: Revising how a principle is represented is not revising the principle
 

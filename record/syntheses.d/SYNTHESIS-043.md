@@ -62,7 +62,7 @@ summary: >-
   components'.
 ---
 <!-- inactive-ok-file: SYNTHESIS-106 — Proposed; the part account integrated on 2026-11-19 and its hinge -->
-<!-- inactive-ok-file: CLAIM-646 CLAIM-654 CLAIM-663 CLAIM-697 CLAIM-695 CLAIM-699 CASE-236 CASE-214 CASE-215 CASE-219 CASE-220 CASE-225 CLAIM-573 CLAIM-576 CLAIM-611 CLAIM-615 CLAIM-616 CLAIM-623 TERM-116 — Proposed; components and citations, with their standing -->
+<!-- inactive-ok-file: CLAIM-663 CLAIM-699 CASE-214 CASE-215 CASE-219 CASE-220 CLAIM-573 CLAIM-616 CLAIM-623 — Proposed; components and citations, with their standing -->
 <!-- inactive-ok-file: SYNTHESIS-003 SYNTHESIS-010 — Superseded; cited as the entries their claims returned to, and not integrated -->
 
 # SYNTHESIS-043: Realizability: four accounts, one separation

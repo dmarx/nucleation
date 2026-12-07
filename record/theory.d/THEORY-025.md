@@ -1,6 +1,6 @@
 ---
 number: 25
-status: Proposed
+status: Active
 formerly:
 - THEORY-tmp4qxpv
 promote_when: >-
@@ -22,7 +22,7 @@ statement: >-
   register claims that arise from how differently people convert resources
   into what they can do and be: equal resources leave unequal capabilities,
   and utility adapts to deprivation
-version: 3
+version: 4
 history:
 - version: 2
   date: '2026-10-29'
@@ -46,6 +46,13 @@ history:
     better. The claim's argument runs through Wolf (THEORY-1836),
     Marcuse and Illich, not through this reading. Added at the
     provenance repair of 2026-12-02. The account is unchanged.
+- version: 4
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 tags:
 - ethics
 - society-and-governance

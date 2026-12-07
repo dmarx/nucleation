@@ -1,6 +1,6 @@
 ---
 number: 107
-status: Proposed
+status: Active
 formerly:
 - TERM-tmp46hcg
 title: 'organizational slack'
@@ -8,7 +8,7 @@ statement: >-
   organizational slack: resources an organization holds beyond what its
   current output requires, some useful and some wasteful, which the output
   alone does not tell apart
-version: 3
+version: 4
 history:
 - version: 2
   date: '2026-11-06'
@@ -23,6 +23,13 @@ history:
     Hougaard's"), THEORY-1421 ("Slack held idle for an uncertain need")
     and THEORY-1416 ("Headroom that is busy"). First application of
     draws_on (ADR-095). No other change.
+- version: 4
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 tags:
 - society-and-governance
 - operations-research
@@ -51,7 +58,6 @@ draws_on:
 <!-- inactive-ok-file: LIT-2085 — Unavailable; Halfin and Whitt, cited through the neighbour that stands in for it -->
 <!-- inactive-ok-file: TERM-113 — Proposed; terms of the same filing, cited as filed -->
 <!-- inactive-ok-file: THEORY-1421 — Proposed; the readings' accounts, cited as filed, nothing here rests on their being settled -->
-<!-- inactive-ok-file: CASE-200 — Proposed or new; entries of 2026-11-05 filed from the pasted synthesis on constraint architectures, cited as open -->
 
 # TERM-107: organizational slack
 

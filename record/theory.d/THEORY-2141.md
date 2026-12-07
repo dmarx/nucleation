@@ -1,6 +1,6 @@
 ---
 number: 2141
-status: Proposed
+status: Active
 formerly:
 - THEORY-tmppuotc
 promote_when: >-
@@ -17,7 +17,15 @@ statement: >-
   factor g per level the autocorrelation decays as a power of time with
   exponent ln b/(ln(1/g) − ln b) when gb < 1, while on any finite tree it
   ends in exponential decay
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". It is a premise of entries a manuscript's argument works in, and
+    the review found nothing on the record against holding it.
 tags:
 - complex-systems
 - probabilistic-modeling
@@ -31,7 +39,7 @@ summary: >-
   state over time: a power law, not an exponential. Proposed until its
   promote_when is met.
 ---
-<!-- inactive-ok-file: LIT-2954 CLAIM-780 THEORY-2137 CLAIM-769 — Proposed, Deferred, Unfetched or new; filed in this contribution of 2026-11-21 or the ones it builds on -->
+<!-- inactive-ok-file: LIT-2954 — Proposed, Deferred, Unfetched or new; filed in this contribution of 2026-11-21 or the ones it builds on -->
 
 # THEORY-2141: Ultrametric diffusion decays as a power law
 

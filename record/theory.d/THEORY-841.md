@@ -44,7 +44,6 @@ summary: >-
   says nothing about what prices fail to carry, and it does not argue that
   removing any particular public constraint decentralizes decisions.
 ---
-<!-- inactive-ok-file: THEORY-429 — Proposed; open entries this account bears on, cited as open -->
 # THEORY-841: Prices convey dispersed local knowledge
 
 ## Source

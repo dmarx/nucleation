@@ -1,6 +1,6 @@
 ---
 number: 2185
-status: Proposed
+status: Active
 formerly:
 - THEORY-tmp8sxta
 title: 'Neural collapse hides fine-class sub-clusters'
@@ -19,7 +19,15 @@ promote_when: >-
   clustering plus a linear probe within a few points of standard training,
   the sub-clusters' separation appearing before the coarse merging, and no
   such sub-clusters in a VGG run.
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". It is a premise of entries a manuscript's argument works in, and
+    the review found nothing on the record against holding it.
 tags:
 - representation-learning
 - learning-theory
@@ -35,7 +43,7 @@ summary: >-
   [CLAIM-800](../claims.d/CLAIM-800.md)'s point that a geometric measure can saturate while finer
   information persists ([ARG-186](../arguments.d/ARG-186.md)), and qualifies [THEORY-788](THEORY-788.md).
 ---
-<!-- inactive-ok-file: CLAIM-800 ARG-186 THEORY-788 — Proposed or new; the claim this reading grounds, the argument for it and the reading it qualifies -->
+<!-- inactive-ok-file: ARG-186 THEORY-788 — Proposed or new; the claim this reading grounds, the argument for it and the reading it qualifies -->
 
 # THEORY-2185: Neural collapse hides fine-class sub-clusters
 

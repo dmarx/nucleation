@@ -27,8 +27,6 @@ summary: >-
   body gives each one's limit.
 ---
 <!-- inactive-ok-file: THEORY-1353 — Proposed or Open; cited from the reading of Dong (2026) as open -->
-<!-- inactive-ok-file: THEORY-279 — Proposed; partial answers filed in the last two days, cited with their limits -->
-<!-- inactive-ok-file: THEORY-2160 — Proposed, new or Deferred; filed on 2026-11-21 from the readings of that day -->
 
 # QUESTION-039: What sets the order and the moment, in training time or in examples, at which a network acquires a structure, and is acquisition one kind of event or several?
 

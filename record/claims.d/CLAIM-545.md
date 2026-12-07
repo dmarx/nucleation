@@ -1,6 +1,6 @@
 ---
 number: 545
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmpxpdqi
 title: 'Free will as governance of one''s governability'
@@ -12,7 +12,7 @@ statement: >-
   those three, including under another's interference; openness, sensitivity
   and controllability of outcomes each fall short of it, and domination is
   another's capacity to govern those same relations, used or not
-version: 8
+version: 9
 history:
 - version: 2
   date: '2026-11-06'
@@ -72,6 +72,13 @@ history:
     Joins the work governance-of-becoming under ADR-104's rule, as
     stated or used in A49 Article 6 §7; closing (ADR-147). No
     change of title or status.
+- version: 9
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -131,8 +138,7 @@ summary: >-
   admitted as an independent hypothesis under [ADR-075](../decisions.d/ADR-075.md).
 ---
 <!-- inactive-ok-file: ADR-147 CLAIM-1712 CLAIM-1794 NOTE-2014 SYNTHESIS-007 — Proposed, Rejected or new; entries this filing cites as open -->
-<!-- inactive-ok-file: CLAIM-682 — filed from the exchange "Analyze technological civilization trap" (2026-11-13), Proposed -->
-<!-- inactive-ok-file: CLAIM-624 CASE-225 CLAIM-616 TERM-083 — Proposed or Superseded; cited in dated notes carried over from CLAIM-545 -->
+<!-- inactive-ok-file: CLAIM-624 CLAIM-616 — Proposed or Superseded; cited in dated notes carried over from CLAIM-545 -->
 <!-- inactive-ok-file: LIT-1614 TERM-086 THEORY-040 — Unavailable or Proposed; cited from the exchange "Assess SDT Coverage" as open, a work registered unread among them -->
 <!-- inactive-ok-file: TERM-124 — Proposed; filed 2026-11-13, the term proposed from this claim's domination clause and the claim that uses it -->
 
@@ -407,7 +413,6 @@ No status changes.
 
 ## Note of 2026-11-24: the exchange 'Memes, Contracts, and Systemic Normativity', A42 §16
 
-<!-- inactive-ok-file: CLAIM-1251 CLAIM-1308 — Proposed; filed from U27 and A42 of the exchange 'Memes, Contracts, and Systemic Normativity' -->
 
 A42 §16, on the owner's U27 ([CLAIM-1251](CLAIM-1251.md)), carries this claim outward:
 "**Freedom can involve effective participation in determining the

@@ -71,7 +71,6 @@ works:
 ---
 <!-- inactive-ok-file: CLAIM-841 — filed 2026-11-21 from the exchange "Rich Get Richer Power Laws", Proposed -->
 
-<!-- inactive-ok-file: THEORY-2168 — Proposed or new; the reading of Azizpour and colleagues, 2026-11-22 -->
 
 # CLAIM-626: Critical slowing has no single meaning
 
@@ -168,7 +167,6 @@ and Antonsen's reduced manifold stays at least Δ ([NOTE-2385](../notes.d/NOTE-2
 [NOTE-2378](../notes.d/NOTE-2378.md)), so reduction to the order parameter improves as the mode
 slows: this claim's first case.
 
-<!-- inactive-ok-file: CLAIM-1066 — Proposed; filed in this filing of 2026-11-22 (second share) -->
 
 ## Note of 2026-11-22: a governance reading
 

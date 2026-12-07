@@ -1,6 +1,6 @@
 ---
 number: 1288
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmpjoaj3
 title: 'Reactive work can consume transformative capacity'
@@ -11,7 +11,15 @@ statement: >-
   viable while its capacity to transform itself is consumed, and a standing
   reservation of capacity for transformation, enforced by returning the
   overflow to those whose activity generates it, breaks the loop
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -51,7 +59,7 @@ summary: >-
   Normativity"); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CASE-426 CLAIM-700 LIT-3202 LIT-3222 — Proposed, Deferred or new; filed or registered with the exchange 'Memes, Contracts, and Systemic Normativity', cited whatever their standing -->
+<!-- inactive-ok-file: LIT-3202 LIT-3222 — Proposed, Deferred or new; filed or registered with the exchange 'Memes, Contracts, and Systemic Normativity', cited whatever their standing -->
 
 # CLAIM-1288: Reactive work can consume transformative capacity
 
@@ -123,7 +131,7 @@ case studies, of which only the Introduction is registered here.
 
 ## Note of 2026-11-28: the exchange "Explain Questions Answer Game", U5–A9
 
-<!-- inactive-ok-file: CLAIM-1530 CLAIM-1542 — Proposed, Deferred or new; the entries this note of 2026-11-28 names -->
+<!-- inactive-ok-file: CLAIM-1542 — Proposed, Deferred or new; the entries this note of 2026-11-28 names -->
 
 An instance, in A's voice, not cited by A. A9 §9: a reviewer who must
 establish elementary adequacy, because the producer displaced it (the

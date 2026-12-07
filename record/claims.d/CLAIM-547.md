@@ -76,7 +76,7 @@ works:
 - governance-of-becoming
 - organizational-origins-of-misalignment
 ---
-<!-- inactive-ok-file: CLAIM-545 THEORY-468 ARG-052 — Proposed, Rejected or new; cited as open, or as the verdict on a reading -->
+<!-- inactive-ok-file: THEORY-468 ARG-052 — Proposed, Rejected or new; cited as open, or as the verdict on a reading -->
 
 # CLAIM-547: Cooperation and group coexistence trade off
 

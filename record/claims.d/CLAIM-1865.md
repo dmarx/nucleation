@@ -45,7 +45,7 @@ summary: >-
   "Contemporary Advertising Ecosystem"); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-1500 CLAIM-1003 CLAIM-1501 — Proposed; entries this filing cites as open -->
+<!-- inactive-ok-file: CLAIM-1500 CLAIM-1501 — Proposed; entries this filing cites as open -->
 
 # CLAIM-1865: Commercial selection favors questions with purchasable answers
 

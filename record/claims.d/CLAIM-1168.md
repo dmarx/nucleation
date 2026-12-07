@@ -49,7 +49,7 @@ summary: 'The assistant''s reading of the owner''s objection [CLAIM-1172](CLAIM-
   (Claude, in this session); adopting it is the owner''s call.'
 ---
 
-<!-- inactive-ok-file: CLAIM-327 CLAIM-1175 CLAIM-165 CLAIM-1172 CLAIM-1074 CLAIM-1126 CLAIM-1153 — Proposed or Open; the premises, the objection, the claim it bears on and the alternatives -->
+<!-- inactive-ok-file: CLAIM-327 CLAIM-165 CLAIM-1172 CLAIM-1074 CLAIM-1126 CLAIM-1153 — Proposed or Open; the premises, the objection, the claim it bears on and the alternatives -->
 
 # CLAIM-1168: Regenerated variables defeat the structural answer
 

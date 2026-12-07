@@ -48,7 +48,6 @@ summary: >-
   [LEAD-420](../leads.d/LEAD-420.md). The wording is the assistant's (Claude, in this session);
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1544 CLAIM-1634 CLAIM-1558 — Proposed; the self-correction claims this one rests on -->
 
 # CLAIM-1937: Under veto-only advertiser controls, a falling rate of creator blocks does not show fewer objectionable placements
 

@@ -46,5 +46,5 @@ One reading meets [CLAIM-342](../claims.d/CLAIM-342.md)'s defeated_if; the other
 
 ## Note of 2026-11-22: argued, two readings filed
 
-<!-- inactive-ok-block: TERM-147 CASE-312 CLAIM-873 CLAIM-874 — new; filed for this lead -->
+<!-- inactive-ok-block: CASE-312 CLAIM-873 CLAIM-874 — new; filed for this lead -->
 Done as far as the record can go without the owner. [TERM-147](../terms.d/TERM-147.md) closes the term by separating its two senses: independent of the interpretation, and independent of the loop's state, which also excludes share-dependent advantage. [CASE-312](../cases.d/CASE-312.md) (materials under scratch/studies/lead-121/) is the loop on which they differ. Two readings of [CLAIM-342](../claims.d/CLAIM-342.md) are filed as alternatives: [CLAIM-873](../claims.d/CLAIM-873.md), the second sense, on which the claim stands (the assistant's lean), and [CLAIM-874](../claims.d/CLAIM-874.md), the first sense, on which it meets its first defeater and must be narrowed. The lead's "what would count" is met: one reading meets the defeater and the other does not. What remains is the owner's: choosing the reading, adopting the term, and revising [CLAIM-342](../claims.d/CLAIM-342.md)'s wording (and, on reading (a), adding [CASE-155](../cases.d/CASE-155.md) to its grounds). The lead stays Open.

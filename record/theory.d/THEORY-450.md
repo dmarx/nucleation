@@ -29,7 +29,6 @@ summary: >-
   whose higher r² comes from summing two predictors; it is not part of
   this account.
 ---
-<!-- inactive-ok-file: THEORY-429 — Proposed; North's account, named as a neighbour, nothing here rests on it -->
 
 # THEORY-450: Scale raises the ceiling on wealth inequality
 

@@ -1,6 +1,6 @@
 ---
 number: 677
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmpbypt7
 title: 'Technology can become compulsory without a rule'
@@ -10,7 +10,7 @@ statement: >-
   adoption, the alternatives left to those who decline it shrink, so the
   freedom an arrangement leaves is measured by what remains open to a
   non-adopter, not by what it lets adopters do
-version: 4
+version: 5
 history:
 - version: 2
   date: '2026-11-13'
@@ -35,6 +35,13 @@ history:
     #918): bears on QUESTION-462, as proposed in the black-sheep
     sections of the line summaries, rechecked and checked against
     ADR-085. No other change.
+- version: 5
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -87,13 +94,12 @@ summary: >-
   with Tools for Conviviality. The wording is A's; adopting it is the
   owner's call.
 ---
-<!-- inactive-ok-file: THEORY-1863 THEORY-1859 THEORY-1839 THEORY-1847 THEORY-1846 ARG-107 — filed from the stand-ins of 2026-11-13, Proposed -->
+<!-- inactive-ok-file: THEORY-1863 THEORY-1859 THEORY-1839 THEORY-1846 ARG-107 — filed from the stand-ins of 2026-11-13, Proposed -->
 <!-- inactive-ok-file: THEORY-1835 THEORY-1838 THEORY-1840 THEORY-1841 THEORY-1844 THEORY-1855 THEORY-1858 THEORY-1862 THEORY-1864 THEORY-1865 THEORY-1867 — filed from the exchange "Analyze technological civilization trap" or its readings of 2026-11-13, Proposed -->
-<!-- inactive-ok-file: CLAIM-670 CLAIM-445 — Proposed; the record's nearest claims, cited with their standing -->
-<!-- inactive-ok-file: THEORY-885 — Proposed; a reading named for comparison, nothing here rests on it -->
-<!-- inactive-ok-file: ARG-104 CLAIM-682 — filed from the same exchange, Proposed -->
+<!-- inactive-ok-file: CLAIM-670 — Proposed; the record's nearest claims, cited with their standing -->
+<!-- inactive-ok-file: ARG-104 — filed from the same exchange, Proposed -->
 <!-- inactive-ok-file: LIT-2576 LIT-2566 — Deferred; registered from the same exchange, unread -->
-<!-- inactive-ok-file: ARG-108 THEORY-1853 THEORY-1861 — filed from the readings of 2026-11-13, Proposed -->
+<!-- inactive-ok-file: ARG-108 THEORY-1861 — filed from the readings of 2026-11-13, Proposed -->
 <!-- inactive-ok-file: NOTE-1921 — filed from the readings of 2026-11-13, Skimmed; Illich, a two-page excerpt -->
 
 # CLAIM-677: Technology can become compulsory without a rule

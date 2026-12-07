@@ -85,6 +85,5 @@ well confirmed.
 
 ## Note of 2026-11-27: a mechanism for the shared feeling
 
-<!-- inactive-ok-block: CLAIM-1374 — new; the claim that supplies the mechanism -->
 
 [CLAIM-1374](CLAIM-1374.md) supplies the mechanism this claim assumed: the feeling of closure is a rise in inferred precision, which cannot report its cause, so closure on an unfinished form feels like closure on a finished one.

@@ -1,6 +1,6 @@
 ---
 number: 123
-status: Proposed
+status: Current
 formerly:
 - SYNTHESIS-tmp8j9h0
 title: 'Response speed is set by chains, not slow parts'
@@ -13,7 +13,7 @@ statement: >-
   be done, not its slowest part; slowness alone does not make a mode hard to
   redirect; and what counts as noise, where entrenchment sits and how far a
   readiness kernel reaches up the tiers of governance are not settled
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-11-23'
@@ -26,6 +26,13 @@ history:
     institution (a carry). The third the pass found, §3.1's carriage of
     CLAIM-478 into institutions, is CLAIM-730's, held as a supposition,
     and needs no item.
+- version: 3
+  date: '2026-12-07'
+  note: >-
+    Current in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 defeated_if: >-
   A component misstated or misattributed here, with its scope conditions;
   an in-force entry of the record that states part of this theme left out
@@ -85,7 +92,7 @@ summary: >-
   call.
 ---
 
-<!-- inactive-ok-file: CLAIM-1137 CLAIM-1082 CLAIM-1070 TERM-164 CLAIM-719 CLAIM-711 CLAIM-423 CLAIM-705 TERM-167 SYNTHESIS-122 SYNTHESIS-124 SYNTHESIS-121 SYNTHESIS-086 — Proposed; components and neighbouring accounts, cited with their standing -->
+<!-- inactive-ok-file: TERM-164 CLAIM-711 TERM-167 SYNTHESIS-122 SYNTHESIS-124 — Proposed; components and neighbouring accounts, cited with their standing -->
 
 # SYNTHESIS-123: Response speed is set by chains, not slow parts
 

@@ -1,6 +1,6 @@
 ---
 number: 1237
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmp6nzs1
 title: 'Supply doing one''s work lowers one''s terms'
@@ -15,7 +15,7 @@ statement: >-
   the party cannot yet do leaves the capacity, and so the terms, as they
   would be with no supply; and where the party cannot exit, the fallback
   does not enter the terms
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-11-25'
@@ -38,6 +38,13 @@ history:
     CASE-264 is a fictional thought-experiment. The summary's "the script
     asserts its figures" is corrected (Part A, 2.17). Standing records the
     review's independent recheck. No change of status.
+- version: 3
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 role: thesis
 warrant: demonstrated
 defeated_if: >-
@@ -98,8 +105,8 @@ summary: >-
   assistant's (Claude, in this session); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CASE-264 CLAIM-1221 CLAIM-670 TERM-123 TERM-124 — Proposed or new; the bargaining case, the claims this complements, and the terms a verdict of exploitation or domination would need, cited with their standing -->
-<!-- inactive-ok-file: SYNTHESIS-032 CASE-367 CLAIM-954 CLAIM-946 — Proposed; the account that declines a neighbouring join, and two executed studies with their claims, cited for contrast -->
+<!-- inactive-ok-file: CLAIM-670 TERM-124 — Proposed or new; the bargaining case, the claims this complements, and the terms a verdict of exploitation or domination would need, cited with their standing -->
+<!-- inactive-ok-file: SYNTHESIS-032 CASE-367 CLAIM-954 — Proposed; the account that declines a neighbouring join, and two executed studies with their claims, cited for contrast -->
 
 # CLAIM-1237: Supply doing one's work lowers one's terms
 

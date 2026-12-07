@@ -52,8 +52,6 @@ summary: >-
   are satisfiable"; all three pairs are. Proposed because the construction
   is A's; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-746 — filed from the same exchange, Proposed or new -->
-<!-- inactive-ok-file: CLAIM-682 CLAIM-669 — Proposed; the record's entries on control of the terms of a dependence -->
 
 # CASE-282: The aquifer with private recycling
 

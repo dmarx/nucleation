@@ -59,7 +59,6 @@ history:
     2026-11-25 promoted. ADR-057: it rests on CLAIM-475 and CLAIM-1114, both Active (CLAIM-1114 promoted in the recomputation pass, dmarx/nucleation#813); it uses TERM-085, Active; no objection targets it; and
     nothing meets its defeated_if.
 ---
-<!-- inactive-ok-file: CASE-316 — Proposed; the construction this rests on and the entries filed with it -->
 
 # CLAIM-1157: Bounded asking and answering need not compete
 

@@ -1,6 +1,6 @@
 ---
 number: 1597
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmp5k0lc
 title: 'Alignment concerns the organization of a developing service relationship, not only the producer''s fidelity'
@@ -11,7 +11,7 @@ statement: >-
   and dependencies, alignment concerns not only a producer's fidelity to a
   specification but the adequacy of the organization through which
   specifications are developed, realized, evaluated and revised
-version: 2
+version: 3
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -27,6 +27,13 @@ history:
     Carries learning-and-inquiry as well, at ADR-085: it bears on
     QUESTION-555, so it takes part in that line's argument. Found by the
     line view's ADR-085 check of 2026-12-02. No other change.
+- version: 3
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 tags:
 - society-and-governance
 - agency
@@ -56,7 +63,7 @@ summary: >-
   manuscript draft on it. The wording is A's (ChatGPT, at A28 of the
   exchange "Propose Executive Summaries"); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1357 CLAIM-1390 CLAIM-1520 CLAIM-1529 — Proposed; the non-composition claim and the distributed-alignment and reciprocal-specification claims this one sits beside -->
+<!-- inactive-ok-file: CLAIM-1520 CLAIM-1529 — Proposed; the non-composition claim and the distributed-alignment and reciprocal-specification claims this one sits beside -->
 
 # CLAIM-1597: Alignment concerns the organization of a developing service relationship, not only the producer's fidelity
 

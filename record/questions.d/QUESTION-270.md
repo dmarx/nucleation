@@ -274,7 +274,7 @@ No status changes.
 
 ## Note of 2026-11-22: registration measured from the record, in A13's three organizations
 
-<!-- inactive-ok-file: CASE-355 CLAIM-934 — new, filed by LEAD-017 -->
+<!-- inactive-ok-file: CLAIM-934 — new, filed by LEAD-017 -->
 
 [LEAD-017](../leads.d/LEAD-017.md) built the three organizations of the note of 2026-11-04, read as
 denied uptake, deliberate accommodation under a tolerance widened by

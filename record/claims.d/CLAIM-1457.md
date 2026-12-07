@@ -55,8 +55,7 @@ summary: >-
   cited once that filing merges. The wording is the assistant's (Claude, in
   this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1400 — not in force; named in the line-hygiene history note as relation targets -->
-<!-- inactive-ok-file: CLAIM-1406 DISTINCTION-002 CASE-416 — Proposed, Open or new; the account of shortcuts, the question, the distinction, and the case -->
+<!-- inactive-ok-file: CLAIM-1406 DISTINCTION-002 — Proposed, Open or new; the account of shortcuts, the question, the distinction, and the case -->
 
 # CLAIM-1457: A shortcut is harmless within its training family and pathological in the jurisdiction it is granted
 

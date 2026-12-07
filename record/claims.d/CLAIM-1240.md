@@ -1,6 +1,6 @@
 ---
 number: 1240
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmp7rl3d
 title: 'Clarifying helps only where situations conflated'
@@ -12,7 +12,15 @@ statement: >-
   joint outcomes in the same situation, no distinction relieves them, only
   an outcome that meets both, and settling on one reading or rewording the
   demands is not relief
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 role: thesis
 warrant: demonstrated
 defeated_if: >-
@@ -55,7 +63,7 @@ summary: >-
   reader's, filed by the assistant (Claude, in this session); adopting
   it, and its membership, is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1298 CLAIM-1329 CLAIM-1280 — Proposed; the components and the owner's thesis it qualifies -->
+<!-- inactive-ok-file: CLAIM-1329 CLAIM-1280 — Proposed; the components and the owner's thesis it qualifies -->
 
 # CLAIM-1240: Clarifying helps only where situations conflated
 

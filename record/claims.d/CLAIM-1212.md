@@ -67,7 +67,7 @@ summary: >-
   2026-12-07.
 ---
 
-<!-- inactive-ok-file: LIT-3259 CLAIM-1244 CLAIM-1279 TERM-123 — Proposed or Deferred; the owner's thesis, the held claims on exploited commitment, compensation and vulnerability, the question and the work filed with this, and the regulatory-surplus claim -->
+<!-- inactive-ok-file: LIT-3259 — Proposed or Deferred; the owner's thesis, the held claims on exploited commitment, compensation and vulnerability, the question and the work filed with this, and the regulatory-surplus claim -->
 
 # CLAIM-1212: Reliance alone does not make something owed
 

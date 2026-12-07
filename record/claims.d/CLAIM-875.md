@@ -1,6 +1,6 @@
 ---
 number: 875
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmpf11gs
 title: 'Ito–Kaneko''s core is regenerated, not entrenched'
@@ -8,7 +8,7 @@ statement: >-
   Ito and Kaneko's core is a regime the dynamics regenerate, not an
   asymmetry entrenched in its first holders: removed, it is refilled from
   the periphery, and made rare, it is recovered by its own members
-version: 2
+version: 3
 history:
 - version: 1
   date: '2026-11-22'
@@ -23,6 +23,13 @@ history:
     manuscript in scratch/manuscripts/governance-of-possibility/ states
     its proposition or uses it as a step, in §11.4, §12.4. No other
     change.
+- version: 3
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 role: thesis
 warrant: empirical
 defeated_if: >-
@@ -61,7 +68,6 @@ summary: >-
 works:
 - governance-of-possibility
 ---
-<!-- inactive-ok-file: CASE-313 — new, filed with this claim -->
 
 # CLAIM-875: Ito–Kaneko's core is regenerated, not entrenched
 

@@ -90,7 +90,6 @@ summary: >-
   owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-1425 — Proposed; cited in the note of 2026-12-02 -->
 <!-- inactive-ok-file: CLAIM-1554 — not in force; named in the line-hygiene history note as relation targets -->
 <!-- inactive-ok-file: THEORY-2030 — Proposed; cited in this filing of 2026-11-19 -->
 <!-- inactive-ok-file: LIT-2823 — Unavailable; cited in this filing of 2026-11-19 -->
@@ -158,7 +157,6 @@ scope; the claim is unchanged. The wording of this note is the assistant's
 (Claude, in this session), reporting A's (ChatGPT's) text; adopting what it
 reports is the owner's call.
 
-<!-- inactive-ok-file: CLAIM-1253 — Proposed; filed from the exchange 'Memes, Contracts, and Systemic Normativity' and cited in its note of 2026-11-24, whatever its standing -->
 
 ## Note of 2026-12-02: the exchange "Philosophical Discourse on Care Transfer", A14 §9
 

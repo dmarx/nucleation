@@ -1,9 +1,17 @@
 ---
 number: 1308
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmpp91oy
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -53,7 +61,7 @@ summary: >-
 ---
 
 
-<!-- inactive-ok-file: CLAIM-1225 LIT-3254 LIT-3251 — Proposed or Deferred; the owner's thesis, the companion claim and the works A42 cites, unread -->
+<!-- inactive-ok-file: LIT-3254 LIT-3251 — Proposed or Deferred; the owner's thesis, the companion claim and the works A42 cites, unread -->
 
 # CLAIM-1308: Access restrictions can condition individuation
 

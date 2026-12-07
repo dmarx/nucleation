@@ -127,7 +127,6 @@ status decision can cite it.
 
 ## Note of 2026-11-29: a held neighbour, found on recheck
 
-<!-- inactive-ok-file: CLAIM-756 CLAIM-754 — Proposed; held claims found on the second search -->
 
 [CLAIM-756](CLAIM-756.md) (A's, from the exchange "Topological protection explained",
 2026-11-19) holds the learning-side form of this claim: "an acquisition

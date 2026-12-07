@@ -28,7 +28,7 @@ line:
 bears_on:
 - QUESTION-072
 ---
-<!-- inactive-ok-file: CLAIM-181 CLAIM-182 — Proposed; the claims QUESTION-072 builds on, cited as the question frames them, nothing here rests on their being settled -->
+<!-- inactive-ok-file: CLAIM-181 — Proposed; the claims QUESTION-072 builds on, cited as the question frames them, nothing here rests on their being settled -->
 
 # CASE-372: Census of filing dispositions in the workbench
 

@@ -36,8 +36,6 @@ advances:
 summary: >-
   Named in [CLAIM-721](../claims.d/CLAIM-721.md). Filed by the backlog audit of 2026-11-19.
 ---
-<!-- inactive-ok-file: CLAIM-721 — Proposed; cited in the backlog audit of 2026-11-19 -->
-<!-- inactive-ok-file: CASE-364 CLAIM-950 — new; filed carrying out this lead, note of 2026-11-22 -->
 
 # LEAD-104: Write the model of the competence-restriction loop, with reinstatement made a threshold on capacity
 

@@ -44,7 +44,7 @@ summary: >-
   evidence; not curation as the indexing that moves retrieval cost apart
   from evidence. The wording is A's (ChatGPT, in the exchange "Explain Questions Answer Game"); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1368 THEORY-887 — Proposed, Deferred or new; held and new entries cited from the exchange "Explain Questions Answer Game" -->
+<!-- inactive-ok-file: CLAIM-1368 — Proposed, Deferred or new; held and new entries cited from the exchange "Explain Questions Answer Game" -->
 
 # CLAIM-1515: Recirculation lowers retrieval cost without adding independent evidence
 

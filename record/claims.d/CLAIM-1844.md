@@ -46,7 +46,7 @@ summary: >-
   given up. The wording is A's (ChatGPT, at A7 of the exchange "Universal
   Memory Schema Argument"); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1611 CLAIM-1453 SYNTHESIS-012 — Proposed; the premise, the neighbours and the account this claim is set beside -->
+<!-- inactive-ok-file: CLAIM-1453 SYNTHESIS-012 — Proposed; the premise, the neighbours and the account this claim is set beside -->
 
 # CLAIM-1844: Generality belongs to an apparatus for developing representational organizations, not to any one substantive organization
 

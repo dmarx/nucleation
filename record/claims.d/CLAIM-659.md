@@ -58,7 +58,6 @@ summary: >-
 <!-- inactive-ok-file: LIT-2466 until 2027-02-12 — Unfetched; a premise this entry depends on (`grounds`): a lawful copy is located but was blocked on 2026-11-12; ask again whether it can be fetched -->
 <!-- inactive-ok-file: LIT-2351 until 2027-02-12 — Unfetched; a premise this entry depends on (`grounds`): a lawful copy is located but was blocked on 2026-11-12; ask again whether it can be fetched -->
 <!-- inactive-ok-file: THEORY-443 — Proposed; evolutionary against physiological individuality -->
-<!-- inactive-ok-file: TERM-083 — Proposed; moral standing, which the claim does not reach -->
 
 # CLAIM-659: Microchimerism: separation unfinished at birth
 

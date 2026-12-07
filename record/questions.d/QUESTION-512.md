@@ -1,10 +1,17 @@
 ---
 number: 512
-status: Open
+status: Answered
 formerly:
 - QUESTION-tmpseqwl
 title: 'Can entailment cones help reason about progressive learning dynamics, the order in which a network comes to draw finer distinctions?'
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Answered, at the owner's word in the promotion review of 2026-12-07:
+    "mark the eight questions Answered". Its answer CLAIM-839 is Active
+    from the same change (ADR-049).
 tags:
 - representation-learning
 - learning-theory
@@ -22,8 +29,7 @@ summary: >-
   cones of hyperbolic entailment embeddings, which the record holds as a
   construction ([THEORY-189](../theory.d/THEORY-189.md)) but not as a lens on training.
 ---
-<!-- inactive-ok-file: CLAIM-839 CLAIM-800 CLAIM-816 CLAIM-838 ARG-153 CLAIM-827 — new and Proposed, filed from the exchange "Rich Get Richer Power Laws" on 2026-11-21 -->
-<!-- inactive-ok-file: THEORY-2185 — Proposed, Deferred or new; the readings of 2026-11-22 (Wang, Wu and Fan; Yang, Steinhardt and Hu; Ansuini and colleagues; Cai and colleagues; Martínez-Sánchez and colleagues), their arguments, and the entries they bear on -->
+<!-- inactive-ok-file: CLAIM-816 ARG-153 — new and Proposed, filed from the exchange "Rich Get Richer Power Laws" on 2026-11-21 -->
 
 # QUESTION-512: Can entailment cones help reason about progressive learning dynamics, the order in which a network comes to draw finer distinctions?
 

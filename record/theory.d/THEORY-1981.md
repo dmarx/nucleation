@@ -44,7 +44,6 @@ summary: >-
   serve either side). The wording is the reader's; adopting it is the
   owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-748 — Proposed or new; the reading and the claim it corroborates -->
 
 # THEORY-1981: Repeat players make the haves come out ahead
 

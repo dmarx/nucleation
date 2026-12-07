@@ -1,6 +1,6 @@
 ---
 number: 1625
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmp997s9
 title: 'A service should help its consumers acquire capabilities whose value they could not specify beforehand, without treating that advantage as a warrant for sovereignty'
@@ -14,7 +14,17 @@ statement: >-
   trajectory of someone's inquiry confers no authority over it, it should
   do so without treating that epistemic advantage as a warrant for
   sovereignty over their development
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, or it is a premise of
+    entries that are, and the review found nothing on the record against
+    holding it. Held back until the questions its premises answer were set
+    Answered, in the same change.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -55,7 +65,7 @@ summary: >-
   exchange "Branch · Branch · Propose Executive Summaries"); adopting it is
   the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-737 CLAIM-1608 CLAIM-1541 — Proposed; a premise and the neighbours it is set beside -->
+<!-- inactive-ok-file: CLAIM-1541 — Proposed; a premise and the neighbours it is set beside -->
 
 # CLAIM-1625: A service should help its consumers acquire capabilities whose value they could not specify beforehand, without treating that advantage as a warrant for sovereignty
 

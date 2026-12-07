@@ -47,7 +47,6 @@ summary: >-
   bridge only as "a complementary path-space viewpoint" (§7); the
   programme of observing the path was dropped without critique.
 ---
-<!-- inactive-ok-file: CLAIM-114 — Proposed; open, and cited as open: the claim, argument or reading is under test, not settled -->
 
 # CLAIM-007: The reconstruction path is observable
 

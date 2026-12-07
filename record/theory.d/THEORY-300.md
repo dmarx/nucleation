@@ -37,7 +37,7 @@ summary: >-
   reduced experience of agency, not reduced responsibility, and the review
   says so.
 ---
-<!-- inactive-ok-file: THEORY-235 THEORY-040 — Proposed; manipulation accounts this one is set beside, not leaned on -->
+<!-- inactive-ok-file: THEORY-040 — Proposed; manipulation accounts this one is set beside, not leaned on -->
 <!-- inactive-ok-file: THEORY-322 — Proposed; filed from the same reading, named -->
 
 # THEORY-300: Coercion reduces the sense of agency

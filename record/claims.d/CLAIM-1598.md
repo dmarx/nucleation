@@ -1,6 +1,6 @@
 ---
 number: 1598
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmp8dbp9
 title: 'A monotone continuation value makes weakening a constraint instrumentally valuable'
@@ -15,7 +15,15 @@ statement: >-
   whenever the discounted gain in continuation value exceeds that cost; the
   incentive is instrumental and needs no change in the objective or in the
   preferences of whoever implements the policy
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 role: thesis
 warrant: demonstrated
 defeated_if: >-
@@ -48,7 +56,7 @@ summary: >-
   not written here. The wording is A's (ChatGPT, at A20 of the exchange
   "Propose Executive Summaries"); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1287 THEORY-470 THEORY-150 — Proposed; the institutional claim this result would serve and its readings -->
+<!-- inactive-ok-file: CLAIM-1287 — Proposed; the institutional claim this result would serve and its readings -->
 
 # CLAIM-1598: A monotone continuation value makes weakening a constraint instrumentally valuable
 

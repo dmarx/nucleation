@@ -102,7 +102,6 @@ tied it to the size of the shift ([QUESTION-323](../questions.d/QUESTION-323.md)
 
 ## Note of 2026-11-24: the exchange 'Memes, Contracts, and Systemic Normativity', A11
 
-<!-- inactive-ok-file: CLAIM-1272 — Proposed; filed from the exchange of 2026-11-24 -->
 
 A11 §7 proposes a third mechanism of anchoring beside insufficient
 adjustment and selective accessibility: nucleation, in which the anchor

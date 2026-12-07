@@ -17,7 +17,7 @@ summary: >-
   sees depend on where it started.
 ---
 <!-- inactive-ok-file: LIT-1078 — Unavailable; held without a reading, cited for what it would be read for, not leaned on -->
-<!-- inactive-ok-file: CLAIM-182 CLAIM-184 — Proposed; open claims and accounts cited as open, nothing here rests on their being settled -->
+<!-- inactive-ok-file: CLAIM-184 — Proposed; open claims and accounts cited as open, nothing here rests on their being settled -->
 
 # QUESTION-109: When does cue-dependent retrieval make bounded reasoning better, and when does it produce anchoring, path dependence or entrenchment?
 

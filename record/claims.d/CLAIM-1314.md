@@ -76,7 +76,6 @@ works:
 ---
 <!-- inactive-ok-file: CLAIM-250 — not in force; named in the line-hygiene history note as relation targets -->
 
-<!-- inactive-ok-file: CLAIM-668 — Proposed; the premise that a record can represent who contributed -->
 <!-- inactive-ok-file: CLAIM-1213 CLAIM-1299 — new; filed from the same exchange -->
 
 # CLAIM-1314: Collaboration record grounds questioning

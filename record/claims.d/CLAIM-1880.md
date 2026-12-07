@@ -58,7 +58,6 @@ summary: >-
   owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-1619 — Proposed; neighbours cited as open -->
 
 # CLAIM-1880: Collective autonomy requires reproducing the capabilities through which agents govern their interdependence, and productive arrangements can erode them
 

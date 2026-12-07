@@ -27,7 +27,6 @@ summary: >-
 ---
 <!-- inactive-ok-file: LIT-715 — Unavailable, unread; Vaughan's book, which the chapter applies -->
 <!-- inactive-ok-file: THEORY-144 — Proposed; Rasmussen, named for comparison -->
-<!-- inactive-ok-file: THEORY-145 — Proposed; Argyris, named for comparison -->
 
 # NOTE-578: History As Cause: Columbia and Challenger
 

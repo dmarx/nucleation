@@ -1,6 +1,6 @@
 ---
 number: 813
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmpcgvcp
 title: 'Sloppiness is not singularity'
@@ -11,7 +11,7 @@ statement: >-
   so a model can be sloppy everywhere and singular nowhere or singular
   everywhere with no spread, and at a singular point the Fisher spectrum
   does not give the learning coefficient
-version: 2
+version: 3
 role: thesis
 warrant: demonstrated
 defeated_if: >-
@@ -30,6 +30,13 @@ history:
     #918): complements CLAIM-188, as proposed in the black-sheep
     sections of the line summaries, rechecked and checked against
     ADR-085. No other change.
+- version: 3
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 tags:
 - information-geometry
 - learning-theory
@@ -66,8 +73,7 @@ summary: >-
   Laws", A39); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: TERM-135 CASE-302 CLAIM-812 CLAIM-808 — Proposed or new, or Deferred works not yet read; filed with this claim -->
-<!-- inactive-ok-file: ARG-133 THEORY-2155 THEORY-2156 — Proposed or Rejected entries filed on 2026-11-21 from the exchange "Rich Get Richer Power Laws" and from the readings of its works, or Deferred works not yet read -->
+<!-- inactive-ok-file: CLAIM-808 — Proposed or new, or Deferred works not yet read; filed with this claim -->
 
 <!-- inactive-ok-file: THEORY-2167 — Proposed or new; the reading of the 2023 review by Quinn and colleagues, 2026-11-22 -->
 

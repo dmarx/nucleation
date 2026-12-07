@@ -38,7 +38,6 @@ summary: >-
   record's main test of overconsolidation and of the deadline claim's two
   branches.
 ---
-<!-- inactive-ok-file: CASE-294 CLAIM-757 CLAIM-758 — Proposed or newly filed; cited in this filing of 2026-11-19 -->
 
 # LEAD-012: Run the Pythia study: measure across checkpoints whether the cost of acquiring held-out task families rises while the pretraining objective improves, with forgetting measured and the secondary arms added only after the primary contrast
 

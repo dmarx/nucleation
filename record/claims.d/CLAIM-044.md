@@ -149,7 +149,6 @@ is never a mixture of global assignments over the same observables, so the
 defeat condition cannot be met; [CLAIM-238](CLAIM-238.md) already lists "Every pattern" as
 an unmeetable universal negative.
 
-<!-- inactive-ok-file: CLAIM-1243 — Proposed; filed or cited in the note of 2026-11-24 from the exchange 'Memes, Contracts, and Systemic Normativity', cited with their standing -->
 
 ## Note of 2026-11-24: the exchange 'Memes, Contracts, and Systemic Normativity', A32
 

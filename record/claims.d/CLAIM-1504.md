@@ -46,7 +46,7 @@ summary: >-
   [CLAIM-415](CLAIM-415.md)'s person organized by a judgement no collective holds; not the
   step from perceived to formed affect. The wording is A's (ChatGPT, in the exchange "Explain Questions Answer Game"); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-415 THEORY-887 — Proposed, Deferred or new; held and new entries cited from the exchange "Explain Questions Answer Game" -->
+<!-- inactive-ok-file: CLAIM-415 — Proposed, Deferred or new; held and new entries cited from the exchange "Explain Questions Answer Game" -->
 
 # CLAIM-1504: A majority illusion can become affective formation
 

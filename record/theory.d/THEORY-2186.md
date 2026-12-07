@@ -1,6 +1,6 @@
 ---
 number: 2186
-status: Proposed
+status: Active
 formerly:
 - THEORY-tmp9ltxi
 title: 'Spike outliers can''t increase with depth'
@@ -18,7 +18,15 @@ promote_when: >-
   alignment of Theorem 3 and Corollary 4, and the two conditions of
   Theorem 5 (θ1 > γ0^(1/4) and z′(−1/λ1) > 0) for the test-data conjugate
   kernel's outlier.
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". It is a premise of entries a manuscript's argument works in, and
+    the review found nothing on the record against holding it.
 tags:
 - learning-theory
 - mathematical-statistics
@@ -35,7 +43,7 @@ summary: >-
   second condition. Grounds [CLAIM-799](../claims.d/CLAIM-799.md) as a third case of signal before
   outlier ([ARG-188](../arguments.d/ARG-188.md)).
 ---
-<!-- inactive-ok-file: CLAIM-799 ARG-188 — Proposed or new; the claim this reading grounds and the argument for it -->
+<!-- inactive-ok-file: ARG-188 — Proposed or new; the claim this reading grounds and the argument for it -->
 
 # THEORY-2186: Spike outliers can't increase with depth
 

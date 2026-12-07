@@ -168,7 +168,6 @@ perspective can contest it.
 - **That a perspective's priorities are warranted.** The claim is about
   structure, not about which criteria are good.
 
-<!-- inactive-ok-file: CASE-239 — Proposed; filed or cited in the note of 2026-11-24 from the exchange 'Memes, Contracts, and Systemic Normativity', cited with their standing -->
 
 ## Note of 2026-11-24: the exchange 'Memes, Contracts, and Systemic Normativity', A32
 

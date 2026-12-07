@@ -1,6 +1,6 @@
 ---
 number: 150
-status: Proposed
+status: Active
 formerly:
 - THEORY-tmptfh4j
 promote_when: >-
@@ -22,7 +22,15 @@ statement: >-
   abusing both to claw the value back for itself, each stage made possible
   by the lock-in the one before it built; how far it can go is set by the
   cost of leaving, so lowering that cost is the remedy
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 tags:
 - society-and-governance
 date: '2026-10-05'
@@ -38,7 +46,6 @@ summary: >-
 corroborates:
 - CLAIM-060
 ---
-<!-- inactive-ok-file: THEORY-470 — Proposed; cited in the note of 2026-11-12 from the exchange of 2026-11-11 -->
 <!-- inactive-ok-file: LIT-753 — Unavailable; cited for context or as the source of this reading, nothing here rests on its being settled -->
 
 # THEORY-150: Platforms decay in three stages

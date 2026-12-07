@@ -72,6 +72,6 @@ The owner asked whether psilocybin's "everything is meaningful" is also apophany
 
 ## Note of 2026-11-27: the felt quality of insight
 
-<!-- inactive-ok-block: CLAIM-1374 CLAIM-1354 — new; filed in answer to part 3 -->
+<!-- inactive-ok-block: CLAIM-1354 — new; filed in answer to part 3 -->
 
 At the owner's word ("double click on the felt quality of insight"), two claims answer part 3. [CLAIM-1374](../claims.d/CLAIM-1374.md): the aha is a rise in inferred precision credited to the content ([THEORY-662](../theory.d/THEORY-662.md)). It is a valid cue when the rise comes from fit, and misleading when precision rises from a change of state, from closure on an unfinished form, or from fluency supplied by a partner, so the three states feel alike. [CLAIM-1354](../claims.d/CLAIM-1354.md): mathematics separates illumination from verification, and a mathematical delusion is illumination with verification refused or counterfeited. The reading is [LEAD-301](../leads.d/LEAD-301.md).

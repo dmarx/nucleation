@@ -47,7 +47,6 @@ summary: >-
   contingency, not one number. The wording is A's; adopting it is the
   owner's call.
 ---
-<!-- inactive-ok-file: CASE-198 — Proposed or new; entries of 2026-11-05 from the pasted synthesis on constraint architectures, cited as open -->
 
 # TERM-115: scenario-conditioned readiness
 
@@ -107,5 +106,4 @@ ready is fixed only by the deadline. The condition is the assistant's
 
 ## Note of 2026-11-23: indexed by query and budget, from "Explain First Contact RL"
 
-<!-- inactive-ok-block: CLAIM-1012 CLAIM-1003 CLAIM-1032 — Proposed, filed from A50 of the exchange "Explain First Contact RL" on 2026-11-23 -->
 A50 §1 of the exchange "Explain First Contact RL" (ChatGPT, 2026-11-23) writes R_S(q; H, B), the probability that "an acceptable answer to q is realized by H within budget B" under the organization's actual policy, and calls it "a demand-relative extension" of this term: the contingency becomes a practical query, and a budget is added ([CLAIM-1012](../claims.d/CLAIM-1012.md)). Its §8 takes the superlevel set 𝓔(S) = {(q, H, B): R_S(q; H, B) ≥ 1 − η_q} as the organization's answer frontier, beside the inquiry frontier of [TERM-092](TERM-092.md) ([CLAIM-1003](../claims.d/CLAIM-1003.md)). The assistant's analysis of A50's interrogation game ([CLAIM-1032](../claims.d/CLAIM-1032.md)) finds that its strategic content is this term's setting, preparation chosen before the contingency is known. The term is unchanged.

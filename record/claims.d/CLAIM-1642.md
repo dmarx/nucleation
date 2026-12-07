@@ -51,7 +51,7 @@ summary: >-
   adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-1520 CLAIM-1608 — Proposed; the other half and the adverse twin this claim is set between -->
+<!-- inactive-ok-file: CLAIM-1520 — Proposed; the other half and the adverse twin this claim is set between -->
 
 # CLAIM-1642: Helping to specify a request can be part of the service
 

@@ -1,6 +1,6 @@
 ---
 number: 1853
-status: Proposed
+status: Active
 formerly:
 - THEORY-tmpoxssh
 title: 'False needs let administration contain change'
@@ -11,7 +11,16 @@ statement: >-
   comfortable administration in which technology rather than terror
   integrates people, the apparatus's apparent impersonality veils the
   interests that organize it, and its administrators are enclosed by it too
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    13". It is a premise of entries a manuscript's argument works in, and
+    the review of the premises found nothing on the record against holding
+    it.
 source:
 - LIT-2560
 bounds:
@@ -45,7 +54,7 @@ summary: >-
   2), and corroborates [CLAIM-677](../claims.d/CLAIM-677.md)'s mechanism while arguing against
   its measure ([ARG-108](../arguments.d/ARG-108.md)).
 ---
-<!-- inactive-ok-file: ARG-108 ARG-109 CLAIM-677 CLAIM-682 — filed from the exchange "Analyze technological civilization trap" or its readings of 2026-11-13, Proposed -->
+<!-- inactive-ok-file: ARG-108 ARG-109 — filed from the exchange "Analyze technological civilization trap" or its readings of 2026-11-13, Proposed -->
 <!-- inactive-ok-file: QUESTION-057 — Deferred; the set-aside authenticity line, cited for the bearing this reading gives it -->
 
 # THEORY-1853: False needs let administration contain change

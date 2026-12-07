@@ -27,7 +27,6 @@ summary: >-
   Ahmed (2021), skimmed in [NOTE-1901](../notes.d/NOTE-1901.md) (the Introduction). Complaint as a phenomenology of the institution; procedures that reproduce what they address and are turned against complainants.
 ---
 <!-- inactive-ok-file: NOTE-1901 — filed from the exchange "About Plantation Paradise" (2026-11-12), Skimmed -->
-<!-- inactive-ok-file: CLAIM-619 — Proposed; cited as on the record -->
 
 # THEORY-1824: Complaint procedures can turn on complainants
 

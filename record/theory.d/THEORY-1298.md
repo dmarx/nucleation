@@ -52,7 +52,7 @@ bears_on:
 - QUESTION-367
 ---
 <!-- inactive-ok-file: THEORY-1300 — Proposed; companion reading, cited as open -->
-<!-- inactive-ok-file: CLAIM-355 CLAIM-156 — Proposed; claims this one bears on, cited as open -->
+<!-- inactive-ok-file: CLAIM-156 — Proposed; claims this one bears on, cited as open -->
 
 # THEORY-1298: Self-model claims control's return as one's act
 

@@ -57,7 +57,7 @@ summary: >-
   Proposed under ADR-179 while a premise was Proposed; Active once the
   owner promoted it on 2026-12-07.
 ---
-<!-- inactive-ok-file: TERM-259 CLAIM-722 — Proposed; the two halves' claims and the remedy term -->
+<!-- inactive-ok-file: TERM-259 — Proposed; the two halves' claims and the remedy term -->
 
 # CLAIM-1945: Dependence can raise an organization's responsibilities to its constituents while lowering their power to hold it to them
 

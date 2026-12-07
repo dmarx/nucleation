@@ -84,7 +84,6 @@ capture or regress.
 
 ## Note of 2026-10-26: the owner's employees as sub-perspectives
 
-<!-- inactive-ok-file: CASE-166 — Proposed; the claim and term the note sets the owner's wording against, and the reported study, cited as open -->
 
 The owner, at T18 of the exchange "Experimental Infrastructure Review":
 "maybe employees are "pre-perspectives" or sub-perspectives, which can

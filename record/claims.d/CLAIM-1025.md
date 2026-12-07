@@ -66,7 +66,7 @@ history:
     2026-11-25 promoted. ADR-057: it rests on CLAIM-1114, CLAIM-1084 and CLAIM-1157, all Active (CLAIM-1157 promoted just before it); it uses TERM-092, Active; no objection targets it; and
     nothing meets its defeated_if.
 ---
-<!-- inactive-ok-file: CLAIM-1004 TERM-167 TERM-159 — Proposed; the construction this rests on, A's claim, the owner's conjecture, the viability kernel, and the joint relation and terms filed beside it -->
+<!-- inactive-ok-file: TERM-167 TERM-159 — Proposed; the construction this rests on, A's claim, the owner's conjecture, the viability kernel, and the joint relation and terms filed beside it -->
 
 # CLAIM-1025: Joint frontier lies between two bounds
 

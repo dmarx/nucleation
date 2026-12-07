@@ -25,7 +25,7 @@ summary: >-
   obligation. The wording is the assistant's (Claude, in this session);
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-739 CLAIM-682 CLAIM-959 CLAIM-960 CASE-256 — Proposed; the entries that hold the two grounds only as grounds of answerability or conditions of domination, the held alternatives on membership and vulnerability, and the matched pair a test would follow -->
+<!-- inactive-ok-file: CLAIM-959 CLAIM-960 — Proposed; the entries that hold the two grounds only as grounds of answerability or conditions of domination, the held alternatives on membership and vulnerability, and the matched pair a test would follow -->
 
 # QUESTION-532: Do entrusted authority, or control over the essential conditions of another's participation, ground obligations to those affected in their own right, beyond those their vulnerability, interests and rights ground?
 

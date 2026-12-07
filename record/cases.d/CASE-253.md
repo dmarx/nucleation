@@ -1,6 +1,6 @@
 ---
 number: 253
-status: Proposed
+status: Active
 formerly:
 - CASE-tmppm4do
 title: 'Governed schema adaptation'
@@ -9,7 +9,7 @@ statement: >-
   whose grammar may or may not be adequate, under fixed or modifiable
   schemas crossed with informal or explicit change governance, scored on
   semantic correction without regressions
-version: 2
+version: 3
 history:
 - version: 1
   date: '2026-11-12'
@@ -21,6 +21,13 @@ history:
     prediction from CLAIM-667: the study now names a secondary estimand
     for it, CLAIM-665, on the tasks where no schema change is warranted,
     reported apart from the interaction. The arms are unchanged.
+- version: 3
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 standing: stipulated
 kind: proposed-study
 tags:
@@ -52,7 +59,6 @@ summary: >-
   This entry gathers them. Not run; the stipulated part is the design. The
   design is A's; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-667 CLAIM-665 — filed from the same exchange, Proposed; the claims its interaction and its secondary estimand would test -->
 <!-- inactive-ok-file: THEORY-1728 THEORY-1730 THEORY-1755 THEORY-1756 THEORY-1762 THEORY-1766 THEORY-1786 THEORY-1790 THEORY-1792 THEORY-1807 — filed from the exchange "luria experiment design", Proposed or Deferred; cited as filed alongside this entry -->
 
 # CASE-253: Governed schema adaptation

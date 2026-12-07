@@ -74,7 +74,6 @@ summary: >-
   model is the assistant's and its rates are invented. The wording is the
   assistant's (Claude, in this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CASE-200 TERM-110 — Proposed or new; CASE-200's carry-over rule is run as filed, the claim is filed with this study, and TERM-110 is cited as CLAIM-577 cites it -->
 
 # CASE-315: Readiness simulator: spend-matching, carry-over
 

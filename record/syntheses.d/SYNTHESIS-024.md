@@ -67,7 +67,7 @@ integrates:
 - QUESTION-404
 - CLAIM-679
 ---
-<!-- inactive-ok-file: CASE-198 CASE-200 CASE-201 CASE-205 CASE-209 CASE-210 CASE-211 CASE-215 TERM-107 TERM-110 TERM-112 — Proposed; components and citations, with their standing -->
+<!-- inactive-ok-file: CASE-201 CASE-205 CASE-215 TERM-112 — Proposed; components and citations, with their standing -->
 
 # SYNTHESIS-024: Transitions need a peak resource budgets miss
 

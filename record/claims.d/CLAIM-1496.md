@@ -58,7 +58,7 @@ summary: >-
 complements:
 - CLAIM-1566
 ---
-<!-- inactive-ok-file: CLAIM-445 CLAIM-1499 CLAIM-1398 CLAIM-1506 CLAIM-1512 — Proposed, Deferred or new; held and new entries cited from the exchange "Explain Questions Answer Game" -->
+<!-- inactive-ok-file: CLAIM-1499 CLAIM-1398 CLAIM-1506 CLAIM-1512 — Proposed, Deferred or new; held and new entries cited from the exchange "Explain Questions Answer Game" -->
 
 # CLAIM-1496: An addictive regime's maintenance can be distributed across person, feed and institution
 

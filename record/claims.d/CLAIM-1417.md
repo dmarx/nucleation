@@ -41,7 +41,6 @@ summary: >-
   orders them only per observer as well. The wording is the assistant's
   (Claude, in this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1450 — Proposed, Open or new; the claims it rests on and the lead -->
 
 # CLAIM-1417: The expertise reversal effect is a legibility ordering that holds only per observer
 

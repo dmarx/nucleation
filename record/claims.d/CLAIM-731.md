@@ -79,10 +79,8 @@ works:
 - governance-of-becoming
 - organizational-origins-of-misalignment
 ---
-<!-- inactive-ok-file: CLAIM-706 — Proposed or Open; filed from the first share of the same exchange (PR 510) -->
 <!-- inactive-ok-file: CLAIM-710 — Proposed or Open; filed from the first share of the same exchange (PR 510) and reconciled with this filing on 2026-11-18 -->
-<!-- inactive-ok-file: CASE-285 — filed from the exchange "Assess Depp Heard Abuse" on 2026-11-17 -->
-<!-- inactive-ok-file: TERM-124 CLAIM-669 — Proposed; the record's term for domination and a neighbouring claim -->
+<!-- inactive-ok-file: TERM-124 — Proposed; the record's term for domination and a neighbouring claim -->
 
 # CLAIM-731: Friction moves from power to contestation
 
@@ -173,7 +171,6 @@ A parallel in consumer design, not evidence ([LIT-3136](../literature.d/LIT-3136
 
 A52 §6 of the exchange "Explain First Contact RL" (ChatGPT, 2026-11-23), in answer to [QUESTION-520](../questions.d/QUESTION-520.md), reaches this claim from the side of inquiry: "the querying side may also seek to exhaust the respondent's limited time. An audit, appeal, or investigation can impose substantial response costs", and "powerful respondents can make querying prohibitively expensive by withholding evidence, complicating standards, or raising the costs of obtaining meaningful review", so "the allocation of inquiry costs is itself a dimension of power. **Who must spend time to make a demand legible, and who must spend time to answer it, are institutional design choices.**" That is this claim with contestation read as a query and its friction as the cost of asking; A52 adds the direction this claim does not state, that a challenger can also impose costs on an institution. A52 also sorts repeated queries as extractive, productive or transformative of the respondent's resources, a passing taxonomy left here. [TERM-085](../terms.d/TERM-085.md)'s practical contestability is the other held entry it uses. No new entry; no status change.
 
-<!-- inactive-ok-file: CLAIM-1317 CLAIM-1319 — Proposed; filed or cited in the note of 2026-11-24 from the exchange 'Memes, Contracts, and Systemic Normativity', cited with their standing -->
 
 ## Note of 2026-11-24: the exchange 'Memes, Contracts, and Systemic Normativity', A30 and A32, applied to contracts
 

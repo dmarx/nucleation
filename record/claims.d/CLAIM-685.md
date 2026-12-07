@@ -1,6 +1,6 @@
 ---
 number: 685
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmpu2cwc
 title: 'Self-revision beats monitoring when standards fail'
@@ -11,7 +11,7 @@ statement: >-
   standards, where the inherited standards are inadequate to the problems
   met, and not on routine work, where the added governance costs without
   benefit
-version: 4
+version: 5
 history:
 - version: 2
   date: '2026-11-15'
@@ -37,6 +37,15 @@ history:
     #918): carries self-correction as well, as proposed in the black-
     sheep sections of the line summaries, rechecked and checked against
     ADR-085. No other change.
+- version: 5
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it. Its
+    untested defeater is carried by LEAD-129, at the owner's ruling:
+    "promote them and move the untested defeaters into LEADs".
 role: thesis
 warrant: empirical
 defeated_if: >-
@@ -83,8 +92,8 @@ works:
 - governance-of-possibility
 - from-obstruction-to-reorganization
 ---
-<!-- inactive-ok-file: THEORY-1841 THEORY-1851 THEORY-1855 — filed from the exchange "Analyze technological civilization trap" or its readings of 2026-11-13, Proposed -->
-<!-- inactive-ok-file: CLAIM-667 CLAIM-665 CLAIM-624 CLAIM-511 — Proposed; the record's nearest claims, cited with their standing -->
+<!-- inactive-ok-file: THEORY-1841 THEORY-1855 — filed from the exchange "Analyze technological civilization trap" or its readings of 2026-11-13, Proposed -->
+<!-- inactive-ok-file: CLAIM-624 CLAIM-511 — Proposed; the record's nearest claims, cited with their standing -->
 
 # CLAIM-685: Self-revision beats monitoring when standards fail
 

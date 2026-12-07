@@ -29,7 +29,6 @@ summary: >-
   response, and the stages have no operational boundaries.
 ---
 <!-- inactive-ok-file: THEORY-130 — Proposed; filed from this batch, named as the theory this reading supports -->
-<!-- inactive-ok-file: THEORY-058 — Proposed; named for a parallel in vocabulary, with no relation claimed -->
 
 # NOTE-556: Defining Coral Bleaching as a Microbial Dysbiosis within the Coral Holobiont
 

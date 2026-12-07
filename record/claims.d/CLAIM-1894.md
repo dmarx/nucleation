@@ -44,7 +44,6 @@ summary: >-
   the owner's.
 ---
 
-<!-- inactive-ok-file: CLAIM-1252 — Proposed; the premise A invokes and the record's neighbours, cited as open -->
 
 # CLAIM-1894: Display advertising ignores the creator's standing over which advertisers they platform
 

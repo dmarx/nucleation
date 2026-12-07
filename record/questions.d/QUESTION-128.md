@@ -139,7 +139,7 @@ derivation." The relational form of the judgments at every rung is
 
 ## Note of 2026-11-12: the designer's norm in the alarm cases, from "Meaning Transmission Explained"
 
-<!-- inactive-ok-block: CASE-243 CASE-240 CLAIM-649 — filed from the same exchange, Proposed -->
+<!-- inactive-ok-block: CASE-240 CLAIM-649 — filed from the same exchange, Proposed -->
 <!-- inactive-ok-block: THEORY-217 — Proposed; readings cited with their standing -->
 The owner's smoke detector ([CASE-243](../cases.d/CASE-243.md)) and debugging test
 ([CASE-240](../cases.d/CASE-240.md)), from the exchange "Meaning Transmission Explained" (https://chatgpt.com/share/6af517f7-cb48-83ea-8395-df7d52333dc7, 2026-11-07), are the
@@ -165,7 +165,7 @@ nothing on this question. The question stays Open.
 
 ## Note of 2026-11-12: a study of endogenous revision, at the review of [#483](https://github.com/dmarx/nucleation/issues/483)
 
-<!-- inactive-ok-block: CASE-241 CASE-239 THEORY-1646 — filed in this pull request, Proposed -->
+<!-- inactive-ok-block: CASE-241 THEORY-1646 — filed in this pull request, Proposed -->
 The review of [#483](https://github.com/dmarx/nucleation/issues/483) the owner relayed on 2026-11-12 found that the two-profile forager ([CASE-241](../cases.d/CASE-241.md))
 "compares two criteria, not endogenous norm formation", and asked for a
 forager whose criterion of failure is revisable. The proposed study is
@@ -205,7 +205,7 @@ relationships have moral authority". The question is unchanged.
 
 ## Note of 2026-11-22: Millikan and the SEP survey, read
 
-<!-- inactive-ok-block: THEORY-2234 THEORY-2235 — Proposed; readings and objection filed for LEAD-018, and the claim the objection is to -->
+<!-- inactive-ok-block: THEORY-2235 — Proposed; readings and objection filed for LEAD-018, and the claim the objection is to -->
 The selection-based route to the third rung, representational norms,
 is now read: Millikan's biosemantics ([THEORY-2234](../theory.d/THEORY-2234.md)) and the SEP
 survey of teleological theories of content ([THEORY-2235](../theory.d/THEORY-2235.md)), both now
@@ -262,7 +262,7 @@ Open.
 
 ## Note of 2026-11-22: the forager run, [LEAD-177](../leads.d/LEAD-177.md)
 
-<!-- inactive-ok-block: CLAIM-1141 CLAIM-1110 CASE-239 — new or Proposed; the run of CASE-239, the design itself, and the claims drawn from it -->
+<!-- inactive-ok-block: CLAIM-1141 CLAIM-1110 — new or Proposed; the run of CASE-239, the design itself, and the claims drawn from it -->
 [CASE-239](../cases.d/CASE-239.md)'s forager was run as [CASE-421](../cases.d/CASE-421.md). A learner that forms its
 warnings from its own energy account, with no feature-to-failure mapping
 supplied, revised which features count where a change needed it
@@ -292,7 +292,6 @@ organizational-normativity line is for the owner.
 
 ## Note of 2026-11-24: the exchange 'Memes, Contracts, and Systemic Normativity', A22–A24
 
-<!-- inactive-ok-file: CLAIM-1279 CLAIM-1284 CLAIM-1316 CLAIM-1217 CASE-239 — new, or Proposed; filed from U18 and A22–A24 of the exchange on 2026-11-24, and the forager study A22 names -->
 
 A22, A23 and A24 (ChatGPT, 2026-11-24) cite this question three times and
 keep it open each time; the filing adds four claims that bear on it.

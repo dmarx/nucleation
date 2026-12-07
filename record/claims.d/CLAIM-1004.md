@@ -1,6 +1,6 @@
 ---
 number: 1004
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmp1m3ba
 title: 'Persisted perspectives as nucleation sites'
@@ -8,7 +8,15 @@ statement: >-
   Parallel processing may complicate the joint boundary of inquiry and
   response, and persisted alternative perspectives may serve as conceptual
   nucleation sites for pursuing inquiry in depth in parallel
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -40,7 +48,7 @@ summary: >-
   pursuit?" A54 develops it ([CLAIM-1148](CLAIM-1148.md), [CLAIM-1002](CLAIM-1002.md),
   [CLAIM-1177](CLAIM-1177.md)). Filed in the owner's voice.
 ---
-<!-- inactive-ok-file: CLAIM-1148 CLAIM-1002 CLAIM-1177 CLAIM-185 CLAIM-182 CLAIM-1001 — Proposed; A's development, the gap fill, and the held claims the conjecture is read against -->
+<!-- inactive-ok-file: CLAIM-1001 — Proposed; A's development, the gap fill, and the held claims the conjecture is read against -->
 
 # CLAIM-1004: Persisted perspectives as nucleation sites
 
@@ -94,4 +102,3 @@ main, could not see this entry, which is on staging. Bearing: the same
 figure in another setting; no change. The wording of this note is the
 assistant's (Claude, in this session); adopting it is the owner's call.
 
-<!-- inactive-ok-file: CLAIM-1218 CLAIM-1227 CLAIM-1278 CLAIM-1285 — Proposed or Deferred; cited in the note of 2026-11-24 from the exchange 'Memes, Contracts, and Systemic Normativity' (A1–A6), whatever its standing -->

@@ -1,6 +1,6 @@
 ---
 number: 1356
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmp3ao8j
 title: 'Closing a possibility can foreclose a valuing'
@@ -13,7 +13,15 @@ statement: >-
   them, and an arrangement can deliver what people now want, with high
   reported satisfaction, while narrowing the environments in which they
   could come to want otherwise
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". It is a premise of entries a manuscript's argument works in, and
+    the review found nothing on the record against holding it.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -50,7 +58,7 @@ summary: >-
   formation of valuing. The wording is A's; adopting it is the owner's
   call.
 ---
-<!-- inactive-ok-file: CLAIM-1036 CLAIM-1173 CLAIM-680 LIT-3290 — Deferred, Proposed; filed, registered or cited in the filing of 2026-11-26 from the exchange "Alignment consequences brainstorm" -->
+<!-- inactive-ok-file: CLAIM-1036 CLAIM-680 LIT-3290 — Deferred, Proposed; filed, registered or cited in the filing of 2026-11-26 from the exchange "Alignment consequences brainstorm" -->
 
 # CLAIM-1356: Closing a possibility can foreclose a valuing
 

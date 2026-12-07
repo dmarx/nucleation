@@ -1,6 +1,6 @@
 ---
 number: 782
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmpz7t76
 title: 'Slowing vs anchoring turns on drift''s clock'
@@ -10,7 +10,17 @@ statement: >-
   per unit of time: if per restatement, an idea never coded drifts through
   every restatement it gets at any pace, and only anchoring bounds it; if
   per unit of time, slowing can reduce it, and the rival can hold
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, or it is a premise of
+    entries that are, and the review found nothing on the record against
+    holding it. Held back until the questions its premises answer were set
+    Answered, in the same change.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -40,7 +50,7 @@ summary: >-
   wording is the assistant's (Claude, in this session); adopting it is
   the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-777 CLAIM-773 CLAIM-186 CLAIM-191 — Proposed; the claims this rests on -->
+<!-- inactive-ok-file: CLAIM-191 — Proposed; the claims this rests on -->
 
 # CLAIM-782: Slowing vs anchoring turns on drift's clock
 

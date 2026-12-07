@@ -51,7 +51,6 @@ summary: >-
   connect; the assistant's fill there says how. The owner's wording;
   stated as a thesis here, adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: TERM-134 — Proposed; the term this extends and the entries filed with it on 2026-11-22 -->
 
 # CLAIM-1112: A self can be a continuous mess
 

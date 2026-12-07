@@ -1,6 +1,6 @@
 ---
 number: 168
-status: Proposed
+status: Active
 formerly:
 - CASE-tmpa087v
 title: 'Monocercomonoides'
@@ -10,7 +10,7 @@ statement: >-
   assembly taken over by a bacterial-type SUF system that its relatives
   share and its glycine cleavage system lost, and kept canonical eukaryotic
   complexity
-version: 4
+version: 5
 history:
 - version: 2
   date: '2026-10-27'
@@ -26,6 +26,13 @@ history:
   date: '2026-11-22'
   note: >-
     Note of 2026-11-22 added for LEAD-138: LIT-1567 read; its four facts hold, with refinements. No other change.
+- version: 5
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 standing: documented
 kind: specimen
 tags:

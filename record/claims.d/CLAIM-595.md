@@ -70,7 +70,7 @@ complements:
 - CLAIM-601
 ---
 <!-- inactive-ok-file: CASE-218 — Proposed or new; cited from the note on A's predictions -->
-<!-- inactive-ok-file: CLAIM-184 CLAIM-185 — Proposed, Skimmed or new; entries cited as open -->
+<!-- inactive-ok-file: CLAIM-184 — Proposed, Skimmed or new; entries cited as open -->
 
 # CLAIM-595: Residence and committor vary independently
 

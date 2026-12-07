@@ -1,6 +1,6 @@
 ---
 number: 791
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmpj5aiv
 title: 'No vocabulary term changed meaning in place'
@@ -10,7 +10,7 @@ statement: >-
   entries had to move, by removal or split; the audit found no term whose
   meaning changed in place, so it does not test whether entries follow a
   change of meaning alone
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-11-21'
@@ -34,6 +34,13 @@ history:
     meaning changed: the redefinition of anthology-candidate reached none
     of its 237 entries, so the record traces its grammar's changes where
     entries move and not where only a meaning does".
+- version: 3
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 role: thesis
 warrant: empirical
 defeated_if: >-

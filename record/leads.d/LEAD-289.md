@@ -52,7 +52,7 @@ summary: >-
   the checks and the corrected design are the assistant's (Claude, in this
   session), and adopting them is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-184 CLAIM-1440 — Proposed, or cited for what it holds; the hypothesis this lead serves and the limit on what a trace can decide, cited on 2026-11-26 -->
+<!-- inactive-ok-file: CLAIM-184 — Proposed, or cited for what it holds; the hypothesis this lead serves and the limit on what a trace can decide, cited on 2026-11-26 -->
 
 # LEAD-289: Prototype mark-and-review collection with luria patterns and a view: trace the closure of declared working roots, list the material outside it for review without deleting anything, and compare that set with the material history shows to be inactive
 

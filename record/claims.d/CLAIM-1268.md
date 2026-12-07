@@ -1,9 +1,9 @@
 ---
 number: 1268
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmpefeb7
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-11-26'
@@ -11,6 +11,13 @@ history:
     Dated note of 2026-11-26 from the exchange "Alignment consequences
     brainstorm" (ChatGPT, 2026-11-26): A6 §2's attention-economy form of the
     mechanism; Chaney et al. registered unread. No other change.
+- version: 3
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -60,7 +67,7 @@ summary: >-
   adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-619 CLAIM-445 CLAIM-700 LIT-3261 — Proposed or Deferred; the owner's thesis, the held neighbours and Penney, unread -->
+<!-- inactive-ok-file: LIT-3261 — Proposed or Deferred; the owner's thesis, the held neighbours and Penney, unread -->
 
 # CLAIM-1268: Monitoring can produce the conformity it records
 

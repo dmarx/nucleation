@@ -1,6 +1,6 @@
 ---
 number: 141
-status: Proposed
+status: Active
 formerly:
 - TERM-tmpxml4k
 title: 'predictive information'
@@ -8,7 +8,7 @@ statement: >-
   predictive information, or excess entropy, of a process: the mutual
   information between a block of its past and the adjoining block of its
   future, read as a function of block length
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-11-22'
@@ -23,6 +23,13 @@ history:
     process's structure, which the exchange's use of the work overstated.
     The sentences calling the work unread are replaced. The title and the
     status are unchanged.
+- version: 3
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". It is a premise of entries a manuscript's argument works in, and
+    the review found nothing on the record against holding it.
 tags:
 - information-theory
 - probabilistic-modeling
@@ -56,8 +63,7 @@ summary: >-
   the owner's call.
 ---
 <!-- inactive-ok-file: THEORY-2200 — Proposed or new; the reading of Crutchfield and Feldman, 2026-11-22 -->
-<!-- inactive-ok-file: CLAIM-849 — filed with this term from the same exchange, Proposed -->
-<!-- inactive-ok-file: ARG-152 CLAIM-805 THEORY-2151 — Proposed or Rejected entries filed on 2026-11-21 from the exchange "Rich Get Richer Power Laws" and from the readings of its works, or Deferred works not yet read -->
+<!-- inactive-ok-file: ARG-152 CLAIM-805 — Proposed or Rejected entries filed on 2026-11-21 from the exchange "Rich Get Richer Power Laws" and from the readings of its works, or Deferred works not yet read -->
 
 # TERM-141: predictive information
 

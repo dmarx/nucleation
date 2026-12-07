@@ -1,6 +1,6 @@
 ---
 number: 2170
-status: Proposed
+status: Active
 formerly:
 - THEORY-tmpcij35
 title: 'One update step leaves a spiked weight bulk'
@@ -17,7 +17,15 @@ promote_when: >-
   the rank-one spike approximation of Lemma 3.1 and the deterministic
   equivalent of Theorem 4.6, and that the bulk spectrum and test error it
   gives match simulation as in Figures 1 and 2.
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". It is a premise of entries a manuscript's argument works in, and
+    the review found nothing on the record against holding it.
 tags:
 - learning-theory
 - representation-learning
@@ -32,7 +40,7 @@ summary: >-
   [CLAIM-799](../claims.d/CLAIM-799.md)'s narrow point that the spiked picture of learned features is
   a theorem, and qualifies it ([ARG-166](../arguments.d/ARG-166.md)).
 ---
-<!-- inactive-ok-file: CLAIM-799 ARG-166 — Proposed or new; the claim this reading bears on and the argument for its support -->
+<!-- inactive-ok-file: ARG-166 — Proposed or new; the claim this reading bears on and the argument for its support -->
 
 # THEORY-2170: One update step leaves a spiked weight bulk
 

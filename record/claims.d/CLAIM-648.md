@@ -111,7 +111,7 @@ has the same structure inside a self-maintaining system:
 
 ## Note of 2026-11-22: Millikan and the SEP survey, read
 
-<!-- inactive-ok-block: THEORY-2234 THEORY-2235 CLAIM-920 CASE-239 — Proposed; readings and the objection filed for LEAD-018, and the proposed study this claim does not yet cite -->
+<!-- inactive-ok-block: THEORY-2235 CLAIM-920 — Proposed; readings and the objection filed for LEAD-018, and the proposed study this claim does not yet cite -->
 For [LEAD-018](../leads.d/LEAD-018.md) the record read the selection-based alternative to this
 claim's organizational route: Millikan's biosemantics ([THEORY-2234](../theory.d/THEORY-2234.md))
 and the SEP survey ([THEORY-2235](../theory.d/THEORY-2235.md)). It conflicts with this claim, and
@@ -128,7 +128,7 @@ system with no history. The status is unchanged.
 
 ## Note of 2026-11-22: the learner of [CASE-239](../cases.d/CASE-239.md), run
 
-<!-- inactive-ok-block: CLAIM-1110 CLAIM-1141 CASE-239 — new or Proposed; the design, its run and the two readings of its control -->
+<!-- inactive-ok-block: CLAIM-1110 CLAIM-1141 — new or Proposed; the design, its run and the two readings of its control -->
 The learner [CASE-239](../cases.d/CASE-239.md) proposed was run ([CASE-421](../cases.d/CASE-421.md)). Its warnings were set
 by its own energy account, with upkeep and dissolution the modeller's, and
 were stabilized by its own past upkeep through learning, the history the

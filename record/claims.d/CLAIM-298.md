@@ -139,7 +139,6 @@ standing.
 
 ## Note of 2026-11-24: the exchange 'Memes, Contracts, and Systemic Normativity', A11
 
-<!-- inactive-ok-file: CLAIM-1272 — Proposed; filed from the exchange of 2026-11-24 -->
 
 A11 §8 reads the framing effect as this claim reads a frame: "framing may
 alter the activated evaluative regime, not simply distort an otherwise

@@ -38,7 +38,6 @@ summary: >-
   after the turns on susceptibility, in-context learning and thinking
   tokens. The wording is A's; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1371 — Proposed, Rejected or new; entries this filing cites as open -->
 
 # CLAIM-1778: Influence on a person comes in three orders, on what they do, on which influences become effective, and on how their susceptibility develops, and education differs from indoctrination by whether it develops the capacity to contest what it installs
 

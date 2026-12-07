@@ -32,7 +32,6 @@ advances:
 summary: >-
   Named in [CLAIM-445](../claims.d/CLAIM-445.md). Filed by the backlog audit of 2026-11-19.
 ---
-<!-- inactive-ok-file: CLAIM-445 — Proposed; cited in the backlog audit of 2026-11-19 -->
 
 # LEAD-151: Test whether protective authority declines when an independently measured threat declines, in documented emergency regimes
 

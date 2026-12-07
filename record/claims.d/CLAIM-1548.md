@@ -1,6 +1,6 @@
 ---
 number: 1548
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmpddker
 title: 'Constitutive, affective and normative integration of a part into a whole come apart'
@@ -13,7 +13,15 @@ statement: >-
   may do; in particular what is owed to a part does not depend on whether
   the whole has come to care for it, so a whole cannot shed an obligation by
   failing to develop concern for those it is owed to
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -59,9 +67,8 @@ summary: >-
   is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-1252 — Proposed or new; cited in the note of 2026-12-06 -->
 
-<!-- inactive-ok-file: CASE-436 CLAIM-1322 CLAIM-1326 CLAIM-959 CLAIM-960 CLAIM-1552 — Proposed, Deferred, Unfetched or new; filed or cited in the filing of 2026-11-28 from the exchange "Hyper Palatable Foods Explained" -->
+<!-- inactive-ok-file: CASE-436 CLAIM-1322 CLAIM-959 CLAIM-960 — Proposed, Deferred, Unfetched or new; filed or cited in the filing of 2026-11-28 from the exchange "Hyper Palatable Foods Explained" -->
 
 # CLAIM-1548: Constitutive, affective and normative integration of a part into a whole come apart
 

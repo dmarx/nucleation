@@ -1,6 +1,6 @@
 ---
 number: 366
-status: Proposed
+status: Active
 formerly:
 - CASE-tmpn19tk
 title: 'Three-perspective agenda model'
@@ -13,7 +13,15 @@ statement: >-
   share of coherent records from one to nil while recorded conflict rises
   from nil to its maximum, so the recorded outcome and the potential read
   off it are a function of admission, not of preference
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 standing: documented
 kind: executed-study
 tags:
@@ -31,7 +39,6 @@ variant_of:
 bears_on:
 - QUESTION-269
 ---
-<!-- inactive-ok-file: CASE-221 — Proposed; the hand construction of the smallest case this study generalizes -->
 <!-- inactive-ok-file: CLAIM-440 — Proposed; the valence claim whose part 3 this study bears on, cited in prose -->
 
 # CASE-366: Three-perspective agenda model

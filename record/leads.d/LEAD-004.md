@@ -32,7 +32,6 @@ summary: >-
   the test of the inquiry frontier moving apart from the operational one.
 ---
 <!-- inactive-ok-file: TERM-233 — Proposed, Rejected or new; entries this filing cites as open -->
-<!-- inactive-ok-file: CLAIM-754 — Proposed or newly filed; cited in this filing of 2026-11-19 -->
 
 # LEAD-004: Test whether acquired organization changes which probes a learner can afford or chooses to make: random, uncertainty, information-gain, expected-free-energy and cost-aware probe selection after the environment changes, with a forced-probe condition separating inquiry failure from inference failure
 

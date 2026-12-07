@@ -51,7 +51,6 @@ summary: >-
   the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-1087 — Proposed; the model this extends, and the claim on a wrong anchor -->
 
 # CLAIM-1050: Weak anchoring shows compliance before adequacy
 

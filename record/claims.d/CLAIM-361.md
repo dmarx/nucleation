@@ -85,7 +85,6 @@ works:
 - organizational-origins-of-misalignment
 ---
 
-<!-- inactive-ok-file: CLAIM-787 THEORY-2147 — Proposed; the dated note of 2026-11-21 -->
 <!-- inactive-ok-file: THEORY-232 — Proposed; Watson's comparison, cited as the half of the principle that is his and as corroboration, not leaned on -->
 
 # CLAIM-361: Judge relief against fixed original demands

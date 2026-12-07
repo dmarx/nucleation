@@ -1,6 +1,6 @@
 ---
 number: 758
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmp8ljvp
 title: 'Overconsolidation, a generalization of overfitting'
@@ -14,7 +14,7 @@ statement: >-
   overfitting to a data distribution, nor task-level overfitting within a
   training task distribution, and it is a failure only relative to that
   family and horizon
-version: 5
+version: 6
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -61,6 +61,13 @@ history:
     whose first line is realizability, so it takes part in that line's
     argument. Applied in the ADR-085 sweep of 2026-12-02, which brought
     the record into line with the rule. No other change.
+- version: 6
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 tags:
 - learning-theory
 - representation-learning
@@ -105,9 +112,9 @@ works:
 - from-obstruction-to-reorganization
 - organizational-origins-of-misalignment
 ---
-<!-- inactive-ok-file: ADR-144 CLAIM-1639 CLAIM-1822 TERM-164 — Proposed, Rejected or new; entries this filing cites as open -->
-<!-- inactive-ok-file: THEORY-2006 THEORY-2015 THEORY-2019 THEORY-2025 THEORY-2027 THEORY-2034 THEORY-2053 THEORY-2056 — Proposed; cited in this filing of 2026-11-19 -->
-<!-- inactive-ok-file: CASE-294 CLAIM-695 CLAIM-754 THEORY-1353 — Proposed; cited in this filing of 2026-11-19 -->
+<!-- inactive-ok-file: ADR-144 CLAIM-1822 TERM-164 — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- inactive-ok-file: THEORY-2019 THEORY-2034 — Proposed; cited in this filing of 2026-11-19 -->
+<!-- inactive-ok-file: THEORY-1353 — Proposed; cited in this filing of 2026-11-19 -->
 
 # CLAIM-758: Overconsolidation, a generalization of overfitting
 
@@ -276,7 +283,7 @@ colleagues ([THEORY-2092](../theory.d/THEORY-2092.md)) qualify: longer training 
 raise later cost there. No time course of stabilization in any of them.
 
 ## Note of 2026-11-19: Kuhn, read
-<!-- inactive-ok-file: THEORY-2094 THEORY-2096 — Proposed or newly filed; cited from the readings of 2026-11-19 -->
+<!-- inactive-ok-file: THEORY-2094 — Proposed or newly filed; cited from the readings of 2026-11-19 -->
 
 Kuhn qualifies this claim. Structure ([THEORY-2094](../theory.d/THEORY-2094.md)) describes the
 pattern, training "almost perfectly equipped" for puzzles and resistant to

@@ -55,7 +55,7 @@ summary: >-
   on which a distinction comes into being ([QUESTION-281](../questions.d/QUESTION-281.md)). The assistant's
   qualification is [CLAIM-1298](CLAIM-1298.md) and its objection [CLAIM-1276](CLAIM-1276.md).
 ---
-<!-- inactive-ok-file: CLAIM-1298 CLAIM-1276 CLAIM-1243 CLAIM-1317 — Proposed or new; filed with this entry or in the same pull request -->
+<!-- inactive-ok-file: CLAIM-1276 — Proposed or new; filed with this entry or in the same pull request -->
 
 # CLAIM-1329: Productive misunderstanding detects a distinction
 

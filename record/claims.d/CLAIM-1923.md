@@ -48,7 +48,6 @@ summary: >-
   "Contemporary Advertising Ecosystem"); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-1308 — Proposed; the counterweight A25 §12 cites -->
 
 # CLAIM-1923: Disclosure is adequate only on the timescale of the decision it is meant to govern
 

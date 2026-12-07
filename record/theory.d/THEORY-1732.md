@@ -1,6 +1,6 @@
 ---
 number: 1732
-status: Proposed
+status: Active
 formerly:
 - THEORY-tmp4cr0g
 title: 'Unreliable channels can''t create common knowledge'
@@ -9,7 +9,15 @@ statement: >-
   delivery times are uncertain, communication cannot make common knowledge
   any fact that was not common knowledge at the start, so no protocol
   guarantees an action that requires it
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". It is a premise of entries a manuscript's argument works in, and
+    the review found nothing on the record against holding it.
 tags:
 - logic
 - epistemology
@@ -44,7 +52,7 @@ summary: >-
   the assistant's (Claude, in this session); adopting it is the owner's
   call.
 ---
-<!-- inactive-ok-file: CLAIM-668 ARG-097 — filed from the exchange "luria experiment design", Proposed -->
+<!-- inactive-ok-file: ARG-097 — filed from the exchange "luria experiment design", Proposed -->
 
 # THEORY-1732: Unreliable channels can't create common knowledge
 

@@ -1,6 +1,6 @@
 ---
 number: 1285
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmpjitli
 title: 'Memetic fidelity as preserved relations'
@@ -10,7 +10,15 @@ statement: >-
   part in nucleating and reconstituting perspectives in other carriers, so
   memetic fidelity can be the preservation of characteristic relations
   rather than the copying of content
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -58,7 +66,7 @@ summary: >-
   the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-136 CLAIM-137 CLAIM-142 CLAIM-417 CLAIM-1227 CLAIM-1278 — Proposed, Deferred or Rejected; entries filed from the exchange 'Memes, Contracts, and Systemic Normativity' and held entries it is read against, cited whatever their standing -->
+<!-- inactive-ok-file: CLAIM-136 CLAIM-137 CLAIM-142 CLAIM-417 — Proposed, Deferred or Rejected; entries filed from the exchange 'Memes, Contracts, and Systemic Normativity' and held entries it is read against, cited whatever their standing -->
 
 # CLAIM-1285: Memetic fidelity as preserved relations
 
@@ -116,7 +124,6 @@ transmitted perspective, descent and resemblance.
   position what [CLAIM-136](CLAIM-136.md) holds as a Proposed thesis.
 
 ## Note of 2026-11-25: fidelity against convergence, from the manuscript governance-of-becoming, Article 7
-<!-- inactive-ok-file: CLAIM-1232 — Proposed; the owner's claim the note says fits the point -->
 
 The manuscript's Article 7 (§7.2, join J7.1) reads this claim's measure of
 success against the record's transport floor. A5 §3 reads success as

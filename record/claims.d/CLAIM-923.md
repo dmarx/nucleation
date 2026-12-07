@@ -1,6 +1,6 @@
 ---
 number: 923
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmpmcrb7
 title: 'Frustration and thwarting are independent'
@@ -15,7 +15,7 @@ statement: >-
   attainable needs a resolution that weighs authority or preference beyond
   the demands; and a frustrated set can leave an unmet member acting with no
   process responsible
-version: 1
+version: 2
 history:
 - version: 1
   date: '2026-11-22'
@@ -23,6 +23,13 @@ history:
     Filed 2026-11-22 by the assistant, carrying out LEAD-076. The
     constructions and their checks are scratch/studies/lead-076/frustration.py
     and test_frustration.py.
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 role: thesis
 warrant: demonstrated
 defeated_if: >-
@@ -72,7 +79,7 @@ summary: >-
   causally idle. The wording is the assistant's (Claude, in this session);
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-631 THEORY-052 — Proposed or new; the integration this complements, the reading cited for operative thwarting, and the study filed with this claim -->
+<!-- inactive-ok-file: THEORY-052 — Proposed or new; the integration this complements, the reading cited for operative thwarting, and the study filed with this claim -->
 
 # CLAIM-923: Frustration and thwarting are independent
 

@@ -37,7 +37,6 @@ summary: >-
   note on that term). The wording is the reader's; adopting it is the
   owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-739 TERM-126 — Proposed or new; the reading and the entries it bears on -->
 
 # THEORY-1976: Accountability is answering to a judging forum
 

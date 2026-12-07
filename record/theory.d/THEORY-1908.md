@@ -42,8 +42,6 @@ summary: >-
   k; so no CLAIM is listed as corroborated. The wording is the reader's;
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: THEORY-1880 — Proposed; new entries filed in the same contribution -->
-<!-- inactive-ok-file: CLAIM-576 — Proposed; the claim this account tests -->
 
 # THEORY-1908: Prolonged RL can expand pass@k beyond base
 

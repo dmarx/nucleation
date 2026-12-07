@@ -41,7 +41,7 @@ summary: >-
   wording are the assistant's (Claude, in this session); adopting it is the
   owner's call.
 ---
-<!-- inactive-ok-file: CASE-259 CASE-260 CLAIM-157 CLAIM-615 CLAIM-694 — Proposed; the constructions studied and the claims whose criteria are applied -->
+<!-- inactive-ok-file: CLAIM-157 CLAIM-694 — Proposed; the constructions studied and the claims whose criteria are applied -->
 
 # CASE-311: Block and eater against individuation criteria
 

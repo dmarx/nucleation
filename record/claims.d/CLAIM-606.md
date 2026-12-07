@@ -119,7 +119,7 @@ summary: >-
 <!-- inactive-ok-file: THEORY-2010 THEORY-2022 THEORY-2032 THEORY-2040 — Proposed; cited in this filing of 2026-11-19 -->
 <!-- inactive-ok-file: THEORY-2051 — Proposed; cited in this filing of 2026-11-19 -->
 <!-- inactive-ok-file: LIT-2787 — Unfetched; cited in this filing of 2026-11-19 -->
-<!-- inactive-ok-file: THEORY-1500 THEORY-1501 THEORY-1506 THEORY-1507 THEORY-1509 THEORY-1548 THEORY-1555 — Proposed; the readings that hold this claim back, cited as open -->
+<!-- inactive-ok-file: THEORY-1507 THEORY-1548 THEORY-1555 — Proposed; the readings that hold this claim back, cited as open -->
 <!-- inactive-ok-file: CLAIM-157 — Proposed; claims, a term and readings this one rests on or extends, cited as open -->
 
 # CLAIM-606: Three ways a localized structure persists

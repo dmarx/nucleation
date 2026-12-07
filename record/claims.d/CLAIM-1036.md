@@ -158,7 +158,7 @@ that one valuation cannot be dropped from [CLAIM-1197](CLAIM-1197.md)'s conditio
 
 ## Note of 2026-11-26: the exchange "Alignment consequences brainstorm" (ChatGPT, U12–A21)
 
-<!-- inactive-ok-file: LIT-3304 LIT-3287 LIT-3279 CLAIM-1423 CLAIM-1356 CLAIM-1350 — Deferred or Proposed; registered and filed from the exchange of 2026-11-26 -->
+<!-- inactive-ok-file: LIT-3304 LIT-3287 LIT-3279 CLAIM-1423 — Deferred or Proposed; registered and filed from the exchange of 2026-11-26 -->
 
 On the owner's U12 ("double click on Emergence of new purposes and values"), A21 §1 opened with this claim as "a surprisingly strong result already in the record". Its description is accurate: the two-self construction ("Suppose the present self prefers B, whereas the self produced by A prefers A"), the three evaluators, and "The claim demonstrates the latter two problems through small constructions. It remains Proposed in the record, and its no-optimum conclusion is conditional on the absence of an additional cross-self evaluative standard."
 

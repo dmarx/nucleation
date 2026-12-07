@@ -27,7 +27,6 @@ summary: >-
   within σ² ≲ λ of the training set. N/n → ∞ recovers Gaussian kernel
   regression. Theory matches MNIST, Fashion- and Kannada-MNIST.
 ---
-<!-- inactive-ok-file: THEORY-2186 — Proposed, Deferred or new; the readings of 2026-11-22 (Wang, Wu and Fan; Yang, Steinhardt and Hu; Ansuini and colleagues; Cai and colleagues; Martínez-Sánchez and colleagues), their arguments, and the entries they bear on -->
 
 <!-- inactive-ok-file: THEORY-080 — Proposed; named for its use of the effective number of parameters, with no relation claimed -->
 

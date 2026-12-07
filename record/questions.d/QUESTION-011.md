@@ -23,7 +23,6 @@ summary: >-
   was set aside with it at the audit of 2026-10-05; the paper now
   disclaims it ([CLAIM-022](../claims.d/CLAIM-022.md)).
 ---
-<!-- inactive-ok-file: THEORY-1285 — Proposed; Bencherki's account of authorship, set beside this question -->
 <!-- inactive-ok-file: CLAIM-016 — Deferred; set aside, and cited to say what was set aside with it -->
 
 # QUESTION-011: What makes a will-organization the agent's own, rather than merely effective within it?

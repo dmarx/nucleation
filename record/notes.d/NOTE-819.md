@@ -27,7 +27,7 @@ summary: >-
   patterns, memories closer than about a tenth of N fuse, and overload
   makes every memory irretrievable unless old ones are forgotten.
 ---
-<!-- inactive-ok-file: CLAIM-179 CLAIM-180 CLAIM-182 — Proposed; open, and cited as open: the theses of the nucleating-argument line are under test, not settled -->
+<!-- inactive-ok-file: CLAIM-179 CLAIM-180 — Proposed; open, and cited as open: the theses of the nucleating-argument line are under test, not settled -->
 
 # NOTE-819: Hopfield — Neural networks and physical systems with emergent collective computational abilities
 

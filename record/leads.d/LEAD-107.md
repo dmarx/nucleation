@@ -24,7 +24,7 @@ summary: >-
   Named in [CLAIM-180](../claims.d/CLAIM-180.md) and [CLAIM-182](../claims.d/CLAIM-182.md). Filed by the backlog audit of
   2026-11-19.
 ---
-<!-- inactive-ok-file: CLAIM-180 CLAIM-182 — Proposed; cited in the backlog audit of 2026-11-19 -->
+<!-- inactive-ok-file: CLAIM-180 — Proposed; cited in the backlog audit of 2026-11-19 -->
 <!-- inactive-ok-file: CLAIM-1068 CLAIM-1023 — new; filed by the lead run of 2026-11-23 -->
 <!-- inactive-ok-file: CLAIM-191 — Proposed; cited in the note of 2026-11-23 as under test -->
 

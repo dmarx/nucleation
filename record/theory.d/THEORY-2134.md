@@ -34,7 +34,7 @@ summary: >-
   terms, and deeper blocks as a clash between them. Proposed until its
   promote_when is met.
 ---
-<!-- inactive-ok-file: CLAIM-767 CLAIM-773 THEORY-2133 THEORY-2146 — Proposed, Deferred or new; filed in this contribution of 2026-11-21 or the ones it builds on -->
+<!-- inactive-ok-file: CLAIM-767 THEORY-2133 THEORY-2146 — Proposed, Deferred or new; filed in this contribution of 2026-11-21 or the ones it builds on -->
 
 # THEORY-2134: Depth-μP uniquely maximizes feature diversity
 

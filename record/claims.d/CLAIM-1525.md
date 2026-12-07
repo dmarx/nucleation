@@ -47,7 +47,6 @@ summary: >-
   revenue displacing relevance ([CLAIM-1458](CLAIM-1458.md)). The wording is A's (ChatGPT, in the exchange "Explain Questions Answer Game"); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-1540 — filed from the same exchange, Proposed, Open or Deferred -->
 <!-- inactive-ok-file: CLAIM-656 CLAIM-1458 — Proposed, Deferred or Skimmed; the held entries it names -->
 
 # CLAIM-1525: A curator rewarded for attention can come to extract the resource it was instituted to conserve

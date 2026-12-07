@@ -1,6 +1,6 @@
 ---
 number: 1005
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmp20uni
 title: 'Tempe: criminal law convicted only the operator'
@@ -10,7 +10,15 @@ statement: >-
   company, while the investigation barred from assigning blame named the
   company's safety culture and the state's oversight and addressed its
   recommendations to them
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 role: thesis
 warrant: empirical
 defeated_if: >-
@@ -60,7 +68,7 @@ summary: >-
   assistant's (Claude, in this session); adopting it is the owner's call.
 ---
 <!-- inactive-ok-file: ARG-232 — new; the reading, the objection and the argument filed with this claim -->
-<!-- inactive-ok-file: CLAIM-751 CLAIM-707 CLAIM-733 THEORY-1932 CASE-292 — Proposed; the claims it complements and corroborates and the case it draws on -->
+<!-- inactive-ok-file: CLAIM-707 — Proposed; the claims it complements and corroborates and the case it draws on -->
 
 # CLAIM-1005: Tempe: criminal law convicted only the operator
 

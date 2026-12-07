@@ -1,6 +1,6 @@
 ---
 number: 1627
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmpalgym
 title: 'A cycle class is an individuated obstruction while its offsets persist'
@@ -13,7 +13,7 @@ statement: >-
   predicts what a run of local repairs would miss, that only a change of
   the offsets outside the image of D, or of the tolerances, can relieve
   the incompatibility, while every local adjustment only redistributes it
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-12-04'
@@ -25,6 +25,13 @@ history:
     identity-and-development-of-organization, §6, the individuation of
     obstructions; for mathematics-of-governable-organization, its
     compatibility geometry). No other change.
+- version: 3
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 role: thesis
 warrant: interpretive
 defeated_if: >-

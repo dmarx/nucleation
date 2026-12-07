@@ -1,6 +1,6 @@
 ---
 number: 237
-status: Proposed
+status: Active
 formerly:
 - CASE-tmpmjn9t
 title: 'Complementary capacities that decorrelate'
@@ -8,7 +8,15 @@ statement: >-
   Two complementary capacities whose success probabilities each rise from
   0.8 to 0.85 while the probability that both hold falls from 0.8 to 0.7,
   because they went from failing together to failing apart
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 standing: fictional
 kind: construction
 tags:

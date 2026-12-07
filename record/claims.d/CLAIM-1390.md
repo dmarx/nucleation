@@ -1,6 +1,6 @@
 ---
 number: 1390
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmpc4o6j
 title: 'Alignment can be distributed across a governed organization'
@@ -14,7 +14,15 @@ statement: >-
   sole locus of normative competence; this complements alignment of the
   model and its control, and needs enforcement a record of representations
   does not supply
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -48,7 +56,7 @@ summary: >-
   ([CLAIM-1357](CLAIM-1357.md)). The gap in the note below is the assistant's. The wording is A's (ChatGPT, in the exchange "Alignment consequences brainstorm"); adopting it is the owner's call.
 ---
 <!-- inactive-ok-file: CLAIM-1734 CLAIM-1757 CLAIM-1782 LIT-3355 TERM-245 — Proposed, Rejected or new; entries this filing cites as open -->
-<!-- inactive-ok-file: CLAIM-1429 CLAIM-1357 CASE-431 CLAIM-1287 CLAIM-1241 — Proposed or new; the claims it rests on and is set beside, and the case and lead filed with it -->
+<!-- inactive-ok-file: CLAIM-1287 — Proposed or new; the claims it rests on and is set beside, and the case and lead filed with it -->
 <!-- inactive-ok-file: CLAIM-1398 — Proposed; the owner's paperclip claim, cited in the note of 2026-12-02 -->
 
 # CLAIM-1390: Alignment can be distributed across a governed organization

@@ -1,6 +1,6 @@
 ---
 number: 119
-status: Proposed
+status: Active
 formerly:
 - TERM-tmp8deza
 title: 'shared epistemic state'
@@ -11,7 +11,15 @@ statement: >-
   it, and what would have to be reconsidered if it changed, together with
   the rules for changing that structure; not the collaborators' shared
   beliefs, not shared memory, and not common knowledge
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". It is a premise of entries a manuscript's argument works in, and
+    the review found nothing on the record against holding it.
 tags:
 - epistemology
 - social-ontology
@@ -35,8 +43,6 @@ summary: >-
   perspective from a collective agent. The wording is A's; adopting it is
   the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-182 — Proposed; addressability as what anchors, cited as open -->
-<!-- inactive-ok-file: CLAIM-668 — filed from the same exchange, Proposed -->
 <!-- inactive-ok-file: LIT-1060 LIT-2243 — not in force (Deferred or Unavailable); cited as the predecessors A named -->
 <!-- inactive-ok-file: THEORY-1739 THEORY-1749 THEORY-1779 THEORY-1783 THEORY-1800 — filed from the exchange "luria experiment design", Proposed or Deferred; cited as filed alongside this entry -->
 
@@ -165,4 +171,4 @@ alternatives practice. Bearing: an application of the term, with
 questions about the record's own operational standing ([TERM-174](TERM-174.md)).
 The term is unchanged. The wording of this note is the assistant's (Claude, in this session), reporting A's (ChatGPT's) text; adopting what it reports is the owner's call.
 
-<!-- inactive-ok-file: SYNTHESIS-114 TERM-174 — Proposed or Deferred; cited in the note of 2026-11-24 from the exchange 'Memes, Contracts, and Systemic Normativity', whatever its standing -->
+<!-- inactive-ok-file: SYNTHESIS-114 — Proposed or Deferred; cited in the note of 2026-11-24 from the exchange 'Memes, Contracts, and Systemic Normativity', whatever its standing -->

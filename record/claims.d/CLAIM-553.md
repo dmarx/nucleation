@@ -93,7 +93,7 @@ summary: >-
   sharpened by the reader; adopting it is the owner's call.
 ---
 <!-- inactive-ok-file: TERM-053 — Superseded by ADR-070; named as the former word for conferral -->
-<!-- inactive-ok-file: CLAIM-364 CLAIM-417 LIT-695 THEORY-054 THEORY-120 THEORY-152 — Proposed, Deferred, Unavailable or new; cited from the exchange "Organizational Nucleation and SLT" of 2026-11-04 as open -->
+<!-- inactive-ok-file: CLAIM-364 CLAIM-417 LIT-695 THEORY-054 THEORY-120 — Proposed, Deferred, Unavailable or new; cited from the exchange "Organizational Nucleation and SLT" of 2026-11-04 as open -->
 <!-- ref::uses-file: TERM-060 — "a structurally frustrated individual", which "can become wholehearted only by changing a demand", is TERM-060's frustration of demands -->
 
 # CLAIM-553: Intervention is mobilization times legibility
@@ -233,7 +233,6 @@ read an absence of conflict as an absence of signal.
 A47 §4 cites this claim for "observed acquiescence does not establish dispositional agreement", which is its "a perspective that does not intervene has not thereby endorsed". A47 drops the legibility factor ("the chance that the discrepancy is legible") and adds a stage of granted authority, which is [CLAIM-283](CLAIM-283.md)'s, not this claim's. No change.
 
 ## Note of 2026-11-17: silence under volume, the reversed default, and a proposed study, from "Assess Depp Heard Abuse"
-<!-- inactive-ok-file: CASE-290 — filed from the exchange "Assess Depp Heard Abuse" on 2026-11-17 -->
 
 A23 §8 of the exchange "Assess Depp Heard Abuse" (2026-11-15) states this
 claim's last clause for automated review, without citing it: a clinician

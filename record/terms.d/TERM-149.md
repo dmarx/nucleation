@@ -36,7 +36,7 @@ summary: >-
 ---
 <!-- inactive-ok-file: TERM-148 — new; the rival reading, filed with this term for LEAD-087 -->
 <!-- inactive-ok-file: CLAIM-417 — Proposed; its defeater is cited as the test this term must pass -->
-<!-- inactive-ok-file: THEORY-1800 TERM-119 TERM-126 — Proposed; cited for the measurement constraint and to mark what this term is not, nothing here rests on their adoption -->
+<!-- inactive-ok-file: THEORY-1800 — Proposed; cited for the measurement constraint and to mark what this term is not, nothing here rests on their adoption -->
 
 # TERM-149: shared perspective (evidential)
 

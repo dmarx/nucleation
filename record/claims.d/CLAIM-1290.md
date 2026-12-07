@@ -1,6 +1,6 @@
 ---
 number: 1290
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmpk6kcf
 title: 'Code citations resolve to the current version'
@@ -11,7 +11,7 @@ statement: >-
   detects that a cited document changed since it was vouched for without
   making the vouched version reachable, so a citation that must reach the
   version it relied on has to name a commit
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-11-25'
@@ -20,6 +20,13 @@ history:
     tmpd3ckn: the entry is in that scope's core fiber in the hyperarticle
     atlas v0.3 (scratch/atlas/atlas-v0.3.md), and each atlas scope is
     documented as a line. No other change.
+- version: 3
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 role: thesis
 warrant: demonstrated
 defeated_if: >-

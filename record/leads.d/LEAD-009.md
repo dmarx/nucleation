@@ -34,7 +34,7 @@ summary: >-
   and Ruder added as the work that measures labelled-sample cost directly.
   Neither is held.
 ---
-<!-- inactive-ok-file: THEORY-2062 THEORY-2084 CLAIM-756 TERM-131 — Proposed or newly filed; cited in this filing of 2026-11-19 -->
+<!-- inactive-ok-file: THEORY-2062 THEORY-2084 TERM-131 — Proposed or newly filed; cited in this filing of 2026-11-19 -->
 
 # LEAD-009: Read the pretraining works that measure what the owner said the literature ought to show: Brown and colleagues on few-shot in-context learning (GPT-3) and Howard and Ruder on sample-efficient fine-tuning (ULMFiT)
 

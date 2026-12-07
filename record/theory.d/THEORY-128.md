@@ -45,7 +45,7 @@ summary: >-
   herbivore exclusion. The algal state vanished within 30 days of
   reopening.
 ---
-<!-- inactive-ok-file: THEORY-058 THEORY-129 — Proposed; the record's alternative-stable-state account, named for a contrast, and the spawning account from the same batch; nothing here rests on them -->
+<!-- inactive-ok-file: THEORY-129 — Proposed; the record's alternative-stable-state account, named for a contrast, and the spawning account from the same batch; nothing here rests on them -->
 
 # THEORY-128: Coral recovery needs herbivores to curb algae
 

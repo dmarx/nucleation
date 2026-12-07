@@ -38,7 +38,6 @@ summary: >-
   controllable." The construction is the filer's, from A's limited budget
   of control authority; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CASE-194 — Proposed; the record's claim that placement predicts better than count, and its case of one shared actuator setting, cited as filed -->
 
 # CASE-205: Twenty folding cells and three actuators
 

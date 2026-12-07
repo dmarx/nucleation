@@ -64,7 +64,7 @@ summary: >-
 works:
 - governance-of-possibility
 ---
-<!-- inactive-ok-file: TERM-162 TERM-161 CLAIM-1019 — Proposed; the term this is stated in and the claim it rests on, filed with it on 2026-11-22 -->
+<!-- inactive-ok-file: TERM-162 CLAIM-1019 — Proposed; the term this is stated in and the claim it rests on, filed with it on 2026-11-22 -->
 
 # CLAIM-1014: Harmony and singularity are independent
 

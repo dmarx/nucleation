@@ -74,7 +74,6 @@ works:
 - organizational-origins-of-misalignment
 ---
 
-<!-- inactive-ok-file: CLAIM-1104 — Proposed; cited in this filing of 2026-11-23 (third share) -->
 
 # CLAIM-1152: Identity stabilization as temporal filtering
 

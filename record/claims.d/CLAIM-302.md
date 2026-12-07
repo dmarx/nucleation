@@ -41,7 +41,6 @@ summary: >-
   Only an efficiently samplable witness needs an assumption, and a secure pseudorandom
   generator supplies one. All of it is asymptotic, about ensembles indexed by n.
 ---
-<!-- inactive-ok-file: TERM-116 — Proposed or new; entries of 2026-11-05 from A's fourth paste and the assistant, cited as open -->
 
 # CLAIM-302: Feasible tests are far coarser than statistics
 

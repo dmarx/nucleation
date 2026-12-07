@@ -1,6 +1,6 @@
 ---
 number: 1641
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmpl5inv
 title: 'A corrigible model does not make a correctable organization'
@@ -13,7 +13,15 @@ statement: >-
   disposition toward correction is unchanged; so what is to be maintained
   is the organization's legitimate correctability, not the model's
   corrigibility alone, and not susceptibility to every attempted change
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -51,7 +59,7 @@ summary: >-
   exchange "Branch · Branch · Propose Executive Summaries"); adopting it is
   the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-732 CLAIM-511 ARG-042 — Proposed, disclaimed or Rejected; a premise, and the limit this claim stays within -->
+<!-- inactive-ok-file: CLAIM-511 ARG-042 — Proposed, disclaimed or Rejected; a premise, and the limit this claim stays within -->
 
 # CLAIM-1641: A corrigible model does not make a correctable organization
 

@@ -68,7 +68,7 @@ summary: >-
 
 ---
 
-<!-- inactive-ok-file: CLAIM-1560 CLAIM-1558 — Proposed; filed from the exchange "Hyper Palatable Foods Explained" on 2026-11-28 -->
+<!-- inactive-ok-file: CLAIM-1560 — Proposed; filed from the exchange "Hyper Palatable Foods Explained" on 2026-11-28 -->
 # TERM-085: correctability
 
 ## Definition
@@ -177,7 +177,6 @@ coordinates and carries out, with diagnosis and verification added as
 stages. The definition is unchanged.
 
 ## Note of 2026-11-17: the claimant's correctability, sustained to relief, against an adversary, from "Assess Depp Heard Abuse"
-<!-- inactive-ok-file: CLAIM-748 CASE-287 CLAIM-724 — filed from the exchange "Assess Depp Heard Abuse" on 2026-11-17, Proposed -->
 
 A64 of the exchange "Assess Depp Heard Abuse" (https://chatgpt.com/share/6afcb46d-83a8-83e9-9c85-4a0c3604405b, 2026-11-16), formalizing the owner's U28 on litigation as siege ([CLAIM-748](../claims.d/CLAIM-748.md)), relays this term faithfully and adapts it twice. A64 §1 restricts the policies to the claimant's: α_J^B(s, q, H, K; G) = sup over π_B in Π_B(G, q, K) of Pr(T_J ≤ H), "restricted to the claimant's available litigation and enforcement strategies", renaming the budget K to free B for the claimant. A64 §9 adds an opponent and a survival condition: α̲_J = inf over u_A in 𝒰_A^adm of sup over π_B in Π_B(u_A) of Pr(T_J ≤ H, T_J < τ_B(u_A)), "the most obstructive opposing strategy within the specified set", with A's caution that it is "**not automatically a game-theoretic equilibrium**".
 
@@ -200,7 +199,6 @@ Shue, Basic Rights, skimmed ([NOTE-2076](../notes.d/NOTE-2076.md), [THEORY-1990]
 
 ## Note of 2026-11-23: the depth of a search, modelled
 
-<!-- inactive-ok-block: CASE-386 — new; the entries filed from "Explain First Contact RL", U27 to A54 -->
 A52 of the exchange "Explain First Contact RL" (ChatGPT, 2026-11-23) cites this term as "Explicitly established" for the proposition that discovery, verification, coordination and execution can compete for a common deadline, which the definition's "overlap and compete" does. A52 §3 models the term's "further search can have negative value": with p(k) the chance an inquiry of depth k finds a plan, t(k) its time and F the chance of carrying the plan out in the time left, the best depth meets p′/p = t′F′/F ([CLAIM-1008](../claims.d/CLAIM-1008.md)). When that depth rises with the deadline, and when a longer deadline makes a shallower search best, is the assistant's [CLAIM-1203](../claims.d/CLAIM-1203.md). The authorization stage, a proponent justifying an idea to a manager inside the window, is [CASE-386](../cases.d/CASE-386.md). That a shared deadline is not a shared pool of resources is [CLAIM-1157](../claims.d/CLAIM-1157.md). No status change.
 
 ## Note of 2026-11-28: the exchange "Hyper Palatable Foods Explained", U12 and A20

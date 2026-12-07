@@ -43,7 +43,7 @@ summary: >-
   organization and perspective persist apart. What is new is the forcing's
   source and the consequence for virality. The wording is A's (ChatGPT, in the exchange "Explain Questions Answer Game"); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1275 TERM-198 — Proposed, Deferred or new; held and new entries cited from the exchange "Explain Questions Answer Game" -->
+<!-- inactive-ok-file: TERM-198 — Proposed, Deferred or new; held and new entries cited from the exchange "Explain Questions Answer Game" -->
 
 # CLAIM-1507: Feed dynamics can supply the memetic forcing, and virality does not measure nucleation
 

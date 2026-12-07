@@ -43,7 +43,7 @@ summary: >-
   (ChatGPT, at A30 of the exchange "Contemporary Advertising Ecosystem");
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-615 CLAIM-1826 CLAIM-1694 — Proposed; the neighbouring claims -->
+<!-- inactive-ok-file: CLAIM-1826 CLAIM-1694 — Proposed; the neighbouring claims -->
 
 # CLAIM-1863: Portability is effective when another organization can continue the work, not when its data can be exported
 

@@ -81,7 +81,7 @@ summary: >-
   [SYNTHESIS-010](SYNTHESIS-010.md) one of the readiness line's first two syntheses. The integration's wording is the assistant's
   (Claude, in this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CASE-210 CLAIM-584 TERM-107 — Proposed; components cited with their standing -->
+<!-- inactive-ok-file: CLAIM-584 — Proposed; components cited with their standing -->
 <!-- inactive-ok-file: ARG-053 — Rejected; the inference from use counts this replaces -->
 
 # SYNTHESIS-009: Capacity records bound reserve readiness

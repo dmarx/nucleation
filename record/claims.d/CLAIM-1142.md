@@ -54,7 +54,7 @@ summary: >-
   in this session); adopting it is the owner's call.
 ---
 <!-- inactive-ok-file: TERM-079 — Proposed; cited as the criterion applied, not relied on -->
-<!-- inactive-ok-file: CASE-408 CASE-400 CASE-416 CASE-399 CASE-413 CASE-409 CASE-394 CASE-414 CASE-403 CLAIM-1092 CLAIM-1059 CLAIM-1028 CLAIM-1086 — Proposed; filed by the lead run of 2026-11-23 -->
+<!-- inactive-ok-file: CASE-408 CASE-400 CASE-399 CASE-413 CASE-409 CASE-394 CASE-414 CASE-403 CLAIM-1092 CLAIM-1059 CLAIM-1028 CLAIM-1086 — Proposed; filed by the lead run of 2026-11-23 -->
 
 # CLAIM-1142: Stored, believed, known and understood come apart
 

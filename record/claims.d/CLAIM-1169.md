@@ -1,6 +1,6 @@
 ---
 number: 1169
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmpsuj5n
 title: 'Reversion test separates only in redesigned arm'
@@ -12,7 +12,7 @@ statement: >-
   corporation is predicted by the reading on which every installed concern
   is prudence as well, and so is persistence of a redesigned one whose
   procedure still pays
-version: 1
+version: 2
 history:
 - version: 1
   date: '2026-11-23'
@@ -20,6 +20,13 @@ history:
     Filed by the lead run of 2026-11-23, as a delegated lead worker. It
     states what the test asked of the lead can show, found in writing the
     coding rules.
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 role: thesis
 warrant: demonstrated
 defeated_if: >-
@@ -55,7 +62,6 @@ summary: >-
   [CASE-405](../cases.d/CASE-405.md) is no evidence between them. The wording is the
   assistant's (Claude, in this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1136 — new, Proposed; the study whose coding rules this claim was found in, and its quantitative finding -->
 <!-- inactive-ok-file: CLAIM-431 CLAIM-432 — Proposed; the two claims whose predictions this claim compares -->
 
 # CLAIM-1169: Reversion test separates only in redesigned arm

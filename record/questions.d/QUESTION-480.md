@@ -2,9 +2,9 @@
 number: 480
 formerly:
 - QUESTION-tmpea19q
-status: Open
+status: Answered
 title: 'When is answerability required of an authority or governing capability: under what conditions is justification owed, to whom, and why?'
-version: 3
+version: 4
 history:
 - version: 2
   date: '2026-11-17'
@@ -18,6 +18,12 @@ history:
     Takes the line rightful-power first, as one of its root questions;
     its earlier lines (dependence-and-domination, organizational-
     normativity) are kept after it. No other change.
+- version: 4
+  date: '2026-12-07'
+  note: >-
+    Answered, at the owner's word in the promotion review of 2026-12-07:
+    "mark the eight questions Answered". Its answer CLAIM-739 and
+    CLAIM-1681 are Active from the same change (ADR-049).
 tags:
 - ethics
 - society-and-governance
@@ -40,9 +46,7 @@ summary: >-
   [TERM-126](../terms.d/TERM-126.md); its closing formal problem is carried here as a
   sub-question.
 ---
-<!-- inactive-ok-file: CLAIM-739 — Proposed; A's answer, cited in the note of 2026-12-02 as holding the split the new claim instances -->
 <!-- inactive-ok-file: CLAIM-624 TERM-124 — Proposed; the record's nearest entries, cited with their standing -->
-<!-- inactive-ok-file: TERM-126 — filed from the same exchange, Proposed -->
 
 # QUESTION-480: When is answerability required of an authority or governing capability: under what conditions is justification owed, to whom, and why?
 
@@ -116,7 +120,7 @@ trigger independent of the standard declared with each judgment, so that
 the question reduces to choosing a standard ([CLAIM-363](../claims.d/CLAIM-363.md)).
 
 ## Note of 2026-11-17: Darwall's answer, through Stern, and Stern's objection
-<!-- inactive-ok-file: THEORY-1975 LIT-2756 LIT-2747 — new or Unavailable; the reading filed on 2026-11-18 and the unread works it bears on -->
+<!-- inactive-ok-file: LIT-2756 LIT-2747 — new or Unavailable; the reading filed on 2026-11-18 and the unread works it bears on -->
 
 Stern 2014, read ([NOTE-2065](../notes.d/NOTE-2065.md), [THEORY-1975](../theory.d/THEORY-1975.md)), standing in for Darwall 2006 ([LIT-2756](../literature.d/LIT-2756.md)). The THEORY now carries `bears_on` this question.
 

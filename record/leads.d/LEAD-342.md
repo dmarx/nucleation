@@ -35,7 +35,6 @@ summary: >-
   intervention that per-instance repair does not. The wording is the
   assistant's (Claude, in this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-705 — Proposed; the overload ceiling, cited in the note of 2026-12-02 with its standing -->
 
 # LEAD-342: Construct a case where repairing a recurring obstruction as a class beats repairing each instance
 

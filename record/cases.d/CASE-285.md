@@ -2,7 +2,7 @@
 number: 285
 formerly:
 - CASE-tmpdn372
-status: Proposed
+status: Active
 title: 'Oversight against speed of irreversibility'
 statement: >-
   A proposed study: two arrangements whose overseer has the same authority
@@ -10,7 +10,15 @@ statement: >-
   actions irreversible, and precommitted limits, automatic suspension and
   pauses are added in turn, to tell the value of delay from the value of
   control over when execution is allowed
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 standing: stipulated
 kind: proposed-study
 tags:
@@ -42,7 +50,6 @@ summary: >-
   measures out from A's text and added nothing else. The wording is A's;
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CASE-280 — Proposed or Open; filed from the first share of the same exchange (PR 510) -->
 <!-- inactive-ok-file: CLAIM-710 — Proposed or Open; filed from the first share of the same exchange (PR 510) and reconciled with this filing on 2026-11-18 -->
 <!-- inactive-ok-file: CLAIM-730 — filed from the exchange "Assess Depp Heard Abuse" on 2026-11-17 -->
 
@@ -112,6 +119,5 @@ proposed study varies speed at fixed authority and then adds precommitted
 limits, suspension and pauses. Both bear on [QUESTION-278](../questions.d/QUESTION-278.md).
 
 ## Note of 2026-11-22: carried out by simulation
-<!-- inactive-ok-file: CASE-316 CLAIM-879 — new; the executed study and claim of LEAD-068, filed 2026-11-22 -->
 
 This design was carried out as a queueing model at [LEAD-068](../leads.d/LEAD-068.md)'s request: [CASE-316](CASE-316.md), with [CLAIM-879](../claims.d/CLAIM-879.md) stating its result. Arms, variants and measures follow this case's text. Two choices it left open were made and stated: "speed" read both as a shorter time to irreversibility alone and as that with proportionally more actions, each reported; and escalations and suspensions share the overseer's reviewers without priority. In the model the fast arm lost intervention capacity with authority unchanged (0.994 to 0.396 at ten times the speed). This case's test of [CLAIM-730](../claims.d/CLAIM-730.md) ("If precommitted limits restore it without pauses") was met, in proportion to what the limits cover. The historical arm is not attempted. No status changes.

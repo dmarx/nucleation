@@ -45,7 +45,6 @@ draws_on:
 - THEORY-1396
 ---
 <!-- inactive-ok-file: LIT-2098 LIT-2075 — Unavailable; cited for their published abstracts, nothing here rests on them -->
-<!-- inactive-ok-file: TERM-108 — Proposed; a term of the same filing, cited as filed -->
 
 # TERM-113: coverage
 

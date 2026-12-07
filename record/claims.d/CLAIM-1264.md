@@ -1,6 +1,6 @@
 ---
 number: 1264
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmpdq0ah
 title: 'Memes can carry portable protocols'
@@ -10,7 +10,15 @@ statement: >-
   a contract but one around which contracts can be organized in each
   organization that takes it up; so a culture of inquiry can be in part a
   shared repertoire of such protocols and not only of beliefs
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -47,7 +55,6 @@ summary: >-
   codes). The wording is A's (ChatGPT, in the exchange 'Memes, Contracts,
   and Systemic Normativity'); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-068 — Proposed; cited as filed or held beside this entry, whatever its standing -->
 
 # CLAIM-1264: Memes can carry portable protocols
 
@@ -97,7 +104,6 @@ completed, differently, in each organization that takes it up.
 
 ## Note of 2026-11-24: where this sits among the exchange's accounts of memes, the closing pass
 
-<!-- inactive-ok-file: CLAIM-1218 CLAIM-1214 CLAIM-1278 CLAIM-1227 CLAIM-1340 TERM-172 — Proposed; filed from the same exchange -->
 
 The closing pass of the filing wired three relations. "Portable
 specifications around which contractual relationships can become

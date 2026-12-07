@@ -43,7 +43,7 @@ summary: >-
   Theory", and all are Proposed. The three claims' first line is
   realizability. It maps them and adds nothing.
 ---
-<!-- inactive-ok-file: SYNTHESIS-042 SYNTHESIS-097 CLAIM-698 CLAIM-697 CLAIM-695 CLAIM-699 CASE-271 CASE-274 CASE-275 CLAIM-576 CLAIM-182 TERM-118 THEORY-1880 THEORY-1908 — Proposed; the components, the entries they cite and the decisions this account follows -->
+<!-- inactive-ok-file: SYNTHESIS-042 SYNTHESIS-097 CLAIM-698 CLAIM-699 CASE-271 CASE-274 CASE-275 TERM-118 THEORY-1908 — Proposed; the components, the entries they cite and the decisions this account follows -->
 
 # SYNTHESIS-096: What a learned system retains is reader-relative
 

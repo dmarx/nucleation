@@ -35,7 +35,6 @@ summary: >-
   autonomy, intention and sovereignty. The wording is A's; adopting it is
   the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1465 — Proposed, Rejected or new; entries this filing cites as open -->
 
 # CLAIM-1804: Attention can be captured, redirected, hijacked, or have its governance captured, and only the last two compromise a person's governance of attention
 

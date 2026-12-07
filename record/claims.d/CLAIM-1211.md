@@ -1,6 +1,6 @@
 ---
 number: 1211
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmp0gs0t
 title: 'Emergency regimes are cheaper to enter than leave'
@@ -9,7 +9,7 @@ statement: >-
   separable capacities, and an organization that can enter exceptional
   authority more cheaply than it can leave it has an asymmetric transition
   structure in which the regime can outlast its justification
-version: 2
+version: 3
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -27,6 +27,13 @@ history:
     #918): complements CLAIM-1343, as proposed in the black-sheep
     sections of the line summaries, rechecked and checked against
     ADR-085. No other change.
+- version: 3
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 tags:
 - society-and-governance
 - emotion-and-affect

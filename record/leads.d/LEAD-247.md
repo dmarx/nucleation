@@ -40,7 +40,7 @@ summary: >-
   clarification". The wording is the assistant's (Claude, in this
   session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1240 SYNTHESIS-049 CLAIM-1329 CLAIM-1280 CLAIM-1298 CLAIM-1276 — Proposed; cited in prose with their standing, whatever it is -->
+<!-- inactive-ok-file: SYNTHESIS-049 CLAIM-1329 CLAIM-1280 CLAIM-1276 — Proposed; cited in prose with their standing, whatever it is -->
 
 # LEAD-247: Measure whether a demand is still maintained before a clarification and after it, by withheld probes in which meeting it costs nothing, apart from whether it presses again, to tell a settlement that drops a demand from one that only quiets it
 

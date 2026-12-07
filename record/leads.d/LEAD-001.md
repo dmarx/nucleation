@@ -30,7 +30,7 @@ summary: >-
   cases, real or stipulated, in which a system answers reliably without
   knowing, or knows without the answer being reliably accessible.
 ---
-<!-- inactive-ok-file: CASE-408 CASE-400 CASE-416 CASE-399 CASE-413 CASE-409 CASE-394 CASE-414 CASE-403 CLAIM-1142 CLAIM-1086 CLAIM-1028 CLAIM-1100 CLAIM-1092 CLAIM-1059 CLAIM-1109 — Proposed; filed by the lead run of 2026-11-23 -->
+<!-- inactive-ok-file: CASE-408 CASE-400 CASE-399 CASE-413 CASE-409 CASE-394 CASE-414 CASE-403 CLAIM-1142 CLAIM-1086 CLAIM-1028 CLAIM-1100 CLAIM-1092 CLAIM-1059 CLAIM-1109 — Proposed; filed by the lead run of 2026-11-23 -->
 
 # LEAD-001: Construct cases that separate reliable performance from non-accidental epistemic competence in a learning system
 

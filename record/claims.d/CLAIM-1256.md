@@ -1,6 +1,6 @@
 ---
 number: 1256
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmpb1wyc
 title: 'Over-reliable providers lower resilience'
@@ -10,7 +10,15 @@ statement: >-
   it stop maintaining the fallbacks the guarantee would require, so its rare
   failures propagate, and holding realized reliability near the declared
   level keeps their expectations at the guarantee
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -52,7 +60,7 @@ rests_on:
 - CLAIM-1216
 ---
 
-<!-- inactive-ok-file: ARG-257 CASE-424 CLAIM-603 CLAIM-677 LIT-3234 — Proposed, Deferred or new; filed or registered with the exchange 'Memes, Contracts, and Systemic Normativity', cited whatever their standing -->
+<!-- inactive-ok-file: CLAIM-603 LIT-3234 — Proposed, Deferred or new; filed or registered with the exchange 'Memes, Contracts, and Systemic Normativity', cited whatever their standing -->
 
 # CLAIM-1256: Over-reliable providers lower resilience
 
@@ -110,7 +118,6 @@ how much the specimen carries. [LEAD-265](../leads.d/LEAD-265.md) would test it 
 
 ## Note of 2026-11-24: the structural expectation it instantiates, the closing pass
 
-<!-- inactive-ok-file: CLAIM-1216 — Proposed; filed from the same exchange -->
 
 A20 §2's consumer that "gave up its buffer against a reliable producer"
 and "now presupposes reliable delivery" is held as [CLAIM-1216](CLAIM-1216.md): an

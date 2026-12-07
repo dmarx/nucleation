@@ -42,7 +42,6 @@ summary: >-
   described, and because many THEORY entries use its models without an
   entry for the suite. Read in its NOTE.
 ---
-<!-- inactive-ok-file: CASE-294 — Proposed; cited in this filing of 2026-11-19 -->
 
 # THEORY-2013: Data order barely affects LM memorization
 

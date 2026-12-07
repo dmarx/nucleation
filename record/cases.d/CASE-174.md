@@ -1,6 +1,6 @@
 ---
 number: 174
-status: Proposed
+status: Active
 formerly:
 - CASE-tmpowpq1
 title: 'Paulinella chromatophora'
@@ -10,7 +10,7 @@ statement: >-
   a third of its coding capacity, and hundreds of host proteins imported
   into it, most encoded by the host's own genes rather than transferred from
   the symbiont
-version: 5
+version: 6
 history:
 - version: 2
   date: '2026-10-27'
@@ -37,6 +37,13 @@ history:
   date: '2026-11-22'
   note: >-
     Note of 2026-11-22 added for LEAD-138: its primary sources were not reached, so the facts it takes from them stay unverified. No other change.
+- version: 6
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 standing: documented
 kind: specimen
 tags:

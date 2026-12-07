@@ -51,7 +51,6 @@ summary: >-
 bears_on:
 - QUESTION-217
 ---
-<!-- inactive-ok-file: THEORY-759 — Proposed; the companion empirical account from the same paper, nothing here rests on it -->
 
 # THEORY-761: Piecewise-linear Fourier decay is k^(−d−1)
 

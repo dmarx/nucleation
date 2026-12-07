@@ -1,6 +1,6 @@
 ---
 number: 611
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmp6xhn3
 title: 'The organization persists, not its repertoire'
@@ -10,7 +10,7 @@ statement: >-
   the particular organization that keeps its repertoire realizable, not the
   repertoire it keeps, nor any state, mode or boundary; that organization
   may lie inside the individual or outside it
-version: 8
+version: 9
 history:
 - version: 2
   date: '2026-11-07'
@@ -78,6 +78,13 @@ history:
     membership pass of 2026-11-23, under ADR-104's rule: the revised
     manuscript in scratch/manuscripts/governance-of-possibility/ states
     its proposition or uses it as a step, in §3.0. No other change.
+- version: 9
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    seven". It was held only by premises the review has since promoted,
+    and the review found nothing on the record against holding it.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -143,9 +150,7 @@ works:
 - organizational-origins-of-misalignment
 ---
 <!-- inactive-ok-file: ADR-076 — filed from the same exchange, Proposed -->
-<!-- inactive-ok-file: CLAIM-612 CLAIM-623 CLAIM-616 CLAIM-618 CASE-225 CASE-231 CASE-224 — filed from the same exchange, Proposed; components and restored owner contributions -->
-<!-- inactive-ok-file: CLAIM-615 — filed from the same exchange, Proposed; the later thesis that rests on this one -->
-<!-- inactive-ok-file: CLAIM-576 — Proposed; components, cited with their standing -->
+<!-- inactive-ok-file: CLAIM-623 CLAIM-616 CLAIM-618 CASE-224 — filed from the same exchange, Proposed; components and restored owner contributions -->
 <!-- inactive-ok-file: CLAIM-983 CLAIM-986 — new; the two readings of CLAIM-615's admission slot, which read this claim's last clause differently (LEAD-163) -->
 
 # CLAIM-611: The organization persists, not its repertoire

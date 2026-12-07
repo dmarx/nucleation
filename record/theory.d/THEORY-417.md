@@ -46,7 +46,7 @@ summary: >-
 bears_on:
 - QUESTION-043
 ---
-<!-- inactive-ok-file: THEORY-447 THEORY-448 THEORY-464 THEORY-476 THEORY-546 THEORY-650 THEORY-691 — Proposed; filed in the same batch and named to show which question each answers, not leaned on -->
+<!-- inactive-ok-file: THEORY-447 THEORY-448 THEORY-464 THEORY-476 THEORY-546 THEORY-650 — Proposed; filed in the same batch and named to show which question each answers, not leaned on -->
 <!-- inactive-ok-file: THEORY-060 — Proposed; named as a neighbouring account, nothing here rests on its being settled -->
 <!-- inactive-ok-file: LIT-468 — Unavailable; named as the source of the term the entry borrows, known only through other readings -->
 

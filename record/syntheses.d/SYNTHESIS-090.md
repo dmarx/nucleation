@@ -96,9 +96,8 @@ summary: >-
   interaction between governance and modifiability, is [CLAIM-667](../claims.d/CLAIM-667.md).
   Proposed until the owner reviews the mapping.
 ---
-<!-- inactive-ok-file: CLAIM-667 CLAIM-665 CLAIM-668 CLAIM-666 TERM-119 CASE-253 CASE-252 CASE-255 CASE-254 — filed from the exchange "luria experiment design", Proposed; components with their standing -->
-<!-- inactive-ok-file: CASE-194 — Proposed; a component with its standing -->
-<!-- inactive-ok-file: CLAIM-1451 CLAIM-1390 CLAIM-1429 CLAIM-1449 ARG-266 TERM-180 CLAIM-792 TERM-167 SYNTHESIS-012 ADR-151 — Proposed or Rejected; components and citations added at version 3, from the exchange "Alignment consequences brainstorm" of 2026-11-26 and the entries it used -->
+<!-- inactive-ok-file: CLAIM-666 CASE-254 — filed from the exchange "luria experiment design", Proposed; components with their standing -->
+<!-- inactive-ok-file: CLAIM-1449 ARG-266 TERM-180 TERM-167 SYNTHESIS-012 ADR-151 — Proposed or Rejected; components and citations added at version 3, from the exchange "Alignment consequences brainstorm" of 2026-11-26 and the entries it used -->
 
 # SYNTHESIS-090: How the record as apparatus would be tested
 

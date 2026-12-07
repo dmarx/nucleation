@@ -48,7 +48,7 @@ summary: >-
   The wording is A's (ChatGPT, in the exchange of 2026-11-22); adopting
   it is the owner's call.
 ---
-<!-- inactive-ok-file: TERM-119 CLAIM-181 — Proposed; the term the claim is stated in and claims filed or held beside it -->
+<!-- inactive-ok-file: CLAIM-181 — Proposed; the term the claim is stated in and claims filed or held beside it -->
 
 # CLAIM-1159: A governed record can partly bear a perspective
 

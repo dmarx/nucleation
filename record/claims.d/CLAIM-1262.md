@@ -100,7 +100,6 @@ group.
 
 ## Note of 2026-11-28: the exchange "Hyper Palatable Foods Explained", U4–A5
 
-<!-- inactive-ok-file: CLAIM-1465 — filed from the exchange "Hyper Palatable Foods Explained" on 2026-11-28, Proposed or Open -->
 
 A5 §7 (ChatGPT, 2026-11-28) cites this claim correctly, burn-rate alerting as "a service can detect a threat to its maintained performance requirements, recruit resources and initiate corrective action. No human being need be aware of the incident for the response to occur", in a table pairing hunger with an organization's (metabolic deficit with resource shortage, reflex with automated incident response, hyper-palatable stimulus with "External stimulus disproportionately recruiting organizational resources"). It then asks "whether an external actor could learn to produce stimuli that disproportionately recruit the organization's resources by exploiting those same regulatory pathways", filed as [CLAIM-1465](CLAIM-1465.md). An analogy; no change.
 

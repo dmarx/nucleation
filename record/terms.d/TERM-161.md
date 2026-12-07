@@ -1,6 +1,6 @@
 ---
 number: 161
-status: Proposed
+status: Active
 formerly:
 - TERM-tmpm0s7g
 title: 'singularity'
@@ -10,7 +10,15 @@ statement: >-
   organizational singularity, one overarching organizational perspective
   within which every perspective that makes a difference is integrated;
   phenomenal singularity, all its experience belonging to one subject
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 tags:
 - self
 - individuation
@@ -35,7 +43,7 @@ summary: >-
   A means. The wording is A's (ChatGPT, in the exchange of 2026-11-22);
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: TERM-166 CLAIM-1019 CLAIM-355 CLAIM-417 — Proposed; the term and claim filed beside this one, and neighbours -->
+<!-- inactive-ok-file: TERM-166 CLAIM-1019 CLAIM-417 — Proposed; the term and claim filed beside this one, and neighbours -->
 
 # TERM-161: singularity
 

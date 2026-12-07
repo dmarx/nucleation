@@ -65,7 +65,7 @@ bears_on:
 - QUESTION-122
 - QUESTION-127
 ---
-<!-- inactive-ok-file: CASE-193 CLAIM-170 CLAIM-174 CLAIM-187 CLAIM-263 CLAIM-367 CLAIM-555 — Proposed; components, citations and the decisions this account follows, with their standing -->
+<!-- inactive-ok-file: CASE-193 CLAIM-170 CLAIM-174 CLAIM-187 CLAIM-263 CLAIM-367 — Proposed; components, citations and the decisions this account follows, with their standing -->
 <!-- inactive-ok-file: QUESTION-286 — Answered; components and citations, with their standing -->
 
 # SYNTHESIS-026: Shared descent needs a chart-invariant test

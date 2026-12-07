@@ -46,7 +46,6 @@ summary: >-
   (ChatGPT, at A48 of the exchange "Contemporary Advertising Ecosystem");
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1038 — Proposed; the diversity claim this one sits beside -->
 
 # CLAIM-1892: Delegating to the better informed can remove independent information from the aggregate
 

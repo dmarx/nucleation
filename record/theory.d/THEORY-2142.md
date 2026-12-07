@@ -1,6 +1,6 @@
 ---
 number: 2142
-status: Proposed
+status: Active
 formerly:
 - THEORY-tmpq3h4k
 promote_when: >-
@@ -15,7 +15,15 @@ statement: >-
   distributions, and that in systems leaving a seminorm's kernel or its
   complement invariant only the part off the kernel contracts, while
   differences along it may persist or grow
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". It is a premise of entries a manuscript's argument works in, and
+    the review found nothing on the record against holding it.
 tags:
 - control-theory
 - mathematics
@@ -29,8 +37,6 @@ summary: >-
   that semicontraction is a statement about forgetting off a kernel, not
   about what is kept on it. Proposed until its promote_when is met.
 ---
-<!-- inactive-ok-file: THEORY-2044 — Proposed; cited in the readings of 2026-11-21 -->
-<!-- inactive-ok-file: THEORY-2143 — Proposed, Deferred or new; filed in this contribution of 2026-11-21 or the ones it builds on -->
 
 # THEORY-2142: Ergodicity coefficients are induced seminorms
 

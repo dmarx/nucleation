@@ -1,6 +1,6 @@
 ---
 number: 1241
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmp7xsyj
 title: 'Independent checks can fail in common mode'
@@ -11,7 +11,7 @@ statement: >-
   while their legal independence stays intact, so an architecture of checks
   needs independence of the dispositions to check under the circumstances
   that call for correction, not only separate offices
-version: 2
+version: 3
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -30,6 +30,13 @@ history:
     as ADR-085 then requires, as proposed in the black-sheep sections of
     the line summaries, rechecked and checked against ADR-085. No other
     change.
+- version: 3
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 tags:
 - society-and-governance
 - social-science
@@ -58,7 +65,7 @@ summary: >-
   the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-1002 LIT-3226 LIT-3235 LIT-3239 — Proposed, Deferred or new; filed or registered with the exchange 'Memes, Contracts, and Systemic Normativity', cited whatever their standing -->
+<!-- inactive-ok-file: LIT-3226 LIT-3235 LIT-3239 — Proposed, Deferred or new; filed or registered with the exchange 'Memes, Contracts, and Systemic Normativity', cited whatever their standing -->
 
 # CLAIM-1241: Independent checks can fail in common mode
 

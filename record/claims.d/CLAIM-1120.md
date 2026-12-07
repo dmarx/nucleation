@@ -79,8 +79,7 @@ summary: >-
   the assistant's (Claude, in this session); adopting it is the owner's
   call.
 ---
-<!-- inactive-ok-file: CLAIM-997 — new; filed by the lead run of 2026-11-23 -->
-<!-- inactive-ok-file: CASE-249 CLAIM-657 — Proposed; the design carried out and the route it instantiates -->
+<!-- inactive-ok-file: CASE-249 — Proposed; the design carried out and the route it instantiates -->
 
 # CLAIM-1120: Penalty without discovery reward deters inquiry
 

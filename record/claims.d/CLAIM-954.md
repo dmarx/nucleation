@@ -65,7 +65,7 @@ summary: >-
   wording is the assistant's (Claude, in this session); adopting it is the
   owner's call.
 ---
-<!-- inactive-ok-file: CASE-296 CLAIM-762 CLAIM-327 — Proposed; the case this study runs and the claims it bears on -->
+<!-- inactive-ok-file: CLAIM-327 — Proposed; the case this study runs and the claims it bears on -->
 <!-- inactive-ok-file: CASE-367 — new; the study this claim reports -->
 
 # CLAIM-954: Only randomized exposure separates class roles

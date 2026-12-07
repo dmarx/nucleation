@@ -1,6 +1,6 @@
 ---
 number: 138
-status: Proposed
+status: Active
 formerly:
 - TERM-tmpol232
 title: 'separation'
@@ -10,7 +10,15 @@ statement: >-
   window; of classes, when an observer or readout under its budget can tell
   two states or populations apart; and spectral, when an outlier eigenvalue
   detaches from a noise bulk
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 tags:
 - complex-systems
 - information-geometry
@@ -40,7 +48,7 @@ summary: >-
   means. The wording is the assistant's (Claude, in this session);
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-829 CLAIM-845 CLAIM-840 CLAIM-826 ARG-125 CLAIM-157 SYNTHESIS-054 SYNTHESIS-048 SYNTHESIS-109 SYNTHESIS-083 CLAIM-799 CLAIM-827 CLAIM-837 CASE-301 CASE-305 SYNTHESIS-119 SYNTHESIS-120 — Proposed or new; the entries each sense points to -->
+<!-- inactive-ok-file: CLAIM-829 CLAIM-845 CLAIM-840 ARG-125 CLAIM-157 SYNTHESIS-054 SYNTHESIS-048 SYNTHESIS-109 SYNTHESIS-083 CLAIM-837 — Proposed or new; the entries each sense points to -->
 <!-- inactive-ok-file: CLAIM-1196 CLAIM-1174 — new; filed from the owner's U6 of 2026-11-22, cited in the note of that date -->
 
 # TERM-138: separation

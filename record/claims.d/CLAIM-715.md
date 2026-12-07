@@ -67,7 +67,7 @@ summary: >-
   action and action on it are separable. The wording is A's; adopting it
   is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-712 CLAIM-702 CASE-277 ARG-112 — Proposed or Open; filed from the first share of the same exchange (PR 510) -->
+<!-- inactive-ok-file: CLAIM-712 CASE-277 ARG-112 — Proposed or Open; filed from the first share of the same exchange (PR 510) -->
 <!-- inactive-ok-file: CLAIM-707 CLAIM-710 — Proposed or Open; filed from the first share of the same exchange (PR 510) and reconciled with this filing on 2026-11-18 -->
 
 # CLAIM-715: Thinking-friction is not answerability
@@ -146,7 +146,6 @@ No status changes.
 Natali, Naiseh, Cabitza and Frischmann 2025, read ([NOTE-2033](../notes.d/NOTE-2033.md), [THEORY-1937](../theory.d/THEORY-1937.md)), the work the claim sets apart as cognitive friction: it corroborates the claim's premise independently ([THEORY-1937](../theory.d/THEORY-1937.md) carries `corroborates`; the claim does not rest on it). Designed friction is "deliberate inefficiencies designed to foster engagement, critical reasoning, and user agency" (abstract), and every form it names acts on the user at the point of interaction: "Cognitive forcing functions can involve checklists, justification prompts, and alternative hypothesis generation", and AI provocations where "systems challenge rather than obey the user" (§2). None gives the user authority to refuse, suspend or escalate. The paper also shows the slippage the claim warns of: friction "strengthens accountability" (§4) without saying whose or to whom, and its one institutional term, "designer accountability", concerns designers, not answerability to the affected. It does not discuss required scrutiny becoming evidence of ownership. A four-page poster with no study. No status changes.
 
 ## Note of 2026-11-17: The HKMA discussion paper, read in part
-<!-- inactive-ok-file: THEORY-1931 — new reading (Skimmed) and theory of 2026-11-18, Proposed -->
 
 HKMA 2026, read in part ([NOTE-2018](../notes.d/NOTE-2018.md), [THEORY-1931](../theory.d/THEORY-1931.md)): a regulator separates scrutiny from authority to act on it, which corroborates the claim independently ([THEORY-1931](../theory.d/THEORY-1931.md) carries `corroborates`). "A formal approval step is not, by itself, meaningful human oversight. Approval is meaningful only where the approver sees the substance of the action, has the authority and practical ability to challenge or reject it, regards rejection as a legitimate outcome, and has sufficient time to make an informed decision before the action takes effect" (p. 37). It also refuses to let sign-off move accountability: "A move from individual human approval towards monitoring-based oversight should not reduce the AI's accountability" (p. 27; "AI" there means the authorized bank). The answerability it secures is the bank's to the regulator and customers; customers may request review but cannot suspend. A non-binding discussion paper. No status changes.
 
@@ -157,7 +156,7 @@ Frischmann and Benesch ([LIT-3136](../literature.d/LIT-3136.md), [NOTE-2359](../
 
 ## Note of 2026-11-23: what holds it back
 
-<!-- inactive-ok-block: CLAIM-708 TERM-127 THEORY-1928 — Proposed; what holds it -->
+<!-- inactive-ok-block: CLAIM-708 TERM-127 — Proposed; what holds it -->
 Its last clause, that the added scrutiny can serve as evidence that
 individuals owned decisions they could not change, rests on [CLAIM-707](CLAIM-707.md), which
 waits on [CLAIM-708](CLAIM-708.md), [TERM-127](../terms.d/TERM-127.md) and [THEORY-1928](../theory.d/THEORY-1928.md). The readings that corroborate

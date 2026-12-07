@@ -43,7 +43,6 @@ summary: >-
   updates on an ordinarily trained model add little bears on the TTT arm
   of [CASE-294](../cases.d/CASE-294.md). Read in its NOTE.
 ---
-<!-- inactive-ok-file: CASE-294 — Proposed; cited in this filing of 2026-11-19 -->
 
 # THEORY-2049: Test-time training matches attention, not recall
 

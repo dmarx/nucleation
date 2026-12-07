@@ -35,7 +35,6 @@ summary: >-
   The question states that recovery under the model's own prior is not
   enough. Named in [QUESTION-276](../questions.d/QUESTION-276.md). Filed by the backlog audit of 2026-11-19.
 ---
-<!-- inactive-ok-file: CLAIM-1175 — new; A15's account of the self, cited in the note of 2026-11-22 -->
 
 # LEAD-144: Fit the dynamic beta-Bernoulli feature model to a mechanistic organizational simulator that does not assume its prior, with a shared-driver null, and score it on held-out interventions on the coupling
 
@@ -78,7 +77,6 @@ layer; the null matched on within-group correlation; and two intervention
 readings of the features (cause of holders, realized by holders) run as
 alternatives, since the model itself fixes neither.
 
-<!-- inactive-ok-block: CASE-166 — Proposed; cited for the design a nonlinear simulator would follow -->
 What remains: a joint state-space fit with the features as persistent
 latent drivers beside the graph (the arm most likely to defeat the claim);
 a nonlinear simulator with team records and authorization, as [CASE-165](../cases.d/CASE-165.md)

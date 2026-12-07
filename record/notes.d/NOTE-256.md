@@ -44,7 +44,6 @@ summary: >-
 ---
 <!-- inactive-ok-file: LIT-2519 — Unavailable; registered 2026-11-12 -->
 
-<!-- inactive-ok-file: THEORY-025 — Proposed; named in the dated note of 2026-10-16 as citing this paper, nothing in the reading rests on it -->
 
 # NOTE-256: Capabilities as Fundamental Entitlements: Sen and Social Justice
 

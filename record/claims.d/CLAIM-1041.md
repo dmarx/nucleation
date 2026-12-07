@@ -46,8 +46,6 @@ summary: >-
   is the assistant's (Claude, in this session); adopting it is the owner's
   call.
 ---
-<!-- inactive-ok-file: CASE-411 — new, Proposed; the study this rests on -->
-<!-- inactive-ok-file: CASE-223 — Proposed; the design whose key measure this reports -->
 
 # CLAIM-1041: Paid producers outlast lost legitimacy
 

@@ -26,7 +26,7 @@ summary: >-
   Power Laws", A37, A39, A43); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CASE-302 CLAIM-828 CLAIM-555 — Proposed or new -->
+<!-- inactive-ok-file: CLAIM-828 — Proposed or new -->
 
 # QUESTION-514: Does the incidence order of a network's singular strata, which stratum lies in the closure of which, map onto the order in which its representations refine one another, and how far from one-to-one is the map?
 

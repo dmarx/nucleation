@@ -68,7 +68,6 @@ bears_on:
 - QUESTION-098
 ---
 <!-- inactive-ok-file: CLAIM-1394 — Proposed or Open; filed from the exchange 'Alignment consequences brainstorm' on 2026-11-26, cited in its dated note -->
-<!-- inactive-ok-file: CLAIM-576 — Proposed or new; the resource-bounded realizability readings of 2026-11-05, cited as open -->
 
 # CLAIM-314: Reusing a filed argument has a recognition cost
 

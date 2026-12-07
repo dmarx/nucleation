@@ -62,8 +62,7 @@ summary: >-
   adopting it is the owner's call.
 ---
 <!-- inactive-ok-file: CASE-249 — Proposed; the design this study carries out -->
-<!-- inactive-ok-file: CLAIM-1120 CLAIM-997 — new; filed by the lead run of 2026-11-23 -->
-<!-- inactive-ok-file: CLAIM-657 — Proposed; the second route the result instantiates -->
+<!-- inactive-ok-file: CLAIM-1120 — new; filed by the lead run of 2026-11-23 -->
 
 # CASE-396: Inquiry under five governance regimes
 

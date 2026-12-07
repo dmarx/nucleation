@@ -132,7 +132,7 @@ The status review of this date ([ADR-057](../decisions.d/ADR-057.md), [ADR-058](
 
 ## Note of 2026-10-31: outside readings that disagreement is structured, and what they leave to the record
 
-<!-- inactive-ok-file: THEORY-1285 THEORY-1278 THEORY-1286 CLAIM-240 — Proposed; readings filed on 2026-10-31, and the line's task-weighting claim, cited as open -->
+<!-- inactive-ok-file: THEORY-1278 THEORY-1286 CLAIM-240 — Proposed; readings filed on 2026-10-31, and the line's task-weighting claim, cited as open -->
 
 Three readings filed on 2026-10-31 hold this objection's premise, that
 receivers' disagreement is not noise, from outside the line:

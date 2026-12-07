@@ -1,6 +1,6 @@
 ---
 number: 120
-status: Proposed
+status: Current
 formerly:
 - SYNTHESIS-tmpsejrp
 title: 'Drawing new distinctions: parts held, stages open'
@@ -16,7 +16,7 @@ statement: >-
   partial orders; sloppiness and singular strata meet in two places and part
   in one; and whether stages of learning are transitions among singular
   strata ordered as the semantic refinements stays open
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-11-23'
@@ -24,6 +24,13 @@ history:
     At the synthesis review of 2026-11-23, coverage: added QUESTION-518,
     an in-force entry of the line no account integrated, to the components
     filed after the coverage check. The title is unchanged.
+- version: 3
+  date: '2026-12-07'
+  note: >-
+    Current in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 defeated_if: >-
   A component misstated or misattributed here, with its scope conditions;
   an in-force entry of the learned-structure line on how a learned
@@ -103,9 +110,8 @@ bears_on:
 ---
 <!-- inactive-ok-file: LIT-2985 LIT-3061 LIT-3051 THEORY-2194 THEORY-2203 THEORY-2199 ARG-200 — Unavailable, Deferred, Proposed or new; the Mermin–Wagner neighbours and their argument, 2026-11-22 -->
 <!-- inactive-ok-file: ARG-169 THEORY-2174 — Proposed, Deferred or new; the readings of 2026-11-22 and the entries they bear on -->
-<!-- inactive-ok-file: TERM-138 — Proposed; filed 2026-11-21 -->
-<!-- inactive-ok-file: CLAIM-802 CLAIM-823 ARG-132 CLAIM-833 ARG-126 ARG-137 ARG-130 ARG-142 — Proposed or Rejected; filed 2026-11-21 after the coverage check -->
-<!-- inactive-ok-file: CLAIM-798 CLAIM-818 CLAIM-842 CLAIM-822 CLAIM-797 CLAIM-847 CLAIM-848 TERM-136 CLAIM-838 CLAIM-799 CASE-301 CLAIM-827 CLAIM-804 CLAIM-839 CLAIM-800 CLAIM-816 ARG-153 CLAIM-834 CLAIM-808 TERM-135 CLAIM-813 CLAIM-812 CASE-302 ARG-138 CLAIM-811 CLAIM-843 CLAIM-844 CLAIM-835 TERM-137 ARG-139 CLAIM-807 CLAIM-828 CLAIM-837 — new and Proposed or Open; components filed from the exchange "Rich Get Richer Power Laws" on 2026-11-21 -->
+<!-- inactive-ok-file: CLAIM-802 CLAIM-823 CLAIM-833 ARG-126 ARG-137 ARG-130 ARG-142 — Proposed or Rejected; filed 2026-11-21 after the coverage check -->
+<!-- inactive-ok-file: CLAIM-798 CLAIM-842 CLAIM-847 CLAIM-848 CLAIM-804 CLAIM-816 ARG-153 CLAIM-808 ARG-138 CLAIM-811 CLAIM-843 CLAIM-844 CLAIM-835 TERM-137 ARG-139 CLAIM-807 CLAIM-828 CLAIM-837 — new and Proposed or Open; components filed from the exchange "Rich Get Richer Power Laws" on 2026-11-21 -->
 <!-- inactive-ok-file: SYNTHESIS-034 SYNTHESIS-030 SYNTHESIS-029 — Proposed or new; accounts this one sits beside -->
 <!-- inactive-ok-file: THEORY-2189 — Proposed, Deferred or new; the readings of 2026-11-22 (Wang, Wu and Fan; Yang, Steinhardt and Hu; Ansuini and colleagues; Cai and colleagues; Martínez-Sánchez and colleagues), their arguments, and the entries they bear on -->
 

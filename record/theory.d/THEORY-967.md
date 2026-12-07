@@ -51,7 +51,6 @@ summary: >-
   head 1:0. Whether the late roles are built from the early ones, or merely
   follow them in time, is not tested.
 ---
-<!-- inactive-ok-file: THEORY-279 — Proposed; the thesis on continuity by transmission and a neighbouring account, cited as open -->
 # THEORY-967: Attention heads are repurposed during training
 
 ## Source

@@ -72,7 +72,7 @@ summary: >-
 works:
 - governance-of-possibility
 ---
-<!-- inactive-ok-file: CASE-239 CASE-241 CLAIM-651 — Proposed; the study design run, the profiles it compares and the claim on registering a non-response -->
+<!-- inactive-ok-file: CASE-241 CLAIM-651 — Proposed; the study design run, the profiles it compares and the claim on registering a non-response -->
 
 # CLAIM-1149: Revising criteria pays only on unattended features
 

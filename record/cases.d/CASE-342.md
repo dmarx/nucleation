@@ -1,6 +1,6 @@
 ---
 number: 342
-status: Proposed
+status: Active
 formerly:
 - CASE-tmp6mcpv
 title: 'The dependence rule on the record''s cases'
@@ -10,7 +10,7 @@ statement: >-
   stipulated K sees nothing; on the fold, the tilt and the decaying capacity
   K comes from what the capacity maintains and its kernel from the
   capacity's own dynamics
-version: 2
+version: 3
 history:
 - version: 1
   date: '2026-11-22'
@@ -26,6 +26,13 @@ history:
     takes part in that line's argument. Applied in the ADR-085 sweep of
     2026-12-02, which brought the record into line with the rule. No
     other change.
+- version: 3
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". It is a premise of entries a manuscript's argument works in, and
+    the review found nothing on the record against holding it.
 standing: documented
 kind: executed-study
 tags:
@@ -53,7 +60,7 @@ summary: >-
   wording is the assistant's (Claude, in this session); adopting it is the
   owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-916 CLAIM-917 CLAIM-915 — new, filed in this pull request for LEAD-053 -->
+<!-- inactive-ok-file: CLAIM-917 CLAIM-915 — new, filed in this pull request for LEAD-053 -->
 <!-- inactive-ok-file: CASE-227 CLAIM-367 — Proposed; cases the rule is tested on, cited as open -->
 
 # CASE-342: The dependence rule on the record's cases

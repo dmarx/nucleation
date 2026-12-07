@@ -1,6 +1,6 @@
 ---
 number: 426
-status: Proposed
+status: Active
 formerly:
 - CASE-tmphtt17
 title: 'Google SRE''s cap on operational work'
@@ -10,7 +10,15 @@ statement: >-
   development teams, by reassigning bugs and tickets and bringing developers
   into on-call rotations, until the load drops back, a safety valve the book
   calls an effective feedback mechanism
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 standing: documented
 kind: specimen
 tags:
@@ -37,7 +45,7 @@ summary: >-
   Normativity"); adopting them is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-713 CLAIM-731 CLAIM-1288 LIT-3222 TERM-122 — Proposed, Deferred or new; filed or registered with the exchange 'Memes, Contracts, and Systemic Normativity', cited whatever their standing -->
+<!-- inactive-ok-file: CLAIM-731 LIT-3222 TERM-122 — Proposed, Deferred or new; filed or registered with the exchange 'Memes, Contracts, and Systemic Normativity', cited whatever their standing -->
 
 # CASE-426: Google SRE's cap on operational work
 

@@ -94,7 +94,7 @@ summary: >-
   is its components'.
 ---
 <!-- inactive-ok-file: SYNTHESIS-091 SYNTHESIS-092 — Proposed; a component and the organizational-normativity part accounts, cited at version 2 -->
-<!-- inactive-ok-file: ARG-060 CASE-194 CLAIM-170 CLAIM-544 CLAIM-545 CLAIM-610 CLAIM-620 SYNTHESIS-025 SYNTHESIS-026 THEORY-040 — Proposed; components and citations, with their standing -->
+<!-- inactive-ok-file: ARG-060 CLAIM-170 CLAIM-544 CLAIM-610 CLAIM-620 SYNTHESIS-025 SYNTHESIS-026 THEORY-040 — Proposed; components and citations, with their standing -->
 
 # SYNTHESIS-041: Freedom of will comes in separable degrees
 

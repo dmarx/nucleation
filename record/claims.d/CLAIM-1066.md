@@ -1,6 +1,6 @@
 ---
 number: 1066
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmpbzwmr
 title: 'Slow modes carry identity, must stay controllable'
@@ -12,7 +12,7 @@ statement: >-
   is indexed to the timescales of the demands it must answer, and governance
   maintains a fit between the spectrum of its modes and the temporal
   structure of those demands
-version: 3
+version: 4
 history:
 - version: 2
   date: '2026-11-23'
@@ -28,6 +28,13 @@ history:
     governing-possibility as well, as proposed in the black-sheep
     section of the realizability executive summary, rechecked and
     checked against ADR-085. No other change.
+- version: 4
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 role: thesis
 warrant: interpretive
 defeated_if: An organization whose identity is carried by fast modes, or by
@@ -62,7 +69,7 @@ works:
 - governance-of-possibility
 ---
 
-<!-- inactive-ok-file: TERM-167 THEORY-1052 — Proposed; cited in this filing of 2026-11-22 (second share) -->
+<!-- inactive-ok-file: TERM-167 — Proposed; cited in this filing of 2026-11-22 (second share) -->
 
 # CLAIM-1066: Slow modes carry identity, must stay controllable
 
@@ -112,7 +119,6 @@ slowness and not controllability, the claim fails.
 
 ## Note of 2026-11-23: what holds it back
 
-<!-- inactive-ok-block: CLAIM-1104 CLAIM-758 CLAIM-1070 — Proposed; what holds it and what it holds -->
 Its third clause, that the appropriate stabilization is indexed to the
 timescales of the demands, is [CLAIM-1104](CLAIM-1104.md)'s central clause, and CLAIM-
 tmph25dl is Proposed, waiting on [CLAIM-478](CLAIM-478.md) and [CLAIM-758](CLAIM-758.md). Its other unheld
@@ -121,7 +127,6 @@ premise, [CLAIM-1192](CLAIM-1192.md), went Active at the status review of 2026-1
 
 ## Note of 2026-11-23: the manuscript governance-of-possibility
 
-<!-- inactive-ok-block: CLAIM-1070 — Proposed; the work and the components it restates -->
 Restatement. The central formulation of the owner's manuscript (ADR-
 tmpsfjxu, A48 §15), "adaptive governance as the maintained viability of a
 demand-appropriate temporal response repertoire", restates this claim with

@@ -43,7 +43,6 @@ summary: >-
 ---
 <!-- inactive-ok-file: THEORY-495 — Proposed; Tomasello's account, named beside his book, not leaned on -->
 <!-- inactive-ok-file: THEORY-625 — Proposed; the rival account, named as one end of the rivalry -->
-<!-- inactive-ok-file: THEORY-487 — Proposed; a sibling account filed in the same batch, named in Connections and not leaned on -->
 <!-- inactive-ok-file: LIT-473 — Unavailable, no lawful full text; Lewis's Convention, named as the account this paper extends, as the paper states it -->
 
 # THEORY-414: Institutions are rules in equilibrium
@@ -161,7 +160,6 @@ makes an equilibrium an institution is the players' representing it as a
 rule.
 
 ## Note of 2026-11-20: works cited in the Tomasello interview, read
-<!-- inactive-ok-file: THEORY-2120 — Proposed; the reading's account -->
 
 Schelling ([LIT-2894](../literature.d/LIT-2894.md), [NOTE-2193](../notes.d/NOTE-2193.md); account [THEORY-2120](THEORY-2120.md)) supplies
 the mechanism this account presupposes for selecting among several

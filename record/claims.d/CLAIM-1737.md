@@ -44,7 +44,7 @@ summary: >-
   assistant checked the arithmetic. The wording is A's; adopting it is the
   owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-358 CLAIM-998 LIT-3522 — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- inactive-ok-file: CLAIM-998 LIT-3522 — Proposed, Rejected or new; entries this filing cites as open -->
 
 # CLAIM-1737: Governing the conditions under which an influence becomes effective differs from resisting each of its occurrences, and in a model where control gain is acquired the investment pays when its cost and upkeep are below the saved per-encounter cost
 

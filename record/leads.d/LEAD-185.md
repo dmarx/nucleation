@@ -44,7 +44,7 @@ summary: >-
   Named in [ARG-067](../arguments.d/ARG-067.md) and [CLAIM-617](../claims.d/CLAIM-617.md). Filed by the backlog audit of
   2026-11-19.
 ---
-<!-- inactive-ok-file: ARG-067 CLAIM-617 — Proposed; cited in the backlog audit of 2026-11-19 -->
+<!-- inactive-ok-file: ARG-067 — Proposed; cited in the backlog audit of 2026-11-19 -->
 
 # LEAD-185: Study contested and accepted open-source successions, timing the community's verdicts against the move
 
@@ -68,7 +68,7 @@ way.
 
 ## Note of 2026-11-23: run on public records
 
-<!-- inactive-ok-block: CASE-411 CLAIM-1067 CLAIM-1154 CLAIM-1158 CLAIM-1041 CASE-223 — new or Proposed; the run, the claims filed from it, and the design it runs -->
+<!-- inactive-ok-block: CLAIM-1067 CLAIM-1154 CLAIM-1041 — new or Proposed; the run, the claims filed from it, and the design it runs -->
 Carried out by a delegated lead worker; rules, data, script, tests and
 results under scratch/studies/lead-185/. [CASE-223](../cases.d/CASE-223.md)'s design was run as
 [CASE-411](../cases.d/CASE-411.md) on eleven cases from [CASE-223](../cases.d/CASE-223.md)'s own list and the brief's

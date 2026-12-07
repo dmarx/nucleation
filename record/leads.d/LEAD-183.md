@@ -31,7 +31,7 @@ advances:
 summary: >-
   Named in [QUESTION-380](../questions.d/QUESTION-380.md). Filed by the backlog audit of 2026-11-19.
 ---
-<!-- inactive-ok-file: CASE-389 CLAIM-1085 CLAIM-1205 CLAIM-1204 CLAIM-1090 CLAIM-1078 THEORY-2278 — new; filed by the lead run of 2026-11-23 -->
+<!-- inactive-ok-file: CLAIM-1085 CLAIM-1205 CLAIM-1204 CLAIM-1090 CLAIM-1078 THEORY-2278 — new; filed by the lead run of 2026-11-23 -->
 
 # LEAD-183: Test a non-monotone constraint-architecture predictor of productive nuclei in a system other than the one it was built for, and look for multi-fold origami data in which a fold's melting temperature rises once a neighbour has closed
 

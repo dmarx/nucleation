@@ -1,6 +1,6 @@
 ---
 number: 1681
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmpxduwv
 title: 'A duty to a common beneficiary can ground a duty to a co-provider'
@@ -14,7 +14,16 @@ statement: >-
   other, no shared intention between them and no reliance of the second on
   the first as its ground, and the party owed (the beneficiary) and the
   recipient of the reasons (the co-provider) differ
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, or it is a premise of
+    entries that are, and the review found nothing on the record against
+    holding it. It answers QUESTION-480, set Answered in the same change.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -57,7 +66,6 @@ summary: >-
   owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-739 — Proposed; the general split this claim instances, and the held claim that reliance alone grounds nothing -->
 
 # CLAIM-1681: A duty to a common beneficiary can ground a duty to a co-provider
 

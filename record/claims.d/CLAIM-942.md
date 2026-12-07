@@ -49,7 +49,7 @@ summary: >-
   assistant's (Claude, in this session); adopting it is the owner's call.
 ---
 <!-- inactive-ok-file: THEORY-2310 — Proposed; the reading of Dunfield and Krishnaswami (2021) and the entries filed from it, or the entries it bears on -->
-<!-- inactive-ok-file: CLAIM-784 CLAIM-785 CLAIM-943 SYNTHESIS-114 — Proposed; the claims, reading and account this joins, and the claim filed with it -->
+<!-- inactive-ok-file: CLAIM-785 CLAIM-943 SYNTHESIS-114 — Proposed; the claims, reading and account this joins, and the claim filed with it -->
 
 # CLAIM-942: Inquiry and engineering differ by direction of fit
 

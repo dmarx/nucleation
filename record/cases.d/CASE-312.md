@@ -37,7 +37,7 @@ summary: >-
   share-dependence it does not. Checked by script (scratch/studies/lead-121/).
   The wording is the assistant's (Claude, in this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: TERM-147 CLAIM-874 CLAIM-873 — new; filed with this case for LEAD-121 -->
+<!-- inactive-ok-file: CLAIM-874 CLAIM-873 — new; filed with this case for LEAD-121 -->
 
 # CASE-312: Incumbent authority against evidence
 

@@ -70,7 +70,6 @@ works:
 - governance-of-becoming
 - organizational-origins-of-misalignment
 ---
-<!-- inactive-ok-file: CLAIM-744 — filed from the same exchange, Proposed -->
 <!-- inactive-ok-file: TERM-124 CLAIM-364 CLAIM-670 — Proposed; the record's nearest entries, cited with their standing -->
 
 # CLAIM-728: Residual control leaves terms at discretion
@@ -217,11 +216,11 @@ Bearing: an extension of the claim's residual control to interprocess
 contracts, and a reading of it as part of an organization's character
 ([CLAIM-1270](CLAIM-1270.md)). The claim is unchanged. The wording of this note is the assistant's (Claude, in this session), reporting A's (ChatGPT's) text; adopting what it reports is the owner's call.
 
-<!-- inactive-ok-file: CLAIM-719 CLAIM-1270 — Proposed or Deferred; cited in the note of 2026-11-24 from the exchange 'Memes, Contracts, and Systemic Normativity', whatever its standing -->
+<!-- inactive-ok-file: CLAIM-1270 — Proposed or Deferred; cited in the note of 2026-11-24 from the exchange 'Memes, Contracts, and Systemic Normativity', whatever its standing -->
 
 ## Note of 2026-11-24: the exchange 'Memes, Contracts, and Systemic Normativity', A48 §§7–8
 
-<!-- inactive-ok-file: LIT-3217 CLAIM-1252 — Deferred or Proposed; registered or filed from A48 of the exchange 'Memes, Contracts, and Systemic Normativity' -->
+<!-- inactive-ok-file: LIT-3217 — Deferred or Proposed; registered or filed from A48 of the exchange 'Memes, Contracts, and Systemic Normativity' -->
 
 A48 cites this claim for "Residual authority under incomplete contracts",
 rightly, and applies it to the corporation's non-shareholders through Blair

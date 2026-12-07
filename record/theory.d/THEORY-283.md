@@ -55,8 +55,7 @@ bears_on:
 - QUESTION-039
 - QUESTION-158
 ---
-<!-- inactive-ok-file: THEORY-2170 — Proposed, Deferred or new; the readings of 2026-11-22 and the entries they bear on -->
-<!-- inactive-ok-file: THEORY-201 THEORY-180 — Proposed; accounts this one is set beside, none of them rested on -->
+<!-- inactive-ok-file: THEORY-201 — Proposed; accounts this one is set beside, none of them rested on -->
 
 # THEORY-283: Hierarchical features emerge one at a time
 

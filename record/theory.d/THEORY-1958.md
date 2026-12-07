@@ -33,7 +33,7 @@ summary: >-
   adopting it is the owner's call.
 ---
 <!-- inactive-ok-file: LIT-2755 — Unavailable; the work reported -->
-<!-- inactive-ok-file: NOTE-2064 CLAIM-717 — Skimmed or Proposed; the reading and the claim it corroborates -->
+<!-- inactive-ok-file: NOTE-2064 — Skimmed or Proposed; the reading and the claim it corroborates -->
 
 # THEORY-1958: Remedial responsibility needn't follow causation
 

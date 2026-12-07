@@ -101,7 +101,6 @@ It does not say P_D(g) is known. It is relative to a behavioural model
 (A31 §6: the formulation "assumes we can meaningfully estimate the
 relevant costs, outcome probabilities, and fragility risks").
 
-<!-- inactive-ok-file: CLAIM-1173 — Proposed; filed in this filing of 2026-11-22 (second share) -->
 
 ## Note of 2026-11-22: a third intervention, from the second share
 

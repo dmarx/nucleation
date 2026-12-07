@@ -75,7 +75,6 @@ summary: >-
   relation in 100 of 100 random sheaves. All of it is one model family,
   run once per setting.
 ---
-<!-- inactive-ok-file: CASE-225 — Proposed; the claim and construction this study tests, and the argument that names it -->
 
 # CASE-333: Eight coupled oscillators with displaced drive
 

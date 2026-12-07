@@ -1,6 +1,6 @@
 ---
 number: 849
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmpyxiwv
 title: 'Fisher spectrum sets predictive information'
@@ -11,7 +11,15 @@ statement: >-
   as T^(1/p) when the spectrum falls as j^(−p), and as (ln T)²/(4a) when it
   falls as e^(−aj), so the power-law regime of Bialek, Nemenman and Tishby
   follows from a power-law spectrum
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 role: thesis
 warrant: demonstrated
 defeated_if: >-
@@ -56,8 +64,6 @@ summary: >-
   (ln T)²/(4a) for λ_j ∝ e^(−aj). Checked numerically. The wording is the
   assistant's (Claude, in this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-825 TERM-141 — filed with this claim from the same exchange, Proposed -->
-<!-- inactive-ok-file: ARG-154 THEORY-2151 — Proposed or Rejected entries filed on 2026-11-21 from the exchange "Rich Get Richer Power Laws" and from the readings of its works, or Deferred works not yet read -->
 
 # CLAIM-849: Fisher spectrum sets predictive information
 

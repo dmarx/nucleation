@@ -182,7 +182,6 @@ works:
 <!-- inactive-ok-file: LIT-2453 — Unfetched; filed from the same exchange -->
 <!-- inactive-ok-file: CASE-244 CLAIM-656 CLAIM-660 — Proposed; cited in the note of 2026-11-12 from the exchange of 2026-11-11 -->
 <!-- inactive-ok-file: THEORY-151 — Proposed; open claims and readings this claim rests on or cites, and it is Proposed with them -->
-<!-- inactive-ok-file: THEORY-859 THEORY-858 — Proposed; general forms from the readings of 2026-10-21, cited beside the measured results, nothing rests on them -->
 <!-- inactive-ok-file: LIT-1324 LIT-1332 — Unavailable; Stigler and Entman, named as works the replies cited that no lawful copy reached -->
 <!-- inactive-ok-file: TERM-066 — Proposed; cited for the outside standard a verdict of capture would need, not used -->
 <!-- ref::uses-file: TERM-064 — stated in "legible"; the body uses the word in the sense that term defines -->
@@ -567,7 +566,6 @@ p < .10 in places), of governing through the criteria a procedure uses. The fit 
 
 ## Note of 2026-11-17: reflexive control again, for moral conditions, from "Assess Depp Heard Abuse"
 <!-- inactive-ok-file: CLAIM-726 — filed from the exchange "Assess Depp Heard Abuse" on 2026-11-17 -->
-<!-- inactive-ok-file: CLAIM-713 — Proposed; filed from the first share of the same exchange (PR 510) -->
 
 The owner returned to reflexive control at U6 of the exchange "Assess Depp
 Heard Abuse" (2026-11-15): "this reminds me of russian work on "reflexive
@@ -608,7 +606,6 @@ For this claim's second defeat condition, the showing that the loop between the 
 
 ## Note of 2026-11-24: the exchange "Memes, Contracts, and Systemic Normativity", U6/A7
 
-<!-- inactive-ok-file: CLAIM-1307 ARG-242 — Proposed; filed from or read against the exchange of 2026-11-24 -->
 
 At U6 the owner asked to "relate this to Nucleation's account of reflexive
 control", after earlier turns on memes as nucleation sites and as

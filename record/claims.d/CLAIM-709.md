@@ -1,6 +1,6 @@
 ---
 number: 709
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmpp8na7
 title: 'Equal wrongdoing is not equal power'
@@ -11,7 +11,7 @@ statement: >-
   settle who is responsible for the relationship's coercive structure, and a
   finding of that control does not excuse the controlled party's own
   wrongful acts
-version: 14
+version: 15
 history:
 - version: 2
   date: '2026-11-16'
@@ -81,6 +81,13 @@ history:
     the harms of coercive control carries no relation. Carried over at
     the reconciliation of 2026-11-18 from the continuation filing's
     duplicate entry.
+- version: 15
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -123,8 +130,8 @@ summary: >-
 <!-- unresolved-ok-file: CLAIM-tmpkivlz — the continuation filing's entries, folded into this record's at the reconciliation of 2026-11-18 and never merged; named for provenance -->
 <!-- inactive-ok-file: TERM-127 — filed from the continuation of the same exchange on 2026-11-17, Proposed -->
 <!-- inactive-ok-file: LIT-2671 — Proposed or Deferred; filed from the exchange "Assess Depp Heard Abuse" or its readings, cited with its standing -->
-<!-- inactive-ok-file: CASE-279 CLAIM-708 ARG-113 — filed with this claim, Proposed -->
-<!-- inactive-ok-file: CLAIM-545 TERM-124 — Proposed; the organizational form, domination and self-governance, cited with their standing -->
+<!-- inactive-ok-file: CLAIM-708 ARG-113 — filed with this claim, Proposed -->
+<!-- inactive-ok-file: TERM-124 — Proposed; the organizational form, domination and self-governance, cited with their standing -->
 
 # CLAIM-709: Equal wrongdoing is not equal power
 

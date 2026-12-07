@@ -52,7 +52,7 @@ A construction it cannot explain answers [QUESTION-483](../questions.d/QUESTION-
 contractualist reading.
 
 ## Note of 2026-11-22: carried out on branch claude/lead-033-contractualist
-<!-- inactive-ok-file: CASE-336 CLAIM-908 CLAIM-909 CLAIM-913 CLAIM-911 CLAIM-912 ARG-203 — new, filed for this lead -->
+<!-- inactive-ok-file: CLAIM-913 CLAIM-911 CLAIM-912 ARG-203 — new, filed for this lead -->
 
 Done: the four constructions (A102 §12's three as [QUESTION-483](../questions.d/QUESTION-483.md) relays them, and [QUESTION-481](../questions.d/QUESTION-481.md)'s) are written in [CASE-336](../cases.d/CASE-336.md), with two variants, C2* and C4*, that stipulate away what a power's holder would do with it. The test applied to each as stated explains it without importing a principle of who holds a power ([CLAIM-908](../claims.d/CLAIM-908.md), [ARG-203](../arguments.d/ARG-203.md)), so no stated construction answers [QUESTION-483](../questions.d/QUESTION-483.md) against the contractualist reading. The variants discriminate ([CLAIM-909](../claims.d/CLAIM-909.md)), and their verdict is filed as three alternatives for the owner ([CLAIM-913](../claims.d/CLAIM-913.md), [CLAIM-911](../claims.d/CLAIM-911.md), [CLAIM-912](../claims.d/CLAIM-912.md)); reading (c), if adopted, is the construction this lead's "What would count" names. Remains: the owner's choice among the three readings; A102 §12's verbatim text was not checked, since the exchange's share page returned HTTP 503 on 2026-11-22, so the constructions follow [QUESTION-483](../questions.d/QUESTION-483.md)'s relay of it. Status and stage unchanged.
 

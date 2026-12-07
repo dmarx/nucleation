@@ -51,7 +51,7 @@ summary: >-
   adopting it is the owner's call.
 ---
 <!-- inactive-ok-file: CLAIM-1391 — new; the question, the claim this extends, and the lead -->
-<!-- inactive-ok-file: CLAIM-1285 CLAIM-1264 THEORY-616 — Proposed or Open; cited with their standing -->
+<!-- inactive-ok-file: THEORY-616 — Proposed or Open; cited with their standing -->
 
 # CLAIM-1402: A conversation's persona can travel between instances as a meme
 

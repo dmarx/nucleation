@@ -2,7 +2,7 @@
 number: 748
 formerly:
 - CLAIM-tmpyo35b
-status: Proposed
+status: Active
 title: 'Litigation as siege'
 statement: >-
   Litigation as siege: an actor can make a legally recognized corrective
@@ -10,7 +10,7 @@ statement: >-
   party's preferences unchanged, by raising what pursuing the objective
   costs, in spending or in time, above what that party can sustain until
   relief arrives
-version: 4
+version: 5
 history:
 - version: 2
   date: '2026-11-17'
@@ -38,6 +38,13 @@ history:
     #918): carries rightful-power as well, as proposed in the black-
     sheep sections of the line summaries, rechecked and checked against
     ADR-085. No other change.
+- version: 5
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 role: thesis
 warrant: demonstrated
 defeated_if: >-
@@ -92,9 +99,7 @@ summary: >-
   opposing party's conduct in the dispute changes what pursuing
   correction costs the other side.
 ---
-<!-- inactive-ok-file: CASE-287 CLAIM-723 CLAIM-722 CLAIM-731 — filed from the same exchange, Proposed or new -->
-<!-- inactive-ok-file: CLAIM-619 CLAIM-657 — Proposed; the record's nearest entries, cited with their standing -->
-<!-- inactive-ok-file: CLAIM-1565 — Proposed; filed from the exchange "Hyper Palatable Foods Explained" on 2026-11-28 -->
+<!-- inactive-ok-file: CLAIM-731 — filed from the same exchange, Proposed or new -->
 
 # CLAIM-748: Litigation as siege
 

@@ -31,7 +31,6 @@ summary: >-
 ---
 <!-- inactive-ok-file: CLAIM-1532 — Proposed; cited in the note of 2026-12-06 -->
 
-<!-- inactive-ok-file: TERM-202 DISTINCTION-009 — filed from the same exchange, Proposed, Open or Deferred -->
 
 # TERM-200: curation (consumption that redistributes further consumption)
 

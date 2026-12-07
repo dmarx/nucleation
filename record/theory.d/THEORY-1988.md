@@ -1,6 +1,6 @@
 ---
 number: 1988
-status: Proposed
+status: Active
 formerly:
 - THEORY-tmpup8ol
 promote_when: >-
@@ -17,7 +17,15 @@ statement: >-
   obligations are owed, and that because it must also account for rights of
   authority to change what is owed it must be a multi-level theory, of
   authority over as well as of owing to
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". It is a premise of entries a manuscript's argument works in, and
+    the review found nothing on the record against holding it.
 tags:
 - ethics
 - society-and-governance
@@ -39,7 +47,6 @@ summary: >-
   reply is [LIT-2746](../literature.d/LIT-2746.md). The wording is the reader's; adopting it is the
   owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-735 — Proposed or new; the reading and the claim it corroborates -->
 
 # THEORY-1988: Contractualism needs a multi-level rights theory
 

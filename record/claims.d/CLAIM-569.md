@@ -101,9 +101,6 @@ summary: >-
 complements:
 - CLAIM-594
 ---
-<!-- inactive-ok-file: CLAIM-758 — Proposed; cited in this filing of 2026-11-19 -->
-<!-- inactive-ok-file: CASE-200 CASE-210 CASE-211 — Proposed; A's proposals of 2026-11-04 and the entries filed beside them, cited as filed -->
-<!-- inactive-ok-file: TERM-116 — Proposed or new; entries of 2026-11-05 from A's fourth paste and the assistant, cited as open -->
 
 # CLAIM-569: Cheap to keep is not cheap to acquire
 
@@ -304,7 +301,6 @@ A43 listed the trade as a hypothesis (H3), hedged "under some workloads", and A3
 
 No status change.
 
-<!-- inactive-ok-file: CLAIM-1319 — Proposed; filed or cited in the note of 2026-11-24 from the exchange 'Memes, Contracts, and Systemic Normativity', cited with their standing -->
 
 ## Note of 2026-11-24: the exchange 'Memes, Contracts, and Systemic Normativity', U21 and A30
 

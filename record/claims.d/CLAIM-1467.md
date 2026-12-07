@@ -68,7 +68,7 @@ summary: >-
 ---
 
 <!-- inactive-ok-file: TERM-192 — filed from the same exchange, Proposed or Open -->
-<!-- inactive-ok-file: THEORY-125 THEORY-126 CLAIM-440 — Proposed; the held reading and claim set beside this one -->
+<!-- inactive-ok-file: THEORY-126 CLAIM-440 — Proposed; the held reading and claim set beside this one -->
 
 # CLAIM-1467: Composite affect is not the aggregate of constituent affect
 

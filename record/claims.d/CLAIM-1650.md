@@ -1,6 +1,6 @@
 ---
 number: 1650
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmpscmr2
 title: 'Judging relief needs memory of the demands and their amendments'
@@ -14,7 +14,15 @@ statement: >-
   lose what decides their continuity; so the memory relief needs keeps
   conditions of assessment, not only past outcomes, and the incapacity is
   the organization's unless some other party keeps them
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 role: thesis
 warrant: interpretive
 defeated_if: >-

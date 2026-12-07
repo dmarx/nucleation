@@ -1,6 +1,6 @@
 ---
 number: 1243
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmp80ny9
 title: 'Three kinds of relational uncertainty'
@@ -12,7 +12,7 @@ statement: >-
   specifications, resolved by negotiation or arbitration; and constitutive
   indeterminacy, no arrangement yet fixing what the relationship requires,
   resolved only by forming one
-version: 2
+version: 3
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -31,6 +31,13 @@ history:
     whose first line is realizability, so it takes part in that line's
     argument. Applied in the ADR-085 sweep of 2026-12-02, which brought
     the record into line with the rule. No other change.
+- version: 3
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 tags:
 - pragmatics
 - society-and-governance
@@ -61,8 +68,8 @@ summary: >-
   (ChatGPT, in the exchange 'Memes, Contracts, and Systemic Normativity');
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1615 CLAIM-1653 — Proposed; the claims A cites and the one its closing line restates -->
-<!-- inactive-ok-file: CLAIM-044 CLAIM-151 CLAIM-430 CLAIM-1317 — Proposed or new; this filing's entries and the held entries it maps to, cited with their standing -->
+<!-- inactive-ok-file: CLAIM-1615 — Proposed; the claims A cites and the one its closing line restates -->
+<!-- inactive-ok-file: CLAIM-044 CLAIM-151 CLAIM-430 — Proposed or new; this filing's entries and the held entries it maps to, cited with their standing -->
 
 # CLAIM-1243: Three kinds of relational uncertainty
 

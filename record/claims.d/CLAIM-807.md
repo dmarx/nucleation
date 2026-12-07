@@ -63,8 +63,8 @@ summary: >-
   Get Richer Power Laws", A42); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: THEORY-180 CLAIM-828 — Proposed or new -->
-<!-- inactive-ok-file: THEORY-2193 ARG-190 THEORY-1429 — Proposed or Rejected; the reading of Yang filed 2026-11-22, the argument that takes it out of the grounds, and Kuehn's classification cited in the note -->
+<!-- inactive-ok-file: CLAIM-828 — Proposed or new -->
+<!-- inactive-ok-file: THEORY-2193 ARG-190 — Proposed or Rejected; the reading of Yang filed 2026-11-22, the argument that takes it out of the grounds, and Kuehn's classification cited in the note -->
 <!-- inactive-ok-file: THEORY-2164 — Proposed or Rejected; filed 2026-11-21 from the readings of Gutenkunst et al., Transtrum & Qiu, Amari, Park & Ozeki and Wei et al. -->
 
 # CLAIM-807: Newly active feature is quiet but consequential

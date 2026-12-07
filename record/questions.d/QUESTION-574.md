@@ -23,7 +23,7 @@ summary: >-
   transformative experience ([LIT-3287](../literature.d/LIT-3287.md), [LIT-3304](../literature.d/LIT-3304.md), both Deferred) are the
   works A names. The wording is A's; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1036 CLAIM-1423 LIT-3287 LIT-3304 TERM-128 — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- inactive-ok-file: CLAIM-1036 CLAIM-1423 LIT-3287 LIT-3304 — Proposed, Rejected or new; entries this filing cites as open -->
 
 # QUESTION-574: When does deliberately seeking an externally mediated transformation of oneself constitute participation in one's own formation, and what must be kept of the formation's provenance for it to count?
 

@@ -144,8 +144,7 @@ summary: >-
   fixed mechanism ([CLAIM-582](CLAIM-582.md)). No claim joined constraint, amortization and
   capability.
 ---
-<!-- inactive-ok-file: ADR-144 ADR-147 ADR-149 CLAIM-1595 CLAIM-1596 CLAIM-1609 CLAIM-1690 CLAIM-1693 CLAIM-1694 CLAIM-1740 — Proposed, Rejected or new; entries this filing cites as open -->
-<!-- inactive-ok-file: CLAIM-1455 — Proposed or Open; filed from the exchange 'Alignment consequences brainstorm' on 2026-11-26, cited in its dated note -->
+<!-- inactive-ok-file: ADR-144 ADR-147 ADR-149 CLAIM-1690 CLAIM-1693 CLAIM-1694 CLAIM-1740 — Proposed, Rejected or new; entries this filing cites as open -->
 <!-- inactive-ok-file: CLAIM-755 — Proposed; cited in this filing of 2026-11-19 -->
 
 # CLAIM-761: Stabilized constraints as stored work
@@ -212,7 +211,6 @@ operations widen substantive freedom, and for whom, is [CLAIM-352](CLAIM-352.md)
 question, and A37 itself kept it open.
 
 ## Note of 2026-11-22: the separation, applied to three cases
-<!-- inactive-ok-file: CLAIM-891 — new; filed by LEAD-108's run of 2026-11-22 -->
 
 [LEAD-108](../leads.d/LEAD-108.md)'s model keeps feasibility, lifetime cost and who pays apart, as
 this claim does, and the three cases show them parting ([CASE-326](../cases.d/CASE-326.md)). A
@@ -251,7 +249,6 @@ rests on this claim; this claim does not rest on H3. [LEAD-293](../leads.d/LEAD-
 it on one cluster. No status change.
 
 ## Note of 2026-11-26: the exchange "Alignment consequences brainstorm" (ChatGPT, U14–A25), "stored consequentiality"
-<!-- inactive-ok-file: CLAIM-1451 — Proposed; filed from the same exchange on 2026-11-26 -->
 
 A25 §1 calls the governed record "a concrete realization of Nucleation's account of stored work" in this claim: a rejected hypothesis whose standing changes in the record makes "dependent uses become reviewable", so "some of that significance becomes recoverable at lower cost", which A names "stored consequentiality". As an instance of this claim's thesis it shows the first half only, as [ARG-240](../arguments.d/ARG-240.md) found for another of A's instances: the record lowers the cost of finding what a rejection affects, and names no per-task budget within which the finding was infeasible before. A case where an inquiry could not have traced a retraction's dependants within a fixed budget without the record would be the instance this claim needs; [CASE-086](../cases.d/CASE-086.md) (the retracted finding and its descendants) is the nearest held case. The claim A25 does add is about the rules, not stored work ([CLAIM-1451](CLAIM-1451.md)). An analogy; no edge. The note is the assistant's (Claude, in this session). No status change.
 

@@ -85,7 +85,7 @@ summary: >-
   either from rights or obligations. The wording is A's; adopting it is
   the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-743 CASE-282 — filed from the same exchange, Proposed or new -->
+<!-- inactive-ok-file: CASE-282 — filed from the same exchange, Proposed or new -->
 <!-- inactive-ok-file: TERM-080 — Proposed; the record's nearest entries, cited with their standing -->
 
 # CLAIM-738: Rights, demands and commitments are distinct
@@ -193,7 +193,7 @@ The aquifer, [CASE-282](../cases.d/CASE-282.md), puts all three to work in one a
   *claim-right* is not the same as an ordinary asserted *claim*."
 
 ## Note of 2026-11-17: Darwall, through Stern: an asserted demand has no warrant of its own, but obligation is legitimate demandability
-<!-- inactive-ok-file: THEORY-1975 LIT-2756 — new or Unavailable; the reading filed on 2026-11-18 and the unread book it stands in for -->
+<!-- inactive-ok-file: LIT-2756 — new or Unavailable; the reading filed on 2026-11-18 and the unread book it stands in for -->
 
 Stern 2014, read ([NOTE-2065](../notes.d/NOTE-2065.md), [THEORY-1975](../theory.d/THEORY-1975.md)), standing in for Darwall 2006 ([LIT-2756](../literature.d/LIT-2756.md)). The THEORY now `corroborates` this claim, which does not rest on it.
 
@@ -204,6 +204,5 @@ Stern 2014, read ([NOTE-2065](../notes.d/NOTE-2065.md), [THEORY-1975](../theory.
 No status changes.
 
 ## Note of 2026-11-17: Hohfeld, read
-<!-- inactive-ok-file: THEORY-1984 — new reading and theory of 2026-11-18, Proposed -->
 
 Hohfeld 1913, read ([NOTE-2071](../notes.d/NOTE-2071.md), [THEORY-1984](../theory.d/THEORY-1984.md)): corroboration for legal relations, which the THEORY carries. Hohfeld's positions are logically independent, as the claim says rights, demands and commitments are: "X's right that Y should not eat the food persists even though X's own privilege of doing so has been extinguished" (pp. 36–37), and whether a privilege should carry protective claims "is ultimately a question of justice and policy" (p. 36); he warns that "the term 'rights' tends to be used indiscriminately to cover what in a given case may be a privilege, a power, or an immunity" (p. 30). He does not discuss demands or commitments, so the corroboration is for the general point that normative positions do not entail one another, not for the claim's three terms; the claim's own body already warns that a Hohfeldian claim-right is not the record's CLAIM. No status changes.

@@ -129,8 +129,7 @@ works:
 - governance-of-possibility
 - governance-of-becoming
 ---
-<!-- inactive-ok-file: CASE-237 — Proposed; filed on 2026-11-12 from "Identify Synthesis Opportunities", cited in its note -->
-<!-- inactive-ok-file: CASE-210 CLAIM-584 TERM-107 — Proposed; components cited with their standing -->
+<!-- inactive-ok-file: CLAIM-584 — Proposed; components cited with their standing -->
 <!-- inactive-ok-file: ARG-053 — Rejected; the inference from use counts this replaces -->
 
 # CLAIM-632: Capacity records bound reserve readiness

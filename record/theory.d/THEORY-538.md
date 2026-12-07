@@ -46,7 +46,7 @@ summary: >-
   counting beliefs Dennett doubts exists. Proposed, and a rival of both
   Block's psychologism and Searle's causal-powers account.
 ---
-<!-- inactive-ok-file: THEORY-023 THEORY-036 THEORY-043 THEORY-092 THEORY-433 THEORY-638 THEORY-691 — Proposed; named as related or rival accounts in Connections and prose, not leaned on as settled -->
+<!-- inactive-ok-file: THEORY-023 THEORY-036 THEORY-043 THEORY-092 THEORY-433 THEORY-638 — Proposed; named as related or rival accounts in Connections and prose, not leaned on as settled -->
 
 # THEORY-538: Belief is intentional-stance predictability
 

@@ -49,7 +49,6 @@ summary: >-
   in this session); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-668 — Proposed; the premise that a record can represent who contributed -->
 <!-- inactive-ok-file: CLAIM-1213 — new; filed from the same exchange -->
 
 # CLAIM-1299: Attributions as reliable as the attributing step

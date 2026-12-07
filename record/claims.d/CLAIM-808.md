@@ -44,8 +44,8 @@ summary: >-
   [CLAIM-812](CLAIM-812.md), the assistant's.
 ---
 
-<!-- inactive-ok-file: CLAIM-813 CLAIM-812 CASE-302 ARG-138 LIT-354 — Proposed or new, or Deferred works not yet read, or Unavailable; filed with this claim -->
-<!-- inactive-ok-file: ARG-131 CLAIM-833 THEORY-2155 THEORY-2156 — Proposed or Rejected entries filed on 2026-11-21 from the exchange "Rich Get Richer Power Laws" and from the readings of its works, or Deferred works not yet read -->
+<!-- inactive-ok-file: ARG-138 LIT-354 — Proposed or new, or Deferred works not yet read, or Unavailable; filed with this claim -->
+<!-- inactive-ok-file: ARG-131 CLAIM-833 — Proposed or Rejected entries filed on 2026-11-21 from the exchange "Rich Get Richer Power Laws" and from the readings of its works, or Deferred works not yet read -->
 
 # CLAIM-808: Watanabe strata connect to hyperribbons
 

@@ -47,7 +47,7 @@ summary: >-
   ([CLAIM-463](CLAIM-463.md)) is not shown. The wording is A's (ChatGPT, in the exchange "Explain Questions Answer Game"); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-1530 CLAIM-1534 CLAIM-1533 — filed from the same exchange, Proposed, Open or Deferred -->
+<!-- inactive-ok-file: CLAIM-1534 — filed from the same exchange, Proposed, Open or Deferred -->
 
 # CLAIM-1539: Cheaper generation can set a reinforcing loop in which shallower review makes upstream diligence less rewarding
 

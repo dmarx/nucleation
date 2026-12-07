@@ -40,8 +40,6 @@ summary: >-
 complements:
 - CLAIM-344
 ---
-<!-- inactive-ok-file: CLAIM-1400 — Proposed; the nearer support for A's point -->
-<!-- inactive-ok-file: CLAIM-1371 — Proposed, Rejected or new; entries this filing cites as open -->
 
 # CLAIM-1704: An intention legitimate within a jurisdiction does not warrant expanding it, and a purpose can become sovereign over the person or institution pursuing it, so the sovereignty of a purpose is not the sovereignty of its bearer
 

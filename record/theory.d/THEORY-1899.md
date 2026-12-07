@@ -1,6 +1,6 @@
 ---
 number: 1899
-status: Proposed
+status: Active
 formerly:
 - THEORY-tmpr8g5y
 promote_when: >-
@@ -19,7 +19,15 @@ statement: >-
   model to RL-level accuracy on AIME while sampling the base model's token
   there drops the RL model to base level, RLVR rarely promoting tokens the
   base model found unlikely
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". It is a premise of entries a manuscript's argument works in, and
+    the review found nothing on the record against holding it.
 tags:
 - learning-theory
 - representation-learning
@@ -38,8 +46,6 @@ summary: >-
   paths are added. The wording is the reader's; adopting it is the owner's
   call.
 ---
-<!-- inactive-ok-file: THEORY-1880 — Proposed; new entries filed in the same contribution -->
-<!-- inactive-ok-file: CLAIM-576 — Proposed; the claim this account bears on indirectly -->
 
 # THEORY-1899: RLVR acts through a few high-divergence tokens
 

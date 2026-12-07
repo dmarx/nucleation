@@ -205,7 +205,6 @@ In the exchange "Individuation, Possibility, and Disposition" (2026-11-06 to 07)
 
 A58 §4 cites this claim for a third state that "can alter the stability threshold of the meaning–authority feedback loop", and as "a possible mechanism for institutional memory, conceptual entrenchment, and path-dependent interpretation". At the threshold this claim says the regime reduces to stronger two-variable couplings. The part that does not reduce is the slow mode away from it, which A also states. The mechanism reading has no case in the record, as this claim's "What it does not say" warns. The reader rechecked the threshold condition on 20,000 random draws, with no mismatch. No status changes.
 
-<!-- inactive-ok-file: CLAIM-1070 — Proposed; filed in this filing of 2026-11-23 (third share) -->
 
 ## Note of 2026-11-23: an industrial reading
 
@@ -220,7 +219,6 @@ thesis using it is [CLAIM-1070](CLAIM-1070.md); no edge is written from here.
 
 ## Note of 2026-11-23: a grammar of permission, from "Explain First Contact RL"
 
-<!-- inactive-ok-block: CLAIM-1119 CLAIM-996 — Proposed; filed from the exchange -->
 A56 §7 of the exchange "Explain First Contact RL" (ChatGPT, 2026-11-23)
 describes this claim's mechanism in an organization's authorization of
 inquiry, without citing it: "Over time, a particular grammar of permission

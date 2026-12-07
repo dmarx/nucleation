@@ -91,9 +91,7 @@ summary: >-
 bears_on:
 - QUESTION-083
 ---
-<!-- inactive-ok-file: CASE-313 — Proposed, filed 2026-11-22 by LEAD-065's study and cited in the note of that date -->
 <!-- inactive-ok-file: TERM-053 — Superseded by ADR-070 (conferral, TERM-103; grant, TERM-101); cited as the term of its time -->
-<!-- inactive-ok-file: THEORY-142 — Proposed or Deferred; open claims, unread works and readings cited as open, nothing here rests on their being settled -->
 
 # CLAIM-279: Denoiser, critic, re-noiser are regimes
 

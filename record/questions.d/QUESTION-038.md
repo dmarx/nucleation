@@ -1,10 +1,10 @@
 ---
 number: 38
-status: Open
+status: Answered
 formerly:
 - QUESTION-tmpw6fmc
 title: 'What turns a structure that persists into an anchor that later structure can be built on?'
-version: 3
+version: 4
 history:
 - version: 2
   date: '2026-10-14'
@@ -19,6 +19,12 @@ history:
     A dated note: the exchange 'Alignment consequences brainstorm'
     (ChatGPT, 2026-11-26), A33 §5 and A34's H1 (see the note). No
     other change.
+- version: 4
+  date: '2026-12-07'
+  note: >-
+    Answered, at the owner's word in the promotion review of 2026-12-07:
+    "mark the eight questions Answered". Its answer CLAIM-182 is Active
+    from the same change (ADR-049).
 tags:
 - design-rationale
 - epistemology
@@ -35,8 +41,6 @@ summary: >-
 ---
 <!-- inactive-ok-file: CLAIM-1422 CLAIM-1362 — Proposed or Open; filed from the exchange 'Alignment consequences brainstorm' on 2026-11-26, cited in its dated note -->
 <!-- inactive-ok-file: CLAIM-180 — Proposed; cited in the note of 2026-11-07 -->
-<!-- inactive-ok-file: THEORY-307 — Proposed; the second account filed from LIT-787, cited as an ancestor and not leaned on -->
-<!-- inactive-ok-file: CLAIM-182 CLAIM-185 — Proposed; open, and cited as open: the theses and objections of the nucleating-argument line are under test, not settled -->
 
 # QUESTION-038: What turns a structure that persists into an anchor that later structure can be built on?
 

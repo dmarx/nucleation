@@ -53,7 +53,7 @@ summary: >-
 bears_on:
 - QUESTION-025
 ---
-<!-- inactive-ok-file: THEORY-2190 CLAIM-860 — Proposed; the reading of Bui et al. filed 2026-11-22, and the assistant's norm-growth claim -->
+<!-- inactive-ok-file: CLAIM-860 — Proposed; the reading of Bui et al. filed 2026-11-22, and the assistant's norm-growth claim -->
 <!-- inactive-ok-file: THEORY-825 — Proposed; the general claim this measurement was narrowed from, filed to carry it -->
 <!-- inactive-ok-file: THEORY-196 — Proposed; other encodings of hierarchy and the paper this one tests, named in Connections, not leaned on -->
 

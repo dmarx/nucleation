@@ -35,8 +35,7 @@ summary: >-
   autonomy, intention and sovereignty. The wording is A's; adopting it is
   the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1606 — Proposed; the six questions the decompositions overlap -->
-<!-- inactive-ok-file: CLAIM-1390 CLAIM-1396 CLAIM-1727 — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- inactive-ok-file: CLAIM-1396 CLAIM-1727 — Proposed, Rejected or new; entries this filing cites as open -->
 
 # CLAIM-1734: Alignment of intelligence, of motivation, of will and of development are four problems that the optimizer picture compresses into finding a suitable objective
 

@@ -2,7 +2,7 @@
 number: 746
 formerly:
 - CLAIM-tmpx1g4r
-status: Proposed
+status: Active
 title: 'Four distinct judgments about an authority'
 statement: >-
   Four judgments about an authority are distinct: the warrant of the
@@ -11,7 +11,7 @@ statement: >-
   capacity to reach compliant arrangements and correct failures by permitted
   means; neither of the first two follows from any of the others, and of the
   last two only the dynamic one implies the static one, for what it reaches
-version: 4
+version: 5
 history:
 - version: 2
   date: '2026-11-18'
@@ -33,6 +33,15 @@ history:
     manuscript in scratch/manuscripts/governance-of-possibility/ states
     its proposition or uses it as a step, in §13.1, §13.4, §14.4. No other
     change.
+- version: 5
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, or it is a premise of
+    entries that are, and the review found nothing on the record against
+    holding it. Held back until the questions its premises answer were set
+    Answered, in the same change.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -82,7 +91,6 @@ summary: >-
   arrangements it reaches. The wording is A's, as corrected; adopting it
   is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-737 TERM-126 CLAIM-739 — filed from the same exchange, Proposed or new -->
 <!-- inactive-ok-file: CLAIM-624 — Proposed; where the link from authority to capability obligations is noted -->
 
 # CLAIM-746: Four distinct judgments about an authority

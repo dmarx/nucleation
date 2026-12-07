@@ -40,7 +40,7 @@ summary: >-
   not ([ARG-212](../arguments.d/ARG-212.md), [CLAIM-974](../claims.d/CLAIM-974.md)). Proposed until its theorems are
   checked independently and its checker implemented as described.
 ---
-<!-- inactive-ok-file: ARG-211 ARG-212 CLAIM-974 CLAIM-949 CLAIM-965 CLAIM-783 TERM-154 THEORY-2259 — Proposed or Rejected; the arguments and counter filed from this reading, and the entries it bears on -->
+<!-- inactive-ok-file: ARG-211 ARG-212 CLAIM-974 CLAIM-949 CLAIM-965 TERM-154 THEORY-2259 — Proposed or Rejected; the arguments and counter filed from this reading, and the entries it bears on -->
 
 # THEORY-2260: Intersection types need a value restriction
 

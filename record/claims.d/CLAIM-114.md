@@ -1,6 +1,6 @@
 ---
 number: 114
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmpwsbib
 title: 'Drift marked by a pragmatic phase change'
@@ -9,7 +9,7 @@ statement: >-
   change, the first generation at which a different communicative
   configuration dominates, which per-step error in surface content does not
   show
-version: 3
+version: 4
 history:
 - version: 2
   date: '2026-10-29'
@@ -32,6 +32,15 @@ history:
     trajectories that "need not coincide". A proposed marker of
     divergence between surface and configuration along a chain, which
     QUESTION-013 asks about; it does not answer when. No other change.
+- version: 4
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it. Its
+    untested defeater is carried by LEAD-174, at the owner's ruling:
+    "promote them and move the untested defeaters into LEADs".
 role: thesis
 warrant: interpretive
 defeated_if: >-

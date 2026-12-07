@@ -66,7 +66,7 @@ summary: >-
   Normativity"); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-432 CLAIM-431 CLAIM-1296 CLAIM-1169 CLAIM-624 LIT-1430 CLAIM-1252 — Proposed or Unavailable; the rival answers, the owner's thread and Bakan, cited by A46 -->
+<!-- inactive-ok-file: CLAIM-432 CLAIM-431 CLAIM-624 LIT-1430 — Proposed or Unavailable; the rival answers, the owner's thread and Bakan, cited by A46 -->
 
 # CLAIM-1322: Sociopathy: legibility without standing
 
@@ -128,7 +128,6 @@ application "has itself been criticized".
 
 ## Note of 2026-11-24: the owner's objection, direct authority is not answerability
 
-<!-- inactive-ok-file: CLAIM-1320 TERM-169 TERM-170 — Proposed or new; the owner's objection and the two terms it splits this claim's profile into -->
 
 The owner objected ([CLAIM-1320](CLAIM-1320.md)): an institution "can still respect the
 standing and claims of its constituents without giving them direct
@@ -144,7 +143,6 @@ claim to the second reading. The wording of this note is the assistant's
 
 ## Note of 2026-11-26: the exchange "Alignment consequences brainstorm" (ChatGPT, U6–A11)
 
-<!-- inactive-ok-file: CLAIM-1251 — Proposed; the objection and the owner's claim the note names -->
 
 An application, no edge. A11 §6 states the claim correctly, as "a
 functional account of an institution that can understand people

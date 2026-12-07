@@ -74,8 +74,7 @@ summary: >-
   past the deadline. The wording is the assistant's (Claude, in this
   session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CASE-380 CLAIM-979 — new; the executed study and the alternative reading filed with this claim for LEAD-168 -->
-<!-- inactive-ok-file: CLAIM-879 — Proposed; LEAD-068's result on the timing margin, cited for comparison -->
+<!-- inactive-ok-file: CLAIM-979 — new; the executed study and the alternative reading filed with this claim for LEAD-168 -->
 
 # CLAIM-978: Fixed policies part only at a withheld order
 

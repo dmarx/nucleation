@@ -42,7 +42,6 @@ summary: >-
   (ChatGPT, at A30 of the exchange "Contemporary Advertising Ecosystem");
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-732 — Proposed; the claim this one generalizes -->
 
 # CLAIM-1900: A reform introduced without its complements can raise legibility without raising autonomy
 

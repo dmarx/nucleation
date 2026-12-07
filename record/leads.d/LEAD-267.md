@@ -55,9 +55,8 @@ summary: >-
   exchange "Memes, Contracts, and Systemic Normativity"); adopting it is the
   owner's call.
 ---
-<!-- inactive-ok-file: TERM-178 — not in force; named in the line-hygiene history note as relation targets -->
 
-<!-- inactive-ok-file: CLAIM-1220 CLAIM-1253 CLAIM-1255 TERM-163 — Proposed, Deferred or Rejected; filed or cited in the filing of the exchange 'Memes, Contracts, and Systemic Normativity', whatever their standing -->
+<!-- inactive-ok-file: TERM-163 — Proposed, Deferred or Rejected; filed or cited in the filing of the exchange 'Memes, Contracts, and Systemic Normativity', whatever their standing -->
 
 # LEAD-267: Simulate four constitutional organizations under changing environments, one with stable specifications and costly revision, one with concentrated executive direction, one preserving inherited relational constraints, one with differentiated authority and protected inquiry and reconfiguration pathways, measuring ordinary performance, coordination cost, continuity of commitments, upkeep, independent corrective capacity and the ability to realize legitimate revisions
 
@@ -100,5 +99,4 @@ organization B's design should move.
 
 ## Note of 2026-11-24: what the record already does, from U32 and A51 of the exchange 'Memes, Contracts, and Systemic Normativity'
 
-<!-- inactive-ok-block: CLAIM-1338 — Proposed or new; the executed studies and claims this note checks the lead against, and the owner's thesis it answers -->
 A first model need not start from [LEAD-218](LEAD-218.md)'s machinery: [CASE-412](../cases.d/CASE-412.md) already runs six budget regimes matched in ordinary output and measures readiness for a contingency, and its arm [CASE-397](../cases.d/CASE-397.md) measures, under the same regimes, whether an organization revises its specification for a new demand or excises it ("Under the peak rule, excision happens by default"). A51 Article 13: "[CASE-412](../cases.d/CASE-412.md) supplies a model of governmental arrangements that remain ordinarily functional while losing reconfiguration readiness". What stays open is A40's four constitutional architectures, authority ([CASE-325](../cases.d/CASE-325.md)'s relations) and the undefined "adequate response". Reframe the lead as an extension of [CASE-412](../cases.d/CASE-412.md)'s model. The owner's U32 holds that the series' proposed experiments are "largely already satisfied by prior work" ([CLAIM-1338](../claims.d/CLAIM-1338.md)). The note is the assistant's (Claude, in this session); whether to narrow, lower or close the lead is the owner's call. No status change.

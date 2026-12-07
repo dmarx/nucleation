@@ -1,6 +1,6 @@
 ---
 number: 264
-status: Proposed
+status: Active
 formerly:
 - CASE-tmpzh595
 title: 'Two workshops: withdrawal versus discretion'
@@ -8,7 +8,7 @@ statement: >-
   Two workshops with the same dependence and the same integration, the part
   able to withdraw and renegotiate in one and its terms set at the
   controlling agent's discretion in the other
-version: 3
+version: 4
 history:
 - version: 2
   date: '2026-11-15'
@@ -26,6 +26,13 @@ history:
     restates the case as "counterfactual authority" and proposes four
     variations as open arms; A49 §6 retells the workshops without
     naming the case. No other change.
+- version: 4
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 standing: fictional
 kind: thought-experiment
 tags:
@@ -55,8 +62,8 @@ summary: >-
   real case does. The wording is the assistant's (Claude, in this
   session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: TERM-123 TERM-124 — filed with this case, Proposed -->
-<!-- inactive-ok-file: CLAIM-603 CASE-256 CASE-257 TERM-083 — Proposed; the record's entries this case is built against, cited with their standing -->
+<!-- inactive-ok-file: TERM-124 — filed with this case, Proposed -->
+<!-- inactive-ok-file: CLAIM-603 CASE-257 — Proposed; the record's entries this case is built against, cited with their standing -->
 
 # CASE-264: Two workshops: withdrawal versus discretion
 
@@ -155,7 +162,6 @@ control, so it cannot be the contrast. That is why this case is
 fictional.
 
 ## Note of 2026-11-17: counterfactual authority and four open arms, from "Assess Depp Heard Abuse"
-<!-- inactive-ok-file: CASE-288 — filed from the exchange "Assess Depp Heard Abuse" on 2026-11-17, Proposed -->
 <!-- inactive-ok-file: CLAIM-364 — the entries A and this note set beside the case, cited with their standing -->
 
 A45 §13 of the exchange "Assess Depp Heard Abuse" (https://chatgpt.com/share/6afcb46d-83a8-83e9-9c85-4a0c3604405b, 2026-11-16) proposes a matched case that "combines the logic of CASE-264, which varies control over terms while holding dependence constant, with the historical and counterfactual concerns of [CLAIM-364](../claims.d/CLAIM-364.md)": two organizations with the same output, in both of which A can set B's terms; in one the capability is "constrained by rules B can meaningfully challenge through an independent process", in the other A "can change the terms unilaterally"; all decisions identical, no abuse, no complaint. "The difference lies in **counterfactual authority**, not presently observed harm." That is this case under another standard of answerability (an independent challenge rather than withdrawal and renegotiation), with the stronger stipulation that nothing observed differs. A relays the case faithfully.

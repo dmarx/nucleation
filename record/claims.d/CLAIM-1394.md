@@ -65,7 +65,7 @@ summary: >-
   [QUESTION-095](../questions.d/QUESTION-095.md) asks about for leaving results where they can be retrieved.
   The wording is A's; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-314 CLAIM-1068 CLAIM-180 CLAIM-182 CLAIM-1369 CLAIM-1440 TERM-186 — Proposed; the mechanisms and the leads this hypothesis is filed among on 2026-11-26 -->
+<!-- inactive-ok-file: CLAIM-314 CLAIM-1068 CLAIM-180 CLAIM-1369 TERM-186 — Proposed; the mechanisms and the leads this hypothesis is filed among on 2026-11-26 -->
 
 # CLAIM-1394: Accessible corpus growth can raise realization cost
 

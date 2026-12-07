@@ -71,7 +71,6 @@ works:
 - hyperarticles
 ---
 
-<!-- inactive-ok-file: CLAIM-668 THEORY-1758 CLAIM-1290 — Proposed; the owner's thesis, the claim on what a record represents, the reading and the assistant's gap fill -->
 
 # CLAIM-1273: Credit attaches where the contribution occurred
 

@@ -51,7 +51,7 @@ integrates:
 - QUESTION-442
 - ARG-018
 ---
-<!-- inactive-ok-file: CLAIM-355 CLAIM-412 CLAIM-439 TERM-082 CLAIM-440 THEORY-091 THEORY-662 — Proposed; components and citations, with their standing -->
+<!-- inactive-ok-file: CLAIM-412 CLAIM-439 TERM-082 CLAIM-440 THEORY-091 — Proposed; components and citations, with their standing -->
 <!-- inactive-ok-file: ARG-018 — Rejected; a component, the argument from illusions and reappraisal to CLAIM-412 -->
 
 # SYNTHESIS-019: Experience thesis: sufficiency still unstated

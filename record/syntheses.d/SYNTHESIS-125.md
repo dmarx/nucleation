@@ -220,8 +220,8 @@ integrates:
 - ARG-256
 ---
 
-<!-- inactive-ok-file: ARG-241 ARG-242 ARG-243 ARG-246 ARG-248 ARG-251 ARG-252 ARG-256 ARG-257 ARG-258 ARG-259 ARG-260 CASE-422 CASE-423 CASE-424 CASE-425 CASE-426 CASE-427 CLAIM-1209 CLAIM-1211 CLAIM-1214 CLAIM-1216 CLAIM-1217 CLAIM-1218 CLAIM-1219 CLAIM-1220 CLAIM-1221 CLAIM-1222 CLAIM-1225 CLAIM-1227 CLAIM-1230 CLAIM-1231 CLAIM-1233 CLAIM-1236 CLAIM-1241 CLAIM-1243 CLAIM-1244 CLAIM-1245 CLAIM-1249 CLAIM-1250 CLAIM-1251 CLAIM-1252 CLAIM-1253 CLAIM-1254 CLAIM-1255 CLAIM-1256 CLAIM-1257 CLAIM-1262 CLAIM-1264 CLAIM-1265 CLAIM-1266 CLAIM-1267 CLAIM-1268 CLAIM-1269 CLAIM-1270 CLAIM-1271 CLAIM-1272 CLAIM-1274 CLAIM-1275 CLAIM-1276 CLAIM-1278 CLAIM-1279 CLAIM-1284 CLAIM-1285 CLAIM-1286 CLAIM-1287 CLAIM-1288 CLAIM-1294 CLAIM-1295 CLAIM-1296 CLAIM-1298 CLAIM-1301 CLAIM-1303 CLAIM-1307 CLAIM-1308 CLAIM-1309 CLAIM-1313 CLAIM-1315 CLAIM-1316 CLAIM-1317 CLAIM-1318 CLAIM-1319 CLAIM-1322 CLAIM-1328 CLAIM-1329 CLAIM-1334 CLAIM-1336 CLAIM-1339 CLAIM-1340 CLAIM-1341 CLAIM-1343 CLAIM-1345 TERM-171 TERM-172 TERM-174 TERM-178 TERM-179 — Proposed or new; filed from the exchange 'Memes, Contracts, and Systemic Normativity' or the owner's sidebars, in this pull request -->
-<!-- inactive-ok-file: CASE-388 CLAIM-545 CLAIM-683 CLAIM-728 CLAIM-750 CLAIM-905 — Proposed; held entries the audited syntheses cite or drop -->
+<!-- inactive-ok-file: ARG-241 ARG-243 ARG-248 ARG-251 ARG-252 ARG-258 ARG-259 ARG-260 CASE-427 CLAIM-1209 CLAIM-1219 CLAIM-1250 CLAIM-1254 CLAIM-1262 CLAIM-1266 CLAIM-1270 CLAIM-1274 CLAIM-1276 CLAIM-1287 CLAIM-1294 CLAIM-1295 CLAIM-1301 CLAIM-1309 CLAIM-1313 CLAIM-1315 CLAIM-1322 CLAIM-1328 CLAIM-1329 CLAIM-1339 CLAIM-1343 — Proposed or new; filed from the exchange 'Memes, Contracts, and Systemic Normativity' or the owner's sidebars, in this pull request -->
+<!-- inactive-ok-file: CASE-388 CLAIM-683 CLAIM-728 CLAIM-750 — Proposed; held entries the audited syntheses cite or drop -->
 
 # SYNTHESIS-125: Memes, Contracts exchange: norms from reliance
 
@@ -652,7 +652,7 @@ readings' demands bear on different situations). The others:
 
 
 ### The joins of the manuscript governance-of-becoming, Part III
-<!-- inactive-ok-file: CLAIM-1237 CLAIM-1320 CLAIM-954 CASE-367 CLAIM-415 CLAIM-741 CLAIM-723 ARG-228 SYNTHESIS-102 CLAIM-745 CLAIM-670 CASE-336 CLAIM-946 CLAIM-909 CLAIM-1184 CLAIM-913 CASE-316 TERM-124 CLAIM-742 CLAIM-717 CLAIM-603 — Proposed or new; the joins' components and the entries their verdicts name, cited with their standing -->
+<!-- inactive-ok-file: CLAIM-954 CASE-367 CLAIM-415 SYNTHESIS-102 CLAIM-745 CLAIM-670 CLAIM-1184 CLAIM-913 TERM-124 CLAIM-603 — Proposed or new; the joins' components and the entries their verdicts name, cited with their standing -->
 
 The drafts of Articles 7 to 9 closed with 19 joins: J7.1 to J7.4, JR7.1
 and JR7.2; J8.1 to J8.5, JR8.1 and JR8.2; J9.1 to J9.6. An independent
@@ -743,7 +743,7 @@ and four failed as stated, of which J4.1 passed in a corrected form
 adopting it is the owner's call.
 
 ## Note of 2026-11-25: the verdicts on Part I's new joins J1.8 and J1.9
-<!-- inactive-ok-file: CLAIM-417 CLAIM-615 CLAIM-924 CASE-177 SYNTHESIS-040 SYNTHESIS-043 SYNTHESIS-046 SYNTHESIS-047 SYNTHESIS-049 SYNTHESIS-053 SYNTHESIS-077 SYNTHESIS-079 — Proposed; cited in the note of 2026-11-25 with the joins reader's verdicts -->
+<!-- inactive-ok-file: CLAIM-417 CASE-177 SYNTHESIS-040 SYNTHESIS-043 SYNTHESIS-047 SYNTHESIS-049 SYNTHESIS-077 — Proposed; cited in the note of 2026-11-25 with the joins reader's verdicts -->
 
 The refresh of the manuscript governance-of-becoming to A51's order
 (2026-11-25) added two joins to Article 1, which the section "The joins of
@@ -799,7 +799,6 @@ wording is the assistant's (Claude, in this session); adopting it is the
 owner's call.
 
 ## Note of 2026-11-25: two parts out of date, from the manuscript governance-of-becoming, Articles 7 and 8
-<!-- inactive-ok-file: TERM-169 TERM-170 CLAIM-1232 — Proposed or new; the claim, the owner's correction and its terms, and the two readings of U4 with the claim the ruling adds -->
 
 The drafts of Articles 7 and 8 found two places where this account
 predates the owner's rulings of 2026-11-24. Neither is corrected here:

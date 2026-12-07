@@ -1,6 +1,6 @@
 ---
 number: 217
-status: Proposed
+status: Active
 formerly:
 - TERM-tmpp0chc
 title: 'Justificatory stewardship'
@@ -13,7 +13,15 @@ statement: >-
   the practice that sustains justificatory continuity, the condition in
   which later agents can still exercise reason-responsive judgment about
   what they inherit
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 tags:
 - ethics
 - design-rationale
@@ -31,7 +39,6 @@ summary: >-
   The wording is A's (ChatGPT, at A5 of the exchange "Philosophical
   Discourse on Care Transfer"); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: TERM-126 — Proposed; the record's answerability, cited as the neighbour this term is held apart from -->
 
 # TERM-217: Justificatory stewardship
 

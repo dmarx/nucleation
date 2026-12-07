@@ -60,7 +60,7 @@ summary: >-
   hypothesis; nothing in the filing tests it. The wording is the
   assistant's (Claude, in this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1259 CLAIM-1054 CLAIM-1003 — Proposed; the readiness claims this one rests on or neighbours -->
+<!-- inactive-ok-file: CLAIM-1259 — Proposed; the readiness claims this one rests on or neighbours -->
 
 # CLAIM-1936: Under an arrangement that erodes the capability to reform it, the parts of that capability exercised only at a transition are lost first
 

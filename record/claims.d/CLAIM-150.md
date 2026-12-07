@@ -55,7 +55,6 @@ summary: >-
   conceptual argument; the mathematics and the experiments cannot
   supply it.
 ---
-<!-- inactive-ok-file: CLAIM-615 — filed from the same exchange, Proposed -->
 <!-- inactive-ok-file: CLAIM-417 — Proposed; cited in the note of 2026-11-07 -->
 <!-- inactive-ok-file: CLAIM-476 CLAIM-472 — Proposed; the claims that name this guard, cited as open -->
 <!-- inactive-ok-file: THEORY-038 — Proposed; cited for the categorial point it shares with THEORY-032, not as settled -->

@@ -81,7 +81,6 @@ summary: >-
   only at low budgets is a bundling forced by scarcity. The derivation is
   the reader's, from A's construction; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1201 — Proposed or Open; filed in the filing of the exchange 'Explain First Contact RL' of 2026-11-22 and cited in its note -->
 
 # CLAIM-564: Budgeted demand implications are antitone
 

@@ -37,7 +37,6 @@ summary: >-
   "Branch · Branch · Propose Executive Summaries"); adopting it is the
   owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1400 — Proposed; the claim this objection denies -->
 
 # CLAIM-1648: An adequately specified objective could include every requirement the organization must meet
 

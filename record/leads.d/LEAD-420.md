@@ -29,7 +29,6 @@ summary: >-
   "Contemporary Advertising Ecosystem"); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-1544 CLAIM-1634 — Proposed; the self-correction claims the note of 2026-12-06 names -->
 
 # LEAD-420: Compare centralized allocation, blocklists, publisher allowlists and shared advertiser pools on the same inventory
 

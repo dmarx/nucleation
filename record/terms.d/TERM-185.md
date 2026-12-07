@@ -1,6 +1,6 @@
 ---
 number: 185
-status: Proposed
+status: Active
 formerly:
 - TERM-tmp8nuak
 title: 'potential consequentiality'
@@ -14,7 +14,15 @@ statement: >-
   the least cost at which one exposes a difference of a given size, κ_ε;
   a difference is latently consequential when it is not consequential now
   and could become so within the envelope
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 tags:
 - individuation
 - agency
@@ -42,7 +50,7 @@ summary: >-
   adopting it is the owner's call.
 ---
 <!-- inactive-ok-file: THEORY-2436 — Proposed, Rejected or new; entries this filing cites as open -->
-<!-- inactive-ok-file: CLAIM-1002 CLAIM-1038 CLAIM-762 CLAIM-1350 CLAIM-1370 CLAIM-1414 CLAIM-1416 CLAIM-1423 — Proposed; filed, registered or cited in the filing of 2026-11-26 from the exchange "Alignment consequences brainstorm" -->
+<!-- inactive-ok-file: CLAIM-1414 CLAIM-1416 CLAIM-1423 — Proposed; filed, registered or cited in the filing of 2026-11-26 from the exchange "Alignment consequences brainstorm" -->
 
 # TERM-185: potential consequentiality
 

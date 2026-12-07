@@ -148,7 +148,7 @@ summary: >-
   [QUESTION-031](../questions.d/QUESTION-031.md) sets aside. The wording is A's; the status review of 2026-11-06
   adopted it.
 ---
-<!-- inactive-ok-file: CLAIM-1044 CLAIM-1175 ARG-239 — new; filed 2026-11-22 from the exchange "Explain First Contact RL", cited in the note of that date -->
+<!-- inactive-ok-file: CLAIM-1044 ARG-239 — new; filed 2026-11-22 from the exchange "Explain First Contact RL", cited in the note of that date -->
 
 # CLAIM-574: Yoneda distinctions grow with the probes
 
@@ -298,6 +298,6 @@ In the exchange "Explain First Contact RL" (ChatGPT, shared 2026-11-22), A11 §2
 
 ## Note of 2026-11-26: the exchange "Alignment consequences brainstorm" (ChatGPT, U13–A23)
 
-<!-- inactive-ok-file: TERM-185 CLAIM-1416 — Proposed; filed from the exchange of 2026-11-26 -->
+<!-- inactive-ok-file: CLAIM-1416 — Proposed; filed from the exchange of 2026-11-26 -->
 
 On the owner's U13 ("elaborate on the geometry of potential consequentiality", [TERM-185](../terms.d/TERM-185.md)), A23 §3 defines D_{B,T}^g(x, x′), the largest outcome difference over a family of witness contexts and probes "attainable from the current organization within budget B and time T", and says it "closely resembles Nucleation's resource-bounded Yoneda profiles" in this claim. "The proposed extension is to include not only presently available probes, but also probes that become available through attainable organizational development." That is a fair reading. This claim's monotonicity carries over when the witness families are nested in B and T: configurations equivalent under a larger envelope are equivalent under each smaller one. A23's "present consequential equivalence does not establish potential consequential equivalence" is this claim's "an equivalence a richer regime breaks was relative to its regime, not false". A23's κ_ε is the budget at which a pair first separates ([CLAIM-1416](CLAIM-1416.md), the assistant's). The comparison needs one witness family common to both configurations, which A23 states ("For fixed common witness families"). No change of status or statement.

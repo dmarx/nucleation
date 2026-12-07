@@ -102,7 +102,7 @@ answers:
 ---
 <!-- inactive-ok-file: TERM-053 — Superseded by ADR-070 (conferral, TERM-103; grant, TERM-101); cited as the term of its time -->
 <!-- inactive-ok-file: THEORY-151 — Proposed; cited in the note of 2026-10-21, nothing here rests on them -->
-<!-- inactive-ok-file: CLAIM-1556 CLAIM-1559 — Proposed; filed from the exchange "Hyper Palatable Foods Explained" on 2026-11-28 -->
+<!-- inactive-ok-file: CLAIM-1556 — Proposed; filed from the exchange "Hyper Palatable Foods Explained" on 2026-11-28 -->
 # CLAIM-277: Trust as a regularity of earned grants
 
 ## The claim
@@ -280,7 +280,6 @@ lacking. The claim is unchanged.
 
 ## Note of 2026-11-24: the exchange 'Memes, Contracts, and Systemic Normativity', A20
 
-<!-- inactive-ok-file: CLAIM-1216 CLAIM-1221 — new; filed from A20 and A24 of the exchange on 2026-11-24 -->
 
 A20 §10 (ChatGPT, 2026-11-24) cites this claim for "the emergence of
 durable authority through trust" and extends the loop from grants to

@@ -1,6 +1,6 @@
 ---
 number: 428
-status: Proposed
+status: Active
 formerly:
 - CASE-tmp0bk10
 title: "The tobacco industry's management of demand and doubt"
@@ -11,7 +11,15 @@ statement: >-
   marketing denied, so the demand their sales answered and the public
   understanding that could have constrained it were both partly theirs to
   shape
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 standing: documented
 kind: specimen
 tags:
@@ -40,7 +48,7 @@ summary: >-
   behind [CLAIM-1249](../claims.d/CLAIM-1249.md) (manufactured doubt raises the action threshold); it
   held no case of the industry. The wording is A's (ChatGPT, in the exchange "Alignment consequences brainstorm"); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1249 CLAIM-1430 CLAIM-1443 CLAIM-1398 CLAIM-1287 — Proposed or new; the claims this case illustrates, the owner's thesis it answers and held entries it is set beside -->
+<!-- inactive-ok-file: CLAIM-1430 CLAIM-1443 CLAIM-1398 CLAIM-1287 — Proposed or new; the claims this case illustrates, the owner's thesis it answers and held entries it is set beside -->
 
 # CASE-428: The tobacco industry's management of demand and doubt
 

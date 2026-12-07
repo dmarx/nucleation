@@ -1,6 +1,6 @@
 ---
 number: 1232
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmp590sw
 title: 'Memes can diversify the perspectives they touch'
@@ -10,7 +10,7 @@ statement: >-
   a meme is taken up by carriers whose own characters it seeds differently,
   so its circulation can diversify the perspectives it touches rather than
   copy one, as in the death of the author
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-11-25'
@@ -21,6 +21,13 @@ history:
     wording line the entry lacked (the review of the manuscript
     governance-of-becoming, Part III, Part A, corrections 2.3 and 2.18).
     No other change; no change of status.
+- version: 3
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -57,7 +64,7 @@ summary: >-
   reproduction makes those readings into perspectives. Barthes's essay is
   registered as LIT-3225 (Deferred, not read).
 ---
-<!-- inactive-ok-file: CLAIM-1218 CLAIM-1227 CLAIM-1278 CLAIM-171 CLAIM-621 — Proposed; the owner's readings and the held claims this extends -->
+<!-- inactive-ok-file: CLAIM-171 — Proposed; the owner's readings and the held claims this extends -->
 <!-- inactive-ok-file: LIT-3225 — Deferred; Barthes's essay, registered for this claim and not read -->
 
 # CLAIM-1232: Memes can diversify the perspectives they touch

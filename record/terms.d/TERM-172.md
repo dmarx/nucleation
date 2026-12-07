@@ -1,6 +1,6 @@
 ---
 number: 172
-status: Proposed
+status: Active
 formerly:
 - TERM-tmpet5z8
 title: 'meme'
@@ -9,7 +9,15 @@ statement: >-
   which organization forms, or a transmissible expression of a perspective's
   characteristic organization; and which role it plays: seed, scaffold,
   constraint, product, carrier or probe
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 complements:
 - TERM-027
 - TERM-098
@@ -33,7 +41,7 @@ summary: >-
   assistant's (Claude, in this session); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-142 CLAIM-621 CLAIM-1218 CLAIM-1227 CLAIM-1275 CLAIM-1278 CLAIM-1285 CLAIM-1286 LIT-3237 — Proposed, Deferred or Rejected; entries filed from the exchange 'Memes, Contracts, and Systemic Normativity' and held entries it is read against, cited whatever their standing -->
+<!-- inactive-ok-file: CLAIM-142 LIT-3237 — Proposed, Deferred or Rejected; entries filed from the exchange 'Memes, Contracts, and Systemic Normativity' and held entries it is read against, cited whatever their standing -->
 
 # TERM-172: meme
 

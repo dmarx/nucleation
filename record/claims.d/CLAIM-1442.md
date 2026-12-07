@@ -56,8 +56,7 @@ summary: >-
   The wording is the assistant's (Claude, in this session); adopting it is
   the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-709 — not in force; named in the line-hygiene history note as relation targets -->
-<!-- inactive-ok-file: CLAIM-1436 CLAIM-545 THEORY-1943 THEORY-300 CLAIM-1388 — Proposed or new; the claims and readings it rests on, its counter and the lead -->
+<!-- inactive-ok-file: CLAIM-1436 THEORY-1943 THEORY-300 CLAIM-1388 — Proposed or new; the claims and readings it rests on, its counter and the lead -->
 
 # CLAIM-1442: Coercive control works partly as a standing load on the target's capacity to govern itself
 

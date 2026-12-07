@@ -1,6 +1,6 @@
 ---
 number: 1137
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmpm9sp7
 title: 'Adaptation speed times passed noise is constant'
@@ -10,7 +10,7 @@ statement: >-
   from white noise of intensity σ², kσ²/2, is σ² ln(1/δ)/2 whatever k is, so
   a deadline H for the step sets a floor σ² ln(1/δ)/(2H) on the noise the
   reference passes
-version: 2
+version: 3
 role: thesis
 warrant: demonstrated
 defeated_if: An error in the derivation or the check; or a reference following
@@ -24,6 +24,13 @@ history:
     governing-possibility, governing-possibility as well, as proposed in
     the black-sheep section of the readiness and realizability executive
     summary, rechecked and checked against ADR-085. No other change.
+- version: 3
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 tags:
 - control-theory
 - mathematics

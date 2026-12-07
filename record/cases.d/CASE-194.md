@@ -1,6 +1,6 @@
 ---
 number: 194
-status: Proposed
+status: Active
 formerly:
 - CASE-tmpklgk5
 title: 'Three organizations failing at 50%'
@@ -12,7 +12,7 @@ statement: >-
   enlarging actuation or revising authority each repairs one and not the
   others, and the observational one is infeasible only relative to its
   observation-limited policies
-version: 3
+version: 4
 history:
 - version: 2
   date: '2026-11-11'
@@ -34,6 +34,13 @@ history:
     its observation is identical in both contexts". It models the two
     equivalences the question asks about coming apart. No other
     change.
+- version: 4
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 standing: fictional
 kind: construction
 tags:

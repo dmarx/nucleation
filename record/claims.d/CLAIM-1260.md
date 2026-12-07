@@ -34,7 +34,7 @@ summary: >-
   [LEAD-281](../leads.d/LEAD-281.md).
 ---
 
-<!-- inactive-ok-file: CLAIM-1335 TERM-168 TERM-175 CLAIM-178 CASE-223 — Proposed or new; the atlas thesis it extends, the term, the lead, the hyperarticle term, the manuscript-as-view claim and a proposed study A61 anchors to -->
+<!-- inactive-ok-file: CLAIM-1335 TERM-168 TERM-175 CLAIM-178 — Proposed or new; the atlas thesis it extends, the term, the lead, the hyperarticle term, the manuscript-as-view claim and a proposed study A61 anchors to -->
 
 # CLAIM-1260: Blog series as a route through hyperarticles
 

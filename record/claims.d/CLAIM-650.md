@@ -81,7 +81,7 @@ summary: >-
   failed is [ARG-081](../arguments.d/ARG-081.md). The wording is the assistant's (Claude, in this
   session), revised at the review; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CASE-243 CLAIM-648 ARG-082 ARG-081 CLAIM-649 — filed in this pull request, Proposed or Rejected -->
+<!-- inactive-ok-file: CLAIM-648 ARG-082 ARG-081 CLAIM-649 — filed in this pull request, Proposed or Rejected -->
 <!-- inactive-ok-file: THEORY-444 THEORY-220 — Proposed; readings cited with their standing -->
 
 # CLAIM-650: A designed alarm's content can be false
@@ -155,7 +155,7 @@ insufficient". Candidates:
 
 ## Note of 2026-11-22: Millikan and the SEP survey, read
 
-<!-- inactive-ok-block: THEORY-2234 THEORY-2235 — Proposed; readings and the argument filed for LEAD-018 -->
+<!-- inactive-ok-block: THEORY-2235 — Proposed; readings and the argument filed for LEAD-018 -->
 The selection-history candidate for question (b), which this claim
 called "unread here", is now read: Millikan's own statement of
 biosemantics ([THEORY-2234](../theory.d/THEORY-2234.md), read in [NOTE-2324](../notes.d/NOTE-2324.md)) and the SEP survey

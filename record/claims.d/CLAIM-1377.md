@@ -49,7 +49,7 @@ summary: >-
   the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-1456 CLAIM-1364 ARG-263 — filed from the same exchange, Open or Proposed -->
+<!-- inactive-ok-file: CLAIM-1364 ARG-263 — filed from the same exchange, Open or Proposed -->
 <!-- inactive-ok-file: CLAIM-603 — Proposed; the held claims on what sorts a dependency -->
 
 # CLAIM-1377: What freed effort builds leaves the withdrawal cost unchanged

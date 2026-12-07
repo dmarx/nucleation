@@ -105,9 +105,9 @@ summary: >-
   Unavailable. Interpretive. The wording is A's; adopting it is the
   owner's call.
 ---
-<!-- inactive-ok-file: THEORY-1843 THEORY-1844 — filed from the exchange "Analyze technological civilization trap" or its readings of 2026-11-13, Proposed -->
+<!-- inactive-ok-file: THEORY-1844 — filed from the exchange "Analyze technological civilization trap" or its readings of 2026-11-13, Proposed -->
 <!-- inactive-ok-file: CASE-257 — filed from the exchange "About Plantation Paradise" (2026-11-12), Proposed -->
-<!-- inactive-ok-file: CLAIM-669 CLAIM-603 — Proposed; the claims this one sets beside, cited with their standing -->
+<!-- inactive-ok-file: CLAIM-603 — Proposed; the claims this one sets beside, cited with their standing -->
 
 # CLAIM-670: An arrangement can produce exploitable dependence
 
@@ -177,7 +177,7 @@ No status changes.
 
 ## Note of 2026-11-24: the exchange 'Memes, Contracts, and Systemic Normativity', A22
 
-<!-- inactive-ok-file: LIT-3228 CLAIM-713 CLAIM-1221 LIT-2742 — Proposed, Deferred or Unfetched; the hold-up paper registered on 2026-11-24, the held claim on exploited commitment, the fallback claim filed with this, and Hart and Moore -->
+<!-- inactive-ok-file: LIT-3228 LIT-2742 — Proposed, Deferred or Unfetched; the hold-up paper registered on 2026-11-24, the held claim on exploited commitment, the fallback claim filed with this, and Hart and Moore -->
 
 A22 §7 (ChatGPT, 2026-11-24) cites this claim correctly for the first of
 "two directions of dependency exploitation": "Provider exploits recipient

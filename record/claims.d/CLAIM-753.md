@@ -37,7 +37,6 @@ summary: >-
   preference is socially formed". The record's own extrapolation, filed
   Proposed under [ADR-047](../decisions.d/ADR-047.md)'s rule for a narrowing's dropped claims (kind 2).
 ---
-<!-- inactive-ok-file: THEORY-047 — Proposed; the rival account this claim must answer, cited with its standing -->
 
 # CLAIM-753: Formation alone cannot ground want critique
 

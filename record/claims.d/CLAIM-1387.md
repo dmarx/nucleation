@@ -44,7 +44,7 @@ summary: >-
   ([LIT-1008](../literature.d/LIT-1008.md), held). The wording is the assistant's (Claude, in this
   session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: THEORY-1240 THEORY-258 THEORY-1334 — Open, Proposed or new; the question, the reading lead, and the accounts it uses -->
+<!-- inactive-ok-file: THEORY-1240 THEORY-1334 — Open, Proposed or new; the question, the reading lead, and the accounts it uses -->
 
 # CLAIM-1387: Sycophancy is imitated in pretraining and selected for in post-training
 

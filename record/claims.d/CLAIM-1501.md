@@ -46,7 +46,7 @@ summary: >-
   without intent, [CLAIM-1271](CLAIM-1271.md) its dependence on position; the affective
   form and the conversion over time are A's addition. The wording is A's (ChatGPT, in the exchange "Explain Questions Answer Game"); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1271 CLAIM-1286 CLAIM-1500 CLAIM-1518 — Proposed, Deferred or new; held and new entries cited from the exchange "Explain Questions Answer Game" -->
+<!-- inactive-ok-file: CLAIM-1500 CLAIM-1518 — Proposed, Deferred or new; held and new entries cited from the exchange "Explain Questions Answer Game" -->
 
 # CLAIM-1501: Selective circulation can turn informational absence into evaluative or affective absence
 

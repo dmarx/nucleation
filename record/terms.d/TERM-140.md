@@ -1,6 +1,6 @@
 ---
 number: 140
-status: Proposed
+status: Active
 formerly:
 - TERM-tmptiim0
 title: 'sloppy'
@@ -11,7 +11,7 @@ statement: >-
   matter from those that do not, along eigenvectors skewed from the bare
   parameter axes; a graded property, distinct from ill-conditioning and from
   singularity
-version: 4
+version: 5
 history:
 - version: 2
   date: '2026-11-21'
@@ -62,6 +62,13 @@ history:
     log" recorded as a rival, fixed-step reading beside the term's density
     reading, both kept as alternatives; and that the review calls the
     geometric bound ρ^(−j) "a power law", a loose usage.
+- version: 5
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 tags:
 - information-geometry
 - mathematical-statistics
@@ -107,8 +114,8 @@ summary: >-
   manifold; versions 2 and 3 record what they say. The wording is the assistant's (Claude, in this
   session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: TERM-135 TERM-137 CLAIM-813 CLAIM-820 CLAIM-812 CLAIM-825 CLAIM-848 THEORY-777 TERM-142 — Proposed, Deferred or new; the entries this term defines a word for, and the unread works it comes from -->
-<!-- inactive-ok-file: ARG-133 CASE-302 THEORY-2154 THEORY-2155 THEORY-2156 THEORY-2165 THEORY-2163 ARG-160 — Proposed or Rejected entries filed on 2026-11-21 from the exchange "Rich Get Richer Power Laws" and from the readings of its works, or Deferred works not yet read -->
+<!-- inactive-ok-file: TERM-137 CLAIM-820 CLAIM-848 TERM-142 — Proposed, Deferred or new; the entries this term defines a word for, and the unread works it comes from -->
+<!-- inactive-ok-file: THEORY-2154 THEORY-2165 THEORY-2163 ARG-160 — Proposed or Rejected entries filed on 2026-11-21 from the exchange "Rich Get Richer Power Laws" and from the readings of its works, or Deferred works not yet read -->
 
 <!-- inactive-ok-file: THEORY-2167 — Proposed or new; the 2023 review's reading, filed 2026-11-22 -->
 <!-- inactive-ok-file: THEORY-2205 — Proposed; the reading of Shalizi and Moore, 2026-11-22 -->

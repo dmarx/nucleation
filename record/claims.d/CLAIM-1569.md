@@ -44,7 +44,7 @@ summary: >-
   python3 -I. The wording is the assistant's (Claude, in this session);
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1567 CLAIM-1555 CLAIM-1566 — Proposed; filed from the same exchange -->
+<!-- inactive-ok-file: CLAIM-1555 CLAIM-1566 — Proposed; filed from the same exchange -->
 
 # CLAIM-1569: In the regulation model of the exchange, rising distress is stipulated drift, and only the burden term makes the activity produce its own demand
 

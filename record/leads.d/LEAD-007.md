@@ -31,7 +31,7 @@ already show the same present capability with different later learning,
 outside the special initialization Anguita and colleagues generalize.
 
 ## Note of 2026-11-23: carried out by the lead run of that date
-<!-- inactive-ok-file: THEORY-2305 THEORY-2290 CLAIM-1043 CLAIM-1013 CLAIM-1089 ARG-223 CASE-407 CLAIM-754 CLAIM-1011 THEORY-2077 — Proposed or new; filed or cited by the lead run of 2026-11-23 -->
+<!-- inactive-ok-file: THEORY-2305 THEORY-2290 CLAIM-1043 CLAIM-1013 CLAIM-1089 ARG-223 CASE-407 CLAIM-1011 THEORY-2077 — Proposed or new; filed or cited by the lead run of 2026-11-23 -->
 
 Lippl and Lindsey registered ([LIT-3172](../literature.d/LIT-3172.md)) and read from the arXiv HTML
 of v4 ([NOTE-2415](../notes.d/NOTE-2415.md), Read), with two accounts: [THEORY-2305](../theory.d/THEORY-2305.md), the

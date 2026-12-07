@@ -1,6 +1,6 @@
 ---
 number: 210
-status: Proposed
+status: Active
 formerly:
 - CASE-tmpoo2tj
 title: 'Two departments, one deadline extrication'
@@ -8,7 +8,15 @@ statement: >-
   Two departments perform no extrications during ordinary operation, but
   only one can satisfy a deadline-constrained extrication demand under
   intervention
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 standing: fictional
 kind: construction
 tags:
@@ -81,7 +89,6 @@ terms they differ in readiness for one contingency.
 
 ## Note of 2026-11-07: restated as a result to be shown, from "Individuation, Possibility, and Disposition"
 
-<!-- inactive-ok-block: CASE-209 — Proposed; the constructions A restates -->
 A50 §10 and A52 §10 restate as a result still to be shown for dispositions: "A collection of locally demonstrated capacities is not necessarily a jointly exercisable capacity." [CASE-209](CASE-209.md) already constructs that repertoire broader than simultaneous capacity, and CASE-210 the two departments matched in ordinary operation that split under a deadline-constrained demand. A cites neither. No change.
 
 ## Note of 2026-11-07: what the records would show, from the second synthesis review

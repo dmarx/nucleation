@@ -43,7 +43,7 @@ summary: >-
   A's (ChatGPT, at A43 of the exchange "Contemporary Advertising
   Ecosystem"); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1252 CLAIM-1894 — Proposed or new; the standing claims this one sets beside each other -->
+<!-- inactive-ok-file: CLAIM-1894 — Proposed or new; the standing claims this one sets beside each other -->
 
 # CLAIM-1910: An advertising placement needs the creator's and the viewer's authorization independently
 

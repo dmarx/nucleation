@@ -1,6 +1,6 @@
 ---
 number: 2112
-status: Proposed
+status: Active
 formerly:
 - THEORY-tmpj4l2c
 title: 'Implicit false-belief findings fail replication'
@@ -11,7 +11,16 @@ statement: >-
   about age four and a gradual later development of recursive mindreading,
   and reports that infant implicit false-belief findings have repeatedly
   failed direct replication
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    13". It is a premise of entries a manuscript's argument works in, and
+    the review of the premises found nothing on the record against holding
+    it.
 source:
 - LIT-2911
 tags:
@@ -24,8 +33,7 @@ promote_when: >-
   four-year transitions and reports the outcome of large multi-lab
   replications of implicit false-belief tasks.
 summary: >-
-  From the reading of [LIT-2911](../literature.d/LIT-2911.md) in [NOTE-2205](../notes.d/NOTE-2205.md). Proposed until its
-  promote_when is met.
+  From the reading of [LIT-2911](../literature.d/LIT-2911.md) in [NOTE-2205](../notes.d/NOTE-2205.md).
 ---
 
 # THEORY-2112: Implicit false-belief findings fail replication

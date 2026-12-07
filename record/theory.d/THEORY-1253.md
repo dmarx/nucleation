@@ -31,7 +31,6 @@ summary: >-
   error the paper states. The statistical "temperature" is a sample size,
   so nothing in the dictionary is a physical heat flow.
 ---
-<!-- inactive-ok-file: CLAIM-812 — Proposed or Rejected entries filed on 2026-11-21 from the exchange "Rich Get Richer Power Laws" and from the readings of its works, or Deferred works not yet read -->
 
 # THEORY-1253: Evidence heat capacity is half parameters or RLCT
 

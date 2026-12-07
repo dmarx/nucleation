@@ -84,7 +84,7 @@ experience-sampling evidence bears on flow and affect, not on this.
 
 ## Note of 2026-11-23: what holds it back
 
-<!-- inactive-ok-block: CLAIM-169 THEORY-070 — Proposed; what holds it -->
+<!-- inactive-ok-block: CLAIM-169 — Proposed; what holds it -->
 Its premise [CLAIM-162](CLAIM-162.md) is Proposed: [CLAIM-169](CLAIM-169.md) and [THEORY-070](../theory.d/THEORY-070.md) are not held,
 and no choice probe within a flow episode is in the record. Its own first
 clause, that a governed record narrows the gap between a contribution's

@@ -48,7 +48,7 @@ summary: >-
   on it. Named in [CLAIM-464](../claims.d/CLAIM-464.md) and [CASE-285](../cases.d/CASE-285.md). Filed by the backlog audit of
   2026-11-19.
 ---
-<!-- inactive-ok-file: CASE-285 CLAIM-710 — Proposed; cited in the backlog audit of 2026-11-19 -->
+<!-- inactive-ok-file: CLAIM-710 — Proposed; cited in the backlog audit of 2026-11-19 -->
 
 # LEAD-068: Compare two arrangements whose overseer has the same authority and resources and that differ only in how fast the acting institution can act
 
@@ -69,7 +69,6 @@ Oversight that loses effect as speed rises, with authority and resources
 fixed, supports [CLAIM-710](../claims.d/CLAIM-710.md) and [CLAIM-464](../claims.d/CLAIM-464.md); no effect of speed defeats them.
 
 ## Note of 2026-11-22: the simulation arm run
-<!-- inactive-ok-file: CASE-316 CLAIM-879 — new; the executed study and claim of LEAD-068, filed 2026-11-22 -->
 <!-- inactive-ok-file: CLAIM-730 — Proposed; cited in the note of 2026-11-22 on LEAD-068's simulation -->
 
 The simulation arm is built and run: [CASE-316](../cases.d/CASE-316.md), with code, tests and results under scratch/studies/lead-068/. A queueing model holds the overseer's authority (an objection suspends), information (detection delay) and resources (four reviewers) fixed, and varies only how soon the acting institution's actions become irreversible; precommitted limits, automatic suspension and pauses are added in turn in the fast arm. 20 seeds per configuration.

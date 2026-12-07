@@ -54,7 +54,6 @@ summary: >-
   call.
 ---
 <!-- inactive-ok-file: THEORY-2270 THEORY-2269 — Proposed; LEAD-176's readings of 2026-11-22, cited in its dated note -->
-<!-- inactive-ok-file: CLAIM-185 — Proposed, Skimmed or new; entries cited as open -->
 
 # QUESTION-398: Under what conditions does a partial organization become independent of the intervention that originally established it?
 
@@ -156,7 +155,6 @@ No status changes.
 No status changes.
 
 ## Note of 2026-11-22: the measure computed in a model
-<!-- inactive-ok-file: CASE-308 CLAIM-865 — new; the executed study and claim of LEAD-095, filed 2026-11-22 -->
 
 Carrying out [LEAD-095](../leads.d/LEAD-095.md), the assistant computed D(s) exactly in a small assembly chain in which a scaffold forms and holds a nucleus and is withdrawn for good at chosen states ([CASE-308](../cases.d/CASE-308.md)).
 

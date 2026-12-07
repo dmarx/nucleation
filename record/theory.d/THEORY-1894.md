@@ -55,8 +55,6 @@ summary: >-
   capability that makes discoverable; neither claim rests on it. The
   wording is the reader's; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: THEORY-1880 — Proposed; new entry filed in the same contribution -->
-<!-- inactive-ok-file: CLAIM-576 — Proposed; the claim this account corroborates -->
 
 # THEORY-1894: Repeated sampling raises coverage log-linearly
 

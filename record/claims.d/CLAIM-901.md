@@ -1,6 +1,6 @@
 ---
 number: 901
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmpqaqtx
 title: 'Second correction turns on self-diagnosis'
@@ -11,13 +11,20 @@ statement: >-
   damage and has a producer to rebuild it, not by which of the three
   operations is damaged; where maintenance is realized, inside or outside,
   is separated only when both maintained capacities are destroyed
-version: 1
+version: 2
 history:
 - version: 1
   date: '2026-11-22'
   note: >-
     Filed 2026-11-22 by the assistant, carrying out LEAD-048 as a delegated
     lead worker, from the run filed as CASE-332.
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 role: thesis
 warrant: demonstrated
 defeated_if: >-
@@ -56,7 +63,6 @@ summary: >-
   wording is the assistant's (Claude, in this session); adopting it is the
   owner's call.
 ---
-<!-- inactive-ok-file: CASE-265 — new or Proposed; the run this claim is drawn from, and the constant outside controller it is compared with -->
 <!-- ref::uses-file: TERM-100 — "where maintenance is realized", inside or outside the boundary, is TERM-100's maintenance provenance -->
 
 # CLAIM-901: Second correction turns on self-diagnosis

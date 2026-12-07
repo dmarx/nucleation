@@ -36,7 +36,7 @@ summary: >-
   "Intelligence models the developmental consequences of susceptibility."
   The wording is A's; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1579 CLAIM-756 — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- inactive-ok-file: CLAIM-1579 — Proposed, Rejected or new; entries this filing cites as open -->
 
 # CLAIM-1763: Intelligence can be read as an adequate model of an inquiry's developmental response operators, how each encounter changes the questions it will reach, and of their composition over time
 

@@ -65,7 +65,7 @@ summary: >-
   wording is the assistant's (Claude, in this session); adopting it is the
   owner's call.
 ---
-<!-- inactive-ok-file: TERM-183 TERM-190 CLAIM-1375 CLAIM-1268 CLAIM-1392 — Proposed, Open or new; the terms bound, the claims it rests on, the question, and the claims it ties to -->
+<!-- inactive-ok-file: CLAIM-1375 CLAIM-1392 — Proposed, Open or new; the terms bound, the claims it rests on, the question, and the claims it ties to -->
 
 # DISTINCTION-003: The Goodhart effect corrupts the measure; the Campbell effect corrupts the measured
 

@@ -313,7 +313,6 @@ refute it.
 The paper applies Fischer and Ravizza's guidance control, reasons-responsiveness and ownership, to systems of humans and machines, recasting the first as tracking (after Nozick) and the second as tracing. It takes no position on the theory "as a theory of responsibility", only as "a very promising starting" point for control over autonomous systems.
 
 ## Note of 2026-11-17: an institutional analogue of receptivity, reactivity and mechanism ownership, from "Assess Depp Heard Abuse"
-<!-- inactive-ok-file: TERM-128 CLAIM-714 CLAIM-719 — filed from the exchange "Assess Depp Heard Abuse" on 2026-11-17 -->
 
 The owner's U46 of the exchange "Assess Depp Heard Abuse" (https://chatgpt.com/share/6afcb46d-83a8-83e9-9c85-4a0c3604405b, 2026-11-17) spoke of ""Reasons Responsiveness" theories like Susan Wolf's". In the technical sense the reasons-responsiveness theory on the record is this one; A108 §2 draws the line itself ("It's useful to distinguish two related theories rather than treating them as identical") and reports this account faithfully: "a mechanism's receptivity to reasons from its reactivity", and "whether the mechanism is appropriately the agent's own". A110 §7 describes this entry correctly as recording "that reasons-responsiveness account".
 

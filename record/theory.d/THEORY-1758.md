@@ -1,6 +1,6 @@
 ---
 number: 1758
-status: Proposed
+status: Active
 formerly:
 - THEORY-tmpes8q7
 title: 'Publications as claim-and-support graphs'
@@ -9,7 +9,15 @@ statement: >-
   represented as a micropublication: a principal claim with its attribution
   and, at its fullest, a graph of supporting and challenging statements,
   data and methods that can quote elements of other micropublications
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 tags:
 - design-rationale
 - philosophy-of-science

@@ -29,7 +29,7 @@ summary: >-
   choose. The wording is A's (ChatGPT, at A3 and A5 of the exchange
   "Contemporary Advertising Ecosystem"); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: TERM-237 TERM-248 CLAIM-1726 CLAIM-545 — Proposed; the held neighbours -->
+<!-- inactive-ok-file: TERM-237 TERM-248 CLAIM-1726 — Proposed; the held neighbours -->
 
 # TERM-253: Associational autonomy
 

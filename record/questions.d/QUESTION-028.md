@@ -167,7 +167,6 @@ The question stays Open.
 
 ## Note of 2026-11-22: a simulated laboratory of genres
 <!-- inactive-ok-file: CASE-367 CLAIM-955 — new; the simulated laboratory of 2026-11-22 and the claim filed from it -->
-<!-- inactive-ok-file: CASE-296 — Proposed; the case whose laboratory was run on 2026-11-22 -->
 
 [LEAD-030](../leads.d/LEAD-030.md)'s run of [CASE-296](../cases.d/CASE-296.md)'s laboratory ([CASE-367](../cases.d/CASE-367.md)) tests two
 candidate criteria on engagement categories and finds both rank the

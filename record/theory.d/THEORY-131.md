@@ -1,6 +1,6 @@
 ---
 number: 131
-status: Proposed
+status: Active
 formerly:
 - THEORY-tmp2zcvf
 promote_when: >-
@@ -21,7 +21,7 @@ statement: >-
   if intentional agency suffices for moral personhood, which French asserts
   but here says he cannot further argue, such a corporation is a
   full-fledged moral person
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-10-29'
@@ -31,6 +31,13 @@ history:
     first half, CASE-151 included, and Velasquez's objection is
     registered unread. Not split, since CLAIM-271 and CLAIM-432 use the
     thesis and not only that French argues it. The claim is unchanged.
+- version: 3
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". It is a premise of entries a manuscript's argument works in, and
+    the review found nothing on the record against holding it.
 tags:
 - social-ontology
 - personhood
@@ -49,7 +56,6 @@ summary: >-
 answers:
 - QUESTION-009
 ---
-<!-- inactive-ok-file: THEORY-139 — Proposed; Pettit's account, named for comparison -->
 
 # THEORY-131: CID structures make corporations agents
 

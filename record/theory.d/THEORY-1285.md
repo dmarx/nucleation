@@ -1,6 +1,6 @@
 ---
 number: 1285
-status: Proposed
+status: Active
 formerly:
 - THEORY-tmpuh0eb
 promote_when: >-
@@ -22,7 +22,15 @@ statement: >-
   action then has as many significations as the individuations it takes part
   in, and a person whose action is refused a collective's recognition
   experiences that as disindividuation
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 tags:
 - individuation
 - agency
@@ -43,7 +51,7 @@ summary: >-
   affect it is inferred from, and the account needs, but disclaims, a
   standard of whose action it rightly was.
 ---
-<!-- inactive-ok-file: CLAIM-355 THEORY-1280 — Proposed; the record's own claim and the parent paper's theory, set beside this reading -->
+<!-- inactive-ok-file: THEORY-1280 — Proposed; the record's own claim and the parent paper's theory, set beside this reading -->
 
 # THEORY-1285: Whose action it is results from individuation
 

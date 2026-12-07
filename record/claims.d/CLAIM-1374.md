@@ -1,6 +1,6 @@
 ---
 number: 1374
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmp7oycz
 title: 'The felt quality of insight is a rise in inferred precision credited to the content'
@@ -14,7 +14,15 @@ statement: >-
   accounts can be a change of state (psychedelics), closure on an
   unfinished form (apophany), or fluency supplied from outside (a partner
   or system that agrees)
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". It is a premise of entries a manuscript's argument works in, and
+    the review found nothing on the record against holding it.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -47,7 +55,7 @@ summary: >-
   The wording is the assistant's (Claude, in this session); adopting it is
   the owner's call.
 ---
-<!-- inactive-ok-file: THEORY-662 THEORY-2217 CLAIM-1385 CLAIM-1433 CLAIM-1426 CLAIM-1434 — Proposed or new; the account applied and the claims it unifies -->
+<!-- inactive-ok-file: THEORY-2217 CLAIM-1385 CLAIM-1433 CLAIM-1426 CLAIM-1434 — Proposed or new; the account applied and the claims it unifies -->
 
 # CLAIM-1374: The felt quality of insight is a rise in inferred precision credited to the content
 

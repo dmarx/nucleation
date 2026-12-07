@@ -1,6 +1,6 @@
 ---
 number: 996
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmp04pr7
 title: 'Permission to inquire is a second-order query'
@@ -10,7 +10,15 @@ statement: >-
   questions an organization authorizes are a subset of those its members can
   ask, and an authorization can take so long that the opportunity it
   authorizes has closed, whatever the verdict
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -50,7 +58,6 @@ summary: >-
   unit of authorization. The wording is A's (ChatGPT's, at A56 of the exchange "Explain First Contact RL"); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-1065 CLAIM-732 CLAIM-1016 CASE-386 — Proposed; the owner's thesis this develops, the antecedent, the gap fill and A58's joint relation -->
 
 # CLAIM-996: Permission to inquire is a second-order query
 

@@ -1,6 +1,6 @@
 ---
 number: 1175
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmptxsin
 title: 'A self''s unity is established causally'
@@ -14,7 +14,7 @@ statement: >-
   factorizations, and the self can acquire new distinctions and channels
   through their interaction, changing the structure in which later
   perspectives become possible
-version: 2
+version: 3
 history:
 - version: 1
   date: '2026-11-22'
@@ -29,6 +29,19 @@ history:
     whose first line is realizability, so it takes part in that line's
     argument. Applied in the ADR-085 sweep of 2026-12-02, which brought
     the record into line with the rule. No other change.
+- version: 3
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it. The
+    review's note: The note of 2026-11-23 only waits on the discriminating
+    prediction, which Open LEAD-144 runs. Its premises CLAIM-284,
+    CLAIM-532 and CLAIM-574 are Active. The clause about several equally
+    adequate factorizations has no case and no lead: it needs a LEAD (a
+    case where one self admits two equally adequate factorizations into
+    perspectives).
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -85,7 +98,7 @@ summary: >-
   exchange of 2026-11-22); adopting it is the owner's call.
 ---
 <!-- inactive-ok-file: CLAIM-1044 CLAIM-1174 — new; the conjecture this revises, the partition claim, the correction, the technical reading of the owner's U6 and the term, filed in the same batch of 2026-11-22 -->
-<!-- inactive-ok-file: CLAIM-052 CLAIM-417 CLAIM-820 CLAIM-861 CLAIM-835 CLAIM-281 TERM-138 — Proposed; entries A15's steps map to, cited 2026-11-22 -->
+<!-- inactive-ok-file: CLAIM-052 CLAIM-417 CLAIM-820 CLAIM-861 CLAIM-835 CLAIM-281 — Proposed; entries A15's steps map to, cited 2026-11-22 -->
 
 # CLAIM-1175: A self's unity is established causally
 

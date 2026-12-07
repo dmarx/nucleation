@@ -53,7 +53,7 @@ summary: >-
   stage, after Park and colleagues (LIT-2990), so as to tell the claim from
   its rival readings CLAIM-855 and CLAIM-856. The wording is the assistant's (Claude, in this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-854 CLAIM-855 CLAIM-856 THEORY-2171 — Proposed; the claim this would test, its two rival readings and the readings behind them -->
+<!-- inactive-ok-file: CLAIM-854 CLAIM-855 CLAIM-856 — Proposed; the claim this would test, its two rival readings and the readings behind them -->
 
 # LEAD-212: Test the owner's truncated-band picture in trained language models: whether the unembedding's top singular directions track token frequency as stop words do, and where a low-signal floor sits below the discriminating band
 

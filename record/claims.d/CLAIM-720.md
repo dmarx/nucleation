@@ -2,7 +2,7 @@
 number: 720
 formerly:
 - CLAIM-tmp6vck6
-status: Proposed
+status: Active
 title: 'Inalienability limits powers, not exercise'
 statement: >-
   Inalienability is a limit on normative powers, not on exercise: a person
@@ -11,7 +11,7 @@ statement: >-
   imposing an arrangement thereby confers authority to determine whether
   that person keeps the standing from which claims against the arrangement
   arise, because the holder lacks the power to confer it
-version: 5
+version: 6
 history:
 - version: 2
   date: '2026-11-17'
@@ -46,6 +46,13 @@ history:
     arrangement's continuation, and never states its proposition that
     inalienability limits normative powers. The work's curation entry
     already counts it as holding §4 only in part. No other change.
+- version: 6
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -96,8 +103,7 @@ summary: >-
   owner's call.
 ---
 <!-- inactive-ok-file: CLAIM-1719 — Proposed, Rejected or new; entries this filing cites as open -->
-<!-- inactive-ok-file: TERM-083 TERM-124 — Proposed; the record's nearest entries, cited with their standing -->
-<!-- inactive-ok-file: CASE-286 — filed from the same exchange, Proposed or new -->
+<!-- inactive-ok-file: TERM-124 — Proposed; the record's nearest entries, cited with their standing -->
 
 # CLAIM-720: Inalienability limits powers, not exercise
 
@@ -188,12 +194,11 @@ delegations, one limited and one purporting to be unlimited.
 Calabresi & Melamed 1972, read ([NOTE-2070](../notes.d/NOTE-2070.md), [THEORY-1962](../theory.d/THEORY-1962.md)), the source of the exchange's "inalienability rules": it qualifies the claim and does not support its grounding. The paper's inalienability is a limit on the holder's power to transfer, "An entitlement is inalienable to the extent that its transfer is not permitted between a willing buyer and a willing seller" (p. 1092), rules that "may also be viewed as limiting or regulating the grant of the entitlement itself" (p. 1093). That is close to the claim's "the holder lacks the power to confer it". But the paper justifies inalienability instrumentally, by externalities ("moralisms"), self-paternalism ("Ulysses tying himself to the mast", p. 1113), paternalism and distribution, not by the holder's standing; it allows partial inalienability, "prescribing preconditions for a valid sale or forbidding a sale altogether" (p. 1111); and it leaves compensation in place when the entitlement is taken: inalienability does not mean "there will be no compensation to the holder of the entitlement if it is taken from him" (n. 44). So a reader who takes the claim's "inalienability" from this paper gets a rule about transfer chosen for policy reasons, not a limit grounded in standing. The THEORY carries no relation to the claim, since this is neither independent support nor a limit the claim's text cites. No status changes.
 
 ## Note of 2026-11-17: Hohfeld, read
-<!-- inactive-ok-file: THEORY-1984 — new reading and theory of 2026-11-18, Proposed -->
 
 Hohfeld 1913, read ([NOTE-2071](../notes.d/NOTE-2071.md), [THEORY-1984](../theory.d/THEORY-1984.md)): it bears out the correction the claim is filed in. A87 §4 says an immunity is a limit on another's power and nonwaivability a limit on the holder's; Hohfeld: "a power is one's affirmative 'control' over a given legal relation as against another; whereas an immunity is one's freedom from the legal power or 'control' of another" (p. 55). The holder's inability to transfer would in his scheme be a disability of the holder, a relation he names (the opposite of power) but does not apply to inalienable rights; he notes that "the power of alienation is frequently one of the fundamental elements of a complex legal interest" (n. 67). So "the holder lacks the power to confer it" is expressible in Hohfeld's terms as a disability, but its grounding is not his. No relation is written on the THEORY. No status changes.
 
 ## Note of 2026-11-17: Locke, skimmed
-<!-- inactive-ok-file: NOTE-2077 THEORY-1959 — new skim and theory of 2026-11-18, Skimmed or Proposed -->
+<!-- inactive-ok-file: NOTE-2077 — new skim and theory of 2026-11-18, Skimmed or Proposed -->
 
 Locke, Second Treatise, skimmed on §§4, 6, 22–27, 95, 135–136, 149, 168, 222 and 240 ([NOTE-2077](../notes.d/NOTE-2077.md), [THEORY-1959](../theory.d/THEORY-1959.md)). The claim is filed "after Locke's Second Treatise §§22–23 and 135". The form is Locke's, which the THEORY's corroborates carries: "a man, not having the power of his own life, cannot, by compact, or his own consent, enslave himself to any one ... No body can give more power than he has himself" (§23); "no body can transfer to another more power than he has in himself; and no body has an absolute arbitrary power over himself" (§135); and the people's judgment of breach is one "they cannot part with" (§168). Two qualifications. (1) Locke's ground is not the holder's standing in general but the absence of power over one's own life, persons being God's "property, whose workmanship they are" (§6); what cannot be conferred is arbitrary power over life, and liberty from it as preservation's safeguard. (2) Locke admits forfeiture: one "having by his fault forfeited his own life, by some act that deserves death" may be held by the one he forfeited it to (§23). The claim's list of what cannot remove standing (delegation, contract, collective decision, success in imposing an arrangement) does not include wrongdoing, and its defeat condition does not address forfeiture; it should say whether standing can be forfeited, or that it departs from Locke here. Since the claim names Locke as its source and the reading narrows what Locke carries for it, the lead may want an ARG from [THEORY-1959](../theory.d/THEORY-1959.md) to the claim (form: argument from a source's authority or from analogy), answering whether Locke's life-based ground extends to standing. No status changes.
 

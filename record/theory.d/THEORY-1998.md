@@ -42,7 +42,7 @@ summary: >-
   carries provenance upstream. The wording is the filer's (Claude, in
   this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-707 CLAIM-702 — Proposed; the claims this corroborates -->
+<!-- inactive-ok-file: CLAIM-707 — Proposed; the claims this corroborates -->
 
 # THEORY-1998: Complex-system accidents have no root cause
 

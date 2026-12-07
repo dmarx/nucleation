@@ -87,7 +87,6 @@ summary: >-
   they compose as stated. The wording is the assistant's (Claude, in this
   session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CASE-265 CLAIM-901 — Proposed or new; CASE-265 cited for its constant outside controller, CLAIM-901 as the claim filed from this run -->
 
 # CASE-332: Maintained inquiry under lesioned operations
 

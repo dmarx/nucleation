@@ -1,10 +1,10 @@
 ---
 number: 1557
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmp4hu4p
 title: 'A fall in visible coordination cost can be amortization, specialization, displacement, suppression or deferral, and the cost alone does not say which'
-version: 2
+version: 3
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -21,6 +21,13 @@ history:
     QUESTION-543, as proposed in the black-sheep section of the
     realizability executive summary, rechecked and checked against
     ADR-085. No other change.
+- version: 3
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 tags:
 - society-and-governance
 - operations-research
@@ -66,7 +73,7 @@ summary: >-
   the exchange "Hyper Palatable Foods Explained"); adopting it is the
   owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-358 CLAIM-1244 CLAIM-364 CLAIM-1554 CLAIM-1060 — Proposed; the held neighbours, and entries filed from the same exchange -->
+<!-- inactive-ok-file: CLAIM-364 CLAIM-1554 CLAIM-1060 — Proposed; the held neighbours, and entries filed from the same exchange -->
 
 # CLAIM-1557: A fall in visible coordination cost can be amortization, specialization, displacement, suppression or deferral, and the cost alone does not say which
 

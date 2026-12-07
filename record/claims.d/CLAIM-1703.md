@@ -42,7 +42,6 @@ summary: >-
 <!-- inactive-ok-file: CLAIM-1821 — Proposed; cited in the note of 2026-12-06 on A21 §5 -->
 
 <!-- inactive-ok-file: CLAIM-1898 CLAIM-1930 — Proposed or new; cited in the note of 2026-12-06 -->
-<!-- inactive-ok-file: CLAIM-358 — Proposed, Rejected or new; entries this filing cites as open -->
 
 # CLAIM-1703: Retaining a question durably with its context separates its persisting significance from its claim on present attention, so curiosity need not capture activity to survive
 

@@ -45,7 +45,7 @@ summary: >-
 bears_on:
 - QUESTION-063
 ---
-<!-- inactive-ok-file: THEORY-072 THEORY-058 THEORY-071 — Proposed; named to say this account neither rests on nor bears on them -->
+<!-- inactive-ok-file: THEORY-072 THEORY-071 — Proposed; named to say this account neither rests on nor bears on them -->
 
 # THEORY-130: Bleaching is exchange breakdown by many routes
 

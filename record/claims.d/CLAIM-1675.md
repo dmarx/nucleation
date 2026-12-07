@@ -1,6 +1,6 @@
 ---
 number: 1675
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmpf7e1r
 title: "Good stewardship reduces a newcomer's epistemic discontinuity and keeps its perspectival discontinuity"
@@ -12,7 +12,15 @@ statement: >-
   infrastructure reduces the first without needlessly eliminating the
   second, and this requires that the newcomer can challenge the categories
   in which the inherited record is organized as well as its contents
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -47,7 +55,7 @@ summary: >-
   call.
 ---
 
-<!-- inactive-ok-file: CLAIM-1049 CLAIM-1001 CLAIM-1561 — Proposed; the held claims on syncing without converging, on niches kept only if perspectives can revise the record's structure, and on newcomers meeting a narrowed environment -->
+<!-- inactive-ok-file: CLAIM-1049 CLAIM-1001 — Proposed; the held claims on syncing without converging, on niches kept only if perspectives can revise the record's structure, and on newcomers meeting a narrowed environment -->
 
 # CLAIM-1675: Good stewardship reduces a newcomer's epistemic discontinuity and keeps its perspectival discontinuity
 

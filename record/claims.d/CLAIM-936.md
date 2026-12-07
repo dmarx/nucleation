@@ -56,7 +56,7 @@ summary: >-
   nearly removed it. The wording is the assistant's (Claude, in this
   session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CASE-275 CASE-357 CLAIM-697 TERM-118 — Proposed or new; the design, the study this rests on, the claim it complements and the term it uses -->
+<!-- inactive-ok-file: CASE-275 TERM-118 — Proposed or new; the design, the study this rests on, the claim it complements and the term it uses -->
 
 # CLAIM-936: Suppression vs removal is elicitation-relative
 

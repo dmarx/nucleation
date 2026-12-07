@@ -48,7 +48,7 @@ summary: >-
 ---
 <!-- inactive-ok-file: THEORY-262 — Proposed reading, the neural-complexity measure -->
 <!-- inactive-ok-file: CLAIM-836 — filed with this claim from the same exchange, Proposed -->
-<!-- inactive-ok-file: ARG-152 THEORY-2151 — Proposed or Rejected entries filed on 2026-11-21 from the exchange "Rich Get Richer Power Laws" and from the readings of its works, or Deferred works not yet read -->
+<!-- inactive-ok-file: ARG-152 — Proposed or Rejected entries filed on 2026-11-21 from the exchange "Rich Get Richer Power Laws" and from the readings of its works, or Deferred works not yet read -->
 <!-- inactive-ok-file: THEORY-2200 — Proposed; the reading of Crutchfield and Feldman, 2026-11-22 -->
 
 # CLAIM-805: Criticality is not maximal complexity

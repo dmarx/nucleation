@@ -1,6 +1,6 @@
 ---
 number: 1972
-status: Proposed
+status: Active
 formerly:
 - THEORY-tmpi4yv4
 promote_when: >-
@@ -17,7 +17,15 @@ statement: >-
   process, because the hearing must come when the deprivation can still be
   prevented and no later hearing or damage award can undo a deprivation
   already made, whether or not the possessor would have prevailed
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 tags:
 - society-and-governance
 - ethics
@@ -37,7 +45,7 @@ summary: >-
   remedies are no substitute for the prior opportunity. The wording is the
   reader's; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-723 CLAIM-734 — Proposed or new; the reading and the claims it bears on -->
+<!-- inactive-ok-file: CLAIM-734 — Proposed or new; the reading and the claims it bears on -->
 
 # THEORY-1972: Seizure without prior hearing denies due process
 

@@ -89,7 +89,7 @@ bears_on:
 ---
 <!-- inactive-ok-file: CLAIM-442 THEORY-062 — Proposed; the entries the note of 2026-12-06 on where endorsement lives names -->
 <!-- inactive-ok-file: CLAIM-1477 CLAIM-1480 CLAIM-1482 CLAIM-1487 CLAIM-1491 — Proposed or new; cited in the note of 2026-11-28 on the exchange "Explain Questions Answer Game" -->
-<!-- inactive-ok-file: CLAIM-440 CLAIM-433 TERM-076 CLAIM-439 — Proposed or Open; the claims, readings, term and questions this reading bears on, cited as open -->
+<!-- inactive-ok-file: CLAIM-440 TERM-076 CLAIM-439 — Proposed or Open; the claims, readings, term and questions this reading bears on, cited as open -->
 <!-- inactive-ok-file: CLAIM-1566 CLAIM-1471 — Proposed; filed from the exchange "Hyper Palatable Foods Explained" on 2026-11-28 -->
 
 # CLAIM-437: Wanting and liking are perspective-relative

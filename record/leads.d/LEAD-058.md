@@ -35,7 +35,6 @@ summary: >-
   The benchmark has been read, so the design can go ahead. Named in
   [QUESTION-459](../questions.d/QUESTION-459.md) and [CLAIM-403](../claims.d/CLAIM-403.md). Filed by the backlog audit of 2026-11-19.
 ---
-<!-- inactive-ok-file: CASE-252 — Proposed; cited in the backlog audit of 2026-11-19 -->
 
 # LEAD-058: Run HiddenBench hidden-profile tasks under conversation, the published structured protocol and a governed record, tracing each clue through admission, interpretation, credit and use
 

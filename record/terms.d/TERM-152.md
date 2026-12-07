@@ -34,7 +34,7 @@ summary: >-
 <!-- inactive-ok-file: THEORY-2309 CLAIM-487 — Proposed or Unavailable; the reading of Kleene through van Oosten that the dated note of 2026-11-22 cites -->
 
 <!-- inactive-ok-file: THEORY-2310 — Proposed; the reading of Dunfield and Krishnaswami (2021) and the entries filed from it, or the entries it bears on -->
-<!-- inactive-ok-file: TERM-151 TERM-134 CLAIM-783 CLAIM-942 SYNTHESIS-114 — Proposed; the term filed with this, and the entries it is stated against -->
+<!-- inactive-ok-file: CLAIM-942 SYNTHESIS-114 — Proposed; the term filed with this, and the entries it is stated against -->
 
 # TERM-152: specification
 

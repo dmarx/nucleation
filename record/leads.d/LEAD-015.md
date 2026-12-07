@@ -37,7 +37,6 @@ summary: >-
   been built. Named in [CLAIM-404](../claims.d/CLAIM-404.md). Filed by the backlog audit of
   2026-11-19.
 ---
-<!-- inactive-ok-file: CLAIM-545 — Proposed; cited in the backlog audit of 2026-11-19 -->
 
 # LEAD-015: Derive the two-institution version of the symmetry-breaking condition, building the coupled meaning-influence model for two regulators
 

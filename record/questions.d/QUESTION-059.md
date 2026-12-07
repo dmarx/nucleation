@@ -84,4 +84,3 @@ The owner reopened the organizational-affect line at U27–U28 (see the note on
 empties for that case. Whether the question leaves Deferred is the owner's
 decision, not made here.
 
-<!-- inactive-ok-file: CLAIM-355 — Proposed; filed or read from the exchange of 2026-10-17 and cited in the note of 2026-10-18 as open -->

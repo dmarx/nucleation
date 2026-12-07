@@ -1,13 +1,13 @@
 ---
 number: 136
-status: Proposed
+status: Active
 formerly:
 - TERM-tmplplcf
 title: 'dimension (of a representation)'
 statement: >-
   ambient, intrinsic, effective and spectral dimension (of a learned
   representation)
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-11-22'
@@ -17,6 +17,13 @@ history:
     reading found, and a caution on how m is measured is added to the
     intrinsic sense; the term now draws on the reading. The four senses
     are unchanged.
+- version: 3
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". It is a premise of entries a manuscript's argument works in, and
+    the review found nothing on the record against holding it.
 tags:
 - representation-learning
 - mathematics
@@ -43,7 +50,7 @@ summary: >-
 ---
 <!-- inactive-ok-file: THEORY-2194 NOTE-2290 LIT-3051 LIT-3061 LIT-2985 — new, Skimmed, Deferred or Unavailable; the Mermin–Wagner neighbours and the works registered from them, 2026-11-22 -->
 <!-- inactive-ok-file: THEORY-2174 — Proposed, Deferred or new; the readings of 2026-11-22 and the entries they bear on -->
-<!-- inactive-ok-file: CLAIM-847 CLAIM-848 CLAIM-842 CLAIM-797 THEORY-1272 — new and Proposed, filed from the exchange "Rich Get Richer Power Laws" on 2026-11-21; Deferred works registered from that exchange and not read; Proposed entries the record already held, cited for context -->
+<!-- inactive-ok-file: CLAIM-847 CLAIM-848 CLAIM-842 THEORY-1272 — new and Proposed, filed from the exchange "Rich Get Richer Power Laws" on 2026-11-21; Deferred works registered from that exchange and not read; Proposed entries the record already held, cited for context -->
 <!-- inactive-ok-file: THEORY-2189 — Proposed, Deferred or new; the readings of 2026-11-22 (Wang, Wu and Fan; Yang, Steinhardt and Hu; Ansuini and colleagues; Cai and colleagues; Martínez-Sánchez and colleagues), their arguments, and the entries they bear on -->
 
 # TERM-136: dimension (of a representation)

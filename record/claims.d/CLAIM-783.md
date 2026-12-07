@@ -1,6 +1,6 @@
 ---
 number: 783
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmp8v75o
 title: 'Projected predicates bound drift by intersection'
@@ -19,7 +19,15 @@ statement: >-
   that dimension or to its source, restoring what had drifted; and
   predicates the entry passes when added never conflict, since the entry
   witnesses them
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 role: thesis
 warrant: demonstrated
 defeated_if: >-
@@ -65,7 +73,7 @@ summary: >-
 <!-- inactive-ok-file: THEORY-2309 — Proposed or Unavailable; the reading of Kleene through van Oosten that the dated note of 2026-11-22 cites -->
 
 <!-- inactive-ok-file: THEORY-2310 — Proposed; the reading of Dunfield and Krishnaswami (2021) and the entries filed from it, or the entries it bears on -->
-<!-- inactive-ok-file: CLAIM-772 CLAIM-773 TERM-134 — Proposed; the contraction claims this formalizes for predicates, and the entries filed with it on 2026-11-21 -->
+<!-- inactive-ok-file: CLAIM-772 — Proposed; the contraction claims this formalizes for predicates, and the entries filed with it on 2026-11-21 -->
 
 # CLAIM-783: Projected predicates bound drift by intersection
 

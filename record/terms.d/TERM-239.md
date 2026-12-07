@@ -55,7 +55,7 @@ summary: >-
   one. The wording is the assistant's (Claude, in this session); adopting
   it is the owner's call. The concern is A's.
 ---
-<!-- inactive-ok-file: TERM-129 TERM-213 TERM-214 TERM-229 DISTINCTION-019 CLAIM-1616 TERM-248 TERM-243 TERM-223 — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- inactive-ok-file: TERM-129 TERM-229 DISTINCTION-019 TERM-248 TERM-243 TERM-223 — Proposed, Rejected or new; entries this filing cites as open -->
 
 # TERM-239: authority
 

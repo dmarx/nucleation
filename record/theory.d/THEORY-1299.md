@@ -61,7 +61,7 @@ bears_on:
 - QUESTION-368
 ---
 <!-- inactive-ok-file: NOTE-1499 — Skimmed; the partial reading of the 2024 book, the 2020 paper being read in full -->
-<!-- inactive-ok-file: THEORY-063 THEORY-064 THEORY-882 CLAIM-412 TERM-082 — Proposed or Open; the readings, questions, claims and terms this account bears on, cited as open -->
+<!-- inactive-ok-file: THEORY-063 THEORY-882 CLAIM-412 TERM-082 — Proposed or Open; the readings, questions, claims and terms this account bears on, cited as open -->
 
 # THEORY-1299: Pure awareness models tonic alertness, selflessly
 

@@ -1,6 +1,6 @@
 ---
 number: 1341
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmpysg95
 title: 'A heuristic can be a compiled contract'
@@ -9,7 +9,15 @@ statement: >-
   recurring conflict among processes without renegotiating it, and some
   biases can be such a protocol still governing where the assumptions that
   made it adequate no longer hold
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -46,7 +54,6 @@ summary: >-
   (ChatGPT, in the exchange 'Memes, Contracts, and Systemic Normativity');
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-358 — Proposed; cited as filed or held beside this entry, whatever its standing -->
 
 # CLAIM-1341: A heuristic can be a compiled contract
 
@@ -98,7 +105,6 @@ biases".
 
 ## Note of 2026-11-24: the same idea filed earlier, the closing pass
 
-<!-- inactive-ok-file: CLAIM-1303 — Proposed; filed from the same exchange -->
 
 A16 §9's "compiled result of previous governance work" is A13 §VI's
 "amortized governance", held as [CLAIM-1303](CLAIM-1303.md) from A12 and A13: a

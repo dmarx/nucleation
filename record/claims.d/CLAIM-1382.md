@@ -69,7 +69,7 @@ summary: >-
   is the assistant's (Claude, in this session); adopting it is the owner's
   call.
 ---
-<!-- inactive-ok-file: CLAIM-1374 CLAIM-1373 CLAIM-1434 CLAIM-1444 THEORY-052 THEORY-1319 — Proposed, Open or new; the claim it rests on, its alternative, and the accounts and question it uses -->
+<!-- inactive-ok-file: CLAIM-1373 CLAIM-1434 CLAIM-1444 THEORY-052 THEORY-1319 — Proposed, Open or new; the claim it rests on, its alternative, and the accounts and question it uses -->
 
 # CLAIM-1382: A sycophantic chatbot can counterfeit all three basic needs
 

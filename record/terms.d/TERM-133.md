@@ -1,6 +1,6 @@
 ---
 number: 133
-status: Proposed
+status: Active
 formerly:
 - TERM-tmp0g123
 title: 'stabilization'
@@ -9,7 +9,15 @@ statement: >-
   perturbations and convergence to what is expected, an equilibrium, a set
   or a stationary law; contraction is a sufficient condition for it, and
   attraction toward a convention is one case of it
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 tags:
 - complex-systems
 - design-rationale
@@ -34,7 +42,7 @@ summary: >-
   are the assistant's (Claude, in this session); adopting it is the
   owner's call.
 ---
-<!-- inactive-ok-file: THEORY-2043 TERM-132 CLAIM-068 CLAIM-772 CLAIM-783 TERM-134 — Proposed; the contraction reading, the terms and claims this is stated against, and those filed with it on 2026-11-21 -->
+<!-- inactive-ok-file: THEORY-2043 CLAIM-772 — Proposed; the contraction reading, the terms and claims this is stated against, and those filed with it on 2026-11-21 -->
 
 # TERM-133: stabilization
 

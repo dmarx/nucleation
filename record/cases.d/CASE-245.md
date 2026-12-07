@@ -1,6 +1,6 @@
 ---
 number: 245
-status: Proposed
+status: Active
 formerly:
 - CASE-tmp3431v
 title: 'Start state with a target and a trap edge'
@@ -10,7 +10,7 @@ statement: >-
   remains and the trap edge when more remain: the target is reachable by a
   path at every budget from 1, and the process reaches it at budget 1 and
   never at 2 or more
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-11-12'
@@ -23,6 +23,13 @@ history:
     corrected, and a variant with an explicit self-loop gives the retry
     formula. Both were computed exactly with python3 -I. The main
     counterexample is unchanged.
+- version: 3
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". It is a premise of entries a manuscript's argument works in, and
+    the review found nothing on the record against holding it.
 standing: stipulated
 kind: construction
 tags:
@@ -44,7 +51,6 @@ summary: >-
   is the assistant's (Claude, in this session); adopting it is the owner's
   call.
 ---
-<!-- inactive-ok-file: CLAIM-654 — Proposed; filed in the same follow-up -->
 
 # CASE-245: Start state with a target and a trap edge
 

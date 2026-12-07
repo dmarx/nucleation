@@ -42,7 +42,7 @@ summary: >-
   ([ARG-145](../arguments.d/ARG-145.md)). Proposed until a second reading confirms it.
 ---
 <!-- inactive-ok-file: THEORY-2201 — new; the reading of Takeuchi and Sano, 2026-11-22 -->
-<!-- inactive-ok-file: THEORY-2149 ARG-145 — Proposed; the neighbouring reading and the argument of 2026-11-21 -->
+<!-- inactive-ok-file: ARG-145 — Proposed; the neighbouring reading and the argument of 2026-11-21 -->
 
 # THEORY-2148: Spikes above 1+√(N/M) pull out the top eigenvalue
 

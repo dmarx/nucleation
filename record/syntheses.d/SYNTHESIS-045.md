@@ -58,7 +58,7 @@ integrates:
 - QUESTION-419
 - QUESTION-428
 ---
-<!-- inactive-ok-file: CASE-269 CASE-215 CASE-218 CASE-219 CASE-220 CLAIM-185 — Proposed; components and citations, with their standing -->
+<!-- inactive-ok-file: CASE-269 CASE-215 CASE-218 CASE-219 CASE-220 — Proposed; components and citations, with their standing -->
 
 # SYNTHESIS-045: Resource amount does not fix assembly success
 

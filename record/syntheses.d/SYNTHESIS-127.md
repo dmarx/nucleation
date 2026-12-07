@@ -61,8 +61,8 @@ bears_on:
 - QUESTION-546
 - QUESTION-545
 ---
-<!-- inactive-ok-file: CLAIM-1414 TERM-185 CLAIM-1370 CLAIM-1356 CLAIM-1350 CLAIM-1432 TERM-180 TERM-189 CLAIM-1355 CLAIM-1453 CLAIM-1439 CLAIM-1416 CLAIM-1445 — Proposed or Open; filed from the exchange "Alignment consequences brainstorm" on 2026-11-26 -->
-<!-- inactive-ok-file: CLAIM-754 CLAIM-1252 CLAIM-1287 CLAIM-1334 CLAIM-1326 CLAIM-1251 CLAIM-667 TERM-167 ADR-146 ADR-151 — Proposed; held entries the argument cites outside the line, and the decisions that made the line and this kind of synthesis -->
+<!-- inactive-ok-file: CLAIM-1414 TERM-180 CLAIM-1453 CLAIM-1416 CLAIM-1445 — Proposed or Open; filed from the exchange "Alignment consequences brainstorm" on 2026-11-26 -->
+<!-- inactive-ok-file: CLAIM-1287 TERM-167 ADR-146 ADR-151 — Proposed; held entries the argument cites outside the line, and the decisions that made the line and this kind of synthesis -->
 
 # SYNTHESIS-127: Governing possibility: what a system can still become
 

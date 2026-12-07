@@ -35,7 +35,7 @@ summary: >-
   required".
 ---
 
-<!-- inactive-ok-file: THEORY-2168 LIT-3027 — Proposed or new; the reading of Azizpour and colleagues, 2026-11-22, and the Deferred work it names -->
+<!-- inactive-ok-file: LIT-3027 — Proposed or new; the reading of Azizpour and colleagues, 2026-11-22, and the Deferred work it names -->
 
 # NOTE-054: Brain states across spacetime via whole-brain models
 

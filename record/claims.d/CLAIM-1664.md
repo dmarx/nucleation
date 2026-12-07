@@ -52,7 +52,7 @@ summary: >-
   whole. The owner's U23 claim ([CLAIM-1601](CLAIM-1601.md)) is its motivation and
   follows from it.
 ---
-<!-- inactive-ok-file: CLAIM-1398 CLAIM-1357 CLAIM-1390 CLAIM-1400 CLAIM-1601 — Proposed; the premises this generalizes, and the motivation that follows from it -->
+<!-- inactive-ok-file: CLAIM-1398 CLAIM-1601 — Proposed; the premises this generalizes, and the motivation that follows from it -->
 
 # CLAIM-1664: So-called alignment is an organizational problem that precedes AI
 

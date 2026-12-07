@@ -45,7 +45,7 @@ complements:
 - CLAIM-812
 ---
 
-<!-- inactive-ok-file: ARG-134 CLAIM-812 — Rejected, Proposed or otherwise not in force; the route this claim states the finding of, and the entries around it -->
+<!-- inactive-ok-file: ARG-134 — Rejected, Proposed or otherwise not in force; the route this claim states the finding of, and the entries around it -->
 
 # CLAIM-1960: A local learning coefficient's finite-sample underestimate does not tell sloppy directions from an unsettled sampler
 

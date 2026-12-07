@@ -58,7 +58,7 @@ summary: >-
   test. Untested. The wording is the assistant's (Claude, in this session);
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: THEORY-1908 CLAIM-697 CLAIM-695 THEORY-331 — Proposed or new; the claims this rests on and the readings it is set against -->
+<!-- inactive-ok-file: THEORY-1908 THEORY-331 — Proposed or new; the claims this rests on and the readings it is set against -->
 
 # CLAIM-699: Recognition cost fixes the training–search trade
 

@@ -98,10 +98,10 @@ summary: >-
 ---
 <!-- inactive-ok-file: ADR-076 — filed from the same exchange, Proposed -->
 <!-- inactive-ok-file: CLAIM-620 — filed from the same exchange, Superseded -->
-<!-- inactive-ok-file: SYNTHESIS-001 CASE-222 CLAIM-621 CLAIM-627 CASE-226 — filed from the same exchange, Proposed; premise, the owner's case and A's components -->
-<!-- inactive-ok-file: CLAIM-336 CLAIM-417 TERM-098 CLAIM-276 — Proposed; components, cited with their standing -->
-<!-- inactive-ok-file: CLAIM-553 ARG-073 CASE-221 ARG-066 ARG-060 — the owner's construct, Proposed, and the argument and claim filed from the second share of the same exchange, Proposed -->
-<!-- inactive-ok-file: CASE-194 THEORY-916 — Proposed; the stipulated construction and the special case, cited in the version 2 corrections with their standing -->
+<!-- inactive-ok-file: SYNTHESIS-001 CASE-222 CLAIM-627 CASE-226 — filed from the same exchange, Proposed; premise, the owner's case and A's components -->
+<!-- inactive-ok-file: CLAIM-336 CLAIM-417 CLAIM-276 — Proposed; components, cited with their standing -->
+<!-- inactive-ok-file: CLAIM-553 ARG-073 ARG-066 ARG-060 — the owner's construct, Proposed, and the argument and claim filed from the second share of the same exchange, Proposed -->
+<!-- inactive-ok-file: THEORY-916 — Proposed; the stipulated construction and the special case, cited in the version 2 corrections with their standing -->
 
 # SYNTHESIS-005: Meaning and individuation condition each other
 

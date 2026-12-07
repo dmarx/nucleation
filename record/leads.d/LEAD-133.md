@@ -27,7 +27,7 @@ summary: >-
   From the record's Deferred and Unfetched works. Filed by the backlog
   audit of 2026-11-19.
 ---
-<!-- inactive-ok-file: CLAIM-713 CLAIM-728 LIT-2682 LIT-2686 LIT-2732 LIT-2742 — Proposed, Unfetched; cited in the backlog audit of 2026-11-19 -->
+<!-- inactive-ok-file: CLAIM-728 LIT-2682 LIT-2686 LIT-2732 LIT-2742 — Proposed, Unfetched; cited in the backlog audit of 2026-11-19 -->
 
 # LEAD-133: Read the works on exploited commitment, with Hart and Moore on control rights
 

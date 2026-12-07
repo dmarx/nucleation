@@ -1,6 +1,6 @@
 ---
 number: 380
-status: Proposed
+status: Active
 formerly:
 - CASE-tmpwj1k2
 title: 'Executive, reviewer and enforcer arrangements'
@@ -13,7 +13,7 @@ statement: >-
   withheld, timing parts first and the outcome only past the deadline; with
   anticipation the first difference moves to the ruling and then to the
   executive's own act
-version: 2
+version: 3
 history:
 - version: 1
   date: '2026-11-22'
@@ -27,6 +27,13 @@ history:
     #918): carries rightful-power as well, as proposed in the black-
     sheep sections of the line summaries, rechecked and checked against
     ADR-085. No other change.
+- version: 3
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 standing: documented
 kind: executed-study
 tags:
@@ -64,7 +71,6 @@ summary: >-
   adopting it is the owner's call.
 ---
 <!-- inactive-ok-file: CLAIM-978 CLAIM-979 — new; the two alternative readings filed from this case for LEAD-168 -->
-<!-- inactive-ok-file: CASE-316 CLAIM-879 — Proposed; LEAD-068's queueing study, cited for the timing margin -->
 
 # CASE-380: Executive, reviewer and enforcer arrangements
 

@@ -1,6 +1,6 @@
 ---
 number: 297
-status: Proposed
+status: Active
 formerly:
 - CASE-tmp6idy5
 title: 'Subcommunities forming on Reddit'
@@ -11,7 +11,7 @@ statement: >-
   college-football team communities organized by inside jokes and rivalries,
   and joke communities that grew and lapsed; with a proposed longitudinal
   study of whether a community makes its descendants cheaper to form
-version: 2
+version: 3
 standing: documented
 kind: specimen
 history:
@@ -23,6 +23,13 @@ history:
     part in that line's argument. Applied in the ADR-085 sweep of
     2026-12-02, which brought the record into line with the rule. No
     other change.
+- version: 3
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 tags:
 - social-science
 - network-science
@@ -56,7 +63,7 @@ summary: >-
   sequence, a measure of a community's developmental productivity and two
   works, since read: correlational, carrying less than A82 said. A specimen with a study proposed on it; nothing measured.
 ---
-<!-- inactive-ok-file: CLAIM-762 THEORY-2080 THEORY-2070 THEORY-2061 CASE-296 CLAIM-754 — Proposed or Deferred; cited in this filing of 2026-11-19 -->
+<!-- inactive-ok-file: THEORY-2080 THEORY-2061 — Proposed or Deferred; cited in this filing of 2026-11-19 -->
 
 # CASE-297: Subcommunities forming on Reddit
 

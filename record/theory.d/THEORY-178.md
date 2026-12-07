@@ -62,7 +62,6 @@ bears_on:
 ---
 <!-- inactive-ok-file: THEORY-780 — Proposed; the wider claim this account dropped, filed separately and cited as open -->
 
-<!-- inactive-ok-file: THEORY-058 — Proposed; named as a neighbouring self-maintaining-loop account -->
 
 # THEORY-178: Attractor-switching genes reach positive circuits
 

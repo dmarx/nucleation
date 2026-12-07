@@ -37,7 +37,6 @@ summary: >-
   "Contemporary Advertising Ecosystem"). Filed Active under [ADR-179](../decisions.d/ADR-179.md):
   the filer holds it; the owner may demote it.
 ---
-<!-- inactive-ok-file: CLAIM-1634 — Proposed; the count of reports -->
 
 # CLAIM-1948: Protecting a reporter's identity can make an organization's operation more transparent
 

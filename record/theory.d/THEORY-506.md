@@ -39,7 +39,7 @@ summary: >-
   uncertainty, and the 50% figure is the author's judgment. The author's
   own credences lean materialist, at about 55%.
 ---
-<!-- inactive-ok-file: THEORY-023 THEORY-043 THEORY-125 — Proposed; accounts that cite this book or its US chapter, named as neighbours, not leaned on -->
+<!-- inactive-ok-file: THEORY-023 THEORY-043 — Proposed; accounts that cite this book or its US chapter, named as neighbours, not leaned on -->
 
 # THEORY-506: Every theory of mind is bizarre, none compels
 

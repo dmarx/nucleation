@@ -102,7 +102,6 @@ works:
 - organizational-origins-of-misalignment
 ---
 <!-- inactive-ok-file: ARG-075 — filed from the same exchange, Proposed -->
-<!-- inactive-ok-file: CLAIM-615 — filed from the same exchange, Proposed -->
 <!-- inactive-ok-file: CLAIM-134 CLAIM-170 CLAIM-544 — Proposed; the record's open theses on structural identity and willed agents, its open term for the senses of individuation, and A's proposals of 2026-11-05 with the entries filed beside them, cited as filed, nothing here resting on their being settled -->
 
 # CLAIM-593: Isomorphism is not persistence

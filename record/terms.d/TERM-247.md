@@ -27,7 +27,7 @@ summary: >-
   with an epistemic acquisition is [DISTINCTION-016](../distinctions.d/DISTINCTION-016.md). The wording is
   A's; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-754 CLAIM-756 CLAIM-1775 DISTINCTION-016 TERM-221 — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- inactive-ok-file: CLAIM-1775 DISTINCTION-016 TERM-221 — Proposed, Rejected or new; entries this filing cites as open -->
 
 # TERM-247: formative acquisition
 

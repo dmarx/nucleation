@@ -58,7 +58,6 @@ receiver, and takes away only the actual one.
 
 ## Note of 2026-11-12: a variant with an apparatus, from "Meaning Transmission Explained"
 
-<!-- inactive-ok-block: CASE-243 — filed from the same exchange, Proposed -->
 The owner's smoke detector that sets off sprinklers in an empty building
 ([CASE-243](CASE-243.md); U2 of the exchange "Meaning Transmission Explained", https://chatgpt.com/share/6af517f7-cb48-83ea-8395-df7d52333dc7, 2026-11-07, with A4 §4's
 abandoned building) is filed as a variant of this case. The fire, like

@@ -1,6 +1,6 @@
 ---
 number: 316
-status: Proposed
+status: Active
 formerly:
 - CASE-tmp8riid
 title: 'Oversight against acting speed, queueing run'
@@ -13,7 +13,7 @@ statement: >-
   up to the share detected in time, each keeping most of the speed's
   benefit, while pauses brought it back only by giving up the speed, and not
   at all when volume rose
-version: 1
+version: 2
 history:
 - version: 1
   date: '2026-11-22'
@@ -21,6 +21,13 @@ history:
     Filed 2026-11-22 by the assistant, carrying out LEAD-068's simulation
     arm of CASE-285. The model, tests, results and a README are under
     scratch/studies/lead-068/.
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 standing: documented
 kind: executed-study
 tags:
@@ -63,7 +70,7 @@ summary: >-
   any institution. The wording is the assistant's (Claude, in this
   session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CASE-285 CASE-280 CLAIM-710 CLAIM-711 CLAIM-730 CLAIM-706 TERM-125 — Proposed; the design this study carries out and the entries it bears on -->
+<!-- inactive-ok-file: CLAIM-710 CLAIM-711 CLAIM-730 — Proposed; the design this study carries out and the entries it bears on -->
 
 # CASE-316: Oversight against acting speed, queueing run
 
@@ -249,7 +256,6 @@ much real limits foresee.
 [CASE-280](CASE-280.md) varies endogenous foreclosure at a fixed speed and is distinct.
 
 ## Note of 2026-11-25: the timing of defeated standing, modelled, from the manuscript governance-of-becoming, Article 8
-<!-- inactive-ok-file: CLAIM-879 CLAIM-723 — Proposed; the executed study, its finding and the held form of the wrong, cited with their standing -->
 
 The manuscript's Article 8 (§8.4.2, join J8.3) links two entries that do
 not cite each other. CASE-316 (Proposed, executed study; [CLAIM-879](../claims.d/CLAIM-879.md) states

@@ -1,6 +1,6 @@
 ---
 number: 216
-status: Proposed
+status: Active
 formerly:
 - TERM-tmp35ca9
 title: 'prospective answerability'
@@ -11,7 +11,15 @@ statement: >-
   the appraisal of the agent's past one; it can arise in entirely proper
   practice, needs no suspicion of wrongdoing, and is owed to those who
   administer an action's consequences as well as to those subject to it
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 tags:
 - ethics
 - agency
@@ -29,7 +37,6 @@ summary: >-
   wording is A's (ChatGPT, at A4 of the exchange "Philosophical Discourse
   on Care Transfer"); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: TERM-126 CLAIM-739 CLAIM-742 — Proposed; the record's answerability and its neighbours, cited as open -->
 
 # TERM-216: prospective answerability
 

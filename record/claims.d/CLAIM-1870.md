@@ -48,7 +48,7 @@ summary: >-
   A's (ChatGPT, at A7 of the exchange "Contemporary Advertising
   Ecosystem"); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1252 CLAIM-1287 TERM-181 TERM-202 — Proposed; the held neighbours -->
+<!-- inactive-ok-file: CLAIM-1287 TERM-181 — Proposed; the held neighbours -->
 
 # CLAIM-1870: Quality assurance governs an optimizer only as an admissibility threshold, not as a compensable cost in its objective
 

@@ -68,9 +68,8 @@ rests_on:
 - CLAIM-772
 ---
 <!-- inactive-ok-file: CLAIM-1422 — Proposed or Open; filed from the exchange 'Alignment consequences brainstorm' on 2026-11-26, cited in its dated note -->
-<!-- inactive-ok-file: CASE-307 — Proposed; LEAD-199's study of 2026-11-22 -->
-<!-- inactive-ok-file: CLAIM-189 CLAIM-190 ARG-028 CLAIM-068 — Proposed or Superseded; cited for what each holds, as open -->
-<!-- inactive-ok-file: CLAIM-778 CLAIM-772 CLAIM-779 — Proposed; filed in this contribution of 2026-11-20 -->
+<!-- inactive-ok-file: CLAIM-189 CLAIM-190 ARG-028 — Proposed or Superseded; cited for what each holds, as open -->
+<!-- inactive-ok-file: CLAIM-778 CLAIM-772 — Proposed; filed in this contribution of 2026-11-20 -->
 
 # CLAIM-768: Settling does not show what stopped an entry
 

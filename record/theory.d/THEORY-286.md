@@ -60,7 +60,6 @@ extends:
 bears_on:
 - QUESTION-051
 ---
-<!-- inactive-ok-file: THEORY-209 — Proposed; the record's statement of collapse, its account of limiting dynamics, and the MSE account filed beside this one -->
 
 # THEORY-286: Imbalance yields SELI, not simplex ETF
 

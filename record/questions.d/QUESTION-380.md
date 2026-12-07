@@ -29,8 +29,8 @@ summary: >-
   owner's call.
 ---
 <!-- inactive-ok-file: CASE-220 — Proposed; A's committor study, cited from the note on A's second synthesis -->
-<!-- inactive-ok-file: CLAIM-185 CLAIM-184 — Proposed; the readings' accounts and A's proposals of 2026-11-04, cited as filed, nothing here rests on their being settled -->
-<!-- inactive-ok-file: CASE-389 CLAIM-1085 CLAIM-1205 CLAIM-1204 CLAIM-1090 CLAIM-1078 THEORY-2278 — new; filed by the lead run of 2026-11-23 -->
+<!-- inactive-ok-file: CLAIM-184 — Proposed; the readings' accounts and A's proposals of 2026-11-04, cited as filed, nothing here rests on their being settled -->
+<!-- inactive-ok-file: CLAIM-1085 CLAIM-1205 CLAIM-1204 CLAIM-1090 CLAIM-1078 THEORY-2278 — new; filed by the lead run of 2026-11-23 -->
 <!-- inactive-ok-file: CASE-406 CLAIM-1160 CLAIM-1107 CLAIM-1063 THEORY-2296 THEORY-2282 THEORY-2283 — new; filed by the lead run of 2026-11-23 on equal budgets -->
 
 # QUESTION-380: When does establishing a small, internally compatible subsystem make global organization more likely, and how can its effectiveness be predicted from the constraint architecture?

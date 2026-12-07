@@ -1,6 +1,6 @@
 ---
 number: 18
-status: Proposed
+status: Current
 formerly:
 - SYNTHESIS-tmpa0kd0
 title: 'Corporations can bear affect without experience'
@@ -20,7 +20,7 @@ statement: >-
   functional reading is held back by the identity of valence with a felt
   state, whether such affect needs a group subject or is fixed by the
   attributor's concept is open, and the line's first framing is retired
-version: 3
+version: 4
 history:
 - version: 2
   date: '2026-11-10'
@@ -44,6 +44,13 @@ history:
     do. The per-component list and the candidate links tested are dropped
     from the body; they are in version 2 and the curation entry of
     2026-11-10. The title is unchanged.
+- version: 4
+  date: '2026-12-07'
+  note: >-
+    Current in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 defeated_if: >-
   A component misstated or misattributed here; an in-force component of
   the corporate-affect part of the organizational-affect line, its
@@ -85,7 +92,7 @@ bears_on:
 - QUESTION-265
 - QUESTION-460
 ---
-<!-- inactive-ok-file: ADR-151 CASE-014 CASE-256 CASE-436 CLAIM-1136 CLAIM-1169 CLAIM-271 CLAIM-431 CLAIM-432 CLAIM-1547 CLAIM-1548 CLAIM-1551 CLAIM-1552 DISTINCTION-010 QUESTION-015 QUESTION-019 SYNTHESIS-021 SYNTHESIS-092 SYNTHESIS-130 SYNTHESIS-131 TERM-203 TERM-204 TERM-205 THEORY-055 THEORY-057 THEORY-101 THEORY-125 THEORY-126 — not in force (Proposed, Open, Deferred, Rejected or Superseded); components and the entries the argument cites -->
+<!-- inactive-ok-file: ADR-151 CASE-014 CASE-436 CLAIM-431 CLAIM-432 CLAIM-1547 CLAIM-1551 DISTINCTION-010 QUESTION-015 QUESTION-019 SYNTHESIS-021 SYNTHESIS-092 SYNTHESIS-130 SYNTHESIS-131 TERM-203 TERM-204 TERM-205 THEORY-055 THEORY-057 THEORY-101 THEORY-126 — not in force (Proposed, Open, Deferred, Rejected or Superseded); components and the entries the argument cites -->
 
 # SYNTHESIS-018: Corporations can bear affect without experience
 

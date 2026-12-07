@@ -41,7 +41,7 @@ summary: >-
   equally risky interventions whose indication stays visible. Filed by the
   assistant (Claude, in this session); taking it up is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1670 CLAIM-1672 — new entries filed alongside -->
+<!-- inactive-ok-file: CLAIM-1672 — new entries filed alongside -->
 
 # LEAD-345: Do handover failures concentrate on interventions that hide their own indications
 

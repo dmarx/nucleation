@@ -1,6 +1,6 @@
 ---
 number: 1316
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmpreipd
 title: 'Morality is not cooperation'
@@ -12,7 +12,15 @@ statement: >-
   consideration is not confined to those who cooperate, so morality
   evaluates the terms on which cooperation is formed, maintained and
   transformed
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -62,7 +70,7 @@ summary: >-
   Contracts, and Systemic Normativity'); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-1217 ARG-252 CLAIM-669 CLAIM-713 THEORY-2110 THEORY-468 CLAIM-959 CLAIM-960 CLAIM-1221 CLAIM-1244 — Proposed; the owner's thesis, the assistant's check, the held routes and readings, and the claims filed with this from A20–A24 -->
+<!-- inactive-ok-file: ARG-252 THEORY-468 CLAIM-959 CLAIM-960 — Proposed; the owner's thesis, the assistant's check, the held routes and readings, and the claims filed with this from A20–A24 -->
 
 # CLAIM-1316: Morality is not cooperation
 

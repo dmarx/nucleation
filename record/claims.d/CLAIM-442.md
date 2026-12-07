@@ -116,7 +116,7 @@ bears_on:
 - QUESTION-269
 ---
 <!-- inactive-ok-file: TERM-053 — Superseded by ADR-070 (conferral, TERM-103; grant, TERM-101); cited as the term of its time -->
-<!-- inactive-ok-file: CLAIM-484 CLAIM-432 — Proposed; the identification of conflict with the gap, and the claim whose reading of remorse disagrees with this one's, cited as open -->
+<!-- inactive-ok-file: CLAIM-432 — Proposed; the identification of conflict with the gap, and the claim whose reading of remorse disagrees with this one's, cited as open -->
 <!-- ref::uses-file: TERM-017 — noticing an impulse "suspends the step from its momentary dominance to its control of action", a change in grants with claims fixed, is TERM-017's suspension -->
 <!-- ref::uses-file: TERM-094 — the emotion of the title, "action readiness claiming control precedence", put on the claim side of the gap, is TERM-094's sense -->
 

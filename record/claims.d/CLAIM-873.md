@@ -50,7 +50,7 @@ summary: >-
   interpretation holds beside the interpretation. The owner chooses. The
   wording is the assistant's (Claude, in this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: TERM-147 CLAIM-874 CASE-312 — new; filed together for LEAD-121 -->
+<!-- inactive-ok-file: CLAIM-874 CASE-312 — new; filed together for LEAD-121 -->
 <!-- inactive-ok-file: TERM-066 — Proposed; interpretive capture, cited for its wording -->
 
 # CLAIM-873: Share-dependent advantage is not independent

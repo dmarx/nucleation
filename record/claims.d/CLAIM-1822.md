@@ -42,7 +42,6 @@ summary: >-
   need not be broader developmental intelligence. The wording is A's;
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-758 — Proposed, Rejected or new; entries this filing cites as open -->
 
 # CLAIM-1822: Developmental intelligence need not grow monotonically in training, since improvement on a present objective can narrow a learner's developmental predictions or cut them off from use
 

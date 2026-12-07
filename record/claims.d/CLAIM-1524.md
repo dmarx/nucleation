@@ -1,10 +1,10 @@
 ---
 number: 1524
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmp8cmnk
 title: 'Evaluation is itself a question–answer game, and quality assurance governs where its recursion stops and who pays to stop it'
-version: 2
+version: 3
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -21,6 +21,13 @@ history:
     #918): complements CLAIM-1530, as proposed in the black-sheep
     sections of the line summaries, rechecked and checked against
     ADR-085. No other change.
+- version: 3
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 tags:
 - epistemology
 - software-engineering
@@ -57,9 +64,8 @@ summary: >-
   of AI output; the record's gamed-evaluator thread holds the wider
   structure ([CLAIM-1393](CLAIM-1393.md)). The wording is A's (ChatGPT, in the exchange "Explain Questions Answer Game"); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1530 — not in force; named in the line-hygiene history note as relation targets -->
 
-<!-- inactive-ok-file: CLAIM-1393 CLAIM-1087 — Proposed, Deferred or Skimmed; the held entries it names -->
+<!-- inactive-ok-file: CLAIM-1393 — Proposed, Deferred or Skimmed; the held entries it names -->
 
 # CLAIM-1524: Evaluation is itself a question–answer game, and quality assurance governs where its recursion stops and who pays to stop it
 

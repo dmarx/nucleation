@@ -74,7 +74,6 @@ summary: >-
   reader of U27–U29; adopting it is the owner's call. Proposed: the
   identification is argued, and its formal half is [CLAIM-538](CLAIM-538.md).
 ---
-<!-- inactive-ok-file: CLAIM-545 — Proposed, Open or new; cited as open -->
 
 # CLAIM-534: Motivational integration as demands jointly met
 

@@ -1,6 +1,6 @@
 ---
 number: 1959
-status: Proposed
+status: Active
 formerly:
 - THEORY-tmp50zaf
 promote_when: >-
@@ -18,7 +18,16 @@ statement: >-
   could transfer, cannot be absolutely arbitrary over their lives and
   fortunes and holds a fiduciary power the people may resume when the trust
   is breached
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    13". It is a premise of entries a manuscript's argument works in, and
+    the review of the premises found nothing on the record against holding
+    it.
 tags:
 - society-and-governance
 - ethics
@@ -40,7 +49,7 @@ summary: >-
   that claim). "The people shall be judge" (§240) of a trustee's breach corroborates [CLAIM-727](../claims.d/CLAIM-727.md)'s refusal of self-certifying authority. It bears on [QUESTION-481](../questions.d/QUESTION-481.md). The wording is the reader's;
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: NOTE-2077 CLAIM-720 — Skimmed or Proposed; the reading and the claims it corroborates -->
+<!-- inactive-ok-file: NOTE-2077 — Skimmed or Proposed; the reading and the claims it corroborates -->
 
 # THEORY-1959: Legislative power is fiduciary, never arbitrary
 

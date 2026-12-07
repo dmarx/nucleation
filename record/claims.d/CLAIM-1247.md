@@ -1,6 +1,6 @@
 ---
 number: 1247
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmp97pg4
 title: 'Luria was extracted from a webapp project'
@@ -10,7 +10,15 @@ statement: >-
   and Nucleation is the first project outside that webapp and luria itself
   governed by it, which makes Nucleation evidence that luria is a reusable
   library and not an application's core split off
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -42,7 +50,6 @@ summary: >-
   luria's decision record.
 ---
 
-<!-- inactive-ok-file: CLAIM-1234 CLAIM-1300 — Proposed; filed with this claim from the same exchange -->
 
 # CLAIM-1247: Luria was extracted from a webapp project
 

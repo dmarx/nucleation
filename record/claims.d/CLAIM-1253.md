@@ -1,6 +1,6 @@
 ---
 number: 1253
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmpa8tdg
 title: 'Preserving structure does not preserve capacities'
@@ -12,7 +12,7 @@ statement: >-
   that an arrangement has been reproducible, not what makes it reproducible
   or whether its reproduction is justified, and the status quo is not a
   zero-cost baseline
-version: 2
+version: 3
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -31,6 +31,13 @@ history:
     #918): complements CLAIM-075, as proposed in the black-sheep
     sections of the line summaries, rechecked and checked against
     ADR-085. No other change.
+- version: 3
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 tags:
 - society-and-governance
 - ethics
@@ -55,7 +62,6 @@ summary: >-
 ---
 
 
-<!-- inactive-ok-file: CLAIM-1104 THEORY-885 — Proposed, Deferred or Rejected; filed or cited in the filing of the exchange 'Memes, Contracts, and Systemic Normativity', whatever their standing -->
 
 # CLAIM-1253: Preserving structure does not preserve capacities
 

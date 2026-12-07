@@ -28,7 +28,7 @@ illustrates:
 - CLAIM-358
 - CLAIM-162
 ---
-<!-- inactive-ok-file: CLAIM-358 CLAIM-162 THEORY-070 — Proposed; the claims this study illustrates and the EVC account it fits, all open -->
+<!-- inactive-ok-file: CLAIM-162 — Proposed; the claims this study illustrates and the EVC account it fits, all open -->
 <!-- inactive-ok-file: CLAIM-981 — new in this batch; the finding this study grounds -->
 
 # CASE-382: Effort-cost model of control

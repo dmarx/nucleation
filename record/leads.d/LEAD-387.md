@@ -37,7 +37,6 @@ summary: >-
   assistant's (Claude, in this session); adopting it is the owner's
   call.
 ---
-<!-- inactive-ok-file: CLAIM-1357 CLAIM-1606 — Proposed; entries this lead cites as open -->
 
 # LEAD-387: Write up the non-composition of alignment as a bounded paper of conditional counterexamples
 

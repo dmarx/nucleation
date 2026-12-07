@@ -53,7 +53,7 @@ integrates:
 - QUESTION-384
 - CLAIM-639
 ---
-<!-- inactive-ok-file: CASE-236 CLAIM-646 CASE-240 CASE-220 CLAIM-615 TERM-116 — Proposed; components and citations, with their standing -->
+<!-- inactive-ok-file: CASE-240 CASE-220 — Proposed; components and citations, with their standing -->
 
 # SYNTHESIS-040: Two budgets index individuation, run opposite
 

@@ -37,7 +37,7 @@ summary: >-
   file works for the factorization's components. The wording is A's;
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1672 CLAIM-1699 TERM-218 — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- inactive-ok-file: CLAIM-1672 — Proposed, Rejected or new; entries this filing cites as open -->
 
 # CLAIM-1826: An inherited arrangement can carry epistemic, justificatory and governing debt, which vary apart
 

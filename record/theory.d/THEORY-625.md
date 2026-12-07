@@ -58,7 +58,6 @@ corroborates:
 ---
 <!-- inactive-ok-file: THEORY-495 — Proposed; Tomasello's account, named beside his book, not leaned on -->
 <!-- inactive-ok-file: THEORY-414 — Proposed; the rival account, named as one end of the rivalry -->
-<!-- inactive-ok-file: THEORY-487 — Proposed; a sibling account filed in the same batch, named in Connections and not leaned on -->
 <!-- inactive-ok-file: QUESTION-007 — Deferred; named to say why no answers edge is filed -->
 <!-- inactive-ok-file: THEORY-043 THEORY-057 — Proposed; accounts that use this paper in their bodies, named and not leaned on -->
 <!-- inactive-ok-file: LIT-485 — Unavailable, no lawful full text; Searle's 1995 book, which this paper restates; nothing here is taken from the book itself -->

@@ -1,6 +1,6 @@
 ---
 number: 1104
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmph25dl
 title: 'Revisable constraints matched to demand timescales'
@@ -12,7 +12,7 @@ statement: >-
   and on how fast it can be revised, and adaptive governance maintains a
   hierarchy of revisable constraints whose response times suit their
   demands, conserving selectively what enables later transformation
-version: 4
+version: 5
 history:
 - version: 2
   date: '2026-11-23'
@@ -34,6 +34,13 @@ history:
     governing-possibility as well, as proposed in the black-sheep
     section of the realizability executive summary, rechecked and
     checked against ADR-085. No other change.
+- version: 5
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 role: thesis
 warrant: interpretive
 defeated_if: An organization in which every identity-conserving constraint
@@ -70,7 +77,7 @@ works:
 - organizational-origins-of-misalignment
 ---
 
-<!-- inactive-ok-file: CLAIM-184 CLAIM-423 CLAIM-758 TERM-167 — Proposed; cited in this filing of 2026-11-22 (second share) -->
+<!-- inactive-ok-file: CLAIM-184 TERM-167 — Proposed; cited in this filing of 2026-11-22 (second share) -->
 
 # CLAIM-1104: Revisable constraints matched to demand timescales
 

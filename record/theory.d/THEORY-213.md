@@ -67,7 +67,6 @@ bears_on:
 rivals:
 - THEORY-1353
 ---
-<!-- inactive-ok-file: THEORY-2015 — Proposed; cited in this filing of 2026-11-19 -->
 <!-- inactive-ok-file: THEORY-781 — Proposed; the wider claim this account dropped, filed separately and cited as open -->
 
 # THEORY-213: Weight decay puts minima on mirror subspaces

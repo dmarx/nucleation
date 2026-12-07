@@ -1,6 +1,6 @@
 ---
 number: 46
-status: Proposed
+status: Current
 formerly:
 - SYNTHESIS-tmprngy2
 title: 'Persisting through modes; histories need not glue'
@@ -13,7 +13,7 @@ statement: >-
   synchronization phenomena are offered as a laboratory that separates
   dependence and suppression by withdrawal, though a drive fixes where
   control lies and not whether it is coercive
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-11-18'
@@ -23,6 +23,13 @@ history:
     by bearing on QUESTION-388 and QUESTION-391; SYNTHESIS-042 now
     integrates them, and the components list no longer calls them entries
     of other lines. No other change.
+- version: 3
+  date: '2026-12-07'
+  note: >-
+    Current in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 defeated_if: >-
   A component misstated or misattributed here; an in-force component of
   the persisting-individuals part of the realizability line left out
@@ -48,7 +55,7 @@ integrates:
 - ARG-072
 - CASE-225
 ---
-<!-- inactive-ok-file: ARG-072 ARG-074 ARG-075 CASE-224 CASE-225 CLAIM-545 CLAIM-576 CLAIM-611 CLAIM-612 CLAIM-615 CLAIM-616 CLAIM-623 — Proposed; components and citations, with their standing -->
+<!-- inactive-ok-file: ARG-072 ARG-074 ARG-075 CASE-224 CLAIM-616 CLAIM-623 — Proposed; components and citations, with their standing -->
 <!-- inactive-ok-file: SYNTHESIS-003 — Superseded; integrated or cited with their standing, as the entries their claims returned to -->
 
 # SYNTHESIS-046: Persisting through modes; histories need not glue

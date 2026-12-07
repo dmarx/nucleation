@@ -34,7 +34,7 @@ summary: >-
   "integrated", which A left schematic. The wording is A's (ChatGPT, in
   the exchange of 2026-11-22); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: TERM-161 CLAIM-1133 CLAIM-1039 — Proposed; the term, claims and the owner's claim filed from the same turns -->
+<!-- inactive-ok-file: CLAIM-1133 CLAIM-1039 — Proposed; the term, claims and the owner's claim filed from the same turns -->
 
 # TERM-166: pseudo-self
 

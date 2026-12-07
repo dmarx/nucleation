@@ -1,6 +1,6 @@
 ---
 number: 223
-status: Proposed
+status: Active
 formerly:
 - THEORY-tmpvvsbc
 promote_when: >-
@@ -23,7 +23,15 @@ statement: >-
   When the rules that govern a system lie within its own action space, the
   governor's authority rests on the system leaving them alone, and further
   controls in the same space inherit that dependence
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 tags:
 - society-and-governance
 - complex-systems

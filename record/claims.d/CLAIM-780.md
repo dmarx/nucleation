@@ -1,6 +1,6 @@
 ---
 number: 780
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmpxi826
 title: 'Log commute time converges to the budget tree'
@@ -14,7 +14,7 @@ statement: >-
   ratio across it exceeds max(E, n − 1) squared; that the geometry is
   hyperbolic with bounded δ is not the content, since the logarithm of any
   metric is nearly an ultrametric
-version: 3
+version: 4
 history:
 - version: 2
   date: '2026-11-20'
@@ -45,6 +45,13 @@ history:
     and a level of the tree of classes reachable within a budget shows in
     that geometry once the rate ratio across it exceeds max(E, n − 1)
     squared".
+- version: 4
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 role: thesis
 warrant: demonstrated
 defeated_if: >-
@@ -82,8 +89,8 @@ summary: >-
   ([LEAD-203](../leads.d/LEAD-203.md)); the proof here stands on its own. The wording is the
   assistant's (Claude, in this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: THEORY-1366 THEORY-1370 THEORY-2137 — Proposed; cited in the readings of 2026-11-21 -->
-<!-- inactive-ok-file: THEORY-1558 THEORY-196 — Proposed; the readings and claims this links -->
+<!-- inactive-ok-file: THEORY-1366 THEORY-1370 — Proposed; cited in the readings of 2026-11-21 -->
+<!-- inactive-ok-file: THEORY-196 — Proposed; the readings and claims this links -->
 
 # CLAIM-780: Log commute time converges to the budget tree
 

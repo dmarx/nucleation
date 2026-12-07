@@ -1,6 +1,6 @@
 ---
 number: 1609
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmpun9gw
 title: 'A grammar amendment can move the inquiry frontier'
@@ -11,7 +11,15 @@ statement: >-
   determinate becomes one the record states, and so falls within the
   budget at which questions are formulated; the same amendment can make
   other questions harder to ask
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -45,7 +53,7 @@ summary: >-
   Summaries"); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-754 CLAIM-1003 ARG-268 CLAIM-792 — Proposed; the frontiers it moves, the neighbour on losing the ability to ask, the existence case and the census -->
+<!-- inactive-ok-file: ARG-268 — Proposed; the frontiers it moves, the neighbour on losing the ability to ask, the existence case and the census -->
 
 # CLAIM-1609: A grammar amendment can move the inquiry frontier
 

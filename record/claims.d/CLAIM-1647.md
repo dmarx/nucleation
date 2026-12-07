@@ -1,6 +1,6 @@
 ---
 number: 1647
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmpra2ym
 title: "An organization's alignment capacity can outlast its model"
@@ -13,7 +13,15 @@ statement: >-
   the weights of any one model; this does not remove the need for each
   model to be competent and reliable in its role, and what is inherited
   depends on the successor taking up the retained work
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -52,7 +60,6 @@ summary: >-
   at A83 of the exchange "Branch · Branch · Propose Executive Summaries");
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1390 CASE-348 CLAIM-928 — Proposed; the premise this claim rests on, and the run and claim that narrow it -->
 
 # CLAIM-1647: An organization's alignment capacity can outlast its model
 

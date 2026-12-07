@@ -35,7 +35,7 @@ summary: 'A gap of the manuscript governance-of-possibility, §12.2 (GD2): the r
   it is the owner''s call.'
 ---
 
-<!-- inactive-ok-file: TERM-162 CLAIM-362 — Proposed; the term to operationalize and one sense of its third conjunct -->
+<!-- inactive-ok-file: TERM-162 — Proposed; the term to operationalize and one sense of its third conjunct -->
 
 # LEAD-228: Operationalize harmonious integration's three conjuncts, viability, accommodation and correctability, for one declared plurality and horizon, with a measure of accommodation not reducible to the other two
 

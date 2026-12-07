@@ -1,10 +1,10 @@
 ---
 number: 1535
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmpksnxi
 title: 'Curatorial capacity and the alignment of its objective fail independently'
-version: 2
+version: 3
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -21,6 +21,13 @@ history:
     #918): carries scholarly-publishing as well, as proposed in the
     black-sheep sections of the line summaries, rechecked and checked
     against ADR-085. No other change.
+- version: 3
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 tags:
 - society-and-governance
 - information-retrieval
@@ -53,8 +60,8 @@ summary: >-
   ([CLAIM-1458](CLAIM-1458.md)); the saturation side is [CLAIM-1534](CLAIM-1534.md). The wording is A's (ChatGPT, in the exchange "Explain Questions Answer Game"); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-1540 CLAIM-1534 — filed from the same exchange, Proposed, Open or Deferred -->
-<!-- inactive-ok-file: CLAIM-1334 CLAIM-1458 — Proposed, Deferred or Skimmed; the held entries it names -->
+<!-- inactive-ok-file: CLAIM-1534 — filed from the same exchange, Proposed, Open or Deferred -->
+<!-- inactive-ok-file: CLAIM-1458 — Proposed, Deferred or Skimmed; the held entries it names -->
 
 # CLAIM-1535: Curatorial capacity and the alignment of its objective fail independently
 

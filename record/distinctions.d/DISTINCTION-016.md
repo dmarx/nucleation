@@ -47,7 +47,7 @@ summary: >-
   call. The tells_apart and criterion wording is the assistant's (Claude,
   in this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-756 TERM-221 TERM-247 THEORY-1359 THEORY-2428 THEORY-2436 THEORY-2439 THEORY-2447 THEORY-2452 — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- inactive-ok-file: TERM-221 TERM-247 THEORY-1359 THEORY-2428 THEORY-2436 THEORY-2439 THEORY-2447 THEORY-2452 — Proposed, Rejected or new; entries this filing cites as open -->
 <!-- inactive-ok-file: CLAIM-1775 — Proposed, Unfetched or new; entries this one is set against or built from -->
 
 # DISTINCTION-016: An acquisition can answer a question under the learner's organization or transform the organization through which questions become answerable

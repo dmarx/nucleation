@@ -50,8 +50,6 @@ summary: >-
 
 <!-- inactive-ok-file: CLAIM-1909 CLAIM-1921 — new; CLAIM-1528 — Proposed -->
 
-<!-- inactive-ok-file: CLAIM-1530 — filed from the same exchange, Proposed, Open or Deferred -->
-<!-- inactive-ok-file: CLAIM-705 — Proposed, Deferred or Skimmed; the held entries it names -->
 
 # CLAIM-1534: Under a fixed review budget, more submissions let through more inadequate work, by volume, quality and congestion together
 

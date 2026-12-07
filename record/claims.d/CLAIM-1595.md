@@ -1,6 +1,6 @@
 ---
 number: 1595
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmp0w4g2
 title: 'An organization can learn while its model stays fixed'
@@ -12,7 +12,15 @@ statement: >-
   differently developed record, can have different effective capabilities,
   and those capabilities belong to model and apparatus together, not to the
   model
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -47,7 +55,7 @@ summary: >-
   Summaries"); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: TERM-131 CLAIM-1449 CLAIM-754 — Proposed; the term the claim is stated in and the neighbours it is set beside -->
+<!-- inactive-ok-file: TERM-131 CLAIM-1449 — Proposed; the term the claim is stated in and the neighbours it is set beside -->
 
 # CLAIM-1595: An organization can learn while its model stays fixed
 
@@ -112,7 +120,6 @@ replaced. Whether it does depends on whether the new model can use the
 record, which is an empirical question.
 
 ## Note of 2026-12-05: the exchange "Universal Memory Schema Argument", A6 §1 and A7 §6.1
-<!-- inactive-ok-file: CLAIM-1637 — Proposed; cited in the note of 2026-12-05 -->
 
 A6 §1 (lines 1586-1604) offers tokenizer adaptation as "a neighboring
 computational research program": "The medical adaptation results suggest that

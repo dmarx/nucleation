@@ -18,7 +18,6 @@ summary: >-
   [THEORY-114](../theory.d/THEORY-114.md) answer it in part; the body gives each one's limit.
 ---
 <!-- inactive-ok-file: CASE-385 CLAIM-993 CLAIM-994 CLAIM-992 — new; LEAD-157's executed study, its finding and the two alternative readings, filed 2026-11-22 -->
-<!-- inactive-ok-file: THEORY-209 — Proposed; a reading that bears on the regime alternative, open -->
 
 # QUESTION-069: Is the connectedness of trained solutions a property of the solutions, or of the path family searched, the shared history that produced them and the regime they were trained in?
 

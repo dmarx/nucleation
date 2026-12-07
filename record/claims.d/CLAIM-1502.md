@@ -56,7 +56,6 @@ summary: >-
   hub." Admission: a discriminating prediction (below). The wording is A's (ChatGPT, in the exchange "Explain Questions Answer Game"); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-617 — Proposed; the fork and succession claims A21 joins to this one -->
 <!-- inactive-ok-file: CLAIM-1511 CLAIM-1514 — Proposed, Deferred or new; held and new entries cited from the exchange "Explain Questions Answer Game" -->
 
 # CLAIM-1502: Curation may be a mechanism of cultural individuation

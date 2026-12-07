@@ -25,7 +25,6 @@ summary: >-
   them.
 ---
 <!-- inactive-ok-file: LIT-748 — Unavailable, unread; the 1970 book this essay extends -->
-<!-- inactive-ok-file: THEORY-152 — Proposed; filed in this batch -->
 <!-- inactive-ok-file: THEORY-151 — Proposed; Longino, named for a parallel -->
 
 # NOTE-566: "Exit, Voice, and Loyalty": Further Reflections and a Survey of Recent Contributions

@@ -48,7 +48,7 @@ summary: >-
   wording is the assistant's (Claude, in this session); adopting it is the
   owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1404 CLAIM-1249 CLAIM-1405 CLAIM-1399 — Proposed, Open or new; the claims it rests on, the lead, and the claim on content for model readers -->
+<!-- inactive-ok-file: CLAIM-1404 CLAIM-1405 CLAIM-1399 — Proposed, Open or new; the claims it rests on, the lead, and the claim on content for model readers -->
 
 # CLAIM-1436: Pressure tactics spend the target's peak budget, and flooding spends its total budget
 

@@ -58,7 +58,6 @@ summary: >-
   and [CASE-200](CASE-200.md) alter it. The wording of the case is the assistant's
   (Claude, in this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CASE-198 CASE-200 — Proposed; the variants of this construction -->
 
 # CASE-233: A transition with a capacity barrier
 

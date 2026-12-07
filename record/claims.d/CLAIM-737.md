@@ -2,7 +2,7 @@
 number: 737
 formerly:
 - CLAIM-tmpmeabu
-status: Proposed
+status: Active
 title: 'Limiting rightly and who may limit are separate'
 statement: >-
   That a capability's exercise should be limited and that a given party may
@@ -10,7 +10,7 @@ statement: >-
   the other; the power to restrict is itself a capability, whose legitimacy
   turns on how it is bounded and answerable and not on whether the limit it
   imposes is right
-version: 3
+version: 4
 history:
 - version: 2
   date: '2026-11-18'
@@ -25,6 +25,14 @@ history:
     (ADR-104), the owner's manuscript from the exchange "Assess
     Depp Heard Abuse": A49 §1, §5, §12 and §14.2 state its proposition.
     No other change.
+- version: 4
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, or it is a premise of
+    entries that are, and the review found nothing on the record against
+    holding it. It answers QUESTION-478, set Answered in the same change.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -70,8 +78,7 @@ summary: >-
   §3's Permitted and Authorized is the same split for any act. The wording
   is A's; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-746 — filed from the same exchange, Proposed or new -->
-<!-- inactive-ok-file: CLAIM-680 CLAIM-682 ARG-058 TERM-124 — Proposed; the record's nearest entries, cited with their standing -->
+<!-- inactive-ok-file: CLAIM-680 ARG-058 TERM-124 — Proposed; the record's nearest entries, cited with their standing -->
 
 # CLAIM-737: Limiting rightly and who may limit are separate
 

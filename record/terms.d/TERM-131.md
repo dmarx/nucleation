@@ -45,7 +45,7 @@ summary: >-
   organization and cost where Mitchell put performance. The wording is
   A's; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-519 CLAIM-754 CLAIM-756 CLAIM-758 — Proposed; cited in this filing of 2026-11-19 -->
+<!-- inactive-ok-file: CLAIM-519 — Proposed; cited in this filing of 2026-11-19 -->
 
 # TERM-131: learning
 

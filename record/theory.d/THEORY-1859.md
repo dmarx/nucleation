@@ -34,7 +34,6 @@ summary: >-
   first kind. Corroborates [CLAIM-684](../claims.d/CLAIM-684.md) ([ARG-103](../arguments.d/ARG-103.md)) and
   [CLAIM-677](../claims.d/CLAIM-677.md).
 ---
-<!-- inactive-ok-file: CLAIM-684 CLAIM-677 — Proposed; cited with its standing -->
 <!-- inactive-ok-file: LIT-2586 until 2027-05-13 — Unavailable; the book this essay partly stands in for -->
 <!-- inactive-ok-file: THEORY-1841 ARG-103 — Proposed; cited with its standing -->
 

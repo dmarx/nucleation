@@ -102,7 +102,7 @@ summary: >-
 ---
 <!-- inactive-ok-file: ARG-093 CLAIM-663 THEORY-1703 — Proposed; cited in the note of 2026-11-12 from the exchange of 2026-11-11 -->
 <!-- inactive-ok-file: THEORY-1409 — Proposed; the readings' accounts and A's proposals of 2026-11-04, cited as filed, nothing here rests on their being settled -->
-<!-- inactive-ok-file: CASE-207 CASE-209 — Proposed or new; entries of 2026-11-05 from the pasted synthesis on constraint architectures, cited as open -->
+<!-- inactive-ok-file: CASE-207 — Proposed or new; entries of 2026-11-05 from the pasted synthesis on constraint architectures, cited as open -->
 <!-- inactive-ok-file: NOTE-1572 NOTE-1555 — Proposed or new; the resource-bounded realizability readings of 2026-11-05, cited as open -->
 
 # CLAIM-567: Feasible, reachable and reliable are three
@@ -348,6 +348,5 @@ A44 §1 cites this claim accurately. No status change.
 
 ## Note of 2026-11-15: coverage and RL post-training, read
 
-<!-- inactive-ok-file: THEORY-1880 — Proposed; the readings of 2026-11-15 that corroborate this claim, cited as measured instances -->
 
 Two measured cases of "reachable, not reliably reached" in sampling processes. Brown et al. ([THEORY-1894](../theory.d/THEORY-1894.md)): a model that solves 15.9% of SWE-bench Lite in one attempt reaches 56% in 250. Yue et al. ([THEORY-1880](../theory.d/THEORY-1880.md)): RLVR raises pass@1 and lowers pass@k at large k, so one intervention moves reliability and reachability in opposite directions. The claim says neither implies the other; it does not assert a trade between them, which Yue's result suggests for this class of process. Reachability here is empirical at finite k, as [ARG-093](../arguments.d/ARG-093.md) notes. No status change.

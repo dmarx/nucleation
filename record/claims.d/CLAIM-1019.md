@@ -61,7 +61,7 @@ summary: >-
   consequential?" The wording is A's (ChatGPT, in the exchange of
   2026-11-22); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: TERM-161 TERM-166 CLAIM-355 CLAIM-417 — Proposed; the terms the claim is stated in and its neighbours -->
+<!-- inactive-ok-file: TERM-166 CLAIM-417 — Proposed; the terms the claim is stated in and its neighbours -->
 
 # CLAIM-1019: Self-like unity needs no singular perspective
 

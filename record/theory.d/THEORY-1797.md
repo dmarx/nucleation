@@ -1,6 +1,6 @@
 ---
 number: 1797
-status: Proposed
+status: Active
 formerly:
 - THEORY-tmptmk90
 title: 'Carnap''s explication is conceptual engineering'
@@ -11,7 +11,15 @@ statement: >-
   held as matters of degree, and the choice of a linguistic framework is a
   practical question judged by how well the framework serves its purposes
   rather than by truth
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". It is a premise of entries a manuscript's argument works in, and
+    the review found nothing on the record against holding it.
 tags:
 - philosophy-of-science
 - epistemology

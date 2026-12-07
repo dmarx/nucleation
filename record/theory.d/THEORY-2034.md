@@ -40,7 +40,6 @@ summary: >-
   presupposes a declared task family. Skimmed (taxonomy, formalization,
   meta-objectives, continual learning, challenges); read in its NOTE.
 ---
-<!-- inactive-ok-file: CLAIM-758 — Proposed; cited in this filing of 2026-11-19 -->
 <!-- inactive-ok-file: NOTE-2108 — Skimmed; cited in this filing of 2026-11-19 -->
 
 # THEORY-2034: Meta-learning is optimizing a meta-objective

@@ -1,6 +1,6 @@
 ---
 number: 2143
-status: Proposed
+status: Active
 formerly:
 - THEORY-tmprwljl
 promote_when: >-
@@ -17,7 +17,15 @@ statement: >-
   along it; that one also weakly contracting, with a kernel of equilibria,
   converges to a single equilibrium; and that in affine averaging that
   equilibrium is fixed by a conserved linear functional, not by the seminorm
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". It is a premise of entries a manuscript's argument works in, and
+    the review found nothing on the record against holding it.
 tags:
 - control-theory
 - mathematics
@@ -32,8 +40,8 @@ summary: >-
   comes from an exact invariant (vᵀx, as πF in [THEORY-960](THEORY-960.md)). Proposed until
   its promote_when is met.
 ---
-<!-- inactive-ok-file: THEORY-2043 THEORY-2044 — Proposed; cited in the readings of 2026-11-21 -->
-<!-- inactive-ok-file: CLAIM-772 THEORY-2142 — Proposed, Deferred or new; filed in this contribution of 2026-11-21 or the ones it builds on -->
+<!-- inactive-ok-file: THEORY-2043 — Proposed; cited in the readings of 2026-11-21 -->
+<!-- inactive-ok-file: CLAIM-772 — Proposed, Deferred or new; filed in this contribution of 2026-11-21 or the ones it builds on -->
 
 # THEORY-2143: Seminorm contraction leaves the kernel free
 

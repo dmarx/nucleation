@@ -1,6 +1,6 @@
 ---
 number: 429
-status: Proposed
+status: Active
 formerly:
 - THEORY-tmp3pvuz
 promote_when: >-
@@ -24,7 +24,15 @@ statement: >-
   redistributive activity, while increasing returns to the institutional
   matrix make frameworks path dependent, so that economies with different
   frameworks diverge and need not converge
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 tags:
 - social-science
 - society-and-governance
@@ -122,7 +130,6 @@ cases illustrate the account; none is set up so that it might have failed.
 - [NOTE-392](../notes.d/NOTE-392.md) corrects the essay's citation of North and Weingast (1989),
   which is JEH 49(4):803–832.
 
-<!-- inactive-ok-file: CLAIM-1319 — Proposed; filed or cited in the note of 2026-11-24 from the exchange 'Memes, Contracts, and Systemic Normativity', cited with their standing -->
 
 ## Note of 2026-11-24: the exchange 'Memes, Contracts, and Systemic Normativity', A32, a limit on novelty
 

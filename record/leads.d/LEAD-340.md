@@ -32,7 +32,7 @@ summary: >-
   owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-1290 CLAIM-1304 CLAIM-1273 — Proposed; the claim this lead would move and A's claims on citing a version -->
+<!-- inactive-ok-file: CLAIM-1304 CLAIM-1273 — Proposed; the claim this lead would move and A's claims on citing a version -->
 
 # LEAD-340: Add a version-pinned citation to luria, a code that names the version or commit it relied on beside the code that follows the entry
 

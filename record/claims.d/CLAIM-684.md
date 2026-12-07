@@ -1,6 +1,6 @@
 ---
 number: 684
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmpsmg1c
 title: 'Burden rises with durable narrowing'
@@ -9,7 +9,7 @@ statement: >-
   durably narrow the possibilities later open to those it affects, the
   burden of justifying it should rise with the size and the irreversibility
   of the narrowing
-version: 4
+version: 5
 history:
 - version: 2
   date: '2026-11-15'
@@ -34,6 +34,13 @@ history:
     #918): bears on QUESTION-526; and carries readiness as ADR-085 then
     requires, as proposed in the black-sheep sections of the line
     summaries, rechecked and checked against ADR-085. No other change.
+- version: 5
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -78,11 +85,10 @@ works:
 - capability-restraint-relational-freedom
 - organizational-origins-of-misalignment
 ---
-<!-- inactive-ok-file: THEORY-1859 THEORY-1863 THEORY-1847 THEORY-1856 THEORY-1846 ARG-103 — filed from the stand-ins of 2026-11-13, Proposed -->
+<!-- inactive-ok-file: THEORY-1859 THEORY-1863 THEORY-1856 THEORY-1846 ARG-103 — filed from the stand-ins of 2026-11-13, Proposed -->
 <!-- inactive-ok-file: THEORY-1835 THEORY-1840 THEORY-1867 — filed from the exchange "Analyze technological civilization trap" or its readings of 2026-11-13, Proposed -->
 <!-- inactive-ok-file: CLAIM-184 — Proposed; the record's nearest claim, cited with its standing -->
-<!-- inactive-ok-file: CLAIM-677 — filed from the same exchange, Proposed -->
-<!-- inactive-ok-file: THEORY-1853 THEORY-1861 — filed from the readings of 2026-11-13, Proposed -->
+<!-- inactive-ok-file: THEORY-1861 — filed from the readings of 2026-11-13, Proposed -->
 <!-- inactive-ok-file: NOTE-1921 — filed from the readings of 2026-11-13, Skimmed; Illich, a two-page excerpt -->
 
 # CLAIM-684: Burden rises with durable narrowing

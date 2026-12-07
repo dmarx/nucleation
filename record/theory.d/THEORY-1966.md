@@ -36,7 +36,6 @@ summary: >-
   law, and gives a partial, procedure-bound answer to [QUESTION-479](../questions.d/QUESTION-479.md). The
   wording is the reader's; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-748 — Proposed or new; the reading and the claim it corroborates -->
 
 # THEORY-1966: Civil procedure bars abusive, outsized discovery
 

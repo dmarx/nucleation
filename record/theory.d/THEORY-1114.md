@@ -74,7 +74,7 @@ bounds:
 ---
 <!-- inactive-ok-file: LIT-1726 LIT-1767 — Unavailable; the primary studies, filed unread, named as what promotion needs -->
 <!-- inactive-ok-file: LIT-1723 — Unavailable; the 1987 book that first stated the account, named, not leaned on -->
-<!-- inactive-ok-file: THEORY-406 THEORY-650 THEORY-691 — Proposed; neighbouring accounts of the self, compared, not leaned on -->
+<!-- inactive-ok-file: THEORY-406 THEORY-650 — Proposed; neighbouring accounts of the self, compared, not leaned on -->
 
 # THEORY-1114: Metacontrast sets salient self-categories
 

@@ -49,7 +49,7 @@ summary: >-
   The wording is the assistant's (Claude, in this session); adopting it is
   the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1381 TERM-183 TERM-190 DISTINCTION-003 CLAIM-1397 — Proposed, Open or new; the claim it rests on, the terms and distinction it uses, and the question -->
+<!-- inactive-ok-file: CLAIM-1381 DISTINCTION-003 CLAIM-1397 — Proposed, Open or new; the claim it rests on, the terms and distinction it uses, and the question -->
 
 # CLAIM-1410: Performative stability is the Campbell effect with the Goodhart effect retrained away
 

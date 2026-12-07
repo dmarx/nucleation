@@ -1,6 +1,6 @@
 ---
 number: 167
-status: Proposed
+status: Active
 formerly:
 - CASE-tmp30dzl
 title: 'The nitroplast (UCYN-A)'
@@ -8,7 +8,7 @@ statement: >-
   The nitroplast: UCYN-A, a streamlined nitrogen-fixing cyanobacterium in a
   marine alga, whose division is coupled to the host's and which imports
   host-encoded proteins, reclassified as an early-stage organelle in 2024
-version: 4
+version: 5
 history:
 - version: 2
   date: '2026-10-27'
@@ -27,6 +27,13 @@ history:
     Draws on THEORY-1100 ("Import alone gives genetic integration
     (THEORY-1100)"). First application of draws_on (ADR-095). No
     other change.
+- version: 5
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 standing: documented
 kind: specimen
 tags:

@@ -47,7 +47,7 @@ summary: >-
   [CLAIM-1059](CLAIM-1059.md). The wording is the assistant's (Claude, in this
   session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: THEORY-438 CLAIM-754 CLAIM-519 — Proposed; cited as a ground read as a criterion, and as criteria applied -->
+<!-- inactive-ok-file: THEORY-438 CLAIM-519 — Proposed; cited as a ground read as a criterion, and as criteria applied -->
 <!-- inactive-ok-file: CASE-403 CASE-409 CASE-394 CLAIM-1059 — Proposed; filed by the lead run of 2026-11-23 -->
 
 # CLAIM-1092: Understanding as stable tracking under change

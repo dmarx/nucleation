@@ -42,7 +42,6 @@ summary: >-
   turns on autonomy, intention and sovereignty. It is A's candidate claim
   7. The wording is A's; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-545 — Proposed, Rejected or new; entries this filing cites as open -->
 
 # CLAIM-1774: Engineering how an organization can investigate and revise its will-organization is distinct from engineering the efficacy of the demands it now maintains
 

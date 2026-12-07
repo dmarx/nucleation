@@ -1,6 +1,6 @@
 ---
 number: 1235
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmp5ld2o
 title: 'Neither-permission-nor-evidence state absorbs'
@@ -13,7 +13,15 @@ statement: >-
   permission not conditioned on the question's evidence, as a standing grant
   gives, or evidence produced without permission, as seed evidence is,
   breaks it
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 role: thesis
 warrant: demonstrated
 defeated_if: >-
@@ -48,7 +56,7 @@ summary: >-
   The wording is the assistant's (Claude, in this session); adopting it
   is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1140 CLAIM-1016 CASE-388 — Proposed; cited in prose with their standing, whatever it is -->
+<!-- inactive-ok-file: CASE-388 — Proposed; cited in prose with their standing, whatever it is -->
 
 # CLAIM-1235: Neither-permission-nor-evidence state absorbs
 

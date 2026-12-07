@@ -43,7 +43,7 @@ summary: >-
   assistant's [CLAIM-857](../claims.d/CLAIM-857.md). Proposed until the published text or a second
   source confirms it.
 ---
-<!-- inactive-ok-file: CLAIM-795 CLAIM-769 CLAIM-857 THEORY-2131 — Proposed or new; this account's reading and the entries it bears on -->
+<!-- inactive-ok-file: CLAIM-795 CLAIM-857 — Proposed or new; this account's reading and the entries it bears on -->
 
 # THEORY-2176: Gamma superstatistics gives Tsallis statistics
 

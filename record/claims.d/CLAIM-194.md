@@ -230,7 +230,6 @@ No status change.
 
 ## Note of 2026-11-24: the exchange 'Memes, Contracts, and Systemic Normativity', A42 §7, a miscitation
 
-<!-- inactive-ok-file: CLAIM-1308 — Proposed; filed from A42 of the exchange 'Memes, Contracts, and Systemic Normativity' -->
 
 A42 §7 cites this claim as distinguishing "a boundary produced and
 maintained by an organization from a boundary merely identified or imposed

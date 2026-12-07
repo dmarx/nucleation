@@ -37,7 +37,7 @@ summary: >-
   other ([CLAIM-1106](CLAIM-1106.md)). The owner chooses. The owner's.
 ---
 
-<!-- inactive-ok-file: CLAIM-1034 CLAIM-1102 CLAIM-1106 TERM-158 — Proposed; entries filed from this exchange or neighbours cited, not leaned on as in force -->
+<!-- inactive-ok-file: CLAIM-1102 CLAIM-1106 — Proposed; entries filed from this exchange or neighbours cited, not leaned on as in force -->
 
 # CLAIM-1134: Intelligence is epistemic richness
 

@@ -1,6 +1,6 @@
 ---
 number: 800
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmp6mjfc
 title: 'Cone occupancy is not a measure of learning'
@@ -10,7 +10,7 @@ statement: >-
   collapse, and nested cones make a coarse concept's cone entered no later
   than a fine one's by construction, so coarse-to-fine learning needs an
   independent measure of when each level's distinction becomes decodable
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-11-22'
@@ -20,6 +20,13 @@ history:
     reading found "recoverable by clustering" to mean; LIT-2957 is replaced
     in the grounds by its reading (ARG-186). The thesis and status are
     unchanged.
+- version: 3
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 role: thesis
 warrant: demonstrated
 defeated_if: >-
@@ -57,7 +64,7 @@ summary: >-
   across levels. The wording is A's (the other assistant in the exchange
   "Rich Get Richer Power Laws", A35); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: ARG-186 THEORY-2185 — Proposed, Deferred or new; the readings of 2026-11-22 (Wang, Wu and Fan; Yang, Steinhardt and Hu; Ansuini and colleagues; Cai and colleagues; Martínez-Sánchez and colleagues), their arguments, and the entries they bear on -->
+<!-- inactive-ok-file: ARG-186 — Proposed, Deferred or new; the readings of 2026-11-22 (Wang, Wu and Fan; Yang, Steinhardt and Hu; Ansuini and colleagues; Cai and colleagues; Martínez-Sánchez and colleagues), their arguments, and the entries they bear on -->
 
 # CLAIM-800: Cone occupancy is not a measure of learning
 

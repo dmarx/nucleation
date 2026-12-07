@@ -35,7 +35,6 @@ summary: >-
   overlap or are imbalanced. Erf collapses more than ReLU.
 ---
 <!-- inactive-ok-file: THEORY-212 THEORY-286 — Proposed; the record's statement of collapse, the lazy-versus-rich regime account, the two UFM accounts this reading sets beside, and the theory filed from it -->
-<!-- inactive-ok-file: THEORY-2185 — Proposed, Deferred or new; the readings of 2026-11-22 (Wang, Wu and Fan; Yang, Steinhardt and Hu; Ansuini and colleagues; Cai and colleagues; Martínez-Sánchez and colleagues), their arguments, and the entries they bear on -->
 
 # NOTE-774: Kothapalli & Tirer — Can Kernel Methods Explain How the Data Affects Neural Collapse?
 

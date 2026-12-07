@@ -33,7 +33,6 @@ summary: >-
   assistant's (Claude, in this session); adopting it is the owner's
   call.
 ---
-<!-- inactive-ok-file: CLAIM-705 CLAIM-704 CLAIM-732 CLAIM-724 CASE-287 CLAIM-1624 — Proposed, Unavailable or Deferred; entries this lead cites as open -->
 
 # LEAD-394: Consolidate the record's results on corrective capacity into one bounded account, rechecking each derivation and run
 

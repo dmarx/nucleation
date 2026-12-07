@@ -48,7 +48,6 @@ summary: >-
   development, not its own; see the note below. The wording is A's;
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-754 — Proposed, Rejected or new; entries of the filing of 2026-12-03 and held entries cited as open -->
 
 # CLAIM-1799: A model of a domain and a model of how a learner develops in it can dissociate
 

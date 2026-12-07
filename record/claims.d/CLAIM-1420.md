@@ -47,7 +47,7 @@ summary: >-
   are independent). The wording is the assistant's (Claude, in this
   session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1002 CLAIM-1406 CLAIM-1399 — Proposed, Open or new; the claims it rests on, the question, and the claim on language-model readers -->
+<!-- inactive-ok-file: CLAIM-1406 CLAIM-1399 — Proposed, Open or new; the claims it rests on, the question, and the claim on language-model readers -->
 
 # CLAIM-1420: One dominant ranking makes the web a monoculture whose failures are correlated
 

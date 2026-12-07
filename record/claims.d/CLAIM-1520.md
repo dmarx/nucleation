@@ -54,7 +54,7 @@ summary: >-
 <!-- inactive-ok-file: CLAIM-1931 — new; community appropriation, where the contrast belongs -->
 
 <!-- inactive-ok-file: CLAIM-1529 LIT-3327 — filed from the same exchange, Proposed, Open or Deferred -->
-<!-- inactive-ok-file: CLAIM-1031 CLAIM-1073 THEORY-2234 — Proposed, Deferred or Skimmed; the held entries it names -->
+<!-- inactive-ok-file: CLAIM-1073 — Proposed, Deferred or Skimmed; the held entries it names -->
 
 # CLAIM-1520: Questioning and answering, production and consumption, may be members of one family of reciprocal specification–realization processes
 

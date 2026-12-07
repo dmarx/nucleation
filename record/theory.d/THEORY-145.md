@@ -1,6 +1,6 @@
 ---
 number: 145
-status: Proposed
+status: Active
 formerly:
 - THEORY-tmpley53
 promote_when: >-
@@ -22,7 +22,15 @@ statement: >-
   defensive routines make the inconsistency, and its undiscussability,
   undiscussable; so errors are corrected within the governing values
   (single-loop) while the values themselves go unexamined
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 tags:
 - social-science
 date: '2026-10-05'

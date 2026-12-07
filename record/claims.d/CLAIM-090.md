@@ -1,6 +1,6 @@
 ---
 number: 90
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmppvvyq
 title: 'Stable endpoints can be far from the ancestor'
@@ -8,7 +8,7 @@ statement: >-
   Serial transmission is reconstructive and filtered by the transmitters'
   inductive biases, so a stable endpoint can be far from the ancestral
   utterance while remaining interpretable
-version: 4
+version: 5
 history:
 - version: 2
   date: '2026-10-16'
@@ -33,6 +33,15 @@ history:
     its own transmitters before transmission (QUESTION-137)". The line
     is unchanged under ADR-085: the target's line is already this
     entry's. No other change.
+- version: 5
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it. Its
+    untested defeater is carried by LEAD-187, at the owner's ruling:
+    "promote them and move the untested defeaters into LEADs".
 role: thesis
 warrant: empirical
 defeated_if: >-
@@ -63,7 +72,7 @@ bears_on:
 - QUESTION-137
 ---
 <!-- inactive-ok-file: LIT-768 — Unavailable; Bartlett, cited from the manuscript and said to be unread, no ground here -->
-<!-- inactive-ok-file: CLAIM-068 CLAIM-182 CLAIM-191 — Proposed; the dependents a narrowing would not free, named in the note of 2026-11-20, cited as open -->
+<!-- inactive-ok-file: CLAIM-191 — Proposed; the dependents a narrowing would not free, named in the note of 2026-11-20, cited as open -->
 
 # CLAIM-090: Stable endpoints can be far from the ancestor
 

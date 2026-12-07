@@ -90,7 +90,6 @@ summary: >-
   perspective.
 ---
 <!-- inactive-ok-file: CLAIM-367 — Proposed; cited for where the governance of training lies, nothing here rests on it -->
-<!-- inactive-ok-file: CASE-166 — Proposed; the cases filed with this claim from the same exchange, an illustration and a reported study, nothing here rests on them -->
 <!-- inactive-ok-file: THEORY-1011 THEORY-1014 — Rejected and Proposed; circuits readings cited as hypotheses, not leaned on -->
 
 # CLAIM-454: A recovered mode is not a perspective

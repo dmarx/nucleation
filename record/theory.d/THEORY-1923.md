@@ -44,7 +44,6 @@ corroborates:
 - CLAIM-462
 - CLAIM-748
 ---
-<!-- inactive-ok-file: CLAIM-748 — Proposed or Unfetched; entries the second reading bears on, cited with their standing -->
 <!-- unresolved-ok-file: THEORY-tmpf7stg — removed at the reconciliation of 2026-11-18; named for provenance -->
 
 # THEORY-1923: Presidential adjudication needs a harder look

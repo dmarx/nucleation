@@ -19,7 +19,6 @@ illustrates:
 summary: >-
   A11's CASE B and CASE A, the arithmetic of [CLAIM-303](../claims.d/CLAIM-303.md).
 ---
-<!-- inactive-ok-file: CLAIM-182 — Proposed; open claims and accounts cited as open, nothing here rests on their being settled -->
 
 # CASE-088: The repeated objection and the unreused argument
 

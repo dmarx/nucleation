@@ -85,7 +85,7 @@ complements:
 works:
 - governance-of-possibility
 ---
-<!-- inactive-ok-file: THEORY-1420 CLAIM-555 — Proposed; A's proposals of 2026-11-04 and a reading's account, cited as filed, nothing here rests on their being settled beyond the rests_on -->
+<!-- inactive-ok-file: THEORY-1420 — Proposed; A's proposals of 2026-11-04 and a reading's account, cited as filed, nothing here rests on their being settled beyond the rests_on -->
 
 # CLAIM-585: Sufficient budgets form a nonconvex up-set
 
@@ -162,7 +162,6 @@ Readings filed beside the pasted synthesis on resource-bounded realizability sup
 The readers of Vipond ([NOTE-1609](../notes.d/NOTE-1609.md)) and of Botnan and Lesnick ([NOTE-1568](../notes.d/NOTE-1568.md)) find a topological counterpart, by analogy. Multiparameter persistence of sublevel sets is the right object, and its features need not be intervals. But the standard summaries are incomplete, so none is guaranteed to recover the frontier. No status changes.
 
 ## Note of 2026-11-17: the siege reading: one non-substitutable resource is enough, from "Assess Depp Heard Abuse"
-<!-- inactive-ok-file: CLAIM-748 CASE-287 — filed from the exchange "Assess Depp Heard Abuse" on 2026-11-17, Proposed -->
 
 A74 §7 of the exchange "Assess Depp Heard Abuse" (https://chatgpt.com/share/6afcb46d-83a8-83e9-9c85-4a0c3604405b, 2026-11-16), answering the owner's U32 ("I think nucleation's inquiries in the neighborhood of capability expansion, resource-bounded compatibility, and reachability of corrigibility frontier might be useful"), relays this claim and its toy faithfully: routes needing (3, 1) and (1, 3), and (2, 2), with the same total, sufficing for neither. It defines the set of resource profiles under which a normative objective J is reliably and permissibly reachable, upward closed "Where increasing resources preserves all previously available policies", and reads it for the siege the owner described at U28 ("Time is just one resource asymmetry that can be abused here"; [CLAIM-748](CLAIM-748.md)): "An opposing party need not exhaust every resource required for effective contestation. It may only need to degrade a resource for which the claimant lacks a workable substitute." A64 §5 had said the same: "It may only need to exhaust whichever necessary resource cannot be replenished in time."
 

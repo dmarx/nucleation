@@ -42,7 +42,7 @@ summary: >-
   (the owner, 2026-12-02). The wording is the assistant's (Claude, in
   this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: LIT-3563 THEORY-1809 — Deferred or Proposed; the unread source and the entries the expected account is read against -->
+<!-- inactive-ok-file: LIT-3563 — Deferred or Proposed; the unread source and the entries the expected account is read against -->
 
 # THEORY-2487: Social-ecological systems are diagnosed by a nested multitier framework of variables
 

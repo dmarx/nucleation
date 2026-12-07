@@ -1,6 +1,6 @@
 ---
 number: 445
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmp28sti
 title: 'Protective regimes become self-maintaining'
@@ -13,7 +13,7 @@ statement: >-
   original threat was real and the first protection apt, and it is a failure
   only where the regime has become less responsive to evidence that it is no
   longer needed
-version: 7
+version: 8
 history:
 - version: 2
   date: '2026-10-30'
@@ -70,6 +70,13 @@ history:
     A dated note: A22 §7 of the exchange 'Hyper Palatable Foods
     Explained' (ChatGPT, 2026-11-28) gives the pursuit-side form of
     the claim, filed as CLAIM-1567. No other change.
+- version: 8
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -120,13 +127,10 @@ works:
 - governance-of-becoming
 - organizational-origins-of-misalignment
 ---
-<!-- inactive-ok-file: CLAIM-924 — new; filed by LEAD-076 on 2026-11-22 and cited in its note of that date -->
-<!-- inactive-ok-file: CLAIM-677 — filed from the exchange "Analyze technological civilization trap" (2026-11-13), Proposed -->
 <!-- inactive-ok-file: ARG-025 — Proposed; the argument that holds the grades of evidence CLAIM-427 set out, cited for the grading -->
-<!-- inactive-ok-file: ARG-064 — filed from the same exchange, Proposed -->
 <!-- inactive-ok-file: CLAIM-614 — filed from the same exchange, Proposed -->
 <!-- inactive-ok-file: CLAIM-624 — filed from the same exchange, Proposed -->
-<!-- inactive-ok-file: CLAIM-1567 CLAIM-1566 — Proposed; filed from the exchange "Hyper Palatable Foods Explained" on 2026-11-28 -->
+<!-- inactive-ok-file: CLAIM-1566 — Proposed; filed from the exchange "Hyper Palatable Foods Explained" on 2026-11-28 -->
 
 # CLAIM-445: Protective regimes become self-maintaining
 

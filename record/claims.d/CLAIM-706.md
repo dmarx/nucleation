@@ -1,6 +1,6 @@
 ---
 number: 706
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmpkx7ct
 title: 'Impedance, constraint and opportunity vary apart'
@@ -12,7 +12,7 @@ statement: >-
   no opportunity at all, so the three must be assessed separately, and
   whether the owner's procedural friction is impedance or constraint is left
   open
-version: 4
+version: 5
 history:
 - version: 2
   date: '2026-11-16'
@@ -46,6 +46,13 @@ history:
     against the affected party's cost of contesting); complements CLAIM-
     tmph28l6 added; a sentence on the difference added. No change of status
     or title.
+- version: 5
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -89,7 +96,7 @@ summary: >-
 ---
 <!-- inactive-ok-file: CLAIM-731 — filed from the continuation of the same exchange on 2026-11-17, Proposed or Open -->
 <!-- inactive-ok-file: CLAIM-710 CLAIM-711 — filed from the exchange "Assess Depp Heard Abuse", Proposed -->
-<!-- inactive-ok-file: TERM-125 THEORY-1931 THEORY-1920 THEORY-1938 — filed from the exchange or its readings, Proposed -->
+<!-- inactive-ok-file: THEORY-1920 THEORY-1938 — filed from the exchange or its readings, Proposed -->
 
 # CLAIM-706: Impedance, constraint and opportunity vary apart
 

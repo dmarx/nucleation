@@ -105,8 +105,6 @@ summary: >-
 bears_on:
 - QUESTION-258
 ---
-<!-- inactive-ok-file: CLAIM-1427 — Proposed; cited in the note of 2026-12-05 for the correction-safety condition -->
-<!-- inactive-ok-file: CLAIM-182 CLAIM-185 — Proposed; open, and cited as open: the theses and objections of the nucleating-argument line are under test, not settled -->
 <!-- inactive-ok-file: CLAIM-017 — Superseded; cited as the history of a thesis or term, whose change is the point -->
 <!-- inactive-ok-file: CLAIM-115 — Superseded by CLAIM-220; cited as it stood, not as what the record now holds -->
 

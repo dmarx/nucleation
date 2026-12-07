@@ -40,7 +40,6 @@ summary: >-
   inner dimension. It says nothing about what the trained product looks
   like, which is [THEORY-180](THEORY-180.md)'s spectral law.
 ---
-<!-- inactive-ok-file: THEORY-180 — Proposed; the spectral law this identity was split from and that extends it, cited as open -->
 
 # THEORY-726: Weight decay on factors is nuclear-norm penalty
 

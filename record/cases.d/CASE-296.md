@@ -1,6 +1,6 @@
 ---
 number: 296
-status: Proposed
+status: Active
 formerly:
 - CASE-tmpsjjgx
 title: 'Genres and audiences found by engagement'
@@ -10,7 +10,7 @@ statement: >-
   become distinctions a platform acts on and then feed back on the data they
   were found in: the owner's example, with a laboratory that separates
   classes inferred, classes used, and classes that reshape preferences
-version: 2
+version: 3
 standing: stipulated
 kind: proposed-study
 history:
@@ -22,6 +22,13 @@ history:
     part in that line's argument. Applied in the ADR-085 sweep of
     2026-12-02, which brought the record into line with the rule. No
     other change.
+- version: 3
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 tags:
 - network-science
 - social-science
@@ -52,7 +59,7 @@ summary: >-
   hypothetical. It illustrates the owner's [CLAIM-762](../claims.d/CLAIM-762.md).
 ---
 <!-- inactive-ok-file: THEORY-2054 — Proposed; cited in this filing of 2026-11-19 -->
-<!-- inactive-ok-file: CLAIM-119 CLAIM-327 CLAIM-762 — Proposed; cited in this filing of 2026-11-19 -->
+<!-- inactive-ok-file: CLAIM-119 CLAIM-327 — Proposed; cited in this filing of 2026-11-19 -->
 
 # CASE-296: Genres and audiences found by engagement
 
@@ -156,7 +163,6 @@ Larremore, Clauset and Jacobs ([THEORY-2054](../theory.d/THEORY-2054.md)), read,
 No status change.
 
 ## Note of 2026-11-19: follow-up turns of "Topological protection explained"
-<!-- inactive-ok-file: CASE-297 — Proposed or Deferred; cited from the follow-up turns filed 2026-11-19 -->
 
 ChatGPT (A80) proposed a laboratory version in three conditions: descriptive categories (inferred, not used), operative categories (used to allocate exposure while preferences stay fixed) and endogenous categories (used while users' and creators' behaviour adapts), with exposures randomized across cluster boundaries. It would tell apart "A convenient descriptive compression", "A classification genuinely used by the system's operations" and "A classification whose use contributes to producing the regularities it describes", warning against concluding "that it has become a natural kind". The owner then gave a sociological case (U37), communities forming subcommunities on Reddit, filed as [CASE-297](CASE-297.md). ChatGPT's contrast between the two (A82): "A genre cluster is initially something an observer identifies. A subreddit is also something participants can join, maintain, govern, and reproduce."
 

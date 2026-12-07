@@ -2,7 +2,7 @@
 number: 736
 formerly:
 - CLAIM-tmpm95mo
-status: Proposed
+status: Active
 title: 'Controlled incapacity marks contained opposition'
 statement: >-
   An opposition can be independent as an actor, in its leadership, aims and
@@ -10,7 +10,7 @@ statement: >-
   another party's control of its resources, standing, corrective authority
   or time; that controlled incapacity, and not incapacity or failure as
   such, is what makes a contained opposition a mark of domination
-version: 4
+version: 5
 history:
 - version: 2
   date: '2026-11-17'
@@ -35,6 +35,13 @@ history:
     membership pass of 2026-11-23, under ADR-104's rule: the revised
     manuscript in scratch/manuscripts/governance-of-possibility/ states
     its proposition or uses it as a step, in §13.3. No other change.
+- version: 5
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -81,7 +88,7 @@ summary: >-
   from the repository". The wording is A's; adopting it is the owner's
   call.
 ---
-<!-- inactive-ok-file: CLAIM-545 TERM-124 CLAIM-364 — Proposed; the record's nearest entries, cited with their standing -->
+<!-- inactive-ok-file: TERM-124 CLAIM-364 — Proposed; the record's nearest entries, cited with their standing -->
 
 # CLAIM-736: Controlled incapacity marks contained opposition
 

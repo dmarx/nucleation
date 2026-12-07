@@ -87,7 +87,6 @@ bears_on:
 <!-- inactive-ok-file: LIT-1631 — Deferred; registered unread -->
 <!-- inactive-ok-file: CLAIM-476 — Proposed or Open; the apparatus claim this rests on and the neighbours it is set beside, cited as open -->
 <!-- inactive-ok-file: LIT-1657 — Deferred; registered from the same exchange, unread -->
-<!-- inactive-ok-file: THEORY-1797 — filed from the exchange "luria experiment design", Proposed or Deferred; cited as filed alongside this entry -->
 
 # CLAIM-472: Apparatus choice is evaluable, not just verifiable
 

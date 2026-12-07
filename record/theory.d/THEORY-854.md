@@ -1,6 +1,6 @@
 ---
 number: 854
-status: Proposed
+status: Active
 formerly:
 - THEORY-tmpnfh8u
 promote_when: >-
@@ -23,7 +23,7 @@ statement: >-
   selectivity score, or raters who know little but the last rank fill the
   reputation survey, rank differences that began as measurement noise can
   become real differences that the ranking then correctly reports
-version: 2
+version: 3
 history:
 - version: 1
   date: '2026-10-21'
@@ -42,6 +42,13 @@ history:
     CLAIM-402, CLAIM-406 and CLAIM-416 now cite this reading under
     corroborated_by rather than grounds (ADR-058), so the supports list is
     removed. The claim and its status are unchanged.
+- version: 3
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 tags:
 - search-and-ranking
 - social-science

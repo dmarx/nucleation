@@ -29,7 +29,7 @@ summary: >-
   added to make the distinction testable. The wording is the assistant's
   (Claude, in this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: DISTINCTION-002 CLAIM-1406 CASE-416 — Proposed or new; the distinction that binds it, the account, the case, and the reading it draws on -->
+<!-- inactive-ok-file: DISTINCTION-002 CLAIM-1406 — Proposed or new; the distinction that binds it, the account, the case, and the reading it draws on -->
 
 # TERM-184: shortcut (in a learning system)
 

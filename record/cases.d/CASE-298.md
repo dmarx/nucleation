@@ -34,7 +34,7 @@ summary: >-
   assembly of the owner's measure and hypothesis with [CLAIM-697](../claims.d/CLAIM-697.md)'s and
   [CLAIM-695](../claims.d/CLAIM-695.md)'s sampling route and [CLAIM-765](../claims.d/CLAIM-765.md)'s distinction. Not run.
 ---
-<!-- inactive-ok-file: CLAIM-697 CLAIM-695 CLAIM-765 THEORY-2085 — Proposed or newly filed; cited in this filing -->
+<!-- inactive-ok-file: CLAIM-765 THEORY-2085 — Proposed or newly filed; cited in this filing -->
 
 # CASE-298: Identity learning across checkpoints
 

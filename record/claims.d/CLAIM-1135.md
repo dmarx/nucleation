@@ -1,6 +1,6 @@
 ---
 number: 1135
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmpm985y
 title: 'Identity and adaptability are two achievements'
@@ -13,7 +13,7 @@ statement: >-
   the generative continuity by which it revises its configurations, and some
   of its most important identity-bearing structures may be those that keep
   its other identity-bearing structures revisable
-version: 3
+version: 4
 history:
 - version: 2
   date: '2026-11-23'
@@ -29,6 +29,13 @@ history:
     governing-possibility as well, as proposed in the black-sheep
     section of the realizability executive summary, rechecked and
     checked against ADR-085. No other change.
+- version: 4
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 role: thesis
 warrant: interpretive
 defeated_if: An organization in which every relation that keeps its other
@@ -65,7 +72,7 @@ works:
 - governance-of-possibility
 ---
 
-<!-- inactive-ok-file: CLAIM-327 CLAIM-758 CLAIM-916 CLAIM-1104 TERM-167 — Proposed; cited in this filing of 2026-11-23 (third share) -->
+<!-- inactive-ok-file: CLAIM-327 TERM-167 — Proposed; cited in this filing of 2026-11-23 (third share) -->
 
 # CLAIM-1135: Identity and adaptability are two achievements
 

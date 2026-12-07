@@ -35,7 +35,6 @@ summary: >-
   word for word: the thesis waits on a measurement by others on another
   model and task.
 ---
-<!-- inactive-ok-file: THEORY-1880 — Proposed; Yue and colleagues' use of the same metric, cited as neither a replication nor a test -->
 
 # THEORY-2130: More samples raise coverage, often log-linearly
 

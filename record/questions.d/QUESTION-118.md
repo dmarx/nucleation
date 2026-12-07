@@ -73,9 +73,7 @@ summary: >-
 ---
 <!-- inactive-ok-file: CLAIM-1159 — Proposed; filed from the exchange "Explain First Contact RL" of 2026-11-22 and cited in its dated note -->
 <!-- inactive-ok-file: CASE-320 CLAIM-884 — new, filed 2026-11-22 from LEAD-167's computation -->
-<!-- inactive-ok-file: THEORY-1814 THEORY-1819 — Proposed, filed 2026-11-12 -->
 <!-- inactive-ok-file: QUESTION-290 — Answered; cited in the note of 2026-11-07 -->
-<!-- inactive-ok-file: CLAIM-617 — filed from the same exchange, Proposed -->
 
 <!-- inactive-ok-file: THEORY-221 — Proposed; open claims, readings and works registered unread, cited as open, nothing here rests on their being settled -->
 <!-- inactive-ok-file: LIT-1141 — Unavailable since 2026-10-29; a candidate material cited as not reached, nothing here rests on it -->
@@ -309,7 +307,7 @@ causally continuous ([CLAIM-1159](../claims.d/CLAIM-1159.md), Proposed). The des
 
 ## Note of 2026-11-23: open-source successions, coded
 
-<!-- inactive-ok-block: CASE-411 CLAIM-1067 CLAIM-1154 CLAIM-1158 CLAIM-1041 — new, Proposed; the run and the claims filed from it -->
+<!-- inactive-ok-block: CLAIM-1067 CLAIM-1154 CLAIM-1041 — new, Proposed; the run and the claims filed from it -->
 [CASE-411](../cases.d/CASE-411.md) coded eight contested open-source successions. The
 community's recognition followed the maintainers, not the name, where the
 maintainers moved wholesale, and split where part of them moved

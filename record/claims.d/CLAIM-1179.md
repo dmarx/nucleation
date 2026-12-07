@@ -42,7 +42,7 @@ summary: >-
   development is [CLAIM-1165](CLAIM-1165.md). The owner's.
 ---
 
-<!-- inactive-ok-file: CLAIM-1031 CLAIM-1039 CLAIM-1044 CLAIM-1048 CLAIM-1165 CLAIM-1174 CLAIM-1196 TERM-166 — Proposed; entries filed from this exchange or neighbours cited, not leaned on as in force -->
+<!-- inactive-ok-file: CLAIM-1039 CLAIM-1044 CLAIM-1048 CLAIM-1165 CLAIM-1174 CLAIM-1196 TERM-166 — Proposed; entries filed from this exchange or neighbours cited, not leaned on as in force -->
 
 # CLAIM-1179: Collective identity as a sloppy pseudo-self
 

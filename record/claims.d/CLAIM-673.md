@@ -95,12 +95,10 @@ summary: >-
   wording is A's; adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-1443 CLAIM-1906 CLAIM-1898 CASE-247 — Proposed or new; cited in the note of 2026-12-06 -->
-<!-- inactive-ok-file: ADR-144 CLAIM-1712 TERM-215 — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- inactive-ok-file: CLAIM-1443 CLAIM-1906 CLAIM-1898 — Proposed or new; cited in the note of 2026-12-06 -->
+<!-- inactive-ok-file: ADR-144 CLAIM-1712 — Proposed, Rejected or new; entries this filing cites as open -->
 
-<!-- inactive-ok-file: CLAIM-1561 — Proposed; cited in the note of 2026-12-02 -->
 <!-- inactive-ok-file: CLAIM-603 — Proposed; the record's account of dependency against division of labour, cited with its standing -->
-<!-- inactive-ok-file: CASE-262 — filed from the exchange "Analyze technological civilization trap" or its readings of 2026-11-13, Proposed -->
 
 # CLAIM-673: An arrangement can erode the capacity to govern it
 

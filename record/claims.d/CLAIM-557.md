@@ -82,7 +82,6 @@ summary: >-
   become while leaving what observers see unchanged. The wording is the
   assistant's (Claude, in this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CASE-210 — Proposed or Skimmed; entries filed in this pull request, cited as open -->
 
 # CLAIM-557: Observing splits, acting merges
 

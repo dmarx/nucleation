@@ -36,7 +36,7 @@ summary: >-
   is the assistant's (Claude, in this session); adopting it is the
   owner's call.
 ---
-<!-- inactive-ok-file: LIT-3602 CLAIM-1611 — Deferred or Proposed; the unread source and the entries the expected account is read against -->
+<!-- inactive-ok-file: LIT-3602 — Deferred or Proposed; the unread source and the entries the expected account is read against -->
 
 # THEORY-2541: Averaged over all objective functions, every black-box optimization algorithm performs equally well
 

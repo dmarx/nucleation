@@ -67,7 +67,7 @@ integrates:
 bears_on:
 - QUESTION-039
 ---
-<!-- inactive-ok-file: CASE-271 CASE-272 CASE-274 CASE-193 CLAIM-263 CLAIM-367 CLAIM-555 THEORY-200 THEORY-802 THEORY-967 THEORY-1016 THEORY-1353 — Proposed; components, citations and the decisions this account follows, with their standing -->
+<!-- inactive-ok-file: CASE-271 CASE-272 CASE-274 CASE-193 CLAIM-263 CLAIM-367 THEORY-200 THEORY-802 THEORY-967 THEORY-1016 THEORY-1353 — Proposed; components, citations and the decisions this account follows, with their standing -->
 
 # SYNTHESIS-034: When networks acquire structure is still open
 

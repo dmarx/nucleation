@@ -40,7 +40,7 @@ summary: >-
   susceptibility framework adds the latter dynamical account". The wording
   is A's; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-783 CLAIM-785 — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- inactive-ok-file: CLAIM-785 — Proposed, Rejected or new; entries this filing cites as open -->
 
 # CLAIM-1742: A record can engineer a developmental prior in two distinguishable ways, by changing which states its predicates favour and by changing how readily corrective activity reaches them
 

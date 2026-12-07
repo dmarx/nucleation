@@ -1,6 +1,6 @@
 ---
 number: 1374
-status: Proposed
+status: Active
 formerly:
 - THEORY-tmp530tx
 promote_when: >-
@@ -20,7 +20,7 @@ statement: >-
   combination of parallel and serial flexures, and comparing constraint
   orders with the system's constraint space classifies a design as exactly,
   over- or under-constrained
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-11-11'
@@ -29,6 +29,13 @@ history:
     question, ADR-091). The question states the duality it asks about from
     it: "in parallel F = F1∩F2 and C = C1+C2; in series F ≈ F1+F2 in a
     common frame (Hopkins 2013, THEORY-1374)". No other change.
+- version: 3
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". It is a premise of entries a manuscript's argument works in, and
+    the review found nothing on the record against holding it.
 tags:
 - natural-sciences
 - mathematics

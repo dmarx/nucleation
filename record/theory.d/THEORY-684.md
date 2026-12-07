@@ -44,7 +44,7 @@ summary: >-
 bears_on:
 - QUESTION-043
 ---
-<!-- inactive-ok-file: THEORY-447 THEORY-458 THEORY-691 — Proposed; filed in the same batch and named as a rival, a parallel or a contrast, not leaned on -->
+<!-- inactive-ok-file: THEORY-447 THEORY-458 — Proposed; filed in the same batch and named as a rival, a parallel or a contrast, not leaned on -->
 <!-- inactive-ok-file: THEORY-060 THEORY-076 — Proposed; named as a neighbouring account, nothing here rests on its being settled -->
 
 # THEORY-684: Narrativity isn't needed for a good life

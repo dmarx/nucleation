@@ -76,12 +76,10 @@ summary: >-
   The wording is A's (the other assistant in the exchange "Rich Get
   Richer Power Laws", A19); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: THEORY-777 — Proposed reading, one of the two worked cases -->
 <!-- inactive-ok-file: THEORY-2167 ARG-164 — Proposed or new; the 2023 review's reading and its argument, 2026-11-22 -->
-<!-- inactive-ok-file: TERM-135 — filed with this claim from the same exchange, Proposed -->
 <!-- inactive-ok-file: SYNTHESIS-075 — Proposed account, cited for the target-relativity this claim sits beside -->
 <!-- inactive-ok-file: ARG-142 — new and Proposed or Rejected, filed from the exchange "Rich Get Richer Power Laws" on 2026-11-21 -->
-<!-- inactive-ok-file: ARG-150 THEORY-2154 THEORY-2155 THEORY-2156 THEORY-2165 THEORY-2166 ARG-159 — Proposed or Rejected entries filed on 2026-11-21 from the exchange "Rich Get Richer Power Laws" and from the readings of its works, or Deferred works not yet read -->
+<!-- inactive-ok-file: ARG-150 THEORY-2154 THEORY-2165 THEORY-2166 ARG-159 — Proposed or Rejected entries filed on 2026-11-21 from the exchange "Rich Get Richer Power Laws" and from the readings of its works, or Deferred works not yet read -->
 <!-- inactive-ok-file: THEORY-2205 — Proposed; the reading of Shalizi and Moore, 2026-11-22 -->
 <!-- inactive-ok-file: CLAIM-861 — Proposed; alternative (a), filed 2026-11-22 from the readings of Quinn and colleagues and of Shalizi and Moore -->
 

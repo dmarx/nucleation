@@ -33,7 +33,7 @@ summary: >-
   wording is A's (ChatGPT, at A3 of the exchange "Universal Memory Schema
   Argument"); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1611 CLAIM-1639 ARG-278 — Proposed; the owner's thesis, the developmental claim and the route whose step 2 the reading would test -->
+<!-- inactive-ok-file: ARG-278 — Proposed; the owner's thesis, the developmental claim and the route whose step 2 the reading would test -->
 
 # LEAD-404: Read the tokenizer priority papers to tell apart input-dependent segmentation, vocabulary revision in training and restructuring after capability gains
 

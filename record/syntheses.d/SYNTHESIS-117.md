@@ -66,7 +66,7 @@ summary: >-
   connected scope; [QUESTION-369](../questions.d/QUESTION-369.md) is tied to it by [CLAIM-674](../claims.d/CLAIM-674.md) alone. It adds
   nothing; its standing is its components'.
 ---
-<!-- inactive-ok-file: CLAIM-677 CLAIM-680 CLAIM-681 CLAIM-683 CLAIM-753 ARG-102 ARG-105 ARG-106 ARG-108 CASE-263 TERM-120 — Proposed or Open; components of this account, cited with their standing -->
+<!-- inactive-ok-file: CLAIM-680 CLAIM-681 CLAIM-683 CLAIM-753 ARG-102 ARG-105 ARG-106 ARG-108 CASE-263 TERM-120 — Proposed or Open; components of this account, cited with their standing -->
 # SYNTHESIS-117: No present measure shows how open lives will go
 
 *An account of the line flourishing-and-meaning, "what makes a life go well for the one living it and what makes it meaningful" (its blurb, [ADR-099](../decisions.d/ADR-099.md)). It maps every in-force entry of the line and adds nothing ([ADR-084](../decisions.d/ADR-084.md)). Most of the line was filed from A's turns in the exchange "Analyze technological civilization trap" (2026-11-13), and where a component says "the wording is A's; adopting it is the owner's call", that holds here too.*

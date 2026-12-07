@@ -104,7 +104,7 @@ corroborates:
 bounds:
 - CLAIM-273
 ---
-<!-- inactive-ok-file: THEORY-2220 THEORY-2221 — Proposed; the readings of the two stand-ins, 2026-11-22 -->
+<!-- inactive-ok-file: THEORY-2220 — Proposed; the readings of the two stand-ins, 2026-11-22 -->
 <!-- inactive-ok-file: LIT-536 LIT-529 — Unfetched or Unavailable; Biological Autonomy (Unfetched for its chapters; the Introduction is read in NOTE-1437), Deacon and Nicolis & Prigogine are named as the unread works that would bear on this, not leaned on -->
 <!-- inactive-ok-file: THEORY-071 — Proposed; the bearing of this account on them is stated, nothing here rests on them -->
 <!-- inactive-ok-file: THEORY-658 — Proposed; Nahas and Sachs's reply, cited in the note of 2026-12-05 -->

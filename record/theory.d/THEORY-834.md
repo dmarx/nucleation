@@ -105,7 +105,7 @@ promote_when asks for.
   powerful community of insiders.
 
 ## Note of 2026-11-19: Kuhn, read
-<!-- inactive-ok-file: THEORY-2094 THEORY-2096 — Proposed or newly filed; cited from the readings of 2026-11-19 -->
+<!-- inactive-ok-file: THEORY-2094 — Proposed or newly filed; cited from the readings of 2026-11-19 -->
 
 Structure ([THEORY-2094](THEORY-2094.md)) supports this account's Kuhnian premises:
 inventors of new paradigms are "either very young or very new to the

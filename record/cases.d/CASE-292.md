@@ -1,6 +1,6 @@
 ---
 number: 292
-status: Proposed
+status: Active
 formerly:
 - CASE-tmpnrxpi
 title: 'Uber automated-vehicle crash, Tempe 2018'
@@ -11,7 +11,7 @@ statement: >-
   distraction the probable cause and the company's safety culture, which had
   removed the second operator and left automation complacency unaddressed, a
   contributing one
-version: 5
+version: 6
 history:
 - version: 2
   date: '2026-11-18'
@@ -36,6 +36,13 @@ history:
   note: >-
     A dated note added: the prosecution read for LEAD-189, which the
     case had left unread. No change of status or title.
+- version: 6
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 standing: documented
 kind: specimen
 tags:
@@ -135,7 +142,6 @@ Page numbers are the report's.
   down at the touch-screen"; the final report found her streaming video.
 
 ## Note of 2026-11-18: the bar on the report in damages suits, and where the recommendations went
-<!-- inactive-ok-file: THEORY-1999 CLAIM-751 — new; the reading and claim filed on 2026-11-18 -->
 
 The report's notice page cites 49 U.S.C. § 1154(b), now read ([THEORY-1999](../theory.d/THEORY-1999.md)): no part of a Board report on an accident "may be admitted into evidence or used in a civil action for damages resulting from a matter mentioned in the report". The bar covers the Board's report of its determinations, probable cause included, and not its investigators' factual reports (49 CFR 835.2), and the texts read say nothing of criminal proceedings. Rechecked against the NTSB's PDF on 2026-11-18: the recommendations (p. 60) go to NHTSA, the state of Arizona, the American Association of Motor Vehicle Administrators and Uber ATG, and none to the operator.
 
@@ -144,7 +150,6 @@ So the case shows, for [QUESTION-476](../questions.d/QUESTION-476.md), a no-blam
 No status changes.
 
 ## Note of 2026-11-22: the prosecution, read
-<!-- inactive-ok-file: CLAIM-1005 — new; filed by the lead run on 2026-11-22 -->
 
 This case's "What it cannot show" left "prosecution and the press" unread. The prosecution is now read ([THEORY-2289](../theory.d/THEORY-2289.md); [NOTE-2389](../notes.d/NOTE-2389.md), [NOTE-2397](../notes.d/NOTE-2397.md), [NOTE-2398](../notes.d/NOTE-2398.md)). The Yavapai County Attorney, acting for Maricopa County "due to a potential conflict of interest", found "no basis for criminal liability for the Uber corporation" (March 2019). The operator was charged with negligent homicide (September 2020) and on 28 July 2023 pleaded guilty to endangerment, an undesignated felony, and was sentenced to three years of supervised probation. In court her defence argued that "Uber should share some blame"; the prosecutor, that she "had one job and one job only". The family settled with Uber shortly after the crash, and the governor prohibited Uber from continuing its tests in Arizona.
 

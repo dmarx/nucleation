@@ -46,8 +46,8 @@ summary: >-
   wording is A's (the other assistant in the exchange "Rich Get Richer
   Power Laws", A33 and A35); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: THEORY-2192 THEORY-2190 CLAIM-860 — Proposed; the readings of Ghadimi Atigh et al. and Bui et al. filed 2026-11-22, and the assistant's norm-growth claim -->
-<!-- inactive-ok-file: CLAIM-797 CLAIM-847 THEORY-196 THEORY-188 THEORY-618 — new and Proposed, filed from the exchange "Rich Get Richer Power Laws" on 2026-11-21; Proposed entries the record already held, cited for context -->
+<!-- inactive-ok-file: THEORY-2192 CLAIM-860 — Proposed; the readings of Ghadimi Atigh et al. and Bui et al. filed 2026-11-22, and the assistant's norm-growth claim -->
+<!-- inactive-ok-file: CLAIM-847 THEORY-196 THEORY-188 THEORY-618 — new and Proposed, filed from the exchange "Rich Get Richer Power Laws" on 2026-11-21; Proposed entries the record already held, cited for context -->
 
 # CLAIM-816: Hyperbolic depth must be calibrated across widths
 

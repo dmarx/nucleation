@@ -38,7 +38,6 @@ summary: >-
   idea. The wording is A's (ChatGPT, at A12 of the exchange "Philosophical
   Discourse on Care Transfer"); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1530 CLAIM-1528 — Proposed; the claims it would advance -->
 
 # LEAD-347: Design automation that lowers the cost of establishing justified trust rather than raising the rate of production
 

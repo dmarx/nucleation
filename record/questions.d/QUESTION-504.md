@@ -27,7 +27,6 @@ summary: >-
   by doing and decays with disuse, support that does the work can erode it;
   a score taken with the support present cannot see that.
 ---
-<!-- inactive-ok-file: CLAIM-787 — Proposed; filed with this on 2026-11-21 -->
 
 # QUESTION-504: Does help that maximizes the user's long-horizon influence, as a stabilizing shared-autonomy assistant does, erode the user's unassisted capacity, and can command-to-outcome information taken with the assistance present ever show it?
 

@@ -52,7 +52,6 @@ summary: >-
 ---
 
 <!-- inactive-ok-file: CLAIM-1474 — filed from the same exchange, Proposed -->
-<!-- inactive-ok-file: CLAIM-1175 CLAIM-1218 — Proposed; the held claims set beside this one -->
 
 # CLAIM-1466: Affective integration may help individuate a composite agent
 

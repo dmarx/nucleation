@@ -1,6 +1,6 @@
 ---
 number: 1440
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmpu1fef
 title: 'Keeping an entry costs its retrieval, not only its storage'
@@ -12,7 +12,15 @@ statement: >-
   condensed or removed; the record prices whether to keep information, but
   its apparatus offers only present or absent, with no grading of how
   readily what is kept is reached
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 role: thesis
 warrant: empirical
 defeated_if: >-
@@ -50,7 +58,7 @@ summary: >-
   versions though not for entries. Adopting the assistant's sections is
   the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-314 CLAIM-891 CLAIM-184 CLAIM-1290 CLAIM-1365 TERM-186 TERM-182 CLAIM-1403 CLAIM-1395 LIT-3272 CLAIM-1394 — Proposed or Deferred; held claims the owner's point extends and the entries filed from the same exchange on 2026-11-26 -->
+<!-- inactive-ok-file: CLAIM-314 CLAIM-184 CLAIM-1365 TERM-186 TERM-182 CLAIM-1403 CLAIM-1395 LIT-3272 CLAIM-1394 — Proposed or Deferred; held claims the owner's point extends and the entries filed from the same exchange on 2026-11-26 -->
 
 # CLAIM-1440: Keeping an entry costs its retrieval, not only its storage
 

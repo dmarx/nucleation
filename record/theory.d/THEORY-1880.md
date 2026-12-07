@@ -1,6 +1,6 @@
 ---
 number: 1880
-status: Proposed
+status: Active
 formerly:
 - THEORY-tmp9rnyv
 promote_when: >-
@@ -19,7 +19,15 @@ statement: >-
   of high likelihood under the base model, and read RLVR as sharpening
   sampling within the base model's distribution rather than expanding it,
   whereas distillation from a stronger teacher raised pass@k at every k
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". It is a premise of entries a manuscript's argument works in, and
+    the review found nothing on the record against holding it.
 tags:
 - learning-theory
 - representation-learning
@@ -43,8 +51,8 @@ summary: >-
   [THEORY-1672](THEORY-1672.md)). The wording is the reader's; adopting it is the owner's
   call.
 ---
-<!-- inactive-ok-file: THEORY-1908 THEORY-1899 THEORY-1896 — Proposed; new entries filed in the same contribution -->
-<!-- inactive-ok-file: CLAIM-576 THEORY-1703 THEORY-1672 — Proposed; the claim this account bears on and the agentic extension of the dispute -->
+<!-- inactive-ok-file: THEORY-1908 — Proposed; new entries filed in the same contribution -->
+<!-- inactive-ok-file: THEORY-1703 THEORY-1672 — Proposed; the claim this account bears on and the agentic extension of the dispute -->
 
 # THEORY-1880: RLVR sharpens sampling, doesn't expand reasoning
 

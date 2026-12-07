@@ -1,6 +1,6 @@
 ---
 number: 416
-status: Proposed
+status: Active
 formerly:
 - CASE-tmpr1f20
 title: 'The watermark-reading classifier'
@@ -9,7 +9,15 @@ statement: >-
   reads a watermark that, in that family, always accompanies the class:
   reliable correct output that fails when the cue and the class are
   separated
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 standing: fictional
 kind: thought-experiment
 tags:

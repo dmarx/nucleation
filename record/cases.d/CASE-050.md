@@ -40,7 +40,6 @@ draws_on:
 - THEORY-126
 - THEORY-043
 ---
-<!-- inactive-ok-file: CASE-225 — filed from the same exchange, Proposed -->
 <!-- inactive-ok-file: CLAIM-616 — filed from the same exchange, Proposed -->
 <!-- inactive-ok-file: CLAIM-165 CLAIM-160 CLAIM-162 — Proposed; the claims this case illustrates or is set beside, open -->
 <!-- inactive-ok-file: THEORY-126 THEORY-043 — Proposed; the readings the case draws on, with their standing as it is -->

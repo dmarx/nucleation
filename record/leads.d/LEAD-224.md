@@ -41,7 +41,7 @@ summary: >-
   information?" The wording is A's (ChatGPT, in the exchange of
   2026-11-22); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1191 CLAIM-1122 CLAIM-788 CASE-419 — Proposed; the claims this would test and the case holding its design -->
+<!-- inactive-ok-file: CLAIM-1191 CLAIM-1122 CASE-419 — Proposed; the claims this would test and the case holding its design -->
 
 # LEAD-224: Run a staged smart-scroll study: instrument default scrolling, adapt one friction parameter from correction statistics, then optimize a First Contact score over gesture windows, and ask whether the friction that minimizes corrections is the friction that maximizes the score
 

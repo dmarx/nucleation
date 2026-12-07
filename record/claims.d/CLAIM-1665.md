@@ -1,10 +1,18 @@
 ---
 number: 1665
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmpgpcni
 title: 'A duty to secure an end passes to the means another must use'
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 role: thesis
 warrant: interpretive
 statement: >-
@@ -47,7 +55,6 @@ summary: >-
   wording is the assistant's (Claude, in this session); adopting it is the
   owner's call.
 ---
-<!-- inactive-ok-file: TERM-217 — new term filed alongside -->
 
 # CLAIM-1665: A duty to secure an end passes to the means another must use
 

@@ -69,7 +69,7 @@ summary: >-
   the components and adds nothing. Filed at the owner's request of
   2026-11-19.
 ---
-<!-- inactive-ok-file: CASE-294 CLAIM-695 CLAIM-697 CLAIM-754 CLAIM-757 CLAIM-758 SYNTHESIS-096 TERM-079 TERM-131 — Proposed; cited in this filing of 2026-11-19 -->
+<!-- inactive-ok-file: SYNTHESIS-096 TERM-079 TERM-131 — Proposed; cited in this filing of 2026-11-19 -->
 
 # SYNTHESIS-105: Learning changes what can still be learned
 
