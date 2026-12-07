@@ -63,8 +63,6 @@ summary: >-
   becomes part of the scientific record." The wording is A's (ChatGPT's,
   at A11 of the exchange "Hyper article interpretation"); adopting it is
   the owner's call.
-works:
-- hyperarticles
 superseded_by:
 - CLAIM-1572
 ---
@@ -121,3 +119,11 @@ content survives as a claim about records, and A29 proposes the retitle
 nor the status is changed here; restating the claim in the new term, and
 whether "not cache" then still says anything about feeds, is the owner's
 call.
+
+## Note of 2026-12-07: out of hyperarticles, which its successor holds
+
+Re-read at the owner's request under ADR-tmpwc5v5 as revised on 2026-12-07 (a
+citation of a Superseded entry passes to its successor): Article 3 §6 of A45 states the proposition (ADR-145); CLAIM-1572 restates the same content in the owner's terms of 2026-11-28. The passage
+draws on nothing that CLAIM-1572 does not hold, and CLAIM-1572 is a member of hyperarticles, so
+this entry leaves the work. The note is the assistant's (Claude, in this
+session).

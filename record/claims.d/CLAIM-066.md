@@ -26,8 +26,6 @@ date: '2026-10-09'
 line: pragmatic-transport
 superseded_by:
 - ARG-035
-works:
-- what-survives-translation
 grounds:
 - THEORY-155
 - LIT-771
@@ -72,3 +70,11 @@ cannot tell sampling learners from MAP learners.
 ## Note of 2026-10-28: moved to [ARG-035](../arguments.d/ARG-035.md)
 
 This claim says what two sources show, and that the manuscript cites them as showing one thing. Its reading is already [THEORY-155](../theory.d/THEORY-155.md)'s, homonym filter and MAP case included, so nothing goes to a THEORY, and its objection moved to [ARG-035](../arguments.d/ARG-035.md), from [THEORY-155](../theory.d/THEORY-155.md) and [LIT-771](../literature.d/LIT-771.md) to [CLAIM-090](CLAIM-090.md), form source, Proposed. [CLAIM-234](CLAIM-234.md), the Active claim that rested on it, moved to an argument the same day, so [ADR-061](../decisions.d/ADR-061.md)'s split rule, applied after the moves, does not hold it. The text above is unchanged.
+
+## Note of 2026-12-07: out of what-survives-translation, which its successor holds
+
+Re-read at the owner's request under ADR-tmpwc5v5 as revised on 2026-12-07 (a
+citation of a Superseded entry passes to its successor): the workbench entry of 2026-10-09 cites it for the narrower reading of the iterated-learning results; its text moved unchanged into ARG-035 (ADR-061). The passage
+draws on nothing that ARG-035 does not hold, and ARG-035 is a member of what-survives-translation, so
+this entry leaves the work. The note is the assistant's (Claude, in this
+session).

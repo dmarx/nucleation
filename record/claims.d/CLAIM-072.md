@@ -25,8 +25,6 @@ line: pragmatic-transport
 superseded_by:
 - ARG-034
 - ARG-033
-works:
-- what-survives-translation
 grounds:
 - LIT-774
 summary: >-
@@ -75,3 +73,11 @@ The status review of this date ([ADR-057](../decisions.d/ADR-057.md), [ADR-058](
 ## Note of 2026-10-28: moved to [ARG-034](../arguments.d/ARG-034.md) and [ARG-033](../arguments.d/ARG-033.md)
 
 This claim holds two inferences. Its correction of Saussure is the Rejected [ARG-034](../arguments.d/ARG-034.md), from [THEORY-159](../theory.d/THEORY-159.md) and [LIT-774](../literature.d/LIT-774.md) to [CLAIM-082](CLAIM-082.md), and [THEORY-159](../theory.d/THEORY-159.md) already holds every point of it. Its last paragraph, that relational identity survives the correction, is version 1 of [ARG-033](../arguments.d/ARG-033.md), from [CLAIM-082](CLAIM-082.md) to [CLAIM-115](CLAIM-115.md), which [CLAIM-254](CLAIM-254.md) revised. The text above is unchanged.
+
+## Note of 2026-12-07: out of what-survives-translation, which its successor holds
+
+Re-read at the owner's request under ADR-tmpwc5v5 as revised on 2026-12-07 (a
+citation of a Superseded entry passes to its successor): the workbench entry of 2026-10-09 that set out the work's members cites it for Saussure's positive sign; on 2026-10-28 its text moved unchanged into ARG-034 and ARG-033 (ADR-061). The passage
+draws on nothing that ARG-034 and ARG-033 does not hold, and ARG-034 and ARG-033 is a member of what-survives-translation, so
+this entry leaves the work. The note is the assistant's (Claude, in this
+session).

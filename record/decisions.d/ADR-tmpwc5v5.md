@@ -10,8 +10,7 @@ history:
     we should be making the superseding item": a citation of a Superseded
     entry passes to its successor, which is the member; the superseded
     entry stays a member only where the passage draws on what the
-    successor does not hold. First applied to CLAIM-1219, which the
-    governance-of-becoming sweep had made a member again.
+    successor does not hold. First applied to CLAIM-1219, which the governance-of-becoming sweep had made a member again, and, on re-reading at the owner's request, to the eight other Superseded members, CLAIM-072, CLAIM-066, CLAIM-069, CLAIM-115, CLAIM-278, CLAIM-427, CLAIM-190 and CLAIM-1302, each of whose successors held what its citing passage drew on and was already a member.
 tags:
 - record
 date: '2026-12-06'
