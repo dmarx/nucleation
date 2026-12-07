@@ -33,6 +33,8 @@ date: '2026-10-09'
 line:
 - pragmatic-transport
 - formal-apparatus
+works:
+- what-survives-translation
 superseded_by:
 - ARG-022
 grounds:
@@ -90,3 +92,14 @@ citation of a Superseded entry passes to its successor): the workbench entry of 
 draws on nothing that [ARG-022](../arguments.d/ARG-022.md) does not hold, and [ARG-022](../arguments.d/ARG-022.md) is a member of what-survives-translation, so
 this entry leaves the work. The note is the assistant's (Claude, in this
 session).
+
+## Note of 2026-12-07: what-survives-translation restored
+
+At the owner's word of 2026-12-07: "retiring in the status should be
+sufficient without modifying field values like this that might be useful
+for reconstructing provenance". This entry was a member of what-survives-translation
+before it was superseded, so the work is restored to its `works:` as
+provenance. The work's page leaves it out by status ([ADR-tmpwc5v5](../decisions.d/ADR-tmpwc5v5.md)). Its
+successor remains the in-force member that the work's citations pass to.
+The note above that took the work out is left as written. The note is the
+assistant's (Claude, in this session).
