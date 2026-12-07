@@ -37,8 +37,7 @@ summary: >-
   grows with step size and inner steps and is absent at one step. The
   authors suggest plain SGD does part of this already and that joint
   training plus fine-tuning stays a strong baseline; their RL results were
-  negative. Here because A54 proposed it as the meta-trained arm of CASE-
-  tmphsr99: the reading supports it as a cheap arm, with joint training on
+  negative. Here because A54 proposed it as the meta-trained arm of CASE-294: the reading supports it as a cheap arm, with joint training on
   the same tasks as its control and the inner budget k fixed. Read in its
   NOTE.
 ---

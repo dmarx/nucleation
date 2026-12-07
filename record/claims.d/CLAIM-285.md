@@ -18,7 +18,7 @@ status_note: >-
   random.
 
   On 2026-11-23: The population model has been run, and it reproduces
-  ([CASE-420](../cases.d/CASE-420.md), CLAIM- tmpdpnid). Bound operators delegated their whole
+  ([CASE-420](../cases.d/CASE-420.md), CLAIM-1081). Bound operators delegated their whole
   budget, all of it to their own side, so neither disjunct of the defeat
   condition is met. What remains is the owner's choice between
   [CLAIM-1147](CLAIM-1147.md)'s readings of 'aligned others'. On Reading A (one's own

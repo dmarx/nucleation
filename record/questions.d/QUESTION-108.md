@@ -11,8 +11,7 @@ history:
 - version: 3
   date: '2026-11-08'
   note: >-
-    Carries nucleating-argument again beside its new line, at ADR-
-    tmpyb8vm's rule (version 2): an entry the split moved keeps the old
+    Carries nucleating-argument again beside its new line, at ADR-082's rule (version 2): an entry the split moved keeps the old
     line when it answers, refines or objects to one of that line's
     entries, and it refines QUESTION-038. No other change.
 tags:

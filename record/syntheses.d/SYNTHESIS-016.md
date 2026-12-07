@@ -16,8 +16,7 @@ history:
   date: '2026-11-07'
   note: >-
     Restructured before merge, at the owner's review: version 1 was the
-    unadmitted account of the whole line before it was split (ADR-
-    tmpyb8vm). Its parts are now the accounts SYNTHESIS-014,
+    unadmitted account of the whole line before it was split (ADR-082). Its parts are now the accounts SYNTHESIS-014,
     SYNTHESIS-013 and SYNTHESIS-015, and the two new lines'
     accounts SYNTHESIS-017 and SYNTHESIS-012. Version 2 is the
     line's synthesis over its three parts, admitted by derivation; its

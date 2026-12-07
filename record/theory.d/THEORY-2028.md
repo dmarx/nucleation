@@ -37,8 +37,7 @@ summary: >-
   particles largely, but stochastic domains need extra hand-applied
   filtering. The authors stress that the states are predictive, not
   interventional. Here because it is the spatiotemporal form of the causal
-  state held as [TERM-062](../terms.d/TERM-062.md) and the predictive criterion that QUESTION-
-  tmpcb0bf compares. Read in its NOTE.
+  state held as [TERM-062](../terms.d/TERM-062.md) and the predictive criterion that QUESTION-491 compares. Read in its NOTE.
 ---
 
 # THEORY-2028: Local causal states recover CA domains

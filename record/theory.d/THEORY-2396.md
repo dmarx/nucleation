@@ -74,8 +74,7 @@ evaluator's; amplification is designed to keep the two in step. The record
 has no entry on whether it does, so this filing opens [QUESTION-571](../questions.d/QUESTION-571.md),
 which this account bears on.
 
-It is part of the discourse the outline's Chapter 1 step 6 surveys (LEAD-
-tmpoobn7) and of scalable oversight beside debate ([THEORY-2411](THEORY-2411.md)).
+It is part of the discourse the outline's Chapter 1 step 6 surveys ([LEAD-343](../leads.d/LEAD-343.md)) and of scalable oversight beside debate ([THEORY-2411](THEORY-2411.md)).
 
 ## What it does not show
 

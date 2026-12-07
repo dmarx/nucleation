@@ -18,8 +18,7 @@ history:
   date: '2026-11-29'
   note: >-
     Warrant interpretive: an essay, whose physics NOTE-1458 grades weak
-    to moderate; the reading reports what Barad holds. Added under ADR-
-    tmpp4mz4 once dmarx/nucleation#895, which filed the reading, had
+    to moderate; the reading reports what Barad holds. Added under ADR-161 once dmarx/nucleation#895, which filed the reading, had
     merged. No other change.
 warrant: interpretive
 defeated_if: >-

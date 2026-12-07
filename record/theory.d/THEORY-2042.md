@@ -36,8 +36,7 @@ summary: >-
   induction heads form near step 1,000 of 143,000. FV heads strengthen
   from about step 16,000 to the end, with few-shot accuracy, and many
   began as induction heads; that they are precursors is the authors'
-  conjecture. Here because A56 used it for the in-context arm of CASE-
-  tmphsr99. On Pythia it says in-context ability is still rising at late
+  conjecture. Here because A56 used it for the in-context arm of CASE-294. On Pythia it says in-context ability is still rising at late
   checkpoints, and it qualifies [THEORY-990](THEORY-990.md). Read in its NOTE.
 ---
 <!-- inactive-ok-file: THEORY-990 — Proposed; cited in this filing of 2026-11-19 -->

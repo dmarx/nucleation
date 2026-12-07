@@ -53,8 +53,7 @@ summary: >-
   relationship; [CLAIM-673](CLAIM-673.md) (Active) holds that an arrangement can erode the
   capacity to govern it. The record held no claim that reproducing those
   conditions is what alignment is. A marks its five dimensions as "a
-  proposed decomposition, not an established Nucleation taxonomy". LEAD-
-  tmprx36p is A's test. The wording is A's (ChatGPT, at A45 of the
+  proposed decomposition, not an established Nucleation taxonomy". LEAD-427 is A's test. The wording is A's (ChatGPT, at A45 of the
   exchange "Contemporary Advertising Ecosystem"); adopting it is the
   owner's call.
 ---

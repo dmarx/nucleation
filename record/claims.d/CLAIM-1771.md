@@ -38,8 +38,7 @@ summary: >-
   already present in [CLAIM-572](CLAIM-572.md) and [CLAIM-756](CLAIM-756.md)". A's example is a notation
   that pays only with a method. The assistant's [CLAIM-1758](CLAIM-1758.md) gives it a
   bound: where returns diminish, foresight adds at most a factor of about
-  1.58 over one-step valuation. A cites adaptive submodularity (THEORY-
-  tmprajhg) as giving "precise conditions under which developmental
+  1.58 over one-step valuation. A cites adaptive submodularity (THEORY-2455) as giving "precise conditions under which developmental
   complementarities defeat greedy acquisition". It gives sufficient
   conditions for greedy to succeed and worst-case hardness without them,
   not that. The wording is A's; adopting it is the owner's call.

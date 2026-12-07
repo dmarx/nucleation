@@ -39,8 +39,7 @@ summary: >-
   than an adapting solution and poor performance on new tasks; ordinary
   weight regularization does not prevent it, while penalizing the
   information in the meta-parameters not used for adaptation does. Here
-  because A54 used it for meta-overfitting, a design rule of CASE-
-  tmphsr99: the reading supports the rule and adds pre-update accuracy on
+  because A54 used it for meta-overfitting, a design rule of CASE-294: the reading supports the rule and adds pre-update accuracy on
   training tasks as its diagnostic. It also bears on [CLAIM-758](../claims.d/CLAIM-758.md), since
   the authors name this loss of adaptability task-level overfitting. Read
   in its NOTE.

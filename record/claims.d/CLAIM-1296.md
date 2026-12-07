@@ -48,8 +48,7 @@ statement: >-
   consequential when monitoring cheapens its exercise
 summary: >-
   A42 §§2–3 and 10–12 of the exchange "Memes, Contracts, and Systemic
-  Normativity" (ChatGPT, 2026-11-24), answering the owner's U27 (CLAIM-
-  tmp9xge5). It names a legibility-mediated control surface, "the set of
+  Normativity" (ChatGPT, 2026-11-24), answering the owner's U27 (CLAIM-1251). It names a legibility-mediated control surface, "the set of
   distinctions about a process that another process can use to make
   consequential interventions upon it", and argues that investments in
   observability "amortize the cost of cooperation and the cost of coercion".

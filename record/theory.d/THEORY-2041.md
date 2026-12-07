@@ -43,8 +43,7 @@ summary: >-
   very deep networks train only near criticality, and dropout, which
   removes the transition, caps trainable depth. Here because A15 set it
   against domain walls as a way of keeping information through depth: it
-  is the fine-tuned edge-of-chaos route that the read stand-in LIT-
-  tmpyahtz ([THEORY-2051](THEORY-2051.md)) claims to avoid over a whole symmetry-broken
+  is the fine-tuned edge-of-chaos route that the read stand-in LIT-2840 ([THEORY-2051](THEORY-2051.md)) claims to avoid over a whole symmetry-broken
   phase. Read in its NOTE.
 ---
 <!-- inactive-ok-file: CLAIM-767 — Proposed; filed in the contribution of 2026-11-20 on μP, depth scaling and modular duality -->

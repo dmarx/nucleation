@@ -22,7 +22,7 @@ status_note: >-
   corrected, against the finking row since version 3.
 
   On 2026-11-23: Rechecked after the uses added on 2026-11-22 in
-  TERM-165 and CLAIM- tmp0dyx8. ARG-069 still leaves the forking
+  TERM-165 and CLAIM-999. ARG-069 still leaves the forking
   disposition's bearer open and ARG-059 still calls CLAIM-619 a fink
   against the finking row since version 3, so the term's own condition,
   that each use says which bearer and which sense, is still unmet.

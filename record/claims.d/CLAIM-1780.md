@@ -43,8 +43,7 @@ summary: >-
   and will. The readings A cites are weaker precedents than A suggests.
   Konyushkova et al. predict one label's immediate effect on a fixed test
   set and never report the predictor's accuracy ([THEORY-2428](../theory.d/THEORY-2428.md)). Bachman
-  et al. learn a policy for a learner that does not develop (THEORY-
-  tmpd7n35). [THEORY-1249](../theory.d/THEORY-1249.md) tells against the policy clause. The wording is
+  et al. learn a policy for a learner that does not develop (THEORY-2439). [THEORY-1249](../theory.d/THEORY-1249.md) tells against the policy clause. The wording is
   A's; adopting it is the owner's call.
 ---
 <!-- inactive-ok-file: THEORY-2428 THEORY-2439 — Proposed, Unfetched or new; entries this one is set against or built from -->

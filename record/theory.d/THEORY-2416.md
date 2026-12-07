@@ -43,8 +43,7 @@ summary: >-
 # THEORY-2416: Alignment should target standards fitting a system's social role, not preferences
 
 Tan Zhi-Xuan, Micah Carroll, Matija Franklin and Hal Ashton (2024), Beyond
-Preferences in AI Alignment, Philosophical Studies, arXiv 2408.16984, LIT-
-tmp51hqh.
+Preferences in AI Alignment, Philosophical Studies, arXiv 2408.16984, [LIT-3357](../literature.d/LIT-3357.md).
 
 ## The account, as expected
 

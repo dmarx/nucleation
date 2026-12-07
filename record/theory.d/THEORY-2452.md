@@ -34,8 +34,7 @@ source:
 bears_on:
 - QUESTION-495
 summary: >-
-  Huan, Jagalur and Marzouk (2024), [LIT-3514](../literature.d/LIT-3514.md), read in part in NOTE-
-  tmpeulvb. Demonstrated where it restates derivations; its sequential-
+  Huan, Jagalur and Marzouk (2024), [LIT-3514](../literature.d/LIT-3514.md), read in part in NOTE-2438. Demonstrated where it restates derivations; its sequential-
   design generalization is cited. Its linear-Gaussian result agrees with
   [THEORY-956](THEORY-956.md) and limits the linear example in the exchange on
   developmental active learning the owner pasted on 2026-12-04.

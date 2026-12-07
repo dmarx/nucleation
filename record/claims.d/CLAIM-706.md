@@ -39,8 +39,7 @@ history:
     its CLAIM-731 (execution against contestation friction, A23 §2) was
     compared with this entry and judged distinct (this claim is about three
     properties of a step; that one about the institution's cost of acting
-    against the affected party's cost of contesting); complements CLAIM-
-    tmph28l6 added; a sentence on the difference added. No change of status
+    against the affected party's cost of contesting); complements CLAIM-731 added; a sentence on the difference added. No change of status
     or title.
 - version: 5
   date: '2026-12-07'
