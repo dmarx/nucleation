@@ -28,7 +28,6 @@ summary: >-
   joint spoils as outcomes. First step: search for such studies already
   published.
 ---
-<!-- inactive-ok-file: ADR-187 — Proposed; the promotion rule, the account this lead advances, and the claim its neighbour LEAD-198 advances -->
 
 # LEAD-447: Test whether obligation-specific behaviours track joint commitment rather than collaboration before age three and in non-WEIRD samples
 

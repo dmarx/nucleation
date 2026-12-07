@@ -28,7 +28,6 @@ summary: >-
   First, read the truth-probe papers, none of which the record holds; then,
   if they leave it open, test a probe across frames.
 ---
-<!-- inactive-ok-file: ADR-187 — Proposed; the promotion rule and the account this lead advances -->
 
 # LEAD-442: Look for a frame-independent truth variable in chat models, by reading the truth-probe literature and testing a probe across frames
 

@@ -29,7 +29,6 @@ summary: >-
   control stops; or a reading of OGY or Shinbrot et al. if either becomes
   available.
 ---
-<!-- inactive-ok-file: ADR-187 — Proposed or Unavailable; the promotion rule, the claim this lead advances, and the unread works its formal instance rests on -->
 
 # LEAD-441: Simulate Ott–Grebogi–Yorke control on the Hénon map, holding an unstable orbit with small timed perturbations and losing it when control stops
 
