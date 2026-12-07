@@ -81,9 +81,9 @@ as is the `retires_on` word.
 ## Consequences
 
 - **The first application is this pull request.** It adds the four
-  declarations, which luria 1.20.0 ignores. When luria releases the key,
-  the workflows' pin moves to that release in this pull request.
-  docs-check's repair then removes the stale codes.
+  declarations and moves the workflows' luria pin from 1.20.0 to 1.21.1,
+  the first release with the key. docs-check's repair then removes the
+  stale codes.
 - **Measured before the release**, on staging of 2026-12-07 with luria's
   main branch:
   - flagged documents fall from 1,596 to 1,182;

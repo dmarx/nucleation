@@ -89,9 +89,9 @@ jobs:
           python-version: "3.12"
       - id: generate
         # Pin a released tag once you depend on this in anger.
-        uses: dmarx/luria/actions/generate@1.20.0
+        uses: dmarx/luria/actions/generate@1.21.1
         with:
-          pip-spec: luria==1.20.0
+          pip-spec: luria==1.21.1
           # Assign real numbers to merge-allocated temporary codes
           # (LU-ADR-049) — only where merges serialize, which this job is.
           # Harmless if no scheme sets `allocate = "merge"`.
@@ -108,13 +108,13 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - uses: dmarx/luria/actions/lint@1.20.0
+      - uses: dmarx/luria/actions/lint@1.21.1
         with:
-          pip-spec: luria==1.20.0
+          pip-spec: luria==1.21.1
       # Retired entries cited from briefs, skills and view templates fail
       # here; luria's own `retired-citations` is a warning that also counts
       # every citation of a Proposed entry (.github/scripts/retired_citations.py).
-      - run: pip install -q luria==1.20.0 && python .github/scripts/retired_citations.py
+      - run: pip install -q luria==1.21.1 && python .github/scripts/retired_citations.py
 
   back-merge:
     if: github.event_name == 'push'
@@ -144,17 +144,17 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - uses: dmarx/luria/actions/generate@1.20.0
+      - uses: dmarx/luria/actions/generate@1.21.1
         with:
-          pip-spec: luria==1.20.0
+          pip-spec: luria==1.21.1
           views: "false"
-      - uses: dmarx/luria/actions/lint@1.20.0
+      - uses: dmarx/luria/actions/lint@1.21.1
         with:
-          pip-spec: luria==1.20.0
+          pip-spec: luria==1.21.1
       # Retired entries cited from briefs, skills and view templates fail
       # here; luria's own `retired-citations` is a warning that also counts
       # every citation of a Proposed entry (.github/scripts/retired_citations.py).
-      - run: pip install -q luria==1.20.0 && python .github/scripts/retired_citations.py
+      - run: pip install -q luria==1.21.1 && python .github/scripts/retired_citations.py
 
   collect:
     if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
@@ -166,7 +166,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: pip install luria==1.20.0
+      - run: pip install luria==1.21.1
       - run: |
           git config user.name  "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
