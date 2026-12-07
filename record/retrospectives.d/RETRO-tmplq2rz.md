@@ -163,7 +163,7 @@ on. In order:
    built on it. Each came from answering from a search hit or from memory
    instead of opening the entry.
 6. **Lint failures on promotion, which are the linter's to find.** Making
-   claims Active in #1001 and #1003 met `inverted_premise`,
+   claims Active in [#1001](https://github.com/dmarx/nucleation/issues/1001) and [#1003](https://github.com/dmarx/nucleation/issues/1003) met `inverted_premise`,
    `inverted_ground` and `answered_but_open`: an Active claim resting or
    grounding on Proposed entries, and an answer to a question left Open.
    Each cost a CI round. The draft of this retrospective counted that as a
@@ -184,7 +184,7 @@ Revised at the owner's response of 2026-12-07 (below). The draft's third
 recommendation is withdrawn.
 
 1. **When a rule is superseded, search for its wording under other
-   names**, in the decisions, skills and briefs (for ADR-104: "candidate
+   names**, in the decisions, skills and briefs (for [ADR-104](../decisions.d/ADR-104.md): "candidate
    member", "unless the owner adds", "gap fill"), and revise what carries
    it in the superseding pull request. A worker obeys whatever clause it
    meets.
@@ -198,10 +198,10 @@ recommendation is withdrawn.
 3. **When a view shows something unwanted, take it as a signal that the
    query may need refining.** The data may need changing instead, or
    both. Prefer fixing the view in its template when the view is the only
-   problem the item has. ADR-tmpwc5v5 v3 settles the case of `works` on
+   problem the item has. [ADR-tmpwc5v5](../decisions.d/ADR-tmpwc5v5.md) v3 settles the case of `works` on
    retired entries.
 4. **Open the entry before stating its voice, kind or membership.** A
-   search hit or a memory is a lead, not a finding (ADR-154 says this for
+   search hit or a memory is a lead, not a finding ([ADR-154](../decisions.d/ADR-154.md) says this for
    "not on the record"; it holds for every statement about an entry).
 5. **Say when a planned filing is dropped, and why, in the turn.** Whether
    the record should give upkeep a home (a LEAD that may advance an ADR,
