@@ -45,7 +45,6 @@ summary: >-
   boundaries; or the arrangement constrains without being a duty-bearer,
   and the obligation falls on the agents or roles that maintain it.
 ---
-<!-- inactive-ok-file: CLAIM-671 — filed from the exchange "About Plantation Paradise" (2026-11-12), Proposed -->
 
 # CASE-256: Member and non-member, same harm
 

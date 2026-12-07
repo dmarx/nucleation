@@ -55,7 +55,6 @@ summary: >-
   tmpt3it7 while a premise was Proposed; Active once the owner promoted it
   on 2026-12-07.
 ---
-<!-- inactive-ok-file: CLAIM-1604 — Proposed; the distinct achievements -->
 
 # CLAIM-tmp4sfuf: A healthy endorsement cycle can sustain injustice toward those outside it
 

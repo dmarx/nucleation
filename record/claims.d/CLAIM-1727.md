@@ -42,7 +42,7 @@ summary: >-
   intention and sovereignty. The wording is A's; adopting it is the
   owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1210 CLAIM-1212 CLAIM-1284 CLAIM-1326 CLAIM-671 TERM-174 — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- inactive-ok-file: CLAIM-1210 CLAIM-1212 CLAIM-1284 CLAIM-1326 TERM-174 — Proposed, Rejected or new; entries this filing cites as open -->
 
 # CLAIM-1727: Justified, recognized and effective claims on an organization are three sets that need not nest, and development can widen the first while the others stand still
 

@@ -56,7 +56,7 @@ summary: >-
   the exchange "Philosophical Discourse on Care Transfer"); adopting it is
   the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-713 CLAIM-690 CLAIM-1237 — Proposed; the premises, the claim A cited and a neighbour -->
+<!-- inactive-ok-file: CLAIM-713 CLAIM-1237 — Proposed; the premises, the claim A cited and a neighbour -->
 
 # CLAIM-1695: Conscientious externalization of a capability can undermine the one who makes it
 

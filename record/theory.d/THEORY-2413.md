@@ -42,7 +42,7 @@ summary: >-
   work sooner (the owner, 2026-12-02). The wording is the assistant's
   (Claude, in this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-690 CLAIM-728 LIT-2742 THEORY-1979 — the unread source and the entries not in force that the expected account is read against -->
+<!-- inactive-ok-file: CLAIM-728 LIT-2742 THEORY-1979 — the unread source and the entries not in force that the expected account is read against -->
 
 # THEORY-2413: Authority over people derives from control of assets
 

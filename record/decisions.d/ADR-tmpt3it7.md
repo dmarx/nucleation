@@ -25,7 +25,7 @@ summary: >-
   adoption. Rejected: keeping Proposed as the default for every filing not
   the owner's; filing everything Active and demoting on objection.
 ---
-<!-- inactive-ok-file: CLAIM-tmp4sfuf CLAIM-tmpxe8j8 CLAIM-tmpd5py8 CLAIM-tmpo2hqh CLAIM-tmpxttfc CLAIM-tmp0awtw CLAIM-1604 CLAIM-1631 CLAIM-671 CLAIM-690 — Proposed; the first application's entries filed Proposed, and the premises that kept them so -->
+<!-- inactive-ok-file: CLAIM-tmpo2hqh CLAIM-tmpxttfc CLAIM-tmp0awtw — Proposed; the first application's entries filed Proposed, and the premises that kept them so -->
 
 # ADR-tmpt3it7: File an entry Active when the filer holds it and its premises are in force; Proposed marks doubt
 

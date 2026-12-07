@@ -53,7 +53,7 @@ summary: >-
   Proposed under ADR-tmpt3it7 while a premise was Proposed; Active once the
   owner promoted it on 2026-12-07.
 ---
-<!-- inactive-ok-file: CLAIM-671 CLAIM-690 TERM-tmpt6ba3 CLAIM-722 — Proposed; the two halves' claims and the remedy term -->
+<!-- inactive-ok-file: TERM-tmpt6ba3 CLAIM-722 — Proposed; the two halves' claims and the remedy term -->
 
 # CLAIM-tmpd5py8: Dependence can raise an organization's responsibilities to its constituents while lowering their power to hold it to them
 

@@ -256,7 +256,6 @@ manner" (p. 13). Relation: **bears_on**.
 
 ## Note of 2026-11-17: a mechanism for the second branch, and a sharper question, from "Assess Depp Heard Abuse"
 <!-- inactive-ok-file: CLAIM-713 — Proposed or Open; filed from the first share of the same exchange (PR 510) and reconciled with this filing on 2026-11-18 -->
-<!-- inactive-ok-file: CLAIM-690 — filed from the exchange "Assess Depp Heard Abuse" on 2026-11-17, or Proposed -->
 
 The exchange "Assess Depp Heard Abuse" (2026-11-15) offers a mechanism for
 this question's second branch, where an organization's dependence on

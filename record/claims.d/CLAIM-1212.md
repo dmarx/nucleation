@@ -59,7 +59,7 @@ summary: >-
   Normativity'); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-1210 CLAIM-671 LIT-3259 CLAIM-1244 CLAIM-1279 TERM-123 — Proposed or Deferred; the owner's thesis, the held claims on exploited commitment, compensation and vulnerability, the question and the work filed with this, and the regulatory-surplus claim -->
+<!-- inactive-ok-file: CLAIM-1210 LIT-3259 CLAIM-1244 CLAIM-1279 TERM-123 — Proposed or Deferred; the owner's thesis, the held claims on exploited commitment, compensation and vulnerability, the question and the work filed with this, and the regulatory-surplus claim -->
 
 # CLAIM-1212: Reliance alone does not make something owed
 
