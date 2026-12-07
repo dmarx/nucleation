@@ -56,6 +56,12 @@ beside it.
    Rejected ARG's route), the reason is the `status_note`. It is written
    with the status and changed or cleared when the status changes. A
    status change that leaves a stale `status_note` is incomplete.
+   Awaiting the owner's adoption is not a reason: it is what Proposed
+   means. A Proposed entry whose only reason is that the owner has not
+   adopted it carries no `status_note` and no sentence anywhere saying so
+   (the owner, on this pull request: "if the only reason it's proposed is
+   because the owner hasn't adopted it, that doesn't even merit
+   restatement anywhere").
 3. **The voice line names the voice and stops.** "The wording is A's
    (ChatGPT, at A<n> of the exchange "…")." or "The wording is the
    assistant's (Claude, in this session)." Voice is not status (ADR-179);
@@ -80,6 +86,9 @@ restates its status is corrected when it is next revised. A sweep of the
 - **Keep the voice line whole and drop only the status reasons.** "Adopting
   it is the owner's call" is a statement about status. It is the line the
   1,836 files carry, and the one that goes stale when an entry is held.
+- **Give every Proposed entry a `status_note`**, "awaiting the owner",
+  where it has no other reason. Restates the status in another field; it
+  says nothing a reader of the status does not already know.
 - **Put the reason in a dated note instead of `status_note`.** A note is
   true about its day and is never cleared, so a reader cannot tell
   whether the reason still holds. `status_note` travels with the status.

@@ -78,7 +78,8 @@ Other workers write in the same tree at the same time.
     (Claude, in this session)."
   - Prose does not restate status (ADR-tmp9g6zh): no "adopting it is the
     owner's call", no "Proposed because". A Proposed entry's doubt, or the
-    premise holding it back, goes in `status_note:`.
+    premise holding it back, goes in `status_note:`; an entry with no
+    doubt beyond awaiting the owner carries no `status_note`.
 - **Relations**: `rests_on` / `complements` / `corroborates` point to CLAIMs
   only; `grounds` to THEORY/CASE/LIT; `bears_on`/`answers` to QUESTIONs; a
   QUESTION needs `line:`; a LEAD `advances` the question or claim it would
