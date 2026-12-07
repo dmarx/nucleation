@@ -1,7 +1,13 @@
 ---
-status: Proposed
+status: Active
 title: "Cite a rule by its code wherever it is relied on, so a search by code finds the reliance when the rule changes"
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Adopted at the owner's word of 2026-12-07, "adopt the six
+    working-practice ADRs".
 tags:
 - style
 - record

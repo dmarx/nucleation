@@ -1,7 +1,13 @@
 ---
-status: Proposed
+status: Active
 title: "When a rule is superseded, search the decisions, skills and briefs for its wording as well as its code, and revise what carries it"
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Adopted at the owner's word of 2026-12-07, "adopt the six
+    working-practice ADRs".
 tags:
 - record
 - mechanism

@@ -1,7 +1,13 @@
 ---
-status: Proposed
+status: Active
 title: "Say when a planned filing is dropped, and why, in the turn it is dropped"
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Adopted at the owner's word of 2026-12-07, "adopt the six
+    working-practice ADRs".
 tags:
 - mechanism
 date: '2026-12-07'

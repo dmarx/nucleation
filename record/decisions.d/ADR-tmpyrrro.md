@@ -1,7 +1,13 @@
 ---
-status: Proposed
+status: Active
 title: "An unwanted result in a view is a signal that its query may need refining; prefer fixing the template when the view is the item's only problem"
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Adopted at the owner's word of 2026-12-07, "adopt the six
+    working-practice ADRs".
 tags:
 - record
 - mechanism
