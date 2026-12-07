@@ -11,7 +11,7 @@ summary: >-
   They do not say its status, why it has it, or who may change it. The
   reason for a status, where one is owed, goes in `status_note:`, which is
   written and cleared with the status. The voice line becomes "The wording
-  is A's", without "adopting it is the owner's call". Amends ADR-179's
+  is A's", without "adopting it is the owner's call". Amends [ADR-179](ADR-179.md)'s
   clause that a Proposed entry's summary or body says why. The owner, on
   the retrospective of 2026-12-07: "Promoting an item shouldn't
   necessitate changing prose." Tagged style.
@@ -22,7 +22,7 @@ summary: >-
 
 ## Context
 
-The first promotion review under ADR-tmp0ao99 promoted 709 entries on
+The first promotion review under [ADR-tmp0ao99](ADR-tmp0ao99.md) promoted 709 entries on
 2026-12-07. Many of them still say, in their summaries, "adopting it is
 the owner's call", or give the reason they were Proposed ("Proposed: one
 benchmark…", "Proposed until its promote_when is met"). Four were
@@ -40,7 +40,7 @@ prose."
 The text is there because the rules ask for it. The read-and-file skill
 (steps 9 and 9a), the synthesis-review skill and the briefs
 `exchange-filing` and `expected-readings` all end a filing's summary with
-"adopting it is the owner's call". ADR-179 says a Proposed entry's
+"adopting it is the owner's call". [ADR-179](ADR-179.md) says a Proposed entry's
 "summary or body says which: what the doubt is, or which premise holds it
 back". Every status-bearing scheme already has a field for that:
 `status_note:`, which luria reads as the note to the status and renders
@@ -52,7 +52,7 @@ beside it.
    it holds, what it rests on and whose wording it is. They do not say the
    entry's status, why it has that status, or who may change it.
 2. **The reason for a status goes in `status_note:`.** Where a status owes
-   a reason (ADR-179's doubt or holding premise, a Deferred LIT's copy, a
+   a reason ([ADR-179](ADR-179.md)'s doubt or holding premise, a Deferred LIT's copy, a
    Rejected ARG's route), the reason is the `status_note`. It is written
    with the status and changed or cleared when the status changes. A
    status change that leaves a stale `status_note` is incomplete.
@@ -64,14 +64,14 @@ beside it.
    restatement anywhere").
 3. **The voice line names the voice and stops.** "The wording is A's
    (ChatGPT, at A<n> of the exchange "…")." or "The wording is the
-   assistant's (Claude, in this session)." Voice is not status (ADR-179);
+   assistant's (Claude, in this session)." Voice is not status ([ADR-179](ADR-179.md));
    that the owner may adopt or demote an entry is what status means, and
    it needs no sentence in every entry.
 4. **Dated notes are exempt.** A "Note of DATE" section is true about its
    day and may say what the entry's status was then. A history entry says
    what changed, statuses included.
 
-On adoption, ADR-179's clause "Its summary or body says which" reads "Its
+On adoption, [ADR-179](ADR-179.md)'s clause "Its summary or body says which" reads "Its
 `status_note` says which".
 
 Existing prose is not swept by this decision. An entry whose summary
@@ -104,6 +104,6 @@ The first application is this pull request:
   adoption clause, and puts a Proposed entry's reason in `status_note`;
 - the brief `expected-readings` (v-next) does the same.
 
-ADR-179 is amended on adoption, as above. Linting for the phrase is
+[ADR-179](ADR-179.md) is amended on adoption, as above. Linting for the phrase is
 possible later, once existing prose has been corrected or swept; until
 then it would only count the backlog.
