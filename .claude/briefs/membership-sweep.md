@@ -1,6 +1,6 @@
 ---
 name: membership-sweep
-version: 3
+version: 4
 status: current
 purpose: >-
   Apply ADR-tmpwc5v5 (a citation is membership) to one work: find every
@@ -67,6 +67,15 @@ revised 2026-12-07). Read the passage in context. Make the entry named in its
 passage draws on something only the superseded entry holds. A passage that
 names a superseded entry only to record its supersession does not use it.
 List each such citation in the report, so the manuscript can be repointed.
+
+**A citation of a Rejected entry passes to an entry that holds its finding**
+(ADR-tmpwc5v5 as revised 2026-12-07). A manuscript that cites a Rejected
+argument or claim, as an example or for its rejection, draws on what the
+rejection found. Find the in-force CLAIM or CASE that states it (ADR-136
+often filed one; the Rejected entry's summary names it). If one exists, make
+it the member. If none does, do not file one yourself: list the citation in
+the report as "needs a holder", with what the passage draws on, for the
+lead to file. Leave the Rejected entry out of the work either way.
 
 **A claim filed for the manuscript is a member** like any other: a gap
 fill, a join, a counter. An older decision or skill clause that kept gap
@@ -138,6 +147,8 @@ as manuscript text.
 ## Changes
 
 - v1: first version.
+- v4: a citation of a Rejected entry passes to an in-force entry that
+  holds its finding, at the owner's word of 2026-12-07.
 - v3: a citation of a Superseded entry passes to its successor, after the
   run of 2026-12-07 made CLAIM-1219 a member again on a passage that only
   recorded its supersession.

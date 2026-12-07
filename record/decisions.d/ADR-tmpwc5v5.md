@@ -1,7 +1,7 @@
 ---
 status: Proposed
 title: 'A citation is membership: an entry a manuscript cites is a member of its work unless reading shows the citation mispaired'
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-12-07'
@@ -11,6 +11,17 @@ history:
     entry passes to its successor, which is the member; the superseded
     entry stays a member only where the passage draws on what the
     successor does not hold. First applied to CLAIM-1219, which the governance-of-becoming sweep had made a member again, and, on re-reading at the owner's request, to the eight other Superseded members, CLAIM-072, CLAIM-066, CLAIM-069, CLAIM-115, CLAIM-278, CLAIM-427, CLAIM-190 and CLAIM-1302, each of whose successors held what its citing passage drew on and was already a member.
+- version: 3
+  date: '2026-12-07'
+  note: >-
+    At the owner's word of 2026-12-07: a citation of a Rejected entry, as
+    an example or for its rejection, passes to an in-force CASE or CLAIM
+    that holds what the passage draws on, whose body cites the retired
+    entry with acknowledgement and full context; the manuscript is
+    repointed to it. First applied to ARG-125 in
+    from-obstruction-to-reorganization, whose finding CLAIM-819 already
+    held under ADR-136: CLAIM-819 is made Active and the member, and
+    ARG-125 leaves the work.
 tags:
 - record
 date: '2026-12-06'
@@ -91,6 +102,23 @@ for its burden rule without arguing it rests on that claim more, not less.
   not hold. A passage that names a superseded entry only to say it was
   superseded does not use it. Where the manuscript should cite the
   successor, the curation entry says so.
+- **A citation of a Rejected entry, as an example or for its rejection,
+  passes to an entry that holds what the passage draws on** (added
+  2026-12-07, at the owner's word: "where a manuscript is citing a retired
+  item as an example like this, that should probably trigger filing a new
+  CASE or CLAIM which we can then make active, and in the body of that claim
+  the prose can cite the retired item with an acknowledgement and providing
+  full context"). A manuscript that cites a Rejected argument or claim is
+  drawing on what the rejection found, or on the failed route as an example.
+  That finding gets an in-force entry: a CLAIM or CASE filed Active
+  (ADR-tmpt3it7), or the held one that already states it, as ADR-136
+  already requires of a finding other entries build on. That entry is the
+  member. Its body cites the retired entry, acknowledges it, and gives the
+  full context: whose route it was, why it failed, and where the
+  conclusion's own standing lives. The manuscript is repointed to cite it.
+  The retired entry leaves the work, with a dated note. It stays a member
+  only where the passage draws on the failed route itself and nothing an
+  in-force entry could hold.
 - **Reading still happens.** Every cited entry is read against its passage,
   to catch mispairings and to give each member its section. A cited entry
   whose use the passage does not show is a member, marked in the decision's
