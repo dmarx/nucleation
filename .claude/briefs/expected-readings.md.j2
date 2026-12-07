@@ -2,7 +2,7 @@
 {#- .claude/briefs/expected-readings.md.j2: the brief's template, rendered with its standing instructions into docs/briefs/expected-readings.md (ADR-tmp8hac8) -#}
 ---
 name: expected-readings
-version: 3
+version: 4
 status: current
 purpose: >-
   File, from the assistant's prior knowledge and without reading, the accounts (THEORY) the record expects to draw from registered but unread works, and the few claims, cases or questions those accounts would prompt, marked throughout as expected and unverified.
@@ -99,10 +99,12 @@ Model it on THEORY-2312:
   expects to draw from the work, attributed at the owner's direction of
   {DIRECTION's date} ({DIRECTION}). It is stated from the assistant's prior
   knowledge of the work. The work is unread, so the statement is
-  unverified until read, and the record may build on it meanwhile: a claim
-  resting on it carries its Proposed standing, and is a reason to read the
-  work sooner (the owner, 2026-12-02). The wording is the assistant's
-  (Claude, in this session); adopting it is the owner's call."
+  unverified until read, and the record may build on it meanwhile; a claim
+  resting on it is a reason to read the work sooner (the owner,
+  2026-12-02). The wording is the assistant's
+  (Claude, in this session)." The reason it is Proposed (unread, filed
+  from prior knowledge) goes in `status_note:`, not the summary
+  (ADR-tmp9g6zh).
 - Body: `# CODE: title`, a bibliographic line, `## The account, as
   expected` (a short paragraph, ending "This is the account the record
   expects to find. It is not quoted from the work, which is unread."),
@@ -122,7 +124,7 @@ work reports (CASE, `standing: documented`, `kind: reported-study` or
 `specimen`, `reported_in` the THEORY; mark it as known from the literature,
 unread), or a question it opens. The voice is the assistant's ("The
 wording is the assistant's (Claude, in this session), from its prior
-knowledge of <work>; adopting it is the owner's call."). **Build on the
+knowledge of <work>."). **Build on the
 readings**: where a new claim of the filing (`{ENTRIES}`) rests on what
 the expected account holds, say so, and the lead adds the THEORY to that
 claim's `grounds`; an expected reading is a dependency like any Proposed
@@ -149,6 +151,7 @@ of, then `FILES`.
 
 ## Changes
 
+- v4: the voice line drops "adopting it is the owner's call", and the reason for Proposed goes in `status_note:` (ADR-tmp9g6zh).
 - v3 (2026-12-02): each worker keeps its scripts in its own folder. After
   the run for the alignment manuscript's works.
 
