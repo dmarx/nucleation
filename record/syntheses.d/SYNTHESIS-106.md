@@ -66,7 +66,7 @@ summary: >-
   join and three claims around it. It maps the components and adds
   nothing. Filed at the owner's request of 2026-11-19.
 ---
-<!-- inactive-ok-file: ARG-120 ARG-121 CASE-295 CLAIM-478 CLAIM-755 CLAIM-756 — Proposed; cited in this filing of 2026-11-19 -->
+<!-- inactive-ok-file: ARG-120 ARG-121 CASE-295 CLAIM-755 CLAIM-756 — Proposed; cited in this filing of 2026-11-19 -->
 
 # SYNTHESIS-106: Stored work can expand capability under budgets
 

@@ -55,7 +55,6 @@ summary: >-
   institutional and oncological examples, not shown.
 ---
 <!-- inactive-ok-file: CLAIM-780 CLAIM-770 CLAIM-781 — Proposed; filed in the contribution of 2026-11-20 on hierarchy and hyperbolicity -->
-<!-- inactive-ok-file: CLAIM-478 — Proposed; the claim it is prior art for, cited as open -->
 
 # THEORY-1558: Hierarchy levels vanish when their rates converge
 

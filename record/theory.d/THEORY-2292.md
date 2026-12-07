@@ -38,7 +38,6 @@ summary: >-
   [CLAIM-526](../claims.d/CLAIM-526.md), as notes only. Proposed until the reading of the debate is
   confirmed by another survey.
 ---
-<!-- inactive-ok-file: CLAIM-478 — Proposed; a claim the reading bears on -->
 
 # THEORY-2292: Slaving principle alone is only descriptive
 

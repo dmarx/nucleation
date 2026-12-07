@@ -113,7 +113,6 @@ summary: >-
   Searle's status functions ([LIT-482](../literature.d/LIT-482.md)) are
   the nearer held prior art, and "moderate OSR" is the wrong name for it.
 ---
-<!-- inactive-ok-file: CLAIM-477 — Proposed; the general frame this claim is a domain case of, cited as open -->
 <!-- inactive-ok-file: CLAIM-224 CLAIM-221 — Proposed; the open objections the version 2 restatement answers in part, cited in the history -->
 <!-- inactive-ok-file: CLAIM-004 — Proposed; the claims this one rests on, sits beside or leaves unrevised, cited as open, not settled -->
 <!-- inactive-ok-file: CLAIM-115 — Superseded by CLAIM-220; cited as it stood, not as what the record now holds -->

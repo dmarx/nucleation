@@ -60,7 +60,6 @@ summary: >-
   session); adopting it is the owner's call.
 ---
 <!-- inactive-ok-file: CLAIM-1094 CLAIM-1105 CLAIM-1037 — new; the symmetry rulings and the alternative filed with this claim for LEAD-195 -->
-<!-- inactive-ok-file: CLAIM-477 — Proposed; the frame whose definition is at issue -->
 
 # CLAIM-1161: Possibility facts are not a second defeater
 

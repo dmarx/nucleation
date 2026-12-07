@@ -70,7 +70,7 @@ works:
 - organizational-origins-of-misalignment
 ---
 
-<!-- inactive-ok-file: CLAIM-184 CLAIM-423 CLAIM-478 CLAIM-758 TERM-167 — Proposed; cited in this filing of 2026-11-22 (second share) -->
+<!-- inactive-ok-file: CLAIM-184 CLAIM-423 CLAIM-758 TERM-167 — Proposed; cited in this filing of 2026-11-22 (second share) -->
 
 # CLAIM-1104: Revisable constraints matched to demand timescales
 

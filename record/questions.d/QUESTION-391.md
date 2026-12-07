@@ -30,7 +30,6 @@ summary: >-
 ---
 <!-- inactive-ok-file: THEORY-2291 — Proposed; readings of LEAD-094's batch, 2026-11-22 -->
 <!-- inactive-ok-file: THEORY-2276 CLAIM-1058 CLAIM-1088 — Proposed; the reading of Ott and Antonsen 2009 and the verdict filed from it, 2026-11-22 -->
-<!-- inactive-ok-file: CLAIM-478 — Proposed; the record's claim on scale separation, cited as the held time-scale form -->
 <!-- inactive-ok-file: QUESTION-287 — Answered; cited as the part of the question the record has settled -->
 <!-- inactive-ok-file: THEORY-1399 — Proposed; the readings' accounts, cited as filed, nothing here rests on their being settled -->
 <!-- inactive-ok-file: CASE-207 — Proposed or new; the resource-bounded realizability readings of 2026-11-05, cited as open -->

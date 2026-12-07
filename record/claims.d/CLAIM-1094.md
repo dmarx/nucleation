@@ -65,7 +65,7 @@ summary: >-
   session); adopting it is the owner's call.
 ---
 <!-- inactive-ok-file: CLAIM-1105 CLAIM-1161 CLAIM-1037 — new; the alternatives and the possibility-fact rulings filed with this claim for LEAD-195 -->
-<!-- inactive-ok-file: CLAIM-477 CLAIM-478 CLAIM-134 — Proposed; the frame whose definition is at issue, the rate-difference claim's ruling on conservation, and the Wigner discussion -->
+<!-- inactive-ok-file: CLAIM-134 — Proposed; the frame whose definition is at issue, the rate-difference claim's ruling on conservation, and the Wigner discussion -->
 
 # CLAIM-1094: Fundamental symmetries are maintained by nothing
 

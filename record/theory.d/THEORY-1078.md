@@ -43,7 +43,6 @@ summary: >-
 bears_on:
 - QUESTION-450
 ---
-<!-- inactive-ok-file: CLAIM-477 — Proposed; the frame whose notion of a realized constraint this bears on, cited as open -->
 
 # THEORY-1078: Possibility needs no actual constructor
 

@@ -53,7 +53,7 @@ summary: >-
 bears_on:
 - QUESTION-391
 ---
-<!-- inactive-ok-file: CLAIM-478 CASE-204 — Proposed; the entries filed beside it, cited as filed, nothing here rests on their being settled -->
+<!-- inactive-ok-file: CASE-204 — Proposed; the entries filed beside it, cited as filed, nothing here rests on their being settled -->
 
 # CASE-207: The square twist
 

@@ -89,7 +89,7 @@ summary: >-
 <!-- inactive-ok-file: CLAIM-611 — filed from the same exchange, Proposed; restored from this entry, which it supersedes -->
 <!-- inactive-ok-file: CLAIM-612 CLAIM-623 CLAIM-616 CLAIM-618 CASE-225 CASE-231 CASE-224 — filed from the same exchange, Proposed; components and restored owner contributions -->
 <!-- inactive-ok-file: SYNTHESIS-001 — filed from the same exchange, Superseded by CLAIM-615; the later thesis that rested on this one -->
-<!-- inactive-ok-file: CLAIM-478 CLAIM-576 — Proposed; components, cited with their standing -->
+<!-- inactive-ok-file: CLAIM-576 — Proposed; components, cited with their standing -->
 
 # SYNTHESIS-003: What persists is the organization, not repertoire
 

@@ -1,6 +1,6 @@
 ---
 number: 477
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmpmand1
 title: 'Relata are to relations as realizations to specs'
@@ -10,7 +10,7 @@ statement: >-
   entities and relations it can enter, and those constraints are themselves
   realized and maintained by something, so neither relata nor relations, nor
   specifications nor realizations, are prior without qualification
-version: 3
+version: 4
 history:
 - version: 2
   date: '2026-10-29'
@@ -34,6 +34,12 @@ history:
     model classes fix each other, over a fixed signature), and
     attributes the quoted words to A9. Edges, status and warrant
     unchanged.
+- version: 4
+  date: '2026-12-07'
+  note: >-
+    Promoted to Active with CLAIM-478, which rests on it, at the owner's
+    word of 2026-12-07 adopting CLAIM-478, under ADR-tmpt3it7: the owner's
+    claim, with its premise CLAIM-405 Active.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -58,7 +64,7 @@ line:
 - pragmatic-transport
 works:
 - organizational-origins-of-misalignment
-answers:
+bears_on:
 - QUESTION-284
 grounds:
 - LIT-582
@@ -85,7 +91,7 @@ summary: >-
   It is not a structural realism that eliminates relata, and satisfying a
   specification is not being produced by it.
 ---
-<!-- inactive-ok-file: CLAIM-478 CLAIM-137 LIT-1019 LIT-1632 — claims the note connects (Proposed) and works unread here (Unavailable or Deferred) -->
+<!-- inactive-ok-file: CLAIM-137 LIT-1019 LIT-1632 — claims the note connects (Proposed) and works unread here (Unavailable or Deferred) -->
 <!-- inactive-ok-file: THEORY-1086 — Proposed; Jaksland's conditional, cited as open -->
 <!-- inactive-ok-file: CLAIM-136 CLAIM-151 — Proposed; the domain cases, neighbours and objection this frame sits beside, cited as open -->
 <!-- inactive-ok-file: CLAIM-1094 CLAIM-1105 CLAIM-1161 CLAIM-1037 — new; LEAD-195's rulings on symmetries, conservation laws and possibility facts, 2026-11-22 -->
@@ -520,3 +526,15 @@ universality as an established conclusion." Its three relations of a
 specification to an entity (classifying, constituting, producing) are
 filed as [DISTINCTION-013](../distinctions.d/DISTINCTION-013.md), with this claim as the constitutive side.
 No change to the claim.
+
+## Note of 2026-12-07: bears on [QUESTION-284](../questions.d/QUESTION-284.md), does not answer it
+
+Made Active with [CLAIM-478](CLAIM-478.md), this claim met the lint's rule that an Open
+question with an Active answer is Answered or split ([ADR-049](../decisions.d/ADR-049.md)). It answers
+[QUESTION-284](../questions.d/QUESTION-284.md) "in general and only in part", as the question's summary says:
+it holds that constraints partly constitute what an entity is, and gives no
+criterion for when, which is what the question asks for. Its relation is
+changed from `answers` to `bears_on`, as the question's other partial
+contributors have it, and the question stays Open. At the owner's question
+of 2026-12-07 whether [QUESTION-284](../questions.d/QUESTION-284.md) is satisfactorily answered. The note is
+the assistant's (Claude, in this session).

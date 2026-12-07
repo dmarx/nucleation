@@ -51,7 +51,7 @@ summary: >-
   Summaries"); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-1355 CLAIM-1530 CLAIM-478 CLAIM-705 — Proposed; the instances it generalizes and the timescale claim -->
+<!-- inactive-ok-file: CLAIM-1355 CLAIM-1530 CLAIM-705 — Proposed; the instances it generalizes and the timescale claim -->
 
 # CLAIM-1651: Misalignment can be the uneven development of an organization's functions, none of them defective
 

@@ -40,7 +40,7 @@ summary: >-
 corroborates:
 - CLAIM-477
 ---
-<!-- inactive-ok-file: CLAIM-136 CLAIM-477 — Proposed; neighbours cited as open -->
+<!-- inactive-ok-file: CLAIM-136 — Proposed; neighbours cited as open -->
 
 # THEORY-1068: RQM's relata precede the relations
 

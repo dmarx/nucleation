@@ -43,7 +43,6 @@ summary: >-
 corroborates:
 - CLAIM-478
 ---
-<!-- inactive-ok-file: CLAIM-478 — Proposed; the claim this reading corroborates, nothing here rests on it -->
 <!-- inactive-ok-file: NOTE-1536 — Proposed, Open, Deferred, Unfetched, Unavailable or new; cited as open -->
 <!-- inactive-ok-file: LIT-720 — Unavailable; the earlier Scheffer paper, cited as context -->
 
