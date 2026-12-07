@@ -27,6 +27,8 @@ tags:
 date: '2026-11-21'
 line:
 - learned-structure
+works:
+- from-obstruction-to-reorganization
 bears_on:
 - QUESTION-363
 summary: >-

@@ -66,6 +66,7 @@ line:
 - distributed-agency
 works:
 - governance-of-becoming
+- from-obstruction-to-reorganization
 uses:
 - TERM-077
 - TERM-078

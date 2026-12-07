@@ -29,6 +29,8 @@ tags:
 date: '2026-11-21'
 line:
 - formal-apparatus
+works:
+- from-obstruction-to-reorganization
 summary: >-
   A correction to A15 §2 of the exchange "Rich Get Richer Power Laws",
   and the gap it leaves. A illustrates a memory–noise tradeoff with

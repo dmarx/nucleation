@@ -28,6 +28,8 @@ date: '2026-11-20'
 line:
 - formal-apparatus
 - nucleating-argument
+works:
+- from-obstruction-to-reorganization
 rests_on:
 - CLAIM-635
 - CLAIM-270

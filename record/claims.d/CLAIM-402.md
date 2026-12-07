@@ -76,6 +76,7 @@ line:
 works:
 - hyperarticles
 - governance-of-becoming
+- from-obstruction-to-reorganization
 rests_on:
 - CLAIM-342
 grounds:

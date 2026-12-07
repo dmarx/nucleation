@@ -71,6 +71,7 @@ line:
 - record-as-apparatus
 works:
 - governance-of-becoming
+- from-obstruction-to-reorganization
 summary: >-
   The owner asked at U2 how stabilization relates to the record's account
   of contraction, and at U5 whether they are one phenomenon, one

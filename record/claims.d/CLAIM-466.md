@@ -95,6 +95,7 @@ works:
 - hyperarticles
 - atlas
 - governance-of-becoming
+- from-obstruction-to-reorganization
 ---
 <!-- inactive-ok-file: CLAIM-1544 — not in force; named in the line-hygiene history note as relation targets -->
 <!-- inactive-ok-file: CLAIM-758 THEORY-1353 — Proposed; cited in this filing of 2026-11-19 -->

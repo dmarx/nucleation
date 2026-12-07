@@ -34,6 +34,8 @@ date: '2026-10-15'
 line:
 - formal-apparatus
 - distributed-agency
+works:
+- from-obstruction-to-reorganization
 objects_to:
 - CLAIM-310
 grounds:

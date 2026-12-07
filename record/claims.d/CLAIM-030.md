@@ -49,6 +49,8 @@ tags:
 - agency
 date: '2026-10-04'
 line: distributed-agency
+works:
+- from-obstruction-to-reorganization
 grounds:
 - CASE-138
 - THEORY-725

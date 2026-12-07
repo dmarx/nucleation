@@ -97,6 +97,7 @@ bears_on:
 works:
 - governance-of-possibility
 - governance-of-becoming
+- from-obstruction-to-reorganization
 ---
 
 # CLAIM-421: Ceased enactment need not lose a perspective

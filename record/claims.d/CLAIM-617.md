@@ -59,6 +59,7 @@ works:
 - governance-of-possibility
 - political-economy-of-alignment
 - organizational-origins-of-misalignment
+- from-obstruction-to-reorganization
 ---
 <!-- inactive-ok-file: CLAIM-426 — Proposed; the reflexive mechanism this claim combines -->
 <!-- inactive-ok-file: ARG-067 — Proposed; the argument from the study to this claim, cited as open -->

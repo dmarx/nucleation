@@ -126,6 +126,7 @@ works:
 - organization-of-perspective
 - character-that-changed-parties
 - governance-of-becoming
+- from-obstruction-to-reorganization
 uses:
 - TERM-100
 - TERM-084

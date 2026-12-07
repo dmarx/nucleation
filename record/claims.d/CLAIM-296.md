@@ -57,6 +57,8 @@ date: '2026-10-15'
 line:
 - distributed-agency
 - readiness
+works:
+- from-obstruction-to-reorganization
 uses:
 - TERM-055
 grounds:

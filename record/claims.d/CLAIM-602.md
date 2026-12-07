@@ -120,6 +120,7 @@ summary: >-
 works:
 - governance-of-possibility
 - governance-of-becoming
+- from-obstruction-to-reorganization
 ---
 
 # CLAIM-602: Supplied work erodes learned capacity

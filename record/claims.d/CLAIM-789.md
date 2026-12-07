@@ -41,6 +41,8 @@ line:
 - records-of-inquiry
 - nucleating-argument
 - record-as-apparatus
+works:
+- from-obstruction-to-reorganization
 objects_to:
 - CLAIM-772
 rests_on:

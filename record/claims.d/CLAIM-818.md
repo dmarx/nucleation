@@ -30,6 +30,8 @@ date: '2026-11-21'
 line:
 - learned-structure
 - formal-apparatus
+works:
+- from-obstruction-to-reorganization
 bears_on:
 - QUESTION-515
 complements:

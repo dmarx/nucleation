@@ -30,6 +30,8 @@ date: '2026-11-21'
 line:
 - will-organization
 - distributed-agency
+works:
+- from-obstruction-to-reorganization
 grounds:
 - THEORY-2147
 rests_on:

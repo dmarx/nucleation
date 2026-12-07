@@ -104,6 +104,7 @@ summary: >-
 works:
 - governance-of-possibility
 - governance-of-becoming
+- from-obstruction-to-reorganization
 ---
 <!-- inactive-ok-file: TERM-122 — filed from the exchange "Analyze technological civilization trap" (2026-11-13), Proposed -->
 <!-- inactive-ok-file: NOTE-1793 — Skimmed; the reading filed from the same exchange -->

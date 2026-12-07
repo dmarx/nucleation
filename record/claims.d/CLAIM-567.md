@@ -69,6 +69,7 @@ works:
 - governance-of-possibility
 - cost-structure-of-possibility
 - governance-of-becoming
+- from-obstruction-to-reorganization
 rests_on:
 - CLAIM-571
 complements:

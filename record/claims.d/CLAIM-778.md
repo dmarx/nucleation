@@ -57,6 +57,8 @@ date: '2026-11-20'
 line:
 - nucleating-argument
 - record-as-apparatus
+works:
+- from-obstruction-to-reorganization
 summary: >-
   The owner's framing, at U1 of the session of 2026-11-20: "narrowing
   degrees of freedom by adding constraints and thereby developing an

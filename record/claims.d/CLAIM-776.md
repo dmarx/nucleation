@@ -27,6 +27,8 @@ tags:
 date: '2026-11-20'
 line:
 - nucleating-argument
+works:
+- from-obstruction-to-reorganization
 rests_on:
 - CLAIM-773
 - CLAIM-180

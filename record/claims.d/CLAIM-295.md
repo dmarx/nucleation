@@ -51,6 +51,7 @@ line:
 - records-of-inquiry
 works:
 - cost-structure-of-possibility
+- from-obstruction-to-reorganization
 rests_on:
 - CLAIM-294
 - CLAIM-300

@@ -52,6 +52,7 @@ line:
 - formal-apparatus
 works:
 - governance-of-becoming
+- from-obstruction-to-reorganization
 rests_on:
 - CLAIM-107
 - CLAIM-270

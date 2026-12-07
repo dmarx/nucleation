@@ -44,6 +44,7 @@ line:
 - formal-apparatus
 works:
 - governance-of-becoming
+- from-obstruction-to-reorganization
 uses:
 - TERM-117
 bears_on:

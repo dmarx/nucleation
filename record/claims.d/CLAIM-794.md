@@ -35,6 +35,7 @@ line:
 - learning-and-inquiry
 works:
 - governance-of-becoming
+- from-obstruction-to-reorganization
 rests_on:
 - CLAIM-419
 - CLAIM-475

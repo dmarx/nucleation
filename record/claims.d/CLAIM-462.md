@@ -108,6 +108,7 @@ works:
 - governance-of-possibility
 - capability-restraint-relational-freedom
 - governance-of-becoming
+- from-obstruction-to-reorganization
 rests_on:
 - CLAIM-422
 - CLAIM-099

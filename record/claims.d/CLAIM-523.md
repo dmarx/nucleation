@@ -130,6 +130,7 @@ works:
 - political-economy-of-alignment
 - organizational-origins-of-misalignment
 - hyperarticles
+- from-obstruction-to-reorganization
 uses:
 - TERM-064
 - TERM-023

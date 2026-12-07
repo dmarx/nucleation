@@ -80,6 +80,7 @@ works:
 - cost-structure-of-possibility
 - atlas
 - governance-of-becoming
+- from-obstruction-to-reorganization
 complements:
 - CLAIM-354
 - CLAIM-567

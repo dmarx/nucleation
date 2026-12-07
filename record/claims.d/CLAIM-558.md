@@ -116,6 +116,7 @@ bears_on:
 - QUESTION-433
 works:
 - governance-of-possibility
+- from-obstruction-to-reorganization
 ---
 <!-- inactive-ok-file: CASE-314 THEORY-2211 ARG-201 — new; filed for LEAD-124 on 2026-11-22 -->
 
