@@ -79,7 +79,7 @@ change with the horizon. [LEAD-225](../leads.d/LEAD-225.md) would test it.
 
 ## Note of 2026-11-23: defeated as worded
 
-The owner's objection [CLAIM-1172](CLAIM-1172.md), read by the assistant in CLAIM-1168, defeats this claim as worded: a predator–prey oscillation is a
+The owner's objection [CLAIM-1172](CLAIM-1172.md), read by the assistant in [CLAIM-1168](CLAIM-1168.md), defeats this claim as worded: a predator–prey oscillation is a
 whole-level slow variable an ecosystem's members read, condition on and
 regenerate, so [CLAIM-327](CLAIM-327.md)'s criterion does not separate a pseudo-self from an
 ecosystem. Two alternatives follow: [CLAIM-1126](CLAIM-1126.md) narrows the criterion to

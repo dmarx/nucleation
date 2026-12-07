@@ -72,7 +72,7 @@ It corroborates [CLAIM-1630](../claims.d/CLAIM-1630.md) (the institutional turn 
 in alignment research): independently of the three works that claim names,
 and in 2020, it puts the many-party delegation, the setting of institutions
 rather than of one model and one user, at the centre of safety research. It
-is evidence toward [CLAIM-1601](../claims.d/CLAIM-1601.md)'s first defeater, to be weighed in LEAD-343's survey: if the survey finds that multi-multi work stayed a
+is evidence toward [CLAIM-1601](../claims.d/CLAIM-1601.md)'s first defeater, to be weighed in [LEAD-343](../leads.d/LEAD-343.md)'s survey: if the survey finds that multi-multi work stayed a
 direction rather than a body of results, the charge of myopia narrows as
 [CLAIM-1630](../claims.d/CLAIM-1630.md) says, to integration.
 

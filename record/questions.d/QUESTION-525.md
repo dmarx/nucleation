@@ -69,6 +69,6 @@ states such a model.
 
 ## Note of 2026-11-23: the manuscript governance-of-possibility
 
-Restatement and a partial answer. A48 §12 of the owner's manuscript (ADR-144) restates this question's contrast of mechanism against
+Restatement and a partial answer. A48 §12 of the owner's manuscript ([ADR-144](../decisions.d/ADR-144.md)) restates this question's contrast of mechanism against
 compensation, and answers part of it: conserve a capability and its
 conditions of reproduction, not its occupant ([CLAIM-1198](../claims.d/CLAIM-1198.md)).

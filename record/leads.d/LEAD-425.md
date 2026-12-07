@@ -19,7 +19,7 @@ advances:
 - CLAIM-1928
 summary: >-
   A35 §VI.1 and §IX of the exchange "Contemporary Advertising Ecosystem"
-  (ChatGPT, 2026-12-06): the test of intention interception, CLAIM-1928, and of A's proposed "protected navigational queries". The
+  (ChatGPT, 2026-12-06): the test of intention interception, [CLAIM-1928](../claims.d/CLAIM-1928.md), and of A's proposed "protected navigational queries". The
   wording is A's (ChatGPT, at A35 of the exchange "Contemporary
   Advertising Ecosystem"); adopting it is the owner's call.
 ---

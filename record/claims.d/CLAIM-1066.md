@@ -101,7 +101,7 @@ slowness and not controllability, the claim fails.
 
 ## Note of 2026-11-23: the manuscript governance-of-possibility
 
-Restatement. The central formulation of the owner's manuscript (ADR-144, A48 §15), "adaptive governance as the maintained viability of a
+Restatement. The central formulation of the owner's manuscript ([ADR-144](../decisions.d/ADR-144.md), A48 §15), "adaptive governance as the maintained viability of a
 demand-appropriate temporal response repertoire", restates this claim with
 [CLAIM-1070](CLAIM-1070.md) and [TERM-167](../terms.d/TERM-167.md)'s second-order kernel,
 adding only "justified" demands. Audited ([ADR-075](../decisions.d/ADR-075.md)): no separating case,

@@ -64,7 +64,7 @@ neighbouring field: a discourse that defines its target over a model's
 inputs and outputs has framed away the system in which the target is met or
 missed. The framing and ripple-effect traps are the outline's point that an
 aligned model and an aligned organization are distinct achievements
-([CLAIM-1390](../claims.d/CLAIM-1390.md), Chapter 16 step 2), and the portability trap is kin to CLAIM-1636's model alignment as a service whose use depends on the
+([CLAIM-1390](../claims.d/CLAIM-1390.md), Chapter 16 step 2), and the portability trap is kin to [CLAIM-1636](../claims.d/CLAIM-1636.md)'s model alignment as a service whose use depends on the
 organization consuming it. It is not evidence for [CLAIM-1664](../claims.d/CLAIM-1664.md)'s first
 clause, that the problem precedes AI.
 

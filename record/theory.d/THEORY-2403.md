@@ -70,7 +70,7 @@ work, which is unread.
 It corroborates the first clause of [CLAIM-1664](../claims.d/CLAIM-1664.md) (so-called alignment is
 an organizational problem that precedes AI): the account independently
 places AI misalignment within a problem human institutions already pose and
-already partly solve. This is the relation the outline's F68 note on CLAIM-1664 named as a candidate once the work is read; the owner's direction
+already partly solve. This is the relation the outline's F68 note on [CLAIM-1664](../claims.d/CLAIM-1664.md) named as a candidate once the work is read; the owner's direction
 of 2026-12-02 and [ADR-167](../decisions.d/ADR-167.md) let it be written now, at the account's
 Proposed standing. It does not reach the thesis's second clause, that a
 discourse locating alignment in a model's fidelity has misframed the

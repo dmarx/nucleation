@@ -66,7 +66,7 @@ work, which is unread.
 
 It is the interlocutor of [CLAIM-1641](../claims.d/CLAIM-1641.md) (a corrigible model does not make a
 correctable organization), at the outline's Chapter 16 step 2: the off-
-switch game gives a model a reason to cooperate with correction, and CLAIM-1641 grants that and argues that correction also needs the inadequacy
+switch game gives a model a reason to cooperate with correction, and [CLAIM-1641](../claims.d/CLAIM-1641.md) grants that and argues that correction also needs the inadequacy
 recognized, the change authorized and the intervention available,
 [CLAIM-523](../claims.d/CLAIM-523.md)'s three achievements, none of which the game models. The game
 takes the human with the switch as given; it has no account of who holds the

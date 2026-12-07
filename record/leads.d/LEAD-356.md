@@ -29,7 +29,7 @@ summary: >-
   learning the owner pasted on 2026-12-04: "It may be possible to train or
   evaluate reasoning models on whether they can anticipate the
   developmental value of generating an intermediate thinking span." Held
-  to the across-problem scope that Russell and Wefald defer (THEORY-2432), since within one problem their value of computation already
+  to the across-problem scope that Russell and Wefald defer ([THEORY-2432](../theory.d/THEORY-2432.md)), since within one problem their value of computation already
   counts enabling steps. The wording is A's; adopting it is the owner's
   call.
 ---
