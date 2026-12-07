@@ -159,6 +159,10 @@ upload or a work, and for reading registered works. Its steps are the
 view over its argument kept in `scratch/manuscripts/<work>/`. Its steps are
 the `write-manuscript` skill (`.claude/skills/write-manuscript/SKILL.md`).
 
+ADR-tmp0ao99 holds that an entry worked into a manuscript's argument is
+held, and is promoted unless the record says otherwise. Its steps are the
+`promotion-review` skill (`.claude/skills/promotion-review/SKILL.md`).
+
 `luria new` is the only command a contribution needs locally. Open the pull
 request early and push each commit as you make it. The pull request's
 `docs-check` job repairs the sources, pushes the repair onto the branch, and
