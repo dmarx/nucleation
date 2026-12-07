@@ -42,7 +42,7 @@ complements:
 - CLAIM-1316
 ---
 
-<!-- inactive-ok-file: ADR-tmpwc5v5 ARG-252 CLAIM-1316 THEORY-468 — Rejected, Proposed or otherwise not in force; the route this claim states the finding of, and the entries around it -->
+<!-- inactive-ok-file: ARG-252 CLAIM-1316 THEORY-468 — Rejected, Proposed or otherwise not in force; the route this claim states the finding of, and the entries around it -->
 
 # CLAIM-tmpfmrh8: The problems a cooperative solution creates are themselves cooperation problems
 

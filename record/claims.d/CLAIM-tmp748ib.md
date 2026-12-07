@@ -45,7 +45,7 @@ complements:
 - CLAIM-520
 ---
 
-<!-- inactive-ok-file: ADR-tmpwc5v5 ARG-042 CLAIM-511 — Rejected, Proposed or otherwise not in force; the route this claim states the finding of, and the entries around it -->
+<!-- inactive-ok-file: ARG-042 CLAIM-511 — Rejected, Proposed or otherwise not in force; the route this claim states the finding of, and the entries around it -->
 
 # CLAIM-tmp748ib: What a corrective capacity is made of does not settle whether it ought to be kept
 

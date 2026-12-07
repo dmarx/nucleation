@@ -42,7 +42,7 @@ complements:
 - CLAIM-667
 ---
 
-<!-- inactive-ok-file: ADR-tmpwc5v5 ARG-098 CASE-253 CLAIM-667 — Rejected, Proposed or otherwise not in force; the route this claim states the finding of, and the entries around it -->
+<!-- inactive-ok-file: ARG-098 CASE-253 CLAIM-667 — Rejected, Proposed or otherwise not in force; the route this claim states the finding of, and the entries around it -->
 
 # CLAIM-tmpei2nw: A performance gate on schema change is governance's rival, not governance
 

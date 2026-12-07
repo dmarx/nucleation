@@ -42,7 +42,7 @@ complements:
 - CLAIM-728
 ---
 
-<!-- inactive-ok-file: ADR-tmpwc5v5 ARG-210 CLAIM-728 LIT-2742 — Rejected, Proposed or otherwise not in force; the route this claim states the finding of, and the entries around it -->
+<!-- inactive-ok-file: ARG-210 CLAIM-728 LIT-2742 — Rejected, Proposed or otherwise not in force; the route this claim states the finding of, and the entries around it -->
 
 # CLAIM-tmphtb8j: Residual control acts ex ante, through anticipated bargaining
 
