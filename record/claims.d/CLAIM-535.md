@@ -105,6 +105,7 @@ summary: >-
   what legibility must supply for action.
 works:
 - conditions-of-correction
+- atlas
 - organizational-origins-of-misalignment
 ---
 <!-- inactive-ok-file: ARG-060 — filed from the same exchange, Proposed -->

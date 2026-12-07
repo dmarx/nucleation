@@ -34,6 +34,7 @@ line:
 - distributed-agency
 works:
 - organizational-origins-of-misalignment
+- political-economy-of-alignment
 rests_on:
 - CLAIM-725
 - CLAIM-518
@@ -160,3 +161,12 @@ Neither is filed as a new entry. The manuscript outline maps both to this claim
 (Chapter 8, step 7, in v3 and v4). Whether to record A71
 §13.24's wording as a revision of this statement is the owner's call. No
 change of status, statement or relations.
+
+## Note of 2026-12-07: A55 and A56 build on it, and a citation that makes membership, in the exchange "Contemporary Advertising Ecosystem" (ChatGPT, turns U34 to U39, added 2026-12-07)
+
+A55 §4 cites this claim among its anchors, and A56's distillation ends where it does: "Conferral is a mechanism of
+individuation; justice is a constraint on individuation; alignment is the maintenance of justice through
+individuation." The new content, conferral as the mechanism, is filed as [CLAIM-tmp0awtw](CLAIM-tmp0awtw.md), which rests on this claim;
+A54's 2×2 of conferral regime against adequacy ([CLAIM-tmp4sfuf](CLAIM-tmp4sfuf.md)) draws this claim's distinction for endorsement cycles,
+and its "fragile justice" is this claim's last clause. A55 offers itself as the spine of
+political-economy-of-alignment, so under [ADR-tmpwc5v5](../decisions.d/ADR-tmpwc5v5.md) the citation makes this claim a member of that work. The note is the assistant's (Claude, in this session).

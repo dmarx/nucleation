@@ -93,6 +93,7 @@ works:
 - conditions-of-correction
 - governance-of-possibility
 - hyperarticles
+- atlas
 - organizational-origins-of-misalignment
 ---
 <!-- inactive-ok-file: CLAIM-1544 — not in force; named in the line-hygiene history note as relation targets -->

@@ -32,6 +32,7 @@ line:
 - records-of-inquiry
 works:
 - from-obstruction-to-reorganization
+- atlas
 - organizational-origins-of-misalignment
 complements:
 - CLAIM-189

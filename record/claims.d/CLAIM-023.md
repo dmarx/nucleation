@@ -38,6 +38,7 @@ date: '2026-10-08'
 line: pragmatic-transport
 works:
 - what-survives-translation
+- atlas
 grounds:
 - LIT-835
 summary: >-

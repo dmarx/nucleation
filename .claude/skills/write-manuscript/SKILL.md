@@ -291,9 +291,11 @@ inside the manuscript, and is not thrown away either.
   entry, to the manuscript and to the README.
 - **Anything left open** is listed in the README's open items, with what
   would settle it.
-- **Membership of what is filed.** A claim filed for the manuscript is a
-  candidate member under ADR-tmpwc5v5's rule. List it as one in the pull
-  request; adding it is the owner's call.
+- **Membership of what is filed.** A claim filed for the manuscript, a
+  gap fill, a join or a counter, is a member of the work: add the work to
+  its `works` when you file it, as for any other claim (ADR-144 as revised
+  2026-12-07). List it in the pull request to draw the owner's attention
+  to it; the listing is for attention, not for permission.
 
 ## 6a. A targeted promotion review
 

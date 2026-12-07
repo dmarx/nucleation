@@ -285,8 +285,11 @@ not a finding.
 ## 9. File the argument
 
 - **The owner's ideas** go in as the owner's.
-- **Another assistant's ideas** go in as `Proposed`, with "The wording is
-  the reader's (or A's); adopting it is the owner's call" in the summary.
+- **Another assistant's ideas** go in in that assistant's voice, with "The
+  wording is the reader's (or A's)" in the summary. Their status is the
+  filer's credence (ADR-tmpt3it7): Active when the filer, having checked
+  it, holds it and every claim it rests on is in force; Proposed when the
+  filer is unsure or a premise is only Proposed, saying which.
 - **An idea gets a code when it has content of its own** and the record
   doesn't already hold it, even if it turns up only once (ADR-072). A
   passing mention with no content of its own stays in the NOTE, and the
@@ -527,9 +530,9 @@ across the filing, and moves the record's own argument.
   hypotheses, and what each would cost to check. File only what the owner
   accepts.
 - **The assistant's voice is a third voice**, beside the owner's and the
-  source's. File these ideas as `Proposed`, and end each summary "The
-  wording is the assistant's (Claude, in this session); adopting it is the
-  owner's call."
+  source's. File each as Active or Proposed under ADR-tmpt3it7's test, and
+  end each summary "The wording is the assistant's (Claude, in this
+  session)."
 - **Hold them to the record's standards.**
   - Check any proof or worked number yourself, with `python3 -I` where it
     computes.

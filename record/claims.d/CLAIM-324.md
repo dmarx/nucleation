@@ -59,6 +59,7 @@ works:
 - hyperarticles
 - luria-beyond-software
 - from-obstruction-to-reorganization
+- atlas
 - organizational-origins-of-misalignment
 uses:
 - TERM-052
