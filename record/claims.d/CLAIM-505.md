@@ -1,6 +1,12 @@
 ---
 number: 505
 status: Proposed
+status_note: >-
+  On 2026-10-30: No reading measures where the effort released by
+  positive affect goes relative to an ordering of the system's states:
+  Fulford et al. measured no other goal, and Thürmer et al. and Orehek
+  et al. had two goals set by the experimenter, not an ordering the
+  participants' own conflicts reveal.
 formerly:
 - CLAIM-tmpv9vjj
 title: 'Lowered priority need not weaken the ordering'
@@ -77,10 +83,3 @@ ordering loses its hold is a further fact, and [CLAIM-468](CLAIM-468.md) needs i
   all, with habit taking over, and this claim says nothing against it.
 - **That the prevailing ordering does direct the shift.** It says only
   that it may, and that nothing read rules it out.
-
-## Note of 2026-10-30: what holds it back
-
-No reading measures where the effort released by positive affect goes
-relative to an ordering of the system's states: Fulford et al. measured no
-other goal, and Thürmer et al. and Orehek et al. had two goals set by the
-experimenter, not an ordering the participants' own conflicts reveal.

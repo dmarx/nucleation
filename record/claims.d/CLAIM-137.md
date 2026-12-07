@@ -1,6 +1,13 @@
 ---
 number: 137
 status: Proposed
+status_note: >-
+  On 2026-10-30: It rests on CLAIM-151, still Proposed after its
+  revision of 2026-10-30, which waits on CLAIM-221's residue: whether
+  standing that enters through the content of the speaker's intention is
+  a relation in CLAIM-151's sense. No communicative invariant has been
+  built (TERM-041), and CASE-057 meets the condition of one act realized
+  in two media only by construction.
 formerly:
 - CLAIM-tmpaedgb
 title: 'Kinds identified by a realization-free invariant'
@@ -204,15 +211,6 @@ automorphism can permute the characters: for the cyclic group of order 3
 with χ₁(g^k) = ω^k and χ₂(g^k) = ω^(2k), the automorphism g ↦ g² gives
 χ₁(g^(2k)) = ω^(2k) = χ₂(g^k), so it swaps the two nontrivial characters.
 The owner's position and its defeat condition are unchanged.
-
-## Note of 2026-10-30: what holds it back
-
-It rests on [CLAIM-151](CLAIM-151.md), still Proposed after its revision of 2026-10-30,
-which waits on [CLAIM-221](CLAIM-221.md)'s residue: whether standing that enters through
-the content of the speaker's intention is a relation in [CLAIM-151](CLAIM-151.md)'s
-sense. No communicative invariant has been built ([TERM-041](../terms.d/TERM-041.md)), and
-[CASE-057](../cases.d/CASE-057.md) meets the condition of one act realized in two media only by
-construction.
 
 ## Note of 2026-11-24: the exchange 'Memes, Contracts, and Systemic Normativity', U4 and A5
 

@@ -1,6 +1,14 @@
 ---
 number: 1512
 status: Proposed
+status_note: >-
+  On 2026-11-29: <!-- inactive-ok-file: TERM-177 — Proposed, Open or
+  new; cited in the note of 2026-11-29 -->
+
+  It uses TERM-197, whose rivalry with TERM-177 is unruled. Its last
+  clause stands against CLAIM-1518's objection, which the owner has not
+  answered: whether "the affect of this network" meant the affective
+  environment or affect in the action-readiness sense.
 formerly:
 - CLAIM-tmppiv05
 title: 'In a network of feeds, curation is resharing, a curator is a node with more influence, and affect follows the content likely to be met'
@@ -90,12 +98,3 @@ but not necessarily granted authority" ([TERM-103](../terms.d/TERM-103.md), [TER
   supply by [CLAIM-1508](CLAIM-1508.md).
 - The last clause, qualified: [CLAIM-1518](CLAIM-1518.md).
 - The feed is the owner's cache, [TERM-197](../terms.d/TERM-197.md), as U17 later made explicit.
-
-## Note of 2026-11-29: what holds it back
-
-<!-- inactive-ok-file: TERM-177 — Proposed, Open or new; cited in the note of 2026-11-29 -->
-
-It uses [TERM-197](../terms.d/TERM-197.md), whose rivalry with [TERM-177](../terms.d/TERM-177.md) is unruled. Its last
-clause stands against [CLAIM-1518](CLAIM-1518.md)'s objection, which the owner has not
-answered: whether "the affect of this network" meant the affective
-environment or affect in the action-readiness sense.

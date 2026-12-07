@@ -1,6 +1,22 @@
 ---
 number: 59
 status: Proposed
+status_note: >-
+  On 2026-10-29: Two things. The contracting regime in the title is
+  [CLAIM-068](CLAIM-068.md)'s attraction toward conventions, which is Proposed and now a
+  premise. And the record assigns no condition to any regime. The defeat
+  condition meets [CLAIM-208](CLAIM-208.md)'s point, that the regime waits on a metric
+  chosen afterwards, by fixing the metric in advance, but no metric is
+  fixed and no condition is assigned, so the test it names has nothing
+  yet to test. It moves when a metric and an assignment of conditions to
+  regimes are filed, or when [CLAIM-068](CLAIM-068.md) is promoted.
+
+  On 2026-11-20: The moves the worklist names were checked. [CLAIM-068](CLAIM-068.md)
+  was not revised in substance and stays Proposed, behind [CLAIM-090](CLAIM-090.md);
+  [CLAIM-208](CLAIM-208.md)'s version 3 only gives this claim's restated condition in a
+  note. No metric is fixed in advance and no condition is assigned to a
+  regime, so the test the defeat condition names still has nothing to
+  test ([LEAD-174](../leads.d/LEAD-174.md)).
 formerly:
 - CLAIM-tmph3w8f
 title: 'Reconstruction chains fall into three regimes'
@@ -92,22 +108,3 @@ warrant is interpretive, not demonstrated. The title was changed,
 because version 2's "Repeated reconstruction has three regimes" read as
 the formal taxonomy, which is [CLAIM-267](CLAIM-267.md)'s. It now says the claim is
 about real chains and conditions fixed in advance.
-
-## Note of 2026-10-29: what holds it back
-
-Two things. The contracting regime in the title is [CLAIM-068](CLAIM-068.md)'s attraction
-toward conventions, which is Proposed and now a premise. And the record
-assigns no condition to any regime. The defeat condition meets [CLAIM-208](CLAIM-208.md)'s
-point, that the regime waits on a metric chosen afterwards, by fixing the
-metric in advance, but no metric is fixed and no condition is assigned, so
-the test it names has nothing yet to test. It moves when a metric and an
-assignment of conditions to regimes are filed, or when [CLAIM-068](CLAIM-068.md) is
-promoted.
-
-## Note of 2026-11-20: what holds it back
-
-The moves the worklist names were checked. [CLAIM-068](CLAIM-068.md) was not revised in
-substance and stays Proposed, behind [CLAIM-090](CLAIM-090.md); [CLAIM-208](CLAIM-208.md)'s version 3
-only gives this claim's restated condition in a note. No metric is fixed
-in advance and no condition is assigned to a regime, so the test the
-defeat condition names still has nothing to test ([LEAD-174](../leads.d/LEAD-174.md)).

@@ -1,6 +1,10 @@
 ---
 number: 1259
 status: Proposed
+status_note: >-
+  On 2026-11-24: A derivation of the ordering, or a sweep of CASE-343's
+  model over horizons and over B̄ and the commitment ramp, is missing;
+  one horizon at five rarities is what is observed.
 formerly:
 - CLAIM-tmpc3ndh
 title: 'Rarer capabilities are lost sooner'
@@ -88,9 +92,3 @@ derivation of it is yet held.
   step 4, and [CASE-343](../cases.d/CASE-343.md) at B̄ = 1.35).
 - That it holds at every horizon in models other than [CASE-343](../cases.d/CASE-343.md)'s; the
   sweep checked one horizon, thirty years, at five rarities.
-
-## Note of 2026-11-24: what holds it back
-
-A derivation of the ordering, or a sweep of [CASE-343](../cases.d/CASE-343.md)'s model over horizons
-and over B̄ and the commitment ramp, is missing; one horizon at five
-rarities is what is observed.

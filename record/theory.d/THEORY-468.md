@@ -1,6 +1,14 @@
 ---
 number: 468
 status: Proposed
+status_note: >-
+  On 2026-11-06: Kept Proposed by the twenty-fifth status review. The
+  sources are read (NOTE-408, NOTE-034, NOTE-412), but the title's
+  negative half, that behaviour unrelated to cooperation is morally
+  neutral, has had no blind test: no sample coded for the seven domains
+  and for non-cooperative candidates named before coding is on the
+  record, and where such items appear the programme's own data show them
+  moralized. CLAIM-547 no longer grounds on it.
 formerly:
 - THEORY-tmp8vbpr
 promote_when: >-
@@ -132,16 +140,6 @@ did not happen.
   stability of TIT FOR TAT ([THEORY-672](THEORY-672.md)) and Nowak's five mechanisms
   ([THEORY-567](THEORY-567.md)). Each holds under its own conditions, which this account
   does not restate.
-
-## Note of 2026-11-06: what holds it back
-
-Kept Proposed by the twenty-fifth status review. The sources are read
-([NOTE-408](../notes.d/NOTE-408.md), [NOTE-034](../notes.d/NOTE-034.md), [NOTE-412](../notes.d/NOTE-412.md)), but the title's negative half, that
-behaviour unrelated to cooperation is morally neutral, has had no blind
-test: no sample coded for the seven domains and for non-cooperative
-candidates named before coding is on the record, and where such items
-appear the programme's own data show them moralized. [CLAIM-547](../claims.d/CLAIM-547.md) no longer
-grounds on it.
 
 ## Note of 2026-11-24: the exchange 'Memes, Contracts, and Systemic Normativity', A24
 

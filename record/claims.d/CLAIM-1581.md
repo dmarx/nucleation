@@ -1,6 +1,13 @@
 ---
 number: 1581
 status: Proposed
+status_note: >-
+  On 2026-11-30: No held entry argues from it yet, and the pilot it was
+  written for (dmarx/nucleation#891) closed unmerged. It is to be the
+  acceptance check of the synthesis rework the owner asked for on
+  [#889](https://github.com/dmarx/nucleation/issues/889), under DP-004
+  as widened on 2026-11-30, and is ready for a ruling once that rework
+  applies it.
 formerly:
 - CLAIM-tmpeb87d
 title: A deletion test separates assembly from co-location
@@ -82,11 +89,3 @@ its own.
 Not that every scope has an argument. A scope whose components share no
 relations can only be co-located. The test then shows that, and the
 honest synthesis says the scope is a collection, not an argument.
-
-## Note of 2026-11-30: what holds it back
-
-No held entry argues from it yet, and the pilot it was written for
-(dmarx/nucleation#891) closed unmerged. It is to be the acceptance check
-of the synthesis rework the owner asked for on [#889](https://github.com/dmarx/nucleation/issues/889), under [DP-004](../../docs/design-principles.md#dp-4) as
-widened on 2026-11-30, and is ready for a ruling once that rework applies
-it.

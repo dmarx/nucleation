@@ -1,6 +1,14 @@
 ---
 number: 1552
 status: Proposed
+status_note: >-
+  On 2026-11-06: Beyond the trials the condition asks for, the source's
+  own discrepancy is open: its abstract says SIMV is the most effective
+  method of weaning after failed trials and its body, conclusion and
+  trial figures the least. The 2006 correction to Alía and Esteban
+  (2000), doi:10.1186/cc4996, unread, should settle which the authors
+  hold; reading Esteban et al. (1995) and Brochard et al. (1994) would
+  settle which the trials show.
 formerly:
 - THEORY-tmpvwl4g
 promote_when: >-
@@ -57,12 +65,3 @@ See [THEORY-1512](THEORY-1512.md): what the source states and the evidence it ci
 ## What would settle it
 
 The promote_when above.
-
-## Note of 2026-11-06: what holds it back
-
-Beyond the trials the condition asks for, the source's own discrepancy is
-open: its abstract says SIMV is the most effective method of weaning after
-failed trials and its body, conclusion and trial figures the least. The 2006
-correction to Alía and Esteban (2000), doi:10.1186/cc4996, unread, should
-settle which the authors hold; reading Esteban et al. (1995) and Brochard et
-al. (1994) would settle which the trials show.

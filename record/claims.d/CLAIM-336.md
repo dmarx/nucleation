@@ -1,6 +1,20 @@
 ---
 number: 336
 status: Proposed
+status_note: >-
+  On 2026-10-29: Its premise CLAIM-286 is Proposed, held because no
+  prediction follows from the shared variables that phenomenon-specific
+  models lack (ARG-036). The second half of its own defeated_if is
+  unanswered: no joint prediction of the pragmatic-transport and
+  will-organization lines has been derived through the mapping
+  (QUESTION-088's test of compression), and the lab's v2.9, its one
+  version with frames, operators and a governor, predicts exactly as a
+  one-feature selector.
+
+  On 2026-11-06: Rechecked after the ADR-070 vocabulary revisions of
+  ARG-036 and CLAIM-286 (2026-11-04), which change no content. Its
+  premise CLAIM-286 is still Proposed, and no joint prediction of the
+  two lines has been derived through the mapping, as on 2026-10-29.
 formerly:
 - CLAIM-tmp84z6h
 title: 'Transport and will-organization are one model'
@@ -324,7 +338,6 @@ untested. The claim is unchanged.
 
 ## Note of 2026-10-26: the lab held, and its later versions
 
-
 The Perspective Population Lab of the note of 2026-10-25 is now held:
 v1.0 as dmarx/PerspectiveLab@41e56df, and its successors at @7e2edc2
 (v1.1–v1.8) and @9f82bfd (v1.9–v2.2). The later versions build out the
@@ -374,20 +387,6 @@ feature selector. Neither version derives a joint prediction of the
 pragmatic-transport and will-organization lines, which is what the
 claim's defeater asks of the mapping. The claim stays untested and is
 unchanged.
-
-## Note of 2026-10-29: what holds it back
-
-Its premise [CLAIM-286](CLAIM-286.md) is Proposed, held because no prediction follows
-from the shared variables that phenomenon-specific models lack
-([ARG-036](../arguments.d/ARG-036.md)). The second half of its own defeated_if is unanswered: no
-joint prediction of the pragmatic-transport and will-organization lines
-has been derived through the mapping ([QUESTION-088](../questions.d/QUESTION-088.md)'s test of
-compression), and the lab's v2.9, its one version with frames, operators
-and a governor, predicts exactly as a one-feature selector.
-
-## Note of 2026-11-06: what holds it back
-
-Rechecked after the [ADR-070](../decisions.d/ADR-070.md) vocabulary revisions of [ARG-036](../arguments.d/ARG-036.md) and [CLAIM-286](CLAIM-286.md) (2026-11-04), which change no content. Its premise [CLAIM-286](CLAIM-286.md) is still Proposed, and no joint prediction of the two lines has been derived through the mapping, as on 2026-10-29.
 
 ## Note of 2026-11-07: further schematic extensions, from "Individuation, Possibility, and Disposition"
 

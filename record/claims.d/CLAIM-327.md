@@ -1,6 +1,26 @@
 ---
 number: 327
 status: Proposed
+status_note: >-
+  On 2026-10-30: No case in the record shows the second or third stage
+  for a real collective: Flack 2012 (NOTE-1351) shows the first stage
+  only, the two Flack 2006 papers that argue the second are Unavailable,
+  and the intervention on members' access that the defeated_if names has
+  not been run or read. Flack 2017 (NOTE-1216) also puts weak downward
+  causation at use alone, against the summary's "only the third makes
+  the variable an endogenous level", and the claim has not replied.
+
+  On 2026-11-20: The wait named on 2026-10-30 is not over. No case in
+  the record shows the second or third stage for a real collective:
+  Flack 2012 (NOTE-1351) shows the first only, the two Flack 2006 papers
+  are still Unavailable, and the intervention on members' access that
+  the defeated_if names has not been run or read; the citations filed
+  since (CASE-296's intervention arm, 2026-11-19) propose such a test
+  and do not report one. The claim has also not replied to Flack 2017
+  (NOTE-1216), who puts weak downward causation at use alone, against
+  the summary's "only the third makes the variable an endogenous level",
+  nor said whether members reading a local estimate, as in Vicsek's
+  flock (NOTE-1228), meets its second stage.
 formerly:
 - CLAIM-tmp11auq
 title: 'Collective variables are dynamics when read'
@@ -203,20 +223,6 @@ more directly than on the second, and it is not the intervention the
 defeated_if names.
 
 The claim stays Proposed.
-
-## Note of 2026-10-30: what holds it back
-
-No case in the record shows the second or third stage for a real
-collective: Flack 2012 ([NOTE-1351](../notes.d/NOTE-1351.md)) shows the first stage only, the two Flack
-2006 papers that argue the second are Unavailable, and the intervention on
-members' access that the defeated_if names has not been run or read. Flack
-2017 ([NOTE-1216](../notes.d/NOTE-1216.md)) also puts weak downward causation at use alone, against the
-summary's "only the third makes the variable an endogenous level", and the
-claim has not replied.
-
-## Note of 2026-11-20: what holds it back
-
-The wait named on 2026-10-30 is not over. No case in the record shows the second or third stage for a real collective: Flack 2012 ([NOTE-1351](../notes.d/NOTE-1351.md)) shows the first only, the two Flack 2006 papers are still Unavailable, and the intervention on members' access that the defeated_if names has not been run or read; the citations filed since ([CASE-296](../cases.d/CASE-296.md)'s intervention arm, 2026-11-19) propose such a test and do not report one. The claim has also not replied to Flack 2017 ([NOTE-1216](../notes.d/NOTE-1216.md)), who puts weak downward causation at use alone, against the summary's "only the third makes the variable an endogenous level", nor said whether members reading a local estimate, as in Vicsek's flock ([NOTE-1228](../notes.d/NOTE-1228.md)), meets its second stage.
 
 ## Note of 2026-11-22: Müller, read
 

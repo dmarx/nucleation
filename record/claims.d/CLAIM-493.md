@@ -1,6 +1,14 @@
 ---
 number: 493
 status: Proposed
+status_note: >-
+  On 2026-10-30: Its premise [THEORY-1114](../theory.d/THEORY-1114.md) is Proposed: no study that
+  varies only the comparative frame and measures who is judged typical
+  has been read, and the two primary studies the record names are
+  Unavailable. Neither step is tested in a fanbase: no measurement shows
+  judged typicality shifting toward the extreme while a dispute with the
+  owner is salient, and the step from prototypicality to influence rests
+  on Turner 2005, unread, reported only by Hornsey.
 formerly:
 - CLAIM-tmpxw0rc
 title: 'Outside conflict makes extremes prototypical'
@@ -88,13 +96,3 @@ without any procedure.
 - **Not that sampling bias is absent.** The two mechanisms can add up.
 - **Not tested.** It is a derivation from studies of laboratory and
   student groups, applied to fandom.
-
-## Note of 2026-10-30: what holds it back
-
-Its premise [THEORY-1114](../theory.d/THEORY-1114.md) is Proposed: no study that varies only the
-comparative frame and measures who is judged typical has been read, and
-the two primary studies the record names are Unavailable. Neither step is
-tested in a fanbase: no measurement shows judged typicality shifting
-toward the extreme while a dispute with the owner is salient, and the step
-from prototypicality to influence rests on Turner 2005, unread, reported
-only by Hornsey.

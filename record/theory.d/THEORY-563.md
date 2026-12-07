@@ -1,6 +1,14 @@
 ---
 number: 563
 status: Proposed
+status_note: >-
+  On 2026-10-29: Kept Proposed by the sixteenth status review. NOTE-379
+  read the paper in full, and Taylor offers the account as a consistent
+  reading of Dennett, not as true. Neither promote_when result is in the
+  record: no metacontrast case with explicit Orwellian and Stalinesque
+  models compared on downstream memory, priming or report, and no
+  statement of which real pattern consciousness is, specific enough to
+  be found or missed in a system.
 formerly:
 - THEORY-tmpk5k3c
 promote_when: >-
@@ -141,12 +149,3 @@ for a case in which the readings predict different downstream effects.
   partial report, whether uncued letters were seen before the cue, to have
   an answer by inference to the best explanation. That is the move this
   account denies for masking when the descriptions tie.
-
-## Note of 2026-10-29: what holds it back
-
-Kept Proposed by the sixteenth status review. [NOTE-379](../notes.d/NOTE-379.md) read the paper in
-full, and Taylor offers the account as a consistent reading of Dennett, not
-as true. Neither promote_when result is in the record: no metacontrast case
-with explicit Orwellian and Stalinesque models compared on downstream
-memory, priming or report, and no statement of which real pattern
-consciousness is, specific enough to be found or missed in a system.

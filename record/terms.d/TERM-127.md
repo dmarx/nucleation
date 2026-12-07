@@ -3,6 +3,16 @@ number: 127
 formerly:
 - TERM-tmp8pnnr
 status: Proposed
+status_note: >-
+  On 2026-11-18: Not adopted. The definition is not settled: filed on
+  2026-11-17, it has readings that question its list of senses and none
+  answered, Miller's outcome responsibility with no slot among the five
+  and Shoemaker's answerability as a kind the term does not list (note
+  of 2026-11-17). And not every use says which sense it means:
+  [CLAIM-708](../claims.d/CLAIM-708.md), [CLAIM-713](../claims.d/CLAIM-713.md) and [CLAIM-726](../claims.d/CLAIM-726.md) say only that "the senses of
+  responsibility" are this term's, and [CLAIM-708](../claims.d/CLAIM-708.md)'s "answer for that
+  wrong" could be culpability, remedial or constitutive. [CLAIM-742](../claims.d/CLAIM-742.md) and
+  [CLAIM-751](../claims.d/CLAIM-751.md) name their senses.
 title: 'responsibility'
 statement: >-
   responsibility, and which sense: causal (whose conduct contributed),
@@ -177,10 +187,6 @@ Zeiser 2024, read ([NOTE-2007](../notes.d/NOTE-2007.md), [THEORY-1915](../theory
 Rubel, Castro & Pham 2021, ch. 7 ([NOTE-2031](../notes.d/NOTE-2031.md), [THEORY-1946](../theory.d/THEORY-1946.md)) use a Hart-style structure of role, causal and capacity responsibility. It has no constitutive sense; its role responsibility covers part of what the term calls remedial and constitutive. A neighbouring taxonomy, not a source for the term; no relation proposed.
 
 No status changes.
-
-## Note of 2026-11-18: what holds it back
-
-Not adopted. The definition is not settled: filed on 2026-11-17, it has readings that question its list of senses and none answered, Miller's outcome responsibility with no slot among the five and Shoemaker's answerability as a kind the term does not list (note of 2026-11-17). And not every use says which sense it means: [CLAIM-708](../claims.d/CLAIM-708.md), [CLAIM-713](../claims.d/CLAIM-713.md) and [CLAIM-726](../claims.d/CLAIM-726.md) say only that "the senses of responsibility" are this term's, and [CLAIM-708](../claims.d/CLAIM-708.md)'s "answer for that wrong" could be culpability, remedial or constitutive. [CLAIM-742](../claims.d/CLAIM-742.md) and [CLAIM-751](../claims.d/CLAIM-751.md) name their senses.
 
 ## Note of 2026-12-02: the exchange "Philosophical Discourse on Care Transfer", A15 §I
 

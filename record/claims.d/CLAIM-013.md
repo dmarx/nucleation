@@ -1,6 +1,12 @@
 ---
 number: 13
 status: Proposed
+status_note: >-
+  On 2026-10-29: The claim generalises over "existing benchmarks" from
+  the four the record has read (GenEval, T2I-CompBench and its journal
+  version, Fu et al.), and no survey in the record meets or rules out
+  its defeat condition. Scoped to the benchmarks the record has read, it
+  would be a candidate for Active.
 formerly:
 - CLAIM-tmp33gkh
 title: 'T2I benchmarks miss stance and uptake'
@@ -84,10 +90,3 @@ does not hold of its non-spatial category, whose rubric asks only whether
 "actions, events and relationships" are portrayed ([THEORY-522](../theory.d/THEORY-522.md)) and whose
 human scores sit at 0.95–0.99, nor of Fu et al.'s agentic relations. The gap
 the claim names is narrower, and it is still open.
-
-## Note of 2026-10-29: what holds it back
-
-The claim generalises over "existing benchmarks" from the four the record has
-read (GenEval, T2I-CompBench and its journal version, Fu et al.), and no
-survey in the record meets or rules out its defeat condition. Scoped to the
-benchmarks the record has read, it would be a candidate for Active.

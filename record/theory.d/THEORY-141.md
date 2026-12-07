@@ -1,6 +1,22 @@
 ---
 number: 141
 status: Proposed
+status_note: >-
+  On 2026-10-29: Its promote_when is unmet: Okasha states the principle
+  in a review with no model or data, and no experimental evolution of
+  new higher-level units or comparative work across independent
+  transitions has been read showing that the collectives which evolved
+  adaptations of their own are those in which selection among their
+  members was suppressed or their interests aligned. It could be
+  narrowed to what Okasha holds, keeping the wide form as a Proposed
+  THEORY under ADR-047's kind 1, if a claim comes to need only that.
+
+  On 2026-11-06: West et al. 2015 (NOTE-1538, read 2026-11-04) is a
+  review, which the promote_when says cannot settle it, and it assigns
+  kin discrimination and the repression of competition "a limited role"
+  against this account's mechanisms. No experimental evolution of new
+  higher-level units, or comparative work across independent
+  transitions, has been read.
 formerly:
 - THEORY-tmpevx7w
 promote_when: >-
@@ -113,17 +129,6 @@ or data.
   caution against presupposing a collective action problem carries over to
   them.
 
-## Note of 2026-10-29: what holds it back
-
-Its promote_when is unmet: Okasha states the principle in a review with
-no model or data, and no experimental evolution of new higher-level
-units or comparative work across independent transitions has been read
-showing that the collectives which evolved adaptations of their own are
-those in which selection among their members was suppressed or their
-interests aligned. It could be narrowed to what Okasha holds, keeping
-the wide form as a Proposed THEORY under [ADR-047](../decisions.d/ADR-047.md)'s kind 1, if a claim
-comes to need only that.
-
 ## Note of 2026-11-04: West et al. 2015, read
 
 West, Fisher, Gardner and Kiers ([LIT-2003](../literature.d/LIT-2003.md), [NOTE-1538](../notes.d/NOTE-1538.md); [THEORY-1351](THEORY-1351.md))
@@ -134,7 +139,3 @@ Within species, kin discrimination and the repression of competition
 form does the work. They also assume that every transition poses "the same
 problem" of selfish interests, the framing Okasha cautions against. No
 status change.
-
-## Note of 2026-11-06: what holds it back
-
-West et al. 2015 ([NOTE-1538](../notes.d/NOTE-1538.md), read 2026-11-04) is a review, which the promote_when says cannot settle it, and it assigns kin discrimination and the repression of competition "a limited role" against this account's mechanisms. No experimental evolution of new higher-level units, or comparative work across independent transitions, has been read.

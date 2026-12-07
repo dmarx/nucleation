@@ -1,6 +1,15 @@
 ---
 number: 1114
 status: Proposed
+status_note: >-
+  On 2026-10-29: No study that varies only the comparative frame has
+  been read. Oakes, Turner & Haslam 1991 (LIT-1726) and Haslam et al.
+  1992 (LIT-1767) are filed and Unavailable: no lawful copy was reached,
+  and every result the record holds reaches it through the theory's
+  authors without data. The promote_when also asks for a result from
+  outside the originating group, or a preregistered replication there,
+  and none is filed. Lea et al. 2007 (NOTE-1268) has the right design
+  but comes from the authors' group and is not filed.
 formerly:
 - THEORY-tmpo85ke
 promote_when: >-
@@ -184,13 +193,3 @@ here.
 - **Scope limit: [THEORY-1115](THEORY-1115.md)** (León). The we-identities of close
   relationships arise by mutual individualization, not depersonalization,
   so the depersonalization clause here is not the only route to a "we".
-
-## Note of 2026-10-29: what holds it back
-
-No study that varies only the comparative frame has been read. Oakes,
-Turner & Haslam 1991 ([LIT-1726](../literature.d/LIT-1726.md)) and Haslam et al. 1992 ([LIT-1767](../literature.d/LIT-1767.md)) are
-filed and Unavailable: no lawful copy was reached, and every result the record holds reaches it through the
-theory's authors without data. The promote_when also asks for a result
-from outside the originating group, or a preregistered replication there,
-and none is filed. Lea et al. 2007 ([NOTE-1268](../notes.d/NOTE-1268.md)) has the right design but
-comes from the authors' group and is not filed.

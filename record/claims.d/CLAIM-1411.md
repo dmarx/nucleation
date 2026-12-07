@@ -1,6 +1,17 @@
 ---
 number: 1411
 status: Proposed
+status_note: >-
+  On 2026-11-29: Adopting it is the owner's choice and is not made: it
+  would revise TERM-076's nonvacuity condition into its two readings,
+  observation and existence, and CLAIM-440's consequence 1 with it, and
+  write the concession into both. Until then it uses a term whose
+  definition it contradicts.
+
+  On 2026-11-30: Its concession is written into TERM-076 and CLAIM-440.
+  What remains is its premise: it uses TERM-076, which stays Proposed on
+  CLAIM-441's flow case and CLAIM-468's objection to the intensity
+  clause.
 formerly:
 - CLAIM-tmphyvh3
 title: 'Valence unobserved is not valence absent'
@@ -158,16 +169,3 @@ feeling, [QUESTION-059](../questions.d/QUESTION-059.md), then inherits that disp
 That valence can be read without a contest. Nor that every uncontested
 organization has valence: one with no standing structure of authority may
 have none to observe.
-
-## Note of 2026-11-29: what holds it back
-
-Adopting it is the owner's choice and is not made: it would revise
-[TERM-076](../terms.d/TERM-076.md)'s nonvacuity condition into its two readings, observation and
-existence, and [CLAIM-440](CLAIM-440.md)'s consequence 1 with it, and write the concession
-into both. Until then it uses a term whose definition it contradicts.
-
-## Note of 2026-11-30: what holds it back
-
-Its concession is written into [TERM-076](../terms.d/TERM-076.md) and [CLAIM-440](CLAIM-440.md). What remains is
-its premise: it uses [TERM-076](../terms.d/TERM-076.md), which stays Proposed on [CLAIM-441](CLAIM-441.md)'s flow
-case and [CLAIM-468](CLAIM-468.md)'s objection to the intensity clause.

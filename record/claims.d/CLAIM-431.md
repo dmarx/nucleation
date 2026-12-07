@@ -1,6 +1,14 @@
 ---
 number: 431
 status: Proposed
+status_note: >-
+  On 2026-10-30: The objection's own second answer is unmet: the record
+  does not call a person's installed remorse prudence because of its
+  origin, and nothing in the record says what about a corporation,
+  unlike a person, keeps an installed concern answerable to the end it
+  was installed for. Its first answer, whether corporations keep
+  weighing others' harms once the external sanction is lifted, is a test
+  nobody has run.
 formerly:
 - CLAIM-tmp4d358
 title: 'Corporate remorse cannot be told from prudence'
@@ -132,15 +140,6 @@ Three things, any of which would do.
    so a person's remorse is told from its display by what the record of
    their conduct and statements shows. If a corporation's record can show
    the same difference, the distinction is drawable for it too.
-
-## Note of 2026-10-30: what holds it back
-
-The objection's own second answer is unmet: the record does not call
-a person's installed remorse prudence because of its origin, and
-nothing in the record says what about a corporation, unlike a person,
-keeps an installed concern answerable to the end it was installed
-for. Its first answer, whether corporations keep weighing others'
-harms once the external sanction is lifted, is a test nobody has run.
 
 ## Note of 2026-11-22: Mulgan, read
 

@@ -1,6 +1,19 @@
 ---
 number: 295
 status: Proposed
+status_note: >-
+  On 2026-10-29: The informational clauses are carried by CLAIM-294 and
+  CLAIM-300, both Active. The computational clause has only A10's
+  illustrative example, and a state built for the tasks could carry the
+  same dependency index, which is exactly what the defeat condition asks
+  to be shown or ruled out.
+
+  On 2026-11-18: Rechecked after CLAIM-294's revisions of 2026-11-11
+  (stale text and a bears_on edge) and CLAIM-300's line bookkeeping of
+  2026-11-07. Neither touches the computational clause, which still has
+  only A10's illustrative example: nothing shows a decision a bounded
+  agent can make with a kept history that it could not make with a state
+  built for the same tasks and carrying the same dependency index.
 formerly:
 - CLAIM-tmp7t44x
 title: 'Records of justification widen sufficiency'
@@ -116,19 +129,3 @@ coordination, rather than by superior predictive updating."
 justifications is enough, and the body has said "Not that topology is
 enough" since the claim was filed. The title says what a kept record can
 add, not how to revise with it.
-
-## Note of 2026-10-29: what holds it back
-
-The informational clauses are carried by [CLAIM-294](CLAIM-294.md) and [CLAIM-300](CLAIM-300.md), both
-Active. The computational clause has only A10's illustrative example, and a
-state built for the tasks could carry the same dependency index, which is
-exactly what the defeat condition asks to be shown or ruled out.
-
-## Note of 2026-11-18: what holds it back
-
-Rechecked after [CLAIM-294](CLAIM-294.md)'s revisions of 2026-11-11 (stale text and a
-bears_on edge) and [CLAIM-300](CLAIM-300.md)'s line bookkeeping of 2026-11-07. Neither
-touches the computational clause, which still has only A10's illustrative
-example: nothing shows a decision a bounded agent can make with a kept
-history that it could not make with a state built for the same tasks and
-carrying the same dependency index.

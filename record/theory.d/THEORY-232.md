@@ -1,6 +1,18 @@
 ---
 number: 232
 status: Proposed
+status_note: >-
+  On 2026-10-28: Kept Proposed by the sixth status review. NOTE-747 read
+  the essay in full; it computes the measure for no system, and Box 1 is
+  its only result shown in full. Nothing in the record computes the
+  frustration comparison on one system under two decompositions, which
+  is what `promote_when` asks. THEORY-249 predicts instability in
+  general but shows no instance. CLAIM-368 now cites this reading as
+  corroboration, not as a ground.
+
+  On 2026-11-06: CLAIM-368 was revised on 2026-11-04 for vocabulary only
+  (ADR-070). Nothing in the record computes the measure on one system
+  under two decompositions, as the promote_when asks.
 formerly:
 - THEORY-tmphw05b
 promote_when: >-
@@ -205,16 +217,3 @@ connection". Three things bear on it.
   term", is what A35 §4 meant by a system that may "deliberately worsen
   some objective now", and what A37 and A39 developed as resolve. None of
   A34–A40 cited this reading for it.
-
-## Note of 2026-10-28: what holds it back
-
-Kept Proposed by the sixth status review. [NOTE-747](../notes.d/NOTE-747.md) read the essay in full; it computes the measure for no system,
-and Box 1 is its only result shown in full. Nothing in the record computes
-the frustration comparison on one system under two decompositions, which
-is what `promote_when` asks. [THEORY-249](THEORY-249.md) predicts instability in general but
-shows no instance.
-[CLAIM-368](../claims.d/CLAIM-368.md) now cites this reading as corroboration, not as a ground.
-
-## Note of 2026-11-06: what holds it back
-
-[CLAIM-368](../claims.d/CLAIM-368.md) was revised on 2026-11-04 for vocabulary only ([ADR-070](../decisions.d/ADR-070.md)). Nothing in the record computes the measure on one system under two decompositions, as the promote_when asks.

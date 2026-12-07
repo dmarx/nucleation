@@ -1,6 +1,26 @@
 ---
 number: 176
 status: Proposed
+status_note: >-
+  On 2026-10-30: Two premises are Proposed: CLAIM-185, which waits on
+  CASE-183's inbound references per code, and CLAIM-483, whose
+  comparison was counted in one exchange. The comparison its defeat
+  condition names has not been made: no record that codes on first
+  occurrence or only on request has had its drift and filing cost set
+  beside this one's, so whether "second" is the right number is
+  untested. CLAIM-181's objection, that the grammar a coded thing is
+  filed in shapes it, is unanswered.
+
+  On 2026-11-20: Rechecked after CASE-183's revision of 2026-11-07,
+  which records that inbound references per code were counted on
+  2026-11-06, and CLAIM-181's of 2026-11-07 to 2026-11-10, line
+  bookkeeping only. So CLAIM-185 no longer waits on that count but on
+  its first defeater's comparison with content restated afresh,
+  CLAIM-483 still waits on a second exchange read move by move, and
+  CLAIM-181's objection, that the grammar a coded thing is filed in
+  shapes it, is still unanswered. No record that codes on first
+  occurrence or only on request has had its drift and filing cost set
+  beside this one's.
 formerly:
 - CLAIM-tmp2jolp
 title: 'Recurrence triggers persistence'
@@ -164,20 +184,6 @@ half stays [CLAIM-177](CLAIM-177.md), which is now Active. Its comparative half,
 an argument" needs the comparative half, that identity drift and not
 missing structure is what defeats such an argument, so it now rests on
 both.
-
-## Note of 2026-10-30: what holds it back
-
-Two premises are Proposed: [CLAIM-185](CLAIM-185.md), which waits on [CASE-183](../cases.d/CASE-183.md)'s inbound
-references per code, and [CLAIM-483](CLAIM-483.md), whose comparison was counted in one
-exchange. The comparison its defeat condition names has not been made: no
-record that codes on first occurrence or only on request has had its drift
-and filing cost set beside this one's, so whether "second" is the right
-number is untested. [CLAIM-181](CLAIM-181.md)'s objection, that the grammar a coded thing is
-filed in shapes it, is unanswered.
-
-## Note of 2026-11-20: what holds it back
-
-Rechecked after [CASE-183](../cases.d/CASE-183.md)'s revision of 2026-11-07, which records that inbound references per code were counted on 2026-11-06, and [CLAIM-181](CLAIM-181.md)'s of 2026-11-07 to 2026-11-10, line bookkeeping only. So [CLAIM-185](CLAIM-185.md) no longer waits on that count but on its first defeater's comparison with content restated afresh, [CLAIM-483](CLAIM-483.md) still waits on a second exchange read move by move, and [CLAIM-181](CLAIM-181.md)'s objection, that the grammar a coded thing is filed in shapes it, is still unanswered. No record that codes on first occurrence or only on request has had its drift and filing cost set beside this one's.
 
 ## Note of 2026-11-20: what the rule caps, and what it may miss
 

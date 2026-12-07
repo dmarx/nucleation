@@ -1,6 +1,12 @@
 ---
 number: 1144
 status: Proposed
+status_note: >-
+  On 2026-11-23: Which reading of 'inherent' the owner means is unruled,
+  and is already among the owner's open choices; A38 section 5 tells
+  against the strong reading, and promoting the wording as it stands
+  would assert both. The review leans to the weak one: stabilization and
+  adaptability always bear on each other.
 formerly:
 - CLAIM-tmpntzjo
 title: 'Identity stability and adaptability are in tension'
@@ -67,13 +73,6 @@ slow modes ([CLAIM-1066](CLAIM-1066.md)).
 Identity over time as transmission of organization: [CLAIM-287](CLAIM-287.md),
 [SYNTHESIS-046](../syntheses.d/SYNTHESIS-046.md). Rate differences that make constraints: [CLAIM-478](CLAIM-478.md).
 Overconsolidation: [CLAIM-758](CLAIM-758.md). Anchors that entrench: [CLAIM-184](CLAIM-184.md).
-
-## Note of 2026-11-23: what holds it back
-
-Which reading of 'inherent' the owner means is unruled, and is already among
-the owner's open choices; A38 section 5 tells against the strong reading,
-and promoting the wording as it stands would assert both. The review leans
-to the weak one: stabilization and adaptability always bear on each other.
 
 ## Note of 2026-11-23: the manuscript governance-of-possibility
 

@@ -1,6 +1,19 @@
 ---
 number: 178
 status: Proposed
+status_note: >-
+  On 2026-10-29: It generalizes from one exchange ([CLAIM-324](CLAIM-324.md)) to any
+  draft written straight from an exchange, and the comparison its defeat
+  condition names has not been made: no draft written against the record
+  has been checked, beside one written straight from an exchange, for
+  dropped commitments and unannounced changes of thesis.
+
+  On 2026-11-18: Reviewed again. Its revisions since the note of
+  2026-10-29 (versions 3 to 5) are line bookkeeping and a bears_on edge.
+  The general form still rests on one exchange ([CLAIM-324](CLAIM-324.md)), and the
+  comparison its defeat condition names, a draft written against the
+  record checked beside one written straight from an exchange, has not
+  been made.
 formerly:
 - CLAIM-tmp5o4dd
 title: 'A manuscript is a view over the argument'
@@ -150,22 +163,6 @@ keeps the rest and stays interpretive: the general form, that a draft
 written straight from an exchange behaves this way, generalizes from
 one case, and the remedy is a proposal. Its title already states the
 general form, so it was kept.
-
-## Note of 2026-10-29: what holds it back
-
-It generalizes from one exchange ([CLAIM-324](CLAIM-324.md)) to any draft written straight
-from an exchange, and the comparison its defeat condition names has not been
-made: no draft written against the record has been checked, beside one
-written straight from an exchange, for dropped commitments and unannounced
-changes of thesis.
-
-## Note of 2026-11-18: what holds it back
-
-Reviewed again. Its revisions since the note of 2026-10-29 (versions 3 to 5)
-are line bookkeeping and a bears_on edge. The general form still rests on
-one exchange ([CLAIM-324](CLAIM-324.md)), and the comparison its defeat condition names, a
-draft written against the record checked beside one written straight from an
-exchange, has not been made.
 
 ## Note of 2026-11-25: the exchange "Hyper article interpretation", U16 and U19
 

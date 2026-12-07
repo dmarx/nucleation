@@ -1,6 +1,14 @@
 ---
 number: 565
 status: Proposed
+status_note: >-
+  On 2026-10-30: Its promote_when asks that the proof of Theorem 2.1,
+  the heat-kernel limit, be followed. The companion's proof (LIT-1246,
+  Proposition 11) has a semigroup step that does not follow as written,
+  and its rate with boundary is slower than printed, which is
+  QUESTION-231, Open; the α-family's generator limit is held without
+  boundary by THEORY-744. The paper, now read in full (NOTE-1441),
+  proves neither.
 formerly:
 - THEORY-tmpk9r9m
 promote_when: >-
@@ -163,12 +171,3 @@ the walk, and the exact isometry for the 1/π-weighted diffusion distance.
 What keeps this THEORY Proposed is only the analytic half, the α-family
 and the Laplace–Beltrami limit of Theorem 2.1, whose proofs are in a
 companion paper the record does not hold.
-
-## Note of 2026-10-30: what holds it back
-
-Its promote_when asks that the proof of Theorem 2.1, the heat-kernel limit,
-be followed. The companion's proof ([LIT-1246](../literature.d/LIT-1246.md), Proposition 11) has a
-semigroup step that does not follow as written, and its rate with boundary
-is slower than printed, which is [QUESTION-231](../questions.d/QUESTION-231.md), Open; the α-family's
-generator limit is held without boundary by [THEORY-744](THEORY-744.md). The paper, now read
-in full ([NOTE-1441](../notes.d/NOTE-1441.md)), proves neither.

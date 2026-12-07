@@ -1,6 +1,13 @@
 ---
 number: 1380
 status: Proposed
+status_note: >-
+  On 2026-11-06: "Zhuk shows" asserts a correct proof, and the proofs of
+  Theorems 5.5–5.7 (§§6–9, pp. 22–75) that carry the algorithm's
+  correctness have not been read, nor any refereed account that checks
+  them. The statement, the algorithm, its polynomial running time and
+  the reduction of correctness to those three theorems (§§1–5) have been
+  read and match the title.
 formerly:
 - THEORY-tmp8numn
 promote_when: >-
@@ -87,11 +94,3 @@ Zhuk (2017; J. ACM 2020), [LIT-2023](../literature.d/LIT-2023.md); read in [NOTE
   "linked" in the paper is a local-consistency notion.
 - That the Pol–Inv correspondence is a Galois connection: standard, but not
   stated in the paper.
-
-## Note of 2026-11-06: what holds it back
-
-"Zhuk shows" asserts a correct proof, and the proofs of Theorems 5.5–5.7
-(§§6–9, pp. 22–75) that carry the algorithm's correctness have not been
-read, nor any refereed account that checks them. The statement, the
-algorithm, its polynomial running time and the reduction of correctness
-to those three theorems (§§1–5) have been read and match the title.

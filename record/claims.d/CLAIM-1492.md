@@ -1,6 +1,12 @@
 ---
 number: 1492
 status: Proposed
+status_note: >-
+  On 2026-11-29: It rests on CLAIM-1437, which is alternative D of the
+  Open QUESTION-544 and still Proposed, and no entry argues from it. Its
+  defeat condition's first horn, a ranking computed from others'
+  behaviour alone with the same uptake and effects as an
+  appraisal-bearing recommendation, is untested on the record.
 formerly:
 - CLAIM-tmptme3r
 title: 'A recommendation is a claim to preferential consumption'
@@ -73,12 +79,3 @@ It rests on [CLAIM-1437](CLAIM-1437.md), alternative D of the open [QUESTION-544
 falls with it. [CLAIM-442](CLAIM-442.md)'s claim–grant gap is where curatorial influence
 lives: a recommendation claims, and its receivers grant. [CLAIM-1484](CLAIM-1484.md) is the
 pathology where the grant runs one way.
-
-## Note of 2026-11-29: what holds it back
-
-
-It rests on [CLAIM-1437](CLAIM-1437.md), which is alternative D of the Open
-[QUESTION-544](../questions.d/QUESTION-544.md) and still Proposed, and no entry argues from it. Its defeat
-condition's first horn, a ranking computed from others' behaviour alone
-with the same uptake and effects as an appraisal-bearing recommendation, is
-untested on the record.

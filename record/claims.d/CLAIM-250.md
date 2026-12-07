@@ -1,6 +1,33 @@
 ---
 number: 250
 status: Proposed
+status_note: >-
+  On 2026-10-30: It is a normative proposal with no ground or premise of
+  its own. The justification its note of 2026-10-15 names, CLAIM-295, is
+  Proposed, and CLAIM-293 (Active) blocks the stronger route, that
+  keeping justificatory structure keeps what revision needs. No case in
+  the record tests its defeat condition. CASE-086 and CASE-090
+  illustrate the structure carrying an argument through revision.
+  Neither is a revision that kept the structure and lost what its
+  participants count as the argument, or the reverse.
+
+  On 2026-11-18: Rechecked after the revisions of CASE-086, CASE-090 and
+  CLAIM-293 (line bookkeeping of 2026-11-07, and CLAIM-293's bears_on of
+  2026-11-11) and of CLAIM-295; none changes what they hold, and
+  CLAIM-295 stays Proposed at this review. The body reports the
+  interlocutor's proposal and shows that fidelity can be defined over
+  justificatory relations while content changes; it does not argue that
+  these, rather than some core of propositions, are what should be
+  preserved, and no case tests its defeat condition. It is not adopted
+  at this review.
+
+  On 2026-11-20: Rechecked after CLAIM-295's revision of 2026-11-19,
+  which joins the work cost-structure-of-possibility and changes nothing
+  else. CLAIM-295 stays Proposed: its computational clause still has no
+  decision that a bounded agent can make with a kept history and not
+  with a state built for the same tasks, so the justification named in
+  the note of 2026-10-15 is not held. No case tests this claim's defeat
+  condition.
 formerly:
 - CLAIM-tmptwfru
 title: 'Preserve accountability, not propositions'
@@ -90,17 +117,6 @@ accountability structure need not store each derivation separately: a
 factored representation can hold exponentially many alternative
 derivations compactly. The status is unchanged.
 
-## Note of 2026-10-30: what holds it back
-
-It is a normative proposal with no ground or premise of its own. The
-justification its note of 2026-10-15 names, [CLAIM-295](CLAIM-295.md), is Proposed, and
-[CLAIM-293](CLAIM-293.md) (Active) blocks the stronger route, that keeping justificatory
-structure keeps what revision needs. No case in the record tests its
-defeat condition. [CASE-086](../cases.d/CASE-086.md) and [CASE-090](../cases.d/CASE-090.md) illustrate the structure carrying
-an argument through revision. Neither is a revision that kept the
-structure and lost what its participants count as the argument, or the
-reverse.
-
 ## Note of 2026-11-12: Hegde et al. and Lebo, Sahoo and McGuinness (eds.), read
 
 Read on 2026-11-12 among the works of the exchange "luria experiment design"; each reading's NOTE and THEORY hold the detail.
@@ -109,21 +125,6 @@ Read on 2026-11-12 among the works of the exchange "luria experiment design"; ea
 - **Lebo, Sahoo and McGuinness (eds.)** ([THEORY-1806](../theory.d/THEORY-1806.md)): PROV-O provides the what was asserted, by whom, from what, revised from what part, not the "why" or "what justified" part. Qualifies: it shows which part of CLAIM-250's structure an existing standard covers.
 
 The claim is unchanged.
-
-## Note of 2026-11-18: what holds it back
-
-Rechecked after the revisions of [CASE-086](../cases.d/CASE-086.md), [CASE-090](../cases.d/CASE-090.md) and [CLAIM-293](CLAIM-293.md) (line
-bookkeeping of 2026-11-07, and [CLAIM-293](CLAIM-293.md)'s bears_on of 2026-11-11) and of
-[CLAIM-295](CLAIM-295.md); none changes what they hold, and [CLAIM-295](CLAIM-295.md) stays Proposed at this
-review. The body reports the interlocutor's proposal and shows that fidelity
-can be defined over justificatory relations while content changes; it does
-not argue that these, rather than some core of propositions, are what should
-be preserved, and no case tests its defeat condition. It is not adopted at
-this review.
-
-## Note of 2026-11-20: what holds it back
-
-Rechecked after [CLAIM-295](CLAIM-295.md)'s revision of 2026-11-19, which joins the work cost-structure-of-possibility and changes nothing else. [CLAIM-295](CLAIM-295.md) stays Proposed: its computational clause still has no decision that a bounded agent can make with a kept history and not with a state built for the same tasks, so the justification named in the note of 2026-10-15 is not held. No case tests this claim's defeat condition.
 
 ## Note of 2026-12-02: the exchange "Philosophical Discourse on Care Transfer", A7 §V
 

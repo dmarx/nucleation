@@ -1,6 +1,11 @@
 ---
 number: 753
 status: Proposed
+status_note: >-
+  On 2026-11-18: Filed Proposed with the narrowing of CLAIM-689.
+  THEORY-047's account of introjection is unanswered: the claim needs an
+  argument that formation under control bears on autonomy and not on a
+  want's worth.
 formerly:
 - CLAIM-tmpq1p1x
 title: 'Formation alone cannot ground want critique'
@@ -57,9 +62,3 @@ autonomously the person acts on it. That discriminates among socially
 formed wants by their formation, with no appeal to worth. The claim stands
 only if such accounts speak to whose a want is (the authenticity line,
 [QUESTION-057](../questions.d/QUESTION-057.md)) and not to what it is worth; no argument here shows that yet.
-
-## Note of 2026-11-18: what holds it back
-
-Filed Proposed with the narrowing of [CLAIM-689](CLAIM-689.md). [THEORY-047](../theory.d/THEORY-047.md)'s account of
-introjection is unanswered: the claim needs an argument that formation
-under control bears on autonomy and not on a want's worth.

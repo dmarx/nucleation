@@ -1,6 +1,20 @@
 ---
 number: 191
 status: Proposed
+status_note: >-
+  On 2026-11-20: Two premises are Proposed. CLAIM-090, on which the
+  direction clause rests, waits on a chain whose endpoint matches a
+  prior measured on its own transmitters (QUESTION-137); CLAIM-182, on
+  which the code clause rests, waits on a count of re-derivation before
+  and after the same stored content got addresses. The direction
+  prediction itself is untested in this claim's setting: no blind rating
+  of re-derivations across sessions is held.
+
+  On 2026-11-23: Checked CLAIM-772's revisions of 2026-11-20 and
+  2026-11-21, which read this claim's direction clause and do not test
+  it, and CASE-393, which rated no direction. CLAIM-090 and CLAIM-182
+  remain Proposed, and no blind rating of re-derivations across sessions
+  is held.
 formerly:
 - CLAIM-tmpnf0d8
 title: 'Restatements drift toward collaborators'' framings'
@@ -150,16 +164,6 @@ the formal-apparatus line, and this claim's `rests_on` now names
 are where the record first argued the point. The change is that setting
 pragmatic-transport aside no longer takes this premise with it.
 
-## Note of 2026-11-20: what holds it back
-
-Two premises are Proposed. [CLAIM-090](CLAIM-090.md), on which the direction clause
-rests, waits on a chain whose endpoint matches a prior measured on its
-own transmitters ([QUESTION-137](../questions.d/QUESTION-137.md)); [CLAIM-182](CLAIM-182.md), on which the code clause
-rests, waits on a count of re-derivation before and after the same
-stored content got addresses. The direction prediction itself is
-untested in this claim's setting: no blind rating of re-derivations
-across sessions is held.
-
 ## Note of 2026-11-20: two shapes of directed drift
 
 This claim says restatements drift "toward the collaborators' own framings
@@ -194,10 +198,3 @@ items, once restated, keep their identity as well as coded ones. That
 half is not testable from the reconstructions either: they report a
 restatement almost only when it fails ([CLAIM-1056](CLAIM-1056.md)). The blind rating
 still needs verbatim transcripts. No change of status or title.
-
-## Note of 2026-11-23: what holds it back
-
-Checked [CLAIM-772](CLAIM-772.md)'s revisions of 2026-11-20 and 2026-11-21, which read this
-claim's direction clause and do not test it, and [CASE-393](../cases.d/CASE-393.md), which rated
-no direction. [CLAIM-090](CLAIM-090.md) and [CLAIM-182](CLAIM-182.md) remain Proposed, and no blind rating
-of re-derivations across sessions is held.

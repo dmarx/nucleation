@@ -1,6 +1,11 @@
 ---
 number: 882
 status: Proposed
+status_note: >-
+  On 2026-10-30: No simulation in the record shows a property of the
+  hyper-model that a hierarchical Gaussian filter lacks, and no measure
+  of global precision control taken apart from reports of awareness is
+  in the record. The paper has neither (NOTE-1063).
 formerly:
 - THEORY-tmpw19hw
 promote_when: >-
@@ -137,10 +142,3 @@ Nothing was tested. The paper argues by construction and redescription.
 - **[THEORY-883](THEORY-883.md)** (Whyte et al.) is the access criterion this paper
   calls complementary. **[THEORY-876](THEORY-876.md)** (IWMT) shares the coherent world
   model and differs on embodiment, which this paper does not require.
-
-## Note of 2026-10-30: what holds it back
-
-No simulation in the record shows a property of the hyper-model that a
-hierarchical Gaussian filter lacks, and no measure of global precision
-control taken apart from reports of awareness is in the record. The paper
-has neither ([NOTE-1063](../notes.d/NOTE-1063.md)).

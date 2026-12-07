@@ -1,6 +1,13 @@
 ---
 number: 92
 status: Proposed
+status_note: >-
+  On 2026-10-29: The record states no processing condition that
+  separates Block's machine from intelligent systems without excluding
+  humans, Martians or learning machines, and it holds no behaviourist
+  reply to the machine. LIT-440 and LIT-398 are read in full (NOTE-350,
+  NOTE-353) and neither takes up the lookup machine, so the reply the
+  promote_when asks for has to come from another work.
 formerly:
 - THEORY-tmp9a8ew
 promote_when: >-
@@ -227,12 +234,3 @@ that no behavioural test of bounded length certifies intelligence without
 a claim about how the responses are produced is a claim about what a
 measurement cannot tell you. The reading here is about the nature of
 intelligence.
-
-## Note of 2026-10-29: what holds it back
-
-The record states no processing condition that separates Block's machine
-from intelligent systems without excluding humans, Martians or learning
-machines, and it holds no behaviourist reply to the machine. [LIT-440](../literature.d/LIT-440.md) and
-[LIT-398](../literature.d/LIT-398.md) are read in full ([NOTE-350](../notes.d/NOTE-350.md), [NOTE-353](../notes.d/NOTE-353.md)) and neither takes up the
-lookup machine, so the reply the promote_when asks for has to come from
-another work.

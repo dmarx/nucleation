@@ -1,6 +1,25 @@
 ---
 number: 155
 status: Proposed
+status_note: >-
+  On 2026-10-29: CLAIM-485, Active since the twelfth status review,
+  holds that allocating authority among one's own processes by standards
+  one cannot revise makes a system no more self-governing, in TERM-045's
+  sense 5, than an external scheduler would. This claim's case for
+  "closer to a self, in the self-governing sense" is that a
+  will-organization supplies "standards that decide among its own
+  regimes", which is that allocation. Until the claim is narrowed to
+  willed agents whose will-organization can revise those standards
+  (TERM-023's transformation dimension), or argues against CLAIM-485,
+  the comparison in sense 5 is unsupported. TERM-048's "What it is not",
+  which gives a willed agent "something like the self-governance unity",
+  carries the same tension.
+
+  On 2026-11-06: Rechecked after TERM-045's versions 6 and 7
+  (2026-10-29, 2026-11-01). Both concern the self-model senses, not
+  sense 5, so the tension the note of 2026-10-29 names stands. The claim
+  is neither narrowed to willed agents that can revise their allocating
+  standards nor argued against CLAIM-485.
 formerly:
 - CLAIM-tmp4g4je
 title: 'Willed agency between agency and selfhood'
@@ -102,21 +121,3 @@ scoping decision for the paper. It is no longer the only answer.
 - **That will is required for selfhood in the subject sense.** A subject
   without governance over several regimes is not ruled out.
 - **That any firm is a willed agent.** That is the test, applied.
-
-## Note of 2026-10-29: what holds it back
-
-[CLAIM-485](CLAIM-485.md), Active since the twelfth status review, holds that allocating
-authority among one's own processes by standards one cannot revise makes a
-system no more self-governing, in [TERM-045](../terms.d/TERM-045.md)'s sense 5, than an external
-scheduler would. This claim's case for "closer to a self, in the
-self-governing sense" is that a will-organization supplies "standards that
-decide among its own regimes", which is that allocation. Until the claim is
-narrowed to willed agents whose will-organization can revise those
-standards ([TERM-023](../terms.d/TERM-023.md)'s transformation dimension), or argues against
-[CLAIM-485](CLAIM-485.md), the comparison in sense 5 is unsupported. [TERM-048](../terms.d/TERM-048.md)'s "What it is
-not", which gives a willed agent "something like the self-governance
-unity", carries the same tension.
-
-## Note of 2026-11-06: what holds it back
-
-Rechecked after [TERM-045](../terms.d/TERM-045.md)'s versions 6 and 7 (2026-10-29, 2026-11-01). Both concern the self-model senses, not sense 5, so the tension the note of 2026-10-29 names stands. The claim is neither narrowed to willed agents that can revise their allocating standards nor argued against [CLAIM-485](CLAIM-485.md).

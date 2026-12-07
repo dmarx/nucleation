@@ -1,6 +1,16 @@
 ---
 number: 69
 status: Proposed
+status_note: >-
+  On 2026-10-30: Two of the promote_when's findings are still not read
+  first-hand: the growth of relaxation time before the switch, predicted
+  in LIT-1851 and shown in Scholz, Kelso and Schöner 1987 (Physics
+  Letters A 123:390), which is not filed; and hysteresis, which HKB 1985
+  reports from Kelso's earlier experiments without data. The switch's
+  direction and the critical fluctuations are now read first-hand
+  (LIT-1851). What CLAIM-172 needs of it, the model and the
+  fluctuations, is split off as THEORY-1227, Active. A further split
+  frees nothing: ARG-016 rests on CLAIM-169, Proposed.
 formerly:
 - THEORY-tmpjmrqg
 promote_when: >-
@@ -199,15 +209,3 @@ read.
   for relative coordination between people, the second as a system already
   explained by its own collective variable, which a Markov-blanket
   partition does not improve on.
-
-## Note of 2026-10-30: what holds it back
-
-Two of the promote_when's findings are still not read first-hand: the growth
-of relaxation time before the switch, predicted in [LIT-1851](../literature.d/LIT-1851.md) and shown in
-Scholz, Kelso and Schöner 1987 (Physics Letters A 123:390), which is not
-filed; and hysteresis, which HKB 1985 reports from Kelso's earlier
-experiments without data. The switch's direction and the critical
-fluctuations are now read first-hand ([LIT-1851](../literature.d/LIT-1851.md)). What [CLAIM-172](../claims.d/CLAIM-172.md)
-needs of it, the model and the fluctuations, is split off as [THEORY-1227](THEORY-1227.md),
-Active. A further split frees nothing: [ARG-016](../arguments.d/ARG-016.md) rests on [CLAIM-169](../claims.d/CLAIM-169.md),
-Proposed.

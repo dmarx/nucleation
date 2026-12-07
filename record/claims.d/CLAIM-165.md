@@ -1,6 +1,28 @@
 ---
 number: 165
 status: Proposed
+status_note: >-
+  On 2026-10-30: Kept Proposed by the eighteenth status review. It has
+  no defeat condition, and its body calls it "a marker for the subject
+  sense, not a verdict": without a criterion for when an organized whole
+  is a subject (QUESTION-046), "not a subject" is a stipulation, as that
+  question says of this claim. CLAIM-175's objection is written in
+  (version 2) and is not what holds it.
+
+  On 2026-11-06: Rechecked after QUESTION-046's note of 2026-11-01, from
+  Metzinger's contraction principle. It leaves that question Open and
+  supplies no criterion for when an organized whole is a subject, so
+  "not a subject" is still a stipulation, as the note of 2026-10-30
+  says.
+
+  On 2026-11-23: <!-- inactive-ok-block: CASE-350 CLAIM-927 — Proposed;
+  the measure checked --> Rechecked after NOTE-1728 (LIT-2348), which
+  only marks a homonym, and QUESTION-046's note of 2026-11-22: CASE-350
+  and CLAIM-927 give one measure (Phi_AR with an exclusion rule) under
+  which a coupled whole is the subject by degree of coupling across its
+  seams, which QUESTION-046 itself says does not answer it. No criterion
+  for when an organized whole is a subject is held, so 'not a subject'
+  is still a stipulation.
 formerly:
 - CLAIM-tmpk62ey
 title: 'Entrained dancers are still two subjects'
@@ -73,32 +95,9 @@ characterize the combined form first and then ask which sense of "self", if
 any, it earns. Until that is done this objection is a marker for the
 subject sense, not a verdict.
 
-## Note of 2026-10-30: what holds it back
-
-Kept Proposed by the eighteenth status review. It has no defeat condition,
-and its body calls it "a marker for the subject sense, not a verdict":
-without a criterion for when an organized whole is a subject
-([QUESTION-046](../questions.d/QUESTION-046.md)), "not a subject" is a stipulation, as that question says of
-this claim. [CLAIM-175](CLAIM-175.md)'s objection is written in (version 2) and is not
-what holds it.
-
-## Note of 2026-11-06: what holds it back
-
-Rechecked after [QUESTION-046](../questions.d/QUESTION-046.md)'s note of 2026-11-01, from Metzinger's contraction principle. It leaves that question Open and supplies no criterion for when an organized whole is a subject, so "not a subject" is still a stipulation, as the note of 2026-10-30 says.
-
 ## Note of 2026-11-12: Kinder, Stelzer, Arck and Way, read
 
 From the reading in [NOTE-1728](../notes.d/NOTE-1728.md) ([LIT-2348](../literature.d/LIT-2348.md)), the reader's assessment as
 checked by the filer: - Main's **CLAIM-165**, **[CLAIM-172](CLAIM-172.md)** and others use
 "extended self" in a different (cognitive/agential) sense: a homonym the
 filer should not conflate.
-
-## Note of 2026-11-23: what holds it back
-
-<!-- inactive-ok-block: CASE-350 CLAIM-927 — Proposed; the measure checked -->
-Rechecked after [NOTE-1728](../notes.d/NOTE-1728.md) ([LIT-2348](../literature.d/LIT-2348.md)), which only marks a homonym, and
-[QUESTION-046](../questions.d/QUESTION-046.md)'s note of 2026-11-22: [CASE-350](../cases.d/CASE-350.md) and [CLAIM-927](CLAIM-927.md) give one measure
-(Phi_AR with an exclusion rule) under which a coupled whole is the subject
-by degree of coupling across its seams, which [QUESTION-046](../questions.d/QUESTION-046.md) itself says does
-not answer it. No criterion for when an organized whole is a subject is
-held, so 'not a subject' is still a stipulation.

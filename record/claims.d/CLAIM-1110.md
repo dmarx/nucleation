@@ -1,6 +1,10 @@
 ---
 number: 1110
 status: Proposed
+status_note: >-
+  On 2026-11-23: CASE-421 is now Active and reproduces; what holds this
+  claim is the owner's choice between it and CLAIM-1141, its live
+  objection, under ADR-127.
 formerly:
 - CLAIM-tmphrp1s
 title: 'Matched-score loss supports endogenous revision'
@@ -89,9 +93,3 @@ That the forager's norm is its own in Bickhard's full sense: the modeller
 still wrote the dissolution condition and the learning rule, which no
 construction removes ([CASE-241](../cases.d/CASE-241.md), "What it cannot show"). Only that the
 second defeater, as worded, is not the test of it.
-
-## Note of 2026-11-23: what holds it back
-
-[CASE-421](../cases.d/CASE-421.md) is now Active and reproduces; what holds this claim is the
-owner's choice between it and [CLAIM-1141](CLAIM-1141.md), its live objection, under
-[ADR-127](../decisions.d/ADR-127.md).

@@ -1,6 +1,12 @@
 ---
 number: 1530
 status: Proposed
+status_note: >-
+  On 2026-11-06: No intervention on dorsolateral prefrontal feedback
+  during choices between equally valued options is in the record. The
+  one model the stalemate mechanism comes from, Voigt's (NOTE-1517),
+  allocates the stalemate-breaking attention bottom-up through the
+  precuneus and reports the value update only as a correlation.
 formerly:
 - THEORY-tmpa95f7
 promote_when: >-
@@ -53,7 +59,3 @@ Nothing was measured. The dlPFC criterion is inferred from reviews saying prefro
 
 - That the subject is non-reducible ([THEORY-1314](THEORY-1314.md)).
 - That attention so defined is free will.
-
-## Note of 2026-11-06: what holds it back
-
-No intervention on dorsolateral prefrontal feedback during choices between equally valued options is in the record. The one model the stalemate mechanism comes from, Voigt's ([NOTE-1517](../notes.d/NOTE-1517.md)), allocates the stalemate-breaking attention bottom-up through the precuneus and reports the value update only as a correlation.

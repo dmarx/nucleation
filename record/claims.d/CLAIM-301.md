@@ -1,6 +1,24 @@
 ---
 number: 301
 status: Proposed
+status_note: >-
+  On 2026-10-30: Mitra, Singhal and Buckley (LIT-1079) are now read
+  (NOTE-1460). Their feedback loop, in which documents retrieved under
+  one aspect supply the terms that pull the query further toward it, is
+  the claim's selection-and-reinforcement loop at the level of the
+  query, but over one round with the need held fixed, so it gives no
+  evidence that the question drifts. The claim's case, the exchange's
+  drift from A2 to A14, is in the body and not filed as a CASE, and A21
+  §7's study at matched budgets, which the defeated_if names, has not
+  been run.
+
+  On 2026-11-18: Reviewed again; nothing the note of 2026-10-30 names
+  has moved. The exchange's drift from A2 to A14 is still not filed as a
+  CASE, and A21 §7's study at matched budgets has not been run. The one
+  instance in the body shows question drift corrected from outside, but
+  not that the selection-and-reinforcement loop produced it rather than
+  the pull toward the collaborator's framing that CLAIM-191 reads, and
+  the title's mechanism needs the first.
 formerly:
 - CLAIM-tmps7uw8
 title: 'Retrieval can turn framings into premises'
@@ -97,24 +115,3 @@ reading.
 is biased, and "What it does not say" has said so since the claim was filed.
 The title's pathology is turning a provisional interpretation into a premise,
 which is where [CLAIM-292](CLAIM-292.md) puts it too.
-
-## Note of 2026-10-30: what holds it back
-
-Mitra, Singhal and Buckley ([LIT-1079](../literature.d/LIT-1079.md)) are now read ([NOTE-1460](../notes.d/NOTE-1460.md)). Their
-feedback loop, in which documents retrieved under one aspect supply the
-terms that pull the query further toward it, is the claim's
-selection-and-reinforcement loop at the level of the query, but over one
-round with the need held fixed, so it gives no evidence that the question
-drifts. The claim's case, the exchange's drift from A2 to A14, is in the
-body and not filed as a CASE, and A21 §7's study at matched budgets, which
-the defeated_if names, has not been run.
-
-## Note of 2026-11-18: what holds it back
-
-Reviewed again; nothing the note of 2026-10-30 names has moved. The
-exchange's drift from A2 to A14 is still not filed as a CASE, and A21 §7's
-study at matched budgets has not been run. The one instance in the body
-shows question drift corrected from outside, but not that the
-selection-and-reinforcement loop produced it rather than the pull toward the
-collaborator's framing that [CLAIM-191](CLAIM-191.md) reads, and the title's mechanism needs
-the first.

@@ -1,6 +1,13 @@
 ---
 number: 426
 status: Proposed
+status_note: >-
+  On 2026-10-30: The claim's own second defeat condition is unanswered:
+  nothing in the record says whether a judgement's circulation, when it
+  helps bring about what it says, is better described as a new ground
+  for a judgement about the future, in which case CLAIM-425's rule
+  survives intact. And the read sources (Land, Soros) give no condition
+  for telling which judgements' circulation helps make them true.
 formerly:
 - CLAIM-tmpqodkz
 title: 'Self-fulfilling judgements: visibility is evidence'
@@ -159,15 +166,6 @@ each of them". That is the attributed plurality [CLAIM-425](CLAIM-425.md) discou
 as evidence about the future.
 
 The title and status are unchanged.
-
-## Note of 2026-10-30: what holds it back
-
-The claim's own second defeat condition is unanswered: nothing in the
-record says whether a judgement's circulation, when it helps bring
-about what it says, is better described as a new ground for a
-judgement about the future, in which case [CLAIM-425](CLAIM-425.md)'s rule survives
-intact. And the read sources (Land, Soros) give no condition for
-telling which judgements' circulation helps make them true.
 
 ## Note of 2026-11-19: Krohn and Weninger, read
 A parallel, close to evidence in form ([NOTE-2140](../notes.d/NOTE-2140.md)): the chance that a proposed subreddit is created rises with how often it is linked, saturating near a third at about twenty links. The links are proposals or jokes, not judgements, and the result is correlational.

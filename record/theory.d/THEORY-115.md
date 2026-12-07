@@ -1,6 +1,15 @@
 ---
 number: 115
 status: Proposed
+status_note: >-
+  On 2026-10-29: No held source measures the barrier above the
+  endpoints' mean while shared structure is varied, with a
+  same-objective control. Mirzadeh et al.'s breaking cases plot raw
+  loss, which the continual endpoint's forgetting largely explains.
+  FedAvg models of one objective from one start (LIT-666) show a barrier
+  that grows with heterogeneity, so it is not shown that losing shared
+  structure, rather than how the objective is optimised, is what breaks
+  the connection.
 formerly:
 - THEORY-tmpqf08n
 promote_when: >-
@@ -171,16 +180,6 @@ ridge (Fig. 2, Fig. 9; CIFAR-100, 10 seeds).
   pretrained model, from a line between two runs to a region spanned by
   many, with the shared structure graded by dataset, task family and
   general language classification.
-
-## Note of 2026-10-29: what holds it back
-
-No held source measures the barrier above the endpoints' mean while shared
-structure is varied, with a same-objective control. Mirzadeh et al.'s
-breaking cases plot raw loss, which the continual endpoint's forgetting
-largely explains. FedAvg models of one objective from one start ([LIT-666](../literature.d/LIT-666.md))
-show a barrier that grows with heterogeneity, so it is not shown that
-losing shared structure, rather than how the objective is optimised, is
-what breaks the connection.
 
 ## Note of 2026-11-15: Zhou, Chen, Chen, Zhang & Yan (2024), read
 

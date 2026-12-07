@@ -1,6 +1,21 @@
 ---
 number: 412
 status: Proposed
+status_note: >-
+  On 2026-10-30: The qualifying organization is not stated: part 3 names
+  it only as perspectival organization, and no statement of it
+  independent of report meets CLAIM-411's defeater (QUESTION-254). Two
+  objections the body records are unanswered: that the identity is
+  eliminativism by another name (Negro, THEORY-868), and that nothing
+  means anything to a system unless there is already something it is
+  like to be it, which is the circularity its own defeated_if names.
+
+  On 2026-11-06: Rechecked after the Metzinger readings and
+  QUESTION-254's note of 2026-11-01. Metzinger's modelled tonic
+  alertness is a candidate organization of the right form, stated
+  without report-independent evidence, so QUESTION-254 stays Open. The
+  two objections the note of 2026-10-30 names, eliminativism
+  (THEORY-868) and the circularity, are still unanswered.
 formerly:
 - CLAIM-tmpdga80
 title: 'Experience is constituted by interpretation'
@@ -407,16 +422,6 @@ claim owes the further organizational condition, which it names as
 perspectival organization and has not yet stated in a form that meets
 [CLAIM-411](CLAIM-411.md)'s defeater.
 
-## Note of 2026-10-30: what holds it back
-
-The qualifying organization is not stated: part 3 names it only as
-perspectival organization, and no statement of it independent of report
-meets [CLAIM-411](CLAIM-411.md)'s defeater ([QUESTION-254](../questions.d/QUESTION-254.md)). Two objections the body
-records are unanswered: that the identity is eliminativism by another
-name (Negro, [THEORY-868](../theory.d/THEORY-868.md)), and that nothing means anything to a system
-unless there is already something it is like to be it, which is the
-circularity its own defeated_if names.
-
 ## Note of 2026-11-01: Metzinger on minimal phenomenal experience
 
 The body cites Metzinger's unity without a self-model ([THEORY-063](../theory.d/THEORY-063.md)) as
@@ -454,7 +459,3 @@ places. None of them meets the defeater.
 The evidence for the minimal case is retrospective report, and the 2024
 book grants that such reports cannot show that the state was selfless when
 it occurred ([THEORY-1295](../theory.d/THEORY-1295.md)). No status, title or warrant changes.
-
-## Note of 2026-11-06: what holds it back
-
-Rechecked after the Metzinger readings and [QUESTION-254](../questions.d/QUESTION-254.md)'s note of 2026-11-01. Metzinger's modelled tonic alertness is a candidate organization of the right form, stated without report-independent evidence, so [QUESTION-254](../questions.d/QUESTION-254.md) stays Open. The two objections the note of 2026-10-30 names, eliminativism ([THEORY-868](../theory.d/THEORY-868.md)) and the circularity, are still unanswered.

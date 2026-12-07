@@ -1,6 +1,16 @@
 ---
 number: 415
 status: Proposed
+status_note: >-
+  On 2026-10-30: The first clause now has one read field result
+  (LIT-1857). Its mechanism is compliance under fear of censure, so the
+  claim must still say which side of its defeat condition such conduct
+  falls on, and the result rests on one interaction at p = .05 with no
+  untreated control. The third clause, that resisting a judgement makes
+  it consequential, has no read result: it rests on Cooley's statement
+  and the constructed CASE-142. The one cited case of private change,
+  Prentice and Miller's men (LIT-1370), is unread, and the authors' 1998
+  cohort did not reproduce it.
 formerly:
 - CLAIM-tmp3gvbj
 title: 'Organized by a judgement no collective holds'
@@ -235,19 +245,7 @@ was written to keep apart.
   underestimation of the variability of the group" (p. 2174). This is
   close to step 1, and unmeasured.
 
-## Note of 2026-10-30: what holds it back
-
-The first clause now has one read field result ([LIT-1857](../literature.d/LIT-1857.md)). Its
-mechanism is compliance under fear of censure, so the claim must still
-say which side of its defeat condition such conduct falls on, and the
-result rests on one interaction at p = .05 with no untreated control.
-The third clause, that resisting a judgement makes it consequential, has
-no read result: it rests on Cooley's statement and the constructed
-[CASE-142](../cases.d/CASE-142.md). The one cited case of private change, Prentice and Miller's men
-([LIT-1370](../literature.d/LIT-1370.md)), is unread, and the authors' 1998 cohort did not reproduce it.
-
 ## Note of 2026-11-24: the exchange 'Memes, Contracts, and Systemic Normativity', A12 and A13
-
 
 A12 §12 offers affect as the mechanism of this claim's second clause:
 "External characterization need not acquire authority through belief

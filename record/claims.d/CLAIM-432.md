@@ -1,6 +1,13 @@
 ---
 number: 432
 status: Proposed
+status_note: >-
+  On 2026-10-30: Its premises CLAIM-039 and CLAIM-271 are Proposed: the
+  first waits on an answer to THEORY-101's identification of valence
+  with a felt state, the second on French's and Pettit's readings
+  (THEORY-131, THEORY-139). Its live objection CLAIM-431 is unanswered
+  here, and part 5's test, whether a corporation changed only by
+  sanction reverts when the sanction lifts, has not been run.
 formerly:
 - CLAIM-tmpi98gg
 title: 'A corporation can lack remorse functionally'
@@ -257,15 +264,6 @@ for it is [QUESTION-267](../questions.d/QUESTION-267.md). On this reading, wheth
 valence at all becomes a question about its dynamics, not about whether
 it is conscious, and the Veit–List route above loses its force against
 the functional claim, whatever it says about feeling.
-
-## Note of 2026-10-30: what holds it back
-
-Its premises [CLAIM-039](CLAIM-039.md) and [CLAIM-271](CLAIM-271.md) are Proposed: the first waits on an
-answer to [THEORY-101](../theory.d/THEORY-101.md)'s identification of valence with a felt state, the
-second on French's and Pettit's readings ([THEORY-131](../theory.d/THEORY-131.md), [THEORY-139](../theory.d/THEORY-139.md)). Its
-live objection [CLAIM-431](CLAIM-431.md) is unanswered here, and part 5's test, whether a
-corporation changed only by sanction reverts when the sanction lifts, has
-not been run.
 
 ## Note of 2026-11-11: remorse on claims or on grants, and the admission condition
 

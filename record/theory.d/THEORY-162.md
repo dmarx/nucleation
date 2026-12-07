@@ -1,6 +1,28 @@
 ---
 number: 162
 status: Proposed
+status_note: >-
+  On 2026-10-28: The status review of this date keeps this reading
+  Proposed (ADR-057). The three readings are full reads (NOTE-608,
+  NOTE-617, NOTE-602), but `promote_when` asks for a developed static
+  rival, read and checked against the marble and spouse, "might"-order
+  and declaration and assertion contrasts. None is held. The first
+  candidate is Mandelkern, *Bounded Meaning* (2024), its chapters on
+  anaphora and modality, or else Elbourne (2005). Neither has an open
+  copy, so this waits on a copy from the owner.
+
+  CLAIM-061 now cites this reading as corroboration, not as a ground,
+  since applying it to translation "is a further step these sources do
+  not take".
+
+  On 2026-10-30: `promote_when` still asks for a developed static rival,
+  read and checked against the marble and spouse, "might"-order, and
+  declaration and assertion contrasts, and none is held. Mandelkern's
+  *Bounded Meaning* (2024) and Elbourne (2005) are unfiled and have no
+  open copy, so this waits on a copy from the owner. CLAIM-061's
+  revision of 2026-10-30 removed two unread works (LIT-785, LIT-780)
+  from its grounds and kept this reading under corroborated_by; it does
+  not bear on the rival.
 formerly:
 - THEORY-tmp5ncrn
 promote_when: >-
@@ -109,29 +131,6 @@ falls short.
 - **Not a measurement.** No source gives an observable or an experiment
   that separates the effects. The evidence is intuitive judgement and
   formal construction.
-
-## Note of 2026-10-28: what holds it back
-
-The status review of this date keeps this reading Proposed ([ADR-057](../decisions.d/ADR-057.md)). The
-three readings are full reads ([NOTE-608](../notes.d/NOTE-608.md), [NOTE-617](../notes.d/NOTE-617.md), [NOTE-602](../notes.d/NOTE-602.md)), but
-`promote_when` asks for a developed static rival, read and checked against
-the marble and spouse, "might"-order and declaration and assertion
-contrasts. None is held. The first candidate is Mandelkern, *Bounded
-Meaning* (2024), its chapters on anaphora and modality, or else Elbourne
-(2005). Neither has an open copy, so this waits on a copy from the owner.
-
-[CLAIM-061](../claims.d/CLAIM-061.md) now cites this reading as corroboration, not as a ground, since
-applying it to translation "is a further step these sources do not take".
-
-## Note of 2026-10-30: what holds it back
-
-`promote_when` still asks for a developed static rival, read and checked
-against the marble and spouse, "might"-order, and declaration and assertion
-contrasts, and none is held. Mandelkern's *Bounded Meaning* (2024) and
-Elbourne (2005) are unfiled and have no open copy, so this waits on a copy
-from the owner. [CLAIM-061](../claims.d/CLAIM-061.md)'s revision of 2026-10-30 removed two unread works
-([LIT-785](../literature.d/LIT-785.md), [LIT-780](../literature.d/LIT-780.md)) from its grounds and kept this reading under
-corroborated_by; it does not bear on the rival.
 
 ## Note of 2026-11-22: Dunfield and Krishnaswami, read
 

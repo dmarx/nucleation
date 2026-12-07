@@ -1,6 +1,14 @@
 ---
 number: 593
 status: Proposed
+status_note: >-
+  On 2026-10-29: Kept Proposed by the sixteenth status review. NOTE-150
+  read the paper in full, and the paper runs no test. No experiment in
+  the record separates a frame from attention or imagery with the
+  individuated object as the measure, and the criterion promote_when
+  asks for first, saying which learned tunings are frames, is not
+  stated. The evidence it rereads shows changed weightings and
+  estimates, not different objects.
 formerly:
 - THEORY-tmpns74h
 promote_when: >-
@@ -138,12 +146,3 @@ would test it is in `promote_when`.
 - Cross-modal integration and unity ([LIT-190](../literature.d/LIT-190.md)) is the record's nearest
   neighbour on multisensory binding, about consciousness rather than object
   individuation.
-
-## Note of 2026-10-29: what holds it back
-
-Kept Proposed by the sixteenth status review. [NOTE-150](../notes.d/NOTE-150.md) read the paper in
-full, and the paper runs no test. No experiment in the record separates a
-frame from attention or imagery with the individuated object as the
-measure, and the criterion promote_when asks for first, saying which
-learned tunings are frames, is not stated. The evidence it rereads shows
-changed weightings and estimates, not different objects.

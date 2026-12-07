@@ -3,6 +3,14 @@ number: 728
 formerly:
 - CLAIM-tmpdic1g
 status: Proposed
+status_note: >-
+  On 2026-11-18: Grossman and Hart (THEORY-1985) and Hart's lecture
+  (THEORY-1979), read, say the holder bargains rather than decides and
+  that residual control acts ex ante, through anticipation; that stands
+  against the last clause, "exercised, and seen, only when an uncovered
+  contingency arises", and is unanswered, since the ARG the note of
+  2026-11-17 asks for is not filed. It is also stated in TERM-124, which
+  is not adopted.
 title: 'Residual control leaves terms at discretion'
 statement: >-
   In an incomplete contract the party holding residual rights of control
@@ -151,10 +159,6 @@ Grossman and Hart 1986, read ([NOTE-2063](../notes.d/NOTE-2063.md), [THEORY-1985
 
 Hart 2016, read in part ([NOTE-2052](../notes.d/NOTE-2052.md), [THEORY-1979](../theory.d/THEORY-1979.md)), as the neighbour of Hart and Moore 1990 ([LIT-2742](../literature.d/LIT-2742.md), Unfetched): it corroborates the first clause in an author's words, "who has the right to decide about the missing things? We called this right the residual control or decision right" (§2) ([THEORY-1979](../theory.d/THEORY-1979.md) carries `corroborates`). The veto example is a clean case of discretion over an uncovered contingency: "Now that the manager is an employee she has to get permission to implement the idea from her boss: the owner of the power plant has veto power." It qualifies the claim's worker example: property rights theory "emphasizes control over physical (more generally non-human) assets", and "purchasing the mine would not be worth much if the coal mine manager is indispensable", so power over a worker runs through the assets she needs and her replaceability, not the employment label. And "the power plant does anticipate that it will be at the mercy of the coal mine": the discretion shapes conduct before the contingency, as in Grossman and Hart. No status changes.
 
-## Note of 2026-11-18: what holds it back
-
-Grossman and Hart ([THEORY-1985](../theory.d/THEORY-1985.md)) and Hart's lecture ([THEORY-1979](../theory.d/THEORY-1979.md)), read, say the holder bargains rather than decides and that residual control acts ex ante, through anticipation; that stands against the last clause, "exercised, and seen, only when an uncovered contingency arises", and is unanswered, since the ARG the note of 2026-11-17 asks for is not filed. It is also stated in [TERM-124](../terms.d/TERM-124.md), which is not adopted.
-
 ## Note of 2026-11-22: the argument of 2026-11-17 is now filed ([LEAD-133](../leads.d/LEAD-133.md))
 <!-- inactive-ok-file: ARG-210 — Rejected; the argument this note files -->
 
@@ -219,7 +223,6 @@ contracts, and a reading of it as part of an organization's character
 
 ## Note of 2026-11-24: the exchange 'Memes, Contracts, and Systemic Normativity', A48 §§7–8
 
-
 A48 cites this claim for "Residual authority under incomplete contracts",
 rightly, and applies it to the corporation's non-shareholders through Blair
 and Stout's team production theory ([LIT-3217](../literature.d/LIT-3217.md), registered unread).
@@ -235,7 +238,6 @@ an application of the claim to corporate governance, used in
 [CLAIM-1252](CLAIM-1252.md). The claim is unchanged. The wording of this note is the assistant's (Claude, in this session), reporting A's (ChatGPT's) text; adopting what it reports is the owner's call.
 
 ## Note of 2026-12-02: the exchange "Branch · Branch · Propose Executive Summaries", A73 §5 C6
-
 
 A73 §5 C6 of the exchange "Branch · Branch · Propose Executive Summaries"
 (ChatGPT, 2026-11-30 to 2026-12-01), "Residual control becomes

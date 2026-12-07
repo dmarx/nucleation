@@ -1,6 +1,15 @@
 ---
 number: 138
 status: Proposed
+status_note: >-
+  On 2026-10-29: Whether the remedy concedes anything turns on whether
+  independently specified relations that are concrete, determinate or
+  modal count as non-structural input. Esfeld and Lam ([NOTE-695](../notes.d/NOTE-695.md)) accept
+  the remedy and deny the cost, and the ontic reading in [NOTE-038](../notes.d/NOTE-038.md)'s C4
+  escapes Newman by refusing extensional relations; this claim records
+  that dispute and does not answer it. Promoting it would also require
+  writing the concession into [CLAIM-136](CLAIM-136.md), whose revision waits on the
+  owner's choice between its strict and weak versions.
 formerly:
 - CLAIM-tmpayhau
 title: 'Newman objection is the collapse objection'
@@ -171,14 +180,3 @@ remedy adds, so this claim's cost carries over: the general frame does not
 escape Newman by being about constraints, it pays as the communicative
 case pays, with a "partly". The observation is the filer's; the exchange
 did not draw it.
-
-## Note of 2026-10-29: what holds it back
-
-Whether the remedy concedes anything turns on whether independently
-specified relations that are concrete, determinate or modal count as
-non-structural input. Esfeld and Lam ([NOTE-695](../notes.d/NOTE-695.md)) accept the remedy and deny
-the cost, and the ontic reading in [NOTE-038](../notes.d/NOTE-038.md)'s C4 escapes Newman by refusing
-extensional relations; this claim records that dispute and does not answer
-it. Promoting it would also require writing the concession into [CLAIM-136](CLAIM-136.md),
-whose revision waits on the owner's choice between its strict and weak
-versions.

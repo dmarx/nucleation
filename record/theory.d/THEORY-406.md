@@ -1,6 +1,22 @@
 ---
 number: 406
 status: Proposed
+status_note: >-
+  On 2026-10-30: Its promote_when, a study comparing conflict between
+  differing presentations when the audiences are kept apart and when a
+  channel brings them together, is unmet: boyd's Chapters 1, 4 and 7,
+  now read in full (NOTE-1432), make no such comparison, and her
+  evidence is the interviews and cases the promote_when says cannot
+  settle it. boyd is still read only in part, so it cannot be promoted
+  on one source read in full either.
+
+  On 2026-11-06: Its promote_when, a study comparing conflict between
+  differing presentations when audiences are kept apart and when a
+  channel joins them, is still unmet. boyd's methods, now read, are
+  interviews and profile observation with no such comparison. The new
+  reading also qualifies the title's second clause: joined audiences in
+  healthy households met with little conflict (p. 249). An attributed
+  reading would not free CLAIM-317, which needs the general claim.
 formerly:
 - THEORY-tmp0jlqw
 promote_when: >-
@@ -135,23 +151,3 @@ language by setting.
   the reading those claims ground in.
 - Goffman's dramaturgy (1959) is the frame boyd names as "at the core" of
   her account of identity (p. 125). It is not held.
-
-## Note of 2026-10-30: what holds it back
-
-Its promote_when, a study comparing conflict between differing
-presentations when the audiences are kept apart and when a channel brings
-them together, is unmet: boyd's Chapters 1, 4 and 7, now read in full
-([NOTE-1432](../notes.d/NOTE-1432.md)), make no such comparison, and her evidence is the
-interviews and cases the promote_when says cannot settle it. boyd is still
-read only in part, so it cannot be promoted on one source read in full
-either.
-
-## Note of 2026-11-06: what holds it back
-
-Its promote_when, a study comparing conflict between differing
-presentations when audiences are kept apart and when a channel joins
-them, is still unmet. boyd's methods, now read, are interviews and
-profile observation with no such comparison. The new reading also
-qualifies the title's second clause: joined audiences in healthy
-households met with little conflict (p. 249). An attributed reading
-would not free [CLAIM-317](../claims.d/CLAIM-317.md), which needs the general claim.

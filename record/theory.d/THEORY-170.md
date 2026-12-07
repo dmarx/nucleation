@@ -1,6 +1,12 @@
 ---
 number: 170
 status: Proposed
+status_note: >-
+  On 2026-10-29: No study read here measures, on the same items, that
+  renderings between languages differing in an obligatory category mark
+  it where the source left it open and drop distinctions the target does
+  not oblige, nor that round-trip chains lose such distinctions faster
+  than single steps. The essay argues from examples and tests neither.
 formerly:
 - THEORY-tmpo1mei
 promote_when: >-
@@ -49,7 +55,6 @@ summary: >-
 corroborates:
 - CLAIM-033
 ---
-
 
 # THEORY-170: Languages differ in what they oblige, not allow
 
@@ -117,11 +122,3 @@ as well as single steps do. The essay checks neither.
 Later accounts of equivalence held in the record, Nida's ([LIT-791](../literature.d/LIT-791.md)) and
 House's ([LIT-789](../literature.d/LIT-789.md)), are unread here and are not evidence for or against
 this.
-
-## Note of 2026-10-29: what holds it back
-
-No study read here measures, on the same items, that renderings between
-languages differing in an obligatory category mark it where the source
-left it open and drop distinctions the target does not oblige, nor that
-round-trip chains lose such distinctions faster than single steps. The
-essay argues from examples and tests neither.

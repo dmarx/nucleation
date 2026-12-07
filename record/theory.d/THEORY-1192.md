@@ -1,6 +1,15 @@
 ---
 number: 1192
 status: Proposed
+status_note: >-
+  On 2026-10-30: Its title is the wide form THEORY-918 was narrowed
+  from; narrowed to the meta-analysis's own finding it would be
+  THEORY-918, already Active. What it adds, that the effect is reliable
+  in each of the four outcome domains, rests on per-domain estimates the
+  review did not correct for publication bias, and within behaviour
+  vaccination and voting did not differ from zero. It waits on a
+  bias-corrected estimate per domain, or the updated or registered set
+  its promote_when names (QUESTION-310).
 formerly:
 - THEORY-tmpxi9bt
 title: 'If-then plans help, but bias shrinks d to .15'
@@ -96,13 +105,3 @@ preregistered set of tests estimated with correction for publication bias
 and still reliably above zero, of the same small order. A corrected
 estimate per outcome domain would settle the four-domain clause. A larger
 uncorrected pooled d cannot answer it.
-
-## Note of 2026-10-30: what holds it back
-
-Its title is the wide form [THEORY-918](THEORY-918.md) was narrowed from; narrowed to the
-meta-analysis's own finding it would be [THEORY-918](THEORY-918.md), already Active. What it
-adds, that the effect is reliable in each of the four outcome domains, rests
-on per-domain estimates the review did not correct for publication bias, and
-within behaviour vaccination and voting did not differ from zero. It waits
-on a bias-corrected estimate per domain, or the updated or registered set
-its promote_when names ([QUESTION-310](../questions.d/QUESTION-310.md)).

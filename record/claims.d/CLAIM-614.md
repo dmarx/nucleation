@@ -1,6 +1,14 @@
 ---
 number: 614
 status: Proposed
+status_note: >-
+  On 2026-11-18: The body states the thesis as the owner's
+  presupposition and gives no argument that reproducing the projections
+  wrongs those affected beyond the harm's continuation, which is the
+  defeat condition's first clause; it says itself that "the parts are on
+  the record; the wrong is not". What the wrong is, and so whether it is
+  distinct from the harm, is QUESTION-441, and A's answer, CLAIM-624, is
+  Proposed.
 formerly:
 - CLAIM-tmpagkxi
 title: 'Reproducing non-legibility is a further wrong'
@@ -238,15 +246,6 @@ The same passage is a non-legibility produced by position: privilege that keeps 
 by others out of view. The claim's organization reproduces the projections that hide its harm;
 Tronto's privileged hold a "delusion" that moderates "fellow feeling ... into a distant and
 philosophical compassion" (p. 278). Relation: none.
-
-## Note of 2026-11-18: what holds it back
-
-The body states the thesis as the owner's presupposition and gives no
-argument that reproducing the projections wrongs those affected beyond the
-harm's continuation, which is the defeat condition's first clause; it says
-itself that "the parts are on the record; the wrong is not". What the wrong
-is, and so whether it is distinct from the harm, is [QUESTION-441](../questions.d/QUESTION-441.md), and A's
-answer, [CLAIM-624](CLAIM-624.md), is Proposed.
 
 ## Note of 2026-11-22: an argument for the wrong apart from the harm, for [LEAD-097](../leads.d/LEAD-097.md)
 <!-- inactive-ok-block: CLAIM-1184 — new or Proposed; filed for LEAD-097, and the held form of the wrong it argues from -->

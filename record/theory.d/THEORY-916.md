@@ -1,6 +1,12 @@
 ---
 number: 916
 status: Proposed
+status_note: >-
+  On 2026-10-30: The proofs of Lemmas 3.1–3.2, Theorem 4.1, Proposition
+  4.2 and Section 5 were skimmed, not checked step by step (NOTE-1135),
+  and the record holds no published independent proof. The title asserts
+  the theorems, so it waits on that check (ADR-065 §5). Whether groups
+  behave as the model does is QUESTION-348.
 formerly:
 - THEORY-tmphmdtd
 promote_when: >-
@@ -145,11 +151,3 @@ one ended with one self-weight above 0.99; the DeGroot–Friedkin update on
 100 random complete networks of sizes 5 and 10 gave a median largest
 self-weight of 0.29 and 0.13, never above 0.40. The comparison is
 [THEORY-1161](THEORY-1161.md), Proposed. This account is unchanged and stays Proposed.
-
-## Note of 2026-10-30: what holds it back
-
-The proofs of Lemmas 3.1–3.2, Theorem 4.1, Proposition 4.2 and Section 5
-were skimmed, not checked step by step ([NOTE-1135](../notes.d/NOTE-1135.md)), and the record holds
-no published independent proof. The title asserts the theorems, so it
-waits on that check ([ADR-065](../decisions.d/ADR-065.md) §5). Whether groups behave as the model does
-is [QUESTION-348](../questions.d/QUESTION-348.md).

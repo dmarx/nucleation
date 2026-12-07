@@ -1,6 +1,24 @@
 ---
 number: 181
 status: Proposed
+status_note: >-
+  On 2026-10-30: Its own test is unmet, and no reading can meet it: a
+  move that mattered in an exchange and that the record still cannot
+  hold, or holds only by distorting it. CASE-131's distortion was caught
+  and the grammar amended, and ADR-032's literature roles were left in
+  prose by decision, which Shipman and Marshall would call informality
+  kept until formalizing pays, not loss.
+
+  On 2026-11-18: Rechecked after CASE-131's revision of 2026-11-07, line
+  bookkeeping only. Its own test is still unmet: no move that mattered
+  in an exchange is recorded that the record still cannot hold, or holds
+  only by distorting it.
+
+  On 2026-11-23: Checked CASE-300's correction of 2026-11-21 (one row
+  reclassified, counts unchanged) and NOTE-2353's reading (a parallel
+  from type inference): neither supplies the test still unmet, a move
+  that mattered in an exchange and that the record still cannot hold or
+  holds only by distorting it.
 formerly:
 - CLAIM-tmpas8q0
 title: 'Record fixes the grammar, not the shape'
@@ -229,21 +247,6 @@ category where it fits two. The paper studies formalisms imposed on users,
 not a vocabulary its users amend, and its remedy, formalization "as people
 reconceptualize their tasks", is what [CLAIM-419](CLAIM-419.md) says this record does.
 
-## Note of 2026-10-30: what holds it back
-
-Its own test is unmet, and no reading can meet it: a move that mattered in
-an exchange and that the record still cannot hold, or holds only by
-distorting it. [CASE-131](../cases.d/CASE-131.md)'s distortion was caught and the grammar amended,
-and [ADR-032](../decisions.d/ADR-032.md)'s literature roles were left in prose by decision, which
-Shipman and Marshall would call informality kept until formalizing pays,
-not loss.
-
-## Note of 2026-11-18: what holds it back
-
-Rechecked after [CASE-131](../cases.d/CASE-131.md)'s revision of 2026-11-07, line bookkeeping only.
-Its own test is still unmet: no move that mattered in an exchange is
-recorded that the record still cannot hold, or holds only by distorting it.
-
 ## Note of 2026-11-20: the forcing, counted, in the decisions that answered it
 
 The decision census ([CASE-300](../cases.d/CASE-300.md)) coded the form each misfit took before the decision that answered it. Of the 88 decisions that changed the grammar, 71 answered a misfit. In 63 of those 71, the move had first been forced into the nearest category (43) or kept only in prose (20). Four more were cases where the grammar had made the record assert something false.
@@ -281,13 +284,6 @@ norms into mechanisms ([DP-3](../../docs/design-principles.md#dp-3)) makes the r
 a governed record synchronizes without convergence, and [CLAIM-1075](CLAIM-1075.md)
 (Proposed) as the reason a record must keep the interruptions that change
 its grammar. The claim is unchanged.
-
-## Note of 2026-11-23: what holds it back
-
-Checked [CASE-300](../cases.d/CASE-300.md)'s correction of 2026-11-21 (one row reclassified, counts
-unchanged) and [NOTE-2353](../notes.d/NOTE-2353.md)'s reading (a parallel from type inference): neither
-supplies the test still unmet, a move that mattered in an exchange and that
-the record still cannot hold or holds only by distorting it.
 
 ## Note of 2026-11-26: the exchange "Alignment consequences brainstorm" (ChatGPT, U7–A13)
 

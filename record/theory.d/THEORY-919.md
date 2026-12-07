@@ -1,6 +1,14 @@
 ---
 number: 919
 status: Proposed
+status_note: >-
+  On 2026-10-30: The long-run persistence rests on first stages the
+  author concedes are weak (Kleibergen-Paap F 3–8), and the 2015 draft
+  read is probably the version first submitted, so the AER tables may
+  differ (NOTE-1122). The record has no stronger first stage, no
+  weak-instrument-robust test and no reading of the version of record.
+  If the title is narrowed, it should keep the weak-instrument hedge it
+  now leaves out.
 formerly:
 - THEORY-tmpkjber
 promote_when: >-
@@ -104,12 +112,3 @@ returned. It did not; the southern departments shrank instead.
   tariffs is not studied.
 - **[THEORY-885](THEORY-885.md).** A historical case of increasing returns locking in an
   early, accidental advantage.
-
-## Note of 2026-10-30: what holds it back
-
-The long-run persistence rests on first stages the author concedes are
-weak (Kleibergen-Paap F 3–8), and the 2015 draft read is probably the
-version first submitted, so the AER tables may differ ([NOTE-1122](../notes.d/NOTE-1122.md)). The
-record has no stronger first stage, no weak-instrument-robust test and
-no reading of the version of record. If the title is narrowed, it should
-keep the weak-instrument hedge it now leaves out.

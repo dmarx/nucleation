@@ -1,6 +1,32 @@
 ---
 number: 66
 status: Proposed
+status_note: >-
+  On 2026-10-29: The choice its settle section names is unmade, between
+  the fidelity-relative sense taken here and the purpose-relative
+  institutional sense, and QUESTION-087, which would supply the
+  standard, is Open. Its one user does not hold to it: CLAIM-404 is
+  stated in this term but uses "capture" mostly in the institutional
+  sense the term declines (A20 §1's regulatory capture, Besley and
+  Prat's captured press, Schram and Ule's assigned capture), invoking
+  this term only for what a verdict of capture would need.
+
+  On 2026-10-30: The choice between the fidelity-relative sense taken
+  here and the purpose-relative institutional sense is unmade, and
+  QUESTION-087, which would supply the standard, is Open. The uses still
+  do not say which sense they mean. CLAIM-404 uses "capture" mostly in
+  the institutional sense. CLAIM-330, CLAIM-340, CLAIM-359 and CLAIM-277
+  use the word without naming a sense, and CLAIM-359 also uses A41's
+  "adversarial" and "endogenous authority capture". CLAIM-404's revision
+  of 2026-10-30 corrected a parenthetical on THEORY-852's status and
+  changed none of its uses.
+
+  On 2026-11-06: The owner's choice between the fidelity-relative and
+  the institutional sense is unmade, and QUESTION-087 is Open.
+  CLAIM-277, CLAIM-330, CLAIM-340 and CLAIM-359, revised on 2026-11-04
+  for vocabulary only (ADR-070), still do not say which sense of
+  "capture" they mean; CLAIM-404 now says it means the institutional
+  sense and no longer uses this term.
 formerly:
 - TERM-tmpe6jtq
 complements:
@@ -217,32 +243,6 @@ A41: "Its tendency toward conformity is part of its construction, not an
 emergent discovery." In A47's report the conformity-scored allocation was
 the worst of four arms after a reversal of expertise ([CASE-158](../cases.d/CASE-158.md);
 reported, not reproduced). The term is unchanged.
-
-## Note of 2026-10-29: what holds it back
-
-The choice its settle section names is unmade, between the
-fidelity-relative sense taken here and the purpose-relative institutional
-sense, and [QUESTION-087](../questions.d/QUESTION-087.md), which would supply the standard, is Open. Its one
-user does not hold to it: [CLAIM-404](../claims.d/CLAIM-404.md) is stated in this term but uses
-"capture" mostly in the institutional sense the term declines (A20 §1's
-regulatory capture, Besley and Prat's captured press, Schram and Ule's
-assigned capture), invoking this term only for what a verdict of capture
-would need.
-
-## Note of 2026-10-30: what holds it back
-
-The choice between the fidelity-relative sense taken here and the
-purpose-relative institutional sense is unmade, and [QUESTION-087](../questions.d/QUESTION-087.md), which
-would supply the standard, is Open. The uses still do not say which sense
-they mean. [CLAIM-404](../claims.d/CLAIM-404.md) uses "capture" mostly in the institutional sense.
-[CLAIM-330](../claims.d/CLAIM-330.md), [CLAIM-340](../claims.d/CLAIM-340.md), [CLAIM-359](../claims.d/CLAIM-359.md) and [CLAIM-277](../claims.d/CLAIM-277.md) use the word without naming a
-sense, and [CLAIM-359](../claims.d/CLAIM-359.md) also uses A41's "adversarial" and "endogenous authority
-capture". [CLAIM-404](../claims.d/CLAIM-404.md)'s revision of 2026-10-30 corrected a parenthetical on
-[THEORY-852](../theory.d/THEORY-852.md)'s status and changed none of its uses.
-
-## Note of 2026-11-06: what holds it back
-
-The owner's choice between the fidelity-relative and the institutional sense is unmade, and [QUESTION-087](../questions.d/QUESTION-087.md) is Open. [CLAIM-277](../claims.d/CLAIM-277.md), [CLAIM-330](../claims.d/CLAIM-330.md), [CLAIM-340](../claims.d/CLAIM-340.md) and [CLAIM-359](../claims.d/CLAIM-359.md), revised on 2026-11-04 for vocabulary only ([ADR-070](../decisions.d/ADR-070.md)), still do not say which sense of "capture" they mean; [CLAIM-404](../claims.d/CLAIM-404.md) now says it means the institutional sense and no longer uses this term.
 
 ## Note of 2026-11-12: Moats et al. (2026), read
 

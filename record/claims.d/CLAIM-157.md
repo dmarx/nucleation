@@ -1,6 +1,28 @@
 ---
 number: 157
 status: Proposed
+status_note: >-
+  On 2026-10-29: Its `defeated_if` makes clearing the threshold
+  necessary for one system, not only sufficient, and that half is
+  unanswered. CLAIM-388's closed mode has no block, Toner and Tu's flock
+  (NOTE-1228) keeps its order while no grouping of members persists, and
+  the notebook's coupling needs the time-lagged test QUESTION-116 asks
+  for; whether any of these is one system is QUESTION-218, and a yes
+  would meet the `defeated_if`. The duration clause also has no window
+  or tolerance, and it holds only if "persists" is read on the
+  trajectory (NOTE-1215).
+
+  On 2026-11-23: Rechecked after CASE-334 and CLAIM-904, CASE-311 and
+  CLAIM-869, CASE-347 and CLAIM-926, CLAIM-780 and CLAIM-781, NOTE-2385,
+  and the notes of 2026-11-22 and 2026-11-23 on QUESTION-218 and
+  QUESTION-116. The necessity half of the defeated_if is still
+  unanswered and now pressed: CLAIM-904 measures two closed modes that
+  compensate (and one entrains) and that the test on member groupings
+  does not single out, and CLAIM-869 a Life block that compensates and
+  fails it, each one model at one setting and both Proposed;
+  QUESTION-218 is still Open on whether such a mode is one system, and
+  QUESTION-116 leaves to the owner whether CASE-347's lagged test
+  answers it. The duration clause still has no window or tolerance.
 formerly:
 - CLAIM-tmp8tsw5
 title: 'A combined form is a gap-isolated block'
@@ -312,17 +334,6 @@ grouping.
 switch-off. Where it is singular the rule overcharges ([CLAIM-188](CLAIM-188.md)), so a
 candidate it rejects may still earn a name.
 
-## Note of 2026-10-29: what holds it back
-
-Its `defeated_if` makes clearing the threshold necessary for one system, not
-only sufficient, and that half is unanswered. [CLAIM-388](CLAIM-388.md)'s closed mode has no
-block, Toner and Tu's flock ([NOTE-1228](../notes.d/NOTE-1228.md)) keeps its order while no grouping of
-members persists, and the notebook's coupling needs the time-lagged test
-[QUESTION-116](../questions.d/QUESTION-116.md) asks for; whether any of these is one system is [QUESTION-218](../questions.d/QUESTION-218.md),
-and a yes would meet the `defeated_if`. The duration clause also has no
-window or tolerance, and it holds only if "persists" is read on the
-trajectory ([NOTE-1215](../notes.d/NOTE-1215.md)).
-
 ## Note of 2026-11-20: the blocks nest into one tree
 
 This claim's unit is the gap-isolated block. Under [CLAIM-780](CLAIM-780.md), where a
@@ -436,16 +447,3 @@ members desynchronize and resynchronize under the slower modes. The
 gap-isolated block is the unit, with a numerical threshold for one network
 family; the paper does not compare the gap with an Occam factor. The
 criterion is unchanged.
-
-## Note of 2026-11-23: what holds it back
-
-Rechecked after [CASE-334](../cases.d/CASE-334.md) and [CLAIM-904](CLAIM-904.md), [CASE-311](../cases.d/CASE-311.md) and [CLAIM-869](CLAIM-869.md), [CASE-347](../cases.d/CASE-347.md) and
-[CLAIM-926](CLAIM-926.md), [CLAIM-780](CLAIM-780.md) and [CLAIM-781](CLAIM-781.md), [NOTE-2385](../notes.d/NOTE-2385.md), and the notes of
-2026-11-22 and 2026-11-23 on [QUESTION-218](../questions.d/QUESTION-218.md) and [QUESTION-116](../questions.d/QUESTION-116.md). The necessity
-half of the defeated_if is still unanswered and now pressed: [CLAIM-904](CLAIM-904.md)
-measures two closed modes that compensate (and one entrains) and that the
-test on member groupings does not single out, and [CLAIM-869](CLAIM-869.md) a Life block
-that compensates and fails it, each one model at one setting and both
-Proposed; [QUESTION-218](../questions.d/QUESTION-218.md) is still Open on whether such a mode is one system,
-and [QUESTION-116](../questions.d/QUESTION-116.md) leaves to the owner whether [CASE-347](../cases.d/CASE-347.md)'s lagged test answers
-it. The duration clause still has no window or tolerance.

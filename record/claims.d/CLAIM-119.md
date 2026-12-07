@@ -1,6 +1,14 @@
 ---
 number: 119
 status: Proposed
+status_note: >-
+  On 2026-10-30: No judged communicative categories have been tested for
+  closure under formal concept analysis's attribute–object
+  correspondence, or for lattice-predicted confusions against a flat
+  feature list, which is what the defeat condition asks. The claim's own
+  source disclaims applying the lattice to human concepts, and
+  [QUESTION-025](../questions.d/QUESTION-025.md), whether constraint-structured attributes still give
+  linear directions, is open.
 formerly:
 - CLAIM-tmpykenz
 title: 'Communicative categories form a concept lattice'
@@ -105,12 +113,3 @@ in or out. Whether distributional statistics with that structure still give
 linear attribute directions is open ([QUESTION-025](../questions.d/QUESTION-025.md)). Until it is
 answered, the embedding results neither support nor tell against this
 claim.
-
-## Note of 2026-10-30: what holds it back
-
-No judged communicative categories have been tested for closure under
-formal concept analysis's attribute–object correspondence, or for
-lattice-predicted confusions against a flat feature list, which is what
-the defeat condition asks. The claim's own source disclaims applying the
-lattice to human concepts, and [QUESTION-025](../questions.d/QUESTION-025.md), whether constraint-structured
-attributes still give linear directions, is open.

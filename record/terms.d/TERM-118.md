@@ -1,6 +1,31 @@
 ---
 number: 118
 status: Proposed
+status_note: >-
+  On 2026-11-18: Not adopted: its own condition, that each use says
+  which bearer and which sense, is unmet. ARG-069 leaves the forking
+  disposition's bearer open ("the community or its dissenters"); ARG-059
+  still calls CLAIM-619 a fink of the disposition to be corrected,
+  against this term's finking row since version 3; and CLAIM-697 names
+  its bearer, a learned system, but not whether its disposition to
+  succeed is the ability or the tendency sense. CLAIM-613 and CLAIM-619
+  now declare theirs, TERM-086 and TERM-104 already did, and CLAIM-698
+  was found not to use the term and no longer lists it.
+
+  On 2026-11-20: Still not adopted, on two of the three uses the note of
+  2026-11-18 named. The move checked: CLAIM-697 now declares its sense,
+  at the status review of this date, the tendency sense, borne by the
+  learned system with its declared operations, the affordable procedures
+  being its declared family of conditions. ARG-069 still leaves the
+  forking disposition's bearer open ("the community or its dissenters"),
+  and ARG-059 still calls CLAIM-619 a fink of the disposition to be
+  corrected, against the finking row since version 3.
+
+  On 2026-11-23: Rechecked after the uses added on 2026-11-22 in
+  TERM-165 and CLAIM- tmp0dyx8. ARG-069 still leaves the forking
+  disposition's bearer open and ARG-059 still calls CLAIM-619 a fink
+  against the finking row since version 3, so the term's own condition,
+  that each use says which bearer and which sense, is still unmet.
 formerly:
 - TERM-tmp6ersv
 title: 'disposition'
@@ -219,22 +244,6 @@ Three points from the continuation of the exchange "Explain String Theory" and i
 
 No change to the definition. No status change.
 
-## Note of 2026-11-18: what holds it back
-
-Not adopted: its own condition, that each use says which bearer and which sense, is unmet. [ARG-069](../arguments.d/ARG-069.md) leaves the forking disposition's bearer open ("the community or its dissenters"); [ARG-059](../arguments.d/ARG-059.md) still calls [CLAIM-619](../claims.d/CLAIM-619.md) a fink of the disposition to be corrected, against this term's finking row since version 3; and [CLAIM-697](../claims.d/CLAIM-697.md) names its bearer, a learned system, but not whether its disposition to succeed is the ability or the tendency sense. [CLAIM-613](../claims.d/CLAIM-613.md) and [CLAIM-619](../claims.d/CLAIM-619.md) now declare theirs, [TERM-086](TERM-086.md) and [TERM-104](TERM-104.md) already did, and [CLAIM-698](../claims.d/CLAIM-698.md) was found not to use the term and no longer lists it.
-
-## Note of 2026-11-20: what holds it back
-
-Still not adopted, on two of the three uses the note of 2026-11-18 named. The move checked: [CLAIM-697](../claims.d/CLAIM-697.md) now declares its sense, at the status review of this date, the tendency sense, borne by the learned system with its declared operations, the affordable procedures being its declared family of conditions. [ARG-069](../arguments.d/ARG-069.md) still leaves the forking disposition's bearer open ("the community or its dissenters"), and [ARG-059](../arguments.d/ARG-059.md) still calls [CLAIM-619](../claims.d/CLAIM-619.md) a fink of the disposition to be corrected, against the finking row since version 3.
-
 ## Note of 2026-11-22: a perspective located by its dispositions, and the test that changes them
 
 In the exchange "Explain First Contact RL" (ChatGPT, shared 2026-11-22), A11 §§1–2 assembled this term with [TERM-067](TERM-067.md) and [TERM-069](TERM-069.md) into a "dispositional address" of a perspective, q ↦ P(Y | p, do(q)) over a probe family, filed as [TERM-165](TERM-165.md). A11 §6 cited this term's three failures ("a disposition can be masked, mimicked, or altered by the test itself") and went further: "the probe changes the perspective being measured", p_{t+1} = F(p_t, q_t, Y_t). A13 §4 and A15 §4 generalized it: a test may "activate, inhibit, reorganize, or even help constitute" the perspective whose disposition it measures, and two orders of the same tests may give two outcomes. A fink is one case of this: the stimulus removes the disposition it would reveal. The general case makes the address a property of probe sequences, as [TERM-069](TERM-069.md)'s last clause and [CLAIM-052](../claims.d/CLAIM-052.md) say for framings. When such a change ends a distinction, it is not regime-relative ([CLAIM-999](../claims.d/CLAIM-999.md)). A use and a generalization; no change to the definition.
-
-## Note of 2026-11-23: what holds it back
-
-Rechecked after the uses added on 2026-11-22 in [TERM-165](TERM-165.md) and CLAIM-
-tmp0dyx8. [ARG-069](../arguments.d/ARG-069.md) still leaves the forking disposition's bearer open and
-[ARG-059](../arguments.d/ARG-059.md) still calls [CLAIM-619](../claims.d/CLAIM-619.md) a fink against the finking row since version
-3, so the term's own condition, that each use says which bearer and which
-sense, is still unmet.
