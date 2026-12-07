@@ -1,8 +1,9 @@
+{% from ".claude/briefs/parts/standing.md.j2" import standing %}
+{#- .claude/briefs/summary-from-view.md.j2: the brief's template, rendered with its standing instructions into docs/briefs/summary-from-view.md (ADR-tmp8hac8) -#}
 ---
 name: summary-from-view
 version: 2
 status: current
-classes: [all, reader]
 purpose: >-
   Write a line's executive summary from its generated line view and the
   entries, with a black-sheep section, under ADR-162.
@@ -19,7 +20,7 @@ used:
 
 # Brief: write an executive summary from its line's view
 
-**Standing instructions bind this brief** (ADR-tmp8hac8): read `.claude/briefs/README.md`, "Standing instructions", classes `all` and `reader`, before anything below. Where this brief is stricter, it wins; it never relaxes them.
+{{ standing("reader") }}
 
 ## Parameters
 

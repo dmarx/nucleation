@@ -115,8 +115,6 @@ jobs:
       # here; luria's own `retired-citations` is a warning that also counts
       # every citation of a Proposed entry (.github/scripts/retired_citations.py).
       - run: pip install -q luria==1.20.0 && python .github/scripts/retired_citations.py
-      # Every current brief names its standing-instruction classes (ADR-tmp8hac8).
-      - run: python .github/scripts/brief_classes.py
 
   back-merge:
     if: github.event_name == 'push'
@@ -157,8 +155,6 @@ jobs:
       # here; luria's own `retired-citations` is a warning that also counts
       # every citation of a Proposed entry (.github/scripts/retired_citations.py).
       - run: pip install -q luria==1.20.0 && python .github/scripts/retired_citations.py
-      # Every current brief names its standing-instruction classes (ADR-tmp8hac8).
-      - run: python .github/scripts/brief_classes.py
 
   collect:
     if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'

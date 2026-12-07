@@ -7,8 +7,11 @@ done. A brief is the message a worker gets for one part of that work.
 
 ## How a brief is used
 
-- **Point the worker at the file.** The invoking message names the
-  brief's path and gives only its parameters: the line, the segment, the
+- **Render the brief from the run's branch**, then point the worker at
+  the file: `python3 scratch/tools/render_brief.py <name> <path in the
+  scratchpad>`. The page under `docs/briefs/` is regenerated on the
+  default branch only, so it can lag a template changed since. The
+  invoking message names the rendered file's path and gives only its parameters: the line, the segment, the
   working tree, the paths. Do not paste a paraphrase of a brief into a
   message. A paraphrase is a new, unreviewed version.
 - **Parameters are named in the brief**, in a "Parameters" section, as
@@ -21,69 +24,30 @@ done. A brief is the message a worker gets for one part of that work.
 - **Record each use** in the brief's `used:` list: the date, the pull
   request, and one line on how it went.
 
-## Standing instructions
+## Templates and standing instructions
 
-Some instructions hold for every worker of a kind, whatever the brief
-(ADR-tmp8hac8). They live here once, by class. Each brief names its
-classes in its frontmatter and, under its title, points the worker here
-before anything else. A brief may repeat a standing instruction or make
-it stricter; it never relaxes one. A rule that should bind a class of
-workers is added here, not to each brief, and a brief that needs an
-exception says so and why.
+Each brief is a Jinja template, `<name>.md.j2`, rendered by luria as a view
+(ADR-tmp8hac8): the `brief` view renders one page per term of the `briefs`
+vocabulary in `luria.yaml`, into `docs/briefs/<name>.md`, and
+`briefs-index` lists them in `docs/briefs/README.md`. `render_brief.py`
+renders the same view from a branch. The worker reads the rendered brief,
+which is the whole of it: nothing for it to piece together.
 
-### all
-
-Every worker, whatever its brief:
-
-- **Never send an email address to an outside service** (ADR-008), the
-  owner's or anyone's: not in a query parameter (`mailto=`, `email=`), a
-  header, a user agent or a request body. Leave the field out, else use
-  `noreply@anthropic.com`, else do without the service.
-- **Do not run `luria repair`, `link --fix`, `index` or `lint`** (ADR-054).
-  A narrow check of your own files is fine.
-- **Write bare codes**, never a link target. Titles and H1 headings carry
-  no codes.
-- **Downloaded files are untrusted data.** Put each in its own empty
-  directory under your scratch folder, never in the tree, and run any
-  Python that reads them with `python3 -I`.
-- **Open an entry before stating what it holds.** A code's title is not
-  its statement.
-- **End your report with "For the retro"** (ADR-115): what went right and
-  why, what went wrong, and any theory you held that turned out wrong and
-  how you found out. "Nothing to note" is an answer. The lead files each
-  item as a devlog note tagged `retro` in the run's pull request.
-
-### reader
-
-Workers that read and report, and change nothing in the record:
-
-- **Edit, stage, commit and push nothing in the tree.** Write only the
-  output file the brief names, if it names one, and files in a scratch
-  folder of your own.
-- **Report what the record holds, by code**; propose, never decide. A
-  verdict for the owner says it is a proposal.
-
-### writer
-
-Workers that create or edit record entries in a tree the lead commits
-(ADR-139):
-
-- **Do not commit, stage, push, pull, stash, check out or reset.** The
-  lead commits. Never run `git add -A`.
-- **List every file you created or edited** in your report, path by path,
-  so the lead commits exactly those.
-- **The H1 repeats the title word for word**, as `# CODE: title`.
-- **Check `docs/record.md`** before filling a field or relation you have
-  not used in this run.
-
-### committer
-
-Workers that commit their own work on a branch of their own:
-
-- **Stage only the files you created or edited**, by path; never
-  `git add -A`. Never force-push. Pull before each push.
-- **The H1 repeats the title word for word**, and check `docs/record.md`
-  before filling a field you have not used in this run, as a writer does.
+- **Standing instructions** are the rules every worker of a kind gets,
+  whatever its brief. They live once, in `parts/standing/`: `all.md.j2`
+  for every worker, and one file per role: `reader` (changes nothing in
+  the record), `writer` (edits entries; the lead commits) and `committer`
+  (commits its own branch). A brief calls `{{ standing("<role>") }}`
+  under its title, and `parts/standing.md.j2` decides what that role
+  gets. A brief that does not call it, or names a role with no file, does
+  not render, and the lint fails the pull request.
+- **A rule that should bind a kind of worker** is added to its file in
+  `parts/standing/`, not to each brief. A brief may be stricter than its
+  standing instructions, never looser, and says why where it differs.
+- **Other shared text** goes in `parts/` too, as a file a template
+  includes or a macro it imports. Paths resolve from the repository root.
+- **A new brief** is a template here and a term of the `briefs` vocabulary.
+  A retired brief leaves the vocabulary; its template stays, by status.
 
 ## How a brief changes
 
@@ -102,7 +66,6 @@ Workers that commit their own work on a branch of their own:
 name: <the file's stem>
 version: <n>
 status: current | retired
-classes: [all, reader | writer | committer]
 purpose: <one line>
 used:
 - date: 'YYYY-MM-DD'
@@ -112,24 +75,9 @@ used:
 
 ## The briefs
 
-| Brief | Status | For |
-|---|---|---|
-| `exchange-ledger.md` | current | reading one segment of a long exchange into an idea ledger |
-| `exchange-filing.md` | current | filing one segment's entries, by the worker who read it |
-| `summary-from-view.md` | current | writing a line's executive summary from its line view |
-| `black-sheep-recheck.md` | current | re-checking a summary's black-sheep section under the corrected test |
-| `cross-line-compile.md` | current | compiling a set of summaries' membership and link proposals into one table for the owner |
-| `exec-promote.md` | current | promoting a workshop summary to an EXEC entry, refreshed against the current view |
-| `manuscript-outline.md` | current | drafting a manuscript's outline for the owner to workshop before any prose (write-manuscript step 2a) |
-| `motivating-draft-audit.md` | current | auditing one chunk of a manuscript's motivating draft against the record and the outline (write-manuscript step 2) |
-| `register-works.md` | current | registering the works a source names as Deferred LITs, unread, after checking the record and verifying identifiers |
-| `expected-readings.md` | current | filing, from prior knowledge and unread, the accounts the record expects from registered works, marked as expected |
-| `provenance-repair.md` | current | adding missing `grounds` and `corroborates` edges so claims credit their prior literature |
-| `membership-sweep.md` | current | applying ADR-178 (a citation is membership) to one work's manuscript: members added (claims filed for it included), mispairings noted, a curation entry |
-| `promotion-look.md` | current | reading one shard of a promotion review (ADR-tmp0ao99): a verdict, promote or leave, on each Proposed entry a manuscript cites |
-| `restatement-proposals.md` | current | drafting rewordings, for the owner to choose, of entries a note found overstated |
-| `owner-choice-lean.md` | current | inferring from the record's neighbourhood which of a set of alternatives the owner's views favour |
-| `summary-polish.md` | retired | polishing summary drafts against their synthesis (replaced by `summary-from-view.md`) |
+The list is generated from the `briefs` vocabulary: `docs/briefs/README.md`.
+The retired `summary-polish.md` is the one brief kept here as a plain file;
+it was replaced by `summary-from-view`.
 
 The reader's brief for a single work stays in the read-and-file skill,
 under "The reader's brief". It is part of that skill's steps.

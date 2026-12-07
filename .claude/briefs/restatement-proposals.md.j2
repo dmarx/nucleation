@@ -1,8 +1,9 @@
+{% from ".claude/briefs/parts/standing.md.j2" import standing %}
+{#- .claude/briefs/restatement-proposals.md.j2: the brief's template, rendered with its standing instructions into docs/briefs/restatement-proposals.md (ADR-tmp8hac8) -#}
 ---
 name: restatement-proposals
 version: 3
 status: current
-classes: [all, reader]
 purpose: >-
   Draft rewordings, for the owner to choose from, of entries a dated note
   found overstated or wrong and whose restatement waits on the owner.
@@ -13,7 +14,7 @@ used: []
 
 # Brief: restatement proposals
 
-**Standing instructions bind this brief** (ADR-tmp8hac8): read `.claude/briefs/README.md`, "Standing instructions", classes `all` and `reader`, before anything below. Where this brief is stricter, it wins; it never relaxes them.
+{{ standing("reader") }}
 
 ## Parameters
 

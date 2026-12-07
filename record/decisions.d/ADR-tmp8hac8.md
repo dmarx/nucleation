@@ -1,122 +1,147 @@
 ---
 status: Proposed
-title: 'Briefs share standing instructions by class: each brief names its classes, and the briefs README holds what every brief of a class must carry'
+title: 'Briefs are templates rendered as luria views: the standing instructions of each kind of worker are composed into its brief, so the worker reads one whole text'
 version: 1
 tags:
 - record
 date: '2026-12-07'
 summary: >-
-  Instructions that bind every worker of a kind (no email to outside
-  services, no luria repair, the devlog report, what a reader may write,
-  who commits) live once in the briefs README, under "Standing
-  instructions", by class: `all`, and one role of `reader`, `writer` and
-  `committer`. Each current brief names its classes in `classes:` and
-  points its worker there under its title. A brief may be stricter, never
-  looser. A check script fails a current brief that drops the pointer or
-  names an undefined class. Rejected: copying each rule into every brief,
-  which is how the devlog rule went missing; one generic preamble with no
-  classes, which cannot say what a reader may write. The owner, on the
-  retrospective of 2026-12-07, asked for "something like the style guide
-  mechanism for identifying instructions that should appear in certain
-  classes of briefs or all briefs".
+  Each brief is a Jinja template, `.claude/briefs/<name>.md.j2`, rendered by
+  the `brief` view once per term of a new `briefs` vocabulary into
+  `docs/briefs/<name>.md`, and listed by the `briefs-index` view. A brief
+  calls `standing(role)` under its title; the shared part decides what the
+  role gets: the rules for every worker (no email to outside services, no
+  luria repair, a closing "For the retro" section the lead files as devlog
+  notes) and those of its role, reader, writer or committer. A brief that
+  does not call it, or names an unknown role, does not render, and the
+  lint fails. The lead renders the brief from the run's branch with
+  `scratch/tools/render_brief.py`. Rejected: copying the rules into each
+  brief, and a README the worker is pointed to and must piece together
+  with the brief. At the owner's word of 2026-12-07: "parameterizing
+  briefs as views… the worker just sees the full realization of text they
+  need rather than piecing it together themselves".
 ---
 
-# ADR-tmp8hac8: Briefs share standing instructions by class: each brief names its classes, and the briefs README holds what every brief of a class must carry
+# ADR-tmp8hac8: Briefs are templates rendered as luria views: the standing instructions of each kind of worker are composed into its brief, so the worker reads one whole text
 
 ## Context
 
-[ADR-163](ADR-163.md) persisted the briefs delegated workers receive, so that a run's
-lessons stay with the brief. Each brief carries its rules in full. Rules
-that bind every worker are copied by hand into each brief that remembers
-them, and a brief written fresh does not.
+ADR-163 persisted the briefs delegated workers receive, one Markdown file
+each in `.claude/briefs/`, so that a run's lessons stay with the brief.
+Each carries its rules in full. Rules that bind every worker are copied by
+hand into each brief that remembers them, and a brief written fresh does
+not.
 
-The promotion review of 2026-12-07 showed the cost. [ADR-115](ADR-115.md) asks for
-devlog notes as the work goes. No current brief mentions devlog notes or
-the retrospective, so no worker in that review reported anything a note
-could be filed from, and the retrospective found no notes to answer. The owner, on that
-retrospective: "this is already our policy. the question is why it
-wasn't followed. I suspect we need to add this instruction to some
-briefs", and "Maybe we need something like the style guide mechanism for
-identifying instructions that should appear in certain classes of briefs
-or all briefs?" The owner also asked whether briefs should compose, since
-that review rebuilt a brief that earlier audits could have supplied.
+The promotion review of 2026-12-07 showed the cost. ADR-115 asks for
+devlog notes as the work goes. No brief mentions devlog notes or the
+retrospective, so no worker in that review reported anything a note could
+be filed from, and the retrospective found no notes to answer. The 17
+current briefs repeat the same rules with drift: fifteen forbid
+committing, in several wordings; seven forbid sending an email address,
+five of them citing ADR-008; three say to run Python on downloaded files
+with `python3 -I`. The index table in the briefs README had already
+dropped two briefs.
 
-The 17 current briefs repeat the same handful of rules with drift. Fifteen
-forbid committing, in several wordings; seven forbid sending an email
-address, five of them citing [ADR-008](ADR-008.md), some with its full text and some
-with a clause; three say to run Python on downloaded files with
-`python3 -I`; none mentions devlog notes. What a worker may write is the rule that varies most,
-and it varies by kind of worker, not by brief: a reader writes nothing in
-the record, a filer writes entries the lead commits ([ADR-139](ADR-139.md)), and one
-sweep commits its own branch.
+The owner, on the retrospective, asked for "something like the style
+guide mechanism for identifying instructions that should appear in
+certain classes of briefs or all briefs", and whether briefs should
+compose. A first draft of this decision kept the standing rules in the
+briefs README and had each brief point its worker there. The owner, on
+that draft: "I was actually thinking we'd use luria to manage composition
+by parameterizing briefs as views. That way, if there's a particular
+chunk of text that should go in every brief or only a certain class of
+briefs, the view can be responsible for making that determination and
+then the worker just sees the full realization of text they need rather
+than piecing it together themselves. luria's views use jinja templates,
+and jinja templates reduce a lot of pain of composing reusable chunks of
+text."
+
+luria's views are Jinja templates over the record. `include`, `import`
+and `extends` resolve from the project root, a view with
+`each: VOCABULARY` renders once per term, and the lint renders every view
+and fails on one that does not render. The style guide is such a view.
 
 ## Decision
 
-1. **Standing instructions live once, in `.claude/briefs/README.md`**,
-   under "Standing instructions", one subsection per class.
-2. **The classes are `all` and three roles.** `all` binds every worker.
-   A brief takes exactly one role: `reader` (changes nothing in the
+1. **Each brief is a template**, `.claude/briefs/<name>.md.j2`: the brief's
+   text as before, frontmatter included, with one call under its title,
+   `{{ standing("<role>") }}`.
+2. **The `brief` view renders it**, once per term of the closed `briefs`
+   vocabulary in `luria.yaml`, into `docs/briefs/<name>.md`, through
+   `.claude/briefs/parts/page.md.j2`. The `briefs-index` view lists the
+   vocabulary in `docs/briefs/README.md`, so the list of briefs is derived.
+3. **The view decides what a worker gets.** `parts/standing.md.j2` renders
+   a "Standing instructions" section from `parts/standing/all.md.j2` and
+   the role's own file. The roles are `reader` (changes nothing in the
    record; writes at most the output file its brief names), `writer`
-   (creates or edits entries in a tree the lead commits) or `committer`
-   (commits its own work on its own branch).
-3. **Each current brief names its classes** in its frontmatter
-   (`classes: [all, reader]`) and, under its title, tells the worker to
-   read those classes first. A brief may repeat a standing instruction or
-   make it stricter; it never relaxes one. An exception is stated in the
-   brief with its reason.
-4. **A rule that should bind a class is added to the README, not to each
-   brief.** Adding or changing one is a change to the README in its own
-   pull request, which says which briefs it reaches.
-5. **The first members** are [ADR-008](ADR-008.md) (no email address to an outside
-   service), [ADR-054](ADR-054.md) (no `luria repair`, `link --fix`, `index` or `lint`),
-   bare codes, untrusted downloads under `python3 -I`, opening an entry
-   before stating what it holds, and a closing "For the retro" section in
-   every report, which the lead files as devlog notes tagged `retro`
-   ([ADR-115](ADR-115.md)); and, by role, what the worker may write and who commits.
-6. **`.github/scripts/brief_classes.py` checks it**: a current brief that
-   lacks `all`, names no single role, names a class the README does not
-   define, or drops the pointer, fails.
+   (creates or edits entries in a tree the lead commits, ADR-139) and
+   `committer` (commits its own work on its own branch). A brief may be
+   stricter than its standing instructions, never looser, and says why.
+4. **A brief cannot render without them.** The page refuses a brief whose
+   text has no "Standing instructions" section, and a role with no file is
+   a missing template. Either is a render error, which the lint reports on
+   the pull request.
+5. **A rule that should bind a kind of worker is added to its part**, not
+   to each brief. Other shared text goes in `parts/` as an include or a
+   macro.
+6. **The lead renders the brief from the run's branch** with
+   `scratch/tools/render_brief.py <name> <path>`, which renders the same
+   view as `luria index`, and points the worker at the rendered file. The
+   pages under `docs/briefs/` are regenerated on the default branch only,
+   so they can lag a template changed on a branch.
+7. **The first standing instructions** are ADR-008 (no email address to an
+   outside service), ADR-054 (no `luria repair`, `link --fix`, `index` or
+   `lint`), bare codes, untrusted downloads under `python3 -I`, opening an
+   entry before stating what it holds, and a closing "For the retro"
+   section in every report, which the lead files as devlog notes tagged
+   `retro` (ADR-115); and, by role, what the worker may write and who
+   commits.
 
 ## Alternatives considered
 
 - **Copy each standing rule into every brief.** The status quo. It is how
   the rules drifted and how the devlog rule went missing: a rule added
   later reaches only the briefs someone remembers to edit.
-- **One preamble for all workers, no classes.** Covers [ADR-008](ADR-008.md) and the
+- **Keep the rules in the briefs README and point each brief there**
+  (this decision's first draft). One source, but the worker reads two
+  documents and composes them itself, and nothing but a separate check
+  keeps a brief from dropping the pointer. The owner preferred the view.
+- **A script of our own that assembles briefs.** The same composition,
+  but outside the machinery that already renders, lints and links the
+  record's views, and one more tool to keep in step.
+- **One preamble for all workers, no roles.** Covers ADR-008 and the
   devlog rule, but cannot say what a worker may write, which is the rule
-  workers most often get wrong and the one that differs by kind.
-- **Classes by subject** (promotion, manuscript, exchange). Subject is
-  what the brief itself says. The instructions that recur are about what
-  a worker may touch, which cuts across subjects.
-- **Include the standing text in each brief by a build step.** Keeps one
-  source and puts the full text in front of the worker, but adds a
-  generated copy of every brief to keep in step. A pointer the worker
-  follows is enough while briefs are read by an agent with the tree.
+  that differs by kind of worker.
 
 ## Consequences
 
 The first application is this pull request:
 
-- the README gains "Standing instructions" with the four classes, a
-  `classes:` line in its frontmatter specification, and a step telling
-  the lead to file each report's "For the retro" items;
-- the 17 current briefs gain `classes:` and the pointer: ten readers
-  (owner-choice-lean, promotion-look, restatement-proposals,
-  exchange-ledger, judge-novelty, cross-line-compile, manuscript-outline,
-  motivating-draft-audit, black-sheep-recheck, summary-from-view), six
-  writers (exchange-filing, expected-readings, register-works,
-  judge-delegation, exec-promote, provenance-repair) and one committer
-  (membership-sweep). The retired summary-polish is left as it stands;
-- the check and its tests (7 passing; the check passes on the tree).
+- the 17 current briefs become templates, each calling `standing` with
+  its role: ten readers (black-sheep-recheck, cross-line-compile,
+  exchange-ledger, judge-novelty, manuscript-outline,
+  motivating-draft-audit, owner-choice-lean, promotion-look,
+  restatement-proposals, summary-from-view), six writers (exchange-filing,
+  expected-readings, register-works, judge-delegation, exec-promote,
+  provenance-repair) and one committer (membership-sweep). The retired
+  summary-polish stays a plain file;
+- `luria.yaml` gains the `briefs` vocabulary, the `brief` and
+  `briefs-index` views, and `.claude/briefs/**/*.j2` in `code.globs`, so
+  the templates' codes are concretized and their retired citations gated
+  as the briefs' were;
+- the briefs README says how templates, parts and rendering work, and
+  points to the generated index; the read-and-file and promotion-review
+  skills and CLAUDE.md name briefs by name and render them;
+- `scratch/tools/render_brief.py`, with tests (4 passing). All 19 pages
+  render; a brief with its `standing` call removed, and one naming an
+  unknown role, were each refused.
 
-The briefs' own copies of standing rules are left in place: a repeat is
-harmless, and removing them is a sweep for when each brief is next
-revised. The check runs in docs-lint and docs-check, after the
-retired-citation gate.
+The rendered pages carry links where the templates have bare codes, as
+every view does. The briefs' own copies of standing rules are left in
+place: a repeat is harmless, and removing them is a sweep for when each
+brief is next revised. The rule on where a worker's report goes, the next
+decision, joins the `all` part.
 
-The rule on where a worker's report goes, the next decision, joins the
-`all` class.
-
-This is a first step to the compositionality the owner asked about:
-briefs share rules by class. Sharing whole procedures between briefs, so
-that a new review starts from an old one's brief, is not decided here.
+Composition beyond shared rules, such as a review's brief built from the
+parts of an earlier one, is now a matter of writing those parts; none is
+written here.

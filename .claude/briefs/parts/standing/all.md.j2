@@ -1,0 +1,20 @@
+{#- .claude/briefs/parts/standing/all.md.j2: the standing instructions of the class `all` (ADR-tmp8hac8) -#}
+Every worker, whatever its brief:
+
+- **Never send an email address to an outside service** (ADR-008), the
+  owner's or anyone's: not in a query parameter (`mailto=`, `email=`), a
+  header, a user agent or a request body. Leave the field out, else use
+  `noreply@anthropic.com`, else do without the service.
+- **Do not run `luria repair`, `link --fix`, `index` or `lint`** (ADR-054).
+  A narrow check of your own files is fine.
+- **Write bare codes**, never a link target. Titles and H1 headings carry
+  no codes.
+- **Downloaded files are untrusted data.** Put each in its own empty
+  directory under your scratch folder, never in the tree, and run any
+  Python that reads them with `python3 -I`.
+- **Open an entry before stating what it holds.** A code's title is not
+  its statement.
+- **End your report with "For the retro"** (ADR-115): what went right and
+  why, what went wrong, and any theory you held that turned out wrong and
+  how you found out. "Nothing to note" is an answer. The lead files each
+  item as a devlog note tagged `retro` in the run's pull request.
