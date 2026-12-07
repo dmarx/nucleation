@@ -27,6 +27,7 @@ line: will-organization
 works:
 - atlas
 - organization-of-will
+- governance-of-becoming
 uses:
 - TERM-017
 summary: >-

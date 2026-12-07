@@ -101,6 +101,7 @@ summary: >-
   is A's, sharpened by the reader; adopting it is the owner's call.
 works:
 - governance-of-possibility
+- governance-of-becoming
 ---
 <!-- inactive-ok-file: CLAIM-555 — Proposed, Deferred, Unavailable or new; cited from the exchange "Organizational Nucleation and SLT" of 2026-11-04 as open -->
 

@@ -50,6 +50,8 @@ tags:
 - motivation
 date: '2026-10-11'
 line: will-organization
+works:
+- governance-of-becoming
 answers:
 - QUESTION-034
 rests_on:

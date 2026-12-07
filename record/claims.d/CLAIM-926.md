@@ -32,6 +32,8 @@ tags:
 date: '2026-11-22'
 line:
 - distributed-agency
+works:
+- governance-of-becoming
 bears_on:
 - QUESTION-115
 - QUESTION-116

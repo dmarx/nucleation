@@ -46,6 +46,7 @@ line:
 - will-organization
 works:
 - capability-restraint-relational-freedom
+- governance-of-becoming
 grounds:
 - CASE-281
 - THEORY-1963

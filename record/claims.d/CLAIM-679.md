@@ -94,6 +94,7 @@ works:
 - governance-of-possibility
 - political-economy-of-alignment
 - organizational-origins-of-misalignment
+- governance-of-becoming
 ---
 
 # CLAIM-679: Cutting slack to need freezes the configuration

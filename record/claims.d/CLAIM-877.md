@@ -36,6 +36,8 @@ line:
 - organizational-normativity
 - dependence-and-domination
 - distributed-agency
+works:
+- governance-of-becoming
 rests_on:
 - CLAIM-624
 objects_to:

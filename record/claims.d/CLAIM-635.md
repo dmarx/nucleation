@@ -50,6 +50,8 @@ date: '2026-11-11'
 line:
 - pragmatic-transport
 - formal-apparatus
+works:
+- governance-of-becoming
 rests_on:
 - CLAIM-107
 - CLAIM-270

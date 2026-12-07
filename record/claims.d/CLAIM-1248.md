@@ -27,6 +27,8 @@ date: '2026-11-24'
 line:
 - distributed-agency
 - will-organization
+works:
+- governance-of-becoming
 rests_on:
 - CLAIM-364
 uses:

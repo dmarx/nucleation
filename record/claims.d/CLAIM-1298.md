@@ -38,6 +38,8 @@ line:
 - learning-and-inquiry
 - pragmatic-transport
 - distributed-agency
+works:
+- governance-of-becoming
 complements:
 - CLAIM-1329
 - CLAIM-762

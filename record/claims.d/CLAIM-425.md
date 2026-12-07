@@ -40,6 +40,7 @@ line:
 - distributed-agency
 works:
 - self-without-a-sovereign
+- governance-of-becoming
 rests_on:
 - CLAIM-415
 - CLAIM-349

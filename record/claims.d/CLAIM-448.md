@@ -64,6 +64,8 @@ date: '2026-10-24'
 line:
 - organizational-affect
 - distributed-agency
+works:
+- governance-of-becoming
 uses:
 - TERM-077
 - TERM-078

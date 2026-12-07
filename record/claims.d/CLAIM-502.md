@@ -43,6 +43,7 @@ tags:
 date: '2026-10-30'
 works:
 - self-as-recursive-ecology
+- governance-of-becoming
 line:
 - distributed-agency
 - formal-apparatus

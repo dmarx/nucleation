@@ -45,6 +45,7 @@ line:
 - rightful-power
 works:
 - capability-restraint-relational-freedom
+- governance-of-becoming
 bears_on:
 - QUESTION-478
 complements:

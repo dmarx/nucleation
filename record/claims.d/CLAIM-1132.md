@@ -35,6 +35,8 @@ line:
 - distributed-agency
 - realizability
 - governing-possibility
+works:
+- governance-of-becoming
 rests_on:
 - CLAIM-996
 - CLAIM-1117

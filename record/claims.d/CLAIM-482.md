@@ -69,6 +69,7 @@ summary: >-
   defeater excludes ("whose content predicts the outcome").
 works:
 - organizational-origins-of-misalignment
+- governance-of-becoming
 ---
 <!-- inactive-ok-file: THEORY-2218 — Proposed; the reading of Caliari, 2026-11-22 -->
 <!-- inactive-ok-file: CLAIM-089 — Rejected; the objection this answers -->

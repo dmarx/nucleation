@@ -49,6 +49,8 @@ date: '2026-11-22'
 line:
 - will-organization
 - record-as-apparatus
+works:
+- governance-of-becoming
 complements:
 - CLAIM-710
 - CLAIM-711

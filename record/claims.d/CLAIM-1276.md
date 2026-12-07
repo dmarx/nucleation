@@ -33,6 +33,8 @@ line:
 - pragmatic-transport
 - dependence-and-domination
 - learning-and-inquiry
+works:
+- governance-of-becoming
 summary: >-
   The assistant's objection to the owner's [CLAIM-1329](CLAIM-1329.md), filed under the
   dialectic regime on 2026-11-24, put at full strength. Cooperation across

@@ -45,6 +45,7 @@ line:
 - distributed-agency
 works:
 - architecture-of-will
+- governance-of-becoming
 grounds:
 - CASE-325
 bears_on:

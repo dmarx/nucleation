@@ -41,6 +41,8 @@ tags:
 date: '2026-10-27'
 line:
 - will-organization
+works:
+- governance-of-becoming
 rests_on:
 - CLAIM-283
 uses:

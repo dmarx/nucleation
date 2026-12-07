@@ -46,6 +46,8 @@ date: '2026-10-08'
 line:
 - pragmatic-transport
 - formal-apparatus
+works:
+- governance-of-becoming
 complements:
 - CLAIM-037
 - CLAIM-141

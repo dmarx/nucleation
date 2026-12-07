@@ -39,6 +39,8 @@ date: '2026-11-22'
 line:
 - distributed-agency
 - will-organization
+works:
+- governance-of-becoming
 grounds:
 - CASE-317
 complements:

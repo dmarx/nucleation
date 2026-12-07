@@ -30,6 +30,8 @@ tags:
 date: '2026-10-22'
 line:
 - distributed-agency
+works:
+- governance-of-becoming
 complements:
 - CLAIM-429
 - CLAIM-404

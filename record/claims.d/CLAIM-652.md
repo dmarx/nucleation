@@ -72,6 +72,7 @@ summary: >-
   is the owner's call.
 works:
 - organizational-origins-of-misalignment
+- governance-of-becoming
 ---
 <!-- inactive-ok-file: CLAIM-657 — Proposed; filed from the same exchange -->
 <!-- inactive-ok-file: CLAIM-655 CASE-246 ARG-092 — Proposed; filed from the exchange of 2026-11-11 and its follow-up -->

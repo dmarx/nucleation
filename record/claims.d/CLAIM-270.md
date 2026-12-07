@@ -39,6 +39,8 @@ tags:
 date: '2026-10-13'
 line:
 - formal-apparatus
+works:
+- governance-of-becoming
 grounds:
 - CASE-017
 summary: The general content of [CLAIM-081](CLAIM-081.md), filed alone under [ADR-040](../decisions.d/ADR-040.md) so that

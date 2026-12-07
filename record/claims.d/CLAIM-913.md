@@ -32,6 +32,8 @@ date: '2026-11-22'
 line:
 - rightful-power
 - organizational-normativity
+works:
+- governance-of-becoming
 grounds:
 - CASE-336
 bears_on:

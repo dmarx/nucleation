@@ -75,6 +75,7 @@ bears_on:
 - QUESTION-065
 works:
 - atlas
+- governance-of-becoming
 ---
 <!-- inactive-ok-file: THEORY-2014 — Proposed; cited in this filing of 2026-11-19 -->
 <!-- inactive-ok-file: CLAIM-157 — Proposed; cited in the note of 2026-11-07 -->

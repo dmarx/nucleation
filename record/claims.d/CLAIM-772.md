@@ -69,6 +69,8 @@ line:
 - nucleating-argument
 - pragmatic-transport
 - record-as-apparatus
+works:
+- governance-of-becoming
 summary: >-
   The owner asked at U2 how stabilization relates to the record's account
   of contraction, and at U5 whether they are one phenomenon, one

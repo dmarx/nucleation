@@ -44,6 +44,8 @@ date: '2026-10-23'
 line:
 - organizational-affect
 - will-organization
+works:
+- governance-of-becoming
 objects_to:
 - CLAIM-440
 rests_on:

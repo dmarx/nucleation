@@ -36,6 +36,8 @@ line:
 - learning-and-inquiry
 - distributed-agency
 - readiness
+works:
+- governance-of-becoming
 rests_on:
 - CLAIM-1148
 - CLAIM-416

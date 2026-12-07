@@ -72,6 +72,7 @@ line:
 - formal-apparatus
 works:
 - cost-structure-of-possibility
+- governance-of-becoming
 uses:
 - TERM-049
 summary: >-

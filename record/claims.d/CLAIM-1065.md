@@ -25,6 +25,8 @@ date: '2026-11-23'
 line:
 - distributed-agency
 - learning-and-inquiry
+works:
+- governance-of-becoming
 rests_on:
 - CLAIM-475
 uses:

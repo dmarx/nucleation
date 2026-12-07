@@ -29,6 +29,8 @@ date: '2026-11-23'
 line:
 - realizability
 - distributed-agency
+works:
+- governance-of-becoming
 complements:
 - CLAIM-1038
 uses:

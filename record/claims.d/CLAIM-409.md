@@ -47,6 +47,8 @@ date: '2026-10-21'
 line:
 - formal-apparatus
 - distributed-agency
+works:
+- governance-of-becoming
 rests_on:
 - CLAIM-407
 grounds:

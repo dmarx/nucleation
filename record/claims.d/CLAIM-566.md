@@ -41,6 +41,8 @@ date: '2026-11-05'
 line:
 - realizability
 - distributed-agency
+works:
+- governance-of-becoming
 complements:
 - CLAIM-516
 - CLAIM-079
