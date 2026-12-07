@@ -9,7 +9,7 @@ used:
   pr: the pull request sweeping the Open leads' delegation
   outcome: >-
     First use (v1); four workers over the 351 Open leads unjudged after
-    ADR-tmpgofzs: 179 agent, 172 human, 106 marked unsure. The workers
+    ADR-173: 179 agent, 172 human, 106 marked unsure. The workers
     split on three cases the brief left open (a lead already partly run,
     a Deferred commercial book, compute), and the lead reconciled five
     leads to the rules v2 states. In review the owner ruled that a
@@ -29,7 +29,7 @@ used:
 
 ## The brief
 
-ADR-tmpgofzs (`record/decisions.d/ADR-tmpgofzs.md`) gives each LEAD a
+ADR-173 (`record/decisions.d/ADR-173.md`) gives each LEAD a
 `delegation` field: `agent` when an LLM agent could carry the lead out
 alone, start to finish, with what it can reach itself; `human` when some
 step needs a person. Read the ADR first. The owner's examples of `agent`
@@ -109,4 +109,4 @@ makes it the agent's). Then reply in under 40 lines: the counts, every
   comment "reading-only LEADs get 'agent' delegation"; the rule on a
   Deferred commercial work is dropped.
 
-- v1 (2026-12-05): written for the sweep after ADR-tmpgofzs.
+- v1 (2026-12-05): written for the sweep after ADR-173.

@@ -2,7 +2,7 @@
 
 The prompts that delegated workers receive (readers, filers, writers,
 checkers), kept so that they can be reused and improved, not written
-afresh each time (ADR-tmphui0u). A skill says *how* a kind of work is
+afresh each time (ADR-163). A skill says *how* a kind of work is
 done. A brief is the message a worker gets for one part of that work.
 
 ## How a brief is used
@@ -14,7 +14,7 @@ done. A brief is the message a worker gets for one part of that work.
 - **Parameters are named in the brief**, in a "Parameters" section, as
   `{NAME}`. Anything a run needs that the brief does not name is either a
   parameter to add or a sign that the brief is wrong.
-- **Cite each rule by its code** where the brief carries it (ADR-tmpqtcdk),
+- **Cite each rule by its code** where the brief carries it (ADR-183),
   so that a search by code finds the brief when the rule changes.
 - **Record each use** in the brief's `used:` list: the date, the pull
   request, and one line on how it went.
@@ -58,7 +58,7 @@ used:
 | `register-works.md` | current | registering the works a source names as Deferred LITs, unread, after checking the record and verifying identifiers |
 | `expected-readings.md` | current | filing, from prior knowledge and unread, the accounts the record expects from registered works, marked as expected |
 | `provenance-repair.md` | current | adding missing `grounds` and `corroborates` edges so claims credit their prior literature |
-| `membership-sweep.md` | current | applying ADR-tmpwc5v5 (a citation is membership) to one work's manuscript: members added (claims filed for it included), mispairings noted, a curation entry |
+| `membership-sweep.md` | current | applying ADR-178 (a citation is membership) to one work's manuscript: members added (claims filed for it included), mispairings noted, a curation entry |
 | `promotion-look.md` | current | reading one shard of a promotion review (ADR-tmp0ao99): a verdict, promote or leave, on each Proposed entry a manuscript cites |
 | `restatement-proposals.md` | current | drafting rewordings, for the owner to choose, of entries a note found overstated |
 | `owner-choice-lean.md` | current | inferring from the record's neighbourhood which of a set of alternatives the owner's views favour |

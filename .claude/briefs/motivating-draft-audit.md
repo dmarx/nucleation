@@ -8,7 +8,7 @@ purpose: >-
   work's current outline, saying what the outline should take from it.
 used:
 - date: '2026-12-02'
-  pr: the pull request adding ADR-tmp5zynh
+  pr: the pull request adding ADR-166
   outcome: >-
     v1, eleven auditors over ChatGPT's manuscript sketch and its phase-II
     audits (A46 to A85 of the extension of "Propose Executive
@@ -16,7 +16,7 @@ used:
     number checked reproduces except CASE-178's rate. Common findings:
     held results told as new, the owner's ideas told as the draft's or
     "the record's", the continuation-value result credited to CLAIM-1287
-    (it is CLAIM-tmp8dbp9's), CLAIM-535 applied to memory outside its
+    (it is CLAIM-1598's), CLAIM-535 applied to memory outside its
     scope; one held proof step found wrong (CLAIM-1235). Flaws, fixed in
     v2: every audit ran 320 to 460 lines against "about 300"; workers
     shared one helper-script folder and overwrote each other's files.

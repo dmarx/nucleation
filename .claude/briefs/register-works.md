@@ -141,8 +141,8 @@ any service that refused you, then `FILES`.
 ## Changes
 
 - v2 (2026-12-05): the model LIT is named by its permanent code, with a
-  note to find it by `formerly:`; v1 named LIT-tmp2drue, which promotion
-  had renamed LIT-3354, and a registrar could not find it.
+  note to find it by `formerly:`; v1 named it by its temporary code,
+  which promotion had renamed LIT-3354, and a registrar could not find it.
 
 - v1 (2026-12-02): written for the filing of the exchange "Philosophical
   Discourse on Care Transfer", where the owner asked that all readings be
