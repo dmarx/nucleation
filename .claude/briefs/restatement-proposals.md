@@ -1,6 +1,6 @@
 ---
 name: restatement-proposals
-version: 2
+version: 3
 status: current
 classes: [all, reader]
 purpose: >-
@@ -9,6 +9,7 @@ purpose: >-
   Read-only: proposes, never edits.
 used: []
 ---
+<!-- inactive-ok-file: ADR-047 — Superseded by ADR-057; named as the rule ADR-057 replaced -->
 
 # Brief: restatement proposals
 
@@ -34,7 +35,8 @@ used: []
      reach, saying what it must then assume.
    For each, say whether `defeated_if` must change, and draft it if so,
    and whether the change is a correction in place (a version bump) or a
-   different claim (a successor, ADR-047's test).
+   different claim (a successor): a new version records a
+   changed title or claim, ADR-120.
 4. Give your recommendation among them, in one sentence, citing the note.
 
 ## Never
@@ -51,6 +53,9 @@ recommendation.
 
 ## Changes
 
+- v3: step 3 still named the successor test "ADR-047's test"; it now
+  cites ADR-120. Found by the retrospective of 2026-12-07 (RETRO-tmp2tgf8),
+  from the linter's `retired-citations` warning.
 - v2: ADR-047 is Superseded; the correction-or-successor test is now
   stated (ADR-120). Entries whose change is asked only in an undated
   section or another entry's verdict are in scope; say where the ask is.

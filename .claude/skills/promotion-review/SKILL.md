@@ -40,6 +40,16 @@ pull request into `staging` with the checklist: one group per list, with
 counts. Say how many statuses would change; many at once is a reason to
 say so plainly. Do not change a status before the owner rules (ADR-121).
 
+Before the checklist goes up, and again each time the verdicts change, list
+the codes to promote in a file and run
+
+    python3 -I scratch/tools/promotion_consequences.py . <scratchpad>/promote.txt
+
+It names every promotion lint would fail: a premise or ground that stays
+Proposed, and an Open question an entry would answer. Put each such
+question on the checklist as its own item (ADR-049: Answered or split), and
+hold its answers until the owner rules on it.
+
 ## 4. Apply the ruling
 
 In the same pull request, or one per work when the ruling is split:
@@ -48,6 +58,8 @@ In the same pull request, or one per work when the ruling is split:
   and `inverted_ground` hold at each step;
 - each status changed with a version and a history entry naming the
   review, the date and the owner's word;
+- run `promotion_consequences.py` on what is about to change, and push
+  only when it reports nothing;
 - leave directives to CI's repair.
 
 Fix what the workers found for the record in its own pull request.

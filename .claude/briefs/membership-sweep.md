@@ -22,6 +22,7 @@ used:
     clause, one added them. The owner ruled they are members (fixed in v2).
     No worker could write the report file; each returned it as its reply.
 ---
+<!-- inactive-ok-file: ADR-104 CLAIM-1219 — Superseded; the rule ADR-178 replaced, and the entry a known failure mode is about -->
 
 # Brief: a membership sweep of one work
 
