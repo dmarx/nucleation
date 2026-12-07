@@ -1,5 +1,5 @@
 ---
-status: Proposed
+status: Active
 title: 'Answered questions, finished leads, skimmed notes and unread works are citable'
 version: 1
 tags:
@@ -11,9 +11,9 @@ summary: >-
   `Answered`, LEAD `Done`, NOTE `Skimmed`, and LIT `Deferred`, `Unavailable`
   and `Unfetched`. Each is settled without being replaced, so a citation of
   one is sound and wants no `inactive-ok`. The citation warning then reports
-  what is replaced or undecided. Left to the owner: a Rejected ARG, which the
-  record cites to say where a conclusion's standing lives ([ADR-136](ADR-136.md)), and a
-  Dissolved QUESTION. Rejected: a `settled` (absorbing) list beside it, which
+  what is replaced or undecided. A Rejected ARG and a Dissolved QUESTION
+  stay uncitable: their citations are rare enough to keep acknowledging.
+  Rejected: a `settled` (absorbing) list beside it, which
   no consumer needs yet; and writing `inactive-ok` for these citations, as
   now. From the lint review of 2026-12-07 (dmarx/nucleation#1020), its
   option 1, at the owner's choice of 2026-12-07: "citable alone for now".
@@ -74,9 +74,11 @@ as is the `retires_on` word.
   1,700 directives that say nothing a reader needs, at a cost that grows
   with every reading.
 - **Rejected ARG and Dissolved QUESTION as well.** A Rejected ARG is cited
-  to say that a route fails, which is sound, but its status is a verdict
-  against it, and the record has not decided whether citing it should stay
-  visible. Left to the owner.
+  to say that a route fails ([ADR-136](ADR-136.md)), which is sound, but its status is a
+  verdict against it. The owner, on 2026-12-07: "Rejected ARG and Dissolved
+  QUESTION should be rare enough citations that we can continue require
+  acknowledgements on those". Each such citation keeps its `inactive-ok`,
+  which says why the entry is cited.
 
 ## Consequences
 
