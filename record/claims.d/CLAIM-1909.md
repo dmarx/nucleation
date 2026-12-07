@@ -41,7 +41,7 @@ summary: >-
   it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-1528 CLAIM-1534 CLAIM-1539 — Proposed; held neighbours on assurance -->
+<!-- inactive-ok-file: CLAIM-1534 CLAIM-1539 — Proposed; held neighbours on assurance -->
 
 # CLAIM-1909: Where deception raises private margins, assurance must constrain the ad auction rather than enter it as one performance signal
 

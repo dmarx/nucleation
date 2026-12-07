@@ -57,7 +57,6 @@ summary: >-
   emergency measures outlive the emergency. Active as a report (ADR-065);
   the abstract's thesis is THEORY-1198, Proposed.
 ---
-<!-- inactive-ok-file: CLAIM-445 — Proposed; the claim this bears on, named, nothing here rests on it -->
 
 <!-- inactive-ok-file: THEORY-1198 — Proposed; the thesis split from this entry, cited as open -->
 

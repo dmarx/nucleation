@@ -64,7 +64,7 @@ bounds:
 - CLAIM-355
 ---
 <!-- inactive-ok-file: LIT-467 — Unavailable; Being No One, named as the unread book that could move this, not leaned on -->
-<!-- inactive-ok-file: THEORY-043 THEORY-064 THEORY-065 — Proposed; the accounts this one bears on, named in prose, nothing here rests on them -->
+<!-- inactive-ok-file: THEORY-043 THEORY-065 — Proposed; the accounts this one bears on, named in prose, nothing here rests on them -->
 
 # THEORY-063: Unity of experience needs no self-model
 
@@ -181,7 +181,6 @@ which is narrower than "does not require a self-model". The worry about
 report this reading's promote_when names is stated in the book itself
 and left open (p. 19; [THEORY-1295](THEORY-1295.md)). No status, title or warrant
 changes.
-<!-- inactive-ok-file: CLAIM-355 — Proposed; cited in the history note of 2026-11-11, the first application of bounds -->
 
 ## Note of 2026-11-12: Hasler, read
 

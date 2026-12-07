@@ -1,10 +1,10 @@
 ---
 number: 1536
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmplqqqc
 title: 'Correct artifacts do not make an adequate collection'
-version: 2
+version: 3
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -20,6 +20,13 @@ history:
     #918): carries scholarly-publishing as well; and complements
     CLAIM-1572, as proposed in the black-sheep sections of the line
     summaries, rechecked and checked against ADR-085. No other change.
+- version: 3
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 tags:
 - epistemology
 - information-retrieval
@@ -55,8 +62,7 @@ summary: >-
 
 <!-- inactive-ok-file: CLAIM-1572 — not in force; named in the line-hygiene history note as relation targets -->
 
-<!-- inactive-ok-file: CLAIM-1540 DISTINCTION-009 CLAIM-1532 — filed from the same exchange, Proposed, Open or Deferred -->
-<!-- inactive-ok-file: CLAIM-657 — Proposed, Deferred or Skimmed; the held entries it names -->
+<!-- inactive-ok-file: DISTINCTION-009 CLAIM-1532 — filed from the same exchange, Proposed, Open or Deferred -->
 
 # CLAIM-1536: Correct artifacts do not make an adequate collection
 

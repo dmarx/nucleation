@@ -2,7 +2,7 @@
 number: 723
 formerly:
 - CLAIM-tmpazi8a
-status: Proposed
+status: Active
 title: 'Preempting intervention is a wrong of its own'
 statement: >-
   Acting before a recognized opportunity for intervention can take effect is
@@ -11,7 +11,7 @@ statement: >-
   adequate justification makes the act's consequences irreversible before
   that standing can be exercised defeats it, even where the objection would
   have failed
-version: 5
+version: 6
 history:
 - version: 2
   date: '2026-11-17'
@@ -37,6 +37,13 @@ history:
     entry is in that scope's core fiber in the hyperarticle atlas v0.3
     (scratch/atlas/atlas-v0.3.md), and each atlas scope is documented as a
     line. No other change.
+- version: 6
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -87,8 +94,7 @@ summary: >-
   the name for the account. [CLAIM-464](CLAIM-464.md) holds the timing; the wrong of
   defeating a protected intervention was not held.
 ---
-<!-- inactive-ok-file: CLAIM-748 — filed from the same exchange, Proposed -->
-<!-- inactive-ok-file: CLAIM-624 CLAIM-619 TERM-124 CASE-229 — Proposed; the record's nearest entries, cited with their standing -->
+<!-- inactive-ok-file: CLAIM-624 TERM-124 — Proposed; the record's nearest entries, cited with their standing -->
 
 # CLAIM-723: Preempting intervention is a wrong of its own
 
@@ -239,12 +245,10 @@ name is A's.
   definition, not a legal test already recognized by courts."
 
 ## Note of 2026-11-17: Fuentes v. Shevin, read
-<!-- inactive-ok-file: THEORY-1972 — new reading and theory of 2026-11-18, Proposed -->
 
 Fuentes v. Shevin (1972), read ([NOTE-2072](../notes.d/NOTE-2072.md), [THEORY-1972](../theory.d/THEORY-1972.md)), which the claim cites from A59 as unread. The Court locates the wrong in the timing of the opportunity: it "must be granted at a time when the deprivation can still be prevented", because "no later hearing and no damage award can undo the fact that the arbitrary taking that was subject to the right of procedural due process has already occurred" (Part IV). It holds the right independent of the merits, "The right to be heard does not depend upon an advance showing that one will surely prevail at the hearing" (Part V), which is the claim's "even where the objection would have failed". It counts a temporary deprivation as one. Its "extraordinary situations", which "must be truly unusual" (Part VI), correspond to the claim's "without adequate justification". Scope: a constitutional rule about state-assisted seizures of property from a possessor, decided 4–3 and called "a narrow one" by the Court; it supports the claim as a legal analogue, not as a moral principle, and its later doctrinal standing was not checked. A59's wording is a close paraphrase of Part IV, not a quotation. No status changes.
 
 ## Note of 2026-11-25: the timing of defeated standing, modelled, from the manuscript governance-of-becoming, Article 8
-<!-- inactive-ok-file: CASE-316 CLAIM-879 — Proposed; the executed study, its finding and the held form of the wrong, cited with their standing -->
 
 The manuscript's Article 8 (§8.4.2, join J8.3) links two entries that do
 not cite each other. [CASE-316](../cases.d/CASE-316.md) (Proposed, executed study; [CLAIM-879](CLAIM-879.md) states

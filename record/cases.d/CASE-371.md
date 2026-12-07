@@ -66,7 +66,7 @@ summary: >-
   is the assistant's (Claude, in this session); adopting it is the owner's
   call.
 ---
-<!-- inactive-ok-file: CASE-274 CLAIM-697 CLAIM-698 THEORY-1888 THEORY-1870 — Proposed; the design this run reduces, the claims it bears on, and the erasure readings it draws on -->
+<!-- inactive-ok-file: CASE-274 CLAIM-698 THEORY-1888 THEORY-1870 — Proposed; the design this run reduces, the claims it bears on, and the erasure readings it draws on -->
 
 # CASE-371: Toy transformer forgetting study
 

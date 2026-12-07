@@ -64,8 +64,7 @@ summary: 'The general content of [CLAIM-056](CLAIM-056.md), filed alone under [A
   coefficients do not exceed one, so amplification needs another metric or
   a nonlinear, adaptive state.'
 ---
-<!-- inactive-ok-file: CLAIM-783 — not in force; named in the line-hygiene history note as relation targets -->
-<!-- inactive-ok-file: CLAIM-068 CLAIM-191 — Proposed; cited for what each holds or applies, open, not settled -->
+<!-- inactive-ok-file: CLAIM-191 — Proposed; cited for what each holds or applies, open, not settled -->
 
 # CLAIM-267: Small per-step errors can compound
 

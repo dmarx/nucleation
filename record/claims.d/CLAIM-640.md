@@ -52,7 +52,7 @@ summary: >-
   is the assistant's (Claude, in this session); adopting it is the
   owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-612 CASE-231 ARG-056 — Proposed; the claim this rests on, its case and its argument, and the test this claim passed -->
+<!-- inactive-ok-file: ARG-056 — Proposed; the claim this rests on, its case and its argument, and the test this claim passed -->
 
 # CLAIM-640: Survivors settle at the viable-exchange gap
 

@@ -2,7 +2,7 @@
 number: 714
 formerly:
 - CLAIM-tmp0wx69
-status: Proposed
+status: Active
 title: 'Self-made incapacity does not excuse'
 statement: >-
   A present incapacity to recognize a violation does not show that the
@@ -11,7 +11,15 @@ statement: >-
   consequence of its earlier wrong and does not excuse it, the same failure
   of responsiveness differs in significance with its history, and where no
   one is culpable for the incapacity the duty to repair still stands
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -48,7 +56,7 @@ summary: >-
   CannotDetect_{t₁}(A, r) does not imply NotResponsibleForIncapacity(A,
   r). The wording is A's; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: ARG-114 CASE-291 CLAIM-721 CLAIM-733 — filed from the exchange "Assess Depp Heard Abuse" (2026-11-17), new and Proposed -->
+<!-- inactive-ok-file: ARG-114 CASE-291 — filed from the exchange "Assess Depp Heard Abuse" (2026-11-17), new and Proposed -->
 <!-- inactive-ok-file: CLAIM-614 CLAIM-624 — Proposed; the record's nearest entries, cited with their standing -->
 
 # CLAIM-714: Self-made incapacity does not excuse

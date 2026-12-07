@@ -1,6 +1,6 @@
 ---
 number: 1214
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmp158r8
 title: 'Memes can act on how memes are assessed'
@@ -9,7 +9,15 @@ statement: >-
   evaluated or on how the evaluating organization is revised, so that what
   it changes is the conditions under which later memes are assessed and
   inadequacies become recognizable
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -50,7 +58,7 @@ summary: >-
   Contracts, and Systemic Normativity'); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-614 CLAIM-619 CLAIM-624 CLAIM-627 CLAIM-1155 TERM-098 — Proposed, Deferred or Rejected; entries filed from the exchange 'Memes, Contracts, and Systemic Normativity' and held entries it is read against, cited whatever their standing -->
+<!-- inactive-ok-file: CLAIM-614 CLAIM-624 CLAIM-627 — Proposed, Deferred or Rejected; entries filed from the exchange 'Memes, Contracts, and Systemic Normativity' and held entries it is read against, cited whatever their standing -->
 
 # CLAIM-1214: Memes can act on how memes are assessed
 

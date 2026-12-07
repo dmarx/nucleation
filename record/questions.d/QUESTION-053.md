@@ -90,7 +90,6 @@ close to [THEORY-126](../theory.d/THEORY-126.md)'s convergence on one event; mut
 to [THEORY-125](../theory.d/THEORY-125.md)'s integration, and to [NOTE-768](../notes.d/NOTE-768.md)'s third option, a coordinated
 configuration.
 
-<!-- inactive-ok-file: CLAIM-355 — Proposed; filed or read from the exchange of 2026-10-17 and cited in the note of 2026-10-18 as open -->
 
 ## Note of 2026-10-31: differential attunement, a further option with a test of its own
 
@@ -131,7 +130,7 @@ No status, title or warrant changes.
 
 ## Note of 2026-11-28: the exchange "Hyper Palatable Foods Explained", U5–A9
 
-<!-- inactive-ok-file: CLAIM-1467 CLAIM-1474 TERM-192 THEORY-125 THEORY-126 — filed from the exchange "Hyper Palatable Foods Explained" on 2026-11-28, Proposed, and the two readings this question sets against each other -->
+<!-- inactive-ok-file: CLAIM-1467 CLAIM-1474 TERM-192 THEORY-126 — filed from the exchange "Hyper Palatable Foods Explained" on 2026-11-28, Proposed, and the two readings this question sets against each other -->
 
 The exchange (ChatGPT, 2026-11-28) bears on this question without citing it. Filed from it, A's, each Proposed or Open:
 

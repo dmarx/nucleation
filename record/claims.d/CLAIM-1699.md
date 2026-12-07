@@ -1,6 +1,6 @@
 ---
 number: 1699
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmpltweh
 title: 'Lost grounds let a constraint be wrongly dropped or wrongly kept'
@@ -14,7 +14,15 @@ statement: >-
   agent to act badly or any decision to have been unsound when made, so
   the accumulation of constraints faster than their grounds are kept is a
   source of organizational misalignment that does not need AI
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -57,7 +65,6 @@ summary: >-
   adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-1670 — Proposed; the claim whose mechanism A attributed to this one -->
 
 # CLAIM-1699: Lost grounds let a constraint be wrongly dropped or wrongly kept
 

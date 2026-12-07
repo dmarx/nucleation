@@ -1,6 +1,6 @@
 ---
 number: 1370
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmp6u4yn
 title: 'Consequentiality can need jointly acquired capacities'
@@ -12,7 +12,15 @@ statement: >-
   of sufficient combinations with alternative routes, and an optimizer
   that adds one capacity at a time by its marginal effect can neglect all
   of them
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -46,7 +54,6 @@ summary: >-
   consequential". The wording is A's; adopting it is the owner's call.
 ---
 <!-- inactive-ok-file: CLAIM-1771 TERM-236 THEORY-2455 — Proposed, Rejected or new; entries this filing cites as open -->
-<!-- inactive-ok-file: CASE-237 — Proposed; filed, registered or cited in the filing of 2026-11-26 from the exchange "Alignment consequences brainstorm" -->
 
 # CLAIM-1370: Consequentiality can need jointly acquired capacities
 

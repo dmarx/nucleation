@@ -1,6 +1,6 @@
 ---
 number: 200
-status: Proposed
+status: Active
 formerly:
 - CASE-tmp0g3pa
 title: 'A transition reached by carry-over'
@@ -9,7 +9,7 @@ statement: >-
   of 1.0 holds either configuration at 0.7, the transition needs 1.3, and
   rolling over the 0.3 left unspent reaches it, while a rule that cuts or
   expires unspent funds forecloses it
-version: 5
+version: 6
 history:
 - version: 2
   date: '2026-11-06'
@@ -39,6 +39,13 @@ history:
   note: >-
     Names CASE-233, the example it alters, by variant_of, now that
     CLAIM-571's construction is a case (ADR-096). No other change.
+- version: 6
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 standing: fictional
 kind: construction
 tags:
@@ -71,7 +78,7 @@ draws_on:
 - THEORY-1421
 - THEORY-1410
 ---
-<!-- inactive-ok-file: TERM-107 TERM-110 THEORY-1421 THEORY-1410 — Proposed; A's proposals of 2026-11-04, the entries filed beside them and the readings' accounts, cited as filed -->
+<!-- inactive-ok-file: THEORY-1421 THEORY-1410 — Proposed; A's proposals of 2026-11-04, the entries filed beside them and the readings' accounts, cited as filed -->
 
 # CASE-200: A transition reached by carry-over
 

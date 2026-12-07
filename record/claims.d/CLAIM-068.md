@@ -1,6 +1,6 @@
 ---
 number: 68
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmpj8d91
 title: 'Transmission stabilizes pragmatic stances'
@@ -8,7 +8,7 @@ statement: >-
   Repeated reconstruction is attraction toward conventional regions of
   communicative possibility: pragmatic stances, not only lexicon and
   grammar, can be stabilized by transmission
-version: 5
+version: 6
 history:
 - version: 2
   date: '2026-10-29'
@@ -44,6 +44,18 @@ history:
     under ADR-104's rule: the prospectus in ChatGPT's factorization of the
     research program, pasted 2026-12-04, states its proposition (for
     memes-that-make-worlds, §2, convergence and drift). No other change.
+- version: 6
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it. The
+    review's note: Its only premise, CLAIM-090, is Proposed. Its own holds
+    are waits, not objections: CLAIM-234 concedes only that no study
+    measures stance, and ARG-027 (Rejected) rejects one route of support,
+    not the claim. Open LEAD-187 carries the test (chains started from
+    different stances); LEAD-162 carries the stance measure.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -71,7 +83,6 @@ works:
 - memes-that-make-worlds
 ---
 <!-- inactive-ok-file: THEORY-167 — Proposed; cited as bearing on this claim, not as settled -->
-<!-- inactive-ok-file: CLAIM-090 — Proposed; open, and cited as open: the claim, argument or reading is under test, not settled -->
 <!-- inactive-ok-file: CLAIM-234 — Superseded by ARG-027; the objection as conceded on 2026-10-10, cited as history -->
 <!-- inactive-ok-file: THEORY-173 — Proposed; cited in a note of 2026-10-12 as open, for what each holds, not as settled -->
 

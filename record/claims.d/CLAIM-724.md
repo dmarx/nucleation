@@ -2,7 +2,7 @@
 number: 724
 formerly:
 - CLAIM-tmpbqunx
-status: Proposed
+status: Active
 title: 'Correctability is robust against opposition'
 statement: >-
   Against a challenged party who can act on the means of correction,
@@ -13,7 +13,7 @@ statement: >-
   responds to it; judged against the opposition the procedural rules permit,
   failure shows the institution inadequate, and failure owed to opposition
   outside them shows a wrong by the opponent as well
-version: 3
+version: 4
 history:
 - version: 2
   date: '2026-11-23'
@@ -29,6 +29,13 @@ history:
     self-correction as well, as proposed in the black-sheep section of
     the realizability executive summary, rechecked and checked against
     ADR-085. No other change.
+- version: 4
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -73,7 +80,6 @@ works:
 - governance-of-possibility
 - organizational-origins-of-misalignment
 ---
-<!-- inactive-ok-file: CLAIM-748 — filed from the same exchange, Proposed or new -->
 
 # CLAIM-724: Correctability is robust against opposition
 

@@ -36,7 +36,6 @@ summary: >-
   the molecular instances of the descending side. The wording is A's;
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-185 — Proposed, Skimmed or new; entries cited as open -->
 
 # CASE-218: Two-stage toy of nucleus stabilization
 

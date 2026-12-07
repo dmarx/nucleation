@@ -50,7 +50,7 @@ summary: >-
   budget. Checked with python3 -I. The wording is the assistant's (Claude,
   in this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1439 LIT-3315 TERM-185 — Deferred, Proposed; filed, registered or cited in the filing of 2026-11-26 from the exchange "Alignment consequences brainstorm" -->
+<!-- inactive-ok-file: LIT-3315 — Deferred, Proposed; filed, registered or cited in the filing of 2026-11-26 from the exchange "Alignment consequences brainstorm" -->
 
 # CLAIM-1414: Entrenchment needs one-way moves or a lower budget
 

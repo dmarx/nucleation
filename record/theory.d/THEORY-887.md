@@ -1,6 +1,6 @@
 ---
 number: 887
-status: Proposed
+status: Active
 formerly:
 - THEORY-tmpiv9ap
 promote_when: >-
@@ -22,7 +22,7 @@ statement: >-
   the share that do grows with the correlation between degree and attribute,
   as the network becomes more disassortative and as its degree distribution
   becomes heavier-tailed
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-11-11'
@@ -33,6 +33,13 @@ history:
     position can make a rare attribute look like a local majority to
     most members (LIT-1390)". A Proposed reading may bear (the
     reading-review skill). No other change.
+- version: 3
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 tags:
 - network-science
 - social-science

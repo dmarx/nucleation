@@ -1,6 +1,6 @@
 ---
 number: 1336
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmpxl4mg
 title: 'Tolerances are not normative constraints'
@@ -11,7 +11,7 @@ statement: >-
   permissible toward each holder and may require remedy for an isolated
   violation, so a statistical tolerance for failures does not make any
   failure within it acceptable
-version: 2
+version: 3
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -29,6 +29,13 @@ history:
     #918): complements CLAIM-741, as proposed in the black-sheep
     sections of the line summaries, rechecked and checked against
     ADR-085. No other change.
+- version: 3
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 tags:
 - ethics
 - society-and-governance
@@ -52,7 +59,6 @@ summary: >-
   the exchange "Memes, Contracts, and Systemic Normativity"); adopting it
   is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-741 — not in force; named in the line-hygiene history note as relation targets -->
 
 <!-- inactive-ok-file: LIT-3256 — Proposed, Deferred or new; filed or registered with the exchange 'Memes, Contracts, and Systemic Normativity', cited whatever their standing -->
 
@@ -111,7 +117,6 @@ Proposed, in A's voice, narrowed by the gap fill.
 
 ## Note of 2026-11-24: what it says of the owner's service-level agreements, the closing pass
 
-<!-- inactive-ok-file: CLAIM-1267 TERM-174 — Proposed; filed from the same exchange -->
 
 The owner's U14 ([CLAIM-1293](CLAIM-1293.md)) proposed that contracts such as
 service-level agreements can operationalize standing through their

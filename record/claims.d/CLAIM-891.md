@@ -1,6 +1,6 @@
 ---
 number: 891
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmpeklli
 title: 'One cost model prices bugs, arguments and bins'
@@ -14,13 +14,21 @@ statement: >-
   costs in a growing store, and the bin by the search it replaces against a
   deadline, at a construction made nearly free by doing it when the brick is
   found
-version: 1
+version: 2
 history:
 - version: 1
   date: '2026-11-22'
   note: >-
     Filed 2026-11-22 by the assistant, carrying out LEAD-108. The model and
     the pricing are CASE-326, with code under scratch/studies/lead-108/.
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, or it is a premise of
+    entries that are, and the review found nothing on the record against
+    holding it. It answers QUESTION-114, set Answered in the same change.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -79,7 +87,7 @@ summary: >-
   The wording is the assistant's (Claude, in this session); adopting it is
   the owner's call.
 ---
-<!-- inactive-ok-file: THEORY-351 THEORY-343 CLAIM-314 CLAIM-295 — Proposed; cited as readings and open claims, nothing here rests on their being settled -->
+<!-- inactive-ok-file: THEORY-343 CLAIM-314 CLAIM-295 — Proposed; cited as readings and open claims, nothing here rests on their being settled -->
 
 # CLAIM-891: One cost model prices bugs, arguments and bins
 

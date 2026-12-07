@@ -1,10 +1,18 @@
 ---
 number: 1540
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmpv5kyd
 title: 'Overloaded peer review, LLM-written code under review and attention-driven journalism are one curatorial problem'
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -48,8 +56,8 @@ summary: >-
   wording.
 ---
 
-<!-- inactive-ok-file: CLAIM-1535 CLAIM-1532 CLAIM-1530 — filed from the same exchange, Proposed, Open or Deferred -->
-<!-- inactive-ok-file: CLAIM-656 CASE-247 ARG-088 — Proposed, Deferred or Skimmed; the held entries it names -->
+<!-- inactive-ok-file: CLAIM-1532 — filed from the same exchange, Proposed, Open or Deferred -->
+<!-- inactive-ok-file: ARG-088 — Proposed, Deferred or Skimmed; the held entries it names -->
 
 # CLAIM-1540: Overloaded peer review, LLM-written code under review and attention-driven journalism are one curatorial problem
 

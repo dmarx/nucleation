@@ -1,10 +1,10 @@
 ---
 number: 1561
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmpfdw8i
 title: 'Suppressing what members say can end in losing what they can know, which lifting the suppression does not restore'
-version: 3
+version: 4
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -31,6 +31,13 @@ history:
     CLAIM-569, as proposed in the black-sheep sections of the readiness
     and realizability executive summaries, rechecked and checked against
     ADR-085. No other change.
+- version: 4
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 tags:
 - epistemology
 - society-and-governance
@@ -80,7 +87,7 @@ summary: >-
   wording is A's (ChatGPT, in the exchange "Hyper Palatable Foods
   Explained"); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1559 CASE-437 CLAIM-1555 CLAIM-1558 ARG-275 CLAIM-757 CLAIM-1564 — Proposed or Open; entries filed from the same exchange, and the held neighbour -->
+<!-- inactive-ok-file: CASE-437 CLAIM-1555 ARG-275 CLAIM-1564 — Proposed or Open; entries filed from the same exchange, and the held neighbour -->
 
 # CLAIM-1561: Suppressing what members say can end in losing what they can know, which lifting the suppression does not restore
 

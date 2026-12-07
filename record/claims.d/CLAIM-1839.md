@@ -52,7 +52,7 @@ summary: >-
   of unread works. The wording is A's (ChatGPT, at A5 of the exchange
   "Universal Memory Schema Argument"); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1637 CLAIM-1720 — Proposed; neighbours on adaptation with the model fixed -->
+<!-- inactive-ok-file: CLAIM-1720 — Proposed; neighbours on adaptation with the model fixed -->
 
 # CLAIM-1839: Reorganizing representational primitives can substitute for other resources of adaptation
 

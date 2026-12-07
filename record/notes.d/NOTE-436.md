@@ -29,7 +29,6 @@ summary: >-
   multi-informant measures over global self-report.
 ---
 <!-- inactive-ok-file: THEORY-050 — Proposed or Deferred; named as the theory or work this one bears on, from the lint report of 2026-10-03 -->
-<!-- inactive-ok-file: THEORY-047 — Proposed; named in Connections, nothing here rests on it -->
 
 <!-- inactive-ok-file: LIT-551 — Unavailable, no lawful full text; filed in the same batch as seeds and cited as the works this one builds on or answers -->
 

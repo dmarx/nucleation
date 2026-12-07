@@ -1,6 +1,6 @@
 ---
 number: 1227
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmp4mk0t
 title: 'Memes are characteristic values of perspectives'
@@ -8,7 +8,7 @@ statement: >-
   Memes are characteristic values of perspectives: each records how a
   perspective responds to one kind of transformation of a situation, so a
   family of memes samples a perspective's character without being it
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-11-24'
@@ -16,6 +16,13 @@ history:
     The owner's ruling: both readings of U4 are valid, the value reading
     (CLAIM-1227) primary; no longer alternatives. No change of title or
     status.
+- version: 3
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -54,7 +61,7 @@ summary: >-
   filer's (Claude, in this session).
 ---
 
-<!-- inactive-ok-file: CLAIM-142 CLAIM-1271 CLAIM-1278 CLAIM-1285 — Proposed, Deferred or Rejected; entries filed from the exchange 'Memes, Contracts, and Systemic Normativity' and held entries it is read against, cited whatever their standing -->
+<!-- inactive-ok-file: CLAIM-142 — Proposed, Deferred or Rejected; entries filed from the exchange 'Memes, Contracts, and Systemic Normativity' and held entries it is read against, cited whatever their standing -->
 
 # CLAIM-1227: Memes are characteristic values of perspectives
 
@@ -94,7 +101,6 @@ whole character.
 
 ## Note of 2026-11-24: the owner's ruling on the two readings of U4
 
-<!-- inactive-ok-file: CLAIM-1232 — Proposed; the two readings and the claim the owner's ruling adds -->
 
 The owner, 2026-11-24, on the two readings filed as alternatives: "I think
 both readings are valid. I mainly meant 'meme as value', but also

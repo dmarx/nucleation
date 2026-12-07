@@ -163,7 +163,7 @@ ChatGPT, at A21 of the exchange "Hyper article interpretation" (2026-11-22), wri
 
 ## Note of 2026-11-26: the exchange "Alignment consequences brainstorm" (ChatGPT, U6–A11, U7–A13, U8–A15)
 
-<!-- inactive-ok-file: CLAIM-1453 CLAIM-1429 — new; the claims of 2026-11-26 the note names -->
+<!-- inactive-ok-file: CLAIM-1453 — new; the claims of 2026-11-26 the note names -->
 
 Three bearings, and a qualification in the assistant's voice.
 

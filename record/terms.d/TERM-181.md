@@ -30,10 +30,9 @@ summary: >-
   the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-1252 — Proposed; the standing claim A23 §XI cites -->
 
 <!-- inactive-ok-file: CLAIM-1398 — filed from the same exchange, Proposed -->
-<!-- inactive-ok-file: TERM-108 CLAIM-1287 — Proposed; the held neighbours -->
+<!-- inactive-ok-file: CLAIM-1287 — Proposed; the held neighbours -->
 
 # TERM-181: optimization jurisdiction
 

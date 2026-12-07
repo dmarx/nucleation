@@ -60,7 +60,6 @@ summary: >-
   session); adopting it is the owner's call.
 ---
 <!-- inactive-ok-file: CLAIM-868 CLAIM-866 CASE-310 — new; filed together for LEAD-038 -->
-<!-- inactive-ok-file: CLAIM-545 — Proposed; the domination clause this alternative reads as about the situation, and Pereboom's cases as filed from two surveys -->
 
 # CLAIM-867: A manipulator's channel is situation, not will
 

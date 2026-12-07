@@ -1,6 +1,6 @@
 ---
 number: 307
-status: Proposed
+status: Active
 formerly:
 - THEORY-tmp9yigf
 promote_when: >-
@@ -22,7 +22,15 @@ statement: >-
   the system not be fully joined: parts must be separated, at least
   temporarily, by constancies, and where later learning shares parts with
   earlier learning it destroys it
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 tags:
 - complex-systems
 - learning-and-conditioning
@@ -39,7 +47,7 @@ summary: >-
   into independent parts. Exact for the type-cases; the fit to brains is
   qualitative.
 ---
-<!-- inactive-ok-file: CLAIM-185 CLAIM-176 CLAIM-180 CLAIM-179 — Proposed; the claims this account bears on, open -->
+<!-- inactive-ok-file: CLAIM-176 CLAIM-180 CLAIM-179 — Proposed; the claims this account bears on, open -->
 <!-- inactive-ok-file: LIT-930 — Unavailable; May, named for comparison -->
 
 # THEORY-307: Adaptation needs parts separated by constancies

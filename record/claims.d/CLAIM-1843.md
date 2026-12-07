@@ -49,7 +49,7 @@ summary: >-
   exchange "Universal Memory Schema Argument"); adopting it is the owner's
   call.
 ---
-<!-- inactive-ok-file: CLAIM-1740 CLAIM-1596 — Proposed; the neighbours this claim complements -->
+<!-- inactive-ok-file: CLAIM-1740 — Proposed; the neighbours this claim complements -->
 
 # CLAIM-1843: Allocating a primitive is not integrating it: a new token, relation or abstraction is stored work only once its consumer can use it and its consequences are kept
 

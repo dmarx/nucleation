@@ -1,6 +1,6 @@
 ---
 number: 786
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmpm9ep1
 title: 'Building is a method of inquiry'
@@ -10,7 +10,7 @@ statement: >-
   behave as specified are findings about the theory, not only about the
   artifact; the record itself, built to study how an argument develops, is
   inquiry by this method
-version: 2
+version: 3
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -27,6 +27,13 @@ history:
     #918): bears on QUESTION-503, as proposed in the black-sheep
     sections of the line summaries, rechecked and checked against
     ADR-085. No other change.
+- version: 3
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 tags:
 - philosophy-of-science
 - epistemology
@@ -56,7 +63,6 @@ summary: >-
   which reads it as engineering being a kind of inquiry. The account is the
   assistant's (Claude, in this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: THEORY-1797 CLAIM-784 — Proposed; the reading and the entries filed with this on 2026-11-21 -->
 
 # CLAIM-786: Building is a method of inquiry
 

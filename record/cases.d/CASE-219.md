@@ -37,7 +37,6 @@ summary: >-
   annealing toy ([CASE-216](CASE-216.md)) runs one slice of it, with temperature in
   place of allocation. The wording is A's; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-184 — Proposed or new; entries this study would test, cited as open -->
 
 # CASE-219: Stochastic assembly at fixed expenditure
 

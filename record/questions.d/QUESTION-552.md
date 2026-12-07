@@ -27,7 +27,7 @@ summary: >-
   safely merge ([CLAIM-1427](../claims.d/CLAIM-1427.md)) and what a per-entry requirement can
   express ([CLAIM-1448](../claims.d/CLAIM-1448.md)). Filed in the owner's voice.
 ---
-<!-- inactive-ok-file: CLAIM-1440 CLAIM-1365 TERM-186 TERM-182 CLAIM-1403 CLAIM-1395 CLAIM-1412 CLAIM-1389 CLAIM-1427 CLAIM-1448 CLAIM-1368 CLAIM-314 — Proposed; filed from the same exchange on 2026-11-26, and a held claim cited -->
+<!-- inactive-ok-file: CLAIM-1365 TERM-186 TERM-182 CLAIM-1403 CLAIM-1395 CLAIM-1412 CLAIM-1389 CLAIM-1448 CLAIM-1368 CLAIM-314 — Proposed; filed from the same exchange on 2026-11-26, and a held claim cited -->
 
 # QUESTION-552: What should a governed record cool, condense or erase, and how can what it keeps within easy reach be governed apart from what it endorses?
 

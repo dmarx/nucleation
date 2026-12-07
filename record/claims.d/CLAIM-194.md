@@ -90,7 +90,6 @@ complements:
 - CLAIM-531
 ---
 <!-- inactive-ok-file: LIT-1940 — Unfetched since 2026-11-22; the model LEAD-176's readings restate, cited in its dated note -->
-<!-- inactive-ok-file: CASE-347 CLAIM-926 — new, filed 2026-11-22 from LEAD-026's study -->
 
 # CLAIM-194: Gap test cannot tell made from imposed boundaries
 
@@ -230,7 +229,6 @@ No status change.
 
 ## Note of 2026-11-24: the exchange 'Memes, Contracts, and Systemic Normativity', A42 §7, a miscitation
 
-<!-- inactive-ok-file: CLAIM-1308 — Proposed; filed from A42 of the exchange 'Memes, Contracts, and Systemic Normativity' -->
 
 A42 §7 cites this claim as distinguishing "a boundary produced and
 maintained by an organization from a boundary merely identified or imposed

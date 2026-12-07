@@ -36,7 +36,7 @@ summary: >-
   this session); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-1272 CLAIM-315 — Proposed or new; the claims this lead tests -->
+<!-- inactive-ok-file: CLAIM-315 — Proposed or new; the claims this lead tests -->
 
 # LEAD-240: Test in a repeated-judgement task whether an anchor's or a frame's influence persists after it is withdrawn and challenged, depends on the path by which later evidence arrives and transfers to judgements it never touched, to tell anchoring by nucleation from insufficient adjustment and selective accessibility
 

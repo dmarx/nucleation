@@ -47,7 +47,6 @@ draws_on:
 <!-- inactive-ok-file: THEORY-2215 — Proposed; the reading of Čater, Čater and Ivašković, 2026-11-22 -->
 <!-- inactive-ok-file: THEORY-126 — Proposed; the decision and the readings named in the history note of 2026-11-12 -->
 
-<!-- inactive-ok-file: THEORY-125 — Proposed; open claims, readings and works registered unread, cited as open, nothing here rests on their being settled -->
 # CASE-104: A fanbase said to hate its owner or GM
 
 ## The case

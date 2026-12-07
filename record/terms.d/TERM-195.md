@@ -37,7 +37,7 @@ summary: >-
   A's (ChatGPT, in the exchange "Explain Questions Answer Game"); adopting
   it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-839 CLAIM-1476 CLAIM-1479 CLAIM-1423 CLAIM-1485 CLAIM-1488 TERM-194 — Proposed, Rejected or new; filed or cited in the filing of 2026-11-28 from the exchange "Explain Questions Answer Game" -->
+<!-- inactive-ok-file: CLAIM-1476 CLAIM-1479 CLAIM-1423 CLAIM-1485 CLAIM-1488 TERM-194 — Proposed, Rejected or new; filed or cited in the filing of 2026-11-28 from the exchange "Explain Questions Answer Game" -->
 
 # TERM-195: taste (consummatory orderings)
 

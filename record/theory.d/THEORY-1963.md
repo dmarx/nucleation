@@ -1,6 +1,6 @@
 ---
 number: 1963
-status: Proposed
+status: Active
 formerly:
 - THEORY-tmpca37k
 promote_when: >-
@@ -16,7 +16,15 @@ statement: >-
   have just seen the experimenter break promises wait about a quarter as
   long, so wait-times reflect a rational judgment of the environment's
   reliability as well as self-control
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". It is a premise of entries a manuscript's argument works in, and
+    the review found nothing on the record against holding it.
 tags:
 - cognition
 - motivation
@@ -31,7 +39,6 @@ summary: >-
   ground of that claim. The wording is the reader's; adopting it is the
   owner's call.
 ---
-<!-- inactive-ok-file: CASE-281 CLAIM-744 — Proposed; cited with their standing, entries this reading bears on or files -->
 
 # THEORY-1963: Marshmallow waits track the reward's reliability
 

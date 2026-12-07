@@ -37,7 +37,6 @@ history:
     answered, mark it answered. whether or not a question has been
     satisfactorily answered shouldn't be a matter of opinion").
 ---
-<!-- inactive-ok-file: CASE-386 — Proposed; the answer and the entries filed with this question on 2026-11-23 -->
 
 # QUESTION-520: Since asking a question and answering it are each resource-bounded, do the two compete for related resources, or is the coupling between them, through time as a shared resource, already shown?
 

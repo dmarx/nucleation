@@ -15,7 +15,7 @@ statement: >-
   the consequences; and since that account holds that the stages need not
   come in order, it fits Denison and colleagues' finding that training order
   does not matter better than the ladder CLAIM-1438 first proposed
-version: 2
+version: 3
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -32,6 +32,15 @@ history:
     part in that line's argument. Applied in the ADR-085 sweep of
     2026-12-02, which brought the record into line with the rule. No
     other change.
+- version: 3
+  date: '2026-12-07'
+  note: >-
+    CLAIM-1438 moved from rests_on to complements, in the follow-up to the
+    promotion review of 2026-12-07, at the owner's word ("open the
+    follow-up PR as recommended"; the curation entry of 2026-12-07 08:56,
+    section 10): its body says it is neutral between CLAIM-1438 and its
+    counter. The premise check found the edge misplaced. No change to the
+    statement.
 tags:
 - sycophancy
 - learning-theory
@@ -48,9 +57,10 @@ bears_on:
 - QUESTION-550
 - QUESTION-070
 rests_on:
-- CLAIM-1438
 - CLAIM-1372
 - CLAIM-1287
+complements:
+- CLAIM-1438
 summary: >-
   The owner, 2026-11-27, pointing to the account of paperclip maximization
   in the exchange "Alignment consequences brainstorm" (dmarx/nucleation#837,

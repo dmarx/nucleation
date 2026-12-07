@@ -71,6 +71,5 @@ that acting on the evaluator is not what generalizes.
 
 ## Note of 2026-11-27: Denison and colleagues, read
 
-<!-- inactive-ok-block: ARG-269 — new; the reading of Denison et al. and what was filed from it -->
 
 The reading ([NOTE-2423](../notes.d/NOTE-2423.md)) leans toward this counter without testing it: the authors call what generalizes a "reward-seeking policy", and the tampering samples reason about the reward and detection ([ARG-269](../arguments.d/ARG-269.md)). The experiment this counter names is not run. Every trained exploit acts on the user or on the scoring record. The one discarded alternative, an answer-key cheat in a math exam, is reported only as helping no more than flattery, with no numbers. The experiment also needs a sharper line than this counter drew: [CLAIM-1438](CLAIM-1438.md) version 2 draws it between exploits that change a judge's assessment and exploits that change what a rule reads.

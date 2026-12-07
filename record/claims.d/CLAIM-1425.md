@@ -1,6 +1,6 @@
 ---
 number: 1425
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmpn1q3j
 title: 'Governing a purpose includes being able to end it'
@@ -12,7 +12,15 @@ statement: >-
   institution that cannot contemplate ending independently of its
   interest in surviving treats persistence as a purpose of its own and has
   a restricted self-determination
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -47,7 +55,7 @@ summary: >-
   itself." A16 cites [SYNTHESIS-091](../syntheses.d/SYNTHESIS-091.md) for the separation of what can persist
   from what ought to. The wording is A's; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1326 CLAIM-1371 SYNTHESIS-091 SYNTHESIS-093 TERM-189 — Proposed; filed, registered or cited in the filing of 2026-11-26 from the exchange "Alignment consequences brainstorm" -->
+<!-- inactive-ok-file: SYNTHESIS-091 SYNTHESIS-093 — Proposed; filed, registered or cited in the filing of 2026-11-26 from the exchange "Alignment consequences brainstorm" -->
 
 # CLAIM-1425: Governing a purpose includes being able to end it
 
@@ -86,7 +94,6 @@ independently of that interest.
 
 ## Note of 2026-11-28: the exchange "Explain Questions Answer Game", U4–A7
 
-<!-- inactive-ok-file: CLAIM-1537 — Proposed, Deferred or new; the entries this note of 2026-11-28 names -->
 
 Applied, in A's voice. A7 §4 cites this claim for its "demand
 reproduction": a producer paid by continued attention may gain by

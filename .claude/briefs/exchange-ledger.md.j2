@@ -1,6 +1,8 @@
+{% from ".claude/briefs/parts/standing.md.j2" import standing %}
+{#- .claude/briefs/exchange-ledger.md.j2: the brief's template, rendered with its standing instructions into docs/briefs/exchange-ledger.md (ADR-tmp8hac8) -#}
 ---
 name: exchange-ledger
-version: 2
+version: 3
 status: current
 purpose: >-
   Read one segment of a long exchange in full and return an idea ledger with a gaps column, a fidelity audit of the codes it leans on, and the owner's ideas quoted.
@@ -18,6 +20,8 @@ used:
 
 # Brief: idea ledger for one segment of a long exchange
 
+{{ standing("reader") }}
+
 ## Parameters
 
 - `{TREE}`: the repository's working tree to search (read only).
@@ -30,8 +34,9 @@ used:
 
 You are helping file a ChatGPT exchange into the Nucleation record (a Luria
 research record; its working tree is `{TREE}`).
-You do NOT write to the repository. You read, search and return a report as
-your reply (under about 300 lines). Do not create files in the repo.
+You do NOT write to the record. You read, search and write a report to
+`{FINDINGS}` (under about 300 lines), on your own branch, as your standing
+instructions say. Create no other file in the repo.
 
 ## Source
 
@@ -109,6 +114,8 @@ you should not need the network at all.
 
 ## Changes
 
+- v3 (2026-12-07): the report is a file, `{FINDINGS}`, on the worker's own
+  branch, and the reply points to it (ADR-tmp27yye).
 - v2 (2026-12-05): step 6, a WORKS section, so the lead can brief
   registrars from the ledgers without a second pass over the source.
 

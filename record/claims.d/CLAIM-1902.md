@@ -40,7 +40,6 @@ summary: >-
   Ecosystem"); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-1567 — Proposed; a held neighbour -->
 
 # CLAIM-1902: An intermediary can charge for access to demand that other processes produced
 

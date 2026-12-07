@@ -48,7 +48,7 @@ summary: >-
   it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-728 CLAIM-1610 CLAIM-1317 — Proposed or new; residual control, the separation of constitutional functions, and ambiguity resolved at one party's discretion -->
+<!-- inactive-ok-file: CLAIM-728 — Proposed or new; residual control, the separation of constitutional functions, and ambiguity resolved at one party's discretion -->
 
 # CLAIM-1620: Incomplete specification is no argument for unrestricted discretion
 

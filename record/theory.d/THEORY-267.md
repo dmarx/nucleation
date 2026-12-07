@@ -58,7 +58,6 @@ bears_on:
 - QUESTION-212
 ---
 
-<!-- inactive-ok-file: THEORY-810 — Proposed; the wider claim this entry's narrowing dropped, filed beside it and cited as open -->
 
 # THEORY-267: Price shocks persist in play-money markets
 

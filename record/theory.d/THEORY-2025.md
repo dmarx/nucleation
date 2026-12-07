@@ -1,6 +1,6 @@
 ---
 number: 2025
-status: Proposed
+status: Active
 formerly:
 - THEORY-tmpfhidr
 title: 'MAML works by feature reuse, not adaptation'
@@ -11,7 +11,15 @@ statement: >-
   from rapid change of representations, so that freezing all layers but the
   head at test time, or never adapting the body during training (ANIL),
   leaves performance about unchanged.
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 source:
 - LIT-2822
 tags:
@@ -40,7 +48,6 @@ summary: >-
   that a low adaptation budget can measure reuse rather than plasticity
   ([CASE-294](../cases.d/CASE-294.md)). Read in its NOTE.
 ---
-<!-- inactive-ok-file: CASE-294 CLAIM-758 — Proposed; cited in this filing of 2026-11-19 -->
 
 # THEORY-2025: MAML works by feature reuse, not adaptation
 

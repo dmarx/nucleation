@@ -31,7 +31,6 @@ integrates:
 - CLAIM-385
 - CLAIM-269
 ---
-<!-- inactive-ok-file: CLAIM-799 CASE-301 CLAIM-835 TERM-138 — Proposed or new; filed 2026-11-21 from the exchange "Rich Get Richer Power Laws" -->
 <!-- inactive-ok-file: CLAIM-193 CLAIM-263 SYNTHESIS-030 THEORY-002 THEORY-005 THEORY-080 — Proposed; components, decisions and accounts cited with their standing -->
 <!-- inactive-ok-file: SYNTHESIS-075 SYNTHESIS-088 — Proposed; cited with its standing -->
 

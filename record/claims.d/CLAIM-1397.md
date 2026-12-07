@@ -15,7 +15,18 @@ statement: >-
   effects of quality, holds only for effects whose forgery costs at least as
   much as the quality, since an effect of the truth, read, is reliable until
   it is forged
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    CLAIM-1086 moved from rests_on to complements, in the follow-up to the
+    promotion review of 2026-12-07, at the owner's word ("open the
+    follow-up PR as recommended"; the curation entry of 2026-12-07 08:56,
+    section 10): it uses only the diagnosis CLAIM-1086 shares with its
+    alternative CLAIM-1028 (effect against correlate under intervention),
+    not the choice between them. The premise check found the edge
+    misplaced. No change to the statement.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -38,9 +49,10 @@ answers:
 - QUESTION-549
 rests_on:
 - CLAIM-1381
-- CLAIM-1086
 grounds:
 - THEORY-2402
+complements:
+- CLAIM-1086
 summary: >-
   Filed at the owner's request of 2026-11-27 to relate SEO to Goodhart's
   law. The division into regressional, extremal, causal and adversarial

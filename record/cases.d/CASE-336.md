@@ -1,6 +1,6 @@
 ---
 number: 336
-status: Proposed
+status: Active
 formerly:
 - CASE-tmpmcgjj
 title: 'Courier platform matched constructions'
@@ -9,7 +9,7 @@ statement: >-
   to formulate objections, control of review, the erosion of alternatives or
   the power to revise the rules, with variants that stipulate the protective
   reasons away
-version: 2
+version: 3
 standing: stipulated
 kind: construction
 history:
@@ -21,6 +21,13 @@ history:
     takes part in that line's argument. Applied in the ADR-085 sweep of
     2026-12-02, which brought the record into line with the rule. No
     other change.
+- version: 3
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 tags:
 - ethics
 - society-and-governance
@@ -51,7 +58,7 @@ summary: >-
   The constructions are the assistant's (Claude, in this session);
   adopting them is the owner's call.
 ---
-<!-- inactive-ok-file: THEORY-1971 CLAIM-747 — Proposed; the SEP entry's statement of the test, used as the test applied, and the claim the third construction instantiates -->
+<!-- inactive-ok-file: CLAIM-747 — Proposed; the SEP entry's statement of the test, used as the test applied, and the claim the third construction instantiates -->
 
 # CASE-336: Courier platform matched constructions
 

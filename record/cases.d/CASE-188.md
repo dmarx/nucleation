@@ -171,7 +171,6 @@ The case is unchanged.
 
 ## Note of 2026-11-22: run as a constructed model, under [LEAD-159](../leads.d/LEAD-159.md)
 
-<!-- inactive-ok-file: CASE-383 CLAIM-982 — new, filed from LEAD-159 on 2026-11-22 -->
 
 [CASE-383](CASE-383.md) runs this design in a constructed two-channel choice task,
 with A40's Study D control and two further agents, imposed protection and

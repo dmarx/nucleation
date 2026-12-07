@@ -41,7 +41,7 @@ summary: >-
   assistant's (Claude, in this session); adopting it is the owner's
   call.
 ---
-<!-- inactive-ok-file: LIT-3619 CLAIM-1639 — Deferred or Proposed; the unread source and the entries the expected account is read against -->
+<!-- inactive-ok-file: LIT-3619 — Deferred or Proposed; the unread source and the entries the expected account is read against -->
 
 # THEORY-2540: A program learner that alternates solving tasks with compressing its solutions into a library grows a language in which later tasks are easier to solve
 

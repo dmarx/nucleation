@@ -66,7 +66,7 @@ bounds:
 ---
 <!-- inactive-ok-file: CLAIM-169 — Proposed; the claim this reading bounds, cited in the history note, nothing here rests on it -->
 <!-- inactive-ok-file: THEORY-056 THEORY-045 — Proposed; accounts this one bears on, with the bearing stated and nothing resting on them -->
-<!-- inactive-ok-file: THEORY-070 THEORY-067 — new in this batch; accounts this one is set beside -->
+<!-- inactive-ok-file: THEORY-067 — new in this batch; accounts this one is set beside -->
 
 # THEORY-062: Reliability, not a supervisor, arbitrates control
 

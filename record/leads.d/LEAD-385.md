@@ -31,7 +31,7 @@ summary: >-
   the assistant's (Claude, in this session); adopting it is the owner's
   call.
 ---
-<!-- inactive-ok-file: CLAIM-1611 ARG-278 — Proposed, Unavailable or Deferred; entries this lead cites as open -->
+<!-- inactive-ok-file: ARG-278 — Proposed, Unavailable or Deferred; entries this lead cites as open -->
 
 # LEAD-385: Separate the sources by which a cooperation's requirements change: discovery, capability-induced demands, relational obligations and preference formation
 

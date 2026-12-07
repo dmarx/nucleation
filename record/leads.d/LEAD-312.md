@@ -32,7 +32,7 @@ summary: >-
   this files it as a lead, with an outcome that would tell widening from
   erosion. The wording is the assistant's (Claude, in this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1449 ARG-266 CASE-262 — new or Proposed; the claims it would test, the argument it answers and the held design it adapts -->
+<!-- inactive-ok-file: CLAIM-1449 ARG-266 — new or Proposed; the claims it would test, the argument it answers and the held design it adapts -->
 
 # LEAD-312: Measure the owner's own noticing of misfits over time against the share noticed by procedures
 

@@ -174,7 +174,7 @@ remedy exists is relative to the declared boundary. The question stays
 Open.
 
 ## Note of 2026-11-22: a non-execution under conditioned enforcement, [LEAD-168](../leads.d/LEAD-168.md)
-<!-- inactive-ok-file: CASE-380 CLAIM-978 — new; LEAD-168's executed study and the reading that states this point -->
+<!-- inactive-ok-file: CLAIM-978 — new; LEAD-168's executed study and the reading that states this point -->
 
 In [CASE-380](../cases.d/CASE-380.md)'s arrangement in which the executive can condition
 enforcement, an order not executed is ambiguous between the enforcer's

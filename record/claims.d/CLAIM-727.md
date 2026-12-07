@@ -120,8 +120,7 @@ summary: >-
   violations contestable; this says who may set the terms of contest. The
   wording is A's; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-624 CLAIM-619 TERM-124 — Proposed; the record's nearest entries, cited with their standing -->
-<!-- inactive-ok-file: CLAIM-739 CLAIM-724 CLAIM-748 — filed from the same exchange, Proposed or new -->
+<!-- inactive-ok-file: CLAIM-624 TERM-124 — Proposed; the record's nearest entries, cited with their standing -->
 
 # CLAIM-727: Authority over decision is not over challenge
 
@@ -206,7 +205,7 @@ conduct.
   demand answers".
 
 ## Note of 2026-11-17: Schlager and Ostrom, and Locke, read
-<!-- inactive-ok-file: THEORY-1957 NOTE-2077 — new readings and theory of 2026-11-18, Proposed or Skimmed -->
+<!-- inactive-ok-file: NOTE-2077 — new readings and theory of 2026-11-18, Proposed or Skimmed -->
 
 Schlager & Ostrom 1992, read ([NOTE-2062](../notes.d/NOTE-2062.md), [THEORY-1957](../theory.d/THEORY-1957.md)): corroboration of the claim's structural premise, which the THEORY carries. Authority over one level does not carry authority over the next: "The five property rights are independent of one another" (p. 252); "It is possible ... to have management rights without exclusion rights" (p. 252); and holding collective-choice rights is "the difference between exercising a right and participating in the definition of future rights to be exercised" (p. 251), with a constitutional level above that, at which "Constitutional-choice actions entail devising collective-choice rules" (n. 2). What the paper does not address is challenge: its upper levels devise operational rules; they are not the cost, timing, forum or remedy of contesting a decision. It adds an observation the claim may use: "Since authorized users do not design the rules they are expected to follow, they are less likely to agree to the necessity and legitimacy of the rules" (p. 257). Locke's Second Treatise, skimmed ([NOTE-2077](../notes.d/NOTE-2077.md)), gives a classical form of the claim's refusal of self-certification: to "who shall be judge whether his trustee or deputy acts well", "The people shall be judge" (§240), not the trustee. No status changes.
 

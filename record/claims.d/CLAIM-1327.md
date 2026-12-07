@@ -48,7 +48,7 @@ summary: >-
   and failing come apart. The wording is the assistant's (Claude, in this
   session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-943 TERM-151 — Proposed; the claim objected to and the terms it is stated in -->
+<!-- inactive-ok-file: CLAIM-943 — Proposed; the claim objected to and the terms it is stated in -->
 <!-- inactive-ok-file: THEORY-2310 — Proposed; the reading of Dunfield and Krishnaswami (2021) and the entries filed from it, or the entries it bears on -->
 
 # CLAIM-1327: A requirement can already be met

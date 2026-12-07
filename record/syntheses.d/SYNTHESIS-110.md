@@ -34,8 +34,7 @@ integrates:
 - CLAIM-762
 ---
 
-<!-- inactive-ok-file: CLAIM-762 — Proposed or Open; components of this account, cited with their standing -->
-<!-- inactive-ok-file: TERM-140 CLAIM-813 CLAIM-812 CLAIM-833 CLAIM-807 — Proposed; filed 2026-11-21 from the exchange "Rich Get Richer Power Laws" and cited in the note of that date -->
+<!-- inactive-ok-file: CLAIM-833 CLAIM-807 — Proposed; filed 2026-11-21 from the exchange "Rich Get Richer Power Laws" and cited in the note of that date -->
 # SYNTHESIS-110: Drawing and naming a distinction are settled apart
 
 *A thematic account, across lines, of principle P4 of the owner's manuscript (scratch/manuscripts/from-obstruction-to-reorganization/, §7.1, on its own branch). Filed at the owner's direction on 2026-11-20 after an independent reader's audit found the principle to be a conjunction of entries the record holds rather than a claim with content of its own ([ADR-075](../decisions.d/ADR-075.md), step 5; workbench entry of this date). It adds nothing; its standing is its components'. Its scope is a theme, not a line or a part of one, which [ADR-083](../decisions.d/ADR-083.md)'s one account per scope does not anticipate.*

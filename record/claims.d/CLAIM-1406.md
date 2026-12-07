@@ -14,7 +14,7 @@ statement: >-
   training family, it fails exactly on interventions that separate the
   correlate from the truthmaker, and it is prevented by training families
   in which the correlate is not reliable
-version: 2
+version: 3
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -31,6 +31,15 @@ history:
     #918): bears on QUESTION-039, as proposed in the black-sheep
     sections of the line summaries, rechecked and checked against
     ADR-085. No other change.
+- version: 3
+  date: '2026-12-07'
+  note: >-
+    CLAIM-1086 moved from rests_on to complements, in the follow-up to the
+    promotion review of 2026-12-07, at the owner's word ("open the
+    follow-up PR as recommended"; the curation entry of 2026-12-07 08:56,
+    section 10): by its own words it needs only the diagnosis CLAIM-1086
+    and CLAIM-1028 share. The premise check found the edge misplaced. No
+    change to the statement.
 tags:
 - shortcut-learning
 - learning-theory
@@ -45,14 +54,14 @@ works:
 bears_on:
 - QUESTION-493
 - QUESTION-039
-rests_on:
-- CLAIM-1086
 grounds:
 - THEORY-279
 - THEORY-759
 - THEORY-794
 - CASE-416
 - THEORY-2410
+complements:
+- CLAIM-1086
 summary: >-
   Filed when the owner asked, 2026-11-27, "what's our current account of
   shortcut learning? I don't think we use that language". The record held
@@ -63,7 +72,7 @@ summary: >-
   wording is the assistant's (Claude, in this session); adopting it is the
   owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1086 CLAIM-1028 CASE-416 THEORY-279 THEORY-759 THEORY-794 — Proposed or Open; the definition, the order of acquisition, the remedy, and the question -->
+<!-- inactive-ok-file: CLAIM-1086 CLAIM-1028 THEORY-794 — Proposed or Open; the definition, the order of acquisition, the remedy, and the question -->
 
 # CLAIM-1406: A shortcut is the earliest-learnable correlate that is reliable over the training family
 

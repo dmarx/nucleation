@@ -1,6 +1,6 @@
 ---
 number: 1636
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmphcpw2
 title: 'Model alignment is one specialized service the encompassing organization consumes'
@@ -14,7 +14,15 @@ statement: >-
   capabilities reach other participants, so model alignment stands to that
   organization as producer to consumer, and what is demanded of it
   develops partly as that organization develops
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -52,7 +60,6 @@ summary: >-
   A's (ChatGPT, at A71 of the exchange "Branch · Branch · Propose
   Executive Summaries"); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1390 — Proposed; the distributed-alignment claim it sharpens -->
 
 # CLAIM-1636: Model alignment is one specialized service the encompassing organization consumes
 

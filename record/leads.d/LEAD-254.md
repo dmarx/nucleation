@@ -74,9 +74,7 @@ summary: >-
   asked for is the assistant's (Claude, in this session); adopting either
   is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-982 — Proposed, Rejected or new; entries this filing cites as open -->
-<!-- inactive-ok-file: CLAIM-1016 CLAIM-603 CLAIM-670 CLAIM-1221 CLAIM-1265 TERM-116 — Proposed, Rejected or new; entries this one reads or rests on, cited whatever their standing -->
-<!-- inactive-ok-file: CLAIM-1565 CLAIM-1559 — Proposed; filed from the exchange "Hyper Palatable Foods Explained" on 2026-11-28 -->
+<!-- inactive-ok-file: CLAIM-603 CLAIM-670 — Proposed, Rejected or new; entries this one reads or rests on, cited whatever their standing -->
 
 # LEAD-254: Index the resource-bounded constraint system's reachability by actor and by authority, and construct a cooperation in which repeated successful coordination enlarges what the participants can reach together while contracting what one of them can reach alone, separating physical feasibility, affordability, authorization and permissibility of each transition
 
@@ -146,7 +144,6 @@ Open, at stage idea.
 
 ## Note of 2026-11-24: what the record already does, from U32 and A51 of the exchange 'Memes, Contracts, and Systemic Normativity'
 
-<!-- inactive-ok-block: CLAIM-1338 — Proposed or new; the executed studies and claims this note checks the lead against, and the owner's thesis it answers -->
 Not addressed by A51, but the gap stated above is narrower than it says. "No entry defines reach per actor": [CLAIM-675](../claims.d/CLAIM-675.md) (Active, demonstrated) holds that "support that does the work shrinks what the party can reach unaided while support that covers only its shortfall does not", and [CLAIM-602](../claims.d/CLAIM-602.md) (Active, demonstrated) that the order in which supply and capacity are used, not the amount, decides it. That is step 3's construction for solo reach under supply, with its negative control (shortfall support), already demonstrated. What stays open is the authority index W, the four predicates per transition, and whether solo reach's shrinkage, not a price, moves the terms the other can offer ([CLAIM-1221](../claims.d/CLAIM-1221.md)). Narrow the lead to those, citing [CLAIM-675](../claims.d/CLAIM-675.md) for the rest. The owner's U32 holds that the series' proposed experiments are "largely already satisfied by prior work" ([CLAIM-1338](../claims.d/CLAIM-1338.md)). The note is the assistant's (Claude, in this session); whether to narrow, lower or close the lead is the owner's call. No status change.
 
 ## Note of 2026-11-24: from the revision of the manuscript governance-of-becoming, Part I
@@ -194,7 +191,6 @@ further is the owner's call. The wording is the assistant's (Claude, in
 this session).
 
 ## Note of 2026-11-25: the open item computed for a scalar capacity, from the manuscript governance-of-becoming, Article 9
-<!-- inactive-ok-file: CLAIM-1237 CASE-264 — Proposed or new; the computation and the bargaining case it uses -->
 
 The first note above leaves open "whether solo reach's shrinkage, not a
 price, moves the terms the other can offer". The manuscript's Article 9
@@ -257,7 +253,7 @@ owner's call.
 
 ## Note of 2026-11-26: the exchange "Alignment consequences brainstorm" (ChatGPT, U2–A4, U3–A5)
 
-<!-- inactive-ok-file: TERM-167 CLAIM-545 — Proposed; the kernel A4 indexes and the held claim the orders of power sit near -->
+<!-- inactive-ok-file: TERM-167 — Proposed; the kernel A4 indexes and the held claim the orders of power sit near -->
 
 **What the exchange adds.** A4 §5 makes this lead's object an alignment
 one: "for alignment, *whose policy* matters. ... The AI's ability to
@@ -312,7 +308,7 @@ The lead is unchanged in scope and stage.
 
 ## Note of 2026-11-26: the exchange "Alignment consequences brainstorm" (ChatGPT, U11–A19)
 
-<!-- inactive-ok-file: LIT-3288 LIT-3282 LIT-3303 LIT-3274 TERM-189 CLAIM-682 — Deferred or Proposed; registered and filed from the exchange of 2026-11-26, and a held claim -->
+<!-- inactive-ok-file: LIT-3288 LIT-3282 LIT-3303 LIT-3274 — Deferred or Proposed; registered and filed from the exchange of 2026-11-26, and a held claim -->
 
 Answering the owner's U11 ([QUESTION-546](../questions.d/QUESTION-546.md)), A19 §7 points this lead at a formal language: alternating-time temporal logic and coalition logic, whose ⟨⟨C⟩⟩Fφ "means that coalition C has a strategy ensuring that φ eventually holds, regardless of the modeled choices of other agents", with resource-bounded variants: Alechina, Logan, Nguyen and Rakib's coalition logic with bounded resources ([LIT-3288](../literature.d/LIT-3288.md)) and resource-bounded ATL ([LIT-3282](../literature.d/LIT-3282.md)), and the journal ATL with resource bounds ([LIT-3303](../literature.d/LIT-3303.md)). All registered, unread. "This is remarkably close to what we have been describing as actor-indexed reorganization readiness."
 

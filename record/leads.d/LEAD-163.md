@@ -23,7 +23,6 @@ summary: >-
   Named in the curation entry of 2026-11-11 (030317). Filed by the backlog
   audit of 2026-11-19.
 ---
-<!-- inactive-ok-file: CLAIM-615 — Proposed; cited in the backlog audit of 2026-11-19 -->
 <!-- inactive-ok-file: CLAIM-983 CLAIM-986 ARG-216 — new; the readings and argument filed for this lead -->
 
 # LEAD-163: Close the open slot in the admission case that would otherwise defeat its claim

@@ -1,6 +1,6 @@
 ---
 number: 1003
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmp11j0f
 title: 'Losing the ability to ask is harder to detect'
@@ -11,7 +11,15 @@ statement: >-
   no recorded failure to answer it, so an ecosystem can grow better at its
   established questions while becoming less able to answer unfamiliar ones
   and to discover which of them matter
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -109,7 +117,7 @@ does not reach it. No status change.
 
 ## Note of 2026-11-28: the exchange "Explain Questions Answer Game", U2–A3, U4–A7
 
-<!-- inactive-ok-file: CLAIM-1541 CLAIM-1526 ARG-274 CASE-247 — Proposed, Deferred or new; the entries this note of 2026-11-28 names -->
+<!-- inactive-ok-file: CLAIM-1541 CLAIM-1526 ARG-274 — Proposed, Deferred or new; the entries this note of 2026-11-28 names -->
 
 Two applications, in A's voice. A3 §6 calls an absence of demand that is
 "an absence of the capacity to demand" "the economic counterpart of

@@ -125,7 +125,7 @@ summary: >-
   ([CLAIM-140](../claims.d/CLAIM-140.md), [CLAIM-223](../claims.d/CLAIM-223.md)). The account adds nothing of its own; its
   standing is its components'.
 ---
-<!-- inactive-ok-file: ARG-019 CLAIM-014 CLAIM-033 CLAIM-076 CLAIM-087 CLAIM-091 CLAIM-092 CLAIM-111 CLAIM-128 CLAIM-212 CLAIM-240 CLAIM-244 CLAIM-258 CLAIM-298 CLAIM-315 CLAIM-461 CLAIM-507 CLAIM-005 CLAIM-034 CLAIM-054 CLAIM-078 CLAIM-105 CLAIM-114 CLAIM-117 CLAIM-127 CLAIM-129 CLAIM-137 CLAIM-142 CLAIM-151 CLAIM-160 CLAIM-171 CLAIM-201 CLAIM-204 CLAIM-217 CLAIM-220 CLAIM-224 CLAIM-228 CLAIM-242 CLAIM-251 CLAIM-636 — Proposed; components and citations, with their standing -->
+<!-- inactive-ok-file: ARG-019 CLAIM-014 CLAIM-033 CLAIM-076 CLAIM-087 CLAIM-091 CLAIM-092 CLAIM-111 CLAIM-128 CLAIM-212 CLAIM-240 CLAIM-244 CLAIM-258 CLAIM-298 CLAIM-315 CLAIM-461 CLAIM-507 CLAIM-005 CLAIM-034 CLAIM-054 CLAIM-078 CLAIM-105 CLAIM-117 CLAIM-127 CLAIM-129 CLAIM-137 CLAIM-142 CLAIM-151 CLAIM-160 CLAIM-171 CLAIM-201 CLAIM-204 CLAIM-217 CLAIM-220 CLAIM-224 CLAIM-228 CLAIM-242 CLAIM-251 CLAIM-636 — Proposed; components and citations, with their standing -->
 <!-- inactive-ok-file: ARG-013 CLAIM-236 — Rejected; components kept in the account for the objection threads they close -->
 <!-- inactive-ok-file: CLAIM-115 CLAIM-139 — Superseded; cited as the theses the components answer, not integrated -->
 <!-- inactive-ok-file: QUESTION-249 — Answered; cited with its standing -->

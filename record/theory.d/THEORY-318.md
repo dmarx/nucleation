@@ -49,7 +49,7 @@ bears_on:
 - QUESTION-040
 - QUESTION-196
 ---
-<!-- inactive-ok-file: CLAIM-1711 CLAIM-1736 LIT-3479 LIT-3528 SYNTHESIS-111 SYNTHESIS-121 — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- inactive-ok-file: CLAIM-1711 CLAIM-1736 LIT-3479 LIT-3528 SYNTHESIS-111 — Proposed, Rejected or new; entries this filing cites as open -->
 <!-- inactive-ok-file: NOTE-848 — Skimmed; the reading this rests on, of the Supplementary Material only -->
 
 # THEORY-318: DP bounds max-information, hence overfitting

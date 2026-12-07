@@ -53,7 +53,7 @@ summary: >-
   concerns a hand, not the whole body or the self.
 ---
 <!-- inactive-ok-file: THEORY-769 THEORY-767 THEORY-768 — Proposed; filed from the same batch, named -->
-<!-- inactive-ok-file: THEORY-064 THEORY-458 — Proposed; accounts this finding bears on, named and not leaned on -->
+<!-- inactive-ok-file: THEORY-458 — Proposed; accounts this finding bears on, named and not leaned on -->
 
 # THEORY-765: Synchronous brushing induces rubber hand illusion
 

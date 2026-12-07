@@ -52,7 +52,7 @@ summary: >-
   is hard for one learner is the assistant's [CLAIM-1823](CLAIM-1823.md). The wording
   is A's; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1130 CLAIM-756 CLAIM-1823 — Proposed, Rejected or new; entries of the filing of 2026-12-03 and held entries cited as open -->
+<!-- inactive-ok-file: CLAIM-1130 CLAIM-1823 — Proposed, Rejected or new; entries of the filing of 2026-12-03 and held entries cited as open -->
 
 # CLAIM-1717: An acquisition can be worth making for what it reveals about how the learner develops
 

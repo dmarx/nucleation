@@ -94,8 +94,7 @@ summary: >-
   limits are kept: persistence is not amortization, and a prior over
   authority must be told from a prior over actions.
 ---
-<!-- inactive-ok-file: CLAIM-358 CLAIM-364 CLAIM-1770 LIT-1492 — Proposed, Rejected or new; entries this filing cites as open -->
-<!-- inactive-ok-file: CLAIM-924 — new; filed by LEAD-076 on 2026-11-22 and cited in its note of that date -->
+<!-- inactive-ok-file: CLAIM-1770 LIT-1492 — Proposed, Rejected or new; entries this filing cites as open -->
 <!-- inactive-ok-file: TERM-053 — Superseded by ADR-070 (conferral, TERM-103; grant, TERM-101); cited as the term of its time -->
 
 # CLAIM-443: A learned prior over who governs
@@ -218,7 +217,6 @@ No status change.
 
 ## Note of 2026-11-24: the exchange 'Memes, Contracts, and Systemic Normativity', A12 and A13
 
-<!-- inactive-ok-file: CLAIM-1303 — Proposed; filed from the exchange of 2026-11-24 -->
 
 A12 §9 and A13 §VI read this claim's prior as a kind of heuristic, a
 governance heuristic that settles "Which perspective or procedure should

@@ -32,7 +32,6 @@ summary: >-
   stabilization, the later name. A stand-in for [LIT-2566](../literature.d/LIT-2566.md);
   corroborates [CLAIM-677](../claims.d/CLAIM-677.md).
 ---
-<!-- inactive-ok-file: CLAIM-677 — filed from the exchange "Analyze technological civilization trap" or its readings of 2026-11-13, Proposed -->
 <!-- inactive-ok-file: LIT-2566 — filed from the exchange "Analyze technological civilization trap" or its readings of 2026-11-13, Unavailable -->
 <!-- inactive-ok-file: NOTE-1918 — filed from the exchange "Analyze technological civilization trap" or its readings of 2026-11-13, Skimmed -->
 

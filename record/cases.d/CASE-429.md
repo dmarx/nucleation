@@ -41,7 +41,7 @@ summary: >-
   the assistant's (Claude, in this session); adopting it is the owner's
   call.
 ---
-<!-- inactive-ok-file: CLAIM-1430 CASE-296 CASE-367 CLAIM-954 THEORY-1653 — Proposed or new; the claim this case illustrates and the held laboratory, field and minority entries it is set beside -->
+<!-- inactive-ok-file: CLAIM-1430 THEORY-1653 — Proposed or new; the claim this case illustrates and the held laboratory, field and minority entries it is set beside -->
 
 # CASE-429: Facebook's meaningful-interactions ranking, 2018
 

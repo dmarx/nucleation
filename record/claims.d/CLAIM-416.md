@@ -79,7 +79,7 @@ summary: >-
   to entrench, which A36 kept apart as a further claim needing its own
   evidence.
 ---
-<!-- inactive-ok-file: CLAIM-190 THEORY-854 — Proposed; claims, questions, terms and readings cited as open, nothing here rests on their being settled -->
+<!-- inactive-ok-file: CLAIM-190 — Proposed; claims, questions, terms and readings cited as open, nothing here rests on their being settled -->
 
 # CLAIM-416: Perspectives compete over their tests
 

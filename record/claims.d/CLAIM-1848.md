@@ -46,7 +46,6 @@ summary: >-
   (ChatGPT, at A3 of the exchange "Universal Memory Schema Argument");
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CASE-439 — Proposed; the memory construction cited by contrast -->
 
 # CLAIM-1848: Minimizing token count does not maximize downstream performance
 

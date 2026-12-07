@@ -1,6 +1,6 @@
 ---
 number: 294
-status: Proposed
+status: Active
 formerly:
 - CASE-tmphsr99
 title: 'Acquisition budgets across Pythia checkpoints'
@@ -12,7 +12,7 @@ statement: >-
   later checkpoints are better now but cost more to teach new tasks
   (overconsolidation), and what exchange rates hold among these ways of
   spending work
-version: 2
+version: 3
 standing: stipulated
 kind: proposed-study
 history:
@@ -25,6 +25,13 @@ history:
     takes part in that line's argument. Applied in the ADR-085 sweep of
     2026-12-02, which brought the record into line with the rule. No
     other change.
+- version: 3
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 tags:
 - learning-theory
 - representation-learning
@@ -51,8 +58,8 @@ summary: >-
   Not run. The design is A's; adopting it is the owner's call.
 ---
 <!-- inactive-ok-file: CLAIM-1822 CLAIM-1831 — Proposed, Rejected or new; entries this filing cites as open -->
-<!-- inactive-ok-file: THEORY-2006 THEORY-2013 THEORY-2019 THEORY-2025 THEORY-2039 THEORY-2042 THEORY-2049 THEORY-2053 THEORY-2056 — Proposed; cited in this filing of 2026-11-19 -->
-<!-- inactive-ok-file: CLAIM-697 CLAIM-758 THEORY-1353 THEORY-1703 — Proposed; cited in this filing of 2026-11-19 -->
+<!-- inactive-ok-file: THEORY-2013 THEORY-2019 THEORY-2039 THEORY-2042 THEORY-2049 — Proposed; cited in this filing of 2026-11-19 -->
+<!-- inactive-ok-file: THEORY-1353 THEORY-1703 — Proposed; cited in this filing of 2026-11-19 -->
 
 # CASE-294: Acquisition budgets across Pythia checkpoints
 
@@ -161,7 +168,6 @@ No status change.
 A measure to add ([NOTE-2127](../notes.d/NOTE-2127.md)): Chen and colleagues' fraction of independent neurons, units counted identical within a tolerance of their norms (p. 7), beside the dead-unit and effective-rank measures at each checkpoint. Their caution applies: residual connections fall outside their propositions (p. 8), and Pythia is residual.
 
 ## Note of 2026-11-19: follow-up turns of "Topological protection explained"
-<!-- inactive-ok-file: CASE-297 — Proposed or Deferred; cited from the follow-up turns filed 2026-11-19 -->
 
 ChatGPT's experiment ranking (A80, A82) keeps this study as the main test of overconsolidation and adds design points:
 - **Rules by episode.** Randomize the task-generating rule by episode, "not independently between a support example and its associated query", so a task is learnable at all.

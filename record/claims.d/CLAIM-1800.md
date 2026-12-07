@@ -29,7 +29,6 @@ summary: >-
   request to file works for the factorization's components. The wording is
   A's; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1702 — Proposed, Rejected or new; entries this filing cites as open -->
 
 # CLAIM-1800: Effective reach bounds an optimizer's possible consequences without settling their normative character
 

@@ -64,7 +64,7 @@ summary: >-
   family. The wording is A's (ChatGPT, in the exchange of 2026-11-22);
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: TERM-118 TERM-116 CLAIM-052 — Proposed entries this definition is assembled from or sits beside, cited 2026-11-22 -->
+<!-- inactive-ok-file: TERM-118 CLAIM-052 — Proposed entries this definition is assembled from or sits beside, cited 2026-11-22 -->
 
 # TERM-165: dispositional address
 

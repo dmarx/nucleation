@@ -30,7 +30,6 @@ summary: 'A gap of the manuscript governance-of-possibility, §4.1 (GB2): [CLAIM
   (Claude, in this session); adopting it is the owner''s call.'
 ---
 
-<!-- inactive-ok-file: CLAIM-719 CASE-335 — Proposed; the second-order claim and the pilot that could not measure it -->
 
 # QUESTION-522: By what mechanism is an organization's classification of signal against noise revised, and what observation would measure its responsiveness to reasons for revising that classification, apart from its responsiveness within it?
 

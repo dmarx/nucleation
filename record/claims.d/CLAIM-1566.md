@@ -80,9 +80,8 @@ summary: >-
   (ChatGPT, in the exchange "Hyper Palatable Foods Explained"); adopting it
   is the owner's call.
 ---
-<!-- inactive-ok-file: TERM-208 — not in force; named in the line-hygiene history note as relation targets -->
-<!-- inactive-ok-file: TERM-193 CLAIM-1473 CLAIM-1471 CLAIM-1496 CLAIM-1499 CLAIM-1465 CLAIM-1567 CLAIM-1555 CLAIM-1562 CLAIM-1569 DISTINCTION-011 CLAIM-1437 LIT-3353 LIT-3352 LIT-3350 — Proposed, Open or Deferred; filed in the filing of 2026-11-28 or held and Proposed -->
-<!-- inactive-ok-file: CLAIM-433 CLAIM-437 CLAIM-442 CLAIM-1303 — Proposed; the held neighbours -->
+<!-- inactive-ok-file: CLAIM-1473 CLAIM-1471 CLAIM-1496 CLAIM-1499 CLAIM-1555 CLAIM-1562 CLAIM-1569 DISTINCTION-011 CLAIM-1437 LIT-3353 LIT-3352 LIT-3350 — Proposed, Open or Deferred; filed in the filing of 2026-11-28 or held and Proposed -->
+<!-- inactive-ok-file: CLAIM-437 CLAIM-442 — Proposed; the held neighbours -->
 
 # CLAIM-1566: Behavioral addiction is an affective regime that reproduces the conditions of its own precedence
 

@@ -54,7 +54,7 @@ summary: >-
   exchange "Explain Questions Answer Game"); adopting it is the owner's
   call.
 ---
-<!-- inactive-ok-file: ARG-273 CASE-355 CASE-435 CLAIM-437 CLAIM-442 CLAIM-1477 CLAIM-1487 CLAIM-1490 — Proposed, Rejected or new; filed or cited in the filing of 2026-11-28 from the exchange "Explain Questions Answer Game" -->
+<!-- inactive-ok-file: ARG-273 CASE-435 CLAIM-437 CLAIM-442 CLAIM-1477 CLAIM-1487 CLAIM-1490 — Proposed, Rejected or new; filed or cited in the filing of 2026-11-28 from the exchange "Explain Questions Answer Game" -->
 
 # CLAIM-1491: Hedonism is a regime that grants consummatory feedback authority, not an objective
 

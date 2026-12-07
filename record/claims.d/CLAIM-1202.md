@@ -94,7 +94,6 @@ works:
 - governance-of-possibility
 - governance-of-becoming
 ---
-<!-- inactive-ok-file: CLAIM-545 — Proposed; cited as the claim CLAIM-404 is a premise of -->
 
 # CLAIM-1202: Weak return channels prevent evaluator capture
 

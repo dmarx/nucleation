@@ -1,6 +1,6 @@
 ---
 number: 885
-status: Proposed
+status: Active
 formerly:
 - THEORY-tmpc9471
 promote_when: >-
@@ -27,7 +27,15 @@ statement: >-
   actors, because competition and learning correct weakly, elected officials
   discount the future at the electoral cycle, and institutions are built to
   be hard to change
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 corroborates:
 - CLAIM-1253
 tags:
@@ -44,7 +52,6 @@ summary: >-
   in general ([THEORY-429](THEORY-429.md)) to a claim about politics as a domain. It does not
   show that any political outcome was locked in by an early contingent event.
 ---
-<!-- inactive-ok-file: THEORY-429 CLAIM-423 CLAIM-184 — Proposed; the accounts and claims it bears on, named, not leaned on -->
 
 # THEORY-885: Politics is more path dependent than markets
 
@@ -136,4 +143,3 @@ No status change. The wording of this note is the assistant's (Claude, in
 this session), reporting A's (ChatGPT's) text; adopting what it reports is
 the owner's call.
 
-<!-- inactive-ok-file: CLAIM-1253 — Proposed; filed from the exchange 'Memes, Contracts, and Systemic Normativity' and cited in its note of 2026-11-24, whatever its standing -->

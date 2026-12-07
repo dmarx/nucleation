@@ -72,7 +72,6 @@ summary: >-
 bears_on:
 - QUESTION-013
 ---
-<!-- inactive-ok-file: CLAIM-068 — Proposed; open, and cited as open: the claim, argument or reading is under test, not settled -->
 
 # CLAIM-081: Convergence is not preservation
 

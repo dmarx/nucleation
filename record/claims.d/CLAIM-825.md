@@ -1,6 +1,6 @@
 ---
 number: 825
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmpj0k4q
 title: 'Effective dimension grows with the data'
@@ -10,7 +10,15 @@ statement: >-
   sample size when the Fisher spectrum falls as a power of rank and as its
   logarithm when it falls exponentially, so zooming out and demanding
   precision move effective dimension in opposite directions
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". It is a premise of entries a manuscript's argument works in, and
+    the review found nothing on the record against holding it.
 role: thesis
 warrant: demonstrated
 defeated_if: >-
@@ -50,8 +58,6 @@ bears_on:
 - QUESTION-517
 ---
 <!-- inactive-ok-file: THEORY-2174 — Proposed, Deferred or new; the readings of 2026-11-22 and the entries they bear on -->
-<!-- inactive-ok-file: THEORY-777 — Proposed reading, the compression half -->
-<!-- inactive-ok-file: TERM-135 CLAIM-849 — filed with this claim from the same exchange, Proposed -->
 <!-- inactive-ok-file: ARG-147 THEORY-2154 — Proposed or Rejected entries filed on 2026-11-21 from the exchange "Rich Get Richer Power Laws" and from the readings of its works, or Deferred works not yet read -->
 
 # CLAIM-825: Effective dimension grows with the data

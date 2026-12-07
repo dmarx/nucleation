@@ -47,7 +47,7 @@ summary: >-
   read from these texts. The wording is the assistant's (Claude, in this
   session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-180 CLAIM-182 — Proposed; the claims whose tests this one says the reconstructions cannot run, cited as under test -->
+<!-- inactive-ok-file: CLAIM-180 — Proposed; the claims whose tests this one says the reconstructions cannot run, cited as under test -->
 
 # CLAIM-1056: Reconstructions cannot test code protection
 

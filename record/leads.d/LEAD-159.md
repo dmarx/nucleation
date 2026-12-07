@@ -55,7 +55,6 @@ the ablation reads as inertia.
 
 ## Note of 2026-11-22: run as a constructed model; what remains
 
-<!-- inactive-ok-file: CASE-383 CLAIM-982 — new, filed from LEAD-159 on 2026-11-22 -->
 
 Carried out by the assistant as a simulation (scratch/studies/lead-159/),
 filed as [CASE-383](../cases.d/CASE-383.md) and [CLAIM-982](../claims.d/CLAIM-982.md). Four agents that choose alike

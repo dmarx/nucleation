@@ -29,7 +29,7 @@ summary: >-
   session); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-794 SYNTHESIS-012 CLAIM-181 SYNTHESIS-056 ADR-143 CASE-253 — Proposed, Open or new; the term and thesis it advances, the entries the shortest paths pass through, the manuscript protocol, the selection question and a proposed study on the route -->
+<!-- inactive-ok-file: SYNTHESIS-012 CLAIM-181 SYNTHESIS-056 ADR-143 — Proposed, Open or new; the term and thesis it advances, the entries the shortest paths pass through, the manuscript protocol, the selection question and a proposed study on the route -->
 
 # LEAD-281: Define a metric on the record's argument graph and compute routes through it, testing whether the routes an editor proposes are walks on the graph's typed edges and how far they are from the shortest
 

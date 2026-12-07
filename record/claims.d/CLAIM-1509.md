@@ -45,7 +45,6 @@ summary: >-
   mathematical characters in the strict representation-theoretic sense."
   The wording is A's (ChatGPT, in the exchange "Explain Questions Answer Game"); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1227 CLAIM-1285 — Proposed, Deferred or new; held and new entries cited from the exchange "Explain Questions Answer Game" -->
 
 # CLAIM-1509: A resharing policy probed across transformed content samples a perspective's character
 

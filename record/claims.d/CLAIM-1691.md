@@ -1,6 +1,6 @@
 ---
 number: 1691
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmpisu7w
 title: 'A relationship can become more valuable as it becomes less compulsory'
@@ -14,7 +14,15 @@ statement: >-
   become more valuable as it becomes less compulsory, and solidarity can
   consist in helping constitute the conditions under which others need
   not remain dependent on one's solidarity
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -50,7 +58,7 @@ summary: >-
   A's (ChatGPT, at A12 and A15 of the exchange "Philosophical Discourse on
   Care Transfer"); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-603 CLAIM-1567 CLAIM-445 CLAIM-677 — Proposed; neighbours and the mechanisms A15 lists -->
+<!-- inactive-ok-file: CLAIM-603 — Proposed; neighbours and the mechanisms A15 lists -->
 
 # CLAIM-1691: A relationship can become more valuable as it becomes less compulsory
 

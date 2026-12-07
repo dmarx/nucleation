@@ -2,9 +2,9 @@
 number: 478
 formerly:
 - QUESTION-tmp9oq97
-status: Open
+status: Answered
 title: 'Under what conditions should a capability be restricted, and who may restrict it?'
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-11-18'
@@ -12,6 +12,12 @@ history:
     Takes the line rightful-power first, as one of its root questions;
     its earlier lines (dependence-and-domination, organizational-
     normativity) are kept after it. No other change.
+- version: 3
+  date: '2026-12-07'
+  note: >-
+    Answered, at the owner's word in the promotion review of 2026-12-07:
+    "mark the eight questions Answered". Its answer CLAIM-737 is Active
+    from the same change (ADR-049).
 tags:
 - ethics
 - society-and-governance
@@ -34,8 +40,8 @@ summary: >-
   it. "And who may restrict it" is A45's refinement, added to the owner's
   wording because the record's answers so far all turn on it.
 ---
-<!-- inactive-ok-file: CLAIM-737 CLAIM-721 TERM-129 CLAIM-734 — filed from the same exchange, Proposed -->
-<!-- inactive-ok-file: CLAIM-684 CLAIM-680 CLAIM-682 TERM-120 ARG-058 CLAIM-746 — Proposed; the record's nearest entries and a sibling filing, cited with their standing -->
+<!-- inactive-ok-file: TERM-129 CLAIM-734 — filed from the same exchange, Proposed -->
+<!-- inactive-ok-file: CLAIM-680 TERM-120 ARG-058 — Proposed; the record's nearest entries and a sibling filing, cited with their standing -->
 <!-- inactive-ok-file: TERM-124 — Proposed; the record's nearest entries, cited with their standing -->
 
 # QUESTION-478: Under what conditions should a capability be restricted, and who may restrict it?

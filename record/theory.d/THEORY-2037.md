@@ -41,7 +41,6 @@ summary: >-
   that it uses the signal better ([CLAIM-118](../claims.d/CLAIM-118.md)), and of the meta-learning arm
   of [CASE-294](../cases.d/CASE-294.md). Read in its NOTE.
 ---
-<!-- inactive-ok-file: CASE-294 — Proposed; cited in this filing of 2026-11-19 -->
 
 # THEORY-2037: Meta-training improves in-context learning
 

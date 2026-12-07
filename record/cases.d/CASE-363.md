@@ -65,7 +65,6 @@ summary: >-
   construction; the numbers are of this model. The wording is the
   assistant's (Claude, in this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CASE-317 — Proposed or new; the study LEAD-081 filed today, and the claims this filing made -->
 
 # CASE-363: Meaning–influence model in mean field
 

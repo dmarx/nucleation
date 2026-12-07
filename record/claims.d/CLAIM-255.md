@@ -74,7 +74,6 @@ roles, standing and norms is [CLAIM-151](CLAIM-151.md), both Proposed.
 
 ## Note of 2026-10-31: a theory that merges the variables, and a critique that needs them apart
 
-<!-- inactive-ok-file: THEORY-1285 — Proposed; a reading filed on 2026-10-31 and set beside this claim -->
 
 Bencherki 2017 ([LIT-1901](../literature.d/LIT-1901.md), read in [NOTE-1482](../notes.d/NOTE-1482.md) and [THEORY-1285](../theory.d/THEORY-1285.md))
 makes authorship an outcome: deciding on an author "is the outcome of

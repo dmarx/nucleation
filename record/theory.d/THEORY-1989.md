@@ -26,7 +26,6 @@ summary: >-
   adulthood, what [CASE-281](../cases.d/CASE-281.md) says it cannot show. The wording is the
   reader's; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CASE-281 — Proposed; cited with their standing, entries this reading bears on or files -->
 
 # THEORY-1989: Marshmallow test doesn't predict age-26 outcomes
 

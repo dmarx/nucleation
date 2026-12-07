@@ -49,7 +49,7 @@ summary: >-
   needs its own remedy. The wording is the assistant's (Claude, in this
   session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1489 CLAIM-1544 CLAIM-897 SYNTHESIS-132 SYNTHESIS-129 — Proposed or new; the premises, a neighbour, and the accounts this joins, filed or noted in the filing of 2026-11-28 -->
+<!-- inactive-ok-file: CLAIM-1489 CLAIM-897 SYNTHESIS-132 SYNTHESIS-129 — Proposed or new; the premises, a neighbour, and the accounts this joins, filed or noted in the filing of 2026-11-28 -->
 
 # CLAIM-1571: Problem-monitor silence confounds three states
 

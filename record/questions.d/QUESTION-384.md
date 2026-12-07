@@ -38,7 +38,7 @@ summary: >-
   disagreeing and the comparison worth making only for restricted
   profiles. The wording is A's; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-573 QUESTION-008 TERM-111 TERM-116 — Proposed or Deferred; A's proposals of 2026-11-05 and the entries filed beside them, and the record's deferred question on approximate bisimulation, cited as filed, nothing here resting on their being settled -->
+<!-- inactive-ok-file: CLAIM-573 QUESTION-008 TERM-111 — Proposed or Deferred; A's proposals of 2026-11-05 and the entries filed beside them, and the record's deferred question on approximate bisimulation, cited as filed, nothing here resting on their being settled -->
 
 # QUESTION-384: For finite resource-graded transition systems, when do the distinctions drawn by enriched Yoneda profiles, restricted to declared probes, agree with those drawn by behavioural equivalence and bisimulation pseudometrics, and what does each remember that the other forgets?
 
@@ -110,6 +110,5 @@ mechanisms".
 
 ## Note of 2026-11-26: the exchange "Alignment consequences brainstorm" (ChatGPT, U11–A19)
 
-<!-- inactive-ok-file: CLAIM-1439 — Proposed; filed from the exchange of 2026-11-26 -->
 
 A19's second research question, answering the owner's U11 ([QUESTION-546](QUESTION-546.md)), is this one with modal logic added: "Under which conditions do modal indistinguishability, bisimulation, resource-bounded Yoneda profiles, and operational interchangeability agree? QUESTION-384 is already remarkably close to this." For finite frames the first two are tied by the standard result that modal equivalence and bisimilarity coincide on image-finite models, so the addition is a third member, not a fourth: a resource-indexed modal language with one operator per budget would draw the distinctions of bisimulation of the budget-indexed frames ([CLAIM-1439](../claims.d/CLAIM-1439.md) gives which frames these are). Whether those agree with the restricted Yoneda profiles is still this question. Open.

@@ -1,6 +1,6 @@
 ---
 number: 335
-status: Proposed
+status: Active
 formerly:
 - CASE-tmp1ya4r
 title: 'Postmortems and Chemical Safety Board reports'
@@ -10,7 +10,7 @@ statement: >-
   advance, finds causes naming decisions above the engineering team in 2 of
   the postmortems and 7 of the reports, and action items above it in 4 and
   9; one coder of the same model family as the claim it tests
-version: 1
+version: 2
 history:
 - version: 1
   date: '2026-11-22'
@@ -18,6 +18,13 @@ history:
     Filed 2026-11-22 by the assistant, carrying out LEAD-119 as a delegated
     lead worker. Codebook, sample log, coded items and scripts are committed
     under scratch/studies/lead-119/.
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 standing: documented
 kind: executed-study
 tags:
@@ -52,8 +59,7 @@ summary: >-
   is not independent. The wording is the assistant's (Claude, in this
   session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-750 CASE-293 THEORY-2000 CASE-292 CLAIM-719 — Proposed; the claim the pilot tests, the study it pilots, the reading whose format it uses, and the NTSB case -->
-<!-- inactive-ok-file: CLAIM-905 — new; filed with this case -->
+<!-- inactive-ok-file: CLAIM-750 CASE-293 THEORY-2000 — Proposed; the claim the pilot tests, the study it pilots, the reading whose format it uses, and the NTSB case -->
 
 # CASE-335: Postmortems and Chemical Safety Board reports
 

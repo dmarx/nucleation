@@ -109,8 +109,8 @@ bears_on:
 ---
 <!-- inactive-ok-file: CLAIM-1572 CLAIM-1573 — Proposed or Superseded; the restatements of two hyperarticle claims in the owner's terms of 2026-11-28, and what they replace -->
 
-<!-- inactive-ok-file: CLAIM-1229 CLAIM-1258 CLAIM-1306 CLAIM-1323 CLAIM-1325 CLAIM-178 CLAIM-1283 TERM-175 CLAIM-1292 CLAIM-1224 CLAIM-1273 CLAIM-1215 CLAIM-1223 CLAIM-1344 TERM-177 CLAIM-1304 CLAIM-1302 CLAIM-1321 CLAIM-1330 CLAIM-1291 CLAIM-1346 CLAIM-1242 CLAIM-1290 CLAIM-1226 CLAIM-1213 CLAIM-1314 CLAIM-1299 ADR-143 ADR-146 ADR-151 — Proposed; the line's components filed or mapped from the exchange "Hyper article interpretation", the manuscript protocol cited as context, and the decisions that made the line and this kind of synthesis -->
-<!-- inactive-ok-file: ARG-272 CLAIM-656 CLAIM-1524 CLAIM-1528 CLAIM-1530 CLAIM-1483 CLAIM-1533 CLAIM-1534 CLAIM-1485 CLAIM-1539 CLAIM-1540 CLAIM-1542 DISTINCTION-009 SYNTHESIS-017 SYNTHESIS-130 TERM-202 — not in force; cited in version 2 from the exchange "Explain Questions Answer Game" -->
+<!-- inactive-ok-file: CLAIM-1229 CLAIM-1258 CLAIM-1306 CLAIM-1323 CLAIM-1325 CLAIM-178 CLAIM-1283 TERM-175 CLAIM-1292 CLAIM-1224 CLAIM-1273 CLAIM-1215 CLAIM-1223 CLAIM-1344 TERM-177 CLAIM-1304 CLAIM-1302 CLAIM-1321 CLAIM-1330 CLAIM-1291 CLAIM-1346 CLAIM-1242 CLAIM-1226 CLAIM-1213 CLAIM-1314 CLAIM-1299 ADR-143 ADR-146 ADR-151 — Proposed; the line's components filed or mapped from the exchange "Hyper article interpretation", the manuscript protocol cited as context, and the decisions that made the line and this kind of synthesis -->
+<!-- inactive-ok-file: ARG-272 CLAIM-1483 CLAIM-1534 CLAIM-1485 CLAIM-1539 CLAIM-1542 DISTINCTION-009 SYNTHESIS-017 SYNTHESIS-130 — not in force; cited in version 2 from the exchange "Explain Questions Answer Game" -->
 
 # SYNTHESIS-126: Publishing over a record unbundles the paper
 

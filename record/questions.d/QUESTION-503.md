@@ -17,7 +17,6 @@ summary: >-
   constituted rather than discovered. The old name for one answer is
   maker's knowledge, verum factum; it is not read here.
 ---
-<!-- inactive-ok-file: CLAIM-784 — Proposed; filed with this on 2026-11-21 -->
 
 # QUESTION-503: Is knowledge of a made thing a different kind from knowledge of a given one, or the same inquiry with its answer space among realizations: does making an object give access to it, such as knowing which degrees of freedom were set and which left free, that observing it cannot?
 

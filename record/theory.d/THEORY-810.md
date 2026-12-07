@@ -1,6 +1,6 @@
 ---
 number: 810
-status: Proposed
+status: Active
 formerly:
 - THEORY-tmpavmtf
 promote_when: 'A second randomised manipulation experiment on a different prediction market, preferably a real-money one with larger markets, that again finds most of a one-off random shock present after several weeks. Alternatively, a design that measures traders'' beliefs before and after the shock and shows whether the persistence comes from learning from the price or from limited rebalancing. The first would establish the persistence beyond Manifold. The second would say whether the persistent price is something traders came to believe. More simulations of the authors'' model cannot settle it, and neither can observational studies of historical manipulation attempts, which have no counterfactual price path.'
@@ -9,7 +9,16 @@ statement: >-
   Prediction-market prices keep much of an arbitrary price shock that no
   trader's information supports for weeks, rather than correcting it within
   a short transition phase
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, or it is a premise of
+    entries that are, and the review found nothing on the record against
+    holding it. It answers QUESTION-212, set Answered in the same change.
 tags:
 - social-science
 - epistemology

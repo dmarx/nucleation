@@ -63,8 +63,6 @@ independent ones do support [CLAIM-750](../claims.d/CLAIM-750.md); reviews that 
 [QUESTION-476](../questions.d/QUESTION-476.md) for the practice.
 
 ## Note of 2026-11-22: pilot run
-<!-- inactive-ok-file: CASE-335 CLAIM-905 — new; the pilot and its finding, filed for LEAD-119 on 2026-11-22 -->
-<!-- inactive-ok-file: CLAIM-719 — Proposed; the entry whose completion measure the pilot could not take -->
 
 A pilot was run by a delegated lead worker (the assistant). The codebook, the sampling rule and the decision rule were committed before coding, under scratch/studies/lead-119/. The pilot coded 30 postmortems drawn at random (seed 119) from Dan Luu's public list and the 10 most recent completed Chemical Safety Board investigations, and is filed as [CASE-335](../cases.d/CASE-335.md). Causes above the engineering team were found in 2 of the 30 postmortems against 7 of the 10 reports, and action items above it in 4 against 9. Its finding is [CLAIM-905](../claims.d/CLAIM-905.md): the direction [CLAIM-750](../claims.d/CLAIM-750.md) predicts. One coder, the assistant (Claude, Opus 5.5), of the same model family that wrote the claim tested and the codebook, coding with the prediction known: the pilot is not independent. The arms differ in domain and severity (software outages against chemical accidents) as well as in who reviews.
 

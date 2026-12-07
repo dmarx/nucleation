@@ -1,6 +1,6 @@
 ---
 number: 2041
-status: Proposed
+status: Active
 formerly:
 - THEORY-tmpqtb3q
 title: 'Trainable depth is set by a correlation scale'
@@ -12,13 +12,20 @@ statement: >-
   that gradients vanish or explode over the same scale on either side, that
   networks train when their depth is below about six times that scale, and
   that dropout removes the transition and so caps trainable depth
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-11-20'
   note: >-
     A dated note: CLAIM-767 reads the ordered phase as
     the contracting row of the record's drift model. No change of status or title.
+- version: 3
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". It is a premise of entries a manuscript's argument works in, and
+    the review found nothing on the record against holding it.
 source:
 - LIT-2825
 tags:
@@ -49,10 +56,10 @@ summary: >-
   tmpyahtz ([THEORY-2051](THEORY-2051.md)) claims to avoid over a whole symmetry-broken
   phase. Read in its NOTE.
 ---
-<!-- inactive-ok-file: CLAIM-767 CLAIM-773 — Proposed; filed in the contribution of 2026-11-20 on μP, depth scaling and modular duality -->
+<!-- inactive-ok-file: CLAIM-767 — Proposed; filed in the contribution of 2026-11-20 on μP, depth scaling and modular duality -->
 <!-- inactive-ok-file: THEORY-2051 — Proposed; cited in this filing of 2026-11-19 -->
 
-<!-- inactive-ok-file: THEORY-2168 LIT-3028 — Proposed or new; the reading of Azizpour and colleagues, 2026-11-22, and the Deferred work it names -->
+<!-- inactive-ok-file: LIT-3028 — Proposed or new; the reading of Azizpour and colleagues, 2026-11-22, and the Deferred work it names -->
 
 # THEORY-2041: Trainable depth is set by a correlation scale
 
@@ -66,7 +73,6 @@ Anything for ReLU or other unbounded activations, convolutional or residual arch
 
 ## Note of 2026-11-19: Poole and colleagues, read
 <!-- inactive-ok-file: THEORY-2031 — Proposed; cited from the readings of 2026-11-19 -->
-<!-- inactive-ok-file: THEORY-2204 — Proposed or Unavailable; the reading of the NIPS 2004 companion and the work it stands in for, 2026-11-22 -->
 
 The direct ancestor, read ([THEORY-2031](THEORY-2031.md); [NOTE-2099](../notes.d/NOTE-2099.md)). Poole and colleagues derive the length and correlation maps, χ1 and the phase diagram this account rests on, and already note that "correlations typically take about 20 layers to approach the fixed point, while lengths need only 4" (§3), anticipating the two depth scales. They have no gradients, depth scales or trainability, and their emphasis is on the chaotic phase, not on criticality.
 

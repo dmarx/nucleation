@@ -44,7 +44,7 @@ summary: >-
   A7 of the exchange "Philosophical Discourse on Care Transfer"); adopting
   it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-707 CLAIM-713 CLAIM-702 — Proposed; the claims this one complements, and a neighbour -->
+<!-- inactive-ok-file: CLAIM-707 — Proposed; the claims this one complements, and a neighbour -->
 
 # CLAIM-1686: Undocumented workarounds assign duties without notice
 

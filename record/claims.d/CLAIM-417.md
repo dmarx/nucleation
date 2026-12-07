@@ -111,7 +111,7 @@ summary: >-
   of realizations, and representations of any of these. The exchange ran these together; the claim
   does not.
 ---
-<!-- inactive-ok-file: CLAIM-137 CLAIM-196 CLAIM-355 CLAIM-412 CLAIM-415 — Proposed; claims, questions, terms and readings cited as open, nothing here rests on their being settled -->
+<!-- inactive-ok-file: CLAIM-137 CLAIM-196 CLAIM-412 CLAIM-415 — Proposed; claims, questions, terms and readings cited as open, nothing here rests on their being settled -->
 <!-- ref::uses-file: TERM-084 — a perspective's "lineage, a chain of causal transmission from one realization to" the next, kept apart from its carriers and representations, is TERM-084's lineage sense -->
 
 # CLAIM-417: Organizational perspectives explain the self

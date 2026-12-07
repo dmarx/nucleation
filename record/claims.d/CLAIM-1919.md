@@ -49,7 +49,7 @@ summary: >-
   owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-1530 CLAIM-1528 CLAIM-1542 — Proposed; the held mechanism -->
+<!-- inactive-ok-file: CLAIM-1542 — Proposed; the held mechanism -->
 
 # CLAIM-1919: Producing a candidate contribution confers no entitlement to the receiver's capacity to evaluate it
 

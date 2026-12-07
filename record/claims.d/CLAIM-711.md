@@ -219,8 +219,6 @@ without slowing each decision, as CLAIM-711 says is possible. Relation: corrobor
 (as an institutional proposal, not a demonstration that it works).
 
 ## Note of 2026-11-22: precommitted limits in [CASE-285](../cases.d/CASE-285.md)'s model
-<!-- inactive-ok-file: CASE-316 CLAIM-879 — new; the executed study and claim of LEAD-068, filed 2026-11-22 -->
-<!-- inactive-ok-file: CASE-285 — Proposed; cited in the note of 2026-11-22 on LEAD-068's simulation -->
 
 [CASE-316](../cases.d/CASE-316.md) runs [CASE-285](../cases.d/CASE-285.md)'s design. Its precommitted limits are this claim's arrangement in a model: set before action, enforced at once, escalating what they catch. They kept the fast process interruptible without delaying the actions they let pass, and exactly in proportion to their coverage: outside what they foresaw nothing was won back, unless the overseer detected it in time by the ordinary route. That is the dependence this claim's defeated_if names ("interruptibility is kept only for the transitions foreseen"), made explicit; the model stipulates coverage and cannot say how much real limits foresee. [CLAIM-879](CLAIM-879.md) states the result. No status changes.
 
@@ -228,7 +226,6 @@ without slowing each decision, as CLAIM-711 says is possible. Relation: corrobor
 
 Background, not evidence ([LIT-3136](../literature.d/LIT-3136.md), [NOTE-2359](../notes.d/NOTE-2359.md)). The content-neutral regulations Frischmann and Benesch sketch are standing rules set in advance, with triggers (a count of forwards, a border, social-graph distance) that delay what they catch and leave the rest alone (pp. 437–42): the shape this claim describes. They justify them by the deliberation they allow, not by interruptibility, and report no test. Relation: none. No status changes.
 
-<!-- inactive-ok-file: CLAIM-1070 — Proposed; filed in this filing of 2026-11-23 (third share) -->
 
 ## Note of 2026-11-23: the slow commitment applied fast
 
@@ -245,7 +242,6 @@ claim.
 
 ## Note of 2026-11-23: what holds it back
 
-<!-- inactive-ok-block: TERM-125 — Proposed; the sense this waits on -->
 Whether its counterexample removes friction or relocates it, the first
 clause of its defeated_if, turns on whether an independent execution gate is
 procedural friction in [CLAIM-710](CLAIM-710.md)'s sense, which [TERM-125](../terms.d/TERM-125.md) leaves open and

@@ -64,7 +64,7 @@ summary: >-
   owner's call.
 ---
 <!-- inactive-ok-file: THEORY-2134 THEORY-2146 THEORY-2140 — Proposed; readings of 2026-11-21 -->
-<!-- inactive-ok-file: CLAIM-773 THEORY-2041 CLAIM-779 CLAIM-772 — Proposed or Deferred; the model this applies, the works it rests on until read, and the claims filed with it -->
+<!-- inactive-ok-file: CLAIM-772 — Proposed or Deferred; the model this applies, the works it rests on until read, and the claims filed with it -->
 
 # CLAIM-767: Residual depth is a restatement chain
 

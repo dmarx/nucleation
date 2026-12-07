@@ -44,7 +44,6 @@ summary: >-
   design must fix. The wording is A's (ChatGPT's, at A56 of the exchange "Explain First Contact RL"); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-1117 CLAIM-1140 CLAIM-1132 CLAIM-1119 — Proposed; the claims the study bears on -->
 
 # CASE-388: Proposal review regimes compared
 
@@ -81,7 +80,6 @@ evaluation tests the alternative regimes ([CLAIM-1119](../claims.d/CLAIM-1119.md
 
 ## Note of 2026-11-23: what the design leaves open
 
-<!-- inactive-ok-block: CLAIM-1016 — Proposed; filed with this -->
 Three things the design needs and A56 does not supply. (1) Where the
 "independently evaluated technical promise" comes from: a panel rating
 proposals before the arrangement acts is itself an evaluative framework, so

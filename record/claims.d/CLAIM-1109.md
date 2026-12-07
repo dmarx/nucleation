@@ -47,7 +47,7 @@ summary: >-
   the assistant's (Claude, in this session); adopting it is the owner's
   call.
 ---
-<!-- inactive-ok-file: CLAIM-697 TERM-079 — Proposed; the premise this claim applies and a criterion it cites -->
+<!-- inactive-ok-file: TERM-079 — Proposed; the premise this claim applies and a criterion it cites -->
 <!-- inactive-ok-file: CASE-414 CASE-400 CLAIM-1100 CLAIM-1028 — Proposed; filed by the lead run of 2026-11-23 -->
 
 # CLAIM-1109: Knowledge can belong to generator-verifier pair

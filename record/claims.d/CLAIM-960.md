@@ -75,8 +75,7 @@ summary: >-
   principle, is the owner's. Interpretive. The wording is the assistant's
   (Claude, in this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CASE-256 — Proposed; the thought experiment this claim works through -->
-<!-- inactive-ok-file: TERM-083 CLAIM-682 CLAIM-876 CLAIM-959 ARG-207 — Proposed or new; the term, the line's neighbours, the alternative reading and this claim's argument, cited with their standing -->
+<!-- inactive-ok-file: CLAIM-876 CLAIM-959 — Proposed or new; the term, the line's neighbours, the alternative reading and this claim's argument, cited with their standing -->
 
 # CLAIM-960: Bare arrangements add no constituent duties
 

@@ -1,6 +1,6 @@
 ---
 number: 211
-status: Proposed
+status: Active
 formerly:
 - TERM-tmpxyfw6
 title: 'constitutional learning'
@@ -14,7 +14,15 @@ statement: >-
   the work of governing comparable circumstances later; distinct from
   improved behaviour under a fixed specification, from a capacity to amend
   that may be exercised badly, and from the legitimacy of any amendment
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 tags:
 - society-and-governance
 - self-governance
@@ -33,7 +41,7 @@ summary: >-
   wording is A's (ChatGPT, at A34, A35 and A39 of the exchange "Propose
   Executive Summaries"); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: TERM-131 TERM-178 TERM-180 — Proposed; the neighbouring terms -->
+<!-- inactive-ok-file: TERM-131 TERM-180 — Proposed; the neighbouring terms -->
 
 # TERM-211: constitutional learning
 

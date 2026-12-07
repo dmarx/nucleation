@@ -43,7 +43,6 @@ summary: >-
   reason. The inequality is textbook. The wording is A's (ChatGPT, in the
   exchange of 2026-11-22); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: THEORY-2147 — Proposed; the First Contact reading -->
 
 # CLAIM-1072: First Contact's score is bounded by empowerment
 

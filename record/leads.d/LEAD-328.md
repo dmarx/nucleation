@@ -39,7 +39,7 @@ summary: >-
 ---
 
 <!-- inactive-ok-file: CLAIM-1522 DISTINCTION-008 — filed from the same exchange, Proposed, Open or Deferred -->
-<!-- inactive-ok-file: CLAIM-656 ARG-088 — Proposed, Deferred or Skimmed; the held entries it names -->
+<!-- inactive-ok-file: ARG-088 — Proposed, Deferred or Skimmed; the held entries it names -->
 
 # LEAD-328: Test whether engagement-based curation selects outputs high in acquisition propensity relative to independently rated epistemic usefulness
 

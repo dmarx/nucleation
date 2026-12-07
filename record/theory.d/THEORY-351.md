@@ -1,6 +1,6 @@
 ---
 number: 351
-status: Proposed
+status: Active
 formerly:
 - THEORY-tmpp4dqy
 promote_when: >-
@@ -25,7 +25,7 @@ statement: >-
   so the cockpit system remembers the speeds without either pilot's memory
   being improved; this is argued by task analysis of mandated procedure, not
   measured
-version: 3
+version: 4
 history:
 - version: 2
   date: '2026-10-29'
@@ -48,6 +48,13 @@ history:
     capability, which the claim does not rest on. The claim already
     reaches it through CASE-326, which draws on this reading. Added at
     the provenance repair of 2026-12-02. The account is unchanged.
+- version: 4
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 tags:
 - cognition
 - embodied-cognition

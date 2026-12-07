@@ -48,7 +48,7 @@ summary: >-
   the exchange "Explain Questions Answer Game"); adopting it is the
   owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-433 CLAIM-437 — Proposed, Rejected or new; filed or cited in the filing of 2026-11-28 from the exchange "Explain Questions Answer Game" -->
+<!-- inactive-ok-file: CLAIM-437 — Proposed, Rejected or new; filed or cited in the filing of 2026-11-28 from the exchange "Explain Questions Answer Game" -->
 
 # CLAIM-1478: Pleasantness belongs to an encounter, not to the object encountered
 

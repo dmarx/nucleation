@@ -51,7 +51,7 @@ summary: >-
   A7 of the exchange "Universal Memory Schema Argument"); adopting it is the
   owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1766 CLAIM-1594 CLAIM-1746 — Proposed; the premise and the neighbours this claim is set beside -->
+<!-- inactive-ok-file: CLAIM-1766 CLAIM-1746 — Proposed; the premise and the neighbours this claim is set beside -->
 
 # CLAIM-1845: How often an activity is observed under an organization is no evidence of its value apart from that organization's costs
 

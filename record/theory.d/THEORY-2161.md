@@ -35,8 +35,7 @@ summary: >-
   top k. A weak instance of a model's rankings of directions disagreeing
   ([CLAIM-835](../claims.d/CLAIM-835.md)), within one metric.
 ---
-<!-- inactive-ok-file: THEORY-2171 — Proposed, Deferred or new; the readings of 2026-11-22 and the entries they bear on -->
-<!-- inactive-ok-file: CLAIM-835 TERM-137 THEORY-078 ARG-139 — Proposed or new; the reading this account comes from and the claim it bears on -->
+<!-- inactive-ok-file: TERM-137 THEORY-078 ARG-139 — Proposed or new; the reading this account comes from and the claim it bears on -->
 
 # THEORY-2161: SGD's top-Hessian component doesn't train
 

@@ -1,6 +1,6 @@
 ---
 number: 1429
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmpoh8gm
 title: 'Luria keeps apart what misaligned institutions couple'
@@ -13,7 +13,15 @@ statement: >-
   so it is a partial design response to the coupling of legibility with
   authority and of discovery with penalty, at the level of a record's
   representations and not of what any agent may do
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -52,9 +60,8 @@ summary: >-
   ([CLAIM-469](CLAIM-469.md)) and the amending of its grammar by misfits ([CLAIM-419](CLAIM-419.md)), not
   Luria as a response to the couplings of [CLAIM-1334](CLAIM-1334.md) and [CLAIM-1064](CLAIM-1064.md). The wording is A's (ChatGPT, in the exchange "Alignment consequences brainstorm"); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1334 CLAIM-181 CLAIM-789 CLAIM-1390 CLAIM-1449 — Proposed or new; claims it rests on or is set beside, and the claims filed with it -->
+<!-- inactive-ok-file: CLAIM-181 CLAIM-789 CLAIM-1449 — Proposed or new; claims it rests on or is set beside, and the claims filed with it -->
 <!-- inactive-ok-file: CLAIM-1453 — Proposed; cited in the note of 2026-12-02 -->
-<!-- inactive-ok-file: CLAIM-1400 — Proposed; cited in the note of 2026-12-02 from the exchange "Branch · Branch · Propose Executive Summaries" -->
 
 # CLAIM-1429: Luria keeps apart what misaligned institutions couple
 

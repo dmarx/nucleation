@@ -55,7 +55,7 @@ summary: >-
   assistant's (Claude, in this session); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-1024 CLAIM-184 — Proposed; the owner's claim this qualifies, and the entrenchment it warns of -->
+<!-- inactive-ok-file: CLAIM-1024 — Proposed; the owner's claim this qualifies, and the entrenchment it warns of -->
 
 # CLAIM-1282: Correction is relative to its anchors
 

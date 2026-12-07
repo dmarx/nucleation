@@ -48,7 +48,7 @@ summary: >-
   wording is the assistant's (Claude, in this session); adopting it is the
   owner's call.
 ---
-<!-- inactive-ok-file: THEORY-2259 CLAIM-949 TERM-151 TERM-134 CLAIM-943 — Proposed; the reading this rests on, the claim it objects to, and the terms and claim it is stated against -->
+<!-- inactive-ok-file: THEORY-2259 CLAIM-949 CLAIM-943 — Proposed; the reading this rests on, the claim it objects to, and the terms and claim it is stated against -->
 
 # CLAIM-965: Freeman–Pfenning annotations move nothing
 

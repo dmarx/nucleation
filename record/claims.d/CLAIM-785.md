@@ -65,8 +65,7 @@ summary: >-
   owner's call.
 ---
 <!-- inactive-ok-file: CLAIM-1721 CLAIM-1742 CLAIM-1766 — Proposed, Rejected or new; entries this filing cites as open -->
-<!-- inactive-ok-file: CLAIM-778 CLAIM-772 CLAIM-184 CLAIM-068 CLAIM-119 TERM-132 — Proposed; the claims this restates in terms of predicates, and the risks it keeps -->
-<!-- inactive-ok-file: CLAIM-783 TERM-134 TERM-133 — Proposed; filed in this contribution of 2026-11-21 -->
+<!-- inactive-ok-file: CLAIM-778 CLAIM-772 CLAIM-119 — Proposed; the claims this restates in terms of predicates, and the risks it keeps -->
 
 # CLAIM-785: Each predicate constrains later revisions
 

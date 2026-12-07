@@ -1,6 +1,6 @@
 ---
 number: 1656
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmpw479y
 title: 'Benign operation cannot show the absence of domination'
@@ -14,7 +14,15 @@ statement: >-
   absence of domination is shown only by how the arrangement responds when
   the party exercises those powers, or by evidence of the constraints on
   the controller's discretion
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 role: thesis
 warrant: demonstrated
 defeated_if: >-
@@ -56,7 +64,7 @@ summary: >-
   Executive Summaries"); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: TERM-124 CLAIM-741 CASE-283 CLAIM-682 CLAIM-909 — Proposed; the record's dispositional reading of domination and its policy-level construction, cited with their standing -->
+<!-- inactive-ok-file: TERM-124 — Proposed; the record's dispositional reading of domination and its policy-level construction, cited with their standing -->
 
 # CLAIM-1656: Benign operation cannot show the absence of domination
 

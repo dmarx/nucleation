@@ -1,6 +1,6 @@
 ---
 number: 1677
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmpp1z8l
 title: 'The perpetual newcomer is the limiting case of the service triad'
@@ -13,7 +13,17 @@ statement: >-
   individual, which established collaborators' experience and tacit
   knowledge ordinarily conceal, becomes observable each time rather than
   after years
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, or it is a premise of
+    entries that are, and the review found nothing on the record against
+    holding it. Held back until the questions its premises answer were set
+    Answered, in the same change.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -51,7 +61,7 @@ summary: >-
   Transfer"); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-182 CLAIM-179 — Proposed; the record's claims on addressability and on who pays for capture, cited as what the record holds -->
+<!-- inactive-ok-file: CLAIM-179 — Proposed; the record's claims on addressability and on who pays for capture, cited as what the record holds -->
 <!-- inactive-ok-file: ARG-004 — Rejected; cited as an analogy that came back after it was rejected, which is the point -->
 
 # CLAIM-1677: The perpetual newcomer is the limiting case of the service triad

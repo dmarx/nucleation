@@ -1,6 +1,6 @@
 ---
 number: 389
-status: Proposed
+status: Active
 formerly:
 - CASE-tmp2a9lm
 title: 'Seed sets in kinetic constraint growth'
@@ -12,7 +12,7 @@ statement: >-
   not say which additions hurt, and a post hoc count of the states each
   component could take when it first reaches the binding threshold does on
   fresh architectures, with weak flags
-version: 1
+version: 2
 history:
 - version: 1
   date: '2026-11-23'
@@ -20,6 +20,13 @@ history:
     Filed by the lead run of 2026-11-23. The code, tests, pre-registration
     with its two amendments, and outputs are under
     scratch/studies/lead-183/.
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 standing: documented
 kind: executed-study
 tags:

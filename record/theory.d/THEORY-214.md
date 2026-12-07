@@ -79,7 +79,7 @@ bounds:
 - CLAIM-521
 - CLAIM-626
 ---
-<!-- inactive-ok-file: CLAIM-163 THEORY-069 THEORY-058 — Proposed; open claims and accounts, cited as what this bears on, nothing here rests on their being settled -->
+<!-- inactive-ok-file: CLAIM-163 THEORY-069 — Proposed; open claims and accounts, cited as what this bears on, nothing here rests on their being settled -->
 
 # THEORY-214: Image-level series predict r/place overthrows
 

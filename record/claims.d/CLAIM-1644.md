@@ -63,7 +63,7 @@ summary: >-
   wording is the assistant's (Claude, in this session); adopting it is the
   owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-729 CLAIM-752 THEORY-1977 — Proposed; the three duties, the objection to their full separation, and the reading of Scanlon -->
+<!-- inactive-ok-file: CLAIM-729 CLAIM-752 — Proposed; the three duties, the objection to their full separation, and the reading of Scanlon -->
 
 # CLAIM-1644: Available relief bears on present burdens through a duty to help establish what is needed
 

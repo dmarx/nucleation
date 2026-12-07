@@ -30,7 +30,7 @@ summary: >-
   Ecosystem"); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: TERM-066 CLAIM-1251 DISTINCTION-007 CLAIM-1308 — Proposed; the neighbouring term and claims, cited with their standing -->
+<!-- inactive-ok-file: TERM-066 DISTINCTION-007 — Proposed; the neighbouring term and claims, cited with their standing -->
 
 # TERM-257: Dark conferral
 

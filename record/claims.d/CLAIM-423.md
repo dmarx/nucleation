@@ -1,6 +1,6 @@
 ---
 number: 423
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmppkmq0
 title: 'Political timescales are not merely nested'
@@ -13,7 +13,7 @@ statement: >-
   which of them holds authority over the others, so a state can stay
   continuous as an actor while the organization producing its positions
   changes under it
-version: 6
+version: 7
 history:
 - version: 2
   date: '2026-10-22'
@@ -53,6 +53,18 @@ history:
     membership pass of 2026-11-23, under ADR-104's rule: the revised
     manuscript in scratch/manuscripts/governance-of-possibility/ states
     its proposition or uses it as a step, in §7.0, §10.3. No other change.
+- version: 7
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it. The
+    review's note: Both holds are waits: Pierson 2000 (LIT-1372) is
+    unread, and no case is filed. Open LEAD-396 carries the reading of
+    Pierson. The case of a component's horizon deciding authority needs a
+    LEAD (the A25 instance could be filed as one). Its premise CLAIM-331
+    is Active.
 role: thesis
 warrant: interpretive
 defeated_if: >-

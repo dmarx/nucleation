@@ -49,7 +49,7 @@ summary: >-
 complements:
 - CLAIM-272
 ---
-<!-- inactive-ok-file: THEORY-1787 THEORY-1796 THEORY-1809 — filed from the exchange "luria experiment design", Proposed or Deferred; cited as filed alongside this entry -->
+<!-- inactive-ok-file: THEORY-1796 — filed from the exchange "luria experiment design", Proposed or Deferred; cited as filed alongside this entry -->
 <!-- ref::uses-file: TERM-017 — stated in "precedence, jurisdiction and suspension"; the body applies the term without naming it -->
 
 # CLAIM-086: Constraints may not govern their own authority

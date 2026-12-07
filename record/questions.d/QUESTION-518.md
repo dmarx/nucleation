@@ -19,7 +19,7 @@ summary: >-
   the owner's U23 ([CLAIM-834](../claims.d/CLAIM-834.md)) accounts for them. The wording is the
   assistant's (Claude, in this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: THEORY-2160 CLAIM-834 CLAIM-823 CLAIM-802 CLAIM-812 — Proposed or new; the reading that raised the question and the claims it bears on -->
+<!-- inactive-ok-file: CLAIM-823 CLAIM-802 — Proposed or new; the reading that raised the question and the claims it bears on -->
 <!-- inactive-ok-file: THEORY-2191 THEORY-2193 LIT-3049 — Proposed or Deferred; the readings of Lee et al. and of Yang filed 2026-11-22, and Carroll et al., registered from the first and unread -->
 
 # QUESTION-518: What do decreases of the local learning coefficient during training correspond to, in the model's structure and in the singular-learning account of stages?

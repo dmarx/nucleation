@@ -30,7 +30,6 @@ summary: >-
   with the behaviour unchanged, with what each shows about regime,
   individual and function.
 ---
-<!-- inactive-ok-file: CASE-341 — Proposed, filed 2026-11-22 by LEAD-016's study and cited in the note of that date -->
 <!-- inactive-ok-file: THEORY-2014 THEORY-2051 — Proposed; cited in this filing of 2026-11-19 -->
 <!-- inactive-ok-file: LIT-2787 — Unfetched; cited in this filing of 2026-11-19 -->
 

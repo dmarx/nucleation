@@ -1,6 +1,6 @@
 ---
 number: 1679
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmpt2f8n
 title: 'Onboardability is a maintained capability of an organization'
@@ -12,7 +12,17 @@ statement: >-
   the future conditions of onboarding, and the capability must be
   reproduced as the organization changes, so that documentation is its
   incremental maintenance
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, or it is a premise of
+    entries that are, and the review found nothing on the record against
+    holding it. Held back until the questions its premises answer were set
+    Answered, in the same change.
 role: thesis
 warrant: interpretive
 defeated_if: >-

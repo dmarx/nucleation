@@ -50,7 +50,6 @@ summary: >-
   the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-952 — Proposed; the supply claim this one complements -->
 
 # CLAIM-1838: Reproducing an organization need not maintain its conditions
 

@@ -58,7 +58,6 @@ summary: >-
   exchange "Explain Questions Answer Game"); adopting it is the owner's
   call.
 ---
-<!-- inactive-ok-file: CLAIM-1356 — not in force; named in the line-hygiene history note as relation targets -->
 <!-- inactive-ok-file: CLAIM-1262 CLAIM-447 CLAIM-1423 — Proposed, Rejected or new; filed or cited in the filing of 2026-11-28 from the exchange "Explain Questions Answer Game" -->
 
 # CLAIM-1493: Positive appraisal can form wants that no prior demand specified

@@ -45,7 +45,7 @@ summary: >-
 draws_on:
 - THEORY-1398
 ---
-<!-- inactive-ok-file: CASE-219 CLAIM-185 CLAIM-184 — Proposed; the study it varies and the entries it would test -->
+<!-- inactive-ok-file: CASE-219 — Proposed; the study it varies and the entries it would test -->
 
 # CASE-220: Factorial assembly: routing and stabilization
 

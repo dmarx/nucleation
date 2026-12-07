@@ -1,6 +1,6 @@
 ---
 number: 311
-status: Proposed
+status: Active
 formerly:
 - THEORY-tmpefpin
 promote_when: >-
@@ -18,7 +18,7 @@ statement: >-
   direct benefit from it, where that work is not made part of their job, is
   resisted or goes unused, and the applications that succeed in groups
   without a mandate give each user who does the work a benefit of their own
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-10-30'
@@ -34,6 +34,13 @@ history:
     members who do not perceive a direct benefit from it is resisted or
     goes unused, and the applications that succeed in groups give each
     user who does the work a benefit of their own". It stays Proposed.
+- version: 3
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". It is a premise of entries a manuscript's argument works in, and
+    the review found nothing on the record against holding it.
 tags:
 - design-rationale
 - social-science

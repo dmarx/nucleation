@@ -2,7 +2,7 @@
 number: 745
 formerly:
 - CLAIM-tmpw7pli
-status: Proposed
+status: Active
 title: 'Categorical gates displace required reasons'
 statement: >-
   A categorical administrative gate can make evidence that a governing
@@ -11,7 +11,7 @@ statement: >-
   the reasons its decisions are supposed to answer to, and that the
   criterion is imposed, and complied with, establishes neither its legal
   authority nor its justification
-version: 4
+version: 5
 history:
 - version: 2
   date: '2026-11-17'
@@ -33,6 +33,14 @@ history:
     #918): carries rightful-power as well, as proposed in the black-
     sheep sections of the line summaries, rechecked and checked against
     ADR-085. No other change.
+- version: 5
+  date: '2026-12-07'
+  note: >-
+    Active at the owner's word ("open the follow-up PR as recommended"),
+    in the follow-up to the promotion review of 2026-12-07 (ADR-tmp0ao99;
+    the curation entry of 2026-12-07 08:56, section 10): the review found
+    nothing against holding it, and the premises that held it are now in
+    force.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -72,7 +80,6 @@ works:
 - governance-of-possibility
 - governance-of-becoming
 ---
-<!-- inactive-ok-file: CASE-289 — filed from the exchange "Assess Depp Heard Abuse" (2026-11-17), new and Proposed -->
 
 # CLAIM-745: Categorical gates displace required reasons
 
@@ -161,7 +168,6 @@ the claim keeps the mechanism and leaves the motive to evidence (below).
   different legal positions."
 
 ## Note of 2026-11-17: CLINIC v. Rubio, read
-<!-- inactive-ok-file: THEORY-1952 — new reading and theory of 2026-11-18, Proposed -->
 
 CLINIC v. Rubio, ECF No. 83, read ([NOTE-2054](../notes.d/NOTE-2054.md), [THEORY-1952](../theory.d/THEORY-1952.md)): a documented specimen, now from the opinion rather than from reports. The Cable, as the court quotes it, directs that where "the applicant provides additional evidence that demonstrates he or she overcomes the public charge refusal, the consular officer should write detailed case notes . . . and refuse the applicant 221(g)" (p. 10). The court finds that "whatever determinations they make as to eligibility for the applicants subject to the Policy are ultimately irrelevant. The outcome is predetermined. The visa will be refused" (p. 42). One detail fits the claim's exact wording: the court held the Policy did not displace the individualized public-charge assessment (p. 32), so the required evidence was still assessed and could not change the decision; that is "unable to change a decision", not "not considered". On authority, the court rejects the Government's argument that officer-entered refusals preserve the consular role as "an exercise in Orwellian logic" (p. 40) and holds that the Policy "displaces consular officers from the role Congress assigned them" (p. 42), which bears out the claim's "that the criterion is imposed, and complied with, establishes neither its legal authority". The opinion says nothing on the Policy's moral justification, the claim's second half. No status changes.
 

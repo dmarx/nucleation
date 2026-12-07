@@ -1,6 +1,6 @@
 ---
 number: 1633
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmpft7sl
 title: 'Fast relaxation keeps a moving relation within M/a; bifurcation makes slow modes'
@@ -14,7 +14,15 @@ statement: >-
   and in ż = μz − z³ the relaxation time is 1/|μ| below the transition and
   1/(2μ) above it, so a slow mode appears as the organization of the
   dynamics changes, with no rate difference put in by hand
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 role: thesis
 warrant: demonstrated
 defeated_if: >-

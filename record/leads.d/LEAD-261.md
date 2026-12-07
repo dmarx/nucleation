@@ -29,7 +29,6 @@ summary: >-
   session); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-1234 CLAIM-1247 — new; filed from the same exchange -->
 
 # LEAD-261: Classify luria's decisions since Nucleation began by what occasioned each and whether its answer is configuration any record can use or a change only Nucleation needs
 

@@ -49,7 +49,7 @@ summary: >-
   checks and criteria below are the assistant's (Claude, in this
   session), and adopting them is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1422 CLAIM-1362 CLAIM-184 CASE-307 ADR-116 — Proposed; the hypotheses this lead serves and the study it reproduces, filed or cited on 2026-11-26 -->
+<!-- inactive-ok-file: CLAIM-1422 CLAIM-1362 ADR-116 — Proposed; the hypotheses this lead serves and the study it reproduces, filed or cited on 2026-11-26 -->
 
 # LEAD-305: Build a temporal dependency graph of the record from its git history: an event log of every entry's substantive revisions, standing changes and typed relation additions and removals, kept apart from mechanical edits, and a developmental profile for every claim
 

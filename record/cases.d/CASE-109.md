@@ -44,7 +44,6 @@ summary: >-
 bears_on:
 - QUESTION-077
 ---
-<!-- inactive-ok-file: CLAIM-358 CLAIM-362 CLAIM-364 — Proposed; the claims and reading the case is set beside, open -->
 
 # CASE-109: Override versus accommodation of inner conflict
 

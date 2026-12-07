@@ -20,7 +20,6 @@ summary: >-
 ---
 <!-- inactive-ok-file: CLAIM-016 — Deferred; the ownership claim on the set-aside authenticity line -->
 <!-- inactive-ok-file: QUESTION-011 — Deferred; the ownership question on the set-aside authenticity line -->
-<!-- inactive-ok-file: THEORY-1853 — filed from the readings of 2026-11-13, Proposed; Marcuse, read in full -->
 
 # QUESTION-057: Can the integration that marks a will-organization as the agent's own be detected apart from the agent's own avowal that her commitments are hers?
 

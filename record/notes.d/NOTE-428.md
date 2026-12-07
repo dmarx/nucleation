@@ -31,7 +31,6 @@ summary: >-
   proposal is argued from clinical examples and cited trials. The paper
   itself says mechanism research has not yet met Kazdin's standards.
 ---
-<!-- inactive-ok-file: THEORY-058 — Proposed or Deferred; named as the theory or work this one bears on, from the lint report of 2026-10-03 -->
 
 # NOTE-428: How effective psychological treatments work: mechanisms of change in cognitive behavioural therapy and beyond
 

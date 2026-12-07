@@ -81,8 +81,8 @@ integrates:
 - CLAIM-1453
 - QUESTION-545
 ---
-<!-- inactive-ok-file: CLAIM-181 CLAIM-183 CLAIM-472 CLAIM-476 TERM-087 CLAIM-792 CLAIM-1334 CLAIM-1200 CLAIM-184 TERM-180 — Proposed; components and held entries the argument cites, with their standing -->
-<!-- inactive-ok-file: CLAIM-1451 ARG-268 CLAIM-1429 CLAIM-1390 CLAIM-1449 CLAIM-1453 ARG-266 CLAIM-1357 TERM-181 TERM-185 SYNTHESIS-127 — Proposed, Open or Rejected; filed from the exchange "Alignment consequences brainstorm" on 2026-11-26 -->
+<!-- inactive-ok-file: CLAIM-181 CLAIM-183 CLAIM-472 CLAIM-476 TERM-087 CLAIM-1200 TERM-180 — Proposed; components and held entries the argument cites, with their standing -->
+<!-- inactive-ok-file: ARG-268 CLAIM-1449 CLAIM-1453 ARG-266 TERM-181 SYNTHESIS-127 — Proposed, Open or Rejected; filed from the exchange "Alignment consequences brainstorm" on 2026-11-26 -->
 <!-- inactive-ok-file: SYNTHESIS-090 ADR-151 — Proposed; the sibling synthesis of the line and the decision on how a synthesis is written -->
 
 # SYNTHESIS-012: The record's grammar is an amendable apparatus
@@ -278,7 +278,7 @@ gaming impossible and that Luria is not a runtime authorization system
 
 ## Note of 2026-12-02: the exchange "Propose Executive Summaries", A8 §2
 
-<!-- inactive-ok-file: CLAIM-783 CLAIM-1440 TERM-186 — Proposed; newer entries on this line that this account does not integrate -->
+<!-- inactive-ok-file: TERM-186 — Proposed; newer entries on this line that this account does not integrate -->
 
 A8 §2 of the exchange "Propose Executive Summaries" (ChatGPT, 2026-11-30)
 drafts an executive summary of this account. Auditing that draft found

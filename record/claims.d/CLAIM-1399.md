@@ -47,7 +47,7 @@ summary: >-
   The wording is the assistant's (Claude, in this session); adopting it is
   the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1438 CLAIM-1381 THEORY-1656 CLAIM-1374 — Proposed, Open or new; the claims it rests on, the account it uses, the question, and the claim on felt rightness -->
+<!-- inactive-ok-file: CLAIM-1438 CLAIM-1381 THEORY-1656 — Proposed, Open or new; the claims it rests on, the account it uses, the question, and the claim on felt rightness -->
 
 # CLAIM-1399: Optimizing content for a language-model reader is reflexive control of the evaluator from outside
 

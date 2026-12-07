@@ -1,6 +1,6 @@
 ---
 number: 713
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmpyjzi8
 title: 'Moral commitment is an exploitable resource'
@@ -11,7 +11,7 @@ statement: >-
   party, without deception, coercion or any unreasonable choice by the
   party, and an institution can come to run on what it so avoids paying,
   with the burden falling hardest on its most conscientious members
-version: 11
+version: 12
 history:
 - version: 2
   date: '2026-11-16'
@@ -78,6 +78,13 @@ history:
     Explained' (ChatGPT, 2026-11-28) prices the claim's burden by
     stage of correction and adds a depletion hypothesis, filed as
     CLAIM-1558, which rests on this claim. No other change.
+- version: 12
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -135,12 +142,10 @@ summary: >-
   adopting it is the owner's call.
 ---
 <!-- unresolved-ok-file: CLAIM-tmpe5u7i — the continuation filing's entries, folded into this record's at the reconciliation of 2026-11-18 and never merged; named for provenance -->
-<!-- inactive-ok-file: THEORY-1917 — Proposed or Deferred; filed from the exchange "Assess Depp Heard Abuse" or its readings, cited with its standing -->
 <!-- inactive-ok-file: LIT-2692 LIT-2682 LIT-2708 — Deferred; registered unread from the same exchange -->
-<!-- inactive-ok-file: TERM-127 CASE-288 — filed from the continuation of the same exchange on 2026-11-17, Proposed -->
+<!-- inactive-ok-file: TERM-127 — filed from the continuation of the same exchange on 2026-11-17, Proposed -->
 <!-- inactive-ok-file: CLAIM-614 CLAIM-670 — Proposed; the record's nearest entries, cited with their standing -->
-<!-- inactive-ok-file: TERM-123 — Proposed; the record's dependence and exploitation entries, cited with their standing -->
-<!-- inactive-ok-file: CLAIM-1558 CLAIM-1554 — Proposed; filed from the exchange "Hyper Palatable Foods Explained" on 2026-11-28 -->
+<!-- inactive-ok-file: CLAIM-1554 — Proposed; filed from the exchange "Hyper Palatable Foods Explained" on 2026-11-28 -->
 
 # CLAIM-713: Moral commitment is an exploitable resource
 

@@ -35,9 +35,7 @@ summary: >-
   mechanical readings external; it does not ask what would make it the
   system's own. The wording is A's; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CASE-348 CLAIM-928 — new or Proposed; LEAD-140's run and claim, and the run it builds on, cited in the note of 2026-11-22 -->
 <!-- inactive-ok-file: NOTE-1716 THEORY-1637 NOTE-1718 THEORY-1636 — readings filed 2026-11-12, Skimmed and Proposed -->
-<!-- inactive-ok-file: CLAIM-545 — Proposed or new; the record's thesis on governing one's own governability and an entry of 2026-11-05 from the same paste, cited as filed, nothing here rests on their being settled -->
 <!-- inactive-ok-file: THEORY-1731 THEORY-1743 THEORY-1757 THEORY-1776 THEORY-1793 THEORY-1796 — filed from the exchange "luria experiment design", Proposed or Deferred; cited as filed alongside this entry -->
 
 # QUESTION-388: What distinguishes a programmable system from one that governs its own reconfiguration?

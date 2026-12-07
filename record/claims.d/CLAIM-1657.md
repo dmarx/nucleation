@@ -1,6 +1,6 @@
 ---
 number: 1657
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmpwtzvu
 title: 'Substitutive assistance makes weakening the governing capacity pay, without anyone intending it'
@@ -16,7 +16,15 @@ statement: >-
   a premium to substitute that grows with its patience, and a myopic one
   that substitutes for convenience reaps the same gain unsought; none of
   this needs the provider's objective to mention the capacity
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 role: thesis
 warrant: demonstrated
 defeated_if: >-
@@ -58,7 +66,7 @@ summary: >-
   Propose Executive Summaries"); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-1237 CLAIM-1287 — Proposed; the terms claim beside it and the institutional reading it must not be cited for -->
+<!-- inactive-ok-file: CLAIM-1287 — Proposed; the terms claim beside it and the institutional reading it must not be cited for -->
 
 # CLAIM-1657: Substitutive assistance makes weakening the governing capacity pay, without anyone intending it
 

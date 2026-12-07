@@ -49,7 +49,7 @@ summary: >-
   wording is A's (ChatGPT, at A7 of the exchange "Philosophical Discourse
   on Care Transfer"); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: TERM-124 CLAIM-739 — Proposed or Open; the term the claim is stated in, the question it bears on, and a neighbour -->
+<!-- inactive-ok-file: TERM-124 — Proposed or Open; the term the claim is stated in, the question it bears on, and a neighbour -->
 
 # CLAIM-1685: Controlling access to inherited reasons can dominate
 

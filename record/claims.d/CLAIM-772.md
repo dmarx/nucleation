@@ -102,9 +102,7 @@ uses:
 bears_on:
 - QUESTION-006
 ---
-<!-- inactive-ok-file: THEORY-2142 THEORY-2143 — Proposed; cited in the readings of 2026-11-21 -->
-<!-- inactive-ok-file: CLAIM-068 CLAIM-191 CLAIM-181 CLAIM-059 CLAIM-180 THEORY-2044 THEORY-2043 — Proposed; open, cited for what each holds -->
-<!-- inactive-ok-file: CLAIM-779 TERM-132 ARG-124 — Proposed or Deferred; filed in this contribution of 2026-11-20 -->
+<!-- inactive-ok-file: CLAIM-191 CLAIM-181 CLAIM-059 CLAIM-180 THEORY-2043 — Proposed; open, cited for what each holds -->
 
 # CLAIM-772: Forgetting and anchoring are one contraction
 

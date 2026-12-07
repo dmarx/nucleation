@@ -33,7 +33,7 @@ integrates:
 - CASE-187
 - QUESTION-362
 ---
-<!-- inactive-ok-file: CLAIM-355 CLAIM-447 CLAIM-514 CLAIM-519 TERM-086 TERM-118 THEORY-092 — Proposed; components and citations, with their standing -->
+<!-- inactive-ok-file: CLAIM-447 CLAIM-514 CLAIM-519 TERM-086 TERM-118 THEORY-092 — Proposed; components and citations, with their standing -->
 
 # SYNTHESIS-055: Competence fixes a world model, not a mechanism
 

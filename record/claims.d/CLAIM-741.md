@@ -2,7 +2,7 @@
 number: 741
 formerly:
 - CLAIM-tmpol7nz
-status: Proposed
+status: Active
 title: 'Respecting a right is a property of policy'
 statement: >-
   Whether an arrangement respects a right that protects a choice is a
@@ -12,13 +12,26 @@ statement: >-
   histories can reach the same endpoint and differ in whether a power was
   exercised; so an evaluation over endpoints or realized histories cannot
   represent such rights, which constrain policies and transition rules
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-11-18'
   note: >-
     Carries rightful-power after its own line(s) under ADR-085, taking
     part in its argument: bears_on QUESTION-486. No other change.
+- version: 3
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it. The
+    review's note: The second-session recheck has been done (LEAD-252
+    rerun, 2026-11-25). The remaining objection, the outcome-only reading
+    of rights of refusal, is untested and not filed, so nothing on the
+    record argues it. Its ground CASE-283 is Proposed. Needs a LEAD, or a
+    filed counter that is then answered: the outcome-only reading of
+    rights of refusal.
 role: thesis
 warrant: demonstrated
 defeated_if: >-
@@ -68,8 +81,7 @@ summary: >-
   standard over histories; neither can hold a right of this kind. The
   wording is A's; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CASE-283 — filed from the same exchange, Proposed or new -->
-<!-- inactive-ok-file: TERM-124 CLAIM-545 TERM-118 — Proposed; the record's dispositional reading of domination, cited with its standing -->
+<!-- inactive-ok-file: TERM-124 TERM-118 — Proposed; the record's dispositional reading of domination, cited with its standing -->
 
 # CLAIM-741: Respecting a right is a property of policy
 
@@ -168,7 +180,7 @@ it concerns exist, and which they are, is not part of it.
   outcome requirement and fits an acceptance set.
 
 ## Note of 2026-11-25: defeated standing, from the manuscript governance-of-becoming, Article 8
-<!-- inactive-ok-file: CLAIM-723 CLAIM-1155 CLAIM-1184 ARG-228 — Proposed; the held form of the wrong of defeated standing, the objection to it, its reply, and this claim's construction, cited with their standing -->
+<!-- inactive-ok-file: CLAIM-1184 — Proposed; the held form of the wrong of defeated standing, the objection to it, its reply, and this claim's construction, cited with their standing -->
 
 The manuscript's Article 8 (§8.4.4, join J8.1) joins this claim to
 defeated standing, which no entry had done: none of [CLAIM-723](CLAIM-723.md), [CLAIM-1155](CLAIM-1155.md)
@@ -195,7 +207,7 @@ not why it is a wrong. Whether it is one stays with [CLAIM-723](CLAIM-723.md),
 [CLAIM-1155](CLAIM-1155.md) and the owner's ruling on [CLAIM-1184](CLAIM-1184.md). The join has not yet
 been put to an independent reader under [ADR-075](../decisions.d/ADR-075.md).
 
-<!-- inactive-ok-file: CLAIM-745 SYNTHESIS-102 — Proposed; the categorical gate and the account whose Arm B declined its join with this claim, cited as precedent -->
+<!-- inactive-ok-file: SYNTHESIS-102 — Proposed; the categorical gate and the account whose Arm B declined its join with this claim, cited as precedent -->
 
 **Correction of 2026-11-25 (the review of Part III, Part B).** The
 second bullet above is wrong. The review's independent reader of the
@@ -239,7 +251,6 @@ B follows the body.) No change of status. The wording is the assistant's
 (Claude, in this session); adopting it is the owner's call.
 
 ## Note of 2026-11-25: what holds it back
-<!-- inactive-ok-file: CLAIM-735 CLAIM-908 CLAIM-1251 — Proposed or new; entries that use this claim, cited as evidence of reliance -->
 
 A note for the targeted promotion review (write-manuscript step 6a), from
 the same draft.
@@ -273,7 +284,7 @@ Rerun on 2026-11-25 by the assistant, a session other than the filer's, in the r
 
 ## Note of 2026-12-02: the exchange "Branch · Branch · Propose Executive Summaries", A56 §6.2.2, A54 §5.17.4 and §5.11.2
 
-<!-- inactive-ok-file: CLAIM-1653 CLAIM-1656 CLAIM-909 CLAIM-913 CLAIM-743 CLAIM-720 — Proposed or new; the entries filed from the exchange and the matched constructions, cited with their standing -->
+<!-- inactive-ok-file: CLAIM-913 — Proposed or new; the entries filed from the exchange and the matched constructions, cited with their standing -->
 
 A54 §5.17.4 of the exchange (ChatGPT, 2026-11-30 to 2026-12-01), the
 sketch's Section 5, restates this claim's second separation with c, a,

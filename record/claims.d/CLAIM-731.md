@@ -2,7 +2,7 @@
 number: 731
 formerly:
 - CLAIM-tmph28l6
-status: Proposed
+status: Active
 title: 'Friction moves from power to contestation'
 statement: >-
   The cost of imposing a decision and the cost of questioning, suspending or
@@ -10,7 +10,7 @@ statement: >-
   second stays the same or rises, gaining power over those its decisions
   affect with no change in its formal authority: friction moves from the
   exercise of power to its contestation
-version: 5
+version: 7
 history:
 - version: 2
   date: '2026-11-17'
@@ -35,6 +35,23 @@ history:
     Joins the work governance-of-becoming under ADR-104's rule, as
     stated or used in A49 Article 9 abstract (ADR-147). No change
     of title or status.
+- version: 6
+  date: '2026-12-07'
+  note: >-
+    CLAIM-710 moved from rests_on to complements, in the follow-up to the
+    promotion review of 2026-12-07, at the owner's word ("open the
+    follow-up PR as recommended"; the curation entry of 2026-12-07 08:56,
+    section 10): it rests on CLAIM-462 for the separation and treats
+    CLAIM-710 as a neighbour. The premise check found the edge misplaced.
+    No change to the statement.
+- version: 7
+  date: '2026-12-07'
+  note: >-
+    Active at the owner's word ("open the follow-up PR as recommended"),
+    in the follow-up to the promotion review of 2026-12-07 (ADR-tmp0ao99;
+    the curation entry of 2026-12-07 08:56, section 10): the review found
+    nothing against holding it, and the premises that held it are now in
+    force.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -55,11 +72,11 @@ line:
 - dependence-and-domination
 rests_on:
 - CLAIM-462
-- CLAIM-710
 uses:
 - TERM-124
 complements:
 - CLAIM-706
+- CLAIM-710
 summary: >-
   A's, from A23 §2 of the exchange "Assess Depp Heard Abuse" (2026-11-15),
   developing the owner's U11 ([CLAIM-710](CLAIM-710.md)) at the owner's U12
@@ -79,10 +96,8 @@ works:
 - governance-of-becoming
 - organizational-origins-of-misalignment
 ---
-<!-- inactive-ok-file: CLAIM-706 — Proposed or Open; filed from the first share of the same exchange (PR 510) -->
 <!-- inactive-ok-file: CLAIM-710 — Proposed or Open; filed from the first share of the same exchange (PR 510) and reconciled with this filing on 2026-11-18 -->
-<!-- inactive-ok-file: CASE-285 — filed from the exchange "Assess Depp Heard Abuse" on 2026-11-17 -->
-<!-- inactive-ok-file: TERM-124 CLAIM-669 — Proposed; the record's term for domination and a neighbouring claim -->
+<!-- inactive-ok-file: TERM-124 — Proposed; the record's term for domination and a neighbouring claim -->
 
 # CLAIM-731: Friction moves from power to contestation
 
@@ -173,7 +188,6 @@ A parallel in consumer design, not evidence ([LIT-3136](../literature.d/LIT-3136
 
 A52 §6 of the exchange "Explain First Contact RL" (ChatGPT, 2026-11-23), in answer to [QUESTION-520](../questions.d/QUESTION-520.md), reaches this claim from the side of inquiry: "the querying side may also seek to exhaust the respondent's limited time. An audit, appeal, or investigation can impose substantial response costs", and "powerful respondents can make querying prohibitively expensive by withholding evidence, complicating standards, or raising the costs of obtaining meaningful review", so "the allocation of inquiry costs is itself a dimension of power. **Who must spend time to make a demand legible, and who must spend time to answer it, are institutional design choices.**" That is this claim with contestation read as a query and its friction as the cost of asking; A52 adds the direction this claim does not state, that a challenger can also impose costs on an institution. A52 also sorts repeated queries as extractive, productive or transformative of the respondent's resources, a passing taxonomy left here. [TERM-085](../terms.d/TERM-085.md)'s practical contestability is the other held entry it uses. No new entry; no status change.
 
-<!-- inactive-ok-file: CLAIM-1317 CLAIM-1319 — Proposed; filed or cited in the note of 2026-11-24 from the exchange 'Memes, Contracts, and Systemic Normativity', cited with their standing -->
 
 ## Note of 2026-11-24: the exchange 'Memes, Contracts, and Systemic Normativity', A30 and A32, applied to contracts
 

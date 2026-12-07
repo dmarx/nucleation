@@ -25,7 +25,7 @@ summary: >-
   [CLAIM-1384](../claims.d/CLAIM-1384.md), [CLAIM-1392](../claims.d/CLAIM-1392.md) and [CLAIM-1399](../claims.d/CLAIM-1399.md). The wording is the
   assistant's (Claude, in this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: THEORY-1656 CLAIM-1296 CLAIM-1381 CLAIM-1384 CLAIM-1392 CLAIM-1399 — Proposed or new; the accounts the question draws on and its answers -->
+<!-- inactive-ok-file: THEORY-1656 CLAIM-1381 CLAIM-1384 CLAIM-1392 CLAIM-1399 — Proposed or new; the accounts the question draws on and its answers -->
 
 # QUESTION-549: What kind of game is search engine optimization, and has it a stable point, or is its arms race permanent?
 

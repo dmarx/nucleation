@@ -29,7 +29,6 @@ summary: >-
 ---
 <!-- inactive-ok-file: CLAIM-1758 CLAIM-1775 THEORY-2059 THEORY-2318 THEORY-2444 THEORY-2447 THEORY-2452 THEORY-2455 THEORY-2468 — Proposed, Rejected or new; entries this filing cites as open -->
 <!-- inactive-ok-file: THEORY-2034 THEORY-2046 — Proposed; cited in this filing of 2026-11-19 -->
-<!-- inactive-ok-file: CASE-294 CLAIM-576 CLAIM-697 CLAIM-754 CLAIM-756 CLAIM-758 — Proposed; cited in this filing of 2026-11-19 -->
 
 # QUESTION-495: What would make a learning process optimal, when some of the most valuable consequences of learning are changes in what the learner can later learn, ask and afford, which cannot be specified in advance; and when is investing in future learnability better than improving present competence?
 
@@ -110,7 +109,7 @@ collecting more fine-tuning data and growing the model, and list the ideal
 pretraining ratio for a data-limited target as open.
 
 ## Note of 2026-11-19: Kuhn, read
-<!-- inactive-ok-file: THEORY-2094 THEORY-2096 — Proposed or newly filed; cited from the readings of 2026-11-19 -->
+<!-- inactive-ok-file: THEORY-2094 — Proposed or newly filed; cited from the readings of 2026-11-19 -->
 
 A partial historical answer from Kuhn ([THEORY-2094](../theory.d/THEORY-2094.md), and through a
 stand-in [THEORY-2096](../theory.d/THEORY-2096.md)): invest in the paradigm while its tools keep

@@ -1,6 +1,6 @@
 ---
 number: 125
-status: Proposed
+status: Active
 formerly:
 - TERM-tmp91lqy
 title: 'independent execution gate'
@@ -13,7 +13,7 @@ statement: >-
   intervention opportunity (a point at which another party can bring an
   objection that changes the process), and not settled as a sense of
   procedural friction
-version: 11
+version: 12
 history:
 - version: 2
   date: '2026-11-16'
@@ -69,6 +69,13 @@ history:
   date: '2026-11-22'
   note: >-
     A dated note added: Frischmann and Benesch (LIT-3136) registered and read on 2026-11-22 for LEAD-152, NOTE-2359. No change of status or title.
+- version: 12
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 tags:
 - society-and-governance
 - philosophy-of-technology
@@ -92,7 +99,6 @@ summary: >-
   in this session); adopting it is the owner's call.
 
 ---
-<!-- inactive-ok-file: CLAIM-706 — Proposed or Deferred; filed from the exchange "Assess Depp Heard Abuse" or its readings, cited with its standing -->
 <!-- inactive-ok-file: LIT-1609 LIT-2660 — Deferred; Herd and Moynihan, unread -->
 <!-- inactive-ok-file: CLAIM-710 CLAIM-711 — filed from the exchange "Assess Depp Heard Abuse", Proposed -->
 

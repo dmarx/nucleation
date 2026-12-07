@@ -36,7 +36,7 @@ summary: >-
   [CLAIM-059](../claims.d/CLAIM-059.md). Named in [CLAIM-090](../claims.d/CLAIM-090.md) and [CLAIM-068](../claims.d/CLAIM-068.md). Filed by the backlog audit
   of 2026-11-19.
 ---
-<!-- inactive-ok-file: CLAIM-059 CLAIM-068 CLAIM-090 — Proposed; cited in the backlog audit of 2026-11-19 -->
+<!-- inactive-ok-file: CLAIM-059 — Proposed; cited in the backlog audit of 2026-11-19 -->
 
 # LEAD-187: Find or run a transmission chain whose endpoint is compared with a prior measured on its own transmitters before transmission, and chains started from different stances
 

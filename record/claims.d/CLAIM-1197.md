@@ -62,7 +62,7 @@ summary: >-
   later tasks inside them. The wording is the assistant's (Claude, in this
   session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-754 CLAIM-756 CLAIM-1108 TERM-131 — Proposed; cited by the lead run of 2026-11-23 -->
+<!-- inactive-ok-file: CLAIM-1108 TERM-131 — Proposed; cited by the lead run of 2026-11-23 -->
 <!-- inactive-ok-file: CLAIM-1036 CLAIM-1130 ARG-227 — new; filed by the lead run of 2026-11-23 -->
 
 # CLAIM-1197: Four conditions for an optimal learning policy

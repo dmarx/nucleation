@@ -1,6 +1,6 @@
 ---
 number: 1654
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmpus27d
 title: 'A model of the user is not a memory governed with the user'
@@ -14,7 +14,15 @@ statement: >-
   becomes effective, so it can accommodate the user as a source of demand
   while failing the user as a participant with standing over the
   representation
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -49,7 +57,6 @@ summary: >-
   exchange "Branch · Branch · Propose Executive Summaries"); adopting it is
   the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1605 CLAIM-1611 — Proposed; the premise and the neighbours it is set beside -->
 
 # CLAIM-1654: A model of the user is not a memory governed with the user
 

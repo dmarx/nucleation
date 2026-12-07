@@ -1,6 +1,6 @@
 ---
 number: 2056
-status: Proposed
+status: Active
 formerly:
 - THEORY-tmpzauel
 title: 'Meta-learners can memorize, ignoring support data'
@@ -12,7 +12,15 @@ statement: >-
   on new tasks, that standard weight regularization does not prevent this,
   and that penalizing the information held in the meta-parameters not used
   for adaptation does
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 source:
 - LIT-2838
 tags:
@@ -41,7 +49,6 @@ summary: >-
   the authors name this loss of adaptability task-level overfitting. Read
   in its NOTE.
 ---
-<!-- inactive-ok-file: CLAIM-758 — Proposed; cited in this filing of 2026-11-19 -->
 
 # THEORY-2056: Meta-learners can memorize, ignoring support data
 

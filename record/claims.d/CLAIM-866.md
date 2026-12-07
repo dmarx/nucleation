@@ -62,7 +62,7 @@ summary: >-
   session); adopting it is the owner's call.
 ---
 <!-- inactive-ok-file: CLAIM-868 CLAIM-867 CASE-310 — new; filed together for LEAD-038 -->
-<!-- inactive-ok-file: CLAIM-545 THEORY-328 — Proposed; the domination clause this alternative reads into the term, and Pereboom's cases as filed from two surveys -->
+<!-- inactive-ok-file: THEORY-328 — Proposed; the domination clause this alternative reads into the term, and Pereboom's cases as filed from two surveys -->
 
 # CLAIM-866: A kept channel is part of will-organization
 

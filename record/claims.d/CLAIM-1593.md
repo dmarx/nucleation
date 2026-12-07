@@ -1,6 +1,6 @@
 ---
 number: 1593
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmpj75l2
 title: 'Securing reach does not secure what a system can become'
@@ -17,7 +17,15 @@ statement: >-
   others, so a regime can keep or widen a system's reach while narrowing
   what it can become, and governing among regimes has to answer for each
   of these separately rather than for reach alone
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -55,7 +63,7 @@ summary: >-
   ones does not secure. It reads its premises together and adds nothing
   to any of them. Filed for the summary, 2026-11-30.
 ---
-<!-- inactive-ok-file: CLAIM-1350 CLAIM-1432 CLAIM-1356 TERM-185 TERM-189 CLAIM-1416 CLAIM-1370 SYNTHESIS-127 — Proposed; the premises and terms this claim reads together, and the account it fills a gap in -->
+<!-- inactive-ok-file: CLAIM-1416 SYNTHESIS-127 — Proposed; the premises and terms this claim reads together, and the account it fills a gap in -->
 
 # CLAIM-1593: Securing reach does not secure what a system can become
 

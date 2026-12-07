@@ -1,6 +1,6 @@
 ---
 number: 364
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmptg7io
 title: 'Silenced and negotiating processes look alike'
@@ -9,7 +9,7 @@ statement: >-
   same behaviour and supervisory cost as processes that negotiate, so the
   two part only under intervention, when a constituent dissents, or in their
   history
-version: 7
+version: 8
 history:
 - version: 2
   date: '2026-10-22'
@@ -55,6 +55,15 @@ history:
     A dated note: A20 §§1-2 of the exchange 'Hyper Palatable Foods
     Explained' (ChatGPT, 2026-11-28) gives the counter a mechanism by
     which silencing is learned and self-maintaining. No other change.
+- version: 8
+  date: '2026-12-07'
+  note: >-
+    Active at the owner's word ("open the follow-up PR as recommended"),
+    in the follow-up to the promotion review of 2026-12-07 (ADR-tmp0ao99;
+    the curation entry of 2026-12-07 08:56, section 10). A counter the
+    record holds, an unanswered undercut of ARG-030 that CLAIM-1270 and
+    CLAIM-1248 rely on; the comparison is carried by LEAD-332. The premise
+    check found nothing else on the record against holding it.
 role: counter
 warrant: interpretive
 defeated_if: >-
@@ -93,11 +102,10 @@ complements:
 - CLAIM-451
 - CLAIM-553
 ---
-<!-- inactive-ok-file: CLAIM-545 — Proposed, Deferred, Unavailable or new; cited from the exchange "Organizational Nucleation and SLT" of 2026-11-04 as open -->
-<!-- inactive-ok-file: THEORY-040 THEORY-142 CLAIM-162 CLAIM-362 CLAIM-358 — Proposed; the objection's grounds and the claims it bears on, open -->
+<!-- inactive-ok-file: THEORY-040 CLAIM-162 — Proposed; the objection's grounds and the claims it bears on, open -->
 <!-- inactive-ok-file: CLAIM-016 — Deferred; the set-aside claim whose manipulation defeater this repeats -->
 <!-- inactive-ok-file: ARG-030 — Proposed; the argument this claim's support verdict moved to, which it undercuts -->
-<!-- inactive-ok-file: CLAIM-1559 CLAIM-1564 CLAIM-1557 — Proposed or Open; filed from the exchange "Hyper Palatable Foods Explained" on 2026-11-28 -->
+<!-- inactive-ok-file: CLAIM-1564 — Proposed or Open; filed from the exchange "Hyper Palatable Foods Explained" on 2026-11-28 -->
 
 # CLAIM-364: Silenced and negotiating processes look alike
 

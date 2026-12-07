@@ -39,7 +39,7 @@ summary: >-
 ---
 
 <!-- inactive-ok-file: CLAIM-1821 — Proposed; the regulatory-burden claim A21 §5 sets beside this one -->
-<!-- inactive-ok-file: CLAIM-1625 CLAIM-1703 — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- inactive-ok-file: CLAIM-1703 — Proposed, Rejected or new; entries this filing cites as open -->
 
 # CLAIM-1747: An assistant that makes inquiry cheap removes a natural limit on exploration, so successful assistance can create a new problem of governing inquiry
 

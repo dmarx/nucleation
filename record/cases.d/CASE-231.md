@@ -1,6 +1,6 @@
 ---
 number: 231
-status: Proposed
+status: Active
 formerly:
 - CASE-tmpyzdwh
 title: 'Two viable regimes with an absorbing failure'
@@ -9,7 +9,16 @@ statement: >-
   into an absorbing state: conditioned on survival the chain settles within
   a few time units to (0.5025, 0.4975) and stays there, while survival
   decays as e^(−0.00995t), a mean lifetime of 100.5
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    13". It is a premise of entries a manuscript's argument works in, and
+    the review of the premises found nothing on the record against holding
+    it.
 standing: stipulated
 kind: construction
 tags:
@@ -28,11 +37,10 @@ summary: >-
   through "metastability, ergodicity, stationarity, absorbing states". A
   three-state Markov chain whose two viable regimes mix fast and leak
   slowly into an absorbing failure. The reader reran every number; A's
-  survival chart has two last-digit slips. Proposed: the construction is
-  exact, but what it is used to show is A's reading. The wording is A's;
-  adopting it is the owner's call.
+  survival chart has two last-digit slips. The construction is
+  exact; what it is used to show is A's reading, in A's wording, held
+  since the promotion review of 2026-12-07.
 ---
-<!-- inactive-ok-file: CLAIM-612 — filed from the same exchange, Proposed -->
 
 # CASE-231: Two viable regimes with an absorbing failure
 

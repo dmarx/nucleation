@@ -1,6 +1,6 @@
 ---
 number: 662
-status: Proposed
+status: Active
 formerly:
 - THEORY-tmpx1so9
 promote_when: >-
@@ -20,7 +20,15 @@ statement: >-
   because its cause is internal and not given to introspection, a felt
   discrepancy is attributed to the most salient external source, as
   familiarity, liking or a sense of error
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". It is a premise of entries a manuscript's argument works in, and
+    the review found nothing on the record against holding it.
 tags:
 - emotion-and-affect
 - cognition
@@ -141,6 +149,5 @@ paper does not cite it.
 
 ## Note of 2026-11-27: applied to insight
 
-<!-- inactive-ok-block: CLAIM-1374 — new; the claim that applies this account -->
 
 At the owner's "double click on the felt quality of insight", [CLAIM-1374](../claims.d/CLAIM-1374.md) applies this account to the aha. Insight is a sudden rise in inferred precision, credited to the idea in view as its truth, and so it is a valid cue only when the rise comes from the idea's fit. A use of this account, not new evidence for it; no change to its status.

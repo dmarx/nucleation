@@ -1,6 +1,6 @@
 ---
 number: 139
-status: Proposed
+status: Active
 formerly:
 - THEORY-tmpe1ql0
 promote_when: >-
@@ -19,7 +19,7 @@ statement: >-
   the conditions for being fit to be held responsible: a significant choice,
   the capacity to judge its options normatively, and control over acting on
   that judgment
-version: 4
+version: 5
 history:
 - version: 2
   date: '2026-10-05'
@@ -43,6 +43,13 @@ history:
     bears on the second half once. Not split, since CLAIM-271 and
     CLAIM-432 use the thesis and not only that Pettit argues it. The
     claim is unchanged.
+- version: 5
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". It is a premise of entries a manuscript's argument works in, and
+    the review found nothing on the record against holding it.
 tags:
 - social-ontology
 - agency

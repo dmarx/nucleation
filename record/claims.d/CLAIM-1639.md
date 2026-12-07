@@ -1,6 +1,6 @@
 ---
 number: 1639
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmpjdp78
 title: 'A memory schema can be operationally adequate and developmentally inadequate'
@@ -12,7 +12,7 @@ statement: >-
   its use, so a schema efficient for the uses its designers anticipated is
   not thereby the better schema for its user, and present adequacy does
   not rank schemas
-version: 3
+version: 4
 history:
 - version: 2
   date: '2026-12-04'
@@ -28,6 +28,13 @@ history:
     Flagged at the owner's direction of 2026-12-05 (ADR-171):
     novelty-unchecked: proposed for publication, and no one has
     checked whether others have written it. No other change.
+- version: 4
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 role: thesis
 warrant: demonstrated
 defeated_if: >-
@@ -73,7 +80,6 @@ summary: >-
   Branch · Propose Executive Summaries"); the construction is the
   assistant's (Claude, in this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-754 CLAIM-758 CLAIM-1611 — Proposed; the frontiers it instances, the learner-side neighbour, and the thesis and route it bears on -->
 
 # CLAIM-1639: A memory schema can be operationally adequate and developmentally inadequate
 

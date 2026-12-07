@@ -103,7 +103,7 @@ draws_on:
 ---
 <!-- inactive-ok-file: CLAIM-553 — Proposed; cited in the note of 2026-11-07 -->
 <!-- inactive-ok-file: CLAIM-620 — filed from the same exchange, Proposed -->
-<!-- inactive-ok-file: THEORY-841 THEORY-857 — Proposed; Hayek's argument and James et al.'s bidirectionality, cited as readings that bear on the term, nothing rests on them -->
+<!-- inactive-ok-file: THEORY-841 — Proposed; Hayek's argument and James et al.'s bidirectionality, cited as readings that bear on the term, nothing rests on them -->
 <!-- inactive-ok-file: LIT-1321 LIT-1328 — Unavailable; Scott and Lan, named as works the term's sources lean on that no lawful copy reached -->
 
 # TERM-064: legibility
@@ -340,7 +340,6 @@ Two qualifications go beyond what the term says. First, the observer's errors al
 
 ## Note of 2026-11-24: the exchange 'Memes, Contracts, and Systemic Normativity', U27 and A42
 
-<!-- inactive-ok-file: CLAIM-1251 CLAIM-1296 CLAIM-1268 CLAIM-1225 — Proposed; filed from U27 and A42 of the exchange 'Memes, Contracts, and Systemic Normativity' -->
 
 The owner's U27 asks the record to account for "the vulnerability of
 legibility as a control surface for imposing coercive domination"

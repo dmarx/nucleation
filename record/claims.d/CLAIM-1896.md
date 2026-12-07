@@ -56,7 +56,7 @@ summary: >-
   (DISTINCTION-025, CLAIM-1939), and CLAIM-437 stands as it is.
 ---
 
-<!-- inactive-ok-file: CLAIM-437 CLAIM-447 CLAIM-1518 CLAIM-1288 CLAIM-484 CLAIM-655 — Proposed; the claims this one rests on or sits beside -->
+<!-- inactive-ok-file: CLAIM-437 CLAIM-447 CLAIM-1518 — Proposed; the claims this one rests on or sits beside -->
 
 # CLAIM-1896: An environment of immediately available options short-circuits an endorsed pursuit
 

@@ -1,6 +1,6 @@
 ---
 number: 1619
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmp3m05m
 title: 'A service can become more legible while becoming less correctable'
@@ -13,7 +13,15 @@ statement: >-
   budget and shrinks as the acting budget grows; so an organization whose
   observing budget rises while its acting budget falls becomes more legible
   and less correctable at once, and the first is no evidence of the second
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 role: thesis
 warrant: demonstrated
 defeated_if: >-

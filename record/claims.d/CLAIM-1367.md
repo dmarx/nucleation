@@ -60,7 +60,7 @@ summary: >-
 ---
 
 <!-- inactive-ok-file: CLAIM-1928 CLAIM-1902 CLAIM-1885 — new; CLAIM-1525 — Proposed, the entry A cites -->
-<!-- inactive-ok-file: CLAIM-1287 THEORY-150 THEORY-470 THEORY-1701 CLAIM-1399 DISTINCTION-002 — Proposed, Open or new; the claims and accounts it uses, the question, and the claims beside it -->
+<!-- inactive-ok-file: CLAIM-1287 THEORY-1701 CLAIM-1399 DISTINCTION-002 — Proposed, Open or new; the claims and accounts it uses, the question, and the claims beside it -->
 
 # CLAIM-1367: Enshittification of search is the engine optimizing its own ranking against its users
 

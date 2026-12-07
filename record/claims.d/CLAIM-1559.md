@@ -1,10 +1,18 @@
 ---
 number: 1559
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmpcf3pz
 title: 'Affective consequences of speaking can change what a whole knows with no member changing a belief'
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -67,7 +75,7 @@ summary: >-
   (ChatGPT, in the exchange "Hyper Palatable Foods Explained"); adopting
   it is the owner's call.
 ---
-<!-- inactive-ok-file: THEORY-1808 LIT-3348 LIT-3342 LIT-3331 LIT-3344 LIT-3349 CLAIM-1561 CLAIM-1556 CLAIM-1564 CLAIM-1568 CASE-437 — Proposed or Deferred; held readings and claims, works registered in this filing, and entries filed from the same exchange -->
+<!-- inactive-ok-file: LIT-3348 LIT-3342 LIT-3331 LIT-3344 LIT-3349 CLAIM-1556 CLAIM-1564 CLAIM-1568 CASE-437 — Proposed or Deferred; held readings and claims, works registered in this filing, and entries filed from the same exchange -->
 
 # CLAIM-1559: Affective consequences of speaking can change what a whole knows with no member changing a belief
 

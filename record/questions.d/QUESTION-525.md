@@ -33,7 +33,7 @@ summary: >-
   protecting every existing business." The wording is A's (ChatGPT, in
   the exchange of 2026-11-22); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1201 LIT-1219 — Proposed or Unavailable; cited in this filing of 2026-11-22 -->
+<!-- inactive-ok-file: LIT-1219 — Proposed or Unavailable; cited in this filing of 2026-11-22 -->
 
 # QUESTION-525: Can a regulation work in an industrial ecosystem as a stabilizing mechanism does in coexistence theory, so that a capability reduced to rarity recovers when demand for it returns without continuing support, and what separates that from regulation that holds visible diversity in place or that protects incumbent firms?
 
@@ -74,7 +74,6 @@ states such a model.
 
 ## Note of 2026-11-23: the manuscript governance-of-possibility
 
-<!-- inactive-ok-block: CLAIM-1198 — Proposed; the work and the claim -->
 Restatement and a partial answer. A48 §12 of the owner's manuscript (ADR-
 tmpsfjxu) restates this question's contrast of mechanism against
 compensation, and answers part of it: conserve a capability and its

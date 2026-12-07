@@ -53,7 +53,7 @@ summary: >-
   not U4 itself. The claim is the owner's; the filing's wording.
 ---
 
-<!-- inactive-ok-file: DISTINCTION-009 TERM-200 TERM-202 CLAIM-1540 — filed from the same exchange, Proposed, Open or Deferred -->
+<!-- inactive-ok-file: DISTINCTION-009 TERM-200 — filed from the same exchange, Proposed, Open or Deferred -->
 <!-- inactive-ok-file: CLAIM-1304 — Proposed, Deferred or Skimmed; the held entries it names -->
 
 # CLAIM-1532: Curation is a consumption that drives further consumption of a selection of what is available, and the producer's filtering is quality assurance

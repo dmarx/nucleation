@@ -1,6 +1,6 @@
 ---
 number: 78
-status: Proposed
+status: Current
 formerly:
 - SYNTHESIS-tmpdtd6m
 title: 'Nothing simple identifies a productive nucleus'
@@ -10,7 +10,15 @@ statement: >-
   assemblies can agree in both arms of the nucleus intervention and differ
   in the downstream rate, and productive sets need not be closed upward
   because two productive nuclei can combine into a trap
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Current in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 defeated_if: >-
   A component misstated or misattributed here; an in-force component of
   the nucleus part of the formal-apparatus line left out without a reason

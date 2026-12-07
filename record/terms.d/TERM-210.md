@@ -1,6 +1,6 @@
 ---
 number: 210
-status: Proposed
+status: Active
 formerly:
 - TERM-tmpsh18v
 title: 'relational normative standing'
@@ -12,7 +12,15 @@ statement: >-
   a relationship; distinct from moral standing, which it presupposes no
   change in, and from operational standing, which can grow or shrink
   without it
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 complements:
 - TERM-083
 - TERM-174
@@ -33,7 +41,6 @@ summary: >-
   apart. The wording is A's (ChatGPT, at A37 and A39 of the exchange
   "Propose Executive Summaries"); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: TERM-083 TERM-174 THEORY-1984 — Proposed; the neighbouring senses of standing, a reading of directed legal relations, and the held claim on reliance -->
 
 # TERM-210: relational normative standing
 

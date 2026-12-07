@@ -1,6 +1,6 @@
 ---
 number: 621
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmpnza8k
 title: 'An expression can outlive agreement on its concept'
@@ -10,7 +10,7 @@ statement: >-
   it describes, can keep it in circulation, so symbolic stability can
   persist while conceptual stability fails, and a durable dispute over a
   term shows a durable relation among its uses, not one concept
-version: 4
+version: 5
 history:
 - version: 2
   date: '2026-11-10'
@@ -36,6 +36,13 @@ history:
     Joins the work governance-of-becoming under ADR-104's rule, as
     stated or used in A49 Article 7 abstract, §7 (ADR-147). No
     change of title or status.
+- version: 5
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -79,7 +86,6 @@ summary: >-
   adopting it is the owner's call.
 ---
 <!-- inactive-ok-file: CASE-222 — filed from the same exchange, Proposed -->
-<!-- inactive-ok-file: TERM-098 — Proposed; the term the claim is stated in, cited as open -->
 
 # CLAIM-621: An expression can outlive agreement on its concept
 

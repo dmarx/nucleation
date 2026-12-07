@@ -24,7 +24,6 @@ summary: >-
   assistant's (Claude, in this session); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-1031 CLAIM-1032 CLAIM-1012 CLAIM-1087 — Proposed; the thesis, the formulation and the analysis this question is left open by -->
 
 # QUESTION-524: What are the query side's payoff and the equilibrium concept of a query–target game in its diagnostic and developmental forms, where the two sides are not opponents, and in coevolving dynamics where neither side's update is a best response?
 

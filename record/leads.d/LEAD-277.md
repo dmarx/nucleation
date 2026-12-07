@@ -33,7 +33,6 @@ summary: >-
   the assistant's (Claude, in this session); adopting it is the owner's
   call.
 ---
-<!-- inactive-ok-file: CLAIM-1245 CLAIM-1284 CLAIM-1318 CASE-422 ARG-256 — Proposed or new; the entries this lead advances or checks -->
 
 # LEAD-277: Read the historiography and the quantitative work on the persistence of race-based power after American abolition, to check the owner's case and to find comparisons that separate maintenance by reliance from maintenance by sanction
 

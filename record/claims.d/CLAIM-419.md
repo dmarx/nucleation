@@ -306,7 +306,7 @@ The census reaches only decisions, so it does not touch this claim's caveat, tha
 
 ## Note of 2026-11-26: the exchange "Alignment consequences brainstorm" (ChatGPT, U7–A13, U8–A15)
 
-<!-- inactive-ok-file: CLAIM-1453 CLAIM-1429 CLAIM-1252 — new or Proposed; the claims of 2026-11-26 that apply this one, and the claim whose term A15 uses -->
+<!-- inactive-ok-file: CLAIM-1453 — new or Proposed; the claims of 2026-11-26 that apply this one, and the claim whose term A15 uses -->
 
 Support for an application, from two turns.
 
@@ -332,7 +332,7 @@ agnotology" ([CLAIM-1453](CLAIM-1453.md); the term is [CLAIM-1252](CLAIM-1252.md
 [CLAIM-1429](CLAIM-1429.md) holds A13's reading.
 
 ## Note of 2026-11-26: the exchange "Alignment consequences brainstorm" (ChatGPT, U14–A25), `corroborates` read as a new consequentiality
-<!-- inactive-ok-file: CLAIM-1451 ARG-268 — Proposed; filed from the same exchange on 2026-11-26 -->
+<!-- inactive-ok-file: ARG-268 — Proposed; filed from the same exchange on 2026-11-26 -->
 
 A25 §3 cites this claim correctly: the record "originally could not adequately distinguish corroboration from inferential dependence. A relation fixer consequently introduced a dependency that nobody had asserted", and [ADR-044](../decisions.d/ADR-044.md) added `corroborates`. A reads the amendment as more than descriptive accuracy: "The organization developed a new distinction in how changes to evidence ought to become consequential to future inquiry." [CLAIM-1451](CLAIM-1451.md) states that as a claim about the grammar, and [ARG-268](../arguments.d/ARG-268.md) finds that this claim's instance shows a distinction made expressible, which is what this claim is about, while [ADR-069](../decisions.d/ADR-069.md) shows an expressible distinction made to produce findings, which this claim does not cover. The two are kinds of amendment this claim's census (note of 2026-11-20) does not separate: a revision that widens what can be written, and one that changes what the checks do with what could already be written. The note is the assistant's (Claude, in this session). No status change.
 

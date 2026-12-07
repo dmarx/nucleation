@@ -32,7 +32,7 @@ summary: >-
   indispensable effort into a claim on the conditions it works under. The
   wording is A's; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-707 CLAIM-713 — Proposed or Open; filed from the first share of the same exchange (PR 510) and reconciled with this filing on 2026-11-18 -->
+<!-- inactive-ok-file: CLAIM-707 — Proposed or Open; filed from the first share of the same exchange (PR 510) and reconciled with this filing on 2026-11-18 -->
 <!-- inactive-ok-file: CLAIM-624 THEORY-1371 — Proposed; the record's nearest entries, cited with their standing -->
 
 # QUESTION-487: What lets those who act for an organization hold the principals who direct them accountable for the conditions under which they are required to act, and does any principal–agent account carry accountability in that reverse direction?
@@ -81,7 +81,7 @@ agents can make the principal answer for the conditions. The first filing
 mapped A17's inverse principal-agent question to [QUESTION-461](QUESTION-461.md).
 
 ## Note of 2026-11-17: Tronto, Santoni de Sio and Elish read: a democratic answer in kind, a pair of duties, and certification
-<!-- inactive-ok-file: THEORY-1921 THEORY-1993 THEORY-1939 THEORY-1928 — new; the readings filed on 2026-11-18 -->
+<!-- inactive-ok-file: THEORY-1921 THEORY-1993 THEORY-1939 — new; the readings filed on 2026-11-18 -->
 
 Tronto 2018 and 2014, read ([NOTE-2010](../notes.d/NOTE-2010.md), [THEORY-1921](../theory.d/THEORY-1921.md); [NOTE-2049](../notes.d/NOTE-2049.md), [THEORY-1993](../theory.d/THEORY-1993.md); bears_on). A democratic answer in kind: democracy as "the allocation of caring responsibilities in a political community and the method of giving equal voice to all members of the community in making these allocations" (2014), and in reallocating them "everyone's voice must be heard" (2018, p. 14). It is a political route for those who bear responsibilities to shape them, not a principal–agent mechanism.
 

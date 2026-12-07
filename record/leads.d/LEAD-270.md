@@ -40,7 +40,6 @@ summary: >-
   §4.8.1, copied in as fixed. The wording is the assistant's (Claude, in
   this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CASE-382 CLAIM-358 CLAIM-981 — Proposed; cited in prose with their standing, whatever it is -->
 
 # LEAD-270: Price the recurrence of learned accommodation: two populations meeting one recurring conflict, one settling it locally and one escalating every instance at the per-encounter price already fitted, with the break-even counted against the cost of forming the relation and a population whose conflict admits no stable accommodation as the control
 

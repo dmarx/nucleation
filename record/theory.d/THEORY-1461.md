@@ -69,7 +69,7 @@ summary: >-
 bears_on:
 - QUESTION-406
 ---
-<!-- inactive-ok-file: THEORY-919 THEORY-885 — Proposed; cited from the reading of Kline and Moretti (2014) as open -->
+<!-- inactive-ok-file: THEORY-919 — Proposed; cited from the reading of Kline and Moretti (2014) as open -->
 
 # THEORY-1461: TVA manufacturing gain was slow convergence
 

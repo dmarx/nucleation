@@ -53,7 +53,7 @@ summary: >-
   assistant's (Claude, in this session), and adopting them is the owner's
   call.
 ---
-<!-- inactive-ok-file: CLAIM-1422 CLAIM-1362 CLAIM-768 CASE-307 — Proposed; the hypothesis tested, the caution it must control for and the entries it is read against, cited on 2026-11-26 -->
+<!-- inactive-ok-file: CLAIM-1422 CLAIM-1362 CLAIM-768 — Proposed; the hypothesis tested, the caution it must control for and the entries it is read against, cited on 2026-11-26 -->
 
 # LEAD-284: Map the record's claims in a stability-generativity phase space, prose stability against new structure formed around each claim, at matched age, and test whether the regimes the map shows are distinguishable and stable under reasonable choices of measure
 

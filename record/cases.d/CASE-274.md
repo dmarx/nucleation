@@ -50,7 +50,7 @@ summary: >-
   hologram, test-time compute and RL into one experiment. Not run.
   Proposed because the design is A's; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CASE-271 CLAIM-697 CLAIM-698 THEORY-1888 THEORY-1870 — Proposed or new; the construction and claims the design tests, and the erasure bound it uses -->
+<!-- inactive-ok-file: CASE-271 CLAIM-698 THEORY-1888 THEORY-1870 — Proposed or new; the construction and claims the design tests, and the erasure bound it uses -->
 
 # CASE-274: Forgetting of synthetic facts in transformers
 

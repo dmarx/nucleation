@@ -140,7 +140,6 @@ there is experience.
 names the modeled sense in its body. Adding an eighth sense is a new version
 of this term by its own rule. It is flagged here and not done.
 
-<!-- inactive-ok-file: CLAIM-355 THEORY-064 THEORY-691 — Proposed; filed or read from the exchange of 2026-10-17 and cited in the note of 2026-10-18 as open -->
 
 ## Note of 2026-10-22: the senses as perspectives
 

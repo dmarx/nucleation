@@ -38,7 +38,7 @@ summary: >-
   make [CLAIM-553](../claims.d/CLAIM-553.md)'s factors measurable. Named in [CASE-290](../cases.d/CASE-290.md). Filed by the
   backlog audit of 2026-11-19.
 ---
-<!-- inactive-ok-file: CASE-290 CLAIM-553 — Proposed; cited in the backlog audit of 2026-11-19 -->
+<!-- inactive-ok-file: CLAIM-553 — Proposed; cited in the backlog audit of 2026-11-19 -->
 
 # LEAD-022: Run the study of a fall in complaints: with working conditions fixed, measure separately whether members find them acceptable, see the discrepancy, are motivated and are able to voice it
 

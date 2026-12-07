@@ -1,6 +1,6 @@
 ---
 number: 1267
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmpe6yfm
 title: 'Pathological regimes need no moral duties'
@@ -9,7 +9,15 @@ statement: >-
   enter a pathological regime of incompatible behaviour, one that takes
   intervention and a reorganization of their commitments to resolve its
   systemic frustration
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -49,7 +57,7 @@ summary: >-
   resolve systemic frustration." The first part is [CLAIM-1293](CLAIM-1293.md). A16 §7
   and §16 develop it. Filed in the owner's voice.
 ---
-<!-- inactive-ok-file: CASE-427 CLAIM-1345 — Proposed; cited as filed or held beside this entry, whatever its standing -->
+<!-- inactive-ok-file: CASE-427 — Proposed; cited as filed or held beside this entry, whatever its standing -->
 
 # CLAIM-1267: Pathological regimes need no moral duties
 

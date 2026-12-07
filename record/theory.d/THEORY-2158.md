@@ -1,6 +1,6 @@
 ---
 number: 2158
-status: Proposed
+status: Active
 formerly:
 - THEORY-tmpr5fuq
 promote_when: >-
@@ -21,7 +21,15 @@ statement: >-
   the system has fading memory and its variables are linearly independent,
   so that such systems differ in how they divide a fixed capacity between
   memory and nonlinear computation, not in its total
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". It is a premise of entries a manuscript's argument works in, and
+    the review found nothing on the record against holding it.
 tags:
 - complex-systems
 - information-theory
@@ -40,7 +48,7 @@ summary: >-
   ([ARG-146](../arguments.d/ARG-146.md)). Its edge is the undriven system's stability edge, and its
   sweep is input scaling. Proposed until the theorems are confirmed.
 ---
-<!-- inactive-ok-file: CLAIM-809 CLAIM-814 ARG-128 ARG-146 — Proposed; the claims that use this reading, and the arguments of 2026-11-21 -->
+<!-- inactive-ok-file: ARG-128 ARG-146 — Proposed; the claims that use this reading, and the arguments of 2026-11-21 -->
 
 # THEORY-2158: Reservoir capacity sums to at most N
 

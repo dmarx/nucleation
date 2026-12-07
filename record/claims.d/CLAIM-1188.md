@@ -1,6 +1,6 @@
 ---
 number: 1188
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmpx030o
 title: 'Governance as co-developing inquiry and response'
@@ -10,7 +10,15 @@ statement: >-
   organize, realize and maintain, so adaptive governance is the viable
   co-development of inquiry and response capacities, without the evaluation
   that joins them becoming self-confirming
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    seven". It was held only by premises the review has since promoted,
+    and the review found nothing on the record against holding it.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -45,7 +53,6 @@ summary: >-
   the exchange "Explain First Contact RL"); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-1003 CLAIM-1053 CLAIM-1070 CLAIM-1173 — Proposed; the claims this rests on and the theses it revises -->
 
 # CLAIM-1188: Governance as co-developing inquiry and response
 

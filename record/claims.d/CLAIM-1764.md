@@ -37,7 +37,7 @@ summary: >-
   factorization's components. The doubling time was recomputed by the
   assistant. The wording is A's; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CASE-348 THEORY-2421 THEORY-2458 — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- inactive-ok-file: THEORY-2421 THEORY-2458 — Proposed, Rejected or new; entries this filing cites as open -->
 
 # CLAIM-1764: A community's generational development can be measured by how fast the least cost of a fixed target falls, kept apart from capability expansion and developmental acceleration
 

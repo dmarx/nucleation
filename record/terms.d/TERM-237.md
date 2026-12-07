@@ -31,7 +31,7 @@ summary: >-
   autonomy, intention and sovereignty. The wording is A's; adopting it is
   the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-545 CLAIM-1726 CLAIM-1804 THEORY-2422 — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- inactive-ok-file: CLAIM-1726 CLAIM-1804 THEORY-2422 — Proposed, Rejected or new; entries this filing cites as open -->
 
 # TERM-237: attentional autonomy
 

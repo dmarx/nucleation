@@ -1,6 +1,6 @@
 ---
 number: 1275
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmpgvsgg
 title: 'Seed, organization and perspective persist apart'
@@ -9,7 +9,15 @@ statement: >-
   organizations by enabling relations and processes that would otherwise be
   less realizable, and the persistence of the seed, of the organization it
   nucleates and of the perspective it carries are distinct phenomena
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -64,7 +72,7 @@ summary: >-
   Systemic Normativity'); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: ARG-248 CLAIM-621 CLAIM-1218 TERM-098 TERM-172 — Proposed, Deferred or Rejected; entries filed from the exchange 'Memes, Contracts, and Systemic Normativity' and held entries it is read against, cited whatever their standing -->
+<!-- inactive-ok-file: ARG-248 — Proposed, Deferred or Rejected; entries filed from the exchange 'Memes, Contracts, and Systemic Normativity' and held entries it is read against, cited whatever their standing -->
 
 # CLAIM-1275: Seed, organization and perspective persist apart
 

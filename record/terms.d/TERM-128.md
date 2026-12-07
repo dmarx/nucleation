@@ -2,7 +2,7 @@
 number: 128
 formerly:
 - TERM-tmphum9r
-status: Proposed
+status: Active
 title: 'normative governability'
 statement: >-
   normative governability, of an organized agent or relationship: its
@@ -10,7 +10,15 @@ statement: >-
   justified normative considerations, including considerations that require
   revising its own governing mechanisms; relational, and not corrigibility,
   compliance or obedience to challengers
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 tags:
 - self-governance
 - ethics
@@ -33,8 +41,7 @@ summary: >-
   Ravizza's ([THEORY-121](../theory.d/THEORY-121.md)); A108 §2 keeps them apart itself. The wording of
   the definition is A's; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-714 CLAIM-719 CLAIM-742 — filed from the exchange "Assess Depp Heard Abuse" (2026-11-17), new and Proposed -->
-<!-- inactive-ok-file: ARG-058 CLAIM-511 CLAIM-545 THEORY-122 — Proposed; the record's nearest entries, cited with their standing -->
+<!-- inactive-ok-file: ARG-058 CLAIM-511 THEORY-122 — Proposed; the record's nearest entries, cited with their standing -->
 
 # TERM-128: normative governability
 

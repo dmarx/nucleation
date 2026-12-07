@@ -79,7 +79,7 @@ corroborates:
 <!-- inactive-ok-file: ARG-005 CLAIM-162 CLAIM-169 — Proposed; open, and cited as open: the claim, argument or reading is under test, not settled -->
 <!-- inactive-ok-file: LIT-591 — Unavailable; IFS, named as the contrast with ACT's self as context, not leaned on -->
 <!-- inactive-ok-file: LIT-906 — Unavailable, unread beyond abstract summaries; the direct evidence, cited as the weakest footing and as the fork the claim turns on -->
-<!-- inactive-ok-file: THEORY-044 THEORY-051 THEORY-064 THEORY-067 — Proposed; the readings this conjecture sets its mechanism beside, with their weak standing stated -->
+<!-- inactive-ok-file: THEORY-044 THEORY-051 THEORY-067 — Proposed; the readings this conjecture sets its mechanism beside, with their weak standing stated -->
 <!-- inactive-ok-file: THEORY-2241 ARG-206 — new on 2026-11-22; the LEAD-078 reading of Ge et al. and the judgement that it does not show this claim's route -->
 
 # CLAIM-156: Mindfulness changes which interests may act

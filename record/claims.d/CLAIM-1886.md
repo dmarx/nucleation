@@ -55,7 +55,6 @@ summary: >-
   Advertising Ecosystem"); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-1670 CLAIM-1699 CLAIM-656 CLAIM-1528 — Proposed; the mechanism this rests on, the entry A cited for it, and the neighbours -->
 
 # CLAIM-1886: Maintenance is illegible to allocation that tracks the consumption of its outputs
 

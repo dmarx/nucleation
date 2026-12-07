@@ -1,6 +1,6 @@
 ---
 number: 787
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmpspx4i
 title: 'First Contact''s failure is a choice of level'
@@ -12,7 +12,15 @@ statement: >-
   horizon it is taken at, and the horizon the method needs is the level of a
   rate hierarchy at which the user's goals live; the task knowledge it
   assumes away is knowledge of that level
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -51,7 +59,6 @@ summary: >-
   The assistant's (Claude, in this session); adopting it is the owner's
   call.
 ---
-<!-- inactive-ok-file: CLAIM-788 TERM-133 — Proposed or Open; the claims and term this joins -->
 
 # CLAIM-787: First Contact's failure is a choice of level
 

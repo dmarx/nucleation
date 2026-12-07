@@ -1,6 +1,6 @@
 ---
 number: 1217
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmp1fj5p
 title: 'Reliance account clarifies morality'
@@ -8,7 +8,15 @@ statement: >-
   The account of implicit contracts, norm formation and stabilization
   through reliance, and exploitation as the asymmetric use of reliance
   significantly clarifies the relationship between morality and cooperation
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -45,7 +53,7 @@ summary: >-
   the assistant's check of one step of that development is [ARG-252](../arguments.d/ARG-252.md).
 ---
 
-<!-- inactive-ok-file: CLAIM-1316 ARG-252 THEORY-468 THEORY-2109 THEORY-2110 CLAIM-1209 CLAIM-1309 CLAIM-1284 — Proposed; A's development and the assistant's check, the readings on morality and cooperation, and the claims filed with this from U16–U17 -->
+<!-- inactive-ok-file: ARG-252 THEORY-468 CLAIM-1209 CLAIM-1309 — Proposed; A's development and the assistant's check, the readings on morality and cooperation, and the claims filed with this from U16–U17 -->
 
 # CLAIM-1217: Reliance account clarifies morality
 

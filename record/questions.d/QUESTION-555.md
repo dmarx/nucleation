@@ -3,8 +3,20 @@ number: 555
 status: Open
 formerly:
 - QUESTION-tmproep1
-title: 'Is the production–consumption relation a manifestation of the question–answer game, or a member of a wider family of coupled, resource-bounded processes?'
-version: 1
+title: 'Is the production–consumption relation a manifestation of the question–answer game, a member of a wider family of reciprocal specification–realization processes, or related to it only by composition?'
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Narrowed under ADR-049, at the owner's word ("split 555 and 268, leave
+    550 open"), in the follow-up to the promotion review of 2026-12-07.
+    Whether the question–answer analysis applies to production–consumption
+    at all is QUESTION-tmp2yvyr, Answered by CLAIM-1520. This question
+    keeps which relation holds, with composition (CLAIM-1529) named as the
+    third answer. Old title: Is the production–consumption relation a
+    manifestation of the question–answer game, or a member of a wider
+    family of coupled, resource-bounded processes?
 tags:
 - economics
 - game-theory
@@ -28,10 +40,9 @@ summary: >-
 ---
 <!-- inactive-ok-file: CLAIM-1529 — Proposed; the compositional reading the manuscript draft adopts, cited in the note of 2026-12-02 -->
 
-<!-- inactive-ok-file: CLAIM-1520 — filed from the same exchange, Proposed, Open or Deferred -->
-<!-- inactive-ok-file: CLAIM-1031 CLAIM-1012 CLAIM-1073 CLAIM-1165 — Proposed, Deferred or Skimmed; the held entries it names -->
+<!-- inactive-ok-file: CLAIM-1073 CLAIM-1165 — Proposed, Deferred or Skimmed; the held entries it names -->
 
-# QUESTION-555: Is the production–consumption relation a manifestation of the question–answer game, or a member of a wider family of coupled, resource-bounded processes?
+# QUESTION-555: Is the production–consumption relation a manifestation of the question–answer game, a member of a wider family of reciprocal specification–realization processes, or related to it only by composition?
 
 ## The question
 
@@ -89,3 +100,7 @@ consequence in A's voice, and [CLAIM-1599](../claims.d/CLAIM-1599.md), the owner
 service becomes complex. Both hold whichever answer this question gets, so
 the manuscript does not wait on it. The note is the assistant's (Claude, in
 this session). No status change.
+
+## Note of 2026-12-07: split
+
+Split under [ADR-049](../decisions.d/ADR-049.md), at the owner's word ("split 555 and 268, leave 550 open"), in the follow-up to the promotion review of 2026-12-07. The answered part is [QUESTION-tmp2yvyr](QUESTION-tmp2yvyr.md), which refines this question and is Answered by [CLAIM-1520](../claims.d/CLAIM-1520.md). What stays here is the part no entry in force answers.

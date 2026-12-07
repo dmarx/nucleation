@@ -32,7 +32,6 @@ complements:
 grounds:
 - CASE-172
 ---
-<!-- inactive-ok-file: THEORY-025 THEORY-150 — Proposed; open, and cited as open: the claim, argument or reading is under test, not settled -->
 
 # CLAIM-060: Whole's success does not establish parts' good
 

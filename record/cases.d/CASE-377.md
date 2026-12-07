@@ -1,6 +1,6 @@
 ---
 number: 377
-status: Proposed
+status: Active
 formerly:
 - CASE-tmp3pe1j
 title: 'Standards bodies with and without revision'
@@ -15,7 +15,7 @@ statement: >-
   to centuries where it does not, the resource-reversed and same-institution
   pairs cutting against the rival that only the evidence differed; small-N,
   chosen not sampled, illustrative not powered
-version: 2
+version: 3
 history:
 - version: 1
   date: '2026-11-22'
@@ -31,6 +31,13 @@ history:
     #918): carries self-correction as well, as proposed in the black-
     sheep sections of the line summaries, rechecked and checked against
     ADR-085. No other change.
+- version: 3
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 standing: documented
 kind: executed-study
 tags:
@@ -47,7 +54,6 @@ illustrates:
 bears_on:
 - QUESTION-128
 ---
-<!-- inactive-ok-file: CLAIM-685 CLAIM-665 — Proposed; the claim this case illustrates and its routine-work limit, cited with their standing -->
 
 # CASE-377: Standards bodies with and without revision
 

@@ -1,6 +1,6 @@
 ---
 number: 345
-status: Proposed
+status: Active
 formerly:
 - CASE-tmp17sbe
 title: 'Staging experiment: home and staging spaces'
@@ -11,7 +11,7 @@ statement: >-
   creates reachability or only lowers the bottleneck budget according to
   whether the home space is connected, and a deadline shorter than every
   staging route takes the architectural remedy away
-version: 1
+version: 2
 history:
 - version: 1
   date: '2026-11-22'
@@ -19,6 +19,13 @@ history:
     Filed 2026-11-22 by the assistant, carrying out LEAD-075 as a
     delegated lead worker. The model, its tests and its results are
     committed under scratch/studies/lead-075/.
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 standing: documented
 kind: executed-study
 tags:
@@ -54,8 +61,6 @@ summary: >-
   organization is not. The modelling choices are the assistant's
   (Claude, in this session); adopting them is the owner's call.
 ---
-<!-- inactive-ok-file: CASE-198 — Proposed; the case this study runs, cited as filed -->
-<!-- inactive-ok-file: CLAIM-922 — new; the claim filed from this study in the same batch -->
 
 # CASE-345: Staging experiment: home and staging spaces
 

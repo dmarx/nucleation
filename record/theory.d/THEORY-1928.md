@@ -1,6 +1,6 @@
 ---
 number: 1928
-status: Proposed
+status: Active
 formerly:
 - THEORY-tmpdlw9l
 title: 'Operators absorb blame as moral crumple zones'
@@ -11,7 +11,7 @@ statement: >-
   that the operator absorbs moral and legal blame while the technological
   system is kept faultless, and she reads the reception of Three Mile Island
   and Air France 447 as instances
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-11-18'
@@ -27,6 +27,13 @@ history:
     had limited control, so that blame protects the integrity of the
     technological system; this is likeliest right after a publicized
     accident and is not a property of every automated system"
+- version: 3
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". It is a premise of entries a manuscript's argument works in, and
+    the review found nothing on the record against holding it.
 tags:
 - philosophy-of-technology
 - ethics

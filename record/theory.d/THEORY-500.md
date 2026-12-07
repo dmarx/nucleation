@@ -41,7 +41,7 @@ summary: >-
   that the marker causes the choice, is not carried by the statistics. The
   mechanism is argued, not observed.
 ---
-<!-- inactive-ok-file: THEORY-045 THEORY-093 THEORY-662 THEORY-680 — Proposed; neighbouring accounts named in Connections, not leaned on -->
+<!-- inactive-ok-file: THEORY-045 THEORY-093 THEORY-680 — Proposed; neighbouring accounts named in Connections, not leaned on -->
 
 # THEORY-500: Somatic markers prune options before reasoning
 

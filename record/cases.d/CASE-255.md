@@ -1,6 +1,6 @@
 ---
 number: 255
-status: Proposed
+status: Active
 formerly:
 - CASE-tmpy1ebu
 title: 'Procedure improvement across generations'
@@ -9,7 +9,15 @@ statement: >-
   generations, an earlier and a later improver are compared from the same
   fresh starting state, and the collective's own diagnostic machinery is
   then damaged
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 standing: stipulated
 kind: proposed-study
 tags:
@@ -47,7 +55,6 @@ summary: >-
   evaluator-capture arm. Not run. The design is A's; adopting it is the
   owner's call.
 ---
-<!-- inactive-ok-file: CASE-348 CLAIM-928 — new or Proposed; LEAD-140's run and claim, and the run it builds on, cited in the note of 2026-11-22 -->
 <!-- inactive-ok-file: THEORY-1731 THEORY-1738 THEORY-1743 THEORY-1776 THEORY-1784 THEORY-1793 THEORY-1794 THEORY-1799 THEORY-1801 THEORY-1802 THEORY-1803 — filed from the exchange "luria experiment design", Proposed or Deferred; cited as filed alongside this entry -->
 
 # CASE-255: Procedure improvement across generations

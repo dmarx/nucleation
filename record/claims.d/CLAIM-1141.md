@@ -46,7 +46,6 @@ summary: >-
   is the owner's call.
 ---
 <!-- inactive-ok-file: CLAIM-1110 — new; the run, the alternative reading and the claim on criterion revision -->
-<!-- inactive-ok-file: CASE-239 — Proposed; the study design whose defeater is read -->
 
 # CLAIM-1141: Forager's gains track a supplied variable
 

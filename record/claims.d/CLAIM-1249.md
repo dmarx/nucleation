@@ -1,6 +1,6 @@
 ---
 number: 1249
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmp9k2la
 title: 'Manufactured doubt raises the action threshold'
@@ -9,7 +9,7 @@ statement: >-
   than on belief: an organization of interpretation in which residual
   uncertainty outweighs accumulated evidence defers action while the
   evidence is still recognized, and can outlast the campaign that seeded it
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-11-26'
@@ -19,6 +19,13 @@ history:
     U6–A11: the tobacco industry, this claim's canonical example, is
     now a case (CASE-428); A11 §11 restates the claim
     correctly. The claim is unchanged.
+- version: 3
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -54,7 +61,7 @@ summary: >-
   Contracts, and Systemic Normativity'); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-1275 CLAIM-1286 LIT-3230 — Proposed, Deferred or Rejected; entries filed from the exchange 'Memes, Contracts, and Systemic Normativity' and held entries it is read against, cited whatever their standing -->
+<!-- inactive-ok-file: LIT-3230 — Proposed, Deferred or Rejected; entries filed from the exchange 'Memes, Contracts, and Systemic Normativity' and held entries it is read against, cited whatever their standing -->
 
 # CLAIM-1249: Manufactured doubt raises the action threshold
 
@@ -98,7 +105,7 @@ figure ([CLAIM-1275](CLAIM-1275.md)) to a documented kind of campaign.
 
 ## Note of 2026-11-26: the exchange "Alignment consequences brainstorm" (ChatGPT, U5–A8, U6–A11)
 
-<!-- inactive-ok-file: CASE-428 LIT-3289 CLAIM-1307 — new or Proposed; the case and registration of 2026-11-26, and the held claim A sets beside this one -->
+<!-- inactive-ok-file: LIT-3289 — new or Proposed; the case and registration of 2026-11-26, and the held claim A sets beside this one -->
 
 An illustration filed. A8 §1 of the exchange, answering the owner's
 request for documented cases, gives the tobacco industry's conduct as a

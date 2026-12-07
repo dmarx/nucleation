@@ -1,6 +1,6 @@
 ---
 number: 1318
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmps8ou2
 title: 'Justification and support of a norm come apart'
@@ -10,7 +10,15 @@ statement: >-
   rationales and from the interests it serves, so a norm that outlasts its
   justification need not have outlasted its support, and a bistable norm
   ends by a push past its threshold rather than by fading
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -43,7 +51,6 @@ summary: >-
   with two further readings of the model. The wording is the assistant's
   (Claude, in this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1284 CLAIM-1245 CASE-422 ARG-256 — Proposed or new; the model claim corrected, the owner's claim and case, and the argument on what the case supports -->
 
 # CLAIM-1318: Justification and support of a norm come apart
 

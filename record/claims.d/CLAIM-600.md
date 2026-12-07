@@ -250,7 +250,7 @@ works:
 - governance-of-becoming
 - organizational-origins-of-misalignment
 ---
-<!-- inactive-ok-file: CLAIM-603 CLAIM-606 THEORY-1477 THEORY-1509 — Proposed; components and readings cited with their standing -->
+<!-- inactive-ok-file: CLAIM-603 CLAIM-606 THEORY-1477 — Proposed; components and readings cited with their standing -->
 
 # CLAIM-600: Safe withdrawal needs a self-sustaining process
 

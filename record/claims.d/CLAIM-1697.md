@@ -41,7 +41,6 @@ summary: >-
   The wording is the assistant's (Claude, in this session), from its prior
   knowledge of Family Values; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1198 — Deferred or Proposed; the unread work the grounding account is expected from, and the held claim this one qualifies -->
 
 # CLAIM-1697: A transfer of care to a more competent carer can lose a good the relationship's history constitutes
 

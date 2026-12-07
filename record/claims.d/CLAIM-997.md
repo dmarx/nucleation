@@ -1,6 +1,6 @@
 ---
 number: 997
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmp0bqyu
 title: 'Violation penalty bites only where inquiry pays'
@@ -13,7 +13,7 @@ statement: >-
   the penalty only makes it strict; where inquiry is free, or a violation
   found from outside costs extra, the penalty takes inquiry to none, and a
   large enough outside cost erases the difference
-version: 1
+version: 2
 history:
 - version: 1
   date: '2026-11-23'
@@ -22,6 +22,13 @@ history:
     runs of CASE-396, as one of two alternative readings of the
     lead's test. The other is CLAIM-1120. Choosing which the record
     takes as the lead's answer is the owner's call.
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 role: thesis
 warrant: empirical
 defeated_if: >-
@@ -67,7 +74,6 @@ summary: >-
   (Claude, in this session); adopting it is the owner's call.
 ---
 <!-- inactive-ok-file: CLAIM-1120 — new; filed by the lead run of 2026-11-23 -->
-<!-- inactive-ok-file: CLAIM-657 — Proposed; the route whose requirement this narrows -->
 
 # CLAIM-997: Violation penalty bites only where inquiry pays
 

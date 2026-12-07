@@ -1,6 +1,6 @@
 ---
 number: 892
-status: Proposed
+status: Active
 formerly:
 - THEORY-tmp036dt
 promote_when: >-
@@ -18,7 +18,7 @@ statement: >-
   factor, and its affective features are tied psychometrically, genetically
   and longitudinally to its antisocial ones, so that no one component is its
   essence
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-10-29'
@@ -29,6 +29,13 @@ history:
     so CLAIM-431 is removed from the supports list; bears_on adds
     QUESTION-265, the question it was filed for (ADR-060). The account
     and its status are unchanged.
+- version: 3
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". It is a premise of entries a manuscript's argument works in, and
+    the review found nothing on the record against holding it.
 tags:
 - psychopathology-and-treatment
 - moral-psychology

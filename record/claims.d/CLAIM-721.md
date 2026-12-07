@@ -2,7 +2,7 @@
 number: 721
 formerly:
 - CLAIM-tmp8wki5
-status: Proposed
+status: Active
 title: 'Competence restrictions confirm themselves'
 statement: >-
   Where competence is kept by use and lost with disuse, and a restriction is
@@ -10,7 +10,7 @@ statement: >-
   of competence lowers the competence it waits for, so that unless the
   restricting party supplies a route to practice or training, the
   restriction produces the evidence for its own continuation
-version: 3
+version: 4
 history:
 - version: 2
   date: '2026-11-18'
@@ -23,6 +23,13 @@ history:
     Joins the work capability-restraint-relational-freedom
     (ADR-104), the owner's manuscript from the exchange "Assess
     Depp Heard Abuse": A49 §8.1 states its proposition. No other change.
+- version: 4
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -68,8 +75,7 @@ summary: >-
   ([QUESTION-478](../questions.d/QUESTION-478.md)). The wording is A's; adopting it is the owner's
   call.
 ---
-<!-- inactive-ok-file: TERM-129 CLAIM-714 — filed from the same exchange, Proposed or new -->
-<!-- inactive-ok-file: CASE-364 CLAIM-950 — new; the model and finding of LEAD-104, note of 2026-11-22 -->
+<!-- inactive-ok-file: TERM-129 — filed from the same exchange, Proposed or new -->
 
 # CLAIM-721: Competence restrictions confirm themselves
 
@@ -177,5 +183,4 @@ interpretive to demonstrated is the owner's call. No status change.
 
 ## Note of 2026-11-23: the trap without decay, from "Explain First Contact RL"
 
-<!-- inactive-ok-block: CASE-386 CLAIM-1177 — new; the case and thesis filed from these turns -->
 A54 §6 of the exchange "Explain First Contact RL" (ChatGPT, 2026-11-23), on the owner's employee who must justify an idea to a manager ([CASE-386](../cases.d/CASE-386.md)): "A manager who requires extensive justification before allowing any exploration may demand evidence that cannot exist until exploration occurs", a loop of no evidence, no authorization, no exploration, no evidence. It is this claim's form with nothing decaying: the evidence the restriction waits for is never produced, rather than lost. That form is held by [CLAIM-406](CLAIM-406.md) (Active), where an arrangement keeps an exclusion going "through the indicators of competence that only being sought produces". A54's remedy is this claim's "route to practice": "A small preauthorized exploration budget", "A staged process in which early experiments generate evidence before larger authorization is required", and maintained perspectives in which questions "can be developed and provisionally tested without requiring immediate endorsement by the whole organization" ([CLAIM-1177](CLAIM-1177.md)). No status change.

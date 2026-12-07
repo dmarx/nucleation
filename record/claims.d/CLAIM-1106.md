@@ -54,7 +54,7 @@ summary: >-
   call.
 ---
 
-<!-- inactive-ok-file: ARG-222 ARG-231 CLAIM-754 CLAIM-1015 CLAIM-1060 CLAIM-1102 CLAIM-1118 CLAIM-1134 CLAIM-1148 CLAIM-1175 CLAIM-1177 TERM-157 TERM-158 THEORY-402 — Proposed; entries filed from this exchange or neighbours cited, not leaned on as in force -->
+<!-- inactive-ok-file: ARG-222 ARG-231 CLAIM-1060 CLAIM-1102 CLAIM-1118 CLAIM-1134 TERM-157 THEORY-402 — Proposed; entries filed from this exchange or neighbours cited, not leaned on as in force -->
 
 # CLAIM-1106: Intelligence organizes ecological richness
 

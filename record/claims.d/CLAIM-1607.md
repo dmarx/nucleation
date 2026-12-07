@@ -1,6 +1,6 @@
 ---
 number: 1607
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmpranb1
 title: 'Justice includes developing an organization that relieves conflicts among justified demands'
@@ -13,7 +13,7 @@ statement: >-
   whether continuing to impose the present burdens is justified, though an
   enlarged complex is not itself a gain in justice and there is no
   unconditional duty to enlarge it
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-12-04'
@@ -23,6 +23,13 @@ history:
     research program, pasted 2026-12-04, states its proposition (for
     developmental-justice, §9, justice through development). No other
     change.
+- version: 3
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -122,7 +129,7 @@ undefined in all of them. [QUESTION-565](../questions.d/QUESTION-565.md) asks wh
 
 ## Note of 2026-12-02: the exchange "Branch · Branch · Propose Executive Summaries", A54 §5.22.3 and "Significance" §2
 
-<!-- inactive-ok-file: CLAIM-1659 CLAIM-624 CLAIM-1628 — Proposed or new; the organizational conception of alignment and the entries filed from A54 this note names -->
+<!-- inactive-ok-file: CLAIM-624 CLAIM-1628 — Proposed or new; the organizational conception of alignment and the entries filed from A54 this note names -->
 
 A54 of the exchange (ChatGPT, 2026-11-30 to 2026-12-01), the sketch's
 Section 5, restates this claim and adds a third contribution beside it.

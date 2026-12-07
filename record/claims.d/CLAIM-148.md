@@ -71,7 +71,6 @@ summary: >-
   It does not say latent axes are meaningless, or that observed data have
   non-trivial automorphisms.
 ---
-<!-- inactive-ok-file: THEORY-180 — Proposed; named as the parents of the Active entries now cited, not leaned on -->
 
 # CLAIM-148: Factorizations identified only up to gauge
 

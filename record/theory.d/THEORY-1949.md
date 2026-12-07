@@ -23,7 +23,7 @@ source:
 corroborates:
 - CLAIM-709
 ---
-<!-- inactive-ok-file: CLAIM-709 LIT-2671 — Proposed or Deferred; filed from the exchange "Assess Depp Heard Abuse" or its readings, cited with its standing -->
+<!-- inactive-ok-file: LIT-2671 — Proposed or Deferred; filed from the exchange "Assess Depp Heard Abuse" or its readings, cited with its standing -->
 # THEORY-1949: CTS can't tell self-defence in bidirectional IPV
 
 ## Source

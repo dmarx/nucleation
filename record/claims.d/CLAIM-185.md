@@ -1,6 +1,6 @@
 ---
 number: 185
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmpu984q
 title: 'Nucleation threshold is persistence'
@@ -8,7 +8,7 @@ statement: >-
   The nucleation threshold of an argument is whatever makes a structure
   persist: a persistent structure is available as an anchor, and more
   complex structure can evolve only on anchors
-version: 5
+version: 6
 history:
 - version: 2
   date: '2026-10-14'
@@ -39,6 +39,14 @@ history:
     A dated note: the exchange 'Alignment consequences brainstorm'
     (ChatGPT, 2026-11-26), A33 §17 and A34's H1 (see the note). No
     other change.
+- version: 6
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, or it is a premise of
+    entries that are, and the review found nothing on the record against
+    holding it. It answers QUESTION-037, set Answered in the same change.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -78,11 +86,10 @@ complements:
 - CLAIM-195
 - CLAIM-182
 ---
-<!-- inactive-ok-file: CLAIM-1422 CLAIM-1362 CASE-307 — Proposed or Open; filed from the exchange 'Alignment consequences brainstorm' on 2026-11-26, cited in its dated note -->
+<!-- inactive-ok-file: CLAIM-1422 CLAIM-1362 — Proposed or Open; filed from the exchange 'Alignment consequences brainstorm' on 2026-11-26, cited in its dated note -->
 <!-- inactive-ok-file: LIT-1926 — Unavailable since 2026-11-22; the book LEAD-176's neighbour stands in for, cited in its dated note -->
-<!-- inactive-ok-file: THEORY-307 — Proposed; the second account filed from LIT-787, cited as an ancestor and not leaned on -->
 <!-- inactive-ok-file: CLAIM-181 — Proposed; open, and cited as open: the claims of the nucleating-argument line are under test, not settled -->
-<!-- inactive-ok-file: CLAIM-176 CLAIM-186 — Proposed; open, and cited as open: the theses and objections of the nucleating-argument line are under test, not settled -->
+<!-- inactive-ok-file: CLAIM-176 — Proposed; open, and cited as open: the theses and objections of the nucleating-argument line are under test, not settled -->
 
 # CLAIM-185: Nucleation threshold is persistence
 
@@ -249,7 +256,7 @@ open.
 
 ## Note of 2026-10-31: Simondon's crystal, at second hand, and the parent paper's other crystal
 
-<!-- inactive-ok-file: LIT-1648 CLAIM-184 — Unavailable or Proposed; Simondon's book, unread, its reading at second hand, and the counter set beside this claim -->
+<!-- inactive-ok-file: LIT-1648 — Unavailable or Proposed; Simondon's book, unread, its reading at second hand, and the counter set beside this claim -->
 
 The image this line is named for has an ancestor the claim did not name.
 Simondon builds individuation on crystallization from a metastable
@@ -371,7 +378,6 @@ wording of this note is the assistant's (Claude, in this session),
 reporting A's (ChatGPT's) text; adopting what it reports is the owner's
 call.
 
-<!-- inactive-ok-file: CLAIM-1218 — Proposed or Deferred; cited in the note of 2026-11-24 from the exchange 'Memes, Contracts, and Systemic Normativity' (A1–A6), whatever its standing -->
 
 ## Note of 2026-11-26: the exchange "Alignment consequences brainstorm" (ChatGPT, U17–A34)
 

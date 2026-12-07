@@ -1,6 +1,6 @@
 ---
 number: 53
-status: Proposed
+status: Current
 formerly:
 - SYNTHESIS-tmpqnl6z
 title: 'When dependent partners become one is open'
@@ -13,7 +13,15 @@ statement: >-
   integration undone as well as deepened, and the record holds that gene
   ancestries and stem lengths alone cannot tell a partner from a donor or
   time its acquisition
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Current in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 defeated_if: >-
   A component misstated or misattributed here; an in-force component of
   the part of the distributed-agency line on partners coming to depend on
@@ -40,7 +48,7 @@ integrates:
 - CASE-174
 - CASE-177
 ---
-<!-- inactive-ok-file: CASE-167 CASE-168 CASE-171 CASE-173 CASE-174 CASE-177 CLAIM-603 — Proposed; components and citations, with their standing -->
+<!-- inactive-ok-file: CASE-171 CASE-173 CASE-177 CLAIM-603 — Proposed; components and citations, with their standing -->
 
 # SYNTHESIS-053: When dependent partners become one is open
 

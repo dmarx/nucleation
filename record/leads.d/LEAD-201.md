@@ -29,8 +29,8 @@ summary: >-
   settled and not retained as contraction. At stage idea: the metric and
   who judges are not fixed, and that is [ARG-028](../arguments.d/ARG-028.md)'s open dispute.
 ---
-<!-- inactive-ok-file: CLAIM-778 CLAIM-772 CLAIM-768 CLAIM-779 — Proposed or Open; filed in this contribution of 2026-11-20 -->
-<!-- inactive-ok-file: ARG-028 CLAIM-217 CLAIM-206 CLAIM-189 CLAIM-068 — Proposed; the open dispute over what drift is judged against -->
+<!-- inactive-ok-file: CLAIM-778 CLAIM-772 CLAIM-768 — Proposed or Open; filed in this contribution of 2026-11-20 -->
+<!-- inactive-ok-file: ARG-028 CLAIM-217 CLAIM-206 CLAIM-189 — Proposed; the open dispute over what drift is judged against -->
 
 # LEAD-201: Measure how much of the owner's originating turn each settled claim retains, judged blind in a metric fixed in advance, to tell entries whose content was copied exactly from entries contracted onto the record's conventions
 

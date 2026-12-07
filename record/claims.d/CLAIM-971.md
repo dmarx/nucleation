@@ -34,7 +34,6 @@ grounds:
 corroborates:
 - CLAIM-355
 ---
-<!-- inactive-ok-file: CLAIM-355 — Proposed; the claim this finding corroborates, cited as open -->
 <!-- inactive-ok-file: CASE-376 THEORY-646 — the executed study this rests on (new) and Drayson's objection (Proposed), cited as open -->
 
 # CLAIM-971: Equal behaviour does not ground a single owner

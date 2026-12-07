@@ -40,7 +40,7 @@ summary: >-
   insight behaves like a trained signal. The wording is the assistant's
   (Claude, in this session).
 ---
-<!-- inactive-ok-file: CLAIM-1393 CLAIM-1374 CLAIM-1426 — Proposed or new; the claim it answers, the account of insight, and a claim on psychedelic meaningfulness -->
+<!-- inactive-ok-file: CLAIM-1393 CLAIM-1426 — Proposed or new; the claim it answers, the account of insight, and a claim on psychedelic meaningfulness -->
 
 # CLAIM-1441: False insight has no optimizer, so it is a miscalibrated cue, not a gamed evaluator
 

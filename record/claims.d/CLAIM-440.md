@@ -150,15 +150,13 @@ summary: >-
   fixed as one over the system's own states, and five consequences drawn.
 ---
 <!-- inactive-ok-file: CLAIM-1482 — Proposed or new; cited in the note of 2026-11-28 on the exchange "Explain Questions Answer Game" -->
-<!-- inactive-ok-file: CLAIM-897 CLAIM-898 CLAIM-899 CASE-330 — new on 2026-11-22; LEAD-041's argument, alternative, procedure and application, cited in the dated note -->
+<!-- inactive-ok-file: CLAIM-897 CLAIM-898 — new on 2026-11-22; LEAD-041's argument, alternative, procedure and application, cited in the dated note -->
 <!-- inactive-ok-file: CLAIM-437 — Proposed; the owner's relativizing claim, cited as open -->
-<!-- inactive-ok-file: CLAIM-433 — Proposed; the reply filed with this batch, cited as open -->
 <!-- inactive-ok-file: LIT-1433 — Unavailable, unread; Moors 2022, named as the book the novelty claim must be checked against -->
 <!-- inactive-ok-file: LIT-1441 LIT-1453 LIT-1456 LIT-1445 — Unavailable or Deferred, unread; the papers that state the accounts read here through later work by the same authors, and the one to read next -->
 <!-- inactive-ok-file: THEORY-055 THEORY-056 THEORY-101 TERM-076 — Proposed; the claims, readings and term this claim rests on or is stated in, cited as open; it is Proposed with them -->
 <!-- ref::uses-file: TERM-094 — Frijda's appraisal "eliciting action readiness with control precedence", read as a claim to authority over action, is TERM-094's sense -->
 <!-- inactive-ok-file: CLAIM-872 THEORY-2208 THEORY-2207 — new on 2026-11-22; the LEAD-054 search's readings, claim and registered works, cited in the dated note -->
-<!-- inactive-ok-file: CASE-366 — new on 2026-11-22; the executed-study agenda model bearing on part 3, cited in the note of 2026-11-22 -->
 
 # CLAIM-440: Appraisal is negotiation among perspectives
 

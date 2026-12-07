@@ -39,7 +39,7 @@ operationalized_in:
 summary: >-
   Named in [QUESTION-270](../questions.d/QUESTION-270.md). Filed by the backlog audit of 2026-11-19.
 ---
-<!-- inactive-ok-file: CASE-355 CLAIM-934 — new, filed by this lead's run -->
+<!-- inactive-ok-file: CLAIM-934 — new, filed by this lead's run -->
 
 # LEAD-017: Extend the synthetic separation with three organizations of matched behaviour and different endorsement relations, measuring registration apart from the experimenter's setting
 

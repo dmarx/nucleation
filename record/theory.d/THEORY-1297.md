@@ -55,7 +55,7 @@ bears_on:
 - QUESTION-407
 ---
 <!-- inactive-ok-file: THEORY-1300 ARG-051 — Proposed; companion reading and the inference it grounds, cited as open -->
-<!-- inactive-ok-file: THEORY-064 CLAIM-156 — Proposed; readings and claims this one is set beside, cited as open -->
+<!-- inactive-ok-file: CLAIM-156 — Proposed; readings and claims this one is set beside, cited as open -->
 
 # THEORY-1297: Mind-wandering takes half, not two-thirds, of time
 

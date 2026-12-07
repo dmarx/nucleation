@@ -1,9 +1,17 @@
 ---
 number: 170
-status: Proposed
+status: Active
 formerly:
 - TERM-tmp72sq3
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 tags:
 - society-and-governance
 - ethics
@@ -36,7 +44,7 @@ summary: >-
   wording is the assistant's, on the owner's distinction ([CLAIM-1320](../claims.d/CLAIM-1320.md));
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: TERM-169 TERM-124 TERM-066 CLAIM-1320 CLAIM-624 CLAIM-431 CLAIM-432 TERM-173 TERM-179 CLAIM-1257 — Proposed, Open or new; the terms and claims this term rests on and sits among -->
+<!-- inactive-ok-file: TERM-124 TERM-066 CLAIM-624 CLAIM-431 CLAIM-432 — Proposed, Open or new; the terms and claims this term rests on and sits among -->
 
 # TERM-170: institutional sociopathy
 

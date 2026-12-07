@@ -49,7 +49,6 @@ summary: >-
   the relations share a family resemblance. The wording is A's (ChatGPT, in the exchange "Explain Questions Answer Game"); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-1520 — filed from the same exchange, Proposed, Open or Deferred -->
 
 # CLAIM-1529: The coupled relations compose into one ecology; they are not reducible to one fundamental dyad
 

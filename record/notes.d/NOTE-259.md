@@ -52,7 +52,6 @@ summary: >-
   theory, not a rival version of the approach.
 ---
 
-<!-- inactive-ok-file: THEORY-025 — Proposed; named in the dated note of 2026-10-16 as citing this paper, nothing in the reading rests on it -->
 
 # NOTE-259: Wellbeing, Freedom and Social Justice: The Capability Approach Re-Examined
 

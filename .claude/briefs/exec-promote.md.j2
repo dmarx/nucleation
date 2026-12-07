@@ -1,6 +1,8 @@
+{% from ".claude/briefs/parts/standing.md.j2" import standing %}
+{#- .claude/briefs/exec-promote.md.j2: the brief's template, rendered with its standing instructions into docs/briefs/exec-promote.md (ADR-tmp8hac8) -#}
 ---
 name: exec-promote
-version: 2
+version: 3
 status: current
 purpose: >-
   Promote a line's executive summary, written from its line view in a
@@ -25,6 +27,8 @@ used:
 
 # Brief: promote a workshop summary to an EXEC entry
 
+{{ standing("writer") }}
+
 ## Parameters
 
 - `{TREE}`: the working tree. Read the record there. Write only the EXEC
@@ -43,7 +47,7 @@ used:
 - Do not commit, stage, push, pull or check out. Do not run `luria repair`,
   `link`, `index` or `lint`. The one luria command you run is `luria new
   exec`. You need no network.
-- Read ADR-156, ADR-tmprvith and `docs/record.md`'s EXEC section. Read
+- Read ADR-156, ADR-162 and `docs/record.md`'s EXEC section. Read
   `record/summaries.d/EXEC-004.md` as the model of an EXEC entry's shape.
 - Do not open any SYNTHESIS. The summary was written without one, and
   promotion does not change that.
@@ -100,7 +104,7 @@ used:
    in the title or the H1.
 6. **Check the title.** The H1 repeats it exactly.
 
-## Your reply
+## Your report
 
 Under 30 lines per entry:
 - its path and temporary code;
@@ -122,6 +126,8 @@ Under 30 lines per entry:
 
 ## Changes
 
+- v3 (2026-12-07): the report is a file, `{FINDINGS}`, on the worker's own
+  branch, and the reply points to it (ADR-tmp27yye).
 - v2 (2026-12-02): the refresh may correct what it makes false outside
   "Its standing"; an unmerged APPLIED is read from its branch. After its
   first run.

@@ -28,7 +28,7 @@ summary: >-
   the owner's call. The wording is the assistant's (Claude, in this
   session).
 ---
-<!-- inactive-ok-file: CLAIM-1374 CLAIM-1354 — Proposed, Open or new; the entries this lead would advance -->
+<!-- inactive-ok-file: CLAIM-1354 — Proposed, Open or new; the entries this lead would advance -->
 
 # LEAD-301: Read the research on the felt quality of insight: the fluency account, the Eureka heuristic and its failures, false insights, and the illumination and verification of mathematical discovery
 

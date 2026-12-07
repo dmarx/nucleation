@@ -28,7 +28,6 @@ summary: >-
   test of doing without. A stand-in for [LIT-2558](../literature.d/LIT-2558.md); corroborates
   [CLAIM-677](../claims.d/CLAIM-677.md) and qualifies its title.
 ---
-<!-- inactive-ok-file: CLAIM-677 — filed from the exchange "Analyze technological civilization trap" or its readings of 2026-11-13, Proposed -->
 
 # THEORY-1862: Past a watershed, tools become counterproductive
 

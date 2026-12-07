@@ -65,8 +65,7 @@ bears_on:
 bounds:
 - CLAIM-358
 ---
-<!-- inactive-ok-file: CLAIM-358 — Proposed; the claim whose scope this reading bounds, cited in the history note of 2026-11-11 -->
-<!-- inactive-ok-file: THEORY-047 THEORY-049 THEORY-052 THEORY-054 THEORY-029 THEORY-074 — Proposed; the SDT and self-governance accounts this one bears on, named in prose; only THEORY-054's graded continuum is presupposed, and this account is no firmer than it -->
+<!-- inactive-ok-file: THEORY-049 THEORY-052 THEORY-054 THEORY-029 THEORY-074 — Proposed; the SDT and self-governance accounts this one bears on, named in prose; only THEORY-054's graded continuum is presupposed, and this account is no firmer than it -->
 <!-- inactive-ok-file: LIT-594 — Unavailable; Taylor, named for the content objection the paper concedes, not leaned on -->
 
 # THEORY-077: Autonomous goals get more effort and well-being

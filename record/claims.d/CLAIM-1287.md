@@ -73,9 +73,8 @@ summary: >-
   The wording is A's (ChatGPT, in the exchange "Memes, Contracts, and Systemic
   Normativity"); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1284 CLAIM-1371 — Proposed; the entries A30 §III.5 cites, in the note of 2026-12-06 -->
 
-<!-- inactive-ok-file: CLAIM-619 CLAIM-624 THEORY-470 THEORY-150 — Proposed; the held neighbours, Doctorow's accounts and the term -->
+<!-- inactive-ok-file: CLAIM-624 — Proposed; the held neighbours, Doctorow's accounts and the term -->
 
 # CLAIM-1287: Narrow optimizers value weakening constraints
 

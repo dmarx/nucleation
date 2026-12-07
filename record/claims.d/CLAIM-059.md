@@ -49,7 +49,6 @@ summary: >-
   that κ ≤ 1 in total variation; the taxonomy and its third experiment's
   test were dropped.
 ---
-<!-- inactive-ok-file: CLAIM-068 CLAIM-090 — Proposed; open, and cited as open: the claim, argument or reading is under test, not settled -->
 
 # CLAIM-059: Reconstruction chains fall into three regimes
 

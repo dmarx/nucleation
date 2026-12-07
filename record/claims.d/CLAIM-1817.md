@@ -47,7 +47,7 @@ summary: >-
   to. Checked with python3 -I. The wording is the assistant's (Claude, in
   this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1579 CLAIM-1732 CLAIM-1762 CLAIM-1776 TERM-185 — Proposed or new; the premises and the entries it is set against -->
+<!-- inactive-ok-file: CLAIM-1579 CLAIM-1732 CLAIM-1762 CLAIM-1776 — Proposed or new; the premises and the entries it is set against -->
 
 # CLAIM-1817: A learner that prices every capability to within ε cannot merge histories whose prices differ by more than 2ε, and need keep no other distinction
 

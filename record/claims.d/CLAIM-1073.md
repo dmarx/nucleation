@@ -50,7 +50,6 @@ summary: >-
   First Contact RL"); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CASE-386 CLAIM-1031 CLAIM-1032 — Proposed; entries filed from this exchange or neighbours cited, not leaned on as in force -->
 
 # CLAIM-1073: Questioning and answering are exchanged roles
 

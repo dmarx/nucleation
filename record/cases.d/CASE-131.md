@@ -41,7 +41,7 @@ summary: >-
   grammar. Not shown: that such moves are always caught.
 ---
 <!-- inactive-ok-file: CLAIM-181 — Proposed; claims, questions, terms and readings cited as open, nothing here rests on their being settled -->
-<!-- inactive-ok-file: ARG-096 CASE-253 CLAIM-666 — filed from the exchange "luria experiment design", Proposed or Deferred; cited in the note of 2026-11-12 -->
+<!-- inactive-ok-file: ARG-096 CLAIM-666 — filed from the exchange "luria experiment design", Proposed or Deferred; cited in the note of 2026-11-12 -->
 
 # CASE-131: The graph that asserted an unmade inference
 

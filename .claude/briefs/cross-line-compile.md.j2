@@ -1,6 +1,8 @@
+{% from ".claude/briefs/parts/standing.md.j2" import standing %}
+{#- .claude/briefs/cross-line-compile.md.j2: the brief's template, rendered with its standing instructions into docs/briefs/cross-line-compile.md (ADR-tmp8hac8) -#}
 ---
 name: cross-line-compile
-version: 1
+version: 2
 status: current
 purpose: >-
   Compile every line-membership and link proposal from a set of executive
@@ -25,6 +27,8 @@ used:
 ---
 
 # Brief: compile the cross-line proposals of a set of summaries
+
+{{ standing("reader") }}
 
 ## Parameters
 
@@ -78,7 +82,7 @@ used:
 
 Keep it tabular and scannable.
 
-## Your reply
+## Your report
 
 Under 40 lines:
 - the counts;
@@ -93,6 +97,8 @@ Under 40 lines:
 
 ## Changes
 
+- v2 (2026-12-07): the report is a file, `{FINDINGS}`, on the worker's own
+  branch, and the reply points to it (ADR-tmp27yye).
 - v1 (2026-12-02): persisted from the unpersisted first compile, with
   the conflict definition corrected for many-valued lines, rulings as a
   parameter, and stale notes added.

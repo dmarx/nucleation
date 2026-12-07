@@ -1,6 +1,6 @@
 ---
 number: 447
-status: Proposed
+status: Active
 formerly:
 - CASE-tmprgul5
 title: 'Instruction, reason, reconsideration condition'
@@ -12,7 +12,15 @@ statement: >-
   is implemented gives the successor the means to recognize when the
   inherited judgment should be revised, which neither of the first two
   fully gives
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 standing: stipulated
 kind: thought-experiment
 tags:

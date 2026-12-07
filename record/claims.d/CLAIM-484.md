@@ -1,13 +1,13 @@
 ---
 number: 484
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmpxb1wf
 title: 'Internal conflict as precedence–authority gap'
 statement: >-
   Internal conflict is the gap between the precedence a motive claims over
   action and the authority the rest of the organization grants it
-version: 3
+version: 4
 history:
 - version: 2
   date: '2026-11-04'
@@ -25,6 +25,17 @@ history:
     answer condition uses this claim's marks of conflict. The question's
     first line is already this claim's, so no line is added (ADR-085). No
     other change.
+- version: 4
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it. The
+    review's note: Its only hold is a missing episode with the claimed
+    precedence, the granted authority and the marks of conflict each
+    recorded (notes of 2026-10-29 and 2026-11-06). Its premise CLAIM-283
+    is Active. Needs a LEAD: find or run such an episode.
 role: thesis
 warrant: interpretive
 defeated_if: >-

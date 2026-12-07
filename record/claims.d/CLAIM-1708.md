@@ -37,7 +37,6 @@ summary: >-
   intention and sovereignty. It is A's candidate claim 2. The wording is
   A's; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1247 CLAIM-1390 — Proposed, Rejected or new; entries this filing cites as open -->
 
 # CLAIM-1708: A process can supply the capacities through which an organization's demands become effective without being the individual whose demands they are
 

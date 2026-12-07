@@ -52,7 +52,7 @@ summary: >-
   proposal's wording is A's, the design's the assistant's (Claude, in
   this session); adopting either is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1817 CASE-294 CLAIM-1418 CLAIM-967 CLAIM-1762 CLAIM-1776 CLAIM-1807 CLAIM-1823 CLAIM-1824 — Proposed, Rejected or new; entries of the filing of 2026-12-03 and held entries cited as open -->
+<!-- inactive-ok-file: CLAIM-1817 CLAIM-1418 CLAIM-967 CLAIM-1762 CLAIM-1776 CLAIM-1807 CLAIM-1823 CLAIM-1824 — Proposed, Rejected or new; entries of the filing of 2026-12-03 and held entries cited as open -->
 
 # LEAD-364: Test whether checkpoints that predict the consequences of acquisitions also come to encode the environment's concealed causal dependencies, in self-play environments built with known ones
 

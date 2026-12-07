@@ -1,6 +1,6 @@
 ---
 number: 754
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmp1l2s7
 title: 'Three separately moving learner frontiers'
@@ -14,7 +14,7 @@ statement: >-
   or learning processes independently of context, though one can once a task
   distribution, resource costs, horizon and evaluative preferences are
   declared
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-11-23'
@@ -23,6 +23,13 @@ history:
     membership pass of 2026-11-23, under ADR-104's rule: the revised
     manuscript in scratch/manuscripts/governance-of-possibility/ states
     its proposition or uses it as a step, in §11.2. No other change.
+- version: 3
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -69,8 +76,6 @@ works:
 - from-obstruction-to-reorganization
 - organizational-origins-of-misalignment
 ---
-<!-- inactive-ok-file: CASE-294 — Proposed; cited in this filing of 2026-11-19 -->
-<!-- inactive-ok-file: CLAIM-697 CLAIM-758 — Proposed; cited in this filing of 2026-11-19 -->
 
 # CLAIM-754: Three separately moving learner frontiers
 
@@ -173,7 +178,7 @@ on what is held and on which part was transferred. Illustrations, not
 tests.
 
 ## Note of 2026-11-19: Kuhn, read
-<!-- inactive-ok-file: THEORY-2094 THEORY-2096 — Proposed or newly filed; cited from the readings of 2026-11-19 -->
+<!-- inactive-ok-file: THEORY-2094 — Proposed or newly filed; cited from the readings of 2026-11-19 -->
 
 Structure ([THEORY-2094](../theory.d/THEORY-2094.md)) illustrates the frontiers moving apart: normal
 science extends what a community can do while narrowing what it can ask,
@@ -226,7 +231,6 @@ by complements; whether the qualification should be an objection is the
 owner's call.
 
 ## Note of 2026-11-23: generative richness, from "Explain First Contact RL"
-<!-- inactive-ok-block: TERM-158 CLAIM-1038 — new; the term and claim that use this one -->
 
 A60 §3 of the exchange "Explain First Contact RL" (ChatGPT, 2026-11-23) uses this claim to say that an ecosystem's richness has a generative part as well as an extensive one: two perspectives with the same present repertoire 𝓕ᵢ can differ in what they could develop "through affordable learning and reorganization within a further horizon" (𝓓ᵢ), which is this claim's developmental frontier against its operational one. A60 adds that differentiated perspectives "can occupy different parts of each of these frontiers", so diversity distributes the capacity for future competence acquisition. That use is [TERM-158](../terms.d/TERM-158.md)'s developmental dimension and step 3 of [CLAIM-1038](CLAIM-1038.md), which rests on this claim. No status changes. The note is the assistant's (Claude, in this session).
 
@@ -259,7 +263,6 @@ show formulation of questions in this claim's inquiry-frontier sense. No
 status change.
 
 ## Note of 2026-12-05: the exchange "Universal Memory Schema Argument", A5 §7
-<!-- inactive-ok-file: CLAIM-1639 — Proposed; cited in the note of 2026-12-05 -->
 
 A5 §7 of the exchange "Universal Memory Schema Argument" (ChatGPT,
 2026-12-05) gives tokenizers this claim's conclusion that no

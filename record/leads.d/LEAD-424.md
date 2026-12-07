@@ -27,7 +27,6 @@ summary: >-
   call.
 ---
 
-<!-- inactive-ok-file: CLAIM-1528 — Proposed; the verification-cost claim the loop's first step rests on, cited as open -->
 
 # LEAD-424: Test whether content exposing a deceptive advertiser becomes inventory through which similar advertisers reach its audience
 

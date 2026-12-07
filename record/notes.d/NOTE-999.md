@@ -36,7 +36,7 @@ summary: >-
   ownership.
 ---
 <!-- inactive-ok-file: THEORY-768 — Proposed; filed from this reading, named -->
-<!-- inactive-ok-file: THEORY-064 THEORY-458 — Proposed; accounts this reading bears on, not leaned on -->
+<!-- inactive-ok-file: THEORY-458 — Proposed; accounts this reading bears on, not leaned on -->
 <!-- inactive-ok-file: LIT-1186 — Unavailable; the attempted out-of-body study compared by its abstract, not leaned on -->
 
 # NOTE-999: Lenggenhager, Tadi, Metzinger & Blanke — Video ergo sum

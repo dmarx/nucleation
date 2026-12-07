@@ -40,7 +40,6 @@ summary: >-
   tokens. Its last part is from the turn on engineering susceptibility.
   The wording is A's; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1625 CLAIM-545 CLAIM-720 — Proposed, Rejected or new; entries this filing cites as open -->
 
 # CLAIM-1712: Making oneself more influenceable by chosen others can expand autonomy, since delegating a governing function differs from relinquishing governance of it, and an assistant or apparatus can be either an instrument of a user's governance or a governor of it while being equally helpful
 

@@ -1,6 +1,6 @@
 ---
 number: 1896
-status: Proposed
+status: Active
 formerly:
 - THEORY-tmppt44k
 promote_when: >-
@@ -21,7 +21,15 @@ statement: >-
   terms that decay exponentially with mode separation, and that an
   exponential tilt of a frozen reference can reweight its modes but not
   create or recover one
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". It is a premise of entries a manuscript's argument works in, and
+    the review found nothing on the record against holding it.
 tags:
 - learning-theory
 - probabilistic-modeling
@@ -41,8 +49,7 @@ summary: >-
   as a dated note. The wording is the reader's; adopting it is the owner's
   call.
 ---
-<!-- inactive-ok-file: THEORY-1880 THEORY-1908 — Proposed; new entries filed in the same contribution -->
-<!-- inactive-ok-file: CLAIM-576 — Proposed; the claim this account bears on -->
+<!-- inactive-ok-file: THEORY-1908 — Proposed; new entries filed in the same contribution -->
 
 # THEORY-1896: Forward-KL tuning forgets; KL-regularized RL keeps
 

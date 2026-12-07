@@ -1,6 +1,6 @@
 ---
 number: 116
-status: Proposed
+status: Active
 formerly:
 - TERM-tmpvb0eg
 title: 'relational profiles'
@@ -11,7 +11,7 @@ statement: >-
   tell it from, with the minimum distinguishing budget at a threshold; and
   maintenance, what preserves or regenerates its enabling constraints, which
   Yoneda does not supply
-version: 3
+version: 4
 history:
 - version: 2
   date: '2026-11-12'
@@ -26,6 +26,13 @@ history:
     governance-of-becoming, Part I: whether a contract's exit cost is a
     peak or a cumulative cost is open (CLAIM-646, TERM-105). No other
     change.
+- version: 4
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 tags:
 - mathematics
 - individuation
@@ -180,7 +187,6 @@ example breaking it at one threshold, ε = 0.15, was found.
 Adoption by the owner, or a claim of the record's own that names which
 profile it means.
 
-<!-- inactive-ok-file: CLAIM-1319 — Proposed; filed or cited in the note of 2026-11-24 from the exchange 'Memes, Contracts, and Systemic Normativity', cited with their standing -->
 
 ## Note of 2026-11-24: the exchange 'Memes, Contracts, and Systemic Normativity', A30
 
@@ -196,7 +202,7 @@ a configuration's profiles here are one organization's. An application,
 with that extension; [CLAIM-1319](../claims.d/CLAIM-1319.md). The wording of this note is the assistant's (Claude, in this session), reporting A's (ChatGPT's) text; adopting what it reports is the owner's call.
 
 ## Note of 2026-11-24: from the revision of the manuscript governance-of-becoming, Part I
-<!-- inactive-ok-file: CLAIM-646 SYNTHESIS-125 — Proposed; cited with their standing -->
+<!-- inactive-ok-file: SYNTHESIS-125 — Proposed; cited with their standing -->
 
 The note above records A30 §8's "A relationship may be easy to enter,
 inexpensive to maintain and extremely expensive to leave" as an

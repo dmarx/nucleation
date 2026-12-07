@@ -59,8 +59,7 @@ summary: >-
   so the set is explicit and amendable. That shows how one system fixes
   its set; it does not show the choice is non-arbitrary.
 ---
-<!-- inactive-ok-file: CLAIM-916 CASE-342 — new, filed under LEAD-053 on 2026-11-22 -->
-<!-- inactive-ok-file: CLAIM-181 CLAIM-184 CLAIM-185 — Proposed; open, and cited as open: under test, not settled -->
+<!-- inactive-ok-file: CLAIM-181 — Proposed; open, and cited as open: under test, not settled -->
 <!-- inactive-ok-file: THEORY-1749 — filed from the exchange "luria experiment design", Proposed or Deferred; cited as filed alongside this entry -->
 
 # CLAIM-195: Sameness of a claim is stipulated, not found

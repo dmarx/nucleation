@@ -58,7 +58,7 @@ summary: >-
   or by relations that govern them.
 ---
 <!-- inactive-ok-file: THEORY-1300 ARG-051 — Proposed or Open; companion reading, question and inference, cited as open -->
-<!-- inactive-ok-file: THEORY-882 CLAIM-484 — Proposed; the PP account and the claim this one is set beside, cited as open -->
+<!-- inactive-ok-file: THEORY-882 — Proposed; the PP account and the claim this one is set beside, cited as open -->
 <!-- inactive-ok-file: THEORY-2265 — new in this filing and Proposed or Rejected; the reading of LEAD-141, cited as open -->
 
 # THEORY-1296: Deliberation selects from mind-wandering's stream

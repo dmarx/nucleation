@@ -20,7 +20,6 @@ summary: >-
   for attitudes other than binary judgments, and the record holds no such
   result.
 ---
-<!-- inactive-ok-file: THEORY-125 — Proposed; Huebner's collective emotion, named as the attitude kind the question would test -->
 
 # QUESTION-152: Does the impossibility of robustly rational proposition-wise aggregation extend from categorical judgments to corporate attitudes in general: degrees of belief, desires, intentions or emotions?
 

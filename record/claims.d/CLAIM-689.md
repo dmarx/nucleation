@@ -62,7 +62,7 @@ summary: >-
   the owner's call.
 ---
 <!-- inactive-ok-file: CLAIM-680 — Proposed; cited with its standing -->
-<!-- inactive-ok-file: THEORY-1853 THEORY-1843 ARG-108 — filed from the exchange "Analyze technological civilization trap" or its readings of 2026-11-13, Proposed -->
+<!-- inactive-ok-file: ARG-108 — filed from the exchange "Analyze technological civilization trap" or its readings of 2026-11-13, Proposed -->
 <!-- inactive-ok-file: QUESTION-057 — Deferred; the authenticity line's question of avowal, cited for the boundary -->
 
 # CLAIM-689: Social origin does not discredit a want

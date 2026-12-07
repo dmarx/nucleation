@@ -127,9 +127,9 @@ summary: >-
   opportunity for it sits in a process, and what automation does to it.
 ---
 <!-- unresolved-ok-file: CLAIM-tmp11xvc — the continuation filing's entries, folded into this record's at the reconciliation of 2026-11-18 and never merged; named for provenance -->
-<!-- inactive-ok-file: CLAIM-731 CLAIM-715 CLAIM-730 CASE-285 — filed from the continuation of the same exchange on 2026-11-17, Proposed -->
+<!-- inactive-ok-file: CLAIM-715 CLAIM-730 — filed from the continuation of the same exchange on 2026-11-17, Proposed -->
 <!-- inactive-ok-file: CASE-250 — Proposed; a case that uses "friction" in another sense -->
-<!-- inactive-ok-file: LIT-2660 TERM-125 — Proposed or Deferred; filed from the exchange "Assess Depp Heard Abuse" or its readings, cited with its standing -->
+<!-- inactive-ok-file: LIT-2660 — Proposed or Deferred; filed from the exchange "Assess Depp Heard Abuse" or its readings, cited with its standing -->
 <!-- inactive-ok-file: LIT-2676 — Proposed or Deferred; filed from the exchange "Assess Depp Heard Abuse" or its readings, cited with its standing -->
 # CLAIM-710: Removing friction can remove interruptibility
 
@@ -357,7 +357,6 @@ yet effective. Relation: none.
 Bovens and Zouridis 2002, read from the authors' manuscript ([NOTE-2030](../notes.d/NOTE-2030.md), [THEORY-1938](../theory.d/THEORY-1938.md)): it corroborates the claim independently ([THEORY-1938](../theory.d/THEORY-1938.md) carries `corroborates`). Automating a step "demands the standardization and formalization of the preceding steps" (ms p. 9), until officers "merely pressed a button to indicate their acceptance of the computer's decisions", and "Only if the student lodged a formal objection was the application referred for assessment by a living person" (ms p. 10). The places where a case could be weighed or redirected are gone except one the affected person must open; the authors' hardship clauses are attempts to put such places back. The paper does not use the language of friction. No status changes.
 
 ## Note of 2026-11-22: [CASE-285](../cases.d/CASE-285.md) run by simulation
-<!-- inactive-ok-file: CASE-316 CLAIM-879 — new; the executed study and claim of LEAD-068, filed 2026-11-22 -->
 <!-- inactive-ok-file: CLAIM-711 — Proposed; cited in the note of 2026-11-22 on LEAD-068's simulation -->
 
 [CASE-316](../cases.d/CASE-316.md) carries out [CASE-285](../cases.d/CASE-285.md) in a queueing model. The model has no handoffs or approvals; its "friction" is the time before an action becomes irreversible, and taking that time away, with the overseer unchanged, removed intervention: 0.994 of objectionable actions stopped at the slow speed, 0.396 at ten times it. That is [LEAD-068](../leads.d/LEAD-068.md)'s "what would count" for the "exposes" reading, in stipulated form. Precommitted limits that hold what they catch and delay nothing else won back their coverage with little delay. Two readings of that, which the record leaves to the owner ([TERM-125](../terms.d/TERM-125.md)):

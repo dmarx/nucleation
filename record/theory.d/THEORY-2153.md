@@ -1,6 +1,6 @@
 ---
 number: 2153
-status: Proposed
+status: Active
 formerly:
 - THEORY-tmp6808g
 promote_when: >-
@@ -17,7 +17,15 @@ statement: >-
   above 1 + √γ has a squared overlap with the population eigenvector tending
   to (1 − γ/(ℓ − 1)²)/(1 + γ/(ℓ − 1)), and that below the threshold the
   overlap tends to zero
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". It is a premise of entries a manuscript's argument works in, and
+    the review found nothing on the record against holding it.
 tags:
 - mathematics
 - mathematical-statistics
@@ -31,7 +39,7 @@ summary: >-
   does not prove ([ARG-143](../arguments.d/ARG-143.md)). Proposed until Theorem 4 is confirmed.
 ---
 <!-- inactive-ok-file: NOTE-2238 — Skimmed; the reading this account is filed from -->
-<!-- inactive-ok-file: CLAIM-799 CASE-301 ARG-143 — Proposed; the entries this reading carries, and the argument of 2026-11-21 -->
+<!-- inactive-ok-file: ARG-143 — Proposed; the entries this reading carries, and the argument of 2026-11-21 -->
 
 # THEORY-2153: Spiked eigenvector overlap has a closed form
 

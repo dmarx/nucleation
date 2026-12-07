@@ -64,7 +64,7 @@ uses:
 - TERM-193
 ---
 <!-- inactive-ok-file: CLAIM-1498 — not in force; named in the line-hygiene history note as relation targets -->
-<!-- inactive-ok-file: CLAIM-442 CLAIM-655 CLAIM-1480 CLAIM-1430 — Proposed, Rejected or new; filed or cited in the filing of 2026-11-28 from the exchange "Explain Questions Answer Game" -->
+<!-- inactive-ok-file: CLAIM-442 CLAIM-1480 CLAIM-1430 — Proposed, Rejected or new; filed or cited in the filing of 2026-11-28 from the exchange "Explain Questions Answer Game" -->
 
 # CLAIM-1484: A curator can shape its receivers' evaluation while hearing them only through compressed proxies
 

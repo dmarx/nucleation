@@ -62,7 +62,7 @@ summary: >-
 works:
 - hyperarticles
 ---
-<!-- inactive-ok-file: CLAIM-1273 CLAIM-1223 CLAIM-1229 CLAIM-004 CLAIM-668 CLAIM-617 — Proposed; the claims it complements or defers to, and neighbours cited as open -->
+<!-- inactive-ok-file: CLAIM-1273 CLAIM-1223 CLAIM-1229 CLAIM-004 — Proposed; the claims it complements or defers to, and neighbours cited as open -->
 <!-- inactive-ok-file: CLAIM-006 — Superseded; cited as the record's own instance of a retired claim -->
 
 # CLAIM-1224: Contribution is not the unit of publication

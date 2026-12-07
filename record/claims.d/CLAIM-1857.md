@@ -38,7 +38,7 @@ summary: >-
   the exchange "Universal Memory Schema Argument"); adopting it is the
   owner's call.
 ---
-<!-- inactive-ok-file: TERM-182 CLAIM-1639 — Proposed; the record's term for consolidation, and the claim on developmental inadequacy -->
+<!-- inactive-ok-file: TERM-182 — Proposed; the record's term for consolidation, and the claim on developmental inadequacy -->
 
 # CLAIM-1857: Representational development is the selective reallocation of resolution, refining in some places and coarsening in others, not monotone consolidation
 

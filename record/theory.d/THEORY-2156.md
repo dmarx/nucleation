@@ -1,6 +1,6 @@
 ---
 number: 2156
-status: Proposed
+status: Active
 formerly:
 - THEORY-tmpkoje5
 title: 'Fits fail at the model manifold''s boundaries'
@@ -24,7 +24,15 @@ promote_when: >-
   four-exponential test started near a boundary, finding the
   accelerated success rate clearly higher. The generality the authors
   "suggest" is not part of the title and is not asked for here.
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". It is a premise of entries a manuscript's argument works in, and
+    the review found nothing on the record against holding it.
 tags:
 - information-geometry
 - model-comparison
@@ -41,7 +49,6 @@ summary: >-
   (an observation in one model) are separate, and neither is a theorem;
   the fuller treatment is [LIT-3009](../literature.d/LIT-3009.md) ([THEORY-2155](THEORY-2155.md)).
 ---
-<!-- inactive-ok-file: THEORY-2155 — Proposed or Rejected entries filed on 2026-11-21 from the exchange "Rich Get Richer Power Laws" and from the readings of its works, or Deferred works not yet read -->
 
 # THEORY-2156: Fits fail at the model manifold's boundaries
 

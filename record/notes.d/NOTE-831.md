@@ -29,7 +29,6 @@ summary: >-
   hundredfold, and its forced and stochastic responses exceed those of
   the normal system with the same spectrum.
 ---
-<!-- inactive-ok-file: CLAIM-186 — Proposed; the claim this reading bears on, open -->
 <!-- inactive-ok-file: THEORY-323 — Proposed; the account this reading files -->
 
 # NOTE-831: Farrell & Ioannou — Generalized Stability Theory I

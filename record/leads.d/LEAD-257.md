@@ -39,7 +39,7 @@ summary: >-
   which [CLAIM-670](../claims.d/CLAIM-670.md) states in prose. The wording is the assistant's
   (Claude, in this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1237 CLAIM-670 TERM-123 TERM-124 — Proposed or new; the computation this extends, the claim it would model, the bargaining case, and the terms a verdict would need -->
+<!-- inactive-ok-file: CLAIM-670 TERM-124 — Proposed or new; the computation this extends, the claim it would model, the bargaining case, and the terms a verdict would need -->
 
 # LEAD-257: Price the provider's side of the decaying fallback: with the supplier's cost of supply in the model, find whether it prefers to supply past the party's capacity deadline, and under which supply rules
 

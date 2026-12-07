@@ -57,7 +57,6 @@ summary: >-
   owner's call.
 ---
 
-<!-- inactive-ok-file: TERM-158 — Proposed; entries filed from this exchange or neighbours cited, not leaned on as in force -->
 
 # CLAIM-1118: Diversity without coverage needs another metric
 

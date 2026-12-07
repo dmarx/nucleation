@@ -1,6 +1,6 @@
 ---
 number: 1670
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmp90cjn
 title: 'A successful intervention can conceal the evidence of its own necessity'
@@ -11,7 +11,15 @@ statement: >-
   that the intervention is needed; the acting agent, by changing the world,
   becomes the holder of evidence others can no longer get, and so a source
   of their dependence, even when the change is beneficial
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -55,8 +63,7 @@ summary: >-
   is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-1699 — Proposed; the entry A cited for this claim's mechanism -->
-<!-- inactive-ok-file: CLAIM-702 CLAIM-1266 — Proposed; cited as neighbours and as the converse, not as settled -->
+<!-- inactive-ok-file: CLAIM-1266 — Proposed; cited as neighbours and as the converse, not as settled -->
 
 # CLAIM-1670: A successful intervention can conceal the evidence of its own necessity
 

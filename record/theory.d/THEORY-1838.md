@@ -31,7 +31,6 @@ summary: >-
   adopter's options.
 ---
 <!-- inactive-ok-file: NOTE-1943 — filed from the exchange "Analyze technological civilization trap" or its readings of 2026-11-13, Skimmed -->
-<!-- inactive-ok-file: CLAIM-677 — filed from the exchange "Analyze technological civilization trap" (2026-11-13), Proposed -->
 
 # THEORY-1838: Technology has tendencies of its own
 

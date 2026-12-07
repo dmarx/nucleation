@@ -1,6 +1,6 @@
 ---
 number: 1552
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmpvdk7o
 title: "Concern for a constituent and the constituent's authority vary independently"
@@ -13,7 +13,15 @@ statement: >-
   concern, as rights enforced apart from anyone's sympathy are; or neither;
   and concern can be autonomy-supporting, directed at the constituent's
   capacity to form and pursue concerns of its own, rather than assimilative
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -50,7 +58,7 @@ summary: >-
   call.
 ---
 
-<!-- inactive-ok-file: CLAIM-1320 CLAIM-680 THEORY-1968 — Proposed, Deferred, Unfetched or new; filed or cited in the filing of 2026-11-28 from the exchange "Hyper Palatable Foods Explained" -->
+<!-- inactive-ok-file: CLAIM-680 THEORY-1968 — Proposed, Deferred, Unfetched or new; filed or cited in the filing of 2026-11-28 from the exchange "Hyper Palatable Foods Explained" -->
 
 # CLAIM-1552: Concern for a constituent and the constituent's authority vary independently
 

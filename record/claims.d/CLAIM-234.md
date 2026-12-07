@@ -51,12 +51,10 @@ summary: >-
   reading of the record. It is minor because [CLAIM-068](CLAIM-068.md) is off the central
   chains, and it does not say stances are not stabilized by transmission.
 ---
-<!-- inactive-ok-file: CLAIM-068 — Proposed; open, and cited as the claim this objection is to -->
 <!-- inactive-ok-file: THEORY-167 THEORY-173 — Proposed; the readings whose scope is described, cited for what they measure, not as settled -->
 <!-- inactive-ok-file: LIT-768 until 2027-02-10 — Unavailable; a premise this entry depends on (`grounds`): no lawful copy was reached, so the grounds it gives are unread; ask again whether this entry still holds -->
 <!-- inactive-ok-file: CLAIM-059 — Proposed; cited as the claim CLAIM-068 feeds, not as settled -->
 <!-- inactive-ok-file: CLAIM-115 CLAIM-139 — Superseded, by CLAIM-220 and CLAIM-204 respectively; the central theses CLAIM-068 does not feed, cited as they stood -->
-<!-- inactive-ok-file: CLAIM-090 — Proposed or open; cited in the note of 2026-10-10 for what the documented case bears on, not as settled -->
 <!-- inactive-ok-file: ARG-027 — Rejected; the argument this claim moved to -->
 <!-- inactive-ok-file: CLAIM-066 until 2027-01-28 — Superseded; moved to an argument the same day, cited for what it said of the readings -->
 

@@ -36,7 +36,7 @@ summary: >-
   Named in [QUESTION-285](../questions.d/QUESTION-285.md) and [CASE-239](../cases.d/CASE-239.md). Filed by the backlog audit of
   2026-11-19.
 ---
-<!-- inactive-ok-file: CASE-238 CASE-239 CASE-240 CASE-242 — Proposed; cited in the backlog audit of 2026-11-19 -->
+<!-- inactive-ok-file: CASE-238 CASE-240 CASE-242 — Proposed; cited in the backlog audit of 2026-11-19 -->
 
 # LEAD-177: Construct systems with identical sensory correlations but different memory persistence, downstream use and adaptive capacity, starting with a forager that learns its own failure criteria
 

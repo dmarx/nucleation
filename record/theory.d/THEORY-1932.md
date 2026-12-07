@@ -1,6 +1,6 @@
 ---
 number: 1932
-status: Proposed
+status: Active
 formerly:
 - THEORY-tmpesp6v
 title: 'Uber safety culture contributed to Tempe crash'
@@ -12,7 +12,7 @@ statement: >-
   inadequate safety culture, through poor risk assessment, rarely exercised
   oversight and no countermeasures to automation complacency, contributed to
   the crash and to the operator's distraction itself
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-11-18'
@@ -29,6 +29,13 @@ history:
     to automation complacency, all consequences of its safety culture,
     so that cause was divided between the operator and the organization
     that set her task"
+- version: 3
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". It is a premise of entries a manuscript's argument works in, and
+    the review found nothing on the record against holding it.
 tags:
 - philosophy-of-technology
 - ethics
@@ -46,7 +53,7 @@ bears_on:
 corroborates:
 - CLAIM-707
 ---
-<!-- inactive-ok-file: CASE-292 CLAIM-707 — Proposed or Unfetched; entries the second reading bears on, cited with their standing -->
+<!-- inactive-ok-file: CLAIM-707 — Proposed or Unfetched; entries the second reading bears on, cited with their standing -->
 <!-- unresolved-ok-file: THEORY-tmp4utz4 — removed at the reconciliation of 2026-11-18; named for provenance -->
 
 # THEORY-1932: Uber safety culture contributed to Tempe crash

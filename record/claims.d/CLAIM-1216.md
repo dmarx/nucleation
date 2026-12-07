@@ -1,6 +1,6 @@
 ---
 number: 1216
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmp18v1o
 title: 'Expectations can be structural, not represented'
@@ -10,7 +10,15 @@ statement: >-
   presupposition can be realized in a capacity it has stopped maintaining,
   so that it no longer needs, or no longer knows how, to do the thing for
   itself
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -109,7 +117,6 @@ formation of a reciprocally maintained contract."
 
 ## Note of 2026-11-28: the exchange "Explain Questions Answer Game", U2–A3, U3–A5
 
-<!-- inactive-ok-file: CLAIM-1237 CLAIM-1528 CLAIM-1530 — Proposed, Deferred or new; the entries this note of 2026-11-28 names -->
 
 Two applications, in A's voice. A3 §7: through repeated exchange each
 side stops maintaining what the other reliably supplies, so "The

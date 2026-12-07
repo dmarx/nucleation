@@ -58,7 +58,7 @@ summary: >-
   adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: ARG-275 CASE-437 CLAIM-1545 CLAIM-1561 — Proposed, Deferred, Unfetched or new; filed or cited in the filing of 2026-11-28 from the exchange "Hyper Palatable Foods Explained" -->
+<!-- inactive-ok-file: ARG-275 CASE-437 — Proposed, Deferred, Unfetched or new; filed or cited in the filing of 2026-11-28 from the exchange "Hyper Palatable Foods Explained" -->
 
 # CLAIM-1549: The exchange's recursive voice model shows no lasting lag after reform, no sudden dissent and no silence from futility
 

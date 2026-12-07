@@ -40,7 +40,6 @@ summary: >-
   memory. A mechanical study; its organizational reading is an analogy.
   Adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CASE-198 — Proposed; the entries filed beside it on 2026-11-05, cited as filed, nothing here rests on their being settled -->
 
 # CASE-208: A prestressed Kresling stack
 

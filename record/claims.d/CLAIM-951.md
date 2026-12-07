@@ -1,6 +1,6 @@
 ---
 number: 951
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmpk6abl
 title: 'A partial loop can need more outside supply'
@@ -12,13 +12,21 @@ statement: >-
   progress toward closure: in one kinetic construction the loop cut the
   supply needed only while turnover stayed below about 0.73, where what it
   made equalled the extra constraint needed to offset its draw on material
-version: 1
+version: 2
 history:
 - version: 1
   date: '2026-11-22'
   note: >-
     Filed 2026-11-22 by the assistant, carrying out LEAD-093, from the
     runs of CASE-365.
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active at the owner's word ("open the follow-up PR as recommended"),
+    in the follow-up to the promotion review of 2026-12-07 (ADR-tmp0ao99;
+    the curation entry of 2026-12-07 08:56, section 10): the review found
+    nothing against holding it, and the premises that held it are now in
+    force.
 role: thesis
 warrant: demonstrated
 defeated_if: >-
@@ -48,7 +56,6 @@ summary: >-
   to 18 % of their teachers themselves (k_T from 0.85 to 1.5). The wording is the assistant's
   (Claude, in this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CASE-365 — new; the run this claim is drawn from -->
 
 # CLAIM-951: A partial loop can need more outside supply
 

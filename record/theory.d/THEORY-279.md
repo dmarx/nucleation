@@ -1,6 +1,6 @@
 ---
 number: 279
-status: Proposed
+status: Active
 formerly:
 - THEORY-tmpqq175
 promote_when: >-
@@ -21,7 +21,7 @@ statement: >-
   Early in training, image classifiers and language models act on the
   low-order statistics of their inputs, first-order before second-order, and
   later lose that sensitivity as they come to use higher-order structure
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-10-26'
@@ -31,6 +31,13 @@ history:
     show the same low-order-first shape inside one network, at the
     level of heads and of features; neither meets the promote_when. The
     account is unchanged.
+- version: 3
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". It is a premise of entries a manuscript's argument works in, and
+    the review found nothing on the record against holding it.
 tags:
 - learning-theory
 - shortcut-learning

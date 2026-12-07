@@ -82,7 +82,6 @@ bears_on:
 bounds:
 - CLAIM-383
 ---
-<!-- inactive-ok-file: CLAIM-186 — Proposed; the claim that cites this paper, open -->
 <!-- inactive-ok-file: THEORY-323 — Proposed; the general account this case falls under -->
 
 # THEORY-304: Non-normality makes stable shear flows grow

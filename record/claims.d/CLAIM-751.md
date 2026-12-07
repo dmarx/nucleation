@@ -1,6 +1,6 @@
 ---
 number: 751
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmpx4kjt
 title: 'Provenance can be carried without blame'
@@ -10,7 +10,7 @@ statement: >-
   operator's distraction to her company's safety culture and the state's
   oversight and addressed its recommendations to them, so blame is one
   carrier of upstream provenance and not its only source
-version: 3
+version: 4
 history:
 - version: 2
   date: '2026-11-22'
@@ -24,6 +24,13 @@ history:
     Joins the work atlas (ADR-149): the hyperarticle atlas v0.3
     states its proposition without citing it, in scope 13. No other
     change.
+- version: 4
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -77,7 +84,7 @@ works:
 - governance-of-becoming
 - organizational-origins-of-misalignment
 ---
-<!-- inactive-ok-file: CLAIM-733 CASE-292 TERM-127 — Proposed; filed from the exchange "Assess Depp Heard Abuse" and its readings, cited with their standing -->
+<!-- inactive-ok-file: TERM-127 — Proposed; filed from the exchange "Assess Depp Heard Abuse" and its readings, cited with their standing -->
 <!-- inactive-ok-file: CLAIM-750 ARG-118 THEORY-1998 — new; filed with this claim -->
 
 # CLAIM-751: Provenance can be carried without blame
@@ -159,14 +166,13 @@ the carrier that reaches there.
   liability, not judgement of practices.
 
 ## Note of 2026-11-22: CSB reports alongside the Tempe report
-<!-- inactive-ok-file: CASE-335 — new; the pilot and its finding, filed for LEAD-119 on 2026-11-22 -->
 
 In the pilot [CASE-335](../cases.d/CASE-335.md), 7 of the 10 most recent CSB investigations, by a body outside the companies it investigates whose findings may not be used in damages suits, trace causes above the site's engineering. Five of them reach corporate governance or oversight, funding, or regulatory gaps, and 9 address recommendations above the team. One, PEMEX Deer Park, stops at site procedures. That is more instances of this claim's existence statement, not a test of its defeater, which needs blame-based processes on the same failures. One coder, the assistant (Claude, Opus 5.5), of the same model family that wrote the claim tested and the codebook, coding with the prediction known: the pilot is not independent. The arms differ in domain and severity (software outages against chemical accidents) as well as in who reviews.
 
 No status changes.
 
 ## Note of 2026-11-22: the Tempe prosecution, read: the blame-based process on the same failure stopped at the operator
-<!-- inactive-ok-file: CLAIM-1005 ARG-232 — new; filed by the lead run on 2026-11-22 -->
+<!-- inactive-ok-file: ARG-232 — new; filed by the lead run on 2026-11-22 -->
 
 Read for [LEAD-189](../leads.d/LEAD-189.md) on 2026-11-22: the AP's report of the plea, with NPR's reports of the declination and the charge ([THEORY-2289](../theory.d/THEORY-2289.md); [NOTE-2389](../notes.d/NOTE-2389.md), [NOTE-2397](../notes.d/NOTE-2397.md), [NOTE-2398](../notes.d/NOTE-2398.md)). The theory now `corroborates` this claim. This claim's "What it does not say" had left "prosecution and press" unread.
 

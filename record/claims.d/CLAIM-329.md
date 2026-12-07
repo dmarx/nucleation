@@ -143,8 +143,6 @@ summary: >-
   §4.3's of 2026-10-13 and did not file it. It does not say what must be
   transmitted, or settle branching successors.
 ---
-<!-- inactive-ok-file: CASE-223 — filed from the same exchange, Proposed -->
-<!-- inactive-ok-file: CLAIM-617 — filed from the same exchange, Proposed -->
 <!-- inactive-ok-file: LIT-1381 — Deferred; works registered unread, or entries set aside, cited as such -->
 <!-- inactive-ok-file: CLAIM-417 — Proposed; claims, questions, terms and readings cited as open, nothing here rests on their being settled -->
 <!-- inactive-ok-file: THEORY-418 — Proposed; cited in the note of 2026-10-21, nothing here rests on them -->
@@ -375,7 +373,6 @@ Promoted by the status review of this date. The note of 2026-10-30 named three t
 
 ## Note of 2026-11-23: the criterion as participants applied it, in open-source successions
 
-<!-- inactive-ok-block: CASE-411 CLAIM-1158 — new, Proposed; the run and the claim it supports -->
 [CASE-411](../cases.d/CASE-411.md) coded eight contested open-source successions. Where the
 creator or the body of core maintainers moved (Hudson to Jenkins, freenode
 to Libera Chat), the community's recognition went with them against the

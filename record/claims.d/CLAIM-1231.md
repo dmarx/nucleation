@@ -1,6 +1,6 @@
 ---
 number: 1231
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmp4zii5
 title: 'Normative capture is self-sealing'
@@ -9,7 +9,7 @@ statement: >-
   complaints against it are judged, so that a party objecting to its terms
   is counted as the party violating them; this normative capture is
   self-sealing, since the objection is heard only in the terms it contests
-version: 2
+version: 3
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -28,6 +28,13 @@ history:
     #918): complements CLAIM-727, as proposed in the black-sheep
     sections of the line summaries, rechecked and checked against
     ADR-085. No other change.
+- version: 3
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 tags:
 - society-and-governance
 - ethics
@@ -59,7 +66,7 @@ summary: >-
   Normativity'); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: TERM-066 CLAIM-624 CLAIM-1279 THEORY-145 — Proposed; the term this extends, the held claim on occlusion, the claims filed with this from A22, and Argyris's account of self-sealing -->
+<!-- inactive-ok-file: TERM-066 CLAIM-624 — Proposed; the term this extends, the held claim on occlusion, the claims filed with this from A22, and Argyris's account of self-sealing -->
 
 # CLAIM-1231: Normative capture is self-sealing
 

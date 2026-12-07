@@ -1,6 +1,6 @@
 ---
 number: 451
-status: Proposed
+status: Active
 formerly:
 - CASE-tmpenx6a
 title: 'Family policing under a protective mandate'
@@ -11,7 +11,15 @@ statement: >-
   protect them, with the families depending for staying together on the
   discretion of caseworkers and courts they have little effective means to
   challenge: care's authority used as control
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 standing: documented
 kind: reported-study
 tags:
@@ -34,7 +42,7 @@ summary: >-
   assistant's (Claude, in this session), from its prior knowledge of Torn
   Apart; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: LIT-3412 CLAIM-682 — Deferred or Proposed; the unread work the case is known from and the held claim it illustrates -->
+<!-- inactive-ok-file: LIT-3412 — Deferred or Proposed; the unread work the case is known from and the held claim it illustrates -->
 
 # CASE-451: Family policing under a protective mandate
 

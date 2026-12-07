@@ -1,6 +1,6 @@
 ---
 number: 119
-status: Proposed
+status: Current
 formerly:
 - SYNTHESIS-tmp69tyj
 title: 'A power law does not identify its mechanism'
@@ -13,7 +13,7 @@ statement: >-
   separation of scales fits a continuous transition approached from below;
   and what survives a change of scale is counted by several effective
   dimensions whose agreement is open
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-11-23'
@@ -21,6 +21,13 @@ history:
     At the synthesis review of 2026-11-23, coverage: added QUESTION-506,
     an in-force entry of the line no account integrated, to the components
     filed after the coverage check. The title is unchanged.
+- version: 3
+  date: '2026-12-07'
+  note: >-
+    Current in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 defeated_if: >-
   A component misstated or misattributed here, with its scope conditions;
   an in-force entry of the formal-apparatus line on power laws, scale-free
@@ -97,10 +104,8 @@ bears_on:
 <!-- inactive-ok-file: LIT-3041 — Deferred; the reply to Broido and Clauset, registered and unread -->
 <!-- inactive-ok-file: ARG-167 — Rejected; the route from Broido and Clauset to CLAIM-841 -->
 <!-- inactive-ok-file: ARG-141 — Proposed; the argument corrected on 2026-11-22 -->
-<!-- inactive-ok-file: TERM-138 — Proposed; filed 2026-11-21 -->
-<!-- inactive-ok-file: CLAIM-826 ARG-125 ARG-127 — Proposed or Rejected; filed 2026-11-21 after the coverage check -->
-<!-- inactive-ok-file: CLAIM-803 CLAIM-817 CLAIM-830 CLAIM-824 CLAIM-795 CLAIM-815 CLAIM-796 CLAIM-806 CLAIM-841 CLAIM-846 CLAIM-810 CLAIM-850 ARG-129 TERM-142 TERM-139 CLAIM-840 CLAIM-845 CLAIM-829 ARG-136 CLAIM-832 CASE-303 CASE-305 CLAIM-805 TERM-141 CLAIM-849 CLAIM-825 CLAIM-820 TERM-135 CLAIM-836 CLAIM-809 CLAIM-814 ARG-148 — new and Proposed or Open; components filed from the exchange "Rich Get Richer Power Laws" on 2026-11-21 -->
-<!-- inactive-ok-file: CLAIM-769 THEORY-777 THEORY-2041 — Proposed; held components, cited with their standing -->
+<!-- inactive-ok-file: ARG-125 ARG-127 — Proposed or Rejected; filed 2026-11-21 after the coverage check -->
+<!-- inactive-ok-file: CLAIM-803 CLAIM-817 CLAIM-830 CLAIM-824 CLAIM-795 CLAIM-815 CLAIM-796 CLAIM-806 CLAIM-841 CLAIM-846 CLAIM-810 CLAIM-850 ARG-129 TERM-142 CLAIM-840 CLAIM-845 CLAIM-829 ARG-136 CLAIM-832 CLAIM-805 CLAIM-820 CLAIM-836 — new and Proposed or Open; components filed from the exchange "Rich Get Richer Power Laws" on 2026-11-21 -->
 <!-- inactive-ok-file: SYNTHESIS-088 SYNTHESIS-075 SYNTHESIS-084 — Proposed or new; accounts this one sits beside -->
 <!-- inactive-ok-file: THEORY-2150 — Proposed; the reading of 2026-11-21 -->
 <!-- inactive-ok-file: THEORY-2176 THEORY-2175 THEORY-2177 CLAIM-857 — Proposed; the readings of 2026-11-22 and the assistant's condition on the spread -->

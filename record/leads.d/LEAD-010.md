@@ -25,7 +25,6 @@ summary: >-
   primary estimand the minimum adaptation budget to a reliability
   threshold.
 ---
-<!-- inactive-ok-file: CASE-294 CLAIM-758 — Proposed or newly filed; cited in this filing of 2026-11-19 -->
 
 # LEAD-010: Calibrate the Pythia study: pilot two task families on four checkpoints of one model and confirm that each family is learnable and that adaptation cost is measurable before any arm is added
 

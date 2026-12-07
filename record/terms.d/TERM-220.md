@@ -1,6 +1,6 @@
 ---
 number: 220
-status: Proposed
+status: Active
 formerly:
 - TERM-tmp98vx1
 title: 'relinquishing necessity'
@@ -11,7 +11,15 @@ statement: >-
   freedom no longer contingent on one's continuing participation, without
   withdrawing from the relationship; a reformulation of making oneself
   unnecessary that does not imply that one's value lies in one's utility
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 tags:
 - ethics
 - agency
@@ -31,7 +39,6 @@ summary: >-
   A12 of the exchange "Philosophical Discourse on Care Transfer");
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1425 — Proposed; cited as a neighbour -->
 
 # TERM-220: relinquishing necessity
 

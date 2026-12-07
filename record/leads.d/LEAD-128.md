@@ -34,9 +34,7 @@ advances:
 summary: >-
   Named in [CLAIM-358](../claims.d/CLAIM-358.md). Filed by the backlog audit of 2026-11-19.
 ---
-<!-- inactive-ok-file: CLAIM-358 — Proposed; cited in the backlog audit of 2026-11-19 -->
-<!-- inactive-ok-file: CLAIM-162 THEORY-070 — Proposed; the claim this lead also advances and the EVC account fitted, cited in the note of 2026-11-22 -->
-<!-- inactive-ok-file: CASE-382 CLAIM-981 — new in this batch; the study made for this lead and the finding it grounds -->
+<!-- inactive-ok-file: CLAIM-162 — Proposed; the claim this lead also advances and the EVC account fitted, cited in the note of 2026-11-22 -->
 
 # LEAD-128: Find or make a fit of the expected-value-of-control model in which control intensity falls with its cost
 

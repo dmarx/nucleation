@@ -53,7 +53,7 @@ summary: >-
   the exchange "Hyper Palatable Foods Explained"); adopting it is the
   owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-710 CLAIM-711 CLAIM-364 CLAIM-1559 CLAIM-1550 — Proposed; the held neighbours, and entries filed from the same exchange -->
+<!-- inactive-ok-file: CLAIM-710 CLAIM-711 — Proposed; the held neighbours, and entries filed from the same exchange -->
 
 # CLAIM-1563: Rewarding uninterrupted flow can select against the signals that should interrupt it
 

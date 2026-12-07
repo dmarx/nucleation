@@ -54,7 +54,7 @@ summary: >-
   Contracts, and Systemic Normativity"); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: ARG-260 CLAIM-624 CLAIM-1220 CLAIM-1274 CLAIM-1313 TERM-128 — Proposed, Deferred or Rejected; filed or cited in the filing of the exchange 'Memes, Contracts, and Systemic Normativity', whatever their standing -->
+<!-- inactive-ok-file: ARG-260 CLAIM-624 CLAIM-1274 CLAIM-1313 — Proposed, Deferred or Rejected; filed or cited in the filing of the exchange 'Memes, Contracts, and Systemic Normativity', whatever their standing -->
 
 # CLAIM-1295: Unitarism overreaches to conditions of correction
 

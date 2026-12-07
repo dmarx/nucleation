@@ -28,7 +28,6 @@ summary: >-
   branching, are open. Filed at the owner's turn of 2026-11-20 preferring
   "rate differences" to "scale separation".
 ---
-<!-- inactive-ok-file: THEORY-2137 CLAIM-780 — Proposed, Unfetched or new; filed in the readings of 2026-11-21 -->
 <!-- inactive-ok-file: CLAIM-781 — Proposed; filed in, or restated by, the contribution of 2026-11-20 on hierarchy and hyperbolicity -->
 
 # QUESTION-500: What rate ratio between the levels of a hierarchy, set against the spread of rates within a level and the size of the state space, is enough for a level to show in a chain's time geometry and keep its place in the tree: the proven sufficient factor, the square of the larger of the edge count and one less than the state count, is far above the ratios at which simulated hierarchies show

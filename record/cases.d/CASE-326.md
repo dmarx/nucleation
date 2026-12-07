@@ -63,7 +63,7 @@ summary: >-
   case differs, and that is the result [CLAIM-891](../claims.d/CLAIM-891.md) states. The wording is
   the assistant's (Claude, in this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-891 CLAIM-314 THEORY-351 — Proposed or new; filed or cited in this run of 2026-11-22 -->
+<!-- inactive-ok-file: CLAIM-314 — Proposed or new; filed or cited in this run of 2026-11-22 -->
 
 # CASE-326: One cost model for stored work
 
@@ -185,7 +185,6 @@ moment of a demand (the found brick) and a construction at a quiet moment
 - Anything about the record's own filings. The filing numbers are A11's
   construction and illustrative values. [CLAIM-303](../claims.d/CLAIM-303.md)'s caveat stands.
 
-<!-- inactive-ok-file: ARG-246 CLAIM-1319 — Proposed; filed or cited in the note of 2026-11-24 from the exchange 'Memes, Contracts, and Systemic Normativity', cited with their standing -->
 
 ## Note of 2026-11-24: the exchange 'Memes, Contracts, and Systemic Normativity', A30, a contract reading and its limit
 

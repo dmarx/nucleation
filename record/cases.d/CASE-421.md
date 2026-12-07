@@ -75,7 +75,7 @@ summary: >-
   compose as stated. The wording is the assistant's (Claude, in this
   session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CASE-238 CASE-239 CASE-240 CASE-241 CASE-242 CLAIM-649 CLAIM-651 THEORY-220 THEORY-1646 CLAIM-920 — Proposed; the cases this run builds and the claims and readings it bears on, cited with their standing -->
+<!-- inactive-ok-file: CASE-238 CASE-240 CASE-241 CASE-242 CLAIM-649 CLAIM-651 THEORY-220 THEORY-1646 CLAIM-920 — Proposed; the cases this run builds and the claims and readings it bears on, cited with their standing -->
 <!-- inactive-ok-file: CLAIM-1141 CLAIM-1110 — new; the claims filed from this run and the companion run of the top rung -->
 
 # CASE-421: Sensor-channel ladder and a learning forager

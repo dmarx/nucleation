@@ -18,7 +18,7 @@ summary: >-
   data-processing inequality for a fixed Markov chain and a drift bound,
   not a sufficiency result.
 ---
-<!-- inactive-ok-file: CLAIM-182 THEORY-157 — listed as material that may bear on this question, not as settled -->
+<!-- inactive-ok-file: THEORY-157 — listed as material that may bear on this question, not as settled -->
 <!-- inactive-ok-file: CLAIM-258 — Proposed; cited in a note of 2026-10-12 as open, for what each holds, not as settled -->
 
 # QUESTION-016: Under what conditions does iterated reconstruction preserve, or progressively destroy, task-relative sufficiency?

@@ -34,7 +34,6 @@ summary: >-
   "Branch · Branch · Propose Executive Summaries"); adopting it is the
   owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1390 — Proposed; the claim this objection denies -->
 
 # CLAIM-1621: Distributing alignment across an organization only relocates the alignment problem
 
@@ -67,6 +66,6 @@ not the premise.
 
 ## Note of 2026-12-05: Krier (2026), read
 
-<!-- inactive-ok-file: CLAIM-1640 THEORY-2549 — Proposed; the readings filed from Krier (2026) and the entries this note sets beside it -->
+<!-- inactive-ok-file: THEORY-2549 — Proposed; the readings filed from Krier (2026) and the entries this note sets beside it -->
 
 Krier (2026), read in full ([NOTE-2450](../notes.d/NOTE-2450.md)), is on the other side, with [CLAIM-1640](CLAIM-1640.md) (corroborated by [THEORY-2549](../theory.d/THEORY-2549.md)), but does not answer the regress. He grants it in his own terms: "Alignment is better understood as a continuous process rather than something one can 'solve'" (p.9), and "Trial and error is an inherent feature of the process of institutional alignment" (p.11). So the apparatus needs aligning in turn; what he denies is the objection's "nothing has been solved", on the ground that bounded, differentiated parts make failures "inspectable, and corrigible" (p.9). That is a reply to the conclusion, not to the premise. No change to the claim.

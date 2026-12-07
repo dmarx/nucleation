@@ -69,8 +69,7 @@ summary: >-
   stipulated matched pairs ([CASE-264](../cases.d/CASE-264.md), [CASE-229](../cases.d/CASE-229.md), [CASE-263](../cases.d/CASE-263.md), [ARG-055](../arguments.d/ARG-055.md)). A
   attributes the method to the owner correctly in A45 §13 and A59 §8.
 ---
-<!-- inactive-ok-file: CASE-264 CASE-229 CASE-263 ARG-055 CLAIM-364 — Proposed; the stipulated matched pairs and entries that already use the method -->
-<!-- inactive-ok-file: CASE-281 CASE-288 CLAIM-723 — filed from the same exchange, Proposed -->
+<!-- inactive-ok-file: CASE-263 — Proposed; the stipulated matched pairs and entries that already use the method -->
 
 # CLAIM-718: Verdicts as premises find organizational marks
 

@@ -1,6 +1,6 @@
 ---
 number: 295
-status: Proposed
+status: Active
 formerly:
 - CASE-tmpplox8
 title: 'A stipulated two-step acquisition'
@@ -9,7 +9,15 @@ statement: >-
   question it serves but cuts the cost of acquiring a second competence from
   10 to 1, so that acquiring it first is the best policy though each step
   alone shows a loss
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 standing: stipulated
 kind: construction
 tags:

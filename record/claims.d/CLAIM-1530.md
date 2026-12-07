@@ -1,10 +1,18 @@
 ---
 number: 1530
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmpf63mn
 title: 'Cheap generation moves the work of showing that a problem was solved from the producer to the reviewer'
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -51,10 +59,9 @@ summary: >-
   downstream. The claim is the owner's; the filing's wording.
 ---
 <!-- inactive-ok-file: CLAIM-1436 — Proposed; cited in the note of 2026-12-06 -->
-<!-- inactive-ok-file: CLAIM-1528 — Proposed; cited in the note of 2026-12-02 -->
 
-<!-- inactive-ok-file: CLAIM-1405 CLAIM-1244 CLAIM-705 THEORY-1651 — Proposed, Deferred or Skimmed; the held entries it names -->
-<!-- inactive-ok-file: CLAIM-1539 CLAIM-1542 CLAIM-730 CLAIM-1524 — Proposed; cited in the note of 2026-12-02 -->
+<!-- inactive-ok-file: CLAIM-1405 THEORY-1651 — Proposed, Deferred or Skimmed; the held entries it names -->
+<!-- inactive-ok-file: CLAIM-1539 CLAIM-1542 CLAIM-730 — Proposed; cited in the note of 2026-12-02 -->
 
 # CLAIM-1530: Cheap generation moves the work of showing that a problem was solved from the producer to the reviewer
 

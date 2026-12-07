@@ -84,8 +84,7 @@ summary: >-
   kernels in total variation, contraction coefficients do not exceed
   one.
 ---
-<!-- inactive-ok-file: CLAIM-773 CLAIM-191 — Proposed; filed in, or cited by, the contribution of 2026-11-20 on a formal account of drift -->
-<!-- inactive-ok-file: CLAIM-068 — Proposed; open, and cited as open: the claim, argument or reading is under test, not settled -->
+<!-- inactive-ok-file: CLAIM-191 — Proposed; filed in, or cited by, the contribution of 2026-11-20 on a formal account of drift -->
 
 # CLAIM-056: Sensitivity-weighted bound on chain drift
 

@@ -1,10 +1,17 @@
 ---
 number: 212
-status: Open
+status: Answered
 formerly:
 - QUESTION-tmp4627m
 title: "Does a one-off random shock to a prediction-market price persist for weeks on other platforms and at real-money stakes, and do the traders come to believe the shocked price?"
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Answered, at the owner's word in the promotion review of 2026-12-07:
+    "mark the eight questions Answered". Its answer THEORY-810 is Active
+    from the same change (ADR-049).
 tags:
 - social-science
 - epistemology

@@ -1,6 +1,6 @@
 ---
 number: 301
-status: Proposed
+status: Active
 formerly:
 - CASE-tmp59xy5
 title: 'Two-class Gaussian mixture, hidden direction'
@@ -9,7 +9,15 @@ statement: >-
   cosines vanish with dimension while a readout along the direction stays 84
   per cent accurate and PCA recovers the direction only above the BBP
   threshold
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 standing: stipulated
 kind: construction
 tags:
@@ -36,8 +44,7 @@ draws_on:
 - THEORY-2152
 - THEORY-2153
 ---
-<!-- inactive-ok-file: THEORY-2152 THEORY-2153 THEORY-2148 ARG-135 ARG-143 — Proposed; the readings and arguments of 2026-11-21 -->
-<!-- inactive-ok-file: THEORY-2186 — Proposed, Deferred or new; the readings of 2026-11-22 (Wang, Wu and Fan; Yang, Steinhardt and Hu; Ansuini and colleagues; Cai and colleagues; Martínez-Sánchez and colleagues), their arguments, and the entries they bear on -->
+<!-- inactive-ok-file: THEORY-2148 ARG-135 ARG-143 — Proposed; the readings and arguments of 2026-11-21 -->
 
 # CASE-301: Two-class Gaussian mixture, hidden direction
 

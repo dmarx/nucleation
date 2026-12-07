@@ -1,12 +1,12 @@
 {#- record/views.d/backlog-index.md.j2: the backlog's front page, the ten
-    most pressing Open leads of each method (ADR-tmpd32ny). -#}
+    most pressing Open leads of each method (ADR-172). -#}
 # Backlog
 
 *The record's Open leads by method, most pressing first: by `priority`, a
 number from 0 to 100, lower first and 50 when unset, then by `urgency`
 (high, medium, low). The first table is the leads an LLM agent could carry
 out alone (`delegation: agent`), whatever their method. Each method has a
-page with all its leads. Generated from the leads' frontmatter (ADR-tmpd32ny). Edit the leads, not this page.*
+page with all its leads. Generated from the leads' frontmatter (ADR-172). Edit the leads, not this page.*
 
 {% set method = none -%}
 {%- set delegation = "agent" -%}

@@ -1,6 +1,6 @@
 ---
 number: 110
-status: Proposed
+status: Active
 formerly:
 - TERM-tmpbxjmx
 title: 'ratchet effect'
@@ -8,7 +8,7 @@ statement: >-
   ratchet effect, in the incentive sense: a principal that cannot commit to
   future terms revises them on what an agent's performance reveals, so the
   agent distorts its performance to avoid worse terms; not Muller's ratchet
-version: 3
+version: 4
 history:
 - version: 2
   date: '2026-11-06'
@@ -21,6 +21,13 @@ history:
   note: >-
     Now draws on THEORY-1378: "It can stop learning altogether". First
     application of draws_on (ADR-095). No other change.
+- version: 4
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". It is a premise of entries a manuscript's argument works in, and
+    the review found nothing on the record against holding it.
 tags:
 - game-theory
 - society-and-governance
@@ -45,7 +52,6 @@ draws_on:
 ---
 <!-- inactive-ok-file: LIT-2062 LIT-1573 — Unfetched; works cited for their published abstract or as the source of a sense, nothing here rests on them -->
 <!-- inactive-ok-file: THEORY-1371 CASE-173 — Proposed; an account and a case cited as filed, nothing here rests on their being settled -->
-<!-- inactive-ok-file: CASE-200 — Proposed or new; entries of 2026-11-05 filed from the pasted synthesis on constraint architectures, cited as open -->
 
 # TERM-110: ratchet effect
 

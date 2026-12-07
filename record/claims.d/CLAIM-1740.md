@@ -34,7 +34,6 @@ summary: >-
   put as a principle for Luria's design. The wording is A's; adopting it
   is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1451 — Proposed, Rejected or new; entries this filing cites as open -->
 
 # CLAIM-1740: A governed record should compile the recurring regulatory operation, not the assumption that executing it settles the question that motivated it
 

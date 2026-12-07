@@ -1,6 +1,6 @@
 ---
 number: 2120
-status: Proposed
+status: Active
 formerly:
 - THEORY-tmpqxwyk
 title: 'Focal points let people coordinate tacitly'
@@ -11,7 +11,15 @@ statement: >-
   of mutual expectations on conspicuous terms such as equal splits, round
   numbers, precedent and natural boundaries settles where explicit bargains
   and tacit limits in war come to rest, even against one party's interest
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 source:
 - LIT-2894
 bears_on:
@@ -49,7 +57,7 @@ expectations. Tacit limits in war must be qualitative to be recognized.
 Informal questionnaires and historical examples.
 
 ## Note of 2026-11-20: not available at age three
-<!-- inactive-ok-file: THEORY-2112 THEORY-2121 LIT-2909 THEORY-2113 CLAIM-766 — Proposed, Unavailable or newly filed; readings and the claim cited -->
+<!-- inactive-ok-file: THEORY-2121 LIT-2909 THEORY-2113 — Proposed, Unavailable or newly filed; readings and the claim cited -->
 
 Read against the developmental literature of 2026-11-20, this account's
 coordination by mutual expectation is not available to three-year-olds:

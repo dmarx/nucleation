@@ -47,7 +47,7 @@ complements:
 - CLAIM-1443
 ---
 
-<!-- inactive-ok-file: ARG-265 CASE-428 CASE-429 CASE-431 CASE-432 CLAIM-1443 — Rejected, Proposed or otherwise not in force; the route this claim states the finding of, and the entries around it -->
+<!-- inactive-ok-file: ARG-265 CASE-429 CASE-432 CLAIM-1443 — Rejected, Proposed or otherwise not in force; the route this claim states the finding of, and the entries around it -->
 
 # CLAIM-1953: Cases chosen because they failed cannot show what marks a pathology
 

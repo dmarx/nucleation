@@ -1,6 +1,6 @@
 ---
 number: 15
-status: Proposed
+status: Active
 formerly:
 - DISTINCTION-tmpnhzl6
 title: "A criterion's validated domain, authorized jurisdiction, legitimate jurisdiction and effective reach can each come apart"
@@ -47,7 +47,15 @@ defeated_if: >-
   performance it rests on, so that authorized and legitimate jurisdiction
   never part, or that a process's influence never outruns or falls short of
   its grant, so that effective reach and authorized jurisdiction are one.
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 tags:
 - society-and-governance
 - ethics
@@ -71,7 +79,7 @@ summary: >-
   Propose Executive Summaries"); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-1398 CLAIM-1400 TERM-181 — Proposed; the term it separates, and the claims stated in it -->
+<!-- inactive-ok-file: CLAIM-1398 TERM-181 — Proposed; the term it separates, and the claims stated in it -->
 
 # DISTINCTION-015: A criterion's validated domain, authorized jurisdiction, legitimate jurisdiction and effective reach can each come apart
 

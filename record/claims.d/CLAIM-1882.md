@@ -46,7 +46,7 @@ summary: >-
   "Contemporary Advertising Ecosystem"); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-669 CLAIM-1826 CLAIM-1497 CLAIM-1542 — Proposed; the claims it applies and the compounding and favouritism it joins -->
+<!-- inactive-ok-file: CLAIM-1826 CLAIM-1497 CLAIM-1542 — Proposed; the claims it applies and the compounding and favouritism it joins -->
 
 # CLAIM-1882: Commercial influence over generated software persists as dependencies its recipients go on maintaining
 

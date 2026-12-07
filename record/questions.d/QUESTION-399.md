@@ -37,7 +37,7 @@ summary: >-
   governance emerges from heterogeneous processes; this asks when a nucleus
   becomes one. The wording is A's; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CASE-365 CLAIM-953 CLAIM-952 CLAIM-951 CLAIM-956 CLAIM-958 — new, filed under LEAD-093 on 2026-11-22 -->
+<!-- inactive-ok-file: CLAIM-956 CLAIM-958 — new, filed under LEAD-093 on 2026-11-22 -->
 <!-- inactive-ok-file: CASE-257 — filed from the exchange of 2026-11-12, Proposed -->
 
 # QUESTION-399: Under what conditions does a productive partial organization become a self-maintaining nucleus, one whose continued operation contributes to regenerating the very constraints that make its productive influence possible?

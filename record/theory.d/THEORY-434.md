@@ -41,7 +41,7 @@ summary: >-
   Sen's own reply is unread.
 ---
 <!-- inactive-ok-file: THEORY-1850 — filed from the exchange "Analyze technological civilization trap" or its readings of 2026-11-13, Proposed -->
-<!-- inactive-ok-file: THEORY-025 THEORY-411 — Proposed; related or rival accounts named in Connections, nothing here rests on their being settled -->
+<!-- inactive-ok-file: THEORY-411 — Proposed; related or rival accounts named in Connections, nothing here rests on their being settled -->
 
 # THEORY-434: Rawls is incomplete, not transcendentalist
 

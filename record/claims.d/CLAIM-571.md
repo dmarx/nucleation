@@ -128,8 +128,8 @@ works:
 - organizational-origins-of-misalignment
 ---
 <!-- inactive-ok-file: CLAIM-584 — Proposed; cited in the note of 2026-11-13 with its standing -->
-<!-- inactive-ok-file: THEORY-1420 CASE-198 CASE-200 — Proposed; the readings' accounts and A's proposals of 2026-11-04, cited as filed, nothing here rests on their being settled -->
-<!-- inactive-ok-file: CASE-204 CASE-207 CASE-208 CASE-211 — Proposed or new; entries of 2026-11-05 from the pasted synthesis on constraint architectures, cited as open -->
+<!-- inactive-ok-file: THEORY-1420 — Proposed; the readings' accounts and A's proposals of 2026-11-04, cited as filed, nothing here rests on their being settled -->
+<!-- inactive-ok-file: CASE-204 CASE-207 CASE-208 — Proposed or new; entries of 2026-11-05 from the pasted synthesis on constraint architectures, cited as open -->
 
 # CLAIM-571: Reaching a target can cost more than holding it
 
@@ -312,7 +312,6 @@ the present configuration requires. It then follows from this claim and
 between the old holding and the new. No change to this claim.
 
 ## Note of 2026-11-17: a normatively permitted path set, from "Assess Depp Heard Abuse"
-<!-- inactive-ok-file: CLAIM-741 — filed from the exchange "Assess Depp Heard Abuse" on 2026-11-17, Proposed -->
 
 A74 §3 of the exchange "Assess Depp Heard Abuse" (https://chatgpt.com/share/6afcb46d-83a8-83e9-9c85-4a0c3604405b, 2026-11-16) calls its threshold "a norm-constrained extension of Nucleation's CLAIM-571". With Γ_N(G₀, G₁) "the set of transitions permitted under the relevant normative constraints", b*_N(G₀, G₁) = inf over γ ∈ Γ_N of max_t r(γ(t)), and G₁ is "LegitimatelyReachable_N" from G₀ when some history in Γ(G₀, G₁; b, H) ∩ H_N exists. A's case is a court reform whose shortcuts, "suspending hearings, dismissing pending cases, or denying certain parties their ordinary protections", "may be technically feasible while violating the very obligations the reform is supposed to help fulfill".
 

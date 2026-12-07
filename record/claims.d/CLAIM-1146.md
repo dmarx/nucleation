@@ -31,7 +31,7 @@ summary: 'The owner''s, 2026-11-23, in this session: "thankfully, mechanics
   owner''s.'
 ---
 
-<!-- inactive-ok-file: ARG-234 CLAIM-1143 — Proposed; cited in this filing of 2026-11-23 -->
+<!-- inactive-ok-file: CLAIM-1143 — Proposed; cited in this filing of 2026-11-23 -->
 
 # CLAIM-1146: Physical phenomena witness the regress of anchors
 

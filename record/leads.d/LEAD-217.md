@@ -43,7 +43,7 @@ summary: >-
   adaptation. The wording is A's (ChatGPT, in the exchange of 2026-11-22);
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-788 CASE-419 — Proposed or Open; the entries this would test and the case holding its design -->
+<!-- inactive-ok-file: CASE-419 — Proposed or Open; the entries this would test and the case holding its design -->
 
 # LEAD-217: Separate interface improvement from user accommodation in an adaptive scroll interface: cross user experience with a fixed or updated mapping, freeze the mapping at intervals, test transfer to unfamiliar documents, and restore standard scrolling for a while to see what the user can do unassisted
 

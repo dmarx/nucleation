@@ -1,6 +1,6 @@
 ---
 number: 386
-status: Proposed
+status: Active
 formerly:
 - CASE-tmp0nsah
 title: 'The employee''s idea and the ten-day window'
@@ -10,7 +10,15 @@ statement: >-
   two, approved in two and implemented in six, is lost under that workflow
   and kept by preauthorized discretion that lets justification run beside a
   first experiment
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 standing: stipulated
 kind: thought-experiment
 tags:
@@ -36,7 +44,7 @@ summary: >-
   permission side of it, asking leave as itself a resource-bounded inquiry,
   is the owner's U29, filed with it.
 ---
-<!-- inactive-ok-file: TERM-129 CLAIM-721 CLAIM-1148 — Proposed; the claim illustrated and the held entries the case is read against -->
+<!-- inactive-ok-file: TERM-129 — Proposed; the claim illustrated and the held entries the case is read against -->
 
 # CASE-386: The employee's idea and the ten-day window
 

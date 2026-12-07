@@ -81,8 +81,7 @@ summary: >-
   possibility and were checked. The wording is A's; adopting it is the
   owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-734 CLAIM-722 CLAIM-728 CLAIM-748 — filed from the same exchange, Proposed or new -->
-<!-- inactive-ok-file: CLAIM-619 — Proposed; the record's nearest entries, cited with their standing -->
+<!-- inactive-ok-file: CLAIM-734 CLAIM-728 — filed from the same exchange, Proposed or new -->
 
 # CLAIM-716: A breach can give leverage over its resolution
 

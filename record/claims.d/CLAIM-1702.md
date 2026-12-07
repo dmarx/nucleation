@@ -1,6 +1,6 @@
 ---
 number: 1702
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmpufy2l
 title: 'Authorization bears on what a process can harm only through the reach it governs'
@@ -11,7 +11,15 @@ statement: >-
   exercise adds none, so an account of an optimizer's capacity for harm
   runs on its effective reach, and authorized jurisdiction enters as one
   of the things that set that reach
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 role: thesis
 warrant: interpretive
 defeated_if: >-

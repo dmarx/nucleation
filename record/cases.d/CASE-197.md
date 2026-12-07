@@ -66,7 +66,6 @@ summary: >-
 draws_on:
 - THEORY-1275
 ---
-<!-- inactive-ok-file: CLAIM-555 — Proposed, Deferred, Unavailable or new; cited from the exchange "Organizational Nucleation and SLT" of 2026-11-04 as open -->
 
 # CASE-197: Toy model of superposition, six features
 

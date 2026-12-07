@@ -1,6 +1,6 @@
 ---
 number: 2160
-status: Proposed
+status: Active
 formerly:
 - THEORY-tmpr9w2r
 title: 'LLC plateaus divide training into stages'
@@ -18,7 +18,15 @@ promote_when: >-
   reimplementation, recovers the coefficient-plateau boundaries of LM1–LM4
   or LR1–LR4 and the same behavioural or structural markers inside each
   stage, including at least one stage in which the estimate falls.
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". It is a premise of entries a manuscript's argument works in, and
+    the review found nothing on the record against holding it.
 tags:
 - learning-theory
 - loss-landscapes

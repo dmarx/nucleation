@@ -40,7 +40,6 @@ summary: >-
   one feels it. It is a claim about the object of sociology, not a
   group-mind thesis.
 ---
-<!-- inactive-ok-file: THEORY-495 — Proposed; Tomasello's account, named beside his book for contrast, not leaned on -->
 <!-- inactive-ok-file: THEORY-414 THEORY-575 THEORY-667 — Proposed; a sibling account filed in the same batch, named in Connections and not leaned on -->
 <!-- inactive-ok-file: THEORY-043 — Proposed; named to say this chapter neither supports nor moves it -->
 <!-- inactive-ok-file: LIT-188 — Proposed; Griesemer & Shavit, named as a neighbour for consolidation of practice into structure, a pairing this record draws, not leaned on -->

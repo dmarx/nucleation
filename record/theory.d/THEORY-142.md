@@ -1,6 +1,6 @@
 ---
 number: 142
-status: Proposed
+status: Active
 formerly:
 - THEORY-tmpfn4zv
 promote_when: >-
@@ -22,7 +22,7 @@ statement: >-
   it, slow socialization, a mix of slow and fast learners and moderate
   turnover raise what the organization knows, while without turnover a
   changing environment degrades its knowledge to chance
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-11-11'
@@ -31,6 +31,13 @@ history:
     improves an organization. ... Exploitation crowding out exploration
     is March's reading (THEORY-142)". First application of the bounds
     relation (ADR-094). No other change.
+- version: 3
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 tags:
 - social-science
 - epistemology

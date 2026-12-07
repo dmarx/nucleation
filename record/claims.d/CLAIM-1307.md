@@ -1,6 +1,6 @@
 ---
 number: 1307
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmpp0ufw
 title: 'Reflexive control can shape organization formation'
@@ -12,7 +12,15 @@ statement: >-
   that the target then maintains itself, so the influence outlasts its
   source, reaches circumstances the intervention never presented, and leaves
   formation provenance outside while maintenance is the target's own
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -67,7 +75,6 @@ summary: >-
   Normativity'); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-545 — Proposed; cited for what the claim does not say -->
 
 # CLAIM-1307: Reflexive control can shape organization formation
 

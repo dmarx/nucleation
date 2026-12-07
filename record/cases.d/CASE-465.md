@@ -33,7 +33,7 @@ summary: >-
   (ChatGPT, at A5 of the exchange "Contemporary Advertising Ecosystem");
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CASE-336 CLAIM-911 — Proposed or Open; the held neighbours -->
+<!-- inactive-ok-file: CLAIM-911 — Proposed or Open; the held neighbours -->
 
 # CASE-465: Four ad-selection arrangements matched on ads, revenue and behaviour
 

@@ -1,6 +1,6 @@
 ---
 number: 198
-status: Proposed
+status: Active
 formerly:
 - CASE-tmp06sg5
 title: 'An architecture-mediated transition'
@@ -8,13 +8,20 @@ statement: >-
   An architecture-mediated transition: moving between two configurations by
   first switching to a staging architecture under which the path is cheaper,
   moving, then switching back, lowers the peak resource need from 1.3 to 1.0
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-11-12'
   note: >-
     Names CASE-233, the example it alters, by variant_of, now that
     CLAIM-571's construction is a case (ADR-096). No other change.
+- version: 3
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 standing: fictional
 kind: construction
 tags:
@@ -110,6 +117,5 @@ slack ([TERM-106](../terms.d/TERM-106.md)) falls from 0.6 to 0.3. Checked by the
 [CASE-208](CASE-208.md) is a physical counterpart: in Zang et al.'s Kresling stack, prestress applied from outside reorders the barriers and opens transitions that no budget under the old arrangement opens. No status changes.
 
 ## Note of 2026-11-22: run over parameters
-<!-- inactive-ok-file: CASE-345 CLAIM-922 — new; the executed study of LEAD-075 and the claim filed from it -->
 
 [CASE-345](CASE-345.md) (executed-study, [LEAD-075](../leads.d/LEAD-075.md)) computes this construction on a 201-point grid and reproduces its numbers: the bottleneck budget is 1.3 under the home architecture and 1.0 with the staging one admitted. It also closes two of the limits listed above. **Time**: with crossing times of 1 under home and 2 under staging and 0.5 per switch, the architecture-mediated route takes 3.0 at budget 1.0, and between 2.58 and 3.0 at budgets up to 1.3, where the direct route, taking 1, becomes admissible. So the budget saved is bought with time, and at a deadline of 2 the route is no remedy. **Optimality**: the closed form min(B*(home), max(max(h0, h1) + s, h1 + β1/4)) for the bottleneck with staging admitted, which [CLAIM-922](../claims.d/CLAIM-922.md) derives and the study checks in 960 settings, generalizes the argument above that no route does better than 1.0. The times are the study's choice, not this case's. No status change.

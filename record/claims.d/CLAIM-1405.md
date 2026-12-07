@@ -46,7 +46,7 @@ summary: >-
   wording is the assistant's (Claude, in this session); adopting it is the
   owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1117 CLAIM-1132 CLAIM-1258 CLAIM-1424 CLAIM-1392 TERM-173 — Proposed or new; the claims it rests on, and the claims and term it ties to -->
+<!-- inactive-ok-file: CLAIM-1258 CLAIM-1424 CLAIM-1392 — Proposed or new; the claims it rests on, and the claims and term it ties to -->
 
 # CLAIM-1405: Who pays the cognitive load of making something legible is an allocation, and an institution steers inquiry by it
 
@@ -97,7 +97,6 @@ itself.
 
 ## Note of 2026-11-28: the exchange "Explain Questions Answer Game", U3–A5
 
-<!-- inactive-ok-file: CLAIM-1530 — Proposed, Deferred or new; the entries this note of 2026-11-28 names -->
 
 A neighbour, in the owner's voice. The owner's U3 holds that LLM-written
 code "passes the burden of ensuring the problem was actually solved to the

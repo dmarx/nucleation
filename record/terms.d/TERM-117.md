@@ -46,7 +46,6 @@ summary: >-
   causation. It bears on [QUESTION-038](../questions.d/QUESTION-038.md) and [QUESTION-380](../questions.d/QUESTION-380.md), and qualifies
   [CLAIM-185](../claims.d/CLAIM-185.md)'s anchor. The wording is A's; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-185 — Proposed, Skimmed or new; entries cited as open -->
 
 # TERM-117: productive nucleus
 

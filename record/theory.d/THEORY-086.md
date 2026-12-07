@@ -42,7 +42,7 @@ bears_on:
 - QUESTION-039
 ---
 <!-- inactive-ok-file: THEORY-2174 — Proposed, Deferred or new; the readings of 2026-11-22 and the entries they bear on -->
-<!-- inactive-ok-file: THEORY-084 THEORY-080 — Proposed; named in Connections, nothing here rests on them -->
+<!-- inactive-ok-file: THEORY-080 — Proposed; named in Connections, nothing here rests on them -->
 
 # THEORY-086: NTK fits eigenspaces at eigenvalue-set rates
 

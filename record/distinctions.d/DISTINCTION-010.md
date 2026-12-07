@@ -57,7 +57,7 @@ summary: >-
   Palatable Foods Explained"); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-431 CLAIM-619 TERM-203 TERM-205 — Proposed, Deferred, Unfetched or new; filed or cited in the filing of 2026-11-28 from the exchange "Hyper Palatable Foods Explained" -->
+<!-- inactive-ok-file: CLAIM-431 TERM-203 TERM-205 — Proposed, Deferred, Unfetched or new; filed or cited in the filing of 2026-11-28 from the exchange "Hyper Palatable Foods Explained" -->
 
 # DISTINCTION-010: Compassionate regulation relieves the source of a distress signal; self-oriented regulation ends the signal
 

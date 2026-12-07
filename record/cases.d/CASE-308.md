@@ -1,6 +1,6 @@
 ---
 number: 308
-status: Proposed
+status: Active
 formerly:
 - CASE-tmplsvee
 title: 'Scaffold withdrawn from a small assembly model'
@@ -11,13 +11,20 @@ statement: >-
   nucleus and it speeds their binding, stays at 0.10 or more to the last
   unit where they do not hold it, and under withdrawal at a clock time falls
   to zero in every case as runs finish
-version: 1
+version: 2
 history:
 - version: 1
   date: '2026-11-22'
   note: >-
     Filed 2026-11-22 by the assistant, carrying out LEAD-095. The code,
     tests and outputs are under scratch/studies/lead-095/.
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 standing: stipulated
 kind: executed-study
 tags:
@@ -57,7 +64,6 @@ summary: >-
   and its rates are invented. The wording is the assistant's (Claude, in
   this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-865 — new; the claim this study grounds, filed with it -->
 
 # CASE-308: Scaffold withdrawn from a small assembly model
 

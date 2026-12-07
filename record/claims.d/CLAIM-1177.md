@@ -1,6 +1,6 @@
 ---
 number: 1177
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmpumpxw
 title: 'Adaptive governance maintains an inquiry ecology'
@@ -12,7 +12,7 @@ statement: >-
   development that the prevailing organization's demands for resources and
   authority would otherwise extinguish, so their value lies in keeping
   different capacities to discover which questions are worth asking
-version: 2
+version: 3
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -28,6 +28,13 @@ history:
     governing-possibility as well, as proposed in the black-sheep
     section of the readiness executive summary, rechecked and checked
     against ADR-085. No other change.
+- version: 3
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 tags:
 - society-and-governance
 - epistemology
@@ -60,7 +67,7 @@ summary: >-
   it up. The wording is A's (ChatGPT, at A54 of the exchange "Explain
   First Contact RL"); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1004 CLAIM-1001 CLAIM-1015 CLAIM-721 TERM-167 CLAIM-1038 TERM-158 — Proposed; the claims this rests on, complements or is read against -->
+<!-- inactive-ok-file: CLAIM-1001 TERM-167 — Proposed; the claims this rests on, complements or is read against -->
 
 # CLAIM-1177: Adaptive governance maintains an inquiry ecology
 

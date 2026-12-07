@@ -66,9 +66,8 @@ summary: 'A gap fill: a gap of the manuscript governance-of-possibility, §10.3 
   to [TERM-085](../terms.d/TERM-085.md)''s split of the time to correct. Checked with python3 -I. The wording
   is the assistant''s (Claude, in this session); adopting it is the owner''s call.'
 ---
-<!-- inactive-ok-file: CLAIM-922 — not in force; named in the line-hygiene history note as relation targets -->
 
-<!-- inactive-ok-file: CLAIM-711 CLAIM-423 CASE-316 — Proposed; the claims the manuscript's join also uses, and the case of competing stages -->
+<!-- inactive-ok-file: CLAIM-711 — Proposed; the claims the manuscript's join also uses, and the case of competing stages -->
 
 # CLAIM-1114: Response time is a property of the route
 
@@ -125,7 +124,6 @@ maximum; a stage completed before the contingency contributes nothing."
 
 ## Note of 2026-11-23: restated for parallel inquiry
 
-<!-- inactive-ok-block: CLAIM-1004 — new; the entries filed from "Explain First Contact RL", U28 and A54 -->
 A54 §2 of the exchange "Explain First Contact RL" (ChatGPT, 2026-11-23), on the owner's conjecture that parallel processing complicates the joint boundary of inquiry and response ([CLAIM-1004](CLAIM-1004.md)), restates this construction for three inquiries of 3, 4 and 5 days: 12 in sequence, "approach" 5 in parallel; it checks. A54 adds what the construction leaves aside: parallelism "can reduce **calendar-time latency** while increasing the amount of **simultaneously committed capacity**", and "a centralized approval process may remain the bottleneck even if all inquiry streams operate independently", which is this claim's exclusion of stages that compete. The joint set of questions an organization can pose and answer, which depends on this route structure and not only on the two frontiers, is [CLAIM-1025](CLAIM-1025.md); the three sources of coupling are [CLAIM-1157](CLAIM-1157.md). No status change.
 
 ## Note of 2026-11-25: rechecked with a kept script and a seed

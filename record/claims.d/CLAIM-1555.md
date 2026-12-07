@@ -47,7 +47,7 @@ summary: >-
   up ([CLAIM-757](CLAIM-757.md)). The wording is A's (ChatGPT, in the exchange "Hyper
   Palatable Foods Explained"); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1561 CLAIM-1569 CLAIM-757 — Proposed; filed from the same exchange, and the held neighbour -->
+<!-- inactive-ok-file: CLAIM-1569 — Proposed; filed from the same exchange, and the held neighbour -->
 
 # CLAIM-1555: Addiction can wear away the alternatives, so that an agent loses them without ceasing to want them
 

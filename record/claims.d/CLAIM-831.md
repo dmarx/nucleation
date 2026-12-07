@@ -38,7 +38,7 @@ summary: >-
   first reading is [CLAIM-851](CLAIM-851.md). The owner chooses. The wording is the assistant's (Claude, in this session); adopting it is the owner's call.
 date: '2026-11-21'
 ---
-<!-- inactive-ok-file: CLAIM-821 CLAIM-851 — Proposed or new; filed 2026-11-21 -->
+<!-- inactive-ok-file: CLAIM-851 — Proposed or new; filed 2026-11-21 -->
 
 # CLAIM-831: Null scoring is certification by effect model
 

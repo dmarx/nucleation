@@ -1,6 +1,6 @@
 ---
 number: 1201
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmpz67ew
 title: 'Regulations operationalize demand specifications'
@@ -8,7 +8,7 @@ statement: >-
   Regulations are constraints that operationalize a demand specification,
   chosen so as to steer an industrial ecosystem optimally toward harmonious
   governance
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-11-23'
@@ -18,6 +18,13 @@ history:
     manuscript in scratch/manuscripts/governance-of-possibility/ states
     its proposition or uses it as a step, in §1.4, §2.3, §14.3, §14.5. No
     other change.
+- version: 3
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -56,7 +63,7 @@ works:
 - governance-of-possibility
 - organizational-origins-of-misalignment
 ---
-<!-- inactive-ok-file: CLAIM-1108 THEORY-859 TERM-162 — Proposed; filed or cited in this filing of 2026-11-22 -->
+<!-- inactive-ok-file: CLAIM-1108 TERM-162 — Proposed; filed or cited in this filing of 2026-11-22 -->
 
 # CLAIM-1201: Regulations operationalize demand specifications
 

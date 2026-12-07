@@ -46,7 +46,6 @@ summary: >-
   explication form's critical questions ([ADR-107](../decisions.d/ADR-107.md)). Active since the full reading
   confirmed it.
 ---
-<!-- inactive-ok-file: THEORY-1797 — Proposed; the decision this reading grounds and the secondary account it backs -->
 
 # THEORY-2017: Explications are judged satisfactory, not true
 

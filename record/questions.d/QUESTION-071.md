@@ -77,17 +77,14 @@ summary: >-
   [CLAIM-016](../claims.d/CLAIM-016.md)'s manipulation defeater sits.
 ---
 <!-- inactive-ok-file: CLAIM-1705 NOTE-823 THEORY-040 — Proposed, Rejected or new; entries this filing cites as open -->
-<!-- inactive-ok-file: THEORY-1837 THEORY-1843 THEORY-1849 — filed from the exchange "Analyze technological civilization trap" or its readings of 2026-11-13, Proposed -->
+<!-- inactive-ok-file: THEORY-1849 — filed from the exchange "Analyze technological civilization trap" or its readings of 2026-11-13, Proposed -->
 <!-- inactive-ok-file: NOTE-1504 — new or Proposed; readings of 2026-11-03 cited as open -->
-<!-- inactive-ok-file: THEORY-047 — new or Proposed; cited from the construction of 2026-11-03 -->
-<!-- inactive-ok-file: CLAIM-545 — Proposed, Open, Deferred or Unavailable; cited from the exchange "Assess SDT Coverage" of 2026-11-02 as open, works registered unread among them -->
 <!-- inactive-ok-file: CLAIM-016 QUESTION-011 — Deferred; named as where the problem sits on the set-aside authenticity line, not leaned on -->
 <!-- inactive-ok-file: LIT-1006 LIT-1003 — Unavailable; readings filed with this question, LIT-1006 read only in part and LIT-1003 not reached -->
 <!-- inactive-ok-file: THEORY-328 — Proposed; the four-case argument filed 2026-10-14 from two surveys, named in a dated note -->
 <!-- inactive-ok-file: THEORY-316 — Proposed; the account filed from the partial reading of LIT-1006, named and not leaned on -->
-<!-- inactive-ok-file: THEORY-235 THEORY-225 — Proposed; accounts filed today that bear on the question without answering it -->
 <!-- inactive-ok-file: QUESTION-057 — Deferred; cited in the note of 2026-10-21, nothing here rests on it -->
-<!-- inactive-ok-file: CLAIM-174 CLAIM-364 THEORY-025 — Proposed; cited in the note of 2026-10-21, nothing here rests on them -->
+<!-- inactive-ok-file: CLAIM-174 — Proposed; cited in the note of 2026-10-21, nothing here rests on them -->
 
 # QUESTION-071: Can a will-organization be manipulated without anything in its present structure showing it, and if so, what in its history would have to be recorded to tell a manipulated will from one that is merely effective?
 
@@ -373,7 +370,6 @@ In [LEAD-015](../leads.d/LEAD-015.md)'s two-institution model ([CASE-401](../cas
 
 ## Note of 2026-11-24: the exchange "Memes, Contracts, and Systemic Normativity", A7–A10
 
-<!-- inactive-ok-file: CLAIM-1307 CLAIM-1236 — Proposed or Open; filed from the exchange of 2026-11-24 -->
 
 A7 §6 restates this question's premise for the character of a perspective:
 "χ_{P_A} = χ_{P_B} does not imply that the perspectives share formation

@@ -1,6 +1,6 @@
 ---
 number: 669
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmp16mkz
 title: 'Exploitation through successful inclusion'
@@ -11,7 +11,7 @@ statement: >-
   later exit or renegotiation, so that exploitation can arise through
   inclusion that succeeds, not only through inclusion that fails, and
   widening access need not reduce it
-version: 7
+version: 8
 history:
 - version: 2
   date: '2026-11-12'
@@ -63,6 +63,13 @@ history:
     Joins the work atlas (ADR-149): the hyperarticle atlas v0.3
     states its proposition or uses it as a step, in scope 12. No other
     change.
+- version: 8
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 role: thesis
 warrant: interpretive
 defeated_if: >-

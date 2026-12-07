@@ -28,7 +28,7 @@ summary: >-
   118 per 25 m²) and mortality of established colonies was 24.2% against
   9.8% and 11.3%. Reopened, the cages lost their algae in 30 days.
 ---
-<!-- inactive-ok-file: THEORY-128 THEORY-058 — Proposed; the theory filed from this reading, and the record's alternative-stable-state account, named for a contrast with no relation claimed -->
+<!-- inactive-ok-file: THEORY-128 — Proposed; the theory filed from this reading, and the record's alternative-stable-state account, named for a contrast with no relation claimed -->
 
 # NOTE-558: Phase Shifts, Herbivory, and the Resilience of Coral Reefs to Climate Change
 

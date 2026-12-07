@@ -56,8 +56,7 @@ summary: >-
   before the capability emerged." The wording is A's; adopting it is the
   owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1356 — not in force; named in the line-hygiene history note as relation targets -->
-<!-- inactive-ok-file: CLAIM-1218 CLAIM-1326 LIT-3279 SYNTHESIS-114 SYNTHESIS-116 — Deferred, Proposed; filed, registered or cited in the filing of 2026-11-26 from the exchange "Alignment consequences brainstorm" -->
+<!-- inactive-ok-file: LIT-3279 SYNTHESIS-114 SYNTHESIS-116 — Deferred, Proposed; filed, registered or cited in the filing of 2026-11-26 from the exchange "Alignment consequences brainstorm" -->
 
 # CLAIM-1445: Purposes can be constituted, not aggregated
 

@@ -26,7 +26,7 @@ summary: >-
   epistemic state, [CLAIM-276](../claims.d/CLAIM-276.md) on coherence against plurality) but not the
   question of which of the three Luria does.
 ---
-<!-- inactive-ok-file: CLAIM-1049 CLAIM-182 CLAIM-668 TERM-119 CLAIM-276 CLAIM-181 — Proposed; the answer filed from the same exchange, and held entries the question is set beside -->
+<!-- inactive-ok-file: CLAIM-1049 CLAIM-276 CLAIM-181 — Proposed; the answer filed from the same exchange, and held entries the question is set beside -->
 
 # QUESTION-519: What does a governed record such as Luria do to the perspectives of the collaborators who keep it: stabilize how they evolve, synchronize them, or make them converge, and can it do one without the others?
 

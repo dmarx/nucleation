@@ -40,7 +40,6 @@ summary: >-
   count against it, and it builds the augmenting direction into the
   definition of agency.
 ---
-<!-- inactive-ok-file: CLAIM-355 — Proposed; the record's own claim set beside this reading -->
 
 # THEORY-1280: Agency is affective force, agents its effects
 

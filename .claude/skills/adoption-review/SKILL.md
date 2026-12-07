@@ -67,6 +67,7 @@ boxes in the pull request description (`gh api repos/<owner>/<repo>/pulls/<n>
 --jq .body`). A ticked group is adopted; an unticked one is not ruled unless
 a comment rules it.
 
-In the same pull request: each status changed with a version and a history
-entry naming the review, the date and the evidence. Leave directives for CI's
+In the same pull request: each status changed alone, with no version or
+history item (ADR-tmpsvjli); the curation entry and the pull request name
+the review, the date and the evidence. Leave directives for CI's
 repair. Update the workbench entry with the ruling.

@@ -1,6 +1,6 @@
 ---
 number: 821
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmpfls41
 title: 'No certification without a null'
@@ -8,7 +8,15 @@ statement: >-
   Evidence that a system has learned a distinction certifies it only when
   scored against what the same measure shows with no learning, a null; a
   measure read without its null cannot certify
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -48,7 +56,7 @@ summary: >-
 date: '2026-11-21'
 ---
 <!-- inactive-ok-file: THEORY-2173 — Proposed; the readings of 2026-11-22 cited in the notes -->
-<!-- inactive-ok-file: CLAIM-797 CLAIM-800 CLAIM-818 CLAIM-841 CLAIM-803 CLAIM-851 CLAIM-831 — Proposed or new; filed 2026-11-21 -->
+<!-- inactive-ok-file: CLAIM-841 CLAIM-803 CLAIM-851 CLAIM-831 — Proposed or new; filed 2026-11-21 -->
 <!-- inactive-ok-file: THEORY-2188 — Proposed, Deferred or new; the readings of 2026-11-22 (Wang, Wu and Fan; Yang, Steinhardt and Hu; Ansuini and colleagues; Cai and colleagues; Martínez-Sánchez and colleagues), their arguments, and the entries they bear on -->
 
 # CLAIM-821: No certification without a null

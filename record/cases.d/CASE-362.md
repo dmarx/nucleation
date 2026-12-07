@@ -78,7 +78,7 @@ summary: >-
   one size. The wording is the assistant's (Claude, in this session);
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: TERM-149 TERM-148 CLAIM-946 CLAIM-945 — new; filed with this case for LEAD-087 -->
+<!-- inactive-ok-file: TERM-149 TERM-148 — new; filed with this case for LEAD-087 -->
 <!-- inactive-ok-file: THEORY-1800 — Proposed; DeChurch and Mesmer-Magnus, the measurement constraint the criterion's first condition follows -->
 <!-- inactive-ok-file: CLAIM-417 — Proposed; its defeater is cited as what the criterion must meet -->
 

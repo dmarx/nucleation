@@ -1,13 +1,21 @@
 ---
 number: 139
-status: Proposed
+status: Active
 formerly:
 - TERM-tmpt3vht
 title: 'relevant, irrelevant and marginal'
 statement: >-
   relevant, irrelevant and marginal, said of a perturbation at a fixed point
   of a renormalization-group map
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". It is a premise of entries a manuscript's argument works in, and
+    the review found nothing on the record against holding it.
 tags:
 - natural-sciences
 - mathematics
@@ -36,7 +44,7 @@ summary: >-
   call.
 ---
 <!-- inactive-ok-file: THEORY-2202 THEORY-2198 THEORY-2197 NOTE-2295 — Proposed, Skimmed or new; readings of 2026-11-22 -->
-<!-- inactive-ok-file: THEORY-777 THEORY-789 SYNTHESIS-084 — Proposed; the record's existing uses of "relevant" that this term states -->
+<!-- inactive-ok-file: THEORY-789 SYNTHESIS-084 — Proposed; the record's existing uses of "relevant" that this term states -->
 <!-- inactive-ok-file: TERM-142 CLAIM-850 ARG-129 — filed with this term on 2026-11-21 -->
 
 # TERM-139: relevant, irrelevant and marginal

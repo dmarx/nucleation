@@ -71,7 +71,7 @@ summary: >-
   The wording is the assistant's (Claude, in this session); adopting it is
   the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-263 CLAIM-555 — Proposed; the symmetry group and the neighbouring claims, cited with their standing -->
+<!-- inactive-ok-file: CLAIM-263 — Proposed; the symmetry group and the neighbouring claims, cited with their standing -->
 
 # CLAIM-629: Shared descent is constant on symmetry orbits
 

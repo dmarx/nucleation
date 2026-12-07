@@ -60,8 +60,7 @@ summary: >-
 ---
 <!-- inactive-ok-file: CLAIM-163 — Superseded; cited as the earlier objection this claim is distinguished from -->
 <!-- inactive-ok-file: ARG-016 — Proposed; cited as the argument that superseded CLAIM-163 -->
-<!-- inactive-ok-file: CLAIM-545 — Proposed; cited for its domination clause, as A12's qualification parallels it -->
-<!-- inactive-ok-file: CLAIM-618 CASE-225 — filed from the same exchange, Proposed -->
+<!-- inactive-ok-file: CLAIM-618 — filed from the same exchange, Proposed -->
 
 # CLAIM-616: Synchronization as organizational laboratory
 

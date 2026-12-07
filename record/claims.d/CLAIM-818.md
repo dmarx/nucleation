@@ -1,6 +1,6 @@
 ---
 number: 818
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmpet76z
 title: 'Shared-kernel coupling does not make flow active'
@@ -12,7 +12,15 @@ statement: >-
   representation makes the dynamics active, and nonequilibrium behaviour has
   to come from the optimizer, from noise not matched to the kernel, or from
   a changing objective
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 role: thesis
 warrant: demonstrated
 defeated_if: >-
@@ -49,7 +57,7 @@ summary: >-
   activity has to come from elsewhere. The wording is the assistant's
   (Claude, in this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-798 THEORY-209 — new and Proposed, filed from the exchange "Rich Get Richer Power Laws" on 2026-11-21; Proposed entries the record already held, cited for context -->
+<!-- inactive-ok-file: CLAIM-798 — new and Proposed, filed from the exchange "Rich Get Richer Power Laws" on 2026-11-21; Proposed entries the record already held, cited for context -->
 <!-- inactive-ok-file: THEORY-2188 — Proposed, Deferred or new; the readings of 2026-11-22 (Wang, Wu and Fan; Yang, Steinhardt and Hu; Ansuini and colleagues; Cai and colleagues; Martínez-Sánchez and colleagues), their arguments, and the entries they bear on -->
 
 # CLAIM-818: Shared-kernel coupling does not make flow active

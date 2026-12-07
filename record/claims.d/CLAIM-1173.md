@@ -1,6 +1,6 @@
 ---
 number: 1173
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmptfpf7
 title: 'Regulation governs possibility'
@@ -12,7 +12,7 @@ statement: >-
   capabilities through disturbance, and reflexive when its own
   specifications stay correctable, and there is no choice between governed
   and ungoverned possibility, only between organizations of it
-version: 4
+version: 5
 history:
 - version: 2
   date: '2026-11-23'
@@ -34,6 +34,13 @@ history:
     governing-possibility as well, as proposed in the black-sheep
     section of the realizability executive summary, rechecked and
     checked against ADR-085. No other change.
+- version: 5
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 role: thesis
 warrant: interpretive
 defeated_if: An industrial ecosystem whose attainable futures are fixed by

@@ -73,7 +73,7 @@ summary: >-
   harness boundaries it relies on survive competition.
 ---
 
-<!-- inactive-ok-file: CLAIM-1664 CLAIM-1630 CLAIM-1636 CLAIM-1640 CLAIM-1701 CLAIM-1635 CLAIM-1621 THEORY-2398 THEORY-2419 THEORY-2548 THEORY-2550 — Proposed; the claims it corroborates or opposes, the readings it denies the premises of, and its sibling readings -->
+<!-- inactive-ok-file: CLAIM-1664 CLAIM-1630 CLAIM-1701 CLAIM-1635 CLAIM-1621 THEORY-2398 THEORY-2419 THEORY-2548 THEORY-2550 — Proposed; the claims it corroborates or opposes, the readings it denies the premises of, and its sibling readings -->
 
 # THEORY-2549: Advanced AI is better understood as a resource harnessed into ecosystems of task-bounded services than as a creature or a unitary rational agent
 

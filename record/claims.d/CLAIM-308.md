@@ -112,7 +112,6 @@ answers:
 bears_on:
 - QUESTION-098
 ---
-<!-- inactive-ok-file: CLAIM-185 — Proposed; the claim objected to, and an open claim cited as open -->
 
 # CLAIM-308: Cost-weighted recurrence is the filing rule
 

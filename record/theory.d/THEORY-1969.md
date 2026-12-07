@@ -33,7 +33,6 @@ summary: >-
   power-allocation facts the case stipulates. The wording is the
   reader's; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CASE-279 CLAIM-709 — Proposed; cited with their standing, entries this reading bears on or files -->
 
 # THEORY-1969: Court found 12 of 14 Depp assaults proved
 

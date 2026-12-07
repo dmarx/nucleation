@@ -39,7 +39,7 @@ summary: >-
   [QUESTION-495](../questions.d/QUESTION-495.md). The wording is the reader's, revised by the filer; adopting
   it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-756 THEORY-2448 — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- inactive-ok-file: THEORY-2448 — Proposed, Rejected or new; entries this filing cites as open -->
 
 # THEORY-2318: Meta-learned questions can build a representation alone
 

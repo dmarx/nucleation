@@ -51,7 +51,6 @@ bears_on:
 corroborates:
 - CLAIM-443
 ---
-<!-- inactive-ok-file: CLAIM-358 — Proposed or Open; the claims and readings this bears on, named, nothing here rests on them -->
 
 # THEORY-913: If-then plans hand response control to the cue
 

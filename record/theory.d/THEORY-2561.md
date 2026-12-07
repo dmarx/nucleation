@@ -66,7 +66,7 @@ summary: >-
 ---
 
 <!-- inactive-ok-file: THEORY-2549 THEORY-2550 THEORY-2548 THEORY-2560 THEORY-2552 THEORY-2559 THEORY-2407 — Proposed; the readings it is set beside -->
-<!-- inactive-ok-file: CLAIM-1387 CLAIM-1398 CLAIM-1400 CLAIM-1640 CLAIM-1359 — Proposed; the claims it bears on -->
+<!-- inactive-ok-file: CLAIM-1387 CLAIM-1398 CLAIM-1359 — Proposed; the claims it bears on -->
 
 # THEORY-2561: AI is selected for task performance and human utility, not for its own persistence, so organism-like drives do not arise by default
 

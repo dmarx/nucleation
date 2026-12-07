@@ -1,6 +1,6 @@
 ---
 number: 863
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmpdsiv5
 title: 'Inbound edges lower revision chance per audit'
@@ -9,7 +9,7 @@ statement: >-
   substantive revision falls as inbound rests_on and grounds edges accrue,
   because each edge adds a downstream recheck; a count of revisions over
   time cannot test this, since citation also draws the audits
-version: 2
+version: 3
 history:
 - version: 1
   date: '2026-11-22'
@@ -25,6 +25,13 @@ history:
     #918): complements CLAIM-778, as proposed in the black-sheep
     sections of the line summaries, rechecked and checked against
     ADR-085. No other change.
+- version: 3
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -57,7 +64,7 @@ summary: >-
   (Claude, in this session); adopting it is the owner's call.
 ---
 <!-- inactive-ok-file: CLAIM-778 — not in force; named in the line-hygiene history note as relation targets -->
-<!-- inactive-ok-file: CASE-307 CLAIM-864 — Proposed, Rejected, Deferred or new; the entries this filing made or touched -->
+<!-- inactive-ok-file: CLAIM-864 — Proposed, Rejected, Deferred or new; the entries this filing made or touched -->
 
 # CLAIM-863: Inbound edges lower revision chance per audit
 

@@ -63,8 +63,6 @@ summary: >-
   competence followed it. The wording is the assistant's (Claude, in this
   session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CASE-341 — new, filed with this claim -->
-<!-- inactive-ok-file: CLAIM-875 — Proposed, filed 2026-11-22 by LEAD-065, cited for comparison; nothing here rests on it -->
 
 # CLAIM-919: Spare capacity, not competence, decides return
 

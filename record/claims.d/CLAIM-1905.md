@@ -55,7 +55,7 @@ summary: >-
   of the exchange "Contemporary Advertising Ecosystem"); adopting it is
   the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-615 CLAIM-617 CASE-411 CLAIM-1453 — Proposed; the succession claims, case and platform requirement this one applies -->
+<!-- inactive-ok-file: CLAIM-1453 — Proposed; the succession claims, case and platform requirement this one applies -->
 
 # CLAIM-1905: A delegation network is forkable only if the relationships that compose it can be reconstituted elsewhere
 

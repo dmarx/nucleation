@@ -29,7 +29,7 @@ summary: >-
   exchange "Contemporary Advertising Ecosystem"); adopting it is the
   owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-656 ARG-088 — Proposed; the claim the lead tests and the argument that left its central step open -->
+<!-- inactive-ok-file: ARG-088 — Proposed; the claim the lead tests and the argument that left its central step open -->
 
 # LEAD-431: Separate advertising-subsidy loss, ownership change and engagement incentives in designs that measure investigative staffing, output and public effects
 

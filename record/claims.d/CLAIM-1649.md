@@ -1,6 +1,6 @@
 ---
 number: 1649
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmps9rwu
 title: 'Personal LLM alignment is not preference prediction'
@@ -13,7 +13,15 @@ statement: >-
   working representations; and the two can pull apart, since a user can
   benefit from the assistant's growing understanding of them while
   needing protection against being governed by its interpretation of them
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -53,7 +61,6 @@ summary: >-
   The wording is A's (ChatGPT, at A64 of the exchange "Branch · Branch ·
   Propose Executive Summaries"); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1597 CLAIM-1608 CLAIM-545 — Proposed; the premise and the neighbours it is set beside -->
 
 # CLAIM-1649: Personal LLM alignment is not preference prediction
 

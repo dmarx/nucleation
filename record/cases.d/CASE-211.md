@@ -1,6 +1,6 @@
 ---
 number: 211
-status: Proposed
+status: Active
 formerly:
 - CASE-tmpqk2kd
 title: 'Time for peak capacity'
@@ -9,7 +9,7 @@ statement: >-
   minute need a peak of 2 under a one-minute deadline and a peak of 1 under
   a two-minute one, unless a coupling between them forbids folding one
   before the other
-version: 2
+version: 3
 standing: fictional
 kind: construction
 history:
@@ -20,6 +20,13 @@ history:
     CLAIM-571, as proposed in the black-sheep section of the readiness
     executive summary, rechecked and checked against ADR-085. No other
     change.
+- version: 3
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 tags:
 - operations-research
 - mathematics
@@ -44,7 +51,6 @@ summary: >-
   filer's, from A's time-for-peak example; adopting it is the owner's
   call.
 ---
-<!-- inactive-ok-file: CASE-210 — Proposed; A's proposals of 2026-11-04 and the entries filed beside them, cited as filed -->
 
 # CASE-211: Time for peak capacity
 

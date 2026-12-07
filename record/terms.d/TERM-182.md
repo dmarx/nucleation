@@ -34,7 +34,7 @@ summary: >-
   A's (ChatGPT, in the exchange of 2026-11-26); adopting it is the owner's
   call.
 ---
-<!-- inactive-ok-file: CLAIM-1440 CLAIM-1427 TERM-186 CLAIM-1380 CLAIM-767 — Proposed; filed from the same exchange on 2026-11-26, and a held claim cited -->
+<!-- inactive-ok-file: TERM-186 CLAIM-1380 CLAIM-767 — Proposed; filed from the same exchange on 2026-11-26, and a held claim cited -->
 
 # TERM-182: consolidation
 

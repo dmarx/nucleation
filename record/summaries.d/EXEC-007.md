@@ -24,7 +24,7 @@ bears_on:
 - QUESTION-278
 - QUESTION-261
 ---
-<!-- inactive-ok-file: CLAIM-1559 ARG-277 CLAIM-1544 CLAIM-1571 CLAIM-1553 CLAIM-1545 CLAIM-1546 CLAIM-1550 CLAIM-1371 CLAIM-1556 CLAIM-1568 CLAIM-1563 TERM-206 CLAIM-1561 CLAIM-1564 CLAIM-1558 CASE-437 CLAIM-724 CLAIM-1610 CASE-431 — Proposed; the line's offered members, reported with their standing -->
+<!-- inactive-ok-file: ARG-277 CLAIM-1571 CLAIM-1553 CLAIM-1546 CLAIM-1556 CLAIM-1568 CLAIM-1563 TERM-206 CLAIM-1564 CASE-437 — Proposed; the line's offered members, reported with their standing -->
 <!-- inactive-ok-file: ARG-275 — Rejected; the argument from the model check to CLAIM-1561, reported as rejected -->
 <!-- inactive-ok-file: LIT-3344 LIT-3342 LIT-3340 LIT-3333 — Deferred; the works the empirical claims cite, not yet read -->
 

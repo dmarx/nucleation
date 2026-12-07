@@ -151,7 +151,7 @@ operational sense and says so by citing it.
 
 ## Note of 2026-11-12: relayed, and applied to an absence, from "Meaning Transmission Explained"
 
-<!-- inactive-ok-block: CASE-243 CLAIM-651 — filed from the same exchange, Proposed -->
+<!-- inactive-ok-block: CLAIM-651 — filed from the same exchange, Proposed -->
 A3 §1 of the exchange "Meaning Transmission Explained" (https://chatgpt.com/share/6af517f7-cb48-83ea-8395-df7d52333dc7, 2026-11-07) relays this term as the
 foundation of the record's account of meaning with no sentient party,
 accurately: "None requires consciousness. The repository explicitly says

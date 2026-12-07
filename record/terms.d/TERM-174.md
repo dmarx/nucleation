@@ -1,6 +1,6 @@
 ---
 number: 174
-status: Proposed
+status: Active
 formerly:
 - TERM-tmpgiy6r
 title: 'operational standing'
@@ -10,7 +10,15 @@ statement: >-
   activity, or upon their shared governance, become consequential; distinct
   from the claim it asserts, the authority it effectively exercises and
   moral standing, and not reducible to its priority
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 complements:
 - TERM-083
 - TERM-101
@@ -33,7 +41,6 @@ summary: >-
   Normativity'); adopting it is the owner's call.
 ---
 <!-- inactive-ok-file: CLAIM-1727 CLAIM-1768 — Proposed, Rejected or new; entries this filing cites as open -->
-<!-- inactive-ok-file: CLAIM-723 CLAIM-739 CLAIM-1222 TERM-083 — Proposed; cited as filed or held beside this entry, whatever its standing -->
 
 # TERM-174: operational standing
 

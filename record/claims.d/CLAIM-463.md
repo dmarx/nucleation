@@ -60,7 +60,6 @@ summary: >-
   not a finding about any grant program, people or institute, and a slow
   recovery is not evidence of the threshold.
 ---
-<!-- inactive-ok-file: CASE-247 — Proposed; cited in the note of 2026-11-12 from the exchange of 2026-11-11 -->
 
 # CLAIM-463: Restoring conditions need not restore capacity
 
@@ -209,6 +208,5 @@ empirical illustration of path dependence via a self-reinforcing channel,
 not evidence for the claim's threshold structure.
 
 ## Note of 2026-11-23: preserving a niche against rebuilding it, from "Explain First Contact RL"
-<!-- inactive-ok-block: CLAIM-1038 — new; the claim that rests on this one -->
 
 A60 §5 of the exchange "Explain First Contact RL" (ChatGPT, 2026-11-23) cites this claim, "in a constructed hysteretic model", for an asymmetry: the cost of preserving a viable niche is less than the cost of reconstructing it after loss, which A60 calls "conditional, not universal". The asymmetry is this claim's last clause ("restoring it can cost more than preserving it would have"), held already; A60 uses it to justify keeping seemingly underused diversity, in [CLAIM-1038](CLAIM-1038.md), which rests on this claim. The citation is faithful, including its scope: [CASE-111](../cases.d/CASE-111.md) is a construction. No status changes. The note is the assistant's (Claude, in this session).

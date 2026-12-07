@@ -32,7 +32,6 @@ summary: >-
   circulation. The record holds the memetic form ([CLAIM-1218](../claims.d/CLAIM-1218.md), [CLAIM-1275](../claims.d/CLAIM-1275.md),
   [CLAIM-1310](../claims.d/CLAIM-1310.md)) and no term for the affective one. The wording is A's (ChatGPT, in the exchange "Explain Questions Answer Game"); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1218 CLAIM-1275 — Proposed, Deferred or new; held and new entries cited from the exchange "Explain Questions Answer Game" -->
 
 # TERM-198: affective nucleation
 

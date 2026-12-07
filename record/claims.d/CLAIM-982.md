@@ -1,6 +1,6 @@
 ---
 number: 982
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmpprgb1
 title: 'Ablations tell resolve only in conjunction'
@@ -11,7 +11,7 @@ statement: >-
   recovery from a reset rules out imposed protection, revision under a
   defeater as the commitment ages rules out entrenchment, and ablating the
   timescale or yoking the values can read resolve as inertia
-version: 2
+version: 3
 history:
 - version: 1
   date: '2026-11-22'
@@ -25,6 +25,13 @@ history:
     membership pass of 2026-11-23, under ADR-104's rule: the revised
     manuscript in scratch/manuscripts/governance-of-possibility/ states
     its proposition or uses it as a step, in §5.2. No other change.
+- version: 3
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 role: thesis
 warrant: demonstrated
 defeated_if: >-
@@ -68,7 +75,6 @@ works:
 - governance-of-possibility
 ---
 <!-- inactive-ok-file: ADR-144 — Proposed, Rejected or new; entries this filing cites as open -->
-<!-- inactive-ok-file: CASE-383 — new, the study this claim rests on, filed in the same batch -->
 
 # CLAIM-982: Ablations tell resolve only in conjunction
 

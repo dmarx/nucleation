@@ -1,6 +1,6 @@
 ---
 number: 1053
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmp9in65
 title: 'Equilibrium may be a stabilized query–answer pair'
@@ -12,7 +12,15 @@ statement: >-
   as the reproduction of persistent query–answer relationships, and a
   response spectrum should sometimes be computed for the combined
   query–target system
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    seven". It was held only by premises the review has since promoted,
+    and the review found nothing on the record against holding it.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -45,7 +53,7 @@ summary: >-
   is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-1087 CLAIM-1066 CLAIM-1050 TERM-066 — Proposed; the model this reads, the account of identity it carries, and the assistant's rates -->
+<!-- inactive-ok-file: CLAIM-1050 TERM-066 — Proposed; the model this reads, the account of identity it carries, and the assistant's rates -->
 
 # CLAIM-1053: Equilibrium may be a stabilized query–answer pair
 

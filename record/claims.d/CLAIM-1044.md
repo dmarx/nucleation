@@ -75,8 +75,8 @@ summary: >-
   is A's (ChatGPT, in the exchange of 2026-11-22); adopting it is the
   owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-417 CLAIM-820 CLAIM-861 TERM-116 TERM-138 — Proposed; the record's account of the self's senses as organizational perspectives, sloppiness relative to observables, the observational profile and class separation, cited 2026-11-22 -->
-<!-- inactive-ok-file: CLAIM-1196 CLAIM-1174 CLAIM-1175 — new; filed in the same batch of 2026-11-22 -->
+<!-- inactive-ok-file: CLAIM-417 CLAIM-820 CLAIM-861 — Proposed; the record's account of the self's senses as organizational perspectives, sloppiness relative to observables, the observational profile and class separation, cited 2026-11-22 -->
+<!-- inactive-ok-file: CLAIM-1196 CLAIM-1174 — new; filed in the same batch of 2026-11-22 -->
 
 # CLAIM-1044: A self is coupled dispositions, not perspectives
 

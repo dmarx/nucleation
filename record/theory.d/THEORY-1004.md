@@ -49,7 +49,6 @@ summary: >-
   It describes; it does not predict later checkpoints, and it cannot tell a
   feature carried forward from one re-learned in the same direction.
 ---
-<!-- inactive-ok-file: THEORY-279 — Proposed; the thesis on continuity by transmission and a neighbouring account, cited as open -->
 # THEORY-1004: Agreement features shift from tokens to grammar
 
 ## Source

@@ -1,6 +1,6 @@
 ---
 number: 1032
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmp62ldm
 title: 'Interrogation is a game only with shared state'
@@ -11,7 +11,15 @@ statement: >-
   it is a game, with a mixed query strategy at equilibrium, only when one
   prepared policy must serve several queries through shared state or
   resources, or when the permitted query distributions are restricted
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 role: thesis
 warrant: demonstrated
 defeated_if: >-
@@ -44,7 +52,6 @@ summary: >-
   session); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-1012 ARG-230 — Proposed; the formulation this analyses and the argument for it, filed with it -->
 
 # CLAIM-1032: Interrogation is a game only with shared state
 

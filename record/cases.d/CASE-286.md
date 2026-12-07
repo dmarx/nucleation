@@ -2,7 +2,7 @@
 number: 286
 formerly:
 - CASE-tmpgp2qo
-status: Proposed
+status: Active
 title: 'Voluntary submission against alienation'
 statement: >-
   Voluntary submission against alienation of standing: two informed,
@@ -10,7 +10,7 @@ statement: >-
   governed by the delegator's protected claims, the other purporting to give
   the recipient unlimited authority to determine whether the delegator keeps
   any rights at all
-version: 3
+version: 4
 history:
 - version: 2
   date: '2026-11-18'
@@ -24,6 +24,13 @@ history:
   note: >-
     Carries rightful-power after its own line(s) under ADR-085, taking
     part in its argument: bears_on QUESTION-486. No other change.
+- version: 4
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 standing: stipulated
 kind: thought-experiment
 tags:
@@ -51,8 +58,6 @@ summary: >-
   [CASE-229](CASE-229.md)'s pattern. Proposed because the construction is A's; adopting
   it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-720 CLAIM-741 — filed from the same exchange, Proposed or new -->
-<!-- inactive-ok-file: CASE-229 — Proposed; the record's matched case for recognized against secured -->
 
 # CASE-286: Voluntary submission against alienation
 

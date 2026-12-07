@@ -16,7 +16,6 @@ summary: >-
   §20). Used from A82 to C6 (whose §8 heading has it); the word does not
   appear in the manuscript.
 ---
-<!-- inactive-ok-file: CLAIM-068 — Proposed; open, and cited as open: the claim, argument or reading is under test, not settled -->
 
 # TERM-027: cultural attractor
 
@@ -52,7 +51,6 @@ works stay unregistered, A2 naming no title. The wording of this note is the
 assistant's (Claude, in this session), reporting A's (ChatGPT's) text;
 adopting what it reports is the owner's call.
 
-<!-- inactive-ok-file: CLAIM-1218 TERM-172 — Proposed or Deferred; cited in the note of 2026-11-24 from the exchange 'Memes, Contracts, and Systemic Normativity' (A1–A6), whatever its standing -->
 
 ## Note of 2026-11-27: Morrin et al. 2025, read
 

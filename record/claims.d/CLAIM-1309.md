@@ -49,7 +49,7 @@ summary: >-
   choose between.
 ---
 
-<!-- inactive-ok-file: CLAIM-1209 CLAIM-1219 CLAIM-700 — Proposed; the alternative reading, the claims filed with this from A20–A22, and the held loop that hides a shortfall -->
+<!-- inactive-ok-file: CLAIM-1209 CLAIM-1219 — Proposed; the alternative reading, the claims filed with this from A20–A22, and the held loop that hides a shortfall -->
 
 # CLAIM-1309: Exploitation can reveal tacit expectations
 

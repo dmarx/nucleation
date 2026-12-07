@@ -36,7 +36,7 @@ summary: >-
   2026-12-02). The wording is the assistant's (Claude, in this session);
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: LIT-3618 CLAIM-1611 — Deferred or Proposed; the unread source and the entries the expected account is read against -->
+<!-- inactive-ok-file: LIT-3618 — Deferred or Proposed; the unread source and the entries the expected account is read against -->
 
 # THEORY-2546: Sequential compression by matching against the recent past is universal: it approaches the compression of a code designed for the source without knowing the source
 

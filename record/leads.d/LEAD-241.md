@@ -39,7 +39,6 @@ summary: >-
   dependence in one model: not done". The wording is the assistant's
   (Claude, in this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CASE-287 CLAIM-748 CLAIM-731 CLAIM-1237 — Proposed or new; the runway case, the claims on the cost of contesting, and the decaying-fallback computation -->
 
 # LEAD-241: Put a claimant's runway and a capacity learned by doing in one model, so that the cost of contesting and the cost of exit move together as substitutive supply erodes the claimant's capacity
 

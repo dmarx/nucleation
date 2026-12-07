@@ -109,8 +109,8 @@ bears_on:
 - QUESTION-039
 - QUESTION-069
 ---
-<!-- inactive-ok-file: SYNTHESIS-105 CLAIM-754 CLAIM-758 — Proposed; the part account integrated on 2026-11-19 and its hinge -->
-<!-- inactive-ok-file: CASE-270 CASE-271 CASE-272 CASE-273 CASE-274 CASE-275 CLAIM-641 CLAIM-695 CLAIM-696 CLAIM-697 CLAIM-698 CLAIM-699 CASE-193 CASE-226 CLAIM-263 CLAIM-367 CLAIM-498 CLAIM-499 CLAIM-555 CLAIM-620 CLAIM-621 TERM-098 THEORY-196 THEORY-288 THEORY-614 — Proposed; components, citations and the decisions this account follows, with their standing -->
+<!-- inactive-ok-file: SYNTHESIS-105 — Proposed; the part account integrated on 2026-11-19 and its hinge -->
+<!-- inactive-ok-file: CASE-270 CASE-271 CASE-272 CASE-273 CASE-274 CASE-275 CLAIM-641 CLAIM-696 CLAIM-698 CLAIM-699 CASE-193 CASE-226 CLAIM-263 CLAIM-367 CLAIM-498 CLAIM-499 CLAIM-620 THEORY-196 THEORY-288 THEORY-614 — Proposed; components, citations and the decisions this account follows, with their standing -->
 <!-- inactive-ok-file: QUESTION-244 QUESTION-286 QUESTION-291 QUESTION-294 — Answered; components and citations, with their standing -->
 
 # SYNTHESIS-030: Learned structure: loose inquiries, may split
@@ -346,7 +346,7 @@ Four links version 1 listed here have since been stated, by notes of
 
 ## Note of 2026-12-02: the exchange "Propose Executive Summaries", A18 §6
 
-<!-- inactive-ok-block: SYNTHESIS-120 SYNTHESIS-128 CLAIM-797 CLAIM-799 CLAIM-837 CLAIM-1086 CLAIM-1028 CLAIM-1406 CASE-416 CASE-399 — Proposed; the components the draft adds -->
+<!-- inactive-ok-block: SYNTHESIS-128 CLAIM-837 CLAIM-1086 CLAIM-1028 CLAIM-1406 CASE-399 — Proposed; the components the draft adds -->
 
 A18 §6 (ChatGPT, 2026-11-30) drafts a section for this account, "The
 acquisition, detection and grounding of distinctions", integrating

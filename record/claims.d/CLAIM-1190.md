@@ -81,7 +81,7 @@ summary: >-
   demonstrated, by the §1 construction as checked there. The wording is A's (ChatGPT's, at A58 of the exchange "Explain First Contact RL"); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-1009 CLAIM-754 ARG-221 — Proposed; the owner's thesis, the neighbour, the assistant's derivation and its argument, and A58's term -->
+<!-- inactive-ok-file: ARG-221 — Proposed; the owner's thesis, the neighbour, the assistant's derivation and its argument, and A58's term -->
 
 # CLAIM-1190: Joint realizability is a third failure site
 

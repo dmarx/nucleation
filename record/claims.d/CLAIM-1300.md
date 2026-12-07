@@ -1,6 +1,6 @@
 ---
 number: 1300
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmpmnjir
 title: 'Nucleation is a transfer test of luria'
@@ -9,7 +9,15 @@ statement: >-
   distinctions first useful for governing software development stay useful
   for governing an inquiry, and where they do not, whether the framework can
   take in the difference without losing its generality
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -42,7 +50,6 @@ summary: >-
   call.
 ---
 
-<!-- inactive-ok-file: CLAIM-1247 CLAIM-1234 — Proposed; filed from the same exchange -->
 
 # CLAIM-1300: Nucleation is a transfer test of luria
 

@@ -1,6 +1,6 @@
 ---
 number: 1967
-status: Proposed
+status: Active
 formerly:
 - THEORY-tmpegc2w
 promote_when: >-
@@ -17,7 +17,15 @@ statement: >-
   release the promisor, by the reasons people have to insist on principles
   with that structure, without taking rights as basic, so that it matters
   little which parts of the structure are called rights
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". It is a premise of entries a manuscript's argument works in, and
+    the review found nothing on the record against holding it.
 tags:
 - ethics
 - society-and-governance
@@ -38,7 +46,6 @@ summary: >-
   [QUESTION-483](../questions.d/QUESTION-483.md). The wording is the reader's; adopting it is the
   owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-735 CLAIM-743 — Proposed or new; the reading and the claims it bears on -->
 
 # THEORY-1967: Contractualism explains rights' Hohfeldian form
 

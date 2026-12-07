@@ -49,6 +49,6 @@ author's interpretation of the edge direction, and the flattening means
 the map cannot show which community came first.
 
 ## Note of 2026-11-19: Hessel, Tan and Lee, read
-<!-- inactive-ok-file: THEORY-2070 THEORY-2080 — Proposed; cited from the readings of 2026-11-19 -->
+<!-- inactive-ok-file: THEORY-2080 — Proposed; cited from the readings of 2026-11-19 -->
 
 Hessel, Tan and Lee ([THEORY-2080](THEORY-2080.md); [NOTE-2164](../notes.d/NOTE-2164.md)), on the same platform, qualify the reading of a nested edge as a specialization forked from the larger community: in 14% of name-linked pairs the specific community is the older ("ukpolitics" before "politics"), and about half of related pairs share few early participants. Overlap or nesting is not descent, which this account's flattening of the months already leaves undetermined. Krohn and Weninger ([THEORY-2070](THEORY-2070.md)) build a different graph, from explicit links, monthly; it grows sparser and more tree-like over time, a different measure, not a confirmation.

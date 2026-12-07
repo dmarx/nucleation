@@ -1,6 +1,6 @@
 ---
 number: 190
-status: Proposed
+status: Active
 formerly:
 - TERM-tmpn32ez
 title: 'Campbell effect'
@@ -9,7 +9,15 @@ statement: >-
   the indicator is used for decisions, as those measured reorganize their
   activity around what the indicator registers, so that the process itself
   changes, whether or not the indicator still tracks it
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 tags:
 - search-and-ranking
 - society-and-governance
@@ -29,7 +37,7 @@ summary: >-
   Defined so that [DISTINCTION-003](../distinctions.d/DISTINCTION-003.md) can bind it. The wording is the
   assistant's (Claude, in this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: LIT-3284 TERM-183 DISTINCTION-003 — Deferred or new; the source, the neighbouring term, and the distinction -->
+<!-- inactive-ok-file: LIT-3284 DISTINCTION-003 — Deferred or new; the source, the neighbouring term, and the distinction -->
 
 # TERM-190: Campbell effect
 

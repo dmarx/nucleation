@@ -22,8 +22,7 @@ summary: >-
   baseline any such model has to beat ([CLAIM-822](../claims.d/CLAIM-822.md)).
 ---
 <!-- inactive-ok-file: NOTE-2285 LIT-3061 — Skimmed, Deferred or new; readings of 2026-11-22 and Cassi, registered -->
-<!-- inactive-ok-file: CLAIM-799 THEORY-2170 THEORY-2171 — Proposed, Deferred or new; the readings of 2026-11-22 and the entries they bear on -->
-<!-- inactive-ok-file: CLAIM-822 CLAIM-798 CLAIM-818 CLAIM-842 TERM-136 CLAIM-797 CLAIM-838 THEORY-1095 THEORY-2051 THEORY-209 — new and Proposed, filed from the exchange "Rich Get Richer Power Laws" on 2026-11-21; Proposed entries the record already held, cited for context -->
+<!-- inactive-ok-file: CLAIM-798 CLAIM-842 THEORY-1095 THEORY-2051 — new and Proposed, filed from the exchange "Rich Get Richer Power Laws" on 2026-11-21; Proposed entries the record already held, cited for context -->
 <!-- inactive-ok-file: THEORY-2188 — Proposed, Deferred or new; the readings of 2026-11-22 (Wang, Wu and Fan; Yang, Steinhardt and Hu; Ansuini and colleagues; Cai and colleagues; Martínez-Sánchez and colleagues), their arguments, and the entries they bear on -->
 
 # QUESTION-515: What follows if the representational manifold a deep network learns, a high-dimensional system, is modelled as an active-matter system?

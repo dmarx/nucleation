@@ -36,7 +36,7 @@ summary: >-
   learning and thinking tokens. The wording is A's; adopting it is the
   owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-982 CLAIM-1704 — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- inactive-ok-file: CLAIM-1704 — Proposed, Rejected or new; entries this filing cites as open -->
 
 # CLAIM-1714: Successful intentional self-formation can create a new governance problem, as exploratory momentum one set out to develop becomes hard to interrupt, so self-formation is not judged by producing the intended disposition
 

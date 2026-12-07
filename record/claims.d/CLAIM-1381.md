@@ -45,7 +45,7 @@ summary: >-
   population's response is weak enough). The wording is the assistant's
   (Claude, in this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1406 DISTINCTION-002 TERM-108 CASE-416 CLAIM-1086 — Proposed, Open or new; the claim it rests on, the question, and the distinction and term it uses -->
+<!-- inactive-ok-file: CLAIM-1406 DISTINCTION-002 CLAIM-1086 — Proposed, Open or new; the claim it rests on, the question, and the distinction and term it uses -->
 
 # CLAIM-1381: Search engine optimization is a population breaking the correlates a ranking reads
 

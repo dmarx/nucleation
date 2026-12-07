@@ -1,6 +1,6 @@
 ---
 number: 1298
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmpm76n5
 title: 'Misunderstandings date relevance, not existence'
@@ -10,7 +10,7 @@ statement: >-
   distinction's relevance rather than its existence, and clarifying it can
   coarsen as well as refine: readings found to agree on every case that
   matters are merged
-version: 2
+version: 3
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -30,6 +30,13 @@ history:
     part in that line's argument. Applied in the ADR-085 sweep of
     2026-12-02, which brought the record into line with the rule. No
     other change.
+- version: 3
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 tags:
 - epistemology
 - individuation
@@ -57,7 +64,7 @@ summary: >-
   direction. The wording is the assistant's (Claude, in this session);
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1329 CLAIM-762 — Proposed or new; the owner's thesis and the claim this one complements -->
+<!-- inactive-ok-file: CLAIM-1329 — Proposed or new; the owner's thesis and the claim this one complements -->
 
 # CLAIM-1298: Misunderstandings date relevance, not existence
 

@@ -48,7 +48,7 @@ summary: >-
   The wording is the assistant's (Claude, in this session); adopting it is
   the owner's call.
 ---
-<!-- inactive-ok-file: CASE-365 CLAIM-956 — new; the run this reading is of, and the reading it objects to -->
+<!-- inactive-ok-file: CLAIM-956 — new; the run this reading is of, and the reading it objects to -->
 
 # CLAIM-958: Closing-nucleus loop is autocatalysis
 

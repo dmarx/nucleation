@@ -1,6 +1,6 @@
 ---
 number: 1245
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmp8l5s9
 title: 'Norms can outlast their justification'
@@ -10,7 +10,15 @@ statement: >-
   chattel-slavery theories of property and rights that first justified it,
   and was ended in law only by overturning precedent and by constitutional
   amendment and statute
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 role: thesis
 warrant: empirical
 defeated_if: >-
@@ -47,7 +55,6 @@ summary: >-
   [CLAIM-1284](CLAIM-1284.md)'s gap note, which the assistant concedes in
   [CLAIM-1318](CLAIM-1318.md). The case is [CASE-422](../cases.d/CASE-422.md).
 ---
-<!-- inactive-ok-file: CLAIM-1284 CLAIM-1318 CASE-422 — Proposed or new; the claim objected to, the assistant's answer, and the owner's case -->
 
 # CLAIM-1245: Norms can outlast their justification
 
@@ -74,7 +81,7 @@ the narrowing.
 
 ## Note of 2026-11-24: its bearing on the exchange's critique of conservatism, the closing pass
 
-<!-- inactive-ok-file: CLAIM-1294 CLAIM-1266 CLAIM-1231 — Proposed; filed from the same exchange -->
+<!-- inactive-ok-file: CLAIM-1294 CLAIM-1266 — Proposed; filed from the same exchange -->
 
 A38 §3 and A40 §4.2 ([CLAIM-1294](CLAIM-1294.md)) charge strong preservationist
 conservatism with treating "historical endurance as a general presumption

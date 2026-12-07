@@ -1,6 +1,6 @@
 ---
 number: 857
-status: Proposed
+status: Active
 formerly:
 - THEORY-tmpr3dxe
 promote_when: >-
@@ -21,7 +21,7 @@ statement: >-
   can be demanded of the governed while the governing system stays opaque,
   so what an access or transparency remedy does depends on who is made
   visible to whom
-version: 1
+version: 2
 history:
 - version: 1
   date: '2026-10-21'
@@ -31,6 +31,13 @@ history:
     Robo-debt and its "reverse onus"), with no measurement of either
     direction. The phrasing in terms of who is made visible to whom is the
     record's.
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". It is a premise of entries a manuscript's argument works in, and
+    the review found nothing on the record against holding it.
 tags:
 - society-and-governance
 - epistemology

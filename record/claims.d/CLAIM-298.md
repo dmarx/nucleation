@@ -55,7 +55,7 @@ bears_on:
 - QUESTION-096
 ---
 <!-- inactive-ok-file: LIT-1078 — Unavailable; held without a reading, cited for what it would be read for, not leaned on -->
-<!-- inactive-ok-file: CLAIM-117 CLAIM-184 — Proposed; open claims and accounts cited as open, nothing here rests on their being settled -->
+<!-- inactive-ok-file: CLAIM-117 — Proposed; open claims and accounts cited as open, nothing here rests on their being settled -->
 
 # CLAIM-298: Frames change reachability, not evidence
 
@@ -139,7 +139,6 @@ standing.
 
 ## Note of 2026-11-24: the exchange 'Memes, Contracts, and Systemic Normativity', A11
 
-<!-- inactive-ok-file: CLAIM-1272 — Proposed; filed from the exchange of 2026-11-24 -->
 
 A11 §8 reads the framing effect as this claim reads a frame: "framing may
 alter the activated evaluative regime, not simply distort an otherwise

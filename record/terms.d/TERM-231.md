@@ -27,7 +27,7 @@ summary: >-
   [CLAIM-542](../claims.d/CLAIM-542.md) uses for sensitivity. The wording is A's; adopting it is the
   owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1641 CLAIM-835 CLAIM-1813 TERM-128 — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- inactive-ok-file: CLAIM-1813 — Proposed, Rejected or new; entries this filing cites as open -->
 
 # TERM-231: susceptibility
 

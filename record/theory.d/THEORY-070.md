@@ -1,6 +1,6 @@
 ---
 number: 70
-status: Proposed
+status: Active
 formerly:
 - THEORY-tmpkujus
 promote_when: >-
@@ -29,7 +29,15 @@ statement: >-
   cost-benefit computation (the expected value of control) in a
   specification system distinct from the structures that implement the
   control
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 tags:
 - behavioral-integration
 - neuroscience
@@ -55,7 +63,6 @@ summary: >-
 <!-- inactive-ok-file: THEORY-056 THEORY-029 — Proposed; THEORY-056 is the account this one is weighed against, THEORY-029 is named to say this one does not bear on it -->
 <!-- inactive-ok-file: LIT-600 — Unavailable, unread; Norman & Shallice named as the tradition EVC formalises, not leaned on -->
 <!-- inactive-ok-file: THEORY-067 THEORY-062 THEORY-061 — new in this batch; accounts this one is set beside -->
-<!-- inactive-ok-file: CASE-382 CLAIM-981 — new on 2026-11-22; the cost-side fit and its finding, cited in the note of 2026-11-22 -->
 
 # THEORY-070: Control allocation is a cost-benefit computation
 

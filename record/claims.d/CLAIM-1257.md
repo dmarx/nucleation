@@ -1,9 +1,9 @@
 ---
 number: 1257
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmpbucep
-version: 3
+version: 4
 history:
 - version: 2
   date: '2026-11-26'
@@ -19,6 +19,13 @@ history:
     #918): bears on QUESTION-441, as proposed in the black-sheep
     sections of the line summaries, rechecked and checked against
     ADR-085. No other change.
+- version: 4
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -64,7 +71,7 @@ summary: >-
   that the exclusion is knowingly maintained. Filed in the owner's voice.
 ---
 
-<!-- inactive-ok-file: CLAIM-1155 CLAIM-624 CLAIM-714 CLAIM-1252 CLAIM-1322 TERM-083 LIT-1430 CLAIM-739 — Proposed or Unavailable; the held neighbours and the claims A48's reply was filed in -->
+<!-- inactive-ok-file: CLAIM-624 CLAIM-1322 LIT-1430 — Proposed or Unavailable; the held neighbours and the claims A48's reply was filed in -->
 
 # CLAIM-1257: Shareholder value as willful ignorance
 

@@ -72,8 +72,7 @@ summary: >-
   The wording is the assistant's (Claude, in this session); adopting it
   is the owner's call.
 ---
-<!-- inactive-ok-file: CASE-336 CLAIM-909 CLAIM-913 CLAIM-912 — new, filed for LEAD-033 -->
-<!-- inactive-ok-file: THEORY-1967 THEORY-1977 THEORY-1971 CLAIM-682 — Proposed; Scanlon's reply and later paper, the test's statement, and the record's test of domination -->
+<!-- inactive-ok-file: CLAIM-913 CLAIM-912 — new, filed for LEAD-033 -->
 
 # CLAIM-911: Status reasons explain the allocation of powers
 

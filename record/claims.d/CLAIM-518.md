@@ -102,7 +102,6 @@ summary: >-
   removed, that the diachronic relations add to CLAIM-363's relata, is
   CLAIM-608.
 ---
-<!-- inactive-ok-file: THEORY-1814 — Proposed, filed 2026-11-12 -->
 
 # CLAIM-518: Normative judgments can depend on histories
 

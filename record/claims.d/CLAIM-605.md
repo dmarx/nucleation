@@ -107,11 +107,6 @@ works:
 - governance-of-becoming
 - from-obstruction-to-reorganization
 ---
-<!-- inactive-ok-file: CLAIM-756 CLAIM-758 — Proposed; cited in this filing of 2026-11-19 -->
-<!-- inactive-ok-file: CLAIM-684 — filed from the exchange "Analyze technological civilization trap" (2026-11-13), Proposed; the principle the note of that date checks -->
-<!-- inactive-ok-file: CASE-262 — filed from the exchange "Analyze technological civilization trap" (2026-11-13), Proposed -->
-<!-- inactive-ok-file: CASE-225 — filed from the same exchange, Proposed -->
-<!-- inactive-ok-file: CASE-364 CLAIM-950 CLAIM-721 — new or Proposed; the restriction variant, its finding and the claim it reaches, note of 2026-11-22 -->
 
 # CLAIM-605: Capacity support has a withdrawal deadline
 

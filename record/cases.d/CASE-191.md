@@ -55,7 +55,7 @@ draws_on:
 - THEORY-047
 - THEORY-054
 ---
-<!-- inactive-ok-file: THEORY-040 THEORY-328 THEORY-047 THEORY-054 QUESTION-011 TERM-066 CLAIM-545 — Proposed, Open or Deferred; the entries on which provenance matters, cited as open -->
+<!-- inactive-ok-file: THEORY-040 THEORY-328 THEORY-054 QUESTION-011 TERM-066 — Proposed, Open or Deferred; the entries on which provenance matters, cited as open -->
 
 # CASE-191: A construction of self-formation
 

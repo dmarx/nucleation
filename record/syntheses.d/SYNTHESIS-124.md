@@ -92,7 +92,7 @@ summary: >-
   the owner's call.
 ---
 
-<!-- inactive-ok-file: CASE-200 CLAIM-758 TERM-131 CLAIM-757 TERM-164 CLAIM-684 CLAIM-1108 THEORY-1073 SYNTHESIS-024 SYNTHESIS-027 SYNTHESIS-031 SYNTHESIS-105 SYNTHESIS-123 SYNTHESIS-121 — Proposed; components and neighbouring accounts, cited with their standing -->
+<!-- inactive-ok-file: TERM-131 TERM-164 CLAIM-1108 SYNTHESIS-024 SYNTHESIS-027 SYNTHESIS-031 SYNTHESIS-105 — Proposed; components and neighbouring accounts, cited with their standing -->
 
 # SYNTHESIS-124: Use-based budgets keep routes only if drilled
 
@@ -366,7 +366,6 @@ version integrates the first. The note is the assistant's (Claude, in
 this session); adopting it is the owner's call.
 
 ## Note of 2026-11-25: three ways of losing a route under use-following budgets, unjoined
-<!-- inactive-ok-file: CLAIM-1288 — not in force; cited in the note of 2026-11-25 with their standing -->
 
 The manuscript governance-of-possibility cites [CLAIM-921](../claims.d/CLAIM-921.md) (Active,
 demonstrated) and [CLAIM-1288](../claims.d/CLAIM-1288.md) (A's, Proposed) beside [CLAIM-577](../claims.d/CLAIM-577.md) (Active,

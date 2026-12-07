@@ -1,6 +1,6 @@
 ---
 number: 672
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmp9os8f
 title: 'Stabilization and role are not independent'
@@ -10,7 +10,15 @@ statement: >-
   being rebuilt by a larger pattern it serves, and taking on a constitutive
   role can change which of these holds, so a form's stabilization and its
   role, though they can come apart, are not independent
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 role: thesis
 warrant: demonstrated
 defeated_if: >-
@@ -52,7 +60,7 @@ summary: >-
 ---
 <!-- inactive-ok-file: THEORY-2008 THEORY-2024 — Proposed; cited in this filing of 2026-11-19 -->
 
-<!-- inactive-ok-file: CASE-260 CASE-259 ARG-101 — Proposed; the constructions and the argument filed with this claim -->
+<!-- inactive-ok-file: ARG-101 — Proposed; the constructions and the argument filed with this claim -->
 
 # CLAIM-672: Stabilization and role are not independent
 

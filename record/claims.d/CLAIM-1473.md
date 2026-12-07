@@ -54,7 +54,6 @@ summary: >-
   call.
 ---
 
-<!-- inactive-ok-file: CLAIM-1465 — filed from the same exchange, Proposed -->
 
 # CLAIM-1473: Affective architecture is not affective configuration
 

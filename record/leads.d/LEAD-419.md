@@ -30,7 +30,6 @@ summary: >-
   social communities. The wording is A's (ChatGPT, at A48 of the exchange
   "Contemporary Advertising Ecosystem"); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-617 CASE-411 — Proposed; the succession claim and case this study would extend -->
 
 # LEAD-419: Study what lets online communities survive a change of platform
 

@@ -222,11 +222,12 @@ Bare codes only. Never write a link target, and do not run `luria repair`,
 
 - **Delegate one reader per work**, in parallel, using the brief below.
   For an exchange too long to read alone, use the persisted briefs
-  (ADR-163): `.claude/briefs/exchange-ledger.md` for one reader per
-  segment, then `.claude/briefs/exchange-filing.md` for the same worker
-  to file its segment.
-  A subagent may be refused when it writes a file named as a report;
-  ask for the report as its reply, and save it yourself.
+  (ADR-163): the brief `exchange-ledger` for one reader per segment, then
+  `exchange-filing` for the same worker to file its segment, each
+  rendered with `scratch/tools/render_brief.py` (ADR-tmp8hac8).
+  Each worker writes its report to a findings file on a branch of its
+  own, and its reply points to it (ADR-tmp27yye; the briefs README says how
+  to set it up). The reader's running notes below are that file.
 - **Running notes, visible in flight** (ADR-108). Before starting a
   reader, cut a branch `claude/readers/<key>` from the filing branch, add
   a worktree for it in the scratchpad, commit an empty
@@ -371,10 +372,12 @@ the ledger found, not only when the owner asks.
   - *a question*: when the gap is open and the record should hold it so;
   - *a lead* (ADR-109): for a test or reading that would settle it.
 - **Say which gap it fills** and which turn or passage it answers. The
-  summary ends "The wording is the assistant's (Claude, in this session);
-  adopting it is the owner's call."
-- **File without offering first**, in the filing's pull request. Proposed
-  standing and the voice line keep adoption the owner's call. What only the
+  summary ends "The wording is the assistant's (Claude, in this session)."
+  Prose does not restate status: a Proposed fill's doubt goes in
+  `status_note:`, and a fill with no doubt beyond awaiting the owner
+  carries none (ADR-tmp9g6zh).
+- **File without offering first**, in the filing's pull request. The
+  owner adopts or demotes by status. What only the
   whole filing shows, across sources, is step 12's and is still offered
   first.
 - **Support judgements a fill makes** (a fill that narrows, qualifies or

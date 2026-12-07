@@ -1,6 +1,6 @@
 ---
 number: 1429
-status: Proposed
+status: Active
 formerly:
 - THEORY-tmpwa350
 promote_when: >-
@@ -18,7 +18,15 @@ statement: >-
   pitchfork bifurcations are such points while supercritical ones are not,
   and that the slowing down before them scales with the distance to the
   bifurcation with exponent ½ for the fold and 1 for the others
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". It is a premise of entries a manuscript's argument works in, and
+    the review found nothing on the record against holding it.
 tags:
 - complex-systems
 - mathematics

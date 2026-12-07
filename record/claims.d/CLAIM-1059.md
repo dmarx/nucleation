@@ -37,7 +37,7 @@ summary: >-
   yes. The wording is the assistant's (Claude, in this session); adopting
   it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-754 CLAIM-519 THEORY-438 — Proposed; cited as the premise and as criteria applied -->
+<!-- inactive-ok-file: CLAIM-519 THEORY-438 — Proposed; cited as the premise and as criteria applied -->
 <!-- inactive-ok-file: CASE-403 CASE-409 CLAIM-1092 — Proposed; filed by the lead run of 2026-11-23 -->
 
 # CLAIM-1059: Understanding is developmental value

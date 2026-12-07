@@ -1,6 +1,6 @@
 ---
 number: 209
-status: Proposed
+status: Active
 formerly:
 - THEORY-tmp4lwrf
 promote_when: >-
@@ -23,7 +23,7 @@ statement: >-
   distribution on a modified loss, isotropic in the Hessian's column space,
   with probability currents that keep it oscillating, so its speed and
   spread are set by the learning rate, momentum and batch size
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-10-20'
@@ -34,6 +34,13 @@ history:
     networks are in that state, extends the new one, and stays Proposed:
     its promote_when asks for a deep-network test. A dated note corrects
     "broken detailed balance" for the model.
+- version: 3
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". It is a premise of entries a manuscript's argument works in, and
+    the review found nothing on the record against holding it.
 tags:
 - learning-theory
 - loss-landscapes

@@ -1,6 +1,6 @@
 ---
 number: 612
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmp7cpzx
 title: 'Survivor statistics settle while failure is sure'
@@ -11,7 +11,15 @@ statement: >-
   the mixing time and the survivors die out on a time longer by the ratio of
   the spectral gap to the hazard, so a surviving organization's stable
   statistics are no evidence that it persists
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    seven". It was held only by premises the review has since promoted,
+    and the review found nothing on the record against holding it.
 role: thesis
 warrant: demonstrated
 defeated_if: >-
@@ -49,7 +57,6 @@ summary: >-
   adopting it is the owner's call.
 ---
 <!-- inactive-ok-file: ARG-056 — filed from the same exchange, Proposed -->
-<!-- inactive-ok-file: CASE-231 — filed from the same exchange, Proposed -->
 
 # CLAIM-612: Survivor statistics settle while failure is sure
 

@@ -1,6 +1,6 @@
 ---
 number: 182
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmpdj0qe
 title: 'Addressability, not storage, anchors'
@@ -8,7 +8,7 @@ statement: >-
   Storage is not anchoring, addressability is: a structure that is kept but
   cannot be pointed at part by part does not stop re-derivation, and the
   same content becomes an anchor once its parts get addresses
-version: 4
+version: 5
 history:
 - version: 2
   date: '2026-10-29'
@@ -33,6 +33,14 @@ history:
     Joins the work atlas (ADR-149): the hyperarticle atlas v0.3
     states its proposition or uses it as a step, in scope 02. No other
     change.
+- version: 5
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, or it is a premise of
+    entries that are, and the review found nothing on the record against
+    holding it. It answers QUESTION-038, set Answered in the same change.
 role: thesis
 warrant: empirical
 defeated_if: >-
@@ -66,7 +74,7 @@ complements:
 - CLAIM-185
 ---
 <!-- inactive-ok-file: CLAIM-1023 CLAIM-1291 CLAIM-1405 — Proposed; cited in the note of 2026-12-02 for what they hold on discoverability, separable guarantees and legibility cost -->
-<!-- inactive-ok-file: CLAIM-004 CLAIM-178 CLAIM-185 — Proposed; open, and cited as open: the theses and objections of the nucleating-argument line are under test, not settled -->
+<!-- inactive-ok-file: CLAIM-004 CLAIM-178 — Proposed; open, and cited as open: the theses and objections of the nucleating-argument line are under test, not settled -->
 <!-- inactive-ok-file: CLAIM-017 — Superseded; cited as the history of a thesis, whose change is the point -->
 <!-- inactive-ok-file: ARG-004 — Rejected; cited as an analogy that came back after it was rejected, which is the point -->
 

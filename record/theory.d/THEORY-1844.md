@@ -32,7 +32,6 @@ summary: >-
   judgment. A stand-in for [LIT-2608](../literature.d/LIT-2608.md); corroborates [CLAIM-675](../claims.d/CLAIM-675.md) and
   [CLAIM-677](../claims.d/CLAIM-677.md).
 ---
-<!-- inactive-ok-file: CLAIM-677 — filed from the exchange "Analyze technological civilization trap" or its readings of 2026-11-13, Proposed -->
 <!-- inactive-ok-file: LIT-2608 — filed from the exchange "Analyze technological civilization trap" or its readings of 2026-11-13, Unavailable -->
 
 # THEORY-1844: Work is degraded by removing judgment

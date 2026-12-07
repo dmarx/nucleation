@@ -1,6 +1,6 @@
 ---
 number: 945
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmpjmfmd
 title: 'Movement criterion misses shared perspective'
@@ -12,7 +12,7 @@ statement: >-
   even where members evaluate one another's answers against a common
   standard; the coupling shows in how fast the deviants are drawn back and
   in whether the others' response follows the standard
-version: 1
+version: 2
 history:
 - version: 1
   date: '2026-11-22'
@@ -20,6 +20,13 @@ history:
     Filed 2026-11-22 by the assistant, carrying out LEAD-087, from the
     executed study CASE-362. Its second half rests on analyses run
     after the verdict and is marked as such.
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 role: thesis
 warrant: empirical
 defeated_if: >-
@@ -67,7 +74,7 @@ summary: >-
   restatement must be made in advance and run again. The wording is the
   assistant's (Claude, in this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: TERM-149 CLAIM-946 — new; filed with this claim for LEAD-087 -->
+<!-- inactive-ok-file: TERM-149 — new; filed with this claim for LEAD-087 -->
 
 # CLAIM-945: Movement criterion misses shared perspective
 

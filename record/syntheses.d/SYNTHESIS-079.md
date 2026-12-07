@@ -1,6 +1,6 @@
 ---
 number: 79
-status: Proposed
+status: Current
 formerly:
 - SYNTHESIS-tmpe15k3
 title: 'Operational agreement hides intervention response'
@@ -17,7 +17,7 @@ statement: >-
   interventions show that a capacity is produced through a mechanism and not
   that it consists in it, and closure needs at least two constraints as
   persistence needs a productive cycle
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-11-24'
@@ -26,6 +26,13 @@ history:
     governance-of-becoming, Part I: the account cites neither CASE-161
     nor CASE-163, the runs its component CLAIM-522 names. No change to
     integrates.
+- version: 3
+  date: '2026-12-07'
+  note: >-
+    Current in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 defeated_if: >-
   A component misstated or misattributed here; an in-force component of
   the intervention-and-sufficiency part of the formal-apparatus line left

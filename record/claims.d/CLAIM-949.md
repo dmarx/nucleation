@@ -57,7 +57,7 @@ summary: >-
 <!-- inactive-ok-file: LIT-3213 THEORY-2309 ARG-244 — Proposed or Unavailable; the reading of Kleene through van Oosten that the dated note of 2026-11-22 cites -->
 
 <!-- inactive-ok-file: THEORY-2310 ARG-247 CLAIM-1327 — Proposed; the reading of Dunfield and Krishnaswami (2021) and the entries filed from it, or the entries it bears on -->
-<!-- inactive-ok-file: CLAIM-783 CLAIM-943 TERM-152 — Proposed or Open; the claims, terms and lead this joins -->
+<!-- inactive-ok-file: CLAIM-943 TERM-152 — Proposed or Open; the claims, terms and lead this joins -->
 
 # CLAIM-949: Specification, model-theoretic and typed
 

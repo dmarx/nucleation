@@ -1,6 +1,6 @@
 ---
 number: 1198
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmpyakra
 title: 'Conserve capabilities, not current performers'
@@ -8,7 +8,7 @@ statement: >-
   What regulation should conserve in an industrial ecosystem is often a
   capability and the conditions of its reproduction, its infrastructure,
   expertise and access, and not the organization that now performs it
-version: 2
+version: 3
 role: thesis
 warrant: interpretive
 defeated_if: A case where the function cannot be reproduced apart from its present
@@ -23,6 +23,13 @@ history:
     part in that line's argument. Applied in the ADR-085 sweep of
     2026-12-02, which brought the record into line with the rule. No
     other change.
+- version: 3
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 tags:
 - society-and-governance
 - ecology
@@ -50,7 +57,6 @@ bears_on:
 ---
 
 
-<!-- inactive-ok-file: CLAIM-916 — Proposed; named in its defeater -->
 
 # CLAIM-1198: Conserve capabilities, not current performers
 

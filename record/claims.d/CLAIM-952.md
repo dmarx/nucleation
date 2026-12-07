@@ -1,6 +1,6 @@
 ---
 number: 952
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmpnyf9e
 title: 'Repair alone never frees a nucleus from supply'
@@ -11,13 +11,21 @@ statement: >-
   repair divides the supply needed by 1 + ρN/λ and lengthens survival after
   withdrawal, but never to independence, while producing the constraint anew
   can close the loop
-version: 1
+version: 2
 history:
 - version: 1
   date: '2026-11-22'
   note: >-
     Filed 2026-11-22 by the assistant, carrying out LEAD-093, from the
     runs of CASE-365.
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active at the owner's word ("open the follow-up PR as recommended"),
+    in the follow-up to the promotion review of 2026-12-07 (ADR-tmp0ao99;
+    the curation entry of 2026-12-07 08:56, section 10): the review found
+    nothing against holding it, and the premises that held it are now in
+    force.
 role: thesis
 warrant: demonstrated
 defeated_if: >-
@@ -56,7 +64,6 @@ summary: >-
   supply. The wording is the assistant's (Claude, in this session);
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CASE-365 — new; the run this claim is drawn from -->
 
 # CLAIM-952: Repair alone never frees a nucleus from supply
 

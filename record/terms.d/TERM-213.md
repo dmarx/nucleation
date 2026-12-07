@@ -1,6 +1,6 @@
 ---
 number: 213
-status: Proposed
+status: Active
 formerly:
 - TERM-tmpno7px
 title: 'legitimate jurisdiction'
@@ -10,7 +10,15 @@ statement: >-
   been granted authority over and from those it can in fact influence; an
   institution can grant what it lacks the grounds to grant, so a grant does
   not settle it
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 tags:
 - society-and-governance
 - ethics

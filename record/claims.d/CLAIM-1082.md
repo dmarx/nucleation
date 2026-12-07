@@ -1,6 +1,6 @@
 ---
 number: 1082
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmpdrkvl
 title: 'Slowed operation: easier pushed, slower governed'
@@ -13,7 +13,7 @@ statement: >-
   within ε of it throughout needs H ≥ (D/ε − 2)/γ, so an organization whose
   operation has slowed is easier to redirect by intervention and slower to
   govern by changing its rules
-version: 2
+version: 3
 role: thesis
 warrant: demonstrated
 defeated_if: >-
@@ -31,6 +31,13 @@ history:
     governing-possibility as well, as proposed in the black-sheep
     section of the realizability executive summary, rechecked and
     checked against ADR-085. No other change.
+- version: 3
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 tags:
 - control-theory
 - mathematics
@@ -56,7 +63,6 @@ summary: >-
   call.
 ---
 
-<!-- inactive-ok-file: SYNTHESIS-123 — Proposed; the account filed with this claim -->
 
 # CLAIM-1082: Slowed operation: easier pushed, slower governed
 

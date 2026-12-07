@@ -1,6 +1,6 @@
 ---
 number: 152
-status: Proposed
+status: Active
 formerly:
 - THEORY-tmpy0cki
 promote_when: >-
@@ -21,7 +21,15 @@ statement: >-
   floor levels of both for feedback but disintegrates or is disrupted beyond
   ceiling levels, while its managers may favour whichever response least
   threatens their hold on power
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 tags:
 - social-science
 - society-and-governance
@@ -41,7 +49,6 @@ bears_on:
 - QUESTION-041
 ---
 <!-- inactive-ok-file: LIT-748 — Unavailable, unread; the 1970 book this essay extends -->
-<!-- inactive-ok-file: THEORY-145 — Proposed; Argyris, named for comparison -->
 
 # THEORY-152: Exit and voice both aid recovery
 

@@ -75,6 +75,6 @@ Two readings of the curriculum's generalization are filed. [CLAIM-1438](../claim
 
 ## Note of 2026-11-27: Denison and colleagues, read
 
-<!-- inactive-ok-block: THEORY-2322 CLAIM-1438 CLAIM-1363 ARG-269 — new; the reading of Denison et al. and what was filed from it -->
+<!-- inactive-ok-block: CLAIM-1438 CLAIM-1363 — new; the reading of Denison et al. and what was filed from it -->
 
 Item 7 is read ([LIT-3294](../literature.d/LIT-3294.md), [NOTE-2423](../notes.d/NOTE-2423.md), [THEORY-2322](../theory.d/THEORY-2322.md)). It corrected [CLAIM-1438](../claims.d/CLAIM-1438.md)'s stage list and weakly favours [CLAIM-1363](../claims.d/CLAIM-1363.md) ([ARG-269](../arguments.d/ARG-269.md)). The rest of the lead stands.

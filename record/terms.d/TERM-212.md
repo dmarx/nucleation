@@ -1,6 +1,6 @@
 ---
 number: 212
-status: Proposed
+status: Active
 formerly:
 - TERM-tmpiq223
 title: 'validated domain'
@@ -10,7 +10,15 @@ statement: >-
   perform its declared function; it is fixed by evidence of performance,
   not by any grant of authority, and so can be narrower or wider than the
   decisions the procedure is permitted to make
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 tags:
 - society-and-governance
 - epistemology

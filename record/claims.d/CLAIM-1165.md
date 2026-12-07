@@ -54,7 +54,7 @@ summary: >-
   exchange "Explain First Contact RL"); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-615 CLAIM-1039 CLAIM-1044 CLAIM-1048 CLAIM-1053 CLAIM-1066 CLAIM-1073 CLAIM-1119 CLAIM-1132 CLAIM-1156 CLAIM-1179 — Proposed; entries filed from this exchange or neighbours cited, not leaned on as in force -->
+<!-- inactive-ok-file: CLAIM-1039 CLAIM-1044 CLAIM-1048 CLAIM-1073 CLAIM-1179 — Proposed; entries filed from this exchange or neighbours cited, not leaned on as in force -->
 
 # CLAIM-1165: Collective identity as a slow mode of the game
 

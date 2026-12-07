@@ -69,7 +69,7 @@ summary: >-
   independent evidence" ([CLAIM-184](CLAIM-184.md), note of 2026-11-12). The wording is
   A's; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-301 CLAIM-184 CLAIM-183 CLAIM-1394 — Proposed; the claims and the lead this one is filed among on 2026-11-26 -->
+<!-- inactive-ok-file: CLAIM-301 CLAIM-183 CLAIM-1394 — Proposed; the claims and the lead this one is filed among on 2026-11-26 -->
 
 # CLAIM-1369: Derived projections inflate retrieval prominence
 

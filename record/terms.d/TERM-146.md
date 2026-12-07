@@ -35,7 +35,7 @@ summary: >-
   assistant's (Claude, in this session), the definition Shalizi and
   Moore's; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: THEORY-2205 TERM-141 THEORY-257 CLAIM-861 — Proposed or new; the reading this term draws on, the term it complements, the account it is set against and the claim that uses it -->
+<!-- inactive-ok-file: THEORY-2205 THEORY-257 CLAIM-861 — Proposed or new; the reading this term draws on, the term it complements, the account it is set against and the claim that uses it -->
 
 # TERM-146: emergence (predictive efficiency)
 

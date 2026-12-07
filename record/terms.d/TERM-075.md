@@ -46,7 +46,7 @@ summary: >-
   that were first left unfiled. Adopted 2026-10-29.
 ---
 <!-- inactive-ok-file: LIT-1370 LIT-1394 — Proposed, Deferred or Unavailable; claims, terms and works cited as open or unread, nothing here rests on their being settled -->
-<!-- inactive-ok-file: CLAIM-278 CLAIM-355 CLAIM-415 — Proposed; claims, cases, questions and terms cited as open, nothing here rests on their being settled -->
+<!-- inactive-ok-file: CLAIM-278 CLAIM-415 — Proposed; claims, cases, questions and terms cited as open, nothing here rests on their being settled -->
 
 # TERM-075: attributed self
 

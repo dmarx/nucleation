@@ -1,6 +1,6 @@
 ---
 number: 835
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmppkdjz
 title: 'Smallness of a direction depends on the metric'
@@ -10,7 +10,7 @@ statement: >-
   label can sit wholly in the least-variance component, and the predictive
   Fisher pulled back to a hidden state, Wᵀ(diag p − ppᵀ)W, can rank a weight
   matrix's smallest singular direction above its largest
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-11-21'
@@ -27,6 +27,14 @@ history:
     amplifies least. The three works move from grounds to corroboration
     (Xu, Song et al.) or to neither (Acharya et al.), since the claim rests
     on its constructions (ARG-139). Title, thesis and warrant unchanged.
+- version: 3
+  date: '2026-12-07'
+  note: >-
+    Active at the owner's word ("open the follow-up PR as recommended"),
+    in the follow-up to the promotion review of 2026-12-07 (ADR-tmp0ao99;
+    the curation entry of 2026-12-07 08:56, section 10): the review found
+    nothing against holding it, and the premises that held it are now in
+    force.
 role: thesis
 warrant: demonstrated
 defeated_if: >-

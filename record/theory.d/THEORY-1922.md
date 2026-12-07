@@ -37,7 +37,6 @@ promote_when: >-
 source:
 - LIT-2678
 ---
-<!-- inactive-ok-file: CLAIM-709 — Proposed or Unfetched; entries the second reading bears on, cited with their standing -->
 <!-- unresolved-ok-file: THEORY-tmp0cj7p — removed at the reconciliation of 2026-11-18; named for provenance -->
 
 # THEORY-1922: Coercive control's PTSD link matches psych IPV's

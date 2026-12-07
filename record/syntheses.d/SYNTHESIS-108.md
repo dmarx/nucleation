@@ -62,7 +62,6 @@ summary: >-
   nothing. Filed at the owner's request of 2026-11-19 that the
   exchange's progress be tracked in accounts.
 ---
-<!-- inactive-ok-file: CASE-296 CLAIM-762 TERM-098 — Proposed; cited in this filing of 2026-11-19 -->
 
 # SYNTHESIS-108: Collapsing irrelevant differences reifies classes
 

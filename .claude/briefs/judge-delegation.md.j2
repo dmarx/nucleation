@@ -1,6 +1,8 @@
+{% from ".claude/briefs/parts/standing.md.j2" import standing %}
+{#- .claude/briefs/judge-delegation.md.j2: the brief's template, rendered with its standing instructions into docs/briefs/judge-delegation.md (ADR-tmp8hac8) -#}
 ---
 name: judge-delegation
-version: 3
+version: 4
 status: current
 purpose: >-
   Judge, for each of a list of LEADs, whether an LLM agent could carry it out alone, start to finish (`delegation: agent`), or a step needs a person (`delegation: human`), and write the field, in a shared tree.
@@ -9,7 +11,7 @@ used:
   pr: the pull request sweeping the Open leads' delegation
   outcome: >-
     First use (v1); four workers over the 351 Open leads unjudged after
-    ADR-tmpgofzs: 179 agent, 172 human, 106 marked unsure. The workers
+    ADR-173: 179 agent, 172 human, 106 marked unsure. The workers
     split on three cases the brief left open (a lead already partly run,
     a Deferred commercial book, compute), and the lead reconciled five
     leads to the rules v2 states. In review the owner ruled that a
@@ -17,19 +19,20 @@ used:
     `human` were changed to `agent` (v3).
 ---
 
-<!-- .claude/briefs/judge-delegation.md -->
-
 # Brief: judge whether a lead can be delegated to an agent
+
+{{ standing("writer") }}
 
 ## Parameters
 
 - `{TREE}`: the working tree, shared with other workers.
 - `{LIST}`: a file listing your lead codes, one per line.
-- `{OUT}`: a file of your own for your results, one line per lead.
+- `{OUT}`: your findings file, `{FINDINGS}` (see your standing
+  instructions), one line per lead.
 
 ## The brief
 
-ADR-tmpgofzs (`record/decisions.d/ADR-tmpgofzs.md`) gives each LEAD a
+ADR-173 (`record/decisions.d/ADR-173.md`) gives each LEAD a
 `delegation` field: `agent` when an LLM agent could carry the lead out
 alone, start to finish, with what it can reach itself; `human` when some
 step needs a person. Read the ADR first. The owner's examples of `agent`
@@ -93,12 +96,15 @@ record, and lawful access to the open web, do it with no person's help?
 - **When in doubt, `human`**, and say why on your line: an `agent` lead is
   handed to a worker, so a wrong `agent` costs a failed run.
 
-## Your output
+## Your report
 
 Write `{OUT}` as one line per lead: `CODE<TAB>agent|human<TAB>sure|unsure<TAB>reason`
 (a reason of at most 20 words: the step that needs a person, or what
-makes it the agent's). Then reply in under 40 lines: the counts, every
-`unsure` line, and anything about the brief that did not fit.
+makes it the agent's).
+After the last lead, write a line `---` and, under it, in under 40
+lines, anything about the brief that did not fit and your "For the
+retro" section. Reply with the pointer your standing instructions ask
+for and the counts.
 
 ## Changes
 
@@ -109,4 +115,6 @@ makes it the agent's). Then reply in under 40 lines: the counts, every
   comment "reading-only LEADs get 'agent' delegation"; the rule on a
   Deferred commercial work is dropped.
 
-- v1 (2026-12-05): written for the sweep after ADR-tmpgofzs.
+- v1 (2026-12-05): written for the sweep after ADR-173.
+- v4 (2026-12-07): the report is a file, `{FINDINGS}`, on the worker's own
+  branch, and the reply points to it (ADR-tmp27yye).

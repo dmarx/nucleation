@@ -1,6 +1,6 @@
 ---
 number: 1
-status: Proposed
+status: Active
 formerly:
 - DISTINCTION-tmp68xjw
 title: 'An evaluator can be gamed from inside, by a learner trained on it, or from outside'
@@ -28,7 +28,15 @@ tells_apart: >-
 defeated_if: >-
   A case of a gamed evaluator where both interventions have the same effect
   whichever position the gaming was assigned to.
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 tags:
 - cognition
 - learning-theory
@@ -46,7 +54,7 @@ summary: >-
   [CLAIM-1393](../claims.d/CLAIM-1393.md) joins. [CLAIM-1441](../claims.d/CLAIM-1441.md) denies that the inside position
   involves selection at all. Adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1374 CLAIM-1446 CLAIM-1358 CLAIM-1393 CLAIM-1441 — Proposed or new; the claims it binds, the claim that uses it, and its counter -->
+<!-- inactive-ok-file: CLAIM-1446 CLAIM-1358 CLAIM-1393 CLAIM-1441 — Proposed or new; the claims it binds, the claim that uses it, and its counter -->
 
 # DISTINCTION-001: An evaluator can be gamed from inside, by a learner trained on it, or from outside
 

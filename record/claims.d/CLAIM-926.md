@@ -1,6 +1,6 @@
 ---
 number: 926
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmp2jbb1
 title: 'Lagged block test cannot see common drive'
@@ -10,7 +10,25 @@ statement: >-
   transmission, with its lag, but rejects a commonly driven population only
   while the common input is observed, and gives a commonly driven population
   and an institutionally maintained one the same boundary
-version: 1
+version: 3
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    CLAIM-157 moved from rests_on to complements, in the follow-up to the
+    promotion review of 2026-12-07, at the owner's word ("open the
+    follow-up PR as recommended"; the curation entry of 2026-12-07 08:56,
+    section 10): it reports what CLAIM-157's test finds as CLAIM-157
+    states it, and does not need CLAIM-157 to be true. The premise check
+    found the edge misplaced. No change to the statement.
+- version: 3
+  date: '2026-12-07'
+  note: >-
+    Active at the owner's word ("open the follow-up PR as recommended"),
+    in the follow-up to the promotion review of 2026-12-07 (ADR-tmp0ao99;
+    the curation entry of 2026-12-07 08:56, section 10): the review found
+    nothing against holding it, and the premises that held it are now in
+    force.
 role: thesis
 warrant: demonstrated
 defeated_if: >-
@@ -38,12 +56,13 @@ bears_on:
 - QUESTION-115
 - QUESTION-116
 rests_on:
-- CLAIM-157
 - CLAIM-154
 corroborates:
 - CLAIM-194
 grounds:
 - CASE-347
+complements:
+- CLAIM-157
 summary: >-
   [CASE-347](../cases.d/CASE-347.md) runs [CASE-101](../cases.d/CASE-101.md)'s populations, matched in turnover, member
   variance, member correlation and the aggregate's lag-1 autocorrelation,
@@ -60,7 +79,6 @@ summary: >-
   assistant's (Claude, in this session); adopting it is the owner's call.
 ---
 <!-- inactive-ok-file: CLAIM-157 CLAIM-167 LIT-005 — Proposed; the block criterion this applies, the claim on one-way drive it is read with, and Bourrat's paper -->
-<!-- inactive-ok-file: CASE-347 — new, filed with this claim -->
 
 # CLAIM-926: Lagged block test cannot see common drive
 

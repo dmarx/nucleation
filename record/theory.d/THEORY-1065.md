@@ -27,7 +27,7 @@ summary: >-
   invariant for the whole admissible class, not stable, and not invariant
   for one model family; the paper studies "existence, not stability".
 ---
-<!-- inactive-ok-file: CASE-296 THEORY-2005 THEORY-2054 THEORY-2055 — Proposed; cited in this filing of 2026-11-19 -->
+<!-- inactive-ok-file: THEORY-2005 THEORY-2054 THEORY-2055 — Proposed; cited in this filing of 2026-11-19 -->
 <!-- inactive-ok-file: THEORY-2014 — Proposed; cited in this filing of 2026-11-19 -->
 
 # THEORY-1065: Robust synchrony iff balanced partition
@@ -129,7 +129,6 @@ Larremore, Clauset and Jacobs ([THEORY-2054](THEORY-2054.md)), read; the reader'
 No status change.
 
 ## Note of 2026-11-19: Wang and Slotine, read
-<!-- inactive-ok-file: THEORY-2044 — Proposed; cited from the readings of 2026-11-19 -->
 
 A complement ([THEORY-2044](THEORY-2044.md); [NOTE-2096](../notes.d/NOTE-2096.md)). This account gives balanced partitions as the invariant synchrony patterns, "existence, not stability". Wang and Slotine give the stability side under their conditions: for identical units with symmetric positive-definite diffusive coupling, full synchrony attracts globally above a spectral threshold, and the same bound applies to "symmetric subgroups in a network" (Theorem 6, p. 14). Different conditions, a different question; together they say when an invariant pattern is also reached.
 

@@ -148,11 +148,9 @@ summary: >-
   adopting it is the owner's call.
 ---
 <!-- unresolved-ok-file: CLAIM-tmp76x3e — the continuation filing's entries, folded into this record's at the reconciliation of 2026-11-18 and never merged; named for provenance -->
-<!-- inactive-ok-file: THEORY-1914 THEORY-1917 — Proposed or Deferred; filed from the exchange "Assess Depp Heard Abuse" or its readings, cited with its standing -->
 <!-- inactive-ok-file: CLAIM-708 — filed from the same exchange, Proposed -->
 <!-- inactive-ok-file: TERM-127 — filed from the continuation of the same exchange on 2026-11-17, Proposed -->
-<!-- inactive-ok-file: CLAIM-713 CLAIM-660 THEORY-225 — Proposed; the same exchange's resource claim and the record's nearest entries, cited with their standing -->
-<!-- inactive-ok-file: THEORY-235 — Proposed; a reading of manipulation, cited with its standing -->
+<!-- inactive-ok-file: CLAIM-660 — Proposed; the same exchange's resource claim and the record's nearest entries, cited with their standing -->
 
 # CLAIM-703: Manipulation can create a genuine obligation
 

@@ -1,6 +1,6 @@
 ---
 number: 12
-status: Proposed
+status: Active
 formerly:
 - DISTINCTION-tmp3mblv
 title: 'Moral, relational and operational standing differ in what grounds them'
@@ -47,7 +47,15 @@ defeated_if: >-
   is either owed to everyone (moral) or nothing more than an arrangement's
   eligibility rule (operational); or that no history of a relationship can
   change what one participant may justifiably claim of another.
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 tags:
 - ethics
 - society-and-governance
@@ -65,7 +73,6 @@ summary: >-
   service arrangements. The wording is A's (ChatGPT, at A37 and A39 of the
   exchange "Propose Executive Summaries"); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: TERM-083 TERM-174 — Proposed; the held senses of standing this distinction binds, and the held claim on reliance -->
 
 # DISTINCTION-012: Moral, relational and operational standing differ in what grounds them
 

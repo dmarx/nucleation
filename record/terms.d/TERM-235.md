@@ -31,7 +31,6 @@ summary: >-
   one. The wording is the assistant's (Claude, in this session); adopting
   it is the owner's call. The concern is A's.
 ---
-<!-- inactive-ok-file: TERM-083 TERM-174 TERM-210 — Proposed, Rejected or new; entries this filing cites as open -->
 
 # TERM-235: standing
 

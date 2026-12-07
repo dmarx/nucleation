@@ -1,6 +1,6 @@
 ---
 number: 271
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmp09i1b
 title: 'Polling can contradict the collective''s reasons'
@@ -8,7 +8,7 @@ statement: >-
   A collective's reasons need not be any of its members' reasons, so
   aggregating members' conclusions, as polling does, can yield verdicts the
   collective's own reasons do not support
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-10-19'
@@ -23,6 +23,13 @@ history:
     impossibility the argument does not need, is no longer a ground. The
     status stays Proposed, because step 3 rests on THEORY-131 and
     THEORY-139.
+- version: 3
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 role: thesis
 warrant: interpretive
 defeated_if: >-

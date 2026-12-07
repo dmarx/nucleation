@@ -1,6 +1,6 @@
 ---
 number: 834
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmpp83vc
 title: 'Singularity theory may explain coarse-to-fine'
@@ -8,7 +8,15 @@ statement: >-
   Singularity theory's account of phase transitions in learning as
   resolutions of singularities might be useful for the account of
   progressive, coarse-to-fine learning the exchange had built
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -56,10 +64,8 @@ summary: >-
   computes its learning coefficients ([CLAIM-823](CLAIM-823.md), A37's reframing).
 ---
 
-<!-- inactive-ok-file: THEORY-2160 — Proposed or new; the reading of 2026-11-21 -->
-<!-- inactive-ok-file: CLAIM-811 CLAIM-807 CLAIM-802 CLAIM-823 ARG-132 — claims filed with this one -->
+<!-- inactive-ok-file: CLAIM-811 CLAIM-807 CLAIM-802 CLAIM-823 — claims filed with this one -->
 <!-- inactive-ok-file: THEORY-2163 THEORY-2164 — Proposed readings, filed 2026-11-21 -->
-<!-- inactive-ok-file: CLAIM-812 — Proposed or Rejected entries filed on 2026-11-21 from the exchange "Rich Get Richer Power Laws" and from the readings of its works, or Deferred works not yet read -->
 
 # CLAIM-834: Singularity theory may explain coarse-to-fine
 

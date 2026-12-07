@@ -45,7 +45,7 @@ summary: >-
   exchange of 2026-11-22); the merge and the withdrawal arm are the
   assistant's (Claude, in this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1049 CLAIM-1200 CLAIM-668 — Proposed; the claims this lead tests -->
+<!-- inactive-ok-file: CLAIM-1049 CLAIM-1200 — Proposed; the claims this lead tests -->
 
 # LEAD-227: Compare collaborators working across sessions from a shared transcript, shared searchable documents and a governed record, measuring stability, synchronization, belief convergence, retained plurality, governance overhead, experienced flow and corrective capacity separately
 

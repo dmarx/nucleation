@@ -29,7 +29,7 @@ summary: >-
   own measure is half computed. Named in [CASE-183](../cases.d/CASE-183.md), [CLAIM-186](../claims.d/CLAIM-186.md), [ARG-028](../arguments.d/ARG-028.md) and
   [QUESTION-038](../questions.d/QUESTION-038.md). Filed by the backlog audit of 2026-11-19.
 ---
-<!-- inactive-ok-file: ARG-028 CLAIM-186 CLAIM-192 — Proposed; cited in the backlog audit of 2026-11-19 -->
+<!-- inactive-ok-file: ARG-028 CLAIM-192 — Proposed; cited in the backlog audit of 2026-11-19 -->
 
 # LEAD-028: Compute turns per filed entry and set inbound references and turns per anchor against drift judged blind, to test the anchoring theses on the record's own exchanges
 

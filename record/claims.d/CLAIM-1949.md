@@ -55,7 +55,6 @@ summary: >-
   ADR-179 while a premise was Proposed; Active once the owner promoted it
   on 2026-12-07.
 ---
-<!-- inactive-ok-file: CLAIM-1252 TERM-210 — Proposed; the standing claims and term -->
 
 # CLAIM-1949: The legitimacy of authority can depend on recognizing standing, but standing does not depend on recognition by authority
 

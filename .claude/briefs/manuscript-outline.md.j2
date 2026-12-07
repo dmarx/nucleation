@@ -1,15 +1,17 @@
+{% from ".claude/briefs/parts/standing.md.j2" import standing %}
+{#- .claude/briefs/manuscript-outline.md.j2: the brief's template, rendered with its standing instructions into docs/briefs/manuscript-outline.md (ADR-tmp8hac8) -#}
 ---
 name: manuscript-outline
-version: 2
+version: 3
 status: current
 purpose: >-
-  Draft a manuscript's outline (write-manuscript step 2a, ADR-tmp5zynh),
+  Draft a manuscript's outline (write-manuscript step 2a, ADR-166),
   seeded from its audited motivating draft and the owner's rulings, with
   every step mapped to the entry that holds it, for the owner to workshop
   before any prose.
 used:
 - date: '2026-12-02'
-  pr: the pull request adding ADR-tmp5zynh
+  pr: the pull request adding ADR-166
   outcome: >-
     v1, organizational-origins-of-misalignment. Six parts and twelve
     chapters, thirteen appendices, 262 codes all checked. It fixed the
@@ -17,13 +19,13 @@ used:
     provenance walk found the normative core reaches no literature by
     relations. Six questions for the owner.
 - date: '2026-12-02'
-  pr: the pull request adding ADR-tmp5zynh
+  pr: the pull request adding ADR-166
   outcome: >-
     v2 was the lead's own revision on the owner's thesis ruling, not a
     run of this brief. The brief gained a revision mode (v2) for v3, from
     eleven audits of a second motivating draft.
 - date: '2026-12-02'
-  pr: the pull request adding ADR-tmp5zynh
+  pr: the pull request adding ADR-166
   outcome: >-
     v2 in revise mode, OUTLINE v3 from eleven audits and three owner
     rulings sent mid-run. Fourteen chapters, twenty appendices, 923 codes
@@ -32,7 +34,7 @@ used:
     "missing" grounds were already corroborates edges, invisible because
     the tree lacks the CI-written converses.
 - date: '2026-12-02'
-  pr: the pull request adding ADR-tmp5zynh
+  pr: the pull request adding ADR-166
   outcome: >-
     v2 in revise mode, OUTLINE v5 after the filing of 2026-12-02 (PRs
     928 and 929): every to-file step replaced by its filed code (116
@@ -42,6 +44,8 @@ used:
 ---
 
 # Brief: draft a manuscript's outline
+
+{{ standing("reader") }}
 
 ## Parameters
 
@@ -133,7 +137,7 @@ used:
 - Keep the outline a plan. Growth is expected where the record holds
   steps the last version lacked; do not pad.
 
-## Your reply
+## Your report
 
 Under 40 lines:
 - the outline's shape (parts and section counts);
@@ -151,6 +155,8 @@ Under 40 lines:
 
 ## Changes
 
+- v3 (2026-12-07): the report is a file, `{FINDINGS}`, on the worker's own
+  branch, and the reply points to it (ADR-tmp27yye).
 - v2 (2026-12-02): a `revise` mode, with sections 6a to 6c. Before its
   first revision run.
 - v1 (2026-12-02): first version.

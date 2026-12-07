@@ -43,7 +43,6 @@ summary: >-
   Normativity'); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-1307 ARG-242 — Proposed; filed with this lead from the exchange of 2026-11-24 -->
 
 # LEAD-278: Extend the propagandist model of Weatherall, O'Connor and Bruner so that policy makers pass on to newcomers the rule by which they choose or weight the studies they hear, remove the propagandist after a time, and test whether the false belief persists, separating an externally maintained epistemic distortion from an internally reproduced limitation
 

@@ -46,7 +46,7 @@ summary: >-
   [ADR-056](../decisions.d/ADR-056.md)'s proposed kinds would class it as a disambiguation.
 ---
 <!-- inactive-ok-file: NOTE-1799 — Skimmed; the reading filed from the same exchange -->
-<!-- inactive-ok-file: TERM-066 CLAIM-544 CLAIM-545 THEORY-040 THEORY-328 THEORY-047 THEORY-054 QUESTION-011 — Proposed, Open, Deferred or new; cited as open -->
+<!-- inactive-ok-file: TERM-066 CLAIM-544 THEORY-040 THEORY-328 THEORY-054 QUESTION-011 — Proposed, Open, Deferred or new; cited as open -->
 
 # TERM-100: provenance
 
@@ -140,7 +140,6 @@ case the question's note calls formation by another.
 
 ## Note of 2026-11-24: the exchange 'Memes, Contracts, and Systemic Normativity', A13
 
-<!-- inactive-ok-file: CLAIM-736 — Proposed; cited as separating two of the dimensions -->
 
 A13 §XI widens this term's provenance into five "dimensions of
 organizational independence": decisional ("Who determines particular

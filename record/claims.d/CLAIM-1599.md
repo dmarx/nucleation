@@ -1,6 +1,6 @@
 ---
 number: 1599
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmp9vzzs
 title: 'A simple service becomes complex over a long enough horizon'
@@ -13,7 +13,15 @@ statement: >-
   through rate differences, so a service simple at the level of one
   transaction becomes complex once it must keep commitments to many
   heterogeneous consumers over time
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 role: thesis
 warrant: interpretive
 defeated_if: >-

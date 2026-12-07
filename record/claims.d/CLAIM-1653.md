@@ -1,6 +1,6 @@
 ---
 number: 1653
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmpu5ncy
 title: 'Exact prediction of a choice does not confer the power to make it'
@@ -12,7 +12,15 @@ statement: >-
   choose is not one, so an arrangement that enacts the prediction in place
   of the holder's choice needs an authorization the prediction cannot
   supply, however well its outcomes match the holder's choices
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -56,7 +64,7 @@ summary: >-
   the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-743 CLAIM-720 THEORY-1984 CLAIM-741 CLAIM-909 CLAIM-911 CLAIM-912 CLAIM-913 — Proposed; the record's account of normative powers and the alternatives on matched constructions, cited with their standing -->
+<!-- inactive-ok-file: CLAIM-911 CLAIM-912 CLAIM-913 — Proposed; the record's account of normative powers and the alternatives on matched constructions, cited with their standing -->
 
 # CLAIM-1653: Exact prediction of a choice does not confer the power to make it
 

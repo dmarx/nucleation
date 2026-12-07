@@ -1,6 +1,6 @@
 ---
 number: 981
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmpwma3v
 title: 'Effort cost of control fits discounting'
@@ -10,7 +10,16 @@ statement: >-
   with task load and the cost term is required, so for the modal agent the
   control intensity elected falls as its cost rises — the record's first fit
   of the cost direction, on a revealed-choice measure of intensity
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active at the owner's word ("open the follow-up PR as recommended"),
+    in the follow-up to the promotion review of 2026-12-07 (ADR-tmp0ao99;
+    the curation entry of 2026-12-07 08:56, section 10): the review found
+    nothing against holding it, and the premises that held it are now in
+    force.
 role: thesis
 warrant: empirical
 defeated_if: >-
@@ -43,8 +52,7 @@ corroborates:
 - CLAIM-358
 - CLAIM-162
 ---
-<!-- inactive-ok-file: CASE-382 — new in this batch; the executed study this claim rests on -->
-<!-- inactive-ok-file: CLAIM-358 CLAIM-162 THEORY-070 — Proposed; the claims this finding corroborates and the EVC account fitted, open -->
+<!-- inactive-ok-file: CLAIM-162 — Proposed; the claims this finding corroborates and the EVC account fitted, open -->
 
 # CLAIM-981: Effort cost of control fits discounting
 

@@ -47,7 +47,7 @@ bears_on:
 - QUESTION-056
 ---
 <!-- inactive-ok-file: LIT-552 — Unavailable, no lawful full text; Kendler 2005, named as the paper Kendler 2008 develops, not leaned on -->
-<!-- inactive-ok-file: THEORY-043 THEORY-036 THEORY-058 — Proposed; named as neighbouring accounts, no relation declared -->
+<!-- inactive-ok-file: THEORY-043 THEORY-036 — Proposed; named as neighbouring accounts, no relation declared -->
 
 # THEORY-048: Biology implements psychological functions
 

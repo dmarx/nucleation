@@ -1,6 +1,6 @@
 ---
 number: 814
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmpd1shn
 title: 'Reservoir gain does not trade memory for noise'
@@ -11,7 +11,15 @@ statement: >-
   spreads that capacity over lags; recalling the input k steps back is best
   at a = √(k/(k+1)), and noise added at the readout makes capacity rise
   monotonically toward a = 1
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 role: thesis
 warrant: demonstrated
 defeated_if: >-
@@ -50,10 +58,9 @@ bears_on:
 grounds:
 - THEORY-2158
 ---
-<!-- inactive-ok-file: THEORY-2158 ARG-146 — Proposed; the reading of Dambre and colleagues and its argument, 2026-11-21 -->
+<!-- inactive-ok-file: ARG-146 — Proposed; the reading of Dambre and colleagues and its argument, 2026-11-21 -->
 
-<!-- inactive-ok-file: THEORY-2168 CLAIM-809 — Proposed or new; the reading of Azizpour and colleagues, 2026-11-22 -->
-<!-- inactive-ok-file: THEORY-2204 LIT-2991 — Proposed or Unavailable; the reading of the NIPS 2004 companion and the work it stands in for, 2026-11-22 -->
+<!-- inactive-ok-file: LIT-2991 — Proposed or Unavailable; the reading of the NIPS 2004 companion and the work it stands in for, 2026-11-22 -->
 
 # CLAIM-814: Reservoir gain does not trade memory for noise
 

@@ -29,7 +29,7 @@ summary: >-
   coupling needs no agreement. The two are separate dimensions, and
   [TERM-050](TERM-050.md) stays Active beside it.
 ---
-<!-- inactive-ok-file: CLAIM-163 CLAIM-358 CLAIM-364 CLAIM-362 — Proposed or Open; the objection, questions and claims this term is set beside -->
+<!-- inactive-ok-file: CLAIM-163 — Proposed or Open; the objection, questions and claims this term is set beside -->
 
 # TERM-061: practical synchronization
 

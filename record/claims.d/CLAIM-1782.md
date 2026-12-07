@@ -39,7 +39,7 @@ summary: >-
   turns on autonomy, intention and sovereignty. It is A's candidate claim
   4. The wording is A's; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1016 CLAIM-889 LIT-3355 TERM-245 — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- inactive-ok-file: LIT-3355 TERM-245 — Proposed, Rejected or new; entries this filing cites as open -->
 
 # CLAIM-1782: Where the relations governing which demands take effect are open to deliberate intervention, changing them engineers a will without changing its motivational contents
 

@@ -59,7 +59,7 @@ summary: >-
   wording is the assistant's (Claude, in this session); adopting it is
   the owner's call.
 ---
-<!-- inactive-ok-file: THEORY-2167 THEORY-2205 CLAIM-820 TERM-140 TERM-135 TERM-146 THEORY-257 — Proposed or new; the readings this claim rests on, the entries it widens, the term it uses and the account it is set against -->
+<!-- inactive-ok-file: THEORY-2167 THEORY-2205 CLAIM-820 TERM-146 THEORY-257 — Proposed or new; the readings this claim rests on, the entries it widens, the term it uses and the account it is set against -->
 
 # CLAIM-861: Coarse descriptions are relative to observables
 

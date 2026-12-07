@@ -1,6 +1,6 @@
 ---
 number: 799
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmp5y856
 title: 'Separation, decodability, detectability differ'
@@ -11,7 +11,7 @@ statement: >-
   a covariance spike yields a PCA outlier only above the BBP threshold
   √(D/N), which marks when that estimator can see the signal, not when the
   network acquired it
-version: 3
+version: 4
 history:
 - version: 2
   date: '2026-11-22'
@@ -35,6 +35,13 @@ history:
     on the spectral side only. The sentence calling the work unread is
     updated, and LIT-2984 is replaced in the grounds by its reading
     (ARG-188). The thesis and status are unchanged.
+- version: 4
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 role: thesis
 warrant: demonstrated
 defeated_if: >-
@@ -74,10 +81,10 @@ summary: >-
   the exchange "Rich Get Richer Power Laws", A31 and A32); adopting it is
   the owner's call.
 ---
-<!-- inactive-ok-file: THEORY-2170 THEORY-2171 ARG-166 ARG-171 CLAIM-837 TERM-143 LIT-3032 LIT-3037 LIT-3034 — Proposed, Deferred or new; the readings of 2026-11-22, their arguments and the works registered from them -->
-<!-- inactive-ok-file: THEORY-2148 THEORY-2149 THEORY-2153 THEORY-2152 ARG-145 ARG-151 ARG-143 — Proposed; the readings and arguments of 2026-11-21 -->
-<!-- inactive-ok-file: CASE-301 CLAIM-827 CLAIM-804 THEORY-078 — new and Proposed, filed from the exchange "Rich Get Richer Power Laws" on 2026-11-21; Deferred works registered from that exchange and not read; Proposed entries the record already held, cited for context -->
-<!-- inactive-ok-file: ARG-188 THEORY-2186 — Proposed, Deferred or new; the readings of 2026-11-22 (Wang, Wu and Fan; Yang, Steinhardt and Hu; Ansuini and colleagues; Cai and colleagues; Martínez-Sánchez and colleagues), their arguments, and the entries they bear on -->
+<!-- inactive-ok-file: ARG-166 ARG-171 CLAIM-837 TERM-143 LIT-3032 LIT-3037 LIT-3034 — Proposed, Deferred or new; the readings of 2026-11-22, their arguments and the works registered from them -->
+<!-- inactive-ok-file: THEORY-2148 ARG-145 ARG-151 ARG-143 — Proposed; the readings and arguments of 2026-11-21 -->
+<!-- inactive-ok-file: CLAIM-804 THEORY-078 — new and Proposed, filed from the exchange "Rich Get Richer Power Laws" on 2026-11-21; Deferred works registered from that exchange and not read; Proposed entries the record already held, cited for context -->
+<!-- inactive-ok-file: ARG-188 — Proposed, Deferred or new; the readings of 2026-11-22 (Wang, Wu and Fan; Yang, Steinhardt and Hu; Ansuini and colleagues; Cai and colleagues; Martínez-Sánchez and colleagues), their arguments, and the entries they bear on -->
 
 # CLAIM-799: Separation, decodability, detectability differ
 

@@ -118,6 +118,5 @@ Velarde, Parra, Hashemi and Makse ([THEORY-2055](THEORY-2055.md)), read: support
 No status change.
 
 ## Note of 2026-11-19: Wang and Slotine, read
-<!-- inactive-ok-file: THEORY-2044 — Proposed; cited from the readings of 2026-11-19 -->
 
 A complement ([THEORY-2044](THEORY-2044.md); [NOTE-2096](../notes.d/NOTE-2096.md)): the transverse stability this account leaves "not treated" is what Wang and Slotine's partial contraction gives, for full and subgroup synchrony under diffusive coupling (Theorem 6), with the dynamics on the synchronous set those of one uncoupled unit.

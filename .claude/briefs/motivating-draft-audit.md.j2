@@ -1,6 +1,8 @@
+{% from ".claude/briefs/parts/standing.md.j2" import standing %}
+{#- .claude/briefs/motivating-draft-audit.md.j2: the brief's template, rendered with its standing instructions into docs/briefs/motivating-draft-audit.md (ADR-tmp8hac8) -#}
 ---
 name: motivating-draft-audit
-version: 2
+version: 3
 status: current
 purpose: >-
   Audit one chunk of a manuscript's motivating draft (write-manuscript
@@ -8,7 +10,7 @@ purpose: >-
   work's current outline, saying what the outline should take from it.
 used:
 - date: '2026-12-02'
-  pr: the pull request adding ADR-tmp5zynh
+  pr: the pull request adding ADR-166
   outcome: >-
     v1, eleven auditors over ChatGPT's manuscript sketch and its phase-II
     audits (A46 to A85 of the extension of "Propose Executive
@@ -16,13 +18,15 @@ used:
     number checked reproduces except CASE-178's rate. Common findings:
     held results told as new, the owner's ideas told as the draft's or
     "the record's", the continuation-value result credited to CLAIM-1287
-    (it is CLAIM-tmp8dbp9's), CLAIM-535 applied to memory outside its
+    (it is CLAIM-1598's), CLAIM-535 applied to memory outside its
     scope; one held proof step found wrong (CLAIM-1235). Flaws, fixed in
     v2: every audit ran 320 to 460 lines against "about 300"; workers
     shared one helper-script folder and overwrote each other's files.
 ---
 
 # Brief: audit one chunk of a motivating draft
+
+{{ standing("reader") }}
 
 ## Parameters
 
@@ -75,7 +79,7 @@ about 450. Keep the map tables to one row per subsection.
    already does better, which should stay. Check each against the owner's
    rulings, including the latest thesis ruling in the outline's log.
 
-## Your reply
+## Your report
 
 Under 25 lines: the three most important outline changes, the worst
 fidelity problems, and the count of new ideas worth filing; then
@@ -94,6 +98,8 @@ fidelity problems, and the count of new ideas worth filing; then
 
 ## Changes
 
+- v3 (2026-12-07): the report is a file, `{FINDINGS}`, on the worker's own
+  branch, and the reply points to it (ADR-tmp27yye).
 - v2 (2026-12-02): length per chunk; a scratch folder per worker. After
   its first run.
 - v1 (2026-12-02): first version.

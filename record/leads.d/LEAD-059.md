@@ -24,7 +24,6 @@ summary: >-
   Named in the curation entry of 2026-11-07 (082259). Filed by the backlog
   audit of 2026-11-19.
 ---
-<!-- inactive-ok-file: CLAIM-555 — Proposed; named among what remains of QUESTION-127 -->
 
 # LEAD-059: File the demonstrated corollary that answers part of the question on reinforcing loops
 

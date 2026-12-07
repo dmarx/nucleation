@@ -47,7 +47,7 @@ summary: >-
   from the collaborators' framings are lost first. The wording is the
   assistant's (Claude, in this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-773 CLAIM-180 CLAIM-191 CLAIM-772 CLAIM-176 — Proposed; the claims this rests on and bears on -->
+<!-- inactive-ok-file: CLAIM-180 CLAIM-191 CLAIM-772 CLAIM-176 — Proposed; the claims this rests on and bears on -->
 
 # CLAIM-776: Most original ideas are most fragile until coded
 

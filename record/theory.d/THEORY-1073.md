@@ -1,6 +1,6 @@
 ---
 number: 1073
-status: Proposed
+status: Active
 formerly:
 - THEORY-tmphciwc
 promote_when: >-
@@ -21,7 +21,15 @@ statement: >-
   underlying regularities well, which helps coordination; if it summarizes
   them poorly the system likely fails in the end, later the larger the
   separation
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 tags:
 - complex-systems
 - social-science

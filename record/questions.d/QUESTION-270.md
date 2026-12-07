@@ -52,7 +52,6 @@ summary: >-
   and [CASE-124](../cases.d/CASE-124.md)'s legibility.
 ---
 <!-- inactive-ok-file: CLAIM-1477 CLAIM-1491 — Proposed or new; cited in the note of 2026-11-28 on the exchange "Explain Questions Answer Game" -->
-<!-- inactive-ok-file: CLAIM-364 — Proposed, Deferred, Unavailable or new; cited from the exchange "Organizational Nucleation and SLT" of 2026-11-04 as open -->
 
 # QUESTION-270: When can an organization hold an evaluation that is accurate, a consummatory process registering that an outcome no longer pleases or a process whose belief keeps predicting well, and still deny it the authority to revise pursuit or the collective judgement, and how is that told apart from the evaluation's not being recognized at all?
 
@@ -274,7 +273,7 @@ No status changes.
 
 ## Note of 2026-11-22: registration measured from the record, in A13's three organizations
 
-<!-- inactive-ok-file: CASE-355 CLAIM-934 — new, filed by LEAD-017 -->
+<!-- inactive-ok-file: CLAIM-934 — new, filed by LEAD-017 -->
 
 [LEAD-017](../leads.d/LEAD-017.md) built the three organizations of the note of 2026-11-04, read as
 denied uptake, deliberate accommodation under a tolerance widened by

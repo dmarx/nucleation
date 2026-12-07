@@ -34,9 +34,7 @@ summary: >-
   joins them, the claim can rest on a reading and not only on the
   application.
 ---
-<!-- inactive-ok-file: THEORY-2143 THEORY-2142 CLAIM-772 TERM-132 — Proposed, Unfetched or new; filed in the readings of 2026-11-21 -->
-<!-- inactive-ok-file: ARG-124 — Proposed or Deferred; filed in this contribution of 2026-11-20 -->
-<!-- inactive-ok-file: THEORY-2044 CLAIM-779 — Proposed; the results the reading may unify -->
+<!-- inactive-ok-file: CLAIM-772 — Proposed, Unfetched or new; filed in the readings of 2026-11-21 -->
 
 # LEAD-205: Read the two semicontraction papers, to see whether contraction with respect to a seminorm states in one theory what the record puts together from Markov retention and partial contraction, and whether its conditions say which features a restatement conserves
 

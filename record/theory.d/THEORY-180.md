@@ -1,6 +1,6 @@
 ---
 number: 180
-status: Proposed
+status: Active
 formerly:
 - THEORY-tmpjhj8u
 promote_when: >-
@@ -24,7 +24,7 @@ statement: >-
   a nuclear-norm penalty on the query–key map, and the learned map is a
   soft-thresholded noisy copy of the target: its outliers are recovered
   target directions and its bulk is finite-sample noise
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-10-19'
@@ -36,6 +36,13 @@ history:
     (ADR-047 v2). This THEORY extends it and keeps the spectral law and the
     error decomposition. Its promote_when already concerned only the law
     and is unchanged. The status stays Proposed.
+- version: 3
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". It is a premise of entries a manuscript's argument works in, and
+    the review found nothing on the record against holding it.
 tags:
 - learning-theory
 - mathematics

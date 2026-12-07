@@ -31,7 +31,7 @@ summary: >-
   (ChatGPT's, at A24 of the exchange "Hyper article interpretation");
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1228 CLAIM-1215 CLAIM-667 CLAIM-665 CLAIM-792 — Proposed; the loop it asks about, the apparatus claim, and the record's open hypotheses about governing its own schema -->
+<!-- inactive-ok-file: CLAIM-1228 CLAIM-1215 — Proposed; the loop it asks about, the apparatus claim, and the record's open hypotheses about governing its own schema -->
 
 # QUESTION-534: Can a publishing system itself learn: recognize failures in its representational and editorial categories, revise them by accountable governance, and show an improved capacity to identify and support valuable research?
 

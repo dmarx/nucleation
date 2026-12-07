@@ -41,7 +41,7 @@ integrates:
 - QUESTION-006
 - CLAIM-635
 ---
-<!-- inactive-ok-file: CLAIM-059 CLAIM-068 — Proposed; the claim drafted at this review and a citation, with their standing -->
+<!-- inactive-ok-file: CLAIM-059 — Proposed; the claim drafted at this review and a citation, with their standing -->
 <!-- inactive-ok-file: CLAIM-015 — Superseded; the claim CLAIM-040 objected to -->
 
 # SYNTHESIS-060: Conservation laws must be derived, not borrowed

@@ -70,7 +70,6 @@ summary: >-
   least costs overstate what is jointly attainable. The wording is the assistant's (Claude, in this session); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-1016 — Proposed; the claim this supports, its argument, the authorization fill and the bounds filed from A52 and A54 -->
 
 # CLAIM-1115: Question and answer sets need a composition rule
 

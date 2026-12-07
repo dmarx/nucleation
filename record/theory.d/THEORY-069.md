@@ -88,7 +88,7 @@ corroborates:
 - CLAIM-172
 ---
 <!-- inactive-ok-file: LIT-578 — Unavailable; Dynamic Patterns, the unread book, not leaned on -->
-<!-- inactive-ok-file: THEORY-058 THEORY-056 — Proposed; the record's account of disorder as an alternative stable state, and its account of control without a regulator, named for their bearing -->
+<!-- inactive-ok-file: THEORY-056 — Proposed; the record's account of disorder as an alternative stable state, and its account of control without a regulator, named for their bearing -->
 
 # THEORY-069: Bimanual switching is an HKB phase transition
 

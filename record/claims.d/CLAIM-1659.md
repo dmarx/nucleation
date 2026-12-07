@@ -1,6 +1,6 @@
 ---
 number: 1659
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmpxq1nm
 title: 'Joint infeasibility does not defeat a demand''s warrant'
@@ -12,7 +12,15 @@ statement: >-
   organization that makes it necessary should be kept, so an adequate
   response both adjudicates the shortfall and asks whether another
   organization would relieve it
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -52,7 +60,6 @@ summary: >-
   Propose Executive Summaries"); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: THEORY-1914 CLAIM-1607 — Proposed or new; Tessman's reading, the justice claim this supplies a premise to, and the claims Tessman corroborates -->
 
 # CLAIM-1659: Joint infeasibility does not defeat a demand's warrant
 

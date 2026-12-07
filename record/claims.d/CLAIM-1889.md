@@ -43,7 +43,7 @@ summary: >-
   "Contemporary Advertising Ecosystem"); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-1252 CLAIM-682 CLAIM-1705 — Proposed; the standing premise and neighbours, cited as open -->
+<!-- inactive-ok-file: CLAIM-1705 — Proposed; the standing premise and neighbours, cited as open -->
 
 # CLAIM-1889: Ad placement can wrong a creator by involuntary conferral, material frustration or governance displacement, not only by misattributed endorsement
 

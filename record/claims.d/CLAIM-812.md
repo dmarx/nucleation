@@ -1,6 +1,6 @@
 ---
 number: 812
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmpcg4uu
 title: 'Sloppiness and strata meet twice, part once'
@@ -12,7 +12,7 @@ statement: >-
   coefficient moves with sample size, rising about ½ for each direction
   resolved in a regular sloppy model toward d/2, and held below d/2 at every
   size in a singular one
-version: 3
+version: 4
 history:
 - version: 2
   date: '2026-11-21'
@@ -33,6 +33,13 @@ history:
     sentence calling the work unread updated, and a dated note added
     applying the claim's formula to the paper's estimator settings. Title
     and thesis unchanged.
+- version: 4
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 role: thesis
 warrant: demonstrated
 defeated_if: >-
@@ -83,8 +90,7 @@ summary: >-
 <!-- inactive-ok-file: THEORY-2191 — Proposed; the reading of Lee et al. filed 2026-11-22 -->
 
 <!-- inactive-ok-file: THEORY-2166 — new; the reading of 2026-11-21 -->
-<!-- inactive-ok-file: CLAIM-813 CASE-302 CLAIM-825 THEORY-2160 — Proposed, new or Deferred; filed with this claim, or works registered from the exchange and not yet read -->
-<!-- inactive-ok-file: ARG-134 THEORY-2155 — Proposed or Rejected entries filed on 2026-11-21 from the exchange "Rich Get Richer Power Laws" and from the readings of its works, or Deferred works not yet read -->
+<!-- inactive-ok-file: ARG-134 — Proposed or Rejected entries filed on 2026-11-21 from the exchange "Rich Get Richer Power Laws" and from the readings of its works, or Deferred works not yet read -->
 
 <!-- inactive-ok-file: THEORY-2167 — Proposed or new; the reading of the 2023 review by Quinn and colleagues, 2026-11-22 -->
 

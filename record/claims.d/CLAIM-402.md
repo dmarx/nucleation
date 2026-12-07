@@ -99,11 +99,9 @@ complements:
 bears_on:
 - QUESTION-028
 ---
-<!-- inactive-ok-file: CLAIM-619 — Proposed; cited in the note of 2026-11-12 -->
 <!-- inactive-ok-file: LIT-2533 — Deferred; filed from the exchange of 2026-11-12, unread -->
 <!-- inactive-ok-file: CASE-222 — filed from the same exchange, Proposed -->
 <!-- inactive-ok-file: QUESTION-007 — Deferred; named only in the owner's question as quoted -->
-<!-- inactive-ok-file: THEORY-854 — Proposed; Espeland and Sauder's validity-raising loop stated generally, cited beside the Active reading of the study as corroboration, not as a ground -->
 <!-- inactive-ok-file: THEORY-273 — Proposed; corroborates this claim, cited under what it does not say -->
 
 # CLAIM-402: Predictive success not via own use warrants kinds
@@ -269,7 +267,6 @@ than filed apart ([ADR-072](../decisions.d/ADR-072.md)). The claim is unchanged.
 
 ## Note of 2026-11-24: the exchange 'Memes, Contracts, and Systemic Normativity', A44 §5
 
-<!-- inactive-ok-file: CLAIM-1268 CLAIM-1340 — Proposed; filed from A42 and A48 of the exchange 'Memes, Contracts, and Systemic Normativity' -->
 
 A44 §5, on the owner's U28 ("the tyranny of metrics"), restates this claim
 for public rankings after Espeland and Sauder ([NOTE-1050](../notes.d/NOTE-1050.md)): "The metric can

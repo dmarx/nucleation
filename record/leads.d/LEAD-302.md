@@ -34,7 +34,6 @@ summary: >-
   Offered on 2026-11-26 from the Veeriah et al. reading ([NOTE-2427](../notes.d/NOTE-2427.md)): the paper values a learning step by its effect on later learning of the same fixed task, which is a narrow form of [CLAIM-756](../claims.d/CLAIM-756.md); the claim's own case is a later acquisition of a different task. The wording is the assistant's (Claude, in this session);
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-756 — Proposed, Rejected or new; entries this filing cites as open -->
 
 # LEAD-302: Test whether question discovery valued on a different later task beats same-task valuation
 

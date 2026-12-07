@@ -29,7 +29,7 @@ summary: 'A gap of the manuscript governance-of-possibility, §11.4 (GC11): [TER
   it is the owner''s call.'
 ---
 
-<!-- inactive-ok-file: TERM-164 CLAIM-684 CLAIM-1108 — Proposed; the term whose clause is open and the two partial standards' limits -->
+<!-- inactive-ok-file: TERM-164 CLAIM-1108 — Proposed; the term whose clause is open and the two partial standards' limits -->
 
 # QUESTION-526: What standard makes the loss of a pathway to alternatives justified by the benefits of consolidation, so that destructive lock-in can be told from productive specialization?
 

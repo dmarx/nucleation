@@ -28,9 +28,8 @@ summary: >-
 ---
 <!-- inactive-ok-file: LIT-2512 LIT-2476 — Deferred; registered from the same exchange, not read -->
 <!-- inactive-ok-file: THEORY-402 — Proposed; Pilgrim et al.'s decomposition, cited as open -->
-<!-- inactive-ok-file: TERM-119 CLAIM-668 CASE-252 — filed from the same exchange, Proposed -->
 <!-- inactive-ok-file: LIT-1399 — Unavailable; cited for what each holds, not as settled -->
-<!-- inactive-ok-file: THEORY-1724 THEORY-1729 THEORY-1735 THEORY-1744 THEORY-1747 THEORY-1773 THEORY-1777 THEORY-1779 THEORY-1782 THEORY-1800 THEORY-1808 THEORY-1810 — filed from the exchange "luria experiment design", Proposed or Deferred; cited as filed alongside this entry -->
+<!-- inactive-ok-file: THEORY-1724 THEORY-1729 THEORY-1735 THEORY-1744 THEORY-1747 THEORY-1773 THEORY-1777 THEORY-1779 THEORY-1782 THEORY-1800 THEORY-1810 — filed from the exchange "luria experiment design", Proposed or Deferred; cited as filed alongside this entry -->
 
 # QUESTION-459: Does a shared, typed and governed record help agents who hold different parts of the evidence integrate it and act on it, beyond what a structured communication protocol does, and at which stage does it help: admission, recognition, credibility or uptake?
 

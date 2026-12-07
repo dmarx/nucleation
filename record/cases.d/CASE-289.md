@@ -2,7 +2,7 @@
 number: 289
 formerly:
 - CASE-tmpoe934
-status: Proposed
+status: Active
 title: 'The 2026 immigrant-visa pause and vacatur'
 statement: >-
   The 2026 immigrant-visa pause for nationals of 75 countries and its
@@ -12,7 +12,7 @@ statement: >-
   District of New York set it aside as contrary to law and beyond the
   Secretary of State's statutory authority, with the refusals based solely
   on it
-version: 3
+version: 5
 history:
 - version: 2
   date: '2026-11-17'
@@ -27,6 +27,27 @@ history:
     #918): carries rightful-power as well, as proposed in the black-
     sheep sections of the line summaries, rechecked and checked against
     ADR-085. No other change.
+- version: 4
+  date: '2026-12-07'
+  note: >-
+    Corrected "What is documented" from the reading of the opinion
+    (NOTE-2054, THEORY-1952), as the notes of 2026-11-17 and 2026-11-18
+    name: the "record has not read the opinion" claim removed; the Cable
+    ordered refusal under § 221(g), not only a pause; the
+    nationality-discrimination holding is the court's own, with § 1201(g)
+    and 22 C.F.R. § 40.6 as a third ground; the public-charge and
+    notice-and-comment rulings went for the Government; the later events
+    marked as reported and unchecked. Corrected in the follow-up to the
+    promotion review of 2026-12-07, at the owner's word: 'open the
+    follow-up PR as recommended'. Statement, title and status unchanged.
+- version: 5
+  date: '2026-12-07'
+  note: >-
+    Active at the owner's word ("open the follow-up PR as recommended"),
+    in the follow-up to the promotion review of 2026-12-07 (ADR-tmp0ao99;
+    the curation entry of 2026-12-07 08:56, section 10). Its hold, the
+    text calling the opinion unread, is corrected in this change. The
+    premise check found nothing else on the record against holding it.
 standing: documented
 kind: specimen
 tags:
@@ -50,36 +71,51 @@ summary: >-
   checked on filing against case reporting; the scope of closure and the
   motive are the owner's characterization, recorded as such.
 ---
-<!-- inactive-ok-file: CLAIM-745 — filed from the exchange "Assess Depp Heard Abuse" (2026-11-17), new and Proposed -->
 
 # CASE-289: The 2026 immigrant-visa pause and vacatur
 
 ## The case
 
 **What is documented.** Checked on filing (2026-11-17) against the docket
-and law-firm summaries of the ruling; the record has not read the opinion.
+and law-firm summaries of the ruling, and since against the opinion
+itself, the Opinion and Order (ECF No. 83), read in [NOTE-2054](../notes.d/NOTE-2054.md) and held as
+[THEORY-1952](../theory.d/THEORY-1952.md). The later events in the last point are not in the opinion
+and were not checked against any reading.
 
 - The State Department announced the policy on 2026-01-14, effective
-  2026-01-21. It directed consular officers to pause the issuance of
-  immigrant visas to nationals of 75 designated countries where no other
-  ground of ineligibility applied.
+  2026-01-21 (ECF No. 83, p. 1). The Announcement spoke of "pausing" the
+  issuance of immigrant visas to nationals of 75 designated countries
+  where no other ground of ineligibility applied, but the Cable that
+  carried it ordered refusal: an applicant whose evidence "overcomes the
+  public charge refusal" is still to be refused under INA § 221(g)
+  (p. 10, as the court quotes it).
 - *Catholic Legal Immigration Network, Inc. v. Rubio*, S.D.N.Y. No.
   1:26-cv-00858, filed 2026-02-02 by the Catholic Legal Immigration Network
   and others under the Administrative Procedure Act, among other grounds.
 - On 2026-08-21 the court (Judge Jeannette A. Vargas) held the policy
   "contrary to law" and issued "in excess of Secretary Rubio's statutory
-  authority", vacated it, and set aside and remanded the visa refusals
-  based solely on it for reconsideration without the policy. Reports of
-  the ruling also say the court found the policy violated the Immigration
-  and Nationality Act's bar on nationality discrimination in immigrant-visa
-  issuance; A108 mentions only the statutory-authority ground. The ruling
-  does not guarantee any visa, and refusals on other grounds stand.
+  authority" (p. 2), vacated it, and set aside and remanded the visa
+  refusals based solely on it "for adjudication by the consular officers"
+  (pp. 57–58). The court itself held that the policy violates the
+  Immigration and Nationality Act's bar on nationality discrimination in
+  immigrant-visa issuance, 8 U.S.C. § 1152(a)(1)(A): it "requires consular
+  officers to discriminatorily refuse visas solely on the basis of the
+  applicant's nationality" (p. 34). A third ground was § 1201(g) with
+  22 C.F.R. § 40.6. A108 mentions only the statutory-authority ground.
+- Two rulings went for the Government. The court held the policy not
+  contrary to the public-charge provision: "it is not because the Policy
+  contravenes Section 1182(a)(4)" (p. 32). And it gave judgment to the
+  Government on notice-and-comment: "The Policy thus does not qualify as
+  a legislative rule" (p. 47).
+- The ruling does not guarantee any visa: the vacatur "does not extend to
+  denial of immigrant visas on any ground other than the Policy" (p. 57).
 - The State Department then said the pause was no longer in effect.
   Reports say it at once imposed a separate worldwide pause on
   immigrant-visa interviews, to train officers on new public-charge
-  guidance, and that the plaintiffs moved to enforce the judgment.
+  guidance, and that the plaintiffs moved to enforce the judgment. These
+  events come after ECF No. 83 and are reported, not checked.
 
-Sources: the docket,
+Sources: the opinion, [LIT-2727](../literature.d/LIT-2727.md) (read in [NOTE-2054](../notes.d/NOTE-2054.md)); the docket,
 https://www.courtlistener.com/docket/72218277/catholic-legal-immigration-network-inc-v-rubio/;
 BAL's summary of the ruling,
 https://www.bal.com/immigration-news/united-states-federal-court-vacates-75-country-immigrant-visa-issuance-suspension/;
@@ -130,10 +166,13 @@ interpretation requires. It shows legal invalidity, not moral
 unjustifiability; the claim it grounds keeps the two apart.
 
 ## Note of 2026-11-17: The opinion read
-<!-- inactive-ok-file: THEORY-1952 — new reading and theory of 2026-11-18, Proposed -->
 
 CLINIC v. Rubio, ECF No. 83, read ([NOTE-2054](../notes.d/NOTE-2054.md), [THEORY-1952](../theory.d/THEORY-1952.md)), beyond the quotation already corrected. The case's "What is documented" says "the record has not read the opinion"; it now has. Confirmed from the opinion: the announcement of 2026-01-14 effective 2026-01-21 and the 75 countries (p. 1); filing on 2026-02-02 under the APA among other grounds (p. 14); Judge Jeannette A. Vargas, 2026-08-21, "contrary to law" and "in excess of Secretary Rubio's statutory authority" (p. 2); vacatur of the Policy and of refusals "based solely upon the Policy", remanded "for adjudication by the consular officers" (pp. 57–58); and that the vacatur "does not extend to denial of immigrant visas on any ground other than the Policy" (p. 57). Three things to sharpen. (1) "directed consular officers to pause the issuance": the Announcement says "pausing", but the Cable ordered refusal under § 221(g) of applicants who had "not been refused under another ground of ineligibility" (pp. 9, 39). (2) The nationality-discrimination holding the case gives as "Reports of the ruling also say" is the court's own: the Policy "requires consular officers to discriminatorily refuse visas solely on the basis of the applicant's nationality" (p. 34), contrary to 8 U.S.C. § 1152(a)(1)(A); there is a third ground, § 1201(g) with 22 C.F.R. § 40.6. (3) Missing: the court held the Policy not contrary to the public-charge provision, "it is not because the Policy contravenes Section 1182(a)(4)" (p. 32), and gave judgment to the Government on notice-and-comment, "The Policy thus does not qualify as a legislative rule" (p. 47). The later events (the pause lifted, the interview pause, the motion to enforce) are not in ECF 83 and were not checked. [LIT-2727](../literature.d/LIT-2727.md)'s url is now the RECAP PDF. No status changes.
 
 ## Note of 2026-11-18: what holds it back
 
 "What is documented" still says the record has not read the opinion, and the three corrections the note of 2026-11-17 names (the Cable ordered refusal, not only a pause; the nationality holding is the court's; the court rejected the public-charge ground and ruled for the Government on notice-and-comment) are not yet written into the case's text. The later events it reports were not checked against any reading.
+
+## Note of 2026-12-07: corrected
+
+The hold the note of 2026-11-18 named is met: "What is documented" no longer says the record has not read the opinion, and the three corrections are written in, each checked against [NOTE-2054](../notes.d/NOTE-2054.md)'s quotations and [THEORY-1952](../theory.d/THEORY-1952.md): the Cable ordered refusal under § 221(g), quoted at p. 10; the nationality-discrimination holding is the court's own (p. 34), with § 1201(g) and 22 C.F.R. § 40.6 as a third ground; and the court held the policy not contrary to the public-charge provision (p. 32) and gave judgment to the Government on notice-and-comment (p. 47). The note of 2026-11-17 cites pp. 9 and 39 for the Cable's "not been refused under another ground of ineligibility"; [NOTE-2054](../notes.d/NOTE-2054.md) does not quote that passage, so the corrected text cites the Cable by [NOTE-2054](../notes.d/NOTE-2054.md)'s p. 10 quotation instead. The later events (the pause lifted, the interview pause, the motion to enforce) remain unchecked, and the text now says so. Written in by the assistant (Claude, in this session) in the follow-up to the promotion review of 2026-12-07 (curation entry of 2026-12-07, section 10), at the owner's word: "open the follow-up PR as recommended". No status change here.

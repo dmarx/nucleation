@@ -1,6 +1,6 @@
 ---
 number: 2006
-status: Proposed
+status: Active
 formerly:
 - THEORY-tmp3dqbl
 title: 'Longer pre-training can worsen fine-tuned models'
@@ -11,7 +11,15 @@ statement: >-
   can leave a worse model after fine-tuning even though the base model keeps
   improving, and they attribute this mainly to forgetting of pre-trained
   capability that grows with pre-training ("progressive sensitivity").
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 source:
 - LIT-2829
 tags:
@@ -46,7 +54,6 @@ summary: >-
   qualifies: the case is mainly about forgetting under modification, not a
   higher budget to acquire. Read in its NOTE.
 ---
-<!-- inactive-ok-file: CASE-294 CLAIM-758 — Proposed; cited in this filing of 2026-11-19 -->
 
 # THEORY-2006: Longer pre-training can worsen fine-tuned models
 

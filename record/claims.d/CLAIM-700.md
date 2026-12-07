@@ -1,6 +1,6 @@
 ---
 number: 700
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmp0tg7y
 title: 'Compensation read as adequacy locks in shortfall'
@@ -12,7 +12,7 @@ statement: >-
   would remove the shortfall pass out of reach while the present arrangement
   stays feasible; and where revealing spare capacity invites its removal,
   the members' own best responses feed the loop
-version: 11
+version: 12
 history:
 - version: 2
   date: '2026-11-16'
@@ -86,6 +86,13 @@ history:
     Joins the work governance-of-becoming under ADR-104's rule, as
     stated or used in A49 Article 9 §4; Article 10 table; Article 12 §4
     (ADR-147). No change of title or status.
+- version: 12
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -141,9 +148,7 @@ works:
 ---
 <!-- unresolved-ok-file: CLAIM-tmp0ogo4 — the continuation filing's entries, folded into this record's at the reconciliation of 2026-11-18 and never merged; named for provenance -->
 <!-- inactive-ok-file: SYNTHESIS-099 — Proposed; the part account whose audit found the second route -->
-<!-- inactive-ok-file: CLAIM-713 CLAIM-702 — filed from the same exchange, Proposed -->
 <!-- inactive-ok-file: CLAIM-553 — Proposed; the budget cut result and the three thresholds, cited with their standing -->
-<!-- inactive-ok-file: TERM-110 CLAIM-445 CLAIM-619 — Proposed; the ratchet the claim uses and the record's nearest loops, cited with their standing -->
 
 # CLAIM-700: Compensation read as adequacy locks in shortfall
 
@@ -311,7 +316,6 @@ No status changes.
 
 ## Note of 2026-11-24: the exchange 'Memes, Contracts, and Systemic Normativity', A22
 
-<!-- inactive-ok-file: CLAIM-1244 — new; filed from A22 and A24 of the exchange on 2026-11-24 -->
 
 A22 §11 (ChatGPT, 2026-11-24) restates this loop without citing it, as a
 "Hidden regulatory subsidy": ordinary demands need 100 units of work, the

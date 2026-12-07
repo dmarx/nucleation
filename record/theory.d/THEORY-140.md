@@ -59,8 +59,6 @@ bears_on:
 <!-- inactive-ok-file: CLAIM-624 — filed from the same exchange, Proposed -->
 <!-- inactive-ok-file: LIT-715 — Unavailable, unread; Vaughan's book, which the chapter applies -->
 <!-- inactive-ok-file: THEORY-144 — Proposed; Rasmussen, named for comparison -->
-<!-- inactive-ok-file: THEORY-145 — Proposed; Argyris, named for comparison -->
-<!-- inactive-ok-file: THEORY-142 — Proposed; March, named for comparison -->
 
 # THEORY-140: Columbia repeated Challenger's causes
 

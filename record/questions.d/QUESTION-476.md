@@ -58,9 +58,8 @@ summary: >-
   question is the filer's (Claude, in this session), and adopting it is
   the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-751 — Proposed; cited in the note of 2026-12-02 for keeping provenance apart from blame -->
 <!-- inactive-ok-file: CLAIM-707 — Proposed or Open; filed from the first share of the same exchange (PR 510) and reconciled with this filing on 2026-11-18 -->
-<!-- inactive-ok-file: CLAIM-717 CLAIM-733 CLAIM-742 TERM-127 — filed from the exchange "Assess Depp Heard Abuse" (2026-11-17), new and Proposed -->
+<!-- inactive-ok-file: TERM-127 — filed from the exchange "Assess Depp Heard Abuse" (2026-11-17), new and Proposed -->
 <!-- inactive-ok-file: THEORY-144 — Proposed; the record's nearest entries, cited with their standing -->
 
 # QUESTION-476: Does blameless post-incident practice in engineering keep accountability while giving up blame, and if it does, does it keep or lose the upstream provenance of an incapacity that blame supplies?
@@ -153,7 +152,6 @@ It says nothing about the question's second half, the provenance of an incapacit
 No status changes.
 
 ## Note of 2026-11-17: The NTSB's Tempe report and Elish's Therac-25 contrast, read: a no-blame investigation that keeps upstream provenance
-<!-- inactive-ok-file: THEORY-1932 CASE-292 THEORY-1928 — new; the readings and case filed on 2026-11-18 -->
 
 NTSB 2019, read for responsibility ([NOTE-2034](../notes.d/NOTE-2034.md), [THEORY-1932](../theory.d/THEORY-1932.md), bears_on); the case is [CASE-292](../cases.d/CASE-292.md). A statutory safety investigation is a blameless practice in the question's sense: "The NTSB does not assign fault or blame for an accident or incident"; its investigations "are fact-finding proceedings with no formal issues and no adverse parties". It still names a ranked allocation of cause, and carries it upstream: the operator's distraction as probable cause, with the company's "inadequate safety risk assessment procedures", "ineffective oversight of vehicle operators" and "lack of adequate mechanisms for addressing operators' automation complacency—all a consequence of its inadequate safety culture", and the state's "insufficient oversight", as contributing (p. v). So one blameless practice keeps the upstream provenance of the operator's incapacity: the culture "contributed ... specifically to the vehicle operator's extended distraction" (p. 46). It does so by naming contributing factors, not by blame. Whether this holds of blameless engineering post-mortems, the question's object, is not shown.
 
@@ -162,7 +160,7 @@ Elish 2019, read ([NOTE-2019](../notes.d/NOTE-2019.md), [THEORY-1928](../theory.
 No status changes.
 
 ## Note of 2026-11-18: blameless culture read, and two claims filed in answer
-<!-- inactive-ok-file: THEORY-2000 THEORY-1998 THEORY-1997 THEORY-1999 CLAIM-750 CASE-293 ARG-118 — new; the readings and the entries filed on 2026-11-18 -->
+<!-- inactive-ok-file: THEORY-2000 THEORY-1998 THEORY-1997 CLAIM-750 CASE-293 ARG-118 — new; the readings and the entries filed on 2026-11-18 -->
 <!-- inactive-ok-file: LIT-2785 LIT-2780 LIT-2781 — Unfetched or Unavailable; the three candidate sources not read -->
 
 On 2026-11-18 the owner asked the lead to "consider how blameless culture in modern engineering could be an interesting case for analysis here" and, on its proposals, "all of the above please". Of the candidate sources this question named, the SRE chapter was read ([THEORY-2000](../theory.d/THEORY-2000.md)); Allspaw's post is Unfetched behind a bot check ([LIT-2785](../literature.d/LIT-2785.md)); Dekker's *Just Culture* is Unavailable ([LIT-2781](../literature.d/LIT-2781.md)), with Dekker and Nyce (2013) read in its place ([THEORY-1997](../theory.d/THEORY-1997.md)). Cook's "How Complex Systems Fail" ([THEORY-1998](../theory.d/THEORY-1998.md)) and 49 U.S.C. § 1154 ([THEORY-1999](../theory.d/THEORY-1999.md)) were also read; Reason (1997) is Unavailable ([LIT-2780](../literature.d/LIT-2780.md)). Each reading now carries `bears_on` this question.
@@ -175,14 +173,13 @@ On 2026-11-18 the owner asked the lead to "consider how blameless culture in mod
 No status changes. The question stays Open: its second half, for engineering postmortems, is unanswered.
 
 ## Note of 2026-11-22: a pilot coding of postmortems
-<!-- inactive-ok-file: CASE-335 CLAIM-905 — new; the pilot and its finding, filed for LEAD-119 on 2026-11-22 -->
 
 The question's second half, for engineering postmortems, now has a pilot bearing on it: [CASE-335](../cases.d/CASE-335.md) and its finding [CLAIM-905](../claims.d/CLAIM-905.md). In 26 of 30 public postmortems the trace stops at the engineering group's own design or procedure. CSB investigations of chemical accidents mostly carry it to corporate oversight, funding and regulation. That is the second answer listed here, "keeps correction, loses provenance", for published internal reviews. One coder, the assistant (Claude, Opus 5.5), of the same model family that wrote the claim tested and the codebook, coding with the prediction known: the pilot is not independent. The arms differ in domain and severity (software outages against chemical accidents) as well as in who reviews.
 
 No status changes. The question stays Open.
 
 ## Note of 2026-11-22: the SRE example postmortem, the workbook and the Tempe prosecution, read
-<!-- inactive-ok-file: THEORY-2285 CLAIM-1005 CLAIM-1062 CASE-418 — new; filed by the lead run on 2026-11-22 -->
+<!-- inactive-ok-file: THEORY-2285 CLAIM-1062 CASE-418 — new; filed by the lead run on 2026-11-22 -->
 
 Read for [LEAD-189](../leads.d/LEAD-189.md) on 2026-11-22; each reading now carries `bears_on` this question.
 

@@ -73,7 +73,6 @@ summary: >-
   "promising formal bridge". The wording is A's; adopting it is the
   owner's call.
 ---
-<!-- inactive-ok-file: CASE-231 — filed from the same exchange, Proposed -->
 
 # CLAIM-625: Gluing and continuation differ for histories
 

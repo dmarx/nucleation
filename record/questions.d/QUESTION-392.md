@@ -30,8 +30,6 @@ summary: >-
   call.
 ---
 <!-- inactive-ok-file: THEORY-564 THEORY-2035 THEORY-2051 — Proposed; cited in this filing of 2026-11-19 -->
-<!-- inactive-ok-file: CASE-198 — Proposed; A's proposals of 2026-11-04 and the entries filed beside them, cited as filed -->
-<!-- inactive-ok-file: CASE-210 — Proposed or new; entries of 2026-11-05 from the pasted synthesis on constraint architectures, cited as open -->
 
 # QUESTION-392: When does an intervention on a constraint architecture create a capability the system lacked, rather than make one it already had cheaper, faster or more reliable to reach, and how can the two be told apart?
 
@@ -115,6 +113,5 @@ A71 §4 sharpens the question for learners: "How does an acquired organization c
 No status change.
 
 ## Note of 2026-11-22: A's staging experiment run
-<!-- inactive-ok-file: CASE-345 CLAIM-922 — new; the executed study of LEAD-075 and the claim filed from it -->
 
 [LEAD-075](../leads.d/LEAD-075.md) ran A's experiment on [CASE-198](../cases.d/CASE-198.md)'s model: a configuration under a home or a staging architecture, one capacity, over budget, reserve, deadline and the model's parameters ([CASE-345](../cases.d/CASE-345.md), executed-study). All four of A's kinds occur on open regions of budget and reserve, with two compound kinds beside them (either remedy suffices; both are needed together), so the experiment answers "can each kind occur" by construction. [CLAIM-922](../claims.d/CLAIM-922.md) draws what it shows for this question. The one intervention, admitting the staging architecture, creates reachability where a crease constraint disconnects the home space and only lowers the bottleneck budget where the home space is connected. A budget or a reserve never moves the bottleneck budget or the least time, only the capacity set against them. Because the staging route saves capacity at the cost of time, a deadline shorter than every staging route takes the architectural remedy away. Within the model, then, the criterion the question asks for holds relative to the declared home architecture and the contingency: an intervention creates a capability when it makes finite a threshold that was infinite, and cheapens one when it lowers a finite threshold. That the verdict reverses when the declared space is taken to be all (q, z) pairs, where the staging route always existed, is the question's own warning, met exactly. Applying the criterion to a system whose space is not given in advance is still open. No status change.

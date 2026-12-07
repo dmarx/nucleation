@@ -44,7 +44,7 @@ summary: >-
   exchange "Contemporary Advertising Ecosystem"); adopting it is the
   owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1608 CLAIM-1658 CLAIM-1931 — Proposed or new; specification capture, the self-evaluation claim and community appropriation -->
+<!-- inactive-ok-file: CLAIM-1931 — Proposed or new; specification capture, the self-evaluation claim and community appropriation -->
 
 # CLAIM-1935: A service relationship can come to shape the criteria by which alternatives to it are judged
 

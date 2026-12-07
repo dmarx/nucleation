@@ -1,6 +1,6 @@
 ---
 number: 1038
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmp6thmv
 title: 'Diversity tracks richness via independent routes'
@@ -11,7 +11,7 @@ statement: >-
   yet demanded, so diversity of consequential capabilities, not the number
   of constituents, tracks richness, and it is a generally informative proxy
   rather than a quantity that always rises with richness
-version: 2
+version: 3
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -32,6 +32,13 @@ history:
     whose first line is readiness, so it takes part in that line's
     argument. Applied in the ADR-085 sweep of 2026-12-02, which brought
     the record into line with the rule. No other change.
+- version: 3
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 tags:
 - ecology
 - complex-systems
@@ -72,7 +79,7 @@ summary: >-
   "Explain First Contact RL"); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-1034 CLAIM-754 TERM-158 ARG-222 ARG-226 THEORY-148 CLAIM-1002 CLAIM-1177 — Proposed, Open or new; the owner's thesis, the term, the check, the arguments and the reading that bounds it -->
+<!-- inactive-ok-file: ARG-222 ARG-226 THEORY-148 — Proposed, Open or new; the owner's thesis, the term, the check, the arguments and the reading that bounds it -->
 
 # CLAIM-1038: Diversity tracks richness via independent routes
 

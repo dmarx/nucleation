@@ -48,8 +48,8 @@ summary: >-
   assistant leans to this one. The wording is the assistant's (Claude, in
   this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CASE-411 CLAIM-1154 — new, Proposed; the study this rests on and the alternative reading of it -->
-<!-- inactive-ok-file: ARG-067 CLAIM-617 CASE-223 — Proposed; the argument whose critical question this answers, the claim it would test and the design -->
+<!-- inactive-ok-file: CLAIM-1154 — new, Proposed; the study this rests on and the alternative reading of it -->
+<!-- inactive-ok-file: ARG-067 — Proposed; the argument whose critical question this answers, the claim it would test and the design -->
 
 # CLAIM-1067: Verdicts cannot be timed apart from migration
 

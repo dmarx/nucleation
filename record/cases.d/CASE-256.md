@@ -1,6 +1,6 @@
 ---
 number: 256
-status: Proposed
+status: Active
 formerly:
 - CASE-tmpo7zlu
 title: 'Member and non-member, same harm'
@@ -10,7 +10,7 @@ statement: >-
   fixed, with the person a constituent of the organization in one case and
   affected by the same arrangement without being a constituent in the other,
   to test whether membership adds an obligation
-version: 3
+version: 4
 history:
 - version: 2
   date: '2026-11-15'
@@ -25,6 +25,13 @@ history:
   date: '2026-11-28'
   note: >-
     Dated note of 2026-11-28 from the exchange "Hyper Palatable Foods Explained" (ChatGPT, 2026-11-28), U8–A12. No other change.
+- version: 4
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 standing: stipulated
 kind: thought-experiment
 tags:
@@ -111,6 +118,6 @@ A23 credits to "Nucleation". Unchanged.
 
 ## Note of 2026-11-28: the exchange "Hyper Palatable Foods Explained", U8–A12
 
-<!-- inactive-ok-file: CASE-436 CLAIM-959 CLAIM-960 CLAIM-1548 — Proposed, Deferred, Unfetched or new; cited in this note from the exchange "Hyper Palatable Foods Explained" -->
+<!-- inactive-ok-file: CASE-436 CLAIM-959 CLAIM-960 — Proposed, Deferred, Unfetched or new; cited in this note from the exchange "Hyper Palatable Foods Explained" -->
 
 A12 §13 (ChatGPT) cites this case accurately with [CLAIM-959](../claims.d/CLAIM-959.md) and [CLAIM-960](../claims.d/CLAIM-960.md), and extends it by a second factor, whether the person's condition is maintained as a concern within the whole, in a two-by-two filed as [CASE-436](CASE-436.md) (variant_of this case), for [CLAIM-1548](../claims.d/CLAIM-1548.md)'s thesis that obligations cannot "disappear through affective exclusion". The reading is the assistant's (Claude, in this session). No status change.

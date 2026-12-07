@@ -1,6 +1,6 @@
 ---
 number: 121
-status: Proposed
+status: Current
 formerly:
 - SYNTHESIS-tmp3x39i
 title: 'Correcting a regulator: separate achievements'
@@ -15,7 +15,7 @@ statement: >-
   judgment that it met independent claims cannot always establish it; and
   what is conserved is proposed to be a capability rather than its occupant,
   while a protected anchor bounds correction by its own accuracy
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-11-23'
@@ -23,6 +23,13 @@ history:
     Integrates CASE-397, the manuscript model's novel-demand arm now
     filed as an executed-study case (gap GD7), which holds JD4's instance.
     JD4's verdict is unchanged. The cross-line audit is recounted.
+- version: 3
+  date: '2026-12-07'
+  note: >-
+    Current in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 defeated_if: >-
   A component misstated or misattributed here, with its scope conditions;
   an in-force entry of the record that states part of this theme left out
@@ -87,7 +94,7 @@ summary: >-
   adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: TERM-162 CLAIM-362 TERM-126 CLAIM-1015 TERM-161 CLAIM-1014 TERM-166 CLAIM-746 CLAIM-705 CLAIM-1198 CLAIM-1024 CLAIM-739 SYNTHESIS-122 SYNTHESIS-043 SYNTHESIS-103 SYNTHESIS-111 SYNTHESIS-123 SYNTHESIS-124 — Proposed; components and neighbouring accounts, cited with their standing -->
+<!-- inactive-ok-file: TERM-162 TERM-166 CLAIM-1024 SYNTHESIS-122 SYNTHESIS-043 SYNTHESIS-103 SYNTHESIS-111 SYNTHESIS-124 — Proposed; components and neighbouring accounts, cited with their standing -->
 
 # SYNTHESIS-121: Correcting a regulator: separate achievements
 

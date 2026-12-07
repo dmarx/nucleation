@@ -40,7 +40,7 @@ summary: >-
 bears_on:
 - QUESTION-025
 ---
-<!-- inactive-ok-file: THEORY-2190 THEORY-2192 CLAIM-860 — Proposed; the readings of Bui et al. and Ghadimi Atigh et al. filed 2026-11-22, and the assistant's claim that applies this reading -->
+<!-- inactive-ok-file: THEORY-2192 CLAIM-860 — Proposed; the readings of Bui et al. and Ghadimi Atigh et al. filed 2026-11-22, and the assistant's claim that applies this reading -->
 <!-- inactive-ok-file: THEORY-196 CLAIM-119 — Proposed or open; cited as the accounts this one sits beside -->
 
 # THEORY-189: Transitive hyperbolic cones fail near origin

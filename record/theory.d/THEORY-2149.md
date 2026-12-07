@@ -1,6 +1,6 @@
 ---
 number: 2149
-status: Proposed
+status: Active
 formerly:
 - THEORY-tmp0zr7o
 promote_when: >-
@@ -19,7 +19,15 @@ statement: >-
   of variables to samples c, each spike above 1 + √c gives its own sample
   eigenvalue converging almost surely to α + cα/(α − 1), and spikes at or
   below it leave the top eigenvalue at the bulk edge
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". It is a premise of entries a manuscript's argument works in, and
+    the review found nothing on the record against holding it.
 tags:
 - mathematics
 - mathematical-statistics

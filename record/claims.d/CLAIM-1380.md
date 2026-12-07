@@ -43,7 +43,7 @@ summary: >-
   record tests it; [LEAD-295](../leads.d/LEAD-295.md) would. The wording is A's (ChatGPT, in
   the exchange of 2026-11-26); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-762 TERM-182 CLAIM-1427 CLAIM-1455 — Proposed; the owner's hypothesis it rests on and the term filed beside it -->
+<!-- inactive-ok-file: TERM-182 — Proposed; the owner's hypothesis it rests on and the term filed beside it -->
 
 # CLAIM-1380: Consolidation may make arguments units of work
 

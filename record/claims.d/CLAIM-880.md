@@ -1,6 +1,6 @@
 ---
 number: 880
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmpifr7i
 title: 'Captured allocation acts as a fixed weighting'
@@ -11,13 +11,20 @@ statement: >-
   as a fixed weighting rule, so the model shows the governance-induced kind
   caused by allocation without showing conferral dynamics causing what no
   fixed weighting would
-version: 1
+version: 2
 history:
 - version: 1
   date: '2026-11-22'
   note: >-
     Filed 2026-11-22 by the assistant, carrying out LEAD-081, from the
     executed study CASE-317.
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 role: thesis
 warrant: empirical
 defeated_if: >-
@@ -65,7 +72,7 @@ summary: >-
   readings. The wording is the assistant's (Claude, in this session);
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-500, CASE-317 — Proposed or new; the thesis the study tests and the entries this filing made -->
+<!-- inactive-ok-file: CLAIM-500 — Proposed or new; the thesis the study tests and the entries this filing made -->
 
 # CLAIM-880: Captured allocation acts as a fixed weighting
 

@@ -40,7 +40,7 @@ summary: >-
   reason to read the work sooner (the owner, 2026-12-02). The wording is the assistant's (Claude, in
   this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: LIT-3403 CLAIM-739 — Deferred or Proposed; the unread source and the held entries the expected account is read against -->
+<!-- inactive-ok-file: LIT-3403 — Deferred or Proposed; the unread source and the held entries the expected account is read against -->
 
 # THEORY-2375: Morality is a socially embodied practice of distributing responsibilities, not a theory applied to cases
 

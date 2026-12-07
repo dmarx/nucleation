@@ -1,6 +1,6 @@
 ---
 number: 425
-status: Proposed
+status: Active
 formerly:
 - CASE-tmpfh2in
 title: 'The presidential two-term tradition'
@@ -10,7 +10,15 @@ statement: >-
   Franklin Roosevelt won third and fourth elections in 1940 and 1944, then
   made a constitutional limit on election to the presidency by the
   Twenty-Second Amendment, ratified in 1951
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 standing: documented
 kind: specimen
 tags:

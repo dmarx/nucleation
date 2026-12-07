@@ -273,7 +273,6 @@ still unmet.
 
 ## Note of 2026-10-26 (later): Northstar v2.11, reported and not reproduced
 
-<!-- inactive-ok-file: CASE-166 — Proposed; the reported study, cited as where it stands -->
 
 T20 of the exchange "Experimental Infrastructure Review" reports a
 multilevel firm, "PerspectiveLab v2.11 — Northstar" ([CASE-166](../cases.d/CASE-166.md)). Its

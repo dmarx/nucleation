@@ -32,7 +32,7 @@ summary: >-
   The wording is A's (ChatGPT, at A9 of the exchange "Universal Memory
   Schema Argument"); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: TERM-194 CLAIM-1801 CLAIM-754 — Proposed; the entries A names this investigation as advancing -->
+<!-- inactive-ok-file: TERM-194 CLAIM-1801 — Proposed; the entries A names this investigation as advancing -->
 
 # LEAD-408: Measure the mismatch among the resolutions of observation, representation, evaluation and transformation in one learning system
 

@@ -1,6 +1,6 @@
 ---
 number: 2015
-status: Proposed
+status: Active
 formerly:
 - THEORY-tmp8wxgt
 title: 'Pre-training loss misranks fine-tuned models'
@@ -11,7 +11,15 @@ statement: >-
   score better on the fine-tuning task after fine-tuning, even where it
   leaves a worse pre-training loss, so that pre-training loss does not rank
   pre-trained models by their performance after further training.
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 source:
 - LIT-2820
 tags:
@@ -43,7 +51,6 @@ summary: >-
   it is the clearest case for [CLAIM-675](../claims.d/CLAIM-675.md)'s point that present capability
   does not rank later capability. Read in its NOTE.
 ---
-<!-- inactive-ok-file: CASE-294 CLAIM-758 — Proposed; cited in this filing of 2026-11-19 -->
 
 # THEORY-2015: Pre-training loss misranks fine-tuned models
 

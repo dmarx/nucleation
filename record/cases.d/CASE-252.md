@@ -1,6 +1,6 @@
 ---
 number: 252
-status: Proposed
+status: Active
 formerly:
 - CASE-tmpiocs1
 title: 'Evidence integration on HiddenBench'
@@ -9,7 +9,7 @@ statement: >-
   hidden-profile tasks of HiddenBench run with conversation, the benchmark's
   structured protocol, its Secretary summary, shared notes, a typed record
   and a governed one, with each clue traced from admission to uptake
-version: 2
+version: 3
 history:
 - version: 1
   date: '2026-11-12'
@@ -26,6 +26,13 @@ history:
     essential comparison beside A4 against A1, and says what result would
     show that the record wins only by doing Secretary's job better. The
     dated note of 2026-11-12 had put the Secretary arm in a note only.
+- version: 3
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 standing: stipulated
 kind: proposed-study
 tags:
@@ -56,9 +63,8 @@ summary: >-
 ---
 <!-- inactive-ok-file: LIT-2272 — Deferred; registered from the same exchange, not read -->
 <!-- inactive-ok-file: LIT-2497 — Deferred; registered from the same exchange, not read -->
-<!-- inactive-ok-file: CASE-253 — filed from the exchange "luria experiment design", Proposed or Deferred; cited as filed alongside this entry -->
 <!-- inactive-ok-file: LIT-1399 — Unavailable; cited for what each holds, not as settled -->
-<!-- inactive-ok-file: THEORY-1735 THEORY-1747 THEORY-1790 THEORY-1808 — filed from the exchange "luria experiment design", Proposed or Deferred; cited as filed alongside this entry -->
+<!-- inactive-ok-file: THEORY-1735 THEORY-1747 THEORY-1790 — filed from the exchange "luria experiment design", Proposed or Deferred; cited as filed alongside this entry -->
 
 # CASE-252: Evidence integration on HiddenBench
 

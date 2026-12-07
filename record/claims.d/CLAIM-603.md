@@ -135,8 +135,6 @@ works:
 - organizational-origins-of-misalignment
 ---
 <!-- inactive-ok-file: THEORY-2224 — Proposed; the reading of the 10 Principles, 2026-11-22 -->
-<!-- inactive-ok-file: CASE-262 — filed from the exchange "Analyze technological civilization trap" (2026-11-13), Proposed; cited in the proposed test -->
-<!-- inactive-ok-file: CLAIM-669 — filed from the exchange of 2026-11-12, Proposed -->
 <!-- inactive-ok-file: NOTE-1658 THEORY-1351 — Skimmed, Proposed or Unavailable; readings cited as open -->
 
 # CLAIM-603: The supply, not the loss, decides dependency
@@ -435,7 +433,6 @@ the owner's call.
 
 ## Note of 2026-11-24: the exchange 'Memes, Contracts, and Systemic Normativity', A34 §2
 
-<!-- inactive-ok-block: CASE-424 CLAIM-1256 CLAIM-677 — new or Proposed; filed from A34, and the claim A34 cites beside this one -->
 A34 §2 cites this claim, with [CLAIM-600](CLAIM-600.md) and [CLAIM-677](CLAIM-677.md), for the SRE book's
 global Chubby planned outage ([CASE-424](../cases.d/CASE-424.md)): services dropped tolerance
 of the lock service's absence because "true global Chubby outages are so

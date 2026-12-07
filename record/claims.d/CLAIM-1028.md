@@ -35,7 +35,7 @@ summary: >-
   family. The wording is the assistant's (Claude, in this session);
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CASE-416 CASE-399 CASE-414 CLAIM-1086 — Proposed; filed by the lead run of 2026-11-23 -->
+<!-- inactive-ok-file: CASE-399 CASE-414 CLAIM-1086 — Proposed; filed by the lead run of 2026-11-23 -->
 
 # CLAIM-1028: Reliability without grounding is not knowledge
 

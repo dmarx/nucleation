@@ -54,8 +54,7 @@ summary: >-
 <!-- inactive-ok-file: CLAIM-174 CLAIM-487 — Proposed; the test this prices and the gain it bears on, open -->
 <!-- inactive-ok-file: CLAIM-089 — Rejected; its surviving case is one of the worlds -->
 <!-- inactive-ok-file: ARG-025 — Proposed; its intervention grade is what the test is scored against -->
-<!-- inactive-ok-file: CASE-166 — Proposed; the earlier Northstar simulation, reported and not reproduced, set beside this one -->
-<!-- inactive-ok-file: CLAIM-889 CLAIM-890 — new; the finding and the reading filed from this study -->
+<!-- inactive-ok-file: CLAIM-890 — new; the finding and the reading filed from this study -->
 
 # CASE-325: Northstar as a will-organization, simulated
 

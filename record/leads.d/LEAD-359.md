@@ -37,7 +37,7 @@ summary: >-
   after it is withdrawn. The wording is A's; adopting it is the owner's
   call.
 ---
-<!-- inactive-ok-file: CLAIM-1013 CLAIM-758 TERM-232 THEORY-2442 THEORY-2459 — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- inactive-ok-file: CLAIM-1013 TERM-232 THEORY-2442 THEORY-2459 — Proposed, Rejected or new; entries this filing cites as open -->
 
 # LEAD-359: At self-play checkpoints, clone the whole learner, train branches under different curricula for equal budgets, return all of them to ordinary self-play, and compare their later trajectories with predictions made beforehand
 

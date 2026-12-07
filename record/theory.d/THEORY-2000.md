@@ -44,7 +44,6 @@ summary: >-
   nothing about decisions above the reviewing team. The wording is the
   filer's (Claude, in this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-742 — Proposed; the claim this corroborates -->
 
 # THEORY-2000: Blameless postmortems aim correction at systems
 

@@ -40,7 +40,6 @@ summary: >-
   A50 develops and [CLAIM-1944](CLAIM-1944.md) holds. Filed Active under [ADR-179](../decisions.d/ADR-179.md):
   the filer holds it; the owner may demote it.
 ---
-<!-- inactive-ok-file: CLAIM-1634 — Proposed; the reporter's-cost mechanism -->
 
 # CLAIM-1941: A healthy endorsement cycle rewards making failures legible, and a coerced one punishes it
 

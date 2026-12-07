@@ -1,6 +1,6 @@
 ---
 number: 147
-status: Proposed
+status: Active
 formerly:
 - TERM-tmp4iqiv
 title: 'independent scoring'
@@ -9,7 +9,15 @@ statement: >-
   scoring that does not read the content of the interpretation under test,
   and scoring that reads nothing of the loop's current state, neither the
   interpretation nor the share of authority it holds
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 tags:
 - epistemology
 - self-governance
@@ -32,7 +40,7 @@ summary: >-
 ---
 <!-- inactive-ok-file: CLAIM-873 CLAIM-874 CASE-312 — new; filed with this term for LEAD-121 -->
 <!-- inactive-ok-file: TERM-066 — Proposed; interpretive capture, the condition independent scoring is meant to prevent, cited for its wording -->
-<!-- inactive-ok-file: CLAIM-821 CLAIM-851 CLAIM-831 — Proposed; null scoring, a different sense of scoring, named so as not to be confused with this one -->
+<!-- inactive-ok-file: CLAIM-851 CLAIM-831 — Proposed; null scoring, a different sense of scoring, named so as not to be confused with this one -->
 <!-- inactive-ok-file: THEORY-1927 — Proposed; Ensign et al., cited for independent arrival -->
 
 # TERM-147: independent scoring

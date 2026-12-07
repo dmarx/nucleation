@@ -70,7 +70,7 @@ summary: >-
   is A's (ChatGPT, in the exchange 'Memes, Contracts, and Systemic
   Normativity'); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: ARG-241 CASE-427 CLAIM-364 CLAIM-1267 — Proposed; cited as filed or held beside this entry, whatever its standing -->
+<!-- inactive-ok-file: ARG-241 CASE-427 — Proposed; cited as filed or held beside this entry, whatever its standing -->
 
 # CLAIM-1270: Process contracts hide in ordinary behaviour
 
@@ -157,7 +157,6 @@ mechanisms apart. The wording is the assistant's (Claude, in this session).
 
 
 ## Note of 2026-11-25: which "character" is meant, from the manuscript governance-of-becoming, Article 1
-<!-- inactive-ok-file: TERM-171 TERM-172 — not in force; cited in the note of 2026-11-25 with their standing -->
 
 The manuscript's Article 1 (G1.3) and its README's open item 17 note that
 no term separates this claim's "characteristic structure" from [TERM-041](../terms.d/TERM-041.md)'s

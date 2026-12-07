@@ -49,7 +49,6 @@ uses:
 bears_on:
 - QUESTION-400
 ---
-<!-- inactive-ok-file: CASE-374 — new; the executed study this claim is grounded in, filed with it -->
 
 # CLAIM-969: Committor can rank a nucleus above a trap
 

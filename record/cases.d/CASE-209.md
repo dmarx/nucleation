@@ -1,6 +1,6 @@
 ---
 number: 209
-status: Proposed
+status: Active
 formerly:
 - CASE-tmpnqvjs
 title: 'A repertoire broader than simultaneous capacity'
@@ -9,7 +9,15 @@ statement: >-
   serve either of two distant incidents cannot serve both at once, and
   serves both in turn only when the second's deadline leaves time for the
   first job and the travel between them
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 standing: fictional
 kind: construction
 tags:
@@ -37,7 +45,7 @@ summary: >-
   construction is the filer's, from A's table of simultaneous, separate
   and sequential capability; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CASE-211 TERM-113 — Proposed; A's proposals of 2026-11-04, a case filed beside this one, and a held term, cited as filed -->
+<!-- inactive-ok-file: TERM-113 — Proposed; A's proposals of 2026-11-04, a case filed beside this one, and a held term, cited as filed -->
 
 # CASE-209: A repertoire broader than simultaneous capacity
 
@@ -103,5 +111,4 @@ Checked by the filer.
 
 ## Note of 2026-11-07: restated as a result to be shown, from "Individuation, Possibility, and Disposition"
 
-<!-- inactive-ok-block: CASE-210 — Proposed; the constructions A restates -->
 A50 §10 and A52 §10 restate as a result still to be shown for dispositions: "A collection of locally demonstrated capacities is not necessarily a jointly exercisable capacity." CASE-209 already constructs that repertoire broader than simultaneous capacity, and [CASE-210](CASE-210.md) the two departments matched in ordinary operation that split under a deadline-constrained demand. A cites neither. No change.

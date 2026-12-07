@@ -24,8 +24,7 @@ summary: >-
   Nothing in the record relates them. Drawn by the assistant from the
   reading of Kunin et al., and filed at the owner's request.
 ---
-<!-- inactive-ok-file: THEORY-209 THEORY-085 THEORY-210 THEORY-286 — Proposed; the two pictures of the end of training and the readings that bear on relating them, open -->
-<!-- inactive-ok-file: THEORY-2185 — Proposed, Deferred or new; the readings of 2026-11-22 (Wang, Wu and Fan; Yang, Steinhardt and Hu; Ansuini and colleagues; Cai and colleagues; Martínez-Sánchez and colleagues), their arguments, and the entries they bear on -->
+<!-- inactive-ok-file: THEORY-085 THEORY-210 THEORY-286 — Proposed; the two pictures of the end of training and the readings that bear on relating them, open -->
 
 # QUESTION-080: When a trained network's parameters keep moving after its loss has converged, what about the network stays fixed, and is the last-layer geometry of neural collapse among the things that do?
 

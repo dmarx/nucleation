@@ -1,6 +1,6 @@
 ---
 number: 2171
-status: Proposed
+status: Active
 formerly:
 - THEORY-tmphbp5a
 title: 'Teacher spike detaches by a BBP transition'
@@ -18,7 +18,15 @@ promote_when: >-
   statement of §II D against the paper, and an independent derivation or
   replication (a later version's released code, or another paper)
   reproduces the threshold and the critical time in the linear model.
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". It is a premise of entries a manuscript's argument works in, and
+    the review found nothing on the record against holding it.
 tags:
 - learning-theory
 - loss-landscapes
@@ -37,7 +45,7 @@ summary: >-
   the large-step regime. Grounds [CLAIM-799](../claims.d/CLAIM-799.md) ([ARG-171](../arguments.d/ARG-171.md)) and the rival
   reading [CLAIM-855](../claims.d/CLAIM-855.md) ([ARG-174](../arguments.d/ARG-174.md)).
 ---
-<!-- inactive-ok-file: CLAIM-799 ARG-171 CLAIM-855 ARG-174 — Proposed or new; the claims this reading bears on and the arguments for its support -->
+<!-- inactive-ok-file: ARG-171 CLAIM-855 ARG-174 — Proposed or new; the claims this reading bears on and the arguments for its support -->
 
 # THEORY-2171: Teacher spike detaches by a BBP transition
 

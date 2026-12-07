@@ -1,6 +1,6 @@
 ---
 number: 922
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmpmvt0a
 title: 'Staging creates reachability only if disconnected'
@@ -12,7 +12,7 @@ statement: >-
   reserve changes neither the bottleneck budget nor the least time, and a
   deadline shorter than every route through the staging architecture takes
   that remedy away
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-11-23'
@@ -21,6 +21,13 @@ history:
     membership pass of 2026-11-23, under ADR-104's rule: the revised
     manuscript in scratch/manuscripts/governance-of-possibility/ states
     its proposition or uses it as a step, in §9.1, §9.5. No other change.
+- version: 3
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 role: thesis
 warrant: demonstrated
 defeated_if: >-
@@ -75,7 +82,6 @@ summary: >-
 works:
 - governance-of-possibility
 ---
-<!-- inactive-ok-file: CASE-345 — new; the executed study this claim is grounded in, filed in the same batch -->
 
 # CLAIM-922: Staging creates reachability only if disconnected
 

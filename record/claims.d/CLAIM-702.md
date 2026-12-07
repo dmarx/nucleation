@@ -1,6 +1,6 @@
 ---
 number: 702
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmp7zzbd
 title: 'Hidden compensation splits credit from blame'
@@ -11,7 +11,7 @@ statement: >-
   credited with outcomes the compensation produced and the members blamed
   for failures the conditions produced: credit and blame then follow
   different principles
-version: 4
+version: 5
 history:
 - version: 2
   date: '2026-11-16'
@@ -29,6 +29,18 @@ history:
   note: >-
     A dated note added: Cook (LIT-2783) read, corroborates the
     visibility half. No change of status or title.
+- version: 5
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it. The
+    review's note: Note of 2026-11-18: the credit half rests on A's ward
+    example alone. That is a missing case; nothing on the record is
+    against it, and Cook (THEORY-1998) corroborates the first half. Needs
+    a LEAD: a case or reading that traces the credit for an outcome
+    members' compensating effort produced.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -67,9 +79,8 @@ summary: >-
   [CLAIM-700](CLAIM-700.md)'s loop needs. The wording is A's; adopting it is the
   owner's call.
 ---
-<!-- inactive-ok-file: CASE-290 — filed from the continuation of the same exchange on 2026-11-17, Proposed or Open -->
-<!-- inactive-ok-file: CLAIM-707 CLAIM-713 CLAIM-700 — filed from the exchange "Assess Depp Heard Abuse", Proposed -->
-<!-- inactive-ok-file: CLAIM-614 THEORY-1928 — Proposed; non-legibility of harm and the Elish reading, cited with their standing -->
+<!-- inactive-ok-file: CLAIM-707 — filed from the exchange "Assess Depp Heard Abuse", Proposed -->
+<!-- inactive-ok-file: CLAIM-614 — Proposed; non-legibility of harm and the Elish reading, cited with their standing -->
 
 # CLAIM-702: Hidden compensation splits credit from blame
 

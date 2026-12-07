@@ -41,7 +41,7 @@ summary: >-
   Stage idea. The wording is the assistant's (Claude, in this session);
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1566 CLAIM-1303 — Proposed; the claims it would test -->
+<!-- inactive-ok-file: CLAIM-1566 — Proposed; the claims it would test -->
 
 # LEAD-333: Tell governance learning from action learning in addiction, by whether what is learned transfers as an allocation of control across actions
 

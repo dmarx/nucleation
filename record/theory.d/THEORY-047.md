@@ -1,6 +1,6 @@
 ---
 number: 47
-status: Proposed
+status: Active
 formerly:
 - THEORY-tmpai2jq
 promote_when: >-
@@ -22,7 +22,7 @@ statement: >-
   A regulation taken in under controlling conditions is introjected rather
   than integrated, so the social history of how a value was acquired shapes
   how autonomous acting on it is
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-10-29'
@@ -35,6 +35,13 @@ history:
     the social history of how a value was acquired fixes how autonomous
     acting on it is. A dated note says what holds it back. The status is
     unchanged.
+- version: 3
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 tags:
 - agency
 - motivation

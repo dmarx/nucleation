@@ -83,7 +83,7 @@ bears_on:
 ---
 <!-- ref::uses-file: TERM-048 — the claim places will-organization as the governance that makes a willed agent, and its third account is that kind -->
 <!-- inactive-ok-file: CLAIM-024 — Proposed; the objection this claim partly answers, open -->
-<!-- inactive-ok-file: THEORY-067 THEORY-070 — Proposed; the three accounts this claim places, each with its own standing -->
+<!-- inactive-ok-file: THEORY-067 — Proposed; the three accounts this claim places, each with its own standing -->
 
 # CLAIM-159: Rival will accounts are drive-profile cells
 

@@ -1,6 +1,6 @@
 ---
 number: 439
-status: Proposed
+status: Active
 formerly:
 - CASE-tmp6mjgp
 title: 'One retained bit of two fair bits: the best memory reverses with the workload'
@@ -12,7 +12,15 @@ statement: >-
   p = 1/2 and X₁ above it, and at p = 1/2 the two tie with every encoder
   that splits one state from the other three, which bounds both errors at
   1/4; with two bits, or with X₂ = X₁, the reversal vanishes
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 standing: stipulated
 kind: construction
 tags:

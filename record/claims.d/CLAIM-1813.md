@@ -45,7 +45,6 @@ summary: >-
 ---
 
 <!-- inactive-ok-file: CLAIM-1726 CLAIM-1896 CLAIM-1913 — Proposed or new; cited in the note of 2026-12-06 -->
-<!-- inactive-ok-file: CLAIM-1284 CLAIM-1326 CLAIM-1371 CLAIM-1548 TERM-128 — Proposed, Rejected or new; entries this filing cites as open -->
 
 # CLAIM-1813: Autonomy is the governance of susceptibility, not independence from influence, and it is distinct both from agency and from sovereignty
 

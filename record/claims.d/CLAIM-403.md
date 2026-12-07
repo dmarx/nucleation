@@ -129,9 +129,8 @@ works:
 <!-- inactive-ok-file: THEORY-1820 THEORY-1816 — Proposed, filed 2026-11-12 -->
 <!-- inactive-ok-file: THEORY-834 — Proposed; Collins's outsider within, cited as the standing condition before recognition, a reading that corroborates this claim, nothing here rests on it -->
 <!-- inactive-ok-file: LIT-1320 — Unavailable; Kwok, the work A25 quoted, which no lawful copy reached -->
-<!-- inactive-ok-file: CLAIM-362 THEORY-151 — Proposed; a claim this one cites and a reading that corroborates it, nothing here rests on them -->
-<!-- inactive-ok-file: CASE-252 TERM-119 — filed from the exchange "luria experiment design", Proposed or Deferred; cited in the note of 2026-11-12 -->
-<!-- inactive-ok-file: THEORY-1723 THEORY-1729 THEORY-1747 THEORY-1770 THEORY-1805 THEORY-1808 — filed from the exchange "luria experiment design", Proposed or Deferred; cited as filed alongside this entry -->
+<!-- inactive-ok-file: THEORY-151 — Proposed; a claim this one cites and a reading that corroborates it, nothing here rests on them -->
+<!-- inactive-ok-file: THEORY-1723 THEORY-1729 THEORY-1747 THEORY-1770 THEORY-1805 — filed from the exchange "luria experiment design", Proposed or Deferred; cited as filed alongside this entry -->
 
 # CLAIM-403: Five separable stages of epistemic inclusion
 
@@ -226,7 +225,6 @@ ladder.
 
 ## Note of 2026-10-26: influence across levels is not additive
 
-<!-- inactive-ok-file: CASE-166 — Proposed; the multilevel study in which the point arose, cited as open -->
 
 This claim's rungs say which pathways from a contribution to an
 organization's judgement exist. The Northstar turns of the exchange
@@ -276,7 +274,6 @@ step. The claim is unchanged.
 
 ## Note of 2026-10-31: attribution, which the ladder does not name
 
-<!-- inactive-ok-block: THEORY-1285 — Proposed; the reading filed 2026-10-31, cited as context -->
 Bencherki 2017 ([LIT-1901](../literature.d/LIT-1901.md), read in [NOTE-1482](../notes.d/NOTE-1482.md); [THEORY-1285](../theory.d/THEORY-1285.md))
 sorts how an organization treats its members' actions. The sorting
 crosses this ladder rather than adding a rung to it. Table 1 (p. 787)
@@ -377,7 +374,7 @@ Arnstein 1969, read from an OCR scan ([NOTE-2037](../notes.d/NOTE-2037.md), [THE
 
 ## Note of 2026-11-28: the exchange "Hyper Palatable Foods Explained", U8–A12, U9–A14, U10–A16
 
-<!-- inactive-ok-file: CLAIM-1546 CLAIM-1550 TERM-204 — Proposed, Deferred, Unfetched or new; cited in this note from the exchange "Hyper Palatable Foods Explained" -->
+<!-- inactive-ok-file: CLAIM-1546 TERM-204 — Proposed, Deferred, Unfetched or new; cited in this note from the exchange "Hyper Palatable Foods Explained" -->
 
 Three turns of the exchange (ChatGPT) use this claim's stages. A12 §10 "extends the five separable stages" with a ladder of epistemic accessibility, perspectival recognition, normative recognition, practical responsiveness and reflexive correctability; its second rung is this claim's recognition in apt terms, which the exchange calls organizational empathy and whose failure it calls epistemic assimilation ([TERM-204](../terms.d/TERM-204.md)). A14 §6: "Psychological safety facilitates admission. Organizational learning additionally requires recognition, credibility, uptake and potentially participation in the revision of governing standards." A16 §9 puts psychological safety before admission. The exchange adds that admission itself is relational: safe on one edge of an organization and closed on the next ([CLAIM-1546](CLAIM-1546.md)), and safe for operational contributions while unsafe for challenges to the standards that the fifth stage revises ([CLAIM-1550](CLAIM-1550.md)). Cited accurately. The reading is the assistant's (Claude, in this session). No status change.
 

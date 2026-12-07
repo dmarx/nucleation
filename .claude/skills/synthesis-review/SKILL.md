@@ -139,8 +139,9 @@ out, and it does not ask for strictness or leniency. Then:
 - **Arm B: the link passes the test.** File it as a new CLAIM, Proposed,
   with its premises in `rests_on`, and the case or derivation in its body
   under "Admission". The link is the reviewer's, so the summary ends: "The
-  wording is the assistant's (Claude, in this session); adopting it is the
-  owner's call." Its scope's account integrates it.
+  wording is the assistant's (Claude, in this session)." Prose does not
+  restate status; a doubt that keeps it Proposed goes in
+  `status_note:`, and awaiting the owner is no such doubt (ADR-tmp9g6zh). Its scope's account integrates it.
 - **Arm B: the link is already stated.** File nothing new. The account
   records which entry states it.
 - **Arm B: the link fails for another reason** (a free parameter, a

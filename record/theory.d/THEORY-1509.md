@@ -1,6 +1,6 @@
 ---
 number: 1509
-status: Proposed
+status: Active
 formerly:
 - THEORY-tmpu2r6o
 promote_when: >-
@@ -19,13 +19,20 @@ statement: >-
   exponentially under linear damping and algebraically under viscous,
   Landau, boundary-layer and friction losses, while a shelf of non-soliton
   wave forms behind it wherever the loss does not conserve mass
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-11-07'
   note: >-
     CLAIM-600 moved into the SYNTHESIS scheme as SYNTHESIS-010 (ADR-077),
     so `corroborates` names the synthesis. No other change.
+- version: 3
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". It is a premise of entries a manuscript's argument works in, and
+    the review found nothing on the record against holding it.
 tags:
 - natural-sciences
 - complex-systems

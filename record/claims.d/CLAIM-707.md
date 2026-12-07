@@ -168,7 +168,7 @@ summary: >-
 ---
 <!-- unresolved-ok-file: CLAIM-tmpb47ul — the continuation filing's entries, folded into this record's at the reconciliation of 2026-11-18 and never merged; named for provenance -->
 <!-- inactive-ok-file: LIT-2708 LIT-2669 — Deferred; registered unread from the same exchange -->
-<!-- inactive-ok-file: CLAIM-708 CLAIM-713 CLAIM-702 — filed from the same exchange, Proposed -->
+<!-- inactive-ok-file: CLAIM-708 — filed from the same exchange, Proposed -->
 <!-- inactive-ok-file: TERM-127 CLAIM-715 — filed from the continuation of the same exchange on 2026-11-17, Proposed or Open -->
 <!-- inactive-ok-file: CASE-261 — Proposed; a stipulated neighbour, cited with its standing -->
 <!-- inactive-ok-file: CLAIM-614 — Proposed; the record's non-legibility and power-over-technology claims, cited with their standing -->
@@ -424,7 +424,7 @@ pedestrian's impaired crossing.
 Relation: none (cite as the case, not as grounds).
 
 ## Note of 2026-11-17: Elish read, with the NTSB, Choroszewicz, Santoni de Sio, Rubel and Tronto: the blame part grounded, the control-and-duty part corroborated, the conscience part unsupported
-<!-- inactive-ok-file: THEORY-1928 THEORY-1932 CASE-292 THEORY-1916 THEORY-1939 THEORY-1946 LIT-2659 THEORY-1921 THEORY-1993 THEORY-1915 — new, Unfetched or Unavailable; the readings filed on 2026-11-18, the case filed from one, and the two Tronto books they stand in for -->
+<!-- inactive-ok-file: THEORY-1916 THEORY-1939 THEORY-1946 LIT-2659 THEORY-1921 THEORY-1993 THEORY-1915 — new, Unfetched or Unavailable; the readings filed on 2026-11-18, the case filed from one, and the two Tronto books they stand in for -->
 
 Elish 2019, read ([NOTE-2019](../notes.d/NOTE-2019.md), [THEORY-1928](../theory.d/THEORY-1928.md)). The claim is built on her concept, and the reading supports its blame part: responsibility "may be misattributed to a human actor who had limited control over the behavior of an automated or autonomous system", and "the moral crumple zone protects the integrity of the technological system, at the expense of the nearest human operator" (p. 40). It also supports two further parts. Credit goes to the arrangement: regulators, engineers and managers "have created contradictory dynamics in which automation is seen as safer and superior in most instances" (p. 49). Those upstream set the standards: "Because the autopilot did not malfunction in a way recognized through its certification process, the only possible malfunction, systemically, is the human pilot" (p. 50). She also supports "can contain someone who is partly responsible": "Without a doubt, actions taken by the plant operators led to the accident" (p. 44). The claim needs the reading, so [THEORY-1928](../theory.d/THEORY-1928.md) is proposed for its `grounds`. It does not support "conscience does double duty", which is A's (and rests on [CLAIM-713](CLAIM-713.md), not on Elish).
 
@@ -465,7 +465,6 @@ position rather than by contribution; they run in opposite directions,
 credit to the top and blame to the bottom. No edge.
 
 ## Note of 2026-11-22: the Tempe prosecution, read
-<!-- inactive-ok-file: CLAIM-1005 — new or Proposed; filed by the lead run on 2026-11-22, and the case whose gap it fills -->
 
 [CASE-292](../cases.d/CASE-292.md) left open whether blame landed on the Tempe operator. In the criminal law it did: she alone was charged and convicted, and prosecutors found "no basis for criminal liability for the Uber corporation" ([THEORY-2289](../theory.d/THEORY-2289.md)). [CLAIM-1005](CLAIM-1005.md), filed for [LEAD-189](../leads.d/LEAD-189.md), `corroborates` this claim: control over the conditions of action lay with the company ([CASE-292](../cases.d/CASE-292.md)), and the criminal law's blame lay where the failure became visible. The operator's own fault, which the NTSB found and this claim allows, does not change that. A civil settlement and the state's suspension of Uber's testing reached the company by other routes ([CLAIM-1033](CLAIM-1033.md)). No status changes.
 

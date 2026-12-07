@@ -1,6 +1,6 @@
 ---
 number: 2155
-status: Proposed
+status: Active
 formerly:
 - THEORY-tmpgsgka
 title: 'Hyperribbon widths track Jacobian singular values'
@@ -23,7 +23,15 @@ promote_when: >-
   metric JᵀJ loses rank on the fold and at the parameter limits that bound
   the manifold. A theorem making the interpolation argument rigorous under
   stated conditions would meet the first half.
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". It is a premise of entries a manuscript's argument works in, and
+    the review found nothing on the record against holding it.
 tags:
 - information-geometry
 - model-comparison
@@ -44,7 +52,6 @@ summary: >-
   the metric is singular, which ties sloppiness to singularity at the
   boundary and leaves the interior regular.
 ---
-<!-- inactive-ok-file: TERM-135 TERM-140 — Proposed or Rejected entries filed on 2026-11-21 from the exchange "Rich Get Richer Power Laws" and from the readings of its works, or Deferred works not yet read -->
 
 # THEORY-2155: Hyperribbon widths track Jacobian singular values
 

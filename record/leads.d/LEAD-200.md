@@ -36,8 +36,7 @@ summary: >-
   time scales looks like from one of its levels. Low priority: speculative
   until read.
 ---
-<!-- inactive-ok-file: THEORY-2141 THEORY-2131 CLAIM-769 — Proposed, Unfetched or new; filed in the readings of 2026-11-21 -->
-<!-- inactive-ok-file: CLAIM-780 CLAIM-777 LIT-2954 LIT-2949 — Proposed or Deferred; filed in this contribution or the ones it builds on -->
+<!-- inactive-ok-file: LIT-2954 LIT-2949 — Proposed or Deferred; filed in this contribution or the ones it builds on -->
 
 # LEAD-200: Check whether a hierarchy of time scales, seen from one level, decays hyperbolically rather than exponentially: whether relaxation summed over the levels of an ultrametric tree gives a power law, and whether hyperbolic discounting is exponential discounting averaged over a spread of hazard rates, which would tie Ainslie's account of will to the time geometry of a hierarchy
 

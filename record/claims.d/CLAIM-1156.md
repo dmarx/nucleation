@@ -1,6 +1,6 @@
 ---
 number: 1156
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmpq1usu
 title: 'Same answers, different effects of answering'
@@ -10,7 +10,7 @@ statement: >-
   after answering, observed through its later responses rather than compared
   as a state, separates what an answer benchmark treats as equivalent, such
   as one that learns from disagreement and one that suppresses it
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-11-24'
@@ -30,6 +30,13 @@ history:
     that learns from disagreement and one that suppresses it". The
     Standing section says the same. No status change: the claim is A's
     and interpretive, and its ruling is left to the next status review.
+- version: 3
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -63,7 +70,6 @@ summary: >-
   exchange "Explain First Contact RL"); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-1054 — Proposed; entries filed from this exchange or neighbours cited, not leaned on as in force -->
 
 # CLAIM-1156: Same answers, different effects of answering
 
@@ -83,7 +89,6 @@ The record's dispositional address ([TERM-165](../terms.d/TERM-165.md)) is the m
 
 Proposed, in A's voice, revised on 2026-11-24 to concede [CLAIM-1095](CLAIM-1095.md), which objects to the formal step, not the thesis: compared directly, the post-state separates organizations no test could tell apart, so d_𝒬 is not observational as A64b intends; observing S′ through its later responses repairs it and keeps the separation the thesis needs.
 
-<!-- inactive-ok-file: CLAIM-1319 — Proposed; filed or cited in the note of 2026-11-24 from the exchange 'Memes, Contracts, and Systemic Normativity', cited with their standing -->
 
 ## Note of 2026-11-24: the exchange 'Memes, Contracts, and Systemic Normativity', A30 and A32
 

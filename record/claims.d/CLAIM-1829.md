@@ -41,7 +41,7 @@ summary: >-
   over lifetimes". The claim is held to that scope. [CLAIM-303](CLAIM-303.md) is the
   record's own case. The wording is A's; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-756 THEORY-2432 — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- inactive-ok-file: THEORY-2432 — Proposed, Rejected or new; entries this filing cites as open -->
 
 # CLAIM-1829: A computation can be valued for how it reorganizes later computation, as a lemma or a notation does, as well as for what it contributes to the present solution
 

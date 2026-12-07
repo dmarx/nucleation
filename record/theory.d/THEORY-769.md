@@ -56,7 +56,6 @@ summary: >-
   say why such a model is experienced as a self.
 ---
 <!-- inactive-ok-file: THEORY-765 THEORY-767 — Proposed; filed from the same batch, named -->
-<!-- inactive-ok-file: THEORY-064 — Proposed; accounts this one is compared with, not leaned on -->
 
 # THEORY-769: Body ownership is causal inference
 

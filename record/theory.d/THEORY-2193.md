@@ -43,7 +43,6 @@ summary: >-
   made by noise and cubic terms on a shared unstable subspace, not by
   small initial advantages compounding. Proposed until reproduced.
 ---
-<!-- inactive-ok-file: THEORY-1429 — Proposed; the reading that qualifies the paper's language -->
 
 # THEORY-2193: Features split by pitchfork long before seen
 

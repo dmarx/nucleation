@@ -39,7 +39,6 @@ summary: >-
   assertion is unchecked. The wording is the assistant's (Claude, in
   this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: THEORY-1758 — Proposed; the reading of micropublications, cited as the model for this one -->
 
 # LEAD-266: Read Octopus and the research-assessment statements DORA and CoARA as prior art for maintained, attributable research records, to see what the hyperarticle proposal adds to them
 

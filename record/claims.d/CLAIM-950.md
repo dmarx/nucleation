@@ -1,6 +1,6 @@
 ---
 number: 950
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmpn5wpc
 title: 'The competence-restriction loop is demonstrable'
@@ -13,7 +13,15 @@ statement: >-
   the trap has a recoverability deadline, and it is escaped only by a route
   strong enough to restore practice or by training that adds capacity
   directly
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 role: thesis
 warrant: demonstrated
 defeated_if: >-
@@ -73,7 +81,7 @@ summary: >-
   warrant to demonstrated is the owner's call. The wording is the
   assistant's (Claude, in this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-721 TERM-129 CASE-364 — Proposed or new; the claim this demonstrates, the term it is stated in, and the study that grounds it -->
+<!-- inactive-ok-file: TERM-129 — Proposed or new; the claim this demonstrates, the term it is stated in, and the study that grounds it -->
 
 # CLAIM-950: The competence-restriction loop is demonstrable
 

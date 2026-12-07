@@ -1,6 +1,6 @@
 ---
 number: 1140
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmpn8j1j
 title: 'Failing to persuade does not show worthlessness'
@@ -9,7 +9,15 @@ statement: >-
   produced with resources that need the authorization, the dependency is
   circular, so a proposal's failure to persuade does not show that the
   possibility behind it is worthless
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -47,7 +55,6 @@ summary: >-
   how A56's remedies break the circle. The wording is A's (ChatGPT's, at A56 of the exchange "Explain First Contact RL"); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-1016 CLAIM-721 — Proposed; the premise, the gap fill and the restriction trap it is set beside -->
 
 # CLAIM-1140: Failing to persuade does not show worthlessness
 
@@ -139,6 +146,6 @@ The claim is unchanged. The wording of this note is the assistant's
 (Claude, in this session), reporting A's (ChatGPT's) text; adopting what
 it reports is the owner's call.
 
-<!-- inactive-ok-file: CASE-388 CLAIM-1345 — Proposed or Deferred; cited in the note of 2026-11-24 from the exchange 'Memes, Contracts, and Systemic Normativity', whatever its standing -->
+<!-- inactive-ok-file: CASE-388 — Proposed or Deferred; cited in the note of 2026-11-24 from the exchange 'Memes, Contracts, and Systemic Normativity', whatever its standing -->
 
-<!-- inactive-ok-file: LIT-3257 TERM-171 — Proposed or Deferred; cited in the note of 2026-11-24 from the exchange 'Memes, Contracts, and Systemic Normativity' (A1–A6), whatever its standing -->
+<!-- inactive-ok-file: LIT-3257 — Proposed or Deferred; cited in the note of 2026-11-24 from the exchange 'Memes, Contracts, and Systemic Normativity' (A1–A6), whatever its standing -->

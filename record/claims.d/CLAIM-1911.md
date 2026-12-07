@@ -43,7 +43,7 @@ summary: >-
   untested. The wording is A's (ChatGPT, at A6 of the exchange
   "Contemporary Advertising Ecosystem"); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1726 CLAIM-713 — Proposed; the held neighbours -->
+<!-- inactive-ok-file: CLAIM-1726 — Proposed; the held neighbours -->
 
 # CLAIM-1911: Valence-blind targeting turns content that exposes a practice into inventory for it
 

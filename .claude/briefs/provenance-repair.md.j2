@@ -1,6 +1,8 @@
+{% from ".claude/briefs/parts/standing.md.j2" import standing %}
+{#- .claude/briefs/provenance-repair.md.j2: the brief's template, rendered with its standing instructions into docs/briefs/provenance-repair.md (ADR-tmp8hac8) -#}
 ---
 name: provenance-repair
-version: 2
+version: 3
 status: current
 purpose: >-
   Repair missing edges between the record's own entries and the readings
@@ -20,6 +22,8 @@ used:
 
 # Brief: repair missing provenance edges
 
+{{ standing("writer") }}
+
 ## Parameters
 
 - `{TREE}`: the working tree, a branch cut from `staging`. Edit only the
@@ -27,8 +31,6 @@ used:
 - `{CANDIDATES}`: the candidate edges, each an entry, a work or reading,
   and where it was found (an audit file and section).
 - `{SCRATCH}`: a folder of your own for helper scripts.
-- `{OUT}`: your report file, in `{SCRATCH}`. If you cannot write it,
-  put the report in your reply.
 
 ## Rules
 
@@ -70,17 +72,17 @@ used:
   prose another work the record holds and does not link, treat it as a
   candidate too, and mark it "found in passing".
 
-## What to write in `{OUT}`, under about 150 lines
+## What to write in `{FINDINGS}`, under about 150 lines
 
 A table: candidate; decision (added `grounds`, added `corroborates`,
 added `bounds`, left); the target used (THEORY or LIT); one line why.
 Then the edges found in passing. Then anything you could not decide,
 with the question.
 
-## Your reply
+## Your report
 
 Under 25 lines: the counts by decision, anything left for the lead, and
-then `FILES`: every file you changed, and `{OUT}`.
+then `FILES`: every file you changed, and `{FINDINGS}`.
 
 ## Known failure modes
 
@@ -90,6 +92,8 @@ then `FILES`: every file you changed, and `{OUT}`.
 
 ## Changes
 
+- v3 (2026-12-07): the report is a file, `{FINDINGS}`, on the worker's own
+  branch, and the reply points to it (ADR-tmp27yye).
 - v2 (2026-12-02): report in the reply if the file fails; note stale
   text on the other end; check inbound edges. After its first run.
 - v1 (2026-12-02): first version, at the owner's word: "don't hesitate

@@ -1,6 +1,6 @@
 ---
 number: 1952
-status: Proposed
+status: Active
 formerly:
 - THEORY-tmp0fjpb
 promote_when: >-
@@ -20,7 +20,15 @@ statement: >-
   rule that refusals rest on grounds the law sets out, and exceeded the
   Secretary of State's authority, and vacated it with the refusals based
   solely on it
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". It is a premise of entries a manuscript's argument works in, and
+    the review found nothing on the record against holding it.
 tags:
 - society-and-governance
 - ethics
@@ -38,7 +46,6 @@ summary: >-
   specimen of it, by a note on that claim. The wording is the reader's;
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-745 — Proposed or new; the reading and the claim it grounds -->
 
 # THEORY-1952: Nationality visa ban vacated as unlawful
 

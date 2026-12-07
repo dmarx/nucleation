@@ -26,7 +26,6 @@ summary: >-
   concept, not a term whose standing is settled. The wording is A's;
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-792 — Proposed, Rejected or new; entries this filing cites as open -->
 
 # TERM-243: representational jurisdiction
 

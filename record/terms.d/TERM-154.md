@@ -37,7 +37,7 @@ draws_on:
 - THEORY-2308
 ---
 <!-- inactive-ok-file: LIT-3213 THEORY-2309 — Proposed or Unavailable; the reading of Kleene through van Oosten that the dated note of 2026-11-22 cites -->
-<!-- inactive-ok-file: TERM-153 TERM-152 TERM-134 CLAIM-949 — Proposed; the pair filed with this and the entries it is stated against -->
+<!-- inactive-ok-file: TERM-153 TERM-152 CLAIM-949 — Proposed; the pair filed with this and the entries it is stated against -->
 
 # TERM-154: witness
 
@@ -94,7 +94,7 @@ term has a refinement is a derivation found and not kept, a witness
 without certificate in the sense above ([ARG-209](../arguments.d/ARG-209.md)). No change.
 
 ## Note of 2026-11-22: Davies and Pfenning, read
-<!-- inactive-ok-file: THEORY-2260 CLAIM-783 — Proposed; filed for LEAD-215 -->
+<!-- inactive-ok-file: THEORY-2260 — Proposed; filed for LEAD-215 -->
 
 Davies and Pfenning's value restriction ([THEORY-2260](../theory.d/THEORY-2260.md); [NOTE-2351](../notes.d/NOTE-2351.md))
 gives this term's "a realization exhibited" a second reason, beside
