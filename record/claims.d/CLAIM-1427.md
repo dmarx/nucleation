@@ -42,6 +42,8 @@ date: '2026-11-26'
 line:
 - records-of-inquiry
 - formal-apparatus
+works:
+- organizational-origins-of-misalignment
 bears_on:
 - QUESTION-105
 - QUESTION-552

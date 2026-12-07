@@ -32,6 +32,7 @@ line:
 - learned-structure
 works:
 - governance-of-becoming
+- organizational-origins-of-misalignment
 rests_on:
 - CLAIM-697
 complements:

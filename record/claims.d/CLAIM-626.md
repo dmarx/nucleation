@@ -67,6 +67,7 @@ summary: >-
   call.
 works:
 - governance-of-possibility
+- organizational-origins-of-misalignment
 ---
 <!-- inactive-ok-file: CLAIM-478 — Proposed; the claim whose second half is the collective arm, cited as open -->
 <!-- inactive-ok-file: CLAIM-841 — filed 2026-11-21 from the exchange "Rich Get Richer Power Laws", Proposed -->

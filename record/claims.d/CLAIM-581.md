@@ -68,6 +68,7 @@ line:
 - formal-apparatus
 works:
 - from-obstruction-to-reorganization
+- organizational-origins-of-misalignment
 rests_on:
 - CLAIM-571
 - CLAIM-563

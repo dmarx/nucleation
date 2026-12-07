@@ -28,6 +28,8 @@ date: '2026-12-02'
 line:
 - organizational-normativity
 - records-of-inquiry
+works:
+- organizational-origins-of-misalignment
 rests_on:
 - CLAIM-464
 complements:

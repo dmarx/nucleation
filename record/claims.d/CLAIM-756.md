@@ -36,6 +36,7 @@ line:
 works:
 - governance-of-possibility
 - cost-structure-of-possibility
+- organizational-origins-of-misalignment
 grounds:
 - CASE-295
 rests_on:

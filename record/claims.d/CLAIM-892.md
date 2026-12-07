@@ -49,6 +49,7 @@ line:
 - formal-apparatus
 works:
 - governance-of-becoming
+- organizational-origins-of-misalignment
 grounds:
 - CASE-326
 complements:

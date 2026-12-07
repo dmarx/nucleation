@@ -31,6 +31,8 @@ date: '2026-12-02'
 line:
 - dependence-and-domination
 - flourishing-and-meaning
+works:
+- organizational-origins-of-misalignment
 uses:
 - TERM-220
 complements:

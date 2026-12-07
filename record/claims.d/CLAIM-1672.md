@@ -48,6 +48,7 @@ line:
 - dependence-and-domination
 works:
 - justificatory-stewardship
+- organizational-origins-of-misalignment
 rests_on:
 - CLAIM-1681
 - CLAIM-1670

@@ -30,6 +30,8 @@ date: '2026-11-26'
 line:
 - organizational-normativity
 - dependence-and-domination
+works:
+- organizational-origins-of-misalignment
 complements:
 - CLAIM-1371
 summary: >-

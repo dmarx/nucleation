@@ -30,6 +30,8 @@ date: '2026-11-27'
 line:
 - learned-structure
 - gamed-evaluators
+works:
+- organizational-origins-of-misalignment
 bears_on:
 - QUESTION-550
 - QUESTION-493

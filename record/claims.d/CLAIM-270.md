@@ -42,6 +42,7 @@ line:
 works:
 - governance-of-becoming
 - from-obstruction-to-reorganization
+- organizational-origins-of-misalignment
 grounds:
 - CASE-017
 summary: The general content of [CLAIM-081](CLAIM-081.md), filed alone under [ADR-040](../decisions.d/ADR-040.md) so that

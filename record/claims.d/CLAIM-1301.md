@@ -33,6 +33,8 @@ date: '2026-11-24'
 line:
 - rightful-power
 - organizational-normativity
+works:
+- organizational-origins-of-misalignment
 summary: >-
   A gap fill ([ADR-137](../decisions.d/ADR-137.md)) for the exchange "Memes, Contracts, and Systemic
   Normativity" (2026-11-24): the reply originalism's defenders would make to

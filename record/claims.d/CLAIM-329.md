@@ -127,6 +127,7 @@ works:
 - character-that-changed-parties
 - governance-of-becoming
 - from-obstruction-to-reorganization
+- organizational-origins-of-misalignment
 uses:
 - TERM-100
 - TERM-084

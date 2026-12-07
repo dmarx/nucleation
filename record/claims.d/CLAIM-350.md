@@ -48,6 +48,7 @@ works:
 - theory-of-distinctions
 - mathematics-of-governable-organization
 - from-obstruction-to-reorganization
+- organizational-origins-of-misalignment
 complements:
 - CLAIM-152
 summary: >-

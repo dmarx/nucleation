@@ -39,6 +39,7 @@ line:
 - distributed-agency
 works:
 - governance-of-becoming
+- organizational-origins-of-misalignment
 bears_on:
 - QUESTION-281
 uses:

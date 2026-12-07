@@ -49,6 +49,7 @@ line: nucleating-argument
 works:
 - atlas
 - from-obstruction-to-reorganization
+- organizational-origins-of-misalignment
 answers:
 - QUESTION-038
 rests_on:

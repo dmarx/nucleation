@@ -58,6 +58,7 @@ line:
 works:
 - capability-restraint-relational-freedom
 - governance-of-becoming
+- organizational-origins-of-misalignment
 bears_on:
 - QUESTION-478
 complements:

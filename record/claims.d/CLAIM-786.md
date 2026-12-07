@@ -46,6 +46,7 @@ uses:
 - TERM-095
 works:
 - from-obstruction-to-reorganization
+- organizational-origins-of-misalignment
 bears_on:
 - QUESTION-503
 summary: >-

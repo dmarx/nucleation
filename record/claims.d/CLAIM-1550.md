@@ -32,6 +32,8 @@ date: '2026-11-28'
 line:
 - self-correction
 - distributed-agency
+works:
+- organizational-origins-of-misalignment
 grounds:
 - THEORY-145
 complements:

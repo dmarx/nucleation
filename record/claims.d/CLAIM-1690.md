@@ -32,6 +32,8 @@ date: '2026-12-02'
 line:
 - readiness
 - transient-support
+works:
+- organizational-origins-of-misalignment
 rests_on:
 - CLAIM-558
 grounds:

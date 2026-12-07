@@ -44,6 +44,8 @@ tags:
 - motivation
 date: '2026-10-12'
 line: will-organization
+works:
+- organizational-origins-of-misalignment
 complements:
 - CLAIM-162
 - CLAIM-198

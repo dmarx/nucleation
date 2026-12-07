@@ -64,6 +64,7 @@ date: '2026-10-04'
 line: organizational-affect
 works:
 - governance-of-becoming
+- organizational-origins-of-misalignment
 summary: >-
   The owner's move at U19–U20: an organization can be "angry" or "blind"
   as a system is "happy" in a stable orbit, mapped through Frijda's action

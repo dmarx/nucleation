@@ -48,6 +48,7 @@ works:
 - governance-of-possibility
 - organization-of-will
 - governance-of-becoming
+- organizational-origins-of-misalignment
 summary: >-
   Sections 6.10 and 7.3: "An unjust institution may be highly viable."
   Viability licenses conditional functional judgment only.

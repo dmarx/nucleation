@@ -42,6 +42,7 @@ line:
 - will-organization
 works:
 - governance-of-becoming
+- organizational-origins-of-misalignment
 grounds:
 - CASE-135
 complements:

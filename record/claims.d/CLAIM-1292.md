@@ -59,6 +59,7 @@ summary: >-
   it. Filed in the owner's voice.
 works:
 - hyperarticles
+- organizational-origins-of-misalignment
 ---
 <!-- inactive-ok-file: CLAIM-178 CLAIM-1325 CLAIM-1283 CLAIM-1306 ADR-143 — Proposed; the premise that a manuscript is a view, the assistant's reading of why audiences need different views, the owner's publishing thesis, and A's rule for when views are separate contributions -->
 

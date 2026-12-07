@@ -85,6 +85,7 @@ summary: >-
 works:
 - governance-of-possibility
 - governance-of-becoming
+- organizational-origins-of-misalignment
 ---
 <!-- inactive-ok-file: CASE-205 THEORY-1383 — Proposed; A's proposals of 2026-11-04, the entries filed beside them and the readings' accounts, cited as filed -->
 

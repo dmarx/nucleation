@@ -23,6 +23,8 @@ date: '2026-11-28'
 line:
 - scholarly-publishing
 - distributed-agency
+works:
+- organizational-origins-of-misalignment
 complements:
 - CLAIM-1405
 - CLAIM-1244

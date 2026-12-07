@@ -73,6 +73,7 @@ works:
 - from-obstruction-to-reorganization
 - cost-structure-of-possibility
 - governance-of-becoming
+- organizational-origins-of-misalignment
 grounds:
 - THEORY-136
 - THEORY-178

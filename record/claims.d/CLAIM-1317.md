@@ -39,6 +39,7 @@ line:
 - realizability
 works:
 - governance-of-becoming
+- organizational-origins-of-misalignment
 rests_on:
 - CLAIM-1243
 complements:

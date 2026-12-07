@@ -34,6 +34,7 @@ line:
 - formal-apparatus
 works:
 - governance-of-becoming
+- organizational-origins-of-misalignment
 rests_on:
 - CLAIM-153
 uses:

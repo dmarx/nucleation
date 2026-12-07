@@ -91,6 +91,7 @@ line:
 - distributed-agency
 works:
 - governance-of-becoming
+- organizational-origins-of-misalignment
 complements:
 - CLAIM-355
 uses:

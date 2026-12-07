@@ -51,6 +51,7 @@ line:
 - records-of-inquiry
 works:
 - from-obstruction-to-reorganization
+- organizational-origins-of-misalignment
 grounds:
 - CASE-300
 summary: >-

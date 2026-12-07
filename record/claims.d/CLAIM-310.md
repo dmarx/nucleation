@@ -72,6 +72,7 @@ summary: >-
   at a glance.
 works:
 - conditions-of-correction
+- organizational-origins-of-misalignment
 ---
 <!-- inactive-ok-file: LIT-1081 — Unavailable; held without a reading, cited as such -->
 <!-- inactive-ok-file: CLAIM-037 — Proposed or new; open claims cited as open, nothing here rests on their being settled -->

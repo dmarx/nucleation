@@ -56,6 +56,7 @@ line:
 works:
 - governance-of-possibility
 - governance-of-becoming
+- organizational-origins-of-misalignment
 uses:
 - TERM-085
 complements:

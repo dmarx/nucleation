@@ -51,6 +51,8 @@ line:
 - record-as-apparatus
 - nucleating-argument
 - distributed-agency
+works:
+- organizational-origins-of-misalignment
 rests_on:
 - CLAIM-761
 uses:

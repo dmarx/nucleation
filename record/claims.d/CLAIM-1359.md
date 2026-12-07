@@ -24,6 +24,8 @@ date: '2026-11-26'
 line:
 - distributed-agency
 - rightful-power
+works:
+- organizational-origins-of-misalignment
 complements:
 - CLAIM-1398
 statement: >-

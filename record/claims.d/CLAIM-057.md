@@ -28,6 +28,7 @@ works:
 - atlas
 - organization-of-will
 - governance-of-becoming
+- organizational-origins-of-misalignment
 uses:
 - TERM-017
 summary: >-

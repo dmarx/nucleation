@@ -43,6 +43,7 @@ line:
 - will-organization
 works:
 - governance-of-becoming
+- organizational-origins-of-misalignment
 grounds:
 - CASE-346
 bears_on:

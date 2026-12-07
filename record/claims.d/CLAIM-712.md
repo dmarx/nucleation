@@ -39,6 +39,8 @@ tags:
 date: '2026-11-16'
 line:
 - organizational-normativity
+works:
+- organizational-origins-of-misalignment
 grounds:
 - CASE-277
 complements:

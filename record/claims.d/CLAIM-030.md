@@ -51,6 +51,7 @@ date: '2026-10-04'
 line: distributed-agency
 works:
 - from-obstruction-to-reorganization
+- organizational-origins-of-misalignment
 grounds:
 - CASE-138
 - THEORY-725

@@ -61,6 +61,7 @@ summary: >-
   this session); adopting it is the owner's call.
 works:
 - governance-of-possibility
+- organizational-origins-of-misalignment
 ---
 
 # CLAIM-1121: Added hard constraints cannot relieve frustration

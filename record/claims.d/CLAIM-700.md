@@ -137,6 +137,7 @@ summary: >-
 works:
 - governance-of-possibility
 - governance-of-becoming
+- organizational-origins-of-misalignment
 ---
 <!-- unresolved-ok-file: CLAIM-tmp0ogo4 — the continuation filing's entries, folded into this record's at the reconciliation of 2026-11-18 and never merged; named for provenance -->
 <!-- inactive-ok-file: SYNTHESIS-099 — Proposed; the part account whose audit found the second route -->

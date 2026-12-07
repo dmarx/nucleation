@@ -49,6 +49,7 @@ works:
 - what-survives-translation
 - governance-of-becoming
 - from-obstruction-to-reorganization
+- organizational-origins-of-misalignment
 grounds:
 - THEORY-155
 - LIT-769

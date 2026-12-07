@@ -50,6 +50,7 @@ line:
 works:
 - governance-of-possibility
 - governance-of-becoming
+- organizational-origins-of-misalignment
 rests_on:
 - CLAIM-577
 - CLAIM-679

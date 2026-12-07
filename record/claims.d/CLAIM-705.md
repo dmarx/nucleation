@@ -105,6 +105,7 @@ summary: >-
 works:
 - governance-of-possibility
 - governance-of-becoming
+- organizational-origins-of-misalignment
 ---
 <!-- inactive-ok-file: CLAIM-704 — Proposed or Deferred; filed from the exchange "Assess Depp Heard Abuse" or its readings, cited with its standing -->
 <!-- inactive-ok-file: THEORY-1931 — Proposed or Deferred; filed from the exchange "Assess Depp Heard Abuse" or its readings, cited with its standing -->

@@ -45,6 +45,7 @@ line:
 - organizational-affect
 works:
 - governance-of-becoming
+- organizational-origins-of-misalignment
 rests_on:
 - CLAIM-283
 complements:

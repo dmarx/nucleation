@@ -52,6 +52,7 @@ date: '2026-10-11'
 line: will-organization
 works:
 - governance-of-becoming
+- organizational-origins-of-misalignment
 answers:
 - QUESTION-034
 rests_on:

@@ -50,6 +50,7 @@ summary: 'The owner''s, 2026-11-23, in this session: "The governance experiments
 works:
 - governance-of-possibility
 - governance-of-becoming
+- organizational-origins-of-misalignment
 ---
 
 # CLAIM-1024: Self-correction depends on coupling

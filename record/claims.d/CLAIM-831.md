@@ -23,6 +23,7 @@ line:
 - learning-and-inquiry
 works:
 - from-obstruction-to-reorganization
+- organizational-origins-of-misalignment
 rests_on:
 - CLAIM-821
 - CLAIM-402

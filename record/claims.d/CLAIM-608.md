@@ -38,6 +38,7 @@ line:
 - organizational-normativity
 works:
 - governance-of-becoming
+- organizational-origins-of-misalignment
 rests_on:
 - CLAIM-518
 - CLAIM-363

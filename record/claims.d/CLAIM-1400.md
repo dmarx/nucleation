@@ -22,6 +22,8 @@ date: '2026-11-26'
 line:
 - rightful-power
 - organizational-normativity
+works:
+- organizational-origins-of-misalignment
 rests_on:
 - CLAIM-1702
 uses:

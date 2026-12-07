@@ -39,6 +39,7 @@ line:
 - rightful-power
 works:
 - governance-of-becoming
+- organizational-origins-of-misalignment
 uses:
 - TERM-083
 complements:

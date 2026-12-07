@@ -53,6 +53,7 @@ line:
 works:
 - governance-of-becoming
 - from-obstruction-to-reorganization
+- organizational-origins-of-misalignment
 rests_on:
 - CLAIM-107
 - CLAIM-270

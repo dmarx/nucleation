@@ -43,6 +43,7 @@ line:
 - distributed-agency
 works:
 - governance-of-becoming
+- organizational-origins-of-misalignment
 grounds:
 - CASE-161
 complements:

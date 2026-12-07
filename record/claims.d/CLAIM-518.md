@@ -76,6 +76,8 @@ tags:
 date: '2026-10-31'
 line:
 - organizational-normativity
+works:
+- organizational-origins-of-misalignment
 rests_on:
 - CLAIM-363
 - CLAIM-350

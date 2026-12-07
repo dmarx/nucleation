@@ -70,6 +70,7 @@ summary: >-
 works:
 - governance-of-possibility
 - governance-of-becoming
+- organizational-origins-of-misalignment
 ---
 <!-- inactive-ok-file: CLAIM-739 — filed from the exchange "Assess Depp Heard Abuse" (2026-11-17), new and Proposed -->
 <!-- inactive-ok-file: ARG-058 CLAIM-624 TERM-124 — Proposed; the record's nearest entries, cited with their standing -->

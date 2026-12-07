@@ -56,6 +56,7 @@ line: nucleating-argument
 works:
 - from-obstruction-to-reorganization
 - governance-of-becoming
+- organizational-origins-of-misalignment
 answers:
 - QUESTION-037
 rests_on:

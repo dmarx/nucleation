@@ -79,6 +79,7 @@ works:
 - organization-of-will
 - governance-of-becoming
 - from-obstruction-to-reorganization
+- organizational-origins-of-misalignment
 grounds:
 - CASE-036
 - CASE-111

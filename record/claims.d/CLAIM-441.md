@@ -46,6 +46,7 @@ line:
 - will-organization
 works:
 - governance-of-becoming
+- organizational-origins-of-misalignment
 objects_to:
 - CLAIM-440
 rests_on:

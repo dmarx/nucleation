@@ -88,6 +88,7 @@ line:
 - organizational-affect
 works:
 - governance-of-becoming
+- organizational-origins-of-misalignment
 answers:
 - QUESTION-265
 rests_on:

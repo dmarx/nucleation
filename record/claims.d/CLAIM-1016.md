@@ -37,6 +37,7 @@ line:
 - learning-and-inquiry
 works:
 - governance-of-becoming
+- organizational-origins-of-misalignment
 rests_on:
 - CLAIM-996
 - CLAIM-1140

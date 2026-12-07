@@ -21,6 +21,8 @@ date: '2026-11-28'
 line:
 - organizational-normativity
 - distributed-agency
+works:
+- organizational-origins-of-misalignment
 complements:
 - CLAIM-1425
 - CLAIM-656

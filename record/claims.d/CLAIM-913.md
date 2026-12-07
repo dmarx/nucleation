@@ -34,6 +34,7 @@ line:
 - organizational-normativity
 works:
 - governance-of-becoming
+- organizational-origins-of-misalignment
 grounds:
 - CASE-336
 bears_on:

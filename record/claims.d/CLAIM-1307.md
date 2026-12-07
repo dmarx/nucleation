@@ -38,6 +38,7 @@ line:
 - gamed-evaluators
 works:
 - governance-of-becoming
+- organizational-origins-of-misalignment
 rests_on:
 - CLAIM-404
 - CLAIM-1218

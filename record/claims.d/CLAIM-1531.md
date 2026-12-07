@@ -21,6 +21,8 @@ date: '2026-11-28'
 line:
 - organizational-affect
 - learning-and-inquiry
+works:
+- organizational-origins-of-misalignment
 complements:
 - CLAIM-437
 - CLAIM-438

@@ -99,6 +99,7 @@ summary: >-
 works:
 - governance-of-possibility
 - governance-of-becoming
+- organizational-origins-of-misalignment
 ---
 <!-- inactive-ok-file: ARG-075 — filed from the same exchange, Proposed -->
 <!-- inactive-ok-file: CLAIM-615 — filed from the same exchange, Proposed -->

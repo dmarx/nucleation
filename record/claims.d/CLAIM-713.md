@@ -106,6 +106,7 @@ line:
 works:
 - capability-restraint-relational-freedom
 - governance-of-becoming
+- organizational-origins-of-misalignment
 rests_on:
 - CLAIM-703
 complements:

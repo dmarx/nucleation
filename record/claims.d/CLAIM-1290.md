@@ -34,6 +34,8 @@ date: '2026-11-25'
 line:
 - record-as-apparatus
 - scholarly-publishing
+works:
+- organizational-origins-of-misalignment
 complements:
 - CLAIM-789
 - CLAIM-1226

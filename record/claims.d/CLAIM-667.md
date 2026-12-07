@@ -88,6 +88,7 @@ summary: >-
 works:
 - luria-beyond-software
 - from-obstruction-to-reorganization
+- organizational-origins-of-misalignment
 ---
 <!-- inactive-ok-file: CLAIM-685 — filed from the exchange "Analyze technological civilization trap" (2026-11-13), Proposed -->
 <!-- inactive-ok-file: CASE-253 CLAIM-665 — filed from the same exchange, Proposed -->

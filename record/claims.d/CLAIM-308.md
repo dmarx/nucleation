@@ -93,6 +93,7 @@ date: '2026-10-15'
 line: nucleating-argument
 works:
 - from-obstruction-to-reorganization
+- organizational-origins-of-misalignment
 objects_to:
 - CLAIM-303
 grounds:

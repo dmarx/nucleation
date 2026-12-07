@@ -62,6 +62,8 @@ tags:
 date: '2026-11-16'
 line:
 - distributed-agency
+works:
+- organizational-origins-of-misalignment
 complements:
 - CLAIM-710
 - CLAIM-711

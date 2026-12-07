@@ -34,6 +34,8 @@ tags:
 date: '2026-10-31'
 line:
 - distributed-agency
+works:
+- organizational-origins-of-misalignment
 undercuts:
 - ARG-042
 complements:

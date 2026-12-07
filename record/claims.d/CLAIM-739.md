@@ -87,6 +87,7 @@ summary: >-
 works:
 - governance-of-possibility
 - governance-of-becoming
+- organizational-origins-of-misalignment
 ---
 <!-- inactive-ok-file: CLAIM-624 CLAIM-682 TERM-083 CASE-229 — Proposed; the record's nearest entries, cited with their standing -->
 

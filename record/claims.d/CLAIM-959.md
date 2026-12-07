@@ -34,6 +34,7 @@ line:
 - dependence-and-domination
 works:
 - governance-of-becoming
+- organizational-origins-of-misalignment
 grounds:
 - CASE-256
 objects_to:

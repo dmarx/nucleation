@@ -37,6 +37,7 @@ line:
 works:
 - cost-structure-of-possibility
 - from-obstruction-to-reorganization
+- organizational-origins-of-misalignment
 grounds:
 - CASE-154
 complements:

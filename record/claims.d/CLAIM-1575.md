@@ -46,6 +46,8 @@ line:
 - learning-and-inquiry
 - readiness
 - formal-apparatus
+works:
+- organizational-origins-of-misalignment
 rests_on:
 - CLAIM-1042
 bears_on:

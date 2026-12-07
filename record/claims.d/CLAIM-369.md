@@ -59,6 +59,8 @@ date: '2026-10-18'
 line:
 - formal-apparatus
 - distributed-agency
+works:
+- organizational-origins-of-misalignment
 grounds:
 - CASE-118
 complements:

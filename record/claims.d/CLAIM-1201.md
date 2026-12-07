@@ -54,6 +54,7 @@ summary: >-
   the owner's call.
 works:
 - governance-of-possibility
+- organizational-origins-of-misalignment
 ---
 <!-- inactive-ok-file: CLAIM-1108 THEORY-859 TERM-162 — Proposed; filed or cited in this filing of 2026-11-22 -->
 

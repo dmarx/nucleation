@@ -37,6 +37,7 @@ line:
 - formal-apparatus
 works:
 - governance-of-becoming
+- organizational-origins-of-misalignment
 rests_on:
 - CLAIM-761
 - CLAIM-569

@@ -65,6 +65,7 @@ summary: >-
   exchange of 2026-11-22); adopting it is the owner's call.
 works:
 - governance-of-possibility
+- organizational-origins-of-misalignment
 ---
 <!-- inactive-ok-file: CLAIM-1201 CLAIM-785 — Proposed or Open; filed or cited in this filing of 2026-11-22 -->
 

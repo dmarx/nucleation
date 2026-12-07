@@ -30,6 +30,8 @@ date: '2026-12-02'
 line:
 - record-as-apparatus
 - distributed-agency
+works:
+- organizational-origins-of-misalignment
 complements:
 - CLAIM-1049
 - CLAIM-1001

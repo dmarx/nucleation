@@ -39,6 +39,7 @@ works:
 - governance-of-possibility
 - organization-of-will
 - self-as-recursive-ecology
+- organizational-origins-of-misalignment
 uses:
 - TERM-017
 summary: >-

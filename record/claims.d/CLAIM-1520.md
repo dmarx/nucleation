@@ -22,6 +22,8 @@ date: '2026-11-28'
 line:
 - learning-and-inquiry
 - distributed-agency
+works:
+- organizational-origins-of-misalignment
 answers:
 - QUESTION-555
 complements:

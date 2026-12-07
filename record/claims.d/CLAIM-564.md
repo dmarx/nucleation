@@ -56,6 +56,8 @@ date: '2026-11-05'
 line:
 - realizability
 - formal-apparatus
+works:
+- organizational-origins-of-misalignment
 grounds:
 - CASE-212
 complements:

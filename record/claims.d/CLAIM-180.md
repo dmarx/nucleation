@@ -70,6 +70,7 @@ date: '2026-10-11'
 line: nucleating-argument
 works:
 - from-obstruction-to-reorganization
+- organizational-origins-of-misalignment
 rests_on:
 - CLAIM-177
 - CLAIM-182

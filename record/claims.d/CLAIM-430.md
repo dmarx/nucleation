@@ -32,6 +32,7 @@ line:
 works:
 - organization-of-perspective
 - governance-of-becoming
+- organizational-origins-of-misalignment
 rests_on:
 - CLAIM-275
 uses:

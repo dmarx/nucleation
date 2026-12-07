@@ -60,6 +60,7 @@ line:
 - rightful-power
 works:
 - governance-of-becoming
+- organizational-origins-of-misalignment
 bears_on:
 - QUESTION-068
 - QUESTION-470

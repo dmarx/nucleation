@@ -52,6 +52,7 @@ line:
 - record-as-apparatus
 works:
 - governance-of-becoming
+- organizational-origins-of-misalignment
 bears_on:
 - QUESTION-519
 - QUESTION-034

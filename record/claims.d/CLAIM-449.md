@@ -35,6 +35,7 @@ line:
 - organizational-affect
 works:
 - governance-of-becoming
+- organizational-origins-of-misalignment
 uses:
 - TERM-060
 - TERM-076

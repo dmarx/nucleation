@@ -69,6 +69,7 @@ line:
 - rightful-power
 works:
 - governance-of-becoming
+- organizational-origins-of-misalignment
 complements:
 - CLAIM-722
 - CLAIM-727

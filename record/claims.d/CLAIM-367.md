@@ -71,6 +71,8 @@ date: '2026-10-18'
 line:
 - learned-structure
 - distributed-agency
+works:
+- organizational-origins-of-misalignment
 rests_on:
 - CLAIM-152
 - CLAIM-170

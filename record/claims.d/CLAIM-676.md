@@ -47,6 +47,7 @@ line:
 - flourishing-and-meaning
 works:
 - capability-restraint-relational-freedom
+- organizational-origins-of-misalignment
 complements:
 - CLAIM-675
 bears_on:

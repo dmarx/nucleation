@@ -30,6 +30,8 @@ date: '2026-11-23'
 line:
 - readiness
 - learning-and-inquiry
+works:
+- organizational-origins-of-misalignment
 rests_on:
 - CLAIM-470
 uses:

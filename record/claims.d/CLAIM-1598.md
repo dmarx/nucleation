@@ -34,6 +34,8 @@ date: '2026-12-02'
 line:
 - formal-apparatus
 - dependence-and-domination
+works:
+- organizational-origins-of-misalignment
 summary: >-
   A20 §6 of the exchange "Propose Executive Summaries" (ChatGPT,
   2026-11-30), its "Candidate formal CLAIM", separating the conditional

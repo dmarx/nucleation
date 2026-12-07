@@ -21,6 +21,8 @@ date: '2026-11-28'
 line:
 - distributed-agency
 - dependence-and-domination
+works:
+- organizational-origins-of-misalignment
 rests_on:
 - CLAIM-1530
 statement: >-

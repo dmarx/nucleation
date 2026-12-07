@@ -41,6 +41,7 @@ line:
 - distributed-agency
 works:
 - from-obstruction-to-reorganization
+- organizational-origins-of-misalignment
 answers:
 - QUESTION-241
 grounds:

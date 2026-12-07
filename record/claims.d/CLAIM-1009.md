@@ -26,6 +26,7 @@ line:
 - record-as-apparatus
 works:
 - governance-of-becoming
+- organizational-origins-of-misalignment
 uses:
 - TERM-092
 - TERM-095

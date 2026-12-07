@@ -31,6 +31,8 @@ date: '2026-11-26'
 line:
 - records-of-inquiry
 - nucleating-argument
+works:
+- organizational-origins-of-misalignment
 rests_on:
 - CLAIM-303
 - CLAIM-314

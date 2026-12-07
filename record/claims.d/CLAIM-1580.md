@@ -38,6 +38,8 @@ date: '2026-11-29'
 line:
 - learning-and-inquiry
 - readiness
+works:
+- organizational-origins-of-misalignment
 bears_on:
 - QUESTION-558
 rests_on:

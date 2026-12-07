@@ -29,6 +29,8 @@ date: '2026-12-02'
 line:
 - dependence-and-domination
 - rightful-power
+works:
+- organizational-origins-of-misalignment
 rests_on:
 - CLAIM-678
 - CLAIM-727
