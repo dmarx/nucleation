@@ -59,6 +59,7 @@ works:
 - hyperarticles
 - luria-beyond-software
 - from-obstruction-to-reorganization
+- atlas
 uses:
 - TERM-052
 summary: >-
