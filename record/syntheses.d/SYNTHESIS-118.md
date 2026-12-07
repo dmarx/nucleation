@@ -117,7 +117,7 @@ summary: >-
   (2026-11-30) integrates, in a section of its own, the line's in-force
   entries filed since and the Proposed entries argued with them.
 ---
-<!-- inactive-ok-file: CLAIM-1404 CLAIM-1408 CLAIM-1424 CLAIM-1417 CLAIM-1337 CLAIM-1277 CLAIM-1297 CLAIM-831 CLAIM-851 CLAIM-1520 CLAIM-1529 CLAIM-1543 CLAIM-1541 CLAIM-1523 CLAIM-1102 CLAIM-1134 TERM-157 CLAIM-1576 CLAIM-1577 CLAIM-1578 CLAIM-1579 CLAIM-1106 CLAIM-1574 CLAIM-1592 SYNTHESIS-122 SYNTHESIS-125 SYNTHESIS-128 CLAIM-1329 QUESTION-520 — Proposed, Superseded or Answered; components integrated in version 2's section "Since 2026-11-21", cited with their standing -->
+<!-- inactive-ok-file: CLAIM-1404 CLAIM-1408 CLAIM-1424 CLAIM-1417 CLAIM-1337 CLAIM-1277 CLAIM-1297 CLAIM-831 CLAIM-851 CLAIM-1529 CLAIM-1543 CLAIM-1541 CLAIM-1523 CLAIM-1102 CLAIM-1134 TERM-157 CLAIM-1576 CLAIM-1577 CLAIM-1578 CLAIM-1579 CLAIM-1106 CLAIM-1574 CLAIM-1592 SYNTHESIS-122 SYNTHESIS-125 SYNTHESIS-128 CLAIM-1329 QUESTION-520 — Proposed, Superseded or Answered; components integrated in version 2's section "Since 2026-11-21", cited with their standing -->
 <!-- inactive-ok-file: SYNTHESIS-109 SYNTHESIS-110 SYNTHESIS-111 SYNTHESIS-112 SYNTHESIS-113 SYNTHESIS-114 SYNTHESIS-115 SYNTHESIS-116 — Proposed; part accounts and a component of this account, cited with their standing -->
 <!-- inactive-ok-file: CLAIM-189 CLAIM-191 CLAIM-315 CLAIM-772 CLAIM-789 CLAIM-790 CLAIM-793 ARG-035 TERM-131 — Proposed or Open; the part accounts and components cited, with their standing -->
 <!-- inactive-ok-file: CLAIM-823 CLAIM-802 CLAIM-828 CLAIM-807 CLAIM-837 — Proposed; filed 2026-11-21 from the exchange "Rich Get Richer Power Laws" and cited in the note of that date -->

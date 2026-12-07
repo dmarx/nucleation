@@ -38,7 +38,7 @@ summary: >-
   The wording is the assistant's (Claude, in this session); adopting it is
   the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1520 CLAIM-1532 LIT-3327 — the unread source and the entries not in force that the expected account is read against -->
+<!-- inactive-ok-file: CLAIM-1532 LIT-3327 — the unread source and the entries not in force that the expected account is read against -->
 
 # THEORY-2384: Production and consumption produce each other
 

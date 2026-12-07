@@ -76,7 +76,7 @@ summary: >-
 ---
 <!-- inactive-ok-file: CLAIM-1489 — Proposed or new; cited in the note of 2026-11-28 on the exchange "Explain Questions Answer Game" -->
 <!-- inactive-ok-file: CLAIM-440 TERM-076 — Proposed; the claim whose debt this pays, the term it is stated in and the narrowing it keeps, cited as open -->
-<!-- inactive-ok-file: CLAIM-898 CLAIM-899 — new on 2026-11-22; the alternative, the procedure and its application filed with this claim for LEAD-041 -->
+<!-- inactive-ok-file: CLAIM-898 — new on 2026-11-22; the alternative, the procedure and its application filed with this claim for LEAD-041 -->
 
 # CLAIM-897: Evaluative-space channels are perspectives
 

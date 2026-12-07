@@ -34,7 +34,6 @@ summary: >-
   whether the measured (actual) and the dispositional readings agree,
   which bears on the counterfactual eraser ([THEORY-252](../theory.d/THEORY-252.md)).
 ---
-<!-- inactive-ok-file: CLAIM-899 — new on 2026-11-22; LEAD-041's argument, alternative, procedure and application, cited in the dated note -->
 <!-- inactive-ok-file: TERM-076 — the demonstrated claim and term filed with this batch -->
 <!-- inactive-ok-file: LIT-1469 — Unavailable, abstract only; DynAffect, named for its attractor-strength parameter -->
 <!-- inactive-ok-file: CLAIM-440 THEORY-252 — Proposed; the term and claim this asks about, and the dilemma it bears on, cited as open -->
@@ -232,4 +231,4 @@ count" asks for exists, but thinly, and only for an organization.
 
 ## Note of 2026-12-07: split
 
-Split under ADR-049, at the owner's word ("split 555 and 268, leave 550 open"), in the follow-up to the promotion review of 2026-12-07. The answered part is QUESTION-tmpwxciy, which refines this question and is Answered by CLAIM-899. What stays here is the part no entry in force answers.
+Split under [ADR-049](../decisions.d/ADR-049.md), at the owner's word ("split 555 and 268, leave 550 open"), in the follow-up to the promotion review of 2026-12-07. The answered part is [QUESTION-tmpwxciy](QUESTION-tmpwxciy.md), which refines this question and is Answered by [CLAIM-899](../claims.d/CLAIM-899.md). What stays here is the part no entry in force answers.

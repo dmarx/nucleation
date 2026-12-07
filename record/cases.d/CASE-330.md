@@ -69,7 +69,7 @@ summary: >-
   noise. The wording is the assistant's (Claude, in this session);
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-897 CLAIM-899 CLAIM-898 — new on 2026-11-22; the argument, the procedure and the alternative reading filed with this case for LEAD-041 -->
+<!-- inactive-ok-file: CLAIM-897 CLAIM-898 — new on 2026-11-22; the argument, the procedure and the alternative reading filed with this case for LEAD-041 -->
 
 # CASE-330: Fed rate decisions as two perspectives
 

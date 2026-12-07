@@ -40,7 +40,6 @@ summary: >-
 ---
 <!-- inactive-ok-file: CLAIM-1529 — Proposed; the compositional reading the manuscript draft adopts, cited in the note of 2026-12-02 -->
 
-<!-- inactive-ok-file: CLAIM-1520 — filed from the same exchange, Proposed, Open or Deferred -->
 <!-- inactive-ok-file: CLAIM-1073 CLAIM-1165 — Proposed, Deferred or Skimmed; the held entries it names -->
 
 # QUESTION-555: Is the production–consumption relation a manifestation of the question–answer game, a member of a wider family of reciprocal specification–realization processes, or related to it only by composition?
@@ -104,4 +103,4 @@ this session). No status change.
 
 ## Note of 2026-12-07: split
 
-Split under ADR-049, at the owner's word ("split 555 and 268, leave 550 open"), in the follow-up to the promotion review of 2026-12-07. The answered part is QUESTION-tmp2yvyr, which refines this question and is Answered by CLAIM-1520. What stays here is the part no entry in force answers.
+Split under [ADR-049](../decisions.d/ADR-049.md), at the owner's word ("split 555 and 268, leave 550 open"), in the follow-up to the promotion review of 2026-12-07. The answered part is [QUESTION-tmp2yvyr](QUESTION-tmp2yvyr.md), which refines this question and is Answered by [CLAIM-1520](../claims.d/CLAIM-1520.md). What stays here is the part no entry in force answers.
