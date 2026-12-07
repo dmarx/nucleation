@@ -31,6 +31,10 @@
 {%- set G = {} -%}
 {%- for p in S.list -%}
   {%- set ds = docs(p, **{field: L}) -%}
+  {#- A work's page lists only entries not retired: a Superseded entry's
+      successor carries the work, and a Rejected one is no longer argued.
+      A line's page keeps them. -#}
+  {%- if not is_line -%}{%- set ds = ds | rejectattr("status", "in", RETIRED) | list -%}{%- endif -%}
   {%- set _ = G.update({p: ds}) -%}
   {%- set M.all = M.all + ds -%}
 {%- endfor -%}
@@ -103,14 +107,14 @@ None yet. A work's summary is an EXEC that carries `works: [{{ L }}]`.
 {% endif %}
 ## Members
 
-| scheme | in force | Proposed | retired | other | total |
-|---|---|---|---|---|---|
+| scheme | in force | Proposed |{{ " retired |" if is_line else "" }} other | total |
+|---|---|---|{{ "---|" if is_line else "" }}---|---|
 {% for p in S.list %}
 {% set ds = G[p] %}
 {% if ds %}
 {% set k = namespace(f=0, p=0, r=0, o=0) %}
 {% for d in ds %}{% if d.status == IN_FORCE.get(p) %}{% set k.f = k.f + 1 %}{% elif d.status == "Proposed" %}{% set k.p = k.p + 1 %}{% elif d.status in RETIRED %}{% set k.r = k.r + 1 %}{% else %}{% set k.o = k.o + 1 %}{% endif %}{% endfor %}
-| {{ p }} | {{ k.f }} | {{ k.p }} | {{ k.r }} | {{ k.o }} | {{ ds | length }} |
+| {{ p }} | {{ k.f }} | {{ k.p }} |{{ " " ~ k.r ~ " |" if is_line else "" }} {{ k.o }} | {{ ds | length }} |
 {% endif %}
 {% endfor %}
 
