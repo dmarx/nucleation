@@ -43,7 +43,6 @@ summary: >-
   and not a claim that every female is a woman in its sense.
 ---
 <!-- inactive-ok-file: THEORY-575 THEORY-648 — Proposed; a sibling account filed in the same batch, named in Connections and not leaned on -->
-<!-- inactive-ok-file: LIT-491 — Unavailable, no lawful full text; Ásta's Categories We Live By, named as the rival account of the same categories, not leaned on -->
 
 # THEORY-667: Gender and race are hierarchical positions
 

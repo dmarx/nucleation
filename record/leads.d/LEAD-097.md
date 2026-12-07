@@ -35,7 +35,7 @@ advances:
 summary: >-
   Named in [CLAIM-614](../claims.d/CLAIM-614.md). Filed by the backlog audit of 2026-11-19.
 ---
-<!-- inactive-ok-file: CLAIM-614 LIT-2532 — Proposed, Unfetched; cited in the backlog audit of 2026-11-19 -->
+<!-- inactive-ok-file: CLAIM-614 — Proposed, Unfetched; cited in the backlog audit of 2026-11-19 -->
 
 # LEAD-097: State the wrong of reproducing projections apart from the harm, and read the gaslighting review proposed as a boundary test
 

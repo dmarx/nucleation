@@ -104,7 +104,6 @@ summary: >-
   is the assistant's (Claude, in this session); adopting it is the
   owner's call.
 ---
-<!-- inactive-ok-file: LIT-2132 — Proposed, Skimmed or new; entries cited as open -->
 
 # CLAIM-597: Independent of founders, never of feeders
 

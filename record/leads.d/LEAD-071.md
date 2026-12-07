@@ -25,7 +25,7 @@ summary: >-
   audit of 2026-11-19.
 ---
 <!-- inactive-ok-file: THEORY-2219 CASE-248 — Proposed; the reading of Ivern and Carbonell, 2026-11-22, and the case it bears on -->
-<!-- inactive-ok-file: CLAIM-653 LIT-2370 LIT-2374 LIT-2381 LIT-2452 LIT-2469 — Deferred, Proposed, Unfetched; cited in the backlog audit of 2026-11-19 -->
+<!-- inactive-ok-file: CLAIM-653 — Deferred, Proposed, Unfetched; cited in the backlog audit of 2026-11-19 -->
 
 # LEAD-071: Read the inputs to the loot-box study
 

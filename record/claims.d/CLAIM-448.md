@@ -102,7 +102,6 @@ bears_on:
 <!-- inactive-ok-file: THEORY-916 — Proposed; cited in the note of 2026-11-07 -->
 <!-- ref::uses-file: TERM-064 — the "legibility regime" that selects which contests are admitted or recorded, and "Raising the legibility of a marginalized perspective", are TERM-064's legibility -->
 <!-- ref::uses-file: TERM-078 — "even a persistent potential", the acyclic record that selective contestation can produce, is TERM-078's persistent potential -->
-<!-- inactive-ok-file: LIT-3349 — Proposed or Deferred; filed, registered or cited in the filing of 2026-11-28 from the exchange "Hyper Palatable Foods Explained" -->
 
 # CLAIM-448: An acyclic record can be legibility's artifact
 

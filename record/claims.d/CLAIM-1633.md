@@ -62,7 +62,6 @@ summary: >-
   owner's call.
 ---
 <!-- inactive-ok-file: CLAIM-1088 — Proposed; the claim this corroborates and its live objection, cited with their standing -->
-<!-- inactive-ok-file: LIT-1638 — Unfetched; cited for what it is standardly cited for -->
 
 # CLAIM-1633: Fast relaxation keeps a moving relation within M/a; bifurcation makes slow modes
 

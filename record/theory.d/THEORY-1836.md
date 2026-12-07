@@ -46,7 +46,6 @@ summary: >-
   objective standard.
 ---
 <!-- inactive-ok-file: CLAIM-680 CLAIM-683 ARG-106 — filed from the exchange's Convivial Modernity programme, Proposed -->
-<!-- inactive-ok-file: NOTE-1933 — filed from the exchange "Analyze technological civilization trap" or its readings of 2026-11-13, Skimmed -->
 
 # THEORY-1836: Meaning is loving worthy objects actively
 

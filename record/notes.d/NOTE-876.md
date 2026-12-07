@@ -59,7 +59,6 @@ summary: >-
   evidence "is not a strong part of the evidence base".
 ---
 <!-- inactive-ok-file: CLAIM-298 — Proposed; open claims and accounts cited as open, nothing here rests on their being settled -->
-<!-- inactive-ok-file: LIT-1078 — Unavailable; held without a reading, cited as such -->
 
 # NOTE-876: Harris et al. — Failures to replicate a key result of selective accessibility
 

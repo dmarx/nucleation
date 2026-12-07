@@ -62,7 +62,7 @@ summary: >-
   is the assistant's (Claude, in this session); adopting it is the
   owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1484 CLAIM-1496 CASE-433 CLAIM-1430 LIT-3323 LIT-3322 SYNTHESIS-133 — Proposed, Deferred, Open or new; filed or cited in the filing of 2026-11-28 -->
+<!-- inactive-ok-file: CLAIM-1484 CLAIM-1496 CASE-433 CLAIM-1430 SYNTHESIS-133 — Proposed, Deferred, Open or new; filed or cited in the filing of 2026-11-28 -->
 
 # CLAIM-1570: Food and feed capture precedence alike
 

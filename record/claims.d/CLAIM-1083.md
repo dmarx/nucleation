@@ -62,7 +62,7 @@ bears_on:
 corroborates:
 - CLAIM-164
 ---
-<!-- inactive-ok-file: THEORY-2306 LIT-3195 NOTE-2414 — new, Unfetched and new; the directed construction read for this bound, the report it stands in for, and its reading, filed by the lead run of 2026-11-23 -->
+<!-- inactive-ok-file: THEORY-2306 — new, Unfetched and new; the directed construction read for this bound, the report it stands in for, and its reading, filed by the lead run of 2026-11-23 -->
 
 # CLAIM-1083: Kept levels are definite above the residual
 

@@ -48,7 +48,6 @@ reported_in:
 ---
 <!-- inactive-ok-file: CLAIM-486 — Proposed; the necessity half split from CLAIM-061, cited for the half this case documents -->
 <!-- inactive-ok-file: CLAIM-115 — Superseded by CLAIM-220; cited as it stood, not as what the record now holds -->
-<!-- inactive-ok-file: LIT-791 — Unavailable; Nida, unread here, cited through Marlowe's transcription and Munday, and not leaned on beyond the quoted page -->
 
 # CASE-056: Phillips's "hearty handshake" for "holy kiss"
 

@@ -68,8 +68,6 @@ summary: >-
 bears_on:
 - QUESTION-072
 ---
-<!-- inactive-ok-file: LIT-1004 — Unavailable; read only through the author's précis, filed with that skim on 2026-10-14 -->
-<!-- inactive-ok-file: NOTE-832 — Skimmed; the reading of the précis this account rests on -->
 
 # THEORY-317: Epistemic injustice wrongs one as a knower
 

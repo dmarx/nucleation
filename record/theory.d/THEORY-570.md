@@ -38,7 +38,6 @@ summary: >-
   reverse causal order to Damasio's, with no evidence offered.
 ---
 <!-- inactive-ok-file: THEORY-045 THEORY-056 THEORY-055 THEORY-057 THEORY-043 — Proposed; the rival account of feeling and neighbouring accounts of emotion, regulation and the society of mind, set beside this one, not leaned on -->
-<!-- inactive-ok-file: LIT-429 — Unavailable; The Society of Mind, which the draft extends, named and not leaned on -->
 
 # THEORY-570: Emotions are resource selections, like thinking
 

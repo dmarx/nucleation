@@ -61,9 +61,6 @@ summary: >-
   the owner's U16 at work; the arms and the stage trace are A's, and
   adopting them is the owner's call. Not run.
 ---
-<!-- inactive-ok-file: LIT-2272 — Deferred; registered from the same exchange, not read -->
-<!-- inactive-ok-file: LIT-2497 — Deferred; registered from the same exchange, not read -->
-<!-- inactive-ok-file: LIT-1399 — Unavailable; cited for what each holds, not as settled -->
 <!-- inactive-ok-file: THEORY-1735 THEORY-1747 THEORY-1790 — filed from the exchange "luria experiment design", Proposed or Deferred; cited as filed alongside this entry -->
 
 # CASE-252: Evidence integration on HiddenBench

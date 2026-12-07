@@ -44,7 +44,6 @@ summary: >-
   the spiked covariance model ([ARG-135](../arguments.d/ARG-135.md)). Proposed until §3.1 and the
   theorems behind it are confirmed.
 ---
-<!-- inactive-ok-file: NOTE-2246 — Skimmed; the reading this account is filed from -->
 <!-- inactive-ok-file: ARG-135 — Proposed; the entries that use this reading, and the argument of 2026-11-21 -->
 
 # THEORY-2152: Low-rank signal outlies above a fourth-root bar

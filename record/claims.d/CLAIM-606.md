@@ -115,10 +115,9 @@ summary: >-
   and by whether an outflow is measured. The wording is the assistant's
   (Claude, in this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: LIT-2969 THEORY-2206 — Unfetched or new; Kosterlitz and Thouless and the lecture read in their place, 2026-11-22 -->
+<!-- inactive-ok-file: THEORY-2206 — Unfetched or new; Kosterlitz and Thouless and the lecture read in their place, 2026-11-22 -->
 <!-- inactive-ok-file: THEORY-2010 THEORY-2022 THEORY-2032 THEORY-2040 — Proposed; cited in this filing of 2026-11-19 -->
 <!-- inactive-ok-file: THEORY-2051 — Proposed; cited in this filing of 2026-11-19 -->
-<!-- inactive-ok-file: LIT-2787 — Unfetched; cited in this filing of 2026-11-19 -->
 <!-- inactive-ok-file: THEORY-1507 THEORY-1548 THEORY-1555 — Proposed; the readings that hold this claim back, cited as open -->
 <!-- inactive-ok-file: CLAIM-157 — Proposed; claims, a term and readings this one rests on or extends, cited as open -->
 
@@ -209,7 +208,7 @@ annihilate, and whether they do is a fact about the theory, not about topology. 
 Proposed, so the topological route still holds the claim. No status changes.
 
 ## Note of 2026-11-15: the charge carries the kind, and two vortex readings
-<!-- inactive-ok-file: CLAIM-694 CASE-266 THEORY-1869 THEORY-1868 NOTE-1950 NOTE-1951 LIT-2613 LIT-2611 — Proposed, Skimmed, Unavailable or new; the entries filed from the exchange of 2026-11-15, cited in its note -->
+<!-- inactive-ok-file: CLAIM-694 CASE-266 THEORY-1869 THEORY-1868 — Proposed, Skimmed, Unavailable or new; the entries filed from the exchange of 2026-11-15, cited in its note -->
 
 From the exchange "Explain String Theory" (2026-11-15, A3–A5), filed with Czubak & Jerrard ([NOTE-1950](../notes.d/NOTE-1950.md)) and Van Gorder ([NOTE-1951](../notes.d/NOTE-1951.md)), each read as a stand-in for a work not reached (Nielsen & Olesen 1973, [LIT-2613](../literature.d/LIT-2613.md); Hasimoto 1972, [LIT-2611](../literature.d/LIT-2611.md)).
 

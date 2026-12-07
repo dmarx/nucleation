@@ -20,7 +20,6 @@ bears_on:
 summary: >-
   Christensen (2025), [LIT-3283](../literature.d/LIT-3283.md), read in [NOTE-2424](../notes.d/NOTE-2424.md), a stand-in for the unfetched [LIT-3316](../literature.d/LIT-3316.md). Proposed: the account is reported second-hand, and its promote_when asks for the editorial itself.
 ---
-<!-- inactive-ok-file: LIT-3316 — new or Unfetched; the stand-in, its reading, and the editorial -->
 
 # THEORY-2327: Feedback-optimized confirmation may fuel delusions; test it
 

@@ -27,7 +27,6 @@ summary: >-
   stance its predecessor essay states ([THEORY-1858](THEORY-1858.md)).
 ---
 <!-- inactive-ok-file: THEORY-1858 — Proposed; cited with its standing -->
-<!-- inactive-ok-file: NOTE-1948 — Skimmed; the publisher's excerpt -->
 
 # THEORY-1846: Cybernetic totalism erodes individuality
 

@@ -36,7 +36,7 @@ summary: >-
   autonomy, intention and sovereignty. The wording is A's; adopting it is
   the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1779 LIT-3529 — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- inactive-ok-file: CLAIM-1779 — Proposed, Rejected or new; entries this filing cites as open -->
 
 # CLAIM-1798: Vulnerability to attentional capture is a relation between a regulatory organization and an environment able to recruit it, not a uniform trait
 

@@ -41,7 +41,7 @@ summary: >-
   (the owner, 2026-12-02). The wording is the assistant's (Claude, in this
   session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: LIT-3382 CLAIM-1393 — Deferred or Proposed; the unread source and the entries the expected account is read against -->
+<!-- inactive-ok-file: CLAIM-1393 — Deferred or Proposed; the unread source and the entries the expected account is read against -->
 
 # THEORY-2411: Debate between two systems before a human judge can let a bounded judge supervise questions beyond it
 

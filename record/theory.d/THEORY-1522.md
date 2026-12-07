@@ -69,7 +69,6 @@ corroborates:
 - CLAIM-675
 ---
 <!-- inactive-ok-file: THEORY-1551 — Proposed; the wide form of this reading, split off by the status review of 2026-11-06 -->
-<!-- inactive-ok-file: LIT-2225 — Unavailable; the unread original whose reading this states -->
 
 # THEORY-1522: Train skills before AI, inject AI failures
 

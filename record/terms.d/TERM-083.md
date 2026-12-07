@@ -64,8 +64,6 @@ draws_on:
 - THEORY-554
 - THEORY-699
 ---
-<!-- inactive-ok-file: NOTE-1799 — Skimmed; the reading filed from the same exchange -->
-<!-- inactive-ok-file: NOTE-1733 — Skimmed; the reading filed from the same exchange -->
 <!-- inactive-ok-file: THEORY-449 THEORY-554 THEORY-699 — Proposed; the decision this entry's history note of 2026-11-12 applies, and readings it now draws on -->
 
 # TERM-083: moral standing

@@ -66,7 +66,6 @@ reported_in:
 bears_on:
 - QUESTION-264
 ---
-<!-- inactive-ok-file: LIT-715 — Unavailable; works sought and not reached, cited as unread -->
 
 # CASE-138: Challenger to Columbia
 

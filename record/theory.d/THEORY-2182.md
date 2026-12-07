@@ -33,8 +33,6 @@ summary: >-
   record's second-hand access to Kesten's matrix theorem. Proposed until
   the reading is confirmed.
 ---
-<!-- inactive-ok-file: NOTE-2273 — Skimmed; the reading this THEORY records -->
-<!-- inactive-ok-file: LIT-3005 — Unfetched; the original this reading stands in for -->
 
 # THEORY-2182: Matrix random recursions have power-law tails
 

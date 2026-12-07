@@ -129,7 +129,6 @@ Bačić and colleagues ([THEORY-2247](../theory.d/THEORY-2247.md); [NOTE-2338](.
 Manik, Timme and Witthaut ([THEORY-2248](../theory.d/THEORY-2248.md); [NOTE-2339](../notes.d/NOTE-2339.md); [LIT-2267](../literature.d/LIT-2267.md)) give the graph case of the Bačić reading above. They split phase locking as this claim splits coherence: a linear local condition (flow conservation at each node) whose solutions differ by cycle flows, and a global condition, "the phase differences over every simple cycle ... must add up to an integer multiple of 2π". Their rings with four or fewer nodes have one stable locked state, which corroborates [CLAIM-935](CLAIM-935.md)'s threshold. Their "geometric frustration" (Definition 8: conserved flows exist, consistent phases do not) has no offsets on the couplings and is a third sense beside this claim's monodromy and [TERM-060](../terms.d/TERM-060.md)'s; it is not this claim's obstruction. No status change.
 
 ## Note of 2026-11-22: Battiston and colleagues, skimmed
-<!-- inactive-ok-file: NOTE-2348 — Skimmed; filed by LEAD-023 -->
 
 Background from Battiston and colleagues' review ([NOTE-2348](../notes.d/NOTE-2348.md), skimmed; [LIT-2239](../literature.d/LIT-2239.md)). Its higher-order counterpart of this claim's frustrated energy is the simplicial Sakaguchi–Kuramoto model, where "Frustration may also be introduced ... by adding phase lags"; and in the topological Kuramoto model synchronization lives on the harmonic modes localized on the complex's holes. Nothing in it tests this claim; no status change.
 

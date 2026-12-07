@@ -59,8 +59,6 @@ corroborates:
 <!-- inactive-ok-file: THEORY-414 — Proposed; the rival account, named as one end of the rivalry -->
 <!-- inactive-ok-file: QUESTION-007 — Deferred; named to say why no answers edge is filed -->
 <!-- inactive-ok-file: THEORY-043 THEORY-057 — Proposed; accounts that use this paper in their bodies, named and not leaned on -->
-<!-- inactive-ok-file: LIT-485 — Unavailable, no lawful full text; Searle's 1995 book, which this paper restates; nothing here is taken from the book itself -->
-<!-- inactive-ok-file: LIT-490 — Unavailable, no lawful full text; Searle's 1990 paper, cited by this paper for collective intentionality and not read -->
 
 # THEORY-625: Institutions are accepted status functions
 

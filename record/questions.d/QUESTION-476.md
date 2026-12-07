@@ -141,7 +141,7 @@ accountability and repair while setting blame aside, and whether it keeps
 the upstream provenance blame supplies is a part of that question.
 
 ## Note of 2026-11-17: Shoemaker's corporate model, read: one kind of blame withheld, another kept
-<!-- inactive-ok-file: NOTE-2048 THEORY-1974 LIT-2777 — Skimmed, new or Unavailable; the reading filed on 2026-11-18 and the unread paper it stands in for -->
+<!-- inactive-ok-file: THEORY-1974 — Skimmed, new or Unavailable; the reading filed on 2026-11-18 and the unread paper it stands in for -->
 
 Shoemaker 2019, read in part ([NOTE-2048](../notes.d/NOTE-2048.md), [THEORY-1974](../theory.d/THEORY-1974.md)), standing in for Shoemaker 2011 ([LIT-2777](../literature.d/LIT-2777.md)). The THEORY now carries `bears_on` this question.
 
@@ -161,7 +161,6 @@ No status changes.
 
 ## Note of 2026-11-18: blameless culture read, and two claims filed in answer
 <!-- inactive-ok-file: THEORY-2000 THEORY-1998 THEORY-1997 CLAIM-750 CASE-293 ARG-118 — new; the readings and the entries filed on 2026-11-18 -->
-<!-- inactive-ok-file: LIT-2785 LIT-2780 LIT-2781 — Unfetched or Unavailable; the three candidate sources not read -->
 
 On 2026-11-18 the owner asked the lead to "consider how blameless culture in modern engineering could be an interesting case for analysis here" and, on its proposals, "all of the above please". Of the candidate sources this question named, the SRE chapter was read ([THEORY-2000](../theory.d/THEORY-2000.md)); Allspaw's post is Unfetched behind a bot check ([LIT-2785](../literature.d/LIT-2785.md)); Dekker's *Just Culture* is Unavailable ([LIT-2781](../literature.d/LIT-2781.md)), with Dekker and Nyce (2013) read in its place ([THEORY-1997](../theory.d/THEORY-1997.md)). Cook's "How Complex Systems Fail" ([THEORY-1998](../theory.d/THEORY-1998.md)) and 49 U.S.C. § 1154 ([THEORY-1999](../theory.d/THEORY-1999.md)) were also read; Reason (1997) is Unavailable ([LIT-2780](../literature.d/LIT-2780.md)). Each reading now carries `bears_on` this question.
 

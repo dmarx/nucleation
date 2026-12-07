@@ -36,7 +36,6 @@ summary: >-
   2026-11-19.
 ---
 <!-- inactive-ok-file: CLAIM-003 — Proposed; cited in the backlog audit of 2026-11-19 -->
-<!-- inactive-ok-file: LIT-3091 — Unfetched; the work whose copy was refused, cited in the note of 2026-11-22 -->
 
 # LEAD-112: Find cases where access and experience come apart and each kind of evidence follows one of them: superblindsight, inconspicuous rivalry recorded intracranially, a marker accepted in advance
 

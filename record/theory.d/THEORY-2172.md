@@ -41,7 +41,6 @@ summary: >-
   tail, [TERM-142](../terms.d/TERM-142.md)'s sense 1. Proposed until the reading is confirmed.
 ---
 <!-- inactive-ok-file: CLAIM-803 TERM-142 — Proposed; the claim this reading grounds and the term whose sense the dispute turns on -->
-<!-- inactive-ok-file: LIT-3041 — Deferred; the reply, registered and unread -->
 
 # THEORY-2172: Power-law degrees are rare in real networks
 

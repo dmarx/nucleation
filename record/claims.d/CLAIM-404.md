@@ -179,10 +179,8 @@ works:
 - from-obstruction-to-reorganization
 - organizational-origins-of-misalignment
 ---
-<!-- inactive-ok-file: LIT-2453 — Unfetched; filed from the same exchange -->
 <!-- inactive-ok-file: CASE-244 CLAIM-660 — Proposed; cited in the note of 2026-11-12 from the exchange of 2026-11-11 -->
 <!-- inactive-ok-file: THEORY-151 — Proposed; open claims and readings this claim rests on or cites, and it is Proposed with them -->
-<!-- inactive-ok-file: LIT-1324 LIT-1332 — Unavailable; Stigler and Entman, named as works the replies cited that no lawful copy reached -->
 <!-- inactive-ok-file: TERM-066 — Proposed; cited for the outside standard a verdict of capture would need, not used -->
 <!-- ref::uses-file: TERM-064 — stated in "legible"; the body uses the word in the sense that term defines -->
 <!-- ref::uses-file: TERM-100 — an organization "governed from outside" while its own procedures make every decision is a question of whose processes shape and keep its evidence and criteria, TERM-100's formation and maintenance provenance, not of who issues its decisions -->
@@ -514,7 +512,6 @@ choices, without dictating them; outlets' editorial-algorithm committees
 
 ## Note of 2026-11-15: a third route, through circumstances, from "Assess Depp Heard Abuse"
 
-<!-- inactive-ok-file: LIT-1339 — Unavailable; Thomas on reflexive control, unread -->
 
 At U6 of the exchange "Assess Depp Heard Abuse"
 (https://chatgpt.com/share/6afa2a8d-2598-83ea-8d1a-d9ceb992a99c), after A9

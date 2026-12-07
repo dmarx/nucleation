@@ -74,7 +74,6 @@ summary: >-
   it.
 ---
 <!-- inactive-ok-file: THEORY-1243 — Proposed; filed beside this reading by the twenty-fourth status review: the inference the authors draw for nature -->
-<!-- inactive-ok-file: LIT-1605 — Open or Deferred; the question this bears on, and an unread model of host control set beside it -->
 # THEORY-1050: Dependence-first bias rests on one mapping
 
 ## Source

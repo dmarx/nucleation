@@ -55,7 +55,6 @@ summary: >-
   Systemic Normativity"); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: LIT-3196 LIT-3203 LIT-3252 — Proposed, Deferred or Rejected; filed or cited in the filing of the exchange 'Memes, Contracts, and Systemic Normativity', whatever their standing -->
 
 # CLAIM-1220: Unity of activity is not unity of authority
 

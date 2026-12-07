@@ -84,7 +84,7 @@ summary: >-
   admitted as an independent hypothesis under [ADR-075](../decisions.d/ADR-075.md).
 ---
 <!-- inactive-ok-file: CLAIM-624 CLAIM-616 — Proposed or Superseded; cited in dated notes carried over from CLAIM-545 -->
-<!-- inactive-ok-file: LIT-1614 TERM-086 THEORY-040 — Unavailable or Proposed; cited from the exchange "Assess SDT Coverage" as open, a work registered unread among them -->
+<!-- inactive-ok-file: TERM-086 THEORY-040 — Unavailable or Proposed; cited from the exchange "Assess SDT Coverage" as open, a work registered unread among them -->
 
 # SYNTHESIS-007: Free will is governing one's own governability
 

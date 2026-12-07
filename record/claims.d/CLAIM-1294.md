@@ -42,7 +42,7 @@ summary: >-
   Systemic Normativity"); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: ARG-259 CLAIM-1266 CLAIM-1274 LIT-3255 THEORY-841 — Proposed, Deferred or Rejected; filed or cited in the filing of the exchange 'Memes, Contracts, and Systemic Normativity', whatever their standing -->
+<!-- inactive-ok-file: ARG-259 CLAIM-1266 CLAIM-1274 THEORY-841 — Proposed, Deferred or Rejected; filed or cited in the filing of the exchange 'Memes, Contracts, and Systemic Normativity', whatever their standing -->
 
 # CLAIM-1294: Preservationism mistakes endurance for adequacy
 

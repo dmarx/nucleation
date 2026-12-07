@@ -46,8 +46,6 @@ summary: >-
   comparative plausibility, not evidence.
 ---
 <!-- inactive-ok-file: THEORY-043 THEORY-095 THEORY-638 — Proposed; named as related or rival accounts in Connections and prose, not leaned on as settled -->
-<!-- inactive-ok-file: LIT-396 — Unavailable; the original is closed, and this account rests on the reprint excerpt read in NOTE-335, which quotes the hypothesis verbatim -->
-<!-- inactive-ok-file: NOTE-335 — Skimmed; the excerpt this account rests on, and it says so -->
 
 # THEORY-436: Pain is a functional state, not a brain state
 

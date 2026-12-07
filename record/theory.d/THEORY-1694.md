@@ -32,7 +32,6 @@ summary: >-
   with a closing assessment of how far human evidence supports the
   preclinical picture.
 ---
-<!-- inactive-ok-file: NOTE-1767 — Skimmed; the reading filed from the same exchange -->
 
 # THEORY-1694: Metabolite–brain evidence is mostly preclinical
 

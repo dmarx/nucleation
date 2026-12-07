@@ -143,7 +143,6 @@ summary: >-
   §4.3's of 2026-10-13 and did not file it. It does not say what must be
   transmitted, or settle branching successors.
 ---
-<!-- inactive-ok-file: LIT-1381 — Deferred; works registered unread, or entries set aside, cited as such -->
 <!-- inactive-ok-file: CLAIM-417 — Proposed; claims, questions, terms and readings cited as open, nothing here rests on their being settled -->
 <!-- inactive-ok-file: THEORY-418 — Proposed; cited in the note of 2026-10-21, nothing here rests on them -->
 <!-- ref::uses-file: TERM-084 — persistence "by causal transmission of the organization that produces it", as against being merely "any causal descendant" ("Causal descent ⇏ Perspectival inheritance"), is stated against TERM-084's causal descent -->

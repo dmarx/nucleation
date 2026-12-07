@@ -37,7 +37,6 @@ summary: >-
   (the owner, 2026-12-02). The wording is the assistant's (Claude, in
   this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: LIT-3613 — Deferred; the unread source of the expected account -->
 
 # THEORY-2514: A pretrained language model can be retrofitted with dynamic, input-dependent tokenization, shortening its sequences at little cost in performance
 

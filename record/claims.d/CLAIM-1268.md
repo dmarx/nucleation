@@ -67,7 +67,6 @@ summary: >-
   adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: LIT-3261 — Proposed or Deferred; the owner's thesis, the held neighbours and Penney, unread -->
 
 # CLAIM-1268: Monitoring can produce the conformity it records
 
@@ -119,7 +118,7 @@ closing pass.
 
 ## Note of 2026-11-26: the exchange "Alignment consequences brainstorm" (ChatGPT, U4–A6)
 
-<!-- inactive-ok-file: CLAIM-1398 LIT-3268 — filed from the exchange of 2026-11-26, Proposed or Deferred -->
+<!-- inactive-ok-file: CLAIM-1398 — filed from the exchange of 2026-11-26, Proposed or Deferred -->
 
 A6 §2 gives this claim's mechanism for the attention economy, at the
 owner's U4 ([CLAIM-1398](CLAIM-1398.md)): "The attention economy goes beyond ordinary

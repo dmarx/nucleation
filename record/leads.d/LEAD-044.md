@@ -22,7 +22,7 @@ advances:
 summary: >-
   Named in [CLAIM-562](../claims.d/CLAIM-562.md). Filed by the backlog audit of 2026-11-19.
 ---
-<!-- inactive-ok-file: CASE-406 CLAIM-1160 CLAIM-1107 CLAIM-1063 LIT-3186 — new; filed by the lead run of 2026-11-23 -->
+<!-- inactive-ok-file: CASE-406 CLAIM-1160 CLAIM-1107 CLAIM-1063 — new; filed by the lead run of 2026-11-23 -->
 
 # LEAD-044: Compare equal-budget interventions at different locations in an organization's constraint structure
 

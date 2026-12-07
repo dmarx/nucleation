@@ -72,7 +72,6 @@ bounds:
 - CLAIM-485
 ---
 <!-- inactive-ok-file: CLAIM-285 THEORY-071 — Proposed; the bearing of this account on them is stated, nothing here rests on them -->
-<!-- inactive-ok-file: LIT-1031 — Unavailable; Benthall and Salge, named as the neighbouring enactive argument about legal responsibility, not leaned on -->
 
 # THEORY-219: Agency needs a standpoint that revises standards
 

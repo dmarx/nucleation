@@ -40,7 +40,6 @@ summary: >-
   evolution by assertion; no data. It is a claim about what ascription
   requires, not about what is in heads.
 ---
-<!-- inactive-ok-file: LIT-393 — Unavailable; named as where Dennett continues the argument, not leaned on -->
 <!-- inactive-ok-file: THEORY-043 THEORY-092 — Proposed; accounts that draw on the same papers, named in Connections, not leaned on -->
 
 # THEORY-596: Believers are rational-system idealisations

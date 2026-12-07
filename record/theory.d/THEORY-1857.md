@@ -28,8 +28,6 @@ summary: >-
   [NOTE-1930](../notes.d/NOTE-1930.md). Mirror; moral deskilling; practical wisdom. It
   corroborates [CLAIM-675](../claims.d/CLAIM-675.md)'s premise, second-hand.
 ---
-<!-- inactive-ok-file: LIT-2591 — filed from the exchange "Analyze technological civilization trap" or its readings of 2026-11-13, Unavailable -->
-<!-- inactive-ok-file: LIT-2599 — filed from the exchange "Analyze technological civilization trap" or its readings of 2026-11-13, Unfetched -->
 
 # THEORY-1857: Algorithmic reliance deskills moral reasoning
 

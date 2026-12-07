@@ -45,7 +45,6 @@ summary: >-
   against IIT's single Self is a bracket, and the closing remarks on
   experience are labelled speculation.
 ---
-<!-- inactive-ok-file: NOTE-1772 — Skimmed; the reading filed from the same exchange -->
 <!-- inactive-ok-file: THEORY-418 — Proposed; a neighbouring account, named for contrast -->
 <!-- inactive-ok-file: THEORY-043 THEORY-071 THEORY-232 — Proposed; accounts of agency named as rival or neighbouring, not leaned on -->
 <!-- inactive-ok-file: QUESTION-009 — Deferred; the question this account partly answers -->

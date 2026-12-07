@@ -40,7 +40,6 @@ summary: >-
   THEORY holds that general claim.
 ---
 <!-- inactive-ok-file: THEORY-2238 — Proposed; the Nafaanra reading filed by LEAD-056 -->
-<!-- inactive-ok-file: LIT-3106 — Unfetched; the Nafaanra paper, not reached -->
 
 # THEORY-791: Colour naming lies near the IB bound
 

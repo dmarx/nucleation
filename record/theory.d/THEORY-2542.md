@@ -37,7 +37,6 @@ summary: >-
   assistant's (Claude, in this session); adopting it is the owner's
   call.
 ---
-<!-- inactive-ok-file: LIT-3598 — Deferred or Proposed; the unread source and the entries the expected account is read against -->
 
 # THEORY-2542: A quantizer minimizing mean squared error puts each level at the centroid of its cell and each boundary midway between levels, so its levels follow the input distribution
 

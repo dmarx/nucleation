@@ -111,7 +111,6 @@ summary: >-
 ---
 <!-- inactive-ok-file: ARG-059 ARG-062 CLAIM-024 CLAIM-156 CLAIM-169 CLAIM-262 CLAIM-336 CLAIM-440 CLAIM-441 CLAIM-442 CLAIM-447 CLAIM-465 CLAIM-487 CLAIM-527 CLAIM-544 CLAIM-553 CLAIM-610 CLAIM-614 CLAIM-620 CLAIM-624 CLAIM-627 TERM-118 — Proposed; components and citations, with their standing -->
 <!-- inactive-ok-file: CLAIM-010 CLAIM-089 — Rejected; components and citations, with their standing -->
-<!-- inactive-ok-file: QUESTION-015 QUESTION-304 — Answered; components and citations, with their standing -->
 <!-- inactive-ok-file: SYNTHESIS-036 SYNTHESIS-037 SYNTHESIS-044 SYNTHESIS-039 SYNTHESIS-041 SYNTHESIS-038 — placeholders for the codes of this review's part accounts -->
 <!-- inactive-ok-file: CLAIM-1566 CLAIM-1490 CLAIM-1491 CLAIM-1569 SYNTHESIS-129 SYNTHESIS-133 — not in force; cited in version 6 from the exchanges of 2026-11-28 -->
 

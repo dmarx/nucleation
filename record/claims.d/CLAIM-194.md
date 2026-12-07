@@ -89,7 +89,6 @@ complements:
 - CLAIM-530
 - CLAIM-531
 ---
-<!-- inactive-ok-file: LIT-1940 — Unfetched since 2026-11-22; the model LEAD-176's readings restate, cited in its dated note -->
 
 # CLAIM-194: Gap test cannot tell made from imposed boundaries
 

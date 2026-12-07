@@ -84,9 +84,7 @@ complements:
 bears_on:
 - QUESTION-072
 ---
-<!-- inactive-ok-file: LIT-1631 — Deferred; registered unread -->
 <!-- inactive-ok-file: CLAIM-476 — Proposed or Open; the apparatus claim this rests on and the neighbours it is set beside, cited as open -->
-<!-- inactive-ok-file: LIT-1657 — Deferred; registered from the same exchange, unread -->
 
 # CLAIM-472: Apparatus choice is evaluable, not just verifiable
 
@@ -193,7 +191,7 @@ Read on 2026-11-12 among the works of the exchange "luria experiment design"; ea
 The claim is unchanged.
 
 ## Note of 2026-11-17: Rubel, Castro and Pham read: the decision to deploy a system is what must be answered for
-<!-- inactive-ok-file: THEORY-1946 LIT-2659 — new or Unfetched; the reading filed on 2026-11-18 and the article it stands in for -->
+<!-- inactive-ok-file: THEORY-1946 — new or Unfetched; the reading filed on 2026-11-18 and the article it stands in for -->
 
 Rubel, Castro & Pham 2021, ch. 7, read as the stand-in for [LIT-2659](../literature.d/LIT-2659.md) ([NOTE-2031](../notes.d/NOTE-2031.md), [THEORY-1946](../theory.d/THEORY-1946.md), corroborates). Of an agency that deploys a risk-assessment system while acknowledging its biases: "it is the decision to deploy the system that requires an account, and that decision is not obscured" (p. 157). Agency laundering is the failure to answer for that choice: ascribing "morally relevant qualities" such as "relevance, neutrality, reliability" to the process, and so failing "to adequately account" (p. 143). That supports the claim's first half, that choosing an apparatus is open to evaluation, from the side of accountability. The chapter does not address the claim's second half, which exclusions matter.
 

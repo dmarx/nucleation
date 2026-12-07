@@ -60,7 +60,6 @@ grounds:
 ---
 <!-- inactive-ok-file: ARG-146 — Proposed; the reading of Dambre and colleagues and its argument, 2026-11-21 -->
 
-<!-- inactive-ok-file: LIT-2991 — Proposed or Unavailable; the reading of the NIPS 2004 companion and the work it stands in for, 2026-11-22 -->
 
 # CLAIM-814: Reservoir gain does not trade memory for noise
 

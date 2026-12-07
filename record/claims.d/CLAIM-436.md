@@ -91,7 +91,6 @@ summary: >-
   not be one currency.
 ---
 <!-- inactive-ok-file: THEORY-101 THEORY-090 — Proposed; the two accounts whose distinction the result draws formally, cited as open -->
-<!-- inactive-ok-file: LIT-1454 — Unavailable, no lawful full text; Debreu 1954, cited for the theorem as Debreu restates it in LIT-1435 -->
 
 # CLAIM-436: Orderings need not be a common currency
 

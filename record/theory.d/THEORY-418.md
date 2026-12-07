@@ -71,7 +71,6 @@ summary: >-
   inheritance at the new level evolves "in tandem", is hedged and in
   tension with §2.
 ---
-<!-- inactive-ok-file: LIT-1926 — Unavailable since 2026-11-22; the book whose neighbour was read, cited in the dated note -->
 <!-- inactive-ok-file: THEORY-583 — Proposed; a neighbouring account of goal-sharing wholes, named for contrast -->
 <!-- inactive-ok-file: THEORY-071 THEORY-232 — Proposed; named as accounts that start from an individual already given, not leaned on -->
 <!-- inactive-ok-file: LIT-188 — Proposed: read in full; the sketch this account states, filed as Proposed for the same reason -->

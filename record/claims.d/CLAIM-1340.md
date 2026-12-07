@@ -55,7 +55,6 @@ summary: >-
   owner's call.
 ---
 
-<!-- inactive-ok-file: LIT-3250 LIT-3248 LIT-3243 — Proposed or Deferred; the owner's thesis, the companion claim and the legal sources, unread -->
 
 # CLAIM-1340: Shareholder-value belief binds beyond the law
 

@@ -68,7 +68,6 @@ summary: >-
   Debreu before filing: a threshold override still has a (discontinuous)
   currency; only a graded override has none ([CLAIM-436](CLAIM-436.md), part 3a).
 ---
-<!-- inactive-ok-file: LIT-1470 LIT-1472 — Unavailable, unread; cited from their abstracts or as the design, not leaned on as read -->
 <!-- inactive-ok-file: THEORY-090 THEORY-101 CLAIM-440 — Proposed; the accounts whose rivalry this recasts and the claims it rests on, cited as open -->
 
 # CLAIM-435: Common currency and override as two regimes

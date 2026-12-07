@@ -25,7 +25,6 @@ summary: >-
   The central account of [LIT-2471](../literature.d/LIT-2471.md), skimmed in [NOTE-1848](../notes.d/NOTE-1848.md). Proposed
   until its promote_when is met.
 ---
-<!-- inactive-ok-file: NOTE-1848 — filed from the exchange "luria experiment design", Proposed or Deferred; cited as filed alongside this entry -->
 
 # THEORY-1788: Runtime models are mostly architectural
 

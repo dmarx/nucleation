@@ -33,7 +33,6 @@ summary: >-
   tally of acts. The wording is the reader's; adopting it is the owner's
   call.
 ---
-<!-- inactive-ok-file: LIT-2751 LIT-2715 — Unfetched or Unavailable; the works this stands in for -->
 
 # THEORY-1961: Partner violence splits into three control types
 

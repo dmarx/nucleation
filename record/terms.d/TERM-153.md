@@ -31,7 +31,7 @@ summary: >-
   ([CLAIM-949](../claims.d/CLAIM-949.md)). The wording is the assistant's (Claude, in this
   session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: LIT-3213 THEORY-2309 — Proposed or Unavailable; the reading of Kleene through van Oosten that the dated note of 2026-11-22 cites -->
+<!-- inactive-ok-file: THEORY-2309 — Proposed or Unavailable; the reading of Kleene through van Oosten that the dated note of 2026-11-22 cites -->
 <!-- inactive-ok-file: TERM-154 TERM-152 CLAIM-949 — Proposed; the pair filed with this and the entries it is stated against -->
 
 # TERM-153: certificate
@@ -121,7 +121,7 @@ certificate is for, but Kolmogorov makes it a property of the domain, of "einige
 not a record kept with the solution. Unchanged.
 
 ## Note of 2026-11-25: Martin-Löf, read
-<!-- inactive-ok-file: THEORY-2307 NOTE-2419 ARG-253 CLAIM-1208 — Proposed or Skimmed; filed for LEAD-215 -->
+<!-- inactive-ok-file: THEORY-2307 ARG-253 CLAIM-1208 — Proposed or Skimmed; filed for LEAD-215 -->
 
 Borne out, with two refinements, from Martin-Löf ([THEORY-2307](../theory.d/THEORY-2307.md);
 [NOTE-2419](../notes.d/NOTE-2419.md); [ARG-253](../arguments.d/ARG-253.md)). The second component of a Σ pair is the

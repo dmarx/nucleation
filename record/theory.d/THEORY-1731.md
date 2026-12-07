@@ -30,7 +30,6 @@ summary: >-
   The central account of [LIT-2288](../literature.d/LIT-2288.md), skimmed in [NOTE-1871](../notes.d/NOTE-1871.md). Proposed until
   its promote_when is met.
 ---
-<!-- inactive-ok-file: NOTE-1871 — filed from the exchange "luria experiment design", Proposed or Deferred; cited as filed alongside this entry -->
 
 # THEORY-1731: Editable improvers improve at improving
 

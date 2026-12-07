@@ -59,7 +59,7 @@ summary: >-
   Not run. The wording is the assistant's (Claude, in this session);
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: THEORY-2212 LIT-3083 LIT-3084 — new; the reading and works registered by the LEAD-062 search -->
+<!-- inactive-ok-file: THEORY-2212 — new; the reading and works registered by the LEAD-062 search -->
 <!-- inactive-ok-file: CLAIM-491 — Proposed; the owner's thesis the design tests -->
 
 # CASE-323: Giving to a group's cause and its future fund

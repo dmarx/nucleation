@@ -35,7 +35,6 @@ summary: >-
   is the assistant's (Claude, in this session); adopting it is the
   owner's call.
 ---
-<!-- inactive-ok-file: LIT-3569 — Deferred or Proposed; the unread source and the entries the expected account is read against -->
 
 # THEORY-2499: In a self-replacing economy, prices follow from the methods of production and one distributive variable
 

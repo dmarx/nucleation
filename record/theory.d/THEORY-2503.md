@@ -37,7 +37,7 @@ summary: >-
   (the owner, 2026-12-02). The wording is the assistant's (Claude, in
   this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: LIT-3571 CLAIM-1037 CLAIM-1161 — Deferred or Proposed; the unread source and the entries the expected account is read against -->
+<!-- inactive-ok-file: CLAIM-1037 CLAIM-1161 — Deferred or Proposed; the unread source and the entries the expected account is read against -->
 
 # THEORY-2503: Accurate self-reproduction is possible under no-design laws if they allow digital information media
 

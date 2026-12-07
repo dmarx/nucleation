@@ -39,7 +39,7 @@ advances:
 summary: >-
   Named in [NOTE-984](../notes.d/NOTE-984.md). Filed by the backlog audit of 2026-11-19.
 ---
-<!-- inactive-ok-file: LIT-3195 NOTE-2414 THEORY-2306 — new and Unfetched, filed by the lead run of 2026-11-23 and cited in the note of that date -->
+<!-- inactive-ok-file: THEORY-2306 — new and Unfetched, filed by the lead run of 2026-11-23 and cited in the note of that date -->
 
 # LEAD-192: Prove a projection perturbation bound for the coarse-graining claim, reading the biorthogonal diffusion wavelets first
 

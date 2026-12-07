@@ -35,7 +35,6 @@ summary: >-
   result. It does not give sharp times, only logarithmic ones, and it is
   about diffusions, not about organizations or capabilities.
 ---
-<!-- inactive-ok-file: NOTE-1562 — Skimmed and new; the front-matter reading this account comes from, cited as open -->
 
 # THEORY-1366: Action functionals govern small-noise long times
 

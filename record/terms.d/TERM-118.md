@@ -210,7 +210,7 @@ reads differently once the sense is named.
 
 ## Note of 2026-11-15: a budgeted family of conditions, a published mask, and a state that is inaccessible rather than masked
 
-<!-- inactive-ok-file: THEORY-1900 THEORY-1902 NOTE-1983 — Proposed or Skimmed; the claim and readings filed 2026-11-15 from the continuation of "Explain String Theory", cited as cases and limits of the term, nothing here rests on them -->
+<!-- inactive-ok-file: THEORY-1900 THEORY-1902 — Proposed or Skimmed; the claim and readings filed 2026-11-15 from the continuation of "Explain String Theory", cited as cases and limits of the term, nothing here rests on them -->
 
 Three points from the continuation of the exchange "Explain String Theory" and its readings.
 

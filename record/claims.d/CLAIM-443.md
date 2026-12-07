@@ -94,7 +94,7 @@ summary: >-
   limits are kept: persistence is not amortization, and a prior over
   authority must be told from a prior over actions.
 ---
-<!-- inactive-ok-file: CLAIM-1770 LIT-1492 — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- inactive-ok-file: CLAIM-1770 — Proposed, Rejected or new; entries this filing cites as open -->
 <!-- inactive-ok-file: TERM-053 — Superseded by ADR-070 (conferral, TERM-103; grant, TERM-101); cited as the term of its time -->
 
 # CLAIM-443: A learned prior over who governs

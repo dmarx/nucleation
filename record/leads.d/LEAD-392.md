@@ -32,7 +32,6 @@ summary: >-
   left unset. The wording of the plan is the assistant's (Claude, in
   this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: LIT-1830 — Proposed or Unavailable; entries this lead cites as open -->
 
 # LEAD-392: Write up the separation of access, authority and action on a signal as a bounded paper once Bond 2018 is read
 

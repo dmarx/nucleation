@@ -42,7 +42,6 @@ summary: >-
   and exhaustive search as the reason presence is never in doubt. Stipulated: the
   collection is real, and its facts are taken on the owner's account.
 ---
-<!-- inactive-ok-file: LIT-1081 — Unavailable; held without a reading, cited as such -->
 
 # CASE-094: The LEGO bin
 

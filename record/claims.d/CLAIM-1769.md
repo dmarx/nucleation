@@ -32,7 +32,7 @@ summary: >-
   2026-12-04, without instruction, after the turns on autonomy, intention
   and sovereignty. The wording is A's; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-439 LIT-3511 — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- inactive-ok-file: CLAIM-439 — Proposed, Rejected or new; entries this filing cites as open -->
 
 # CLAIM-1769: Curiosity-driven activity can regulate a cognitive state as well as acquire information, so an interesting pursuit may be an attempted solution to a regulatory problem
 

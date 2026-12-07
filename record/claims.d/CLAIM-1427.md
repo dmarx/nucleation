@@ -72,7 +72,7 @@ summary: >-
   information-theoretic form open. The wording is the assistant's (Claude,
   in this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: TERM-182 LIT-3307 — Proposed or Deferred; filed from the same exchange on 2026-11-26 -->
+<!-- inactive-ok-file: TERM-182 — Proposed or Deferred; filed from the same exchange on 2026-11-26 -->
 
 # CLAIM-1427: A condensation is correction-safe only if no correction separates what it merges
 

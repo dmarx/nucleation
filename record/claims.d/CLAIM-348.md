@@ -109,14 +109,11 @@ complements:
 - CLAIM-518
 ---
 <!-- inactive-ok-file: THEORY-2272 — Proposed; the reading of Monnier et al., 2026-11-22 -->
-<!-- inactive-ok-file: NOTE-1893 — Skimmed; filed 2026-11-12 -->
 <!-- inactive-ok-file: THEORY-1813 — Proposed, filed 2026-11-12 -->
 <!-- inactive-ok-file: CASE-257 — filed from the exchange of 2026-11-12, Proposed -->
-<!-- inactive-ok-file: LIT-2544 — Deferred; filed from the exchange of 2026-11-12, unread -->
 <!-- inactive-ok-file: CASE-228 — filed from the same exchange, Proposed -->
 <!-- inactive-ok-file: CLAIM-614 — filed from the same exchange, Proposed -->
 <!-- inactive-ok-file: CLAIM-624 — filed from the same exchange, Proposed -->
-<!-- inactive-ok-file: LIT-1328 — Unavailable; cited in the note of 2026-10-21, sought the same day and not reached, nothing here rests on it -->
 <!-- inactive-ok-file: THEORY-2205 — Proposed; the reading of Shalizi and Moore, 2026-11-22 -->
 
 # CLAIM-348: No coarse-graining is normatively adequate per se
@@ -368,7 +365,6 @@ The wording of this note is the assistant's (Claude, in this session), reporting
 
 ## Note of 2026-11-24: the exchange 'Memes, Contracts, and Systemic Normativity', A44 §§2 and 8, A46 §4 and A48 §4
 
-<!-- inactive-ok-file: LIT-3200 — Deferred or Proposed; registered or filed from A44, A46 and A48 of the exchange 'Memes, Contracts, and Systemic Normativity' -->
 
 Three more applications in the same exchange. A44 §2 cites the claim
 rightly with [CLAIM-350](CLAIM-350.md) and [CASE-110](../cases.d/CASE-110.md) ("Management cannot establish that only

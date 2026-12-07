@@ -71,7 +71,6 @@ summary: >-
 <!-- ref::uses-file: TERM-043 — applied unnamed: the restated D_dec is the decision component of the profile -->
 <!-- inactive-ok-file: CLAIM-212 — Proposed; the report/re-performance distinction, cited as open -->
 <!-- inactive-ok-file: CLAIM-258 — Proposed; open, cited for its worked case -->
-<!-- inactive-ok-file: LIT-778 — Unavailable; Torgersen, unread here, named for the constants and not leaned on -->
 
 # CLAIM-259: Decision term as positive risk increase
 

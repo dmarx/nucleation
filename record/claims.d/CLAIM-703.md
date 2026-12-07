@@ -318,7 +318,6 @@ discuss limits on the obligation created. The claim's summary attributes the str
 which is right; the limit should not be read as his. Relation: corroborates ([THEORY-1917](../theory.d/THEORY-1917.md)).
 
 ## Note of 2026-11-17: Keller read: moral blackmail corroborates the route through sound values, and the dog case is his
-<!-- inactive-ok-file: LIT-2732 — new or Unfetched; the reading filed on 2026-11-18 and a registered source not reached -->
 
 Keller 2016, read ([NOTE-2005](../notes.d/NOTE-2005.md), [THEORY-1917](../theory.d/THEORY-1917.md), corroborates). Keller supports the claim's central half independently of A: "you can have a genuine moral obligation because you have been treated wrongly. That is how moral blackmail becomes possible" (p. 21), and "Moral blackmail works by way of the victim's moral sensibility, just as ordinary blackmail works by way of the victim's conception of her own best interests" (p. 22). The claim's condition, a party that controls the trigger and escapes the cost, is his: "if I have the power to change your circumstances, then I may have the power to change the moral demands you face" (p. 20), and the law firm that can "increase your workload without having to increase your pay" (p. 24).
 

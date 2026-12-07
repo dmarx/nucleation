@@ -46,7 +46,6 @@ summary: >-
 draws_on:
 - THEORY-1394
 ---
-<!-- inactive-ok-file: LIT-2105 — Unavailable; the paper the book stands in for, nothing here rests on it -->
 
 # TERM-112: unit of last resort
 

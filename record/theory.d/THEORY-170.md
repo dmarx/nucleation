@@ -50,8 +50,6 @@ corroborates:
 - CLAIM-033
 ---
 
-<!-- inactive-ok-file: LIT-791 — Unavailable; filed, not read, named as later work on the same question -->
-<!-- inactive-ok-file: LIT-789 — Unavailable; filed, not read, named as later work on the same question -->
 
 # THEORY-170: Languages differ in what they oblige, not allow
 

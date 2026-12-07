@@ -160,7 +160,6 @@ works:
 ---
 <!-- inactive-ok-file: ADR-076 — filed from the same exchange, Proposed -->
 <!-- inactive-ok-file: ARG-075 — filed from the same exchange, Proposed; the analogy from CLAIM-593 -->
-<!-- inactive-ok-file: QUESTION-290 — Answered, by CLAIM-328; cited for that answer -->
 <!-- inactive-ok-file: CLAIM-620 — filed from the same exchange, Proposed; the later theses that rest on this one -->
 <!-- inactive-ok-file: CLAIM-136 — Proposed; components, cited with their standing -->
 <!-- inactive-ok-file: CLAIM-983 CLAIM-986 ARG-216 — new; the two readings that fill the admission slot, and the argument they share (LEAD-163) -->

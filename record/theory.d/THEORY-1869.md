@@ -38,7 +38,6 @@ summary: >-
   it: a structure carrying a quantized charge persists as an extended
   object under the field's dynamics. The wording is the reader's; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: LIT-2613 — Unavailable; the work this stands in for -->
 
 # THEORY-1869: Thin Higgs vortices follow Nambu–Goto strings
 

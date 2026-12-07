@@ -36,7 +36,6 @@ summary: >-
   assign selection coefficients by class rather than compute
   entrenchment, so they bear on differential selection in general.
 ---
-<!-- inactive-ok-file: LIT-1926 — Unavailable; the book this paper stands in for -->
 
 # THEORY-2273: Entrenched elements resist evolutionary change
 

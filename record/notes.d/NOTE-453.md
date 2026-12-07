@@ -29,7 +29,6 @@ summary: >-
   active healer, not a witness. A practitioner's essay; its evidence is
   clinical experience.
 ---
-<!-- inactive-ok-file: NOTE-457 — Skimmed; the reading of the book's first chapter -->
 <!-- inactive-ok-file: THEORY-044 — Proposed; named in Bearing on the record -->
 <!-- inactive-ok-file: THEORY-051 — Proposed; named in Bearing on the record -->
 

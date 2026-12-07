@@ -135,7 +135,7 @@ works:
 - organizational-origins-of-misalignment
 ---
 <!-- inactive-ok-file: THEORY-2224 — Proposed; the reading of the 10 Principles, 2026-11-22 -->
-<!-- inactive-ok-file: NOTE-1658 THEORY-1351 — Skimmed, Proposed or Unavailable; readings cited as open -->
+<!-- inactive-ok-file: THEORY-1351 — Skimmed, Proposed or Unavailable; readings cited as open -->
 
 # CLAIM-603: The supply, not the loss, decides dependency
 

@@ -36,7 +36,6 @@ summary: >-
   Both near the efficiency bound of [THEORY-163](THEORY-163.md). Stated without figures;
   later sources give 2018 and nine terms.
 ---
-<!-- inactive-ok-file: LIT-3106 — Unfetched; the journal paper whose reading would meet this entry's promote_when -->
 <!-- inactive-ok-file: ARG-205 — Proposed; the argument for that corroboration -->
 
 # THEORY-2238: Nafaanra went from three colour terms to seven

@@ -66,8 +66,6 @@ summary: >-
 ---
 <!-- inactive-ok-file: TERM-124 — filed with this question, Proposed -->
 <!-- inactive-ok-file: CLAIM-670 CLAIM-603 CLAIM-624 — Proposed; the record's nearest entries, cited with their standing -->
-<!-- inactive-ok-file: LIT-2264 — Deferred; Berenstain, the record's one work on exploitation by name, unread -->
-<!-- inactive-ok-file: LIT-2522 until 2027-02-13 — Unavailable; Alicea, the organizational case of predatory inclusion; ask again whether a lawful copy has appeared -->
 
 # QUESTION-468: How does the record identify exploitation in an organization: what separates it from dependence and from domination, which declared standard supplies the verdict, and who, if anyone, answers for it when the arrangement is not an agent?
 

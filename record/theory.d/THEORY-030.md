@@ -65,7 +65,6 @@ summary: >-
 bears_on:
 - QUESTION-215
 ---
-<!-- inactive-ok-file: LIT-328 — Unavailable; named as unread, nothing here quotes it -->
 
 # THEORY-030: Landauer prices only losing distinguishability
 

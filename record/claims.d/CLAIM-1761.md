@@ -37,7 +37,7 @@ summary: >-
   intention and sovereignty. The wording is A's; adopting it is the
   owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1352 CLAIM-1445 CLAIM-1500 LIT-3464 LIT-3485 THEORY-2441 — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- inactive-ok-file: CLAIM-1352 CLAIM-1445 CLAIM-1500 THEORY-2441 — Proposed, Rejected or new; entries this filing cites as open -->
 
 # CLAIM-1761: An experience can teach an answer, a method, or what is worth investigating, so the dispositions of curiosity are themselves learned
 

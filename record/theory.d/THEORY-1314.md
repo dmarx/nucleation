@@ -44,7 +44,6 @@ summary: >-
   emergence too. Bears on [CLAIM-334](../claims.d/CLAIM-334.md), whose supervenience premise it
   denies.
 ---
-<!-- inactive-ok-file: LIT-1987 LIT-1993 — Deferred; the source of contextual emergence, registered unread -->
 
 # THEORY-1314: Contextual emergence needs a functional boundary
 

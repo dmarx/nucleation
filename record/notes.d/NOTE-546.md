@@ -33,7 +33,6 @@ summary: >-
 ---
 
 <!-- inactive-ok-file: THEORY-118 THEORY-119 THEORY-040 — Proposed; the theories this reading bears on, named in prose -->
-<!-- inactive-ok-file: LIT-684 LIT-688 — Unavailable, unread; the later works named in Connections -->
 
 # NOTE-546: Alternate Possibilities and Moral Responsibility
 

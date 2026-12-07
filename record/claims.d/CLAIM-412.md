@@ -121,7 +121,6 @@ summary: >-
 ---
 <!-- inactive-ok-file: THEORY-1299 — Proposed; Metzinger's account, cited in the note of 2026-11-01 as a candidate, nothing here rests on it -->
 <!-- inactive-ok-file: THEORY-056 THEORY-063 THEORY-095 THEORY-101 THEORY-507 THEORY-633 THEORY-680 THEORY-767 — Proposed; claims, questions and readings cited as open, nothing here rests on their being settled -->
-<!-- inactive-ok-file: LIT-1343 — Unavailable; a work registered and not read, cited as such -->
 <!-- inactive-ok-file: THEORY-959 — Proposed; the reading of Isaac's constancy layer, cited as open, nothing here rests on it -->
 <!-- inactive-ok-file: ARG-018 — Rejected; the argument this claim's support verdict moved to -->
 # CLAIM-412: Experience is constituted by interpretation

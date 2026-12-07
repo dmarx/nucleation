@@ -40,7 +40,6 @@ summary: >-
   (the owner, 2026-12-02). The wording is the assistant's (Claude, in
   this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: LIT-3610 — Deferred; the unread source of the expected account -->
 
 # THEORY-2521: Training a tokenizer by the loss of its downstream model improves on a tokenizer fixed in advance from corpus statistics
 

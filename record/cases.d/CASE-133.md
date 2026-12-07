@@ -48,7 +48,6 @@ reported_in:
 - LIT-1380
 ---
 <!-- inactive-ok-file: CASE-222 — filed from the same exchange, Proposed -->
-<!-- inactive-ok-file: LIT-1380 LIT-1381 — Unavailable; works registered unread, or entries set aside, cited as such -->
 <!-- inactive-ok-file: CLAIM-417 — Proposed; claims, questions, terms and readings cited as open, nothing here rests on their being settled -->
 
 # CASE-133: American party realignment

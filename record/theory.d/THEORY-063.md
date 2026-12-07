@@ -63,7 +63,6 @@ bears_on:
 bounds:
 - CLAIM-355
 ---
-<!-- inactive-ok-file: LIT-467 — Unavailable; Being No One, named as the unread book that could move this, not leaned on -->
 <!-- inactive-ok-file: THEORY-043 THEORY-065 — Proposed; the accounts this one bears on, named in prose, nothing here rests on them -->
 
 # THEORY-063: Unity of experience needs no self-model

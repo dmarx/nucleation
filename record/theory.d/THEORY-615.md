@@ -41,7 +41,6 @@ summary: >-
   the empirical predictors of conspiracy belief. The abstract's
   "justifiably" claims more than the body.
 ---
-<!-- inactive-ok-file: LIT-119 LIT-203 — Unavailable; Keeley, held and unread, named as an open question -->
 
 # THEORY-615: Status distrust of experts can be rational
 

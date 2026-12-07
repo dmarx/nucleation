@@ -56,7 +56,6 @@ bears_on:
 - QUESTION-265
 ---
 <!-- inactive-ok-file: CLAIM-431 CLAIM-432 — Proposed; the record's own claims this reading bears on, filed in this batch -->
-<!-- inactive-ok-file: LIT-1430 LIT-1431 — Unavailable, no lawful full text; named for what its description or abstract says, not leaned on as read -->
 
 # THEORY-892: Psychopathy is one dimension, not a type
 

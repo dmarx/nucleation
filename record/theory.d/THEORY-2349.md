@@ -39,7 +39,6 @@ summary: >-
   The wording is the assistant's (Claude, in this session); adopting it is
   the owner's call.
 ---
-<!-- inactive-ok-file: LIT-3420 — Deferred, Proposed or Open; the unread source and the entries the expected account is read against -->
 
 # THEORY-2349: Plans are resources for situated action, not programs that determine it
 

@@ -48,7 +48,6 @@ bears_on:
 bounds:
 - CLAIM-394
 ---
-<!-- inactive-ok-file: LIT-1837 — Unavailable since 2026-10-29; Pfante et al., cited in the note of that date as not reached, nothing here rests on it -->
 # THEORY-822: Strong lumpability gives informational closure
 
 ## Source

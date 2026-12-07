@@ -37,7 +37,7 @@ summary: >-
   and [CLAIM-018](../claims.d/CLAIM-018.md). [THEORY-058](../theory.d/THEORY-058.md), [THEORY-050](../theory.d/THEORY-050.md), [THEORY-052](../theory.d/THEORY-052.md) and [THEORY-053](../theory.d/THEORY-053.md) answer
   it in part; the body gives each one's limit.
 ---
-<!-- inactive-ok-file: THEORY-2242 THEORY-2243 THEORY-2244 LIT-3120 LIT-3122 LIT-3118 LIT-3121 LIT-3117 — new, Proposed, Deferred or Unfetched; the works and readings of LEAD-032 cited in the note of 2026-11-22 -->
+<!-- inactive-ok-file: THEORY-2242 THEORY-2243 THEORY-2244 — new, Proposed, Deferred or Unfetched; the works and readings of LEAD-032 cited in the note of 2026-11-22 -->
 
 # QUESTION-045: Is a mental disorder that outlasts its trigger a protective lock-in at the individual scale, a regime kept stable by behaviour that blocks its own disconfirmation while the capacity to leave it degrades, and does cutting the maintaining link, with the regime's content held fixed, produce lasting change?
 

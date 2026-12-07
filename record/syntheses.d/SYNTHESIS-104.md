@@ -126,11 +126,8 @@ summary: >-
 <!-- inactive-ok-file: CLAIM-712 CASE-277 ARG-112 — components at version 2, filed from the first share of the same exchange on 2026-11-16, Proposed -->
 <!-- inactive-ok-file: CLAIM-707 CLAIM-708 CLAIM-715 CLAIM-729 ARG-114 SYNTHESIS-102 SYNTHESIS-099 SYNTHESIS-094 — filed from the same exchange or its readings, Proposed; citations, and the sibling part account -->
 <!-- inactive-ok-file: CLAIM-624 THEORY-122 THEORY-147 THEORY-207 — Proposed; citations, with their standing -->
-<!-- inactive-ok-file: QUESTION-068 LIT-2246 — Deferred; citations, with their standing -->
-<!-- inactive-ok-file: LIT-2714 — Unfetched; a citation, with its standing -->
-<!-- inactive-ok-file: LIT-2755 LIT-2777 LIT-2718 — Unavailable; the works the readings stand in for -->
+<!-- inactive-ok-file: QUESTION-068 — Deferred; citations, with their standing -->
 <!-- inactive-ok-file: THEORY-1912 THEORY-1942 THEORY-1915 THEORY-1946 THEORY-1958 THEORY-1974 THEORY-1987 — readings of 2026-11-16 or 2026-11-18, Proposed; cited as the support each component has -->
-<!-- inactive-ok-file: NOTE-2048 NOTE-2064 — Skimmed; readings through neighbours -->
 
 # SYNTHESIS-104: Accountability without blame is proposed
 

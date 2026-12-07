@@ -28,7 +28,6 @@ summary: >-
   alone can meet loose constraints at zero rate.
 ---
 
-<!-- inactive-ok-file: LIT-767 — Unavailable; cited as the classical Wyner–Ziv result this paper builds on -->
 
 # NOTE-605: Rate-Distortion-Perception Theory for Semantic Communication
 

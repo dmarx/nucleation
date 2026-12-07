@@ -44,7 +44,7 @@ summary: >-
   tokens. A's turns on engineering susceptibility and on J-space restate
   it. The wording is A's; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1036 LIT-3502 THEORY-2438 — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- inactive-ok-file: CLAIM-1036 THEORY-2438 — Proposed, Rejected or new; entries this filing cites as open -->
 
 # CLAIM-1705: A formative relationship cannot establish its legitimacy by producing a person who endorses it, so sincere endorsement does not show the autonomous provenance of what is endorsed
 

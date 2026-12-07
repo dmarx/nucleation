@@ -44,7 +44,7 @@ summary: >-
   which still rest on Faye and Jaksland's quotations from Barad 2007
   ([LIT-1657](../literature.d/LIT-1657.md), Unavailable).
 ---
-<!-- inactive-ok-file: LIT-1657 TERM-087 — Unavailable or Proposed; Barad's article and book, unread, and the term this reading grounds -->
+<!-- inactive-ok-file: TERM-087 — Unavailable or Proposed; Barad's article and book, unread, and the term this reading grounds -->
 
 # THEORY-2333: Barad holds that an intra-action enacts an agential cut within a phenomenon
 

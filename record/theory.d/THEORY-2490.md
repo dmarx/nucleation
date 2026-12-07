@@ -37,7 +37,7 @@ summary: >-
   is the assistant's (Claude, in this session); adopting it is the
   owner's call.
 ---
-<!-- inactive-ok-file: LIT-3553 THEORY-221 — Deferred or Proposed; the unread source and the held accounts the expected account is read against -->
+<!-- inactive-ok-file: THEORY-221 — Deferred or Proposed; the unread source and the held accounts the expected account is read against -->
 
 # THEORY-2490: The main theories of life converge on organizational closure
 

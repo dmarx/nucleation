@@ -41,7 +41,6 @@ summary: >-
   and argues that strong-emergence claims from molecular structure are
   weak.
 ---
-<!-- inactive-ok-file: LIT-2969 — new or Unfetched; Kosterlitz's lecture, read 2026-11-22 for Kosterlitz and Thouless -->
 
 # NOTE-124: McKenzie — Emergence from physics to computer science
 

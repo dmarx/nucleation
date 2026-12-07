@@ -32,7 +32,6 @@ summary: >-
   manipulative with a hidden objective (MA), or manipulative with a menu of
   psychological strategies (SEMA).
 ---
-<!-- inactive-ok-file: LIT-2453 — Unfetched; filed from the same exchange -->
 
 # THEORY-1683: Covert AI advisers sway choices yet seem helpful
 

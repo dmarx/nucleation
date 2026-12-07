@@ -39,7 +39,6 @@ summary: >-
   The central account of [LIT-2322](../literature.d/LIT-2322.md), skimmed in [NOTE-1827](../notes.d/NOTE-1827.md). Proposed until
   its promote_when is met.
 ---
-<!-- inactive-ok-file: NOTE-1827 — filed from the exchange "luria experiment design", Proposed or Deferred; cited as filed alongside this entry -->
 
 # THEORY-1797: Carnap's explication is conceptual engineering
 

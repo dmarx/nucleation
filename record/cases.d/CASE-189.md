@@ -88,7 +88,6 @@ draws_on:
 - THEORY-134
 - THEORY-1265
 ---
-<!-- inactive-ok-file: NOTE-1562 — Skimmed; Freidlin and Wentzell's front matter, cited from the reading of 2026-11-04 as open -->
 
 # CASE-189: Two constructions of a maintained organization
 

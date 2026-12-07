@@ -49,10 +49,8 @@ bears_on:
 corroborates:
 - CLAIM-403
 ---
-<!-- inactive-ok-file: NOTE-1757 — Skimmed; the reading filed from the same exchange -->
 <!-- inactive-ok-file: THEORY-143 — Proposed; the network account filed in this batch -->
 <!-- inactive-ok-file: THEORY-148 — Proposed; the transient-diversity account filed in this batch -->
-<!-- inactive-ok-file: LIT-717 LIT-732 — Unavailable, unread; Longino's books, named as where the argument is made -->
 
 # THEORY-151: Objectivity lies in community criticism
 

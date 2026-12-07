@@ -29,7 +29,6 @@ summary: >-
   "model" is verbal; robustness is never measured.
 ---
 <!-- inactive-ok-file: THEORY-616 — Proposed; related or rival accounts named in Connections, nothing here rests on their being settled -->
-<!-- inactive-ok-file: LIT-144 — Unavailable; a related work named by the reading, not leaned on for its content -->
 
 # THEORY-636: Desire judgments track intentionality under luck
 

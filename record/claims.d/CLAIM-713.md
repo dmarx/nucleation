@@ -142,7 +142,6 @@ summary: >-
   adopting it is the owner's call.
 ---
 <!-- unresolved-ok-file: CLAIM-tmpe5u7i — the continuation filing's entries, folded into this record's at the reconciliation of 2026-11-18 and never merged; named for provenance -->
-<!-- inactive-ok-file: LIT-2692 LIT-2682 LIT-2708 — Deferred; registered unread from the same exchange -->
 <!-- inactive-ok-file: TERM-127 — filed from the continuation of the same exchange on 2026-11-17, Proposed -->
 <!-- inactive-ok-file: CLAIM-614 CLAIM-670 — Proposed; the record's nearest entries, cited with their standing -->
 <!-- inactive-ok-file: CLAIM-1554 — Proposed; filed from the exchange "Hyper Palatable Foods Explained" on 2026-11-28 -->

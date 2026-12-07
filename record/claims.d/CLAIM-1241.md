@@ -65,7 +65,6 @@ summary: >-
   the owner's call.
 ---
 
-<!-- inactive-ok-file: LIT-3226 LIT-3235 LIT-3239 — Proposed, Deferred or new; filed or registered with the exchange 'Memes, Contracts, and Systemic Normativity', cited whatever their standing -->
 
 # CLAIM-1241: Independent checks can fail in common mode
 

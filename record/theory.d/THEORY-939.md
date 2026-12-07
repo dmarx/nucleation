@@ -41,7 +41,6 @@ summary: >-
   scores the actual history with one member's part replaced. Removal was
   not the best clamp.
 ---
-<!-- inactive-ok-file: LIT-1515 — the reading this is filed from, and the Unavailable paper it stands in for -->
 
 # THEORY-939: Factored private utilities align agents
 

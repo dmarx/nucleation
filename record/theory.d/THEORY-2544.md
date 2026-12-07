@@ -37,7 +37,6 @@ summary: >-
   2026-12-02). The wording is the assistant's (Claude, in this session);
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: LIT-3625 — Deferred or Proposed; the unread source and the entries the expected account is read against -->
 
 # THEORY-2544: Replacing the information bottleneck's compression term with the entropy of the representation makes its optimal encoders deterministic
 

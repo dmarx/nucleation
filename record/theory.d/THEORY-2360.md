@@ -41,7 +41,6 @@ summary: >-
   meanwhile: a claim resting on it carries its Proposed standing, and is a reason to read the work sooner (the owner, 2026-12-02). The wording is the assistant's (Claude,
   in this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: LIT-3422 — Deferred, Proposed or Open; the unread source and the entries the expected account is read against -->
 
 # THEORY-2360: The EU repair directive pairs an obligation to repair listed goods with a ban on impeding their repair
 

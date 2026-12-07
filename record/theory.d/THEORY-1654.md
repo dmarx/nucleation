@@ -32,7 +32,6 @@ summary: >-
   is why it cannot yet carry more. Proposed because the established half
   rests on primary studies not read here.
 ---
-<!-- inactive-ok-file: NOTE-1768 — Skimmed; the reading filed from the same exchange -->
 
 # THEORY-1654: Microchimerism is bidirectional and long-lived
 

@@ -29,7 +29,6 @@ bears_on:
 - QUESTION-095
 ---
 <!-- inactive-ok-file: CLAIM-483 CASE-306 CLAIM-192 CLAIM-176 CLAIM-191 CLAIM-180 CLAIM-772 CLAIM-776 CLAIM-789 CLAIM-793 CLAIM-778 CLAIM-785 CLAIM-768 CLAIM-864 CLAIM-1362 ARG-267 CLAIM-1068 CLAIM-1023 CLAIM-630 CLAIM-314 CLAIM-179 CLAIM-301 CLAIM-183 CLAIM-178 CLAIM-1403 CLAIM-181 — Proposed; the entries the summary reports, cited where it reports them, and the members its Membership section names -->
-<!-- inactive-ok-file: QUESTION-489 — Answered; the settled part of a question the line keeps open -->
 
 # EXEC-006: Nucleating an argument
 

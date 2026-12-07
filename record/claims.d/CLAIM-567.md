@@ -103,7 +103,6 @@ summary: >-
 <!-- inactive-ok-file: ARG-093 CLAIM-663 THEORY-1703 — Proposed; cited in the note of 2026-11-12 from the exchange of 2026-11-11 -->
 <!-- inactive-ok-file: THEORY-1409 — Proposed; the readings' accounts and A's proposals of 2026-11-04, cited as filed, nothing here rests on their being settled -->
 <!-- inactive-ok-file: CASE-207 — Proposed or new; entries of 2026-11-05 from the pasted synthesis on constraint architectures, cited as open -->
-<!-- inactive-ok-file: NOTE-1572 NOTE-1555 — Proposed or new; the resource-bounded realizability readings of 2026-11-05, cited as open -->
 
 # CLAIM-567: Feasible, reachable and reliable are three
 

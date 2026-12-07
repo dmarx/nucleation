@@ -46,7 +46,6 @@ complements:
 - CLAIM-612
 - CLAIM-625
 ---
-<!-- inactive-ok-file: NOTE-1562 — Skimmed; Freidlin and Wentzell's front matter, cited from the reading of 2026-11-04 as open -->
 
 # CLAIM-079: Stability does not entail viability
 

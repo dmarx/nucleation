@@ -77,7 +77,6 @@ summary: >-
   responsibility". Interpretive. Filed by the assistant (Claude, in this
   session) in the owner's terms; the claim is the owner's.
 ---
-<!-- inactive-ok-file: NOTE-1893 — Skimmed; filed 2026-11-12 -->
 <!-- inactive-ok-file: THEORY-1813 — Proposed, filed 2026-11-12 -->
 <!-- inactive-ok-file: CLAIM-624 — Proposed; the counter-corrective model and occlusion, from which the routes are distinguished -->
 
@@ -189,7 +188,6 @@ literature, no edge; no change. The wording of this note is the
 assistant's (Claude, in this session), reporting A's (ChatGPT's) text;
 adopting what it reports is the owner's call.
 
-<!-- inactive-ok-file: LIT-3242 — Proposed or Deferred; cited in the note of 2026-11-24 from the exchange 'Memes, Contracts, and Systemic Normativity' (A1–A6), whatever its standing -->
 
 ## Note of 2026-12-06: the exchange "Contemporary Advertising Ecosystem", A13 §11
 

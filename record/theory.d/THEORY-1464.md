@@ -58,7 +58,6 @@ summary: >-
 corroborates:
 - CLAIM-600
 ---
-<!-- inactive-ok-file: LIT-2159 — Unavailable; cited from the reading of Christie et al. (2012) as open -->
 
 # THEORY-1464: One hatchery generation lowers wild fitness
 

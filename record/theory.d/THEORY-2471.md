@@ -43,7 +43,7 @@ summary: >-
   assistant's (Claude, in this session); adopting it is the owner's
   call.
 ---
-<!-- inactive-ok-file: LIT-3536 THEORY-221 CLAIM-956 CLAIM-958 — Deferred, Proposed or new; entries this filing cites as open -->
+<!-- inactive-ok-file: THEORY-221 CLAIM-956 CLAIM-958 — Deferred, Proposed or new; entries this filing cites as open -->
 
 # THEORY-2471: Collectively autocatalytic sets are expected to emerge and to be minimal agents
 

@@ -190,7 +190,6 @@ further grounds.
   it." [CASE-229](../cases.d/CASE-229.md) shows a matched pair with and without effective review.
 
 ## Note of 2026-11-17: Darwall, one of the claim's three unread grounds, read through a critic
-<!-- inactive-ok-file: LIT-2756 — new or Unavailable; the reading filed on 2026-11-18 and the unread book -->
 
 Stern 2014, read ([NOTE-2065](../notes.d/NOTE-2065.md), [THEORY-1975](../theory.d/THEORY-1975.md)), standing in for Darwall 2006 ([LIT-2756](../literature.d/LIT-2756.md)). No relation to this claim is written.
 

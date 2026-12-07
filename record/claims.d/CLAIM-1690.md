@@ -70,7 +70,7 @@ summary: >-
   of the exchange "Philosophical Discourse on Care Transfer"); adopting it
   is the owner's call.
 ---
-<!-- inactive-ok-file: THEORY-1551 LIT-2225 SYNTHESIS-010 — Proposed reading, Unfetched work and Superseded synthesis cited for provenance -->
+<!-- inactive-ok-file: THEORY-1551 SYNTHESIS-010 — Proposed reading, Unfetched work and Superseded synthesis cited for provenance -->
 
 # CLAIM-1690: Automation can transfer execution without transferring judgment
 

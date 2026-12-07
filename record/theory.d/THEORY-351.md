@@ -80,7 +80,6 @@ corroborates:
 - CLAIM-296
 - CLAIM-761
 ---
-<!-- inactive-ok-file: LIT-1060 — Unavailable; held without a reading, cited as such -->
 
 # THEORY-351: Speed bugs let the cockpit remember speeds
 

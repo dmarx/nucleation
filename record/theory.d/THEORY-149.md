@@ -31,7 +31,6 @@ summary: >-
 bears_on:
 - QUESTION-041
 ---
-<!-- inactive-ok-file: LIT-737 — Unavailable, unread; Governing the Commons, named as the book whose principles the lecture restates -->
 
 # THEORY-149: Commons last under structural design principles
 

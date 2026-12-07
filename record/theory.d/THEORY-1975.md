@@ -45,7 +45,6 @@ summary: >-
   [CLAIM-738](../claims.d/CLAIM-738.md) that an asserted demand has no warrant of its own. The
   wording is the reader's; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: LIT-2756 — Unavailable; the work this stands in for -->
 
 # THEORY-1975: Obligation needs no second-personal authority
 

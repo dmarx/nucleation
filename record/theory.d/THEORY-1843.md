@@ -38,7 +38,6 @@ summary: >-
 bears_on:
 - QUESTION-071
 ---
-<!-- inactive-ok-file: LIT-2567 — filed from the exchange "Analyze technological civilization trap" or its readings of 2026-11-13, Unavailable -->
 
 # THEORY-1843: Neoliberal power seduces rather than represses
 

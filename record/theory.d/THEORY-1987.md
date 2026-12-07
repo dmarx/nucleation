@@ -34,7 +34,6 @@ summary: >-
   does not supply. The wording is the reader's; adopting it is the
   owner's call.
 ---
-<!-- inactive-ok-file: LIT-2718 — Unavailable; the work this stands in for -->
 <!-- inactive-ok-file: QUESTION-068 — new or Deferred; the reading and the question it bears on -->
 
 # THEORY-1987: Attributability and accountability deserts differ

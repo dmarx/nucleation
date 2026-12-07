@@ -41,7 +41,6 @@ summary: >-
 ---
 <!-- inactive-ok-file: QUESTION-009 — Deferred; the question this account partly answers, named in Connections -->
 <!-- inactive-ok-file: THEORY-575 — Proposed; a sibling account filed in the same batch, named in Connections and not leaned on -->
-<!-- inactive-ok-file: LIT-391 — Unavailable, no lawful full text; Group Agency, the book these replies defend and quote -->
 <!-- inactive-ok-file: THEORY-137 — Proposed; neighbouring accounts of group judgment, corporate agency and attribution, named and not leaned on -->
 
 # THEORY-536: Group attitudes are real and non-redundant

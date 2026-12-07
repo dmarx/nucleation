@@ -51,7 +51,6 @@ bears_on:
 - QUESTION-120
 ---
 <!-- inactive-ok-file: CLAIM-180 — Proposed; open, and cited as open: a thesis of the nucleating-argument line under test -->
-<!-- inactive-ok-file: LIT-928 — Unavailable, unread; Kanerva's book, named as where the critical distance is derived, not leaned on -->
 
 # THEORY-261: SDM capacity scales with hard locations
 

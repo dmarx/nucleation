@@ -78,7 +78,7 @@ bears_on:
 - QUESTION-268
 ---
 <!-- inactive-ok-file: CLAIM-439 TERM-076 — Proposed; the earlier reading and the claims and term this account bears on, cited as open -->
-<!-- inactive-ok-file: CLAIM-1566 LIT-3326 — Proposed or Deferred; filed or registered from the exchanges of 2026-11-28 -->
+<!-- inactive-ok-file: CLAIM-1566 — Proposed or Deferred; filed or registered from the exchanges of 2026-11-28 -->
 
 # THEORY-895: Drugs sensitize wanting, not liking
 

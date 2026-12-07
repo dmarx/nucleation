@@ -47,7 +47,6 @@ summary: >-
   10.6 ± 0.6% in tubulin dimers. No lifetimes were measured. This is not
   evidence for Orch OR or for any claim about consciousness.
 ---
-<!-- inactive-ok-file: LIT-627 — Unavailable; Derakhshani et al., unread, named only as the collapse-side test of Orch OR this account does not touch -->
 
 # THEORY-099: Tryptophan networks support superradiance
 

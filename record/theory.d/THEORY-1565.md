@@ -40,7 +40,6 @@ summary: >-
 bears_on:
 - QUESTION-301
 ---
-<!-- inactive-ok-file: LIT-1740 — Unavailable; the works, notes, questions and claims the reading cites, cited with their standing -->
 
 # THEORY-1565: Death can harm by deprivation
 

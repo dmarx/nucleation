@@ -93,7 +93,6 @@ complements:
 - CLAIM-587
 ---
 <!-- inactive-ok-file: CASE-314 THEORY-2211 — new; filed for LEAD-124 on 2026-11-22 -->
-<!-- inactive-ok-file: LIT-2088 — Unfetched; Tatel and Ackerman (2025), cited from the reading of 2026-11-04 as the article the dissertation precedes -->
 
 # CLAIM-422: A recorded correction is not a maintained one
 

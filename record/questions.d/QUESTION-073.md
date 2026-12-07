@@ -23,10 +23,8 @@ summary: >-
   intention is held fixed and the act verdicts of informed participants
   change with the parties' standing or uptake.
 ---
-<!-- inactive-ok-file: LIT-1041 LIT-1040 — Unavailable; Grice 1975 read only in part and Bach and Harnish unread, no full lawful copy reached, named in the note of 2026-10-13 as filed, not leaned on -->
 <!-- inactive-ok-file: CLAIM-221 CLAIM-224 — Proposed; the objections that raise this question, open -->
 <!-- inactive-ok-file: CLAIM-151 — Proposed; the constitution claim whose scope this question holds open -->
-<!-- inactive-ok-file: LIT-785 LIT-780 — Unavailable; Austin and Goffman, unread here, named as the tradition's replies and not leaned on -->
 <!-- inactive-ok-file: CLAIM-111 — Proposed; the distribution-over-situations thesis, cited as open -->
 
 # QUESTION-073: Are teasing and reproach individuated by the speaker's communicative intention, or partly by a frame the parties sustain together and by their standing?

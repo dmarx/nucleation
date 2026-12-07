@@ -58,7 +58,6 @@ bears_on:
 - QUESTION-109
 - QUESTION-323
 ---
-<!-- inactive-ok-file: LIT-1078 — Unavailable; held without a reading, cited as such -->
 <!-- inactive-ok-file: CLAIM-298 — Proposed; open claims and accounts cited as open, nothing here rests on their being settled -->
 
 # THEORY-335: Selective accessibility's key step is unmeasured

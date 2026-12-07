@@ -83,7 +83,6 @@ summary: >-
   Contracts, and Systemic Normativity"); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: LIT-3264 LIT-3209 — Proposed, Deferred or new; the neighbours, held parts and works A44 cites, unread -->
 
 # CLAIM-1334: A governing metric allocates two powers
 

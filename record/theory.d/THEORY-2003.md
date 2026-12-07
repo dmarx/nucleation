@@ -45,7 +45,6 @@ summary: >-
   random-network control applies to it. Skimmed for its definitions; read
   in its NOTE.
 ---
-<!-- inactive-ok-file: NOTE-2086 — Skimmed; cited in this filing of 2026-11-19 -->
 
 # THEORY-2003: Interchange interventions test causal abstraction
 

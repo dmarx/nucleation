@@ -55,7 +55,6 @@ bears_on:
 - QUESTION-226
 ---
 <!-- inactive-ok-file: CLAIM-1755 ARG-285 — new; the claim this account corroborates and the entries filed with it on 2026-12-04 -->
-<!-- inactive-ok-file: NOTE-696 — Skimmed; the reading this account rests on, as it says -->
 <!-- inactive-ok-file: CLAIM-127 — Proposed; the claims that cite this account, named in Connections -->
 <!-- inactive-ok-file: THEORY-491 — Proposed; named in Connections, not leaned on -->
 

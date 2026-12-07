@@ -48,7 +48,6 @@ summary: >-
   shots, not for guesses; the focus-to-neglect link weakened in their
   replications.
 ---
-<!-- inactive-ok-file: LIT-2147 — Unavailable, Proposed or new; cited from the reading of Shah, Shafir & Mullainathan (working paper) as open -->
 
 # THEORY-1458: Scarcity focus leads to costly borrowing
 

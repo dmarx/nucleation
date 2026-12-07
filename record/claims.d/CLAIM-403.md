@@ -128,7 +128,6 @@ works:
 <!-- inactive-ok-file: SYNTHESIS-058 — Proposed; cited in the note of 2026-11-13 with its standing -->
 <!-- inactive-ok-file: THEORY-1820 THEORY-1816 — Proposed, filed 2026-11-12 -->
 <!-- inactive-ok-file: THEORY-834 — Proposed; Collins's outsider within, cited as the standing condition before recognition, a reading that corroborates this claim, nothing here rests on it -->
-<!-- inactive-ok-file: LIT-1320 — Unavailable; Kwok, the work A25 quoted, which no lawful copy reached -->
 <!-- inactive-ok-file: THEORY-151 — Proposed; a claim this one cites and a reading that corroborates it, nothing here rests on them -->
 <!-- inactive-ok-file: THEORY-1723 THEORY-1729 THEORY-1747 THEORY-1770 THEORY-1805 — filed from the exchange "luria experiment design", Proposed or Deferred; cited as filed alongside this entry -->
 

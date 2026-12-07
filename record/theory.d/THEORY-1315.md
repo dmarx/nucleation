@@ -43,8 +43,6 @@ summary: >-
 corroborates:
 - CLAIM-478
 ---
-<!-- inactive-ok-file: NOTE-1536 — Proposed, Open, Deferred, Unfetched, Unavailable or new; cited as open -->
-<!-- inactive-ok-file: LIT-720 — Unavailable; the earlier Scheffer paper, cited as context -->
 
 # THEORY-1315: Early warnings mark thresholds, not their kind
 

@@ -76,7 +76,6 @@ corroborates:
 - CLAIM-356
 ---
 <!-- inactive-ok-file: THEORY-2223 — Proposed; the reading of Howard, Gagné and Bureau, 2026-11-22 -->
-<!-- inactive-ok-file: LIT-1973 — Proposed, Open, Deferred or Unavailable; cited from the exchange "Assess SDT Coverage" of 2026-11-02 as open, works registered unread among them -->
 <!-- inactive-ok-file: THEORY-120 — Proposed; the hierarchical account, declared this one's rival -->
 <!-- inactive-ok-file: THEORY-029 THEORY-040 — Proposed; the bearing of this account on them is stated, nothing here rests on them -->
 

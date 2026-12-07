@@ -51,7 +51,7 @@ summary: >-
   and with the range of intervals studied. Proposed: one synthesis, by
   the same author, and the article unread.
 ---
-<!-- inactive-ok-file: LIT-2088 CASE-314 — Unfetched or new; the unread article and the entries filed on 2026-11-22 -->
+<!-- inactive-ok-file: CASE-314 — Unfetched or new; the unread article and the entries filed on 2026-11-22 -->
 
 # THEORY-2211: Lab motor skills decay faster than real ones
 

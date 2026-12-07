@@ -47,7 +47,6 @@ summary: >-
   proposals built on the gap, not part of it.
 ---
 <!-- inactive-ok-file: THEORY-023 THEORY-091 THEORY-094 THEORY-507 THEORY-577 THEORY-633 — Proposed; accounts named as rivals, neighbours or connections, not leaned on as premises -->
-<!-- inactive-ok-file: LIT-441 — Unavailable: the book is not lawfully readable online; named as where the decisive premise is defended, not leaned on -->
 
 # THEORY-694: Experience resists any functional explanation
 

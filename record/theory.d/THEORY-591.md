@@ -46,7 +46,6 @@ summary: >-
   tool use" half is offered as a bet. Rupert, the other critic, rejects
   the derived-content argument as question-begging.
 ---
-<!-- inactive-ok-file: LIT-412 — Unavailable; Clark's book, named as one of the replies, not leaned on -->
 <!-- inactive-ok-file: THEORY-528 THEORY-512 — Proposed; the rival account and a neighbouring critic, named in Connections, not leaned on -->
 
 # THEORY-591: Cognition is contingently bound to the brain

@@ -41,7 +41,6 @@ summary: >-
   positive view is a four-page sketch with no persistence conditions. It
   says nothing about agency or minds.
 ---
-<!-- inactive-ok-file: LIT-391 — Unavailable; List & Pettit's Group Agency, named for its "over and above" claim, which this account bears on but does not discuss -->
 <!-- inactive-ok-file: THEORY-575 — Proposed; the account that extends this one, filed in the same batch -->
 <!-- inactive-ok-file: THEORY-043 — Proposed; uses this paper in its body, named to say its promote_when does not move -->
 

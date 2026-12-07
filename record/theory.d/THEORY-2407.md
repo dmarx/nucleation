@@ -39,7 +39,7 @@ summary: >-
   2026-12-02). The wording is the assistant's (Claude, in this session);
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1359 LIT-3309 — the unread source and the entries not in force that the expected account is read against -->
+<!-- inactive-ok-file: CLAIM-1359 — the unread source and the entries not in force that the expected account is read against -->
 
 # THEORY-2407: Agents with varied final goals converge on instrumental goals
 

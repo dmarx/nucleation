@@ -35,7 +35,6 @@ summary: >-
   is the assistant's (Claude, in this session); adopting it is the
   owner's call.
 ---
-<!-- inactive-ok-file: LIT-3542 — Deferred or Proposed; the unread source and the held accounts the expected account is read against -->
 
 # THEORY-2491: Life is autonomy together with open-ended evolution
 

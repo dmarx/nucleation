@@ -44,7 +44,6 @@ summary: >-
   [LIT-647](../literature.d/LIT-647.md) mentions it. The evidence is comparative across models, with no
   intervention on the waves themselves. Read in its NOTE.
 ---
-<!-- inactive-ok-file: LIT-647 — Unavailable; cited in this filing of 2026-11-19 -->
 
 # THEORY-2048: Travelling waves extend RNN memory
 

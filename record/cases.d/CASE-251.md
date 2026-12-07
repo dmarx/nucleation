@@ -33,7 +33,6 @@ summary: >-
 ---
 <!-- inactive-ok-file: CASE-318 CLAIM-881 — new; the curation-completeness pilot and the claim filed from it, cited in the note of 2026-11-22 -->
 <!-- inactive-ok-file: LIT-2293 — Superseded by LIT-1399; cited as the duplicate the episode's correction found -->
-<!-- inactive-ok-file: LIT-1399 — Proposed, Unavailable; cited for what each holds, not as settled -->
 
 # CASE-251: Curation completeness study
 

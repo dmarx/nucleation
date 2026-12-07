@@ -39,7 +39,7 @@ summary: >-
   [CLAIM-151](../claims.d/CLAIM-151.md) is the premise four claims wait on. Named in [CLAIM-151](../claims.d/CLAIM-151.md) and
   [CLAIM-221](../claims.d/CLAIM-221.md). Filed by the backlog audit of 2026-11-19.
 ---
-<!-- inactive-ok-file: CLAIM-151 CLAIM-221 LIT-1040 — Proposed, Unavailable; cited in the backlog audit of 2026-11-19 -->
+<!-- inactive-ok-file: CLAIM-151 CLAIM-221 — Proposed, Unavailable; cited in the backlog audit of 2026-11-19 -->
 
 # LEAD-046: Settle the residue of the intention-based rival for teasing and reproach: read the intention-based line and run the elicited test the sounding case names, holding intention fixed and varying the audience's standing
 

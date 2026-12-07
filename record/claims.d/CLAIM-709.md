@@ -129,7 +129,6 @@ summary: >-
 ---
 <!-- unresolved-ok-file: CLAIM-tmpkivlz — the continuation filing's entries, folded into this record's at the reconciliation of 2026-11-18 and never merged; named for provenance -->
 <!-- inactive-ok-file: TERM-127 — filed from the continuation of the same exchange on 2026-11-17, Proposed -->
-<!-- inactive-ok-file: LIT-2671 — Proposed or Deferred; filed from the exchange "Assess Depp Heard Abuse" or its readings, cited with its standing -->
 <!-- inactive-ok-file: CLAIM-708 ARG-113 — filed with this claim, Proposed -->
 <!-- inactive-ok-file: TERM-124 — Proposed; the organizational form, domination and self-governance, cited with their standing -->
 
@@ -306,7 +305,7 @@ corresponds to the product of mental or intentional fault and the
 seriousness of the outcome", which a count of acts ignores. Relation: none.
 
 ## Note of 2026-11-17: Johnson, Hardesty et al., Stark and Mazinani and O'Connor, read
-<!-- inactive-ok-file: THEORY-1961 THEORY-1991 THEORY-1986 THEORY-1929 THEORY-1922 LIT-2751 LIT-2715 LIT-2675 LIT-2681 — new, Proposed, Unfetched or Unavailable; the readings filed on 2026-11-18 and the unread works they stand in for -->
+<!-- inactive-ok-file: THEORY-1961 THEORY-1991 THEORY-1986 THEORY-1929 THEORY-1922 — new, Proposed, Unfetched or Unavailable; the readings filed on 2026-11-18 and the unread works they stand in for -->
 
 Johnson 2006, Hardesty et al. 2015, Stark 2015 and Mazinani & O'Connor 2026, read ([NOTE-2066](../notes.d/NOTE-2066.md), [THEORY-1961](../theory.d/THEORY-1961.md); [NOTE-2046](../notes.d/NOTE-2046.md), [THEORY-1991](../theory.d/THEORY-1991.md); [NOTE-2061](../notes.d/NOTE-2061.md), [THEORY-1986](../theory.d/THEORY-1986.md); [NOTE-2000](../notes.d/NOTE-2000.md), [THEORY-1929](../theory.d/THEORY-1929.md)). Each THEORY now `corroborates` this claim, which does not rest on any of them.
 

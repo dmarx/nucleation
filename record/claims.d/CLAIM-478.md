@@ -130,14 +130,12 @@ bears_on:
 ---
 <!-- inactive-ok-file: THEORY-2291 THEORY-2300 THEORY-2301 THEORY-2292 THEORY-2298 THEORY-2279 — Proposed; readings of LEAD-094's batch, 2026-11-22 -->
 <!-- inactive-ok-file: CLAIM-1058 CLAIM-1088 THEORY-2276 ARG-220 — Proposed or new; the reading of Ott and Antonsen for LEAD-094 and the verdict filed from it -->
-<!-- inactive-ok-file: THEORY-2199 NOTE-2285 — Proposed or Skimmed; the reading of Toner and Tu (1998), 2026-11-22 -->
+<!-- inactive-ok-file: THEORY-2199 — Proposed or Skimmed; the reading of Toner and Tu (1998), 2026-11-22 -->
 <!-- inactive-ok-file: CLAIM-781 — Proposed; filed in the contribution of 2026-11-20 on hierarchy and hyperbolicity -->
 <!-- inactive-ok-file: CLAIM-755 — Proposed; cited in this filing of 2026-11-19 -->
-<!-- inactive-ok-file: NOTE-1536 — new or Proposed; readings of 2026-11-03 cited as open -->
 <!-- inactive-ok-file: CLAIM-473 — Proposed, Open, Rejected, Deferred or new; cited in the note of U15–U23, as open -->
 <!-- inactive-ok-file: CLAIM-327 — Proposed; the claims this rests on and sits beside, cited as open -->
 <!-- inactive-ok-file: THEORY-1343 — Proposed; the large-system argument of a reading cited as open -->
-<!-- inactive-ok-file: LIT-1638 LIT-1671 LIT-1632 — Deferred; registered from the same exchange, unread, cited for what they are standardly cited for -->
 <!-- inactive-ok-file: CASE-207 — Proposed or new; entries of 2026-11-05 from the pasted synthesis on constraint architectures, cited as open -->
 <!-- inactive-ok-file: CLAIM-805 — Proposed; filed 2026-11-21 from the exchange "Rich Get Richer Power Laws" -->
 <!-- inactive-ok-file: ARG-125 — new and Proposed or Rejected, filed from the exchange "Rich Get Richer Power Laws" on 2026-11-21 -->

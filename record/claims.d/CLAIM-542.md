@@ -60,8 +60,6 @@ summary: >-
   the allocation across channels.
 ---
 <!-- inactive-ok-file: CLAIM-1722 CLAIM-1791 — Proposed, Rejected or new; entries this filing cites as open -->
-<!-- inactive-ok-file: NOTE-1536 — Proposed, Open, Deferred, Unfetched, Unavailable or new; cited as open -->
-<!-- inactive-ok-file: LIT-1997 — Proposed, Open, Deferred or Unavailable; cited from the exchange "Assess SDT Coverage" of 2026-11-02 as open, works registered unread among them -->
 
 # CLAIM-542: Sensitivity does not fix control's allocation
 

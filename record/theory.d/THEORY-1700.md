@@ -34,7 +34,6 @@ summary: >-
   preferences are "sufficiently uncorrelated" (their correlation bounds, a
   strengthening of lower Fréchet bounds).
 ---
-<!-- inactive-ok-file: NOTE-1746 — Skimmed; the reading filed from the same exchange -->
 
 # THEORY-1700: RUM-consistent data needn't come from maximizers
 

@@ -69,11 +69,9 @@ summary: >-
 answers:
 - QUESTION-265
 ---
-<!-- inactive-ok-file: NOTE-2392 — new, Proposed or Skimmed; filed by the lead run of 2026-11-23 -->
 <!-- inactive-ok-file: THEORY-2216 — Proposed; the reading of Mulgan, 2026-11-22 -->
 
 <!-- inactive-ok-file: CLAIM-432 — Proposed; the claims and reading this objection argues from or against, cited as open -->
-<!-- inactive-ok-file: LIT-1432 — Unavailable, no lawful full text; its abstract's "as if", not leaned on as read -->
 
 # CLAIM-431: Corporate remorse cannot be told from prudence
 

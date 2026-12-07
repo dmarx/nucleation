@@ -99,7 +99,6 @@ complements:
 bears_on:
 - QUESTION-028
 ---
-<!-- inactive-ok-file: LIT-2533 — Deferred; filed from the exchange of 2026-11-12, unread -->
 <!-- inactive-ok-file: CASE-222 — filed from the same exchange, Proposed -->
 <!-- inactive-ok-file: QUESTION-007 — Deferred; named only in the owner's question as quoted -->
 <!-- inactive-ok-file: THEORY-273 — Proposed; corroborates this claim, cited under what it does not say -->

@@ -32,7 +32,6 @@ source:
 corroborates:
 - CLAIM-523
 ---
-<!-- inactive-ok-file: LIT-2685 — Proposed or Deferred; filed from the exchange "Assess Depp Heard Abuse" or its readings, cited with its standing -->
 # THEORY-1918: Platforms cheapen exit, lack effective voice
 
 ## Source

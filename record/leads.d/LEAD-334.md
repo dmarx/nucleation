@@ -31,7 +31,7 @@ summary: >-
   swaps the signal. Stage idea. The wording is the assistant's (Claude, in
   this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1570 LIT-3323 LIT-3322 LIT-3324 LIT-3326 — Proposed, Open, Deferred or new; filed or registered on 2026-11-28 -->
+<!-- inactive-ok-file: CLAIM-1570 — Proposed, Open, Deferred or new; filed or registered on 2026-11-28 -->
 
 # LEAD-334: Read the hyper-palatability and feed-engagement literature for a selection loop on the captured behaviour
 

@@ -58,7 +58,6 @@ summary: >-
   does not say that the private majority agrees.
 ---
 <!-- inactive-ok-file: THEORY-1114 — Open, Proposed or Deferred; the question answered, the reading and unread work it derives from, and its companion claim -->
-<!-- inactive-ok-file: LIT-1791 — Unfetched; Turner 2005, cited in the body for the step from prototypicality to influence, unread, no edge (ADR-058) -->
 
 # CLAIM-493: Outside conflict makes extremes prototypical
 

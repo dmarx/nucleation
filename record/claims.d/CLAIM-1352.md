@@ -60,7 +60,7 @@ summary: >-
   support ([CLAIM-1454](CLAIM-1454.md), [ARG-261](../arguments.d/ARG-261.md)). The wording is A's; adopting it is the
   owner's call.
 ---
-<!-- inactive-ok-file: ARG-261 CASE-430 CLAIM-169 CLAIM-1454 LIT-3273 — Deferred, Proposed, Rejected; filed, registered or cited in the filing of 2026-11-26 from the exchange "Alignment consequences brainstorm" -->
+<!-- inactive-ok-file: ARG-261 CASE-430 CLAIM-169 CLAIM-1454 — Deferred, Proposed, Rejected; filed, registered or cited in the filing of 2026-11-26 from the exchange "Alignment consequences brainstorm" -->
 
 # CLAIM-1352: Competence and valuation can sustain an interest
 

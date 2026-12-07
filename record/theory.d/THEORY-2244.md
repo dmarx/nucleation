@@ -35,7 +35,6 @@ summary: >-
   in a minority of those who relapsed. Proposed until replicated in
   another sample; it is not evidence of hysteresis.
 ---
-<!-- inactive-ok-file: LIT-3119 — Proposed or Deferred; the account whose promote_when it bears on, and the single-patient study it replicates -->
 
 # THEORY-2244: Critical slowing precedes some relapses, weakly
 

@@ -26,7 +26,6 @@ summary: >-
   its side of each hyperplane only implicitly (p. 89).
 ---
 
-<!-- inactive-ok-file: LIT-332 LIT-359 — Unavailable; Zaslavsky's own texts, named as what the notes do not cite -->
 
 # THEORY-430: Arrangement region counts depend only on poset
 

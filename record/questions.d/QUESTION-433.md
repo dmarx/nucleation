@@ -18,7 +18,6 @@ summary: >-
   synthesis finds the same is this question.
 ---
 <!-- inactive-ok-file: CASE-314 THEORY-2211 — new; filed for LEAD-124 on 2026-11-22 -->
-<!-- inactive-ok-file: LIT-2088 — Unfetched; the article the dissertation stands in for -->
 
 # QUESTION-433: Does an independent meta-analysis or large longitudinal study of procedural skill retention over months find a roughly linear decline of about 0.05 to 0.1 standard deviations a month, about half of training gains lost within six to fifteen months, and slower decline when intermittent practice other than an earlier retention test falls in the interval?
 

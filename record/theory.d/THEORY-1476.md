@@ -41,7 +41,6 @@ summary: >-
   measurement. It does not track the displaced or measure the social ties
   the clearances broke. It complements the city-level [THEORY-1470](THEORY-1470.md).
 ---
-<!-- inactive-ok-file: NOTE-1680 — Skimmed, Proposed or new; cited from the reading of LaVoice (2024) as open -->
 
 # THEORY-1476: Urban renewal targeted black neighbourhoods
 

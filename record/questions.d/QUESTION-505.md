@@ -25,7 +25,7 @@ summary: >-
 ---
 <!-- inactive-ok-file: THEORY-2169 THEORY-2172 — Proposed; the readings of 2026-11-22 cited in the notes -->
 <!-- inactive-ok-file: CLAIM-795 CLAIM-830 CLAIM-824 CLAIM-815 CLAIM-803 THEORY-2150 — Proposed or new; claims filed from the same exchange and held claims and readings that give exponents -->
-<!-- inactive-ok-file: THEORY-2176 THEORY-2175 THEORY-2177 CLAIM-857 LIT-3005 — Proposed or Unfetched; the readings of 2026-11-22, the assistant's condition on the spread, and Kesten's work, read through neighbours -->
+<!-- inactive-ok-file: THEORY-2176 THEORY-2175 THEORY-2177 CLAIM-857 — Proposed or Unfetched; the readings of 2026-11-22, the assistant's condition on the spread, and Kesten's work, read through neighbours -->
 
 # QUESTION-505: What fixes the exponent a given mechanism for a power law produces: geometry, dimension, a balance of growth against loss, or the distribution of an underlying parameter?
 

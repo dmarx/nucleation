@@ -39,7 +39,6 @@ summary: >-
   of 2026-11-19.
 ---
 <!-- inactive-ok-file: CASE-320 CLAIM-884 LIT-005 LIT-049 THEORY-607 — new, filed 2026-11-22 from LEAD-167's computation, and the Proposed papers and reading it bears on -->
-<!-- inactive-ok-file: LIT-1940 — Deferred; Black et al.'s own model, named as not reproduced -->
 
 # LEAD-167: Compute Bourrat's individuality measures on a model of an evolutionary transition
 

@@ -35,7 +35,7 @@ summary: >-
   is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-431 CLAIM-432 CLAIM-1551 DISTINCTION-010 LIT-3328 LIT-3330 LIT-3337 TERM-205 — Proposed, Deferred, Unfetched or new; filed or cited in the filing of 2026-11-28 from the exchange "Hyper Palatable Foods Explained" -->
+<!-- inactive-ok-file: CLAIM-431 CLAIM-432 CLAIM-1551 DISTINCTION-010 TERM-205 — Proposed, Deferred, Unfetched or new; filed or cited in the filing of 2026-11-28 from the exchange "Hyper Palatable Foods Explained" -->
 
 # TERM-203: organizational compassion
 

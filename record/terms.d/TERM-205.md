@@ -31,7 +31,7 @@ summary: >-
   Explained"); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: DISTINCTION-010 LIT-3337 TERM-203 — Proposed, Deferred, Unfetched or new; filed or cited in the filing of 2026-11-28 from the exchange "Hyper Palatable Foods Explained" -->
+<!-- inactive-ok-file: DISTINCTION-010 TERM-203 — Proposed, Deferred, Unfetched or new; filed or cited in the filing of 2026-11-28 from the exchange "Hyper Palatable Foods Explained" -->
 
 # TERM-205: self-oriented regulation of another's distress
 

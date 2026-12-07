@@ -32,7 +32,7 @@ summary: >-
   From the record's Deferred and Unfetched works. Filed by the backlog
   audit of 2026-11-19.
 ---
-<!-- inactive-ok-file: CLAIM-167 LIT-2265 — Deferred, Proposed; cited in the backlog audit of 2026-11-19 -->
+<!-- inactive-ok-file: CLAIM-167 — Deferred, Proposed; cited in the backlog audit of 2026-11-19 -->
 
 # LEAD-023: Read the rest of the dynamics batch: synchrony, sheaves and time-varying data
 

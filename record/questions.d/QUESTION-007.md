@@ -25,7 +25,6 @@ summary: >-
   all, gives it downward from an agent to its constituents, and not
   sideways between peers. Set aside with the authenticity line.
 ---
-<!-- inactive-ok-file: LIT-1904 — Unavailable; Lapoujade, the source of the parent's 'lesser existences', unread -->
 <!-- inactive-ok-file: CLAIM-016 CLAIM-096 CLAIM-104 — Deferred; set aside, and cited to say what was set aside with it -->
 <!-- inactive-ok-file: THEORY-151 THEORY-414 — Proposed; cited in the note of 2026-10-21, nothing here rests on them -->
 

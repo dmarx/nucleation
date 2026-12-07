@@ -35,7 +35,6 @@ summary: >-
   long plateau on the singularity is a noise-driven walk along a line of
   equivalent models, not a slow decay along a degenerate direction.
 ---
-<!-- inactive-ok-file: LIT-3017 — Deferred, registered 2026-11-21 from this reading, unread -->
 
 # THEORY-2164: Overlap singularities are Milnor-like attractors
 

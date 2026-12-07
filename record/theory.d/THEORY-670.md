@@ -41,7 +41,6 @@ summary: >-
   standing tendency to an inanimate object. Finks and masks are left
   unsolved, and dispositions of fundamental science are set aside.
 ---
-<!-- inactive-ok-file: LIT-144 — Unavailable; named as the held work whose counterfactual semantics this account bears on, not leaned on -->
 <!-- inactive-ok-file: THEORY-092 — Proposed; a neighbouring account of capacity ascriptions, named for comparison -->
 
 # THEORY-670: Dispositions are restricted possibilities

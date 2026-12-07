@@ -44,7 +44,7 @@ summary: >-
   not bear on the direction of fit as inference against checking.
   Proposed until a model shows the meaning explanations consistent.
 ---
-<!-- inactive-ok-file: ARG-249 ARG-253 ARG-255 CLAIM-1208 CLAIM-1289 CLAIM-949 TERM-152 TERM-153 TERM-154 NOTE-2419 — Proposed or Skimmed; the reading, the arguments and claims filed from it, and the entries it bears on -->
+<!-- inactive-ok-file: ARG-249 ARG-253 ARG-255 CLAIM-1208 CLAIM-1289 CLAIM-949 TERM-152 TERM-153 TERM-154 — Proposed or Skimmed; the reading, the arguments and claims filed from it, and the entries it bears on -->
 
 # THEORY-2307: Assertion is of judgements; propositions are sets
 

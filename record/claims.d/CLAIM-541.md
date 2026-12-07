@@ -71,7 +71,7 @@ summary: >-
   claims. A18 §7's statement that OGY gives "persistent" effects is
   corrected: OGY's effect lasts only while the control continues.
 ---
-<!-- inactive-ok-file: CLAIM-162 CLAIM-337 LIT-910 LIT-1972 LIT-1994 LIT-1997 — Proposed, Open, Deferred or Unavailable; cited from the exchange "Assess SDT Coverage" of 2026-11-02 as open, works registered unread among them -->
+<!-- inactive-ok-file: CLAIM-162 CLAIM-337 — Proposed, Open, Deferred or Unavailable; cited from the exchange "Assess SDT Coverage" of 2026-11-02 as open, works registered unread among them -->
 
 # CLAIM-541: Wu-wei as well-placed control
 

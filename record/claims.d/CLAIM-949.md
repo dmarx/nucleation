@@ -54,7 +54,7 @@ summary: >-
   assistant's knowledge and wait on [LEAD-215](../leads.d/LEAD-215.md). The wording is the
   assistant's (Claude, in this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: LIT-3213 THEORY-2309 ARG-244 — Proposed or Unavailable; the reading of Kleene through van Oosten that the dated note of 2026-11-22 cites -->
+<!-- inactive-ok-file: THEORY-2309 ARG-244 — Proposed or Unavailable; the reading of Kleene through van Oosten that the dated note of 2026-11-22 cites -->
 
 <!-- inactive-ok-file: THEORY-2310 ARG-247 CLAIM-1327 — Proposed; the reading of Dunfield and Krishnaswami (2021) and the entries filed from it, or the entries it bears on -->
 <!-- inactive-ok-file: CLAIM-943 TERM-152 — Proposed or Open; the claims, terms and lead this joins -->
@@ -314,7 +314,7 @@ kept apart from statements, and their proofs as solutions". The text and
 status are unchanged; revising them is the owner's call.
 
 ## Note of 2026-11-25: Martin-Löf, read
-<!-- inactive-ok-file: THEORY-2307 NOTE-2419 ARG-249 ARG-253 ARG-255 CLAIM-1208 CLAIM-1289 — Proposed or Skimmed; filed from the reading for LEAD-215 -->
+<!-- inactive-ok-file: THEORY-2307 ARG-249 ARG-253 ARG-255 CLAIM-1208 CLAIM-1289 — Proposed or Skimmed; filed from the reading for LEAD-215 -->
 
 Martin-Löf 1984, Intuitionistic Type Theory ([THEORY-2307](../theory.d/THEORY-2307.md),
 corroborates; [NOTE-2419](../notes.d/NOTE-2419.md), Skimmed; [LIT-3232](../literature.d/LIT-3232.md)), the source this

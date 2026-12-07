@@ -109,11 +109,9 @@ summary: >-
 <!-- inactive-ok-file: THEORY-1861 CLAIM-603 — Proposed; cited in the note of 2026-12-02 -->
 <!-- inactive-ok-file: THEORY-1839 THEORY-1863 THEORY-1859 THEORY-1848 THEORY-1856 — filed from the stand-ins of 2026-11-13, Proposed -->
 <!-- inactive-ok-file: ARG-109 THEORY-1849 THEORY-1854 THEORY-1862 — filed from the exchange "Analyze technological civilization trap" or its readings of 2026-11-13, Proposed -->
-<!-- inactive-ok-file: NOTE-1928 — filed from the exchange "Analyze technological civilization trap" or its readings of 2026-11-13, Skimmed -->
 <!-- inactive-ok-file: CLAIM-624 — Proposed; the duty of answerability A23 tied accountability to, cited with its standing -->
 <!-- inactive-ok-file: CLAIM-670 — Proposed; the record's nearest claims, cited with their standing -->
 
-<!-- inactive-ok-file: NOTE-1921 — filed from the readings of 2026-11-13, Skimmed; Illich, a two-page excerpt -->
 
 # CLAIM-682: Three-condition test for dominating dependence
 

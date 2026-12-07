@@ -58,7 +58,6 @@ summary: >-
   report of how the memo supports the rest; the further claim is
   THEORY-1239, Proposed.
 ---
-<!-- inactive-ok-file: LIT-334 — Unavailable; Gärdenfors's conceptual spaces, named as a neighbouring account, not leaned on -->
 <!-- inactive-ok-file: THEORY-057 THEORY-541 — Proposed; accounts that cite the same memo, named in Connections, not leaned on -->
 
 # THEORY-462: Monotonic logic can't represent displaced defaults

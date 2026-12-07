@@ -36,7 +36,7 @@ summary: >-
   The wording is the assistant's (Claude, in this session); adopting it is
   the owner's call.
 ---
-<!-- inactive-ok-file: LIT-762 THEORY-1726 — the unread source and the entries not in force that the expected account is read against -->
+<!-- inactive-ok-file: THEORY-1726 — the unread source and the entries not in force that the expected account is read against -->
 
 # THEORY-2385: Typed hypertext can capture exploratory design deliberation
 

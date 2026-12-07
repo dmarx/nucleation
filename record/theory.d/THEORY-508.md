@@ -41,7 +41,6 @@ corroborates:
 - CLAIM-172
 ---
 
-<!-- inactive-ok-file: LIT-524 — Unavailable: Nicolis & Prigogine 1977; cited only as the review's source for the far-from-equilibrium condition on oscillation -->
 
 # THEORY-508: BZ oscillation is a bromide-switched relaxation
 

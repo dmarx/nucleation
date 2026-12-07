@@ -34,8 +34,6 @@ summary: >-
   argument by example.
 ---
 <!-- inactive-ok-file: THEORY-2238, THEORY-2239, THEORY-2240 — Proposed; readings filed by LEAD-056, cited for what they show -->
-<!-- inactive-ok-file: LIT-3106 — Unfetched; the Nafaanra paper, not reached -->
-<!-- inactive-ok-file: LIT-3109, LIT-3110, LIT-3112, LIT-3111 — Deferred; registered by LEAD-056, unread -->
 <!-- inactive-ok-file: ARG-205 — Proposed; the support judgement filed by LEAD-056 -->
 
 # THEORY-159: A term's value is set by its coexisting terms

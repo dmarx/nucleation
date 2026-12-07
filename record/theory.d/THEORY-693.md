@@ -39,8 +39,6 @@ summary: >-
   given. It does not treat a speaker who animates someone else's stance,
   which it sets aside for Goffman.
 ---
-<!-- inactive-ok-file: LIT-504 LIT-477 — Unavailable; Tomasello and Gilbert, unread, named as the reader's connection and not leaned on -->
-<!-- inactive-ok-file: LIT-780 — Unavailable; Goffman's Forms of Talk, unread, named as what the chapter sets aside -->
 
 # THEORY-693: Evaluation, positioning, alignment: one stance
 

@@ -19,7 +19,6 @@ summary: >-
   states, and whether any logically reversible step has a positive floor
   are open.
 ---
-<!-- inactive-ok-file: LIT-328 — Unavailable; named as the reading that would add the original statement -->
 
 # QUESTION-215: Does Landauer's bound hold without assuming reversible microdynamics, and does any logically reversible operation have a positive entropy floor?
 

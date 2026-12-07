@@ -21,7 +21,7 @@ summary: >-
   Offered on 2026-11-26 in filing [CLAIM-1413](../claims.d/CLAIM-1413.md), whose attribution of the owner's sense of 'valence toward' to Lewin is from memory and has to be checked. The wording is the assistant's (Claude, in this session);
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1413 LIT-3308 THEORY-2329 — new or Proposed; the entries this lead would advance and the works it names -->
+<!-- inactive-ok-file: CLAIM-1413 THEORY-2329 — new or Proposed; the entries this lead would advance and the works it names -->
 
 # LEAD-320: Read Lewin on valence as an outcome's pull, against reading C
 

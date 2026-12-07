@@ -38,7 +38,6 @@ summary: >-
 <!-- inactive-ok-file: CLAIM-616 — filed from the same exchange, Proposed -->
 <!-- inactive-ok-file: THEORY-1353 — Proposed or Open; cited from the reading of Dong (2026) as open -->
 <!-- inactive-ok-file: THEORY-1095 — Proposed; the stabilization reading, cited as open -->
-<!-- inactive-ok-file: LIT-1642 LIT-1664 — Deferred; registered from the same exchange, unread -->
 <!-- inactive-ok-file: CLAIM-157 — Proposed or Open; neighbours cited as open -->
 <!-- inactive-ok-file: CASE-258 — Proposed; the assistant's rerun of Sun et al.'s fairy circles, cited in the note of 2026-11-14 -->
 <!-- inactive-ok-file: THEORY-1834 — Proposed; the reading of Zelnik et al. (2015), cited in the note of 2026-11-14 as bearing, not answering -->

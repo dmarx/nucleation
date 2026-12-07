@@ -12,7 +12,7 @@ summary: >-
   and `Unfetched`. Each is settled without being replaced, so a citation of
   one is sound and wants no `inactive-ok`. The citation warning then reports
   what is replaced or undecided. Left to the owner: a Rejected ARG, which the
-  record cites to say where a conclusion's standing lives (ADR-136), and a
+  record cites to say where a conclusion's standing lives ([ADR-136](ADR-136.md)), and a
   Dissolved QUESTION. Rejected: a `settled` (absorbing) list beside it, which
   no consumer needs yet; and writing `inactive-ok` for these citations, as
   now. From the lint review of 2026-12-07 (dmarx/nucleation#1020), its
@@ -38,7 +38,7 @@ them cite entries that are settled but not replaced:
 Citing them is how the record says what it already knows, and an excuse
 written for each would bury the citations that do need one.
 
-The owner, on #1020, proposed a declaration of states "still safely
+The owner, on [#1020](https://github.com/dmarx/nucleation/issues/1020), proposed a declaration of states "still safely
 citable ... without them necessarily being absorbing (e.g. skimmed notes)",
 and chose "citable alone for now". luria adds the key, `also_citable`, in
 dmarx/luria#430. The `active` word is implied there and refused if listed,

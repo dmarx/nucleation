@@ -61,7 +61,6 @@ summary: >-
   Contracts, and Systemic Normativity'); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: LIT-3230 — Proposed, Deferred or Rejected; entries filed from the exchange 'Memes, Contracts, and Systemic Normativity' and held entries it is read against, cited whatever their standing -->
 
 # CLAIM-1249: Manufactured doubt raises the action threshold
 
@@ -105,7 +104,6 @@ figure ([CLAIM-1275](CLAIM-1275.md)) to a documented kind of campaign.
 
 ## Note of 2026-11-26: the exchange "Alignment consequences brainstorm" (ChatGPT, U5–A8, U6–A11)
 
-<!-- inactive-ok-file: LIT-3289 — new or Proposed; the case and registration of 2026-11-26, and the held claim A sets beside this one -->
 
 An illustration filed. A8 §1 of the exchange, answering the owner's
 request for documented cases, gives the tobacco industry's conduct as a

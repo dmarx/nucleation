@@ -32,7 +32,6 @@ summary: >-
   GD8–GD17) to induce gut dysbiosis. Dams' microbiota lost diversity (Chao1,
   Shannon; PERMANOVA R² = 0.77).
 ---
-<!-- inactive-ok-file: NOTE-1738 — Skimmed; the reading filed from the same exchange -->
 
 # THEORY-1702: Maternal dysbiosis linked to pup brain changes
 

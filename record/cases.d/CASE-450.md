@@ -45,7 +45,6 @@ summary: >-
   from its prior knowledge of More Work for Mother; adopting it is the
   owner's call.
 ---
-<!-- inactive-ok-file: LIT-3427 — Deferred; the unread work that reports the case -->
 
 # CASE-450: Appliances that did not shorten the housewife's week
 

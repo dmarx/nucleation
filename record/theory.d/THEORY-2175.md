@@ -37,7 +37,7 @@ summary: >-
   a Markov chain with no reinforcement. Proposed until the derivation is
   checked independently.
 ---
-<!-- inactive-ok-file: CLAIM-795 THEORY-2150 LIT-3040 — Proposed, Deferred or new; this account's reading and the entries it bears on -->
+<!-- inactive-ok-file: CLAIM-795 THEORY-2150 — Proposed, Deferred or new; this account's reading and the entries it bears on -->
 
 # THEORY-2175: Jumping to lower states yields 1/i visits
 

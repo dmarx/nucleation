@@ -42,7 +42,6 @@ summary: >-
   external store is run or cited. The step from "different fine-grained
   kinds" to "no useful coarse kind" is a challenge plus conservatism.
 ---
-<!-- inactive-ok-file: LIT-412 — Unavailable; Clark's book, named for its chapter answering this paper, not leaned on -->
 <!-- inactive-ok-file: THEORY-512 THEORY-591 — Proposed; the rival account and a neighbouring critic, named in Connections, not leaned on -->
 
 # THEORY-528: Embedded cognition explains extended cases

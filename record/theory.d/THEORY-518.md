@@ -39,7 +39,6 @@ summary: >-
   (relative distances), and static embeddings only are tested.
 ---
 <!-- inactive-ok-file: THEORY-159 THEORY-665 — Proposed; neighbouring relational accounts of meaning, cited as open -->
-<!-- inactive-ok-file: LIT-106 — Unavailable; Marabini on Brandom, a seeded skim, named and not leaned on -->
 <!-- inactive-ok-file: LIT-208 — Proposed; the reading that sources this account, which is itself Proposed and says so -->
 
 # THEORY-518: Holism's meaning instability is local and graded

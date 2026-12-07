@@ -56,7 +56,6 @@ summary: >-
 bears_on:
 - QUESTION-409
 ---
-<!-- inactive-ok-file: LIT-2147 — Unavailable, Proposed or new; cited from the reading of Shah, Mullainathan & Shafir (2018) as open -->
 
 # THEORY-1484: Scarcity borrowing replicates, but smaller
 

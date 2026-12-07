@@ -45,7 +45,7 @@ draws_on:
 - THEORY-072
 ---
 <!-- inactive-ok-file: THEORY-072 THEORY-071 — Proposed; the demarcation and the agency reading that use this sense, cited as open -->
-<!-- inactive-ok-file: NOTE-2435 TERM-249 — new or Unfetched; cited in the note of 2026-12-04 -->
+<!-- inactive-ok-file: TERM-249 — new or Unfetched; cited in the note of 2026-12-04 -->
 
 # TERM-070: organizational closure
 

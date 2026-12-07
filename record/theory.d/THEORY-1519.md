@@ -58,7 +58,6 @@ summary: >-
   general irony, not for this. It says nothing about the skill the user
   loses on the easy share.
 ---
-<!-- inactive-ok-file: LIT-2225 — Unavailable; the unread original this reading stands in for -->
 
 # THEORY-1519: Generative AI polarizes task complexity
 

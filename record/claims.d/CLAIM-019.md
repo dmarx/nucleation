@@ -43,7 +43,6 @@ summary: >-
 complements:
 - CLAIM-146
 ---
-<!-- inactive-ok-file: LIT-775 — Unavailable; unread here or set aside, cited as what the exchange or manuscript names and not leaned on -->
 
 # CLAIM-019: Lévi-Strauss is direct prior art for transport
 

@@ -40,7 +40,6 @@ summary: >-
   2026-12-02). The wording is the assistant's (Claude, in this session);
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: LIT-3596 — Deferred; the unread source of the expected account -->
 
 # THEORY-2517: A quantizer designed for the downstream estimation task needs far fewer bits than one designed to reconstruct the signal
 

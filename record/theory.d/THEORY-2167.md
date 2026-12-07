@@ -41,7 +41,7 @@ summary: >-
   account of why simple effective theories exist. It grounds [CLAIM-820](../claims.d/CLAIM-820.md)
   ([ARG-164](../arguments.d/ARG-164.md)) and is drawn on by [TERM-135](../terms.d/TERM-135.md) and [TERM-140](../terms.d/TERM-140.md).
 ---
-<!-- inactive-ok-file: LIT-3029 ARG-164 CLAIM-820 — Proposed, Deferred or new; the reading, the work it restates and the entries it bears on -->
+<!-- inactive-ok-file: ARG-164 CLAIM-820 — Proposed, Deferred or new; the reading, the work it restates and the entries it bears on -->
 
 # THEORY-2167: Hyperribbon ubiquity is empirical, not proven
 

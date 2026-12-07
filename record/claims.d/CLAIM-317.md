@@ -47,7 +47,6 @@ summary: >-
 ---
 <!-- inactive-ok-file: THEORY-406 — Proposed; the reading of boyd this claim grounds in, resting on the same skim -->
 <!-- inactive-ok-file: CLAIM-196 — Proposed; the claim this was split from, which rests on it, cited as open -->
-<!-- inactive-ok-file: NOTE-1432 — Skimmed; the reading of boyd the dated notes cite -->
 
 # CLAIM-317: Networked media collapse kept-apart audiences
 

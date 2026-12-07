@@ -72,13 +72,8 @@ summary: >-
   games to news.
 ---
 <!-- inactive-ok-file: THEORY-1839 — filed from the stand-ins of 2026-11-13, Proposed -->
-<!-- inactive-ok-file: LIT-2574 — filed from the exchange "Analyze technological civilization trap" or its readings of 2026-11-13, Unavailable -->
 <!-- inactive-ok-file: ARG-088 THEORY-1655 THEORY-1709 — Proposed; filed from the same exchange -->
-<!-- inactive-ok-file: NOTE-1761 — Skimmed; the reading filed from the same exchange -->
-<!-- inactive-ok-file: NOTE-1750 — Skimmed; the reading filed from the same exchange -->
-<!-- inactive-ok-file: NOTE-1757 — Skimmed; the reading filed from the same exchange -->
 <!-- inactive-ok-file: ARG-091 — filed from the same exchange, Proposed -->
-<!-- inactive-ok-file: LIT-2416 LIT-2455 — Deferred; registered from the same exchange, unread -->
 
 # CLAIM-656: Attention revenue selects against investigation
 

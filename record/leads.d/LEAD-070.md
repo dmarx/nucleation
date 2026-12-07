@@ -26,7 +26,7 @@ summary: >-
   It settles the sign of clause 3 of [CLAIM-440](../claims.d/CLAIM-440.md). Named in [CLAIM-505](../claims.d/CLAIM-505.md). Filed
   by the backlog audit of 2026-11-19.
 ---
-<!-- inactive-ok-file: CLAIM-440 CLAIM-505 LIT-1445 LIT-1453 LIT-1456 LIT-1472 — Proposed, Unfetched; cited in the backlog audit of 2026-11-19 -->
+<!-- inactive-ok-file: CLAIM-440 CLAIM-505 — Proposed, Unfetched; cited in the backlog audit of 2026-11-19 -->
 
 # LEAD-070: Find where the effort that positive affect frees goes, measured against an ordering that participants' own conflicts reveal, reading Carver first-hand
 

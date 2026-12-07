@@ -34,7 +34,6 @@ summary: >-
   person's marginal benefit and the sum over N people, provision is
   Pareto-inefficiently low.
 ---
-<!-- inactive-ok-file: NOTE-1750 — Skimmed; the reading filed from the same exchange -->
 
 # THEORY-1678: Markets underprovide investigative journalism
 

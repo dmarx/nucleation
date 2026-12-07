@@ -72,7 +72,6 @@ bears_on:
 corroborates:
 - CLAIM-594
 ---
-<!-- inactive-ok-file: LIT-2131 — Unavailable; cited from the reading of Sobczak (2018) as open -->
 
 # THEORY-1440: 3D origami folds in a narrow 5 °C window
 

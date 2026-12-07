@@ -34,7 +34,6 @@ summary: >-
   cut. Together these answer Johnson and Lindenstrauss's Problem 4 in the
   negative, which the paper does not say.
 ---
-<!-- inactive-ok-file: LIT-1161 — Unavailable; Bourgain's paper, whose theorem this account takes as Linial, London and Rabinovich state it -->
 
 # THEORY-394: Metrics embed in ℓ₂ with O(log n) distortion
 

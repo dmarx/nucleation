@@ -40,7 +40,6 @@ summary: >-
   The wording is the assistant's (Claude, in this session); adopting it is
   the owner's call.
 ---
-<!-- inactive-ok-file: LIT-3430 — Deferred, Proposed or Open; the unread source and the entries the expected account is read against -->
 
 # THEORY-2353: Confidence in generative AI goes with less critical thinking, which shifts to verification and stewardship
 

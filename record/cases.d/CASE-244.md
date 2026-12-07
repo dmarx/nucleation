@@ -39,7 +39,6 @@ summary: >-
 ---
 <!-- inactive-ok-file: ARG-094 — Proposed; filed from the same exchange -->
 <!-- inactive-ok-file: CLAIM-660 — Proposed; filed from the same exchange -->
-<!-- inactive-ok-file: LIT-2457 LIT-2380 — Deferred; registered from the same exchange, unread -->
 
 # CASE-244: Toxoplasma gondii and ant-manipulating fungi
 

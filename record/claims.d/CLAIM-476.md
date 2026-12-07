@@ -105,8 +105,6 @@ summary: >-
   agential realism as a template. Of Barad, only her 2012 essay is read here
   (NOTE-1458), and it gives no general account of an apparatus.
 ---
-<!-- inactive-ok-file: LIT-1665 — Deferred; registered unread -->
-<!-- inactive-ok-file: LIT-1653 LIT-1657 LIT-1650 — Deferred or Unavailable; registered from the same exchange, unread, cited for what they are standardly cited for -->
 
 # CLAIM-476: Luria constitutes its record's objects
 
@@ -366,7 +364,7 @@ clause, which waits on a reading of [LIT-1657](../literature.d/LIT-1657.md).
 
 ## Note of 2026-10-31: Simondon's method as a second constitutive template
 
-<!-- inactive-ok-file: LIT-1648 TERM-087 — Unavailable, Open or Proposed; Simondon's book unread, the question filed from this note, and the term's senses -->
+<!-- inactive-ok-file: TERM-087 — Unavailable, Open or Proposed; Simondon's book unread, the question filed from this note, and the term's senses -->
 
 The parent paper ([LIT-1902](../literature.d/LIT-1902.md), p. 1366) quotes Simondon's English
 translation ([LIT-1648](../literature.d/LIT-1648.md), unread here, p. 14). Research "consists in

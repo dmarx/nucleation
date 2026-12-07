@@ -38,7 +38,6 @@ summary: >-
   from the agent. The definition of understanding it rests on is an
   explication, not a finding.
 ---
-<!-- inactive-ok-file: LIT-148 — Unavailable; named as a neighbour by the close reading, not as a result -->
 
 # THEORY-438: Deep nets' understanding is real but fractured
 

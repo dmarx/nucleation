@@ -46,7 +46,7 @@ summary: >-
   apply". Bencherki et al. ([LIT-1902](../literature.d/LIT-1902.md)) quote it exactly and then apply
   only its augmenting half, as a definition of agency.
 ---
-<!-- inactive-ok-file: LIT-1907 THEORY-1280 THEORY-1533 — Unavailable or Proposed; the book that reprints the source, the parent paper's claim set beside this, and the wide form -->
+<!-- inactive-ok-file: THEORY-1280 THEORY-1533 — Unavailable or Proposed; the book that reprints the source, the parent paper's claim set beside this, and the wide form -->
 
 # THEORY-1282: Affect is a felt shift in capacity to act
 

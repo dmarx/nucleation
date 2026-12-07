@@ -37,7 +37,6 @@ summary: >-
   (the owner, 2026-12-02). The wording is the assistant's (Claude, in
   this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: LIT-3607 — Deferred or Proposed; the unread source and the entries the expected account is read against -->
 
 # THEORY-2531: Minimizing the number of tokens does not by itself make a better tokenizer for language models
 

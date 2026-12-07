@@ -34,7 +34,6 @@ summary: >-
   not rise; the gain raises well-being. Registered as a stand-in, in part,
   for [LIT-1980](../literature.d/LIT-1980.md).
 ---
-<!-- inactive-ok-file: LIT-1980 — Unfetched; the work this reading stands in for, in part -->
 
 # THEORY-2213: Negative impact frustrates without ill-being
 

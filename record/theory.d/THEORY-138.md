@@ -28,7 +28,6 @@ summary: >-
   the record uses for what a causal claim asserts. This statement says
   nothing about invariance, proportionality or levels.
 ---
-<!-- inactive-ok-file: LIT-723 — Unavailable, unread; Making Things Happen, named as the unread book -->
 
 # THEORY-138: Causation is dependence under intervention
 

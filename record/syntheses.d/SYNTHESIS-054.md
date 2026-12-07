@@ -132,7 +132,6 @@ integrates:
 <!-- inactive-ok-file: SYNTHESIS-026 SYNTHESIS-036 SYNTHESIS-041 — Proposed; the audit this account follows and the other lines' accounts that also set out some of its components -->
 <!-- inactive-ok-file: CLAIM-173 — Rejected; a component, the objection CLAIM-167 answered -->
 <!-- inactive-ok-file: QUESTION-009 — Deferred; a component, the agent question set aside -->
-<!-- inactive-ok-file: QUESTION-092 QUESTION-242 QUESTION-243 QUESTION-248 QUESTION-263 QUESTION-287 — Answered; components, cited with their answers -->
 <!-- inactive-ok-file: TERM-053 — Superseded; named by QUESTION-084, cited for that link -->
 
 # SYNTHESIS-054: A gap-isolated block is proposed as one system

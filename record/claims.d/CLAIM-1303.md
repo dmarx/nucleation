@@ -63,7 +63,6 @@ summary: >-
   the owner's call.
 ---
 
-<!-- inactive-ok-file: LIT-3263 — Deferred; the work A11 cites for the conditions of valid intuition -->
 <!-- inactive-ok-file: CLAIM-1566 — Proposed or Open; filed from the exchange "Hyper Palatable Foods Explained" on 2026-11-28 -->
 
 # CLAIM-1303: Governance heuristics allocate authority

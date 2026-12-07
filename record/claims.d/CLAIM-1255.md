@@ -64,7 +64,7 @@ summary: >-
   call.
 ---
 
-<!-- inactive-ok-file: CLAIM-1301 CLAIM-1315 LIT-3205 LIT-3219 — Proposed, Deferred or Rejected; filed or cited in the filing of the exchange 'Memes, Contracts, and Systemic Normativity', whatever their standing -->
+<!-- inactive-ok-file: CLAIM-1301 CLAIM-1315 — Proposed, Deferred or Rejected; filed or cited in the filing of the exchange 'Memes, Contracts, and Systemic Normativity', whatever their standing -->
 
 # CLAIM-1255: Specification fidelity can coexist with drift
 

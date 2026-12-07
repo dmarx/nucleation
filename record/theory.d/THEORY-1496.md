@@ -68,7 +68,6 @@ bears_on:
 - QUESTION-398
 - QUESTION-386
 ---
-<!-- inactive-ok-file: LIT-2151 — Unavailable or new; cited from the reading of Rogers et al. (2017) as open -->
 
 # THEORY-1496: Handover lasts with funded, early-linked hosts
 

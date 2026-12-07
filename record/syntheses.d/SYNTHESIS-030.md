@@ -111,7 +111,6 @@ bears_on:
 ---
 <!-- inactive-ok-file: SYNTHESIS-105 — Proposed; the part account integrated on 2026-11-19 and its hinge -->
 <!-- inactive-ok-file: CASE-270 CASE-271 CASE-272 CASE-273 CASE-274 CASE-275 CLAIM-641 CLAIM-696 CLAIM-698 CLAIM-699 CASE-193 CASE-226 CLAIM-263 CLAIM-367 CLAIM-498 CLAIM-499 CLAIM-620 THEORY-196 THEORY-288 THEORY-614 — Proposed; components, citations and the decisions this account follows, with their standing -->
-<!-- inactive-ok-file: QUESTION-244 QUESTION-286 QUESTION-291 QUESTION-294 — Answered; components and citations, with their standing -->
 
 # SYNTHESIS-030: Learned structure: loose inquiries, may split
 

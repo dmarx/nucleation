@@ -71,7 +71,6 @@ summary: >-
 corroborates:
 - CLAIM-407
 ---
-<!-- inactive-ok-file: QUESTION-253 — Proposed or Answered; cited in the reading review's history note of 2026-11-11 -->
 
 # THEORY-852: Ideology and favors both cut Origo's coverage
 

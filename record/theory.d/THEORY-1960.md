@@ -45,7 +45,6 @@ summary: >-
   condition of independence). Proposed: the argument is unread. The wording
   is the reader's; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: NOTE-2047 — Skimmed; the reading -->
 
 # THEORY-1960: Legitimacy requires popular control of the state
 

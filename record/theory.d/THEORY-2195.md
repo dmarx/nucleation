@@ -28,7 +28,6 @@ summary: >-
   theorem does not need a regular lattice. Proposed until confirmed in a
   published source.
 ---
-<!-- inactive-ok-file: LIT-2985 — Unavailable -->
 <!-- inactive-ok-file: CLAIM-842 — Proposed -->
 
 # THEORY-2195: No continuous symmetry breaking in 1D or 2D

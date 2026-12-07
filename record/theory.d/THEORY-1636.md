@@ -29,7 +29,6 @@ summary: >-
   the machinery of change is inside the system, the space of permitted
   changes fixed by its designers.
 ---
-<!-- inactive-ok-file: NOTE-1718 — Skimmed; the reading of the source -->
 
 # THEORY-1636: CLOS is extensible via its metaobject protocol
 

@@ -18,7 +18,6 @@ summary: >-
   founding texts were never placed, so whether they are of the target kind
   is open scope, and it is this question.
 ---
-<!-- inactive-ok-file: LIT-301 LIT-342 — Unavailable; the founding texts this asks about -->
 
 # QUESTION-336: Do the founding texts of non-eliminative ontic structural realism (Ladyman 1998, French and Ladyman 2003, Every Thing Must Go) keep relata while denying them every intrinsic identity-fixing feature, and so fall within Chakravartty's dilemma?
 

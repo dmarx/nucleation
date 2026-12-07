@@ -93,7 +93,7 @@ summary: >-
   keeps the structural fact apart from tension and from dissonance.
 ---
 
-<!-- inactive-ok-file: THEORY-931 THEORY-936 THEORY-938 LIT-1474 — Proposed or Unavailable; learning-in-games readings and the dissonance model, cited with no edge -->
+<!-- inactive-ok-file: THEORY-931 THEORY-936 THEORY-938 — Proposed or Unavailable; learning-in-games readings and the dissonance model, cited with no edge -->
 
 # CLAIM-451: Cycling winning moves is nonintegrability
 

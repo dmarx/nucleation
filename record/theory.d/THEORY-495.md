@@ -158,7 +158,7 @@ bear on the rival; whether they exclude it is not settled by either
 reading.
 
 ## Note of 2026-11-20: developmental readings of 2026-11-20
-<!-- inactive-ok-file: THEORY-2121 THEORY-2108 THEORY-2113 LIT-2909 THEORY-2122 THEORY-2118 — Proposed or newly filed; readings and the claim cited -->
+<!-- inactive-ok-file: THEORY-2121 THEORY-2108 THEORY-2113 THEORY-2122 THEORY-2118 — Proposed or newly filed; readings and the claim cited -->
 
 Readings filed for the owner's question whether three-year-olds have the
 theory of mind a mutual-expectation reading of equal sharing needs. They

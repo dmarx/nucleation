@@ -74,7 +74,6 @@ uses:
 - TERM-045
 ---
 <!-- inactive-ok-file: CLAIM-198 — Proposed; the diachronic partner of this claim, open -->
-<!-- inactive-ok-file: NOTE-1432 — Skimmed; the reading of boyd the dated note cites -->
 
 # CLAIM-196: Roles only respectively available in disjoint contexts cannot conflict
 

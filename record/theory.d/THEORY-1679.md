@@ -34,7 +34,6 @@ summary: >-
   25(3) lets the Commission issue guidance on prominence of choices,
   repeated prompts and cancellation harder than sign-up.
 ---
-<!-- inactive-ok-file: NOTE-1754 — Skimmed; the reading filed from the same exchange -->
 
 # THEORY-1679: DSA bans dark patterns, needs a non-profiled feed
 

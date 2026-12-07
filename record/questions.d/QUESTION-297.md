@@ -51,8 +51,7 @@ summary: >-
   injury becomes part of its identity (chosen trauma, cultural trauma),
   which is the owner's extended self running backward in time.
 ---
-<!-- inactive-ok-file: NOTE-1785 — Skimmed; the reading filed from the same exchange -->
-<!-- inactive-ok-file: CLAIM-491 LIT-1740 LIT-1738 LIT-1764 LIT-1692 LIT-1715 LIT-1793 LIT-1718 LIT-1770 LIT-1701 LIT-1727 LIT-1679 — Open, Proposed or Deferred; the questions, claims, case and works the question is organised around, cited as open -->
+<!-- inactive-ok-file: CLAIM-491 — Open, Proposed or Deferred; the questions, claims, case and works the question is organised around, cited as open -->
 <!-- inactive-ok-file: CLAIM-1017 CLAIM-1182 CLAIM-1103 ARG-229 THEORY-2297 THEORY-2280 THEORY-2299 THEORY-2303 THEORY-2293 — filed by the lead run of 2026-11-23 -->
 
 # QUESTION-297: When the effects of trauma reach descendants who did not live through it, by which route do they travel: germline epigenetics, the womb, parenting, or a group's narrative and identity; and on the identity route, does an ancestor's injury become part of the descendant's self?

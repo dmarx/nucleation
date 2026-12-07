@@ -31,9 +31,7 @@ summary: >-
   of a social experience. Each has a corrective virtue, and each virtue is
   at once intellectual and ethical.
 ---
-<!-- inactive-ok-file: LIT-1004 — Unavailable; the book, known here only through this précis, filed with this skim on 2026-10-14; the directive lapses when its status changes -->
 <!-- inactive-ok-file: THEORY-317 — Proposed; the account filed from this reading -->
-<!-- inactive-ok-file: LIT-129 — Unavailable; the record's earlier unread filing on the topic, named and not leaned on -->
 
 # NOTE-832: Fricker — Epistemic Injustice (précis)
 

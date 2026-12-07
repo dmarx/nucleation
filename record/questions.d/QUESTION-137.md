@@ -19,7 +19,6 @@ summary: >-
   behave so is a separate question, and only a chain whose learners'
   prior is measured or set apart from the chain can answer it.
 ---
-<!-- inactive-ok-file: NOTE-596 — Skimmed; cited for what the chains did and did not measure, not leaned on -->
 
 # QUESTION-137: Do human transmission chains converge to the learners' independently measured prior where their responses behave as posterior samples, and depart from it as the MAP analysis predicts where they behave as maximizers?
 

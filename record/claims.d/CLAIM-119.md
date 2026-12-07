@@ -46,9 +46,7 @@ summary: >-
   A81, C6 and the manuscript without critique. The record holds Ganter
   and Wille unread.
 ---
-<!-- inactive-ok-file: QUESTION-025 — not in force; named in the line-hygiene history note as relation targets -->
 <!-- inactive-ok-file: LIT-267 — Proposed or open; cited as a qualification and an open question, not as settled -->
-<!-- inactive-ok-file: LIT-344 — Unavailable; unread here or set aside, cited as what the exchange or manuscript names and not leaned on -->
 
 # CLAIM-119: Communicative categories form a concept lattice
 

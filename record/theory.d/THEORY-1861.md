@@ -40,7 +40,6 @@ summary: >-
   still rests.
 ---
 <!-- inactive-ok-file: THEORY-1862 — filed from the exchange "Analyze technological civilization trap" or its readings of 2026-11-13, Proposed -->
-<!-- inactive-ok-file: NOTE-1921 — filed from the readings of 2026-11-13, Skimmed; Illich, a two-page excerpt -->
 
 # THEORY-1861: Tools replacing labour enslave their users
 

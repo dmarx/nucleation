@@ -41,7 +41,6 @@ summary: >-
 bears_on:
 - QUESTION-301
 ---
-<!-- inactive-ok-file: LIT-1714 NOTE-1312 — Skimmed or Unavailable; the works, notes, questions and claims the reading cites, cited with their standing -->
 
 # THEORY-1631: Lived immortality modes predict their consolation
 

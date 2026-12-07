@@ -31,8 +31,6 @@ summary: >-
   survey's report of Griesemer, not Griesemer; one of its page citations
   points to the wrong paper.
 ---
-<!-- inactive-ok-file: NOTE-2367 — Skimmed; the partial reading this account comes from -->
-<!-- inactive-ok-file: LIT-1932 LIT-1937 — Unavailable; Griesemer's papers this report stands in for -->
 
 # THEORY-2275: Reproducers develop and overlap with progeny
 

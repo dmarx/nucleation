@@ -25,7 +25,6 @@ summary: >-
   the criterion of the good life. A stand-in for [LIT-2592](../literature.d/LIT-2592.md); it
   qualifies [CLAIM-675](../claims.d/CLAIM-675.md)'s evaluative measure.
 ---
-<!-- inactive-ok-file: LIT-2592 — filed from the exchange "Analyze technological civilization trap" or its readings of 2026-11-13, Unavailable -->
 
 # THEORY-1866: Good life is resonance, not resources
 

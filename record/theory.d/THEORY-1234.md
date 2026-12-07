@@ -39,7 +39,6 @@ summary: >-
   depending on initialization. Its plots are three games, one
   temperature, compared by eye.
 ---
-<!-- inactive-ok-file: LIT-1501 — Unavailable; the model Kaisers and Tuyls correct, known here only through them -->
 
 # THEORY-1234: Replicator model fits FAQ, not plain Q-learning
 

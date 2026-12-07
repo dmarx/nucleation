@@ -62,7 +62,7 @@ summary: >-
   ([LIT-3352](../literature.d/LIT-3352.md), unread). The wording is A's (ChatGPT, in the exchange
   "Hyper Palatable Foods Explained"); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1569 LIT-3352 — Proposed or Deferred; the held neighbours, and entries filed from the same exchange -->
+<!-- inactive-ok-file: CLAIM-1569 — Proposed or Deferred; the held neighbours, and entries filed from the same exchange -->
 
 # CLAIM-1567: An activity can make itself indispensable by producing the demand it relieves
 

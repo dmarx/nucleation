@@ -53,7 +53,6 @@ summary: >-
   nothing of NLS, of gain or supply, or of strong loss. The wording is the
   reader's; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: LIT-2210 — Unavailable or Proposed; cited from the reading of Grimshaw, Smyth & Stepanyants (2018) as open -->
 
 # THEORY-1509: Damped solitons shrink and shed a shelf
 

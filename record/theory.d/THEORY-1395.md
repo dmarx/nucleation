@@ -69,7 +69,6 @@ summary: >-
 corroborates:
 - CLAIM-520
 ---
-<!-- inactive-ok-file: LIT-2038 — Unavailable; the unread original the neighbour cites, cited as open -->
 
 # THEORY-1395: POMDP value is piecewise-linear and convex
 

@@ -40,7 +40,7 @@ summary: >-
   The wording is the assistant's (Claude, in this session); adopting it is
   the owner's call.
 ---
-<!-- inactive-ok-file: LIT-3373 CLAIM-1393 — Deferred or Proposed; the unread source and the entries the expected account is read against -->
+<!-- inactive-ok-file: CLAIM-1393 — Deferred or Proposed; the unread source and the entries the expected account is read against -->
 
 # THEORY-2396: Amplifying a human with copies of the model builds a training signal for tasks the human cannot evaluate
 

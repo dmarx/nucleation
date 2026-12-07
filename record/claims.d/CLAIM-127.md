@@ -66,7 +66,6 @@ summary: >-
   laws indexed by intervention. The link to signalling is the record's
   extrapolation, and A129's own graph gives a second route to it.
 ---
-<!-- inactive-ok-file: NOTE-696 — Skimmed; the reading of four excerpts of Pearl, cited as a partial reading, which it is -->
 <!-- inactive-ok-file: CLAIM-052 — Proposed; open, and cited as open: the claim is under test, not settled -->
 
 # CLAIM-127: Framing should index the model, not its cover

@@ -12,7 +12,6 @@ summary: >-
 ---
 <!-- inactive-ok-file: LIT-208 — Proposed since its reading in NOTE-158: a seed from the same 2026-09-26 philosophy sweep, cross-referenced by the citing work's dossier -->
 
-<!-- inactive-ok-file: LIT-106 — Unavailable: this is the seeded skim of the paper, filed with it on 2026-09-26; the directive lapses when its status changes -->
 
 # NOTE-179: Brandom, inferentialism and meaning entitlement
 

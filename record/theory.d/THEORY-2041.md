@@ -59,7 +59,6 @@ summary: >-
 <!-- inactive-ok-file: CLAIM-767 — Proposed; filed in the contribution of 2026-11-20 on μP, depth scaling and modular duality -->
 <!-- inactive-ok-file: THEORY-2051 — Proposed; cited in this filing of 2026-11-19 -->
 
-<!-- inactive-ok-file: LIT-3028 — Proposed or new; the reading of Azizpour and colleagues, 2026-11-22, and the Deferred work it names -->
 
 # THEORY-2041: Trainable depth is set by a correlation scale
 

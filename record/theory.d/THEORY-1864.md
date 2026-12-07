@@ -30,7 +30,6 @@ summary: >-
   Technique as milieu; autonomy, unity, universality, totalization. A
   stand-in for [LIT-2576](../literature.d/LIT-2576.md); corroborates [CLAIM-677](../claims.d/CLAIM-677.md).
 ---
-<!-- inactive-ok-file: LIT-2576 — filed from the exchange "Analyze technological civilization trap" or its readings of 2026-11-13, Unavailable -->
 
 # THEORY-1864: Technique is an autonomous, total milieu
 

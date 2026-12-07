@@ -87,7 +87,6 @@ summary: >-
   giving standing, as an interpretation for QUESTION-461 to test.
 ---
 <!-- inactive-ok-file: CLAIM-614 CLAIM-624 — Proposed; the claims A6 §5 read the case against, cited with their standing -->
-<!-- inactive-ok-file: LIT-2528 LIT-2516 LIT-2537 — Unavailable; registered from the same exchange, unread -->
 
 # CASE-257: Public theatres of colonial Saint-Domingue
 

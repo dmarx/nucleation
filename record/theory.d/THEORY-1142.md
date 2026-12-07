@@ -124,7 +124,7 @@ Condition, in both directions.
   call arbitrary and perhaps wrong (p. 110).
 
 ## Note of 2026-11-25: Martin-Löf, read
-<!-- inactive-ok-file: THEORY-2307 NOTE-2419 CLAIM-949 — Proposed or Skimmed; filed for LEAD-215 -->
+<!-- inactive-ok-file: THEORY-2307 CLAIM-949 — Proposed or Skimmed; filed for LEAD-215 -->
 
 A contrast (no edge). [CLAIM-949](../claims.d/CLAIM-949.md) sets the record's model-theoretic account
 of specification, this theory's institutions, against type theory's

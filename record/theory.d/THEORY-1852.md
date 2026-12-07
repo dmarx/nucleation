@@ -32,7 +32,6 @@ summary: >-
   case of unemployment eroding skills that income transfers do not
   restore.
 ---
-<!-- inactive-ok-file: NOTE-1935 — filed from the exchange "Analyze technological civilization trap" or its readings of 2026-11-13, Skimmed -->
 
 # THEORY-1852: Development is expanding substantive freedoms
 

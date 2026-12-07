@@ -80,7 +80,6 @@ summary: >-
   than the parts used (THEORY-1090; QUESTION-283). It is independent evidence
   for [CLAIM-477](CLAIM-477.md), that constraints are realized by organization.
 ---
-<!-- inactive-ok-file: LIT-1660 — Unavailable; cited for what it is standardly cited for -->
 <!-- ref::uses-file: TERM-090 — the constraint the composite presents to its boundary once x₂ is eliminated, E_eff or a memory kernel, is TERM-090's effective boundary constraint -->
 <!-- ref::uses-file: TERM-091 — the three-way boundary relation that "a vocabulary of pairwise relations cannot state" is a limit of TERM-091's relational vocabulary -->
 
@@ -244,7 +243,6 @@ realized by (A23 §XII).
 
 ## Note of 2026-11-01: the relaxation time decides whether a dependence counts as constitution or causation
 
-<!-- inactive-ok-block: LIT-1925 — Proposed or Unfetched; filed 2026-11-01, cited as context -->
 The constitution debate read today draws the line between constitution
 and causation at simultaneity. "Simultaneous changes cannot be causally
 related" (Baumgartner, Casini and Krickel, [NOTE-1494](../notes.d/NOTE-1494.md), p. 6), and a
@@ -297,11 +295,11 @@ A12 §6 of the exchange (2026-11-06 to 07) cites Wang and Tang 2019, "Emergence 
 The note of 2026-11-07 asked whether Wang and Tang say what A cited them for. They do ([THEORY-2250](../theory.d/THEORY-2250.md); [NOTE-2341](../notes.d/NOTE-2341.md); [LIT-2256](../literature.d/LIT-2256.md)): cells at rest, each adapting to a shared signal that it also releases, oscillate together once "N α1 R̃a (ωo )R̃s (ωo ) = 1", and in their yeast model the coupled population "continues to oscillate" where "an isolated cell exits from the oscillatory regime into the adaptive regime". A parallel to this claim, dynamical where its chain is static: the composition has a capacity no part has, at a threshold set jointly by the parts' responses. It is not an instance of eliminating an interior into a boundary constraint, so no edge is written. No status change.
 
 ## Note of 2026-11-22: Battiston and colleagues, skimmed
-<!-- inactive-ok-file: THEORY-2257 NOTE-2348 — Proposed and Skimmed; filed by LEAD-023 -->
+<!-- inactive-ok-file: THEORY-2257 — Proposed and Skimmed; filed by LEAD-023 -->
 
 A parallel to this claim's last clause, from Battiston and colleagues' review ([THEORY-2257](../theory.d/THEORY-2257.md); [NOTE-2348](../notes.d/NOTE-2348.md), skimmed; [LIT-2239](../literature.d/LIT-2239.md)). Eliminating the amplitudes of pairwise-coupled oscillators by a phase reduction carried to higher order yields effective triplet and quadruplet phase interactions: "even when the coupling terms in Gi are pairwise, one may expect nonpairwise interactions to enter the phase dynamics at higher-order expansions", capturing influence of k on i "via j" (§III B). That is a dynamical case of a reduction producing a constraint of a new arity, as this claim's sheaf case does. The review reports it from others, so no edge is written; no status change.
 
 ## Note of 2026-11-22: Schultz and Spivak, skimmed
-<!-- inactive-ok-file: THEORY-2258 NOTE-2349 — Proposed and Skimmed; filed by LEAD-023 -->
+<!-- inactive-ok-file: THEORY-2258 — Proposed and Skimmed; filed by LEAD-023 -->
 
 A second parallel, from Schultz and Spivak ([THEORY-2258](../theory.d/THEORY-2258.md); [NOTE-2349](../notes.d/NOTE-2349.md), skimmed). In their temporal logic the strongest contract a composed system satisfies is its components' contracts conjoined, with the latent (internal) variables existentially quantified out (§8.4.2). That is this claim's interior elimination in logical form: the boundary sees only what the interior permits. No edge; no status change.

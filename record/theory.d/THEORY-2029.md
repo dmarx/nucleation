@@ -38,7 +38,6 @@ summary: >-
   second process with authority over action and no structure learning.
   Read in its NOTE (skimmed in part).
 ---
-<!-- inactive-ok-file: NOTE-2117 — Skimmed; cited in this filing of 2026-11-19 -->
 
 # THEORY-2029: Hint-seeking falls as the agent learns
 

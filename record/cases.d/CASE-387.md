@@ -42,7 +42,7 @@ summary: >-
   the owner's call.
 ---
 <!-- inactive-ok-file: CLAIM-510 — Proposed; the claim this case illustrates and whose condition it is offered to meet -->
-<!-- inactive-ok-file: NOTE-2371 THEORY-2281 — new; the reading this case is taken from -->
+<!-- inactive-ok-file: THEORY-2281 — new; the reading this case is taken from -->
 
 # CASE-387: Satellite clock comparison checked by fibre
 

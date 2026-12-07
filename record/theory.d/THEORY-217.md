@@ -53,7 +53,6 @@ summary: >-
 bears_on:
 - QUESTION-087
 ---
-<!-- inactive-ok-file: LIT-536 — Unavailable; Moreno & Mossio's book, the source of the definitions criticized, cited as Barandiaran quotes it -->
 
 # THEORY-217: Malfunction needs no second-order norms
 

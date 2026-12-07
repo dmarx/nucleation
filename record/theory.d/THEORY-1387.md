@@ -29,7 +29,6 @@ summary: >-
   walkers with a swing leg are stable for the same reason, or where on
   steep slopes walking ends.
 ---
-<!-- inactive-ok-file: LIT-2108 — Unavailable and new; the original Asano (2012) stands in for, cited as open -->
 
 # THEORY-1387: Rimless wheel gait is stable by geometry
 

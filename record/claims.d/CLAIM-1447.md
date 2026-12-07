@@ -50,7 +50,7 @@ summary: >-
   alternative, leaving it nested, files nothing. The wording is the
   assistant's (Claude, in this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-196 CLAIM-317 CLAIM-1435 THEORY-406 LIT-780 — Proposed, Unavailable or new; the claims this one joins, the reading it grounds in, and the Goffman work the record cannot read -->
+<!-- inactive-ok-file: CLAIM-196 CLAIM-317 CLAIM-1435 THEORY-406 — Proposed, Unavailable or new; the claims this one joins, the reading it grounds in, and the Goffman work the record cannot read -->
 
 # CLAIM-1447: A presented self's coherence is relative to a cover the person partly controls
 

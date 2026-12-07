@@ -51,10 +51,7 @@ summary: >-
   figures were rechecked by the filer.
 ---
 <!-- inactive-ok-file: THEORY-2219 — Proposed; the reading of Ivern and Carbonell, 2026-11-22 -->
-<!-- inactive-ok-file: NOTE-1747 — Skimmed; the reading filed from the same exchange -->
-<!-- inactive-ok-file: NOTE-1778 — Skimmed; the reading filed from the same exchange -->
 <!-- inactive-ok-file: CLAIM-653 — filed from the same exchange, Proposed -->
-<!-- inactive-ok-file: LIT-2452 LIT-2370 LIT-2381 — Deferred; registered from the same exchange, unread -->
 
 # CASE-248: Loot-box economies and minority spending
 

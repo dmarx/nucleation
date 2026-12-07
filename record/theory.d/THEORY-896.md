@@ -72,7 +72,6 @@ corroborates:
 bears_on:
 - QUESTION-354
 ---
-<!-- inactive-ok-file: LIT-1462 — Unfetched, unread; Monderer and Shapley 1996, the source this result is attributed to -->
 <!-- inactive-ok-file: TERM-076 — Proposed or draft; the term and claims this result bears on, and the cardinal decomposition filed with it -->
 
 # THEORY-896: Finite improvement iff ordinal potential exists

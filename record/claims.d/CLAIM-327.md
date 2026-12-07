@@ -62,7 +62,6 @@ works:
 ---
 <!-- inactive-ok-file: THEORY-2288 — Proposed; readings of LEAD-094's batch, 2026-11-22 -->
 <!-- inactive-ok-file: TERM-053 — Superseded by ADR-070 (conferral, TERM-103; grant, TERM-101); cited as the term of its time -->
-<!-- inactive-ok-file: LIT-1840 LIT-1828 — Unavailable since 2026-10-29; the two Flack 2006 papers, cited in the note of that date as not reached, nothing here rests on them -->
 # CLAIM-327: Collective variables are dynamics when read
 
 ## The claim

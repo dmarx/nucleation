@@ -36,7 +36,6 @@ summary: >-
   plant's responses to the parasitized herbivore, so it reaches the wider
   community.
 ---
-<!-- inactive-ok-file: NOTE-1756 — Skimmed; the reading filed from the same exchange -->
 
 # THEORY-1714: Parasitoids reset host growth via host hormones
 

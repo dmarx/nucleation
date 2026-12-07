@@ -39,8 +39,6 @@ summary: >-
 bears_on:
 - QUESTION-034
 ---
-<!-- inactive-ok-file: LIT-591 — Unavailable; the book whose first chapter was read, the second source -->
-<!-- inactive-ok-file: NOTE-457 — Skimmed; the reading of that chapter, which this account says it rests on in part -->
 <!-- inactive-ok-file: THEORY-044 THEORY-050 THEORY-051 — Proposed; the ACT accounts named for contrast, not leaned on -->
 
 # THEORY-409: Mind is protective parts led by a Self

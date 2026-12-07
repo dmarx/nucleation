@@ -106,12 +106,8 @@ summary: >-
 ---
 <!-- inactive-ok-file: CLAIM-803 — not in force; named in the line-hygiene history note as relation targets -->
 <!-- inactive-ok-file: THEORY-2169 THEORY-2173 THEORY-2172 ARG-167 — Proposed; the readings of 2026-11-22 and the argument on this claim's network bullet -->
-<!-- inactive-ok-file: LIT-3041 — Deferred; the reply disputing Broido and Clauset, registered and unread -->
 <!-- inactive-ok-file: CLAIM-846 — filed with this claim on 2026-11-21 -->
-<!-- inactive-ok-file: LIT-3059 — Deferred; Kosterlitz (1974), registered 2026-11-22 -->
-<!-- inactive-ok-file: LIT-2969 until 2027-05-22 — Unfetched; Kosterlitz and Thouless, read through the Nobel lecture and Drouin-Touchette -->
-<!-- inactive-ok-file: LIT-2985 until 2027-05-22 — Unavailable; Mermin and Wagner, read through Halperin, Gelfert and Nolting, and Nachtergaele -->
-<!-- inactive-ok-file: THEORY-2202 THEORY-2201 THEORY-2198 THEORY-2199 THEORY-2206 THEORY-2197 THEORY-2203 THEORY-2194 THEORY-2195 NOTE-2285 NOTE-2295 ARG-195 ARG-197 ARG-198 CLAIM-862 — Proposed, Skimmed or new; the readings of 2026-11-22, their arguments, and the claim filed beside this one -->
+<!-- inactive-ok-file: THEORY-2202 THEORY-2201 THEORY-2198 THEORY-2199 THEORY-2206 THEORY-2197 THEORY-2203 THEORY-2194 THEORY-2195 ARG-195 ARG-197 ARG-198 CLAIM-862 — Proposed, Skimmed or new; the readings of 2026-11-22, their arguments, and the claim filed beside this one -->
 <!-- inactive-ok-file: THEORY-2179 ARG-178 CLAIM-858 — Proposed or new; the reading of Bak, Tang and Wiesenfeld, the argument on this claim and the record's sandpile reproduction -->
 <!-- inactive-ok-file: CLAIM-795 — filed from the same exchange on 2026-11-21, Proposed -->
 

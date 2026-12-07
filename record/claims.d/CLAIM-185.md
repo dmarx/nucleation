@@ -87,7 +87,6 @@ complements:
 - CLAIM-182
 ---
 <!-- inactive-ok-file: CLAIM-1422 CLAIM-1362 — Proposed or Open; filed from the exchange 'Alignment consequences brainstorm' on 2026-11-26, cited in its dated note -->
-<!-- inactive-ok-file: LIT-1926 — Unavailable since 2026-11-22; the book LEAD-176's neighbour stands in for, cited in its dated note -->
 <!-- inactive-ok-file: CLAIM-181 — Proposed; open, and cited as open: the claims of the nucleating-argument line are under test, not settled -->
 <!-- inactive-ok-file: CLAIM-176 — Proposed; open, and cited as open: the theses and objections of the nucleating-argument line are under test, not settled -->
 
@@ -256,7 +255,6 @@ open.
 
 ## Note of 2026-10-31: Simondon's crystal, at second hand, and the parent paper's other crystal
 
-<!-- inactive-ok-file: LIT-1648 — Unavailable or Proposed; Simondon's book, unread, its reading at second hand, and the counter set beside this claim -->
 
 The image this line is named for has an ancestor the claim did not name.
 Simondon builds individuation on crystallization from a metastable

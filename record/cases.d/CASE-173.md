@@ -50,8 +50,6 @@ draws_on:
 - THEORY-1049
 - THEORY-1051
 ---
-<!-- inactive-ok-file: LIT-1573 — Proposed; filed from the readings cited in the note of 2026-10-27 (batch 2) -->
-<!-- inactive-ok-file: LIT-1611 — Unfetched; tried for LEAD-138 and not reached, cited in the note of 2026-11-22 -->
 
 # CASE-173: Aphids and Buchnera
 

@@ -21,7 +21,7 @@ advances:
 summary: >-
   Named in [QUESTION-045](../questions.d/QUESTION-045.md). Filed by the backlog audit of 2026-11-19.
 ---
-<!-- inactive-ok-file: LIT-3120 LIT-3117 LIT-3121 LIT-3118 LIT-3122 LIT-3119 THEORY-2242 THEORY-2243 THEORY-2244 — new, Proposed, Deferred or Unfetched; the works and readings of the search of 2026-11-22, and the account and claim it noted -->
+<!-- inactive-ok-file: THEORY-2242 THEORY-2243 THEORY-2244 — new, Proposed, Deferred or Unfetched; the works and readings of the search of 2026-11-22, and the account and claim it noted -->
 
 # LEAD-032: Search the treatment literature for dismantling trials that cut a maintaining link with exposure held fixed, or for individual data showing hysteresis
 

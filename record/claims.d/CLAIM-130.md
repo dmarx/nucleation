@@ -82,7 +82,6 @@ summary: >-
   study every manipulation is a do(I).
 ---
 <!-- inactive-ok-file: CLAIM-220 — Proposed; cited beside this claim, not as a premise -->
-<!-- inactive-ok-file: NOTE-696 — Skimmed; the reading of four excerpts of Pearl, cited as a partial reading, which it is -->
 <!-- inactive-ok-file: CLAIM-127 — Proposed; open, cited beside this claim, not as premises -->
 <!-- inactive-ok-file: CLAIM-115 — Superseded by CLAIM-220; cited as it stood, not as what the record now holds -->
 <!-- inactive-ok-file: CLAIM-151 — Proposed; the constitution thesis this claim complements, cited as open -->

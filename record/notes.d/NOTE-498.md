@@ -24,7 +24,6 @@ summary: >-
   defined by tracking and mirroring. Infant and animal iconic thinking is
   conceded but placed inside a cognitive envelope.
 ---
-<!-- inactive-ok-file: LIT-636 — Unavailable: the book is unread; named as what this précis summarises -->
 
 # NOTE-498: Block — Précis of The Border between Seeing and Thinking
 

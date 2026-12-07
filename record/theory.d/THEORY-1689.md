@@ -30,7 +30,6 @@ summary: >-
   notions, intersectional sensitive attributes and multiclass outputs,
   tested on tabular and image data.
 ---
-<!-- inactive-ok-file: NOTE-1739 — Skimmed; the reading filed from the same exchange -->
 
 # THEORY-1689: Mutual information as one fairness template
 

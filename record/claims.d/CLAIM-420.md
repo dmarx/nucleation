@@ -79,7 +79,6 @@ summary: >-
   survives is the distinction: "The persistence of a story about someone
   is not equivalent to the persistence of that person's perspective."
 ---
-<!-- inactive-ok-file: LIT-1381 — Unavailable; works registered unread, or entries set aside, cited as such -->
 <!-- inactive-ok-file: CLAIM-327 — Proposed; claims, questions, terms and readings cited as open, nothing here rests on their being settled -->
 <!-- ref::uses-file: TERM-084 — later organizations that "descend from their activity", and "causal descent does not imply perspectival inheritance", are TERM-084's causal-descent sense -->
 

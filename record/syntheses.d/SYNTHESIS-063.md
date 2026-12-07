@@ -93,7 +93,6 @@ summary: >-
 <!-- inactive-ok-file: QUESTION-008 — Deferred; a component, set aside and not answered -->
 <!-- inactive-ok-file: CLAIM-100 — Superseded; cited as the claim a component narrows -->
 <!-- inactive-ok-file: ARG-014 ARG-037 — Rejected; components, the verdicts on support that failed -->
-<!-- inactive-ok-file: QUESTION-240 — Answered; cited with its standing -->
 
 # SYNTHESIS-063: Kernels constrain only rendering procedures
 

@@ -70,7 +70,6 @@ draws_on:
 - THEORY-1076
 - THEORY-2333
 ---
-<!-- inactive-ok-file: LIT-1653 LIT-1657 — Unavailable or Deferred; Barad's texts, unread; the agential sense is the exchange's account of her and the readings' quotations -->
 <!-- inactive-ok-file: CLAIM-476 — Proposed; the claim stated in the agential sense -->
 
 # TERM-087: cut

@@ -36,7 +36,7 @@ draws_on:
 - THEORY-2309
 - THEORY-2308
 ---
-<!-- inactive-ok-file: LIT-3213 THEORY-2309 — Proposed or Unavailable; the reading of Kleene through van Oosten that the dated note of 2026-11-22 cites -->
+<!-- inactive-ok-file: THEORY-2309 — Proposed or Unavailable; the reading of Kleene through van Oosten that the dated note of 2026-11-22 cites -->
 <!-- inactive-ok-file: TERM-153 TERM-152 CLAIM-949 — Proposed; the pair filed with this and the entries it is stated against -->
 
 # TERM-154: witness
@@ -144,7 +144,7 @@ found is a subjective fact (p. 61), which the term's "exhibited" keeps. The
 term now `draws_on` the reading. Unchanged otherwise.
 
 ## Note of 2026-11-25: Martin-Löf, read
-<!-- inactive-ok-file: THEORY-2307 NOTE-2419 ARG-253 — Proposed or Skimmed; filed for LEAD-215 -->
+<!-- inactive-ok-file: THEORY-2307 ARG-253 — Proposed or Skimmed; filed for LEAD-215 -->
 
 Borne out, from the source this term's type-theoretic sense comes from
 ([THEORY-2307](../theory.d/THEORY-2307.md); [NOTE-2419](../notes.d/NOTE-2419.md); [ARG-253](../arguments.d/ARG-253.md)). A canonical proof of

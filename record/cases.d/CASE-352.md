@@ -54,7 +54,7 @@ summary: >-
   models, so it bears on [QUESTION-181](../questions.d/QUESTION-181.md) by kind, not at the scale Han and
   colleagues measured.
 ---
-<!-- inactive-ok-file: THEORY-797 CLAIM-933 LIT-3126 — Proposed, Deferred or new; the proposal this study tests, the claim filed from it, and the work registered beside it -->
+<!-- inactive-ok-file: THEORY-797 CLAIM-933 — Proposed, Deferred or new; the proposal this study tests, the claim filed from it, and the work registered beside it -->
 
 # CASE-352: Class-separation growth without re-whitening
 

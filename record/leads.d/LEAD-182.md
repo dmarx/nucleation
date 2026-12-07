@@ -47,7 +47,7 @@ summary: >-
 operationalized_in:
 - CASE-329
 ---
-<!-- inactive-ok-file: CASE-329 CASE-328 CLAIM-895 CLAIM-896 THEORY-2226 LIT-3100 LIT-3099 LIT-3101 — new; what this lead's work filed on 2026-11-22 -->
+<!-- inactive-ok-file: CASE-329 CASE-328 CLAIM-895 CLAIM-896 THEORY-2226 — new; what this lead's work filed on 2026-11-22 -->
 <!-- inactive-ok-file: CLAIM-009 CLAIM-105 — Proposed; cited in the backlog audit of 2026-11-19 -->
 
 # LEAD-182: Find or run an adequately powered Contextuality-by-Default test on human pragmatic judgements, with signalling accounted for and outcome coding fixed in advance

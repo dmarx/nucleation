@@ -38,7 +38,7 @@ summary: >-
   2026-12-02). The wording is the assistant's (Claude, in this session);
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: LIT-3550 THEORY-666 — Deferred or Proposed; the unread source and the held accounts the expected account is read against -->
+<!-- inactive-ok-file: THEORY-666 — Deferred or Proposed; the unread source and the held accounts the expected account is read against -->
 
 # THEORY-2495: Living systems are autopoietic, producing the network and the boundary that produce them
 

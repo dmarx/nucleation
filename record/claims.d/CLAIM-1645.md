@@ -56,7 +56,6 @@ summary: >-
   Propose Executive Summaries"); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: LIT-3291 — Proposed or Deferred; the case that illustrates it, and its unread source -->
 
 # CLAIM-1645: An evaluation the evaluated process can detect cannot exclude a policy that complies only when it detects one
 

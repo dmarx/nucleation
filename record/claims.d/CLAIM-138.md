@@ -49,7 +49,6 @@ summary: >-
 complements:
 - CLAIM-249
 ---
-<!-- inactive-ok-file: LIT-1633 — the frame the cost is carried to (Proposed) and the primary source, registered unread (Deferred) -->
 <!-- inactive-ok-file: CLAIM-136 CLAIM-151 — Proposed; the thesis this objection presses and the qualified claim it spares, both open -->
 <!-- inactive-ok-file: THEORY-880 — Proposed; Lyre's structuralism, cited for comparison, not leaned on -->
 

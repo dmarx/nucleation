@@ -28,7 +28,6 @@ summary: >-
   for [LIT-2898](../literature.d/LIT-2898.md); values read off its layout and Study 2 unfinished.
   Proposed until its promote_when is met.
 ---
-<!-- inactive-ok-file: LIT-2898 — Unfetched; the paper -->
 
 # THEORY-2114: Joint commitment falls with AI partners
 

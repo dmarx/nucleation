@@ -58,10 +58,9 @@ corroborates:
 - CLAIM-344
 ---
 <!-- inactive-ok-file: THEORY-076 — Proposed; the rival account, declared -->
-<!-- inactive-ok-file: LIT-583 LIT-573 — Unavailable; the book behind the précis and Schelling's 1984 lecture, named as unread originals, not leaned on -->
 <!-- inactive-ok-file: THEORY-056 THEORY-029 — Proposed; accounts this one bears on, with the bearing stated and nothing resting on them -->
 <!-- inactive-ok-file: THEORY-062 — new in this batch; accounts this one is set against or beside -->
-<!-- inactive-ok-file: THEORY-2236 THEORY-2237 LIT-3115 LIT-3116 — new or Unavailable; the LEAD-078 readings and the two works it registered unread, cited in the dated note -->
+<!-- inactive-ok-file: THEORY-2236 THEORY-2237 — new or Unavailable; the LEAD-078 readings and the two works it registered unread, cited in the dated note -->
 
 # THEORY-067: Self-control needs no faculty of will
 

@@ -54,7 +54,6 @@ summary: >-
 bears_on:
 - QUESTION-435
 ---
-<!-- inactive-ok-file: LIT-2062 — Unfetched; the unread original this reading stands in for, cited as open -->
 
 # THEORY-1378: Short-term contracts force pooling or firing
 

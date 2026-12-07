@@ -29,7 +29,6 @@ summary: >-
 bears_on:
 - QUESTION-091
 ---
-<!-- inactive-ok-file: LIT-1036 — Unavailable, no lawful full text found; the linear results generalized here, as the source describes them -->
 <!-- inactive-ok-file: CLAIM-163 CLAIM-286 — Proposed or open; the codes this result bears on, not settled by it -->
 
 # THEORY-215: Subcritical Hawkes processes are stationary

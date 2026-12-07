@@ -47,7 +47,6 @@ summary: >-
   Skimmed in its NOTE.
 ---
 <!-- inactive-ok-file: CLAIM-606 CLAIM-694 — Proposed; cited in this filing of 2026-11-19 -->
-<!-- inactive-ok-file: NOTE-2134 — Skimmed; cited in this filing of 2026-11-19 -->
 
 # THEORY-2032: Active-matter topology is two distinct classes
 

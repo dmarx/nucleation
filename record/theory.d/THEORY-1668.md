@@ -29,7 +29,6 @@ summary: >-
   cumulative prospect theory preferences whose value is known. Probability
   weighting makes the buyer dynamically inconsistent.
 ---
-<!-- inactive-ok-file: NOTE-1778 — Skimmed; the reading filed from the same exchange -->
 
 # THEORY-1668: Loot boxes can be optimal without screening
 

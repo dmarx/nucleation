@@ -61,7 +61,6 @@ summary: >-
 corroborates:
 - CLAIM-597
 ---
-<!-- inactive-ok-file: LIT-2146 — Unavailable; cited from the reading of Underwood et al. (2013) as open -->
 
 # THEORY-1489: Hawaiian waterbirds need perpetual management
 

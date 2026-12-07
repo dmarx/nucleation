@@ -70,8 +70,7 @@ summary: >-
   future it is helping to make. The claim narrows [CLAIM-425](CLAIM-425.md), it does
   not reverse it: visibility still does not show what was the case.
 ---
-<!-- inactive-ok-file: CLAIM-425 LIT-1394 — Proposed, Deferred or Unavailable; claims, terms and works cited as open or unread, nothing here rests on their being settled -->
-<!-- inactive-ok-file: LIT-1395 until 2027-01-29 — Unavailable since 2026-10-29 (no lawful copy of MacKenzie found); cited from its standard reception, unread, and no longer a ground -->
+<!-- inactive-ok-file: CLAIM-425 — Proposed, Deferred or Unavailable; claims, terms and works cited as open or unread, nothing here rests on their being settled -->
 
 # CLAIM-426: Self-fulfilling judgements: visibility is evidence
 

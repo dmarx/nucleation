@@ -42,7 +42,7 @@ summary: >-
   worker runs through the assets she needs and her replaceability. The
   wording is the reader's; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-728 LIT-2742 NOTE-2052 — Proposed, Skimmed, Unfetched; cited with their standing, entries this reading bears on or files -->
+<!-- inactive-ok-file: CLAIM-728 — Proposed, Skimmed, Unfetched; cited with their standing, entries this reading bears on or files -->
 
 # THEORY-1979: Asset owners hold residual control rights
 

@@ -47,7 +47,6 @@ corroborates:
 - CLAIM-363
 ---
 <!-- inactive-ok-file: THEORY-2310 CLAIM-949 — Proposed; the reading of Dunfield and Krishnaswami (2021) and the entries filed from it, or the entries it bears on -->
-<!-- inactive-ok-file: LIT-811 — Unavailable, no lawful full text; Stalnaker's "Assertion", named as the common origin -->
 
 # THEORY-162: Context change is part of meaning
 

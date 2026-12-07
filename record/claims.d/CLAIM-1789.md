@@ -32,7 +32,7 @@ summary: >-
   autonomy, intention and sovereignty. The wording is A's; adopting it is
   the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1555 LIT-3501 THEORY-2454 — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- inactive-ok-file: CLAIM-1555 THEORY-2454 — Proposed, Rejected or new; entries this filing cites as open -->
 
 # CLAIM-1789: A stimulus's learned attentional priority can outlast the informational or rewarding value through which it was acquired
 

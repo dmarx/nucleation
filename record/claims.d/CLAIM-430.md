@@ -58,7 +58,6 @@ summary: >-
 bears_on:
 - QUESTION-259
 ---
-<!-- inactive-ok-file: LIT-1829 — Unfetched since 2026-10-29; Cernat 2011, cited in the note of that date from its abstract as not read, nothing here rests on it -->
 
 # CLAIM-430: Taking part can precede reinterpretation
 

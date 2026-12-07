@@ -62,7 +62,7 @@ summary: >-
 ---
 <!-- inactive-ok-file: THEORY-2173 THEORY-2176 CLAIM-857 — Proposed; the readings of 2026-11-22 cited in the notes and the table, and the assistant's condition on the spread -->
 <!-- inactive-ok-file: CLAIM-841 CLAIM-829 CLAIM-803 CLAIM-846 CLAIM-850 — filed from the same exchange on 2026-11-21, Proposed or Open -->
-<!-- inactive-ok-file: THEORY-2201 THEORY-2202 THEORY-2199 THEORY-2206 NOTE-2285 CLAIM-862 LIT-2969 — Proposed, Skimmed, Unfetched or new; the readings of 2026-11-22 and the claim filed from them -->
+<!-- inactive-ok-file: THEORY-2201 THEORY-2202 THEORY-2199 THEORY-2206 CLAIM-862 — Proposed, Skimmed, Unfetched or new; the readings of 2026-11-22 and the claim filed from them -->
 
 # LEAD-209: Write and try a protocol that reads which mechanism maintains an observed power law from how its cutoff, its rescaled distributions, its dynamics and its response to a symmetry-breaking field behave
 

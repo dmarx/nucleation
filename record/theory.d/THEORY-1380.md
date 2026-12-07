@@ -51,7 +51,6 @@ summary: >-
 corroborates:
 - CLAIM-578
 ---
-<!-- inactive-ok-file: NOTE-1555 — Skimmed and new; cited from the reading of Zhuk (2020) as open -->
 
 # THEORY-1380: Finite CSPs are in P or NP-complete
 

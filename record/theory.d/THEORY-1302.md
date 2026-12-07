@@ -41,7 +41,6 @@ summary: >-
   "cannot be tested with empirical results without further assumptions"
   (p. 7). Bears on [CLAIM-533](../claims.d/CLAIM-533.md) and [QUESTION-071](../questions.d/QUESTION-071.md).
 ---
-<!-- inactive-ok-file: LIT-1132 — Proposed, Open or Unavailable; cited as open -->
 
 # THEORY-1302: Mind sets the landscape, not the state
 

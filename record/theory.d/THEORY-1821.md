@@ -25,7 +25,6 @@ promote_when: >-
 summary: >-
   van der Weele (2021), skimmed in [NOTE-1892](../notes.d/NOTE-1892.md) as a stand-in for Kittay 1995. Four paradigm cases of dependency, each with its own care ethics; Kittay's makes care a social responsibility.
 ---
-<!-- inactive-ok-file: NOTE-1892 — filed from the exchange "About Plantation Paradise" (2026-11-12), Skimmed -->
 
 # THEORY-1821: Care theories diverge by paradigm dependency case
 

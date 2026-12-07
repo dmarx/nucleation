@@ -31,7 +31,6 @@ summary: >-
   others kept 0.87–0.90. "Every experiment" is the authors' own range of
   settings. The wording is the reader's; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: NOTE-1958 — Skimmed; the reading this account comes from -->
 
 # THEORY-1870: Concept penalties fool probes; concept persists
 

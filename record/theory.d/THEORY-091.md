@@ -51,7 +51,7 @@ bears_on:
 <!-- inactive-ok-file: THEORY-090 THEORY-101 — Proposed; accounts that assign a function to felt states, named as where this one bears, no relation claimed -->
 <!-- inactive-ok-file: THEORY-094 THEORY-103 — Proposed; filed in the same batch, named in prose and Connections -->
 <!-- inactive-ok-file: THEORY-100 — Proposed; named in Connections for the same distinction applied to report, no relation claimed -->
-<!-- inactive-ok-file: LIT-3097 LIT-3093 THEORY-2229 — Deferred or Proposed; registrations and readings of LEAD-112 cited in the note of 2026-11-22 -->
+<!-- inactive-ok-file: THEORY-2229 — Deferred or Proposed; registrations and readings of LEAD-112 cited in the note of 2026-11-22 -->
 
 # THEORY-091: Joint loss doesn't show a phenomenal function
 

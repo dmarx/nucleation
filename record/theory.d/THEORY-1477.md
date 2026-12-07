@@ -45,7 +45,6 @@ summary: >-
 corroborates:
 - CLAIM-600
 ---
-<!-- inactive-ok-file: LIT-2179 LIT-2145 — Unavailable; cited from the reading of Holl et al. (2024) as open -->
 
 # THEORY-1477: Tree nuclei keep facilitating; perches decay
 

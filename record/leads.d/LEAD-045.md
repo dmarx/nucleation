@@ -35,7 +35,6 @@ summary: >-
   [LEAD-008](LEAD-008.md) covered only the reading on data order. Named in [QUESTION-039](../questions.d/QUESTION-039.md)
   and [QUESTION-193](../questions.d/QUESTION-193.md). Filed by the backlog audit of 2026-11-19.
 ---
-<!-- inactive-ok-file: LEAD-008 — Done; cited in the backlog audit of 2026-11-19 -->
 
 # LEAD-045: Separate the mechanisms that set acquisition order and timing by training the same unequal-frequency skills under gradient descent and under sign descent
 

@@ -37,7 +37,6 @@ summary: >-
 bears_on:
 - QUESTION-299
 ---
-<!-- inactive-ok-file: LIT-1769 — Unavailable; the 1973 paper this reading stands in for, cited as the question names it -->
 
 # THEORY-1575: Creating a person neither benefits nor harms
 
