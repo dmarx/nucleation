@@ -1,6 +1,6 @@
 ---
 name: restatement-proposals
-version: 1
+version: 2
 status: current
 purpose: >-
   Draft rewordings, for the owner to choose from, of entries a dated note
@@ -18,8 +18,9 @@ used: []
 
 ## Steps
 
-1. Read `CLAIM.md`'s scheme in `docs/record.md`, ADR-047 (narrowing a
-   statement) and ADR-181 (open the entry before stating its facts).
+1. Read `CLAIM.md`'s scheme in `docs/record.md`, ADR-057, which superseded ADR-047 (keep only ADR-047's "where a
+   narrowing's dropped claims go"), ADR-120 (a new version records a
+   changed title or claim) and ADR-181 (open the entry before stating its facts).
 2. For each code, read the entry whole: title, statement, `defeated_if`,
    body and every dated note. Find the note(s) that say what is overstated
    or wrong, and read every entry those notes cite for it.
@@ -47,4 +48,8 @@ recommendation.
 
 ## Changes
 
+- v2: ADR-047 is Superseded; the correction-or-successor test is now
+  stated (ADR-120). Entries whose change is asked only in an undated
+  section or another entry's verdict are in scope; say where the ask is.
+  After v1's run of 2026-12-07.
 - v1: first version, 2026-12-07, for the promotion review.
