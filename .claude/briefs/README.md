@@ -14,6 +14,8 @@ done. A brief is the message a worker gets for one part of that work.
 - **Parameters are named in the brief**, in a "Parameters" section, as
   `{NAME}`. Anything a run needs that the brief does not name is either a
   parameter to add or a sign that the brief is wrong.
+- **Cite each rule by its code** where the brief carries it (ADR-tmpqtcdk),
+  so that a search by code finds the brief when the rule changes.
 - **Record each use** in the brief's `used:` list: the date, the pull
   request, and one line on how it went.
 
