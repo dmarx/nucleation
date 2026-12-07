@@ -1,6 +1,6 @@
 ---
 number: 1985
-status: Proposed
+status: Active
 formerly:
 - THEORY-tmpt4dyh
 promote_when: >-
@@ -16,7 +16,17 @@ statement: >-
   allocating those rights to one party strengthens its incentive to invest
   in the relationship while weakening the other's, so integration is best
   when one party's investment matters much more than the other's
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Promoted to Active on 2026-12-07 by the assistant's judgement of
+    stability, at the owner's word that promote_when is a guide and the
+    record decides for itself whether a reading is stable: canonical
+    (Grossman and Hart 1986, cited for the 2016 Nobel prize), read in
+    full; the incomplete-contracts account is standard. Its promote_when
+    is not met as written.
 tags:
 - game-theory
 - society-and-governance

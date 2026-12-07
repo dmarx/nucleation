@@ -36,9 +36,9 @@ line:
 works:
 - governance-of-becoming
 grounds:
-- THEORY-2264
-- THEORY-2265
 - THEORY-2266
+- LIT-3135
+- LIT-3134
 undercuts:
 - ARG-215
 complements:
@@ -71,3 +71,11 @@ restating a verdict the record already held.
 It does not say that [ARG-215](../arguments.d/ARG-215.md)'s conclusion is false: that conclusion's
 standing lives where the acknowledgement above says. It says only what the
 rejection found.
+
+## Note of 2026-12-07: grounds
+
+It grounds on THEORY-2266, the failed replication, Active, and on the two
+original works themselves (LIT-3135, LIT-3134), not on their readings
+THEORY-2264 and THEORY-2265, which stay Proposed. What it uses from them is
+what they measured and reported, not their conclusions, at the owner's
+suggestion that a claim about what a work reports grounds on the work.

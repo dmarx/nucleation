@@ -36,8 +36,6 @@ line:
 works:
 - governance-of-becoming
 - organizational-origins-of-misalignment
-grounds:
-- THEORY-468
 undercuts:
 - ARG-252
 complements:
@@ -70,3 +68,11 @@ restating a verdict the record already held.
 It does not say that [ARG-252](../arguments.d/ARG-252.md)'s conclusion is false: that conclusion's
 standing lives where the acknowledgement above says. It says only what the
 rejection found.
+
+## Note of 2026-12-07: no grounds on Curry
+
+It says what counts as a cooperation problem on Curry's own list
+(THEORY-468), which in effect defends that account against A24's objection.
+It does not stand on the account being right, which the record doubts
+(THEORY-468 stays Proposed, with rivals THEORY-539 and THEORY-457), so it
+does not ground on it; the account is cited here and in the acknowledgement.
