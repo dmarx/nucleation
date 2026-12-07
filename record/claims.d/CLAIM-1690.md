@@ -14,7 +14,17 @@ statement: >-
   normal operation and can become more vulnerable in abnormal operation,
   and making oneself unnecessary under ordinary conditions is not making
   the service robust to one's absence
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Ground THEORY-1551 (Bainbridge, unfetched) replaced by THEORY-1522
+    (Active), which holds Ahn's report of Bainbridge, the only part this
+    claim uses; its body already says Bainbridge is unread. in the
+    follow-up to the promotion review of 2026-12-07, at the owner's word
+    ("open the follow-up PR as recommended"; the curation entry of
+    2026-12-07 08:56, section 10).
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -36,11 +46,11 @@ works:
 - organizational-origins-of-misalignment
 rests_on:
 - CLAIM-558
-grounds:
-- THEORY-1551
 uses:
 - TERM-217
 - TERM-219
+grounds:
+- THEORY-1522
 summary: >-
   A12 §12 of the exchange "Philosophical Discourse on Care Transfer"
   (ChatGPT, 2026-12-02), "Lisanne Bainbridge: the ironies of automation",

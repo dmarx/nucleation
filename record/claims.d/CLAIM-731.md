@@ -10,7 +10,7 @@ statement: >-
   second stays the same or rises, gaining power over those its decisions
   affect with no change in its formal authority: friction moves from the
   exercise of power to its contestation
-version: 5
+version: 6
 history:
 - version: 2
   date: '2026-11-17'
@@ -35,6 +35,15 @@ history:
     Joins the work governance-of-becoming under ADR-104's rule, as
     stated or used in A49 Article 9 abstract (ADR-147). No change
     of title or status.
+- version: 6
+  date: '2026-12-07'
+  note: >-
+    CLAIM-710 moved from rests_on to complements, in the follow-up to the
+    promotion review of 2026-12-07, at the owner's word ("open the
+    follow-up PR as recommended"; the curation entry of 2026-12-07 08:56,
+    section 10): it rests on CLAIM-462 for the separation and treats
+    CLAIM-710 as a neighbour. The premise check found the edge misplaced.
+    No change to the statement.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -55,11 +64,11 @@ line:
 - dependence-and-domination
 rests_on:
 - CLAIM-462
-- CLAIM-710
 uses:
 - TERM-124
 complements:
 - CLAIM-706
+- CLAIM-710
 summary: >-
   A's, from A23 §2 of the exchange "Assess Depp Heard Abuse" (2026-11-15),
   developing the owner's U11 ([CLAIM-710](CLAIM-710.md)) at the owner's U12

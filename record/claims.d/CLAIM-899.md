@@ -14,7 +14,7 @@ statement: >-
   record's own departures on uncontested decisions would produce, and
   prevalence is a lead over every rival that survives resampling; it
   measures actual potential, the conflicts won, not dispositional potential
-version: 1
+version: 2
 history:
 - version: 1
   date: '2026-11-22'
@@ -24,6 +24,15 @@ history:
     (scratch/studies/lead-041/procedure.py) with twelve synthetic cases,
     and adds what applying it to a real record required. Its thresholds
     and nulls are the assistant's choices, listed in the study's README.
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    CLAIM-440 moved from rests_on to complements, in the follow-up to the
+    promotion review of 2026-12-07, at the owner's word ("open the
+    follow-up PR as recommended"; the curation entry of 2026-12-07 08:56,
+    section 10): it is a measurement procedure the objections to CLAIM-440
+    do not touch; it cites CLAIM-440 as a neighbour. The premise check
+    found the edge misplaced. No change to the statement.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -49,10 +58,10 @@ answers:
 - QUESTION-268
 rests_on:
 - CLAIM-434
-- CLAIM-440
 complements:
 - CLAIM-897
 - CLAIM-451
+- CLAIM-440
 grounds:
 - CASE-330
 - LIT-1438

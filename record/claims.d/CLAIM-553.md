@@ -14,7 +14,7 @@ statement: >-
   to act lying within every perspective's tolerance, a full face of the
   requirement complex and not of the quiet one, so a structurally frustrated
   individual cannot act wholeheartedly unless its demands change
-version: 3
+version: 4
 history:
 - version: 2
   date: '2026-11-10'
@@ -30,6 +30,15 @@ history:
     Depp Heard Abuse" apply the claim's non-endorsement to automated
     review, and a study built on its factors is filed. No other
     change.
+- version: 4
+  date: '2026-12-07'
+  note: >-
+    CLAIM-417 moved from rests_on to complements, in the follow-up to the
+    promotion review of 2026-12-07, at the owner's word ("open the
+    follow-up PR as recommended"; the curation entry of 2026-12-07 08:56,
+    section 10): its body uses only the individual as structure over
+    perspectives, not CLAIM-417's contested comparison. The premise check
+    found the edge misplaced. No change to the statement.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -53,7 +62,6 @@ works:
 - governance-of-becoming
 rests_on:
 - CLAIM-347
-- CLAIM-417
 - CLAIM-534
 complements:
 - CLAIM-364
@@ -62,6 +70,7 @@ complements:
 - CLAIM-550
 - CLAIM-549
 - CLAIM-620
+- CLAIM-417
 grounds:
 - THEORY-120
 - THEORY-152
