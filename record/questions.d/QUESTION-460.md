@@ -87,7 +87,7 @@ summary: >-
 <!-- inactive-ok-file: CLAIM-104 QUESTION-007 — Deferred; the set-aside authenticity line, cited for the direction it named -->
 <!-- inactive-ok-file: SYNTHESIS-023 — Proposed; the authenticity line's account, cited for what it leaves open -->
 <!-- inactive-ok-file: CLAIM-362 CLAIM-511 CLAIM-624 TERM-083 — Proposed; cited as the record's nearest entries, nothing here rests on them -->
-<!-- inactive-ok-file: CLAIM-671 CASE-256 — filed from the same exchange, Proposed -->
+<!-- inactive-ok-file: CASE-256 — filed from the same exchange, Proposed -->
 <!-- inactive-ok-file: LIT-1426 — Unavailable; Collins, Group Duties, cited by A12 -->
 <!-- inactive-ok-file: LIT-2246 — Deferred; Young, cited by A12 as registered and unread -->
 <!-- inactive-ok-file: LIT-2523 LIT-2538 — Deferred; filed from the same exchange, unread -->

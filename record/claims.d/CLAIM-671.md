@@ -1,6 +1,6 @@
 ---
 number: 671
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmpwn3wr
 title: 'Imposed vulnerability strengthens responsibility'
@@ -10,7 +10,7 @@ statement: >-
   that vulnerability grounds special obligations under an independently
   justified principle, the transformation can strengthen that agent's
   responsibilities toward the constituent
-version: 9
+version: 10
 history:
 - version: 2
   date: '2026-11-12'
@@ -77,6 +77,13 @@ history:
   date: '2026-11-28'
   note: >-
     Dated note of 2026-11-28 from the exchange "Hyper Palatable Foods Explained" (ChatGPT, 2026-11-28), U8–A12. No other change.
+- version: 10
+  date: '2026-12-07'
+  note: >-
+    Promoted by the owner on 2026-12-07 ("adopt ADR-tmpt3it7 and promote
+    the four premises"): one of the four premises that held entries of the
+    filing of 2026-12-07 at Proposed under ADR-tmpt3it7. Status Proposed →
+    Active.
 role: supposed
 warrant: interpretive
 defeated_if: >-
@@ -127,11 +134,10 @@ summary: >-
   support it ([ARG-099](../arguments.d/ARG-099.md)). It bears on the owner's [QUESTION-460](../questions.d/QUESTION-460.md),
   for the vulnerability ground and for the bearer question.
 ---
-<!-- inactive-ok-file: CLAIM-690 — Proposed; cited in the note of 2026-12-06 -->
 <!-- inactive-ok-file: LIT-2531 LIT-2535 LIT-2519 — Unavailable; registered from the same exchange -->
 <!-- inactive-ok-file: THEORY-1823 THEORY-1818 — Proposed, filed 2026-11-12 -->
 <!-- inactive-ok-file: ARG-099 — filed from the same exchange, Rejected -->
-<!-- inactive-ok-file: CLAIM-603 CLAIM-428 TERM-083 — Proposed; cited with their standing -->
+<!-- inactive-ok-file: CLAIM-603 TERM-083 — Proposed; cited with their standing -->
 <!-- inactive-ok-file: CLAIM-096 QUESTION-007 — Deferred; the authenticity line's reciprocal agency and its question, cited for the note that interdependence does not entail obligation -->
 
 # CLAIM-671: Imposed vulnerability strengthens responsibility

@@ -1,5 +1,5 @@
 ---
-status: Proposed
+status: Active
 title: 'The legitimacy of authority can depend on recognizing standing, but standing does not depend on recognition by authority'
 statement: >-
   Standing, a justified claim concerning another's conduct, cannot be
@@ -9,7 +9,14 @@ statement: >-
   does not in general depend on being recognized by that authority, so
   effective influence and endorsement can neither establish nor extinguish
   justified claims
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Its premise CLAIM-1631 was promoted by the owner on 2026-12-07, so
+    under ADR-tmpt3it7, now adopted, the filer files it Active. Status
+    Proposed → Active.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -38,13 +45,14 @@ summary: >-
   turns added 2026-12-07): "the legitimacy of authority can depend upon
   recognizing standing, but standing does not generally depend upon
   recognition by authority." A55 names it "normative independence of
-  standing" among its six propositions, and anchors it in [CLAIM-738](CLAIM-738.md),
-  [CLAIM-1252](CLAIM-1252.md) and [CLAIM-1604](CLAIM-1604.md). The wording is A's (ChatGPT, at A55 of the
-  exchange "Contemporary Advertising Ecosystem"); adopting it is the owner's
-  call. Filed Proposed under [ADR-tmpt3it7](../decisions.d/ADR-tmpt3it7.md): a premise, [CLAIM-1631](CLAIM-1631.md), is
-  Proposed.
+  standing" among its six propositions, and anchors it in
+  [CLAIM-738](CLAIM-738.md), [CLAIM-1252](CLAIM-1252.md) and
+  [CLAIM-1604](CLAIM-1604.md). The wording is A's (ChatGPT, at A55 of the
+  exchange "Contemporary Advertising Ecosystem"). Filed Proposed under 
+  ADR-tmpt3it7 while a premise was Proposed; Active once the owner promoted it
+  on 2026-12-07.
 ---
-<!-- inactive-ok-file: CLAIM-1631 CLAIM-1252 CLAIM-1604 TERM-210 — Proposed; the standing claims and term -->
+<!-- inactive-ok-file: CLAIM-1252 TERM-210 — Proposed; the standing claims and term -->
 
 # CLAIM-tmpxe8j8: The legitimacy of authority can depend on recognizing standing, but standing does not depend on recognition by authority
 

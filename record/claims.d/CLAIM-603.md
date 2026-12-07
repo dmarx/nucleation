@@ -136,8 +136,7 @@ works:
 ---
 <!-- inactive-ok-file: THEORY-2224 — Proposed; the reading of the 10 Principles, 2026-11-22 -->
 <!-- inactive-ok-file: CASE-262 — filed from the exchange "Analyze technological civilization trap" (2026-11-13), Proposed; cited in the proposed test -->
-<!-- inactive-ok-file: CLAIM-428 — Proposed; cited in the note of 2026-11-12 -->
-<!-- inactive-ok-file: CLAIM-669 CLAIM-671 — filed from the exchange of 2026-11-12, Proposed -->
+<!-- inactive-ok-file: CLAIM-669 — filed from the exchange of 2026-11-12, Proposed -->
 <!-- inactive-ok-file: NOTE-1658 THEORY-1351 — Skimmed, Proposed or Unavailable; readings cited as open -->
 
 # CLAIM-603: The supply, not the loss, decides dependency
@@ -451,7 +450,6 @@ the loss is exposed as it forms. That is filed in A's voice as
 ## Note of 2026-11-26: the exchange "Alignment consequences brainstorm" (ChatGPT, U2–A4)
 
 <!-- inactive-ok-file: CLAIM-1364 — filed from the exchange of 2026-11-26, Proposed -->
-<!-- inactive-ok-file: CLAIM-690 — Proposed; the held claim the application also rests on -->
 
 A4 §7 cites this claim as the record's "explicit response" to the owner's
 U2 ([QUESTION-551](../questions.d/QUESTION-551.md)), whether the account of supplied work eroding

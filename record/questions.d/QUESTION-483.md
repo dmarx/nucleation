@@ -171,4 +171,4 @@ that presupposes no principle of standing, which [LEAD-033](../leads.d/LEAD-033.
 could use to state what a power's holder can do without saying who ought
 to hold it. Bearing: a contrast; no edge. The wording of this note is the assistant's (Claude, in this session), reporting A's (ChatGPT's) text; adopting what it reports is the owner's call.
 
-<!-- inactive-ok-file: CLAIM-1293 CLAIM-1267 TERM-174 — Proposed or Deferred; cited in the note of 2026-11-24 from the exchange 'Memes, Contracts, and Systemic Normativity', whatever its standing -->
+<!-- inactive-ok-file: CLAIM-1267 TERM-174 — Proposed or Deferred; cited in the note of 2026-11-24 from the exchange 'Memes, Contracts, and Systemic Normativity', whatever its standing -->

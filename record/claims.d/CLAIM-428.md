@@ -1,6 +1,6 @@
 ---
 number: 428
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmpm3ah3
 title: 'Interdependence does not fix its organization'
@@ -12,7 +12,15 @@ statement: >-
   cooperation also changes which interests the parties' institutions
   recognize and who holds influence over them, and payoff coupling alone
   does not settle which
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Promoted to Active at the owner's go-ahead of 2026-12-07, under
+    ADR-tmpt3it7: the owner's thesis, Proposed only by the old provisional
+    default, with its premises in force; CLAIM-1631 or CLAIM-690 rests on
+    it.
 role: thesis
 warrant: interpretive
 defeated_if: >-

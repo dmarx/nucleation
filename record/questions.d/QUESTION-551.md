@@ -28,7 +28,7 @@ summary: >-
 <!-- inactive-ok-file: CLAIM-1628 — Proposed; cited in the note of 2026-12-02 -->
 <!-- inactive-ok-file: CLAIM-1364 CLAIM-1456 TERM-180 — Proposed or Open; cited in the note of 2026-12-02 -->
 
-<!-- inactive-ok-file: CLAIM-603 CLAIM-690 CLAIM-684 — Proposed; the held claims the question tests -->
+<!-- inactive-ok-file: CLAIM-603 CLAIM-684 — Proposed; the held claims the question tests -->
 <!-- inactive-ok-file: CLAIM-1377 — filed from the same exchange, Proposed -->
 
 # QUESTION-551: Does the record's account of supplied work eroding capacity commit a Luddite fallacy: how does it account for technological history, in which unaided competence fell while what people could do rose?

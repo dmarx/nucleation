@@ -37,7 +37,7 @@ summary: >-
   wording is A's (ChatGPT, at A30 of the exchange "Contemporary
   Advertising Ecosystem"); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1198 CLAIM-690 — Proposed; the claims this one extends -->
+<!-- inactive-ok-file: CLAIM-1198 — Proposed; the claims this one extends -->
 
 # CLAIM-tmprm0av: Removing a revenue source does not reproduce the capabilities it funded, and replacing it needs funding governed independently of the funder's discretion
 
