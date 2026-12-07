@@ -31,6 +31,7 @@ line:
 - dependence-and-domination
 - organizational-normativity
 works:
+- governance-of-becoming
 - organizational-origins-of-misalignment
 rests_on:
 - CLAIM-1212

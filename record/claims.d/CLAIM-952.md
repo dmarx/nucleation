@@ -39,6 +39,8 @@ date: '2026-11-22'
 line:
 - transient-support
 - distributed-agency
+works:
+- governance-of-becoming
 grounds:
 - CASE-365
 corroborates:

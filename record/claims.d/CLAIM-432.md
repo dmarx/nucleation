@@ -87,6 +87,7 @@ line:
 - distributed-agency
 - organizational-affect
 works:
+- governance-of-becoming
 - organizational-origins-of-misalignment
 answers:
 - QUESTION-265

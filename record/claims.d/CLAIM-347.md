@@ -103,6 +103,7 @@ summary: >-
   [CLAIM-128](CLAIM-128.md) and [TERM-043](../terms.d/TERM-043.md) made for translation, in a new line.
 works:
 - governance-of-possibility
+- governance-of-becoming
 - organizational-origins-of-misalignment
 ---
 <!-- inactive-ok-file: TERM-122 — filed from the exchange "Analyze technological civilization trap" (2026-11-13), Proposed -->

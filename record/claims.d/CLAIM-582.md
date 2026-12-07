@@ -79,6 +79,7 @@ works:
 - governance-of-possibility
 - cost-structure-of-possibility
 - atlas
+- governance-of-becoming
 - organizational-origins-of-misalignment
 complements:
 - CLAIM-354

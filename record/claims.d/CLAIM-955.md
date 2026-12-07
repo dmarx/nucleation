@@ -40,6 +40,8 @@ line:
 - formal-apparatus
 - pragmatic-transport
 - distributed-agency
+works:
+- governance-of-becoming
 grounds:
 - CASE-367
 bears_on:

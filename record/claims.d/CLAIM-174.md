@@ -107,6 +107,8 @@ tags:
 - model-comparison
 date: '2026-10-11'
 line: distributed-agency
+works:
+- governance-of-becoming
 answers:
 - QUESTION-032
 rests_on:

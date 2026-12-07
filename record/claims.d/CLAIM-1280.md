@@ -36,6 +36,7 @@ line:
 - dependence-and-domination
 - pragmatic-transport
 works:
+- governance-of-becoming
 - organizational-origins-of-misalignment
 rests_on:
 - CLAIM-1243

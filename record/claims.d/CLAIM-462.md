@@ -107,6 +107,7 @@ line:
 works:
 - governance-of-possibility
 - capability-restraint-relational-freedom
+- governance-of-becoming
 - organizational-origins-of-misalignment
 rests_on:
 - CLAIM-422

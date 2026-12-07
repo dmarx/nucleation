@@ -26,6 +26,7 @@ line:
 - readiness
 - learning-and-inquiry
 works:
+- governance-of-becoming
 - organizational-origins-of-misalignment
 answers:
 - QUESTION-520

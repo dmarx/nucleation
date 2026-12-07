@@ -31,6 +31,8 @@ tags:
 - philosophy-of-science
 date: '2026-10-10'
 line: pragmatic-transport
+works:
+- governance-of-becoming
 grounds:
 - CASE-009
 objects_to:

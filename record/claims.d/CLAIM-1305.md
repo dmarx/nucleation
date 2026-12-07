@@ -45,6 +45,7 @@ line:
 - transient-support
 - formal-apparatus
 works:
+- governance-of-becoming
 - organizational-origins-of-misalignment
 rests_on:
 - CLAIM-1333

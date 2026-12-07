@@ -37,6 +37,7 @@ date: '2026-11-06'
 line:
 - organizational-normativity
 works:
+- governance-of-becoming
 - organizational-origins-of-misalignment
 rests_on:
 - CLAIM-518

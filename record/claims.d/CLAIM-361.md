@@ -81,6 +81,7 @@ complements:
 - CLAIM-550
 works:
 - governance-of-possibility
+- governance-of-becoming
 - organizational-origins-of-misalignment
 ---
 

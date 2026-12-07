@@ -40,6 +40,7 @@ line:
 - records-of-inquiry
 - scholarly-publishing
 works:
+- governance-of-becoming
 - organizational-origins-of-misalignment
 summary: >-
   The owner's thesis at U32 of the exchange "Memes, Contracts, and

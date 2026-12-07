@@ -69,6 +69,7 @@ line:
 - pragmatic-transport
 - formal-apparatus
 works:
+- governance-of-becoming
 - organizational-origins-of-misalignment
 grounds:
 - THEORY-1096

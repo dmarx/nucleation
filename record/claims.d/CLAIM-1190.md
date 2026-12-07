@@ -62,6 +62,7 @@ line:
 - learning-and-inquiry
 - realizability
 works:
+- governance-of-becoming
 - organizational-origins-of-misalignment
 uses:
 - TERM-092

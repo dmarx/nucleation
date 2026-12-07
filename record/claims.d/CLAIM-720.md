@@ -68,6 +68,7 @@ line:
 - organizational-normativity
 - rightful-power
 works:
+- governance-of-becoming
 - organizational-origins-of-misalignment
 complements:
 - CLAIM-722

@@ -47,6 +47,7 @@ date: '2026-10-09'
 line: pragmatic-transport
 works:
 - what-survives-translation
+- governance-of-becoming
 - organizational-origins-of-misalignment
 grounds:
 - THEORY-155

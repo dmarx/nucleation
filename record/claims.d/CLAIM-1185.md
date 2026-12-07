@@ -100,6 +100,7 @@ corroborates:
 works:
 - governance-of-possibility
 - organization-of-ignorance
+- governance-of-becoming
 - organizational-origins-of-misalignment
 ---
 

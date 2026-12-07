@@ -43,6 +43,7 @@ line:
 - organizational-normativity
 - dependence-and-domination
 works:
+- governance-of-becoming
 - organizational-origins-of-misalignment
 grounds:
 - CASE-336

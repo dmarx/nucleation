@@ -52,6 +52,7 @@ tags:
 date: '2026-10-04'
 line: will-organization
 works:
+- governance-of-becoming
 - organizational-origins-of-misalignment
 objects_to:
 - CLAIM-487

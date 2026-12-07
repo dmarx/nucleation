@@ -40,6 +40,7 @@ date: '2026-10-13'
 line:
 - formal-apparatus
 works:
+- governance-of-becoming
 - organizational-origins-of-misalignment
 grounds:
 - CASE-017

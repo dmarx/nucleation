@@ -55,6 +55,8 @@ date: '2026-10-10'
 line:
 - pragmatic-transport
 - formal-apparatus
+works:
+- governance-of-becoming
 objects_to:
 - CLAIM-137
 grounds:

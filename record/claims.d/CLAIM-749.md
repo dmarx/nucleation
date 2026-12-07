@@ -69,6 +69,7 @@ summary: >-
   A's; adopting it is the owner's call.
 works:
 - governance-of-possibility
+- governance-of-becoming
 - organizational-origins-of-misalignment
 ---
 <!-- inactive-ok-file: CLAIM-739 — filed from the exchange "Assess Depp Heard Abuse" (2026-11-17), new and Proposed -->

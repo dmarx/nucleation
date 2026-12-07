@@ -34,6 +34,7 @@ line:
 - distributed-agency
 - learning-and-inquiry
 works:
+- governance-of-becoming
 - organizational-origins-of-misalignment
 summary: >-
   The assistant's gap fill ([ADR-137](../decisions.d/ADR-137.md)) for the manuscript

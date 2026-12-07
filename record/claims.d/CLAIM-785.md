@@ -185,3 +185,22 @@ A extends this claim in two directions.
   machinery's costs fix how readily the record reaches its favoured
   states ([CLAIM-1742](CLAIM-1742.md)). Under a fixed preconditioner the two are exactly
   related ([CLAIM-1721](CLAIM-1721.md)).
+
+## Note of 2026-12-07: cited by governance-of-becoming, mispaired
+
+A49, the motivating draft of the article series (kept in
+scratch/manuscripts/governance-of-becoming/motivating/A49-article-series.md),
+lists this claim among the "Record anchors" of its Article 7, "Memes That
+Make Worlds", whose outline runs from memes as nucleation sites and as
+expressions of perspectival character through hyperstition to norm
+formation and cultural pathology. The anchor draws on this claim for the
+transmission and stabilization of cultural expressions. The claim holds
+something else: that the predicates an entry of a record accrues
+constrain its later revisions, an account of how a record's entries
+stabilize, not of how memes or norms do. No section of the article's
+outline concerns a record's entries. The audit of A49 (curation entry of
+2026-11-24 20:56, "Misplaced anchors") reached the same reading, and the
+written Article 7's apparatus lists the claim among its points of contact
+not cited for that reason. Under [ADR-tmpwc5v5](../decisions.d/ADR-tmpwc5v5.md) the citation is rebutted as
+a mispairing, so this claim is not a member of governance-of-becoming by
+it. The note is the assistant's (Claude, in this session).

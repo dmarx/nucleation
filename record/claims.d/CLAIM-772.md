@@ -70,6 +70,7 @@ line:
 - pragmatic-transport
 - record-as-apparatus
 works:
+- governance-of-becoming
 - organizational-origins-of-misalignment
 summary: >-
   The owner asked at U2 how stabilization relates to the record's account

@@ -25,6 +25,7 @@ line:
 - learning-and-inquiry
 - record-as-apparatus
 works:
+- governance-of-becoming
 - organizational-origins-of-misalignment
 uses:
 - TERM-092

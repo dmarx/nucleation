@@ -56,6 +56,7 @@ line:
 - records-of-inquiry
 - gamed-evaluators
 works:
+- governance-of-becoming
 - organizational-origins-of-misalignment
 grounds:
 - CASE-041

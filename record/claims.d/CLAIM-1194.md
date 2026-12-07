@@ -74,6 +74,7 @@ summary: >-
   session); adopting it is the owner's call.
 works:
 - governance-of-possibility
+- governance-of-becoming
 ---
 
 # CLAIM-1194: Uniform rules cannot tell dissent from attack

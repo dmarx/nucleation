@@ -74,6 +74,7 @@ summary: >-
   the owner's call.
 works:
 - atlas
+- governance-of-becoming
 - organizational-origins-of-misalignment
 ---
 <!-- inactive-ok-file: CLAIM-733 CASE-292 TERM-127 — Proposed; filed from the exchange "Assess Depp Heard Abuse" and its readings, cited with their standing -->

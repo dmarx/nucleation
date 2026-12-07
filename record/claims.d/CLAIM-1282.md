@@ -36,6 +36,8 @@ tags:
 date: '2026-11-24'
 line:
 - distributed-agency
+works:
+- governance-of-becoming
 rests_on:
 - CLAIM-1185
 objects_to:

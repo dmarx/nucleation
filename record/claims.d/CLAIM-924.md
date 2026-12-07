@@ -42,6 +42,7 @@ line:
 - distributed-agency
 - will-organization
 works:
+- governance-of-becoming
 - organizational-origins-of-misalignment
 grounds:
 - CASE-346

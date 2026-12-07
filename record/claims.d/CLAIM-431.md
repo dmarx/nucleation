@@ -50,6 +50,7 @@ line:
 - distributed-agency
 - organizational-affect
 works:
+- governance-of-becoming
 - organizational-origins-of-misalignment
 objects_to:
 - CLAIM-432

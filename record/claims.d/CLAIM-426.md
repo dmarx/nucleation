@@ -51,6 +51,7 @@ line:
 - distributed-agency
 works:
 - self-without-a-sovereign
+- governance-of-becoming
 - organizational-origins-of-misalignment
 objects_to:
 - CLAIM-425

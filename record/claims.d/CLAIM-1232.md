@@ -36,6 +36,8 @@ date: '2026-11-24'
 line:
 - pragmatic-transport
 - learned-structure
+works:
+- governance-of-becoming
 rests_on:
 - CLAIM-1218
 - CLAIM-1227

@@ -84,6 +84,7 @@ uses:
 - TERM-131
 works:
 - governance-of-possibility
+- governance-of-becoming
 ---
 <!-- inactive-ok-file: THEORY-2006 THEORY-2027 — Proposed; cited in this filing of 2026-11-19 -->
 <!-- inactive-ok-file: CASE-294 CLAIM-758 THEORY-1353 — Proposed; cited in this filing of 2026-11-19 -->

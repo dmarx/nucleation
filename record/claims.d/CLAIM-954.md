@@ -45,6 +45,7 @@ line:
 - distributed-agency
 - pragmatic-transport
 works:
+- governance-of-becoming
 - organizational-origins-of-misalignment
 grounds:
 - CASE-367

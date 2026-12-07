@@ -41,6 +41,7 @@ line:
 - dependence-and-domination
 - organizational-affect
 works:
+- governance-of-becoming
 - organizational-origins-of-misalignment
 uses:
 - TERM-169

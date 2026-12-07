@@ -43,6 +43,7 @@ line:
 - distributed-agency
 works:
 - governance-of-possibility
+- governance-of-becoming
 - organizational-origins-of-misalignment
 complements:
 - CLAIM-516

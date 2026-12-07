@@ -41,6 +41,7 @@ date: '2026-10-27'
 line:
 - will-organization
 works:
+- governance-of-becoming
 - organizational-origins-of-misalignment
 grounds:
 - CASE-135

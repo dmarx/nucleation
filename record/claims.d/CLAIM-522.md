@@ -77,6 +77,7 @@ line:
 - distributed-agency
 - formal-apparatus
 works:
+- governance-of-becoming
 - organizational-origins-of-misalignment
 complements:
 - CLAIM-414

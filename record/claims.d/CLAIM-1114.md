@@ -55,6 +55,7 @@ line:
 - distributed-agency
 works:
 - governance-of-possibility
+- governance-of-becoming
 - organizational-origins-of-misalignment
 uses:
 - TERM-085

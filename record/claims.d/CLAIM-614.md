@@ -80,6 +80,7 @@ line:
 - organizational-normativity
 - distributed-agency
 works:
+- governance-of-becoming
 - organizational-origins-of-misalignment
 rests_on:
 - CLAIM-348

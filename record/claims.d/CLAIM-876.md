@@ -39,6 +39,7 @@ line:
 - dependence-and-domination
 - distributed-agency
 works:
+- governance-of-becoming
 - organizational-origins-of-misalignment
 rests_on:
 - CLAIM-624

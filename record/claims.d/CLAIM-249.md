@@ -27,6 +27,8 @@ tags:
 - individuation
 date: '2026-10-10'
 line: pragmatic-transport
+works:
+- governance-of-becoming
 rests_on:
 - CLAIM-318
 - CLAIM-011

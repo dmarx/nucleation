@@ -120,6 +120,7 @@ works:
 - governance-of-possibility
 - political-economy-of-alignment
 - organizational-origins-of-misalignment
+- governance-of-becoming
 ---
 
 <!-- inactive-ok-file: ARG-047 — Rejected; cited by A41 of the exchange "Contemporary Advertising Ecosystem" in the note of 2026-12-06, with its standing -->

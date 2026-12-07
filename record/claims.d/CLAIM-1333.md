@@ -40,6 +40,8 @@ date: '2026-11-24'
 line:
 - distributed-agency
 - formal-apparatus
+works:
+- governance-of-becoming
 summary: >-
   A10 §4 of the exchange "Memes, Contracts, and Systemic Normativity"
   (ChatGPT, 2026-11-24), at the owner's U9 ("relate to hyperstition").

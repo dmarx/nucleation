@@ -38,6 +38,8 @@ date: '2026-11-24'
 line:
 - distributed-agency
 - formal-apparatus
+works:
+- governance-of-becoming
 summary: >-
   Fills a gap in A8 §4 and A9 §VI of the exchange "Memes, Contracts, and
   Systemic Normativity" (ChatGPT, 2026-11-24). A8 lets the group C2 act

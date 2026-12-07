@@ -98,6 +98,7 @@ summary: >-
   about boundaries, applied to interpretation.
 works:
 - governance-of-possibility
+- governance-of-becoming
 - organizational-origins-of-misalignment
 ---
 <!-- inactive-ok-file: SYNTHESIS-023 — Proposed; cited in the note of 2026-11-13 with its standing -->

@@ -60,6 +60,7 @@ line:
 - distributed-agency
 - organization-of-perspective
 works:
+- governance-of-becoming
 - organizational-origins-of-misalignment
 complements:
 - CLAIM-402

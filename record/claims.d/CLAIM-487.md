@@ -24,6 +24,7 @@ date: '2026-10-28'
 line: will-organization
 works:
 - organization-of-will
+- governance-of-becoming
 - organizational-origins-of-misalignment
 rests_on:
 - CLAIM-027

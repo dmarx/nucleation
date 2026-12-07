@@ -77,6 +77,7 @@ line:
 - flourishing-and-meaning
 works:
 - cost-structure-of-possibility
+- governance-of-becoming
 - organizational-origins-of-misalignment
 rests_on:
 - CLAIM-079

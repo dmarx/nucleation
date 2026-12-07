@@ -29,6 +29,7 @@ line:
 - dependence-and-domination
 - transient-support
 works:
+- governance-of-becoming
 - organizational-origins-of-misalignment
 complements:
 - CLAIM-1210

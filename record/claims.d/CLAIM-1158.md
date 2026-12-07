@@ -28,6 +28,8 @@ tags:
 date: '2026-11-23'
 line:
 - distributed-agency
+works:
+- governance-of-becoming
 grounds:
 - CASE-411
 corroborates:

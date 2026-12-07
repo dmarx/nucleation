@@ -40,6 +40,7 @@ line:
 - formal-apparatus
 works:
 - cost-structure-of-possibility
+- governance-of-becoming
 - organizational-origins-of-misalignment
 grounds:
 - CASE-111

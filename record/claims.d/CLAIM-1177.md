@@ -39,6 +39,7 @@ line:
 - readiness
 - governing-possibility
 works:
+- governance-of-becoming
 - organizational-origins-of-misalignment
 rests_on:
 - CLAIM-1004

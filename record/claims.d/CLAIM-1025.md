@@ -29,6 +29,7 @@ line:
 - readiness
 - formal-apparatus
 works:
+- governance-of-becoming
 - organizational-origins-of-misalignment
 bears_on:
 - QUESTION-520

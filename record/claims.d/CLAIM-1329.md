@@ -38,6 +38,7 @@ line:
 - pragmatic-transport
 - distributed-agency
 works:
+- governance-of-becoming
 - organizational-origins-of-misalignment
 bears_on:
 - QUESTION-281

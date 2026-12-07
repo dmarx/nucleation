@@ -125,6 +125,7 @@ works:
 - governance-of-possibility
 - organization-of-perspective
 - character-that-changed-parties
+- governance-of-becoming
 - organizational-origins-of-misalignment
 uses:
 - TERM-100

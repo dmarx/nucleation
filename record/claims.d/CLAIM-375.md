@@ -66,6 +66,7 @@ line:
 - distributed-agency
 - formal-apparatus
 works:
+- governance-of-becoming
 - organizational-origins-of-misalignment
 rests_on:
 - CLAIM-282

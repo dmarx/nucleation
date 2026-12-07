@@ -33,6 +33,7 @@ line:
 - rightful-power
 - organizational-normativity
 works:
+- governance-of-becoming
 - organizational-origins-of-misalignment
 grounds:
 - CASE-336

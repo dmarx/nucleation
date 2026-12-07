@@ -31,6 +31,7 @@ line:
 - will-organization
 - pragmatic-transport
 works:
+- governance-of-becoming
 - organizational-origins-of-misalignment
 rests_on:
 - CLAIM-347

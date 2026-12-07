@@ -41,6 +41,8 @@ tags:
 date: '2026-11-22'
 line:
 - transient-support
+works:
+- governance-of-becoming
 grounds:
 - CASE-308
 uses:
