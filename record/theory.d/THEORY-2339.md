@@ -42,7 +42,7 @@ summary: >-
   The wording is the assistant's (Claude, in this session); adopting it is
   the owner's call.
 ---
-<!-- inactive-ok-file: LIT-3390 CLAIM-1212 — not in force; the unread source and the entries the expected account is read against, cited as not settled -->
+<!-- inactive-ok-file: LIT-3390 — not in force; the unread source and the entries the expected account is read against, cited as not settled -->
 
 # THEORY-2339: Social expectations set standards of epistemic responsibility
 

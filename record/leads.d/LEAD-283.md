@@ -47,7 +47,7 @@ summary: >-
   owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-690 CLAIM-603 — Proposed; held claims the hypotheses carry -->
+<!-- inactive-ok-file: CLAIM-603 — Proposed; held claims the hypotheses carry -->
 <!-- inactive-ok-file: CLAIM-1364 — filed from the same exchange, Proposed -->
 
 # LEAD-283: Compare populations matched on present outcomes under a common disturbance, diversified against single-industry economies, car-dependent against multimodal cities, unionized against non-unionized workforces, to test whether equal performance hides different maintenance, development and authority

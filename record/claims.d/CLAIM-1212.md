@@ -1,6 +1,6 @@
 ---
 number: 1212
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmp0i6c0
 title: 'Reliance alone does not make something owed'
@@ -10,7 +10,14 @@ statement: >-
   agreement ever made; but being expected, being relied on, being committed
   and owing are distinct, and reliance makes something owed only under a
   further principle, such as one about reliance knowingly induced
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Promoted to Active at the owner's go-ahead of 2026-12-07, under
+    ADR-tmpt3it7, which adopts A's wording: its premises are in force, and
+    CLAIM-1631 rests on it.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -56,10 +63,11 @@ summary: >-
   its continued availability." Which principle does make reliance a ground
   is not given; the assistant files that as [QUESTION-538](../questions.d/QUESTION-538.md). The wording
   is A's (ChatGPT, in the exchange 'Memes, Contracts, and Systemic
-  Normativity'); adopting it is the owner's call.
+  Normativity'); the owner adopted it on
+  2026-12-07.
 ---
 
-<!-- inactive-ok-file: CLAIM-1210 CLAIM-671 LIT-3259 CLAIM-1244 CLAIM-1279 TERM-123 — Proposed or Deferred; the owner's thesis, the held claims on exploited commitment, compensation and vulnerability, the question and the work filed with this, and the regulatory-surplus claim -->
+<!-- inactive-ok-file: LIT-3259 CLAIM-1244 CLAIM-1279 TERM-123 — Proposed or Deferred; the owner's thesis, the held claims on exploited commitment, compensation and vulnerability, the question and the work filed with this, and the regulatory-surplus claim -->
 
 # CLAIM-1212: Reliance alone does not make something owed
 

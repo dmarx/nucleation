@@ -25,7 +25,7 @@ summary: >-
   urgent obligation is organizational repair. The wording is A's; adopting
   it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-708 CLAIM-707 CLAIM-624 CLAIM-671 LIT-2246 LIT-2714 THEORY-1942 QUESTION-068 — Proposed, Deferred or Unfetched; cited with their standing -->
+<!-- inactive-ok-file: CLAIM-708 CLAIM-707 CLAIM-624 LIT-2246 LIT-2714 THEORY-1942 QUESTION-068 — Proposed, Deferred or Unfetched; cited with their standing -->
 
 # QUESTION-470: Under what conditions does an organization's responsibility to repair a harm survive the absence, uncertainty or dispersion of blameworthiness among the agents who contributed to it, so that causal responsibility, culpability, accountability and remedial responsibility come apart?
 

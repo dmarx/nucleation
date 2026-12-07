@@ -113,7 +113,6 @@ summary: >-
   met. Interpretive. Filed on 2026-11-13 from the items the first filing
   left. The wording is A's; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-671 CLAIM-690 — Proposed; the claims A27 builds its inversion from -->
 <!-- inactive-ok-file: CLAIM-682 CLAIM-684 CLAIM-677 CLAIM-683 — filed from the exchange "Analyze technological civilization trap" or its readings of 2026-11-13, Proposed -->
 <!-- inactive-ok-file: CLAIM-624 TERM-108 — Proposed; the record's nearest entries, cited with their standing -->
 

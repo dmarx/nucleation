@@ -124,7 +124,7 @@ summary: >-
 <!-- inactive-ok-file: TERM-127 — filed from the continuation of the same exchange on 2026-11-17, Proposed -->
 <!-- inactive-ok-file: LIT-2671 — Proposed or Deferred; filed from the exchange "Assess Depp Heard Abuse" or its readings, cited with its standing -->
 <!-- inactive-ok-file: CASE-279 CLAIM-708 ARG-113 — filed with this claim, Proposed -->
-<!-- inactive-ok-file: CLAIM-690 CLAIM-545 TERM-124 — Proposed; the organizational form, domination and self-governance, cited with their standing -->
+<!-- inactive-ok-file: CLAIM-545 TERM-124 — Proposed; the organizational form, domination and self-governance, cited with their standing -->
 
 # CLAIM-709: Equal wrongdoing is not equal power
 

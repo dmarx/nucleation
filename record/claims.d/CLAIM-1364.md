@@ -55,7 +55,7 @@ summary: >-
 ---
 
 <!-- inactive-ok-file: CLAIM-1377 — filed from the same exchange, Open or Proposed -->
-<!-- inactive-ok-file: CLAIM-603 CLAIM-690 — Proposed; the held claims this one applies -->
+<!-- inactive-ok-file: CLAIM-603 — Proposed; the held claims this one applies -->
 
 # CLAIM-1364: The record answers the Luddite objection only through reciprocity and control of terms
 

@@ -27,7 +27,7 @@ summary: >-
   Advertising Ecosystem"); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: TERM-215 TERM-129 CLAIM-613 CLAIM-617 CASE-411 CLAIM-690 — Proposed; the model term, the capability term, and the record's fork claims and study -->
+<!-- inactive-ok-file: TERM-215 TERM-129 CLAIM-613 CLAIM-617 CASE-411 — Proposed; the model term, the capability term, and the record's fork claims and study -->
 
 # TERM-tmpt6ba3: Effective forkability
 

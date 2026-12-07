@@ -1,6 +1,6 @@
 ---
 number: 690
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmp6p3ki
 title: 'Control of terms sorts dependence, not magnitude'
@@ -15,7 +15,7 @@ statement: >-
   part none, and the part's own dependence becomes vulnerability to that
   agent, on whom, under a principle grounding obligations in such
   vulnerability, the strengthened responsibility falls
-version: 6
+version: 7
 history:
 - version: 2
   date: '2026-11-15'
@@ -50,6 +50,13 @@ history:
     Dated note of 2026-11-26 from the exchange "Alignment consequences
     brainstorm" (ChatGPT, 2026-11-26): A4 §10's citation, checked; Emerson
     registered unread. No other change.
+- version: 7
+  date: '2026-12-07'
+  note: >-
+    Promoted by the owner on 2026-12-07 ("adopt ADR-tmpt3it7 and promote
+    the four premises"): one of the four premises that held entries of the
+    filing of 2026-12-07 at Proposed under ADR-tmpt3it7. Status Proposed →
+    Active.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -114,7 +121,7 @@ summary: >-
 ---
 <!-- inactive-ok-file: CLAIM-603 — Proposed; cited in the note of 2026-12-06 -->
 <!-- inactive-ok-file: CASE-264 ARG-110 TERM-124 TERM-123 — filed with this claim, Proposed -->
-<!-- inactive-ok-file: CLAIM-671 CLAIM-428 CLAIM-669 CASE-256 CASE-257 TERM-083 — Proposed; the record's entries this claim joins or sets beside, cited with their standing -->
+<!-- inactive-ok-file: CLAIM-669 CASE-256 CASE-257 TERM-083 — Proposed; the record's entries this claim joins or sets beside, cited with their standing -->
 <!-- inactive-ok-file: LIT-2531 until 2027-02-13 — Unavailable; Goodin, whose principle the obligation clause is conditional on; ask again whether a lawful copy has appeared -->
 
 # CLAIM-690: Control of terms sorts dependence, not magnitude

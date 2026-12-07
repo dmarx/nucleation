@@ -1,5 +1,5 @@
 ---
-status: Proposed
+status: Active
 title: 'A healthy endorsement cycle can sustain injustice toward those outside it'
 statement: >-
   An endorsement cycle's health and the justice of what it sustains vary
@@ -12,7 +12,14 @@ statement: >-
   with inadequate relationships gives four regimes, justice-reproducing
   cooperation, transformable injustice, fragile justice and self-
   reproducing injustice
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Its premise CLAIM-1604 was promoted by the owner on 2026-12-07, so
+    under ADR-tmpt3it7, now adopted, the filer files it Active. Status
+    Proposed → Active.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -45,11 +52,10 @@ summary: >-
   healthy for its immediate participants while unjust toward people outside
   it." A55 §4: "We cannot simply identify healthy endorsement with justice."
   Its 2×2 is A54's. The wording is A's (ChatGPT, at A54 and A55 of the
-  exchange "Contemporary Advertising Ecosystem"); adopting it is the owner's
-  call. Filed Proposed under [ADR-tmpt3it7](../decisions.d/ADR-tmpt3it7.md): a premise, [CLAIM-1604](CLAIM-1604.md), is
-  Proposed.
+  exchange "Contemporary Advertising Ecosystem"). Filed Proposed under 
+  [ADR-tmpt3it7](../decisions.d/ADR-tmpt3it7.md) while a premise was Proposed; Active once the owner promoted it
+  on 2026-12-07.
 ---
-<!-- inactive-ok-file: CLAIM-1604 — Proposed; the distinct achievements -->
 
 # CLAIM-tmp4sfuf: A healthy endorsement cycle can sustain injustice toward those outside it
 

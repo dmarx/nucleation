@@ -1,6 +1,6 @@
 ---
 number: 1210
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmp0d1fq
 title: 'Implicit contracts form without agreement'
@@ -8,7 +8,7 @@ statement: >-
   Contracts include implicit ones: an unspoken understanding can form as
   expectations and assumptions built on consistently observed behaviour
   evolve into dependencies, with no agreement ever made
-version: 2
+version: 3
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -29,6 +29,13 @@ history:
     #918): uses TERM-176, as proposed in the black-sheep sections of the
     line summaries, rechecked and checked against ADR-085. No other
     change.
+- version: 3
+  date: '2026-12-07'
+  note: >-
+    Promoted to Active at the owner's go-ahead of 2026-12-07, under
+    ADR-tmpt3it7: the owner's thesis, Proposed only by the old provisional
+    default, with its premises in force; CLAIM-1631 or CLAIM-690 rests on
+    it.
 tags:
 - social-ontology
 - society-and-governance
@@ -60,7 +67,7 @@ summary: >-
 ---
 <!-- inactive-ok-file: TERM-176 — not in force; named in the line-hygiene history note as relation targets -->
 
-<!-- inactive-ok-file: CLAIM-1216 CLAIM-1219 CLAIM-1212 CLAIM-603 CLAIM-728 LIT-3198 LIT-3259 LIT-473 — Proposed, Deferred or Unavailable; filed with this from U16–U19, the held claims it sits beside, and the works registered from A20 or held unread -->
+<!-- inactive-ok-file: CLAIM-1216 CLAIM-1219 CLAIM-603 CLAIM-728 LIT-3198 LIT-3259 LIT-473 — Proposed, Deferred or Unavailable; filed with this from U16–U19, the held claims it sits beside, and the works registered from A20 or held unread -->
 
 # CLAIM-1210: Implicit contracts form without agreement
 
