@@ -2,6 +2,7 @@
 name: manuscript-outline
 version: 2
 status: current
+classes: [all, reader]
 purpose: >-
   Draft a manuscript's outline (write-manuscript step 2a, ADR-166),
   seeded from its audited motivating draft and the owner's rulings, with
@@ -42,6 +43,8 @@ used:
 ---
 
 # Brief: draft a manuscript's outline
+
+**Standing instructions bind this brief** (ADR-tmp8hac8): read `.claude/briefs/README.md`, "Standing instructions", classes `all` and `reader`, before anything below. Where this brief is stricter, it wins; it never relaxes them.
 
 ## Parameters
 

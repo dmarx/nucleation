@@ -2,6 +2,7 @@
 name: exchange-ledger
 version: 2
 status: current
+classes: [all, reader]
 purpose: >-
   Read one segment of a long exchange in full and return an idea ledger with a gaps column, a fidelity audit of the codes it leans on, and the owner's ideas quoted.
 used:
@@ -17,6 +18,8 @@ used:
 ---
 
 # Brief: idea ledger for one segment of a long exchange
+
+**Standing instructions bind this brief** (ADR-tmp8hac8): read `.claude/briefs/README.md`, "Standing instructions", classes `all` and `reader`, before anything below. Where this brief is stricter, it wins; it never relaxes them.
 
 ## Parameters
 

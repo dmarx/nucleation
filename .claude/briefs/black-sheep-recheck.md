@@ -2,6 +2,7 @@
 name: black-sheep-recheck
 version: 3
 status: current
+classes: [all, reader]
 purpose: >-
   Re-check an existing summary's black-sheep section under the corrected
   test (ADR-162 v3), rewriting the section in place without touching
@@ -20,6 +21,8 @@ used:
 ---
 
 # Brief: re-check a summary's black-sheep section
+
+**Standing instructions bind this brief** (ADR-tmp8hac8): read `.claude/briefs/README.md`, "Standing instructions", classes `all` and `reader`, before anything below. Where this brief is stricter, it wins; it never relaxes them.
 
 ## Parameters
 

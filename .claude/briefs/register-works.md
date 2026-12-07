@@ -2,6 +2,7 @@
 name: register-works
 version: 2
 status: current
+classes: [all, writer]
 purpose: >-
   Check a list of works a source names against the record, verify their identifiers, and register each one not held as a Deferred LIT, unread, in a shared tree.
 used:
@@ -23,6 +24,8 @@ used:
 <!-- .claude/briefs/register-works.md -->
 
 # Brief: register the works a source names, Deferred
+
+**Standing instructions bind this brief** (ADR-tmp8hac8): read `.claude/briefs/README.md`, "Standing instructions", classes `all` and `writer`, before anything below. Where this brief is stricter, it wins; it never relaxes them.
 
 ## Parameters
 

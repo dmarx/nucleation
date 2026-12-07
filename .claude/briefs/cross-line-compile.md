@@ -2,6 +2,7 @@
 name: cross-line-compile
 version: 1
 status: current
+classes: [all, reader]
 purpose: >-
   Compile every line-membership and link proposal from a set of executive
   summaries' black-sheep sections into one table, with the conflicts
@@ -25,6 +26,8 @@ used:
 ---
 
 # Brief: compile the cross-line proposals of a set of summaries
+
+**Standing instructions bind this brief** (ADR-tmp8hac8): read `.claude/briefs/README.md`, "Standing instructions", classes `all` and `reader`, before anything below. Where this brief is stricter, it wins; it never relaxes them.
 
 ## Parameters
 

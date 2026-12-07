@@ -2,6 +2,7 @@
 name: exec-promote
 version: 2
 status: current
+classes: [all, writer]
 purpose: >-
   Promote a line's executive summary, written from its line view in a
   workshop, to an EXEC entry on the record: its six sections refreshed
@@ -24,6 +25,8 @@ used:
 ---
 
 # Brief: promote a workshop summary to an EXEC entry
+
+**Standing instructions bind this brief** (ADR-tmp8hac8): read `.claude/briefs/README.md`, "Standing instructions", classes `all` and `writer`, before anything below. Where this brief is stricter, it wins; it never relaxes them.
 
 ## Parameters
 

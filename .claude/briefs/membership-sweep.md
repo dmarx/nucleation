@@ -2,6 +2,7 @@
 name: membership-sweep
 version: 5
 status: current
+classes: [all, committer]
 purpose: >-
   Apply ADR-178 (a citation is membership) to one work: find every
   CLAIM or ARG its manuscript cites that is not yet a member, read each
@@ -23,6 +24,8 @@ used:
 ---
 
 # Brief: a membership sweep of one work
+
+**Standing instructions bind this brief** (ADR-tmp8hac8): read `.claude/briefs/README.md`, "Standing instructions", classes `all` and `committer`, before anything below. Where this brief is stricter, it wins; it never relaxes them.
 
 ## Parameters
 

@@ -2,6 +2,7 @@
 name: restatement-proposals
 version: 2
 status: current
+classes: [all, reader]
 purpose: >-
   Draft rewordings, for the owner to choose from, of entries a dated note
   found overstated or wrong and whose restatement waits on the owner.
@@ -10,6 +11,8 @@ used: []
 ---
 
 # Brief: restatement proposals
+
+**Standing instructions bind this brief** (ADR-tmp8hac8): read `.claude/briefs/README.md`, "Standing instructions", classes `all` and `reader`, before anything below. Where this brief is stricter, it wins; it never relaxes them.
 
 ## Parameters
 

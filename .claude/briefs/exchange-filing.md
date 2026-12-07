@@ -2,6 +2,7 @@
 name: exchange-filing
 version: 3
 status: current
+classes: [all, writer]
 purpose: >-
   Have the worker who ledgered a segment file its assigned entries and dated notes in a shared tree, listing its files for the lead to commit.
 used:
@@ -16,6 +17,8 @@ used:
 ---
 
 # Brief: file the entries of one segment you read
+
+**Standing instructions bind this brief** (ADR-tmp8hac8): read `.claude/briefs/README.md`, "Standing instructions", classes `all` and `writer`, before anything below. Where this brief is stricter, it wins; it never relaxes them.
 
 ## Parameters
 

@@ -2,6 +2,7 @@
 name: judge-delegation
 version: 3
 status: current
+classes: [all, writer]
 purpose: >-
   Judge, for each of a list of LEADs, whether an LLM agent could carry it out alone, start to finish (`delegation: agent`), or a step needs a person (`delegation: human`), and write the field, in a shared tree.
 used:
@@ -20,6 +21,8 @@ used:
 <!-- .claude/briefs/judge-delegation.md -->
 
 # Brief: judge whether a lead can be delegated to an agent
+
+**Standing instructions bind this brief** (ADR-tmp8hac8): read `.claude/briefs/README.md`, "Standing instructions", classes `all` and `writer`, before anything below. Where this brief is stricter, it wins; it never relaxes them.
 
 ## Parameters
 

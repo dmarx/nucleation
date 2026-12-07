@@ -2,6 +2,7 @@
 name: expected-readings
 version: 3
 status: current
+classes: [all, writer]
 purpose: >-
   File, from the assistant's prior knowledge and without reading, the accounts (THEORY) the record expects to draw from registered but unread works, and the few claims, cases or questions those accounts would prompt, marked throughout as expected and unverified.
 used:
@@ -27,6 +28,8 @@ used:
 <!-- .claude/briefs/expected-readings.md -->
 
 # Brief: file the readings the record expects from unread works
+
+**Standing instructions bind this brief** (ADR-tmp8hac8): read `.claude/briefs/README.md`, "Standing instructions", classes `all` and `writer`, before anything below. Where this brief is stricter, it wins; it never relaxes them.
 
 ## Parameters
 

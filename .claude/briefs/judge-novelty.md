@@ -2,6 +2,7 @@
 name: judge-novelty
 version: 2
 status: current
+classes: [all, reader]
 purpose: >-
   Judge, for each of a list of LEADs, whether it proposes work nobody has done as far as the record has read (`untried`), work whose precedent nobody has checked (`novelty-unchecked`), or neither, and report the verdicts with the record's evidence. The lead applies them.
 used:
@@ -19,6 +20,8 @@ used:
 <!-- .claude/briefs/judge-novelty.md -->
 
 # Brief: judge whether a lead proposes untried work, or work nobody has checked for
+
+**Standing instructions bind this brief** (ADR-tmp8hac8): read `.claude/briefs/README.md`, "Standing instructions", classes `all` and `reader`, before anything below. Where this brief is stricter, it wins; it never relaxes them.
 
 ## Parameters
 

@@ -2,6 +2,7 @@
 name: provenance-repair
 version: 2
 status: current
+classes: [all, writer]
 purpose: >-
   Repair missing edges between the record's own entries and the readings
   and works their ideas come from, so that each claim credits its prior
@@ -19,6 +20,8 @@ used:
 ---
 
 # Brief: repair missing provenance edges
+
+**Standing instructions bind this brief** (ADR-tmp8hac8): read `.claude/briefs/README.md`, "Standing instructions", classes `all` and `writer`, before anything below. Where this brief is stricter, it wins; it never relaxes them.
 
 ## Parameters
 

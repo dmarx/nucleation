@@ -2,6 +2,7 @@
 name: motivating-draft-audit
 version: 2
 status: current
+classes: [all, reader]
 purpose: >-
   Audit one chunk of a manuscript's motivating draft (write-manuscript
   step 2, ADR-143's fifth invariant) against the record and against the
@@ -23,6 +24,8 @@ used:
 ---
 
 # Brief: audit one chunk of a motivating draft
+
+**Standing instructions bind this brief** (ADR-tmp8hac8): read `.claude/briefs/README.md`, "Standing instructions", classes `all` and `reader`, before anything below. Where this brief is stricter, it wins; it never relaxes them.
 
 ## Parameters
 

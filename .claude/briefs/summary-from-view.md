@@ -2,6 +2,7 @@
 name: summary-from-view
 version: 2
 status: current
+classes: [all, reader]
 purpose: >-
   Write a line's executive summary from its generated line view and the
   entries, with a black-sheep section, under ADR-162.
@@ -17,6 +18,8 @@ used:
 ---
 
 # Brief: write an executive summary from its line's view
+
+**Standing instructions bind this brief** (ADR-tmp8hac8): read `.claude/briefs/README.md`, "Standing instructions", classes `all` and `reader`, before anything below. Where this brief is stricter, it wins; it never relaxes them.
 
 ## Parameters
 

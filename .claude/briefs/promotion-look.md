@@ -2,6 +2,7 @@
 name: promotion-look
 version: 3
 status: current
+classes: [all, reader]
 purpose: >-
   Read one shard of a promotion review (the promotion-review skill): the
   Proposed entries a manuscript cites, pre-sorted by script, and return a
@@ -10,6 +11,8 @@ used: []
 ---
 
 # Brief: a promotion review, one shard
+
+**Standing instructions bind this brief** (ADR-tmp8hac8): read `.claude/briefs/README.md`, "Standing instructions", classes `all` and `reader`, before anything below. Where this brief is stricter, it wins; it never relaxes them.
 
 ## Parameters
 

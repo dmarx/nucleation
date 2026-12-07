@@ -2,6 +2,7 @@
 name: owner-choice-lean
 version: 1
 status: current
+classes: [all, reader]
 purpose: >-
   For a set of alternatives filed for the owner to choose between, read the
   record's neighbourhood and say which the owner's own stated views favour,
@@ -10,6 +11,8 @@ used: []
 ---
 
 # Brief: where the owner stands on a set of alternatives
+
+**Standing instructions bind this brief** (ADR-tmp8hac8): read `.claude/briefs/README.md`, "Standing instructions", classes `all` and `reader`, before anything below. Where this brief is stricter, it wins; it never relaxes them.
 
 ## Parameters
 
