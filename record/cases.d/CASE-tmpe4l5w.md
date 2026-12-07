@@ -33,7 +33,6 @@ summary: >-
   Ecosystem"); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-671 — Proposed; the responsibility, terms and remedy claims the case is read against -->
 
 # CASE-tmpe4l5w: A volunteer-maintained library becomes critical infrastructure
 

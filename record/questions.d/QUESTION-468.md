@@ -64,8 +64,8 @@ summary: >-
   are [TERM-123](../terms.d/TERM-123.md) and [TERM-124](../terms.d/TERM-124.md). The wording is the assistant's
   (Claude, in this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: TERM-123 TERM-124 CASE-264 CLAIM-690 — filed with this question, Proposed -->
-<!-- inactive-ok-file: CLAIM-428 CLAIM-545 CLAIM-669 CLAIM-670 CLAIM-603 CLAIM-624 CLAIM-671 CASE-256 TERM-083 — Proposed; the record's nearest entries, cited with their standing -->
+<!-- inactive-ok-file: TERM-123 TERM-124 CASE-264 — filed with this question, Proposed -->
+<!-- inactive-ok-file: CLAIM-545 CLAIM-669 CLAIM-670 CLAIM-603 CLAIM-624 CASE-256 TERM-083 — Proposed; the record's nearest entries, cited with their standing -->
 <!-- inactive-ok-file: LIT-2264 — Deferred; Berenstain, the record's one work on exploitation by name, unread -->
 <!-- inactive-ok-file: LIT-2522 until 2027-02-13 — Unavailable; Alicea, the organizational case of predatory inclusion; ask again whether a lawful copy has appeared -->
 

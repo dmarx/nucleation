@@ -44,6 +44,8 @@ date: '2026-11-24'
 line:
 - dependence-and-domination
 - distributed-agency
+works:
+- governance-of-becoming
 complements:
 - CLAIM-1210
 - CLAIM-1309
@@ -71,7 +73,7 @@ superseded_by:
 - CLAIM-1270
 ---
 
-<!-- inactive-ok-file: CLAIM-1210 CLAIM-1309 CLAIM-364 — Proposed; the owner's theses this develops and the held equivalence claim -->
+<!-- inactive-ok-file: CLAIM-1309 CLAIM-364 — Proposed; the owner's theses this develops and the held equivalence claim -->
 
 # CLAIM-1219: Implicit contracts can't be read off behaviour
 
@@ -141,7 +143,7 @@ propose, is [LEAD-243](../leads.d/LEAD-243.md).
 
 ## Note of 2026-11-24: the separating point was stated earlier, the closing pass
 
-<!-- inactive-ok-file: CLAIM-1270 CLAIM-1239 ARG-241 — Proposed; filed from the same exchange -->
+<!-- inactive-ok-file: CLAIM-1270 ARG-241 — Proposed; filed from the same exchange -->
 
 A22 §15's "a contract's ordinary fulfillment may reveal less about its
 organization than its response to disagreement, nonperformance or
@@ -172,4 +174,15 @@ supersedes it and "carries its six probes". It draws nothing from this
 entry, and the successor is a member. Under [ADR-tmpwc5v5](../decisions.d/ADR-tmpwc5v5.md) as revised on
 2026-12-07, a citation of a Superseded entry passes to its successor, so
 this entry leaves the work, as at its version 3. The note is the
+assistant's (Claude, in this session).
+
+## Note of 2026-12-07: governance-of-becoming restored
+
+At the owner's word of 2026-12-07: "retiring in the status should be
+sufficient without modifying field values like this that might be useful
+for reconstructing provenance". This entry was a member of governance-of-becoming
+before it was superseded, so the work is restored to its `works:` as
+provenance. The work's page leaves it out by status ([ADR-tmpwc5v5](../decisions.d/ADR-tmpwc5v5.md)). Its
+successor remains the in-force member that the work's citations pass to.
+The note above that took the work out is left as written. The note is the
 assistant's (Claude, in this session).

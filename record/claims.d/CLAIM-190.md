@@ -27,6 +27,8 @@ tags:
 - epistemology
 date: '2026-10-12'
 line: nucleating-argument
+works:
+- from-obstruction-to-reorganization
 rests_on:
 - CLAIM-181
 - CLAIM-264
@@ -112,3 +114,14 @@ citation of a Superseded entry passes to its successor): the manuscript cites [A
 draws on nothing that [ARG-028](../arguments.d/ARG-028.md) does not hold, and [ARG-028](../arguments.d/ARG-028.md) is a member of from-obstruction-to-reorganization, so
 this entry leaves the work. The note is the assistant's (Claude, in this
 session).
+
+## Note of 2026-12-07: from-obstruction-to-reorganization restored
+
+At the owner's word of 2026-12-07: "retiring in the status should be
+sufficient without modifying field values like this that might be useful
+for reconstructing provenance". This entry was a member of from-obstruction-to-reorganization
+before it was superseded, so the work is restored to its `works:` as
+provenance. The work's page leaves it out by status ([ADR-tmpwc5v5](../decisions.d/ADR-tmpwc5v5.md)). Its
+successor remains the in-force member that the work's citations pass to.
+The note above that took the work out is left as written. The note is the
+assistant's (Claude, in this session).

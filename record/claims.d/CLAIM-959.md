@@ -62,7 +62,7 @@ summary: >-
   the assistant's (Claude, in this session); adopting it is the owner's call.
 ---
 <!-- inactive-ok-file: CLAIM-960 — new; the rival reading this one is filed beside -->
-<!-- inactive-ok-file: CASE-256 CLAIM-877 CLAIM-671 THEORY-1814 THEORY-1818 — Proposed or new; the case, the term, the bearer reading and the readings cited, with their standing -->
+<!-- inactive-ok-file: CASE-256 CLAIM-877 THEORY-1814 THEORY-1818 — Proposed or new; the case, the term, the bearer reading and the readings cited, with their standing -->
 
 # CLAIM-959: Thick membership can ground associative duties
 

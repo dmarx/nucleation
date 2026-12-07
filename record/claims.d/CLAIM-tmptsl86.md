@@ -45,7 +45,7 @@ summary: >-
   "Contemporary Advertising Ecosystem"); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-690 CLAIM-671 CLAIM-tmpbv0ce — Proposed or new; the claim this one narrows and the shared entry on organized pursuit -->
+<!-- inactive-ok-file: CLAIM-tmpbv0ce — Proposed or new; the claim this one narrows and the shared entry on organized pursuit -->
 
 # CLAIM-tmptsl86: Collective indispensability with individual substitutability confers no authority
 

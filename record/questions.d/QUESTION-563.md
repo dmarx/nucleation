@@ -25,7 +25,7 @@ summary: >-
   the record's justice and standing material to supply that. A37 and A39
   develop an answer, filed separately.
 ---
-<!-- inactive-ok-file: CLAIM-1252 CLAIM-1320 CLAIM-1155 CLAIM-1212 CLAIM-1210 CLAIM-1284 CLAIM-1326 CLAIM-1244 CLAIM-1453 TERM-174 SYNTHESIS-125 SYNTHESIS-093 — Proposed; the held material the question asks to be joined -->
+<!-- inactive-ok-file: CLAIM-1252 CLAIM-1320 CLAIM-1155 CLAIM-1284 CLAIM-1326 CLAIM-1244 CLAIM-1453 TERM-174 SYNTHESIS-125 SYNTHESIS-093 — Proposed; the held material the question asks to be joined -->
 
 # QUESTION-563: Do the record's accounts of justice and of the emergence of standing anchor what effective provision under diverse demands has to do with alignment?
 

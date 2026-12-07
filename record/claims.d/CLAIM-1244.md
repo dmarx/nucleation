@@ -61,7 +61,7 @@ summary: >-
   it is the owner's call.
 ---
 
-<!-- inactive-ok-file: ARG-tmp991ot CLAIM-tmpp1jdh CLAIM-690 — Proposed or new; cited in the note of 2026-12-06 -->
+<!-- inactive-ok-file: ARG-tmp991ot CLAIM-tmpp1jdh — Proposed or new; cited in the note of 2026-12-06 -->
 
 <!-- inactive-ok-file: TERM-123 CLAIM-713 CLAIM-700 CLAIM-744 LIT-3208 — Proposed or Deferred; the term, the held claims on exploited commitment, compensation and waiting, the claim, work and lead filed with this -->
 

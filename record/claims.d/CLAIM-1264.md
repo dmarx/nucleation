@@ -47,7 +47,7 @@ summary: >-
   codes). The wording is A's (ChatGPT, in the exchange 'Memes, Contracts,
   and Systemic Normativity'); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-068 CLAIM-1293 — Proposed; cited as filed or held beside this entry, whatever its standing -->
+<!-- inactive-ok-file: CLAIM-068 — Proposed; cited as filed or held beside this entry, whatever its standing -->
 
 # CLAIM-1264: Memes can carry portable protocols
 

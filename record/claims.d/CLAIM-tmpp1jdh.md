@@ -41,7 +41,7 @@ summary: >-
   "Contemporary Advertising Ecosystem"); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-690 CLAIM-1244 CLAIM-603 — Proposed; the premise on control of terms, the claim A cited instead, and the account of dependency -->
+<!-- inactive-ok-file: CLAIM-1244 CLAIM-603 — Proposed; the premise on control of terms, the claim A cited instead, and the account of dependency -->
 
 # CLAIM-tmpp1jdh: Delegating regulatory work to an intermediary can leave it the surplus and the delegator without the capability to renegotiate
 

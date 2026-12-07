@@ -1,6 +1,6 @@
 ---
 number: 1293
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmpkvzcn
 title: 'Contracts can form between processes'
@@ -9,7 +9,7 @@ statement: >-
   between services, and can operationalize standing: a contract's
   prioritization structure can govern how disputes between processes, such
   as races, are resolved
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-11-26'
@@ -18,6 +18,13 @@ history:
     its filing, under ADR-104's rule: the outline A11 §IX of the exchange
     "Alignment consequences brainstorm" uses its proposition as a step.
     No other change.
+- version: 3
+  date: '2026-12-07'
+  note: >-
+    Promoted to Active at the owner's go-ahead of 2026-12-07, under
+    ADR-tmpt3it7: the owner's thesis, Proposed only by the old provisional
+    default, with its premises in force; CLAIM-1631 or CLAIM-690 rests on
+    it.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -58,7 +65,7 @@ summary: >-
   ([CLAIM-1239](CLAIM-1239.md)) and the contractual ecology as character
   ([CLAIM-1270](CLAIM-1270.md)). Filed in the owner's voice.
 ---
-<!-- inactive-ok-file: CASE-427 CLAIM-728 CLAIM-739 CLAIM-1239 CLAIM-1267 CLAIM-1270 TERM-083 TERM-174 — Proposed; cited as filed or held beside this entry, whatever its standing -->
+<!-- inactive-ok-file: CASE-427 CLAIM-728 CLAIM-739 CLAIM-1267 CLAIM-1270 TERM-083 TERM-174 — Proposed; cited as filed or held beside this entry, whatever its standing -->
 
 # CLAIM-1293: Contracts can form between processes
 
