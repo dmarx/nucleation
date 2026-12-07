@@ -140,7 +140,7 @@ added, anything skipped and why, findings the lead must know, then FILES.
 
 ## Changes
 
-- v4: the voice lines drop "adopting it is the owner's call", and a Proposed entry's reason goes in `status_note:` (ADR-tmp9g6zh). A's ideas are no longer filed Proposed by default: Active if held, Proposed if unsure, as ADR-179 has said since 2026-12-06.
+- v4: the voice lines drop "adopting it is the owner's call", and a Proposed entry's reason goes in `status_note:` (ADR-tmp9g6zh). A's ideas are no longer filed Proposed by default: Active if held, Proposed if unsure, as ADR-179 says.
 - v3 (2026-12-05): the dated-note heading takes `{DATE}` instead of a
   literal date. For "Universal Memory Schema Argument".
 
