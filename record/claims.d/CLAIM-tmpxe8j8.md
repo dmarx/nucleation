@@ -47,8 +47,8 @@ summary: >-
   standing" among its six propositions, and anchors it in
   [CLAIM-738](CLAIM-738.md), [CLAIM-1252](CLAIM-1252.md) and
   [CLAIM-1604](CLAIM-1604.md). The wording is A's (ChatGPT, at A55 of the
-  exchange "Contemporary Advertising Ecosystem"). Filed Proposed under ADR-
-  tmpt3it7 while a premise was Proposed; Active once the owner promoted it
+  exchange "Contemporary Advertising Ecosystem"). Filed Proposed under 
+  ADR-tmpt3it7 while a premise was Proposed; Active once the owner promoted it
   on 2026-12-07.
 ---
 <!-- inactive-ok-file: CLAIM-1252 TERM-210 — Proposed; the standing claims and term -->

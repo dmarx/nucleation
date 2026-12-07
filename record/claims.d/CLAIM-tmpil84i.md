@@ -38,8 +38,8 @@ summary: >-
   objecting party into a positive contribution to the authority against
   which the objection would have been directed", "alienated conferral at the
   normative level". The wording is A's (ChatGPT, at A50 and A54 of the
-  exchange "Contemporary Advertising Ecosystem"). Filed Active under [ADR-
-  tmpt3it7](../decisions.d/ADR-tmpt3it7.md): the filer holds it; the owner
+  exchange "Contemporary Advertising Ecosystem"). Filed Active under 
+  [ADR-tmpt3it7](../decisions.d/ADR-tmpt3it7.md): the filer holds it; the owner
   may demote it.
 ---
 <!-- inactive-ok-file: CLAIM-tmp2ul15 CLAIM-1155 CLAIM-1564 — Proposed; the neighbouring claims -->
