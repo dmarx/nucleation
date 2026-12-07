@@ -15,10 +15,7 @@ version: 2
 history:
 - version: 2
   date: '2026-11-22'
-  note: >-
-    A dated note added: an objection to the study's unit, filed for
-    LEAD-189 from the SRE workbook chapter. No change of status or
-    title.
+  note: note
 standing: stipulated
 kind: proposed-study
 tags:

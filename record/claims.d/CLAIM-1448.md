@@ -20,12 +20,7 @@ objects_to:
 history:
 - version: 2
   date: '2026-12-02'
-  note: >-
-    Carries records-of-inquiry as well, at ADR-085: it bears on
-    QUESTION-552, whose first line is records-of-inquiry, so it takes
-    part in that line's argument. Applied in the ADR-085 sweep of
-    2026-12-02, which brought the record into line with the rule. No
-    other change.
+  note: metadata
 tags:
 - logic
 - databases

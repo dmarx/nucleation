@@ -22,13 +22,6 @@ history:
     readings of MultiDiffusion and Multi-LoRA composition: the fixed arm has
     published prior art, and the governed and router arms are what the
     case adds.
-- version: 2
-  date: '2026-10-26'
-  note: >-
-    A dated note added: a working group and a conventional router with
-    the same information and authority tie in the Northstar study
-    reported at T20 of the exchange "Experimental Infrastructure Review"
-    (CASE-166), not reproduced. The case is unchanged.
 - version: 3
   date: '2026-11-12'
   note: >-
@@ -41,9 +34,7 @@ history:
     other change.
 - version: 4
   date: '2026-11-22'
-  note: >-
-    A dated note added: LEAD-077's run of CASE-158's design. The entry
-    is otherwise unchanged.
+  note: note
 standing: stipulated
 kind: proposed-study
 tags:

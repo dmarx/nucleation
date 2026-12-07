@@ -15,19 +15,6 @@ statement: >-
   and none of them secures the next
 version: 3
 history:
-- version: 2
-  date: '2026-11-06'
-  note: >-
-    Promoted by the twenty-fifth status review (ADR-057), at the
-    status review's ruling (the owner delegated these rulings).
-    THEORY-468 leaves grounds: the body cites morality-as-cooperation
-    only to say that its group-loyalty domain answers the first of the
-    three problems, an attribution whose citation is the link
-    (ADR-058); that it can work against the second is THEORY-1352's,
-    which corroborates the claim. THEORY-567 and LIT-501 are Active.
-    ARG-052 rejects an inference to this claim from Van Lange and
-    Bergmann and is not an objection to it. Nothing in the record
-    meets the defeat condition. The claim is unchanged.
 - version: 3
   date: '2026-11-23'
   note: >-

@@ -26,21 +26,9 @@ history:
     membership pass of 2026-11-23, under ADR-104's rule: the revised
     manuscript in scratch/manuscripts/governance-of-possibility/ states
     its proposition or uses it as a step, in §4.1, §13.2. No other change.
-- version: 4
-  date: '2026-12-02'
-  note: >-
-    At the line hygiene of 2026-12-02 (ADR-162, after the pilot of
-    #918): carries rightful-power as well, as proposed in the black-
-    sheep sections of the line summaries, rechecked and checked against
-    ADR-085. No other change.
 - version: 5
   date: '2026-12-07'
-  note: >-
-    Active at the owner's word ("open the follow-up PR as recommended"),
-    in the follow-up to the promotion review of 2026-12-07 (ADR-187;
-    the curation entry of 2026-12-07 08:56, section 10): the review found
-    nothing against holding it, and the premises that held it are now in
-    force.
+  note: status
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -170,7 +158,3 @@ the claim keeps the mechanism and leaves the motive to evidence (below).
 ## Note of 2026-11-17: CLINIC v. Rubio, read
 
 CLINIC v. Rubio, ECF No. 83, read ([NOTE-2054](../notes.d/NOTE-2054.md), [THEORY-1952](../theory.d/THEORY-1952.md)): a documented specimen, now from the opinion rather than from reports. The Cable, as the court quotes it, directs that where "the applicant provides additional evidence that demonstrates he or she overcomes the public charge refusal, the consular officer should write detailed case notes . . . and refuse the applicant 221(g)" (p. 10). The court finds that "whatever determinations they make as to eligibility for the applicants subject to the Policy are ultimately irrelevant. The outcome is predetermined. The visa will be refused" (p. 42). One detail fits the claim's exact wording: the court held the Policy did not displace the individualized public-charge assessment (p. 32), so the required evidence was still assessed and could not change the decision; that is "unable to change a decision", not "not considered". On authority, the court rejects the Government's argument that officer-entered refusals preserve the consular role as "an exercise in Orwellian logic" (p. 40) and holds that the Policy "displaces consular officers from the role Congress assigned them" (p. 42), which bears out the claim's "that the criterion is imposed, and complied with, establishes neither its legal authority". The opinion says nothing on the Policy's moral justification, the claim's second half. No status changes.
-
-## Note of 2026-11-18: what holds it back
-
-[CLAIM-725](CLAIM-725.md) went Active at this review, but both grounds are Proposed. [THEORY-1952](../theory.d/THEORY-1952.md)'s promote_when asks for page-cited quotations of each holding, and [NOTE-2054](../notes.d/NOTE-2054.md) quotes the nationality (p. 34) and § 1104(a) (p. 42) holdings but gives the § 1201(g) and 22 C.F.R. § 40.6 holding without a pinpoint. [CASE-289](../cases.d/CASE-289.md) still says the record has not read the opinion, and the three corrections its note of 2026-11-17 names are not yet written into its text.

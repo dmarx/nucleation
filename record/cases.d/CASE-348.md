@@ -21,20 +21,9 @@ history:
     Filed 2026-11-22 by the assistant, carrying out LEAD-140 as a delegated
     lead worker. The code, its tests and the results are committed under
     scratch/studies/lead-140/.
-- version: 2
-  date: '2026-12-02'
-  note: >-
-    Carries realizability as well, at ADR-085: it bears on QUESTION-388,
-    whose first line is realizability, so it takes part in that line's
-    argument. Applied in the ADR-085 sweep of 2026-12-02, which brought
-    the record into line with the rule. No other change.
 - version: 3
   date: '2026-12-07'
-  note: >-
-    Active in the promotion review of 2026-12-07 (ADR-187; the
-    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
-    652". A manuscript's argument works it in, so its wording is adopted,
-    and the review found nothing on the record against holding it.
+  note: status
 standing: documented
 kind: executed-study
 tags:

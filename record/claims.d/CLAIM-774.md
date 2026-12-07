@@ -15,17 +15,9 @@ statement: >-
   removing it
 version: 3
 history:
-- version: 2
-  date: '2026-11-20'
-  note: >-
-    A dated note: this claim is about the order of learning in training
-    time and does not bear on what a network's depth organizes. No change
-    of status or title.
 - version: 3
   date: '2026-11-21'
-  note: >-
-    A dated note: the modular duality reading confirms the update rule and
-    names three qualifications. No change of status or title.
+  note: note
 role: thesis
 warrant: demonstrated
 defeated_if: >-

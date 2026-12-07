@@ -41,14 +41,9 @@ history:
     CLAIM-406's grounds, which cites it only under "Where it bears", so
     CLAIM-406 is removed from this reading's supports list. The account
     and its status are unchanged.
-- version: 4
-  date: '2026-11-16'
-  note: >-
-    A dated note added: Long (LIT-2667) read on 2026-11-16, NOTE-2026. No change of status or title.
 - version: 5
   date: '2026-11-16'
-  note: >-
-    A dated note added: Harsey and Freyd (LIT-2710) read on 2026-11-16, NOTE-2020. No change of status or title.
+  note: note
 tags:
 - epistemology
 - ethics

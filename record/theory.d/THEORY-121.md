@@ -45,17 +45,9 @@ history:
     over alternatives, so a larger reachable set does not make a more
     responsible agent". First application of the bounds relation
     (ADR-094). No other change.
-- version: 6
-  date: '2026-11-16'
-  note: >-
-    A dated note added: Santoni de Sio and van den Hoven (LIT-2705) read on 2026-11-16, NOTE-2024. No change of status or title.
 - version: 7
   date: '2026-11-17'
-  note: >-
-    A dated note: A108 §2 and A110 §7 of the exchange "Assess Depp
-    Heard Abuse" map this account's receptivity, reactivity and
-    ownership onto institutions, and TERM-128 draws on it. No
-    other change.
+  note: note
 tags:
 - free-will
 - agency

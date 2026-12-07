@@ -53,13 +53,6 @@ history:
     among them named by the claim it returned to; its standing is kept,
     Proposed becoming Proposed. The synthesis's own history stays on
     SYNTHESIS-001.
-- version: 6
-  date: '2026-11-10'
-  note: >-
-    Carries realizability as well, at ADR-085: the entry takes part
-    in that line's argument, since it bears on QUESTION-393, a question
-    of that line. Found by the lint sweep of 2026-11-10 as a `rests_on`
-    step across lines. No other change.
 - version: 7
   date: '2026-11-11'
   note: >-
@@ -87,11 +80,7 @@ history:
     its proposition or uses it as a step, in §3.0. No other change.
 - version: 10
   date: '2026-12-07'
-  note: >-
-    Active in the promotion review of 2026-12-07 (ADR-187; the
-    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
-    seven". It was held only by premises the review has since promoted,
-    and the review found nothing on the record against holding it.
+  note: status
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -287,10 +276,6 @@ on disposition (the dispositional reframing, since withdrawn), which rest on it.
 ## Admission
 
 Under [ADR-075](../decisions.d/ADR-075.md)'s admission test, the integration must be able to fail while every component holds. It can. A mechanism maintained by one workshop loses a part and passes to an unrelated workshop that maintains it from then on, with nothing of the first workshop's maintaining organization transmitted; let the domain's continuation morphisms, which [CLAIM-593](CLAIM-593.md) says must be stipulated, count it the same mechanism by continuity of its remaining parts. [CLAIM-329](CLAIM-329.md) (about collectives), [CLAIM-593](CLAIM-593.md), [CLAIM-280](CLAIM-280.md) and [CLAIM-611](CLAIM-611.md) all hold, and identity runs through continuity of constituents, not transmission. Generalizing [CLAIM-329](CLAIM-329.md) beyond collectives is a step that can fail, so the claim is admitted. Its last three title clauses are components, marked as such in the body.
-
-## Note of 2026-11-20: what holds it back
-
-[CLAIM-329](CLAIM-329.md) went Active at the status review of this date, so [CLAIM-611](CLAIM-611.md), on what persists through changes of state and mode, is the one premise not held.
 
 ## Note of 2026-11-22: the admission slot, filled two ways
 

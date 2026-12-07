@@ -13,15 +13,6 @@ statement: >-
   bounds the reachability filtration without fixing it
 version: 5
 history:
-- version: 2
-  date: '2026-11-06'
-  note: >-
-    Promoted at the twenty-sixth status review (ADR-057), at the status review's ruling (the owner delegated these rulings).
-    THEORY-1434, THEORY-1376 and THEORY-1415 move from grounds to
-    corroborated_by (ADR-058): the body gives them as instances in the
-    readings, and both constructions and the necessary-condition step are
-    the claim's own, re-checked at the review. No objection is on file, and
-    nothing meets the defeat condition. The claim is unchanged.
 - version: 3
   date: '2026-11-06'
   note: >-

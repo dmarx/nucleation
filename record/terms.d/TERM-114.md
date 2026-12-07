@@ -29,10 +29,7 @@ history:
     tmpcd2gu). No other change.
 - version: 4
   date: '2026-11-17'
-  note: >-
-    A dated note: A76 IX of the exchange "Assess Depp Heard Abuse"
-    proposes adding an authority component to the term's system. No
-    other change.
+  note: note
 tags:
 - mathematics
 - complex-systems

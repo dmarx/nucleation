@@ -20,13 +20,6 @@ history:
     trained networks, as measured in the record's mode-connectivity
     readings, without CLAIM-187's carry-over to communicative kinds.
     CLAIM-187 now rests on this claim.
-- version: 2
-  date: '2026-10-27'
-  note: >-
-    A dated note added: Zoom In's universality hypothesis, read on
-    2026-10-26, is the hypothesis this claim's test would probe
-    across models; Zoom In itself offers anecdote. The claim is
-    unchanged.
 - version: 3
   date: '2026-10-29'
   note: >-

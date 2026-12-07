@@ -10,14 +10,6 @@ statement: >-
   both be optimal under one unchanged objective
 version: 3
 history:
-- version: 2
-  date: '2026-11-06'
-  note: >-
-    Promoted at the status review's ruling (the owner delegated these
-    rulings); ADR-057. CASE-213, which the body never uses, moves from
-    grounds to illustrated_by, and rests_on gains CLAIM-561, whose
-    expected-loss model supplies the first stage's ΔV(p0) > 0; both are
-    Active in the same change. No objection is filed.
 - version: 3
   date: '2026-11-23'
   note: >-

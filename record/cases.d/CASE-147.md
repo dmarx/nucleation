@@ -11,13 +11,6 @@ statement: >-
   comparable effects
 version: 3
 history:
-- version: 2
-  date: '2026-10-29'
-  note: >-
-    Note of 2026-10-29 added: Kalla and Broockman read
-    (NOTE-1396); the contrast with arguments is made exact, and
-    Experiment 2 weighs against reading the narrative arm as taking
-    part. The case is unchanged.
 - version: 3
   date: '2026-11-11'
   note: >-

@@ -13,10 +13,6 @@ statement: >-
   different principles
 version: 5
 history:
-- version: 2
-  date: '2026-11-16'
-  note: >-
-    Moves from organizational-normativity to dependence-and-domination at the split of organizational-normativity (ADR-100, #506, merged 2026-11-16): the entry is about an organization's dependence on its members' compensating effort, and it bears on QUESTION-461. No relation supplies organizational-normativity to it (ADR-085). No other change.
 - version: 3
   date: '2026-11-18'
   note: >-
@@ -24,23 +20,9 @@ history:
     its CASE-290 (a proposed study of a fall in complaints) was
     compared with this claim and judged distinct; a sentence on the
     difference added. No change of status or title.
-- version: 4
-  date: '2026-11-18'
-  note: >-
-    A dated note added: Cook (LIT-2783) read, corroborates the
-    visibility half. No change of status or title.
 - version: 5
   date: '2026-12-07'
-  note: >-
-    Active in the promotion review of 2026-12-07 (ADR-187; the
-    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
-    652". A manuscript's argument works it in, so its wording is adopted,
-    and the review found nothing on the record against holding it. The
-    review's note: Note of 2026-11-18: the credit half rests on A's ward
-    example alone. That is a missing case; nothing on the record is
-    against it, and Cook (THEORY-1998) corroborates the first half. Needs
-    a LEAD: a case or reading that traces the credit for an outcome
-    members' compensating effort produced.
+  note: status
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -142,10 +124,6 @@ invisibility. Kept apart, each link can be looked for where it occurs.
 Cook 1998/2000, read ([THEORY-1998](../theory.d/THEORY-1998.md), corroborates). The claim's first half has a statement in safety science. Complex systems run "because people can make it function, despite the presence of many flaws" (point 5); "People continuously create safety", in activities that are "for the most part, part of normal operations and superficially straightforward" (point 17); and "Outsiders rarely acknowledge the duality of this role. In non-accident filled times, the production role is emphasized. After accidents, the defense against failure role is emphasized" (point 9). That is prevention leaving little trace while its lapse is seen. Cook says nothing about the organization being credited with what the compensation produced, so the claim's second half, credit and blame by different principles, is not supported. Argued, not shown by data.
 
 No status changes.
-
-## Note of 2026-11-18: what holds it back
-
-Cook ([THEORY-1998](../theory.d/THEORY-1998.md)) corroborates the first half, that prevention leaves little trace while its lapse is seen. Nothing in the record shows an organization credited with outcomes its members' compensation produced, so the second half, credit and blame by different principles, rests on A's illustration of the ward alone; a case or reading that traces the credit for a compensated outcome is what is missing.
 
 ## Note of 2026-11-22: Merton's Matthew effect, read
 

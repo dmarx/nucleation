@@ -51,10 +51,7 @@ history:
     unchanged and the status stays Proposed.
 - version: 5
   date: '2026-11-11'
-  note: >-
-    A dated note says that the note of 2026-10-13 names CLAIM-142 as a
-    premise, which version 4 replaced with CLAIM-264, and gives the
-    premises now. No other change.
+  note: note
 role: thesis
 warrant: interpretive
 defeated_if: >-

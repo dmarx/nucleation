@@ -8,11 +8,7 @@ version: 2
 history:
 - version: 2
   date: '2026-10-21'
-  note: >-
-    Note of 2026-10-21 added, from the exchange of 2026-10-20 on effective
-    description, agency and legibility: A27 raised this question's
-    manipulation limit again; it is worked on the will line as QUESTION-071
-    (note of 2026-10-21). The question is unchanged.
+  note: note
 tags:
 - self-governance
 - agency

@@ -31,12 +31,6 @@ history:
     and can run without any reportable change in feeling. QUESTION-267 and
     QUESTION-268 added to bears_on (ADR-060), as the Connections already
     said. The status is unchanged.
-- version: 3
-  date: '2026-11-28'
-  note: >-
-    A dated note: A22 of the exchange 'Hyper Palatable Foods
-    Explained' (ChatGPT, 2026-11-28) uses the reading for behavioural
-    addiction, beyond drugs, and says so. No other change.
 - version: 4
   date: '2026-11-29'
   note: >-
@@ -163,18 +157,6 @@ reactions rising with pursuit.
 - **Flayelle et al. ([LIT-1465](../literature.d/LIT-1465.md))** use it as one of their two
   model-free routes by which design features promote uncontrolled use.
 
-## Note of 2026-10-29: what holds it back
-
-The record holds sensitization only as Berridge and Robinson's review
-reports it; [NOTE-1109](../notes.d/NOTE-1109.md) read none of the primary studies. No primary study
-the record reads shows, in animals, a lasting rise in cue-triggered
-pursuit after intermittent exposure with taste reactivity flat and
-expression gated by context, or, in people, cue-triggered dopamine release
-measured by PET that tracks craving while hedonic ratings stay flat. A
-split into what the authors propose would free nothing: [CLAIM-438](../claims.d/CLAIM-438.md),
-[CLAIM-437](../claims.d/CLAIM-437.md) and [CLAIM-447](../claims.d/CLAIM-447.md) use sensitization as a fact, and the last two rest
-on Proposed claims besides.
-
 ## Note of 2026-11-28: the exchange "Hyper Palatable Foods Explained", U13 and A22
 
 A22 §1 cites incentive sensitization for behavioural addiction, adding that
@@ -187,10 +169,6 @@ dissociation of wanting from liking, which [THEORY-893](THEORY-893.md) holds mor
 Robinson and Berridge's 2025 review, cited in A31 of the exchange "Explain
 Questions Answer Game" for the behavioural case, is registered as
 [LIT-3326](../literature.d/LIT-3326.md) and not read.
-
-## Note of 2026-11-29: what holds it back
-
-Sensitization is still held only through its authors' review ([NOTE-1109](../notes.d/NOTE-1109.md)); no primary study the record reads shows a lasting, context-gated rise in cue-triggered pursuit after intermittent exposure with taste reactivity flat, or PET-measured cue-triggered dopamine release tracking craving with hedonic ratings flat. The 2025 review A31 cites ([LIT-3326](../literature.d/LIT-3326.md)) is registered and unread, and the behavioural extension A22 draws on has no prospective study on the record.
 
 ## Note of 2026-11-29: held under [ADR-161](../decisions.d/ADR-161.md)
 

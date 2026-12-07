@@ -49,8 +49,7 @@ history:
     unchanged.
 - version: 4
   date: '2026-11-22'
-  note: >-
-    A dated note: the LEAD-176 readings of 2026-11-22 (see the note). No other change.
+  note: note
 role: thesis
 warrant: interpretive
 defeated_if: >-

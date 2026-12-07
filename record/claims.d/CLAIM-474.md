@@ -94,19 +94,9 @@ history:
     now says it was moved, as SYNTHESIS-006, from this claim.
     Reported by the synthesis review of 2026-11-11 (seventh round).
     No other change.
-- version: 8
-  date: '2026-11-24'
-  note: >-
-    Joins the work governance-of-becoming under ADR-104's rule, as
-    stated or used in A49 Article 1 abstract, §6 (ADR-147). No
-    change of title or status.
 - version: 9
   date: '2026-11-26'
-  note: >-
-    Dated note from the exchange "Alignment consequences brainstorm"
-    (ChatGPT, 2026-11-26), A17 §6: a sequence of stages to purpose
-    formation, which as achievements extends this claim and as a sequence
-    would conflict with it. No change of status or statement.
+  note: note
 role: thesis
 warrant: interpretive
 defeated_if: >-

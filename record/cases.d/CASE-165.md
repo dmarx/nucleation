@@ -24,27 +24,6 @@ history:
     checkpoints. Its prior marginals, the sticky transition and the
     identifiability gaps were re-checked numerically when it was filed. No
     model was fitted, and no lab holds an implementation.
-- version: 2
-  date: '2026-10-27'
-  note: >-
-    A dated note added on item 2: the Markov IBP, which item 2 names
-    as Van Gael et al. 2009 and not held, was registered and read on
-    2026-10-27 (LIT-1577, NIPS 21 of December 2008); the note
-    places the sticky term against it with its two THEORYs and their
-    caveats, and confirms item 2's numbers. Title, standing and status
-    unchanged.
-- version: 3
-  date: '2026-10-27'
-  note: >-
-    A dated note added on items 1, 3 and 4 and on the model's form: the
-    IBP's original paper, its stick-breaking construction, infinite sparse
-    factor analysis and ICA, factorial HMMs and the beam sampler were
-    registered and read on 2026-10-27 (LIT-1623, LIT-1627,
-    LIT-1626, LIT-1628, LIT-1622). Item 1's 8.97 is confirmed
-    exactly and its reason qualified; item 3's "not by the data" is
-    qualified under a prior on the activation; item 4's example is traced to
-    the original; the model per member is a factorial HMM. Title, standing
-    and status unchanged.
 - version: 4
   date: '2026-10-30'
   note: >-
@@ -429,15 +408,6 @@ one on the model's form.
   diagonal covariance.
 
 The case is unchanged: its title, standing and status stand.
-
-## Note of 2026-10-30: what holds it back
-
-The title's third clause, that having a capacity and using it are "not
-identified from the outputs", is qualified by this case's note of
-2026-10-27 (later): under a prior on the activation the data favour "not
-held" over "held and unused", weakly. The clause needs narrowing to the
-confounds that are exact (absorption into the private map, co-occurring
-features identified only in sum) before the case can be promoted.
 
 ## Note of 2026-11-04: Gershman, Blei & Niv, "Context, learning, and extinction", read
 

@@ -16,20 +16,6 @@ statement: >-
   individual cannot act wholeheartedly unless its demands change
 version: 4
 history:
-- version: 2
-  date: '2026-11-10'
-  note: >-
-    Carries distributed-agency as well, at ADR-085: the entry takes
-    part in that line's argument, since it bears on QUESTION-041, a
-    question of that line. Found by the lint sweep of 2026-11-10 as a
-    `rests_on` step across lines. No other change.
-- version: 3
-  date: '2026-11-17'
-  note: >-
-    A dated note: A23 §8 and A33 §3 and §6 of the exchange "Assess
-    Depp Heard Abuse" apply the claim's non-endorsement to automated
-    review, and a study built on its factors is filed. No other
-    change.
 - version: 4
   date: '2026-12-07'
   note: >-

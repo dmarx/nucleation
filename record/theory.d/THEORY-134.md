@@ -16,11 +16,6 @@ history:
   date: '2026-10-05'
   note: >-
     Filed.
-- version: 2
-  date: '2026-10-31'
-  note: >-
-    Tagged control-theory beside the existing tags (ADR-066). Nothing
-    else changes.
 - version: 3
   date: '2026-11-11'
   note: >-

@@ -13,19 +13,6 @@ statement: >-
   will-organization is the dynamics that allocates influence among them
 version: 11
 history:
-- version: 2
-  date: '2026-10-21'
-  note: >-
-    Note of 2026-10-21 added, from the exchange of 2026-10-20 on effective
-    description, agency and legibility: A15 proposed this claim's joint test
-    as the next substantive one; A16's construction has no meaning state,
-    and A17 dropped the comparison, so the claim stays untested. The claim
-    is unchanged.
-- version: 3
-  date: '2026-10-25'
-  note: >-
-    A dated note added: the exchange's running population model and typed
-    workspace read against the claim. The claim is unchanged.
 - version: 4
   date: '2026-10-25'
   note: >-
@@ -33,12 +20,6 @@ history:
     and Multi-LoRA composition: A45's distinction maps onto the two papers,
     with a caution that prompt-as-frame and LoRA-as-operator do not separate
     cleanly. The claim is unchanged.
-- version: 5
-  date: '2026-10-26'
-  note: >-
-    A dated note added: the Perspective Population Lab is now held
-    (dmarx/PerspectiveLab), and its versions to v2.2 build the influence
-    side only. The claim is unchanged.
 - version: 6
   date: '2026-10-26'
   note: >-

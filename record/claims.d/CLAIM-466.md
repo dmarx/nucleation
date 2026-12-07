@@ -44,12 +44,6 @@ history:
     Joins the work conditions-of-correction (ADR-145): Article 1 of
     A45 in the exchange "Hyper article interpretation" states its
     proposition or uses it as a step, in §5. No other change.
-- version: 6
-  date: '2026-11-26'
-  note: >-
-    Dated note of 2026-11-26 from the exchange "Alignment consequences
-    brainstorm" (ChatGPT, 2026-11-26): A2 §4's numbers, checked against the
-    claim. No other change.
 - version: 7
   date: '2026-12-02'
   note: >-

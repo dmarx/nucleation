@@ -35,11 +35,7 @@ history:
     other change.
 - version: 3
   date: '2026-11-15'
-  note: >-
-    Note of 2026-11-15 added: the erasure readings of 2026-11-15 give
-    measured cases of information illegible to one family becoming legible
-    to a richer one or after further computation. They support the entry and
-    do not test it. No status change.
+  note: note
 tags:
 - information-theory
 - learning-theory

@@ -11,12 +11,6 @@ statement: >-
   identity
 version: 3
 history:
-- version: 2
-  date: '2026-10-25'
-  note: >-
-    Note of 2026-10-25 added, from the reading of Isaac (LIT-1361) in
-    NOTE-1163: a further instance of the remedy, in phenomenal
-    structure. The claim is unchanged.
 - version: 3
   date: '2026-10-29'
   note: >-

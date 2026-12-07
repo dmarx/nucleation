@@ -30,12 +30,7 @@ history:
     output-preserving reparameterization changes.
 - version: 4
   date: '2026-10-27'
-  note: >-
-    A dated note added: the circuits works read on 2026-10-26 give
-    the freedom's internal form in transformers (the residual stream
-    has no privileged basis) and show a sparse-autoencoder
-    dictionary as one choice of basis within it. Status and title
-    are unchanged.
+  note: note
 tags:
 - representation-learning
 - mathematics

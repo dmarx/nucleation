@@ -8,11 +8,7 @@ version: 2
 history:
 - version: 2
   date: '2026-11-25'
-  note: >-
-    Gains the line learning-and-inquiry (atlas scope 01) under ADR-
-    tmpd3ckn: the entry is in that scope's core fiber in the hyperarticle
-    atlas v0.3 (scratch/atlas/atlas-v0.3.md), and each atlas scope is
-    documented as a line. No other change.
+  note: metadata
 tags:
 - complex-systems
 - self-governance

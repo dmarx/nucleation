@@ -17,12 +17,6 @@ statement: >-
   one prevails and the organization keeps to its course
 version: 8
 history:
-- version: 2
-  date: '2026-10-27'
-  note: >-
-    Note of 2026-10-27 added: the difficulty for clause 3 (intensity as
-    the potential's strength) from Hesp et al. and Carver is filed as the
-    objection CLAIM-468. The claim is unchanged.
 - version: 3
   date: '2026-10-28'
   note: >-
@@ -59,12 +53,6 @@ history:
     opposed valences, so "no ordering" is one way ambivalence shows in
     the record, not what it is. The title's clause is to be read so;
     it is not changed. No other change.
-- version: 6
-  date: '2026-11-24'
-  note: >-
-    Joins the work governance-of-becoming under ADR-104's rule, as
-    stated or used in A49 Article 4 abstract (ADR-147). No change
-    of title or status.
 - version: 7
   date: '2026-11-29'
   note: >-

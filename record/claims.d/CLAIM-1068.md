@@ -13,9 +13,7 @@ version: 2
 history:
 - version: 2
   date: '2026-11-26'
-  note: >-
-    A dated note: the exchange 'Alignment consequences brainstorm' (ChatGPT,
-    2026-11-26), A27 §§3 and 11 and A29 §6 (see the note). No other change.
+  note: note
 role: counter
 warrant: empirical
 defeated_if: >-

@@ -15,17 +15,7 @@ version: 2
 history:
 - version: 2
   date: '2026-11-06'
-  note: >-
-    Promoted at the twenty-seventh status review (ADR-057), at the status
-    review's ruling (the owner delegated these rulings), on the full reading
-    of Ignatov (NOTE-1593) and the re-derivation of the Basic Theorem
-    recorded there, the alternative the promote_when names ("re-derived in
-    the record"): extents are closed under arbitrary intersection, so the
-    concepts form a complete lattice with Theorem 1's meet and join, and x ↦
-    (↓x, ↑x) is an isomorphism L ≅ B(L, L, ≤). The coordinator of the review
-    checked the re-derivation step by step and re-ran its script
-    (scratch/formal/fca_basic_theorem_check.py). Ganter & Wille (LIT-344)
-    remains unread. promote_when deleted on promotion.
+  note: status
 tags:
 - mathematics
 date: '2026-11-05'

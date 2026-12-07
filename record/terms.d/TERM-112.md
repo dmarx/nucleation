@@ -10,11 +10,6 @@ statement: >-
   measures congestion, not its worth
 version: 4
 history:
-- version: 2
-  date: '2026-11-06'
-  note: >-
-    A dated note added at the thirtieth status review, after NOTE-1620 was
-    read with its equations. The definition is unchanged.
 - version: 3
   date: '2026-11-07'
   note: >-

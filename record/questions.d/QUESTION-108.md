@@ -8,11 +8,6 @@ title: When a structured record does better than a summary, a transcript or a po
   to reach, or because the operations a reviser needs are easier to perform on it?
 version: 3
 history:
-- version: 2
-  date: '2026-11-07'
-  note: >-
-    Line nucleating-argument replaced by records-of-inquiry, at the split of that
-    line (ADR-082). No other change.
 - version: 3
   date: '2026-11-08'
   note: >-

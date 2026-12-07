@@ -9,14 +9,6 @@ statement: >-
   which it remains authoritative
 version: 3
 history:
-- version: 2
-  date: '2026-10-21'
-  note: >-
-    Note of 2026-10-21 added, from the exchange of 2026-10-20 on effective
-    description, agency and legibility: A18 separated first-order freedom
-    from second-order self-governance under deregulation, this claim's
-    distinction carried to removing a constraint (CLAIM-410). The claim
-    is unchanged.
 - version: 3
   date: '2026-11-23'
   note: >-

@@ -8,10 +8,7 @@ version: 2
 history:
 - version: 2
   date: '2026-11-22'
-  note: >-
-    A dated note added: the lead carried out on 2026-11-22, its readings
-    and filings listed and what remains. No change of status, stage or
-    title.
+  note: note
 stage: idea
 delegation: human
 urgency: medium

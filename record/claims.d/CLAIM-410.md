@@ -21,24 +21,6 @@ history:
     frames the dispute as who plans, with delegation to organized
     industries as a third locus, the claim's transfer case. Context only;
     the claim is unchanged.
-- version: 3
-  date: '2026-10-27'
-  note: >-
-    Note of 2026-10-27 added, from the exchange "About the Chagossians":
-    the USIP takeover laid out as a profile, with interpretation and
-    organizational control as further positions, and the gap between a
-    procedure for appeal and a path to remedy. The claim is unchanged.
-- version: 4
-  date: '2026-10-29'
-  note: >-
-    Promoted by the fourteenth status review (ADR-057), at the status
-    review's ruling (the owner delegated these rulings). Its premises
-    CLAIM-086, CLAIM-057 and CLAIM-282 and its ground THEORY-149 are
-    Active, it has no objection, and nothing in the record meets its
-    defeat condition. THEORY-470 moves from grounds to corroborated_by
-    (ADR-058): the claim cites Doctorow's reading as one instance of
-    transfer, and its own directive said nothing here rests on it. The
-    claim is unchanged.
 - version: 5
   date: '2026-11-07'
   note: >-
@@ -47,12 +29,6 @@ history:
     organizational control) and a missing relation (remedy). The title now
     says "among them". The thesis does not depend on the list, and is
     otherwise unchanged.
-- version: 6
-  date: '2026-11-17'
-  note: >-
-    A dated note: A15 §9 of the exchange "Assess Depp Heard Abuse"
-    names five powers over another's morality, two of them positions
-    this profile lacks. No other change.
 - version: 7
   date: '2026-11-17'
   note: >-

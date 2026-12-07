@@ -118,10 +118,6 @@ Rocks and Mehta (2024; arXiv v1 2022-08-15), [LIT-2112](../literature.d/LIT-2112
   stiffness throughout; the status review's own result ([CLAIM-609](../claims.d/CLAIM-609.md))
   shows that, for a linear zero mode, it cannot.
 
-## Note of 2026-11-06: what holds it back
-
-The title says the authors show the generalized index theorem and Theorems 1 and 2, whose proofs are in Appendices B to D, which [NOTE-1557](../notes.d/NOTE-1557.md) did not read; a reading of those appendices, or a re-derivation checked by a second reader, would meet it. The localization clause rests on the paper's two worked examples and the title does not say so, so a promotion needs that hedge in the title. The promote_when's demand for an independent derivation on another network asks more than a reported title asserts ([ADR-065](../decisions.d/ADR-065.md)) and moves to a QUESTION when the condition is rewritten.
-
 ## Note of 2026-11-06: read in full, narrowed and promoted
 
 [NOTE-1557](../notes.d/NOTE-1557.md) version 2 reads Appendices A to D. The index theorem is proved in Sec. IV by rank–nullity. Theorems 1 and 2 and their corollaries are proved in Appendix B, and each step checks. The title's localization clause stated generally what the paper shows on two networks, a diamond network and a 4×4 periodic square lattice, so it is now hedged to those two. The demand for an independent derivation is [QUESTION-423](../questions.d/QUESTION-423.md). The status review's [CLAIM-609](../claims.d/CLAIM-609.md) derives the localization in general, in the limit of a vanishing regularizer. That result is the record's own and is not the paper's.

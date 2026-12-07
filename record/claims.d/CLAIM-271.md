@@ -25,11 +25,7 @@ history:
     THEORY-139.
 - version: 3
   date: '2026-12-07'
-  note: >-
-    Active in the promotion review of 2026-12-07 (ADR-187; the
-    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
-    652". A manuscript's argument works it in, so its wording is adopted,
-    and the review found nothing on the record against holding it.
+  note: status
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -152,18 +148,6 @@ from which [THEORY-725](../theory.d/THEORY-725.md) was split, keeps the general 
 rational. The source cites that result without proof, and this argument
 does not use it. The note of 2026-10-18 above records that A21 cited
 [THEORY-127](../theory.d/THEORY-127.md), and that record is left as it stands.
-
-## Note of 2026-10-29: what holds it back
-
-Kept Proposed by the fourteenth status review. Step 3 uses French's and
-Pettit's thesis that a collective can hold reasons of its own, made by its
-procedure, and both readings, [THEORY-131](../theory.d/THEORY-131.md) and [THEORY-139](../theory.d/THEORY-139.md), are Proposed. The
-record holds no case of a corporation acting on a policy-made or avowed
-judgment that departs from its members' aggregated views, and Velasquez's
-objection that a corporation is not an agent ([LIT-1429](../literature.d/LIT-1429.md), [LIT-1432](../literature.d/LIT-1432.md)) is
-unread. Steps 1 and 2, [CLAIM-030](CLAIM-030.md) and [THEORY-725](../theory.d/THEORY-725.md), carry only the comparison
-of members' conclusions with members' reasons aggregated premise by
-premise.
 
 ## Note of 2026-11-22: Mulgan, read
 

@@ -12,23 +12,6 @@ statement: >-
   affected owe no deference to expertise or ownership as such
 version: 6
 history:
-- version: 2
-  date: '2026-11-15'
-  note: >-
-    Moves from organizational-normativity to
-    dependence-and-domination, at the split of
-    organizational-normativity (ADR-100, 2026-11-15): the entry
-    is in the part of the line on what those who govern an arrangement
-    others depend on owe. No relation supplies
-    organizational-normativity to it (ADR-085). No other change.
-- version: 3
-  date: '2026-11-17'
-  note: >-
-    A dated note: the exchange "Assess Depp Heard Abuse" places
-    indispensability among intensifiers rather than grounds of
-    answerability, gives the claim a private-domain boundary case, and
-    bounds the accountability owed by what is justifiable to the
-    answering party. No other change.
 - version: 4
   date: '2026-11-18'
   note: >-

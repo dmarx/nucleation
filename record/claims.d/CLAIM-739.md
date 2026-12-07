@@ -35,20 +35,9 @@ history:
     membership pass of 2026-11-23, under ADR-104's rule: the revised
     manuscript in scratch/manuscripts/governance-of-possibility/ states
     its proposition or uses it as a step, in §13.4. No other change.
-- version: 5
-  date: '2026-11-24'
-  note: >-
-    Joins the work governance-of-becoming under ADR-104's rule, as
-    stated or used in A49 Article 8 §4 (ADR-147). No change of
-    title or status.
 - version: 6
   date: '2026-12-07'
-  note: >-
-    Active in the promotion review of 2026-12-07 (ADR-187; the
-    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
-    652". A manuscript's argument works it in, or it is a premise of
-    entries that are, and the review found nothing on the record against
-    holding it. It answers QUESTION-480, set Answered in the same change.
+  note: status
 role: thesis
 warrant: interpretive
 defeated_if: >-

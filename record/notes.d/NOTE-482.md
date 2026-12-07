@@ -20,11 +20,7 @@ history:
     summarises them.
 - version: 2
   date: '2026-10-27'
-  note: >-
-    A dated note added: the transcoder paper whose GPT-2 Small
-    finding Appendix B reports reversing was registered and read on
-    2026-10-26; scoped as filed, the two findings do not contradict.
-    The reading is unchanged.
+  note: note
 date: '2026-10-03'
 summary: >-
   JumpReLU SAE: f(x) = z ⊙ H(z − θ), z = W_enc x + b_enc, x̂ = W_dec f + b_dec,

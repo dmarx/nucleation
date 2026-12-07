@@ -13,20 +13,9 @@ defeated_if: >-
   its subject, which would need what is left out never to matter to what
   the collection is used for.
 history:
-- version: 2
-  date: '2026-12-02'
-  note: >-
-    At the line hygiene of 2026-12-02 (ADR-162, after the pilot of
-    #918): carries scholarly-publishing as well; and complements
-    CLAIM-1572, as proposed in the black-sheep sections of the line
-    summaries, rechecked and checked against ADR-085. No other change.
 - version: 3
   date: '2026-12-07'
-  note: >-
-    Active in the promotion review of 2026-12-07 (ADR-187; the
-    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
-    652". A manuscript's argument works it in, so its wording is adopted,
-    and the review found nothing on the record against holding it.
+  note: status
 tags:
 - epistemology
 - information-retrieval
@@ -60,7 +49,6 @@ summary: >-
   questions unasked without anyone being censored ([CLAIM-657](CLAIM-657.md)). The wording is A's (ChatGPT, in the exchange "Explain Questions Answer Game"); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-1572 — not in force; named in the line-hygiene history note as relation targets -->
 
 <!-- inactive-ok-file: DISTINCTION-009 CLAIM-1532 — filed from the same exchange, Proposed, Open or Deferred -->
 

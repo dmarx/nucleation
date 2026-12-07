@@ -22,18 +22,7 @@ history:
     scratch/studies/lead-098/.
 - version: 2
   date: '2026-11-25'
-  note: >-
-    Promoted to Active under the owner's delegation of 2026-11-24
-    ("handle the fixes for the twelve ... use your best judgement"),
-    as the status pass of 2026-11-24 and the reruns of 2026-11-25
-    applied it to independently recomputed demonstrated claims and
-    executed studies, in the recomputation pass of 2026-11-25
-    (LEAD-252). Rerun by a session other than the filer's from a
-    copy of scratch/studies/lead-098/ with its results file set aside:
-    every item of results.jsonl agrees with the stored one in every
-    field but the timings, and the 8 tests pass; every figure quoted
-    in the body was compared and matches. An executed study, with no
-    premise of its own; nothing targets it.
+  note: status
 standing: documented
 kind: executed-study
 tags:

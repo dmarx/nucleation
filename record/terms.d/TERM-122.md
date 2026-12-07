@@ -15,13 +15,7 @@ version: 2
 history:
 - version: 2
   date: '2026-11-15'
-  note: >-
-    Moves from organizational-normativity to
-    dependence-and-domination, at the split of
-    organizational-normativity (ADR-100, 2026-11-15): the entry
-    is in the part of the line on what those who govern an arrangement
-    others depend on owe. No relation supplies
-    organizational-normativity to it (ADR-085). No other change.
+  note: metadata
 tags:
 - ethics
 - self-governance

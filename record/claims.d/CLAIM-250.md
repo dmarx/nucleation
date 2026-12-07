@@ -14,9 +14,7 @@ version: 2
 history:
 - version: 2
   date: '2026-11-07'
-  note: >-
-    Line nucleating-argument replaced by records-of-inquiry, at the split of that
-    line (ADR-082). No other change.
+  note: metadata
 role: thesis
 warrant: interpretive
 defeated_if: >-

@@ -23,17 +23,7 @@ history:
     on LIT-248 and LIT-260 removed.
 - version: 3
   date: '2026-10-14'
-  note: >-
-    Promoted from Proposed to Active at the owner's direction. Both clauses
-    of promote_when are met by Read NOTEs. The Li et al. clause: NOTE-830
-    (LIT-248, read in full) confirms the App. B.2 identity,
-    (1/2N²)Σ_ij MMD²(i,j) = (N/Δ_l)·HSIC(Z,Y), as an exact derivation under
-    Theorem A.1's setting; the paper states no integrability condition, and
-    for the bounded kernels it uses the condition holds through Lemma 3.1,
-    since E√k(X,X) ≤ √k_max. The Muandet et al. clause: NOTE-838
-    (LIT-260, chs. 2–3 read closely) confirms Lemma 3.1, proved in the
-    review, with its condition E_P√k(X,X) < ∞. The promote_when is removed.
-    The claim is unchanged.
+  note: status
 tags:
 - representation-learning
 - mathematics

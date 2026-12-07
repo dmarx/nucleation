@@ -13,16 +13,6 @@ statement: >-
   the domain, not read off the category
 version: 5
 history:
-- version: 2
-  date: '2026-11-06'
-  note: >-
-    Promoted at the status review's ruling (the owner delegated these
-    rulings; ADR-057): CASE-199 was promoted in the same change,
-    THEORY-032 is Active; the M′ table and the search over all six
-    bijections were re-run. The claim's opening paragraph now states
-    the stipulation its second direction rests on, that the mechanism
-    with its hinge replaced is the same mechanism, which before was
-    said only in the summary and the body's later example.
 - version: 3
   date: '2026-11-10'
   note: >-

@@ -41,12 +41,7 @@ history:
     its proposition or uses it as a step, in §13.3. No other change.
 - version: 5
   date: '2026-12-02'
-  note: >-
-    At the line hygiene of 2026-12-02 (ADR-162, version 5, which
-    applies a summary's proposals to held entries as to Proposed ones):
-    carries rightful-power as well, as proposed in the black-sheep
-    sections of the line summaries, rechecked and checked against
-    ADR-085. No other change.
+  note: metadata
 role: thesis
 warrant: interpretive
 defeated_if: >-

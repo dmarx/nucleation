@@ -25,9 +25,7 @@ history:
     change.
 - version: 3
   date: '2026-11-21'
-  note: >-
-    A dated note: a parallel from First Contact's horizon Δ (NOTE-2236).
-    No change of status or title.
+  note: note
 tags:
 - information-theory
 - agency

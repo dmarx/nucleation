@@ -11,20 +11,6 @@ statement: >-
   judgment tells apart have been merged
 version: 4
 history:
-- version: 2
-  date: '2026-10-21'
-  note: >-
-    Note of 2026-10-21 added, from the exchange of 2026-10-20 on effective
-    description, agency and legibility: A12 and A13 proposed TERMs for
-    identifiability relative to an observational regime and for
-    target-preserving coarse-graining; both are this claim's condition, so
-    no TERM is filed. Extended the same day: the causal-abstraction readings give the distributional criterion beside this claim's fibre-wise one. The claim is unchanged.
-- version: 3
-  date: '2026-11-24'
-  note: >-
-    Joins the work governance-of-becoming under ADR-104's rule, as
-    stated or used in A49 Article 11 abstract, §3 (ADR-147). No
-    change of title or status.
 - version: 4
   date: '2026-12-04'
   note: >-

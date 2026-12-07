@@ -36,8 +36,7 @@ history:
     was checked for a root question (2026-11-10). No other change.
 - version: 5
   date: '2026-11-28'
-  note: >-
-    Dated note of 2026-11-28 from the exchange "Hyper Palatable Foods Explained" (ChatGPT, 2026-11-28), U8–A12. No other change.
+  note: note
 role: counter
 warrant: interpretive
 tags:

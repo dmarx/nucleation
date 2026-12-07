@@ -23,18 +23,6 @@ history:
     theorem for the four properties. Nor is intervention the only way to tell
     the systems apart: knowing their mechanisms would. What fails is the
     matched passive observation. Status and warrant are unchanged.
-- version: 3
-  date: '2026-10-22'
-  note: >-
-    Note of 2026-10-22 added, from the readings of that day: an empirical
-    parallel in a language model, and two criteria the claim bears on. The
-    claim is unchanged.
-- version: 4
-  date: '2026-10-26'
-  note: >-
-    A dated note added: the maintenance separation carried to a
-    32-member population under a different production law (CASE-161), and mechanisms identified from probes within a known
-    catalog (CASE-163). The claim is unchanged.
 - version: 5
   date: '2026-11-23'
   note: >-
@@ -45,12 +33,7 @@ history:
     other change.
 - version: 6
   date: '2026-12-02'
-  note: >-
-    At the line hygiene of 2026-12-02 (ADR-162, version 5, which
-    applies a summary's proposals to held entries as to Proposed ones):
-    carries distributed-agency as well; and bears on QUESTION-254, as
-    proposed in the black-sheep sections of the line summaries,
-    rechecked and checked against ADR-085. No other change.
+  note: metadata
 role: thesis
 warrant: demonstrated
 defeated_if: >-

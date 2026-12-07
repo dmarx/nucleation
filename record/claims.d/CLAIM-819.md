@@ -14,12 +14,7 @@ version: 2
 history:
 - version: 2
   date: '2026-12-07'
-  note: >-
-    Active, and a member of from-obstruction-to-reorganization, under
-    ADR-178 v3 at the owner's word of 2026-12-07: the manuscript's
-    citation of ARG-125 passes here, since this claim holds the finding
-    the passage draws on. The assistant's claim, filed Active under
-    ADR-179, with no premise but THEORY-661 (Active).
+  note: status
 role: thesis
 warrant: demonstrated
 defeated_if: >-

@@ -36,17 +36,6 @@ history:
     grounds gains THEORY-661, which states Simon's
     near-decomposability result that the criterion relies on. The claim
     is unchanged.
-- version: 5
-  date: '2026-10-19'
-  note: >-
-    Note of 2026-10-19 added, from the exchange on coarse-to-fine
-    processes: closure without a block (CLAIM-388), and the two
-    questions it opens (QUESTION-218, QUESTION-219). The
-    criterion is unchanged.
-- version: 6
-  date: '2026-10-20'
-  note: >-
-    Note of 2026-10-20 added, from the readings of that day: bounds on how block tests and closure relate (CLAIM-390, CLAIM-386), equitable partitions (THEORY-755), the spectral reading of near-decomposability (NOTE-977), and scale locality (THEORY-754). The criterion is unchanged.
 - version: 7
   date: '2026-10-20'
   note: >-
@@ -80,17 +69,9 @@ history:
     this test misses is QUESTION-219". The three questions' first line,
     distributed-agency, is already this claim's (ADR-085). Reading review of
     2026-11-11, by question. No other change.
-- version: 11
-  date: '2026-11-20'
-  note: >-
-    A dated note: CLAIM-781 reads the gap-isolated block
-    as a class of the tree of time scales. No change of status or title.
 - version: 12
   date: '2026-11-22'
-  note: >-
-    Note of 2026-11-22 added: the time-lagged, priced block test run on
-    CASE-101's populations (CASE-347, CLAIM-926). The claim is
-    unchanged.
+  note: note
 role: thesis
 warrant: interpretive
 defeated_if: >-

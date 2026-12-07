@@ -39,13 +39,6 @@ history:
     among them named by the claim it returned to; its standing is kept,
     Proposed becoming Proposed. The synthesis's own history stays on
     SYNTHESIS-003.
-- version: 5
-  date: '2026-11-10'
-  note: >-
-    Carries formal-apparatus as well, at ADR-085: the entry takes
-    part in that line's argument, since it bears on QUESTION-379 and
-    QUESTION-437, a question of that line. Found by the lint sweep of
-    2026-11-10 as a `rests_on` step across lines. No other change.
 - version: 6
   date: '2026-11-10'
   note: >-
@@ -80,11 +73,7 @@ history:
     its proposition or uses it as a step, in §3.0. No other change.
 - version: 9
   date: '2026-12-07'
-  note: >-
-    Active in the promotion review of 2026-12-07 (ADR-187; the
-    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
-    seven". It was held only by premises the review has since promoted,
-    and the review found nothing on the record against holding it.
+  note: status
 role: thesis
 warrant: interpretive
 defeated_if: >-

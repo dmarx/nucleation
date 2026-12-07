@@ -10,12 +10,7 @@ version: 2
 history:
 - version: 2
   date: '2026-10-21'
-  note: >-
-    Note of 2026-10-21 added, from the exchange of 2026-10-20 on effective
-    description, agency and legibility: A7, A8 and A9 each separated orders
-    that "levels" runs together and concluded for a partial order, as this
-    term already says; the rows differ each time, so nothing is filed. The
-    definition is unchanged.
+  note: note
 tags:
 - philosophy-of-language
 - linguistics

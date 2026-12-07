@@ -8,9 +8,7 @@ version: 2
 history:
 - version: 2
   date: '2026-11-20'
-  note: >-
-    A dated note: CLAIM-772 bears on the question by design rather
-    than discovery. No change of status or title.
+  note: note
 tags:
 - mathematics
 - philosophy-of-language

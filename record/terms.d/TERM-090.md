@@ -42,13 +42,7 @@ history:
     change.
 - version: 4
   date: '2026-11-15'
-  note: >-
-    Note of 2026-11-15 added: Randi and Leifer's connected response kernel
-    (THEORY-1887) as an effective boundary relation by memory in a
-    neural network, and Sadreev's bound state in the continuum
-    (THEORY-1889, skimmed) as an interior the boundary relation does not
-    record, as instances of the term, not readings its sense draws on, so
-    neither is added to draws_on (ADR-095). The definition is unchanged.
+  note: note
 tags:
 - compositionality
 - complex-systems

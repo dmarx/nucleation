@@ -20,34 +20,9 @@ history:
     Vocabulary only, under ADR-070: "endorse" in TERM-053's sense now
     reads conferral (TERM-103) or grant (TERM-101). The
     content is unchanged.
-- version: 3
-  date: '2026-11-06'
-  note: >-
-    Promoted by the twenty-fifth status review (ADR-057), at the
-    status review's ruling (the owner delegated these rulings), with
-    CLAIM-361 in the same change. The two-arrangement example was re-
-    checked: each complex holds a face the other lacks. Monotonicity
-    in the threshold follows from the definition of the quiescent
-    region. CLAIM-347, CASE-129, CASE-109, TERM-060 and TERM-094 are
-    Active. No objection is on file, and nothing in the record meets
-    the defeat condition. The claim is unchanged.
-- version: 4
-  date: '2026-11-10'
-  note: >-
-    Carries distributed-agency as well, at ADR-085: the entry takes
-    part in that line's argument, since it bears on QUESTION-131, a
-    question of that line. Found by the lint sweep of 2026-11-10 as a
-    `rests_on` step across lines. No other change.
 - version: 5
   date: '2026-11-17'
-  note: >-
-    A dated note: A53 §3C of the exchange "Assess Depp Heard Abuse"
-    gives the claim an economic counterpart, that a revealed
-    willingness to accept a burden can show the constraints of the
-    choice and not its fairness. No other change. A dated note: A100
-    §7 of the exchange "Assess Depp Heard Abuse" gives the claim a
-    contractualist reading, that silence is no evidence a principle
-    could not reasonably be rejected. No other change.
+  note: note
 role: thesis
 warrant: demonstrated
 defeated_if: >-

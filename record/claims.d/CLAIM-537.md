@@ -15,20 +15,9 @@ statement: >-
   selected lies between the two and depends on what the agent can read
 version: 3
 history:
-- version: 2
-  date: '2026-11-10'
-  note: >-
-    Carries distributed-agency as well, at the sweep of ADR-085's
-    rule (2026-11-10): the entry takes part in that line's argument,
-    through the first line of an entry it names: distributed-agency,
-    since it bears on QUESTION-282. No other change.
 - version: 3
   date: '2026-12-05'
-  note: >-
-    Flagged at the owner's direction of 2026-12-05 (ADR-171):
-    publishable, a demonstrated result held Active that a
-    publication lead on robust compatibility and shared budgets
-    would write up. No other change.
+  note: metadata
 role: thesis
 warrant: demonstrated
 defeated_if: >-

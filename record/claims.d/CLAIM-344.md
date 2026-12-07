@@ -19,15 +19,6 @@ history:
     to Ainslie's and does not stand on it; it cites the reading's
     over-control prediction as evidence for the revision condition.
     The claim is unchanged.
-- version: 3
-  date: '2026-10-29'
-  note: >-
-    Promoted by the thirteenth status review (ADR-057), at the status
-    review's ruling (the owner delegated these rulings). Its premises
-    CLAIM-277, CLAIM-331 and CLAIM-099 and its ground THEORY-688 are
-    Active, no objection is filed, and nothing in the record meets its
-    defeated_if. THEORY-067 stays as corroboration (ADR-058). Status
-    Proposed to Active. The claim is unchanged.
 - version: 4
   date: '2026-11-11'
   note: >-

@@ -81,9 +81,7 @@ history:
     the open remainder.
 - version: 7
   date: '2026-11-26'
-  note: >-
-    A dated note: the exchange 'Alignment consequences brainstorm' (ChatGPT,
-    2026-11-26), A29 §7 (see the note). No other change.
+  note: note
 role: counter
 warrant: demonstrated
 tags:
@@ -211,13 +209,6 @@ and concede the clause elsewhere. Or it could hold that the record always
 has some forecast, such as the line an argument belongs to or the
 question it answers, so that the worst case is the wrong standard.
 [CLAIM-185](CLAIM-185.md)'s threshold would then need to say which case the record is in.
-
-## Note of 2026-10-30: what holds it back
-
-The bound corrected in version 3 has not yet been re-derived by a second
-reviewer. Promoting this objection makes its concession due on [CLAIM-303](CLAIM-303.md),
-which has not answered: it could restrict its last clause to reuse that
-can be forecast, or hold that the record always has some forecast.
 
 ## Note of 2026-11-18: the bound re-derived by a second reviewer
 

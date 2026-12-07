@@ -28,16 +28,9 @@ history:
     decisions are not independent" bears on when filing is worth it.
     Found when the costs part was checked for a root question
     (2026-11-10). No other change.
-- version: 4
-  date: '2026-11-26'
-  note: >-
-    A dated note: the exchange 'Alignment consequences brainstorm'
-    (ChatGPT, 2026-11-26), A34's H2 (see the note). No other change.
 - version: 5
   date: '2026-11-26'
-  note: >-
-    A dated note: the exchange 'Alignment consequences brainstorm' (ChatGPT,
-    2026-11-26), A27 §4 (see the note). No other change.
+  note: note
 role: counter
 warrant: interpretive
 tags:

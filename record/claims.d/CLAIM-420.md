@@ -12,12 +12,6 @@ statement: >-
   from them without continuing their perspective
 version: 4
 history:
-- version: 2
-  date: '2026-10-22'
-  note: >-
-    Note of 2026-10-22 added after Acharya et al. and Swidler were read:
-    the hard case's attitude emerged after Reconstruction, and a fourth
-    mode of persistence. The claim is unchanged.
 - version: 3
   date: '2026-10-30'
   note: >-

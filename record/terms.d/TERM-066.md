@@ -42,11 +42,6 @@ history:
     now stated as possible mechanisms of interpretive capture, not as its
     definition; the verdict needs the independent standard (owner's second
     review of 2026-10-21). Status stays Proposed.
-- version: 5
-  date: '2026-10-25'
-  note: >-
-    A dated note added: A41's and A47's conformity evaluators as the
-    condition by design. The term is unchanged.
 - version: 6
   date: '2026-11-04'
   note: >-

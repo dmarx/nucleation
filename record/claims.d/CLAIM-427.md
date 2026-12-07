@@ -17,22 +17,6 @@ statement: >-
   framework's own terms
 version: 6
 history:
-- version: 2
-  date: '2026-10-26'
-  note: >-
-    A dated note added: the lab's later versions meet the first two
-    grades within synthetic constructions and not the third, and a
-    comparator pilot (dmarx/PerspectiveLab@dce302b) shows why fit alone
-    cannot. Extended the same day with the lab's v2.3 matched comparator
-    (dmarx/PerspectiveLab@e9efcf4), which equalizes data and parameter
-    count and still does not reach the third grade, and with v2.5's
-    adequacy guard (dmarx/PerspectiveLab@f392084), whose same-kernel
-    conventional control takes every action the guard takes. Extended
-    again with v2.6's affective dissociation
-    (dmarx/PerspectiveLab@74621fb), which meets the first two grades in a
-    new domain within a supplied catalog, ties a same-kernel conventional
-    predictor and misassigns an unmodelled hybrid in every test world.
-    The claim is unchanged.
 - version: 3
   date: '2026-10-26'
   note: >-

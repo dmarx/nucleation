@@ -23,12 +23,6 @@ history:
     blurb names (Sen's capability against functionings achieved). ADR-099
     named it the first candidate. CLAIM-676 complements it on the
     side of participation. Its own lines are unchanged.
-- version: 3
-  date: '2026-11-18'
-  note: >-
-    Joins the work capability-restraint-relational-freedom
-    (ADR-104), the owner's manuscript from the exchange "Assess
-    Depp Heard Abuse": A49 §8 states its proposition. No other change.
 - version: 4
   date: '2026-11-18'
   note: >-
@@ -40,13 +34,6 @@ history:
     sixty units after withdrawal); ARG-105 answers Gardner's
     challenge to the framing, and nothing read argues that the
     capability set includes later sets. No change of title.
-- version: 5
-  date: '2026-11-19'
-  note: >-
-    Joins the work cost-structure-of-possibility (ADR-106), the
-    owner's manuscript from the exchange "Topological protection
-    explained": A43 §8.1 states its proposition, and §10's Hypothesis
-    4 restates it. No other change.
 - version: 6
   date: '2026-11-23'
   note: >-

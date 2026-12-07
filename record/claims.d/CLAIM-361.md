@@ -14,19 +14,6 @@ statement: >-
   processes bear the demands
 version: 4
 history:
-- version: 2
-  date: '2026-11-06'
-  note: >-
-    Promoted by the twenty-fifth status review (ADR-057), at the
-    status review's ruling (the owner delegated these rulings).
-    THEORY-232 moves from grounds to corroborated_by (ADR-058): the
-    body cites Watson's decomposition-relative comparison as the half
-    of the principle that is his, and argues against his total, and
-    nothing here needs his measure to be stable across decompositions,
-    which is what keeps that reading Proposed. CLAIM-347, CLAIM-284,
-    CLAIM-287 and CASE-115 are Active. No objection is on file;
-    branching correspondence is QUESTION-123, which the defeat
-    condition excludes. The claim is unchanged.
 - version: 3
   date: '2026-11-21'
   note: >-
@@ -35,10 +22,7 @@ history:
     attribution. No change of status or title.
 - version: 4
   date: '2026-11-23'
-  note: >-
-    Joins the work governance-of-possibility (ADR-144), the owner's
-    manuscript from the exchange "Explain First Contact RL": A48 §9.6 uses
-    it: eliminating a demand is not relief. No other change.
+  note: metadata
 role: thesis
 warrant: interpretive
 defeated_if: >-

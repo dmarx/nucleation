@@ -18,16 +18,7 @@ version: 2
 history:
 - version: 2
   date: '2026-11-06'
-  note: >-
-    Status Proposed → Active at the status review's ruling (the owner
-    delegated these rulings), under ADR-057, in the same change that
-    promotes CLAIM-550, its one premise. Its ground LIT-2005 stays:
-    NOTE-1539 is Skimmed, but it covers the pages the claim quotes, pp.
-    496 and 502. Nothing objects to it, and nothing on the record meets
-    its defeater: Linehan's 1987 paper and the manual (LIT-1221, LIT-1492)
-    are unread, and the claim does not say it is DBT's whole account.
-    Active asserts the reading and its mapping onto CLAIM-550's
-    parameters, which is the filer's, not that DBT's theory is true.
+  note: status
 role: thesis
 warrant: interpretive
 defeated_if: >-

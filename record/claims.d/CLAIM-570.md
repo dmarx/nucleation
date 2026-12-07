@@ -16,18 +16,7 @@ version: 2
 history:
 - version: 2
   date: '2026-11-06'
-  note: >-
-    Promoted at the twenty-sixth status review (ADR-057), at the status
-    review's ruling (the owner delegated these rulings), under ADR-057's
-    four criteria. Its premises CLAIM-574, CLAIM-581 and CASE-199 are
-    Active, no objection is filed, and nothing meets its defeater:
-    CLAIM-594 qualifies it where the acting resource sets the costs,
-    which the claim's fixed cost function excludes. The reviewer
-    re-derived the up-set, the down-set and both boundary formulas step
-    by step, and the worked table from CASE-199's costs. Where moves are
-    one-way, the monotonicity of mutual reachability in a is not
-    CLAIM-581's, which excludes one-way moves; it holds directly, since
-    concatenating two paths within a keeps the peak within a.
+  note: status
 role: thesis
 warrant: demonstrated
 defeated_if: >-

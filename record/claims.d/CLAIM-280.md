@@ -33,10 +33,7 @@ history:
     its proposition or uses it as a step, in §3.0. No other change.
 - version: 4
   date: '2026-11-24'
-  note: >-
-    Joins the work governance-of-becoming under ADR-104's rule, as
-    stated or used in A49 Article 1 abstract; Article 7 §7 (ADR-
-    tmpenzcn). No change of title or status.
+  note: metadata
 role: thesis
 warrant: interpretive
 defeated_if: >-

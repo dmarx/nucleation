@@ -11,10 +11,7 @@ version: 2
 history:
 - version: 2
   date: '2026-10-29'
-  note: >-
-    Note of 2026-10-29 added: Hazen et al.'s functional information,
-    read, measures how rare a good roster is, not why a program
-    keeps producing one. The case is unchanged.
+  note: note
 standing: stipulated
 kind: specimen
 tags:

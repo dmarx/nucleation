@@ -19,21 +19,9 @@ history:
     membership pass of 2026-11-23, under ADR-104's rule: the revised
     manuscript in scratch/manuscripts/governance-of-possibility/ states
     its proposition or uses it as a step, in §8.6, §12.6. No other change.
-- version: 3
-  date: '2026-12-02'
-  note: >-
-    Carries organizational-normativity as well, at ADR-085: it bears on
-    QUESTION-128, whose first line is organizational-normativity, so it
-    takes part in that line's argument. Applied in the ADR-085 sweep of
-    2026-12-02, which brought the record into line with the rule. No
-    other change.
 - version: 4
   date: '2026-12-07'
-  note: >-
-    Active in the promotion review of 2026-12-07 (ADR-187; the
-    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
-    652". A manuscript's argument works it in, so its wording is adopted,
-    and the review found nothing on the record against holding it.
+  note: status
 role: thesis
 warrant: interpretive
 defeated_if: >-

@@ -47,9 +47,7 @@ history:
     support, and THEORY-1780 corroborates it. The text is unchanged.
 - version: 4
   date: '2026-11-26'
-  note: >-
-    A dated note: the exchange 'Alignment consequences brainstorm' (ChatGPT,
-    2026-11-26), A25 §12 (see the note). No other change.
+  note: note
 role: thesis
 warrant: demonstrated
 defeated_if: >-

@@ -28,12 +28,7 @@ version: 2
 history:
 - version: 2
   date: '2026-11-17'
-  note: >-
-    A dated note: the exchange "Assess Depp Heard Abuse" links the
-    Reason View to the record's institutional normative governability
-    at the owner's U46 and uses JoJo for the owner's distinction
-    between blame and accountability at U47; the primary texts are
-    still unread. No other change.
+  note: note
 tags:
 - free-will
 - agency

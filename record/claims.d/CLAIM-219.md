@@ -21,14 +21,6 @@ history:
     (CLAIM-201's odd-cycle derivation), but every such case needs a
     contextual model. CLAIM-201 states the form the data leave
     open, a change of cover, and CLAIM-105 v2 restates its condition.
-- version: 3
-  date: '2026-10-21'
-  note: >-
-    Note of 2026-10-21 added, from the exchange of 2026-10-20 on effective
-    description, agency and legibility: A8 and A9 asked whether THEORY-820's
-    non-closed common refinement is a contextuality obstruction and rightly
-    said no: a second instance, from dynamics, of this claim's warning. The
-    claim is unchanged.
 - version: 4
   date: '2026-10-28'
   note: >-
@@ -43,10 +35,7 @@ history:
     unchanged.
 - version: 5
   date: '2026-11-11'
-  note: >-
-    A dated note says that "The objection" quotes CLAIM-105's version 1,
-    and gives its title and defeat condition as they now read. No other
-    change.
+  note: note
 role: counter
 warrant: demonstrated
 tags:

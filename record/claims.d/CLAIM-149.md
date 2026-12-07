@@ -12,16 +12,7 @@ version: 2
 history:
 - version: 2
   date: '2026-10-29'
-  note: >-
-    Promoted to Active at the thirteenth status review, at the status
-    review's ruling (the owner delegated these rulings; ADR-057). Its
-    premises are Active and nothing objects to it. CASE-071 moved from
-    grounds to illustrated_by (ADR-058), since it shows selection against
-    a metric, not training, as for CLAIM-266; the duplicate CASE-041
-    illustration was dropped, CASE-041 staying a ground. The last bullet
-    of "What it does not say", which read "The documented support is one
-    case, in image generation. Hence Proposed.", is replaced, and the
-    summary's "One case, in image generation, so Proposed." with it.
+  note: status
 role: thesis
 warrant: interpretive
 defeated_if: >-

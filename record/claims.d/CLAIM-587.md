@@ -11,12 +11,6 @@ statement: >-
   response capability
 version: 3
 history:
-- version: 2
-  date: '2026-11-06'
-  note: >-
-    Promoted at the status review's ruling (the owner delegated these
-    rulings; ADR-057): TERM-115, its one premise, was adopted in the
-    same change; the construction was followed.
 - version: 3
   date: '2026-11-23'
   note: >-

@@ -14,18 +14,9 @@ title: 'Does the critical delay of a delayed random Lotka–Volterra community s
 
 version: 3
 history:
-- version: 2
-  date: '2026-11-07'
-  note: >-
-    Line nucleating-argument replaced by records-of-inquiry, at the split of that
-    line (ADR-082). No other change.
 - version: 3
   date: '2026-12-02'
-  note: >-
-    At the line hygiene of 2026-12-02 (ADR-162, after the pilot of
-    #918): carries distributed-agency, formal-apparatus as well, as
-    proposed in the black-sheep sections of the line summaries,
-    rechecked and checked against ADR-085. No other change.
+  note: metadata
 tags:
 - ecology
 - complex-systems

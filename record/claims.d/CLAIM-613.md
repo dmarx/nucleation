@@ -21,17 +21,6 @@ history:
     CLAIM-328 is added to complements, and the body's "continuity of an
     organization can branch" now separates CLAIM-328's collectives from
     CLAIM-287's self. The claim's substance is unchanged.
-- version: 3
-  date: '2026-11-10'
-  note: >-
-    Carries distributed-agency as well, at ADR-085: the entry takes
-    part in that line's argument, since it bears on QUESTION-041, a
-    question of that line. Found by the lint sweep of 2026-11-10 as a
-    `rests_on` step across lines. No other change.
-- version: 4
-  date: '2026-11-16'
-  note: >-
-    A dated note added: Frey and Schneider (LIT-2704) read on 2026-11-16, NOTE-1995. No change of status or title.
 - version: 5
   date: '2026-11-18'
   note: >-

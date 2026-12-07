@@ -12,22 +12,6 @@ statement: >-
   other's
 version: 3
 history:
-- version: 2
-  date: '2026-10-30'
-  note: >-
-    Promoted to Active at the status review's ruling (the owner delegated
-    these rulings), under ADR-065 §5. A second checker followed the three
-    parts step by step, including the reader's step from Proposition 2 to
-    the value, and re-ran them by script with controls (status review 22).
-    The old promote_when: A checked re-derivation recorded in this file,
-    which the reading made (NOTE-1143) and which ADR-047 counts toward
-    promotion. It is refuted by two finite populations whose zero-sum game
-    has Nash pairs of different value, by a population whose value against
-    some other population changes when a member behaviourally equal to a
-    mixture of members is added, or by a population P, each of whose
-    agents is a behavioural mixture of Q's, with v(P, Q) > 0. Results on
-    how to grow a population, or on PSRO's performance, neither promote
-    nor refute it.
 - version: 3
   date: '2026-11-11'
   note: >-

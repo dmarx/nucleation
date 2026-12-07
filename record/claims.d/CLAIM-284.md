@@ -11,13 +11,6 @@ statement: >-
   that persists
 version: 7
 history:
-- version: 2
-  date: '2026-10-22'
-  note: >-
-    Note of 2026-10-22 added, from the exchange "Graph Learning
-    Applications": every reply from A31 on read this claim as a special
-    case, and A37's reflexive governance of a perspective is filed as
-    CLAIM-424, which complements it. The claim is unchanged.
 - version: 3
   date: '2026-10-29'
   note: >-
@@ -55,16 +48,6 @@ history:
     from THEORY-219, and QUESTION-092 is Answered. This claim's own
     promotion is the next pass's question. The claim and its status are
     unchanged.
-- version: 6
-  date: '2026-10-29'
-  note: >-
-    Promoted by the thirteenth status review (ADR-057), at the status
-    review's ruling (the owner delegated these rulings). Its premises
-    (CLAIM-025, THEORY-1119, TERM-045) are Active, and so is CLAIM-485,
-    whose distinction version 4 wrote in. No objection is filed against
-    it (CLAIM-288 undercuts ARG-015, the sufficiency-test route, not this
-    claim), and nothing in the record meets its defeated_if. Status
-    Proposed to Active. The claim is unchanged.
 - version: 7
   date: '2026-11-23'
   note: >-
@@ -235,16 +218,6 @@ revise the governing standards, [CLAIM-025](CLAIM-025.md)'s third capacity and t
 "conditions of its own transformation", and not the allocation of authority
 among processes. The two complement each other, and both answer
 [QUESTION-092](../questions.d/QUESTION-092.md).
-
-## Note of 2026-10-29: what holds it back
-
-[CLAIM-485](CLAIM-485.md), which says what this claim's endogeneity contributes and whose
-distinction this claim's narrowing adopts, is Active since the twelfth
-status review, grounded on what Kahl proposes ([THEORY-1165](../theory.d/THEORY-1165.md)), and it
-answers [QUESTION-092](../questions.d/QUESTION-092.md). Every premise of this claim is held and no
-objection to it is live. What remains is its own promotion: it is the
-record's central thesis about the self, and whether it is promoted is the
-next pass's question for the owner.
 
 ## Note of 2026-10-29: promoted
 

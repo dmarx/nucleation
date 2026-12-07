@@ -24,21 +24,9 @@ defeated_if: >-
   showing that "effective weight" cannot be told apart from direct
   authority by any observation, so that the distinction does no work.
 history:
-- version: 2
-  date: '2026-12-02'
-  note: >-
-    Carries organizational-affect as well, at ADR-085: it objects to
-    CLAIM-1322, whose first line is organizational-affect, so it takes
-    part in that line's argument. Applied in the ADR-085 sweep of
-    2026-12-02, which brought the record into line with the rule. No
-    other change.
 - version: 3
   date: '2026-12-07'
-  note: >-
-    Active in the promotion review of 2026-12-07 (ADR-187; the
-    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
-    652". A manuscript's argument works it in, so its wording is adopted,
-    and the review found nothing on the record against holding it.
+  note: status
 tags:
 - society-and-governance
 - ethics

@@ -8,12 +8,7 @@ version: 2
 history:
 - version: 2
   date: '2026-12-05'
-  note: >-
-    Flagged in the sweep of the Open leads of 2026-12-05
-    (ADR-171): untried, since the record's reading finds no one
-    has done this study: CLAIM-445: test "has not been run on any
-    case the record holds"; Bjørnskov et al. read, "no data on
-    measures outliving". Some sources unread. No other change.
+  note: metadata
 stage: idea
 delegation: agent
 urgency: medium

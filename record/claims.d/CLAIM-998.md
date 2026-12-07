@@ -23,12 +23,7 @@ history:
     its proposition or uses it as a step, in §5.2. No other change.
 - version: 3
   date: '2026-12-07'
-  note: >-
-    Active at the owner's word ("open the follow-up PR as recommended"),
-    in the follow-up to the promotion review of 2026-12-07 (ADR-187;
-    the curation entry of 2026-12-07 08:56, section 10): the review found
-    nothing against holding it, and the premises that held it are now in
-    force.
+  note: status
 role: thesis
 warrant: demonstrated
 defeated_if: 'An error in the cost formula. As a reading of wu-wei: a case
@@ -104,9 +99,3 @@ what the reading uses. The reading itself is interpretive. It is
 defeated by its `defeated_if`. Under the owner's ruling ([CLAIM-1187](CLAIM-1187.md))
 the sinological reading, unread ([LIT-1994](../literature.d/LIT-1994.md)), bears on whether the name
 fits, not on the account.
-
-## Note of 2026-11-23: what holds it back
-
-Its premise [CLAIM-541](CLAIM-541.md) is Proposed: the timing it adds a direction to rests
-on Ott, Grebogi and Yorke's method, which no reading or demonstration in the
-record holds. The direction half follows from [CLAIM-345](CLAIM-345.md) (Active) alone.

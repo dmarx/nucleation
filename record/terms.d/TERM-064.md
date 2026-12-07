@@ -35,12 +35,6 @@ history:
     The regime is no longer identified with Π_{o,B}: it also governs what
     is observed and recorded and the categories that organize it (owner's
     second review of 2026-10-21). Adopted: status Proposed → Active.
-- version: 4
-  date: '2026-10-29'
-  note: >-
-    Note of 2026-10-29 added, from the reading of Cover
-    (NOTE-1384): a judgment can be legible and taken up and
-    still not be executed. The term is unchanged.
 - version: 5
   date: '2026-11-12'
   note: >-
@@ -62,15 +56,6 @@ history:
     and "The separation is exact only with attention patterns frozen",
     which is the reading's "the separation holds only with the input,
     and so the pattern, held fixed". No other change.
-- version: 7
-  date: '2026-11-15'
-  note: >-
-    Note of 2026-11-15 added: seven readings on concept erasure support the
-    term's relational form where it is measured, a concept being erased only
-    for some class of observers; two qualifications, that the observer's
-    errors shape what is erased and that a strong observer may supply a
-    distinction rather than recover it, are left open. The definition is
-    unchanged.
 - version: 8
   date: '2026-11-25'
   note: >-

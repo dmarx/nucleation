@@ -13,11 +13,7 @@ history:
     adds THEORY-298, with its limit. The question stays open.
 - version: 3
   date: '2026-11-01'
-  note: >-
-    Note of 2026-11-01 added, from the readings of Metzinger 2020 and
-    2024 (LIT-1946, LIT-1943): what report evidence can and
-    cannot establish about minimal phenomenal experience, by the
-    author's own account. The question is unchanged.
+  note: note
 tags:
 - consciousness
 - philosophy-of-science

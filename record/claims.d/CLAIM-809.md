@@ -38,12 +38,7 @@ history:
     The title, the thesis and the status are unchanged.
 - version: 4
   date: '2026-12-07'
-  note: >-
-    Active in the promotion review of 2026-12-07 (ADR-187; the
-    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
-    652". A manuscript's argument works it in, or it is a premise of
-    entries that are, and the review found nothing on the record against
-    holding it. It answers QUESTION-507, set Answered in the same change.
+  note: status
 role: thesis
 warrant: interpretive
 defeated_if: >-

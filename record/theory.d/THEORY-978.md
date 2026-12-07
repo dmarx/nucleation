@@ -18,13 +18,6 @@ history:
     post defines it, which the authors state as a limitation; the record
     re-derived it from the pseudocode and checked it in a small simulation
     (ADR-047 v2).
-- version: 2
-  date: '2026-10-27'
-  note: >-
-    A dated note added: the appendix's maximum-entropy theorem and the
-    paren post's measured near-tie, from the companion posts
-    registered and read on 2026-10-27, are placed under Connections.
-    Title and status unchanged.
 - version: 3
   date: '2026-11-11'
   note: >-

@@ -17,11 +17,6 @@ history:
     fifteenth status review (ADR-057), at the status review's ruling
     (the owner delegated these rulings); the note of 2026-10-11 added
     it by analogy. The claim is unchanged.
-- version: 3
-  date: '2026-11-07'
-  note: >-
-    Line nucleating-argument replaced by record-as-apparatus, at the split of that
-    line (ADR-082). No other change.
 - version: 4
   date: '2026-11-08'
   note: >-

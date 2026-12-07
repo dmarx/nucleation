@@ -8,13 +8,7 @@ version: 2
 history:
 - version: 2
   date: '2026-10-21'
-  note: >-
-    Note of 2026-10-21 added, from the exchange of 2026-10-20 on effective
-    description, agency and legibility: A27 reached the same endpoint as A25
-    of 2026-10-17: reciprocal governance explains how obligations become
-    recognizable, and equal standing must enter as a normative premise; one
-    new point is a condition on participation (CLAIM-403). The question
-    is unchanged.
+  note: note
 tags:
 - ethics
 - social-ontology

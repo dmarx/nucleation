@@ -45,26 +45,9 @@ history:
     accommodation nor escalation within the agent. The demand is granted
     in another organization." The question's first line is already this
     claim's, so no line is added (ADR-085). No other change.
-- version: 6
-  date: '2026-11-24'
-  note: >-
-    Joins the work governance-of-becoming under ADR-104's rule, as
-    stated or used in A49 Article 4 abstract, §5 (ADR-147). No
-    change of title or status.
-- version: 7
-  date: '2026-11-28'
-  note: >-
-    A dated note: A20 §§1 and 7 of the exchange 'Hyper Palatable Foods
-    Explained' (ChatGPT, 2026-11-28) cite the claim's accommodation
-    and suppression fluencies and list five routes by which visible
-    coordination cost falls (CLAIM-1557). No other change.
 - version: 8
   date: '2026-12-07'
-  note: >-
-    Active in the promotion review of 2026-12-07 (ADR-187; the
-    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
-    652". A manuscript's argument works it in, so its wording is adopted,
-    and the review found nothing on the record against holding it.
+  note: status
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -261,26 +244,6 @@ notices and treats as relevant, its legibility ([CASE-156](../cases.d/CASE-156.m
 can be adaptive compilation or the cheapness of no longer considering
 inconvenient alternatives.
 
-## Note of 2026-10-28: what holds it back
-
-Kept Proposed by the sixth status review. Its premise [CLAIM-261](CLAIM-261.md) and its
-ground [THEORY-070](../theory.d/THEORY-070.md) are Proposed, and no measure of amortized supervisory
-cost over recurring conflicts, escalating against accommodating, is in the
-record. A45's cost terms "would need operational definitions". The
-objection once filed as [CLAIM-163](CLAIM-163.md) is now [ARG-016](../arguments.d/ARG-016.md), which holds that
-"synchronization" names no mechanism.
-
-## Note of 2026-10-29: what holds it back
-
-The note of 2026-10-28 is out of date in one respect: [CLAIM-261](CLAIM-261.md) is
-Active. The claim is held by its ground [THEORY-070](../theory.d/THEORY-070.md), kept Proposed
-because no fit in the record shows control intensity falling with its
-cost ([THEORY-070](../theory.d/THEORY-070.md)'s promote_when (1)); that intrinsic cost is what gives
-escalation the price this claim says a learned accommodation saves. The
-reuse inequality of the note of 2026-10-23 is accounting, exact when
-C_maintenance and C_error are totals over the N encounters (checked at
-the fourteenth review); whether it is ever met turns on that cost.
-
 ## Note of 2026-10-31: an outward route, and an accommodation that keeps the discord
 
 Two readings filed on this date bear on the two routes this claim
@@ -311,7 +274,6 @@ compares.
 No status, title or warrant changes.
 
 ## Note of 2026-11-01: model-free and model-based self-control of thought
-
 
 Metzinger's chapter on mental action ([LIT-1945](../literature.d/LIT-1945.md), read in [NOTE-1496](../notes.d/NOTE-1496.md))
 draws this claim's contrast at the scale of thought, without costs.
@@ -364,10 +326,6 @@ The reader checked the totals. A9: "The first expands effective capability relat
 
 No status changes.
 
-## Note of 2026-11-06: what holds it back
-
-Rechecked after [CLAIM-361](CLAIM-361.md) went Active (2026-11-06) and after the readings of 2026-10-31 and 2026-11-01. None is a premise or bears on what holds it. The claim is still held by its ground [THEORY-070](../theory.d/THEORY-070.md), Proposed because no fit in the record shows control intensity falling with its cost (note of 2026-10-29).
-
 ## Note of 2026-11-22: the missing cost-side fit now has a candidate
 
 Carrying out [LEAD-128](../leads.d/LEAD-128.md), the assistant fitted the expected-value-of-control
@@ -397,7 +355,6 @@ learned local accommodation this claim describes ([CLAIM-1139](CLAIM-1139.md),
 Proposed). An analogy of a parallel case; no relation is written. The claim
 is unchanged.
 
-
 ## Note of 2026-11-23: a parallel in the Daodejing
 
 The assistant, answering the owner's "relate the conversation to wuwei" (2026-11-23, this session): this claim's "The achievement of governance may be to make its
@@ -407,15 +364,6 @@ the work so that the people say they did it themselves (paraphrased from
 common knowledge of the text, not checked). This is an analogy; no edge
 is written. The regulation thread of the exchange "Explain First Contact
 RL" ([CLAIM-1173](CLAIM-1173.md), generative regulation) is the same shape.
-
-## Note of 2026-11-23: what holds it back
-
-Checked after [CLAIM-361](CLAIM-361.md)'s revision of 2026-11-21, an attribution note that
-changes nothing here. The claim is still held by its ground [THEORY-070](../theory.d/THEORY-070.md):
-[CASE-382](../cases.d/CASE-382.md) and [CLAIM-981](CLAIM-981.md) (Proposed) give its promote_when (1) a candidate fit
-on a revealed-choice measure, not the accumulator parameter or conflict
-adaptation it names, and whether that suffices is left to the owner in
-[THEORY-070](../theory.d/THEORY-070.md)'s note of 2026-11-22.
 
 ## Note of 2026-11-24: the exchange 'Memes, Contracts, and Systemic Normativity', A32
 

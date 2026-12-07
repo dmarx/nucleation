@@ -6,19 +6,6 @@ formerly:
 title: 'When can an organization hold an evaluation that is accurate, a consummatory process registering that an outcome no longer pleases or a process whose belief keeps predicting well, and still deny it the authority to revise pursuit or the collective judgement, and how is that told apart from the evaluation''s not being recognized at all?'
 version: 5
 history:
-- version: 2
-  date: '2026-10-25'
-  note: >-
-    A dated note added: four rival mechanisms and their separating
-    interventions, from A31. The question is unchanged.
-- version: 3
-  date: '2026-10-26'
-  note: >-
-    A dated note added: the lab's v2.6 (dmarx/PerspectiveLab@74621fb)
-    separates a registered evaluation denied authority from one never
-    registered, by intervention, in a stipulated synthetic model. It meets
-    the question's test for the hedonic instance only within that model,
-    and no Active entry answers the question. The question is unchanged.
 - version: 4
   date: '2026-10-26'
   note: >-
@@ -30,12 +17,7 @@ history:
     question is unchanged.
 - version: 5
   date: '2026-11-22'
-  note: >-
-    A dated note added: CASE-355 (LEAD-017) measures registration
-    from the organization's record by perturbing the evaluation, without
-    reading the setting, in three synthetic organizations of matched
-    pursuit. It meets the second requirement within a stipulated model. No
-    Active entry answers the question. The question is unchanged.
+  note: note
 tags:
 - self-governance
 - emotion-and-affect

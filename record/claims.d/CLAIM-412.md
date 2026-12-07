@@ -11,12 +11,6 @@ statement: >-
   experience becomes whether it can sustain that organization
 version: 9
 history:
-- version: 2
-  date: '2026-10-22'
-  note: >-
-    Note of 2026-10-22 added, from U8–U11 of the same exchange: the claim's
-    terms are now stated as TERM-073 and TERM-072, and its bridge
-    is restated in their words. The claim is unchanged.
 - version: 3
   date: '2026-10-22'
   note: >-
@@ -34,14 +28,6 @@ history:
     where each bears. Two passages are corrected: representationalism is
     nearest the claim only on the character of experience, and Negro's
     objection includes a charge of eliminativism. The claim is unchanged.
-- version: 5
-  date: '2026-10-25'
-  note: >-
-    Note of 2026-10-25 added, from the reading of Isaac (LIT-1361) in
-    NOTE-1163: like Lyre he addresses the character of experience only,
-    and his three layers are a structural analogue of interpretive
-    organization. Nothing is added to the claim's grounds. The claim is
-    unchanged.
 - version: 6
   date: '2026-10-28'
   note: >-
@@ -73,11 +59,7 @@ history:
     Proposed is dropped, since both are Active. The claim is unchanged.
 - version: 9
   date: '2026-11-01'
-  note: >-
-    Note of 2026-11-01 added, from the readings of Metzinger 2020 and
-    2024 (LIT-1946, LIT-1943): a candidate for part 3's
-    organization, which is aperspectival, so part 3's wording is
-    pressed; nothing added to the grounds. The claim is unchanged.
+  note: note
 role: thesis
 warrant: interpretive
 defeated_if: >-

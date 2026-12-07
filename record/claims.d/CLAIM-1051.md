@@ -15,15 +15,6 @@ statement: >-
   v cannot reach a demand farther than vH
 version: 4
 history:
-- version: 2
-  date: '2026-11-23'
-  note: >-
-    Promoted to Active at the status review's ruling (the owner delegated
-    these rulings), under ADR-057: no premise; the error bound by
-    variation of constants re-checked, and numerically (sup |e| = 0.6000
-    against a bound of 0.6000). Its "cannot reach a demand farther than
-    vH" is of the reference's own reach; CLAIM-1010 bounds the demand
-    by vH + delta + epsilon.
 - version: 3
   date: '2026-11-23'
   note: >-
@@ -33,12 +24,7 @@ history:
     its proposition or uses it as a step, in §1.2, §7.3. No other change.
 - version: 4
   date: '2026-12-02'
-  note: >-
-    At the line hygiene of 2026-12-02 (ADR-162, version 5, which
-    applies a summary's proposals to held entries as to Proposed ones):
-    carries governing-possibility as well, as proposed in the black-
-    sheep sections of the line summaries, rechecked and checked against
-    ADR-085. No other change.
+  note: metadata
 role: thesis
 warrant: demonstrated
 defeated_if: An error in the bound. As a reading of organizations, defeated

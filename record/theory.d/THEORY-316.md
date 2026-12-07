@@ -24,14 +24,7 @@ version: 2
 history:
 - version: 2
   date: '2026-10-30'
-  note: >-
-    A dated note says which alternative-possibilities conditions the
-    title means, after Timpe (LIT-1867, NOTE-1459) argued that
-    ultimacy entails a weak one, and records Fischer's renewed
-    concession (LIT-1868, NOTE-1457), at the status review's
-    ruling (the owner delegated these rulings; ADR-057; ADR-047 kind 3).
-    No edge is added: neither paper supplies what the promote_when asks
-    for. Title and status unchanged.
+  note: note
 tags:
 - free-will
 - ethics

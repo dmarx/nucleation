@@ -27,11 +27,6 @@ history:
     At the nucleating-argument line account of 2026-11-07, which read every entry of the line:
     the summary still began its reason "Proposed:". The term has been
     Active since version 2 (2026-10-27). No other change.
-- version: 4
-  date: '2026-11-07'
-  note: >-
-    Line nucleating-argument replaced by record-as-apparatus, at the split of that
-    line (ADR-082). No other change.
 - version: 5
   date: '2026-11-14'
   note: >-

@@ -40,37 +40,9 @@ history:
     grounds in version 3, and posed the test the note of 2026-11-06 ran. It
     no longer restates the grounds, which the field holds, and reports the
     test's result. No other change.
-- version: 5
-  date: '2026-11-19'
-  note: >-
-    Joins the work cost-structure-of-possibility (ADR-106), the
-    owner's manuscript from the exchange "Topological protection
-    explained": A43 §3.3 and §12 state its proposition, apart from its
-    clause on the record's remedy. No other change.
-- version: 6
-  date: '2026-11-22'
-  note: >-
-    A dated note: the LEAD-176 readings of 2026-11-22 (see the note). No other change.
-- version: 7
-  date: '2026-11-26'
-  note: >-
-    A dated note: the exchange 'Alignment consequences brainstorm'
-    (ChatGPT, 2026-11-26), A31 §2 and A33 (see the note). No other
-    change.
-- version: 8
-  date: '2026-11-26'
-  note: >-
-    A dated note: the exchange 'Alignment consequences brainstorm' (ChatGPT,
-    2026-11-26), U15 and A27 (see the note). No other change.
 - version: 9
   date: '2026-12-07'
-  note: >-
-    Active at the owner's word ("open the follow-up PR as recommended"),
-    in the follow-up to the promotion review of 2026-12-07 (ADR-187;
-    the curation entry of 2026-12-07 08:56, section 10). A counter the
-    record holds: its remedy clause was answered by the count of
-    2026-11-06, and the rest waits on LEAD-176, LEAD-305 and LEAD-295. The
-    premise check found nothing else on the record against holding it.
+  note: status
 role: counter
 warrant: interpretive
 tags:
@@ -162,16 +134,7 @@ would be that forcing moves into the grammar miscodes them, the miscodes
 produce correction entries, and those entries feed more filing. That is
 unshown.
 
-## Note of 2026-10-29: what holds it back
-
-The count under "What would answer it" has not been run: citations of each
-Superseded CLAIM and TERM made after its retirement, with those
-acknowledged as history set apart. Nor has the loop [TERM-020](../terms.d/TERM-020.md) requires been
-shown (note of 2026-10-12), so the claim has not yet cleared its own bar for
-lock-in.
-
 ## Note of 2026-10-31: the dense field, in organization studies
-
 
 Bencherki, Brummans and Vézy ([LIT-1902](../literature.d/LIT-1902.md), pp. 1356–1357) state this
 counter's worry as a property of fields. Each being-in-becoming is a
@@ -276,10 +239,6 @@ Read at the owner's invitation to add readings to the DNA origami filing; the wo
 
 No status changes.
 
-## Note of 2026-11-06: what holds it back
-
-The count under "What would answer it" was run on 2026-11-06 by scratch/formal/claim184_185_counts.py, which has a control. It found 50 Superseded CLAIMs and TERMs. Of the citations of them in other entries, 897 are dated on or before retirement and 71 after it, in 27 codes. Of those 71, 54 carry an inactive-ok acknowledgement and 17 do not. All 17 unacknowledged ones read as history: a successor naming what it revises, chains of supersession, history notes recording a move, inline "Superseded" glosses, and one converse edge to the retired claim's own premise. A sample of the acknowledged ones reads the same way. So on this record superseded anchors stop attracting new structure. That answers the clause "retirement by status is the record's remedy only if superseded anchors stop attracting new structure" in favour of retirement by status. Three caveats. Citations are dated without git history: body text at the latest dated note above it, or else at the entry's filing date, so a later edit to older text is missed. 46 of the 50 retirement dates are the successor's filing date, used as a proxy. And an acknowledgement is not proof of a history use, which is why the unacknowledged ones were each read. What still holds the claim: its first half, that an early anchor locks in its framing so that alternatives become hard to reach, has no result here, and the loop [TERM-020](../terms.d/TERM-020.md) requires (note of 2026-10-12) is still not shown.
-
 ## Note of 2026-11-12: maturing against entrenching, and how it might be tested, from "luria experiment design"
 
 A25 §6 of the exchange "luria experiment design" (2026-11-10, https://chatgpt.com/share/6af35bfc-35f8-83e9-a63d-d594703eabda) read [CASE-178](../cases.d/CASE-178.md)'s falling rate of grammar changes as open
@@ -307,10 +266,6 @@ Read on 2026-11-12 among the works of the exchange "luria experiment design"; ea
 - **Bansal et al.** ([THEORY-1791](../theory.d/THEORY-1791.md)): §6.3's anchoring point (AI answer shown first) is a human-side instance. Mention only.
 
 The claim is unchanged.
-
-## Note of 2026-11-20: what holds it back
-
-Rechecked after [CASE-178](../cases.d/CASE-178.md)'s revisions of 2026-11-07 (line bookkeeping) and 2026-11-12 (it draws on [THEORY-1279](../theory.d/THEORY-1279.md)), and this claim's own of 2026-11-19, which joins a work. None bears on what holds it: [CASE-178](../cases.d/CASE-178.md)'s falling rate of grammar changes is still open between maturing and entrenching (note of 2026-11-12), the first half, that an early anchor locks in its framing so that alternatives become hard to reach, has no result on this record, and the loop [TERM-020](../terms.d/TERM-020.md) requires is not shown.
 
 ## Note of 2026-11-22: entrenchment readings, an analogue
 

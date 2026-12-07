@@ -13,20 +13,9 @@ statement: >-
   learning to ask and answer new ones
 version: 3
 history:
-- version: 2
-  date: '2026-11-28'
-  note: >-
-    A dated note: A20 §17 of the exchange 'Hyper Palatable Foods
-    Explained' (ChatGPT, 2026-11-28) divides the claim's allocation
-    five ways and says affective governance can favour the first two.
-    No other change.
 - version: 3
   date: '2026-12-02'
-  note: >-
-    At the line-hygiene pilot of 2026-12-02 (ADR-162): carries
-    governing-possibility, governing-possibility as well, as proposed in
-    the black-sheep section of the readiness and realizability executive
-    summary, rechecked and checked against ADR-085. No other change.
+  note: metadata
 role: thesis
 warrant: interpretive
 defeated_if: >-

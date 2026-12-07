@@ -39,11 +39,6 @@ history:
     example of dependent conditions, the joint law is nonnegative, has the
     stated marginals, and has a ratio that does not depend on x. No
     objection is open. The claim is unchanged.
-- version: 5
-  date: '2026-10-25'
-  note: >-
-    A dated note added: A45's masked combination of noise predictions, under
-    the claim's condition. The claim is unchanged.
 - version: 6
   date: '2026-10-25'
   note: >-

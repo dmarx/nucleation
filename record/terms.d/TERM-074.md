@@ -26,11 +26,7 @@ history:
     without it. The definition is unchanged.
 - version: 3
   date: '2026-11-25'
-  note: >-
-    Gains the line organizational-normativity (atlas scope 11) under ADR-
-    tmpd3ckn: the entry is in that scope's core fiber in the hyperarticle
-    atlas v0.3 (scratch/atlas/atlas-v0.3.md), and each atlas scope is
-    documented as a line. No other change.
+  note: metadata
 tags:
 - individuation
 - social-ontology

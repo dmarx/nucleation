@@ -11,17 +11,6 @@ statement: >-
   institution that selects and trains its members
 version: 5
 history:
-- version: 2
-  date: '2026-10-23'
-  note: >-
-    Note of 2026-10-23 added: the transmission arm has a classic
-    laboratory precedent, not reached. The proposal is unchanged.
-- version: 3
-  date: '2026-10-29'
-  note: >-
-    Note of 2026-10-29 added: Krakauer et al. read; the study should
-    state which variables it puts in the environment for each arm.
-    The proposal is otherwise unchanged.
 - version: 4
   date: '2026-11-12'
   note: >-
@@ -32,9 +21,7 @@ history:
     No other change.
 - version: 5
   date: '2026-11-22'
-  note: >-
-    Note of 2026-11-22 added: run as CASE-347 (LEAD-026,
-    CLAIM-926). The proposal is unchanged.
+  note: note
 standing: fictional
 kind: proposed-study
 tags:

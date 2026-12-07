@@ -12,13 +12,6 @@ statement: >-
   encoders
 version: 3
 history:
-- version: 2
-  date: '2026-10-21'
-  note: >-
-    Note of 2026-10-21 added, from the exchange of 2026-10-20 on effective
-    description, agency and legibility: A2 and A5 proposed a paper on this
-    result and CLAIM-387, keeping the numerical certificate and dropping
-    three of its limits. The claim is unchanged.
 - version: 3
   date: '2026-11-11'
   note: >-

@@ -25,36 +25,6 @@ history:
     2026-10-29 (the Abrego Garcia order, Scheppele, Fiss and Cover) add
     mechanisms and a rival explanation and do not meet the defeated_if.
     The claim is unchanged.
-- version: 3
-  date: '2026-11-15'
-  note: >-
-    A dated note added from the exchange "Assess Depp Heard Abuse"
-    (2026-11-15): the owner's U13 restates this claim's idea and names two
-    new cases, filed as CASE-278 (Hains Point) and CASE-276
-    (third-country removals). Title, defeater and status unchanged.
-- version: 4
-  date: '2026-11-16'
-  note: >-
-    A dated note added: Cuéllar (LIT-2706) read on 2026-11-16, NOTE-2029. No change of status or title.
-- version: 5
-  date: '2026-11-16'
-  note: >-
-    A dated note added: Hong Kong Monetary Authority (LIT-2696) read on 2026-11-16, NOTE-2018. No change of status or title.
-- version: 6
-  date: '2026-11-17'
-  note: >-
-    A dated note: the owner's U13 of the exchange "Assess Depp Heard
-    Abuse" restates the observation this claim was filed from, with
-    Hains Point as a new example whose facts are unverified here; CASE-278
-    and CASE-276, from the first filing of the same exchange, hold them
-    (pointer added at the reconciliation of 2026-11-18). No other change.
-- version: 7
-  date: '2026-11-18'
-  note: >-
-    Joins the work capability-restraint-relational-freedom
-    (ADR-104), the owner's manuscript from the exchange "Assess
-    Depp Heard Abuse": A49 §10 uses its proposition as a step. No other
-    change.
 - version: 8
   date: '2026-11-23'
   note: >-

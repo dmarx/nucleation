@@ -20,13 +20,6 @@ history:
     governance over several regimes. Individuation by will-organization now
     applies to willed agents (TERM-048). The factorization half is
     unchanged.
-- version: 3
-  date: '2026-10-21'
-  note: >-
-    Note of 2026-10-21 added, from the exchange of 2026-10-20 on effective
-    description, agency and legibility: A2 proposed as a paper that agency
-    attribution needs a choice of boundary, variables and intervention
-    class, which is this claim and TERM-044. The claim is unchanged.
 - version: 4
   date: '2026-10-29'
   note: >-

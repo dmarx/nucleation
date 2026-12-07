@@ -14,16 +14,7 @@ version: 2
 history:
 - version: 2
   date: '2026-11-06'
-  note: >-
-    Promoted at the twenty-sixth status review (ADR-057), at the status review's ruling (the owner delegated these rulings).
-    THEORY-1372, THEORY-1407 and THEORY-1380 move from grounds to
-    corroborated_by (ADR-058): the body cites them as instances of the
-    question deciding the class, Eppstein's across models as well as
-    questions, and the first clause follows from what a complexity class is.
-    THEORY-1375, promoted in the same review, carries the second clause: the
-    reconfiguration versions of NP-complete search problems are
-    PSPACE-complete over the same instances. No objection is on file, and
-    nothing meets the defeat condition. The claim is unchanged.
+  note: status
 role: thesis
 warrant: demonstrated
 defeated_if: >-

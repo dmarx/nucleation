@@ -22,13 +22,7 @@ history:
     and a sensitivity sweep are committed under scratch/studies/lead-188/.
 - version: 2
   date: '2026-12-07'
-  note: >-
-    Active at the owner's word ("open the follow-up PR as recommended"),
-    in the follow-up to the promotion review of 2026-12-07 (ADR-187;
-    the curation entry of 2026-12-07 08:56, section 10). Its only hold is
-    the testimony recheck, a wait carried by LEAD-252 and LEAD-188; the
-    model reproduces. The premise check found nothing else on the record
-    against holding it.
+  note: status
 standing: documented
 kind: executed-study
 tags:

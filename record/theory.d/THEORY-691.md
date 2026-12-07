@@ -27,11 +27,7 @@ version: 2
 history:
 - version: 2
   date: '2026-12-07'
-  note: >-
-    Active in the promotion review of 2026-12-07 (ADR-187; the
-    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
-    652". It is a premise of entries a manuscript's argument works in, and
-    the review found nothing on the record against holding it.
+  note: status
 tags:
 - self
 - narrative-unity
@@ -153,13 +149,3 @@ the account, not a finding the essay reports.
 - **[THEORY-043](THEORY-043.md).** The essay's selves are produced by parts that know
   nothing of them, so it sits on the decomposition side, and its counting
   rule is interpretive, not architectural.
-
-## Note of 2026-10-29: what holds it back
-
-Kept Proposed by the sixteenth status review. [NOTE-364](../notes.d/NOTE-364.md) read the essay in
-full, from a transcription whose quotations are unchecked against the
-printing. Neither promote_when result is in the record: no argument that
-the features a self shares with a centre of gravity are the ones that
-matter, against the reader who credits a self with a first-person point of
-view, and no built case of a process with no self in it authoring a self-
-narrative with a true interpretation; Gilbert is stipulated.

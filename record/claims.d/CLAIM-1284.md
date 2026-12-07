@@ -20,19 +20,9 @@ history:
     objection (CLAIM-1245): the model lets an established norm outlast
     the loss of most of its baseline support, so it supports A22's
     sentence on outlasting a justification. No change of title or status.
-- version: 3
-  date: '2026-11-24'
-  note: >-
-    Joins the work governance-of-becoming under ADR-104's rule, as
-    stated or used in A49 Article 7 abstract; Article 13 §3 (ADR-
-    tmpenzcn). No change of title or status.
 - version: 4
   date: '2026-12-07'
-  note: >-
-    Active in the promotion review of 2026-12-07 (ADR-187; the
-    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
-    652". A manuscript's argument works it in, so its wording is adopted,
-    and the review found nothing on the record against holding it.
+  note: status
 role: thesis
 warrant: interpretive
 defeated_if: >-

@@ -30,31 +30,9 @@ history:
     A formal instance from NOTE-833 (LIT-235): THEORY-320, where
     the auxiliary labelled data decides which partition of the same
     unlabelled data wins. Added as a note; the claim is unchanged.
-- version: 4
-  date: '2026-10-20'
-  note: >-
-    Note of 2026-10-20 added: the target is itself relative to an instrument (THEORY-756). The claim is unchanged.
-- version: 5
-  date: '2026-10-21'
-  note: >-
-    Note of 2026-10-21 added, from the exchange of 2026-10-20 on effective
-    description, agency and legibility: A1–A5 proposed "the operational
-    relativity of effective structure" as a new organizing idea; it is this
-    claim with CLAIM-300 and CLAIM-348 carried to effective descriptions,
-    and was not filed as a claim. The claim is unchanged.
-- version: 6
-  date: '2026-10-29'
-  note: >-
-    Note of 2026-10-29 added, from the readings of Shalizi and
-    Crutchfield (NOTE-1372) and Kolchinsky and Wolpert
-    (NOTE-1370). The claim is unchanged.
 - version: 7
   date: '2026-11-19'
-  note: >-
-    Joins the work cost-structure-of-possibility (ADR-106), the
-    owner's manuscript from the exchange "Topological protection
-    explained": A43 §6 uses its proposition, and §11 states it as the
-    fourth limit. No other change.
+  note: metadata
 role: thesis
 warrant: demonstrated
 defeated_if: >-

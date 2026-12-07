@@ -18,20 +18,6 @@ history:
     Carries distributed-agency after its own line(s) under ADR-085,
     which it takes part in: bears_on QUESTION-369 (distributed-
     agency). Found at the line audit of 2026-11-18. No other change.
-- version: 3
-  date: '2026-11-18'
-  note: >-
-    Active, at the status review's ruling (the owner delegated these
-    rulings; ADR-057). Its one ground, THEORY-1836, went Active in the
-    same review on its full reading (NOTE-1949). The claim is one of
-    possibility, and the body carries it: Wolf separates fulfilment from
-    meaning, and the stipulated separating case meets every premise. No
-    objection is filed, and nothing in the record meets its defeated_if;
-    the record holds no account on which how well a life goes is
-    exhausted by preference satisfaction. Marcuse and Illich
-    (THEORY-1853, THEORY-1861) stay corroboration, and ARG-106's
-    inference, Proposed, is not a premise. Interpretive, listed for the
-    owner.
 - version: 4
   date: '2026-11-26'
   note: >-

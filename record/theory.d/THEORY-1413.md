@@ -13,17 +13,6 @@ statement: >-
   boundary slightly toward the hard side
 version: 3
 history:
-- version: 2
-  date: '2026-11-06'
-  note: >-
-    Promoted at the twenty-seventh status review (ADR-057), at the status
-    review's ruling (the owner delegated these rulings), on the full reading
-    of Schwerdtfeger (NOTE-1613), which meets the promote_when: Example 11
-    shows repeated variables breaking the easy side as stated (RPSPA is
-    tight, yet st-ConnC and ConnC are PSPACE-complete), and §3.2 restates
-    Theorems 2.7–2.10 with safely tight sets, Theorem 13 doing the same for
-    connectivity. promote_when deleted on promotion. The trichotomy is read
-    but gets no account of its own, by the same ruling.
 - version: 3
   date: '2026-11-11'
   note: >-

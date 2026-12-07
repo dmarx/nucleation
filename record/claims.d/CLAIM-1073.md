@@ -20,11 +20,7 @@ defeated_if: >-
 history:
 - version: 2
   date: '2026-12-02'
-  note: >-
-    Carries readiness as well, at ADR-085: it bears on QUESTION-524,
-    whose first line is readiness, so it takes part in that line's
-    argument. Applied in the ADR-085 sweep of 2026-12-02, which brought
-    the record into line with the rule. No other change.
+  note: metadata
 tags:
 - game-theory
 - social-ontology

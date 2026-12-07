@@ -21,29 +21,9 @@ history:
     Filed 2026-11-22 by the assistant, carrying out LEAD-048 as a delegated
     lead worker. The code, its tests and the results are committed under
     scratch/studies/lead-048/.
-- version: 2
-  date: '2026-11-25'
-  note: >-
-    Promoted to Active under the owner's delegation of 2026-11-24
-    ("handle the fixes for the twelve ... use your best judgement"),
-    as the status pass of 2026-11-24 and the reruns of 2026-11-25
-    applied it to independently recomputed demonstrated claims and
-    executed studies, in the recomputation pass of 2026-11-25
-    (LEAD-252). Rerun by a session other than the filer's from a
-    copy of scratch/studies/lead-048/ with its results set aside: all
-    1,836 cells in core1, core2, core3 and baselines are identical to
-    the stored ones but for timings, results/tables.md is byte for
-    byte the stored one, and the 7 tests pass; every count quoted in
-    the body was compared and matches. An executed study, with no
-    premise of its own; nothing targets it.
 - version: 3
   date: '2026-12-02'
-  note: >-
-    Carries pragmatic-transport as well, at ADR-085: it bears on
-    QUESTION-016, whose first line is pragmatic-transport, so it takes
-    part in that line's argument. Applied in the ADR-085 sweep of
-    2026-12-02, which brought the record into line with the rule. No
-    other change.
+  note: metadata
 standing: documented
 kind: executed-study
 tags:

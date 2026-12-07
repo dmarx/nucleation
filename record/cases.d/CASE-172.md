@@ -11,12 +11,6 @@ statement: >-
   organization and scientific capacity could be restored, or not, separately
 version: 3
 history:
-- version: 2
-  date: '2026-10-29'
-  note: >-
-    Note of 2026-10-29 added: Jasanoff and Fiss read, and Herd and
-    Moynihan's introduction (NOTE-1357, NOTE-1364,
-    NOTE-1382). The case is unchanged.
 - version: 3
   date: '2026-11-12'
   note: >-

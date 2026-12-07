@@ -13,14 +13,6 @@ statement: >-
   coupled loop run without independent scoring
 version: 5
 history:
-- version: 2
-  date: '2026-10-21'
-  note: >-
-    Note of 2026-10-21 added, from the exchange of 2026-10-20 on effective
-    description, agency and legibility: A22's "which facts become legible
-    enough to count as evidence" is this claim's authority arrow stated for
-    institutions; whether it is a new channel is QUESTION-253. The
-    claim is unchanged.
 - version: 3
   date: '2026-11-04'
   note: >-

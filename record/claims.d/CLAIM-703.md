@@ -14,18 +14,6 @@ statement: >-
   manipulator claims
 version: 11
 history:
-- version: 2
-  date: '2026-11-16'
-  note: >-
-    A dated note added: Anderson (LIT-2673) read on 2026-11-16, NOTE-2014. No change of status or title.
-- version: 3
-  date: '2026-11-16'
-  note: >-
-    A dated note added: Tessman (LIT-2702) read on 2026-11-16, NOTE-2002. No change of status or title.
-- version: 4
-  date: '2026-11-16'
-  note: >-
-    A dated note added: Keller (LIT-2670) read on 2026-11-16, NOTE-2005. No change of status or title.
 - version: 5
   date: '2026-11-18'
   note: >-
@@ -60,13 +48,6 @@ history:
     QUESTION-472 (dependence-and-domination); bears_on QUESTION-071
     (will-organization). Found at the line audit of 2026-11-18. No
     other change.
-- version: 8
-  date: '2026-11-18'
-  note: >-
-    Joins the work capability-restraint-relational-freedom
-    (ADR-104), the owner's manuscript from the exchange "Assess
-    Depp Heard Abuse": A49 §6.1 and A53 §8 state its proposition. No
-    other change.
 - version: 9
   date: '2026-11-18'
   note: >-
@@ -82,19 +63,9 @@ history:
     can. The bullet "What Keller says", which called LIT-2670 unread,
     now says it was read and that the last clause is A13's. Interpretive,
     listed for the owner.
-- version: 10
-  date: '2026-11-24'
-  note: >-
-    Joins the work governance-of-becoming under ADR-104's rule, as
-    stated or used in A49 Article 6 abstract, §4 (ADR-147). No
-    change of title or status.
 - version: 11
   date: '2026-11-25'
-  note: >-
-    Gains the line rightful-power (atlas scope 13) under ADR-146: the
-    entry is in that scope's core fiber in the hyperarticle atlas v0.3
-    (scratch/atlas/atlas-v0.3.md), and each atlas scope is documented as a
-    line. No other change.
+  note: metadata
 role: thesis
 warrant: interpretive
 defeated_if: >-

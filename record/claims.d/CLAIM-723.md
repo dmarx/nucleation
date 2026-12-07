@@ -18,32 +18,9 @@ history:
   note: >-
     Fuentes v. Shevin read; it bears out the legal analogue A59 cites,
     and its theory is added to the claim's grounds.
-- version: 3
-  date: '2026-11-18'
-  note: >-
-    Joins the work capability-restraint-relational-freedom
-    (ADR-104), the owner's manuscript from the exchange "Assess
-    Depp Heard Abuse": A59 states its proposition. No other change.
-- version: 4
-  date: '2026-11-24'
-  note: >-
-    Joins the work governance-of-becoming under ADR-104's rule, as
-    stated or used in A49 Article 8 §6 (ADR-147). No change of
-    title or status.
-- version: 5
-  date: '2026-11-25'
-  note: >-
-    Gains the line rightful-power (atlas scope 13) under ADR-146: the
-    entry is in that scope's core fiber in the hyperarticle atlas v0.3
-    (scratch/atlas/atlas-v0.3.md), and each atlas scope is documented as a
-    line. No other change.
 - version: 6
   date: '2026-12-07'
-  note: >-
-    Active in the promotion review of 2026-12-07 (ADR-187; the
-    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
-    652". A manuscript's argument works it in, so its wording is adopted,
-    and the review found nothing on the record against holding it.
+  note: status
 role: thesis
 warrant: interpretive
 defeated_if: >-

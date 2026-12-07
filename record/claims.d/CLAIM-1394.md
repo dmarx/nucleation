@@ -24,12 +24,7 @@ history:
     that leaves it free could not be met.
 - version: 2
   date: '2026-12-02'
-  note: >-
-    Carries distributed-agency as well, at ADR-085: it bears on
-    QUESTION-095, whose first line is distributed-agency, so it takes
-    part in that line's argument. Applied in the ADR-085 sweep of
-    2026-12-02, which brought the record into line with the rule. No
-    other change.
+  note: metadata
 role: thesis
 warrant: empirical
 defeated_if: >-

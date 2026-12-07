@@ -14,12 +14,6 @@ statement: >-
   components each can perceive
 version: 4
 history:
-- version: 2
-  date: '2026-10-27'
-  note: >-
-    Note of 2026-10-27 added: the limit recorded in the note of
-    2026-10-10, access and not weighting, is filed as the objection
-    CLAIM-458. The claim is unchanged.
 - version: 3
   date: '2026-10-30'
   note: >-

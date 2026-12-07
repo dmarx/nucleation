@@ -13,15 +13,6 @@ statement: >-
   depends on the path of h
 version: 4
 history:
-- version: 2
-  date: '2026-10-21'
-  note: >-
-    Note of 2026-10-21 added, from the exchange of 2026-10-20 on effective
-    description, agency and legibility: A19 used this case's equation at h =
-    0 with μ = α − κ for the authority balance between two organizations
-    (CLAIM-408); there the pitchfork is supercritical and restoring the
-    constraint restores equality, and this case's hysteresis is in the tilt
-    h at fixed μ > 0. Extended the same day: Arthur's planner who tilts at the outset matches the tilt before symmetry breaks. The case is unchanged.
 - version: 3
   date: '2026-11-04'
   note: >-

@@ -13,13 +13,6 @@ statement: >-
   and a gradient only of a declared measure
 version: 4
 history:
-- version: 2
-  date: '2026-10-21'
-  note: >-
-    Note of 2026-10-21 added, from the exchange of 2026-10-20 on effective
-    description, agency and legibility: A18's prisoner's dilemma gives a
-    two-agent route to this claim's non-monotonicity, in which the shrinking
-    of the set is imposed and not chosen. The claim is unchanged.
 - version: 3
   date: '2026-11-04'
   note: >-

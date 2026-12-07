@@ -13,24 +13,9 @@ statement: >-
   exceed what either spans at an instant
 version: 3
 history:
-- version: 2
-  date: '2026-11-06'
-  note: >-
-    Promoted at the status review's ruling (the owner delegated these
-    rulings; ADR-057). THEORY-1390 moved from grounds to corroborated_by
-    (ADR-058): the separation of permitted from driven directions is
-    witnessed by the claim's own construction, and Hopkins's actuation
-    spaces are its mechanical parallel. THEORY-1432, which supplies the
-    witness that reach over a horizon exceeds the instant, was promoted
-    at the same review. CLAIM-345 and CLAIM-542 are Active; the scalar
-    witness was re-checked with python3 -I.
 - version: 3
   date: '2026-11-23'
-  note: >-
-    Joins the work governance-of-possibility (ADR-144), the owner's
-    manuscript from the exchange "Explain First Contact RL": A48 §2.1 and
-    §5.2 state its separation of reachable, affordable, reliable and
-    sustainable. No other change.
+  note: metadata
 role: thesis
 warrant: demonstrated
 defeated_if: >-

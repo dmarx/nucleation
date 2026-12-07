@@ -31,29 +31,6 @@ history:
     luria's, the warrant section no longer says the claim is Proposed
     while CLAIM-419 is, and a limit on what the grammar decides is added.
     The title and condition are unchanged.
-- version: 3
-  date: '2026-11-07'
-  note: >-
-    Line nucleating-argument replaced by record-as-apparatus, at the split of that
-    line (ADR-082). No other change.
-- version: 4
-  date: '2026-11-25'
-  note: >-
-    Gains the line scholarly-publishing (atlas scope 15) under ADR-
-    tmpd3ckn: the entry is in that scope's core fiber in the hyperarticle
-    atlas v0.3 (scratch/atlas/atlas-v0.3.md), and each atlas scope is
-    documented as a line. No other change.
-- version: 5
-  date: '2026-11-25'
-  note: >-
-    Joins the work atlas (ADR-149): the hyperarticle atlas v0.3
-    states its proposition or uses it as a step, in scope 03, scope 15. No
-    other change.
-- version: 6
-  date: '2026-11-26'
-  note: >-
-    A dated note: the exchange 'Alignment consequences brainstorm' (ChatGPT,
-    2026-11-26), A25 (see the note). No other change.
 - version: 7
   date: '2026-12-05'
   note: >-

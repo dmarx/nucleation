@@ -23,20 +23,7 @@ history:
     are (ADR-032, ADR-043).
 - version: 2
   date: '2026-10-30'
-  note: >-
-    Promoted at the nineteenth status review (ADR-057), at the status
-    review's ruling (the owner delegated these rulings), on the owner's
-    direction of 2026-10-30 to "adopt the proportionality thesis". Its
-    grounds are Active: THEORY-1167 and THEORY-1169, and LIT-1833 and
-    LIT-1834, read in full in NOTE-1420 and NOTE-1415. Nothing objects
-    to it, and nothing in the record meets its defeated_if. The reviewer
-    re-checked the bound, the characterization of the lossless
-    partitions and the uniqueness of the coarsest one by enumeration
-    (p19/claim497_partitions.py, with a uniform-per-level control).
-    QUESTION-204 moves from answers to bears_on (ADR-060): whether real
-    systems have a stable proportionate level, the question's empirical
-    half, is this claim's own defeated_if, not something it settles. The
-    claim is unchanged.
+  note: status
 role: thesis
 warrant: interpretive
 defeated_if: >-

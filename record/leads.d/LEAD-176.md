@@ -8,8 +8,7 @@ version: 2
 history:
 - version: 2
   date: '2026-11-22'
-  note: >-
-    A dated note saying what LEAD-176's worker did and what remains. Status and stage unchanged.
+  note: note
 stage: idea
 delegation: agent
 urgency: medium

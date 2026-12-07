@@ -32,11 +32,7 @@ history:
     is on file.
 - version: 3
   date: '2026-11-23'
-  note: >-
-    Joins the work governance-of-possibility (ADR-144), the owner's
-    manuscript from the exchange "Explain First Contact RL": A48 §10 uses
-    its failures that look alike and have different remedies. No other
-    change.
+  note: metadata
 role: thesis
 warrant: interpretive
 defeated_if: >-

@@ -22,26 +22,9 @@ history:
     Filed 2026-11-22 from A15 of the exchange "Explain First Contact RL"
     (ChatGPT, shared 2026-11-22), A's answer to the owner's U7 ("double-click
     on this"), as its revision of CLAIM-1044.
-- version: 2
-  date: '2026-12-02'
-  note: >-
-    Carries realizability as well, at ADR-085: it bears on QUESTION-393,
-    whose first line is realizability, so it takes part in that line's
-    argument. Applied in the ADR-085 sweep of 2026-12-02, which brought
-    the record into line with the rule. No other change.
 - version: 3
   date: '2026-12-07'
-  note: >-
-    Active in the promotion review of 2026-12-07 (ADR-187; the
-    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
-    652". A manuscript's argument works it in, so its wording is adopted,
-    and the review found nothing on the record against holding it. The
-    review's note: The note of 2026-11-23 only waits on the discriminating
-    prediction, which Open LEAD-144 runs. Its premises CLAIM-284,
-    CLAIM-532 and CLAIM-574 are Active. The clause about several equally
-    adequate factorizations has no case and no lead: it needs a LEAD (a
-    case where one self admits two equally adequate factorizations into
-    perspectives).
+  note: status
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -181,11 +164,3 @@ regulation and one by a common external driver, come apart under
 interventions on their coupling or on the driver. If they stay
 indistinguishable under rich intervention histories, the claim fails.
 [LEAD-144](../leads.d/LEAD-144.md) runs that design.
-
-## Note of 2026-11-23: what holds it back
-
-Its admission names a discriminating prediction, matched systems coordinated
-by mutual regulation and by a common driver coming apart under interventions
-on coupling, and [LEAD-144](../leads.d/LEAD-144.md), which runs it, is Open. The clause that a self
-admits several equally adequate factorizations into perspectives, which it
-adds over its premises, has no case in the record.

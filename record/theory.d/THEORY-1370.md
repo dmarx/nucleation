@@ -20,10 +20,7 @@ version: 2
 history:
 - version: 2
   date: '2026-11-21'
-  note: >-
-    A dated note: Bovier, Eckhoff, Gayrard and Klein 2000 read; it is not
-    the 2004 paper this reading's promote_when names. No change of status
-    or title.
+  note: note
 tags:
 - mathematics
 - probabilistic-modeling

@@ -37,25 +37,9 @@ history:
     the record ends on a prior measured on its own transmitters before
     transmission (QUESTION-137)". The line is unchanged under ADR-085:
     the target's line is already this entry's. No other change.
-- version: 5
-  date: '2026-12-04'
-  note: >-
-    Joins the work memes-that-make-worlds (ADR-169) at its filing,
-    under ADR-104's rule: the prospectus in ChatGPT's factorization of the
-    research program, pasted 2026-12-04, states its proposition (for
-    memes-that-make-worlds, §2, convergence and drift). No other change.
 - version: 6
   date: '2026-12-07'
-  note: >-
-    Active in the promotion review of 2026-12-07 (ADR-187; the
-    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
-    652". A manuscript's argument works it in, so its wording is adopted,
-    and the review found nothing on the record against holding it. The
-    review's note: Its only premise, CLAIM-090, is Proposed. Its own holds
-    are waits, not objections: CLAIM-234 concedes only that no study
-    measures stance, and ARG-027 (Rejected) rejects one route of support,
-    not the claim. Open LEAD-187 carries the test (chains started from
-    different stances); LEAD-162 carries the stance measure.
+  note: status
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -178,22 +162,3 @@ it gives is contraction: homogenization when a large model takes part in
 transmission. It bears on this claim's attraction toward conventional
 regions, not on the extension to footing, which [CLAIM-234](CLAIM-234.md) says "has
 no study under it".
-
-## Note of 2026-10-29: what holds it back
-
-Its premise [CLAIM-090](CLAIM-090.md) is Proposed: no chain in the record ends on a prior
-measured on its own transmitters before transmission ([QUESTION-137](../questions.d/QUESTION-137.md)). Its
-defeat condition asks for chains started from different stances, and no
-such study is held. [ARG-027](../arguments.d/ARG-027.md), which argued that the iterated-learning
-readings show stance stabilization, is Rejected. [CASE-068](../cases.d/CASE-068.md)'s diffusion
-chains show an evaluative signal kept and amplified, not chains from
-different stances converging.
-
-## Note of 2026-11-20: what holds it back
-
-The move the worklist names was checked: [CLAIM-090](CLAIM-090.md)'s version 4 added only
-a bearing on [QUESTION-137](../questions.d/QUESTION-137.md), and [CLAIM-090](CLAIM-090.md) stays Proposed, still waiting on
-a chain whose endpoint matches a prior measured on its own transmitters.
-This claim's own wait is unchanged: no study the record holds starts
-chains from different stances, which its defeat condition and [CLAIM-234](CLAIM-234.md)'s
-concession ask for ([LEAD-187](../leads.d/LEAD-187.md)).

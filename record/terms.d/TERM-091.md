@@ -27,11 +27,6 @@ history:
     relational vocabulary. 'Grammar' and 'scheme' name a luria
     record's vocabulary only, which is the third dimension here. The
     definition is unchanged.
-- version: 3
-  date: '2026-11-07'
-  note: >-
-    Line nucleating-argument replaced by record-as-apparatus, at the split of that
-    line (ADR-082). No other change.
 - version: 4
   date: '2026-11-12'
   note: >-

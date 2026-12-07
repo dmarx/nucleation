@@ -23,21 +23,6 @@ history:
     positive curvature, as THEORY-1423's title, narrowed on 2026-11-06,
     does. No objection is on file, and nothing meets the defeat
     condition.
-- version: 3
-  date: '2026-11-15'
-  note: >-
-    Note of 2026-11-15 added: Brown et al. and Yue et al. (THEORY-1894,
-    THEORY-1880) as two measured cases of "reachable, not reliably
-    reached" in sampling processes; Yue's result suggests a trade between
-    reliability and reachability that the claim does not assert. No status
-    change.
-- version: 4
-  date: '2026-11-19'
-  note: >-
-    Joins the work cost-structure-of-possibility (ADR-106), the
-    owner's manuscript from the exchange "Topological protection
-    explained": A43 §4.2 uses its proposition as a step, for
-    reliability improvement as a route of its own. No other change.
 - version: 5
   date: '2026-11-23'
   note: >-

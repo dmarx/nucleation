@@ -22,11 +22,7 @@ version: 2
 history:
 - version: 2
   date: '2026-12-07'
-  note: >-
-    Active in the promotion review of 2026-12-07 (ADR-187; the
-    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
-    652". A manuscript's argument works it in, so its wording is adopted,
-    and the review found nothing on the record against holding it.
+  note: status
 tags:
 - society-and-governance
 - social-science
@@ -84,12 +80,3 @@ Nothing new was measured; the paper is a review and agenda essay.
   (p. 308).
 - That the evidence for aid matches the evidence for oil.
 - What happens when aid tapers or stops.
-
-## Note of 2026-11-06: what holds it back
-
-A study with within-country identification of rent or aid inflows
-showing capacity or accountability following the revenue source; the
-reading has only Moore's review of cross-national correlations and
-European history, and for aid Moore allows the causation may run the
-other way. Splitting off "Moore argues that ..." would free no dependent
-today.

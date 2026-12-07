@@ -15,16 +15,6 @@ statement: >-
   and raising a threshold enlarges tolerance without relieving any demand
 version: 4
 history:
-- version: 2
-  date: '2026-11-06'
-  note: >-
-    Status Proposed → Active at the status review's ruling (the owner
-    delegated these rulings), under ADR-057 and ADR-047's ruling on a
-    checked re-derivation. Re-derived at the review: with κ > 0 and σ
-    increasing, σ(κ(z − θ)) ≤ ε exactly when z ≤ θ + κ⁻¹ logit ε, and with
-    α > 0 that is d ≤ (θ + κ⁻¹ logit ε − b)/α; the bound rises with θ at
-    rate 1/α and is negative exactly when b > θ + κ⁻¹ logit ε. That
-    raising θ is not relief is CLAIM-347's, its one premise, Active.
 - version: 3
   date: '2026-11-11'
   note: >-
@@ -35,8 +25,7 @@ history:
     complements adds no line (ADR-085). No other change.
 - version: 4
   date: '2026-11-28'
-  note: >-
-    Dated note of 2026-11-28 from the exchange "Hyper Palatable Foods Explained" (ChatGPT, 2026-11-28), U9–A14, U10–A16. No other change.
+  note: note
 role: thesis
 warrant: demonstrated
 defeated_if: >-

@@ -44,10 +44,7 @@ history:
     fulfil" is the UN treaty bodies' later wording.
 - version: 5
   date: '2026-11-28'
-  note: >-
-    A dated note: A20 §12 of the exchange 'Hyper Palatable Foods
-    Explained' (ChatGPT, 2026-11-28) reads the term's stages as the
-    places affective governance acts. No other change.
+  note: note
 tags:
 - society-and-governance
 - agency

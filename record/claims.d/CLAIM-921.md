@@ -28,12 +28,6 @@ history:
     membership pass of 2026-11-23, under ADR-104's rule: the revised
     manuscript in scratch/manuscripts/governance-of-possibility/ states
     its proposition or uses it as a step, in §9.10. No other change.
-- version: 3
-  date: '2026-11-24'
-  note: >-
-    Joins the work governance-of-becoming under ADR-104's rule, as
-    stated or used in A49 Article 3 §5; Article 10 table (ADR-147).
-    No change of title or status.
 - version: 4
   date: '2026-11-24'
   note: >-

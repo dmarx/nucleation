@@ -14,28 +14,9 @@ statement: >-
   should not be conflated in attributing responsibility
 version: 4
 history:
-- version: 2
-  date: '2026-11-17'
-  note: >-
-    A dated note: A64 §13 and A68 §3 of the exchange "Assess Depp
-    Heard Abuse" describe an organization made less informed by a
-    reputation for costly resistance, which keeps challenges from
-    being filed, and by the selective survival of challenges to
-    adjudication; A relays the claim as its first route only. No other
-    change.
-- version: 3
-  date: '2026-11-24'
-  note: >-
-    Joins the work governance-of-becoming under ADR-104's rule, as
-    stated or used in A49 Article 6 abstract, §5 (ADR-147). No
-    change of title or status.
 - version: 4
   date: '2026-12-07'
-  note: >-
-    Active in the promotion review of 2026-12-07 (ADR-187; the
-    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
-    652". A manuscript's argument works it in, so its wording is adopted,
-    and the review found nothing on the record against holding it.
+  note: status
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -148,10 +129,6 @@ A64 §13 relays this claim as route A only ("a decline in observed complaints ca
 
 No status changes.
 
-## Note of 2026-11-18: what holds it back
-
-Route A rests on [CLAIM-652](CLAIM-652.md), Proposed, which waits on [CLAIM-655](CLAIM-655.md) and its toy [CASE-246](../cases.d/CASE-246.md); [CLAIM-662](CLAIM-662.md), route B, went Active at this review, so [CLAIM-652](CLAIM-652.md) is now the only unheld premise. The claim goes Active when [CLAIM-652](CLAIM-652.md) does, unless the candidate third route of the note of 2026-11-17 is filed as an objection to "two distinct routes".
-
 ## Note of 2026-11-23: route B produced by learning, from [LEAD-181](../leads.d/LEAD-181.md)
 
 In [CASE-396](../cases.d/CASE-396.md) an institution told only its internal score learns to
@@ -162,13 +139,6 @@ discovery unrewarded and inquiry costly already suffice, without the
 penalty on newly recognized violations; the penalty makes inquiry a loss.
 The study models no exit, so it says nothing of route A or of whether the
 two routes are one. No status change.
-
-## Note of 2026-11-23: what holds it back
-
-Rechecked after [CASE-396](../cases.d/CASE-396.md) and [CLAIM-997](CLAIM-997.md) (2026-11-23; the CASE went
-Active at this review). Both bear on route B only and model no exit. The
-wait is unchanged: [CLAIM-652](CLAIM-652.md) (route A) is Proposed, and the candidate third
-route of the note of 2026-11-17 has not been filed as an objection.
 
 ## Note of 2026-11-24: the exchange 'Memes, Contracts, and Systemic Normativity', A6 §5
 
@@ -187,7 +157,6 @@ this claim. Bearing: an application and a contrast with outside
 literature, no edge; no change. The wording of this note is the
 assistant's (Claude, in this session), reporting A's (ChatGPT's) text;
 adopting what it reports is the owner's call.
-
 
 ## Note of 2026-12-06: the exchange "Contemporary Advertising Ecosystem", A13 §11
 

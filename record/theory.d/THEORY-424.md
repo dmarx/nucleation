@@ -12,18 +12,9 @@ statement: >-
   quantity, which can be zero where the conditional measure is one bit
 version: 3
 history:
-- version: 2
-  date: '2026-10-21'
-  note: >-
-    Note of 2026-10-21 added, from the exchange of 2026-10-20 on effective
-    description, agency and legibility: A10 took this entry's XOR system as
-    its main formal lesson; in it Â depends on the distribution of the
-    background variable, not of the intervention. The reading is unchanged.
 - version: 3
   date: '2026-11-22'
-  note: >-
-    Note of 2026-11-22 added: Â in a common-input control with cell
-    heredity, from CASE-320. The reading is unchanged.
+  note: note
 tags:
 - complex-systems
 - individuation

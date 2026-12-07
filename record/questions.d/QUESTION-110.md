@@ -9,11 +9,7 @@ version: 2
 history:
 - version: 2
   date: '2026-10-21'
-  note: >-
-    Note of 2026-10-21 added, from the reading of Xu et al. on usable
-    information (NOTE-1048): V-information fixes two of the three
-    parameters and has no cost of recovery, so it does not answer. The
-    question is unchanged and stays Open.
+  note: note
 tags:
 - information-theory
 - mathematics

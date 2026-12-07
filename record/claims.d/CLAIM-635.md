@@ -28,11 +28,7 @@ history:
     unchanged.
 - version: 3
   date: '2026-11-21'
-  note: >-
-    A dated note: applied to the restatement of the record's entries by
-    CLAIM-772 (ARG-124), and its neutral case given a rate by
-    CLAIM-779. No change of status or title. Merged
-    beside the status review's version 2 on 2026-11-21.
+  note: note
 role: thesis
 warrant: demonstrated
 defeated_if: >-

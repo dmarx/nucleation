@@ -25,17 +25,7 @@ summary: >-
 history:
 - version: 2
   date: '2026-11-25'
-  note: >-
-    Answered under ADR-049: both parts are settled by Active entries.
-    Whether boundedness makes asking and answering compete: no, by
-    CLAIM-1157 (Active, demonstrated since 2026-11-25), on which a common
-    budget, a common bottleneck or a sequential dependence supplies the
-    coupling. Whether the coupling through time is already shown: yes,
-    by TERM-085 (Active), with CLAIM-1157's qualification that a shared
-    deadline is not a shared pool of worker-hours. Set by the assistant
-    at the owner's word of 2026-11-25 ("if you think it's legitimately
-    answered, mark it answered. whether or not a question has been
-    satisfactorily answered shouldn't be a matter of opinion").
+  note: status
 ---
 
 # QUESTION-520: Since asking a question and answering it are each resource-bounded, do the two compete for related resources, or is the coupling between them, through time as a shared resource, already shown?

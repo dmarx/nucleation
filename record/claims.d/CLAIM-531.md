@@ -15,20 +15,6 @@ statement: >-
   the maintenance is redundant
 version: 4
 history:
-- version: 2
-  date: '2026-11-06'
-  note: >-
-    Promoted by the twenty-fifth status review (ADR-057), at the
-    status review's ruling (the owner delegated these rulings).
-    LIT-1927 leaves grounds: it is Deferred, unread, and cited only as
-    Griesemer and Shavit report it, so the body citation is the link
-    (ADR-058). The rest of its footing, CLAIM-516, THEORY-1247 and
-    TERM-070, is Active. No objection is on file, and nothing in the
-    record meets the defeat condition. The claim is unchanged.
-- version: 3
-  date: '2026-11-22'
-  note: >-
-    A dated note: the LEAD-176 readings of 2026-11-22 (see the note). No other change.
 - version: 4
   date: '2026-11-23'
   note: >-

@@ -12,26 +12,9 @@ statement: >-
   only where it leaves no reconfiguration slack
 version: 3
 history:
-- version: 2
-  date: '2026-11-24'
-  note: >-
-    Promoted to Active at the owner's word of 2026-11-24 ("promote the
-    ten", under the dialectic regime; ADR-057): its premises CLAIM-577,
-    CLAIM-679 and CLAIM-571 are Active and demonstrated, no objection
-    targets it, and nothing meets its defeated_if.
-    scratch/formal/redesign_reserve_check.py, rerun on 2026-11-24 by a
-    session other than the filer's, prints "checks pass", and CASE-412,
-    promoted in the same pass, reproduces the kept-exactly-when
-    condition in its tests. Its concession is written on CLAIM-1093 in
-    the same pass (ADR-059).
 - version: 3
   date: '2026-12-05'
-  note: >-
-    Flagged at the owner's direction of 2026-12-05 (ADR-171):
-    publishable, a demonstrated result held Active that a
-    publication lead on matched performance and divergent readiness
-    would write up; and novelty-unchecked, since no one has checked
-    whether others have stated it. No other change.
+  note: metadata
 role: counter
 warrant: demonstrated
 defeated_if: An error in the derivation or in scratch/formal/redesign_reserve_check.py;

@@ -11,34 +11,6 @@ statement: >-
   friendships and the exit
 version: 11
 history:
-- version: 2
-  date: '2026-11-16'
-  note: >-
-    A dated note added: Cunha et al. (LIT-2668) read on 2026-11-16, NOTE-2004. No change of status or title.
-- version: 3
-  date: '2026-11-16'
-  note: >-
-    A dated note added: Lohmann et al. (LIT-2678) read on 2026-11-16, NOTE-2009. No change of status or title.
-- version: 4
-  date: '2026-11-16'
-  note: >-
-    A dated note added: Mazinani and O'Connor (LIT-2717) read on 2026-11-16, NOTE-2000. No change of status or title.
-- version: 5
-  date: '2026-11-16'
-  note: >-
-    A dated note added: Johnson (LIT-2703) read on 2026-11-16, NOTE-2028. No change of status or title.
-- version: 6
-  date: '2026-11-16'
-  note: >-
-    A dated note added: Stark and Hester (LIT-2712) read on 2026-11-16, NOTE-1999. No change of status or title.
-- version: 7
-  date: '2026-11-16'
-  note: >-
-    A dated note added: Anderson (LIT-2673) read on 2026-11-16, NOTE-2014. No change of status or title.
-- version: 8
-  date: '2026-11-16'
-  note: >-
-    Moves from organizational-normativity to dependence-and-domination at the split of organizational-normativity (ADR-100, #506, merged 2026-11-16): the entry is about domination as control over the terms of another's life, with the shape of CASE-264. No relation supplies organizational-normativity to it (ADR-085). No other change.
 - version: 9
   date: '2026-11-18'
   note: >-
@@ -56,11 +28,7 @@ history:
     duplicate entry.
 - version: 11
   date: '2026-12-07'
-  note: >-
-    Active in the promotion review of 2026-12-07 (ADR-187; the
-    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
-    652". A manuscript's argument works it in, so its wording is adopted,
-    and the review found nothing on the record against holding it.
+  note: status
 standing: fictional
 kind: thought-experiment
 tags:

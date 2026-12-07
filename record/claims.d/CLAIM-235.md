@@ -32,9 +32,7 @@ history:
     true marginals agree'. The body is unchanged.
 - version: 4
   date: '2026-11-22'
-  note: >-
-    A dated note says what LEAD-072 built against 'What would answer it'
-    (CLAIM-937, CASE-359). The claim is unchanged.
+  note: note
 role: counter
 warrant: demonstrated
 tags:

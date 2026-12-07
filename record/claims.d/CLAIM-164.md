@@ -30,15 +30,6 @@ history:
     Active; the block inheritance and the threshold stay in THEORY-084,
     Proposed. The new note says which part is established and what it
     gives this claim. Grounds and status are unchanged.
-- version: 3
-  date: '2026-10-20'
-  note: >-
-    Note of 2026-10-20 added, from the reading of Nadler et al. (NOTE-986). The claim is unchanged.
-- version: 4
-  date: '2026-10-29'
-  note: >-
-    Note of 2026-10-29 added, from the reading of Zhang et al.
-    (NOTE-1399). The claim is unchanged.
 - version: 5
   date: '2026-11-11'
   note: >-
@@ -51,10 +42,7 @@ history:
     written. No other change.
 - version: 6
   date: '2026-11-23'
-  note: >-
-    Note of 2026-11-23 added, from the lead run of that date: a
-    projection perturbation bound for the compressed diffusion-wavelet
-    chain, filed as CLAIM-1083. The claim is unchanged.
+  note: note
 role: thesis
 warrant: demonstrated
 defeated_if: >-

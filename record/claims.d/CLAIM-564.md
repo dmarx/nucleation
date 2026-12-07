@@ -13,31 +13,9 @@ statement: >-
   configuration meets implies every demand
 version: 4
 history:
-- version: 2
-  date: '2026-11-06'
-  note: >-
-    Promoted at the status review's ruling (the owner delegated these
-    rulings; ADR-057). THEORY-1379 moved from grounds to corroborated_by
-    (ADR-058): the derivation uses only the definitions of the budgeted
-    operators and of a valid implication, and cites Ignatov's formal
-    concept analysis as the framework it instances, never the Basic
-    Theorem that holds that reading back. CASE-212, its other ground,
-    was promoted at the same review. The derivation and the
-    four-configuration table were re-checked by a second checker with
-    python3 -I, with controls (scratch/formal/case212_check.py).
-- version: 3
-  date: '2026-11-06'
-  note: >-
-    Dated note added at the twenty-seventh status review (ADR-057), at the
-    status review's ruling (the owner delegated these rulings): Ignatov read
-    in full (NOTE-1593), THEORY-1379 Active at the same review, and the
-    enumeration rechecked. No status change.
 - version: 4
   date: '2026-11-22'
-  note: >-
-    A dated note: the exchange 'Explain First Contact RL' (2026-11-22)
-    applies the claim to regulation, budget-relative implications among
-    public objectives. No other change.
+  note: note
 role: thesis
 warrant: demonstrated
 defeated_if: >-

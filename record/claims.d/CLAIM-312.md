@@ -13,13 +13,6 @@ statement: >-
   arrangement, or from a closed-world default
 version: 3
 history:
-- version: 2
-  date: '2026-10-27'
-  note: >-
-    Note of 2026-10-27 added, from the exchange "About the Chagossians":
-    the owner carried the rule from items to remedies, and A10 to
-    institutional claims that no remedy is available. The claim is
-    unchanged.
 - version: 3
   date: '2026-11-11'
   note: >-

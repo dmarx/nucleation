@@ -12,13 +12,6 @@ statement: >-
   instruction-tuned model by loss more than by variance explained
 version: 3
 history:
-- version: 2
-  date: '2026-10-27'
-  note: >-
-    A dated note added: two circuits works read on 2026-10-26
-    concern residual-stream autoencoders and find what the
-    dictionary leaves out to matter there. Status and title are
-    unchanged.
 - version: 3
   date: '2026-11-11'
   note: >-

@@ -6,18 +6,9 @@ formerly:
 title: 'Compute Bourrat''s individuality measures on a model of an evolutionary transition'
 version: 3
 history:
-- version: 2
-  date: '2026-11-22'
-  note: >-
-    Note of 2026-11-22 added: carried out on a minimal scaffolding model
-    (CASE-320, CLAIM-884); what remains is listed. Status and
-    stage unchanged.
 - version: 3
   date: '2026-12-05'
-  note: >-
-    Flagged in the sweep of the Open leads of 2026-12-05
-    (ADR-171): novelty-unchecked, since nothing the record
-    holds says what others have done on it. No other change.
+  note: metadata
 stage: idea
 delegation: human
 urgency: high

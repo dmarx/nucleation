@@ -24,13 +24,7 @@ version: 2
 history:
 - version: 2
   date: '2026-12-07'
-  note: >-
-    Promoted to Active on 2026-12-07 by the assistant's judgement of
-    stability, at the owner's word that promote_when is a guide and the
-    record decides for itself whether a reading is stable: its statement
-    describes the estimator and what the paper calibrates, including that
-    convergence is only conjectured, and the paper was read. Its
-    promote_when is not met as written.
+  note: status
 tags:
 - learning-theory
 - loss-landscapes

@@ -11,15 +11,6 @@ statement: >-
   of the narrowing
 version: 5
 history:
-- version: 2
-  date: '2026-11-15'
-  note: >-
-    Moves from organizational-normativity to
-    dependence-and-domination, at the split of
-    organizational-normativity (ADR-100, 2026-11-15): the entry
-    is in the part of the line on what those who govern an arrangement
-    others depend on owe. No relation supplies
-    organizational-normativity to it (ADR-085). No other change.
 - version: 3
   date: '2026-11-23'
   note: >-
@@ -27,20 +18,9 @@ history:
     membership pass of 2026-11-23, under ADR-104's rule: the revised
     manuscript in scratch/manuscripts/governance-of-possibility/ states
     its proposition or uses it as a step, in §11.4. No other change.
-- version: 4
-  date: '2026-12-02'
-  note: >-
-    At the line hygiene of 2026-12-02 (ADR-162, after the pilot of
-    #918): bears on QUESTION-526; and carries readiness as ADR-085 then
-    requires, as proposed in the black-sheep sections of the line
-    summaries, rechecked and checked against ADR-085. No other change.
 - version: 5
   date: '2026-12-07'
-  note: >-
-    Active in the promotion review of 2026-12-07 (ADR-187; the
-    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
-    652". A manuscript's argument works it in, so its wording is adopted,
-    and the review found nothing on the record against holding it.
+  note: status
 role: thesis
 warrant: interpretive
 defeated_if: >-

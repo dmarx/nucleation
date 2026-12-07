@@ -8,13 +8,7 @@ version: 2
 history:
 - version: 2
   date: '2026-10-21'
-  note: >-
-    Note of 2026-10-21 added, from the exchange of 2026-10-20 on effective
-    description, agency and legibility: A27 offered five candidate criteria
-    for an operationally warranted effective kind; four are A191's, the
-    fifth (independence from self-confirming classification) is filed as
-    CLAIM-402, and A27's conclusion is not an answer on this question's
-    terms. Extended the same day from the reading of Espeland and Sauder, which states the effect sociologically. The question is unchanged.
+  note: note
 tags:
 - metaphysics
 - philosophy-of-science

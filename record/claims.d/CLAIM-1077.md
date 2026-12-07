@@ -23,11 +23,7 @@ history:
     executed study CASE-415.
 - version: 2
   date: '2026-11-23'
-  note: >-
-    Promoted to Active at the status review's ruling (the owner delegated
-    these rulings; ADR-057): its ground CASE-415 went Active on a
-    reproduced rerun; the e2 figures reproduce; the defeat condition is
-    not met.
+  note: status
 role: thesis
 warrant: empirical
 defeated_if: >-

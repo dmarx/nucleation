@@ -6,19 +6,9 @@ formerly:
 title: 'What would certify that no remedy is available to an institutional arrangement, rather than that its present procedures failed to find, authorize or carry one out before the deadline?'
 version: 3
 history:
-- version: 2
-  date: '2026-10-29'
-  note: >-
-    Note of 2026-10-29 added: the Abrego Garcia order and El-Masri
-    read; each court declines to take a party's account of itself on
-    its say-so. The question is unchanged.
 - version: 3
   date: '2026-10-29'
-  note: >-
-    Note of 2026-10-29 added: the district court's remand order read
-    (LIT-1841, NOTE-1417); it refuses to proceed without an
-    account and measures the account against the party's own past
-    practice. The question is unchanged.
+  note: note
 tags:
 - society-and-governance
 - epistemology

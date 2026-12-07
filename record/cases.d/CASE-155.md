@@ -15,12 +15,6 @@ statement: >-
   captures the organization
 version: 4
 history:
-- version: 2
-  date: '2026-10-25'
-  note: >-
-    A dated note added: with c = 0 part 4 is the SPRT walk and its limit the
-    drift-diffusion model (CLAIM-453); A47's conformity arm is the
-    self-scoring c (CASE-158). The case is unchanged.
 - version: 3
   date: '2026-10-25'
   note: >-

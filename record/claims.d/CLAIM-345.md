@@ -11,14 +11,6 @@ statement: >-
   least effort is Δxᵀ W_T^† Δx, set by the Gramian and not by its rank
 version: 3
 history:
-- version: 2
-  date: '2026-11-06'
-  note: >-
-    A dated note added at the status review's ruling (the owner delegated
-    these rulings): the reading of Rocks and Mehta in full (NOTE-1557
-    version 2) qualifies the note that cited it, since which force excites
-    a zero mode depends on prestress and not on stiffness. No status
-    change.
 - version: 3
   date: '2026-11-23'
   note: >-

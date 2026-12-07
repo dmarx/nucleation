@@ -6,12 +6,6 @@ formerly:
 title: 'Does a replication or long-run follow-up of Moving to Opportunity, or of another randomized housing-mobility programme, again find adult earnings gains for children who moved young, declining with age at move, and no earnings gain for the adults moved?'
 version: 3
 history:
-- version: 2
-  date: '2026-11-10'
-  note: >-
-    Moves from readiness to transient-support, at the split of
-    readiness (ADR-087, 2026-11-10): the entry is in that
-    part's account. No other change.
 - version: 3
   date: '2026-11-11'
   note: >-

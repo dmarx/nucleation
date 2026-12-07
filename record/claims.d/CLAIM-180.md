@@ -44,17 +44,9 @@ history:
     holds only the derivation, which the claim does not use. The
     Capacity point gains the report's dependence of the critical
     distance on load. The claim is unchanged.
-- version: 5
-  date: '2026-11-20'
-  note: >-
-    A dated note: CLAIM-779 and CLAIM-772 give a mechanism
-    for the drift this claim describes. No change of status or title.
 - version: 6
   date: '2026-11-20'
-  note: >-
-    A dated note: CLAIM-773 turns the critical distance into a
-    number of restatements, and CLAIM-776 draws a prediction. No
-    change of status or title.
+  note: note
 role: thesis
 warrant: interpretive
 defeated_if: >-

@@ -12,12 +12,6 @@ statement: >-
   earlier collective, having branched in numerical identity
 version: 7
 history:
-- version: 2
-  date: '2026-10-27'
-  note: >-
-    Note of 2026-10-27 added, from the exchange "About the Chagossians":
-    USIP as a second documented case of the respects separating, though
-    not yet of plural succession. The claim is unchanged.
 - version: 3
   date: '2026-10-27'
   note: >-
@@ -27,15 +21,6 @@ history:
     is an existence claim, and CASE-105 (Active, documented) is a case
     of it. No objection is filed. Which successor relation is
     persistence stays QUESTION-118's.
-- version: 4
-  date: '2026-11-23'
-  note: >-
-    Note of 2026-11-23 added: two split successions at a change of steward,
-    coded by the lead run of that date. The claim is unchanged.
-- version: 5
-  date: '2026-11-23'
-  note: >-
-    Note of 2026-11-23 (later) added: the row for narrative and place read from public statements by the lead run of that date. The claim is unchanged.
 - version: 6
   date: '2026-11-23'
   note: >-
@@ -45,10 +30,7 @@ history:
     its proposition or uses it as a step, in §3.0. No other change.
 - version: 7
   date: '2026-11-25'
-  note: >-
-    Joins the work atlas (ADR-149): the hyperarticle atlas v0.3
-    states its proposition or uses it as a step, in scope 04. No other
-    change.
+  note: metadata
 role: thesis
 warrant: interpretive
 defeated_if: >-

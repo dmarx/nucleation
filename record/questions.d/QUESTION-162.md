@@ -6,14 +6,6 @@ formerly:
 title: "In hyperbolic neural networks on tree-like data, does the advantage over Euclidean networks go with the Möbius bias translations and the distance-based output layer, the only operations through which curvature acts, or do networks without them keep it?"
 version: 3
 history:
-- version: 2
-  date: '2026-11-10'
-  note: >-
-    Carries pragmatic-transport as well, at the sweep of ADR-085's
-    rule (2026-11-10): the entry takes part in that line's argument,
-    through the first line of an entry it names:
-    pragmatic-transport, since it refines QUESTION-025. No other
-    change.
 - version: 3
   date: '2026-12-02'
   note: >-

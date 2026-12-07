@@ -35,11 +35,7 @@ history:
     said nothing here rests on it is corrected.
 - version: 3
   date: '2026-11-15'
-  note: >-
-    Note of 2026-11-15 added: Zhou et al. (2024), LIT-2646, are
-    consistent with this account and do not test it; their feature linearity
-    tracks the shared pretraining, not the overlap of the objectives. No
-    status change.
+  note: note
 tags:
 - loss-landscapes
 - information-geometry

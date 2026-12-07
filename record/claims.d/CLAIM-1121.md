@@ -12,19 +12,9 @@ statement: >-
   technologies, infrastructure or access it brings about
 version: 3
 history:
-- version: 2
-  date: '2026-11-23'
-  note: >-
-    Promoted to Active at the status review's ruling (the owner delegated
-    these rulings), under ADR-057: every premise Active (CLAIM-582,
-    CLAIM-347, CLAIM-361), no objection, derivation re-checked by brute
-    force (20,000 random instances, no violation).
 - version: 3
   date: '2026-11-23'
-  note: >-
-    Joins the work governance-of-possibility (ADR-144), the owner's
-    manuscript from the exchange "Explain First Contact RL": A48 §2 states
-    it: relief only by changing the dynamics. No other change.
+  note: metadata
 role: thesis
 warrant: demonstrated
 defeated_if: >-

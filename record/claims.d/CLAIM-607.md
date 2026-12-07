@@ -11,19 +11,6 @@ statement: >-
   positive 1-in-3 SAT and PSPACE-complete for positive NAE-3SAT
 version: 3
 history:
-- version: 2
-  date: '2026-11-06'
-  note: >-
-    Promoted at the twenty-seventh status review (ADR-057), at the status
-    review's ruling (the owner delegated these rulings). Its note of
-    2026-11-06 waited on a reading of the PSPACE-completeness proof for
-    positive NAE-3SAT and of the tractable side for positive 1-in-3 SAT
-    under the safely tight boundary. Gopalan et al. and Schwerdtfeger are
-    now read in full (NOTE-1584, NOTE-1613), and THEORY-1407 and THEORY-1413
-    are Active at the same review; the safe tightness of positive 1-in-3 SAT
-    and the non-tightness of positive NAE-3SAT were checked by script
-    (scratch/formal/gopalan_schwerdtfeger_checks.py). No objection is filed,
-    and nothing in the record meets its defeated_if.
 - version: 3
   date: '2026-11-11'
   note: >-
@@ -92,10 +79,6 @@ solution, opposite in the complexity of navigating between solutions.
 - Anything beyond Boolean domains with constants and single-flip moves.
 - That the two layers are unrelated: every Schaefer language is also easy
   to navigate ([THEORY-1407](../theory.d/THEORY-1407.md)).
-
-## Note of 2026-11-06: what holds it back
-
-[THEORY-1407](../theory.d/THEORY-1407.md) and [THEORY-1413](../theory.d/THEORY-1413.md) are Proposed: Gopalan et al. and Schwerdtfeger were skimmed ([NOTE-1584](../notes.d/NOTE-1584.md), [NOTE-1613](../notes.d/NOTE-1613.md)), and the hard side's proofs were read only in outline. A reading of the PSPACE-completeness proof for positive NAE-3SAT and of the tractable side for positive 1-in-3 SAT, under the safely tight boundary, would meet it.
 
 ## Note of 2026-11-06: Claude, read
 

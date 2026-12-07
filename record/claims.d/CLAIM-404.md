@@ -38,17 +38,6 @@ history:
   date: '2026-11-03'
   note: >-
     uses gains the provenance term (2026-11-03), so that the entries turning on whose process formed or keeps a capacity cite one sense. The claim is unchanged.
-- version: 5
-  date: '2026-11-06'
-  note: >-
-    Promoted at the status review's ruling (the owner delegated these
-    rulings); ADR-057, at the twenty-eighth status review. TERM-066 leaves
-    uses: the claim is not stated in it, and its body uses "capture" in
-    the institutional sense the term declines, as it now says; the body
-    keeps the citation for the outside standard. Every premise is Active,
-    no objection is filed, and nothing in the record meets the
-    defeated_if; Szeidl and Szucs's endogenous ownership, the nearest,
-    runs from resources through ownership to criteria, as the body says.
 - version: 6
   date: '2026-11-07'
   note: >-
@@ -70,33 +59,6 @@ history:
     QUESTION-100 (an institutional form of its capture branch)" and on
     QUESTION-071 (manipulation). Reading review of 2026-11-11, by
     question. Under ADR-085 it takes will-organization. No other change.
-- version: 9
-  date: '2026-11-15'
-  note: >-
-    A dated note added from the exchange "Assess Depp Heard Abuse"
-    (2026-11-15): the owner linked reflexive control to the exchange's
-    argument (U6), and A's normative manipulation (CLAIM-703) is a
-    route this claim's two do not cover. Title, defeater and status
-    unchanged.
-- version: 10
-  date: '2026-11-16'
-  note: >-
-    A dated note added: Umpleby (LIT-2693) read on 2026-11-16, NOTE-2017. No change of status or title.
-- version: 11
-  date: '2026-11-16'
-  note: >-
-    A dated note added: Keller (LIT-2670) read on 2026-11-16, NOTE-2005. No change of status or title.
-- version: 12
-  date: '2026-11-16'
-  note: >-
-    A dated note added: de Boer and Raaphorst (LIT-2674) read on 2026-11-16, NOTE-1997. No change of status or title.
-- version: 13
-  date: '2026-11-17'
-  note: >-
-    A dated note: the owner's U6 of the exchange "Assess Depp Heard
-    Abuse" raised reflexive control again, and A developed a route
-    through the situation the target's values respond to, filed
-    separately. No other change.
 - version: 14
   date: '2026-11-23'
   note: >-
@@ -106,10 +68,7 @@ history:
     its proposition or uses it as a step, in §13.5. No other change.
 - version: 15
   date: '2026-11-24'
-  note: >-
-    Joins the work governance-of-becoming under ADR-104's rule, as
-    stated or used in A49 Article 6 abstract, §4 (ADR-147). No
-    change of title or status.
+  note: metadata
 role: thesis
 warrant: interpretive
 defeated_if: >-

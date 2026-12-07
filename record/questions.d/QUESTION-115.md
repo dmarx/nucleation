@@ -6,10 +6,6 @@ formerly:
 title: 'Beyond what retention, dynamical independence and Ψ are known to track, can a collective''s boundary, its temporal resolution and its macrostate be found together, by temporal information retention, dynamical independence, effective information and an Occam price on the candidate, and where these criteria disagree on one system, which level does each pick?'
 version: 10
 history:
-- version: 2
-  date: '2026-10-20'
-  note: >-
-    Note of 2026-10-20 added, from the reading of Rosas et al. 2020 (NOTE-987, THEORY-764).
 - version: 3
   date: '2026-10-21'
   note: >-
@@ -23,35 +19,6 @@ history:
     retention, dynamical independence, effective information and an Occam
     price on the candidate, and where these criteria disagree, which of
     persistence, integration and causal level does each track?'
-- version: 4
-  date: '2026-10-21'
-  note: >-
-    Note of 2026-10-21 added, from the exchange of 2026-10-20 on effective
-    description, agency and legibility: the owner's leave-one-out
-    (QUESTION-252) asks of five conditions on an effective description
-    what this question asks of each criterion. The question is unchanged.
-- version: 5
-  date: '2026-10-29'
-  note: >-
-    Note of 2026-10-29 added, from the readings of Krakauer et al.
-    2020 (NOTE-1400, THEORY-1163), Jansma and Hoel, CE 2.0,
-    Zhang et al. and Shalizi and Crutchfield. The question is
-    unchanged.
-- version: 6
-  date: '2026-10-29'
-  note: >-
-    Note of 2026-10-29 added: Eberhardt and Lee read
-    (NOTE-1413); EI's family of interventions passes
-    coarse-grainings that fail A21's admissibility condition. The
-    question is unchanged.
-- version: 7
-  date: '2026-10-29'
-  note: >-
-    Note of 2026-10-29 added: causal feature learning read
-    (NOTE-1420, NOTE-1415), a further macrostate
-    criterion; it parts from EI on Eberhardt and Lee's (14) and
-    note 6, and agrees with EI under a common distribution
-    (THEORY-1169). The question is unchanged.
 - version: 8
   date: '2026-11-11'
   note: >-
@@ -59,18 +26,9 @@ history:
     it was read on 2026-10-29 (NOTE-1400, and the note of that
     date), and the sentence now says so. Reported by the synthesis
     review of 2026-11-11 (seventh round). No other change.
-- version: 9
-  date: '2026-11-22'
-  note: >-
-    Note of 2026-11-22 added: Bourrat's two measures computed on one
-    scaffolding model (CASE-320, CLAIM-884). The question is
-    unchanged.
 - version: 10
   date: '2026-11-22'
-  note: >-
-    Note of 2026-11-22 added: CASE-101's populations run through the
-    search (CASE-347, CLAIM-926, LEAD-026). The question is
-    unchanged.
+  note: note
 tags:
 - individuation
 - information-theory

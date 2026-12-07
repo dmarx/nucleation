@@ -8,8 +8,7 @@ version: 2
 history:
 - version: 2
   date: '2026-11-21'
-  note: >-
-    A dated note: Bovier and colleagues read; Fenichel still needs a copy.
+  note: note
 stage: underway
 delegation: human
 urgency: medium

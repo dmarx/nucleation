@@ -24,13 +24,6 @@ statement: >-
   reversible if those constraints are durably restored
 version: 4
 history:
-- version: 2
-  date: '2026-10-21'
-  note: >-
-    Note of 2026-10-21 added, from the exchange of 2026-10-20 on effective
-    description, agency and legibility: A19's "release of existing
-    asymmetry" and A20's first configuration are this reading's mechanism,
-    stated generally and uncited. The reading is unchanged.
 - version: 3
   date: '2026-10-29'
   note: >-
@@ -41,11 +34,7 @@ history:
     holds it back. The reading is unchanged.
 - version: 4
   date: '2026-12-07'
-  note: >-
-    Active in the promotion review of 2026-12-07 (ADR-187; the
-    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
-    652". A manuscript's argument works it in, so its wording is adopted,
-    and the review found nothing on the record against holding it.
+  note: status
 tags:
 - society-and-governance
 date: '2026-10-16'
@@ -145,16 +134,6 @@ power asymmetries"), are this reading's mechanism, stated generally.
 Neither reply cited it. [CLAIM-408](../claims.d/CLAIM-408.md)'s table of A19's four mechanisms
 names this reading for the third and demonstrates only the first. The
 reading is Proposed and rests on a talk.
-
-## Note of 2026-10-29: what holds it back
-
-Kept Proposed by the fourteenth status review. Read in full ([NOTE-041](../notes.d/NOTE-041.md)),
-but the title states Doctorow's causal thesis, which the talk argues from
-examples chosen after the fact. Its promote_when, a comparison across
-platforms or periods that differ in the four constraints, is unmet in the
-record. Not split into what Doctorow argues, since [CLAIM-410](../claims.d/CLAIM-410.md), the one
-claim that cited it, uses it as an instance and now lists it as
-corroboration.
 
 ## Note of 2026-11-12: Montero-Porras, Smets and Lenaerts (2026), Enshittification of Algorithmic Recommendation: An Evolutionary Model of Platform-Creator Dynamics, read
 

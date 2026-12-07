@@ -10,11 +10,6 @@ statement: >-
   operator falls into, not kinds of operator
 version: 8
 history:
-- version: 2
-  date: '2026-10-25'
-  note: >-
-    A dated note added: A39's learned operators, whose regime changed with
-    the frame. The claim is unchanged.
 - version: 3
   date: '2026-10-29'
   note: >-
@@ -22,40 +17,15 @@ history:
     review (ADR-058): the claim never cites it, and the Mona Lisa's
     negotiated vandalism is an instance of its relativity, not a premise
     of it. The claim is unchanged.
-- version: 4
-  date: '2026-10-29'
-  note: >-
-    Note of 2026-10-29 added, from the readings of Cooper and West
-    (NOTE-1369), whose paper does not contain the sentence
-    attributed to it, and Letten et al. (NOTE-1377). The claim
-    is unchanged.
-- version: 5
-  date: '2026-10-29'
-  note: >-
-    Promoted by the fourteenth status review (ADR-057), at the status
-    review's ruling (the owner delegated these rulings). Its one ground,
-    CASE-079, is Active; no objection is filed against it; nothing in
-    the record meets its defeated_if. THEORY-214 is added to
-    corroborated_by (ADR-058): the attack-or-innovation ambiguity it
-    reports on r/place is this claim's relativity, observed. The claim
-    is unchanged.
 - version: 6
   date: '2026-11-04'
   note: >-
     Vocabulary only, under ADR-070: "endorse" in TERM-053's sense now
     reads conferral (TERM-103) or grant (TERM-101). The
     content is unchanged.
-- version: 7
-  date: '2026-11-22'
-  note: >-
-    Note of 2026-11-22 added: Ito and Kaneko's core, removed, is refilled
-    from the periphery (CASE-313). The claim is unchanged.
 - version: 8
   date: '2026-11-22'
-  note: >-
-    Note of 2026-11-22 added: Chesson (2011) read (NOTE-2380); a
-    parallel to A46's point that operators with different overall
-    success can stay complementary. The claim is unchanged.
+  note: note
 role: thesis
 warrant: interpretive
 defeated_if: >-

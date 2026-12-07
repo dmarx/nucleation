@@ -52,33 +52,9 @@ history:
     did not carry them, so they were lost. Both are restored verbatim
     from version 3, in date order after the note of 2026-11-04, with
     bare codes in place of link targets. No other change.
-- version: 6
-  date: '2026-11-16'
-  note: >-
-    A dated note added: Anderson (LIT-2673) read on 2026-11-16, NOTE-2014. No change of status or title.
-- version: 7
-  date: '2026-11-17'
-  note: >-
-    A dated note: A9 §8 and A11 §7 of the exchange "Assess Depp Heard
-    Abuse" state informally the wrong the claim's last clause names,
-    with a crosswalk offered as a question. No other change. A dated
-    note: A90 XV of the exchange "Assess Depp Heard Abuse" qualifies
-    the claim with claims that persist without the holder's
-    competence, and A93 §2 presents its phrase as shared coinage. No
-    other change.
-- version: 8
-  date: '2026-11-24'
-  note: >-
-    Joins the work governance-of-becoming under ADR-104's rule, as
-    stated or used in A49 Article 6 §7; closing (ADR-147). No
-    change of title or status.
 - version: 9
   date: '2026-12-07'
-  note: >-
-    Active in the promotion review of 2026-12-07 (ADR-187; the
-    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
-    652". A manuscript's argument works it in, so its wording is adopted,
-    and the review found nothing on the record against holding it.
+  note: status
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -137,7 +113,7 @@ summary: >-
   CLAIM-545 at the synthesis review of 2026-11-07 ([ADR-078](../decisions.d/ADR-078.md)),
   admitted as an independent hypothesis under [ADR-075](../decisions.d/ADR-075.md).
 ---
-<!-- inactive-ok-file: ADR-147 CLAIM-1712 CLAIM-1794 SYNTHESIS-007 — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- inactive-ok-file: CLAIM-1712 CLAIM-1794 SYNTHESIS-007 — Proposed, Rejected or new; entries this filing cites as open -->
 <!-- inactive-ok-file: CLAIM-624 CLAIM-616 — Proposed or Superseded; cited in dated notes carried over from CLAIM-545 -->
 <!-- inactive-ok-file: TERM-086 THEORY-040 — Unavailable or Proposed; cited from the exchange "Assess SDT Coverage" as open, a work registered unread among them -->
 <!-- inactive-ok-file: TERM-124 — Proposed; filed 2026-11-13, the term proposed from this claim's domination clause and the claim that uses it -->
@@ -283,14 +259,6 @@ A10 also proposed an "accommodation-profile set" of tolerances, cost bearers, le
 
 The wording of the axes is A's, sharpened by the reader; adopting them is the owner's call. No status changes.
 
-## Note of 2026-11-06: what holds it back
-
-Three premises are Proposed, [CLAIM-354](CLAIM-354.md), [CLAIM-404](CLAIM-404.md) and [CLAIM-533](CLAIM-533.md), and so are [TERM-100](../terms.d/TERM-100.md) and [TERM-086](../terms.d/TERM-086.md), which it uses. Its other premises are Active, [CLAIM-523](CLAIM-523.md) among them since this review.
-
-## Note of 2026-11-06: what holds it back
-
-[CLAIM-354](CLAIM-354.md) and [CLAIM-533](CLAIM-533.md) are Active since the twenty-seventh status review, and [CLAIM-404](CLAIM-404.md) and [TERM-100](../terms.d/TERM-100.md) are Active too, [CLAIM-404](CLAIM-404.md) since the twenty-eighth; so of what the note above names, only [TERM-086](../terms.d/TERM-086.md) remains unheld, and the claim waits on it alone.
-
 ## Note of 2026-11-07: dynamical subordination, from "Individuation, Possibility, and Disposition"
 
 A12 §4.3 of the exchange (2026-11-06 to 07) names "**dynamical subordination**: the degree to which one process controls another process's accessible rhythms, amplitudes, or responses", and says the oscillator setting "separates the *location of control* from its *legitimacy* and from the *capacity being controlled*". That is a dynamical reading of this claim's domination clause, with one difference: A's measure is control exercised, while this claim's domination is a capacity, used or not. A's caveat, "The dynamics alone do not establish the normative relationship", is kept in [CLAIM-616](CLAIM-616.md) and [CASE-225](../cases.d/CASE-225.md). Leaves the claim as it was; no status change.
@@ -412,7 +380,6 @@ A93 §2 calls Schlager and Ostrom's split of operational from collective-choice 
 No status changes.
 
 ## Note of 2026-11-24: the exchange 'Memes, Contracts, and Systemic Normativity', A42 §16
-
 
 A42 §16, on the owner's U27 ([CLAIM-1251](CLAIM-1251.md)), carries this claim outward:
 "**Freedom can involve effective participation in determining the

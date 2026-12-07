@@ -19,16 +19,9 @@ history:
     (the owner delegated these rulings): the body cites Zollman's
     model as a reading that bears on the claim, and its argument is
     A1's. The claim is unchanged.
-- version: 3
-  date: '2026-11-28'
-  note: >-
-    Dated note of 2026-11-28 from the exchange "Hyper Palatable Foods Explained" (ChatGPT, 2026-11-28), U10–A16. No other change.
 - version: 4
   date: '2026-11-28'
-  note: >-
-    A dated note: A18 §7 of the exchange 'Hyper Palatable Foods
-    Explained' (ChatGPT, 2026-11-28) offers a mechanism for the claim,
-    filed as CLAIM-1556. No other change.
+  note: note
 role: thesis
 warrant: interpretive
 defeated_if: >-

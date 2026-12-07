@@ -33,18 +33,9 @@ history:
     narrowed to what the book holds, went Active. The title is THEORY-1306's
     old title without its attribution; the promote_when is THEORY-1306's,
     inherited verbatim.
-- version: 2
-  date: '2026-11-20'
-  note: >-
-    A dated note: CLAIM-781 grounds on this reading,
-    and CLAIM-770 states its loss of levels in a barrier model. No change of status or title.
 - version: 3
   date: '2026-12-07'
-  note: >-
-    Active in the promotion review of 2026-12-07 (ADR-187; the
-    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
-    652". It is a premise of entries a manuscript's argument works in, and
-    the review found nothing on the record against holding it.
+  note: status
 tags:
 - complex-systems
 - philosophy-of-science

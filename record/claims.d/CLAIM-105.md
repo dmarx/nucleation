@@ -60,9 +60,7 @@ history:
     (CLAIM-896, CASE-328). The claim is unchanged.
 - version: 6
   date: '2026-11-22'
-  note: >-
-    A dated note points to the signalling interval LEAD-072 built
-    (CLAIM-937). The claim is unchanged.
+  note: note
 role: thesis
 warrant: interpretive
 defeated_if: >-

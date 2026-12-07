@@ -5,17 +5,9 @@ formerly:
 - CLAIM-tmptrn75
 version: 3
 history:
-- version: 2
-  date: '2026-11-26'
-  note: >-
-    Dated note of 2026-11-26 from the exchange "Alignment
-    consequences brainstorm" (ChatGPT, 2026-11-26), U6–A11: A11 §6
-    applies the claim to surveillance-based business models and to
-    models of human psychology. The claim is unchanged.
 - version: 3
   date: '2026-11-28'
-  note: >-
-    Dated note of 2026-11-28 from the exchange "Hyper Palatable Foods Explained" (ChatGPT, 2026-11-28), U7–A10, U8–A12. No other change.
+  note: note
 role: thesis
 warrant: interpretive
 defeated_if: >-

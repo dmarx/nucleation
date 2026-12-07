@@ -6,37 +6,9 @@ formerly:
 title: 'How does the record identify exploitation in an organization: what separates it from dependence and from domination, which declared standard supplies the verdict, and who, if anyone, answers for it when the arrangement is not an agent?'
 version: 6
 history:
-- version: 2
-  date: '2026-11-15'
-  note: >-
-    Moves from organizational-normativity to
-    dependence-and-domination, at the split of
-    organizational-normativity (ADR-100, 2026-11-15): the entry
-    is in the part of the line on what wholes and parts owe and claim.
-    It keeps organizational-normativity second, because it refines
-    QUESTION-129, whose first line it is (ADR-085). No other change.
-- version: 3
-  date: '2026-11-16'
-  note: >-
-    A dated note added: Tognazzini and Coates (LIT-2720) read on 2026-11-16, NOTE-1998. No change of status or title.
-- version: 4
-  date: '2026-11-16'
-  note: >-
-    A dated note added: Liedo, van Grunsven and Marin (LIT-2683) read on 2026-11-16, NOTE-2011. No change of status or title.
-- version: 5
-  date: '2026-11-17'
-  note: >-
-    A dated note: A15 §8 of the exchange "Assess Depp Heard Abuse"
-    offers four dimensions as a candidate declared standard for
-    exploitation through moral commitments. No other change.
 - version: 6
   date: '2026-11-24'
-  note: >-
-    A dated note added: A22 §19 of the exchange "Memes, Contracts, and
-    Systemic Normativity" offers three levels separating functional
-    appropriation and asymmetric organization from exploitation, and
-    the filing adds claims that bear on the question. No change of
-    status or title.
+  note: note
 tags:
 - ethics
 - society-and-governance

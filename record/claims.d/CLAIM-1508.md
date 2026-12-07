@@ -18,17 +18,7 @@ version: 2
 history:
 - version: 2
   date: '2026-11-29'
-  note: >-
-    Promoted to Active at the status review's ruling; the owner asked for
-    this audit on 2026-11-29 and assents by merging (ADR-057). The
-    statement's "or without bound when R_X ≥ 1," becomes "or without bound
-    when R_X ≥ 1 and R_X > R_Y,": at R_X = R_Y = 1 both classes grow
-    linearly and the odds tend to u_X/u_Y. The derivation was re-checked
-    step by step: the fixed point u/(1 − R), the limits 1.333, 3 and 5.5,
-    and sixty iterations giving 3.000 at 0.8 and 0.4, against controls (a
-    cohort with no fresh supply growing as (R_X/R_Y)^t; linear growth at R
-    = 1). It has no premises, no objection is filed against it, and nothing
-    on the record meets a defeat condition.
+  note: status
 role: counter
 warrant: demonstrated
 tags:

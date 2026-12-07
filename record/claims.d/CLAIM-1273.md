@@ -12,27 +12,9 @@ statement: >-
   contained it
 version: 4
 history:
-- version: 2
-  date: '2026-11-25'
-  note: >-
-    Gains the line scholarly-publishing (atlas scope 15) under ADR-
-    tmpd3ckn: the entry is in that scope's core fiber in the hyperarticle
-    atlas v0.3 (scratch/atlas/atlas-v0.3.md), and each atlas scope is
-    documented as a line. No other change.
-- version: 3
-  date: '2026-11-25'
-  note: >-
-    Joins the work hyperarticles (ADR-145): Article 3 of A45 in the
-    exchange "Hyper article interpretation" states its proposition without
-    citing it, in §3, §7. No other change.
 - version: 4
   date: '2026-12-02'
-  note: >-
-    Carries record-as-apparatus as well, at ADR-085: it bears on
-    QUESTION-072, whose first line is record-as-apparatus, so it takes
-    part in that line's argument. Applied in the ADR-085 sweep of
-    2026-12-02, which brought the record into line with the rule. No
-    other change.
+  note: metadata
 role: thesis
 warrant: interpretive
 defeated_if: >-

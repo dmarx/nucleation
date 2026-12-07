@@ -23,17 +23,7 @@ history:
     tests and outputs are under scratch/studies/lead-076/.
 - version: 2
   date: '2026-11-24'
-  note: >-
-    Promoted to Active at the owner's word of 2026-11-24 ("promote the
-    ten", under the dialectic regime; ADR-057, status-review README
-    section 2): a CASE goes Active when it is demonstrated, and its run
-    has been checked by a session other than its filer's. Rerun on
-    2026-11-24 from a copy of scratch/studies/lead-076/: the 24 tests
-    pass, and with the .jsonl results deleted run_sentry.py and
-    analyze.py regenerate every file in results/, summary.md included,
-    byte for byte (the note of that date). A53 of the exchange 'Memes,
-    Contracts, and Systemic Normativity' missed it; the promotion table
-    of that date added it to the ten.
+  note: status
 standing: documented
 kind: executed-study
 tags:

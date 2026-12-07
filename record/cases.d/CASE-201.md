@@ -16,11 +16,7 @@ kind: construction
 history:
 - version: 2
   date: '2026-12-02'
-  note: >-
-    At the line-hygiene pilot of 2026-12-02 (ADR-162): carries
-    realizability as well, as proposed in the black-sheep section of the
-    readiness executive summary, rechecked and checked against ADR-085.
-    No other change.
+  note: metadata
 tags:
 - operations-research
 - mathematics

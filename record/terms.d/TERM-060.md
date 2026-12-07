@@ -10,13 +10,6 @@ statement: >-
   and its governance
 version: 4
 history:
-- version: 2
-  date: '2026-10-21'
-  note: >-
-    Note of 2026-10-21 added, from the exchange of 2026-10-20 on effective
-    description, agency and legibility: A13 and A14 proposed an "admissible
-    transformation class" in the invariance sense, which is not this term's
-    admissible transformations. The definition is unchanged.
 - version: 3
   date: '2026-11-12'
   note: >-
@@ -26,10 +19,7 @@ history:
     application of draws_on (ADR-095). No other change.
 - version: 4
   date: '2026-11-17'
-  note: >-
-    A dated note: the exchange "Assess Depp Heard Abuse" repeatedly
-    presents this term as the record's definition of a demand. No
-    other change.
+  note: note
 tags:
 - self-governance
 - agency

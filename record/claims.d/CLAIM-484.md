@@ -27,15 +27,7 @@ history:
     other change.
 - version: 4
   date: '2026-12-07'
-  note: >-
-    Active in the promotion review of 2026-12-07 (ADR-187; the
-    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
-    652". A manuscript's argument works it in, so its wording is adopted,
-    and the review found nothing on the record against holding it. The
-    review's note: Its only hold is a missing episode with the claimed
-    precedence, the granted authority and the marks of conflict each
-    recorded (notes of 2026-10-29 and 2026-11-06). Its premise CLAIM-283
-    is Active. Needs a LEAD: find or run such an episode.
+  note: status
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -104,15 +96,6 @@ would settle it is an episode, documented with how the actors evaluated
 the situation, where the claim, the grant and the marks of conflict are
 each recorded.
 
-## Note of 2026-10-29: what holds it back
-
-The identification needs an episode in which the precedence a motive
-claims, the authority it is granted and the marks of conflict
-(interruption, oscillation, a costly override) are each recorded, so that
-gap and conflict can be seen to vary together. The record holds none.
-[CASE-151](../cases.d/CASE-151.md) and [CASE-127](../cases.d/CASE-127.md) separate access from authority, and their notes say
-they do not show that a motive claimed precedence.
-
 ## Note of 2026-10-31: the marks of conflict read as disindividuation
 
 Bencherki, Brummans and Vézy ([LIT-1902](../literature.d/LIT-1902.md), read in [NOTE-1484](../notes.d/NOTE-1484.md)) reread
@@ -152,7 +135,6 @@ status, title or warrant changes.
 
 ## Note of 2026-11-01: mental effort as a collision of claim and grant, proposed
 
-
 Metzinger's chapter on mental action ([LIT-1945](../literature.d/LIT-1945.md), p. 10, read in
 [NOTE-1496](../notes.d/NOTE-1496.md)) gives the nearest thing in the record to the episode this
 claim's note of 2026-10-29 asks for, at the scale of attention, as a
@@ -176,7 +158,3 @@ attention is granted it with no mark. Same structure, not shown same
 mechanism. Neither meets the need.
 
 No status, title or warrant changes.
-
-## Note of 2026-11-06: what holds it back
-
-The MSF transcript ([NOTE-1484](../notes.d/NOTE-1484.md), 2026-10-31) records the marks of conflict but not the claim and the grant apart from them, and Metzinger's "collision" ([NOTE-1496](../notes.d/NOTE-1496.md), 2026-11-01) defines the three apart but only as a speculation with no study. The episode the note of 2026-10-29 asks for, with claimed precedence, granted authority and the marks each recorded, is still not in the record.

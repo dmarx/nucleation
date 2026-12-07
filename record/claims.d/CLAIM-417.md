@@ -14,12 +14,6 @@ statement: >-
   owner, none of them the perspective itself
 version: 8
 history:
-- version: 2
-  date: '2026-10-22'
-  note: >-
-    Note of 2026-10-22 added after Swidler, Wacquant, Sewell and Abbott
-    were read: two sources cited together disagree, and the defeater
-    about established accounts is live. The claim is unchanged.
 - version: 3
   date: '2026-10-29'
   note: >-
@@ -28,13 +22,6 @@ history:
     left the choice open read: Whether TERM-072 should take this as a
     note or as further senses is the owner's decision, and its note of
     2026-10-22 (later) sets out the choice. The claim is unchanged.
-- version: 4
-  date: '2026-10-29'
-  note: >-
-    Note of 2026-10-29 added: Pettigrew 1998 and Pettigrew and Tropp
-    2008 read; deprovincialization is the nearest contact process, its
-    evidence is thin, and the 2008 meta-analysis leaves it untested.
-    The claim is unchanged.
 - version: 5
   date: '2026-11-11'
   note: >-
@@ -53,19 +40,9 @@ history:
     The text was: "becomes a perspective's dispositional repertoire and
     the resources coupled to it (habitus, in the sociology the exchange
     leaned on: LIT-1377, LIT-1367)". The claim stays Proposed.
-- version: 7
-  date: '2026-11-24'
-  note: >-
-    Joins the work governance-of-becoming under ADR-104's rule, as
-    stated or used in A49 Article 1 §4, Article 14 §8 (ADR-147). No
-    change of title or status.
 - version: 8
   date: '2026-12-02'
-  note: >-
-    At the line hygiene of 2026-12-02 (ADR-162, after the pilot of
-    #918): carries organization-of-perspective as well, as proposed in
-    the black-sheep sections of the line summaries, rechecked and
-    checked against ADR-085. No other change.
+  note: metadata
 role: thesis
 warrant: interpretive
 defeated_if: >-

@@ -13,11 +13,7 @@ version: 2
 history:
 - version: 2
   date: '2026-11-26'
-  note: >-
-    Dated note of 2026-11-26 from the exchange "Alignment
-    consequences brainstorm" (ChatGPT, 2026-11-26), U5–A8 and A11: A
-    reads the case as specification gaming; it now illustrates two
-    claims filed from that exchange. The case is unchanged.
+  note: note
 standing: documented
 kind: specimen
 tags:

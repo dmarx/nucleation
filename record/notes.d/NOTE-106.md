@@ -22,10 +22,7 @@ history:
     disagreed.
 - version: 3
   date: '2026-10-27'
-  note: >-
-    A dated note added: ACDC, the paper's example of circuit
-    discovery, was registered and read on 2026-10-26. The reading is
-    unchanged.
+  note: note
 date: '2026-09-26'
 summary: >-
   Current attempts to explain transformer language models' competence fall

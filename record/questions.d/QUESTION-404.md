@@ -8,10 +8,7 @@ version: 2
 history:
 - version: 2
   date: '2026-11-21'
-  note: >-
-    A dated note: First Contact read as a failure of information repaired by
-    a channel to the informed party (CLAIM-788, CLAIM-787). No
-    change of status or title.
+  note: note
 tags:
 - control-theory
 - complex-systems

@@ -19,19 +19,9 @@ history:
     coalition of processes have before it is a higher-level agent and not
     a convenient aggregate, and can it have the first without the
     others?'
-- version: 3
-  date: '2026-10-21'
-  note: >-
-    Note of 2026-10-21 added, from the exchange of 2026-10-20 on effective
-    description, agency and legibility: the owner's leave-one-out
-    (QUESTION-252) asks this question's which-come-apart
-    systematically, and A8–A9 restated the ladder with a fifth, normative
-    step; the first step's failure is now shown twice (THEORY-820,
-    CLAIM-409). The question is unchanged.
 - version: 4
   date: '2026-11-22'
-  note: >-
-    A dated note: the LEAD-176 readings of 2026-11-22 (see the note). No other change.
+  note: note
 tags:
 - individuation
 - agency

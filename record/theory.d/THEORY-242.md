@@ -10,12 +10,6 @@ statement: >-
   that shows it the network's direct distortion of what members see is small
 version: 5
 history:
-- version: 2
-  date: '2026-10-22'
-  note: >-
-    Note of 2026-10-22 added after Lerman et al. were read: the title's
-    confinement of the small direct distortion to its model matters. The
-    theory is unchanged.
 - version: 3
   date: '2026-10-30'
   note: >-

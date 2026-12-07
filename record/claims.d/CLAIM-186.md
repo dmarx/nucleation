@@ -57,20 +57,9 @@ history:
     evidence that drift tracks turns per anchor either, so none is
     made to corroborate it. The body keeps the citations. The
     claim and its status are unchanged.
-- version: 6
-  date: '2026-11-20'
-  note: >-
-    A dated note: CLAIM-777 models arrival against anchoring as a
-    queue, and CLAIM-782 locates the rival. No change of status or
-    title.
 - version: 7
   date: '2026-12-07'
-  note: >-
-    Active in the promotion review of 2026-12-07 (ADR-187; the
-    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
-    652". A manuscript's argument works it in, or it is a premise of
-    entries that are, and the review found nothing on the record against
-    holding it. It answers QUESTION-037, set Answered in the same change.
+  note: status
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -195,22 +184,6 @@ settles. Two consequences for this claim:
   candidate for damping.
 
 The bearing is the assistant's reading. Neither paper is about arguments.
-
-## Note of 2026-10-30: what holds it back
-
-The test its own text names has not been run. No stretch of exchanges in
-the record has its turns per filed entry ([CASE-183](../cases.d/CASE-183.md)'s measure) set against
-the drift the workbench records for it, and there is no slow or
-differently anchored exchange to compare with the translation exchange.
-[ARG-028](../arguments.d/ARG-028.md), which would carry the measures to this claim, is Proposed.
-
-## Note of 2026-11-18: what holds it back
-
-Rechecked after [CASE-183](../cases.d/CASE-183.md)'s revision of 2026-11-07: inbound references per
-code are now counted, turns per filed entry still are not. The test this
-claim's text names, turns per filed entry set against the drift the
-workbench records for each stretch, has not been run, there is still no slow
-or differently anchored exchange to compare, and [ARG-028](../arguments.d/ARG-028.md) is still Proposed.
 
 ## Note of 2026-11-20: arrival against anchoring as a queue
 

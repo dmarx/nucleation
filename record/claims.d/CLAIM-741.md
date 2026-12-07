@@ -21,17 +21,7 @@ history:
     part in its argument: bears_on QUESTION-486. No other change.
 - version: 3
   date: '2026-12-07'
-  note: >-
-    Active in the promotion review of 2026-12-07 (ADR-187; the
-    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
-    652". A manuscript's argument works it in, so its wording is adopted,
-    and the review found nothing on the record against holding it. The
-    review's note: The second-session recheck has been done (LEAD-252
-    rerun, 2026-11-25). The remaining objection, the outcome-only reading
-    of rights of refusal, is untested and not filed, so nothing on the
-    record argues it. Its ground CASE-283 is Proposed. Needs a LEAD, or a
-    filed counter that is then answered: the outcome-only reading of
-    rights of refusal.
+  note: status
 role: thesis
 warrant: demonstrated
 defeated_if: >-
@@ -248,34 +238,6 @@ defeat of standing is invisible to an evaluation of endpoints, not why it
 is a wrong. (The review's Part A, §1.3, numbers the two separations in
 the order of this claim's title; the body numbers them as here, and Part
 B follows the body.) No change of status. The wording is the assistant's
-(Claude, in this session); adopting it is the owner's call.
-
-## Note of 2026-11-25: what holds it back
-
-A note for the targeted promotion review (write-manuscript step 6a), from
-the same draft.
-
-- **No premise.** It rests on no claim. Its only ground is [CASE-283](../cases.d/CASE-283.md)
-  (Proposed, construction, stipulated), whose "Checked" section is its
-  filer's.
-- **No objection.** No claim objects to it and no ARG concludes or
-  undercuts it; the record has not tested it dialectically.
-- **Checked only by its filer.** No history note, case or fact-check
-  records a second session rechecking the two constructions, as the
-  promotions delegated on 2026-11-24 for independently recomputed
-  demonstrated claims require.
-- **Its defeater is open, and narrow.** It asks for a history-only
-  representation that separates the two patient arrangements on the
-  consenting history, which the construction rules out, or an argument
-  that such rights protect only outcomes. No such argument is on the
-  record.
-
-What would clear it: a recheck of [CASE-283](../cases.d/CASE-283.md) by another session, and an
-objection filed and answered (the outcome-only reading of rights of
-refusal is the natural one). Several entries use it ([CLAIM-725](CLAIM-725.md),
-[CLAIM-735](CLAIM-735.md), [CLAIM-908](CLAIM-908.md), [CLAIM-571](CLAIM-571.md)'s note, [CLAIM-1251](CLAIM-1251.md)), so its use is
-evidence of reliance, not of truth. A candidate for promotion, not a
-promotion: that is the owner's call. The wording is the assistant's
 (Claude, in this session); adopting it is the owner's call.
 
 ## Note of 2026-11-25: rerun of the constructions, and what still holds it back

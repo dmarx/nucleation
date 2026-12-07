@@ -38,10 +38,7 @@ history:
     text is unchanged.
 - version: 5
   date: '2026-11-20'
-  note: >-
-    A dated note: CLAIM-777 shows the second-occurrence rule caps
-    drift per idea, and CLAIM-776 names the ideas it may miss. No
-    change of status or title.
+  note: note
 role: thesis
 warrant: interpretive
 defeated_if: >-

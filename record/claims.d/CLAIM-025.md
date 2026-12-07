@@ -9,22 +9,6 @@ statement: >-
   capacity to transform that organization can persist or fail separately
 version: 8
 history:
-- version: 2
-  date: '2026-10-21'
-  note: >-
-    Note of 2026-10-21 added, from the exchange of 2026-10-20 on effective
-    description, agency and legibility: A24–A27 re-derived this claim's
-    three tiers and THEORY-145's single- against double-loop learning
-    without citing either; A27 adds an epistemic form of the third tier, and
-    A24 a different source of insulation, social position. Pohlhaus and Dotson, sought the same day, are Unavailable. The claim is
-    unchanged.
-- version: 3
-  date: '2026-10-27'
-  note: >-
-    Promoted at the owner's ruling of 2026-10-27 on the status review
-    (ADR-057). CASE-111 and CASE-112, constructions already cited in
-    the body, now ground it. THEORY-145 is cited and no longer grounds
-    it. ARG-007, Active, rested on it.
 - version: 4
   date: '2026-11-04'
   note: >-
@@ -41,13 +25,6 @@ history:
     the readings "the capacity to transform comes from outside, a robot,
     rig or supervisor". Carries realizability, QUESTION-388's first line,
     after its own (ADR-085). No other change.
-- version: 6
-  date: '2026-11-17'
-  note: >-
-    A dated note: A85 §8 of the exchange "Assess Depp Heard Abuse"
-    reads the capacity to transform the governing organization through
-    the Virginia Declaration of Rights' right to reform government,
-    and asks who may hold it. No other change.
 - version: 7
   date: '2026-11-23'
   note: >-
@@ -58,10 +35,7 @@ history:
     §15.3. No other change.
 - version: 8
   date: '2026-11-24'
-  note: >-
-    Joins the work governance-of-becoming under ADR-104's rule, as
-    stated or used in A49 Article 10 abstract; Article 13 §10 (ADR-
-    tmpenzcn). No change of title or status.
+  note: metadata
 role: thesis
 warrant: interpretive
 defeated_if: >-

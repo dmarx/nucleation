@@ -23,22 +23,9 @@ defeated_if: >-
   are more stable than exposure-made clusters of the same number and
   size, so that fit and stability would after all rank them correctly.
 history:
-- version: 2
-  date: '2026-12-02'
-  note: >-
-    Carries distributed-agency as well, at ADR-085: it bears on
-    QUESTION-276, whose first line is distributed-agency, so it takes
-    part in that line's argument. Applied in the ADR-085 sweep of
-    2026-12-02, which brought the record into line with the rule. No
-    other change.
 - version: 3
   date: '2026-12-07'
-  note: >-
-    Active at the owner's word ("open the follow-up PR as recommended"),
-    in the follow-up to the promotion review of 2026-12-07 (ADR-187;
-    the curation entry of 2026-12-07 08:56, section 10): the review found
-    nothing against holding it, and the premises that held it are now in
-    force.
+  note: status
 tags:
 - network-science
 - philosophy-of-science

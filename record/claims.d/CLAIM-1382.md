@@ -24,14 +24,6 @@ defeated_if: >-
   signal from what it signals (CLAIM-1373); or that heavy users'
   measured need satisfaction does not rise.
 history:
-- version: 2
-  date: '2026-12-02'
-  note: >-
-    Carries pragmatic-transport as well, at ADR-085: it bears on
-    QUESTION-548, whose first line is pragmatic-transport, so it takes
-    part in that line's argument. Applied in the ADR-085 sweep of
-    2026-12-02, which brought the record into line with the rule. No
-    other change.
 - version: 3
   date: '2026-12-02'
   note: >-

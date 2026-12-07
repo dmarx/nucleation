@@ -6,24 +6,9 @@ formerly:
 title: 'When does spectral differentiation among learned features correspond to stabilizing coexistence among the processes that implement them, and what besides the feature geometry decides it?'
 version: 4
 history:
-- version: 2
-  date: '2026-10-29'
-  note: >-
-    Note of 2026-10-29 added, from the readings of Mehta et al. and
-    Chizat and Bach. The question is unchanged.
-- version: 3
-  date: '2026-11-22'
-  note: >-
-    Note of 2026-11-22 added: LEAD-049's Theorem B (CLAIM-885)
-    bounds each specialist's recovery rate below by its abundance times
-    its niche vector's squared distance from the span of the others, and
-    so by abundance times λ_min(A). The question is unchanged.
 - version: 4
   date: '2026-11-22'
-  note: >-
-    Note of 2026-11-22 added: in LEAD-016's run (CASE-341) a
-    rare specialist's recovery followed its residual direction among
-    learned operator vectors. The question is unchanged.
+  note: note
 tags:
 - representation-learning
 - ecology

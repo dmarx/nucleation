@@ -6,14 +6,6 @@ formerly:
 title: 'When influence decides access to learning opportunities, does the resulting feedback make a marginalized specialist lose its competence, so that it cannot recover influence even when its former niche becomes relevant again?'
 version: 4
 history:
-- version: 2
-  date: '2026-10-26'
-  note: >-
-    A dated note added: T24 of the exchange "Experimental Infrastructure
-    Review" brought this question's split into a single transformer,
-    where backpropagation couples a component's training signal to its
-    downstream influence by construction (checked). The question is
-    unchanged.
 - version: 3
   date: '2026-11-04'
   note: >-
@@ -22,11 +14,7 @@ history:
     content is unchanged.
 - version: 4
   date: '2026-11-22'
-  note: >-
-    Note of 2026-11-22 added: the experiment run in a reduced form
-    (CASE-341, CLAIM-919); the decisive result did not
-    appear, and pre-emption, not lost competence, kept the specialist
-    out. The question is unchanged.
+  note: note
 tags:
 - self-governance
 - complex-systems

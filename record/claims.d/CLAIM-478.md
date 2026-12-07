@@ -25,18 +25,6 @@ history:
     whether it reduces to a separation by time scale is open." Carries
     realizability, QUESTION-391's first line, after its own (ADR-085). No
     other change.
-- version: 3
-  date: '2026-11-19'
-  note: >-
-    Joins the work cost-structure-of-possibility (ADR-106), the
-    owner's manuscript from the exchange "Topological protection
-    explained": A43 §2.2 states its proposition, and §1 and §13
-    restate it. No other change.
-- version: 4
-  date: '2026-11-20'
-  note: >-
-    A dated note: CLAIM-780 and CLAIM-781 give the
-    structure scale separation makes a shape, a tree. No change of status or title.
 - version: 5
   date: '2026-11-20'
   note: >-
@@ -52,20 +40,9 @@ history:
     section says what the new wording changes. The claim is in the work
     cost-structure-of-possibility, whose §2.2 states the old wording; the
     manuscript is the owner's to revise. Version 4's title: "Scale separation helps make structure and not only marks it: where some degrees of freedom settle fast relative to others, the relation they settle into is a constraint on the system over the window between the two time scales, so what is a realization at one scale works as a constraint at another; and organization can make new separations in turn, as when modes slow near an instability and become order parameters, so time-scale hierarchies and constraints can produce one another".
-- version: 6
-  date: '2026-11-23'
-  note: >-
-    Joins the work governance-of-possibility (ADR-144), the owner's
-    manuscript from the exchange "Explain First Contact RL": A48 §3.1
-    states its proposition, that fast settling makes a slow constraint. No
-    other change.
 - version: 7
   date: '2026-12-07'
-  note: >-
-    Promoted to Active at the owner's word of 2026-12-07 ("claim-478
-    should probably be adopted"), under ADR-179: the owner's claim,
-    Proposed only by the old provisional default; its premises CLAIM-331
-    (Active) and CLAIM-477 (promoted with it) are in force.
+  note: status
 role: thesis
 warrant: interpretive
 defeated_if: >-

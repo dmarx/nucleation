@@ -16,23 +16,6 @@ statement: >-
   relations among members, not withdrawal alone
 version: 4
 history:
-- version: 2
-  date: '2026-11-29'
-  note: >-
-    Promoted to Active at the status review's ruling; the owner asked for
-    this audit on 2026-11-29 and assents by merging (ADR-057). The
-    threshold was re-derived and rerun. A dated note is added: with the
-    symmetric gain a+k held fixed, the coupled model and uncoupled members
-    with a learned individual gain give identical trajectories, so
-    withdrawal alone separates nothing. The claim is unchanged.
-- version: 3
-  date: '2026-12-02'
-  note: >-
-    Carries distributed-agency as well, at ADR-085: it bears on
-    QUESTION-063, whose first line is distributed-agency, so it takes
-    part in that line's argument. Applied in the ADR-085 sweep of
-    2026-12-02, which brought the record into line with the rule. No
-    other change.
 - version: 4
   date: '2026-12-02'
   note: >-

@@ -14,11 +14,7 @@ version: 2
 history:
 - version: 2
   date: '2026-11-06'
-  note: >-
-    Promoted at the status review's ruling (the owner delegated these
-    rulings; ADR-057): a construction (ADR-042) whose three designs,
-    uniform-scaling table and escapable-trap yields were re-run by a
-    second checker with python3 -I. Standing fictional is kept.
+  note: status
 standing: fictional
 kind: construction
 tags:

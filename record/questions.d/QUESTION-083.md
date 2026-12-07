@@ -12,41 +12,15 @@ history:
     Narrowed under ADR-049 at the fourth status review. Its first part
     is QUESTION-295, Answered by CLAIM-277. This question keeps
     niches and mutual regulation.
-- version: 3
-  date: '2026-10-29'
-  note: >-
-    Note of 2026-10-29 added, from the readings of Cooper and West,
-    Power et al., Bunin, Hofbauer and Schreiber, Marsland et al.,
-    Blumenthal et al., Letten et al. and Li et al. The question is
-    unchanged.
-- version: 4
-  date: '2026-10-29'
-  note: >-
-    Note of 2026-10-29 added: Serván and Allesina read
-    (NOTE-1422), no order-of-arrival entrenchment in the
-    positive definite potential case; Ito and Kaneko read
-    (NOTE-1414), influence without mutual regulation; Chesson
-    1990 Unfetched and 1994 Unavailable. The question is unchanged.
 - version: 5
   date: '2026-11-04'
   note: >-
     Vocabulary only, under ADR-070: "endorse" in TERM-053's sense now
     reads conferral (TERM-103) or grant (TERM-101). The
     content is unchanged.
-- version: 6
-  date: '2026-11-22'
-  note: >-
-    Note of 2026-11-22 added: LEAD-016's reduced run of CASE-117
-    (CASE-341, CLAIM-918, CLAIM-919). The question is
-    unchanged.
 - version: 7
   date: '2026-11-22'
-  note: >-
-    Note of 2026-11-22 added: Chesson (2011), the stand-in for Chesson
-    1990, read (NOTE-2380, THEORY-2287); the two-component
-    criterion in the potential case (CLAIM-1181); two readings of
-    whether the recommendation of 2026-10-18 is met. The question is
-    unchanged.
+  note: note
 tags:
 - self-governance
 - complex-systems

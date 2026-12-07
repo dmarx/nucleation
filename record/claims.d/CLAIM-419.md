@@ -27,42 +27,9 @@ history:
     has been treated as a defect of the grammar and answered by
     amending it, so a move the grammar cannot hold is not only forced
     or lost; whether every such move is caught is not shown
-- version: 3
-  date: '2026-11-07'
-  note: >-
-    Line nucleating-argument replaced by record-as-apparatus, at the split of that
-    line (ADR-082). No other change.
-- version: 4
-  date: '2026-11-20'
-  note: >-
-    Note of 2026-11-20: the decision census (CASE-300) counts the
-    amendments across all 114 decisions, beyond the five this claim cites.
-    No change to the claim.
-- version: 5
-  date: '2026-11-25'
-  note: >-
-    Joins the work luria-beyond-software (ADR-145): Article 2 of A45
-    in the exchange "Hyper article interpretation" states its proposition
-    or uses it as a step, in §4. No other change.
-- version: 6
-  date: '2026-11-25'
-  note: >-
-    Joins the work atlas (ADR-149): the hyperarticle atlas v0.3
-    states its proposition or uses it as a step, in scope 03. No other
-    change.
-- version: 7
-  date: '2026-11-26'
-  note: >-
-    Dated note of 2026-11-26 from the exchange "Alignment
-    consequences brainstorm" (ChatGPT, 2026-11-26), U7–A13 and
-    U8–A15: A13 reads the claim as an alignment problem and checks
-    two of the record's grammar changes; A15 makes it a platform
-    requirement. The claim is unchanged.
 - version: 8
   date: '2026-11-26'
-  note: >-
-    A dated note: the exchange 'Alignment consequences brainstorm' (ChatGPT,
-    2026-11-26), A25 §3 (see the note). No other change.
+  note: note
 role: counter
 warrant: empirical
 tags:

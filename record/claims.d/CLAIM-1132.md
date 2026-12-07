@@ -19,20 +19,9 @@ defeated_if: >-
   or that, once its perspectives are plural, pathways from local
   intelligibility to authority add nothing to its capacity to adapt.
 history:
-- version: 2
-  date: '2026-12-02'
-  note: >-
-    At the line-hygiene pilot of 2026-12-02 (ADR-162): carries
-    governing-possibility as well, as proposed in the black-sheep
-    section of the realizability executive summary, rechecked and
-    checked against ADR-085. No other change.
 - version: 3
   date: '2026-12-07'
-  note: >-
-    Active in the promotion review of 2026-12-07 (ADR-187; the
-    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
-    652". A manuscript's argument works it in, so its wording is adopted,
-    and the review found nothing on the record against holding it.
+  note: status
 tags:
 - society-and-governance
 - self-governance

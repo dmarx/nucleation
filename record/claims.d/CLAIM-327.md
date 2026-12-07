@@ -19,11 +19,7 @@ history:
     content is unchanged.
 - version: 3
   date: '2026-11-23'
-  note: >-
-    Joins the work governance-of-possibility (ADR-144), the owner's
-    manuscript from the exchange "Explain First Contact RL": A48 §3.2
-    states its criterion, a slow variable constitutive when members read
-    and regenerate it. No other change.
+  note: metadata
 role: thesis
 warrant: interpretive
 defeated_if: >-

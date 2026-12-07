@@ -32,19 +32,6 @@ history:
     hold a share θ, and decays as e^(−dt) once the supply stops, as
     DNA origami that self-heals from a strand pool and origami that
     replicates from supplied monomers both show'
-- version: 3
-  date: '2026-11-10'
-  note: >-
-    Carries distributed-agency as well, at the sweep of ADR-085's
-    rule (2026-11-10): the entry takes part in that line's argument,
-    through the first line of an entry it names: distributed-agency,
-    since it bears on QUESTION-090. No other change.
-- version: 4
-  date: '2026-11-10'
-  note: >-
-    Moves from readiness to transient-support, at the split of
-    readiness (ADR-087, 2026-11-10): the entry is in that
-    part's account. No other change.
 - version: 5
   date: '2026-11-11'
   note: >-

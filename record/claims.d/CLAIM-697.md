@@ -32,11 +32,7 @@ history:
     (f), re-run. The title is unchanged.
 - version: 3
   date: '2026-12-07'
-  note: >-
-    Active in the promotion review of 2026-12-07 (ADR-187; the
-    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
-    652". A manuscript's argument works it in, so its wording is adopted,
-    and the review found nothing on the record against holding it.
+  note: status
 role: thesis
 warrant: demonstrated
 defeated_if: >-
@@ -156,13 +152,6 @@ No status change.
 
 ## Note of 2026-11-19: Brown and colleagues, read
 A parallel ([NOTE-2160](../notes.d/NOTE-2160.md)): few-shot elicitation of a frozen model fits this resource-conditional disposition, with the number of demonstrations and the context window as operating budget.
-
-## Note of 2026-11-20: what holds it back
-
-It uses [TERM-118](../terms.d/TERM-118.md), which is not adopted: [ARG-069](../arguments.d/ARG-069.md) still leaves the forking
-disposition's bearer open, and [ARG-059](../arguments.d/ARG-059.md) still calls [CLAIM-619](CLAIM-619.md) a fink against
-the term's finking row. Its own demonstration is re-derived and its sense
-is now named, so once [TERM-118](../terms.d/TERM-118.md) is adopted nothing else holds it.
 
 ## Note of 2026-11-22: coverage after forgetting, in a toy
 <!-- inactive-ok-file: CASE-371 — new; the run of LEAD-043 -->

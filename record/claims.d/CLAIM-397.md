@@ -14,13 +14,7 @@ version: 2
 history:
 - version: 2
   date: '2026-10-21'
-  note: >-
-    Note of 2026-10-21 added, from the exchange of 2026-10-20 on effective
-    description, agency and legibility: A5 restated this claim's "What it
-    does not say" as its Proposition A without noticing it; the widening
-    from memory measures to any functional of Y's law is shown by one
-    explicit pair, CLAIM-389's Y against an autonomous AR(1). The claim is
-    unchanged.
+  note: note
 role: thesis
 warrant: demonstrated
 defeated_if: >-

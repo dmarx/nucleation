@@ -15,11 +15,7 @@ version: 2
 history:
 - version: 2
   date: '2026-11-23'
-  note: >-
-    Promoted to Active at the status review's ruling (the owner delegated
-    these rulings; ADR-057): its ground THEORY-2289 went Active at
-    this review; nothing objects to it; it concedes the reported criminal
-    outcome. Its concession is written into CLAIM-1005.
+  note: status
 role: counter
 warrant: interpretive
 tags:

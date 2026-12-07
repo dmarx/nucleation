@@ -21,9 +21,7 @@ history:
     owner's word on duplicates.
 - version: 3
   date: '2026-11-24'
-  note: >-
-    Leaves the work governance-of-becoming: superseded, its proposition is
-    held in the work by CLAIM-1270.
+  note: metadata
 role: thesis
 warrant: interpretive
 defeated_if: >-

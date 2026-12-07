@@ -57,12 +57,7 @@ history:
     since what it named is now conceded. The title is unchanged.
 - version: 4
   date: '2026-11-11'
-  note: >-
-    Moves from will-organization to organizational-normativity, at
-    the split of will-organization (ADR-089, 2026-11-11): the
-    entry is in the account of normative judgment about
-    organizations. No relation supplies will-organization to it
-    (ADR-085). No other change.
+  note: metadata
 role: thesis
 warrant: interpretive
 defeated_if: >-

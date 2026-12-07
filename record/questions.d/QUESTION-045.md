@@ -13,18 +13,9 @@ history:
     evidence would show that the maintaining link keeps a disorder in
     place is QUESTION-292, Answered by THEORY-053. This question
     keeps whether any disorder is such a lock-in, and the experiment.
-- version: 3
-  date: '2026-10-29'
-  note: >-
-    Note of 2026-10-29 added: the RefraMED trial read
-    (NOTE-1358); it reports no mediation analysis. The question
-    is unchanged.
 - version: 4
   date: '2026-10-29'
-  note: >-
-    Note of 2026-10-29 added: the RefraMED monograph read
-    (NOTE-1421); mediators analysed and not identified, and
-    overcontrol not measured. The question is unchanged.
+  note: note
 tags:
 - psychopathology-and-treatment
 - complex-systems

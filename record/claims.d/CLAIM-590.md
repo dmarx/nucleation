@@ -22,19 +22,6 @@ history:
     and for the additive case, an attribution, and the max case and its
     quantale check are the filer's and CLAIM-563's, as CLAIM-563 ruled on
     2026-11-06. No status change.
-- version: 3
-  date: '2026-11-06'
-  note: >-
-    Promoted at the twenty-seventh status review (ADR-057), at the status
-    review's ruling (the owner delegated these rulings). Its note of
-    2026-11-06 waited on "CASE-206 held, or the two-mode structure
-    re-derived here"; CASE-206 now derives that the two folding modes are
-    the whole configuration space and is Active at the same review, so the
-    space is two arcs crossing at the flat state, contractible, as the
-    claim takes it. Its premises, CLAIM-571, CLAIM-563, CASE-206,
-    THEORY-032 and TERM-114, are Active, no objection is filed, and the
-    bound on the distance between enriched profiles was re-checked.
-    Nothing in the record meets its defeated_if.
 - version: 4
   date: '2026-11-06'
   note: >-
@@ -48,12 +35,7 @@ history:
     status change.
 - version: 5
   date: '2026-11-10'
-  note: >-
-    Carries pragmatic-transport as well, at the sweep of ADR-085's
-    rule (2026-11-10): the entry takes part in that line's argument,
-    through the first line of an entry it names:
-    pragmatic-transport, since it bears on QUESTION-031. No other
-    change.
+  note: metadata
 role: thesis
 warrant: demonstrated
 defeated_if: >-
@@ -236,10 +218,6 @@ one hub and four paths, as contractibility requires.
 ## Note of 2026-11-05: A's fourth paste, and the assistant's contributions
 
 [CLAIM-581](CLAIM-581.md) states this claim's max-enriched hom as an ultrametric when moves are reversible, so the sublevel groupoids here nest into one merge tree as the budget grows; the additive base gives no such tree, as A's U/L/R toy ([CASE-199](../cases.d/CASE-199.md)) shows. No status changes.
-
-## Note of 2026-11-06: what holds it back
-
-It takes the vertex's configuration space, two folding modes meeting only at the flat state, and the folded states' coordinates from [CASE-206](../cases.d/CASE-206.md), which is Proposed and rests on Foschi, Hull and Ku's equations as read in part in [NOTE-1606](../notes.d/NOTE-1606.md). The filer's check samples those branches but does not derive them; [CASE-206](../cases.d/CASE-206.md) held, or the two-mode structure re-derived here, is what is missing.
 
 ## Note of 2026-11-06: Claude, read
 

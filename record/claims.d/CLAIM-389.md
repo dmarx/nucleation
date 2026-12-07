@@ -14,13 +14,7 @@ version: 2
 history:
 - version: 2
   date: '2026-10-21'
-  note: >-
-    Note of 2026-10-21 added, from the exchange of 2026-10-20 on effective
-    description, agency and legibility: A2–A5 made this counterexample the
-    centre of a proposed paper and A3 misread it as satisfying every
-    condition but independence; the same law as an autonomous AR(1) (see
-    CLAIM-397), and the VAR(p ≥ 2) remark under "What it does not say"
-    checked on an AR(2). The claim is unchanged.
+  note: note
 role: thesis
 warrant: demonstrated
 defeated_if: >-

@@ -10,18 +10,6 @@ statement: >-
   sufficient state for updating on evidence about what it depended on
 version: 8
 history:
-- version: 2
-  date: '2026-10-21'
-  note: >-
-    Note of 2026-10-21 added, from the exchange of 2026-10-20 on effective
-    description, agency and legibility: A2 and A5 read this claim as a case
-    for provenance, which its own "What it does not say" rules out. The
-    claim is unchanged.
-- version: 3
-  date: '2026-11-07'
-  note: >-
-    Line nucleating-argument replaced by records-of-inquiry, at the split of that
-    line (ADR-082). No other change.
 - version: 4
   date: '2026-11-11'
   note: >-
@@ -46,17 +34,9 @@ history:
     Joins the work conditions-of-correction (ADR-145): Article 1 of
     A45 in the exchange "Hyper article interpretation" states its
     proposition or uses it as a step, in §3. No other change.
-- version: 7
-  date: '2026-11-25'
-  note: >-
-    Joins the work atlas (ADR-149): the hyperarticle atlas v0.3
-    states its proposition or uses it as a step, in scope 02. No other
-    change.
 - version: 8
   date: '2026-11-26'
-  note: >-
-    A dated note: the exchange 'Alignment consequences brainstorm' (ChatGPT,
-    2026-11-26), A29 §§10–11 (see the note). No other change.
+  note: note
 role: thesis
 warrant: demonstrated
 defeated_if: >-

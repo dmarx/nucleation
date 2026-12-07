@@ -24,25 +24,9 @@ history:
     Carries authenticity after its own line(s) under ADR-085, which it
     takes part in: bears_on QUESTION-068 (authenticity). Found at the
     line audit of 2026-11-18. No other change.
-- version: 4
-  date: '2026-11-18'
-  note: >-
-    A dated note added: the SRE chapter on postmortem culture
-    (LIT-2784) read, corroborates. No change of status or title.
-- version: 5
-  date: '2026-12-02'
-  note: >-
-    At the line hygiene of 2026-12-02 (ADR-162, after the pilot of
-    #918): carries rightful-power as well, as proposed in the black-
-    sheep sections of the line summaries, rechecked and checked against
-    ADR-085. No other change.
 - version: 6
   date: '2026-12-07'
-  note: >-
-    Active in the promotion review of 2026-12-07 (ADR-187; the
-    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
-    652". A manuscript's argument works it in, so its wording is adopted,
-    and the review found nothing on the record against holding it.
+  note: status
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -238,7 +222,3 @@ No status changes.
 Lunney and Lueder 2016, the SRE chapter "Postmortem Culture", read ([THEORY-2000](../theory.d/THEORY-2000.md), corroborates). An organization's codified practice keeps correction, "effective preventive actions", while withholding blame: a postmortem "must focus on identifying the contributing causes of the incident without indicting any individual or team", and "Writing a postmortem is not punishment". The ground it gives is disclosure, not the agent's innocence: under blame "people will not bring issues to light for fear of punishment". That is a practice in which the grounds of correction are explicitly not the grounds of blame. It corroborates the claim as a practice that exists; it is not evidence that correction so grounded works.
 
 No status changes.
-
-## Note of 2026-11-18: what holds it back
-
-It is stated in [TERM-127](../terms.d/TERM-127.md), which is not adopted (the term's note of 2026-11-18). The claim itself names its senses, culpability for blame and the remedial sense for accountability, so it waits only on the term. No objection is filed.

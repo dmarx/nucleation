@@ -31,38 +31,9 @@ history:
     it; those readings bound it. defeated_if and summary restated to
     match. Zuboff 2022 (THEORY-1842) corroborates it as a worked
     case. Still Proposed.
-- version: 3
-  date: '2026-11-13'
-  note: >-
-    Tagged philosophy-of-technology (ADR-098), after its topics, since
-    technology is a major part of the subject but not the whole. No tag
-    dropped; no other change.
-- version: 4
-  date: '2026-11-15'
-  note: >-
-    Moves from organizational-normativity to
-    dependence-and-domination, at the split of
-    organizational-normativity (ADR-100, 2026-11-15): the entry
-    is in the part of the line on what wholes and parts owe and claim.
-    No relation supplies organizational-normativity to it (ADR-085).
-    No other change.
-- version: 5
-  date: '2026-11-16'
-  note: >-
-    A dated note added: Stark and Hester (LIT-2712) read on 2026-11-16, NOTE-1999. No change of status or title.
-- version: 6
-  date: '2026-11-24'
-  note: >-
-    Joins the work governance-of-becoming under ADR-104's rule, as
-    stated or used in A49 Article 9 abstract (ADR-147). No change
-    of title or status.
 - version: 7
   date: '2026-12-07'
-  note: >-
-    Active in the promotion review of 2026-12-07 (ADR-187; the
-    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
-    652". A manuscript's argument works it in, so its wording is adopted,
-    and the review found nothing on the record against holding it.
+  note: status
 role: thesis
 warrant: interpretive
 defeated_if: >-

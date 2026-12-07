@@ -25,8 +25,7 @@ history:
     which corroborates the claim.
 - version: 3
   date: '2026-11-22'
-  note: >-
-    A dated note added: Frischmann and Benesch (LIT-3136) registered and read on 2026-11-22 for LEAD-152, NOTE-2359. No change of status or title.
+  note: note
 role: thesis
 warrant: interpretive
 defeated_if: >-

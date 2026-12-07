@@ -19,11 +19,6 @@ history:
     of what its grammar held. The title says such losses become
     visible only against a record, not that all do, so it is
     unchanged.
-- version: 3
-  date: '2026-11-07'
-  note: >-
-    Line nucleating-argument replaced by records-of-inquiry, at the split of that
-    line (ADR-082). No other change.
 - version: 4
   date: '2026-11-08'
   note: >-
@@ -41,31 +36,9 @@ history:
     straight from an exchange "drops commitments and changes its
     thesis without saying so", which bears on what a selection must
     preserve. No other change.
-- version: 6
-  date: '2026-11-25'
-  note: >-
-    Gains the line scholarly-publishing (atlas scope 15) under ADR-
-    tmpd3ckn: the entry is in that scope's core fiber in the hyperarticle
-    atlas v0.3 (scratch/atlas/atlas-v0.3.md), and each atlas scope is
-    documented as a line. No other change.
-- version: 7
-  date: '2026-11-25'
-  note: >-
-    Joins the work luria-beyond-software (ADR-145): Article 2 of A45
-    in the exchange "Hyper article interpretation" states its proposition
-    or uses it as a step, in §6. No other change.
-- version: 8
-  date: '2026-11-25'
-  note: >-
-    Joins the work hyperarticles (ADR-145): Article 3 of A45 in the
-    exchange "Hyper article interpretation" states its proposition or uses
-    it as a step, in §2. No other change.
 - version: 9
   date: '2026-11-25'
-  note: >-
-    Joins the work atlas (ADR-149): the hyperarticle atlas v0.3
-    states its proposition or uses it as a step, in scope 15, section V.
-    No other change.
+  note: metadata
 role: thesis
 warrant: interpretive
 defeated_if: >-

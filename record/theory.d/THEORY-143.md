@@ -21,14 +21,6 @@ statement: >-
   plentiful, sparsity only slows learning
 version: 3
 history:
-- version: 2
-  date: '2026-10-21'
-  note: >-
-    Note of 2026-10-21 added, from the reading of Weatherall, O'Connor
-    and Bruner (NOTE-1038): the effect concerns the community's own
-    learning; with an outside audience and a propagandist, or a biased
-    agent among the scientists, sparse communication can hurt. The account
-    is unchanged.
 - version: 3
   date: '2026-10-29'
   note: >-

@@ -14,10 +14,7 @@ version: 2
 history:
 - version: 2
   date: '2026-11-22'
-  note: >-
-    A dated note records LEAD-182's search of 2026-11-22 (nothing meets the
-    defeat condition) and what "at adequate power, with its signalling
-    accounted for" costs (CASE-328). The claim is unchanged.
+  note: note
 role: thesis
 warrant: empirical
 defeated_if: >-

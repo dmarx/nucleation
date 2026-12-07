@@ -36,11 +36,7 @@ history:
     title's disjunction states. The title is unchanged.
 - version: 4
   date: '2026-11-10'
-  note: >-
-    Carries distributed-agency as well, at the sweep of ADR-085's
-    rule (2026-11-10): the entry takes part in that line's argument,
-    through the first line of an entry it names: distributed-agency,
-    since it bears on QUESTION-033. No other change.
+  note: metadata
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -129,13 +125,6 @@ two of its four fronts. The expected value of control is top-down and
 Ainslie's interests are aggregate or emergent, and will-organization is a
 claim about what governs how the profile changes. Planning theory and
 institutional theory are not placed.
-
-## Note of 2026-10-28: what holds it back
-
-Kept Proposed by the sixth status review. No comparison of the drive
-profiles [THEORY-067](../theory.d/THEORY-067.md), [THEORY-070](../theory.d/THEORY-070.md) and [CLAIM-027](CLAIM-027.md) predict for an agent resisting
-temptation is in the record, and [THEORY-067](../theory.d/THEORY-067.md)'s placement (aggregate or
-emergent) is undecided: "The précis does not say which".
 
 ## Note of 2026-10-28: grounded in what the account proposes
 

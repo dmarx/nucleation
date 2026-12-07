@@ -20,10 +20,7 @@ history:
     check of what the hypothesis states (LIT-267, THEORY-698).
 - version: 2
   date: '2026-11-23'
-  note: >-
-    Promoted to Active at the status review's ruling (the owner delegated
-    these rulings; ADR-057): counterexample checked; premise CLAIM-
-    tmpfza2h promoted in the same change, ground THEORY-698 Active.
+  note: status
 role: thesis
 warrant: demonstrated
 defeated_if: >-

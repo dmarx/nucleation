@@ -12,26 +12,9 @@ statement: >-
   standard declared with the judgment
 version: 3
 history:
-- version: 2
-  date: '2026-11-15'
-  note: >-
-    Moves from organizational-normativity to
-    dependence-and-domination, at the split of
-    organizational-normativity (ADR-100, 2026-11-15): the entry
-    is in the part of the line on what wholes and parts owe and claim.
-    No relation supplies organizational-normativity to it (ADR-085).
-    No other change.
 - version: 3
   date: '2026-11-17'
-  note: >-
-    A dated note: A39 §6 of the exchange "Assess Depp Heard Abuse"
-    proposes control over the timing of irreversibility as one of the
-    terms whose unanswerable control is domination, and A71 §10
-    separates first-order contestability from the answerability the
-    term requires. No other change. A dated note: A81 §4 of the
-    exchange "Assess Depp Heard Abuse" restricts the term to the
-    conditions of effective contestation and proposes a counterfactual
-    test for the capacity it names. No other change.
+  note: note
 tags:
 - ethics
 - society-and-governance

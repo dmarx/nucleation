@@ -19,21 +19,9 @@ history:
     Active: an independent checker, who did not write it, reproduced every
     computation in it with its own code (2026-11-24). The owner left the
     promotion of verified entries to the assistant's discretion.
-- version: 3
-  date: '2026-11-26'
-  note: >-
-    Dated note from the exchange "Alignment consequences brainstorm"
-    (ChatGPT, 2026-11-26), A21 §5: a two-variable model of interest
-    without this claim's bistable window, and a variant that has it. No
-    change of status or statement.
 - version: 4
   date: '2026-12-02'
-  note: >-
-    Carries distributed-agency as well, at ADR-085: it bears on
-    QUESTION-539, whose first line is distributed-agency, so it takes
-    part in that line's argument. Applied in the ADR-085 sweep of
-    2026-12-02, which brought the record into line with the rule. No
-    other change.
+  note: metadata
 role: thesis
 warrant: demonstrated
 defeated_if: >-

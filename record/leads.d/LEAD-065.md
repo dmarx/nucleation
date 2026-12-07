@@ -6,20 +6,9 @@ formerly:
 title: 'Remove core units from Ito and Kaneko''s core-periphery system and see whether the periphery refills the core'
 version: 3
 history:
-- version: 2
-  date: '2026-11-22'
-  note: >-
-    Note of 2026-11-22 added: the removal study was run (CASE-313,
-    CLAIM-875). Status and stage are unchanged; marking the lead
-    Done is the owner's call.
 - version: 3
   date: '2026-12-05'
-  note: >-
-    Flagged in the sweep of the Open leads of 2026-12-05
-    (ADR-171): untried, since the record's reading finds no one
-    has done this study: "the paper measures no recovery when rare,
-    no perturbation and no removal of a core unit" (NOTE-1414); only
-    the source paper checked. No other change.
+  note: metadata
 stage: idea
 delegation: agent
 urgency: high

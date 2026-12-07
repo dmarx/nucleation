@@ -8,11 +8,7 @@ version: 2
 history:
 - version: 2
   date: '2026-11-28'
-  note: >-
-    A dated note: A22 §§11-12 of the exchange 'Hyper Palatable Foods
-    Explained' (ChatGPT, 2026-11-28) develops the metric-fixation
-    analogy and offers three candidate answers, the second of which it
-    prefers. The question stays Open. No other change.
+  note: note
 tags:
 - emotion-and-affect
 - motivation

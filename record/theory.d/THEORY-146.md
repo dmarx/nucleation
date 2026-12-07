@@ -27,12 +27,7 @@ history:
     than the title claims and moves to QUESTION-315. The old title: Industry can bias a scientific community toward a worse treatment without corrupting any individual, by selectively funding researchers whose methods already favour its product, provided researchers differ in method and both influence and the training of newcomers follow productivity; an independent funder counteracts this only if it discounts industry-funded work, and one that funds on productivity alone makes it worse. The old promote_when: Evidence from real research fields rather than models. Studies that trace methods through funding and training lineages, showing that researchers' methods were the same before and after industry funding, that funded researchers trained more of the next generation, and that a field's share of industry-favourable methods grew by that route. Also comparisons of funders whose merit assessments do or do not count industry-funded work. The account is in trouble if industry-favourable consensus in such fields arises mainly through funded individuals changing their methods or results. More simulations of the same model family, and further case histories read through the model, cannot settle it.
 - version: 3
   date: '2026-11-28'
-  note: >-
-    A dated note: A18 of the exchange 'Hyper Palatable Foods
-    Explained' (ChatGPT, 2026-11-28) generalizes the model from
-    funding to the affective consequences of speaking (CLAIM-
-    tmpcf3pz); the note records the condition the generalization
-    inherits. No other change.
+  note: note
 tags:
 - philosophy-of-science
 - epistemology

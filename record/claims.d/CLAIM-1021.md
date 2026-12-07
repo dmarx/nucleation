@@ -22,21 +22,7 @@ history:
     to CLAIM-1202's.
 - version: 2
   date: '2026-11-25'
-  note: >-
-    Promoted to Active under the owner's delegation of 2026-11-24
-    ("handle the fixes for the twelve ... use your best judgement"),
-    as the status pass of 2026-11-24 and the reruns of 2026-11-25
-    applied it to independently recomputed demonstrated claims and
-    executed studies, in the recomputation pass of 2026-11-25
-    (LEAD-252). Rerun by a session other than the filer's from
-    copies of scratch/studies/lead-015/ and lead-090/: e1, e2, e3 and
-    e5 are byte for byte the stored results and e4 differs only in
-    timings; the 14 tests pass; every figure in the claim matches.
-    ADR-057: its premise CLAIM-1000 and its ground CASE-401 are
-    Active; no objection targets it; nothing meets its defeated_if. It
-    is filed as the alternative reading to CLAIM-1202, Active since
-    2026-11-24; both are true of their models, and which reading
-    CLAIM-404's "resources" means stays the owner's call.
+  note: status
 role: thesis
 warrant: demonstrated
 defeated_if: >-

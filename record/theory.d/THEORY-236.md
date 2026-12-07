@@ -10,19 +10,6 @@ statement: >-
   the number of examples
 version: 3
 history:
-- version: 2
-  date: '2026-10-19'
-  note: >-
-    Promoted from Proposed to Active at the owner's direction, carrying out
-    the promotion audit's decision (record/promotion-audit/decisions/THEORY-236.yaml,
-    batch 006, ADR-047). The promote_when's second option is met. The App. A
-    proof of Theorem 1 was checked line by line for the review, with its
-    companions (the SVD argument and Proposition 1), and a written version
-    for column-centred representations is filed as CLAIM-378. That
-    version is the record's own and more general: an invariant index
-    depends only on the column space. The precision paragraph and the
-    column-space bullet now cite it. The promote_when is removed. The claim
-    is unchanged.
 - version: 3
   date: '2026-11-11'
   note: >-

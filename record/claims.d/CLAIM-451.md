@@ -180,7 +180,6 @@ consistently prevails, and a cycle need not involve opposed valences at
 all. [CLAIM-440](CLAIM-440.md)'s reading of ambivalence as "no ordering prevails" should be
 narrowed accordingly ([CLAIM-440](CLAIM-440.md)'s note of 2026-10-23).
 
-
 The action-based model of dissonance is [LIT-1474](../literature.d/LIT-1474.md), unread.
 
 ## What it does not say
@@ -215,18 +214,6 @@ From the evaluation and learning-in-games readings filed the same day.
   account of how the others learn joins accommodation, entrenchment and
   periodic coordination. Mixing, as the value between populations orders
   hull-nested populations, is a related route ([THEORY-944](../theory.d/THEORY-944.md)).
-
-## Note of 2026-10-30: what holds it back
-
-Its own note of 2026-10-24 is unanswered. Sato and Crutchfield's fixed
-learning rules ([THEORY-936](../theory.d/THEORY-936.md)) give switching of control with no switching of
-regime, so the governance-instability diagnostic, "does control keep
-switching", fires on a fixed rule too, and the claim does not yet say how
-to tell the two apart, which is the second half of its defeated_if. It also
-does not say whether its cycles lie within strongly connected components or
-between them ([NOTE-1156](../notes.d/NOTE-1156.md)), and its title says observed coherence cannot tell
-the three reliefs apart where the body says that holds for accommodation
-and entrenchment only.
 
 ## Note of 2026-11-22: nonintegrability degree computed in the agenda model ([LEAD-123](../leads.d/LEAD-123.md))
 

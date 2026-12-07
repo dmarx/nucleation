@@ -167,10 +167,6 @@ the pair shows.
   Γ ⊆ Inv(F) ⟺ F ⊆ Pol(Γ); neither proof names it a Galois connection, a
   naming the field's and not these papers'.
 
-## Note of 2026-11-06: what holds it back
-
-The pair rests on Gopalan et al.'s classification of positive 1-in-3 SAT and positive NAE-3SAT ([THEORY-1407](../theory.d/THEORY-1407.md)) and on Schwerdtfeger's correction leaving them on their sides ([THEORY-1413](../theory.d/THEORY-1413.md)), and both readings are skimmed: the PSPACE-hardness for NAE-3SAT (§3.2–3.3 of Gopalan et al.) and Schwerdtfeger's own proofs were not checked. A full reading of either, or a checked re-derivation of NAE-3SAT's hardness, is what is missing.
-
 ## Note of 2026-11-06: Claude, read
 
 The PSPACE-hardness for positive NAE-3SAT (Gopalan et al. §§3.2–3.3) and Schwerdtfeger's §3 are read in full ([NOTE-1584](../notes.d/NOTE-1584.md), [NOTE-1613](../notes.d/NOTE-1613.md)), so the hold-back of the note above is met. The filer's Post-lattice step was rechecked: neither relation is closed under conjunction, disjunction, majority or minority, and of the 64 idempotent ternary operations only the three projections preserve either relation (scratch/formal/gopalan_schwerdtfeger_checks.py).

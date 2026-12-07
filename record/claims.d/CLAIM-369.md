@@ -27,20 +27,9 @@ history:
     the asymmetric case already says; it now cites THEORY-1162, the
     reading of their paper. Reported by the synthesis review of
     2026-11-11 (seventh round). No other change.
-- version: 4
-  date: '2026-11-22'
-  note: >-
-    Note of 2026-11-22 added: LEAD-049 extends the claim's potential to
-    niche traits that adapt within a box up the selection gradient
-    (CLAIM-885), and bounds invasion fitness at the -i community by
-    n*_i/(A^-1)_ii. The claim is unchanged.
 - version: 5
   date: '2026-11-22'
-  note: >-
-    Note of 2026-11-22 added: MacArthur's consumer-resource model, read
-    through Chesson (2011), is an instance of the claim's class, and
-    Chesson's overlap and fitness are the cosine and normed marginal
-    value of its niche vectors (CLAIM-1181). The claim is unchanged.
+  note: note
 role: thesis
 warrant: demonstrated
 defeated_if: >-

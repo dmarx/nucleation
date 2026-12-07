@@ -8,11 +8,7 @@ version: 2
 history:
 - version: 2
   date: '2026-11-01'
-  note: >-
-    Note of 2026-11-01 added, from the reading of Metzinger 2024
-    (LIT-1943): the contraction principle, on which phenomenality
-    belongs to states and system consciousness is a
-    self-representation. The question is unchanged.
+  note: note
 tags:
 - consciousness
 - mereology

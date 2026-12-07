@@ -12,50 +12,9 @@ statement: >-
   have refused
 version: 7
 history:
-- version: 2
-  date: '2026-11-15'
-  note: >-
-    Moves from organizational-normativity to
-    dependence-and-domination, at the split of
-    organizational-normativity (ADR-100, 2026-11-15): the entry
-    is in the part of the line on what wholes and parts owe and claim.
-    No relation supplies organizational-normativity to it (ADR-085).
-    No other change.
-- version: 3
-  date: '2026-11-17'
-  note: >-
-    A dated note: A53 §2 of the exchange "Assess Depp Heard Abuse"
-    relays the hold-up problem, a route by which the dependent's own
-    relationship-specific investment produces the dependence; A49's
-    provenance table wrongly pairs the claim with Seamster and
-    Charron-Chénier. No other change.
-- version: 4
-  date: '2026-11-18'
-  note: >-
-    Joins the work capability-restraint-relational-freedom
-    (ADR-104), the owner's manuscript from the exchange "Assess
-    Depp Heard Abuse": A49 §6 and §8 use its proposition as a step. No
-    other change.
-- version: 5
-  date: '2026-11-24'
-  note: >-
-    A dated note added: A22 §§7 and 9 of the exchange "Memes, Contracts,
-    and Systemic Normativity" cite the claim for the first of two
-    directions of dependency exploitation and relay hold-up with a
-    bargaining model; Klein, Crawford and Alchian (1978) registered as
-    LIT-3228. No change of status or title.
-- version: 6
-  date: '2026-11-24'
-  note: >-
-    Joins the work governance-of-becoming under ADR-104's rule, as
-    stated or used in A49 Article 9 abstract, §2 (ADR-147). No
-    change of title or status.
 - version: 7
   date: '2026-11-25'
-  note: >-
-    Joins the work atlas (ADR-149): the hyperarticle atlas v0.3
-    states its proposition or uses it as a step, in scope 12. No other
-    change.
+  note: metadata
 role: thesis
 warrant: interpretive
 defeated_if: >-

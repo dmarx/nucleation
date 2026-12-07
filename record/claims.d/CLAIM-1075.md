@@ -13,23 +13,9 @@ statement: >-
   expose an unaddressed objection or an inadequate premise
 version: 3
 history:
-- version: 2
-  date: '2026-11-23'
-  note: >-
-    Promoted by the status review (ADR-057), at the status review's ruling
-    (the owner delegated these rulings): it has no premise; TERM-061,
-    which it uses, is Active; no live objection; nothing meets its
-    defeated_if, since the body's own gap paragraph limits how far the two
-    kinds of interruption can be sorted in advance without showing that
-    they cannot be. Its complements CLAIM-710 and CLAIM-711 stay Proposed
-    and are not premises.
 - version: 3
   date: '2026-11-28'
-  note: >-
-    A dated note: A20 §3 and A22 §8 of the exchange 'Hyper Palatable
-    Foods Explained' (ChatGPT, 2026-11-28) apply the claim to the
-    affective selection of interruptions and to addiction (CLAIM-
-    tmpj8qhk, CLAIM-1562). No other change.
+  note: note
 role: thesis
 warrant: interpretive
 defeated_if: >-

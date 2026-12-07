@@ -41,18 +41,9 @@ history:
     uses the askable set ('Askable without answerable'), so each claim
     stated in it uses one of its sets, which is its settle condition. The
     definition is unchanged.
-- version: 4
-  date: '2026-11-07'
-  note: >-
-    Line nucleating-argument replaced by record-as-apparatus, at the split of that
-    line (ADR-082). No other change.
 - version: 5
   date: '2026-11-25'
-  note: >-
-    Gains the line learning-and-inquiry (atlas scope 01) under ADR-
-    tmpd3ckn: the entry is in that scope's core fiber in the hyperarticle
-    atlas v0.3 (scratch/atlas/atlas-v0.3.md), and each atlas scope is
-    documented as a line. No other change.
+  note: metadata
 tags:
 - epistemology
 - cognition
@@ -115,13 +106,6 @@ movement. [CLAIM-474](../claims.d/CLAIM-474.md) lists "askable without answerabl
 What would settle it: adoption once the claims stated in it use
 one of its sets each; rejection if [TERM-065](TERM-065.md) extended to generated query
 families serves, an extension [TERM-065](TERM-065.md)'s note of 2026-10-27 declined.
-
-## Note of 2026-10-29: what holds it back
-
-[CLAIM-475](../claims.d/CLAIM-475.md), the claim stated in this term, uses two of its sets: its title and
-defeater (a) the askable, its §7 ("questions that can meaningfully be
-investigated") and defeater (b) ("formulate and pursue") the investigable.
-Adoption once [CLAIM-475](../claims.d/CLAIM-475.md) says which set its defeater (b) tests.
 
 ## Note of 2026-11-07: the frontier and legibility, from the second share of "Individuation, Possibility, and Disposition"
 

@@ -36,22 +36,9 @@ history:
     longer carries realizability (ADR-085); it keeps
     distributed-agency, through QUESTION-085 and QUESTION-281. No
     other change.
-- version: 4
-  date: '2026-11-15'
-  note: >-
-    A dated note from the exchange "Explain String Theory" (2026-11-15):
-    the topological row's identity column read as the kind, not the
-    token (CLAIM-694), and three new readings that corroborate the
-    routes (THEORY-1869, THEORY-1868). No status change.
 - version: 5
   date: '2026-11-15'
-  note: >-
-    Note of 2026-11-15 added: Zhang et al. (2019) realize the topological
-    route in a buckled mechanical metamaterial, whose domain walls persist
-    only while a standing compression keeps the states degenerate. The
-    table's "How it ends" for the topological row should allow the lifting
-    of that constraint. A qualification of the sorting, not of the three
-    routes. No status change.
+  note: note
 role: thesis
 warrant: interpretive
 defeated_if: >-

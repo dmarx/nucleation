@@ -27,11 +27,7 @@ history:
     part in its argument: bears_on QUESTION-478. No other change.
 - version: 4
   date: '2026-11-18'
-  note: >-
-    Joins the work capability-restraint-relational-freedom
-    (ADR-104), the owner's manuscript from the exchange "Assess
-    Depp Heard Abuse": A49 §10 and A57 §8 state its proposition. No
-    other change.
+  note: metadata
 role: thesis
 warrant: interpretive
 defeated_if: >-

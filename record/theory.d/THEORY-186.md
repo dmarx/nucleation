@@ -49,9 +49,7 @@ history:
     supports edge here is removed. The claim and status are unchanged.
 - version: 5
   date: '2026-11-20'
-  note: >-
-    A dated note: CLAIM-774 shows the staged order
-    depends on the update rule. No change of status or title.
+  note: note
 tags:
 - representation-learning
 - learning-theory

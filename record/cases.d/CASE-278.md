@@ -14,8 +14,7 @@ version: 2
 history:
 - version: 2
   date: '2026-11-16'
-  note: >-
-    A dated note added: Cuéllar (LIT-2706) read on 2026-11-16, NOTE-2029. No change of status or title.
+  note: note
 standing: documented
 kind: specimen
 tags:

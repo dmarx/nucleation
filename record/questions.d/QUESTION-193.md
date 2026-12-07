@@ -8,11 +8,7 @@ version: 2
 history:
 - version: 2
   date: '2026-10-26'
-  note: >-
-    A dated note added: a theory of invariant learning dynamics in
-    transformers, read on 2026-10-26, gives a trained-network setting in
-    which the second limb could be run, with the coordinates on which
-    onsets would be measured. The question is unchanged.
+  note: note
 tags:
 - learning-theory
 date: '2026-10-19'

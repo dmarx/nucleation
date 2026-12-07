@@ -13,29 +13,6 @@ statement: >-
   logarithmic terms
 version: 4
 history:
-- version: 2
-  date: '2026-10-14'
-  note: >-
-    Promoted from Proposed to Active at the owner's direction. The
-    promotion condition asked for a second source proving two things, and
-    named LIT-239 as one that could. LIT-239 was read in full in NOTE-787,
-    a reading separate from NOTE-790, which filed this account. Clause by
-    clause: (1) The correspondence across finite sets, computable
-    distributions and total recursive functions, with its error terms, is
-    LIT-239's Appendix B. NOTE-787 read Propositions B.1–B.2 step by step,
-    and they give equivalence to finite sets within O(log n) for computable
-    mass functions (cost −log P(x)) and for total recursive functions (cost
-    l_x(p), the same cost as LIT-229's). The restriction to
-    K(P) ≤ n + O(log n) costs no more than O(log n) (Remark B.3). This is
-    the precision the account claims. (2) The existence of strings whose
-    sophistication is near their length is LIT-239 §V-E and §VI-D, as read
-    in NOTE-787. For complexity n − √n ± O(log n), some strings have
-    deficiency about √n relative to every set of complexity below
-    n − O(log n), so they have no sufficient statistic below that
-    complexity. Corollary IV.9, whose constructive proof NOTE-787 read,
-    realises every admissible shape. These results are stated for finite
-    sets. Carrying them to total recursive functions through Proposition
-    B.2, at O(log n), is the record's own step. LIT-239 added as a source.
 - version: 3
   date: '2026-10-14'
   note: >-

@@ -41,10 +41,7 @@ history:
     condition.
 - version: 4
   date: '2026-11-11'
-  note: >-
-    A dated note says that the notes of 2026-10-13 and 2026-10-29 name
-    CLAIM-004 as a premise, which version 3 dropped from rests_on, and
-    gives the premises now. No other change.
+  note: note
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -206,12 +203,6 @@ no correspondence can be validated independently. An argument can, for
 instance a proof that every validation procedure takes a fidelity judgement
 as an input. So the programme's studies test only the first disjunct, and
 only argument can defeat this claim on the circularity horn named above.
-
-## Note of 2026-10-29: what holds it back
-
-Its premise [CLAIM-004](CLAIM-004.md) is Proposed. The first disjunct needs pragmatic data
-with a correspondence validated independently, which no study has collected,
-and [QUESTION-005](../questions.d/QUESTION-005.md), which the second disjunct turns on, is Open.
 
 ## Note of 2026-11-11: its premises now
 

@@ -12,33 +12,9 @@ statement: >-
   from the other
 version: 3
 history:
-- version: 2
-  date: '2026-11-18'
-  note: >-
-    Promoted at the status review's ruling (the owner delegated these
-    rulings; ADR-057): a construction whose facts are its definition
-    (ADR-042), re-derived step by step at the review. r(0) = r(1) = 0.7;
-    q(1 − q) is at most 1/4, reached only at q = 1/2, so r peaks at 1.3
-    there; every continuous path in [0, 1] from 0 to 1 passes 1/2 by the
-    intermediate value theorem, and the straight path reaches no more, so
-    the threshold is 1.3; r ≤ 1.0 is q(1 − q) ≤ 1/8, with roots
-    (1 ± √½)/2, about 0.146447 and 0.853553, and between them r > 1.0,
-    so the feasible set at 1.0 is two intervals, one holding each end;
-    for any budget from 0.7 up to but not including 1.3 the same holds
-    with the roots moving toward 1/2, and at 1.3 the set is all of [0, 1]; the slack is 0.6. Re-run
-    independently with python3 -I (grid maximum 1.3 at q = 0.5; one gap
-    in the feasible set at 1.0 on 100,001 points). This resolves the
-    credence inversion of CLAIM-571, Active and grounded in this case.
-    ADR-096, under which the case was filed, stays Proposed; the case's
-    status is credence in the construction, not in that decision.
-    Standing fictional is kept. The text is unchanged.
 - version: 3
   date: '2026-11-25'
-  note: >-
-    Gains the line governing-possibility (atlas scope 14) under ADR-
-    tmpd3ckn: the entry is in that scope's core fiber in the hyperarticle
-    atlas v0.3 (scratch/atlas/atlas-v0.3.md), and each atlas scope is
-    documented as a line. No other change.
+  note: metadata
 standing: fictional
 kind: construction
 tags:

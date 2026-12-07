@@ -25,12 +25,7 @@ history:
     the note.
 - version: 3
   date: '2026-11-15'
-  note: >-
-    Note of 2026-11-15 added: none of the seven erasure readings of
-    2026-11-15 attempts perfect erasure; linear erasure leaves nonlinear
-    information, probe-guided removal costs more than the minimum, and
-    behavioural erasure leaves the representation untouched. The cap is
-    untouched. No status change.
+  note: note
 tags:
 - information-theory
 - representation-learning

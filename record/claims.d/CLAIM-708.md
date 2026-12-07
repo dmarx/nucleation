@@ -14,54 +14,6 @@ statement: >-
   whether or not they comply
 version: 17
 history:
-- version: 2
-  date: '2026-11-16'
-  note: >-
-    A dated note added: Gaboriaud et al. (LIT-2677) read on 2026-11-16, NOTE-2013. No change of status or title.
-- version: 3
-  date: '2026-11-16'
-  note: >-
-    A dated note added: Mazinani and O'Connor (LIT-2717) read on 2026-11-16, NOTE-2000. No change of status or title.
-- version: 4
-  date: '2026-11-16'
-  note: >-
-    A dated note added: Santoni de Sio and van den Hoven (LIT-2705) read on 2026-11-16, NOTE-2024. No change of status or title.
-- version: 5
-  date: '2026-11-16'
-  note: >-
-    A dated note added: Tognazzini and Coates (LIT-2720) read on 2026-11-16, NOTE-1998. No change of status or title.
-- version: 6
-  date: '2026-11-16'
-  note: >-
-    A dated note added: Smith (LIT-2658) read on 2026-11-16, NOTE-2008. No change of status or title.
-- version: 7
-  date: '2026-11-16'
-  note: >-
-    A dated note added: Anderson (LIT-2673) read on 2026-11-16, NOTE-2014. No change of status or title.
-- version: 8
-  date: '2026-11-16'
-  note: >-
-    A dated note added: Nagel (LIT-2662) read on 2026-11-16, NOTE-2015. No change of status or title.
-- version: 9
-  date: '2026-11-16'
-  note: >-
-    A dated note added: Bell (LIT-2700) read on 2026-11-16, NOTE-2006. No change of status or title.
-- version: 10
-  date: '2026-11-16'
-  note: >-
-    A dated note added: Tessman (LIT-2702) read on 2026-11-16, NOTE-2002. No change of status or title.
-- version: 11
-  date: '2026-11-16'
-  note: >-
-    A dated note added: Tronto (LIT-2711) read on 2026-11-16, NOTE-2010. No change of status or title.
-- version: 12
-  date: '2026-11-16'
-  note: >-
-    A dated note added: Elish (LIT-2665) read on 2026-11-16, NOTE-2019. No change of status or title.
-- version: 13
-  date: '2026-11-16'
-  note: >-
-    A dated note added: the National Transportation Safety Board (LIT-2664) read on 2026-11-16, NOTE-2034. No change of status or title.
 - version: 14
   date: '2026-11-16'
   note: >-
@@ -96,11 +48,7 @@ history:
     continuation filing's duplicate entry.
 - version: 17
   date: '2026-11-18'
-  note: >-
-    Joins the work capability-restraint-relational-freedom
-    (ADR-104), the owner's manuscript from the exchange "Assess
-    Depp Heard Abuse": A49 §11.1 and A59 state its proposition. No other
-    change.
+  note: metadata
 role: thesis
 warrant: interpretive
 defeated_if: >-

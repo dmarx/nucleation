@@ -28,9 +28,7 @@ history:
     one.
 - version: 2
   date: '2026-11-20'
-  note: >-
-    A dated note: CLAIM-774 gives the
-    spectral-steepest-descent counterpart of this reading's arrival times. No change of status or title.
+  note: note
 tags:
 - representation-learning
 - learning-theory

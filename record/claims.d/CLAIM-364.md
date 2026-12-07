@@ -11,13 +11,6 @@ statement: >-
   history
 version: 8
 history:
-- version: 2
-  date: '2026-10-22'
-  note: >-
-    Note of 2026-10-22 added, from U18 of the exchange "Graph Learning
-    Applications": the cases the owner asked for on quiet subordinates.
-    Most restate this claim's tests; two are filed as CASE-129 and
-    CASE-128. The claim is unchanged.
 - version: 3
   date: '2026-10-28'
   note: >-
@@ -37,33 +30,9 @@ history:
     THEORY-1110's pattern: the claim uses the first half, that a
     present-structure condition is met by installed structure, and cites
     THEORY-040's second half only as open. The claim is unchanged.
-- version: 5
-  date: '2026-11-17'
-  note: >-
-    A dated note: A23 §1 of the exchange "Assess Depp Heard Abuse"
-    gives an institutional instance of matched outcomes that part only
-    under intervention. No other change.
-- version: 6
-  date: '2026-11-24'
-  note: >-
-    Joins the work governance-of-becoming under ADR-104's rule, as
-    stated or used in A49 Article 1 §5, Article 4 §6, method (ADR-
-    tmpenzcn). No change of title or status.
-- version: 7
-  date: '2026-11-28'
-  note: >-
-    A dated note: A20 §§1-2 of the exchange 'Hyper Palatable Foods
-    Explained' (ChatGPT, 2026-11-28) gives the counter a mechanism by
-    which silencing is learned and self-maintaining. No other change.
 - version: 8
   date: '2026-12-07'
-  note: >-
-    Active at the owner's word ("open the follow-up PR as recommended"),
-    in the follow-up to the promotion review of 2026-12-07 (ADR-187;
-    the curation entry of 2026-12-07 08:56, section 10). A counter the
-    record holds, an unanswered undercut of ARG-030 that CLAIM-1270 and
-    CLAIM-1248 rely on; the comparison is carried by LEAD-332. The premise
-    check found nothing else on the record against holding it.
+  note: status
 role: counter
 warrant: interpretive
 defeated_if: >-
@@ -214,16 +183,6 @@ behaviour and cost and part only under intervention or in their history,
 with the defeat condition it already had. It undercuts the argument and no
 longer objects to [CLAIM-362](CLAIM-362.md), which it never said fails.
 
-## Note of 2026-10-30: what holds it back
-
-The title's "part only" is a universal its ground, [THEORY-1118](../theory.d/THEORY-1118.md), does not
-carry: the manipulation argument shows only that installed structure can
-meet a present-structure condition, and the body's tests are A45's list,
-not a proof that no other mark exists. A narrowing to "can coordinate" and
-"need not part except" was drafted in the nineteenth status review, but
-promoting it would reject [ARG-030](../arguments.d/ARG-030.md) on the authenticity line, set aside on
-2026-10-05, whose reopening is the owner's call.
-
 ## Note of 2026-11-04: imposed against negotiated tolerances, from "Organizational Nucleation and SLT"
 
 **A10 §5's case.** A10 §5, after the owner's U10, proposed a case that is this objection with tolerances made explicit:
@@ -238,10 +197,6 @@ promoting it would reject [ARG-030](../arguments.d/ARG-030.md) on the authentici
 **What A10 adds.** Only the object that differs: *who sets the tolerances* and whether they can be reopened. That ties this objection to [CLAIM-534](CLAIM-534.md)'s allocation part and to the note of 2026-11-03 on [CLAIM-545](CLAIM-545.md). A10's own measures were "whether the requirement becomes legible, whether it can influence decisions, whether a fitting revision is attempted, who bears its cost, and whether the system can restore coordination afterward."
 
 The case is not filed separately. No status changes.
-
-## Note of 2026-11-06: what holds it back
-
-Rechecked after [CLAIM-534](CLAIM-534.md) went Active and [CLAIM-545](CLAIM-545.md)'s grounds were corrected (2026-11-06). Neither bears on what holds it. Promoting the drafted narrowing would still reject [ARG-030](../arguments.d/ARG-030.md) on the authenticity line, whose reopening is the owner's call (note of 2026-10-30).
 
 ## Note of 2026-11-17: an institutional instance, from "Assess Depp Heard Abuse"
 <!-- inactive-ok-file: CLAIM-710 — Proposed or Open; filed from the first share of the same exchange (PR 510) and reconciled with this filing on 2026-11-18 -->
