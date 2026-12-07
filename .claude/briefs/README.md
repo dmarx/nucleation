@@ -60,6 +60,8 @@ used:
 | `provenance-repair.md` | current | adding missing `grounds` and `corroborates` edges so claims credit their prior literature |
 | `membership-sweep.md` | current | applying ADR-tmpwc5v5 (a citation is membership) to one work's manuscript: members added (claims filed for it included), mispairings noted, a curation entry |
 | `promotion-look.md` | current | reading one shard of a promotion review (ADR-tmp0ao99): a verdict, promote or leave, on each Proposed entry a manuscript cites |
+| `restatement-proposals.md` | current | drafting rewordings, for the owner to choose, of entries a note found overstated |
+| `owner-choice-lean.md` | current | inferring from the record's neighbourhood which of a set of alternatives the owner's views favour |
 | `summary-polish.md` | retired | polishing summary drafts against their synthesis (replaced by `summary-from-view.md`) |
 
 The reader's brief for a single work stays in the read-and-file skill,

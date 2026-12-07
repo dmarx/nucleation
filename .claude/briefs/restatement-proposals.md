@@ -1,0 +1,50 @@
+---
+name: restatement-proposals
+version: 1
+status: current
+purpose: >-
+  Draft rewordings, for the owner to choose from, of entries a dated note
+  found overstated or wrong and whose restatement waits on the owner.
+  Read-only: proposes, never edits.
+used: []
+---
+
+# Brief: restatement proposals
+
+## Parameters
+
+- `{CODES}`: the entries to propose rewordings for.
+- `{TREE}`: a checkout of `staging` to read from.
+
+## Steps
+
+1. Read `CLAIM.md`'s scheme in `docs/record.md`, ADR-047 (narrowing a
+   statement) and ADR-181 (open the entry before stating its facts).
+2. For each code, read the entry whole: title, statement, `defeated_if`,
+   body and every dated note. Find the note(s) that say what is overstated
+   or wrong, and read every entry those notes cite for it.
+3. Propose **two or three rewordings** of the title and statement, each
+   doing what the notes ask and no more:
+   - the narrowest repair (say what is cut);
+   - where the notes allow, a repair that keeps more of the original's
+     reach, saying what it must then assume.
+   For each, say whether `defeated_if` must change, and draft it if so,
+   and whether the change is a correction in place (a version bump) or a
+   different claim (a successor, ADR-047's test).
+4. Give your recommendation among them, in one sentence, citing the note.
+
+## Never
+
+- Never edit, commit or push. Never send an email address to an outside
+  service (ADR-008).
+
+## Report
+
+Return as your reply: per code, the current title and statement quoted,
+the note(s) that ask for the change (date, one line), the proposals
+(labelled a, b, c), whether each is a correction or a successor, and your
+recommendation.
+
+## Changes
+
+- v1: first version, 2026-12-07, for the promotion review.
