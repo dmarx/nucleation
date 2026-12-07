@@ -66,6 +66,8 @@ line:
 - will-organization
 - formal-apparatus
 - distributed-agency
+works:
+- governance-of-becoming
 rests_on:
 - CLAIM-347
 - CLAIM-361

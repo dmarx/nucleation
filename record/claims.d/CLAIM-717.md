@@ -44,6 +44,9 @@ line:
 - organizational-normativity
 - distributed-agency
 - rightful-power
+works:
+- governance-of-becoming
+- organizational-origins-of-misalignment
 rests_on:
 - CLAIM-742
 uses:

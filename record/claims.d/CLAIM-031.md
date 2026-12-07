@@ -30,6 +30,7 @@ date: '2026-10-08'
 line: pragmatic-transport
 works:
 - what-survives-translation
+- governance-of-becoming
 objects_to:
 - CLAIM-056
 summary: >-

@@ -54,6 +54,9 @@ line:
 - learned-structure
 works:
 - cost-structure-of-possibility
+- governance-of-becoming
+- from-obstruction-to-reorganization
+- organizational-origins-of-misalignment
 rests_on:
 - CLAIM-478
 - CLAIM-154
@@ -78,7 +81,7 @@ summary: >-
 ---
 <!-- inactive-ok-file: CLAIM-780 CLAIM-781 — Proposed; filed in the contribution of 2026-11-20 on hierarchy and hyperbolicity -->
 <!-- inactive-ok-file: THEORY-2033 THEORY-2043 THEORY-2047 — Proposed; cited in this filing of 2026-11-19 -->
-<!-- inactive-ok-file: CASE-296 CLAIM-478 TERM-098 — Proposed; cited in this filing of 2026-11-19 -->
+<!-- inactive-ok-file: CASE-296 TERM-098 — Proposed; cited in this filing of 2026-11-19 -->
 <!-- inactive-ok-file: THEORY-2188 — Proposed, Deferred or new; the readings of 2026-11-22 (Wang, Wu and Fan; Yang, Steinhardt and Hu; Ansuini and colleagues; Cai and colleagues; Martínez-Sánchez and colleagues), their arguments, and the entries they bear on -->
 
 # CLAIM-762: Collapsed equivalences become new distinctions

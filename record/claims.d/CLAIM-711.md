@@ -83,6 +83,8 @@ line:
 works:
 - governance-of-possibility
 - capability-restraint-relational-freedom
+- governance-of-becoming
+- organizational-origins-of-misalignment
 objects_to:
 - CLAIM-710
 complements:
@@ -101,7 +103,6 @@ summary: >-
 ---
 <!-- inactive-ok-file: CLAIM-730 — filed from the continuation of the same exchange on 2026-11-17, Proposed or Open -->
 <!-- inactive-ok-file: CLAIM-710 — filed with this objection, Proposed -->
-<!-- inactive-ok-file: CLAIM-478 — Proposed; the record's scale-separation claim, cited with its standing -->
 
 # CLAIM-711: Frictionless processes can be interruptible
 

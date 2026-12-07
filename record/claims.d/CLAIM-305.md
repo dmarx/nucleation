@@ -23,6 +23,8 @@ tags:
 - mathematical-statistics
 date: '2026-10-15'
 line: formal-apparatus
+works:
+- from-obstruction-to-reorganization
 summary: >-
   The owner's LEGO monograph says, in Part I (chapters 4, 6, 7, 9, the Overview
   and "Definitions and Theorems"), that blow-up "restores identifiability", "introduces

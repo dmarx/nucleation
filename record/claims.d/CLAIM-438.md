@@ -59,6 +59,10 @@ tags:
 date: '2026-10-23'
 line:
 - organizational-affect
+works:
+- political-economy-of-alignment
+- organizational-origins-of-misalignment
+- governance-of-becoming
 objects_to:
 - CLAIM-440
 grounds:

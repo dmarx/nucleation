@@ -47,6 +47,7 @@ date: '2026-10-04'
 line: will-organization
 works:
 - organization-of-will
+- organizational-origins-of-misalignment
 grounds:
 - LIT-1861
 - LIT-1876

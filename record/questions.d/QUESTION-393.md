@@ -27,7 +27,7 @@ summary: >-
 ---
 <!-- inactive-ok-file: CLAIM-134 — Proposed; cited in the note of 2026-11-07 -->
 <!-- inactive-ok-file: CLAIM-136 — Proposed; cited in the note of 2026-11-07 -->
-<!-- inactive-ok-file: CLAIM-477 CLAIM-573 CLAIM-576 — Proposed; the record's open theses and term on individuation and realized constraints, and A's proposals of 2026-11-05 with the entries filed beside them, cited as filed, nothing here resting on their being settled -->
+<!-- inactive-ok-file: CLAIM-573 CLAIM-576 — Proposed; the record's open theses and term on individuation and realized constraints, and A's proposals of 2026-11-05 with the entries filed beside them, cited as filed, nothing here resting on their being settled -->
 <!-- inactive-ok-file: ARG-023 — Rejected; cited as the inference the question is framed to avoid -->
 
 # QUESTION-393: Under which computational, observational and architectural conditions does a relational structure suffice to individuate an object, and which transformations, of budget, of probes, of time and of the category itself, preserve that individuation?

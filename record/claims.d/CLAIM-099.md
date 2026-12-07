@@ -46,6 +46,9 @@ works:
 - atlas
 - governance-of-possibility
 - organization-of-will
+- political-economy-of-alignment
+- organizational-origins-of-misalignment
+- from-obstruction-to-reorganization
 uses:
 - TERM-023
 - TERM-020

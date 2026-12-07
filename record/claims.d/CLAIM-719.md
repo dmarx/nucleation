@@ -59,6 +59,8 @@ summary: >-
   owner's call.
 works:
 - governance-of-possibility
+- from-obstruction-to-reorganization
+- organizational-origins-of-misalignment
 ---
 <!-- inactive-ok-file: TERM-128 — filed from the exchange "Assess Depp Heard Abuse" (2026-11-17), new and Proposed -->
 <!-- inactive-ok-file: CASE-226 CASE-229 CLAIM-624 CLAIM-685 — Proposed; the record's nearest entries, cited with their standing -->

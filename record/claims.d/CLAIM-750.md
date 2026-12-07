@@ -43,6 +43,9 @@ tags:
 date: '2026-11-18'
 line:
 - rightful-power
+works:
+- governance-of-becoming
+- organizational-origins-of-misalignment
 bears_on:
 - QUESTION-476
 complements:

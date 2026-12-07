@@ -82,6 +82,7 @@ tags:
 date: '2026-10-13'
 works:
 - self-as-recursive-ecology
+- governance-of-becoming
 line:
 - distributed-agency
 undercuts:

@@ -24,6 +24,8 @@ line:
 - distributed-agency
 works:
 - governance-of-becoming
+- political-economy-of-alignment
+- organizational-origins-of-misalignment
 complements:
 - CLAIM-1251
 - CLAIM-1225
@@ -49,6 +51,7 @@ summary: >-
   there). The wording is A's (ChatGPT, in the exchange "Memes, Contracts, and
   Systemic Normativity"); adopting it is the owner's call.
 ---
+
 
 <!-- inactive-ok-file: CLAIM-1225 LIT-3254 LIT-3251 — Proposed or Deferred; the owner's thesis, the companion claim and the works A42 cites, unread -->
 
@@ -101,3 +104,33 @@ individuation**".
 preservation target; [CLAIM-359](CLAIM-359.md) holds safeguards that protect dissent while
 guarding against capture; [CLAIM-1225](CLAIM-1225.md) is the design claim that goes with
 this one.
+
+## Note of 2026-12-06: the exchange "Contemporary Advertising Ecosystem", A25 §12
+
+A25 §12 applies this claim to political finance as "an important
+counterpoint within Nucleation itself": "Anonymous political association
+can protect vulnerable participants, dissidents and unpopular minorities
+against retaliation." A cites the Supreme Court's 2021 decision in
+Americans for Prosperity Foundation v. Bonta, which struck down
+California's blanket requirement to disclose charitable donors. Its
+table sets "Autonomy-protecting opacity" ("Protects vulnerable
+participants", "Preserves independent association") against
+"Accountability-obstructing opacity" ("Shields consequential exercises of
+power from appropriate scrutiny", "Prevents affected parties from
+reconstructing governing relationships"). "The distinction depends on
+standing, purpose, jurisdiction and the distribution of vulnerability.
+The desirable arrangement is not universal transparency. It is
+appropriately governed legibility."
+
+Bearing: faithful. This claim's "observer, purpose, relevant standing
+and justified terms of access" become A's "standing, purpose,
+jurisdiction and the distribution of vulnerability". It bounds dark
+conferral ([TERM-tmppks73](../terms.d/TERM-tmppks73.md)) and the disclosure claim ([CLAIM-tmptpfvz](CLAIM-tmptpfvz.md)), both
+filed from the same exchange. No change proposed.
+
+A30 §II.5 (exchange l.9191) invokes it without a code, again with Bonta:
+"Nucleation's account of legitimate opacity is important here. The
+objective should not be making every citizen and association maximally
+legible to the state. It is ensuring that consequential exercises of
+organized influence remain appropriately answerable to those with
+standing." That is faithful. The note is the assistant's (Claude, in this session), reporting A's (ChatGPT's) text; any change it proposes waits on the owner.

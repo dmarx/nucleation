@@ -56,6 +56,7 @@ complements:
 - CLAIM-562
 works:
 - governance-of-possibility
+- organizational-origins-of-misalignment
 ---
 <!-- inactive-ok-file: CASE-214 — Proposed or new; entries of 2026-11-05 filed from the pasted synthesis on constraint architectures, cited as open -->
 

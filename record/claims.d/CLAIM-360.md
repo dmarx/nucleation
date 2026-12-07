@@ -58,6 +58,8 @@ tags:
 date: '2026-10-18'
 line:
 - learned-structure
+works:
+- organizational-origins-of-misalignment
 grounds:
 - THEORY-740
 - THEORY-187

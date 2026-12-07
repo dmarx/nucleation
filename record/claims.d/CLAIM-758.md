@@ -101,6 +101,9 @@ uses:
 - TERM-131
 works:
 - governance-of-possibility
+- governance-of-becoming
+- from-obstruction-to-reorganization
+- organizational-origins-of-misalignment
 ---
 <!-- inactive-ok-file: ADR-144 CLAIM-1639 CLAIM-1822 TERM-164 — Proposed, Rejected or new; entries this filing cites as open -->
 <!-- inactive-ok-file: THEORY-2006 THEORY-2015 THEORY-2019 THEORY-2025 THEORY-2027 THEORY-2034 THEORY-2053 THEORY-2056 — Proposed; cited in this filing of 2026-11-19 -->

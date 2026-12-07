@@ -41,6 +41,9 @@ line:
 - readiness
 - distributed-agency
 - will-organization
+works:
+- political-economy-of-alignment
+- organizational-origins-of-misalignment
 rests_on:
 - CLAIM-1559
 complements:
@@ -77,7 +80,7 @@ summary: >-
   wording is A's (ChatGPT, in the exchange "Hyper Palatable Foods
   Explained"); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1559 CLAIM-1549 CASE-437 CLAIM-1555 CLAIM-1558 ARG-275 CLAIM-757 CLAIM-1564 — Proposed or Open; entries filed from the same exchange, and the held neighbour -->
+<!-- inactive-ok-file: CLAIM-1559 CASE-437 CLAIM-1555 CLAIM-1558 ARG-275 CLAIM-757 CLAIM-1564 — Proposed or Open; entries filed from the same exchange, and the held neighbour -->
 
 # CLAIM-1561: Suppressing what members say can end in losing what they can know, which lifting the suppression does not restore
 
@@ -134,3 +137,24 @@ itself**."
   apparent consensus or whether the public norm has acquired a force of
   its own. This claim gives one reason it may not dissolve: the dissenters'
   capacity, not only their voice, may be gone.
+
+## Note of 2026-12-06: the exchange "Contemporary Advertising Ecosystem", A30 §III.2 and A32 §3
+
+A30 §III.2 of the exchange (ChatGPT, 2026-12-06) uses this claim's pattern, without citing it,
+for journalism: "A newsroom can lose staff gradually. But once its source relationships,
+experienced investigators, archives and institutional knowledge have disappeared, simply
+restoring funding may not immediately restore investigative capacity." A32 §3 cites it for
+defunded research: "This is almost exactly the mechanism described in" this claim; "A research
+community whose funding disappears does not simply stop publishing papers. Researchers change
+professions. Graduate students choose other fields. … Removing the original restriction would
+not automatically restore that ability." And, bolded: "The production of ignorance can be
+accomplished through the non-reproduction of knowledge-producing capabilities, without requiring
+the dissemination of falsehoods."
+
+Both carry the claim from suppression of expression to withdrawal of funding. That step is A's
+and is not argued: this claim's route starts from selection on what members say, while defunding
+removes the resources of practice and never touches speech. The mechanism A needs is closer to
+[CLAIM-605](CLAIM-605.md)'s disuse decay than to this claim's progression from expression to competence. The
+outcome, a capability that lifting the cause does not restore, is shared. Supports the outcome,
+not the route; no change proposed. This note is the assistant's (Claude, in this session),
+relaying A's text.

@@ -45,7 +45,7 @@ summary: >-
   on Care Transfer"); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CASE-229 CLAIM-690 CLAIM-682 — Proposed; the case this varies and the claims it bears on, cited with their standing -->
+<!-- inactive-ok-file: CASE-229 CLAIM-682 — Proposed; the case this varies and the claims it bears on, cited with their standing -->
 
 # CASE-443: Two manufacturers, one keeps repair open
 

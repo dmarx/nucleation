@@ -146,6 +146,10 @@ summary: >-
   CLAIM under its own code on 2026-11-08 (ADR-084).
 works:
 - governance-of-possibility
+- political-economy-of-alignment
+- organizational-origins-of-misalignment
+- governance-of-becoming
+- from-obstruction-to-reorganization
 ---
 <!-- inactive-ok-file: ADR-076 — filed from the same exchange, Proposed -->
 <!-- inactive-ok-file: CLAIM-611 CLAIM-617 CASE-223 — filed from the same exchange, Proposed; premise, component and the owner's study -->

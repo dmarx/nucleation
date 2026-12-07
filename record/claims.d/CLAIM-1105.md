@@ -59,7 +59,7 @@ summary: >-
   session); adopting it is the owner's call.
 ---
 <!-- inactive-ok-file: CLAIM-1094 — new; the leaned-to alternative filed with this claim for LEAD-195 -->
-<!-- inactive-ok-file: CLAIM-477 CLAIM-134 — Proposed; the frame this objects to and the Wigner discussion -->
+<!-- inactive-ok-file: CLAIM-134 — Proposed; the frame this objects to and the Wigner discussion -->
 
 # CLAIM-1105: Fundamental symmetries defeat relata–realization
 

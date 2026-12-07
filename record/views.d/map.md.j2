@@ -18,6 +18,7 @@
 {%- set ORDER = ["CLAIM", "QUESTION", "TERM", "CASE", "ARG", "DISTINCTION", "LEAD", "THEORY"] -%}
 {%- set RELATIONS = ["rests_on", "grounds", "uses", "answers", "bears_on", "complements", "corroborates", "objects_to", "undercuts", "illustrates", "counterexample_to", "concludes", "advances", "between", "draws_on", "refines", "source", "paper"] -%}
 {%- set ADR085 = ["answers", "objects_to", "bears_on"] -%}
+{%- set TOLERANT = ["concludes", "objects_to", "undercuts", "counterexample_to"] -%}
 {%- set ADR085_EXCEPTIONS = ["CLAIM-534"] -%}
 {%- set PROMOTE_AT = 5 -%}
 {%- macro sch(code) -%}{{ code.split("-")[0] }}{%- endmacro -%}
@@ -31,6 +32,10 @@
 {%- set G = {} -%}
 {%- for p in S.list -%}
   {%- set ds = docs(p, **{field: L}) -%}
+  {#- A work's page lists only entries not retired: a Superseded entry's
+      successor carries the work, and a Rejected one is no longer argued.
+      A line's page keeps them. -#}
+  {%- if not is_line -%}{%- set ds = ds | rejectattr("status", "in", RETIRED) | list -%}{%- endif -%}
   {%- set _ = G.update({p: ds}) -%}
   {%- set M.all = M.all + ds -%}
 {%- endfor -%}
@@ -103,14 +108,14 @@ None yet. A work's summary is an EXEC that carries `works: [{{ L }}]`.
 {% endif %}
 ## Members
 
-| scheme | in force | Proposed | retired | other | total |
-|---|---|---|---|---|---|
+| scheme | in force | Proposed |{{ " retired |" if is_line else "" }} other | total |
+|---|---|---|{{ "---|" if is_line else "" }}---|---|
 {% for p in S.list %}
 {% set ds = G[p] %}
 {% if ds %}
 {% set k = namespace(f=0, p=0, r=0, o=0) %}
 {% for d in ds %}{% if d.status == IN_FORCE.get(p) %}{% set k.f = k.f + 1 %}{% elif d.status == "Proposed" %}{% set k.p = k.p + 1 %}{% elif d.status in RETIRED %}{% set k.r = k.r + 1 %}{% else %}{% set k.o = k.o + 1 %}{% endif %}{% endfor %}
-| {{ p }} | {{ k.f }} | {{ k.p }} | {{ k.r }} | {{ k.o }} | {{ ds | length }} |
+| {{ p }} | {{ k.f }} | {{ k.p }} |{{ " " ~ k.r ~ " |" if is_line else "" }} {{ k.o }} | {{ ds | length }} |
 {% endif %}
 {% endfor %}
 
@@ -250,6 +255,24 @@ lines.
 
 {% endif %}
 {% endfor %}
+{% if not is_line %}
+## Retired, bearing on members
+
+A work's members leave out retired entries. These are the retired entries
+that still argue about a member, by a relation that tolerates retirement
+(`concludes`, `objects_to`, `undercuts`, `counterexample_to`): a Rejected
+argument for a member, a Superseded objection to one. They are listed
+whether or not they carry the work.
+
+{% set T = namespace(rows=[], seen=[]) %}
+{% for d in M.all %}{% for e in in_e[d.code] if e.relation in TOLERANT and e.doc.status is defined and e.doc.status in RETIRED and e.doc.code not in M.codes %}{% set T.rows = T.rows + [{"x": e.doc, "rel": e.relation, "to": d.code, "key": [sch(e.doc.code), num(e.doc.code) | int, e.doc.code, e.relation, d.code]}] %}{% endfor %}{% endfor %}
+{% for r in T.rows | sort(attribute="key") %}
+- {{ r.x.code }}, {{ r.x.status }}, {{ r.rel }} {{ r.to }}: {{ r.x.title }}
+{% else %}
+None.
+{% endfor %}
+
+{% endif %}
 {% if is_line %}
 ## Existing accounts
 

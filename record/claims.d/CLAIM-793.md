@@ -52,6 +52,9 @@ line:
 - pragmatic-transport
 - nucleating-argument
 - record-as-apparatus
+works:
+- from-obstruction-to-reorganization
+- organizational-origins-of-misalignment
 objects_to:
 - CLAIM-772
 rests_on:

@@ -40,6 +40,8 @@ line:
 - learned-structure
 - flourishing-and-meaning
 - governing-possibility
+works:
+- organizational-origins-of-misalignment
 complements:
 - CLAIM-754
 - CLAIM-1356

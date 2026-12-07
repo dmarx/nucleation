@@ -55,7 +55,6 @@ summary: >-
   three together. The wording is A's (ChatGPT, at A20 of the exchange
   "Propose Executive Summaries"); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-477 — Proposed; the constitutive side, the owner's -->
 
 # DISTINCTION-013: Classifying, constituting and producing an entity are different relations of a specification to it
 

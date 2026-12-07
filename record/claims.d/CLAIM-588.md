@@ -103,6 +103,7 @@ summary: >-
   The wording is A's; adopting it is the owner's call.
 works:
 - governance-of-possibility
+- organizational-origins-of-misalignment
 ---
 
 # CLAIM-588: Relieve, redistribute, exploit: three targets

@@ -86,3 +86,7 @@ stock assessments, environmental conditions and other factors", and the
 Commission's attribution is read here only through A. Nor does it show a
 selection mechanism ([CLAIM-1359](../claims.d/CLAIM-1359.md)): nothing in A's account says that
 fleets which expanded displaced ones that did not.
+
+## Note of 2026-12-05: Krier (2026), read
+
+A contrast, weaker, no edge. Krier (2026), read in full ([NOTE-tmp399dn](../notes.d/NOTE-tmp399dn.md)), relies on "human approval, consumer demand, and legal liability" to set the direction of selection on AI (p.17), and on iterative correction: "Lower level failures are helpful as they help inform the kind of iterative learning mature engineering disciplines depend on" (p.23). This case, as A reports it, is one where a regulated sector with quotas did not correct in time, because dependence made correction costly. It bears on Krier's assumption that correction stays affordable as dependence grows. The case is A's report and unverified.

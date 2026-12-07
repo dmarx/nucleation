@@ -39,7 +39,7 @@ summary: >-
 <!-- inactive-ok-file: THEORY-1353 — Proposed or Open; cited from the reading of Dong (2026) as open -->
 <!-- inactive-ok-file: THEORY-1095 — Proposed; the stabilization reading, cited as open -->
 <!-- inactive-ok-file: LIT-1642 LIT-1664 — Deferred; registered from the same exchange, unread -->
-<!-- inactive-ok-file: CLAIM-157 CLAIM-478 — Proposed or Open; neighbours cited as open -->
+<!-- inactive-ok-file: CLAIM-157 — Proposed or Open; neighbours cited as open -->
 <!-- inactive-ok-file: CASE-258 — Proposed; the assistant's rerun of Sun et al.'s fairy circles, cited in the note of 2026-11-14 -->
 <!-- inactive-ok-file: THEORY-1834 — Proposed; the reading of Zelnik et al. (2015), cited in the note of 2026-11-14 as bearing, not answering -->
 <!-- inactive-ok-file: CASE-260 CASE-259 CLAIM-672 ARG-101 — Proposed; the Game of Life constructions, the claim drawn from them and its argument, cited in the notes of 2026-11-14 and 2026-11-15 -->

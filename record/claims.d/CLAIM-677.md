@@ -58,6 +58,9 @@ date: '2026-11-13'
 line:
 - distributed-agency
 - flourishing-and-meaning
+works:
+- governance-of-possibility
+- governance-of-becoming
 grounds:
 - THEORY-863
 complements:
@@ -86,7 +89,7 @@ summary: >-
 ---
 <!-- inactive-ok-file: THEORY-1863 THEORY-1859 THEORY-1839 THEORY-1847 THEORY-1846 ARG-107 — filed from the stand-ins of 2026-11-13, Proposed -->
 <!-- inactive-ok-file: THEORY-1835 THEORY-1838 THEORY-1840 THEORY-1841 THEORY-1844 THEORY-1855 THEORY-1858 THEORY-1862 THEORY-1864 THEORY-1865 THEORY-1867 — filed from the exchange "Analyze technological civilization trap" or its readings of 2026-11-13, Proposed -->
-<!-- inactive-ok-file: CLAIM-670 CLAIM-428 CLAIM-445 — Proposed; the record's nearest claims, cited with their standing -->
+<!-- inactive-ok-file: CLAIM-670 CLAIM-445 — Proposed; the record's nearest claims, cited with their standing -->
 <!-- inactive-ok-file: THEORY-885 — Proposed; a reading named for comparison, nothing here rests on it -->
 <!-- inactive-ok-file: ARG-104 CLAIM-682 — filed from the same exchange, Proposed -->
 <!-- inactive-ok-file: LIT-2576 LIT-2566 — Deferred; registered from the same exchange, unread -->

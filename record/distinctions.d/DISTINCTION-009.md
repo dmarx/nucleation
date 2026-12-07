@@ -54,8 +54,9 @@ summary: >-
   ([CLAIM-1542](../claims.d/CLAIM-1542.md)). The wording is the filing's; adopting it is the
   owner's call.
 ---
+<!-- inactive-ok-file: TERM-202 — Proposed; cited in the note of 2026-12-06 -->
 
-<!-- inactive-ok-file: CLAIM-1532 CLAIM-1542 TERM-202 TERM-200 — filed from the same exchange, Proposed, Open or Deferred -->
+<!-- inactive-ok-file: CLAIM-1532 CLAIM-1542 TERM-200 — filed from the same exchange, Proposed, Open or Deferred -->
 
 # DISTINCTION-009: Quality assurance decides what is available; curation favours some of what is available
 
@@ -81,3 +82,28 @@ Where prominence is availability in practice, a ranking whose lower
 pages nobody reaches, withholding from prominence works as withholding
 from release. The distinction holds there in theory and is hard to
 observe, which is its defeater.
+
+## Note of 2026-12-06: the exchange "Contemporary Advertising Ecosystem", A7 §2 and A8 §3
+
+A7 §2 (ChatGPT) cites this distinction and [TERM-202](../terms.d/TERM-202.md) for a different point:
+"**Admission can communicate that something has passed a threshold of
+scrutiny without communicating that it is recommended.** This is precisely
+the distinction already drawn in Nucleation's [TERM-202](../terms.d/TERM-202.md) and
+DISTINCTION-009." [ARG-tmp9zsi0](../arguments.d/ARG-tmp9zsi0.md) narrows the citation: the distinction
+carries admission without endorsement, not what admission signals to an
+audience.
+
+A8 §3, after the owner's U7 reframing ("what if we reframe it as
+distributed curation?"), keeps the distinction ("I would preserve your
+existing distinction") and adds that it is relative to a boundary: "A
+publication's refusal does not necessarily remove the supplement from the
+entire market. It changes its opportunities for exposure relative to other
+products." "The same local intervention can therefore be quality assurance
+with respect to one organizational boundary and contribute to curatorial
+selection with respect to an encompassing organization." This bears on the
+defeater clause of `tells_apart`, where withholding from prominence is in
+effect withholding from release: on A8's reading the two are told apart
+only once the boundary of the available set is declared. A proposed
+change, waiting on the owner: name in `criterion` that the available set
+is relative to a declared organization. The reading is A's (A8); the
+proposal is the assistant's (Claude, in this session).

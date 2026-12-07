@@ -31,6 +31,7 @@ line:
 - distributed-agency
 works:
 - governance-of-becoming
+- organizational-origins-of-misalignment
 uses: [TERM-217]
 summary: >-
   The unstated premise of the service-triad argument filed from the exchange

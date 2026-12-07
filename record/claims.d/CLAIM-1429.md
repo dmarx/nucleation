@@ -32,6 +32,9 @@ date: '2026-11-26'
 line:
 - record-as-apparatus
 - organizational-normativity
+works:
+- political-economy-of-alignment
+- organizational-origins-of-misalignment
 rests_on:
 - CLAIM-469
 - CLAIM-479

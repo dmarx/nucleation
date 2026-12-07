@@ -48,7 +48,7 @@ summary: >-
   which supports [CLAIM-1058](../claims.d/CLAIM-1058.md). Proposed until reproduced independently.
 ---
 <!-- inactive-ok-file: CLAIM-1058 — Proposed; the verdict of LEAD-094 this reading supports -->
-<!-- inactive-ok-file: CLAIM-478 CLAIM-157 — Proposed; the claims this reading corroborates -->
+<!-- inactive-ok-file: CLAIM-157 — Proposed; the claims this reading corroborates -->
 
 # THEORY-2291: Hierarchical modularity alone yields chimeras
 

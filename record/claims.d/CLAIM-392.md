@@ -42,6 +42,9 @@ date: '2026-10-20'
 line:
 - learned-structure
 - formal-apparatus
+works:
+- from-obstruction-to-reorganization
+- organizational-origins-of-misalignment
 answers:
 - QUESTION-244
 rests_on:

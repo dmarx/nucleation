@@ -34,6 +34,8 @@ line:
 - readiness
 works:
 - governance-of-becoming
+- governance-of-possibility
+- organizational-origins-of-misalignment
 uses:
 - TERM-124
 complements:
@@ -59,7 +61,7 @@ summary: >-
   owner's call.
 ---
 
-<!-- inactive-ok-file: TERM-124 CLAIM-690 CLAIM-682 — Proposed; the term this is stated in and the held claims on control over terms, domination and produced dependence -->
+<!-- inactive-ok-file: TERM-124 CLAIM-682 — Proposed; the term this is stated in and the held claims on control over terms, domination and produced dependence -->
 
 # CLAIM-1221: Unused fallbacks change the terms offered
 

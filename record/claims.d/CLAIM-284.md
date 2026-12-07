@@ -96,6 +96,7 @@ answers:
 works:
 - governance-of-possibility
 - self-as-recursive-ecology
+- organizational-origins-of-misalignment
 line:
 - distributed-agency
 rests_on:

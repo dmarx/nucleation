@@ -43,7 +43,6 @@ summary: >-
 bears_on:
 - QUESTION-450
 ---
-<!-- inactive-ok-file: CLAIM-477 — Proposed; the claim whose defeater the question tests, cited as open -->
 
 # THEORY-1066: Information defined without distinguishability
 

@@ -56,6 +56,8 @@ summary: 'A44 §8 of the exchange "Explain First Contact RL" (ChatGPT, third
   adopting it is the owner''s call.'
 works:
 - governance-of-possibility
+- governance-of-becoming
+- organizational-origins-of-misalignment
 ---
 
 

@@ -27,6 +27,8 @@ date: '2026-12-02'
 line:
 - organizational-normativity
 - record-as-apparatus
+works:
+- organizational-origins-of-misalignment
 complements:
 - CLAIM-419
 - CLAIM-1432

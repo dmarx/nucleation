@@ -38,6 +38,9 @@ tags:
 date: '2026-11-21'
 line:
 - learned-structure
+works:
+- from-obstruction-to-reorganization
+- organizational-origins-of-misalignment
 rests_on:
 - CLAIM-305
 grounds:
@@ -64,7 +67,7 @@ summary: >-
 ---
 <!-- inactive-ok-file: THEORY-2193 THEORY-2191 — Proposed; the readings of Yang and of Lee et al. filed 2026-11-22 -->
 <!-- inactive-ok-file: CLAIM-834 CLAIM-802 ARG-132 — new and Proposed, filed from the exchange "Rich Get Richer Power Laws" on 2026-11-21, or a Deferred work registered from it and not yet read -->
-<!-- inactive-ok-file: CLAIM-812 THEORY-2157 THEORY-2160 ARG-156 — Proposed or Rejected entries filed on 2026-11-21 from the exchange "Rich Get Richer Power Laws" and from the readings of its works, or Deferred works not yet read -->
+<!-- inactive-ok-file: CLAIM-812 THEORY-2160 ARG-156 — Proposed or Rejected entries filed on 2026-11-21 from the exchange "Rich Get Richer Power Laws" and from the readings of its works, or Deferred works not yet read -->
 
 # CLAIM-823: Phase transition as change of dominant singularity
 

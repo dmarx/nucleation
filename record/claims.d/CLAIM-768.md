@@ -47,6 +47,9 @@ date: '2026-11-20'
 line:
 - nucleating-argument
 - record-as-apparatus
+works:
+- from-obstruction-to-reorganization
+- organizational-origins-of-misalignment
 summary: >-
   The assistant's correction of its own first test (U1, answer): revision
   rate against inbound references would show entries settling, but

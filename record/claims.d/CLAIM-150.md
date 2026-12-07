@@ -57,7 +57,7 @@ summary: >-
 ---
 <!-- inactive-ok-file: CLAIM-615 — filed from the same exchange, Proposed -->
 <!-- inactive-ok-file: CLAIM-417 — Proposed; cited in the note of 2026-11-07 -->
-<!-- inactive-ok-file: CLAIM-477 CLAIM-476 CLAIM-472 — Proposed; the claims that name this guard, cited as open -->
+<!-- inactive-ok-file: CLAIM-476 CLAIM-472 — Proposed; the claims that name this guard, cited as open -->
 <!-- inactive-ok-file: THEORY-038 — Proposed; cited for the categorial point it shares with THEORY-032, not as settled -->
 <!-- inactive-ok-file: CLAIM-151 CLAIM-137 — Proposed; the two theses this disclaimer guards, both open -->
 <!-- inactive-ok-file: ARG-023 ARG-038 — Rejected; the arguments this claim's support verdicts moved to, which it undercuts -->

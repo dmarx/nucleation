@@ -75,6 +75,9 @@ line:
 - learned-structure
 - will-organization
 - distributed-agency
+works:
+- from-obstruction-to-reorganization
+- organizational-origins-of-misalignment
 objects_to:
 - CLAIM-288
 complements:

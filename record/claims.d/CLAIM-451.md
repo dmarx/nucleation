@@ -67,6 +67,9 @@ date: '2026-10-23'
 line:
 - organizational-affect
 - distributed-agency
+works:
+- governance-of-becoming
+- organizational-origins-of-misalignment
 uses:
 - TERM-077
 - TERM-078

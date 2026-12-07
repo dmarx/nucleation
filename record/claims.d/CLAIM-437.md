@@ -61,6 +61,10 @@ tags:
 date: '2026-10-23'
 line:
 - organizational-affect
+works:
+- political-economy-of-alignment
+- organizational-origins-of-misalignment
+- governance-of-becoming
 rests_on:
 - CLAIM-440
 complements:
@@ -83,6 +87,7 @@ summary: >-
 bears_on:
 - QUESTION-267
 ---
+<!-- inactive-ok-file: CLAIM-442 THEORY-062 — Proposed; the entries the note of 2026-12-06 on where endorsement lives names -->
 <!-- inactive-ok-file: CLAIM-1477 CLAIM-1480 CLAIM-1482 CLAIM-1487 CLAIM-1491 — Proposed or new; cited in the note of 2026-11-28 on the exchange "Explain Questions Answer Game" -->
 <!-- inactive-ok-file: CLAIM-440 CLAIM-433 TERM-076 CLAIM-439 — Proposed or Open; the claims, readings, term and questions this reading bears on, cited as open -->
 <!-- inactive-ok-file: CLAIM-1566 CLAIM-1471 — Proposed; filed from the exchange "Hyper Palatable Foods Explained" on 2026-11-28 -->
@@ -297,3 +302,60 @@ pursuit and consummatory processes apart from the dissociations they are
 invoked to explain, since [TERM-072](../terms.d/TERM-072.md) and [TERM-104](../terms.d/TERM-104.md) both leave individuation
 open ([QUESTION-276](../questions.d/QUESTION-276.md)). Its overlap clause and its relapsing addict also stand
 on [THEORY-893](../theory.d/THEORY-893.md) and [THEORY-895](../theory.d/THEORY-895.md), which are not held.
+
+## Note of 2026-12-06: the exchange "Contemporary Advertising Ecosystem", A13 §1, U11 and A14
+
+<!-- inactive-ok-file: CLAIM-447 CLAIM-1522 CLAIM-1484 — Proposed; the entries this note of 2026-12-06 names -->
+
+**Alternative (b), not taken.** The owner chose reading (c) on
+2026-12-06: endorsement is the will-organization's grant ([CLAIM-tmp6axvs](CLAIM-tmp6axvs.md),
+[DISTINCTION-tmp332d7](../distinctions.d/DISTINCTION-tmp332d7.md)). The revision this note proposes is not made, and
+this claim and [CLAIM-438](CLAIM-438.md) stand as they are.
+
+A13 §1 (A's voice) restates this claim accurately: "Wanting: the
+significance of something relative to a pursuit process. Liking: the
+significance of something relative to a consummatory process". It reads
+[CLAIM-438](CLAIM-438.md) as identifying wanting "with the motivational ordering that
+acquires control precedence". It then carries the distinction to the
+attention economy, which [CLAIM-1522](CLAIM-1522.md) and [CLAIM-1484](CLAIM-1484.md) already hold.
+
+The owner's U11 calls this "reading the wanting/liking thing a bit
+incorrectly": "I want to be healthy, but I like junk food. ... my
+opportunity to engage my endorsed pursuit process is short circuited by
+the immediacy of availability of options that I'm predisposed to
+consume." That is filed as [CLAIM-tmph55ee](CLAIM-tmph55ee.md), in the owner's voice.
+
+A14 concedes, saying "I was identifying wanting too closely with the
+pursuit that actually acquires control precedence". That concession puts
+the error in the wrong place. The reading A14 disowns is this claim's own,
+and [CLAIM-438](CLAIM-438.md)'s (Active).
+
+Read as a revision, U11 would have this claim's 'wanting' name the
+endorsed pursuit (model-based, in [CLAIM-447](CLAIM-447.md)'s terms). Incentive salience
+would move to the side of 'what one is predisposed to consume', together
+with 'liking'. The proposed change, which waits on the owner:
+
+- restate 'wanting' as salience relative to an endorsed pursuit process;
+- add cue-triggered pursuit as a third salience beside wanting and liking;
+- review [CLAIM-438](CLAIM-438.md), whose 'wanting' is incentive salience, for the same
+  vocabulary.
+
+Nothing in this claim is changed by this note. In the assistant's voice
+(Claude, in this session), on the owner's U11; adopting it is the owner's
+call.
+
+**What weighing (b) showed (added the same day).** The revision proposed
+above maps incentive salience onto what one is "predisposed to consume"
+and endorsement onto 'wanting'. The record holds two things against that
+mapping:
+
+- 'wanting' in Berridge's sense has a model-based form ([LIT-584](../literature.d/LIT-584.md), as
+  [THEORY-062](../theory.d/THEORY-062.md) reports it);
+- endorsement is the will-organization's grant, not a kind of salience
+  ([CLAIM-283](CLAIM-283.md), [CLAIM-442](CLAIM-442.md), [CLAIM-122](CLAIM-122.md)).
+
+So (b) as worded would put a will-organization distinction into this
+claim's vocabulary. [CLAIM-tmp6axvs](CLAIM-tmp6axvs.md) puts it where the record holds it, and
+on that reading this claim needs no revision. The workbench entry of
+2026-12-06 maps the alternatives. In the assistant's voice; the choice is
+the owner's.

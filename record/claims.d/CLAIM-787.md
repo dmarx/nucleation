@@ -30,6 +30,8 @@ date: '2026-11-21'
 line:
 - will-organization
 - distributed-agency
+works:
+- from-obstruction-to-reorganization
 grounds:
 - THEORY-2147
 rests_on:
@@ -49,7 +51,7 @@ summary: >-
   The assistant's (Claude, in this session); adopting it is the owner's
   call.
 ---
-<!-- inactive-ok-file: CLAIM-788 TERM-133 CLAIM-478 — Proposed or Open; the claims and term this joins -->
+<!-- inactive-ok-file: CLAIM-788 TERM-133 — Proposed or Open; the claims and term this joins -->
 
 # CLAIM-787: First Contact's failure is a choice of level
 

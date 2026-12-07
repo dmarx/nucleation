@@ -38,6 +38,9 @@ line:
 - organizational-normativity
 - dependence-and-domination
 - distributed-agency
+works:
+- governance-of-becoming
+- organizational-origins-of-misalignment
 rests_on:
 - CLAIM-624
 - CLAIM-418
@@ -77,7 +80,7 @@ summary: >-
 ---
 <!-- inactive-ok-file: CLAIM-877 — new; the rival reading, filed with this one for LEAD-131 -->
 <!-- inactive-ok-file: CLAIM-624 CLAIM-614 CLAIM-682 — Proposed; the claim whose bearer is fixed here, its premises and neighbours, cited with their standing -->
-<!-- inactive-ok-file: ARG-114 ARG-109 CASE-256 CASE-229 SYNTHESIS-092 TERM-124 TERM-129 TERM-123 TERM-063 SYNTHESIS-093 THEORY-1818 — Proposed; cited with their standing -->
+<!-- inactive-ok-file: ARG-114 ARG-109 CASE-256 CASE-229 SYNTHESIS-092 TERM-124 TERM-129 TERM-123 TERM-063 SYNTHESIS-093 — Proposed; cited with their standing -->
 
 # CLAIM-876: Answerability duty falls on controllers
 

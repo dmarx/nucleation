@@ -82,6 +82,9 @@ works:
 - governance-of-possibility
 - capability-restraint-relational-freedom
 - cost-structure-of-possibility
+- governance-of-becoming
+- from-obstruction-to-reorganization
+- organizational-origins-of-misalignment
 rests_on:
 - CLAIM-605
 - CLAIM-352

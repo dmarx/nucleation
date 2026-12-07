@@ -77,6 +77,7 @@ works:
 - governance-of-possibility
 - organization-of-perspective
 - who-makes-the-promise
+- organizational-origins-of-misalignment
 summary: >-
   The owner's, at U28 of the exchange of 2026-10-22: domestic and
   international politics as the domain where "regime ecology" becomes

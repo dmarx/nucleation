@@ -59,6 +59,7 @@ summary: >-
   recomputed.
 works:
 - governance-of-possibility
+- governance-of-becoming
 ---
 
 # CLAIM-521: Coupling strength hides maintenance stability

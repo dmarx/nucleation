@@ -23,6 +23,8 @@ date: '2026-11-28'
 line:
 - scholarly-publishing
 - distributed-agency
+works:
+- organizational-origins-of-misalignment
 complements:
 - CLAIM-1405
 - CLAIM-1244
@@ -48,6 +50,7 @@ summary: >-
   held no claim that cheap generation shifts the work of assurance
   downstream. The claim is the owner's; the filing's wording.
 ---
+<!-- inactive-ok-file: CLAIM-1436 — Proposed; cited in the note of 2026-12-06 -->
 <!-- inactive-ok-file: CLAIM-1528 — Proposed; cited in the note of 2026-12-02 -->
 
 <!-- inactive-ok-file: CLAIM-1405 CLAIM-1244 CLAIM-705 THEORY-1651 — Proposed, Deferred or Skimmed; the held entries it names -->
@@ -154,3 +157,24 @@ A's conjecture that the best automation targets "reducing the burden of
 establishing justified trust" is [LEAD-347](../leads.d/LEAD-347.md), which advances this claim.
 No change proposed. The note is the assistant's (Claude, in this session),
 reporting A's (ChatGPT's) text.
+
+## Note of 2026-12-06: the exchange "Contemporary Advertising Ecosystem", A13 §6
+
+A13 §6 (exchange l.3540-3554), at the owner's U10 ("relate to the
+want-like distinction, the collapse of investigative journalism, and the
+rise of authoritarianism"), sets "production constrained by
+truth-seeking" against "production selected for motivational efficacy"
+and cites this claim: "The distinction also relates to the record's
+account of assurance-burden displacement in CLAIM-1530. An organization
+attempting to establish the accuracy of a claim must bear substantial
+epistemic costs that an organization interested principally in
+circulating the claim need not bear to the same extent." A13's candidate
+B, "Asymmetric epistemic selection" (l.3781), says it "Connects
+[CLAIM-1522](CLAIM-1522.md), [CLAIM-656](CLAIM-656.md) and CLAIM-1530." The use stretches the claim. This
+claim is about work moving from the producer of an artifact to its
+reviewer; A's point is a difference in cost between two producers
+competing for distribution, and nothing moves onto a reviewer. The
+nearer held entry is [CLAIM-1436](CLAIM-1436.md): "because producing a claim costs less
+than checking it, an influencer who can produce cheaply ... shifts the
+load of legibility onto the evaluator", with "firehose propaganda" among
+its flooding tactics. The claim is unchanged.

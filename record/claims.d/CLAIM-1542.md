@@ -21,6 +21,9 @@ date: '2026-11-28'
 line:
 - scholarly-publishing
 - readiness
+works:
+- political-economy-of-alignment
+- organizational-origins-of-misalignment
 rests_on:
 - CLAIM-1530
 complements:
@@ -51,6 +54,8 @@ summary: >-
   gamed-evaluator structure with the producer as optimizer
   ([CLAIM-1393](CLAIM-1393.md)). The wording is A's (ChatGPT, in the exchange "Explain Questions Answer Game"); adopting it is the owner's call.
 ---
+
+<!-- inactive-ok-file: CLAIM-1497 — Proposed; the compounding A23 §VII.3 joins to it -->
 
 <!-- inactive-ok-file: CLAIM-1530 DISTINCTION-009 — filed from the same exchange, Proposed, Open or Deferred -->
 <!-- inactive-ok-file: CLAIM-1288 CLAIM-1393 CLAIM-1458 — Proposed, Deferred or Skimmed; the held entries it names -->
@@ -108,3 +113,30 @@ assurance takes priority in conference reviewing or code review is
 an empirical question, and this claim's `defeated_if` should be read
 with that in mind. The wording is the assistant's (Claude, in this
 session); adopting it is the owner's call.
+
+## Note of 2026-12-06: the exchange "Contemporary Advertising Ecosystem", A23 §VII.2, A25 §6 and A35 §8
+
+Three applications, each faithful to the claim's second pathology,
+generative favouritism.
+
+- A23 §VII.2, coding assistants: "In an LLM-mediated ecosystem,
+  open-source projects may increasingly optimize for being selected by
+  coding assistants." "But the criteria favoring a project in generated
+  software need not coincide with the criteria that make it secure,
+  maintainable or responsive to its community." A23 §VII.3 joins it to
+  [CLAIM-1497](CLAIM-1497.md)'s compounding.
+- A25 §6, campaign finance, as "a political analogue of generative
+  favoritism": a table of levels of influence (electoral, curatorial,
+  organizational, developmental, constitutional), and "whether political
+  institutions adapt to the criteria through which they acquire the
+  resources necessary to remain viable".
+- A35 §8 (exchange l.11337-11349), creators under advertiser suitability:
+  "productive processes develop in response to the criteria through which
+  their resources are allocated. The outcome can be a form of
+  **generative favoritism**".
+
+Bearing: the claim states favouritism for producers optimizing against
+curators. A applies it wherever resources are allocated by criteria that
+producers can learn. That generalization is A's, and the claim's
+reviewer-capacity half is not used in any of the three. No change
+proposed. The note is the assistant's (Claude, in this session), reporting A's (ChatGPT's) text; any change it proposes waits on the owner.

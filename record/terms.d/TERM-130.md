@@ -108,3 +108,17 @@ of arrangements with the same present corrective capability, one inside
 practised procedures, independent expertise). [CLAIM-686](../claims.d/CLAIM-686.md) (Proposed), on
 where a dependent's claims fail of legibility, efficacy or
 correctability, is the nearest claim that could be restated in it.
+
+## Note of 2026-12-06: the exchange "Contemporary Advertising Ecosystem", A17 §9
+
+A17 §9 (exchange l.5269-5291), at the owner's U14, makes investigative
+journalism part of the infrastructure of this term for those without the
+means to substantiate a claim: "Freedom of speech alone cannot guarantee
+those capabilities. A person may be free to complain while being unable to
+investigate, substantiate, publicize or obtain redress for the matter
+complained of. … Its deterioration does not remove people's moral
+standing. It can impair the institutional realization of that standing."
+A19 §8 adds the temporal side: a claim keeps its standing when attention
+moves on, while the ability to obtain redress depends on salience
+([CLAIM-tmpw60tr](../claims.d/CLAIM-tmpw60tr.md)). Both are applications in A's voice that support the
+term's "resource-bounded" clause. No change proposed. The wording of the note is the assistant's (Claude, in this session); any change it proposes waits on the owner.

@@ -47,6 +47,9 @@ date: '2026-11-17'
 line:
 - organizational-normativity
 - rightful-power
+works:
+- governance-of-becoming
+- organizational-origins-of-misalignment
 bears_on:
 - QUESTION-483
 grounds:

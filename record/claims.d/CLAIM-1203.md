@@ -26,6 +26,9 @@ line:
 - readiness
 - learning-and-inquiry
 - formal-apparatus
+works:
+- governance-of-becoming
+- organizational-origins-of-misalignment
 bears_on:
 - QUESTION-520
 rests_on:

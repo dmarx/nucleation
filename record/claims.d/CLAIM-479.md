@@ -32,6 +32,9 @@ tags:
 date: '2026-10-27'
 line:
 - record-as-apparatus
+works:
+- from-obstruction-to-reorganization
+- organizational-origins-of-misalignment
 grounds:
 - CASE-131
 complements:
@@ -48,7 +51,7 @@ summary: >-
   in which the rigidity of a relation outran what its relata meant and the
   grammar was amended.
 ---
-<!-- inactive-ok-file: CLAIM-184 CLAIM-478 — Proposed; the explanations of the asymmetry, cited as open -->
+<!-- inactive-ok-file: CLAIM-184 — Proposed; the explanations of the asymmetry, cited as open -->
 
 # CLAIM-479: Typed relations are more constrained than relata
 

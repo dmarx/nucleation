@@ -49,6 +49,9 @@ date: '2026-11-20'
 line:
 - record-as-apparatus
 - records-of-inquiry
+works:
+- from-obstruction-to-reorganization
+- organizational-origins-of-misalignment
 grounds:
 - CASE-300
 summary: >-

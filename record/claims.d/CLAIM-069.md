@@ -33,10 +33,10 @@ date: '2026-10-09'
 line:
 - pragmatic-transport
 - formal-apparatus
-superseded_by:
-- ARG-022
 works:
 - what-survives-translation
+superseded_by:
+- ARG-022
 grounds:
 - LIT-777
 - THEORY-168
@@ -84,3 +84,22 @@ The owner ruled this granted claim Proposed rather than narrowing its title. Wha
 ## Note of 2026-10-28: moved to [ARG-022](../arguments.d/ARG-022.md)
 
 This claim reads a source and says the manuscript leans on the 2016 paper for a scope it does not have. [THEORY-168](../theory.d/THEORY-168.md) already holds the reading, so the objection moved to [ARG-022](../arguments.d/ARG-022.md), from [LIT-777](../literature.d/LIT-777.md) and [THEORY-168](../theory.d/THEORY-168.md) to [CLAIM-037](CLAIM-037.md), form source, Proposed, as the owner's ruling of 2026-10-27 left it. The text above is unchanged.
+
+## Note of 2026-12-07: out of what-survives-translation, which its successor holds
+
+Re-read at the owner's request under [ADR-tmpwc5v5](../decisions.d/ADR-tmpwc5v5.md) as revised on 2026-12-07 (a
+citation of a Superseded entry passes to its successor): the workbench entry of 2026-10-09 cites it for Contextuality-by-Default's 2016 criterion; its text moved unchanged into [ARG-022](../arguments.d/ARG-022.md) ([ADR-061](../decisions.d/ADR-061.md)). The passage
+draws on nothing that [ARG-022](../arguments.d/ARG-022.md) does not hold, and [ARG-022](../arguments.d/ARG-022.md) is a member of what-survives-translation, so
+this entry leaves the work. The note is the assistant's (Claude, in this
+session).
+
+## Note of 2026-12-07: what-survives-translation restored
+
+At the owner's word of 2026-12-07: "retiring in the status should be
+sufficient without modifying field values like this that might be useful
+for reconstructing provenance". This entry was a member of what-survives-translation
+before it was superseded, so the work is restored to its `works:` as
+provenance. The work's page leaves it out by status ([ADR-tmpwc5v5](../decisions.d/ADR-tmpwc5v5.md)). Its
+successor remains the in-force member that the work's citations pass to.
+The note above that took the work out is left as written. The note is the
+assistant's (Claude, in this session).

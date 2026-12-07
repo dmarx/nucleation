@@ -40,7 +40,7 @@ summary: >-
   means. The wording is the assistant's (Claude, in this session);
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-819 CLAIM-478 CLAIM-829 CLAIM-845 CLAIM-840 CLAIM-826 ARG-125 CLAIM-157 SYNTHESIS-054 SYNTHESIS-048 SYNTHESIS-109 SYNTHESIS-083 CLAIM-799 CLAIM-827 CLAIM-837 CASE-301 CASE-305 SYNTHESIS-119 SYNTHESIS-120 — Proposed or new; the entries each sense points to -->
+<!-- inactive-ok-file: CLAIM-829 CLAIM-845 CLAIM-840 CLAIM-826 ARG-125 CLAIM-157 SYNTHESIS-054 SYNTHESIS-048 SYNTHESIS-109 SYNTHESIS-083 CLAIM-799 CLAIM-827 CLAIM-837 CASE-301 CASE-305 SYNTHESIS-119 SYNTHESIS-120 — Proposed or new; the entries each sense points to -->
 <!-- inactive-ok-file: CLAIM-1196 CLAIM-1174 — new; filed from the owner's U6 of 2026-11-22, cited in the note of that date -->
 
 # TERM-138: separation

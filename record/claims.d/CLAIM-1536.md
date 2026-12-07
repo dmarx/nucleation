@@ -29,6 +29,9 @@ line:
 - organizational-normativity
 - records-of-inquiry
 - scholarly-publishing
+works:
+- political-economy-of-alignment
+- organizational-origins-of-misalignment
 complements:
 - CLAIM-657
 - CLAIM-1572
@@ -49,6 +52,7 @@ summary: >-
   record holds the related route by which costly discovery leaves
   questions unasked without anyone being censored ([CLAIM-657](CLAIM-657.md)). The wording is A's (ChatGPT, in the exchange "Explain Questions Answer Game"); adopting it is the owner's call.
 ---
+
 <!-- inactive-ok-file: CLAIM-1572 — not in force; named in the line-hygiene history note as relation targets -->
 
 <!-- inactive-ok-file: CLAIM-1540 DISTINCTION-009 CLAIM-1532 — filed from the same exchange, Proposed, Open or Deferred -->
@@ -73,3 +77,30 @@ That A7's placement of quality assurance inside curation stands. The
 owner's U5 separates them ([CLAIM-1532](CLAIM-1532.md)): verification of artifacts is
 quality assurance, and collection-level adequacy is what is left to
 curation.
+
+## Note of 2026-12-06: the exchange "Contemporary Advertising Ecosystem", A23 §III, A25 §8 and A35 §4
+
+A23 §III applies this claim to assistants carrying advertising. Of three
+responses to a request for a database architecture, one comparing
+alternatives, one describing a favoured one accurately, one implementing
+it: "The second and third responses need not contain factual errors. The
+pathology resides in the organization of the inquiry". "A fact-checker
+could verify every sentence in the answer while failing to establish
+whether the inquiry was adequately organized." "The relevant unit of
+evaluation is not just the answer. It is the **trajectory of inquiry and
+action**."
+
+A25 §8 builds dark curation ([TERM-tmpn6vim](../terms.d/TERM-tmpn6vim.md)) on it: "Under CLAIM-1536,
+every individual statement could be correct while the resulting
+representation of the world remains systematically inadequate." A35 §4
+(exchange l.11147-11161) gives a search case, a person searching about
+chronic exhaustion. "Even when every advertised product is legitimate and
+every claim accurate, the resulting environment can still
+disproportionately facilitate commercially actionable responses. The
+pathology concerns the distribution of available pathways, not simply
+factual correctness."
+
+Bearing: faithful applications. The addition is A23's: the collection to
+be judged includes the actions an agentic assistant takes, not only the
+artifacts it shows, so adequacy extends from a collection to a
+trajectory. No change proposed. The note is the assistant's (Claude, in this session), reporting A's (ChatGPT's) text; any change it proposes waits on the owner.

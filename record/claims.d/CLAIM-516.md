@@ -29,6 +29,9 @@ date: '2026-10-31'
 line:
 - distributed-agency
 - formal-apparatus
+works:
+- governance-of-becoming
+- from-obstruction-to-reorganization
 uses:
 - TERM-070
 complements:

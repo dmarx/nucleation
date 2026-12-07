@@ -40,7 +40,7 @@ summary: >-
   reason to read the work sooner (the owner, 2026-12-02). The wording is the
   assistant's (Claude, in this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: LIT-3375 CLAIM-728 CLAIM-1210 — Deferred or Proposed; the unread source and the entries the expected account is read against -->
+<!-- inactive-ok-file: LIT-3375 CLAIM-728 — Deferred or Proposed; the unread source and the entries the expected account is read against -->
 
 # THEORY-2403: AI misalignment is incomplete contracting, which humans complete with external normative structure
 
@@ -89,3 +89,9 @@ That the work states it, until the work is read; whatever rests on it is as
 provisional as it is. It is a short conference paper that proposes a framing
 and a research direction; it gives no construction of a system that reads
 normative structure.
+
+## Note of 2026-12-05: Krier (2026), read
+
+<!-- inactive-ok-file: THEORY-tmpc3kyj — Proposed; the readings filed from Krier (2026) and the entries this note sets beside it -->
+
+Qualifies, no edge. Krier (2026), read in full ([NOTE-tmp399dn](../notes.d/NOTE-tmp399dn.md)), cites the paper for the diagnosis: "complex human objectives are hard to specify and monitor completely, what Dylan Hadfield-Menell and Gillian Hadfield frame as incomplete contracts" (p.18). That agrees with the expected account's first part, second-hand, so the promote_when is not met. His remedy differs from the second part: not systems able to draw on external normative structure, but "managing discretion structurally, just as law and organizations deal with similar problems" (p.18), by limiting authority ([THEORY-tmpc3kyj](THEORY-tmpc3kyj.md)). The two remedies are compatible; Krier's puts the external structure around the model rather than inside it.

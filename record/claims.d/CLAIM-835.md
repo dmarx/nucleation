@@ -44,6 +44,8 @@ tags:
 date: '2026-11-21'
 line:
 - learned-structure
+works:
+- from-obstruction-to-reorganization
 complements:
 - CLAIM-450
 grounds:

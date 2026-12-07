@@ -23,6 +23,8 @@ date: '2026-11-26'
 line:
 - records-of-inquiry
 - learning-and-inquiry
+works:
+- organizational-origins-of-misalignment
 rests_on:
 - CLAIM-762
 bears_on:

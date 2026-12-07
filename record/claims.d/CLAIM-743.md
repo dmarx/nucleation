@@ -37,6 +37,9 @@ date: '2026-11-17'
 line:
 - distributed-agency
 - organizational-normativity
+works:
+- governance-of-becoming
+- organizational-origins-of-misalignment
 rests_on:
 - CLAIM-361
 complements:

@@ -26,6 +26,9 @@ date: '2026-11-02'
 line:
 - will-organization
 - formal-apparatus
+works:
+- from-obstruction-to-reorganization
+- organizational-origins-of-misalignment
 rests_on:
 - CLAIM-414
 complements:

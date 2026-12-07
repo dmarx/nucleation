@@ -1,6 +1,6 @@
 ---
 number: 1979
-status: Proposed
+status: Active
 formerly:
 - THEORY-tmpo5it2
 promote_when: >-
@@ -16,7 +16,16 @@ statement: >-
   leaves out, the residual control right, belongs to the owner of the
   relevant non-human assets, and allocating it moves bargaining power
   between the parties and so their incentives to invest in the relationship
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Promoted to Active on 2026-12-07 by the assistant's judgement of
+    stability, at the owner's word that promote_when is a guide and the
+    record decides for itself whether a reading is stable: Hart's own
+    statement of the canonical account, read; the residual-control
+    definition is standard. Its promote_when is not met as written.
 tags:
 - game-theory
 - society-and-governance

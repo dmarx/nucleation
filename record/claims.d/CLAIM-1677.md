@@ -32,6 +32,8 @@ line:
 - nucleating-argument
 - records-of-inquiry
 - distributed-agency
+works:
+- organizational-origins-of-misalignment
 rests_on:
 - CLAIM-177
 - CLAIM-1681

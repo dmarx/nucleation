@@ -41,6 +41,7 @@ line:
 - readiness
 works:
 - governance-of-becoming
+- organizational-origins-of-misalignment
 complements:
 - CLAIM-075
 summary: >-
@@ -52,6 +53,7 @@ summary: >-
   inaction transforms. The wording is A's (ChatGPT, in the exchange "Memes,
   Contracts, and Systemic Normativity"); adopting it is the owner's call.
 ---
+
 
 <!-- inactive-ok-file: CLAIM-1104 THEORY-885 — Proposed, Deferred or Rejected; filed or cited in the filing of the exchange 'Memes, Contracts, and Systemic Normativity', whatever their standing -->
 
@@ -115,3 +117,20 @@ constraints", as its caption says. Without uncertainty it cannot represent
 the reason conservatives give for caution. [CLAIM-1246](CLAIM-1246.md) adds it, and
 finds that the scrutiny is symmetric only once irreversibility is priced on
 both sides.
+
+## Note of 2026-12-06: the exchange "Contemporary Advertising Ecosystem", A32 §1
+
+A32 §1 (exchange l.9786-9788), on the federal research and education cuts
+([CASE-172](../cases.d/CASE-172.md)): "Nucleation allows us to evaluate the organizational
+consequences of these interventions separately from their stated
+purposes. In particular, reducing an institution's operating costs,
+changing its priorities and preserving the capabilities it realizes are
+three distinct achievements." That is this claim applied to a political
+restructuring, with cost and priority added beside structure as things
+that can be kept or changed without keeping capacity. A32 §12 gives the
+asymmetry that makes the difference matter: "A research program can be
+terminated administratively in a matter of days. Reconstructing its
+expertise, infrastructure and relationships can take years"
+(l.10131). No change proposed. The note is the assistant's (Claude, in
+this session), reporting A's (ChatGPT's) text; adopting what it reports
+is the owner's call.

@@ -50,6 +50,10 @@ date: '2026-11-11'
 line:
 - pragmatic-transport
 - formal-apparatus
+works:
+- governance-of-becoming
+- from-obstruction-to-reorganization
+- organizational-origins-of-misalignment
 rests_on:
 - CLAIM-107
 - CLAIM-270

@@ -30,6 +30,8 @@ date: '2026-12-02'
 line:
 - learning-and-inquiry
 - record-as-apparatus
+works:
+- organizational-origins-of-misalignment
 rests_on:
 - CLAIM-761
 uses:
@@ -108,3 +110,22 @@ That model-level learning is unnecessary, or that the record's learning
 substitutes for it. That the capability gained stays when the model is
 replaced. Whether it does depends on whether the new model can use the
 record, which is an empirical question.
+
+## Note of 2026-12-05: the exchange "Universal Memory Schema Argument", A6 §1 and A7 §6.1
+<!-- inactive-ok-file: CLAIM-1637 — Proposed; cited in the note of 2026-12-05 -->
+
+A6 §1 (lines 1586-1604) offers tokenizer adaptation as "a neighboring
+computational research program": "The medical adaptation results suggest that
+changes to the tokenizer, together with the associated embedding and training
+changes, can partially substitute for more extensive parametric adaptation."
+A keeps the claim's own bar: "The important qualification is that the medical
+studies do not directly demonstrate learning with *all* model parameters held
+fixed. That stronger claim still requires the matched comparison specified in
+CLAIM-1595." That reading of this claim's defeated_if is faithful. What the
+studies motivate is narrower: "the allocation of learning work across
+components matters". A7 §6.1 states it as "Organizational substitution" and
+adds that changing the vocabulary is a designer's intervention, not the
+system's own learning. A7 §16's Experiment A, filed in this batch as a lead
+that advances this claim and [CLAIM-1637](CLAIM-1637.md), is the matched comparison. None of
+the medical studies is read on the record. The note is A's reading, relayed
+by the assistant (Claude, in this session). No change proposed.

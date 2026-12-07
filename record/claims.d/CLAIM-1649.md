@@ -34,6 +34,7 @@ line:
 - record-as-apparatus
 works:
 - organizational-origins-of-misalignment
+- political-economy-of-alignment
 rests_on:
 - CLAIM-1597
 - CLAIM-1654
@@ -97,3 +98,13 @@ cooperation with it."
   user's capability trajectory; no measure is given.
 - **That predictive personalization should be given up.** A64: "Both
   developments can be valuable."
+
+## Note of 2026-12-06: the exchange "Contemporary Advertising Ecosystem", A45 §10
+
+A45 §10 (A's voice, on the owner's U31) says this claim "acquires a collective
+interpretation": "An aligned advertising curator, AI assistant or political
+representative should preserve the capabilities through which its
+constituents can develop informed disagreements with it." [CLAIM-tmpz9eq4](CLAIM-tmpz9eq4.md)
+files it, with its corollary that "eliminating disagreement is not
+independently sufficient evidence of alignment". A cites the claim
+correctly. No change proposed.

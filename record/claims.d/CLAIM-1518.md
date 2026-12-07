@@ -24,6 +24,9 @@ tags:
 date: '2026-11-28'
 line:
 - organizational-affect
+works:
+- political-economy-of-alignment
+- organizational-origins-of-misalignment
 objects_to:
 - CLAIM-1512
 rests_on:

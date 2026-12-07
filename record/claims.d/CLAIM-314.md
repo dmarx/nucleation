@@ -46,6 +46,9 @@ tags:
 - databases
 date: '2026-10-15'
 line: nucleating-argument
+works:
+- governance-of-becoming
+- organizational-origins-of-misalignment
 objects_to:
 - CLAIM-308
 grounds:

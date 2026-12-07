@@ -54,6 +54,9 @@ date: '2026-11-21'
 line:
 - formal-apparatus
 - learned-structure
+works:
+- from-obstruction-to-reorganization
+- organizational-origins-of-misalignment
 rests_on:
 - CLAIM-813
 grounds:
@@ -81,7 +84,7 @@ summary: >-
 
 <!-- inactive-ok-file: THEORY-2166 — new; the reading of 2026-11-21 -->
 <!-- inactive-ok-file: CLAIM-813 CASE-302 CLAIM-825 THEORY-2160 — Proposed, new or Deferred; filed with this claim, or works registered from the exchange and not yet read -->
-<!-- inactive-ok-file: ARG-134 THEORY-2155 THEORY-2157 — Proposed or Rejected entries filed on 2026-11-21 from the exchange "Rich Get Richer Power Laws" and from the readings of its works, or Deferred works not yet read -->
+<!-- inactive-ok-file: ARG-134 THEORY-2155 — Proposed or Rejected entries filed on 2026-11-21 from the exchange "Rich Get Richer Power Laws" and from the readings of its works, or Deferred works not yet read -->
 
 <!-- inactive-ok-file: THEORY-2167 — Proposed or new; the reading of the 2023 review by Quinn and colleagues, 2026-11-22 -->
 

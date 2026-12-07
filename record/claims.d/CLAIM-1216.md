@@ -28,6 +28,9 @@ date: '2026-11-24'
 line:
 - dependence-and-domination
 - transient-support
+works:
+- governance-of-becoming
+- organizational-origins-of-misalignment
 complements:
 - CLAIM-1210
 - CLAIM-603
@@ -46,7 +49,7 @@ summary: >-
   Systemic Normativity'); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-1210 CLAIM-603 CLAIM-1219 — Proposed; the owner's thesis this develops, the held capability-loss claim, and the identification claim filed with this from A20 -->
+<!-- inactive-ok-file: CLAIM-603 CLAIM-1219 — Proposed; the owner's thesis this develops, the held capability-loss claim, and the identification claim filed with this from A20 -->
 
 # CLAIM-1216: Expectations can be structural, not represented
 

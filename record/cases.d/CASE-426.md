@@ -37,7 +37,7 @@ summary: >-
   Normativity"); adopting them is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-690 CLAIM-713 CLAIM-731 CLAIM-1288 LIT-3222 TERM-122 — Proposed, Deferred or new; filed or registered with the exchange 'Memes, Contracts, and Systemic Normativity', cited whatever their standing -->
+<!-- inactive-ok-file: CLAIM-713 CLAIM-731 CLAIM-1288 LIT-3222 TERM-122 — Proposed, Deferred or new; filed or registered with the exchange 'Memes, Contracts, and Systemic Normativity', cited whatever their standing -->
 
 # CASE-426: Google SRE's cap on operational work
 

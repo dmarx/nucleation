@@ -106,6 +106,7 @@ line:
 works:
 - capability-restraint-relational-freedom
 - governance-of-becoming
+- organizational-origins-of-misalignment
 rests_on:
 - CLAIM-703
 complements:
@@ -138,7 +139,7 @@ summary: >-
 <!-- inactive-ok-file: LIT-2692 LIT-2682 LIT-2708 — Deferred; registered unread from the same exchange -->
 <!-- inactive-ok-file: TERM-127 CASE-288 — filed from the continuation of the same exchange on 2026-11-17, Proposed -->
 <!-- inactive-ok-file: CLAIM-614 CLAIM-670 — Proposed; the record's nearest entries, cited with their standing -->
-<!-- inactive-ok-file: CLAIM-690 TERM-123 — Proposed; the record's dependence and exploitation entries, cited with their standing -->
+<!-- inactive-ok-file: TERM-123 — Proposed; the record's dependence and exploitation entries, cited with their standing -->
 <!-- inactive-ok-file: CLAIM-1558 CLAIM-1554 — Proposed; filed from the exchange "Hyper Palatable Foods Explained" on 2026-11-28 -->
 
 # CLAIM-713: Moral commitment is an exploitable resource

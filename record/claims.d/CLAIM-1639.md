@@ -170,3 +170,40 @@ condition in all 20,000.
 - **Nothing about which schema a user should have.** That needs the later
   demands, which the user "may not yet know" (A41 §4, in [CLAIM-1611](CLAIM-1611.md)).
   The route from this claim to [CLAIM-1611](CLAIM-1611.md) is [ARG-280](../arguments.d/ARG-280.md).
+
+## Note of 2026-12-05: the exchange "Universal Memory Schema Argument", A5 §9 and A7 §§9, 10.1, 14.2
+<!-- inactive-ok-file: CLAIM-1746 — Proposed; cited in the note of 2026-12-05 -->
+
+A7 §9 (lines 2553-2627) states for representations generally what this
+claim states for memory schemas, without citing it: "**Proposition V —
+Developmental nonuniversality.** Where representational acquisitions alter
+the capabilities and subsequent activities of their consumers,
+representational adequacy depends not only on present demands but also on
+the trajectories those acquisitions enable or foreclose." Its §9.1
+construction is a stipulated reversal: two primitives at acquisition cost 10.
+A saves 3 per period on the present workload; B saves nothing there but
+yields 8 per period from activities it makes reachable. Over ten periods A
+nets 20 and B nets −10 on the present workload, or 70 counting what it opens
+(the assistant checked the arithmetic). That is [CLAIM-1575](CLAIM-1575.md)'s capability of zero
+present utility and positive utility under its own future, with tokens for
+capabilities. It adds a witness, not a new result.
+
+A5 §9 (lines 1369-1411) proposes a developmental objective for
+representational adaptation, the risk after adaptation plus weighted data,
+training, inference, amendment and maintenance costs, and says of the
+amendment term: "The amendment term accounts for investments already
+embodied in the existing organization", so "The relevant optimum is therefore
+not simply a function of the desired endpoint. It also depends on the
+developmental path by which that endpoint is reached." A7 §10.1 writes the
+transition cost as A(r, r′; z), conditional on the accumulated organization
+z: "A representation that would have been preferable if selected initially
+may no longer be the preferable representation to adopt." This claim's
+construction is a case of that term: the compiled schema's migration cost is
+what makes it developmentally inadequate. A7 §14.2 extends the objective over
+a horizon of organizational interventions and warns that it "cannot simply
+reward performance on whatever tasks the system happens to encounter", since
+"A developmental policy could improve its score by narrowing the distribution
+of activities to those it already performs well". That warning is
+[CLAIM-1746](CLAIM-1746.md)'s. A says the objective "is not offered as a universal welfare
+function. It is a formal scaffold". The note is A's reading, relayed by the
+assistant (Claude, in this session). No change proposed.

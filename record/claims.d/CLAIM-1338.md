@@ -39,6 +39,9 @@ date: '2026-11-24'
 line:
 - records-of-inquiry
 - scholarly-publishing
+works:
+- governance-of-becoming
+- organizational-origins-of-misalignment
 summary: >-
   The owner's thesis at U32 of the exchange "Memes, Contracts, and
   Systemic Normativity" (2026-11-24), on A49's fourteen-article series:

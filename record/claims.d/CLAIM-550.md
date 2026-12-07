@@ -55,6 +55,9 @@ date: '2026-11-04'
 line:
 - will-organization
 - formal-apparatus
+works:
+- governance-of-becoming
+- organizational-origins-of-misalignment
 rests_on:
 - CLAIM-347
 complements:
@@ -161,6 +164,6 @@ depends on κ. If α_i < 0 the inequality reverses.
 
 ## Note of 2026-11-28: the exchange "Hyper Palatable Foods Explained", U9–A14, U10–A16
 
-<!-- inactive-ok-file: CASE-437 CLAIM-1544 CLAIM-1549 — Proposed, Deferred, Unfetched or new; cited in this note from the exchange "Hyper Palatable Foods Explained" -->
+<!-- inactive-ok-file: CASE-437 CLAIM-1544 — Proposed, Deferred, Unfetched or new; cited in this note from the exchange "Hyper Palatable Foods Explained" -->
 
 Two turns of the exchange (ChatGPT) apply this claim's threshold to speaking up. A14 §5: P(m_i→j | c) = σ(κ[z_i − θ_ij(c)]), with "Psychological safety could be one determinant of the communication threshold, although not its only determinant". A16 §15 makes the threshold depend on anticipated risk and expected impact, θ_ij = θ_i⁰ + λ_i r_ij − μ_i e_ij, with r and e learned from responses, "This follows the form of CLAIM-550". The application is faithful. The model it yields is [CASE-437](../cases.d/CASE-437.md); run, it shows a transient lag after reform and no lasting one ([CLAIM-1549](CLAIM-1549.md)). This claim's last clause, that raising a threshold "enlarges tolerance without relieving any demand", is the form of the exchange's point that suppressed reports are not resolved problems ([CLAIM-1544](CLAIM-1544.md)). The reading is the assistant's (Claude, in this session). No status change.

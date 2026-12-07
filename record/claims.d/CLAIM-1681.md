@@ -34,6 +34,8 @@ date: '2026-12-02'
 line:
 - organizational-normativity
 - rightful-power
+works:
+- organizational-origins-of-misalignment
 answers:
 - QUESTION-480
 rests_on:
@@ -55,7 +57,7 @@ summary: >-
   owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-739 CLAIM-1212 — Proposed; the general split this claim instances, and the held claim that reliance alone grounds nothing -->
+<!-- inactive-ok-file: CLAIM-739 — Proposed; the general split this claim instances, and the held claim that reliance alone grounds nothing -->
 
 # CLAIM-1681: A duty to a common beneficiary can ground a duty to a co-provider
 

@@ -45,6 +45,10 @@ date: '2026-10-15'
 line:
 - pragmatic-transport
 - nucleating-argument
+works:
+- governance-of-becoming
+- from-obstruction-to-reorganization
+- organizational-origins-of-misalignment
 grounds:
 - THEORY-337
 - THEORY-335

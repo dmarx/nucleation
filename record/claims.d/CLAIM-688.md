@@ -66,6 +66,7 @@ line:
 - dependence-and-domination
 works:
 - capability-restraint-relational-freedom
+- organizational-origins-of-misalignment
 rests_on:
 - CLAIM-457
 complements:

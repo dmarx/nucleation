@@ -47,6 +47,8 @@ line:
 - record-as-apparatus
 - distributed-agency
 - realizability
+works:
+- organizational-origins-of-misalignment
 grounds:
 - CASE-348
 bears_on:

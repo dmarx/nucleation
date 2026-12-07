@@ -34,7 +34,7 @@ summary: >-
   is carried in the body as A's.
 ---
 <!-- inactive-ok-file: CLAIM-737 CLAIM-746 CLAIM-723 — filed from the same exchange, Proposed or new -->
-<!-- inactive-ok-file: CLAIM-680 CLAIM-671 TERM-124 — Proposed; the record's nearest entries, cited with their standing -->
+<!-- inactive-ok-file: CLAIM-680 TERM-124 — Proposed; the record's nearest entries, cited with their standing -->
 <!-- inactive-ok-file: CLAIM-748 — filed from the same exchange, Proposed or new -->
 
 # QUESTION-485: From where does a relationship, a capability or a restriction derive its legitimacy, and from where its adequacy?

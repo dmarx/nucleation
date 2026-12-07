@@ -45,6 +45,9 @@ date: '2026-11-20'
 line:
 - record-as-apparatus
 - realizability
+works:
+- from-obstruction-to-reorganization
+- organizational-origins-of-misalignment
 grounds:
 - CASE-300
 bears_on:

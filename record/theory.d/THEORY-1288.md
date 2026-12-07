@@ -23,8 +23,8 @@ source:
 - LIT-1934
 - LIT-1939
 - LIT-1924
-bears_on:
-- QUESTION-284
+answers:
+- QUESTION-tmp3wwvo
 summary: >-
   Baumgartner & Gebharter (2016), [LIT-1934](../literature.d/LIT-1934.md), pp. 10–13, 18–20, and
   Baumgartner & Casini (2017), [LIT-1939](../literature.d/LIT-1939.md), pp. 6–11; restated by

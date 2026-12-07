@@ -126,6 +126,7 @@ line:
 - distributed-agency
 works:
 - capability-restraint-relational-freedom
+- organizational-origins-of-misalignment
 complements:
 - CLAIM-624
 - CLAIM-709
@@ -154,7 +155,6 @@ summary: >-
 <!-- inactive-ok-file: LIT-2246 — Deferred; Young, unread -->
 <!-- inactive-ok-file: CLAIM-709 — filed with this claim, Proposed -->
 <!-- inactive-ok-file: TERM-127 — filed from the continuation of the same exchange on 2026-11-17, Proposed -->
-<!-- inactive-ok-file: CLAIM-671 — Proposed; a neighbour, cited with its standing -->
 <!-- inactive-ok-file: CLAIM-624 CLAIM-445 THEORY-147 — Proposed; the neighbours, cited with their standing -->
 
 # CLAIM-708: Who structures a wrong answers for it too

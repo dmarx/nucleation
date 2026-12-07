@@ -39,6 +39,8 @@ date: '2026-11-24'
 line:
 - readiness
 - formal-apparatus
+works:
+- governance-of-possibility
 rests_on:
 - CLAIM-921
 grounds:

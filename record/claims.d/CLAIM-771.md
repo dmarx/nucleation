@@ -79,7 +79,7 @@ summary: >-
   owner's call.
 ---
 <!-- inactive-ok-file: THEORY-2140 THEORY-2145 THEORY-2144 THEORY-2132 THEORY-2134 THEORY-1030 — Proposed; readings this claim now rests on -->
-<!-- inactive-ok-file: CLAIM-767 CLAIM-478 CLAIM-774 CLAIM-781 — Proposed or Deferred; the claims this rests on and the works read only by abstract -->
+<!-- inactive-ok-file: CLAIM-767 CLAIM-774 CLAIM-781 — Proposed or Deferred; the claims this rests on and the works read only by abstract -->
 
 # CLAIM-771: Transformer depth: coarse stages, robust middle
 

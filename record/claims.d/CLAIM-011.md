@@ -19,6 +19,9 @@ date: '2026-10-08'
 line:
 - pragmatic-transport
 - formal-apparatus
+works:
+- from-obstruction-to-reorganization
+- organizational-origins-of-misalignment
 objects_to:
 - CLAIM-117
 undercuts:

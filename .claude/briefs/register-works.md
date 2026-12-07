@@ -1,10 +1,16 @@
 ---
 name: register-works
-version: 1
+version: 2
 status: current
 purpose: >-
   Check a list of works a source names against the record, verify their identifiers, and register each one not held as a Deferred LIT, unread, in a shared tree.
 used:
+- date: '2026-12-05'
+  pr: https://github.com/dmarx/nucleation/pull/973
+  outcome: >-
+    Three registrars over about 56 works from A5 to A7 of the exchange on
+    Nucleation's account of an organism. The model file the brief named by
+    a temporary code no longer existed under it (fixed in v2).
 - date: '2026-12-02'
   pr: https://github.com/dmarx/nucleation/pull/930
   outcome: >-
@@ -83,7 +89,10 @@ Other workers write in the same tree at the same time.
      OpenLibrary or WorldCat page).
    - A work that cannot be identified (no title, or no match): register
      nothing and report it.
-4. **Register it.** Fill in, modelled on `record/literature.d/LIT-tmp2drue.md`:
+4. **Register it.** Fill in, modelled on a recent Deferred LIT of the record, such as
+   `record/literature.d/LIT-3354.md` (find it by `formerly:` if staging
+   still holds it under a temporary code); never cite a model by a
+   temporary code, which promotion retires:
    - `status: Deferred`, with a `status_note`: "Registered {DATE} from the
      exchange "{EXCHANGE}" (A<n>); not read, at the owner's instruction
      that readings be filed Deferred." Add what the lookup showed about an
@@ -120,6 +129,9 @@ any service that refused you, then `FILES`.
 
 ## Known failure modes
 
+- **A model named by a temporary code** goes stale at the next
+  promotion. Name models by permanent codes.
+
 - **Crossref rate limits** (HTTP 429) a registrar after about a dozen
   calls in quick succession. Space calls, and use OpenAlex for the rest.
 - **Government and archive hosts refuse automated fetches** (ftc.gov,
@@ -127,6 +139,10 @@ any service that refused you, then `FILES`.
   host may go unconfirmed; report it rather than registering from memory.
 
 ## Changes
+
+- v2 (2026-12-05): the model LIT is named by its permanent code, with a
+  note to find it by `formerly:`; v1 named LIT-tmp2drue, which promotion
+  had renamed LIT-3354, and a registrar could not find it.
 
 - v1 (2026-12-02): written for the filing of the exchange "Philosophical
   Discourse on Care Transfer", where the owner asked that all readings be

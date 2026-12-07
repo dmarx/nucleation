@@ -63,6 +63,8 @@ date: '2026-11-20'
 line:
 - formal-apparatus
 - distributed-agency
+works:
+- organizational-origins-of-misalignment
 rests_on:
 - CLAIM-581
 grounds:
@@ -81,7 +83,7 @@ summary: >-
   assistant's (Claude, in this session); adopting it is the owner's call.
 ---
 <!-- inactive-ok-file: THEORY-1366 THEORY-1370 THEORY-2137 — Proposed; cited in the readings of 2026-11-21 -->
-<!-- inactive-ok-file: THEORY-1558 CLAIM-478 THEORY-196 — Proposed; the readings and claims this links -->
+<!-- inactive-ok-file: THEORY-1558 THEORY-196 — Proposed; the readings and claims this links -->
 
 # CLAIM-780: Log commute time converges to the budget tree
 

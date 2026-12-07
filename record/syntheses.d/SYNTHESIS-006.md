@@ -94,7 +94,7 @@ summary: >-
   the status review of 2026-11-06 gave it under the rulings the owner
   delegated.
 ---
-<!-- inactive-ok-file: CLAIM-478 CLAIM-157 — Proposed; components and a corroborating reading, cited with their standing -->
+<!-- inactive-ok-file: CLAIM-157 — Proposed; components and a corroborating reading, cited with their standing -->
 <!-- inactive-ok-file: ADR-077 — Proposed; the audit, the review and the decision that moved this entry -->
 
 # SYNTHESIS-006: Achievements form a partial order, not a nesting

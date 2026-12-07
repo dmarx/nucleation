@@ -28,6 +28,8 @@ date: '2026-11-27'
 line:
 - learning-and-inquiry
 - distributed-agency
+works:
+- organizational-origins-of-misalignment
 rests_on:
 - CLAIM-1360
 - CLAIM-1408

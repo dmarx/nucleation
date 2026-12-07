@@ -63,9 +63,11 @@ summary: >-
   assessment. The wording is A's; adopting it is the owner's call.
 works:
 - governance-of-possibility
+- governance-of-becoming
+- organizational-origins-of-misalignment
 ---
 <!-- inactive-ok-file: CLAIM-721 — filed from the exchange "Assess Depp Heard Abuse" (2026-11-17), new and Proposed -->
-<!-- inactive-ok-file: CLAIM-670 CLAIM-677 CLAIM-682 CLAIM-690 — Proposed; the record's nearest entries, cited with their standing -->
+<!-- inactive-ok-file: CLAIM-670 CLAIM-677 CLAIM-682 — Proposed; the record's nearest entries, cited with their standing -->
 
 # CLAIM-747: Options are not a neutral baseline
 

@@ -27,6 +27,8 @@ date: '2026-11-27'
 line:
 - learning-and-inquiry
 - readiness
+works:
+- organizational-origins-of-misalignment
 rests_on:
 - CLAIM-475
 - CLAIM-1360

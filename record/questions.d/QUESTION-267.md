@@ -29,9 +29,10 @@ summary: >-
   is whether such potential is valence, and whether it is a common form of
   organizational metric fixation and of addiction.
 ---
+<!-- inactive-ok-file: CLAIM-442 THEORY-062 — Proposed; named in the note of 2026-12-06 on the reading the owner chose for U11 -->
 <!-- inactive-ok-file: CLAIM-432 CLAIM-433 — Proposed; the readings and claims this note relates, cited as open -->
 <!-- inactive-ok-file: TERM-076 — Proposed; the term whose restriction this tests, cited as open -->
-<!-- inactive-ok-file: CLAIM-1566 CLAIM-437 CLAIM-442 CLAIM-1559 — Proposed; held claims and claims filed from the exchange "Hyper Palatable Foods Explained" on 2026-11-28 -->
+<!-- inactive-ok-file: CLAIM-1566 CLAIM-437 CLAIM-1559 — Proposed; held claims and claims filed from the exchange "Hyper Palatable Foods Explained" on 2026-11-28 -->
 
 # QUESTION-267: When the ordering that prevails a system's negotiation ranks its states by a proxy for its maintenance rather than by its maintenance, as a firm's potential metric may, is that valence, and is it the form that metric fixation in organizations and addiction in persons share?
 
@@ -183,3 +184,26 @@ already states. Nothing is filed as an answer, since A22 names the missing
 criterion and does not supply it; A22 §12 also cites [CLAIM-433](../claims.d/CLAIM-433.md) and [CLAIM-438](../claims.d/CLAIM-438.md)
 correctly for separating goal-conduciveness and motivational valence from
 pleasantness. The question stays Open.
+
+## Note of 2026-12-06: half an answer, and the other half's axis (the assistant's)
+
+[CLAIM-tmp6axvs](../claims.d/CLAIM-tmp6axvs.md), filed on the owner's U11 and the reading the owner chose,
+splits this question's proxy-keyed potential along two axes that cross.
+
+- **Model-based against cached control.** Outcome devaluation is the
+  criterion the question asks for on this axis: an ordering keyed to
+  predicted futures reorders at once, while one keyed to cached value
+  reorders only after relearning ([THEORY-062](../theory.d/THEORY-062.md); [LIT-584](../literature.d/LIT-584.md) shows 'wanting'
+  has both forms). Sensitized 'wanting' and a metric that kept winning
+  after its link to viability broke ([CASE-151](../cases.d/CASE-151.md)) both behave as cached
+  control on this test.
+- **Granted against claimed precedence** ([DISTINCTION-tmp332d7](../distinctions.d/DISTINCTION-tmp332d7.md)). Whether
+  a proxy's potential is granted is a separate question. Cross-sell was
+  granted by the bank's own incentive plan ([CASE-151](../cases.d/CASE-151.md)). An addict's
+  craving may not be granted. The question's two cases may therefore
+  differ on this axis while agreeing on the first.
+
+So the shared form the question looks for is cached control keyed to a
+proxy. Whether that form is a distinct kind of valence, or mis-keyed
+valence, may turn on the grant. The question stays Open. The wording of
+the note is the assistant's (Claude, in this session).

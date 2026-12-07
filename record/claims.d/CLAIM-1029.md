@@ -67,6 +67,8 @@ summary: >-
   assistant's (Claude, in this session); adopting it is the owner's call.
 works:
 - governance-of-possibility
+- governance-of-becoming
+- organizational-origins-of-misalignment
 ---
 <!-- inactive-ok-file: CLAIM-281 CLAIM-285 — Proposed; the claims tested and the built model, cited as open -->
 

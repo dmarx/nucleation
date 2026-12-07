@@ -71,6 +71,7 @@ summary: 'A42 §2 and A44 §3 of the exchange "Explain First Contact RL" (ChatGP
 works:
 - atlas
 - governance-of-possibility
+- organizational-origins-of-misalignment
 ---
 
 <!-- inactive-ok-file: CLAIM-1104 — Proposed; cited in this filing of 2026-11-23 (third share) -->

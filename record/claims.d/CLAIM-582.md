@@ -78,6 +78,10 @@ line:
 works:
 - governance-of-possibility
 - cost-structure-of-possibility
+- atlas
+- governance-of-becoming
+- from-obstruction-to-reorganization
+- organizational-origins-of-misalignment
 complements:
 - CLAIM-354
 - CLAIM-567

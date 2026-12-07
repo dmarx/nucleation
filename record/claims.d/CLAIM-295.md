@@ -51,6 +51,8 @@ line:
 - records-of-inquiry
 works:
 - cost-structure-of-possibility
+- from-obstruction-to-reorganization
+- organizational-origins-of-misalignment
 rests_on:
 - CLAIM-294
 - CLAIM-300

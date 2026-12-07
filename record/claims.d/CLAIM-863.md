@@ -40,6 +40,8 @@ date: '2026-11-22'
 line:
 - nucleating-argument
 - record-as-apparatus
+works:
+- from-obstruction-to-reorganization
 complements:
 - CLAIM-778
 summary: >-

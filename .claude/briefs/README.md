@@ -14,6 +14,8 @@ done. A brief is the message a worker gets for one part of that work.
 - **Parameters are named in the brief**, in a "Parameters" section, as
   `{NAME}`. Anything a run needs that the brief does not name is either a
   parameter to add or a sign that the brief is wrong.
+- **Cite each rule by its code** where the brief carries it (ADR-tmpqtcdk),
+  so that a search by code finds the brief when the rule changes.
 - **Record each use** in the brief's `used:` list: the date, the pull
   request, and one line on how it went.
 
@@ -56,6 +58,7 @@ used:
 | `register-works.md` | current | registering the works a source names as Deferred LITs, unread, after checking the record and verifying identifiers |
 | `expected-readings.md` | current | filing, from prior knowledge and unread, the accounts the record expects from registered works, marked as expected |
 | `provenance-repair.md` | current | adding missing `grounds` and `corroborates` edges so claims credit their prior literature |
+| `membership-sweep.md` | current | applying ADR-tmpwc5v5 (a citation is membership) to one work's manuscript: members added (claims filed for it included), mispairings noted, a curation entry |
 | `summary-polish.md` | retired | polishing summary drafts against their synthesis (replaced by `summary-from-view.md`) |
 
 The reader's brief for a single work stays in the read-and-file skill,

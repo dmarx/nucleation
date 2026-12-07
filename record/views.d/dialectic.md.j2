@@ -1,0 +1,83 @@
+{#- record/views.d/dialectic.md.j2: objections and replies, as one thread
+    each, across schemes (ADR-tmpow325, replacing the `dialectic` chain).
+    A claim's replies are the claims that object to it (`objects_to`), that
+    undercut an argument concluding it (`undercuts`, through the ARG), or
+    that deny a reading it is grounded in or corroborated by (`denies`,
+    through the THEORY). A chain walks one scheme, so it could reach the
+    last two only through patterns; here the template reads them directly.
+    Each claim is expanded once; a later appearance points back to it. -#}
+{% set facets = ["role", "status"] %}
+{% macro gather(c, out) -%}
+{%- for l in inbound(c, "objects_to") %}{% set _ = out.append([l.doc, ""]) %}{% endfor -%}
+{%- for g in inbound(c, "concludes") -%}
+{%- for u in inbound(g.doc, "undercuts") %}{% set _ = out.append([u.doc, "through " ~ g.doc.code]) %}{% endfor -%}
+{%- endfor -%}
+{%- for t in outbound(c, "grounds") + outbound(c, "corroborated_by") if t.doc.code is defined and t.doc.code.startswith("THEORY-") -%}
+{%- for d in inbound(t.doc, "denies") %}{% set _ = out.append([d.doc, "denies " ~ t.doc.code ~ (", which it rests on" if t.relation == "grounds" else ", which corroborates it")]) %}{% endfor -%}
+{%- endfor -%}
+{%- endmacro %}
+{% macro thread(c, depth, note, seen) %}
+{% if c.code in seen %}
+{{ "  " * depth }}- {{ c.code }} — {{ c.title }}, its thread above{{ " — " ~ note if note }}
+{% else %}
+{% set _ = seen.append(c.code) %}
+{{ "  " * depth }}- {{ c | step(facets) }}{{ " — " ~ note if note }}
+{% set out = [] %}{% set _ = gather(c, out) %}
+{% for r in out %}
+{{ thread(r[0], depth + 1, r[1], seen) -}}
+{% endfor %}
+{% endif %}
+{% endmacro %}
+{#- Roots: claims that draw a reply and reply to nothing themselves. -#}
+{% set roots = [] %}
+{% set replying = [] %}
+{% for c in docs("CLAIM") %}
+{% set out = [] %}{% set _ = gather(c, out) %}
+{% if out %}{% set _ = roots.append(c) %}{% endif %}
+{% for r in out %}{% set _ = replying.append(r[0].code) %}{% endfor %}
+{% endfor %}
+{% set seen = [] %}
+# Objections and replies
+
+Each objection with the reply to it and the reply to that, as one thread. A
+claim's replies are the claims that object to it, that undercut an argument
+concluding it (through that argument), or that deny a reading it rests on or
+is corroborated by (through that reading). Faceted by voice and by credence,
+so an open objection is a counter still Proposed (ADR-032, ADR-061,
+ADR-tmpbbq8x, ADR-tmpow325).
+
+{% for c in roots if c.code not in replying %}
+## From {{ c.title }}
+
+{{ thread(c, 0, "", seen) }}
+{% endfor %}
+{% set rest = [] %}
+{% for c in roots if c.code not in seen %}{% set _ = rest.append(c) %}{% endfor %}
+{% if rest %}
+## Threads that close on themselves
+
+Claims that reply to one another in a circle, so no claim in the circle is
+first.
+
+{% for c in rest if c.code not in seen %}
+{{ thread(c, 0, "", seen) -}}
+{% endfor %}
+
+{% endif %}
+## Readings the record denies
+
+Each reading (THEORY) that a claim of the record's own denies, with the
+claims that deny it and the claims that rest on it or that it corroborates.
+
+{% for t in docs("THEORY") %}
+{% set deniers = inbound(t, "denies") %}
+{% if deniers %}
+- {{ t | step(["status"]) }}
+{% for d in deniers %}
+  - denied by {{ d.doc | step(facets) }}
+{% endfor %}
+{% for l in outbound(t, "supports", "corroborates") %}
+  - {{ "grounds" if l.relation == "supports" else "corroborates" }} {{ l.doc | step(facets) }}
+{% endfor %}
+{% endif %}
+{% endfor %}

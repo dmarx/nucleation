@@ -39,6 +39,27 @@ Bare codes only. Never write a link target, and do not run `luria repair`,
   The decoder imports `fire` and `loguru`; if the container lacks them,
   `pip install fire loguru` first.
 
+  **If the page will not load**, fetch the share API instead. Since
+  December 2026 cloud sessions can get an HTTP 503 page titled "Details
+  could not be loaded.", whose `__WEB_MOBILE_DATA__` reads `kind:
+  not_found` with `failedEntity: {kind: conversation, status: 503}`, for
+  every share, while the link works in the owner's browser. Neither
+  another browser fingerprint nor rendering in Chromium changes it. The
+  share API serves the same conversation as JSON, and the decoder reads
+  that file as it reads a page:
+
+      curl -sS -o share.json -H "User-Agent: <as above>" \
+        -H "Accept: application/json" https://chatgpt.com/backend-api/share/<id>
+      python3 -I scratch/tools/chatgpt_share.py share.json > exchange.txt
+
+  The API returns the whole snapshot in one response. It has no cursor
+  and needs no paging, even when the owner's browser loads a long
+  exchange lazily. Check that before filing: `mapping` has one root
+  and one leaf, the leaf is `current_node`, no `parent` or `children`
+  points outside `mapping`, and `linear_conversation` lists the same
+  ids, ending on `current_node`. Then tell the owner the number of user
+  turns and the last one, and ask them to confirm it.
+
   Save both files in their own new directory in the scratchpad. The
   decoder writes the shared branch only, as `===== U1 (user) <time> =====`
   and `===== A1 (assistant) … =====` blocks under a `TITLE:` line: the
@@ -264,8 +285,11 @@ not a finding.
 ## 9. File the argument
 
 - **The owner's ideas** go in as the owner's.
-- **Another assistant's ideas** go in as `Proposed`, with "The wording is
-  the reader's (or A's); adopting it is the owner's call" in the summary.
+- **Another assistant's ideas** go in in that assistant's voice, with "The
+  wording is the reader's (or A's)" in the summary. Their status is the
+  filer's credence (ADR-tmpt3it7): Active when the filer, having checked
+  it, holds it and every claim it rests on is in force; Proposed when the
+  filer is unsure or a premise is only Proposed, saying which.
 - **An idea gets a code when it has content of its own** and the record
   doesn't already hold it, even if it turns up only once (ADR-072). A
   passing mention with no content of its own stays in the NOTE, and the
@@ -506,9 +530,9 @@ across the filing, and moves the record's own argument.
   hypotheses, and what each would cost to check. File only what the owner
   accepts.
 - **The assistant's voice is a third voice**, beside the owner's and the
-  source's. File these ideas as `Proposed`, and end each summary "The
-  wording is the assistant's (Claude, in this session); adopting it is the
-  owner's call."
+  source's. File each as Active or Proposed under ADR-tmpt3it7's test, and
+  end each summary "The wording is the assistant's (Claude, in this
+  session)."
 - **Hold them to the record's standards.**
   - Check any proof or worked number yourself, with `python3 -I` where it
     computes.

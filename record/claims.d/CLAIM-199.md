@@ -68,6 +68,10 @@ date: '2026-10-10'
 line:
 - pragmatic-transport
 - formal-apparatus
+works:
+- governance-of-becoming
+- from-obstruction-to-reorganization
+- organizational-origins-of-misalignment
 grounds:
 - THEORY-1096
 - THEORY-176

@@ -43,6 +43,9 @@ line:
 - will-organization
 - distributed-agency
 - realizability
+works:
+- governance-of-becoming
+- from-obstruction-to-reorganization
 grounds:
 - THEORY-2147
 rests_on:

@@ -106,6 +106,7 @@ summary: >-
   owner's call.
 works:
 - governance-of-possibility
+- organizational-origins-of-misalignment
 ---
 
 # CLAIM-878: Peak budgets favour provisional dispatch

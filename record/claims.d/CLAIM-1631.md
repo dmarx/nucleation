@@ -1,6 +1,6 @@
 ---
 number: 1631
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmpd58qg
 title: 'Operational standing can be acquired by repetition alone, and settles nothing about normative standing'
@@ -13,7 +13,7 @@ statement: >-
   arrangement makes consequential, which is operational standing; whether
   the standing so acquired is warranted is a further, normative question
   that its acquisition does not answer
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-12-04'
@@ -23,6 +23,13 @@ history:
     research program, pasted 2026-12-04, states its proposition (for
     contracts-we-become, §5 and §10, operational standing and the step to
     normative standing). No other change.
+- version: 3
+  date: '2026-12-07'
+  note: >-
+    Promoted by the owner on 2026-12-07 ("adopt ADR-tmpt3it7 and promote
+    the four premises"): one of the four premises that held entries of the
+    filing of 2026-12-07 at Proposed under ADR-tmpt3it7. Status Proposed →
+    Active.
 role: thesis
 warrant: demonstrated
 defeated_if: >-
@@ -74,7 +81,7 @@ summary: >-
   Propose Executive Summaries"), and the derivation is the assistant's
   (Claude, in this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1210 CLAIM-1212 CLAIM-1239 CLAIM-1284 CLAIM-1293 CLAIM-1319 TERM-174 CLAIM-1279 — Proposed; the components this derivation joins and their neighbours, cited with their standing -->
+<!-- inactive-ok-file: CLAIM-1284 CLAIM-1319 TERM-174 CLAIM-1279 — Proposed; the components this derivation joins and their neighbours, cited with their standing -->
 
 # CLAIM-1631: Operational standing can be acquired by repetition alone, and settles nothing about normative standing
 
@@ -157,3 +164,11 @@ operational standing, and A73's chain is otherwise asserted.
 
 Proposed. A's chain, the assistant's derivation ([ADR-075](../decisions.d/ADR-075.md)'s derived-result
 route: valid, not held as a claim).
+
+## Note of 2026-12-07: the converse, in the exchange "Contemporary Advertising Ecosystem" (ChatGPT, turns U34 to U39, added 2026-12-07)
+
+A54 distinguishes moral, relational normative and operational standing and a gap between standing and authority,
+and A55 §4 states the converse of this claim: "the legitimacy of authority can depend upon recognizing standing,
+but standing does not generally depend upon recognition by authority." It is filed as [CLAIM-tmpxe8j8](CLAIM-tmpxe8j8.md), which rests on
+this claim: operational standing settles nothing about normative standing, and normative standing is not removed
+by operational standing's mechanisms. The note is the assistant's (Claude, in this session).

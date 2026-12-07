@@ -57,6 +57,8 @@ summary: 'The assistant''s, answering the owner''s comparison with Gödel ([CLAI
   this session); adopting it is the owner''s call.'
 works:
 - governance-of-possibility
+- governance-of-becoming
+- organizational-origins-of-misalignment
 ---
 
 # CLAIM-1125: Beacon miscalibration unidentifiable from inside

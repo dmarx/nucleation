@@ -30,7 +30,7 @@ source:
 - LIT-1939
 - LIT-1934
 bears_on:
-- QUESTION-284
+- QUESTION-tmp3wwvo
 summary: >-
   Baumgartner & Casini (2017), [LIT-1939](../literature.d/LIT-1939.md), §§4–5, their No De-Coupling
   account, developing the fat-handedness criterion of Baumgartner &
@@ -42,7 +42,6 @@ summary: >-
 corroborates:
 - CLAIM-528
 ---
-<!-- inactive-ok-file: CLAIM-477 — Open or Proposed; cited as open -->
 
 # THEORY-1294: Constitution is inferred only abductively
 

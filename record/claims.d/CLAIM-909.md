@@ -46,6 +46,9 @@ line:
 - organizational-normativity
 - realizability
 - dependence-and-domination
+works:
+- governance-of-becoming
+- organizational-origins-of-misalignment
 rests_on:
 - CLAIM-908
 grounds:

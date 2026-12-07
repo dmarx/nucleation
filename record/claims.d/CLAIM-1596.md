@@ -39,6 +39,8 @@ line:
 - record-as-apparatus
 - learning-and-inquiry
 - records-of-inquiry
+works:
+- organizational-origins-of-misalignment
 rests_on:
 - CLAIM-761
 complements:

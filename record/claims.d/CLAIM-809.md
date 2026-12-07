@@ -57,6 +57,8 @@ date: '2026-11-21'
 line:
 - formal-apparatus
 - learned-structure
+works:
+- from-obstruction-to-reorganization
 answers:
 - QUESTION-507
 grounds:

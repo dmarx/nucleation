@@ -30,6 +30,9 @@ date: '2026-11-28'
 line:
 - organizational-affect
 - distributed-agency
+works:
+- political-economy-of-alignment
+- organizational-origins-of-misalignment
 rests_on:
 - CLAIM-283
 - CLAIM-272
@@ -111,3 +114,57 @@ simplification, in which a curator differs from other nodes only by having
 more influence ([CLAIM-1512](CLAIM-1512.md)), stand unanswered against dividing that
 influence five ways. A24 §10's revision to five kinds of effect on one
 network has not been put to the owner.
+
+## Note of 2026-12-06: the exchange "Contemporary Advertising Ecosystem", A11 §3
+
+<!-- inactive-ok-file: CLAIM-1643 — Proposed; the entry this note of 2026-12-06 names -->
+
+A11 §3 (A's voice, on the owner's U9) applies the claim's centralities to
+advertising intermediaries, accurately: they "may acquire enormous
+exposure and governance centrality without possessing corresponding
+domain-specific evaluative competence. ... This creates a structural
+separation between knowing and governing. A society can become more
+knowledgeable in aggregate while becoming less effectively governed by
+that knowledge." A offers this as one explanation of misinformation
+amid abundant scientific information. The explanation is untested.
+
+This is the claim's last clause, with [CLAIM-1643](CLAIM-1643.md)'s competence and
+jurisdiction extending separately. It is not refiled; the claim is
+unchanged.
+
+A41 §4, later in the same exchange, makes the platform "a hub of hubs":
+"The platform need not independently reproduce the expertise, trust or
+cultural significance of every creator. It can acquire practical
+authority over the aggregate organization through which those
+achievements are expressed." It cites this claim, listing four of its
+five centralities ("exposure, evaluative, developmental and governance
+centrality") and omitting affective centrality. It concludes: "The
+platform can acquire governance centrality without possessing the
+situated evaluative competence of the communities it integrates." That
+bears on [CLAIM-tmpwqcx4](CLAIM-tmpwqcx4.md), community appropriation, which is the owner's
+U29 and another segment's entry. The claim is unchanged.
+
+A43 §11 turns the claim into a remedy: "A creator might have enormous
+exposure centrality but little medical competence. A small scientific
+organization might have little exposure centrality but substantial
+evaluative competence. Liquid delegation could allow the latter to
+acquire governing significance through the informed grants of others,
+rather than requiring it to become a successful attention-economy
+participant." That bears on [CLAIM-tmpww0q3](CLAIM-tmpww0q3.md), another segment's entry. The
+claim is unchanged.
+
+A23 §II (exchange l.7298-7316), at the owner's U18 on advertising in LLM
+products, cites the claim for an assistant: "The assistant potentially
+exercises all five kinds of curatorial centrality identified in
+CLAIM-1516". Its table gives Exposure ("Determines which sources and
+alternatives are encountered"), Affective, Evaluative, Developmental and
+Governance ("Determines which evaluations become consequential in
+action"), and "Commercial influence over such a system could potentially
+propagate through all five dimensions." It applies the five as the claim
+first stated them and omits the claim's revision (A24 §10 of the earlier
+exchange): they are kinds of effect one node has, and only governance
+centrality is where grant applies, the others being conferral at most.
+Read with the revision the table still stands, since one assistant can
+have all five kinds of effect. A's next line, "none of this requires the
+model to communicate false information", is [CLAIM-tmp0dwr1](CLAIM-tmp0dwr1.md)'s point, not
+this claim's. The claim is unchanged.

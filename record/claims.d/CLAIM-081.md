@@ -58,6 +58,9 @@ date: '2026-10-08'
 line: pragmatic-transport
 works:
 - what-survives-translation
+- governance-of-becoming
+- from-obstruction-to-reorganization
+- organizational-origins-of-misalignment
 rests_on:
 - CLAIM-056
 - CLAIM-270

@@ -43,6 +43,8 @@ tags:
 date: '2026-10-30'
 works:
 - self-as-recursive-ecology
+- governance-of-becoming
+- organizational-origins-of-misalignment
 line:
 - distributed-agency
 - formal-apparatus

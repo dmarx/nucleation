@@ -39,6 +39,7 @@ line: will-organization
 works:
 - atlas
 - organization-of-will
+- organizational-origins-of-misalignment
 grounds:
 - CASE-181
 uses:

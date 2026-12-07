@@ -43,6 +43,8 @@ date: '2026-11-22'
 line:
 - organizational-affect
 - formal-apparatus
+works:
+- governance-of-becoming
 answers:
 - QUESTION-268
 rests_on:

@@ -26,6 +26,8 @@ date: '2026-11-23'
 line:
 - readiness
 - learning-and-inquiry
+works:
+- governance-of-possibility
 rests_on:
 - CLAIM-1003
 - CLAIM-1053

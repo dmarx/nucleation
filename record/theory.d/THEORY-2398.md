@@ -31,6 +31,8 @@ corroborates:
 - CLAIM-1635
 bears_on:
 - QUESTION-568
+rivals:
+- THEORY-tmpgsklh
 summary: >-
   Bostrom, Superintelligence (2014). The account the record expects to
   draw from the work, attributed at the owner's direction of 2026-12-02
@@ -81,3 +83,13 @@ the work states this account. The argument concerns a superintelligence with
 a decisive strategic advantage, a scenario whose likelihood and speed
 critics dispute; it does not address systems embedded in, and dependent on,
 organizations, which is the case the manuscript treats.
+
+## Note of 2026-12-05: Krier (2026), read
+
+Opposed, no edge. Krier (2026), read in full ([NOTE-tmp399dn](../notes.d/NOTE-tmp399dn.md)), holds the reverse of this account's priority: capability control at the level of the system, "enforcing structural limits (e.g. through harnesses)" (p.8), least authority and separation of duties, is the lasting approach, and model-level alignment a complement whose propensities "alone are insufficient" (p.22). He rejects the premise that the problem must be solved in advance: "trial and error is only a problem insofar as you only have a single chance to align a singleton" (p.21). He cites Bostrom's book only on anthropomorphism (p.6) and does not engage its division of methods. Since the disagreement turns on whether a first superintelligence is a singleton, which Krier argues against (§3) and this account assumes, no `rivals` is written; the owner may judge otherwise. The promote_when is untouched.
+
+## Note of 2026-12-05: rivals set at the owner's direction
+
+<!-- inactive-ok-file: THEORY-tmpgsklh — Proposed; the Krier readings this note names -->
+
+Rivals [THEORY-tmpgsklh](THEORY-tmpgsklh.md) (Krier 2026). Bostrom holds that the control problem must be solved in advance and that its lasting part is loading the right values into one superintelligent agent; Krier holds that advanced AI is an ecosystem of task-bounded services, that its safety lies in system-level engineering and institutional design, and that alignment inside a model is a complement, not the lasting solution. Both cannot be right about where the lasting part of control lies. Written at the owner's direction of 2026-12-05, "file it as a rival to bostrom (if not as an outright counter. the krier paper is extremely close  to the position we are taking.)". `rivals` holds two accounts of the same phenomenon that cannot both be right, where neither yet corrects the other ([ADR-022](../decisions.d/ADR-022.md)); settling it would write `corrects` on the winner and a status on the loser. The note of the same date above, which recorded no edge, is superseded on this point. The wording is the assistant's (Claude, in this session).

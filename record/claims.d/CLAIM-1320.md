@@ -40,6 +40,9 @@ line:
 - organizational-normativity
 - dependence-and-domination
 - organizational-affect
+works:
+- governance-of-becoming
+- organizational-origins-of-misalignment
 uses:
 - TERM-169
 - TERM-170

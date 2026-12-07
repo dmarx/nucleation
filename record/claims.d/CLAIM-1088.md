@@ -53,7 +53,6 @@ summary: >-
   owner's call.
 ---
 <!-- inactive-ok-file: CLAIM-1058 THEORY-2276 ARG-220 — Proposed or new; filed with this claim for LEAD-094 -->
-<!-- inactive-ok-file: CLAIM-478 — Proposed; the claim this objects to and a claim on the same oscillators -->
 
 # CLAIM-1088: Phase mixing closes without rate differences
 

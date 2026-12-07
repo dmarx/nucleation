@@ -90,3 +90,36 @@ whether members accept the conditions or have stopped being able to
 object. It is distinct from this question, which varies the default and
 not the channel, and bears on its last part, whether nonintervention may
 be read as authorization.
+
+## Note of 2026-12-06: the exchange "Contemporary Advertising Ecosystem", A3 §5, A5 and A7 §8
+
+An advertising case of the question. A3 §5 (ChatGPT): "There is a
+profound difference between a blacklist and a whitelist: A blacklist asks,
+*Who am I unwilling to support?* A whitelist asks, *Who am I willing to
+support?*" "The latter treats commercial association as an intentional
+expression of judgment rather than a default condition from which the
+creator must continually defend themselves." A5's thought experiment sets
+the two side by side with ads and revenue fixed ([CASE-tmp6gs5v](../cases.d/CASE-tmp6gs5v.md),
+arrangements A and B). A7 §8 on YouTube's creator controls: "Those
+controls partially restore local authority, but they are not equivalent
+to affirmative approval of every advertisement." The burden falls on the
+creator to notice and veto, and the last part of the question, whether
+nonintervention may be read as authorization, is the owner's U3
+([CLAIM-tmprihet](../claims.d/CLAIM-tmprihet.md)): audiences may read an unvetoed ad as endorsed.
+
+A36 §7 (exchange l.12102-12118), at the owner's U25 (creators as "a
+medium for platforming the message of advertisers"), draws the
+question's contrast as two rules: "An advertiser may use my work to
+acquire influence unless I discover and prohibit the relationship." and
+"An advertiser may use my work to acquire influence when the
+relationship satisfies criteria I have authorized." "The first imposes
+an ongoing monitoring burden on the publisher. The second permits the
+publisher to establish an affirmative policy and delegate its
+implementation." "The default rule determines who bears the cost of
+maintaining associational autonomy." That answers the question's middle
+part for this case: under the veto rule the burden falls on the
+publisher. A adds why it grows: "new advertisers and advertising
+creatives can be generated much faster than individual publishers can
+investigate them." [LEAD-tmpe080o](../leads.d/LEAD-tmpe080o.md)'s arrangement B (publisher blocklists)
+against C (publisher-authorized allowlists) is the comparison with the
+rest held fixed. A applies the question faithfully; nothing changes.

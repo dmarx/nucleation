@@ -64,6 +64,8 @@ tags:
 date: '2026-11-05'
 line:
 - transient-support
+works:
+- governance-of-becoming
 uses:
 - TERM-105
 complements:

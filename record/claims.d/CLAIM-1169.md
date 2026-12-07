@@ -37,6 +37,8 @@ date: '2026-11-23'
 line:
 - organizational-affect
 - distributed-agency
+works:
+- governance-of-becoming
 bears_on:
 - QUESTION-265
 grounds:

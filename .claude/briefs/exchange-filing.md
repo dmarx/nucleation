@@ -1,6 +1,6 @@
 ---
 name: exchange-filing
-version: 2
+version: 3
 status: current
 purpose: >-
   Have the worker who ledgered a segment file its assigned entries and dated notes in a shared tree, listing its files for the lead to commit.
@@ -9,6 +9,10 @@ used:
   pr: https://github.com/dmarx/nucleation/pull/912
   outcome: >-
     Eight filers, 37 entries and about 45 notes; quotes checked against the source; one shared-file near miss.
+- date: '2026-12-05'
+  pr: pending
+  outcome: >-
+    Four filers for "Universal Memory Schema Argument"; v3 fixed the hard-coded note date first.
 ---
 
 # Brief: file the entries of one segment you read
@@ -83,7 +87,7 @@ Other workers write in the same tree at the same time.
   title naming the route ("X, by analogy, shows that Y") (ADR-061, ADR-136).
   A claim's own `rests_on` needs none.
 - **Dated notes** on existing entries: append a section
-  `## Note of 2026-12-02: the exchange "{EXCHANGE}", A<n> §x`
+  `## Note of {DATE}: the exchange "{EXCHANGE}", A<n> §x`
   saying what the exchange supports, qualifies or leaves open, in whose
   voice, with the turn. Do not change statuses, statements, relations or
   versions of existing entries: say in the note what change you would
@@ -127,7 +131,14 @@ added, anything skipped and why, findings the lead must know, then FILES.
   ledgered the segment). v2 names `{FINDINGS}` and `{SOURCE}`, and has the
   filer read each cited passage first.
 
+- **A hard-coded date** (v2 wrote "2026-12-02" into the dated-note
+  heading, the date of the run it was written for). A filer following it
+  literally would misdate every note of a later exchange. v3 uses `{DATE}`.
+
 ## Changes
+
+- v3 (2026-12-05): the dated-note heading takes `{DATE}` instead of a
+  literal date. For "Universal Memory Schema Argument".
 
 - v2 (2026-12-02): `{SOURCE}` and `{FINDINGS}`, so that a filer can work
   from audits and an outline's to-file list; a section on models to run.

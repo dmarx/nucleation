@@ -1,6 +1,6 @@
 ---
 number: 1239
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmp7hqtl
 title: 'Contract-like relations govern deviation'
@@ -12,7 +12,14 @@ statement: >-
   is sustained or revised by some mechanism; its formation, which need not
   be explicit or agreed, nucleates a constraint on the processes' later
   interaction
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Promoted to Active at the owner's go-ahead of 2026-12-07, under
+    ADR-tmpt3it7, which adopts A's wording: its premises are in force, and
+    CLAIM-1631 rests on it.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -36,6 +43,7 @@ line:
 - nucleating-argument
 works:
 - governance-of-becoming
+- organizational-origins-of-misalignment
 rests_on:
 - CLAIM-1293
 complements:
@@ -52,9 +60,10 @@ summary: >-
   stores past inquiry (noted on [CLAIM-475](CLAIM-475.md)). The note of 2026-11-24 is the
   assistant's: what the four conditions do not yet exclude. The wording is
   A's (ChatGPT, in the exchange 'Memes, Contracts, and Systemic
-  Normativity'); adopting it is the owner's call.
+  Normativity'); the owner adopted it on
+  2026-12-07.
 ---
-<!-- inactive-ok-file: CLAIM-358 CLAIM-364 CLAIM-728 CLAIM-1293 — Proposed; cited as filed or held beside this entry, whatever its standing -->
+<!-- inactive-ok-file: CLAIM-358 CLAIM-364 CLAIM-728 — Proposed; cited as filed or held beside this entry, whatever its standing -->
 <!-- inactive-ok-file: LIT-3241 — Deferred; cited as filed or held beside this entry, whatever its standing -->
 
 # CLAIM-1239: Contract-like relations govern deviation
@@ -131,7 +140,7 @@ notes that a contract "requiring impossible performance could instead
 induce resource exhaustion, deceptive reporting or cascading failure."
 
 ## Note of 2026-11-24: from the revision of the manuscript governance-of-becoming, Part I
-<!-- inactive-ok-file: CLAIM-1279 CLAIM-1210 TERM-176 SYNTHESIS-125 — Proposed; cited with their standing -->
+<!-- inactive-ok-file: CLAIM-1279 TERM-176 SYNTHESIS-125 — Proposed; cited with their standing -->
 
 Two points that the revision of the manuscript's Article 2 left for this
 entry.

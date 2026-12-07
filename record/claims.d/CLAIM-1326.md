@@ -30,6 +30,9 @@ date: '2026-11-24'
 line:
 - dependence-and-domination
 - organizational-normativity
+works:
+- governance-of-becoming
+- organizational-origins-of-misalignment
 rests_on:
 - CLAIM-1212
 - CLAIM-1284
@@ -46,7 +49,7 @@ summary: >-
   this session), from the independent reader's narrowing; adopting it, and
   its membership, is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1212 CLAIM-1284 CLAIM-1279 CLAIM-1245 SYNTHESIS-125 — Proposed; the components, the owner's objection behind the model's corrected reading, and the account that maps the join -->
+<!-- inactive-ok-file: CLAIM-1284 CLAIM-1279 CLAIM-1245 SYNTHESIS-125 — Proposed; the components, the owner's objection behind the model's corrected reading, and the account that maps the join -->
 
 # CLAIM-1326: Reliance holds obligation past original reasons
 
@@ -73,6 +76,6 @@ exit" is what it adds.
 
 ## Note of 2026-11-28: the exchange "Hyper Palatable Foods Explained", U8–A12
 
-<!-- inactive-ok-file: CLAIM-1209 CLAIM-671 — Proposed, Deferred, Unfetched or new; cited in this note from the exchange "Hyper Palatable Foods Explained" -->
+<!-- inactive-ok-file: CLAIM-1209 — Proposed, Deferred, Unfetched or new; cited in this note from the exchange "Hyper Palatable Foods Explained" -->
 
 A12 §14 (ChatGPT) proposes that "affective integration may explain norm formation without justifying norms": care repeated becomes a practice, the practice is institutionalized, participants "reorganize their lives around those arrangements", and "Independent moral principles may now establish additional obligations", so that "its institutionalization may establish obligations that survive changes in the participants' affective states". Its example is a community childcare arrangement. The genesis half is this claim's route, reliance holding an operative obligation past the provider's original reasons, with affect as the original reason. The validity half, that "independent moral principles" may then apply to the reliance so produced, is beyond this claim, which is about operative obligation; the record holds it as [CLAIM-671](CLAIM-671.md)'s conditional (a vulnerability that grounds special obligations under an independently justified principle) and [CLAIM-1209](CLAIM-1209.md)'s exposure of the party who relies. A's "distinction between **normative genesis and normative validity**" is the line between this claim and those two. Not filed separately; A's Part IV candidate 8 is that pair of routes with care in place of contribution. A does not cite it. The reading is the assistant's (Claude, in this session). No status change.

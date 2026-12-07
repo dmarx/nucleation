@@ -35,7 +35,7 @@ summary: >-
   data". The model is A's; what it shows when run is [CLAIM-1549](../claims.d/CLAIM-1549.md).
 ---
 
-<!-- inactive-ok-file: ARG-275 CLAIM-1549 — Proposed, Deferred, Unfetched or new; filed or cited in the filing of 2026-11-28 from the exchange "Hyper Palatable Foods Explained" -->
+<!-- inactive-ok-file: ARG-275 — Proposed, Deferred, Unfetched or new; filed or cited in the filing of 2026-11-28 from the exchange "Hyper Palatable Foods Explained" -->
 
 # CASE-437: A recursive voice model with learned risk and impact
 

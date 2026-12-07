@@ -32,6 +32,9 @@ date: '2026-11-26'
 line:
 - distributed-agency
 - rightful-power
+works:
+- political-economy-of-alignment
+- organizational-origins-of-misalignment
 complements:
 - CLAIM-060
 - CLAIM-1398
@@ -133,3 +136,19 @@ The change the assistant would propose: add [CASE-442](../cases.d/CASE-442.md) t
 follows". Both wait on the owner. The note is the assistant's (Claude, in
 this session), reporting A's (ChatGPT's) constructions; adopting either is
 the owner's call. No status change.
+
+## Note of 2026-12-06: the exchange "Contemporary Advertising Ecosystem", A45 §1
+
+A45 §1 (A's voice, on the owner's U31) gives YouTube advertising as "almost a
+paradigmatic case" of this claim: "many of its pathologies do not require any
+component to malfunction". Its table: the advertising system "Connects
+advertisers with receptive audiences", the recommendation system "Provides
+engaging content", the creator "Develops a valuable audience", the
+advertiser "Acquires customers efficiently", the platform "Coordinates
+production, consumption and monetization", while the whole "Accumulates
+authority over community development". It supplies the second limb's
+instances too: "A more effective targeting system may increase constitutive
+bypass. A more effective engagement optimizer may intensify the environmental
+frustration of endorsed pursuits." A cites the claim correctly, as Proposed.
+The case supports the claim as an illustration, not a test; no change
+proposed.

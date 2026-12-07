@@ -30,6 +30,8 @@ date: '2026-12-02'
 line:
 - distributed-agency
 - organizational-normativity
+works:
+- organizational-origins-of-misalignment
 rests_on:
 - CLAIM-1405
 bears_on:

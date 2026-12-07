@@ -1,6 +1,6 @@
 ---
 number: 1818
-status: Proposed
+status: Active
 formerly:
 - THEORY-tmpk4d9t
 title: 'Universal vulnerability makes states answerable'
@@ -10,12 +10,20 @@ statement: >-
   confer, a state that brings those institutions into legal existence is
   responsible for monitoring them and for equal access and opportunity, and
   must justify any privilege it confers or tolerates
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-11-13'
   note: >-
     After the owner's review of #488 on 2026-11-13 retitled CLAIM-671, the evidence line says that ARG-099 finds no support under either title. Nothing else changes.
+- version: 3
+  date: '2026-12-07'
+  note: >-
+    Promoted to Active on 2026-12-07 by the assistant's judgement of
+    stability, at the owner's word that promote_when is a guide and the
+    record decides for itself whether a reading is stable: its statement
+    is attributional ('Fineman argues that ...') and the essay was read.
+    Its promote_when is not met as written.
 source:
 - LIT-2542
 bears_on:
@@ -32,7 +40,6 @@ summary: >-
   Fineman (2010), read in [NOTE-1899](../notes.d/NOTE-1899.md) (Read). The vulnerable subject replaces the liberal subject; institutions confer resilience; the state that constitutes them must monitor them and justify the privilege it confers or tolerates.
 ---
 <!-- inactive-ok-file: CLAIM-603 — Proposed; the held claim A's reading restates, cited with its standing -->
-<!-- inactive-ok-file: CLAIM-671 — Proposed; cited as on the record -->
 <!-- inactive-ok-file: ARG-099 — filed with this reading, Rejected -->
 
 # THEORY-1818: Universal vulnerability makes states answerable

@@ -21,6 +21,9 @@ date: '2026-11-28'
 line:
 - scholarly-publishing
 - distributed-agency
+works:
+- political-economy-of-alignment
+- organizational-origins-of-misalignment
 rests_on:
 - CLAIM-1530
 complements:
@@ -47,8 +50,8 @@ summary: >-
   account the record reads ([THEORY-1839](../theory.d/THEORY-1839.md)). "Submitting a paper is
   simultaneously an act of production and an act of consumption." The wording is A's (ChatGPT, in the exchange "Explain Questions Answer Game"); adopting it is the owner's call.
 ---
+<!-- inactive-ok-file: CLAIM-1530 — Proposed; cited in the note of 2026-12-06 -->
 
-<!-- inactive-ok-file: CLAIM-1530 — filed from the same exchange, Proposed, Open or Deferred -->
 <!-- inactive-ok-file: CLAIM-1216 THEORY-1839 — Proposed, Deferred or Skimmed; the held entries it names -->
 
 # CLAIM-1528: Upstream assurance is shared capital: displacing it raises every producer's verification cost and draws down the reviewers' capacity
@@ -82,3 +85,42 @@ That pooling is inevitable. Records that tell reliable producers apart
 (provenance, track records, [CLAIM-277](CLAIM-277.md)'s earned grants) are what keep the
 diligent from paying for the rest; the claim is about what happens
 without them.
+
+## Note of 2026-12-06: the exchange "Contemporary Advertising Ecosystem", A7 §5–6
+
+A7 §5–6 (ChatGPT) restates this claim for the distribution of ads,
+citing only the owner's [CLAIM-1530](CLAIM-1530.md): "One medical editor reviewing an
+advertisement could potentially protect a hundred thousand readers from
+each having to review it independently. The editor's assurance work
+functions as a shared epistemic resource." "**The disappearance of an
+institutional screening mechanism can produce an enormous multiplication
+of downstream verification costs, even when the commercial transaction
+itself becomes more efficient.**" "This extends the
+assurance-burden-displacement hypothesis from the production of artifacts
+to their distribution." A7's candidate C, "Assurance burden
+multiplication", is held here and is not filed separately. A7 §6 adds
+that displaced work shows up "as either increased downstream labor or
+decreased assurance", since most consumers would not verify, and an
+accounting C_social = C_transaction + C_assurance + C_verification +
+C_harm + C_remediation, its numbers ("10 hours" against "2,500 hours")
+"hypothetical numbers, not measured estimates". A new domain for the
+claim; no change proposed.
+
+A36 §8 (exchange l.12120-12153), at the owner's U25, restates the claim
+for a creator, again without citing it. A health educator who finds
+misleading supplement ads on their work "must now perform several kinds
+of work: investigate the advertisement, establish who is responsible,
+navigate reporting interfaces, communicate the problem to the platform
+and monitor whether it recurs. This is work they would not otherwise
+have needed to perform. The platform's allocation arrangement has
+introduced a demand upon the educator's regulatory capabilities." A
+likens it to "Nucleation's account of AI-generated contributions
+overwhelming code reviewers": "The party introducing candidate artifacts
+can impose verification costs upon the organization receiving them."
+That is [CLAIM-1530](CLAIM-1530.md)'s move of work and this claim's draw on the
+receiver's capacity, applied faithfully, with the receiver a publisher
+and the artifacts advertisements. A's feedback loop, in which exposing a
+scam draws an audience that becomes inventory for similar advertisers,
+is captioned "a hypothetical feedback mechanism, not an established
+causal pattern across Google properties"; [LEAD-tmpp6ae9](../leads.d/LEAD-tmpp6ae9.md) carries it. No
+change proposed.

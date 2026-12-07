@@ -164,6 +164,8 @@ works:
 - atlas
 - capability-restraint-relational-freedom
 - governance-of-becoming
+- political-economy-of-alignment
+- organizational-origins-of-misalignment
 rests_on:
 - CLAIM-614
 - CLAIM-348
@@ -197,9 +199,10 @@ summary: >-
   CLAIM under its own code on 2026-11-08 (ADR-084).
 ---
 
+<!-- inactive-ok-file: CLAIM-tmpnaxhb — Proposed or new; cited in the note of 2026-12-06 -->
+
 <!-- inactive-ok-file: CLAIM-722 — Proposed; cited in the note of 2026-12-02 -->
 <!-- inactive-ok-file: CLAIM-685 — filed from the exchange "Analyze technological civilization trap" (2026-11-13), Proposed -->
-<!-- inactive-ok-file: THEORY-1818 — Proposed, filed 2026-11-12 -->
 <!-- inactive-ok-file: CASE-247 — Proposed; cited in the note of 2026-11-12 from the exchange of 2026-11-11 -->
 <!-- inactive-ok-file: ADR-076 — filed from the same exchange, Proposed -->
 <!-- inactive-ok-file: CLAIM-610 CLAIM-611 CLAIM-615 — filed from the same exchange, Proposed or Deferred; cited as filed -->
@@ -544,3 +547,19 @@ limits … require independent argument"; it is filed as A's question,
 ## Note of 2026-12-02: the exchange "Philosophical Discourse on Care Transfer", A14 §10
 
 A14 §10 (exchange l.4404-4433) sets material repair beside institutional correction (diagnostic tools beside "Independent observation and investigation", service manuals beside "Records of policies, decisions, and their grounds", repair authorization beside "Standing to challenge and revise") and calls the right to repair "structurally analogous" to this claim, which it reads, faithfully, as concerning "the maintenance of feasible means through which justified standards can constrain an organization". Its institutional principle: "Those who are legitimately entitled to the functioning of an arrangement may also have claims concerning the preservation of the means through which its failures can be identified and corrected." Its qualification: "Merely being affected by an arrangement does not establish unrestricted authority to change it." What the exchange adds is the bearer's side: this claim states a duty of the organization; A states a claim of those entitled to its functioning. It leaves "legitimately entitled" undefined, and a valid claim without the means to make it effective is [CLAIM-722](CLAIM-722.md)'s gap. Nothing is filed for the principle; no change proposed. The note is the assistant's (Claude, in this session), reporting A's (ChatGPT's) text; adopting what it reports is the owner's call.
+
+## Note of 2026-12-06: the exchange "Contemporary Advertising Ecosystem", A17 §11
+
+A17 §11 (exchange l.5323-5351), at the owner's U14, gives this claim a
+case in advertising: "**First-order duty:** Do not distribute deceptive
+supplement advertisements. **Second-order duty:** Maintain viable,
+independently governed mechanisms through which deceptive advertising can
+be detected, challenged and corrected. The second cannot necessarily be
+satisfied merely by providing an internal reporting form. It may require
+preserving the capabilities of independent parties to scrutinize the
+arrangement, particularly when the intermediary itself has an interest in
+the outcome." The supplement case is the owner's U5 ([CLAIM-tmpnaxhb](CLAIM-tmpnaxhb.md)). A's
+"independently governed" asks more than this claim's "feasible means",
+with an argument in the clause on the intermediary's interest; whether the
+duty requires independence where the bearer is interested is a narrowing
+the assistant would propose for the owner, not made here. The wording of the note is the assistant's (Claude, in this session); any change it proposes waits on the owner.

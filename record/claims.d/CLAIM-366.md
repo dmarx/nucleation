@@ -43,6 +43,8 @@ date: '2026-10-18'
 line:
 - learned-structure
 - formal-apparatus
+works:
+- organizational-origins-of-misalignment
 complements:
 - CLAIM-263
 - CLAIM-305

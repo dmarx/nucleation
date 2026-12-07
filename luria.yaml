@@ -1226,7 +1226,7 @@ vocabularies:
           by its jurisdiction more than its content, reshapes the feedback that constrains it, and its
           success erodes the capacities that would evaluate and correct it; the alternative is the
           governed coexistence of heterogeneous demands. No draft yet; filed at the owner''s word
-          (ADR-152)'
+          (ADR-152). Its worked case is the focused work political-economy-of-alignment, a part of it whose members it shares (ADR-tmpq7oos)'
       identity-and-development-of-organization:
         label: 'The Identity and Development of Organization'
         blurb: 'Work I of ChatGPT''s factorization of the research program, pasted by the owner on 2026-12-04, which
@@ -1344,6 +1344,29 @@ vocabularies:
           laws of declining certifiable resolution; saturation told apart from overfitting and capability;
           adaptive exposure and organizational development as the clocks of research; technical inheritance
           and generational development rates; benchmark succession; and governing scientific progress'
+      political-economy-of-alignment:
+        label: 'The Political Economy of Alignment'
+        blurb: 'the manuscript ChatGPT drafted three times in the exchange "Contemporary Advertising Ecosystem"
+          (2026-12-06), at the owner''s U20, U23 and U32: "The Political Economy of Collective Autonomy" (A27),
+          "The Political Economy of Epistemic Reproduction" (A33) and "The Political Economy of Alignment" (A46),
+          each restructuring the last. Alignment as a problem of organizational development, with
+          contemporary advertising as the motivating case: intermediation that separates the production of
+          influence from authority over its allocation, displaces distributed curation, frustrates endorsed
+          pursuits and erodes the capabilities (journalism, open source, science, civic organization) through
+          which a society would correct it; liquid-democratic patronage as the constructive experiment. Part of
+          organizational-origins-of-misalignment, whose worked case it is; its members are that work''s
+          members too (ADR-tmpq7oos)'
+      developmental-organization-of-alignment:
+        label: 'Justice, Conferral, and the Developmental Organization of Alignment'
+        blurb: 'the six-part organization ChatGPT sketched at A55 of the exchange "Contemporary Advertising
+          Ecosystem" (2026-12-07), at the owner''s U38, and distilled at A56: conferral and individuation; the
+          pathology of endorsement; justice and standing; the political economy of correction; autonomy-preserving
+          representation; developmental alignment. Conferral is a mechanism of individuation, justice a
+          constraint on it and alignment its maintenance; healthy endorsement cycles make contributing to
+          correction a path to standing, unhealthy ones make development depend on protecting injustice. Another
+          organization of the material of political-economy-of-alignment, which A55 offered to become its
+          spine, kept beside it rather than replacing it; part of organizational-origins-of-misalignment, whose
+          members its members are too (ADR-tmpq7oos)'
 issue_url: https://github.com/dmarx/nucleation/issues/{n}
 # The pending report's age horizon, at the record's own pace: the default 90
 # could not name a stale document in a record a month old (ADR-057).
@@ -1583,13 +1606,29 @@ relations:
     many: true
     required: false
     label: Objects to
-    blurb: the claim this one denies — a rebuttal, or an undermining if that claim is a premise. Walked
-      as the `dialectic` chain, so an objection, its reply and the reply to that read as one thread
-      (ADR-032)
+    blurb: the claim this one denies — a rebuttal, or an undermining if that claim is a premise. Read
+      by the `dialectic` view, so an objection, its reply and the reply to that read as one thread
+      (ADR-032, ADR-tmpow325)
     converse_label: Objected to by
     converse_blurb: the converse of `objects_to`, written by `luria link --fix`.
     between:
       CLAIM: CLAIM
+  denies:
+    field: denies
+    converse: denied_by
+    derived: converse
+    many: true
+    required: false
+    label: Denies
+    blurb: an account (THEORY) of an outside author that this claim holds false, the record's own
+      argument taking a position against a reading it holds. The cross-scheme form of `objects_to`,
+      which stays between claims. The `dialectic` view puts the denying claim in the thread of each
+      claim that rests on the denied account or is corroborated by it (ADR-tmpbbq8x, ADR-tmpow325)
+    converse_label: Denied by
+    converse_blurb: the record's own claims that hold this account false; the converse of `denies`,
+      written by `luria link --fix`.
+    between:
+      CLAIM: THEORY
   operationalized_in:
     field: operationalized_in
     converse: operationalizes
@@ -2910,16 +2949,6 @@ patterns:
       (c:CLAIM)<-[:concludes]-(g:ARG)-[:rests_on]->(p:CLAIM)
       WHERE NOT (g {status: 'Rejected'})
     blurb: A claim and the claims an argument that is not Rejected draws it from.
-  # A claim and the claims that undercut an argument for it. `undercuts`
-  # targets the ARG, not the conclusion, so `objects_to` alone leaves every
-  # undercut off the dialectic page. This puts the undercutting claim in
-  # the conclusion's thread, named with the argument it went through. A
-  # Rejected argument is kept: an undercut that succeeded is the history
-  # the thread is for (ADR-061).
-  undercuts_support_of:
-    match: >-
-      (u:CLAIM)-[:undercuts]->(g:ARG)-[:concludes]->(c:CLAIM)
-    blurb: A claim and the claims that undercut an argument concluding it.
   # Every argument under the claim it concludes, and every claim undercutting
   # it under the argument: one outline page, since the two patterns share an
   # output and merge by position (luria 1.5.0). An argument nothing undercuts
@@ -2970,19 +2999,6 @@ chains:
       to what is concluded. A step that crosses from one line of inquiry to another is reported, because
       that is how a line set aside reaches back into one still standing (ADR-032).
     facet_by:
-    - status
-  dialectic:
-    scheme: CLAIM
-    relation:
-    - objects_to
-    - undercuts_support_of
-    output: docs/dialectic.md
-    title: Objections and replies
-    blurb: Each objection with the reply to it and the reply to that, as one thread. An undercut joins
-      the thread of the claim the undercut argument concludes, through that argument. Faceted by voice
-      and by credence, so an open objection is a counter still Proposed (ADR-032, ADR-061).
-    facet_by:
-    - role
     - status
   revisions:
     scheme: CLAIM
@@ -3038,5 +3054,12 @@ views:
   works:
     template: record/views.d/works.md.j2
     output: docs/works/README.md
+  # Objections and replies, one thread each, across schemes: a reply is a
+  # claim that objects to a claim, undercuts an argument concluding it, or
+  # denies a reading it rests on or is corroborated by. It replaced the
+  # `dialectic` chain, which could walk only claims (ADR-tmpow325).
+  dialectic:
+    template: record/views.d/dialectic.md.j2
+    output: docs/dialectic.md
 site:
   social_cards: false

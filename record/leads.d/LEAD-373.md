@@ -5,6 +5,17 @@ formerly:
 - LEAD-tmp1ua6u
 title: 'Add a relation registry and reusable field definitions to luria, and apply them to this record'
 version: 3
+history:
+- version: 2
+  date: '2026-12-05'
+  note: >-
+    The luria issue for the relation registry opened, dmarx/luria#423, at
+    the owner's go-ahead. A dated note in the body; no other change.
+- version: 3
+  date: '2026-12-05'
+  note: >-
+    The registry built in luria (dmarx/luria#424, #426, #427), waiting on a
+    release. A dated note in the body; no other change.
 stage: idea
 method:
 - operationalization

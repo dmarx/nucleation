@@ -39,6 +39,8 @@ date: '2026-10-18'
 line:
 - distributed-agency
 - formal-apparatus
+works:
+- organizational-origins-of-misalignment
 grounds:
 - THEORY-027
 complements:

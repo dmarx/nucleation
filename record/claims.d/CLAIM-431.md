@@ -49,6 +49,9 @@ date: '2026-10-23'
 line:
 - distributed-agency
 - organizational-affect
+works:
+- governance-of-becoming
+- organizational-origins-of-misalignment
 objects_to:
 - CLAIM-432
 rests_on:

@@ -16,6 +16,8 @@ tags:
 date: '2026-11-04'
 line:
 - readiness
+works:
+- governance-of-possibility
 bears_on:
 - QUESTION-395
 - QUESTION-386

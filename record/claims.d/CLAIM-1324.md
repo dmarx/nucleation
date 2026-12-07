@@ -32,6 +32,8 @@ date: '2026-11-24'
 line:
 - formal-apparatus
 - distributed-agency
+works:
+- governance-of-becoming
 complements:
 - CLAIM-330
 summary: >-

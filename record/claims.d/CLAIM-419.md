@@ -75,6 +75,7 @@ works:
 - atlas
 - luria-beyond-software
 - from-obstruction-to-reorganization
+- organizational-origins-of-misalignment
 objects_to:
 - CLAIM-181
 grounds:
@@ -92,7 +93,7 @@ summary: >-
 ---
 <!-- inactive-ok-file: CLAIM-476 — Proposed; the claim that rests on this one, cited as open -->
 <!-- inactive-ok-file: CLAIM-181 CLAIM-190 — Proposed or Superseded; claims, questions, terms and readings cited as open, nothing here rests on their being settled -->
-<!-- inactive-ok-file: THEORY-1733 THEORY-1742 THEORY-1746 THEORY-1756 THEORY-1768 THEORY-1774 THEORY-1775 THEORY-1807 — filed from the exchange "luria experiment design", Proposed or Deferred; cited as filed alongside this entry -->
+<!-- inactive-ok-file: THEORY-1742 THEORY-1746 THEORY-1756 THEORY-1768 THEORY-1774 THEORY-1775 THEORY-1807 — filed from the exchange "luria experiment design", Proposed or Deferred; cited as filed alongside this entry -->
 
 # CLAIM-419: Ungrammatical moves amend the grammar
 
@@ -352,3 +353,9 @@ was identified at once, so it shows that what is individuated is the
 relation, not that recurrence was needed. That fits [CLAIM-1600](CLAIM-1600.md)'s point
 that duration is not necessary. The reading is A's (ChatGPT, at A32); the
 note is the assistant's (Claude, in this session). No status change.
+
+## Note of 2026-12-05: a productive constraint, the chain that would not cross schemes
+
+Illustrated by [CASE-tmp5htrv](../cases.d/CASE-tmp5htrv.md): a claim denying a reading fitted no relation, and was answered by amending the grammar, first with a workaround and then by moving the dialectic page from a chain to a view. That case raises which amendment a misfit gets, which this claim leaves open. The owner calls it "a 'productive constraint' in action", and the two readings of that are [CLAIM-tmpupmix](CLAIM-tmpupmix.md) and [CLAIM-tmp4zmw6](CLAIM-tmp4zmw6.md). The wording is the assistant's (Claude, in this session).
+
+<!-- inactive-ok-file: CASE-tmp5htrv CLAIM-tmpupmix CLAIM-tmp4zmw6 — Proposed; the case and the two readings filed from it -->

@@ -61,6 +61,7 @@ summary: >-
   adopting it is the owner's call.
 works:
 - governance-of-possibility
+- organizational-origins-of-misalignment
 ---
 
 # CLAIM-559: Activate-then-cancel can both be optimal

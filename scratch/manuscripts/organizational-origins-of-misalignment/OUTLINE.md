@@ -985,8 +985,8 @@ against end states).
    - CLAIM-512 [A, counter]; CLAIM-1212 [P]; QUESTION-538 [O].
    - **The conditional bridge:** imposed vulnerability strengthens
      responsibility, CLAIM-671 [P, **owner**, role supposed]. Goodin
-     (LIT-2531) is Unavailable, and the route from Fineman (ARG-099) is
-     Rejected. The text runs on the conditional, QUESTION-538's last
+     (LIT-2531) is Unavailable, and the route from Fineman fails, since
+     integration need not increase vulnerability (CLAIM-tmpk30id). The text runs on the conditional, QUESTION-538's last
      option, and says it is a supposition where it uses it.
    - CLAIM-1326 [P]; CLAIM-1284 [P] with its note of 2026-11-24 (a norm
      outlasts its justification down to b ≈ −4.33), which answers the
@@ -1561,7 +1561,7 @@ selection and authority rather than from anyone's intent.
      CLAIM-1396 says when a corporation has one at all.
 4. **Generality without literal unbounded optimizers.**
    - CLAIM-1458 [P]; CLAIM-656 [P]; CLAIM-1257 [P, owner].
-   - CASE-151 [A] (Wells Fargo), limited by ARG-071 [R]: "the record
+   - CASE-151 [A] (Wells Fargo), limited by CLAIM-tmpbr7di [A]: "the record
      rejects the inference" to reproduction.
    - CASE-428 (tobacco) and CASE-431 (Volkswagen) [P, ChatGPT (ACB)'s
      accounts of sources registered and unread: LIT-3289, LIT-3291 [D]].
@@ -1686,8 +1686,8 @@ with no signal falsified and no component failing its criterion.
       outside reviewer) is the run's, CLAIM-673's interpretively. The text
       never cites CLAIM-1287 for it.
     - Restoring conditions need not restore capacity: CLAIM-463 [A, dem],
-      the held ground under CLAIM-1561 [P], whose model argument is
-      Rejected (ARG-275 [R]); CLAIM-1561 rests on CLAIM-1559, not
+      the held ground under CLAIM-1561 [P], whose model argument
+      fails when the model is run (CLAIM-1549 [A]); CLAIM-1561 rests on CLAIM-1559, not
       CLAIM-463.
 2. **Reporting, silence and displaced burdens** (expanded).
     - CLAIM-1544 [P-dem] (R = pD); CLAIM-1571 [P-dem, Claude's join].
@@ -1731,7 +1731,7 @@ with no signal falsified and no component failing its criterion.
       its domain: CLAIM-057 [A, dem], the Active anchor. TERM-047's
       jurisdiction is not TERM-181's (TERM-181 says so); a distinction if
       the text uses both.
-    - CLAIM-1443 [P], ARG-265 [R], LEAD-306 [O]; CLAIM-1371 [P].
+    - CLAIM-1443 [P], CLAIM-tmpai5tr [A], LEAD-306 [O]; CLAIM-1371 [P].
     - Governing a purpose includes being able to end it: CLAIM-1425 [P].
     - A second-order duty of answerability: CLAIM-624 [P, ChatGPT].
     - The same endpoint for one learner: CLAIM-1438, CLAIM-1452, CLAIM-1463
@@ -2504,7 +2504,7 @@ measured, and the apparatus also fails, as organizations do.
     CLAIM-tmp0w4g2 [P]; CLAIM-tmpra2ym [P; #928]; CLAIM-928 [P-dem], from
     CASE-348 [P, executed]; CASE-332 [A]. Designed and not run: historical
     replay; counting unseen misfits (CLAIM-419); governed and ungoverned
-    schema change (CASE-253, CASE-254, CASE-255 [P]; ARG-098 [R]);
+    schema change (CASE-253, CASE-254, CASE-255 [P]; CLAIM-tmpei2nw [A]);
     delegation (CASE-262 [P]); drift on the record's history (LEAD-199,
     LEAD-201, LEAD-204 [O]; CLAIM-776, CLAIM-768 [P]); knowledge and action
     (LEAD-079, LEAD-155 [O]); and CASE-252 [P], LEAD-085, LEAD-227,
@@ -2558,7 +2558,7 @@ its script (`delta_history.py`, in CLAIM-1451's note).
    achievements (CLAIM-1390's complementarity). A corrigible model does not
    make a correctable organization: CLAIM-tmpl5inv [P, ChatGPT (sketch);
    #928, F64], on CLAIM-523, CLAIM-732, CLAIM-673, CLAIM-577 and CLAIM-520,
-   within CLAIM-511 [P, disclaimed] and ARG-042 [R]. The corrigibility
+   within CLAIM-511 [P, disclaimed] and CLAIM-tmp748ib [A]. The corrigibility
    literature it meets is registered and unread: Soares et al., LIT-tmpbz8p2;
    Orseau and Armstrong, LIT-tmpa498v; the off-switch game, LIT-tmppxvey
    [all D; #929].

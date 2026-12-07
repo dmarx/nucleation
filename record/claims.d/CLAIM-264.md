@@ -50,6 +50,8 @@ tags:
 date: '2026-10-13'
 line:
 - formal-apparatus
+works:
+- from-obstruction-to-reorganization
 grounds:
 - THEORY-032
 - LIT-221

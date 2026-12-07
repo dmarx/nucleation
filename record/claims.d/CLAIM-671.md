@@ -1,6 +1,6 @@
 ---
 number: 671
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmpwn3wr
 title: 'Imposed vulnerability strengthens responsibility'
@@ -10,7 +10,7 @@ statement: >-
   that vulnerability grounds special obligations under an independently
   justified principle, the transformation can strengthen that agent's
   responsibilities toward the constituent
-version: 9
+version: 10
 history:
 - version: 2
   date: '2026-11-12'
@@ -77,6 +77,13 @@ history:
   date: '2026-11-28'
   note: >-
     Dated note of 2026-11-28 from the exchange "Hyper Palatable Foods Explained" (ChatGPT, 2026-11-28), U8–A12. No other change.
+- version: 10
+  date: '2026-12-07'
+  note: >-
+    Promoted by the owner on 2026-12-07 ("adopt ADR-tmpt3it7 and promote
+    the four premises"): one of the four premises that held entries of the
+    filing of 2026-12-07 at Proposed under ADR-tmpt3it7. Status Proposed →
+    Active.
 role: supposed
 warrant: interpretive
 defeated_if: >-
@@ -106,6 +113,10 @@ date: '2026-11-12'
 line:
 - dependence-and-domination
 - transient-support
+works:
+- political-economy-of-alignment
+- organizational-origins-of-misalignment
+- governance-of-becoming
 bears_on:
 - QUESTION-460
 summary: >-
@@ -124,9 +135,9 @@ summary: >-
   for the vulnerability ground and for the bearer question.
 ---
 <!-- inactive-ok-file: LIT-2531 LIT-2535 LIT-2519 — Unavailable; registered from the same exchange -->
-<!-- inactive-ok-file: THEORY-1823 THEORY-1818 — Proposed, filed 2026-11-12 -->
+<!-- inactive-ok-file: THEORY-1823 — Proposed, filed 2026-11-12 -->
 <!-- inactive-ok-file: ARG-099 — filed from the same exchange, Rejected -->
-<!-- inactive-ok-file: CLAIM-603 CLAIM-428 TERM-083 — Proposed; cited with their standing -->
+<!-- inactive-ok-file: CLAIM-603 TERM-083 — Proposed; cited with their standing -->
 <!-- inactive-ok-file: CLAIM-096 QUESTION-007 — Deferred; the authenticity line's reciprocal agency and its question, cited for the note that interdependence does not entail obligation -->
 
 # CLAIM-671: Imposed vulnerability strengthens responsibility
@@ -315,3 +326,22 @@ No status changes.
 ## Note of 2026-11-28: the exchange "Hyper Palatable Foods Explained", U8–A12
 
 A12 §11 (ChatGPT) cites this claim accurately, with its condition, and offers a mechanism for the increase in vulnerability: integration can move regulatory capacities from the constituent to the whole, so that "The constituent's needs may not have changed. What has changed is its capacity to address those needs independently", and the constituent comes to depend on "The whole's capacity to detect its condition", its interpretation, its willingness to allocate resources, its authorization of alternatives and its willingness to revise these arrangements. "If independently justified obligations already exist, control over these conditions can substantially change what discharging those obligations requires." The mechanism is [CLAIM-602](CLAIM-602.md)'s, which A does not cite: capacity learned by doing the work decays when the whole does it, so the order of supply decides the dependence. A cites [NOTE-1900](../notes.d/NOTE-1900.md) (Kittay's nested dependency) as close and says generalizing it beyond persons "would require additional moral argument". The reading is the assistant's (Claude, in this session). No status change.
+
+## Note of 2026-12-06: the exchange "Contemporary Advertising Ecosystem", A46 §15
+
+A46 §15 (exchange l.15785-15793), on the owner's U32 ("tie it all
+together as a manuscript sketch"), plans a section of the manuscript on
+this claim, without its code: "An organization can become increasingly
+indispensable to its constituents. Under an appropriate normative
+principle, their resulting vulnerability can strengthen the
+organization's responsibilities while weakening their practical ability
+to enforce those responsibilities." "An organization can become
+increasingly answerable to people who are becoming increasingly
+incapable of making it answer." A's conditional wording keeps the
+claim's condition, faithfully. The half on enforcement is [CLAIM-690](CLAIM-690.md)'s (a
+part with no hold on the terms); A17 §8 and A18 §VII of the same
+exchange state the same inversion, noted on [CLAIM-690](CLAIM-690.md). A46 §16 lists
+this claim among its "Nucleation anchors". The sketch builds a section
+on a claim whose role is supposed, resting on a principle the record
+does not hold (see "Why it is filed as supposed"); a manuscript drawn
+from it carries that condition with it. No change proposed.

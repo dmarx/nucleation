@@ -59,8 +59,10 @@ summary: >-
   the owner's call.
 works:
 - governance-of-possibility
+- governance-of-becoming
+- organizational-origins-of-misalignment
 ---
-<!-- inactive-ok-file: ARG-121 CLAIM-478 CLAIM-756 — Proposed; cited in this filing of 2026-11-19 -->
+<!-- inactive-ok-file: ARG-121 CLAIM-756 — Proposed; cited in this filing of 2026-11-19 -->
 
 # CLAIM-755: Dynamical and economic separation differ
 
@@ -105,3 +107,18 @@ The second direction's witness may meet the claim's own defeated_if: arm A count
 ## Note of 2026-11-25: rerun, and what holds it back
 
 Rerun on 2026-11-25 by the assistant, a session other than the filer's, in the recomputation pass of [LEAD-252](../leads.d/LEAD-252.md), at the owner's go-ahead of 2026-11-25 ("go ahead with the reruns"). No script was kept, so the computations this claim cites from its ground [CASE-116](../cases.d/CASE-116.md) were rebuilt from the entries as `scratch/formal/scale_separation_arms_check.py` (numpy), run with python3 -I: arm A's joint chain has eigenvalues 1, 0.98 and six zeros, and dependence on Z's start decays as 0.98^t (0.904 at t = 5, 0.133 at t = 100); arm B's register has eigenvalues 1 and 0.2, with P(Z′ = 1) = 0.4 and 0.6 under do(Z = 0) and do(Z = 1); arm C's archive, counted as a state, has eigenvalue 1 across the gap and B follows θ_A. Everything reproduces. What holds it back is not computation: the note of 2026-11-20 above, which the rerun confirms rather than answers. Counted as a state, arm C's archive is the slowest variable there is (eigenvalue 1), so by the slowness-only measure arm A is judged by, arm C is dynamically separated too. The missing definition or witness that note names is still missing. The note is the assistant's (Claude, in this session). No status change.
+
+## Note of 2026-12-05: the exchange "Universal Memory Schema Argument", A6 §14
+
+A6 §14 (lines 1993-2010) applies this claim to tokenizers and keeps its
+distinction: "Tokenizer consolidation clearly provides a candidate instance
+of economic separation. It does not automatically establish dynamical
+separation, topological protection or the emergence of a new autonomous
+organizational level." And: "A stronger unification would require
+identifying the conditions under which representational consolidation
+acquires both economic and dynamical properties." That is this claim's
+"a constraint that is both is a further fact", applied faithfully. A7, the
+integrated argument of the next turn, drops the qualification and speaks of
+"constraints as stored work" across tokenization, memory and inquiry with no
+word on time scales. The note is A's reading, relayed by the assistant
+(Claude, in this session). No change proposed.

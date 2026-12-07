@@ -43,6 +43,8 @@ line:
 works:
 - organizational-origins-of-misalignment
 - developmental-justice
+- political-economy-of-alignment
+- developmental-organization-of-alignment
 rests_on:
 - CLAIM-347
 - CLAIM-361
@@ -120,7 +122,7 @@ undefined in all of them. [QUESTION-565](../questions.d/QUESTION-565.md) asks wh
 
 ## Note of 2026-12-02: the exchange "Branch · Branch · Propose Executive Summaries", A54 §5.22.3 and "Significance" §2
 
-<!-- inactive-ok-file: CLAIM-1604 CLAIM-1659 CLAIM-624 CLAIM-1628 — Proposed or new; the organizational conception of alignment and the entries filed from A54 this note names -->
+<!-- inactive-ok-file: CLAIM-1659 CLAIM-624 CLAIM-1628 — Proposed or new; the organizational conception of alignment and the entries filed from A54 this note names -->
 
 A54 of the exchange (ChatGPT, 2026-11-30 to 2026-12-01), the sketch's
 Section 5, restates this claim and adds a third contribution beside it.
@@ -154,3 +156,14 @@ instead of posing a conflict to relieve. The assistant would propose
 adding it to this claim's `rests_on`; that waits on the owner. No change
 of status, statement or relations. The note is the assistant's (Claude,
 in this session), relaying A's text.
+
+## Note of 2026-12-07: a worked example, and a citation that makes membership, in the exchange "Contemporary Advertising Ecosystem" (ChatGPT, turns U34 to U39, added 2026-12-07)
+
+A55 §6 cites this claim ("This is the significance of CLAIM-1607") and gives it an example from the advertising
+case: a publisher's economic viability against its associational autonomy, incompatible when each publisher must
+investigate advertisers alone, possibly compatible when "publishers share assurance infrastructure, delegate
+evaluation and collectively finance specialized expertise". A55 adds that healthy endorsement cycles are one
+mechanism of such development. The example is A's and unexamined: whether pooled assurance relaxes the
+incompatibility or relocates it to the pool's governance is [CLAIM-tmp66s7s](CLAIM-tmp66s7s.md)'s cartel worry. A55 offers itself as the
+spine of political-economy-of-alignment, so under [ADR-tmpwc5v5](../decisions.d/ADR-tmpwc5v5.md) the citation makes this claim a member of that work;
+the works list gains it. The note is the assistant's (Claude, in this session).

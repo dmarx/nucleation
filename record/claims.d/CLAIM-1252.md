@@ -34,6 +34,8 @@ line:
 works:
 - governance-of-becoming
 - organizational-origins-of-misalignment
+- political-economy-of-alignment
+- developmental-organization-of-alignment
 uses:
 - TERM-083
 - TERM-179
@@ -159,7 +161,7 @@ stakeholder-oriented corporations necessarily avoid it" (A48 §14).
 
 ## Note of 2026-11-24: normative agnotology and the exchange's earlier agnotology, the closing pass
 
-<!-- inactive-ok-file: CLAIM-1286 CLAIM-1249 TERM-171 TERM-174 CLAIM-1293 TERM-083 — Proposed; filed from the same exchange -->
+<!-- inactive-ok-file: CLAIM-1286 CLAIM-1249 TERM-171 TERM-174 TERM-083 — Proposed; filed from the same exchange -->
 
 A48's "normative agnotology" is not the same idea as A6's transmitted
 agnotological character ([CLAIM-1286](CLAIM-1286.md), [TERM-171](../terms.d/TERM-171.md)), though both say
@@ -182,3 +184,36 @@ A37 §5 of the exchange "Propose Executive Summaries" (ChatGPT, 2026-11-30) cite
 First, a table of six achievements it takes to be separable: "Legibility", "Productive competence", "Joint realizability", "Operational standing", "Normative warrant" and "Normative efficacy", with "A producer can achieve the first three while failing the latter three." No construction separates the three from the three; the record holds the pieces ([CLAIM-523](CLAIM-523.md), [CLAIM-725](CLAIM-725.md), [TERM-174](../terms.d/TERM-174.md)), not the split.
 
 Second, a separating case, repeated in A39's Section 16.7: two providers, one accommodating consumers "whenever doing so advances its commercial objective", the other "additionally governed by commitments that remain effective when accommodating those requirements ceases to advance its commercial objective". "Their difference may become visible only when the producer's interests and the consumers' justified claims diverge." A's conclusion: "**An aligned relationship is not merely one in which the interests of different participants happen to coincide. It is one in which justified claims can remain consequential when those interests diverge.**" That is this claim's own "discriminating test", "what happens when respecting their justified claims ceases to be profitable", carried from corporations to AI service providers. It adds no new support, since the case is described, not constructed; it is the form in which the organizational-origins-of-misalignment manuscript would use this claim (A43's outline §6.4). No change proposed. The wording is the assistant's (Claude, in this session); adopting it is the owner's call.
+
+## Note of 2026-12-06: the exchange "Contemporary Advertising Ecosystem", A36 §§3 and 10
+
+A36 applies this claim to programmatic advertising, developing the
+owner's U25 ([CLAIM-tmpf5keq](CLAIM-tmpf5keq.md)). §3: a creator's objection to an advertiser
+"may constitute a constraint on which advertising relationships the
+intermediary is entitled to establish in the first place." §10 writes it
+as a constrained auction: the eligible set A_i = {a ∈ A : P(a)=1,
+C_i(a)=1}, then a_i* ∈ argmax over A_i of V(a,i); "the publisher's
+authorized conditions delimit the feasible set. They are not merely
+weighted against revenue. ... This is a concrete institutional realization
+of CLAIM-1252." A40 IX calls the claim "central". The application is
+faithful; the formal step is trivial, and the substance stays this
+claim's thesis, which A tells without its Proposed standing. [CLAIM-tmpf5keq](CLAIM-tmpf5keq.md)
+and [CLAIM-tmpbr579](CLAIM-tmpbr579.md) rest on it. A's voice; no change proposed.
+
+Earlier in the same exchange, A5 §6 applied this claim's discriminating
+test to ad platforms: "**Would the platform honor the creator's refusal of
+an advertiser even if honoring it reduced revenue and the creator had no
+credible threat of exit?** If not, the creator's preferences may be
+recognized instrumentally without their standing being recognized." A7 §7
+tied it to "The distinction between a threshold and a compensable cost",
+filed as [CLAIM-tmp2xzxw](CLAIM-tmp2xzxw.md). The owner's U3 ([CLAIM-tmprihet](CLAIM-tmprihet.md)) is the observation
+these turns develop.
+
+Later in the same exchange, A43 §6 ("Separating authorization from the
+auction") extends the constrained auction to viewers, A_{c,v} = P ∩ C_c ∩
+V_v: "The important difference is that willingness to pay cannot override
+an applicable authorization constraint" (the construction is
+[CASE-tmpyx1pv](../cases.d/CASE-tmpyx1pv.md)). A45 §9 cites this claim correctly: "some justified claims
+concern what another agent is entitled to do, rather than how desirable its
+doing so would be. ... In alignment terms, a right is not necessarily a
+sufficiently large reward penalty."

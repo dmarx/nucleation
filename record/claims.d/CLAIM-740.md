@@ -89,6 +89,8 @@ summary: >-
   wording is A's; adopting it is the owner's call.
 works:
 - governance-of-possibility
+- governance-of-becoming
+- organizational-origins-of-misalignment
 ---
 <!-- inactive-ok-file: CLAIM-705 TERM-125 — Proposed or Open; filed from the first share of the same exchange (PR 510) -->
 <!-- inactive-ok-file: CLAIM-624 — Proposed; a claim this complements -->

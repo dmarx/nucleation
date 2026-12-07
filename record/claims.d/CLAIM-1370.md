@@ -29,6 +29,8 @@ date: '2026-11-26'
 line:
 - realizability
 - governing-possibility
+works:
+- organizational-origins-of-misalignment
 uses:
 - TERM-185
 summary: >-

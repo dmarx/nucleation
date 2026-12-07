@@ -33,6 +33,9 @@ line:
 - will-organization
 - organizational-affect
 - distributed-agency
+works:
+- political-economy-of-alignment
+- organizational-origins-of-misalignment
 rests_on:
 - CLAIM-1491
 complements:
@@ -113,3 +116,23 @@ the model as stated.
   becoming organized around its reproduction is itself an important form
   of organizational autonomy." A13 §14 warns from [THEORY-494](../theory.d/THEORY-494.md) against
   moralizing the account.
+
+## Note of 2026-12-06: the exchange "Contemporary Advertising Ecosystem", A14 §7
+
+<!-- inactive-ok-file: CLAIM-1487 CLAIM-1491 CLAIM-1496 — Proposed; the entries this note of 2026-12-06 names -->
+
+A14 §7 (A's voice, after the owner's U11, [CLAIM-tmph55ee](CLAIM-tmph55ee.md)) reads this
+claim's organizational clause onto the economy as "**collective
+gluttony**". In A's words: "Society continually reproduces the conditions
+for consumption at the expense of the conditions for realizing its other
+maintained concerns. It need not have a collective hedonic experience. Nor
+need its members individually be compulsive consumers. The pathology is
+realized through the economic allocation of resources." A cites this claim
+with [CLAIM-1487](CLAIM-1487.md) and [CLAIM-1491](CLAIM-1491.md), correctly, as Proposed.
+
+The claim already allows gluttony in "organizations that feel nothing",
+and [CLAIM-1496](CLAIM-1496.md) already distributes an addictive regime across person,
+feed and institution. The application is an illustration, not new content,
+and is not filed separately. The neighbouring collective case where an
+endorsed commitment is displaced, rather than consumption outrunning its
+checks, is filed as [TERM-tmpr1bu8](../terms.d/TERM-tmpr1bu8.md). The claim is unchanged.

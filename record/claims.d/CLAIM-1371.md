@@ -40,6 +40,9 @@ line:
 - organizational-normativity
 - rightful-power
 - self-correction
+works:
+- political-economy-of-alignment
+- organizational-origins-of-misalignment
 complements:
 - CLAIM-1252
 - CLAIM-1287
@@ -130,3 +133,30 @@ A states this claim's consequence for autonomy: "the sovereignty of a
 purpose is not necessarily the sovereignty of the individual pursuing
 it" ([CLAIM-1813](CLAIM-1813.md)). A then turns it on institutions that acquire
 foresight about others' development ([CLAIM-1744](CLAIM-1744.md)).
+
+## Note of 2026-12-06: the exchange "Contemporary Advertising Ecosystem", A25 §7 and §14, and A32 §4
+
+A25 §7 applies this claim to the AI industry's funding of the politics of
+AI regulation ([CASE-tmpyc4wp](../cases.d/CASE-tmpyc4wp.md), filed from the same exchange): "An
+organization's authority to pursue a purpose must be distinguished from
+authority over the mechanisms through which that purpose's jurisdiction
+can be reconsidered." A25 §14 generalizes it as "Endogenous governance of
+influence infrastructure": "Organizations that develop consequential
+infrastructure for exercising influence can also acquire capabilities for
+influencing the institutions that govern that infrastructure, making the
+preservation of independent constitutional capabilities necessary to
+constrain their jurisdiction."
+
+A32 §4 (exchange l.9888-9895) extends it to research: "**The authority to
+pursue a purpose is not necessarily the authority to decide which
+inquiries into that purpose deserve to exist.**"
+
+Bearing: A25's generalization moves this claim from a purpose inside one
+institution to an organization outside the institution that governs it.
+The mechanism is the same (influence over the means of reconsideration),
+but the route is political funding. The case shows organizations on both
+sides of the contest, which fits rivalry as well as capture, so it
+illustrates this claim and does not support it. The filer (Claude, an
+Anthropic model) has a conflict of interest in that case. A separate
+claim for A25's generalization is not proposed here; it would be the
+owner's call. The note is the assistant's (Claude, in this session), reporting A's (ChatGPT's) text; any change it proposes waits on the owner.

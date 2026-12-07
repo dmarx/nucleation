@@ -55,7 +55,7 @@ summary: >-
   it is the owner's call.
 ---
 
-<!-- inactive-ok-file: TERM-210 CLAIM-671 CLAIM-1212 CLAIM-1210 — Proposed or new; the relational sense of standing and the reliance entries, cited with their standing -->
+<!-- inactive-ok-file: TERM-210 — Proposed or new; the relational sense of standing and the reliance entries, cited with their standing -->
 
 # CLAIM-1663: Development can change what is owed under an unchanged standard
 

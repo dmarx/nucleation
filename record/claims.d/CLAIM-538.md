@@ -32,6 +32,9 @@ date: '2026-11-03'
 line:
 - distributed-agency
 - formal-apparatus
+works:
+- governance-of-becoming
+- organizational-origins-of-misalignment
 rests_on:
 - CLAIM-153
 uses:

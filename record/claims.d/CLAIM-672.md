@@ -32,6 +32,9 @@ tags:
 date: '2026-11-15'
 line:
 - distributed-agency
+works:
+- governance-of-becoming
+- from-obstruction-to-reorganization
 grounds:
 - CASE-260
 - CASE-259

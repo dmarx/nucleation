@@ -57,6 +57,9 @@ date: '2026-10-15'
 line:
 - distributed-agency
 - readiness
+works:
+- from-obstruction-to-reorganization
+- organizational-origins-of-misalignment
 uses:
 - TERM-055
 grounds:

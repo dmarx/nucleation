@@ -28,6 +28,8 @@ date: '2026-11-22'
 line:
 - learned-structure
 - formal-apparatus
+works:
+- organizational-origins-of-misalignment
 answers:
 - QUESTION-220
 grounds:

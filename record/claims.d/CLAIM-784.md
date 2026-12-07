@@ -37,6 +37,9 @@ tags:
 date: '2026-11-21'
 line:
 - record-as-apparatus
+works:
+- from-obstruction-to-reorganization
+- organizational-origins-of-misalignment
 rests_on:
 - CLAIM-470
 - CLAIM-477

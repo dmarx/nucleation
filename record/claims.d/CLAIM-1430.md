@@ -29,6 +29,9 @@ date: '2026-11-26'
 line:
 - distributed-agency
 - organizational-normativity
+works:
+- political-economy-of-alignment
+- organizational-origins-of-misalignment
 rests_on:
 - CLAIM-658
 complements:
@@ -108,3 +111,7 @@ demand fails as evidence of service to the extent the optimizer's
 influence over it is neither endorsed nor contestable by those whose
 demand it is. Which influence is endorsable is the record's authenticity
 question, not settled here. The wording is the assistant's (Claude, in this session); adopting it is the owner's call.
+
+## Note of 2026-12-05: Krier (2026), read
+
+A bearing the reader did not name, filed here as a qualification of Krier; no edge. Krier (2026), read in full ([NOTE-tmp399dn](../notes.d/NOTE-tmp399dn.md)), takes "consumer demand" as one of the fitness criteria that steer selection on AI systems away from dominance (p.17), adding that "Deployed systems only 'survive' in the marketplace if they follow instructions and intent of their users" (p.17). This claim says demand is evidence that a system serves people only so far as the system lacks influence over that demand. Krier does not consider that providers might game, engineer or govern the demand they are selected by. No change to the claim.

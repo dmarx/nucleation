@@ -33,6 +33,9 @@ date: '2026-11-28'
 line:
 - organizational-affect
 - distributed-agency
+works:
+- political-economy-of-alignment
+- organizational-origins-of-misalignment
 rests_on:
 - CLAIM-1511
 - CLAIM-1514
@@ -52,6 +55,8 @@ summary: >-
   exposure, synchronization or persistence after withdrawal of a dominant
   hub." Admission: a discriminating prediction (below). The wording is A's (ChatGPT, in the exchange "Explain Questions Answer Game"); adopting it is the owner's call.
 ---
+
+<!-- inactive-ok-file: CLAIM-617 — Proposed; the fork and succession claims A21 joins to this one -->
 <!-- inactive-ok-file: CLAIM-1511 CLAIM-1514 — Proposed, Deferred or new; held and new entries cited from the exchange "Explain Questions Answer Game" -->
 
 # CLAIM-1502: Curation may be a mechanism of cultural individuation
@@ -88,3 +93,41 @@ of local affects rather than their alignment ([CLAIM-1511](CLAIM-1511.md)). Whet
 network so organized is an individual is [QUESTION-260](../questions.d/QUESTION-260.md)'s and [QUESTION-053](../questions.d/QUESTION-053.md)'s
 question; the thesis says only that curation is one route by which it could
 become one.
+
+## Note of 2026-12-06: the exchange "Contemporary Advertising Ecosystem", A21 §1 and §11
+
+A21 applies this claim to open source. §1: "A dependency declaration, for
+instance, can have curatorial consequences far beyond an individual
+recommendation. Incorporating a library into a widely used framework can
+introduce thousands of downstream projects to it." "It is an ecology of
+heterogeneous evaluative relationships." §11, on [CASE-411](../cases.d/CASE-411.md) and [CLAIM-617](CLAIM-617.md):
+"This is distributed curation operating at a constitutional scale. The
+community is not merely evaluating which artifact to consume. It is
+participating in determining which organized individual continues to
+exist."
+
+Bearing: an application in A's voice, with one addition this claim lacks.
+A dependency declaration is a curatorial act whose effect runs through the
+dependency graph rather than through recommendation. The succession
+reading is [CLAIM-617](CLAIM-617.md)'s. No relation or change is proposed. Effective
+forkability ([TERM-tmpt6ba3](../terms.d/TERM-tmpt6ba3.md)), filed from the same turn, names what a fork
+needs to become a curated successor.
+
+Later in the exchange, A40 §II (exchange l.12960) says "This is why
+curation becomes constitutive of individuation in CLAIM-1502". That
+overstates the claim, which is Proposed and says curation "may be" a
+mechanism of individuation. A41 §2 (l.13855) states the claim faithfully
+("Curation may be a mechanism of cultural individuation") and applies it
+to creator communities, filed as [CLAIM-tmpwqcx4](CLAIM-tmpwqcx4.md).
+
+A43 §4 (exchange l.14230-14272) applies it without a code ("Nucleation's
+account of individuation") to communities around creators. A community
+sets up an assurance organization to investigate health claims in
+advertising, other creators delegate to it, and "Over time, it becomes a
+specialized institution capable of performing investigative work that
+none of the individual creators could sustainably perform." "Instead of
+YouTube being the only institution capable of integrating the
+communities that form around creators, those communities could develop
+their own higher-scale organizations." That is curation, here delegated
+evaluation, producing a higher-scale individual, which this claim allows
+and does not show. The note is the assistant's (Claude, in this session), reporting A's (ChatGPT's) text; any change it proposes waits on the owner.

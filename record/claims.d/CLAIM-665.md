@@ -43,6 +43,9 @@ tags:
 date: '2026-11-12'
 line:
 - record-as-apparatus
+works:
+- from-obstruction-to-reorganization
+- organizational-origins-of-misalignment
 bears_on:
 - QUESTION-458
 summary: >-

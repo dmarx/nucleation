@@ -49,6 +49,8 @@ date: '2026-10-31'
 line:
 - distributed-agency
 - organizational-normativity
+works:
+- organizational-origins-of-misalignment
 complements:
 - CLAIM-462
 bears_on:

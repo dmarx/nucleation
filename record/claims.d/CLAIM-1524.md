@@ -29,6 +29,8 @@ date: '2026-11-28'
 line:
 - learning-and-inquiry
 - scholarly-publishing
+works:
+- organizational-origins-of-misalignment
 complements:
 - CLAIM-470
 - CLAIM-475

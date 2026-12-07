@@ -42,6 +42,8 @@ date: '2026-11-07'
 line:
 - will-organization
 - pragmatic-transport
+works:
+- governance-of-becoming
 rests_on:
 - CLAIM-197
 - CLAIM-057

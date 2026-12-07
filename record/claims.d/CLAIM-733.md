@@ -51,6 +51,9 @@ line:
 - organizational-normativity
 - distributed-agency
 - will-organization
+works:
+- governance-of-becoming
+- organizational-origins-of-misalignment
 rests_on:
 - CLAIM-742
 bears_on:

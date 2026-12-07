@@ -53,6 +53,8 @@ date: '2026-11-01'
 line:
 - distributed-agency
 - formal-apparatus
+works:
+- governance-of-becoming
 rests_on:
 - CLAIM-480
 grounds:
@@ -64,8 +66,8 @@ complements:
 - CLAIM-515
 - CLAIM-414
 - CLAIM-194
-bears_on:
-- QUESTION-284
+answers:
+- QUESTION-tmp3wwvo
 summary: >-
   Filed on reading the fat-handedness debate after Craver: Baumgartner &
   Gebharter 2016, Baumgartner & Casini 2017 and Baumgartner, Casini &

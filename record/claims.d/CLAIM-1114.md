@@ -53,6 +53,10 @@ date: '2026-11-23'
 line:
 - readiness
 - distributed-agency
+works:
+- governance-of-possibility
+- governance-of-becoming
+- organizational-origins-of-misalignment
 uses:
 - TERM-085
 complements:

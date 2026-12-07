@@ -49,6 +49,9 @@ date: '2026-10-27'
 line:
 - distributed-agency
 - formal-apparatus
+works:
+- from-obstruction-to-reorganization
+- organizational-origins-of-misalignment
 corroborates:
 - CLAIM-477
 complements:
@@ -77,7 +80,6 @@ summary: >-
   than the parts used (THEORY-1090; QUESTION-283). It is independent evidence
   for [CLAIM-477](CLAIM-477.md), that constraints are realized by organization.
 ---
-<!-- inactive-ok-file: CLAIM-477 CLAIM-478 — Proposed; the claims this corroborates and sits beside, cited as open -->
 <!-- inactive-ok-file: LIT-1660 — Unavailable; cited for what it is standardly cited for -->
 <!-- ref::uses-file: TERM-090 — the constraint the composite presents to its boundary once x₂ is eliminated, E_eff or a memory kernel, is TERM-090's effective boundary constraint -->
 <!-- ref::uses-file: TERM-091 — the three-way boundary relation that "a vocabulary of pairwise relations cannot state" is a limit of TERM-091's relational vocabulary -->

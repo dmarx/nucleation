@@ -131,3 +131,20 @@ which is this term's own point (the four vary independently) carried one
 step further. Whether practical authority belongs in the decomposition as
 a fifth component, or under exercise, is open; it would be a new version
 here.
+
+## Note of 2026-12-06: the exchange "Contemporary Advertising Ecosystem", A17 §3
+
+A17 §3 (exchange l.5051-5068), at the owner's U14, applies the four
+dimensions to a journalist investigating an advertising intermediary
+(competence, whether they can afford to investigate, whether they may
+access and publish, who sets those conditions) and adds a coupling this
+term's statement denies in the static case: "A journalist can retain
+competence while losing opportunities for exercise. … And restrictions on
+exercise can eventually become restrictions on competence if competence is
+maintained through practice." That is [CLAIM-605](../claims.d/CLAIM-605.md)'s mechanism (capacity kept
+by exercise decays under disuse) applied across the term's dimensions. The
+term says the four vary independently, "so that a restriction on one is
+not a restriction on another"; A's point holds that only at an instant.
+The assistant would propose, for the owner, adding to the definition that
+the dimensions are independent at a time and can be coupled over time
+where competence is kept by exercise. The wording of the note is the assistant's (Claude, in this session); any change it proposes waits on the owner.

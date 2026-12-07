@@ -47,6 +47,10 @@ date: '2026-11-23'
 line:
 - readiness
 - realizability
+works:
+- governance-of-possibility
+- governance-of-becoming
+- organizational-origins-of-misalignment
 rests_on:
 - CLAIM-577
 - CLAIM-679

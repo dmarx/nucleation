@@ -45,6 +45,7 @@ line:
 - rightful-power
 works:
 - capability-restraint-relational-freedom
+- organizational-origins-of-misalignment
 answers:
 - QUESTION-478
 bears_on:

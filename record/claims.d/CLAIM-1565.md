@@ -23,6 +23,8 @@ date: '2026-11-28'
 line:
 - dependence-and-domination
 - realizability
+works:
+- organizational-origins-of-misalignment
 uses:
 - TERM-114
 complements:

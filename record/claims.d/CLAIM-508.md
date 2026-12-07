@@ -37,6 +37,8 @@ tags:
 date: '2026-10-30'
 line:
 - distributed-agency
+works:
+- governance-of-becoming
 grounds:
 - THEORY-1104
 - THEORY-1105

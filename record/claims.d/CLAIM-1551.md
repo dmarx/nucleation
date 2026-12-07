@@ -33,6 +33,8 @@ date: '2026-11-28'
 line:
 - organizational-affect
 - distributed-agency
+works:
+- organizational-origins-of-misalignment
 uses:
 - TERM-204
 - TERM-203

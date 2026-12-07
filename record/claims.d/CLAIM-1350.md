@@ -31,6 +31,8 @@ line:
 - learning-and-inquiry
 - governing-possibility
 - distributed-agency
+works:
+- organizational-origins-of-misalignment
 complements:
 - CLAIM-1445
 - CLAIM-762

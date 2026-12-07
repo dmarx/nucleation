@@ -1,6 +1,6 @@
 ---
 number: 478
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmpmx2ql
 title: 'Rate differences make structure'
@@ -13,7 +13,7 @@ statement: >-
   differences in turn, as when modes slow near an instability and become
   order parameters, so hierarchies of rates and constraints can produce one
   another
-version: 6
+version: 7
 history:
 - version: 2
   date: '2026-11-11'
@@ -59,6 +59,13 @@ history:
     manuscript from the exchange "Explain First Contact RL": A48 §3.1
     states its proposition, that fast settling makes a slow constraint. No
     other change.
+- version: 7
+  date: '2026-12-07'
+  note: >-
+    Promoted to Active at the owner's word of 2026-12-07 ("claim-478
+    should probably be adopted"), under ADR-tmpt3it7: the owner's claim,
+    Proposed only by the old provisional default; its premises CLAIM-331
+    (Active) and CLAIM-477 (promoted with it) are in force.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -85,6 +92,8 @@ line:
 works:
 - governance-of-possibility
 - cost-structure-of-possibility
+- governance-of-becoming
+- organizational-origins-of-misalignment
 rests_on:
 - CLAIM-477
 - CLAIM-331
@@ -129,7 +138,7 @@ bears_on:
 <!-- inactive-ok-file: NOTE-1536 — new or Proposed; readings of 2026-11-03 cited as open -->
 <!-- inactive-ok-file: CLAIM-473 — Proposed, Open, Rejected, Deferred or new; cited in the note of U15–U23, as open -->
 <!-- inactive-ok-file: THEORY-1073 THEORY-1052 — Proposed; readings cited as open -->
-<!-- inactive-ok-file: CLAIM-477 CLAIM-327 — Proposed; the claims this rests on and sits beside, cited as open -->
+<!-- inactive-ok-file: CLAIM-327 — Proposed; the claims this rests on and sits beside, cited as open -->
 <!-- inactive-ok-file: THEORY-1343 — Proposed; the large-system argument of a reading cited as open -->
 <!-- inactive-ok-file: LIT-1638 LIT-1671 LIT-1632 — Deferred; registered from the same exchange, unread, cited for what they are standardly cited for -->
 <!-- inactive-ok-file: CASE-207 — Proposed or new; entries of 2026-11-05 from the pasted synthesis on constraint architectures, cited as open -->

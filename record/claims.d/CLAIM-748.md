@@ -58,6 +58,9 @@ line:
 - dependence-and-domination
 - distributed-agency
 - rightful-power
+works:
+- governance-of-becoming
+- organizational-origins-of-misalignment
 grounds:
 - CASE-287
 bears_on:

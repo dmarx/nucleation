@@ -140,6 +140,7 @@ line:
 - organizational-affect
 works:
 - governance-of-becoming
+- organizational-origins-of-misalignment
 uses:
 - TERM-020
 rests_on:

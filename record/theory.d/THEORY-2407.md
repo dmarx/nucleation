@@ -24,6 +24,10 @@ tags:
 date: '2026-12-02'
 source:
 - LIT-3309
+rivals:
+- THEORY-tmpc3kyj
+extends:
+- THEORY-tmpkdpl3
 summary: >-
   Bostrom, The Superintelligent Will (2012). The account the record expects
   to draw from the work, attributed at the owner's direction of 2026-12-02
@@ -75,3 +79,20 @@ paper beside the claim.
   whether trained systems are such agents is a separate question, and
   critics argue the convergent goals follow only for agents with open-ended
   goals over long horizons.
+
+## Note of 2026-12-05: Krier (2026), read
+
+<!-- inactive-ok-file: THEORY-tmpc3kyj — Proposed; the readings filed from Krier (2026) and the entries this note sets beside it -->
+
+Qualifies, no edge. Krier (2026), read in full ([NOTE-tmp399dn](../notes.d/NOTE-tmp399dn.md)), quotes the paper directly: an agent optimizing a final goal "would have a convergent instrumental reason, in many situations, to acquire an unlimited amount of physical resources and, if possible, to eliminate potential threats to itself and its goal system" (p.14), and gives Bostrom's definition and Omohundro's drives ("self-preservation, preventing the alteration of final goals, and resource acquisition", p.14). That agrees with the expected account, but it is second-hand and covers only part of the list, so the promote_when is not met. Krier is the critic this entry's "What it does not show" anticipates: the thesis holds "only insofar as" a "persistent, utility-maximizing agent operating over an open-ended action space" is assumed (p.14), filed as [THEORY-tmpc3kyj](THEORY-tmpc3kyj.md). He conditions the thesis; he does not deny it.
+
+## Note of 2026-12-05: rivals set at the owner's direction
+
+
+Rivals [THEORY-tmpc3kyj](THEORY-tmpc3kyj.md) (Krier 2026). Bostrom holds that agents with almost any final goal converge on instrumental goals such as acquiring resources; Krier holds that convergence follows only for a persistent utility maximizer with an open-ended action space, conditions that harnessed, task-bounded systems need not meet, and that what remains is a principal-agent problem. Both cannot be right about whether convergence is a property of intelligence or of a design. Written at the owner's direction of 2026-12-05, "file it as a rival to bostrom (if not as an outright counter. the krier paper is extremely close  to the position we are taking.)". `rivals` holds two accounts of the same phenomenon that cannot both be right, where neither yet corrects the other ([ADR-022](../decisions.d/ADR-022.md)); settling it would write `corrects` on the winner and a status on the loser. The note of the same date above, which recorded no edge, is superseded on this point. The wording is the assistant's (Claude, in this session).
+
+## Note of 2026-12-05: Drexler (2025), "The Resource Frame", read
+
+Conditions it, no edge ([THEORY-tmpsqwgc](THEORY-tmpsqwgc.md)). Drexler holds instrumental convergence arguments "correct given their conditions", the condition being "that AI systems act on (not merely reason about) final goals", and objects only that "Many discussions drop this condition". This is the conditional reading Krier develops ([THEORY-tmpc3kyj](THEORY-tmpc3kyj.md)). The wording is the assistant's (Claude, in this session).
+
+<!-- inactive-ok-file: THEORY-tmpsqwgc — Proposed or Deferred; the Drexler reading and the entries this note names -->

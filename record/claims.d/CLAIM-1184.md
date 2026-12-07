@@ -20,6 +20,9 @@ date: '2026-11-22'
 line:
 - organizational-normativity
 - distributed-agency
+works:
+- governance-of-becoming
+- organizational-origins-of-misalignment
 objects_to:
 - CLAIM-1155
 - CLAIM-614

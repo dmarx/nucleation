@@ -62,7 +62,7 @@ works:
 - governance-of-possibility
 ---
 
-<!-- inactive-ok-file: CLAIM-478 TERM-167 THEORY-1052 — Proposed; cited in this filing of 2026-11-22 (second share) -->
+<!-- inactive-ok-file: TERM-167 THEORY-1052 — Proposed; cited in this filing of 2026-11-22 (second share) -->
 
 # CLAIM-1066: Slow modes carry identity, must stay controllable
 

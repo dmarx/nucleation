@@ -25,6 +25,8 @@ date: '2026-11-23'
 line:
 - realizability
 - formal-apparatus
+works:
+- governance-of-possibility
 rests_on:
 - CLAIM-589
 - CLAIM-345

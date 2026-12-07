@@ -26,6 +26,8 @@ date: '2026-12-02'
 line:
 - records-of-inquiry
 - organizational-normativity
+works:
+- organizational-origins-of-misalignment
 complements:
 - CLAIM-1365
 summary: >-

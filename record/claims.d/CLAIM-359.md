@@ -73,6 +73,9 @@ date: '2026-10-18'
 line:
 - distributed-agency
 - will-organization
+works:
+- governance-of-becoming
+- from-obstruction-to-reorganization
 rests_on:
 - CLAIM-282
 - CLAIM-025

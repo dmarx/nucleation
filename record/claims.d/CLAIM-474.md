@@ -133,6 +133,8 @@ line:
 - distributed-agency
 works:
 - governance-of-becoming
+- from-obstruction-to-reorganization
+- organizational-origins-of-misalignment
 rests_on:
 - CLAIM-471
 - CLAIM-480
@@ -177,7 +179,7 @@ summary: >-
   owner delegated, and returned to CLAIM under its own code on 2026-11-08
   (ADR-084).
 ---
-<!-- inactive-ok-file: CLAIM-478 CLAIM-157 THEORY-1351 — Proposed; components and a corroborating reading, cited with their standing -->
+<!-- inactive-ok-file: CLAIM-157 THEORY-1351 — Proposed; components and a corroborating reading, cited with their standing -->
 <!-- inactive-ok-file: ADR-077 — Proposed; the audit, the review and the decision that moved this entry -->
 <!-- ref::uses-file: TERM-090 — "Effective constraint without a new law", composition yielding "boundary constraints that no part has", is TERM-090's effective boundary constraint -->
 <!-- ref::uses-file: TERM-092 — "Askable without answerable", "Formulating a question is itself bounded", is TERM-092's inquiry frontier, kept apart from what the evidence can answer -->

@@ -118,7 +118,13 @@ works:
 - atlas
 - conditions-of-correction
 - governance-of-possibility
+- political-economy-of-alignment
+- organizational-origins-of-misalignment
+- governance-of-becoming
+- from-obstruction-to-reorganization
 ---
+
+<!-- inactive-ok-file: ARG-047 — Rejected; cited by A41 of the exchange "Contemporary Advertising Ecosystem" in the note of 2026-12-06, with its standing -->
 <!-- inactive-ok-file: SYNTHESIS-058 — Proposed; cited in the note of 2026-11-13 with its standing -->
 <!-- inactive-ok-file: THEORY-1820 THEORY-1816 — Proposed, filed 2026-11-12 -->
 <!-- inactive-ok-file: THEORY-834 — Proposed; Collins's outsider within, cited as the standing condition before recognition, a reading that corroborates this claim, nothing here rests on it -->
@@ -374,3 +380,24 @@ Arnstein 1969, read from an OCR scan ([NOTE-2037](../notes.d/NOTE-2037.md), [THE
 <!-- inactive-ok-file: CLAIM-1546 CLAIM-1550 TERM-204 — Proposed, Deferred, Unfetched or new; cited in this note from the exchange "Hyper Palatable Foods Explained" -->
 
 Three turns of the exchange (ChatGPT) use this claim's stages. A12 §10 "extends the five separable stages" with a ladder of epistemic accessibility, perspectival recognition, normative recognition, practical responsiveness and reflexive correctability; its second rung is this claim's recognition in apt terms, which the exchange calls organizational empathy and whose failure it calls epistemic assimilation ([TERM-204](../terms.d/TERM-204.md)). A14 §6: "Psychological safety facilitates admission. Organizational learning additionally requires recognition, credibility, uptake and potentially participation in the revision of governing standards." A16 §9 puts psychological safety before admission. The exchange adds that admission itself is relational: safe on one edge of an organization and closed on the next ([CLAIM-1546](CLAIM-1546.md)), and safe for operational contributions while unsafe for challenges to the standards that the fifth stage revises ([CLAIM-1550](CLAIM-1550.md)). Cited accurately. The reading is the assistant's (Claude, in this session). No status change.
+
+## Note of 2026-12-06: the exchange "Contemporary Advertising Ecosystem", A41 §6
+
+A41 §6 cites this claim, with [CLAIM-418](CLAIM-418.md) and [ARG-047](../arguments.d/ARG-047.md), as where the record
+"examines this as a distinction between co-individuation and usurpation".
+The daycare case is in this claim's section on Bencherki's paper
+("Usurpation is uptake without attribution"), not in its thesis (five
+stages of epistemic inclusion). A extends it: "Usurpation need not involve
+denying who produced the original artifact. A platform can prominently
+recognize and compensate a creator while acquiring disproportionate
+authority over the organizational consequences of their contribution",
+attributional against governance appropriation, filed as [CLAIM-tmpvp6di](CLAIM-tmpvp6di.md),
+which rests on this claim. A's voice; no change proposed.
+
+A7 §3 of the same exchange gives a commercial case of competence without
+authority, the gap between this claim's recognition and uptake: under
+centralized ad allocation "The medical, technological and agricultural
+expertise still exists. What changes is the relationship between that
+knowledge and the processes governing the distribution of advertisements.
+This is a distinction between **distributed knowledge and distributed
+epistemic authority**." Filed as [CLAIM-tmpt3kjd](CLAIM-tmpt3kjd.md).

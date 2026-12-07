@@ -99,3 +99,18 @@ That grievance does not matter, or that the classical literature on
 collective action has missed this; A5 §5 names Hirschman, Ostrom and
 others as precedent, and the claim's addition is the readiness reading,
 not the observation that organization matters.
+
+## Note of 2026-12-06: the exchange "Contemporary Advertising Ecosystem", A41 §7
+
+A41 §7 states this claim for a creator's community leaving a platform,
+without citing it: "Suppose every member of a community would prefer an
+alternative platform if enough other members also migrated. Individually,
+however, each member has reasons to remain where the community already
+exists. ... Even widespread dissatisfaction need not produce a viable
+competitor." Its widget is a stylized threshold ("not a fitted model of
+actual migration behavior"). "The relevant alternatives are not simply
+alternative technologies. They are alternative realizations of an existing
+social organization." A also calls it "a collective version of the
+wanting–liking problem"; that link is loose. It supports the owner's
+community appropriation ([CLAIM-tmpwqcx4](CLAIM-tmpwqcx4.md)) through this claim. A's voice; no
+change proposed.
