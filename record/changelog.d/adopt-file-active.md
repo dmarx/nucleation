@@ -10,3 +10,7 @@
   vulnerability strengthens responsibility) and [CLAIM-690](record/claims.d/CLAIM-690.md) (control of
   terms sorts dependence). The three entries they held at Proposed follow
   under the adopted rule: [CLAIM-tmp4sfuf](record/claims.d/CLAIM-tmp4sfuf.md), [CLAIM-tmpxe8j8](record/claims.d/CLAIM-tmpxe8j8.md) and [CLAIM-tmpd5py8](record/claims.d/CLAIM-tmpd5py8.md).
+- **Their premises, promoted at the owner's go-ahead**, since CLAIM-1631
+  and CLAIM-690 cannot be Active on Proposed premises: CLAIM-1210, CLAIM-1293
+  and CLAIM-428 (the owner's theses), and CLAIM-1212 and CLAIM-1239 (A's
+  wording, adopted).
