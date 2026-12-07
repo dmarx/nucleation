@@ -48,6 +48,7 @@ line:
 - readiness
 - realizability
 works:
+- governance-of-possibility
 - organizational-origins-of-misalignment
 rests_on:
 - CLAIM-577

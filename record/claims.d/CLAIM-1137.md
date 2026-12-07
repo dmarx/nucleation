@@ -34,6 +34,7 @@ line:
 - readiness
 - governing-possibility
 works:
+- governance-of-possibility
 - organizational-origins-of-misalignment
 rests_on:
 - CLAIM-1152

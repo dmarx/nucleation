@@ -54,6 +54,7 @@ line:
 - readiness
 - distributed-agency
 works:
+- governance-of-possibility
 - organizational-origins-of-misalignment
 uses:
 - TERM-085

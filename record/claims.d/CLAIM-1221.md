@@ -34,6 +34,7 @@ line:
 - readiness
 works:
 - governance-of-becoming
+- governance-of-possibility
 - organizational-origins-of-misalignment
 uses:
 - TERM-124

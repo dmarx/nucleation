@@ -37,6 +37,7 @@ line:
 - dependence-and-domination
 works:
 - governance-of-becoming
+- governance-of-possibility
 rests_on:
 - CLAIM-1256
 grounds:
