@@ -57,6 +57,7 @@ line:
 works:
 - governance-of-possibility
 - capability-restraint-relational-freedom
+- governance-of-becoming
 bears_on:
 - QUESTION-479
 complements:

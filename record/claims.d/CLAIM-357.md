@@ -136,6 +136,7 @@ works:
 - governance-of-possibility
 - political-economy-of-alignment
 - organizational-origins-of-misalignment
+- governance-of-becoming
 ---
 <!-- inactive-ok-file: CASE-317, CLAIM-880, CLAIM-500 — Proposed or new; cited in the note of 2026-11-22 -->
 <!-- inactive-ok-file: THEORY-947 — Proposed; Kwon and Perchet's rates as the paper states them, cited in the note of 2026-10-25 for the target and distance, nothing here rests on it -->

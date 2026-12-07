@@ -81,6 +81,7 @@ summary: >-
 works:
 - governance-of-possibility
 - organization-of-ignorance
+- governance-of-becoming
 ---
 
 # CLAIM-1183: Only unrewritable beacons improve accuracy

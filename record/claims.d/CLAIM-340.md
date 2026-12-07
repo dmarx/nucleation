@@ -33,6 +33,8 @@ date: '2026-10-16'
 line:
 - distributed-agency
 - formal-apparatus
+works:
+- governance-of-becoming
 rests_on:
 - CLAIM-330
 grounds:

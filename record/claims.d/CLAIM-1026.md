@@ -37,6 +37,8 @@ date: '2026-11-23'
 line:
 - distributed-agency
 - formal-apparatus
+works:
+- governance-of-becoming
 bears_on:
 - QUESTION-119
 grounds:

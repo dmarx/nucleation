@@ -51,6 +51,7 @@ line: will-organization
 works:
 - organization-of-will
 - self-as-recursive-ecology
+- governance-of-becoming
 grounds:
 - CASE-013
 - CASE-003

@@ -49,6 +49,7 @@ summary: 'The owner''s, 2026-11-23, in this session: "The governance experiments
   owner''s.'
 works:
 - governance-of-possibility
+- governance-of-becoming
 ---
 
 # CLAIM-1024: Self-correction depends on coupling

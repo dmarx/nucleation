@@ -43,6 +43,7 @@ line:
 - distributed-agency
 works:
 - governance-of-possibility
+- governance-of-becoming
 complements:
 - CLAIM-516
 - CLAIM-079

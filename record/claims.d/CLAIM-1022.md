@@ -30,6 +30,8 @@ tags:
 date: '2026-11-23'
 line:
 - distributed-agency
+works:
+- governance-of-becoming
 bears_on:
 - QUESTION-119
 rests_on:

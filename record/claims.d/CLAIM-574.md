@@ -112,6 +112,8 @@ line:
 - formal-apparatus
 - pragmatic-transport
 - distributed-agency
+works:
+- governance-of-becoming
 rests_on:
 - CLAIM-264
 grounds:

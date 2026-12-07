@@ -34,6 +34,8 @@ date: '2026-10-30'
 line:
 - distributed-agency
 - will-organization
+works:
+- governance-of-becoming
 rests_on:
 - CLAIM-357
 uses:

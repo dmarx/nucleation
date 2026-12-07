@@ -89,6 +89,7 @@ works:
 - political-economy-of-alignment
 - organizational-origins-of-misalignment
 - governance-of-possibility
+- governance-of-becoming
 bears_on:
 - QUESTION-480
 complements:

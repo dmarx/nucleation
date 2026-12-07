@@ -51,6 +51,7 @@ line:
 - distributed-agency
 works:
 - self-without-a-sovereign
+- governance-of-becoming
 objects_to:
 - CLAIM-425
 uses:

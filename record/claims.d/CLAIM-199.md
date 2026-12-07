@@ -68,6 +68,8 @@ date: '2026-10-10'
 line:
 - pragmatic-transport
 - formal-apparatus
+works:
+- governance-of-becoming
 grounds:
 - THEORY-1096
 - THEORY-176

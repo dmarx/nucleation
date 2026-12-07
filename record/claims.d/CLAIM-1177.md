@@ -38,6 +38,8 @@ line:
 - distributed-agency
 - readiness
 - governing-possibility
+works:
+- governance-of-becoming
 rests_on:
 - CLAIM-1004
 - CLAIM-1148

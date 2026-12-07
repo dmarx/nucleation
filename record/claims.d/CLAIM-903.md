@@ -47,6 +47,8 @@ tags:
 date: '2026-11-22'
 line:
 - distributed-agency
+works:
+- governance-of-becoming
 grounds:
 - CASE-333
 bears_on:

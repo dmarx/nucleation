@@ -68,6 +68,7 @@ rests_on:
 - CLAIM-571
 works:
 - governance-of-possibility
+- governance-of-becoming
 summary: 'A48 §9.2–9.4 of the exchange "Explain First Contact RL" (ChatGPT, 2026-11-23),
   the manuscript governance-of-possibility: Regimes II and III "achieve adaptive
   readiness through different means", "reserve maintenance and mechanism redesign".

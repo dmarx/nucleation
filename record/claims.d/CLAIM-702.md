@@ -46,6 +46,8 @@ tags:
 date: '2026-11-16'
 line:
 - dependence-and-domination
+works:
+- governance-of-becoming
 complements:
 - CLAIM-707
 - CLAIM-713

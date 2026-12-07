@@ -33,6 +33,8 @@ date: '2026-11-25'
 line:
 - distributed-agency
 - learning-and-inquiry
+works:
+- governance-of-becoming
 summary: >-
   The assistant's gap fill ([ADR-137](../decisions.d/ADR-137.md)) for the manuscript
   governance-of-becoming, Article 5's G5.3 (the audit of what was left

@@ -47,6 +47,8 @@ date: '2026-11-22'
 line:
 - distributed-agency
 - formal-apparatus
+works:
+- governance-of-becoming
 grounds:
 - CASE-326
 complements:

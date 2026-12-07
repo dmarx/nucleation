@@ -33,6 +33,8 @@ tags:
 date: '2026-10-23'
 line:
 - organizational-affect
+works:
+- governance-of-becoming
 uses:
 - TERM-060
 - TERM-076

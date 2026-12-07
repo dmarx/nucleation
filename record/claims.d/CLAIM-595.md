@@ -42,6 +42,8 @@ line:
 - realizability
 - nucleating-argument
 - formal-apparatus
+works:
+- governance-of-becoming
 uses:
 - TERM-117
 bears_on:

@@ -29,6 +29,8 @@ date: '2026-11-15'
 line:
 - transient-support
 - distributed-agency
+works:
+- governance-of-becoming
 complements:
 - CLAIM-522
 grounds:

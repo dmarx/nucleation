@@ -77,6 +77,7 @@ summary: >-
   session); adopting it is the owner's call.
 works:
 - governance-of-possibility
+- governance-of-becoming
 ---
 <!-- inactive-ok-file: CASE-316 — new; the study this claim rests its evidence on, filed with it -->
 <!-- inactive-ok-file: CASE-285 CLAIM-706 CLAIM-710 CLAIM-711 CLAIM-730 TERM-125 — Proposed; the design carried out and the entries the result bears on -->

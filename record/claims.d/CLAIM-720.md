@@ -67,6 +67,8 @@ line:
 - dependence-and-domination
 - organizational-normativity
 - rightful-power
+works:
+- governance-of-becoming
 complements:
 - CLAIM-722
 - CLAIM-727

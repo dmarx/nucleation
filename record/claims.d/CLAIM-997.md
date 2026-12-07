@@ -41,6 +41,8 @@ date: '2026-11-23'
 line:
 - organizational-normativity
 - distributed-agency
+works:
+- governance-of-becoming
 grounds:
 - CASE-396
 complements:

@@ -46,6 +46,8 @@ line:
 - organizational-normativity
 - realizability
 - dependence-and-domination
+works:
+- governance-of-becoming
 rests_on:
 - CLAIM-908
 grounds:
