@@ -185,11 +185,11 @@ points they answer, with what each changes.
   promotion audit like this, so there should have been prior evidence upon
   which to design the brief (if not an already persisted brief to
   leverage). I wonder if we should look at brief compositionality." So it
-  was. ADR-047's promotion audit, which ADR-057's status review superseded,
-  and ADR-124's adoption review (the `adoption-review` skill) are the same
+  was. [ADR-047](../decisions.d/ADR-047.md)'s promotion audit, which [ADR-057](../decisions.d/ADR-057.md)'s status review superseded,
+  and [ADR-124](../decisions.d/ADR-124.md)'s adoption review (the `adoption-review` skill) are the same
   procedure for other kinds. The `promotion-review` skill and its brief
   were written fresh, without consulting either. That is a failure of its
-  own, the search before filing that ADR-154 asks for in readings, here
+  own, the search before filing that [ADR-154](../decisions.d/ADR-154.md) asks for in readings, here
   skipped for tooling. The owner's question, whether a brief can be
   composed from shared parts, is taken up below.
 - **Point 5, promoted entries that speak as Proposed.** "again, I think this
@@ -202,7 +202,7 @@ points they answer, with what each changes.
   opportunity for confusion even is here. Maybe we need something like the
   style guide mechanism for identifying instructions that should appear in
   certain classes of briefs or all briefs?" Where the confusion came in:
-  ADR-108's running notes are written for readers of works, and the
+  [ADR-108](../decisions.d/ADR-108.md)'s running notes are written for readers of works, and the
   read-and-file skill says a subagent "may be refused when it writes a file
   named as a report; ask for the report as its reply". So every brief in
   this run asked for the report as a reply, and the lead dug it out of a
@@ -211,7 +211,7 @@ points they answer, with what each changes.
   briefs, the way a decision is tagged for the style guide.
 - **Point 8, no devlog notes.** "as you noted, this is already our policy.
   the question is why it wasn't followed. I suspect we need to add this
-  instruction to some briefs." Why it was not followed: ADR-115's devlog
+  instruction to some briefs." Why it was not followed: [ADR-115](../decisions.d/ADR-115.md)'s devlog
   rule sits in CLAUDE.md, which the lead reads once, while the run's own
   steps were all in the skill and its briefs, which say nothing of it. A
   rule the working document does not carry is a rule a long run forgets.
@@ -225,7 +225,7 @@ points they answer, with what each changes.
 - **Recommendation 5, the linter on briefs.** "make it so". Finding while
   carrying it out: the linter already scans briefs, which have been in
   `code.globs` since dmarx/nucleation#1010. It reports their citations
-  under `retired-citations`, ADR-047 in `restatement-proposals` among them.
+  under `retired-citations`, [ADR-047](../decisions.d/ADR-047.md) in `restatement-proposals` among them.
   But that class is a warning, and it counts every citation of an entry
   not in force, Proposed entries included: 9,282 sites across the record.
   The brief's fault was reported and invisible. Making it fail needs a
