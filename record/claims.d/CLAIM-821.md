@@ -25,6 +25,8 @@ tags:
 line:
 - learning-and-inquiry
 - learned-structure
+works:
+- from-obstruction-to-reorganization
 rests_on:
 - CLAIM-402
 - CLAIM-797

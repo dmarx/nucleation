@@ -45,6 +45,8 @@ date: '2026-11-20'
 line:
 - record-as-apparatus
 - realizability
+works:
+- from-obstruction-to-reorganization
 grounds:
 - CASE-300
 bears_on:

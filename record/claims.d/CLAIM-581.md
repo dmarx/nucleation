@@ -66,6 +66,8 @@ date: '2026-11-05'
 line:
 - realizability
 - formal-apparatus
+works:
+- from-obstruction-to-reorganization
 rests_on:
 - CLAIM-571
 - CLAIM-563

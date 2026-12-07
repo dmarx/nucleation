@@ -87,6 +87,7 @@ works:
 - conditions-of-correction
 - organization-of-perspective
 - who-gets-to-say-stop
+- from-obstruction-to-reorganization
 summary: >-
   A37's definition, from the exchange of 2026-10-22, re-scoping [CLAIM-284](CLAIM-284.md).
   [CLAIM-284](CLAIM-284.md) says that a self, in the self-governing sense, is an

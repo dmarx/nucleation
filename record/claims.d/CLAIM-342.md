@@ -114,6 +114,7 @@ summary: >-
   action is unimportant, only that it is not what does the anchoring.
 works:
 - governance-of-possibility
+- from-obstruction-to-reorganization
 ---
 <!-- inactive-ok-file: CASE-247 CLAIM-655 — Proposed; cited in the note of 2026-11-12 from the exchange of 2026-11-11 -->
 <!-- inactive-ok-file: TERM-053 — Superseded by ADR-070 (conferral, TERM-103; grant, TERM-101); cited as the term of its time -->

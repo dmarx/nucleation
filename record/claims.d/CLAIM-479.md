@@ -32,6 +32,8 @@ tags:
 date: '2026-10-27'
 line:
 - record-as-apparatus
+works:
+- from-obstruction-to-reorganization
 grounds:
 - CASE-131
 complements:

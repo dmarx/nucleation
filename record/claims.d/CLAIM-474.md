@@ -133,6 +133,7 @@ line:
 - distributed-agency
 works:
 - governance-of-becoming
+- from-obstruction-to-reorganization
 rests_on:
 - CLAIM-471
 - CLAIM-480

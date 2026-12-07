@@ -40,6 +40,8 @@ tags:
 date: '2026-11-21'
 line:
 - learned-structure
+works:
+- from-obstruction-to-reorganization
 answers:
 - QUESTION-512
 bears_on:

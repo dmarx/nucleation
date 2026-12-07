@@ -38,6 +38,8 @@ date: '2026-11-21'
 line:
 - formal-apparatus
 - learned-structure
+works:
+- from-obstruction-to-reorganization
 rests_on:
 - CLAIM-305
 grounds:

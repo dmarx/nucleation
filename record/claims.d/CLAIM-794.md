@@ -33,6 +33,8 @@ date: '2026-11-20'
 line:
 - record-as-apparatus
 - learning-and-inquiry
+works:
+- from-obstruction-to-reorganization
 rests_on:
 - CLAIM-419
 - CLAIM-475

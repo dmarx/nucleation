@@ -59,6 +59,8 @@ date: '2026-10-30'
 line:
 - formal-apparatus
 - distributed-agency
+works:
+- from-obstruction-to-reorganization
 bears_on:
 - QUESTION-204
 grounds:

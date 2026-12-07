@@ -81,6 +81,7 @@ summary: >-
   untested. The wording is A's; adopting it is the owner's call.
 works:
 - governance-of-possibility
+- from-obstruction-to-reorganization
 ---
 <!-- inactive-ok-file: THEORY-1841 THEORY-1851 THEORY-1855 — filed from the exchange "Analyze technological civilization trap" or its readings of 2026-11-13, Proposed -->
 <!-- inactive-ok-file: CLAIM-667 CLAIM-665 CLAIM-624 CLAIM-511 — Proposed; the record's nearest claims, cited with their standing -->

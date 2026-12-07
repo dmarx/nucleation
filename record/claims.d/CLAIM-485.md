@@ -41,6 +41,8 @@ tags:
 date: '2026-10-28'
 line:
 - distributed-agency
+works:
+- from-obstruction-to-reorganization
 rests_on:
 - CLAIM-025
 grounds:

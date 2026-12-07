@@ -39,6 +39,8 @@ tags:
 date: '2026-10-16'
 line:
 - distributed-agency
+works:
+- from-obstruction-to-reorganization
 answers:
 - QUESTION-241
 grounds:

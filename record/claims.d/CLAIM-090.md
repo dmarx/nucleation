@@ -47,6 +47,7 @@ date: '2026-10-09'
 line: pragmatic-transport
 works:
 - what-survives-translation
+- from-obstruction-to-reorganization
 grounds:
 - THEORY-155
 - LIT-769

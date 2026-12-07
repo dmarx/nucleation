@@ -54,6 +54,7 @@ line:
 - learned-structure
 works:
 - cost-structure-of-possibility
+- from-obstruction-to-reorganization
 rests_on:
 - CLAIM-478
 - CLAIM-154

@@ -38,6 +38,8 @@ date: '2026-10-15'
 line:
 - formal-apparatus
 - distributed-agency
+works:
+- from-obstruction-to-reorganization
 grounds:
 - CASE-094
 complements:

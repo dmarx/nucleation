@@ -98,6 +98,7 @@ summary: >-
   about boundaries, applied to interpretation.
 works:
 - governance-of-possibility
+- from-obstruction-to-reorganization
 ---
 <!-- inactive-ok-file: SYNTHESIS-023 — Proposed; cited in the note of 2026-11-13 with its standing -->
 <!-- inactive-ok-file: CASE-210 — Proposed or new; A's proposals of 2026-11-04 on emergency readiness, cited as open -->

@@ -91,6 +91,8 @@ tags:
 - epistemology
 date: '2026-10-15'
 line: nucleating-argument
+works:
+- from-obstruction-to-reorganization
 objects_to:
 - CLAIM-303
 grounds:

@@ -50,6 +50,8 @@ date: '2026-11-11'
 line:
 - pragmatic-transport
 - formal-apparatus
+works:
+- from-obstruction-to-reorganization
 rests_on:
 - CLAIM-107
 - CLAIM-270

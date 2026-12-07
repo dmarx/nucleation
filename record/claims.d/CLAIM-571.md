@@ -124,6 +124,7 @@ works:
 - atlas
 - governance-of-possibility
 - governance-of-becoming
+- from-obstruction-to-reorganization
 ---
 <!-- inactive-ok-file: CLAIM-584 — Proposed; cited in the note of 2026-11-13 with its standing -->
 <!-- inactive-ok-file: THEORY-1420 CASE-198 CASE-200 — Proposed; the readings' accounts and A's proposals of 2026-11-04, cited as filed, nothing here rests on their being settled -->

@@ -85,6 +85,7 @@ line:
 works:
 - governance-of-becoming
 - organizational-origins-of-misalignment
+- from-obstruction-to-reorganization
 rests_on:
 - CLAIM-350
 - CLAIM-152

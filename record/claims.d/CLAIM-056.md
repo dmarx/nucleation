@@ -72,6 +72,7 @@ date: '2026-10-08'
 line: pragmatic-transport
 works:
 - what-survives-translation
+- from-obstruction-to-reorganization
 rests_on:
 - CLAIM-106
 - CLAIM-267

@@ -32,6 +32,8 @@ date: '2026-11-20'
 line:
 - formal-apparatus
 - distributed-agency
+works:
+- from-obstruction-to-reorganization
 rests_on:
 - CLAIM-581
 - CLAIM-780

@@ -49,6 +49,8 @@ date: '2026-10-27'
 line:
 - distributed-agency
 - formal-apparatus
+works:
+- from-obstruction-to-reorganization
 corroborates:
 - CLAIM-477
 complements:

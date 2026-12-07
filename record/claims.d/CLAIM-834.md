@@ -29,6 +29,8 @@ tags:
 date: '2026-11-21'
 line:
 - learned-structure
+works:
+- from-obstruction-to-reorganization
 grounds:
 - THEORY-087
 - THEORY-1275

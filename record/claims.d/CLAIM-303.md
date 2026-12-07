@@ -88,6 +88,7 @@ line: nucleating-argument
 works:
 - luria-beyond-software
 - cost-structure-of-possibility
+- from-obstruction-to-reorganization
 answers:
 - QUESTION-489
 bears_on:

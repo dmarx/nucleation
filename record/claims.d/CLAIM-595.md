@@ -42,6 +42,8 @@ line:
 - realizability
 - nucleating-argument
 - formal-apparatus
+works:
+- from-obstruction-to-reorganization
 uses:
 - TERM-117
 bears_on:

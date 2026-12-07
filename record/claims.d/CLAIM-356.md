@@ -75,6 +75,8 @@ line:
 - learned-structure
 - will-organization
 - distributed-agency
+works:
+- from-obstruction-to-reorganization
 objects_to:
 - CLAIM-288
 complements:

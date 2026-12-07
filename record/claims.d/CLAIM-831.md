@@ -21,6 +21,8 @@ tags:
 - learning-theory
 line:
 - learning-and-inquiry
+works:
+- from-obstruction-to-reorganization
 rests_on:
 - CLAIM-821
 - CLAIM-402

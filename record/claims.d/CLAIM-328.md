@@ -83,6 +83,7 @@ summary: >-
 works:
 - atlas
 - governance-of-possibility
+- from-obstruction-to-reorganization
 ---
 <!-- inactive-ok-file: CLAIM-617 — filed from the same exchange, Proposed -->
 

@@ -28,6 +28,8 @@ tags:
 date: '2026-11-21'
 line:
 - formal-apparatus
+works:
+- from-obstruction-to-reorganization
 uses:
 - TERM-139
 complements:

@@ -64,6 +64,8 @@ date: '2026-10-24'
 line:
 - organizational-affect
 - distributed-agency
+works:
+- from-obstruction-to-reorganization
 uses:
 - TERM-077
 - TERM-078

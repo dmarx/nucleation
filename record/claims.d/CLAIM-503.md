@@ -49,6 +49,8 @@ date: '2026-10-30'
 line:
 - formal-apparatus
 - pragmatic-transport
+works:
+- from-obstruction-to-reorganization
 rests_on:
 - CLAIM-381
 grounds:

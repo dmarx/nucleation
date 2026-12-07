@@ -47,6 +47,8 @@ date: '2026-10-21'
 line:
 - formal-apparatus
 - distributed-agency
+works:
+- from-obstruction-to-reorganization
 rests_on:
 - CLAIM-407
 grounds:

@@ -43,6 +43,8 @@ tags:
 - complex-systems
 date: '2026-10-08'
 line: pragmatic-transport
+works:
+- from-obstruction-to-reorganization
 rests_on:
 - CLAIM-056
 summary: >-

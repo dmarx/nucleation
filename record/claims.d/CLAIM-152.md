@@ -72,6 +72,7 @@ line:
 - formal-apparatus
 works:
 - cost-structure-of-possibility
+- from-obstruction-to-reorganization
 uses:
 - TERM-049
 summary: >-
