@@ -1,6 +1,6 @@
 ---
 name: membership-sweep
-version: 1
+version: 2
 status: current
 purpose: >-
   Apply ADR-tmpwc5v5 (a citation is membership) to one work: find every
@@ -9,8 +9,17 @@ purpose: >-
   and record the pass in a curation entry, in one pull request.
 used:
 - date: '2026-12-07'
-  pr: the sweep of 2026-12-07, one pull request per work
-  outcome: v1, first use.
+  pr: >-
+    The sweep of 2026-12-07, one pull request per work: dmarx/nucleation#989
+    (governance-of-possibility), #990 (hyperarticles), #991
+    (from-obstruction-to-reorganization), #992 (atlas), #993
+    (organizational-origins-of-misalignment), #994 (governance-of-becoming).
+  outcome: >-
+    v1. Five workers over every work; 1,067 members added, five citations
+    mispaired. v1 was silent on claims filed for the manuscript, and two
+    workers split: one held them for the owner under ADR-144's gap-fill
+    clause, one added them. The owner ruled they are members (fixed in v2).
+    No worker could write the report file; each returned it as its reply.
 ---
 
 # Brief: a membership sweep of one work
@@ -51,6 +60,18 @@ use at all but the subject fits, the entry is a member, classed **use not
 visible**. Membership says nothing of status: a Proposed, Superseded or
 Rejected entry that is cited is a member; list retired ones separately in
 your report.
+
+**A claim filed for the manuscript is a member** like any other: a gap
+fill, a join, a counter. An older decision or skill clause that kept gap
+fills out unless the owner added them was revised at the owner's ruling of
+2026-12-07 ("GAP FILLS ARE MEMBERS"; ADR-144 v2). List such claims apart in
+the curation entry and the pull request, to draw the owner's attention; do
+not hold them back.
+
+**A list that says an entry is not cited** (an apparatus's "points of contact
+not cited", a "not used" list) is not a citation: the author says the passage
+does not draw on the entry. Do not count it, and say in the report how many
+you set aside so.
 
 If `{WORK}`'s blurb declares it part of another work, each member you add also
 gets the umbrella term (ADR-tmpq7oos's rule). The reverse does not hold.
@@ -101,7 +122,8 @@ gets the umbrella term (ADR-tmpq7oos's rule). The reverse does not hold.
 
 ## Report
 
-Write `{SCRATCH}/report.md` and return its content: the pull request URL, the
+Return the report as your reply (a worker may be refused when it writes a
+file named as a report; keep {SCRATCH} for scripts): the pull request URL, the
 counts by class, every mispairing with its reason, the retired members, codes
 that resolved to nothing, and anything in `{SOURCES}` you were unsure counted
 as manuscript text.
@@ -109,7 +131,14 @@ as manuscript text.
 ## Changes
 
 - v1: first version.
+- v2: claims filed for the manuscript are members, and "not cited" lists
+  are not citations; both after the run of 2026-12-07, where v1's silence
+  on the first split two workers. The report is returned as the reply.
 
 ## Known failure modes
 
-- None yet.
+- **Silence on claims filed for the manuscript** (v1, 2026-12-07): a worker
+  that found an older decision excluding gap fills held them back, another
+  added them. Fixed in v2 by the owner's ruling.
+- **Report files refused**: every v1 worker was refused `{SCRATCH}/report.md`.
+  Fixed in v2.
