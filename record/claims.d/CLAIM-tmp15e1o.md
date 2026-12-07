@@ -37,6 +37,8 @@ line:
 - dependence-and-domination
 works:
 - governance-of-possibility
+- developmental-organization-of-alignment
+- organizational-origins-of-misalignment
 bears_on:
 - QUESTION-tmpwog1c
 rests_on:

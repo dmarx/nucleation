@@ -24,6 +24,9 @@ date: '2026-12-06'
 line:
 - dependence-and-domination
 - distributed-agency
+works:
+- developmental-organization-of-alignment
+- organizational-origins-of-misalignment
 rests_on:
 - CLAIM-615
 complements:

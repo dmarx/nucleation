@@ -75,6 +75,7 @@ works:
 - self-as-recursive-ecology
 - governance-of-becoming
 - organizational-origins-of-misalignment
+- developmental-organization-of-alignment
 line:
 - distributed-agency
 complements:

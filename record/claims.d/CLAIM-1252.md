@@ -35,6 +35,7 @@ works:
 - governance-of-becoming
 - organizational-origins-of-misalignment
 - political-economy-of-alignment
+- developmental-organization-of-alignment
 uses:
 - TERM-083
 - TERM-179

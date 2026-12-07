@@ -44,6 +44,7 @@ works:
 - organizational-origins-of-misalignment
 - developmental-justice
 - political-economy-of-alignment
+- developmental-organization-of-alignment
 rests_on:
 - CLAIM-347
 - CLAIM-361

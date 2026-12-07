@@ -35,6 +35,7 @@ line:
 works:
 - organizational-origins-of-misalignment
 - political-economy-of-alignment
+- developmental-organization-of-alignment
 rests_on:
 - CLAIM-725
 - CLAIM-518

@@ -30,6 +30,7 @@ works:
 - rightful-power
 - political-economy-of-alignment
 - organizational-origins-of-misalignment
+- developmental-organization-of-alignment
 rests_on:
 - CLAIM-tmpf5keq
 uses:

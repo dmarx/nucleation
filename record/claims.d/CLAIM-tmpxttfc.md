@@ -29,6 +29,7 @@ line:
 works:
 - political-economy-of-alignment
 - organizational-origins-of-misalignment
+- developmental-organization-of-alignment
 rests_on:
 - CLAIM-tmp6kujw
 - CLAIM-tmp4sfuf

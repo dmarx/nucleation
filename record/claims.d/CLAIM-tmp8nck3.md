@@ -32,6 +32,8 @@ line:
 - rightful-power
 works:
 - governance-of-becoming
+- developmental-organization-of-alignment
+- organizational-origins-of-misalignment
 rests_on:
 - CLAIM-673
 - CLAIM-tmp53eli

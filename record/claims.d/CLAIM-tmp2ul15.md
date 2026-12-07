@@ -29,6 +29,9 @@ date: '2026-12-06'
 line:
 - distributed-agency
 - rightful-power
+works:
+- developmental-organization-of-alignment
+- organizational-origins-of-misalignment
 uses:
 - TERM-103
 - TERM-101

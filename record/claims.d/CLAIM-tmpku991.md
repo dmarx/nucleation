@@ -26,6 +26,9 @@ date: '2026-12-06'
 line:
 - dependence-and-domination
 - rightful-power
+works:
+- developmental-organization-of-alignment
+- organizational-origins-of-misalignment
 uses:
 - TERM-tmpt6ba3
 complements:
