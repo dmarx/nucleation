@@ -162,12 +162,15 @@ on. In order:
    Each was caught, by the owner or on a second look, before anything was
    built on it. Each came from answering from a search hit or from memory
    instead of opening the entry.
-6. **Lint failures that a narrow local check would have caught.** Making
+6. **Lint failures on promotion, which are the linter's to find.** Making
    claims Active in [#1001](https://github.com/dmarx/nucleation/issues/1001) and [#1003](https://github.com/dmarx/nucleation/issues/1003) met `inverted_premise`,
    `inverted_ground` and `answered_but_open`: an Active claim resting or
    grounding on Proposed entries, and an answer to a question left Open.
-   Each cost a CI round of several minutes and, in two cases, a decision
-   the owner then had to make mid-merge.
+   Each cost a CI round. The draft of this retrospective counted that as a
+   failure to check by hand; the owner's response (below) corrects it.
+   Finding an entry's non-active dependencies is the linter's work, and a
+   CI round is its price. What went wrong was only that two of the
+   resolutions came to the owner mid-merge.
 7. **A helper broke codes, and its broad fix touched files outside the
    pull request.** The history-bump helper wrapped text at hyphens,
    splitting codes ("ADR- tmpt3it7"). A tree-wide regex meant to repair
@@ -177,19 +180,26 @@ on. In order:
 
 ## Recommendations
 
-1. **When a rule is superseded, search for its caution under other
-   names.** Grep the decisions, skills and briefs for the clauses that
-   carried the old rule (for [ADR-104](../decisions.d/ADR-104.md): "candidate member", "unless the owner
-   adds", "gap fill"), and revise them in the superseding pull request. A
-   worker obeys whatever clause it meets.
-2. **When a view shows something unwanted, change the view's query, not
-   the data it reads.** [ADR-tmpwc5v5](../decisions.d/ADR-tmpwc5v5.md) v3 already says so for `works`; the
-   same holds for any field a view filters on.
-3. **Before setting an entry Active, check what it rests on.** List its
-   `rests_on`, `grounds` and `answers` targets and their statuses, and
-   settle each Proposed one (promote it, re-edge, or keep the entry
-   Proposed) before pushing. This is a narrow diagnosis on the pull
-   request's own entries, which [ADR-054](../decisions.d/ADR-054.md) allows, not a run of `luria lint`.
+Revised at the owner's response of 2026-12-07 (below). The draft's third
+recommendation is withdrawn.
+
+1. **When a rule is superseded, search for its wording under other
+   names**, in the decisions, skills and briefs (for [ADR-104](../decisions.d/ADR-104.md): "candidate
+   member", "unless the owner adds", "gap fill"), and revise what carries
+   it in the superseding pull request. A worker obeys whatever clause it
+   meets.
+2. **Conversely, cite the code when invoking a rule.** When the assistant
+   or a filing agent writes a clause, a brief or a filing on a rule's
+   justification, it names the rule's code, so the invocation is a
+   reference luria can find when the rule changes. A rule paraphrased
+   without its code is invisible to that search; one cited by code is
+   found by the record's own relations and views, which is what luria is
+   for.
+3. **When a view shows something unwanted, take it as a signal that the
+   query may need refining.** The data may need changing instead, or
+   both. Prefer fixing the view in its template when the view is the only
+   problem the item has. [ADR-tmpwc5v5](../decisions.d/ADR-tmpwc5v5.md) v3 settles the case of `works` on
+   retired entries.
 4. **Open the entry before stating its voice, kind or membership.** A
    search hit or a memory is a lead, not a finding ([ADR-154](../decisions.d/ADR-154.md) says this for
    "not on the record"; it holds for every statement about an entry).
@@ -197,9 +207,35 @@ on. In order:
    the record should give upkeep a home (a LEAD that may advance an ADR,
    an issue, or bounded sweeps done at once) is the owner's choice and is
    left open.
-6. **Scripted repairs touch the pull request's own files only.** Build the
-   file list from `git diff --name-only origin/staging` and run the repair
-   over that.
+6. **Scope a scripted change before running it.** Decide which files it
+   may touch, from what the change is for: often the pull request's own
+   files (`git diff --name-only origin/staging`), sometimes the tree. The
+   repair in did-not-go-well 7 went wrong for want of that decision, not
+   because tree-wide changes are wrong.
+
+## The owner's response
+
+On 2026-12-07 the owner answered the draft's recommendations:
+
+- On searching for a superseded rule's wording: "conversely: if you or a
+  filing agent sees justification to invoke a rule's wording like this,
+  the code should be cited to make the invocation discoverable in the
+  event of modification like this. one of the main value adds of luria is
+  to take care of this sort of thing for us." Recommendation 2.
+- On changing the query, not the data: "this is to assertive and
+  definite. I'd change this to 'interpret that as a signal that the query
+  might need refinement. It is also possible the data needs modification,
+  or both, but we should prefer fixing views within their template if the
+  view is the only problem associated with the item'." Recommendation 3.
+- On checking what an entry rests on before setting it Active: "why? if
+  it has non-active dependencies, the linter will find them for us. let
+  the linter do the work." Withdrawn; did-not-go-well 6 revised.
+- On saying when a planned filing is dropped: "definitely."
+  Recommendation 5.
+- On limiting scripted repairs to the pull request's files: "this will
+  often be good advice but not always and obviously depends on the
+  situation. maybe we can reframe this as a scoping consideration when
+  developing scripted changes." Recommendation 6.
 
 ## The devlog notes it answers
 
@@ -210,9 +246,9 @@ No note was earmarked since [RETRO-tmp9jbms](RETRO-tmp9jbms.md).
 - 2026-12-07, 00:21: the sweep with no home. Did not go well 3 and
   recommendation 5.
 - 2026-12-07, 03:26: provisional by default. Did not go well 2 and
-  recommendation 1.
+  recommendations 1 and 2.
 - 2026-12-07, 05:13: retiring is by status. Did not go well 1 and
-  recommendation 2.
+  recommendation 3.
 
 ## What it does not say
 
