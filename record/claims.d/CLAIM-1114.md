@@ -54,6 +54,7 @@ line:
 - readiness
 - distributed-agency
 works:
+- governance-of-possibility
 - governance-of-becoming
 uses:
 - TERM-085

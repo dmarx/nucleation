@@ -41,6 +41,8 @@ date: '2026-11-05'
 line:
 - readiness
 - formal-apparatus
+works:
+- governance-of-possibility
 rests_on:
 - CLAIM-571
 complements:

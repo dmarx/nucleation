@@ -31,6 +31,7 @@ line:
 - dependence-and-domination
 works:
 - governance-of-becoming
+- governance-of-possibility
 complements:
 - CLAIM-700
 - CLAIM-571

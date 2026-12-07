@@ -48,6 +48,7 @@ line:
 - readiness
 - realizability
 works:
+- governance-of-possibility
 - governance-of-becoming
 rests_on:
 - CLAIM-577

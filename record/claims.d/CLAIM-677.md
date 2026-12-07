@@ -59,6 +59,7 @@ line:
 - distributed-agency
 - flourishing-and-meaning
 works:
+- governance-of-possibility
 - governance-of-becoming
 grounds:
 - THEORY-863

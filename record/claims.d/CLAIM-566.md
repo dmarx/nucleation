@@ -42,6 +42,7 @@ line:
 - realizability
 - distributed-agency
 works:
+- governance-of-possibility
 - governance-of-becoming
 complements:
 - CLAIM-516
