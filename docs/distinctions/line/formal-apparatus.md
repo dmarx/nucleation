@@ -6,8 +6,8 @@
 
 **Formal apparatus** — results that hold whatever any substantive line concludes — gluing and contextuality, comparison of experiments and probes, identifiability, conservation, and thresholds for naming a unit; held as a second line by the general results other lines borrow, so that setting a substantive line aside does not retire them (ADR-040).
 
-0 of 19 DISTINCTION documents. Back to the [full index](../README.md).
+1 of 25 DISTINCTION documents. Back to the [full index](../README.md).
 
 | # | Title | Summary | Status |
 |---|---|---|---|
-
+| [DISTINCTION-020](../../../record/distinctions.d/DISTINCTION-020.md) | Supplied, self-maintaining and organizationally closed structures differ by the architecture of constraint production | A3 §1 of the exchange "Nucleation's account of an organism, and the literature around it" (ChatGPT, pasted 2026-12-05), which the owner prompted at U3 ("I'm pretty sure this is already resolved on the Nucleation record"): A's three causal architectures of maintenance, "Externally maintained structure", "Self-maintaining structure" and "Organizationally closed structure", with "The crucial distinction is not the presence of feedback, complexity, persistence or even endogenous maintenance. It is the architecture of constraint production." Each member and both tests are held in claims; no single entry bound them, and the exchange's first two turns missed them. The tests are the assistant's assembly from the claims. The wording is A's (ChatGPT, at A3 of the exchange "Nucleation's account of an organism, and the literature around it"); adopting it is the owner's call. | Proposed |

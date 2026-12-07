@@ -1,5 +1,5 @@
 ### Changed
 
-- **Six working practices adopted** at the owner's word: [ADR-tmpqtcdk](record/decisions.d/ADR-tmpqtcdk.md)
-  (cite a rule by its code), [ADR-tmplulf0](record/decisions.d/ADR-tmplulf0.md), [ADR-tmpyrrro](record/decisions.d/ADR-tmpyrrro.md), [ADR-tmpsyaz4](record/decisions.d/ADR-tmpsyaz4.md),
-  [ADR-tmp0p60t](record/decisions.d/ADR-tmp0p60t.md) and [ADR-tmprwpo0](record/decisions.d/ADR-tmprwpo0.md) are Active.
+- **Six working practices adopted** at the owner's word: [ADR-183](record/decisions.d/ADR-183.md)
+  (cite a rule by its code), [ADR-182](record/decisions.d/ADR-182.md), [ADR-186](record/decisions.d/ADR-186.md), [ADR-185](record/decisions.d/ADR-185.md),
+  [ADR-181](record/decisions.d/ADR-181.md) and [ADR-184](record/decisions.d/ADR-184.md) are Active.

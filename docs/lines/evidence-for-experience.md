@@ -42,7 +42,7 @@ Most relied on first; the roots are usually at the top.
 Members on which three or more entries rest, counted through the chain as
 luria's pending report counts.
 
-- [TERM-072](../../record/terms.d/TERM-072.md) — perspective *(Active)*: 53 rest on it
+- [TERM-072](../../record/terms.d/TERM-072.md) — perspective *(Active)*: 55 rest on it
 - [TERM-073](../../record/terms.d/TERM-073.md) — interpretation *(Active)*: 29 rest on it
 - [CASE-126](../../record/cases.d/CASE-126.md) — Represented, authorized and self-maintained *(Active)*: 28 rest on it
 - [CLAIM-414](../../record/claims.d/CLAIM-414.md) — Matched trajectories can hide efficacy *(Active)*: 27 rest on it, demonstrated
@@ -174,7 +174,7 @@ lines.
 
 ### TERM
 
-- [TERM-072](../../record/terms.d/TERM-072.md), Active, 53 rest on it: perspective [complements [TERM-073](../../record/terms.d/TERM-073.md), [TERM-082](../../record/terms.d/TERM-082.md)] (also: organization-of-perspective)
+- [TERM-072](../../record/terms.d/TERM-072.md), Active, 55 rest on it: perspective [complements [TERM-073](../../record/terms.d/TERM-073.md), [TERM-082](../../record/terms.d/TERM-082.md)] (also: organization-of-perspective)
 - [TERM-073](../../record/terms.d/TERM-073.md), Active, 29 rest on it: interpretation [complements [TERM-072](../../record/terms.d/TERM-072.md)]
 - [TERM-082](../../record/terms.d/TERM-082.md), Proposed, 0 rest on it: consciousness [complements [TERM-072](../../record/terms.d/TERM-072.md); draws_on [THEORY-091](../../record/theory.d/THEORY-091.md), [THEORY-103](../../record/theory.d/THEORY-103.md)]
 

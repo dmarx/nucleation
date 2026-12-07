@@ -51,7 +51,7 @@ summary: >-
   after the owner's U5, retreats from it to composition ([CLAIM-1529](CLAIM-1529.md)).
   The wording is A's (ChatGPT, in the exchange "Explain Questions Answer Game"); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-tmpwqcx4 — new; community appropriation, where the contrast belongs -->
+<!-- inactive-ok-file: CLAIM-1931 — new; community appropriation, where the contrast belongs -->
 
 <!-- inactive-ok-file: CLAIM-1529 LIT-3327 — filed from the same exchange, Proposed, Open or Deferred -->
 <!-- inactive-ok-file: CLAIM-1031 CLAIM-1073 THEORY-2234 — Proposed, Deferred or Skimmed; the held entries it names -->
@@ -112,5 +112,5 @@ more firmly than the record does. A45 also sets "Appropriative
 individuation" against "Reciprocal individuation" ("Infrastructure captures
 the governing significance of their relationships" against "Relationships
 develop independently exercisable governing significance"), which belongs
-with community appropriation ([CLAIM-tmpwqcx4](CLAIM-tmpwqcx4.md)) rather than here. No change
+with community appropriation ([CLAIM-1931](CLAIM-1931.md)) rather than here. No change
 proposed.

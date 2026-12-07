@@ -16,9 +16,9 @@ None yet. A work's summary is an EXEC that carries `works: [organization-of-inqu
 
 ## Members
 
-| scheme | in force | Proposed | retired | other | total |
-|---|---|---|---|---|---|
-| CLAIM | 1 | 0 | 0 | 0 | 1 |
+| scheme | in force | Proposed | other | total |
+|---|---|---|---|---|
+| CLAIM | 1 | 0 | 0 | 1 |
 
 ## Open questions
 
@@ -31,7 +31,7 @@ Most relied on first; the roots are usually at the top. A work has no questions 
 Members on which three or more entries rest, counted through the chain as
 luria's pending report counts.
 
-- [CLAIM-470](../../record/claims.d/CLAIM-470.md) — Inquiry is a form of specification *(Active)*: 92 rest on it, interpretive
+- [CLAIM-470](../../record/claims.d/CLAIM-470.md) — Inquiry is a form of specification *(Active)*: 103 rest on it, interpretive
 
 Promotion candidates (Proposed, 5 or more rest on it): none.
 
@@ -69,5 +69,15 @@ lines.
 
 ### CLAIM
 
-- [CLAIM-470](../../record/claims.d/CLAIM-470.md), Active (interpretive, thesis), 92 rest on it: Inquiry is a form of specification [grounds [LIT-988](../../record/literature.d/LIT-988.md)]
+- [CLAIM-470](../../record/claims.d/CLAIM-470.md), Active (interpretive, thesis), 103 rest on it: Inquiry is a form of specification [grounds [LIT-988](../../record/literature.d/LIT-988.md)]
+
+## Retired, bearing on members
+
+A work's members leave out retired entries. These are the retired entries
+that still argue about a member, by a relation that tolerates retirement
+(`concludes`, `objects_to`, `undercuts`, `counterexample_to`): a Rejected
+argument for a member, a Superseded objection to one. They are listed
+whether or not they carry the work.
+
+None.
 

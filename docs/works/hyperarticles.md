@@ -16,9 +16,9 @@ None yet. A work's summary is an EXEC that carries `works: [hyperarticles]`.
 
 ## Members
 
-| scheme | in force | Proposed | retired | other | total |
-|---|---|---|---|---|---|
-| CLAIM | 3 | 17 | 1 | 0 | 21 |
+| scheme | in force | Proposed | other | total |
+|---|---|---|---|---|
+| CLAIM | 6 | 17 | 0 | 23 |
 
 ## Open questions
 
@@ -27,6 +27,7 @@ Most relied on first; the roots are usually at the top. A work has no questions 
 - [QUESTION-037](../../record/questions.d/QUESTION-037.md) — When an argument is developed across sessions with collaborators who keep no memory, what makes it settle into a stable structure, and what can a project memory contribute? *(Open)* (not a member): answers offered: [CLAIM-176](../../record/claims.d/CLAIM-176.md), [CLAIM-178](../../record/claims.d/CLAIM-178.md), [CLAIM-179](../../record/claims.d/CLAIM-179.md), [CLAIM-183](../../record/claims.d/CLAIM-183.md), [CLAIM-185](../../record/claims.d/CLAIM-185.md), [CLAIM-186](../../record/claims.d/CLAIM-186.md), [CLAIM-483](../../record/claims.d/CLAIM-483.md); bearing on it: [CLAIM-1677](../../record/claims.d/CLAIM-1677.md), [CLAIM-177](../../record/claims.d/CLAIM-177.md), [CLAIM-324](../../record/claims.d/CLAIM-324.md)
 - [QUESTION-258](../../record/questions.d/QUESTION-258.md) — Should a manuscript drawn from the record be chosen as a well-supported connected part of its argument, or as a smallest set of claims that changes what the argument can conclude, and what else must the choice preserve? *(Open)* (not a member): bearing on it: [CLAIM-1306](../../record/claims.d/CLAIM-1306.md), [CLAIM-178](../../record/claims.d/CLAIM-178.md), [CLAIM-266](../../record/claims.d/CLAIM-266.md), [CLAIM-293](../../record/claims.d/CLAIM-293.md), [CLAIM-299](../../record/claims.d/CLAIM-299.md)
 - [QUESTION-028](../../record/questions.d/QUESTION-028.md) — When does independently generalizable, intervention-relevant relational structure warrant treating a communicative category as a real effective kind rather than an arbitrary taxonomy? *(Open)* (not a member): bearing on it: [CLAIM-402](../../record/claims.d/CLAIM-402.md), [CLAIM-954](../../record/claims.d/CLAIM-954.md), [CLAIM-955](../../record/claims.d/CLAIM-955.md)
+- [QUESTION-364](../../record/questions.d/QUESTION-364.md) — When an agent's own processes revise its will-organization, what makes the result the continuation of that agent's will rather than a replacement authored by something else, and how can a history of authorization count when the standards for reading authorization are themselves revised? *(Open)* (not a member): bearing on it: [CLAIM-1036](../../record/claims.d/CLAIM-1036.md), [CLAIM-523](../../record/claims.d/CLAIM-523.md), [CLAIM-532](../../record/claims.d/CLAIM-532.md), [CLAIM-544](../../record/claims.d/CLAIM-544.md), [CLAIM-545](../../record/claims.d/CLAIM-545.md)
 - [QUESTION-459](../../record/questions.d/QUESTION-459.md) — Does a shared, typed and governed record help agents who hold different parts of the evidence integrate it and act on it, beyond what a structured communication protocol does, and at which stage does it help: admission, recognition, credibility or uptake? *(Open)* (not a member): bearing on it: [CLAIM-668](../../record/claims.d/CLAIM-668.md)
 - [QUESTION-072](../../record/questions.d/QUESTION-072.md) — Does a project memory distribute credibility among an argument's contributors, by making some contributors' moves addressable and leaving others' as unfiled turns, so that what gets a code gets cited and what does not is re-derived or lost? *(Open)* (not a member): bearing on it: [CLAIM-1213](../../record/claims.d/CLAIM-1213.md), [CLAIM-1273](../../record/claims.d/CLAIM-1273.md), [CLAIM-1314](../../record/claims.d/CLAIM-1314.md), [CLAIM-406](../../record/claims.d/CLAIM-406.md), [CLAIM-472](../../record/claims.d/CLAIM-472.md)
 - [QUESTION-542](../../record/questions.d/QUESTION-542.md) — What would follow if the academic incentive were to maintain a valuable body of knowledge rather than to maximize the number of times it can be repackaged? *(Open)* (not a member): bearing on it: [CLAIM-1223](../../record/claims.d/CLAIM-1223.md), [CLAIM-1224](../../record/claims.d/CLAIM-1224.md), [CLAIM-1229](../../record/claims.d/CLAIM-1229.md), [CLAIM-1323](../../record/claims.d/CLAIM-1323.md)
@@ -36,6 +37,8 @@ Most relied on first; the roots are usually at the top. A work has no questions 
 Members on which three or more entries rest, counted through the chain as
 luria's pending report counts.
 
+- [CLAIM-523](../../record/claims.d/CLAIM-523.md) — Discrepancy to action needs three achievements *(Active)*: 55 rest on it, interpretive
+- [CLAIM-469](../../record/claims.d/CLAIM-469.md) — Luria is an apparatus for a record's objects *(Active)*: 15 rest on it, demonstrated
 - [CLAIM-324](../../record/claims.d/CLAIM-324.md) — The drafted manuscript dropped items unargued *(Active)*: 14 rest on it, empirical
 - [CLAIM-178](../../record/claims.d/CLAIM-178.md) — A manuscript is a view over the argument *(Proposed)*: 13 rest on it, interpretive
 - [CLAIM-1292](../../record/claims.d/CLAIM-1292.md) — One tangle need not be a flood of papers *(Proposed)*: 8 rest on it, interpretive
@@ -66,15 +69,17 @@ through it.
 - [THEORY-1735](../../record/theory.d/THEORY-1735.md) — Two coding agents do worse than one *(Proposed)* ← [CLAIM-668](../../record/claims.d/CLAIM-668.md)
 - [THEORY-1758](../../record/theory.d/THEORY-1758.md) — Publications as claim-and-support graphs *(Proposed)* ← [CLAIM-1273](../../record/claims.d/CLAIM-1273.md)
 - [THEORY-1779](../../record/theory.d/THEORY-1779.md) — Grounding updates common ground, varies by medium *(Proposed)* ← [CLAIM-668](../../record/claims.d/CLAIM-668.md)
+- [THEORY-1918](../../record/theory.d/THEORY-1918.md) — Platforms cheapen exit, lack effective voice *(Proposed)* ← [CLAIM-523](../../record/claims.d/CLAIM-523.md)
+- [THEORY-1968](../../record/theory.d/THEORY-1968.md) — Participation is meaningful as it shifts power *(Proposed)* ← [CLAIM-523](../../record/claims.d/CLAIM-523.md)
 
 ## Possible black sheep
 
 Signals for reading, not verdicts. Relations are counted both ways; links
 to the readings count as inside.
 
+- [CLAIM-466](../../record/claims.d/CLAIM-466.md): 0 relation(s) inside, 9 outside; also on distributed-agency, self-correction: Selection and self-scoring lock-in need two cures
 - [CLAIM-299](../../record/claims.d/CLAIM-299.md): 0 relation(s) inside, 8 outside; also on records-of-inquiry, scholarly-publishing: Sufficiency, accountability, correctness split
 - [CLAIM-1223](../../record/claims.d/CLAIM-1223.md): 1 relation(s) inside, 3 outside; also on record-as-apparatus, scholarly-publishing, gamed-evaluators: Record-based counts reproduce the proxy problem
-- [CLAIM-1302](../../record/claims.d/CLAIM-1302.md): 0 relation(s) inside, 3 outside; also on records-of-inquiry, scholarly-publishing: A feed's memory is provenance, not cache
 - [CLAIM-324](../../record/claims.d/CLAIM-324.md): 1 relation(s) inside, 2 outside; also on nucleating-argument, scholarly-publishing: The drafted manuscript dropped items unargued
 
 ## All members
@@ -86,9 +91,12 @@ lines.
 
 ### CLAIM
 
+- [CLAIM-523](../../record/claims.d/CLAIM-523.md), Active (interpretive, thesis), 55 rest on it: Discrepancy to action needs three achievements
+- [CLAIM-469](../../record/claims.d/CLAIM-469.md), Active (demonstrated, thesis), 15 rest on it: Luria is an apparatus for a record's objects [complements [CLAIM-1226](../../record/claims.d/CLAIM-1226.md)]
 - [CLAIM-324](../../record/claims.d/CLAIM-324.md), Active (empirical, thesis), 14 rest on it: The drafted manuscript dropped items unargued
 - [CLAIM-402](../../record/claims.d/CLAIM-402.md), Active (interpretive, thesis), 7 rest on it: Predictive success not via own use warrants kinds [grounds [THEORY-839](../../record/theory.d/THEORY-839.md), [THEORY-862](../../record/theory.d/THEORY-862.md)]
 - [CLAIM-299](../../record/claims.d/CLAIM-299.md), Active (demonstrated, thesis), 0 rest on it: Sufficiency, accountability, correctness split
+- [CLAIM-466](../../record/claims.d/CLAIM-466.md), Active (demonstrated, thesis), 0 rest on it: Selection and self-scoring lock-in need two cures
 - [CLAIM-178](../../record/claims.d/CLAIM-178.md), Proposed (interpretive, thesis), 13 rest on it: A manuscript is a view over the argument [rests_on [CLAIM-324](../../record/claims.d/CLAIM-324.md); complements [CLAIM-1226](../../record/claims.d/CLAIM-1226.md)]
 - [CLAIM-1292](../../record/claims.d/CLAIM-1292.md), Proposed (interpretive, thesis), 8 rest on it: One tangle need not be a flood of papers [rests_on [CLAIM-178](../../record/claims.d/CLAIM-178.md); complements [CLAIM-1224](../../record/claims.d/CLAIM-1224.md), [CLAIM-1283](../../record/claims.d/CLAIM-1283.md), [CLAIM-1306](../../record/claims.d/CLAIM-1306.md)]
 - [CLAIM-1258](../../record/claims.d/CLAIM-1258.md), Proposed (interpretive, thesis), 6 rest on it: Legible form is split from productive form [rests_on [CLAIM-1292](../../record/claims.d/CLAIM-1292.md), [CLAIM-178](../../record/claims.d/CLAIM-178.md)]
@@ -96,15 +104,24 @@ lines.
 - [CLAIM-1213](../../record/claims.d/CLAIM-1213.md), Proposed (interpretive, thesis), 2 rest on it: Show your work, for educators [rests_on [CLAIM-668](../../record/claims.d/CLAIM-668.md)]
 - [CLAIM-1223](../../record/claims.d/CLAIM-1223.md), Proposed (interpretive, thesis), 1 rest on it: Record-based counts reproduce the proxy problem [rests_on [CLAIM-402](../../record/claims.d/CLAIM-402.md)]
 - [CLAIM-1291](../../record/claims.d/CLAIM-1291.md), Proposed (interpretive, thesis), 1 rest on it: Publishing is a set of separable guarantees [complements [CLAIM-1330](../../record/claims.d/CLAIM-1330.md)]
-- [CLAIM-1302](../../record/claims.d/CLAIM-1302.md), Superseded (interpretive, thesis), 1 rest on it: A feed's memory is provenance, not cache
 - [CLAIM-1344](../../record/claims.d/CLAIM-1344.md), Proposed (interpretive, thesis), 1 rest on it: A journal can be a feed over editors [complements [CLAIM-1283](../../record/claims.d/CLAIM-1283.md), [CLAIM-1304](../../record/claims.d/CLAIM-1304.md), [CLAIM-1330](../../record/claims.d/CLAIM-1330.md), [CLAIM-1572](../../record/claims.d/CLAIM-1572.md)]
 - [CLAIM-1572](../../record/claims.d/CLAIM-1572.md), Proposed (interpretive, thesis), 1 rest on it: A record keeps the provenance of selection [complements [CLAIM-1344](../../record/claims.d/CLAIM-1344.md)]
 - [CLAIM-1224](../../record/claims.d/CLAIM-1224.md), Proposed (interpretive, thesis), 0 rest on it: Contribution is not the unit of publication [complements [CLAIM-1273](../../record/claims.d/CLAIM-1273.md), [CLAIM-1292](../../record/claims.d/CLAIM-1292.md), [CLAIM-1306](../../record/claims.d/CLAIM-1306.md)]
-- [CLAIM-1226](../../record/claims.d/CLAIM-1226.md), Proposed (interpretive, thesis), 0 rest on it: Nucleation implements a record, not hyperarticles [complements [CLAIM-1283](../../record/claims.d/CLAIM-1283.md), [CLAIM-178](../../record/claims.d/CLAIM-178.md)]
+- [CLAIM-1226](../../record/claims.d/CLAIM-1226.md), Proposed (interpretive, thesis), 0 rest on it: Nucleation implements a record, not hyperarticles [complements [CLAIM-1283](../../record/claims.d/CLAIM-1283.md), [CLAIM-178](../../record/claims.d/CLAIM-178.md), [CLAIM-469](../../record/claims.d/CLAIM-469.md)]
 - [CLAIM-1273](../../record/claims.d/CLAIM-1273.md), Proposed (interpretive, thesis), 0 rest on it: Credit attaches where the contribution occurred [grounds [THEORY-1758](../../record/theory.d/THEORY-1758.md); complements [CLAIM-1224](../../record/claims.d/CLAIM-1224.md), [CLAIM-1283](../../record/claims.d/CLAIM-1283.md), [CLAIM-668](../../record/claims.d/CLAIM-668.md)]
 - [CLAIM-1283](../../record/claims.d/CLAIM-1283.md), Proposed (interpretive, thesis), 0 rest on it: Publish the work, not the paper [rests_on [CLAIM-178](../../record/claims.d/CLAIM-178.md); complements [CLAIM-1226](../../record/claims.d/CLAIM-1226.md), [CLAIM-1273](../../record/claims.d/CLAIM-1273.md), [CLAIM-1292](../../record/claims.d/CLAIM-1292.md), [CLAIM-1344](../../record/claims.d/CLAIM-1344.md)]
 - [CLAIM-1304](../../record/claims.d/CLAIM-1304.md), Proposed (interpretive, thesis), 0 rest on it: Editorial tags as authored, versioned records [complements [CLAIM-1344](../../record/claims.d/CLAIM-1344.md)]
 - [CLAIM-1306](../../record/claims.d/CLAIM-1306.md), Proposed (interpretive, thesis), 0 rest on it: Separate contributions need separate claims [rests_on [CLAIM-1292](../../record/claims.d/CLAIM-1292.md); complements [CLAIM-1224](../../record/claims.d/CLAIM-1224.md), [CLAIM-1292](../../record/claims.d/CLAIM-1292.md)]
 - [CLAIM-1314](../../record/claims.d/CLAIM-1314.md), Proposed (interpretive, thesis), 0 rest on it: Collaboration record grounds questioning [rests_on [CLAIM-1213](../../record/claims.d/CLAIM-1213.md), [CLAIM-668](../../record/claims.d/CLAIM-668.md)]
 - [CLAIM-1330](../../record/claims.d/CLAIM-1330.md), Proposed (interpretive, thesis), 0 rest on it: Webhosts can do the publisher's job [complements [CLAIM-1291](../../record/claims.d/CLAIM-1291.md), [CLAIM-1344](../../record/claims.d/CLAIM-1344.md)]
+
+## Retired, bearing on members
+
+A work's members leave out retired entries. These are the retired entries
+that still argue about a member, by a relation that tolerates retirement
+(`concludes`, `objects_to`, `undercuts`, `counterexample_to`): a Rejected
+argument for a member, a Superseded objection to one. They are listed
+whether or not they carry the work.
+
+None.
 

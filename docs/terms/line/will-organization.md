@@ -6,7 +6,7 @@
 
 **Will-organization** — what organizes practical efficacy in an agent, and how that organization becomes precarious. Normative judgment about organizations is a line of its own (ADR-089).
 
-29 of 249 TERM documents. Back to the [full index](../README.md).
+30 of 260 TERM documents. Back to the [full index](../README.md).
 
 | # | Title | Summary | Status |
 |---|---|---|---|
@@ -39,3 +39,4 @@
 | [TERM-245](../../../record/terms.d/TERM-245.md) | will engineering | A's term, from the turn revising the article "We Are Already Paperclip Maximizing", with its audit of the record, the turn drafting "The Will Behind the Machine" and the turn redrafting "The Will Behind the Machine" around volitional provenance of the exchange with A the owner pasted on 2026-12-04, without instruction, after the turns on autonomy, intention and sovereignty, for the constructive discipline the article argues follows from its criticism. The wording is A's; adopting it is the owner's call. | Proposed |
 | [TERM-246](../../../record/terms.d/TERM-246.md) | governance of susceptibility | A's, from §III of the synthesis "The governance of becoming", offered as "a particularly rich formulation of the autonomy problem". The wording is A's; adopting it is the owner's call. | Proposed |
 | [TERM-248](../../../record/terms.d/TERM-248.md) | sovereignty | A's, from the turn on intention and sovereignty of the exchange with A the owner pasted on 2026-12-04, without instruction, after the turns on susceptibility, in-context learning and thinking tokens. It generalizes the political sense ([THEORY-2446](../../../record/theory.d/THEORY-2446.md)) from territory to any domain, and separates effective from rightful supremacy as power from authority. The wording is A's; adopting it is the owner's call. | Proposed |
+| [TERM-258](../../../record/terms.d/TERM-258.md) | Organizationally induced collective akrasia | A15 §8 of the exchange "Contemporary Advertising Ecosystem" (ChatGPT, 2026-12-06), scaling the owner's U11 ([CLAIM-1896](../../../record/claims.d/CLAIM-1896.md)) to a collective: "I think there is a potentially useful reading of this phenomenon as organizationally induced collective akrasia." The wording is A's (ChatGPT, at A15 of the exchange "Contemporary Advertising Ecosystem"); adopting it is the owner's call. | Proposed |

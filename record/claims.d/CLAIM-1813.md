@@ -44,7 +44,7 @@ summary: >-
   A's; adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-1726 CLAIM-tmph55ee CLAIM-tmpoatb2 — Proposed or new; cited in the note of 2026-12-06 -->
+<!-- inactive-ok-file: CLAIM-1726 CLAIM-1896 CLAIM-1913 — Proposed or new; cited in the note of 2026-12-06 -->
 <!-- inactive-ok-file: CLAIM-1284 CLAIM-1326 CLAIM-1371 CLAIM-1548 TERM-128 — Proposed, Rejected or new; entries this filing cites as open -->
 
 # CLAIM-1813: Autonomy is the governance of susceptibility, not independence from influence, and it is distinct both from agency and from sovereignty
@@ -71,7 +71,7 @@ summary: >-
 A16 (exchange l.4548-4616), at the owner's U13 ("relate to Nucleation's
 characterization's of autonomy and agency"), applies this claim's three
 concepts to media and, through the owner's U11 junk-food case
-([CLAIM-tmph55ee](CLAIM-tmph55ee.md)), separates them in time: "The individual action is
+([CLAIM-1896](CLAIM-1896.md)), separates them in time: "The individual action is
 genuinely mine. The organization of the sequence of actions may be governed
 substantially elsewhere", hence "a distinction between **agency at an
 encounter and autonomy over a trajectory**". A person "can exercise agency
@@ -83,7 +83,7 @@ autonomy and political self-governance, of which the advertising ecosystem
 "can potentially preserve the first two while undermining the last three";
 "separable" is asserted, with no case of each failing alone. A16 §4's
 reading of reliance on journalism as autonomy, not its loss, is this
-claim's note on delegation; [CLAIM-tmpoatb2](CLAIM-tmpoatb2.md) files it for curation. The
+claim's note on delegation; [CLAIM-1913](CLAIM-1913.md) files it for curation. The
 assistant would propose, for the owner, a DISTINCTION between agency at an
 encounter and autonomy over a trajectory if the record wants the time
 index kept apart from this claim; nothing is filed for it. The wording of the note is the assistant's (Claude, in this session); any change it proposes waits on the owner.

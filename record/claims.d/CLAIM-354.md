@@ -99,7 +99,7 @@ summary: >-
   project realizable.
 ---
 
-<!-- inactive-ok-file: CLAIM-1722 TERM-237 CLAIM-tmph55ee — Proposed or new; cited in the note of 2026-12-06 -->
+<!-- inactive-ok-file: CLAIM-1722 TERM-237 CLAIM-1896 — Proposed or new; cited in the note of 2026-12-06 -->
 <!-- inactive-ok-file: NOTE-1786 — Skimmed; the reading filed from the same exchange -->
 <!-- inactive-ok-file: TERM-053 — Superseded by ADR-070 (conferral, TERM-103; grant, TERM-101); cited as the term of its time -->
 <!-- inactive-ok-file: CLAIM-465 TERM-006 — Proposed, Deferred, Unavailable or new; cited from the exchange "Organizational Nucleation and SLT" of 2026-11-04 as open -->
@@ -339,7 +339,7 @@ each (viable reachability, control cost, robustness, governance
 reconfigurability, revisability, motivational integration): people "may
 have substantially more choices while experiencing deterioration along
 several dimensions of autonomy". Its analogy is the owner's U11 food case
-([CLAIM-tmph55ee](CLAIM-tmph55ee.md)): "nutritious food remains available somewhere in a city
+([CLAIM-1896](CLAIM-1896.md)): "nutritious food remains available somewhere in a city
 dominated by fast-food outlets. Formal availability does not tell us much
 about control cost, robustness or the ability to sustain a pursuit under
 ordinary environmental conditions." A18 §V repeats it: such an environment

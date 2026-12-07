@@ -34,17 +34,18 @@ Most relied on first; the roots are usually at the top.
 Members on which three or more entries rest, counted through the chain as
 luria's pending report counts.
 
-- [TERM-064](../../record/terms.d/TERM-064.md) — legibility *(Active)*: 168 rest on it
-- [CLAIM-523](../../record/claims.d/CLAIM-523.md) — Discrepancy to action needs three achievements *(Active)*: 50 rest on it, interpretive
-- [CASE-131](../../record/cases.d/CASE-131.md) — The graph that asserted an unmade inference *(Active)*: 26 rest on it
+- [TERM-064](../../record/terms.d/TERM-064.md) — legibility *(Active)*: 187 rest on it
+- [CLAIM-523](../../record/claims.d/CLAIM-523.md) — Discrepancy to action needs three achievements *(Active)*: 55 rest on it, interpretive
+- [CASE-131](../../record/cases.d/CASE-131.md) — The graph that asserted an unmade inference *(Active)*: 27 rest on it
+- [CLAIM-469](../../record/claims.d/CLAIM-469.md) — Luria is an apparatus for a record's objects *(Active)*: 15 rest on it, demonstrated
 - [CLAIM-324](../../record/claims.d/CLAIM-324.md) — The drafted manuscript dropped items unargued *(Active)*: 14 rest on it, empirical
-- [CLAIM-469](../../record/claims.d/CLAIM-469.md) — Luria is an apparatus for a record's objects *(Active)*: 14 rest on it, demonstrated
 - [CLAIM-178](../../record/claims.d/CLAIM-178.md) — A manuscript is a view over the argument *(Proposed)*: 13 rest on it, interpretive
 - [CLAIM-1292](../../record/claims.d/CLAIM-1292.md) — One tangle need not be a flood of papers *(Proposed)*: 8 rest on it, interpretive
 - [CLAIM-1258](../../record/claims.d/CLAIM-1258.md) — Legible form is split from productive form *(Proposed)*: 6 rest on it, interpretive
-- [CLAIM-1530](../../record/claims.d/CLAIM-1530.md) — Cheap generation moves the work of showing that a problem was solved from the producer to the reviewer *(Proposed)*: 5 rest on it, interpretive
+- [CLAIM-1530](../../record/claims.d/CLAIM-1530.md) — Cheap generation moves the work of showing that a problem was solved from the producer to the reviewer *(Proposed)*: 6 rest on it, interpretive
+- [TERM-202](../../record/terms.d/TERM-202.md) — quality assurance (filtering what is made available) *(Proposed)*: 5 rest on it
 
-Promotion candidates (Proposed, 5 or more rest on it): [CLAIM-178](../../record/claims.d/CLAIM-178.md), [CLAIM-1258](../../record/claims.d/CLAIM-1258.md), [CLAIM-1292](../../record/claims.d/CLAIM-1292.md), [CLAIM-1530](../../record/claims.d/CLAIM-1530.md).
+Promotion candidates (Proposed, 5 or more rest on it): [CLAIM-178](../../record/claims.d/CLAIM-178.md), [CLAIM-1258](../../record/claims.d/CLAIM-1258.md), [CLAIM-1292](../../record/claims.d/CLAIM-1292.md), [CLAIM-1530](../../record/claims.d/CLAIM-1530.md), [TERM-202](../../record/terms.d/TERM-202.md).
 
 ## Derived but not yet adopted
 
@@ -100,14 +101,14 @@ lines.
 
 ### CLAIM
 
-- [CLAIM-523](../../record/claims.d/CLAIM-523.md), Active (interpretive, thesis), 50 rest on it: Discrepancy to action needs three achievements [uses [TERM-064](../../record/terms.d/TERM-064.md)] (also: will-organization, distributed-agency, self-correction)
+- [CLAIM-523](../../record/claims.d/CLAIM-523.md), Active (interpretive, thesis), 55 rest on it: Discrepancy to action needs three achievements [uses [TERM-064](../../record/terms.d/TERM-064.md)] (also: will-organization, distributed-agency, self-correction)
+- [CLAIM-469](../../record/claims.d/CLAIM-469.md), Active (demonstrated, thesis), 15 rest on it: Luria is an apparatus for a record's objects [grounds [CASE-131](../../record/cases.d/CASE-131.md); complements [CLAIM-1226](../../record/claims.d/CLAIM-1226.md)] (also: record-as-apparatus)
 - [CLAIM-324](../../record/claims.d/CLAIM-324.md), Active (empirical, thesis), 14 rest on it: The drafted manuscript dropped items unargued (also: nucleating-argument)
-- [CLAIM-469](../../record/claims.d/CLAIM-469.md), Active (demonstrated, thesis), 14 rest on it: Luria is an apparatus for a record's objects [grounds [CASE-131](../../record/cases.d/CASE-131.md); complements [CLAIM-1226](../../record/claims.d/CLAIM-1226.md)] (also: record-as-apparatus)
 - [CLAIM-299](../../record/claims.d/CLAIM-299.md), Active (demonstrated, thesis), 0 rest on it: Sufficiency, accountability, correctness split [grounds [CASE-084](../../record/cases.d/CASE-084.md)] (also: records-of-inquiry)
 - [CLAIM-178](../../record/claims.d/CLAIM-178.md), Proposed (interpretive, thesis), 13 rest on it: A manuscript is a view over the argument [rests_on [CLAIM-324](../../record/claims.d/CLAIM-324.md); complements [CLAIM-1226](../../record/claims.d/CLAIM-1226.md)] (also: records-of-inquiry, nucleating-argument)
 - [CLAIM-1292](../../record/claims.d/CLAIM-1292.md), Proposed (interpretive, thesis), 8 rest on it: One tangle need not be a flood of papers [rests_on [CLAIM-178](../../record/claims.d/CLAIM-178.md); complements [CLAIM-1224](../../record/claims.d/CLAIM-1224.md), [CLAIM-1283](../../record/claims.d/CLAIM-1283.md), [CLAIM-1306](../../record/claims.d/CLAIM-1306.md), [CLAIM-1325](../../record/claims.d/CLAIM-1325.md)] (also: record-as-apparatus, records-of-inquiry)
 - [CLAIM-1258](../../record/claims.d/CLAIM-1258.md), Proposed (interpretive, thesis), 6 rest on it: Legible form is split from productive form [rests_on [CLAIM-1292](../../record/claims.d/CLAIM-1292.md), [CLAIM-178](../../record/claims.d/CLAIM-178.md)] (also: record-as-apparatus)
-- [CLAIM-1530](../../record/claims.d/CLAIM-1530.md), Proposed (interpretive, thesis), 5 rest on it: Cheap generation moves the work of showing that a problem was solved from the producer to the reviewer [complements [CLAIM-1524](../../record/claims.d/CLAIM-1524.md), [CLAIM-1540](../../record/claims.d/CLAIM-1540.md)] (also: distributed-agency)
+- [CLAIM-1530](../../record/claims.d/CLAIM-1530.md), Proposed (interpretive, thesis), 6 rest on it: Cheap generation moves the work of showing that a problem was solved from the producer to the reviewer [complements [CLAIM-1524](../../record/claims.d/CLAIM-1524.md), [CLAIM-1540](../../record/claims.d/CLAIM-1540.md)] (also: distributed-agency)
 - [CLAIM-1213](../../record/claims.d/CLAIM-1213.md), Proposed (interpretive, thesis), 2 rest on it: Show your work, for educators (also: records-of-inquiry, record-as-apparatus)
 - [CLAIM-1223](../../record/claims.d/CLAIM-1223.md), Proposed (interpretive, thesis), 1 rest on it: Record-based counts reproduce the proxy problem [bears_on [QUESTION-542](../../record/questions.d/QUESTION-542.md)] (also: record-as-apparatus, gamed-evaluators)
 - [CLAIM-1291](../../record/claims.d/CLAIM-1291.md), Proposed (interpretive, thesis), 1 rest on it: Publishing is a set of separable guarantees [complements [CLAIM-1330](../../record/claims.d/CLAIM-1330.md), [CLAIM-1346](../../record/claims.d/CLAIM-1346.md)] (also: records-of-inquiry)
@@ -154,14 +155,14 @@ lines.
 
 ### TERM
 
-- [TERM-064](../../record/terms.d/TERM-064.md), Active, 168 rest on it: legibility [draws_on [THEORY-1342](../../record/theory.d/THEORY-1342.md), [THEORY-836](../../record/theory.d/THEORY-836.md), [THEORY-840](../../record/theory.d/THEORY-840.md), [THEORY-842](../../record/theory.d/THEORY-842.md), [THEORY-846](../../record/theory.d/THEORY-846.md)] (also: distributed-agency, self-correction)
+- [TERM-064](../../record/terms.d/TERM-064.md), Active, 187 rest on it: legibility [draws_on [THEORY-1342](../../record/theory.d/THEORY-1342.md), [THEORY-836](../../record/theory.d/THEORY-836.md), [THEORY-840](../../record/theory.d/THEORY-840.md), [THEORY-842](../../record/theory.d/THEORY-842.md), [THEORY-846](../../record/theory.d/THEORY-846.md)] (also: distributed-agency, self-correction)
+- [TERM-202](../../record/terms.d/TERM-202.md), Proposed, 5 rest on it: quality assurance (filtering what is made available) (also: distributed-agency)
 - [TERM-177](../../record/terms.d/TERM-177.md), Superseded, 2 rest on it: feed [complements [TERM-175](../../record/terms.d/TERM-175.md)] (also: records-of-inquiry)
-- [TERM-202](../../record/terms.d/TERM-202.md), Proposed, 2 rest on it: quality assurance (filtering what is made available) (also: distributed-agency)
 - [TERM-175](../../record/terms.d/TERM-175.md), Proposed, 1 rest on it: hyperarticle [complements [TERM-177](../../record/terms.d/TERM-177.md)] (also: records-of-inquiry)
 
 ### CASE
 
-- [CASE-131](../../record/cases.d/CASE-131.md), Active, 26 rest on it: The graph that asserted an unmade inference (also: record-as-apparatus)
+- [CASE-131](../../record/cases.d/CASE-131.md), Active, 27 rest on it: The graph that asserted an unmade inference (also: record-as-apparatus)
 - [CASE-084](../../record/cases.d/CASE-084.md), Active, 1 rest on it: The perfectly accountable false theory (also: records-of-inquiry)
 
 ### ARG

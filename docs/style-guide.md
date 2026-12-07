@@ -222,6 +222,15 @@ alternative, not instead of it. A contrary reading offered to every turn
 would be a ritual, the counterfeit of the outside frame, so rule 1 is kept
 to theses and framings (version 2).
 
+## Cite a rule by its code wherever it is relied on, so a search by code finds the reliance when the rule changes ([ADR-183](../record/decisions.d/ADR-183.md))
+
+A decision, skill, brief, filing or note that applies a rule, or holds
+back because of one, names the rule's code where it does so. A paraphrase
+without the code is invisible to the record's relations and to a search by
+code; with it, luria's references, converses and views find every reliance
+when the rule is revised or superseded. A brief cites by code each rule it
+carries.
+
 ---
 
 # Proposed rules

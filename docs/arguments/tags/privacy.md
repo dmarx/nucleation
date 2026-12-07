@@ -6,7 +6,7 @@
 
 **Privacy** — privacy and surveillance — informational privacy and contextual integrity, monitoring, observability and legibility as instruments of control, chilling effects, and the law of searches and association (ADR-150).
 
-0 of 285 ARG documents. Back to the [full index](../README.md).
+0 of 288 ARG documents. Back to the [full index](../README.md).
 
 | # | Title | Summary | Status |
 |---|---|---|---|

@@ -59,7 +59,7 @@ summary: >-
   assistant's (Claude, in this session); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-tmpuhokx CLAIM-tmpie7zi CLAIM-tmpaxiju — new; CLAIM-1525 — Proposed, the entry A cites -->
+<!-- inactive-ok-file: CLAIM-1928 CLAIM-1902 CLAIM-1885 — new; CLAIM-1525 — Proposed, the entry A cites -->
 <!-- inactive-ok-file: CLAIM-1287 THEORY-150 THEORY-470 THEORY-1701 CLAIM-1399 DISTINCTION-002 — Proposed, Open or new; the claims and accounts it uses, the question, and the claims beside it -->
 
 # CLAIM-1367: Enshittification of search is the engine optimizing its own ranking against its users
@@ -119,8 +119,8 @@ distinguish from the authority exercised for the second". A cites
 that claim's title), not this claim, which is closer: the engine's own
 ranking set against its users. A grants that Google's Ad Rank weighs
 quality and relevance with the bid (l.11059). A adds three mechanisms
-this claim does not name: intention interception ([CLAIM-tmpuhokx](CLAIM-tmpuhokx.md)), the
-toll on demand others produced ([CLAIM-tmpie7zi](CLAIM-tmpie7zi.md)), and commercial selection
-of the step after an AI answer ([CLAIM-tmpaxiju](CLAIM-tmpaxiju.md)). No change proposed. The
+this claim does not name: intention interception ([CLAIM-1928](CLAIM-1928.md)), the
+toll on demand others produced ([CLAIM-1902](CLAIM-1902.md)), and commercial selection
+of the step after an AI answer ([CLAIM-1885](CLAIM-1885.md)). No change proposed. The
 note is the assistant's (Claude, in this session), reporting A's
 (ChatGPT's) text; adopting what it reports is the owner's call.

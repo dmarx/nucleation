@@ -6,7 +6,7 @@
 
 **The Governance of Memory** — Work XI of ChatGPT's factorization of the research program, pasted by the owner on 2026-12-04, which asked that works be filed for its components (ADR-169): The Developmental Organization of Retained Work. Memory as the maintained organization of acquired distinctions, reasoning and capabilities: retention against operationalization, the economics of retained work, a schema as accumulated inquiry, operational against developmental adequacy, normative history, residual control over representation, constitutional memory and learning, and personal memory governed with its user.
 
-0 of 285 ARG documents. Back to the [full index](../README.md).
+0 of 288 ARG documents. Back to the [full index](../README.md).
 
 | # | Title | Summary | Status |
 |---|---|---|---|

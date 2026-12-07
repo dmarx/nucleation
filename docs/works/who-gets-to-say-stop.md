@@ -16,9 +16,9 @@ None yet. A work's summary is an EXEC that carries `works: [who-gets-to-say-stop
 
 ## Members
 
-| scheme | in force | Proposed | retired | other | total |
-|---|---|---|---|---|---|
-| CLAIM | 2 | 0 | 0 | 0 | 2 |
+| scheme | in force | Proposed | other | total |
+|---|---|---|---|---|
+| CLAIM | 2 | 0 | 0 | 2 |
 
 ## Open questions
 
@@ -69,4 +69,14 @@ lines.
 
 - [CLAIM-424](../../record/claims.d/CLAIM-424.md), Active (interpretive, thesis), 13 rest on it: Reflexive governance is a capacity some have
 - [CLAIM-422](../../record/claims.d/CLAIM-422.md), Active (interpretive, thesis), 8 rest on it: A recorded correction is not a maintained one
+
+## Retired, bearing on members
+
+A work's members leave out retired entries. These are the retired entries
+that still argue about a member, by a relation that tolerates retirement
+(`concludes`, `objects_to`, `undercuts`, `counterexample_to`): a Rejected
+argument for a member, a Superseded objection to one. They are listed
+whether or not they carry the work.
+
+None.
 

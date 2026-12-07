@@ -199,7 +199,7 @@ summary: >-
   CLAIM under its own code on 2026-11-08 (ADR-084).
 ---
 
-<!-- inactive-ok-file: CLAIM-tmpnaxhb — Proposed or new; cited in the note of 2026-12-06 -->
+<!-- inactive-ok-file: CLAIM-1911 — Proposed or new; cited in the note of 2026-12-06 -->
 
 <!-- inactive-ok-file: CLAIM-722 — Proposed; cited in the note of 2026-12-02 -->
 <!-- inactive-ok-file: CLAIM-685 — filed from the exchange "Analyze technological civilization trap" (2026-11-13), Proposed -->
@@ -558,7 +558,7 @@ be detected, challenged and corrected. The second cannot necessarily be
 satisfied merely by providing an internal reporting form. It may require
 preserving the capabilities of independent parties to scrutinize the
 arrangement, particularly when the intermediary itself has an interest in
-the outcome." The supplement case is the owner's U5 ([CLAIM-tmpnaxhb](CLAIM-tmpnaxhb.md)). A's
+the outcome." The supplement case is the owner's U5 ([CLAIM-1911](CLAIM-1911.md)). A's
 "independently governed" asks more than this claim's "feasible means",
 with an argument in the clause on the intermediary's interest; whether the
 duty requires independence where the bearer is interested is a narrowing

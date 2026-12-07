@@ -1,6 +1,6 @@
 ---
 name: write-manuscript
-description: How a manuscript is manifested and fleshed out from the record as a view over its argument - from a work in the `works` vocabulary and a motivating draft (an assistant's write-up, an owner's outline) through an outline workshopped with the owner before drafting and revised from each draft, to a cited, fact-checked, reviewed working draft in scratch/manuscripts/, with its analysis executed, its gaps fed back to the record, its open items routed to the owner, and its refreshes as the record moves. Use it when the owner asks to draft, flesh out, refresh or revise a manuscript tied to the record's arguments, or to turn an exchange's write-up into one. ADR-143 holds the invariants; ADR-tmpwc5v5 the membership rule (superseding ADR-104).
+description: How a manuscript is manifested and fleshed out from the record as a view over its argument - from a work in the `works` vocabulary and a motivating draft (an assistant's write-up, an owner's outline) through an outline workshopped with the owner before drafting and revised from each draft, to a cited, fact-checked, reviewed working draft in scratch/manuscripts/, with its analysis executed, its gaps fed back to the record, its open items routed to the owner, and its refreshes as the record moves. Use it when the owner asks to draft, flesh out, refresh or revise a manuscript tied to the record's arguments, or to turn an exchange's write-up into one. ADR-143 holds the invariants; ADR-178 the membership rule (superseding ADR-104).
 ---
 <!-- .claude/skills/write-manuscript/SKILL.md -->
 
@@ -39,7 +39,7 @@ under this skill.
   blurb, and its first members. The blurb names the request and the draft,
   and, once it exists, the directory. Changing `luria.yaml` waits on the
   owner's merge.
-- **Members are found by reading**, under ADR-tmpwc5v5's rule (which
+- **Members are found by reading**, under ADR-178's rule (which
   superseded ADR-104's). A CLAIM or ARG is a member when the manuscript, or
   a passage offered for it, states its proposition, uses it as a step, or
   cites it anywhere: text, reference list, provenance table or anchor list.
@@ -56,7 +56,7 @@ under this skill.
   is by status, and the views filter it out.
   Membership says nothing of status (ADR-032).
 - **Membership is revisited.** When a successor draft takes over a work,
-  or a refresh adds steps, run a membership pass under ADR-tmpwc5v5 in its own
+  or a refresh adds steps, run a membership pass under ADR-178 in its own
   pull request. Until one has run, the README says membership is as of
   its date. The first manuscript's membership was never revisited after
   its successor draft (ADR-135), and still lists its predecessor's

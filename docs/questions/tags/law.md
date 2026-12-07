@@ -6,8 +6,8 @@
 
 **Law** — law and jurisprudence as a subject — constitutional theory and interpretation (originalism and its rivals), separation of powers and executive authority, doctrine and case law, corporate and fiduciary law, and legal conventions and their enforcement; politics and policy at large stay in society-and-governance (ADR-150).
 
-0 of 580 QUESTION documents. Back to the [full index](../README.md).
+1 of 599 QUESTION documents. Back to the [full index](../README.md).
 
 | # | Title | Summary | Status |
 |---|---|---|---|
-
+| [QUESTION-595](../../../record/questions.d/QUESTION-595.md) | When does shared evaluation become coordinated exclusion? | A48 §11 of the exchange "Contemporary Advertising Ecosystem" (ChatGPT, 2026-12-06), on the owner's U33: one of seven questions A proposes "Rather than simply accumulating citations", with the literature A pairs it with. It is the owner's cartel objection ([CLAIM-1875](../../../record/claims.d/CLAIM-1875.md)) put as a question for the literature on certification, private regulation and antitrust. The wording is A's (ChatGPT, at A48 of the exchange "Contemporary Advertising Ecosystem"); adopting it is the owner's call. | Open |

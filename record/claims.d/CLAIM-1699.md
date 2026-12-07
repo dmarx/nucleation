@@ -125,6 +125,6 @@ claim's own point, that lost grounds let a constraint be wrongly dropped
 or kept, is not what A uses.
 
 Bearing: a miscitation in A's voice. The filing of the same exchange
-([CLAIM-tmpb3a9g](CLAIM-tmpb3a9g.md)) rests on [CLAIM-1670](CLAIM-1670.md) instead. A partial reading is
+([CLAIM-1886](CLAIM-1886.md)) rests on [CLAIM-1670](CLAIM-1670.md) instead. A partial reading is
 possible: maintenance whose grounds are lost could be wrongly cut, the
 first arm. A does not make that argument. No change proposed. The note is the assistant's (Claude, in this session), reporting A's (ChatGPT's) text; any change it proposes waits on the owner.

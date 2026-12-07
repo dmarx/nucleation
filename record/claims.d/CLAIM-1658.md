@@ -152,7 +152,7 @@ A45 §6 (exchange l.14805 on) states a neighbour at the scale of a
 community, under [CLAIM-1608](CLAIM-1608.md) (specification capture): a platform's
 communities' "conception of what they need from a platform may reflect
 the particular organization of their dependence upon it". That is filed
-as [CLAIM-tmpzjekz](CLAIM-tmpzjekz.md) (a service relationship can come to shape the criteria
+as [CLAIM-1935](CLAIM-1935.md) (a service relationship can come to shape the criteria
 by which alternatives to it are judged). It is close to this claim, but
 the service shapes the criteria of judgment rather than supplying the
 capacity to judge. A relation between the two would be the owner's

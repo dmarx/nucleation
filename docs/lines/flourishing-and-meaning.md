@@ -38,8 +38,8 @@ Most relied on first; the roots are usually at the top.
 Members on which three or more entries rest, counted through the chain as
 luria's pending report counts.
 
-- [CLAIM-352](../../record/claims.d/CLAIM-352.md) — Sen's two freedoms map reach and organization *(Active)*: 19 rest on it, interpretive
-- [CLAIM-675](../../record/claims.d/CLAIM-675.md) — Assess support by capability trajectory *(Active)*: 17 rest on it, demonstrated
+- [CLAIM-352](../../record/claims.d/CLAIM-352.md) — Sen's two freedoms map reach and organization *(Active)*: 20 rest on it, interpretive
+- [CLAIM-675](../../record/claims.d/CLAIM-675.md) — Assess support by capability trajectory *(Active)*: 18 rest on it, demonstrated
 - [CLAIM-1382](../../record/claims.d/CLAIM-1382.md) — A sycophantic chatbot can counterfeit all three basic needs *(Proposed)*: 16 rest on it, interpretive
 - [CASE-430](../../record/cases.d/CASE-430.md) — Coupled competence and valuation model of interest *(Proposed)*: 5 rest on it
 
@@ -216,8 +216,8 @@ lines.
 
 ### CLAIM
 
-- [CLAIM-352](../../record/claims.d/CLAIM-352.md), Active (interpretive, thesis), 19 rest on it: Sen's two freedoms map reach and organization (also: will-organization)
-- [CLAIM-675](../../record/claims.d/CLAIM-675.md), Active (demonstrated, thesis), 17 rest on it: Assess support by capability trajectory [rests_on [CLAIM-352](../../record/claims.d/CLAIM-352.md); complements [CLAIM-1352](../../record/claims.d/CLAIM-1352.md), [CLAIM-676](../../record/claims.d/CLAIM-676.md)] (also: transient-support, will-organization)
+- [CLAIM-352](../../record/claims.d/CLAIM-352.md), Active (interpretive, thesis), 20 rest on it: Sen's two freedoms map reach and organization (also: will-organization)
+- [CLAIM-675](../../record/claims.d/CLAIM-675.md), Active (demonstrated, thesis), 18 rest on it: Assess support by capability trajectory [rests_on [CLAIM-352](../../record/claims.d/CLAIM-352.md); complements [CLAIM-1352](../../record/claims.d/CLAIM-1352.md), [CLAIM-676](../../record/claims.d/CLAIM-676.md)] (also: transient-support, will-organization)
 - [CLAIM-676](../../record/claims.d/CLAIM-676.md), Active (interpretive, thesis, [ADR-085](../../record/decisions.d/ADR-085.md)), 1 rest on it: Same outcome, different participation [bears_on [QUESTION-465](../../record/questions.d/QUESTION-465.md); complements [CLAIM-675](../../record/claims.d/CLAIM-675.md)]
 - [CLAIM-689](../../record/claims.d/CLAIM-689.md), Active (interpretive, thesis), 1 rest on it: Social origin does not discredit a want [grounds [THEORY-1836](../../record/theory.d/THEORY-1836.md)]
 - [CLAIM-492](../../record/claims.d/CLAIM-492.md), Active (interpretive, counter), 0 rest on it: Self-interest by definition rules nothing out [bears_on [QUESTION-300](../../record/questions.d/QUESTION-300.md); objects_to [CLAIM-491](../../record/claims.d/CLAIM-491.md)] (also: distributed-agency)

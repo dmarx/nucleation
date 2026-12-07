@@ -6,7 +6,7 @@
 
 **Ethics** — moral philosophy — what is owed, permitted or good — including applied ethics of technology and institutions (group: philosophy).
 
-173 of 2476 THEORY documents. Back to the [full index](../README.md).
+173 of 2561 THEORY documents. Back to the [full index](../README.md).
 
 | # | Title | Summary | Status |
 |---|---|---|---|
@@ -83,7 +83,7 @@
 | [THEORY-1722](../../../record/theory.d/THEORY-1722.md) | Dark patterns join a trick to a wrong-maker | Sax, read in [NOTE-1771](../../../record/notes.d/NOTE-1771.md) (Read). Sax argues the dark-patterns literature conflates two distinct but entwined senses of "dark". Dark 1 is descriptive: taxonomies of interface tricks (Gray et al., Mathur et al., Luguri & Strahilevitz, Bösch et al.). | Proposed |
 | [THEORY-1723](../../../record/theory.d/THEORY-1723.md) | Hermeneutical injustice needn't be a gap | The central account of [LIT-2493](../../../record/literature.d/LIT-2493.md), read in [NOTE-1813](../../../record/notes.d/NOTE-1813.md). Proposed until its promote_when is met. | Proposed |
 | [THEORY-1814](../../../record/theory.d/THEORY-1814.md) | Group obligations pass to successor agents | Thompson (2022), read in [NOTE-1895](../../../record/notes.d/NOTE-1895.md) (Read). Temporal trustworthiness, not identity, is what intergenerational responsibility needs; obligations persist and pass to successors; essentially intergenerational groups secure members' entitlements to resources, respect and protection. | Proposed |
-| [THEORY-1818](../../../record/theory.d/THEORY-1818.md) v2 | Universal vulnerability makes states answerable | Fineman (2010), read in [NOTE-1899](../../../record/notes.d/NOTE-1899.md) (Read). The vulnerable subject replaces the liberal subject; institutions confer resilience; the state that constitutes them must monitor them and justify the privilege it confers or tolerates. | Proposed |
+| [THEORY-1818](../../../record/theory.d/THEORY-1818.md) v3 | Universal vulnerability makes states answerable | Fineman (2010), read in [NOTE-1899](../../../record/notes.d/NOTE-1899.md) (Read). The vulnerable subject replaces the liberal subject; institutions confer resilience; the state that constitutes them must monitor them and justify the privilege it confers or tolerates. | Active |
 | [THEORY-1819](../../../record/theory.d/THEORY-1819.md) | Organizations lack moral status; members have it | Lovett and Riedener (2021), read in [NOTE-1891](../../../record/notes.d/NOTE-1891.md) (Read). The Group Interest View: organizations have no welfare and so no moral status; members' interest in endorsed participation in successful group agency grounds the claims organizations seem to have. | Proposed |
 | [THEORY-1821](../../../record/theory.d/THEORY-1821.md) | Care theories diverge by paradigm dependency case | van der Weele (2021), skimmed in [NOTE-1892](../../../record/notes.d/NOTE-1892.md) as a stand-in for Kittay 1995. Four paradigm cases of dependency, each with its own care ethics; Kittay's makes care a social responsibility. | Proposed |
 | [THEORY-1822](../../../record/theory.d/THEORY-1822.md) | Land Ethic extends value to communities | Wardrope (2019), skimmed in [NOTE-1898](../../../record/notes.d/NOTE-1898.md) as a stand-in for Wardrope 2020. Community value extends, not replaces, members' value; respect is owed to fellow members and to the community as such. | Proposed |

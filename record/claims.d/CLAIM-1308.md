@@ -125,7 +125,7 @@ appropriately governed legibility."
 Bearing: faithful. This claim's "observer, purpose, relevant standing
 and justified terms of access" become A's "standing, purpose,
 jurisdiction and the distribution of vulnerability". It bounds dark
-conferral ([TERM-tmppks73](../terms.d/TERM-tmppks73.md)) and the disclosure claim ([CLAIM-tmptpfvz](CLAIM-tmptpfvz.md)), both
+conferral ([TERM-257](../terms.d/TERM-257.md)) and the disclosure claim ([CLAIM-1923](CLAIM-1923.md)), both
 filed from the same exchange. No change proposed.
 
 A30 §II.5 (exchange l.9191) invokes it without a code, again with Bonta:

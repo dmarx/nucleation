@@ -95,7 +95,7 @@ summary: >-
   wording is A's; adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-1443 CLAIM-tmpldzw9 CLAIM-tmphdsoh CASE-247 — Proposed or new; cited in the note of 2026-12-06 -->
+<!-- inactive-ok-file: CLAIM-1443 CLAIM-1906 CLAIM-1898 CASE-247 — Proposed or new; cited in the note of 2026-12-06 -->
 <!-- inactive-ok-file: ADR-144 CLAIM-1712 TERM-215 — Proposed, Rejected or new; entries this filing cites as open -->
 
 <!-- inactive-ok-file: CLAIM-1561 — Proposed; cited in the note of 2026-12-02 -->
@@ -192,8 +192,8 @@ independent capability through which its own consequences would otherwise
 become legible." "This is the transition from ordinary misalignment to
 constitutional capture" ([CLAIM-1443](CLAIM-1443.md)'s third stage). A17 §13's fourth
 candidate states it as "Investigative journalism as constitutional
-infrastructure"; it is not filed separately, since [CLAIM-tmphdsoh](CLAIM-tmphdsoh.md)
-(journalism as a constituent of collective volition) and [CLAIM-tmpldzw9](CLAIM-tmpldzw9.md)
+infrastructure"; it is not filed separately, since [CLAIM-1898](CLAIM-1898.md)
+(journalism as a constituent of collective volition) and [CLAIM-1906](CLAIM-1906.md)
 (the institutions that realize legibility and correction) hold it with
 this claim. The application needs this claim's premise that the
 capacities are kept by exercise and lost with disuse; for investigative

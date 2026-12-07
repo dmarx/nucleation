@@ -6,8 +6,9 @@
 
 **Philosophy of science** — what science is and what its theories say about the world — realism and structural realism, explanation, causation and evidence, the interpretation of physical theories (group: philosophy).
 
-1 of 19 DISTINCTION documents. Back to the [full index](../README.md).
+2 of 25 DISTINCTION documents. Back to the [full index](../README.md).
 
 | # | Title | Summary | Status |
 |---|---|---|---|
 | [DISTINCTION-013](../../../record/distinctions.d/DISTINCTION-013.md) | Classifying, constituting and producing an entity are different relations of a specification to it | A20 §1 of the exchange "Propose Executive Summaries" (ChatGPT, 2026-11-30), in its review of [CLAIM-477](../../../record/claims.d/CLAIM-477.md): "There are at least three senses in which a specification can relate to an entity". The record held two of the separations: [CLAIM-150](../../../record/claims.d/CLAIM-150.md) (Active) that identification underdetermines constitution, and [CLAIM-477](../../../record/claims.d/CLAIM-477.md)'s own summary that "satisfying a specification is not being produced by it". It held no entry naming the three together. The wording is A's (ChatGPT, at A20 of the exchange "Propose Executive Summaries"); adopting it is the owner's call. | Proposed |
+| [DISTINCTION-021](../../../record/distinctions.d/DISTINCTION-021.md) | A productive constraint redirects the answer to a misfit; an enabling one stores work for later activity | Filed with [TERM-251](../../../record/terms.d/TERM-251.md) at the owner's word of 2026-12-05, "productive constraint probably merits a term", to keep the new term apart from [TERM-234](../../../record/terms.d/TERM-234.md)'s enabling sense, which [CLAIM-1861](../../../record/claims.d/CLAIM-1861.md) applies to the same case. No case on the record yet holds one side without the other. The wording is the assistant's (Claude, in this session); adopting it is the owner's call. | Proposed |

@@ -6,7 +6,7 @@
 
 **process**.
 
-18 of 174 decisions. Back to the [full index](../README.md).
+18 of 186 decisions. Back to the [full index](../README.md).
 
 | # | Title | Summary | Status |
 |---|---|---|---|

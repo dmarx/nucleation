@@ -26,7 +26,7 @@ date: '2026-12-02'
 source:
 - LIT-3359
 rivals:
-- THEORY-tmpc3kyj
+- THEORY-2548
 summary: >-
   Bostrom, Superintelligence (2014). The account the record expects to
   draw from the work, attributed at the owner's direction of 2026-12-02
@@ -79,11 +79,11 @@ step from the two theses to a default of danger is the contested part.
 
 ## Note of 2026-12-05: Krier (2026), read
 
-<!-- inactive-ok-file: THEORY-2380 THEORY-tmpc3kyj — Proposed; the readings filed from Krier (2026) and the entries this note sets beside it -->
+<!-- inactive-ok-file: THEORY-2380 THEORY-2548 — Proposed; the readings filed from Krier (2026) and the entries this note sets beside it -->
 
-Opposed in premise, no edge. Krier (2026), read in full ([NOTE-tmp399dn](../notes.d/NOTE-tmp399dn.md)), treats system-level control as the lasting approach and denies that advanced AI is the unitary, goal-directed agent this account's default of danger assumes: instrumental convergence holds "only insofar as" a persistent utility maximizer over an open-ended action space is assumed (p.14; [THEORY-tmpc3kyj](THEORY-tmpc3kyj.md)). He does not take up orthogonality ([THEORY-2380](THEORY-2380.md)) by name; his nearest point is that Bostrom's "space of possible minds" overlooks that "many intelligent systems do not necessarily have mind-like properties" (p.6). The two accounts differ on what advanced AI is, and each is coherent on its own premise, so no `rivals` is written; whether the record should hold them as rivals is the owner's call. The promote_when, a reading of Bostrom's book, is untouched.
+Opposed in premise, no edge. Krier (2026), read in full ([NOTE-2450](../notes.d/NOTE-2450.md)), treats system-level control as the lasting approach and denies that advanced AI is the unitary, goal-directed agent this account's default of danger assumes: instrumental convergence holds "only insofar as" a persistent utility maximizer over an open-ended action space is assumed (p.14; [THEORY-2548](THEORY-2548.md)). He does not take up orthogonality ([THEORY-2380](THEORY-2380.md)) by name; his nearest point is that Bostrom's "space of possible minds" overlooks that "many intelligent systems do not necessarily have mind-like properties" (p.6). The two accounts differ on what advanced AI is, and each is coherent on its own premise, so no `rivals` is written; whether the record should hold them as rivals is the owner's call. The promote_when, a reading of Bostrom's book, is untouched.
 
 ## Note of 2026-12-05: rivals set at the owner's direction
 
 
-Rivals [THEORY-tmpc3kyj](THEORY-tmpc3kyj.md) (Krier 2026), for the reason given on [THEORY-2407](THEORY-2407.md): Krier makes the convergent reasons to gain power conditional on persistence, utility maximization and an open action space, where this account takes them to follow from almost any final goal. Written at the owner's direction of 2026-12-05, "file it as a rival to bostrom (if not as an outright counter. the krier paper is extremely close  to the position we are taking.)". `rivals` holds two accounts of the same phenomenon that cannot both be right, where neither yet corrects the other ([ADR-022](../decisions.d/ADR-022.md)); settling it would write `corrects` on the winner and a status on the loser. The note of the same date above, which recorded no edge, is superseded on this point. The wording is the assistant's (Claude, in this session).
+Rivals [THEORY-2548](THEORY-2548.md) (Krier 2026), for the reason given on [THEORY-2407](THEORY-2407.md): Krier makes the convergent reasons to gain power conditional on persistence, utility maximization and an open action space, where this account takes them to follow from almost any final goal. Written at the owner's direction of 2026-12-05, "file it as a rival to bostrom (if not as an outright counter. the krier paper is extremely close  to the position we are taking.)". `rivals` holds two accounts of the same phenomenon that cannot both be right, where neither yet corrects the other ([ADR-022](../decisions.d/ADR-022.md)); settling it would write `corrects` on the winner and a status on the loser. The note of the same date above, which recorded no edge, is superseded on this point. The wording is the assistant's (Claude, in this session).

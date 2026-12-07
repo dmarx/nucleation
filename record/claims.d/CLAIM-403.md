@@ -391,7 +391,7 @@ stages of epistemic inclusion). A extends it: "Usurpation need not involve
 denying who produced the original artifact. A platform can prominently
 recognize and compensate a creator while acquiring disproportionate
 authority over the organizational consequences of their contribution",
-attributional against governance appropriation, filed as [CLAIM-tmpvp6di](CLAIM-tmpvp6di.md),
+attributional against governance appropriation, filed as [CLAIM-1929](CLAIM-1929.md),
 which rests on this claim. A's voice; no change proposed.
 
 A7 §3 of the same exchange gives a commercial case of competence without
@@ -400,4 +400,4 @@ centralized ad allocation "The medical, technological and agricultural
 expertise still exists. What changes is the relationship between that
 knowledge and the processes governing the distribution of advertisements.
 This is a distinction between **distributed knowledge and distributed
-epistemic authority**." Filed as [CLAIM-tmpt3kjd](CLAIM-tmpt3kjd.md).
+epistemic authority**." Filed as [CLAIM-1921](CLAIM-1921.md).

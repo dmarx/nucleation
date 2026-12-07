@@ -61,7 +61,7 @@ summary: >-
   it is the owner's call.
 ---
 
-<!-- inactive-ok-file: ARG-tmp991ot CLAIM-tmpp1jdh — Proposed or new; cited in the note of 2026-12-06 -->
+<!-- inactive-ok-file: ARG-287 CLAIM-1915 — Proposed or new; cited in the note of 2026-12-06 -->
 
 <!-- inactive-ok-file: TERM-123 CLAIM-713 CLAIM-700 CLAIM-744 LIT-3208 — Proposed or Deferred; the term, the held claims on exploited commitment, compensation and waiting, the claim, work and lead filed with this -->
 
@@ -141,8 +141,8 @@ publishers delegating advertising to an intermediary, and has the savings
 "captured by the intermediary, while the publisher loses the capabilities
 previously exercised through those activities". That reverses this claim's
 direction, in which the divesting party keeps the savings and the
-maintaining party bears the cost. [ARG-tmp991ot](../arguments.d/ARG-tmp991ot.md) records the analogy as
-Rejected; A's conclusion is filed as [CLAIM-tmpp1jdh](CLAIM-tmpp1jdh.md), resting on [CLAIM-605](CLAIM-605.md)
+maintaining party bears the cost. [ARG-287](../arguments.d/ARG-287.md) records the analogy as
+Rejected; A's conclusion is filed as [CLAIM-1915](CLAIM-1915.md), resting on [CLAIM-605](CLAIM-605.md)
 and [CLAIM-690](CLAIM-690.md) instead. The case is not a counterexample to this claim:
 both directions can occur, and which one does depends on who sets the
 terms ([CLAIM-690](CLAIM-690.md)). No change proposed. The wording of the note is the assistant's (Claude, in this session); any change it proposes waits on the owner.

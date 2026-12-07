@@ -14,13 +14,13 @@ what a record of a developing argument or inquiry can secure through revision �
 
 | scheme | in force | Proposed | retired | other | total |
 |---|---|---|---|---|---|
-| CLAIM | 8 | 67 | 2 | 0 | 77 |
+| CLAIM | 8 | 68 | 2 | 0 | 78 |
 | QUESTION | 11 | 0 | 0 | 2 | 13 |
 | TERM | 2 | 7 | 1 | 0 | 10 |
 | CASE | 7 | 5 | 0 | 0 | 12 |
 | ARG | 0 | 3 | 0 | 0 | 3 |
 | DISTINCTION | 0 | 1 | 0 | 0 | 1 |
-| LEAD | 15 | 0 | 0 | 0 | 15 |
+| LEAD | 16 | 0 | 0 | 0 | 16 |
 
 ## Open questions
 
@@ -43,17 +43,17 @@ Most relied on first; the roots are usually at the top.
 Members on which three or more entries rest, counted through the chain as
 luria's pending report counts.
 
-- [CLAIM-177](../../record/claims.d/CLAIM-177.md) — Memoryless collaboration loses the argument *(Active)*: 37 rest on it, empirical
+- [CLAIM-177](../../record/claims.d/CLAIM-177.md) — Memoryless collaboration loses the argument *(Active)*: 38 rest on it, empirical
 - [TERM-186](../../record/terms.d/TERM-186.md) — availability *(Proposed)*: 22 rest on it
 - [CLAIM-1403](../../record/claims.d/CLAIM-1403.md) — A tier is priced by retrieval noise and recovery *(Proposed)*: 18 rest on it, interpretive
 - [CLAIM-1440](../../record/claims.d/CLAIM-1440.md) — Keeping an entry costs its retrieval, not only its storage *(Proposed)*: 18 rest on it, empirical
 - [CLAIM-266](../../record/claims.d/CLAIM-266.md) — Optimization games the probes that train it *(Active)*: 17 rest on it, interpretive
 - [CLAIM-1408](../../record/claims.d/CLAIM-1408.md) — Extraneous load is what a context costs in attention without serving the task, for minds, models and records alike *(Proposed)*: 17 rest on it, interpretive
-- [TERM-197](../../record/terms.d/TERM-197.md) — feed (cache) *(Active)*: 15 rest on it
+- [TERM-197](../../record/terms.d/TERM-197.md) — feed (cache) *(Active)*: 16 rest on it
 - [CLAIM-178](../../record/claims.d/CLAIM-178.md) — A manuscript is a view over the argument *(Proposed)*: 13 rest on it, interpretive
-- [CLAIM-181](../../record/claims.d/CLAIM-181.md) — Record fixes the grammar, not the shape *(Proposed)*: 10 rest on it, interpretive
+- [CLAIM-181](../../record/claims.d/CLAIM-181.md) — Record fixes the grammar, not the shape *(Proposed)*: 11 rest on it, interpretive
 - [CLAIM-1292](../../record/claims.d/CLAIM-1292.md) — One tangle need not be a flood of papers *(Proposed)*: 8 rest on it, interpretive
-- [TERM-218](../../record/terms.d/TERM-218.md) — Justificatory debt *(Proposed)*: 6 rest on it
+- [TERM-218](../../record/terms.d/TERM-218.md) — Justificatory debt *(Proposed)*: 7 rest on it
 - [CLAIM-250](../../record/claims.d/CLAIM-250.md) — Preserve accountability, not propositions *(Proposed)*: 5 rest on it, interpretive
 - [TERM-196](../../record/terms.d/TERM-196.md) — record (structured memory) *(Active)*: 4 rest on it
 - [CASE-089](../../record/cases.d/CASE-089.md) — The compensating evidence problem *(Active)*: 4 rest on it
@@ -149,10 +149,12 @@ to the readings count as inside. Members [ADR-085](../../record/decisions.d/ADR-
 - [CLAIM-1342](../../record/claims.d/CLAIM-1342.md): 0 relation(s) inside, 3 outside: Check each parameter's reading in toy models
 - [CLAIM-1683](../../record/claims.d/CLAIM-1683.md): 1 relation(s) inside, 3 outside; also on organizational-normativity: A judgment should not be made needlessly harder to revise
 - [CLAIM-1785](../../record/claims.d/CLAIM-1785.md): 0 relation(s) inside, 3 outside; also on learning-and-inquiry: Transmission can pass on a result, a procedure, a distinction, an understanding or a capacity to learn further, and much information can pass with little understanding
+- [CLAIM-1877](../../record/claims.d/CLAIM-1877.md): 0 relation(s) inside, 3 outside; also on distributed-agency: Personalized advertising removes the shared object a population needs to scrutinize a campaign collectively, while the advertiser keeps the aggregate view
 - [CLAIM-1669](../../record/claims.d/CLAIM-1669.md): 1 relation(s) inside, 2 outside; also on organizational-normativity: Technical and justificatory significance are not correlated
 - [ARG-262](../../record/arguments.d/ARG-262.md): 1 relation(s) inside, 2 outside; also on nucleating-argument: The filing rule, generalized from admission to availability, prices an entry's tier
 - [LEAD-206](../../record/leads.d/LEAD-206.md): 1 relation(s) inside, 2 outside; also on record-as-apparatus: Have a human second coder recode the decision census's random sample of 30 decisions against its fixed codebook, and report agreement with the first coding field by field, to test whether the census's reliability survives a coder who is not an instance of the same model
 - [LEAD-345](../../record/leads.d/LEAD-345.md): 0 relation(s) inside, 2 outside; also on organizational-normativity: Do handover failures concentrate on interventions that hide their own indications
+- [LEAD-432](../../record/leads.d/LEAD-432.md): 0 relation(s) inside, 2 outside; also on dependence-and-domination: Build and trial a creator-facing ledger of the advertisers, placements and revenue a channel's work facilitated
 - [CASE-444](../../record/cases.d/CASE-444.md): 0 relation(s) inside, 1 outside; also on organizational-normativity: The redundant compensating component
 - No relation at all: [CLAIM-1338](../../record/claims.d/CLAIM-1338.md), [CLAIM-1723](../../record/claims.d/CLAIM-1723.md), [CLAIM-1756](../../record/claims.d/CLAIM-1756.md), [CLAIM-1772](../../record/claims.d/CLAIM-1772.md), [TERM-227](../../record/terms.d/TERM-227.md), [TERM-228](../../record/terms.d/TERM-228.md), [TERM-243](../../record/terms.d/TERM-243.md)
 
@@ -165,7 +167,7 @@ lines.
 
 ### CLAIM
 
-- [CLAIM-177](../../record/claims.d/CLAIM-177.md), Active (empirical, thesis), 37 rest on it: Memoryless collaboration loses the argument [complements [CLAIM-1602](../../record/claims.d/CLAIM-1602.md)] (also: nucleating-argument)
+- [CLAIM-177](../../record/claims.d/CLAIM-177.md), Active (empirical, thesis), 38 rest on it: Memoryless collaboration loses the argument [complements [CLAIM-1602](../../record/claims.d/CLAIM-1602.md)] (also: nucleating-argument)
 - [CLAIM-266](../../record/claims.d/CLAIM-266.md), Active (interpretive, thesis, [ADR-085](../../record/decisions.d/ADR-085.md)), 17 rest on it: Optimization games the probes that train it [bears_on [QUESTION-258](../../record/questions.d/QUESTION-258.md)] (also: formal-apparatus, gamed-evaluators)
 - [CLAIM-293](../../record/claims.d/CLAIM-293.md), Active (demonstrated, granted, [ADR-085](../../record/decisions.d/ADR-085.md)), 3 rest on it: Support topology does not fix revision [grounds [CASE-089](../../record/cases.d/CASE-089.md); bears_on [QUESTION-258](../../record/questions.d/QUESTION-258.md); objects_to [CLAIM-295](../../record/claims.d/CLAIM-295.md)] (also: formal-apparatus)
 - [CLAIM-664](../../record/claims.d/CLAIM-664.md), Active (demonstrated, thesis, [ADR-085](../../record/decisions.d/ADR-085.md)), 2 rest on it: The record computes no withdrawals [rests_on [CLAIM-293](../../record/claims.d/CLAIM-293.md); bears_on [QUESTION-108](../../record/questions.d/QUESTION-108.md)] (also: record-as-apparatus)
@@ -177,7 +179,7 @@ lines.
 - [CLAIM-1440](../../record/claims.d/CLAIM-1440.md), Proposed (empirical, thesis, [ADR-085](../../record/decisions.d/ADR-085.md)), 18 rest on it: Keeping an entry costs its retrieval, not only its storage [bears_on [QUESTION-552](../../record/questions.d/QUESTION-552.md); complements [CLAIM-1594](../../record/claims.d/CLAIM-1594.md)] (also: record-as-apparatus)
 - [CLAIM-1408](../../record/claims.d/CLAIM-1408.md), Proposed (interpretive, thesis), 17 rest on it: Extraneous load is what a context costs in attention without serving the task, for minds, models and records alike [rests_on [CLAIM-1403](../../record/claims.d/CLAIM-1403.md), [CLAIM-1440](../../record/claims.d/CLAIM-1440.md); grounds [THEORY-2316](../../record/theory.d/THEORY-2316.md)] (also: learning-and-inquiry)
 - [CLAIM-178](../../record/claims.d/CLAIM-178.md), Proposed (interpretive, thesis, [ADR-085](../../record/decisions.d/ADR-085.md)), 13 rest on it: A manuscript is a view over the argument [rests_on [CLAIM-177](../../record/claims.d/CLAIM-177.md); bears_on [QUESTION-258](../../record/questions.d/QUESTION-258.md)] (also: nucleating-argument, scholarly-publishing)
-- [CLAIM-181](../../record/claims.d/CLAIM-181.md), Proposed (interpretive, counter, [ADR-085](../../record/decisions.d/ADR-085.md)), 10 rest on it: Record fixes the grammar, not the shape [grounds [LIT-756](../../record/literature.d/LIT-756.md); complements [CLAIM-1001](../../record/claims.d/CLAIM-1001.md); objects_to [CLAIM-178](../../record/claims.d/CLAIM-178.md)] (also: record-as-apparatus, nucleating-argument)
+- [CLAIM-181](../../record/claims.d/CLAIM-181.md), Proposed (interpretive, counter, [ADR-085](../../record/decisions.d/ADR-085.md)), 11 rest on it: Record fixes the grammar, not the shape [grounds [LIT-756](../../record/literature.d/LIT-756.md); complements [CLAIM-1001](../../record/claims.d/CLAIM-1001.md); objects_to [CLAIM-178](../../record/claims.d/CLAIM-178.md)] (also: record-as-apparatus, nucleating-argument)
 - [CLAIM-1292](../../record/claims.d/CLAIM-1292.md), Proposed (interpretive, thesis), 8 rest on it: One tangle need not be a flood of papers [rests_on [CLAIM-178](../../record/claims.d/CLAIM-178.md); complements [CLAIM-1224](../../record/claims.d/CLAIM-1224.md), [CLAIM-1283](../../record/claims.d/CLAIM-1283.md), [CLAIM-1306](../../record/claims.d/CLAIM-1306.md)] (also: record-as-apparatus, scholarly-publishing)
 - [CLAIM-250](../../record/claims.d/CLAIM-250.md), Proposed (interpretive, thesis), 5 rest on it: Preserve accountability, not propositions [complements [CLAIM-1314](../../record/claims.d/CLAIM-1314.md), [CLAIM-1602](../../record/claims.d/CLAIM-1602.md), [CLAIM-1684](../../record/claims.d/CLAIM-1684.md), [CLAIM-189](../../record/claims.d/CLAIM-189.md), [CLAIM-295](../../record/claims.d/CLAIM-295.md), [CLAIM-299](../../record/claims.d/CLAIM-299.md)]
 - [CLAIM-1213](../../record/claims.d/CLAIM-1213.md), Proposed (interpretive, thesis), 2 rest on it: Show your work, for educators (also: record-as-apparatus, scholarly-publishing)
@@ -242,6 +244,7 @@ lines.
 - [CLAIM-1785](../../record/claims.d/CLAIM-1785.md), Proposed (interpretive, thesis), 0 rest on it: Transmission can pass on a result, a procedure, a distinction, an understanding or a capacity to learn further, and much information can pass with little understanding (also: learning-and-inquiry)
 - [CLAIM-1820](../../record/claims.d/CLAIM-1820.md), Proposed (interpretive, thesis), 0 rest on it: Requirements can develop through cooperation in five senses that need separate arguments (also: learning-and-inquiry)
 - [CLAIM-1830](../../record/claims.d/CLAIM-1830.md), Proposed (interpretive, thesis), 0 rest on it: A formal result should be held apart from its mechanism interpretation, its empirical hypothesis and its normative implication [complements [CLAIM-1724](../../record/claims.d/CLAIM-1724.md)] (also: formal-apparatus)
+- [CLAIM-1877](../../record/claims.d/CLAIM-1877.md), Proposed (interpretive, thesis), 0 rest on it: Personalized advertising removes the shared object a population needs to scrutinize a campaign collectively, while the advertiser keeps the aggregate view (also: distributed-agency)
 
 ### QUESTION
 
@@ -261,10 +264,10 @@ lines.
 
 ### TERM
 
-- [TERM-197](../../record/terms.d/TERM-197.md), Active, 15 rest on it: feed (cache) (also: organizational-affect)
+- [TERM-197](../../record/terms.d/TERM-197.md), Active, 16 rest on it: feed (cache) (also: organizational-affect)
 - [TERM-196](../../record/terms.d/TERM-196.md), Active, 4 rest on it: record (structured memory) (also: record-as-apparatus)
 - [TERM-186](../../record/terms.d/TERM-186.md), Proposed, 22 rest on it: availability (also: record-as-apparatus)
-- [TERM-218](../../record/terms.d/TERM-218.md), Proposed, 6 rest on it: Justificatory debt (also: organizational-normativity)
+- [TERM-218](../../record/terms.d/TERM-218.md), Proposed, 7 rest on it: Justificatory debt (also: organizational-normativity)
 - [TERM-177](../../record/terms.d/TERM-177.md), Superseded, 2 rest on it: feed [complements [TERM-175](../../record/terms.d/TERM-175.md)] (also: scholarly-publishing)
 - [TERM-182](../../record/terms.d/TERM-182.md), Proposed, 2 rest on it: consolidation (also: record-as-apparatus)
 - [TERM-175](../../record/terms.d/TERM-175.md), Proposed, 1 rest on it: hyperarticle [complements [TERM-177](../../record/terms.d/TERM-177.md)] (also: scholarly-publishing)
@@ -314,6 +317,7 @@ lines.
 - [LEAD-339](../../record/leads.d/LEAD-339.md), Open, 0 rest on it: Test whether a governed record widens the set of tasks an agent can complete under a fixed context budget, against a transcript and a summary of the same work [advances [QUESTION-108](../../record/questions.d/QUESTION-108.md)] (also: realizability)
 - [LEAD-345](../../record/leads.d/LEAD-345.md), Open, 0 rest on it: Do handover failures concentrate on interventions that hide their own indications (also: organizational-normativity)
 - [LEAD-346](../../record/leads.d/LEAD-346.md), Open, 0 rest on it: Measure justificatory significance and reconstruction burden in a change history [advances [CLAIM-1669](../../record/claims.d/CLAIM-1669.md), [TERM-218](../../record/terms.d/TERM-218.md)] (also: organizational-normativity)
+- [LEAD-432](../../record/leads.d/LEAD-432.md), Open, 0 rest on it: Build and trial a creator-facing ledger of the advertisers, placements and revenue a channel's work facilitated (also: dependence-and-domination)
 
 ## Existing accounts
 

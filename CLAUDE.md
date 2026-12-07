@@ -143,13 +143,13 @@ Suggest switching off when going on would be awkward.
 
 **Working practices.** Cite a rule by its code wherever you rely on it, in
 a filing, a note, a skill or a brief, so a search by code finds the
-reliance when the rule changes ([ADR-tmpqtcdk](record/decisions.d/ADR-tmpqtcdk.md)); when superseding a rule,
-search for its wording too ([ADR-tmplulf0](record/decisions.d/ADR-tmplulf0.md)). Read an unwanted result in a
+reliance when the rule changes ([ADR-183](record/decisions.d/ADR-183.md)); when superseding a rule,
+search for its wording too ([ADR-182](record/decisions.d/ADR-182.md)). Read an unwanted result in a
 view as a sign that its query may need refining, and prefer fixing the
-template when the view is the item's only problem ([ADR-tmpyrrro](record/decisions.d/ADR-tmpyrrro.md)). Say in
-the turn when a planned filing is dropped, and why ([ADR-tmpsyaz4](record/decisions.d/ADR-tmpsyaz4.md)). Open
-an entry before stating its voice, kind or membership ([ADR-tmp0p60t](record/decisions.d/ADR-tmp0p60t.md)).
-Scope a scripted change before running it ([ADR-tmprwpo0](record/decisions.d/ADR-tmprwpo0.md)).
+template when the view is the item's only problem ([ADR-186](record/decisions.d/ADR-186.md)). Say in
+the turn when a planned filing is dropped, and why ([ADR-185](record/decisions.d/ADR-185.md)). Open
+an entry before stating its voice, kind or membership ([ADR-181](record/decisions.d/ADR-181.md)).
+Scope a scripted change before running it ([ADR-184](record/decisions.d/ADR-184.md)).
 
 [ADR-068](record/decisions.d/ADR-068.md) holds the invariants for filing an exchange, a pasted synthesis, an
 upload or a work, and for reading registered works. Its steps are the

@@ -200,6 +200,6 @@ every step be budget-neutral holds the organization at its holding cost,
 which is this claim's zero-slack limit, and A's remedy ("Temporary
 subsidies, transition funds, parallel infrastructure and protected
 institutional reserves") is slack held above it. It is a new instance,
-without numbers. [CLAIM-tmpgnq7h](CLAIM-tmpgnq7h.md), filed from A30 in answer to
-[QUESTION-tmpwog1c](../questions.d/QUESTION-tmpwog1c.md), rests on this claim for that step. No change
+without numbers. [CLAIM-1895](CLAIM-1895.md), filed from A30 in answer to
+[QUESTION-597](../questions.d/QUESTION-597.md), rests on this claim for that step. No change
 proposed.

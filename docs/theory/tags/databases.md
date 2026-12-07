@@ -6,7 +6,7 @@
 
 **Databases and data structures** — how stored data is organized so that it can be found and kept current — physical database design and index selection, materialized views and the choice of which answers to precompute, adaptive and self-organizing structures, lower bounds on lookup, caching and paging; and the cost of organizing ahead of use against organizing in use. Read for itself, not as ML practice: learned indexes and other machine-learning approaches go to the anthology (ADR-045).
 
-55 of 2476 THEORY documents. Back to the [full index](../README.md).
+55 of 2561 THEORY documents. Back to the [full index](../README.md).
 
 | # | Title | Summary | Status |
 |---|---|---|---|
@@ -52,7 +52,7 @@
 | [THEORY-1244](../../../record/theory.d/THEORY-1244.md) | No access method optimizes read, update, memory | The RUM conjecture as its authors intend it, filed beside [THEORY-344](../../../record/theory.d/THEORY-344.md) by the status review of 2026-10-30 ([ADR-065](../../../record/decisions.d/ADR-065.md) §3; [ADR-047](../../../record/decisions.d/ADR-047.md) kind 1). [THEORY-344](../../../record/theory.d/THEORY-344.md), Active, reports the conjecture and what its formal wording and toy extremes do and do not show; whether the trade holds, quantified, is this entry's question. | Proposed |
 | [THEORY-1726](../../../record/theory.d/THEORY-1726.md) | Ontology changes need argued board approval | The central account of [LIT-2274](../../../record/literature.d/LIT-2274.md), read in [NOTE-1851](../../../record/notes.d/NOTE-1851.md). Proposed until its promote_when is met. | Proposed |
 | [THEORY-1727](../../../record/theory.d/THEORY-1727.md) | OntoGov records the decisions behind services | The central account of [LIT-2473](../../../record/literature.d/LIT-2473.md), read in [NOTE-1803](../../../record/notes.d/NOTE-1803.md). Proposed until its promote_when is met. | Proposed |
-| [THEORY-1733](../../../record/theory.d/THEORY-1733.md) | Gated ontology evolution lifts data agents | The central account of [LIT-2311](../../../record/literature.d/LIT-2311.md), read in [NOTE-1872](../../../record/notes.d/NOTE-1872.md). Proposed until its promote_when is met. | Proposed |
+| [THEORY-1733](../../../record/theory.d/THEORY-1733.md) v2 | Gated ontology evolution lifts data agents | The central account of [LIT-2311](../../../record/literature.d/LIT-2311.md), read in [NOTE-1872](../../../record/notes.d/NOTE-1872.md). Proposed until its promote_when is met. | Active |
 | [THEORY-1742](../../../record/theory.d/THEORY-1742.md) | Vocabulary development needs version control | The central account of [LIT-2509](../../../record/literature.d/LIT-2509.md), read in [NOTE-1847](../../../record/notes.d/NOTE-1847.md). Proposed until its promote_when is met. | Proposed |
 | [THEORY-1756](../../../record/theory.d/THEORY-1756.md) | One change object serves as patch and diff | The central account of [LIT-2313](../../../record/literature.d/LIT-2313.md), read in [NOTE-1850](../../../record/notes.d/NOTE-1850.md). Proposed until its promote_when is met. | Proposed |
 | [THEORY-1762](../../../record/theory.d/THEORY-1762.md) | Coupled transactions cover metamodel evolution | The central account of [LIT-2479](../../../record/literature.d/LIT-2479.md), read in [NOTE-1811](../../../record/notes.d/NOTE-1811.md). Proposed until its promote_when is met. | Proposed |

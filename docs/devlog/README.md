@@ -6,15 +6,22 @@ Notes taken during the work, to revisit at the next retrospective (RETRO) - what
 
 ## Currently — [December 2026](2026-12.md)
 
+- [7 Dec 05:13 — Retiring is by status: removing a works value to hide an entry erased provenance](2026-12.md#retiring-is-by-status-removing-a-works-value-to-hide-an-entry-erased-provenance)
+- [7 Dec 03:26 — Provisional by default: gap fills held out, Proposed for everything, and a worker held back what the owner had already asked for](2026-12.md#provisional-by-default-gap-fills-held-out-proposed-for-everything-and-a-worker-held-back-what-the-owner-had-already-asked-for)
+- [7 Dec 00:21 — A membership sweep had no home: a LEAD was planned, its schema refused it, and the sweep went into an ADR's consequences and a pull request's checklist](2026-12.md#a-membership-sweep-had-no-home-a-lead-was-planned-its-schema-refused-it-and-the-sweep-went-into-an-adrs-consequences-and-a-pull-requests-checklist)
+- [6 Dec 22:37 — Works can nest: the assistant argued a focused work would "duplicate" an umbrella work, and the owner corrected it](2026-12.md#works-can-nest-the-assistant-argued-a-focused-work-would-duplicate-an-umbrella-work-and-the-owner-corrected-it)
+- [6 Dec 20:32 — A share page that answered 503 led to the share API fallback; pre-allocated stubs kept eight filers from colliding](2026-12.md#a-share-page-that-answered-503-led-to-the-share-api-fallback-pre-allocated-stubs-kept-eight-filers-from-colliding)
+- [5 Dec 22:07 — A tool refusal became the design: luria's one-scheme chain rule led to the dialectic view, and a page diff checked the swap](2026-12.md#a-tool-refusal-became-the-design-lurias-one-scheme-chain-rule-led-to-the-dialectic-view-and-a-page-diff-checked-the-swap)
+- [5 Dec 18:55 — An outside assistant, asked for the record's account of an organism, found its readings and missed its own demonstrated claims until the owner pushed](2026-12.md#an-outside-assistant-asked-for-the-records-account-of-an-organism-found-its-readings-and-missed-its-own-demonstrated-claims-until-the-owner-pushed)
 - [5 Dec 05:33 — A converse on a relation that may name the anthology crashed luria repair: "luria skips remote codes" was checked against config load, not against the scan](2026-12.md#a-converse-on-a-relation-that-may-name-the-anthology-crashed-luria-repair-luria-skips-remote-codes-was-checked-against-config-load-not-against-the-scan)
 - [2 Dec 21:50 — Inherited the rule that an expected reading grounds nothing, and the owner overruled it](2026-12.md#inherited-the-rule-that-an-expected-reading-grounds-nothing-and-the-owner-overruled-it)
 - [2 Dec 03:29 — Readers as filers: one context from ledger to entries](2026-12.md#readers-as-filers-one-context-from-ledger-to-entries)
 
 ## All books
 
-46 entries across 2 books, newest first.
+53 entries across 2 books, newest first.
 
 | Book | Entries | First | Last |
 |---|--:|---|---|
-| [2026-12](2026-12.md) | 3 | 2026-12-02 | 2026-12-05 |
+| [2026-12](2026-12.md) | 10 | 2026-12-02 | 2026-12-07 |
 | [2026-11](2026-11.md) | 43 | 2026-11-21 | 2026-11-30 |

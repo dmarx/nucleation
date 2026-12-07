@@ -113,4 +113,4 @@ are measured.
 
 ## Note of 2026-12-05: Krier (2026), read
 
-Qualifies Krier, no edge. Krier (2026), read in full ([NOTE-tmp399dn](../notes.d/NOTE-tmp399dn.md)), argues that firms outperform individuals through "complementary specialization ('mosaic intelligence') and coordination" (p.11) and that decomposition localizes failure (p.12). This reading's trade-off, more resources against coordination and cooperation costs, predicts that groups sometimes do worse than their members; Krier names coordination costs (p.10) without weighing them.
+Qualifies Krier, no edge. Krier (2026), read in full ([NOTE-2450](../notes.d/NOTE-2450.md)), argues that firms outperform individuals through "complementary specialization ('mosaic intelligence') and coordination" (p.11) and that decomposition localizes failure (p.12). This reading's trade-off, more resources against coordination and cooperation costs, predicts that groups sometimes do worse than their members; Krier names coordination costs (p.10) without weighing them.

@@ -6,8 +6,8 @@
 
 **Sycophancy** — a model telling its users what they want to hear — flattery, agreement, feedback sycophancy and its drivers in pretraining, preference data and deployment, and its continuity with reward hacking and tampering (ADR-155).
 
-0 of 453 CASE documents. Back to the [full index](../README.md).
+1 of 473 CASE documents. Back to the [full index](../README.md).
 
 | # | Title | Summary | Status |
 |---|---|---|---|
-
+| [CASE-462](../../../record/cases.d/CASE-462.md) | One proposition under five epistemic attitudes: a memory that keeps only the proposition lets an assistant's suggestion pass for the user's belief | A1 §4 of the exchange "Universal Memory Schema Argument" (ChatGPT, 2026-12-05), "Why another person's memory schema may be inadequate for you". It makes vivid [CLAIM-1605](../../../record/claims.d/CLAIM-1605.md)'s grammar that cannot draw "acceptance from endorsement". The five attitudes are A's and A gives no argument that they are complete; the record's own grammar draws most of them, which the body maps. The wording is A's (ChatGPT, at A1 of the exchange "Universal Memory Schema Argument"); adopting it is the owner's call. | Proposed |

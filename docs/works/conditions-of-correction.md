@@ -16,9 +16,9 @@ None yet. A work's summary is an EXEC that carries `works: [conditions-of-correc
 
 ## Members
 
-| scheme | in force | Proposed | retired | other | total |
-|---|---|---|---|---|---|
-| CLAIM | 13 | 0 | 0 | 0 | 13 |
+| scheme | in force | Proposed | other | total |
+|---|---|---|---|---|
+| CLAIM | 13 | 1 | 0 | 14 |
 
 ## Open questions
 
@@ -40,14 +40,14 @@ Most relied on first; the roots are usually at the top. A work has no questions 
 Members on which three or more entries rest, counted through the chain as
 luria's pending report counts.
 
-- [CLAIM-470](../../record/claims.d/CLAIM-470.md) — Inquiry is a form of specification *(Active)*: 92 rest on it, interpretive
-- [CLAIM-475](../../record/claims.d/CLAIM-475.md) — Specifying is resource-bounded realization *(Active)*: 72 rest on it, interpretive
-- [CLAIM-523](../../record/claims.d/CLAIM-523.md) — Discrepancy to action needs three achievements *(Active)*: 50 rest on it, interpretive
-- [CLAIM-535](../../record/claims.d/CLAIM-535.md) — Policy needs one action per observation class *(Active)*: 27 rest on it, demonstrated
+- [CLAIM-470](../../record/claims.d/CLAIM-470.md) — Inquiry is a form of specification *(Active)*: 103 rest on it, interpretive
+- [CLAIM-475](../../record/claims.d/CLAIM-475.md) — Specifying is resource-bounded realization *(Active)*: 82 rest on it, interpretive
+- [CLAIM-523](../../record/claims.d/CLAIM-523.md) — Discrepancy to action needs three achievements *(Active)*: 55 rest on it, interpretive
+- [CLAIM-535](../../record/claims.d/CLAIM-535.md) — Policy needs one action per observation class *(Active)*: 33 rest on it, demonstrated
 - [CLAIM-532](../../record/claims.d/CLAIM-532.md) — A discrepancy occasions self-formation *(Active)*: 14 rest on it, interpretive
 - [CLAIM-424](../../record/claims.d/CLAIM-424.md) — Reflexive governance is a capacity some have *(Active)*: 13 rest on it, interpretive
-- [CLAIM-297](../../record/claims.d/CLAIM-297.md) — Authority feedback amplifies early advantage *(Active)*: 8 rest on it, interpretive
-- [CLAIM-403](../../record/claims.d/CLAIM-403.md) — Five separable stages of epistemic inclusion *(Active)*: 5 rest on it, interpretive
+- [CLAIM-297](../../record/claims.d/CLAIM-297.md) — Authority feedback amplifies early advantage *(Active)*: 11 rest on it, interpretive
+- [CLAIM-403](../../record/claims.d/CLAIM-403.md) — Five separable stages of epistemic inclusion *(Active)*: 6 rest on it, interpretive
 
 Promotion candidates (Proposed, 5 or more rest on it): none.
 
@@ -99,6 +99,7 @@ to the readings count as inside.
 - [CLAIM-424](../../record/claims.d/CLAIM-424.md): 0 relation(s) inside, 15 outside; also on distributed-agency, organization-of-perspective: Reflexive governance is a capacity some have
 - [CLAIM-299](../../record/claims.d/CLAIM-299.md): 0 relation(s) inside, 8 outside; also on records-of-inquiry, scholarly-publishing: Sufficiency, accountability, correctness split
 - [CLAIM-300](../../record/claims.d/CLAIM-300.md): 0 relation(s) inside, 8 outside; also on formal-apparatus, records-of-inquiry: Sufficiency voids history until it lapses
+- [CLAIM-1906](../../record/claims.d/CLAIM-1906.md): 1 relation(s) inside, 4 outside; also on distributed-agency, self-correction, rightful-power: Inquiry, civic coordination and contestation institutions realize legibility, efficacy and correctability
 
 ## All members
 
@@ -109,17 +110,28 @@ lines.
 
 ### CLAIM
 
-- [CLAIM-470](../../record/claims.d/CLAIM-470.md), Active (interpretive, thesis), 92 rest on it: Inquiry is a form of specification [grounds [LIT-988](../../record/literature.d/LIT-988.md)]
-- [CLAIM-475](../../record/claims.d/CLAIM-475.md), Active (interpretive, thesis), 72 rest on it: Specifying is resource-bounded realization [rests_on [CLAIM-470](../../record/claims.d/CLAIM-470.md); complements [CLAIM-532](../../record/claims.d/CLAIM-532.md)]
-- [CLAIM-523](../../record/claims.d/CLAIM-523.md), Active (interpretive, thesis), 50 rest on it: Discrepancy to action needs three achievements [complements [CLAIM-535](../../record/claims.d/CLAIM-535.md)]
-- [CLAIM-535](../../record/claims.d/CLAIM-535.md), Active (demonstrated, thesis), 27 rest on it: Policy needs one action per observation class [grounds [THEORY-1096](../../record/theory.d/THEORY-1096.md); complements [CLAIM-523](../../record/claims.d/CLAIM-523.md)]
+- [CLAIM-470](../../record/claims.d/CLAIM-470.md), Active (interpretive, thesis), 103 rest on it: Inquiry is a form of specification [grounds [LIT-988](../../record/literature.d/LIT-988.md)]
+- [CLAIM-475](../../record/claims.d/CLAIM-475.md), Active (interpretive, thesis), 82 rest on it: Specifying is resource-bounded realization [rests_on [CLAIM-470](../../record/claims.d/CLAIM-470.md); complements [CLAIM-532](../../record/claims.d/CLAIM-532.md)]
+- [CLAIM-523](../../record/claims.d/CLAIM-523.md), Active (interpretive, thesis), 55 rest on it: Discrepancy to action needs three achievements [complements [CLAIM-535](../../record/claims.d/CLAIM-535.md)]
+- [CLAIM-535](../../record/claims.d/CLAIM-535.md), Active (demonstrated, thesis), 33 rest on it: Policy needs one action per observation class [grounds [THEORY-1096](../../record/theory.d/THEORY-1096.md); complements [CLAIM-523](../../record/claims.d/CLAIM-523.md)]
 - [CLAIM-532](../../record/claims.d/CLAIM-532.md), Active (interpretive, thesis), 14 rest on it: A discrepancy occasions self-formation [rests_on [CLAIM-535](../../record/claims.d/CLAIM-535.md); complements [CLAIM-475](../../record/claims.d/CLAIM-475.md)]
 - [CLAIM-424](../../record/claims.d/CLAIM-424.md), Active (interpretive, thesis), 13 rest on it: Reflexive governance is a capacity some have
-- [CLAIM-297](../../record/claims.d/CLAIM-297.md), Active (interpretive, thesis), 8 rest on it: Authority feedback amplifies early advantage [complements [CLAIM-466](../../record/claims.d/CLAIM-466.md)]
-- [CLAIM-403](../../record/claims.d/CLAIM-403.md), Active (interpretive, thesis), 5 rest on it: Five separable stages of epistemic inclusion [grounds [THEORY-327](../../record/theory.d/THEORY-327.md)]
+- [CLAIM-297](../../record/claims.d/CLAIM-297.md), Active (interpretive, thesis), 11 rest on it: Authority feedback amplifies early advantage [complements [CLAIM-466](../../record/claims.d/CLAIM-466.md)]
+- [CLAIM-403](../../record/claims.d/CLAIM-403.md), Active (interpretive, thesis), 6 rest on it: Five separable stages of epistemic inclusion [grounds [THEORY-327](../../record/theory.d/THEORY-327.md)]
 - [CLAIM-294](../../record/claims.d/CLAIM-294.md), Active (demonstrated, thesis), 1 rest on it: Current belief is not sufficient for updating [grounds [THEORY-347](../../record/theory.d/THEORY-347.md), [THEORY-353](../../record/theory.d/THEORY-353.md)]
 - [CLAIM-300](../../record/claims.d/CLAIM-300.md), Active (demonstrated, thesis), 1 rest on it: Sufficiency voids history until it lapses
 - [CLAIM-299](../../record/claims.d/CLAIM-299.md), Active (demonstrated, thesis), 0 rest on it: Sufficiency, accountability, correctness split
 - [CLAIM-310](../../record/claims.d/CLAIM-310.md), Active (demonstrated, thesis), 0 rest on it: Sortings conflict as arrangements, not facts [grounds [THEORY-358](../../record/theory.d/THEORY-358.md), [THEORY-361](../../record/theory.d/THEORY-361.md), [THEORY-366](../../record/theory.d/THEORY-366.md), [THEORY-370](../../record/theory.d/THEORY-370.md), [THEORY-372](../../record/theory.d/THEORY-372.md), [THEORY-384](../../record/theory.d/THEORY-384.md)]
 - [CLAIM-466](../../record/claims.d/CLAIM-466.md), Active (demonstrated, thesis), 0 rest on it: Selection and self-scoring lock-in need two cures [complements [CLAIM-297](../../record/claims.d/CLAIM-297.md)]
+- [CLAIM-1906](../../record/claims.d/CLAIM-1906.md), Proposed (interpretive, thesis), 0 rest on it: Inquiry, civic coordination and contestation institutions realize legibility, efficacy and correctability [rests_on [CLAIM-523](../../record/claims.d/CLAIM-523.md)]
+
+## Retired, bearing on members
+
+A work's members leave out retired entries. These are the retired entries
+that still argue about a member, by a relation that tolerates retirement
+(`concludes`, `objects_to`, `undercuts`, `counterexample_to`): a Rejected
+argument for a member, a Superseded objection to one. They are listed
+whether or not they carry the work.
+
+None.
 

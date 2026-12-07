@@ -121,7 +121,7 @@ the model as stated.
 
 <!-- inactive-ok-file: CLAIM-1487 CLAIM-1491 CLAIM-1496 — Proposed; the entries this note of 2026-12-06 names -->
 
-A14 §7 (A's voice, after the owner's U11, [CLAIM-tmph55ee](CLAIM-tmph55ee.md)) reads this
+A14 §7 (A's voice, after the owner's U11, [CLAIM-1896](CLAIM-1896.md)) reads this
 claim's organizational clause onto the economy as "**collective
 gluttony**". In A's words: "Society continually reproduces the conditions
 for consumption at the expense of the conditions for realizing its other
@@ -135,4 +135,4 @@ and [CLAIM-1496](CLAIM-1496.md) already distributes an addictive regime across p
 feed and institution. The application is an illustration, not new content,
 and is not filed separately. The neighbouring collective case where an
 endorsed commitment is displaced, rather than consumption outrunning its
-checks, is filed as [TERM-tmpr1bu8](../terms.d/TERM-tmpr1bu8.md). The claim is unchanged.
+checks, is filed as [TERM-258](../terms.d/TERM-258.md). The claim is unchanged.

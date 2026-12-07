@@ -16,8 +16,8 @@ None yet. A work's summary is an EXEC that carries `works: [developmental-dynami
 
 ## Members
 
-| scheme | in force | Proposed | retired | other | total |
-|---|---|---|---|---|---|
+| scheme | in force | Proposed | other | total |
+|---|---|---|---|---|
 
 ## Open questions
 
@@ -61,4 +61,14 @@ By scheme; in force first, most relied on first. Each gives the standing,
 the warrant and role where the scheme has them, how many entries rest on
 it, its stored relations to other members and readings, and its other
 lines.
+
+## Retired, bearing on members
+
+A work's members leave out retired entries. These are the retired entries
+that still argue about a member, by a relation that tolerates retirement
+(`concludes`, `objects_to`, `undercuts`, `counterexample_to`): a Rejected
+argument for a member, a Superseded objection to one. They are listed
+whether or not they carry the work.
+
+None.
 

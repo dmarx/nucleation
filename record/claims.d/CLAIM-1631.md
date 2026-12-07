@@ -26,9 +26,9 @@ history:
 - version: 3
   date: '2026-12-07'
   note: >-
-    Promoted by the owner on 2026-12-07 ("adopt ADR-tmpt3it7 and promote
+    Promoted by the owner on 2026-12-07 ("adopt ADR-179 and promote
     the four premises"): one of the four premises that held entries of the
-    filing of 2026-12-07 at Proposed under ADR-tmpt3it7. Status Proposed →
+    filing of 2026-12-07 at Proposed under ADR-179. Status Proposed →
     Active.
 role: thesis
 warrant: demonstrated
@@ -169,6 +169,6 @@ route: valid, not held as a claim).
 
 A54 distinguishes moral, relational normative and operational standing and a gap between standing and authority,
 and A55 §4 states the converse of this claim: "the legitimacy of authority can depend upon recognizing standing,
-but standing does not generally depend upon recognition by authority." It is filed as [CLAIM-tmpxe8j8](CLAIM-tmpxe8j8.md), which rests on
+but standing does not generally depend upon recognition by authority." It is filed as [CLAIM-1949](CLAIM-1949.md), which rests on
 this claim: operational standing settles nothing about normative standing, and normative standing is not removed
 by operational standing's mechanisms. The note is the assistant's (Claude, in this session).

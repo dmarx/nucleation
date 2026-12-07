@@ -1,0 +1,76 @@
+---
+number: 2480
+status: Proposed
+formerly:
+- THEORY-tmp2buan
+promote_when: >-
+  A reading of the work confirms that Hordijk and Steel state that a
+  reflexively autocatalytic and food-generated (RAF) set can be defined
+  and its maximal instance found in polynomial time. Whether the account
+  is right is not asserted.
+title: 'Collective autocatalysis is defined by RAF sets and detected in polynomial time'
+statement: >-
+  Hordijk and Steel define a reflexively autocatalytic and
+  food-generated (RAF) set, a set of reactions each catalysed by some
+  molecule the set produces or the food supplies and all of whose
+  reactants can be built from the food by the set's own reactions, and
+  give a polynomial-time algorithm that finds the largest such set in a
+  reaction system by repeatedly removing reactions that fail either
+  condition
+version: 1
+tags:
+- complex-systems
+- network-science
+- natural-sciences
+date: '2026-12-05'
+source:
+- LIT-3552
+bears_on:
+- QUESTION-580
+summary: >-
+  Hordijk and Steel, Detecting autocatalytic, self-sustaining sets
+  (2004). The account the record expects to draw from the work,
+  attributed at the owner's direction of 2026-12-04 ("file anticipated
+  readings from here forward. register the LITs deferred."). It is
+  stated from the assistant's prior knowledge of the work. The work is
+  unread, so the statement is unverified until read, and the record may
+  build on it meanwhile: a claim resting on it carries its Proposed
+  standing, and is a reason to read the work sooner (the owner,
+  2026-12-02). The wording is the assistant's (Claude, in this session);
+  adopting it is the owner's call.
+---
+<!-- inactive-ok-file: LIT-3552 — Deferred or Proposed; the unread source and the held accounts the expected account is read against -->
+
+# THEORY-2480: Collective autocatalysis is defined by RAF sets and detected in polynomial time
+
+Hordijk and Steel, Detecting autocatalytic, self-sustaining sets (2004).
+
+## The account, as expected
+
+Hordijk and Steel define a reflexively autocatalytic and food-generated
+(RAF) set, a set of reactions each catalysed by some molecule the set
+produces or the food supplies and all of whose reactants can be built from
+the food by the set's own reactions, and give a polynomial-time algorithm
+that finds the largest such set in a reaction system by repeatedly
+removing reactions that fail either condition.
+
+This is the account the record expects to find. It is not quoted from the
+work, which is unread.
+
+## Bearing on the record
+
+It gives [QUESTION-580](../questions.d/QUESTION-580.md) its precise notion of catalytic closure, the
+RAF, against which organizational closure can be compared. [CLAIM-516](../claims.d/CLAIM-516.md)'s
+summary says its production-cycle result is known in substance from
+autocatalytic-set theory; the pruning that finds the maximal RAF is the
+analogue of [CLAIM-516](../claims.d/CLAIM-516.md)'s removal of what cannot be produced, and
+[LEAD-393](../leads.d/LEAD-393.md)'s comparison of the record's formal account with formal work
+on closure starts here.
+
+## What it does not show
+
+That the work states it, until the work is read; whatever rests on it is
+as provisional as it is. That the paper states it, until read. A RAF is a
+structural property of a reaction network; it says nothing of rates, so a
+RAF need not persist dynamically, a limit the later RAF literature itself
+raises.

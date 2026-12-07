@@ -128,7 +128,7 @@ realization-independent invariant by which a perspective is recognized.
 The overview's citation should be [CLAIM-1232](CLAIM-1232.md). The mispairing does not
 decide membership: Article 1 (§1.11.3) quotes this claim's statement as
 the companion conjecture and Article 7 (§7.3) cites it as the rival
-reading kept beside [CLAIM-1227](CLAIM-1227.md), so under [ADR-tmpwc5v5](../decisions.d/ADR-tmpwc5v5.md) it is a member of
+reading kept beside [CLAIM-1227](CLAIM-1227.md), so under [ADR-178](../decisions.d/ADR-178.md) it is a member of
 governance-of-becoming by those citations. The note is the assistant's
 (Claude, in this session).
 

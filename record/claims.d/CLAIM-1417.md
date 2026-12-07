@@ -87,7 +87,7 @@ Consolidation may reduce useful flexibility", and it ties the whole to
 expertise reversal: "scaffolding that is valuable to a novice can become
 redundant for an expert."
 
-The instance is [CASE-tmpxg821](../cases.d/CASE-tmpxg821.md), filed from the same turn: biomedical models
+The instance is [CASE-461](../cases.d/CASE-461.md), filed from the same turn: biomedical models
 gained nothing from linguistically better segmentation of biomedical terms.
 On A's reading the models are this claim's expert, already composing what
 the segmentation would supply. That is A's hypothesis, not something A

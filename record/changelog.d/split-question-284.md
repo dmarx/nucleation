@@ -2,11 +2,11 @@
 
 - **[QUESTION-284](record/questions.d/QUESTION-284.md) is split** ([ADR-049](record/decisions.d/ADR-049.md), at the owner's word). Two parts that
   Active entries settle are filed as Answered children:
-  - [QUESTION-tmp3wwvo](record/questions.d/QUESTION-tmp3wwvo.md): for part–whole constitution, interventions cannot in
+  - [QUESTION-598](record/questions.d/QUESTION-598.md): for part–whole constitution, interventions cannot in
     general tell constitution from causal production, and one restricted
     intervention can, given the parts and their levels ([CLAIM-528](record/claims.d/CLAIM-528.md),
     [THEORY-1288](record/theory.d/THEORY-1288.md), [THEORY-1293](record/theory.d/THEORY-1293.md)).
-  - [QUESTION-tmpngeeb](record/questions.d/QUESTION-tmpngeeb.md): on [CASE-321](record/cases.d/CASE-321.md)'s model, no evidence tells a partition
+  - [QUESTION-599](record/questions.d/QUESTION-599.md): on [CASE-321](record/cases.d/CASE-321.md)'s model, no evidence tells a partition
     an apparatus constitutes from the one recovered from the dynamics it
     produces ([CLAIM-887](record/claims.d/CLAIM-887.md), now Active).
 

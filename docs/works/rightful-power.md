@@ -16,24 +16,24 @@ None yet. A work's summary is an EXEC that carries `works: [rightful-power]`.
 
 ## Members
 
-| scheme | in force | Proposed | retired | other | total |
-|---|---|---|---|---|---|
-| CLAIM | 0 | 1 | 0 | 0 | 1 |
+| scheme | in force | Proposed | other | total |
+|---|---|---|---|---|
+| CLAIM | 0 | 10 | 0 | 10 |
 
 ## Open questions
 
 Most relied on first; the roots are usually at the top. A work has no questions of its own: these are the open questions its members answer or bear on.
 
-- None.
+- [QUESTION-481](../../record/questions.d/QUESTION-481.md) — Who has standing to authorize changes to an arrangement's governing structure, by which procedures, and which protections lie beyond any ordinary delegation or revision of it? *(Open)* (not a member): bearing on it: [CLAIM-1255](../../record/claims.d/CLAIM-1255.md), [CLAIM-1874](../../record/claims.d/CLAIM-1874.md), [CLAIM-720](../../record/claims.d/CLAIM-720.md), [CLAIM-908](../../record/claims.d/CLAIM-908.md), [CLAIM-909](../../record/claims.d/CLAIM-909.md), [CLAIM-911](../../record/claims.d/CLAIM-911.md), [CLAIM-912](../../record/claims.d/CLAIM-912.md)
 
 ## Load-bearing members
 
 Members on which three or more entries rest, counted through the chain as
 luria's pending report counts.
 
-- None.
+- [CLAIM-1894](../../record/claims.d/CLAIM-1894.md) — Display advertising ignores the creator's standing over which advertisers they platform *(Proposed)*: 5 rest on it, interpretive
 
-Promotion candidates (Proposed, 5 or more rest on it): none.
+Promotion candidates (Proposed, 5 or more rest on it): [CLAIM-1894](../../record/claims.d/CLAIM-1894.md).
 
 ## Derived but not yet adopted
 
@@ -55,6 +55,8 @@ Signals for reading, not verdicts. Relations are counted both ways; links
 to the readings count as inside.
 
 - [CLAIM-1624](../../record/claims.d/CLAIM-1624.md): 0 relation(s) inside, 5 outside; also on distributed-agency: Raising recognition can lower timely correction at fixed review capacity, depending on the order of review
+- [CLAIM-1931](../../record/claims.d/CLAIM-1931.md): 1 relation(s) inside, 5 outside; also on dependence-and-domination, distributed-agency: Contemporary advertising is a kind of community appropriation
+- [CLAIM-1903](../../record/claims.d/CLAIM-1903.md): 0 relation(s) inside, 4 outside; also on dependence-and-domination: An institution that supplies a governance capability should keep its own governance contestable and replaceable
 
 ## All members
 
@@ -65,5 +67,24 @@ lines.
 
 ### CLAIM
 
+- [CLAIM-1894](../../record/claims.d/CLAIM-1894.md), Proposed (interpretive, thesis), 5 rest on it: Display advertising ignores the creator's standing over which advertisers they platform
+- [CLAIM-1874](../../record/claims.d/CLAIM-1874.md), Proposed (interpretive, thesis), 1 rest on it: Representation expands autonomy while the represented keep authority to contest and revise the terms of delegation [complements [CLAIM-1922](../../record/claims.d/CLAIM-1922.md)]
+- [CLAIM-1875](../../record/claims.d/CLAIM-1875.md), Proposed (interpretive, thesis), 1 rest on it: Independent ad curation with advertiser pools risks cartels that organizational design can counteract [rests_on [CLAIM-1894](../../record/claims.d/CLAIM-1894.md); complements [CLAIM-1873](../../record/claims.d/CLAIM-1873.md)]
 - [CLAIM-1624](../../record/claims.d/CLAIM-1624.md), Proposed (demonstrated, thesis), 0 rest on it: Raising recognition can lower timely correction at fixed review capacity, depending on the order of review
+- [CLAIM-1873](../../record/claims.d/CLAIM-1873.md), Proposed (interpretive, thesis), 0 rest on it: Curators can pool evaluative knowledge without pooling the authority to act on it [complements [CLAIM-1875](../../record/claims.d/CLAIM-1875.md)]
+- [CLAIM-1889](../../record/claims.d/CLAIM-1889.md), Proposed (interpretive, thesis), 0 rest on it: Ad placement can wrong a creator by involuntary conferral, material frustration or governance displacement, not only by misattributed endorsement [rests_on [CLAIM-1894](../../record/claims.d/CLAIM-1894.md)]
+- [CLAIM-1903](../../record/claims.d/CLAIM-1903.md), Proposed (interpretive, thesis), 0 rest on it: An institution that supplies a governance capability should keep its own governance contestable and replaceable
+- [CLAIM-1907](../../record/claims.d/CLAIM-1907.md), Proposed (interpretive, thesis), 0 rest on it: Delegated ad curation resembles representative democracy [rests_on [CLAIM-1875](../../record/claims.d/CLAIM-1875.md); complements [CLAIM-1922](../../record/claims.d/CLAIM-1922.md)]
+- [CLAIM-1922](../../record/claims.d/CLAIM-1922.md), Proposed (interpretive, thesis), 0 rest on it: A representative's success can create the conditions of its independence from those it represents [complements [CLAIM-1874](../../record/claims.d/CLAIM-1874.md), [CLAIM-1907](../../record/claims.d/CLAIM-1907.md)]
+- [CLAIM-1931](../../record/claims.d/CLAIM-1931.md), Proposed (interpretive, thesis), 0 rest on it: Contemporary advertising is a kind of community appropriation [rests_on [CLAIM-1894](../../record/claims.d/CLAIM-1894.md)]
+
+## Retired, bearing on members
+
+A work's members leave out retired entries. These are the retired entries
+that still argue about a member, by a relation that tolerates retirement
+(`concludes`, `objects_to`, `undercuts`, `counterexample_to`): a Rejected
+argument for a member, a Superseded objection to one. They are listed
+whether or not they carry the work.
+
+None.
 

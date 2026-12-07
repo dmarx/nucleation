@@ -53,9 +53,9 @@ history:
 - version: 7
   date: '2026-12-07'
   note: >-
-    Promoted by the owner on 2026-12-07 ("adopt ADR-tmpt3it7 and promote
+    Promoted by the owner on 2026-12-07 ("adopt ADR-179 and promote
     the four premises"): one of the four premises that held entries of the
-    filing of 2026-12-07 at Proposed under ADR-tmpt3it7. Status Proposed →
+    filing of 2026-12-07 at Proposed under ADR-179. Status Proposed →
     Active.
 role: thesis
 warrant: interpretive
@@ -325,7 +325,7 @@ third candidate, "An organizational transformation can simultaneously
 increase a party's vulnerability-grounded claims upon another agent and
 decrease its practical authority to make those claims consequential",
 drops [CLAIM-671](CLAIM-671.md)'s condition, an independently justified principle, which
-A17 §8 and A18 §VII keep. [CLAIM-tmptsl86](CLAIM-tmptsl86.md) (collective indispensability
+A17 §8 and A18 §VII keep. [CLAIM-1924](CLAIM-1924.md) (collective indispensability
 with individual substitutability), filed from A17 §4, rests on this
 claim.
 
@@ -337,7 +337,7 @@ depend partly on the alternatives that participants could realize, not
 merely on the actions they are currently taking." That reads this
 claim's "able to withdraw" as a capacity, not an act: the part's hold on
 the terms comes from an exit it could take, so a fork it could not in
-practice realize gives none ([TERM-tmpt6ba3](../terms.d/TERM-tmpt6ba3.md), effective forkability). A
+practice realize gives none ([TERM-259](../terms.d/TERM-259.md), effective forkability). A
 gives no source for the republican premise. It is consistent with the
 claim and extends it. No change proposed. The additions of this note are
 the assistant's (Claude, in this session), relaying A's text.

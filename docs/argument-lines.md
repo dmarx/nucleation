@@ -16,6 +16,13 @@ Grouped by `line`, which every line holds in common — a line about two things 
 
 ## dependence-and-domination
 
+### From An inherited arrangement can carry epistemic, justificatory and governing debt, which vary apart
+
+- [CLAIM-1826](../record/claims.d/CLAIM-1826.md) — An inherited arrangement can carry epistemic, justificatory and governing debt, which vary apart *(Proposed)*
+  - [CLAIM-1882](../record/claims.d/CLAIM-1882.md) — Commercial influence over generated software persists as dependencies its recipients go on maintaining *(Proposed)* — also rests on CLAIM-1925, CLAIM-669
+- [CLAIM-1925](../record/claims.d/CLAIM-1925.md) — Commercial influence over an assistant that interprets and carries out intentions acts inside the user's pursuit, not beside it *(Proposed)*
+- [CLAIM-669](../record/claims.d/CLAIM-669.md) — Exploitation through successful inclusion *(Proposed)*
+
 ### From Matched constructions fit reasonable rejection
 
 - [CLAIM-908](../record/claims.d/CLAIM-908.md) — Matched constructions fit reasonable rejection *(Proposed)*
@@ -115,11 +122,6 @@ Grouped by `line`, which every line holds in common — a line about two things 
   - [CLAIM-1174](../record/claims.d/CLAIM-1174.md) — A self as a sloppy mess, in the technical sense *(Proposed)* — also rests on CLAIM-861
 - [CLAIM-861](../record/claims.d/CLAIM-861.md) — Coarse descriptions are relative to observables *(Proposed)*
 
-### From Use-following budgets can lose a capability
-
-- [CLAIM-921](../record/claims.d/CLAIM-921.md) — Use-following budgets can lose a capability *(Active)*
-  - [CLAIM-1259](../record/claims.d/CLAIM-1259.md) — Rarer capabilities are lost sooner *(Proposed)*
-
 ### From Circulation amplifies realization if gains win
 
 - [CLAIM-1333](../record/claims.d/CLAIM-1333.md) — Circulation amplifies realization if gains win *(Active)*
@@ -191,15 +193,17 @@ Grouped by `line`, which every line holds in common — a line about two things 
 
 ## gamed-evaluators
 
+### From A bound on adaptive exposure fixes the finest improvement a benchmark can certify
+
+- [CLAIM-1711](../record/claims.d/CLAIM-1711.md) — A bound on adaptive exposure fixes the finest improvement a benchmark can certify *(Proposed)*
+  - [CLAIM-1851](../record/claims.d/CLAIM-1851.md) — The development of capabilities must be matched by developing and protecting the resolution of the evaluation that judges them *(Proposed)* — also rests on CLAIM-1801
+- [CLAIM-1801](../record/claims.d/CLAIM-1801.md) — A benchmark is part of the organization its community develops around, and its history superimposes capability development, evaluative depreciation and resolution exhaustion *(Proposed)*
+  - [CLAIM-1749](../record/claims.d/CLAIM-1749.md) — A benchmark's depreciation tracks the community's adaptive exposure to it better than its calendar age *(Proposed)*
+
 ### From Protecting an evaluation channel from revision does not preserve its corrective capacity, since repeated disclosure can deplete its validity without changing it
 
 - [CLAIM-1736](../record/claims.d/CLAIM-1736.md) — Protecting an evaluation channel from revision does not preserve its corrective capacity, since repeated disclosure can deplete its validity without changing it *(Proposed)*
   - [CLAIM-1752](../record/claims.d/CLAIM-1752.md) — The same research activity can build a community's productive capacity while depleting its evaluative capacity *(Proposed)*
-
-### From A benchmark is part of the organization its community develops around, and its history superimposes capability development, evaluative depreciation and resolution exhaustion
-
-- [CLAIM-1801](../record/claims.d/CLAIM-1801.md) — A benchmark is part of the organization its community develops around, and its history superimposes capability development, evaluative depreciation and resolution exhaustion *(Proposed)*
-  - [CLAIM-1749](../record/claims.d/CLAIM-1749.md) — A benchmark's depreciation tracks the community's adaptive exposure to it better than its calendar age *(Proposed)*
 
 ## governing-possibility
 
@@ -268,6 +272,14 @@ Grouped by `line`, which every line holds in common — a line about two things 
 - [CLAIM-993](../record/claims.d/CLAIM-993.md) — Barrier set by width, group and path family *(Proposed)*
   - [CLAIM-992](../record/claims.d/CLAIM-992.md) — Feature grain narrows the alignment test *(Proposed)*
   - [CLAIM-994](../record/claims.d/CLAIM-994.md) — Cue grain meets both clauses of the defeater *(Proposed)*
+
+## learning-and-inquiry
+
+### From Resolution is several resolutions, observational, representational, evaluative, transformational, developmental and temporal, which need not develop together
+
+- [CLAIM-1853](../record/claims.d/CLAIM-1853.md) — Resolution is several resolutions, observational, representational, evaluative, transformational, developmental and temporal, which need not develop together *(Proposed)*
+  - [CLAIM-1849](../record/claims.d/CLAIM-1849.md) — A mismatch between the resolutions of two processes makes one the bottleneck of the other *(Proposed)*
+  - [CLAIM-1852](../record/claims.d/CLAIM-1852.md) — Intelligence is in part the capacity to anticipate and coordinate the development of the resolutions through which later possibilities become accessible *(Proposed)*
 
 ## organizational-affect
 
@@ -393,17 +405,17 @@ Grouped by `line`, which every line holds in common — a line about two things 
 
 ## readiness
 
-### From Use-following budgets can lose a capability
-
-- [CLAIM-921](../record/claims.d/CLAIM-921.md) — Use-following budgets can lose a capability *(Active)*
-  - [CLAIM-1259](../record/claims.d/CLAIM-1259.md) — Rarer capabilities are lost sooner *(Proposed)*
-
 ### From Rare capabilities are kept by practice
 
 - [CLAIM-558](../record/claims.d/CLAIM-558.md) — Rare capabilities are kept by practice *(Active)*
   - [CLAIM-1690](../record/claims.d/CLAIM-1690.md) — Automation can transfer execution without transferring judgment *(Proposed)*
   - [CLAIM-632](../record/claims.d/CLAIM-632.md) — Capacity records bound reserve readiness *(Active)* — also rests on CLAIM-587
 - [CLAIM-587](../record/claims.d/CLAIM-587.md) — Utilization need not track response capability *(Active)*
+
+### From Burden rises with durable narrowing
+
+- [CLAIM-684](../record/claims.d/CLAIM-684.md) — Burden rises with durable narrowing *(Proposed)*
+  - [CLAIM-1904](../record/claims.d/CLAIM-1904.md) — A reform is constitutionally promising when it keeps or enlarges the set of viable reorganizations reachable within budget and deadline *(Proposed)*
 
 ### From Mobilize early though cancellation is likely
 
@@ -495,6 +507,11 @@ Grouped by `line`, which every line holds in common — a line about two things 
 - [CLAIM-1255](../record/claims.d/CLAIM-1255.md) — Specification fidelity can coexist with drift *(Proposed)*
   - [CLAIM-1315](../record/claims.d/CLAIM-1315.md) — Originalism errs in assuming exhaustiveness *(Proposed)*
 
+### From Effective reach bounds an optimizer's possible consequences without settling their normative character
+
+- [CLAIM-1800](../record/claims.d/CLAIM-1800.md) — Effective reach bounds an optimizer's possible consequences without settling their normative character *(Proposed)*
+  - [CLAIM-1884](../record/claims.d/CLAIM-1884.md) — Selling access to an agent's attention differs from selling influence over authority it delegated for another purpose *(Proposed)*
+
 ### From Matched constructions fit reasonable rejection
 
 - [CLAIM-908](../record/claims.d/CLAIM-908.md) — Matched constructions fit reasonable rejection *(Proposed)*
@@ -518,14 +535,6 @@ Grouped by `line`, which every line holds in common — a line about two things 
   - [CLAIM-1535](../record/claims.d/CLAIM-1535.md) — Curatorial capacity and the alignment of its objective fail independently *(Proposed)*
 
 ## self-correction
-
-### From Affective consequences of speaking can change what a whole knows with no member changing a belief
-
-- [CLAIM-1559](../record/claims.d/CLAIM-1559.md) — Affective consequences of speaking can change what a whole knows with no member changing a belief *(Proposed)*
-  - [CLAIM-1556](../record/claims.d/CLAIM-1556.md) — An interpretation's evidential, motivational, governance and reproductive fitness can diverge *(Proposed)*
-  - [CLAIM-1561](../record/claims.d/CLAIM-1561.md) — Suppressing what members say can end in losing what they can know, which lifting the suppression does not restore *(Proposed)*
-  - [CLAIM-1564](../record/claims.d/CLAIM-1564.md) — Affective governance can transform its members' concerns, not only select among them *(Proposed)*
-  - [CLAIM-1568](../record/claims.d/CLAIM-1568.md) — An organization's epistemic pathology can be the collapse of distinct selection criteria into compatibility with its governance *(Proposed)*
 
 ### From Protecting an evaluation channel from revision does not preserve its corrective capacity, since repeated disclosure can deplete its validity without changing it
 
@@ -580,6 +589,7 @@ Grouped by `line`, which every line holds in common — a line about two things 
     - [CLAIM-1593](../record/claims.d/CLAIM-1593.md) — Securing reach does not secure what a system can become *(Proposed)* — also rests on CLAIM-1350, CLAIM-1356, CLAIM-1432
     - [CLAIM-344](../record/claims.d/CLAIM-344.md) — Resolve is maintained organization, not slowness *(Active)* — also rests on CLAIM-277, CLAIM-331
       - [CLAIM-1703](../record/claims.d/CLAIM-1703.md) — Retaining a question durably with its context separates its persisting significance from its claim on present attention, so curiosity need not capture activity to survive *(Proposed)* — also rests on CLAIM-358, CLAIM-761
+        - [CLAIM-1930](../record/claims.d/CLAIM-1930.md) — Epistemic, volitional and normative significance must each persist independently of present activation *(Proposed)* — also rests on CLAIM-344, CLAIM-738
       - [CLAIM-1713](../record/claims.d/CLAIM-1713.md) — A governed record can keep an intention as externalized, revisable intentionality, effective without being held in working memory, with its authority, grounds and revision governed apart from the procedures that carry it out *(Proposed)*
       - [CLAIM-1714](../record/claims.d/CLAIM-1714.md) — Successful intentional self-formation can create a new governance problem, as exploratory momentum one set out to develop becomes hard to interrupt, so self-formation is not judged by producing the intended disposition *(Proposed)*
       - [CLAIM-1729](../record/claims.d/CLAIM-1729.md) — An intention is a prospective commitment whose governing of later activity is not given by forming it, and it can act by reorganizing future susceptibility as well as by directing action *(Proposed)*
@@ -592,6 +602,7 @@ Grouped by `line`, which every line holds in common — a line about two things 
     - [CLAIM-1044](../record/claims.d/CLAIM-1044.md) — A self is coupled dispositions, not perspectives *(Proposed)* — also rests on CLAIM-574
   - [CLAIM-354](../record/claims.d/CLAIM-354.md) — Free will and autonomy come in degrees *(Active)* — also rests on CLAIM-079, CLAIM-345
     - [CLAIM-1813](../record/claims.d/CLAIM-1813.md) — Autonomy is the governance of susceptibility, not independence from influence, and it is distinct both from agency and from sovereignty *(Proposed)* — also rests on CLAIM-1371
+      - [CLAIM-1913](../record/claims.d/CLAIM-1913.md) — Distributed curation can be external infrastructure for autonomy *(Proposed)*
     - [CLAIM-533](../record/claims.d/CLAIM-533.md) — Chaotic sensitivity is not control *(Active)* — also rests on CLAIM-345, CLAIM-542
   - [CLAIM-359](../record/claims.d/CLAIM-359.md) — Capture robustness lies in authority processes *(Active)* — also rests on CLAIM-282
   - [CLAIM-422](../record/claims.d/CLAIM-422.md) — A recorded correction is not a maintained one *(Active)*
@@ -630,15 +641,18 @@ Grouped by `line`, which every line holds in common — a line about two things 
       - [CLAIM-1465](../record/claims.d/CLAIM-1465.md) — A stimulus can capture regulatory precedence without falsifying the signals it outweighs *(Proposed)* — also rests on CLAIM-283
         - [CLAIM-1570](../record/claims.d/CLAIM-1570.md) — Food and feed capture precedence alike *(Proposed)*
         - [CLAIM-1706](../record/claims.d/CLAIM-1706.md) — Manipulation can act on present decisions or on the conditions of future influence, and an adaptive platform that learns a user's susceptibility while changing it couples its own learning to the user's development *(Proposed)*
+          - [CLAIM-1916](../record/claims.d/CLAIM-1916.md) — An advertiser can profit from the gap between what an agent is susceptible to and what serves it, and adaptive targeting has an incentive to keep the gap open *(Proposed)*
         - [CLAIM-1804](../record/claims.d/CLAIM-1804.md) — Attention can be captured, redirected, hijacked, or have its governance captured, and only the last two compromise a person's governance of attention *(Proposed)* — also rests on CLAIM-349
       - [CLAIM-1468](../record/claims.d/CLAIM-1468.md) — Uptake of an affective communication is not a grant *(Active)* — also rests on CLAIM-283
       - [CLAIM-1767](../record/claims.d/CLAIM-1767.md) — Self-governance is not the sovereignty of one internal regulator, since a process that suppresses competing concerns can gain regulatory power while the wider individual loses autonomy *(Proposed)*
       - [CLAIM-1819](../record/claims.d/CLAIM-1819.md) — Susceptibility can be engineered at several points, exposure, discrimination, salience, appraisal, authority, incorporation and revisability, and interventions that protect equally can differ in what capacity they develop *(Proposed)*
+      - [CLAIM-1873](../record/claims.d/CLAIM-1873.md) — Curators can pool evaluative knowledge without pooling the authority to act on it *(Proposed)*
       - [CLAIM-403](../record/claims.d/CLAIM-403.md) — Five separable stages of epistemic inclusion *(Active)*
         - [CLAIM-1155](../record/claims.d/CLAIM-1155.md) — Suppressing standing wrongs beyond the harm *(Proposed)* — also rests on CLAIM-348, CLAIM-523; also argued from CLAIM-348, CLAIM-523, CLAIM-723
         - [CLAIM-1605](../record/claims.d/CLAIM-1605.md) — An inadequate representational grammar can obstruct the effective realization of standing *(Proposed)* — also rests on CLAIM-523, CLAIM-535
           - [CLAIM-1654](../record/claims.d/CLAIM-1654.md) — A model of the user is not a memory governed with the user *(Proposed)*
             - [CLAIM-1649](../record/claims.d/CLAIM-1649.md) — Personal LLM alignment is not preference prediction *(Proposed)* — also rests on CLAIM-1597
+        - [CLAIM-1929](../record/claims.d/CLAIM-1929.md) — Correct attribution and payment do not settle who governs the relationships a contribution produced *(Proposed)*
       - [CLAIM-425](../record/claims.d/CLAIM-425.md) — Self-governance: authority from grounds *(Proposed)* — also rests on CLAIM-415
       - [CLAIM-446](../record/claims.d/CLAIM-446.md) — Anxiety may be governance-maintained *(Active)* — also rests on CLAIM-283, CLAIM-443
         - [CLAIM-445](../record/claims.d/CLAIM-445.md) — Protective regimes become self-maintaining *(Proposed)*
@@ -659,6 +673,11 @@ Grouped by `line`, which every line holds in common — a line about two things 
           - [CLAIM-1059](../record/claims.d/CLAIM-1059.md) — Understanding is developmental value *(Proposed)*
           - [CLAIM-1639](../record/claims.d/CLAIM-1639.md) — A memory schema can be operationally adequate and developmentally inadequate *(Proposed)* — also rests on CLAIM-571
             - [CLAIM-1611](../record/claims.d/CLAIM-1611.md) — No memory schema is right for every user: the right one follows the user's demands and evolves with them *(Proposed)* — through [ARG-280](../record/arguments.d/ARG-280.md) — also rests on CLAIM-475, CLAIM-535; also argued from CLAIM-1605, CLAIM-470, CLAIM-475, CLAIM-535, CLAIM-754, CLAIM-761
+              - [CLAIM-1846](../record/claims.d/CLAIM-1846.md) — No tokenizer is right for every workload: the owner's reading, the memory-schema thesis restated *(Proposed)*
+              - [CLAIM-1855](../record/claims.d/CLAIM-1855.md) — That no substantive organization is universally optimal does not make any procedure for developing organizations universally optimal *(Proposed)*
+                - [CLAIM-1844](../record/claims.d/CLAIM-1844.md) — Generality belongs to an apparatus for developing representational organizations, not to any one substantive organization *(Proposed)* — through [ARG-286](../record/arguments.d/ARG-286.md) — also rests on CLAIM-1611
+              - [CLAIM-1856](../record/claims.d/CLAIM-1856.md) — The nonuniversality of memory schemas belongs with the results on histogram bin widths, kernel bandwidths and adaptive optimization *(Proposed)*
+              - [CLAIM-1858](../record/claims.d/CLAIM-1858.md) — No allocation of representational or computational resolution is optimal independently of the activities, resources, acquired organization and trajectory of the system that uses it *(Proposed)*
         - [CLAIM-758](../record/claims.d/CLAIM-758.md) — Overconsolidation, a generalization of overfitting *(Proposed)* — also rests on CLAIM-569
           - [CLAIM-1104](../record/claims.d/CLAIM-1104.md) — Revisable constraints matched to demand timescales *(Proposed)* — also rests on CLAIM-025, CLAIM-478
             - [CLAIM-1066](../record/claims.d/CLAIM-1066.md) — Slow modes carry identity, must stay controllable *(Proposed)* — also rests on CLAIM-1192, CLAIM-331
@@ -740,13 +759,22 @@ Grouped by `line`, which every line holds in common — a line about two things 
             - [CLAIM-1376](../record/claims.d/CLAIM-1376.md) — Claimed and granted readiness are one kind at two levels *(Proposed)* — also rests on CLAIM-283
               - [CLAIM-1511](../record/claims.d/CLAIM-1511.md) — Collective affect can be constituted by complementary local affects, so alignment and integration come apart *(Proposed)* — also rests on CLAIM-1386
                 - [CLAIM-1502](../record/claims.d/CLAIM-1502.md) — Curation may be a mechanism of cultural individuation *(Proposed)* — also rests on CLAIM-1514
+                  - [CLAIM-1940](../record/claims.d/CLAIM-1940.md) — Conferral is a mechanism of individuation, justice a constraint on it, and alignment the maintenance of justice through it *(Proposed)* — also rests on CLAIM-1604, CLAIM-277
               - [CLAIM-1514](../record/claims.d/CLAIM-1514.md) — Contagion and affective formation differ by route, not kind *(Proposed)* — also rests on CLAIM-1386, CLAIM-1437
             - [CLAIM-1494](../record/claims.d/CLAIM-1494.md) — An evaluative ordering need not potentiate activity, so taste and affect are different structures *(Proposed)* — also rests on CLAIM-438, CLAIM-440
             - [CLAIM-1518](../record/claims.d/CLAIM-1518.md) — A feed's prospective encounters are an affective environment, not yet affect *(Proposed)*
               - [CLAIM-1500](../record/claims.d/CLAIM-1500.md) — Curation takes part in forming an organization's curiosity *(Proposed)* — also rests on CLAIM-1501
                 - [CLAIM-1761](../record/claims.d/CLAIM-1761.md) — An experience can teach an answer, a method, or what is worth investigating, so the dispositions of curiosity are themselves learned *(Proposed)* — also rests on CLAIM-1352, CLAIM-1445
                 - [CLAIM-1810](../record/claims.d/CLAIM-1810.md) — An attention market trades in access to the processes through which other people's knowledge, curiosity and commitments develop, not only in attention *(Proposed)* — also rests on CLAIM-1398, CLAIM-656
+                - [CLAIM-1865](../record/claims.d/CLAIM-1865.md) — Commercial selection favors questions with purchasable answers *(Proposed)*
               - [CLAIM-1506](../record/claims.d/CLAIM-1506.md) — Governing feed dynamics governs affective organization without governing anyone's affect *(Proposed)* — also rests on CLAIM-1398, CLAIM-1430
+              - [CLAIM-1896](../record/claims.d/CLAIM-1896.md) — An environment of immediately available options short-circuits an endorsed pursuit *(Proposed)* — also rests on CLAIM-283, CLAIM-447
+                - [CLAIM-1890](../record/claims.d/CLAIM-1890.md) — Organized interests can sustain pursuits that dispersed publics cannot *(Proposed)*
+                  - [CLAIM-1867](../record/claims.d/CLAIM-1867.md) — Authoritarian susceptibility can rise without a change in democratic commitments *(Proposed)* — also rests on CLAIM-1896, CLAIM-1898
+                - [CLAIM-1914](../record/claims.d/CLAIM-1914.md) — Allocation that registers realized consumption cannot register frustrated pursuits *(Proposed)*
+                  - [CLAIM-1908](../record/claims.d/CLAIM-1908.md) — Allocation by realized consumption makes the frustration of endorsed pursuits self-reinforcing without any change in what is endorsed *(Proposed)* — also rests on CLAIM-1896
+                - [CLAIM-1938](../record/claims.d/CLAIM-1938.md) — Salience at the point of acquisition fills a cache whose contents then govern consumption through availability *(Proposed)*
+                - [CLAIM-1939](../record/claims.d/CLAIM-1939.md) — An endorsed pursuit and what one is predisposed to consume differ in the authority granted them, not in the kind of salience, and model-based against cached control is a second axis that crosses that difference *(Proposed)* — also rests on CLAIM-122, CLAIM-1797, CLAIM-283, CLAIM-442, CLAIM-447
           - [CLAIM-551](../record/claims.d/CLAIM-551.md) — Cognitive dysregulation follows emotion's *(Active)*
         - [CLAIM-555](../record/claims.d/CLAIM-555.md) — Compatibility and SLT geometry share one object *(Proposed)*
         - [CLAIM-583](../record/claims.d/CLAIM-583.md) — Compatibility equivalence isn't reach equivalence *(Active)*
@@ -755,6 +783,8 @@ Grouped by `line`, which every line holds in common — a line about two things 
               - [CLAIM-615](../record/claims.d/CLAIM-615.md) — Identity is carried by causal transmission *(Proposed)* — also rests on CLAIM-280, CLAIM-287, CLAIM-328, CLAIM-329, CLAIM-593; also argued from CLAIM-593
                 - [CLAIM-1165](../record/claims.d/CLAIM-1165.md) — Collective identity as a slow mode of the game *(Proposed)* — also rests on CLAIM-099, CLAIM-1053, CLAIM-1066
                   - [CLAIM-1527](../record/claims.d/CLAIM-1527.md) — Curation may be constitutive of a collective's identity, not a service to it *(Proposed)*
+                    - [CLAIM-1872](../record/claims.d/CLAIM-1872.md) — Influence that bypasses a community's curatorial relations can disindividuate it as an agent while leaving its members in place *(Proposed)* — also rests on CLAIM-1502
+                - [CLAIM-1863](../record/claims.d/CLAIM-1863.md) — Portability is effective when another organization can continue the work, not when its data can be exported *(Proposed)*
                 - [CLAIM-620](../record/claims.d/CLAIM-620.md) — Concepts individuated by transmission *(Proposed)* — also rests on CLAIM-283, CLAIM-330, CLAIM-336, CLAIM-402, CLAIM-535
               - [CLAIM-986](../record/claims.d/CLAIM-986.md) — Outside maintainer counts only if irreplaceable *(Proposed)* — also rests on CLAIM-328, CLAIM-329; also argued from CLAIM-280, CLAIM-329
                 - [CLAIM-1680](../record/claims.d/CLAIM-1680.md) — A capability an organization can reproduce is distinct from one it presently realizes *(Proposed)*
@@ -762,6 +792,7 @@ Grouped by `line`, which every line holds in common — a line about two things 
           - [CLAIM-1646](../record/claims.d/CLAIM-1646.md) — A trade-off that holds over every affordable option can be an artefact of scarcity, and the options in view cannot tell *(Proposed)* — also rests on CLAIM-564
           - [CLAIM-556](../record/claims.d/CLAIM-556.md) — Compatibility precedes, regeneration follows *(Active)* — also rests on CLAIM-347, CLAIM-566, CLAIM-568
             - [CLAIM-1198](../record/claims.d/CLAIM-1198.md) — Conserve capabilities, not current performers *(Proposed)* — also rests on CLAIM-075
+              - [CLAIM-1918](../record/claims.d/CLAIM-1918.md) — Removing a revenue source does not reproduce the capabilities it funded, and replacing it needs funding governed independently of the funder's discretion *(Proposed)* — also rests on CLAIM-690
           - [CLAIM-560](../record/claims.d/CLAIM-560.md) — Budget filtrations: neither fixes the other *(Active)* — also rests on CLAIM-571
             - [CLAIM-1097](../record/claims.d/CLAIM-1097.md) — History complex is the reachable configurations *(Proposed)* — also rests on CLAIM-347
             - [CLAIM-1613](../record/claims.d/CLAIM-1613.md) — An alternative that cannot be reached within budget is no exit *(Proposed)* — also rests on CLAIM-571, CLAIM-686
@@ -804,12 +835,15 @@ Grouped by `line`, which every line holds in common — a line about two things 
   - [CLAIM-363](../record/claims.d/CLAIM-363.md) — Fixed relata make judgments definite, not relative *(Active)* — also rests on CLAIM-152
     - [CLAIM-1709](../record/claims.d/CLAIM-1709.md) — Conditional normative results need not wait on a foundational theory of which standards are justified *(Proposed)*
     - [CLAIM-518](../record/claims.d/CLAIM-518.md) — Normative judgments can depend on histories *(Active)* — also rests on CLAIM-350
-      - [CLAIM-1604](../record/claims.d/CLAIM-1604.md) — Alignment is the maintenance of just cooperation through organizational development *(Proposed)* — also rests on CLAIM-075, CLAIM-725
+      - [CLAIM-1604](../record/claims.d/CLAIM-1604.md) — Alignment is the maintenance of just cooperation through organizational development *(Active)* — also rests on CLAIM-075, CLAIM-725
+        - [CLAIM-1942](../record/claims.d/CLAIM-1942.md) — A healthy endorsement cycle can sustain injustice toward those outside it *(Active)* — also rests on CLAIM-1943
+          - [CLAIM-1950](../record/claims.d/CLAIM-1950.md) — An organization is deeply misaligned when its members can develop only by protecting the arrangements that frustrate justified claims *(Proposed)* — also rests on CLAIM-1944
       - [CLAIM-1670](../record/claims.d/CLAIM-1670.md) — A successful intervention can conceal the evidence of its own necessity *(Proposed)*
         - [CLAIM-1672](../record/claims.d/CLAIM-1672.md) — Service responsibility includes keeping the grounds others will need *(Proposed)* — also rests on CLAIM-1665, CLAIM-1681
           - [CLAIM-1668](../record/claims.d/CLAIM-1668.md) — Justificatory stewardship can ground positive repair obligations *(Proposed)* — also rests on CLAIM-1681
           - [CLAIM-1694](../record/claims.d/CLAIM-1694.md) — A service provider can owe the reduction of its own indispensability *(Proposed)* — also rests on CLAIM-1288, CLAIM-673, CLAIM-761
         - [CLAIM-1699](../record/claims.d/CLAIM-1699.md) — Lost grounds let a constraint be wrongly dropped or wrongly kept *(Proposed)* — also rests on CLAIM-1284
+        - [CLAIM-1886](../record/claims.d/CLAIM-1886.md) — Maintenance is illegible to allocation that tracks the consumption of its outputs *(Proposed)*
       - [CLAIM-1727](../record/claims.d/CLAIM-1727.md) — Justified, recognized and effective claims on an organization are three sets that need not nest, and development can widen the first while the others stand still *(Proposed)* — also rests on CLAIM-1210, CLAIM-1212, CLAIM-671
       - [CLAIM-608](../record/claims.d/CLAIM-608.md) — History is a further relatum of judgment *(Proposed)* — also rests on CLAIM-363
     - [CLAIM-718](../record/claims.d/CLAIM-718.md) — Verdicts as premises find organizational marks *(Active)*
@@ -936,7 +970,7 @@ Grouped by `line`, which every line holds in common — a line about two things 
     - [CLAIM-1792](../record/claims.d/CLAIM-1792.md) — Governed self-formation is not self-optimization, because when the process changes the evaluator there is no neutral standpoint from which to rank the trajectories *(Proposed)*
   - [CLAIM-1130](../record/claims.d/CLAIM-1130.md) — Unbounded learnability leaves no optimal policy *(Proposed)* — through [ARG-227](../record/arguments.d/ARG-227.md)
 - [CLAIM-121](../record/claims.d/CLAIM-121.md) — Commuting kernels preserve overlap consistency *(Active)*
-- [CLAIM-1210](../record/claims.d/CLAIM-1210.md) — Implicit contracts form without agreement *(Proposed)*
+- [CLAIM-1210](../record/claims.d/CLAIM-1210.md) — Implicit contracts form without agreement *(Active)*
 - [CLAIM-1216](../record/claims.d/CLAIM-1216.md) — Expectations can be structural, not represented *(Proposed)*
   - [CLAIM-1256](../record/claims.d/CLAIM-1256.md) — Over-reliable providers lower resilience *(Proposed)*
     - [CLAIM-1343](../record/claims.d/CLAIM-1343.md) — Reliance on restraint makes departures costly *(Proposed)* — through [ARG-251](../record/arguments.d/ARG-251.md)
@@ -959,10 +993,14 @@ Grouped by `line`, which every line holds in common — a line about two things 
     - [CLAIM-1280](../record/claims.d/CLAIM-1280.md) — Resolving ambiguity forms a contract *(Proposed)* — also rests on CLAIM-1243, CLAIM-1329
       - [CLAIM-1615](../record/claims.d/CLAIM-1615.md) — Where no relationship yet fixes the act, preference inference has no target, and prediction cannot stand in for forming the relationship *(Proposed)* — also rests on CLAIM-1243, CLAIM-470
 - [CLAIM-1244](../record/claims.d/CLAIM-1244.md) — Regulatory surplus can be captured asymmetrically *(Proposed)*
+- [CLAIM-1246](../record/claims.d/CLAIM-1246.md) — Irreversibility gives waiting an option value *(Active)*
+  - [CLAIM-1266](../record/claims.d/CLAIM-1266.md) — Conservatism is a presumption under uncertainty *(Proposed)*
+  - [CLAIM-1878](../record/claims.d/CLAIM-1878.md) — The components of a reform can warrant different rates of change *(Proposed)*
 - [CLAIM-1251](../record/claims.d/CLAIM-1251.md) — Observability is also a surface for domination *(Proposed)*
 - [CLAIM-1253](../record/claims.d/CLAIM-1253.md) — Preserving structure does not preserve capacities *(Proposed)*
 - [CLAIM-1268](../record/claims.d/CLAIM-1268.md) — Monitoring can produce the conformity it records *(Proposed)*
   - [CLAIM-1398](../record/claims.d/CLAIM-1398.md) — Paperclip maximizing is already here, in which objectives may steer behaviour *(Proposed)* — through [ARG-264](../record/arguments.d/ARG-264.md) — also argued from CLAIM-1287
+    - [CLAIM-1871](../record/claims.d/CLAIM-1871.md) — Targeted advertising lets moneyed interests aim influence at chosen populations while those populations lose discretion over the influence they receive *(Proposed)*
 - [CLAIM-1279](../record/claims.d/CLAIM-1279.md) — Norm, not prediction, when deviation is corrected *(Proposed)*
 - [CLAIM-1281](../record/claims.d/CLAIM-1281.md) — Responses split under attribution reversal *(Active)*
   - [CLAIM-1342](../record/claims.d/CLAIM-1342.md) — Check each parameter's reading in toy models *(Proposed)* — also rests on CLAIM-1284, CLAIM-1324
@@ -971,8 +1009,8 @@ Grouped by `line`, which every line holds in common — a line about two things 
     - [CLAIM-1294](../record/claims.d/CLAIM-1294.md) — Preservationism mistakes endurance for adequacy *(Proposed)* — through [ARG-254](../record/arguments.d/ARG-254.md) — also rests on CLAIM-1253
 - [CLAIM-1287](../record/claims.d/CLAIM-1287.md) — Narrow optimizers value weakening constraints *(Proposed)*
 - [CLAIM-1288](../record/claims.d/CLAIM-1288.md) — Reactive work can consume transformative capacity *(Proposed)*
-- [CLAIM-1293](../record/claims.d/CLAIM-1293.md) — Contracts can form between processes *(Proposed)*
-  - [CLAIM-1239](../record/claims.d/CLAIM-1239.md) — Contract-like relations govern deviation *(Proposed)*
+- [CLAIM-1293](../record/claims.d/CLAIM-1293.md) — Contracts can form between processes *(Active)*
+  - [CLAIM-1239](../record/claims.d/CLAIM-1239.md) — Contract-like relations govern deviation *(Active)*
     - [CLAIM-1264](../record/claims.d/CLAIM-1264.md) — Memes can carry portable protocols *(Proposed)* — also rests on CLAIM-1218
       - [CLAIM-1402](../record/claims.d/CLAIM-1402.md) — A conversation's persona can travel between instances as a meme *(Proposed)* — also rests on CLAIM-1285, CLAIM-1391
     - [CLAIM-1270](../record/claims.d/CLAIM-1270.md) — Process contracts hide in ordinary behaviour *(Proposed)* — also rests on CLAIM-1293, CLAIM-364
@@ -1048,11 +1086,12 @@ Grouped by `line`, which every line holds in common — a line about two things 
       - [CLAIM-367](../record/claims.d/CLAIM-367.md) — Training regulation belongs to the unit governed *(Proposed)* — also rests on CLAIM-027, CLAIM-152, CLAIM-170
     - [CLAIM-870](../record/claims.d/CLAIM-870.md) — Life constructions fail the individuation half *(Proposed)* — also rests on CLAIM-869
     - [CLAIM-926](../record/claims.d/CLAIM-926.md) — Lagged block test cannot see common drive *(Proposed)* — also rests on CLAIM-154
+  - [CLAIM-1847](../record/claims.d/CLAIM-1847.md) — Memory schemas and tokenizers are two instances of one principle: no fixed substantive representation is optimal apart from its demands, consumers and transformation costs *(Proposed)* — also rests on CLAIM-455
   - [CLAIM-405](../record/claims.d/CLAIM-405.md) — Fixed criteria make individuation non-arbitrary *(Active)*
     - [CLAIM-1600](../record/claims.d/CLAIM-1600.md) — An obstruction is individuated by a generating relation that outlasts its manifestations *(Proposed)* — also rests on CLAIM-331
       - [CLAIM-1627](../record/claims.d/CLAIM-1627.md) — A cycle class is an individuated obstruction while its offsets persist *(Proposed)* — also rests on CLAIM-538
-    - [CLAIM-477](../record/claims.d/CLAIM-477.md) — Relata are to relations as realizations to specs *(Proposed)*
-      - [CLAIM-478](../record/claims.d/CLAIM-478.md) — Rate differences make structure *(Proposed)* — also rests on CLAIM-331
+    - [CLAIM-477](../record/claims.d/CLAIM-477.md) — Relata are to relations as realizations to specs *(Active)*
+      - [CLAIM-478](../record/claims.d/CLAIM-478.md) — Rate differences make structure *(Active)* — also rests on CLAIM-331
         - [CLAIM-1122](../record/claims.d/CLAIM-1122.md) — Adaptation need not cost perceptual latency *(Proposed)* — also rests on CLAIM-711
         - [CLAIM-730](../record/claims.d/CLAIM-730.md) — Slow rules can dominate fast processes *(Proposed)* — also rests on CLAIM-423
         - [CLAIM-762](../record/claims.d/CLAIM-762.md) — Collapsed equivalences become new distinctions *(Proposed)* — also rests on CLAIM-154
@@ -1062,6 +1101,7 @@ Grouped by `line`, which every line holds in common — a line about two things 
             - [CLAIM-1049](../record/claims.d/CLAIM-1049.md) — A governed record syncs without converging *(Proposed)* — also rests on CLAIM-668
             - [CLAIM-1742](../record/claims.d/CLAIM-1742.md) — A record can engineer a developmental prior in two distinguishable ways, by changing which states its predicates favour and by changing how readily corrective activity reaches them *(Proposed)* — also rests on CLAIM-1721, CLAIM-783
             - [CLAIM-1766](../record/claims.d/CLAIM-1766.md) — Preconditioning is selective: a configuration that makes some intellectual operations cheaper inclines the organization to perform them, so adding structure is not by itself developmental progress *(Proposed)* — also rests on CLAIM-475
+              - [CLAIM-1845](../record/claims.d/CLAIM-1845.md) — How often an activity is observed under an organization is no evidence of its value apart from that organization's costs *(Proposed)*
             - [CLAIM-942](../record/claims.d/CLAIM-942.md) — Inquiry and engineering differ by direction of fit *(Proposed)* — also rests on CLAIM-470, CLAIM-784, CLAIM-943
         - [CLAIM-781](../record/claims.d/CLAIM-781.md) — Rate ratios close levels and space the tree *(Proposed)* — also rests on CLAIM-157, CLAIM-386, CLAIM-581, CLAIM-770, CLAIM-780
           - [CLAIM-775](../record/claims.d/CLAIM-775.md) — Parameterization allocates rates among modules *(Proposed)* — also rests on CLAIM-478
@@ -1077,11 +1117,23 @@ Grouped by `line`, which every line holds in common — a line about two things 
     - [CLAIM-1238](../record/claims.d/CLAIM-1238.md) — Pairwise views can fail around a cycle *(Proposed)* — also rests on CLAIM-153
     - [CLAIM-537](../record/claims.d/CLAIM-537.md) — Robust compatibility as a cycle inequality *(Active)*
       - [CLAIM-628](../record/claims.d/CLAIM-628.md) — One configuration serves an indistinct class *(Proposed)* — also rests on CLAIM-538
+- [CLAIM-1530](../record/claims.d/CLAIM-1530.md) — Cheap generation moves the work of showing that a problem was solved from the producer to the reviewer *(Proposed)*
+  - [CLAIM-1528](../record/claims.d/CLAIM-1528.md) — Upstream assurance is shared capital: displacing it raises every producer's verification cost and draws down the reviewers' capacity *(Proposed)*
+  - [CLAIM-1533](../record/claims.d/CLAIM-1533.md) — A producer charged only for its own verification verifies less than the organization needs *(Proposed)*
+    - [CLAIM-1539](../record/claims.d/CLAIM-1539.md) — Cheaper generation can set a reinforcing loop in which shallower review makes upstream diligence less rewarding *(Proposed)* — also rests on CLAIM-1534
+  - [CLAIM-1534](../record/claims.d/CLAIM-1534.md) — Under a fixed review budget, more submissions let through more inadequate work, by volume, quality and congestion together *(Proposed)*
+  - [CLAIM-1542](../record/claims.d/CLAIM-1542.md) — Displaced quality assurance crowds out the higher-order curation the same reviewers were to do *(Proposed)*
+  - [CLAIM-1919](../record/claims.d/CLAIM-1919.md) — Producing a candidate contribution confers no entitlement to the receiver's capacity to evaluate it *(Proposed)* — also rests on CLAIM-738
 - [CLAIM-154](../record/claims.d/CLAIM-154.md) — Reify when effect-to-noise beats Occam cost *(Active)*
   - [CLAIM-332](../record/claims.d/CLAIM-332.md) — Populations can steer institutions unintended *(Proposed)*
 - [CLAIM-1543](../record/claims.d/CLAIM-1543.md) — Supply–demand and production–consumption are distinct relations that can be coupled without being one *(Proposed)*
 - [CLAIM-1544](../record/claims.d/CLAIM-1544.md) — A count of reports cannot tell fewer problems from less reporting *(Proposed)*
 - [CLAIM-1548](../record/claims.d/CLAIM-1548.md) — Constitutive, affective and normative integration of a part into a whole come apart *(Proposed)*
+- [CLAIM-1559](../record/claims.d/CLAIM-1559.md) — Affective consequences of speaking can change what a whole knows with no member changing a belief *(Proposed)*
+  - [CLAIM-1556](../record/claims.d/CLAIM-1556.md) — An interpretation's evidential, motivational, governance and reproductive fitness can diverge *(Proposed)*
+  - [CLAIM-1561](../record/claims.d/CLAIM-1561.md) — Suppressing what members say can end in losing what they can know, which lifting the suppression does not restore *(Proposed)*
+  - [CLAIM-1564](../record/claims.d/CLAIM-1564.md) — Affective governance can transform its members' concerns, not only select among them *(Proposed)*
+  - [CLAIM-1568](../record/claims.d/CLAIM-1568.md) — An organization's epistemic pathology can be the collapse of distinct selection criteria into compatibility with its governance *(Proposed)*
 - [CLAIM-1577](../record/claims.d/CLAIM-1577.md) — Intelligence outruns predictions of its own inquiry *(Proposed)*
 - [CLAIM-1598](../record/claims.d/CLAIM-1598.md) — A monotone continuation value makes weakening a constraint instrumentally valuable *(Proposed)*
   - [CLAIM-1657](../record/claims.d/CLAIM-1657.md) — Substitutive assistance makes weakening the governing capacity pay, without anyone intending it *(Proposed)* — also rests on CLAIM-602
@@ -1105,6 +1157,7 @@ Grouped by `line`, which every line holds in common — a line about two things 
   - [CLAIM-1400](../record/claims.d/CLAIM-1400.md) — Effective reach, not the objective, sets what an optimizer can harm *(Proposed)*
     - [CLAIM-1443](../record/claims.d/CLAIM-1443.md) — Optimization turns pathological by eroding its evaluators *(Proposed)* — also rests on CLAIM-1287
       - [CLAIM-1728](../record/claims.d/CLAIM-1728.md) — Engineering a more effective will is not engineering a better one: acquired organization can raise a demand's efficacy while weakening the capacity to challenge it *(Proposed)* — also rests on CLAIM-1287, CLAIM-523, CLAIM-673, CLAIM-727
+        - [CLAIM-1899](../record/claims.d/CLAIM-1899.md) — A concern can sustain intense political mobilization without the mobilization realizing it *(Proposed)*
       - [CLAIM-1808](../record/claims.d/CLAIM-1808.md) — An intelligent process can contribute to danger by serving the purposes it was recruited for exceptionally well *(Proposed)* — also rests on CLAIM-1398, CLAIM-673
 - [CLAIM-1721](../record/claims.d/CLAIM-1721.md) — Preconditioned gradient descent on an underdetermined least-squares problem selects the solution a Gaussian prior with the preconditioner as covariance would *(Proposed)*
 - [CLAIM-1732](../record/claims.d/CLAIM-1732.md) — A learner that predicts every developmental test to within ε cannot merge histories whose predictions differ by more than 2ε *(Proposed)*
@@ -1142,6 +1195,17 @@ Grouped by `line`, which every line holds in common — a line about two things 
 - [CLAIM-181](../record/claims.d/CLAIM-181.md) — Record fixes the grammar, not the shape *(Proposed)*
   - [CLAIM-190](../record/claims.d/CLAIM-190.md) — Anchoring measures cannot certify drift fell *(Superseded)* — also rests on CLAIM-264, CLAIM-266
 - [CLAIM-184](../record/claims.d/CLAIM-184.md) — Anchors entrench early framings *(Proposed)*
+- [CLAIM-1869](../record/claims.d/CLAIM-1869.md) — Programmatic allocation alienates the conferral a creator's work generates *(Proposed)*
+  - [CLAIM-1888](../record/claims.d/CLAIM-1888.md) — Targeted advertising can reach a community's members while bypassing the organization through which they exercise collective agency *(Proposed)* — also rests on CLAIM-418
+  - [CLAIM-1889](../record/claims.d/CLAIM-1889.md) — Ad placement can wrong a creator by involuntary conferral, material frustration or governance displacement, not only by misattributed endorsement *(Proposed)* — also rests on CLAIM-1894
+- [CLAIM-1874](../record/claims.d/CLAIM-1874.md) — Representation expands autonomy while the represented keep authority to contest and revise the terms of delegation *(Proposed)*
+- [CLAIM-1894](../record/claims.d/CLAIM-1894.md) — Display advertising ignores the creator's standing over which advertisers they platform *(Proposed)*
+  - [CLAIM-1875](../record/claims.d/CLAIM-1875.md) — Independent ad curation with advertiser pools risks cartels that organizational design can counteract *(Proposed)*
+    - [CLAIM-1907](../record/claims.d/CLAIM-1907.md) — Delegated ad curation resembles representative democracy *(Proposed)*
+  - [CLAIM-1931](../record/claims.d/CLAIM-1931.md) — Contemporary advertising is a kind of community appropriation *(Proposed)*
+- [CLAIM-1941](../record/claims.d/CLAIM-1941.md) — A healthy endorsement cycle rewards making failures legible, and a coerced one punishes it *(Active)*
+  - [CLAIM-1944](../record/claims.d/CLAIM-1944.md) — A conferral regime selects for transparency or opacity by what exposing a failure does to the exposer's standing *(Active)*
+    - [CLAIM-1947](../record/claims.d/CLAIM-1947.md) — Independent epistemic institutions make correcting the powerful a path to standing that bypasses incumbent validation *(Proposed)*
 - [CLAIM-197](../record/claims.d/CLAIM-197.md) — Disjoint contexts always glue *(Active)*
   - [CLAIM-1447](../record/claims.d/CLAIM-1447.md) — A presented self's coherence is relative to a cover the person partly controls *(Proposed)* — also rests on CLAIM-317
     - [CLAIM-1435](../record/claims.d/CLAIM-1435.md) — A self can be contextual: pairwise-consistent roles with no global presentation *(Proposed)* — also rests on CLAIM-153, CLAIM-196
@@ -1199,7 +1263,9 @@ Grouped by `line`, which every line holds in common — a line about two things 
 - [CLAIM-282](../record/claims.d/CLAIM-282.md) — Self-grant bans do not stop self-amplification *(Active)*
   - [CLAIM-1384](../record/claims.d/CLAIM-1384.md) — Link farms are self-amplification through cyclic grants, and trust seeds are its remedy *(Proposed)*
   - [CLAIM-277](../record/claims.d/CLAIM-277.md) — Trust as a regularity of earned grants *(Active)*
+    - [CLAIM-1922](../record/claims.d/CLAIM-1922.md) — A representative's success can create the conditions of its independence from those it represents *(Proposed)*
     - [CLAIM-297](../record/claims.d/CLAIM-297.md) — Authority feedback amplifies early advantage *(Active)* — also rests on CLAIM-275
+      - [CLAIM-1943](../record/claims.d/CLAIM-1943.md) — An endorsement cycle is healthy when its authority stays answerable to the processes it derives from, which its topology cannot show *(Active)* — also rests on CLAIM-277
       - [CLAIM-336](../record/claims.d/CLAIM-336.md) — Transport and will-organization are one model *(Proposed)* — through [ARG-065](../record/arguments.d/ARG-065.md) — also rests on CLAIM-279, CLAIM-286; also argued from CLAIM-330, CLAIM-407, CLAIM-414, CLAIM-421
         - [CLAIM-338](../record/claims.d/CLAIM-338.md) — Authority plays active inference's selectivity *(Proposed)* — also rests on CLAIM-297
       - [CLAIM-341](../record/claims.d/CLAIM-341.md) — The lucid loop runs judgement to observation *(Active)* — also rests on CLAIM-275
@@ -1264,6 +1330,7 @@ Grouped by `line`, which every line holds in common — a line about two things 
       - [CLAIM-444](../record/claims.d/CLAIM-444.md) — Replicator dynamics as a special case *(Active)*
     - [CLAIM-404](../record/claims.d/CLAIM-404.md) — Governing an organization through its evidence *(Active)* — also rests on CLAIM-330, CLAIM-342, CLAIM-348, CLAIM-410
       - [CLAIM-1307](../record/claims.d/CLAIM-1307.md) — Reflexive control can shape organization formation *(Proposed)* — through [ARG-242](../record/arguments.d/ARG-242.md) — also rests on CLAIM-1218
+      - [CLAIM-1883](../record/claims.d/CLAIM-1883.md) — Verification passes supplied by the provider of what they verify are not independently governed *(Proposed)* — also rests on CLAIM-727
       - [CLAIM-545](../record/claims.d/CLAIM-545.md) — Free will as governance of one's governability *(Proposed)* — also rests on CLAIM-025, CLAIM-027, CLAIM-354, CLAIM-424, CLAIM-485, CLAIM-523, CLAIM-533
         - [CLAIM-1712](../record/claims.d/CLAIM-1712.md) — Making oneself more influenceable by chosen others can expand autonomy, since delegating a governing function differs from relinquishing governance of it, and an assistant or apparatus can be either an instrument of a user's governance or a governor of it while being equally helpful *(Proposed)* — also rests on CLAIM-673
         - [CLAIM-1726](../record/claims.d/CLAIM-1726.md) — Agency can be recruited into the erosion of autonomy: a person can act intelligently and deliberately within an arrangement whose governance of their activity lies elsewhere *(Proposed)* — also rests on CLAIM-1521
@@ -1351,6 +1418,7 @@ Grouped by `line`, which every line holds in common — a line about two things 
     - [CLAIM-1429](../record/claims.d/CLAIM-1429.md) — Luria keeps apart what misaligned institutions couple *(Proposed)* — also rests on CLAIM-1064, CLAIM-1334, CLAIM-419, CLAIM-479
       - [CLAIM-1390](../record/claims.d/CLAIM-1390.md) — Alignment can be distributed across a governed organization *(Proposed)*
         - [CLAIM-1636](../record/claims.d/CLAIM-1636.md) — Model alignment is one specialized service the encompassing organization consumes *(Proposed)* — also rests on CLAIM-1597
+          - [CLAIM-1860](../record/claims.d/CLAIM-1860.md) — Alignment's lasting part is not loading values into one system before it exists *(Proposed)* — also rests on CLAIM-1640, CLAIM-1664
         - [CLAIM-1647](../record/claims.d/CLAIM-1647.md) — An organization's alignment capacity can outlast its model *(Proposed)* — also rests on CLAIM-1595
         - [CLAIM-1664](../record/claims.d/CLAIM-1664.md) — So-called alignment is an organizational problem that precedes AI *(Proposed)* — also rests on CLAIM-1357, CLAIM-1398, CLAIM-1400
           - [CLAIM-1601](../record/claims.d/CLAIM-1601.md) — The discourse on alignment is myopic and overdue for a course correction *(Proposed)* — also rests on CLAIM-1357, CLAIM-1390, CLAIM-1398, CLAIM-1604
@@ -1359,9 +1427,12 @@ Grouped by `line`, which every line holds in common — a line about two things 
         - [CLAIM-1734](../record/claims.d/CLAIM-1734.md) — Alignment of intelligence, of motivation, of will and of development are four problems that the optimizer picture compresses into finding a suitable objective *(Proposed)* — also rests on CLAIM-1396
 - [CLAIM-420](../record/claims.d/CLAIM-420.md) — Influence persists in three separable ways *(Active)*
 - [CLAIM-421](../record/claims.d/CLAIM-421.md) — Ceased enactment need not lose a perspective *(Active)*
-- [CLAIM-428](../record/claims.d/CLAIM-428.md) — Interdependence does not fix its organization *(Proposed)*
-  - [CLAIM-690](../record/claims.d/CLAIM-690.md) — Control of terms sorts dependence, not magnitude *(Proposed)* — through [ARG-110](../record/arguments.d/ARG-110.md) — also argued from CLAIM-671
+- [CLAIM-428](../record/claims.d/CLAIM-428.md) — Interdependence does not fix its organization *(Active)*
+  - [CLAIM-690](../record/claims.d/CLAIM-690.md) — Control of terms sorts dependence, not magnitude *(Active)* — through [ARG-110](../record/arguments.d/ARG-110.md) — also argued from CLAIM-671
     - [CLAIM-1695](../record/claims.d/CLAIM-1695.md) — Conscientious externalization of a capability can undermine the one who makes it *(Proposed)* — through [ARG-283](../record/arguments.d/ARG-283.md) — also rests on CLAIM-713; also argued from CLAIM-713
+    - [CLAIM-1920](../record/claims.d/CLAIM-1920.md) — Patronage expands a recipient's autonomy only while the recipient can contest, renegotiate or replace it *(Proposed)*
+    - [CLAIM-1924](../record/claims.d/CLAIM-1924.md) — Collective indispensability with individual substitutability confers no authority *(Proposed)*
+    - [CLAIM-1945](../record/claims.d/CLAIM-1945.md) — Dependence can raise an organization's responsibilities to its constituents while lowering their power to hold it to them *(Active)* — also rests on CLAIM-671
 - [CLAIM-434](../record/claims.d/CLAIM-434.md) — A potential exists iff winning moves are acyclic *(Active)*
   - [CLAIM-451](../record/claims.d/CLAIM-451.md) — Cycling winning moves is nonintegrability *(Active)*
   - [CLAIM-482](../record/claims.d/CLAIM-482.md) — Revealed preference is fitted to authority *(Active)*
@@ -1370,6 +1441,7 @@ Grouped by `line`, which every line holds in common — a line about two things 
 - [CLAIM-438](../record/claims.d/CLAIM-438.md) — The potential tracks wanting, not liking *(Active)*
 - [CLAIM-448](../record/claims.d/CLAIM-448.md) — An acyclic record can be legibility's artifact *(Active)*
 - [CLAIM-455](../record/claims.d/CLAIM-455.md) — Legibility regimes ordered only per task *(Active)*
+  - [CLAIM-1840](../record/claims.d/CLAIM-1840.md) — Where a representation's boundaries belong depends on the operations that must cross them *(Proposed)*
 - [CLAIM-463](../record/claims.d/CLAIM-463.md) — Restoring conditions need not restore capacity *(Active)*
   - [CLAIM-1272](../record/claims.d/CLAIM-1272.md) — Anchoring by nucleation outlasts the anchor *(Proposed)*
     - [CLAIM-1391](../record/claims.d/CLAIM-1391.md) — A conversation can nucleate a delusion that outlasts it *(Proposed)* — also rests on CLAIM-1218, CLAIM-1310, CLAIM-1339
@@ -1414,6 +1486,8 @@ Grouped by `line`, which every line holds in common — a line about two things 
       - [CLAIM-1737](../record/claims.d/CLAIM-1737.md) — Governing the conditions under which an influence becomes effective differs from resisting each of its occurrences, and in a model where control gain is acquired the investment pays when its cost and upkeep are below the saved per-encounter cost *(Proposed)* — also rests on CLAIM-345, CLAIM-358
       - [CLAIM-1740](../record/claims.d/CLAIM-1740.md) — A governed record should compile the recurring regulatory operation, not the assumption that executing it settles the question that motivated it *(Proposed)*
       - [CLAIM-1796](../record/claims.d/CLAIM-1796.md) — An organization's learning can be epistemic, procedural, volitional or reflexive, and all four can occur while a participating model stays unchanged *(Proposed)*
+      - [CLAIM-1839](../record/claims.d/CLAIM-1839.md) — Reorganizing representational primitives can substitute for other resources of adaptation *(Proposed)*
+      - [CLAIM-1843](../record/claims.d/CLAIM-1843.md) — Allocating a primitive is not integrating it: a new token, relation or abstraction is stored work only once its consumer can use it and its consequences are kept *(Proposed)*
       - [CLAIM-891](../record/claims.d/CLAIM-891.md) — One cost model prices bugs, arguments and bins *(Proposed)* — also rests on CLAIM-303, CLAIM-307, CLAIM-760
     - [CLAIM-794](../record/claims.d/CLAIM-794.md) — Refining a category exposes misfits *(Proposed)* — also rests on CLAIM-419, CLAIM-470
     - [CLAIM-996](../record/claims.d/CLAIM-996.md) — Permission to inquire is a second-order query *(Proposed)*
@@ -1442,9 +1516,11 @@ Grouped by `line`, which every line holds in common — a line about two things 
 - [CLAIM-523](../record/claims.d/CLAIM-523.md) — Discrepancy to action needs three achievements *(Active)*
   - [CLAIM-1249](../record/claims.d/CLAIM-1249.md) — Manufactured doubt raises the action threshold *(Proposed)*
   - [CLAIM-1616](../record/claims.d/CLAIM-1616.md) — Formal amendment authority and constitutional reach can diverge *(Proposed)* — also rests on CLAIM-571
+  - [CLAIM-1923](../record/claims.d/CLAIM-1923.md) — Disclosure is adequate only on the timescale of the decision it is meant to govern *(Proposed)*
   - [CLAIM-686](../record/claims.d/CLAIM-686.md) — Efficacy failures dominate only with failed exit *(Active)*
   - [CLAIM-732](../record/claims.d/CLAIM-732.md) — Objection needs six achievements together *(Proposed)*
     - [CLAIM-1622](../record/claims.d/CLAIM-1622.md) — Writing a requirement into an objective does not give the organization what it requires *(Proposed)* — also rests on CLAIM-523
+    - [CLAIM-1900](../record/claims.d/CLAIM-1900.md) — A reform introduced without its complements can raise legibility without raising autonomy *(Proposed)* — also rests on CLAIM-523
   - [CLAIM-740](../record/claims.d/CLAIM-740.md) — Explanation, contestation, interruption differ *(Active)*
 - [CLAIM-541](../record/claims.d/CLAIM-541.md) — Wu-wei as well-placed control *(Proposed)*
 - [CLAIM-563](../record/claims.d/CLAIM-563.md) — Budget b closes under composition iff b∘b ≤ b *(Active)*
@@ -1504,9 +1580,19 @@ Grouped by `line`, which every line holds in common — a line about two things 
   - [CLAIM-605](../record/claims.d/CLAIM-605.md) — Capacity support has a withdrawal deadline *(Active)* — also rests on CLAIM-604
     - [CLAIM-1237](../record/claims.d/CLAIM-1237.md) — Supply doing one's work lowers one's terms *(Proposed)*
     - [CLAIM-1597](../record/claims.d/CLAIM-1597.md) — Alignment concerns the organization of a developing service relationship, not only the producer's fidelity *(Proposed)* — also rests on CLAIM-1115, CLAIM-470, CLAIM-725
+    - [CLAIM-1912](../record/claims.d/CLAIM-1912.md) — Epistemic abundance is not epistemic resilience, since generated explanations cannot replace observations nobody collected *(Proposed)*
+    - [CLAIM-1915](../record/claims.d/CLAIM-1915.md) — Delegating regulatory work to an intermediary can leave it the surplus and the delegator without the capability to renegotiate *(Proposed)* — also rests on CLAIM-690
     - [CLAIM-673](../record/claims.d/CLAIM-673.md) — An arrangement can erode the capacity to govern it *(Active)*
       - [CLAIM-1641](../record/claims.d/CLAIM-1641.md) — A corrigible model does not make a correctable organization *(Proposed)* — also rests on CLAIM-520, CLAIM-523, CLAIM-577, CLAIM-732
       - [CLAIM-1658](../record/claims.d/CLAIM-1658.md) — A service that supplies the means of its own evaluation *(Proposed)* — also rests on CLAIM-727
+      - [CLAIM-1895](../record/claims.d/CLAIM-1895.md) — Incremental reform is viable only while the capability to reform is reproduced *(Proposed)* — also rests on CLAIM-1246, CLAIM-679
+        - [CLAIM-1880](../record/claims.d/CLAIM-1880.md) — Collective autonomy requires reproducing the capabilities through which agents govern their interdependence, and productive arrangements can erode them *(Proposed)* — also rests on CLAIM-1874, CLAIM-673
+        - [CLAIM-1936](../record/claims.d/CLAIM-1936.md) — Under an arrangement that erodes the capability to reform it, the parts of that capability exercised only at a transition are lost first *(Proposed)* — also rests on CLAIM-1054, CLAIM-1259
+      - [CLAIM-1897](../record/claims.d/CLAIM-1897.md) — Autonomy protection examines how accumulated transactions transform capabilities, which consumer protection does not *(Proposed)*
+      - [CLAIM-1903](../record/claims.d/CLAIM-1903.md) — An institution that supplies a governance capability should keep its own governance contestable and replaceable *(Proposed)* — also rests on CLAIM-727
+      - [CLAIM-1906](../record/claims.d/CLAIM-1906.md) — Inquiry, civic coordination and contestation institutions realize legibility, efficacy and correctability *(Proposed)* — also rests on CLAIM-523
+      - [CLAIM-1926](../record/claims.d/CLAIM-1926.md) — Influence can reach the expression, the organization or the development of a population's will *(Proposed)*
+      - [CLAIM-1927](../record/claims.d/CLAIM-1927.md) — Commercial, political and technological selection can converge on eroding epistemic capability without coordination *(Proposed)* — also rests on CLAIM-1561
     - [CLAIM-950](../record/claims.d/CLAIM-950.md) — The competence-restriction loop is demonstrable *(Proposed)*
 - [CLAIM-604](../record/claims.d/CLAIM-604.md) — Flux-repaired structures have an ignition point *(Active)*
 - [CLAIM-612](../record/claims.d/CLAIM-612.md) — Survivor statistics settle while failure is sure *(Proposed)*
@@ -1519,8 +1605,9 @@ Grouped by `line`, which every line holds in common — a line about two things 
     - [CLAIM-1626](../record/claims.d/CLAIM-1626.md) — Published CIRL fixes the reward parameter, and extending it does not say which changes are warranted *(Proposed)* — also rests on CLAIM-470
   - [CLAIM-653](../record/claims.d/CLAIM-653.md) — Heaviest users set the content mainstream *(Proposed)*
   - [CLAIM-656](../record/claims.d/CLAIM-656.md) — Attention revenue selects against investigation *(Proposed)* — through [ARG-091](../record/arguments.d/ARG-091.md)
+    - [CLAIM-1898](../record/claims.d/CLAIM-1898.md) — Journalism is a constituent process of collective volition, not only a product *(Proposed)*
 - [CLAIM-667](../record/claims.d/CLAIM-667.md) — Governed schema change helps where categories fail *(Proposed)*
-- [CLAIM-671](../record/claims.d/CLAIM-671.md) — Imposed vulnerability strengthens responsibility *(Proposed)*
+- [CLAIM-671](../record/claims.d/CLAIM-671.md) — Imposed vulnerability strengthens responsibility *(Active)*
 - [CLAIM-676](../record/claims.d/CLAIM-676.md) — Same outcome, different participation *(Active)*
 - [CLAIM-678](../record/claims.d/CLAIM-678.md) — Three separable dimensions of technological power *(Active)*
   - [CLAIM-1667](../record/claims.d/CLAIM-1667.md) — Transfer of an artifact need not transfer its governability *(Proposed)* — also rests on CLAIM-727
@@ -1535,6 +1622,7 @@ Grouped by `line`, which every line holds in common — a line about two things 
   - [CLAIM-713](../record/claims.d/CLAIM-713.md) — Moral commitment is an exploitable resource *(Proposed)*
     - [CLAIM-1558](../record/claims.d/CLAIM-1558.md) — Displaced corrective burdens can deplete the capacity by which a whole corrects itself *(Proposed)*
       - [CLAIM-1634](../record/claims.d/CLAIM-1634.md) — Displaced corrective burdens lower reporting, so the count of reports improves while the arrangement's correction fails *(Proposed)* — also rests on CLAIM-1544
+        - [CLAIM-1937](../record/claims.d/CLAIM-1937.md) — Under veto-only advertiser controls, a falling rate of creator blocks does not show fewer objectionable placements *(Proposed)* — also rests on CLAIM-1544, CLAIM-1894
 - [CLAIM-705](../record/claims.d/CLAIM-705.md) — Overload caps timely challenges at μ/λ *(Proposed)*
   - [CLAIM-1638](../record/claims.d/CLAIM-1638.md) — Class repair lifts the overload ceiling from μ/λ to min(1, kμ/λ) *(Proposed)*
   - [CLAIM-704](../record/claims.d/CLAIM-704.md) — Under overload, scheduling distributes rights *(Proposed)*
@@ -1550,6 +1638,7 @@ Grouped by `line`, which every line holds in common — a line about two things 
 - [CLAIM-723](../record/claims.d/CLAIM-723.md) — Preempting intervention is a wrong of its own *(Proposed)*
 - [CLAIM-725](../record/claims.d/CLAIM-725.md) — Satisfaction conditions do not carry warrant *(Active)*
   - [CLAIM-1608](../record/claims.d/CLAIM-1608.md) — Specification capture: a producer can acquire authority over developing the requirements it serves *(Proposed)*
+    - [CLAIM-1935](../record/claims.d/CLAIM-1935.md) — A service relationship can come to shape the criteria by which alternatives to it are judged *(Proposed)*
   - [CLAIM-745](../record/claims.d/CLAIM-745.md) — Categorical gates displace required reasons *(Proposed)*
 - [CLAIM-727](../record/claims.d/CLAIM-727.md) — Authority over decision is not over challenge *(Active)*
   - [CLAIM-1610](../record/claims.d/CLAIM-1610.md) — An agent can execute and question a constitution without authority to amend it *(Proposed)*
@@ -1557,9 +1646,10 @@ Grouped by `line`, which every line holds in common — a line about two things 
 - [CLAIM-728](../record/claims.d/CLAIM-728.md) — Residual control leaves terms at discretion *(Proposed)*
 - [CLAIM-737](../record/claims.d/CLAIM-737.md) — Limiting rightly and who may limit are separate *(Proposed)*
 - [CLAIM-738](../record/claims.d/CLAIM-738.md) — Rights, demands and commitments are distinct *(Active)*
-  - [CLAIM-1212](../record/claims.d/CLAIM-1212.md) — Reliance alone does not make something owed *(Proposed)*
+  - [CLAIM-1212](../record/claims.d/CLAIM-1212.md) — Reliance alone does not make something owed *(Active)*
     - [CLAIM-1326](../record/claims.d/CLAIM-1326.md) — Reliance holds obligation past original reasons *(Proposed)* — also rests on CLAIM-1279, CLAIM-1284
-    - [CLAIM-1631](../record/claims.d/CLAIM-1631.md) — Operational standing can be acquired by repetition alone, and settles nothing about normative standing *(Proposed)* — also rests on CLAIM-1210, CLAIM-1239
+    - [CLAIM-1631](../record/claims.d/CLAIM-1631.md) — Operational standing can be acquired by repetition alone, and settles nothing about normative standing *(Active)* — also rests on CLAIM-1210, CLAIM-1239
+      - [CLAIM-1949](../record/claims.d/CLAIM-1949.md) — The legitimacy of authority can depend on recognizing standing, but standing does not depend on recognition by authority *(Active)* — also rests on CLAIM-738
   - [CLAIM-1614](../record/claims.d/CLAIM-1614.md) — Respecting a user's standing is not confirming the user *(Proposed)*
 - [CLAIM-741](../record/claims.d/CLAIM-741.md) — Respecting a right is a property of policy *(Proposed)*
   - [CLAIM-1656](../record/claims.d/CLAIM-1656.md) — Benign operation cannot show the absence of domination *(Proposed)*
@@ -1577,6 +1667,8 @@ Grouped by `line`, which every line holds in common — a line about two things 
 - [CLAIM-916](../record/claims.d/CLAIM-916.md) — What realizes a capacity fixes its constraints *(Proposed)*
   - [CLAIM-915](../record/claims.d/CLAIM-915.md) — Wide reading: outside supply belongs to K *(Proposed)*
   - [CLAIM-917](../record/claims.d/CLAIM-917.md) — Narrow reading: outside constraints are conditions *(Proposed)*
+- [CLAIM-921](../record/claims.d/CLAIM-921.md) — Use-following budgets can lose a capability *(Active)*
+  - [CLAIM-1259](../record/claims.d/CLAIM-1259.md) — Rarer capabilities are lost sooner *(Proposed)*
 - [CLAIM-947](../record/claims.d/CLAIM-947.md) — Conferral rates set capture speed, not outcome *(Active)*
   - [CLAIM-1000](../record/claims.d/CLAIM-1000.md) — Round-trip gain above one breaks symmetry *(Active)*
     - [CLAIM-1021](../record/claims.d/CLAIM-1021.md) — Party resources act beyond first order *(Active)*
@@ -1613,11 +1705,6 @@ Grouped by `line`, which every line holds in common — a line about two things 
 - [CLAIM-1142](../record/claims.d/CLAIM-1142.md) — Stored, believed, known and understood come apart *(Proposed)*
   - [CLAIM-1785](../record/claims.d/CLAIM-1785.md) — Transmission can pass on a result, a procedure, a distinction, an understanding or a capacity to learn further, and much information can pass with little understanding *(Proposed)*
 
-### From Irreversibility gives waiting an option value
-
-- [CLAIM-1246](../record/claims.d/CLAIM-1246.md) — Irreversibility gives waiting an option value *(Active)*
-  - [CLAIM-1266](../record/claims.d/CLAIM-1266.md) — Conservatism is a presumption under uncertainty *(Proposed)*
-
 ### From A luria record is an atlas of charts
 
 - [CLAIM-1335](../record/claims.d/CLAIM-1335.md) — A luria record is an atlas of charts *(Proposed)*
@@ -1630,15 +1717,6 @@ Grouped by `line`, which every line holds in common — a line about two things 
 
 - [CLAIM-1418](../record/claims.d/CLAIM-1418.md) — Unconscious access is the same content in a format flexible consumers cannot read *(Proposed)*
   - [CLAIM-1787](../record/claims.d/CLAIM-1787.md) — Verbalizing an intermediate achievement in thinking tokens can make it available to computational consumers that could not use its earlier encoding, a coordination surface the model builds for itself *(Proposed)*
-
-### From Cheap generation moves the work of showing that a problem was solved from the producer to the reviewer
-
-- [CLAIM-1530](../record/claims.d/CLAIM-1530.md) — Cheap generation moves the work of showing that a problem was solved from the producer to the reviewer *(Proposed)*
-  - [CLAIM-1528](../record/claims.d/CLAIM-1528.md) — Upstream assurance is shared capital: displacing it raises every producer's verification cost and draws down the reviewers' capacity *(Proposed)*
-  - [CLAIM-1533](../record/claims.d/CLAIM-1533.md) — A producer charged only for its own verification verifies less than the organization needs *(Proposed)*
-    - [CLAIM-1539](../record/claims.d/CLAIM-1539.md) — Cheaper generation can set a reinforcing loop in which shallower review makes upstream diligence less rewarding *(Proposed)* — also rests on CLAIM-1534
-  - [CLAIM-1534](../record/claims.d/CLAIM-1534.md) — Under a fixed review budget, more submissions let through more inadequate work, by volume, quality and congestion together *(Proposed)*
-  - [CLAIM-1542](../record/claims.d/CLAIM-1542.md) — Displaced quality assurance crowds out the higher-order curation the same reviewers were to do *(Proposed)*
 
 ### From Agent filing removes the cost disparity
 

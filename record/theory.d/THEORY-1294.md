@@ -30,7 +30,7 @@ source:
 - LIT-1939
 - LIT-1934
 bears_on:
-- QUESTION-tmp3wwvo
+- QUESTION-598
 summary: >-
   Baumgartner & Casini (2017), [LIT-1939](../literature.d/LIT-1939.md), §§4–5, their No De-Coupling
   account, developing the fat-handedness criterion of Baumgartner &

@@ -16,9 +16,9 @@ None yet. A work's summary is an EXEC that carries `works: [self-without-a-sover
 
 ## Members
 
-| scheme | in force | Proposed | retired | other | total |
-|---|---|---|---|---|---|
-| CLAIM | 2 | 7 | 0 | 0 | 9 |
+| scheme | in force | Proposed | other | total |
+|---|---|---|---|---|
+| CLAIM | 2 | 7 | 0 | 9 |
 
 ## Open questions
 
@@ -35,7 +35,7 @@ Most relied on first; the roots are usually at the top. A work has no questions 
 Members on which three or more entries rest, counted through the chain as
 luria's pending report counts.
 
-- [CLAIM-418](../../record/claims.d/CLAIM-418.md) — A perspective does not make an agent *(Active)*: 11 rest on it, interpretive
+- [CLAIM-418](../../record/claims.d/CLAIM-418.md) — A perspective does not make an agent *(Active)*: 12 rest on it, interpretive
 
 Promotion candidates (Proposed, 5 or more rest on it): none.
 
@@ -76,7 +76,7 @@ lines.
 
 ### CLAIM
 
-- [CLAIM-418](../../record/claims.d/CLAIM-418.md), Active (interpretive, thesis), 11 rest on it: A perspective does not make an agent [complements [CLAIM-417](../../record/claims.d/CLAIM-417.md)]
+- [CLAIM-418](../../record/claims.d/CLAIM-418.md), Active (interpretive, thesis), 12 rest on it: A perspective does not make an agent [complements [CLAIM-417](../../record/claims.d/CLAIM-417.md)]
 - [CLAIM-1128](../../record/claims.d/CLAIM-1128.md), Active (interpretive, thesis), 0 rest on it: Members are separable sites of intervention [rests_on [CLAIM-418](../../record/claims.d/CLAIM-418.md); complements [CLAIM-1039](../../record/claims.d/CLAIM-1039.md)]
 - [CLAIM-417](../../record/claims.d/CLAIM-417.md), Proposed (interpretive, thesis), 1 rest on it: Organizational perspectives explain the self [complements [CLAIM-1019](../../record/claims.d/CLAIM-1019.md), [CLAIM-355](../../record/claims.d/CLAIM-355.md), [CLAIM-418](../../record/claims.d/CLAIM-418.md)]
 - [CLAIM-355](../../record/claims.d/CLAIM-355.md), Proposed (interpretive, thesis), 0 rest on it: The single owner of a response is constructed [grounds [THEORY-064](../../record/theory.d/THEORY-064.md), [THEORY-125](../../record/theory.d/THEORY-125.md), [THEORY-691](../../record/theory.d/THEORY-691.md); complements [CLAIM-1019](../../record/claims.d/CLAIM-1019.md), [CLAIM-417](../../record/claims.d/CLAIM-417.md)]
@@ -85,4 +85,14 @@ lines.
 - [CLAIM-1019](../../record/claims.d/CLAIM-1019.md), Proposed (interpretive, thesis), 0 rest on it: Self-like unity needs no singular perspective [rests_on [CLAIM-418](../../record/claims.d/CLAIM-418.md); complements [CLAIM-355](../../record/claims.d/CLAIM-355.md), [CLAIM-417](../../record/claims.d/CLAIM-417.md)]
 - [CLAIM-1039](../../record/claims.d/CLAIM-1039.md), Proposed (demonstrated, counter), 0 rest on it: Members separable, perspectives not [rests_on [CLAIM-418](../../record/claims.d/CLAIM-418.md); complements [CLAIM-1128](../../record/claims.d/CLAIM-1128.md); objects_to [CLAIM-1133](../../record/claims.d/CLAIM-1133.md)]
 - [CLAIM-1133](../../record/claims.d/CLAIM-1133.md), Proposed (interpretive, thesis), 0 rest on it: A team: pseudo-self with separable perspectives
+
+## Retired, bearing on members
+
+A work's members leave out retired entries. These are the retired entries
+that still argue about a member, by a relation that tolerates retirement
+(`concludes`, `objects_to`, `undercuts`, `counterexample_to`): a Rejected
+argument for a member, a Superseded objection to one. They are listed
+whether or not they carry the work.
+
+- [ARG-047](../../record/arguments.d/ARG-047.md), Rejected, concludes [CLAIM-418](../../record/claims.d/CLAIM-418.md): Bencherki et al. → perspective makes no agent
 

@@ -95,7 +95,7 @@ development infrastructure", and likewise "reproducing the artifacts does
 not reproduce the community that formed around them." Its table maps
 "Maintainer relationships" to "Cultivated trust and recognition" and
 "Viable fork" to "Reconstituted community on another platform". The
-owner's community appropriation ([CLAIM-tmpwqcx4](CLAIM-tmpwqcx4.md), U29) builds on it. The
+owner's community appropriation ([CLAIM-1931](CLAIM-1931.md), U29) builds on it. The
 creator analogue is A's and untested here: whether recognition follows a
 migrating creator as it follows maintainers is the observation
-[DISTINCTION-tmpd1gdq](../distinctions.d/DISTINCTION-tmpd1gdq.md) lacks. No change proposed.
+[DISTINCTION-023](../distinctions.d/DISTINCTION-023.md) lacks. No change proposed.

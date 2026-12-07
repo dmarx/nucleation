@@ -18,9 +18,9 @@ history:
 - version: 2
   date: '2026-12-07'
   note: >-
-    Promoted by the owner on 2026-12-07 ("adopt ADR-tmpt3it7 and promote
+    Promoted by the owner on 2026-12-07 ("adopt ADR-179 and promote
     the four premises"): one of the four premises that held entries of the
-    filing of 2026-12-07 at Proposed under ADR-tmpt3it7. Status Proposed →
+    filing of 2026-12-07 at Proposed under ADR-179. Status Proposed →
     Active.
 role: thesis
 warrant: interpretive
@@ -175,7 +175,7 @@ change of status, statement or relations.
 
 A55 §4 cites this claim among its anchors, and A56's distillation ends where it does: "Conferral is a mechanism of
 individuation; justice is a constraint on individuation; alignment is the maintenance of justice through
-individuation." The new content, conferral as the mechanism, is filed as [CLAIM-tmp0awtw](CLAIM-tmp0awtw.md), which rests on this claim;
-A54's 2×2 of conferral regime against adequacy ([CLAIM-tmp4sfuf](CLAIM-tmp4sfuf.md)) draws this claim's distinction for endorsement cycles,
+individuation." The new content, conferral as the mechanism, is filed as [CLAIM-1940](CLAIM-1940.md), which rests on this claim;
+A54's 2×2 of conferral regime against adequacy ([CLAIM-1942](CLAIM-1942.md)) draws this claim's distinction for endorsement cycles,
 and its "fragile justice" is this claim's last clause. A55 offers itself as the spine of
-political-economy-of-alignment, so under [ADR-tmpwc5v5](../decisions.d/ADR-tmpwc5v5.md) the citation makes this claim a member of that work. The note is the assistant's (Claude, in this session).
+political-economy-of-alignment, so under [ADR-178](../decisions.d/ADR-178.md) the citation makes this claim a member of that work. The note is the assistant's (Claude, in this session).

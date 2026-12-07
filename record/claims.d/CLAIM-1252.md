@@ -188,7 +188,7 @@ Second, a separating case, repeated in A39's Section 16.7: two providers, one ac
 ## Note of 2026-12-06: the exchange "Contemporary Advertising Ecosystem", A36 §§3 and 10
 
 A36 applies this claim to programmatic advertising, developing the
-owner's U25 ([CLAIM-tmpf5keq](CLAIM-tmpf5keq.md)). §3: a creator's objection to an advertiser
+owner's U25 ([CLAIM-1894](CLAIM-1894.md)). §3: a creator's objection to an advertiser
 "may constitute a constraint on which advertising relationships the
 intermediary is entitled to establish in the first place." §10 writes it
 as a constrained auction: the eligible set A_i = {a ∈ A : P(a)=1,
@@ -197,8 +197,8 @@ authorized conditions delimit the feasible set. They are not merely
 weighted against revenue. ... This is a concrete institutional realization
 of CLAIM-1252." A40 IX calls the claim "central". The application is
 faithful; the formal step is trivial, and the substance stays this
-claim's thesis, which A tells without its Proposed standing. [CLAIM-tmpf5keq](CLAIM-tmpf5keq.md)
-and [CLAIM-tmpbr579](CLAIM-tmpbr579.md) rest on it. A's voice; no change proposed.
+claim's thesis, which A tells without its Proposed standing. [CLAIM-1894](CLAIM-1894.md)
+and [CLAIM-1889](CLAIM-1889.md) rest on it. A's voice; no change proposed.
 
 Earlier in the same exchange, A5 §6 applied this claim's discriminating
 test to ad platforms: "**Would the platform honor the creator's refusal of
@@ -206,14 +206,14 @@ an advertiser even if honoring it reduced revenue and the creator had no
 credible threat of exit?** If not, the creator's preferences may be
 recognized instrumentally without their standing being recognized." A7 §7
 tied it to "The distinction between a threshold and a compensable cost",
-filed as [CLAIM-tmp2xzxw](CLAIM-tmp2xzxw.md). The owner's U3 ([CLAIM-tmprihet](CLAIM-tmprihet.md)) is the observation
+filed as [CLAIM-1870](CLAIM-1870.md). The owner's U3 ([CLAIM-1917](CLAIM-1917.md)) is the observation
 these turns develop.
 
 Later in the same exchange, A43 §6 ("Separating authorization from the
 auction") extends the constrained auction to viewers, A_{c,v} = P ∩ C_c ∩
 V_v: "The important difference is that willingness to pay cannot override
 an applicable authorization constraint" (the construction is
-[CASE-tmpyx1pv](../cases.d/CASE-tmpyx1pv.md)). A45 §9 cites this claim correctly: "some justified claims
+[CASE-472](../cases.d/CASE-472.md)). A45 §9 cites this claim correctly: "some justified claims
 concern what another agent is entitled to do, rather than how desirable its
 doing so would be. ... In alignment terms, a right is not necessarily a
 sufficiently large reward penalty."

@@ -188,12 +188,12 @@ record's only answer is [CLAIM-437](CLAIM-437.md)'s relativized sign, which is P
 The claim keeps the sign right for the addict who gets the drug and
 enjoys it less by reading "goal conduciveness positive (the goal is
 attained)". The goal it counts is the drug. Under the reading of the
-owner's U11 that the owner chose on 2026-12-06 ([CLAIM-tmp6axvs](CLAIM-tmp6axvs.md),
-[DISTINCTION-tmp332d7](../distinctions.d/DISTINCTION-tmp332d7.md)), that goal is the prevailing *claim*: precedence
+owner's U11 that the owner chose on 2026-12-06 ([CLAIM-1939](CLAIM-1939.md),
+[DISTINCTION-025](../distinctions.d/DISTINCTION-025.md)), that goal is the prevailing *claim*: precedence
 the sensitized pursuit wins, whether or not the will-organization grants
 it. The system's valence is read on what the negotiation grants
 ([CLAIM-442](CLAIM-442.md)). So where the addict's grant runs against the drug, which the
-offered-binding test of [DISTINCTION-tmp332d7](../distinctions.d/DISTINCTION-tmp332d7.md) would show, the claim's
+offered-binding test of [DISTINCTION-025](../distinctions.d/DISTINCTION-025.md) would show, the claim's
 "positive" is the valence of a perspective that prevails without
 authority. It is not the system's valence on the goal it endorses.
 Nothing in the claim is changed. A revision of this passage, should the

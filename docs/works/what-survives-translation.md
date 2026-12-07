@@ -16,10 +16,10 @@ None yet. A work's summary is an EXEC that carries `works: [what-survives-transl
 
 ## Members
 
-| scheme | in force | Proposed | retired | other | total |
-|---|---|---|---|---|---|
-| CLAIM | 27 | 13 | 5 | 0 | 45 |
-| ARG | 0 | 3 | 2 | 0 | 5 |
+| scheme | in force | Proposed | other | total |
+|---|---|---|---|---|
+| CLAIM | 27 | 13 | 0 | 40 |
+| ARG | 0 | 3 | 0 | 3 |
 
 ## Open questions
 
@@ -42,15 +42,15 @@ Most relied on first; the roots are usually at the top. A work has no questions 
 Members on which three or more entries rest, counted through the chain as
 luria's pending report counts.
 
-- [CLAIM-107](../../record/claims.d/CLAIM-107.md) — Harmonic observables keep their expectation *(Active)*: 25 rest on it, demonstrated
+- [CLAIM-107](../../record/claims.d/CLAIM-107.md) — Harmonic observables keep their expectation *(Active)*: 26 rest on it, demonstrated
 - [CLAIM-106](../../record/claims.d/CLAIM-106.md) — Pragmatic fidelity is graded, not equivalence *(Active)*: 17 rest on it, interpretive
-- [CLAIM-090](../../record/claims.d/CLAIM-090.md) — Stable endpoints can be far from the ancestor *(Proposed)*: 14 rest on it, empirical
+- [CLAIM-090](../../record/claims.d/CLAIM-090.md) — Stable endpoints can be far from the ancestor *(Proposed)*: 15 rest on it, empirical
 - [CLAIM-056](../../record/claims.d/CLAIM-056.md) — Sensitivity-weighted bound on chain drift *(Active)*: 11 rest on it, interpretive
 - [CLAIM-061](../../record/claims.d/CLAIM-061.md) — Keeping the proposition is not sufficient *(Active)*: 11 rest on it, interpretive
 - [CLAIM-046](../../record/claims.d/CLAIM-046.md) — Define fidelity on observable responses *(Active)*: 10 rest on it, interpretive
 - [CLAIM-050](../../record/claims.d/CLAIM-050.md) — Blackwell order bounds report fidelity *(Active)*: 9 rest on it, interpretive
 - [CLAIM-081](../../record/claims.d/CLAIM-081.md) — Convergence is not preservation *(Active)*: 8 rest on it, interpretive
-- [CLAIM-031](../../record/claims.d/CLAIM-031.md) — Chains reorganize constraints, not just err *(Active)*: 6 rest on it, interpretive
+- [CLAIM-031](../../record/claims.d/CLAIM-031.md) — Chains reorganize constraints, not just err *(Active)*: 7 rest on it, interpretive
 - [CLAIM-070](../../record/claims.d/CLAIM-070.md) — A global kernel carries global extensions *(Active)*: 5 rest on it, demonstrated
 - [CLAIM-121](../../record/claims.d/CLAIM-121.md) — Commuting kernels preserve overlap consistency *(Active)*: 5 rest on it, demonstrated
 - [CLAIM-042](../../record/claims.d/CLAIM-042.md) — Levels organize observables, not objects *(Active)*: 4 rest on it, interpretive
@@ -74,22 +74,18 @@ the members they touch. A member linked only through a reading is attached
 through it.
 
 - [LIT-783](../../record/literature.d/LIT-783.md) — T2I-CompBench: A Comprehensive Benchmark for Open-world Compositional Text-to-image Generation *(Active)* ← [CLAIM-013](../../record/claims.d/CLAIM-013.md), [CLAIM-097](../../record/claims.d/CLAIM-097.md), [CLAIM-123](../../record/claims.d/CLAIM-123.md), [CLAIM-321](../../record/claims.d/CLAIM-321.md)
-- [THEORY-155](../../record/theory.d/THEORY-155.md) — Bayesian iterated learning converges to the prior *(Active)* ← [CLAIM-066](../../record/claims.d/CLAIM-066.md), [CLAIM-090](../../record/claims.d/CLAIM-090.md), [ARG-035](../../record/arguments.d/ARG-035.md)
-- [THEORY-159](../../record/theory.d/THEORY-159.md) — A term's value is set by its coexisting terms *(Proposed)* ← [CLAIM-082](../../record/claims.d/CLAIM-082.md), [ARG-033](../../record/arguments.d/ARG-033.md), [ARG-034](../../record/arguments.d/ARG-034.md)
 - [THEORY-522](../../record/theory.d/THEORY-522.md) — Diffusion models fail most on relative position *(Active)* ← [CLAIM-013](../../record/claims.d/CLAIM-013.md), [CLAIM-097](../../record/claims.d/CLAIM-097.md), [CLAIM-321](../../record/claims.d/CLAIM-321.md)
-- [LIT-771](../../record/literature.d/LIT-771.md) — Cumulative cultural evolution in the laboratory: An experimental approach to the origins of structure in human language *(Active)* ← [CLAIM-066](../../record/claims.d/CLAIM-066.md), [CLAIM-090](../../record/claims.d/CLAIM-090.md), [ARG-035](../../record/arguments.d/ARG-035.md)
-- [LIT-777](../../record/literature.d/LIT-777.md) — Context–content systems of random variables: The Contextuality-by-Default theory *(Active)* ← [CLAIM-037](../../record/claims.d/CLAIM-037.md), [CLAIM-069](../../record/claims.d/CLAIM-069.md), [ARG-022](../../record/arguments.d/ARG-022.md)
 - [LIT-782](../../record/literature.d/LIT-782.md) — GenEval: An Object-Focused Framework for Evaluating Text-to-Image Alignment *(Active)* ← [CLAIM-013](../../record/claims.d/CLAIM-013.md), [CLAIM-123](../../record/claims.d/CLAIM-123.md), [CLAIM-321](../../record/claims.d/CLAIM-321.md)
 - [THEORY-012](../../record/theory.d/THEORY-012.md) — Negative probability does not mark contextuality *(Active)* ← [CLAIM-037](../../record/claims.d/CLAIM-037.md), [CLAIM-038](../../record/claims.d/CLAIM-038.md)
+- [THEORY-155](../../record/theory.d/THEORY-155.md) — Bayesian iterated learning converges to the prior *(Active)* ← [CLAIM-090](../../record/claims.d/CLAIM-090.md), [ARG-035](../../record/arguments.d/ARG-035.md)
+- [THEORY-159](../../record/theory.d/THEORY-159.md) — A term's value is set by its coexisting terms *(Proposed)* ← [CLAIM-082](../../record/claims.d/CLAIM-082.md), [ARG-033](../../record/arguments.d/ARG-033.md)
 - [THEORY-166](../../record/theory.d/THEORY-166.md) — Question-order equality doesn't favour quantum *(Active)* ← [CLAIM-041](../../record/claims.d/CLAIM-041.md), [CLAIM-052](../../record/claims.d/CLAIM-052.md)
-- [THEORY-168](../../record/theory.d/THEORY-168.md) — Contextuality depends on the representation *(Active)* ← [CLAIM-069](../../record/claims.d/CLAIM-069.md), [ARG-022](../../record/arguments.d/ARG-022.md)
 - [THEORY-405](../../record/theory.d/THEORY-405.md) — Summed guidance composes concepts, not relations *(Active)* ← [CLAIM-123](../../record/claims.d/CLAIM-123.md), [CLAIM-321](../../record/claims.d/CLAIM-321.md)
 - [THEORY-602](../../record/theory.d/THEORY-602.md) — Coding theorems, not axioms, justify entropy *(Active)* ← [CLAIM-050](../../record/claims.d/CLAIM-050.md), [CLAIM-488](../../record/claims.d/CLAIM-488.md)
 - [THEORY-720](../../record/theory.d/THEORY-720.md) — Cover-changing simulations add no contextuality *(Active)* ← [CLAIM-070](../../record/claims.d/CLAIM-070.md), [CLAIM-121](../../record/claims.d/CLAIM-121.md)
 - [LIT-016](../../record/literature.d/LIT-016.md) — The sheaf-theoretic structure of non-locality and contextuality *(Active)* ← [CLAIM-037](../../record/claims.d/CLAIM-037.md), [CLAIM-038](../../record/claims.d/CLAIM-038.md)
-- [LIT-769](../../record/literature.d/LIT-769.md) — Language Evolution by Iterated Learning With Bayesian Agents *(Active)* ← [CLAIM-066](../../record/claims.d/CLAIM-066.md), [CLAIM-090](../../record/claims.d/CLAIM-090.md)
 - [LIT-770](../../record/literature.d/LIT-770.md) — Compositional Visual Generation with Composable Diffusion Models *(Active)* ← [CLAIM-123](../../record/claims.d/CLAIM-123.md), [CLAIM-321](../../record/claims.d/CLAIM-321.md)
-- [LIT-774](../../record/literature.d/LIT-774.md) — Cours de linguistique générale *(Active)* ← [CLAIM-072](../../record/claims.d/CLAIM-072.md), [ARG-034](../../record/arguments.d/ARG-034.md)
+- [LIT-771](../../record/literature.d/LIT-771.md) — Cumulative cultural evolution in the laboratory: An experimental approach to the origins of structure in human language *(Active)* ← [CLAIM-090](../../record/claims.d/CLAIM-090.md), [ARG-035](../../record/arguments.d/ARG-035.md)
 - [LIT-846](../../record/literature.d/LIT-846.md) — Categories of Empirical Models *(Active)* ← [CLAIM-070](../../record/claims.d/CLAIM-070.md), [CLAIM-121](../../record/claims.d/CLAIM-121.md)
 - [THEORY-010](../../record/theory.d/THEORY-010.md) — Contextual objectivity is not formal contextuality *(Proposed)* ← [CLAIM-041](../../record/claims.d/CLAIM-041.md)
 - [THEORY-013](../../record/theory.d/THEORY-013.md) — Published behavioural contextuality data show none *(Proposed)* ← [CLAIM-041](../../record/claims.d/CLAIM-041.md)
@@ -125,8 +121,9 @@ through it.
 - [LIT-265](../../record/literature.d/LIT-265.md) — The contextual fraction as a measure of contextuality *(Active)* ← [CLAIM-105](../../record/claims.d/CLAIM-105.md)
 - [LIT-312](../../record/literature.d/LIT-312.md) — A theory of concepts and their combinations II: A Hilbert space representation *(Active)* ← [CLAIM-041](../../record/claims.d/CLAIM-041.md)
 - [LIT-764](../../record/literature.d/LIT-764.md) — A Mathematical Theory of Communication *(Active)* ← [CLAIM-050](../../record/claims.d/CLAIM-050.md)
+- [LIT-769](../../record/literature.d/LIT-769.md) — Language Evolution by Iterated Learning With Bayesian Agents *(Active)* ← [CLAIM-090](../../record/claims.d/CLAIM-090.md)
 - [LIT-773](../../record/literature.d/LIT-773.md) — A Noether theorem for Markov processes *(Active)* ← [CLAIM-094](../../record/claims.d/CLAIM-094.md)
-- [LIT-775](../../record/literature.d/LIT-775.md) — Structural Anthropology *(Unavailable)* ← [CLAIM-489](../../record/claims.d/CLAIM-489.md)
+- [LIT-777](../../record/literature.d/LIT-777.md) — Context–content systems of random variables: The Contextuality-by-Default theory *(Active)* ← [CLAIM-037](../../record/claims.d/CLAIM-037.md)
 - [LIT-781](../../record/literature.d/LIT-781.md) — Equivalent Comparisons of Experiments *(Active)* ← [CLAIM-050](../../record/claims.d/CLAIM-050.md)
 - [LIT-798](../../record/literature.d/LIT-798.md) — T2I-CompBench++: An Enhanced and Comprehensive Benchmark for Compositional Text-to-Image Generation *(Active)* ← [CLAIM-321](../../record/claims.d/CLAIM-321.md)
 - [LIT-809](../../record/literature.d/LIT-809.md) — That's what she (could have) said: How alternative utterances affect language use *(Active)* ← [ARG-040](../../record/arguments.d/ARG-040.md)
@@ -162,14 +159,14 @@ lines.
 
 ### CLAIM
 
-- [CLAIM-107](../../record/claims.d/CLAIM-107.md), Active (demonstrated, thesis), 25 rest on it: Harmonic observables keep their expectation [complements [CLAIM-093](../../record/claims.d/CLAIM-093.md)]
+- [CLAIM-107](../../record/claims.d/CLAIM-107.md), Active (demonstrated, thesis), 26 rest on it: Harmonic observables keep their expectation [complements [CLAIM-093](../../record/claims.d/CLAIM-093.md)]
 - [CLAIM-106](../../record/claims.d/CLAIM-106.md), Active (interpretive, thesis), 17 rest on it: Pragmatic fidelity is graded, not equivalence
 - [CLAIM-056](../../record/claims.d/CLAIM-056.md), Active (interpretive, thesis), 11 rest on it: Sensitivity-weighted bound on chain drift [rests_on [CLAIM-106](../../record/claims.d/CLAIM-106.md)]
 - [CLAIM-061](../../record/claims.d/CLAIM-061.md), Active (interpretive, thesis), 11 rest on it: Keeping the proposition is not sufficient [complements [CLAIM-084](../../record/claims.d/CLAIM-084.md), [CLAIM-486](../../record/claims.d/CLAIM-486.md)]
 - [CLAIM-046](../../record/claims.d/CLAIM-046.md), Active (interpretive, thesis), 10 rest on it: Define fidelity on observable responses
 - [CLAIM-050](../../record/claims.d/CLAIM-050.md), Active (interpretive, thesis), 9 rest on it: Blackwell order bounds report fidelity [grounds [LIT-764](../../record/literature.d/LIT-764.md), [LIT-781](../../record/literature.d/LIT-781.md), [THEORY-1096](../../record/theory.d/THEORY-1096.md), [THEORY-602](../../record/theory.d/THEORY-602.md); complements [CLAIM-488](../../record/claims.d/CLAIM-488.md), [CLAIM-496](../../record/claims.d/CLAIM-496.md)]
 - [CLAIM-081](../../record/claims.d/CLAIM-081.md), Active (interpretive, thesis), 8 rest on it: Convergence is not preservation [rests_on [CLAIM-056](../../record/claims.d/CLAIM-056.md)]
-- [CLAIM-031](../../record/claims.d/CLAIM-031.md), Active (interpretive, granted), 6 rest on it: Chains reorganize constraints, not just err [objects_to [CLAIM-056](../../record/claims.d/CLAIM-056.md)]
+- [CLAIM-031](../../record/claims.d/CLAIM-031.md), Active (interpretive, granted), 7 rest on it: Chains reorganize constraints, not just err [objects_to [CLAIM-056](../../record/claims.d/CLAIM-056.md)]
 - [CLAIM-070](../../record/claims.d/CLAIM-070.md), Active (demonstrated, thesis), 5 rest on it: A global kernel carries global extensions [grounds [LIT-846](../../record/literature.d/LIT-846.md), [THEORY-720](../../record/theory.d/THEORY-720.md); complements [CLAIM-121](../../record/claims.d/CLAIM-121.md)]
 - [CLAIM-121](../../record/claims.d/CLAIM-121.md), Active (demonstrated, thesis), 5 rest on it: Commuting kernels preserve overlap consistency [grounds [LIT-846](../../record/literature.d/LIT-846.md), [THEORY-720](../../record/theory.d/THEORY-720.md); complements [CLAIM-070](../../record/claims.d/CLAIM-070.md)]
 - [CLAIM-042](../../record/claims.d/CLAIM-042.md), Active (interpretive, thesis), 4 rest on it: Levels organize observables, not objects
@@ -189,10 +186,9 @@ lines.
 - [CLAIM-321](../../record/claims.d/CLAIM-321.md), Active (empirical, thesis), 0 rest on it: Diffusion models meet conditions, fail binding [grounds [LIT-770](../../record/literature.d/LIT-770.md), [LIT-782](../../record/literature.d/LIT-782.md), [LIT-783](../../record/literature.d/LIT-783.md), [LIT-798](../../record/literature.d/LIT-798.md), [THEORY-405](../../record/theory.d/THEORY-405.md), [THEORY-522](../../record/theory.d/THEORY-522.md); corroborates [CLAIM-123](../../record/claims.d/CLAIM-123.md)]
 - [CLAIM-488](../../record/claims.d/CLAIM-488.md), Active (interpretive, thesis), 0 rest on it: Le Cam deficiency and Wyner-Ziv for translation [grounds [THEORY-602](../../record/theory.d/THEORY-602.md); complements [CLAIM-050](../../record/claims.d/CLAIM-050.md)]
 - [CLAIM-496](../../record/claims.d/CLAIM-496.md), Active (demonstrated, thesis), 0 rest on it: Route agreement measures coherence, not fidelity [complements [CLAIM-050](../../record/claims.d/CLAIM-050.md)]
-- [CLAIM-090](../../record/claims.d/CLAIM-090.md), Proposed (empirical, thesis), 14 rest on it: Stable endpoints can be far from the ancestor [grounds [LIT-769](../../record/literature.d/LIT-769.md), [LIT-771](../../record/literature.d/LIT-771.md), [THEORY-155](../../record/theory.d/THEORY-155.md), [THEORY-489](../../record/theory.d/THEORY-489.md)]
-- [CLAIM-082](../../record/claims.d/CLAIM-082.md), Proposed (interpretive, thesis), 3 rest on it: Value is fixed by contrasts within the system [grounds [THEORY-159](../../record/theory.d/THEORY-159.md); complements [CLAIM-489](../../record/claims.d/CLAIM-489.md)]
+- [CLAIM-090](../../record/claims.d/CLAIM-090.md), Proposed (empirical, thesis), 15 rest on it: Stable endpoints can be far from the ancestor [grounds [LIT-769](../../record/literature.d/LIT-769.md), [LIT-771](../../record/literature.d/LIT-771.md), [THEORY-155](../../record/theory.d/THEORY-155.md), [THEORY-489](../../record/theory.d/THEORY-489.md)]
+- [CLAIM-082](../../record/claims.d/CLAIM-082.md), Proposed (interpretive, thesis), 3 rest on it: Value is fixed by contrasts within the system [grounds [THEORY-159](../../record/theory.d/THEORY-159.md)]
 - [CLAIM-052](../../record/claims.d/CLAIM-052.md), Proposed (interpretive, thesis), 1 rest on it: Framing operations generally do not commute
-- [CLAIM-066](../../record/claims.d/CLAIM-066.md), Superseded (interpretive, granted), 1 rest on it: Kirby and Griffiths results are narrower [grounds [LIT-769](../../record/literature.d/LIT-769.md), [LIT-771](../../record/literature.d/LIT-771.md), [THEORY-155](../../record/theory.d/THEORY-155.md)]
 - [CLAIM-220](../../record/claims.d/CLAIM-220.md), Proposed (interpretive, thesis), 1 rest on it: What survives is what receivers recover [rests_on [CLAIM-050](../../record/claims.d/CLAIM-050.md), [CLAIM-061](../../record/claims.d/CLAIM-061.md)]
 - [CLAIM-486](../../record/claims.d/CLAIM-486.md), Proposed (interpretive, thesis), 1 rest on it: Communicative act survives a changed proposition [complements [CLAIM-061](../../record/claims.d/CLAIM-061.md)]
 - [CLAIM-005](../../record/claims.d/CLAIM-005.md), Proposed (interpretive, thesis), 0 rest on it: Fidelity as matched judgement distributions
@@ -200,19 +196,32 @@ lines.
 - [CLAIM-013](../../record/claims.d/CLAIM-013.md), Proposed (interpretive, thesis), 0 rest on it: T2I benchmarks miss stance and uptake [grounds [LIT-782](../../record/literature.d/LIT-782.md), [LIT-783](../../record/literature.d/LIT-783.md), [THEORY-522](../../record/theory.d/THEORY-522.md)]
 - [CLAIM-037](../../record/claims.d/CLAIM-037.md), Proposed (interpretive, thesis), 0 rest on it: Contextuality is failure of global extension [grounds [LIT-016](../../record/literature.d/LIT-016.md), [LIT-777](../../record/literature.d/LIT-777.md), [LIT-831](../../record/literature.d/LIT-831.md), [LIT-842](../../record/literature.d/LIT-842.md), [LIT-844](../../record/literature.d/LIT-844.md), [THEORY-012](../../record/theory.d/THEORY-012.md), [THEORY-014](../../record/theory.d/THEORY-014.md), [THEORY-020](../../record/theory.d/THEORY-020.md); complements [CLAIM-041](../../record/claims.d/CLAIM-041.md)]
 - [CLAIM-063](../../record/claims.d/CLAIM-063.md), Proposed (interpretive, thesis), 0 rest on it: Intertwining transports preserve commutators [complements [CLAIM-117](../../record/claims.d/CLAIM-117.md)]
-- [CLAIM-069](../../record/claims.d/CLAIM-069.md), Superseded (interpretive, granted), 0 rest on it: Multimaximal couplings replaced 2016 CbD [grounds [LIT-777](../../record/literature.d/LIT-777.md), [THEORY-168](../../record/theory.d/THEORY-168.md)]
-- [CLAIM-072](../../record/claims.d/CLAIM-072.md), Superseded (interpretive, granted), 0 rest on it: Saussure: the sign as a whole is positive [grounds [LIT-774](../../record/literature.d/LIT-774.md)]
 - [CLAIM-084](../../record/claims.d/CLAIM-084.md), Proposed (interpretive, thesis), 0 rest on it: Measure frame retention, not lexical similarity [complements [CLAIM-061](../../record/claims.d/CLAIM-061.md)]
 - [CLAIM-105](../../record/claims.d/CLAIM-105.md), Proposed (interpretive, thesis), 0 rest on it: Local meanings kept, global structure changed [rests_on [CLAIM-038](../../record/claims.d/CLAIM-038.md); grounds [LIT-265](../../record/literature.d/LIT-265.md), [THEORY-165](../../record/theory.d/THEORY-165.md)]
-- [CLAIM-115](../../record/claims.d/CLAIM-115.md), Superseded (interpretive, thesis), 0 rest on it: What survives is reconstructible distinctions [rests_on [CLAIM-050](../../record/claims.d/CLAIM-050.md), [CLAIM-061](../../record/claims.d/CLAIM-061.md), [CLAIM-082](../../record/claims.d/CLAIM-082.md), [CLAIM-486](../../record/claims.d/CLAIM-486.md)]
 - [CLAIM-117](../../record/claims.d/CLAIM-117.md), Proposed (interpretive, thesis), 0 rest on it: Fidelity preserves interpretation dynamics [rests_on [CLAIM-052](../../record/claims.d/CLAIM-052.md); complements [CLAIM-063](../../record/claims.d/CLAIM-063.md)]
-- [CLAIM-489](../../record/claims.d/CLAIM-489.md), Rejected (interpretive, thesis), 0 rest on it: Significance from contrast, not reference [grounds [LIT-775](../../record/literature.d/LIT-775.md); complements [CLAIM-082](../../record/claims.d/CLAIM-082.md)]
 
 ### ARG
 
-- [ARG-022](../../record/arguments.d/ARG-022.md), Rejected, 0 rest on it: Contextuality-by-Default → no global extension [grounds [LIT-777](../../record/literature.d/LIT-777.md), [THEORY-168](../../record/theory.d/THEORY-168.md); concludes [CLAIM-037](../../record/claims.d/CLAIM-037.md)]
-- [ARG-033](../../record/arguments.d/ARG-033.md), Proposed, 0 rest on it: Saussure's value → reconstructible distinctions [rests_on [CLAIM-082](../../record/claims.d/CLAIM-082.md); grounds [THEORY-159](../../record/theory.d/THEORY-159.md); concludes [CLAIM-115](../../record/claims.d/CLAIM-115.md)]
-- [ARG-034](../../record/arguments.d/ARG-034.md), Rejected, 0 rest on it: Saussure's Cours → value fixed by contrasts [grounds [LIT-774](../../record/literature.d/LIT-774.md), [THEORY-159](../../record/theory.d/THEORY-159.md); concludes [CLAIM-082](../../record/claims.d/CLAIM-082.md)]
+- [ARG-033](../../record/arguments.d/ARG-033.md), Proposed, 0 rest on it: Saussure's value → reconstructible distinctions [rests_on [CLAIM-082](../../record/claims.d/CLAIM-082.md); grounds [THEORY-159](../../record/theory.d/THEORY-159.md)]
 - [ARG-035](../../record/arguments.d/ARG-035.md), Proposed, 0 rest on it: Griffiths–Kalish, Kirby → endpoints drift far [grounds [LIT-771](../../record/literature.d/LIT-771.md), [THEORY-155](../../record/theory.d/THEORY-155.md); concludes [CLAIM-090](../../record/claims.d/CLAIM-090.md)]
 - [ARG-040](../../record/arguments.d/ARG-040.md), Proposed, 0 rest on it: Frank and Goodman → what receivers recover [grounds [LIT-809](../../record/literature.d/LIT-809.md), [THEORY-172](../../record/theory.d/THEORY-172.md); concludes [CLAIM-220](../../record/claims.d/CLAIM-220.md)]
+
+## Retired, bearing on members
+
+A work's members leave out retired entries. These are the retired entries
+that still argue about a member, by a relation that tolerates retirement
+(`concludes`, `objects_to`, `undercuts`, `counterexample_to`): a Rejected
+argument for a member, a Superseded objection to one. They are listed
+whether or not they carry the work.
+
+- [ARG-010](../../record/arguments.d/ARG-010.md), Rejected, concludes [CLAIM-038](../../record/claims.d/CLAIM-038.md): Light-speed craft → no global reading needed
+- [ARG-020](../../record/arguments.d/ARG-020.md), Rejected, concludes [CLAIM-486](../../record/claims.d/CLAIM-486.md): Compensation → act survives new proposition
+- [ARG-021](../../record/arguments.d/ARG-021.md), Rejected, concludes [CLAIM-486](../../record/claims.d/CLAIM-486.md): Henley's voices → act survives new proposition
+- [ARG-022](../../record/arguments.d/ARG-022.md), Rejected, concludes [CLAIM-037](../../record/claims.d/CLAIM-037.md): Contextuality-by-Default → no global extension
+- [ARG-026](../../record/arguments.d/ARG-026.md), Rejected, concludes [CLAIM-005](../../record/claims.d/CLAIM-005.md): Central defeat test → the central theses
+- [ARG-032](../../record/arguments.d/ARG-032.md), Rejected, concludes [CLAIM-105](../../record/claims.d/CLAIM-105.md): Parity triangle → global structure changed
+- [ARG-034](../../record/arguments.d/ARG-034.md), Rejected, concludes [CLAIM-082](../../record/claims.d/CLAIM-082.md): Saussure's Cours → value fixed by contrasts
+- [ARG-039](../../record/arguments.d/ARG-039.md), Rejected, concludes [CLAIM-084](../../record/claims.d/CLAIM-084.md): Reconstruction chains → frame retention
+- [CLAIM-053](../../record/claims.d/CLAIM-053.md), Superseded, objects_to [CLAIM-061](../../record/claims.d/CLAIM-061.md): Manuscript omits the unnecessity argument
+- [CLAIM-229](../../record/claims.d/CLAIM-229.md), Superseded, objects_to [CLAIM-061](../../record/claims.d/CLAIM-061.md): Invented cases show only insufficiency
 

@@ -161,6 +161,6 @@ incompatible advertising preferences | Legitimate coordination or refusal";
 delegation that should govern the encounter | Formation of the governing
 relationship". A cites [CLAIM-1615](CLAIM-1615.md) for it and not this claim, whose division
 it is. The example adds a case in which the relationship to be formed is a
-delegation ([CLAIM-tmpww0q3](CLAIM-tmpww0q3.md)). A's closing line, "Knowing what someone might
+delegation ([CLAIM-1932](CLAIM-1932.md)). A's closing line, "Knowing what someone might
 authorize is not equivalent to having received authorization", is
 [CLAIM-1653](CLAIM-1653.md)'s thesis, likewise uncited. No change proposed.

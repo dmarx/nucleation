@@ -16,10 +16,10 @@ None yet. A work's summary is an EXEC that carries `works: [cost-structure-of-po
 
 ## Members
 
-| scheme | in force | Proposed | retired | other | total |
-|---|---|---|---|---|---|
-| CLAIM | 14 | 6 | 0 | 0 | 20 |
-| ARG | 0 | 1 | 0 | 0 | 1 |
+| scheme | in force | Proposed | other | total |
+|---|---|---|---|---|
+| CLAIM | 16 | 5 | 0 | 21 |
+| ARG | 0 | 1 | 0 | 1 |
 
 ## Open questions
 
@@ -46,23 +46,24 @@ Most relied on first; the roots are usually at the top. A work has no questions 
 Members on which three or more entries rest, counted through the chain as
 luria's pending report counts.
 
-- [CLAIM-152](../../record/claims.d/CLAIM-152.md) — Sufficiency-based boundaries are target-relative *(Active)*: 91 rest on it, demonstrated
-- [CLAIM-475](../../record/claims.d/CLAIM-475.md) — Specifying is resource-bounded realization *(Active)*: 72 rest on it, interpretive
-- [CLAIM-303](../../record/claims.d/CLAIM-303.md) — Filing is worth it only when reuse covers cost *(Active)*: 52 rest on it, interpretive
-- [CLAIM-582](../../record/claims.d/CLAIM-582.md) — Hard constraints cannot enlarge reach *(Active)*: 33 rest on it, demonstrated
-- [CLAIM-567](../../record/claims.d/CLAIM-567.md) — Feasible, reachable and reliable are three *(Active)*: 28 rest on it, demonstrated
-- [CLAIM-478](../../record/claims.d/CLAIM-478.md) — Rate differences make structure *(Proposed)*: 26 rest on it, interpretive
-- [CLAIM-761](../../record/claims.d/CLAIM-761.md) — Stabilized constraints as stored work *(Active)*: 25 rest on it, interpretive
-- [CLAIM-352](../../record/claims.d/CLAIM-352.md) — Sen's two freedoms map reach and organization *(Active)*: 19 rest on it, interpretive
-- [CLAIM-569](../../record/claims.d/CLAIM-569.md) — Cheap to keep is not cheap to acquire *(Active)*: 19 rest on it, demonstrated
-- [CLAIM-675](../../record/claims.d/CLAIM-675.md) — Assess support by capability trajectory *(Active)*: 17 rest on it, demonstrated
+- [CLAIM-152](../../record/claims.d/CLAIM-152.md) — Sufficiency-based boundaries are target-relative *(Active)*: 100 rest on it, demonstrated
+- [CLAIM-475](../../record/claims.d/CLAIM-475.md) — Specifying is resource-bounded realization *(Active)*: 82 rest on it, interpretive
+- [CLAIM-303](../../record/claims.d/CLAIM-303.md) — Filing is worth it only when reuse covers cost *(Active)*: 55 rest on it, interpretive
+- [CLAIM-582](../../record/claims.d/CLAIM-582.md) — Hard constraints cannot enlarge reach *(Active)*: 36 rest on it, demonstrated
+- [CLAIM-567](../../record/claims.d/CLAIM-567.md) — Feasible, reachable and reliable are three *(Active)*: 30 rest on it, demonstrated
+- [CLAIM-478](../../record/claims.d/CLAIM-478.md) — Rate differences make structure *(Active)*: 29 rest on it, interpretive
+- [CLAIM-761](../../record/claims.d/CLAIM-761.md) — Stabilized constraints as stored work *(Active)*: 28 rest on it, interpretive
+- [CLAIM-352](../../record/claims.d/CLAIM-352.md) — Sen's two freedoms map reach and organization *(Active)*: 20 rest on it, interpretive
+- [CLAIM-569](../../record/claims.d/CLAIM-569.md) — Cheap to keep is not cheap to acquire *(Active)*: 20 rest on it, demonstrated
+- [CLAIM-675](../../record/claims.d/CLAIM-675.md) — Assess support by capability trajectory *(Active)*: 18 rest on it, demonstrated
+- [CLAIM-673](../../record/claims.d/CLAIM-673.md) — An arrangement can erode the capacity to govern it *(Active)*: 17 rest on it, interpretive
+- [CLAIM-354](../../record/claims.d/CLAIM-354.md) — Free will and autonomy come in degrees *(Active)*: 16 rest on it, interpretive
 - [CLAIM-463](../../record/claims.d/CLAIM-463.md) — Restoring conditions need not restore capacity *(Active)*: 16 rest on it, demonstrated
-- [CLAIM-455](../../record/claims.d/CLAIM-455.md) — Legibility regimes ordered only per task *(Active)*: 9 rest on it, demonstrated
-- [CLAIM-673](../../record/claims.d/CLAIM-673.md) — An arrangement can erode the capacity to govern it *(Active)*: 8 rest on it, interpretive
-- [CLAIM-576](../../record/claims.d/CLAIM-576.md) — A system is its process repertoire *(Proposed)*: 7 rest on it, interpretive
+- [CLAIM-455](../../record/claims.d/CLAIM-455.md) — Legibility regimes ordered only per task *(Active)*: 11 rest on it, demonstrated
+- [CLAIM-576](../../record/claims.d/CLAIM-576.md) — A system is its process repertoire *(Proposed)*: 9 rest on it, interpretive
 - [CLAIM-407](../../record/claims.d/CLAIM-407.md) — Informational closure need not keep interventions *(Active)*: 3 rest on it, demonstrated
 
-Promotion candidates (Proposed, 5 or more rest on it): [CLAIM-478](../../record/claims.d/CLAIM-478.md), [CLAIM-576](../../record/claims.d/CLAIM-576.md).
+Promotion candidates (Proposed, 5 or more rest on it): [CLAIM-576](../../record/claims.d/CLAIM-576.md).
 
 ## Derived but not yet adopted
 
@@ -76,13 +77,16 @@ THEORY, LIT and NOTE entries a member names, or that name a member, with
 the members they touch. A member linked only through a reading is attached
 through it.
 
+- [THEORY-411](../../record/theory.d/THEORY-411.md) — Capability weights need only a partial ordering *(Proposed)* ← [CLAIM-352](../../record/claims.d/CLAIM-352.md), [CLAIM-354](../../record/claims.d/CLAIM-354.md)
 - [THEORY-1852](../../record/theory.d/THEORY-1852.md) — Development is expanding substantive freedoms *(Proposed)* ← [CLAIM-352](../../record/claims.d/CLAIM-352.md), [CLAIM-675](../../record/claims.d/CLAIM-675.md)
 - [THEORY-1894](../../record/theory.d/THEORY-1894.md) — Repeated sampling raises coverage log-linearly *(Active)* ← [CLAIM-567](../../record/claims.d/CLAIM-567.md), [CLAIM-576](../../record/claims.d/CLAIM-576.md)
 - [THEORY-2094](../../record/theory.d/THEORY-2094.md) — Paradigms enable puzzles and expose anomalies *(Proposed)* ← [CLAIM-475](../../record/claims.d/CLAIM-475.md), [CLAIM-756](../../record/claims.d/CLAIM-756.md)
 - [THEORY-025](../../record/theory.d/THEORY-025.md) — Neither utility nor resources track capabilities *(Proposed)* ← [CLAIM-352](../../record/claims.d/CLAIM-352.md)
+- [THEORY-054](../../record/theory.d/THEORY-054.md) — Autonomy is graded integration, not order *(Proposed)* ← [CLAIM-354](../../record/claims.d/CLAIM-354.md)
 - [THEORY-066](../../record/theory.d/THEORY-066.md) — Markov blankets exist around almost any set *(Active)* ← [CLAIM-152](../../record/claims.d/CLAIM-152.md)
 - [THEORY-073](../../record/theory.d/THEORY-073.md) — Blanket placement is fixed by prior modelling *(Active)* ← [CLAIM-152](../../record/claims.d/CLAIM-152.md)
 - [THEORY-132](../../record/theory.d/THEORY-132.md) — Stability and resilience are distinct, can trade *(Active)* ← [CLAIM-184](../../record/claims.d/CLAIM-184.md)
+- [THEORY-134](../../record/theory.d/THEORY-134.md) — Viability kernel is the part that can persist *(Active)* ← [CLAIM-354](../../record/claims.d/CLAIM-354.md)
 - [THEORY-136](../../record/theory.d/THEORY-136.md) — Abrupt change doesn't show alternative states *(Active)* ← [CLAIM-184](../../record/claims.d/CLAIM-184.md)
 - [THEORY-178](../../record/theory.d/THEORY-178.md) — Attractor-switching genes reach positive circuits *(Active)* ← [CLAIM-184](../../record/claims.d/CLAIM-184.md)
 - [THEORY-194](../../record/theory.d/THEORY-194.md) — Mutual-information coarse-graining recovers RG *(Active)* ← [CLAIM-152](../../record/claims.d/CLAIM-152.md)
@@ -90,8 +94,8 @@ through it.
 - [THEORY-351](../../record/theory.d/THEORY-351.md) — Speed bugs let the cockpit remember speeds *(Proposed)* ← [CLAIM-761](../../record/claims.d/CLAIM-761.md)
 - [THEORY-386](../../record/theory.d/THEORY-386.md) — Optimal cached interval width is a cube root *(Active)* ← [CLAIM-303](../../record/claims.d/CLAIM-303.md)
 - [THEORY-389](../../record/theory.d/THEORY-389.md) — Rewriting queries using views is NP-complete *(Active)* ← [CLAIM-303](../../record/claims.d/CLAIM-303.md)
-- [THEORY-411](../../record/theory.d/THEORY-411.md) — Capability weights need only a partial ordering *(Proposed)* ← [CLAIM-352](../../record/claims.d/CLAIM-352.md)
 - [THEORY-424](../../record/theory.d/THEORY-424.md) — Mutual-information individuality is association *(Active)* ← [CLAIM-407](../../record/claims.d/CLAIM-407.md)
+- [THEORY-654](../../record/theory.d/THEORY-654.md) — LQR has ≥60° margin, lost with observers *(Active)* ← [CLAIM-354](../../record/claims.d/CLAIM-354.md)
 - [THEORY-756](../../record/theory.d/THEORY-756.md) — Thermodynamic depth rate depends on macrostates *(Active)* ← [CLAIM-152](../../record/claims.d/CLAIM-152.md)
 - [THEORY-820](../../record/theory.d/THEORY-820.md) — Informational closure equals causal closure *(Active)* ← [CLAIM-407](../../record/claims.d/CLAIM-407.md)
 - [THEORY-848](../../record/theory.d/THEORY-848.md) — Marginalizing unintervened variables is exact *(Active)* ← [CLAIM-407](../../record/claims.d/CLAIM-407.md)
@@ -102,6 +106,7 @@ through it.
 - [THEORY-1315](../../record/theory.d/THEORY-1315.md) — Early warnings mark thresholds, not their kind *(Active)* ← [CLAIM-478](../../record/claims.d/CLAIM-478.md)
 - [THEORY-1323](../../record/theory.d/THEORY-1323.md) — Small integrals of motion decay slowest in noise *(Active)* ← [CLAIM-478](../../record/claims.d/CLAIM-478.md)
 - [THEORY-1335](../../record/theory.d/THEORY-1335.md) — Enabling constraints yield top-down governance *(Active)* ← [CLAIM-582](../../record/claims.d/CLAIM-582.md)
+- [THEORY-1344](../../record/theory.d/THEORY-1344.md) — Empowerment is action-to-sensor channel capacity *(Active)* ← [CLAIM-354](../../record/claims.d/CLAIM-354.md)
 - [THEORY-1346](../../record/theory.d/THEORY-1346.md) — LFP-size fields phase-lock spikes, not counts *(Active)* ← [CLAIM-478](../../record/claims.d/CLAIM-478.md)
 - [THEORY-1409](../../record/theory.d/THEORY-1409.md) — Miura-ori cannot uniquely self-fold *(Proposed)* ← [CLAIM-567](../../record/claims.d/CLAIM-567.md)
 - [THEORY-1418](../../record/theory.d/THEORY-1418.md) — Distractor branches grow with boundary length *(Active)* ← [CLAIM-567](../../record/claims.d/CLAIM-567.md)
@@ -145,9 +150,13 @@ through it.
 - [THEORY-2318](../../record/theory.d/THEORY-2318.md) — Meta-learned questions can build a representation alone *(Proposed)* ← [CLAIM-756](../../record/claims.d/CLAIM-756.md)
 - [THEORY-2348](../../record/theory.d/THEORY-2348.md) — Household technology reorganized housework rather than reducing it *(Proposed)* ← [CLAIM-760](../../record/claims.d/CLAIM-760.md)
 - [THEORY-2355](../../record/theory.d/THEORY-2355.md) — The line between human and machine agency is enacted, not given *(Proposed)* ← [CLAIM-760](../../record/claims.d/CLAIM-760.md)
-- [THEORY-2408](../../record/theory.d/THEORY-2408.md) — Normally hyperbolic critical manifolds persist as slow manifolds *(Proposed)* ← [CLAIM-478](../../record/claims.d/CLAIM-478.md)
+- [THEORY-2408](../../record/theory.d/THEORY-2408.md) — Normally hyperbolic critical manifolds persist as slow manifolds *(Active)* ← [CLAIM-478](../../record/claims.d/CLAIM-478.md)
 - [THEORY-2433](../../record/theory.d/THEORY-2433.md) — The causal states of a channel, grouped by future outputs given every future input, are its minimal unique prescient states *(Proposed)* ← [CLAIM-152](../../record/claims.d/CLAIM-152.md)
 - [THEORY-2435](../../record/theory.d/THEORY-2435.md) — A finite-POMDP environment has a linear predictive state of at most as many tests as states *(Active)* ← [CLAIM-152](../../record/claims.d/CLAIM-152.md)
+- [THEORY-2520](../../record/theory.d/THEORY-2520.md) — Chunking, which stores the result of each resolved impasse as a production, is a general learning mechanism *(Proposed)* ← [CLAIM-761](../../record/claims.d/CLAIM-761.md)
+- [THEORY-2525](../../record/theory.d/THEORY-2525.md) — With a suitable tokenizer even a unigram model over tokens comes near the optimal loss on Markov data that transformers fail to learn from characters *(Proposed)* ← [CLAIM-761](../../record/claims.d/CLAIM-761.md)
+- [THEORY-2540](../../record/theory.d/THEORY-2540.md) — A program learner that alternates solving tasks with compressing its solutions into a library grows a language in which later tasks are easier to solve *(Proposed)* ← [CLAIM-761](../../record/claims.d/CLAIM-761.md)
+- [THEORY-2545](../../record/theory.d/THEORY-2545.md) — The best tokenizer differs between tasks that must be robust to language variation and tasks that must be sensitive to it *(Proposed)* ← [CLAIM-455](../../record/claims.d/CLAIM-455.md)
 - [LIT-582](../../record/literature.d/LIT-582.md) — Biological organisation as closure of constraints *(Active)* ← [CLAIM-478](../../record/claims.d/CLAIM-478.md)
 - [LIT-905](../../record/literature.d/LIT-905.md) — The Architecture of Complexity *(Active)* ← [CLAIM-478](../../record/claims.d/CLAIM-478.md)
 - [LIT-920](../../record/literature.d/LIT-920.md) — Studien über die Bildung und Umwandlung fester Körper. 1. Abhandlung: Übersättigung und Überkaltung *(Active)* ← [CLAIM-184](../../record/claims.d/CLAIM-184.md)
@@ -160,8 +169,8 @@ to the readings count as inside.
 
 - [CLAIM-463](../../record/claims.d/CLAIM-463.md): 1 relation(s) inside, 19 outside; also on distributed-agency, formal-apparatus: Restoring conditions need not restore capacity
 - [CLAIM-762](../../record/claims.d/CLAIM-762.md): 1 relation(s) inside, 17 outside; also on formal-apparatus, learned-structure: Collapsed equivalences become new distinctions
+- [CLAIM-455](../../record/claims.d/CLAIM-455.md): 1 relation(s) inside, 15 outside; also on distributed-agency, formal-apparatus: Legibility regimes ordered only per task
 - [CLAIM-569](../../record/claims.d/CLAIM-569.md): 0 relation(s) inside, 14 outside; also on readiness, realizability: Cheap to keep is not cheap to acquire
-- [CLAIM-455](../../record/claims.d/CLAIM-455.md): 0 relation(s) inside, 12 outside; also on distributed-agency, formal-apparatus: Legibility regimes ordered only per task
 - [CLAIM-295](../../record/claims.d/CLAIM-295.md): 0 relation(s) inside, 9 outside; also on records-of-inquiry: Records of justification widen sufficiency
 - [ARG-119](../../record/arguments.d/ARG-119.md): 0 relation(s) inside, 5 outside; also on learned-structure, realizability: Two-step acquisition → definition of learning
 
@@ -174,22 +183,23 @@ lines.
 
 ### CLAIM
 
-- [CLAIM-152](../../record/claims.d/CLAIM-152.md), Active (demonstrated, thesis), 91 rest on it: Sufficiency-based boundaries are target-relative [grounds [THEORY-066](../../record/theory.d/THEORY-066.md), [THEORY-073](../../record/theory.d/THEORY-073.md), [THEORY-194](../../record/theory.d/THEORY-194.md), [THEORY-202](../../record/theory.d/THEORY-202.md)]
-- [CLAIM-475](../../record/claims.d/CLAIM-475.md), Active (interpretive, thesis), 72 rest on it: Specifying is resource-bounded realization [complements [CLAIM-478](../../record/claims.d/CLAIM-478.md)]
-- [CLAIM-303](../../record/claims.d/CLAIM-303.md), Active (interpretive, thesis), 52 rest on it: Filing is worth it only when reuse covers cost [grounds [THEORY-386](../../record/theory.d/THEORY-386.md), [THEORY-389](../../record/theory.d/THEORY-389.md)]
-- [CLAIM-582](../../record/claims.d/CLAIM-582.md), Active (demonstrated, thesis), 33 rest on it: Hard constraints cannot enlarge reach [complements [CLAIM-567](../../record/claims.d/CLAIM-567.md), [CLAIM-576](../../record/claims.d/CLAIM-576.md)]
-- [CLAIM-567](../../record/claims.d/CLAIM-567.md), Active (demonstrated, thesis), 28 rest on it: Feasible, reachable and reliable are three [complements [CLAIM-582](../../record/claims.d/CLAIM-582.md)]
-- [CLAIM-761](../../record/claims.d/CLAIM-761.md), Active (interpretive, thesis), 25 rest on it: Stabilized constraints as stored work [rests_on [CLAIM-303](../../record/claims.d/CLAIM-303.md), [CLAIM-475](../../record/claims.d/CLAIM-475.md), [CLAIM-582](../../record/claims.d/CLAIM-582.md); complements [CLAIM-352](../../record/claims.d/CLAIM-352.md), [CLAIM-478](../../record/claims.d/CLAIM-478.md), [CLAIM-576](../../record/claims.d/CLAIM-576.md), [CLAIM-675](../../record/claims.d/CLAIM-675.md), [CLAIM-756](../../record/claims.d/CLAIM-756.md), [CLAIM-760](../../record/claims.d/CLAIM-760.md)]
-- [CLAIM-352](../../record/claims.d/CLAIM-352.md), Active (interpretive, thesis), 19 rest on it: Sen's two freedoms map reach and organization [complements [CLAIM-761](../../record/claims.d/CLAIM-761.md)]
-- [CLAIM-569](../../record/claims.d/CLAIM-569.md), Active (demonstrated, thesis), 19 rest on it: Cheap to keep is not cheap to acquire
-- [CLAIM-675](../../record/claims.d/CLAIM-675.md), Active (demonstrated, thesis), 17 rest on it: Assess support by capability trajectory [rests_on [CLAIM-352](../../record/claims.d/CLAIM-352.md); complements [CLAIM-673](../../record/claims.d/CLAIM-673.md), [CLAIM-761](../../record/claims.d/CLAIM-761.md)]
+- [CLAIM-152](../../record/claims.d/CLAIM-152.md), Active (demonstrated, thesis), 100 rest on it: Sufficiency-based boundaries are target-relative [grounds [THEORY-066](../../record/theory.d/THEORY-066.md), [THEORY-073](../../record/theory.d/THEORY-073.md), [THEORY-194](../../record/theory.d/THEORY-194.md), [THEORY-202](../../record/theory.d/THEORY-202.md)]
+- [CLAIM-475](../../record/claims.d/CLAIM-475.md), Active (interpretive, thesis), 82 rest on it: Specifying is resource-bounded realization [complements [CLAIM-478](../../record/claims.d/CLAIM-478.md)]
+- [CLAIM-303](../../record/claims.d/CLAIM-303.md), Active (interpretive, thesis), 55 rest on it: Filing is worth it only when reuse covers cost [grounds [THEORY-386](../../record/theory.d/THEORY-386.md), [THEORY-389](../../record/theory.d/THEORY-389.md)]
+- [CLAIM-582](../../record/claims.d/CLAIM-582.md), Active (demonstrated, thesis), 36 rest on it: Hard constraints cannot enlarge reach [complements [CLAIM-354](../../record/claims.d/CLAIM-354.md), [CLAIM-567](../../record/claims.d/CLAIM-567.md), [CLAIM-576](../../record/claims.d/CLAIM-576.md)]
+- [CLAIM-567](../../record/claims.d/CLAIM-567.md), Active (demonstrated, thesis), 30 rest on it: Feasible, reachable and reliable are three [complements [CLAIM-582](../../record/claims.d/CLAIM-582.md)]
+- [CLAIM-478](../../record/claims.d/CLAIM-478.md), Active (interpretive, thesis), 29 rest on it: Rate differences make structure [grounds [LIT-1292](../../record/literature.d/LIT-1292.md), [LIT-582](../../record/literature.d/LIT-582.md), [LIT-905](../../record/literature.d/LIT-905.md), [THEORY-2408](../../record/theory.d/THEORY-2408.md); complements [CLAIM-475](../../record/claims.d/CLAIM-475.md), [CLAIM-761](../../record/claims.d/CLAIM-761.md)]
+- [CLAIM-761](../../record/claims.d/CLAIM-761.md), Active (interpretive, thesis), 28 rest on it: Stabilized constraints as stored work [rests_on [CLAIM-303](../../record/claims.d/CLAIM-303.md), [CLAIM-475](../../record/claims.d/CLAIM-475.md), [CLAIM-582](../../record/claims.d/CLAIM-582.md); complements [CLAIM-352](../../record/claims.d/CLAIM-352.md), [CLAIM-478](../../record/claims.d/CLAIM-478.md), [CLAIM-576](../../record/claims.d/CLAIM-576.md), [CLAIM-675](../../record/claims.d/CLAIM-675.md), [CLAIM-756](../../record/claims.d/CLAIM-756.md), [CLAIM-760](../../record/claims.d/CLAIM-760.md)]
+- [CLAIM-352](../../record/claims.d/CLAIM-352.md), Active (interpretive, thesis), 20 rest on it: Sen's two freedoms map reach and organization [complements [CLAIM-354](../../record/claims.d/CLAIM-354.md), [CLAIM-761](../../record/claims.d/CLAIM-761.md)]
+- [CLAIM-569](../../record/claims.d/CLAIM-569.md), Active (demonstrated, thesis), 20 rest on it: Cheap to keep is not cheap to acquire
+- [CLAIM-675](../../record/claims.d/CLAIM-675.md), Active (demonstrated, thesis), 18 rest on it: Assess support by capability trajectory [rests_on [CLAIM-352](../../record/claims.d/CLAIM-352.md); complements [CLAIM-673](../../record/claims.d/CLAIM-673.md), [CLAIM-761](../../record/claims.d/CLAIM-761.md)]
+- [CLAIM-673](../../record/claims.d/CLAIM-673.md), Active (interpretive, thesis), 17 rest on it: An arrangement can erode the capacity to govern it [complements [CLAIM-675](../../record/claims.d/CLAIM-675.md)]
+- [CLAIM-354](../../record/claims.d/CLAIM-354.md), Active (interpretive, thesis), 16 rest on it: Free will and autonomy come in degrees [grounds [THEORY-134](../../record/theory.d/THEORY-134.md), [THEORY-654](../../record/theory.d/THEORY-654.md); complements [CLAIM-352](../../record/claims.d/CLAIM-352.md), [CLAIM-582](../../record/claims.d/CLAIM-582.md)]
 - [CLAIM-463](../../record/claims.d/CLAIM-463.md), Active (demonstrated, thesis), 16 rest on it: Restoring conditions need not restore capacity
-- [CLAIM-455](../../record/claims.d/CLAIM-455.md), Active (demonstrated, thesis), 9 rest on it: Legibility regimes ordered only per task
-- [CLAIM-673](../../record/claims.d/CLAIM-673.md), Active (interpretive, thesis), 8 rest on it: An arrangement can erode the capacity to govern it [complements [CLAIM-675](../../record/claims.d/CLAIM-675.md)]
+- [CLAIM-455](../../record/claims.d/CLAIM-455.md), Active (demonstrated, thesis), 11 rest on it: Legibility regimes ordered only per task
 - [CLAIM-407](../../record/claims.d/CLAIM-407.md), Active (demonstrated, thesis), 3 rest on it: Informational closure need not keep interventions [grounds [THEORY-424](../../record/theory.d/THEORY-424.md), [THEORY-820](../../record/theory.d/THEORY-820.md), [THEORY-848](../../record/theory.d/THEORY-848.md)]
 - [CLAIM-760](../../record/claims.d/CLAIM-760.md), Active (interpretive, thesis), 2 rest on it: Cheaper is not work saved [rests_on [CLAIM-303](../../record/claims.d/CLAIM-303.md); complements [CLAIM-761](../../record/claims.d/CLAIM-761.md)]
-- [CLAIM-478](../../record/claims.d/CLAIM-478.md), Proposed (interpretive, thesis), 26 rest on it: Rate differences make structure [grounds [LIT-1292](../../record/literature.d/LIT-1292.md), [LIT-582](../../record/literature.d/LIT-582.md), [LIT-905](../../record/literature.d/LIT-905.md), [THEORY-2408](../../record/theory.d/THEORY-2408.md); complements [CLAIM-475](../../record/claims.d/CLAIM-475.md), [CLAIM-761](../../record/claims.d/CLAIM-761.md)]
-- [CLAIM-576](../../record/claims.d/CLAIM-576.md), Proposed (interpretive, thesis), 7 rest on it: A system is its process repertoire [complements [CLAIM-582](../../record/claims.d/CLAIM-582.md), [CLAIM-761](../../record/claims.d/CLAIM-761.md)]
+- [CLAIM-576](../../record/claims.d/CLAIM-576.md), Proposed (interpretive, thesis), 9 rest on it: A system is its process repertoire [complements [CLAIM-582](../../record/claims.d/CLAIM-582.md), [CLAIM-761](../../record/claims.d/CLAIM-761.md)]
 - [CLAIM-756](../../record/claims.d/CLAIM-756.md), Proposed (demonstrated, thesis), 2 rest on it: Acquisitions valued by effects on later ones [rests_on [CLAIM-303](../../record/claims.d/CLAIM-303.md); complements [CLAIM-761](../../record/claims.d/CLAIM-761.md)]
 - [CLAIM-184](../../record/claims.d/CLAIM-184.md), Proposed (interpretive, counter), 1 rest on it: Anchors entrench early framings [grounds [LIT-920](../../record/literature.d/LIT-920.md), [THEORY-132](../../record/theory.d/THEORY-132.md), [THEORY-136](../../record/theory.d/THEORY-136.md), [THEORY-178](../../record/theory.d/THEORY-178.md)]
 - [CLAIM-762](../../record/claims.d/CLAIM-762.md), Proposed (interpretive, thesis), 1 rest on it: Collapsed equivalences become new distinctions [rests_on [CLAIM-478](../../record/claims.d/CLAIM-478.md)]
@@ -198,4 +208,15 @@ lines.
 ### ARG
 
 - [ARG-119](../../record/arguments.d/ARG-119.md), Proposed, 0 rest on it: Two-step acquisition → definition of learning
+
+## Retired, bearing on members
+
+A work's members leave out retired entries. These are the retired entries
+that still argue about a member, by a relation that tolerates retirement
+(`concludes`, `objects_to`, `undercuts`, `counterexample_to`): a Rejected
+argument for a member, a Superseded objection to one. They are listed
+whether or not they carry the work.
+
+- [ARG-125](../../record/arguments.d/ARG-125.md), Rejected, concludes [CLAIM-478](../../record/claims.d/CLAIM-478.md): Near-decomposability → rate differences
+- [ARG-240](../../record/arguments.d/ARG-240.md), Rejected, concludes [CLAIM-761](../../record/claims.d/CLAIM-761.md): Touch-scroll caching → constraints as work
 

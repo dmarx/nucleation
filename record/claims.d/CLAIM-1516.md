@@ -141,7 +141,7 @@ five centralities ("exposure, evaluative, developmental and governance
 centrality") and omitting affective centrality. It concludes: "The
 platform can acquire governance centrality without possessing the
 situated evaluative competence of the communities it integrates." That
-bears on [CLAIM-tmpwqcx4](CLAIM-tmpwqcx4.md), community appropriation, which is the owner's
+bears on [CLAIM-1931](CLAIM-1931.md), community appropriation, which is the owner's
 U29 and another segment's entry. The claim is unchanged.
 
 A43 §11 turns the claim into a remedy: "A creator might have enormous
@@ -150,7 +150,7 @@ organization might have little exposure centrality but substantial
 evaluative competence. Liquid delegation could allow the latter to
 acquire governing significance through the informed grants of others,
 rather than requiring it to become a successful attention-economy
-participant." That bears on [CLAIM-tmpww0q3](CLAIM-tmpww0q3.md), another segment's entry. The
+participant." That bears on [CLAIM-1932](CLAIM-1932.md), another segment's entry. The
 claim is unchanged.
 
 A23 §II (exchange l.7298-7316), at the owner's U18 on advertising in LLM
@@ -166,5 +166,5 @@ exchange): they are kinds of effect one node has, and only governance
 centrality is where grant applies, the others being conferral at most.
 Read with the revision the table still stands, since one assistant can
 have all five kinds of effect. A's next line, "none of this requires the
-model to communicate false information", is [CLAIM-tmp0dwr1](CLAIM-tmp0dwr1.md)'s point, not
+model to communicate false information", is [CLAIM-1865](CLAIM-1865.md)'s point, not
 this claim's. The claim is unchanged.

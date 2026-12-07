@@ -54,6 +54,6 @@ The wording is the assistant's (Claude, in this session); adopting it is the own
 
 ## Note of 2026-12-05: a productive constraint, the chain that would not cross schemes
 
-Used by [CLAIM-tmp4zmw6](../claims.d/CLAIM-tmp4zmw6.md), which reads luria's rule that a chain walks one scheme as enabling in this term's sense: it stores the work of keeping a chain's invariant checkable ([CASE-tmp5htrv](../cases.d/CASE-tmp5htrv.md)). The alternative reading of the owner's "productive constraint", [CLAIM-tmpupmix](../claims.d/CLAIM-tmpupmix.md), is productive by refusal, which this term does not name. Whether the term should take that sense too is the owner's call. The wording is the assistant's (Claude, in this session).
+Used by [CLAIM-1861](../claims.d/CLAIM-1861.md), which reads luria's rule that a chain walks one scheme as enabling in this term's sense: it stores the work of keeping a chain's invariant checkable ([CASE-464](../cases.d/CASE-464.md)). The alternative reading of the owner's "productive constraint", [CLAIM-1862](../claims.d/CLAIM-1862.md), is productive by refusal, which this term does not name. Whether the term should take that sense too is the owner's call. The wording is the assistant's (Claude, in this session).
 
-<!-- inactive-ok-file: CLAIM-tmp4zmw6 CASE-tmp5htrv CLAIM-tmpupmix — Proposed; the readings and the case that use this term -->
+<!-- inactive-ok-file: CLAIM-1861 CASE-464 CLAIM-1862 — Proposed; the readings and the case that use this term -->

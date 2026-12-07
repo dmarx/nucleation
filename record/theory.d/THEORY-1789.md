@@ -39,4 +39,4 @@ He reports that, in the public Darwin Gödel Machine logs, self-modifications di
 
 ## Note of 2026-12-05: Krier (2026), read
 
-Background, consistent, no edge. Krier (2026), read in full ([NOTE-tmp399dn](../notes.d/NOTE-tmp399dn.md)), is sceptical that self-modifying agents close the improvement loop (p.20). This reading's finding, that self-modifications did not target the failures they were shown, is consistent with that scepticism and does not test his account.
+Background, consistent, no edge. Krier (2026), read in full ([NOTE-2450](../notes.d/NOTE-2450.md)), is sceptical that self-modifying agents close the improvement loop (p.20). This reading's finding, that self-modifications did not target the failures they were shown, is consistent with that scepticism and does not test his account.

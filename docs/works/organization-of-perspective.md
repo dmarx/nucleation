@@ -16,12 +16,12 @@ None yet. A work's summary is an EXEC that carries `works: [organization-of-pers
 
 ## Members
 
-| scheme | in force | Proposed | retired | other | total |
-|---|---|---|---|---|---|
-| CLAIM | 5 | 4 | 1 | 0 | 10 |
-| QUESTION | 1 | 0 | 0 | 0 | 1 |
-| CASE | 3 | 0 | 0 | 0 | 3 |
-| ARG | 0 | 1 | 0 | 0 | 1 |
+| scheme | in force | Proposed | other | total |
+|---|---|---|---|---|
+| CLAIM | 5 | 4 | 0 | 9 |
+| QUESTION | 1 | 0 | 0 | 1 |
+| CASE | 3 | 0 | 0 | 3 |
+| ARG | 0 | 1 | 0 | 1 |
 
 ## Open questions
 
@@ -40,9 +40,9 @@ Most relied on first; the roots are usually at the top. A work has no questions 
 Members on which three or more entries rest, counted through the chain as
 luria's pending report counts.
 
-- [CLAIM-329](../../record/claims.d/CLAIM-329.md) — Persistence by transmission, not resemblance *(Active)*: 19 rest on it, interpretive
+- [CLAIM-329](../../record/claims.d/CLAIM-329.md) — Persistence by transmission, not resemblance *(Active)*: 22 rest on it, interpretive
 - [CLAIM-424](../../record/claims.d/CLAIM-424.md) — Reflexive governance is a capacity some have *(Active)*: 13 rest on it, interpretive
-- [CLAIM-418](../../record/claims.d/CLAIM-418.md) — A perspective does not make an agent *(Active)*: 11 rest on it, interpretive
+- [CLAIM-418](../../record/claims.d/CLAIM-418.md) — A perspective does not make an agent *(Active)*: 12 rest on it, interpretive
 - [CLAIM-422](../../record/claims.d/CLAIM-422.md) — A recorded correction is not a maintained one *(Active)*: 8 rest on it, interpretive
 
 Promotion candidates (Proposed, 5 or more rest on it): none.
@@ -81,7 +81,6 @@ to the readings count as inside.
 - [CLAIM-424](../../record/claims.d/CLAIM-424.md): 0 relation(s) inside, 15 outside; also on distributed-agency: Reflexive governance is a capacity some have
 - [CLAIM-423](../../record/claims.d/CLAIM-423.md): 0 relation(s) inside, 6 outside; also on distributed-agency, will-organization: Political timescales are not merely nested
 - [ARG-025](../../record/arguments.d/ARG-025.md): 1 relation(s) inside, 5 outside; also on distributed-agency: Matched trajectories → organizational self
-- [CLAIM-427](../../record/claims.d/CLAIM-427.md): 0 relation(s) inside, 1 outside; also on distributed-agency: Three grades of evidence for perspectives
 
 ## All members
 
@@ -92,15 +91,14 @@ lines.
 
 ### CLAIM
 
-- [CLAIM-329](../../record/claims.d/CLAIM-329.md), Active (interpretive, thesis), 19 rest on it: Persistence by transmission, not resemblance [complements [CLAIM-420](../../record/claims.d/CLAIM-420.md)]
+- [CLAIM-329](../../record/claims.d/CLAIM-329.md), Active (interpretive, thesis), 22 rest on it: Persistence by transmission, not resemblance [complements [CLAIM-420](../../record/claims.d/CLAIM-420.md)]
 - [CLAIM-424](../../record/claims.d/CLAIM-424.md), Active (interpretive, thesis), 13 rest on it: Reflexive governance is a capacity some have
-- [CLAIM-418](../../record/claims.d/CLAIM-418.md), Active (interpretive, thesis), 11 rest on it: A perspective does not make an agent [bears_on [QUESTION-264](../../record/questions.d/QUESTION-264.md); complements [CLAIM-417](../../record/claims.d/CLAIM-417.md), [CLAIM-430](../../record/claims.d/CLAIM-430.md)]
+- [CLAIM-418](../../record/claims.d/CLAIM-418.md), Active (interpretive, thesis), 12 rest on it: A perspective does not make an agent [bears_on [QUESTION-264](../../record/questions.d/QUESTION-264.md); complements [CLAIM-417](../../record/claims.d/CLAIM-417.md), [CLAIM-430](../../record/claims.d/CLAIM-430.md)]
 - [CLAIM-422](../../record/claims.d/CLAIM-422.md), Active (interpretive, thesis), 8 rest on it: A recorded correction is not a maintained one
 - [CLAIM-420](../../record/claims.d/CLAIM-420.md), Active (interpretive, thesis), 2 rest on it: Influence persists in three separable ways [complements [CLAIM-329](../../record/claims.d/CLAIM-329.md)]
 - [CLAIM-417](../../record/claims.d/CLAIM-417.md), Proposed (interpretive, thesis), 1 rest on it: Organizational perspectives explain the self [complements [CLAIM-355](../../record/claims.d/CLAIM-355.md), [CLAIM-418](../../record/claims.d/CLAIM-418.md), [CLAIM-430](../../record/claims.d/CLAIM-430.md)]
 - [CLAIM-423](../../record/claims.d/CLAIM-423.md), Proposed (interpretive, thesis), 1 rest on it: Political timescales are not merely nested
 - [CLAIM-355](../../record/claims.d/CLAIM-355.md), Proposed (interpretive, thesis), 0 rest on it: The single owner of a response is constructed [grounds [THEORY-064](../../record/theory.d/THEORY-064.md), [THEORY-125](../../record/theory.d/THEORY-125.md), [THEORY-691](../../record/theory.d/THEORY-691.md); complements [CLAIM-417](../../record/claims.d/CLAIM-417.md)]
-- [CLAIM-427](../../record/claims.d/CLAIM-427.md), Superseded (interpretive, thesis), 0 rest on it: Three grades of evidence for perspectives
 - [CLAIM-430](../../record/claims.d/CLAIM-430.md), Proposed (interpretive, thesis), 0 rest on it: Taking part can precede reinterpretation [complements [CLAIM-417](../../record/claims.d/CLAIM-417.md), [CLAIM-418](../../record/claims.d/CLAIM-418.md)]
 
 ### QUESTION
@@ -116,4 +114,14 @@ lines.
 ### ARG
 
 - [ARG-025](../../record/arguments.d/ARG-025.md), Proposed, 0 rest on it: Matched trajectories → organizational self [concludes [CLAIM-417](../../record/claims.d/CLAIM-417.md)]
+
+## Retired, bearing on members
+
+A work's members leave out retired entries. These are the retired entries
+that still argue about a member, by a relation that tolerates retirement
+(`concludes`, `objects_to`, `undercuts`, `counterexample_to`): a Rejected
+argument for a member, a Superseded objection to one. They are listed
+whether or not they carry the work.
+
+- [ARG-047](../../record/arguments.d/ARG-047.md), Rejected, concludes [CLAIM-418](../../record/claims.d/CLAIM-418.md): Bencherki et al. → perspective makes no agent
 

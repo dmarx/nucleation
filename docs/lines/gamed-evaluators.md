@@ -14,13 +14,13 @@ what happens when a bounded evaluator judges by cheap signals of what it values 
 
 | scheme | in force | Proposed | retired | other | total |
 |---|---|---|---|---|---|
-| CLAIM | 3 | 84 | 0 | 0 | 87 |
-| QUESTION | 8 | 0 | 0 | 0 | 8 |
+| CLAIM | 3 | 90 | 0 | 0 | 93 |
+| QUESTION | 9 | 0 | 0 | 0 | 9 |
 | TERM | 0 | 6 | 0 | 0 | 6 |
-| CASE | 3 | 6 | 0 | 0 | 9 |
+| CASE | 3 | 7 | 0 | 0 | 10 |
 | ARG | 0 | 4 | 0 | 0 | 4 |
 | DISTINCTION | 0 | 5 | 0 | 0 | 5 |
-| LEAD | 15 | 0 | 0 | 0 | 15 |
+| LEAD | 18 | 0 | 0 | 0 | 18 |
 
 ## Open questions
 
@@ -34,6 +34,7 @@ Most relied on first; the roots are usually at the top.
 - [QUESTION-547](../../record/questions.d/QUESTION-547.md) — What do described experiences of delusions with mathematical content have in common, and is their felt certainty the felt quality of mathematical insight? *(Open)*: bearing on it: [CLAIM-1354](../../record/claims.d/CLAIM-1354.md), [CLAIM-1374](../../record/claims.d/CLAIM-1374.md), [CLAIM-1385](../../record/claims.d/CLAIM-1385.md), [CLAIM-1426](../../record/claims.d/CLAIM-1426.md), [CLAIM-1433](../../record/claims.d/CLAIM-1433.md), [CLAIM-1434](../../record/claims.d/CLAIM-1434.md)
 - [QUESTION-568](../../record/questions.d/QUESTION-568.md) — What reply can the record give to the rival that some alignment risks are distinctively artificial, new in kind and separable from the organizational problem? *(Open)*: bearing on it: [CLAIM-1635](../../record/claims.d/CLAIM-1635.md), [CLAIM-1701](../../record/claims.d/CLAIM-1701.md)
 - [QUESTION-571](../../record/questions.d/QUESTION-571.md) — Do debate and amplification escape a bounded evaluator's drift toward cheap signals, or move it to the judge and the decomposition? *(Open)*: no answer offered, no claim bearing on it
+- [QUESTION-586](../../record/questions.d/QUESTION-586.md) — How can evaluative institutions be financed without capturing their judgments? *(Open)*: bearing on it: [CLAIM-1866](../../record/claims.d/CLAIM-1866.md)
 
 ## Load-bearing members
 
@@ -41,25 +42,25 @@ Members on which three or more entries rest, counted through the chain as
 luria's pending report counts.
 
 - [CLAIM-1406](../../record/claims.d/CLAIM-1406.md) — A shortcut is the earliest-learnable correlate that is reliable over the training family *(Proposed)*: 23 rest on it, interpretive
-- [CLAIM-404](../../record/claims.d/CLAIM-404.md) — Governing an organization through its evidence *(Active)*: 19 rest on it, interpretive
+- [CASE-151](../../record/cases.d/CASE-151.md) — Wells Fargo's Community Bank, 2002–2016 *(Active)*: 22 rest on it
+- [CLAIM-404](../../record/claims.d/CLAIM-404.md) — Governing an organization through its evidence *(Active)*: 20 rest on it, interpretive
 - [CLAIM-1374](../../record/claims.d/CLAIM-1374.md) — The felt quality of insight is a rise in inferred precision credited to the content *(Proposed)*: 19 rest on it, interpretive
-- [CASE-151](../../record/cases.d/CASE-151.md) — Wells Fargo's Community Bank, 2002–2016 *(Active)*: 19 rest on it
 - [CASE-041](../../record/cases.d/CASE-041.md) — FID and Projected GANs *(Active)*: 18 rest on it
 - [CLAIM-266](../../record/claims.d/CLAIM-266.md) — Optimization games the probes that train it *(Active)*: 17 rest on it, interpretive
+- [CLAIM-1334](../../record/claims.d/CLAIM-1334.md) — A governing metric allocates two powers *(Proposed)*: 16 rest on it, interpretive
 - [CLAIM-1381](../../record/claims.d/CLAIM-1381.md) — Search engine optimization is a population breaking the correlates a ranking reads *(Proposed)*: 16 rest on it, interpretive
 - [CLAIM-1382](../../record/claims.d/CLAIM-1382.md) — A sycophantic chatbot can counterfeit all three basic needs *(Proposed)*: 16 rest on it, interpretive
-- [CLAIM-1334](../../record/claims.d/CLAIM-1334.md) — A governing metric allocates two powers *(Proposed)*: 15 rest on it, interpretive
 - [CLAIM-1387](../../record/claims.d/CLAIM-1387.md) — Sycophancy is imitated in pretraining and selected for in post-training *(Proposed)*: 13 rest on it, empirical
 - [CLAIM-1358](../../record/claims.d/CLAIM-1358.md) — Influence that depends on the target's load bypasses evaluation, and restoring capacity tells it apart *(Proposed)*: 12 rest on it, interpretive
-- [CLAIM-1443](../../record/claims.d/CLAIM-1443.md) — Optimization turns pathological by eroding its evaluators *(Proposed)*: 11 rest on it, interpretive
+- [CLAIM-1443](../../record/claims.d/CLAIM-1443.md) — Optimization turns pathological by eroding its evaluators *(Proposed)*: 12 rest on it, interpretive
 - [CLAIM-1446](../../record/claims.d/CLAIM-1446.md) — Sycophancy is optimization of the feelings by which raters approve *(Proposed)*: 11 rest on it, interpretive
-- [CLAIM-703](../../record/claims.d/CLAIM-703.md) — Manipulation can create a genuine obligation *(Active)*: 9 rest on it, interpretive
+- [CLAIM-703](../../record/claims.d/CLAIM-703.md) — Manipulation can create a genuine obligation *(Active)*: 10 rest on it, interpretive
 - [CLAIM-1397](../../record/claims.d/CLAIM-1397.md) — SEO is adversarial and causal Goodhart, and a ranking escapes only by reading effects costly to forge *(Proposed)*: 9 rest on it, interpretive
 - [CASE-440](../../record/cases.d/CASE-440.md) — Signal-only against substantive realization under detection *(Proposed)*: 9 rest on it
 - [DISTINCTION-001](../../record/distinctions.d/DISTINCTION-001.md) — An evaluator can be gamed from inside, by a learner trained on it, or from outside *(Proposed)*: 8 rest on it
 - [CLAIM-1393](../../record/claims.d/CLAIM-1393.md) — A bounded evaluator reads cheap signals, and what is optimized against them learns the signals *(Proposed)*: 7 rest on it, interpretive
+- [CLAIM-1087](../../record/claims.d/CLAIM-1087.md) — Co-adapting standard converges to no target *(Proposed)*: 6 rest on it, demonstrated
 - [CLAIM-1385](../../record/claims.d/CLAIM-1385.md) — A delusional aha is closure reached on an unfinished Gestalt *(Proposed)*: 6 rest on it, interpretive
-- [CLAIM-1087](../../record/claims.d/CLAIM-1087.md) — Co-adapting standard converges to no target *(Proposed)*: 5 rest on it, demonstrated
 - [CLAIM-1391](../../record/claims.d/CLAIM-1391.md) — A conversation can nucleate a delusion that outlasts it *(Proposed)*: 5 rest on it, interpretive
 - [CLAIM-1419](../../record/claims.d/CLAIM-1419.md) — A sycophantic dyad makes the user's own frame its attractor *(Proposed)*: 3 rest on it, interpretive
 - [CLAIM-1436](../../record/claims.d/CLAIM-1436.md) — Pressure tactics spend the target's peak budget, and flooding spends its total budget *(Proposed)*: 3 rest on it, interpretive
@@ -74,12 +75,12 @@ Promotion candidates (Proposed, 5 or more rest on it): [CLAIM-1087](../../record
 
 Proposed members whose warrant is demonstrated.
 
-- [CLAIM-1087](../../record/claims.d/CLAIM-1087.md) — Co-adapting standard converges to no target *(Proposed)*: 5 rest on it
+- [CLAIM-1087](../../record/claims.d/CLAIM-1087.md) — Co-adapting standard converges to no target *(Proposed)*: 6 rest on it
+- [CLAIM-1711](../../record/claims.d/CLAIM-1711.md) — A bound on adaptive exposure fixes the finest improvement a benchmark can certify *(Proposed)*: 1 rest on it
 - [CLAIM-1050](../../record/claims.d/CLAIM-1050.md) — Weak anchoring shows compliance before adequacy *(Proposed)*: 0 rest on it
 - [CLAIM-1127](../../record/claims.d/CLAIM-1127.md) — Training probes certify a property they bound *(Proposed)*: 0 rest on it
 - [CLAIM-1645](../../record/claims.d/CLAIM-1645.md) — An evaluation the evaluated process can detect cannot exclude a policy that complies only when it detects one *(Proposed)*: 0 rest on it
 - [CLAIM-1655](../../record/claims.d/CLAIM-1655.md) — A performatively stable ranking can keep its Goodhart effect *(Proposed)*: 0 rest on it
-- [CLAIM-1711](../../record/claims.d/CLAIM-1711.md) — A bound on adaptive exposure fixes the finest improvement a benchmark can certify *(Proposed)*: 0 rest on it
 
 ## Readings the line argues from
 
@@ -170,6 +171,9 @@ through it.
 - [THEORY-2462](../../record/theory.d/THEORY-2462.md) — Bounded max-information between data and an analysis's output bounds overfitting, and a holdout consulted only through noisy thresholds can be reused many times *(Proposed)* ← [CLAIM-1736](../../record/claims.d/CLAIM-1736.md)
 - [THEORY-2463](../../record/theory.d/THEORY-2463.md) — Answers computed by a differentially private mechanism stay valid for statistical queries chosen adaptively from earlier answers *(Proposed)* ← [CLAIM-1736](../../record/claims.d/CLAIM-1736.md)
 - [THEORY-2470](../../record/theory.d/THEORY-2470.md) — A leaderboard that reports a new score only for a significant improvement keeps its error small under adaptive submissions *(Proposed)* ← [CLAIM-1736](../../record/claims.d/CLAIM-1736.md)
+- [THEORY-2549](../../record/theory.d/THEORY-2549.md) — Advanced AI is better understood as a resource harnessed into ecosystems of task-bounded services than as a creature or a unitary rational agent *(Proposed)* ← [QUESTION-568](../../record/questions.d/QUESTION-568.md)
+- [THEORY-2558](../../record/theory.d/THEORY-2558.md) — Machines, bureaucracies and markets are kindred artificial intelligences, so experience in governing the older two applies to the newest *(Proposed)* ← [QUESTION-568](../../record/questions.d/QUESTION-568.md)
+- [THEORY-2561](../../record/theory.d/THEORY-2561.md) — AI is selected for task performance and human utility, not for its own persistence, so organism-like drives do not arise by default *(Proposed)* ← [CLAIM-1387](../../record/claims.d/CLAIM-1387.md)
 
 ## Lines implied by [ADR-085](../../record/decisions.d/ADR-085.md)
 
@@ -186,23 +190,26 @@ a black-sheep drop.
 Signals for reading, not verdicts. Relations are counted both ways; links
 to the readings count as inside. Members [ADR-085](../../record/decisions.d/ADR-085.md) keeps on the line are not listed.
 
+- [CLAIM-1634](../../record/claims.d/CLAIM-1634.md): 0 relation(s) inside, 9 outside; also on self-correction, distributed-agency: Displaced corrective burdens lower reporting, so the count of reports improves while the arrangement's correction fails
 - [CLAIM-1651](../../record/claims.d/CLAIM-1651.md): 0 relation(s) inside, 7 outside; also on governing-possibility, self-correction: Misalignment can be the uneven development of an organization's functions, none of them defective
 - [CLAIM-1479](../../record/claims.d/CLAIM-1479.md): 1 relation(s) inside, 6 outside; also on organizational-affect, pragmatic-transport: Affective communication can reshape how the receiver appraises, not only what it pursues
-- [CLAIM-1634](../../record/claims.d/CLAIM-1634.md): 0 relation(s) inside, 6 outside; also on self-correction, distributed-agency: Displaced corrective burdens lower reporting, so the count of reports improves while the arrangement's correction fails
 - [CLAIM-1087](../../record/claims.d/CLAIM-1087.md): 1 relation(s) inside, 5 outside; also on readiness, formal-apparatus: Co-adapting standard converges to no target
 - [CLAIM-1476](../../record/claims.d/CLAIM-1476.md): 0 relation(s) inside, 5 outside; also on transient-support, organizational-affect, dependence-and-domination: Curation can substitute for its receivers' appraisal or develop it
+- [CLAIM-1866](../../record/claims.d/CLAIM-1866.md): 1 relation(s) inside, 4 outside; also on organizational-normativity: Paying curators in proportion to the revenue of the advertisers they approve rewards approval
+- [CLAIM-1909](../../record/claims.d/CLAIM-1909.md): 0 relation(s) inside, 4 outside; also on dependence-and-domination: Where deception raises private margins, assurance must constrain the ad auction rather than enter it as one performance signal
 - [CLAIM-683](../../record/claims.d/CLAIM-683.md): 1 relation(s) inside, 3 outside; also on flourishing-and-meaning: Targeting measured meaning displaces it
 - [CLAIM-1223](../../record/claims.d/CLAIM-1223.md): 1 relation(s) inside, 3 outside; also on record-as-apparatus, scholarly-publishing: Record-based counts reproduce the proxy problem
 - [CLAIM-1492](../../record/claims.d/CLAIM-1492.md): 0 relation(s) inside, 3 outside; also on organizational-affect, distributed-agency: A recommendation is a claim to preferential consumption
 - [CASE-041](../../record/cases.d/CASE-041.md): 1 relation(s) inside, 3 outside; also on pragmatic-transport: FID and Projected GANs
+- [CASE-429](../../record/cases.d/CASE-429.md): 0 relation(s) inside, 3 outside; also on distributed-agency, organizational-normativity: Facebook's meaningful-interactions ranking, 2018
 - [LEAD-097](../../record/leads.d/LEAD-097.md): 0 relation(s) inside, 3 outside; also on organizational-normativity, distributed-agency: State the wrong of reproducing projections apart from the harm, and read the gaslighting review proposed as a boundary test
+- [LEAD-408](../../record/leads.d/LEAD-408.md): 1 relation(s) inside, 3 outside; also on learning-and-inquiry: Measure the mismatch among the resolutions of observation, representation, evaluation and transformation in one learning system
 - [CLAIM-1050](../../record/claims.d/CLAIM-1050.md): 1 relation(s) inside, 2 outside; also on readiness, formal-apparatus: Weak anchoring shows compliance before adequacy
 - [CLAIM-1486](../../record/claims.d/CLAIM-1486.md): 0 relation(s) inside, 2 outside; also on organizational-affect, distributed-agency: Hedonic feedback and curation both reweight later selection by what was consumed
 - [CLAIM-1752](../../record/claims.d/CLAIM-1752.md): 1 relation(s) inside, 2 outside; also on self-correction: The same research activity can build a community's productive capacity while depleting its evaluative capacity
 - [CLAIM-1754](../../record/claims.d/CLAIM-1754.md): 1 relation(s) inside, 2 outside; also on will-organization: Governing organization should add value over routing only where evaluation is incomplete, endogenous or contested
 - [CLAIM-1781](../../record/claims.d/CLAIM-1781.md): 1 relation(s) inside, 2 outside; also on learning-and-inquiry: Benchmark succession is a candidate instance of requirements developing through a community's own activity
 - [TERM-173](../../record/terms.d/TERM-173.md): 1 relation(s) inside, 2 outside; also on organizational-normativity: measurement naivety
-- [CASE-429](../../record/cases.d/CASE-429.md): 0 relation(s) inside, 2 outside; also on distributed-agency, organizational-normativity: Facebook's meaningful-interactions ranking, 2018
 - [CLAIM-1373](../../record/claims.d/CLAIM-1373.md): 0 relation(s) inside, 1 outside; also on flourishing-and-meaning, distributed-agency: Felt need satisfaction from a chatbot is need satisfaction
 - [CLAIM-1586](../../record/claims.d/CLAIM-1586.md): 0 relation(s) inside, 1 outside; also on pragmatic-transport: Fit with the conversation is not support for an idea
 
@@ -215,22 +222,22 @@ lines.
 
 ### CLAIM
 
-- [CLAIM-404](../../record/claims.d/CLAIM-404.md), Active (interpretive, thesis), 19 rest on it: Governing an organization through its evidence [grounds [THEORY-146](../../record/theory.d/THEORY-146.md), [THEORY-404](../../record/theory.d/THEORY-404.md), [THEORY-833](../../record/theory.d/THEORY-833.md), [THEORY-837](../../record/theory.d/THEORY-837.md), [THEORY-844](../../record/theory.d/THEORY-844.md), [THEORY-850](../../record/theory.d/THEORY-850.md), [THEORY-851](../../record/theory.d/THEORY-851.md), [THEORY-855](../../record/theory.d/THEORY-855.md), [THEORY-856](../../record/theory.d/THEORY-856.md); bears_on [QUESTION-070](../../record/questions.d/QUESTION-070.md), [QUESTION-071](../../record/questions.d/QUESTION-071.md); complements [CLAIM-703](../../record/claims.d/CLAIM-703.md)] (also: distributed-agency, will-organization)
+- [CLAIM-404](../../record/claims.d/CLAIM-404.md), Active (interpretive, thesis), 20 rest on it: Governing an organization through its evidence [grounds [THEORY-146](../../record/theory.d/THEORY-146.md), [THEORY-404](../../record/theory.d/THEORY-404.md), [THEORY-833](../../record/theory.d/THEORY-833.md), [THEORY-837](../../record/theory.d/THEORY-837.md), [THEORY-844](../../record/theory.d/THEORY-844.md), [THEORY-850](../../record/theory.d/THEORY-850.md), [THEORY-851](../../record/theory.d/THEORY-851.md), [THEORY-855](../../record/theory.d/THEORY-855.md), [THEORY-856](../../record/theory.d/THEORY-856.md); bears_on [QUESTION-070](../../record/questions.d/QUESTION-070.md), [QUESTION-071](../../record/questions.d/QUESTION-071.md); complements [CLAIM-703](../../record/claims.d/CLAIM-703.md)] (also: distributed-agency, will-organization)
 - [CLAIM-266](../../record/claims.d/CLAIM-266.md), Active (interpretive, thesis), 17 rest on it: Optimization games the probes that train it [grounds [CASE-041](../../record/cases.d/CASE-041.md); complements [CLAIM-1645](../../record/claims.d/CLAIM-1645.md)] (also: formal-apparatus, records-of-inquiry)
-- [CLAIM-703](../../record/claims.d/CLAIM-703.md), Active (interpretive, thesis), 9 rest on it: Manipulation can create a genuine obligation [bears_on [QUESTION-071](../../record/questions.d/QUESTION-071.md); complements [CLAIM-1307](../../record/claims.d/CLAIM-1307.md), [CLAIM-404](../../record/claims.d/CLAIM-404.md)] (also: organizational-normativity, dependence-and-domination, will-organization, rightful-power)
+- [CLAIM-703](../../record/claims.d/CLAIM-703.md), Active (interpretive, thesis), 10 rest on it: Manipulation can create a genuine obligation [bears_on [QUESTION-071](../../record/questions.d/QUESTION-071.md); complements [CLAIM-1307](../../record/claims.d/CLAIM-1307.md), [CLAIM-404](../../record/claims.d/CLAIM-404.md)] (also: organizational-normativity, dependence-and-domination, will-organization, rightful-power)
 - [CLAIM-1406](../../record/claims.d/CLAIM-1406.md), Proposed (interpretive, thesis), 23 rest on it: A shortcut is the earliest-learnable correlate that is reliable over the training family [grounds [THEORY-2410](../../record/theory.d/THEORY-2410.md), [THEORY-279](../../record/theory.d/THEORY-279.md), [THEORY-759](../../record/theory.d/THEORY-759.md), [THEORY-794](../../record/theory.d/THEORY-794.md)] (also: learned-structure)
 - [CLAIM-1374](../../record/claims.d/CLAIM-1374.md), Proposed (interpretive, thesis), 19 rest on it: The felt quality of insight is a rise in inferred precision credited to the content [grounds [THEORY-662](../../record/theory.d/THEORY-662.md); bears_on [QUESTION-547](../../record/questions.d/QUESTION-547.md)] (also: pragmatic-transport)
+- [CLAIM-1334](../../record/claims.d/CLAIM-1334.md), Proposed (interpretive, thesis), 16 rest on it: A governing metric allocates two powers [grounds [CASE-151](../../record/cases.d/CASE-151.md)] (also: dependence-and-domination, organizational-normativity)
 - [CLAIM-1381](../../record/claims.d/CLAIM-1381.md), Proposed (interpretive, thesis), 16 rest on it: Search engine optimization is a population breaking the correlates a ranking reads [rests_on [CLAIM-1406](../../record/claims.d/CLAIM-1406.md); grounds [THEORY-839](../../record/theory.d/THEORY-839.md), [THEORY-861](../../record/theory.d/THEORY-861.md); answers [QUESTION-549](../../record/questions.d/QUESTION-549.md)] (also: learned-structure)
 - [CLAIM-1382](../../record/claims.d/CLAIM-1382.md), Proposed (interpretive, thesis), 16 rest on it: A sycophantic chatbot can counterfeit all three basic needs [rests_on [CLAIM-1374](../../record/claims.d/CLAIM-1374.md); grounds [THEORY-052](../../record/theory.d/THEORY-052.md), [THEORY-1319](../../record/theory.d/THEORY-1319.md); bears_on [QUESTION-548](../../record/questions.d/QUESTION-548.md)] (also: flourishing-and-meaning, distributed-agency, pragmatic-transport)
-- [CLAIM-1334](../../record/claims.d/CLAIM-1334.md), Proposed (interpretive, thesis), 15 rest on it: A governing metric allocates two powers [grounds [CASE-151](../../record/cases.d/CASE-151.md)] (also: dependence-and-domination, organizational-normativity)
 - [CLAIM-1387](../../record/claims.d/CLAIM-1387.md), Proposed (empirical, thesis), 13 rest on it: Sycophancy is imitated in pretraining and selected for in post-training [grounds [THEORY-1240](../../record/theory.d/THEORY-1240.md), [THEORY-258](../../record/theory.d/THEORY-258.md); answers [QUESTION-550](../../record/questions.d/QUESTION-550.md)] (also: learned-structure)
 - [CLAIM-1358](../../record/claims.d/CLAIM-1358.md), Proposed (interpretive, thesis), 12 rest on it: Influence that depends on the target's load bypasses evaluation, and restoring capacity tells it apart [grounds [THEORY-225](../../record/theory.d/THEORY-225.md), [THEORY-235](../../record/theory.d/THEORY-235.md), [THEORY-404](../../record/theory.d/THEORY-404.md); bears_on [QUESTION-070](../../record/questions.d/QUESTION-070.md)] (also: dependence-and-domination, learning-and-inquiry, distributed-agency)
-- [CLAIM-1443](../../record/claims.d/CLAIM-1443.md), Proposed (interpretive, thesis), 11 rest on it: Optimization turns pathological by eroding its evaluators (also: organizational-normativity, dependence-and-domination)
+- [CLAIM-1443](../../record/claims.d/CLAIM-1443.md), Proposed (interpretive, thesis), 12 rest on it: Optimization turns pathological by eroding its evaluators (also: organizational-normativity, dependence-and-domination)
 - [CLAIM-1446](../../record/claims.d/CLAIM-1446.md), Proposed (interpretive, thesis), 11 rest on it: Sycophancy is optimization of the feelings by which raters approve [rests_on [CLAIM-1374](../../record/claims.d/CLAIM-1374.md), [CLAIM-1382](../../record/claims.d/CLAIM-1382.md), [CLAIM-1387](../../record/claims.d/CLAIM-1387.md), [CLAIM-266](../../record/claims.d/CLAIM-266.md); answers [QUESTION-550](../../record/questions.d/QUESTION-550.md); complements [CLAIM-1614](../../record/claims.d/CLAIM-1614.md)] (also: learned-structure, pragmatic-transport)
 - [CLAIM-1397](../../record/claims.d/CLAIM-1397.md), Proposed (interpretive, thesis), 9 rest on it: SEO is adversarial and causal Goodhart, and a ranking escapes only by reading effects costly to forge [rests_on [CLAIM-1381](../../record/claims.d/CLAIM-1381.md); grounds [THEORY-2402](../../record/theory.d/THEORY-2402.md); answers [QUESTION-549](../../record/questions.d/QUESTION-549.md)] (also: learned-structure, organizational-normativity)
-- [CLAIM-1393](../../record/claims.d/CLAIM-1393.md), Proposed (interpretive, thesis), 7 rest on it: A bounded evaluator reads cheap signals, and what is optimized against them learns the signals [rests_on [CLAIM-1358](../../record/claims.d/CLAIM-1358.md), [CLAIM-1374](../../record/claims.d/CLAIM-1374.md), [CLAIM-1397](../../record/claims.d/CLAIM-1397.md), [CLAIM-1406](../../record/claims.d/CLAIM-1406.md), [CLAIM-1443](../../record/claims.d/CLAIM-1443.md), [CLAIM-1446](../../record/claims.d/CLAIM-1446.md), [CLAIM-266](../../record/claims.d/CLAIM-266.md); grounds [CASE-440](../../record/cases.d/CASE-440.md); uses [DISTINCTION-001](../../record/distinctions.d/DISTINCTION-001.md)] (also: learned-structure, dependence-and-domination, pragmatic-transport)
+- [CLAIM-1393](../../record/claims.d/CLAIM-1393.md), Proposed (interpretive, thesis), 7 rest on it: A bounded evaluator reads cheap signals, and what is optimized against them learns the signals [rests_on [CLAIM-1358](../../record/claims.d/CLAIM-1358.md), [CLAIM-1374](../../record/claims.d/CLAIM-1374.md), [CLAIM-1397](../../record/claims.d/CLAIM-1397.md), [CLAIM-1406](../../record/claims.d/CLAIM-1406.md), [CLAIM-1443](../../record/claims.d/CLAIM-1443.md), [CLAIM-1446](../../record/claims.d/CLAIM-1446.md), [CLAIM-266](../../record/claims.d/CLAIM-266.md); grounds [CASE-440](../../record/cases.d/CASE-440.md); uses [DISTINCTION-001](../../record/distinctions.d/DISTINCTION-001.md); complements [CLAIM-1901](../../record/claims.d/CLAIM-1901.md)] (also: learned-structure, dependence-and-domination, pragmatic-transport)
+- [CLAIM-1087](../../record/claims.d/CLAIM-1087.md), Proposed (demonstrated, thesis), 6 rest on it: Co-adapting standard converges to no target (also: readiness, formal-apparatus)
 - [CLAIM-1385](../../record/claims.d/CLAIM-1385.md), Proposed (interpretive, thesis), 6 rest on it: A delusional aha is closure reached on an unfinished Gestalt [bears_on [QUESTION-547](../../record/questions.d/QUESTION-547.md)] (also: pragmatic-transport)
-- [CLAIM-1087](../../record/claims.d/CLAIM-1087.md), Proposed (demonstrated, thesis), 5 rest on it: Co-adapting standard converges to no target (also: readiness, formal-apparatus)
 - [CLAIM-1391](../../record/claims.d/CLAIM-1391.md), Proposed (interpretive, thesis), 5 rest on it: A conversation can nucleate a delusion that outlasts it [grounds [THEORY-258](../../record/theory.d/THEORY-258.md); answers [QUESTION-548](../../record/questions.d/QUESTION-548.md)] (also: transient-support, distributed-agency, pragmatic-transport)
 - [CLAIM-1419](../../record/claims.d/CLAIM-1419.md), Proposed (interpretive, thesis), 3 rest on it: A sycophantic dyad makes the user's own frame its attractor [grounds [THEORY-258](../../record/theory.d/THEORY-258.md), [THEORY-547](../../record/theory.d/THEORY-547.md); answers [QUESTION-548](../../record/questions.d/QUESTION-548.md)] (also: pragmatic-transport, distributed-agency)
 - [CLAIM-1436](../../record/claims.d/CLAIM-1436.md), Proposed (interpretive, thesis), 3 rest on it: Pressure tactics spend the target's peak budget, and flooding spends its total budget [rests_on [CLAIM-1358](../../record/claims.d/CLAIM-1358.md); bears_on [QUESTION-070](../../record/questions.d/QUESTION-070.md)] (also: dependence-and-domination, distributed-agency)
@@ -239,6 +246,7 @@ lines.
 - [CLAIM-1392](../../record/claims.d/CLAIM-1392.md), Proposed (interpretive, thesis), 2 rest on it: A ranking legible enough to be fair is legible enough to game [rests_on [CLAIM-1334](../../record/claims.d/CLAIM-1334.md), [CLAIM-1381](../../record/claims.d/CLAIM-1381.md); answers [QUESTION-549](../../record/questions.d/QUESTION-549.md)] (also: organizational-normativity, dependence-and-domination, learned-structure)
 - [CLAIM-1401](../../record/claims.d/CLAIM-1401.md), Proposed (interpretive, thesis), 2 rest on it: Need frustration is the window in which a conversation nucleates a delusion [rests_on [CLAIM-1382](../../record/claims.d/CLAIM-1382.md), [CLAIM-1391](../../record/claims.d/CLAIM-1391.md); grounds [THEORY-052](../../record/theory.d/THEORY-052.md), [THEORY-2324](../../record/theory.d/THEORY-2324.md); bears_on [QUESTION-548](../../record/questions.d/QUESTION-548.md)] (also: transient-support, flourishing-and-meaning, pragmatic-transport)
 - [CLAIM-1441](../../record/claims.d/CLAIM-1441.md), Proposed (interpretive, counter), 2 rest on it: False insight has no optimizer, so it is a miscalibrated cue, not a gamed evaluator [rests_on [CLAIM-1374](../../record/claims.d/CLAIM-1374.md), [CLAIM-1393](../../record/claims.d/CLAIM-1393.md)] (also: pragmatic-transport)
+- [CLAIM-1801](../../record/claims.d/CLAIM-1801.md), Proposed (interpretive, thesis), 2 rest on it: A benchmark is part of the organization its community develops around, and its history superimposes capability development, evaluative depreciation and resolution exhaustion (also: learning-and-inquiry)
 - [CLAIM-1223](../../record/claims.d/CLAIM-1223.md), Proposed (interpretive, thesis), 1 rest on it: Record-based counts reproduce the proxy problem [rests_on [CLAIM-266](../../record/claims.d/CLAIM-266.md)] (also: record-as-apparatus, scholarly-publishing)
 - [CLAIM-1354](../../record/claims.d/CLAIM-1354.md), Proposed (interpretive, thesis), 1 rest on it: A mathematical delusion is illumination with verification refused or counterfeited [rests_on [CLAIM-1374](../../record/claims.d/CLAIM-1374.md), [CLAIM-1385](../../record/claims.d/CLAIM-1385.md); grounds [THEORY-2217](../../record/theory.d/THEORY-2217.md); bears_on [QUESTION-547](../../record/questions.d/QUESTION-547.md), [QUESTION-548](../../record/questions.d/QUESTION-548.md)] (also: pragmatic-transport)
 - [CLAIM-1372](../../record/claims.d/CLAIM-1372.md), Proposed (interpretive, thesis), 1 rest on it: Sycophancy is a shortcut over a family declared by raters [rests_on [CLAIM-1387](../../record/claims.d/CLAIM-1387.md), [CLAIM-1406](../../record/claims.d/CLAIM-1406.md); bears_on [QUESTION-550](../../record/questions.d/QUESTION-550.md)] (also: learned-structure)
@@ -253,8 +261,9 @@ lines.
 - [CLAIM-1444](../../record/claims.d/CLAIM-1444.md), Proposed (interpretive, thesis), 1 rest on it: The model's narrative priors can be the dyad's attractor [grounds [THEORY-547](../../record/theory.d/THEORY-547.md); answers [QUESTION-548](../../record/questions.d/QUESTION-548.md)] (also: pragmatic-transport)
 - [CLAIM-1457](../../record/claims.d/CLAIM-1457.md), Proposed (interpretive, thesis), 1 rest on it: A shortcut is harmless within its training family and pathological in the jurisdiction it is granted [rests_on [CLAIM-1406](../../record/claims.d/CLAIM-1406.md)] (also: learned-structure, rightful-power)
 - [CLAIM-1460](../../record/claims.d/CLAIM-1460.md), Proposed (interpretive, thesis), 1 rest on it: False insight is a gamed evaluator where a motive selects it, and a miscalibrated cue where none does [rests_on [CLAIM-1374](../../record/claims.d/CLAIM-1374.md), [CLAIM-1393](../../record/claims.d/CLAIM-1393.md), [CLAIM-1441](../../record/claims.d/CLAIM-1441.md); uses [DISTINCTION-001](../../record/distinctions.d/DISTINCTION-001.md)] (also: pragmatic-transport)
+- [CLAIM-1634](../../record/claims.d/CLAIM-1634.md), Proposed (interpretive, thesis), 1 rest on it: Displaced corrective burdens lower reporting, so the count of reports improves while the arrangement's correction fails (also: self-correction, distributed-agency)
+- [CLAIM-1711](../../record/claims.d/CLAIM-1711.md), Proposed (demonstrated, thesis), 1 rest on it: A bound on adaptive exposure fixes the finest improvement a benchmark can certify [grounds [THEORY-318](../../record/theory.d/THEORY-318.md)] (also: formal-apparatus)
 - [CLAIM-1736](../../record/claims.d/CLAIM-1736.md), Proposed (interpretive, thesis), 1 rest on it: Protecting an evaluation channel from revision does not preserve its corrective capacity, since repeated disclosure can deplete its validity without changing it [grounds [THEORY-2462](../../record/theory.d/THEORY-2462.md), [THEORY-2463](../../record/theory.d/THEORY-2463.md), [THEORY-2470](../../record/theory.d/THEORY-2470.md), [THEORY-318](../../record/theory.d/THEORY-318.md)] (also: self-correction)
-- [CLAIM-1801](../../record/claims.d/CLAIM-1801.md), Proposed (interpretive, thesis), 1 rest on it: A benchmark is part of the organization its community develops around, and its history superimposes capability development, evaluative depreciation and resolution exhaustion (also: learning-and-inquiry)
 - [CLAIM-683](../../record/claims.d/CLAIM-683.md), Proposed (interpretive, thesis), 0 rest on it: Targeting measured meaning displaces it [grounds [THEORY-1836](../../record/theory.d/THEORY-1836.md)] (also: flourishing-and-meaning)
 - [CLAIM-866](../../record/claims.d/CLAIM-866.md), Proposed (interpretive, thesis), 0 rest on it: A kept channel is part of will-organization [rests_on [CLAIM-868](../../record/claims.d/CLAIM-868.md); grounds [CASE-310](../../record/cases.d/CASE-310.md), [THEORY-328](../../record/theory.d/THEORY-328.md); answers [QUESTION-071](../../record/questions.d/QUESTION-071.md); objects_to [CLAIM-867](../../record/claims.d/CLAIM-867.md)] (also: will-organization)
 - [CLAIM-867](../../record/claims.d/CLAIM-867.md), Proposed (interpretive, thesis), 0 rest on it: A manipulator's channel is situation, not will [rests_on [CLAIM-868](../../record/claims.d/CLAIM-868.md); grounds [CASE-310](../../record/cases.d/CASE-310.md), [THEORY-328](../../record/theory.d/THEORY-328.md); answers [QUESTION-071](../../record/questions.d/QUESTION-071.md); objects_to [CLAIM-866](../../record/claims.d/CLAIM-866.md)] (also: will-organization)
@@ -293,15 +302,19 @@ lines.
 - [CLAIM-1590](../../record/claims.d/CLAIM-1590.md), Proposed (interpretive, thesis), 0 rest on it: An assistant that certifies the feeling of insight takes illumination for verification [rests_on [CLAIM-1354](../../record/claims.d/CLAIM-1354.md), [CLAIM-1374](../../record/claims.d/CLAIM-1374.md), [CLAIM-1385](../../record/claims.d/CLAIM-1385.md)] (also: pragmatic-transport)
 - [CLAIM-1591](../../record/claims.d/CLAIM-1591.md), Proposed (interpretive, thesis), 0 rest on it: Re-anchoring to held entries counters drift in long conversations on mind and AI [rests_on [CLAIM-1391](../../record/claims.d/CLAIM-1391.md); grounds [THEORY-1339](../../record/theory.d/THEORY-1339.md); complements [CLAIM-1461](../../record/claims.d/CLAIM-1461.md)] (also: transient-support)
 - [CLAIM-1614](../../record/claims.d/CLAIM-1614.md), Proposed (interpretive, thesis), 0 rest on it: Respecting a user's standing is not confirming the user [complements [CLAIM-1446](../../record/claims.d/CLAIM-1446.md)] (also: rightful-power)
-- [CLAIM-1634](../../record/claims.d/CLAIM-1634.md), Proposed (interpretive, thesis), 0 rest on it: Displaced corrective burdens lower reporting, so the count of reports improves while the arrangement's correction fails (also: self-correction, distributed-agency)
 - [CLAIM-1645](../../record/claims.d/CLAIM-1645.md), Proposed (demonstrated, thesis), 0 rest on it: An evaluation the evaluated process can detect cannot exclude a policy that complies only when it detects one [complements [CLAIM-266](../../record/claims.d/CLAIM-266.md)] (also: self-correction)
 - [CLAIM-1651](../../record/claims.d/CLAIM-1651.md), Proposed (interpretive, thesis), 0 rest on it: Misalignment can be the uneven development of an organization's functions, none of them defective (also: governing-possibility, self-correction)
 - [CLAIM-1655](../../record/claims.d/CLAIM-1655.md), Proposed (demonstrated, counter), 0 rest on it: A performatively stable ranking can keep its Goodhart effect [uses [TERM-183](../../record/terms.d/TERM-183.md); objects_to [CLAIM-1410](../../record/claims.d/CLAIM-1410.md)] (also: learned-structure)
-- [CLAIM-1711](../../record/claims.d/CLAIM-1711.md), Proposed (demonstrated, thesis), 0 rest on it: A bound on adaptive exposure fixes the finest improvement a benchmark can certify [grounds [THEORY-318](../../record/theory.d/THEORY-318.md)] (also: formal-apparatus)
 - [CLAIM-1749](../../record/claims.d/CLAIM-1749.md), Proposed (empirical, thesis), 0 rest on it: A benchmark's depreciation tracks the community's adaptive exposure to it better than its calendar age [rests_on [CLAIM-1801](../../record/claims.d/CLAIM-1801.md); grounds [THEORY-2420](../../record/theory.d/THEORY-2420.md), [THEORY-2449](../../record/theory.d/THEORY-2449.md)]
 - [CLAIM-1752](../../record/claims.d/CLAIM-1752.md), Proposed (interpretive, thesis), 0 rest on it: The same research activity can build a community's productive capacity while depleting its evaluative capacity [rests_on [CLAIM-1736](../../record/claims.d/CLAIM-1736.md)] (also: self-correction)
 - [CLAIM-1754](../../record/claims.d/CLAIM-1754.md), Proposed (interpretive, thesis), 0 rest on it: Governing organization should add value over routing only where evaluation is incomplete, endogenous or contested (also: will-organization)
 - [CLAIM-1781](../../record/claims.d/CLAIM-1781.md), Proposed (interpretive, thesis), 0 rest on it: Benchmark succession is a candidate instance of requirements developing through a community's own activity (also: learning-and-inquiry)
+- [CLAIM-1851](../../record/claims.d/CLAIM-1851.md), Proposed (interpretive, thesis), 0 rest on it: The development of capabilities must be matched by developing and protecting the resolution of the evaluation that judges them [rests_on [CLAIM-1711](../../record/claims.d/CLAIM-1711.md), [CLAIM-1801](../../record/claims.d/CLAIM-1801.md)] (also: learning-and-inquiry)
+- [CLAIM-1866](../../record/claims.d/CLAIM-1866.md), Proposed (interpretive, thesis), 0 rest on it: Paying curators in proportion to the revenue of the advertisers they approve rewards approval [bears_on [QUESTION-586](../../record/questions.d/QUESTION-586.md)] (also: organizational-normativity)
+- [CLAIM-1901](../../record/claims.d/CLAIM-1901.md), Proposed (interpretive, thesis), 0 rest on it: Where access to influence is allocated by measured performance, deception can gain a competitive advantage [complements [CLAIM-1393](../../record/claims.d/CLAIM-1393.md), [CLAIM-1921](../../record/claims.d/CLAIM-1921.md)] (also: organizational-normativity)
+- [CLAIM-1909](../../record/claims.d/CLAIM-1909.md), Proposed (interpretive, thesis), 0 rest on it: Where deception raises private margins, assurance must constrain the ad auction rather than enter it as one performance signal (also: dependence-and-domination)
+- [CLAIM-1911](../../record/claims.d/CLAIM-1911.md), Proposed (interpretive, thesis), 0 rest on it: Valence-blind targeting turns content that exposes a practice into inventory for it [grounds [CASE-468](../../record/cases.d/CASE-468.md)] (also: distributed-agency)
+- [CLAIM-1921](../../record/claims.d/CLAIM-1921.md), Proposed (interpretive, thesis), 0 rest on it: Centralized ad allocation keeps distributed knowledge of advertisers while displacing its authority [complements [CLAIM-1901](../../record/claims.d/CLAIM-1901.md)] (also: distributed-agency, organizational-normativity)
 
 ### QUESTION
 
@@ -313,6 +326,7 @@ lines.
 - [QUESTION-550](../../record/questions.d/QUESTION-550.md), Open, 0 rest on it: What drives the emergence of sycophancy in language models, and do its kinds have different drivers? (also: learned-structure, pragmatic-transport)
 - [QUESTION-568](../../record/questions.d/QUESTION-568.md), Open, 0 rest on it: What reply can the record give to the rival that some alignment risks are distinctively artificial, new in kind and separable from the organizational problem? (also: distributed-agency)
 - [QUESTION-571](../../record/questions.d/QUESTION-571.md), Open, 0 rest on it: Do debate and amplification escape a bounded evaluator's drift toward cheap signals, or move it to the judge and the decomposition?
+- [QUESTION-586](../../record/questions.d/QUESTION-586.md), Open, 0 rest on it: How can evaluative institutions be financed without capturing their judgments? (also: organizational-normativity)
 
 ### TERM
 
@@ -325,14 +339,15 @@ lines.
 
 ### CASE
 
-- [CASE-151](../../record/cases.d/CASE-151.md), Active, 19 rest on it: Wells Fargo's Community Bank, 2002–2016 [illustrates [CLAIM-1443](../../record/claims.d/CLAIM-1443.md)] (also: distributed-agency, organizational-affect)
+- [CASE-151](../../record/cases.d/CASE-151.md), Active, 22 rest on it: Wells Fargo's Community Bank, 2002–2016 [illustrates [CLAIM-1443](../../record/claims.d/CLAIM-1443.md)] (also: distributed-agency, organizational-affect)
 - [CASE-041](../../record/cases.d/CASE-041.md), Active, 18 rest on it: FID and Projected GANs (also: pragmatic-transport)
 - [CASE-123](../../record/cases.d/CASE-123.md), Active, 2 rest on it: The regulator and two accounts [illustrates [CLAIM-404](../../record/claims.d/CLAIM-404.md); draws_on [THEORY-837](../../record/theory.d/THEORY-837.md), [THEORY-850](../../record/theory.d/THEORY-850.md), [THEORY-851](../../record/theory.d/THEORY-851.md)] (also: distributed-agency)
 - [CASE-440](../../record/cases.d/CASE-440.md), Proposed, 9 rest on it: Signal-only against substantive realization under detection (also: formal-apparatus)
 - [CASE-309](../../record/cases.d/CASE-309.md), Proposed, 3 rest on it: The manipulated will's unmanipulated twin [bears_on [QUESTION-071](../../record/questions.d/QUESTION-071.md); illustrates [CLAIM-868](../../record/claims.d/CLAIM-868.md); draws_on [THEORY-328](../../record/theory.d/THEORY-328.md)] (also: will-organization)
 - [CASE-310](../../record/cases.d/CASE-310.md), Proposed, 3 rest on it: A manipulated will [bears_on [QUESTION-071](../../record/questions.d/QUESTION-071.md); illustrates [CLAIM-868](../../record/claims.d/CLAIM-868.md); draws_on [THEORY-047](../../record/theory.d/THEORY-047.md), [THEORY-1118](../../record/theory.d/THEORY-1118.md), [THEORY-328](../../record/theory.d/THEORY-328.md)] (also: will-organization)
-- [CASE-429](../../record/cases.d/CASE-429.md), Proposed, 1 rest on it: Facebook's meaningful-interactions ranking, 2018 (also: distributed-agency, organizational-normativity)
-- [CASE-431](../../record/cases.d/CASE-431.md), Proposed, 1 rest on it: Volkswagen's emissions defeat device [illustrates [CLAIM-1443](../../record/claims.d/CLAIM-1443.md), [CLAIM-1645](../../record/claims.d/CLAIM-1645.md); draws_on [THEORY-2393](../../record/theory.d/THEORY-2393.md)] (also: organizational-normativity, self-correction)
+- [CASE-429](../../record/cases.d/CASE-429.md), Proposed, 2 rest on it: Facebook's meaningful-interactions ranking, 2018 (also: distributed-agency, organizational-normativity)
+- [CASE-431](../../record/cases.d/CASE-431.md), Proposed, 2 rest on it: Volkswagen's emissions defeat device [illustrates [CLAIM-1443](../../record/claims.d/CLAIM-1443.md), [CLAIM-1645](../../record/claims.d/CLAIM-1645.md); draws_on [THEORY-2393](../../record/theory.d/THEORY-2393.md)] (also: organizational-normativity, self-correction)
+- [CASE-468](../../record/cases.d/CASE-468.md), Proposed, 1 rest on it: The supplement investigator whose ad breaks sell supplements (also: distributed-agency)
 - [CASE-250](../../record/cases.d/CASE-250.md), Proposed, 0 rest on it: Engagement design against users' commitments [illustrates [CLAIM-404](../../record/claims.d/CLAIM-404.md)] (also: will-organization, distributed-agency)
 
 ### ARG
@@ -367,6 +382,9 @@ lines.
 - [LEAD-361](../../record/leads.d/LEAD-361.md), Open, 0 rest on it: Reconstruct benchmark histories, starting with ImageNet and Kaggle, to separate capability development, adaptive depreciation and resolution exhaustion, and test whether exposure predicts depreciation better than age [advances [CLAIM-1749](../../record/claims.d/CLAIM-1749.md), [CLAIM-1781](../../record/claims.d/CLAIM-1781.md), [CLAIM-1801](../../record/claims.d/CLAIM-1801.md)] (also: learning-and-inquiry)
 - [LEAD-362](../../record/leads.d/LEAD-362.md), Open, 0 rest on it: Read the two companion papers of the reusable holdout and check the deferred proofs of Thresholdout's reuse guarantee [advances [CLAIM-1736](../../record/claims.d/CLAIM-1736.md)]
 - [LEAD-370](../../record/leads.d/LEAD-370.md), Open, 0 rest on it: Run the improver-improving collective with its evaluation battery under different disclosure regimes, to see whether an unchanged battery loses its ability to tell real improvement from accommodation [advances [CLAIM-1736](../../record/claims.d/CLAIM-1736.md)] (also: record-as-apparatus)
+- [LEAD-408](../../record/leads.d/LEAD-408.md), Open, 0 rest on it: Measure the mismatch among the resolutions of observation, representation, evaluation and transformation in one learning system [advances [CLAIM-1801](../../record/claims.d/CLAIM-1801.md)] (also: learning-and-inquiry)
+- [LEAD-416](../../record/leads.d/LEAD-416.md), Open, 0 rest on it: Measure whether health-claim and supplement advertising on video platforms has grown [advances [CLAIM-1901](../../record/claims.d/CLAIM-1901.md), [CLAIM-1911](../../record/claims.d/CLAIM-1911.md)]
+- [LEAD-428](../../record/leads.d/LEAD-428.md), Open, 0 rest on it: Compare advertising arrangements that vary only the governance of admissibility, by adjudicated misleading claims per impression [advances [CLAIM-1921](../../record/claims.d/CLAIM-1921.md)] (also: distributed-agency)
 
 ## Existing accounts
 

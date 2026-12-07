@@ -17,27 +17,27 @@ that are Superseded or Rejected do not count. They are read off the
 relations when this page is built, so a reading gains or loses a line as
 the argument around it changes.
 
-Of 944 readings in force,
-818 serve at least one line and 126
+Of 951 readings in force,
+825 serve at least one line and 126
 serve none.
 
 | line | readings it uses |
 |---|---|
-| Distributed agency | 381 |
-| Will-organization | 61 |
-| Normative judgment about organizations | 10 |
-| Wholes, parts and dependence | 2 |
+| Distributed agency | 382 |
+| Will-organization | 62 |
+| Normative judgment about organizations | 11 |
+| Wholes, parts and dependence | 6 |
 | Rightful power: restriction, answerability and rights | 2 |
 | Organizational affect | 12 |
 | Authenticity and concordance | 3 |
 | Contextual pragmatic information transport | 129 |
 | Nucleating an argument | 17 |
 | What a record of inquiry keeps | 13 |
-| The record as its own apparatus | 13 |
+| The record as its own apparatus | 14 |
 | Learning and inquiry | 2 |
 | Evidence for experience | 12 |
-| How training finds structure | 123 |
-| Formal apparatus | 124 |
+| How training finds structure | 124 |
+| Formal apparatus | 125 |
 | Readiness and slack | 15 |
 | Withdrawing transient support | 55 |
 | Resource-bounded realizability and individuation | 53 |
@@ -194,7 +194,7 @@ serve none.
 - [THEORY-844](../record/theory.d/THEORY-844.md): Information design attains exactly the BCE *(used by 1)*
 - [THEORY-845](../record/theory.d/THEORY-845.md): Propaganda works best via the smallest studies *(used by 1)*
 - [THEORY-846](../record/theory.d/THEORY-846.md): Computation can create V-information *(used by 6; also pragmatic-transport, learned-structure, formal-apparatus)*
-- [THEORY-850](../record/theory.d/THEORY-850.md): Connected Hungarian outlets got state ads *(used by 2)*
+- [THEORY-850](../record/theory.d/THEORY-850.md): Connected Hungarian outlets got state ads *(used by 3; also dependence-and-domination)*
 - [THEORY-851](../record/theory.d/THEORY-851.md): Government ads cut Argentine corruption coverage *(used by 3)*
 - [THEORY-855](../record/theory.d/THEORY-855.md): Selective sharing misleads policymakers *(used by 4)*
 - [THEORY-856](../record/theory.d/THEORY-856.md): Fixed-price commitment amplifies aligned interests *(used by 1)*
@@ -432,6 +432,7 @@ serve none.
 - [THEORY-1894](../record/theory.d/THEORY-1894.md): Repeated sampling raises coverage log-linearly *(used by 11; also learned-structure, realizability)*
 - [THEORY-2287](../record/theory.d/THEORY-2287.md): Coexistence needs fitness ratio within overlap *(used by 5; also formal-apparatus)*
 - [THEORY-2295](../record/theory.d/THEORY-2295.md): Ott–Antonsen manifold reduces Kuramoto to ODEs *(used by 8; also formal-apparatus)*
+- [THEORY-2408](../record/theory.d/THEORY-2408.md): Normally hyperbolic critical manifolds persist as slow manifolds *(used by 1)*
 - [THEORY-2435](../record/theory.d/THEORY-2435.md): A finite-POMDP environment has a linear predictive state of at most as many tests as states *(used by 2; also formal-apparatus)*
 
 ## Will-organization
@@ -496,6 +497,7 @@ serve none.
 - [THEORY-1341](../record/theory.d/THEORY-1341.md): Attention is prioritizing by one's interests *(used by 1)*
 - [THEORY-1344](../record/theory.d/THEORY-1344.md): Empowerment is action-to-sensor channel capacity *(used by 2)*
 - [THEORY-1348](../record/theory.d/THEORY-1348.md): Irruptions loosen behaviour but don't direct it *(used by 1)*
+- [THEORY-2266](../record/theory.d/THEORY-2266.md): Frontal tDCS fails to raise mind-wandering *(used by 1)*
 - [THEORY-2334](../record/theory.d/THEORY-2334.md): Frijda characterizes emotion as action readiness with control precedence *(used by 3; also organizational-affect)*
 
 ## Normative judgment about organizations
@@ -509,12 +511,17 @@ serve none.
 - [THEORY-1119](../record/theory.d/THEORY-1119.md): Minimal agency needs three sufficient marks *(used by 7; also distributed-agency, dependence-and-domination)*
 - [THEORY-1165](../record/theory.d/THEORY-1165.md): Agency needs a self-revising standpoint *(used by 3; also distributed-agency)*
 - [THEORY-1463](../record/theory.d/THEORY-1463.md): Low-capability states need centuries to catch up *(used by 1)*
+- [THEORY-1818](../record/theory.d/THEORY-1818.md): Universal vulnerability makes states answerable *(used by 3; also dependence-and-domination)*
 - [THEORY-2294](../record/theory.d/THEORY-2294.md): Leaders keep postmortems blameless *(used by 5; also rightful-power)*
 
 ## Wholes, parts and dependence
 
 - [THEORY-404](../record/theory.d/THEORY-404.md): Senders can persuade fully Bayesian receivers *(used by 3; also distributed-agency)*
+- [THEORY-850](../record/theory.d/THEORY-850.md): Connected Hungarian outlets got state ads *(used by 3; also distributed-agency)*
 - [THEORY-1119](../record/theory.d/THEORY-1119.md): Minimal agency needs three sufficient marks *(used by 7; also distributed-agency, organizational-normativity)*
+- [THEORY-1818](../record/theory.d/THEORY-1818.md): Universal vulnerability makes states answerable *(used by 3; also organizational-normativity)*
+- [THEORY-1979](../record/theory.d/THEORY-1979.md): Asset owners hold residual control rights *(used by 3)*
+- [THEORY-1985](../record/theory.d/THEORY-1985.md): Integrate when one side's investment dominates *(used by 3)*
 
 ## Rightful power: restriction, answerability and rights
 
@@ -723,6 +730,7 @@ serve none.
 - [THEORY-1094](../record/theory.d/THEORY-1094.md): CEGAR revises the model, never the property *(used by 1)*
 - [THEORY-1564](../record/theory.d/THEORY-1564.md): Know an entity through its individuation *(used by 1)*
 - [THEORY-1628](../record/theory.d/THEORY-1628.md): Researchers individuate into what they study *(used by 1)*
+- [THEORY-1733](../record/theory.d/THEORY-1733.md): Gated ontology evolution lifts data agents *(used by 3)*
 - [THEORY-2017](../record/theory.d/THEORY-2017.md): Explications are judged satisfactory, not true *(used by 2)*
 - [THEORY-2333](../record/theory.d/THEORY-2333.md): Barad holds that an intra-action enacts an agential cut within a phenomenon *(used by 1)*
 
@@ -871,6 +879,7 @@ serve none.
 - [THEORY-1350](../record/theory.d/THEORY-1350.md): Post-training conditions a persona posterior *(used by 2; also distributed-agency)*
 - [THEORY-1357](../record/theory.d/THEORY-1357.md): Stroke programs match humans at one-shot letters *(used by 1)*
 - [THEORY-1894](../record/theory.d/THEORY-1894.md): Repeated sampling raises coverage log-linearly *(used by 11; also realizability, distributed-agency)*
+- [THEORY-2157](../record/theory.d/THEORY-2157.md): LLC estimator is only calibrated in linear nets *(used by 2; also formal-apparatus)*
 
 ## Formal apparatus
 
@@ -995,6 +1004,7 @@ serve none.
 - [THEORY-1315](../record/theory.d/THEORY-1315.md): Early warnings mark thresholds, not their kind *(used by 2; also distributed-agency)*
 - [THEORY-1332](../record/theory.d/THEORY-1332.md): Chaos gives neither indeterminism nor freedom *(used by 2; also will-organization)*
 - [THEORY-1333](../record/theory.d/THEORY-1333.md): Large-scale contexts constrain without new powers *(used by 1)*
+- [THEORY-2157](../record/theory.d/THEORY-2157.md): LLC estimator is only calibrated in linear nets *(used by 2; also learned-structure)*
 - [THEORY-2287](../record/theory.d/THEORY-2287.md): Coexistence needs fitness ratio within overlap *(used by 5; also distributed-agency)*
 - [THEORY-2295](../record/theory.d/THEORY-2295.md): Ott–Antonsen manifold reduces Kuramoto to ODEs *(used by 8; also distributed-agency)*
 - [THEORY-2435](../record/theory.d/THEORY-2435.md): A finite-POMDP environment has a linear predictive state of at most as many tests as states *(used by 2; also distributed-agency)*

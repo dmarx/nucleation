@@ -304,7 +304,7 @@ field for.
 
 ## Note of 2026-12-07: out of organization-of-perspective, which its successor holds
 
-Re-read at the owner's request under [ADR-tmpwc5v5](../decisions.d/ADR-tmpwc5v5.md) as revised on 2026-12-07 (a
+Re-read at the owner's request under [ADR-178](../decisions.d/ADR-178.md) as revised on 2026-12-07 (a
 citation of a Superseded entry passes to its successor): the workbench entry of 2026-10-23 cites it for A4's three grades of evidence; [ARG-025](../arguments.d/ARG-025.md) carries its work and its defeat condition. The passage
 draws on nothing that [ARG-025](../arguments.d/ARG-025.md) does not hold, and [ARG-025](../arguments.d/ARG-025.md) is a member of organization-of-perspective, so
 this entry leaves the work. The note is the assistant's (Claude, in this
@@ -316,7 +316,7 @@ At the owner's word of 2026-12-07: "retiring in the status should be
 sufficient without modifying field values like this that might be useful
 for reconstructing provenance". This entry was a member of organization-of-perspective
 before it was superseded, so the work is restored to its `works:` as
-provenance. The work's page leaves it out by status ([ADR-tmpwc5v5](../decisions.d/ADR-tmpwc5v5.md)). Its
+provenance. The work's page leaves it out by status ([ADR-178](../decisions.d/ADR-178.md)). Its
 successor remains the in-force member that the work's citations pass to.
 The note above that took the work out is left as written. The note is the
 assistant's (Claude, in this session).

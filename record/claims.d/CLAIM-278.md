@@ -185,7 +185,7 @@ This objection says the lab's evidence does not yet tell the shared-organization
 
 ## Note of 2026-12-07: out of self-as-recursive-ecology, which its successor holds
 
-Re-read at the owner's request under [ADR-tmpwc5v5](../decisions.d/ADR-tmpwc5v5.md) as revised on 2026-12-07 (a
+Re-read at the owner's request under [ADR-178](../decisions.d/ADR-178.md) as revised on 2026-12-07 (a
 citation of a Superseded entry passes to its successor): the workbench entry of 2026-10-13 cites it as A7 §14's generality objection; its text moved unchanged into [ARG-036](../arguments.d/ARG-036.md) ([ADR-061](../decisions.d/ADR-061.md)). The passage
 draws on nothing that [ARG-036](../arguments.d/ARG-036.md) does not hold, and [ARG-036](../arguments.d/ARG-036.md) is a member of self-as-recursive-ecology, so
 this entry leaves the work. The note is the assistant's (Claude, in this
@@ -197,7 +197,7 @@ At the owner's word of 2026-12-07: "retiring in the status should be
 sufficient without modifying field values like this that might be useful
 for reconstructing provenance". This entry was a member of self-as-recursive-ecology
 before it was superseded, so the work is restored to its `works:` as
-provenance. The work's page leaves it out by status ([ADR-tmpwc5v5](../decisions.d/ADR-tmpwc5v5.md)). Its
+provenance. The work's page leaves it out by status ([ADR-178](../decisions.d/ADR-178.md)). Its
 successor remains the in-force member that the work's citations pass to.
 The note above that took the work out is left as written. The note is the
 assistant's (Claude, in this session).

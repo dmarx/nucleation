@@ -155,7 +155,7 @@ width or origin does not necessarily produce nested partitions. The
 distinction between refinement and reorganization must remain
 explicit." Regular histograms nest only when the widths divide one
 another and the origins align. Optimal bin widths, which shrink as
-n^(−1/3) ([CLAIM-tmp3zm3u](../claims.d/CLAIM-tmp3zm3u.md)), generally do neither, just as
+n^(−1/3) ([CLAIM-1850](../claims.d/CLAIM-1850.md)), generally do neither, just as
 information-bottleneck optima need not nest ([CLAIM-387](../claims.d/CLAIM-387.md)). A budget-indexed
 family built from optimal representations is therefore not in general a
 filtration. Where it is not, the bifiltration this question asks about

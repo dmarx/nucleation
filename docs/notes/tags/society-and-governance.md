@@ -4,7 +4,7 @@
 
 **society-and-governance**.
 
-301 of 2449 NOTE documents. Back to the [full index](../README.md).
+302 of 2451 NOTE documents. Back to the [full index](../README.md).
 
 | # | Title | Summary | Status |
 |---|---|---|---|
@@ -309,3 +309,4 @@
 | [NOTE-2410](../../../record/notes.d/NOTE-2410.md) | Council on Ethics, Norwegian Government Pension Fund Global — Recommendation to remove Siemens AG from the watch list | An outside body's assessment, in June 2012, that Siemens's rebuilt compliance system left it no riskier than comparable firms. It records a bribe stopped and self-reported at the cost of a tender in 2011, under the monitor, and the compliance leaders' reasons, which are prosecution and exclusion. Coded as data in [CASE-405](../../../record/cases.d/CASE-405.md). | Read |
 | [NOTE-2416](../../../record/notes.d/NOTE-2416.md) | HHS Office of Inspector General — Corporate Integrity Agreement with Purdue Pharma L.P. | The five-year compliance agreement beside Purdue's 2007 settlement. It dates the end of the sanction (2012) and shows what it required, including sales compensation that does not reward improper promotion. Coded as data in [CASE-405](../../../record/cases.d/CASE-405.md). | Skimmed |
 | [NOTE-2418](../../../record/notes.d/NOTE-2418.md) | Banerjee, Duflo, Glennerster and Kothari: immunisation camps with and without incentives | A clustered randomized trial in 134 villages of Seva Mandir's catchment in Udaipur. Reliable monthly immunisation camps raised full immunisation of children aged 1-3 from 6 % to 18 %; the same camps with lentils per immunisation and plates on completion raised it to 39 %, at half the cost per fully immunised child. The incentive mainly stopped drop-out after the first injections. Incentives were never given without the camps. | Read |
+| [NOTE-2450](../../../record/notes.d/NOTE-2450.md) | Krier — AI as a resource harnessed into ecosystems of task-bounded services, and the canonical risk concepts recast from that ontology | A position paper with no model, data or experiment. Krier develops Drexler's Comprehensive AI Services and Miller and Drexler's agoric open systems into an ontology in which intelligence is a resource that harnesses turn into bounded services, and recasts singletons, instrumental convergence, preference stability, selection, recursive self-improvement and "solving" alignment as conditional on design and institutions. Its warrant is argument and citation; several load-bearing steps are asserted, and many sources are 2026 posts and podcasts. | Read |

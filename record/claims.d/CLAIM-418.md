@@ -314,10 +314,10 @@ one overarching perspective. The claim is unchanged.
 
 Two uses. A41 §6 cites this claim for the daycare usurpation case, which
 is in a section here, not its thesis (see the note of the same date on
-[CLAIM-403](CLAIM-403.md); [CLAIM-tmpvp6di](CLAIM-tmpvp6di.md)). A41 §9 cites it correctly, as "Nucleation's
+[CLAIM-403](CLAIM-403.md); [CLAIM-1929](CLAIM-1929.md)). A41 §9 cites it correctly, as "Nucleation's
 active CLAIM-418 — A perspective does not make an agent", to scope the
-owner's community appropriation ([CLAIM-tmpwqcx4](CLAIM-tmpwqcx4.md)): "Not every audience
+owner's community appropriation ([CLAIM-1931](CLAIM-1931.md)): "Not every audience
 constitutes a community, and not every community constitutes an agent
 capable of governing itself", with the ladder audience, community,
-collective agent, autonomous collective. [CLAIM-tmpb7f2r](CLAIM-tmpb7f2r.md) (constitutive
+collective agent, autonomous collective. [CLAIM-1888](CLAIM-1888.md) (constitutive
 bypass) rests on this claim for that scope. A's voice; no change proposed.

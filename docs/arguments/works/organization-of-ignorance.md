@@ -6,7 +6,7 @@
 
 **The Organization of Ignorance** — Work X of ChatGPT's factorization of the research program, pasted by the owner on 2026-12-04, which asked that works be filed for its components (ADR-169): How Institutions Become Unable to Know What They Need to Know. Ignorance as a property of organizational arrangements: selective exposure, evaluative capture, penalized discovery, self-confirming governance, disappearing objections, representational ignorance, knowledge without correction, protected evidence and epistemic self- government, with remedies matched to mechanisms. Its precursor is 06-organization-of-ignorance.md of governance-of-becoming.
 
-0 of 285 ARG documents. Back to the [full index](../README.md).
+0 of 288 ARG documents. Back to the [full index](../README.md).
 
 | # | Title | Summary | Status |
 |---|---|---|---|

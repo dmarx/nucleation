@@ -6,8 +6,9 @@
 
 **Mechanism** — identifiers, generation, the lint.
 
-0 of 15 RETRO documents. Back to the [full index](../README.md).
+2 of 17 RETRO documents. Back to the [full index](../README.md).
 
 | # | Title | Summary | Status |
 |---|---|---|---|
-
+| [RETRO-016](../../../record/retrospectives.d/RETRO-016.md) | The session of 2026-12-05: luria checks built and released, a reading filed, a batch merged into staging, and a promotion that never came back | At the owner's word of 2026-12-05 ("retro"). It reviews one session, with the dialectic regime off. In it, three luria features were built and released, the record's converse drift was found by one of them and fixed, its relations were moved into a registry, a paper was filed and read, and fifteen pull requests were merged into staging, along with a back-merge of main. What went well: building the check before fixing the drift; verifying the registry rewrite on the text it would write; and offering the bearing of a reading as a choice, which the owner answered in a word. What did not: a config change crashed CI's repair because it was checked only at config level; the batch merge met conflicts that could have been predicted from shared files; four lint failures were the assistant's own and avoidable; and an owner-merged promotion was never brought back into staging, which hid five stale codes and a duplicate registration until the next promotion conflicted. The wording is the assistant's (Claude, in this session). | Draft |
+| [RETRO-017](../../../record/retrospectives.d/RETRO-017.md) | The session of 2026-12-06 and 07: an exchange filed, citation made membership, retired entries kept as provenance, and a question split | At the owner's word of 2026-12-07 ("file a retro while we wait"). It reviews one session, with the dialectic regime on throughout. An exchange was filed by eight workers; citation became membership and a sweep applied it to every work; retired entries were first stripped of their works and then restored when the owner ruled that retiring is by status; manuscripts' citations of Rejected arguments passed to new holder claims; and a question that could not be called answered was split. Most of what went wrong was one reflex in several forms: changing data, or holding back, where a query or a standing word already settled the matter. | Draft |

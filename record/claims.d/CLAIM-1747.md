@@ -81,6 +81,6 @@ and integrate those possibilities."
 Bearing: where this claim has assistance remove a natural limit on
 exploration, A23 adds a party that profits from introducing competing
 activities at chosen moments. The cost of interruption is the subject of
-[CLAIM-tmpe1f8v](CLAIM-tmpe1f8v.md), filed from the same exchange (an interruption's
+[CLAIM-1893](CLAIM-1893.md), filed from the same exchange (an interruption's
 resumption cost is an externality the interrupter does not bear). No
 change proposed. The note is the assistant's (Claude, in this session), reporting A's (ChatGPT's) text; any change it proposes waits on the owner.

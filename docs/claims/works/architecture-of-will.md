@@ -6,7 +6,7 @@
 
 **The Architecture of Will** — Work VI of ChatGPT's factorization of the research program, pasted by the owner on 2026-12-04, which asked that works be filed for its components (ADR-169): Practical Authority, Organizational Affect, and the Negotiation of Incompatible Demands. An organization's behaviour depends on the maintained relations governing which of its demands become practically effective, whether or not that authority is legitimate: differentiated authority, grants and recursive delegation, organizational affect, learned accommodation and entrenchment, and comparison of model classes under interventions on authority. Kept apart from rightful-power and from the owner's essay organization-of-will; its precursor is 04-architecture-of-will.md of governance-of-becoming.
 
-1 of 1837 CLAIM documents. Back to the [full index](../README.md).
+1 of 1960 CLAIM documents. Back to the [full index](../README.md).
 
 | # | Title | Summary | Status |
 |---|---|---|---|

@@ -6,8 +6,8 @@
 
 **Design rationale** — recording the reasoning behind a design or decision as it is made — issues, positions and arguments, options and criteria (IBIS, gIBIS, QOC and their successors) — and why such capture systems are or are not used: who bears the cost of capture and who gets the benefit, premature formalization, cognitive overhead, and the groupware adoption problems behind them (ADR-030).
 
-0 of 19 DISTINCTION documents. Back to the [full index](../README.md).
+1 of 25 DISTINCTION documents. Back to the [full index](../README.md).
 
 | # | Title | Summary | Status |
 |---|---|---|---|
-
+| [DISTINCTION-021](../../../record/distinctions.d/DISTINCTION-021.md) | A productive constraint redirects the answer to a misfit; an enabling one stores work for later activity | Filed with [TERM-251](../../../record/terms.d/TERM-251.md) at the owner's word of 2026-12-05, "productive constraint probably merits a term", to keep the new term apart from [TERM-234](../../../record/terms.d/TERM-234.md)'s enabling sense, which [CLAIM-1861](../../../record/claims.d/CLAIM-1861.md) applies to the same case. No case on the record yet holds one side without the other. The wording is the assistant's (Claude, in this session); adopting it is the owner's call. | Proposed |

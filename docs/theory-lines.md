@@ -2,7 +2,7 @@
 
 # Lines of explanation
 
-244 lines, walked from `extends:` and `corrects:` on THEORY documents. Each step explains itself; this page is the order they came in.
+247 lines, walked from `extends:` and `corrects:` on THEORY documents. Each step explains itself; this page is the order they came in.
 
 Grouped by `tags`, which every line holds in common — a line about two things is listed under both.
 
@@ -77,6 +77,11 @@ Grouped by `tags`, which every line holds in common — a line about two things 
 
 - [THEORY-1519](../record/theory.d/THEORY-1519.md) — Generative AI polarizes task complexity *(Active)*
   - [THEORY-1553](../record/theory.d/THEORY-1553.md) — Generative AI makes hard tasks harder *(Proposed)*
+
+### From Sufficiently advanced goal-seeking systems tend, unless counteracted, toward basic drives of self-improvement, rationality, goal preservation, self-protection and resource acquisition
+
+- [THEORY-2556](../record/theory.d/THEORY-2556.md) — Sufficiently advanced goal-seeking systems tend, unless counteracted, toward basic drives of self-improvement, rationality, goal preservation, self-protection and resource acquisition *(Proposed)*
+  - [THEORY-2407](../record/theory.d/THEORY-2407.md) — Agents with varied final goals converge on instrumental goals *(Proposed)*
 
 ### From Causal game graphs recoverable by intervention
 
@@ -944,7 +949,7 @@ Grouped by `tags`, which every line holds in common — a line about two things 
 
 ### From Asset owners hold residual control rights
 
-- [THEORY-1979](../record/theory.d/THEORY-1979.md) — Asset owners hold residual control rights *(Proposed)*
+- [THEORY-1979](../record/theory.d/THEORY-1979.md) — Asset owners hold residual control rights *(Active)*
   - [THEORY-2413](../record/theory.d/THEORY-2413.md) — Authority over people derives from control of assets *(Proposed)*
 
 ### From Local observability fixes learnable comparisons
@@ -2163,6 +2168,11 @@ Grouped by `tags`, which every line holds in common — a line about two things 
 - [THEORY-2345](../record/theory.d/THEORY-2345.md) — Scientific management degrades work by separating conception from execution *(Proposed)*
   - [THEORY-1844](../record/theory.d/THEORY-1844.md) — Work is degraded by removing judgment *(Proposed)*
 
+### From Sufficiently advanced goal-seeking systems tend, unless counteracted, toward basic drives of self-improvement, rationality, goal preservation, self-protection and resource acquisition
+
+- [THEORY-2556](../record/theory.d/THEORY-2556.md) — Sufficiently advanced goal-seeking systems tend, unless counteracted, toward basic drives of self-improvement, rationality, goal preservation, self-protection and resource acquisition *(Proposed)*
+  - [THEORY-2407](../record/theory.d/THEORY-2407.md) — Agents with varied final goals converge on instrumental goals *(Proposed)*
+
 ## pragmatics
 
 ### From Size principle follows from informative speech
@@ -2828,9 +2838,14 @@ Grouped by `tags`, which every line holds in common — a line about two things 
 - [THEORY-150](../record/theory.d/THEORY-150.md) — Platforms decay in three stages *(Proposed)*
   - [THEORY-470](../record/theory.d/THEORY-470.md) — Enshittification follows weakened constraints *(Proposed)*
 
+### From IAD analyses rules-in-use at nested levels
+
+- [THEORY-1809](../record/theory.d/THEORY-1809.md) — IAD analyses rules-in-use at nested levels *(Proposed)*
+  - [THEORY-2487](../record/theory.d/THEORY-2487.md) — Social-ecological systems are diagnosed by a nested multitier framework of variables *(Proposed)*
+
 ### From Asset owners hold residual control rights
 
-- [THEORY-1979](../record/theory.d/THEORY-1979.md) — Asset owners hold residual control rights *(Proposed)*
+- [THEORY-1979](../record/theory.d/THEORY-1979.md) — Asset owners hold residual control rights *(Active)*
   - [THEORY-2413](../record/theory.d/THEORY-2413.md) — Authority over people derives from control of assets *(Proposed)*
 
 ### From Tempe operator pleaded guilty to endangerment
@@ -2905,3 +2920,17 @@ Grouped by `tags`, which every line holds in common — a line about two things 
 
 - [THEORY-1836](../record/theory.d/THEORY-1836.md) — Meaning is loving worthy objects actively *(Active)*
   - [THEORY-2001](../record/theory.d/THEORY-2001.md) — Meaning is active love of worthy objects *(Proposed)*
+
+## Sharing no `tags`
+
+### From What evolution selects for depends on an ecosystem's rules: where encapsulation forbids theft, as in markets and designed computational systems, entities prosper by serving others
+
+- [THEORY-2557](../record/theory.d/THEORY-2557.md) — What evolution selects for depends on an ecosystem's rules: where encapsulation forbids theft, as in markets and designed computational systems, entities prosper by serving others *(Proposed)*
+- [THEORY-2559](../record/theory.d/THEORY-2559.md) — Advanced AI can be delivered as comprehensive services bounded in task, time and resources, without a unitary agent *(Proposed)*
+  - [THEORY-2561](../record/theory.d/THEORY-2561.md) — AI is selected for task performance and human utility, not for its own persistence, so organism-like drives do not arise by default *(Proposed)*
+- [THEORY-2560](../record/theory.d/THEORY-2560.md) — That AI development meets the minimal conditions for natural selection says little about which traits it favours, since humans largely set the selective environment *(Proposed)*
+- [THEORY-841](../record/theory.d/THEORY-841.md) — Prices convey dispersed local knowledge *(Proposed)*
+  - [THEORY-2555](../record/theory.d/THEORY-2555.md) — Large open software systems can be coordinated as computational markets, with encapsulation standing to objects as property rights stand to persons *(Proposed)*
+    - [THEORY-2549](../record/theory.d/THEORY-2549.md) — Advanced AI is better understood as a resource harnessed into ecosystems of task-bounded services than as a creature or a unitary rational agent *(Proposed)* — also carries further THEORY-2559, THEORY-2561
+      - [THEORY-2548](../record/theory.d/THEORY-2548.md) — Instrumental convergence needs a persistent utility maximizer with an open-ended action space, and what remains is a principal-agent problem met by limiting authority *(Proposed)*
+      - [THEORY-2550](../record/theory.d/THEORY-2550.md) — Recursive improvement has no self, and selection on AI systems takes its direction from the fitness criteria people set *(Proposed)* — also carries further THEORY-2557, THEORY-2560, THEORY-2561

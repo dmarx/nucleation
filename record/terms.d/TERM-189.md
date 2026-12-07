@@ -103,6 +103,6 @@ future." A46 §22 (l.15992-16015), on the owner's U32, would make the
 term "the central criterion for evaluating institutional trajectories"
 and states the pathology: "Operational reach can expand while purposive
 and constitutional reach contract." Both use the term faithfully.
-[CLAIM-tmp2ijiu](../claims.d/CLAIM-tmp2ijiu.md), filed from A45, uses it. What the term leaves unsettled,
+[CLAIM-1868](../claims.d/CLAIM-1868.md), filed from A45, uses it. What the term leaves unsettled,
 who has standing and when a transformation is warranted, the exchange
 does not settle. The term is unchanged.

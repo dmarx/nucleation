@@ -110,7 +110,7 @@ Bearing: an application in A's voice, with one addition this claim lacks.
 A dependency declaration is a curatorial act whose effect runs through the
 dependency graph rather than through recommendation. The succession
 reading is [CLAIM-617](CLAIM-617.md)'s. No relation or change is proposed. Effective
-forkability ([TERM-tmpt6ba3](../terms.d/TERM-tmpt6ba3.md)), filed from the same turn, names what a fork
+forkability ([TERM-259](../terms.d/TERM-259.md)), filed from the same turn, names what a fork
 needs to become a curated successor.
 
 Later in the exchange, A40 §II (exchange l.12960) says "This is why
@@ -118,7 +118,7 @@ curation becomes constitutive of individuation in CLAIM-1502". That
 overstates the claim, which is Proposed and says curation "may be" a
 mechanism of individuation. A41 §2 (l.13855) states the claim faithfully
 ("Curation may be a mechanism of cultural individuation") and applies it
-to creator communities, filed as [CLAIM-tmpwqcx4](CLAIM-tmpwqcx4.md).
+to creator communities, filed as [CLAIM-1931](CLAIM-1931.md).
 
 A43 §4 (exchange l.14230-14272) applies it without a code ("Nucleation's
 account of individuation") to communities around creators. A community

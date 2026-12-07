@@ -90,7 +90,7 @@ whether the inquiry was adequately organized." "The relevant unit of
 evaluation is not just the answer. It is the **trajectory of inquiry and
 action**."
 
-A25 §8 builds dark curation ([TERM-tmpn6vim](../terms.d/TERM-tmpn6vim.md)) on it: "Under CLAIM-1536,
+A25 §8 builds dark curation ([TERM-256](../terms.d/TERM-256.md)) on it: "Under CLAIM-1536,
 every individual statement could be correct while the resulting
 representation of the world remains systematically inadequate." A35 §4
 (exchange l.11147-11161) gives a search case, a person searching about

@@ -16,9 +16,9 @@ None yet. A work's summary is an EXEC that carries `works: [justificatory-stewar
 
 ## Members
 
-| scheme | in force | Proposed | retired | other | total |
-|---|---|---|---|---|---|
-| CLAIM | 0 | 1 | 0 | 0 | 1 |
+| scheme | in force | Proposed | other | total |
+|---|---|---|---|---|
+| CLAIM | 0 | 1 | 0 | 1 |
 
 ## Open questions
 
@@ -66,4 +66,14 @@ lines.
 ### CLAIM
 
 - [CLAIM-1672](../../record/claims.d/CLAIM-1672.md), Proposed (interpretive, thesis), 2 rest on it: Service responsibility includes keeping the grounds others will need [grounds [THEORY-2341](../../record/theory.d/THEORY-2341.md)]
+
+## Retired, bearing on members
+
+A work's members leave out retired entries. These are the retired entries
+that still argue about a member, by a relation that tolerates retirement
+(`concludes`, `objects_to`, `undercuts`, `counterexample_to`): a Rejected
+argument for a member, a Superseded objection to one. They are listed
+whether or not they carry the work.
+
+None.
 

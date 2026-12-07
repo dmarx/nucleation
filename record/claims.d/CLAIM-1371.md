@@ -137,7 +137,7 @@ foresight about others' development ([CLAIM-1744](CLAIM-1744.md)).
 ## Note of 2026-12-06: the exchange "Contemporary Advertising Ecosystem", A25 §7 and §14, and A32 §4
 
 A25 §7 applies this claim to the AI industry's funding of the politics of
-AI regulation ([CASE-tmpyc4wp](../cases.d/CASE-tmpyc4wp.md), filed from the same exchange): "An
+AI regulation ([CASE-471](../cases.d/CASE-471.md), filed from the same exchange): "An
 organization's authority to pursue a purpose must be distinguished from
 authority over the mechanisms through which that purpose's jurisdiction
 can be reconsidered." A25 §14 generalizes it as "Endogenous governance of

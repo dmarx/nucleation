@@ -80,9 +80,9 @@ history:
 - version: 10
   date: '2026-12-07'
   note: >-
-    Promoted by the owner on 2026-12-07 ("adopt ADR-tmpt3it7 and promote
+    Promoted by the owner on 2026-12-07 ("adopt ADR-179 and promote
     the four premises"): one of the four premises that held entries of the
-    filing of 2026-12-07 at Proposed under ADR-tmpt3it7. Status Proposed →
+    filing of 2026-12-07 at Proposed under ADR-179. Status Proposed →
     Active.
 role: supposed
 warrant: interpretive

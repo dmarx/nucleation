@@ -6,7 +6,7 @@
 
 **What a record of inquiry keeps** — what a record of a developing argument or inquiry can secure through revision — traceable change, accountability structure, decision sufficiency — and what keeping it buys beyond current conclusions; split from nucleating-argument (ADR-082).
 
-77 of 1837 CLAIM documents. Back to the [full index](../README.md).
+78 of 1960 CLAIM documents. Back to the [full index](../README.md).
 
 | # | Title | Summary | Status |
 |---|---|---|---|
@@ -87,3 +87,4 @@
 | [CLAIM-1785](../../../record/claims.d/CLAIM-1785.md) | Transmission can pass on a result, a procedure, a distinction, an understanding or a capacity to learn further, and much information can pass with little understanding | A's, from the turn on the locus of knowledge and learning of the exchange with A the owner pasted on 2026-12-04, without instruction, after the turns on autonomy, intention and sovereignty. The wording is A's; adopting it is the owner's call. | Proposed |
 | [CLAIM-1820](../../../record/claims.d/CLAIM-1820.md) | Requirements can develop through cooperation in five senses that need separate arguments | A's, from the turn re-auditing the program's open problems against staging of the four turns of A the owner pasted on 2026-12-04 with the request to file works for the factorization's components. The wording is A's; adopting it is the owner's call. | Proposed |
 | [CLAIM-1830](../../../record/claims.d/CLAIM-1830.md) | A formal result should be held apart from its mechanism interpretation, its empirical hypothesis and its normative implication | A's, from the turn factoring the research program into fourteen works of the four turns of A the owner pasted on 2026-12-04 with the request to file works for the factorization's components. The wording is A's; adopting it is the owner's call. | Proposed |
+| [CLAIM-1877](../../../record/claims.d/CLAIM-1877.md) | Personalized advertising removes the shared object a population needs to scrutinize a campaign collectively, while the advertiser keeps the aggregate view | A9 §4 and A11 §8 of the exchange "Contemporary Advertising Ecosystem" (ChatGPT, 2026-12-06), on the owner's U8 and U9: "The advertiser can increasingly observe the population as a whole, while the population cannot readily observe the advertiser's relationship with it as a whole." A11 §8 ties it to [DISTINCTION-007](../../../record/distinctions.d/DISTINCTION-007.md), which is about feed against record, persistence and provenance; the tie is an analogy, not that distinction's content. [LEAD-430](../../../record/leads.d/LEAD-430.md) carries the test A proposes at A11 §VII. The wording is A's (ChatGPT, at A9 and A11 of the exchange "Contemporary Advertising Ecosystem"); adopting it is the owner's call. | Proposed |

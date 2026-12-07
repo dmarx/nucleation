@@ -6,7 +6,7 @@
 
 **Untried** — a curation flag, not a subject — a study or experiment that, as far as the record has read, nobody has done: on a lead, the lead that proposes it; on a claim, question or case, the entry that proposes or designs it; the entry says what was read; carried after the topics, never first (ADR-171).
 
-0 of 2476 THEORY documents. Back to the [full index](../README.md).
+0 of 2561 THEORY documents. Back to the [full index](../README.md).
 
 | # | Title | Summary | Status |
 |---|---|---|---|

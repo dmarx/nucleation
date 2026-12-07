@@ -46,4 +46,4 @@ accuracy on a subset of the tasks.
 
 ## Note of 2026-12-05: Krier (2026), read
 
-Qualifies Krier, no edge. Krier (2026), read in full ([NOTE-tmp399dn](../notes.d/NOTE-tmp399dn.md)), prescribes differentiated agents with isolated contexts and separation of duties (pp.4, 22). This reading's finding, that LLM groups fail to surface unshared facts, is a cost of that partition he does not weigh: isolating contexts limits collusion and also limits pooling.
+Qualifies Krier, no edge. Krier (2026), read in full ([NOTE-2450](../notes.d/NOTE-2450.md)), prescribes differentiated agents with isolated contexts and separation of duties (pp.4, 22). This reading's finding, that LLM groups fail to surface unshared facts, is a cost of that partition he does not weigh: isolating contexts limits collusion and also limits pooling.

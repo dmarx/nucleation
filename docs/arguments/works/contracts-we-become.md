@@ -6,7 +6,7 @@
 
 **The Contracts We Become** — Work V of ChatGPT's factorization of the research program, pasted by the owner on 2026-12-04, which asked that works be filed for its components (ADR-169): Relational Invocation, Stored Coordination, and the Formation of Interdependence. Maintained coordination acquires contractual structure without explicit contracting when it governs what happens on deviation, conflict or breach: reliance, complementary adaptation, operational standing, relational invocation, residual control, the economics and identity of contracts, and the step from operational to normative standing it does not take. Its precursor is 03-contracts-we-become.md of governance-of-becoming.
 
-0 of 285 ARG documents. Back to the [full index](../README.md).
+0 of 288 ARG documents. Back to the [full index](../README.md).
 
 | # | Title | Summary | Status |
 |---|---|---|---|

@@ -43,4 +43,4 @@ the partner's plans.
 
 ## Note of 2026-12-05: Krier (2026), read
 
-Qualifies Krier, no edge. Krier (2026), read in full ([NOTE-tmp399dn](../notes.d/NOTE-tmp399dn.md)), cites CooperBench only as one bottleneck of recursive improvement, "coordination (Khatua et al., 2026)" (p.20). The result bears more on his case for decomposition: two coding agents doing worse than one is a cost of the multi-agent division of labour he prescribes, and he lists "coordination costs" (p.10) as a reason for multiplicity without weighing them against its safety benefits.
+Qualifies Krier, no edge. Krier (2026), read in full ([NOTE-2450](../notes.d/NOTE-2450.md)), cites CooperBench only as one bottleneck of recursive improvement, "coordination (Khatua et al., 2026)" (p.20). The result bears more on his case for decomposition: two coding agents doing worse than one is a cost of the multi-agent division of labour he prescribes, and he lists "coordination costs" (p.10) as a reason for multiplicity without weighing them against its safety benefits.

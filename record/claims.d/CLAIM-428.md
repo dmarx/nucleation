@@ -18,7 +18,7 @@ history:
   date: '2026-12-07'
   note: >-
     Promoted to Active at the owner's go-ahead of 2026-12-07, under
-    ADR-tmpt3it7: the owner's thesis, Proposed only by the old provisional
+    ADR-179: the owner's thesis, Proposed only by the old provisional
     default, with its premises in force; CLAIM-1631 or CLAIM-690 rests on
     it.
 role: thesis

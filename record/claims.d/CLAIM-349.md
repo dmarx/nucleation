@@ -417,6 +417,6 @@ platform could provide a perfectly accurate explanation of its recommendation al
 leaving its users with almost no practical authority to modify its behavior." Here the signal is
 the platform's account of itself, the users have access to it, and it has no authority over what
 the platform does. A30 §III.4 makes it a point about reform: transparency introduced alone
-"improves legibility without necessarily improving autonomy", filed as [CLAIM-tmphwy4d](CLAIM-tmphwy4d.md). Supports,
+"improves legibility without necessarily improving autonomy", filed as [CLAIM-1900](CLAIM-1900.md). Supports,
 at the collective scale; no change proposed. This note is the assistant's (Claude, in this
 session), relaying A's text.

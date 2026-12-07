@@ -7,25 +7,25 @@
   correctability. The owner's ideas are filed in the owner's voice and A's
   as Proposed in A's. In all:
   - 73 claims;
-  - eight terms, among them dark conferral ([TERM-tmppks73](record/terms.d/TERM-tmppks73.md)), dark curation
-    ([TERM-tmpn6vim](record/terms.d/TERM-tmpn6vim.md)), effective forkability ([TERM-tmpt6ba3](record/terms.d/TERM-tmpt6ba3.md)), associational
-    autonomy ([TERM-tmp138pf](record/terms.d/TERM-tmp138pf.md)), asymmetric curatorial permeability
-    ([TERM-tmpfdiyg](record/terms.d/TERM-tmpfdiyg.md)) and liquid-democratic patronage ([TERM-tmp3g40m](record/terms.d/TERM-tmp3g40m.md));
+  - eight terms, among them dark conferral ([TERM-257](record/terms.d/TERM-257.md)), dark curation
+    ([TERM-256](record/terms.d/TERM-256.md)), effective forkability ([TERM-259](record/terms.d/TERM-259.md)), associational
+    autonomy ([TERM-253](record/terms.d/TERM-253.md)), asymmetric curatorial permeability
+    ([TERM-255](record/terms.d/TERM-255.md)) and liquid-democratic patronage ([TERM-254](record/terms.d/TERM-254.md));
   - three distinctions, among them conferral appropriation and community
-    appropriation ([DISTINCTION-tmpd1gdq](record/distinctions.d/DISTINCTION-tmpd1gdq.md));
+    appropriation ([DISTINCTION-023](record/distinctions.d/DISTINCTION-023.md));
   - 13 questions, among them the owner's on whether the problem permits
-    incremental reform ([QUESTION-tmpwog1c](record/questions.d/QUESTION-tmpwog1c.md));
+    incremental reform ([QUESTION-597](record/questions.d/QUESTION-597.md));
   - eight cases, among them liquid-democratic YouTube advertising
-    ([CASE-tmpyx1pv](record/cases.d/CASE-tmpyx1pv.md)) and AI developers funding rival campaigns over AI
-    regulation ([CASE-tmpyc4wp](record/cases.d/CASE-tmpyc4wp.md), which states the filer's conflict of
+    ([CASE-472](record/cases.d/CASE-472.md)) and AI developers funding rival campaigns over AI
+    regulation ([CASE-471](record/cases.d/CASE-471.md), which states the filer's conflict of
     interest);
-  - two arguments, one of them Rejected ([ARG-tmp991ot](record/arguments.d/ARG-tmp991ot.md));
+  - two arguments, one of them Rejected ([ARG-287](record/arguments.d/ARG-287.md));
   - 29 leads, among them reading the liquid-democracy literature
-    ([LEAD-tmp783zj](record/leads.d/LEAD-tmp783zj.md)), which the record did not hold.
+    ([LEAD-415](record/leads.d/LEAD-415.md)), which the record did not hold.
 - **Seventy-three works the exchange names, registered Deferred.** They
   include the record's first works on liquid democracy (fourteen, among
-  them Blum and Zuber, [LIT-tmpqjnrf](record/literature.d/LIT-tmpqjnrf.md), and Kahng, Mackenzie and Procaccia,
-  [LIT-tmpfe704](record/literature.d/LIT-tmpfe704.md)). The rest are on online community governance and
+  them Blum and Zuber, [LIT-3703](record/literature.d/LIT-3703.md), and Kahng, Mackenzie and Procaccia,
+  [LIT-3679](record/literature.d/LIT-3679.md)). The rest are on online community governance and
   migration, two-sided markets, private regulation, representation,
   research funding, political-ad delivery, advertising in AI products
   and campaign finance. The curation entry lists them.

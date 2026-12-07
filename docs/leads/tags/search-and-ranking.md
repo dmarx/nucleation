@@ -6,8 +6,9 @@
 
 **Search and ranking** — rankings and the populations optimizing against them — search engine optimization, Goodhart and Campbell effects on indicators, performative prediction, and the incentives of a ranking's owner (ADR-155).
 
-1 of 397 LEAD documents. Back to the [full index](../README.md).
+2 of 439 LEAD documents. Back to the [full index](../README.md).
 
 | # | Title | Summary | Status |
 |---|---|---|---|
 | [LEAD-311](../../../record/leads.d/LEAD-311.md) | Read Goodhart, Strathern, Campbell, and Manheim and Garrabrant on what governing by an indicator does | From the owner's request of 2026-11-27 to relate SEO to Goodhart's and Campbell's laws. Campbell (1979) is registered ([LIT-3284](../../../record/literature.d/LIT-3284.md), Deferred). The others are from the assistant's memory and unregistered. Registering and reading them is the owner's call. The wording is the assistant's (Claude, in this session). | Open |
+| [LEAD-425](../../../record/leads.d/LEAD-425.md) | Compare sponsored and organic-first results on navigational queries for interception of an already selected destination | A35 §VI.1 and §IX of the exchange "Contemporary Advertising Ecosystem" (ChatGPT, 2026-12-06): the test of intention interception, CLAIM- tmpuhokx, and of A's proposed "protected navigational queries". The wording is A's (ChatGPT, at A35 of the exchange "Contemporary Advertising Ecosystem"); adopting it is the owner's call. | Open |

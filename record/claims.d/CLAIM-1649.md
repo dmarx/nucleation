@@ -104,7 +104,7 @@ cooperation with it."
 A45 §10 (A's voice, on the owner's U31) says this claim "acquires a collective
 interpretation": "An aligned advertising curator, AI assistant or political
 representative should preserve the capabilities through which its
-constituents can develop informed disagreements with it." [CLAIM-tmpz9eq4](CLAIM-tmpz9eq4.md)
+constituents can develop informed disagreements with it." [CLAIM-1934](CLAIM-1934.md)
 files it, with its corollary that "eliminating disagreement is not
 independently sufficient evidence of alignment". A cites the claim
 correctly. No change proposed.

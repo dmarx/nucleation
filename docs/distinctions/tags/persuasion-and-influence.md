@@ -6,8 +6,8 @@
 
 **Persuasion and influence** — changing what others believe or do — persuasion and its psychology, manipulation, coercion and coercive control, malign influence campaigns, and the definitions of lying, deception and misleading (ADR-155).
 
-0 of 19 DISTINCTION documents. Back to the [full index](../README.md).
+1 of 25 DISTINCTION documents. Back to the [full index](../README.md).
 
 | # | Title | Summary | Status |
 |---|---|---|---|
-
+| [DISTINCTION-024](../../../record/distinctions.d/DISTINCTION-024.md) | A community is constituted by its relations and can negotiate as a unit; a target population is constituted by external classification and is addressed member by member | A9 §3 of the exchange "Contemporary Advertising Ecosystem" (ChatGPT, 2026-12-06), on the owner's U8 ([CLAIM-1871](../../../record/claims.d/CLAIM-1871.md)): "There is a distinction here that I would consider developing within the inquiry." A13 §9 later uses it for political organization. The wording is A's (ChatGPT, at A9 of the exchange "Contemporary Advertising Ecosystem"); adopting it is the owner's call. | Proposed |

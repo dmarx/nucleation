@@ -344,7 +344,7 @@ at h₁ smoothed by a Gaussian of width √(h₂² − h₁²), so the bandwidth
 form a refinement chain. Their relevance order, by MISE, is not monotone
 along it and turns with the estimand: at n = 10⁵ for a normal density
 the optimum is about 0.106 for the density and 0.189 for its first
-derivative ([CLAIM-tmpmgmr0](../claims.d/CLAIM-tmpmgmr0.md), run). For a kernel without that semigroup
+derivative ([CLAIM-1854](../claims.d/CLAIM-1854.md), run). For a kernel without that semigroup
 property the coarser estimate is not a function of the finer one, and
 the chain fails, so the construction then separates nothing. The
 acquisition-order example rests on [CLAIM-1721](../claims.d/CLAIM-1721.md): a preconditioner changes

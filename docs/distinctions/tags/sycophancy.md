@@ -6,7 +6,7 @@
 
 **Sycophancy** — a model telling its users what they want to hear — flattery, agreement, feedback sycophancy and its drivers in pretraining, preference data and deployment, and its continuity with reward hacking and tampering (ADR-155).
 
-0 of 19 DISTINCTION documents. Back to the [full index](../README.md).
+0 of 25 DISTINCTION documents. Back to the [full index](../README.md).
 
 | # | Title | Summary | Status |
 |---|---|---|---|

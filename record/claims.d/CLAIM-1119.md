@@ -111,7 +111,7 @@ each lowering the cost of making some questions intelligible, and the section
 says nothing of perspectives or legibility. What §2.11 draws on is [CLAIM-1016](CLAIM-1016.md),
 with [CLAIM-996](CLAIM-996.md) and [CLAIM-1065](CLAIM-1065.md), as the work's outline already records (Chapter
 2, step 10, and §6: "CLAIM-1119 → [CLAIM-1016](CLAIM-1016.md)"). The citation is a neighbour's
-claim; under [ADR-tmpwc5v5](../decisions.d/ADR-tmpwc5v5.md) the claim is not a member of the work, and the pass
+claim; under [ADR-178](../decisions.d/ADR-178.md) the claim is not a member of the work, and the pass
 recording this is the curation entry of the membership sweep of 2026-12-07.
 
 The note is the assistant's (Claude, in this session).

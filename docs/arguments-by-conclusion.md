@@ -4,9 +4,9 @@
 
 Each claim an argument concludes, its arguments beneath it, and beneath each argument the claims that undercut it. An argument's status is credence in its inference, not in its conclusion ([ADR-059](../record/decisions.d/ADR-059.md)), so a Rejected argument under an Active claim is one route that failed.
 
-**argued_for** · `(c:CLAIM)<-[:concludes]-(g:ARG)` · 305 matches
+**argued_for** · `(c:CLAIM)<-[:concludes]-(g:ARG)` · 307 matches
 
-**argued_for_undercut** · `(c:CLAIM)<-[:concludes]-(g:ARG)<-[:undercuts]-(u:CLAIM)` · 30 matches
+**argued_for_undercut** · `(c:CLAIM)<-[:concludes]-(g:ARG)<-[:undercuts]-(u:CLAIM)` · 41 matches
 
 - [CLAIM-003](../record/claims.d/CLAIM-003.md) — Global workspace access is compartmented *(Proposed, thesis)*
   - [ARG-202](../record/arguments.d/ARG-202.md) — Split brain → compartmented workspace access *(Proposed, evidence)*
@@ -19,6 +19,7 @@ Each claim an argument concludes, its arguments beneath it, and beneath each arg
   - [ARG-009](../record/arguments.d/ARG-009.md) — Northstar-A and -B → regime set by relations *(Proposed, contrast)*
   - [ARG-051](../record/arguments.d/ARG-051.md) — Mind-wandering → regime set by relations *(Proposed, analogy)*
   - [ARG-215](../record/arguments.d/ARG-215.md) — Frontal tDCS → regime set by maintained relations *(Rejected, evidence)*
+    - [CLAIM-1951](../record/claims.d/CLAIM-1951.md) — Frontal stimulation that leaves meta-awareness unchanged has not blocked the agent model *(Active, thesis)*
 - [CLAIM-037](../record/claims.d/CLAIM-037.md) — Contextuality is failure of global extension *(Proposed, thesis)*
   - [ARG-022](../record/arguments.d/ARG-022.md) — Contextuality-by-Default → no global extension *(Rejected, source)*
 - [CLAIM-038](../record/claims.d/CLAIM-038.md) — Communicative objects need no global reading *(Active, thesis)*
@@ -112,6 +113,7 @@ Each claim an argument concludes, its arguments beneath it, and beneath each arg
   - [ARG-046](../record/arguments.d/ARG-046.md) — Navy Total Quality → no higher-order preference *(Rejected, evidence)*
 - [CLAIM-1230](../record/claims.d/CLAIM-1230.md) — Virality and generativity come apart *(Proposed, thesis)*
   - [ARG-248](../record/arguments.d/ARG-248.md) — Achievement partial order → memetic dimensions *(Rejected, analogy)*
+    - [CLAIM-1955](../record/claims.d/CLAIM-1955.md) — Memetic nucleation needs no order among the properties of memetic success *(Active, thesis)*
 - [CLAIM-1245](../record/claims.d/CLAIM-1245.md) — Norms can outlast their justification *(Proposed, thesis)*
   - [ARG-256](../record/arguments.d/ARG-256.md) — Post-abolition race power → norms outlast reasons *(Proposed, evidence)*
 - [CLAIM-125](../record/claims.d/CLAIM-125.md) — Two open problems for cover-changing transport *(Active, thesis)*
@@ -125,6 +127,7 @@ Each claim an argument concludes, its arguments beneath it, and beneath each arg
   - [ARG-241](../record/arguments.d/ARG-241.md) — Priority inversion → hidden process contracts *(Proposed, existence)*
 - [CLAIM-1275](../record/claims.d/CLAIM-1275.md) — Seed, organization and perspective persist apart *(Proposed, thesis)*
   - [ARG-248](../record/arguments.d/ARG-248.md) — Achievement partial order → memetic dimensions *(Rejected, analogy)*
+    - [CLAIM-1955](../record/claims.d/CLAIM-1955.md) — Memetic nucleation needs no order among the properties of memetic success *(Active, thesis)*
 - [CLAIM-129](../record/claims.d/CLAIM-129.md) — Factorizations see only fitted relations *(Proposed, thesis)*
   - [ARG-011](../record/arguments.d/ARG-011.md) — Topic × act design → factorizations fit relations *(Rejected, evidence)*
 - [CLAIM-1294](../record/claims.d/CLAIM-1294.md) — Preservationism mistakes endurance for adequacy *(Proposed, thesis)*
@@ -140,6 +143,7 @@ Each claim an argument concludes, its arguments beneath it, and beneath each arg
   - [ARG-258](../record/arguments.d/ARG-258.md) — Fidelity with drift → originalism's exhaustiveness *(Rejected, formal-application)*
 - [CLAIM-1316](../record/claims.d/CLAIM-1316.md) — Morality is not cooperation *(Proposed, thesis)*
   - [ARG-252](../record/arguments.d/ARG-252.md) — Cooperators change → morality not cooperation *(Rejected, contrast)*
+    - [CLAIM-1957](../record/claims.d/CLAIM-1957.md) — The problems a cooperative solution creates are themselves cooperation problems *(Active, thesis)*
 - [CLAIM-1319](../record/claims.d/CLAIM-1319.md) — Invoking a relationship can change it *(Proposed, thesis)*
   - [ARG-246](../record/arguments.d/ARG-246.md) — Stored-work cost model → invoking changes relation *(Proposed, formal-application)*
 - [CLAIM-1343](../record/claims.d/CLAIM-1343.md) — Reliance on restraint makes departures costly *(Proposed, thesis)*
@@ -163,6 +167,7 @@ Each claim an argument concludes, its arguments beneath it, and beneath each arg
   - [ARG-262](../record/arguments.d/ARG-262.md) — The filing rule, generalized from admission to availability, prices an entry's tier *(Proposed, generalization)*
 - [CLAIM-1443](../record/claims.d/CLAIM-1443.md) — Optimization turns pathological by eroding its evaluators *(Proposed, thesis)*
   - [ARG-265](../record/arguments.d/ARG-265.md) — Six failure cases, by generalization, show that optimization's pathology is eroded evaluation *(Rejected, generalization)*
+    - [CLAIM-1953](../record/claims.d/CLAIM-1953.md) — Cases chosen because they failed cannot show what marks a pathology *(Active, thesis)*
 - [CLAIM-1444](../record/claims.d/CLAIM-1444.md) — The model's narrative priors can be the dyad's attractor *(Proposed, thesis)*
   - [ARG-270](../record/arguments.d/ARG-270.md) — Lu et al.'s drift result, as evidence, supports the model's priors as the attractor only together with the user's steering *(Proposed, evidence)*
 - [CLAIM-1449](../record/claims.d/CLAIM-1449.md) — Delegating a record's upkeep can widen its governance *(Proposed, thesis)*
@@ -214,11 +219,15 @@ Each claim an argument concludes, its arguments beneath it, and beneath each arg
   - [ARG-285](../record/arguments.d/ARG-285.md) — Shmueli's bias–variance argument, as evidence, shows that predicting under an acquisition needs more than observed trajectories *(Rejected, evidence)*
 - [CLAIM-1776](../record/claims.d/CLAIM-1776.md) — Relative to a stably separating family of formative interventions, developmental prediction error bounds the error of the causal model recoverable from the predictions *(Proposed, thesis)*
   - [ARG-284](../record/arguments.d/ARG-284.md) — Richens and Everitt's theorem, by analogy, shows that predicting formative interventions requires a causal model of development *(Rejected, analogy)*
+- [CLAIM-1844](../record/claims.d/CLAIM-1844.md) — Generality belongs to an apparatus for developing representational organizations, not to any one substantive organization *(Proposed, thesis)*
+  - [ARG-286](../record/arguments.d/ARG-286.md) — That no procedure for developing organizations is universally optimal, by contrast, narrows generality in the apparatus to a general capacity, not an optimal procedure *(Proposed, contrast)*
 - [CLAIM-185](../record/claims.d/CLAIM-185.md) — Nucleation threshold is persistence *(Proposed, thesis)*
   - [ARG-028](../record/arguments.d/ARG-028.md) — Anchoring measures → persistence and drift *(Proposed, evidence)*
   - [ARG-045](../record/arguments.d/ARG-045.md) — Simondon → nucleation threshold is persistence *(Rejected, analogy)*
 - [CLAIM-186](../record/claims.d/CLAIM-186.md) — Drift tracks arrival rate over anchoring rate *(Proposed, thesis)*
   - [ARG-028](../record/arguments.d/ARG-028.md) — Anchoring measures → persistence and drift *(Proposed, evidence)*
+- [CLAIM-1915](../record/claims.d/CLAIM-1915.md) — Delegating regulatory work to an intermediary can leave it the surplus and the delegator without the capability to renegotiate *(Proposed, thesis)*
+  - [ARG-287](../record/arguments.d/ARG-287.md) — Regulatory surplus capture, applied in reverse, does not show that a publisher delegating to an ad intermediary loses capability while the intermediary takes the surplus *(Rejected, analogy)*
 - [CLAIM-202](../record/claims.d/CLAIM-202.md) — Context-indexed profile beats static pragmatics *(Proposed, thesis)*
   - [ARG-031](../record/arguments.d/ARG-031.md) — Discriminating study → indexed profile wins *(Rejected, evidence)*
     - [CLAIM-205](../record/claims.d/CLAIM-205.md) — Nida, Nord and Gutt need not fix one context *(Active, counter)*
@@ -255,7 +264,7 @@ Each claim an argument concludes, its arguments beneath it, and beneath each arg
 - [CLAIM-448](../record/claims.d/CLAIM-448.md) — An acyclic record can be legibility's artifact *(Active, counter)*
   - [ARG-066](../record/arguments.d/ARG-066.md) — Chair's agenda → acyclic record as artifact *(Proposed, existence)*
   - [ARG-073](../record/arguments.d/ARG-073.md) — DeGroot–Friedkin → acyclic record as artifact *(Proposed, existence)*
-- [CLAIM-478](../record/claims.d/CLAIM-478.md) — Rate differences make structure *(Proposed, thesis)*
+- [CLAIM-478](../record/claims.d/CLAIM-478.md) — Rate differences make structure *(Active, thesis)*
   - [ARG-125](../record/arguments.d/ARG-125.md) — Near-decomposability → rate differences *(Rejected, source)*
 - [CLAIM-484](../record/claims.d/CLAIM-484.md) — Internal conflict as precedence–authority gap *(Proposed, thesis)*
   - [ARG-049](../record/arguments.d/ARG-049.md) — MSF transcript → conflict as precedence gap *(Rejected, evidence)*
@@ -268,6 +277,7 @@ Each claim an argument concludes, its arguments beneath it, and beneath each arg
   - [ARG-041](../record/arguments.d/ARG-041.md) — Effective information → coarsest causal level *(Proposed, formal-application)*
 - [CLAIM-511](../record/claims.d/CLAIM-511.md) — Self-maintainers ought to keep corrigibility *(Proposed, disclaimed)*
   - [ARG-042](../record/arguments.d/ARG-042.md) — Correction studies → keep corrigibility *(Rejected, evidence)*
+    - [CLAIM-1952](../record/claims.d/CLAIM-1952.md) — What a corrective capacity is made of does not settle whether it ought to be kept *(Active, thesis)*
     - [CLAIM-520](../record/claims.d/CLAIM-520.md) — Corrective capacity's value is conditional *(Active, thesis)*
 - [CLAIM-518](../record/claims.d/CLAIM-518.md) — Normative judgments can depend on histories *(Active, thesis)*
   - [ARG-043](../record/arguments.d/ARG-043.md) — Bencherki's checklist → judging by histories *(Proposed, evidence)*
@@ -316,6 +326,7 @@ Each claim an argument concludes, its arguments beneath it, and beneath each arg
   - [ARG-063](../record/arguments.d/ARG-063.md) — Hours-cap reporting → answerability duty *(Proposed, existence)*
   - [ARG-064](../record/arguments.d/ARG-064.md) — Protective regimes → answerability duty *(Proposed, analogy)*
   - [ARG-071](../record/arguments.d/ARG-071.md) — Wells Fargo → answerability duty *(Rejected, evidence)*
+    - [CLAIM-1954](../record/claims.d/CLAIM-1954.md) — Occlusion and blocked uptake can occur without a regime reproducing itself through its success *(Active, thesis)*
   - [ARG-114](../record/arguments.d/ARG-114.md) — Means-end responsibility → answerability duty *(Proposed, formal-application)*
 - [CLAIM-627](../record/claims.d/CLAIM-627.md) — Jurisdiction partly settles concept compatibility *(Proposed, thesis)*
   - [ARG-057](../record/arguments.d/ARG-057.md) — Northstar classification → jurisdiction *(Rejected, evidence)*
@@ -354,12 +365,14 @@ Each claim an argument concludes, its arguments beneath it, and beneath each arg
   - [ARG-096](../record/arguments.d/ARG-096.md) — Unmade inference → migration keeps accountability *(Proposed, existence)*
 - [CLAIM-667](../record/claims.d/CLAIM-667.md) — Governed schema change helps where categories fail *(Proposed, thesis)*
   - [ARG-098](../record/arguments.d/ARG-098.md) — EvoOntology → governed schema change helps *(Rejected, evidence)*
+    - [CLAIM-1956](../record/claims.d/CLAIM-1956.md) — A performance gate on schema change is governance's rival, not governance *(Active, thesis)*
 - [CLAIM-668](../record/claims.d/CLAIM-668.md) — A shared record shows standing, not belief *(Proposed, thesis)*
   - [ARG-097](../record/arguments.d/ARG-097.md) — Halpern and Moses → standing, not belief *(Proposed, formal-application)*
 - [CLAIM-669](../record/claims.d/CLAIM-669.md) — Exploitation through successful inclusion *(Proposed, thesis)*
   - [ARG-100](../record/arguments.d/ARG-100.md) — Predatory inclusion → exploitation by inclusion *(Proposed, evidence)*
-- [CLAIM-671](../record/claims.d/CLAIM-671.md) — Imposed vulnerability strengthens responsibility *(Proposed, supposed)*
+- [CLAIM-671](../record/claims.d/CLAIM-671.md) — Imposed vulnerability strengthens responsibility *(Active, supposed)*
   - [ARG-099](../record/arguments.d/ARG-099.md) — Fineman → imposed vulnerability, responsibility *(Rejected, evidence)*
+    - [CLAIM-1959](../record/claims.d/CLAIM-1959.md) — Integration need not increase a member's vulnerability *(Active, thesis)*
 - [CLAIM-672](../record/claims.d/CLAIM-672.md) — Stabilization and role are not independent *(Proposed, thesis)*
   - [ARG-101](../record/arguments.d/ARG-101.md) — Game of Life eater → stabilization tied to role *(Proposed, existence)*
 - [CLAIM-674](../record/claims.d/CLAIM-674.md) — Satisfied preferences do not show better lives *(Active, thesis)*
@@ -379,7 +392,7 @@ Each claim an argument concludes, its arguments beneath it, and beneath each arg
   - [ARG-106](../record/arguments.d/ARG-106.md) — Wolf's Tanner Lectures → three flourishing claims *(Proposed, source)*
 - [CLAIM-684](../record/claims.d/CLAIM-684.md) — Burden rises with durable narrowing *(Proposed, thesis)*
   - [ARG-103](../record/arguments.d/ARG-103.md) — Winner → burden rises with durable narrowing *(Proposed, source)*
-- [CLAIM-690](../record/claims.d/CLAIM-690.md) — Control of terms sorts dependence, not magnitude *(Proposed, thesis)*
+- [CLAIM-690](../record/claims.d/CLAIM-690.md) — Control of terms sorts dependence, not magnitude *(Active, thesis)*
   - [ARG-110](../record/arguments.d/ARG-110.md) — Two workshops → control of terms sorts dependence *(Proposed, contrast)*
 - [CLAIM-709](../record/claims.d/CLAIM-709.md) — Equal wrongdoing is not equal power *(Proposed, thesis)*
   - [ARG-113](../record/arguments.d/ARG-113.md) — Two couples → equal wrongs, unequal power *(Proposed, existence)*
@@ -392,6 +405,7 @@ Each claim an argument concludes, its arguments beneath it, and beneath each arg
 - [CLAIM-728](../record/claims.d/CLAIM-728.md) — Residual control leaves terms at discretion *(Proposed, thesis)*
   - [ARG-116](../record/arguments.d/ARG-116.md) — Grossman and Hart → residual control, discretion *(Proposed, source)*
   - [ARG-210](../record/arguments.d/ARG-210.md) — Grossman–Hart → residual control as discretion *(Rejected, source)*
+    - [CLAIM-1958](../record/claims.d/CLAIM-1958.md) — Residual control acts ex ante, through anticipated bargaining *(Active, thesis)*
 - [CLAIM-750](../record/claims.d/CLAIM-750.md) — Blameless review's trace stops at its governor *(Proposed, thesis)*
   - [ARG-219](../record/arguments.d/ARG-219.md) — Turndown postmortem → trace stops at governor *(Proposed, evidence)*
 - [CLAIM-751](../record/claims.d/CLAIM-751.md) — Provenance can be carried without blame *(Proposed, thesis)*
@@ -459,6 +473,7 @@ Each claim an argument concludes, its arguments beneath it, and beneath each arg
   - [ARG-158](../record/arguments.d/ARG-158.md) — Amari's cubic gradient → rate not set by LLC *(Proposed, evidence)*
 - [CLAIM-812](../record/claims.d/CLAIM-812.md) — Sloppiness and strata meet twice, part once *(Proposed, thesis)*
   - [ARG-134](../record/arguments.d/ARG-134.md) — Lau's LLC calibration → sloppiness meets strata *(Rejected, evidence)*
+    - [CLAIM-1960](../record/claims.d/CLAIM-1960.md) — A local learning coefficient's finite-sample underestimate does not tell sloppy directions from an unsettled sampler *(Active, thesis)*
 - [CLAIM-813](../record/claims.d/CLAIM-813.md) — Sloppiness is not singularity *(Proposed, thesis)*
   - [ARG-133](../record/arguments.d/ARG-133.md) — Transtrum et al. → sloppiness is not singularity *(Proposed, evidence)*
 - [CLAIM-814](../record/claims.d/CLAIM-814.md) — Reservoir gain does not trade memory for noise *(Proposed, thesis)*

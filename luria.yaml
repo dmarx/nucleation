@@ -1226,7 +1226,7 @@ vocabularies:
           by its jurisdiction more than its content, reshapes the feedback that constrains it, and its
           success erodes the capacities that would evaluate and correct it; the alternative is the
           governed coexistence of heterogeneous demands. No draft yet; filed at the owner''s word
-          (ADR-152). Its worked case is the focused work political-economy-of-alignment, a part of it whose members it shares (ADR-tmpq7oos)'
+          (ADR-152). Its worked case is the focused work political-economy-of-alignment, a part of it whose members it shares (ADR-177)'
       identity-and-development-of-organization:
         label: 'The Identity and Development of Organization'
         blurb: 'Work I of ChatGPT''s factorization of the research program, pasted by the owner on 2026-12-04, which
@@ -1355,7 +1355,7 @@ vocabularies:
           pursuits and erodes the capabilities (journalism, open source, science, civic organization) through
           which a society would correct it; liquid-democratic patronage as the constructive experiment. Part of
           organizational-origins-of-misalignment, whose worked case it is; its members are that work''s
-          members too (ADR-tmpq7oos)'
+          members too (ADR-177)'
       developmental-organization-of-alignment:
         label: 'Justice, Conferral, and the Developmental Organization of Alignment'
         blurb: 'the six-part organization ChatGPT sketched at A55 of the exchange "Contemporary Advertising
@@ -1366,7 +1366,7 @@ vocabularies:
           correction a path to standing, unhealthy ones make development depend on protecting injustice. Another
           organization of the material of political-economy-of-alignment, which A55 offered to become its
           spine, kept beside it rather than replacing it; part of organizational-origins-of-misalignment, whose
-          members its members are too (ADR-tmpq7oos)'
+          members its members are too (ADR-177)'
 issue_url: https://github.com/dmarx/nucleation/issues/{n}
 # The pending report's age horizon, at the record's own pace: the default 90
 # could not name a stale document in a record a month old (ADR-057).
@@ -1608,7 +1608,7 @@ relations:
     label: Objects to
     blurb: the claim this one denies — a rebuttal, or an undermining if that claim is a premise. Read
       by the `dialectic` view, so an objection, its reply and the reply to that read as one thread
-      (ADR-032, ADR-tmpow325)
+      (ADR-032, ADR-176)
     converse_label: Objected to by
     converse_blurb: the converse of `objects_to`, written by `luria link --fix`.
     between:
@@ -1623,7 +1623,7 @@ relations:
     blurb: an account (THEORY) of an outside author that this claim holds false, the record's own
       argument taking a position against a reading it holds. The cross-scheme form of `objects_to`,
       which stays between claims. The `dialectic` view puts the denying claim in the thread of each
-      claim that rests on the denied account or is corroborated by it (ADR-tmpbbq8x, ADR-tmpow325)
+      claim that rests on the denied account or is corroborated by it (ADR-175, ADR-176)
     converse_label: Denied by
     converse_blurb: the record's own claims that hold this account false; the converse of `denies`,
       written by `luria link --fix`.
@@ -3057,7 +3057,7 @@ views:
   # Objections and replies, one thread each, across schemes: a reply is a
   # claim that objects to a claim, undercuts an argument concluding it, or
   # denies a reading it rests on or is corroborated by. It replaced the
-  # `dialectic` chain, which could walk only claims (ADR-tmpow325).
+  # `dialectic` chain, which could walk only claims (ADR-176).
   dialectic:
     template: record/views.d/dialectic.md.j2
     output: docs/dialectic.md

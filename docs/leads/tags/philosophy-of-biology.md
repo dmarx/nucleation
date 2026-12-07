@@ -6,7 +6,7 @@
 
 **Philosophy of biology** — what life, organisms and biological functions are — teleology and function, organisation and closure, biological individuality and autonomy, and the demarcation of the living (group: philosophy; ADR-025).
 
-4 of 397 LEAD documents. Back to the [full index](../README.md).
+5 of 439 LEAD documents. Back to the [full index](../README.md).
 
 | # | Title | Summary | Status |
 |---|---|---|---|
@@ -14,3 +14,4 @@
 | [LEAD-176](../../../record/leads.d/LEAD-176.md) v2 | Read the scaffolding and individuality works | From the record's Deferred and Unfetched works. Filed by the backlog audit of 2026-11-19. | Open |
 | [LEAD-177](../../../record/leads.d/LEAD-177.md) v2 | Construct systems with identical sensory correlations but different memory persistence, downstream use and adaptive capacity, starting with a forager that learns its own failure criteria | Named in [QUESTION-285](../../../record/questions.d/QUESTION-285.md) and [CASE-239](../../../record/cases.d/CASE-239.md). Filed by the backlog audit of 2026-11-19. | Open |
 | [LEAD-393](../../../record/leads.d/LEAD-393.md) | Compare the record's formal account of closure and production cycles with the recent formal and experimental work on organizational closure | A's recommendation, from its survey of research on organizational autonomy, which the owner pasted on 2026-12-05: "Brown and Vittadello, Segura, Bich and Montévil would be my first choices for investigating how that formal work relates to the contemporary state of the art." The wording of the plan is the assistant's (Claude, in this session); adopting it is the owner's call. | Open |
+| [LEAD-399](../../../record/leads.d/LEAD-399.md) | Set the persistence results of chemical reaction network theory against the production-cycle result | A's recommendation at A7 §12 of the exchange "Nucleation's account of an organism, and the literature around it" (ChatGPT, pasted 2026-12-05), which A ranks first among its neighbourhoods: chemical reaction network theory "offers technical results that can potentially be imported directly rather than merely interpreted by analogy". A names the results without stating one; the correspondence below, between a siphon and the production graph of [CLAIM-516](../../../record/claims.d/CLAIM-516.md), is the assistant's, unchecked. The wording of the plan is the assistant's (Claude, in this session); adopting it is the owner's call. | Open |

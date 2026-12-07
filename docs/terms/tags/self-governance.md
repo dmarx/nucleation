@@ -6,7 +6,7 @@
 
 **Self-governance** — governing oneself by standards that are one's own — identification and wholeheartedness, planning agency and policies, self-constitution, autonomy and authenticity, and the empirical psychology of self-endorsed motives. One of four unities kept apart (group: philosophy; ADR-024).
 
-32 of 249 TERM documents. Back to the [full index](../README.md).
+34 of 260 TERM documents. Back to the [full index](../README.md).
 
 | # | Title | Summary | Status |
 |---|---|---|---|
@@ -42,3 +42,5 @@
 | [TERM-237](../../../record/terms.d/TERM-237.md) | attentional autonomy | A's term, from the turn on attentional hijacking of the exchange with A the owner pasted on 2026-12-04, without instruction, after the turns on autonomy, intention and sovereignty. The wording is A's; adopting it is the owner's call. | Proposed |
 | [TERM-246](../../../record/terms.d/TERM-246.md) | governance of susceptibility | A's, from §III of the synthesis "The governance of becoming", offered as "a particularly rich formulation of the autonomy problem". The wording is A's; adopting it is the owner's call. | Proposed |
 | [TERM-248](../../../record/terms.d/TERM-248.md) | sovereignty | A's, from the turn on intention and sovereignty of the exchange with A the owner pasted on 2026-12-04, without instruction, after the turns on susceptibility, in-context learning and thinking tokens. It generalizes the political sense ([THEORY-2446](../../../record/theory.d/THEORY-2446.md)) from territory to any domain, and separates effective from rightful supremacy as power from authority. The wording is A's; adopting it is the owner's call. | Proposed |
+| [TERM-253](../../../record/terms.d/TERM-253.md) | Associational autonomy | A3 §4 of the exchange "Contemporary Advertising Ecosystem" (ChatGPT, 2026-12-06), on the owner's U3, and A5's candidate claim B ("Associational autonomy"). A8 §8 offers "curatorial autonomy" for nearly the same concept; it is recorded below as an alternative wording, for the owner to choose. The wording is A's (ChatGPT, at A3 and A5 of the exchange "Contemporary Advertising Ecosystem"); adopting it is the owner's call. | Proposed |
+| [TERM-258](../../../record/terms.d/TERM-258.md) | Organizationally induced collective akrasia | A15 §8 of the exchange "Contemporary Advertising Ecosystem" (ChatGPT, 2026-12-06), scaling the owner's U11 ([CLAIM-1896](../../../record/claims.d/CLAIM-1896.md)) to a collective: "I think there is a potentially useful reading of this phenomenon as organizationally induced collective akrasia." The wording is A's (ChatGPT, at A15 of the exchange "Contemporary Advertising Ecosystem"); adopting it is the owner's call. | Proposed |

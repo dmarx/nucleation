@@ -138,7 +138,7 @@ The account of the distributed-agency line, over the accounts of its ten parts: 
 | [CASE-146](../record/cases.d/CASE-146.md) | CASE | Active | Two friendships across a group line |
 | [CASE-147](../record/cases.d/CASE-147.md) | CASE | Active | Conversation against argument in canvassing |
 | [CLAIM-429](../record/claims.d/CLAIM-429.md) | CLAIM | Active | Interventions change the loop's state or coupling |
-| [CLAIM-428](../record/claims.d/CLAIM-428.md) | CLAIM | Proposed | Interdependence does not fix its organization |
+| [CLAIM-428](../record/claims.d/CLAIM-428.md) | CLAIM | Active | Interdependence does not fix its organization |
 | [CASE-150](../record/cases.d/CASE-150.md) | CASE | Active | Economic and political alignment |
 | [QUESTION-087](../record/questions.d/QUESTION-087.md) | QUESTION | Open | Can an authority structure that reproduces itself be pathological by a standard grounded in the organization's own organization, and not in goals assigned to it from outside? |
 | [QUESTION-088](../record/questions.d/QUESTION-088.md) | QUESTION | Open | Does modelling psychological organization as processes that allocate influence to one another predict habit, rumination, rigidity, akrasia and insight better, with one shared set of organizational variables, than models built for each phenomenon or around a central executive? |
@@ -164,7 +164,7 @@ The account of the distributed-agency line, over the accounts of its ten parts: 
 | [QUESTION-314](../record/questions.d/QUESTION-314.md) | QUESTION | Open | Is the response an implementation intention specifies gated by the goal intention it serves, so that with the goal deactivated or weak the cue alone does not produce it, and does the gate survive the plan's being acted on many times? |
 | [QUESTION-322](../record/questions.d/QUESTION-322.md) | QUESTION | Open | Does Fricker's book state testimonial injustice as her 2003 paper and 2017 retrospective do, as a prejudiced misjudgement that is not deliberate with a pre-emptive form when a speaker's word is never sought, and is there a wrong to a speaker as a knower, of the testimonial kind, that is deliberate or non-prejudiced and no different in its wrong from the ingenuous one? |
 | [QUESTION-372](../record/questions.d/QUESTION-372.md) | QUESTION | Open | Does a perspective's motivational threshold induce its tolerances, do those tolerances induce the organization's motivational compatibility, and does that compatibility, kept across changing contexts, give psychological flexibility or organizational effectiveness; and are those last two one property named at two scales, or two properties? |
-| [CLAIM-690](../record/claims.d/CLAIM-690.md) | CLAIM | Proposed | Control of terms sorts dependence, not magnitude |
+| [CLAIM-690](../record/claims.d/CLAIM-690.md) | CLAIM | Active | Control of terms sorts dependence, not magnitude |
 | [CASE-264](../record/cases.d/CASE-264.md) | CASE | Proposed | Two workshops: withdrawal versus discretion |
 
 **What would show the account unfaithful:** A component misstated or misattributed here; an in-force component of the conferral part of the distributed-agency line left out without a reason given; or a link this account states that no component states. Its standing is its components': a component retired or demoted takes its clause with it, and nothing here holds the clause up.
@@ -418,7 +418,7 @@ The account of the distributed-agency line, over the accounts of its ten parts: 
 | [QUESTION-283](../record/questions.d/QUESTION-283.md) | QUESTION | Open | Can composing systems create an effective structure whose adequate specification needs a richer relational vocabulary than the parts needed separately (relations of higher arity, history, or a new kind) and, if so, under what conditions, and is the new vocabulary forced by the composite or only by the restricted class of descriptions in use? |
 | [QUESTION-390](../record/questions.d/QUESTION-390.md) | QUESTION | Open | When origami modules are joined along shared boundaries, which constraint structures does the coupling generate, and does eliminating the interior creases leave a relation among boundary fold angles that the modules' own crease constraints can express, or one that needs higher arity, inequalities or history, and at what cost of representation and elimination? |
 | [QUESTION-319](../record/questions.d/QUESTION-319.md) | QUESTION | Open | Where an organization's parts are related by transports established independently of the analysis, and those transports have nontrivial holonomy, is the holonomy an error the organization tends to remove, or a persistent feature it maintains, and does its pattern predict the organization's response to intervention beyond what its pairwise relations and its dynamics predict? |
-| [CLAIM-478](../record/claims.d/CLAIM-478.md) | CLAIM | Proposed | Rate differences make structure |
+| [CLAIM-478](../record/claims.d/CLAIM-478.md) | CLAIM | Active | Rate differences make structure |
 | [CLAIM-394](../record/claims.d/CLAIM-394.md) | CLAIM | Active | Reversible VAR slow features are closed |
 | [CLAIM-395](../record/claims.d/CLAIM-395.md) | CLAIM | Active | Closure needs one slow and one fast dependence |
 | [CLAIM-626](../record/claims.d/CLAIM-626.md) | CLAIM | Active | Critical slowing has no single meaning |
@@ -426,11 +426,11 @@ The account of the distributed-agency line, over the accounts of its ten parts: 
 | [CASE-227](../record/cases.d/CASE-227.md) | CASE | Proposed | Anti-phase mode kept by a decaying capacity |
 | [ARG-068](../record/arguments.d/ARG-068.md) | ARG | Rejected | Decaying capacity → coupling hides stability |
 | [QUESTION-125](../record/questions.d/QUESTION-125.md) | QUESTION | Open | When a candidate block gains or loses the gap that isolates it as a parameter varies, does the change in its identifiable boundary coincide with a bifurcation of its dynamics, and what does each way of their coming apart show? |
-| [CLAIM-477](../record/claims.d/CLAIM-477.md) | CLAIM | Proposed | Relata are to relations as realizations to specs |
+| [CLAIM-477](../record/claims.d/CLAIM-477.md) | CLAIM | Active | Relata are to relations as realizations to specs |
 | [CLAIM-405](../record/claims.d/CLAIM-405.md) | CLAIM | Active | Fixed criteria make individuation non-arbitrary |
 | [CLAIM-526](../record/claims.d/CLAIM-526.md) | CLAIM | Active | Coexisting levels keep the question of levels |
 | [CLAIM-529](../record/claims.d/CLAIM-529.md) | CLAIM | Active | Individuation without a declared candidate |
-| [QUESTION-284](../record/questions.d/QUESTION-284.md) | QUESTION | Open | In any domain, when do the constraints on an entity's relations only characterize an entity individuated without them, and when do they partly constitute its identity, its boundary or what it can do; and are a boundary a process detects, one it maintains and one it constitutes three different things? |
+| [QUESTION-284](../record/questions.d/QUESTION-284.md) | QUESTION | Open | In any domain, for a stated kind of entity, what tells when the constraints on its relations partly constitute its identity, its boundary or what it can do, rather than only characterizing an entity individuated without them; and are a boundary a process detects, one it maintains and one it constitutes three different things? |
 | [QUESTION-030](../record/questions.d/QUESTION-030.md) | QUESTION | Open | Which interventions tell the relations that constitute a communicative act from those that only accompany or diagnose it? |
 | [QUESTION-280](../record/questions.d/QUESTION-280.md) | QUESTION | Open | Can the independence of individuals be approximately true of a world in which individuals are relationally constituted, as Newtonian mechanics is approximately true of a quantum world, or do some ontological features resist approximation however well a system is decoupled? |
 | [CLAIM-522](../record/claims.d/CLAIM-522.md) | CLAIM | Active | State recovery can't locate maintenance |
@@ -871,25 +871,25 @@ The account of the exchange 'Memes, Contracts, and Systemic Normativity' (the ow
 | [CLAIM-1272](../record/claims.d/CLAIM-1272.md) | CLAIM | Proposed | Anchoring by nucleation outlasts the anchor |
 | [CLAIM-1324](../record/claims.d/CLAIM-1324.md) | CLAIM | Active | Confirmation feedback: unbiased state unstable |
 | [CLAIM-1303](../record/claims.d/CLAIM-1303.md) | CLAIM | Proposed | Governance heuristics allocate authority |
-| [CLAIM-1293](../record/claims.d/CLAIM-1293.md) | CLAIM | Proposed | Contracts can form between processes |
+| [CLAIM-1293](../record/claims.d/CLAIM-1293.md) | CLAIM | Active | Contracts can form between processes |
 | [CLAIM-1267](../record/claims.d/CLAIM-1267.md) | CLAIM | Proposed | Pathological regimes need no moral duties |
 | [TERM-174](../record/terms.d/TERM-174.md) | TERM | Proposed | operational standing |
 | [CASE-427](../record/cases.d/CASE-427.md) | CASE | Proposed | Priority inversion on one processor |
-| [CLAIM-1239](../record/claims.d/CLAIM-1239.md) | CLAIM | Proposed | Contract-like relations govern deviation |
+| [CLAIM-1239](../record/claims.d/CLAIM-1239.md) | CLAIM | Active | Contract-like relations govern deviation |
 | [CLAIM-1341](../record/claims.d/CLAIM-1341.md) | CLAIM | Proposed | A heuristic can be a compiled contract |
 | [CLAIM-1345](../record/claims.d/CLAIM-1345.md) | CLAIM | Proposed | Distributed pathologies map onto organizations |
 | [CLAIM-1264](../record/claims.d/CLAIM-1264.md) | CLAIM | Proposed | Memes can carry portable protocols |
 | [CLAIM-1270](../record/claims.d/CLAIM-1270.md) | CLAIM | Proposed | Process contracts hide in ordinary behaviour |
 | [ARG-241](../record/arguments.d/ARG-241.md) | ARG | Proposed | Priority inversion → hidden process contracts |
 | [CLAIM-1222](../record/claims.d/CLAIM-1222.md) | CLAIM | Proposed | Four separate achievements of inquiry |
-| [CLAIM-1210](../record/claims.d/CLAIM-1210.md) | CLAIM | Proposed | Implicit contracts form without agreement |
+| [CLAIM-1210](../record/claims.d/CLAIM-1210.md) | CLAIM | Active | Implicit contracts form without agreement |
 | [CLAIM-1209](../record/claims.d/CLAIM-1209.md) | CLAIM | Proposed | Reliance exposes the party who relies |
 | [CLAIM-1309](../record/claims.d/CLAIM-1309.md) | CLAIM | Proposed | Exploitation can reveal tacit expectations |
 | [CLAIM-1217](../record/claims.d/CLAIM-1217.md) | CLAIM | Proposed | Reliance account clarifies morality |
 | [CLAIM-1216](../record/claims.d/CLAIM-1216.md) | CLAIM | Proposed | Expectations can be structural, not represented |
 | [CLAIM-1279](../record/claims.d/CLAIM-1279.md) | CLAIM | Proposed | Norm, not prediction, when deviation is corrected |
 | [CLAIM-1284](../record/claims.d/CLAIM-1284.md) | CLAIM | Proposed | Reliance can stabilize a norm |
-| [CLAIM-1212](../record/claims.d/CLAIM-1212.md) | CLAIM | Proposed | Reliance alone does not make something owed |
+| [CLAIM-1212](../record/claims.d/CLAIM-1212.md) | CLAIM | Active | Reliance alone does not make something owed |
 | [QUESTION-538](../record/questions.d/QUESTION-538.md) | QUESTION | Open | When does one party's having come to rely on another's regular conduct make that conduct owed: only when the reliance was knowingly induced, when it was reasonable, when the relied-upon party controls what the reliance now needs, or only under a principle that vulnerability grounds special obligations? |
 | [CLAIM-1244](../record/claims.d/CLAIM-1244.md) | CLAIM | Proposed | Regulatory surplus can be captured asymmetrically |
 | [CLAIM-1231](../record/claims.d/CLAIM-1231.md) | CLAIM | Proposed | Normative capture is self-sealing |
@@ -1492,7 +1492,7 @@ A part account of the dependence-and-domination line: the part filed from "About
 |---|---|---|---|
 | [QUESTION-460](../record/questions.d/QUESTION-460.md) | QUESTION | Open | Does an organized whole ground norms concerning its own constituent parts, and if it does, who bears the obligations those norms establish: the whole, where it is the kind of thing that can owe, or the agents and roles that maintain, control or benefit from the arrangement; and on what ground: that the parts constitute it, contribute to it, are vulnerable to it or are governed by it, its commitments to them, or its history with them? |
 | [CASE-256](../record/cases.d/CASE-256.md) | CASE | Proposed | Member and non-member, same harm |
-| [CLAIM-671](../record/claims.d/CLAIM-671.md) | CLAIM | Proposed | Imposed vulnerability strengthens responsibility |
+| [CLAIM-671](../record/claims.d/CLAIM-671.md) | CLAIM | Active | Imposed vulnerability strengthens responsibility |
 | [ARG-099](../record/arguments.d/ARG-099.md) | ARG | Rejected | Fineman → imposed vulnerability, responsibility |
 | [QUESTION-461](../record/questions.d/QUESTION-461.md) | QUESTION | Open | When an organization comes to depend on the contributions of participants it subordinates, under what conditions does that dependence increase their effective authority over it, and under what conditions does the organization instead reproduce the arrangements that keep their indispensable contributions from becoming effective claims on it? |
 | [CASE-257](../record/cases.d/CASE-257.md) | CASE | Proposed | Public theatres of colonial Saint-Domingue |
@@ -1503,7 +1503,7 @@ A part account of the dependence-and-domination line: the part filed from "About
 | [QUESTION-468](../record/questions.d/QUESTION-468.md) | QUESTION | Open | How does the record identify exploitation in an organization: what separates it from dependence and from domination, which declared standard supplies the verdict, and who, if anyone, answers for it when the arrangement is not an agent? |
 | [TERM-123](../record/terms.d/TERM-123.md) | TERM | Proposed | exploitation |
 | [TERM-124](../record/terms.d/TERM-124.md) | TERM | Proposed | domination |
-| [CLAIM-690](../record/claims.d/CLAIM-690.md) | CLAIM | Proposed | Control of terms sorts dependence, not magnitude |
+| [CLAIM-690](../record/claims.d/CLAIM-690.md) | CLAIM | Active | Control of terms sorts dependence, not magnitude |
 | [CASE-264](../record/cases.d/CASE-264.md) | CASE | Proposed | Two workshops: withdrawal versus discretion |
 | [ARG-110](../record/arguments.d/ARG-110.md) | ARG | Proposed | Two workshops → control of terms sorts dependence |
 | [CLAIM-682](../record/claims.d/CLAIM-682.md) | CLAIM | Proposed | Three-condition test for dominating dependence |
@@ -1643,7 +1643,7 @@ A part account of the dependence-and-domination line: the part filed from "Asses
 | [CLAIM-1564](../record/claims.d/CLAIM-1564.md) | CLAIM | Proposed | Affective governance can transform its members' concerns, not only select among them |
 | [CLAIM-1561](../record/claims.d/CLAIM-1561.md) | CLAIM | Proposed | Suppressing what members say can end in losing what they can know, which lifting the suppression does not restore |
 | [CASE-437](../record/cases.d/CASE-437.md) | CASE | Proposed | A recursive voice model with learned risk and impact |
-| [CLAIM-1549](../record/claims.d/CLAIM-1549.md) | CLAIM | Proposed | The exchange's recursive voice model shows no lasting lag after reform, no sudden dissent and no silence from futility |
+| [CLAIM-1549](../record/claims.d/CLAIM-1549.md) | CLAIM | Active | The exchange's recursive voice model shows no lasting lag after reform, no sudden dissent and no silence from futility |
 | [ARG-275](../record/arguments.d/ARG-275.md) | ARG | Rejected | The exchange's recursive voice model, by formal application, shows voice recovering slowly after reform |
 | [CLAIM-1546](../record/claims.d/CLAIM-1546.md) | CLAIM | Proposed | Psychological safety is directed and message-conditional, so local safety does not establish it elsewhere |
 | [CLAIM-1550](../record/claims.d/CLAIM-1550.md) | CLAIM | Proposed | Safety to challenge an arrangement is distinct from safety within it |
@@ -2118,7 +2118,7 @@ affective states as properties of organized systems, read through Frijda — the
 | [CLAIM-1564](../record/claims.d/CLAIM-1564.md) | CLAIM | Proposed | Affective governance can transform its members' concerns, not only select among them |
 | [CLAIM-1561](../record/claims.d/CLAIM-1561.md) | CLAIM | Proposed | Suppressing what members say can end in losing what they can know, which lifting the suppression does not restore |
 | [CASE-437](../record/cases.d/CASE-437.md) | CASE | Proposed | A recursive voice model with learned risk and impact |
-| [CLAIM-1549](../record/claims.d/CLAIM-1549.md) | CLAIM | Proposed | The exchange's recursive voice model shows no lasting lag after reform, no sudden dissent and no silence from futility |
+| [CLAIM-1549](../record/claims.d/CLAIM-1549.md) | CLAIM | Active | The exchange's recursive voice model shows no lasting lag after reform, no sudden dissent and no silence from futility |
 | [ARG-275](../record/arguments.d/ARG-275.md) | ARG | Rejected | The exchange's recursive voice model, by formal application, shows voice recovering slowly after reform |
 | [CLAIM-1546](../record/claims.d/CLAIM-1546.md) | CLAIM | Proposed | Psychological safety is directed and message-conditional, so local safety does not establish it elsewhere |
 | [CLAIM-1550](../record/claims.d/CLAIM-1550.md) | CLAIM | Proposed | Safety to challenge an arrangement is distinct from safety within it |
@@ -2219,7 +2219,7 @@ The account of the pragmatic-transport line over the accounts of its twelve part
 | [TERM-041](../record/terms.d/TERM-041.md) | TERM | Active | character-like signature |
 | [CLAIM-151](../record/claims.d/CLAIM-151.md) | CLAIM | Proposed | Changing relations can change the act |
 | [CLAIM-215](../record/claims.d/CLAIM-215.md) | CLAIM | Proposed | Kinds are repeatable relational organizations |
-| [CLAIM-477](../record/claims.d/CLAIM-477.md) | CLAIM | Proposed | Relata are to relations as realizations to specs |
+| [CLAIM-477](../record/claims.d/CLAIM-477.md) | CLAIM | Active | Relata are to relations as realizations to specs |
 | [CLAIM-221](../record/claims.d/CLAIM-221.md) | CLAIM | Proposed | Intention-based rivals meet the defeat condition |
 | [CLAIM-224](../record/claims.d/CLAIM-224.md) | CLAIM | Proposed | Translation always changes the act's relations |
 | [CLAIM-160](../record/claims.d/CLAIM-160.md) | CLAIM | Proposed | Intended meaning is fixed at the write |
@@ -3571,7 +3571,7 @@ The account of the part of the formal-apparatus line that the exchange "Topologi
 | component | kind | its status | what it holds |
 |---|---|---|---|
 | [CLAIM-762](../record/claims.d/CLAIM-762.md) | CLAIM | Proposed | Collapsed equivalences become new distinctions |
-| [CLAIM-478](../record/claims.d/CLAIM-478.md) | CLAIM | Proposed | Rate differences make structure |
+| [CLAIM-478](../record/claims.d/CLAIM-478.md) | CLAIM | Active | Rate differences make structure |
 | [CLAIM-154](../record/claims.d/CLAIM-154.md) | CLAIM | Active | Reify when effect-to-noise beats Occam cost |
 | [TERM-098](../record/terms.d/TERM-098.md) | TERM | Proposed | concept |
 | [CLAIM-408](../record/claims.d/CLAIM-408.md) | CLAIM | Active | Shared constraint stabilizes equal authority |
@@ -3985,7 +3985,7 @@ The account of the part of the formal-apparatus line that the exchange "Topologi
 | component | kind | its status | what it holds |
 |---|---|---|---|
 | [CLAIM-762](../record/claims.d/CLAIM-762.md) | CLAIM | Proposed | Collapsed equivalences become new distinctions |
-| [CLAIM-478](../record/claims.d/CLAIM-478.md) | CLAIM | Proposed | Rate differences make structure |
+| [CLAIM-478](../record/claims.d/CLAIM-478.md) | CLAIM | Active | Rate differences make structure |
 | [CLAIM-154](../record/claims.d/CLAIM-154.md) | CLAIM | Active | Reify when effect-to-noise beats Occam cost |
 | [TERM-098](../record/terms.d/TERM-098.md) | TERM | Proposed | concept |
 | [CLAIM-408](../record/claims.d/CLAIM-408.md) | CLAIM | Active | Shared constraint stabilizes equal authority |
@@ -4111,7 +4111,7 @@ The account of the part of the learned-structure line that the exchange "Topolog
 | [QUESTION-517](../record/questions.d/QUESTION-517.md) | QUESTION | Open | Do the effective dimensions of one system, the number of its stiff Fisher directions at a given resolution, the dimension of its predictive states, the number of its relevant renormalization-group directions and its fractal dimension, agree, and when do they come apart? |
 | [THEORY-777](../record/theory.d/THEORY-777.md) | THEORY | Proposed | Decimation keeps only relevant Fisher directions |
 | [THEORY-756](../record/theory.d/THEORY-756.md) | THEORY | Active | Thermodynamic depth rate depends on macrostates |
-| [CLAIM-478](../record/claims.d/CLAIM-478.md) | CLAIM | Proposed | Rate differences make structure |
+| [CLAIM-478](../record/claims.d/CLAIM-478.md) | CLAIM | Active | Rate differences make structure |
 | [CLAIM-809](../record/claims.d/CLAIM-809.md) | CLAIM | Proposed | Criticality reshapes, not raises, computation |
 | [CLAIM-814](../record/claims.d/CLAIM-814.md) | CLAIM | Proposed | Reservoir gain does not trade memory for noise |
 | [ARG-148](../record/arguments.d/ARG-148.md) | ARG | Proposed | Linear reservoir → criticality reshapes |
@@ -4237,7 +4237,7 @@ A thematic account, across lines, of the joins the manuscript governance-of-poss
 | [QUESTION-526](../record/questions.d/QUESTION-526.md) | QUESTION | Open | What standard makes the loss of a pathway to alternatives justified by the benefits of consolidation, so that destructive lock-in can be told from productive specialization? |
 | [CLAIM-1108](../record/claims.d/CLAIM-1108.md) | CLAIM | Proposed | No optimum until commitments are declared |
 | [THEORY-1073](../record/theory.d/THEORY-1073.md) | THEORY | Proposed | Slow aggregates become environments parts tune to |
-| [CLAIM-478](../record/claims.d/CLAIM-478.md) | CLAIM | Proposed | Rate differences make structure |
+| [CLAIM-478](../record/claims.d/CLAIM-478.md) | CLAIM | Active | Rate differences make structure |
 | [CLAIM-414](../record/claims.d/CLAIM-414.md) | CLAIM | Active | Matched trajectories can hide efficacy |
 | [CASE-412](../record/cases.d/CASE-412.md) | CASE | Active | Regulation model under six budget regimes |
 
@@ -4291,7 +4291,7 @@ when support that establishes or sustains a party can be withdrawn without its d
 | [QUESTION-436](../record/questions.d/QUESTION-436.md) | QUESTION | Open | Does an independent threshold-regression test of unique against multiple equilibria, on the Japanese bombing data or another large temporary shock to cities, find a preferred multiple-equilibria model whose intercepts satisfy the ordering that larger negative shocks lead to lower equilibria? |
 | [CLAIM-669](../record/claims.d/CLAIM-669.md) | CLAIM | Proposed | Exploitation through successful inclusion |
 | [CLAIM-670](../record/claims.d/CLAIM-670.md) | CLAIM | Proposed | An arrangement can produce exploitable dependence |
-| [CLAIM-671](../record/claims.d/CLAIM-671.md) | CLAIM | Proposed | Imposed vulnerability strengthens responsibility |
+| [CLAIM-671](../record/claims.d/CLAIM-671.md) | CLAIM | Active | Imposed vulnerability strengthens responsibility |
 | [CLAIM-673](../record/claims.d/CLAIM-673.md) | CLAIM | Active | An arrangement can erode the capacity to govern it |
 | [QUESTION-551](../record/questions.d/QUESTION-551.md) | QUESTION | Open | Does the record's account of supplied work eroding capacity commit a Luddite fallacy: how does it account for technological history, in which unaided competence fell while what people could do rose? |
 | [CLAIM-1364](../record/claims.d/CLAIM-1364.md) | CLAIM | Proposed | The record answers the Luddite objection only through reciprocity and control of terms |
@@ -4428,7 +4428,7 @@ The account of the part of the realizability line on stored work, which the exch
 | [CASE-275](../record/cases.d/CASE-275.md) | CASE | Proposed | Suppressing one of two learned transformations |
 | [CLAIM-577](../record/claims.d/CLAIM-577.md) | CLAIM | Active | Last-peak budgeting shrinks what is reachable |
 | [CLAIM-025](../record/claims.d/CLAIM-025.md) | CLAIM | Active | Regime, governance and capacity fail separately |
-| [CLAIM-478](../record/claims.d/CLAIM-478.md) | CLAIM | Proposed | Rate differences make structure |
+| [CLAIM-478](../record/claims.d/CLAIM-478.md) | CLAIM | Active | Rate differences make structure |
 
 **What would show the account unfaithful:** A component misstated or misattributed here; an in-force component of the reaching-under-resources part of the realizability line left out without a reason given; or a link this account states that no component states. Its standing is its components': a component retired or demoted takes its clause with it, and nothing here holds the clause up.
 
@@ -4644,7 +4644,7 @@ The line's synthesis over its part synthesis [SYNTHESIS-132](../record/syntheses
 | [CLAIM-1564](../record/claims.d/CLAIM-1564.md) | CLAIM | Proposed | Affective governance can transform its members' concerns, not only select among them |
 | [CLAIM-1561](../record/claims.d/CLAIM-1561.md) | CLAIM | Proposed | Suppressing what members say can end in losing what they can know, which lifting the suppression does not restore |
 | [CASE-437](../record/cases.d/CASE-437.md) | CASE | Proposed | A recursive voice model with learned risk and impact |
-| [CLAIM-1549](../record/claims.d/CLAIM-1549.md) | CLAIM | Proposed | The exchange's recursive voice model shows no lasting lag after reform, no sudden dissent and no silence from futility |
+| [CLAIM-1549](../record/claims.d/CLAIM-1549.md) | CLAIM | Active | The exchange's recursive voice model shows no lasting lag after reform, no sudden dissent and no silence from futility |
 | [ARG-275](../record/arguments.d/ARG-275.md) | ARG | Rejected | The exchange's recursive voice model, by formal application, shows voice recovering slowly after reform |
 | [CLAIM-1546](../record/claims.d/CLAIM-1546.md) | CLAIM | Proposed | Psychological safety is directed and message-conditional, so local safety does not establish it elsewhere |
 | [CLAIM-1550](../record/claims.d/CLAIM-1550.md) | CLAIM | Proposed | Safety to challenge an arrangement is distinct from safety within it |

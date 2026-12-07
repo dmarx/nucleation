@@ -16,9 +16,9 @@ None yet. A work's summary is an EXEC that carries `works: [memes-that-make-worl
 
 ## Members
 
-| scheme | in force | Proposed | retired | other | total |
-|---|---|---|---|---|---|
-| CLAIM | 0 | 1 | 0 | 0 | 1 |
+| scheme | in force | Proposed | other | total |
+|---|---|---|---|---|
+| CLAIM | 0 | 1 | 0 | 1 |
 
 ## Open questions
 
@@ -31,7 +31,7 @@ Most relied on first; the roots are usually at the top. A work has no questions 
 Members on which three or more entries rest, counted through the chain as
 luria's pending report counts.
 
-- [CLAIM-068](../../record/claims.d/CLAIM-068.md) — Transmission stabilizes pragmatic stances *(Proposed)*: 10 rest on it, interpretive
+- [CLAIM-068](../../record/claims.d/CLAIM-068.md) — Transmission stabilizes pragmatic stances *(Proposed)*: 11 rest on it, interpretive
 
 Promotion candidates (Proposed, 5 or more rest on it): [CLAIM-068](../../record/claims.d/CLAIM-068.md).
 
@@ -66,5 +66,15 @@ lines.
 
 ### CLAIM
 
-- [CLAIM-068](../../record/claims.d/CLAIM-068.md), Proposed (interpretive, thesis), 10 rest on it: Transmission stabilizes pragmatic stances
+- [CLAIM-068](../../record/claims.d/CLAIM-068.md), Proposed (interpretive, thesis), 11 rest on it: Transmission stabilizes pragmatic stances
+
+## Retired, bearing on members
+
+A work's members leave out retired entries. These are the retired entries
+that still argue about a member, by a relation that tolerates retirement
+(`concludes`, `objects_to`, `undercuts`, `counterexample_to`): a Rejected
+argument for a member, a Superseded objection to one. They are listed
+whether or not they carry the work.
+
+- [ARG-027](../../record/arguments.d/ARG-027.md), Rejected, concludes [CLAIM-068](../../record/claims.d/CLAIM-068.md): Iterated learning, Propp → stances stabilize
 

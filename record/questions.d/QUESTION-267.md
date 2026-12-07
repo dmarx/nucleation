@@ -187,7 +187,7 @@ pleasantness. The question stays Open.
 
 ## Note of 2026-12-06: half an answer, and the other half's axis (the assistant's)
 
-[CLAIM-tmp6axvs](../claims.d/CLAIM-tmp6axvs.md), filed on the owner's U11 and the reading the owner chose,
+[CLAIM-1939](../claims.d/CLAIM-1939.md), filed on the owner's U11 and the reading the owner chose,
 splits this question's proxy-keyed potential along two axes that cross.
 
 - **Model-based against cached control.** Outcome devaluation is the
@@ -197,7 +197,7 @@ splits this question's proxy-keyed potential along two axes that cross.
   has both forms). Sensitized 'wanting' and a metric that kept winning
   after its link to viability broke ([CASE-151](../cases.d/CASE-151.md)) both behave as cached
   control on this test.
-- **Granted against claimed precedence** ([DISTINCTION-tmp332d7](../distinctions.d/DISTINCTION-tmp332d7.md)). Whether
+- **Granted against claimed precedence** ([DISTINCTION-025](../distinctions.d/DISTINCTION-025.md)). Whether
   a proxy's potential is granted is a separate question. Cross-sell was
   granted by the bank's own incentive plan ([CASE-151](../cases.d/CASE-151.md)). An addict's
   craving may not be granted. The question's two cases may therefore

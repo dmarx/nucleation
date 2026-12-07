@@ -48,7 +48,7 @@ summary: >-
   at μ/λ; this claim is about what passes, not what is late. The wording is A's (ChatGPT, in the exchange "Explain Questions Answer Game"); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-tmpmrmfy CLAIM-tmpt3kjd — new; CLAIM-1528 — Proposed -->
+<!-- inactive-ok-file: CLAIM-1909 CLAIM-1921 — new; CLAIM-1528 — Proposed -->
 
 <!-- inactive-ok-file: CLAIM-1530 — filed from the same exchange, Proposed, Open or Deferred -->
 <!-- inactive-ok-file: CLAIM-705 — Proposed, Deferred or Skimmed; the held entries it names -->
@@ -117,8 +117,8 @@ a particular creator or community possesses" (l.11420-11424), with a
 February 2025 Documented investigation of misleading supplement ads aimed
 at Vietnamese-speaking consumers; "Centralized screening and distributed
 community evaluation need not be alternatives" (l.11430), which is
-[CLAIM-tmpt3kjd](CLAIM-tmpt3kjd.md)'s ground. And the inadequate submissions can pay more to
-be seen, [CLAIM-tmpmrmfy](CLAIM-tmpmrmfy.md). A35 §10 carries the cost on to [CLAIM-1528](CLAIM-1528.md). No
+[CLAIM-1921](CLAIM-1921.md)'s ground. And the inadequate submissions can pay more to
+be seen, [CLAIM-1909](CLAIM-1909.md). A35 §10 carries the cost on to [CLAIM-1528](CLAIM-1528.md). No
 change proposed. The note is the assistant's (Claude, in this session),
 reporting A's (ChatGPT's) text; adopting what it reports is the owner's
 call.

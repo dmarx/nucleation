@@ -63,7 +63,7 @@ history:
   date: '2026-12-07'
   note: >-
     Promoted to Active at the owner's word of 2026-12-07 ("claim-478
-    should probably be adopted"), under ADR-tmpt3it7: the owner's claim,
+    should probably be adopted"), under ADR-179: the owner's claim,
     Proposed only by the old provisional default; its premises CLAIM-331
     (Active) and CLAIM-477 (promoted with it) are in force.
 role: thesis

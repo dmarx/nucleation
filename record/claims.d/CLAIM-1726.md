@@ -71,6 +71,6 @@ surrendering substantial regulatory and constitutional authority." The
 executive, regulatory and constitutional levels are [TERM-248](../terms.d/TERM-248.md)'s three kinds
 of authority, which A cites but does not credit for the table. A6 §5
 cites the claim for the recruitment of epistemic resistance, filed as
-[CLAIM-tmpnaxhb](CLAIM-tmpnaxhb.md), which names a mechanism this claim lacks: a selection
+[CLAIM-1911](CLAIM-1911.md), which names a mechanism this claim lacks: a selection
 blind to whether interest is attraction or opposition. No change
 proposed.

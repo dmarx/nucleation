@@ -40,7 +40,7 @@ summary: >-
   carry the next), and bears on [QUESTION-481](../questions.d/QUESTION-481.md). The wording is the
   reader's; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-tmpwqcx4 — new; community appropriation, which A48 would sharpen with this reading -->
+<!-- inactive-ok-file: CLAIM-1931 — new; community appropriation, which A48 would sharpen with this reading -->
 
 # THEORY-1957: Property rights unbundle into five rights
 
@@ -65,11 +65,11 @@ held in the cumulative manner arrayed in Table 1" (p. 252).
 ## Note of 2026-12-06: the exchange "Contemporary Advertising Ecosystem", A48 §9
 
 A48 §9 (A's voice, on the owner's U33) recommends this reading for making
-community appropriation ([CLAIM-tmpwqcx4](../claims.d/CLAIM-tmpwqcx4.md)) precise: "Their unbundling of
+community appropriation ([CLAIM-1931](../claims.d/CLAIM-1931.md)) precise: "Their unbundling of
 property rights into different kinds of operational and collective-choice
 authority gives us an existing institutional vocabulary for distinguishing
 access to a community, benefit from its activities, authority over its
 organization and authority over its governing arrangements." A48 §1's four
-things one can delegate ([CLAIM-tmp6qn48](../claims.d/CLAIM-tmp6qn48.md)) are a delegation counterpart of the
+things one can delegate ([CLAIM-1876](../claims.d/CLAIM-1876.md)) are a delegation counterpart of the
 same split; that claim grounds on this reading. A's description of the work's
 standing ("Read") is right.

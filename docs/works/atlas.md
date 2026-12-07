@@ -16,32 +16,38 @@ None yet. A work's summary is an EXEC that carries `works: [atlas]`.
 
 ## Members
 
-| scheme | in force | Proposed | retired | other | total |
-|---|---|---|---|---|---|
-| CLAIM | 32 | 13 | 0 | 0 | 45 |
-| ARG | 3 | 7 | 0 | 0 | 10 |
+| scheme | in force | Proposed | other | total |
+|---|---|---|---|---|
+| CLAIM | 40 | 14 | 0 | 54 |
+| ARG | 3 | 15 | 0 | 18 |
 
 ## Open questions
 
 Most relied on first; the roots are usually at the top. A work has no questions of its own: these are the open questions its members answer or bear on.
 
 - [QUESTION-037](../../record/questions.d/QUESTION-037.md) — When an argument is developed across sessions with collaborators who keep no memory, what makes it settle into a stable structure, and what can a project memory contribute? *(Open)* (not a member): answers offered: [CLAIM-176](../../record/claims.d/CLAIM-176.md), [CLAIM-178](../../record/claims.d/CLAIM-178.md), [CLAIM-179](../../record/claims.d/CLAIM-179.md), [CLAIM-183](../../record/claims.d/CLAIM-183.md), [CLAIM-185](../../record/claims.d/CLAIM-185.md), [CLAIM-186](../../record/claims.d/CLAIM-186.md), [CLAIM-483](../../record/claims.d/CLAIM-483.md); bearing on it: [CLAIM-1677](../../record/claims.d/CLAIM-1677.md), [CLAIM-177](../../record/claims.d/CLAIM-177.md), [CLAIM-324](../../record/claims.d/CLAIM-324.md)
+- [QUESTION-071](../../record/questions.d/QUESTION-071.md) — Can a will-organization be manipulated without anything in its present structure showing it, and if so, what in its history would have to be recorded to tell a manipulated will from one that is merely effective? *(Open)* (not a member): answers offered: [CLAIM-866](../../record/claims.d/CLAIM-866.md), [CLAIM-867](../../record/claims.d/CLAIM-867.md), [CLAIM-868](../../record/claims.d/CLAIM-868.md); bearing on it: [CLAIM-1202](../../record/claims.d/CLAIM-1202.md), [CLAIM-1236](../../record/claims.d/CLAIM-1236.md), [CLAIM-1307](../../record/claims.d/CLAIM-1307.md), [CLAIM-1705](../../record/claims.d/CLAIM-1705.md), [CLAIM-404](../../record/claims.d/CLAIM-404.md), [CLAIM-533](../../record/claims.d/CLAIM-533.md), [CLAIM-539](../../record/claims.d/CLAIM-539.md), [CLAIM-545](../../record/claims.d/CLAIM-545.md), [CLAIM-553](../../record/claims.d/CLAIM-553.md), [CLAIM-661](../../record/claims.d/CLAIM-661.md), [CLAIM-703](../../record/claims.d/CLAIM-703.md), [CLAIM-733](../../record/claims.d/CLAIM-733.md)
 - [QUESTION-480](../../record/questions.d/QUESTION-480.md) — When is answerability required of an authority or governing capability: under what conditions is justification owed, to whom, and why? *(Open)* (not a member): answers offered: [CLAIM-1681](../../record/claims.d/CLAIM-1681.md), [CLAIM-739](../../record/claims.d/CLAIM-739.md); bearing on it: [CLAIM-1674](../../record/claims.d/CLAIM-1674.md), [CLAIM-1685](../../record/claims.d/CLAIM-1685.md), [CLAIM-687](../../record/claims.d/CLAIM-687.md), [CLAIM-727](../../record/claims.d/CLAIM-727.md), [CLAIM-732](../../record/claims.d/CLAIM-732.md), [CLAIM-749](../../record/claims.d/CLAIM-749.md)
 - [QUESTION-038](../../record/questions.d/QUESTION-038.md) — What turns a structure that persists into an anchor that later structure can be built on? *(Open)* (not a member): answers offered: [CLAIM-182](../../record/claims.d/CLAIM-182.md); bearing on it: [CLAIM-1023](../../record/claims.d/CLAIM-1023.md), [CLAIM-1056](../../record/claims.d/CLAIM-1056.md), [CLAIM-1068](../../record/claims.d/CLAIM-1068.md), [CLAIM-1362](../../record/claims.d/CLAIM-1362.md), [CLAIM-1422](../../record/claims.d/CLAIM-1422.md), [CLAIM-180](../../record/claims.d/CLAIM-180.md), [CLAIM-595](../../record/claims.d/CLAIM-595.md)
 - [QUESTION-065](../../record/questions.d/QUESTION-065.md) — Can the target that a sufficiency-based boundary is relative to be supplied by the system's own locality, as informativeness about its far environment across a buffer, so that the coarse variables kept no longer depend on the analyst, and is the partition that wins for a given target unique? *(Open)* (not a member): answers offered: [CLAIM-970](../../record/claims.d/CLAIM-970.md); bearing on it: [CLAIM-405](../../record/claims.d/CLAIM-405.md)
+- [QUESTION-461](../../record/questions.d/QUESTION-461.md) — When an organization comes to depend on the contributions of participants it subordinates, under what conditions does that dependence increase their effective authority over it, and under what conditions does the organization instead reproduce the arrangements that keep their indispensable contributions from becoming effective claims on it? *(Open)* (not a member): answers offered: [CLAIM-1924](../../record/claims.d/CLAIM-1924.md); bearing on it: [CLAIM-1548](../../record/claims.d/CLAIM-1548.md), [CLAIM-1727](../../record/claims.d/CLAIM-1727.md), [CLAIM-669](../../record/claims.d/CLAIM-669.md), [CLAIM-670](../../record/claims.d/CLAIM-670.md), [CLAIM-682](../../record/claims.d/CLAIM-682.md), [CLAIM-686](../../record/claims.d/CLAIM-686.md), [CLAIM-690](../../record/claims.d/CLAIM-690.md), [CLAIM-702](../../record/claims.d/CLAIM-702.md), [CLAIM-707](../../record/claims.d/CLAIM-707.md), [CLAIM-713](../../record/claims.d/CLAIM-713.md)
 - [QUESTION-367](../../record/questions.d/QUESTION-367.md) — Is an agent's representation of its own capacity to control a process a condition of that capacity's efficacy, and so one of the relations a will-organization maintains, or only its accompaniment, and what intervention would tell the two apart? *(Open)* (not a member): bearing on it: [CLAIM-047](../../record/claims.d/CLAIM-047.md)
 - [QUESTION-258](../../record/questions.d/QUESTION-258.md) — Should a manuscript drawn from the record be chosen as a well-supported connected part of its argument, or as a smallest set of claims that changes what the argument can conclude, and what else must the choice preserve? *(Open)* (not a member): bearing on it: [CLAIM-1306](../../record/claims.d/CLAIM-1306.md), [CLAIM-178](../../record/claims.d/CLAIM-178.md), [CLAIM-266](../../record/claims.d/CLAIM-266.md), [CLAIM-293](../../record/claims.d/CLAIM-293.md), [CLAIM-299](../../record/claims.d/CLAIM-299.md)
 - [QUESTION-366](../../record/questions.d/QUESTION-366.md) — Does an inquiry need the record of its own development to know its object, as Simondon's method and its organization-studies readers hold, or only to revise its conclusions, which is what the record has shown? *(Open)* (not a member): bearing on it: [CLAIM-294](../../record/claims.d/CLAIM-294.md), [CLAIM-475](../../record/claims.d/CLAIM-475.md)
 - [QUESTION-264](../../record/questions.d/QUESTION-264.md) — Under what conditions do the organization that determines what counts as meaningful, the organization that determines what becomes effective in action, and the organization that reproduces either one through time coincide, diverge, and reorganize one another? *(Open)* (not a member): bearing on it: [CLAIM-418](../../record/claims.d/CLAIM-418.md)
 - [QUESTION-364](../../record/questions.d/QUESTION-364.md) — When an agent's own processes revise its will-organization, what makes the result the continuation of that agent's will rather than a replacement authored by something else, and how can a history of authorization count when the standards for reading authorization are themselves revised? *(Open)* (not a member): bearing on it: [CLAIM-1036](../../record/claims.d/CLAIM-1036.md), [CLAIM-523](../../record/claims.d/CLAIM-523.md), [CLAIM-532](../../record/claims.d/CLAIM-532.md), [CLAIM-544](../../record/claims.d/CLAIM-544.md), [CLAIM-545](../../record/claims.d/CLAIM-545.md)
+- [QUESTION-097](../../record/questions.d/QUESTION-097.md) — When does a distinction an organized agent can observe correspond to an intervention it can perform, and when do the two come apart? *(Open)* (not a member): bearing on it: [CLAIM-296](../../record/claims.d/CLAIM-296.md), [CLAIM-535](../../record/claims.d/CLAIM-535.md)
+- [QUESTION-133](../../record/questions.d/QUESTION-133.md) — Can a population of operators whose demands are jointly infeasible under one functional organization develop a differentiated or compositional repertoire that makes them jointly feasible, without suppressing, weakening or deleting any of those demands? *(Open)* (not a member): bearing on it: [CLAIM-532](../../record/claims.d/CLAIM-532.md), [CLAIM-535](../../record/claims.d/CLAIM-535.md), [CLAIM-538](../../record/claims.d/CLAIM-538.md), [CLAIM-554](../../record/claims.d/CLAIM-554.md), [CLAIM-885](../../record/claims.d/CLAIM-885.md)
+- [QUESTION-285](../../record/questions.d/QUESTION-285.md) — What organization turns an interaction into a measurement, a measurement into a record that something uses, and observation into inquiry, without a conscious investigator; and what keeps an apparatus that revises its own discriminations answerable to what it did not produce? *(Open)* (not a member): bearing on it: [CLAIM-1149](../../record/claims.d/CLAIM-1149.md), [CLAIM-1183](../../record/claims.d/CLAIM-1183.md), [CLAIM-474](../../record/claims.d/CLAIM-474.md), [CLAIM-535](../../record/claims.d/CLAIM-535.md), [CLAIM-649](../../record/claims.d/CLAIM-649.md), [CLAIM-651](../../record/claims.d/CLAIM-651.md), [CLAIM-901](../../record/claims.d/CLAIM-901.md)
 - [QUESTION-373](../../record/questions.d/QUESTION-373.md) — Who supplies the resource that carries a system across a transition's bottleneck, the environment, a designer, or the system itself from reserves it accumulates while operating, and under what conditions does that capacity move inside the system? *(Open)* (not a member): bearing on it: [CLAIM-577](../../record/claims.d/CLAIM-577.md)
 - [QUESTION-386](../../record/questions.d/QUESTION-386.md) — Under what funding and incentive rules does allocating resources according to observed activity cause an organization to lose capabilities whose value is concentrated in rarely encountered circumstances? *(Open)* (not a member): bearing on it: [CLAIM-1259](../../record/claims.d/CLAIM-1259.md), [CLAIM-1541](../../record/claims.d/CLAIM-1541.md), [CLAIM-569](../../record/claims.d/CLAIM-569.md), [CLAIM-577](../../record/claims.d/CLAIM-577.md), [CLAIM-584](../../record/claims.d/CLAIM-584.md), [CLAIM-587](../../record/claims.d/CLAIM-587.md), [CLAIM-602](../../record/claims.d/CLAIM-602.md), [CLAIM-700](../../record/claims.d/CLAIM-700.md), [CLAIM-878](../../record/claims.d/CLAIM-878.md), [CLAIM-921](../../record/claims.d/CLAIM-921.md)
+- [QUESTION-378](../../record/questions.d/QUESTION-378.md) — Under what conditions does coupling two locally rigid organizational subsystems create new adaptive degrees of freedom at their interface? *(Open)* (not a member): bearing on it: [CLAIM-582](../../record/claims.d/CLAIM-582.md)
 - [QUESTION-041](../../record/questions.d/QUESTION-041.md) — When an organized whole's operative course moves apart from what its members intend, what channels from the members keep that course correctable, and is losing them the loss of the whole's capacity to transform its own organization? *(Open)* (not a member): bearing on it: [CLAIM-462](../../record/claims.d/CLAIM-462.md), [CLAIM-553](../../record/claims.d/CLAIM-553.md), [CLAIM-613](../../record/claims.d/CLAIM-613.md), [CLAIM-624](../../record/claims.d/CLAIM-624.md)
 - [QUESTION-129](../../record/questions.d/QUESTION-129.md) — Can relationally indexed normative judgments be objective about the standards and perspectives themselves, so that some conflicts between standpoints have objectively better resolutions, without presupposing the normativity they were meant to explain? *(Open)* (not a member): bearing on it: [CLAIM-1709](../../record/claims.d/CLAIM-1709.md), [CLAIM-511](../../record/claims.d/CLAIM-511.md), [CLAIM-614](../../record/claims.d/CLAIM-614.md), [CLAIM-624](../../record/claims.d/CLAIM-624.md), [CLAIM-653](../../record/claims.d/CLAIM-653.md), [CLAIM-658](../../record/claims.d/CLAIM-658.md), [CLAIM-746](../../record/claims.d/CLAIM-746.md), [CLAIM-987](../../record/claims.d/CLAIM-987.md), [CLAIM-989](../../record/claims.d/CLAIM-989.md)
 - [QUESTION-441](../../record/questions.d/QUESTION-441.md) — What exactly is the counter-normativity committed by a self-maintaining organization that harms and reproduces the representational projections that make the harm non-legible, what makes it reproductive, and when is it the organization's own rather than its participants'? *(Open)* (not a member): bearing on it: [CLAIM-1155](../../record/claims.d/CLAIM-1155.md), [CLAIM-1184](../../record/claims.d/CLAIM-1184.md), [CLAIM-1257](../../record/claims.d/CLAIM-1257.md), [CLAIM-614](../../record/claims.d/CLAIM-614.md), [CLAIM-619](../../record/claims.d/CLAIM-619.md), [CLAIM-624](../../record/claims.d/CLAIM-624.md), [CLAIM-652](../../record/claims.d/CLAIM-652.md), [CLAIM-655](../../record/claims.d/CLAIM-655.md), [CLAIM-656](../../record/claims.d/CLAIM-656.md), [CLAIM-657](../../record/claims.d/CLAIM-657.md), [CLAIM-662](../../record/claims.d/CLAIM-662.md), [CLAIM-727](../../record/claims.d/CLAIM-727.md), [CLAIM-876](../../record/claims.d/CLAIM-876.md), [CLAIM-877](../../record/claims.d/CLAIM-877.md)
-- [QUESTION-461](../../record/questions.d/QUESTION-461.md) — When an organization comes to depend on the contributions of participants it subordinates, under what conditions does that dependence increase their effective authority over it, and under what conditions does the organization instead reproduce the arrangements that keep their indispensable contributions from becoming effective claims on it? *(Open)* (not a member): bearing on it: [CLAIM-1548](../../record/claims.d/CLAIM-1548.md), [CLAIM-1727](../../record/claims.d/CLAIM-1727.md), [CLAIM-669](../../record/claims.d/CLAIM-669.md), [CLAIM-670](../../record/claims.d/CLAIM-670.md), [CLAIM-682](../../record/claims.d/CLAIM-682.md), [CLAIM-686](../../record/claims.d/CLAIM-686.md), [CLAIM-690](../../record/claims.d/CLAIM-690.md), [CLAIM-702](../../record/claims.d/CLAIM-702.md), [CLAIM-707](../../record/claims.d/CLAIM-707.md), [CLAIM-713](../../record/claims.d/CLAIM-713.md)
 - [QUESTION-460](../../record/questions.d/QUESTION-460.md) — Does an organized whole ground norms concerning its own constituent parts, and if it does, who bears the obligations those norms establish: the whole, where it is the kind of thing that can owe, or the agents and roles that maintain, control or benefit from the arrangement; and on what ground: that the parts constitute it, contribute to it, are vulnerable to it or are governed by it, its commitments to them, or its history with them? *(Open)* (not a member): bearing on it: [CLAIM-1548](../../record/claims.d/CLAIM-1548.md), [CLAIM-671](../../record/claims.d/CLAIM-671.md), [CLAIM-690](../../record/claims.d/CLAIM-690.md), [CLAIM-876](../../record/claims.d/CLAIM-876.md), [CLAIM-877](../../record/claims.d/CLAIM-877.md), [CLAIM-959](../../record/claims.d/CLAIM-959.md), [CLAIM-960](../../record/claims.d/CLAIM-960.md)
 - [QUESTION-468](../../record/questions.d/QUESTION-468.md) — How does the record identify exploitation in an organization: what separates it from dependence and from domination, which declared standard supplies the verdict, and who, if anyone, answers for it when the arrangement is not an agent? *(Open)* (not a member): bearing on it: [CLAIM-1209](../../record/claims.d/CLAIM-1209.md), [CLAIM-1219](../../record/claims.d/CLAIM-1219.md), [CLAIM-1244](../../record/claims.d/CLAIM-1244.md), [CLAIM-1309](../../record/claims.d/CLAIM-1309.md), [CLAIM-1317](../../record/claims.d/CLAIM-1317.md), [CLAIM-690](../../record/claims.d/CLAIM-690.md), [CLAIM-707](../../record/claims.d/CLAIM-707.md), [CLAIM-713](../../record/claims.d/CLAIM-713.md), [CLAIM-718](../../record/claims.d/CLAIM-718.md)
+- [QUESTION-472](../../record/questions.d/QUESTION-472.md) — Can a party's ability to activate another's genuine moral obligations constitute control over the terms of that other's dependence, so that the moral cost of withdrawal does what a contractual or material barrier to exit does, and if so, what separates it from ordinary reliance on someone's conscientiousness? *(Open)* (not a member): bearing on it: [CLAIM-1212](../../record/claims.d/CLAIM-1212.md), [CLAIM-1244](../../record/claims.d/CLAIM-1244.md), [CLAIM-1265](../../record/claims.d/CLAIM-1265.md), [CLAIM-703](../../record/claims.d/CLAIM-703.md), [CLAIM-713](../../record/claims.d/CLAIM-713.md)
 - [QUESTION-479](../../record/questions.d/QUESTION-479.md) — May a party subject to a justified constraint determine, or strategically raise, the cost another party must bear to make that constraint effective, and if only within limits, which? *(Open)* (not a member): bearing on it: [CLAIM-724](../../record/claims.d/CLAIM-724.md), [CLAIM-727](../../record/claims.d/CLAIM-727.md), [CLAIM-736](../../record/claims.d/CLAIM-736.md), [CLAIM-748](../../record/claims.d/CLAIM-748.md)
 - [QUESTION-482](../../record/questions.d/QUESTION-482.md) — Under what conditions is the allocation of authority to evaluate and constrain an actor sufficiently independent of that actor's capacity to influence the allocation? *(Open)* (not a member): bearing on it: [CLAIM-1241](../../record/claims.d/CLAIM-1241.md), [CLAIM-727](../../record/claims.d/CLAIM-727.md), [CLAIM-978](../../record/claims.d/CLAIM-978.md), [CLAIM-979](../../record/claims.d/CLAIM-979.md)
 - [QUESTION-470](../../record/questions.d/QUESTION-470.md) — Under what conditions does an organization's responsibility to repair a harm survive the absence, uncertainty or dispersion of blameworthiness among the agents who contributed to it, so that causal responsibility, culpability, accountability and remedial responsibility come apart? *(Open)* (not a member): bearing on it: [CLAIM-1005](../../record/claims.d/CLAIM-1005.md), [CLAIM-717](../../record/claims.d/CLAIM-717.md), [CLAIM-733](../../record/claims.d/CLAIM-733.md), [CLAIM-742](../../record/claims.d/CLAIM-742.md), [CLAIM-751](../../record/claims.d/CLAIM-751.md)
@@ -55,39 +61,45 @@ Most relied on first; the roots are usually at the top. A work has no questions 
 Members on which three or more entries rest, counted through the chain as
 luria's pending report counts.
 
-- [CLAIM-047](../../record/claims.d/CLAIM-047.md) — Possessing a regime is not its being effective *(Active)*: 176 rest on it, interpretive
-- [CLAIM-027](../../record/claims.d/CLAIM-027.md) — Effective regime set by maintained relations *(Active)*: 174 rest on it, interpretive
-- [CLAIM-470](../../record/claims.d/CLAIM-470.md) — Inquiry is a form of specification *(Active)*: 92 rest on it, interpretive
-- [CLAIM-571](../../record/claims.d/CLAIM-571.md) — Reaching a target can cost more than holding it *(Active)*: 86 rest on it, demonstrated
-- [CLAIM-475](../../record/claims.d/CLAIM-475.md) — Specifying is resource-bounded realization *(Active)*: 72 rest on it, interpretive
-- [CLAIM-523](../../record/claims.d/CLAIM-523.md) — Discrepancy to action needs three achievements *(Active)*: 50 rest on it, interpretive
-- [CLAIM-177](../../record/claims.d/CLAIM-177.md) — Memoryless collaboration loses the argument *(Active)*: 37 rest on it, empirical
-- [CLAIM-405](../../record/claims.d/CLAIM-405.md) — Fixed criteria make individuation non-arbitrary *(Active)*: 36 rest on it, interpretive
-- [CLAIM-349](../../record/claims.d/CLAIM-349.md) — Access, authority and action on a signal separate *(Active)*: 29 rest on it, interpretive
-- [CLAIM-761](../../record/claims.d/CLAIM-761.md) — Stabilized constraints as stored work *(Active)*: 25 rest on it, interpretive
-- [CLAIM-057](../../record/claims.d/CLAIM-057.md) — Precedence, jurisdiction, suspension vary apart *(Active)*: 24 rest on it, demonstrated
-- [CLAIM-075](../../record/claims.d/CLAIM-075.md) — Viability does not settle what ought to persist *(Active)*: 20 rest on it, interpretive
-- [CLAIM-099](../../record/claims.d/CLAIM-099.md) — Acting and governing among regimes differ *(Active)*: 20 rest on it, interpretive
-- [CLAIM-329](../../record/claims.d/CLAIM-329.md) — Persistence by transmission, not resemblance *(Active)*: 19 rest on it, interpretive
-- [CLAIM-419](../../record/claims.d/CLAIM-419.md) — Ungrammatical moves amend the grammar *(Active)*: 17 rest on it, empirical
-- [CLAIM-363](../../record/claims.d/CLAIM-363.md) — Fixed relata make judgments definite, not relative *(Active)*: 14 rest on it, interpretive
-- [CLAIM-469](../../record/claims.d/CLAIM-469.md) — Luria is an apparatus for a record's objects *(Active)*: 14 rest on it, demonstrated
+- [CLAIM-047](../../record/claims.d/CLAIM-047.md) — Possessing a regime is not its being effective *(Active)*: 192 rest on it, interpretive
+- [CLAIM-027](../../record/claims.d/CLAIM-027.md) — Effective regime set by maintained relations *(Active)*: 190 rest on it, interpretive
+- [CLAIM-470](../../record/claims.d/CLAIM-470.md) — Inquiry is a form of specification *(Active)*: 103 rest on it, interpretive
+- [CLAIM-571](../../record/claims.d/CLAIM-571.md) — Reaching a target can cost more than holding it *(Active)*: 92 rest on it, demonstrated
+- [CLAIM-475](../../record/claims.d/CLAIM-475.md) — Specifying is resource-bounded realization *(Active)*: 82 rest on it, interpretive
+- [CLAIM-523](../../record/claims.d/CLAIM-523.md) — Discrepancy to action needs three achievements *(Active)*: 55 rest on it, interpretive
+- [CLAIM-405](../../record/claims.d/CLAIM-405.md) — Fixed criteria make individuation non-arbitrary *(Active)*: 39 rest on it, interpretive
+- [CLAIM-177](../../record/claims.d/CLAIM-177.md) — Memoryless collaboration loses the argument *(Active)*: 38 rest on it, empirical
+- [CLAIM-582](../../record/claims.d/CLAIM-582.md) — Hard constraints cannot enlarge reach *(Active)*: 36 rest on it, demonstrated
+- [CLAIM-535](../../record/claims.d/CLAIM-535.md) — Policy needs one action per observation class *(Active)*: 33 rest on it, demonstrated
+- [CLAIM-349](../../record/claims.d/CLAIM-349.md) — Access, authority and action on a signal separate *(Active)*: 32 rest on it, interpretive
+- [CLAIM-761](../../record/claims.d/CLAIM-761.md) — Stabilized constraints as stored work *(Active)*: 28 rest on it, interpretive
+- [CLAIM-057](../../record/claims.d/CLAIM-057.md) — Precedence, jurisdiction, suspension vary apart *(Active)*: 25 rest on it, demonstrated
+- [CLAIM-075](../../record/claims.d/CLAIM-075.md) — Viability does not settle what ought to persist *(Active)*: 25 rest on it, interpretive
+- [CLAIM-099](../../record/claims.d/CLAIM-099.md) — Acting and governing among regimes differ *(Active)*: 22 rest on it, interpretive
+- [CLAIM-329](../../record/claims.d/CLAIM-329.md) — Persistence by transmission, not resemblance *(Active)*: 22 rest on it, interpretive
+- [CLAIM-363](../../record/claims.d/CLAIM-363.md) — Fixed relata make judgments definite, not relative *(Active)*: 18 rest on it, interpretive
+- [CLAIM-419](../../record/claims.d/CLAIM-419.md) — Ungrammatical moves amend the grammar *(Active)*: 18 rest on it, empirical
+- [CLAIM-469](../../record/claims.d/CLAIM-469.md) — Luria is an apparatus for a record's objects *(Active)*: 15 rest on it, demonstrated
+- [CLAIM-182](../../record/claims.d/CLAIM-182.md) — Addressability, not storage, anchors *(Proposed)*: 14 rest on it, empirical
+- [CLAIM-324](../../record/claims.d/CLAIM-324.md) — The drafted manuscript dropped items unargued *(Active)*: 14 rest on it, empirical
+- [CLAIM-727](../../record/claims.d/CLAIM-727.md) — Authority over decision is not over challenge *(Active)*: 14 rest on it, interpretive
 - [CLAIM-178](../../record/claims.d/CLAIM-178.md) — A manuscript is a view over the argument *(Proposed)*: 13 rest on it, interpretive
-- [CLAIM-182](../../record/claims.d/CLAIM-182.md) — Addressability, not storage, anchors *(Proposed)*: 13 rest on it, empirical
 - [CLAIM-424](../../record/claims.d/CLAIM-424.md) — Reflexive governance is a capacity some have *(Active)*: 13 rest on it, interpretive
+- [CLAIM-418](../../record/claims.d/CLAIM-418.md) — A perspective does not make an agent *(Active)*: 12 rest on it, interpretive
 - [CLAIM-061](../../record/claims.d/CLAIM-061.md) — Keeping the proposition is not sufficient *(Active)*: 11 rest on it, interpretive
-- [CLAIM-418](../../record/claims.d/CLAIM-418.md) — A perspective does not make an agent *(Active)*: 11 rest on it, interpretive
-- [CLAIM-727](../../record/claims.d/CLAIM-727.md) — Authority over decision is not over challenge *(Active)*: 11 rest on it, interpretive
-- [CLAIM-181](../../record/claims.d/CLAIM-181.md) — Record fixes the grammar, not the shape *(Proposed)*: 10 rest on it, interpretive
+- [CLAIM-181](../../record/claims.d/CLAIM-181.md) — Record fixes the grammar, not the shape *(Proposed)*: 11 rest on it, interpretive
+- [CLAIM-703](../../record/claims.d/CLAIM-703.md) — Manipulation can create a genuine obligation *(Active)*: 10 rest on it, interpretive
 - [CLAIM-050](../../record/claims.d/CLAIM-050.md) — Blackwell order bounds report fidelity *(Active)*: 9 rest on it, interpretive
-- [CLAIM-328](../../record/claims.d/CLAIM-328.md) — Unbundled continuities allow many successors *(Active)*: 6 rest on it, interpretive
-- [CLAIM-403](../../record/claims.d/CLAIM-403.md) — Five separable stages of epistemic inclusion *(Active)*: 5 rest on it, interpretive
+- [CLAIM-328](../../record/claims.d/CLAIM-328.md) — Unbundled continuities allow many successors *(Active)*: 8 rest on it, interpretive
+- [CLAIM-690](../../record/claims.d/CLAIM-690.md) — Control of terms sorts dependence, not magnitude *(Active)*: 8 rest on it, interpretive
+- [CLAIM-403](../../record/claims.d/CLAIM-403.md) — Five separable stages of epistemic inclusion *(Active)*: 6 rest on it, interpretive
+- [CLAIM-250](../../record/claims.d/CLAIM-250.md) — Preserve accountability, not propositions *(Proposed)*: 5 rest on it, interpretive
 - [CLAIM-577](../../record/claims.d/CLAIM-577.md) — Last-peak budgeting shrinks what is reachable *(Active)*: 5 rest on it, demonstrated
 - [CLAIM-624](../../record/claims.d/CLAIM-624.md) — A second-order duty of answerability *(Proposed)*: 4 rest on it, interpretive
+- [CLAIM-023](../../record/claims.d/CLAIM-023.md) — The contribution: a testable fidelity account *(Active)*: 3 rest on it, interpretive
 - [CLAIM-293](../../record/claims.d/CLAIM-293.md) — Support topology does not fix revision *(Active)*: 3 rest on it, demonstrated
-- [CLAIM-690](../../record/claims.d/CLAIM-690.md) — Control of terms sorts dependence, not magnitude *(Proposed)*: 3 rest on it, interpretive
 
-Promotion candidates (Proposed, 5 or more rest on it): [CLAIM-178](../../record/claims.d/CLAIM-178.md), [CLAIM-181](../../record/claims.d/CLAIM-181.md), [CLAIM-182](../../record/claims.d/CLAIM-182.md).
+Promotion candidates (Proposed, 5 or more rest on it): [CLAIM-178](../../record/claims.d/CLAIM-178.md), [CLAIM-181](../../record/claims.d/CLAIM-181.md), [CLAIM-182](../../record/claims.d/CLAIM-182.md), [CLAIM-250](../../record/claims.d/CLAIM-250.md).
 
 ## Derived but not yet adopted
 
@@ -102,11 +114,13 @@ the members they touch. A member linked only through a reading is attached
 through it.
 
 - [THEORY-162](../../record/theory.d/THEORY-162.md) — Context change is part of meaning *(Proposed)* ← [CLAIM-061](../../record/claims.d/CLAIM-061.md), [CLAIM-363](../../record/claims.d/CLAIM-363.md)
+- [THEORY-1096](../../record/theory.d/THEORY-1096.md) — Garbling never improves attainable risk *(Active)* ← [CLAIM-050](../../record/claims.d/CLAIM-050.md), [CLAIM-535](../../record/claims.d/CLAIM-535.md)
 - [THEORY-1932](../../record/theory.d/THEORY-1932.md) — Uber safety culture contributed to Tempe crash *(Proposed)* ← [CLAIM-751](../../record/claims.d/CLAIM-751.md), [ARG-118](../../record/arguments.d/ARG-118.md)
 - [THEORY-1968](../../record/theory.d/THEORY-1968.md) — Participation is meaningful as it shifts power *(Proposed)* ← [CLAIM-403](../../record/claims.d/CLAIM-403.md), [CLAIM-523](../../record/claims.d/CLAIM-523.md)
 - [THEORY-1999](../../record/theory.d/THEORY-1999.md) — NTSB causal findings are barred from liability *(Proposed)* ← [CLAIM-751](../../record/claims.d/CLAIM-751.md), [ARG-118](../../record/arguments.d/ARG-118.md)
 - [THEORY-2004](../../record/theory.d/THEORY-2004.md) — Logical probability is analytic confirmation *(Proposed)* ← [CLAIM-293](../../record/claims.d/CLAIM-293.md), [CLAIM-294](../../record/claims.d/CLAIM-294.md)
 - [THEORY-010](../../record/theory.d/THEORY-010.md) — Contextual objectivity is not formal contextuality *(Proposed)* ← [CLAIM-041](../../record/claims.d/CLAIM-041.md)
+- [THEORY-012](../../record/theory.d/THEORY-012.md) — Negative probability does not mark contextuality *(Active)* ← [CLAIM-038](../../record/claims.d/CLAIM-038.md)
 - [THEORY-013](../../record/theory.d/THEORY-013.md) — Published behavioural contextuality data show none *(Proposed)* ← [CLAIM-041](../../record/claims.d/CLAIM-041.md)
 - [THEORY-050](../../record/theory.d/THEORY-050.md) — Psychological inflexibility is transdiagnostic *(Proposed)* ← [CLAIM-349](../../record/claims.d/CLAIM-349.md)
 - [THEORY-051](../../record/theory.d/THEORY-051.md) — Self as context is how ACT reduces suffering *(Proposed)* ← [CLAIM-349](../../record/claims.d/CLAIM-349.md)
@@ -114,6 +128,7 @@ through it.
 - [THEORY-151](../../record/theory.d/THEORY-151.md) — Objectivity lies in community criticism *(Proposed)* ← [CLAIM-403](../../record/claims.d/CLAIM-403.md)
 - [THEORY-153](../../record/theory.d/THEORY-153.md) — Viability needs five recursive subsystems *(Proposed)* ← [CLAIM-099](../../record/claims.d/CLAIM-099.md)
 - [THEORY-166](../../record/theory.d/THEORY-166.md) — Question-order equality doesn't favour quantum *(Active)* ← [CLAIM-041](../../record/claims.d/CLAIM-041.md)
+- [THEORY-171](../../record/theory.d/THEORY-171.md) — Causal structure is a source of contextuality *(Active)* ← [CLAIM-038](../../record/claims.d/CLAIM-038.md)
 - [THEORY-220](../../record/theory.d/THEORY-220.md) — Self-maintenance grounds intrinsic function *(Proposed)* ← [CLAIM-363](../../record/claims.d/CLAIM-363.md)
 - [THEORY-327](../../record/theory.d/THEORY-327.md) — Testimonial injustice is ingenuous, not deliberate *(Active)* ← [CLAIM-403](../../record/claims.d/CLAIM-403.md)
 - [THEORY-347](../../record/theory.d/THEORY-347.md) — Equivalent belief bases can revise differently *(Active)* ← [CLAIM-294](../../record/claims.d/CLAIM-294.md)
@@ -129,7 +144,8 @@ through it.
 - [THEORY-1072](../../record/theory.d/THEORY-1072.md) — Well-structuredness is solver-relative and graded *(Active)* ← [CLAIM-475](../../record/claims.d/CLAIM-475.md)
 - [THEORY-1084](../../record/theory.d/THEORY-1084.md) — Ill-structured problems need no new mechanism *(Active)* ← [CLAIM-470](../../record/claims.d/CLAIM-470.md)
 - [THEORY-1094](../../record/theory.d/THEORY-1094.md) — CEGAR revises the model, never the property *(Active)* ← [CLAIM-470](../../record/claims.d/CLAIM-470.md)
-- [THEORY-1096](../../record/theory.d/THEORY-1096.md) — Garbling never improves attainable risk *(Active)* ← [CLAIM-050](../../record/claims.d/CLAIM-050.md)
+- [THEORY-1285](../../record/theory.d/THEORY-1285.md) — Whose action it is results from individuation *(Proposed)* ← [ARG-043](../../record/arguments.d/ARG-043.md)
+- [THEORY-1335](../../record/theory.d/THEORY-1335.md) — Enabling constraints yield top-down governance *(Active)* ← [CLAIM-582](../../record/claims.d/CLAIM-582.md)
 - [THEORY-1376](../../record/theory.d/THEORY-1376.md) — Metric spaces are categories enriched in [0,∞] *(Active)* ← [CLAIM-571](../../record/claims.d/CLAIM-571.md)
 - [THEORY-1420](../../record/theory.d/THEORY-1420.md) — Persistent homology extends disconnectivity graphs *(Proposed)* ← [CLAIM-571](../../record/claims.d/CLAIM-571.md)
 - [THEORY-1423](../../record/theory.d/THEORY-1423.md) — Positive-curvature vertex splits near flat *(Active)* ← [CLAIM-571](../../record/claims.d/CLAIM-571.md)
@@ -142,14 +158,19 @@ through it.
 - [THEORY-1795](../../record/theory.d/THEORY-1795.md) — Tool evidence helps weak beliefs, flips strong *(Proposed)* ← [CLAIM-349](../../record/claims.d/CLAIM-349.md)
 - [THEORY-1814](../../record/theory.d/THEORY-1814.md) — Group obligations pass to successor agents *(Proposed)* ← [CLAIM-075](../../record/claims.d/CLAIM-075.md)
 - [THEORY-1816](../../record/theory.d/THEORY-1816.md) — Saint-Domingue theatre upheld the racial scale *(Proposed)* ← [CLAIM-403](../../record/claims.d/CLAIM-403.md)
-- [THEORY-1818](../../record/theory.d/THEORY-1818.md) — Universal vulnerability makes states answerable *(Proposed)* ← [CLAIM-624](../../record/claims.d/CLAIM-624.md)
+- [THEORY-1818](../../record/theory.d/THEORY-1818.md) — Universal vulnerability makes states answerable *(Active)* ← [CLAIM-624](../../record/claims.d/CLAIM-624.md)
 - [THEORY-1819](../../record/theory.d/THEORY-1819.md) — Organizations lack moral status; members have it *(Proposed)* ← [CLAIM-075](../../record/claims.d/CLAIM-075.md)
 - [THEORY-1820](../../record/theory.d/THEORY-1820.md) — Colonial theatre's story includes its enslaved *(Proposed)* ← [CLAIM-403](../../record/claims.d/CLAIM-403.md)
+- [THEORY-1914](../../record/theory.d/THEORY-1914.md) — Unmeetable moral requirements still bind *(Proposed)* ← [CLAIM-703](../../record/claims.d/CLAIM-703.md)
 - [THEORY-1915](../../record/theory.d/THEORY-1915.md) — AI support opens an attributability gap *(Proposed)* ← [CLAIM-022](../../record/claims.d/CLAIM-022.md)
+- [THEORY-1917](../../record/theory.d/THEORY-1917.md) — Fiduciaries are exposed to moral blackmail *(Proposed)* ← [CLAIM-703](../../record/claims.d/CLAIM-703.md)
 - [THEORY-1918](../../record/theory.d/THEORY-1918.md) — Platforms cheapen exit, lack effective voice *(Proposed)* ← [CLAIM-523](../../record/claims.d/CLAIM-523.md)
 - [THEORY-1946](../../record/theory.d/THEORY-1946.md) — Agency laundering wrongs accountability *(Proposed)* ← [CLAIM-624](../../record/claims.d/CLAIM-624.md)
 - [THEORY-1957](../../record/theory.d/THEORY-1957.md) — Property rights unbundle into five rights *(Proposed)* ← [CLAIM-727](../../record/claims.d/CLAIM-727.md)
 - [THEORY-1959](../../record/theory.d/THEORY-1959.md) — Legislative power is fiduciary, never arbitrary *(Proposed)* ← [CLAIM-727](../../record/claims.d/CLAIM-727.md)
+- [THEORY-1967](../../record/theory.d/THEORY-1967.md) — Contractualism explains rights' Hohfeldian form *(Proposed)* ← [ARG-203](../../record/arguments.d/ARG-203.md)
+- [THEORY-1971](../../record/theory.d/THEORY-1971.md) — Wrongness is what unrejectable principles forbid *(Proposed)* ← [ARG-203](../../record/arguments.d/ARG-203.md)
+- [THEORY-1972](../../record/theory.d/THEORY-1972.md) — Seizure without prior hearing denies due process *(Proposed)* ← [CLAIM-723](../../record/claims.d/CLAIM-723.md)
 - [THEORY-2014](../../record/theory.d/THEORY-2014.md) — Fibration breaking is imposed, not predicted *(Proposed)* ← [CLAIM-405](../../record/claims.d/CLAIM-405.md)
 - [THEORY-2094](../../record/theory.d/THEORY-2094.md) — Paradigms enable puzzles and expose anomalies *(Proposed)* ← [CLAIM-475](../../record/claims.d/CLAIM-475.md)
 - [THEORY-2289](../../record/theory.d/THEORY-2289.md) — Tempe operator pleaded guilty to endangerment *(Active)* ← [CLAIM-751](../../record/claims.d/CLAIM-751.md)
@@ -157,29 +178,37 @@ through it.
 - [THEORY-2366](../../record/theory.d/THEORY-2366.md) — The child welfare system polices and separates Black and poor families under a protective mandate, and should be abolished *(Proposed)* ← [CLAIM-727](../../record/claims.d/CLAIM-727.md)
 - [THEORY-2382](../../record/theory.d/THEORY-2382.md) — An explanation answers a why-question fixed by its context *(Proposed)* ← [CLAIM-470](../../record/claims.d/CLAIM-470.md)
 - [THEORY-2413](../../record/theory.d/THEORY-2413.md) — Authority over people derives from control of assets *(Proposed)* ← [CLAIM-690](../../record/claims.d/CLAIM-690.md)
+- [THEORY-2520](../../record/theory.d/THEORY-2520.md) — Chunking, which stores the result of each resolved impasse as a production, is a general learning mechanism *(Proposed)* ← [CLAIM-761](../../record/claims.d/CLAIM-761.md)
+- [THEORY-2525](../../record/theory.d/THEORY-2525.md) — With a suitable tokenizer even a unigram model over tokens comes near the optimal loss on Markov data that transformers fail to learn from characters *(Proposed)* ← [CLAIM-761](../../record/claims.d/CLAIM-761.md)
+- [THEORY-2540](../../record/theory.d/THEORY-2540.md) — A program learner that alternates solving tasks with compressing its solutions into a library grows a language in which later tasks are easier to solve *(Proposed)* ← [CLAIM-761](../../record/claims.d/CLAIM-761.md)
+- [LIT-016](../../record/literature.d/LIT-016.md) — The sheaf-theoretic structure of non-locality and contextuality *(Active)* ← [CLAIM-038](../../record/claims.d/CLAIM-038.md)
 - [LIT-292](../../record/literature.d/LIT-292.md) — Identification and Identity *(Active)* ← [CLAIM-022](../../record/claims.d/CLAIM-022.md)
 - [LIT-312](../../record/literature.d/LIT-312.md) — A theory of concepts and their combinations II: A Hilbert space representation *(Active)* ← [CLAIM-041](../../record/claims.d/CLAIM-041.md)
 - [LIT-756](../../record/literature.d/LIT-756.md) — Formality Considered Harmful: Experiences, Emerging Themes, and Directions on the Use of Formal Representations in Interactive Systems *(Active)* ← [CLAIM-181](../../record/claims.d/CLAIM-181.md)
 - [LIT-764](../../record/literature.d/LIT-764.md) — A Mathematical Theory of Communication *(Active)* ← [CLAIM-050](../../record/claims.d/CLAIM-050.md)
 - [LIT-781](../../record/literature.d/LIT-781.md) — Equivalent Comparisons of Experiments *(Active)* ← [CLAIM-050](../../record/claims.d/CLAIM-050.md)
 - [LIT-805](../../record/literature.d/LIT-805.md) — The Dual State: A Contribution to the Theory of Dictatorship *(Unavailable)* ← [ARG-003](../../record/arguments.d/ARG-003.md)
+- [LIT-835](../../record/literature.d/LIT-835.md) — Performative updates and the modeling of speech acts *(Active)* ← [CLAIM-023](../../record/claims.d/CLAIM-023.md)
+- [LIT-843](../../record/literature.d/LIT-843.md) — Combining contextuality and causality: a game semantics approach *(Active)* ← [CLAIM-038](../../record/claims.d/CLAIM-038.md)
 - [LIT-988](../../record/literature.d/LIT-988.md) — Scientific discovery in a model-centric framework: Reproducibility, innovation, and epistemic diversity *(Active)* ← [CLAIM-470](../../record/claims.d/CLAIM-470.md)
 - [LIT-1238](../../record/literature.d/LIT-1238.md) — Successive refinement of information *(Active)* ← [CLAIM-387](../../record/claims.d/CLAIM-387.md)
+- [LIT-1901](../../record/literature.d/LIT-1901.md) — A pre-individual perspective to organizational action *(Active)* ← [ARG-043](../../record/arguments.d/ARG-043.md)
 
 ## Possible black sheep
 
 Signals for reading, not verdicts. Relations are counted both ways; links
 to the readings count as inside.
 
-- [CLAIM-418](../../record/claims.d/CLAIM-418.md): 0 relation(s) inside, 28 outside; also on distributed-agency, organization-of-perspective: A perspective does not make an agent
+- [CLAIM-418](../../record/claims.d/CLAIM-418.md): 0 relation(s) inside, 29 outside; also on distributed-agency, organization-of-perspective: A perspective does not make an agent
 - [CLAIM-061](../../record/claims.d/CLAIM-061.md): 1 relation(s) inside, 23 outside; also on pragmatic-transport: Keeping the proposition is not sufficient
 - [CLAIM-577](../../record/claims.d/CLAIM-577.md): 1 relation(s) inside, 21 outside; also on readiness, formal-apparatus, realizability, governing-possibility: Last-peak budgeting shrinks what is reachable
 - [CLAIM-182](../../record/claims.d/CLAIM-182.md): 1 relation(s) inside, 15 outside; also on nucleating-argument: Addressability, not storage, anchors
 - [CLAIM-424](../../record/claims.d/CLAIM-424.md): 0 relation(s) inside, 15 outside; also on distributed-agency, organization-of-perspective: Reflexive governance is a capacity some have
 - [CLAIM-099](../../record/claims.d/CLAIM-099.md): 1 relation(s) inside, 13 outside; also on will-organization, governing-possibility: Acting and governing among regimes differ
+- [CLAIM-466](../../record/claims.d/CLAIM-466.md): 0 relation(s) inside, 9 outside; also on distributed-agency, self-correction: Selection and self-scoring lock-in need two cures
 - [CLAIM-1173](../../record/claims.d/CLAIM-1173.md): 0 relation(s) inside, 9 outside; also on realizability, distributed-agency, governing-possibility: Regulation governs possibility
-- [CLAIM-299](../../record/claims.d/CLAIM-299.md): 0 relation(s) inside, 8 outside; also on records-of-inquiry, scholarly-publishing: Sufficiency, accountability, correctness split
 - [CLAIM-1152](../../record/claims.d/CLAIM-1152.md): 0 relation(s) inside, 7 outside; also on realizability, will-organization, governing-possibility: Identity stabilization as temporal filtering
+- [CLAIM-023](../../record/claims.d/CLAIM-023.md): 1 relation(s) inside, 6 outside; also on pragmatic-transport: The contribution: a testable fidelity account
 - [CLAIM-047](../../record/claims.d/CLAIM-047.md): 1 relation(s) inside, 6 outside; also on will-organization: Possessing a regime is not its being effective
 - [ARG-025](../../record/arguments.d/ARG-025.md): 0 relation(s) inside, 6 outside; also on distributed-agency, organization-of-perspective: Matched trajectories → organizational self
 - [CLAIM-1100](../../record/claims.d/CLAIM-1100.md): 1 relation(s) inside, 5 outside; also on learned-structure: Decodable is stored, not known
@@ -187,8 +216,14 @@ to the readings count as inside.
 - [ARG-110](../../record/arguments.d/ARG-110.md): 1 relation(s) inside, 4 outside; also on dependence-and-domination: Two workshops → control of terms sorts dependence
 - [CLAIM-646](../../record/claims.d/CLAIM-646.md): 1 relation(s) inside, 3 outside; also on realizability, formal-apparatus: Peak thresholds do not fix cumulative costs
 - [ARG-003](../../record/arguments.d/ARG-003.md): 1 relation(s) inside, 3 outside; also on will-organization: Dual State → constraint without own authority
+- [ARG-216](../../record/arguments.d/ARG-216.md): 1 relation(s) inside, 3 outside; also on distributed-agency, realizability: Replaced collective → maintainer as channel
+- [ARG-221](../../record/arguments.d/ARG-221.md): 0 relation(s) inside, 3 outside; also on learning-and-inquiry, realizability: Shared costs → joint realizability failure site
+- [CLAIM-324](../../record/claims.d/CLAIM-324.md): 1 relation(s) inside, 2 outside; also on nucleating-argument, scholarly-publishing: The drafted manuscript dropped items unargued
 - [ARG-001](../../record/arguments.d/ARG-001.md): 1 relation(s) inside, 2 outside; also on will-organization: Northstar overrides → three powers vary apart
 - [ARG-019](../../record/arguments.d/ARG-019.md): 1 relation(s) inside, 2 outside; also on pragmatic-transport: Blackwell order → what receivers recover
+- [ARG-096](../../record/arguments.d/ARG-096.md): 0 relation(s) inside, 2 outside; also on records-of-inquiry, record-as-apparatus: Unmade inference → migration keeps accountability
+- [ARG-126](../../record/arguments.d/ARG-126.md): 0 relation(s) inside, 2 outside; also on learned-structure: Shared-kernel Lyapunov → active matter analogy
+- [ARG-137](../../record/arguments.d/ARG-137.md): 0 relation(s) inside, 2 outside; also on learned-structure: Factored modes → slow training singular
 
 ## All members
 
@@ -199,46 +234,55 @@ lines.
 
 ### CLAIM
 
-- [CLAIM-047](../../record/claims.d/CLAIM-047.md), Active (interpretive, thesis), 176 rest on it: Possessing a regime is not its being effective
-- [CLAIM-027](../../record/claims.d/CLAIM-027.md), Active (interpretive, thesis), 174 rest on it: Effective regime set by maintained relations [rests_on [CLAIM-047](../../record/claims.d/CLAIM-047.md)]
-- [CLAIM-470](../../record/claims.d/CLAIM-470.md), Active (interpretive, thesis), 92 rest on it: Inquiry is a form of specification [grounds [LIT-988](../../record/literature.d/LIT-988.md); complements [CLAIM-469](../../record/claims.d/CLAIM-469.md)]
-- [CLAIM-571](../../record/claims.d/CLAIM-571.md), Active (demonstrated, thesis), 86 rest on it: Reaching a target can cost more than holding it
-- [CLAIM-475](../../record/claims.d/CLAIM-475.md), Active (interpretive, thesis), 72 rest on it: Specifying is resource-bounded realization [rests_on [CLAIM-470](../../record/claims.d/CLAIM-470.md)]
-- [CLAIM-523](../../record/claims.d/CLAIM-523.md), Active (interpretive, thesis), 50 rest on it: Discrepancy to action needs three achievements [complements [CLAIM-075](../../record/claims.d/CLAIM-075.md), [CLAIM-349](../../record/claims.d/CLAIM-349.md)]
-- [CLAIM-177](../../record/claims.d/CLAIM-177.md), Active (empirical, thesis), 37 rest on it: Memoryless collaboration loses the argument
-- [CLAIM-405](../../record/claims.d/CLAIM-405.md), Active (interpretive, thesis), 36 rest on it: Fixed criteria make individuation non-arbitrary [grounds [THEORY-820](../../record/theory.d/THEORY-820.md); complements [CLAIM-363](../../record/claims.d/CLAIM-363.md)]
-- [CLAIM-349](../../record/claims.d/CLAIM-349.md), Active (interpretive, thesis), 29 rest on it: Access, authority and action on a signal separate [rests_on [CLAIM-027](../../record/claims.d/CLAIM-027.md); complements [CLAIM-523](../../record/claims.d/CLAIM-523.md)]
-- [CLAIM-761](../../record/claims.d/CLAIM-761.md), Active (interpretive, thesis), 25 rest on it: Stabilized constraints as stored work [rests_on [CLAIM-475](../../record/claims.d/CLAIM-475.md)]
-- [CLAIM-057](../../record/claims.d/CLAIM-057.md), Active (demonstrated, thesis), 24 rest on it: Precedence, jurisdiction, suspension vary apart
-- [CLAIM-075](../../record/claims.d/CLAIM-075.md), Active (interpretive, disclaimed), 20 rest on it: Viability does not settle what ought to persist [complements [CLAIM-523](../../record/claims.d/CLAIM-523.md)]
-- [CLAIM-099](../../record/claims.d/CLAIM-099.md), Active (interpretive, thesis), 20 rest on it: Acting and governing among regimes differ
-- [CLAIM-329](../../record/claims.d/CLAIM-329.md), Active (interpretive, thesis), 19 rest on it: Persistence by transmission, not resemblance [complements [CLAIM-328](../../record/claims.d/CLAIM-328.md)]
-- [CLAIM-419](../../record/claims.d/CLAIM-419.md), Active (empirical, counter), 17 rest on it: Ungrammatical moves amend the grammar [objects_to [CLAIM-181](../../record/claims.d/CLAIM-181.md)]
-- [CLAIM-363](../../record/claims.d/CLAIM-363.md), Active (interpretive, thesis), 14 rest on it: Fixed relata make judgments definite, not relative [rests_on [CLAIM-075](../../record/claims.d/CLAIM-075.md); complements [CLAIM-405](../../record/claims.d/CLAIM-405.md)]
-- [CLAIM-469](../../record/claims.d/CLAIM-469.md), Active (demonstrated, thesis), 14 rest on it: Luria is an apparatus for a record's objects [rests_on [CLAIM-419](../../record/claims.d/CLAIM-419.md); complements [CLAIM-1226](../../record/claims.d/CLAIM-1226.md), [CLAIM-470](../../record/claims.d/CLAIM-470.md)]
+- [CLAIM-047](../../record/claims.d/CLAIM-047.md), Active (interpretive, thesis), 192 rest on it: Possessing a regime is not its being effective
+- [CLAIM-027](../../record/claims.d/CLAIM-027.md), Active (interpretive, thesis), 190 rest on it: Effective regime set by maintained relations [rests_on [CLAIM-047](../../record/claims.d/CLAIM-047.md)]
+- [CLAIM-470](../../record/claims.d/CLAIM-470.md), Active (interpretive, thesis), 103 rest on it: Inquiry is a form of specification [grounds [LIT-988](../../record/literature.d/LIT-988.md); complements [CLAIM-469](../../record/claims.d/CLAIM-469.md)]
+- [CLAIM-571](../../record/claims.d/CLAIM-571.md), Active (demonstrated, thesis), 92 rest on it: Reaching a target can cost more than holding it
+- [CLAIM-475](../../record/claims.d/CLAIM-475.md), Active (interpretive, thesis), 82 rest on it: Specifying is resource-bounded realization [rests_on [CLAIM-470](../../record/claims.d/CLAIM-470.md)]
+- [CLAIM-523](../../record/claims.d/CLAIM-523.md), Active (interpretive, thesis), 55 rest on it: Discrepancy to action needs three achievements [complements [CLAIM-075](../../record/claims.d/CLAIM-075.md), [CLAIM-349](../../record/claims.d/CLAIM-349.md), [CLAIM-535](../../record/claims.d/CLAIM-535.md)]
+- [CLAIM-405](../../record/claims.d/CLAIM-405.md), Active (interpretive, thesis), 39 rest on it: Fixed criteria make individuation non-arbitrary [grounds [THEORY-820](../../record/theory.d/THEORY-820.md); complements [CLAIM-363](../../record/claims.d/CLAIM-363.md)]
+- [CLAIM-177](../../record/claims.d/CLAIM-177.md), Active (empirical, thesis), 38 rest on it: Memoryless collaboration loses the argument
+- [CLAIM-582](../../record/claims.d/CLAIM-582.md), Active (demonstrated, thesis), 36 rest on it: Hard constraints cannot enlarge reach
+- [CLAIM-535](../../record/claims.d/CLAIM-535.md), Active (demonstrated, thesis), 33 rest on it: Policy needs one action per observation class [grounds [THEORY-1096](../../record/theory.d/THEORY-1096.md); complements [CLAIM-523](../../record/claims.d/CLAIM-523.md)]
+- [CLAIM-349](../../record/claims.d/CLAIM-349.md), Active (interpretive, thesis), 32 rest on it: Access, authority and action on a signal separate [rests_on [CLAIM-027](../../record/claims.d/CLAIM-027.md); complements [CLAIM-523](../../record/claims.d/CLAIM-523.md)]
+- [CLAIM-761](../../record/claims.d/CLAIM-761.md), Active (interpretive, thesis), 28 rest on it: Stabilized constraints as stored work [rests_on [CLAIM-475](../../record/claims.d/CLAIM-475.md), [CLAIM-582](../../record/claims.d/CLAIM-582.md)]
+- [CLAIM-057](../../record/claims.d/CLAIM-057.md), Active (demonstrated, thesis), 25 rest on it: Precedence, jurisdiction, suspension vary apart
+- [CLAIM-075](../../record/claims.d/CLAIM-075.md), Active (interpretive, disclaimed), 25 rest on it: Viability does not settle what ought to persist [complements [CLAIM-523](../../record/claims.d/CLAIM-523.md)]
+- [CLAIM-099](../../record/claims.d/CLAIM-099.md), Active (interpretive, thesis), 22 rest on it: Acting and governing among regimes differ
+- [CLAIM-329](../../record/claims.d/CLAIM-329.md), Active (interpretive, thesis), 22 rest on it: Persistence by transmission, not resemblance [complements [CLAIM-328](../../record/claims.d/CLAIM-328.md)]
+- [CLAIM-363](../../record/claims.d/CLAIM-363.md), Active (interpretive, thesis), 18 rest on it: Fixed relata make judgments definite, not relative [rests_on [CLAIM-075](../../record/claims.d/CLAIM-075.md); complements [CLAIM-405](../../record/claims.d/CLAIM-405.md)]
+- [CLAIM-419](../../record/claims.d/CLAIM-419.md), Active (empirical, counter), 18 rest on it: Ungrammatical moves amend the grammar [objects_to [CLAIM-181](../../record/claims.d/CLAIM-181.md)]
+- [CLAIM-469](../../record/claims.d/CLAIM-469.md), Active (demonstrated, thesis), 15 rest on it: Luria is an apparatus for a record's objects [rests_on [CLAIM-419](../../record/claims.d/CLAIM-419.md); complements [CLAIM-1226](../../record/claims.d/CLAIM-1226.md), [CLAIM-470](../../record/claims.d/CLAIM-470.md)]
+- [CLAIM-324](../../record/claims.d/CLAIM-324.md), Active (empirical, thesis), 14 rest on it: The drafted manuscript dropped items unargued
+- [CLAIM-727](../../record/claims.d/CLAIM-727.md), Active (interpretive, thesis), 14 rest on it: Authority over decision is not over challenge [complements [CLAIM-624](../../record/claims.d/CLAIM-624.md)]
 - [CLAIM-424](../../record/claims.d/CLAIM-424.md), Active (interpretive, thesis), 13 rest on it: Reflexive governance is a capacity some have
+- [CLAIM-418](../../record/claims.d/CLAIM-418.md), Active (interpretive, thesis), 12 rest on it: A perspective does not make an agent
 - [CLAIM-061](../../record/claims.d/CLAIM-061.md), Active (interpretive, thesis), 11 rest on it: Keeping the proposition is not sufficient
-- [CLAIM-418](../../record/claims.d/CLAIM-418.md), Active (interpretive, thesis), 11 rest on it: A perspective does not make an agent
-- [CLAIM-727](../../record/claims.d/CLAIM-727.md), Active (interpretive, thesis), 11 rest on it: Authority over decision is not over challenge [complements [CLAIM-624](../../record/claims.d/CLAIM-624.md)]
+- [CLAIM-703](../../record/claims.d/CLAIM-703.md), Active (interpretive, thesis), 10 rest on it: Manipulation can create a genuine obligation
 - [CLAIM-050](../../record/claims.d/CLAIM-050.md), Active (interpretive, thesis), 9 rest on it: Blackwell order bounds report fidelity [grounds [LIT-764](../../record/literature.d/LIT-764.md), [LIT-781](../../record/literature.d/LIT-781.md), [THEORY-1096](../../record/theory.d/THEORY-1096.md), [THEORY-602](../../record/theory.d/THEORY-602.md)]
-- [CLAIM-328](../../record/claims.d/CLAIM-328.md), Active (interpretive, thesis), 6 rest on it: Unbundled continuities allow many successors [complements [CLAIM-329](../../record/claims.d/CLAIM-329.md)]
-- [CLAIM-403](../../record/claims.d/CLAIM-403.md), Active (interpretive, thesis), 5 rest on it: Five separable stages of epistemic inclusion [rests_on [CLAIM-349](../../record/claims.d/CLAIM-349.md); grounds [THEORY-327](../../record/theory.d/THEORY-327.md)]
+- [CLAIM-328](../../record/claims.d/CLAIM-328.md), Active (interpretive, thesis), 8 rest on it: Unbundled continuities allow many successors [complements [CLAIM-329](../../record/claims.d/CLAIM-329.md)]
+- [CLAIM-690](../../record/claims.d/CLAIM-690.md), Active (interpretive, thesis), 8 rest on it: Control of terms sorts dependence, not magnitude
+- [CLAIM-403](../../record/claims.d/CLAIM-403.md), Active (interpretive, thesis), 6 rest on it: Five separable stages of epistemic inclusion [rests_on [CLAIM-349](../../record/claims.d/CLAIM-349.md); grounds [THEORY-327](../../record/theory.d/THEORY-327.md)]
 - [CLAIM-577](../../record/claims.d/CLAIM-577.md), Active (demonstrated, thesis), 5 rest on it: Last-peak budgeting shrinks what is reachable [rests_on [CLAIM-571](../../record/claims.d/CLAIM-571.md)]
+- [CLAIM-023](../../record/claims.d/CLAIM-023.md), Active (interpretive, disclaimed), 3 rest on it: The contribution: a testable fidelity account [grounds [LIT-835](../../record/literature.d/LIT-835.md)]
 - [CLAIM-293](../../record/claims.d/CLAIM-293.md), Active (demonstrated, granted), 3 rest on it: Support topology does not fix revision
 - [CLAIM-022](../../record/claims.d/CLAIM-022.md), Active (interpretive, disclaimed), 2 rest on it: Efficacy does not settle whose the will is [grounds [LIT-292](../../record/literature.d/LIT-292.md)]
+- [CLAIM-038](../../record/claims.d/CLAIM-038.md), Active (interpretive, thesis), 1 rest on it: Communicative objects need no global reading [grounds [LIT-016](../../record/literature.d/LIT-016.md), [LIT-843](../../record/literature.d/LIT-843.md), [THEORY-012](../../record/theory.d/THEORY-012.md), [THEORY-171](../../record/theory.d/THEORY-171.md)]
 - [CLAIM-294](../../record/claims.d/CLAIM-294.md), Active (demonstrated, thesis), 1 rest on it: Current belief is not sufficient for updating [grounds [THEORY-347](../../record/theory.d/THEORY-347.md), [THEORY-353](../../record/theory.d/THEORY-353.md)]
 - [CLAIM-387](../../record/claims.d/CLAIM-387.md), Active (demonstrated, thesis), 1 rest on it: Deterministic IB optima need not nest [grounds [LIT-1238](../../record/literature.d/LIT-1238.md); corroborates [CLAIM-405](../../record/claims.d/CLAIM-405.md)]
 - [CLAIM-1152](../../record/claims.d/CLAIM-1152.md), Active (demonstrated, thesis), 1 rest on it: Identity stabilization as temporal filtering
 - [CLAIM-041](../../record/claims.d/CLAIM-041.md), Active (demonstrated, granted), 0 rest on it: Order effects do not prove nonclassicality [grounds [LIT-312](../../record/literature.d/LIT-312.md), [THEORY-166](../../record/theory.d/THEORY-166.md), [THEORY-545](../../record/theory.d/THEORY-545.md)]
-- [CLAIM-299](../../record/claims.d/CLAIM-299.md), Active (demonstrated, thesis), 0 rest on it: Sufficiency, accountability, correctness split
-- [CLAIM-178](../../record/claims.d/CLAIM-178.md), Proposed (interpretive, thesis), 13 rest on it: A manuscript is a view over the argument [rests_on [CLAIM-177](../../record/claims.d/CLAIM-177.md); complements [CLAIM-1226](../../record/claims.d/CLAIM-1226.md)]
-- [CLAIM-182](../../record/claims.d/CLAIM-182.md), Proposed (empirical, thesis), 13 rest on it: Addressability, not storage, anchors [rests_on [CLAIM-177](../../record/claims.d/CLAIM-177.md)]
-- [CLAIM-181](../../record/claims.d/CLAIM-181.md), Proposed (interpretive, counter), 10 rest on it: Record fixes the grammar, not the shape [grounds [LIT-756](../../record/literature.d/LIT-756.md); objects_to [CLAIM-178](../../record/claims.d/CLAIM-178.md)]
-- [CLAIM-624](../../record/claims.d/CLAIM-624.md), Proposed (interpretive, thesis), 4 rest on it: A second-order duty of answerability [rests_on [CLAIM-523](../../record/claims.d/CLAIM-523.md); complements [CLAIM-727](../../record/claims.d/CLAIM-727.md)]
-- [CLAIM-690](../../record/claims.d/CLAIM-690.md), Proposed (interpretive, thesis), 3 rest on it: Control of terms sorts dependence, not magnitude
+- [CLAIM-299](../../record/claims.d/CLAIM-299.md), Active (demonstrated, thesis), 0 rest on it: Sufficiency, accountability, correctness split [complements [CLAIM-250](../../record/claims.d/CLAIM-250.md)]
+- [CLAIM-466](../../record/claims.d/CLAIM-466.md), Active (demonstrated, thesis), 0 rest on it: Selection and self-scoring lock-in need two cures
+- [CLAIM-182](../../record/claims.d/CLAIM-182.md), Proposed (empirical, thesis), 14 rest on it: Addressability, not storage, anchors [rests_on [CLAIM-177](../../record/claims.d/CLAIM-177.md)]
+- [CLAIM-178](../../record/claims.d/CLAIM-178.md), Proposed (interpretive, thesis), 13 rest on it: A manuscript is a view over the argument [rests_on [CLAIM-177](../../record/claims.d/CLAIM-177.md), [CLAIM-324](../../record/claims.d/CLAIM-324.md); complements [CLAIM-1226](../../record/claims.d/CLAIM-1226.md)]
+- [CLAIM-181](../../record/claims.d/CLAIM-181.md), Proposed (interpretive, counter), 11 rest on it: Record fixes the grammar, not the shape [grounds [LIT-756](../../record/literature.d/LIT-756.md); objects_to [CLAIM-178](../../record/claims.d/CLAIM-178.md)]
+- [CLAIM-250](../../record/claims.d/CLAIM-250.md), Proposed (interpretive, thesis), 5 rest on it: Preserve accountability, not propositions [complements [CLAIM-299](../../record/claims.d/CLAIM-299.md)]
+- [CLAIM-624](../../record/claims.d/CLAIM-624.md), Proposed (interpretive, thesis), 4 rest on it: A second-order duty of answerability [rests_on [CLAIM-523](../../record/claims.d/CLAIM-523.md); complements [CLAIM-723](../../record/claims.d/CLAIM-723.md), [CLAIM-727](../../record/claims.d/CLAIM-727.md)]
 - [CLAIM-670](../../record/claims.d/CLAIM-670.md), Proposed (interpretive, thesis), 2 rest on it: An arrangement can produce exploitable dependence [complements [CLAIM-669](../../record/claims.d/CLAIM-669.md)]
+- [CLAIM-669](../../record/claims.d/CLAIM-669.md), Proposed (interpretive, thesis), 1 rest on it: Exploitation through successful inclusion [complements [CLAIM-670](../../record/claims.d/CLAIM-670.md)]
+- [CLAIM-723](../../record/claims.d/CLAIM-723.md), Proposed (interpretive, thesis), 1 rest on it: Preempting intervention is a wrong of its own [grounds [THEORY-1972](../../record/theory.d/THEORY-1972.md); complements [CLAIM-624](../../record/claims.d/CLAIM-624.md)]
 - [CLAIM-646](../../record/claims.d/CLAIM-646.md), Proposed (demonstrated, thesis), 0 rest on it: Peak thresholds do not fix cumulative costs
-- [CLAIM-669](../../record/claims.d/CLAIM-669.md), Proposed (interpretive, thesis), 0 rest on it: Exploitation through successful inclusion [complements [CLAIM-670](../../record/claims.d/CLAIM-670.md)]
 - [CLAIM-751](../../record/claims.d/CLAIM-751.md), Proposed (interpretive, thesis), 0 rest on it: Provenance can be carried without blame [grounds [THEORY-1932](../../record/theory.d/THEORY-1932.md), [THEORY-1999](../../record/theory.d/THEORY-1999.md)]
 - [CLAIM-1100](../../record/claims.d/CLAIM-1100.md), Proposed (interpretive, thesis), 0 rest on it: Decodable is stored, not known
 - [CLAIM-1173](../../record/claims.d/CLAIM-1173.md), Proposed (interpretive, thesis), 0 rest on it: Regulation governs possibility
@@ -250,11 +294,37 @@ lines.
 - [ARG-001](../../record/arguments.d/ARG-001.md), Active, 0 rest on it: Northstar overrides → three powers vary apart [concludes [CLAIM-057](../../record/claims.d/CLAIM-057.md)]
 - [ARG-003](../../record/arguments.d/ARG-003.md), Active, 0 rest on it: Dual State → constraint without own authority [grounds [LIT-805](../../record/literature.d/LIT-805.md)]
 - [ARG-077](../../record/arguments.d/ARG-077.md), Active, 0 rest on it: Capacity barrier → reaching costs more [concludes [CLAIM-571](../../record/claims.d/CLAIM-571.md)]
+- [ARG-005](../../record/arguments.d/ARG-005.md), Proposed, 0 rest on it: Reluctant writer → regime set by relations [concludes [CLAIM-027](../../record/claims.d/CLAIM-027.md)]
 - [ARG-019](../../record/arguments.d/ARG-019.md), Proposed, 0 rest on it: Blackwell order → what receivers recover [rests_on [CLAIM-050](../../record/claims.d/CLAIM-050.md)]
 - [ARG-025](../../record/arguments.d/ARG-025.md), Proposed, 0 rest on it: Matched trajectories → organizational self
+- [ARG-043](../../record/arguments.d/ARG-043.md), Proposed, 0 rest on it: Bencherki's checklist → judging by histories [grounds [LIT-1901](../../record/literature.d/LIT-1901.md), [THEORY-1285](../../record/theory.d/THEORY-1285.md)]
 - [ARG-055](../../record/arguments.d/ARG-055.md), Proposed, 0 rest on it: Institutions A and B → answerability duty [concludes [CLAIM-624](../../record/claims.d/CLAIM-624.md)]
 - [ARG-062](../../record/arguments.d/ARG-062.md), Proposed, 0 rest on it: Challenger to Columbia → answerability duty [grounds [THEORY-140](../../record/theory.d/THEORY-140.md); concludes [CLAIM-624](../../record/claims.d/CLAIM-624.md)]
 - [ARG-078](../../record/arguments.d/ARG-078.md), Proposed, 0 rest on it: Chain vs complete graph → peaks don't fix costs [concludes [CLAIM-646](../../record/claims.d/CLAIM-646.md)]
+- [ARG-096](../../record/arguments.d/ARG-096.md), Proposed, 0 rest on it: Unmade inference → migration keeps accountability
 - [ARG-110](../../record/arguments.d/ARG-110.md), Proposed, 0 rest on it: Two workshops → control of terms sorts dependence [concludes [CLAIM-690](../../record/claims.d/CLAIM-690.md)]
 - [ARG-118](../../record/arguments.d/ARG-118.md), Proposed, 0 rest on it: NTSB on Tempe → provenance without blame [grounds [THEORY-1932](../../record/theory.d/THEORY-1932.md), [THEORY-1999](../../record/theory.d/THEORY-1999.md); concludes [CLAIM-751](../../record/claims.d/CLAIM-751.md)]
+- [ARG-126](../../record/arguments.d/ARG-126.md), Proposed, 0 rest on it: Shared-kernel Lyapunov → active matter analogy
+- [ARG-137](../../record/arguments.d/ARG-137.md), Proposed, 0 rest on it: Factored modes → slow training singular
+- [ARG-203](../../record/arguments.d/ARG-203.md), Proposed, 0 rest on it: Courier constructions → reasonable rejection [grounds [THEORY-1967](../../record/theory.d/THEORY-1967.md), [THEORY-1971](../../record/theory.d/THEORY-1971.md)]
+- [ARG-216](../../record/arguments.d/ARG-216.md), Proposed, 0 rest on it: Replaced collective → maintainer as channel [rests_on [CLAIM-329](../../record/claims.d/CLAIM-329.md)]
+- [ARG-221](../../record/arguments.d/ARG-221.md), Proposed, 0 rest on it: Shared costs → joint realizability failure site
+
+## Retired, bearing on members
+
+A work's members leave out retired entries. These are the retired entries
+that still argue about a member, by a relation that tolerates retirement
+(`concludes`, `objects_to`, `undercuts`, `counterexample_to`): a Rejected
+argument for a member, a Superseded objection to one. They are listed
+whether or not they carry the work.
+
+- [ARG-010](../../record/arguments.d/ARG-010.md), Rejected, concludes [CLAIM-038](../../record/claims.d/CLAIM-038.md): Light-speed craft → no global reading needed
+- [ARG-047](../../record/arguments.d/ARG-047.md), Rejected, concludes [CLAIM-418](../../record/claims.d/CLAIM-418.md): Bencherki et al. → perspective makes no agent
+- [ARG-071](../../record/arguments.d/ARG-071.md), Rejected, concludes [CLAIM-624](../../record/claims.d/CLAIM-624.md): Wells Fargo → answerability duty
+- [ARG-215](../../record/arguments.d/ARG-215.md), Rejected, concludes [CLAIM-027](../../record/claims.d/CLAIM-027.md): Frontal tDCS → regime set by maintained relations
+- [ARG-240](../../record/arguments.d/ARG-240.md), Rejected, concludes [CLAIM-761](../../record/claims.d/CLAIM-761.md): Touch-scroll caching → constraints as work
+- [CLAIM-010](../../record/claims.d/CLAIM-010.md), Rejected, objects_to [CLAIM-027](../../record/claims.d/CLAIM-027.md): Every control system has a will
+- [CLAIM-053](../../record/claims.d/CLAIM-053.md), Superseded, objects_to [CLAIM-061](../../record/claims.d/CLAIM-061.md): Manuscript omits the unnecessity argument
+- [CLAIM-089](../../record/claims.d/CLAIM-089.md), Rejected, objects_to [CLAIM-027](../../record/claims.d/CLAIM-027.md): Northstar simply prefers speed
+- [CLAIM-229](../../record/claims.d/CLAIM-229.md), Superseded, objects_to [CLAIM-061](../../record/claims.d/CLAIM-061.md): Invented cases show only insufficiency
 

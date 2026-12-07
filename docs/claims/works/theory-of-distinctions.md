@@ -6,7 +6,7 @@
 
 **A Theory of Distinctions** — Work II of ChatGPT's factorization of the research program, pasted by the owner on 2026-12-04, which asked that works be filed for its components (ADR-169): Representation, Observation, and the Organization of Possibility. A distinction's adequacy is relative to what a system must observe, realize, evaluate or govern: sufficiency as factorization of a judgment through a representation, observing splits and acting merges, incomparable adequate representations, the cost of distinctions, self-certification and the development of distinctions. Extracted from the memory and inquiry manuscripts; standing is an application, not a premise.
 
-2 of 1837 CLAIM documents. Back to the [full index](../README.md).
+2 of 1960 CLAIM documents. Back to the [full index](../README.md).
 
 | # | Title | Summary | Status |
 |---|---|---|---|

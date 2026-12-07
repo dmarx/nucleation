@@ -124,7 +124,7 @@ which cites this claim, for "the difficulty of evaluating constraints
 whose successful operation has concealed the evidence of their
 necessity".
 
-Bearing: [CLAIM-tmpb3a9g](CLAIM-tmpb3a9g.md), filed from the same exchange (maintenance is
+Bearing: [CLAIM-1886](CLAIM-1886.md), filed from the same exchange (maintenance is
 illegible to allocation that tracks the consumption of its outputs),
 rests on this claim. It adds a consequence for allocation, which this
 claim, about what successors can know, does not state. No change

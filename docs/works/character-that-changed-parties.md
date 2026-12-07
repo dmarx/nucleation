@@ -16,9 +16,9 @@ None yet. A work's summary is an EXEC that carries `works: [character-that-chang
 
 ## Members
 
-| scheme | in force | Proposed | retired | other | total |
-|---|---|---|---|---|---|
-| CLAIM | 2 | 0 | 0 | 0 | 2 |
+| scheme | in force | Proposed | other | total |
+|---|---|---|---|---|
+| CLAIM | 2 | 0 | 0 | 2 |
 
 ## Open questions
 
@@ -31,7 +31,7 @@ Most relied on first; the roots are usually at the top. A work has no questions 
 Members on which three or more entries rest, counted through the chain as
 luria's pending report counts.
 
-- [CLAIM-329](../../record/claims.d/CLAIM-329.md) — Persistence by transmission, not resemblance *(Active)*: 19 rest on it, interpretive
+- [CLAIM-329](../../record/claims.d/CLAIM-329.md) — Persistence by transmission, not resemblance *(Active)*: 22 rest on it, interpretive
 
 Promotion candidates (Proposed, 5 or more rest on it): none.
 
@@ -65,6 +65,16 @@ lines.
 
 ### CLAIM
 
-- [CLAIM-329](../../record/claims.d/CLAIM-329.md), Active (interpretive, thesis), 19 rest on it: Persistence by transmission, not resemblance [complements [CLAIM-420](../../record/claims.d/CLAIM-420.md)]
+- [CLAIM-329](../../record/claims.d/CLAIM-329.md), Active (interpretive, thesis), 22 rest on it: Persistence by transmission, not resemblance [complements [CLAIM-420](../../record/claims.d/CLAIM-420.md)]
 - [CLAIM-420](../../record/claims.d/CLAIM-420.md), Active (interpretive, thesis), 2 rest on it: Influence persists in three separable ways [complements [CLAIM-329](../../record/claims.d/CLAIM-329.md)]
+
+## Retired, bearing on members
+
+A work's members leave out retired entries. These are the retired entries
+that still argue about a member, by a relation that tolerates retirement
+(`concludes`, `objects_to`, `undercuts`, `counterexample_to`): a Rejected
+argument for a member, a Superseded objection to one. They are listed
+whether or not they carry the work.
+
+None.
 

@@ -16,9 +16,9 @@ None yet. A work's summary is an EXEC that carries `works: [luria-beyond-softwar
 
 ## Members
 
-| scheme | in force | Proposed | retired | other | total |
-|---|---|---|---|---|---|
-| CLAIM | 4 | 3 | 0 | 0 | 7 |
+| scheme | in force | Proposed | other | total |
+|---|---|---|---|---|
+| CLAIM | 4 | 3 | 0 | 7 |
 
 ## Open questions
 
@@ -34,12 +34,12 @@ Most relied on first; the roots are usually at the top. A work has no questions 
 Members on which three or more entries rest, counted through the chain as
 luria's pending report counts.
 
-- [CLAIM-303](../../record/claims.d/CLAIM-303.md) — Filing is worth it only when reuse covers cost *(Active)*: 52 rest on it, interpretive
-- [CLAIM-177](../../record/claims.d/CLAIM-177.md) — Memoryless collaboration loses the argument *(Active)*: 37 rest on it, empirical
-- [CLAIM-419](../../record/claims.d/CLAIM-419.md) — Ungrammatical moves amend the grammar *(Active)*: 17 rest on it, empirical
+- [CLAIM-303](../../record/claims.d/CLAIM-303.md) — Filing is worth it only when reuse covers cost *(Active)*: 55 rest on it, interpretive
+- [CLAIM-177](../../record/claims.d/CLAIM-177.md) — Memoryless collaboration loses the argument *(Active)*: 38 rest on it, empirical
+- [CLAIM-419](../../record/claims.d/CLAIM-419.md) — Ungrammatical moves amend the grammar *(Active)*: 18 rest on it, empirical
 - [CLAIM-324](../../record/claims.d/CLAIM-324.md) — The drafted manuscript dropped items unargued *(Active)*: 14 rest on it, empirical
 - [CLAIM-178](../../record/claims.d/CLAIM-178.md) — A manuscript is a view over the argument *(Proposed)*: 13 rest on it, interpretive
-- [CLAIM-181](../../record/claims.d/CLAIM-181.md) — Record fixes the grammar, not the shape *(Proposed)*: 10 rest on it, interpretive
+- [CLAIM-181](../../record/claims.d/CLAIM-181.md) — Record fixes the grammar, not the shape *(Proposed)*: 11 rest on it, interpretive
 
 Promotion candidates (Proposed, 5 or more rest on it): [CLAIM-178](../../record/claims.d/CLAIM-178.md), [CLAIM-181](../../record/claims.d/CLAIM-181.md).
 
@@ -65,9 +65,9 @@ through it.
 Signals for reading, not verdicts. Relations are counted both ways; links
 to the readings count as inside.
 
-- [CLAIM-419](../../record/claims.d/CLAIM-419.md): 1 relation(s) inside, 14 outside; also on record-as-apparatus: Ungrammatical moves amend the grammar
+- [CLAIM-419](../../record/claims.d/CLAIM-419.md): 1 relation(s) inside, 17 outside; also on record-as-apparatus: Ungrammatical moves amend the grammar
 - [CLAIM-177](../../record/claims.d/CLAIM-177.md): 1 relation(s) inside, 13 outside; also on nucleating-argument, records-of-inquiry: Memoryless collaboration loses the argument
-- [CLAIM-667](../../record/claims.d/CLAIM-667.md): 0 relation(s) inside, 9 outside; also on record-as-apparatus: Governed schema change helps where categories fail
+- [CLAIM-667](../../record/claims.d/CLAIM-667.md): 0 relation(s) inside, 11 outside; also on record-as-apparatus: Governed schema change helps where categories fail
 - [CLAIM-324](../../record/claims.d/CLAIM-324.md): 1 relation(s) inside, 2 outside; also on nucleating-argument, scholarly-publishing: The drafted manuscript dropped items unargued
 
 ## All members
@@ -79,11 +79,21 @@ lines.
 
 ### CLAIM
 
-- [CLAIM-303](../../record/claims.d/CLAIM-303.md), Active (interpretive, thesis), 52 rest on it: Filing is worth it only when reuse covers cost [grounds [THEORY-386](../../record/theory.d/THEORY-386.md), [THEORY-389](../../record/theory.d/THEORY-389.md)]
-- [CLAIM-177](../../record/claims.d/CLAIM-177.md), Active (empirical, thesis), 37 rest on it: Memoryless collaboration loses the argument
-- [CLAIM-419](../../record/claims.d/CLAIM-419.md), Active (empirical, counter), 17 rest on it: Ungrammatical moves amend the grammar [objects_to [CLAIM-181](../../record/claims.d/CLAIM-181.md)]
+- [CLAIM-303](../../record/claims.d/CLAIM-303.md), Active (interpretive, thesis), 55 rest on it: Filing is worth it only when reuse covers cost [grounds [THEORY-386](../../record/theory.d/THEORY-386.md), [THEORY-389](../../record/theory.d/THEORY-389.md)]
+- [CLAIM-177](../../record/claims.d/CLAIM-177.md), Active (empirical, thesis), 38 rest on it: Memoryless collaboration loses the argument
+- [CLAIM-419](../../record/claims.d/CLAIM-419.md), Active (empirical, counter), 18 rest on it: Ungrammatical moves amend the grammar [objects_to [CLAIM-181](../../record/claims.d/CLAIM-181.md)]
 - [CLAIM-324](../../record/claims.d/CLAIM-324.md), Active (empirical, thesis), 14 rest on it: The drafted manuscript dropped items unargued
 - [CLAIM-178](../../record/claims.d/CLAIM-178.md), Proposed (interpretive, thesis), 13 rest on it: A manuscript is a view over the argument [rests_on [CLAIM-177](../../record/claims.d/CLAIM-177.md), [CLAIM-324](../../record/claims.d/CLAIM-324.md)]
-- [CLAIM-181](../../record/claims.d/CLAIM-181.md), Proposed (interpretive, counter), 10 rest on it: Record fixes the grammar, not the shape [grounds [LIT-756](../../record/literature.d/LIT-756.md); objects_to [CLAIM-178](../../record/claims.d/CLAIM-178.md)]
+- [CLAIM-181](../../record/claims.d/CLAIM-181.md), Proposed (interpretive, counter), 11 rest on it: Record fixes the grammar, not the shape [grounds [LIT-756](../../record/literature.d/LIT-756.md); objects_to [CLAIM-178](../../record/claims.d/CLAIM-178.md)]
 - [CLAIM-667](../../record/claims.d/CLAIM-667.md), Proposed (empirical, thesis), 1 rest on it: Governed schema change helps where categories fail
+
+## Retired, bearing on members
+
+A work's members leave out retired entries. These are the retired entries
+that still argue about a member, by a relation that tolerates retirement
+(`concludes`, `objects_to`, `undercuts`, `counterexample_to`): a Rejected
+argument for a member, a Superseded objection to one. They are listed
+whether or not they carry the work.
+
+- [ARG-098](../../record/arguments.d/ARG-098.md), Rejected, concludes [CLAIM-667](../../record/claims.d/CLAIM-667.md): EvoOntology → governed schema change helps
 

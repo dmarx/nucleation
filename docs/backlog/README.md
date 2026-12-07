@@ -10,7 +10,7 @@ page with all its leads. Generated from the leads' frontmatter ([ADR-172](../../
 
 ## Delegable to an agent
 
-249 Open leads an agent could carry out alone. The most pressing:
+259 Open leads an agent could carry out alone. The most pressing:
 
 | priority | urgency | method | lead |
 |---|---|---|---|
@@ -32,7 +32,7 @@ page with all its leads. Generated from the leads' frontmatter ([ADR-172](../../
 
 ## [Reading](reading.md)
 
-110 Open leads. The most pressing:
+119 Open leads. The most pressing:
 
 | priority | urgency | lead |
 |---|---|---|
@@ -49,7 +49,7 @@ page with all its leads. Generated from the leads' frontmatter ([ADR-172](../../
 
 ## [Conceptual](conceptual.md)
 
-39 Open leads. The most pressing:
+41 Open leads. The most pressing:
 
 | priority | urgency | lead |
 |---|---|---|
@@ -59,14 +59,14 @@ page with all its leads. Generated from the leads' frontmatter ([ADR-172](../../
 | 50 | high | [LEAD-038](../../record/leads.d/LEAD-038.md): Construct a manipulated will and its unmanipulated twin and find a present-structure feature that tells them apart, or argue that none can and state what a record of the will's formation must contain |
 | 50 | high | [LEAD-041](../../record/leads.d/LEAD-041.md): Specify a procedure that reads from a record of conduct which ordering prevails, how strongly and whether it resumes, separating ambivalence from neutrality; and argue that the model's two channels are perspectives |
 | 50 | high | [LEAD-046](../../record/leads.d/LEAD-046.md): Settle the residue of the intention-based rival for teasing and reproach: read the intention-based line and run the elicited test the sounding case names, holding intention fixed and varying the audience's standing |
-| 50 | high | [LEAD-057](../../record/leads.d/LEAD-057.md): On one dynamical model, compare a fixed preexisting partition, one recovered from measured dynamics, and one produced by coupling to an apparatus, and ask whether they make different counterfactual predictions |
 | 50 | high | [LEAD-060](../../record/leads.d/LEAD-060.md): State the criterion that separates reframing a communicative act from changing it, and test it by having judges sort pairs of renderings into the two classes |
 | 50 | high | [LEAD-069](../../record/leads.d/LEAD-069.md): Decide whether the record individuates the Game of Life block and eater, so that the Life constructions meet both halves of the answer to the achievement question |
 | 50 | high | [LEAD-108](../../record/leads.d/LEAD-108.md): State one cost model for stored work and check whether it prices the cockpit's speed bugs, a filed argument and a LEGO bin with the same terms |
+| 50 | high | [LEAD-121](../../record/leads.d/LEAD-121.md): Decide whether share-dependent advantage counts as independent scoring, and close the term of the reinforcing-authority claim |
 
 ## [Formal](formal.md)
 
-111 Open leads. The most pressing:
+115 Open leads. The most pressing:
 
 | priority | urgency | lead |
 |---|---|---|
@@ -83,7 +83,7 @@ page with all its leads. Generated from the leads' frontmatter ([ADR-172](../../
 
 ## [Empirical](empirical.md)
 
-200 Open leads. The most pressing:
+233 Open leads. The most pressing:
 
 | priority | urgency | lead |
 |---|---|---|
@@ -100,7 +100,7 @@ page with all its leads. Generated from the leads' frontmatter ([ADR-172](../../
 
 ## [Historical](historical.md)
 
-32 Open leads. The most pressing:
+35 Open leads. The most pressing:
 
 | priority | urgency | lead |
 |---|---|---|
@@ -117,7 +117,7 @@ page with all its leads. Generated from the leads' frontmatter ([ADR-172](../../
 
 ## [Operationalization](operationalization.md)
 
-47 Open leads. The most pressing:
+53 Open leads. The most pressing:
 
 | priority | urgency | lead |
 |---|---|---|

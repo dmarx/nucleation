@@ -156,7 +156,7 @@ summary: >-
   discrepancies. Proposed: the separations are argued, not built.
 ---
 
-<!-- inactive-ok-file: CLAIM-tmpldzw9 — Proposed or new; cited in the note of 2026-12-06 -->
+<!-- inactive-ok-file: CLAIM-1906 — Proposed or new; cited in the note of 2026-12-06 -->
 <!-- inactive-ok-file: CLAIM-682 CASE-261 — filed from or for the exchange "Analyze technological civilization trap" (2026-11-13), Proposed -->
 <!-- inactive-ok-file: CASE-249 — Proposed; cited in the note of 2026-11-12 from the exchange of 2026-11-11 -->
 <!-- inactive-ok-file: CLAIM-624 — filed from the same exchange, Proposed -->
@@ -522,6 +522,6 @@ commitments while losing the infrastructure required to make discrepancies
 from those commitments consequential." A18 adds a table of seven
 pathologies by what each impairs, and "**Knowledge without governing
 efficacy is compatible with substantial domination.**" The institutional
-mapping is [CLAIM-tmpldzw9](CLAIM-tmpldzw9.md) (filed from A27); [CLAIM-686](CLAIM-686.md) holds when failures
+mapping is [CLAIM-1906](CLAIM-1906.md) (filed from A27); [CLAIM-686](CLAIM-686.md) holds when failures
 of the three become domination. The assignment of each mechanism to an
 achievement is A's and asserted. No change proposed. The wording of the note is the assistant's (Claude, in this session); any change it proposes waits on the owner.

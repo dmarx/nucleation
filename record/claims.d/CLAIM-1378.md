@@ -112,5 +112,5 @@ actual migration behavior"). "The relevant alternatives are not simply
 alternative technologies. They are alternative realizations of an existing
 social organization." A also calls it "a collective version of the
 wanting–liking problem"; that link is loose. It supports the owner's
-community appropriation ([CLAIM-tmpwqcx4](CLAIM-tmpwqcx4.md)) through this claim. A's voice; no
+community appropriation ([CLAIM-1931](CLAIM-1931.md)) through this claim. A's voice; no
 change proposed.

@@ -295,7 +295,7 @@ withdraws itself. So, where a relied-on arrangement does the work through which 
 kept, gradual withdrawal is not the cautious default, and the cautious course is to restore
 practice, which can mean a faster cut. The filer judged this an application of the claim's own
 reconciliation (its section "What it reconciles") to reform, not a new thesis, and filed no
-separate claim; it is recorded as a qualification in [CLAIM-tmpgnq7h](CLAIM-tmpgnq7h.md) and [CLAIM-tmp7y4mv](CLAIM-tmp7y4mv.md). [LEAD-tmp1wp8k](../leads.d/LEAD-tmp1wp8k.md)
+separate claim; it is recorded as a qualification in [CLAIM-1895](CLAIM-1895.md) and [CLAIM-1878](CLAIM-1878.md). [LEAD-410](../leads.d/LEAD-410.md)
 would compare forms of assistance as this claim separates them. No change proposed. This note is
 the assistant's (Claude, in this session), relaying A's text.
 

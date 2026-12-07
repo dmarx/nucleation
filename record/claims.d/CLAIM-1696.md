@@ -103,4 +103,4 @@ the whole's. The edge is the assistant's (Claude's).
 
 ## Note of 2026-12-05: Krier (2026), read
 
-Qualifies Krier, no edge. Krier (2026), read in full ([NOTE-tmp399dn](../notes.d/NOTE-tmp399dn.md)), proposes assigning "roles, responsibilities, and authority … at that system level rather than the model instance level" (p.17), and moves humans to guidance and monitoring as implementation is automated (p.19). This claim's many-hands gap is the risk that assignment leaves: each party discharges its part while no one keeps the reasons the system runs on. The paper does not address it.
+Qualifies Krier, no edge. Krier (2026), read in full ([NOTE-2450](../notes.d/NOTE-2450.md)), proposes assigning "roles, responsibilities, and authority … at that system level rather than the model instance level" (p.17), and moves humans to guidance and monitoring as implementation is automated (p.19). This claim's many-hands gap is the risk that assignment leaves: each party discharges its part while no one keeps the reasons the system runs on. The paper does not address it.

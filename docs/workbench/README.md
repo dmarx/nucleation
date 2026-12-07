@@ -6,14 +6,15 @@ Working sessions on the record's own arguments — what was proposed, objected t
 
 ## Currently — [December 2026](2026-12.md)
 
+- [6 Dec 21:53 — U11 and the record's account of wanting: is the reorganization a nuisance or a boon?](2026-12.md#u11-and-the-records-account-of-wanting-is-the-reorganization-a-nuisance-or-a-boon)
 - [2 Dec 22:49 — Naming jurisdiction and reach](2026-12.md#naming-jurisdiction-and-reach)
 
 ## All books
 
-139 entries across 3 books, newest first.
+140 entries across 3 books, newest first.
 
 | Book | Entries | First | Last |
 |---|--:|---|---|
-| [2026-12](2026-12.md) | 1 | 2026-12-02 | 2026-12-02 |
+| [2026-12](2026-12.md) | 2 | 2026-12-02 | 2026-12-06 |
 | [2026-11](2026-11.md) | 17 | 2026-11-03 | 2026-11-29 |
 | [2026-10](2026-10.md) | 121 | 2026-10-07 | 2026-10-31 |

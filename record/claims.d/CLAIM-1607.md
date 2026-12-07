@@ -164,6 +164,6 @@ case: a publisher's economic viability against its associational autonomy, incom
 investigate advertisers alone, possibly compatible when "publishers share assurance infrastructure, delegate
 evaluation and collectively finance specialized expertise". A55 adds that healthy endorsement cycles are one
 mechanism of such development. The example is A's and unexamined: whether pooled assurance relaxes the
-incompatibility or relocates it to the pool's governance is [CLAIM-tmp66s7s](CLAIM-tmp66s7s.md)'s cartel worry. A55 offers itself as the
-spine of political-economy-of-alignment, so under [ADR-tmpwc5v5](../decisions.d/ADR-tmpwc5v5.md) the citation makes this claim a member of that work;
+incompatibility or relocates it to the pool's governance is [CLAIM-1875](CLAIM-1875.md)'s cartel worry. A55 offers itself as the
+spine of political-economy-of-alignment, so under [ADR-178](../decisions.d/ADR-178.md) the citation makes this claim a member of that work;
 the works list gains it. The note is the assistant's (Claude, in this session).

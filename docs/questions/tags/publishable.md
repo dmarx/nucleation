@@ -6,7 +6,7 @@
 
 **Publishable** — a curation flag, not a subject — a result held correct (Active, with a demonstrated or empirical warrant) that could be written up: on a lead, the publication lead that would write it up; on a claim or other entry, the result itself; carried after the topics, never first (ADR-171).
 
-0 of 580 QUESTION documents. Back to the [full index](../README.md).
+0 of 599 QUESTION documents. Back to the [full index](../README.md).
 
 | # | Title | Summary | Status |
 |---|---|---|---|

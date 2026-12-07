@@ -90,7 +90,7 @@ of quality, so that only the quality itself is common to all of them.
 
 ## Note of 2026-12-05: Krier (2026), read
 
-A parallel, no edge. Krier (2026), read in full ([NOTE-tmp399dn](../notes.d/NOTE-tmp399dn.md)), argues for model diversity on the same ground in another domain: "a monoculture (Bommasani et al., 2022) of base models will share correlated blind spots and biases that adversaries can easily leverage" (p.12), and multiple lineages can "cross-examine outputs" (p.13). The claim's mechanism, that gaming pays against one target, supports his argument; his gives no evidence on rankings.
+A parallel, no edge. Krier (2026), read in full ([NOTE-2450](../notes.d/NOTE-2450.md)), argues for model diversity on the same ground in another domain: "a monoculture (Bommasani et al., 2022) of base models will share correlated blind spots and biases that adversaries can easily leverage" (p.12), and multiple lineages can "cross-examine outputs" (p.13). The claim's mechanism, that gaming pays against one target, supports his argument; his gives no evidence on rankings.
 
 ## Note of 2026-12-06: the exchange "Contemporary Advertising Ecosystem", A7 §4, §9 and A8 §7
 
@@ -114,7 +114,7 @@ A8 §7 adds the selection side, as the claim's monoculture does: "A
 business can become more successful by becoming valuable to a network of
 independently evaluating relationships. Alternatively, it can become
 successful by becoming particularly effective at satisfying a centralized
-allocation mechanism." Filed under [CLAIM-tmpt3kjd](CLAIM-tmpt3kjd.md). No change proposed.
+allocation mechanism." Filed under [CLAIM-1921](CLAIM-1921.md). No change proposed.
 
 A23 §VII.1 (exchange l.7484-7494), at the owner's U18 on LLM-mediated
 software development and OpenAI's interest in advertising, applies the

@@ -16,9 +16,9 @@ None yet. A work's summary is an EXEC that carries `works: [contracts-we-become]
 
 ## Members
 
-| scheme | in force | Proposed | retired | other | total |
-|---|---|---|---|---|---|
-| CLAIM | 0 | 1 | 0 | 0 | 1 |
+| scheme | in force | Proposed | other | total |
+|---|---|---|---|---|
+| CLAIM | 1 | 0 | 0 | 1 |
 
 ## Open questions
 
@@ -39,7 +39,7 @@ Promotion candidates (Proposed, 5 or more rest on it): none.
 
 Proposed members whose warrant is demonstrated.
 
-- [CLAIM-1631](../../record/claims.d/CLAIM-1631.md) — Operational standing can be acquired by repetition alone, and settles nothing about normative standing *(Proposed)*: 0 rest on it
+- None.
 
 ## Readings the work argues from
 
@@ -54,7 +54,7 @@ through it.
 Signals for reading, not verdicts. Relations are counted both ways; links
 to the readings count as inside.
 
-- [CLAIM-1631](../../record/claims.d/CLAIM-1631.md): 0 relation(s) inside, 11 outside; also on organizational-normativity, will-organization, dependence-and-domination: Operational standing can be acquired by repetition alone, and settles nothing about normative standing
+- [CLAIM-1631](../../record/claims.d/CLAIM-1631.md): 0 relation(s) inside, 12 outside; also on organizational-normativity, will-organization, dependence-and-domination: Operational standing can be acquired by repetition alone, and settles nothing about normative standing
 
 ## All members
 
@@ -65,5 +65,15 @@ lines.
 
 ### CLAIM
 
-- [CLAIM-1631](../../record/claims.d/CLAIM-1631.md), Proposed (demonstrated, thesis), 0 rest on it: Operational standing can be acquired by repetition alone, and settles nothing about normative standing
+- [CLAIM-1631](../../record/claims.d/CLAIM-1631.md), Active (demonstrated, thesis), 1 rest on it: Operational standing can be acquired by repetition alone, and settles nothing about normative standing
+
+## Retired, bearing on members
+
+A work's members leave out retired entries. These are the retired entries
+that still argue about a member, by a relation that tolerates retirement
+(`concludes`, `objects_to`, `undercuts`, `counterexample_to`): a Rejected
+argument for a member, a Superseded objection to one. They are listed
+whether or not they carry the work.
+
+None.
 

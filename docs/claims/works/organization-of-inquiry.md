@@ -6,7 +6,7 @@
 
 **The Organization of Inquiry** — Work III of ChatGPT's factorization of the research program, pasted by the owner on 2026-12-04, which asked that works be filed for its components (ADR-169): How Inquiry Changes the Inquirer. Inquiry as resource-bounded specification that develops the conditions under which questions become askable and answerable: the cost of asking, the joint inquiry frontier, evaluation as inquiry, acquired epistemic infrastructure, three developmental frontiers, and intelligence as anticipating how inquiry transforms reachable questions; Simon is the rival to meet. Its precursor is 05-inquiry- changes-the-inquirer.md of governance-of-becoming.
 
-1 of 1837 CLAIM documents. Back to the [full index](../README.md).
+1 of 1960 CLAIM documents. Back to the [full index](../README.md).
 
 | # | Title | Summary | Status |
 |---|---|---|---|

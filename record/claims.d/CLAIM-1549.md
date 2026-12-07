@@ -23,10 +23,10 @@ history:
   date: '2026-12-07'
   note: >-
     Active, and a member of organizational-origins-of-misalignment, under
-    ADR-tmpwc5v5 as revised on 2026-12-07 at the owner's word: the
+    ADR-178 as revised on 2026-12-07 at the owner's word: the
     manuscript's citation of ARG-275, Rejected, passes here, since this
     claim holds the finding. The assistant's claim, demonstrated by
-    running the model, filed Active under ADR-tmpt3it7; it rests on no
+    running the model, filed Active under ADR-179; it rests on no
     claim.
 role: thesis
 warrant: demonstrated
@@ -135,7 +135,7 @@ what this claim states. [CLAIM-1561](CLAIM-1561.md)'s standing is its own, Propo
 on [CLAIM-1559](CLAIM-1559.md); a lasting loss needs a model with a capacity that decays or
 an expectation that stops updating.
 
-Under [ADR-tmpwc5v5](../decisions.d/ADR-tmpwc5v5.md) as revised on 2026-12-07, at the owner's word, the
+Under [ADR-178](../decisions.d/ADR-178.md) as revised on 2026-12-07, at the owner's word, the
 citation passes here: this claim becomes Active and a member of the work,
 and the OUTLINE cites it. [ARG-275](../arguments.d/ARG-275.md) keeps its `works` as provenance. The note
 is the assistant's (Claude, in this session).

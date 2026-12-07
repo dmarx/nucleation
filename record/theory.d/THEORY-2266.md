@@ -26,7 +26,7 @@ history:
     Promoted to Active on 2026-12-07 by the assistant's judgement of
     stability, at the owner's word that promote_when is a guide and the
     record decides for itself whether a reading is stable: the record
-    sides with it: CLAIM-tmp6x6bd holds that the original effect failed
+    sides with it: CLAIM-1951 holds that the original effect failed
     this pre-registered three-lab replication, so THEORY-2264 stays
     Proposed as its rival. Its promote_when is not met as written.
 tags:

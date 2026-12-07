@@ -89,7 +89,7 @@ A7 §2 (ChatGPT) cites this distinction and [TERM-202](../terms.d/TERM-202.md) f
 "**Admission can communicate that something has passed a threshold of
 scrutiny without communicating that it is recommended.** This is precisely
 the distinction already drawn in Nucleation's [TERM-202](../terms.d/TERM-202.md) and
-DISTINCTION-009." [ARG-tmp9zsi0](../arguments.d/ARG-tmp9zsi0.md) narrows the citation: the distinction
+DISTINCTION-009." [ARG-288](../arguments.d/ARG-288.md) narrows the citation: the distinction
 carries admission without endorsement, not what admission signals to an
 audience.
 

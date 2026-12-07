@@ -338,13 +338,13 @@ consolidation.
 attention optimization as "complementary mechanisms within a larger
 transformation": subsidy displacement and objective displacement, both
 products of the decoupling of audiences from the institutions that
-cultivated them. That is filed as [CLAIM-tmpcwz1m](CLAIM-tmpcwz1m.md), in A's voice. It
+cultivated them. That is filed as [CLAIM-1891](CLAIM-1891.md), in A's voice. It
 reverses this claim's notes, which treat subsidy collapse as the rival to
 the claim's causal centre. If it holds, the claim's centre would be one of
 two joint mechanisms, not a contested cause. Any change to this claim
 waits on the owner.
 
-The exchange also files [CLAIM-tmphdsoh](CLAIM-tmphdsoh.md), journalism as a process of a
+The exchange also files [CLAIM-1898](CLAIM-1898.md), journalism as a process of a
 collective's volition, which rests on this claim. It cites a 2025 *Review
 of Economic Studies* study of Craigslist's entry into local advertising,
 with reduced newsroom staffing and political reporting, which is not
@@ -356,4 +356,4 @@ A18 §IV, later in the same exchange, says of subsidy and objective
 displacement: "Nucleation already anticipates both through CLAIM-656 and
 [CLAIM-1525](CLAIM-1525.md)." That overstates the record. Its notes treat subsidy collapse
 as a rival to this claim's causal centre, not as a mechanism the claim
-anticipates (see [CLAIM-tmpcwz1m](CLAIM-tmpcwz1m.md)).
+anticipates (see [CLAIM-1891](CLAIM-1891.md)).

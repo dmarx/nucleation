@@ -6,7 +6,7 @@
 
 **Justificatory Stewardship** — Work IX of ChatGPT's factorization of the research program, pasted by the owner on 2026-12-04, which asked that works be filed for its components (ADR-169): The Ethics of Inheriting and Transferring Responsibility. What is owed to those who must continue, maintain, repair or govern the work left behind: handover, interventions that conceal their grounds, the beneficiary-grounded duty, justificatory debt (with epistemic and governing debt, proposed), prospective answerability, collective responsibility, maintenance, succession and the limits of stewardship.
 
-1 of 1837 CLAIM documents. Back to the [full index](../README.md).
+1 of 1960 CLAIM documents. Back to the [full index](../README.md).
 
 | # | Title | Summary | Status |
 |---|---|---|---|

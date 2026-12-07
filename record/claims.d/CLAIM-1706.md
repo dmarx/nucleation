@@ -77,7 +77,7 @@ institutional-power claim, filed in the pull request filing the synthesis on the
 <!-- inactive-ok-file: CLAIM-1430 CLAIM-1484 — Proposed; the entries this note of 2026-12-06 names -->
 
 A9 §5 (A's voice, on the owner's U8 about targeted advertising, filed as
-[CLAIM-tmp406qi](CLAIM-tmp406qi.md)) reads targeted advertising as "a closed-loop system that
+[CLAIM-1871](CLAIM-1871.md)) reads targeted advertising as "a closed-loop system that
 learns from a population's responses". It cites this claim beside
 [CLAIM-1430](CLAIM-1430.md) and [CLAIM-1484](CLAIM-1484.md), accurately. It adds a qualification the claim
 does not state: "targeting precision does not imply equivalent precision
@@ -87,6 +87,6 @@ effectiveness.
 
 A11 §4 builds on this claim's coupling. It proposes "susceptibility
 arbitrage", profit from the gap between susceptibility and interest, with
-an incentive to keep the gap open. That is filed as [CLAIM-tmppchwm](CLAIM-tmppchwm.md), which
-rests on this claim. [LEAD-tmpsvok2](../leads.d/LEAD-tmpsvok2.md) would test the developmental part.
+an incentive to keep the gap open. That is filed as [CLAIM-1916](CLAIM-1916.md), which
+rests on this claim. [LEAD-429](../leads.d/LEAD-429.md) would test the developmental part.
 Neither changes the claim, which is unchanged.

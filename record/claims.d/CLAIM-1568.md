@@ -64,7 +64,7 @@ summary: >-
   call.
 ---
 
-<!-- inactive-ok-file: CLAIM-tmpu3lwk — new; CLAIM-1371 CLAIM-1500 TERM-181 — Proposed, the entries A cites instead -->
+<!-- inactive-ok-file: CLAIM-1927 — new; CLAIM-1371 CLAIM-1500 TERM-181 — Proposed, the entries A cites instead -->
 <!-- inactive-ok-file: CLAIM-657 — not in force; named in the line-hygiene history note as relation targets -->
 <!-- inactive-ok-file: CLAIM-1559 CLAIM-1140 CLAIM-1550 CLAIM-1546 — Proposed; filed from the same exchange, and the held neighbour -->
 
@@ -126,7 +126,7 @@ for which inquiry is resourced collapsing into compatibility with
 governing (or commercial) priorities. A cites [CLAIM-1500](CLAIM-1500.md) and "optimization
 jurisdiction" ([TERM-181](../terms.d/TERM-181.md)), not this claim; its bolded line is [CLAIM-1371](CLAIM-1371.md)'s
 distinction moved from whether a purpose continues to which inquiries
-into it exist. [CLAIM-tmpu3lwk](CLAIM-tmpu3lwk.md) takes up the convergence of the two
+into it exist. [CLAIM-1927](CLAIM-1927.md) takes up the convergence of the two
 regimes. No change proposed. The note is the assistant's (Claude, in this
 session), reporting A's (ChatGPT's) text; adopting what it reports is the
 owner's call.

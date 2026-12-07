@@ -121,7 +121,7 @@ names "a curator ranking outputs it never encounters by a rule set
 elsewhere, which would make the consumption incidental". A8 treats the
 auction as a non-curator that does curation's redistributive work, not as
 a curator without consumption. Either reading is open: (a) the auction
-falls outside the claim, as A8 has it, and [CLAIM-tmpt3kjd](CLAIM-tmpt3kjd.md) states what it
+falls outside the claim, as A8 has it, and [CLAIM-1921](CLAIM-1921.md) states what it
 displaces; (b) it is a curator by function, and the claim's consumption
 clause is defeated for allocators of this kind. The assistant (Claude, in
 this session) leans (a), since the claim defines curation and an

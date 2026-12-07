@@ -16,10 +16,10 @@ None yet. A work's summary is an EXEC that carries `works: [self-as-recursive-ec
 
 ## Members
 
-| scheme | in force | Proposed | retired | other | total |
-|---|---|---|---|---|---|
-| CLAIM | 14 | 5 | 1 | 0 | 20 |
-| ARG | 0 | 1 | 0 | 0 | 1 |
+| scheme | in force | Proposed | other | total |
+|---|---|---|---|---|
+| CLAIM | 14 | 5 | 0 | 19 |
+| ARG | 0 | 1 | 0 | 1 |
 
 ## Open questions
 
@@ -39,15 +39,16 @@ Most relied on first; the roots are usually at the top. A work has no questions 
 Members on which three or more entries rest, counted through the chain as
 luria's pending report counts.
 
-- [CLAIM-283](../../record/claims.d/CLAIM-283.md) — Claimed precedence is not granted authority *(Active)*: 139 rest on it, interpretive
-- [CLAIM-282](../../record/claims.d/CLAIM-282.md) — Self-grant bans do not stop self-amplification *(Active)*: 69 rest on it, demonstrated
-- [CLAIM-277](../../record/claims.d/CLAIM-277.md) — Trust as a regularity of earned grants *(Active)*: 43 rest on it, interpretive
-- [CLAIM-287](../../record/claims.d/CLAIM-287.md) — Persistence is capacity to reinstate *(Active)*: 38 rest on it, interpretive
+- [CLAIM-283](../../record/claims.d/CLAIM-283.md) — Claimed precedence is not granted authority *(Active)*: 153 rest on it, interpretive
+- [CLAIM-282](../../record/claims.d/CLAIM-282.md) — Self-grant bans do not stop self-amplification *(Active)*: 77 rest on it, demonstrated
+- [CLAIM-277](../../record/claims.d/CLAIM-277.md) — Trust as a regularity of earned grants *(Active)*: 50 rest on it, interpretive
+- [CLAIM-287](../../record/claims.d/CLAIM-287.md) — Persistence is capacity to reinstate *(Active)*: 40 rest on it, interpretive
 - [CLAIM-284](../../record/claims.d/CLAIM-284.md) — A self governs the conditions of its persistence *(Active)*: 32 rest on it, interpretive
-- [CLAIM-086](../../record/claims.d/CLAIM-086.md) — Constraints may not govern their own authority *(Active)*: 23 rest on it, interpretive
-- [CLAIM-275](../../record/claims.d/CLAIM-275.md) — Intervention can precede interpretation *(Active)*: 10 rest on it, interpretive
+- [CLAIM-086](../../record/claims.d/CLAIM-086.md) — Constraints may not govern their own authority *(Active)*: 24 rest on it, interpretive
+- [CLAIM-275](../../record/claims.d/CLAIM-275.md) — Intervention can precede interpretation *(Active)*: 13 rest on it, interpretive
+- [CLAIM-280](../../record/claims.d/CLAIM-280.md) — Product and producer persist separately *(Active)*: 11 rest on it, interpretive
 - [CLAIM-276](../../record/claims.d/CLAIM-276.md) — Stable interpretation is no evidence of truth *(Proposed)*: 10 rest on it, interpretive
-- [CLAIM-280](../../record/claims.d/CLAIM-280.md) — Product and producer persist separately *(Active)*: 9 rest on it, interpretive
+- [CLAIM-122](../../record/claims.d/CLAIM-122.md) — Will-organization is no higher-order preference *(Active)*: 3 rest on it, interpretive
 - [CLAIM-279](../../record/claims.d/CLAIM-279.md) — Denoiser, critic, re-noiser are regimes *(Active)*: 3 rest on it, interpretive
 - [CLAIM-286](../../record/claims.d/CLAIM-286.md) — Habit to insight as regimes of one organization *(Proposed)*: 3 rest on it, interpretive
 
@@ -93,11 +94,10 @@ through it.
 Signals for reading, not verdicts. Relations are counted both ways; links
 to the readings count as inside.
 
-- [CLAIM-283](../../record/claims.d/CLAIM-283.md): 1 relation(s) inside, 42 outside; also on distributed-agency: Claimed precedence is not granted authority
-- [CLAIM-122](../../record/claims.d/CLAIM-122.md): 0 relation(s) inside, 16 outside; also on will-organization: Will-organization is no higher-order preference
+- [CLAIM-283](../../record/claims.d/CLAIM-283.md): 1 relation(s) inside, 48 outside; also on distributed-agency: Claimed precedence is not granted authority
+- [CLAIM-122](../../record/claims.d/CLAIM-122.md): 0 relation(s) inside, 17 outside; also on will-organization: Will-organization is no higher-order preference
 - [CLAIM-275](../../record/claims.d/CLAIM-275.md): 0 relation(s) inside, 7 outside; also on distributed-agency: Intervention can precede interpretation
 - [ARG-036](../../record/arguments.d/ARG-036.md): 1 relation(s) inside, 3 outside; also on distributed-agency: Restricted lab models → habit to insight regimes
-- [CLAIM-278](../../record/claims.d/CLAIM-278.md): 0 relation(s) inside, 2 outside; also on distributed-agency: An all-fitting framework explains nothing
 
 ## All members
 
@@ -108,16 +108,16 @@ lines.
 
 ### CLAIM
 
-- [CLAIM-283](../../record/claims.d/CLAIM-283.md), Active (interpretive, thesis), 139 rest on it: Claimed precedence is not granted authority
-- [CLAIM-282](../../record/claims.d/CLAIM-282.md), Active (demonstrated, granted), 69 rest on it: Self-grant bans do not stop self-amplification [complements [CLAIM-277](../../record/claims.d/CLAIM-277.md)]
-- [CLAIM-277](../../record/claims.d/CLAIM-277.md), Active (interpretive, thesis), 43 rest on it: Trust as a regularity of earned grants [rests_on [CLAIM-282](../../record/claims.d/CLAIM-282.md); complements [CLAIM-274](../../record/claims.d/CLAIM-274.md), [CLAIM-282](../../record/claims.d/CLAIM-282.md)]
-- [CLAIM-287](../../record/claims.d/CLAIM-287.md), Active (interpretive, thesis), 38 rest on it: Persistence is capacity to reinstate [complements [CLAIM-280](../../record/claims.d/CLAIM-280.md)]
+- [CLAIM-283](../../record/claims.d/CLAIM-283.md), Active (interpretive, thesis), 153 rest on it: Claimed precedence is not granted authority
+- [CLAIM-282](../../record/claims.d/CLAIM-282.md), Active (demonstrated, granted), 77 rest on it: Self-grant bans do not stop self-amplification [complements [CLAIM-277](../../record/claims.d/CLAIM-277.md)]
+- [CLAIM-277](../../record/claims.d/CLAIM-277.md), Active (interpretive, thesis), 50 rest on it: Trust as a regularity of earned grants [rests_on [CLAIM-282](../../record/claims.d/CLAIM-282.md); complements [CLAIM-274](../../record/claims.d/CLAIM-274.md), [CLAIM-282](../../record/claims.d/CLAIM-282.md)]
+- [CLAIM-287](../../record/claims.d/CLAIM-287.md), Active (interpretive, thesis), 40 rest on it: Persistence is capacity to reinstate [complements [CLAIM-280](../../record/claims.d/CLAIM-280.md)]
 - [CLAIM-284](../../record/claims.d/CLAIM-284.md), Active (interpretive, thesis), 32 rest on it: A self governs the conditions of its persistence [grounds [THEORY-1119](../../record/theory.d/THEORY-1119.md); complements [CLAIM-286](../../record/claims.d/CLAIM-286.md)]
-- [CLAIM-086](../../record/claims.d/CLAIM-086.md), Active (interpretive, thesis), 23 rest on it: Constraints may not govern their own authority [complements [CLAIM-272](../../record/claims.d/CLAIM-272.md)]
-- [CLAIM-275](../../record/claims.d/CLAIM-275.md), Active (interpretive, thesis), 10 rest on it: Intervention can precede interpretation
-- [CLAIM-280](../../record/claims.d/CLAIM-280.md), Active (interpretive, thesis), 9 rest on it: Product and producer persist separately [grounds [THEORY-214](../../record/theory.d/THEORY-214.md), [THEORY-216](../../record/theory.d/THEORY-216.md); complements [CLAIM-273](../../record/claims.d/CLAIM-273.md), [CLAIM-287](../../record/claims.d/CLAIM-287.md)]
+- [CLAIM-086](../../record/claims.d/CLAIM-086.md), Active (interpretive, thesis), 24 rest on it: Constraints may not govern their own authority [complements [CLAIM-272](../../record/claims.d/CLAIM-272.md)]
+- [CLAIM-275](../../record/claims.d/CLAIM-275.md), Active (interpretive, thesis), 13 rest on it: Intervention can precede interpretation
+- [CLAIM-280](../../record/claims.d/CLAIM-280.md), Active (interpretive, thesis), 11 rest on it: Product and producer persist separately [grounds [THEORY-214](../../record/theory.d/THEORY-214.md), [THEORY-216](../../record/theory.d/THEORY-216.md); complements [CLAIM-273](../../record/claims.d/CLAIM-273.md), [CLAIM-287](../../record/claims.d/CLAIM-287.md)]
+- [CLAIM-122](../../record/claims.d/CLAIM-122.md), Active (interpretive, thesis), 3 rest on it: Will-organization is no higher-order preference
 - [CLAIM-279](../../record/claims.d/CLAIM-279.md), Active (interpretive, thesis), 3 rest on it: Denoiser, critic, re-noiser are regimes
-- [CLAIM-122](../../record/claims.d/CLAIM-122.md), Active (interpretive, thesis), 2 rest on it: Will-organization is no higher-order preference
 - [CLAIM-272](../../record/claims.d/CLAIM-272.md), Active (empirical, thesis), 2 rest on it: Equal action budgets do not equalize influence [grounds [THEORY-218](../../record/theory.d/THEORY-218.md); complements [CLAIM-086](../../record/claims.d/CLAIM-086.md), [CLAIM-285](../../record/claims.d/CLAIM-285.md)]
 - [CLAIM-288](../../record/claims.d/CLAIM-288.md), Active (interpretive, counter), 1 rest on it: Modeller-fixed objectives set the norms [grounds [LIT-1017](../../record/literature.d/LIT-1017.md), [THEORY-1119](../../record/theory.d/THEORY-1119.md), [THEORY-1166](../../record/theory.d/THEORY-1166.md)]
 - [CLAIM-502](../../record/claims.d/CLAIM-502.md), Active (demonstrated, thesis), 1 rest on it: Leave-one-out delegation ignores own grants [objects_to [CLAIM-282](../../record/claims.d/CLAIM-282.md)]
@@ -125,11 +125,20 @@ lines.
 - [CLAIM-276](../../record/claims.d/CLAIM-276.md), Proposed (interpretive, thesis), 10 rest on it: Stable interpretation is no evidence of truth [grounds [THEORY-146](../../record/theory.d/THEORY-146.md)]
 - [CLAIM-286](../../record/claims.d/CLAIM-286.md), Proposed (interpretive, thesis), 3 rest on it: Habit to insight as regimes of one organization [complements [CLAIM-284](../../record/claims.d/CLAIM-284.md)]
 - [CLAIM-274](../../record/claims.d/CLAIM-274.md), Proposed (interpretive, thesis), 0 rest on it: A shared canvas sets its own cooling schedule [grounds [THEORY-216](../../record/theory.d/THEORY-216.md); complements [CLAIM-273](../../record/claims.d/CLAIM-273.md), [CLAIM-277](../../record/claims.d/CLAIM-277.md)]
-- [CLAIM-278](../../record/claims.d/CLAIM-278.md), Superseded (interpretive, counter), 0 rest on it: An all-fitting framework explains nothing
 - [CLAIM-281](../../record/claims.d/CLAIM-281.md), Proposed (interpretive, thesis), 0 rest on it: Role grants keep disagreement working inside [complements [CLAIM-285](../../record/claims.d/CLAIM-285.md)]
 - [CLAIM-285](../../record/claims.d/CLAIM-285.md), Proposed (interpretive, thesis), 0 rest on it: Policy-based rewards make delegation do work [rests_on [CLAIM-282](../../record/claims.d/CLAIM-282.md), [CLAIM-502](../../record/claims.d/CLAIM-502.md); complements [CLAIM-272](../../record/claims.d/CLAIM-272.md), [CLAIM-281](../../record/claims.d/CLAIM-281.md)]
 
 ### ARG
 
 - [ARG-036](../../record/arguments.d/ARG-036.md), Proposed, 0 rest on it: Restricted lab models → habit to insight regimes [concludes [CLAIM-286](../../record/claims.d/CLAIM-286.md)]
+
+## Retired, bearing on members
+
+A work's members leave out retired entries. These are the retired entries
+that still argue about a member, by a relation that tolerates retirement
+(`concludes`, `objects_to`, `undercuts`, `counterexample_to`): a Rejected
+argument for a member, a Superseded objection to one. They are listed
+whether or not they carry the work.
+
+- [ARG-046](../../record/arguments.d/ARG-046.md), Rejected, concludes [CLAIM-122](../../record/claims.d/CLAIM-122.md): Navy Total Quality → no higher-order preference
 

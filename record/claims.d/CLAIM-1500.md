@@ -107,6 +107,6 @@ which answers society receives, but which questions society learns to
 ask.**"
 
 Bearing: an application in A's voice, filed from the same exchange as
-[CLAIM-tmp0dwr1](CLAIM-tmp0dwr1.md) (commercial selection favors questions with purchasable
+[CLAIM-1865](CLAIM-1865.md) (commercial selection favors questions with purchasable
 answers), which takes this claim's mechanism, curation forming curiosity,
 and adds a commercial selector. No change proposed. The note is the assistant's (Claude, in this session), reporting A's (ChatGPT's) text; any change it proposes waits on the owner.

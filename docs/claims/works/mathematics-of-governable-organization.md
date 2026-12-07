@@ -6,7 +6,7 @@
 
 **The Mathematics of Governable Organization** — The formal companion of ChatGPT's factorization of the research program, pasted by the owner on 2026-12-04, which asked that works be filed for its components (ADR-169): Compatibility, Representation, Capability, and Development. The record's formal results collected at their own level of abstraction and owned by no one manuscript: compatibility geometry, resource composition, observation and representation, dynamical individuation, capability dynamics, reorganization geometry, delegation, temporal governance, reflexive evaluation, transmission and memory; each result kept apart from its mechanism interpretation, empirical hypothesis and normative implication.
 
-2 of 1837 CLAIM documents. Back to the [full index](../README.md).
+2 of 1960 CLAIM documents. Back to the [full index](../README.md).
 
 | # | Title | Summary | Status |
 |---|---|---|---|

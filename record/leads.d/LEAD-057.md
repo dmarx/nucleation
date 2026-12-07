@@ -16,7 +16,7 @@ history:
   date: '2026-12-07'
   note: >-
     Done, at the owner's word of 2026-12-07: carried out on one model on
-    2026-11-22, and its result now answers QUESTION-tmpngeeb, split from
+    2026-11-22, and its result now answers QUESTION-599, split from
     QUESTION-284. Its stage is set to underway, the furthest the
     vocabulary has, since the work was carried out.
 stage: underway
@@ -35,7 +35,7 @@ line:
 operationalized_in:
 - CASE-321
 advances:
-- QUESTION-tmpngeeb
+- QUESTION-599
 summary: >-
   Named in [QUESTION-284](../questions.d/QUESTION-284.md). Filed by the backlog audit of 2026-11-19.
 ---
@@ -69,7 +69,7 @@ What remains: the other two relations (relations helping fix their relata, synch
 ## Note of 2026-12-07: Done
 
 At the owner's word ("set LEAD-057 to done"). Its result answers
-[QUESTION-tmpngeeb](../questions.d/QUESTION-tmpngeeb.md), split from [QUESTION-284](../questions.d/QUESTION-284.md) on 2026-12-07, which it now
+[QUESTION-599](../questions.d/QUESTION-599.md), split from [QUESTION-284](../questions.d/QUESTION-284.md) on 2026-12-07, which it now
 advances: [CLAIM-887](../claims.d/CLAIM-887.md), Active, on [CASE-321](../cases.d/CASE-321.md)'s model. What the note above says
 remains (the other two relations, other licences, nonlinear models) stays
 with [QUESTION-284](../questions.d/QUESTION-284.md) and its other leads. The note is the assistant's (Claude,

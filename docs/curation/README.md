@@ -6,6 +6,18 @@ Why things entered this record, and why they left for the anthology or anywhere 
 
 ## Currently — [December 2026](2026-12.md)
 
+- [7 Dec 05:12 — Rejected entries cited by manuscripts: each finding gets an in-force holder](2026-12.md#rejected-entries-cited-by-manuscripts-each-finding-gets-an-in-force-holder)
+- [7 Dec 03:25 — Filing turns U34 to U39 of the exchange Contemporary Advertising Ecosystem: endorsement cycles, endogenous legibility, and justice as the standard conferral lacks](2026-12.md#filing-turns-u34-to-u39-of-the-exchange-contemporary-advertising-ecosystem-endorsement-cycles-endogenous-legibility-and-justice-as-the-standard-conferral-lacks)
+- [7 Dec 03:17 — Membership sweep of governance-of-becoming under ADR-178: 321 cited entries added, two citations mispaired](2026-12.md#membership-sweep-of-governance-of-becoming-under-adr-178-321-cited-entries-added-two-citations-mispaired)
+- [7 Dec 03:17 — Membership sweep of organizational-origins-of-misalignment under ADR-178: 536 members added from the outline and A's sketch, 3 citations mispaired](2026-12.md#membership-sweep-of-organizational-origins-of-misalignment-under-adr-178-536-members-added-from-the-outline-and-as-sketch-3-citations-mispaired)
+- [7 Dec 03:16 — Membership sweep of the atlas under ADR-178: the seventeen codes ADR-149 kept as citations only join the work, none mispaired](2026-12.md#membership-sweep-of-the-atlas-under-adr-178-the-seventeen-codes-adr-149-kept-as-citations-only-join-the-work-none-mispaired)
+- [7 Dec 03:15 — Membership sweep of hyperarticles under ADR-178: three entries Article 3 cites join the work, none mispaired](2026-12.md#membership-sweep-of-hyperarticles-under-adr-178-three-entries-article-3-cites-join-the-work-none-mispaired)
+- [7 Dec 03:14 — Membership sweep of the work from-obstruction-to-reorganization under ADR-178: 167 entries its draft cites are added as members, none is mispaired](2026-12.md#membership-sweep-of-the-work-from-obstruction-to-reorganization-under-adr-178-167-entries-its-draft-cites-are-added-as-members-none-is-mispaired)
+- [7 Dec 03:13 — Membership sweep of 2026-12-07 for the work governance-of-possibility under ADR-178: 23 cited entries join, none mispaired; with the seven filed for the draft, added at the owner's ruling, 30 join](2026-12.md#membership-sweep-of-2026-12-07-for-the-work-governance-of-possibility-under-adr-178-23-cited-entries-join-none-mispaired-with-the-seven-filed-for-the-draft-added-at-the-owners-ruling-30-join)
+- [6 Dec 20:34 — The exchange "Contemporary Advertising Ecosystem" (ChatGPT, 2026-12-06): advertising as alienated conferral, and what it does to communities, creators, open source and democratic correctability](2026-12.md#the-exchange-contemporary-advertising-ecosystem-chatgpt-2026-12-06-advertising-as-alienated-conferral-and-what-it-does-to-communities-creators-open-source-and-democratic-correctability)
+- [5 Dec 21:15 — Krier (2026), "Intelligence as a Resource", read: three readings, 55 dated notes and eleven works registered Deferred](2026-12.md#krier-2026-intelligence-as-a-resource-read-three-readings-55-dated-notes-and-eleven-works-registered-deferred)
+- [5 Dec 21:04 — The exchange "Universal Memory Schema Argument" (ChatGPT, 2026-12-05): the memory-schema thesis carried to tokenizers and to the allocation of resolution](2026-12.md#the-exchange-universal-memory-schema-argument-chatgpt-2026-12-05-the-memory-schema-thesis-carried-to-tokenizers-and-to-the-allocation-of-resolution)
+- [5 Dec 19:03 — The exchange on Nucleation's account of an organism and the literature around it (pasted 2026-12-05): 38 works registered Deferred with expected readings, a distinction, a claim, two leads and four dated notes](2026-12.md#the-exchange-on-nucleations-account-of-an-organism-and-the-literature-around-it-pasted-2026-12-05-38-works-registered-deferred-with-expected-readings-a-distinction-a-claim-two-leads-and-four-dated-notes)
 - [5 Dec 06:03 — Filed and read Jayshree et al. on causal trust graphs](2026-12.md#filed-and-read-jayshree-et-al-on-causal-trust-graphs)
 - [5 Dec 03:38 — The exchange "Consolidate Luria Config" filed: the owner's question on the configuration's size and topic hierarchy, four of A's claims, seven leads for promotions, consolidations and luria features, and the owner's case of a proposed merge caught by ADR-115](2026-12.md#the-exchange-consolidate-luria-config-filed-the-owners-question-on-the-configurations-size-and-topic-hierarchy-four-of-as-claims-seven-leads-for-promotions-consolidations-and-luria-features-and-the-owners-case-of-a-proposed-merge-caught-by-adr-115)
 - [5 Dec 00:40 — A survey of research on organizational autonomy, closure and organismality (pasted 2026-12-05): ten works registered Deferred with five expected readings, a question and a lead](2026-12.md#a-survey-of-research-on-organizational-autonomy-closure-and-organismality-pasted-2026-12-05-ten-works-registered-deferred-with-five-expected-readings-a-question-and-a-lead)
@@ -23,11 +35,11 @@ Why things entered this record, and why they left for the anthology or anywhere 
 
 ## All books
 
-380 entries across 4 books, newest first.
+392 entries across 4 books, newest first.
 
 | Book | Entries | First | Last |
 |---|--:|---|---|
-| [2026-12](2026-12.md) | 14 | 2026-12-02 | 2026-12-05 |
+| [2026-12](2026-12.md) | 26 | 2026-12-02 | 2026-12-07 |
 | [2026-11](2026-11.md) | 169 | 2026-11-01 | 2026-11-28 |
 | [2026-10](2026-10.md) | 150 | 2026-10-01 | 2026-10-31 |
 | [2026-09](2026-09.md) | 47 | 2026-09-25 | 2026-09-30 |

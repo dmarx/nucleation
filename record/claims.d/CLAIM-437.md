@@ -308,8 +308,8 @@ on [THEORY-893](../theory.d/THEORY-893.md) and [THEORY-895](../theory.d/THEORY-8
 <!-- inactive-ok-file: CLAIM-447 CLAIM-1522 CLAIM-1484 — Proposed; the entries this note of 2026-12-06 names -->
 
 **Alternative (b), not taken.** The owner chose reading (c) on
-2026-12-06: endorsement is the will-organization's grant ([CLAIM-tmp6axvs](CLAIM-tmp6axvs.md),
-[DISTINCTION-tmp332d7](../distinctions.d/DISTINCTION-tmp332d7.md)). The revision this note proposes is not made, and
+2026-12-06: endorsement is the will-organization's grant ([CLAIM-1939](CLAIM-1939.md),
+[DISTINCTION-025](../distinctions.d/DISTINCTION-025.md)). The revision this note proposes is not made, and
 this claim and [CLAIM-438](CLAIM-438.md) stand as they are.
 
 A13 §1 (A's voice) restates this claim accurately: "Wanting: the
@@ -323,7 +323,7 @@ The owner's U11 calls this "reading the wanting/liking thing a bit
 incorrectly": "I want to be healthy, but I like junk food. ... my
 opportunity to engage my endorsed pursuit process is short circuited by
 the immediacy of availability of options that I'm predisposed to
-consume." That is filed as [CLAIM-tmph55ee](CLAIM-tmph55ee.md), in the owner's voice.
+consume." That is filed as [CLAIM-1896](CLAIM-1896.md), in the owner's voice.
 
 A14 concedes, saying "I was identifying wanting too closely with the
 pursuit that actually acquires control precedence". That concession puts
@@ -355,7 +355,7 @@ mapping:
   ([CLAIM-283](CLAIM-283.md), [CLAIM-442](CLAIM-442.md), [CLAIM-122](CLAIM-122.md)).
 
 So (b) as worded would put a will-organization distinction into this
-claim's vocabulary. [CLAIM-tmp6axvs](CLAIM-tmp6axvs.md) puts it where the record holds it, and
+claim's vocabulary. [CLAIM-1939](CLAIM-1939.md) puts it where the record holds it, and
 on that reading this claim needs no revision. The workbench entry of
 2026-12-06 maps the alternatives. In the assistant's voice; the choice is
 the owner's.

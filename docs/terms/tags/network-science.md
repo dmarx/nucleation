@@ -6,8 +6,8 @@
 
 **Network science** — the structure and dynamics of networks — dimension, curvature and Ricci flow, community detection, consensus and synchronization.
 
-0 of 249 TERM documents. Back to the [full index](../README.md).
+1 of 260 TERM documents. Back to the [full index](../README.md).
 
 | # | Title | Summary | Status |
 |---|---|---|---|
-
+| [TERM-260](../../../record/terms.d/TERM-260.md) | endorsement cycle | A49 of the exchange "Contemporary Advertising Ecosystem" (ChatGPT, turns added 2026-12-07), on the owner's U34 ("what characterizes a healthy vs unhealthy endorsement cycle?"): the recursive loop in which agents' evaluations confer influence, and the influence conferred shapes whose later evaluations count. A distinguishes a healthy cycle, which "organizes influence around purposes", from an unhealthy one, which "increasingly organizes purposes around the reproduction of influence". The record's model of the loop is [SYNTHESIS-050](../../../record/syntheses.d/SYNTHESIS-050.md)'s. The wording is A's (ChatGPT, at A49 of the exchange "Contemporary Advertising Ecosystem"). Filed Active under [ADR-179](../../../record/decisions.d/ADR-179.md): the filer holds it; the owner may demote it. | Active |

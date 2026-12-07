@@ -38,7 +38,7 @@ summary: >-
   wording is A's; adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-tmpe1f8v — Proposed or new; cited in the note of 2026-12-06 -->
+<!-- inactive-ok-file: CLAIM-1893 — Proposed or new; cited in the note of 2026-12-06 -->
 
 # CLAIM-1793: Some regulatory difficulties are better investigated as the organization of transitions among regimes than as a generic deficit of motivation, with ADHD a candidate domain for testing it
 
@@ -80,5 +80,5 @@ increase the relative effort required to resume an interrupted pursuit."
 At the societal scale: "a succession of controversies rapidly acquiring
 public significance, occasionally sustaining intense engagement, and
 subsequently disappearing without resolution". The resumption cost is
-filed as [CLAIM-tmpe1f8v](CLAIM-tmpe1f8v.md). The societal pattern is asserted, not evidenced,
+filed as [CLAIM-1893](CLAIM-1893.md). The societal pattern is asserted, not evidenced,
 and the analogy carries no clinical claim. No change proposed. The wording of the note is the assistant's (Claude, in this session); any change it proposes waits on the owner.

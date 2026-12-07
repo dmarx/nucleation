@@ -14,10 +14,10 @@ how a perspective is organized, held and changed by an individual or a collectiv
 
 | scheme | in force | Proposed | retired | other | total |
 |---|---|---|---|---|---|
-| CLAIM | 4 | 3 | 0 | 0 | 7 |
+| CLAIM | 4 | 4 | 0 | 0 | 8 |
 | QUESTION | 5 | 0 | 0 | 0 | 5 |
-| TERM | 2 | 1 | 0 | 0 | 3 |
-| CASE | 5 | 0 | 0 | 0 | 5 |
+| TERM | 2 | 2 | 0 | 0 | 4 |
+| CASE | 5 | 1 | 0 | 0 | 6 |
 | ARG | 0 | 2 | 0 | 0 | 2 |
 | LEAD | 7 | 0 | 0 | 0 | 7 |
 
@@ -36,12 +36,12 @@ Most relied on first; the roots are usually at the top.
 Members on which three or more entries rest, counted through the chain as
 luria's pending report counts.
 
-- [TERM-072](../../record/terms.d/TERM-072.md) — perspective *(Active)*: 53 rest on it
-- [CLAIM-329](../../record/claims.d/CLAIM-329.md) — Persistence by transmission, not resemblance *(Active)*: 19 rest on it, interpretive
-- [TERM-071](../../record/terms.d/TERM-071.md) — persistence *(Active)*: 14 rest on it
+- [TERM-072](../../record/terms.d/TERM-072.md) — perspective *(Active)*: 55 rest on it
+- [CLAIM-329](../../record/claims.d/CLAIM-329.md) — Persistence by transmission, not resemblance *(Active)*: 22 rest on it, interpretive
+- [TERM-071](../../record/terms.d/TERM-071.md) — persistence *(Active)*: 16 rest on it
 - [CASE-138](../../record/cases.d/CASE-138.md) — Challenger to Columbia *(Active)*: 14 rest on it
 - [CLAIM-424](../../record/claims.d/CLAIM-424.md) — Reflexive governance is a capacity some have *(Active)*: 13 rest on it, interpretive
-- [CLAIM-418](../../record/claims.d/CLAIM-418.md) — A perspective does not make an agent *(Active)*: 11 rest on it, interpretive
+- [CLAIM-418](../../record/claims.d/CLAIM-418.md) — A perspective does not make an agent *(Active)*: 12 rest on it, interpretive
 - [CASE-130](../../record/cases.d/CASE-130.md) — Gracie jiu-jitsu against luta livre *(Active)*: 5 rest on it
 - [CLAIM-416](../../record/claims.d/CLAIM-416.md) — Perspectives compete over their tests *(Active)*: 4 rest on it, interpretive
 
@@ -87,6 +87,7 @@ to the readings count as inside. Members [ADR-085](../../record/decisions.d/ADR-
 
 - [CLAIM-424](../../record/claims.d/CLAIM-424.md): 1 relation(s) inside, 14 outside; also on distributed-agency: Reflexive governance is a capacity some have
 - [CLAIM-1564](../../record/claims.d/CLAIM-1564.md): 0 relation(s) inside, 7 outside; also on will-organization, self-correction: Affective governance can transform its members' concerns, not only select among them
+- [CLAIM-1864](../../record/claims.d/CLAIM-1864.md): 0 relation(s) inside, 6 outside; also on dependence-and-domination: An intermediary can improve access to distributed knowledge while depleting the resource flows that reproduce it
 - [ARG-025](../../record/arguments.d/ARG-025.md): 1 relation(s) inside, 5 outside; also on distributed-agency: Matched trajectories → organizational self
 - [QUESTION-257](../../record/questions.d/QUESTION-257.md): 1 relation(s) inside, 4 outside; also on distributed-agency: When an organizational perspective stops being enacted, what distinguishes a temporary loss of activation, a loss of the conditions for enacting it, an interruption of its social reproduction, and irreversible loss or later reconstruction, and what survives when a practice survives but the arrangements that authorized, interpreted and reproduced it do not?
 - [CASE-138](../../record/cases.d/CASE-138.md): 1 relation(s) inside, 4 outside; also on will-organization, distributed-agency, self-correction: Challenger to Columbia
@@ -94,7 +95,8 @@ to the readings count as inside. Members [ADR-085](../../record/decisions.d/ADR-
 - [CASE-143](../../record/cases.d/CASE-143.md): 0 relation(s) inside, 2 outside; also on distributed-agency: Franklin's borrowed book
 - [LEAD-120](../../record/leads.d/LEAD-120.md): 0 relation(s) inside, 2 outside; also on distributed-agency: Read the contact works and search for single studies that contrast extended with direct contact, or the order of cooperation and debate
 - [LEAD-326](../../record/leads.d/LEAD-326.md): 0 relation(s) inside, 2 outside; also on distributed-agency: Test the restorative and evidential readings of shared perspective by introducing deviant content into a feed network
-- No relation at all: [QUESTION-562](../../record/questions.d/QUESTION-562.md), [TERM-121](../../record/terms.d/TERM-121.md)
+- [CASE-462](../../record/cases.d/CASE-462.md): 0 relation(s) inside, 1 outside; also on record-as-apparatus: One proposition under five epistemic attitudes: a memory that keeps only the proposition lets an assistant's suggestion pass for the user's belief
+- No relation at all: [QUESTION-562](../../record/questions.d/QUESTION-562.md), [TERM-121](../../record/terms.d/TERM-121.md), [TERM-256](../../record/terms.d/TERM-256.md)
 
 ## All members
 
@@ -105,13 +107,14 @@ lines.
 
 ### CLAIM
 
-- [CLAIM-329](../../record/claims.d/CLAIM-329.md), Active (interpretive, thesis), 19 rest on it: Persistence by transmission, not resemblance [complements [CLAIM-1527](../../record/claims.d/CLAIM-1527.md)] (also: distributed-agency)
+- [CLAIM-329](../../record/claims.d/CLAIM-329.md), Active (interpretive, thesis), 22 rest on it: Persistence by transmission, not resemblance [complements [CLAIM-1527](../../record/claims.d/CLAIM-1527.md)] (also: distributed-agency)
 - [CLAIM-424](../../record/claims.d/CLAIM-424.md), Active (interpretive, thesis), 13 rest on it: Reflexive governance is a capacity some have [uses [TERM-072](../../record/terms.d/TERM-072.md)] (also: distributed-agency)
-- [CLAIM-418](../../record/claims.d/CLAIM-418.md), Active (interpretive, thesis), 11 rest on it: A perspective does not make an agent [uses [TERM-072](../../record/terms.d/TERM-072.md); bears_on [QUESTION-264](../../record/questions.d/QUESTION-264.md); complements [CLAIM-417](../../record/claims.d/CLAIM-417.md)] (also: distributed-agency)
+- [CLAIM-418](../../record/claims.d/CLAIM-418.md), Active (interpretive, thesis), 12 rest on it: A perspective does not make an agent [uses [TERM-072](../../record/terms.d/TERM-072.md); bears_on [QUESTION-264](../../record/questions.d/QUESTION-264.md); complements [CLAIM-417](../../record/claims.d/CLAIM-417.md)] (also: distributed-agency)
 - [CLAIM-416](../../record/claims.d/CLAIM-416.md), Active (interpretive, thesis), 4 rest on it: Perspectives compete over their tests [grounds [CASE-130](../../record/cases.d/CASE-130.md)] (also: distributed-agency)
 - [CLAIM-417](../../record/claims.d/CLAIM-417.md), Proposed (interpretive, thesis), 1 rest on it: Organizational perspectives explain the self [uses [TERM-072](../../record/terms.d/TERM-072.md); complements [CLAIM-418](../../record/claims.d/CLAIM-418.md)] (also: distributed-agency)
-- [CLAIM-1527](../../record/claims.d/CLAIM-1527.md), Proposed (interpretive, thesis), 0 rest on it: Curation may be constitutive of a collective's identity, not a service to it [complements [CLAIM-329](../../record/claims.d/CLAIM-329.md)] (also: distributed-agency)
+- [CLAIM-1527](../../record/claims.d/CLAIM-1527.md), Proposed (interpretive, thesis), 1 rest on it: Curation may be constitutive of a collective's identity, not a service to it [complements [CLAIM-329](../../record/claims.d/CLAIM-329.md)] (also: distributed-agency)
 - [CLAIM-1564](../../record/claims.d/CLAIM-1564.md), Proposed (interpretive, thesis), 0 rest on it: Affective governance can transform its members' concerns, not only select among them (also: will-organization, self-correction)
+- [CLAIM-1864](../../record/claims.d/CLAIM-1864.md), Proposed (interpretive, thesis), 0 rest on it: An intermediary can improve access to distributed knowledge while depleting the resource flows that reproduce it (also: dependence-and-domination)
 
 ### QUESTION
 
@@ -123,9 +126,10 @@ lines.
 
 ### TERM
 
-- [TERM-072](../../record/terms.d/TERM-072.md), Active, 53 rest on it: perspective (also: evidence-for-experience)
-- [TERM-071](../../record/terms.d/TERM-071.md), Active, 14 rest on it: persistence [draws_on [THEORY-134](../../record/theory.d/THEORY-134.md), [THEORY-418](../../record/theory.d/THEORY-418.md), [THEORY-465](../../record/theory.d/THEORY-465.md)] (also: distributed-agency)
+- [TERM-072](../../record/terms.d/TERM-072.md), Active, 55 rest on it: perspective (also: evidence-for-experience)
+- [TERM-071](../../record/terms.d/TERM-071.md), Active, 16 rest on it: persistence [draws_on [THEORY-134](../../record/theory.d/THEORY-134.md), [THEORY-418](../../record/theory.d/THEORY-418.md), [THEORY-465](../../record/theory.d/THEORY-465.md)] (also: distributed-agency)
 - [TERM-121](../../record/terms.d/TERM-121.md), Proposed, 0 rest on it: cultural reflexivity (also: distributed-agency)
+- [TERM-256](../../record/terms.d/TERM-256.md), Proposed, 0 rest on it: Dark curation (also: distributed-agency)
 
 ### CASE
 
@@ -134,6 +138,7 @@ lines.
 - [CASE-143](../../record/cases.d/CASE-143.md), Active, 1 rest on it: Franklin's borrowed book (also: distributed-agency)
 - [CASE-133](../../record/cases.d/CASE-133.md), Active, 0 rest on it: American party realignment [illustrates [CLAIM-329](../../record/claims.d/CLAIM-329.md), [CLAIM-417](../../record/claims.d/CLAIM-417.md)] (also: distributed-agency)
 - [CASE-137](../../record/cases.d/CASE-137.md), Active, 0 rest on it: Clive Wearing [illustrates [CLAIM-417](../../record/claims.d/CLAIM-417.md); draws_on [THEORY-060](../../record/theory.d/THEORY-060.md)] (also: distributed-agency)
+- [CASE-462](../../record/cases.d/CASE-462.md), Proposed, 0 rest on it: One proposition under five epistemic attitudes: a memory that keeps only the proposition lets an assistant's suggestion pass for the user's belief (also: record-as-apparatus)
 
 ### ARG
 

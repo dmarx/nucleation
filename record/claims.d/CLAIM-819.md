@@ -16,10 +16,10 @@ history:
   date: '2026-12-07'
   note: >-
     Active, and a member of from-obstruction-to-reorganization, under
-    ADR-tmpwc5v5 v3 at the owner's word of 2026-12-07: the manuscript's
+    ADR-178 v3 at the owner's word of 2026-12-07: the manuscript's
     citation of ARG-125 passes here, since this claim holds the finding
     the passage draws on. The assistant's claim, filed Active under
-    ADR-tmpt3it7, with no premise but THEORY-661 (Active).
+    ADR-179, with no premise but THEORY-661 (Active).
 role: thesis
 warrant: demonstrated
 defeated_if: >-
@@ -62,7 +62,7 @@ summary: >-
   them, because relaxation inside a block slows with its size ([CLAIM-626](CLAIM-626.md));
   the loss of separable levels at criticality goes through time scales,
   not coupling. The wording is the assistant's (Claude, in this
-  session), filed Active on 2026-12-07 under ADR-tmpt3it7 and ADR-tmpwc5v5
+  session), filed Active on 2026-12-07 under ADR-179 and ADR-178
   v3.
 ---
 <!-- inactive-ok-file: ARG-125 TERM-138 CLAIM-826 — Proposed, Rejected or new; the route this states the finding of, and its users -->
@@ -89,7 +89,7 @@ The wording is the assistant's (Claude, in this session).
 From-obstruction-to-reorganization cites the failed route, [ARG-125](../arguments.d/ARG-125.md), in
 01-theory §2.3 ("Levels are not classes"): "a finite correlation length
 does not by itself yield levels in Simon's sense". That sentence draws on
-the finding, which is this claim. Under [ADR-tmpwc5v5](../decisions.d/ADR-tmpwc5v5.md) as revised on
+the finding, which is this claim. Under [ADR-178](../decisions.d/ADR-178.md) as revised on
 2026-12-07, at the owner's word, the citation passes here: this claim
 becomes Active and a member of the work, and the manuscript now cites it.
 [ARG-125](../arguments.d/ARG-125.md) keeps the work in its own `works:` as provenance.

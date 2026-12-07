@@ -18,7 +18,7 @@ history:
   date: '2026-12-07'
   note: >-
     Promoted to Active at the owner's go-ahead of 2026-12-07, under
-    ADR-tmpt3it7, which adopts A's wording: its premises are in force, and
+    ADR-179, which adopts A's wording: its premises are in force, and
     CLAIM-1631 rests on it.
 role: thesis
 warrant: interpretive

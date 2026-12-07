@@ -16,9 +16,9 @@ None yet. A work's summary is an EXEC that carries `works: [theory-of-distinctio
 
 ## Members
 
-| scheme | in force | Proposed | retired | other | total |
-|---|---|---|---|---|---|
-| CLAIM | 2 | 0 | 0 | 0 | 2 |
+| scheme | in force | Proposed | other | total |
+|---|---|---|---|---|
+| CLAIM | 2 | 0 | 0 | 2 |
 
 ## Open questions
 
@@ -31,7 +31,7 @@ Most relied on first; the roots are usually at the top. A work has no questions 
 Members on which three or more entries rest, counted through the chain as
 luria's pending report counts.
 
-- [CLAIM-350](../../record/claims.d/CLAIM-350.md) — Judgment preserved iff constant on fibres *(Active)*: 75 rest on it, demonstrated
+- [CLAIM-350](../../record/claims.d/CLAIM-350.md) — Judgment preserved iff constant on fibres *(Active)*: 86 rest on it, demonstrated
 
 Promotion candidates (Proposed, 5 or more rest on it): none.
 
@@ -66,6 +66,16 @@ lines.
 
 ### CLAIM
 
-- [CLAIM-350](../../record/claims.d/CLAIM-350.md), Active (demonstrated, granted), 75 rest on it: Judgment preserved iff constant on fibres
+- [CLAIM-350](../../record/claims.d/CLAIM-350.md), Active (demonstrated, granted), 86 rest on it: Judgment preserved iff constant on fibres
 - [CLAIM-557](../../record/claims.d/CLAIM-557.md), Active (demonstrated, thesis), 2 rest on it: Observing splits, acting merges
+
+## Retired, bearing on members
+
+A work's members leave out retired entries. These are the retired entries
+that still argue about a member, by a relation that tolerates retirement
+(`concludes`, `objects_to`, `undercuts`, `counterexample_to`): a Rejected
+argument for a member, a Superseded objection to one. They are listed
+whether or not they carry the work.
+
+None.
 

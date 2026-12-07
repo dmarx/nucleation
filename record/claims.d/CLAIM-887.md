@@ -24,10 +24,10 @@ history:
 - version: 2
   date: '2026-12-07'
   note: >-
-    Promoted to Active under ADR-tmpt3it7 at the owner's word of
+    Promoted to Active under ADR-179 at the owner's word of
     2026-12-07 splitting QUESTION-284: the assistant's result from running
     LEAD-057 on CASE-321, resting on no claim, now the answer to
-    QUESTION-tmpngeeb.
+    QUESTION-599.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -56,7 +56,7 @@ complements:
 - CLAIM-194
 - CLAIM-528
 answers:
-- QUESTION-tmpngeeb
+- QUESTION-599
 summary: >-
   [LEAD-057](../leads.d/LEAD-057.md)'s test, run on one model ([CASE-321](../cases.d/CASE-321.md)), and read. The fixed
   and recovered partitions disagree under any intervention that moves the
@@ -72,7 +72,7 @@ summary: >-
   and [THEORY-1288](../theory.d/THEORY-1288.md) of part–whole constitution. It is about the third
   relation of [QUESTION-284](../questions.d/QUESTION-284.md)'s note of 2026-11-07 only. The wording is the
   assistant's (Claude, in this session); filed Active on 2026-12-07 under
-  ADR-tmpt3it7.
+  ADR-179.
 ---
 <!-- inactive-ok-file: CASE-321 — new; the study this claim is grounded in -->
 <!-- inactive-ok-file: CLAIM-476 — Proposed; the record's constitutive claim for its own objects, cited as open -->

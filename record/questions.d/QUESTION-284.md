@@ -14,8 +14,8 @@ history:
   date: '2026-12-07'
   note: >-
     Narrowed under ADR-049 at the owner's word of 2026-12-07:
-    QUESTION-tmp3wwvo (part–whole constitution and interventions) and
-    QUESTION-tmpngeeb (constitution by an apparatus on CASE-321's model)
+    QUESTION-598 (part–whole constitution and interventions) and
+    QUESTION-599 (constitution by an apparatus on CASE-321's model)
     are split off as Answered children; the title now asks for a criterion
     for a stated kind, which is what remains open. The question stays
     Open.
@@ -227,11 +227,11 @@ At the owner's word ("go ahead and split QUESTION-284"), after the
 assistant's reading that the question is not answered as a whole. Two
 parts that Active entries settle are filed as children, each Answered:
 
-- [QUESTION-tmp3wwvo](QUESTION-tmp3wwvo.md): for part–whole constitution, interventions cannot in general
+- [QUESTION-598](QUESTION-598.md): for part–whole constitution, interventions cannot in general
   tell constitution from causal production, and one restricted
   intervention can given the parts and their levels ([CLAIM-528](../claims.d/CLAIM-528.md),
   [THEORY-1288](../theory.d/THEORY-1288.md), [THEORY-1293](../theory.d/THEORY-1293.md)).
-- [QUESTION-tmpngeeb](QUESTION-tmpngeeb.md): on [CASE-321](../cases.d/CASE-321.md)'s model, no evidence tells a partition an apparatus
+- [QUESTION-599](QUESTION-599.md): on [CASE-321](../cases.d/CASE-321.md)'s model, no evidence tells a partition an apparatus
   constitutes from the one recovered from the dynamics it produces
   ([CLAIM-887](../claims.d/CLAIM-887.md)).
 

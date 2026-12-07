@@ -301,6 +301,6 @@ withdraw (part of the third), the creator's acceptance of the terms is
 not evidence that the third condition fails: accepting for want of an
 alternative is not one of the "effective means of protection, influence,
 challenge or justified withdrawal". That consequence is the assistant's;
-A's own conclusion is weaker ("does not settle"). [CLAIM-tmpbr579](CLAIM-tmpbr579.md), filed
+A's own conclusion is weaker ("does not settle"). [CLAIM-1889](CLAIM-1889.md), filed
 from the same turn, cites the passage. No change proposed. The note is
 the assistant's (Claude, in this session), relaying A's text.

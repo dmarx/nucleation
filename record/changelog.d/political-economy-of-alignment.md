@@ -5,6 +5,6 @@
   ChatGPT drafted three times in the exchange "Contemporary Advertising
   Ecosystem" (A27, A33, A46), and it is declared part of
   `organizational-origins-of-misalignment`, whose worked case it is
-  ([ADR-tmpq7oos](record/decisions.d/ADR-tmpq7oos.md)). Sixty-five claims and an argument the drafts state or use, or that a passage offered for the manuscript states,
+  ([ADR-177](record/decisions.d/ADR-177.md)). Sixty-five claims and an argument the drafts state or use, or that a passage offered for the manuscript states,
   are members of both works; twenty-seven entries the drafts only list as
   anchors wait for a reading.

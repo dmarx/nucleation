@@ -324,10 +324,10 @@ this is the owner's call.
 The owner's U2 in that exchange (ChatGPT, pasted 2026-12-05) put this
 account's test to A's definition of an organism: "a flame doesn't satisfy
 this definition?" A5 found the same objection in the literature: Cusimano
-and Sterner (2019, [LIT-tmpg8ikp](../literature.d/LIT-tmpg8ikp.md), Deferred), who argue that "Self-maintaining
+and Sterner (2019, [LIT-3546](../literature.d/LIT-3546.md), Deferred), who argue that "Self-maintaining
 systems such as candle flames can realize closure on a more thorough
 analysis of the case" (A5's quotation of their abstract, unverified until
-read). Its expected reading, [THEORY-tmp1q2xr](THEORY-tmp1q2xr.md), rivals this account. It is the
+read). Its expected reading, [THEORY-2479](THEORY-2479.md), rivals this account. It is the
 refutation this account's `promote_when` names, a flame whose wax pool and
 wick are constraints it produces, asserted without the definitions applied.
 The record already holds Nahas and Sachs's reply to it ([NOTE-094](../notes.d/NOTE-094.md),
@@ -335,4 +335,4 @@ The record already holds Nahas and Sachs's reply to it ([NOTE-094](../notes.d/NO
 here; reading Cusimano and Sterner would say whether they apply Definitions
 1–4 of [LIT-582](../literature.d/LIT-582.md) to a flame, which is what `promote_when` asks for. The
 exchange's three architectures of maintenance are filed as
-[DISTINCTION-tmp0rmwg](../distinctions.d/DISTINCTION-tmp0rmwg.md). The note is the assistant's (Claude, in this session).
+[DISTINCTION-020](../distinctions.d/DISTINCTION-020.md). The note is the assistant's (Claude, in this session).

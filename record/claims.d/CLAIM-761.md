@@ -330,7 +330,7 @@ intelligence that produced it ([QUESTION-572](../questions.d/QUESTION-572.md)).
 Two passages of the exchange "Universal Memory Schema Argument" (ChatGPT,
 2026-12-05) give outside instances of this claim.
 
-A5 §4.2 gives K-Tokeniser ([CASE-tmpbhs6f](../cases.d/CASE-tmpbhs6f.md), filed from it). On A's report,
+A5 §4.2 gives K-Tokeniser ([CASE-459](../cases.d/CASE-459.md), filed from it). On A's report,
 clinical ontologies are built into a tokenizer's vocabulary and the
 initial embeddings of its new tokens, and less training data is then
 needed to match a baseline. A: "Organizational work performed by human

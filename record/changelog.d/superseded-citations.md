@@ -1,7 +1,7 @@
 ### Changed
 
 - **A citation of a Superseded entry passes to its successor**
-  ([ADR-tmpwc5v5](record/decisions.d/ADR-tmpwc5v5.md) v2, at the owner's word). The successor is the member. The
+  ([ADR-178](record/decisions.d/ADR-178.md) v2, at the owner's word). The successor is the member. The
   superseded entry stays a member only where the passage draws on what the
   successor does not hold. Nine Superseded claims leave their works, each
   with a dated note, because each successor holds what the passage drew on

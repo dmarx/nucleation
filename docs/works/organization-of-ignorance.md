@@ -16,9 +16,9 @@ None yet. A work's summary is an EXEC that carries `works: [organization-of-igno
 
 ## Members
 
-| scheme | in force | Proposed | retired | other | total |
-|---|---|---|---|---|---|
-| CLAIM | 2 | 0 | 0 | 0 | 2 |
+| scheme | in force | Proposed | other | total |
+|---|---|---|---|---|
+| CLAIM | 2 | 1 | 0 | 3 |
 
 ## Open questions
 
@@ -55,7 +55,7 @@ through it.
 Signals for reading, not verdicts. Relations are counted both ways; links
 to the readings count as inside.
 
-- None.
+- [CLAIM-1927](../../record/claims.d/CLAIM-1927.md): 0 relation(s) inside, 16 outside; also on dependence-and-domination, self-correction: Commercial, political and technological selection can converge on eroding epistemic capability without coordination
 
 ## All members
 
@@ -68,4 +68,15 @@ lines.
 
 - [CLAIM-1185](../../record/claims.d/CLAIM-1185.md), Active (demonstrated, counter), 2 rest on it: A miscalibrated protected beacon bounds correction [complements [CLAIM-1183](../../record/claims.d/CLAIM-1183.md)]
 - [CLAIM-1183](../../record/claims.d/CLAIM-1183.md), Active (demonstrated, thesis), 1 rest on it: Only unrewritable beacons improve accuracy [complements [CLAIM-1185](../../record/claims.d/CLAIM-1185.md)]
+- [CLAIM-1927](../../record/claims.d/CLAIM-1927.md), Proposed (interpretive, thesis), 0 rest on it: Commercial, political and technological selection can converge on eroding epistemic capability without coordination
+
+## Retired, bearing on members
+
+A work's members leave out retired entries. These are the retired entries
+that still argue about a member, by a relation that tolerates retirement
+(`concludes`, `objects_to`, `undercuts`, `counterexample_to`): a Rejected
+argument for a member, a Superseded objection to one. They are listed
+whether or not they carry the work.
+
+None.
 

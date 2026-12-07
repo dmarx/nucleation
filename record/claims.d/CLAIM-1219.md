@@ -171,7 +171,7 @@ The membership sweep of 2026-12-07 (dmarx/nucleation#994) put this entry back
 in governance-of-becoming. It counted the citation in Article 3's apparatus,
 §1 and §5. That passage names this entry only to say that [CLAIM-1270](CLAIM-1270.md)
 supersedes it and "carries its six probes". It draws nothing from this
-entry, and the successor is a member. Under [ADR-tmpwc5v5](../decisions.d/ADR-tmpwc5v5.md) as revised on
+entry, and the successor is a member. Under [ADR-178](../decisions.d/ADR-178.md) as revised on
 2026-12-07, a citation of a Superseded entry passes to its successor, so
 this entry leaves the work, as at its version 3. The note is the
 assistant's (Claude, in this session).
@@ -182,7 +182,7 @@ At the owner's word of 2026-12-07: "retiring in the status should be
 sufficient without modifying field values like this that might be useful
 for reconstructing provenance". This entry was a member of governance-of-becoming
 before it was superseded, so the work is restored to its `works:` as
-provenance. The work's page leaves it out by status ([ADR-tmpwc5v5](../decisions.d/ADR-tmpwc5v5.md)). Its
+provenance. The work's page leaves it out by status ([ADR-178](../decisions.d/ADR-178.md)). Its
 successor remains the in-force member that the work's citations pass to.
 The note above that took the work out is left as written. The note is the
 assistant's (Claude, in this session).
