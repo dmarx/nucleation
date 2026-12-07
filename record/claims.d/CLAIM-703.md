@@ -125,6 +125,7 @@ line:
 works:
 - capability-restraint-relational-freedom
 - governance-of-becoming
+- atlas
 complements:
 - CLAIM-708
 - CLAIM-404
