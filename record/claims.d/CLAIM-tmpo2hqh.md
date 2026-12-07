@@ -38,10 +38,9 @@ summary: >-
   ecology"; A52 frames the same contrast as selection for correctability
   against selection for incumbent validation. The wording is A's (ChatGPT,
   at A52 and A55 of the exchange "Contemporary Advertising Ecosystem").
-  Filed Proposed under ADR-tmpt3it7: the filer is unsure: the society-wide
+  Filed Proposed under [ADR-tmpt3it7](../decisions.d/ADR-tmpt3it7.md): the filer is unsure: the society-wide
   chain is asserted, not shown.
 ---
-<!-- inactive-ok-file: LEAD-tmpntx08 LEAD-tmpzpq5g LEAD-tmpulhub — Open; the earlier filing's chain -->
 
 # CLAIM-tmpo2hqh: Independent epistemic institutions make correcting the powerful a path to standing that bypasses incumbent validation
 
@@ -56,16 +55,16 @@ mechanism connecting epistemic reproduction to justice and authoritarian suscept
 
 ## Where the record stands
 
-- CLAIM-tmp6kujw: within one organization, transparency follows what disclosure does to standing. This claim lifts it
+- [CLAIM-tmp6kujw](CLAIM-tmp6kujw.md): within one organization, transparency follows what disclosure does to standing. This claim lifts it
   to a society: independent institutions are where disclosure can pay when the organization disclosed against
   would punish it.
 - The earlier filing of this exchange left the chain from lost advertising subsidy to lost investigative
-  capacity to authoritarian susceptibility as leads (LEAD-tmpntx08,
-  LEAD-tmpzpq5g, LEAD-tmpulhub). This claim supplies a mechanism for
+  capacity to authoritarian susceptibility as leads ([LEAD-tmpntx08](../leads.d/LEAD-tmpntx08.md),
+  [LEAD-tmpzpq5g](../leads.d/LEAD-tmpzpq5g.md), [LEAD-tmpulhub](../leads.d/LEAD-tmpulhub.md)). This claim supplies a mechanism for
   the chain's last link; the empirical links stay leads.
 
 ## Gap
 
 A55 says these institutions are "imperfect realizations"; each also has incumbents (editors, senior scientists,
 maintainers) whose validation can gate advancement. The claim holds to the extent that their cycles are
-independent of the organizations they correct, which is CLAIM-tmp69icj's answerability applied to them.
+independent of the organizations they correct, which is [CLAIM-tmp69icj](CLAIM-tmp69icj.md)'s answerability applied to them.

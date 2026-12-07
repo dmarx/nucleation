@@ -36,8 +36,8 @@ summary: >-
   evaluator. A52 itself notes it measures discovery and rewards, not the
   long-run dynamics of reputation and authority. Unverified until read. A52
   offers it among its empirical cases for the claim, developed in U34-U39,
-  that the recursive organization of conferral (CLAIM-277, CLAIM-297,
-  SYNTHESIS-050) admits healthy and unhealthy endorsement cycles: in a
+  that the recursive organization of conferral ([CLAIM-277](../claims.d/CLAIM-277.md), [CLAIM-297](../claims.d/CLAIM-297.md),
+  [SYNTHESIS-050](../syntheses.d/SYNTHESIS-050.md)) admits healthy and unhealthy endorsement cycles: in a
   transparency-reinforcing regime making an organization's failures legible
   advances one's standing; in an opacity-reinforcing regime endorsement is
   coerced and transparency disincentivized; the new argument entries on
@@ -67,7 +67,7 @@ evaluation of an artifact becomes positive conferral toward the evaluator.
 A52 itself notes it measures discovery and rewards, not the long-run
 dynamics of reputation and authority. A52 offers it among its empirical
 cases for the claim, developed in U34-U39, that the recursive organization
-of conferral (CLAIM-277, CLAIM-297, SYNTHESIS-050) admits healthy and
+of conferral ([CLAIM-277](../claims.d/CLAIM-277.md), [CLAIM-297](../claims.d/CLAIM-297.md), [SYNTHESIS-050](../syntheses.d/SYNTHESIS-050.md)) admits healthy and
 unhealthy endorsement cycles: in a transparency-reinforcing regime making an
 organization's failures legible advances one's standing; in an
 opacity-reinforcing regime endorsement is coerced and transparency

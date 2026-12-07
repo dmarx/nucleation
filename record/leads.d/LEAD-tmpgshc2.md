@@ -33,16 +33,16 @@ summary: >-
 
 ## What it would do
 
-1. Read the works this filing registered that bear on it (vulnerability reward programs, LIT-tmp1ra1w; the Great Famine and
-   nomenklatura studies, LIT-tmps2r7p and LIT-tmpm8a1f; the elite-purge and viziers papers, LIT-tmp0dqzw and
-   LIT-tmp8y5vt; self-censorship and endogenous popularity, LIT-tmpswsg1 and LIT-tmpurjhv; upward reporting,
-   LIT-tmp3hxcg), each
+1. Read the works this filing registered that bear on it (vulnerability reward programs, [LIT-tmp1ra1w](../literature.d/LIT-tmp1ra1w.md); the Great Famine and
+   nomenklatura studies, [LIT-tmps2r7p](../literature.d/LIT-tmps2r7p.md) and [LIT-tmpm8a1f](../literature.d/LIT-tmpm8a1f.md); the elite-purge and viziers papers, [LIT-tmp0dqzw](../literature.d/LIT-tmp0dqzw.md) and
+   [LIT-tmp8y5vt](../literature.d/LIT-tmp8y5vt.md); self-censorship and endogenous popularity, [LIT-tmpswsg1](../literature.d/LIT-tmpswsg1.md) and [LIT-tmpurjhv](../literature.d/LIT-tmpurjhv.md); upward reporting,
+   [LIT-tmp3hxcg](../literature.d/LIT-tmp3hxcg.md)), each
    for whether it measures what exposing a failure did to the exposer's later standing.
-2. From what they measure, specify one comparison that would test CLAIM-tmp6kujw: the measure (A52's career
+2. From what they measure, specify one comparison that would test [CLAIM-tmp6kujw](../claims.d/CLAIM-tmp6kujw.md): the measure (A52's career
    consequences of accurate negative evaluation), the two regimes, and what would count against.
 
 ## Why
 
-CLAIM-tmp3zk35 and CLAIM-tmp6kujw rest on exemplars. A55: "These comparisons would need independently specified
+[CLAIM-tmp3zk35](../claims.d/CLAIM-tmp3zk35.md) and [CLAIM-tmp6kujw](../claims.d/CLAIM-tmp6kujw.md) rest on exemplars. A55: "These comparisons would need independently specified
 normative standards. No amount of observed transparency, cooperation or reciprocity would establish justice by
 itself." This lead tests the mechanism, not the justice.

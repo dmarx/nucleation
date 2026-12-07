@@ -34,14 +34,14 @@ summary: >-
   does not solve alignment, and that an organization needs pathways by which
   transparent evidence changes the allocation of authority. Unverified until
   read. A52 offers it among its empirical cases for the claim, developed in
-  U34-U39, that the recursive organization of conferral (CLAIM-277,
-  CLAIM-297, SYNTHESIS-050) admits healthy and unhealthy endorsement cycles:
+  U34-U39, that the recursive organization of conferral ([CLAIM-277](../claims.d/CLAIM-277.md),
+  [CLAIM-297](../claims.d/CLAIM-297.md), [SYNTHESIS-050](../syntheses.d/SYNTHESIS-050.md)) admits healthy and unhealthy endorsement cycles:
   in a transparency-reinforcing regime making an organization's failures
   legible advances one's standing; in an opacity-reinforcing regime
   endorsement is coerced and transparency disincentivized; the new argument
   entries on endorsement cycles are being filed beside this registration. It
   is A's example of information available without corrective efficacy, and
-  bears on CLAIM-1244, regulatory surplus captured asymmetrically.
+  bears on [CLAIM-1244](../claims.d/CLAIM-1244.md), regulatory surplus captured asymmetrically.
 ---
 
 <!-- inactive-ok-file: SYNTHESIS-050 CLAIM-1244 — Proposed or Deferred; entries this registration bears on -->
@@ -63,11 +63,11 @@ available yet acquire no governing significance; A52 concludes that
 transparency alone does not solve alignment, and that an organization needs
 pathways by which transparent evidence changes the allocation of authority.
 A52 offers it among its empirical cases for the claim, developed in U34-U39,
-that the recursive organization of conferral (CLAIM-277, CLAIM-297,
-SYNTHESIS-050) admits healthy and unhealthy endorsement cycles: in a
+that the recursive organization of conferral ([CLAIM-277](../claims.d/CLAIM-277.md), [CLAIM-297](../claims.d/CLAIM-297.md),
+[SYNTHESIS-050](../syntheses.d/SYNTHESIS-050.md)) admits healthy and unhealthy endorsement cycles: in a
 transparency-reinforcing regime making an organization's failures legible
 advances one's standing; in an opacity-reinforcing regime endorsement is
 coerced and transparency disincentivized; the new argument entries on
 endorsement cycles are being filed beside this registration. It is A's
 example of information available without corrective efficacy, and bears on
-CLAIM-1244, regulatory surplus captured asymmetrically.
+[CLAIM-1244](../claims.d/CLAIM-1244.md), regulatory surplus captured asymmetrically.

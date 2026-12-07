@@ -44,11 +44,11 @@ summary: >-
   (ChatGPT, turns added 2026-12-07). A49 ends: "Healthy endorsement cycles
   allow authority to become durable without becoming sovereign over the
   conditions of its own renewal." A55 §2: "the distinction cannot be
-  inferred from network topology alone". It takes the question SYNTHESIS-050
+  inferred from network topology alone". It takes the question [SYNTHESIS-050](../syntheses.d/SYNTHESIS-050.md)
   leaves open, what standard tells capture from merited trust, and answers
   with answerability rather than with a property of the grant graph. The
   wording is A's (ChatGPT, at A49 and A55 of the exchange "Contemporary
-  Advertising Ecosystem"). Filed Active under ADR-tmpt3it7: the filer holds
+  Advertising Ecosystem"). Filed Active under [ADR-tmpt3it7](../decisions.d/ADR-tmpt3it7.md): the filer holds
   it; the owner may demote it.
 ---
 <!-- inactive-ok-file: SYNTHESIS-050 CLAIM-tmpww4yk CLAIM-tmpkhxbu — Proposed; the model and the delegation claims -->
@@ -72,22 +72,22 @@ permeability and correctability. They are listed, with a question each, not desi
 
 ## Where the record stands
 
-- SYNTHESIS-050 (Proposed) ends: "the standard that would tell capture from merited
+- [SYNTHESIS-050](../syntheses.d/SYNTHESIS-050.md) (Proposed) ends: "the standard that would tell capture from merited
   trust is not supplied". This claim proposes answerability as that standard for the cycle's health. It does
-  not supply a standard of justice; CLAIM-tmp4sfuf says why health falls short of it.
-- CLAIM-297 (Active) and CLAIM-330 (Active): the loop that amplifies early advantage, and the
+  not supply a standard of justice; [CLAIM-tmp4sfuf](CLAIM-tmp4sfuf.md) says why health falls short of it.
+- [CLAIM-297](CLAIM-297.md) (Active) and [CLAIM-330](CLAIM-330.md) (Active): the loop that amplifies early advantage, and the
   threshold at which it does.
-- CLAIM-502 (Active) and CLAIM-282 (Active): leave-one-out accounting keeps an operator's
+- [CLAIM-502](CLAIM-502.md) (Active) and [CLAIM-282](CLAIM-282.md) (Active): leave-one-out accounting keeps an operator's
   authority independent of its own grants, and self-grant bans alone do not. These are design-level ways of
   keeping authority off the conditions of its own renewal, which A49 cites.
-- CLAIM-tmpww4yk (Proposed): evaluative influence gained by delegation should not convert into
+- [CLAIM-tmpww4yk](CLAIM-tmpww4yk.md) (Proposed): evaluative influence gained by delegation should not convert into
   control of the protocol, the entry of rival evaluators or the adjudication of complaints against oneself.
-  CLAIM-tmpkhxbu (Proposed): an institution supplying a governance capability should keep its own
+  [CLAIM-tmpkhxbu](CLAIM-tmpkhxbu.md) (Proposed): an institution supplying a governance capability should keep its own
   governance contestable.
 
 ## Gap filled
 
-"Answerable" is not specified in A49 or A55. The record's own operationalization is CLAIM-tmpww4yk's
+"Answerable" is not specified in A49 or A55. The record's own operationalization is [CLAIM-tmpww4yk](CLAIM-tmpww4yk.md)'s
 three powers: authority stays answerable while it does not control the rules by which it is scored, the entry
 of rival evaluators, or the adjudication of challenges against it. A55 §8 names the same three ("the curators
 must not acquire authority over the conditions of their own evaluation, the admission of competitors or the

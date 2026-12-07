@@ -39,14 +39,14 @@ summary: >-
   back, so coherence rises as fidelity falls. A52 marks its diagram as a
   reconstruction, not a causal account of the famine. Unverified until read.
   A52 offers it among its empirical cases for the claim, developed in
-  U34-U39, that the recursive organization of conferral (CLAIM-277,
-  CLAIM-297, SYNTHESIS-050) admits healthy and unhealthy endorsement cycles:
+  U34-U39, that the recursive organization of conferral ([CLAIM-277](../claims.d/CLAIM-277.md),
+  [CLAIM-297](../claims.d/CLAIM-297.md), [SYNTHESIS-050](../syntheses.d/SYNTHESIS-050.md)) admits healthy and unhealthy endorsement cycles:
   in a transparency-reinforcing regime making an organization's failures
   legible advances one's standing; in an opacity-reinforcing regime
   endorsement is coerced and transparency disincentivized; the new argument
   entries on endorsement cycles are being filed beside this registration. It
   is A's example of hierarchical information distortion in the unhealthy
-  cycle, and bears on CLAIM-297's amplifying authority feedback.
+  cycle, and bears on [CLAIM-297](../claims.d/CLAIM-297.md)'s amplifying authority feedback.
 ---
 
 <!-- inactive-ok-file: SYNTHESIS-050 — Proposed or Deferred; entries this registration bears on -->
@@ -71,11 +71,11 @@ officials whose reports validate it, and they confer epistemic legitimacy
 back, so coherence rises as fidelity falls. A52 marks its diagram as a
 reconstruction, not a causal account of the famine. A52 offers it among its
 empirical cases for the claim, developed in U34-U39, that the recursive
-organization of conferral (CLAIM-277, CLAIM-297, SYNTHESIS-050) admits
+organization of conferral ([CLAIM-277](../claims.d/CLAIM-277.md), [CLAIM-297](../claims.d/CLAIM-297.md), [SYNTHESIS-050](../syntheses.d/SYNTHESIS-050.md)) admits
 healthy and unhealthy endorsement cycles: in a transparency-reinforcing
 regime making an organization's failures legible advances one's standing; in
 an opacity-reinforcing regime endorsement is coerced and transparency
 disincentivized; the new argument entries on endorsement cycles are being
 filed beside this registration. It is A's example of hierarchical
-information distortion in the unhealthy cycle, and bears on CLAIM-297's
+information distortion in the unhealthy cycle, and bears on [CLAIM-297](../claims.d/CLAIM-297.md)'s
 amplifying authority feedback.

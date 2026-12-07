@@ -162,6 +162,6 @@ route: valid, not held as a claim).
 
 A54 distinguishes moral, relational normative and operational standing and a gap between standing and authority,
 and A55 §4 states the converse of this claim: "the legitimacy of authority can depend upon recognizing standing,
-but standing does not generally depend upon recognition by authority." It is filed as CLAIM-tmpxe8j8, which rests on
+but standing does not generally depend upon recognition by authority." It is filed as [CLAIM-tmpxe8j8](CLAIM-tmpxe8j8.md), which rests on
 this claim: operational standing settles nothing about normative standing, and normative standing is not removed
 by operational standing's mechanisms. The note is the assistant's (Claude, in this session).

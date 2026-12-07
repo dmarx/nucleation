@@ -43,7 +43,7 @@ summary: >-
   governance of legibility" rather than the amount of visibility. A55 calls
   it "endogenous legibility". The wording is A's (ChatGPT, at A50 and A55 of
   the exchange "Contemporary Advertising Ecosystem"). Filed Active under
-  ADR-tmpt3it7: the filer holds it; the owner may demote it.
+  [ADR-tmpt3it7](../decisions.d/ADR-tmpt3it7.md): the filer holds it; the owner may demote it.
 ---
 <!-- inactive-ok-file: CLAIM-1634 CLAIM-1558 CLAIM-1568 SYNTHESIS-050 — Proposed; the neighbouring claims and the model -->
 
@@ -65,12 +65,12 @@ as a white-hat programme rewards disclosure of a software vulnerability; a desig
 
 ## Where the record stands
 
-- CLAIM-tmp3zk35: the owner's contrast this develops.
-- CLAIM-1634 (Proposed): displaced corrective burdens lower the reporting rate, so reports improve while
+- [CLAIM-tmp3zk35](CLAIM-tmp3zk35.md): the owner's contrast this develops.
+- [CLAIM-1634](CLAIM-1634.md) (Proposed): displaced corrective burdens lower the reporting rate, so reports improve while
   correction fails. That claim is the cost side; this one the standing side. Both predict that an organization
   judging itself by reports will mistake opacity for health.
-- CLAIM-1558 (Proposed): the four burdens of correcting a harm can all fall on one member.
-- CLAIM-1568 (Proposed): pathology as the collapse of differentiated selection criteria into
+- [CLAIM-1558](CLAIM-1558.md) (Proposed): the four burdens of correcting a harm can all fall on one member.
+- [CLAIM-1568](CLAIM-1568.md) (Proposed): pathology as the collapse of differentiated selection criteria into
   compatibility with the prevailing authority. A55's "loyalty" column is that collapse seen from the member's
   career.
 
@@ -78,8 +78,8 @@ as a white-hat programme rewards disclosure of a software vulnerability; a desig
 
 A50 and A55 say disclosure is "viable" without saying what makes it so. In the record's model the condition is
 who scores the discloser. If the discloser's later standing is scored by the authority the disclosure is
-against, the coupling CLAIM-297 describes runs against disclosure: the authority's interpretation stays
+against, the coupling [CLAIM-297](CLAIM-297.md) describes runs against disclosure: the authority's interpretation stays
 dominant by lowering the scores of those who contest it. Where the discloser is scored independently of that
-authority, as SYNTHESIS-050's remedy keeps an operator's authority independent of its own grants,
+authority, as [SYNTHESIS-050](../syntheses.d/SYNTHESIS-050.md)'s remedy keeps an operator's authority independent of its own grants,
 disclosure can pay. A white-hat programme is that independence made institutional: the reward comes from the
 vendor's own commitment or from peers, not from the team whose code failed. The reading is the filer's.

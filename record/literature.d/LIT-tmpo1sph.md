@@ -38,17 +38,17 @@ summary: >-
   failures legible, and protecting the opacity of the reporter's identity
   can increase the transparency of the organization's operation. A52 adds
   that the count shows participation, not how much safety improved, and sets
-  it against the Columbia investigation (LIT-734, CASE-138). Unverified
+  it against the Columbia investigation ([LIT-734](LIT-734.md), [CASE-138](../cases.d/CASE-138.md)). Unverified
   until read. A52 offers it among its empirical cases for the claim,
   developed in U34-U39, that the recursive organization of conferral
-  (CLAIM-277, CLAIM-297, SYNTHESIS-050) admits healthy and unhealthy
+  ([CLAIM-277](../claims.d/CLAIM-277.md), [CLAIM-297](../claims.d/CLAIM-297.md), [SYNTHESIS-050](../syntheses.d/SYNTHESIS-050.md)) admits healthy and unhealthy
   endorsement cycles: in a transparency-reinforcing regime making an
   organization's failures legible advances one's standing; in an
   opacity-reinforcing regime endorsement is coerced and transparency
   disincentivized; the new argument entries on endorsement cycles are being
   filed beside this registration. It is A's example of protected disclosure
   in the healthy cycle, the program the record already holds a case beside
-  in CASE-127 (United 173 and Crew Resource Management).
+  in [CASE-127](../cases.d/CASE-127.md) (United 173 and Crew Resource Management).
 ---
 
 <!-- inactive-ok-file: SYNTHESIS-050 — Proposed or Deferred; entries this registration bears on -->
@@ -71,13 +71,13 @@ more than two million reports; so it changes the consequences of making
 failures legible, and protecting the opacity of the reporter's identity can
 increase the transparency of the organization's operation. A52 adds that the
 count shows participation, not how much safety improved, and sets it against
-the Columbia investigation (LIT-734, CASE-138). A52 offers it among its
+the Columbia investigation ([LIT-734](LIT-734.md), [CASE-138](../cases.d/CASE-138.md)). A52 offers it among its
 empirical cases for the claim, developed in U34-U39, that the recursive
-organization of conferral (CLAIM-277, CLAIM-297, SYNTHESIS-050) admits
+organization of conferral ([CLAIM-277](../claims.d/CLAIM-277.md), [CLAIM-297](../claims.d/CLAIM-297.md), [SYNTHESIS-050](../syntheses.d/SYNTHESIS-050.md)) admits
 healthy and unhealthy endorsement cycles: in a transparency-reinforcing
 regime making an organization's failures legible advances one's standing; in
 an opacity-reinforcing regime endorsement is coerced and transparency
 disincentivized; the new argument entries on endorsement cycles are being
 filed beside this registration. It is A's example of protected disclosure in
 the healthy cycle, the program the record already holds a case beside in
-CASE-127 (United 173 and Crew Resource Management).
+[CASE-127](../cases.d/CASE-127.md) (United 173 and Crew Resource Management).

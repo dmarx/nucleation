@@ -43,7 +43,7 @@ summary: >-
   for development become conditional upon protecting the arrangements that
   frustrate justified claims." The wording is A's (ChatGPT, at A54, A55 and
   A56 of the exchange "Contemporary Advertising Ecosystem"). Filed Proposed
-  under ADR-tmpt3it7: the filer is unsure: "deepest" is a ranking with no
+  under [ADR-tmpt3it7](../decisions.d/ADR-tmpt3it7.md): the filer is unsure: "deepest" is a ranking with no
   measure.
 ---
 <!-- inactive-ok-file: CLAIM-1558 — Proposed; the corrective burdens -->
@@ -66,11 +66,11 @@ to collective correction. Unhealthy cycles invert that relationship".
 
 ## Where the record stands
 
-- CLAIM-tmp6kujw: disclosure follows its consequences for the discloser's standing. This claim says what it is for
+- [CLAIM-tmp6kujw](CLAIM-tmp6kujw.md): disclosure follows its consequences for the discloser's standing. This claim says what it is for
   those consequences to be wrong.
-- CLAIM-tmp4sfuf: health is not justice. This claim joins them: the pathology is the cycle that makes development depend
+- [CLAIM-tmp4sfuf](CLAIM-tmp4sfuf.md): health is not justice. This claim joins them: the pathology is the cycle that makes development depend
   on protecting injustice, whichever of the four regimes it is in.
-- CLAIM-1558 (Proposed): a whole can make its most conscientious members bear the burdens of correcting it.
+- [CLAIM-1558](CLAIM-1558.md) (Proposed): a whole can make its most conscientious members bear the burdens of correcting it.
   That is the pathology's cost to those who refuse its terms.
 
 ## Gap

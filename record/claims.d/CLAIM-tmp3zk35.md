@@ -33,7 +33,7 @@ summary: >-
   inner cycle: - coerced endorsement - transparency disincentivized". Filed
   in the owner's voice. The statement spells out the mechanism the contrast
   implies (what exposing a failure does to the exposer's standing), which
-  A50 develops and CLAIM-tmp6kujw holds. Filed Active under ADR-tmpt3it7:
+  A50 develops and [CLAIM-tmp6kujw](CLAIM-tmp6kujw.md) holds. Filed Active under [ADR-tmpt3it7](../decisions.d/ADR-tmpt3it7.md):
   the filer holds it; the owner may demote it.
 ---
 <!-- inactive-ok-file: CLAIM-1634 — Proposed; the reporter's-cost mechanism -->
@@ -48,15 +48,15 @@ authoritarian inner cycle: - coerced endorsement - transparency disincentivized"
 The two exemplars differ on two axes at once, whether endorsement is free or coerced and whether transparency is
 rewarded or punished, and the owner's pairing says the axes are linked. The statement reads the link as running
 through the discloser's standing. A50 takes it up: "What happens to the standing of someone who makes a
-consequential failure of the organization legible?" (CLAIM-tmp6kujw holds A's development.)
+consequential failure of the organization legible?" ([CLAIM-tmp6kujw](CLAIM-tmp6kujw.md) holds A's development.)
 
 ## Where the record stands
 
-- TERM-tmp4fu2g (Proposed): the term "endorsement cycle", filed with this claim.
-- CLAIM-1634 (Proposed): an arrangement that puts the work of correction on those it fails
+- [TERM-tmp4fu2g](../terms.d/TERM-tmp4fu2g.md) (Proposed): the term "endorsement cycle", filed with this claim.
+- [CLAIM-1634](CLAIM-1634.md) (Proposed): an arrangement that puts the work of correction on those it fails
   depletes their reporting, so its reports improve as it fails. This is the opacity side's mechanism from the
   reporter's cost; the owner's claim adds the reporter's standing.
-- CLAIM-406 (Active): pre-emptive testimonial injustice as a trust loop, where the credibility a
+- [CLAIM-406](CLAIM-406.md) (Active): pre-emptive testimonial injustice as a trust loop, where the credibility a
   speaker is denied keeps them from earning it.
 - A52's empirical cases (vulnerability reward programs, the XZ Utils discovery, the Great Famine, elite purges,
   self-censorship of regime support) are registered, unread, in the same filing; the evidence they would give is
@@ -65,4 +65,4 @@ consequential failure of the organization legible?" (CLAIM-tmp6kujw holds A's de
 ## Gaps
 
 The contrast is drawn from two exemplars. Whether the link holds across the space between them (an earned cycle
-that still punishes disclosure, a coerced one that rewards it) is open; LEAD-tmpgshc2 plans the comparison.
+that still punishes disclosure, a coerced one that rewards it) is open; [LEAD-tmpgshc2](../leads.d/LEAD-tmpgshc2.md) plans the comparison.

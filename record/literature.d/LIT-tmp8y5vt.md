@@ -33,14 +33,14 @@ summary: >-
   may build an independent constituency, so the ruler may select for loyalty
   over competence. Unverified until read. A52 offers it among its empirical
   cases for the claim, developed in U34-U39, that the recursive organization
-  of conferral (CLAIM-277, CLAIM-297, SYNTHESIS-050) admits healthy and
+  of conferral ([CLAIM-277](../claims.d/CLAIM-277.md), [CLAIM-297](../claims.d/CLAIM-297.md), [SYNTHESIS-050](../syntheses.d/SYNTHESIS-050.md)) admits healthy and
   unhealthy endorsement cycles: in a transparency-reinforcing regime making
   an organization's failures legible advances one's standing; in an
   opacity-reinforcing regime endorsement is coerced and transparency
   disincentivized; the new argument entries on endorsement cycles are being
   filed beside this registration. It is A's formal example of the
   loyalty-competence trade-off in the unhealthy cycle, and bears on
-  CLAIM-297 and SYNTHESIS-050.
+  [CLAIM-297](../claims.d/CLAIM-297.md) and [SYNTHESIS-050](../syntheses.d/SYNTHESIS-050.md).
 ---
 
 <!-- inactive-ok-file: SYNTHESIS-050 — Proposed or Deferred; entries this registration bears on -->
@@ -61,11 +61,11 @@ competent subordinate has alternatives, can recognize the incumbent's
 failures and may build an independent constituency, so the ruler may select
 for loyalty over competence. A52 offers it among its empirical cases for the
 claim, developed in U34-U39, that the recursive organization of conferral
-(CLAIM-277, CLAIM-297, SYNTHESIS-050) admits healthy and unhealthy
+([CLAIM-277](../claims.d/CLAIM-277.md), [CLAIM-297](../claims.d/CLAIM-297.md), [SYNTHESIS-050](../syntheses.d/SYNTHESIS-050.md)) admits healthy and unhealthy
 endorsement cycles: in a transparency-reinforcing regime making an
 organization's failures legible advances one's standing; in an
 opacity-reinforcing regime endorsement is coerced and transparency
 disincentivized; the new argument entries on endorsement cycles are being
 filed beside this registration. It is A's formal example of the
-loyalty-competence trade-off in the unhealthy cycle, and bears on CLAIM-297
-and SYNTHESIS-050.
+loyalty-competence trade-off in the unhealthy cycle, and bears on [CLAIM-297](../claims.d/CLAIM-297.md)
+and [SYNTHESIS-050](../syntheses.d/SYNTHESIS-050.md).

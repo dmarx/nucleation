@@ -166,7 +166,7 @@ change of status, statement or relations.
 
 A55 §4 cites this claim among its anchors, and A56's distillation ends where it does: "Conferral is a mechanism of
 individuation; justice is a constraint on individuation; alignment is the maintenance of justice through
-individuation." The new content, conferral as the mechanism, is filed as CLAIM-tmp0awtw, which rests on this claim;
-A54's 2×2 of conferral regime against adequacy (CLAIM-tmp4sfuf) draws this claim's distinction for endorsement cycles,
+individuation." The new content, conferral as the mechanism, is filed as [CLAIM-tmp0awtw](CLAIM-tmp0awtw.md), which rests on this claim;
+A54's 2×2 of conferral regime against adequacy ([CLAIM-tmp4sfuf](CLAIM-tmp4sfuf.md)) draws this claim's distinction for endorsement cycles,
 and its "fragile justice" is this claim's last clause. A55 offers itself as the spine of
-political-economy-of-alignment, so under ADR-tmpwc5v5 the citation makes this claim a member of that work. The note is the assistant's (Claude, in this session).
+political-economy-of-alignment, so under [ADR-tmpwc5v5](../decisions.d/ADR-tmpwc5v5.md) the citation makes this claim a member of that work. The note is the assistant's (Claude, in this session).

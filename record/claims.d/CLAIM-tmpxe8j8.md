@@ -37,10 +37,10 @@ summary: >-
   turns added 2026-12-07): "the legitimacy of authority can depend upon
   recognizing standing, but standing does not generally depend upon
   recognition by authority." A55 names it "normative independence of
-  standing" among its six propositions, and anchors it in CLAIM-738,
-  CLAIM-1252 and CLAIM-1604. The wording is A's (ChatGPT, at A55 of the
+  standing" among its six propositions, and anchors it in [CLAIM-738](CLAIM-738.md),
+  [CLAIM-1252](CLAIM-1252.md) and [CLAIM-1604](CLAIM-1604.md). The wording is A's (ChatGPT, at A55 of the
   exchange "Contemporary Advertising Ecosystem"); adopting it is the owner's
-  call. Filed Proposed under ADR-tmpt3it7: a premise, CLAIM-1631, is
+  call. Filed Proposed under [ADR-tmpt3it7](../decisions.d/ADR-tmpt3it7.md): a premise, [CLAIM-1631](CLAIM-1631.md), is
   Proposed.
 ---
 <!-- inactive-ok-file: CLAIM-1631 CLAIM-1252 CLAIM-1604 TERM-210 — Proposed; the standing claims and term -->
@@ -53,19 +53,19 @@ A55 §4: "The foundational insight is that standing cannot be reduced to success
 whether influence is organized in ways that adequately recognize justified claims, including those of parties
 unable to confer substantial influence themselves. This establishes a normative asymmetry: **the legitimacy of
 authority can depend upon recognizing standing, but standing does not generally depend upon recognition by
-authority.**" A55 cites CLAIM-738, CLAIM-1252 and CLAIM-1604 as its anchors.
+authority.**" A55 cites [CLAIM-738](CLAIM-738.md), [CLAIM-1252](CLAIM-1252.md) and [CLAIM-1604](CLAIM-1604.md) as its anchors.
 
 A54 draws the same line as three kinds of standing (moral, relational normative and operational) and a gap
 between standing and authority.
 
 ## Where the record stands
 
-- CLAIM-1631 (Proposed): operational standing can be acquired by repetition alone and settles nothing about
+- [CLAIM-1631](CLAIM-1631.md) (Proposed): operational standing can be acquired by repetition alone and settles nothing about
   normative standing. This claim is the converse direction: normative standing is not acquired by, and cannot
   be removed through, operational standing's mechanisms.
-- CLAIM-738 (Active): rights, demands and commitments are distinct.
-- CLAIM-1252 (Proposed): standing constrains what an agent may optimize.
-- TERM-210 (Proposed): relational normative standing.
+- [CLAIM-738](CLAIM-738.md) (Active): rights, demands and commitments are distinct.
+- [CLAIM-1252](CLAIM-1252.md) (Proposed): standing constrains what an agent may optimize.
+- [TERM-210](../terms.d/TERM-210.md) (Proposed): relational normative standing.
 
 ## Gap
 

@@ -35,14 +35,14 @@ summary: >-
   holder's individually rational strategy can undermine the organization's
   epistemic and productive capabilities. Unverified until read. A52 offers
   it among its empirical cases for the claim, developed in U34-U39, that the
-  recursive organization of conferral (CLAIM-277, CLAIM-297, SYNTHESIS-050)
+  recursive organization of conferral ([CLAIM-277](../claims.d/CLAIM-277.md), [CLAIM-297](../claims.d/CLAIM-297.md), [SYNTHESIS-050](../syntheses.d/SYNTHESIS-050.md))
   admits healthy and unhealthy endorsement cycles: in a
   transparency-reinforcing regime making an organization's failures legible
   advances one's standing; in an opacity-reinforcing regime endorsement is
   coerced and transparency disincentivized; the new argument entries on
   endorsement cycles are being filed beside this registration. It is A's
   example of the loyalty-competence trade-off in the unhealthy cycle, and
-  bears on CLAIM-297 and on SYNTHESIS-050's question of when grant scoring
+  bears on [CLAIM-297](../claims.d/CLAIM-297.md) and on [SYNTHESIS-050](../syntheses.d/SYNTHESIS-050.md)'s question of when grant scoring
   entrenches authority.
 ---
 
@@ -66,11 +66,11 @@ authority holder, selecting for dependence and personal loyalty, so the
 holder's individually rational strategy can undermine the organization's
 epistemic and productive capabilities. A52 offers it among its empirical
 cases for the claim, developed in U34-U39, that the recursive organization
-of conferral (CLAIM-277, CLAIM-297, SYNTHESIS-050) admits healthy and
+of conferral ([CLAIM-277](../claims.d/CLAIM-277.md), [CLAIM-297](../claims.d/CLAIM-297.md), [SYNTHESIS-050](../syntheses.d/SYNTHESIS-050.md)) admits healthy and
 unhealthy endorsement cycles: in a transparency-reinforcing regime making an
 organization's failures legible advances one's standing; in an
 opacity-reinforcing regime endorsement is coerced and transparency
 disincentivized; the new argument entries on endorsement cycles are being
 filed beside this registration. It is A's example of the loyalty-competence
-trade-off in the unhealthy cycle, and bears on CLAIM-297 and on
-SYNTHESIS-050's question of when grant scoring entrenches authority.
+trade-off in the unhealthy cycle, and bears on [CLAIM-297](../claims.d/CLAIM-297.md) and on
+[SYNTHESIS-050](../syntheses.d/SYNTHESIS-050.md)'s question of when grant scoring entrenches authority.

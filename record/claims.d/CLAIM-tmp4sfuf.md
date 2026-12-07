@@ -45,7 +45,7 @@ summary: >-
   it." A55 §4: "We cannot simply identify healthy endorsement with justice."
   Its 2×2 is A54's. The wording is A's (ChatGPT, at A54 and A55 of the
   exchange "Contemporary Advertising Ecosystem"); adopting it is the owner's
-  call. Filed Proposed under ADR-tmpt3it7: a premise, CLAIM-1604, is
+  call. Filed Proposed under [ADR-tmpt3it7](../decisions.d/ADR-tmpt3it7.md): a premise, [CLAIM-1604](CLAIM-1604.md), is
   Proposed.
 ---
 <!-- inactive-ok-file: CLAIM-1604 — Proposed; the distinct achievements -->
@@ -70,11 +70,11 @@ A54's table crosses the conferral regime with the adequacy of the relationships 
 
 ## Where the record stands
 
-- CLAIM-1604 (Proposed): intelligence, effective cooperation, justice and alignment are distinct
+- [CLAIM-1604](CLAIM-1604.md) (Proposed): intelligence, effective cooperation, justice and alignment are distinct
   achievements, and an arrangement just at present can develop into one that is not. The 2×2 is that
   claim's distinction drawn for endorsement cycles; "fragile justice" is its last clause.
-- CLAIM-tmp69icj: the health this claim says falls short of justice.
-- QUESTION-tmppm1d1 (Open): when does shared evaluation become coordinated exclusion?
+- [CLAIM-tmp69icj](CLAIM-tmp69icj.md): the health this claim says falls short of justice.
+- [QUESTION-tmppm1d1](../questions.d/QUESTION-tmppm1d1.md) (Open): when does shared evaluation become coordinated exclusion?
   The cartel is the case where it does without the cycle's health suffering.
-- QUESTION-563 (Open): whether the record's accounts of justice and of standing anchor
+- [QUESTION-563](../questions.d/QUESTION-563.md) (Open): whether the record's accounts of justice and of standing anchor
   what provision under diverse demands has to do with alignment. A54 is offered as such an anchoring.

@@ -39,14 +39,14 @@ summary: >-
   endorsement, so sincerity does not establish the autonomy or warrant of an
   endorsement cycle. Unverified until read. A52 offers it among its
   empirical cases for the claim, developed in U34-U39, that the recursive
-  organization of conferral (CLAIM-277, CLAIM-297, SYNTHESIS-050) admits
+  organization of conferral ([CLAIM-277](../claims.d/CLAIM-277.md), [CLAIM-297](../claims.d/CLAIM-297.md), [SYNTHESIS-050](../syntheses.d/SYNTHESIS-050.md)) admits
   healthy and unhealthy endorsement cycles: in a transparency-reinforcing
   regime making an organization's failures legible advances one's standing;
   in an opacity-reinforcing regime endorsement is coerced and transparency
   disincentivized; the new argument entries on endorsement cycles are being
   filed beside this registration. It is A's example of coerced display
   feeding sincere endorsement, the unhealthy cycle's most self-sustaining
-  form, and bears on CLAIM-297 and CLAIM-406, a trust loop that pre-empts
+  form, and bears on [CLAIM-297](../claims.d/CLAIM-297.md) and [CLAIM-406](../claims.d/CLAIM-406.md), a trust loop that pre-empts
   testimony.
 ---
 
@@ -70,12 +70,12 @@ sincere support), from which it concludes that distorted evidence of
 endorsement can help produce genuine endorsement, so sincerity does not
 establish the autonomy or warrant of an endorsement cycle. A52 offers it
 among its empirical cases for the claim, developed in U34-U39, that the
-recursive organization of conferral (CLAIM-277, CLAIM-297, SYNTHESIS-050)
+recursive organization of conferral ([CLAIM-277](../claims.d/CLAIM-277.md), [CLAIM-297](../claims.d/CLAIM-297.md), [SYNTHESIS-050](../syntheses.d/SYNTHESIS-050.md))
 admits healthy and unhealthy endorsement cycles: in a
 transparency-reinforcing regime making an organization's failures legible
 advances one's standing; in an opacity-reinforcing regime endorsement is
 coerced and transparency disincentivized; the new argument entries on
 endorsement cycles are being filed beside this registration. It is A's
 example of coerced display feeding sincere endorsement, the unhealthy
-cycle's most self-sustaining form, and bears on CLAIM-297 and CLAIM-406, a
+cycle's most self-sustaining form, and bears on [CLAIM-297](../claims.d/CLAIM-297.md) and [CLAIM-406](../claims.d/CLAIM-406.md), a
 trust loop that pre-empts testimony.

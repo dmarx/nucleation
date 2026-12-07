@@ -108,5 +108,5 @@ A54 §7, "Justice includes the distribution of corrective labor", is this claim 
 "Open-source maintainers, security researchers, journalists and whistleblowers can perform enormous amounts of
 regulatory labor that benefits others without receiving proportionate resources. A community might possess strong
 epistemic norms and nevertheless organize the burdens of maintaining those norms unjustly." A54 joins it to
-CLAIM-1244 (regulatory surplus can be captured asymmetrically). It is held here, so the filing gave it no entry of
-its own; CLAIM-tmpxttfc cites this claim as the cost the pathology puts on those who refuse its terms. The note is the assistant's (Claude, in this session).
+[CLAIM-1244](CLAIM-1244.md) (regulatory surplus can be captured asymmetrically). It is held here, so the filing gave it no entry of
+its own; [CLAIM-tmpxttfc](CLAIM-tmpxttfc.md) cites this claim as the cost the pathology puts on those who refuse its terms. The note is the assistant's (Claude, in this session).

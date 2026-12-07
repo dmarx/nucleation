@@ -39,14 +39,14 @@ summary: >-
   exploitable when independent assurance is expensive, while independently
   exercisable investigation gave a route to correction. Unverified until
   read. A52 offers it among its empirical cases for the claim, developed in
-  U34-U39, that the recursive organization of conferral (CLAIM-277,
-  CLAIM-297, SYNTHESIS-050) admits healthy and unhealthy endorsement cycles:
+  U34-U39, that the recursive organization of conferral ([CLAIM-277](../claims.d/CLAIM-277.md),
+  [CLAIM-297](../claims.d/CLAIM-297.md), [SYNTHESIS-050](../syntheses.d/SYNTHESIS-050.md)) admits healthy and unhealthy endorsement cycles:
   in a transparency-reinforcing regime making an organization's failures
   legible advances one's standing; in an opacity-reinforcing regime
   endorsement is coerced and transparency disincentivized; the new argument
   entries on endorsement cycles are being filed beside this registration. It
   is A's example of a corrective contribution rewarded set against an
-  appropriative one, and it bears on CLAIM-277's earned grants, which the
+  appropriative one, and it bears on [CLAIM-277](../claims.d/CLAIM-277.md)'s earned grants, which the
   campaign counterfeited.
 ---
 
@@ -73,12 +73,12 @@ intrinsically a healthy endorsement regime, its relationship-based conferral
 being exploitable when independent assurance is expensive, while
 independently exercisable investigation gave a route to correction. A52
 offers it among its empirical cases for the claim, developed in U34-U39,
-that the recursive organization of conferral (CLAIM-277, CLAIM-297,
-SYNTHESIS-050) admits healthy and unhealthy endorsement cycles: in a
+that the recursive organization of conferral ([CLAIM-277](../claims.d/CLAIM-277.md), [CLAIM-297](../claims.d/CLAIM-297.md),
+[SYNTHESIS-050](../syntheses.d/SYNTHESIS-050.md)) admits healthy and unhealthy endorsement cycles: in a
 transparency-reinforcing regime making an organization's failures legible
 advances one's standing; in an opacity-reinforcing regime endorsement is
 coerced and transparency disincentivized; the new argument entries on
 endorsement cycles are being filed beside this registration. It is A's
 example of a corrective contribution rewarded set against an appropriative
-one, and it bears on CLAIM-277's earned grants, which the campaign
+one, and it bears on [CLAIM-277](../claims.d/CLAIM-277.md)'s earned grants, which the campaign
 counterfeited.

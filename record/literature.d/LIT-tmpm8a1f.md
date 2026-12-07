@@ -32,7 +32,7 @@ summary: >-
   famine, and notes that its specific empirical findings have been
   challenged in later research. Unverified until read. A52 offers it among
   its empirical cases for the claim, developed in U34-U39, that the
-  recursive organization of conferral (CLAIM-277, CLAIM-297, SYNTHESIS-050)
+  recursive organization of conferral ([CLAIM-277](../claims.d/CLAIM-277.md), [CLAIM-297](../claims.d/CLAIM-297.md), [SYNTHESIS-050](../syntheses.d/SYNTHESIS-050.md))
   admits healthy and unhealthy endorsement cycles: in a
   transparency-reinforcing regime making an organization's failures legible
   advances one's standing; in an opacity-reinforcing regime endorsement is
@@ -60,7 +60,7 @@ relation between officials' career incentives and excessive grain
 procurement in the Great Leap famine, and notes that its specific empirical
 findings have been challenged in later research. A52 offers it among its
 empirical cases for the claim, developed in U34-U39, that the recursive
-organization of conferral (CLAIM-277, CLAIM-297, SYNTHESIS-050) admits
+organization of conferral ([CLAIM-277](../claims.d/CLAIM-277.md), [CLAIM-297](../claims.d/CLAIM-297.md), [SYNTHESIS-050](../syntheses.d/SYNTHESIS-050.md)) admits
 healthy and unhealthy endorsement cycles: in a transparency-reinforcing
 regime making an organization's failures legible advances one's standing; in
 an opacity-reinforcing regime endorsement is coerced and transparency

@@ -39,7 +39,7 @@ summary: >-
   which the objection would have been directed", "alienated conferral at the
   normative level". The wording is A's (ChatGPT, at A50 and A54 of the
   exchange "Contemporary Advertising Ecosystem"); adopting it is the owner's
-  call. Filed Active under ADR-tmpt3it7: the filer holds it; the owner may
+  call. Filed Active under [ADR-tmpt3it7](../decisions.d/ADR-tmpt3it7.md): the filer holds it; the owner may
   demote it.
 ---
 <!-- inactive-ok-file: CLAIM-tmp2ul15 CLAIM-1155 CLAIM-1564 — Proposed; the neighbouring claims -->
@@ -55,20 +55,20 @@ be interpreted by outsiders as independent evidence of legitimacy. The authority
 existing power into apparently independent validation of that power. **Coerced endorsement launders authority
 into apparent legitimacy.**"
 
-A54 relates it to CLAIM-1155: coerced endorsement goes further than silencing an objection; it "can
+A54 relates it to [CLAIM-1155](CLAIM-1155.md): coerced endorsement goes further than silencing an objection; it "can
 transform the activity of the objecting party into a positive contribution to the authority against which the
 objection would have been directed. This is alienated conferral at the normative level."
 
 ## Where the record stands
 
-- CLAIM-tmp2ul15 (Proposed): programmatic allocation alienates the conferral a creator's work generates.
+- [CLAIM-tmp2ul15](CLAIM-tmp2ul15.md) (Proposed): programmatic allocation alienates the conferral a creator's work generates.
   There conferral is cut from the evaluation that produced it; here the report of evaluation is.
-- CLAIM-1155 (Proposed): suppressing standing wrongs beyond the harm.
-- CLAIM-1564 (Proposed): affective governance can transform members' concerns, not only select among
+- [CLAIM-1155](CLAIM-1155.md) (Proposed): suppressing standing wrongs beyond the harm.
+- [CLAIM-1564](CLAIM-1564.md) (Proposed): affective governance can transform members' concerns, not only select among
   them. Coerced endorsement may be the first step of that transformation, a question the record does not settle.
 
 ## Gap
 
 The laundering step needs outsiders who cannot tell coerced from free endorsement. A50 does not say when they
-can. Robinson and Tannenberg's list experiments (LIT-tmpswsg1, registered in this filing, unread) are A52's evidence that
+can. Robinson and Tannenberg's list experiments ([LIT-tmpswsg1](../literature.d/LIT-tmpswsg1.md), registered in this filing, unread) are A52's evidence that
 expressed support overstates sincere support by a measurable margin; whether observers discount for it is open.

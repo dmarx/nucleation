@@ -45,7 +45,7 @@ summary: >-
   individuation." A55 §10 gives it as five levels: conferral, individuation,
   justice, normative governability and alignment. The wording is A's
   (ChatGPT, at A55 and A56 of the exchange "Contemporary Advertising
-  Ecosystem"). Filed Proposed under ADR-tmpt3it7: the filer is unsure:
+  Ecosystem"). Filed Proposed under [ADR-tmpt3it7](../decisions.d/ADR-tmpt3it7.md): the filer is unsure:
   conferral as the mechanism of individuation goes beyond what the record
   shows.
 ---
@@ -64,15 +64,15 @@ challenging the organization itself") and alignment, "analytically distinct but 
 
 ## Audit (read-and-file step 9b)
 
-- The third clause is CLAIM-1604 (Proposed), alignment as the maintenance of just cooperation through
+- The third clause is [CLAIM-1604](CLAIM-1604.md) (Proposed), alignment as the maintenance of just cooperation through
   organizational development, and the second is its "normative adequacy" constraint.
-- The first clause is held for curation by CLAIM-1502 (Proposed, curation may be a mechanism of cultural
-  individuation) and for conferral in general by CLAIM-277 and SYNTHESIS-050, which
+- The first clause is held for curation by [CLAIM-1502](CLAIM-1502.md) (Proposed, curation may be a mechanism of cultural
+  individuation) and for conferral in general by [CLAIM-277](CLAIM-277.md) and [SYNTHESIS-050](../syntheses.d/SYNTHESIS-050.md), which
   treat conferral as the dynamics of authority, not of individuation.
 - What the claim adds is the ordering: conferral is named as the mechanism through which the development
-  CLAIM-1604 speaks of happens, so the dynamics of grants become the place where alignment is gained or lost.
+  [CLAIM-1604](CLAIM-1604.md) speaks of happens, so the dynamics of grants become the place where alignment is gained or lost.
   That is a content of its own, which is why it has a code.
-- TERM-128 (Proposed), normative governability, is A55's fourth level, used as the record defines it.
+- [TERM-128](../terms.d/TERM-128.md) (Proposed), normative governability, is A55's fourth level, used as the record defines it.
 
 ## Gap
 
