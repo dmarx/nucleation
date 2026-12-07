@@ -8,11 +8,11 @@ date: '2026-12-07'
 summary: >-
   A delegated worker writes its report to
   `scratch/workers/<brief>/<run>/<shard>.md`, on a branch of its own with
-  no pull request, as ADR-108's readers keep their notes, and commits and
+  no pull request, as [ADR-108](ADR-108.md)'s readers keep their notes, and commits and
   pushes it as it goes. Its reply gives the path, the branch, the commit
   and counts, not the findings. If the write is refused, the lead saves
   the reply at the same path. A standing instruction for every worker
-  (ADR-tmp8hac8). Every recorded refusal to write a report file was in the
+  ([ADR-tmp8hac8](ADR-tmp8hac8.md)). Every recorded refusal to write a report file was in the
   session's scratchpad; readers' notes in the repository were written
   throughout. Rejected: findings in replies, which the lead had to dig
   out; a shared findings file. The owner, on the retrospective of
@@ -42,7 +42,7 @@ The harness refused them, so the reports came back as messages." The
 brief `provenance-repair` (v1) and `membership-sweep` say the same, and
 the read-and-file skill tells the lead to ask for the report as a reply.
 Every recorded refusal was of a file in the session's scratchpad, named
-as a report. Readers' running notes under ADR-108, a file in the
+as a report. Readers' running notes under [ADR-108](ADR-108.md), a file in the
 repository's `scratch/readers/` on a branch of the reader's own, are
 named in twenty curation entries, and none records a refused write. What
 those entries do record is the other end: the session's git proxy
@@ -57,7 +57,7 @@ they were left for the owner.
    session scratchpad.
 2. **On a branch of the worker's own**, `claude/workers/<run>-<shard>`,
    cut by the lead from the run's branch, with no pull request, as
-   ADR-108's readers' notes are. The worker writes the file as it goes and
+   [ADR-108](ADR-108.md)'s readers' notes are. The worker writes the file as it goes and
    commits and pushes it after each step, at the least once at the end.
    It commits nothing else, never force-pushes, and pulls before a second
    push.
@@ -74,8 +74,8 @@ they were left for the owner.
    devlog notes. Where the session may not delete a remote branch, the
    curation entry lists the branches for the owner, as it did for the
    reader branches of 2026-11-21. Downloaded texts are never committed
-   (ADR-108).
-6. **It is a standing instruction for every worker** (ADR-tmp8hac8): a
+   ([ADR-108](ADR-108.md)).
+6. **It is a standing instruction for every worker** ([ADR-tmp8hac8](ADR-tmp8hac8.md)): a
    section of `.claude/briefs/parts/standing/all.md.j2`, so every rendered
    brief carries it. A brief's own `{OUT}` parameter, where it has one,
    names this path.
@@ -110,7 +110,7 @@ The first application is this pull request:
 - the briefs README tells the lead how to set up a worker's branch and
   file, read the report from it and clean up; the read-and-file skill's
   step 6 drops "ask for the report as its reply". A single work's reader
-  keeps its ADR-108 notes file, `scratch/readers/<key>.md`, which is its
+  keeps its [ADR-108](ADR-108.md) notes file, `scratch/readers/<key>.md`, which is its
   findings file.
 
 The cost: a run of N shards leaves N branches on the remote wherever
@@ -118,7 +118,7 @@ this session may not delete them, all under `claude/workers/<run>-`, so
 the owner can delete a run's branches at once. One branch per run, with
 a file per worker, would leave one; it was not chosen, because workers
 pushing to one branch at once contend for it, which per-worker branches
-were adopted to avoid (ADR-108), and the owner asked for per-worker
+were adopted to avoid ([ADR-108](ADR-108.md)), and the owner asked for per-worker
 branches.
 
 Whether the harness lets a worker write the file at this path is
