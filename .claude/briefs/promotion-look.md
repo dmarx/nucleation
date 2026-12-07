@@ -1,6 +1,6 @@
 ---
 name: promotion-look
-version: 2
+version: 3
 status: current
 purpose: >-
   Read one shard of a promotion review (the promotion-review skill): the
@@ -46,10 +46,13 @@ against it when:
   2026-12-07: "promote them and move the untested defeaters into LEADs";
   ADR-179, Proposed "is a flag … not a waiting room"). Promote it, and name
   the Open LEAD that carries the test, or say "needs a LEAD: <the test>";
-- **its own text marks it unheld**: `role: counter`, `supposed` or
-  `disclaimed` (a position the record states in order to answer or
-  suppose, not to hold), a `status_note` giving a reason it stays Proposed,
-  or a `defeated_if` the record already meets;
+- **its own text marks it unheld**: `role: supposed` or `disclaimed` (a
+  position the record states in order to suppose or set aside, not to
+  hold), a `status_note` giving a reason it stays Proposed, or a
+  `defeated_if` the record already meets. **`role: counter` is not unheld**:
+  an objection the record holds is a claim like any other (ADR-032), and
+  many counters are Active. Judge a counter by whether the record answers
+  it;
 - **it rests on a retired entry**, which no promotion fixes;
 - **an ARG**: an argument's status is a verdict on its route (ADR-061,
   ADR-136). Promote one only if its body answers its form's critical
@@ -106,6 +109,10 @@ Return as your reply, not a file:
 
 ## Changes
 
+- v3: `role: counter` no longer marks an entry unheld; a counter is judged
+  by whether it is answered. After the premise check of 2026-12-07 found
+  held counters (CLAIM-184, CLAIM-364) that dependents rely on, left as
+  unheld.
 - v2: a note that only waits on an untested test no longer holds an entry
   back; the test goes to a LEAD. After v1's run of 2026-12-07, where
   reviewers left such entries, and the owner's ruling on them.
@@ -113,6 +120,8 @@ Return as your reply, not a file:
 
 ## Known failure modes
 
+- **Counters read as unheld** (v1–v2, 2026-12-07): reviewers left
+  counters for their role alone. Fixed in v3.
 - **Waiting counted as against** (v1, 2026-12-07): reviewers left entries
   whose only hold was an untested defeater. Fixed in v2 by the owner's
   ruling.
