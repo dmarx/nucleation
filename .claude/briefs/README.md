@@ -56,6 +56,7 @@ used:
 | `register-works.md` | current | registering the works a source names as Deferred LITs, unread, after checking the record and verifying identifiers |
 | `expected-readings.md` | current | filing, from prior knowledge and unread, the accounts the record expects from registered works, marked as expected |
 | `provenance-repair.md` | current | adding missing `grounds` and `corroborates` edges so claims credit their prior literature |
+| `membership-sweep.md` | current | applying ADR-tmpwc5v5 (a citation is membership) to one work's manuscript: members added, mispairings noted, a curation entry |
 | `summary-polish.md` | retired | polishing summary drafts against their synthesis (replaced by `summary-from-view.md`) |
 
 The reader's brief for a single work stays in the read-and-file skill,
