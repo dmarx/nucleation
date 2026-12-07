@@ -183,7 +183,7 @@ on. In order:
    resolutions came to the owner mid-merge.
 7. **A helper broke codes, and its broad fix touched files outside the
    pull request.** The history-bump helper wrapped text at hyphens,
-   splitting codes ("[ADR-179](../decisions.d/ADR-179.md)"). A tree-wide regex meant to repair
+   splitting codes ("ADR- tmpt3it7"). A tree-wide regex meant to repair
    it changed other files and left a stray comma; it was reverted and
    redone on the pull request's own files only. The helper now wraps with
    `break_on_hyphens=False`.
