@@ -2,7 +2,7 @@
 {#- .claude/briefs/restatement-proposals.md.j2: the brief's template, rendered with its standing instructions into docs/briefs/restatement-proposals.md (ADR-tmp8hac8) -#}
 ---
 name: restatement-proposals
-version: 3
+version: 4
 status: current
 purpose: >-
   Draft rewordings, for the owner to choose from, of entries a dated note
@@ -45,15 +45,17 @@ used: []
 - Never edit, commit or push. Never send an email address to an outside
   service (ADR-008).
 
-## Report
+## Your report
 
-Return as your reply: per code, the current title and statement quoted,
+Write to `{FINDINGS}` (see your standing instructions): per code, the current title and statement quoted,
 the note(s) that ask for the change (date, one line), the proposals
 (labelled a, b, c), whether each is a correction or a successor, and your
 recommendation.
 
 ## Changes
 
+- v4 (2026-12-07): the report is a file, `{FINDINGS}`, on the worker's own
+  branch, and the reply points to it (ADR-tmp27yye).
 - v3: step 3 still named the successor test "ADR-047's test"; it now
   cites ADR-120. Found by the retrospective of 2026-12-07 (RETRO-tmp2tgf8),
   from the linter's `retired-citations` warning.

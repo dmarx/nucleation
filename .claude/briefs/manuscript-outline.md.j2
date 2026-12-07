@@ -2,7 +2,7 @@
 {#- .claude/briefs/manuscript-outline.md.j2: the brief's template, rendered with its standing instructions into docs/briefs/manuscript-outline.md (ADR-tmp8hac8) -#}
 ---
 name: manuscript-outline
-version: 2
+version: 3
 status: current
 purpose: >-
   Draft a manuscript's outline (write-manuscript step 2a, ADR-166),
@@ -137,7 +137,7 @@ used:
 - Keep the outline a plan. Growth is expected where the record holds
   steps the last version lacked; do not pad.
 
-## Your reply
+## Your report
 
 Under 40 lines:
 - the outline's shape (parts and section counts);
@@ -155,6 +155,8 @@ Under 40 lines:
 
 ## Changes
 
+- v3 (2026-12-07): the report is a file, `{FINDINGS}`, on the worker's own
+  branch, and the reply points to it (ADR-tmp27yye).
 - v2 (2026-12-02): a `revise` mode, with sections 6a to 6c. Before its
   first revision run.
 - v1 (2026-12-02): first version.

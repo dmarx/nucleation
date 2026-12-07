@@ -14,6 +14,17 @@ done. A brief is the message a worker gets for one part of that work.
   invoking message names the rendered file's path and gives only its parameters: the line, the segment, the
   working tree, the paths. Do not paste a paraphrase of a brief into a
   message. A paraphrase is a new, unreviewed version.
+- **Give each worker its findings file** (ADR-tmp27yye). Cut a branch
+  `claude/workers/<run>-<shard>` from the run's branch, add a worktree for
+  it in the scratchpad, commit an empty
+  `scratch/workers/<brief>/<run>/<shard>.md` and push the branch, with no
+  pull request. Pass the file's absolute path as `{FINDINGS}`. Read the
+  report from the file, not the reply; check the reply's counts against
+  it. If a worker says its write was refused, save its reply at that path
+  and commit it there, and record the refusal in the brief. When the
+  run's pull request has merged, delete the worker branches and their
+  worktrees; if the remote refuses the deletion, list the branches in the
+  curation entry for the owner.
 - **Parameters are named in the brief**, in a "Parameters" section, as
   `{NAME}`. Anything a run needs that the brief does not name is either a
   parameter to add or a sign that the brief is wrong.
