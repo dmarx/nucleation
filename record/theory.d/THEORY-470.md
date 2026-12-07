@@ -24,13 +24,6 @@ statement: >-
   reversible if those constraints are durably restored
 version: 4
 history:
-- version: 2
-  date: '2026-10-21'
-  note: >-
-    Note of 2026-10-21 added, from the exchange of 2026-10-20 on effective
-    description, agency and legibility: A19's "release of existing
-    asymmetry" and A20's first configuration are this reading's mechanism,
-    stated generally and uncited. The reading is unchanged.
 - version: 3
   date: '2026-10-29'
   note: >-
@@ -41,11 +34,7 @@ history:
     holds it back. The reading is unchanged.
 - version: 4
   date: '2026-12-07'
-  note: >-
-    Active in the promotion review of 2026-12-07 (ADR-187; the
-    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
-    652". A manuscript's argument works it in, so its wording is adopted,
-    and the review found nothing on the record against holding it.
+  note: status
 tags:
 - society-and-governance
 date: '2026-10-16'

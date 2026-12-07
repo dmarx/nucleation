@@ -11,23 +11,9 @@ statement: >-
   most
 version: 3
 history:
-- version: 2
-  date: '2026-10-26'
-  note: >-
-    A dated note added: three latent-structure models the exchange
-    "Experimental Infrastructure Review" proposed for an organization's
-    members (hLDA, the author–topic model, the mixed membership
-    stochastic blockmodel), read on 2026-10-26, and none reaches the
-    second achievement with a result. The claim is unchanged.
 - version: 3
   date: '2026-10-29'
-  note: >-
-    Promoted by the tenth status review (ADR-057). Its grounds and terms
-    are Active, no objection is filed, and nothing in the record meets
-    its defeated_if. The readings of 2026-10-26 found three more models
-    stopping at the first achievement. CASE-042 is removed from
-    illustrated_by, since it is in grounds, which ADR-032 makes
-    evidence. Proposed to Active; the claim is unchanged.
+  note: status
 role: thesis
 warrant: interpretive
 defeated_if: >-

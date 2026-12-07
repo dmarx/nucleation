@@ -14,9 +14,7 @@ version: 2
 history:
 - version: 2
   date: '2026-11-21'
-  note: >-
-    A dated note: hyperbolic discounting as an average of exponentials
-    over a spread of rates (CLAIM-769). No change of status or title.
+  note: note
 tags:
 - behavioral-integration
 - agency

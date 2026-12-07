@@ -6,21 +6,9 @@ formerly:
 title: 'Can a collective mode that is dynamically closed, but is not a weakly coupled block of the units carrying it, be one system, and if so what should a boundary test take as the unit: a subset of members or a function of the whole state?'
 version: 3
 history:
-- version: 2
-  date: '2026-10-21'
-  note: >-
-    Note of 2026-10-21 added, from the exchange of 2026-10-20 on effective
-    description, agency and legibility: A6–A9 built their paper on the two
-    warnings this question records from THEORY-820; closed coarse-grainings
-    are neither upward- nor downward-closed in the refinement order
-    (CLAIM-409), and no independent mark of unity was offered. The
-    question is unchanged.
 - version: 3
   date: '2026-11-23'
-  note: >-
-    Note of 2026-11-23 added, from the lead run of that date: a bound on
-    how definite a computed diffusion-wavelet level is as a subspace
-    (CLAIM-1083). The question is unchanged.
+  note: note
 tags:
 - individuation
 - complex-systems

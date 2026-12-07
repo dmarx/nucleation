@@ -8,11 +8,7 @@ version: 2
 history:
 - version: 2
   date: '2026-12-05'
-  note: >-
-    Flagged at the owner's direction of 2026-12-05 (ADR-171):
-    untried: the ten systems read for QUESTION-458 (its note of
-    2026-11-12) include none that varies governance against
-    performance-gating, which this study does. No other change.
+  note: metadata
 stage: specified
 priority: 25
 delegation: agent

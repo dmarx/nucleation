@@ -13,10 +13,7 @@ version: 2
 history:
 - version: 2
   date: '2026-10-29'
-  note: >-
-    Promoted at the ninth status review (ADR-057). A note says what it
-    takes from CLAIM-040, its one premise, which the body had not
-    cited. The claim is unchanged. Status Proposed to Active.
+  note: status
 role: thesis
 warrant: interpretive
 defeated_if: >-

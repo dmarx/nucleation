@@ -14,15 +14,6 @@ history:
     nothing about A, is QUESTION-249, Answered by THEORY-281. The
     title is unchanged: it asks about chains and relations, which that
     answer does not reach.
-- version: 3
-  date: '2026-11-15'
-  note: >-
-    Note of 2026-11-15 added: Elazar et al. §7.1 (a chain restoring what one
-    step erased) and Fel, Kowal et al. §6 (a concept regrowing along the
-    readout's core directions, so a refit destroys the core task) bear on
-    the chain form of the question; Kumar, Tan & Sharma give a third
-    one-step case. None poses two task families with relations. The question
-    is unchanged.
 - version: 4
   date: '2026-11-15'
   note: >-

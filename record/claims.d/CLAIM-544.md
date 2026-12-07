@@ -29,11 +29,7 @@ history:
     CLAIM-545 for SYNTHESIS-007. No other change.
 - version: 4
   date: '2026-11-10'
-  note: >-
-    Carries distributed-agency as well, at ADR-085: the entry takes
-    part in that line's argument, since it bears on QUESTION-118, a
-    question of that line. Found by the lint sweep of 2026-11-10 as a
-    `rests_on` step across lines. No other change.
+  note: metadata
 role: thesis
 warrant: interpretive
 defeated_if: >-

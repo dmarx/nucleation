@@ -28,19 +28,9 @@ history:
     QUESTION-530, as proposed in the black-sheep section of the
     realizability executive summary, rechecked and checked against
     ADR-085. No other change.
-- version: 3
-  date: '2026-12-02'
-  note: >-
-    Carries distributed-agency as well, at ADR-085: it bears on
-    QUESTION-530, so it takes part in that line's argument. Found by the
-    line view's ADR-085 check of 2026-12-02. No other change.
 - version: 4
   date: '2026-12-07'
-  note: >-
-    Active in the promotion review of 2026-12-07 (ADR-187; the
-    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
-    652". A manuscript's argument works it in, so its wording is adopted,
-    and the review found nothing on the record against holding it.
+  note: status
 tags:
 - ethics
 - society-and-governance

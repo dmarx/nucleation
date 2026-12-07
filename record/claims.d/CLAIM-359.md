@@ -14,44 +14,15 @@ statement: >-
   both, so the two are distinct achievements and not opposed ones
 version: 6
 history:
-- version: 2
-  date: '2026-10-29'
-  note: >-
-    Promoted by the fifteenth status review (ADR-057), at the status
-    review's ruling (the owner delegated these rulings). Its premises
-    CLAIM-282 and CLAIM-025 are Active, it has no objection, and
-    nothing in the record meets its defeat condition; the readings of
-    2026-10-29 (NOTE-1356, NOTE-1371) bear out both halves. CLAIM-281
-    moves from rests_on to complements: the claim uses only its first
-    clause, which CLAIM-281's note of 2026-10-29 says holds by
-    construction, and not its contested clause on factions; the
-    example of a safeguard that serves both is carried by CLAIM-342,
-    Active. THEORY-135 and THEORY-141 move from grounds to
-    corroborated_by (ADR-058): the body cites them as a biological
-    precedent, and the claim's steps stand on its premises. The claim
-    is unchanged.
 - version: 3
   date: '2026-11-04'
   note: >-
     Vocabulary only, under ADR-070: "endorse" in TERM-053's sense now
     reads conferral (TERM-103) or grant (TERM-101). The
     content is unchanged.
-- version: 4
-  date: '2026-11-11'
-  note: >-
-    A dated note added: the notes of 2026-10-29 that end "stays
-    Proposed" were written the day the fifteenth status review
-    promoted the claim, and it is Active. Reported by the synthesis
-    review of 2026-11-11 (seventh round). No other change.
-- version: 5
-  date: '2026-11-23'
-  note: >-
-    A dated note added: LEAD-180's run of CASE-108, which
-    illustrates the claim. The claim is unchanged.
 - version: 6
   date: '2026-11-28'
-  note: >-
-    Dated note of 2026-11-28 from the exchange "Hyper Palatable Foods Explained" (ChatGPT, 2026-11-28), U9–A14. No other change.
+  note: note
 role: thesis
 warrant: interpretive
 defeated_if: >-

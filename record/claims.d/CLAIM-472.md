@@ -24,11 +24,6 @@ history:
     CLAIM-476, on which the first half rests. The body keeps the
     citation. CLAIM-363 moves from complements to rests_on: the second
     half is its indexing applied. The text is unchanged.
-- version: 3
-  date: '2026-11-07'
-  note: >-
-    Line nucleating-argument replaced by record-as-apparatus, at the split of that
-    line (ADR-082). No other change.
 - version: 4
   date: '2026-11-11'
   note: >-

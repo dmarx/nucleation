@@ -11,13 +11,6 @@ statement: >-
   makes it consequential
 version: 7
 history:
-- version: 2
-  date: '2026-10-22'
-  note: >-
-    Note of 2026-10-22 added after Lerman et al. were read and Cooley
-    skimmed, with Prentice and Miller not reached: the network paper
-    supports step 1 only in part, and Cooley holds more of the claim
-    than credited but less than attributed. The claim is unchanged.
 - version: 3
   date: '2026-10-22'
   note: >-
@@ -68,10 +61,7 @@ history:
     2026-11-11 (seventh round). No other change.
 - version: 7
   date: '2026-11-24'
-  note: >-
-    Joins the work governance-of-becoming under ADR-104's rule, as
-    stated or used in A49 Article 7 §7 (ADR-147). No change of
-    title or status.
+  note: metadata
 role: thesis
 warrant: interpretive
 defeated_if: >-

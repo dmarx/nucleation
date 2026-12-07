@@ -10,10 +10,6 @@ statement: >-
   of E. coli's
 version: 5
 history:
-- version: 2
-  date: '2026-10-27'
-  note: >-
-    Note of 2026-10-27 (later) added from the readings of LIT-1571 and LIT-1570: a host-encoded protein reported in Buchnera's cytoplasm, and the model's prediction for the host's side. The case is unchanged otherwise.
 - version: 3
   date: '2026-10-27'
   note: >-
@@ -27,8 +23,7 @@ history:
     change.
 - version: 5
   date: '2026-11-22'
-  note: >-
-    Note of 2026-11-22 added for LEAD-138: its primary sources were not reached, so the facts it takes from them stay unverified. No other change.
+  note: note
 standing: documented
 kind: specimen
 tags:

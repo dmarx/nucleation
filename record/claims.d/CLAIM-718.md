@@ -14,13 +14,6 @@ statement: >-
   the last step
 version: 3
 history:
-- version: 2
-  date: '2026-11-18'
-  note: >-
-    Joins the work capability-restraint-relational-freedom
-    (ADR-104), the owner's manuscript from the exchange "Assess
-    Depp Heard Abuse": A49 §2 and §15 state its proposition, as the
-    manuscript's method. No other change.
 - version: 3
   date: '2026-11-18'
   note: >-

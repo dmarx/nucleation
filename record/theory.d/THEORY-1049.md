@@ -23,10 +23,6 @@ history:
     is called preliminary, and host supply is inferred by analogy with
     organelles from three-membrane micrographs and two single-protein
     import studies. Hence Proposed.
-- version: 2
-  date: '2026-10-27'
-  note: >-
-    Note of 2026-10-27 (batch 2) added: the single imported host proteins in insect symbionts sit above both thresholds (LIT-1560, LIT-1596). The account is unchanged.
 - version: 3
   date: '2026-10-30'
   note: >-

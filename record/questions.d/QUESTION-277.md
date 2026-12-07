@@ -6,12 +6,6 @@ formerly:
 title: 'When formerly autonomous partners come to depend on one another, which of mutual dependence, reproductive cohesion, the distribution of essential functions across genomes, the host''s regulatory control and the alignment of selection does each route to dependence bring about, and which of them, alone or together, make the partnership a new evolutionary individual?'
 version: 7
 history:
-- version: 2
-  date: '2026-10-27'
-  note: >-
-    Retagged under ADR-055: `endosymbiosis` replaces `ecology`. Note of
-    2026-10-27 (later) added: the six CASEs and the works of the second
-    pass. The question is unchanged.
 - version: 3
   date: '2026-10-27'
   note: >-
@@ -20,12 +14,6 @@ history:
   date: '2026-10-27'
   note: >-
     Note of 2026-10-27 (batch 2) added: what ten more readings say of the routes, the dimensions and the eukaryogenesis framing. The "Why it is a question" section's account of the transfer-and-import route, and of the eukaryogenesis disagreement, is corrected there. The question is unchanged.
-- version: 5
-  date: '2026-10-29'
-  note: >-
-    Note of 2026-10-29 added: Cooper and West read (NOTE-1369);
-    their route ends at dependence and has no higher-level unit. The
-    question is unchanged.
 - version: 6
   date: '2026-11-11'
   note: >-
@@ -37,8 +25,7 @@ history:
     (seventh round). No other change.
 - version: 7
   date: '2026-11-22'
-  note: >-
-    A dated note: the LEAD-176 readings of 2026-11-22 (see the note). No other change.
+  note: note
 tags:
 - individuation
 - philosophy-of-biology

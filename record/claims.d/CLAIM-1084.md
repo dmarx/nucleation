@@ -14,14 +14,6 @@ statement: >-
   enlarge the temporal complex without weakening any demand
 version: 3
 history:
-- version: 2
-  date: '2026-11-23'
-  note: >-
-    Promoted to Active at the status review's ruling (the owner delegated
-    these rulings), under ADR-057: its premise CLAIM-1121 promoted in
-    the same change; downward closure and containment in the deadline-free
-    complex checked; strict containment is a "can", shown by A44's
-    factory.
 - version: 3
   date: '2026-11-23'
   note: >-

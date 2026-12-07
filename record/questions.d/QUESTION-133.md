@@ -6,17 +6,9 @@ formerly:
 title: 'Can a population of operators whose demands are jointly infeasible under one functional organization develop a differentiated or compositional repertoire that makes them jointly feasible, without suppressing, weakening or deleting any of those demands?'
 version: 3
 history:
-- version: 2
-  date: '2026-11-22'
-  note: >-
-    Note of 2026-11-22 added: LEAD-049's restricted theorem
-    (CLAIM-885) read in the persistence-demand sense of CLAIM-554,
-    with its limit (CLAIM-886). The question is unchanged.
 - version: 3
   date: '2026-11-22'
-  note: >-
-    Note of 2026-11-22 added: LEAD-016's run (CASE-341) did not
-    measure the compatibility complex. The question is unchanged.
+  note: note
 tags:
 - self-governance
 - complex-systems

@@ -12,8 +12,7 @@ version: 2
 history:
 - version: 2
   date: '2026-11-16'
-  note: >-
-    A dated note added: Herd and Moynihan (LIT-2699) read on 2026-11-16, NOTE-2021. No change of status or title.
+  note: note
 tags:
 - agency
 - cognition

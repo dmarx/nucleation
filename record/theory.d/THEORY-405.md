@@ -17,10 +17,7 @@ version: 2
 history:
 - version: 2
   date: '2026-10-25'
-  note: >-
-    A dated note added: two published compositions that average rather than
-    sum, MultiDiffusion by place and LoRA Composite over operators, from the
-    readings of 2026-10-25. The account is unchanged.
+  note: note
 tags:
 - compositionality
 - probabilistic-modeling

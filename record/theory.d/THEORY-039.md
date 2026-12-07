@@ -28,12 +28,7 @@ version: 2
 history:
 - version: 2
   date: '2026-10-26'
-  note: >-
-    A dated note added: the refined-LLC study, read on 2026-10-26 for
-    the exchange "Experimental Infrastructure Review", measures a
-    per-head fall in complexity, a simplification phase
-    seen one component at a time. By the promote_when it settles
-    nothing. The account is unchanged.
+  note: note
 tags:
 - learning-theory
 - representation-learning

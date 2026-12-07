@@ -14,10 +14,7 @@ version: 2
 history:
 - version: 2
   date: '2026-11-25'
-  note: >-
-    Joins the work atlas (ADR-149): the hyperarticle atlas v0.3
-    states its proposition without citing it, in scope 06. No other
-    change.
+  note: metadata
 role: thesis
 warrant: interpretive
 defeated_if: >-

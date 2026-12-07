@@ -13,13 +13,6 @@ statement: >-
   contingency
 version: 4
 history:
-- version: 2
-  date: '2026-11-26'
-  note: >-
-    Dated note of 2026-11-26 from the exchange "Alignment consequences
-    brainstorm" (ChatGPT, 2026-11-26): A2 §6 and A4 §1 read for AI control
-    at the owner's U2; A4's fourth achievement mapped to held entries. The
-    definition is unchanged.
 - version: 3
   date: '2026-11-26'
   note: >-
@@ -32,11 +25,7 @@ history:
     is unchanged.
 - version: 4
   date: '2026-12-02'
-  note: >-
-    At the line-hygiene pilot of 2026-12-02 (ADR-162): carries
-    governing-possibility, readiness as well, as proposed in the black-
-    sheep section of the realizability executive summary, rechecked and
-    checked against ADR-085. No other change.
+  note: metadata
 tags:
 - society-and-governance
 - control-theory

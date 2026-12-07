@@ -9,10 +9,7 @@ date: '2026-12-02'
 history:
 - version: 2
   date: '2026-12-02'
-  note: >-
-    Set Current at the owner's word of 2026-12-02: "set the execs
-    current". Promoted the same day from the line's workshop summary,
-    written from its line view (ADR-162). The text is unchanged.
+  note: status
 tags:
 - society-and-governance
 - ethics

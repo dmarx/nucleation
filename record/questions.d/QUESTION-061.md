@@ -39,12 +39,7 @@ history:
     the directive say so. The question is unchanged. No other change.
 - version: 5
   date: '2026-11-22'
-  note: >-
-    Note of 2026-11-22 added, from LEAD-134: the third quantity this
-    question's note of 2026-10-18 names, self-attribution, is shown
-    separable from true control in a constructed model (CASE-376).
-    It bears on the third quantity, not on the brain-access question
-    itself. The question is unchanged.
+  note: note
 tags:
 - consciousness
 - neuroscience

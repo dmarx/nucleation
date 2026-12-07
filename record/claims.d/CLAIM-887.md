@@ -23,11 +23,7 @@ history:
     delegated lead worker, from the study filed beside it.
 - version: 2
   date: '2026-12-07'
-  note: >-
-    Promoted to Active under ADR-179 at the owner's word of
-    2026-12-07 splitting QUESTION-284: the assistant's result from running
-    LEAD-057 on CASE-321, resting on no claim, now the answer to
-    QUESTION-599.
+  note: status
 role: thesis
 warrant: interpretive
 defeated_if: >-

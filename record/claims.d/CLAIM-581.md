@@ -29,25 +29,9 @@ history:
     persistence, and the argument does not use it. CLAIM-571 and CLAIM-563
     are promoted in the same review. The argument was re-derived step by
     step. No objection is on file, and nothing meets the defeat condition.
-- version: 3
-  date: '2026-11-06'
-  note: >-
-    Dated note added at the twenty-seventh status review (ADR-057), at the
-    status review's ruling (the owner delegated these rulings), on the full
-    reading of Lawvere (NOTE-1585); THEORY-1376, Active at the same review,
-    is added to corroborated_by (ADR-058). No status change.
-- version: 4
-  date: '2026-11-20'
-  note: >-
-    A dated note: CLAIM-780 shows this claim's tree is
-    the small-noise limit of a chain's log commute-time geometry. No change of status or title.
 - version: 5
   date: '2026-11-26'
-  note: >-
-    Dated note from the exchange "Alignment consequences brainstorm"
-    (ChatGPT, 2026-11-26), A19: the threshold read as a modal
-    accessibility relation; under this claim's premises the frame is S5.
-    No change of status or statement.
+  note: note
 role: thesis
 warrant: demonstrated
 defeated_if: >-

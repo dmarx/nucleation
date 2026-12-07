@@ -15,25 +15,6 @@ statement: >-
   universally requires such a perspective stays open
 version: 7
 history:
-- version: 2
-  date: '2026-10-27'
-  note: >-
-    Note of 2026-10-27 added, from the exchange "About the Chagossians": a
-    people with a shared perspective, divided politics and contested
-    representatives, and two governments running one detention arrangement
-    without being one agent. The claim is unchanged.
-- version: 3
-  date: '2026-10-29'
-  note: >-
-    Promoted by the fifteenth status review (ADR-057), at the status
-    review's ruling (the owner delegated these rulings). TERM-063 leaves
-    uses: the claim is stated in TERM-044 and TERM-072, both Active, and
-    its section 'Which agent' checks that it also holds under TERM-063, a
-    rival criterion it must survive and not one it is stated in; the body
-    and the defeat condition still cite it. Nothing objects to it, and
-    nothing in the record meets its defeat condition: neither criterion
-    makes every perspective in TERM-072's sense 1 an agent, and CASE-169
-    and CASE-175 are cases where the boundaries come apart.
 - version: 4
   date: '2026-11-11'
   note: >-
@@ -42,25 +23,9 @@ history:
     "perspectival, agential and institutional boundaries need not
     coincide"; the question begins "CLAIM-418 says ... need not
     coincide. It does not say when they do." No other change.
-- version: 5
-  date: '2026-11-22'
-  note: >-
-    Note of 2026-11-22 added: LEAD-087's run of CASE-145
-    (CASE-362) gives no constructed instance of a shared
-    perspective without a collective agent. The claim is unchanged.
-- version: 6
-  date: '2026-11-25'
-  note: >-
-    Gains the line organization-of-perspective (atlas scope 09) under ADR-
-    tmpd3ckn: the entry is in that scope's core fiber in the hyperarticle
-    atlas v0.3 (scratch/atlas/atlas-v0.3.md), and each atlas scope is
-    documented as a line. No other change.
 - version: 7
   date: '2026-11-25'
-  note: >-
-    Joins the work atlas (ADR-149): the hyperarticle atlas v0.3
-    states its proposition or uses it as a step, in scope 09, scope 04. No
-    other change.
+  note: metadata
 role: thesis
 warrant: interpretive
 defeated_if: >-

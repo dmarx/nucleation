@@ -29,14 +29,6 @@ history:
     reading, not the owner's, and it had been cited as the owner's
     position. The owner's U27 does not settle it, so the clause now
     leaves it open.
-- version: 4
-  date: '2026-11-11'
-  note: >-
-    Moves from will-organization to organizational-normativity, at
-    the split of will-organization (ADR-089, 2026-11-11): the
-    entry is in the account of normative judgment about
-    organizations. No relation supplies will-organization to it
-    (ADR-085). No other change.
 - version: 5
   date: '2026-11-11'
   note: >-
@@ -53,8 +45,7 @@ history:
     2026-11-11 (seventh round). No other change.
 - version: 6
   date: '2026-11-16'
-  note: >-
-    A dated note added: Parra Jounou and Tronto (LIT-2709) read on 2026-11-16, NOTE-2027. No change of status or title.
+  note: note
 role: thesis
 warrant: interpretive
 defeated_if: >-

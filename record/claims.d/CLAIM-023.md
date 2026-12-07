@@ -24,11 +24,7 @@ history:
     claim is removed. The claim is unchanged.
 - version: 3
   date: '2026-11-11'
-  note: >-
-    A dated note says that "What was lost" describes the record when
-    filed: Krifka is read, Nida and Nord were read on 2026-10-30 and
-    Gutt's 1989 thesis skimmed, while Translation and Relevance
-    (LIT-784) stays unread. No other change.
+  note: note
 role: disclaimed
 warrant: interpretive
 tags:

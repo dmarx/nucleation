@@ -10,11 +10,6 @@ statement: >-
   can carry evidence of different strength and call for different revisions
 version: 5
 history:
-- version: 2
-  date: '2026-11-07'
-  note: >-
-    Line nucleating-argument replaced by records-of-inquiry, at the split of that
-    line (ADR-082). No other change.
 - version: 3
   date: '2026-11-11'
   note: >-
@@ -24,18 +19,9 @@ history:
     does not itself establish that the selected argument has adequate
     evidentiary support.'" Its title: "The topology of a support graph
     does not fix how a conclusion should be revised". No other change.
-- version: 4
-  date: '2026-11-25'
-  note: >-
-    Joins the work atlas (ADR-149): the hyperarticle atlas v0.3
-    states its proposition or uses it as a step, in scope 02. No other
-    change.
 - version: 5
   date: '2026-11-26'
-  note: >-
-    A dated note: the exchange 'Alignment consequences brainstorm' (ChatGPT,
-    2026-11-26), A29 §16, with the assistant's CLAIM-1448 (see the
-    note). No other change.
+  note: note
 role: granted
 warrant: demonstrated
 tags:

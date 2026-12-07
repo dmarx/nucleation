@@ -54,24 +54,9 @@ history:
     these rulings): when a structure is worth filing, staleness set
     aside, under fixed known costs. It keeps bears_on QUESTION-098 for
     the open remainder.
-- version: 5
-  date: '2026-11-19'
-  note: >-
-    Joins the work cost-structure-of-possibility (ADR-106), the
-    owner's manuscript from the exchange "Topological protection
-    explained": A43 §3.1 states its proposition in general form, with
-    §3.3 the costs of keeping. No other change.
-- version: 6
-  date: '2026-11-25'
-  note: >-
-    Joins the work luria-beyond-software (ADR-145): Article 2 of A45
-    in the exchange "Hyper article interpretation" states its proposition
-    without citing it, in §7. No other change.
 - version: 7
   date: '2026-11-26'
-  note: >-
-    A dated note: the exchange 'Alignment consequences brainstorm' (ChatGPT,
-    2026-11-26), A27 §§1, 4 and 7 (see the note). No other change.
+  note: note
 role: thesis
 warrant: interpretive
 defeated_if: >-

@@ -36,11 +36,7 @@ history:
     qualitatively different behavior without further evidence".
 - version: 2
   date: '2026-10-27'
-  note: >-
-    A dated note added: Nanda's post, registered and read on
-    2026-10-27, gives the method author's own account of where
-    attribution patching should fail (THEORY-1021), compatible
-    with this one. Status unchanged.
+  note: note
 tags:
 - representation-learning
 - causality

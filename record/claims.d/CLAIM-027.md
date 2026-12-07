@@ -18,15 +18,6 @@ history:
     version 2) and narrowed to an agent-indexed functional role. Version 1
     claimed will is a higher-order organization of constraints without the
     agent index.
-- version: 3
-  date: '2026-10-21'
-  note: >-
-    Note of 2026-10-21 added, from the exchange of 2026-10-20 on effective
-    description, agency and legibility: unlike the exchange of 2026-10-17,
-    this one found the essay; A17's manuscript, a companion to it, takes the
-    six relations as its target and proposes an adequacy criterion for
-    descriptions of them (CLAIM-407, CLAIM-409). The claim is
-    unchanged.
 - version: 4
   date: '2026-10-28'
   note: >-
@@ -38,10 +29,7 @@ history:
     owner ruling on the PR of this review.
 - version: 5
   date: '2026-11-25'
-  note: >-
-    Joins the work atlas (ADR-149): the hyperarticle atlas v0.3
-    states its proposition or uses it as a step, in scope 08. No other
-    change.
+  note: metadata
 role: thesis
 warrant: interpretive
 defeated_if: >-

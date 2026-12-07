@@ -21,21 +21,9 @@ defeated_if: >-
   A showing that real standards and responses do not adapt this way bears on
   its use (CLAIM-1053), not on it.
 history:
-- version: 2
-  date: '2026-12-02'
-  note: >-
-    At the line hygiene of 2026-12-02 (ADR-162, after the pilot of
-    #918): carries gamed-evaluators as well, as proposed in the black-
-    sheep sections of the line summaries, rechecked and checked against
-    ADR-085. No other change.
 - version: 3
   date: '2026-12-07'
-  note: >-
-    Active in the promotion review of 2026-12-07 (ADR-187; the
-    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
-    13". It is a premise of entries a manuscript's argument works in, and
-    the review of the premises found nothing on the record against holding
-    it.
+  note: status
 tags:
 - control-theory
 - society-and-governance

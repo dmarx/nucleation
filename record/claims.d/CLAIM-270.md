@@ -20,13 +20,7 @@ history:
     now rests on this claim.
 - version: 2
   date: '2026-10-19'
-  note: >-
-    Promoted from Proposed to Active at the owner's direction, carrying out
-    the promotion audit's decision (record/promotion-audit/decisions/CLAIM-270.yaml,
-    batch 001, ADR-047). The claim was demonstrated by CASE-017 and by
-    argument. Two-state constructions for all four combinations of
-    retention and drift are added, so that the warrant shows its
-    construction. The claim is unchanged.
+  note: status
 role: thesis
 warrant: demonstrated
 defeated_if: A proof that, for Markov chains in general, the mutual information

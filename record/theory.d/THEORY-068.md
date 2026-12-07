@@ -14,12 +14,7 @@ version: 2
 history:
 - version: 2
   date: '2026-10-25'
-  note: >-
-    A dated note added after the reading of Wald 1945 from a copy the owner
-    supplied: Wald proves the SPRT's optimality only up to the overshoot,
-    and the continuum limit is not his statement but the case in which his
-    OC, ASN and first-passage density are exact (THEORY-951). The
-    account is unchanged.
+  note: note
 tags:
 - behavioral-integration
 - cognition

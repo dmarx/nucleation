@@ -16,11 +16,7 @@ version: 2
 history:
 - version: 2
   date: '2026-11-22'
-  note: >-
-    A dated note added: the SRE workbook chapter read for LEAD-189
-    (corroborates the mechanism), a specimen that illustrates the claim,
-    and an objection to its unit filed as a claim. No change of status
-    or title.
+  note: note
 role: thesis
 warrant: empirical
 defeated_if: >-

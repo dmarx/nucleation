@@ -43,12 +43,7 @@ history:
     QUESTION-318, as THEORY-114's did to QUESTION-312.
 - version: 4
   date: '2026-11-15'
-  note: >-
-    Note of 2026-11-15 added: Zhou et al. (2024), LIT-2646, find
-    layerwise feature linearity between models fine-tuned on different tasks
-    from one pretrained start, which are not linearly connected in loss. The
-    title's contrast holds for the independently trained pairs it names, not
-    for absence of linear connectivity as such. No status change.
+  note: note
 tags:
 - loss-landscapes
 - representation-learning

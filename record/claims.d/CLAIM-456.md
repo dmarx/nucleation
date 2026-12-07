@@ -15,16 +15,7 @@ version: 2
 history:
 - version: 2
   date: '2026-10-30'
-  note: >-
-    Promoted at the twentieth status review (ADR-057), at the status
-    review's ruling (the owner delegated these rulings), with its ground
-    CASE-161, whose figures were re-checked against the lab's stored
-    results. A demonstrated existence result: nothing objects to it, and
-    nothing in the record meets its defeated_if, since the three
-    arrangements' undisturbed trajectories are identical in the stored
-    results (v1.7: largest pre-intervention difference 0.0). The summary's
-    "Proposed with its case" and the body's "Proposed" are dropped. The
-    claim is unchanged.
+  note: status
 role: thesis
 warrant: demonstrated
 defeated_if: >-

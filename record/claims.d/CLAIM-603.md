@@ -26,19 +26,6 @@ history:
     The syntheses this pointed at returned to CLAIM at the decision that
     a SYNTHESIS is an account (ADR-084), so `corroborates` names
     CLAIM-600 for SYNTHESIS-010. No other change.
-- version: 4
-  date: '2026-11-10'
-  note: >-
-    Carries distributed-agency as well, at the sweep of ADR-085's
-    rule (2026-11-10): the entry takes part in that line's argument,
-    through the first line of an entry it names: distributed-agency,
-    since it bears on QUESTION-277. No other change.
-- version: 5
-  date: '2026-11-10'
-  note: >-
-    Moves from readiness to transient-support, at the split of
-    readiness (ADR-087, 2026-11-10): the entry is in that
-    part's account. No other change.
 - version: 6
   date: '2026-11-11'
   note: >-
@@ -54,12 +41,6 @@ history:
     membership pass of 2026-11-23, under ADR-104's rule: the revised
     manuscript in scratch/manuscripts/governance-of-possibility/ states
     its proposition or uses it as a step, in §12.4. No other change.
-- version: 8
-  date: '2026-11-24'
-  note: >-
-    Joins the work governance-of-becoming under ADR-104's rule, as
-    stated or used in A49 Article 2 abstract; Article 9 abstract (ADR-
-    tmpenzcn). No change of title or status.
 - version: 9
   date: '2026-11-26'
   note: >-

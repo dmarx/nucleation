@@ -31,13 +31,6 @@ history:
     CLAIM-361, CLAIM-369, CASE-115, CASE-118, CASE-119 and TERM-060
     are Active. No objection is on file, and nothing in the record
     meets the defeat condition.
-- version: 3
-  date: '2026-11-10'
-  note: >-
-    Carries distributed-agency as well, at ADR-085: the entry takes
-    part in that line's argument, since it bears on QUESTION-131 to
-    QUESTION-135, a question of that line. Found by the lint sweep of
-    2026-11-10 as a `rests_on` step across lines. No other change.
 - version: 4
   date: '2026-11-23'
   note: >-

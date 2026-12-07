@@ -8,9 +8,7 @@ version: 2
 history:
 - version: 2
   date: '2026-11-20'
-  note: >-
-    A dated note: CLAIM-770 and CLAIM-781 bear on the
-    question. No change of status or title.
+  note: note
 tags:
 - complex-systems
 - individuation

@@ -25,17 +25,9 @@ history:
     assert and "What it does not say" disclaims; it is QUESTION-098's.
     The second disjunct, on computational value, is kept. Title and
     status unchanged.
-- version: 3
-  date: '2026-11-07'
-  note: >-
-    Line nucleating-argument replaced by records-of-inquiry, at the split of that
-    line (ADR-082). No other change.
 - version: 4
   date: '2026-11-19'
-  note: >-
-    Joins the work cost-structure-of-possibility (ADR-106), the
-    owner's manuscript from the exchange "Topological protection
-    explained": A43 §6 states its proposition. No other change.
+  note: metadata
 role: thesis
 warrant: interpretive
 defeated_if: >-

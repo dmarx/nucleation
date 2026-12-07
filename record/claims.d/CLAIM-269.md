@@ -66,14 +66,7 @@ history:
     analyst, not by the readouts'.
 - version: 6
   date: '2026-11-11'
-  note: >-
-    Note of 2026-11-11 added, from the ninth synthesis review of
-    2026-11-11: the notes of 2026-10-19 and 2026-10-29 described
-    the claim's old ground and what held it back, and nothing in
-    the body said what replaced them. The new note gives
-    THEORY-002's replacement by THEORY-004 and THEORY-723 (version
-    3), the settling of the last check by version 5, and the
-    current grounds and premises. No other change.
+  note: note
 role: thesis
 warrant: demonstrated
 defeated_if: A regularized linear readout shown to separate two representations

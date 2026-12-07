@@ -20,11 +20,7 @@ history:
     result is reported under Key results.
 - version: 2
   date: '2026-10-27'
-  note: >-
-    A dated note added: DAS, on which the reply rests, was
-    registered and read on 2026-10-26 and is cited by code, with two
-    of its results that bear on the dispute. The reading is
-    unchanged.
+  note: note
 date: '2026-10-14'
 summary: >-
   The reply argues that Makelov et al.'s "illusion" is defined so that any

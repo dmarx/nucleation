@@ -15,11 +15,6 @@ statement: >-
   heeded or not, and it assumes away the capture its author predicted
 version: 3
 history:
-- version: 2
-  date: '2026-10-25'
-  note: >-
-    A dated note added: A47 found two of the extension's outcomes
-    independently (CASE-158). The case is unchanged.
 - version: 3
   date: '2026-11-12'
   note: >-

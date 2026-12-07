@@ -9,13 +9,6 @@ statement: >-
   wakefulness
 version: 3
 history:
-- version: 2
-  date: '2026-11-01'
-  note: >-
-    Note of 2026-11-01 added, from the readings of Metzinger 2020 and
-    2024 (LIT-1946, LIT-1943): his split of arousal, tonic
-    alertness and wakefulness separates three properties that sense 4
-    runs together. The definition is unchanged.
 - version: 3
   date: '2026-11-12'
   note: >-

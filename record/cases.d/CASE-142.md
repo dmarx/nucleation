@@ -13,10 +13,7 @@ version: 2
 history:
 - version: 2
   date: '2026-10-29'
-  note: >-
-    Note of 2026-10-29 added: Merton read (NOTE-1409); he names
-    both routes the case joins, the self-fulfilling prophecy and moral
-    alchemy, and does not join them. The case is unchanged.
+  note: note
 standing: fictional
 kind: thought-experiment
 tags:

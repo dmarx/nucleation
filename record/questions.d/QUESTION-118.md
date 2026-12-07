@@ -6,18 +6,6 @@ formerly:
 title: 'When a collective reproduces its organization through the replacement of all its members, what must stay causally continuous for the later organization to be the earlier one persisting, and not a similar one produced anew, and when several later collectives each continue it in a different respect, which successor relation, if any, is its persistence?'
 version: 9
 history:
-- version: 2
-  date: '2026-10-23'
-  note: >-
-    Note of 2026-10-23 added: Jacobs and Campbell 1961 registered,
-    Unavailable. The question stays Open.
-- version: 3
-  date: '2026-10-27'
-  note: >-
-    Note of 2026-10-27 added, from the exchange "About the Chagossians":
-    the owner's connection of plural continuation to the record's
-    structural realism, A4's directed family of continuation relations,
-    and the cases that test it. The question is unchanged.
 - version: 4
   date: '2026-10-27'
   note: >-
@@ -26,33 +14,9 @@ history:
     respect without identity branching is QUESTION-290, Answered by
     CLAIM-328. This question keeps the criterion of persistence, and which
     successor relation, if any, is persistence.
-- version: 5
-  date: '2026-10-29'
-  note: >-
-    Note of 2026-10-29 added: Feldman and Pentland and Marquis and
-    Tilcsik read, Cloutier and Ravasi Unavailable. The question is
-    unchanged.
-- version: 6
-  date: '2026-11-22'
-  note: >-
-    Note of 2026-11-22 added: a computed candidate for what must stay
-    causally continuous, from CASE-320. The question is unchanged.
-- version: 7
-  date: '2026-11-23'
-  note: >-
-    Note of 2026-11-23 added: open-source successions coded by the lead run
-    of that date. The question is unchanged.
-- version: 8
-  date: '2026-11-23'
-  note: >-
-    Note of 2026-11-23 (later) added: how the 2005 Nationals are counted, coded by the lead run of that date. The question is unchanged.
 - version: 9
   date: '2026-12-02'
-  note: >-
-    At the line hygiene of 2026-12-02 (ADR-162, after the pilot of
-    #918): carries organization-of-perspective as well, as proposed in
-    the black-sheep sections of the line summaries, rechecked and
-    checked against ADR-085. No other change.
+  note: metadata
 tags:
 - individuation
 - social-ontology

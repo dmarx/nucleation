@@ -8,10 +8,7 @@ version: 2
 history:
 - version: 2
   date: '2026-11-22'
-  note: >-
-    Note of 2026-11-22 added: LEAD-016's run (CASE-341) ran no
-    parameter sweep and does not bear on it. The question is
-    unchanged.
+  note: note
 tags:
 - individuation
 - complex-systems

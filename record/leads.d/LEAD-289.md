@@ -16,11 +16,7 @@ history:
     (Claude, in this session).
 - version: 2
   date: '2026-12-02'
-  note: >-
-    At the line hygiene of 2026-12-02 (ADR-162, after the pilot of
-    #918): carries records-of-inquiry as well, as proposed in the black-
-    sheep sections of the line summaries, rechecked and checked against
-    ADR-085. No other change.
+  note: metadata
 stage: costed
 delegation: agent
 method:

@@ -8,10 +8,7 @@ version: 2
 history:
 - version: 2
   date: '2026-12-07'
-  note: >-
-    Answered, at the owner's word in the promotion review of 2026-12-07:
-    "mark the eight questions Answered". Its answer CLAIM-186 and
-    CLAIM-185 are Active from the same change (ADR-049).
+  note: status
 tags:
 - design-rationale
 - epistemology

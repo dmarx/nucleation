@@ -28,11 +28,6 @@ history:
   note: >-
     Adopted by the owner at the second review of nucleation#305, 2026-10-21:
     status Proposed → Active. The definition is unchanged.
-- version: 4
-  date: '2026-10-25'
-  note: >-
-    A dated note added: the matched-populations test proposed three times,
-    and not run. The term is unchanged.
 - version: 5
   date: '2026-11-12'
   note: >-

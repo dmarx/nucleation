@@ -26,19 +26,6 @@ history:
     operative thwarting, is left to QUESTION-131. At the reviews
     relayed by the owner on 2026-10-18. Status stays Proposed: the
     construction is well defined, its explanatory role is interpretive.
-- version: 3
-  date: '2026-10-29'
-  note: >-
-    Promoted at the eighth status review (ADR-057), on the owner's
-    assent in the pull request. Its premises CLAIM-368 and TERM-060
-    are Active, no objection is filed, and nothing meets the defeater.
-    THEORY-232 moved from grounds to corroborated_by (ADR-058): the
-    body cites Watson's total-frustration comparison as the measure
-    this claim refines, and his criterion of agency does no work here.
-    Version 2 said: "Status stays Proposed: the construction is well
-    defined, its explanatory role is interpretive." The interpretive
-    part is unchanged, and its relation to operative thwarting stays
-    QUESTION-131's.
 - version: 4
   date: '2026-11-12'
   note: >-
@@ -49,11 +36,7 @@ history:
     set can only fall. No status change.
 - version: 5
   date: '2026-11-23'
-  note: >-
-    Joins the work governance-of-possibility (ADR-144), the owner's
-    manuscript from the exchange "Explain First Contact RL": A48 §2.1 uses
-    it as a step: the compatibility complex, relief as enlargement. No
-    other change.
+  note: metadata
 role: thesis
 warrant: interpretive
 defeated_if: >-

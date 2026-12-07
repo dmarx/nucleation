@@ -13,14 +13,6 @@ statement: >-
   with its own complexity
 version: 3
 history:
-- version: 2
-  date: '2026-11-06'
-  note: >-
-    Promoted at the twenty-sixth status review (ADR-057), at the status review's ruling (the owner delegated these rulings),
-    with THEORY-1375 and CLAIM-578 promoted in the same review. Its grounds
-    are the theorems it cites: Eppstein's Theorem 4 (THEORY-1372), and Ito
-    et al.'s Theorems 1 and 2 and Lemma 3 (THEORY-1375). No objection is on
-    file, and nothing meets the defeat condition. The claim is unchanged.
 - version: 3
   date: '2026-11-23'
   note: >-

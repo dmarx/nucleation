@@ -16,12 +16,6 @@ statement: >-
   corrective evidence at avoidable cost
 version: 10
 history:
-- version: 2
-  date: '2026-10-25'
-  note: >-
-    A dated note added: the approach–avoid game is locally observable as
-    partial monitoring, so the claim's identifiability step is a failure of
-    access. The claim is unchanged.
 - version: 3
   date: '2026-10-25'
   note: >-
@@ -100,25 +94,9 @@ history:
     THEORY-910 and THEORY-915 (QUESTION-325) as "not excluded". The
     question's first line is already this claim's first, so no line is
     added (ADR-085). No other change.
-- version: 9
-  date: '2026-11-24'
-  note: >-
-    Joins the work governance-of-becoming under ADR-104's rule, as
-    stated or used in A49 Article 4 §6 (ADR-147). No change of
-    title or status.
 - version: 10
   date: '2026-11-29'
-  note: >-
-    Promoted to Active at the status review's ruling; the owner asked for
-    this audit on 2026-11-29 and assents by merging (ADR-057). The ruling
-    reads 'may be' as asserting a possibility, as the note of 2026-11-06
-    asked; LEAD-076's model (CASE-346) exhibits the decisive pattern. Its
-    defeated_if is read as not met by CLAIM-924's habit comparison, a
-    stipulated model rather than observed avoidance; CLAIM-924's two
-    readings stay with the owner. QUESTION-045 moves from answers to
-    bears_on, since the question asks for a clinical test of lasting
-    change that this claim does not supply (ADR-060). The claim is
-    unchanged.
+  note: status
 role: thesis
 warrant: interpretive
 defeated_if: >-

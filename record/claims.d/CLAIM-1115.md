@@ -29,12 +29,7 @@ history:
     section says so. No change of title.
 - version: 3
   date: '2026-11-24'
-  note: >-
-    Promoted to Active at the same word (ADR-057): it has no premise,
-    the term it uses, TERM-092, is Active, no objection targets it,
-    nothing meets its defeated_if (the rerun of the four constructions
-    reproduces them), and the constructions were re-derived and checked
-    by a session other than the filer's. The Standing section says so.
+  note: status
 role: thesis
 warrant: demonstrated
 defeated_if: >-

@@ -12,19 +12,9 @@ statement: >-
   for coercion
 version: 3
 history:
-- version: 2
-  date: '2026-11-17'
-  note: >-
-    A dated note: A90 II of the exchange "Assess Depp Heard Abuse"
-    states the general pattern this claim instances, that what may be
-    pursued need not be imposed. No other change.
 - version: 3
   date: '2026-11-18'
-  note: >-
-    Joins the work capability-restraint-relational-freedom
-    (ADR-104), the owner's manuscript from the exchange "Assess
-    Depp Heard Abuse": A49 §5 and §14.2 state its proposition. No other
-    change.
+  note: metadata
 role: thesis
 warrant: interpretive
 defeated_if: >-

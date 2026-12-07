@@ -54,26 +54,9 @@ history:
     adaptation of the interpreter are behaviourally indistinguishable:
     equally persistent, equally transferable, and predicted by the
     same model.
-- version: 5
-  date: '2026-10-29'
-  note: >-
-    Promoted by the tenth status review on the owner's delegated
-    ruling of 2026-10-29: test-time training whose update is discarded
-    after the task is part of what the context supplies, the signal,
-    as CLAIM-074 already states it and A44 §3B's caution about the
-    term allows; the manuscript's §5 sentence that test-time training
-    modifies the decoder is read as a remark about mechanism, which
-    this claim no longer uses. It has no premise and no objection,
-    nothing in the record meets its defeat condition, and THEORY-481
-    (Active) corroborates it. The blocker note above is answered by
-    this ruling. Status Proposed to Active.
 - version: 6
   date: '2026-11-15'
-  note: >-
-    Note of 2026-11-15 added: ReAct (LIT-2652, skimmed in NOTE-1953)
-    is a standard example of improving the signal, not the interpreter: a
-    frozen model takes in facts it did not hold through calls to a Wikipedia
-    API. It fits the distinction and does not test it. No status change.
+  note: note
 role: thesis
 warrant: interpretive
 defeated_if: >-

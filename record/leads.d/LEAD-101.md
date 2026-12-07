@@ -8,13 +8,7 @@ version: 2
 history:
 - version: 2
   date: '2026-12-05'
-  note: >-
-    Flagged in the sweep of the Open leads of 2026-12-05
-    (ADR-171): untried, since the record's reading finds no one
-    has done this study: CASE-405: "No case meets the lead's
-    standard: none holds reputation and benefit fixed" (one scoping
-    search, purposive frame); CLAIM-431: "a test nobody has run". No
-    other change.
+  note: metadata
 stage: idea
 delegation: human
 urgency: medium

@@ -14,11 +14,7 @@ version: 2
 history:
 - version: 2
   date: '2026-10-29'
-  note: >-
-    Note of 2026-10-29 added: Kleinman, Liu and Redding read
-    (NOTE-1403); UN voting and rivalries confirmed as outcomes,
-    with alliances, and the paper's own model is the strategic
-    explanation. The case is unchanged.
+  note: note
 standing: documented
 kind: reported-study
 tags:

@@ -6,28 +6,15 @@ formerly:
 title: 'When does a process that destabilizes a whole''s prevailing pattern improve the organization rather than only disrupt it, and does that depend on others able to build on what it opens and on authority that can move to them?'
 version: 5
 history:
-- version: 2
-  date: '2026-10-23'
-  note: >-
-    Note of 2026-10-23 added: two hidden-profile studies and a
-    meta-analysis, registered, the two studies Unavailable and read from
-    abstracts. The question stays Open; no THEORY is filed.
 - version: 3
   date: '2026-11-04'
   note: >-
     Vocabulary only, under ADR-070: "endorse" in TERM-053's sense now
     reads conferral (TERM-103) or grant (TERM-101). The
     content is unchanged.
-- version: 4
-  date: '2026-11-22'
-  note: >-
-    A dated note added: LEAD-077's run of CASE-158's design. The entry
-    is otherwise unchanged.
 - version: 5
   date: '2026-11-23'
-  note: >-
-    A dated note added: LEAD-180's run of CASE-108. The
-    question is unchanged.
+  note: note
 tags:
 - self-governance
 - social-ontology

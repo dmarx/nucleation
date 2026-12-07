@@ -29,12 +29,7 @@ history:
     ADR-085. No other change.
 - version: 3
   date: '2026-12-07'
-  note: >-
-    Active at the owner's word ("open the follow-up PR as recommended"),
-    in the follow-up to the promotion review of 2026-12-07 (ADR-187;
-    the curation entry of 2026-12-07 08:56, section 10): the review found
-    nothing against holding it, and the premises that held it are now in
-    force.
+  note: status
 tags:
 - moral-psychology
 - cognition

@@ -24,18 +24,9 @@ history:
     At the nucleating-argument line account of 2026-11-07, which read every entry of the line:
     the summary still ended "Proposed.". The term has been Active since
     version 2. No other change.
-- version: 4
-  date: '2026-11-07'
-  note: >-
-    Line nucleating-argument replaced by record-as-apparatus, at the split of that
-    line (ADR-082). No other change.
 - version: 5
   date: '2026-11-25'
-  note: >-
-    Gains the line learning-and-inquiry (atlas scope 01) under ADR-
-    tmpd3ckn: the entry is in that scope's core fiber in the hyperarticle
-    atlas v0.3 (scratch/atlas/atlas-v0.3.md), and each atlas scope is
-    documented as a line. No other change.
+  note: metadata
 tags:
 - epistemology
 - cognition

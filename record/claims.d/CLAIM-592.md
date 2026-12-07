@@ -15,17 +15,6 @@ statement: >-
   actually appear
 version: 3
 history:
-- version: 2
-  date: '2026-11-06'
-  note: >-
-    Promoted at the twenty-seventh status review (ADR-057), at the status
-    review's ruling (the owner delegated these rulings). CASE-206 leaves
-    grounds and illustrates the claim instead: its four points are argued
-    for any finite system, and the vertex is the instance the body works.
-    Its premises, CLAIM-570, CLAIM-581 and CLAIM-574, are Active, no
-    objection is filed, and the argument and the vertex's two cost orders
-    were re-checked, the latter in scratch/formal/case206_check.py.
-    Nothing in the record meets its defeated_if.
 - version: 3
   date: '2026-11-07'
   note: >-

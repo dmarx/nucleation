@@ -22,13 +22,6 @@ history:
     merge, and accept the hidden-bit coarse-graining (THEORY-848,
     added to grounds; CLAIM-399); and Szeidl and Szucs's model as a
     social-science instance of the shape. The claim is unchanged.
-- version: 3
-  date: '2026-10-26'
-  note: >-
-    A dated note added: a second, separately built exact witness on a
-    192-state organization (CASE-164), with Γ = 0.55·H₂(1/3) bits
-    and the zero condition met once the maintenance mode is kept. The
-    claim is unchanged.
 - version: 4
   date: '2026-11-11'
   note: >-
@@ -38,20 +31,6 @@ history:
     TERM-068's sense 1, informational closure, I(X⃗_t; Z_{t+1} |
     Z⃗_t) = 0, the term written 'so that a claim using the word
     says which'. No other change.
-- version: 5
-  date: '2026-11-15'
-  note: >-
-    Note of 2026-11-15 added, from the continuation of the exchange "Explain
-    String Theory" (A8, A22): two small constructions of the claim's point,
-    a hidden mode that a frequency sweep cannot see and two cancelling
-    pathways (CASE-271). They illustrate the claim and add nothing to
-    its weight. No status change.
-- version: 6
-  date: '2026-11-19'
-  note: >-
-    Joins the work cost-structure-of-possibility (ADR-106), the
-    owner's manuscript from the exchange "Topological protection
-    explained": A43 §6 states its proposition. No other change.
 - version: 7
   date: '2026-11-23'
   note: >-

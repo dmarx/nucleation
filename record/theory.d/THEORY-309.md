@@ -11,17 +11,6 @@ statement: >-
   contextuality needs a stronger operational notion of context
 version: 3
 history:
-- version: 2
-  date: '2026-10-19'
-  note: >-
-    Promoted to Active, carrying out the promotion audit's decision
-    (record/promotion-audit/decisions/THEORY-309.yaml, batch 017, ADR-047).
-    The promote_when asked for a primary source stating the general
-    version, which the review proves only for CHSH and NOTE-844 checked by
-    hand. Under ADR-047 v2 (the owner's rule of 2026-10-19), a checked
-    step-by-step re-derivation meets a request for a proof the record does
-    not hold. The general construction is written out below under "The
-    general scenario". The claim is unchanged.
 - version: 3
   date: '2026-11-14'
   note: >-

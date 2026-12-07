@@ -6,26 +6,9 @@ formerly:
 title: 'When cooperation across a relation''s prevailing perspective changes how one party takes the other, does it change only the state of that party''s interpretive organization or also its coupling, how far outcomes may revise the governing interpretation, and can taking part be told experimentally from receiving information of equal favourable content?'
 version: 4
 history:
-- version: 2
-  date: '2026-10-29'
-  note: >-
-    Note of 2026-10-29 added: Paluck, Green and Green and Kalla and
-    Broockman read; neither isolates taking part from receiving
-    information. The question is unchanged.
-- version: 3
-  date: '2026-10-29'
-  note: >-
-    Note of 2026-10-29 added: Scacco and Warren (NOTE-1418) and
-    Lemmer and Wagner (NOTE-1419) read; a behavioural outcome
-    without the information contrast, and a between-study comparison
-    of observing against taking part. The question is unchanged.
 - version: 4
   date: '2026-10-29'
-  note: >-
-    Note of 2026-10-29 added: Cernat 2011 (LIT-1829),
-    registered Unfetched and noted from its abstract, unread;
-    every arm reads a story and none takes part, so the third part
-    still has no within-study test. The question is unchanged.
+  note: note
 tags:
 - social-science
 - complex-systems

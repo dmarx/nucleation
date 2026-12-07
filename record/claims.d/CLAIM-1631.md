@@ -15,14 +15,6 @@ statement: >-
   that its acquisition does not answer
 version: 3
 history:
-- version: 2
-  date: '2026-12-04'
-  note: >-
-    Joins the work contracts-we-become (ADR-169) at its filing, under
-    ADR-104's rule: the prospectus in ChatGPT's factorization of the
-    research program, pasted 2026-12-04, states its proposition (for
-    contracts-we-become, §5 and §10, operational standing and the step to
-    normative standing). No other change.
 - version: 3
   date: '2026-12-07'
   note: >-

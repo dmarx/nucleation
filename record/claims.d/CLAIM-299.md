@@ -17,42 +17,21 @@ history:
     the body cited CLAIM-190 as a current claim; it is Superseded by
     ARG-028, which carries its point. The citation now says so. No other
     change.
-- version: 3
-  date: '2026-11-07'
-  note: >-
-    Line nucleating-argument replaced by records-of-inquiry, at the split of that
-    line (ADR-082). No other change.
 - version: 4
   date: '2026-11-11'
   note: >-
     Reading review of 2026-11-11, by question: bears_on QUESTION-258
     added. The question's text, against a connected, well-supported
     subgraph: "CLAIM-299 separates the properties." No other change.
-- version: 5
-  date: '2026-11-25'
-  note: >-
-    Gains the line scholarly-publishing (atlas scope 15) under ADR-
-    tmpd3ckn: the entry is in that scope's core fiber in the hyperarticle
-    atlas v0.3 (scratch/atlas/atlas-v0.3.md), and each atlas scope is
-    documented as a line. No other change.
 - version: 6
   date: '2026-11-25'
   note: >-
     Joins the work conditions-of-correction (ADR-145): Article 1 of
     A45 in the exchange "Hyper article interpretation" states its
     proposition or uses it as a step, in §3. No other change.
-- version: 7
-  date: '2026-11-25'
-  note: >-
-    Joins the work hyperarticles (ADR-145): Article 3 of A45 in the
-    exchange "Hyper article interpretation" states its proposition or uses
-    it as a step, in §4. No other change.
 - version: 8
   date: '2026-11-25'
-  note: >-
-    Joins the work atlas (ADR-149): the hyperarticle atlas v0.3
-    states its proposition or uses it as a step, in scope 02, scope 15. No
-    other change.
+  note: metadata
 role: thesis
 warrant: demonstrated
 defeated_if: >-

@@ -34,12 +34,7 @@ history:
     the reading to hold for other transformers and leaves that untested.
 - version: 2
   date: '2026-11-15'
-  note: >-
-    Note of 2026-11-15 added: Ravfogel, Yehudai, Bruna and Bietti give a toy
-    regime in which the MLP selects rather than stores, so the memory
-    reading is one regime among others; Ramsauer et al. and Schlag et al.
-    give a lineage for the form, not evidence for the reading. None meets
-    the promote_when or the refuter. No status change.
+  note: note
 tags:
 - representation-learning
 date: '2026-10-27'

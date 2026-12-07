@@ -20,13 +20,6 @@ history:
     The Opinion and Order (ECF No. 83) read; it confirms the case's
     facts, turns the reported nationality holding into the court's,
     and adds the grounds the court rejected.
-- version: 3
-  date: '2026-12-02'
-  note: >-
-    At the line hygiene of 2026-12-02 (ADR-162, after the pilot of
-    #918): carries rightful-power as well, as proposed in the black-
-    sheep sections of the line summaries, rechecked and checked against
-    ADR-085. No other change.
 - version: 4
   date: '2026-12-07'
   note: >-

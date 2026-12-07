@@ -19,21 +19,9 @@ history:
     review (ADR-057). TERM-078 is no longer a term it is stated in:
     the reply rests on CLAIM-434 and TERM-077, and the persistent
     potential only names where the objection survives.
-- version: 3
-  date: '2026-11-26'
-  note: >-
-    Dated note of 2026-11-26 from the exchange "Alignment
-    consequences brainstorm" (ChatGPT, 2026-11-26), U6–A11: A11 §12
-    builds on the claim a division of an apparent objective into
-    four sources and charges the paperclip picture with reifying the
-    fitted one. The claim is unchanged.
 - version: 4
   date: '2026-11-26'
-  note: >-
-    Joins the work organizational-origins-of-misalignment (ADR-152) at
-    its filing, under ADR-104's rule: the outline A11 §IX of the exchange
-    "Alignment consequences brainstorm" uses its proposition as a step.
-    No other change.
+  note: metadata
 role: counter
 warrant: interpretive
 tags:

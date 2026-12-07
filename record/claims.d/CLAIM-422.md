@@ -35,10 +35,6 @@ history:
     procedure. The body's attribution to GAO is corrected as its note of
     2026-10-22 said, and "What it does not say" no longer calls THEORY-140
     Proposed.
-- version: 4
-  date: '2026-11-16'
-  note: >-
-    A dated note added: the National Transportation Safety Board (LIT-2664) read on 2026-11-16, NOTE-2034. No change of status or title.
 - version: 5
   date: '2026-11-23'
   note: >-

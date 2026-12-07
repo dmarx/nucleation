@@ -14,19 +14,6 @@ statement: >-
   first increase the disagreement observed
 version: 5
 history:
-- version: 2
-  date: '2026-10-30'
-  note: >-
-    Promoted by the twenty-third status review (ADR-057), at the status
-    review's ruling (the owner delegated these rulings). THEORY-916 moves
-    from grounds to corroborated_by (ADR-058): the body cites the
-    DeGroot–Friedkin model as the baseline, "a special case", and the
-    argument runs through TERM-077, TERM-078, TERM-064, CASE-124,
-    THEORY-902 and LIT-1482, all Active. `LIT-Jia-2015-1146`, a code that
-    names no document, leaves grounds; Jia et al. is LIT-1146, read
-    through THEORY-916. Its objection to CLAIM-440 is written into that
-    claim. No objection is on file against it, and it has no defeat
-    condition to meet. The claim is unchanged.
 - version: 3
   date: '2026-10-30'
   note: >-
@@ -50,10 +37,7 @@ history:
     contestation". No other change.
 - version: 5
   date: '2026-11-28'
-  note: >-
-    A dated note: A18 §14 of the exchange 'Hyper Palatable Foods
-    Explained' (ChatGPT, 2026-11-28) restates the claim for consensus
-    and offers it as new; the note maps it here. No other change.
+  note: note
 role: counter
 warrant: interpretive
 tags:

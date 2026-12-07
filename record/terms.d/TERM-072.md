@@ -22,30 +22,6 @@ history:
     second, so its selective fictionalism about owners does not extend to
     perspectives. The global-section bullet is narrowed to match
     QUESTION-255's revision.
-- version: 3
-  date: '2026-10-22'
-  note: >-
-    Note of 2026-10-22 added, from the readings of that day: cases that
-    separate the senses, and accounts that bridge them. The definition is
-    unchanged.
-- version: 4
-  date: '2026-10-22'
-  note: >-
-    Note of 2026-10-22 (later) added, from U20-U40 of the exchange
-    "Graph Learning Applications": the owner's statement at U31 that the
-    record's selves are better described as organizational perspectives,
-    and the pressure the exchange put on sense 1 from perspectives with
-    many carriers. The definition and status are unchanged; adoption
-    remains the owner's decision.
-- version: 5
-  date: '2026-10-22'
-  note: >-
-    Note of 2026-10-22 (vocabulary) added, from a proposal the owner
-    relayed that day: the objects a claim about "the same perspective"
-    must choose among, and a candidate restatement of sense 1 that
-    leaves identity, boundaries, persistence and self-maintenance open.
-    The definition and status are unchanged; the usage rule is ADR-050,
-    Proposed.
 - version: 6
   date: '2026-10-29'
   note: >-
@@ -67,12 +43,7 @@ history:
     are unchanged. No other change.
 - version: 8
   date: '2026-12-02'
-  note: >-
-    At the line hygiene of 2026-12-02 (ADR-162, version 5, which
-    applies a summary's proposals to held entries as to Proposed ones):
-    carries organization-of-perspective as well, as proposed in the
-    black-sheep sections of the line summaries, rechecked and checked
-    against ADR-085. No other change.
+  note: metadata
 tags:
 - consciousness
 - self

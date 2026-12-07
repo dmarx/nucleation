@@ -30,10 +30,7 @@ version: 2
 history:
 - version: 2
   date: '2026-10-25'
-  note: >-
-    Note of 2026-10-25 added, from the reading of Isaac (LIT-1361) in
-    NOTE-1163: not a similarity structuralist, and his DKL case bears on
-    the test this THEORY sets, not on its premise. The THEORY is unchanged.
+  note: note
 tags:
 - consciousness
 - phenomenology

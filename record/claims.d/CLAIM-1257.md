@@ -5,13 +5,6 @@ formerly:
 - CLAIM-tmpbucep
 version: 4
 history:
-- version: 2
-  date: '2026-11-26'
-  note: >-
-    Dated note of 2026-11-26 from the exchange "Alignment consequences
-    brainstorm" (ChatGPT, 2026-11-26): The owner's U4 and A6 §1's history of
-    shareholder value; Jensen and Meckling registered unread. No other
-    change.
 - version: 3
   date: '2026-12-02'
   note: >-
@@ -21,11 +14,7 @@ history:
     ADR-085. No other change.
 - version: 4
   date: '2026-12-07'
-  note: >-
-    Active in the promotion review of 2026-12-07 (ADR-187; the
-    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
-    652". A manuscript's argument works it in, so its wording is adopted,
-    and the review found nothing on the record against holding it.
+  note: status
 role: thesis
 warrant: interpretive
 defeated_if: >-

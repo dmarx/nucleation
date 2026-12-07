@@ -14,13 +14,6 @@ statement: >-
   separate score buys nothing
 version: 3
 history:
-- version: 2
-  date: '2026-11-23'
-  note: >-
-    Promoted to Active at the status review's ruling (the owner delegated
-    these rulings; ADR-057): its ground CASE-420 went Active at this
-    review; the defeat condition is not met on the rerun. The choice
-    between its Readings A and B for CLAIM-281 stays with the owner.
 - version: 3
   date: '2026-11-23'
   note: >-

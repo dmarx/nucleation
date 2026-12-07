@@ -6,24 +6,6 @@ formerly:
 title: 'The imagined owner'
 version: 7
 history:
-- version: 2
-  date: '2026-10-21'
-  note: >-
-    Note of 2026-10-21 added, from the exchange on experience and
-    interpretation: its converse arm (integration varied, self-model held)
-    and a proposed third factor, grounding. The case is unchanged.
-- version: 3
-  date: '2026-10-23'
-  note: >-
-    Note of 2026-10-23 added: two classic results on reported
-    authorship. The proposal is unchanged.
-- version: 4
-  date: '2026-10-29'
-  note: >-
-    Note of 2026-10-29 added: Johansson et al. read (NOTE-1398);
-    reasons for unchosen outcomes are indistinguishable from real
-    ones, but ordinary reasons are not shown to be confabulated. The
-    design is unchanged.
 - version: 5
   date: '2026-10-29'
   note: >-
@@ -38,10 +20,7 @@ history:
     draws_on (ADR-095). No other change.
 - version: 7
   date: '2026-11-22'
-  note: >-
-    Note of 2026-11-22 added, from LEAD-134: the design is now built and
-    run as an executed study (CASE-376, variant_of this case),
-    with the main threat met. The design here is unchanged.
+  note: note
 standing: stipulated
 kind: proposed-study
 tags:

@@ -24,12 +24,7 @@ history:
     change of status or statement.
 - version: 3
   date: '2026-12-02'
-  note: >-
-    Carries will-organization as well, at ADR-085: it bears on
-    QUESTION-364, whose first line is will-organization, so it takes
-    part in that line's argument. Applied in the ADR-085 sweep of
-    2026-12-02, which brought the record into line with the rule. No
-    other change.
+  note: metadata
 role: thesis
 warrant: demonstrated
 defeated_if: >-

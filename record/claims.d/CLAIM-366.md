@@ -12,19 +12,9 @@ statement: >-
   is invariant only with the metric pulled back
 version: 3
 history:
-- version: 2
-  date: '2026-10-26'
-  note: >-
-    A dated note added: T24 of the exchange "Experimental Infrastructure
-    Review" restricted g_kᵀg_j to Euclidean gradient descent and added a
-    separate caveat for Adam; the two are one fact, since a constant
-    preconditioner is gradient descent in another chart (checked). The
-    claim is unchanged.
 - version: 3
   date: '2026-10-29'
-  note: >-
-    Note of 2026-10-29 added, from the reading of Désidéri's MGDA
-    note (NOTE-1401). The claim is unchanged.
+  note: note
 role: thesis
 warrant: demonstrated
 defeated_if: >-

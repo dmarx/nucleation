@@ -32,11 +32,7 @@ history:
     gave about half where the filer's gave a quarter. No other change.
 - version: 4
   date: '2026-12-05'
-  note: >-
-    Flagged at the owner's direction of 2026-12-05 (ADR-171):
-    publishable, a demonstrated result held Active that a
-    publication lead on robust compatibility and shared budgets
-    would write up. No other change.
+  note: metadata
 role: thesis
 warrant: demonstrated
 defeated_if: >-

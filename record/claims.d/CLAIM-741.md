@@ -21,17 +21,7 @@ history:
     part in its argument: bears_on QUESTION-486. No other change.
 - version: 3
   date: '2026-12-07'
-  note: >-
-    Active in the promotion review of 2026-12-07 (ADR-187; the
-    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
-    652". A manuscript's argument works it in, so its wording is adopted,
-    and the review found nothing on the record against holding it. The
-    review's note: The second-session recheck has been done (LEAD-252
-    rerun, 2026-11-25). The remaining objection, the outcome-only reading
-    of rights of refusal, is untested and not filed, so nothing on the
-    record argues it. Its ground CASE-283 is Proposed. Needs a LEAD, or a
-    filed counter that is then answered: the outcome-only reading of
-    rights of refusal.
+  note: status
 role: thesis
 warrant: demonstrated
 defeated_if: >-

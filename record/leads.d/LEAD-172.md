@@ -8,11 +8,7 @@ version: 2
 history:
 - version: 2
   date: '2026-12-05'
-  note: >-
-    Flagged in the sweep of the Open leads of 2026-12-05
-    (ADR-171): untried, since the record's reading finds no one
-    has done this study: QUESTION-275: "The prospective arm is still
-    undone in the literature the record holds." No other change.
+  note: metadata
 stage: specified
 delegation: agent
 urgency: high

@@ -49,15 +49,7 @@ history:
     (README, narrowing kind 3).
 - version: 4
   date: '2026-11-24'
-  note: >-
-    Promoted to Active at the same word (ADR-057): its premise CLAIM-577
-    is Active, its ground CASE-315 is promoted in this pass (rerun
-    2026-11-24 by a session other than the filer's: results reproduce
-    byte for byte and its 13 tests pass, among them
-    test_loss_probability_formula, which checks step 2's 1 − ∏(1 − q_t)
-    within sampling error), the term it uses, TERM-109, is Active, no
-    objection targets it, and nothing meets its defeated_if. Steps 1 to
-    4 re-derived from the rule in this pass.
+  note: status
 role: thesis
 warrant: demonstrated
 defeated_if: >-

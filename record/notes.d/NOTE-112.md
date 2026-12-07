@@ -18,10 +18,7 @@ history:
     disagreed.
 - version: 3
   date: '2026-10-20'
-  note: >-
-    A dated note under Bearing on the record: one of the cited accounts,
-    Chalmers and McQueen, has been read in part (NOTE-1012), and the
-    paper's representation of it checked. The reading is unchanged.
+  note: note
 date: '2026-09-26'
 summary: >-
   A closure principle has two tacit parameters, its domain and its

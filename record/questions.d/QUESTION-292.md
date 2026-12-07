@@ -8,10 +8,7 @@ version: 2
 history:
 - version: 2
   date: '2026-10-29'
-  note: >-
-    Note of 2026-10-29 added: the RefraMED monograph (NOTE-1421)
-    as a worked case of THEORY-053's standard, met on neither leg.
-    The answer is unchanged.
+  note: note
 tags:
 - psychopathology-and-treatment
 - complex-systems

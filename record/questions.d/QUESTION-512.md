@@ -8,10 +8,7 @@ version: 2
 history:
 - version: 2
   date: '2026-12-07'
-  note: >-
-    Answered, at the owner's word in the promotion review of 2026-12-07:
-    "mark the eight questions Answered". Its answer CLAIM-839 is Active
-    from the same change (ADR-049).
+  note: status
 tags:
 - representation-learning
 - learning-theory

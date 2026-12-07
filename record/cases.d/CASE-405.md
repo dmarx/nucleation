@@ -20,14 +20,6 @@ history:
     coding rules, the case and event tables, the coefficients read, the
     summary script, its tests and the results are committed under
     scratch/studies/lead-101/.
-- version: 2
-  date: '2026-11-26'
-  note: >-
-    Dated note of 2026-11-26 from the exchange "Alignment
-    consequences brainstorm" (ChatGPT, 2026-11-26), U5–A8: A8 uses
-    the Purdue sub-case for a different mechanism, jurisdiction over
-    clinical judgment; the DOJ release of 2020 is registered. The
-    study is unchanged.
 - version: 3
   date: '2026-11-29'
   note: >-

@@ -8,10 +8,7 @@ version: 2
 history:
 - version: 2
   date: '2026-12-05'
-  note: >-
-    Note of 2026-12-05 added: the owner's case CASE-453, a proposed
-    scheme merge caught by the decision that had rejected it, bears on
-    part 2. The question is unchanged.
+  note: note
 tags:
 - design-rationale
 - databases

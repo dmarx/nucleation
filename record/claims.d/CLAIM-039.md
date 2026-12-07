@@ -10,15 +10,6 @@ statement: >-
   experience
 version: 6
 history:
-- version: 2
-  date: '2026-10-23'
-  note: >-
-    Status Deferred → Proposed at the owner's word, 2026-10-23, answering
-    the reading of corporate psychopathy that conceded a corporation could
-    show only psychopathy's conduct: "one of the specific things our
-    framework equips us to do is to assign affect to corporation-like
-    things". The claim's notes had left reopening the line to the owner.
-    Used the same day as a premise of CLAIM-432.
 - version: 3
   date: '2026-10-29'
   note: >-
@@ -36,22 +27,9 @@ history:
     The summary names CLAIM-355 among the claims resting on it,
     since CLAIM-355's rests_on was written on 2026-11-11. No other
     change.
-- version: 5
-  date: '2026-11-24'
-  note: >-
-    Joins the work governance-of-becoming under ADR-104's rule, as
-    stated or used in A49 Article 4 abstract, §1 (ADR-147). No
-    change of title or status.
 - version: 6
   date: '2026-11-29'
-  note: >-
-    Status Proposed → Active at the status review's ruling; the owner
-    asked for this audit on 2026-11-29 and assents by merging (ADR-057).
-    THEORY-101, named in the notes as the objection to answer first,
-    carries no objects_to edge and its title is the origin thesis; the
-    identity it reports is answered in the note of this date. Summary
-    sentence was: The objection to answer first is THEORY-101's identity
-    of valence with a felt state.
+  note: status
 role: thesis
 warrant: interpretive
 defeated_if: >-

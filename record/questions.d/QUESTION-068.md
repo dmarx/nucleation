@@ -17,10 +17,6 @@ history:
     contains the competence and control conditions" among what would
     answer it. That makes it a part of the ownership question. Both
     are on the authenticity line, so no line changes. No other change.
-- version: 3
-  date: '2026-11-16'
-  note: >-
-    A dated note added: Zeiser (LIT-2666) read on 2026-11-16, NOTE-2007. No change of status or title.
 - version: 4
   date: '2026-11-17'
   note: >-

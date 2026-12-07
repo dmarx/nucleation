@@ -14,13 +14,6 @@ statement: >-
   indifferent when she takes another
 version: 3
 history:
-- version: 2
-  date: '2026-10-21'
-  note: >-
-    Note of 2026-10-21 added, from the reading of Bergemann and Morris
-    (NOTE-1034): THEORY-844 is this result's many-player
-    generalization with information of the receivers' own. The account is
-    unchanged.
 - version: 3
   date: '2026-11-11'
   note: >-

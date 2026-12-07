@@ -22,20 +22,9 @@ history:
     CLAIM-403 and CLAIM-466 are Active; its ADR-075 separating case
     answers the "only restates" horn of its defeated_if, and the other
     horn is not met.
-- version: 3
-  date: '2026-11-23'
-  note: >-
-    Joins the work governance-of-possibility (ADR-144), the owner's
-    manuscript from the exchange "Explain First Contact RL": A48 §4.1
-    states it: the filter classifies its own inputs. No other change.
 - version: 4
   date: '2026-12-02'
-  note: >-
-    At the line hygiene of 2026-12-02 (ADR-162, version 5, which
-    applies a summary's proposals to held entries as to Proposed ones):
-    carries governing-possibility as well, as proposed in the black-
-    sheep sections of the line summaries, rechecked and checked against
-    ADR-085. No other change.
+  note: metadata
 role: thesis
 warrant: interpretive
 defeated_if: An organization whose classification of signal against noise

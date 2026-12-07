@@ -29,12 +29,7 @@ history:
     about" as what the agent is moved to promote. The title is unchanged.
 - version: 3
   date: '2026-12-02'
-  note: >-
-    At the line hygiene of 2026-12-02 (ADR-162, version 5, which
-    applies a summary's proposals to held entries as to Proposed ones):
-    carries flourishing-and-meaning as well, as proposed in the black-
-    sheep sections of the line summaries, rechecked and checked against
-    ADR-085. No other change.
+  note: metadata
 role: counter
 warrant: interpretive
 defeated_if: >-

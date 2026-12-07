@@ -34,16 +34,6 @@ history:
     the body cites it only under "Where it bears", and the case and
     the prejudice condition the claim uses are THEORY-327's. The claim
     is unchanged.
-- version: 5
-  date: '2026-10-29'
-  note: >-
-    Promoted by the thirteenth status review (ADR-057), at the status
-    review's ruling (the owner delegated these rulings). Its premises
-    CLAIM-277 and CLAIM-330 and its ground THEORY-327 are Active. No
-    objection is filed, and nothing in the record meets its defeated_if.
-    A bullet now says that it uses Fricker's account as THEORY-327 states
-    it, not its truth, which is QUESTION-322's. Status Proposed to
-    Active. The claim is unchanged.
 - version: 6
   date: '2026-11-04'
   note: >-
@@ -60,10 +50,6 @@ history:
     testimonial injustice as a trust loop, whose reflexive case the question
     asks, and says the question "needs a prejudice, not only a grammar".
     Reading review of 2026-11-11, by question. No other change.
-- version: 8
-  date: '2026-11-16'
-  note: >-
-    A dated note added: Ensign et al. (LIT-2688) read on 2026-11-16, NOTE-2025. No change of status or title.
 - version: 9
   date: '2026-11-17'
   note: >-
@@ -71,11 +57,7 @@ history:
     on this claim, for its loop form.
 - version: 10
   date: '2026-11-28'
-  note: >-
-    A dated note: A20 §10 of the exchange 'Hyper Palatable Foods
-    Explained' (ChatGPT, 2026-11-28) adds a participation-cost loop
-    beside the trust loop and keeps the claim's limit. No other
-    change.
+  note: note
 role: thesis
 warrant: interpretive
 defeated_if: >-

@@ -12,18 +12,6 @@ statement: >-
   the islands was settled between states
 version: 4
 history:
-- version: 2
-  date: '2026-10-29'
-  note: >-
-    Note of 2026-10-29 added: the ICJ advisory opinion and the Human
-    Rights Watch report read (NOTE-1361, NOTE-1365);
-    Jeffery's works Unavailable. The case is unchanged.
-- version: 3
-  date: '2026-10-29'
-  note: >-
-    Note of 2026-10-29 added: Bancoult No 1 registered, Unfetched
-    (LIT-1832); the quotations of the UK files stay at Human
-    Rights Watch's remove. The case is unchanged.
 - version: 4
   date: '2026-11-11'
   note: >-

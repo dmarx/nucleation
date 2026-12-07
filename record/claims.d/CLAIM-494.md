@@ -25,11 +25,7 @@ history:
     them. The body keeps both citations. The text is unchanged.
 - version: 3
   date: '2026-12-02'
-  note: >-
-    At the line hygiene of 2026-12-02 (ADR-162, after the pilot of
-    #918): carries flourishing-and-meaning as well, as proposed in the
-    black-sheep sections of the line summaries, rechecked and checked
-    against ADR-085. No other change.
+  note: metadata
 role: counter
 warrant: empirical
 tags:

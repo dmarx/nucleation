@@ -29,19 +29,9 @@ history:
     an incidental case needs no powerless group, and that structural,
     pre-emptive testimonial injustice bears on part 1. THEORY-327
     and THEORY-326 are named. The question stays open.
-- version: 4
-  date: '2026-10-21'
-  note: >-
-    Note of 2026-10-21 added, from the exchange of 2026-10-20 on effective
-    description, agency and legibility: A24 read this question right and
-    drew its feedback chain for the record's own registry and filing, which
-    is CLAIM-181 and CLAIM-182; CLAIM-406 connects the Fricker readings
-    to the distributed-agency line. Extended the same day from the readings of Kay et al. and Collins, neither of which tests the question. The question is unchanged.
 - version: 5
   date: '2026-11-07'
-  note: >-
-    Line nucleating-argument replaced by record-as-apparatus, at the split of that
-    line (ADR-082). No other change.
+  note: metadata
 tags:
 - epistemology
 - design-rationale

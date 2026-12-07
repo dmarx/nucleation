@@ -36,10 +36,7 @@ history:
     rare", and the mechanistic support is promised for the next article.
 - version: 2
   date: '2026-10-27'
-  note: >-
-    A dated note added: the next article, which the text calls not held, was
-    registered and read on 2026-10-27 as LIT-1629 (Curve Circuits).
-    Neither promote_when condition is met, and the account stays Proposed.
+  note: note
 tags:
 - representation-learning
 date: '2026-10-27'

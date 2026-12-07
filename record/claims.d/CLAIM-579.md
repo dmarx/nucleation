@@ -20,22 +20,6 @@ history:
     field over configurations", which is what a reserve held is, not the
     slack a transition needs; it now names TERM-106's reconfiguration
     reserve, and the body ties the reserve to the term's one-sided slack.
-- version: 3
-  date: '2026-11-06'
-  note: >-
-    Promoted at the twenty-seventh status review (ADR-057), at the status
-    review's ruling (the owner delegated these rulings); an interpretive
-    thesis, listed for the owner. Its premises, THEORY-1418 and TERM-106,
-    are Active, no objection is filed, and nothing in the record meets its
-    defeated_if: no entry shows the cited cases to be nonfungibility and
-    nothing more, and no organizational case shows slack reaching the
-    bottleneck whenever its total suffices. Its defeat clause and its
-    section on nonfungibility cited TERM-105 for a vector of resource
-    types; TERM-105 sorts constraints by what function of a path they
-    bound, not resources by kind, so both now name the separately held
-    resources of CLAIM-585. The old clause read: "A showing that the cases
-    cited are all cases of nonfungible resources and nothing more, so that
-    a vector of resource types (TERM-105) already says what location adds".
 - version: 4
   date: '2026-11-23'
   note: >-

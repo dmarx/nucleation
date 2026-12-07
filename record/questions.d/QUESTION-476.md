@@ -30,11 +30,7 @@ history:
     of status or title.
 - version: 5
   date: '2026-11-22'
-  note: >-
-    A dated note added: the SRE example postmortem, the SRE workbook
-    chapter and the reports of the Tempe prosecution read for LEAD-189,
-    each with bears_on this question; a claim, two objections and a
-    specimen filed in answer. No change of status or title.
+  note: note
 tags:
 - society-and-governance
 - ethics

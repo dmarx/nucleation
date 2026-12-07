@@ -6,20 +6,9 @@ formerly:
 title: 'Build signalling estimators with bias correction and a stated sampling error, or a signalling test with a stated null, and apply them to the published systems with their occurrence counts'
 version: 3
 history:
-- version: 2
-  date: '2026-11-22'
-  note: >-
-    A dated note records what the worker for this lead did on
-    2026-11-22: the estimators, interval and test (CLAIM-937), their
-    check by enumeration and simulation and the application to LIT-842's
-    printed systems (CASE-359), and why LIT-851 could not be used.
-    Status and stage unchanged; marking it done is the owner's.
 - version: 3
   date: '2026-12-05'
-  note: >-
-    Flagged in the sweep of the Open leads of 2026-12-05
-    (ADR-171): novelty-unchecked, since nothing the record
-    holds says what others have done on it. No other change.
+  note: metadata
 stage: idea
 delegation: human
 urgency: medium

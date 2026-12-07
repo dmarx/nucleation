@@ -10,10 +10,7 @@ version: 2
 history:
 - version: 2
   date: '2026-11-26'
-  note: >-
-    Dated note of 2026-11-26 from the exchange "Alignment consequences
-    brainstorm" (ChatGPT, 2026-11-26): A4 §16's added requirement on the
-    status quo and A5's widening. The question stays open.
+  note: note
 tags:
 - society-and-governance
 - ethics

@@ -6,19 +6,9 @@ formerly:
 title: 'What is the time-lagged form of the block criterion, for a collective whose members are weakly coupled at every instant but strongly connected through time-respecting paths of transmission, across generations and through stored artifacts?'
 version: 3
 history:
-- version: 2
-  date: '2026-11-11'
-  note: >-
-    A dated note added citing QUESTION-222, which holds the same gap
-    (CLAIM-157's time-lagged block test) from the side of reduced
-    dynamics. Reported by the synthesis review of 2026-11-11
-    (seventh round). No other change.
 - version: 3
   date: '2026-11-22'
-  note: >-
-    Note of 2026-11-22 added: a lagged, priced block test built and run
-    on CASE-101's populations (CASE-347, CLAIM-926, LEAD-026).
-    The question is unchanged.
+  note: note
 tags:
 - individuation
 - network-science

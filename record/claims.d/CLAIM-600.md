@@ -94,12 +94,6 @@ history:
     among them named by the claim it returned to; its standing is kept,
     Current becoming Active. The synthesis's own history stays on
     SYNTHESIS-010.
-- version: 6
-  date: '2026-11-10'
-  note: >-
-    Moves from readiness to transient-support, at the split of
-    readiness (ADR-087, 2026-11-10): the entry is in that
-    part's account. No other change.
 - version: 7
   date: '2026-11-11'
   note: >-
@@ -157,13 +151,7 @@ history:
     change.
 - version: 11
   date: '2026-12-02'
-  note: >-
-    At the line hygiene of 2026-12-02 (ADR-162, version 5, which
-    applies a summary's proposals to held entries as to Proposed ones):
-    bears on QUESTION-462; and carries flourishing-and-meaning as
-    ADR-085 then requires, as proposed in the black-sheep sections of
-    the line summaries, rechecked and checked against ADR-085. No other
-    change.
+  note: metadata
 role: thesis
 warrant: interpretive
 defeated_if: >-

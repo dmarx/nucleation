@@ -17,11 +17,7 @@ history:
     question is unchanged. No other change.
 - version: 3
   date: '2026-12-02'
-  note: >-
-    At the line hygiene of 2026-12-02 (ADR-162, after the pilot of
-    #918): carries distributed-agency as well, as proposed in the black-
-    sheep sections of the line summaries, rechecked and checked against
-    ADR-085. No other change.
+  note: metadata
 tags:
 - emotion-and-affect
 - learning-theory

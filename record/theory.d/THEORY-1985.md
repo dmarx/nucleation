@@ -20,13 +20,7 @@ version: 2
 history:
 - version: 2
   date: '2026-12-07'
-  note: >-
-    Promoted to Active on 2026-12-07 by the assistant's judgement of
-    stability, at the owner's word that promote_when is a guide and the
-    record decides for itself whether a reading is stable: canonical
-    (Grossman and Hart 1986, cited for the 2016 Nobel prize), read in
-    full; the incomplete-contracts account is standard. Its promote_when
-    is not met as written.
+  note: status
 tags:
 - game-theory
 - society-and-governance

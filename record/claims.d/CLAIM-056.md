@@ -51,9 +51,7 @@ history:
     whose body never uses it. The claim is unchanged.
 - version: 5
   date: '2026-11-20'
-  note: >-
-    A dated note: CLAIM-773 says when this bound is tight. No change
-    of status or title.
+  note: note
 role: thesis
 warrant: interpretive
 defeated_if: >-

@@ -35,12 +35,7 @@ history:
     found the edge misplaced. No change to the statement.
 - version: 3
   date: '2026-12-07'
-  note: >-
-    Active with the split of QUESTION-268 (ADR-049), at the owner's word
-    ("split 555 and 268, leave 550 open"), in the follow-up to the
-    promotion review of 2026-12-07, in the promotion review of 2026-12-07
-    (ADR-187), where it was held back only by the Open question it
-    answered. answers moved from QUESTION-268 to QUESTION-601.
+  note: status
 role: thesis
 warrant: interpretive
 defeated_if: >-

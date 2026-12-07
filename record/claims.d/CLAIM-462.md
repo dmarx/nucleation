@@ -18,67 +18,18 @@ history:
     without naming, after TERM-085 version 2 said whose correctability
     it is (twelfth status review, ADR-057). The title, defeater and
     status are unchanged.
-- version: 3
-  date: '2026-10-29'
-  note: >-
-    Promoted by the fifteenth status review (ADR-057), at the status
-    review's ruling (the owner delegated these rulings). Its premises
-    CLAIM-422 and CLAIM-099 and its grounds CASE-176, CASE-175 and
-    CASE-170 are Active, it uses TERM-085, which is Active, no objection
-    is filed, and nothing in the record meets its defeated_if; Cover's
-    account of judicial words made deeds through others (NOTE-1384) holds
-    a version of it for courts. The last bullet of "What it does not say"
-    read: That it is new. Cover (LIT-1601) on interpretation and
-    enforcement, Pettit (LIT-1614) on contestability, Hillebrecht
-    (LIT-1607) and Rosenberg (LIT-1615) on compliance and courts' limits,
-    all unread, may hold it already. It now says Cover is read and the
-    other three are Unavailable, as the note of 2026-10-29 said. Title and
-    defeater are unchanged.
-- version: 4
-  date: '2026-11-11'
-  note: >-
-    A dated note added: the note of 2026-10-29 that ends "stays
-    Proposed" was written the day the fifteenth status review
-    promoted the claim, and it is Active. Reported by the synthesis
-    review of 2026-11-11 (seventh round). No other change.
-- version: 5
-  date: '2026-11-15'
-  note: >-
-    A dated note added from the exchange "Assess Depp Heard Abuse"
-    (2026-11-15): A's syntheses (A30 §10, A35) restate this claim, and a
-    throughput claim filed from the same exchange (CLAIM-705) gives one
-    arithmetic route to it. Title, defeater and status unchanged.
-- version: 6
-  date: '2026-11-16'
-  note: >-
-    A dated note added: Cuéllar (LIT-2706) read on 2026-11-16, NOTE-2029. No change of status or title.
-- version: 7
-  date: '2026-11-16'
-  note: >-
-    A dated note added: Bovens and Zouridis (LIT-2661) read on 2026-11-16, NOTE-2030. No change of status or title.
 - version: 8
   date: '2026-11-17'
   note: >-
     A dated note: A23 §3 and A33 §1 and §4 of the exchange "Assess
     Depp Heard Abuse" give volume and rate as a route by which action
     outruns correction. No other change.
-- version: 9
-  date: '2026-11-18'
-  note: >-
-    Joins the work capability-restraint-relational-freedom
-    (ADR-104), the owner's manuscript from the exchange "Assess
-    Depp Heard Abuse": A49 §9 and §10 state its proposition. No other
-    change.
 - version: 10
   date: '2026-11-23'
   note: >-
     Joins the work governance-of-possibility (ADR-144), the owner's
     manuscript from the exchange "Explain First Contact RL": A48 §13
     states it: action capacity without correctability. No other change.
-- version: 11
-  date: '2026-11-28'
-  note: >-
-    Dated note of 2026-11-28 from the exchange "Hyper Palatable Foods Explained" (ChatGPT, 2026-11-28), U10–A16. No other change.
 - version: 12
   date: '2026-12-02'
   note: >-

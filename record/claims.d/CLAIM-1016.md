@@ -13,20 +13,9 @@ statement: >-
   belongs in the joint inquiry relation as a third cost on the shared budget
 version: 3
 history:
-- version: 2
-  date: '2026-11-28'
-  note: >-
-    A dated note: A20 §9 of the exchange 'Hyper Palatable Foods
-    Explained' (ChatGPT, 2026-11-28) sets standing grants beside
-    psychological safety as two parts of one cost landscape. No other
-    change.
 - version: 3
   date: '2026-12-07'
-  note: >-
-    Active in the promotion review of 2026-12-07 (ADR-187; the
-    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
-    652". A manuscript's argument works it in, so its wording is adopted,
-    and the review found nothing on the record against holding it.
+  note: status
 role: thesis
 warrant: interpretive
 defeated_if: >-

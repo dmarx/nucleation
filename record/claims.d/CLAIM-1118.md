@@ -17,13 +17,6 @@ defeated_if: >-
   An error in the derivation below, for d_μ and coverage as A62b §3
   defines them. Not defeated by another metric: the claim is about A62b's.
 history:
-- version: 2
-  date: '2026-12-02'
-  note: >-
-    Carries realizability as well, at ADR-085: it bears on QUESTION-529,
-    whose first line is realizability, so it takes part in that line's
-    argument. Applied in the ADR-085 sweep of 2026-12-02, which brought
-    the record into line with the rule. No other change.
 - version: 3
   date: '2026-12-02'
   note: >-

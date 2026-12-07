@@ -17,24 +17,6 @@ statement: >-
   capacity while it forms
 version: 8
 history:
-- version: 2
-  date: '2026-11-06'
-  note: >-
-    Promoted at the twenty-sixth status review (ADR-057), at the status
-    review's ruling (the owner delegated these rulings); interpretive, so
-    listed for the owner. Every premise is Active, no objection is on
-    file, and nothing in the record meets its defeat condition: no entry
-    counts a reweighting of regimes with no new distinction or channel as
-    self-formation (TERM-099 leaves that open), and CASE-191 passes the
-    first test in a model. CASE-161, LIT-582 and THEORY-1119 leave grounds:
-    the body never uses them, and CASE-161 is reached through CLAIM-522.
-- version: 3
-  date: '2026-11-10'
-  note: >-
-    Carries distributed-agency as well, at ADR-085: the entry takes
-    part in that line's argument, since it bears on QUESTION-133 and
-    QUESTION-282, a question of that line. Found by the lint sweep of
-    2026-11-10 as a `rests_on` step across lines. No other change.
 - version: 4
   date: '2026-11-18'
   note: >-
@@ -65,12 +47,6 @@ history:
     this one; the four that cite it complement it, and CLAIM-544's use,
     "self-formation ... that adds a channel or a distinction", reads as
     one route. Status unchanged.
-- version: 6
-  date: '2026-11-21'
-  note: >-
-    A dated note: First Contact, read locally (NOTE-2236), is a case of
-    the new-channel route that runs neither of this claim's tests. No change
-    of status or title.
 - version: 7
   date: '2026-11-25'
   note: >-
@@ -79,12 +55,7 @@ history:
     proposition or uses it as a step, in §6. No other change.
 - version: 8
   date: '2026-12-04'
-  note: >-
-    Joins the work identity-and-development-of-organization (ADR-169)
-    at its filing, under ADR-104's rule: the prospectus in ChatGPT's
-    factorization of the research program, pasted 2026-12-04, states its
-    proposition (for identity-and-development-of-organization, §7,
-    differentiation and self-formation). No other change.
+  note: metadata
 role: thesis
 warrant: interpretive
 defeated_if: >-

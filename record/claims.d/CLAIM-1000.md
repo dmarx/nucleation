@@ -21,16 +21,7 @@ history:
     executed study CASE-401.
 - version: 2
   date: '2026-11-24'
-  note: >-
-    Promoted to Active at the owner's word of 2026-11-24 ("promote the
-    ten", under the dialectic regime; ADR-057): its premise CLAIM-947 is
-    Active, no objection targets it, and nothing meets its defeated_if.
-    The derivation is in CASE-401, whose code
-    (scratch/studies/lead-015/) was rerun on 2026-11-24 by a session
-    other than the filer's: the 14 tests pass and every results file
-    reproduces except timings, including the 1,802 of 1,802 random
-    parameter sets on which the condition agrees with the nonlinear map.
-    CASE-401 is promoted in the same pass.
+  note: status
 role: thesis
 warrant: demonstrated
 defeated_if: >-

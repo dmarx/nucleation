@@ -6,21 +6,9 @@ formerly:
 title: 'What forms of continuity must a person keep to remain capable of governing changes in their own practical organization, and which of those forms can other processes, other people or the environment supply?'
 version: 3
 history:
-- version: 2
-  date: '2026-11-11'
-  note: >-
-    Moves from will-organization to organizational-normativity, at
-    the split of will-organization (ADR-089, 2026-11-11): the
-    entry is in the account of normative judgment about
-    organizations. No relation supplies will-organization to it
-    (ADR-085). No other change.
 - version: 3
   date: '2026-12-02'
-  note: >-
-    At the line hygiene of 2026-12-02 (ADR-162, after the pilot of
-    #918): carries will-organization as well, as proposed in the black-
-    sheep sections of the line summaries, rechecked and checked against
-    ADR-085. No other change.
+  note: metadata
 tags:
 - self-governance
 - neuroscience

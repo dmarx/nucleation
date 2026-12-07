@@ -24,20 +24,7 @@ history:
     copy, run at commit 28a3708c1 and reproduced.
 - version: 2
   date: '2026-11-24'
-  note: >-
-    Promoted to Active at the owner's word of 2026-11-24 ("promote the
-    ten", under the dialectic regime; ADR-057, status-review README
-    section 2): a CASE goes Active when it is demonstrated, and its run
-    has been checked by a session other than its filer's. The study was
-    run and reproduced at filing; the fact-check of the manuscript
-    governance-of-possibility, by a reader who did not write it
-    (2026-11-23), reran study.py in a copy (results.json reproduced in
-    every field but runtime_s, results.md identical) and its 24 tests
-    (all pass); this pass reran it again on 2026-11-24 from a copy, with
-    the same result. This arm runs in the same code and the same run as
-    CASE-412. The wording is unchanged but for the summary's sentence on
-    its standing, which said it "stays Proposed until a status review
-    rules that it is demonstrated".
+  note: status
 standing: documented
 kind: executed-study
 tags:

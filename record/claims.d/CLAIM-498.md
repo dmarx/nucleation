@@ -12,17 +12,7 @@ version: 2
 history:
 - version: 2
   date: '2026-11-15'
-  note: >-
-    Note of 2026-11-15 added: Zhou et al. (2024), LIT-2646, read in
-    NOTE-1973, assert the step from weight averaging to feature
-    averaging and measure it for soups of 5 CIFAR-10 and 10 ImageNet
-    ViT-B/32 fine-tunes, finding approximate equality; THEORY-1890
-    corroborates the claim. SWA iterates and decoder-only language models
-    are not measured. In the summary, the sentence "No source measured or
-    asserts it: it is the record's step from pairs to many-model averages,
-    and its defeater is the averaging half of the old promote_when.", now
-    false, is replaced by one naming the reading and what it leaves. No
-    status change.
+  note: note
 role: thesis
 warrant: interpretive
 defeated_if: >-

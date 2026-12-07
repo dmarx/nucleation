@@ -22,13 +22,7 @@ history:
     and the measure–metric distinction.
 - version: 2
   date: '2026-11-23'
-  note: >-
-    Promoted to Active at the status review's ruling (the owner delegated
-    these rulings; ADR-057): uses TERM-134 dropped: the body speaks of
-    graded predicates generally, not of TERM-134's predicates of an entry;
-    a demonstrated construction from standard theorems (Riesz-Markov, the
-    axioms of an integral probability metric) with no premise held back
-    and nothing objecting.
+  note: status
 role: thesis
 warrant: demonstrated
 defeated_if: >-

@@ -13,15 +13,6 @@ history:
     of MultiDiffusion and Multi-LoRA composition: the third mechanism has
     two published forms and A45's a third, and two results bear against the
     no branch in its time-averaged form. The question stays Open.
-- version: 2
-  date: '2026-10-26'
-  note: >-
-    A dated note added: the lab's v2.8 (dmarx/PerspectiveLab@c54617e) builds
-    the convex-share mechanism and a sequential mode, and measures a
-    perspective's exclusion effect apart from its grant; most of the
-    measured rise is a concept only that perspective writes. The other two
-    mechanisms are not built and the matched-budget comparison is not run.
-    The question is unchanged.
 - version: 3
   date: '2026-11-04'
   note: >-

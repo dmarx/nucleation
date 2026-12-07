@@ -8,11 +8,7 @@ version: 2
 history:
 - version: 2
   date: '2026-11-11'
-  note: >-
-    A dated note added: THEORY-139 bears on the question and does
-    not answer it, as its `bears_on` edge says; the note of
-    2026-10-12 is of its time. Reported by the synthesis review of
-    2026-11-11 (seventh round). No other change.
+  note: note
 tags:
 - social-ontology
 - agency

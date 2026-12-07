@@ -18,19 +18,6 @@ history:
     internal routes, what measurement tells which architecture produced
     it?"; it now names the intervention route and the settled negative
     part. The question stays Open.
-- version: 3
-  date: '2026-10-23'
-  note: >-
-    Note of 2026-10-23 added: Bigand et al. (THEORY-891, Proposed)
-    answer the parent in part. It stays Open.
-- version: 4
-  date: '2026-10-26'
-  note: >-
-    A dated note added: a second setting, the Northstar firm of the
-    exchange "Experimental Infrastructure Review", where the confound
-    arose in inferring an organization's perspectives from its members'
-    activity (QUESTION-276), with interventions proposed and none
-    run. The question is unchanged.
 - version: 5
   date: '2026-11-11'
   note: >-

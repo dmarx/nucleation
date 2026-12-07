@@ -8,10 +8,7 @@ version: 2
 history:
 - version: 2
   date: '2026-11-22'
-  note: >-
-    A dated note: the industrial counterpart filed as a question of its
-    own, from the exchange 'Explain First Contact RL' (2026-11-22). No
-    other change.
+  note: note
 tags:
 - society-and-governance
 - ethics

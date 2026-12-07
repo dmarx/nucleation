@@ -6,12 +6,6 @@ formerly:
 title: 'Do aid-funded projects whose beneficiaries stated the demand, contributed their own resources, received the benefits and shared the decision to continue keep their benefits after donor support ends more often than projects funded and controlled by the donor, and does a recipient''s own spending on maintaining donor-funded assets fall as its expectation of donor repair rises?'
 version: 3
 history:
-- version: 2
-  date: '2026-11-10'
-  note: >-
-    Moves from readiness to transient-support, at the split of
-    readiness (ADR-087, 2026-11-10): the entry is in that
-    part's account. No other change.
 - version: 3
   date: '2026-11-11'
   note: >-

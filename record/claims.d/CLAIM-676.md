@@ -12,12 +12,6 @@ statement: >-
   by the participation it enables or displaces as well as by its outcomes
 version: 3
 history:
-- version: 2
-  date: '2026-11-18'
-  note: >-
-    Joins the work capability-restraint-relational-freedom
-    (ADR-104), the owner's manuscript from the exchange "Assess
-    Depp Heard Abuse": A49 §8 states its proposition. No other change.
 - version: 3
   date: '2026-11-18'
   note: >-

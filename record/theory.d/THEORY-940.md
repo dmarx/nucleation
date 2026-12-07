@@ -11,21 +11,6 @@ statement: >-
   earlier cluster
 version: 3
 history:
-- version: 2
-  date: '2026-10-30'
-  note: >-
-    Promoted to Active at the status review's ruling (the owner delegated
-    these rulings), under ADR-065 §5. A second checker followed Theorems 2
-    and 3 step by step and re-ran them by script with controls (status
-    review 22). The old promote_when: A checked re-derivation recorded in
-    this file, which the reading made (NOTE-1146) and which ADR-047 counts
-    toward promotion. It is refuted by a finite symmetric zero-sum game
-    with a Nash clustering in which some earlier cluster has negative
-    relative population performance against a later one, or in which a
-    strategy beating every member of a population containing a whole
-    cluster C_i lies in C_i or a later cluster. Empirical results on
-    cluster sizes or on the spinning-top shape neither promote nor refute
-    it.
 - version: 3
   date: '2026-11-11'
   note: >-

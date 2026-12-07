@@ -29,24 +29,6 @@ history:
     batches 042 and 052). This account keeps the reading of the sources and
     its promote_when, which asks for a held source stating the real Schur
     corollary. Status stays Proposed. Title unchanged.
-- version: 4
-  date: '2026-10-29'
-  note: >-
-    Promoted by the twelfth status review (ADR-057; ADR-047's ruling on
-    re-derivations, and the owner's ruling of the tenth pass that a
-    re-derivation meets a promote_when asking for a source's own
-    statement). The promote_when asked for "A held source that states and
-    proves the Schur corollary over the reals, with the three real types
-    ... The record holds none, and the pieces now come from LIT-329 §3,
-    LIT-305 Lemma 6 and readers' numerical checks. More numerical examples
-    cannot settle it." The reviewing session read its ask for a held text
-    as an ask for a checked proof, which is what it was missing; the clause
-    on numerical examples rules out examples, not a proof. The note of this
-    date gives the proof, and the reviewing session checked it numerically
-    for one group of each real type, with non-commuting controls, and
-    recomputed the cube's levels under B₃ and S₃. The promote_when's two
-    refutation conditions are CLAIM-385's defeat condition. Title
-    unchanged.
 - version: 5
   date: '2026-11-11'
   note: >-

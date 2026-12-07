@@ -30,24 +30,9 @@ history:
     Filed Proposed from NOTE-1182, the reading of Zoom In in full. The
     essay offers it as the first two of three "deliberately speculative"
     claims, with qualitative examples from one model.
-- version: 2
-  date: '2026-10-27'
-  note: >-
-    A dated note added: Curve Detectors, the first of the articles
-    Zoom In defers its evidence to, was registered and read on
-    2026-10-27. It supplies four of the seven arguments for one family
-    and no fraction of a layer, so the promote_when is not met and the
-    account stays Proposed.
 - version: 3
   date: '2026-10-27'
-  note: >-
-    A dated note added: An Overview of Early Vision in InceptionV1 and Curve
-    Circuits, which the note of version 2 calls not registered and not held,
-    were registered and read on 2026-10-27 (LIT-1624, LIT-1629).
-    Early Vision gives the first denominator, not the criterion; Curve
-    Circuits completes the seven arguments for one family and adds one
-    tested weight edit. The promote_when is not met and the account stays
-    Proposed.
+  note: note
 tags:
 - representation-learning
 date: '2026-10-26'

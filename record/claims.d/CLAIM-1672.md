@@ -14,19 +14,9 @@ statement: >-
   owed both to that agent and to the beneficiaries
 version: 3
 history:
-- version: 2
-  date: '2026-12-04'
-  note: >-
-    Joins the work justificatory-stewardship (ADR-169) at its filing,
-    under ADR-104's rule: the prospectus in ChatGPT's factorization of the
-    research program, pasted 2026-12-04, states its proposition (for
-    justificatory-stewardship, its central argument). No other change.
 - version: 3
   date: '2026-12-05'
-  note: >-
-    Flagged at the owner's direction of 2026-12-05 (ADR-171):
-    novelty-unchecked: proposed for publication, and no one has
-    checked whether others have written it. No other change.
+  note: metadata
 role: thesis
 warrant: interpretive
 defeated_if: >-

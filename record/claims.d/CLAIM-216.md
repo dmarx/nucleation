@@ -12,16 +12,6 @@ statement: >-
   resting on one another only where one is a premise of another
 version: 3
 history:
-- version: 2
-  date: '2026-10-30'
-  note: >-
-    Promoted at the status review's ruling (the owner delegated these
-    rulings; ADR-057). It has no premise the record does not hold, no
-    objection, and no defeat condition. CLAIM-210, which its body already
-    cites for the fidelity clause not needing the ontological one, now
-    carries that in rests_on. The concession is written into CLAIM-204
-    (version 3); CLAIM-139 is Superseded and keeps the objection as
-    history. The claim is unchanged.
 - version: 3
   date: '2026-11-11'
   note: >-

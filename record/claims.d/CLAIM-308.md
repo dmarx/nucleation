@@ -81,9 +81,7 @@ history:
     the open remainder.
 - version: 7
   date: '2026-11-26'
-  note: >-
-    A dated note: the exchange 'Alignment consequences brainstorm' (ChatGPT,
-    2026-11-26), A29 §7 (see the note). No other change.
+  note: note
 role: counter
 warrant: demonstrated
 tags:

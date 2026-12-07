@@ -24,25 +24,9 @@ history:
     Carries authenticity after its own line(s) under ADR-085, which it
     takes part in: bears_on QUESTION-068 (authenticity). Found at the
     line audit of 2026-11-18. No other change.
-- version: 4
-  date: '2026-11-18'
-  note: >-
-    A dated note added: the SRE chapter on postmortem culture
-    (LIT-2784) read, corroborates. No change of status or title.
-- version: 5
-  date: '2026-12-02'
-  note: >-
-    At the line hygiene of 2026-12-02 (ADR-162, after the pilot of
-    #918): carries rightful-power as well, as proposed in the black-
-    sheep sections of the line summaries, rechecked and checked against
-    ADR-085. No other change.
 - version: 6
   date: '2026-12-07'
-  note: >-
-    Active in the promotion review of 2026-12-07 (ADR-187; the
-    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
-    652". A manuscript's argument works it in, so its wording is adopted,
-    and the review found nothing on the record against holding it.
+  note: status
 role: thesis
 warrant: interpretive
 defeated_if: >-

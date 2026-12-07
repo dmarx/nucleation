@@ -30,9 +30,7 @@ history:
     content is unchanged.
 - version: 4
   date: '2026-11-22'
-  note: >-
-    A dated note added: LEAD-077's run of CASE-158's design. The entry
-    is otherwise unchanged.
+  note: note
 role: thesis
 warrant: interpretive
 defeated_if: >-

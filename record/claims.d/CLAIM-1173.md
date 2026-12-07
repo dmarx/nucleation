@@ -21,26 +21,9 @@ history:
     manuscript from the exchange "Explain First Contact RL": A48 §1 and
     §13 state it: governing what can be attained, sustained and revised.
     No other change.
-- version: 3
-  date: '2026-11-25'
-  note: >-
-    Joins the work atlas (ADR-149): the hyperarticle atlas v0.3
-    states its proposition without citing it, in scope 14. No other
-    change.
-- version: 4
-  date: '2026-12-02'
-  note: >-
-    At the line-hygiene pilot of 2026-12-02 (ADR-162): carries
-    governing-possibility as well, as proposed in the black-sheep
-    section of the realizability executive summary, rechecked and
-    checked against ADR-085. No other change.
 - version: 5
   date: '2026-12-07'
-  note: >-
-    Active in the promotion review of 2026-12-07 (ADR-187; the
-    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
-    652". A manuscript's argument works it in, so its wording is adopted,
-    and the review found nothing on the record against holding it.
+  note: status
 role: thesis
 warrant: interpretive
 defeated_if: An industrial ecosystem whose attainable futures are fixed by

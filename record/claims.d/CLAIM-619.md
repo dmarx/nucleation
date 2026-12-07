@@ -26,21 +26,6 @@ history:
     from masking or a change of access; defeated_if says the claim does
     not rest on which; the body's section on finking is rewritten. The
     mechanism, inversion and the test are unchanged.
-- version: 3
-  date: '2026-11-10'
-  note: >-
-    Carries distributed-agency as well, at ADR-085: the entry takes
-    part in that line's argument, since it bears on QUESTION-441, a
-    question of that line. Found by the lint sweep of 2026-11-10 as a
-    `rests_on` step across lines. No other change.
-- version: 4
-  date: '2026-11-11'
-  note: >-
-    Moves from will-organization to organizational-normativity, at
-    the split of will-organization (ADR-089, 2026-11-11): the
-    entry is in the account of normative judgment about
-    organizations. No relation supplies will-organization to it
-    (ADR-085). No other change.
 - version: 5
   date: '2026-11-18'
   note: >-
@@ -60,23 +45,9 @@ history:
     membership pass of 2026-11-23, under ADR-104's rule: the revised
     manuscript in scratch/manuscripts/governance-of-possibility/ states
     its proposition or uses it as a step, in §4.1, §13.3. No other change.
-- version: 7
-  date: '2026-11-24'
-  note: >-
-    Joins the work governance-of-becoming under ADR-104's rule, as
-    stated or used in A49 Article 9 §7; Part IV figure (ADR-147).
-    No change of title or status.
-- version: 8
-  date: '2026-11-28'
-  note: >-
-    Dated note of 2026-11-28 from the exchange "Hyper Palatable Foods Explained" (ChatGPT, 2026-11-28), U10–A16. No other change.
 - version: 9
   date: '2026-12-07'
-  note: >-
-    Active in the promotion review of 2026-12-07 (ADR-187; the
-    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
-    652". A manuscript's argument works it in, so its wording is adopted,
-    and the review found nothing on the record against holding it.
+  note: status
 role: thesis
 warrant: interpretive
 defeated_if: >-

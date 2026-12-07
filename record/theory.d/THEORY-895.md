@@ -31,12 +31,6 @@ history:
     and can run without any reportable change in feeling. QUESTION-267 and
     QUESTION-268 added to bears_on (ADR-060), as the Connections already
     said. The status is unchanged.
-- version: 3
-  date: '2026-11-28'
-  note: >-
-    A dated note: A22 of the exchange 'Hyper Palatable Foods
-    Explained' (ChatGPT, 2026-11-28) uses the reading for behavioural
-    addiction, beyond drugs, and says so. No other change.
 - version: 4
   date: '2026-11-29'
   note: >-

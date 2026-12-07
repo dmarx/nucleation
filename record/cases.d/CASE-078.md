@@ -10,11 +10,6 @@ statement: >-
   art survives and whether unaffiliated placement cools
 version: 3
 history:
-- version: 2
-  date: '2026-10-23'
-  note: >-
-    Note of 2026-10-23 added: where the r/place literature the record
-    holds leaves this design. The proposal is unchanged.
 - version: 3
   date: '2026-11-12'
   note: >-

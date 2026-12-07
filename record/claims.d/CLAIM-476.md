@@ -56,9 +56,7 @@ history:
     unchanged.
 - version: 5
   date: '2026-11-07'
-  note: >-
-    Line nucleating-argument replaced by record-as-apparatus, at the split of that
-    line (ADR-082). No other change.
+  note: metadata
 role: thesis
 warrant: interpretive
 defeated_if: >-

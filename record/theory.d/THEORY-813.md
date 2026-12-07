@@ -13,9 +13,7 @@ version: 2
 history:
 - version: 2
   date: '2026-11-20'
-  note: >-
-    A dated note: CLAIM-775 reads the lazy regime as a
-    separation of rates between features and fit. No change of status or title.
+  note: note
 tags:
 - learning-theory
 - representation-learning

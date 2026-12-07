@@ -29,15 +29,6 @@ history:
     What it does not say now adds that test 3's verdict also depends on
     which changes count as adaptation (LIT-969, Claim 4), prompted by
     NOTE-793. The tests are unchanged.
-- version: 4
-  date: '2026-10-21'
-  note: >-
-    Note of 2026-10-21 added, from the exchange of 2026-10-20 on effective
-    description, agency and legibility: A27 found a gap between conditions 3
-    and 4 that test 3 already covers; its real point is that the
-    governance-response profile (TERM-067) cannot stand in for test 3,
-    and where authority is fixed from outside this claim's answer is the
-    jurisdiction (TERM-047). The claim is unchanged.
 - version: 5
   date: '2026-10-29'
   note: >-

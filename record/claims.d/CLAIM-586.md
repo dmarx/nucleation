@@ -26,13 +26,6 @@ history:
     construction is unchanged. The old title: "Indexing the compatibility complex by a resource budget gives a complex that grows with the budget and never exceeds the complex with no budget, so a set of demands outside the unbudgeted complex is frustrated at every budget, and one inside it but outside the complex at budget b is short of resources at b, not frustrated". Its premises CLAIM-347
     and TERM-060 are Active, no objection is filed, and nothing in the
     record meets its defeater.
-- version: 3
-  date: '2026-11-10'
-  note: >-
-    Carries distributed-agency as well, at ADR-085: the entry takes
-    part in that line's argument, since it bears on QUESTION-131, a
-    question of that line. Found by the lint sweep of 2026-11-10 as a
-    `rests_on` step across lines. No other change.
 - version: 4
   date: '2026-11-23'
   note: >-

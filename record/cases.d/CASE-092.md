@@ -10,18 +10,6 @@ statement: >-
   interpretation and conferral updated from apparent retrieval success
 version: 5
 history:
-- version: 2
-  date: '2026-10-23'
-  note: >-
-    Note of 2026-10-23 added: reflected-appraisal theory as the nearest
-    published model. The proposal is unchanged.
-- version: 3
-  date: '2026-10-29'
-  note: >-
-    Note of 2026-10-29 added: Friedkin read (NOTE-1374,
-    THEORY-1161); reflected appraisal concentrates power under
-    the Friedkin–Johnsen step and not under DeGroot's. The design is
-    unchanged.
 - version: 4
   date: '2026-11-04'
   note: >-

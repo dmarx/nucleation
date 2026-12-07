@@ -12,13 +12,6 @@ statement: >-
   misplaces where the agent is active
 version: 5
 history:
-- version: 2
-  date: '2026-10-21'
-  note: >-
-    Note of 2026-10-21 added, from the exchange of 2026-10-20 on effective
-    description, agency and legibility: A16 §8 re-derived this loop as
-    "governance of the observer" without citing it or CLAIM-330 and
-    CLAIM-340. The claim is unchanged.
 - version: 3
   date: '2026-10-29'
   note: >-

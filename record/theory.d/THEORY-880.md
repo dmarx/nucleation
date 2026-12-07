@@ -33,10 +33,7 @@ version: 2
 history:
 - version: 2
   date: '2026-10-25'
-  note: >-
-    Note of 2026-10-25 added, from the reading of Isaac (LIT-1361) in
-    NOTE-1163: a structuralist who cites Lyre, shares the first layer,
-    and denies that geometry suffices. The THEORY is unchanged.
+  note: note
 tags:
 - consciousness
 - phenomenology

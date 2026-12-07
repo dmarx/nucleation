@@ -17,8 +17,7 @@ history:
     Note of 2026-10-27 (batch 2) added from the reading of LIT-1590: corrections to what the case took from its abstract.
 - version: 3
   date: '2026-11-22'
-  note: >-
-    Note of 2026-11-22 added for LEAD-138: LIT-1586 and LIT-1602 read; what held and what is unverified. No other change.
+  note: note
 standing: documented
 kind: specimen
 tags:

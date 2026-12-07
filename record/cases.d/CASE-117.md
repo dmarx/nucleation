@@ -13,18 +13,6 @@ statement: >-
   training exposure, and imposed and endogenous diversity
 version: 7
 history:
-- version: 2
-  date: '2026-10-23'
-  note: >-
-    Note of 2026-10-23 added: mixture-of-experts results that already
-    show specialization and routing effects. The proposal is unchanged.
-- version: 3
-  date: '2026-10-29'
-  note: >-
-    Note of 2026-10-29 added: the three mixture-of-experts works
-    read; auxiliary-loss-free balancing is load-based, not
-    contribution-based, and the termination condition holds for a
-    balancing term in the gradient. The design is unchanged.
 - version: 4
   date: '2026-11-04'
   note: >-
@@ -50,9 +38,7 @@ history:
     First application of draws_on (ADR-095). No other change.
 - version: 7
   date: '2026-11-22'
-  note: >-
-    Note of 2026-11-22 added: a reduced run of this design
-    (CASE-341, by LEAD-016). The design is unchanged.
+  note: note
 standing: stipulated
 kind: proposed-study
 tags:

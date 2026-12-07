@@ -6,22 +6,6 @@ formerly:
 title: 'Can a party''s ability to activate another''s genuine moral obligations constitute control over the terms of that other''s dependence, so that the moral cost of withdrawal does what a contractual or material barrier to exit does, and if so, what separates it from ordinary reliance on someone''s conscientiousness?'
 version: 7
 history:
-- version: 2
-  date: '2026-11-16'
-  note: >-
-    A dated note added: Freyd (LIT-2680) read on 2026-11-16, NOTE-2012. No change of status or title.
-- version: 3
-  date: '2026-11-16'
-  note: >-
-    A dated note added: Tessman (LIT-2702) read on 2026-11-16, NOTE-2002. No change of status or title.
-- version: 4
-  date: '2026-11-16'
-  note: >-
-    A dated note added: Keller (LIT-2670) read on 2026-11-16, NOTE-2005. No change of status or title.
-- version: 5
-  date: '2026-11-16'
-  note: >-
-    Moves from organizational-normativity to dependence-and-domination at the split of organizational-normativity (ADR-100, #506, merged 2026-11-16): the entry is about control over the terms of a dependence. No relation supplies organizational-normativity to it (ADR-085). No other change.
 - version: 6
   date: '2026-11-18'
   note: >-

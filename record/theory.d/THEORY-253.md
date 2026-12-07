@@ -32,13 +32,6 @@ history:
     skill onset in trained networks, as the paper proposes, is filed as
     the Proposed THEORY-783, which extends this one (ADR-047 v4,
     narrowing-loss sweep, batch 068). Status and title are unchanged.
-- version: 4
-  date: '2026-10-26'
-  note: >-
-    A dated note added: the rotated-quadratic lesson's form in a
-    transformer, from a theory of invariant learning dynamics read on
-    2026-10-26, and a measured dependency case for "Not the only cause".
-    Status and title are unchanged.
 - version: 5
   date: '2026-11-11'
   note: >-

@@ -21,10 +21,7 @@ version: 2
 history:
 - version: 2
   date: '2026-11-22'
-  note: >-
-    A dated note added: the SRE workbook chapter, read for LEAD-189,
-    meets the promote_when; promotion left to the owner. No change of
-    status or title.
+  note: note
 tags:
 - software-engineering
 - society-and-governance

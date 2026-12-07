@@ -23,19 +23,6 @@ history:
     audiences. CLAIM-196, porting MoM's "identity as global
     section", needed it and found none of the six fit. Added at the
     owner's request. Senses 1–6 are unchanged and keep their numbers.
-- version: 4
-  date: '2026-10-22'
-  note: >-
-    Note of 2026-10-22 added, from the exchange "Graph Learning
-    Applications": how the owner's thesis that the record's selves are
-    better described as organizational perspectives (CLAIM-417)
-    maps onto these senses. The definition is unchanged.
-- version: 5
-  date: '2026-10-22'
-  note: >-
-    Note of 2026-10-22 added: TERM-075 (Proposed) separates the
-    selves others attribute to a person from the seven senses here, all
-    of which the person holds or gives. The definition is unchanged.
 - version: 6
   date: '2026-10-29'
   note: >-
@@ -45,13 +32,6 @@ history:
     reworded with TERM-075's version 2 (twelfth status review,
     ADR-057), and TERM-075 is no longer marked Proposed there, since
     it was adopted the same day. The definition is unchanged.
-- version: 7
-  date: '2026-11-01'
-  note: >-
-    Note of 2026-11-01 added, from the readings of Metzinger 2020 and
-    2024 (LIT-1946, LIT-1943): the flagged modeled sense would
-    need two sub-senses, a model of a knowing self and a nonegoic
-    model of the system. The definition is unchanged.
 - version: 8
   date: '2026-11-12'
   note: >-

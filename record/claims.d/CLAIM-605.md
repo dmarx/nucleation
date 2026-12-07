@@ -14,30 +14,6 @@ statement: >-
   threshold
 version: 5
 history:
-- version: 2
-  date: '2026-11-06'
-  note: >-
-    Promoted at the status review's ruling (the owner delegated
-    these rulings), under ADR-057, with CLAIM-602 and CLAIM-604, on
-    which it rests. The readings it reconciles or illustrates move
-    from grounds to corroborated_by (ADR-058). The title states the
-    disuse decay the deadline needs. Old title: 'Where capacity is
-    learned by doing and its growth needs capacity already present,
-    support that does the work has a deadline after which withdrawal
-    no longer restores capacity, and a slow taper of such support is
-    worse than an abrupt cut because it holds practice down long
-    enough to cross the threshold; support that covers only what the
-    party cannot yet do needs no taper but cannot lift a party
-    already below the threshold'. The twenty-fifth status review
-    re-ran scratch/formal/capability_trap_toy.py and checked by the
-    comparison principle that a slower taper never leaves more
-    capacity.
-- version: 3
-  date: '2026-11-10'
-  note: >-
-    Moves from readiness to transient-support, at the split of
-    readiness (ADR-087, 2026-11-10): the entry is in that
-    part's account. No other change.
 - version: 4
   date: '2026-11-11'
   note: >-

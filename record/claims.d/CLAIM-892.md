@@ -21,15 +21,7 @@ history:
     scratch/studies/lead-108/test_costmodel.py.
 - version: 2
   date: '2026-11-24'
-  note: >-
-    Promoted to Active at the owner's word of 2026-11-24 ("promote the
-    ten", under the dialectic regime; ADR-057): it has no premise, no
-    objection targets it, and nothing meets its defeated_if. The
-    derivation in CASE-326's model is checked by
-    test_erosion_weight_is_chance_of_fallback_plus_checking_share in
-    scratch/studies/lead-108/test_costmodel.py, whose 7 tests were rerun
-    on 2026-11-24 by a session other than the filer's and pass (again in
-    this pass). CASE-326 is promoted in the same pass.
+  note: status
 role: thesis
 warrant: demonstrated
 defeated_if: >-

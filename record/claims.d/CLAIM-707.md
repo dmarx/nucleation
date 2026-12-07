@@ -11,46 +11,6 @@ statement: >-
   can be those with the least control over the conditions that produced it
 version: 18
 history:
-- version: 2
-  date: '2026-11-16'
-  note: >-
-    A dated note added: Ozer, Waggoner and Kennedy (LIT-2701) read on 2026-11-16, NOTE-2001. No change of status or title.
-- version: 3
-  date: '2026-11-16'
-  note: >-
-    A dated note added: Cerrato, Sahlgren and Heilmann (LIT-2713) read on 2026-11-16, NOTE-1996. No change of status or title.
-- version: 4
-  date: '2026-11-16'
-  note: >-
-    A dated note added: Tognazzini and Coates (LIT-2720) read on 2026-11-16, NOTE-1998. No change of status or title.
-- version: 5
-  date: '2026-11-16'
-  note: >-
-    A dated note added: Nelkin (LIT-2695) read on 2026-11-16, NOTE-2023. No change of status or title.
-- version: 6
-  date: '2026-11-16'
-  note: >-
-    A dated note added: Parra Jounou and Tronto (LIT-2709) read on 2026-11-16, NOTE-2027. No change of status or title.
-- version: 7
-  date: '2026-11-16'
-  note: >-
-    A dated note added: Tronto (LIT-2711) read on 2026-11-16, NOTE-2010. No change of status or title.
-- version: 8
-  date: '2026-11-16'
-  note: >-
-    A dated note added: Elish (LIT-2665) read on 2026-11-16, NOTE-2019. No change of status or title.
-- version: 9
-  date: '2026-11-16'
-  note: >-
-    A dated note added: Choroszewicz (LIT-2689) read on 2026-11-16, NOTE-2032. No change of status or title.
-- version: 10
-  date: '2026-11-16'
-  note: >-
-    A dated note added: Liedo, van Grunsven and Marin (LIT-2683) read on 2026-11-16, NOTE-2011. No change of status or title.
-- version: 11
-  date: '2026-11-16'
-  note: >-
-    A dated note added: the National Transportation Safety Board (LIT-2664) read on 2026-11-16, NOTE-2034. No change of status or title.
 - version: 12
   date: '2026-11-16'
   note: >-
@@ -96,24 +56,9 @@ history:
     case filed from the NTSB's final report as an illustration.
     Carried over at the reconciliation of 2026-11-18 from the
     continuation filing's duplicate entry.
-- version: 16
-  date: '2026-11-18'
-  note: >-
-    Joins the work capability-restraint-relational-freedom
-    (ADR-104), the owner's manuscript from the exchange "Assess
-    Depp Heard Abuse": A49 §11.1 states its proposition. No other
-    change.
-- version: 17
-  date: '2026-11-18'
-  note: >-
-    A dated note added: Cook (LIT-2783) read, corroborates; Dekker
-    and Nyce (LIT-2786) read; the blame-the-system hypothesis
-    (CLAIM-750) filed as a complement. No change of status or title.
 - version: 18
   date: '2026-11-22'
-  note: >-
-    A dated note added: the Tempe prosecution read for LEAD-189; a claim
-    filed from it corroborates this one. No change of status or title.
+  note: note
 role: thesis
 warrant: interpretive
 defeated_if: >-

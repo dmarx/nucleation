@@ -41,10 +41,7 @@ history:
     condition.
 - version: 4
   date: '2026-11-11'
-  note: >-
-    A dated note says that the notes of 2026-10-13 and 2026-10-29 name
-    CLAIM-004 as a premise, which version 3 dropped from rests_on, and
-    gives the premises now. No other change.
+  note: note
 role: thesis
 warrant: interpretive
 defeated_if: >-

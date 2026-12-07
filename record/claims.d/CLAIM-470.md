@@ -42,11 +42,6 @@ history:
     keeps the citation. LIT-1652, now Active and read in NOTE-1231,
     leaves the body's acknowledgement directive for inactive works.
     The text is unchanged.
-- version: 4
-  date: '2026-11-07'
-  note: >-
-    Line nucleating-argument replaced by record-as-apparatus, at the split of that
-    line (ADR-082). No other change.
 - version: 5
   date: '2026-11-11'
   note: >-
@@ -58,39 +53,15 @@ history:
     THEORY-1064 and THEORY-1094 already corroborate this claim;
     the claim does not rest on the work. The body keeps the
     citation. The text is unchanged.
-- version: 6
-  date: '2026-11-24'
-  note: >-
-    Joins the work governance-of-becoming under ADR-104's rule, as
-    stated or used in A49 Article 5 abstract, §5 (ADR-147). No
-    change of title or status.
-- version: 7
-  date: '2026-11-25'
-  note: >-
-    Gains the line learning-and-inquiry (atlas scope 01) under ADR-
-    tmpd3ckn: the entry is in that scope's core fiber in the hyperarticle
-    atlas v0.3 (scratch/atlas/atlas-v0.3.md), and each atlas scope is
-    documented as a line. No other change.
 - version: 8
   date: '2026-11-25'
   note: >-
     Joins the work conditions-of-correction (ADR-145): Article 1 of
     A45 in the exchange "Hyper article interpretation" states its
     proposition or uses it as a step, in §1. No other change.
-- version: 9
-  date: '2026-11-25'
-  note: >-
-    Joins the work atlas (ADR-149): the hyperarticle atlas v0.3
-    states its proposition or uses it as a step, in scope 01, section V.
-    No other change.
 - version: 10
   date: '2026-12-04'
-  note: >-
-    Joins the work organization-of-inquiry (ADR-169) at its filing,
-    under ADR-104's rule: the prospectus in ChatGPT's factorization of the
-    research program, pasted 2026-12-04, states its proposition (for
-    organization-of-inquiry, §1, inquiry as specification). No other
-    change.
+  note: metadata
 role: thesis
 warrant: interpretive
 defeated_if: >-

@@ -13,12 +13,6 @@ statement: >-
   organizational properties, if any, make an interpretation experiential
 version: 6
 history:
-- version: 2
-  date: '2026-10-22'
-  note: >-
-    Note of 2026-10-22 added, from U8–U11 of the same exchange: the further
-    candidates it tried, none of which meets the defeater. The claim is
-    unchanged.
 - version: 3
   date: '2026-10-22'
   note: >-
@@ -29,23 +23,6 @@ history:
     substantial processing not shown to be experiential meets the criterion.
     Blindsight is qualified as apparently unconscious processing, after
     QUESTION-048. The defeater and the objection's force are unchanged.
-- version: 4
-  date: '2026-10-22'
-  note: >-
-    Note of 2026-10-22 added, from the readings of that day: the works read
-    support the objection, and none meets its defeater. The claim is
-    unchanged.
-- version: 5
-  date: '2026-10-30'
-  note: >-
-    Promoted at the nineteenth status review (ADR-057), at the status
-    review's ruling (the owner delegated these rulings). It has no
-    premise and nothing objects to it. Nothing in the record meets its
-    defeated_if: none of the candidates tried in the exchange or in the
-    readings of 2026-10-22 (QUESTION-254, CLAIM-439) states a qualifying
-    organization independent of report. Its target CLAIM-412 was filed
-    conceding it, and now says so in a note filed with its concessions.
-    The claim is unchanged.
 - version: 6
   date: '2026-11-11'
   note: >-

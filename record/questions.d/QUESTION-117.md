@@ -6,42 +6,6 @@ formerly:
 title: 'Does coupling the construction of meaning to the allocation of interpretive authority produce modes, attractors or transitions that established models of opinion dynamics with evolving influence (reflected appraisal, adaptive networks, persuasion bias) cannot reproduce as economically?'
 version: 8
 history:
-- version: 2
-  date: '2026-10-21'
-  note: >-
-    Note of 2026-10-21 added, from the exchange of 2026-10-20 on effective
-    description, agency and legibility: A25 asked this question again
-    without citing it and added a candidate predecessor, Mostagir, Ozdaglar
-    and Siderius, now registered unread as LIT-1318. Extended the same day: Mostagir et al. are Unavailable, and Weatherall et al., read, are not a predecessor. The question is
-    unchanged.
-- version: 3
-  date: '2026-10-25'
-  note: >-
-    A dated note added: A36's endogenous influence and A38's
-    repeated-message run, against reflected appraisal and persuasion bias.
-    The question is unchanged.
-- version: 4
-  date: '2026-10-26'
-  note: >-
-    A dated note added: the lab shows some of A15's phenomena with no
-    comparison to the predecessor models, and a comparator pilot
-    (dmarx/PerspectiveLab@dce302b) constrains how such a comparison can
-    be made. Extended the same day with the lab's v2.3 matched
-    comparator (dmarx/PerspectiveLab@e9efcf4). The question is
-    unchanged.
-- version: 5
-  date: '2026-10-29'
-  note: >-
-    Note of 2026-10-29 added, from the readings of Holme and Newman,
-    Gross and Blasius, DeMarzo, Vayanos and Zwiebel, and Guida et
-    al. The question is unchanged.
-- version: 6
-  date: '2026-10-29'
-  note: >-
-    Note of 2026-10-29 added: Ito and Kaneko read (NOTE-1414), a
-    like-and-like predecessor that gives persistent influence
-    classes from identical units; DeMarzo, Vayanos and Zwiebel 2001
-    registered, Unavailable. The question is unchanged.
 - version: 7
   date: '2026-11-04'
   note: >-

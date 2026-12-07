@@ -21,10 +21,7 @@ history:
     already this claim's, so no line is added (ADR-085). No other change.
 - version: 3
   date: '2026-11-25'
-  note: >-
-    Joins the work atlas (ADR-149): the hyperarticle atlas v0.3
-    states its proposition or uses it as a step, in scope 08. No other
-    change.
+  note: metadata
 role: thesis
 warrant: interpretive
 defeated_if: >-

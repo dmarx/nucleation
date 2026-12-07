@@ -13,25 +13,6 @@ statement: >-
   and is still to be done
 version: 3
 history:
-- version: 2
-  date: '2026-11-25'
-  note: >-
-    Promoted to Active under the owner's delegation of 2026-11-24
-    ("handle the fixes for the twelve ... use your best judgement"),
-    as the status pass of 2026-11-24 and the reruns of 2026-11-25
-    applied it to independently recomputed demonstrated claims and
-    executed studies, in the recomputation pass of 2026-11-25
-    (LEAD-252). Rechecked by a session other than the filer's
-    with a kept script and a seed,
-    scratch/formal/critical_path_route_check.py (seed 1114): on 20,000
-    random routes built in sequence and in parallel to depth four,
-    with a quarter of the stages done in advance, the finish time by
-    event simulation on the precedence graph equals the rule in every
-    case, and a one-server control breaks it. The entry's count of
-    2,037 depends on a generator it does not state; this run gives
-    1,596. ADR-057: it rests on no claim and grounds on nothing; it
-    uses TERM-085, Active; no objection targets it; and nothing meets
-    its defeated_if.
 - version: 3
   date: '2026-12-02'
   note: >-

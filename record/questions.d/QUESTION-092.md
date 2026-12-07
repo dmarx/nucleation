@@ -17,11 +17,7 @@ history:
     also answers it, stays Proposed, and THEORY-219 bears on it.
 - version: 3
   date: '2026-11-11'
-  note: >-
-    A dated note added: CLAIM-284, which the version 2 note says
-    stays Proposed, was promoted the same day by the thirteenth
-    status review and is Active. Reported by the synthesis review of
-    2026-11-11 (seventh round). No other change.
+  note: note
 tags:
 - self-governance
 - self

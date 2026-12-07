@@ -11,15 +11,6 @@ statement: >-
   individuality minimal agency needs
 version: 7
 history:
-- version: 2
-  date: '2026-10-21'
-  note: >-
-    Note of 2026-10-21 added, from the exchange of 2026-10-20 on effective
-    description, agency and legibility: A9 proposed that a living or
-    agentive boundary is marked by its regulation of exchange, which is
-    THEORY-071's interactional asymmetry; neither a coupling nor a closure
-    criterion tells a produced boundary from an imposed one. The claim is
-    unchanged.
 - version: 3
   date: '2026-10-29'
   note: >-
@@ -28,32 +19,9 @@ history:
     THEORY-1110's pattern: the claim uses the conditions as stated, not
     their truth. The body cites the split where it cites the proposal. The
     claim is unchanged.
-- version: 4
-  date: '2026-10-29'
-  note: >-
-    Promoted by the fifteenth status review (ADR-057), at the status
-    review's ruling (the owner delegated these rulings). THEORY-072 moves
-    from grounds to corroborated_by (ADR-058): the argument runs through
-    THEORY-073, THEORY-066 and THEORY-1119, all Active, and cites
-    THEORY-072 as a second account that puts the line at production. Both
-    targets wrote the concession in at the fourteenth review (CLAIM-157
-    and CLAIM-174, histories of 2026-10-29), and no objection to it is on
-    file. The claim is unchanged.
-- version: 5
-  date: '2026-11-22'
-  note: >-
-    Note of 2026-11-22 added: an instance in population form, from
-    CASE-347 (CLAIM-926). The claim is unchanged.
-- version: 6
-  date: '2026-11-22'
-  note: >-
-    A dated note: the LEAD-176 readings of 2026-11-22 (see the note). No other change.
 - version: 7
   date: '2026-11-24'
-  note: >-
-    Joins the work governance-of-becoming under ADR-104's rule, as
-    stated or used in A49 Article 1 §2 (ADR-147). No change of
-    title or status.
+  note: metadata
 role: counter
 warrant: interpretive
 tags:

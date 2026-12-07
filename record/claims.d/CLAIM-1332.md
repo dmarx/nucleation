@@ -15,23 +15,7 @@ version: 2
 history:
 - version: 2
   date: '2026-11-25'
-  note: >-
-    Promoted to Active under the owner's delegation of 2026-11-24
-    ("handle the fixes for the twelve ... use your best judgement"),
-    as the status pass of 2026-11-24 and the reruns of 2026-11-25
-    applied it to independently recomputed demonstrated claims and
-    executed studies, in the recomputation pass of 2026-11-25
-    (LEAD-252). Rerun by a session other than the filer's: the
-    filer's script
-    scratch/manuscripts/governance-of-becoming/analysis/case189_supply_parameter.py
-    prints its dated output of 2026-11-25 byte for byte, and an
-    independent check written from the claim's and CASE-189's stated
-    model, scratch/formal/case189_supply_check.py, reproduces every
-    figure (s* = 0.6491 and 0.8528, 0.5914 = 1/(1 + d*) and 0.8280,
-    outage limits 1.513 and 1.922, gaps 0.977 and 0.989, the control's
-    3.337 and 2.13). ADR-057: its one ground, CASE-189, is Active; it
-    rests on no claim; no objection targets it; nothing meets its
-    defeated_if.
+  note: status
 role: thesis
 warrant: demonstrated
 defeated_if: >-

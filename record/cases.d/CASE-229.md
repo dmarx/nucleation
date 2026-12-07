@@ -14,14 +14,6 @@ statement: >-
   organization sustaining it remain
 version: 4
 history:
-- version: 2
-  date: '2026-11-11'
-  note: >-
-    Moves from will-organization to organizational-normativity, at
-    the split of will-organization (ADR-089, 2026-11-11): the
-    entry is in the account of normative judgment about
-    organizations. No relation supplies will-organization to it
-    (ADR-085). No other change.
 - version: 3
   date: '2026-11-11'
   note: >-
@@ -32,11 +24,7 @@ history:
     synthesis review of 2026-11-11 (seventh round). No other change.
 - version: 4
   date: '2026-12-07'
-  note: >-
-    Active in the promotion review of 2026-12-07 (ADR-187; the
-    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
-    652". A manuscript's argument works it in, so its wording is adopted,
-    and the review found nothing on the record against holding it.
+  note: status
 standing: stipulated
 kind: construction
 tags:

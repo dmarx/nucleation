@@ -36,10 +36,7 @@ history:
     unchanged.
 - version: 4
   date: '2026-12-07'
-  note: >-
-    Promoted to Active with CLAIM-478, which rests on it, at the owner's
-    word of 2026-12-07 adopting CLAIM-478, under ADR-179: the owner's
-    claim, with its premise CLAIM-405 Active.
+  note: status
 role: thesis
 warrant: interpretive
 defeated_if: >-

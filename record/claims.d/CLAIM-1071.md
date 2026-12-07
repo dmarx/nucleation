@@ -28,12 +28,7 @@ history:
     date.
 - version: 3
   date: '2026-12-02'
-  note: >-
-    Carries learned-structure as well, at ADR-085: it bears on
-    QUESTION-494, whose first line is learned-structure, so it takes
-    part in that line's argument. Applied in the ADR-085 sweep of
-    2026-12-02, which brought the record into line with the rule. No
-    other change.
+  note: metadata
 role: supposed
 warrant: interpretive
 defeated_if: A model of acting with feedback in which the efficient agents

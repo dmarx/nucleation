@@ -14,27 +14,6 @@ statement: >-
   needs an every-probe comparison, which an averaged distortion is not
 version: 9
 history:
-- version: 2
-  date: '2026-11-06'
-  note: >-
-    Promoted at the status review of 2026-11-06, at the status review's
-    ruling (the owner delegated these rulings), under ADR-057's four
-    criteria. Its premises CLAIM-264, THEORY-032, TERM-069 and TERM-065 are
-    Active, no objection is filed, and nothing in the record meets its
-    defeater: the DNA origami readings of 2026-11-05 bear on whether
-    physical probe families are nested, which the claim takes as its
-    hypothesis. The reviewer rechecked the one-line proof and the
-    averaged-distortion counterexample step by step. THEORY-354 moved from
-    grounds to corroborated_by (ADR-058): the body cites its access result
-    as one of the record's instances, and the proof does not use it.
-- version: 3
-  date: '2026-11-10'
-  note: >-
-    Carries pragmatic-transport as well, at the sweep of ADR-085's
-    rule (2026-11-10): the entry takes part in that line's argument,
-    through the first line of an entry it names:
-    pragmatic-transport, since it bears on QUESTION-031. No other
-    change.
 - version: 4
   date: '2026-11-11'
   note: >-
@@ -85,11 +64,7 @@ history:
     carries realizability, so no line changes. No other change.
 - version: 9
   date: '2026-11-26'
-  note: >-
-    Dated note from the exchange "Alignment consequences brainstorm"
-    (ChatGPT, 2026-11-26), A23 §3: the budgeted consequential difference
-    as this claim's profile with witnesses extended by development. No
-    change of status or statement.
+  note: note
 role: thesis
 warrant: demonstrated
 defeated_if: >-

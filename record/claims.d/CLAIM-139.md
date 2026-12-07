@@ -35,17 +35,7 @@ history:
     CLAIM-204 is the restatement that keeps both. Status unchanged.
 - version: 3
   date: '2026-10-29'
-  note: >-
-    Superseded by CLAIM-204 by the owner's delegated ruling of
-    2026-10-29, open since 2026-10-10. CLAIM-204 keeps the four
-    clauses, takes CLAIM-217's standard into the first and CLAIM-223's
-    reading into the fourth, so the receiver is back and the analyst
-    certifies the identifiable part (CLAIM-140, CLAIM-211), and
-    replaces the third defeat disjunct that CLAIM-206 showed always
-    met or undecidable. CLAIM-215 now complements CLAIM-204. ARG-029,
-    whose verdict is that the exchange stepped from class to kind
-    without an argument, still concludes this claim. The text below is
-    unchanged.
+  note: status
 role: thesis
 warrant: interpretive
 defeated_if: >-

@@ -19,32 +19,6 @@ history:
     The readings of 2026-10-21 added: James et al., Kay et al., Short et
     al., Collins (THEORY-834, added to grounds) and, skimmed, Hyzen et
     al.; Kwok is held and Unavailable. The claim is unchanged.
-- version: 3
-  date: '2026-10-26'
-  note: >-
-    A dated note added: from T18–T19 of the exchange "Experimental
-    Infrastructure Review", where a team's rung is produced by its
-    members, member-level and team-level influence do not add; checked
-    on a linear construction (1.1 against 0.7). The claim is unchanged.
-- version: 4
-  date: '2026-10-29'
-  note: >-
-    Note of 2026-10-29 added, from the reading of Cover
-    (NOTE-1384): execution is a step after uptake. The claim is
-    unchanged.
-- version: 5
-  date: '2026-10-29'
-  note: >-
-    Promoted by the fifteenth status review (ADR-057), at the status
-    review's ruling (the owner delegated these rulings). Its premise
-    CLAIM-349 and its ground THEORY-327 are Active, it has no
-    objection, and nothing in the record meets its defeat condition.
-    THEORY-151 and THEORY-834 move from grounds to corroborated_by
-    (ADR-058): the claim takes from Longino the names of its top
-    rungs, not her thesis that the norms confer objectivity, and from
-    Collins that the outsider within lacks authority to press what she
-    sees, not that her position detects anomalies better. The claim is
-    unchanged.
 - version: 6
   date: '2026-11-17'
   note: >-
@@ -71,16 +45,9 @@ history:
     Joins the work conditions-of-correction (ADR-145): Article 1 of
     A45 in the exchange "Hyper article interpretation" states its
     proposition or uses it as a step, in §5. No other change.
-- version: 10
-  date: '2026-11-25'
-  note: >-
-    Joins the work atlas (ADR-149): the hyperarticle atlas v0.3
-    states its proposition or uses it as a step, in scope 10. No other
-    change.
 - version: 11
   date: '2026-11-28'
-  note: >-
-    Dated note of 2026-11-28 from the exchange "Hyper Palatable Foods Explained" (ChatGPT, 2026-11-28), U8–A12, U9–A14, U10–A16. No other change.
+  note: note
 role: thesis
 warrant: interpretive
 defeated_if: >-

@@ -49,16 +49,7 @@ summary: >-
 history:
 - version: 2
   date: '2026-11-25'
-  note: >-
-    Promoted to Active under the owner's delegation of 2026-11-24
-    ("handle the fixes for the twelve ... use your best judgement"),
-    as the status pass of 2026-11-24 and the reruns of 2026-11-25
-    applied it to independently recomputed demonstrated claims. It was
-    rerun by a session other than the filer's on 2026-11-25 (scratch/formal/maintained_nuclei_check.py;
-    the curation entry of 2026-11-25 02:20) and reproduced; it was then
-    held back only by CLAIM-1114, which the recomputation pass of
-    2026-11-25 promoted. ADR-057: it rests on CLAIM-475 and CLAIM-1157, both Active (CLAIM-1157 promoted just before it); it uses TERM-085, Active; no objection targets it; and
-    nothing meets its defeated_if.
+  note: status
 ---
 
 # CLAIM-1008: Optimal inquiry depth depends on deadline

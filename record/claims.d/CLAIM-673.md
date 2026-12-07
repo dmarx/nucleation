@@ -12,15 +12,6 @@ statement: >-
   arrangement is not independent of the arrangement
 version: 5
 history:
-- version: 2
-  date: '2026-11-15'
-  note: >-
-    Moves from organizational-normativity to
-    dependence-and-domination, at the split of
-    organizational-normativity (ADR-100, 2026-11-15): the entry
-    is in the part of the line on what those who govern an arrangement
-    others depend on owe. No relation supplies
-    organizational-normativity to it (ADR-085). No other change.
 - version: 3
   date: '2026-11-18'
   note: >-
@@ -30,13 +21,6 @@ history:
     defeated_if. Interpretive: the title makes CLAIM-605's kind of
     capacity a condition, and under it the body derives the
     erosion from CLAIM-605's deadline. No change of title.
-- version: 4
-  date: '2026-11-19'
-  note: >-
-    Joins the work cost-structure-of-possibility (ADR-106), the
-    owner's manuscript from the exchange "Topological protection
-    explained": A43 §8.1 and §9 state its proposition. No other
-    change.
 - version: 5
   date: '2026-11-23'
   note: >-

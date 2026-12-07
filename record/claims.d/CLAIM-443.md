@@ -54,8 +54,7 @@ history:
     content is unchanged.
 - version: 5
   date: '2026-11-28'
-  note: >-
-    Dated note of 2026-11-28 from the exchange "Hyper Palatable Foods Explained" (ChatGPT, 2026-11-28), U10–A16. No other change.
+  note: note
 role: thesis
 warrant: interpretive
 defeated_if: >-

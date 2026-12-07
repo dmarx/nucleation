@@ -13,27 +13,9 @@ statement: >-
   budget at which it is unreachable from the start
 version: 3
 history:
-- version: 2
-  date: '2026-11-06'
-  note: >-
-    Promoted at the twenty-sixth status review (ADR-057), at the status
-    review's ruling (the owner delegated these rulings), under ADR-057's
-    four criteria. Its premises CLAIM-586 and CLAIM-571 and its term
-    TERM-114 are Active, no objection is filed, and nothing meets its
-    defeater; the reviewer re-enumerated the three-state table. The
-    reachability relation is now stated as joining by one or more moves,
-    as the table already counted it, and a bullet says what the rows below
-    and at 1 show: R(b) unchanged while K(b) gains faces, the direction of
-    "neither determines the other" the body had left implicit. The
-    persistence paragraph now adds each configuration as reaching itself
-    before reading R(b) as a partition.
 - version: 3
   date: '2026-11-23'
-  note: >-
-    Joins the work governance-of-possibility (ADR-144), the owner's
-    manuscript from the exchange "Explain First Contact RL": A48 §2.1 and
-    §9 use its separation of feasible from reachable at a budget. No other
-    change.
+  note: metadata
 role: thesis
 warrant: demonstrated
 defeated_if: >-

@@ -11,19 +11,6 @@ statement: >-
   positive 1-in-3 SAT and PSPACE-complete for positive NAE-3SAT
 version: 3
 history:
-- version: 2
-  date: '2026-11-06'
-  note: >-
-    Promoted at the twenty-seventh status review (ADR-057), at the status
-    review's ruling (the owner delegated these rulings). Its note of
-    2026-11-06 waited on a reading of the PSPACE-completeness proof for
-    positive NAE-3SAT and of the tractable side for positive 1-in-3 SAT
-    under the safely tight boundary. Gopalan et al. and Schwerdtfeger are
-    now read in full (NOTE-1584, NOTE-1613), and THEORY-1407 and THEORY-1413
-    are Active at the same review; the safe tightness of positive 1-in-3 SAT
-    and the non-tightness of positive NAE-3SAT were checked by script
-    (scratch/formal/gopalan_schwerdtfeger_checks.py). No objection is filed,
-    and nothing in the record meets its defeated_if.
 - version: 3
   date: '2026-11-11'
   note: >-

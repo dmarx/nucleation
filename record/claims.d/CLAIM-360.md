@@ -13,19 +13,6 @@ statement: >-
   depth-separation result for products of inputs the first, at fixed size
 version: 3
 history:
-- version: 2
-  date: '2026-10-29'
-  note: >-
-    Promoted by the fifteenth status review (ADR-057), at the status
-    review's ruling (the owner delegated these rulings). Grounds move from
-    THEORY-186 to THEORY-740, Active, which holds the deep and shallow
-    solutions from a decoupled, balanced start: the claim's own limits say
-    the deep linear results need such starts, so it never used
-    THEORY-186's extension to random ones. THEORY-200 moves to
-    corroborated_by (ADR-058): THEORY-195 already holds the invariance at
-    the training-set size that learns the task, and THEORY-200 adds
-    displacement. Every ground is Active, no objection is on file, and
-    nothing held meets the defeat condition. The claim is unchanged.
 - version: 3
   date: '2026-11-11'
   note: >-

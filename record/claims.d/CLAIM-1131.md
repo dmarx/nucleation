@@ -12,14 +12,6 @@ statement: >-
   its purpose
 version: 3
 history:
-- version: 2
-  date: '2026-11-23'
-  note: >-
-    Promoted to Active at the status review's ruling (the owner delegated
-    these rulings), under ADR-057: an interpretive thesis with no premise
-    and no objection; it refines the owner's CLAIM-1201 without
-    objecting to it; its defeated_if (a regime judged by compliance alone)
-    is not met.
 - version: 3
   date: '2026-11-23'
   note: >-

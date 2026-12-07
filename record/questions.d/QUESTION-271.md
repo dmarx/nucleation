@@ -6,11 +6,6 @@ formerly:
 title: 'How can an organization evaluate its own processes so that the evaluation decides authority without being captured by it: when wins among the processes cycle, when no common scale scores them all, when the processes in charge can add, filter or duplicate the tests, and when only the processes heeded are evaluated?'
 version: 5
 history:
-- version: 2
-  date: '2026-10-25'
-  note: >-
-    A dated note added: A41 and A47 asked it again, and CASE-158
-    proposes one arm per failure. The question is unchanged.
 - version: 3
   date: '2026-10-26'
   note: >-
@@ -26,9 +21,7 @@ history:
     content is unchanged.
 - version: 5
   date: '2026-11-22'
-  note: >-
-    A dated note added: LEAD-077's run of CASE-158's design. The entry
-    is otherwise unchanged.
+  note: note
 tags:
 - self-governance
 - game-theory

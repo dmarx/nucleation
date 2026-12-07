@@ -13,26 +13,6 @@ statement: >-
   with the burden falling hardest on its most conscientious members
 version: 12
 history:
-- version: 2
-  date: '2026-11-16'
-  note: >-
-    A dated note added: Nelkin (LIT-2695) read on 2026-11-16, NOTE-2023. No change of status or title.
-- version: 3
-  date: '2026-11-16'
-  note: >-
-    A dated note added: Keller (LIT-2670) read on 2026-11-16, NOTE-2005. No change of status or title.
-- version: 4
-  date: '2026-11-16'
-  note: >-
-    A dated note added: Tronto (LIT-2711) read on 2026-11-16, NOTE-2010. No change of status or title.
-- version: 5
-  date: '2026-11-16'
-  note: >-
-    A dated note added: Liedo, van Grunsven and Marin (LIT-2683) read on 2026-11-16, NOTE-2011. No change of status or title.
-- version: 6
-  date: '2026-11-16'
-  note: >-
-    Moves from organizational-normativity to dependence-and-domination at the split of organizational-normativity (ADR-100, #506, merged 2026-11-16): the entry is about exploitation of a dependence on members' commitments, and it bears on QUESTION-461, QUESTION-468 and QUESTION-472, all of that line. No relation supplies organizational-normativity to it (ADR-085). No other change.
 - version: 7
   date: '2026-11-18'
   note: >-
@@ -58,19 +38,6 @@ history:
     the subsidy's deliberate form; the two Robillard works it relays
     were not reached. Carried over at the reconciliation of 2026-11-18
     from the continuation filing's duplicate entry.
-- version: 9
-  date: '2026-11-18'
-  note: >-
-    Joins the work capability-restraint-relational-freedom
-    (ADR-104), the owner's manuscript from the exchange "Assess
-    Depp Heard Abuse": A49 §6.1 and A53 §8 state its proposition. No
-    other change.
-- version: 10
-  date: '2026-11-24'
-  note: >-
-    Joins the work governance-of-becoming under ADR-104's rule, as
-    stated or used in A49 Article 9 abstract, §4 (ADR-147). No
-    change of title or status.
 - version: 11
   date: '2026-11-28'
   note: >-
@@ -80,11 +47,7 @@ history:
     CLAIM-1558, which rests on this claim. No other change.
 - version: 12
   date: '2026-12-07'
-  note: >-
-    Active in the promotion review of 2026-12-07 (ADR-187; the
-    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
-    652". A manuscript's argument works it in, so its wording is adopted,
-    and the review found nothing on the record against holding it.
+  note: status
 role: thesis
 warrant: interpretive
 defeated_if: >-

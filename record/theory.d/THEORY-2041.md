@@ -14,18 +14,9 @@ statement: >-
   that dropout removes the transition and so caps trainable depth
 version: 3
 history:
-- version: 2
-  date: '2026-11-20'
-  note: >-
-    A dated note: CLAIM-767 reads the ordered phase as
-    the contracting row of the record's drift model. No change of status or title.
 - version: 3
   date: '2026-12-07'
-  note: >-
-    Active in the promotion review of 2026-12-07 (ADR-187; the
-    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
-    652". It is a premise of entries a manuscript's argument works in, and
-    the review found nothing on the record against holding it.
+  note: status
 source:
 - LIT-2825
 tags:

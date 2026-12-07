@@ -15,12 +15,7 @@ kind: thought-experiment
 history:
 - version: 2
   date: '2026-12-02'
-  note: >-
-    At the line hygiene of 2026-12-02 (ADR-162, version 5, which
-    applies a summary's proposals to held entries as to Proposed ones):
-    carries nucleating-argument as well, as proposed in the black-sheep
-    sections of the line summaries, rechecked and checked against
-    ADR-085. No other change.
+  note: metadata
 tags:
 - cognition
 - information-retrieval

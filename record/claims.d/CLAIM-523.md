@@ -16,53 +16,11 @@ statement: >-
   destroyed
 version: 14
 history:
-- version: 2
-  date: '2026-11-06'
-  note: >-
-    Status Proposed → Active at the status review's ruling (the owner
-    delegated these rulings), under ADR-057. It uses three Active terms,
-    TERM-064, TERM-023 and TERM-085, and rests on nothing else; nothing
-    objects to it, and nothing on the record meets its defeater. The
-    summary's "Proposed: the separations are argued, not built" describes
-    its warrant, interpretive, and is not an unmet demand. Bencherki's
-    newsletter (note of 2026-10-31) is a normative demand made legible and
-    refused authority, and CASE-194 builds failures from observation,
-    authority and actuation that repair separately, though not one to one
-    onto these three.
-- version: 3
-  date: '2026-11-15'
-  note: >-
-    A dated note added from the exchange "Assess Depp Heard Abuse"
-    (2026-11-15): the owner's procedural-friction claim (CLAIM-710)
-    locates the occasions on which this claim's three achievements are
-    needed. Title, defeater and status unchanged.
-- version: 4
-  date: '2026-11-16'
-  note: >-
-    A dated note added: Cerrato, Sahlgren and Heilmann (LIT-2713) read on 2026-11-16, NOTE-1996. No change of status or title.
-- version: 5
-  date: '2026-11-16'
-  note: >-
-    A dated note added: Frey and Schneider (LIT-2704) read on 2026-11-16, NOTE-1995. No change of status or title.
-- version: 6
-  date: '2026-11-17'
-  note: >-
-    A dated note: A102 §2 of the exchange "Assess Depp Heard Abuse"
-    adds a stage on the claimant's side before legibility to the
-    organization, and A108 §3 reads the three achievements as
-    institutional reasons-responsiveness. No other change.
 - version: 7
   date: '2026-11-17'
   note: >-
     Arnstein (1969) read; informing and consultation make views
     legible without efficacy, which corroborates the claim.
-- version: 8
-  date: '2026-11-18'
-  note: >-
-    Joins the work capability-restraint-relational-freedom
-    (ADR-104), the owner's manuscript from the exchange "Assess
-    Depp Heard Abuse": A49 §11 states its proposition, as the legibility
-    of dissent against its efficacy. No other change.
 - version: 9
   date: '2026-11-23'
   note: >-
@@ -70,12 +28,6 @@ history:
     manuscript from the exchange "Explain First Contact RL": A48 §10 and
     §13 state its three achievements, detection, authority and correction
     within a deadline, without citing it. No other change.
-- version: 10
-  date: '2026-11-24'
-  note: >-
-    Joins the work governance-of-becoming under ADR-104's rule, as
-    stated or used in A49 Article 8 §6 (ADR-147). No change of
-    title or status.
 - version: 11
   date: '2026-11-25'
   note: >-
@@ -89,18 +41,9 @@ history:
     Joins the work conditions-of-correction (ADR-145): Article 1 of
     A45 in the exchange "Hyper article interpretation" states its
     proposition or uses it as a step, in §5. No other change.
-- version: 13
-  date: '2026-11-25'
-  note: >-
-    Joins the work atlas (ADR-149): the hyperarticle atlas v0.3
-    states its proposition or uses it as a step, in scope 10, scope 15,
-    section V. No other change.
 - version: 14
   date: '2026-11-26'
-  note: >-
-    Dated note of 2026-11-26 from the exchange "Alignment consequences
-    brainstorm" (ChatGPT, 2026-11-26): A2 §2's first- and second-order
-    corrigibility mapped to the claim's achievements. No other change.
+  note: note
 role: thesis
 warrant: interpretive
 defeated_if: >-

@@ -18,10 +18,7 @@ version: 2
 history:
 - version: 2
   date: '2026-12-05'
-  note: >-
-    Flagged at the owner's direction of 2026-12-05 (ADR-171):
-    novelty-unchecked: proposed for publication, and no one has
-    checked whether others have written it. No other change.
+  note: metadata
 role: thesis
 warrant: interpretive
 defeated_if: >-

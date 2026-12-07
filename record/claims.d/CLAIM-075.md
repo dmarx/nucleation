@@ -8,33 +8,9 @@ statement: >-
   Viability does not establish what ought to persist
 version: 5
 history:
-- version: 2
-  date: '2026-11-11'
-  note: >-
-    Moves from will-organization to organizational-normativity, at
-    the split of will-organization (ADR-089, 2026-11-11): the
-    entry is in the account of normative judgment about
-    organizations. No relation supplies will-organization to it
-    (ADR-085). No other change.
-- version: 3
-  date: '2026-11-23'
-  note: >-
-    Joins the work governance-of-possibility (ADR-144), the owner's
-    manuscript from the exchange "Explain First Contact RL": A48 §12 and
-    §14 use it: viability does not fix what ought to persist. No other
-    change.
-- version: 4
-  date: '2026-11-24'
-  note: >-
-    Joins the work governance-of-becoming under ADR-104's rule, as
-    stated or used in A49 Programme (four distinctions), Article 1 §6
-    (ADR-147). No change of title or status.
 - version: 5
   date: '2026-11-25'
-  note: >-
-    Joins the work atlas (ADR-149): the hyperarticle atlas v0.3
-    states its proposition or uses it as a step, in scope 11. No other
-    change.
+  note: metadata
 role: disclaimed
 warrant: interpretive
 tags:

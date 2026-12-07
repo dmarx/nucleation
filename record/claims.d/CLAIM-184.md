@@ -40,37 +40,9 @@ history:
     grounds in version 3, and posed the test the note of 2026-11-06 ran. It
     no longer restates the grounds, which the field holds, and reports the
     test's result. No other change.
-- version: 5
-  date: '2026-11-19'
-  note: >-
-    Joins the work cost-structure-of-possibility (ADR-106), the
-    owner's manuscript from the exchange "Topological protection
-    explained": A43 §3.3 and §12 state its proposition, apart from its
-    clause on the record's remedy. No other change.
-- version: 6
-  date: '2026-11-22'
-  note: >-
-    A dated note: the LEAD-176 readings of 2026-11-22 (see the note). No other change.
-- version: 7
-  date: '2026-11-26'
-  note: >-
-    A dated note: the exchange 'Alignment consequences brainstorm'
-    (ChatGPT, 2026-11-26), A31 §2 and A33 (see the note). No other
-    change.
-- version: 8
-  date: '2026-11-26'
-  note: >-
-    A dated note: the exchange 'Alignment consequences brainstorm' (ChatGPT,
-    2026-11-26), U15 and A27 (see the note). No other change.
 - version: 9
   date: '2026-12-07'
-  note: >-
-    Active at the owner's word ("open the follow-up PR as recommended"),
-    in the follow-up to the promotion review of 2026-12-07 (ADR-187;
-    the curation entry of 2026-12-07 08:56, section 10). A counter the
-    record holds: its remedy clause was answered by the count of
-    2026-11-06, and the rest waits on LEAD-176, LEAD-305 and LEAD-295. The
-    premise check found nothing else on the record against holding it.
+  note: status
 role: counter
 warrant: interpretive
 tags:

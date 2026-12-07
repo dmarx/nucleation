@@ -8,11 +8,7 @@ version: 2
 history:
 - version: 2
   date: '2026-11-22'
-  note: >-
-    Note of 2026-11-22 added: the lead run of that date. Chesson 1990
-    still Unfetched, read through his 2011 restatement; Chesson 1994
-    still Unavailable; Servan and Allesina already held and read. The
-    lead's status and stage are unchanged.
+  note: note
 stage: idea
 delegation: agent
 urgency: medium

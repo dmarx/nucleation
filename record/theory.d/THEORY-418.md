@@ -48,8 +48,7 @@ history:
     give closure.
 - version: 4
   date: '2026-11-22'
-  note: >-
-    A dated note: the LEAD-176 readings of the companion paper (LIT-1935) and the scaffolding and entrenchment sources. No other change.
+  note: note
 tags:
 - philosophy-of-biology
 - individuation

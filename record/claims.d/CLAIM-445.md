@@ -50,12 +50,6 @@ history:
     ARG-025's: CLAIM-427 is Superseded by ARG-025, which holds the
     grading. Reported by the synthesis review of 2026-11-11 (seventh
     round). No other change.
-- version: 5
-  date: '2026-11-17'
-  note: >-
-    A dated note: A9 §6 of the exchange "Assess Depp Heard Abuse"
-    gives the mechanism between two persons, and a claim filed from it
-    rests on this one. No other change.
 - version: 6
   date: '2026-11-23'
   note: >-
@@ -64,19 +58,9 @@ history:
     manuscript in scratch/manuscripts/governance-of-possibility/ states
     its proposition or uses it as a step, in §11.4, §13.7. No other
     change.
-- version: 7
-  date: '2026-11-28'
-  note: >-
-    A dated note: A22 §7 of the exchange 'Hyper Palatable Foods
-    Explained' (ChatGPT, 2026-11-28) gives the pursuit-side form of
-    the claim, filed as CLAIM-1567. No other change.
 - version: 8
   date: '2026-12-07'
-  note: >-
-    Active in the promotion review of 2026-12-07 (ADR-187; the
-    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
-    652". A manuscript's argument works it in, so its wording is adopted,
-    and the review found nothing on the record against holding it.
+  note: status
 role: thesis
 warrant: interpretive
 defeated_if: >-

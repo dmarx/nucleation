@@ -9,12 +9,7 @@ version: 2
 history:
 - version: 2
   date: '2026-12-02'
-  note: >-
-    Carries distributed-agency as well, at ADR-085: it refines
-    QUESTION-525, whose first line is distributed-agency, so it takes
-    part in that line's argument. Applied in the ADR-085 sweep of
-    2026-12-02, which brought the record into line with the rule. No
-    other change.
+  note: metadata
 tags:
 - society-and-governance
 - individuation

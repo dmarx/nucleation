@@ -20,14 +20,6 @@ history:
     Filed 2026-11-22 by the assistant, carrying out LEAD-030 as a delegated
     lead worker. Code, results and a README are committed under
     scratch/studies/lead-030/.
-- version: 2
-  date: '2026-12-02'
-  note: >-
-    Carries pragmatic-transport as well, at ADR-085: it bears on
-    QUESTION-028, whose first line is pragmatic-transport, so it takes
-    part in that line's argument. Applied in the ADR-085 sweep of
-    2026-12-02, which brought the record into line with the rule. No
-    other change.
 - version: 3
   date: '2026-12-07'
   note: >-

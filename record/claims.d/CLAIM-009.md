@@ -12,10 +12,7 @@ version: 2
 history:
 - version: 2
   date: '2026-11-22'
-  note: >-
-    A dated note records what LEAD-182 filed on 2026-11-22 toward the test
-    this claim waits on: no such test found, and a design with its power
-    analysis (CASE-329, CASE-328). The claim is unchanged.
+  note: note
 role: supposed
 warrant: interpretive
 tags:

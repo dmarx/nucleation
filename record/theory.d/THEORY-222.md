@@ -33,12 +33,6 @@ history:
     Note of 2026-10-20 added: the wider claim this entry's narrowing
     dropped is now filed as THEORY-787, Proposed, which extends
     this one (ADR-047 v4). The title and status are unchanged.
-- version: 5
-  date: '2026-10-29'
-  note: >-
-    Note of 2026-10-29 added: THEORY-1167 extends this entry and
-    says what its gain is a gain of. The arithmetic, the title and
-    the status are unchanged.
 - version: 6
   date: '2026-11-11'
   note: >-

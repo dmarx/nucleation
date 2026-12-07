@@ -29,24 +29,9 @@ history:
     instead of resting on it, so the supports entry for CLAIM-195 is
     removed, and CLAIM-195 leaves the inactive-ok directive, since it is
     Active. The claim is unchanged.
-- version: 4
-  date: '2026-11-22'
-  note: >-
-    A dated note: the LEAD-176 readings of 2026-11-22 (see the note). No other change.
-- version: 5
-  date: '2026-11-26'
-  note: >-
-    A dated note: the exchange 'Alignment consequences brainstorm'
-    (ChatGPT, 2026-11-26), A33 §17 and A34's H1 (see the note). No
-    other change.
 - version: 6
   date: '2026-12-07'
-  note: >-
-    Active in the promotion review of 2026-12-07 (ADR-187; the
-    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
-    652". A manuscript's argument works it in, or it is a premise of
-    entries that are, and the review found nothing on the record against
-    holding it. It answers QUESTION-037, set Answered in the same change.
+  note: status
 role: thesis
 warrant: interpretive
 defeated_if: >-

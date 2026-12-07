@@ -17,17 +17,6 @@ history:
     with the group B splits"). The assistant restated the general content
     without the premises about translation that CLAIM-149 rests on; CLAIM-149
     now rests on this claim.
-- version: 2
-  date: '2026-10-29'
-  note: >-
-    Promoted to Active at the twelfth status review, by the owner's
-    assent in its pull request (ADR-057). Nothing objects to it, its
-    one ground CASE-041 is Active, and no finding meets its defeat
-    condition. CASE-071 is added to illustrated_by: the same bias
-    produced by selection against a metric. The last bullet of "What
-    it does not say", which read "The documented support is one case,
-    in image generation. Hence Proposed.", is replaced. The claim is
-    unchanged.
 - version: 3
   date: '2026-11-11'
   note: >-

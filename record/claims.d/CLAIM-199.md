@@ -11,27 +11,6 @@ statement: >-
   what the source makes possible
 version: 5
 history:
-- version: 2
-  date: '2026-10-21'
-  note: >-
-    Note of 2026-10-21 added, from the exchange of 2026-10-20 on effective
-    description, agency and legibility: A22 took this claim's XOR example as
-    the formal core of legibility (TERM-064) and called the claim an
-    Active result, which it is not. Extended the same day from the
-    reading of Xu et al. (NOTE-1048): the usable-information
-    literature is now held, its V-information is this claim's usable
-    information under log loss, and THEORY-846 (added to grounds)
-    re-derives the example and states when the ceiling holds in its
-    terms. The claim is unchanged.
-- version: 3
-  date: '2026-10-29'
-  note: >-
-    Promoted to Active at the thirteenth status review, at the status
-    review's ruling (the owner delegated these rulings; ADR-057). Its
-    grounds are Active, nothing objects to it, its example and ceiling
-    were rechecked (p13/claim199_xor.py), and the record's case (CASE-062)
-    does not meet its defeat condition. The inactive-ok directive for
-    THEORY-156, Active since the twelfth review, is removed.
 - version: 4
   date: '2026-11-11'
   note: >-

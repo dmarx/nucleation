@@ -6,20 +6,9 @@ formerly:
 title: 'Do correlated or hierarchical attributes in co-occurrence statistics still give linear attribute directions in an embedding, and with them a concept lattice that is not Boolean?'
 version: 3
 history:
-- version: 2
-  date: '2026-11-23'
-  note: >-
-    Answered by CLAIM-902 at the status review's ruling (the owner
-    delegated these rulings; ADR-057): the derivation its "What would
-    count" names, which it says settles the question. The measurement limb
-    (CASE-344) is not needed for the answer.
 - version: 3
   date: '2026-12-02'
-  note: >-
-    At the line hygiene of 2026-12-02 (ADR-162, after the pilot of
-    #918): carries learned-structure as well, as proposed in the black-
-    sheep sections of the line summaries, rechecked and checked against
-    ADR-085. No other change.
+  note: metadata
 tags:
 - representation-learning
 - mathematics

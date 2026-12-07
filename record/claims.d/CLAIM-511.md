@@ -18,28 +18,9 @@ history:
     constructions do not establish it is ARG-042, Rejected. The demonstrated
     reason, that corrigibility's value is conditional, is CLAIM-520. The
     previous body is kept below its new heading.
-- version: 3
-  date: '2026-11-10'
-  note: >-
-    Carries will-organization as well, at the sweep of ADR-085's
-    rule (2026-11-10): the entry takes part in that line's argument,
-    through the first line of an entry it names: will-organization,
-    since it bears on QUESTION-128, bears on QUESTION-129. No other
-    change.
-- version: 4
-  date: '2026-11-11'
-  note: >-
-    Moves from will-organization to organizational-normativity, at
-    the split of will-organization (ADR-089, 2026-11-11): the
-    entry is in the account of normative judgment about
-    organizations. No relation supplies will-organization to it
-    (ADR-085). No other change.
 - version: 5
   date: '2026-11-17'
-  note: >-
-    A dated note: the exchange "Assess Depp Heard Abuse" reports the
-    claim as recording that the obligation is not established; the
-    verdict is ARG-042. No other change.
+  note: note
 role: disclaimed
 warrant: interpretive
 tags:

@@ -14,10 +14,7 @@ version: 2
 history:
 - version: 2
   date: '2026-11-25'
-  note: >-
-    Gains the line scholarly-publishing: it is about evaluating and
-    publishing research over a record, and the line's first synthesis
-    (SYNTHESIS-126) integrates it. No other change.
+  note: metadata
 role: thesis
 warrant: interpretive
 defeated_if: >-

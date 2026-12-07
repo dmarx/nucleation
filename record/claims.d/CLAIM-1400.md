@@ -53,11 +53,7 @@ history:
     note of 2026-12-02 in the body.
 - version: 3
   date: '2026-12-07'
-  note: >-
-    Active in the promotion review of 2026-12-07 (ADR-187; the
-    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
-    652". A manuscript's argument works it in, so its wording is adopted,
-    and the review found nothing on the record against holding it.
+  note: status
 summary: >-
   A6 §§3–4 of the exchange "Alignment consequences brainstorm" (ChatGPT,
   2026-11-26), on the owner's U4 ([CLAIM-1398](CLAIM-1398.md)), which A6 says it goes

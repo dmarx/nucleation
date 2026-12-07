@@ -18,23 +18,7 @@ history:
     The claim is unchanged.
 - version: 3
   date: '2026-10-30'
-  note: >-
-    Promoted to Active at the status review's ruling (the owner
-    delegated these rulings; ADR-057), an interpretive ruling listed for
-    the owner. Two readings, each read in full, quote The Normal and the
-    Pathological for the account of health the claim reads. Giroux
-    (LIT-1861, NOTE-1452) quotes "the possibility of tolerating
-    infractions of the habitual norm and instituting new norms in new
-    situations" (Canguilhem 1991, pp. 196–197). Vissio (LIT-1876,
-    NOTE-1447) reports that the sick organism is "confined and
-    reduced in its capacity to change these norms", normativity being
-    the capacity to redefine them (p. 227). The claim now grounds on
-    both (ADR-058), and the book itself takes no edge. Nothing in the
-    record meets the defeat condition; both report its opposite. Both
-    also report Canguilhem's refusal of normativity to a society, now
-    recorded in "What it does not say". The note of 2026-10-30 that said
-    "The claim waits on a NOTE that reads the book" is removed by this
-    ruling.
+  note: status
 role: thesis
 warrant: interpretive
 defeated_if: >-

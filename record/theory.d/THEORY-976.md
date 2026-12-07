@@ -24,14 +24,6 @@ history:
     nothing in the record contradicts it (ADR-047 v3). The article's reading
     of it, that the goal is "baked in" to the Assistant persona, is kept in
     the body as the authors' interpretation.
-- version: 2
-  date: '2026-10-27'
-  note: >-
-    A dated note added: Marks et al., the source of the model organism
-    this entry measures, was registered and read on 2026-10-27 (LIT-1584); it confirms the design and train/test split as this
-    entry describes them, replicates the Assistant-token finding with
-    another dictionary, and gives the base model's rate on the held-
-    out behaviours. Title and status unchanged.
 - version: 3
   date: '2026-11-14'
   note: >-

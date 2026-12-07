@@ -48,35 +48,6 @@ history:
     stays supposed: the consequent still holds only if a principle the
     record does not hold, that vulnerability grounds special obligations,
     is granted. Still Proposed.
-- version: 5
-  date: '2026-11-15'
-  note: >-
-    Moves from organizational-normativity to
-    dependence-and-domination, at the split of
-    organizational-normativity (ADR-100, 2026-11-15): the entry
-    is in the part of the line on what wholes and parts owe and claim.
-    No relation supplies organizational-normativity to it (ADR-085).
-    No other change.
-- version: 6
-  date: '2026-11-16'
-  note: >-
-    A dated note added: Tessman (LIT-2702) read on 2026-11-16, NOTE-2002. No change of status or title.
-- version: 7
-  date: '2026-11-16'
-  note: >-
-    A dated note added: Keller (LIT-2670) read on 2026-11-16, NOTE-2005. No change of status or title.
-- version: 8
-  date: '2026-11-17'
-  note: >-
-    A dated note: A71 §2 of the exchange "Assess Depp Heard Abuse"
-    relays the claim faithfully and adds the asymmetry it leaves
-    unstated, that a dependency can strengthen responsibilities toward
-    the dependent without conferring authority over them. No other
-    change.
-- version: 9
-  date: '2026-11-28'
-  note: >-
-    Dated note of 2026-11-28 from the exchange "Hyper Palatable Foods Explained" (ChatGPT, 2026-11-28), U8–A12. No other change.
 - version: 10
   date: '2026-12-07'
   note: >-

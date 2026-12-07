@@ -13,13 +13,6 @@ statement: >-
   process aspect, not of its fairness or legitimacy
 version: 6
 history:
-- version: 2
-  date: '2026-10-21'
-  note: >-
-    Note of 2026-10-21 added, from the exchange of 2026-10-20 on effective
-    description, agency and legibility: A18's two notions of freedom are
-    Sen's opportunity and process aspects under other names, applied to
-    institutions. The claim is unchanged.
 - version: 3
   date: '2026-10-29'
   note: >-
@@ -29,18 +22,6 @@ history:
     only as a parallel to CLAIM-345, and the claim does not use
     THEORY-025's negative thesis against resource metrics. The claim
     is unchanged.
-- version: 4
-  date: '2026-10-29'
-  note: >-
-    Promoted by the sixteenth status review (ADR-057), at the status
-    review's ruling (the owner delegated these rulings). THEORY-411
-    moves from grounds to corroborated_by (ADR-058): the "only through
-    a map" clause needs only that capabilities are valued
-    functionings, cited first-hand from Sen's lecture (NOTE-263) and
-    Robeyns (NOTE-259), and the partial ordering is cited as a
-    parallel. Its premises CLAIM-079 and CLAIM-027 are Active, no
-    objection is on file, and nothing held meets the defeat condition.
-    The claim is unchanged.
 - version: 5
   date: '2026-11-13'
   note: >-
@@ -51,10 +32,7 @@ history:
     subject. will-organization stays first. No other change.
 - version: 6
   date: '2026-11-19'
-  note: >-
-    Joins the work cost-structure-of-possibility (ADR-106), the
-    owner's manuscript from the exchange "Topological protection
-    explained": A43 §8 states its proposition. No other change.
+  note: metadata
 role: thesis
 warrant: interpretive
 defeated_if: >-

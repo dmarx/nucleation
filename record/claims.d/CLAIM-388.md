@@ -12,13 +12,6 @@ statement: >-
   two or more groups couples as strongly across its edges as within them
 version: 5
 history:
-- version: 2
-  date: '2026-10-20'
-  note: >-
-    Note of 2026-10-20 added, from the reading of Shpak et al.
-    (NOTE-979): in the same system every partition is column-equitable,
-    so the vector of block sums closes though no block does. The claim is
-    unchanged.
 - version: 3
   date: '2026-10-20'
   note: >-

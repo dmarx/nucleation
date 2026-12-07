@@ -6,19 +6,6 @@ formerly:
 title: 'Does a one-off productive-asset transfer to poor households in another setting or population show a non-concave asset transition with an unstable threshold, households placed above it accumulating assets and moving into self-employment while those below lose assets, surviving controls for baseline ability; and does a design that randomizes transfer size, and so which side of the threshold a household lands on, find the same?'
 version: 4
 history:
-- version: 2
-  date: '2026-11-10'
-  note: >-
-    Carries realizability as well, at the sweep of ADR-085's rule
-    (2026-11-10): the entry takes part in that line's argument,
-    through the first line of an entry it names: realizability,
-    since it bears on QUESTION-398. No other change.
-- version: 3
-  date: '2026-11-10'
-  note: >-
-    Moves from readiness to transient-support, at the split of
-    readiness (ADR-087, 2026-11-10): the entry is in that
-    part's account. No other change.
 - version: 4
   date: '2026-11-11'
   note: >-

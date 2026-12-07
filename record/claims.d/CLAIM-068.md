@@ -37,25 +37,9 @@ history:
     the record ends on a prior measured on its own transmitters before
     transmission (QUESTION-137)". The line is unchanged under ADR-085:
     the target's line is already this entry's. No other change.
-- version: 5
-  date: '2026-12-04'
-  note: >-
-    Joins the work memes-that-make-worlds (ADR-169) at its filing,
-    under ADR-104's rule: the prospectus in ChatGPT's factorization of the
-    research program, pasted 2026-12-04, states its proposition (for
-    memes-that-make-worlds, §2, convergence and drift). No other change.
 - version: 6
   date: '2026-12-07'
-  note: >-
-    Active in the promotion review of 2026-12-07 (ADR-187; the
-    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
-    652". A manuscript's argument works it in, so its wording is adopted,
-    and the review found nothing on the record against holding it. The
-    review's note: Its only premise, CLAIM-090, is Proposed. Its own holds
-    are waits, not objections: CLAIM-234 concedes only that no study
-    measures stance, and ARG-027 (Rejected) rejects one route of support,
-    not the claim. Open LEAD-187 carries the test (chains started from
-    different stances); LEAD-162 carries the stance measure.
+  note: status
 role: thesis
 warrant: interpretive
 defeated_if: >-

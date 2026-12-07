@@ -14,11 +14,6 @@ statement: >-
   feedback, evidence restriction and correction rights in a 2×2×2 design
 version: 5
 history:
-- version: 2
-  date: '2026-10-25'
-  note: >-
-    A dated note added: re-proposed by A30 and A31, and the record's own run
-    of its two axes. The case is unchanged.
 - version: 3
   date: '2026-11-04'
   note: >-

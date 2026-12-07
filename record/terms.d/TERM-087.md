@@ -25,11 +25,6 @@ history:
     unavailable" corrected, in place, as the term is unadopted, at the
     status review's ruling (the owner delegated these rulings; ADR-057).
     The definition's content is unchanged.
-- version: 4
-  date: '2026-11-07'
-  note: >-
-    Line nucleating-argument replaced by record-as-apparatus, at the split of that
-    line (ADR-082). No other change.
 - version: 5
   date: '2026-11-12'
   note: >-

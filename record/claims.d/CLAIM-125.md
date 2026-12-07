@@ -42,13 +42,6 @@ history:
     version 2 and CLAIM-207 at version 3, so no objection is live.
     Nothing in the record meets the defeat condition. The title, the
     defeat condition and the warrant are unchanged.
-- version: 5
-  date: '2026-11-11'
-  note: >-
-    A dated note says that the note of 2026-10-10, "displaced without
-    argument", repeats version 1's reading that signalling is typical of
-    language data, which version 2 withdrew, and gives version 2's
-    position. No other change.
 - version: 6
   date: '2026-11-11'
   note: >-
@@ -60,9 +53,7 @@ history:
     the grounds are unchanged. No other change.
 - version: 7
   date: '2026-11-22'
-  note: >-
-    A dated note says what LEAD-072 found about testing the signalling
-    counts 'How much signalling language data carry' quotes. No other change.
+  note: note
 role: thesis
 warrant: interpretive
 defeated_if: >-

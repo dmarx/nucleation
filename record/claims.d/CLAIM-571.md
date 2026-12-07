@@ -59,30 +59,9 @@ history:
     construction case under ADR-096, the decision's first
     application; ARG-077 carries the support for the claim's
     "need not equal" clause. The body is unchanged. No status change.
-- version: 6
-  date: '2026-11-17'
-  note: >-
-    A dated note: A74 §3 of the exchange "Assess Depp Heard Abuse"
-    indexes the threshold by a normatively permitted set of paths,
-    which can only raise it. No other change.
-- version: 7
-  date: '2026-11-23'
-  note: >-
-    Joins the work governance-of-possibility (ADR-144), the owner's
-    manuscript from the exchange "Explain First Contact RL": A48 §9 uses
-    its threshold, the least peak over paths. No other change.
-- version: 8
-  date: '2026-11-24'
-  note: >-
-    Joins the work governance-of-becoming under ADR-104's rule, as
-    stated or used in A49 Article 3 abstract, §6 (ADR-147). No
-    change of title or status.
 - version: 9
   date: '2026-11-25'
-  note: >-
-    Joins the work atlas (ADR-149): the hyperarticle atlas v0.3
-    states its proposition or uses it as a step, in scope 05. No other
-    change.
+  note: metadata
 grounds:
 - CASE-233
 role: thesis

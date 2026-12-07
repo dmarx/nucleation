@@ -19,12 +19,7 @@ history:
     executed study CASE-363.
 - version: 2
   date: '2026-11-23'
-  note: >-
-    Promoted to Active at the status review's ruling (the owner delegated
-    these rulings; ADR-057): its ground CASE-363 went Active at this
-    review on a reproduced rerun; the derivation was rechecked; no
-    objection; the defeated_if is not met (spread 1e-9, 1,916 of 1,916
-    sets agree).
+  note: status
 role: thesis
 warrant: demonstrated
 defeated_if: >-

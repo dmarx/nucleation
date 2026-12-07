@@ -27,19 +27,9 @@ history:
     record's. Every step is re-derived below, which meets the condition for
     Active under ADR-047 v2. A numerical check on the paper's own circle
     example is reported with it.
-- version: 2
-  date: '2026-11-15'
-  note: >-
-    Note of 2026-11-15 added: Bruna and Mallat (LIT-2632,
-    THEORY-1906) as a contrast. A linear multiscale decomposition gives
-    only covariance to translation; invariance needs a non-linearity. The
-    reading qualifies nothing here. No status change.
 - version: 3
   date: '2026-11-23'
-  note: >-
-    Note of 2026-11-23 added, from the lead run of that date: an error
-    bound for the compressed scheme (CLAIM-1083) and the directed
-    construction of Sevi et al. (THEORY-2306). No status change.
+  note: note
 tags:
 - mathematics
 - complex-systems

@@ -24,27 +24,9 @@ history:
     read; the law names the claim's tactics as improper purposes,
     corroborating that the mechanism is real, and marks a partial
     guard against it.
-- version: 3
-  date: '2026-11-28'
-  note: >-
-    A dated note: A20 §11 of the exchange 'Hyper Palatable Foods
-    Explained' (ChatGPT, 2026-11-28) carries the siege inside an
-    organization, with affective costs among the resources, filed as
-    CLAIM-1565. No other change.
-- version: 4
-  date: '2026-12-02'
-  note: >-
-    At the line hygiene of 2026-12-02 (ADR-162, after the pilot of
-    #918): carries rightful-power as well, as proposed in the black-
-    sheep sections of the line summaries, rechecked and checked against
-    ADR-085. No other change.
 - version: 5
   date: '2026-12-07'
-  note: >-
-    Active in the promotion review of 2026-12-07 (ADR-187; the
-    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
-    652". A manuscript's argument works it in, so its wording is adopted,
-    and the review found nothing on the record against holding it.
+  note: status
 role: thesis
 warrant: demonstrated
 defeated_if: >-

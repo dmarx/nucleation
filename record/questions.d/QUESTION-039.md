@@ -8,12 +8,7 @@ version: 2
 history:
 - version: 2
   date: '2026-10-26'
-  note: >-
-    A dated note added: the induction-heads paper, read on 2026-10-26
-    for the exchange "Experimental Infrastructure Review", answers part
-    of the question (THEORY-973), and the refined-LLC study reports
-    several kinds of developmental event per component. The question is
-    unchanged.
+  note: note
 tags:
 - learning-theory
 - representation-learning

@@ -10,14 +10,6 @@ statement: >-
   admits none
 version: 3
 history:
-- version: 2
-  date: '2026-10-21'
-  note: >-
-    Note of 2026-10-21 added, from the exchange of 2026-10-20 on effective
-    description, agency and legibility: A10 tabulated three ways local
-    descriptions fail to yield one global account; two are this claim's
-    ambiguity and contextuality, the third (THEORY-820's non-compositional
-    closure) is a different kind. The claim is unchanged.
 - version: 3
   date: '2026-11-11'
   note: >-

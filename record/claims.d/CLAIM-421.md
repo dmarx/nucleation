@@ -15,31 +15,6 @@ statement: >-
   though prolonged interruption of reproduction can end a tradition
 version: 6
 history:
-- version: 2
-  date: '2026-10-22'
-  note: >-
-    Note of 2026-10-22 added after the doorway papers were read: the
-    illustration fits interference better than activation interruption,
-    and returning to the room did not reinstate access. The claim and
-    its defeater are unchanged.
-- version: 3
-  date: '2026-10-27'
-  note: >-
-    Note of 2026-10-27 added, from the exchange "About the Chagossians":
-    the expulsion of the Chagossians and the disruption of federal science
-    as cases of all three interruptions at once, at the scale of a people
-    and of a research community. The claim is unchanged.
-- version: 4
-  date: '2026-10-30'
-  note: >-
-    Promoted to Active at the status review's ruling (the owner
-    delegated these rulings), under ADR-057: its grounds and terms are
-    Active, no objection is filed, and nothing in the record meets its
-    defeat condition. CASE-169 separates all three interruptions in one
-    documented case, and CASE-172 the second and third. CASE-136 moved
-    from grounds to illustrated_by, since the claim's own defeat
-    condition calls the doorway effect "one illustration, not a ground
-    of the distinction". The claim is unchanged.
 - version: 5
   date: '2026-11-11'
   note: >-

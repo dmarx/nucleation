@@ -21,23 +21,6 @@ history:
     claim points to CLAIM-347 for the structural definition and leaves the
     relation to operative thwarting to QUESTION-131. The defeater is
     rewritten to match.
-- version: 3
-  date: '2026-10-25'
-  note: >-
-    Note of 2026-10-25 added, from the reading of Isaac (LIT-1361) in
-    NOTE-1163: a felt, individual case of managing a frustrated demand
-    by altering the field in which it is presented. An analogy, not
-    evidence. The claim is unchanged.
-- version: 4
-  date: '2026-10-28'
-  note: >-
-    Promoted at the sixth status review (ADR-057). Its premises
-    CLAIM-283, CLAIM-027 and TERM-060 are Active, no objection is
-    filed, and nothing meets the defeater. THEORY-232, THEORY-052 and
-    THEORY-217 moved from grounds to corroborated_by (ADR-058): the
-    claim cites them as parallels, not premises. It bears on
-    QUESTION-131, which it leaves open. Promotion does not reopen the
-    Deferred organizational-affect line (CLAIM-039).
 - version: 5
   date: '2026-11-04'
   note: >-
@@ -52,10 +35,7 @@ history:
     Proposed. No other change.
 - version: 7
   date: '2026-11-24'
-  note: >-
-    Joins the work governance-of-becoming under ADR-104's rule, as
-    stated or used in A49 Article 4 abstract, §3 (ADR-147). No
-    change of title or status.
+  note: metadata
 role: thesis
 warrant: interpretive
 defeated_if: >-

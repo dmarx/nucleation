@@ -14,14 +14,6 @@ statement: >-
   the members' own best responses feed the loop
 version: 12
 history:
-- version: 2
-  date: '2026-11-16'
-  note: >-
-    A dated note added: Choroszewicz (LIT-2689) read on 2026-11-16, NOTE-2032. No change of status or title.
-- version: 3
-  date: '2026-11-16'
-  note: >-
-    A dated note added: the National Transportation Safety Board (LIT-2664) read on 2026-11-16, NOTE-2034. No change of status or title.
 - version: 4
   date: '2026-11-16'
   note: >-
@@ -75,24 +67,9 @@ history:
     membership pass of 2026-11-23, under ADR-104's rule: the revised
     manuscript in scratch/manuscripts/governance-of-possibility/ states
     its proposition or uses it as a step, in §9.10. No other change.
-- version: 10
-  date: '2026-11-24'
-  note: >-
-    A dated note added: A22 §11 of the exchange "Memes, Contracts, and
-    Systemic Normativity" restates the loop. No change of status or title.
-- version: 11
-  date: '2026-11-24'
-  note: >-
-    Joins the work governance-of-becoming under ADR-104's rule, as
-    stated or used in A49 Article 9 §4; Article 10 table; Article 12 §4
-    (ADR-147). No change of title or status.
 - version: 12
   date: '2026-12-07'
-  note: >-
-    Active in the promotion review of 2026-12-07 (ADR-187; the
-    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
-    652". A manuscript's argument works it in, so its wording is adopted,
-    and the review found nothing on the record against holding it.
+  note: status
 role: thesis
 warrant: interpretive
 defeated_if: >-

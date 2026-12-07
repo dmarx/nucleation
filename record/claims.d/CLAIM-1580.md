@@ -14,15 +14,7 @@ version: 2
 history:
 - version: 2
   date: '2026-11-30'
-  note: >-
-    Promoted to Active at the status review the owner's go of 2026-11-30
-    ("otherwise, go"), answering the assistant's recommendations of that
-    day (ADR-057). It is the owner's own thesis (criterion 4); its premise
-    CLAIM-1575 was promoted in the same pass; it has no live objection,
-    and nothing on the record meets its defeated_if. QUESTION-558 moves
-    from answers to bears_on, since the claim leaves open what "low error"
-    and "the region" mean (CLAIM-1579, CLAIM-1578), and so does not settle
-    the question (ADR-060).
+  note: status
 role: thesis
 warrant: interpretive
 defeated_if: >-

@@ -12,18 +12,7 @@ version: 2
 history:
 - version: 2
   date: '2026-10-19'
-  note: >-
-    Promoted from Proposed to Active at the owner's direction, carrying out
-    the promotion audit's decision (record/promotion-audit/decisions/THEORY-184.yaml,
-    batch 005, ADR-047). The promote_when asked for the proof to be checked
-    independently of NOTE-663, together with the local form. The review
-    checked both. Lemma 1: the swap of i and j fixes X when x_i = x_j, so
-    U_i = U_j. Lemma 2: equivariance makes U(X) − U(PX) zero except at i
-    and j, so ‖U_i − U_j‖ ≤ K‖x_i − x_j‖, and each step scales the distance
-    by a factor in [1 − ηK, 1 + ηK]. The local form: x_i′ = x_j′ needs
-    η‖U(X) − U(PX)‖/‖X − PX‖ = 1. The refutation clause is impossible by
-    the same computation. The promote_when is removed. The claim is
-    unchanged.
+  note: status
 tags:
 - loss-landscapes
 - mathematics

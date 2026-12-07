@@ -14,14 +14,6 @@ statement: >-
   relations, not of how much is inhibited
 version: 8
 history:
-- version: 2
-  date: '2026-10-21'
-  note: >-
-    Note of 2026-10-21 added, from the exchange of 2026-10-20 on effective
-    description, agency and legibility: A23's failure table
-    (representational, legibility-related, governance-related) is this
-    claim's separation one step earlier; A24 carried it to contributors
-    (CLAIM-403). The claim is unchanged.
 - version: 3
   date: '2026-10-29'
   note: >-
@@ -48,12 +40,6 @@ history:
     them the transfer of ACT. The body's "Neither is held yet" and
     "not held in the record" now name the works registered since. The
     claim is unchanged.
-- version: 5
-  date: '2026-10-29'
-  note: >-
-    Note of 2026-10-29 added, from the readings of Guida et al.
-    (NOTE-1353), which identifies Bond 2018, and RefraMED
-    (NOTE-1358). The claim is unchanged.
 - version: 6
   date: '2026-10-29'
   note: >-
@@ -70,10 +56,7 @@ history:
     its proposition or uses it as a step, in §10.1. No other change.
 - version: 8
   date: '2026-11-25'
-  note: >-
-    Joins the work atlas (ADR-149): the hyperarticle atlas v0.3
-    states its proposition without citing it, in scope 10. No other
-    change.
+  note: metadata
 role: thesis
 warrant: interpretive
 defeated_if: >-

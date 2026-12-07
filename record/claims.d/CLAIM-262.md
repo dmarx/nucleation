@@ -21,9 +21,7 @@ history:
     (CASE-074), and the continuous case was rewritten around it.
 - version: 2
   date: '2026-10-25'
-  note: >-
-    A dated note added: the owner's U34 hypothesis, filed with its
-    conditions as CLAIM-453. The claim is unchanged.
+  note: note
 role: thesis
 warrant: interpretive
 defeated_if: >-

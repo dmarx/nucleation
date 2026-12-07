@@ -14,13 +14,6 @@ statement: >-
   reconfiguration slack
 version: 4
 history:
-- version: 2
-  date: '2026-11-17'
-  note: >-
-    A dated note: A64 §6 of the exchange "Assess Depp Heard Abuse"
-    gives the claim's structure with an adversary, a small added cost
-    that moves a remedy across the claimant's budget, and points to
-    the claim without its code. No other change.
 - version: 3
   date: '2026-11-18'
   note: >-
@@ -42,11 +35,7 @@ history:
     unchanged.
 - version: 4
   date: '2026-11-23'
-  note: >-
-    Joins the work governance-of-possibility (ADR-144), the owner's
-    manuscript from the exchange "Explain First Contact RL": A48 §9.1
-    states it: cutting to the holding cost keeps the configuration and
-    removes the transition. No other change.
+  note: metadata
 role: thesis
 warrant: demonstrated
 defeated_if: >-

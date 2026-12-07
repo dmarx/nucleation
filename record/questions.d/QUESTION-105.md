@@ -15,25 +15,9 @@ history:
     QUESTION-289, Answered by CLAIM-294, THEORY-347 and THEORY-353.
     This question keeps the least retained state for a family of
     revisions, and its shape.
-- version: 3
-  date: '2026-11-07'
-  note: >-
-    Line nucleating-argument replaced by records-of-inquiry, at the split of that
-    line (ADR-082). No other change.
-- version: 4
-  date: '2026-11-10'
-  note: >-
-    Carries pragmatic-transport as well, at the sweep of ADR-085's
-    rule (2026-11-10): the entry takes part in that line's argument,
-    through the first line of an entry it names:
-    pragmatic-transport, since it refines QUESTION-003. No other
-    change.
 - version: 5
   date: '2026-11-26'
-  note: >-
-    A dated note: the exchange 'Alignment consequences brainstorm' (ChatGPT,
-    2026-11-26), A27 §6 and A29 §§10–11, with the assistant's CLAIM-1427
-    (see the note). No other change.
+  note: note
 tags:
 - epistemology
 - information-theory

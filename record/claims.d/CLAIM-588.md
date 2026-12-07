@@ -36,19 +36,6 @@ history:
     touches frustration; the others act on its load and its consequences",
     and "Redistribution acts on where its residual or load is carried".
     Already carries realizability, so no line changes. No other change.
-- version: 4
-  date: '2026-11-17'
-  note: >-
-    A dated note: A39 §4 of the exchange "Assess Depp Heard Abuse"
-    gives the claim's second design target, redistributing an
-    unavoidable mismatch, a normative reading: a coercive relationship
-    puts the whole of it on the less powerful party. No other change.
-- version: 5
-  date: '2026-11-22'
-  note: >-
-    A dated note: a regulatory illustration of the three design targets,
-    from the exchange 'Explain First Contact RL' (2026-11-22). No other
-    change.
 - version: 6
   date: '2026-11-23'
   note: >-

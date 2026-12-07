@@ -27,12 +27,7 @@ history:
     fitted and measured on. No other change.
 - version: 3
   date: '2026-11-15'
-  note: >-
-    Note of 2026-11-15 added: Braun et al. (2026, skimmed) report a trigger
-    bound to a concept before concept-erasure fine-tuning surviving it in
-    text-to-image diffusion models, the opposite outcome in another setting.
-    A contrast, not a conflict; neither reading tests the other. No status
-    change.
+  note: note
 tags:
 - loss-landscapes
 - anthology-candidate

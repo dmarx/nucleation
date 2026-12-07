@@ -45,26 +45,9 @@ history:
     accommodation nor escalation within the agent. The demand is granted
     in another organization." The question's first line is already this
     claim's, so no line is added (ADR-085). No other change.
-- version: 6
-  date: '2026-11-24'
-  note: >-
-    Joins the work governance-of-becoming under ADR-104's rule, as
-    stated or used in A49 Article 4 abstract, §5 (ADR-147). No
-    change of title or status.
-- version: 7
-  date: '2026-11-28'
-  note: >-
-    A dated note: A20 §§1 and 7 of the exchange 'Hyper Palatable Foods
-    Explained' (ChatGPT, 2026-11-28) cite the claim's accommodation
-    and suppression fluencies and list five routes by which visible
-    coordination cost falls (CLAIM-1557). No other change.
 - version: 8
   date: '2026-12-07'
-  note: >-
-    Active in the promotion review of 2026-12-07 (ADR-187; the
-    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
-    652". A manuscript's argument works it in, so its wording is adopted,
-    and the review found nothing on the record against holding it.
+  note: status
 role: thesis
 warrant: interpretive
 defeated_if: >-

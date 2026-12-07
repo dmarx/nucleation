@@ -27,31 +27,9 @@ history:
     and, with a fixed move rule, configurations and moves carry
     reachability. The title, thesis and defeater are unchanged. No
     other change.
-- version: 3
-  date: '2026-11-15'
-  note: >-
-    Note of 2026-11-15 added, from the readings of repeated sampling and RL
-    post-training: Brown et al. measure affordability and discoverability
-    apart (THEORY-1894 corroborates the claim); Yue et al., Meng et al.
-    and Balasubramanian and Kasiviswanathan read RL as reweighting; ProRL is
-    the test of whether training ever does more, and does not settle it. The
-    architecture clause is not answered. No status change.
-- version: 4
-  date: '2026-11-19'
-  note: >-
-    Joins the work cost-structure-of-possibility (ADR-106), the
-    owner's manuscript from the exchange "Topological protection
-    explained": A43 §4.1 and §4.2 state its proposition. No other
-    change.
 - version: 5
   date: '2026-12-07'
-  note: >-
-    Active in the promotion review of 2026-12-07 (ADR-187; the
-    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
-    652". A manuscript's argument works it in, so its wording is adopted,
-    and the review found nothing on the record against holding it. Its
-    untested defeater is carried by LEAD-440, at the owner's ruling:
-    "promote them and move the untested defeaters into LEADs".
+  note: status
 role: thesis
 warrant: interpretive
 defeated_if: >-

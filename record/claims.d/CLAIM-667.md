@@ -26,35 +26,9 @@ history:
     schema change is needed. Such an improvement would not invalidate the
     hypothesized interaction". It is now CLAIM-665, secondary and
     tested on its own; neither claim rests on the other.
-- version: 3
-  date: '2026-11-25'
-  note: >-
-    Joins the work luria-beyond-software (ADR-145): Article 2 of A45
-    in the exchange "Hyper article interpretation" states its proposition
-    or uses it as a step, in §8. No other change.
-- version: 4
-  date: '2026-11-26'
-  note: >-
-    Dated note of 2026-11-26 from the exchange "Alignment consequences
-    brainstorm" (ChatGPT, 2026-11-26): A4 §4's statement of the prediction,
-    checked, and a variant study filed. No other change.
-- version: 5
-  date: '2026-11-26'
-  note: >-
-    Dated note of 2026-11-26 from the exchange "Alignment
-    consequences brainstorm" (ChatGPT, 2026-11-26), U7–A13 and
-    U8–A15: A13 §10 places the claim in a wider set of experiments;
-    A15 calls its R12 a generalization of it. The claim is
-    unchanged.
 - version: 6
   date: '2026-12-07'
-  note: >-
-    Active in the promotion review of 2026-12-07 (ADR-187; the
-    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
-    652". A manuscript's argument works it in, so its wording is adopted,
-    and the review found nothing on the record against holding it. Its
-    untested defeater is carried by LEAD-085, at the owner's ruling:
-    "promote them and move the untested defeaters into LEADs".
+  note: status
 role: thesis
 warrant: empirical
 defeated_if: >-

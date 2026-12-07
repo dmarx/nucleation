@@ -25,19 +25,7 @@ history:
     README are under scratch/studies/lead-087/.
 - version: 2
   date: '2026-11-25'
-  note: >-
-    Promoted to Active under the owner's delegation of 2026-11-24
-    ("handle the fixes for the twelve ... use your best judgement"),
-    as the status pass of 2026-11-24 and the reruns of 2026-11-25
-    applied it to independently recomputed demonstrated claims and
-    executed studies, in the recomputation pass of 2026-11-25
-    (LEAD-252). Rerun by a session other than the filer's from a
-    copy of scratch/studies/lead-087/: results.jsonl, summary.txt,
-    diagnostics.jsonl and summary_diag.txt are byte for byte the
-    stored ones, and the 6 tests pass; every figure in the body was
-    compared and matches, the paired contrast 0.021 [0.015, 0.028]
-    recomputed from the results. An executed study, with no premise of
-    its own; nothing targets it.
+  note: status
 standing: documented
 kind: executed-study
 tags:

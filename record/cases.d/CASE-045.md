@@ -24,9 +24,7 @@ history:
     shows causal decoupling, beyond the lead driving the follow.
 - version: 4
   date: '2026-10-23'
-  note: >-
-    Note of 2026-10-23 added: an external study meets part of this
-    design's aim. The proposal is unchanged.
+  note: note
 standing: stipulated
 kind: proposed-study
 tags:

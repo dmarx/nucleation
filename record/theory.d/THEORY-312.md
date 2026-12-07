@@ -12,17 +12,7 @@ version: 2
 history:
 - version: 2
   date: '2026-10-19'
-  note: >-
-    Promoted from Proposed to Active at the owner's direction, carrying out
-    the promotion audit's decision (record/promotion-audit/decisions/THEORY-312.yaml,
-    batch 014). The promote_when asked for a second, independent derivation
-    of eq. 28 and Theorem B.1 that settles the sign of the remainder. It is
-    met by a step-by-step re-derivation, written out below and in the
-    decision file, under the owner's rule of 2026-10-19 (ADR-047): a checked
-    re-derivation recorded in the decision file meets a promote_when that
-    asks for a proof the record does not hold. The sign is plus, as the
-    THEORY already said. The promote_when is removed. The claim is
-    unchanged.
+  note: status
 tags:
 - representation-learning
 - mathematics

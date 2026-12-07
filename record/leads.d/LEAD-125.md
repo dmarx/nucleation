@@ -8,12 +8,7 @@ version: 2
 history:
 - version: 2
   date: '2026-12-05'
-  note: >-
-    Flagged in the sweep of the Open leads of 2026-12-05
-    (ADR-171): untried, since the record's reading finds no one
-    has done this study: QUESTION-492: Velarde et al. read, "no rule
-    task is run. Their tolerance-based colouring ... is still to be
-    run on Li and Webb's models." No other change.
+  note: metadata
 stage: idea
 delegation: agent
 urgency: medium

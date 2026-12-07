@@ -14,24 +14,9 @@ statement: >-
   identified with grant
 version: 3
 history:
-- version: 2
-  date: '2026-11-30'
-  note: >-
-    Promoted to Active at the status review the owner's go of 2026-11-30
-    ("otherwise, go"), answering the assistant's recommendations of that
-    day (ADR-057), as recommended for ruling 3 of dmarx/nucleation#895.
-    Its premises CLAIM-349 and CLAIM-283 are Active; it has no objection;
-    nothing on the record meets its defeated_if. Its concession is written
-    into CLAIM-1437 (version 2): "a grant is the claim's uptake" becomes
-    "a grant is one kind of the claim's uptake".
 - version: 3
   date: '2026-12-02'
-  note: >-
-    Carries will-organization as well, at ADR-085: it bears on
-    QUESTION-270, whose first line is will-organization, so it takes
-    part in that line's argument. Applied in the ADR-085 sweep of
-    2026-12-02, which brought the record into line with the rule. No
-    other change.
+  note: metadata
 role: counter
 warrant: interpretive
 tags:

@@ -8,12 +8,7 @@ version: 2
 history:
 - version: 2
   date: '2026-12-05'
-  note: >-
-    Flagged in the sweep of the Open leads of 2026-12-05
-    (ADR-171): untried, since the record's reading finds no one
-    has done this study: CLAIM-263: "a barrier surviving alignment
-    marks a different mechanism, which no held source tests on deep
-    networks trained on the same data". No other change.
+  note: metadata
 stage: idea
 delegation: human
 urgency: medium

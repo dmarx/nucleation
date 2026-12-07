@@ -20,13 +20,6 @@ history:
     last of four missing warrants, and A25 re-derived its second clause for
     legibility (who participates in fixing the query family, who pays to
     become legible). Lan, sought the same day, is Unavailable; Espeland and Sauder's reading adds an instance. The claim is unchanged.
-- version: 3
-  date: '2026-10-27'
-  note: >-
-    Note of 2026-10-27 added, from the exchange "About the Chagossians":
-    CASE-110's construction met in two documented settings, a sovereignty
-    settlement and a reclassified contract, and the replies' distinction
-    between merging a claim and overriding it. The claim is unchanged.
 - version: 4
   date: '2026-10-29'
   note: >-
@@ -46,23 +39,9 @@ history:
     identity description meets as worded. It now asks for a criterion
     choosing a coarse-graining that merges some states, and names the
     identity as not defeating. Title unchanged.
-- version: 6
-  date: '2026-11-24'
-  note: >-
-    Joins the work governance-of-becoming under ADR-104's rule, as
-    stated or used in A49 Article 11 abstract (ADR-147). No change
-    of title or status.
-- version: 7
-  date: '2026-11-26'
-  note: >-
-    Joins the work organizational-origins-of-misalignment (ADR-152) at
-    its filing, under ADR-104's rule: the outline A11 §IX of the exchange
-    "Alignment consequences brainstorm" uses its proposition as a step.
-    No other change.
 - version: 8
   date: '2026-11-28'
-  note: >-
-    Dated note of 2026-11-28 from the exchange "Hyper Palatable Foods Explained" (ChatGPT, 2026-11-28), U8–A12. No other change.
+  note: note
 role: thesis
 warrant: interpretive
 defeated_if: >-

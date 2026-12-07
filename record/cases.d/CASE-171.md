@@ -11,14 +11,6 @@ statement: >-
   several times while the transferred genes stayed
 version: 6
 history:
-- version: 2
-  date: '2026-10-27'
-  note: >-
-    Note of 2026-10-27 (later) added from the reading of LIT-1571: Tremblaya is a tipping-point endosymbiont, with a three-membrane envelope, and a host-encoded protein has been seen in a mealybug endosymbiont.
-- version: 3
-  date: '2026-10-27'
-  note: >-
-    Note of 2026-10-27 (batch 2) added from the reading of LIT-1560: the host protein seen in a mealybug endosymbiont is in Moranella, not Tremblaya.
 - version: 4
   date: '2026-11-11'
   note: >-
@@ -35,8 +27,7 @@ history:
     (ADR-095). No other change.
 - version: 6
   date: '2026-11-22'
-  note: >-
-    Note of 2026-11-22 added for LEAD-138: its primary sources were not reached, so the facts it takes from them stay unverified. No other change.
+  note: note
 standing: documented
 kind: specimen
 tags:

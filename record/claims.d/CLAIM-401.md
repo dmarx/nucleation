@@ -14,13 +14,6 @@ statement: >-
   independent binary axes conflates kinds
 version: 5
 history:
-- version: 2
-  date: '2026-10-26'
-  note: >-
-    A dated note added: on one exactly known kernel (CASE-164) the
-    kinds of condition come apart as the claim says, and identification
-    by probes (CASE-163) separates class, parameters and budget.
-    The claim is unchanged.
 - version: 3
   date: '2026-10-29'
   note: >-

@@ -18,24 +18,9 @@ history:
     Carries will-organization after its own line(s) under ADR-085,
     which it takes part in: bears_on QUESTION-071 (will-organization).
     Found at the line audit of 2026-11-18. No other change.
-- version: 3
-  date: '2026-11-18'
-  note: >-
-    A dated note added: provenance without blame (CLAIM-751) filed
-    as this claim's complement, and Cook (LIT-2783) read. No change of
-    status or title.
-- version: 4
-  date: '2026-11-22'
-  note: >-
-    A dated note added: the Tempe prosecution read for LEAD-189, a
-    bearing with no relation. No change of status or title.
 - version: 5
   date: '2026-12-07'
-  note: >-
-    Active in the promotion review of 2026-12-07 (ADR-187; the
-    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
-    652". A manuscript's argument works it in, so its wording is adopted,
-    and the review found nothing on the record against holding it.
+  note: status
 role: thesis
 warrant: interpretive
 defeated_if: >-

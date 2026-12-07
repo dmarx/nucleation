@@ -13,11 +13,7 @@ version: 2
 history:
 - version: 2
   date: '2026-11-23'
-  note: >-
-    Promoted to Active at the status review's ruling (the owner delegated
-    these rulings; ADR-057): its premise CLAIM-375 is Active and CASE-
-    tmpw3vii went Active at this review; the gradient was re-derived by a
-    second checker.
+  note: status
 role: thesis
 warrant: demonstrated
 defeated_if: >-

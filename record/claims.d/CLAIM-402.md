@@ -34,28 +34,9 @@ history:
     rulings): the body cites it only under "What it does not say", for
     A27's conclusion, which this claim does not draw. The body citation
     stays. The claim is unchanged.
-- version: 5
-  date: '2026-10-29'
-  note: >-
-    Promoted by the sixteenth status review (ADR-057), at the status
-    review's ruling (the owner delegated these rulings). THEORY-273
-    moves from grounds to corroborated_by (ADR-058): the body cites it
-    only under "What it does not say", and the argument runs through
-    CLAIM-342, THEORY-839, THEORY-862 and CASE-103, all Active. No
-    objection is on file, and nothing held meets the defeat condition.
-    The claim is unchanged.
-- version: 6
-  date: '2026-11-24'
-  note: >-
-    Joins the work governance-of-becoming under ADR-104's rule, as
-    stated or used in A49 Article 7 illustrative case (ADR-147). No
-    change of title or status.
 - version: 7
   date: '2026-11-25'
-  note: >-
-    Joins the work hyperarticles (ADR-145): Article 3 of A45 in the
-    exchange "Hyper article interpretation" states its proposition or uses
-    it as a step, in §8. No other change.
+  note: metadata
 role: thesis
 warrant: interpretive
 defeated_if: >-

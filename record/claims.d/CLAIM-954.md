@@ -27,22 +27,9 @@ defeated_if: >-
   whose users do not adapt in this way: the claim is about what the
   measures can tell apart, not about any platform.
 history:
-- version: 2
-  date: '2026-12-02'
-  note: >-
-    Carries pragmatic-transport as well, at ADR-085: it bears on
-    QUESTION-028, whose first line is pragmatic-transport, so it takes
-    part in that line's argument. Applied in the ADR-085 sweep of
-    2026-12-02, which brought the record into line with the rule. No
-    other change.
 - version: 3
   date: '2026-12-07'
-  note: >-
-    Active at the owner's word ("open the follow-up PR as recommended"),
-    in the follow-up to the promotion review of 2026-12-07 (ADR-187;
-    the curation entry of 2026-12-07 08:56, section 10): the review found
-    nothing against holding it, and the premises that held it are now in
-    force.
+  note: status
 tags:
 - network-science
 - social-science

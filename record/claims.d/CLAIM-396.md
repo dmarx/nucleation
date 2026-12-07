@@ -13,14 +13,7 @@ version: 2
 history:
 - version: 2
   date: '2026-10-30'
-  note: >-
-    Note of 2026-10-30 added at the eighteenth status review: the linear
-    Gaussian pair computed with an unrecorded drive. The drive, not the
-    coupling, sets the delayed-MI asymmetry there, so the defeated_if's
-    second branch is not met; one-way flow is not monotone in the drive;
-    and with the drive recorded, conditioned transfer entropy separates a
-    symmetric from a one-way pair without intervention. The claim is
-    unchanged and stays Proposed.
+  note: note
 role: thesis
 warrant: interpretive
 defeated_if: >-

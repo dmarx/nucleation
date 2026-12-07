@@ -32,13 +32,6 @@ history:
     it is what control over recourse, one of the grounds of answerability,
     generates; carries rightful-power after its own line under ADR-085.
     No other change.
-- version: 5
-  date: '2026-11-18'
-  note: >-
-    Joins the work capability-restraint-relational-freedom
-    (ADR-104), the owner's manuscript from the exchange "Assess
-    Depp Heard Abuse": A49 §11 and A76's concise thesis for the
-    manuscript state its proposition. No other change.
 - version: 6
   date: '2026-11-18'
   note: >-
@@ -64,10 +57,7 @@ history:
     change.
 - version: 8
   date: '2026-11-25'
-  note: >-
-    Joins the work atlas (ADR-149): the hyperarticle atlas v0.3
-    states its proposition or uses it as a step, in scope 13. No other
-    change.
+  note: metadata
 role: thesis
 warrant: interpretive
 defeated_if: >-

@@ -10,12 +10,6 @@ statement: >-
   inward and crossed interventions that locate it
 version: 4
 history:
-- version: 2
-  date: '2026-10-26'
-  note: >-
-    A dated note added: T24 of the exchange "Experimental Infrastructure
-    Review" re-derived this case without citing it, and added a third
-    arm, training exposure, to its crossed interventions (QUESTION-275). The case is unchanged.
 - version: 3
   date: '2026-11-12'
   note: >-
@@ -24,12 +18,7 @@ history:
     (ADR-095). No other change.
 - version: 4
   date: '2026-12-02'
-  note: >-
-    At the line hygiene of 2026-12-02 (ADR-162, version 5, which
-    applies a summary's proposals to held entries as to Proposed ones):
-    carries distributed-agency as well, as proposed in the black-sheep
-    sections of the line summaries, rechecked and checked against
-    ADR-085. No other change.
+  note: metadata
 standing: stipulated
 kind: thought-experiment
 tags:

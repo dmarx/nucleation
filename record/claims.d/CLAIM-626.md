@@ -13,21 +13,9 @@ statement: >-
   organization nears its fold
 version: 3
 history:
-- version: 2
-  date: '2026-11-23'
-  note: >-
-    Promoted to Active at the status review's ruling (the owner delegated
-    these rulings), under ADR-057: its ground CASE-189 is Active; no
-    objection; the defeated_if is not met (neither CLAIM-478 nor CLAIM-521
-    states the dissociation); the transverse computation re-checked. A's
-    wording, which A calls its own synthesis.
 - version: 3
   date: '2026-11-23'
-  note: >-
-    Joins the work governance-of-possibility (ADR-144), the owner's
-    manuscript from the exchange "Explain First Contact RL": A48 §5.1
-    states its three kinds of slowing, with some drift (see the curation
-    entry). No other change.
+  note: metadata
 role: thesis
 warrant: demonstrated
 defeated_if: >-

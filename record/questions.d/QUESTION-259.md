@@ -6,21 +6,9 @@ formerly:
 title: 'How do populations of heterogeneous processes generate, reproduce and transform organizational perspectives, and what further conditions let such a perspective become the object of its own effective governance?'
 version: 3
 history:
-- version: 2
-  date: '2026-10-26'
-  note: >-
-    A dated note added: the owner's employees as sub-perspectives (T18
-    of the exchange "Experimental Infrastructure Review"), the
-    multilevel Northstar model built from it (CASE-166), and the
-    methodological question it raised (QUESTION-276). The question
-    is unchanged.
 - version: 3
   date: '2026-12-02'
-  note: >-
-    At the line hygiene of 2026-12-02 (ADR-162, after the pilot of
-    #918): carries organization-of-perspective as well, as proposed in
-    the black-sheep sections of the line summaries, rechecked and
-    checked against ADR-085. No other change.
+  note: metadata
 tags:
 - individuation
 - self-governance

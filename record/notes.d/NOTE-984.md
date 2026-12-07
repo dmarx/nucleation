@@ -27,11 +27,7 @@ history:
     n = 256 and 512, and a three-cluster example like §8.4).
 - version: 2
   date: '2026-11-23'
-  note: >-
-    Note of 2026-11-23 added, from the lead run of that date: the error
-    bound asked for under Open questions is proved (CLAIM-1083), and
-    the biorthogonal report is Unfetched, with a neighbour read. The
-    reading is unchanged.
+  note: note
 date: '2026-10-20'
 summary: >-
   A self-adjoint diffusion operator T with spectrum in [0, 1] defines a

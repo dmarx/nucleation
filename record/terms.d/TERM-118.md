@@ -42,13 +42,7 @@ history:
     draws_on (ADR-095). No other change.
 - version: 5
   date: '2026-11-15'
-  note: >-
-    Note of 2026-11-15 added, from the continuation of the exchange "Explain
-    String Theory" and its readings: the owner's point that the declared
-    family of conditions is largely a budget (CLAIM-697); Sleeper
-    Agents and the probes note as a published case of masking; and a bound
-    state in the continuum as inaccessible, not masked, with Randi and
-    Leifer's gated edge as a nearer analogue. No change to the definition.
+  note: note
 tags:
 - metaphysics
 - agency

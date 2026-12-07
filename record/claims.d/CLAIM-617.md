@@ -21,15 +21,7 @@ history:
     its proposition or uses it as a step, in §3.0. No other change.
 - version: 3
   date: '2026-12-07'
-  note: >-
-    Active in the promotion review of 2026-12-07 (ADR-187; the
-    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
-    652". A manuscript's argument works it in, so its wording is adopted,
-    and the review found nothing on the record against holding it. The
-    review's note: ARG-067's finding is that the instances so far do not
-    tell the claim from CLAIM-329 alone. That is a study not yet run, not
-    a defeat. CASE-411 is neutral, and its survey arm has not been run.
-    Open LEAD-185 carries the test, and LEAD-419 also advances it.
+  note: status
 role: thesis
 warrant: interpretive
 defeated_if: >-

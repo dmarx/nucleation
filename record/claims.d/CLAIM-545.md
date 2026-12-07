@@ -52,33 +52,9 @@ history:
     did not carry them, so they were lost. Both are restored verbatim
     from version 3, in date order after the note of 2026-11-04, with
     bare codes in place of link targets. No other change.
-- version: 6
-  date: '2026-11-16'
-  note: >-
-    A dated note added: Anderson (LIT-2673) read on 2026-11-16, NOTE-2014. No change of status or title.
-- version: 7
-  date: '2026-11-17'
-  note: >-
-    A dated note: A9 §8 and A11 §7 of the exchange "Assess Depp Heard
-    Abuse" state informally the wrong the claim's last clause names,
-    with a crosswalk offered as a question. No other change. A dated
-    note: A90 XV of the exchange "Assess Depp Heard Abuse" qualifies
-    the claim with claims that persist without the holder's
-    competence, and A93 §2 presents its phrase as shared coinage. No
-    other change.
-- version: 8
-  date: '2026-11-24'
-  note: >-
-    Joins the work governance-of-becoming under ADR-104's rule, as
-    stated or used in A49 Article 6 §7; closing (ADR-147). No
-    change of title or status.
 - version: 9
   date: '2026-12-07'
-  note: >-
-    Active in the promotion review of 2026-12-07 (ADR-187; the
-    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
-    652". A manuscript's argument works it in, so its wording is adopted,
-    and the review found nothing on the record against holding it.
+  note: status
 role: thesis
 warrant: interpretive
 defeated_if: >-

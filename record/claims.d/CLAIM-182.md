@@ -18,29 +18,9 @@ history:
     but not enough, and needs only the notion of an anchor, which
     QUESTION-038 states, not CLAIM-185's thesis. The claim is
     unchanged.
-- version: 3
-  date: '2026-11-15'
-  note: >-
-    Note of 2026-11-15 added: phase-coded memory, Plate's holographic
-    reduced representations, holographic embeddings and angle-multiplexed
-    volume holography as models of keyed retrieval from a superposed store,
-    with CASE-271. An address need not be a location; keyed readout is
-    noisy until a clean-up memory makes it exact. An analogy, not evidence
-    about records. No status change.
-- version: 4
-  date: '2026-11-25'
-  note: >-
-    Joins the work atlas (ADR-149): the hyperarticle atlas v0.3
-    states its proposition or uses it as a step, in scope 02. No other
-    change.
 - version: 5
   date: '2026-12-07'
-  note: >-
-    Active in the promotion review of 2026-12-07 (ADR-187; the
-    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
-    652". A manuscript's argument works it in, or it is a premise of
-    entries that are, and the review found nothing on the record against
-    holding it. It answers QUESTION-038, set Answered in the same change.
+  note: status
 role: thesis
 warrant: empirical
 defeated_if: >-

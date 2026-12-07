@@ -14,13 +14,6 @@ statement: >-
   absorbing them
 version: 5
 history:
-- version: 2
-  date: '2026-10-26'
-  note: >-
-    A dated note added: the lab's v2.6 (dmarx/PerspectiveLab@74621fb)
-    makes wanting and liking separate operational quantities in a
-    stipulated synthetic model. It has no pursuit or consummatory process,
-    so it neither meets nor defeats the claim. The claim is unchanged.
 - version: 3
   date: '2026-10-29'
   note: >-
@@ -39,11 +32,7 @@ history:
     already this claim's, so no line is added (ADR-085). No other change.
 - version: 5
   date: '2026-11-28'
-  note: >-
-    A dated note: A22 §3 of the exchange 'Hyper Palatable Foods
-    Explained' (ChatGPT, 2026-11-28) gives a gambling case of the
-    claim's perspectives and prefers the claim's reading as an answer
-    to QUESTION-267. No other change.
+  note: note
 role: thesis
 warrant: interpretive
 defeated_if: >-

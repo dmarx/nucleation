@@ -45,11 +45,6 @@ history:
     structure that results belongs to the system and not to them", which
     goes beyond the text. No edge: the claim's evidence is the record's
     own, and the paper is a parallel. The title is unchanged.
-- version: 5
-  date: '2026-11-07'
-  note: >-
-    Line nucleating-argument replaced by record-as-apparatus, at the split of that
-    line (ADR-082). No other change.
 - version: 6
   date: '2026-11-08'
   note: >-
@@ -58,39 +53,6 @@ history:
     line when it answers, refines or objects to one of that line's
     entries, and it objects to CLAIM-176, so it belongs to that claim's
     thread. No other change.
-- version: 7
-  date: '2026-11-10'
-  note: >-
-    Carries records-of-inquiry as well, at the sweep of ADR-085's
-    rule (2026-11-10): the entry takes part in that line's argument,
-    through the first line of an entry it names: records-of-inquiry,
-    since it objects to CLAIM-178. No other change.
-- version: 8
-  date: '2026-11-20'
-  note: >-
-    Note of 2026-11-20: the decision census (CASE-300) finds the
-    claim's mechanism in the misfits that were noticed. No change to the
-    claim.
-- version: 9
-  date: '2026-11-25'
-  note: >-
-    Joins the work luria-beyond-software (ADR-145): Article 2 of A45
-    in the exchange "Hyper article interpretation" states its proposition
-    or uses it as a step, in §4. No other change.
-- version: 10
-  date: '2026-11-25'
-  note: >-
-    Joins the work atlas (ADR-149): the hyperarticle atlas v0.3
-    states its proposition or uses it as a step, in scope 03. No other
-    change.
-- version: 11
-  date: '2026-11-26'
-  note: >-
-    Dated note of 2026-11-26 from the exchange "Alignment
-    consequences brainstorm" (ChatGPT, 2026-11-26), U7–A13: A13 §§5
-    and 8 read the claim as the record's own form of the risk the
-    exchange discussed, and list four further ways a record could
-    optimize its own upkeep. The claim is unchanged.
 - version: 12
   date: '2026-12-02'
   note: >-

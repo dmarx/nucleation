@@ -6,12 +6,6 @@ formerly:
 title: 'Is the positive interaction of R&D intensity with distance to the productivity frontier on productivity growth replicated in an independent industry or firm panel, or under an external instrument for R&D, with absorption still near or above half of R&D''s return at about half the frontier''s productivity?'
 version: 3
 history:
-- version: 2
-  date: '2026-11-10'
-  note: >-
-    Moves from readiness to transient-support, at the split of
-    readiness (ADR-087, 2026-11-10): the entry is in that
-    part's account. No other change.
 - version: 3
   date: '2026-11-11'
   note: >-

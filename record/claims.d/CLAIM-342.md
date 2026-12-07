@@ -11,15 +11,6 @@ statement: >-
   loop that selects its own evidence can lock in with action available
 version: 9
 history:
-- version: 2
-  date: '2026-10-21'
-  note: >-
-    Note of 2026-10-21 added, from the exchange of 2026-10-20 on effective
-    description, agency and legibility: A20–A23 restated this claim's anchor
-    for public knowledge and institutions (its second to fifth appearances),
-    and A26 built a performative toy with two stable self-confirming
-    classifications (CLAIM-402, CLAIM-404). Extended the same day from the readings of Weatherall, O'Connor and Bruner and of Espeland and Sauder. The claim is
-    unchanged.
 - version: 3
   date: '2026-10-29'
   note: >-
@@ -50,16 +41,6 @@ history:
   note: >-
     Ensign et al. (2017; FAT* 2018) read and filed with corroborates
     on this claim; the reading also qualifies the claim's remedy.
-- version: 7
-  date: '2026-11-22'
-  note: >-
-    A dated note added: LEAD-077's run of CASE-158's design. The entry
-    is otherwise unchanged.
-- version: 8
-  date: '2026-11-23'
-  note: >-
-    A dated note added: LEAD-180's run of CASE-108, the
-    compromised-evaluator variant. The claim is unchanged.
 - version: 9
   date: '2026-11-23'
   note: >-

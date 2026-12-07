@@ -25,11 +25,7 @@ history:
     record takes as the lead's answer is the owner's call.
 - version: 2
   date: '2026-12-02'
-  note: >-
-    At the line hygiene of 2026-12-02 (ADR-162, after the pilot of
-    #918): carries rightful-power as well; and bears on QUESTION-482, as
-    proposed in the black-sheep sections of the line summaries,
-    rechecked and checked against ADR-085. No other change.
+  note: metadata
 role: thesis
 warrant: demonstrated
 defeated_if: >-

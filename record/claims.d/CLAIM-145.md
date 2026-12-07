@@ -30,16 +30,6 @@ history:
     functions and how", which the split holds Active; whether the proposal
     is true stays THEORY-167's question. THEORY-167's supports entry for
     this claim is removed. The claim is unchanged.
-- version: 4
-  date: '2026-10-29'
-  note: >-
-    Promoted by the thirteenth status review (ADR-057), at the status
-    review's ruling (the owner delegated these rulings). Its premises,
-    CLAIM-019 and THEORY-1164, are Active, no objection to it stands,
-    and it had no defeated_if, which is now written. The body's
-    citation of Propp's prior art moves from THEORY-167 to
-    THEORY-1164, where version 3 moved the ground, and the body says
-    which half the claim keeps. The claim is unchanged.
 - version: 5
   date: '2026-11-11'
   note: >-

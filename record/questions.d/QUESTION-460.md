@@ -33,19 +33,9 @@ history:
     its three results, is stated in the body and filed as
     CASE-256. The paraphrase of CLAIM-671 follows that claim's
     retitling. The question stays Open.
-- version: 4
-  date: '2026-11-15'
-  note: >-
-    Moves from organizational-normativity to
-    dependence-and-domination, at the split of
-    organizational-normativity (ADR-100, 2026-11-15): the entry
-    is in the part of the line on what wholes and parts owe and claim.
-    It keeps organizational-normativity second, because it refines
-    QUESTION-128, whose first line it is (ADR-085). No other change.
 - version: 5
   date: '2026-11-28'
-  note: >-
-    Dated note of 2026-11-28 from the exchange "Hyper Palatable Foods Explained" (ChatGPT, 2026-11-28), U8–A12. No other change.
+  note: note
 tags:
 - ethics
 - mereology

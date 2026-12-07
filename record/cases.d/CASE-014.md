@@ -8,11 +8,7 @@ version: 2
 history:
 - version: 2
   date: '2026-10-22'
-  note: >-
-    Note of 2026-10-22 added: the question was asked again at U20 of the
-    exchange "Graph Learning Applications" and redirected from
-    phenomenology to perspective. The case stays Deferred; no manuscript
-    uses it.
+  note: note
 standing: stipulated
 kind: specimen
 tags:

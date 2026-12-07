@@ -15,12 +15,6 @@ statement: >-
   dynamics separate them
 version: 5
 history:
-- version: 2
-  date: '2026-10-25'
-  note: >-
-    A dated note added: the garbling inequality applied to authority shares
-    (CASE-159), and information design set against efficacy. The claim
-    is unchanged.
 - version: 3
   date: '2026-10-29'
   note: >-
@@ -38,16 +32,7 @@ history:
     unchanged.
 - version: 5
   date: '2026-10-29'
-  note: >-
-    Promoted to Active at the fourteenth status review, at the status
-    review's ruling (the owner delegated these rulings; ADR-057). Its
-    premises CLAIM-199, Active since the thirteenth review, and CLAIM-223
-    are Active, as are its grounds. Nothing objects to it, and nothing in
-    the record meets its defeat condition. The garbling inequality and
-    CASE-152's Fisher matrix were rechecked
-    (p14/claim450_fisher_garbling.py): G_source − G_target has no
-    eigenvalue below −10⁻¹⁵ over 300 garblings, and a θ-dependent kernel
-    breaks the order in 250 of 300. The claim is unchanged.
+  note: status
 role: thesis
 warrant: interpretive
 defeated_if: >-

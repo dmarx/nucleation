@@ -17,13 +17,7 @@ history:
     2026-10-26 supply (no version bump, the entry being new).
 - version: 2
   date: '2026-11-15'
-  note: >-
-    Note of 2026-11-15 added, from the continuation of the exchange "Explain
-    String Theory" (A16): A's directed coupling among learned feature
-    directions, and five routes to the same gain in accuracy, of which new
-    couplings among existing features and newly accessible pathways are the
-    discriminating case for a feature-only model. A's experiments are
-    CASE-272 and CASE-274. Not run; the question is unchanged.
+  note: note
 tags:
 - learning-theory
 - representation-learning

@@ -6,14 +6,6 @@ formerly:
 title: 'When a learning system is said to go from coarse to fine, do the order in which its representations refine one another, the order of their relevance to a task and the order in which training acquires them admit one common chain, and under what conditions on the learning operator?'
 version: 6
 history:
-- version: 2
-  date: '2026-10-21'
-  note: >-
-    Note of 2026-10-21 added, from the exchange of 2026-10-20 on effective
-    description, agency and legibility: A5's "two different mathematical
-    order structures" is this question's refinement order against its
-    relevance order; its monotone half is elementary. The question is
-    unchanged.
 - version: 3
   date: '2026-11-11'
   note: >-
@@ -26,14 +18,6 @@ history:
     sets the order ... at which a network acquires a structure". Under
     ADR-085 the relation gives this question QUESTION-039's first line,
     learned-structure, which it already carries. No other change.
-- version: 4
-  date: '2026-11-15'
-  note: >-
-    Note of 2026-11-15 added, from the continuation of the exchange "Explain
-    String Theory" (A14): in the kernel's moving eigenbasis the residual
-    relaxes along the current modes and is redistributed as the modes
-    rotate, which adds a third order, the order in which the space of modes
-    is reorganized. It answers none of the three. The question is unchanged.
 - version: 5
   date: '2026-11-18'
   note: >-
@@ -44,14 +28,7 @@ history:
     place. No other change.
 - version: 6
   date: '2026-11-21'
-  note: >-
-    Note of 2026-11-21 added, from the exchange "Rich Get Richer Power
-    Laws" (A29 §10, A33, A35): first entry into nested entailment cones
-    is a refinement order by construction and cannot stand for the
-    acquisition order (CLAIM-800); and a hypothesis that coarse
-    distinctions settle early in a hierarchy of relaxation times. The
-    owner's U21 is filed as QUESTION-512, which refines this one. The
-    question is unchanged.
+  note: note
 tags:
 - learning-theory
 - representation-learning

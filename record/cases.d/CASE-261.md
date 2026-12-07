@@ -14,25 +14,9 @@ statement: >-
   came from patients or low-status workers
 version: 4
 history:
-- version: 2
-  date: '2026-11-15'
-  note: >-
-    Moves from organizational-normativity to
-    dependence-and-domination, at the split of
-    organizational-normativity (ADR-100, 2026-11-15): the entry
-    is in the part of the line on what wholes and parts owe and claim.
-    No relation supplies organizational-normativity to it (ADR-085).
-    No other change.
-- version: 3
-  date: '2026-11-16'
-  note: >-
-    A dated note added: Citron (LIT-2719) read on 2026-11-16, NOTE-2003. No change of status or title.
 - version: 4
   date: '2026-11-17'
-  note: >-
-    A dated note: A19 §2 of the exchange "Assess Depp Heard Abuse"
-    gives a hospital AI variant in which verification time is not
-    budgeted. No other change.
+  note: note
 standing: stipulated
 kind: thought-experiment
 tags:

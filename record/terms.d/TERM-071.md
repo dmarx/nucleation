@@ -14,14 +14,6 @@ history:
   note: >-
     Adopted by the owner at the second review of nucleation#305, 2026-10-21:
     status Proposed → Active. The definition is unchanged.
-- version: 3
-  date: '2026-11-11'
-  note: >-
-    A dated note added: CASE-116 reads the archive arm as
-    CLAIM-287's dormant coalition, sense 5, as well as historical
-    persistence, so sense 3's "without the others" overstates it.
-    The definition is unchanged. Reported by the synthesis review of
-    2026-11-11 (seventh round). No other change.
 - version: 4
   date: '2026-11-12'
   note: >-
@@ -32,11 +24,7 @@ history:
     No other change.
 - version: 5
   date: '2026-11-25'
-  note: >-
-    Gains the line organization-of-perspective (atlas scope 09) under ADR-
-    tmpd3ckn: the entry is in that scope's core fiber in the hyperarticle
-    atlas v0.3 (scratch/atlas/atlas-v0.3.md), and each atlas scope is
-    documented as a line. No other change.
+  note: metadata
 tags:
 - individuation
 - complex-systems

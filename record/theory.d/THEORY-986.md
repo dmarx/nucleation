@@ -30,11 +30,7 @@ history:
     anecdotal.
 - version: 2
   date: '2026-10-27'
-  note: >-
-    A dated note added: Curve Detectors, registered and read on
-    2026-10-27, gives as its only cross-model evidence the combing
-    phenomenon in a few models and one macaque neuron, and defers
-    prevalence across models; the account stays Proposed.
+  note: note
 tags:
 - representation-learning
 date: '2026-10-26'

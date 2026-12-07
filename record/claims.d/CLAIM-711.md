@@ -12,22 +12,6 @@ statement: >-
   friction
 version: 10
 history:
-- version: 2
-  date: '2026-11-16'
-  note: >-
-    A dated note added: Hong Kong Monetary Authority (LIT-2696) read on 2026-11-16, NOTE-2018. No change of status or title.
-- version: 3
-  date: '2026-11-16'
-  note: >-
-    A dated note added: Alfrink et al. (LIT-2684) read on 2026-11-16, NOTE-2016. No change of status or title.
-- version: 4
-  date: '2026-11-16'
-  note: >-
-    A dated note added: Frey and Schneider (LIT-2704) read on 2026-11-16, NOTE-1995. No change of status or title.
-- version: 5
-  date: '2026-11-16'
-  note: >-
-    A dated note added: Citron (LIT-2719) read on 2026-11-16, NOTE-2003. No change of status or title.
 - version: 6
   date: '2026-11-18'
   note: >-
@@ -38,29 +22,9 @@ history:
     is not held here, and this claim is an objection to CLAIM-710);
     complements CLAIM-730 added; a sentence on the difference added. No
     change of status or title.
-- version: 7
-  date: '2026-11-18'
-  note: >-
-    Joins the work capability-restraint-relational-freedom
-    (ADR-104), the owner's manuscript from the exchange "Assess
-    Depp Heard Abuse": A49 §10 states its proposition. No other change.
-- version: 8
-  date: '2026-11-22'
-  note: >-
-    A dated note added: Frischmann and Benesch (LIT-3136) registered and read on 2026-11-22 for LEAD-152, NOTE-2359. No change of status or title.
-- version: 9
-  date: '2026-11-23'
-  note: >-
-    Joins the work governance-of-possibility (ADR-144), the owner's
-    manuscript from the exchange "Explain First Contact RL": A48 §7 uses
-    it: slow rule formation with fast execution. No other change.
 - version: 10
   date: '2026-12-02'
-  note: >-
-    At the line hygiene of 2026-12-02 (ADR-162, after the pilot of
-    #918): carries dependence-and-domination as well, as proposed in the
-    black-sheep sections of the line summaries, rechecked and checked
-    against ADR-085. No other change.
+  note: metadata
 role: counter
 warrant: interpretive
 defeated_if: >-
