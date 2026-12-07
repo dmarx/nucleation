@@ -14,6 +14,16 @@ Every worker, whatever its brief:
   Python that reads them with `python3 -I`.
 - **Open an entry before stating what it holds.** A code's title is not
   its statement.
+- **Your report is a file** (ADR-tmp27yye). The lead gives you `{FINDINGS}`:
+  `scratch/workers/<brief>/<run>/<shard>.md` in a worktree of its own, on
+  a branch of your own, `claude/workers/<run>-<shard>`. Write there
+  everything the brief asks you to report, as you go. Commit and push
+  that file alone, by path, after each step and at the end; never
+  force-push, and pull before a second push. Commit no downloaded text.
+  Your reply is short: the path, the branch, the last commit, and the
+  counts the lead can check against the file. Do not repeat the report.
+  If the write or the push is refused, say so and put the report in your
+  reply instead; the lead saves it at the same path.
 - **End your report with "For the retro"** (ADR-115): what went right and
   why, what went wrong, and any theory you held that turned out wrong and
   how you found out. "Nothing to note" is an answer. The lead files each

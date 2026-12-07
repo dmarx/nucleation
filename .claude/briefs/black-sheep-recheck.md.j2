@@ -2,7 +2,7 @@
 {#- .claude/briefs/black-sheep-recheck.md.j2: the brief's template, rendered with its standing instructions into docs/briefs/black-sheep-recheck.md (ADR-tmp8hac8) -#}
 ---
 name: black-sheep-recheck
-version: 3
+version: 4
 status: current
 purpose: >-
   Re-check an existing summary's black-sheep section under the corrected
@@ -101,7 +101,7 @@ questions. Lines are many-valued.
 
    Say which drops remain, each with its reason.
 
-## Your reply
+## Your report
 
 Under 30 lines:
 - the counts;
@@ -135,6 +135,8 @@ Under 30 lines:
 
 ## Changes
 
+- v4 (2026-12-07): the report is a file, `{FINDINGS}`, on the worker's own
+  branch, and the reply points to it (ADR-tmp27yye).
 - v3 (2026-12-02): ADR-085's rule stated as part of the test; drops wait
   for the cross-line compile, which finds orphans. After the compile of
   v1's run.

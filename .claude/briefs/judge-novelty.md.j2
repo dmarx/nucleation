@@ -2,7 +2,7 @@
 {#- .claude/briefs/judge-novelty.md.j2: the brief's template, rendered with its standing instructions into docs/briefs/judge-novelty.md (ADR-tmp8hac8) -#}
 ---
 name: judge-novelty
-version: 2
+version: 3
 status: current
 purpose: >-
   Judge, for each of a list of LEADs, whether it proposes work nobody has done as far as the record has read (`untried`), work whose precedent nobody has checked (`novelty-unchecked`), or neither, and report the verdicts with the record's evidence. The lead applies them.
@@ -26,7 +26,8 @@ used:
 
 - `{TREE}`: the working tree, shared with other workers.
 - `{LIST}`: a file listing your lead codes, one per line.
-- `{OUT}`: a file of your own for your results, one line per lead.
+- `{OUT}`: your findings file, `{FINDINGS}` (see your standing
+  instructions), one line per lead.
 
 ## The brief
 
@@ -95,14 +96,16 @@ prior-art notes go (search them for "prior art", "precursor", "novel",
 - **Unsure:** say so on your line. Prefer `novelty-unchecked` to
   `untried` when in doubt.
 
-## Your output
+## Your report
 
 Write `{OUT}` as one line per lead, tab-separated:
 `CODE<TAB>untried|novelty-unchecked|neither<TAB>sure|unsure<TAB>reason`.
 The reason is at most 25 words. For `untried`, it is the quoted sentence
-and the entry that holds it; for `neither`, what kind of work it is. Then
-reply in under 40 lines: the counts, every `untried` line, every `unsure`
-line, and anything about the brief that did not fit.
+and the entry that holds it; for `neither`, what kind of work it is.
+After the last lead, write a line `---` and, under it, in under 40
+lines, anything about the brief that did not fit and your "For the
+retro" section. Reply with the pointer your standing instructions ask
+for and the counts.
 
 ## Changes
 
@@ -111,3 +114,5 @@ line, and anything about the brief that did not fit.
 - v2 (2026-12-05): what counts for `untried`, studies run on the record
   itself, and formal leads whose precursor was read, after the first
   run's workers split on them.
+- v3 (2026-12-07): the report is a file, `{FINDINGS}`, on the worker's own
+  branch, and the reply points to it (ADR-tmp27yye).

@@ -2,7 +2,7 @@
 {#- .claude/briefs/membership-sweep.md.j2: the brief's template, rendered with its standing instructions into docs/briefs/membership-sweep.md (ADR-tmp8hac8) -#}
 ---
 name: membership-sweep
-version: 5
+version: 6
 status: current
 purpose: >-
   Apply ADR-178 (a citation is membership) to one work: find every
@@ -145,10 +145,10 @@ gets the umbrella term (ADR-177's rule). The reverse does not hold.
 - Never edit an entry's statement, status or relations other than `works`.
 - Never edit `docs/` or `luria.yaml`.
 
-## Report
+## Your report
 
-Return the report as your reply (a worker may be refused when it writes a
-file named as a report; keep {SCRATCH} for scripts): the pull request URL, the
+Write the report to `{FINDINGS}` (see your standing instructions; keep
+{SCRATCH} for scripts): the pull request URL, the
 counts by class, every mispairing with its reason, the retired members, codes
 that resolved to nothing, and anything in `{SOURCES}` you were unsure counted
 as manuscript text.
@@ -167,6 +167,8 @@ as manuscript text.
 - v2: claims filed for the manuscript are members, and "not cited" lists
   are not citations; both after the run of 2026-12-07, where v1's silence
   on the first split two workers. The report is returned as the reply.
+- v6 (2026-12-07): the report is a file, `{FINDINGS}`, on the worker's own
+  branch, and the reply points to it (ADR-tmp27yye).
 
 ## Known failure modes
 

@@ -2,8 +2,9 @@
 Workers that create or edit record entries in a tree the lead commits
 (ADR-139):
 
-- **Do not commit, stage, push, pull, stash, check out or reset.** The
-  lead commits. Never run `git add -A`.
+- **Do not commit, stage, push, pull, stash, check out or reset** in the
+  shared tree. The lead commits. Never run `git add -A`. Your findings
+  file is the exception: it is in its own worktree, on its own branch.
 - **List every file you created or edited** in your report, path by path,
   so the lead commits exactly those.
 - **The H1 repeats the title word for word**, as `# CODE: title`.

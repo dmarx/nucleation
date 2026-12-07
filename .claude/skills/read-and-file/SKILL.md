@@ -225,8 +225,9 @@ Bare codes only. Never write a link target, and do not run `luria repair`,
   (ADR-163): the brief `exchange-ledger` for one reader per segment, then
   `exchange-filing` for the same worker to file its segment, each
   rendered with `scratch/tools/render_brief.py` (ADR-tmp8hac8).
-  A subagent may be refused when it writes a file named as a report;
-  ask for the report as its reply, and save it yourself.
+  Each worker writes its report to a findings file on a branch of its
+  own, and its reply points to it (ADR-tmp27yye; the briefs README says how
+  to set it up). The reader's running notes below are that file.
 - **Running notes, visible in flight** (ADR-108). Before starting a
   reader, cut a branch `claude/readers/<key>` from the filing branch, add
   a worktree for it in the scratchpad, commit an empty

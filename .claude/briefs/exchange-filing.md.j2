@@ -2,7 +2,7 @@
 {#- .claude/briefs/exchange-filing.md.j2: the brief's template, rendered with its standing instructions into docs/briefs/exchange-filing.md (ADR-tmp8hac8) -#}
 ---
 name: exchange-filing
-version: 4
+version: 5
 status: current
 purpose: >-
   Have the worker who ledgered a segment file its assigned entries and dated notes in a shared tree, listing its files for the lead to commit.
@@ -52,8 +52,8 @@ Other workers write in the same tree at the same time.
   `luria.adr_index.read_document`, or just be careful.
 - **Edit only the files your assignment names, plus the files `luria new`
   creates for you.** If a note you want to add belongs on an entry not in
-  your assignment, put it in your reply instead.
-- **End your reply with the full list of files you created or edited**,
+  your assignment, put it in your report instead.
+- **End your report with the full list of files you created or edited**,
   repo-relative paths, one per line, under a heading `FILES`.
 - No email address anywhere. No network needed.
 
@@ -124,7 +124,7 @@ folder, and give the script and its numbers in the entry's body, as
 CLAIM-1235 does. A run that fails to show what the item says is a finding:
 file what it shows, and report it.
 
-## Your reply
+## Your report
 
 Under 120 lines: each entry filed (temp code, title, one line), each note
 added, anything skipped and why, findings the lead must know, then FILES.
@@ -145,6 +145,8 @@ added, anything skipped and why, findings the lead must know, then FILES.
 
 ## Changes
 
+- v5 (2026-12-07): the report is a file, `{FINDINGS}`, on the worker's own
+  branch, and the reply points to it (ADR-tmp27yye).
 - v4: the voice lines drop "adopting it is the owner's call", and a Proposed entry's reason goes in `status_note:` (ADR-tmp9g6zh). A's ideas are no longer filed Proposed by default: Active if held, Proposed if unsure, as ADR-179 says.
 - v3 (2026-12-05): the dated-note heading takes `{DATE}` instead of a
   literal date. For "Universal Memory Schema Argument".

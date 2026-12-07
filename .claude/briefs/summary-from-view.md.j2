@@ -2,7 +2,7 @@
 {#- .claude/briefs/summary-from-view.md.j2: the brief's template, rendered with its standing instructions into docs/briefs/summary-from-view.md (ADR-tmp8hac8) -#}
 ---
 name: summary-from-view
-version: 2
+version: 3
 status: current
 purpose: >-
   Write a line's executive summary from its generated line view and the
@@ -101,7 +101,7 @@ entries, with a "Black sheep" section. A line needs no synthesis.
    - "For the owner".
    - "Carried over": from `{PRIOR}`, if given.
 
-## Your reply
+## Your report
 
 Under 50 lines:
 - the file and its word count;
@@ -127,6 +127,8 @@ Under 50 lines:
 
 ## Changes
 
+- v3 (2026-12-07): the report is a file, `{FINDINGS}`, on the worker's own
+  branch, and the reply points to it (ADR-tmp27yye).
 - v2 (2026-12-02): the membership test is the line's subject, not the
   narrative; lines are many-valued; the proposals are ordered; reliance
   counts through the chain. After ADR-162 v3.

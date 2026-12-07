@@ -2,7 +2,7 @@
 {#- .claude/briefs/expected-readings.md.j2: the brief's template, rendered with its standing instructions into docs/briefs/expected-readings.md (ADR-tmp8hac8) -#}
 ---
 name: expected-readings
-version: 4
+version: 5
 status: current
 purpose: >-
   File, from the assistant's prior knowledge and without reading, the accounts (THEORY) the record expects to draw from registered but unread works, and the few claims, cases or questions those accounts would prompt, marked throughout as expected and unverified.
@@ -76,7 +76,7 @@ Other workers write in the same tree at the same time.
   guess.
 - **Never quote, and give no page numbers.** Nothing is read, so nothing is
   quoted. State the account in your own words.
-- **End your reply with the full list of files you created**, under a
+- **End your report with the full list of files you created**, under a
   heading `FILES`.
 
 ### Each THEORY
@@ -132,7 +132,7 @@ one, and its standing carries to what rests on it. A claim you file that
 needs the account names the THEORY in `grounds`. Keep these few: the
 point is the readings.
 
-## Your reply
+## Your report
 
 Under 120 lines: a table of every assigned work (THEORY filed with code and
 title / skipped and why), each other entry filed, anything you were unsure
@@ -151,6 +151,8 @@ of, then `FILES`.
 
 ## Changes
 
+- v5 (2026-12-07): the report is a file, `{FINDINGS}`, on the worker's own
+  branch, and the reply points to it (ADR-tmp27yye).
 - v4: the voice line drops "adopting it is the owner's call", and the reason for Proposed goes in `status_note:` (ADR-tmp9g6zh).
 - v3 (2026-12-02): each worker keeps its scripts in its own folder. After
   the run for the alignment manuscript's works.
