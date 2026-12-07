@@ -41,7 +41,6 @@ summary: >-
   exact; what it is used to show is A's reading, in A's wording, held
   since the promotion review of 2026-12-07.
 ---
-<!-- inactive-ok-file: CLAIM-612 — filed from the same exchange, Proposed -->
 
 # CASE-231: Two viable regimes with an absorbing failure
 

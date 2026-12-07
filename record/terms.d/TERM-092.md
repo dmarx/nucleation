@@ -150,7 +150,6 @@ The term is unchanged.
 
 ## Note of 2026-11-23: an answer frontier beside it, from A50 of "Explain First Contact RL"
 
-<!-- inactive-ok-block: CLAIM-1188 — Proposed, filed from A50 of the exchange "Explain First Contact RL" on 2026-11-23 -->
 A50 §2 of the exchange "Explain First Contact RL" (ChatGPT, 2026-11-23) cites this term correctly, as "the resource-bounded set of formulable questions", "distinguishing expressible, askable, investigable, and answerable questions", and sets beside it the queries an organization "can adequately answer at time t", a superlevel set of [TERM-115](TERM-115.md)'s readiness. A50 says the two "are not necessarily nested", and that adaptability is lost either way, the loss of asking being the harder to detect ([CLAIM-1003](../claims.d/CLAIM-1003.md)); its §8 makes maintaining both the task of adaptive governance ([CLAIM-1188](../claims.d/CLAIM-1188.md)). A50's answer set is not this term's answerable set: that is a question having an answer some process could find, A50's is an organization's realizing one. The owner's U30 later asks whether this term should include the answer frontier; that is filed separately. The term is unchanged.
 
 ## Note of 2026-11-23: the answer frontier, from "Explain First Contact RL"

@@ -40,7 +40,7 @@ bears_on:
 - QUESTION-360
 - QUESTION-439
 ---
-<!-- inactive-ok-file: CASE-226 CLAIM-336 CLAIM-615 CLAIM-620 — Proposed; components, citations and the decisions this account follows, with their standing -->
+<!-- inactive-ok-file: CASE-226 CLAIM-336 CLAIM-620 — Proposed; components, citations and the decisions this account follows, with their standing -->
 
 # SYNTHESIS-025: When a distinction becomes a concept is open
 

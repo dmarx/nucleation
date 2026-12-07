@@ -57,7 +57,7 @@ summary: >-
   adopting it is the owner's call.
 ---
 <!-- inactive-ok-file: CASE-311 CLAIM-870 CLAIM-869 — new; the study and the claims filed with this one -->
-<!-- inactive-ok-file: CLAIM-157 CLAIM-615 — Proposed; the constructions, the rival criterion, the transmission criterion and the claim the constructions ground -->
+<!-- inactive-ok-file: CLAIM-157 — Proposed; the constructions, the rival criterion, the transmission criterion and the claim the constructions ground -->
 
 # CLAIM-871: Life constructions meet the individuation half
 

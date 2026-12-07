@@ -90,7 +90,7 @@ summary: >-
 ---
 
 <!-- inactive-ok-file: LIT-748 — Unavailable; Hirschman's book, named in the note of 2026-12-02 -->
-<!-- inactive-ok-file: TERM-118 CLAIM-615 — filed from the same exchange, Proposed; the term used and the thesis whose fission correction this follows -->
+<!-- inactive-ok-file: TERM-118 — filed from the same exchange, Proposed; the term used and the thesis whose fission correction this follows -->
 
 # CLAIM-613: A fork can empower a suppressed disposition
 

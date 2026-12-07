@@ -150,8 +150,7 @@ works:
 - organizational-origins-of-misalignment
 ---
 <!-- inactive-ok-file: ADR-076 — filed from the same exchange, Proposed -->
-<!-- inactive-ok-file: CLAIM-612 CLAIM-623 CLAIM-616 CLAIM-618 CASE-224 — filed from the same exchange, Proposed; components and restored owner contributions -->
-<!-- inactive-ok-file: CLAIM-615 — filed from the same exchange, Proposed; the later thesis that rests on this one -->
+<!-- inactive-ok-file: CLAIM-623 CLAIM-616 CLAIM-618 CASE-224 — filed from the same exchange, Proposed; components and restored owner contributions -->
 <!-- inactive-ok-file: CLAIM-983 CLAIM-986 — new; the two readings of CLAIM-615's admission slot, which read this claim's last clause differently (LEAD-163) -->
 
 # CLAIM-611: The organization persists, not its repertoire

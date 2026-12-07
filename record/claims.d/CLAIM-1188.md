@@ -53,7 +53,6 @@ summary: >-
   the exchange "Explain First Contact RL"); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-1053 — Proposed; the claims this rests on and the theses it revises -->
 
 # CLAIM-1188: Governance as co-developing inquiry and response
 

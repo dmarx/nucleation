@@ -72,7 +72,6 @@ summary: >-
 works:
 - governance-of-possibility
 ---
-<!-- inactive-ok-file: CLAIM-615 CLAIM-611 — Proposed; the claim whose slot this fills, its premise read here, the claim on community verdicts and the owner's study -->
 <!-- inactive-ok-file: CLAIM-986 ARG-216 — new; the alternative reading and the argument both share -->
 
 # CLAIM-983: Maintainer is channel, not content transmitted

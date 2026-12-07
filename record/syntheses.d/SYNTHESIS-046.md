@@ -55,7 +55,7 @@ integrates:
 - ARG-072
 - CASE-225
 ---
-<!-- inactive-ok-file: ARG-072 ARG-074 ARG-075 CASE-224 CLAIM-611 CLAIM-612 CLAIM-615 CLAIM-616 CLAIM-623 — Proposed; components and citations, with their standing -->
+<!-- inactive-ok-file: ARG-072 ARG-074 ARG-075 CASE-224 CLAIM-616 CLAIM-623 — Proposed; components and citations, with their standing -->
 <!-- inactive-ok-file: SYNTHESIS-003 — Superseded; integrated or cited with their standing, as the entries their claims returned to -->
 
 # SYNTHESIS-046: Persisting through modes; histories need not glue

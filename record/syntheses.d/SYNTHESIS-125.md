@@ -743,7 +743,7 @@ and four failed as stated, of which J4.1 passed in a corrected form
 adopting it is the owner's call.
 
 ## Note of 2026-11-25: the verdicts on Part I's new joins J1.8 and J1.9
-<!-- inactive-ok-file: CLAIM-417 CLAIM-615 CASE-177 SYNTHESIS-040 SYNTHESIS-043 SYNTHESIS-047 SYNTHESIS-049 SYNTHESIS-077 — Proposed; cited in the note of 2026-11-25 with the joins reader's verdicts -->
+<!-- inactive-ok-file: CLAIM-417 CASE-177 SYNTHESIS-040 SYNTHESIS-043 SYNTHESIS-047 SYNTHESIS-049 SYNTHESIS-077 — Proposed; cited in the note of 2026-11-25 with the joins reader's verdicts -->
 
 The refresh of the manuscript governance-of-becoming to A51's order
 (2026-11-25) added two joins to Article 1, which the section "The joins of

@@ -47,7 +47,7 @@ summary: >-
   machine observer. The wording is the assistant's (Claude, in this
   session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1408 CLAIM-1450 CLAIM-1405 — Proposed or new; the claims it rests on, the reading it uses, and the claims beside it -->
+<!-- inactive-ok-file: CLAIM-1408 CLAIM-1405 — Proposed or new; the claims it rests on, the reading it uses, and the claims beside it -->
 
 # CLAIM-1424: Cognitive load theory is the theory of legibility to an observer bounded by working memory
 

@@ -49,7 +49,6 @@ summary: >-
   A50's formulation is a game at all. Filed in the owner's voice.
 ---
 
-<!-- inactive-ok-file: CLAIM-1053 CLAIM-1188 — Proposed; A50's development of this thesis and the assistant's analysis of its game, filed with it -->
 
 # CLAIM-1031: Possibility as a query–target game
 

@@ -210,7 +210,7 @@ summary: >-
 <!-- inactive-ok-file: CLAIM-614 CLAIM-624 CLAIM-648 TERM-122 TERM-124 — Proposed; components and citations, with their standing -->
 <!-- inactive-ok-file: SYNTHESIS-102 SYNTHESIS-104 SYNTHESIS-099 SYNTHESIS-101 SYNTHESIS-098 SYNTHESIS-103 — filed at the interim synthesis review of 2026-11-17, Proposed -->
 <!-- inactive-ok-file: ARG-114 CLAIM-745 CASE-289 CLAIM-729 CASE-282 TERM-127 CASE-291 CLAIM-707 CLAIM-708 — filed from the exchange "Assess Depp Heard Abuse" on 2026-11-17, Proposed or Open -->
-<!-- inactive-ok-file: ARG-112 ARG-117 CASE-277 CLAIM-701 CLAIM-712 CLAIM-715 — Proposed; components, directly integrated entries and citations at version 7, with their standing -->
+<!-- inactive-ok-file: ARG-112 CASE-277 CLAIM-701 CLAIM-712 CLAIM-715 — Proposed; components, directly integrated entries and citations at version 7, with their standing -->
 <!-- inactive-ok-file: THEORY-1933 THEORY-1946 THEORY-1954 THEORY-1976 — readings of 2026-11-16 or 2026-11-18, Proposed; cited at version 7 as the support components have -->
 
 # SYNTHESIS-038: Organizational normativity: four accounts mapped

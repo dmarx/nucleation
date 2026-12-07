@@ -59,7 +59,7 @@ summary: >-
   is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-1053 CLAIM-1050 — Proposed; A50's reading of this model and the assistant's rates for its anchored form, filed with it -->
+<!-- inactive-ok-file: CLAIM-1050 — Proposed; A50's reading of this model and the assistant's rates for its anchored form, filed with it -->
 
 # CLAIM-1087: Co-adapting standard converges to no target
 
