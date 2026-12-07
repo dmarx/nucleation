@@ -20,8 +20,11 @@ history:
     entry with acknowledgement and full context; the manuscript is
     repointed to it. First applied to ARG-125 in
     from-obstruction-to-reorganization, whose finding CLAIM-819 already
-    held under ADR-136: CLAIM-819 is made Active and the member, and
-    ARG-125 leaves the work.
+    held under ADR-136: CLAIM-819 is made Active and gains the work. Also
+    at the owner's word of 2026-12-07: retiring an entry never removes its
+    `works`, and no rule here removes one; the views filter retired entries
+    by status. The nine Superseded claims #999 took out of their works
+    have them restored, and ARG-125 keeps its own.
 tags:
 - record
 date: '2026-12-06'
@@ -116,9 +119,17 @@ for its burden rule without arguing it rests on that claim more, not less.
   member. Its body cites the retired entry, acknowledges it, and gives the
   full context: whose route it was, why it failed, and where the
   conclusion's own standing lives. The manuscript is repointed to cite it.
-  The retired entry leaves the work, with a dated note. It stays a member
-  only where the passage draws on the failed route itself and nothing an
-  in-force entry could hold.
+  The retired entry keeps its `works`, as the next bullet says.
+- **Retiring an entry does not change its `works`** (added 2026-12-07, at
+  the owner's word: "retiring in the status should be sufficient without
+  modifying field values like this that might be useful for reconstructing
+  provenance … the views should filter out retired items without needing to
+  remove the work as a value in a retired item's works field if it was
+  legitimately a member of that work previously"). A Superseded or Rejected
+  entry keeps every work it was a member of. A work's page and the works
+  index leave retired entries out by status. The two rules above decide
+  which in-force entry a citation makes a member. Neither removes a work
+  from the retired entry, and a sweep never adds one to it.
 - **Reading still happens.** Every cited entry is read against its passage,
   to catch mispairings and to give each member its section. A cited entry
   whose use the passage does not show is a member, marked in the decision's

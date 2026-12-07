@@ -52,7 +52,8 @@ under this skill.
   entry, as an example or for its rejection, passes to an in-force CLAIM or
   CASE that holds what the passage draws on: use the held one, or file one
   Active, whose body cites the retired entry with its full context; repoint
-  the manuscript to it, and note the retired entry out of the work.
+  the manuscript to it. Never remove a work from a retired entry: retiring
+  is by status, and the views filter it out.
   Membership says nothing of status (ADR-032).
 - **Membership is revisited.** When a successor draft takes over a work,
   or a refresh adds steps, run a membership pass under ADR-tmpwc5v5 in its own
