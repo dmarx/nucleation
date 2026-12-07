@@ -2,7 +2,7 @@
 number: 731
 formerly:
 - CLAIM-tmph28l6
-status: Proposed
+status: Active
 title: 'Friction moves from power to contestation'
 statement: >-
   The cost of imposing a decision and the cost of questioning, suspending or
@@ -10,7 +10,7 @@ statement: >-
   second stays the same or rises, gaining power over those its decisions
   affect with no change in its formal authority: friction moves from the
   exercise of power to its contestation
-version: 6
+version: 7
 history:
 - version: 2
   date: '2026-11-17'
@@ -44,6 +44,14 @@ history:
     section 10): it rests on CLAIM-462 for the separation and treats
     CLAIM-710 as a neighbour. The premise check found the edge misplaced.
     No change to the statement.
+- version: 7
+  date: '2026-12-07'
+  note: >-
+    Active at the owner's word ("open the follow-up PR as recommended"),
+    in the follow-up to the promotion review of 2026-12-07 (ADR-tmp0ao99;
+    the curation entry of 2026-12-07 08:56, section 10): the review found
+    nothing against holding it, and the premises that held it are now in
+    force.
 role: thesis
 warrant: interpretive
 defeated_if: >-

@@ -1,6 +1,6 @@
 ---
 number: 347
-status: Proposed
+status: Active
 formerly:
 - CASE-tmprsqvj
 title: 'Priced lagged block test on three populations'
@@ -10,7 +10,7 @@ statement: >-
   profile: the transmitting population is found with its lag, the commonly
   driven and the institutional populations are each joined to their external
   variable alike, and the common input is rejected only while it is observed
-version: 2
+version: 3
 history:
 - version: 1
   date: '2026-11-22'
@@ -28,6 +28,14 @@ history:
     Corrected in the follow-up to the promotion review of 2026-12-07, at
     the owner's word: 'open the follow-up PR as recommended'. No other
     change; status unchanged.
+- version: 3
+  date: '2026-12-07'
+  note: >-
+    Active at the owner's word ("open the follow-up PR as recommended"),
+    in the follow-up to the promotion review of 2026-12-07 (ADR-tmp0ao99;
+    the curation entry of 2026-12-07 08:56, section 10). Its hold, the
+    misstated precision, is corrected in this change. The premise check
+    found nothing else on the record against holding it.
 standing: documented
 kind: executed-study
 tags:

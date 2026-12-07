@@ -1,6 +1,6 @@
 ---
 number: 1026
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmp4ybsw
 title: 'One adopted line cannot settle the defeater'
@@ -10,7 +10,7 @@ statement: >-
   at most about five to one, and by under two when the case is known partly
   for the video's fame, so a single case like the Juggernaut line cannot
   meet or discharge a defeater that asks the network model to beat that list
-version: 1
+version: 2
 history:
 - version: 1
   date: '2026-11-23'
@@ -18,6 +18,14 @@ history:
     Filed by the lead run of 2026-11-23, from scratch/studies/lead-188/
     (model.py, 8 tests passing; results.json; sensitivity.jsonl, 36
     settings).
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active at the owner's word ("open the follow-up PR as recommended"),
+    in the follow-up to the promotion review of 2026-12-07 (ADR-tmp0ao99;
+    the curation entry of 2026-12-07 08:56, section 10): the review found
+    nothing against holding it, and the premises that held it are now in
+    force.
 role: thesis
 warrant: demonstrated
 defeated_if: >-

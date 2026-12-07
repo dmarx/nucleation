@@ -1,6 +1,6 @@
 ---
 number: 1014
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmp31b3v
 title: 'Harmony and singularity are independent'
@@ -9,7 +9,7 @@ statement: >-
   correctable plurality with no overarching perspective is harmonious and
   not singular, and a unified organization that silences its internal
   differences is singular and not harmonious
-version: 2
+version: 3
 history:
 - version: 1
   date: '2026-11-22'
@@ -23,6 +23,14 @@ history:
     membership pass of 2026-11-23, under ADR-104's rule: the revised
     manuscript in scratch/manuscripts/governance-of-possibility/ states
     its proposition or uses it as a step, in §12.3. No other change.
+- version: 3
+  date: '2026-12-07'
+  note: >-
+    Active at the owner's word ("open the follow-up PR as recommended"),
+    in the follow-up to the promotion review of 2026-12-07 (ADR-tmp0ao99;
+    the curation entry of 2026-12-07 08:56, section 10): the review found
+    nothing against holding it, and the premises that held it are now in
+    force.
 role: thesis
 warrant: interpretive
 defeated_if: >-

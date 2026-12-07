@@ -1,6 +1,6 @@
 ---
 number: 957
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmppgdad
 title: 'Teaching gain alone decides succession'
@@ -12,13 +12,21 @@ statement: >-
   turnover of their students persist or collapse on withdrawal by the share
   of students that can teach, and before withdrawal the difference shows
   only in the outside supply, material and teachers each needs
-version: 1
+version: 2
 history:
 - version: 1
   date: '2026-11-22'
   note: >-
     Filed 2026-11-22 by the assistant, carrying out LEAD-093, from the
     runs of CASE-365.
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active at the owner's word ("open the follow-up PR as recommended"),
+    in the follow-up to the promotion review of 2026-12-07 (ADR-tmp0ao99;
+    the curation entry of 2026-12-07 08:56, section 10): the review found
+    nothing against holding it, and the premises that held it are now in
+    force.
 role: thesis
 warrant: demonstrated
 defeated_if: >-

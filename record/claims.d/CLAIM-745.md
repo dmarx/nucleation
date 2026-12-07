@@ -2,7 +2,7 @@
 number: 745
 formerly:
 - CLAIM-tmpw7pli
-status: Proposed
+status: Active
 title: 'Categorical gates displace required reasons'
 statement: >-
   A categorical administrative gate can make evidence that a governing
@@ -11,7 +11,7 @@ statement: >-
   the reasons its decisions are supposed to answer to, and that the
   criterion is imposed, and complied with, establishes neither its legal
   authority nor its justification
-version: 4
+version: 5
 history:
 - version: 2
   date: '2026-11-17'
@@ -33,6 +33,14 @@ history:
     #918): carries rightful-power as well, as proposed in the black-
     sheep sections of the line summaries, rechecked and checked against
     ADR-085. No other change.
+- version: 5
+  date: '2026-12-07'
+  note: >-
+    Active at the owner's word ("open the follow-up PR as recommended"),
+    in the follow-up to the promotion review of 2026-12-07 (ADR-tmp0ao99;
+    the curation entry of 2026-12-07 08:56, section 10): the review found
+    nothing against holding it, and the premises that held it are now in
+    force.
 role: thesis
 warrant: interpretive
 defeated_if: >-

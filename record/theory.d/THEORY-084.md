@@ -1,6 +1,6 @@
 ---
 number: 84
-status: Proposed
+status: Active
 formerly:
 - THEORY-tmpjae36
 promote_when: >-
@@ -27,7 +27,7 @@ statement: >-
   their non-zero spectrum, the lazy-regime Fisher of a ReLU network on
   spherical data inherits the NTK's harmonic-degree blocks, and a spectral
   threshold on it is well posed only at gaps between blocks
-version: 4
+version: 5
 history:
 - version: 2
   date: '2026-10-05'
@@ -54,6 +54,15 @@ history:
     data inherits the NTK's harmonic-degree blocks, and where a
     threshold on it is well posed, is THEORY-084's, Proposed". First
     application of the bounds relation (ADR-094). No other change.
+- version: 5
+  date: '2026-12-07'
+  note: >-
+    Active at the owner's word ("open the follow-up PR as recommended"),
+    in the follow-up to the promotion review of 2026-12-07 (ADR-tmp0ao99;
+    the curation entry of 2026-12-07 08:56, section 10). The filer's
+    synthesis, uncontested; the numerical check its promote_when names is
+    carried by LEAD-tmplnh63. The premise check found nothing else on the
+    record against holding it.
 tags:
 - information-geometry
 - learning-theory

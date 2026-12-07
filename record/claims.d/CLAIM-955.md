@@ -1,6 +1,6 @@
 ---
 number: 955
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmpvn59f
 title: 'Fit and stability favour exposure-made clusters'
@@ -10,7 +10,7 @@ statement: >-
   preferences, so neither can warrant an engagement category as a kind; a
   closure test conditioned on exposure and scored on randomized exposure,
   against a control partition built from exposure, can tell them apart
-version: 2
+version: 3
 role: thesis
 warrant: empirical
 defeated_if: >-
@@ -31,6 +31,14 @@ history:
     part in that line's argument. Applied in the ADR-085 sweep of
     2026-12-02, which brought the record into line with the rule. No
     other change.
+- version: 3
+  date: '2026-12-07'
+  note: >-
+    Active at the owner's word ("open the follow-up PR as recommended"),
+    in the follow-up to the promotion review of 2026-12-07 (ADR-tmp0ao99;
+    the curation entry of 2026-12-07 08:56, section 10): the review found
+    nothing against holding it, and the premises that held it are now in
+    force.
 tags:
 - network-science
 - philosophy-of-science

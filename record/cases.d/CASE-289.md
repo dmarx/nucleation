@@ -2,7 +2,7 @@
 number: 289
 formerly:
 - CASE-tmpoe934
-status: Proposed
+status: Active
 title: 'The 2026 immigrant-visa pause and vacatur'
 statement: >-
   The 2026 immigrant-visa pause for nationals of 75 countries and its
@@ -12,7 +12,7 @@ statement: >-
   District of New York set it aside as contrary to law and beyond the
   Secretary of State's statutory authority, with the refusals based solely
   on it
-version: 4
+version: 5
 history:
 - version: 2
   date: '2026-11-17'
@@ -40,6 +40,14 @@ history:
     marked as reported and unchecked. Corrected in the follow-up to the
     promotion review of 2026-12-07, at the owner's word: 'open the
     follow-up PR as recommended'. Statement, title and status unchanged.
+- version: 5
+  date: '2026-12-07'
+  note: >-
+    Active at the owner's word ("open the follow-up PR as recommended"),
+    in the follow-up to the promotion review of 2026-12-07 (ADR-tmp0ao99;
+    the curation entry of 2026-12-07 08:56, section 10). Its hold, the
+    text calling the opinion unread, is corrected in this change. The
+    premise check found nothing else on the record against holding it.
 standing: documented
 kind: specimen
 tags:

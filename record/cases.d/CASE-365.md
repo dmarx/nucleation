@@ -1,6 +1,6 @@
 ---
 number: 365
-status: Proposed
+status: Active
 formerly:
 - CASE-tmpy4orj
 title: 'Nuclei that make their own teachers'
@@ -13,7 +13,7 @@ statement: >-
   still needed; nuclei that only repair teachers cut the supply needed but
   never to zero; and in finite numbers closure is a lifetime that grows with
   size
-version: 2
+version: 3
 history:
 - version: 1
   date: '2026-11-22'
@@ -30,6 +30,14 @@ history:
     holds. Corrected in the follow-up to the promotion review of
     2026-12-07, at the owner's word: 'open the follow-up PR as
     recommended'. No other change; status unchanged.
+- version: 3
+  date: '2026-12-07'
+  note: >-
+    Active at the owner's word ("open the follow-up PR as recommended"),
+    in the follow-up to the promotion review of 2026-12-07 (ADR-tmp0ao99;
+    the curation entry of 2026-12-07 08:56, section 10). Its hold, the
+    misstated range, is corrected in this change. The premise check found
+    nothing else on the record against holding it.
 standing: documented
 kind: executed-study
 tags:

@@ -1,6 +1,6 @@
 ---
 number: 766
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmpue255
 title: 'Equal sharing: joint motive, conspicuous content'
@@ -11,7 +11,7 @@ statement: >-
   obligation reading and the coordination reading are complementary, and at
   age three the conspicuous split is a known default rather than a focal
   point found by mutual expectation
-version: 2
+version: 3
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -27,6 +27,14 @@ history:
     #918): bears on QUESTION-128, as proposed in the black-sheep
     sections of the line summaries, rechecked and checked against
     ADR-085. No other change.
+- version: 3
+  date: '2026-12-07'
+  note: >-
+    Active at the owner's word ("open the follow-up PR as recommended"),
+    in the follow-up to the promotion review of 2026-12-07 (ADR-tmp0ao99;
+    the curation entry of 2026-12-07 08:56, section 10): the review found
+    nothing against holding it, and the premises that held it are now in
+    force.
 tags:
 - moral-psychology
 - cognition

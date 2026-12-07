@@ -1,6 +1,6 @@
 ---
 number: 541
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmpp8p4i
 title: 'Wu-wei as well-placed control'
@@ -14,7 +14,7 @@ statement: >-
   no conflict to override, conflict settled cheaply by learned
   accommodation, and conflict met as it arises by small well-timed feedback,
   which may feel alike and differ in mechanism
-version: 3
+version: 4
 history:
 - version: 2
   date: '2026-11-06'
@@ -34,6 +34,15 @@ history:
     the classical texts on which wu-wei excludes ongoing monitored
     correction now bears on whether the name fits, and no longer defeats
     the claim. Title, body and status unchanged.
+- version: 4
+  date: '2026-12-07'
+  note: >-
+    Active at the owner's word ("open the follow-up PR as recommended"),
+    in the follow-up to the promotion review of 2026-12-07 (ADR-tmp0ao99;
+    the curation entry of 2026-12-07 08:56, section 10). The sinological
+    wait is over (CLAIM-1187); the OGY simulation is carried by
+    LEAD-tmp1oetj. The premise check found nothing else on the record
+    against holding it.
 role: thesis
 warrant: interpretive
 defeated_if: >-

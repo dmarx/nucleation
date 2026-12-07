@@ -1,6 +1,6 @@
 ---
 number: 184
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmptw11r
 title: 'Anchors entrench early framings'
@@ -9,7 +9,7 @@ statement: >-
   so that later structure grows on it and alternatives become hard to reach,
   and retirement by status is the record's remedy only if superseded anchors
   stop attracting new structure
-version: 8
+version: 9
 history:
 - version: 2
   date: '2026-10-29'
@@ -62,6 +62,15 @@ history:
   note: >-
     A dated note: the exchange 'Alignment consequences brainstorm' (ChatGPT,
     2026-11-26), U15 and A27 (see the note). No other change.
+- version: 9
+  date: '2026-12-07'
+  note: >-
+    Active at the owner's word ("open the follow-up PR as recommended"),
+    in the follow-up to the promotion review of 2026-12-07 (ADR-tmp0ao99;
+    the curation entry of 2026-12-07 08:56, section 10). A counter the
+    record holds: its remedy clause was answered by the count of
+    2026-11-06, and the rest waits on LEAD-176, LEAD-305 and LEAD-295. The
+    premise check found nothing else on the record against holding it.
 role: counter
 warrant: interpretive
 tags:
