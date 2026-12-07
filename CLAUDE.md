@@ -141,6 +141,16 @@ that step waits on the owner anyway ([ADR-132](record/decisions.d/ADR-132.md)). 
 doubles the next interval, stops after three empty, and says nothing.
 Suggest switching off when going on would be awkward.
 
+**Working practices.** Cite a rule by its code wherever you rely on it, in
+a filing, a note, a skill or a brief, so a search by code finds the
+reliance when the rule changes ([ADR-tmpqtcdk](record/decisions.d/ADR-tmpqtcdk.md)); when superseding a rule,
+search for its wording too ([ADR-tmplulf0](record/decisions.d/ADR-tmplulf0.md)). Read an unwanted result in a
+view as a sign that its query may need refining, and prefer fixing the
+template when the view is the item's only problem ([ADR-tmpyrrro](record/decisions.d/ADR-tmpyrrro.md)). Say in
+the turn when a planned filing is dropped, and why ([ADR-tmpsyaz4](record/decisions.d/ADR-tmpsyaz4.md)). Open
+an entry before stating its voice, kind or membership ([ADR-tmp0p60t](record/decisions.d/ADR-tmp0p60t.md)).
+Scope a scripted change before running it ([ADR-tmprwpo0](record/decisions.d/ADR-tmprwpo0.md)).
+
 [ADR-068](record/decisions.d/ADR-068.md) holds the invariants for filing an exchange, a pasted synthesis, an
 upload or a work, and for reading registered works. Its steps are the
 `read-and-file` skill (`.claude/skills/read-and-file/SKILL.md`).

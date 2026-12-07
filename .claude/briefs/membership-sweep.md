@@ -1,6 +1,6 @@
 ---
 name: membership-sweep
-version: 4
+version: 5
 status: current
 purpose: >-
   Apply ADR-tmpwc5v5 (a citation is membership) to one work: find every
@@ -128,7 +128,7 @@ gets the umbrella term (ADR-tmpq7oos's rule). The reverse does not hold.
    trailer lines your invoking message gives. Before pushing, merge
    `origin/staging` (`git fetch origin staging && git merge --no-edit
    origin/staging`) so the pull request starts current. Do not run `luria
-   repair`, `link --fix`, `index` or `lint`.
+   repair`, `link --fix`, `index` or `lint` (ADR-054).
 9. Push, and open a pull request into `staging` with `gh api` (REST only),
    titled "Membership sweep: {WORK}", whose body gives the counts, the
    mispairings and the limits, and ends with the footer your invoking message
@@ -136,7 +136,7 @@ gets the umbrella term (ADR-tmpq7oos's rule). The reverse does not hold.
 
 ## Never
 
-- Never send an email address to any outside service.
+- Never send an email address to any outside service (ADR-008).
 - Never edit an entry's statement, status or relations other than `works`.
 - Never edit `docs/` or `luria.yaml`.
 
@@ -151,6 +151,8 @@ as manuscript text.
 ## Changes
 
 - v1: first version.
+- v5: cites ADR-054 and ADR-008 where it carried them uncited, the first
+  application of ADR-tmpqtcdk (a brief cites by code each rule it carries).
 - v4: a citation of a Rejected entry passes to an in-force entry that
   holds its finding, and no work is ever removed from a retired entry, both
   at the owner's word of 2026-12-07.

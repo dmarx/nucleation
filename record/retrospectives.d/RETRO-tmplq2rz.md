@@ -14,6 +14,13 @@ reviews:
 - ADR-tmpt3it7
 - ADR-049
 - ADR-061
+prompted:
+- ADR-tmpqtcdk
+- ADR-tmplulf0
+- ADR-tmpyrrro
+- ADR-tmpsyaz4
+- ADR-tmp0p60t
+- ADR-tmprwpo0
 pull_requests:
 - https://github.com/dmarx/nucleation/pull/978
 - https://github.com/dmarx/nucleation/pull/979
