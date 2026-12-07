@@ -141,7 +141,7 @@ that step waits on the owner anyway ([ADR-132](record/decisions.d/ADR-132.md)). 
 doubles the next interval, stops after three empty, and says nothing.
 Suggest switching off when going on would be awkward.
 
-**Working practices** (ADR-tmpqtcdk). Cite a rule by its code wherever
+**Working practices** ([ADR-tmpqtcdk](record/decisions.d/ADR-tmpqtcdk.md)). Cite a rule by its code wherever
 you rely on it, in a filing, a note, a skill or a brief, so a search by
 code finds the reliance when the rule changes; when superseding a rule,
 search for its wording too. Read an unwanted result in a view as a sign

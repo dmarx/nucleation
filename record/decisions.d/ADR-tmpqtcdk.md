@@ -7,7 +7,7 @@ tags:
 - mechanism
 date: '2026-12-07'
 summary: >-
-  Five working practices, from RETRO-tmplq2rz as revised at the owner's
+  Five working practices, from [RETRO-tmplq2rz](../retrospectives.d/RETRO-tmplq2rz.md) as revised at the owner's
   response of 2026-12-07: a clause, brief or filing that relies on a rule
   cites the rule's code, so luria finds the reliance when the rule
   changes, and a superseding pull request searches for the old rule's
@@ -26,12 +26,12 @@ summary: >-
 
 ## Context
 
-RETRO-tmplq2rz reviewed the session of 2026-12-06 and 07. Its draft made
+[RETRO-tmplq2rz](../retrospectives.d/RETRO-tmplq2rz.md) reviewed the session of 2026-12-06 and 07. Its draft made
 six recommendations, and the owner answered each on 2026-12-07 (the
 RETRO quotes the answers). The failures behind them:
 
-- ADR-104's caution survived its supersession by ADR-tmpwc5v5 in clauses
-  of ADR-144, ADR-145, ADR-147 and the write-manuscript skill that carried
+- [ADR-104](ADR-104.md)'s caution survived its supersession by [ADR-tmpwc5v5](ADR-tmpwc5v5.md) in clauses
+  of [ADR-144](ADR-144.md), [ADR-145](ADR-145.md), [ADR-147](ADR-147.md) and the write-manuscript skill that carried
   it without its code, so a sweep worker obeyed it and held back claims
   the owner had already ruled members (the devlog note of 2026-12-07,
   03:26). The owner: "if you or a filing agent sees justification to
@@ -41,7 +41,7 @@ RETRO quotes the answers). The failures behind them:
   us."
 - Retired entries were hidden from work pages by deleting their `works`,
   when the view could filter them by status (the devlog note of
-  2026-12-07, 05:13; ADR-tmpwc5v5 v3).
+  2026-12-07, 05:13; [ADR-tmpwc5v5](ADR-tmpwc5v5.md) v3).
 - A LEAD the schema refused was dropped without a word (the devlog note
   of 2026-12-07, 00:21).
 - Three statements about entries were made from search hits or memory and
@@ -69,7 +69,7 @@ RETRO quotes the answers). The failures behind them:
 4. **Say when a planned filing is dropped, and why, in the turn** it is
    dropped.
 5. **Open an entry before stating its voice, kind or membership.** A
-   search hit or a memory is a lead, not a finding. ADR-154 says this for
+   search hit or a memory is a lead, not a finding. [ADR-154](ADR-154.md) says this for
    "not on the record"; it holds for every statement about an entry.
 6. **Scope a scripted change before running it**: decide which files it
    may touch from what the change is for. Often that is the pull
@@ -87,7 +87,7 @@ RETRO quotes the answers). The failures behind them:
 - **Limit scripted repairs to the pull request's files.** "Often good
   advice but not always"; it is a scoping decision, made per change.
 - **Rely on the wording search alone.** It is what failed: the clauses
-  that carried ADR-104's caution did not use its words.
+  that carried [ADR-104](ADR-104.md)'s caution did not use its words.
 - **Status quo.** The failures above recur.
 
 ## Consequences
@@ -95,8 +95,8 @@ RETRO quotes the answers). The failures behind them:
 - Briefs and skills gain codes where they carry rules. The first
   application is this pull request: CLAUDE.md's "Working" section states
   the practices; the briefs' README makes citing by code part of how a
-  brief is written; and the membership-sweep brief (v5) cites ADR-054 and
-  ADR-008 where it carried them uncited.
+  brief is written; and the membership-sweep brief (v5) cites [ADR-054](ADR-054.md) and
+  [ADR-008](ADR-008.md) where it carried them uncited.
 - The other briefs and the skills are not swept here. Each gains codes
   when next revised.
 - Nothing here changes `luria.yaml` or what lint checks.
