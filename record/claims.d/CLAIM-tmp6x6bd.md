@@ -45,7 +45,7 @@ complements:
 - CLAIM-027
 ---
 
-<!-- inactive-ok-file: ADR-tmpwc5v5 ARG-215 THEORY-2264 THEORY-2265 THEORY-2266 — Rejected, Proposed or otherwise not in force; the route this claim states the finding of, and the entries around it -->
+<!-- inactive-ok-file: ADR-tmpwc5v5 ARG-215 THEORY-2264 THEORY-2265 — Rejected, Proposed or otherwise not in force; the route this claim states the finding of, and the entries around it -->
 
 # CLAIM-tmp6x6bd: Frontal stimulation that leaves meta-awareness unchanged has not blocked the agent model
 
@@ -74,8 +74,8 @@ rejection found.
 
 ## Note of 2026-12-07: grounds
 
-It grounds on THEORY-2266, the failed replication, Active, and on the two
-original works themselves (LIT-3135, LIT-3134), not on their readings
-THEORY-2264 and THEORY-2265, which stay Proposed. What it uses from them is
+It grounds on [THEORY-2266](../theory.d/THEORY-2266.md), the failed replication, Active, and on the two
+original works themselves ([LIT-3135](../literature.d/LIT-3135.md), [LIT-3134](../literature.d/LIT-3134.md)), not on their readings
+[THEORY-2264](../theory.d/THEORY-2264.md) and [THEORY-2265](../theory.d/THEORY-2265.md), which stay Proposed. What it uses from them is
 what they measured and reported, not their conclusions, at the owner's
 suggestion that a claim about what a work reports grounds on the work.

@@ -62,7 +62,7 @@ summary: >-
   session); adopting it is the owner's call.
 ---
 <!-- inactive-ok-file: CLAIM-876 — new; the rival reading, filed with this one for LEAD-131 -->
-<!-- inactive-ok-file: CLAIM-624 CLAIM-614 CLAIM-685 TERM-063 THEORY-1818 ARG-114 — Proposed; the claim whose bearer is fixed here and its neighbours, cited with their standing -->
+<!-- inactive-ok-file: CLAIM-624 CLAIM-614 CLAIM-685 TERM-063 ARG-114 — Proposed; the claim whose bearer is fixed here and its neighbours, cited with their standing -->
 
 # CLAIM-877: Answerability duty is the institution's own
 

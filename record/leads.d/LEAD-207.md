@@ -65,7 +65,6 @@ summary: >-
 <!-- inactive-ok-file: THEORY-2191 CLAIM-828 CLAIM-812 — Proposed; the reading of Lee et al. filed 2026-11-22, and the claims its note cites -->
 
 <!-- inactive-ok-file: CLAIM-807 — Proposed or new, filed with this lead, or a Deferred work registered from the exchange and not yet read -->
-<!-- inactive-ok-file: THEORY-2157 — Proposed or Rejected entries filed on 2026-11-21 from the exchange "Rich Get Richer Power Laws" and from the readings of its works, or Deferred works not yet read -->
 <!-- inactive-ok-file: THEORY-2160 — Proposed, new or Deferred; filed on 2026-11-21 from the readings of that day -->
 
 # LEAD-207: In a small network trained on a synthetic hierarchy whose signal strengths and dependencies are known, date for each distinction the onset of decodability, the sign change of its stability eigenvalue, its gain in held-out fit and any change in the local learning coefficient, with its variance and task sensitivity along the way; then move the onsets by changing parent strength, regularization and the timing of fine examples

@@ -52,7 +52,6 @@ summary: >-
   (scratch/formal/tms_critical_sizes_check.py).
 ---
 <!-- inactive-ok-file: THEORY-2191 — Proposed; the reading of Lee et al. filed 2026-11-22 -->
-<!-- inactive-ok-file: THEORY-2157 — Proposed or Rejected entries filed on 2026-11-21 from the exchange "Rich Get Richer Power Laws" and from the readings of its works, or Deferred works not yet read -->
 
 # THEORY-1275: SGD transitions only partly match the posterior
 

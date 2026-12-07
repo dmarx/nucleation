@@ -44,7 +44,7 @@ summary: >-
   bears on [QUESTION-367](../questions.d/QUESTION-367.md) only as weak evidence that the rate of
   mind-wandering can move while the agent's self-rating does not.
 ---
-<!-- inactive-ok-file: THEORY-2264 THEORY-2266 — new in this filing and Proposed; the readings and the support verdict, cited as open -->
+<!-- inactive-ok-file: THEORY-2264 — new in this filing and Proposed; the readings and the support verdict, cited as open -->
 
 # THEORY-2265: tDCS mind-wandering effect bypasses meta-awareness
 

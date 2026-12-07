@@ -72,7 +72,7 @@ rejection found.
 ## Note of 2026-12-07: no grounds on Curry
 
 It says what counts as a cooperation problem on Curry's own list
-(THEORY-468), which in effect defends that account against A24's objection.
+([THEORY-468](../theory.d/THEORY-468.md)), which in effect defends that account against A24's objection.
 It does not stand on the account being right, which the record doubts
-(THEORY-468 stays Proposed, with rivals THEORY-539 and THEORY-457), so it
+([THEORY-468](../theory.d/THEORY-468.md) stays Proposed, with rivals [THEORY-539](../theory.d/THEORY-539.md) and [THEORY-457](../theory.d/THEORY-457.md)), so it
 does not ground on it; the account is cited here and in the acknowledgement.

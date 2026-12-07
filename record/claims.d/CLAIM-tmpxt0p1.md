@@ -42,7 +42,7 @@ complements:
 - CLAIM-812
 ---
 
-<!-- inactive-ok-file: ADR-tmpwc5v5 ARG-134 CLAIM-812 THEORY-2157 — Rejected, Proposed or otherwise not in force; the route this claim states the finding of, and the entries around it -->
+<!-- inactive-ok-file: ADR-tmpwc5v5 ARG-134 CLAIM-812 — Rejected, Proposed or otherwise not in force; the route this claim states the finding of, and the entries around it -->
 
 # CLAIM-tmpxt0p1: A local learning coefficient's finite-sample underestimate does not tell sloppy directions from an unsettled sampler
 

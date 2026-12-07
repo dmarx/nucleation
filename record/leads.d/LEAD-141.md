@@ -33,7 +33,7 @@ summary: >-
   Named in [ARG-051](../arguments.d/ARG-051.md). Filed by the backlog audit of 2026-11-19.
 ---
 <!-- inactive-ok-file: ARG-051 — Proposed; cited in the backlog audit of 2026-11-19 -->
-<!-- inactive-ok-file: ARG-215 THEORY-2264 THEORY-2265 THEORY-2266 — new in this filing and Proposed or Rejected; the readings and verdict this lead produced -->
+<!-- inactive-ok-file: ARG-215 THEORY-2264 THEORY-2265 — new in this filing and Proposed or Rejected; the readings and verdict this lead produced -->
 
 # LEAD-141: Test the will-organization claim across realizers: interventions that block or restore the epistemic agent model with competing thoughts held fixed, reading Axelrod and colleagues first
 
