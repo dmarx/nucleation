@@ -111,9 +111,8 @@ The first application is this pull request:
 
 The briefs' own copies of standing rules are left in place: a repeat is
 harmless, and removing them is a sweep for when each brief is next
-revised. The check is run by hand until it is wired into docs-check,
-which waits on the pull request that adds the retired-citation gate to
-the same job.
+revised. The check runs in docs-lint and docs-check, after the
+retired-citation gate.
 
 The rule on where a worker's report goes, the next decision, joins the
 `all` class.
