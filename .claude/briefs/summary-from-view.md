@@ -4,7 +4,7 @@ version: 2
 status: current
 purpose: >-
   Write a line's executive summary from its generated line view and the
-  entries, with a black-sheep section, under ADR-tmprvith.
+  entries, with a black-sheep section, under ADR-162.
 used:
 - date: '2026-12-02'
   pr: https://github.com/dmarx/nucleation/pull/913
@@ -30,7 +30,7 @@ used:
 
 ## The decision you work under
 
-Read `record/decisions.d/` for ADR-tmprvith first (in the tree, or at
+Read `record/decisions.d/` for ADR-162 first (in the tree, or at
 the path the invoking message gives). A generated line view is the map
 of a line. An executive summary (EXEC) is written from the view and the
 entries, with a "Black sheep" section. A line needs no synthesis.
@@ -125,5 +125,5 @@ Under 50 lines:
 
 - v2 (2026-12-02): the membership test is the line's subject, not the
   narrative; lines are many-valued; the proposals are ordered; reliance
-  counts through the chain. After ADR-tmprvith v3.
+  counts through the chain. After ADR-162 v3.
 - v1 (2026-12-02): first version.

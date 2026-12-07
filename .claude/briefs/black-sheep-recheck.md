@@ -4,7 +4,7 @@ version: 3
 status: current
 purpose: >-
   Re-check an existing summary's black-sheep section under the corrected
-  test (ADR-tmprvith v3), rewriting the section in place without touching
+  test (ADR-162 v3), rewriting the section in place without touching
   the summary's other sections.
 used:
 - date: '2026-12-02'
@@ -27,7 +27,7 @@ used:
 - `{SUMMARY}`: the summary file whose "Black sheep" section is rechecked.
 - `{VIEW}`: the line's view.
 - `{LINE}`: the line.
-- `{DECISION}`: the path of ADR-tmprvith, if it is not yet in `{TREE}`.
+- `{DECISION}`: the path of ADR-162, if it is not yet in `{TREE}`.
 - `{RULINGS}` (optional): owner rulings already applied that bear on
   membership, such as a line-wide sweep, so the worker does not propose
   them again.
@@ -39,7 +39,7 @@ The first black-sheep sections went wrong in two ways:
   summary's narrative;
 - they treated `line` as single-valued.
 
-ADR-tmprvith v3 corrects the test. A member is a black sheep only if it
+ADR-162 v3 corrects the test. A member is a black sheep only if it
 is not about the line's subject, judged by the line's blurb and
 questions. Lines are many-valued.
 
@@ -67,7 +67,7 @@ questions. Lines are many-valued.
    **A member related (answers, objects to, bears on, refines, rests on)
    to an entry whose first line is this line is about this line's
    subject** (ADR-085). Never drop such a member.
-   Read ADR-tmprvith's black-sheep test (at `{DECISION}`, or in
+   Read ADR-162's black-sheep test (at `{DECISION}`, or in
    `record/decisions.d/`), the
    line's blurb in `luria.yaml` under `lines:` → `{LINE}`, and the line's
    open questions in `{VIEW}`.

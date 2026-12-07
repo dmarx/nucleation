@@ -1,5 +1,5 @@
 {#- record/views.d/dialectic.md.j2: objections and replies, as one thread
-    each, across schemes (ADR-tmpow325, replacing the `dialectic` chain).
+    each, across schemes (ADR-176, replacing the `dialectic` chain).
     A claim's replies are the claims that object to it (`objects_to`), that
     undercut an argument concluding it (`undercuts`, through the ARG), or
     that deny a reading it is grounded in or corroborated by (`denies`,
@@ -44,7 +44,7 @@ claim's replies are the claims that object to it, that undercut an argument
 concluding it (through that argument), or that deny a reading it rests on or
 is corroborated by (through that reading). Faceted by voice and by credence,
 so an open objection is a counter still Proposed (ADR-032, ADR-061,
-ADR-tmpbbq8x, ADR-tmpow325).
+ADR-175, ADR-176).
 
 {% for c in roots if c.code not in replying %}
 ## From {{ c.title }}
