@@ -35,7 +35,7 @@ operationalized_in:
 summary: >-
   Named in [CASE-274](../cases.d/CASE-274.md). Filed by the backlog audit of 2026-11-19.
 ---
-<!-- inactive-ok-file: CASE-274 CLAIM-697 — Proposed; cited in the backlog audit of 2026-11-19 -->
+<!-- inactive-ok-file: CASE-274 — Proposed; cited in the backlog audit of 2026-11-19 -->
 
 # LEAD-043: Run the forgetting study in small transformers: whether apparent forgetting is loss, readdressing, interference or suppression
 

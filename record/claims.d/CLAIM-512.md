@@ -76,7 +76,6 @@ summary: >-
   by CLAIM-518 at its versions 2 and 3. Its broad horn is the condition
   CLAIM-608 must meet. A27's three tests are the form an answer would take.
 ---
-<!-- inactive-ok-file: THEORY-1285 — Proposed; Bencherki's account, cited for the standard it needs and disclaims -->
 
 # CLAIM-512: Dilemma against the diachronic thesis
 

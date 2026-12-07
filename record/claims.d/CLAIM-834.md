@@ -64,10 +64,8 @@ summary: >-
   computes its learning coefficients ([CLAIM-823](CLAIM-823.md), A37's reframing).
 ---
 
-<!-- inactive-ok-file: THEORY-2160 — Proposed or new; the reading of 2026-11-21 -->
-<!-- inactive-ok-file: CLAIM-811 CLAIM-807 CLAIM-802 CLAIM-823 ARG-132 — claims filed with this one -->
+<!-- inactive-ok-file: CLAIM-811 CLAIM-807 CLAIM-802 CLAIM-823 — claims filed with this one -->
 <!-- inactive-ok-file: THEORY-2163 THEORY-2164 — Proposed readings, filed 2026-11-21 -->
-<!-- inactive-ok-file: CLAIM-812 — Proposed or Rejected entries filed on 2026-11-21 from the exchange "Rich Get Richer Power Laws" and from the readings of its works, or Deferred works not yet read -->
 
 # CLAIM-834: Singularity theory may explain coarse-to-fine
 

@@ -70,7 +70,7 @@ works:
 - from-obstruction-to-reorganization
 - organizational-origins-of-misalignment
 ---
-<!-- inactive-ok-file: TERM-119 ARG-097 THEORY-1732 — filed from the same exchange, Proposed -->
+<!-- inactive-ok-file: ARG-097 — filed from the same exchange, Proposed -->
 <!-- inactive-ok-file: THEORY-1735 THEORY-1777 THEORY-1779 THEORY-1783 — filed from the exchange "luria experiment design", Proposed or Deferred; cited as filed alongside this entry -->
 
 # CLAIM-668: A shared record shows standing, not belief

@@ -46,7 +46,7 @@ summary: >-
   owner's call.
 ---
 <!-- inactive-ok-file: THEORY-2310 CLAIM-1327 — Proposed; the reading of Dunfield and Krishnaswami (2021) and the entries filed from it, or the entries it bears on -->
-<!-- inactive-ok-file: CLAIM-783 TERM-134 THEORY-162 — Proposed; the claims, term and reading this joins, and the claim filed with it -->
+<!-- inactive-ok-file: THEORY-162 — Proposed; the claims, term and reading this joins, and the claim filed with it -->
 
 # CLAIM-943: Descriptors inform, impositions perform
 

@@ -163,7 +163,6 @@ organization's material and procedural architecture".
 
 ## Note of 2026-11-24: a correction to the gap note, at the owner's objection
 
-<!-- inactive-ok-file: CLAIM-1245 CLAIM-1318 CASE-422 — Proposed or new; the owner's objection and the entries filed with this correction -->
 
 The owner objected ([CLAIM-1245](CLAIM-1245.md), with [CASE-422](../cases.d/CASE-422.md)): norms do persist
 long after their original justification disappears, as race-based power

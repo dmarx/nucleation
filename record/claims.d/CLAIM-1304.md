@@ -56,7 +56,7 @@ works:
 - hyperarticles
 ---
 
-<!-- inactive-ok-file: CLAIM-1344 CLAIM-1290 — Proposed; the owner's thesis this refines, and the assistant's claim on citing a version -->
+<!-- inactive-ok-file: CLAIM-1344 — Proposed; the owner's thesis this refines, and the assistant's claim on citing a version -->
 
 # CLAIM-1304: Editorial tags as authored, versioned records
 

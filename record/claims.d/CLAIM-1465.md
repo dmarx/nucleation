@@ -66,8 +66,8 @@ summary: >-
 ---
 <!-- inactive-ok-file: CLAIM-1804 — Proposed, Rejected or new; entries this filing cites as open -->
 
-<!-- inactive-ok-file: CLAIM-656 CLAIM-1070 — Proposed; the held entries this claim is set beside -->
-<!-- inactive-ok-file: TERM-193 CASE-433 — filed from the same exchange, Proposed -->
+<!-- inactive-ok-file: CLAIM-656 — Proposed; the held entries this claim is set beside -->
+<!-- inactive-ok-file: CASE-433 — filed from the same exchange, Proposed -->
 
 # CLAIM-1465: A stimulus can capture regulatory precedence without falsifying the signals it outweighs
 

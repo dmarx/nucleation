@@ -46,7 +46,6 @@ bears_on:
 - QUESTION-054
 ---
 <!-- inactive-ok-file: LIT-746 — Unavailable; cited for context or as the source of this reading, nothing here rests on its being settled -->
-<!-- inactive-ok-file: THEORY-145 — Proposed; cited for context or as the source of this reading, nothing here rests on its being settled -->
 
 # THEORY-153: Viability needs five recursive subsystems
 

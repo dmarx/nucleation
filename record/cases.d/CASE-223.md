@@ -63,7 +63,6 @@ summary: >-
   wording of the arms and measures is A's; adopting it is the owner's
   call.
 ---
-<!-- inactive-ok-file: CLAIM-617 — filed from the same exchange, Proposed; the claim the study would test -->
 
 # CASE-223: Contested and accepted open-source successions
 
@@ -228,7 +227,7 @@ arms are not matched, and no measure has been taken.
 
 ## Note of 2026-11-23: run on public records
 
-<!-- inactive-ok-block: CASE-411 CLAIM-1041 — new, Proposed; the run and the claim on the key measure -->
+<!-- inactive-ok-block: CLAIM-1041 — new, Proposed; the run and the claim on the key measure -->
 Run as [CASE-411](CASE-411.md) on eleven cases of this study's list and the lead's
 brief; GIMP and SourceForge and `data.table` were excluded before coding,
 for the reasons this study's own text gives. Of the facts to check:

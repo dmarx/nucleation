@@ -47,7 +47,6 @@ summary: >-
 ---
 <!-- inactive-ok-file: CLAIM-189 — Proposed; cited as open positions and readings the interlocutor's reading addresses, not as settled -->
 <!-- inactive-ok-file: THEORY-1756 THEORY-1806 — filed from the exchange "luria experiment design", Proposed or Deferred; cited as filed alongside this entry -->
-<!-- inactive-ok-file: CLAIM-1684 CASE-448 — filed from the exchange "Philosophical Discourse on Care Transfer" (2026-12-02), Proposed; cited in its note -->
 # CLAIM-250: Preserve accountability, not propositions
 
 ## The claim

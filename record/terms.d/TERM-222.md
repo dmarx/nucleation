@@ -29,7 +29,7 @@ summary: >-
   one. The wording is the assistant's (Claude, in this session); adopting
   it is the owner's call. The concern is A's.
 ---
-<!-- inactive-ok-file: CLAIM-1284 CLAIM-1326 SYNTHESIS-092 — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- inactive-ok-file: SYNTHESIS-092 — Proposed, Rejected or new; entries this filing cites as open -->
 
 # TERM-222: dependence
 

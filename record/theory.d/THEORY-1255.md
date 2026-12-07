@@ -42,7 +42,6 @@ summary: >-
 bears_on:
 - QUESTION-363
 ---
-<!-- inactive-ok-file: THEORY-209 — Open or Proposed; the question this bears on, Kunin's deep-network reading, and the sibling filed from the same reading -->
 
 # THEORY-1255: Constant SGD's stationary law can match posterior
 

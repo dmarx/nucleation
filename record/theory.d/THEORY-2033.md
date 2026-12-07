@@ -41,7 +41,6 @@ summary: >-
   2026-11-19, [CLAIM-762](../claims.d/CLAIM-762.md)). It supports that split but is not spectral
   and says nothing of the classes kept. Read in its NOTE.
 ---
-<!-- inactive-ok-file: CLAIM-762 — Proposed; cited in this filing of 2026-11-19 -->
 <!-- inactive-ok-file: THEORY-2188 — Proposed, Deferred or new; the readings of 2026-11-22 (Wang, Wu and Fan; Yang, Steinhardt and Hu; Ansuini and colleagues; Cai and colleagues; Martínez-Sánchez and colleagues), their arguments, and the entries they bear on -->
 
 # THEORY-2033: Contrastive loss splits into alignment, uniformity

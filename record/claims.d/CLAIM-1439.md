@@ -68,7 +68,7 @@ summary: >-
   graphs. The wording is the assistant's (Claude, in this session);
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-646 CLAIM-1414 LIT-3282 LIT-3317 — Deferred, Proposed; filed, registered or cited in the filing of 2026-11-26 from the exchange "Alignment consequences brainstorm" -->
+<!-- inactive-ok-file: CLAIM-1414 LIT-3282 LIT-3317 — Deferred, Proposed; filed, registered or cited in the filing of 2026-11-26 from the exchange "Alignment consequences brainstorm" -->
 
 # CLAIM-1439: Resource composition fixes the modal logic of reach
 

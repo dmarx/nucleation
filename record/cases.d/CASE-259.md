@@ -48,7 +48,6 @@ summary: >-
   owner's call.
 ---
 
-<!-- inactive-ok-file: CASE-260 — Proposed; the block construction this case varies, filed with it -->
 
 # CASE-259: The eater in Conway's Game of Life
 

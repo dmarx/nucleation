@@ -56,7 +56,7 @@ summary: >-
   call.
 ---
 
-<!-- inactive-ok-file: CLAIM-682 CLAIM-736 THEORY-857 CLAIM-1117 LIT-3199 — Proposed or Deferred; the owner's thesis, the held parts and Carpenter, registered unread -->
+<!-- inactive-ok-file: LIT-3199 — Proposed or Deferred; the owner's thesis, the held parts and Carpenter, registered unread -->
 
 # CLAIM-1296: Legibility cheapens coercion too
 

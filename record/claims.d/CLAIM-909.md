@@ -80,8 +80,7 @@ summary: >-
   rejected. The wording is the assistant's (Claude, in this session);
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CASE-336 CLAIM-908 CLAIM-913 CLAIM-911 CLAIM-912 — new, filed for LEAD-033 -->
-<!-- inactive-ok-file: THEORY-1967 THEORY-1988 THEORY-1977 — Proposed; Scanlon's reply, Wenar, and Scanlon's later paper -->
+<!-- inactive-ok-file: CLAIM-913 CLAIM-911 CLAIM-912 — new, filed for LEAD-033 -->
 
 # CLAIM-909: Discrimination needs the holder's use fixed
 

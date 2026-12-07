@@ -57,7 +57,7 @@ summary: >-
   resolve systemic frustration." The first part is [CLAIM-1293](CLAIM-1293.md). A16 §7
   and §16 develop it. Filed in the owner's voice.
 ---
-<!-- inactive-ok-file: CASE-427 CLAIM-1345 — Proposed; cited as filed or held beside this entry, whatever its standing -->
+<!-- inactive-ok-file: CASE-427 — Proposed; cited as filed or held beside this entry, whatever its standing -->
 
 # CLAIM-1267: Pathological regimes need no moral duties
 

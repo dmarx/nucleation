@@ -99,7 +99,6 @@ bears_on:
 <!-- inactive-ok-file: TERM-053 — Superseded by ADR-070 (conferral, TERM-103; grant, TERM-101); cited as the term of its time -->
 <!-- ref::uses-file: TERM-020 — stated in "protective lock-in"; the body applies the term without naming it -->
 <!-- inactive-ok-file: LIT-1311 LIT-1329 — Unavailable; cited in the note of 2026-10-21, sought the same day and not reached, nothing here rests on them -->
-<!-- inactive-ok-file: THEORY-145 — Proposed; cited in the note of 2026-10-21, nothing here rests on it -->
 
 # CLAIM-025: Regime, governance and capacity fail separately
 
@@ -253,11 +252,10 @@ unchanged. The wording of this note is the assistant's (Claude, in this
 session), reporting A's (ChatGPT's) text; adopting what it reports is the
 owner's call.
 
-<!-- inactive-ok-file: TERM-163 TERM-178 — Proposed; cited in the note of 2026-11-24 on A40 §10 D from the exchange 'Memes, Contracts, and Systemic Normativity', whatever their standing -->
+<!-- inactive-ok-file: TERM-163 — Proposed; cited in the note of 2026-11-24 on A40 §10 D from the exchange 'Memes, Contracts, and Systemic Normativity', whatever their standing -->
 
 ## Note of 2026-11-24: the exchange 'Memes, Contracts, and Systemic Normativity', A34 §18 and A36 §19
 
-<!-- inactive-ok-block: TERM-128 — Proposed; the term A36 names among its dimensions -->
 A34 §18 distinguishes "Operational reliability", "Regulatory
 reliability", "Developmental reliability" and "Constitutional
 reliability" ("Can it maintain appropriate mechanisms for revising how it

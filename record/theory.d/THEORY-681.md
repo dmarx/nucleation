@@ -40,8 +40,8 @@ summary: >-
   principles he cannot reconcile. It does not say there is no self in any
   sense, and it leaves identity "as it regards our passions" to Book 2.
 ---
-<!-- inactive-ok-file: THEORY-546 THEORY-650 THEORY-691 — Proposed; filed in the same batch and named as a rival, a parallel or a contrast, not leaned on -->
-<!-- inactive-ok-file: THEORY-043 THEORY-044 THEORY-064 — Proposed; named as a neighbouring account, nothing here rests on its being settled -->
+<!-- inactive-ok-file: THEORY-546 THEORY-650 — Proposed; filed in the same batch and named as a rival, a parallel or a contrast, not leaned on -->
+<!-- inactive-ok-file: THEORY-043 THEORY-044 — Proposed; named as a neighbouring account, nothing here rests on its being settled -->
 <!-- inactive-ok-file: LIT-387 — Unavailable; named as the reading's candidate for Hume's missing connexion, not leaned on -->
 
 # THEORY-681: The self is a bundle of perceptions

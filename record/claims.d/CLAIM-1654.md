@@ -57,7 +57,6 @@ summary: >-
   exchange "Branch · Branch · Propose Executive Summaries"); adopting it is
   the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1605 CLAIM-1611 — Proposed; the premise and the neighbours it is set beside -->
 
 # CLAIM-1654: A model of the user is not a memory governed with the user
 

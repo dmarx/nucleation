@@ -34,7 +34,6 @@ summary: >-
   Named in [CLAIM-448](../claims.d/CLAIM-448.md). Filed by the backlog audit of 2026-11-19.
 ---
 
-<!-- inactive-ok-file: CASE-366 — new on 2026-11-22; the executed study this lead produced, cited in the note of 2026-11-22 -->
 
 # LEAD-123: Build the three-perspective agenda model with a latent Condorcet cycle, in which a chair or a legibility regime controls which pairwise contests enter the record
 

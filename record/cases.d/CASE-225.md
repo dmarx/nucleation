@@ -61,7 +61,6 @@ summary: >-
   coercive. The wording is A's; adopting it is the owner's call.
 ---
 <!-- inactive-ok-file: LIT-2234 — filed from the same exchange, Deferred -->
-<!-- inactive-ok-file: CLAIM-545 — Proposed; cited for its domination clause -->
 
 # CASE-225: Forced Stuart–Landau oscillator
 

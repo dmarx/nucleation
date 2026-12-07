@@ -43,7 +43,7 @@ summary: >-
   is the owner's call.
 ---
 
-<!-- inactive-ok-file: TERM-122 TERM-108 CLAIM-1252 CLAIM-1287 LIT-3245 — Proposed or Deferred; the neighbouring terms, the claims that use it and Jensen, unread -->
+<!-- inactive-ok-file: TERM-122 CLAIM-1287 LIT-3245 — Proposed or Deferred; the neighbouring terms, the claims that use it and Jensen, unread -->
 
 # TERM-179: greedy agency
 

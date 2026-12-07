@@ -36,7 +36,7 @@ summary: >-
   development ([THEORY-2160](../theory.d/THEORY-2160.md)) is A's methodological precedent. The wording
   is A's; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1822 THEORY-2160 — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- inactive-ok-file: CLAIM-1822 — Proposed, Rejected or new; entries this filing cites as open -->
 
 # LEAD-366: Look for internal features that predict whether a candidate abstraction will make a later problem easier, and test by intervention whether they steer acquisition choices while leaving present problem solving intact
 

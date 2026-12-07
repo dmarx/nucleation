@@ -53,7 +53,6 @@ summary: >-
   and the claims resting on it. Filed in the owner's voice.
 ---
 
-<!-- inactive-ok-file: CLAIM-732 CLAIM-996 CLAIM-1117 CLAIM-1140 CLAIM-1119 CLAIM-1132 CLAIM-1016 CASE-386 — Proposed; the nearest held antecedent and A56's development filed with this -->
 
 # CLAIM-1065: Asking permission is resource bounded
 

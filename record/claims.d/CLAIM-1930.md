@@ -44,7 +44,7 @@ summary: >-
   Advertising Ecosystem"); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-1703 TERM-130 — Proposed; the retained question, and protected contestability -->
+<!-- inactive-ok-file: CLAIM-1703 — Proposed; the retained question, and protected contestability -->
 
 # CLAIM-1930: Epistemic, volitional and normative significance must each persist independently of present activation
 

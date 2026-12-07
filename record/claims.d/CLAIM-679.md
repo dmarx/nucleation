@@ -162,7 +162,6 @@ filing noted this example on [CLAIM-571](CLAIM-571.md).
   is a judgment the derivation leaves to whoever cuts.
 
 ## Note of 2026-11-17: the adversarial instance, from "Assess Depp Heard Abuse"
-<!-- inactive-ok-file: CASE-287 CLAIM-748 — filed from the exchange "Assess Depp Heard Abuse" on 2026-11-17, Proposed -->
 
 A64 §6 of the exchange "Assess Depp Heard Abuse" (https://chatgpt.com/share/6afcb46d-83a8-83e9-9c85-4a0c3604405b, 2026-11-16) proves "**Proposition 3 — Procedural feasibility crossing**": with C_B^J(u) the least a claimant must spend to reach remedy J under an opponent's conduct u, C_B^J(u_0) ≤ K_B < C_B^J(u_1) makes J reachable under u_0 and not under u_1. Its instance: enforcement needs $98,000, the claimant has $100,000, and $5,000 of unnecessary expense removes the remedy. A: "It connects to Nucleation's work on slack and reconfiguration capacity", which is this claim, uncited.
 
@@ -180,7 +179,6 @@ cost does ([CLAIM-1099](CLAIM-1099.md)).
 
 ## Note of 2026-11-23: a gap of the manuscript governance-of-possibility
 
-<!-- inactive-ok-block: CLAIM-646 — Proposed; the cumulative-cost limit -->
 Converse, the assistant's. A gap of the manuscript governance-of-possibility, §9.7 (GC3). For one capacity held at each moment and finitely many paths, a path is affordable exactly when the budget is at least its peak ([CLAIM-571](CLAIM-571.md)). With path thresholds θ₁ < … < θ_k, the set of affordable paths is constant on each interval [θ_j, θ_{j+1}). Where readiness depends on the budget only through that set (more budget does not cross a path faster), readiness is a step function of the reserve B − r(q), with steps only at θ_j − r(q). A reserve strictly between two thresholds buys exactly what the lower one buys, and costs more. This claim is the downward half: cutting the holding removes exactly the transitions whose thresholds fall in the gap. The manuscript's study shows both in its model: R(6) = 0.269 for every reserve from 0 to 1.75 in the original architecture and 0.907 at 2; in the redesigned one, 0.151 from 0 to 0.75, 0.664 from 1 to 1.75 and 0.907 at 2 (scratch/manuscripts/governance-of-possibility/analysis/results.json, read with python3 -I). It need not hold with several resources, where the sufficient budgets form an upward-closed set with a Pareto frontier ([CLAIM-585](CLAIM-585.md)), or with cumulative costs ([CLAIM-646](CLAIM-646.md)). The note is the assistant's (Claude, in this session); adopting it is the owner's call. No status change.
 
 ## Note of 2026-12-06: the exchange "Contemporary Advertising Ecosystem", A30 §III.3

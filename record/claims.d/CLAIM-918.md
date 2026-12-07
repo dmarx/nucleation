@@ -58,7 +58,6 @@ summary: >-
   0.044 under the multiplicative rule. The wording is the assistant's
   (Claude, in this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CASE-341 — new, filed with this claim -->
 
 # CLAIM-918: Softmax shares make rare recovery competence-blind
 

@@ -56,7 +56,6 @@ summary: >-
   wording is the assistant's (Claude, in this session); adopting it is the
   owner's call.
 ---
-<!-- inactive-ok-file: CASE-268 CASE-265 — Proposed or new; the constructions the claim rests on -->
 
 # CLAIM-693: Detecting outside maintenance scales with mimicry
 

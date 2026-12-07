@@ -77,7 +77,7 @@ summary: >-
   hypothesis, not implied. The wording is A's (ChatGPT, in the exchange
   of 2026-11-22); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-358 CLAIM-711 — Proposed; neighbours and the claims filed beside this one -->
+<!-- inactive-ok-file: CLAIM-711 — Proposed; neighbours and the claims filed beside this one -->
 
 # CLAIM-1139: Governed records are not learned coordination
 

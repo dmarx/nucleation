@@ -52,7 +52,7 @@ summary: >-
   leans to. The wording is the assistant's (Claude, in this session);
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: THEORY-2304 CLAIM-1113 CLAIM-1169 — new, Proposed; the account and study this reading rests on, the alternative reading, and the claim on what the test can show -->
+<!-- inactive-ok-file: CLAIM-1113 — new, Proposed; the account and study this reading rests on, the alternative reading, and the claim on what the test can show -->
 <!-- inactive-ok-file: CLAIM-432 — Proposed; the claim whose prediction this reading supports -->
 
 # CLAIM-1178: Board changes outlast sanctions

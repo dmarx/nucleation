@@ -80,7 +80,6 @@ summary: >-
   Branch · Propose Executive Summaries"); the construction is the
   assistant's (Claude, in this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-754 CLAIM-758 CLAIM-1611 — Proposed; the frontiers it instances, the learner-side neighbour, and the thesis and route it bears on -->
 
 # CLAIM-1639: A memory schema can be operationally adequate and developmentally inadequate
 

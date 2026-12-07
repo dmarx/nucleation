@@ -59,7 +59,6 @@ summary: >-
   adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-1599 — Proposed; the owner's portfolio account, and rate differences as structure -->
 
 # CLAIM-1632: Persistent commitments make independently realizable transactions interfere
 

@@ -43,7 +43,6 @@ summary: >-
   of the exchange "Universal Memory Schema Argument"); adopting it is the
   owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-825 CLAIM-1639 — Proposed; the record's parallel for effective dimension, and the claim this one does not reach -->
 
 # CLAIM-1850: The optimal histogram bin width moves with the sample size even when the target density and the loss are fixed
 

@@ -21,7 +21,7 @@ summary: >-
   "a particularly rich formulation of the autonomy problem". The wording
   is A's; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1813 DISTINCTION-017 TERM-128 TERM-230 — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- inactive-ok-file: CLAIM-1813 DISTINCTION-017 TERM-230 — Proposed, Rejected or new; entries this filing cites as open -->
 
 # TERM-246: governance of susceptibility
 

@@ -61,7 +61,7 @@ summary: >-
   [LEAD-341](../leads.d/LEAD-341.md) starts on the provenance the owner asks for.
 ---
 <!-- inactive-ok-file: CLAIM-1664 — Proposed; the thesis this motivation follows from, named in the version-2 history -->
-<!-- inactive-ok-file: CLAIM-1398 CLAIM-1357 CLAIM-1390 — Proposed; the owner's and A's claims this one rests on -->
+<!-- inactive-ok-file: CLAIM-1398 — Proposed; the owner's and A's claims this one rests on -->
 
 # CLAIM-1601: The discourse on alignment is myopic and overdue for a course correction
 

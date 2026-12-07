@@ -60,7 +60,7 @@ rests_on:
 - CLAIM-1216
 ---
 
-<!-- inactive-ok-file: ARG-257 CASE-424 CLAIM-603 CLAIM-677 LIT-3234 — Proposed, Deferred or new; filed or registered with the exchange 'Memes, Contracts, and Systemic Normativity', cited whatever their standing -->
+<!-- inactive-ok-file: CLAIM-603 LIT-3234 — Proposed, Deferred or new; filed or registered with the exchange 'Memes, Contracts, and Systemic Normativity', cited whatever their standing -->
 
 # CLAIM-1256: Over-reliable providers lower resilience
 
@@ -118,7 +118,6 @@ how much the specimen carries. [LEAD-265](../leads.d/LEAD-265.md) would test it 
 
 ## Note of 2026-11-24: the structural expectation it instantiates, the closing pass
 
-<!-- inactive-ok-file: CLAIM-1216 — Proposed; filed from the same exchange -->
 
 A20 §2's consumer that "gave up its buffer against a reliable producer"
 and "now presupposes reliable delivery" is held as [CLAIM-1216](CLAIM-1216.md): an

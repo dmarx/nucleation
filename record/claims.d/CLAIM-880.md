@@ -72,7 +72,7 @@ summary: >-
   readings. The wording is the assistant's (Claude, in this session);
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-500, CASE-317 — Proposed or new; the thesis the study tests and the entries this filing made -->
+<!-- inactive-ok-file: CLAIM-500 — Proposed or new; the thesis the study tests and the entries this filing made -->
 
 # CLAIM-880: Captured allocation acts as a fixed weighting
 

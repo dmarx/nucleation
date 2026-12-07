@@ -46,7 +46,7 @@ summary: >-
   [ADR-179](../decisions.d/ADR-179.md): the filer holds it; the owner
   may demote it.
 ---
-<!-- inactive-ok-file: CLAIM-1869 CLAIM-1155 CLAIM-1564 — Proposed; the neighbouring claims -->
+<!-- inactive-ok-file: CLAIM-1869 CLAIM-1564 — Proposed; the neighbouring claims -->
 
 # CLAIM-1946: Coerced endorsement launders authority into apparent legitimacy
 

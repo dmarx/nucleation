@@ -61,7 +61,7 @@ summary: >-
 <!-- inactive-ok-file: CASE-244 — Proposed; filed from the same exchange -->
 <!-- inactive-ok-file: ARG-087 — filed from the same exchange, Proposed -->
 <!-- inactive-ok-file: THEORY-413 — Proposed; the four roles in units of selection, the beneficiary among them -->
-<!-- inactive-ok-file: CLAIM-362 CLAIM-167 — Proposed; the authenticity candidate and the one-system-not-one-agent claim A19 tests against -->
+<!-- inactive-ok-file: CLAIM-167 — Proposed; the authenticity candidate and the one-system-not-one-agent claim A19 tests against -->
 
 # CLAIM-660: Parasite control is not intentional agency
 

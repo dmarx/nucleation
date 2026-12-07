@@ -46,7 +46,7 @@ summary: >-
   it?" and a dependency graph among questions. The wording is A's;
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-764 CLAIM-758 — Proposed or newly filed; cited in this filing -->
+<!-- inactive-ok-file: CLAIM-764 — Proposed or newly filed; cited in this filing -->
 
 # CLAIM-763: Triage questions by kind of uncertainty
 

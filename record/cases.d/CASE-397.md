@@ -72,7 +72,7 @@ summary: >-
   session); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: SYNTHESIS-121 SYNTHESIS-049 — Proposed or new; the parent study, the claims this arm illustrates or bears on, and the accounts that map or decline its readings -->
+<!-- inactive-ok-file: SYNTHESIS-049 — Proposed or new; the parent study, the claims this arm illustrates or bears on, and the accounts that map or decline its readings -->
 
 # CASE-397: Unnamed demand in the matched-performance model
 

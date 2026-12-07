@@ -58,8 +58,8 @@ summary: >-
   Not run. The design is A's; adopting it is the owner's call.
 ---
 <!-- inactive-ok-file: CLAIM-1822 CLAIM-1831 — Proposed, Rejected or new; entries this filing cites as open -->
-<!-- inactive-ok-file: THEORY-2006 THEORY-2013 THEORY-2019 THEORY-2025 THEORY-2039 THEORY-2042 THEORY-2049 THEORY-2053 THEORY-2056 — Proposed; cited in this filing of 2026-11-19 -->
-<!-- inactive-ok-file: CLAIM-697 CLAIM-758 THEORY-1353 THEORY-1703 — Proposed; cited in this filing of 2026-11-19 -->
+<!-- inactive-ok-file: THEORY-2013 THEORY-2019 THEORY-2039 THEORY-2042 THEORY-2049 — Proposed; cited in this filing of 2026-11-19 -->
+<!-- inactive-ok-file: THEORY-1353 THEORY-1703 — Proposed; cited in this filing of 2026-11-19 -->
 
 # CASE-294: Acquisition budgets across Pythia checkpoints
 
@@ -168,7 +168,6 @@ No status change.
 A measure to add ([NOTE-2127](../notes.d/NOTE-2127.md)): Chen and colleagues' fraction of independent neurons, units counted identical within a tolerance of their norms (p. 7), beside the dead-unit and effective-rank measures at each checkpoint. Their caution applies: residual connections fall outside their propositions (p. 8), and Pythia is residual.
 
 ## Note of 2026-11-19: follow-up turns of "Topological protection explained"
-<!-- inactive-ok-file: CASE-297 — Proposed or Deferred; cited from the follow-up turns filed 2026-11-19 -->
 
 ChatGPT's experiment ranking (A80, A82) keeps this study as the main test of overconsolidation and adds design points:
 - **Rules by episode.** Randomize the task-generating rule by episode, "not independently between a support example and its associated query", so a task is learnable at all.

@@ -35,7 +35,7 @@ summary: >-
   factorization's components. The wording is A's; adopting it is the
   owner's call.
 ---
-<!-- inactive-ok-file: CASE-348 CLAIM-1736 — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- inactive-ok-file: CLAIM-1736 — Proposed, Rejected or new; entries this filing cites as open -->
 
 # LEAD-370: Run the improver-improving collective with its evaluation battery under different disclosure regimes, to see whether an unchanged battery loses its ability to tell real improvement from accommodation
 

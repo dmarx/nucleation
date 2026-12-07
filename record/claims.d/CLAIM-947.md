@@ -56,7 +56,6 @@ summary: >-
   positive loop destabilizes; under Regime B, γ = 0. The wording is the
   assistant's (Claude, in this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CASE-317 — Proposed or new; the study this claim rests on and its companion, filed in the same batch, and LEAD-081's build, filed today -->
 
 # CLAIM-947: Conferral rates set capture speed, not outcome
 

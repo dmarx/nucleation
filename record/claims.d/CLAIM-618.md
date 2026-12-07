@@ -65,7 +65,6 @@ summary: >-
   the construction is A's; adopting it is the owner's call.
 ---
 <!-- inactive-ok-file: ARG-061 — filed from the same exchange, Proposed -->
-<!-- inactive-ok-file: CLAIM-555 — Proposed; cited as the parameter-space nerve this claim is set beside -->
 
 # CLAIM-618: Arnold tongues are compatibility regions
 

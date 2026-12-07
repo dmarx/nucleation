@@ -45,8 +45,8 @@ integrates:
 - CASE-033
 - QUESTION-061
 ---
-<!-- inactive-ok-file: CLAIM-355 CLAIM-439 — Proposed; components of this part, with their standing -->
-<!-- inactive-ok-file: CLAIM-440 THEORY-045 THEORY-090 THEORY-093 THEORY-095 THEORY-101 THEORY-662 — Proposed; the premise of a component and the readings the components cite -->
+<!-- inactive-ok-file: CLAIM-439 — Proposed; components of this part, with their standing -->
+<!-- inactive-ok-file: CLAIM-440 THEORY-045 THEORY-090 THEORY-093 THEORY-095 THEORY-101 — Proposed; the premise of a component and the readings the components cite -->
 <!-- inactive-ok-file: CLAIM-003 — Proposed; a component of this part, reopened with its line on 2026-11-11 -->
 
 # SYNTHESIS-022: Being felt is held apart from being functional

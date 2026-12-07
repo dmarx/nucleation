@@ -45,7 +45,7 @@ summary: >-
 ---
 <!-- inactive-ok-file: THEORY-2179 CLAIM-858 — Proposed or new; the reading of Bak, Tang and Wiesenfeld and the record's sandpile reproduction, cited in the note of 2026-11-22 -->
 <!-- inactive-ok-file: THEORY-2169 THEORY-2173 — Proposed; the readings of 2026-11-22 cited in the notes -->
-<!-- inactive-ok-file: CLAIM-803 CLAIM-845 CASE-303 — Proposed or new; the claims and case filed with this lead from the same exchange -->
+<!-- inactive-ok-file: CLAIM-803 CLAIM-845 — Proposed or new; the claims and case filed with this lead from the same exchange -->
 
 # LEAD-211: Track the cutoff of an event-size distribution, and how it scales with system size, rather than its exponent, as a sign that a system is approaching a continuous transition, and compare it with the variance and autocorrelation warnings of critical slowing down
 

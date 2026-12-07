@@ -55,7 +55,7 @@ summary: >-
   call.
 ---
 
-<!-- inactive-ok-file: CLAIM-1049 CLAIM-1001 CLAIM-1561 — Proposed; the held claims on syncing without converging, on niches kept only if perspectives can revise the record's structure, and on newcomers meeting a narrowed environment -->
+<!-- inactive-ok-file: CLAIM-1049 CLAIM-1001 — Proposed; the held claims on syncing without converging, on niches kept only if perspectives can revise the record's structure, and on newcomers meeting a narrowed environment -->
 
 # CLAIM-1675: Good stewardship reduces a newcomer's epistemic discontinuity and keeps its perspectival discontinuity
 

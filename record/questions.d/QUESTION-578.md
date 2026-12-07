@@ -20,7 +20,7 @@ summary: >-
   which the record has partly answered. The wording is A's; adopting it is
   the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1627 SYNTHESIS-048 SYNTHESIS-116 — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- inactive-ok-file: SYNTHESIS-048 SYNTHESIS-116 — Proposed, Rejected or new; entries this filing cites as open -->
 
 # QUESTION-578: Under what conditions does a system itself acquire and maintain a representation of a persistent obstruction, and does that representation enable transferable relief beyond what local repair or ordinary adaptation achieves?
 

@@ -56,7 +56,6 @@ works:
 - hyperarticles
 ---
 
-<!-- inactive-ok-file: CLAIM-668 — Proposed; the premise that a record can represent who contributed -->
 <!-- inactive-ok-file: CLAIM-1314 CLAIM-1299 — new; filed from the same exchange -->
 
 # CLAIM-1213: Show your work, for educators

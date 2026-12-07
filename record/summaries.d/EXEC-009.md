@@ -26,7 +26,7 @@ bears_on:
 - QUESTION-369
 - QUESTION-462
 ---
-<!-- inactive-ok-file: ARG-106 ARG-102 CLAIM-753 CLAIM-680 CLAIM-683 TERM-120 ARG-105 CLAIM-681 CLAIM-677 CASE-263 CLAIM-1373 CLAIM-1382 CLAIM-1356 CLAIM-737 ARG-108 CLAIM-1401 CLAIM-1379 CLAIM-1423 CLAIM-1493 CLAIM-1432 CLAIM-1352 CLAIM-1445 — Proposed; the line's members and readings the summary reports with their standing, and members named in its membership -->
+<!-- inactive-ok-file: ARG-106 ARG-102 CLAIM-753 CLAIM-680 CLAIM-683 TERM-120 ARG-105 CLAIM-681 CASE-263 CLAIM-1373 CLAIM-1382 CLAIM-737 ARG-108 CLAIM-1401 CLAIM-1379 CLAIM-1423 CLAIM-1493 CLAIM-1352 CLAIM-1445 — Proposed; the line's members and readings the summary reports with their standing, and members named in its membership -->
 
 # EXEC-009: Flourishing and meaning in life
 

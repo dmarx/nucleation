@@ -39,7 +39,6 @@ summary: >-
   synthetic task families, with no pretrained prior, make in-context
   success task learning by construction. Read in its NOTE.
 ---
-<!-- inactive-ok-file: CASE-294 — Proposed; cited in this filing of 2026-11-19 -->
 
 # THEORY-2039: Task learning, not recognition, scales with size
 

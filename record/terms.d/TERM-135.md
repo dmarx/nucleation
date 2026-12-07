@@ -95,10 +95,8 @@ summary: >-
   A's (the other assistant in the exchange "Rich Get Richer Power Laws",
   A19); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: THEORY-777 — Proposed reading, the record's evidence for the critical-Ising spectrum -->
 <!-- inactive-ok-file: THEORY-2167 LIT-3029 — Proposed, Deferred or new; the 2023 review's reading and the 2019 paper it restates, filed 2026-11-22 -->
-<!-- inactive-ok-file: CLAIM-825 — filed with this term from the same exchange, Proposed -->
-<!-- inactive-ok-file: CASE-302 TERM-140 THEORY-2154 THEORY-2155 THEORY-2156 THEORY-2166 THEORY-2165 THEORY-2163 — Proposed or Rejected entries filed on 2026-11-21 from the exchange "Rich Get Richer Power Laws" and from the readings of its works, or Deferred works not yet read -->
+<!-- inactive-ok-file: THEORY-2154 THEORY-2166 THEORY-2165 THEORY-2163 — Proposed or Rejected entries filed on 2026-11-21 from the exchange "Rich Get Richer Power Laws" and from the readings of its works, or Deferred works not yet read -->
 
 # TERM-135: hyperribbon
 

@@ -52,7 +52,7 @@ summary: >-
   the assistant's (Claude, in this session); adopting it is the owner's
   call.
 ---
-<!-- inactive-ok-file: CLAIM-1374 CLAIM-1382 CLAIM-1385 CLAIM-1419 — Proposed, Open or new; the claims it rests on, the question, the lead, and the delusion claims it ties to -->
+<!-- inactive-ok-file: CLAIM-1382 CLAIM-1385 CLAIM-1419 — Proposed, Open or new; the claims it rests on, the question, the lead, and the delusion claims it ties to -->
 
 # CLAIM-1446: Sycophancy is optimization of the feelings by which raters approve
 

@@ -39,7 +39,7 @@ summary: >-
   state over time: a power law, not an exponential. Proposed until its
   promote_when is met.
 ---
-<!-- inactive-ok-file: LIT-2954 CLAIM-780 THEORY-2137 CLAIM-769 — Proposed, Deferred, Unfetched or new; filed in this contribution of 2026-11-21 or the ones it builds on -->
+<!-- inactive-ok-file: LIT-2954 — Proposed, Deferred, Unfetched or new; filed in this contribution of 2026-11-21 or the ones it builds on -->
 
 # THEORY-2141: Ultrametric diffusion decays as a power law
 

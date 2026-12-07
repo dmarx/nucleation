@@ -118,9 +118,7 @@ works:
 - from-obstruction-to-reorganization
 - organizational-origins-of-misalignment
 ---
-<!-- inactive-ok-file: CASE-247 CLAIM-655 — Proposed; cited in the note of 2026-11-12 from the exchange of 2026-11-11 -->
 <!-- inactive-ok-file: TERM-053 — Superseded by ADR-070 (conferral, TERM-103; grant, TERM-101); cited as the term of its time -->
-<!-- inactive-ok-file: THEORY-854 — Proposed; Espeland and Sauder's loop stated generally, cited in the note of 2026-10-21, nothing here rests on it -->
 <!-- inactive-ok-file: TERM-066 — Proposed; cited in the note of 2026-10-21, nothing here rests on them -->
 
 # CLAIM-342: Unselected evidence, not action, stops lock-in
@@ -351,7 +349,7 @@ No status changes.
 An analogy from Carnap ([NOTE-2110](../notes.d/NOTE-2110.md), result 13), not evidence. Reliability computed within one confirmation function "is, so to speak, an internal affair within one system of inductive logic based upon a chosen function ¢; it cannot be used as a method for obtaining an external, objective judg- ment on the goodness of a system of inductive logic" (§103). The outside check he names is agreement with careful inductive practice. Same shape as this claim: a loop scored by the interpretation it tests cannot certify it. The claim is unchanged.
 
 ## Note of 2026-11-22: which independent scoring the claim means, two readings
-<!-- inactive-ok-block: TERM-147 CASE-312 — new; filed for LEAD-121 -->
+<!-- inactive-ok-block: CASE-312 — new; filed for LEAD-121 -->
 
 For [LEAD-121](../leads.d/LEAD-121.md), on the curation entry of 2026-11-11 (030317). [TERM-147](../terms.d/TERM-147.md) separates two senses of independent scoring: scoring that does not read the interpretation (the first, [CLAIM-330](CLAIM-330.md)'s γ ≈ 0) and scoring that reads nothing of the loop's state, the share of authority the interpretation holds included (the second, [CASE-155](../cases.d/CASE-155.md)'s c = 0). Share-dependent advantage is independent in the first sense and not in the second. [CASE-312](../cases.d/CASE-312.md), checked by script, is a loop with γ = 0 and share-dependent authority that locks in, interpretation included, against the evidence. In the first sense that meets this claim's first defeater; in the second it does not.
 
@@ -371,7 +369,6 @@ restored them. An illustration in one model class. The claim is
 unchanged.
 
 ## Note of 2026-11-22: simulated with action held fixed
-<!-- inactive-ok-block: CASE-353 CLAIM-931 TERM-147 — new; filed for LEAD-020 -->
 
 [CASE-353](../cases.d/CASE-353.md) ([LEAD-020](../leads.d/LEAD-020.md)) simulates this claim's thesis in one mind with action held fixed. The loop stays out of lock-in when something scores or weights it that its authority does not set: commitment before evidence, processing signals or exogenous capture. Evidence that arrives unselected but is attended through the loop's authority keeps it sighted without anchoring it. So of "arrival or scoring", in that model only scoring anchors, plus arrival that carries its own weight past attention, as capture does. This claim's caveat about pooling appeared too. Capture of the sensory channel failed (lock-in 0.77) when an attended body channel outweighed it. In [TERM-147](../terms.d/TERM-147.md)'s terms, these anchors are not independent of the loop's state in either sense: the committed score reads the evidence as attended, and capture compares the input with the interpretation. What they share is that the loop's authority does not set their weight. [CLAIM-931](CLAIM-931.md) states the finding. No status changes.
 
@@ -395,7 +392,7 @@ A50 of the exchange "Explain First Contact RL" (ChatGPT, 2026-11-23) cites this 
 
 ## Note of 2026-11-28: the exchange "Explain Questions Answer Game", U3–A5
 
-<!-- inactive-ok-file: CLAIM-1087 CLAIM-1524 — Proposed, Deferred or new; the entries this note of 2026-11-28 names -->
+<!-- inactive-ok-file: CLAIM-1087 — Proposed, Deferred or new; the entries this note of 2026-11-28 names -->
 
 Applied, in A's voice. A5 §9 cites this claim, with [CLAIM-1087](CLAIM-1087.md), for AI
 review of AI-generated work: "If the production process and the evaluation

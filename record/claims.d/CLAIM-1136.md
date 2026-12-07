@@ -57,7 +57,6 @@ summary: >-
   is the assistant's (Claude, in this session); adopting it is the owner's
   call.
 ---
-<!-- inactive-ok-file: THEORY-2304 CLAIM-1169 — new, Proposed; the account and the study this claim rests on, and the claim on what it can show -->
 <!-- inactive-ok-file: CLAIM-431 CLAIM-432 — Proposed; the claims whose test this bears on -->
 
 # CLAIM-1136: Monitor effects do not outlast the monitor

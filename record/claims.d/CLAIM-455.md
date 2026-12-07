@@ -56,7 +56,6 @@ summary: >-
   receiver. The edge: one observer, two tasks; nothing about which task
   matters.
 ---
-<!-- inactive-ok-file: CLAIM-1611 — Proposed; the owner's thesis the exchange of 2026-12-05 extends -->
 
 # CLAIM-455: Legibility regimes ordered only per task
 

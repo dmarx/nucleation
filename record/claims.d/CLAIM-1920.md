@@ -50,7 +50,6 @@ summary: >-
   adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-669 — Proposed; the claim this applies and its extractive counterpart -->
 
 # CLAIM-1920: Patronage expands a recipient's autonomy only while the recipient can contest, renegotiate or replace it
 

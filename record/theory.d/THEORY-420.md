@@ -29,10 +29,8 @@ summary: >-
   bulk, and overlap with the input's principal directions and ablation
   importance disagree for several matrix types.
 ---
-<!-- inactive-ok-file: THEORY-2170 — Proposed, Deferred or new; the readings of 2026-11-22 and the entries they bear on -->
 <!-- inactive-ok-file: LIT-369 THEORY-078 — Proposed; a neighbour in the random-matrix reading of trained weights, and the bulk-edge convention this account qualifies, named and not leaned on -->
 <!-- inactive-ok-file: LIT-3012 — Proposed, new or Deferred; filed on 2026-11-21 from the readings of that day -->
-<!-- inactive-ok-file: THEORY-2186 — Proposed, Deferred or new; the readings of 2026-11-22 (Wang, Wu and Fan; Yang, Steinhardt and Hu; Ansuini and colleagues; Cai and colleagues; Martínez-Sánchez and colleagues), their arguments, and the entries they bear on -->
 
 # THEORY-420: Rectangular weights' small singular values matter
 

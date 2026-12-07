@@ -51,7 +51,6 @@ bounds:
 - CLAIM-408
 ---
 <!-- inactive-ok-file: THEORY-2193 — Proposed; the reading of Yang filed 2026-11-22 -->
-<!-- inactive-ok-file: THEORY-429 — Proposed; a held reading named for comparison, nothing here rests on it -->
 # THEORY-863: Increasing returns lock in a random winner
 
 ## Source

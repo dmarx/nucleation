@@ -79,8 +79,7 @@ summary: >-
 ---
 <!-- inactive-ok-file: NOTE-1893 — Skimmed; filed 2026-11-12 -->
 <!-- inactive-ok-file: THEORY-1813 — Proposed, filed 2026-11-12 -->
-<!-- inactive-ok-file: CLAIM-652 — Proposed; the two routes, filed from the same exchange -->
-<!-- inactive-ok-file: CLAIM-619 CLAIM-624 — Proposed; the counter-corrective model and occlusion, from which the routes are distinguished -->
+<!-- inactive-ok-file: CLAIM-624 — Proposed; the counter-corrective model and occlusion, from which the routes are distinguished -->
 
 # CLAIM-657: Two non-censoring routes to normative ignorance
 
@@ -143,7 +142,6 @@ demand for "a vast empirical base" that deters the question. A sense-3
 case ([TERM-074](../terms.d/TERM-074.md)). Filed as `corroborates`. No status change.
 
 ## Note of 2026-11-17: deterrence before voice, a candidate third route, from "Assess Depp Heard Abuse"
-<!-- inactive-ok-file: CLAIM-748 — filed from the exchange "Assess Depp Heard Abuse" on 2026-11-17, Proposed -->
 
 A64 §13 of the exchange "Assess Depp Heard Abuse" (https://chatgpt.com/share/6afcb46d-83a8-83e9-9c85-4a0c3604405b, 2026-11-16), on litigation as siege ([CLAIM-748](CLAIM-748.md)): a potential claimant files when the expected value of feasible litigation covers the cost of filing, and an adversary that can credibly impose high procedural costs may lower that expected value "across an entire population of potential challengers." "Some people never file. Some do not raise complaints." The observed rate of successful challenge falls, but "It may mean that asserting legitimate rights has become less feasible." A68 §3 adds the selection of adjudicated cases: claimants who cannot continue settle or withdraw, so "**The process that makes contestation costly can also alter the population of contests from which the institution learns whether its conduct is justified.**", with Pr(success | survives to adjudication) not in general Pr(success), the direction unknown.
 
@@ -156,7 +154,6 @@ No status changes.
 Route A rests on [CLAIM-652](CLAIM-652.md), Proposed, which waits on [CLAIM-655](CLAIM-655.md) and its toy [CASE-246](../cases.d/CASE-246.md); [CLAIM-662](CLAIM-662.md), route B, went Active at this review, so [CLAIM-652](CLAIM-652.md) is now the only unheld premise. The claim goes Active when [CLAIM-652](CLAIM-652.md) does, unless the candidate third route of the note of 2026-11-17 is filed as an objection to "two distinct routes".
 
 ## Note of 2026-11-23: route B produced by learning, from [LEAD-181](../leads.d/LEAD-181.md)
-<!-- inactive-ok-file: CLAIM-997 — new; filed by the lead run of 2026-11-23 -->
 
 In [CASE-396](../cases.d/CASE-396.md) an institution told only its internal score learns to
 make no inquiry, with no rule against inquiry and no act against anyone:
@@ -192,11 +189,11 @@ literature, no edge; no change. The wording of this note is the
 assistant's (Claude, in this session), reporting A's (ChatGPT's) text;
 adopting what it reports is the owner's call.
 
-<!-- inactive-ok-file: CLAIM-1286 LIT-3242 — Proposed or Deferred; cited in the note of 2026-11-24 from the exchange 'Memes, Contracts, and Systemic Normativity' (A1–A6), whatever its standing -->
+<!-- inactive-ok-file: LIT-3242 — Proposed or Deferred; cited in the note of 2026-11-24 from the exchange 'Memes, Contracts, and Systemic Normativity' (A1–A6), whatever its standing -->
 
 ## Note of 2026-12-06: the exchange "Contemporary Advertising Ecosystem", A13 §11
 
-<!-- inactive-ok-file: CLAIM-1501 CLAIM-1436 CLAIM-1550 CLAIM-1252 — Proposed; the entries this note of 2026-12-06 names -->
+<!-- inactive-ok-file: CLAIM-1501 CLAIM-1436 — Proposed; the entries this note of 2026-12-06 names -->
 
 A13 §11 (A's voice, on the owner's U10) lists seven suppression mechanisms
 and what each compromises:

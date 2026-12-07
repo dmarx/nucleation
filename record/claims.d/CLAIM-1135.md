@@ -72,7 +72,7 @@ works:
 - governance-of-possibility
 ---
 
-<!-- inactive-ok-file: CLAIM-327 CLAIM-758 CLAIM-916 CLAIM-1104 TERM-167 — Proposed; cited in this filing of 2026-11-23 (third share) -->
+<!-- inactive-ok-file: CLAIM-327 TERM-167 — Proposed; cited in this filing of 2026-11-23 (third share) -->
 
 # CLAIM-1135: Identity and adaptability are two achievements
 

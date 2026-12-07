@@ -66,7 +66,7 @@ summary: >-
   join and three claims around it. It maps the components and adds
   nothing. Filed at the owner's request of 2026-11-19.
 ---
-<!-- inactive-ok-file: ARG-120 ARG-121 CASE-295 CLAIM-755 CLAIM-756 — Proposed; cited in this filing of 2026-11-19 -->
+<!-- inactive-ok-file: ARG-120 ARG-121 CLAIM-755 — Proposed; cited in this filing of 2026-11-19 -->
 
 # SYNTHESIS-106: Stored work can expand capability under budgets
 
@@ -141,7 +141,7 @@ That every emergent organization is such an investment
 wrongful ([CLAIM-760](../claims.d/CLAIM-760.md)'s).
 
 ## Note of 2026-11-24: from the revision of the manuscript governance-of-becoming, Part I
-<!-- inactive-ok-file: CLAIM-891 ARG-246 CLAIM-1319 — Proposed; cited with their standing -->
+<!-- inactive-ok-file: CLAIM-891 — Proposed; cited with their standing -->
 
 The revision of the manuscript's Article 3 (its gap G3.1) found that no
 account maps the stored-work cost model as it now stands. This account is

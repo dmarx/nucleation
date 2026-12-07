@@ -88,7 +88,7 @@ summary: >-
   from the repository". The wording is A's; adopting it is the owner's
   call.
 ---
-<!-- inactive-ok-file: CLAIM-545 TERM-124 CLAIM-364 — Proposed; the record's nearest entries, cited with their standing -->
+<!-- inactive-ok-file: TERM-124 CLAIM-364 — Proposed; the record's nearest entries, cited with their standing -->
 
 # CLAIM-736: Controlled incapacity marks contained opposition
 

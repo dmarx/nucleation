@@ -41,7 +41,7 @@ summary: >-
   target of its own. [CLAIM-021](CLAIM-021.md) concedes the mechanisms; this is what is
   left to show: that one description across realizers earns its keep.
 ---
-<!-- inactive-ok-file: CLAIM-889 CLAIM-890 — new; LEAD-089's study, finding and reading -->
+<!-- inactive-ok-file: CLAIM-890 — new; LEAD-089's study, finding and reading -->
 
 # CLAIM-487: Will-organization unifies four realizer theories
 

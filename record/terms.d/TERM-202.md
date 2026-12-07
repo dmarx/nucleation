@@ -38,7 +38,7 @@ summary: >-
   adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-1530 TERM-200 DISTINCTION-009 — filed from the same exchange, Proposed, Open or Deferred -->
+<!-- inactive-ok-file: TERM-200 DISTINCTION-009 — filed from the same exchange, Proposed, Open or Deferred -->
 
 # TERM-202: quality assurance (filtering what is made available)
 

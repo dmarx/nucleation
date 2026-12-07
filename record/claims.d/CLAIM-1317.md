@@ -71,7 +71,7 @@ summary: >-
   A's (ChatGPT, in the exchange 'Memes, Contracts, and Systemic
   Normativity'); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-713 CLAIM-728 CLAIM-731 TERM-123 — Proposed or new; this filing's entries and the held entries it maps to, cited with their standing -->
+<!-- inactive-ok-file: CLAIM-728 CLAIM-731 — Proposed or new; this filing's entries and the held entries it maps to, cited with their standing -->
 
 # CLAIM-1317: Who resolves ambiguity matters more than how much
 
@@ -130,7 +130,7 @@ Proposed, in A's voice.
 
 ## Note of 2026-11-24: the neighbours filed from A22 and A24, the closing pass
 
-<!-- inactive-ok-file: CLAIM-1231 CLAIM-1244 CLAIM-1276 — Proposed; filed from the same exchange -->
+<!-- inactive-ok-file: CLAIM-1276 — Proposed; filed from the same exchange -->
 
 A22 §13, held as [CLAIM-1231](CLAIM-1231.md), already gave a party "disproportionate
 influence over how an implicit contract is interpreted"; its dangerous

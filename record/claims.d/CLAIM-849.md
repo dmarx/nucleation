@@ -64,8 +64,6 @@ summary: >-
   (ln T)²/(4a) for λ_j ∝ e^(−aj). Checked numerically. The wording is the
   assistant's (Claude, in this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-825 TERM-141 — filed with this claim from the same exchange, Proposed -->
-<!-- inactive-ok-file: ARG-154 THEORY-2151 — Proposed or Rejected entries filed on 2026-11-21 from the exchange "Rich Get Richer Power Laws" and from the readings of its works, or Deferred works not yet read -->
 
 # CLAIM-849: Fisher spectrum sets predictive information
 

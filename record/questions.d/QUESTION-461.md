@@ -50,15 +50,12 @@ summary: >-
   and the comparisons it proposed are in the body; colonial theatre in
   Saint-Domingue ([CASE-257](../cases.d/CASE-257.md)) is its case.
 ---
-<!-- inactive-ok-file: CLAIM-1548 CLAIM-1727 — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- inactive-ok-file: CLAIM-1727 — Proposed, Rejected or new; entries this filing cites as open -->
 <!-- inactive-ok-file: LIT-2686 — Proposed or Deferred; filed from the exchange "Assess Depp Heard Abuse" or its readings, cited with its standing -->
 <!-- inactive-ok-file: CASE-261 — filed on 2026-11-13 from the remaining items of the exchange "Analyze technological civilization trap", Proposed -->
-<!-- inactive-ok-file: CLAIM-682 — filed from the exchange "Analyze technological civilization trap" (2026-11-13), Proposed -->
-<!-- inactive-ok-file: TERM-083 — Proposed; cited in the note of 2026-11-13 with its standing -->
-<!-- inactive-ok-file: THEORY-1823 — Proposed, filed 2026-11-12 -->
 <!-- inactive-ok-file: THEORY-1820 THEORY-1816 — Proposed, filed 2026-11-12 -->
-<!-- inactive-ok-file: CLAIM-603 CLAIM-614 CLAIM-619 CLAIM-624 — Proposed; the record's nearest claims, cited with their standing -->
-<!-- inactive-ok-file: CASE-257 CLAIM-669 — filed from the same exchange, Proposed -->
+<!-- inactive-ok-file: CLAIM-603 CLAIM-614 CLAIM-624 — Proposed; the record's nearest claims, cited with their standing -->
+<!-- inactive-ok-file: CASE-257 — filed from the same exchange, Proposed -->
 <!-- inactive-ok-file: LIT-2528 LIT-2516 LIT-2536 LIT-2522 — Deferred; filed from the same exchange, unread -->
 <!-- inactive-ok-file: THEORY-1853 — filed from the readings of 2026-11-13, Proposed; Marcuse, read in full -->
 
@@ -255,7 +252,6 @@ identification with caring keeps its exploitation "unacknowledged by them or by 
 manner" (p. 13). Relation: **bears_on**.
 
 ## Note of 2026-11-17: a mechanism for the second branch, and a sharper question, from "Assess Depp Heard Abuse"
-<!-- inactive-ok-file: CLAIM-713 — Proposed or Open; filed from the first share of the same exchange (PR 510) and reconciled with this filing on 2026-11-18 -->
 
 The exchange "Assess Depp Heard Abuse" (2026-11-15) offers a mechanism for
 this question's second branch, where an organization's dependence on

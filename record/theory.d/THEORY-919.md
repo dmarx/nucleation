@@ -46,7 +46,6 @@ summary: >-
 corroborates:
 - CLAIM-445
 ---
-<!-- inactive-ok-file: CLAIM-445 THEORY-885 — Proposed; the claim and account this bears on, named, nothing here rests on them -->
 
 # THEORY-919: Blockade-shielded French regions industrialized
 

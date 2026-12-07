@@ -44,7 +44,6 @@ summary: >-
   of the exchange "Propose Executive Summaries"); adopting it is the
   owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1456 — Proposed; an entry the exchange's drafts told as accepted, cited as evidence the test is needed -->
 
 # LEAD-337: Test executive summaries as transports, scoring readers of a summary, its synthesis and a transcript-derived summary on standing and propagation
 

@@ -74,7 +74,6 @@ summary: >-
   A69 of the exchange "Branch · Branch · Propose Executive Summaries");
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-705 CLAIM-704 CLAIM-732 CASE-316 — Proposed; the overload and scheduling results it rests on, the six-stage claim it gives an instance to, and the speed run beside it -->
 
 # CLAIM-1624: Raising recognition can lower timely correction at fixed review capacity, depending on the order of review
 

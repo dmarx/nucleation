@@ -52,7 +52,6 @@ summary: >-
   the metric is singular, which ties sloppiness to singularity at the
   boundary and leaves the interior regular.
 ---
-<!-- inactive-ok-file: TERM-135 TERM-140 — Proposed or Rejected entries filed on 2026-11-21 from the exchange "Rich Get Richer Power Laws" and from the readings of its works, or Deferred works not yet read -->
 
 # THEORY-2155: Hyperribbon widths track Jacobian singular values
 

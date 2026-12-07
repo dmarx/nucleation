@@ -36,7 +36,7 @@ summary: >-
   points, and the assistant's suggested construction in [CLAIM-1777](../claims.d/CLAIM-1777.md).
   The wording is A's; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CASE-383 CLAIM-756 CLAIM-982 CLAIM-1777 TERM-167 THEORY-2313 — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- inactive-ok-file: CLAIM-1777 TERM-167 THEORY-2313 — Proposed, Rejected or new; entries this filing cites as open -->
 
 # LEAD-352: Formalize control over the development of channel-specific susceptibility, and construct a system whose capacity to act grows while its capacity to govern its own architecture contracts
 

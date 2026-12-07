@@ -150,12 +150,10 @@ summary: >-
 ---
 <!-- inactive-ok-file: CLAIM-1685 — filed from the exchange "Philosophical Discourse on Care Transfer" (2026-12-02), Proposed; cited in its note -->
 <!-- unresolved-ok-file: CLAIM-tmpa2l21 — the continuation filing's entries, folded into this record's at the reconciliation of 2026-11-18 and never merged; named for provenance -->
-<!-- inactive-ok-file: THEORY-1914 — Proposed or Deferred; filed from the exchange "Assess Depp Heard Abuse" or its readings, cited with its standing -->
 <!-- inactive-ok-file: THEORY-1919 — Proposed or Deferred; filed from the exchange "Assess Depp Heard Abuse" or its readings, cited with its standing -->
 <!-- inactive-ok-file: LIT-2246 — Deferred; Young, unread -->
-<!-- inactive-ok-file: CLAIM-709 — filed with this claim, Proposed -->
 <!-- inactive-ok-file: TERM-127 — filed from the continuation of the same exchange on 2026-11-17, Proposed -->
-<!-- inactive-ok-file: CLAIM-624 CLAIM-445 THEORY-147 — Proposed; the neighbours, cited with their standing -->
+<!-- inactive-ok-file: CLAIM-624 THEORY-147 — Proposed; the neighbours, cited with their standing -->
 
 # CLAIM-708: Who structures a wrong answers for it too
 
@@ -430,7 +428,7 @@ Strawson 1962, read ([NOTE-2058](../notes.d/NOTE-2058.md), [THEORY-1973](../theo
 No status changes.
 
 ## Note of 2026-11-17: Keller and Eggert read: the wrong to the person placed in a predicament, without the induced wrongdoing
-<!-- inactive-ok-file: THEORY-1917 THEORY-1982 LIT-2698 — new or Unavailable; the readings filed on 2026-11-18 and a registered source not reached -->
+<!-- inactive-ok-file: THEORY-1982 LIT-2698 — new or Unavailable; the readings filed on 2026-11-18 and a registered source not reached -->
 
 Keller 2016, read ([NOTE-2005](../notes.d/NOTE-2005.md), [THEORY-1917](../theory.d/THEORY-1917.md), corroborates). The claim's relational part, that structuring another's circumstances wrongs "that person", is Keller's for moral blackmail: "I mistreat you by placing you in a difficult moral predicament" (p. 20), and the victim's complaint is coherent: "it is morally wrong that I have this moral obligation" (p. 26). But his victim is pressed to do what is right (mind the dog, keep teaching), not to commit a wrong. So he supports the wrong to the person placed in the predicament, not the claim's case of pressure "to commit a wrong".
 

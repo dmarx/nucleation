@@ -39,7 +39,7 @@ summary: >-
   lead for [CLAIM-699](../claims.d/CLAIM-699.md) (pull request 542), which compares RL with best-of-N
   at matched compute.
 ---
-<!-- inactive-ok-file: CASE-298 CLAIM-695 CLAIM-765 — Proposed or newly filed; cited in this filing -->
+<!-- inactive-ok-file: CASE-298 CLAIM-765 — Proposed or newly filed; cited in this filing -->
 
 # LEAD-013: Run the identity-acquisition study: when does a capability reachable by sampling become reliable in training, and does reliability coincide with the learned identity becoming localized
 

@@ -37,7 +37,7 @@ summary: >-
   is the assistant's (Claude, in this session); adopting it is the
   owner's call.
 ---
-<!-- inactive-ok-file: LIT-3620 CLAIM-1639 — Deferred or Proposed; the unread source and the entries the expected account is read against -->
+<!-- inactive-ok-file: LIT-3620 — Deferred or Proposed; the unread source and the entries the expected account is read against -->
 
 # THEORY-2543: Alternating vocabulary expansion with model training makes language-model pretraining more efficient and puts long tokens on predictable text
 

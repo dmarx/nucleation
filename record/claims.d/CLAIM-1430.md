@@ -51,7 +51,7 @@ summary: >-
   claim about evidence. The condition in the note below is the
   assistant's. The wording is A's (ChatGPT, in the exchange "Alignment consequences brainstorm"); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-658 CLAIM-954 CLAIM-653 CASE-428 CASE-429 — Proposed or new; the claims it rests on and is set beside, the cases that illustrate it and the lead that would test it -->
+<!-- inactive-ok-file: CLAIM-954 CLAIM-653 CASE-429 — Proposed or new; the claims it rests on and is set beside, the cases that illustrate it and the lead that would test it -->
 
 # CLAIM-1430: Revealed demand fails as alignment evidence once shaped
 

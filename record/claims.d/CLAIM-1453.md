@@ -67,9 +67,8 @@ summary: >-
   The gaps in the note below, and the correction to the formal criterion
   in the note of 2026-11-26 on [TERM-167](../terms.d/TERM-167.md), are the assistant's. The wording is A's (ChatGPT, in the exchange "Alignment consequences brainstorm"); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1252 CLAIM-1334 CLAIM-1287 CLAIM-1251 CLAIM-656 CLAIM-1326 CLAIM-667 SYNTHESIS-121 SYNTHESIS-102 SYNTHESIS-103 SYNTHESIS-111 SYNTHESIS-124 SYNTHESIS-093 TERM-162 TERM-167 CLAIM-1429 CLAIM-1241 TERM-181 — Proposed, open or new; the claims it rests on, the accounts it cites, the terms its formal criterion uses, and the entries filed with it -->
-<!-- inactive-ok-file: CLAIM-1104 CLAIM-730 — Proposed; cited in the note of 2026-12-02 -->
-<!-- inactive-ok-file: CLAIM-1235 CLAIM-1390 — Proposed; cited in the note of 2026-12-02 on A81 and A83 -->
+<!-- inactive-ok-file: CLAIM-1287 CLAIM-656 SYNTHESIS-102 SYNTHESIS-103 SYNTHESIS-111 SYNTHESIS-124 SYNTHESIS-093 TERM-162 TERM-167 TERM-181 — Proposed, open or new; the claims it rests on, the accounts it cites, the terms its formal criterion uses, and the entries filed with it -->
+<!-- inactive-ok-file: CLAIM-730 — Proposed; cited in the note of 2026-12-02 -->
 
 # CLAIM-1453: A platform for institutional alignment must govern development
 

@@ -28,7 +28,6 @@ summary: >-
   so no claim is filed. The wording is the assistant's (Claude, in this
   session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-720 CLAIM-1220 THEORY-1957 — Proposed; the neighbours that bear on the order without fixing it -->
 
 # QUESTION-566: What orders an organization's constitutional layers: which layer may amend which, which prevails in conflict, and must the two orders coincide?
 

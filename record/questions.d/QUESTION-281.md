@@ -33,8 +33,8 @@ summary: >-
 ---
 <!-- inactive-ok-file: THEORY-2300 THEORY-2279 THEORY-2301 THEORY-2298 — Proposed; readings of LEAD-094's batch, 2026-11-22 -->
 <!-- inactive-ok-file: CASE-311 CLAIM-869 CLAIM-871 CLAIM-870 — new; LEAD-069's study and claims of 2026-11-22 -->
-<!-- inactive-ok-file: CLAIM-770 CLAIM-781 — Proposed; filed in the contribution of 2026-11-20 on hierarchy and hyperbolicity -->
-<!-- inactive-ok-file: THEORY-2038 THEORY-2041 — Proposed; cited in this filing of 2026-11-19 -->
+<!-- inactive-ok-file: CLAIM-781 — Proposed; filed in the contribution of 2026-11-20 on hierarchy and hyperbolicity -->
+<!-- inactive-ok-file: THEORY-2038 — Proposed; cited in this filing of 2026-11-19 -->
 <!-- inactive-ok-file: CLAIM-616 — filed from the same exchange, Proposed -->
 <!-- inactive-ok-file: THEORY-1353 — Proposed or Open; cited from the reading of Dong (2026) as open -->
 <!-- inactive-ok-file: THEORY-1095 — Proposed; the stabilization reading, cited as open -->
@@ -42,7 +42,7 @@ summary: >-
 <!-- inactive-ok-file: CLAIM-157 — Proposed or Open; neighbours cited as open -->
 <!-- inactive-ok-file: CASE-258 — Proposed; the assistant's rerun of Sun et al.'s fairy circles, cited in the note of 2026-11-14 -->
 <!-- inactive-ok-file: THEORY-1834 — Proposed; the reading of Zelnik et al. (2015), cited in the note of 2026-11-14 as bearing, not answering -->
-<!-- inactive-ok-file: CASE-260 CASE-259 CLAIM-672 ARG-101 — Proposed; the Game of Life constructions, the claim drawn from them and its argument, cited in the notes of 2026-11-14 and 2026-11-15 -->
+<!-- inactive-ok-file: ARG-101 — Proposed; the Game of Life constructions, the claim drawn from them and its argument, cited in the notes of 2026-11-14 and 2026-11-15 -->
 
 # QUESTION-281: By which dynamical transitions do the distinctions individuation needs come into being and pass away (instability that amplifies small differences, nucleation across a finite barrier from a locally stable state, bifurcation of the set of attractors, noise- or rate-induced tipping), and are a form's creation, its stabilization and its coming to have a constitutive role three separate achievements?
 
@@ -388,7 +388,7 @@ Four readings bear on the question (each THEORY bears on it):
   kind of transition is not named.
 
 ## Note of 2026-11-25: equivalence classes and character, from the manuscript governance-of-becoming, Article 1
-<!-- inactive-ok-file: CLAIM-762 SYNTHESIS-068 — not in force; cited in the note of 2026-11-25 with their standing -->
+<!-- inactive-ok-file: SYNTHESIS-068 — not in force; cited in the note of 2026-11-25 with their standing -->
 
 The manuscript's Article 1 (G1.4) finds that this question's first clause
 has no answer for a form the record individuates by equivalence, and that

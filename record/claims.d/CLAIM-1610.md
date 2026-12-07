@@ -56,7 +56,7 @@ summary: >-
   Executive Summaries"); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-1371 CLAIM-792 CLAIM-1334 CLAIM-1390 CLAIM-1287 CLAIM-1241 — Proposed; the claim it complements, the evidence A cites, and the neighbours that bound it -->
+<!-- inactive-ok-file: CLAIM-1287 — Proposed; the claim it complements, the evidence A cites, and the neighbours that bound it -->
 
 # CLAIM-1610: An agent can execute and question a constitution without authority to amend it
 

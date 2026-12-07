@@ -44,7 +44,7 @@ distinction is cited; one that conflicts is filed as an objection.
 
 ## Note of 2026-11-22: read, by a delegated worker
 
-<!-- inactive-ok-block: THEORY-2234 THEORY-2235 — Proposed; filed for this lead, and the claims it advances -->
+<!-- inactive-ok-block: THEORY-2235 — Proposed; filed for this lead, and the claims it advances -->
 Two works were registered and read from lawful copies: Millikan's own
 statement, "Biosemantics" (Oxford Handbook of Philosophy of Mind, 2009),
 from her pre-print on her faculty page ([LIT-3103](../literature.d/LIT-3103.md), [NOTE-2324](../notes.d/NOTE-2324.md),

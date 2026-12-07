@@ -53,7 +53,6 @@ summary: >-
   session); adopting it is the owner's call.
 ---
 <!-- inactive-ok-file: CLAIM-854 THEORY-2174 CLAIM-855 ARG-173 ARG-162 — Proposed or new; the owner's claim this rivals, its grounds, the other alternative and the test -->
-<!-- inactive-ok-file: THEORY-2186 — Proposed, Deferred or new; the readings of 2026-11-22 (Wang, Wu and Fan; Yang, Steinhardt and Hu; Ansuini and colleagues; Cai and colleagues; Martínez-Sánchez and colleagues), their arguments, and the entries they bear on -->
 
 # CLAIM-856: Spectral floor may be estimator noise
 

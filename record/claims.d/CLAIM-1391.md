@@ -53,7 +53,7 @@ summary: >-
   withdrawal) to the conversation as the seed. The mapping is the
   assistant's (Claude, in this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1218 CLAIM-1339 CLAIM-1272 THEORY-258 — Proposed or Open; cited with their standing -->
+<!-- inactive-ok-file: CLAIM-1339 — Proposed or Open; cited with their standing -->
 
 # CLAIM-1391: A conversation can nucleate a delusion that outlasts it
 

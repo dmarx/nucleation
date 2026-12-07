@@ -71,7 +71,6 @@ summary: >-
   adopting it is the owner's call.
 ---
 <!-- inactive-ok-file: CLAIM-978 CLAIM-979 — new; the two alternative readings filed from this case for LEAD-168 -->
-<!-- inactive-ok-file: CASE-316 CLAIM-879 — Proposed; LEAD-068's queueing study, cited for the timing margin -->
 
 # CASE-380: Executive, reviewer and enforcer arrangements
 

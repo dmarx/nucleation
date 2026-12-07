@@ -40,9 +40,7 @@ summary: >-
   the assistant's (Claude, in this session); adopting it is the owner's
   call.
 ---
-<!-- inactive-ok-file: CLAIM-825 CLAIM-836 — filed with this lead from the same exchange, Open or Proposed -->
-<!-- inactive-ok-file: THEORY-777 — Proposed reading, the scheme this lead reuses -->
-<!-- inactive-ok-file: TERM-141 — filed with this lead from the same exchange, Proposed -->
+<!-- inactive-ok-file: CLAIM-836 — filed with this lead from the same exchange, Open or Proposed -->
 <!-- inactive-ok-file: THEORY-2200 — Proposed; the reading of Crutchfield and Feldman, 2026-11-22 -->
 
 # LEAD-208: Compute the effective dimensions of the two-dimensional Ising model at and away from its critical point on one set of finite lattices, the stiff Fisher count at several sample sizes, the growth of predictive information, the relevant directions and the cluster dimension, to see which agree

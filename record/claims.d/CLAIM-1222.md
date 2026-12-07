@@ -54,7 +54,6 @@ summary: >-
   is A's (ChatGPT, in the exchange 'Memes, Contracts, and Systemic
   Normativity'); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-723 CLAIM-996 CLAIM-1016 TERM-174 — Proposed; cited as filed or held beside this entry, whatever its standing -->
 
 # CLAIM-1222: Four separate achievements of inquiry
 

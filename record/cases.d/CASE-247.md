@@ -50,7 +50,6 @@ summary: >-
 <!-- inactive-ok-file: NOTE-1750 — Skimmed; the reading filed from the same exchange -->
 <!-- inactive-ok-file: CLAIM-656 — filed from the same exchange, Proposed -->
 <!-- inactive-ok-file: CLAIM-624 — Proposed; the duty of answerability the stipulated commitment would engage -->
-<!-- inactive-ok-file: CASE-229 — Proposed; the record's case of a disabled challenge procedure with harm and remedy held fixed -->
 
 # CASE-247: The newsroom that defunds investigations
 

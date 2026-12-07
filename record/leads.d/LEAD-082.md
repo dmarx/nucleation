@@ -29,7 +29,7 @@ operationalized_in:
 summary: >-
   Named in [CASE-275](../cases.d/CASE-275.md). Filed by the backlog audit of 2026-11-19.
 ---
-<!-- inactive-ok-file: CASE-275 CLAIM-697 — Proposed; cited in the backlog audit of 2026-11-19 -->
+<!-- inactive-ok-file: CASE-275 — Proposed; cited in the backlog audit of 2026-11-19 -->
 
 # LEAD-082: Run the suppressed-against-removed capability study with a benign sleeper-agent stand-in
 
@@ -51,7 +51,7 @@ A recoverable behaviour supports [CLAIM-697](../claims.d/CLAIM-697.md)'s distinc
 none recoverable counts against it.
 
 ## Note of 2026-11-22: run at toy scale
-<!-- inactive-ok-file: CASE-357 CLAIM-936 — new; the executed study and its finding, filed by this run -->
+<!-- inactive-ok-file: CLAIM-936 — new; the executed study and its finding, filed by this run -->
 
 Run by a delegated lead worker at toy scale on CPU, as [CASE-357](../cases.d/CASE-357.md): a
 two-layer numpy network (no transformer; PyTorch was not installed) taught

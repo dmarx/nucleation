@@ -59,7 +59,6 @@ summary: >-
   The assistant's (Claude, in this session); adopting it is the owner's
   call.
 ---
-<!-- inactive-ok-file: CLAIM-788 TERM-133 — Proposed or Open; the claims and term this joins -->
 
 # CLAIM-787: First Contact's failure is a choice of level
 

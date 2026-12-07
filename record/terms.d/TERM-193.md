@@ -47,7 +47,7 @@ summary: >-
 ---
 
 <!-- inactive-ok-file: CLAIM-661 — Proposed; the held claim on origin and self-governance -->
-<!-- inactive-ok-file: CLAIM-1465 CLAIM-1473 — filed from the same exchange, Proposed -->
+<!-- inactive-ok-file: CLAIM-1473 — filed from the same exchange, Proposed -->
 
 # TERM-193: affective capture
 

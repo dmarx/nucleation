@@ -42,7 +42,7 @@ summary: >-
   "an extension of Nucleation's thesis". Which reading to keep is the
   owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1611 CASE-439 ARG-278 — Proposed; the owner's memory thesis this restates, its construction and its route -->
+<!-- inactive-ok-file: ARG-278 — Proposed; the owner's memory thesis this restates, its construction and its route -->
 
 # CLAIM-1846: No tokenizer is right for every workload: the owner's reading, the memory-schema thesis restated
 

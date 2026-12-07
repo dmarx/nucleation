@@ -46,7 +46,6 @@ summary: >-
   wording is A's (ChatGPT, at A48 of the exchange "Contemporary
   Advertising Ecosystem"); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: THEORY-1957 CLAIM-1334 — Proposed; the reading and claim this division sits beside -->
 
 # CLAIM-1876: Delegation can pass four separable things: access to a judgment, authority to act on it, a part in collective decisions, and authority to revise the organization
 

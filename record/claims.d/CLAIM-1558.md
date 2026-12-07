@@ -67,7 +67,6 @@ summary: >-
   A's (ChatGPT, in the exchange "Hyper Palatable Foods Explained");
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-713 CLAIM-1561 — Proposed; the held claim it rests on, and entries filed from the same exchange -->
 
 # CLAIM-1558: Displaced corrective burdens can deplete the capacity by which a whole corrects itself
 

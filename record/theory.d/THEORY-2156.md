@@ -49,7 +49,6 @@ summary: >-
   (an observation in one model) are separate, and neither is a theorem;
   the fuller treatment is [LIT-3009](../literature.d/LIT-3009.md) ([THEORY-2155](THEORY-2155.md)).
 ---
-<!-- inactive-ok-file: THEORY-2155 — Proposed or Rejected entries filed on 2026-11-21 from the exchange "Rich Get Richer Power Laws" and from the readings of its works, or Deferred works not yet read -->
 
 # THEORY-2156: Fits fail at the model manifold's boundaries
 

@@ -42,8 +42,7 @@ summary: >-
   The wording is A's; adopting it is the owner's call.
 ---
 <!-- inactive-ok-file: THEORY-1765 — Proposed or Deferred; filed from the exchange "Assess Depp Heard Abuse" or its readings, cited with its standing -->
-<!-- inactive-ok-file: THEORY-1931 — Proposed or Deferred; filed from the exchange "Assess Depp Heard Abuse" or its readings, cited with its standing -->
-<!-- inactive-ok-file: CLAIM-710 CLAIM-705 — filed from the same exchange, Proposed -->
+<!-- inactive-ok-file: CLAIM-710 — filed from the same exchange, Proposed -->
 
 # QUESTION-471: How can a record of inquiry that automates the incorporation of new material keep the speed of incorporation from outrunning its capacity to evaluate what it incorporates, and which of its checks are points at which an incorporation can still be stopped rather than reviewed after it has taken effect?
 

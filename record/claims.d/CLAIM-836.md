@@ -50,7 +50,6 @@ summary: >-
   d. The wording is the assistant's (Claude, in this session); adopting
   it is the owner's call.
 ---
-<!-- inactive-ok-file: THEORY-777 — Proposed reading, the decimated spectrum this complements -->
 
 # CLAIM-836: Critical Fisher sensitivity lies along the field
 

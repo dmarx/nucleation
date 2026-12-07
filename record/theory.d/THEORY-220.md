@@ -246,7 +246,7 @@ names it among its candidate readings, and the relation is now written.
 
 ## Note of 2026-11-22: the etiological side, read
 
-<!-- inactive-ok-block: THEORY-2234 THEORY-2235 CLAIM-920 CLAIM-648 — Proposed; readings and objection filed for LEAD-018, and the claim the objection is to -->
+<!-- inactive-ok-block: THEORY-2235 CLAIM-920 CLAIM-648 — Proposed; readings and objection filed for LEAD-018, and the claim the objection is to -->
 This account's case against etiology, the lion's duplicate with no
 functions, is the Swampman objection that the SEP survey of
 teleosemantics reports ([THEORY-2235](THEORY-2235.md), §4.2). The survey also reports

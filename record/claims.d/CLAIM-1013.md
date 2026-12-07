@@ -60,7 +60,7 @@ summary: >-
   assistant's (Claude, in this session); adopting it is the owner's call.
 ---
 <!-- inactive-ok-file: CLAIM-1831 — Proposed, Rejected or new; entries this filing cites as open -->
-<!-- inactive-ok-file: CLAIM-1043 CLAIM-1089 CLAIM-754 CLAIM-1011 THEORY-2077 THEORY-2305 — Proposed; the claims filed by the lead run of 2026-11-23, the claim the verdict bears on, and the readings it is set against -->
+<!-- inactive-ok-file: CLAIM-1043 CLAIM-1089 CLAIM-1011 THEORY-2077 THEORY-2305 — Proposed; the claims filed by the lead run of 2026-11-23, the claim the verdict bears on, and the readings it is set against -->
 
 # CLAIM-1013: Current function does not fix learnability
 

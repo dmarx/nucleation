@@ -72,7 +72,6 @@ works:
 - governance-of-becoming
 - organizational-origins-of-misalignment
 ---
-<!-- inactive-ok-file: CASE-236 — Proposed; the construction this claim rests on, filed with it -->
 
 # CLAIM-646: Peak thresholds do not fix cumulative costs
 

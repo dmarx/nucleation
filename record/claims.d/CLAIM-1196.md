@@ -56,8 +56,8 @@ summary: >-
   [CLAIM-1174](CLAIM-1174.md); the two would be argued differently, and the owner
   chooses. The owner's.
 ---
-<!-- inactive-ok-file: CLAIM-1174 CLAIM-1044 CLAIM-1175 — new; the alternative reading, the term and A's conjectures, filed in the same batch of 2026-11-22 -->
-<!-- inactive-ok-file: TERM-138 TERM-116 SYNTHESIS-109 CLAIM-355 CLAIM-417 — Proposed; class separation, the observational profile, the budgeted-individuation account, binding without a single owner and the self as perspectives, cited 2026-11-22 -->
+<!-- inactive-ok-file: CLAIM-1174 CLAIM-1044 — new; the alternative reading, the term and A's conjectures, filed in the same batch of 2026-11-22 -->
+<!-- inactive-ok-file: SYNTHESIS-109 CLAIM-417 — Proposed; class separation, the observational profile, the budgeted-individuation account, binding without a single owner and the self as perspectives, cited 2026-11-22 -->
 
 # CLAIM-1196: A self as a sloppy mess of perspectives
 

@@ -29,7 +29,6 @@ summary: >-
   Code; default discrimination. It marks the limit of [CLAIM-682](../claims.d/CLAIM-682.md)'s
   threshold.
 ---
-<!-- inactive-ok-file: CLAIM-682 — filed from the exchange "Analyze technological civilization trap" or its readings of 2026-11-13, Proposed -->
 <!-- inactive-ok-file: NOTE-1940 — filed from the exchange "Analyze technological civilization trap" or its readings of 2026-11-13, Skimmed -->
 
 # THEORY-1851: New tech deepens racial hierarchies

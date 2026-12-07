@@ -30,7 +30,6 @@ summary: >-
   count, which does not tell trained from random networks apart. [TERM-136](../terms.d/TERM-136.md)
   takes its intrinsic sense from this reading.
 ---
-<!-- inactive-ok-file: TERM-136 — Proposed; the term that draws on this reading -->
 
 # THEORY-2189: CNN representations have low intrinsic dimension
 

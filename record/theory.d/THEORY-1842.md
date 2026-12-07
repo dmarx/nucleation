@@ -37,7 +37,6 @@ summary: >-
   instrumentarian power; no exit. A stand-in for [LIT-2598](../literature.d/LIT-2598.md); a worked
   case corroborating [CLAIM-682](../claims.d/CLAIM-682.md).
 ---
-<!-- inactive-ok-file: CLAIM-682 — filed from the exchange "Analyze technological civilization trap" or its readings of 2026-11-13, Proposed -->
 <!-- inactive-ok-file: LIT-2598 — filed from the exchange "Analyze technological civilization trap" or its readings of 2026-11-13, Unavailable -->
 <!-- inactive-ok-file: NOTE-1928 — filed from the exchange "Analyze technological civilization trap" or its readings of 2026-11-13, Skimmed -->
 

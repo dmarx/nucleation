@@ -51,7 +51,6 @@ summary: >-
   with two further readings of the model. The wording is the assistant's
   (Claude, in this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1284 CLAIM-1245 CASE-422 ARG-256 — Proposed or new; the model claim corrected, the owner's claim and case, and the argument on what the case supports -->
 
 # CLAIM-1318: Justification and support of a norm come apart
 

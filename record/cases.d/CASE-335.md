@@ -59,8 +59,7 @@ summary: >-
   is not independent. The wording is the assistant's (Claude, in this
   session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-750 CASE-293 THEORY-2000 CASE-292 CLAIM-719 — Proposed; the claim the pilot tests, the study it pilots, the reading whose format it uses, and the NTSB case -->
-<!-- inactive-ok-file: CLAIM-905 — new; filed with this case -->
+<!-- inactive-ok-file: CLAIM-750 CASE-293 THEORY-2000 — Proposed; the claim the pilot tests, the study it pilots, the reading whose format it uses, and the NTSB case -->
 
 # CASE-335: Postmortems and Chemical Safety Board reports
 

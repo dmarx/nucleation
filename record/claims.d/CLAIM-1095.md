@@ -72,7 +72,7 @@ summary: >-
   owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-615 CLAIM-1156 — Proposed; entries filed from this exchange or neighbours cited, not leaned on as in force -->
+<!-- inactive-ok-file: CLAIM-615 — Proposed; entries filed from this exchange or neighbours cited, not leaned on as in force -->
 
 # CLAIM-1095: Observe the post-state only through responses
 

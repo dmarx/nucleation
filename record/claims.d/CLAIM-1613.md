@@ -68,7 +68,7 @@ summary: >-
   A77 of the exchange "Branch · Branch · Propose Executive Summaries");
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CASE-423 CASE-264 CLAIM-682 CLAIM-747 CLAIM-670 — Proposed; the case of retention under switching costs, the case checked first, and the held claims on exit and dependence -->
+<!-- inactive-ok-file: CLAIM-747 CLAIM-670 — Proposed; the case of retention under switching costs, the case checked first, and the held claims on exit and dependence -->
 
 # CLAIM-1613: An alternative that cannot be reached within budget is no exit
 

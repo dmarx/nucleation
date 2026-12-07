@@ -58,8 +58,8 @@ summary: >-
 <!-- inactive-ok-file: TERM-181 CLAIM-1443 CLAIM-1704 — Proposed; cited in the note of 2026-12-06 -->
 <!-- inactive-ok-file: CLAIM-1808 CLAIM-1810 LIT-3524 — Proposed, Rejected or new; entries this filing cites as open -->
 
-<!-- inactive-ok-file: CLAIM-1257 CLAIM-656 CLAIM-1287 CLAIM-1268 — Proposed; the owner's and A's held neighbours -->
-<!-- inactive-ok-file: CLAIM-1400 CLAIM-1359 CLAIM-1357 ARG-264 LIT-3277 LIT-3268 — filed with this claim from the same exchange, Proposed or Deferred -->
+<!-- inactive-ok-file: CLAIM-656 CLAIM-1287 — Proposed; the owner's and A's held neighbours -->
+<!-- inactive-ok-file: CLAIM-1359 ARG-264 LIT-3277 LIT-3268 — filed with this claim from the same exchange, Proposed or Deferred -->
 
 # CLAIM-1398: Paperclip maximizing is already here, in which objectives may steer behaviour
 
@@ -135,7 +135,6 @@ attention-economy loop.
 
 ## Note of 2026-12-02: the exchange "Propose Executive Summaries", U12 and A25, with A27, A30 and A32
 
-<!-- inactive-ok-block: CLAIM-1390 — Proposed; the claims and term A25 builds this claim out with -->
 
 **The owner's linking move.** At U12 of the exchange "Propose Executive
 Summaries" (ChatGPT, 2026-11-30), the owner quoted A23 §8's sentence, "The

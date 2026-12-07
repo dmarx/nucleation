@@ -133,7 +133,6 @@ helps only as a better initialization. Analogies to this question's
 assembly setting.
 
 ## Note of 2026-11-22: the two effects switched on separately in a model
-<!-- inactive-ok-file: CASE-308 — new; the executed study of LEAD-095, filed 2026-11-22 -->
 
 [LEAD-095](../leads.d/LEAD-095.md)'s chain ([CASE-308](../cases.d/CASE-308.md)) has the nucleus's state effect (the target needs it) and its rate effect (it triples the binding of the other units) as separate switches.
 

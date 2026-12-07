@@ -37,7 +37,7 @@ summary: >-
 uses:
 - TERM-124
 ---
-<!-- inactive-ok-file: CLAIM-720 CLAIM-1712 — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- inactive-ok-file: CLAIM-1712 — Proposed, Rejected or new; entries this filing cites as open -->
 
 # CLAIM-1719: Binding oneself to an arrangement that governs one's future susceptibility reaches further than binding oneself to an activity, and authorizing a transformative relationship does not authorize it to extinguish one's authority to reconsider it
 

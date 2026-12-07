@@ -72,7 +72,7 @@ summary: >-
   Systemic Normativity'); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: ARG-248 CLAIM-621 CLAIM-1218 TERM-098 TERM-172 — Proposed, Deferred or Rejected; entries filed from the exchange 'Memes, Contracts, and Systemic Normativity' and held entries it is read against, cited whatever their standing -->
+<!-- inactive-ok-file: ARG-248 — Proposed, Deferred or Rejected; entries filed from the exchange 'Memes, Contracts, and Systemic Normativity' and held entries it is read against, cited whatever their standing -->
 
 # CLAIM-1275: Seed, organization and perspective persist apart
 

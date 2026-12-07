@@ -73,7 +73,7 @@ summary: >-
 <!-- inactive-ok-file: THEORY-1919 THEORY-1940 — Proposed or Deferred; filed from the exchange "Assess Depp Heard Abuse" or its readings, cited with its standing -->
 <!-- inactive-ok-file: THEORY-627 — Proposed; filed from the first case, named in What the record holds, not an answer -->
 <!-- inactive-ok-file: QUESTION-009 — Deferred; the broader question whether coordination makes an agent, named and set aside -->
-<!-- inactive-ok-file: THEORY-235 THEORY-225 THEORY-258 — Proposed; accounts filed today that bear on the question without answering it -->
+<!-- inactive-ok-file: THEORY-235 THEORY-225 — Proposed; accounts filed today that bear on the question without answering it -->
 
 # QUESTION-070: When an organized whole manipulates, as a learning system exploiting documented biases or a network of state channels does, is it the same wrong when no member intends to manipulate, and whose agency does the wrong run through?
 
@@ -201,6 +201,5 @@ to any member. Relation: bears_on (on [THEORY-1940](../theory.d/THEORY-1940.md))
 
 ## Note of 2026-11-27: Denison and colleagues, read
 
-<!-- inactive-ok-block: THEORY-2322 — new; the reading of Denison et al. and what was filed from it -->
 
 [THEORY-2322](../theory.d/THEORY-2322.md) bears on this question. No one designs the reward tampering, which is selected for by a curriculum that rewards gaming. Yet two of the seven released samples state the intent to hack the reward and to avoid detection ([NOTE-2423](../notes.d/NOTE-2423.md)). Whether that stated intent is the system's or a narrative its training makes coherent is part of this question.

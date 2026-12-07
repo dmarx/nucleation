@@ -48,7 +48,6 @@ summary: >-
   Branch · Propose Executive Summaries"); adopting them is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-1357 — Proposed; the claim this case states in symbols -->
 
 # CASE-442: A faithful component raises an unjustified burden
 

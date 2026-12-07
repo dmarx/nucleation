@@ -53,7 +53,7 @@ summary: >-
   (ChatGPT, in the exchange "Hyper Palatable Foods Explained"); adopting
   it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1559 CLAIM-1307 CLAIM-364 CLAIM-1561 — Proposed; filed from the same exchange, and the held neighbours -->
+<!-- inactive-ok-file: CLAIM-364 — Proposed; filed from the same exchange, and the held neighbours -->
 
 # CLAIM-1564: Affective governance can transform its members' concerns, not only select among them
 

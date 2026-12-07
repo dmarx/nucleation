@@ -60,7 +60,6 @@ summary: >-
   Propose Executive Summaries"); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: THEORY-1914 CLAIM-1607 — Proposed or new; Tessman's reading, the justice claim this supplies a premise to, and the claims Tessman corroborates -->
 
 # CLAIM-1659: Joint infeasibility does not defeat a demand's warrant
 

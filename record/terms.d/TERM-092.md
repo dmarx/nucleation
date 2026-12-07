@@ -70,7 +70,6 @@ summary: >-
   shape as well as size. The term separates askable from expressible and
   from answerable, which [CLAIM-474](../claims.d/CLAIM-474.md)'s last failure turns on.
 ---
-<!-- inactive-ok-file: CASE-253 — filed from the exchange "luria experiment design", Proposed or Deferred; cited in the note of 2026-11-12 -->
 <!-- inactive-ok-file: THEORY-1812 — filed from the exchange "luria experiment design", Proposed or Deferred; cited as filed alongside this entry -->
 
 # TERM-092: inquiry frontier (formulable questions)
@@ -151,12 +150,12 @@ The term is unchanged.
 
 ## Note of 2026-11-23: an answer frontier beside it, from A50 of "Explain First Contact RL"
 
-<!-- inactive-ok-block: CLAIM-1003 CLAIM-1188 — Proposed, filed from A50 of the exchange "Explain First Contact RL" on 2026-11-23 -->
+<!-- inactive-ok-block: CLAIM-1188 — Proposed, filed from A50 of the exchange "Explain First Contact RL" on 2026-11-23 -->
 A50 §2 of the exchange "Explain First Contact RL" (ChatGPT, 2026-11-23) cites this term correctly, as "the resource-bounded set of formulable questions", "distinguishing expressible, askable, investigable, and answerable questions", and sets beside it the queries an organization "can adequately answer at time t", a superlevel set of [TERM-115](TERM-115.md)'s readiness. A50 says the two "are not necessarily nested", and that adaptability is lost either way, the loss of asking being the harder to detect ([CLAIM-1003](../claims.d/CLAIM-1003.md)); its §8 makes maintaining both the task of adaptive governance ([CLAIM-1188](../claims.d/CLAIM-1188.md)). A50's answer set is not this term's answerable set: that is a question having an answer some process could find, A50's is an organization's realizing one. The owner's U30 later asks whether this term should include the answer frontier; that is filed separately. The term is unchanged.
 
 ## Note of 2026-11-23: the answer frontier, from "Explain First Contact RL"
 
-<!-- inactive-ok-block: CLAIM-1009 TERM-159 — Proposed; filed from the exchange -->
+<!-- inactive-ok-block: TERM-159 — Proposed; filed from the exchange -->
 The owner, at U30 of the exchange "Explain First Contact RL" (2026-11-23):
 this term "is actually just the query frontier component of the boundary
 about the inquiry, which includes an answer frontier" ([CLAIM-1009](../claims.d/CLAIM-1009.md)). A58
@@ -178,7 +177,6 @@ the owner, both Proposed:
 - (b) [TERM-160](TERM-160.md): this term kept, a joint inquiry frontier beside it whose
   question side is the investigable set (the assistant's wording).
 
-<!-- inactive-ok-block: CLAIM-754 CLAIM-996 CLAIM-1016 — Proposed; a claim using this term's earlier sense, and claims filed from the exchange -->
 Under (a) the five claims stated in this term would each say which set they
 use; under (b) none changes. [CLAIM-754](../claims.d/CLAIM-754.md) uses the term's version-1 sense,
 "formulate and pursue", which version 2 split (its note of 2026-11-23). Why
@@ -189,7 +187,7 @@ definition is unchanged; the choice is the owner's.
 
 ## Note of 2026-11-25: the joint term beside it
 
-<!-- inactive-ok-block: CLAIM-1009 TERM-159 — the owner's thesis and the deferred alternative -->
+<!-- inactive-ok-block: TERM-159 — the owner's thesis and the deferred alternative -->
 At the owner's ruling of 2026-11-25, "keep TERM-092 and add the joint term
 beside it for now", this term is kept as it stands and [TERM-160](TERM-160.md), the joint
 inquiry frontier, is Active beside it. [TERM-159](TERM-159.md), which would have revised

@@ -40,7 +40,6 @@ summary: >-
   "does not construct it". The wording is the assistant's (Claude, in
   this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CASE-239 — Proposed; cited in prose with their standing, whatever it is -->
 
 # LEAD-268: Let directed tolerances and the conditions of a grant be learned from the history of interaction, extending the forager that learns its own warning signs, and test whether learned tolerances do anything a fixed threshold does not
 

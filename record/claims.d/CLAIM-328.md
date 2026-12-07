@@ -86,7 +86,6 @@ works:
 - from-obstruction-to-reorganization
 - organizational-origins-of-misalignment
 ---
-<!-- inactive-ok-file: CLAIM-617 — filed from the same exchange, Proposed -->
 
 # CLAIM-328: Unbundled continuities allow many successors
 
@@ -159,7 +158,6 @@ A, at A36 of the exchange "Individuation, Possibility, and Disposition" (2026-11
 
 ## Note of 2026-11-23: plural succession at a change of steward, coded
 
-<!-- inactive-ok-block: CASE-411 CLAIM-1158 — new, Proposed; the run and the claim filed from it -->
 [CASE-411](../cases.d/CASE-411.md), which illustrates this claim, coded two contested
 open-source successions in which recognition split: MySQL and MariaDB,
 Redis and Valkey. In each the name and a steward-employed team stayed with

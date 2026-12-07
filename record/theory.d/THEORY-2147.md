@@ -42,7 +42,6 @@ summary: >-
   failure of information) and [CLAIM-787](../claims.d/CLAIM-787.md) (the horizon as a level).
   Proposed until an independent replication.
 ---
-<!-- inactive-ok-file: CLAIM-788 CLAIM-787 — Proposed; the claims that use this reading -->
 
 # THEORY-2147: Command–transition MI scores assistive interfaces
 

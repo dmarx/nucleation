@@ -157,11 +157,9 @@ summary: >-
 ---
 
 <!-- inactive-ok-file: CLAIM-1906 — Proposed or new; cited in the note of 2026-12-06 -->
-<!-- inactive-ok-file: CLAIM-682 CASE-261 — filed from or for the exchange "Analyze technological civilization trap" (2026-11-13), Proposed -->
+<!-- inactive-ok-file: CASE-261 — filed from or for the exchange "Analyze technological civilization trap" (2026-11-13), Proposed -->
 <!-- inactive-ok-file: CASE-249 — Proposed; cited in the note of 2026-11-12 from the exchange of 2026-11-11 -->
 <!-- inactive-ok-file: CLAIM-624 — filed from the same exchange, Proposed -->
-<!-- inactive-ok-file: THEORY-1285 — Proposed; Bencherki's pre-individual account of organizational action, cited for its unsupplied standard -->
-<!-- inactive-ok-file: CLAIM-1451 — Proposed; cited in the note of 2026-12-02 from the exchange "Branch · Branch · Propose Executive Summaries" -->
 
 # CLAIM-523: Discrepancy to action needs three achievements
 
@@ -359,8 +357,6 @@ efficacy: an objection can be heard without being able to change what the organi
 not measurement. Relation: corroborates (the separability of legibility and efficacy, for one domain).
 
 ## Note of 2026-11-17: the claimant's side of legibility, and an institutional reading of reasons-responsiveness, from "Assess Depp Heard Abuse"
-<!-- inactive-ok-file: TERM-128 CLAIM-719 — filed from the exchange "Assess Depp Heard Abuse" on 2026-11-17 -->
-<!-- inactive-ok-file: CLAIM-619 — Proposed -->
 
 A102 §2 of the exchange "Assess Depp Heard Abuse" (https://chatgpt.com/share/6afcb46d-83a8-83e9-9c85-4a0c3604405b, 2026-11-17) separates "Reasons a person has", "Reasons the person can formulate", "Reasons the institution recognizes" and "Reasons that can influence institutional action", and notes that "These sets can differ." The last two are this claim's legibility and volitional efficacy. The second is a stage the claim does not name: before a discrepancy can be legible to the organization, the claimant must be able to formulate it, and an organization that "controls how incidents are classified, which records are retained, which patterns are visible, and what employees can learn about comparable treatment" can block that stage while keeping "a formally respectable grievance procedure". A's warning follows: "An institution may improve its apparent complaint performance by preventing objections from becoming recognizable in the first place." It is the claimant's side of the same chain; the record holds the organization's side here and the reading of a falling complaint count in [CLAIM-619](CLAIM-619.md) and [CLAIM-549](CLAIM-549.md).
 
@@ -412,7 +408,6 @@ pathway's success" restates the claim's last clause. Bearing: a
 restatement with a proposed refinement of the first stage. The claim is
 unchanged. The wording of this note is the assistant's (Claude, in this session), reporting A's (ChatGPT's) text; adopting what it reports is the owner's call.
 
-<!-- inactive-ok-file: CLAIM-714 — Proposed or Deferred; cited in the note of 2026-11-24 from the exchange 'Memes, Contracts, and Systemic Normativity', whatever its standing -->
 
 ## Note of 2026-11-24: the exchange 'Memes, Contracts, and Systemic Normativity', A34 §13 and A36 §12
 
@@ -456,11 +451,10 @@ test in [LEAD-267](../leads.d/LEAD-267.md); the claim is unchanged. The wording 
 the assistant's (Claude, in this session), reporting A's (ChatGPT's) text;
 adopting what it reports is the owner's call.
 
-<!-- inactive-ok-file: CLAIM-1295 CLAIM-996 — Proposed; cited in the note of 2026-11-24 on A40 §3.4 and §7 from the exchange 'Memes, Contracts, and Systemic Normativity', whatever their standing -->
+<!-- inactive-ok-file: CLAIM-1295 — Proposed; cited in the note of 2026-11-24 on A40 §3.4 and §7 from the exchange 'Memes, Contracts, and Systemic Normativity', whatever their standing -->
 
 ## Note of 2026-11-26: the exchange "Alignment consequences brainstorm" (ChatGPT, U1–A2)
 
-<!-- inactive-ok-file: SYNTHESIS-121 — Proposed; the account and the second-order duty A2 restates -->
 
 A2 §2 reads [SYNTHESIS-121](../syntheses.d/SYNTHESIS-121.md), which maps this claim, as "an alternative
 research programme for corrigibility", and separates "first-order

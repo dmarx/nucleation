@@ -65,7 +65,6 @@ summary: >-
   wording is the assistant's (Claude, in this session); adopting it is the
   owner's call.
 ---
-<!-- inactive-ok-file: THEORY-662 — Proposed; the reading candidate 4 is taken from, as QUESTION-121 cites it -->
 
 # CASE-353: Judgement–observation loop with five anchors
 

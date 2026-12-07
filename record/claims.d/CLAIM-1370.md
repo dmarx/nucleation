@@ -54,7 +54,6 @@ summary: >-
   consequential". The wording is A's; adopting it is the owner's call.
 ---
 <!-- inactive-ok-file: CLAIM-1771 TERM-236 THEORY-2455 — Proposed, Rejected or new; entries this filing cites as open -->
-<!-- inactive-ok-file: CASE-237 — Proposed; filed, registered or cited in the filing of 2026-11-26 from the exchange "Alignment consequences brainstorm" -->
 
 # CLAIM-1370: Consequentiality can need jointly acquired capacities
 

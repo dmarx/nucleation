@@ -62,7 +62,7 @@ summary: >-
 bears_on:
 - QUESTION-045
 ---
-<!-- inactive-ok-file: THEORY-050 THEORY-058 — Proposed; relations stated in prose, nothing here rests on them -->
+<!-- inactive-ok-file: THEORY-050 — Proposed; relations stated in prose, nothing here rests on them -->
 
 # THEORY-052: Need frustration is transdiagnostic
 

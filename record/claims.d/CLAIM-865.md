@@ -80,7 +80,6 @@ summary: >-
   they do not. The wording is the assistant's (Claude, in this session);
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CASE-308 — new; the executed study this claim is grounded in, filed with it -->
 
 # CLAIM-865: Withdrawal cost is fragility times worth
 

@@ -35,7 +35,6 @@ summary: >-
   reconstruction of inalienability is filed as [CLAIM-720](../claims.d/CLAIM-720.md). The adopted
   Declaration reads "unalienable".
 ---
-<!-- inactive-ok-file: CLAIM-720 CLAIM-722 CASE-286 — filed from the same exchange, Proposed or new -->
 
 # QUESTION-486: Can rights that no institution creates or can extinguish, the Founders' "unalienable rights", serve as the institution-independent criteria the record's normative judgments of organizations need, and what would such rights have to be to do so?
 

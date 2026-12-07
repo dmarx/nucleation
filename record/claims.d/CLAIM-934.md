@@ -56,7 +56,6 @@ summary: >-
   wording is the assistant's (Claude, in this session); adopting it is the
   owner's call.
 ---
-<!-- inactive-ok-file: CASE-355 — new, filed with this claim -->
 
 # CLAIM-934: Register evaluations by randomized perturbation
 

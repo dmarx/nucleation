@@ -112,9 +112,9 @@ works:
 - from-obstruction-to-reorganization
 - organizational-origins-of-misalignment
 ---
-<!-- inactive-ok-file: ADR-144 CLAIM-1639 CLAIM-1822 TERM-164 — Proposed, Rejected or new; entries this filing cites as open -->
-<!-- inactive-ok-file: THEORY-2006 THEORY-2015 THEORY-2019 THEORY-2025 THEORY-2027 THEORY-2034 THEORY-2053 THEORY-2056 — Proposed; cited in this filing of 2026-11-19 -->
-<!-- inactive-ok-file: CASE-294 CLAIM-695 CLAIM-754 THEORY-1353 — Proposed; cited in this filing of 2026-11-19 -->
+<!-- inactive-ok-file: ADR-144 CLAIM-1822 TERM-164 — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- inactive-ok-file: THEORY-2019 THEORY-2034 — Proposed; cited in this filing of 2026-11-19 -->
+<!-- inactive-ok-file: THEORY-1353 — Proposed; cited in this filing of 2026-11-19 -->
 
 # CLAIM-758: Overconsolidation, a generalization of overfitting
 
@@ -283,7 +283,7 @@ colleagues ([THEORY-2092](../theory.d/THEORY-2092.md)) qualify: longer training 
 raise later cost there. No time course of stabilization in any of them.
 
 ## Note of 2026-11-19: Kuhn, read
-<!-- inactive-ok-file: THEORY-2094 THEORY-2096 — Proposed or newly filed; cited from the readings of 2026-11-19 -->
+<!-- inactive-ok-file: THEORY-2094 — Proposed or newly filed; cited from the readings of 2026-11-19 -->
 
 Kuhn qualifies this claim. Structure ([THEORY-2094](../theory.d/THEORY-2094.md)) describes the
 pattern, training "almost perfectly equipped" for puzzles and resistant to

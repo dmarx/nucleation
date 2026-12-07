@@ -25,7 +25,6 @@ summary: >-
   [TERM-114](../terms.d/TERM-114.md)'s sense is not asked. The wording is the assistant's (Claude,
   in this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1016 CLAIM-1235 — Proposed; cited in prose with their standing, whatever it is -->
 
 # QUESTION-530: Is obtaining a grant of authority itself a costed transition, with a path, a peak and failure modes of its own, so that authorization is at once a cost on the budget an inquiry shares and a condition on which transitions count as reachable, and the two readings are one?
 

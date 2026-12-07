@@ -60,7 +60,7 @@ summary: >-
   assistant's (Claude, in this session); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: THEORY-2096 CLAIM-181 — Proposed; the reading this claim generalizes from, and the counter whose sequence it extends -->
+<!-- inactive-ok-file: CLAIM-181 — Proposed; the reading this claim generalizes from, and the counter whose sequence it extends -->
 
 # CLAIM-794: Refining a category exposes misfits
 

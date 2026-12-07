@@ -25,7 +25,7 @@ summary: >-
   A30's answers are [CLAIM-1319](../claims.d/CLAIM-1319.md) and [CLAIM-1243](../claims.d/CLAIM-1243.md), with
   [CLAIM-1317](../claims.d/CLAIM-1317.md). Filed in the owner's voice.
 ---
-<!-- inactive-ok-file: ARG-246 CLAIM-044 CLAIM-151 CLAIM-201 CLAIM-430 CLAIM-728 CLAIM-891 CLAIM-1243 CLAIM-1317 CLAIM-1319 TERM-116 — Proposed or new; this filing's entries and the held entries it maps to, cited with their standing -->
+<!-- inactive-ok-file: CLAIM-044 CLAIM-151 CLAIM-201 CLAIM-430 CLAIM-728 CLAIM-891 — Proposed or new; this filing's entries and the held entries it maps to, cited with their standing -->
 
 # QUESTION-531: Do contract formation, persistence and modification need terms of their own in the record's cost model of stored work, or are they already there under other names, ambiguous invocation of a relationship among them?
 

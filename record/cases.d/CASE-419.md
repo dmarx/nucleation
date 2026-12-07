@@ -44,7 +44,7 @@ summary: >-
   constraint on it, and the record's questions about First Contact are
   already held ([QUESTION-504](../questions.d/QUESTION-504.md), [QUESTION-404](../questions.d/QUESTION-404.md)).
 ---
-<!-- inactive-ok-file: CLAIM-788 CLAIM-787 CLAIM-1191 — Proposed or Open; the First Contact entries and rate claims this case uses -->
+<!-- inactive-ok-file: CLAIM-1191 — Proposed or Open; the First Contact entries and rate claims this case uses -->
 
 # CASE-419: Smart touch-scroll interface
 

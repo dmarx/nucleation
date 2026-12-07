@@ -36,7 +36,7 @@ summary: 'A gap of the manuscript governance-of-possibility, §7.2 (GB7): [CASE-
   (Claude, in this session); adopting it is the owner''s call.'
 ---
 
-<!-- inactive-ok-file: CLAIM-730 CASE-316 — Proposed; what this would test and the model it extends -->
+<!-- inactive-ok-file: CLAIM-730 — Proposed; what this would test and the model it extends -->
 
 # LEAD-216: Extend the oversight queueing model with an affected party who petitions to revise a precommitted limit and a revision process of its own speed, and measure the harm done to that party before the limit can be revised against the speed of application
 

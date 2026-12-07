@@ -130,7 +130,6 @@ cases illustrate the account; none is set up so that it might have failed.
 - [NOTE-392](../notes.d/NOTE-392.md) corrects the essay's citation of North and Weingast (1989),
   which is JEH 49(4):803–832.
 
-<!-- inactive-ok-file: CLAIM-1319 — Proposed; filed or cited in the note of 2026-11-24 from the exchange 'Memes, Contracts, and Systemic Normativity', cited with their standing -->
 
 ## Note of 2026-11-24: the exchange 'Memes, Contracts, and Systemic Normativity', A32, a limit on novelty
 

@@ -30,7 +30,6 @@ summary: >-
   adequately in these respects". The wording is A's; adopting it is the
   owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1451 — Proposed, Rejected or new; entries this filing cites as open -->
 
 # LEAD-353: Trace the record's configuration changes forward, measuring which perturbations each made consequential, what work it amortized, what it made possible, what it cost and whether it stayed revisable
 

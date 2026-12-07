@@ -53,7 +53,7 @@ bears_on:
 corroborates:
 - CLAIM-707
 ---
-<!-- inactive-ok-file: CASE-292 CLAIM-707 — Proposed or Unfetched; entries the second reading bears on, cited with their standing -->
+<!-- inactive-ok-file: CLAIM-707 — Proposed or Unfetched; entries the second reading bears on, cited with their standing -->
 <!-- unresolved-ok-file: THEORY-tmp4utz4 — removed at the reconciliation of 2026-11-18; named for provenance -->
 
 # THEORY-1932: Uber safety culture contributed to Tempe crash

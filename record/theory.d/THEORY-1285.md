@@ -51,7 +51,7 @@ summary: >-
   affect it is inferred from, and the account needs, but disclaims, a
   standard of whose action it rightly was.
 ---
-<!-- inactive-ok-file: CLAIM-355 THEORY-1280 — Proposed; the record's own claim and the parent paper's theory, set beside this reading -->
+<!-- inactive-ok-file: THEORY-1280 — Proposed; the record's own claim and the parent paper's theory, set beside this reading -->
 
 # THEORY-1285: Whose action it is results from individuation
 

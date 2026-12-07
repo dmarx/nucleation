@@ -50,8 +50,7 @@ summary: >-
   The wording is the assistant's (Claude, in this session); adopting it is
   the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-854 THEORY-2171 CLAIM-856 ARG-174 — Proposed or new; the owner's claim this rivals, its grounds, the other alternative and the test -->
-<!-- inactive-ok-file: THEORY-2186 — Proposed, Deferred or new; the readings of 2026-11-22 (Wang, Wu and Fan; Yang, Steinhardt and Hu; Ansuini and colleagues; Cai and colleagues; Martínez-Sánchez and colleagues), their arguments, and the entries they bear on -->
+<!-- inactive-ok-file: CLAIM-854 CLAIM-856 ARG-174 — Proposed or new; the owner's claim this rivals, its grounds, the other alternative and the test -->
 
 # CLAIM-855: Top directions may mark under-training
 

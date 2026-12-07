@@ -77,7 +77,7 @@ summary: >-
 works:
 - governance-of-possibility
 ---
-<!-- inactive-ok-file: CASE-342 CLAIM-917 CLAIM-915 — new, filed in this pull request for LEAD-053 -->
+<!-- inactive-ok-file: CLAIM-917 CLAIM-915 — new, filed in this pull request for LEAD-053 -->
 <!-- inactive-ok-file: CASE-227 — Proposed; a case the rule is tested on, cited as open -->
 
 # CLAIM-916: What realizes a capacity fixes its constraints

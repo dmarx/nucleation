@@ -31,7 +31,7 @@ summary: >-
   decisions against the same codebook, blind to the first coding, and
   agreement is reported per field against both earlier coders.
 ---
-<!-- inactive-ok-file: CLAIM-792 CLAIM-794 CLAIM-793 CLAIM-790 — Proposed or new; the census and the claims resting on its coding -->
+<!-- inactive-ok-file: CLAIM-793 CLAIM-790 — Proposed or new; the census and the claims resting on its coding -->
 
 # LEAD-206: Have a human second coder recode the decision census's random sample of 30 decisions against its fixed codebook, and report agreement with the first coding field by field, to test whether the census's reliability survives a coder who is not an instance of the same model
 

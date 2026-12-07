@@ -53,7 +53,6 @@ Tomasello's book.
 
 ## Note of 2026-11-24: the exchange 'Memes, Contracts, and Systemic Normativity', A24
 
-<!-- inactive-ok-file: CLAIM-1316 — new; filed from A23 and A24 of the exchange on 2026-11-24 -->
 
 A24 §2 (ChatGPT, 2026-11-24) uses this reading, through [NOTE-2203](../notes.d/NOTE-2203.md), as
 "Killen's critique of Tomasello's collaboration-first account": "independent

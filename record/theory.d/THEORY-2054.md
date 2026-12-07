@@ -37,7 +37,6 @@ summary: >-
   identification, but its own film blocks are mostly not genres, which
   bears on the case's confounds. Read in its NOTE.
 ---
-<!-- inactive-ok-file: CASE-296 — Proposed; cited in this filing of 2026-11-19 -->
 
 # THEORY-2054: Bipartite SBM recovers groups projections hide
 

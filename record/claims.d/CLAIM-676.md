@@ -70,7 +70,7 @@ summary: >-
   is A's; adopting it is the owner's call.
 ---
 <!-- inactive-ok-file: CLAIM-680 — Proposed; cited with its standing -->
-<!-- inactive-ok-file: THEORY-1847 THEORY-1856 THEORY-1861 — filed from the exchange "Analyze technological civilization trap" or its readings of 2026-11-13, Proposed -->
+<!-- inactive-ok-file: THEORY-1856 THEORY-1861 — filed from the exchange "Analyze technological civilization trap" or its readings of 2026-11-13, Proposed -->
 <!-- inactive-ok-file: CLAIM-603 — Proposed; the record's claim on division of labour, cited with its standing -->
 
 # CLAIM-676: Same outcome, different participation

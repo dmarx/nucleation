@@ -50,7 +50,7 @@ summary: >-
   adopting it is the owner's call.
 ---
 <!-- inactive-ok-file: THEORY-2436 — Proposed, Rejected or new; entries this filing cites as open -->
-<!-- inactive-ok-file: CLAIM-1002 CLAIM-1038 CLAIM-762 CLAIM-1350 CLAIM-1370 CLAIM-1414 CLAIM-1416 CLAIM-1423 — Proposed; filed, registered or cited in the filing of 2026-11-26 from the exchange "Alignment consequences brainstorm" -->
+<!-- inactive-ok-file: CLAIM-1414 CLAIM-1416 CLAIM-1423 — Proposed; filed, registered or cited in the filing of 2026-11-26 from the exchange "Alignment consequences brainstorm" -->
 
 # TERM-185: potential consequentiality
 

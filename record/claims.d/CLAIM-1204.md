@@ -58,7 +58,6 @@ summary: >-
   built on that system. The wording is the assistant's (Claude, in this
   session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CASE-389 — new; the executed study this claim is grounded in, filed by the lead run of 2026-11-23 -->
 <!-- inactive-ok-file: CLAIM-969 — Proposed; the committor claim this complements -->
 <!-- inactive-ok-file: CLAIM-1205 — new; the claim on the failed predictor, filed by the lead run of 2026-11-23 -->
 

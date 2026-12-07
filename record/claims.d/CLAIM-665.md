@@ -67,7 +67,6 @@ summary: >-
   widened by the owner's review to the benefits governance might bring
   without a schema change; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-667 CASE-253 — filed from the exchange "luria experiment design", Proposed or Open -->
 
 # CLAIM-665: On routine tasks governance only adds cost
 

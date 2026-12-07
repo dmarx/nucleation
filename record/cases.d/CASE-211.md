@@ -51,7 +51,6 @@ summary: >-
   filer's, from A's time-for-peak example; adopting it is the owner's
   call.
 ---
-<!-- inactive-ok-file: CASE-210 — Proposed; A's proposals of 2026-11-04 and the entries filed beside them, cited as filed -->
 
 # CASE-211: Time for peak capacity
 

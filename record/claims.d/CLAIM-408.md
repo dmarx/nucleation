@@ -62,7 +62,6 @@ summary: >-
   allocation outlasts the constraint's return: in this model it does not.
 ---
 <!-- inactive-ok-file: THEORY-2193 — Proposed; the reading of Yang filed 2026-11-22 -->
-<!-- inactive-ok-file: THEORY-470 — Proposed; the entrenchment claims and the reading named for the mechanisms this claim leaves out, nothing here rests on them -->
 
 # CLAIM-408: Shared constraint stabilizes equal authority
 

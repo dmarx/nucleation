@@ -45,7 +45,7 @@ summary: >-
   remedies are no substitute for the prior opportunity. The wording is the
   reader's; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-723 CLAIM-734 — Proposed or new; the reading and the claims it bears on -->
+<!-- inactive-ok-file: CLAIM-734 — Proposed or new; the reading and the claims it bears on -->
 
 # THEORY-1972: Seizure without prior hearing denies due process
 

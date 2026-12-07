@@ -33,7 +33,7 @@ summary: >-
   parallel to [CLAIM-754](../claims.d/CLAIM-754.md)'s point that no ranking holds without a declared
   context. Proposed until its promote_when is met.
 ---
-<!-- inactive-ok-file: THEORY-2305 CLAIM-754 — Proposed; the companion reading filed by the lead run of 2026-11-23, and the claim it parallels -->
+<!-- inactive-ok-file: THEORY-2305 — Proposed; the companion reading filed by the lead run of 2026-11-23, and the claim it parallels -->
 
 # THEORY-2290: Weight rescaling aids ResNet fine-tuning
 

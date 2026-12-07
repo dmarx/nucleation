@@ -74,7 +74,7 @@ summary: >-
   restatement must be made in advance and run again. The wording is the
   assistant's (Claude, in this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: TERM-149 CLAIM-946 — new; filed with this claim for LEAD-087 -->
+<!-- inactive-ok-file: TERM-149 — new; filed with this claim for LEAD-087 -->
 
 # CLAIM-945: Movement criterion misses shared perspective
 

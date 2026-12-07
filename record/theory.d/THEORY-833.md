@@ -36,7 +36,6 @@ summary: >-
   captured: that verdict also needs the paper's historical argument and
   is [THEORY-859](THEORY-859.md), Proposed.
 ---
-<!-- inactive-ok-file: THEORY-859 — Proposed; the wider account and the claim this measurement bears on, nothing here rests on them -->
 # THEORY-833: Public weighs harms beyond price in mergers
 
 ## Source

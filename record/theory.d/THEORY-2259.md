@@ -39,7 +39,7 @@ summary: >-
   theorem it states has a proof and the inference it describes an
   implementation.
 ---
-<!-- inactive-ok-file: ARG-209 ARG-208 CLAIM-965 CLAIM-949 CLAIM-783 — Proposed or Rejected; the arguments and counter filed from this reading, and the claims it bears on -->
+<!-- inactive-ok-file: ARG-209 ARG-208 CLAIM-965 CLAIM-949 — Proposed or Rejected; the arguments and counter filed from this reading, and the claims it bears on -->
 
 # THEORY-2259: Refinement types keep ML inference decidable
 

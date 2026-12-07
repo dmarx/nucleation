@@ -46,7 +46,7 @@ corroborates:
 ---
 <!-- inactive-ok-file: CLAIM-731 — Proposed or Unfetched; entries the second reading bears on, cited with their standing -->
 <!-- unresolved-ok-file: THEORY-tmpa89iy — removed at the reconciliation of 2026-11-18; named for provenance -->
-<!-- inactive-ok-file: CLAIM-705 CLAIM-710 — Proposed or Deferred; filed from the exchange "Assess Depp Heard Abuse" or its readings, cited with its standing -->
+<!-- inactive-ok-file: CLAIM-710 — Proposed or Deferred; filed from the exchange "Assess Depp Heard Abuse" or its readings, cited with its standing -->
 # THEORY-1947: Automated decisions evade due process
 
 ## Source

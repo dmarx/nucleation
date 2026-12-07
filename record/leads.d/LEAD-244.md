@@ -41,7 +41,7 @@ summary: >-
   The wording is the assistant's (Claude, in this session); adopting it
   is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-426 CLAIM-1339 THEORY-2070 — Proposed or new; the theses the case would test, the nearest reading, and the Reddit study it could share data with -->
+<!-- inactive-ok-file: CLAIM-426 CLAIM-1339 — Proposed or new; the theses the case would test, the nearest reading, and the Reddit study it could share data with -->
 
 # LEAD-244: Find a field case of hyperstition with a withdrawal: a representation whose circulation is withdrawn, or stops, after what it describes has formed, with a record of whether the realization persisted
 

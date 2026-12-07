@@ -41,7 +41,7 @@ summary: >-
   The idea is the owner's; the candidate routes are the assistant's
   (Claude, in this session); adopting either is the owner's call.
 ---
-<!-- inactive-ok-file: ARG-142 ARG-150 CLAIM-813 CLAIM-812 CLAIM-825 TERM-140 TERM-135 — Proposed, Rejected or new; filed 2026-11-21 -->
+<!-- inactive-ok-file: ARG-142 ARG-150 — Proposed, Rejected or new; filed 2026-11-21 -->
 
 # CLAIM-801: Sloppiness carries over, by another route
 

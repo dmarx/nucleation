@@ -38,7 +38,6 @@ summary: >-
   developmental active learning. The wording is A's; adopting it is the
   owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-756 — Proposed, Rejected or new; entries this filing cites as open -->
 
 # LEAD-354: Build benchmark families in which an abstraction gives little present benefit but opens a new family of problems, with decoy abstractions, and test whether learners choose it over more examples
 

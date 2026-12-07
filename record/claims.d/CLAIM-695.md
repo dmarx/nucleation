@@ -63,7 +63,7 @@ summary: >-
   version of the dispute ([CLAIM-663](CLAIM-663.md), [ARG-093](../arguments.d/ARG-093.md)). The idea is the owner's;
   the wording is A's, and adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-697 CLAIM-663 ARG-093 THEORY-1880 THEORY-1899 THEORY-1896 THEORY-1908 — Proposed or new; the claim this rests on and the held entries on the same dispute -->
+<!-- inactive-ok-file: CLAIM-663 ARG-093 THEORY-1908 — Proposed or new; the claim this rests on and the held entries on the same dispute -->
 
 # CLAIM-695: RLVR can sharpen without expanding
 

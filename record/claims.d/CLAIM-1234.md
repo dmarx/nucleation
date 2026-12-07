@@ -50,7 +50,6 @@ summary: >-
   assistant's (Claude, in this session); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-1247 CLAIM-1300 — Proposed or new; filed from the same exchange -->
 
 # CLAIM-1234: Nucleation's misfits were answered by generalizing
 

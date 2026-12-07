@@ -59,7 +59,6 @@ summary: >-
   Summaries"); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-1009 CLAIM-1156 — Proposed; the owner's answer frontier, and a different separation -->
 
 # CLAIM-1637: The apparatus can move the joint frontier with the model fixed
 

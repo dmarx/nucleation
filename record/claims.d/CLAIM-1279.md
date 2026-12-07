@@ -62,7 +62,7 @@ summary: >-
   adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: TERM-151 CLAIM-942 LIT-493 — Proposed or Unavailable; the term this is stated in, the held claim on predicates, the stabilization claim filed with this, and Bicchieri's book -->
+<!-- inactive-ok-file: CLAIM-942 LIT-493 — Proposed or Unavailable; the term this is stated in, the held claim on predicates, the stabilization claim filed with this, and Bicchieri's book -->
 
 # CLAIM-1279: Norm, not prediction, when deviation is corrected
 
@@ -117,8 +117,8 @@ record's term that already holds it).
   model that "its maintenance rule is supplied by the modeler".
 
 ## Note of 2026-11-25: restoration and a copied majority, from the manuscript governance-of-becoming, Article 7
-<!-- inactive-ok-file: CLAIM-946 TERM-148 — Proposed; the executed study, its finding and the term it tested, cited with their standing -->
-<!-- inactive-ok-file: CLAIM-926 CLAIM-1318 — Proposed or new; the lagged block test and the bistable norm, cited in the correction with their standing -->
+<!-- inactive-ok-file: TERM-148 — Proposed; the executed study, its finding and the term it tested, cited with their standing -->
+<!-- inactive-ok-file: CLAIM-926 — Proposed or new; the lagged block test and the bistable norm, cited in the correction with their standing -->
 
 The manuscript's Article 7 (§7.6, join J7.4) carries [CLAIM-946](CLAIM-946.md) over to
 this claim's marker. Neither entry cites the other. [CASE-362](../cases.d/CASE-362.md) (Proposed,

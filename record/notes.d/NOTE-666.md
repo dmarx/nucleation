@@ -40,7 +40,6 @@ summary: >-
   initial weights with white inputs; random initialisation is simulated.
 ---
 <!-- inactive-ok-file: NOTE-2246 — Skimmed; readings of 2026-11-21 cited in the dated note -->
-<!-- inactive-ok-file: CASE-301 CLAIM-827 — Proposed; entries of 2026-11-21 cited in the dated note -->
 <!-- inactive-ok-file: THEORY-186 — Proposed; the account this reading produced -->
 <!-- inactive-ok-file: THEORY-182 THEORY-183 THEORY-039 THEORY-002 — Proposed; accounts this reading bears on -->
 

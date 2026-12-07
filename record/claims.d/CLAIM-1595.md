@@ -55,7 +55,7 @@ summary: >-
   Summaries"); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: TERM-131 CLAIM-1449 CLAIM-754 — Proposed; the term the claim is stated in and the neighbours it is set beside -->
+<!-- inactive-ok-file: TERM-131 CLAIM-1449 — Proposed; the term the claim is stated in and the neighbours it is set beside -->
 
 # CLAIM-1595: An organization can learn while its model stays fixed
 
@@ -120,7 +120,6 @@ replaced. Whether it does depends on whether the new model can use the
 record, which is an empirical question.
 
 ## Note of 2026-12-05: the exchange "Universal Memory Schema Argument", A6 §1 and A7 §6.1
-<!-- inactive-ok-file: CLAIM-1637 — Proposed; cited in the note of 2026-12-05 -->
 
 A6 §1 (lines 1586-1604) offers tokenizer adaptation as "a neighboring
 computational research program": "The medical adaptation results suggest that

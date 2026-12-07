@@ -55,7 +55,6 @@ summary: >-
   wording is the assistant's (Claude, in this session); adopting it is the
   owner's call.
 ---
-<!-- inactive-ok-file: TERM-217 — new term filed alongside -->
 
 # CLAIM-1665: A duty to secure an end passes to the means another must use
 

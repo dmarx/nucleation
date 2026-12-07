@@ -39,7 +39,7 @@ summary: >-
   wording is A's (ChatGPT, at A9 of the exchange "Universal Memory Schema
   Argument"); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-754 TERM-194 CLAIM-825 CLAIM-861 TERM-182 CLAIM-1711 CLAIM-1801 TERM-232 TERM-242 — Proposed; entries A's table assigns to the kinds of resolution -->
+<!-- inactive-ok-file: TERM-194 CLAIM-861 TERM-182 CLAIM-1711 CLAIM-1801 TERM-232 TERM-242 — Proposed; entries A's table assigns to the kinds of resolution -->
 
 # CLAIM-1853: Resolution is several resolutions, observational, representational, evaluative, transformational, developmental and temporal, which need not develop together
 

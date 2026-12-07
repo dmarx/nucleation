@@ -58,7 +58,7 @@ summary: >-
   Contracts, and Systemic Normativity'); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-614 CLAIM-619 CLAIM-624 CLAIM-627 CLAIM-1155 TERM-098 — Proposed, Deferred or Rejected; entries filed from the exchange 'Memes, Contracts, and Systemic Normativity' and held entries it is read against, cited whatever their standing -->
+<!-- inactive-ok-file: CLAIM-614 CLAIM-624 CLAIM-627 — Proposed, Deferred or Rejected; entries filed from the exchange 'Memes, Contracts, and Systemic Normativity' and held entries it is read against, cited whatever their standing -->
 
 # CLAIM-1214: Memes can act on how memes are assessed
 

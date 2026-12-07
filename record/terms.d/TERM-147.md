@@ -40,7 +40,7 @@ summary: >-
 ---
 <!-- inactive-ok-file: CLAIM-873 CLAIM-874 CASE-312 — new; filed with this term for LEAD-121 -->
 <!-- inactive-ok-file: TERM-066 — Proposed; interpretive capture, the condition independent scoring is meant to prevent, cited for its wording -->
-<!-- inactive-ok-file: CLAIM-821 CLAIM-851 CLAIM-831 — Proposed; null scoring, a different sense of scoring, named so as not to be confused with this one -->
+<!-- inactive-ok-file: CLAIM-851 CLAIM-831 — Proposed; null scoring, a different sense of scoring, named so as not to be confused with this one -->
 <!-- inactive-ok-file: THEORY-1927 — Proposed; Ensign et al., cited for independent arrival -->
 
 # TERM-147: independent scoring

@@ -55,7 +55,6 @@ summary: >-
   codes). The wording is A's (ChatGPT, in the exchange 'Memes, Contracts,
   and Systemic Normativity'); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-068 — Proposed; cited as filed or held beside this entry, whatever its standing -->
 
 # CLAIM-1264: Memes can carry portable protocols
 
@@ -105,7 +104,6 @@ completed, differently, in each organization that takes it up.
 
 ## Note of 2026-11-24: where this sits among the exchange's accounts of memes, the closing pass
 
-<!-- inactive-ok-file: CLAIM-1218 CLAIM-1214 CLAIM-1278 CLAIM-1227 CLAIM-1340 TERM-172 — Proposed; filed from the same exchange -->
 
 The closing pass of the filing wired three relations. "Portable
 specifications around which contractual relationships can become

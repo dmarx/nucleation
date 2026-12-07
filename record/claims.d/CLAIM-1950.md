@@ -50,7 +50,6 @@ summary: >-
   under [ADR-179](../decisions.d/ADR-179.md): the filer is unsure: "deepest" is a ranking with no
   measure.
 ---
-<!-- inactive-ok-file: CLAIM-1558 — Proposed; the corrective burdens -->
 
 # CLAIM-1950: An organization is deeply misaligned when its members can develop only by protecting the arrangements that frustrate justified claims
 

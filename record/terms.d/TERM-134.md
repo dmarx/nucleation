@@ -34,7 +34,7 @@ summary: >-
   session), and adopting it is the owner's call.
 ---
 <!-- inactive-ok-file: THEORY-2310 CLAIM-1327 — Proposed; the reading of Dunfield and Krishnaswami (2021) and the entries filed from it, or the entries it bears on -->
-<!-- inactive-ok-file: TERM-132 CLAIM-772 — Proposed; the term this complements, and the claims filed with it on 2026-11-21 -->
+<!-- inactive-ok-file: CLAIM-772 — Proposed; the term this complements, and the claims filed with it on 2026-11-21 -->
 
 # TERM-134: predicate
 

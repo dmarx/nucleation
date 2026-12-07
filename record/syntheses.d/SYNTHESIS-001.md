@@ -91,11 +91,11 @@ summary: >-
 ---
 <!-- inactive-ok-file: ADR-076 — filed from the same exchange, Proposed -->
 <!-- inactive-ok-file: CLAIM-615 — filed from the same exchange, Superseded -->
-<!-- inactive-ok-file: SYNTHESIS-003 CLAIM-617 — filed from the same exchange, Proposed; premise, component and the owner's study -->
+<!-- inactive-ok-file: SYNTHESIS-003 — filed from the same exchange, Proposed; premise, component and the owner's study -->
 <!-- inactive-ok-file: ARG-075 — filed from the same exchange, Proposed; the analogy from CLAIM-593 -->
 <!-- inactive-ok-file: QUESTION-290 — Answered, by CLAIM-328; cited for that answer -->
 <!-- inactive-ok-file: SYNTHESIS-005 — filed from the same exchange, Proposed; the later theses that rest on this one -->
-<!-- inactive-ok-file: CLAIM-576 CLAIM-136 — Proposed; components, cited with their standing -->
+<!-- inactive-ok-file: CLAIM-136 — Proposed; components, cited with their standing -->
 
 # SYNTHESIS-001: Structuralism about individuals must be historical
 

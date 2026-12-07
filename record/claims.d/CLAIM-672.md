@@ -60,7 +60,7 @@ summary: >-
 ---
 <!-- inactive-ok-file: THEORY-2008 THEORY-2024 — Proposed; cited in this filing of 2026-11-19 -->
 
-<!-- inactive-ok-file: CASE-260 CASE-259 ARG-101 — Proposed; the constructions and the argument filed with this claim -->
+<!-- inactive-ok-file: ARG-101 — Proposed; the constructions and the argument filed with this claim -->
 
 # CLAIM-672: Stabilization and role are not independent
 

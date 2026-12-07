@@ -85,10 +85,9 @@ works:
 - capability-restraint-relational-freedom
 - organizational-origins-of-misalignment
 ---
-<!-- inactive-ok-file: THEORY-1859 THEORY-1863 THEORY-1847 THEORY-1856 THEORY-1846 ARG-103 — filed from the stand-ins of 2026-11-13, Proposed -->
+<!-- inactive-ok-file: THEORY-1859 THEORY-1863 THEORY-1856 THEORY-1846 ARG-103 — filed from the stand-ins of 2026-11-13, Proposed -->
 <!-- inactive-ok-file: THEORY-1835 THEORY-1840 THEORY-1867 — filed from the exchange "Analyze technological civilization trap" or its readings of 2026-11-13, Proposed -->
 <!-- inactive-ok-file: CLAIM-184 — Proposed; the record's nearest claim, cited with its standing -->
-<!-- inactive-ok-file: CLAIM-677 — filed from the same exchange, Proposed -->
 <!-- inactive-ok-file: THEORY-1853 THEORY-1861 — filed from the readings of 2026-11-13, Proposed -->
 <!-- inactive-ok-file: NOTE-1921 — filed from the readings of 2026-11-13, Skimmed; Illich, a two-page excerpt -->
 

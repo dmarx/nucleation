@@ -60,9 +60,7 @@ summary: >-
   owner's call.
 ---
 <!-- unresolved-ok-file: QUESTION-tmpbzq36 — the continuation filing's entries, folded into this record's at the reconciliation of 2026-11-18 and never merged; named for provenance -->
-<!-- inactive-ok-file: THEORY-1917 — Proposed or Deferred; filed from the exchange "Assess Depp Heard Abuse" or its readings, cited with its standing -->
 <!-- inactive-ok-file: TERM-124 — Proposed; the record's term for domination, cited with its standing -->
-<!-- inactive-ok-file: CLAIM-682 CLAIM-713 CASE-264 — Proposed; the dependence claims and this exchange's normative-manipulation claims, cited with their standing -->
 
 # QUESTION-472: Can a party's ability to activate another's genuine moral obligations constitute control over the terms of that other's dependence, so that the moral cost of withdrawal does what a contractual or material barrier to exit does, and if so, what separates it from ordinary reliance on someone's conscientiousness?
 
@@ -155,7 +153,6 @@ Keller 2016, read ([NOTE-2005](../notes.d/NOTE-2005.md), [THEORY-1917](../theory
 
 Robillard's dissertation ([LIT-2682](../literature.d/LIT-2682.md), Unfetched) and Robillard and Strawser's book ([LIT-2692](../literature.d/LIT-2692.md), Unavailable), registered for this question, were not read.
 
-<!-- inactive-ok-file: CLAIM-1265 — Proposed; filed or cited in the note of 2026-11-24 from the exchange 'Memes, Contracts, and Systemic Normativity', cited with their standing -->
 
 ## Note of 2026-11-24: the exchange 'Memes, Contracts, and Systemic Normativity', A32
 

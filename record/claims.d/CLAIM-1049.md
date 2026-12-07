@@ -61,7 +61,7 @@ summary: >-
   wording is A's (ChatGPT, in the exchange of 2026-11-22); adopting it is
   the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-668 CLAIM-785 CLAIM-276 CLAIM-181 CLAIM-783 CLAIM-1159 — Proposed; premises, neighbours and the claim filed beside this one -->
+<!-- inactive-ok-file: CLAIM-785 CLAIM-276 CLAIM-181 CLAIM-1159 — Proposed; premises, neighbours and the claim filed beside this one -->
 
 # CLAIM-1049: A governed record syncs without converging
 

@@ -256,7 +256,7 @@ is "exogenously determined by the scientist analyzing the system", and
 Simondonian signification, on this question's note of 2026-10-31, counts
 nothing as a failure to inform.
 
-<!-- inactive-ok-block: CASE-243 CASE-240 CLAIM-649 CLAIM-651 CASE-242 — filed from the same exchange, Proposed -->
+<!-- inactive-ok-block: CASE-240 CLAIM-649 CLAIM-651 CASE-242 — filed from the same exchange, Proposed -->
 The owner's two cases put the question's rungs to work. In the smoke
 detector that sets off sprinklers ([CASE-243](../cases.d/CASE-243.md)) a difference is
 differentiated, kept and enforced with no one present: the rung of use,
@@ -309,7 +309,7 @@ The map such an account would carry is in the curation entry of
 
 ## Note of 2026-11-12: the review's research problem, held here
 
-<!-- inactive-ok-block: CASE-240 CLAIM-651 CASE-242 CASE-239 CASE-163 — filed in this pull request or Proposed, cited with their standing -->
+<!-- inactive-ok-block: CASE-240 CLAIM-651 CASE-242 CASE-163 — filed in this pull request or Proposed, cited with their standing -->
 The review of [#483](https://github.com/dmarx/nucleation/issues/483) the owner relayed on 2026-11-12 names "the next research problem": "Can a
 system make its own unexpected non-responses informative, use them to
 discover failures in its organization, and revise the criteria by which
@@ -341,7 +341,6 @@ stays Open.
 
 ## Note of 2026-11-22: a ladder on one channel, and a network that revises its correspondences, [LEAD-177](../leads.d/LEAD-177.md)
 
-<!-- inactive-ok-block: CASE-239 — new or Proposed; the runs of LEAD-177, the claims drawn from them and the design run -->
 The question's answer 2 asked for systems with identical sensory correlations
 and different memory, use and adaptivity. [CASE-421](../cases.d/CASE-421.md) builds four on one
 sensor channel: acting on an absence with nothing kept, registering a bounded

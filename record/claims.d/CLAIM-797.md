@@ -57,7 +57,7 @@ summary: >-
   exchange "Rich Get Richer Power Laws", A29 and A30); adopting it is the
   owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-822 TERM-136 CLAIM-847 CLAIM-838 — new and Proposed, filed from the exchange "Rich Get Richer Power Laws" on 2026-11-21 -->
+<!-- inactive-ok-file: CLAIM-847 — new and Proposed, filed from the exchange "Rich Get Richer Power Laws" on 2026-11-21 -->
 <!-- inactive-ok-file: THEORY-2188 — Proposed, Deferred or new; the readings of 2026-11-22 (Wang, Wu and Fan; Yang, Steinhardt and Hu; Ansuini and colleagues; Cai and colleagues; Martínez-Sánchez and colleagues), their arguments, and the entries they bear on -->
 
 # CLAIM-797: High-dimensional geometry is a null baseline

@@ -66,7 +66,6 @@ summary: >-
   annotation.
 ---
 <!-- inactive-ok-file: THEORY-1223 — Proposed; filed beside this reading by the twenty-second status review: the wider thesis it reports -->
-<!-- inactive-ok-file: CASE-168 — Open or Proposed; the question, case and accounts set beside this, nothing here rests on them -->
 
 # THEORY-1098: Mitochondrion lost only after functions moved
 

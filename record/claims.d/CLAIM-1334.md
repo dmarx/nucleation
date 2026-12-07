@@ -83,7 +83,7 @@ summary: >-
   Contracts, and Systemic Normativity"); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-931 CLAIM-700 TERM-108 LIT-3264 LIT-3209 — Proposed, Deferred or new; the neighbours, held parts and works A44 cites, unread -->
+<!-- inactive-ok-file: LIT-3264 LIT-3209 — Proposed, Deferred or new; the neighbours, held parts and works A44 cites, unread -->
 
 # CLAIM-1334: A governing metric allocates two powers
 
@@ -154,7 +154,7 @@ Deferred; A44's account of them is unverified.
 
 ## Note of 2026-11-26: the exchange "Alignment consequences brainstorm" (ChatGPT, U6–A11, U7–A13)
 
-<!-- inactive-ok-file: CLAIM-1375 CLAIM-1429 — new; the claims of 2026-11-26 that apply this one -->
+<!-- inactive-ok-file: CLAIM-1375 — new; the claims of 2026-11-26 that apply this one -->
 
 Two applications, filed as claims of their own.
 

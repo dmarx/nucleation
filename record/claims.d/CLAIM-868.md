@@ -72,7 +72,7 @@ summary: >-
   call.
 ---
 <!-- inactive-ok-file: CASE-310 CASE-309 CLAIM-866 CLAIM-867 — new; the case pair and the two alternatives filed with this claim for LEAD-038 -->
-<!-- inactive-ok-file: THEORY-040 THEORY-054 THEORY-047 THEORY-235 THEORY-328 CLAIM-545 CLAIM-364 — Proposed; the manipulation argument, self-determination theory's integration and internalization, the awareness test, Pereboom's cases, the freedom profile and the conditioned-never-to-object counter, each cited for what this claim answers or uses -->
+<!-- inactive-ok-file: THEORY-040 THEORY-054 THEORY-235 THEORY-328 CLAIM-364 — Proposed; the manipulation argument, self-determination theory's integration and internalization, the awareness test, Pereboom's cases, the freedom profile and the conditioned-never-to-object counter, each cited for what this claim answers or uses -->
 <!-- inactive-ok-file: QUESTION-057 — Deferred; cited for avowal as one more attitude, nothing here rests on it -->
 
 # CLAIM-868: Only a formation record reveals manipulation

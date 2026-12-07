@@ -48,7 +48,7 @@ summary: >-
   (ChatGPT, in the exchange "Hyper Palatable Foods Explained"); adopting it
   is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1567 CLAIM-1555 CLAIM-162 — Proposed; filed from the same exchange, and the held neighbours -->
+<!-- inactive-ok-file: CLAIM-1555 CLAIM-162 — Proposed; filed from the same exchange, and the held neighbours -->
 
 # CLAIM-1562: An addictive activity may be favoured because it offers cheap local coordination among competing concerns
 

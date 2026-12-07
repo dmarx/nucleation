@@ -54,7 +54,6 @@ summary: >-
   threshold, each checked with python3 -I. The wording is the assistant's
   (Claude, in this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1148 CASE-386 — Proposed; the claim whose gap this fills, the budget rule and the case read against it -->
 
 # CLAIM-1195: Holding a nucleus costs decay times level
 

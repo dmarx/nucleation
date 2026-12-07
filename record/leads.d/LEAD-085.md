@@ -38,7 +38,6 @@ summary: >-
   is untouched by the prior art. Named in [QUESTION-458](../questions.d/QUESTION-458.md) and [CLAIM-665](../claims.d/CLAIM-665.md).
   Filed by the backlog audit of 2026-11-19.
 ---
-<!-- inactive-ok-file: CASE-253 CLAIM-665 CLAIM-667 — Proposed; cited in the backlog audit of 2026-11-19 -->
 
 # LEAD-085: Run governed schema adaptation with a performance-gated arm, including its secondary estimand on routine tasks
 

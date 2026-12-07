@@ -42,7 +42,6 @@ summary: >-
   initialization ranked below joint training on present loss and above it
   once adaptation is counted. Read in its NOTE.
 ---
-<!-- inactive-ok-file: CLAIM-756 CLAIM-758 — Proposed; cited in this filing of 2026-11-19 -->
 
 # THEORY-2046: MAML trains initializations for fast adaptation
 

@@ -35,7 +35,6 @@ summary: >-
   Advertising Ecosystem"); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-1371 — Proposed; the claim the case illustrates -->
 
 # CASE-471: AI developers fund rival campaigns over the regulation of AI
 

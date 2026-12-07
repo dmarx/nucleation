@@ -45,7 +45,7 @@ summary: >-
   a type" to that case. The wording is the assistant's (Claude, in this
   session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: THEORY-2307 NOTE-2419 CLAIM-949 CLAIM-984 TERM-152 CLAIM-783 ARG-255 — Proposed or Skimmed; the reading this rests on, the claims it narrows or sits beside, and the term it is stated against -->
+<!-- inactive-ok-file: THEORY-2307 NOTE-2419 CLAIM-949 CLAIM-984 TERM-152 ARG-255 — Proposed or Skimmed; the reading this rests on, the claims it narrows or sits beside, and the term it is stated against -->
 
 # CLAIM-1289: Specs made of tests are not sets in type theory
 

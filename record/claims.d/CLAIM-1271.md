@@ -57,7 +57,7 @@ summary: >-
   the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-624 CLAIM-1227 CLAIM-1278 THEORY-615 — Proposed, Deferred or Rejected; entries filed from the exchange 'Memes, Contracts, and Systemic Normativity' and held entries it is read against, cited whatever their standing -->
+<!-- inactive-ok-file: CLAIM-624 THEORY-615 — Proposed, Deferred or Rejected; entries filed from the exchange 'Memes, Contracts, and Systemic Normativity' and held entries it is read against, cited whatever their standing -->
 
 # CLAIM-1271: Agnotology is set by position, not content
 

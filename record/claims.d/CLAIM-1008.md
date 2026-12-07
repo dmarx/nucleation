@@ -60,7 +60,6 @@ history:
     2026-11-25 promoted. ADR-057: it rests on CLAIM-475 and CLAIM-1157, both Active (CLAIM-1157 promoted just before it); it uses TERM-085, Active; no objection targets it; and
     nothing meets its defeated_if.
 ---
-<!-- inactive-ok-file: CLAIM-1070 — Proposed; the claim this rests on, the gap fill, the case filed with it and the claim whose phrase A uses -->
 
 # CLAIM-1008: Optimal inquiry depth depends on deadline
 

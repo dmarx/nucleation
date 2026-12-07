@@ -59,8 +59,6 @@ summary: >-
   applied it. The wording is the assistant's (Claude, in this session);
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CASE-411 — new, Proposed; the study this rests on -->
-<!-- inactive-ok-file: CASE-223 — Proposed; the design the study runs -->
 
 # CLAIM-1158: Recognition follows maintainers, not the name
 

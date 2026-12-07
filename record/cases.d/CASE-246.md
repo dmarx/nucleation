@@ -43,7 +43,6 @@ summary: >-
   measurement. The wording is the assistant's (Claude, in this session);
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-652 — Proposed; filed from the exchange of 2026-11-11 and its follow-up -->
 
 # CASE-246: Exit-driven drift toy
 

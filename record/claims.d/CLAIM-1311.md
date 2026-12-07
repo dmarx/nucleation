@@ -55,7 +55,6 @@ summary: >-
   in this session); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: TERM-171 — Proposed, Deferred or Rejected; entries filed from the exchange 'Memes, Contracts, and Systemic Normativity' and held entries it is read against, cited whatever their standing -->
 
 # CLAIM-1311: Character detects blindness, not merged states
 

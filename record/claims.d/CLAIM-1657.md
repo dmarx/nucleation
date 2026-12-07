@@ -66,7 +66,7 @@ summary: >-
   Propose Executive Summaries"); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-1237 CLAIM-1287 — Proposed; the terms claim beside it and the institutional reading it must not be cited for -->
+<!-- inactive-ok-file: CLAIM-1287 — Proposed; the terms claim beside it and the institutional reading it must not be cited for -->
 
 # CLAIM-1657: Substitutive assistance makes weakening the governing capacity pay, without anyone intending it
 

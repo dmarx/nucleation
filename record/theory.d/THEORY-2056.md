@@ -49,7 +49,6 @@ summary: >-
   the authors name this loss of adaptability task-level overfitting. Read
   in its NOTE.
 ---
-<!-- inactive-ok-file: CLAIM-758 — Proposed; cited in this filing of 2026-11-19 -->
 
 # THEORY-2056: Meta-learners can memorize, ignoring support data
 

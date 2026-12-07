@@ -61,7 +61,6 @@ summary: >-
   are of this model. The wording is the assistant's (Claude, in this
   session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-982 — new, the claim this study grounds, filed in the same batch -->
 
 # CASE-383: Corrigible resolve and entrenchment, ablated
 

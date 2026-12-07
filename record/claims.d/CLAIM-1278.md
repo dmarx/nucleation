@@ -60,7 +60,7 @@ summary: >-
   owner's voice; the readings are the filer's (Claude, in this session).
 ---
 
-<!-- inactive-ok-file: CLAIM-137 CLAIM-417 CLAIM-1227 CLAIM-1285 — Proposed, Deferred or Rejected; entries filed from the exchange 'Memes, Contracts, and Systemic Normativity' and held entries it is read against, cited whatever their standing -->
+<!-- inactive-ok-file: CLAIM-137 CLAIM-417 — Proposed, Deferred or Rejected; entries filed from the exchange 'Memes, Contracts, and Systemic Normativity' and held entries it is read against, cited whatever their standing -->
 
 # CLAIM-1278: Memes are characters of perspectives
 
@@ -110,7 +110,6 @@ need.
 
 ## Note of 2026-11-24: the owner's ruling on the two readings of U4
 
-<!-- inactive-ok-file: CLAIM-1232 — Proposed; the two readings and the claim the owner's ruling adds -->
 
 The owner, 2026-11-24, on the two readings filed as alternatives: "I think
 both readings are valid. I mainly meant 'meme as value', but also

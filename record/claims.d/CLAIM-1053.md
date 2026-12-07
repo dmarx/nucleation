@@ -45,7 +45,7 @@ summary: >-
   is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-1087 CLAIM-1066 CLAIM-1050 TERM-066 — Proposed; the model this reads, the account of identity it carries, and the assistant's rates -->
+<!-- inactive-ok-file: CLAIM-1087 CLAIM-1050 TERM-066 — Proposed; the model this reads, the account of identity it carries, and the assistant's rates -->
 
 # CLAIM-1053: Equilibrium may be a stabilized query–answer pair
 

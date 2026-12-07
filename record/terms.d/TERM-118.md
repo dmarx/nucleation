@@ -75,8 +75,7 @@ summary: >-
 draws_on:
 - THEORY-670
 ---
-<!-- inactive-ok-file: CLAIM-619 — filed from the same exchange, Proposed; the case the finking row names -->
-<!-- inactive-ok-file: TERM-086 CLAIM-553 CLAIM-417 THEORY-670 CLAIM-445 TERM-098 — Proposed; the entries whose uses of the word this term sorts, cited as open -->
+<!-- inactive-ok-file: TERM-086 CLAIM-553 CLAIM-417 THEORY-670 — Proposed; the entries whose uses of the word this term sorts, cited as open -->
 <!-- inactive-ok-file: CLAIM-052 — new, or Proposed; the dispositional address, the correction and non-commuting framings, cited in the note of 2026-11-22 -->
 
 # TERM-118: disposition
@@ -211,7 +210,7 @@ reads differently once the sense is named.
 
 ## Note of 2026-11-15: a budgeted family of conditions, a published mask, and a state that is inaccessible rather than masked
 
-<!-- inactive-ok-file: CLAIM-697 THEORY-1900 THEORY-1902 NOTE-1983 — Proposed or Skimmed; the claim and readings filed 2026-11-15 from the continuation of "Explain String Theory", cited as cases and limits of the term, nothing here rests on them -->
+<!-- inactive-ok-file: THEORY-1900 THEORY-1902 NOTE-1983 — Proposed or Skimmed; the claim and readings filed 2026-11-15 from the continuation of "Explain String Theory", cited as cases and limits of the term, nothing here rests on them -->
 
 Three points from the continuation of the exchange "Explain String Theory" and its readings.
 

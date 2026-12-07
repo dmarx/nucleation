@@ -59,7 +59,6 @@ summary: >-
   cross-sectional test of a static model. It does not show that any firm
   that stopped R&D was locked out, or how long recovery takes.
 ---
-<!-- inactive-ok-file: THEORY-1543 — Proposed; the wide form of this reading, split off by the status review of 2026-11-06 -->
 
 # THEORY-1518: Absorptive capacity rests on own R&D
 

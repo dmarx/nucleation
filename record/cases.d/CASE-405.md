@@ -78,7 +78,7 @@ summary: >-
   session); adopting it is the owner's call.
 ---
 <!-- inactive-ok-file: CLAIM-431 CLAIM-432 — Proposed; the claims whose test this study runs -->
-<!-- inactive-ok-file: THEORY-2304 CLAIM-1136 CLAIM-1169 CLAIM-1178 CLAIM-1113 — new, Proposed; the account used and the claims filed from this run -->
+<!-- inactive-ok-file: CLAIM-1178 CLAIM-1113 — new, Proposed; the account used and the claims filed from this run -->
 
 # CASE-405: Corporate sanctions that ended
 
@@ -210,7 +210,7 @@ whether the affect is functional, only on which affect.
 
 ## Note of 2026-11-26: the exchange "Alignment consequences brainstorm" (ChatGPT, U5–A8)
 
-<!-- inactive-ok-file: CLAIM-1400 TERM-181 CLAIM-1334 LIT-3266 — new or Proposed; the entries A8's reading of Purdue applies, and the registered release -->
+<!-- inactive-ok-file: TERM-181 LIT-3266 — new or Proposed; the entries A8's reading of Purdue applies, and the registered release -->
 
 A parallel use of this study's Purdue sub-case, with no edge. A8 §4 reads
 Purdue not for reversion after a sanction, this study's question, but for

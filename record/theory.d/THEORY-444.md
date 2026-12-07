@@ -137,7 +137,7 @@ work could have counted as not meaning. Grice's cases sort the other way.
 
 ## Note of 2026-11-12: natural meaning in the debugger's "means", from "Meaning Transmission Explained"
 
-<!-- inactive-ok-block: CLAIM-649 CASE-243 — filed from the same exchange, Proposed -->
+<!-- inactive-ok-block: CLAIM-649 — filed from the same exchange, Proposed -->
 A3 §5 of the exchange "Meaning Transmission Explained" (https://chatgpt.com/share/6af517f7-cb48-83ea-8395-df7d52333dc7, 2026-11-07) relays this reading's
 split between natural meaning and the intended meaning of an utterance,
 accurately, as the boundary the record keeps. The owner's "that *means*

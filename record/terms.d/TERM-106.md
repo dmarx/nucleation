@@ -76,7 +76,7 @@ summary: >-
   its use is the transition, which the output does not show. The wording
   is A's; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: TERM-107 TERM-112 TERM-110 CASE-198 CASE-200 — Proposed; A's proposals of 2026-11-04 and the entries filed beside them, cited as filed -->
+<!-- inactive-ok-file: TERM-112 — Proposed; A's proposals of 2026-11-04 and the entries filed beside them, cited as filed -->
 
 # TERM-106: reconfiguration slack
 

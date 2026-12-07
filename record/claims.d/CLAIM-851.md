@@ -38,7 +38,7 @@ summary: >-
   [CLAIM-831](CLAIM-831.md). The owner chooses. The wording is the assistant's (Claude, in this session); adopting it is the owner's call.
 date: '2026-11-21'
 ---
-<!-- inactive-ok-file: CLAIM-821 CLAIM-831 — Proposed or new; filed 2026-11-21 -->
+<!-- inactive-ok-file: CLAIM-831 — Proposed or new; filed 2026-11-21 -->
 
 # CLAIM-851: Scoring against a null certifies categories
 

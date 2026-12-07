@@ -88,7 +88,6 @@ summary: >-
 <!-- unresolved-ok-file: CASE-tmpzt3zf — the continuation filing's entries, folded into this record's at the reconciliation of 2026-11-18 and never merged; named for provenance -->
 <!-- inactive-ok-file: ARG-113 — Proposed or Deferred; filed from the exchange "Assess Depp Heard Abuse" or its readings, cited with its standing -->
 <!-- inactive-ok-file: LIT-2715 LIT-2675 — Deferred; registered unread from the same exchange -->
-<!-- inactive-ok-file: CASE-264 — Proposed; the record's contrast of the same shape, cited with its standing -->
 
 # CASE-279: Two couples, stipulated
 

@@ -32,7 +32,6 @@ summary: >-
   wording is the reader's; adopting it is the owner's call.
 ---
 <!-- inactive-ok-file: LIT-2675 — Unavailable; the work this stands in for -->
-<!-- inactive-ok-file: CLAIM-709 — new or Proposed; the reading and the claim it corroborates -->
 
 # THEORY-1986: Coercive control is the typical partner abuse
 

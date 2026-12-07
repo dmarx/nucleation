@@ -35,8 +35,8 @@ summary: >-
   [LIT-1638](../literature.d/LIT-1638.md) (Unfetched: the open-archive copy on ScienceDirect refused this
   client's fetch with a challenge, so it needs a copy from the owner).
 ---
-<!-- inactive-ok-file: THEORY-2137 CLAIM-780 LIT-1638 — Proposed, Unfetched or new; filed in the readings of 2026-11-21 -->
-<!-- inactive-ok-file: CLAIM-781 THEORY-1429 — Proposed, Deferred or Unfetched; the claims this would ground and the works to read -->
+<!-- inactive-ok-file: LIT-1638 — Proposed, Unfetched or new; filed in the readings of 2026-11-21 -->
+<!-- inactive-ok-file: CLAIM-781 — Proposed, Deferred or Unfetched; the claims this would ground and the works to read -->
 
 # LEAD-203: Read the metastability paper of Bovier and colleagues and, once a copy is supplied, Fenichel's geometric singular perturbation theory, to put the two halves of the hierarchy-and-hyperbolicity claims on readings: the small-noise time geometry of reversible chains, and the persistence of normally hyperbolic slow manifolds
 

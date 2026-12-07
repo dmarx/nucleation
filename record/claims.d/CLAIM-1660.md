@@ -67,7 +67,6 @@ summary: >-
   at A77 of the exchange "Branch · Branch · Propose Executive
   Summaries"); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-741 CASE-283 — Proposed; the held separation of policy from history and its checked construction -->
 
 # CLAIM-1660: Joint realizability of demands that include rights over choices is a question about policies, not histories
 

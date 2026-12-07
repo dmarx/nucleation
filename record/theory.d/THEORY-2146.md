@@ -34,7 +34,6 @@ summary: >-
   initialization, drift from learning, the skip connection as the
   correlating mechanism. Proposed until its promote_when is met.
 ---
-<!-- inactive-ok-file: THEORY-2041 — Proposed; cited in the readings of 2026-11-21 -->
 <!-- inactive-ok-file: CLAIM-767 THEORY-2134 — Proposed, Deferred or new; filed in this contribution of 2026-11-21 or the ones it builds on -->
 
 # THEORY-2146: 1/√L ResNets have a width-depth feature limit

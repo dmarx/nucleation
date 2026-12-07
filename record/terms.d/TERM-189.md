@@ -47,7 +47,7 @@ summary: >-
   purposive and constitutional reachability needs operationalization".
   The wording is A's; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1331 CLAIM-754 CLAIM-1425 CLAIM-1432 — Proposed; filed, registered or cited in the filing of 2026-11-26 from the exchange "Alignment consequences brainstorm" -->
+<!-- inactive-ok-file: CLAIM-1331 — Proposed; filed, registered or cited in the filing of 2026-11-26 from the exchange "Alignment consequences brainstorm" -->
 
 # TERM-189: institutional developmental freedom
 

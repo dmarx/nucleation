@@ -28,7 +28,6 @@ summary: >-
   waiting predicts later life; it does not test the reliability reading.
   The wording is the reader's; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CASE-281 — Proposed; cited with their standing, entries this reading bears on or files -->
 
 # THEORY-1980: Marshmallow wait weakly predicts later achievement
 

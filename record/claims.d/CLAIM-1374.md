@@ -55,7 +55,7 @@ summary: >-
   The wording is the assistant's (Claude, in this session); adopting it is
   the owner's call.
 ---
-<!-- inactive-ok-file: THEORY-662 THEORY-2217 CLAIM-1385 CLAIM-1433 CLAIM-1426 CLAIM-1434 — Proposed or new; the account applied and the claims it unifies -->
+<!-- inactive-ok-file: THEORY-2217 CLAIM-1385 CLAIM-1433 CLAIM-1426 CLAIM-1434 — Proposed or new; the account applied and the claims it unifies -->
 
 # CLAIM-1374: The felt quality of insight is a rise in inferred precision credited to the content
 

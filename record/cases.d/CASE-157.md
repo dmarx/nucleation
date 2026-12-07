@@ -54,7 +54,6 @@ draws_on:
 - THEORY-142
 - THEORY-938
 ---
-<!-- inactive-ok-file: THEORY-142 — Proposed; the decision this entry's draws_on first applies and the readings it draws on, cited as open; nothing here rests on their being settled -->
 <!-- inactive-ok-file: THEORY-938 — Proposed or new; the construction, claim and question this bears on -->
 
 # CASE-157: Boosting the vote (2014 model)

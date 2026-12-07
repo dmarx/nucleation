@@ -41,7 +41,6 @@ summary: >-
   apart. The wording is A's (ChatGPT, at A37 and A39 of the exchange
   "Propose Executive Summaries"); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: TERM-083 TERM-174 THEORY-1984 — Proposed; the neighbouring senses of standing, a reading of directed legal relations, and the held claim on reliance -->
 
 # TERM-210: relational normative standing
 

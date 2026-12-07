@@ -44,7 +44,6 @@ summary: >-
   report. The wording is the filer's (Claude, in this session); adopting
   it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-751 — new; the reading and the claim it grounds -->
 
 # THEORY-1999: NTSB causal findings are barred from liability
 

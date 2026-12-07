@@ -59,7 +59,6 @@ summary: >-
   exchange "Explain First Contact RL"); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-1031 CLAIM-1032 ARG-230 — Proposed; the thesis this develops and the assistant's analysis of its formula, filed with it -->
 
 # CLAIM-1012: Hardest queries are not good governance
 

@@ -64,7 +64,7 @@ summary: >-
   Executive Summaries"); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: TERM-124 CLAIM-741 CASE-283 CLAIM-682 CLAIM-909 — Proposed; the record's dispositional reading of domination and its policy-level construction, cited with their standing -->
+<!-- inactive-ok-file: TERM-124 — Proposed; the record's dispositional reading of domination and its policy-level construction, cited with their standing -->
 
 # CLAIM-1656: Benign operation cannot show the absence of domination
 

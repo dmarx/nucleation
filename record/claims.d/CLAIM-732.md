@@ -89,7 +89,6 @@ works:
 - from-obstruction-to-reorganization
 ---
 <!-- inactive-ok-file: TERM-124 TERM-086 — Proposed; the record's nearest entries, cited with their standing -->
-<!-- inactive-ok-file: CLAIM-724 TERM-130 — filed from the same exchange, Proposed or new -->
 
 # CLAIM-732: Objection needs six achievements together
 

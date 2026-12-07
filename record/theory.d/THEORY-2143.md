@@ -40,8 +40,8 @@ summary: >-
   comes from an exact invariant (vᵀx, as πF in [THEORY-960](THEORY-960.md)). Proposed until
   its promote_when is met.
 ---
-<!-- inactive-ok-file: THEORY-2043 THEORY-2044 — Proposed; cited in the readings of 2026-11-21 -->
-<!-- inactive-ok-file: CLAIM-772 THEORY-2142 — Proposed, Deferred or new; filed in this contribution of 2026-11-21 or the ones it builds on -->
+<!-- inactive-ok-file: THEORY-2043 — Proposed; cited in the readings of 2026-11-21 -->
+<!-- inactive-ok-file: CLAIM-772 — Proposed, Deferred or new; filed in this contribution of 2026-11-21 or the ones it builds on -->
 
 # THEORY-2143: Seminorm contraction leaves the kernel free
 

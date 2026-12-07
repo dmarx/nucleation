@@ -86,9 +86,8 @@ summary: >-
   A's objection that any partition yields classes distinguishable from
   one another (A24 §6). The completion by differentiation is A's (A29 §5).
 ---
-<!-- inactive-ok-file: CLAIM-780 CLAIM-781 — Proposed; filed in the contribution of 2026-11-20 on hierarchy and hyperbolicity -->
+<!-- inactive-ok-file: CLAIM-781 — Proposed; filed in the contribution of 2026-11-20 on hierarchy and hyperbolicity -->
 <!-- inactive-ok-file: THEORY-2033 THEORY-2043 THEORY-2047 — Proposed; cited in this filing of 2026-11-19 -->
-<!-- inactive-ok-file: CASE-296 TERM-098 — Proposed; cited in this filing of 2026-11-19 -->
 <!-- inactive-ok-file: THEORY-2188 — Proposed, Deferred or new; the readings of 2026-11-22 (Wang, Wu and Fan; Yang, Steinhardt and Hu; Ansuini and colleagues; Cai and colleagues; Martínez-Sánchez and colleagues), their arguments, and the entries they bear on -->
 
 # CLAIM-762: Collapsed equivalences become new distinctions
@@ -172,17 +171,14 @@ Wang and Isola ([THEORY-2033](../theory.d/THEORY-2033.md)), read, note (§4.2) t
 No status change.
 
 ## Note of 2026-11-19: Wang and Slotine, read
-<!-- inactive-ok-file: THEORY-2044 — Proposed; cited from the readings of 2026-11-19 -->
 
 Wang and Slotine ([THEORY-2044](../theory.d/THEORY-2044.md); [NOTE-2096](../notes.d/NOTE-2096.md)), read. An analogy, not evidence, but it answers the objection the reading of Lohmiller and Slotine raised, that contraction "leaves a single class" unless confined to some directions. Partial contraction is that confinement: differences across the synchronous manifold are erased exponentially while a continuum of collective states along it survives, set by initial conditions, and the surviving variable keeps well-defined dynamics ("both oscillators tend to their original limit cycle behavior, but with a common phase", p. 7). Two qualifications. What survives is a continuum, not discrete classes, so classes need more than contraction. And partial contraction needs no condition that within-class variation decay faster than between-class variation, which bears on the claim's rate condition. Nothing here bears on reuse or on classes becoming units. The claim is unchanged.
 
 ## Note of 2026-11-19: follow-up turns of "Topological protection explained"
-<!-- inactive-ok-file: CASE-297 — Proposed or Deferred; cited from the follow-up turns filed 2026-11-19 -->
 
 The owner's Reddit case ([CASE-297](../cases.d/CASE-297.md), U37) illustrates this claim socially: a joke or a rivalry recognized in a community becomes a named subreddit that people join and govern, which then organizes further activity. ChatGPT (A82): "a distinction born within a community becomes a new social object, which then organizes behavior that would have been more difficult to coordinate without it". Nothing is measured; the claim is unchanged.
 
 ## Note of 2026-11-19: Krohn and Weninger, read
-<!-- inactive-ok-file: THEORY-2070 — Proposed; cited from the readings of 2026-11-19 -->
 
 Krohn and Weninger ([THEORY-2070](../theory.d/THEORY-2070.md); [NOTE-2140](../notes.d/NOTE-2140.md)), by analogy: on Reddit a name can come before its community, "links are made to subreddits that do not exist" "(often as a joke), and occasionally these links spur the creation of a new community", a route to a named unit that starts from a symbol rather than from collapsing differences. Correlational, and nothing on closure or reuse. Hessel, Tan and Lee ([NOTE-2164](../notes.d/NOTE-2164.md)): affixes such as "true" or "ask" recur across many pairs as templates for new communities. Neither is evidence for the claim; the note above on the Reddit case should be read as illustration.
 
@@ -235,11 +231,11 @@ construction. No relation was added and the claim is unchanged.
 
 ## Note of 2026-11-26: the exchange "Alignment consequences brainstorm" (ChatGPT, U13–A23)
 
-<!-- inactive-ok-file: TERM-185 SYNTHESIS-107 — Proposed or Open; filed from the exchange of 2026-11-26, and a held synthesis -->
+<!-- inactive-ok-file: SYNTHESIS-107 — Proposed or Open; filed from the exchange of 2026-11-26, and a held synthesis -->
 
 A23 §1 cites this claim as the owner's ("your hypothesis"), accurately, and A23 §8 restates it in the vocabulary of potential consequentiality ([TERM-185](../terms.d/TERM-185.md)): learning to read makes differences of handwriting and font cease to matter and makes "grammatical structures, arguments, literary forms, mathematical proofs" accessible, so that "**abstraction is a redistribution of consequentiality across organizational scales.**" It ties this to [SYNTHESIS-107](../syntheses.d/SYNTHESIS-107.md)'s chain from equivalence to capability, and adds the risk on the other side: "an abstraction can also be overconsolidated. It can eliminate distinctions whose potential consequentiality becomes apparent only later", so an abstraction's adequacy "would therefore depend partly on its developmental consequences, not just its compression efficiency or present predictive accuracy". [LEAD-285](../leads.d/LEAD-285.md)'s abstraction case tests that: "Two equally predictive compressions differ in the cost of learning later tasks." Bearing: a restatement and an illustration; it supports the claim's closing condition, classes that are reused, without new evidence. No change of status or statement.
 
 ## Note of 2026-11-26: the exchange "Alignment consequences brainstorm" (ChatGPT, U15–A29), forgetting as a mechanism of abstraction
-<!-- inactive-ok-file: CLAIM-1380 CLAIM-1455 — Proposed; filed from the same exchange on 2026-11-26 -->
+<!-- inactive-ok-file: CLAIM-1380 — Proposed; filed from the same exchange on 2026-11-26 -->
 
 A27 §15 applies this claim to the record itself: "If the collapse of irrelevant distinctions permits new operative distinctions to emerge, then controlled forgetting is not simply a maintenance optimization. It may be a mechanism of abstraction and individuation." A29 IX: "This is essentially your hypothesis about individuation through selective identification, now applied to the development of the inquiry itself." Filed as [CLAIM-1380](CLAIM-1380.md), supposed, resting here; [CLAIM-1455](CLAIM-1455.md), from later in the exchange, reaches the same conclusion through [CLAIM-761](CLAIM-761.md) instead. This claim's own condition, that the classes be closed under the system's operations and reused, is what a consolidation would have to meet, and A25 §8 gives the record's instance of the process: a design principle written after a reasoning recurs, which becomes "an individuated conceptual object through which future situations can be interpreted". The note is the assistant's (Claude, in this session). No status change.

@@ -52,7 +52,6 @@ summary: >-
   derived for one prior; the statements about criticality are asserted,
   not shown.
 ---
-<!-- inactive-ok-file: CLAIM-849 TERM-141 — Proposed or Rejected entries filed on 2026-11-21 from the exchange "Rich Get Richer Power Laws" and from the readings of its works, or Deferred works not yet read -->
 <!-- inactive-ok-file: THEORY-2200 — Proposed; the reading of Crutchfield and Feldman, 2026-11-22 -->
 
 # THEORY-2151: Predictive information grows as (K/2) log N

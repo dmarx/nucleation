@@ -33,7 +33,7 @@ summary: >-
   it in fact settles things. The wording is the assistant's (Claude, in
   this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: TERM-239 TERM-213 TERM-214 TERM-066 TERM-193 CLAIM-1465 CLAIM-1608 CLAIM-1616 TERM-129 DISTINCTION-019 — Proposed or new; entries this filing cites as open -->
+<!-- inactive-ok-file: TERM-239 TERM-066 TERM-129 DISTINCTION-019 — Proposed or new; entries this filing cites as open -->
 
 # TERM-229: practical authority
 

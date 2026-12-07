@@ -29,7 +29,6 @@ summary: >-
   proposal is true, a fit of the computation and a dissociation of
   specifying from implementing, stays [THEORY-070](THEORY-070.md)'s question, Proposed.
 ---
-<!-- inactive-ok-file: THEORY-070 — Proposed; the account this is split from, which holds the question whether the proposal is true -->
 
 # THEORY-1110: dACC specifies control by its expected value
 

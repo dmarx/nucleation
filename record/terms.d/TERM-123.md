@@ -50,8 +50,8 @@ summary: >-
   bearer of the remedy. The wording is the assistant's (Claude, in this
   session), after A's; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: TERM-124 CASE-264 — filed with this term, Proposed -->
-<!-- inactive-ok-file: CLAIM-669 CLAIM-670 TERM-083 CLAIM-624 CASE-256 — Proposed; the record's entries that use the word, or that this term relies on, cited with their standing -->
+<!-- inactive-ok-file: TERM-124 — filed with this term, Proposed -->
+<!-- inactive-ok-file: CLAIM-670 CLAIM-624 — Proposed; the record's entries that use the word, or that this term relies on, cited with their standing -->
 <!-- inactive-ok-file: LIT-2264 — Deferred; Berenstain, the record's one work on exploitation by name, unread -->
 
 # TERM-123: exploitation

@@ -57,7 +57,7 @@ summary: >-
   Summaries"); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-1252 CLAIM-1372 CLAIM-1446 CLAIM-1585 CLAIM-1588 — Proposed; the claims it was tested against and its neighbours -->
+<!-- inactive-ok-file: CLAIM-1372 CLAIM-1446 CLAIM-1585 CLAIM-1588 — Proposed; the claims it was tested against and its neighbours -->
 
 # CLAIM-1614: Respecting a user's standing is not confirming the user
 

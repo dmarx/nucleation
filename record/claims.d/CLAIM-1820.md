@@ -33,7 +33,7 @@ summary: >-
   request to file works for the factorization's components. The wording is
   A's; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: ARG-278 CLAIM-1625 CLAIM-1639 CLAIM-1781 — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- inactive-ok-file: ARG-278 CLAIM-1625 CLAIM-1781 — Proposed, Rejected or new; entries this filing cites as open -->
 
 # CLAIM-1820: Requirements can develop through cooperation in five senses that need separate arguments
 

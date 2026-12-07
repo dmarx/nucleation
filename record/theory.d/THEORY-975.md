@@ -56,7 +56,6 @@ bears_on:
 - QUESTION-275
 ---
 <!-- inactive-ok-file: THEORY-967 — Proposed; the companion account from the same reading, cited as open -->
-<!-- inactive-ok-file: THEORY-2160 CLAIM-812 — Proposed, new or Deferred; filed on 2026-11-21 from the readings of that day -->
 # THEORY-975: Head learning coefficients cluster by function
 
 ## Source

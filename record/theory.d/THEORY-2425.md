@@ -34,7 +34,6 @@ summary: >-
   2026-12-02). The wording is the assistant's (Claude, in this session);
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-756 — Proposed, Rejected or new; entries this filing cites as open -->
 
 # THEORY-2425: A language model can learn to generate rationales at every token, rewarded by how much they improve its prediction of the following text
 

@@ -49,7 +49,6 @@ summary: >-
   general. The wording is A's (ChatGPT, at A35 of the exchange "Propose
   Executive Summaries"); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1432 — Proposed; the constitutional frontier, the held neighbour -->
 
 # CLAIM-1603: Revising how a principle is represented is not revising the principle
 

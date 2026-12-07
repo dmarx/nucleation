@@ -59,7 +59,7 @@ summary: >-
   "Philosophical Discourse on Care Transfer"); adopting it is the owner's
   call.
 ---
-<!-- inactive-ok-file: CLAIM-1567 CLAIM-445 CLAIM-603 — Proposed; the mechanisms this generalizes -->
+<!-- inactive-ok-file: CLAIM-603 — Proposed; the mechanisms this generalizes -->
 
 # CLAIM-1692: A provider can grow more valuable by utilization as its relation grows less empowering
 

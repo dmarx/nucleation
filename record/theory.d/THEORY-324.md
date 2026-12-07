@@ -53,7 +53,7 @@ summary: >-
 bears_on:
 - QUESTION-170
 ---
-<!-- inactive-ok-file: THEORY-307 THEORY-217 THEORY-153 — Proposed; the companion account and the accounts that use Ashby's terms, open -->
+<!-- inactive-ok-file: THEORY-217 THEORY-153 — Proposed; the companion account and the accounts that use Ashby's terms, open -->
 
 # THEORY-324: Adaptation needs a second, parameter-changing loop
 

@@ -40,7 +40,6 @@ summary: >-
   at A81 of the exchange "Branch · Branch · Propose Executive Summaries");
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1390 CASE-255 CASE-348 — Proposed; a claim it would test and the design and run it extends -->
 
 # LEAD-344: Test what an organization's governing capability inherits across model replacement, in a two-by-two of model and developed organization under disturbance
 

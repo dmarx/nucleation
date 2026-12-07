@@ -57,7 +57,7 @@ summary: >-
   mechanism side; the record has not read it. Proposed: adopting it is the
   owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-624 TERM-124 CLAIM-739 CLAIM-746 TERM-130 — Proposed or new; the entries that use the word, cited with their standing -->
+<!-- inactive-ok-file: CLAIM-624 TERM-124 CLAIM-739 CLAIM-746 — Proposed or new; the entries that use the word, cited with their standing -->
 <!-- inactive-ok-file: CLAIM-016 — Deferred; the record's other use of "answerable", set aside -->
 
 # TERM-126: answerability
@@ -134,7 +134,7 @@ needs that does not fit the relation, for instance an answerability owed
 by an arrangement that is not an agent, which [QUESTION-460](../questions.d/QUESTION-460.md) leaves open.
 
 ## Note of 2026-11-17: Shoemaker's answerability is a homonym; Darwall's is this term's sense
-<!-- inactive-ok-file: NOTE-2048 THEORY-1974 THEORY-1975 LIT-2777 LIT-2756 — new or Unavailable; the readings filed on 2026-11-18 and the unread works they stand in for -->
+<!-- inactive-ok-file: NOTE-2048 THEORY-1974 LIT-2777 LIT-2756 — new or Unavailable; the readings filed on 2026-11-18 and the unread works they stand in for -->
 
 Shoemaker 2019, read in part ([NOTE-2048](../notes.d/NOTE-2048.md), [THEORY-1974](../theory.d/THEORY-1974.md)), for Shoemaker 2011 ([LIT-2777](../literature.d/LIT-2777.md), unread); Stern 2014, read ([NOTE-2065](../notes.d/NOTE-2065.md), [THEORY-1975](../theory.d/THEORY-1975.md)), for Darwall 2006 ([LIT-2756](../literature.d/LIT-2756.md), unread).
 

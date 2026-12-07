@@ -123,10 +123,9 @@ bears_on:
 ---
 <!-- inactive-ok-file: TERM-053 — Superseded by ADR-070 (conferral, TERM-103; grant, TERM-101); cited as the term of its time -->
 <!-- inactive-ok-file: THEORY-1283 — Open or Proposed; the outward route filed as a question, and Massumi's micropolitics set beside this claim -->
-<!-- inactive-ok-file: CLAIM-162 ARG-016 THEORY-070 THEORY-056 THEORY-062 THEORY-077 CLAIM-362 CLAIM-364 — Proposed; the claims and readings this one rests on or is set beside, open -->
+<!-- inactive-ok-file: CLAIM-162 ARG-016 THEORY-056 THEORY-062 THEORY-077 CLAIM-364 — Proposed; the claims and readings this one rests on or is set beside, open -->
 <!-- inactive-ok-file: CLAIM-163 — Superseded; the objection as first filed, now ARG-016 -->
 <!-- inactive-ok-file: CASE-382 CLAIM-981 — new on 2026-11-22; the cost-side fit and its finding, cited in the note of 2026-11-22 -->
-<!-- inactive-ok-file: CLAIM-1557 CLAIM-1559 — Proposed; filed from the exchange "Hyper Palatable Foods Explained" on 2026-11-28 -->
 
 # CLAIM-358: Local accommodation amortizes arbitration
 
@@ -399,7 +398,6 @@ learned local accommodation this claim describes ([CLAIM-1139](CLAIM-1139.md),
 Proposed). An analogy of a parallel case; no relation is written. The claim
 is unchanged.
 
-<!-- inactive-ok-file: CLAIM-1173 — Proposed or Open; cited in the assistant's answer of 2026-11-23 on wu-wei -->
 
 ## Note of 2026-11-23: a parallel in the Daodejing
 

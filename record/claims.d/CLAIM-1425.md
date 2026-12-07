@@ -55,7 +55,7 @@ summary: >-
   itself." A16 cites [SYNTHESIS-091](../syntheses.d/SYNTHESIS-091.md) for the separation of what can persist
   from what ought to. The wording is A's; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1326 CLAIM-1371 SYNTHESIS-091 SYNTHESIS-093 TERM-189 — Proposed; filed, registered or cited in the filing of 2026-11-26 from the exchange "Alignment consequences brainstorm" -->
+<!-- inactive-ok-file: SYNTHESIS-091 SYNTHESIS-093 — Proposed; filed, registered or cited in the filing of 2026-11-26 from the exchange "Alignment consequences brainstorm" -->
 
 # CLAIM-1425: Governing a purpose includes being able to end it
 
@@ -94,7 +94,6 @@ independently of that interest.
 
 ## Note of 2026-11-28: the exchange "Explain Questions Answer Game", U4–A7
 
-<!-- inactive-ok-file: CLAIM-1537 — Proposed, Deferred or new; the entries this note of 2026-11-28 names -->
 
 Applied, in A's voice. A7 §4 cites this claim for its "demand
 reproduction": a producer paid by continued attention may gain by

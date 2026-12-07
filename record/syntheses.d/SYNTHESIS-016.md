@@ -116,7 +116,7 @@ as claims:
 
 ## Note of 2026-12-02: the exchange "Propose Executive Summaries", A8 §1
 
-<!-- inactive-ok-file: CLAIM-772 CLAIM-773 CLAIM-779 — Proposed; the line's newer contraction and drift claims and the claim the rule note concerns -->
+<!-- inactive-ok-file: CLAIM-772 — Proposed; the line's newer contraction and drift claims and the claim the rule note concerns -->
 
 A8 §1 of the exchange "Propose Executive Summaries" (ChatGPT, 2026-11-30)
 drafts an executive summary of this line and says "The record's current

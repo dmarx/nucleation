@@ -111,7 +111,7 @@ integrates:
 - CASE-054
 - CASE-121
 ---
-<!-- inactive-ok-file: ARG-029 CLAIM-004 CLAIM-005 CLAIM-063 CLAIM-078 CLAIM-082 CLAIM-091 CLAIM-092 CLAIM-103 CLAIM-111 CLAIM-129 CLAIM-134 CLAIM-136 CLAIM-137 CLAIM-138 CLAIM-142 CLAIM-147 CLAIM-151 CLAIM-160 CLAIM-171 CLAIM-187 CLAIM-193 CLAIM-201 CLAIM-202 CLAIM-204 CLAIM-206 CLAIM-209 CLAIM-212 CLAIM-213 CLAIM-215 CLAIM-217 CLAIM-220 CLAIM-221 CLAIM-224 CLAIM-228 CLAIM-244 CLAIM-251 CLAIM-255 CLAIM-263 CLAIM-621 SYNTHESIS-040 THEORY-444 — Proposed; components and citations, open, with their standing given in the body -->
+<!-- inactive-ok-file: ARG-029 CLAIM-004 CLAIM-005 CLAIM-063 CLAIM-078 CLAIM-082 CLAIM-091 CLAIM-092 CLAIM-103 CLAIM-111 CLAIM-129 CLAIM-134 CLAIM-136 CLAIM-137 CLAIM-138 CLAIM-142 CLAIM-147 CLAIM-151 CLAIM-160 CLAIM-171 CLAIM-187 CLAIM-193 CLAIM-201 CLAIM-202 CLAIM-204 CLAIM-206 CLAIM-209 CLAIM-212 CLAIM-213 CLAIM-215 CLAIM-217 CLAIM-220 CLAIM-221 CLAIM-224 CLAIM-228 CLAIM-244 CLAIM-251 CLAIM-255 CLAIM-263 SYNTHESIS-040 THEORY-444 — Proposed; components and citations, open, with their standing given in the body -->
 <!-- inactive-ok-file: ARG-002 ARG-014 ARG-023 ARG-024 ARG-038 CLAIM-246 — Rejected; integrated or cited as the record's verdicts -->
 <!-- inactive-ok-file: CLAIM-115 CLAIM-139 — Superseded; cited as history -->
 <!-- inactive-ok-file: QUESTION-245 QUESTION-272 QUESTION-296 — Answered; cited with its standing -->
@@ -643,7 +643,7 @@ Links across the components that no entry states, tested by [ADR-075](../decisio
 - Anything with standing of its own.
 
 ## Note of 2026-11-25: invocation, from the manuscript governance-of-becoming, Article 3
-<!-- inactive-ok-file: SYNTHESIS-066 CLAIM-1243 CLAIM-044 — not in force; cited in the note of 2026-11-25 with their standing -->
+<!-- inactive-ok-file: SYNTHESIS-066 CLAIM-044 — not in force; cited in the note of 2026-11-25 with their standing -->
 
 The manuscript's Article 3 builds its third section, after A51, on this
 account and [SYNTHESIS-066](SYNTHESIS-066.md), and neither mentions contracts or the

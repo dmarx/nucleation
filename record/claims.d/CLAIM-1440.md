@@ -58,7 +58,7 @@ summary: >-
   versions though not for entries. Adopting the assistant's sections is
   the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-314 CLAIM-891 CLAIM-184 CLAIM-1290 CLAIM-1365 TERM-186 TERM-182 CLAIM-1403 CLAIM-1395 LIT-3272 CLAIM-1394 — Proposed or Deferred; held claims the owner's point extends and the entries filed from the same exchange on 2026-11-26 -->
+<!-- inactive-ok-file: CLAIM-314 CLAIM-891 CLAIM-184 CLAIM-1365 TERM-186 TERM-182 CLAIM-1403 CLAIM-1395 LIT-3272 CLAIM-1394 — Proposed or Deferred; held claims the owner's point extends and the entries filed from the same exchange on 2026-11-26 -->
 
 # CLAIM-1440: Keeping an entry costs its retrieval, not only its storage
 

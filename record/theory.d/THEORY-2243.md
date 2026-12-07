@@ -37,7 +37,6 @@ summary: >-
   empirical psychopathology series. Proposed until its simulation results
   are reproduced or the paper is published as it stands.
 ---
-<!-- inactive-ok-file: THEORY-058 — Proposed; the account whose promote_when names hysteresis in individual data -->
 
 # THEORY-2243: Threshold autoregression can detect hysteresis
 

@@ -81,8 +81,7 @@ summary: >-
 grounds:
 - CASE-357
 ---
-<!-- inactive-ok-file: CLAIM-754 — Proposed; cited in this filing of 2026-11-19 -->
-<!-- inactive-ok-file: CLAIM-576 TERM-118 — Proposed or new; the claim this extends, the term it uses, and the claim filed beside it -->
+<!-- inactive-ok-file: TERM-118 — Proposed or new; the claim this extends, the term it uses, and the claim filed beside it -->
 
 # CLAIM-697: Resource-bound success; coverage is not delivery
 

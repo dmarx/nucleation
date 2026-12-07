@@ -61,7 +61,6 @@ summary: >-
   Summaries"); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-1032 CLAIM-1599 ARG-230 — Proposed; the two claims joined and the argument for the first -->
 
 # CLAIM-1623: A portfolio served from one preparation is what makes interrogation strategic
 

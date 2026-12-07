@@ -47,7 +47,6 @@ summary: >-
   reply is [LIT-2746](../literature.d/LIT-2746.md). The wording is the reader's; adopting it is the
   owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-735 — Proposed or new; the reading and the claim it corroborates -->
 
 # THEORY-1988: Contractualism needs a multi-level rights theory
 

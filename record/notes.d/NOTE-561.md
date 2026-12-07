@@ -23,7 +23,6 @@ summary: >-
   quasi-experimental design to test it is proposed but not run.
 ---
 <!-- inactive-ok-file: LIT-739 — Unavailable, unread; the 1977 article, named as unread -->
-<!-- inactive-ok-file: THEORY-145 — Proposed; the account filed from this reading -->
 <!-- inactive-ok-file: THEORY-144 — Proposed; Rasmussen, named for a contrast -->
 
 # NOTE-561: Double-Loop Learning, Teaching, and Research

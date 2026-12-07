@@ -35,7 +35,7 @@ summary: >-
   geometry rather than from rate gaps. Filed with the assistant's
   hierarchy-and-hyperbolicity claims of 2026-11-20.
 ---
-<!-- inactive-ok-file: CLAIM-780 CLAIM-781 — Proposed; filed in this contribution of 2026-11-20 -->
+<!-- inactive-ok-file: CLAIM-781 — Proposed; filed in this contribution of 2026-11-20 -->
 
 # QUESTION-501: Do well-separated levels in a chain's time geometry require separated rates: must a chain whose log commute-time metric has levels spaced well beyond its defect from an ultrametric have rates that differ by large factors between levels, or can the shape and entropy of the state space alone space them?
 

@@ -42,7 +42,6 @@ summary: 'A gap of the manuscript governance-of-possibility, §5.2 (GB6): [CLAIM
   assistant''s (Claude, in this session); adopting it is the owner''s call.'
 ---
 
-<!-- inactive-ok-file: CLAIM-1066 — Proposed; what this would test -->
 
 # LEAD-219: Test whether, among organizations or models with matched relaxation spectra, failures to meet demands that need slow modes moved track how controllable those modes are rather than how slow
 

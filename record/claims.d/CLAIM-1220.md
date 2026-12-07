@@ -55,7 +55,7 @@ summary: >-
   Systemic Normativity"); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-706 CLAIM-736 LIT-3196 LIT-3203 LIT-3252 TERM-128 — Proposed, Deferred or Rejected; filed or cited in the filing of the exchange 'Memes, Contracts, and Systemic Normativity', whatever their standing -->
+<!-- inactive-ok-file: LIT-3196 LIT-3203 LIT-3252 — Proposed, Deferred or Rejected; filed or cited in the filing of the exchange 'Memes, Contracts, and Systemic Normativity', whatever their standing -->
 
 # CLAIM-1220: Unity of activity is not unity of authority
 
@@ -125,7 +125,6 @@ wills, "distinct requirements that need to be jointly accommodated".
 
 ## Note of 2026-11-24: correlated corrective failure, the closing pass
 
-<!-- inactive-ok-file: CLAIM-1241 — Proposed; filed from the same exchange -->
 
 The pathology the section above calls A36 §6's is held as [CLAIM-1241](CLAIM-1241.md):
 formally independent checks fail together where a shared concern, such

@@ -80,8 +80,7 @@ summary: >-
   The wording is the assistant's (Claude, in this session); adopting it
   is the owner's call.
 ---
-<!-- inactive-ok-file: CASE-336 CLAIM-909 — new, filed for LEAD-033 -->
-<!-- inactive-ok-file: THEORY-1971 THEORY-1967 CLAIM-747 CLAIM-741 TERM-083 — Proposed; the test's statement, Scanlon's reply on powers, and the record's entries each verdict uses -->
+<!-- inactive-ok-file: CLAIM-747 — Proposed; the test's statement, Scanlon's reply on powers, and the record's entries each verdict uses -->
 
 # CLAIM-908: Matched constructions fit reasonable rejection
 

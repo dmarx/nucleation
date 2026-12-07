@@ -42,9 +42,7 @@ summary: >-
   default, and proposed a matched construction. The wording is A's;
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CASE-290 — filed from the continuation of the same exchange on 2026-11-17, Proposed or Open -->
-<!-- inactive-ok-file: CLAIM-704 — Proposed or Deferred; filed from the exchange "Assess Depp Heard Abuse" or its readings, cited with its standing -->
-<!-- inactive-ok-file: CLAIM-553 CLAIM-705 CLAIM-706 CLAIM-713 TERM-125 THEORY-1931 — Proposed; the neighbouring entries, cited with their standing -->
+<!-- inactive-ok-file: CLAIM-553 — Proposed; the neighbouring entries, cited with their standing -->
 
 # QUESTION-474: When automation changes a consequential action from proceeding only on affirmative approval to proceeding unless someone vetoes it, with the reviewer, information, authority and capacity held fixed, what changes in the capacity to prevent harm, in who bears the burden of preventing it, and in whether nonintervention may be read as authorization?
 

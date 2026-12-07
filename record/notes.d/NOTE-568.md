@@ -25,8 +25,6 @@ summary: >-
   mobs and can be full moral persons. That intentional agency suffices for
   moral personhood is asserted here and argued elsewhere.
 ---
-<!-- inactive-ok-file: THEORY-131 — Proposed; filed in this batch -->
-<!-- inactive-ok-file: THEORY-139 — Proposed; Pettit's account, named for comparison -->
 
 # NOTE-568: The Corporation as a Moral Person
 

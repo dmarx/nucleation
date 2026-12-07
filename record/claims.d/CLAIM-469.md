@@ -108,7 +108,6 @@ works:
 - organizational-origins-of-misalignment
 ---
 <!-- inactive-ok-file: CLAIM-476 — Proposed; the claim this was split from and the claim it complements -->
-<!-- inactive-ok-file: THEORY-1758 — filed from the exchange "luria experiment design", Proposed or Deferred; cited as filed alongside this entry -->
 
 # CLAIM-469: Luria is an apparatus for a record's objects
 
@@ -200,7 +199,7 @@ The claim is unchanged.
 ChatGPT, at A24 of the exchange "Hyper article interpretation" (2026-11-22), cites this claim correctly: luria's schemes, vocabularies, validators and generated views "determine which differences become referable and governable within the record". It then carries it to scholarly publishing: "The publishing system's grammar is effectively telling us what kinds of things count." That is filed as [CLAIM-1215](CLAIM-1215.md), which rests here. The step is an analogy. This claim is about one record and its tooling. A publishing system's categories are kept by many institutions, and no one decision revises them, so whether CLAIM-469's last clause, revision through the record's own use, carries over is what the extension leaves open. The note is the assistant's (Claude, in this session); adopting it is the owner's call. The claim is unchanged.
 
 ## Note of 2026-11-26: the exchange "Alignment consequences brainstorm" (ChatGPT, U14–A25), an apparatus of consequentiality
-<!-- inactive-ok-file: CLAIM-1451 TERM-185 CLAIM-472 CLAIM-181 CLAIM-1215 — Proposed; filed from the same exchange on 2026-11-26, and held claims cited -->
+<!-- inactive-ok-file: CLAIM-472 CLAIM-181 CLAIM-1215 — Proposed; filed from the same exchange on 2026-11-26, and held claims cited -->
 
 Asked to "circle back to luria and how it ties into all of this" (U14), A25 restates this claim in the vocabulary of the exchange's earlier turns: "Luria is an apparatus for constructing, maintaining, and governing relations of consequentiality between distinctions", whose "central achievement is not that it stores information" but that "it makes certain differences capable of producing consequences in the future activity of an organization". That is this claim's "keeps, enforces and propagates those distinctions", with [TERM-185](../terms.d/TERM-185.md)'s potential consequentiality (filed from U13) as the word for what is kept. What A25 adds that has content of its own is a measure, the findings difference a perturbation makes under the record's rules, and the observation that a change of rules can make an inert distinction produce findings: [CLAIM-1451](CLAIM-1451.md), with [LEAD-300](../leads.d/LEAD-300.md) to measure it.
 

@@ -29,7 +29,6 @@ summary: >-
   A7 of the exchange "Universal Memory Schema Argument"); adopting it is the
   owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-758 — Proposed or Open; the entries this lead would advance or cites -->
 
 # LEAD-403: Specialize a tokenizer step by step and measure at each step the cost of acquiring a held-out task family with held capabilities kept above a floor
 

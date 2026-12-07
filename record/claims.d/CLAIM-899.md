@@ -77,7 +77,6 @@ summary: >-
   owner's call.
 ---
 <!-- inactive-ok-file: CLAIM-440 THEORY-252 — Proposed; the claim and term whose measure this specifies, the narrowing it keeps and the dilemma it answers for this measure, cited as open -->
-<!-- inactive-ok-file: CASE-330 — new on 2026-11-22; the argument and the application filed with this claim for LEAD-041 -->
 
 # CLAIM-899: Six verdicts from a record of conduct
 

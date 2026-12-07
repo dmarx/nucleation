@@ -55,7 +55,7 @@ summary: >-
   the assistant's (Claude, in this session); adopting it is the owner's
   call.
 ---
-<!-- inactive-ok-file: CLAIM-773 CLAIM-186 CLAIM-176 CLAIM-705 CLAIM-782 — Proposed; the model this extends, and the claims it bears on -->
+<!-- inactive-ok-file: CLAIM-186 CLAIM-176 CLAIM-782 — Proposed; the model this extends, and the claims it bears on -->
 
 # CLAIM-777: Drift grows hyperbolically with arrival/anchoring
 

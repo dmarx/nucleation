@@ -44,7 +44,7 @@ corroborates:
 - CLAIM-162
 ---
 <!-- inactive-ok-file: CASE-382 — new in this batch; the executed study this claim rests on -->
-<!-- inactive-ok-file: CLAIM-358 CLAIM-162 THEORY-070 — Proposed; the claims this finding corroborates and the EVC account fitted, open -->
+<!-- inactive-ok-file: CLAIM-162 — Proposed; the claims this finding corroborates and the EVC account fitted, open -->
 
 # CLAIM-981: Effort cost of control fits discounting
 

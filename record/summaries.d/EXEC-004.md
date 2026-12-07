@@ -26,9 +26,9 @@ bears_on:
 - QUESTION-546
 - QUESTION-545
 ---
-<!-- inactive-ok-file: SYNTHESIS-127 SYNTHESIS-122 CLAIM-1593 — Proposed; the account this summarizes, the exchange account that maps the framing claim, and the claim filed for this summary -->
-<!-- inactive-ok-file: CLAIM-1414 CLAIM-1439 CLAIM-1416 CLAIM-1370 CLAIM-1356 CLAIM-1350 CLAIM-1432 CLAIM-1355 CLAIM-1453 CLAIM-1173 CLAIM-754 CLAIM-1326 — Proposed; the claims the summary reports, cited where it reports them -->
-<!-- inactive-ok-file: TERM-185 TERM-180 TERM-189 TERM-167 — Proposed; the record's terms the summary is stated in, cited at first use -->
+<!-- inactive-ok-file: SYNTHESIS-127 SYNTHESIS-122 — Proposed; the account this summarizes, the exchange account that maps the framing claim, and the claim filed for this summary -->
+<!-- inactive-ok-file: CLAIM-1414 CLAIM-1416 CLAIM-1453 — Proposed; the claims the summary reports, cited where it reports them -->
+<!-- inactive-ok-file: TERM-180 TERM-167 — Proposed; the record's terms the summary is stated in, cited at first use -->
 
 # EXEC-004: Governing possibility
 

@@ -60,7 +60,6 @@ summary: >-
   at A83 of the exchange "Branch · Branch · Propose Executive Summaries");
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1390 CASE-348 CLAIM-928 — Proposed; the premise this claim rests on, and the run and claim that narrow it -->
 
 # CLAIM-1647: An organization's alignment capacity can outlast its model
 

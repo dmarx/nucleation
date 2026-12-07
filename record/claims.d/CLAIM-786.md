@@ -63,7 +63,6 @@ summary: >-
   which reads it as engineering being a kind of inquiry. The account is the
   assistant's (Claude, in this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: THEORY-1797 CLAIM-784 — Proposed; the reading and the entries filed with this on 2026-11-21 -->
 
 # CLAIM-786: Building is a method of inquiry
 

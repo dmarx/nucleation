@@ -59,7 +59,7 @@ summary: >-
   exchange "Branch · Branch · Propose Executive Summaries"); adopting it is
   the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-732 CLAIM-511 ARG-042 — Proposed, disclaimed or Rejected; a premise, and the limit this claim stays within -->
+<!-- inactive-ok-file: CLAIM-511 ARG-042 — Proposed, disclaimed or Rejected; a premise, and the limit this claim stays within -->
 
 # CLAIM-1641: A corrigible model does not make a correctable organization
 

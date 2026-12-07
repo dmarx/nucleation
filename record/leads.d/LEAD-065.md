@@ -41,7 +41,6 @@ summary: >-
   recovery when rare. Named in [QUESTION-132](../questions.d/QUESTION-132.md). Filed by the backlog audit of
   2026-11-19.
 ---
-<!-- inactive-ok-file: CASE-313 CLAIM-875 — Proposed, filed 2026-11-22 by LEAD-065's study and cited in the note of that date -->
 
 # LEAD-065: Remove core units from Ito and Kaneko's core-periphery system and see whether the periphery refills the core
 

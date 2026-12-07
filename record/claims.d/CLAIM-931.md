@@ -70,8 +70,6 @@ summary: >-
   does for [QUESTION-121](../questions.d/QUESTION-121.md) are left to the owner. The wording is the
   assistant's (Claude, in this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CASE-353 — new; the study this claim grounds on, filed in the same contribution -->
-<!-- inactive-ok-file: TERM-147 — new on staging; the distinction between senses of independent scoring filed for LEAD-121 -->
 
 # CLAIM-931: Unset scores keep the loop from locking in
 

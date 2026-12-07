@@ -59,7 +59,6 @@ summary: >-
   the exchange "Memes, Contracts, and Systemic Normativity"); adopting it
   is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-741 — not in force; named in the line-hygiene history note as relation targets -->
 
 <!-- inactive-ok-file: LIT-3256 — Proposed, Deferred or new; filed or registered with the exchange 'Memes, Contracts, and Systemic Normativity', cited whatever their standing -->
 
@@ -118,7 +117,6 @@ Proposed, in A's voice, narrowed by the gap fill.
 
 ## Note of 2026-11-24: what it says of the owner's service-level agreements, the closing pass
 
-<!-- inactive-ok-file: CLAIM-1267 TERM-174 — Proposed; filed from the same exchange -->
 
 The owner's U14 ([CLAIM-1293](CLAIM-1293.md)) proposed that contracts such as
 service-level agreements can operationalize standing through their

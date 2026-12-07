@@ -37,7 +37,6 @@ summary: >-
   by another's veto and resources). The wording is the reader's; adopting
   it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-736 — Proposed; cited with their standing, entries this reading bears on or files -->
 
 # THEORY-1968: Participation is meaningful as it shifts power
 

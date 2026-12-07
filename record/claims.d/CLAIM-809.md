@@ -92,12 +92,10 @@ bears_on:
 - QUESTION-507
 ---
 <!-- inactive-ok-file: THEORY-2179 — Proposed; the reading of Bak, Tang and Wiesenfeld cited in the note of 2026-11-22 -->
-<!-- inactive-ok-file: CLAIM-814 ARG-148 — filed with this claim from the same exchange, Open or Proposed -->
 <!-- inactive-ok-file: LIT-2991 until 2027-05-22 — Unavailable since 2026-11-22, registered 2026-11-21 from the exchange; read through its companion -->
-<!-- inactive-ok-file: THEORY-2204 ARG-196 ARG-199 — Proposed or new; the companion's reading, the supplement and their arguments, 2026-11-22 -->
-<!-- inactive-ok-file: THEORY-2168 ARG-163 LIT-3028 — Proposed, Deferred or new; the finite-window reading, its argument and the work it names, 2026-11-22 -->
-<!-- inactive-ok-file: THEORY-2158 ARG-128 — Proposed; the reading of Dambre and colleagues and its argument, 2026-11-21 -->
-<!-- inactive-ok-file: CLAIM-769 — Proposed, bearing on the claim -->
+<!-- inactive-ok-file: ARG-196 ARG-199 — Proposed or new; the companion's reading, the supplement and their arguments, 2026-11-22 -->
+<!-- inactive-ok-file: ARG-163 LIT-3028 — Proposed, Deferred or new; the finite-window reading, its argument and the work it names, 2026-11-22 -->
+<!-- inactive-ok-file: ARG-128 — Proposed; the reading of Dambre and colleagues and its argument, 2026-11-21 -->
 <!-- inactive-ok-file: NOTE-2292 — Skimmed; the passage of Calvet, Reulet and Rouat read 2026-11-22 -->
 
 # CLAIM-809: Criticality reshapes, not raises, computation

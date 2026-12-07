@@ -36,7 +36,7 @@ summary: >-
   session); adopting it is the owner's call.
 ---
 <!-- inactive-ok-file: CLAIM-1578 CLAIM-1716 — Proposed, Rejected or new; entries this filing cites as open -->
-<!-- inactive-ok-file: TERM-185 CLAIM-1776 — Proposed; the neighbouring term and the bound the definition uses -->
+<!-- inactive-ok-file: CLAIM-1776 — Proposed; the neighbouring term and the bound the definition uses -->
 
 # TERM-238: developmental causal resolution
 

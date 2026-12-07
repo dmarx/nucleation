@@ -52,7 +52,6 @@ summary: >-
   session); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-1012 ARG-230 — Proposed; the formulation this analyses and the argument for it, filed with it -->
 
 # CLAIM-1032: Interrogation is a game only with shared state
 

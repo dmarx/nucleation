@@ -50,7 +50,6 @@ summary: >-
   luria's decision record.
 ---
 
-<!-- inactive-ok-file: CLAIM-1234 CLAIM-1300 — Proposed; filed with this claim from the same exchange -->
 
 # CLAIM-1247: Luria was extracted from a webapp project
 

@@ -44,7 +44,7 @@ summary: >-
   2026-12-02). The wording is the assistant's (Claude, in this session);
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: LIT-3629 CLAIM-1400 CLAIM-1636 CLAIM-1815 THEORY-2407 THEORY-2419 — Deferred or Proposed; the unread source and the entries the expected account is read against -->
+<!-- inactive-ok-file: LIT-3629 CLAIM-1815 THEORY-2407 THEORY-2419 — Deferred or Proposed; the unread source and the entries the expected account is read against -->
 
 # THEORY-2559: Advanced AI can be delivered as comprehensive services bounded in task, time and resources, without a unitary agent
 

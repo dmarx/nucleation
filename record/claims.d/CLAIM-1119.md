@@ -58,7 +58,6 @@ summary: >-
   cheaper than another for some questions. The wording is A's (ChatGPT's, at A56 of the exchange "Explain First Contact RL"); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-1148 CLAIM-1004 — Proposed; the premise, A54's levels of preservation and the owner's U28 -->
 
 # CLAIM-1119: Alternative perspectives are legibility regimes
 

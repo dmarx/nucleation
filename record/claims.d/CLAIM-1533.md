@@ -56,7 +56,6 @@ summary: >-
   problem". The wording is A's (ChatGPT, in the exchange "Explain Questions Answer Game"); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-1530 CLAIM-1528 — filed from the same exchange, Proposed, Open or Deferred -->
 
 # CLAIM-1533: A producer charged only for its own verification verifies less than the organization needs
 

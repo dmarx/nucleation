@@ -71,7 +71,7 @@ summary: >-
   is A's; adopting it is the owner's call.
 ---
 <!-- inactive-ok-file: CLAIM-746 — filed from the same exchange, Proposed or new -->
-<!-- inactive-ok-file: CLAIM-680 CLAIM-682 ARG-058 TERM-124 — Proposed; the record's nearest entries, cited with their standing -->
+<!-- inactive-ok-file: CLAIM-680 ARG-058 TERM-124 — Proposed; the record's nearest entries, cited with their standing -->
 
 # CLAIM-737: Limiting rightly and who may limit are separate
 

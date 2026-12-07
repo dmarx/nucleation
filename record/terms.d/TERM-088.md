@@ -73,10 +73,8 @@ draws_on:
 - THEORY-1276
 - THEORY-1288
 ---
-<!-- inactive-ok-file: TERM-098 — Proposed; cited in the note of 2026-11-07 -->
 <!-- inactive-ok-file: CLAIM-167 CLAIM-170 CLAIM-544 — Proposed, Open, Deferred or new; cited from U27–U33 of the exchange "Assess SDT Coverage" as open -->
 <!-- inactive-ok-file: CLAIM-157 — Proposed, Open or new; the entries this term serves -->
-<!-- inactive-ok-file: CLAIM-1175 — new; A15's revised account of the self, cited in the note of 2026-11-22 -->
 
 # TERM-088: individuation
 

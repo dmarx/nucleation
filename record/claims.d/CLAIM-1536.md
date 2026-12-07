@@ -62,8 +62,7 @@ summary: >-
 
 <!-- inactive-ok-file: CLAIM-1572 — not in force; named in the line-hygiene history note as relation targets -->
 
-<!-- inactive-ok-file: CLAIM-1540 DISTINCTION-009 CLAIM-1532 — filed from the same exchange, Proposed, Open or Deferred -->
-<!-- inactive-ok-file: CLAIM-657 — Proposed, Deferred or Skimmed; the held entries it names -->
+<!-- inactive-ok-file: DISTINCTION-009 CLAIM-1532 — filed from the same exchange, Proposed, Open or Deferred -->
 
 # CLAIM-1536: Correct artifacts do not make an adequate collection
 

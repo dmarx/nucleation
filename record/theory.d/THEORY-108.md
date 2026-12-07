@@ -52,7 +52,6 @@ bears_on:
 - QUESTION-069
 ---
 <!-- inactive-ok-file: CASE-385 — new; LEAD-157's executed study, its finding and the two alternative readings, filed 2026-11-22 -->
-<!-- inactive-ok-file: THEORY-2171 — Proposed, Deferred or new; the readings of 2026-11-22 and the entries they bear on -->
 <!-- inactive-ok-file: THEORY-078 — Proposed; named in Connections for what endpoint curvature measures, nothing here rests on them -->
 
 # THEORY-108: Connectivity, not flatness, predicts accuracy

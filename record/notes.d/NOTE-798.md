@@ -30,7 +30,7 @@ summary: >-
   move it to subtler steering, and sycophancy and toxicity benchmarks
   miss it.
 ---
-<!-- inactive-ok-file: THEORY-258 THEORY-235 THEORY-225 — Proposed; the theory filed from this reading, and the accounts of manipulation it is read against, open -->
+<!-- inactive-ok-file: THEORY-235 THEORY-225 — Proposed; the theory filed from this reading, and the accounts of manipulation it is read against, open -->
 
 # NOTE-798: Williams et al. — Targeted manipulation and deception when optimizing LLMs for user feedback
 

@@ -59,10 +59,9 @@ summary: >-
   downstream. The claim is the owner's; the filing's wording.
 ---
 <!-- inactive-ok-file: CLAIM-1436 — Proposed; cited in the note of 2026-12-06 -->
-<!-- inactive-ok-file: CLAIM-1528 — Proposed; cited in the note of 2026-12-02 -->
 
-<!-- inactive-ok-file: CLAIM-1405 CLAIM-1244 CLAIM-705 THEORY-1651 — Proposed, Deferred or Skimmed; the held entries it names -->
-<!-- inactive-ok-file: CLAIM-1539 CLAIM-1542 CLAIM-730 CLAIM-1524 — Proposed; cited in the note of 2026-12-02 -->
+<!-- inactive-ok-file: CLAIM-1405 THEORY-1651 — Proposed, Deferred or Skimmed; the held entries it names -->
+<!-- inactive-ok-file: CLAIM-1539 CLAIM-1542 CLAIM-730 — Proposed; cited in the note of 2026-12-02 -->
 
 # CLAIM-1530: Cheap generation moves the work of showing that a problem was solved from the producer to the reviewer
 

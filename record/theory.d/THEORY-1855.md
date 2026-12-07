@@ -28,7 +28,6 @@ summary: >-
   self-tracking penalty. A stand-in for [LIT-2606](../literature.d/LIT-2606.md); corroborates
   [CLAIM-677](../claims.d/CLAIM-677.md).
 ---
-<!-- inactive-ok-file: CLAIM-677 — filed from the exchange "Analyze technological civilization trap" or its readings of 2026-11-13, Proposed -->
 <!-- inactive-ok-file: LIT-2606 — filed from the exchange "Analyze technological civilization trap" or its readings of 2026-11-13, Unavailable -->
 
 # THEORY-1855: Solutionism leaves structural causes untouched

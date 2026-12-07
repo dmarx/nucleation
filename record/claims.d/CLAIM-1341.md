@@ -54,7 +54,6 @@ summary: >-
   (ChatGPT, in the exchange 'Memes, Contracts, and Systemic Normativity');
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-358 — Proposed; cited as filed or held beside this entry, whatever its standing -->
 
 # CLAIM-1341: A heuristic can be a compiled contract
 
@@ -106,7 +105,6 @@ biases".
 
 ## Note of 2026-11-24: the same idea filed earlier, the closing pass
 
-<!-- inactive-ok-file: CLAIM-1303 — Proposed; filed from the same exchange -->
 
 A16 §9's "compiled result of previous governance work" is A13 §VI's
 "amortized governance", held as [CLAIM-1303](CLAIM-1303.md) from A12 and A13: a

@@ -41,7 +41,6 @@ summary: >-
   of each other" is not an equivalence. The wording is A's; adopting it is
   the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-646 — Proposed; the claim this construction grounds, filed with it -->
 
 # CASE-236: Chain and complete graph on n + 1 configurations
 

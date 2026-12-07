@@ -66,7 +66,7 @@ summary: >-
   Normativity'); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: TERM-066 CLAIM-624 CLAIM-1279 THEORY-145 — Proposed; the term this extends, the held claim on occlusion, the claims filed with this from A22, and Argyris's account of self-sealing -->
+<!-- inactive-ok-file: TERM-066 CLAIM-624 — Proposed; the term this extends, the held claim on occlusion, the claims filed with this from A22, and Argyris's account of self-sealing -->
 
 # CLAIM-1231: Normative capture is self-sealing
 

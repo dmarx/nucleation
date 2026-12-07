@@ -47,7 +47,6 @@ summary: >-
   and desire-fulfilment (pp. 199–200).
 ---
 
-<!-- inactive-ok-file: THEORY-025 — Proposed; named in the dated note of 2026-10-16 as citing this paper, nothing in the reading rests on it -->
 
 # NOTE-263: The Possibility of Social Choice
 

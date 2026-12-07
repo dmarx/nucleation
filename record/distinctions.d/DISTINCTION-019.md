@@ -68,7 +68,7 @@ line:
 - will-organization
 - rightful-power
 ---
-<!-- inactive-ok-file: TERM-229 TERM-239 TERM-213 TERM-214 CLAIM-1616 DISTINCTION-015 TERM-248 TERM-066 TERM-193 CLAIM-1608 CLAIM-746 — Proposed or new; entries this filing cites as open -->
+<!-- inactive-ok-file: TERM-229 TERM-239 DISTINCTION-015 TERM-248 TERM-066 CLAIM-746 — Proposed or new; entries this filing cites as open -->
 
 # DISTINCTION-019: Practical authority, a grant of authority, claimed precedence and legitimate jurisdiction can each come apart
 

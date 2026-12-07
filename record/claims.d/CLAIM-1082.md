@@ -63,7 +63,6 @@ summary: >-
   call.
 ---
 
-<!-- inactive-ok-file: SYNTHESIS-123 — Proposed; the account filed with this claim -->
 
 # CLAIM-1082: Slowed operation: easier pushed, slower governed
 

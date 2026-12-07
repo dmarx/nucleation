@@ -41,7 +41,7 @@ summary: >-
   [CLAIM-227](../claims.d/CLAIM-227.md), [CLAIM-084](../claims.d/CLAIM-084.md) and [QUESTION-076](../questions.d/QUESTION-076.md). Filed by the backlog audit of
   2026-11-19.
 ---
-<!-- inactive-ok-file: CLAIM-054 CLAIM-068 CLAIM-084 — Proposed; cited in the backlog audit of 2026-11-19 -->
+<!-- inactive-ok-file: CLAIM-054 CLAIM-084 — Proposed; cited in the backlog audit of 2026-11-19 -->
 
 # LEAD-162: Construct and validate a measure of footing and stance: a definition given to judges, reliability between and within judges at a target fixed in advance, and known-groups validity on reattributed sentences
 

@@ -69,7 +69,7 @@ works:
 - governance-of-possibility
 ---
 
-<!-- inactive-ok-file: TERM-167 THEORY-1052 — Proposed; cited in this filing of 2026-11-22 (second share) -->
+<!-- inactive-ok-file: TERM-167 — Proposed; cited in this filing of 2026-11-22 (second share) -->
 
 # CLAIM-1066: Slow modes carry identity, must stay controllable
 
@@ -119,7 +119,6 @@ slowness and not controllability, the claim fails.
 
 ## Note of 2026-11-23: what holds it back
 
-<!-- inactive-ok-block: CLAIM-1104 CLAIM-758 CLAIM-1070 — Proposed; what holds it and what it holds -->
 Its third clause, that the appropriate stabilization is indexed to the
 timescales of the demands, is [CLAIM-1104](CLAIM-1104.md)'s central clause, and CLAIM-
 tmph25dl is Proposed, waiting on [CLAIM-478](CLAIM-478.md) and [CLAIM-758](CLAIM-758.md). Its other unheld
@@ -128,7 +127,6 @@ premise, [CLAIM-1192](CLAIM-1192.md), went Active at the status review of 2026-1
 
 ## Note of 2026-11-23: the manuscript governance-of-possibility
 
-<!-- inactive-ok-block: CLAIM-1070 — Proposed; the work and the components it restates -->
 Restatement. The central formulation of the owner's manuscript (ADR-
 tmpsfjxu, A48 §15), "adaptive governance as the maintained viability of a
 demand-appropriate temporal response repertoire", restates this claim with

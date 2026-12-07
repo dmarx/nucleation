@@ -47,7 +47,6 @@ summary: >-
   regions, and a proposed simulation that uses it. Not run. The wording is
   A's; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-555 — Proposed; the tolerance-indexed acceptance sets the construction uses -->
 
 # CASE-249: Tolerance-indexed pass rate for demands
 

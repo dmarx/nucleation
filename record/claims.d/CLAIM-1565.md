@@ -67,7 +67,7 @@ summary: >-
   The wording is A's (ChatGPT, in the exchange "Hyper Palatable Foods
   Explained"); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-748 CLAIM-731 CLAIM-1117 CLAIM-1265 CLAIM-1558 — Proposed; the held neighbours, and entries filed from the same exchange -->
+<!-- inactive-ok-file: CLAIM-731 — Proposed; the held neighbours, and entries filed from the same exchange -->
 
 # CLAIM-1565: Affective costs can put contestation out of a member's reach without changing its merits
 

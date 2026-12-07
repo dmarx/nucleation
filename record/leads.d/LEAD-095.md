@@ -35,7 +35,6 @@ summary: >-
   only analogues, never a measured effect of withdrawal. Named in
   [QUESTION-398](../questions.d/QUESTION-398.md) and [QUESTION-397](../questions.d/QUESTION-397.md). Filed by the backlog audit of 2026-11-19.
 ---
-<!-- inactive-ok-file: CASE-308 CLAIM-865 — new; the executed study and claim of 2026-11-22 -->
 
 # LEAD-095: Build a small stochastic assembly model in which support can be withdrawn at chosen intermediate states and the nucleus's relations switched on as a state and as a rate modifier separately
 

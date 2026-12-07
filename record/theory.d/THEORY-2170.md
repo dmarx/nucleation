@@ -40,7 +40,7 @@ summary: >-
   [CLAIM-799](../claims.d/CLAIM-799.md)'s narrow point that the spiked picture of learned features is
   a theorem, and qualifies it ([ARG-166](../arguments.d/ARG-166.md)).
 ---
-<!-- inactive-ok-file: CLAIM-799 ARG-166 — Proposed or new; the claim this reading bears on and the argument for its support -->
+<!-- inactive-ok-file: ARG-166 — Proposed or new; the claim this reading bears on and the argument for its support -->
 
 # THEORY-2170: One update step leaves a spiked weight bulk
 

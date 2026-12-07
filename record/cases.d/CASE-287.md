@@ -55,7 +55,6 @@ summary: >-
   Fictional, with illustrative parameters. Proposed because the
   constructions are A's; adopting them is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-748 CLAIM-724 — filed from the same exchange, Proposed or new -->
 
 # CASE-287: Same claim, two procedural paths
 

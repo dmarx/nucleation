@@ -248,7 +248,6 @@ proposal and its operational definition of a change of cover; it stays
 interpretive. Its title names the two premises as what the proposal starts
 from, and its conclusion is the proposal, so it was kept.
 
-<!-- inactive-ok-file: CLAIM-1243 — Proposed; filed or cited in the note of 2026-11-24 from the exchange 'Memes, Contracts, and Systemic Normativity', cited with their standing -->
 
 ## Note of 2026-11-24: the exchange 'Memes, Contracts, and Systemic Normativity', A32, a loose citation
 

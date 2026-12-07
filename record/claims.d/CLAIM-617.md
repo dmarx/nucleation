@@ -74,7 +74,6 @@ works:
 ---
 <!-- inactive-ok-file: CLAIM-426 — Proposed; the reflexive mechanism this claim combines -->
 <!-- inactive-ok-file: ARG-067 — Proposed; the argument from the study to this claim, cited as open -->
-<!-- inactive-ok-file: CASE-223 — filed from the same exchange, Proposed; the study that would test this claim -->
 
 # CLAIM-617: Judging succession helps make succession
 
@@ -129,7 +128,7 @@ The claim is causal, and its ground [CASE-223](../cases.d/CASE-223.md) is a prop
 
 ## Note of 2026-11-23: the study run on public records
 
-<!-- inactive-ok-block: CASE-411 CLAIM-1067 CLAIM-1154 — new, Proposed; the run and its two readings -->
+<!-- inactive-ok-block: CLAIM-1067 CLAIM-1154 — new, Proposed; the run and its two readings -->
 [CASE-411](../cases.d/CASE-411.md) ran the study on public records. Its result on this claim
 is neutral: the records cannot time verdicts apart from migration,
 because independent verdicts appear in them only as the stated reasons for

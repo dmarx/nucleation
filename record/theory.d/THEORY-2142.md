@@ -37,8 +37,6 @@ summary: >-
   that semicontraction is a statement about forgetting off a kernel, not
   about what is kept on it. Proposed until its promote_when is met.
 ---
-<!-- inactive-ok-file: THEORY-2044 — Proposed; cited in the readings of 2026-11-21 -->
-<!-- inactive-ok-file: THEORY-2143 — Proposed, Deferred or new; filed in this contribution of 2026-11-21 or the ones it builds on -->
 
 # THEORY-2142: Ergodicity coefficients are induced seminorms
 

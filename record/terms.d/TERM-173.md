@@ -41,7 +41,6 @@ summary: >-
   inadequate even before anyone attempts to optimize it." The forms are
   A's wording; adopting the term is the owner's call.
 ---
-<!-- inactive-ok-file: TERM-108 TERM-179 TERM-170 CLAIM-1334 — Proposed; the entries holding the term's forms and its neighbours -->
 
 # TERM-173: measurement naivety
 

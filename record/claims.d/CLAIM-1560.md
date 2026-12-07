@@ -59,7 +59,6 @@ summary: >-
   exchange "Hyper Palatable Foods Explained"); adopting it is the owner's
   call.
 ---
-<!-- inactive-ok-file: CLAIM-1565 — not in force; named in the line-hygiene history note as relation targets -->
 <!-- inactive-ok-file: CLAIM-1471 CLAIM-1563 — Proposed; filed from the same exchange -->
 <!-- inactive-ok-file: CLAIM-710 CLAIM-731 — Proposed; the held friction claims -->
 

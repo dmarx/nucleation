@@ -93,11 +93,10 @@ complements:
 - CLAIM-451
 - CLAIM-553
 ---
-<!-- inactive-ok-file: CLAIM-545 — Proposed, Deferred, Unavailable or new; cited from the exchange "Organizational Nucleation and SLT" of 2026-11-04 as open -->
-<!-- inactive-ok-file: THEORY-040 THEORY-142 CLAIM-162 CLAIM-362 CLAIM-358 — Proposed; the objection's grounds and the claims it bears on, open -->
+<!-- inactive-ok-file: THEORY-040 CLAIM-162 — Proposed; the objection's grounds and the claims it bears on, open -->
 <!-- inactive-ok-file: CLAIM-016 — Deferred; the set-aside claim whose manipulation defeater this repeats -->
 <!-- inactive-ok-file: ARG-030 — Proposed; the argument this claim's support verdict moved to, which it undercuts -->
-<!-- inactive-ok-file: CLAIM-1559 CLAIM-1564 CLAIM-1557 — Proposed or Open; filed from the exchange "Hyper Palatable Foods Explained" on 2026-11-28 -->
+<!-- inactive-ok-file: CLAIM-1564 — Proposed or Open; filed from the exchange "Hyper Palatable Foods Explained" on 2026-11-28 -->
 
 # CLAIM-364: Silenced and negotiating processes look alike
 

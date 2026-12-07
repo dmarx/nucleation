@@ -49,7 +49,7 @@ summary: >-
   construction is A's (ChatGPT, at A43 of the exchange "Contemporary
   Advertising Ecosystem"); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1252 CLAIM-1390 CLAIM-1895 — Proposed or new; the claims and question the construction instances -->
+<!-- inactive-ok-file: CLAIM-1895 — Proposed or new; the claims and question the construction instances -->
 
 # CASE-472: Liquid-democratic YouTube advertising: scoped delegation of advertising judgment and an auction confined to the authorized set
 

@@ -73,7 +73,6 @@ summary: >-
   The wording is A's (ChatGPT, in the exchange 'Memes, Contracts, and
   Systemic Normativity'); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-713 — Proposed or new; this filing's entries and the held entries it maps to, cited with their standing -->
 
 # CLAIM-1265: Obligation constrains exit, it is not a cost
 

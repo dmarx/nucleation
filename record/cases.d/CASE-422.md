@@ -44,7 +44,6 @@ summary: >-
   carried over from slavery. Standing documented, for the events; the
   readings of them are the entries that cite the case.
 ---
-<!-- inactive-ok-file: CLAIM-1284 ARG-256 — Proposed or new; the claims this case illustrates, the argument on it and the lead that would check it -->
 
 # CASE-422: US race-based power after abolition
 

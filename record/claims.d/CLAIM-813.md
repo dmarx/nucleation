@@ -73,8 +73,7 @@ summary: >-
   Laws", A39); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: TERM-135 CASE-302 CLAIM-812 CLAIM-808 — Proposed or new, or Deferred works not yet read; filed with this claim -->
-<!-- inactive-ok-file: ARG-133 THEORY-2155 THEORY-2156 — Proposed or Rejected entries filed on 2026-11-21 from the exchange "Rich Get Richer Power Laws" and from the readings of its works, or Deferred works not yet read -->
+<!-- inactive-ok-file: CLAIM-808 — Proposed or new, or Deferred works not yet read; filed with this claim -->
 
 <!-- inactive-ok-file: THEORY-2167 — Proposed or new; the reading of the 2023 review by Quinn and colleagues, 2026-11-22 -->
 

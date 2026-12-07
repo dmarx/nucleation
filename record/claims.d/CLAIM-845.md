@@ -44,7 +44,7 @@ summary: >-
   A7 §4. The wording is the assistant's (Claude, in this session);
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-840 CLAIM-829 CASE-303 CASE-305 CLAIM-769 — Proposed or new; the owner's conjecture, the other reading, the cases and argument filed with it, and held entries cited as contrasts -->
+<!-- inactive-ok-file: CLAIM-840 CLAIM-829 — Proposed or new; the owner's conjecture, the other reading, the cases and argument filed with it, and held entries cited as contrasts -->
 
 # CLAIM-845: Bulk-and-tail as support gap is not criticality
 

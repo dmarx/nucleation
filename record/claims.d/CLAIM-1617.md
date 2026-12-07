@@ -62,7 +62,7 @@ summary: >-
   A's (ChatGPT, at A71 of the exchange "Branch · Branch · Propose
   Executive Summaries"); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-711 CLAIM-1449 CLAIM-1524 — Proposed; the interruptibility, delegated-upkeep and costly-evaluation claims it joins -->
+<!-- inactive-ok-file: CLAIM-711 CLAIM-1449 — Proposed; the interruptibility, delegated-upkeep and costly-evaluation claims it joins -->
 
 # CLAIM-1617: Acquired governance can make further delegation appropriate, with its requirements kept
 

@@ -36,7 +36,7 @@ summary: >-
   after the turns on autonomy, intention and sovereignty. The wording is
   A's; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-174 CLAIM-545 CLAIM-1708 — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- inactive-ok-file: CLAIM-174 CLAIM-1708 — Proposed, Rejected or new; entries this filing cites as open -->
 
 # CLAIM-1750: Delegated realization of a will, a constituted will and a reflexively governed will are distinct achievements, and the first does not establish the second
 

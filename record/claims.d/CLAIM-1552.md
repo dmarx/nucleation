@@ -58,7 +58,7 @@ summary: >-
   call.
 ---
 
-<!-- inactive-ok-file: CLAIM-1320 CLAIM-680 THEORY-1968 — Proposed, Deferred, Unfetched or new; filed or cited in the filing of 2026-11-28 from the exchange "Hyper Palatable Foods Explained" -->
+<!-- inactive-ok-file: CLAIM-680 THEORY-1968 — Proposed, Deferred, Unfetched or new; filed or cited in the filing of 2026-11-28 from the exchange "Hyper Palatable Foods Explained" -->
 
 # CLAIM-1552: Concern for a constituent and the constituent's authority vary independently
 

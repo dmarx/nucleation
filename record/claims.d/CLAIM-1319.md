@@ -66,7 +66,7 @@ summary: >-
   test. The wording is A's (ChatGPT, in the exchange 'Memes, Contracts, and
   Systemic Normativity'); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: ARG-246 CLAIM-891 CLAIM-1156 TERM-116 — Proposed or new; this filing's entries and the held entries it maps to, cited with their standing -->
+<!-- inactive-ok-file: CLAIM-891 — Proposed or new; this filing's entries and the held entries it maps to, cited with their standing -->
 
 # CLAIM-1319: Invoking a relationship can change it
 

@@ -32,7 +32,6 @@ summary: >-
   (ChatGPT, at A7 of the exchange "Universal Memory Schema Argument");
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1595 CLAIM-1637 — Proposed or Open; the entries this lead would advance or cites -->
 
 # LEAD-400: Compare parametric, representational and combined adaptation of one pretrained model at matched budgets, with a size control, by what each costs to reach a declared target
 

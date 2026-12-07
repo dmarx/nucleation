@@ -66,7 +66,6 @@ summary: >-
   account is the assistant's (Claude, in this session); adopting it is the
   owner's call.
 ---
-<!-- inactive-ok-file: THEORY-1374 CLAIM-786 — Proposed or Active; held entries this joins, and those filed with it on 2026-11-21 -->
 
 # CLAIM-784: Engineering is a form of inquiry
 

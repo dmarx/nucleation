@@ -45,7 +45,6 @@ summary: >-
   seeds for the reset. Proposed: single-author, unreplicated, mixing
   unproved.
 ---
-<!-- inactive-ok-file: THEORY-2015 THEORY-2027 — Proposed; cited in this filing of 2026-11-19 -->
 
 # THEORY-1353: Circuits form when last parts align at once
 

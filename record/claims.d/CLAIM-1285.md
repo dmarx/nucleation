@@ -66,7 +66,7 @@ summary: >-
   the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-136 CLAIM-137 CLAIM-142 CLAIM-417 CLAIM-1227 CLAIM-1278 — Proposed, Deferred or Rejected; entries filed from the exchange 'Memes, Contracts, and Systemic Normativity' and held entries it is read against, cited whatever their standing -->
+<!-- inactive-ok-file: CLAIM-136 CLAIM-137 CLAIM-142 CLAIM-417 — Proposed, Deferred or Rejected; entries filed from the exchange 'Memes, Contracts, and Systemic Normativity' and held entries it is read against, cited whatever their standing -->
 
 # CLAIM-1285: Memetic fidelity as preserved relations
 
@@ -124,7 +124,6 @@ transmitted perspective, descent and resemblance.
   position what [CLAIM-136](CLAIM-136.md) holds as a Proposed thesis.
 
 ## Note of 2026-11-25: fidelity against convergence, from the manuscript governance-of-becoming, Article 7
-<!-- inactive-ok-file: CLAIM-1232 — Proposed; the owner's claim the note says fits the point -->
 
 The manuscript's Article 7 (§7.2, join J7.1) reads this claim's measure of
 success against the record's transport floor. A5 §3 reads success as

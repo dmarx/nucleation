@@ -59,8 +59,6 @@ summary: >-
   incompatibility built in. The wording is the assistant's (Claude, in
   this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CASE-389 — new; the executed study this claim is grounded in, filed by the lead run of 2026-11-23 -->
-<!-- inactive-ok-file: CASE-374 — Proposed; the earlier assembly study, cited for contrast -->
 
 # CLAIM-1085: Seed findings reappear out of sample
 

@@ -57,7 +57,6 @@ summary: A36 of the exchange "Explain First Contact RL" (ChatGPT, second share
   call.
 ---
 
-<!-- inactive-ok-file: CLAIM-916 — Proposed; cited in this filing of 2026-11-22 (second share) -->
 
 # TERM-167: reorganization viability kernel
 
@@ -112,7 +111,6 @@ in M indefinitely.
   [THEORY-134](../theory.d/THEORY-134.md)'s requirement that the constraint set be fixed independently
   of the dynamics.
 
-<!-- inactive-ok-file: CLAIM-1135 CLAIM-1070 — Proposed; filed in this filing of 2026-11-23 (third share) -->
 
 ## Note of 2026-11-23: a second-order version
 
@@ -149,7 +147,7 @@ So V_adm \ V_π is the set of states the arrangement loses by keeping its policy
 
 ## Note of 2026-11-26: the exchange "Alignment consequences brainstorm" (ChatGPT, U1–A4)
 
-<!-- inactive-ok-file: CLAIM-667 CLAIM-1378 — Proposed; the study and the entries of 2026-11-26 that use this kernel -->
+<!-- inactive-ok-file: CLAIM-1378 — Proposed; the study and the entries of 2026-11-26 that use this kernel -->
 
 A2 §6 proposed the governance of possibility as "a formal framework for AI
 control", a reachable set ℛ_T(x, B; 𝒢) of corrective states for a

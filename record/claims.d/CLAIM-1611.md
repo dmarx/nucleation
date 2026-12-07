@@ -57,8 +57,6 @@ summary: >-
   and that no coarse-graining is normatively adequate per se ([CLAIM-348](CLAIM-348.md)),
   but not that no memory schema is task-independently right.
 ---
-<!-- inactive-ok-file: CASE-439 — Proposed; the construction cited for an obstruction that fixing the workload removes -->
-<!-- inactive-ok-file: CLAIM-667 — Proposed; the held neighbour on governed schema change -->
 
 # CLAIM-1611: No memory schema is right for every user: the right one follows the user's demands and evolves with them
 

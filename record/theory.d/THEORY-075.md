@@ -55,7 +55,7 @@ answers:
 ---
 <!-- inactive-ok-file: THEORY-2268 — Proposed; the reading of Leffler, 2026-11-22 -->
 <!-- inactive-ok-file: LIT-599 — Unavailable; the book version of the lectures, named as the unread work that would move this -->
-<!-- inactive-ok-file: THEORY-029 THEORY-047 THEORY-054 THEORY-065 — Proposed; the accounts this one bears on, named in prose, nothing here rests on them -->
+<!-- inactive-ok-file: THEORY-029 THEORY-054 THEORY-065 — Proposed; the accounts this one bears on, named in prose, nothing here rests on them -->
 
 # THEORY-075: Moral obligation follows from valuing humanity
 

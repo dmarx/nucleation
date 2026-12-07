@@ -61,7 +61,6 @@ summary: >-
   parameter point, one system size, 12 seeds. The wording is the
   assistant's (Claude, in this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-875 — new, filed with this case -->
 
 # CASE-313: Removing the core of Ito and Kaneko's network
 

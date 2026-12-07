@@ -32,7 +32,7 @@ summary: >-
   Transfer"); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: TERM-180 CLAIM-722 CLAIM-1198 — Proposed; the neighbouring term and claims, cited with their standing -->
+<!-- inactive-ok-file: TERM-180 — Proposed; the neighbouring term and claims, cited with their standing -->
 
 # TERM-215: effective repair capability
 

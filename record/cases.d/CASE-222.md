@@ -45,8 +45,6 @@ summary: >-
   because no source is read. The analysis's wording is A's; adopting it is
   the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-621 — filed from the same exchange, Proposed -->
-<!-- inactive-ok-file: CLAIM-423 — Proposed; cited for its note declining the owner's U29 cases, nothing here rests on it -->
 
 # CASE-222: The contested expression "anti-vax"
 
@@ -133,4 +131,3 @@ wording of this note is the assistant's (Claude, in this session),
 reporting A's (ChatGPT's) text; adopting what it reports is the owner's
 call.
 
-<!-- inactive-ok-file: CLAIM-1275 — Proposed or Deferred; cited in the note of 2026-11-24 from the exchange 'Memes, Contracts, and Systemic Normativity' (A1–A6), whatever its standing -->

@@ -41,7 +41,6 @@ summary: >-
 <!-- inactive-ok-file: CLAIM-829 CLAIM-832 CLAIM-845 CLAIM-815 — Proposed or new; the claims filed with this case from the same exchange -->
 <!-- inactive-ok-file: THEORY-2177 — Proposed; the reading of Reed and Hughes, 2026-11-22 -->
 
-<!-- inactive-ok-file: THEORY-2168 — Proposed or new; the reading of Azizpour and colleagues, 2026-11-22 -->
 
 # CASE-303: Cascade sizes of a Poisson branching process
 

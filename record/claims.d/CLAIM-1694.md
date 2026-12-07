@@ -58,7 +58,7 @@ summary: >-
   the exchange "Philosophical Discourse on Care Transfer"); adopting it is
   the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1288 CLAIM-713 CLAIM-1528 CLAIM-1567 CLAIM-1456 TERM-180 — Proposed; among A's ten codes and the governing-capability term -->
+<!-- inactive-ok-file: TERM-180 — Proposed; among A's ten codes and the governing-capability term -->
 
 # CLAIM-1694: A service provider can owe the reduction of its own indispensability
 

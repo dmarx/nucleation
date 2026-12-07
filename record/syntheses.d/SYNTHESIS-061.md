@@ -38,7 +38,7 @@ integrates:
 - CASE-004
 - CLAIM-007
 ---
-<!-- inactive-ok-file: CLAIM-001 CLAIM-007 CLAIM-013 CLAIM-029 CLAIM-114 THEORY-250 — Proposed; components and citations, open, with their standing given in the text -->
+<!-- inactive-ok-file: CLAIM-001 CLAIM-007 CLAIM-013 CLAIM-029 THEORY-250 — Proposed; components and citations, open, with their standing given in the text -->
 <!-- inactive-ok-file: CLAIM-100 — Superseded; cited as the history of the theses and claims they were replaced by -->
 
 # SYNTHESIS-061: Diffusion is a test case for pragmatic transport

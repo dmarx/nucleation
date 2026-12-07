@@ -64,7 +64,7 @@ summary: >-
   across levels. The wording is A's (the other assistant in the exchange
   "Rich Get Richer Power Laws", A35); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: ARG-186 THEORY-2185 — Proposed, Deferred or new; the readings of 2026-11-22 (Wang, Wu and Fan; Yang, Steinhardt and Hu; Ansuini and colleagues; Cai and colleagues; Martínez-Sánchez and colleagues), their arguments, and the entries they bear on -->
+<!-- inactive-ok-file: ARG-186 — Proposed, Deferred or new; the readings of 2026-11-22 (Wang, Wu and Fan; Yang, Steinhardt and Hu; Ansuini and colleagues; Cai and colleagues; Martínez-Sánchez and colleagues), their arguments, and the entries they bear on -->
 
 # CLAIM-800: Cone occupancy is not a measure of learning
 

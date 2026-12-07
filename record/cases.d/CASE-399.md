@@ -33,7 +33,7 @@ summary: >-
   (Claude, in this session); adopting it is the owner's call.
 ---
 <!-- inactive-ok-file: TERM-079 THEORY-1737 — Proposed; cited as the criterion applied and as a reading the case draws on, not relied on -->
-<!-- inactive-ok-file: CASE-416 CLAIM-1028 CLAIM-1086 CLAIM-1142 — Proposed; filed by the lead run of 2026-11-23 -->
+<!-- inactive-ok-file: CLAIM-1028 CLAIM-1086 CLAIM-1142 — Proposed; filed by the lead run of 2026-11-23 -->
 
 # CASE-399: The reappointed chief executive
 

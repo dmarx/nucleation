@@ -70,8 +70,7 @@ summary: >-
   [QUESTION-481](../questions.d/QUESTION-481.md). The wording is the assistant's (Claude, in this session);
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CASE-336 CLAIM-908 CLAIM-909 CLAIM-913 CLAIM-911 — new, filed for LEAD-033 -->
-<!-- inactive-ok-file: THEORY-1988 THEORY-1967 CLAIM-720 — Proposed; Wenar, Scanlon's reply, and the record's claim on the limits of delegation -->
+<!-- inactive-ok-file: CLAIM-913 CLAIM-911 — new, filed for LEAD-033 -->
 
 # CLAIM-912: Rejection needs an imported standing principle
 

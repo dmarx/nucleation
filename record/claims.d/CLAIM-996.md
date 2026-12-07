@@ -58,7 +58,6 @@ summary: >-
   unit of authorization. The wording is A's (ChatGPT's, at A56 of the exchange "Explain First Contact RL"); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-1065 CLAIM-732 CLAIM-1016 CASE-386 — Proposed; the owner's thesis this develops, the antecedent, the gap fill and A58's joint relation -->
 
 # CLAIM-996: Permission to inquire is a second-order query
 

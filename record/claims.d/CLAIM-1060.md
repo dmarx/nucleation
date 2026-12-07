@@ -64,7 +64,7 @@ summary: >-
   (ChatGPT, at A52 of the exchange "Explain First Contact RL"); adopting it
   is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1070 ARG-238 CLAIM-755 — Proposed; the claim this complements, the argument for its second clause and the claim that narrows it -->
+<!-- inactive-ok-file: CLAIM-755 — Proposed; the claim this complements, the argument for its second clause and the claim that narrows it -->
 <!-- inactive-ok-file: CLAIM-710 CLAIM-711 TERM-206 — Proposed; held neighbours, and a term filed from the exchange "Hyper Palatable Foods Explained" on 2026-11-28 -->
 
 # CLAIM-1060: Governance allocates resources across time

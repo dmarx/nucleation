@@ -44,7 +44,7 @@ summary: >-
   taste changing); not for curation across scales or recirculation. The
   arithmetic was checked by the assistant (Claude, in this session). The wording is A's (ChatGPT, in the exchange "Explain Questions Answer Game"); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-655 CLAIM-658 CLAIM-1512 — Proposed, Deferred or new; held and new entries cited from the exchange "Explain Questions Answer Game" -->
+<!-- inactive-ok-file: CLAIM-1512 — Proposed, Deferred or new; held and new entries cited from the exchange "Explain Questions Answer Game" -->
 
 # CLAIM-1497: Curatorial favour compounds across scales and generations with no taste changing
 

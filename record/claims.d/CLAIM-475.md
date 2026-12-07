@@ -153,7 +153,7 @@ summary: >-
 bears_on:
 - QUESTION-366
 ---
-<!-- inactive-ok-file: CLAIM-754 CLAIM-755 — Proposed; cited in this filing of 2026-11-19 -->
+<!-- inactive-ok-file: CLAIM-755 — Proposed; cited in this filing of 2026-11-19 -->
 <!-- inactive-ok-file: THEORY-1056 — Proposed, Open or Rejected; cited in the note on the U15–U23 readings, as open -->
 <!-- inactive-ok-file: CLAIM-184 — Proposed; the claims this sits beside, cited as open -->
 <!-- inactive-ok-file: LIT-1643 LIT-1662 LIT-1060 — Deferred or Unavailable; registered from the exchange, unread, cited for what they are standardly cited for -->
@@ -371,7 +371,6 @@ committed to a framework that it has decreasing capacity to reconsider."
 That is an application, not a revision. Mapped, not filed.
 
 ## Note of 2026-11-17: an objection that cannot be formulated, from "Assess Depp Heard Abuse"
-<!-- inactive-ok-file: CLAIM-732 — filed from the exchange "Assess Depp Heard Abuse" on 2026-11-17, Proposed -->
 
 A79 §2 of the exchange "Assess Depp Heard Abuse" (https://chatgpt.com/share/6afcb46d-83a8-83e9-9c85-4a0c3604405b, 2026-11-16) applies this claim to accountability: "**Formulating a question or objection is itself a resource-consuming process.**" With 𝒬_B(K, H) the objections B can formulate within budget K and horizon H, and 𝒬_N^relevant those relevant under N, the failure is 𝒬_N^relevant ⊄ 𝒬_B(K, H): "an institution can impair effective accountability without blocking any complaint that is actually filed." The example: "an employee may be unable to articulate a pattern of discriminatory treatment because the organization records each incident under unrelated categories." A's conclusion: "**A person may have a legally recognized right to contest an action while lacking an adequately supported route through which the action becomes recognizable as contestable.**"
 
@@ -399,7 +398,7 @@ scientist acquires theory, methods and standards together.
 
 ## Note of 2026-11-23: "Explain First Contact RL", U27 to A54
 
-<!-- inactive-ok-block: CLAIM-1060 ARG-238 — new or Proposed; the entries filed from these turns and the claim that narrows one of them -->
+<!-- inactive-ok-block: CLAIM-1060 — new or Proposed; the entries filed from these turns and the claim that narrows one of them -->
 The owner asked at U27 whether asking and answering, both resource-bounded, compete for related resources ([QUESTION-520](../questions.d/QUESTION-520.md)). A52 §1 cites this claim as establishing that "Formulating a question takes time, concepts, memory, and computation", which it does. A52's three-way split of boundedness, coupling and competition is [CLAIM-1157](CLAIM-1157.md); its model of how deep an inquiry should go before execution under a shared deadline is [CLAIM-1008](CLAIM-1008.md); and its thesis that slow organizational modes arise partly to amortize inquiry costs, built on this claim's "stabilized specification is past inquiry stored", is [CLAIM-1060](CLAIM-1060.md), by the inference [ARG-238](../arguments.d/ARG-238.md), which [CLAIM-755](CLAIM-755.md) narrows to the economic sense of slow. No status change.
 
 ## Note of 2026-11-24: the exchange 'Memes, Contracts, and Systemic Normativity', A16 §9 and A18 §8
@@ -420,4 +419,4 @@ heuristics ([CLAIM-1341](CLAIM-1341.md)). Bearing: an instance, a contract as a 
 specification, with [CLAIM-761](CLAIM-761.md)'s stored work and [CLAIM-358](CLAIM-358.md)'s amortized
 accommodation. The claim is unchanged. The wording of this note is the assistant's (Claude, in this session), reporting A's (ChatGPT's) text; adopting what it reports is the owner's call.
 
-<!-- inactive-ok-file: SYNTHESIS-114 CLAIM-358 CLAIM-1341 — Proposed or Deferred; cited in the note of 2026-11-24 from the exchange 'Memes, Contracts, and Systemic Normativity', whatever its standing -->
+<!-- inactive-ok-file: SYNTHESIS-114 — Proposed or Deferred; cited in the note of 2026-11-24 from the exchange 'Memes, Contracts, and Systemic Normativity', whatever its standing -->

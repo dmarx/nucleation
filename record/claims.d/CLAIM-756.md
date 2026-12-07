@@ -73,7 +73,7 @@ summary: >-
 <!-- inactive-ok-file: ADR-144 CLAIM-1758 CLAIM-1771 LEAD-002 TERM-236 THEORY-2075 THEORY-2318 THEORY-2428 THEORY-2432 THEORY-2444 THEORY-2447 THEORY-2452 THEORY-2455 THEORY-2468 — Proposed, Rejected or new; entries this filing cites as open -->
 <!-- inactive-ok-file: THEORY-2437 — Proposed, Rejected or new; entries this filing cites as open -->
 <!-- inactive-ok-file: THEORY-2046 — Proposed; cited in this filing of 2026-11-19 -->
-<!-- inactive-ok-file: ARG-120 CASE-295 — Proposed; cited in this filing of 2026-11-19 -->
+<!-- inactive-ok-file: ARG-120 — Proposed; cited in this filing of 2026-11-19 -->
 
 # CLAIM-756: Acquisitions valued by effects on later ones
 
@@ -128,7 +128,6 @@ Finn, Abbeel and Levine's MAML ([THEORY-2046](../theory.d/THEORY-2046.md)), read
 No status change.
 
 ## Note of 2026-11-19: follow-up turns of "Topological protection explained"
-<!-- inactive-ok-file: CLAIM-754 CLAIM-758 — Proposed or Deferred; cited from the follow-up turns filed 2026-11-19 -->
 
 The second share of the exchange (2026-11-19) adds U34 to U39. At A80 ChatGPT proposed this claim's test: a compositional task family, f = h∘g, where learners matched on first-stage performance (structured, memorizing, shortcut) are compared on the cost of later acquiring h∘g, with an intervention that disrupts the learned representation of g to show it mediates the saving. The owner answered (U37): "I think the pretraining literature ought to already demonstrate this for us." ChatGPT agreed (A82): the basic phenomenon, prior learning making later learning cheaper, is "established background, not ... the novelty we need to prove", and the sharper question is "when the same historically acquired organization both lowers the cost of some future acquisitions and raises the cost of others", which is [CLAIM-754](CLAIM-754.md)'s and [CLAIM-758](CLAIM-758.md)'s. It cited two works, registered and unread: McDermott and colleagues on structure-inducing pre-training ([LIT-2847](../literature.d/LIT-2847.md)) and Anguita and colleagues on how pretraining shapes inductive bias in fine-tuning ([LIT-2861](../literature.d/LIT-2861.md)). If they show what is cited, the claim's possibility has real instances; the claim is about valuation, which they would not test. No status change.
 

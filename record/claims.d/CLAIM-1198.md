@@ -57,7 +57,6 @@ bears_on:
 ---
 
 
-<!-- inactive-ok-file: CLAIM-916 — Proposed; named in its defeater -->
 
 # CLAIM-1198: Conserve capabilities, not current performers
 

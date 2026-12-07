@@ -66,7 +66,7 @@ summary: >-
   the record; the chain as a whole is not, and is listed under "Not
   stated". It maps and adds nothing.
 ---
-<!-- inactive-ok-file: CASE-297 CASE-294 CASE-296 CLAIM-754 CLAIM-755 CLAIM-756 CLAIM-758 CLAIM-762 SYNTHESIS-105 SYNTHESIS-106 SYNTHESIS-108 — Proposed; cited in this filing of 2026-11-19 -->
+<!-- inactive-ok-file: CLAIM-755 SYNTHESIS-105 SYNTHESIS-106 SYNTHESIS-108 — Proposed; cited in this filing of 2026-11-19 -->
 
 # SYNTHESIS-107: Equivalence to capability: a proposed chain
 

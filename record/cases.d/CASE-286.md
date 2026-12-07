@@ -58,8 +58,6 @@ summary: >-
   [CASE-229](CASE-229.md)'s pattern. Proposed because the construction is A's; adopting
   it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-720 CLAIM-741 — filed from the same exchange, Proposed or new -->
-<!-- inactive-ok-file: CASE-229 — Proposed; the record's matched case for recognized against secured -->
 
 # CASE-286: Voluntary submission against alienation
 

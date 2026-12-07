@@ -64,7 +64,6 @@ summary: >-
   and its rates are invented. The wording is the assistant's (Claude, in
   this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-865 — new; the claim this study grounds, filed with it -->
 
 # CASE-308: Scaffold withdrawn from a small assembly model
 

@@ -64,7 +64,7 @@ summary: >-
   owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-415 CLAIM-545 TERM-121 — Proposed; held entries read against the claim -->
+<!-- inactive-ok-file: CLAIM-415 TERM-121 — Proposed; held entries read against the claim -->
 
 # CLAIM-1236: Reflexive self-governance can be seeded
 

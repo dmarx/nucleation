@@ -36,7 +36,6 @@ summary: >-
   it, is open.
 ---
 <!-- inactive-ok-file: THEORY-286 — Proposed; the conjecture that training reaches the endpoint, cited as open -->
-<!-- inactive-ok-file: THEORY-2185 — Proposed, Deferred or new; the readings of 2026-11-22 (Wang, Wu and Fan; Yang, Steinhardt and Hu; Ansuini and colleagues; Cai and colleagues; Martínez-Sánchez and colleagues), their arguments, and the entries they bear on -->
 
 # QUESTION-202: Does neural collapse hold outside its first protocol, under augmentation, label noise, class imbalance and several seeds per setting, and does gradient descent on cross-entropy provably reach it?
 

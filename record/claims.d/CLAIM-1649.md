@@ -61,7 +61,6 @@ summary: >-
   The wording is A's (ChatGPT, at A64 of the exchange "Branch · Branch ·
   Propose Executive Summaries"); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1597 CLAIM-1608 CLAIM-545 — Proposed; the premise and the neighbours it is set beside -->
 
 # CLAIM-1649: Personal LLM alignment is not preference prediction
 

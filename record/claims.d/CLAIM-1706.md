@@ -40,7 +40,7 @@ summary: >-
 complements:
 - CLAIM-1500
 ---
-<!-- inactive-ok-file: CLAIM-1465 CLAIM-1500 — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- inactive-ok-file: CLAIM-1500 — Proposed, Rejected or new; entries this filing cites as open -->
 
 # CLAIM-1706: Manipulation can act on present decisions or on the conditions of future influence, and an adaptive platform that learns a user's susceptibility while changing it couples its own learning to the user's development
 

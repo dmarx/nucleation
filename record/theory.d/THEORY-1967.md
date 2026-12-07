@@ -46,7 +46,6 @@ summary: >-
   [QUESTION-483](../questions.d/QUESTION-483.md). The wording is the reader's; adopting it is the
   owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-735 CLAIM-743 — Proposed or new; the reading and the claims it bears on -->
 
 # THEORY-1967: Contractualism explains rights' Hohfeldian form
 

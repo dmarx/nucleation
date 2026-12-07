@@ -82,7 +82,6 @@ summary: >-
 works:
 - governance-of-possibility
 ---
-<!-- inactive-ok-file: CASE-345 — new; the executed study this claim is grounded in, filed in the same batch -->
 
 # CLAIM-922: Staging creates reachability only if disconnected
 

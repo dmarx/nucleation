@@ -35,7 +35,6 @@ summary: >-
   fits test the power law and not its link to the LLC; Kunin et al. report
   super-diffusion in another regime.
 ---
-<!-- inactive-ok-file: THEORY-209 — Proposed or Open; Kunin's account of the same motion, and the question about timing -->
 
 # THEORY-1272: Late SGD weights drift sub-diffusively
 

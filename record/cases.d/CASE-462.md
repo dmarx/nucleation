@@ -34,7 +34,6 @@ summary: >-
   which the body maps. The wording is A's (ChatGPT, at A1 of the exchange
   "Universal Memory Schema Argument"); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1605 CLAIM-1611 — Proposed; the claim this illustrates and the owner's thesis on inherited ontologies -->
 
 # CASE-462: One proposition under five epistemic attitudes: a memory that keeps only the proposition lets an assistant's suggestion pass for the user's belief
 

@@ -61,7 +61,7 @@ summary: >-
   model, and the loss of control when rates converge is asserted with
   institutional and oncological examples, not shown.
 ---
-<!-- inactive-ok-file: CLAIM-780 CLAIM-770 CLAIM-781 — Proposed; filed in the contribution of 2026-11-20 on hierarchy and hyperbolicity -->
+<!-- inactive-ok-file: CLAIM-781 — Proposed; filed in the contribution of 2026-11-20 on hierarchy and hyperbolicity -->
 
 # THEORY-1558: Hierarchy levels vanish when their rates converge
 

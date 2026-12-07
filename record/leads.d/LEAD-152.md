@@ -73,7 +73,7 @@ three works are Unfetched, and Frischmann and Benesch (2023), named in
 names it. No status or stage is changed here.
 
 ## Note of 2026-11-22: what the lead's run did, and what remains
-<!-- inactive-ok-file: THEORY-2267 CLAIM-705 CLAIM-711 CLAIM-715 CLAIM-731 TERM-125 — Proposed; filed, noted or left by this run -->
+<!-- inactive-ok-file: THEORY-2267 CLAIM-711 CLAIM-715 CLAIM-731 — Proposed; filed, noted or left by this run -->
 
 Carried out on 2026-11-22 by a delegated worker (branch `claude/lead-152-procedural-friction`).
 

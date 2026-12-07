@@ -45,7 +45,7 @@ summary: >-
   2), and corroborates [CLAIM-677](../claims.d/CLAIM-677.md)'s mechanism while arguing against
   its measure ([ARG-108](../arguments.d/ARG-108.md)).
 ---
-<!-- inactive-ok-file: ARG-108 ARG-109 CLAIM-677 CLAIM-682 — filed from the exchange "Analyze technological civilization trap" or its readings of 2026-11-13, Proposed -->
+<!-- inactive-ok-file: ARG-108 ARG-109 — filed from the exchange "Analyze technological civilization trap" or its readings of 2026-11-13, Proposed -->
 <!-- inactive-ok-file: QUESTION-057 — Deferred; the set-aside authenticity line, cited for the bearing this reading gives it -->
 
 # THEORY-1853: False needs let administration contain change

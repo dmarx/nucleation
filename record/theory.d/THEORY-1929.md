@@ -40,7 +40,6 @@ corroborates:
 - CLAIM-709
 ---
 <!-- unresolved-ok-file: THEORY-tmpaul2b — removed at the reconciliation of 2026-11-18; named for provenance -->
-<!-- inactive-ok-file: CLAIM-709 — Proposed or Deferred; filed from the exchange "Assess Depp Heard Abuse" or its readings, cited with its standing -->
 # THEORY-1929: Relationship factors best predict physical IPV
 
 ## Source

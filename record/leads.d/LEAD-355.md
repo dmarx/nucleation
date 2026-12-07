@@ -30,7 +30,6 @@ summary: >-
   on the governance of becoming. The wording is the assistant's (Claude,
   in this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1451 — Proposed, Rejected or new; entries this filing cites as open -->
 
 # LEAD-355: Before each change to the record grammar, have the proposer predict which inquiries it will make cheaper, which it will make dearer and what it will cost to maintain, and score the predictions against what follows
 

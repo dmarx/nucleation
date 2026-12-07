@@ -48,7 +48,6 @@ summary: >-
   that a low adaptation budget can measure reuse rather than plasticity
   ([CASE-294](../cases.d/CASE-294.md)). Read in its NOTE.
 ---
-<!-- inactive-ok-file: CASE-294 CLAIM-758 — Proposed; cited in this filing of 2026-11-19 -->
 
 # THEORY-2025: MAML works by feature reuse, not adaptation
 

@@ -34,7 +34,6 @@ summary: >-
 complements:
 - CLAIM-424
 ---
-<!-- inactive-ok-file: CLAIM-1451 — Proposed, Rejected or new; entries this filing cites as open -->
 
 # CLAIM-1802: Changing an entry, changing a scheme and changing who may change a scheme are three orders of intervention on a governed record
 

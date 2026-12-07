@@ -44,7 +44,7 @@ summary: >-
   call.
 ---
 <!-- inactive-ok-file: THEORY-2202 THEORY-2198 THEORY-2197 NOTE-2295 — Proposed, Skimmed or new; readings of 2026-11-22 -->
-<!-- inactive-ok-file: THEORY-777 THEORY-789 SYNTHESIS-084 — Proposed; the record's existing uses of "relevant" that this term states -->
+<!-- inactive-ok-file: THEORY-789 SYNTHESIS-084 — Proposed; the record's existing uses of "relevant" that this term states -->
 <!-- inactive-ok-file: TERM-142 CLAIM-850 ARG-129 — filed with this term on 2026-11-21 -->
 
 # TERM-139: relevant, irrelevant and marginal

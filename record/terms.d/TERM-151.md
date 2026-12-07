@@ -40,7 +40,7 @@ summary: >-
   owner's call.
 ---
 <!-- inactive-ok-file: THEORY-2310 CLAIM-1327 — Proposed; the reading of Dunfield and Krishnaswami (2021) and the entries filed from it, or the entries it bears on -->
-<!-- inactive-ok-file: TERM-152 TERM-134 THEORY-162 CLAIM-943 CLAIM-942 — Proposed; the term filed with this, and the entries it is stated against -->
+<!-- inactive-ok-file: TERM-152 THEORY-162 CLAIM-943 CLAIM-942 — Proposed; the term filed with this, and the entries it is stated against -->
 
 # TERM-151: direction of fit
 

@@ -60,7 +60,6 @@ summary: >-
   owner's call.
 ---
 <!-- inactive-ok-file: CLAIM-750 — Proposed; the claim this finding corroborates -->
-<!-- inactive-ok-file: CASE-335 — new; filed with this claim -->
 
 # CLAIM-905: Postmortems rarely trace causes above the team
 

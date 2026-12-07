@@ -41,8 +41,7 @@ summary: >-
   Ravizza's ([THEORY-121](../theory.d/THEORY-121.md)); A108 §2 keeps them apart itself. The wording of
   the definition is A's; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-714 CLAIM-719 CLAIM-742 — filed from the exchange "Assess Depp Heard Abuse" (2026-11-17), new and Proposed -->
-<!-- inactive-ok-file: ARG-058 CLAIM-511 CLAIM-545 THEORY-122 — Proposed; the record's nearest entries, cited with their standing -->
+<!-- inactive-ok-file: ARG-058 CLAIM-511 THEORY-122 — Proposed; the record's nearest entries, cited with their standing -->
 
 # TERM-128: normative governability
 

@@ -37,7 +37,6 @@ summary: >-
   search found and did not read are listed here.
 ---
 <!-- inactive-ok-file: LEAD-002 — Done; the lead this one follows -->
-<!-- inactive-ok-file: CLAIM-756 — Proposed; named in the history note -->
 
 # LEAD-008: Find and read work on what data early in pretraining does to the cost of learning other data later: the owner's recollection of social-media or forum text first easing domain text later, code first easing natural language, and the neighbours the first search found
 

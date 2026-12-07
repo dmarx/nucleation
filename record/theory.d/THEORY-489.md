@@ -32,7 +32,6 @@ corroborates:
 - CLAIM-049
 ---
 <!-- inactive-ok-file: LIT-768 — Unavailable; Bartlett's serial reproduction, named as the experimental lineage, not leaned on -->
-<!-- inactive-ok-file: CLAIM-090 — Proposed; the theorem this result is offered for and a claim that cites it, named in Connections, not leaned on -->
 
 # THEORY-489: Iterated learners converge to positive linear
 

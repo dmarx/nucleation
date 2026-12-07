@@ -65,9 +65,8 @@ summary: >-
   adopting it is the owner's call.
 ---
 <!-- inactive-ok-file: THEORY-2448 — Proposed, Rejected or new; entries this filing cites as open -->
-<!-- inactive-ok-file: CLAIM-1356 — not in force; named in the line-hygiene history note as relation targets -->
 <!-- inactive-ok-file: CLAIM-1493 TERM-195 — Proposed or new; cited in the note of 2026-11-28 on the exchange "Explain Questions Answer Game" -->
-<!-- inactive-ok-file: CLAIM-1036 CLAIM-169 CLAIM-680 CLAIM-762 CLAIM-1352 LIT-3279 LIT-3287 LIT-3304 TERM-185 — Deferred, Proposed; filed, registered or cited in the filing of 2026-11-26 from the exchange "Alignment consequences brainstorm" -->
+<!-- inactive-ok-file: CLAIM-1036 CLAIM-169 CLAIM-680 CLAIM-1352 LIT-3279 LIT-3287 LIT-3304 — Deferred, Proposed; filed, registered or cited in the filing of 2026-11-26 from the exchange "Alignment consequences brainstorm" -->
 
 # CLAIM-1423: A new value is a newly consequential distinction
 

@@ -76,7 +76,7 @@ summary: >-
   pilot what A29 put as the abstraction hypothesis (CLAIM-1380). The frontier is [TERM-092](../terms.d/TERM-092.md)'s inquiry frontier at a budget.
   The wording is A's; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-758 CLAIM-250 CLAIM-1380 CLAIM-1427 — Proposed or Open; the risks and the leads this hypothesis is filed among on 2026-11-26 -->
+<!-- inactive-ok-file: CLAIM-250 CLAIM-1380 — Proposed or Open; the risks and the leads this hypothesis is filed among on 2026-11-26 -->
 
 # CLAIM-1455: Capability-preserving condensation can widen the frontier
 

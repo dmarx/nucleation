@@ -117,7 +117,7 @@ in this claim the items are fixed and who is counted moves.
 
 ## Note of 2026-11-28: the exchange "Explain Questions Answer Game", U4–A7
 
-<!-- inactive-ok-file: CLAIM-1430 CLAIM-657 — Proposed, Deferred or new; the entries this note of 2026-11-28 names -->
+<!-- inactive-ok-file: CLAIM-1430 — Proposed, Deferred or new; the entries this note of 2026-11-28 names -->
 
 Applied, in A's voice. A7 §10, "Curation curates its own evaluators":
 readers dissatisfied with a paper leave, those who remain approve, and

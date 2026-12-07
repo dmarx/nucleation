@@ -49,7 +49,7 @@ summary: >-
   is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-1430 CLAIM-1484 CLAIM-1522 CLAIM-1567 — Proposed; entries this filing cites as open -->
+<!-- inactive-ok-file: CLAIM-1430 CLAIM-1484 CLAIM-1522 — Proposed; entries this filing cites as open -->
 
 # CLAIM-1908: Allocation by realized consumption makes the frustration of endorsed pursuits self-reinforcing without any change in what is endorsed
 

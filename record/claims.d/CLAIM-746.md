@@ -82,7 +82,7 @@ summary: >-
   arrangements it reaches. The wording is A's, as corrected; adopting it
   is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-737 TERM-126 CLAIM-739 — filed from the same exchange, Proposed or new -->
+<!-- inactive-ok-file: CLAIM-737 CLAIM-739 — filed from the same exchange, Proposed or new -->
 <!-- inactive-ok-file: CLAIM-624 — Proposed; where the link from authority to capability obligations is noted -->
 
 # CLAIM-746: Four distinct judgments about an authority

@@ -55,7 +55,6 @@ summary: >-
   [CLAIM-1284](CLAIM-1284.md)'s gap note, which the assistant concedes in
   [CLAIM-1318](CLAIM-1318.md). The case is [CASE-422](../cases.d/CASE-422.md).
 ---
-<!-- inactive-ok-file: CLAIM-1284 CLAIM-1318 CASE-422 — Proposed or new; the claim objected to, the assistant's answer, and the owner's case -->
 
 # CLAIM-1245: Norms can outlast their justification
 
@@ -82,7 +81,7 @@ the narrowing.
 
 ## Note of 2026-11-24: its bearing on the exchange's critique of conservatism, the closing pass
 
-<!-- inactive-ok-file: CLAIM-1294 CLAIM-1266 CLAIM-1231 — Proposed; filed from the same exchange -->
+<!-- inactive-ok-file: CLAIM-1294 CLAIM-1266 — Proposed; filed from the same exchange -->
 
 A38 §3 and A40 §4.2 ([CLAIM-1294](CLAIM-1294.md)) charge strong preservationist
 conservatism with treating "historical endurance as a general presumption

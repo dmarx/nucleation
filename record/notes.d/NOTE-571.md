@@ -22,7 +22,6 @@ summary: >-
   hysteresis. Models show positive feedback must be strong enough.
 ---
 <!-- inactive-ok-file: LIT-720 — Unavailable, unread; the 2001 Nature paper, named as what the 2003 review restates -->
-<!-- inactive-ok-file: THEORY-058 — Proposed; named as a case the evidential standard bears on -->
 <!-- inactive-ok-file: THEORY-128 — Proposed; the reef-recovery account, named for the Hughes case -->
 
 # NOTE-571: Catastrophic regime shifts in ecosystems: linking theory to observation

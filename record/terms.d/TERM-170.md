@@ -44,7 +44,7 @@ summary: >-
   wording is the assistant's, on the owner's distinction ([CLAIM-1320](../claims.d/CLAIM-1320.md));
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: TERM-169 TERM-124 TERM-066 CLAIM-1320 CLAIM-624 CLAIM-431 CLAIM-432 TERM-173 TERM-179 CLAIM-1257 — Proposed, Open or new; the terms and claims this term rests on and sits among -->
+<!-- inactive-ok-file: TERM-124 TERM-066 CLAIM-624 CLAIM-431 CLAIM-432 — Proposed, Open or new; the terms and claims this term rests on and sits among -->
 
 # TERM-170: institutional sociopathy
 

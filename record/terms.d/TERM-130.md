@@ -49,7 +49,6 @@ summary: >-
   contestability. Proposed:
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-724 CLAIM-732 TERM-126 — filed from the same exchange, Proposed or new -->
 
 # TERM-130: protected contestability
 

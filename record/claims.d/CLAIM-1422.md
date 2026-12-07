@@ -62,7 +62,7 @@ summary: >-
   anchor quadrant's expected population (note of 2026-11-26). The wording
   is A's; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-185 CASE-307 CLAIM-864 CLAIM-863 CLAIM-768 CLAIM-286 CLAIM-1362 ARG-267 ARG-028 — Proposed; the theses, study readings and leads this hypothesis is filed among on 2026-11-26 -->
+<!-- inactive-ok-file: CLAIM-185 CLAIM-864 CLAIM-768 CLAIM-286 CLAIM-1362 ARG-267 ARG-028 — Proposed; the theses, study readings and leads this hypothesis is filed among on 2026-11-26 -->
 
 # CLAIM-1422: Stability and generativity separate regimes
 

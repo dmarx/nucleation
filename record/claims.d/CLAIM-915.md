@@ -50,7 +50,7 @@ summary: >-
 works:
 - governance-of-possibility
 ---
-<!-- inactive-ok-file: CLAIM-916 CLAIM-917 CASE-342 — new, filed in this pull request for LEAD-053 -->
+<!-- inactive-ok-file: CLAIM-917 — new, filed in this pull request for LEAD-053 -->
 <!-- inactive-ok-file: CLAIM-367 CASE-227 — Proposed; the cases on which the two readings part, cited as open -->
 
 # CLAIM-915: Wide reading: outside supply belongs to K

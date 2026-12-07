@@ -52,7 +52,7 @@ summary: >-
   in general ([THEORY-429](THEORY-429.md)) to a claim about politics as a domain. It does not
   show that any political outcome was locked in by an early contingent event.
 ---
-<!-- inactive-ok-file: THEORY-429 CLAIM-423 CLAIM-184 — Proposed; the accounts and claims it bears on, named, not leaned on -->
+<!-- inactive-ok-file: CLAIM-184 — Proposed; the accounts and claims it bears on, named, not leaned on -->
 
 # THEORY-885: Politics is more path dependent than markets
 
@@ -144,4 +144,3 @@ No status change. The wording of this note is the assistant's (Claude, in
 this session), reporting A's (ChatGPT's) text; adopting what it reports is
 the owner's call.
 
-<!-- inactive-ok-file: CLAIM-1253 — Proposed; filed from the exchange 'Memes, Contracts, and Systemic Normativity' and cited in its note of 2026-11-24, whatever its standing -->

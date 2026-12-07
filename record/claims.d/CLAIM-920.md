@@ -52,8 +52,8 @@ summary: >-
   the assistant's (Claude, in this session); adopting it is the owner's
   call.
 ---
-<!-- inactive-ok-file: THEORY-2234 THEORY-2235 — Proposed; filed for LEAD-018 in this batch -->
-<!-- inactive-ok-file: CLAIM-648 THEORY-220 CASE-241 CASE-239 — Proposed; held entries this reading bears on, cited with their standing -->
+<!-- inactive-ok-file: THEORY-2235 — Proposed; filed for LEAD-018 in this batch -->
+<!-- inactive-ok-file: CLAIM-648 THEORY-220 CASE-241 — Proposed; held entries this reading bears on, cited with their standing -->
 
 # CLAIM-920: Present upkeep alone sets no norm
 

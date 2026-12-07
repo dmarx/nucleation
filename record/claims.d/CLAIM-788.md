@@ -70,7 +70,6 @@ summary: >-
   The relation is the assistant's (Claude, in this session); adopting it is
   the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-787 — Proposed or Open; filed with this on 2026-11-21 -->
 
 # CLAIM-788: First Contact forms a channel, not information
 

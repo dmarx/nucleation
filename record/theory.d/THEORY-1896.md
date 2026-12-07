@@ -49,8 +49,7 @@ summary: >-
   as a dated note. The wording is the reader's; adopting it is the owner's
   call.
 ---
-<!-- inactive-ok-file: THEORY-1880 THEORY-1908 — Proposed; new entries filed in the same contribution -->
-<!-- inactive-ok-file: CLAIM-576 — Proposed; the claim this account bears on -->
+<!-- inactive-ok-file: THEORY-1908 — Proposed; new entries filed in the same contribution -->
 
 # THEORY-1896: Forward-KL tuning forgets; KL-regularized RL keeps
 

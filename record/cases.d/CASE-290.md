@@ -57,8 +57,7 @@ summary: >-
   No such study is held ([CASE-249](CASE-249.md) is a pass-rate study). Not run. The
   wording is A's; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-702 CLAIM-700 — Proposed or Open; filed from the first share of the same exchange (PR 510) -->
-<!-- inactive-ok-file: CLAIM-553 CLAIM-619 CASE-249 — Proposed or new; the claims the study would test -->
+<!-- inactive-ok-file: CLAIM-553 CASE-249 — Proposed or new; the claims the study would test -->
 
 # CASE-290: Decomposing a fall in complaints
 

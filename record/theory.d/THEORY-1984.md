@@ -47,7 +47,6 @@ summary: >-
   not rest on it, on the independence of normative positions. The wording
   is the reader's; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-722 — Proposed or new; the reading and the claims it bears on -->
 
 # THEORY-1984: Legal rights reduce to eight Hohfeldian relations
 

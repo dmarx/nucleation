@@ -122,14 +122,14 @@ summary: >-
   and bear on [QUESTION-476](../questions.d/QUESTION-476.md) through Shoemaker, the NTSB and Elish. The
   account adds nothing of its own; its standing is its components'.
 ---
-<!-- inactive-ok-file: CLAIM-742 TERM-127 CLAIM-733 CASE-291 CLAIM-714 CLAIM-717 CASE-284 CLAIM-719 TERM-128 — components, filed from the exchange "Assess Depp Heard Abuse" on 2026-11-17, new and Proposed or Open -->
+<!-- inactive-ok-file: TERM-127 CASE-291 — components, filed from the exchange "Assess Depp Heard Abuse" on 2026-11-17, new and Proposed or Open -->
 <!-- inactive-ok-file: CLAIM-712 CASE-277 ARG-112 — components at version 2, filed from the first share of the same exchange on 2026-11-16, Proposed -->
-<!-- inactive-ok-file: CLAIM-707 CLAIM-708 CLAIM-702 TERM-126 CLAIM-713 CLAIM-715 CLAIM-722 CLAIM-729 CLAIM-745 CLAIM-743 CASE-289 CASE-292 ARG-114 SYNTHESIS-102 SYNTHESIS-099 SYNTHESIS-094 — filed from the same exchange or its readings, Proposed; citations, and the sibling part account -->
+<!-- inactive-ok-file: CLAIM-707 CLAIM-708 CLAIM-715 CLAIM-729 CLAIM-745 CASE-289 ARG-114 SYNTHESIS-102 SYNTHESIS-099 SYNTHESIS-094 — filed from the same exchange or its readings, Proposed; citations, and the sibling part account -->
 <!-- inactive-ok-file: CLAIM-624 THEORY-122 THEORY-147 THEORY-207 — Proposed; citations, with their standing -->
 <!-- inactive-ok-file: QUESTION-068 LIT-2246 — Deferred; citations, with their standing -->
 <!-- inactive-ok-file: LIT-2714 — Unfetched; a citation, with its standing -->
 <!-- inactive-ok-file: LIT-2755 LIT-2777 LIT-2718 — Unavailable; the works the readings stand in for -->
-<!-- inactive-ok-file: THEORY-1912 THEORY-1942 THEORY-1915 THEORY-1931 THEORY-1946 THEORY-1958 THEORY-1974 THEORY-1987 THEORY-1932 THEORY-1928 THEORY-1952 — readings of 2026-11-16 or 2026-11-18, Proposed; cited as the support each component has -->
+<!-- inactive-ok-file: THEORY-1912 THEORY-1942 THEORY-1915 THEORY-1946 THEORY-1958 THEORY-1974 THEORY-1987 — readings of 2026-11-16 or 2026-11-18, Proposed; cited as the support each component has -->
 <!-- inactive-ok-file: NOTE-2048 NOTE-2064 — Skimmed; readings through neighbours -->
 
 # SYNTHESIS-104: Accountability without blame is proposed

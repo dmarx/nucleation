@@ -41,7 +41,7 @@ summary: >-
   2026-12-02). The wording is the assistant's (Claude, in this session);
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: LIT-1060 THEORY-351 — the unread source and the entries not in force that the expected account is read against -->
+<!-- inactive-ok-file: LIT-1060 — the unread source and the entries not in force that the expected account is read against -->
 
 # THEORY-2388: Cognition is computation across a functional system
 

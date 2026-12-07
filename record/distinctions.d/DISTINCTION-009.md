@@ -54,7 +54,6 @@ summary: >-
   ([CLAIM-1542](../claims.d/CLAIM-1542.md)). The wording is the filing's; adopting it is the
   owner's call.
 ---
-<!-- inactive-ok-file: TERM-202 — Proposed; cited in the note of 2026-12-06 -->
 
 <!-- inactive-ok-file: CLAIM-1532 CLAIM-1542 TERM-200 — filed from the same exchange, Proposed, Open or Deferred -->
 

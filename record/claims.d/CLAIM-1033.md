@@ -48,8 +48,6 @@ summary: >-
   [CLAIM-1005](CLAIM-1005.md)'s title suggests. The wording is the assistant's (Claude,
   in this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1005 — new; the claim objected to -->
-<!-- inactive-ok-file: CLAIM-751 CLAIM-733 — Proposed; the claims whose contrast the objection narrows -->
 
 # CLAIM-1033: Tempe contrast is criminal law vs investigation
 

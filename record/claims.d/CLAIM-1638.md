@@ -63,7 +63,6 @@ summary: >-
   the assistant's (Claude, in this session); adopting it is the owner's
   call.
 ---
-<!-- inactive-ok-file: CLAIM-705 CLAIM-704 — Proposed; the overload ceiling and its scheduling result, cited with their standing -->
 
 # CLAIM-1638: Class repair lifts the overload ceiling from μ/λ to min(1, kμ/λ)
 

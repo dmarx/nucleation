@@ -40,7 +40,7 @@ summary: >-
   The wording is the assistant's (Claude, in this session); adopting it is
   the owner's call.
 ---
-<!-- inactive-ok-file: LIT-3427 CLAIM-1456 — Deferred, Proposed or Open; the unread source and the entries the expected account is read against -->
+<!-- inactive-ok-file: LIT-3427 — Deferred, Proposed or Open; the unread source and the entries the expected account is read against -->
 
 # THEORY-2348: Household technology reorganized housework rather than reducing it
 

@@ -35,7 +35,6 @@ summary: >-
   wording is the assistant's (Claude, in this session); adopting it is
   the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1275 CLAIM-1285 — Proposed or new; the theses the readings would test and the study whose baseline they supply -->
 
 # LEAD-264: Read the published rivals of memetic nucleation, complex contagion, cultural attraction and dual-inheritance cultural evolution, for the threshold baseline a nucleation study must beat and the transmission models a seed thesis must exclude
 

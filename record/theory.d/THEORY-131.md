@@ -56,7 +56,6 @@ summary: >-
 answers:
 - QUESTION-009
 ---
-<!-- inactive-ok-file: THEORY-139 — Proposed; Pettit's account, named for comparison -->
 
 # THEORY-131: CID structures make corporations agents
 

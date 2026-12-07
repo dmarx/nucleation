@@ -46,7 +46,7 @@ summary: >-
   [CLAIM-1028](CLAIM-1028.md), holds grounding a further condition. The wording is the
   assistant's (Claude, in this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CASE-416 CASE-399 CLAIM-1028 — Proposed; filed by the lead run of 2026-11-23 -->
+<!-- inactive-ok-file: CASE-399 CLAIM-1028 — Proposed; filed by the lead run of 2026-11-23 -->
 
 # CLAIM-1086: Grounding as reliability under interventions
 

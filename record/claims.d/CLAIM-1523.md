@@ -40,7 +40,6 @@ summary: >-
   reviewing is in [CLAIM-1528](CLAIM-1528.md). The wording is A's (ChatGPT, in the exchange "Explain Questions Answer Game"); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-1540 CLAIM-1528 — filed from the same exchange, Proposed, Open or Deferred -->
 
 # CLAIM-1523: Cheaper production makes scarce the developed capacity to direct attention, not attention as such
 

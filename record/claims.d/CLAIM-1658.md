@@ -61,9 +61,8 @@ summary: >-
   adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-1608 — Proposed; specification capture, cited in the note of 2026-12-06 -->
 
-<!-- inactive-ok-file: CLAIM-1443 CLAIM-1241 — Proposed; the pathological-optimization stages and common-mode checks, cited as neighbours -->
+<!-- inactive-ok-file: CLAIM-1443 — Proposed; the pathological-optimization stages and common-mode checks, cited as neighbours -->
 
 # CLAIM-1658: A service that supplies the means of its own evaluation
 

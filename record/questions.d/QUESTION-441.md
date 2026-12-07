@@ -58,11 +58,8 @@ summary: >-
 <!-- inactive-ok-file: THEORY-2217 THEORY-1653 — Proposed; the reading of Dorsch, Coeckelbergh and Vierkant, 2026-11-22, and held evidence set beside it -->
 <!-- inactive-ok-file: NOTE-1901 — Skimmed; filed 2026-11-12 -->
 <!-- inactive-ok-file: THEORY-1824 — Proposed, filed 2026-11-12 -->
-<!-- inactive-ok-file: CLAIM-652 CLAIM-657 — Proposed; filed from the same exchange -->
 <!-- inactive-ok-file: NOTE-1736 — Skimmed; the reading filed from the same exchange -->
-<!-- inactive-ok-file: CASE-247 — Proposed; cited in the note of 2026-11-12 from the exchange of 2026-11-11 -->
-<!-- inactive-ok-file: CLAIM-614 CLAIM-624 CLAIM-619 — filed from the same exchange, Proposed; the owner's thesis and A's answers -->
-<!-- inactive-ok-file: CLAIM-445 — Proposed; the held reproductive form -->
+<!-- inactive-ok-file: CLAIM-614 CLAIM-624 — filed from the same exchange, Proposed; the owner's thesis and A's answers -->
 
 # QUESTION-441: What exactly is the counter-normativity committed by a self-maintaining organization that harms and reproduces the representational projections that make the harm non-legible, what makes it reproductive, and when is it the organization's own rather than its participants'?
 
@@ -187,7 +184,7 @@ p. 9), and held evidence ([THEORY-1653](../theory.d/THEORY-1653.md)) cuts agains
 affective polarization. The question stays open.
 
 ## Note of 2026-11-22: part 1, an answer from the claimant's side, for [LEAD-097](../leads.d/LEAD-097.md)
-<!-- inactive-ok-block: CLAIM-1155 CLAIM-1184 ARG-228 CLAIM-723 CLAIM-876 CLAIM-877 LIT-2532 — new, Proposed or Unfetched; filed for LEAD-097, the held form of the wrong, the bearer readings, and the review not read -->
+<!-- inactive-ok-block: CLAIM-1184 CLAIM-876 CLAIM-877 LIT-2532 — new, Proposed or Unfetched; filed for LEAD-097, the held form of the wrong, the bearer readings, and the review not read -->
 
 [CLAIM-1155](../claims.d/CLAIM-1155.md), which `bears_on` this question, offers an answer to **part
 1**: the counter-normativity, where those affected have standing to contest

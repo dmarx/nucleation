@@ -64,7 +64,7 @@ summary: >-
   direction. The wording is the assistant's (Claude, in this session);
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1329 CLAIM-762 — Proposed or new; the owner's thesis and the claim this one complements -->
+<!-- inactive-ok-file: CLAIM-1329 — Proposed or new; the owner's thesis and the claim this one complements -->
 
 # CLAIM-1298: Misunderstandings date relevance, not existence
 

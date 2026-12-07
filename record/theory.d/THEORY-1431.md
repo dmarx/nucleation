@@ -50,7 +50,6 @@ bears_on:
 - QUESTION-388
 - QUESTION-507
 ---
-<!-- inactive-ok-file: THEORY-2158 — Proposed; the reading of 2026-11-21 cited in the dated note -->
 
 # THEORY-1431: Multistable origami can be a reservoir computer
 

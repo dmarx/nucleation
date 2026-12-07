@@ -41,7 +41,7 @@ summary: >-
   not of manipulation as such. The paper claims a harm in every case, not
   a wrong, and never examines its own intent requirement.
 ---
-<!-- inactive-ok-file: THEORY-040 THEORY-047 — Open or Proposed; the questions and accounts this bears on, named and not leaned on -->
+<!-- inactive-ok-file: THEORY-040 — Open or Proposed; the questions and accounts this bears on, named and not leaned on -->
 <!-- inactive-ok-file: CLAIM-016 — Deferred; named as where the authenticity line sits, not leaned on -->
 
 # THEORY-235: Covert exploitation always harms autonomy

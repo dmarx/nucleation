@@ -55,7 +55,6 @@ summary: >-
   it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-722 — Proposed; the general form of A's closing sentence, cited with its standing -->
 
 # CLAIM-1668: Justificatory stewardship can ground positive repair obligations
 

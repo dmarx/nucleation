@@ -44,7 +44,7 @@ summary: >-
   permission side of it, asking leave as itself a resource-bounded inquiry,
   is the owner's U29, filed with it.
 ---
-<!-- inactive-ok-file: TERM-129 CLAIM-721 CLAIM-1148 — Proposed; the claim illustrated and the held entries the case is read against -->
+<!-- inactive-ok-file: TERM-129 — Proposed; the claim illustrated and the held entries the case is read against -->
 
 # CASE-386: The employee's idea and the ten-day window
 

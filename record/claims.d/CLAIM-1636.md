@@ -60,7 +60,6 @@ summary: >-
   A's (ChatGPT, at A71 of the exchange "Branch · Branch · Propose
   Executive Summaries"); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1390 — Proposed; the distributed-alignment claim it sharpens -->
 
 # CLAIM-1636: Model alignment is one specialized service the encompassing organization consumes
 

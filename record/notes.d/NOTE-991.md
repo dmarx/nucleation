@@ -38,7 +38,6 @@ summary: >-
 ---
 <!-- inactive-ok-file: THEORY-769 — Proposed; filed from this reading, named -->
 
-<!-- inactive-ok-file: THEORY-064 — Proposed; Metzinger's self-model account, compared with this reading, not leaned on -->
 <!-- inactive-ok-file: THEORY-322 THEORY-045 — Proposed; accounts of agency and felt affect this reading is compared with, not leaned on -->
 <!-- inactive-ok-file: THEORY-060 — Proposed; named as the only grep hit for self-recognition, not leaned on -->
 

@@ -28,7 +28,7 @@ summary: >-
   (ChatGPT, in the exchange "Explain Questions Answer Game"); adopting it
   is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-433 CLAIM-437 CLAIM-1478 CLAIM-1480 CLAIM-1487 THEORY-662 — Proposed, Rejected or new; filed or cited in the filing of 2026-11-28 from the exchange "Explain Questions Answer Game" -->
+<!-- inactive-ok-file: CLAIM-437 CLAIM-1478 CLAIM-1480 CLAIM-1487 — Proposed, Rejected or new; filed or cited in the filing of 2026-11-28 from the exchange "Explain Questions Answer Game" -->
 
 # QUESTION-554: When a consummatory process finds an encounter pleasant, what does it appraise: its own disposition to sustain or reproduce the encounter, the ease with which the encounter enters its activity, or the encounter's facilitating that activity, and what tells a hedonic ordering from the aesthetic, epistemic and instrumental orderings formed over the same encounters?
 

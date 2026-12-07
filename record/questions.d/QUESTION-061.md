@@ -114,7 +114,6 @@ organization's situation." A27 credited the caution that compartmented
 behaviour does not show several conscious workspaces to [THEORY-096](../theory.d/THEORY-096.md); it is
 [CLAIM-003](../claims.d/CLAIM-003.md)'s. Whether the line reopens is the owner's decision.
 
-<!-- inactive-ok-file: CLAIM-355 — Proposed; filed or read from the exchange of 2026-10-17 and cited in the note of 2026-10-18 as open -->
 
 ## Note of 2026-11-22: the split brain, and prefrontal content without report
 

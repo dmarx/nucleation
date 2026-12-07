@@ -56,7 +56,6 @@ summary: >-
   The wording is A's (ChatGPT, at A71 of the exchange "Branch · Branch ·
   Propose Executive Summaries"); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1220 CLAIM-1241 — Proposed; a premise, the limit, and the claim the objection is against -->
 
 # CLAIM-1640: Distributing alignment differentiates the problem into separately governable relations rather than relocating it
 

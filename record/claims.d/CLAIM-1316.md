@@ -70,7 +70,7 @@ summary: >-
   Contracts, and Systemic Normativity'); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-1217 ARG-252 CLAIM-669 CLAIM-713 THEORY-2110 THEORY-468 CLAIM-959 CLAIM-960 CLAIM-1221 CLAIM-1244 — Proposed; the owner's thesis, the assistant's check, the held routes and readings, and the claims filed with this from A20–A24 -->
+<!-- inactive-ok-file: ARG-252 THEORY-468 CLAIM-959 CLAIM-960 — Proposed; the owner's thesis, the assistant's check, the held routes and readings, and the claims filed with this from A20–A24 -->
 
 # CLAIM-1316: Morality is not cooperation
 

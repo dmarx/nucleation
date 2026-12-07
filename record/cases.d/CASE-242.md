@@ -59,7 +59,7 @@ summary: >-
   case is their smallest common substrate. The construction's wording is
   A's; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CASE-243 CASE-240 CLAIM-649 — filed from the same exchange, Proposed -->
+<!-- inactive-ok-file: CASE-240 CLAIM-649 — filed from the same exchange, Proposed -->
 <!-- inactive-ok-file: CASE-163 CASE-202 THEORY-1092 — Proposed; the held cases and reading the construction restates, with their standing -->
 
 # CASE-242: Fire-alarm chain probed at four points
@@ -169,7 +169,6 @@ control ([CASE-202](CASE-202.md)) is not part of the run either.
 
 ## Note of 2026-11-12: the chain as a readiness question
 
-<!-- inactive-ok-block: CASE-210 — Proposed; the readiness claim and case, cited with their standing -->
 The chain's response to a fire, sensor and relay and actuator, is a
 conjunction of capacities in the readiness line's sense ([CLAIM-587](../claims.d/CLAIM-587.md)), and
 per-component tests bound its readiness between the sum of their

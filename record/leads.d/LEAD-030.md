@@ -42,7 +42,6 @@ operationalized_in:
 summary: >-
   Named in [CASE-296](../cases.d/CASE-296.md). Filed by the backlog audit of 2026-11-19.
 ---
-<!-- inactive-ok-file: CASE-296 CLAIM-762 — Proposed; cited in the backlog audit of 2026-11-19 -->
 
 # LEAD-030: Run the laboratory of genres, which separates classes inferred, classes used and classes that reshape preferences
 

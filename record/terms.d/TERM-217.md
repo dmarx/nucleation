@@ -39,7 +39,6 @@ summary: >-
   The wording is A's (ChatGPT, at A5 of the exchange "Philosophical
   Discourse on Care Transfer"); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: TERM-126 — Proposed; the record's answerability, cited as the neighbour this term is held apart from -->
 
 # TERM-217: Justificatory stewardship
 

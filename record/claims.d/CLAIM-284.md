@@ -126,7 +126,7 @@ complements:
 ---
 <!-- inactive-ok-file: CLAIM-417 — Proposed; claims, questions, terms and readings cited as open, nothing here rests on their being settled -->
 <!-- inactive-ok-file: CLAIM-165 — Proposed or Deferred; open claims, unread works and readings cited as open, nothing here rests on their being settled -->
-<!-- inactive-ok-file: CLAIM-1175 CLAIM-1044 — new; A's conjecture and its revision, cited in the note of 2026-11-22 -->
+<!-- inactive-ok-file: CLAIM-1044 — new; A's conjecture and its revision, cited in the note of 2026-11-22 -->
 
 # CLAIM-284: A self governs the conditions of its persistence
 

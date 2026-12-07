@@ -36,7 +36,7 @@ integrates:
 - CLAIM-343
 ---
 <!-- inactive-ok-file: THEORY-497 — Proposed; components, decisions and accounts cited with their standing -->
-<!-- inactive-ok-file: SYNTHESIS-075 SYNTHESIS-079 — Proposed; cited with its standing -->
+<!-- inactive-ok-file: SYNTHESIS-075 — Proposed; cited with its standing -->
 <!-- inactive-ok-file: THEORY-2187 — Proposed, Deferred or new; the readings of 2026-11-22 (Wang, Wu and Fan; Yang, Steinhardt and Hu; Ansuini and colleagues; Cai and colleagues; Martínez-Sánchez and colleagues), their arguments, and the entries they bear on -->
 
 # SYNTHESIS-073: Granger and transfer entropy are only predictive

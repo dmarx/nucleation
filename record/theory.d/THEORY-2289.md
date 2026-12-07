@@ -46,8 +46,6 @@ summary: >-
   which stopped at the operator. The wording is the filer's (Claude, in
   this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-751 CASE-292 — Proposed; the claim this corroborates and the case it completes -->
-<!-- inactive-ok-file: CLAIM-1005 — new; the claim filed from the reading and its objection -->
 
 # THEORY-2289: Tempe operator pleaded guilty to endangerment
 

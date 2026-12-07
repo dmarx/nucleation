@@ -50,7 +50,6 @@ summary: >-
   skill's step 9a now carries the check. The wording is the assistant's
   (Claude, in this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1284 CLAIM-1245 — Proposed; the three instances and the owner's objection that found the third -->
 
 # CLAIM-1342: Check each parameter's reading in toy models
 

@@ -65,7 +65,7 @@ summary: >-
   wording is the assistant's (Claude, in this session); adopting it is the
   owner's call.
 ---
-<!-- inactive-ok-file: CASE-275 CLAIM-697 TERM-118 THEORY-1900 THEORY-1902 — Proposed; the design this runs, the claim it bears on, the term whose cases it separates, and the readings it stands in for -->
+<!-- inactive-ok-file: CASE-275 TERM-118 THEORY-1900 THEORY-1902 — Proposed; the design this runs, the claim it bears on, the term whose cases it separates, and the readings it stands in for -->
 
 # CASE-357: Trigger residue after suppressive fine-tuning
 

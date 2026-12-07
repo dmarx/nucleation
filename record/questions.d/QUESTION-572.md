@@ -21,7 +21,7 @@ summary: >-
   losing the capacity that would revise them. The wording is A's; adopting
   it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1036 CLAIM-1423 TERM-128 — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- inactive-ok-file: CLAIM-1036 CLAIM-1423 — Proposed, Rejected or new; entries this filing cites as open -->
 
 # QUESTION-572: When does a compiled procedure embody earlier intellectual work without preserving the developmental intelligence that produced it, and how would one tell?
 

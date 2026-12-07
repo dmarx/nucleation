@@ -44,7 +44,6 @@ summary: >-
   the owner's call.
 ---
 <!-- inactive-ok-file: CLAIM-182 — Proposed; addressability as what anchors, cited as open -->
-<!-- inactive-ok-file: CLAIM-668 — filed from the same exchange, Proposed -->
 <!-- inactive-ok-file: LIT-1060 LIT-2243 — not in force (Deferred or Unavailable); cited as the predecessors A named -->
 <!-- inactive-ok-file: THEORY-1739 THEORY-1749 THEORY-1779 THEORY-1783 THEORY-1800 — filed from the exchange "luria experiment design", Proposed or Deferred; cited as filed alongside this entry -->
 
@@ -173,4 +172,4 @@ alternatives practice. Bearing: an application of the term, with
 questions about the record's own operational standing ([TERM-174](TERM-174.md)).
 The term is unchanged. The wording of this note is the assistant's (Claude, in this session), reporting A's (ChatGPT's) text; adopting what it reports is the owner's call.
 
-<!-- inactive-ok-file: SYNTHESIS-114 TERM-174 — Proposed or Deferred; cited in the note of 2026-11-24 from the exchange 'Memes, Contracts, and Systemic Normativity', whatever its standing -->
+<!-- inactive-ok-file: SYNTHESIS-114 — Proposed or Deferred; cited in the note of 2026-11-24 from the exchange 'Memes, Contracts, and Systemic Normativity', whatever its standing -->

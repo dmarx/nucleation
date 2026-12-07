@@ -51,7 +51,6 @@ summary: >-
   it is the clearest case for [CLAIM-675](../claims.d/CLAIM-675.md)'s point that present capability
   does not rank later capability. Read in its NOTE.
 ---
-<!-- inactive-ok-file: CASE-294 CLAIM-758 — Proposed; cited in this filing of 2026-11-19 -->
 
 # THEORY-2015: Pre-training loss misranks fine-tuned models
 

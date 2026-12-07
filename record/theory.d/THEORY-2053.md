@@ -47,7 +47,6 @@ summary: >-
   learner overfitting survives shuffling, and adds two rules, several
   seeds and pre/post-update accuracy as the diagnostic. Read in its NOTE.
 ---
-<!-- inactive-ok-file: CASE-294 — Proposed; cited in this filing of 2026-11-19 -->
 
 # THEORY-2053: Label re-keying curbs meta-overfitting
 

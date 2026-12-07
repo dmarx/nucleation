@@ -53,7 +53,7 @@ summary: >-
   conferral as the mechanism of individuation goes beyond what the record
   shows.
 ---
-<!-- inactive-ok-file: CLAIM-1502 SYNTHESIS-050 TERM-128 — Proposed; the components the audit names -->
+<!-- inactive-ok-file: CLAIM-1502 SYNTHESIS-050 — Proposed; the components the audit names -->
 
 # CLAIM-1940: Conferral is a mechanism of individuation, justice a constraint on it, and alignment the maintenance of justice through it
 

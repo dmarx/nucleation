@@ -39,7 +39,7 @@ summary: >-
   assistant's (Claude, in this session); adopting it is the owner's
   call.
 ---
-<!-- inactive-ok-file: LIT-3605 CLAIM-1611 CLAIM-1639 — Deferred or Proposed; the unread source and the entries the expected account is read against -->
+<!-- inactive-ok-file: LIT-3605 — Deferred or Proposed; the unread source and the entries the expected account is read against -->
 
 # THEORY-2528: Byte patches sized by next-byte entropy match tokenized language models at scale and scale better at fixed inference cost
 

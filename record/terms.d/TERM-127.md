@@ -56,7 +56,6 @@ summary: >-
 ---
 
 <!-- inactive-ok-file: CLAIM-708 — Proposed; cited in the note of 2026-12-02 -->
-<!-- inactive-ok-file: CLAIM-714 CLAIM-717 CLAIM-733 CLAIM-742 TERM-126 — filed from the exchange "Assess Depp Heard Abuse" (2026-11-17), new and Proposed -->
 <!-- inactive-ok-file: LIT-2246 — Deferred; the record's nearest entries, cited with their standing -->
 <!-- inactive-ok-file: THEORY-122 THEORY-147 THEORY-207 — Proposed; the record's nearest entries, cited with their standing -->
 

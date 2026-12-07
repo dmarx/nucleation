@@ -41,7 +41,7 @@ summary: >-
   supplies the argument, filed as separate entries in A's voice. Filed in
   the owner's voice.
 ---
-<!-- inactive-ok-file: CLAIM-1611 CLAIM-1721 TERM-242 — Proposed; the claim extended and the record's nearest entries on preconditioning -->
+<!-- inactive-ok-file: CLAIM-1721 TERM-242 — Proposed; the claim extended and the record's nearest entries on preconditioning -->
 
 # CLAIM-1856: The nonuniversality of memory schemas belongs with the results on histogram bin widths, kernel bandwidths and adaptive optimization
 

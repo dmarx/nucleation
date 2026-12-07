@@ -49,7 +49,7 @@ summary: >-
   the exchange "Contemporary Advertising Ecosystem"). Filed Active under
   [ADR-179](../decisions.d/ADR-179.md): the filer holds it; the owner may demote it.
 ---
-<!-- inactive-ok-file: CLAIM-1634 CLAIM-1558 CLAIM-1568 SYNTHESIS-050 — Proposed; the neighbouring claims and the model -->
+<!-- inactive-ok-file: CLAIM-1568 SYNTHESIS-050 — Proposed; the neighbouring claims and the model -->
 
 # CLAIM-1944: A conferral regime selects for transparency or opacity by what exposing a failure does to the exposer's standing
 

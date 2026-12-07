@@ -65,7 +65,6 @@ summary: >-
   adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-1670 — Proposed; the claim whose mechanism A attributed to this one -->
 
 # CLAIM-1699: Lost grounds let a constraint be wrongly dropped or wrongly kept
 

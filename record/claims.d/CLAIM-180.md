@@ -89,12 +89,11 @@ summary: >-
 bears_on:
 - QUESTION-038
 ---
-<!-- inactive-ok-file: CLAIM-773 CLAIM-776 — Proposed; filed in the contribution of 2026-11-20 on a formal account of drift -->
-<!-- inactive-ok-file: CLAIM-772 CLAIM-779 — Proposed; filed in the contribution of 2026-11-20 on an entry's life cycle -->
+<!-- inactive-ok-file: CLAIM-776 — Proposed; filed in the contribution of 2026-11-20 on a formal account of drift -->
+<!-- inactive-ok-file: CLAIM-772 — Proposed; filed in the contribution of 2026-11-20 on an entry's life cycle -->
 <!-- inactive-ok-file: CLAIM-024 CLAIM-179 CLAIM-182 — Proposed; open, and cited as open: the theses and objections of the nucleating-argument line are under test, not settled -->
 <!-- inactive-ok-file: ARG-004 — Rejected; cited as an analogy that came back after it was rejected, which is the point -->
 <!-- inactive-ok-file: LIT-928 — Unavailable; Kanerva's book, no copy obtainable, named as where the critical distance comes from, not leaned on beyond that -->
-<!-- inactive-ok-file: THEORY-307 — Proposed; the account filed from LIT-787, named in Connections and not leaned on -->
 <!-- inactive-ok-file: CLAIM-1068 CLAIM-1023 — new; filed by the lead run of 2026-11-23 -->
 
 # CLAIM-180: Drift is retrieval failure beyond a distance

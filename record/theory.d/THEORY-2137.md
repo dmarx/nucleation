@@ -43,7 +43,6 @@ summary: >-
   until its promote_when is met.
 ---
 <!-- inactive-ok-file: THEORY-1366 THEORY-1370 — Proposed; cited in the readings of 2026-11-21 -->
-<!-- inactive-ok-file: CLAIM-780 THEORY-2141 — Proposed, Deferred or new; filed in this contribution of 2026-11-21 or the ones it builds on -->
 
 # THEORY-2137: Metastable exit times are mass over capacity
 

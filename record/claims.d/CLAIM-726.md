@@ -64,9 +64,9 @@ summary: >-
   observers. The wording is A's; adopting it is the owner's call.
 ---
 <!-- inactive-ok-file: CLAIM-701 CLAIM-707 — Proposed or Open; filed from the first share of the same exchange (PR 510) -->
-<!-- inactive-ok-file: CLAIM-445 CLAIM-619 TERM-124 — Proposed; the record's mechanism this rests on and its nearest entries -->
+<!-- inactive-ok-file: TERM-124 — Proposed; the record's mechanism this rests on and its nearest entries -->
 <!-- inactive-ok-file: CLAIM-708 — Proposed or Open; filed from the first share of the same exchange (PR 510) and reconciled with this filing on 2026-11-18 -->
-<!-- inactive-ok-file: TERM-127 CLAIM-721 — filed from the exchange "Assess Depp Heard Abuse" on 2026-11-17 -->
+<!-- inactive-ok-file: TERM-127 — filed from the exchange "Assess Depp Heard Abuse" on 2026-11-17 -->
 
 # CLAIM-726: Arranged wrongs: true accusation vindicates none
 
@@ -175,7 +175,6 @@ The brief also flags the claim's reliance on A's account of Simon Keller's teach
 No status changes.
 
 ## Note of 2026-11-17: Keller read: the teachers example is his, but it has no real wrong and no true accusation
-<!-- inactive-ok-file: THEORY-1917 — new or Proposed; the reading filed on 2026-11-18 and the nearest claim -->
 
 Keller 2016, read ([NOTE-2005](../notes.d/NOTE-2005.md), [THEORY-1917](../theory.d/THEORY-1917.md), no relation to this claim). The body's "two audiences in an institution" gives A13 §3's teachers example, "an example it attributes to Simon Keller, not yet checked against his text", and says "The record files no case of it until the work is read."
 

@@ -30,7 +30,6 @@ summary: >-
   [ADR-172](../decisions.d/ADR-172.md). The wording of the plan is the assistant's (Claude, in
   this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1639 CLAIM-1611 — Proposed, Unavailable or Deferred; entries this lead cites as open -->
 
 # LEAD-378: State the operational and developmental adequacy of a memory schema as a standalone conditional result
 

@@ -47,7 +47,7 @@ summary: >-
   Discourse on Care Transfer"); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-1405 CLAIM-179 TERM-123 — Proposed; the allocation this claim rests on, its source, the claim on who pays for capture, and the term for exploitation -->
+<!-- inactive-ok-file: CLAIM-1405 CLAIM-179 — Proposed; the allocation this claim rests on, its source, the claim on who pays for capture, and the term for exploitation -->
 
 # CLAIM-1676: The duty of intelligibility binds the receiver and the institution as well as the producer
 

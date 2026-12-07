@@ -82,7 +82,7 @@ summary: >-
   development are A's.
 ---
 <!-- inactive-ok-file: CLAIM-708 — Proposed or Open; filed from the first share of the same exchange (PR 510) and reconciled with this filing on 2026-11-18 -->
-<!-- inactive-ok-file: CASE-291 CLAIM-714 CLAIM-717 CLAIM-742 — filed from the exchange "Assess Depp Heard Abuse" (2026-11-17), new and Proposed -->
+<!-- inactive-ok-file: CASE-291 — filed from the exchange "Assess Depp Heard Abuse" (2026-11-17), new and Proposed -->
 <!-- inactive-ok-file: THEORY-122 — Proposed; the record's nearest entries, cited with their standing -->
 
 # CLAIM-733: Blame supplies provenance
@@ -181,8 +181,7 @@ process keeps it).
   blame in that tracing.
 
 ## Note of 2026-11-18: provenance without blame, filed beside this claim
-<!-- inactive-ok-file: CLAIM-751 THEORY-1998 — new; the claim and reading filed on 2026-11-18 -->
-<!-- inactive-ok-file: CASE-292 — Proposed; the case the new claim is filed on -->
+<!-- inactive-ok-file: THEORY-1998 — new; the claim and reading filed on 2026-11-18 -->
 
 The lead filer proposed, and the owner accepted for filing, a qualification of this claim from the case of blameless culture: that causal tracing without blame can carry upstream provenance, so that blame is one carrier of it. It is filed as [CLAIM-751](CLAIM-751.md), on the NTSB's Tempe report ([CASE-292](../cases.d/CASE-292.md)). It was proposed as narrowing this claim, but this claim already says "Not that provenance is only a matter of blame", so it is filed as a complement, not an objection. The proposed stronger form, that this claim holds only where no independent tracing institution exists, was not filed: one specimen does not show it.
 
@@ -191,6 +190,5 @@ Cook ([THEORY-1998](../theory.d/THEORY-1998.md), point 7) bears on the claim's u
 No status changes.
 
 ## Note of 2026-11-22: the Tempe prosecution, read
-<!-- inactive-ok-file: CLAIM-1005 — new or Proposed; filed by the lead run on 2026-11-22, and the claim that complements this one -->
 
 A bearing, with no relation written. On the Tempe crash, the criminal law, one practice of blame, stopped at the operator and declined to charge the company, while the NTSB, barred from blame, traced cause to the company and the state ([CLAIM-1005](CLAIM-1005.md), complementing [CLAIM-751](CLAIM-751.md)). That is one instance in which blame carried no provenance upstream. It does not deny this claim, which says blame gives provenance "as well", not that it always reaches upstream. [CLAIM-1033](CLAIM-1033.md) notes that other processes, a settlement and a suspension, did reach the company, though without tracing which of its decisions failed. No status changes.

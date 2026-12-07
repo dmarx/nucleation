@@ -46,7 +46,7 @@ summary: >-
   reported in [LEAD-296](../leads.d/LEAD-296.md). The wording is the assistant's (Claude, in this
   session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1374 THEORY-2217 — Proposed, Open or new; the claims it rests on, the account it uses, the questions and the leads -->
+<!-- inactive-ok-file: THEORY-2217 — Proposed, Open or new; the claims it rests on, the account it uses, the questions and the leads -->
 
 # CLAIM-1354: A mathematical delusion is illumination with verification refused or counterfeited
 

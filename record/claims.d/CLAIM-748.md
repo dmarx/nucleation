@@ -99,9 +99,7 @@ summary: >-
   opposing party's conduct in the dispute changes what pursuing
   correction costs the other side.
 ---
-<!-- inactive-ok-file: CASE-287 CLAIM-723 CLAIM-722 CLAIM-731 — filed from the same exchange, Proposed or new -->
-<!-- inactive-ok-file: CLAIM-619 CLAIM-657 — Proposed; the record's nearest entries, cited with their standing -->
-<!-- inactive-ok-file: CLAIM-1565 — Proposed; filed from the exchange "Hyper Palatable Foods Explained" on 2026-11-28 -->
+<!-- inactive-ok-file: CLAIM-731 — filed from the same exchange, Proposed or new -->
 
 # CLAIM-748: Litigation as siege
 

@@ -31,7 +31,6 @@ bears_on:
 - QUESTION-468
 - QUESTION-461
 ---
-<!-- inactive-ok-file: CLAIM-713 — Proposed or Deferred; filed from the exchange "Assess Depp Heard Abuse" or its readings, cited with its standing -->
 # THEORY-1948: Care robots may sustain care-work exploitation
 
 ## Source

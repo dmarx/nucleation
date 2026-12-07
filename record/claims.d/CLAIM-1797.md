@@ -38,7 +38,6 @@ summary: >-
   learning and thinking tokens. The wording is A's; adopting it is the
   owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-358 — Proposed, Rejected or new; entries this filing cites as open -->
 
 # CLAIM-1797: Repeated reflective endorsement can leave a learned disposition through which an endorsed commitment gains authority without the reflection being repeated, which is amortized endorsement and not endorsement
 

@@ -46,7 +46,7 @@ summary: >-
   and the sharpening to "new in kind" and "ordinary governance" is the
   assistant's, from [CLAIM-1601](CLAIM-1601.md)'s body; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1398 CLAIM-1400 — Proposed; the thesis's ground this rival denies, and the material checked for a reply -->
+<!-- inactive-ok-file: CLAIM-1398 — Proposed; the thesis's ground this rival denies, and the material checked for a reply -->
 
 # CLAIM-1635: Some alignment risks are distinctively artificial, so model-level alignment is the hard part of the problem
 

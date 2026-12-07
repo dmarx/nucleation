@@ -40,7 +40,7 @@ summary: >-
   not. The wording is A's (ChatGPT, in the exchange "Explain Questions Answer Game"); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-1530 CLAIM-1533 CLAIM-1534 CLAIM-1524 CLAIM-1539 — filed from the same exchange, Proposed, Open or Deferred -->
+<!-- inactive-ok-file: CLAIM-1534 CLAIM-1539 — filed from the same exchange, Proposed, Open or Deferred -->
 
 # LEAD-327: Run a matched-task software experiment with a shared, bounded review budget under displaced, retained and automated assurance
 

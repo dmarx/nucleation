@@ -60,9 +60,8 @@ summary: >-
   ([CLAIM-469](CLAIM-469.md)) and the amending of its grammar by misfits ([CLAIM-419](CLAIM-419.md)), not
   Luria as a response to the couplings of [CLAIM-1334](CLAIM-1334.md) and [CLAIM-1064](CLAIM-1064.md). The wording is A's (ChatGPT, in the exchange "Alignment consequences brainstorm"); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1334 CLAIM-181 CLAIM-789 CLAIM-1390 CLAIM-1449 — Proposed or new; claims it rests on or is set beside, and the claims filed with it -->
+<!-- inactive-ok-file: CLAIM-181 CLAIM-789 CLAIM-1449 — Proposed or new; claims it rests on or is set beside, and the claims filed with it -->
 <!-- inactive-ok-file: CLAIM-1453 — Proposed; cited in the note of 2026-12-02 -->
-<!-- inactive-ok-file: CLAIM-1400 — Proposed; cited in the note of 2026-12-02 from the exchange "Branch · Branch · Propose Executive Summaries" -->
 
 # CLAIM-1429: Luria keeps apart what misaligned institutions couple
 

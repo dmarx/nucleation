@@ -50,7 +50,7 @@ summary: >-
   mode of its own. The wording is the assistant's (Claude, in this
   session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: THEORY-2260 CLAIM-949 CLAIM-965 TERM-151 CLAIM-943 — Proposed; the reading this rests on, the claim it objects to, the claim it complements, and the term and claim it is stated against -->
+<!-- inactive-ok-file: THEORY-2260 CLAIM-949 CLAIM-965 CLAIM-943 — Proposed; the reading this rests on, the claim it objects to, the claim it complements, and the term and claim it is stated against -->
 
 # CLAIM-974: Davies–Pfenning checking leaves update outside
 

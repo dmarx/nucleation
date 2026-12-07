@@ -50,7 +50,6 @@ summary: >-
   record's use of it. Proposed because the reading is A's and the work
   unread.
 ---
-<!-- inactive-ok-file: CLAIM-744 — filed from the same exchange, Proposed -->
 <!-- inactive-ok-file: THEORY-232 CLAIM-364 — Proposed; the record's nearest entries, cited with their standing -->
 
 # CASE-281: Marshmallow task, reliable and unreliable adult
@@ -139,6 +138,6 @@ model of the decision under uncertainty."
   automatically."
 
 ## Note of 2026-11-17: The four marshmallow studies, read
-<!-- inactive-ok-file: THEORY-1963 THEORY-1983 THEORY-1980 THEORY-1989 — new theories of 2026-11-18 and the claim, Proposed -->
+<!-- inactive-ok-file: THEORY-1983 THEORY-1980 THEORY-1989 — new theories of 2026-11-18 and the claim, Proposed -->
 
 Kidd, Palmeri and Aslin 2013 ([NOTE-2036](../notes.d/NOTE-2036.md), [THEORY-1963](../theory.d/THEORY-1963.md)), Mischel, Ebbesen and Zeiss 1972 ([NOTE-2073](../notes.d/NOTE-2073.md), [THEORY-1983](../theory.d/THEORY-1983.md)), Watts, Duncan and Quan 2018 ([NOTE-2041](../notes.d/NOTE-2041.md), [THEORY-1980](../theory.d/THEORY-1980.md)) and Sperber, Vandell, Duncan and Watts 2024 ([NOTE-2074](../notes.d/NOTE-2074.md), [THEORY-1989](../theory.d/THEORY-1989.md)), all read. (1) The reliability arm checks: N = 28, 14 per condition; mean waits "3 min and 2 s (M = 181.57 s)" and "12 min and 2 s (M = 722.43 s)" (§3); the paper's §4 gives "12.03 min" and "3.02 min", so A's 3.03 is the closer rounding of 181.57 s; the ratio is 0.25. A's caption matches the authors' framing, with their caveat that self-control is not shown irrelevant. The first "What it cannot show" bullet, "Anything until read", can be narrowed to the sample: 28 children of one age band, one lab, a 15-minute cap, no bell signal. (2) The attentional arm: the paper is the one the case names, but the attention was redirected by the experimenters (a toy, "think fun"), not by the children, who "chose the place to cover quite randomly before commencing their voluntary delay"; that strengthens the case's "depended partly on how the situation was organized", and the paper adds that the transformations "do not erase or undo the role of the reward contingencies". (3) "That waiting predicts later life": both follow-ups now read, the first finding the association "reduced by two-thirds" with background controls, the second that "Marshmallow Test performance was not strongly predictive of adult achievement, health, or behavior" at 26; the bullet's "Neither is read here" is out of date. The case's `reported_in` may name [LIT-2730](../literature.d/LIT-2730.md) and [LIT-2734](../literature.d/LIT-2734.md), and its standing may move once the owner adopts it. No status changes.

@@ -42,7 +42,7 @@ summary: >-
   work sooner (the owner, 2026-12-02). The wording is the assistant's
   (Claude, in this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: LIT-3355 CLAIM-1390 — not in force; the unread source and the entries the expected account is read against, cited as not settled -->
+<!-- inactive-ok-file: LIT-3355 — not in force; the unread source and the entries the expected account is read against, cited as not settled -->
 
 # THEORY-2404: Safety can be sought from protocols around a model that may be subverting them
 

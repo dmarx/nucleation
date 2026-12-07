@@ -81,7 +81,7 @@ summary: >-
   session); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-922 CLAIM-584 CLAIM-654 CLAIM-646 CLAIM-1137 CASE-200 CASE-345 — Proposed or new; the claims this study illustrates or bears on, the simulator it extends, its novel-demand variant and the account that maps it -->
+<!-- inactive-ok-file: CLAIM-584 — Proposed or new; the claims this study illustrates or bears on, the simulator it extends, its novel-demand variant and the account that maps it -->
 
 # CASE-412: Regulation model under six budget regimes
 
@@ -350,11 +350,9 @@ break-even, not charged up front as the lead's design has it.
 
 ## Note of 2026-11-23: restated as equivalence under routine queries, from "Explain First Contact RL"
 
-<!-- inactive-ok-block: CLAIM-1054 — Proposed, filed from A50 of the exchange "Explain First Contact RL" on 2026-11-23 -->
 A50 §7 of the exchange "Explain First Contact RL" (ChatGPT, 2026-11-23) restates this study's matched performance as equivalence under a routine query family Q₀ ([TERM-069](../terms.d/TERM-069.md)), broken by a new query q⋆, reorganization after a supplier failure within a deadline. It adds a query side: a regulator that samples only Q₀ rewards the system that optimized away the capacities q⋆ needs, and its success confirms the regulator's tests, a "query-induced capability trap" ([CLAIM-1054](../claims.d/CLAIM-1054.md)). This study holds the query family fixed, so it shows the divergence and not the trap; [LEAD-218](../leads.d/LEAD-218.md) would add the questioner. The case is unchanged.
 
 ## Note of 2026-11-25: half of [CLAIM-700](../claims.d/CLAIM-700.md)'s study, run, from the review of the manuscript governance-of-becoming, Part III
-<!-- inactive-ok-file: CLAIM-700 — Proposed; the hidden-subsidy claim whose study this case runs in part, cited with its standing -->
 
 The review of Part III (2026-11-25, Part A, §1.2) found that this study
 runs, in part, the study [CLAIM-700](../claims.d/CLAIM-700.md) proposes, and that neither entry cites

@@ -29,7 +29,7 @@ summary: >-
   (ChatGPT, at A16 of the exchange "Propose Executive Summaries");
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1527 CLAIM-1564 CLAIM-1165 CLAIM-1559 CLAIM-1561 — Proposed; the proposals the question joins and the claims they rest on -->
+<!-- inactive-ok-file: CLAIM-1527 CLAIM-1564 CLAIM-1165 — Proposed; the proposals the question joins and the claims they rest on -->
 
 # QUESTION-562: When does governing what a collective selects become governing the perspective it is?
 

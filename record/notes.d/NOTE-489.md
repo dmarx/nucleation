@@ -29,7 +29,6 @@ summary: >-
 ---
 
 <!-- inactive-ok-file: THEORY-045 — Proposed; named as the record's account of felt affect, which this paper's basic arousal bears on, with no relation claimed -->
-<!-- inactive-ok-file: THEORY-064 — Proposed; named as the record's self-model account, compared in prose, with no relation claimed -->
 
 # NOTE-489: Three types of phenomenal consciousness and their functional roles: unfolding the ALARM theory of consciousness
 

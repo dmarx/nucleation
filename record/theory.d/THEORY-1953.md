@@ -33,7 +33,6 @@ summary: >-
   arrangement. The wording is the reader's; adopting it is the owner's
   call.
 ---
-<!-- inactive-ok-file: CLAIM-736 — Proposed; cited with their standing, entries this reading bears on or files -->
 
 # THEORY-1953: Opposition control cuts rent-seeking
 

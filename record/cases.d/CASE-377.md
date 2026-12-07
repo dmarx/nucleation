@@ -54,7 +54,6 @@ illustrates:
 bears_on:
 - QUESTION-128
 ---
-<!-- inactive-ok-file: CLAIM-685 CLAIM-665 — Proposed; the claim this case illustrates and its routine-work limit, cited with their standing -->
 
 # CASE-377: Standards bodies with and without revision
 

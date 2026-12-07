@@ -64,7 +64,6 @@ summary: >-
   at A60 of the exchange "Branch · Branch · Propose Executive Summaries");
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1524 CLAIM-732 — Proposed; the costly-evaluation and six-stage objection claims it sits beside -->
 
 # CLAIM-1618: Governing functions draw on the resources production needs, so governance is not free
 

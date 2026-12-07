@@ -68,7 +68,6 @@ summary: >-
 works:
 - governance-of-possibility
 ---
-<!-- inactive-ok-file: CASE-313 — new, filed with this claim -->
 
 # CLAIM-875: Ito–Kaneko's core is regenerated, not entrenched
 

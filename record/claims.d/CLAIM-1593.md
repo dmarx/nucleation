@@ -63,7 +63,7 @@ summary: >-
   ones does not secure. It reads its premises together and adds nothing
   to any of them. Filed for the summary, 2026-11-30.
 ---
-<!-- inactive-ok-file: CLAIM-1350 CLAIM-1432 CLAIM-1356 TERM-185 TERM-189 CLAIM-1416 CLAIM-1370 SYNTHESIS-127 — Proposed; the premises and terms this claim reads together, and the account it fills a gap in -->
+<!-- inactive-ok-file: CLAIM-1416 SYNTHESIS-127 — Proposed; the premises and terms this claim reads together, and the account it fills a gap in -->
 
 # CLAIM-1593: Securing reach does not secure what a system can become
 

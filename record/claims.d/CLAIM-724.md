@@ -80,7 +80,6 @@ works:
 - governance-of-possibility
 - organizational-origins-of-misalignment
 ---
-<!-- inactive-ok-file: CLAIM-748 — filed from the same exchange, Proposed or new -->
 
 # CLAIM-724: Correctability is robust against opposition
 

@@ -75,7 +75,6 @@ summary: >-
   Normativity'); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-545 — Proposed; cited for what the claim does not say -->
 
 # CLAIM-1307: Reflexive control can shape organization formation
 

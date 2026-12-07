@@ -117,7 +117,7 @@ does not reach it. No status change.
 
 ## Note of 2026-11-28: the exchange "Explain Questions Answer Game", U2–A3, U4–A7
 
-<!-- inactive-ok-file: CLAIM-1541 CLAIM-1526 ARG-274 CASE-247 — Proposed, Deferred or new; the entries this note of 2026-11-28 names -->
+<!-- inactive-ok-file: CLAIM-1541 CLAIM-1526 ARG-274 — Proposed, Deferred or new; the entries this note of 2026-11-28 names -->
 
 Two applications, in A's voice. A3 §6 calls an absence of demand that is
 "an absence of the capacity to demand" "the economic counterpart of

@@ -32,7 +32,6 @@ summary: >-
   [QUESTION-476](../questions.d/QUESTION-476.md): one kind of blame can be withheld while another is
   kept. The wording is the reader's; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: TERM-126 — Proposed; the term whose sense this is not -->
 <!-- inactive-ok-file: LIT-2777 — Unavailable; the work this stands in for -->
 <!-- inactive-ok-file: NOTE-2048 — Skimmed or Open; the reading and the question it bears on -->
 

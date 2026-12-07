@@ -62,7 +62,7 @@ summary: >-
   which are closed downward. The wording is the assistant's (Claude, in
   this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CASE-389 CLAIM-1085 — new; filed by the lead run of 2026-11-23 -->
+<!-- inactive-ok-file: CLAIM-1085 — new; filed by the lead run of 2026-11-23 -->
 
 # CLAIM-599: Productive nuclei need not be upward closed
 

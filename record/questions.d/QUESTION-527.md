@@ -32,7 +32,6 @@ summary: 'A gap of the manuscript governance-of-possibility, §12.4 (GD3): [CLAI
   is the owner''s call.'
 ---
 
-<!-- inactive-ok-file: CLAIM-1198 CLAIM-916 — Proposed; the claim that presupposes an answer and the rule a candidate borrows from -->
 
 # QUESTION-527: How is a capability identified apart from the organizations that now hold it, so that conserving the capability can be told from conserving its occupant?
 

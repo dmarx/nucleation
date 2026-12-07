@@ -68,7 +68,7 @@ summary: >-
   corrected by the assistant (Claude, in this session); adopting it is the
   owner's call.
 ---
-<!-- inactive-ok-file: TERM-121 ARG-025 CLAIM-1527 CLAIM-1564 CLAIM-417 CLAIM-427 CLAIM-1165 CLAIM-1559 — not in force (Proposed or Superseded); components and the entries the argument names -->
+<!-- inactive-ok-file: TERM-121 ARG-025 CLAIM-1527 CLAIM-1564 CLAIM-417 CLAIM-427 CLAIM-1165 — not in force (Proposed or Superseded); components and the entries the argument names -->
 
 # SYNTHESIS-135: Perspectives persist, transform and may govern their own reproduction
 

@@ -24,7 +24,6 @@ summary: >-
   2026-11-19.
 ---
 <!-- inactive-ok-file: CASE-311 CLAIM-869 CLAIM-871 CLAIM-870 — new; the study and claims of 2026-11-22 for this lead -->
-<!-- inactive-ok-file: CASE-259 CASE-260 — Proposed; cited in the backlog audit of 2026-11-19 -->
 <!-- inactive-ok-file: CLAIM-157 — Proposed; the criterion applied in the note of 2026-11-22 -->
 
 # LEAD-069: Decide whether the record individuates the Game of Life block and eater, so that the Life constructions meet both halves of the answer to the achievement question

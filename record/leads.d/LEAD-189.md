@@ -34,7 +34,7 @@ summary: >-
   Named in the curation entry of 2026-11-18 (062004). Filed by the backlog
   audit of 2026-11-19.
 ---
-<!-- inactive-ok-file: CLAIM-751 LIT-2785 — Proposed, Unfetched; cited in the backlog audit of 2026-11-19 -->
+<!-- inactive-ok-file: LIT-2785 — Proposed, Unfetched; cited in the backlog audit of 2026-11-19 -->
 
 # LEAD-189: Read the blameless post-incident practice and check the Tempe prosecution
 
@@ -63,7 +63,7 @@ of [QUESTION-476](../questions.d/QUESTION-476.md); proceedings against the opera
 [CLAIM-751](../claims.d/CLAIM-751.md)'s contrast.
 
 ## Note of 2026-11-22: carried out, and what remains
-<!-- inactive-ok-file: THEORY-2285 CLAIM-1005 CLAIM-1062 CASE-418 ARG-232 ARG-219 — new; filed for this lead on 2026-11-22 -->
+<!-- inactive-ok-file: THEORY-2285 CLAIM-1062 CASE-418 ARG-232 ARG-219 — new; filed for this lead on 2026-11-22 -->
 <!-- inactive-ok-file: LIT-3142 THEORY-2000 CLAIM-750 — Unavailable or Proposed; the paper not read, the theory whose promote_when is met and the claim advanced -->
 
 Carried out on 2026-11-22 by a delegated worker (Claude, in this session), on the branch claude/lead-189-blameless-postmortem.

@@ -34,7 +34,7 @@ summary: >-
   session); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-1034 THEORY-148 — Open, Proposed or new; what this lead advances, the check whose conditions it would test, and the reading the record holds -->
+<!-- inactive-ok-file: THEORY-148 — Open, Proposed or new; what this lead advances, the check whose conditions it would test, and the reading the record holds -->
 
 # LEAD-232: Read the work on biodiversity and ecosystem functioning, similarity-sensitive diversity measures and diverse problem-solving groups, and set what it found against the thesis that diversity generally measures an ecosystem's richness
 

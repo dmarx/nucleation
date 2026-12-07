@@ -52,7 +52,6 @@ summary: >-
   its prior knowledge of Greenblatt et al. (2024); adopting it is the
   owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1390 — Proposed; cited as the distribution the claim instances -->
 
 # CLAIM-1701: That a risk is new in kind does not place its remedy at the model
 

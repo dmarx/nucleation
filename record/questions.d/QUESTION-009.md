@@ -68,7 +68,7 @@ answering it. The criterion is filed as [THEORY-232](../theory.d/THEORY-232.md),
 relation to this question for that reason.
 
 ## Note of 2026-11-20: works cited in the Tomasello interview, read
-<!-- inactive-ok-file: THEORY-2120 THEORY-2127 — Proposed; the readings' accounts -->
+<!-- inactive-ok-file: THEORY-2127 — Proposed; the readings' accounts -->
 
 Two contrast cases: Schelling's tacit coordination on focal points
 ([LIT-2894](../literature.d/LIT-2894.md); account [THEORY-2120](../theory.d/THEORY-2120.md)) and Keller's invisible-hand

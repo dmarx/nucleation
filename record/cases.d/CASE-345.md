@@ -61,8 +61,6 @@ summary: >-
   organization is not. The modelling choices are the assistant's
   (Claude, in this session); adopting them is the owner's call.
 ---
-<!-- inactive-ok-file: CASE-198 — Proposed; the case this study runs, cited as filed -->
-<!-- inactive-ok-file: CLAIM-922 — new; the claim filed from this study in the same batch -->
 
 # CASE-345: Staging experiment: home and staging spaces
 

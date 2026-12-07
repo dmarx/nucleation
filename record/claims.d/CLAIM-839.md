@@ -65,7 +65,7 @@ summary: >-
   call.
 ---
 <!-- inactive-ok-file: ARG-153 — new and Proposed, filed from the exchange "Rich Get Richer Power Laws" on 2026-11-21 -->
-<!-- inactive-ok-file: THEORY-2190 THEORY-2192 CLAIM-860 ARG-192 ARG-194 ARG-193 CLAIM-816 — Proposed; the readings of Bui et al. and Ghadimi Atigh et al. filed 2026-11-22, the assistant's norm-growth claim, the arguments that say how each bears here, and a claim cited for context -->
+<!-- inactive-ok-file: THEORY-2192 CLAIM-860 ARG-192 ARG-194 ARG-193 CLAIM-816 — Proposed; the readings of Bui et al. and Ghadimi Atigh et al. filed 2026-11-22, the assistant's norm-growth claim, the arguments that say how each bears here, and a claim cited for context -->
 
 # CLAIM-839: Learning as a branching order of distinctions
 

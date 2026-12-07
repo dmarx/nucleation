@@ -39,7 +39,6 @@ variant_of:
 bears_on:
 - QUESTION-269
 ---
-<!-- inactive-ok-file: CASE-221 — Proposed; the hand construction of the smallest case this study generalizes -->
 <!-- inactive-ok-file: CLAIM-440 — Proposed; the valence claim whose part 3 this study bears on, cited in prose -->
 
 # CASE-366: Three-perspective agenda model

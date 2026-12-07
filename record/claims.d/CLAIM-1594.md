@@ -59,7 +59,7 @@ summary: >-
   A18 of the exchange "Propose Executive Summaries"); adopting it is the
   owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1440 CLAIM-1427 CLAIM-1403 — Proposed or Open; the neighbours on retrieval cost, correction-safe condensation and tiers -->
+<!-- inactive-ok-file: CLAIM-1403 — Proposed or Open; the neighbours on retrieval cost, correction-safe condensation and tiers -->
 
 # CLAIM-1594: Retrieval frequency prices one of four grounds for keeping an entry
 

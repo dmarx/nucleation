@@ -67,7 +67,7 @@ summary: >-
   adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-619 CLAIM-445 CLAIM-700 LIT-3261 — Proposed or Deferred; the owner's thesis, the held neighbours and Penney, unread -->
+<!-- inactive-ok-file: LIT-3261 — Proposed or Deferred; the owner's thesis, the held neighbours and Penney, unread -->
 
 # CLAIM-1268: Monitoring can produce the conformity it records
 

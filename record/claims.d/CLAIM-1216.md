@@ -117,7 +117,6 @@ formation of a reciprocally maintained contract."
 
 ## Note of 2026-11-28: the exchange "Explain Questions Answer Game", U2–A3, U3–A5
 
-<!-- inactive-ok-file: CLAIM-1237 CLAIM-1528 CLAIM-1530 — Proposed, Deferred or new; the entries this note of 2026-11-28 names -->
 
 Two applications, in A's voice. A3 §7: through repeated exchange each
 side stops maintaining what the other reliably supplies, so "The

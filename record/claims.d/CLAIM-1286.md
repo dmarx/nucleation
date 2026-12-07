@@ -70,7 +70,7 @@ summary: >-
   the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-624 CLAIM-657 CLAIM-1285 CLAIM-1140 CLAIM-1155 LIT-3257 LIT-3258 LIT-3265 TERM-171 — Proposed, Deferred or Rejected; entries filed from the exchange 'Memes, Contracts, and Systemic Normativity' and held entries it is read against, cited whatever their standing -->
+<!-- inactive-ok-file: CLAIM-624 LIT-3257 LIT-3258 LIT-3265 — Proposed, Deferred or Rejected; entries filed from the exchange 'Memes, Contracts, and Systemic Normativity' and held entries it is read against, cited whatever their standing -->
 
 # CLAIM-1286: Perspectives transmit ignorance without falsehood
 

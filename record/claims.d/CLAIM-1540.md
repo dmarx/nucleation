@@ -56,8 +56,8 @@ summary: >-
   wording.
 ---
 
-<!-- inactive-ok-file: CLAIM-1535 CLAIM-1532 CLAIM-1530 — filed from the same exchange, Proposed, Open or Deferred -->
-<!-- inactive-ok-file: CLAIM-656 CASE-247 ARG-088 — Proposed, Deferred or Skimmed; the held entries it names -->
+<!-- inactive-ok-file: CLAIM-1532 — filed from the same exchange, Proposed, Open or Deferred -->
+<!-- inactive-ok-file: CLAIM-656 ARG-088 — Proposed, Deferred or Skimmed; the held entries it names -->
 
 # CLAIM-1540: Overloaded peer review, LLM-written code under review and attention-driven journalism are one curatorial problem
 

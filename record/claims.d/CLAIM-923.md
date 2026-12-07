@@ -79,7 +79,7 @@ summary: >-
   causally idle. The wording is the assistant's (Claude, in this session);
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-631 THEORY-052 — Proposed or new; the integration this complements, the reading cited for operative thwarting, and the study filed with this claim -->
+<!-- inactive-ok-file: THEORY-052 — Proposed or new; the integration this complements, the reading cited for operative thwarting, and the study filed with this claim -->
 
 # CLAIM-923: Frustration and thwarting are independent
 

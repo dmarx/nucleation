@@ -34,7 +34,6 @@ operationalized_in:
 summary: >-
   Named in [CLAIM-675](../claims.d/CLAIM-675.md). Filed by the backlog audit of 2026-11-19.
 ---
-<!-- inactive-ok-file: CASE-262 — Proposed; cited in the backlog audit of 2026-11-19 -->
 
 # LEAD-197: Run the assisted-learning study: learners matched on starting skill, practising under an assistant that does the hard step for them or one that does not
 

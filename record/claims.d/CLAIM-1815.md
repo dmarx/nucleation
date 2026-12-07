@@ -37,7 +37,6 @@ summary: >-
   of recursive self-improvement. The wording is A's; adopting it is the
   owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-928 — Proposed, Rejected or new; entries this filing cites as open -->
 
 # CLAIM-1815: Recursive developmental improvement needs no weight update, since an organization can retain its contextual achievements and build later contexts from them, so the safety question is whether improving its learning preserves its capacity to govern the conditions of that improvement
 

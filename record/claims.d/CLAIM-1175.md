@@ -98,7 +98,7 @@ summary: >-
   exchange of 2026-11-22); adopting it is the owner's call.
 ---
 <!-- inactive-ok-file: CLAIM-1044 CLAIM-1174 — new; the conjecture this revises, the partition claim, the correction, the technical reading of the owner's U6 and the term, filed in the same batch of 2026-11-22 -->
-<!-- inactive-ok-file: CLAIM-052 CLAIM-417 CLAIM-820 CLAIM-861 CLAIM-835 CLAIM-281 TERM-138 — Proposed; entries A15's steps map to, cited 2026-11-22 -->
+<!-- inactive-ok-file: CLAIM-052 CLAIM-417 CLAIM-820 CLAIM-861 CLAIM-835 CLAIM-281 — Proposed; entries A15's steps map to, cited 2026-11-22 -->
 
 # CLAIM-1175: A self's unity is established causally
 

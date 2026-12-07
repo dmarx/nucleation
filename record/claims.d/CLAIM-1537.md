@@ -55,8 +55,6 @@ summary: >-
   "possible selection pressures". The wording is A's (ChatGPT, in the exchange "Explain Questions Answer Game"); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-1540 — filed from the same exchange, Proposed, Open or Deferred -->
-<!-- inactive-ok-file: CLAIM-1425 — Proposed, Deferred or Skimmed; the held entries it names -->
 
 # CLAIM-1537: Resolving a consumer's demand can conflict with reproducing a monetizable demand
 

@@ -22,8 +22,7 @@ summary: >-
   cones of hyperbolic entailment embeddings, which the record holds as a
   construction ([THEORY-189](../theory.d/THEORY-189.md)) but not as a lens on training.
 ---
-<!-- inactive-ok-file: CLAIM-839 CLAIM-800 CLAIM-816 CLAIM-838 ARG-153 CLAIM-827 — new and Proposed, filed from the exchange "Rich Get Richer Power Laws" on 2026-11-21 -->
-<!-- inactive-ok-file: THEORY-2185 — Proposed, Deferred or new; the readings of 2026-11-22 (Wang, Wu and Fan; Yang, Steinhardt and Hu; Ansuini and colleagues; Cai and colleagues; Martínez-Sánchez and colleagues), their arguments, and the entries they bear on -->
+<!-- inactive-ok-file: CLAIM-839 CLAIM-816 ARG-153 — new and Proposed, filed from the exchange "Rich Get Richer Power Laws" on 2026-11-21 -->
 
 # QUESTION-512: Can entailment cones help reason about progressive learning dynamics, the order in which a network comes to draw finer distinctions?
 

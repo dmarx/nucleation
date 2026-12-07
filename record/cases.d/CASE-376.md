@@ -37,7 +37,7 @@ illustrates:
 draws_on:
 - THEORY-646
 ---
-<!-- inactive-ok-file: CLAIM-355 THEORY-646 — Proposed; the claim this build tests and Drayson's objection its result is set against, both cited as open -->
+<!-- inactive-ok-file: THEORY-646 — Proposed; the claim this build tests and Drayson's objection its result is set against, both cited as open -->
 <!-- inactive-ok-file: CLAIM-971 — the finding filed from this build (new, Proposed) -->
 
 # CASE-376: The imagined owner, built and run

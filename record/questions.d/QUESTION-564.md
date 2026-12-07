@@ -24,9 +24,8 @@ summary: >-
   grammar, is the assistant's (Claude, in this session); adopting it is the
   owner's call.
 ---
-<!-- inactive-ok-file: CASE-438 — Proposed; the migration construction cited for its peak -->
 
-<!-- inactive-ok-file: CLAIM-666 CASE-253 SYNTHESIS-012 — Proposed; the migration claim and study, and the apparatus account, cited for what each says -->
+<!-- inactive-ok-file: CLAIM-666 SYNTHESIS-012 — Proposed; the migration claim and study, and the apparatus account, cited for what each says -->
 
 # QUESTION-564: Is migrating a record's grammar a transition whose least peak cost exceeds what holding the grammar costs, so that an effort budget set by use loses migrations?
 

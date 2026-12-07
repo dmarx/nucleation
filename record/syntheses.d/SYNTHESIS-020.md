@@ -57,7 +57,7 @@ integrates:
 - QUESTION-268
 - QUESTION-269
 ---
-<!-- inactive-ok-file: CLAIM-440 TERM-076 CLAIM-433 CLAIM-435 CLAIM-437 CLAIM-441 CLAIM-442 CLAIM-447 CLAIM-468 CLAIM-505 CLAIM-527 CASE-221 — Proposed; components of this part, with their standing -->
+<!-- inactive-ok-file: CLAIM-440 TERM-076 CLAIM-435 CLAIM-437 CLAIM-441 CLAIM-442 CLAIM-447 CLAIM-468 CLAIM-505 CLAIM-527 — Proposed; components of this part, with their standing -->
 <!-- inactive-ok-file: CLAIM-162 — Proposed; premises of components, in sibling parts or lines, cited as open -->
 
 # SYNTHESIS-020: Organizational valence is a negotiated potential
@@ -321,7 +321,7 @@ Three candidates within the part were tried against [ADR-075](../decisions.d/ADR
 - Anything with standing of its own.
 
 ## Note of 2026-11-25: a record of wins has been read
-<!-- inactive-ok-file: CASE-330 CLAIM-899 — not in force; cited in the note of 2026-11-25 with their standing -->
+<!-- inactive-ok-file: CLAIM-899 — not in force; cited in the note of 2026-11-25 with their standing -->
 
 This account's "What it does not say" holds: "No record of wins has been
 read by [QUESTION-268](../questions.d/QUESTION-268.md)'s procedure." Since 2026-11-22 one has: [CASE-330](../cases.d/CASE-330.md)

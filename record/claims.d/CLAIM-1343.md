@@ -54,7 +54,7 @@ summary: >-
   and Systemic Normativity"); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: ARG-251 CASE-425 CLAIM-1256 LIT-3236 — Proposed, Deferred or new; filed or registered with the exchange 'Memes, Contracts, and Systemic Normativity', cited whatever their standing -->
+<!-- inactive-ok-file: ARG-251 LIT-3236 — Proposed, Deferred or new; filed or registered with the exchange 'Memes, Contracts, and Systemic Normativity', cited whatever their standing -->
 
 # CLAIM-1343: Reliance on restraint makes departures costly
 

@@ -56,7 +56,7 @@ summary: >-
   ([CLAIM-1357](CLAIM-1357.md)). The gap in the note below is the assistant's. The wording is A's (ChatGPT, in the exchange "Alignment consequences brainstorm"); adopting it is the owner's call.
 ---
 <!-- inactive-ok-file: CLAIM-1734 CLAIM-1757 CLAIM-1782 LIT-3355 TERM-245 — Proposed, Rejected or new; entries this filing cites as open -->
-<!-- inactive-ok-file: CLAIM-1429 CLAIM-1357 CASE-431 CLAIM-1287 CLAIM-1241 — Proposed or new; the claims it rests on and is set beside, and the case and lead filed with it -->
+<!-- inactive-ok-file: CLAIM-1287 — Proposed or new; the claims it rests on and is set beside, and the case and lead filed with it -->
 <!-- inactive-ok-file: CLAIM-1398 — Proposed; the owner's paperclip claim, cited in the note of 2026-12-02 -->
 
 # CLAIM-1390: Alignment can be distributed across a governed organization

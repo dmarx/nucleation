@@ -36,7 +36,7 @@ summary: >-
   work sooner (the owner, 2026-12-02). The wording is the assistant's
   (Claude, in this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-756 CLAIM-1751 — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- inactive-ok-file: CLAIM-1751 — Proposed, Rejected or new; entries this filing cites as open -->
 
 # THEORY-2437: Replaying training levels in proportion to their estimated learning potential improves sample efficiency and generalization
 

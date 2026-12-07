@@ -63,7 +63,7 @@ summary: >-
   others. The wording is the assistant's (Claude, in this session);
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CASE-365 CASE-265 — new or Proposed; the run this claim is drawn from, and the earlier construction with a joint threshold -->
+<!-- inactive-ok-file: CASE-365 — new or Proposed; the run this claim is drawn from, and the earlier construction with a joint threshold -->
 
 # CLAIM-953: Withdrawal point is a joint-state threshold
 

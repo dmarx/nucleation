@@ -33,7 +33,6 @@ summary: >-
   the plan is the assistant's (Claude, in this session); adopting it is
   the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-423 — Proposed or Unavailable; entries this lead cites as open -->
 
 # LEAD-396: Write up the claim that a political timescale decides authority, not only nesting, as a bounded paper once Pierson 2000 is read
 

@@ -54,7 +54,6 @@ summary: >-
   qualifies: the case is mainly about forgetting under modification, not a
   higher budget to acquire. Read in its NOTE.
 ---
-<!-- inactive-ok-file: CASE-294 CLAIM-758 — Proposed; cited in this filing of 2026-11-19 -->
 
 # THEORY-2006: Longer pre-training can worsen fine-tuned models
 

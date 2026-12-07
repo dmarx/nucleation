@@ -59,7 +59,7 @@ summary: >-
   Normativity"); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CASE-426 CLAIM-700 LIT-3202 LIT-3222 — Proposed, Deferred or new; filed or registered with the exchange 'Memes, Contracts, and Systemic Normativity', cited whatever their standing -->
+<!-- inactive-ok-file: LIT-3202 LIT-3222 — Proposed, Deferred or new; filed or registered with the exchange 'Memes, Contracts, and Systemic Normativity', cited whatever their standing -->
 
 # CLAIM-1288: Reactive work can consume transformative capacity
 
@@ -131,7 +131,7 @@ case studies, of which only the Introduction is registered here.
 
 ## Note of 2026-11-28: the exchange "Explain Questions Answer Game", U5–A9
 
-<!-- inactive-ok-file: CLAIM-1530 CLAIM-1542 — Proposed, Deferred or new; the entries this note of 2026-11-28 names -->
+<!-- inactive-ok-file: CLAIM-1542 — Proposed, Deferred or new; the entries this note of 2026-11-28 names -->
 
 An instance, in A's voice, not cited by A. A9 §9: a reviewer who must
 establish elementary adequacy, because the producer displaced it (the

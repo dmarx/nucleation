@@ -180,7 +180,6 @@ are small synthetic denoisers, and no pretrained model was run.
 
 ## Note of 2026-10-26: the third prediction in another model (reported)
 
-<!-- inactive-ok-file: CASE-166 — Proposed; the reported study, cited as open -->
 
 This case's third prediction: "A router trained on the same audits …
 Under full information, governance should not beat it." T20 of the

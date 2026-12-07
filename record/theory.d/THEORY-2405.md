@@ -38,7 +38,7 @@ summary: >-
   2026-12-02). The wording is the assistant's (Claude, in this session);
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: LIT-3354 CLAIM-1390 — not in force; the unread source and the entries the expected account is read against, cited as not settled -->
+<!-- inactive-ok-file: LIT-3354 — not in force; the unread source and the entries the expected account is read against, cited as not settled -->
 
 # THEORY-2405: Fairness abstracted from its sociotechnical system falls into five traps
 

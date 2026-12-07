@@ -43,7 +43,7 @@ summary: >-
   [CLAIM-800](../claims.d/CLAIM-800.md)'s point that a geometric measure can saturate while finer
   information persists ([ARG-186](../arguments.d/ARG-186.md)), and qualifies [THEORY-788](THEORY-788.md).
 ---
-<!-- inactive-ok-file: CLAIM-800 ARG-186 THEORY-788 — Proposed or new; the claim this reading grounds, the argument for it and the reading it qualifies -->
+<!-- inactive-ok-file: ARG-186 THEORY-788 — Proposed or new; the claim this reading grounds, the argument for it and the reading it qualifies -->
 
 # THEORY-2185: Neural collapse hides fine-class sub-clusters
 

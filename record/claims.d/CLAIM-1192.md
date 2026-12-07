@@ -60,7 +60,6 @@ works:
 - organizational-origins-of-misalignment
 ---
 
-<!-- inactive-ok-file: THEORY-1052 — Proposed; cited in this filing of 2026-11-22 (second share) -->
 
 # CLAIM-1192: Slowness is persistence, not hardness to redirect
 
@@ -95,7 +94,6 @@ This complements [CLAIM-589](CLAIM-589.md) (permitted, actuated, affordable), an
   gives. Checked: 2K cos(arcsin(Δω/2K)) = √(4K² − Δω²).
 - [THEORY-1052](../theory.d/THEORY-1052.md) holds rate-induced tipping (A40 §7).
 
-<!-- inactive-ok-file: CLAIM-1070 — Proposed; filed in this filing of 2026-11-23 (third share) -->
 
 ## Note of 2026-11-23: a third factor, and a fourth timescale
 

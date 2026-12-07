@@ -37,7 +37,7 @@ summary: >-
   the mechanism is the authors'; its central link, engagement as fluency,
   is assumed.
 ---
-<!-- inactive-ok-file: THEORY-1653 THEORY-662 — Proposed; the readings this one is set beside -->
+<!-- inactive-ok-file: THEORY-1653 — Proposed; the readings this one is set beside -->
 
 # THEORY-2217: Recommenders inflate confidence via fluency
 

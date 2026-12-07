@@ -46,7 +46,7 @@ summary: >-
   sample. The wording is the assistant's (Claude, in this session);
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-441 CLAIM-440 CLAIM-433 THEORY-2208 THEORY-2207 LIT-3072 LIT-3068 — Proposed, new or Unfetched; the objection this corroborates, the account it bears on, the readings it rests on and the unread works that could defeat or extend it -->
+<!-- inactive-ok-file: CLAIM-441 CLAIM-440 THEORY-2208 THEORY-2207 LIT-3072 LIT-3068 — Proposed, new or Unfetched; the objection this corroborates, the account it bears on, the readings it rests on and the unread works that could defeat or extend it -->
 
 # CLAIM-872: Flow's positivity is during, not after
 

@@ -32,7 +32,7 @@ summary: >-
   ([CLAIM-782](../claims.d/CLAIM-782.md)). At stage idea: the measure of distance and who judges
   it are not fixed, which is [ARG-028](../arguments.d/ARG-028.md)'s open dispute.
 ---
-<!-- inactive-ok-file: CLAIM-773 CLAIM-777 CLAIM-776 CLAIM-782 CLAIM-191 ARG-028 — Proposed; the claims this would test, and the dispute it inherits -->
+<!-- inactive-ok-file: CLAIM-776 CLAIM-782 CLAIM-191 ARG-028 — Proposed; the claims this would test, and the dispute it inherits -->
 <!-- inactive-ok-file: CLAIM-217 CLAIM-206 — Proposed; the two sides of ARG-028's dispute, named in the note of 2026-11-22 -->
 
 # LEAD-204: From the record's exchange history, trace ideas restated across sessions before they were coded, to tell which kind of drift they show (saturating at the collaborators' framings, linear, or undirected), whether ideas further from those framings are lost sooner, and whether drift accrues per restatement or per unit of time

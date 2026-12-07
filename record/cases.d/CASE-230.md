@@ -50,7 +50,6 @@ summary: >-
   adopting it is the owner's call.
 ---
 <!-- inactive-ok-file: CLAIM-627 CASE-222 — filed from the same exchange, Proposed; the claim the study bears on and the owner's example -->
-<!-- inactive-ok-file: TERM-098 — Proposed; cited for its corrigibility clause, nothing here rests on its being settled -->
 
 # CASE-230: Applying "anti-vax", a matched study
 

@@ -40,8 +40,6 @@ advances:
 summary: >-
   Named in [CLAIM-685](../claims.d/CLAIM-685.md). Filed by the backlog audit of 2026-11-19.
 ---
-<!-- inactive-ok-file: CLAIM-685 — Proposed; cited in the backlog audit of 2026-11-19 -->
-<!-- inactive-ok-file: CASE-377 — new on 2026-11-22; the comparison this lead asked for -->
 
 
 # LEAD-129: Compare institutions with and without effective means to revise their governing standards, matched on resources and independence of evidence

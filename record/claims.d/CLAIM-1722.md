@@ -38,7 +38,6 @@ summary: >-
   after the turns on susceptibility, in-context learning and thinking
   tokens. The wording is A's; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-724 — Proposed, Rejected or new; entries this filing cites as open -->
 
 # CLAIM-1722: Where another party can generate demands on a person's regulation more cheaply than the person can meet them, the person can keep the ability to resist each one and still lose effective autonomy, so an opportunity to decline is not a guarantee
 

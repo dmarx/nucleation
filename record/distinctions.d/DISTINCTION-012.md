@@ -73,7 +73,6 @@ summary: >-
   service arrangements. The wording is A's (ChatGPT, at A37 and A39 of the
   exchange "Propose Executive Summaries"); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: TERM-083 TERM-174 — Proposed; the held senses of standing this distinction binds, and the held claim on reliance -->
 
 # DISTINCTION-012: Moral, relational and operational standing differ in what grounds them
 

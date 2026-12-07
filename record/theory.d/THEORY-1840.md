@@ -27,7 +27,6 @@ corroborates:
 - CLAIM-677
 - CLAIM-684
 ---
-<!-- inactive-ok-file: CLAIM-677 — filed from the exchange "Analyze technological civilization trap" or its readings of 2026-11-13, Proposed -->
 <!-- inactive-ok-file: NOTE-1936 — filed from the exchange "Analyze technological civilization trap" or its readings of 2026-11-13, Skimmed -->
 
 # THEORY-1840: Technological change is an uneven trade-off

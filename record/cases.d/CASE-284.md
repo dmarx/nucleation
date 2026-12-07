@@ -47,7 +47,6 @@ summary: >-
   remedial duties do not presuppose blame. Fictional. The construction is
   A's; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-717 CLAIM-742 — filed from the exchange "Assess Depp Heard Abuse" (2026-11-17), new and Proposed -->
 
 # CASE-284: Identical harm, different remedies
 

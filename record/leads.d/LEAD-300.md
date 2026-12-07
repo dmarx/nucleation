@@ -31,7 +31,7 @@ summary: >-
   wording is A's (ChatGPT, in the exchange of 2026-11-26); adopting it is
   the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1451 ARG-268 — Proposed; the claim this would test and its argument -->
+<!-- inactive-ok-file: ARG-268 — Proposed; the claim this would test and its argument -->
 
 # LEAD-300: Measure how much a distinction matters to the record by perturbation: change one entry, one relation or one rule in a frozen copy and diff the findings, as a dry-run impact report
 

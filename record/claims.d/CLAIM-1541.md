@@ -60,7 +60,7 @@ summary: >-
 ---
 
 <!-- inactive-ok-file: CLAIM-1526 ARG-274 — filed from the same exchange, Proposed, Open or Deferred -->
-<!-- inactive-ok-file: CLAIM-1003 CLAIM-1054 CLAIM-1430 CLAIM-655 — Proposed, Deferred or Skimmed; the held entries it names -->
+<!-- inactive-ok-file: CLAIM-1430 — Proposed, Deferred or Skimmed; the held entries it names -->
 
 # CLAIM-1541: An absence of demand can be an absence of the capacity to demand
 

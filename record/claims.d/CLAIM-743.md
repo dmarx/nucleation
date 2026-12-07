@@ -68,7 +68,6 @@ summary: >-
   valid power, and only so. The wording is A's; adopting it is the owner's
   call.
 ---
-<!-- inactive-ok-file: CLAIM-722 CLAIM-720 — filed from the same exchange, Proposed -->
 
 # CLAIM-743: Valid release needs a normative power
 
@@ -141,6 +140,5 @@ an authorized body can revise, the obligated institution cannot delete.
   obtained through the violation.
 
 ## Note of 2026-11-17: Scanlon's reply to Wenar, read
-<!-- inactive-ok-file: THEORY-1967 — new readings and theory of 2026-11-18, Proposed -->
 
 Scanlon 2013, "Reply to Leif Wenar", read ([NOTE-2075](../notes.d/NOTE-2075.md), [THEORY-1967](../theory.d/THEORY-1967.md)): corroboration for promises, which the THEORY carries. Contractualism "explains why a promisee has the power to release the promisor from her obligation" (p. 403): both parties "have reason to insist on a principle that includes the condition "unless B consents to X's not being done," rather than a principle that would make promisory obligations unalterable once they are undertaken." The promisee is singled out because the principles "must make promisory obligations sensitive to their wills" (p. 404). So an obligation owed to someone ceases legitimately by her release, an exercise of a power, as the claim says. The reply says nothing about an institution's ceasing to count a demand, the contrast the claim draws with release. Hohfeld ([NOTE-2071](../notes.d/NOTE-2071.md)) gives the general form: a change in legal relations by the one "whose volitional control is paramount". No status changes.

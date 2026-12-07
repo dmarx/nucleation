@@ -50,7 +50,6 @@ summary: >-
   (ChatGPT, at A12 of the exchange "Philosophical Discourse on Care
   Transfer"); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-713 — Proposed; cited by A -->
 
 # CASE-449: Two engineers, one automates
 

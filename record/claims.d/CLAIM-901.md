@@ -63,7 +63,6 @@ summary: >-
   wording is the assistant's (Claude, in this session); adopting it is the
   owner's call.
 ---
-<!-- inactive-ok-file: CASE-265 — new or Proposed; the run this claim is drawn from, and the constant outside controller it is compared with -->
 <!-- ref::uses-file: TERM-100 — "where maintenance is realized", inside or outside the boundary, is TERM-100's maintenance provenance -->
 
 # CLAIM-901: Second correction turns on self-diagnosis

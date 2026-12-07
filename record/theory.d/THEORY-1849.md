@@ -29,7 +29,7 @@ summary: >-
 bears_on:
 - QUESTION-071
 ---
-<!-- inactive-ok-file: ARG-109 CLAIM-682 THEORY-1853 — filed from the exchange "Analyze technological civilization trap" or its readings of 2026-11-13, Proposed -->
+<!-- inactive-ok-file: ARG-109 THEORY-1853 — filed from the exchange "Analyze technological civilization trap" or its readings of 2026-11-13, Proposed -->
 <!-- inactive-ok-file: NOTE-1931 — filed from the exchange "Analyze technological civilization trap" or its readings of 2026-11-13, Skimmed -->
 
 # THEORY-1849: Industrial society breeds democratic unfreedom

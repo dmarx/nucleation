@@ -58,7 +58,7 @@ summary: >-
   A's (ChatGPT, at A12 and A15 of the exchange "Philosophical Discourse on
   Care Transfer"); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-603 CLAIM-1567 CLAIM-445 CLAIM-677 — Proposed; neighbours and the mechanisms A15 lists -->
+<!-- inactive-ok-file: CLAIM-603 — Proposed; neighbours and the mechanisms A15 lists -->
 
 # CLAIM-1691: A relationship can become more valuable as it becomes less compulsory
 

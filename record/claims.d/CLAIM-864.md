@@ -49,7 +49,7 @@ summary: >-
   ([CLAIM-863](CLAIM-863.md)). The wording is the assistant's (Claude, in this
   session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CASE-307 CLAIM-772 CLAIM-778 CLAIM-863 — Proposed, Rejected, Deferred or new; the entries this filing made or touched -->
+<!-- inactive-ok-file: CLAIM-772 CLAIM-778 — Proposed, Rejected, Deferred or new; the entries this filing made or touched -->
 
 # CLAIM-864: Cited claims are revised more, not less
 

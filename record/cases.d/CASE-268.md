@@ -43,7 +43,6 @@ summary: >-
   illustrative parameters. The wording is the assistant's (Claude, in this
   session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CASE-265 — Proposed or new; the construction this varies and the claim it grounds -->
 
 # CASE-268: Outside maintainers for mutual maintenance
 

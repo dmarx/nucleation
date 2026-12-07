@@ -57,7 +57,7 @@ summary: >-
   within a fixed universe of distinctions. Generation is more difficult."
   The wording is A's; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1036 CLAIM-762 CLAIM-1445 — Proposed; filed, registered or cited in the filing of 2026-11-26 from the exchange "Alignment consequences brainstorm" -->
+<!-- inactive-ok-file: CLAIM-1036 CLAIM-1445 — Proposed; filed, registered or cited in the filing of 2026-11-26 from the exchange "Alignment consequences brainstorm" -->
 
 # CLAIM-1350: An unconstituted purpose is not an inaccessible one
 

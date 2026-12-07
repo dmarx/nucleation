@@ -53,7 +53,7 @@ summary: >-
   owner's call.
 ---
 <!-- inactive-ok-file: CLAIM-1141 — new; the run and the alternative reading -->
-<!-- inactive-ok-file: CASE-239 CASE-241 CLAIM-648 CLAIM-920 — Proposed or new; the study design whose defeater is read, and the claim and objection on whose terms the result is read -->
+<!-- inactive-ok-file: CASE-241 CLAIM-648 CLAIM-920 — Proposed or new; the study design whose defeater is read, and the claim and objection on whose terms the result is read -->
 
 # CLAIM-1110: Matched-score loss supports endogenous revision
 

@@ -38,7 +38,6 @@ operationalized_in:
 summary: >-
   Named in [QUESTION-460](../questions.d/QUESTION-460.md). Filed by the backlog audit of 2026-11-19.
 ---
-<!-- inactive-ok-file: CASE-256 — Proposed; cited in the backlog audit of 2026-11-19 -->
 
 # LEAD-110: Work the part-whole case through to one of its three results: which relation of part to whole grounds a norm concerning the part, and who bears the obligation
 

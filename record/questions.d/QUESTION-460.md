@@ -78,16 +78,14 @@ summary: >-
   CASE-256.
 ---
 <!-- inactive-ok-file: TERM-122 — filed from the exchange "Analyze technological civilization trap" (2026-11-13), Proposed -->
-<!-- inactive-ok-file: THEORY-1823 — Proposed, filed 2026-11-12 -->
 <!-- inactive-ok-file: LIT-2531 LIT-2535 LIT-2519 — Unavailable; registered from the same exchange -->
-<!-- inactive-ok-file: THEORY-1819 THEORY-1814 THEORY-1822 THEORY-1821 — Proposed, filed 2026-11-12; the readings this note places -->
+<!-- inactive-ok-file: THEORY-1822 THEORY-1821 — Proposed, filed 2026-11-12; the readings this note places -->
 <!-- inactive-ok-file: ARG-099 — filed 2026-11-12, Rejected -->
 <!-- inactive-ok-file: LIT-2543 LIT-2545 — Unfetched; registered from the same exchange -->
 <!-- inactive-ok-file: NOTE-1892 NOTE-1898 — Skimmed; filed 2026-11-12 -->
 <!-- inactive-ok-file: CLAIM-104 QUESTION-007 — Deferred; the set-aside authenticity line, cited for the direction it named -->
 <!-- inactive-ok-file: SYNTHESIS-023 — Proposed; the authenticity line's account, cited for what it leaves open -->
-<!-- inactive-ok-file: CLAIM-362 CLAIM-511 CLAIM-624 TERM-083 — Proposed; cited as the record's nearest entries, nothing here rests on them -->
-<!-- inactive-ok-file: CASE-256 — filed from the same exchange, Proposed -->
+<!-- inactive-ok-file: CLAIM-511 CLAIM-624 — Proposed; cited as the record's nearest entries, nothing here rests on them -->
 <!-- inactive-ok-file: LIT-1426 — Unavailable; Collins, Group Duties, cited by A12 -->
 <!-- inactive-ok-file: LIT-2246 — Deferred; Young, cited by A12 as registered and unread -->
 <!-- inactive-ok-file: LIT-2523 LIT-2538 — Deferred; filed from the same exchange, unread -->
@@ -417,7 +415,7 @@ unchanged.
 
 ## Note of 2026-11-28: the exchange "Hyper Palatable Foods Explained", U8–A12
 
-<!-- inactive-ok-file: CASE-436 CLAIM-739 CLAIM-1548 — Proposed, Deferred, Unfetched or new; cited in this note from the exchange "Hyper Palatable Foods Explained" -->
+<!-- inactive-ok-file: CASE-436 CLAIM-739 — Proposed, Deferred, Unfetched or new; cited in this note from the exchange "Hyper Palatable Foods Explained" -->
 
 A12 (ChatGPT, on the owner's U8, which asked that the organizational accounts of empathy, sympathy and compassion be related to "Nucleation's inquiry into what moral obligations a whole might have to its constituent parts") states this question's two parts accurately, "**Ground:** Does the constitution of a whole establish morally significant relationships concerning its parts? **Bearer:** Who bears any obligations established by those relationships?", and keeps the descriptive inquiry (how an organization comes to respond to its constituents) apart from the normative one: "We should not derive the second directly from the first." It proposes a third part, **regulatory realization**: "Through what organizational mechanisms can the interests or claims of constituents become consequential for the relevant duty-bearer?" That part is held, not as a part of this question but as [CLAIM-523](../claims.d/CLAIM-523.md)'s three achievements and [CLAIM-624](../claims.d/CLAIM-624.md)'s second-order duty of answerability; A12 §10 connects it to [CLAIM-624](../claims.d/CLAIM-624.md) itself. What the exchange adds to this question is [CLAIM-1548](../claims.d/CLAIM-1548.md), that what is owed to a constituent does not depend on whether the whole has come to care for it, with [CASE-436](../cases.d/CASE-436.md), which crosses [CASE-256](../cases.d/CASE-256.md)'s membership with the whole's maintained concern. A's second closing question ("Where an organization controls the communicative and governing relationships through which constituents' justified claims become recognizable and consequential, what obligations does it, or those controlling it, have to preserve and develop the constituents' ability to participate in the revision of those relationships?") is [CLAIM-624](../claims.d/CLAIM-624.md) joined to [CLAIM-403](../claims.d/CLAIM-403.md)'s fifth stage and [CLAIM-739](../claims.d/CLAIM-739.md)'s ground of "control over recourse", and is not filed separately. The wording quoted is A's; the mapping is the assistant's (Claude, in this session). No status change.
 

@@ -45,7 +45,7 @@ summary: >-
   the large-step regime. Grounds [CLAIM-799](../claims.d/CLAIM-799.md) ([ARG-171](../arguments.d/ARG-171.md)) and the rival
   reading [CLAIM-855](../claims.d/CLAIM-855.md) ([ARG-174](../arguments.d/ARG-174.md)).
 ---
-<!-- inactive-ok-file: CLAIM-799 ARG-171 CLAIM-855 ARG-174 — Proposed or new; the claims this reading bears on and the arguments for its support -->
+<!-- inactive-ok-file: ARG-171 CLAIM-855 ARG-174 — Proposed or new; the claims this reading bears on and the arguments for its support -->
 
 # THEORY-2171: Teacher spike detaches by a BBP transition
 

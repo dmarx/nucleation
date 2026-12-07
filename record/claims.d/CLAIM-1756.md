@@ -29,7 +29,7 @@ summary: >-
   request to file works for the factorization's components. The wording is
   A's; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1736 SYNTHESIS-111 SYNTHESIS-121 — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- inactive-ok-file: CLAIM-1736 SYNTHESIS-111 — Proposed, Rejected or new; entries this filing cites as open -->
 
 # CLAIM-1756: An open problem can lack a theoretical answer, a formalization, empirical validation, engagement with rivals, or only integration of an answer held elsewhere, and each calls for different follow-up
 

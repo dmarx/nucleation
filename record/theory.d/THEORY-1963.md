@@ -39,7 +39,6 @@ summary: >-
   ground of that claim. The wording is the reader's; adopting it is the
   owner's call.
 ---
-<!-- inactive-ok-file: CASE-281 CLAIM-744 — Proposed; cited with their standing, entries this reading bears on or files -->
 
 # THEORY-1963: Marshmallow waits track the reward's reliability
 

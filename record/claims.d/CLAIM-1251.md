@@ -64,7 +64,7 @@ summary: >-
   the owner's voice.
 ---
 
-<!-- inactive-ok-file: CLAIM-545 CLAIM-682 CLAIM-1296 CLAIM-1268 CLAIM-1308 CLAIM-1225 CLAIM-1334 CLAIM-1322 CLAIM-1117 CLAIM-731 THEORY-857 THEORY-1842 — Proposed; the held parts and the claims filed from A42, A44 and A46 with this -->
+<!-- inactive-ok-file: CLAIM-1296 CLAIM-1322 CLAIM-731 — Proposed; the held parts and the claims filed from A42, A44 and A46 with this -->
 
 # CLAIM-1251: Observability is also a surface for domination
 

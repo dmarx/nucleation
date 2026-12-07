@@ -39,7 +39,6 @@ summary: >-
   separation, between realized history and policy. Proposed because the
   construction is A's; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-741 — filed from the same exchange, Proposed -->
 
 # CASE-283: Two patient arrangements under refusal
 

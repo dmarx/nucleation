@@ -54,7 +54,7 @@ summary: >-
   [CLAIM-1393](../claims.d/CLAIM-1393.md) joins. [CLAIM-1441](../claims.d/CLAIM-1441.md) denies that the inside position
   involves selection at all. Adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1374 CLAIM-1446 CLAIM-1358 CLAIM-1393 CLAIM-1441 — Proposed or new; the claims it binds, the claim that uses it, and its counter -->
+<!-- inactive-ok-file: CLAIM-1446 CLAIM-1358 CLAIM-1393 CLAIM-1441 — Proposed or new; the claims it binds, the claim that uses it, and its counter -->
 
 # DISTINCTION-001: An evaluator can be gamed from inside, by a learner trained on it, or from outside
 

@@ -37,7 +37,7 @@ summary: >-
   wording is A's (ChatGPT, at A4 of the exchange "Philosophical Discourse
   on Care Transfer"); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: TERM-126 CLAIM-739 CLAIM-742 — Proposed; the record's answerability and its neighbours, cited as open -->
+<!-- inactive-ok-file: CLAIM-739 — Proposed; the record's answerability and its neighbours, cited as open -->
 
 # TERM-216: prospective answerability
 

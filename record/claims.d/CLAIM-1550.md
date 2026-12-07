@@ -61,7 +61,6 @@ summary: >-
   is the owner's call.
 ---
 
-<!-- inactive-ok-file: THEORY-145 — Proposed, Deferred, Unfetched or new; filed or cited in the filing of 2026-11-28 from the exchange "Hyper Palatable Foods Explained" -->
 
 # CLAIM-1550: Safety to challenge an arrangement is distinct from safety within it
 

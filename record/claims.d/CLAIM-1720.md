@@ -37,7 +37,6 @@ summary: >-
   reinterprets Luria as "a candidate apparatus for governing developmental
   preconditioning". The wording is A's; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1247 CLAIM-1637 — Proposed, Rejected or new; entries this filing cites as open -->
 
 # CLAIM-1720: Luria can be investigated as an apparatus for governing developmental preconditioning, a persistent counterpart to thinking tokens through which a collaboration's intelligence may develop without any model changing its weights
 

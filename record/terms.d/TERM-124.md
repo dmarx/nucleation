@@ -58,9 +58,8 @@ summary: >-
   wording is the assistant's (Claude, in this session), after [CLAIM-545](../claims.d/CLAIM-545.md) and
   A's; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: ADR-167 CLAIM-730 CLAIM-1706 CLAIM-1722 THEORY-1960 THEORY-2379 — Proposed, Rejected or new; entries this filing cites as open -->
-<!-- inactive-ok-file: TERM-123 CASE-264 — filed with this term, Proposed -->
-<!-- inactive-ok-file: CLAIM-545 CLAIM-624 CLAIM-603 CASE-256 TERM-083 — Proposed; the record's entries this term draws its wording from or sets beside, cited with their standing -->
+<!-- inactive-ok-file: ADR-167 CLAIM-730 CLAIM-1706 CLAIM-1722 THEORY-2379 — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- inactive-ok-file: CLAIM-624 CLAIM-603 — Proposed; the record's entries this term draws its wording from or sets beside, cited with their standing -->
 <!-- inactive-ok-file: LIT-1614 until 2027-02-13 — Unavailable; Pettit, the source CLAIM-545's clause follows, unread; ask again whether a lawful copy has appeared -->
 
 # TERM-124: domination
@@ -135,7 +134,7 @@ renegotiate". Its workshop A is not.
   answerability without loss.
 
 ## Note of 2026-11-17: control over when action becomes irreversible, and first-order contestability against answerability, from "Assess Depp Heard Abuse"
-<!-- inactive-ok-file: CLAIM-723 CLAIM-737 TERM-126 — filed from the exchange "Assess Depp Heard Abuse" on 2026-11-17, Proposed -->
+<!-- inactive-ok-file: CLAIM-737 — filed from the exchange "Assess Depp Heard Abuse" on 2026-11-17, Proposed -->
 
 **Timing as a term.** A39 §6 of the exchange "Assess Depp Heard Abuse" (https://chatgpt.com/share/6afcb46d-83a8-83e9-9c85-4a0c3604405b, 2026-11-16) compares two institutions with identical rules and the same recognized objections, in one of which objections can suspend action before it becomes hard to reverse and in the other are heard only afterward: "the objection becomes a retrospective commentary on a foreclosed alternative." It proposes "a possible organizational characteristic of domination: **One party exercises relatively unilateral control over the temporal conditions under which another party's agency can become effective.**" "The issue is not speed itself. It's whose interests and standing determine when action becomes irreversible." The term's "terms on which the party can act, exit, contest or renegotiate" do not name timing. Read with A39 §6, when a contest can still take effect is one of those terms, and a holder who sets it unanswerably dominates in the term's sense. The owner's U27 turned this into a wrong ([CLAIM-723](../claims.d/CLAIM-723.md)).
 
@@ -144,7 +143,6 @@ renegotiate". Its workshop A is not.
 No status changes.
 
 ## Note of 2026-11-17: second-order domination and a counterfactual test, from "Assess Depp Heard Abuse"
-<!-- inactive-ok-file: CLAIM-732 CLAIM-724 — filed from the exchange "Assess Depp Heard Abuse" on 2026-11-17, Proposed -->
 
 A81 §4 of the exchange "Assess Depp Heard Abuse" (https://chatgpt.com/share/6afcb46d-83a8-83e9-9c85-4a0c3604405b, 2026-11-17): "**Second-order domination arises when an actor possesses inadequately answerable power to impair the conditions through which another party's protected claims, decisions, or objections can become effective.**" It is this term with "terms on which the party can act, exit, contest or renegotiate" narrowed to the conditions of effective contest, and A keeps the term's "used or not": "the distribution of capabilities can matter independently of their observed exercise." A76 XVI and A90 XVI restate it as the exchange's thesis.
 

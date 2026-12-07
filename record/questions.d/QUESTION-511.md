@@ -26,8 +26,8 @@ summary: >-
 <!-- inactive-ok-file: THEORY-2193 THEORY-2191 — Proposed; the readings of Yang and of Lee et al. filed 2026-11-22 -->
 
 <!-- inactive-ok-file: TERM-143 — Proposed; filed 2026-11-22 -->
-<!-- inactive-ok-file: CLAIM-835 CLAIM-807 CLAIM-828 CLAIM-812 TERM-137 — Proposed or new, filed with this question -->
-<!-- inactive-ok-file: THEORY-2161 THEORY-2162 THEORY-2159 THEORY-2160 LIT-3011 LIT-3013 — Proposed or Deferred; the readings of 2026-11-21, and works registered from them -->
+<!-- inactive-ok-file: CLAIM-835 CLAIM-807 CLAIM-828 TERM-137 — Proposed or new, filed with this question -->
+<!-- inactive-ok-file: THEORY-2161 THEORY-2162 THEORY-2159 LIT-3011 LIT-3013 — Proposed or Deferred; the readings of 2026-11-21, and works registered from them -->
 
 # QUESTION-511: Does recent work on the informativeness of small-eigenvalue subspaces during learning bear on the signature of a transition the exchange proposed, in which a previously weak direction becomes informative, a local degeneracy changes and a new distinction becomes independently decodable?
 

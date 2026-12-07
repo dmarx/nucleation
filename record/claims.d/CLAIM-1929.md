@@ -42,7 +42,7 @@ summary: >-
   "Contemporary Advertising Ecosystem"); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: THEORY-1285 ARG-047 — Proposed or Rejected; the reading of Bencherki and the argument A cites, cited with their standing -->
+<!-- inactive-ok-file: ARG-047 — Proposed or Rejected; the reading of Bencherki and the argument A cites, cited with their standing -->
 
 # CLAIM-1929: Correct attribution and payment do not settle who governs the relationships a contribution produced
 

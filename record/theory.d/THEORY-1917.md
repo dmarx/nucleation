@@ -53,7 +53,6 @@ bears_on:
 ---
 <!-- inactive-ok-file: ARG-115 CLAIM-708 CLAIM-726 — Proposed or Unfetched; entries the second reading bears on, cited with their standing -->
 <!-- unresolved-ok-file: THEORY-tmpg9i9l — removed at the reconciliation of 2026-11-18; named for provenance -->
-<!-- inactive-ok-file: CLAIM-713 — Proposed or Deferred; filed from the exchange "Assess Depp Heard Abuse" or its readings, cited with its standing -->
 # THEORY-1917: Fiduciaries are exposed to moral blackmail
 
 ## Source

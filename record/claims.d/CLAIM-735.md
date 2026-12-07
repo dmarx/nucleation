@@ -71,7 +71,6 @@ summary: >-
   exercises of justified authority". No Hohfeld and no rights theory is
   held on the record. The wording is A's; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-741 — filed from the exchange "Assess Depp Heard Abuse" (2026-11-17), new and Proposed -->
 
 # CLAIM-735: Rights organize later justification
 
@@ -148,12 +147,10 @@ constituted, maintained, altered, or made practically ineffective**".
   not read it.
 
 ## Note of 2026-11-17: Scanlon's reply to Wenar, read
-<!-- inactive-ok-file: THEORY-1967 — new reading and theory of 2026-11-18, Proposed -->
 
 Scanlon 2013, "Reply to Leif Wenar", read ([NOTE-2075](../notes.d/NOTE-2075.md), [THEORY-1967](../theory.d/THEORY-1967.md)), which the claim relays from A as unread. The premise is Scanlon's: "Contractualism seeks to explain not only first-order claim rights but also powers, as well as the prior liberties" (p. 403), and "I don't think that we need to appeal to the idea of a right to explain why our moral situation has this form" (pp. 403–404); the abstract says contractualism "does not appeal to the notion of a right as a basic element of moral thinking". The claim's addition, that rights once justified "become part of the structure within which further justification occurs", is not in the reply: Scanlon treats the promisee's power as justified once, by Principle F, and stops there. The nearest he comes is that moral rights "place demands on what laws and other institutions must be like. They therefore cannot derive their authority from these institutions" (p. 401). Detail: the claim reports A as saying contractualism explains "claims, powers, liberties, and immunities"; immunities appear in the reply's free-expression section ("an immunity: a limit on the powers of government", p. 402), not in its account of contractualism. The reading carries what the claim cites it for, the premise, and no more; no ARG is needed for that. No status changes.
 
 ## Note of 2026-11-17: Wenar, read
-<!-- inactive-ok-file: THEORY-1988 — new readings and theory of 2026-11-18, Proposed -->
 
 Wenar 2013, "Rights and What We Owe to Each Other", read ([NOTE-2038](../notes.d/NOTE-2038.md), [THEORY-1988](../theory.d/THEORY-1988.md)): corroboration, which the THEORY carries. Wenar distinguishes "First-order rights", which "define requirements on conduct", from "second-order rights", which "assign authority to change requirements on conduct" (p. 376), and argues that contractualism "cannot plausibly be only a "first-order" theory that explains the duties and obligations that exist at one moment" (p. 398): "Rights of authority explain who can change what we owe to each other and how" (p. 399). That is the distinction the claim needs between a right's justification and the powers that then govern later changes. Wenar does not take the claim's further step, that justified rights and powers "become part of the structure within which further justification occurs"; he argues only that a theory must account for authority, and his theory of directionality is promised, not given (n. 46). Scanlon's reply ([NOTE-2075](../notes.d/NOTE-2075.md)) answers that contractualism explains powers, for promises. No status changes.
 

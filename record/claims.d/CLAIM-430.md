@@ -280,7 +280,6 @@ No status, title or warrant changes.
 
 Rechecked after [LIT-1913](../literature.d/LIT-1913.md) (Tsoukas and Chia) and [LIT-1902](../literature.d/LIT-1902.md) were filed on 2026-10-31 and [NOTE-173](../notes.d/NOTE-173.md) was re-read on 2026-11-01. They offer a mechanism and a parallel. Neither is a within-study test of either defeat condition, and none has been run.
 
-<!-- inactive-ok-file: CLAIM-1243 CLAIM-1319 — Proposed; filed or cited in the note of 2026-11-24 from the exchange 'Memes, Contracts, and Systemic Normativity', cited with their standing -->
 
 ## Note of 2026-11-24: the exchange 'Memes, Contracts, and Systemic Normativity', A32
 

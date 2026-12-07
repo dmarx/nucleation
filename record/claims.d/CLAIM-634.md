@@ -58,7 +58,7 @@ summary: >-
   frustration part (2026-11-11) and checked by script. The wording is the
   assistant's (Claude, in this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-618 CLAIM-631 — Proposed; cited for what this claim does not cover -->
+<!-- inactive-ok-file: CLAIM-618 — Proposed; cited for what this claim does not cover -->
 
 # CLAIM-634: Minimal incompatibilities are excess cycles
 

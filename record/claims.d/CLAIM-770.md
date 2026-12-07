@@ -58,9 +58,6 @@ summary: >-
   ([QUESTION-281](../questions.d/QUESTION-281.md)). The wording is the assistant's (Claude, in this
   session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: THEORY-2137 — Proposed, Unfetched or new; filed in the readings of 2026-11-21 -->
-<!-- inactive-ok-file: CLAIM-780 — Proposed; filed in this contribution of 2026-11-20 -->
-<!-- inactive-ok-file: THEORY-1558 — Proposed; the levels lost when rates converge -->
 
 # CLAIM-770: Budget tree changes only at barrier crossings
 

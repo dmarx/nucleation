@@ -156,7 +156,6 @@ No status changes.
 No status changes.
 
 ## Note of 2026-11-22: the measure computed in a model
-<!-- inactive-ok-file: CASE-308 CLAIM-865 — new; the executed study and claim of LEAD-095, filed 2026-11-22 -->
 
 Carrying out [LEAD-095](../leads.d/LEAD-095.md), the assistant computed D(s) exactly in a small assembly chain in which a scaffold forms and holds a nucleus and is withdrawn for good at chosen states ([CASE-308](../cases.d/CASE-308.md)).
 

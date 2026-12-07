@@ -43,7 +43,7 @@ summary: >-
   exchange "Universal Memory Schema Argument"); adopting it is the
   owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1611 CLAIM-1721 CLAIM-825 — Proposed; the claim generalized and the instances A cites -->
+<!-- inactive-ok-file: CLAIM-1721 — Proposed; the claim generalized and the instances A cites -->
 
 # CLAIM-1858: No allocation of representational or computational resolution is optimal independently of the activities, resources, acquired organization and trajectory of the system that uses it
 

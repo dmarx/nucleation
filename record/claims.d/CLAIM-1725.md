@@ -35,7 +35,7 @@ summary: >-
   on the expected reading of DeepSeek-R1 and carries its Proposed
   standing. The wording is A's; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-982 THEORY-2456 — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- inactive-ok-file: THEORY-2456 — Proposed, Rejected or new; entries this filing cites as open -->
 
 # CLAIM-1725: Training a model to generate thinking tokens is in part training it to construct the context through which its own later computation is governed, which does not show it models why that context helps
 

@@ -41,7 +41,7 @@ summary: >-
   assistant's (Claude, in this session); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-142 CLAIM-621 CLAIM-1218 CLAIM-1227 CLAIM-1275 CLAIM-1278 CLAIM-1285 CLAIM-1286 LIT-3237 — Proposed, Deferred or Rejected; entries filed from the exchange 'Memes, Contracts, and Systemic Normativity' and held entries it is read against, cited whatever their standing -->
+<!-- inactive-ok-file: CLAIM-142 LIT-3237 — Proposed, Deferred or Rejected; entries filed from the exchange 'Memes, Contracts, and Systemic Normativity' and held entries it is read against, cited whatever their standing -->
 
 # TERM-172: meme
 

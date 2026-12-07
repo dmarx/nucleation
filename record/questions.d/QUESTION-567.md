@@ -30,7 +30,6 @@ summary: >-
   (Claude, in this session), from A's (ChatGPT, at A62 of the exchange
   "Branch · Branch · Propose Executive Summaries").
 ---
-<!-- inactive-ok-file: CLAIM-1594 — Proposed; the ground for keeping that the question sets against withdrawal -->
 
 # QUESTION-567: When a party's authority to withdraw information from a memory conflicts with the memory's keeping the history that makes past action accountable, what should govern removal, and what must removal leave behind?
 

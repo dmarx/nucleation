@@ -70,7 +70,7 @@ summary: >-
 ---
 
 <!-- inactive-ok-file: CLAIM-1398 TERM-181 — filed from the same exchange, Proposed -->
-<!-- inactive-ok-file: CLAIM-1287 TERM-108 — Proposed; the held neighbours -->
+<!-- inactive-ok-file: CLAIM-1287 — Proposed; the held neighbours -->
 
 # CLAIM-1400: Effective reach, not the objective, sets what an optimizer can harm
 

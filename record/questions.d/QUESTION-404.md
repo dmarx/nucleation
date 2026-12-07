@@ -29,7 +29,6 @@ summary: >-
   [CLAIM-556](../claims.d/CLAIM-556.md)'s six-level table lacks the level too, and [CLAIM-535](../claims.d/CLAIM-535.md) holds what
   a policy needs where acceptable actions differ.
 ---
-<!-- inactive-ok-file: CLAIM-788 CLAIM-787 THEORY-2147 — Proposed; the dated note of 2026-11-21 -->
 
 # QUESTION-404: Is a failure of information, where a path exists and the inputs could execute it but the system cannot tell which state it is in or which response its context calls for, a fifth obstruction to a transition beside the four obstructions the record's account of failed transitions names, or a kind of control limitation, and what repairs it?
 

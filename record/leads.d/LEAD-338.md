@@ -44,7 +44,7 @@ summary: >-
   call.
 ---
 
-<!-- inactive-ok-file: CLAIM-1427 CLAIM-1448 CLAIM-1389 — Proposed; the two demonstrated results this lead would join, the join rule CLAIM-1448 counters, and the record's terms for condensing and availability -->
+<!-- inactive-ok-file: CLAIM-1448 CLAIM-1389 — Proposed; the two demonstrated results this lead would join, the join rule CLAIM-1448 counters, and the record's terms for condensing and availability -->
 
 # LEAD-338: Characterize correction-safe condensation when a conclusion has alternative sufficient grounds: retention requirements stated on sets of entries, and the least safe condensation under them
 

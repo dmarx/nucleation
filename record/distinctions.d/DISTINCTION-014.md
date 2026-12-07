@@ -80,7 +80,6 @@ summary: >-
 works:
 - organizational-origins-of-misalignment
 ---
-<!-- inactive-ok-file: CLAIM-1284 CLAIM-1326 — Proposed; the genesis side, the operative obligation A77 corrects, the held claim on reliance, the owner's supposed bridge, and the account A cites -->
 
 # DISTINCTION-014: How a norm arose, whether it binds and whether it is effective are three questions
 

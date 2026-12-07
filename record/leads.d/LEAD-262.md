@@ -39,7 +39,7 @@ summary: >-
   before anything is run; they are the assistant's. The study is A's;
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1270 CLAIM-1216 CASE-427 — Proposed or Open; the claims this advances, the constructions it starts from, and the neighbouring leads -->
+<!-- inactive-ok-file: CLAIM-1270 CASE-427 — Proposed or Open; the claims this advances, the constructions it starts from, and the neighbouring leads -->
 
 # LEAD-262: Build four systems matched on the ordinary course, mere coupling, unilateral dependence, coordinated adaptation and maintained conditional commitment, and test whether the probes for implicit contracts part them as predicted
 
@@ -97,7 +97,7 @@ condition. The wording is the assistant's (Claude, in this session).
 
 ## Note of 2026-11-24: what the record already does, from U32 and A51 of the exchange 'Memes, Contracts, and Systemic Normativity'
 
-<!-- inactive-ok-block: CASE-163 CLAIM-1338 — Proposed or new; the executed studies and claims this note checks the lead against, and the owner's thesis it answers -->
+<!-- inactive-ok-block: CASE-163 — Proposed or new; the executed studies and claims this note checks the lead against, and the owner's thesis it answers -->
 A51 §3 does not take this study up by name, but its method is held: arrangements matched on their ordinary trajectories that part under intervention ([CASE-161](../cases.d/CASE-161.md), Active), and diagnostic probes that identify which of a known catalogue of mechanisms applies and predict withheld interventions ([CASE-163](../cases.d/CASE-163.md)). What is not held is the catalogue this lead needs, the four systems, and A51 §7 keeps the question open ("What differentiates implicit contracting from regulated co-adaptation? ... their proposed contractual integration needs a discriminating criterion"). Reframe the lead as [CASE-163](../cases.d/CASE-163.md)'s design run on these four systems: the same probe battery, a predictor fitted on one system and tested on the others, and identification accuracy against no probe as the measure, which also gives "What would count against" a number. The owner's U32 holds that the series' proposed experiments are "largely already satisfied by prior work" ([CLAIM-1338](../claims.d/CLAIM-1338.md)). The note is the assistant's (Claude, in this session); whether to narrow, lower or close the lead is the owner's call. No status change.
 
 ## Note of 2026-11-25: what the record does in part, from the manuscript governance-of-becoming, Article 3

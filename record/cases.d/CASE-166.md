@@ -75,7 +75,6 @@ draws_on:
 ---
 <!-- inactive-ok-file: CLAIM-327 — Proposed; the claims and terms this design restates or bears on, cited as open, nothing here rests on their being settled -->
 <!-- inactive-ok-file: CLAIM-427 — Superseded by ARG-025; its note of 2026-10-26 is cited for the runs, which stay there -->
-<!-- inactive-ok-file: THEORY-142 — Proposed; March's model read as the comparator, nothing here rests on it -->
 
 # CASE-166: Northstar as a multilevel simulation
 

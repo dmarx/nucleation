@@ -86,7 +86,6 @@ summary: >-
   adopting it is the owner's call.
 ---
 <!-- inactive-ok-file: CASE-222 — filed from the same exchange, Proposed -->
-<!-- inactive-ok-file: TERM-098 — Proposed; the term the claim is stated in, cited as open -->
 
 # CLAIM-621: An expression can outlive agreement on its concept
 

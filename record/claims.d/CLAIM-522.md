@@ -200,7 +200,6 @@ production mechanism, removed it. [CASE-232](../cases.d/CASE-232.md) illustrates
 bears none of its weight, which rests on the controller construction.
 
 ## Note of 2026-11-15: a constant controller is found out by perturbing the state
-<!-- inactive-ok-file: CASE-265 — Proposed; the construction filed from the exchange of 2026-11-15, cited in its note -->
 
 [CASE-265](../cases.d/CASE-265.md), from A5 §5.3 of the exchange "Explain String Theory", compares two systems. In one, an intact share c produces its own repair capacity r. In the other, an outside controller holds r fixed at the first system's maintained value. The two have the same equilibrium. A offers this as a witness of the claim, "Matching maintained states does not identify where their maintenance is produced", and as to steady states it is one.
 

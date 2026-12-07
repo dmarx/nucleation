@@ -56,7 +56,7 @@ summary: >-
   strongest objection. The wording is the assistant's (Claude, in this
   session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: TERM-184 TERM-108 CLAIM-1428 CLAIM-1372 CASE-416 — Proposed, Open or new; the terms bound, the claim it rests on, the questions, and the claim and case it ties to -->
+<!-- inactive-ok-file: TERM-184 CLAIM-1428 CLAIM-1372 — Proposed, Open or new; the terms bound, the claim it rests on, the questions, and the claim and case it ties to -->
 
 # DISTINCTION-002: A shortcut fails its objective off the family; a proxy optimum satisfies it
 

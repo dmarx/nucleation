@@ -62,7 +62,6 @@ summary: >-
   The wording is A's (ChatGPT, at A62 of the exchange "Branch · Branch ·
   Propose Executive Summaries"); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1117 CLAIM-1605 — Proposed; the neighbours it is set beside -->
 
 # CLAIM-1629: Requiring claims in an institution's own categories can disable the standing of claimants who cannot afford the translation
 

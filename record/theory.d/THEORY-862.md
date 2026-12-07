@@ -38,7 +38,6 @@ summary: >-
   any school changed, or show that the changes would not have happened
   without the ranking.
 ---
-<!-- inactive-ok-file: THEORY-854 — Proposed; the companion account from the same reading, named for the part this one leaves out -->
 
 # THEORY-862: Law schools changed to move their U.S. News rank
 

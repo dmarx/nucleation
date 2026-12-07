@@ -61,7 +61,7 @@ summary: >-
   filer's (Claude, in this session).
 ---
 
-<!-- inactive-ok-file: CLAIM-142 CLAIM-1271 CLAIM-1278 CLAIM-1285 — Proposed, Deferred or Rejected; entries filed from the exchange 'Memes, Contracts, and Systemic Normativity' and held entries it is read against, cited whatever their standing -->
+<!-- inactive-ok-file: CLAIM-142 — Proposed, Deferred or Rejected; entries filed from the exchange 'Memes, Contracts, and Systemic Normativity' and held entries it is read against, cited whatever their standing -->
 
 # CLAIM-1227: Memes are characteristic values of perspectives
 
@@ -101,7 +101,6 @@ whole character.
 
 ## Note of 2026-11-24: the owner's ruling on the two readings of U4
 
-<!-- inactive-ok-file: CLAIM-1232 — Proposed; the two readings and the claim the owner's ruling adds -->
 
 The owner, 2026-11-24, on the two readings filed as alternatives: "I think
 both readings are valid. I mainly meant 'meme as value', but also

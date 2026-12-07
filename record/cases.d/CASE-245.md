@@ -51,7 +51,6 @@ summary: >-
   is the assistant's (Claude, in this session); adopting it is the owner's
   call.
 ---
-<!-- inactive-ok-file: CLAIM-654 — Proposed; filed in the same follow-up -->
 
 # CASE-245: Start state with a target and a trap edge
 

@@ -54,7 +54,6 @@ summary: >-
   coping that lets securitisation reproduce itself, not as resistance to
   it.
 ---
-<!-- inactive-ok-file: CLAIM-445 — Proposed; the claims this bears on, named, nothing here rests on them -->
 
 # THEORY-898: Locals ignored launches, feared a malfunction
 

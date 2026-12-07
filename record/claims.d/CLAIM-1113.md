@@ -48,7 +48,7 @@ summary: >-
   It sits in the second row of [CLAIM-1169](CLAIM-1169.md)'s table. The wording is the
   assistant's (Claude, in this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: THEORY-2304 CLAIM-1178 CLAIM-1169 — new, Proposed; the account and study this reading rests on, the reading it objects to, and the claim whose table it uses -->
+<!-- inactive-ok-file: CLAIM-1178 — new, Proposed; the account and study this reading rests on, the reading it objects to, and the claim whose table it uses -->
 <!-- inactive-ok-file: CLAIM-431 CLAIM-432 — Proposed; the claims it says this result does not separate -->
 
 # CLAIM-1113: Mandated boards do not show lasting concern

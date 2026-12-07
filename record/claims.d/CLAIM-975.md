@@ -51,7 +51,7 @@ summary: >-
   requirement. The wording is the assistant's (Claude, in this session);
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: THEORY-2262 CLAIM-949 CLAIM-965 TERM-151 — Proposed; the reading this rests on, the claim it objects to, the counter it widens, and the term it is stated against -->
+<!-- inactive-ok-file: THEORY-2262 CLAIM-949 CLAIM-965 — Proposed; the reading this rests on, the claim it objects to, the counter it widens, and the term it is stated against -->
 
 # CLAIM-975: Failed refinement check doesn't convict program
 

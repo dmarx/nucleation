@@ -67,7 +67,6 @@ summary: >-
   in [CLAIM-950](../claims.d/CLAIM-950.md). The wording is the assistant's (Claude, in this
   session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-721 CLAIM-950 — Proposed or new; the claim this study makes demonstrable and the finding it grounds -->
 
 # CASE-364: The competence-restriction loop
 

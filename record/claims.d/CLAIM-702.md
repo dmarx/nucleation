@@ -79,9 +79,8 @@ summary: >-
   [CLAIM-700](CLAIM-700.md)'s loop needs. The wording is A's; adopting it is the
   owner's call.
 ---
-<!-- inactive-ok-file: CASE-290 — filed from the continuation of the same exchange on 2026-11-17, Proposed or Open -->
-<!-- inactive-ok-file: CLAIM-707 CLAIM-713 CLAIM-700 — filed from the exchange "Assess Depp Heard Abuse", Proposed -->
-<!-- inactive-ok-file: CLAIM-614 THEORY-1928 — Proposed; non-legibility of harm and the Elish reading, cited with their standing -->
+<!-- inactive-ok-file: CLAIM-707 — filed from the exchange "Assess Depp Heard Abuse", Proposed -->
+<!-- inactive-ok-file: CLAIM-614 — Proposed; non-legibility of harm and the Elish reading, cited with their standing -->
 
 # CLAIM-702: Hidden compensation splits credit from blame
 

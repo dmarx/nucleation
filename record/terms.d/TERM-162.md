@@ -39,7 +39,6 @@ summary: >-
   established ecological theorem". The wording is A's (ChatGPT, in the
   exchange of 2026-11-22); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-362 — Proposed; the non-domination criterion correctability restates -->
 
 # TERM-162: harmonious integration
 

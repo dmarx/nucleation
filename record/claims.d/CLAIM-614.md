@@ -111,9 +111,7 @@ summary: >-
 <!-- inactive-ok-file: LIT-2532 — Unfetched; registered from the same exchange -->
 <!-- inactive-ok-file: THEORY-225 — Proposed; cited as on the record -->
 <!-- inactive-ok-file: CASE-257 — filed from the exchange of 2026-11-12, Proposed -->
-<!-- inactive-ok-file: CLAIM-657 — Proposed; cited in the note of 2026-11-12 -->
-<!-- inactive-ok-file: CLAIM-445 — Proposed; the held reproductive form, credited as on the record -->
-<!-- inactive-ok-file: CLAIM-620 CLAIM-624 CLAIM-619 — filed from the same exchange, Proposed; the synthesis this complements and A's answers -->
+<!-- inactive-ok-file: CLAIM-620 CLAIM-624 — filed from the same exchange, Proposed; the synthesis this complements and A's answers -->
 
 # CLAIM-614: Reproducing non-legibility is a further wrong
 
@@ -262,7 +260,7 @@ is, and so whether it is distinct from the harm, is [QUESTION-441](../questions.
 answer, [CLAIM-624](CLAIM-624.md), is Proposed.
 
 ## Note of 2026-11-22: an argument for the wrong apart from the harm, for [LEAD-097](../leads.d/LEAD-097.md)
-<!-- inactive-ok-block: CLAIM-1155 CLAIM-1184 ARG-228 CLAIM-723 THEORY-1972 — new or Proposed; filed for LEAD-097, and the held form of the wrong it argues from -->
+<!-- inactive-ok-block: CLAIM-1184 — new or Proposed; filed for LEAD-097, and the held form of the wrong it argues from -->
 
 The note of 2026-11-18 said this claim gives no argument that reproducing
 the projections wrongs those affected beyond the harm's continuation.

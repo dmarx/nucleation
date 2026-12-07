@@ -57,8 +57,7 @@ summary: >-
 
 <!-- inactive-ok-file: CLAIM-1497 — Proposed; the compounding A23 §VII.3 joins to it -->
 
-<!-- inactive-ok-file: CLAIM-1530 DISTINCTION-009 — filed from the same exchange, Proposed, Open or Deferred -->
-<!-- inactive-ok-file: CLAIM-1288 CLAIM-1393 CLAIM-1458 — Proposed, Deferred or Skimmed; the held entries it names -->
+<!-- inactive-ok-file: CLAIM-1393 CLAIM-1458 — Proposed, Deferred or Skimmed; the held entries it names -->
 
 # CLAIM-1542: Displaced quality assurance crowds out the higher-order curation the same reviewers were to do
 

@@ -55,7 +55,6 @@ bears_on:
 - QUESTION-045
 - QUESTION-303
 ---
-<!-- inactive-ok-file: THEORY-058 — Proposed; the loop account this model gives a mechanism for -->
 
 # THEORY-285: Precise harm priors can sustain themselves
 

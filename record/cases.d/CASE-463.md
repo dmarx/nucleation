@@ -39,7 +39,6 @@ summary: >-
   controls are the assistant's (Claude, in this session); adopting it is
   the owner's call.
 ---
-<!-- inactive-ok-file: CASE-439 CLAIM-1611 — Proposed; the memory construction this one maps and the owner's thesis it instances -->
 
 # CASE-463: Two strings and one spare token: the tokenizer that minimizes expected token count reverses with the workload
 

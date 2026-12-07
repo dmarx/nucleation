@@ -43,7 +43,7 @@ summary: >-
   (Claude, in this session); adopting either is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-670 THEORY-150 THEORY-152 — Proposed; the claim illustrated and the held accounts of exit -->
+<!-- inactive-ok-file: CLAIM-670 — Proposed; the claim illustrated and the held accounts of exit -->
 
 # CASE-423: Retention under switching costs
 

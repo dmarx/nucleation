@@ -54,7 +54,7 @@ summary: >-
 bears_on:
 - QUESTION-505
 ---
-<!-- inactive-ok-file: CASE-303 CLAIM-795 — Proposed or new; the case and catalogue claim filed with this one from the same exchange -->
+<!-- inactive-ok-file: CLAIM-795 — Proposed or new; the case and catalogue claim filed with this one from the same exchange -->
 <!-- inactive-ok-file: THEORY-2169 ARG-165 — Proposed; Newman's reading and the argument that it does not carry this claim -->
 <!-- inactive-ok-file: THEORY-2177 — Proposed; the reading of Reed and Hughes, 2026-11-22 -->
 

@@ -49,7 +49,7 @@ summary: >-
   term and separates it from alienated conferral ([DISTINCTION-023](../distinctions.d/DISTINCTION-023.md)).
 ---
 
-<!-- inactive-ok-file: CLAIM-615 CLAIM-1158 CLAIM-1502 CLAIM-1378 CLAIM-1516 — Proposed; the record's neighbours, cited as open -->
+<!-- inactive-ok-file: CLAIM-615 CLAIM-1502 CLAIM-1378 CLAIM-1516 — Proposed; the record's neighbours, cited as open -->
 
 # CLAIM-1931: Contemporary advertising is a kind of community appropriation
 

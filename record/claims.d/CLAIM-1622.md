@@ -57,7 +57,6 @@ summary: >-
   the exchange "Branch · Branch · Propose Executive Summaries"); adopting
   it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-732 CLAIM-1252 CLAIM-1390 — Proposed; a premise, and the neighbours this reply is told apart from -->
 
 # CLAIM-1622: Writing a requirement into an objective does not give the organization what it requires
 

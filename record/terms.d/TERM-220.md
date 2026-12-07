@@ -39,7 +39,6 @@ summary: >-
   A12 of the exchange "Philosophical Discourse on Care Transfer");
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1425 — Proposed; cited as a neighbour -->
 
 # TERM-220: relinquishing necessity
 

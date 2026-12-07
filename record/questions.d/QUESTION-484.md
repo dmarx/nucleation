@@ -120,6 +120,6 @@ realize, enters reasonable rejection as a reason, which is how the
 supplement answer would work for feasibility.
 
 ## Note of 2026-11-22: a pair that differs only in the decider's reliability ([LEAD-033](../leads.d/LEAD-033.md))
-<!-- inactive-ok-file: CASE-336 CLAIM-909 CLAIM-913 CLAIM-911 CLAIM-912 — new, filed for LEAD-033 -->
+<!-- inactive-ok-file: CLAIM-913 CLAIM-911 CLAIM-912 — new, filed for LEAD-033 -->
 
 Working [QUESTION-483](QUESTION-483.md)'s matched constructions for [LEAD-033](../leads.d/LEAD-033.md) produced a pair this question can use. C2 and C2* of [CASE-336](../cases.d/CASE-336.md) have the same parties, interests and rule; in C2 the platform's decider can err, in C2* it is known not to. On the protective explanation of the contractualist verdict, review out of the decider's control is required in C2 and not in C2*: the same people get different verdicts at two levels of what the arrangement can reliably realize, which is the "dependence shown" this question asks for ([CLAIM-909](../claims.d/CLAIM-909.md)). That holds on reading (a) of the variants ([CLAIM-913](../claims.d/CLAIM-913.md)); on readings (b) and (c) ([CLAIM-911](../claims.d/CLAIM-911.md), [CLAIM-912](../claims.d/CLAIM-912.md)) the verdict survives the change, and feasibility bears only on how much rides on the principle. Which reading holds is the owner's call. No status changes.

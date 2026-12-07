@@ -24,7 +24,7 @@ bears_on:
 - QUESTION-118
 - QUESTION-259
 ---
-<!-- inactive-ok-file: CLAIM-417 ARG-025 TERM-121 CLAIM-1527 CLAIM-1564 CLAIM-1559 — Proposed; the self thesis and its argument, and the line's offered members, reported with their standing -->
+<!-- inactive-ok-file: CLAIM-417 ARG-025 TERM-121 CLAIM-1527 CLAIM-1564 — Proposed; the self thesis and its argument, and the line's offered members, reported with their standing -->
 
 # EXEC-020: The organization of perspective
 

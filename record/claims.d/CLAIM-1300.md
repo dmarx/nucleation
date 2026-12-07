@@ -50,7 +50,6 @@ summary: >-
   call.
 ---
 
-<!-- inactive-ok-file: CLAIM-1247 CLAIM-1234 — Proposed; filed from the same exchange -->
 
 # CLAIM-1300: Nucleation is a transfer test of luria
 

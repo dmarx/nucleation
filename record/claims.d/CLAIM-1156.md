@@ -70,7 +70,6 @@ summary: >-
   exchange "Explain First Contact RL"); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-1054 — Proposed; entries filed from this exchange or neighbours cited, not leaned on as in force -->
 
 # CLAIM-1156: Same answers, different effects of answering
 
@@ -90,7 +89,6 @@ The record's dispositional address ([TERM-165](../terms.d/TERM-165.md)) is the m
 
 Proposed, in A's voice, revised on 2026-11-24 to concede [CLAIM-1095](CLAIM-1095.md), which objects to the formal step, not the thesis: compared directly, the post-state separates organizations no test could tell apart, so d_𝒬 is not observational as A64b intends; observing S′ through its later responses repairs it and keeps the separation the thesis needs.
 
-<!-- inactive-ok-file: CLAIM-1319 — Proposed; filed or cited in the note of 2026-11-24 from the exchange 'Memes, Contracts, and Systemic Normativity', cited with their standing -->
 
 ## Note of 2026-11-24: the exchange 'Memes, Contracts, and Systemic Normativity', A30 and A32
 

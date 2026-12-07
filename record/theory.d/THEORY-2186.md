@@ -43,7 +43,7 @@ summary: >-
   second condition. Grounds [CLAIM-799](../claims.d/CLAIM-799.md) as a third case of signal before
   outlier ([ARG-188](../arguments.d/ARG-188.md)).
 ---
-<!-- inactive-ok-file: CLAIM-799 ARG-188 — Proposed or new; the claim this reading grounds and the argument for it -->
+<!-- inactive-ok-file: ARG-188 — Proposed or new; the claim this reading grounds and the argument for it -->
 
 # THEORY-2186: Spike outliers can't increase with depth
 

@@ -53,7 +53,7 @@ summary: >-
   the owner's call.
 ---
 <!-- inactive-ok-file: CASE-311 CLAIM-871 CLAIM-869 — new; the study and the claims filed with this one -->
-<!-- inactive-ok-file: CLAIM-157 CASE-259 CASE-260 — Proposed; the criterion this reading takes and the constructions it is applied to -->
+<!-- inactive-ok-file: CLAIM-157 — Proposed; the criterion this reading takes and the constructions it is applied to -->
 
 # CLAIM-870: Life constructions fail the individuation half
 

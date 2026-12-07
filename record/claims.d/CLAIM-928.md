@@ -80,7 +80,6 @@ summary: >-
   it is the owner's call.
 ---
 <!-- inactive-ok-file: CLAIM-1815 — Proposed, Rejected or new; entries this filing cites as open -->
-<!-- inactive-ok-file: CASE-348 CASE-255 CLAIM-901 — new or Proposed; the run this claim is drawn from, the run it builds on, the design it runs, and that run's claim -->
 <!-- ref::uses-file: TERM-089 — the improver's suite and canary are apparatus in TERM-089's sense, which differentiates and revises, and the claim separates its revising from its keeping its own checks -->
 
 # CLAIM-928: Better improvers consult the record

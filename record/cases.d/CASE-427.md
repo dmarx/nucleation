@@ -123,7 +123,7 @@ and M before 10. Bearing: a corrected figure; no change of status. The
 wording is the assistant's (Claude, in this session).
 
 ## Note of 2026-11-24: from the revision of the manuscript governance-of-becoming, Part I
-<!-- inactive-ok-file: TERM-174 SYNTHESIS-125 — Proposed; cited with their standing -->
+<!-- inactive-ok-file: SYNTHESIS-125 — Proposed; cited with their standing -->
 
 The manuscript's first draft read this case's "Granted authority" row as
 an instance of [TERM-174](../terms.d/TERM-174.md)'s operational standing without effective

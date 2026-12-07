@@ -65,8 +65,7 @@ summary: >-
   it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-1355 — Proposed; the rates claim cited in the note of 2026-12-02 -->
-<!-- inactive-ok-file: CLAIM-1357 CLAIM-1375 TERM-181 CLAIM-1398 — Proposed; the claim it rests on, the claim and term it sits beside, and the owner's paperclip claim -->
+<!-- inactive-ok-file: CLAIM-1375 TERM-181 CLAIM-1398 — Proposed; the claim it rests on, the claim and term it sits beside, and the owner's paperclip claim -->
 
 # CLAIM-1606: Alignment names six questions, and the first three do not settle the rest
 

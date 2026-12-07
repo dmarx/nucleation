@@ -61,7 +61,7 @@ bears_on:
 ---
 <!-- inactive-ok-file: CLAIM-715 CLAIM-730 — Proposed or Unfetched; entries the second reading bears on, cited with their standing -->
 <!-- unresolved-ok-file: THEORY-tmpoi5oo — removed at the reconciliation of 2026-11-18; named for provenance -->
-<!-- inactive-ok-file: CLAIM-705 CLAIM-711 — Proposed or Deferred; filed from the exchange "Assess Depp Heard Abuse" or its readings, cited with its standing -->
+<!-- inactive-ok-file: CLAIM-711 — Proposed or Deferred; filed from the exchange "Assess Depp Heard Abuse" or its readings, cited with its standing -->
 # THEORY-1931: Oversight counts only if it can keep pace
 
 ## Source

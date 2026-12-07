@@ -74,7 +74,7 @@ summary: >-
   adopting it is the owner's call.
 ---
 <!-- inactive-ok-file: CLAIM-918 CLAIM-919 — new, filed with this case -->
-<!-- inactive-ok-file: CLAIM-885 CLAIM-875 — Proposed, filed 2026-11-22 by LEAD-049 and LEAD-065, cited for comparison; nothing here rests on them -->
+<!-- inactive-ok-file: CLAIM-885 — Proposed, filed 2026-11-22 by LEAD-049 and LEAD-065, cited for comparison; nothing here rests on them -->
 
 # CASE-341: Identical operators under four influence rules
 

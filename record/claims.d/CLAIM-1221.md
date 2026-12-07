@@ -69,7 +69,7 @@ summary: >-
   owner's call.
 ---
 
-<!-- inactive-ok-file: TERM-124 CLAIM-682 — Proposed; the term this is stated in and the held claims on control over terms, domination and produced dependence -->
+<!-- inactive-ok-file: TERM-124 — Proposed; the term this is stated in and the held claims on control over terms, domination and produced dependence -->
 
 # CLAIM-1221: Unused fallbacks change the terms offered
 
@@ -140,7 +140,6 @@ is why efficiency measured on use will tend to remove it.
   conditions of supply, of which a fallback secures only the first.
 
 ## Note of 2026-11-25: the threat point run on a fallback the supply erodes, from the manuscript governance-of-becoming, Article 9
-<!-- inactive-ok-file: CLAIM-1237 CASE-264 — Proposed or new; the computation and the bargaining case it uses -->
 
 The bargaining step above holds the outside option fixed. [CLAIM-1237](CLAIM-1237.md)
 lets it decay: B's (there, P's) fallback is a capacity in [CLAIM-605](CLAIM-605.md)'s model,

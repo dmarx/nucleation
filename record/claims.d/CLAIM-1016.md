@@ -64,8 +64,7 @@ summary: >-
   formulating and answering ([CLAIM-1115](CLAIM-1115.md)). The wording is the assistant's (Claude, in this session); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-1140 CASE-388 CLAIM-1119 CASE-386 — Proposed; the premises, the composition this joins and A58's joint relation -->
-<!-- inactive-ok-file: CLAIM-1565 — Proposed; filed from the exchange "Hyper Palatable Foods Explained" on 2026-11-28 -->
+<!-- inactive-ok-file: CASE-388 — Proposed; the premises, the composition this joins and A58's joint relation -->
 
 # CLAIM-1016: Standing grants change the unit of authorization
 

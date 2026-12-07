@@ -56,8 +56,7 @@ summary: >-
   flow. The wording is A's (ChatGPT, in the exchange "Hyper Palatable Foods
   Explained"); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1558 — not in force; named in the line-hygiene history note as relation targets -->
-<!-- inactive-ok-file: CLAIM-1557 CLAIM-1471 CLAIM-1244 CLAIM-713 TERM-206 — Proposed; the held neighbours, and entries filed from the same exchange -->
+<!-- inactive-ok-file: CLAIM-1471 TERM-206 — Proposed; the held neighbours, and entries filed from the same exchange -->
 
 # CLAIM-1554: A whole can be fluent by exporting disfluency to its parts
 

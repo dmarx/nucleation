@@ -55,7 +55,7 @@ summary: >-
 bears_on:
 - QUESTION-363
 ---
-<!-- inactive-ok-file: THEORY-209 THEORY-673 — Proposed; the account this one is split from, and the earlier split it follows -->
+<!-- inactive-ok-file: THEORY-673 — Proposed; the account this one is split from, and the earlier split it follows -->
 
 # THEORY-779: Momentum SGD's stationary spread follows Hessian
 

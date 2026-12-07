@@ -55,7 +55,7 @@ summary: >-
   power from the cost of contesting it, which A56 cites. The wording is A's (ChatGPT's, at A56 of the exchange "Explain First Contact RL"); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-731 THEORY-857 — Proposed; the premise, the neighbour A56 cites and a reading the assistant points to -->
+<!-- inactive-ok-file: CLAIM-731 — Proposed; the premise, the neighbour A56 cites and a reading the assistant points to -->
 
 # CLAIM-1117: Legibility cost steers which questions are pursued
 

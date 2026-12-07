@@ -103,7 +103,6 @@ summary: >-
   state space, are the invariant. Interpretive. The wording is A's;
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CASE-194 CASE-198 — Proposed; A's proposals of 2026-11-04 and 2026-11-05, the readings' accounts and partial readings, and the entries filed beside them, cited as filed, nothing here resting on their being settled -->
 
 # CLAIM-576: A system is its process repertoire
 
@@ -190,7 +189,7 @@ A, at A32 §8 of the exchange "Individuation, Possibility, and Disposition" (202
 
 ## Note of 2026-11-15: inference budgets, and RL post-training as the hard case
 
-<!-- inactive-ok-file: CLAIM-697 THEORY-1880 THEORY-1899 THEORY-1896 THEORY-1908 CLAIM-695 — Proposed; the readings and claims filed 2026-11-15 from the continuation of "Explain String Theory", cited as cases and as open, nothing here rests on them -->
+<!-- inactive-ok-file: THEORY-1908 — Proposed; the readings and claims filed 2026-11-15 from the continuation of "Explain String Theory", cited as cases and as open, nothing here rests on them -->
 
 Readings filed on 2026-11-15 give the claim machine-learning cases on each side of its distinction between a budget making an existing process affordable and a change making a new process possible.
 

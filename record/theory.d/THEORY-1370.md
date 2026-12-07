@@ -40,7 +40,6 @@ summary: >-
   that in the cycling case it has no limit.
 ---
 <!-- inactive-ok-file: THEORY-2193 — Proposed; the reading of Yang filed 2026-11-22 -->
-<!-- inactive-ok-file: THEORY-2137 — Proposed, Unfetched or new; filed in the readings of 2026-11-21 -->
 <!-- inactive-ok-file: NOTE-1562 — Skimmed and new; the front-matter reading of the book this survey stands in for, cited as open -->
 
 # THEORY-1370: Large deviations fix only exit time's exponent

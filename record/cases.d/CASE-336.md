@@ -58,7 +58,7 @@ summary: >-
   The constructions are the assistant's (Claude, in this session);
   adopting them is the owner's call.
 ---
-<!-- inactive-ok-file: THEORY-1971 CLAIM-747 — Proposed; the SEP entry's statement of the test, used as the test applied, and the claim the third construction instantiates -->
+<!-- inactive-ok-file: CLAIM-747 — Proposed; the SEP entry's statement of the test, used as the test applied, and the claim the third construction instantiates -->
 
 # CASE-336: Courier platform matched constructions
 

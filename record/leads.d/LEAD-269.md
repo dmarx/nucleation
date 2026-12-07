@@ -39,7 +39,7 @@ summary: >-
   the test needs human data. The wording is the assistant's (Claude, in
   this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1303 CLAIM-1341 CLAIM-1233 LIT-3263 — Deferred, Proposed; cited in prose with their standing, whatever it is -->
+<!-- inactive-ok-file: LIT-3263 — Deferred, Proposed; cited in prose with their standing, whatever it is -->
 
 # LEAD-269: Tell a governance heuristic from an action heuristic: after clear feedback in one of several tasks that share a cue, test whether the shift toward deliberation generalizes across the tasks that share it, including those where intuition is still right, measured by response time and markers of deliberation apart from the choice
 

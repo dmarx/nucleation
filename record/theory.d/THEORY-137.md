@@ -65,9 +65,7 @@ corroborates:
 bounds:
 - CLAIM-271
 ---
-<!-- inactive-ok-file: CLAIM-271 — Proposed; the claim this reading bounds, cited in the history note, nothing here rests on it -->
 <!-- inactive-ok-file: LIT-483 — Unavailable, unread; Groups as Agents, named as unread -->
-<!-- inactive-ok-file: THEORY-139 — Proposed; the group-judgment and corporate-responsibility accounts, named for contrasts -->
 
 # THEORY-137: Mind attributions shape the institutions
 

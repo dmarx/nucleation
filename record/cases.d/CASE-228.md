@@ -61,7 +61,6 @@ summary: >-
 ---
 <!-- inactive-ok-file: ADR-076 — filed from the same exchange, Proposed -->
 <!-- inactive-ok-file: CLAIM-624 — filed from the same exchange, Proposed; the thesis this case illustrates -->
-<!-- inactive-ok-file: CLAIM-445 — Proposed; the held reproductive form -->
 
 # CASE-228: Reporting breaches of an hours cap
 

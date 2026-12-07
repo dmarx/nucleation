@@ -38,7 +38,6 @@ summary: >-
   showing one thing; they show different things.
 ---
 <!-- inactive-ok-file: ARG-035 — Proposed; the argument this claim moved to -->
-<!-- inactive-ok-file: CLAIM-090 — Proposed; the claim this objection was to, open -->
 <!-- inactive-ok-file: CLAIM-234 — Superseded; moved to an argument the same day, cited as the claim that rested on this one -->
 
 # CLAIM-066: Kirby and Griffiths results are narrower

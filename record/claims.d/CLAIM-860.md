@@ -48,7 +48,7 @@ summary: >-
   the assistant's (Claude, in this session); adopting it is the owner's
   call.
 ---
-<!-- inactive-ok-file: THEORY-2190 CLAIM-839 CLAIM-816 ARG-193 — Proposed or new; the reading this fills a gap in, the claims it bears on and the argument that says how -->
+<!-- inactive-ok-file: CLAIM-839 CLAIM-816 ARG-193 — Proposed or new; the reading this fills a gap in, the claims it bears on and the argument that says how -->
 
 # CLAIM-860: Lorentz cones force norm growth
 

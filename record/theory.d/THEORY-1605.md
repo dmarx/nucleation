@@ -76,7 +76,6 @@ caring.
 
 ## Note of 2026-11-22: Millikan's pushmi-pullyu, read at its source
 
-<!-- inactive-ok-block: THEORY-2234 — Proposed; Millikan's own statement, filed for LEAD-018 -->
 The term this account borrows is now read in Millikan's own words
 ([THEORY-2234](THEORY-2234.md), [NOTE-2324](../notes.d/NOTE-2324.md), p. 4): "the most primitive and
 fundamental kind of representation ... faces both ways at once, saying at

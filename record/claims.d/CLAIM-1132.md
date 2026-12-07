@@ -60,7 +60,7 @@ summary: >-
   The wording is A's (ChatGPT's, at A56 of the exchange "Explain First Contact RL"); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-996 CLAIM-1117 CLAIM-1140 CLAIM-1119 CASE-388 — Proposed; the premises and the proposed study -->
+<!-- inactive-ok-file: CASE-388 — Proposed; the premises and the proposed study -->
 
 # CLAIM-1132: Possibility is shaped by affordable legibility
 

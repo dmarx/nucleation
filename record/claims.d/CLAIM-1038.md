@@ -79,7 +79,7 @@ summary: >-
   "Explain First Contact RL"); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-1034 CLAIM-754 TERM-158 ARG-222 ARG-226 THEORY-148 CLAIM-1002 CLAIM-1177 — Proposed, Open or new; the owner's thesis, the term, the check, the arguments and the reading that bounds it -->
+<!-- inactive-ok-file: ARG-222 ARG-226 THEORY-148 — Proposed, Open or new; the owner's thesis, the term, the check, the arguments and the reading that bounds it -->
 
 # CLAIM-1038: Diversity tracks richness via independent routes
 

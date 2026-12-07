@@ -45,7 +45,7 @@ summary: >-
   is the assistant's (Claude, in this session); adopting it is the owner's
   call.
 ---
-<!-- inactive-ok-file: CLAIM-1371 CLAIM-1777 — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- inactive-ok-file: CLAIM-1777 — Proposed, Rejected or new; entries this filing cites as open -->
 
 # DISTINCTION-017: Changing the mechanisms through which influences transform an organization is distinct from holding authority over who may change them
 

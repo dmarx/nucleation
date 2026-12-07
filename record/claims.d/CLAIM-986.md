@@ -75,7 +75,7 @@ summary: >-
 works:
 - governance-of-possibility
 ---
-<!-- inactive-ok-file: CLAIM-615 CLAIM-611 CLAIM-617 CASE-223 — Proposed; the claim whose slot this fills, its premise kept here, the claim on community verdicts and the owner's study -->
+<!-- inactive-ok-file: CLAIM-615 CLAIM-611 — Proposed; the claim whose slot this fills, its premise kept here, the claim on community verdicts and the owner's study -->
 <!-- inactive-ok-file: CLAIM-983 ARG-216 — new; the alternative reading and the argument both share -->
 
 # CLAIM-986: Outside maintainer counts only if irreplaceable
