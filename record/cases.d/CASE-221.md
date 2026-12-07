@@ -1,6 +1,6 @@
 ---
 number: 221
-status: Proposed
+status: Active
 formerly:
 - CASE-tmp3l0hh
 title: 'Majority cycle and the chair''s agenda'
@@ -10,7 +10,15 @@ statement: >-
   against z gets an acyclic record with x on top and one dissenter in each
   admitted contest, though a majority prefers z to x, and admitting z
   against x restores the cycle
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 standing: stipulated
 kind: construction
 tags:

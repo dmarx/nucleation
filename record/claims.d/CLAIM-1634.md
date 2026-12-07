@@ -1,6 +1,6 @@
 ---
 number: 1634
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmpg32vy
 title: "Displaced corrective burdens lower reporting, so the count of reports improves while the arrangement's correction fails"
@@ -15,7 +15,15 @@ statement: >-
   further; so apparent improvement in alignment can accompany a
   deterioration in the conditions of alignment, with no one suppressing
   anything
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 role: thesis
 warrant: interpretive
 defeated_if: >-

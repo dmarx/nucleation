@@ -1,6 +1,6 @@
 ---
 number: 355
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmpk7n2q
 title: 'The single owner of a response is constructed'
@@ -12,7 +12,7 @@ statement: >-
   in the attribution and belongs to whichever system adopts the
   representation, and this deflates the self without settling whether
   experience is real
-version: 10
+version: 11
 history:
 - version: 2
   date: '2026-10-22'
@@ -91,6 +91,21 @@ history:
     built and run (CASE-376, finding CLAIM-971). The note of
     2026-11-06 is answered: a matched-capacity centralized self-model
     misdescribes who controls what. The claim is unchanged.
+- version: 11
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it. The
+    review's note: The prior reason is out of date. CASE-114's test has
+    been run (LEAD-134 → CASE-376, finding CLAIM-971; note of 2026-11-22),
+    and it meets LEAD-134's own "What would count", so Drayson's objection
+    (THEORY-646) is answered for the model. Veit (THEORY-101,
+    QUESTION-059) is already covered by the statement's "where there is
+    one". Its premise CLAIM-039 is Active; its grounds THEORY-064,
+    THEORY-691 and THEORY-125 are Proposed. What remains (the modeller
+    writes both self-models) needs a LEAD.
 role: thesis
 warrant: interpretive
 defeated_if: >-

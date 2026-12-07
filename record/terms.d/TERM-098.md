@@ -1,6 +1,6 @@
 ---
 number: 98
-status: Proposed
+status: Active
 formerly:
 - TERM-tmp6c38c
 complements:
@@ -14,7 +14,7 @@ statement: >-
   feature or representation that carries it, from the organization that
   realizes it, and from what it is about, and distinct from conceptual
   corrigibility, the further capacity to find and revise its inadequacies
-version: 3
+version: 4
 history:
 - version: 1
   date: '2026-10-31'
@@ -40,6 +40,13 @@ history:
     Now draws on THEORY-965: "A feature, in the sense of THEORY-965, is a
     unit a model computes with", which a concept is not. First application
     of draws_on (ADR-095). No other change.
+- version: 4
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". It is a premise of entries a manuscript's argument works in, and
+    the review found nothing on the record against holding it.
 tags:
 - cognition
 - representation-learning

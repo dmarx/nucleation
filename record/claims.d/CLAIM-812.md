@@ -1,6 +1,6 @@
 ---
 number: 812
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmpcg4uu
 title: 'Sloppiness and strata meet twice, part once'
@@ -12,7 +12,7 @@ statement: >-
   coefficient moves with sample size, rising about ½ for each direction
   resolved in a regular sloppy model toward d/2, and held below d/2 at every
   size in a singular one
-version: 3
+version: 4
 history:
 - version: 2
   date: '2026-11-21'
@@ -33,6 +33,13 @@ history:
     sentence calling the work unread updated, and a dated note added
     applying the claim's formula to the paper's estimator settings. Title
     and thesis unchanged.
+- version: 4
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 role: thesis
 warrant: demonstrated
 defeated_if: >-

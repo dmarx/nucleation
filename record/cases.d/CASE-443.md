@@ -1,6 +1,6 @@
 ---
 number: 443
-status: Proposed
+status: Active
 formerly:
 - CASE-tmp1hda7
 title: 'Two manufacturers, one keeps repair open'
@@ -12,7 +12,15 @@ statement: >-
   withdraws, reprices or refuses service, so realized and expected harm are
   matched; what remains different is only whether owners' continued use
   depends on the manufacturer's discretion
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 standing: stipulated
 kind: construction
 tags:

@@ -1,12 +1,12 @@
 ---
 number: 132
-status: Proposed
+status: Active
 formerly:
 - TERM-tmp7i7ed
 title: 'local degrees of freedom'
 statement: >-
   local degrees of freedom (of an entry)
-version: 3
+version: 4
 history:
 - version: 2
   date: '2026-11-21'
@@ -20,6 +20,13 @@ history:
   note: >-
     A dated note: TERM-134 and CLAIM-783 sort this term's parts by
     the predicates on a feature. No change to the definition.
+- version: 4
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". It is a premise of entries a manuscript's argument works in, and
+    the review found nothing on the record against holding it.
 tags:
 - design-rationale
 - complex-systems

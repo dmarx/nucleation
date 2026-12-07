@@ -1,6 +1,6 @@
 ---
 number: 316
-status: Proposed
+status: Active
 formerly:
 - CASE-tmp8riid
 title: 'Oversight against acting speed, queueing run'
@@ -13,7 +13,7 @@ statement: >-
   up to the share detected in time, each keeping most of the speed's
   benefit, while pauses brought it back only by giving up the speed, and not
   at all when volume rose
-version: 1
+version: 2
 history:
 - version: 1
   date: '2026-11-22'
@@ -21,6 +21,13 @@ history:
     Filed 2026-11-22 by the assistant, carrying out LEAD-068's simulation
     arm of CASE-285. The model, tests, results and a README are under
     scratch/studies/lead-068/.
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 standing: documented
 kind: executed-study
 tags:

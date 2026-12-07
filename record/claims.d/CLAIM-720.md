@@ -2,7 +2,7 @@
 number: 720
 formerly:
 - CLAIM-tmp6vck6
-status: Proposed
+status: Active
 title: 'Inalienability limits powers, not exercise'
 statement: >-
   Inalienability is a limit on normative powers, not on exercise: a person
@@ -11,7 +11,7 @@ statement: >-
   imposing an arrangement thereby confers authority to determine whether
   that person keeps the standing from which claims against the arrangement
   arise, because the holder lacks the power to confer it
-version: 5
+version: 6
 history:
 - version: 2
   date: '2026-11-17'
@@ -46,6 +46,13 @@ history:
     arrangement's continuation, and never states its proposition that
     inalienability limits normative powers. The work's curation entry
     already counts it as holding §4 only in part. No other change.
+- version: 6
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 role: thesis
 warrant: interpretive
 defeated_if: >-

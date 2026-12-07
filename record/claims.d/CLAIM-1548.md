@@ -1,6 +1,6 @@
 ---
 number: 1548
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmpddker
 title: 'Constitutive, affective and normative integration of a part into a whole come apart'
@@ -13,7 +13,15 @@ statement: >-
   may do; in particular what is owed to a part does not depend on whether
   the whole has come to care for it, so a whole cannot shed an obligation by
   failing to develop concern for those it is owed to
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 role: thesis
 warrant: interpretive
 defeated_if: >-

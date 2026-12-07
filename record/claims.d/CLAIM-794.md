@@ -1,6 +1,6 @@
 ---
 number: 794
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmpzrl0a
 title: 'Refining a category exposes misfits'
@@ -10,7 +10,15 @@ statement: >-
   rather than fewer: a move the coarse category would have absorbed without
   residue now visibly fits none of the finer ones, so a refinement exposes
   misfits as well as absorbing them
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 role: thesis
 warrant: empirical
 defeated_if: >-

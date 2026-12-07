@@ -1,6 +1,6 @@
 ---
 number: 1918
-status: Proposed
+status: Active
 formerly:
 - THEORY-tmp7zlwf
 title: 'Platforms cheapen exit, lack effective voice'
@@ -10,7 +10,15 @@ statement: >-
   binds through transparent processes, and that online platforms make exit
   and affective voice cheap while effective voice is nearly absent under
   consolidated control
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 tags:
 - society-and-governance
 - philosophy-of-technology

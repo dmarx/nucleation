@@ -1,13 +1,13 @@
 ---
 number: 136
-status: Proposed
+status: Active
 formerly:
 - TERM-tmplplcf
 title: 'dimension (of a representation)'
 statement: >-
   ambient, intrinsic, effective and spectral dimension (of a learned
   representation)
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-11-22'
@@ -17,6 +17,13 @@ history:
     reading found, and a caution on how m is measured is added to the
     intrinsic sense; the term now draws on the reading. The four senses
     are unchanged.
+- version: 3
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". It is a premise of entries a manuscript's argument works in, and
+    the review found nothing on the record against holding it.
 tags:
 - representation-learning
 - mathematics

@@ -1,6 +1,6 @@
 ---
 number: 1256
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmpb1wyc
 title: 'Over-reliable providers lower resilience'
@@ -10,7 +10,15 @@ statement: >-
   it stop maintaining the fallbacks the guarantee would require, so its rare
   failures propagate, and holding realized reliability near the declared
   level keeps their expectations at the guarantee
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 role: thesis
 warrant: interpretive
 defeated_if: >-

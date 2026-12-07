@@ -2,7 +2,7 @@
 number: 290
 formerly:
 - CASE-tmpohiyo
-status: Proposed
+status: Active
 title: 'Decomposing a fall in complaints'
 statement: >-
   A proposed study of a fall in complaints: with working conditions held
@@ -11,7 +11,7 @@ statement: >-
   protected channel and can change what the institution does, and compare an
   organization with timely, protected escalation against one where complaint
   is costly or ineffective, to tell satisfaction from tolerance
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-11-18'
@@ -19,6 +19,13 @@ history:
     Carries distributed-agency after its own line(s) under ADR-085,
     which it takes part in: bears_on QUESTION-474 (distributed-
     agency). Found at the line audit of 2026-11-18. No other change.
+- version: 3
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 standing: stipulated
 kind: proposed-study
 tags:

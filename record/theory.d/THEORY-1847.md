@@ -1,6 +1,6 @@
 ---
 number: 1847
-status: Proposed
+status: Active
 formerly:
 - THEORY-tmpm76rc
 title: 'Automated warfare risks moral deskilling'
@@ -12,7 +12,15 @@ statement: >-
   expertise to supervise a decision requires having practised it, and that
   whether a technology deskills is an empirical question of its context of
   use
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 source:
 - LIT-2575
 corroborates:

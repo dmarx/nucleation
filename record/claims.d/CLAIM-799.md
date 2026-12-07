@@ -1,6 +1,6 @@
 ---
 number: 799
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmp5y856
 title: 'Separation, decodability, detectability differ'
@@ -11,7 +11,7 @@ statement: >-
   a covariance spike yields a PCA outlier only above the BBP threshold
   √(D/N), which marks when that estimator can see the signal, not when the
   network acquired it
-version: 3
+version: 4
 history:
 - version: 2
   date: '2026-11-22'
@@ -35,6 +35,13 @@ history:
     on the spectral side only. The sentence calling the work unread is
     updated, and LIT-2984 is replaced in the grounds by its reading
     (ARG-188). The thesis and status are unchanged.
+- version: 4
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 role: thesis
 warrant: demonstrated
 defeated_if: >-

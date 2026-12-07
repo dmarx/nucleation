@@ -1,6 +1,6 @@
 ---
 number: 108
-status: Proposed
+status: Active
 formerly:
 - TERM-tmp4gc9h
 title: 'proxy objective'
@@ -8,7 +8,7 @@ statement: >-
   proxy objective, in an allocation model: an operational measure optimized
   in place of the outcome it stands for, whose optimum can differ from the
   outcome's with no reaction of the measured to the measure
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-11-12'
@@ -16,6 +16,13 @@ history:
     Now draws on THEORY-1384, coverage as "a proxy for the real objective"
     of survival: "Misalignment can be large". First application of
     draws_on (ADR-095). No other change.
+- version: 3
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". It is a premise of entries a manuscript's argument works in, and
+    the review found nothing on the record against holding it.
 tags:
 - operations-research
 - society-and-governance

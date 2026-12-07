@@ -1,6 +1,6 @@
 ---
 number: 1079
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmpdhfpb
 title: 'Strong stabilization bounds tangential adaptation'
@@ -11,7 +11,15 @@ statement: >-
   tangential excursion, so strong stabilization leaves tangential adaptation
   possible only where the demanded move is actuated and affordable and the
   restoring rate grows with the excursion it must carry
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 role: thesis
 warrant: demonstrated
 defeated_if: An error in the derivation; or a system of this form, with the symmetric

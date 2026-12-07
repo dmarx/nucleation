@@ -1,6 +1,6 @@
 ---
 number: 619
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmplgp4k
 title: 'Suppressed challenge reads as success'
@@ -13,7 +13,7 @@ statement: >-
   control, and the test alone does not say whether the response finks the
   disposition to be corrected, masks it, or changes only the challengers'
   access and incentives
-version: 8
+version: 9
 history:
 - version: 2
   date: '2026-11-07'
@@ -70,6 +70,13 @@ history:
   date: '2026-11-28'
   note: >-
     Dated note of 2026-11-28 from the exchange "Hyper Palatable Foods Explained" (ChatGPT, 2026-11-28), U10–A16. No other change.
+- version: 9
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 role: thesis
 warrant: interpretive
 defeated_if: >-

@@ -1,6 +1,6 @@
 ---
 number: 705
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmpfmmkt
 title: 'Overload caps timely challenges at μ/λ'
@@ -11,7 +11,7 @@ statement: >-
   arrive at rate λ and are resolved at rate μ < λ, at most a share μ/λ can
   ever be resolved in time, whatever the order of review, and under
   first-come review none filed after a finite time is
-version: 9
+version: 10
 history:
 - version: 2
   date: '2026-11-16'
@@ -63,6 +63,13 @@ history:
     Flagged at the owner's direction of 2026-12-05 (ADR-171):
     novelty-unchecked: proposed for publication, and no one has
     checked whether others have written it. No other change.
+- version: 10
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 role: thesis
 warrant: demonstrated
 defeated_if: >-

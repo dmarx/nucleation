@@ -1,6 +1,6 @@
 ---
 number: 1429
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmpoh8gm
 title: 'Luria keeps apart what misaligned institutions couple'
@@ -13,7 +13,15 @@ statement: >-
   so it is a partial design response to the coupling of legibility with
   authority and of discovery with penalty, at the level of a record's
   representations and not of what any agent may do
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 role: thesis
 warrant: interpretive
 defeated_if: >-

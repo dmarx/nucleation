@@ -1,6 +1,6 @@
 ---
 number: 1249
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmp9k2la
 title: 'Manufactured doubt raises the action threshold'
@@ -9,7 +9,7 @@ statement: >-
   than on belief: an organization of interpretation in which residual
   uncertainty outweighs accumulated evidence defers action while the
   evidence is still recognized, and can outlast the campaign that seeded it
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-11-26'
@@ -19,6 +19,13 @@ history:
     U6–A11: the tobacco industry, this claim's canonical example, is
     now a case (CASE-428); A11 §11 restates the claim
     correctly. The claim is unchanged.
+- version: 3
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 role: thesis
 warrant: interpretive
 defeated_if: >-

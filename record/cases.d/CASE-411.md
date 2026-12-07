@@ -1,6 +1,6 @@
 ---
 number: 411
-status: Proposed
+status: Active
 formerly:
 - CASE-tmpntt8e
 title: 'Eleven open-source successions'
@@ -11,7 +11,7 @@ statement: >-
   made in the same act as the speaker's own move, recognition followed the
   maintainers where they moved wholesale and never the name except by
   reunion, and only one original line stopped producing
-version: 1
+version: 2
 history:
 - version: 1
   date: '2026-11-23'
@@ -20,6 +20,13 @@ history:
     coding rules, the data (51 dated events, each with its source address),
     the timing script, its tests and the results are committed under
     scratch/studies/lead-185/.
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 standing: documented
 kind: executed-study
 tags:

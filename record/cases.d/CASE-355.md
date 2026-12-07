@@ -1,6 +1,6 @@
 ---
 number: 355
-status: Proposed
+status: Active
 formerly:
 - CASE-tmp9e5vf
 title: 'Registered evaluation in synthetic organizations'
@@ -13,7 +13,7 @@ statement: >-
   registered from unregistered without reading the registration setting and
   is not fooled by a decoy that fools the passive reading, while the
   endorsement relation is told apart only weakly
-version: 1
+version: 2
 history:
 - version: 1
   date: '2026-11-22'
@@ -21,6 +21,13 @@ history:
     Filed 2026-11-22 by the assistant, carrying out LEAD-017 at the
     coordinator's brief. Model, tests, scripts, results and a README are
     under scratch/studies/lead-017/.
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 standing: documented
 kind: executed-study
 tags:

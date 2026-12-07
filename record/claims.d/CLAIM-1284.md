@@ -1,6 +1,6 @@
 ---
 number: 1284
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmpjg5gx
 title: 'Reliance can stabilize a norm'
@@ -11,7 +11,7 @@ statement: >-
   established past a threshold can persist where a weakly established one
   would not, and can outlast a weakening of the reasons that first supported
   it
-version: 3
+version: 4
 history:
 - version: 2
   date: '2026-11-24'
@@ -26,6 +26,13 @@ history:
     Joins the work governance-of-becoming under ADR-104's rule, as
     stated or used in A49 Article 7 abstract; Article 13 §3 (ADR-
     tmpenzcn). No change of title or status.
+- version: 4
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 role: thesis
 warrant: interpretive
 defeated_if: >-

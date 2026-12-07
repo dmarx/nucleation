@@ -1,6 +1,6 @@
 ---
 number: 1117
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmpjg4h2
 title: 'Legibility cost steers which questions are pursued'
@@ -10,7 +10,15 @@ statement: >-
   distributes interpretive labour, so an institution can steer which
   questions are pursued by deciding who must pay to make them legible, with
   no rule against any idea
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 role: thesis
 warrant: interpretive
 defeated_if: >-

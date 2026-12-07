@@ -1,6 +1,6 @@
 ---
 number: 18
-status: Proposed
+status: Current
 formerly:
 - SYNTHESIS-tmpa0kd0
 title: 'Corporations can bear affect without experience'
@@ -20,7 +20,7 @@ statement: >-
   functional reading is held back by the identity of valence with a felt
   state, whether such affect needs a group subject or is fixed by the
   attributor's concept is open, and the line's first framing is retired
-version: 3
+version: 4
 history:
 - version: 2
   date: '2026-11-10'
@@ -44,6 +44,13 @@ history:
     do. The per-component list and the candidate links tested are dropped
     from the body; they are in version 2 and the curation entry of
     2026-11-10. The title is unchanged.
+- version: 4
+  date: '2026-12-07'
+  note: >-
+    Current in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 defeated_if: >-
   A component misstated or misattributed here; an in-force component of
   the corporate-affect part of the organizational-affect line, its

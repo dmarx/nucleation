@@ -1,6 +1,6 @@
 ---
 number: 1455
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmpyk9r5
 title: 'Capability-preserving condensation can widen the frontier'
@@ -12,7 +12,7 @@ statement: >-
   reaching the full justification would have spent, and the freed budget
   can make inquiries realizable that were not, so selective forgetting can
   take part in forming new capabilities and not only in saving search
-version: 2
+version: 3
 history:
 - version: 1
   date: '2026-11-26'
@@ -30,6 +30,13 @@ history:
     part in that line's argument. Applied in the ADR-085 sweep of
     2026-12-02, which brought the record into line with the rule. No
     other change.
+- version: 3
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 role: thesis
 warrant: empirical
 defeated_if: >-

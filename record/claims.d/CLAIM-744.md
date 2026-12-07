@@ -2,7 +2,7 @@
 number: 744
 formerly:
 - CLAIM-tmpt091d
-status: Proposed
+status: Active
 title: 'Delivery discretion controls others'' patience'
 statement: >-
   Where one party gives up something now for a benefit another controls
@@ -11,7 +11,7 @@ statement: >-
   over whether the other's restraint is rational, and a controller not
   answerable for delivery can make that party's patience a means of its
   control
-version: 3
+version: 4
 history:
 - version: 2
   date: '2026-11-17'
@@ -25,6 +25,13 @@ history:
     Joins the work capability-restraint-relational-freedom
     (ADR-104), the owner's manuscript from the exchange "Assess
     Depp Heard Abuse": A51 states its proposition. No other change.
+- version: 4
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 role: thesis
 warrant: interpretive
 defeated_if: >-

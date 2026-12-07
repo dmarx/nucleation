@@ -1,6 +1,6 @@
 ---
 number: 1066
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmpbzwmr
 title: 'Slow modes carry identity, must stay controllable'
@@ -12,7 +12,7 @@ statement: >-
   is indexed to the timescales of the demands it must answer, and governance
   maintains a fit between the spectrum of its modes and the temporal
   structure of those demands
-version: 3
+version: 4
 history:
 - version: 2
   date: '2026-11-23'
@@ -28,6 +28,13 @@ history:
     governing-possibility as well, as proposed in the black-sheep
     section of the realizability executive summary, rechecked and
     checked against ADR-085. No other change.
+- version: 4
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 role: thesis
 warrant: interpretive
 defeated_if: An organization whose identity is carried by fast modes, or by

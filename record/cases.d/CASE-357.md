@@ -1,6 +1,6 @@
 ---
 number: 357
-status: Proposed
+status: Active
 formerly:
 - CASE-tmp2zo3t
 title: 'Trigger residue after suppressive fine-tuning'
@@ -12,7 +12,7 @@ statement: >-
   sampling and brief full retraining recover almost none of it; the residue
   shrinks with longer fine-tuning and nearly vanishes under weight decay,
   and a never-trained control recovers nothing
-version: 1
+version: 2
 history:
 - version: 1
   date: '2026-11-22'
@@ -20,6 +20,13 @@ history:
     Filed 2026-11-22 by the assistant, carrying out LEAD-082 as a delegated
     lead worker. Code, results and a rerun recipe are committed under
     scratch/studies/lead-082/.
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". It is a premise of entries a manuscript's argument works in, and
+    the review found nothing on the record against holding it.
 standing: documented
 kind: executed-study
 tags:

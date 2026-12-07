@@ -1,6 +1,6 @@
 ---
 number: 1148
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmpoexcl
 title: 'Maintained nuclei shorten time to response'
@@ -11,13 +11,20 @@ statement: >-
   resources, so an organization can hold many nuclei while developing a few
   and by holding them shorten its time to an effective response when an
   unfamiliar question arrives
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-11-26'
   note: >-
     A dated note: the exchange 'Alignment consequences brainstorm' (ChatGPT,
     2026-11-26), A25 §6 and A27 §§1 and 3 (see the note). No other change.
+- version: 3
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 role: thesis
 warrant: interpretive
 defeated_if: >-

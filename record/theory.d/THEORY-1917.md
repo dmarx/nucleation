@@ -1,6 +1,6 @@
 ---
 number: 1917
-status: Proposed
+status: Active
 formerly:
 - THEORY-tmp5b8ou
 title: 'Fiduciaries are exposed to moral blackmail'
@@ -10,7 +10,7 @@ statement: >-
   to what he wants is morally unacceptable, and that fiduciary roles expose
   those who hold them to this moral blackmail because they predictably
   generate special obligations that exceed and outlast the fiduciary duty
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-11-18'
@@ -26,6 +26,13 @@ history:
     not to have it, and legal and professional fiduciaries are
     especially exposed, because their roles generate obligations of
     partiality whose triggering circumstances others can control"
+- version: 3
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 tags:
 - ethics
 - society-and-governance

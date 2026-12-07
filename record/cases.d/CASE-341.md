@@ -1,6 +1,6 @@
 ---
 number: 341
-status: Proposed
+status: Active
 formerly:
 - CASE-tmpnti0m
 title: 'Identical operators under four influence rules'
@@ -12,7 +12,7 @@ statement: >-
   proportional to it under softmax-gradient routing; with two spare
   operators a removed specialist is replaced and a suppressed one is shut
   out, whether or not it kept its competence
-version: 1
+version: 2
 history:
 - version: 1
   date: '2026-11-22'
@@ -21,6 +21,13 @@ history:
     coordinator's brief: a reduced run of CASE-117's proposed study.
     Model, tests, script, results and a README are under
     scratch/studies/lead-016/.
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 standing: documented
 kind: executed-study
 tags:

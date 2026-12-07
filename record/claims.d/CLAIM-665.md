@@ -1,6 +1,6 @@
 ---
 number: 665
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmpbszhs
 title: 'On routine tasks governance only adds cost'
@@ -8,7 +8,7 @@ statement: >-
   On routine tasks, where no schema change is warranted, explicit change
   governance adds cost and no benefit: it raises neither justified
   correction nor the quality of source verification, provenance or review
-version: 1
+version: 2
 history:
 - version: 1
   date: '2026-11-12'
@@ -22,6 +22,15 @@ history:
     owner says it does not follow from, and CLAIM-667 does not rest on
     it. Its scope takes in the benefits the owner named, so that a result
     showing them defeats this claim and only this one.
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it. Its
+    untested defeater is carried by LEAD-085, at the owner's ruling:
+    "promote them and move the untested defeaters into LEADs".
 role: thesis
 warrant: empirical
 defeated_if: >-

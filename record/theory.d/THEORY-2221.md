@@ -1,6 +1,6 @@
 ---
 number: 2221
-status: Proposed
+status: Active
 formerly:
 - THEORY-tmpxypfa
 title: 'Regulation is second-order control'
@@ -10,7 +10,15 @@ statement: >-
   runs at its own rate and stoichiometry, is triggered by perturbations and
   switches the constitutive regime between viable states; feedback, network
   robustness and homeostasis belong instead to the constitutive regime
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 source:
 - LIT-3087
 tags:

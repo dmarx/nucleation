@@ -1,6 +1,6 @@
 ---
 number: 1624
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmp94qd8
 title: 'Raising recognition can lower timely correction at fixed review capacity, depending on the order of review'
@@ -13,7 +13,7 @@ statement: >-
   collapses as findings approach and pass capacity, and does not under
   review that passes over findings it can no longer finish in time, where
   timely correction keeps rising toward the bound set by capacity
-version: 3
+version: 4
 history:
 - version: 2
   date: '2026-12-04'
@@ -28,6 +28,13 @@ history:
     Flagged at the owner's direction of 2026-12-05 (ADR-171):
     novelty-unchecked: proposed for publication, and no one has
     checked whether others have written it. No other change.
+- version: 4
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 role: thesis
 warrant: demonstrated
 defeated_if: >-

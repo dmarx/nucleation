@@ -1,6 +1,6 @@
 ---
 number: 1610
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmpv22i3
 title: 'An agent can execute and question a constitution without authority to amend it'
@@ -12,7 +12,15 @@ statement: >-
   without the third; an inadequacy the agent finds then becomes reviewable
   rather than removing the constraint, which keeps a constitution from being
   the only judge of objections to itself
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 role: thesis
 warrant: interpretive
 defeated_if: >-

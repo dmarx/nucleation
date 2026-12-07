@@ -1,6 +1,6 @@
 ---
 number: 1070
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmpcag0t
 title: 'Governance includes temporal response structure'
@@ -13,7 +13,7 @@ statement: >-
   control over those relations, including their persistence and coupling,
   and an appropriate architecture preserves the capacity to reshape that
   spectrum without losing the conditions for viable organization
-version: 3
+version: 4
 history:
 - version: 2
   date: '2026-11-23'
@@ -29,6 +29,13 @@ history:
     governing-possibility as well, as proposed in the black-sheep
     section of the realizability executive summary, rechecked and
     checked against ADR-085. No other change.
+- version: 4
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 role: thesis
 warrant: interpretive
 defeated_if: An organization that meets every declared demand across timescales

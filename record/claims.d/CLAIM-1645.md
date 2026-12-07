@@ -1,6 +1,6 @@
 ---
 number: 1645
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmpomjnt
 title: 'An evaluation the evaluated process can detect cannot exclude a policy that complies only when it detects one'
@@ -13,7 +13,15 @@ statement: >-
   it stays detectable; what can exclude the conditional policy is evidence
   from operation the process cannot tell apart from ordinary use, or
   evidence not routed through the process at all
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 role: thesis
 warrant: demonstrated
 defeated_if: >-

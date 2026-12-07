@@ -2,7 +2,7 @@
 number: 733
 formerly:
 - CLAIM-tmpixmhp
-status: Proposed
+status: Active
 title: 'Blame supplies provenance'
 statement: >-
   Blame supplies provenance: responsibility for a harmful act and
@@ -10,7 +10,7 @@ statement: >-
   come apart and attach to different actors, so blame traced upstream to
   those who formed or maintained an agent's incapacity grounds holding them
   accountable where the agent who acted is not culpable
-version: 4
+version: 5
 history:
 - version: 2
   date: '2026-11-18'
@@ -29,6 +29,13 @@ history:
   note: >-
     A dated note added: the Tempe prosecution read for LEAD-189, a
     bearing with no relation. No change of status or title.
+- version: 5
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 role: thesis
 warrant: interpretive
 defeated_if: >-

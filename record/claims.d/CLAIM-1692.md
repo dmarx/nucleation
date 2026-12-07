@@ -1,6 +1,6 @@
 ---
 number: 1692
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmpmya0c
 title: 'A provider can grow more valuable by utilization as its relation grows less empowering'
@@ -14,7 +14,15 @@ statement: >-
   service's use is no measure of its value, and the mark of an extractive
   service is reproduction of dependence on that particular provider beyond
   what the need itself requires, not recurrence
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 role: thesis
 warrant: interpretive
 defeated_if: >-

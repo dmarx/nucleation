@@ -1,6 +1,6 @@
 ---
 number: 751
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmpx4kjt
 title: 'Provenance can be carried without blame'
@@ -10,7 +10,7 @@ statement: >-
   operator's distraction to her company's safety culture and the state's
   oversight and addressed its recommendations to them, so blame is one
   carrier of upstream provenance and not its only source
-version: 3
+version: 4
 history:
 - version: 2
   date: '2026-11-22'
@@ -24,6 +24,13 @@ history:
     Joins the work atlas (ADR-149): the hyperarticle atlas v0.3
     states its proposition without citing it, in scope 13. No other
     change.
+- version: 4
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 role: thesis
 warrant: interpretive
 defeated_if: >-

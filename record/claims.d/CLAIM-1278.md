@@ -1,6 +1,6 @@
 ---
 number: 1278
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmphi3mx
 title: 'Memes are characters of perspectives'
@@ -8,7 +8,7 @@ statement: >-
   Memes are characters of perspectives in the representation-theoretic
   sense: what a meme carries between carriers is a realization-independent
   invariant by which a perspective is recognized, not a particular content
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-11-24'
@@ -16,6 +16,13 @@ history:
     The owner's ruling: both readings of U4 are valid, the value reading
     (CLAIM-1227) primary; no longer alternatives. No change of title or
     status.
+- version: 3
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 role: thesis
 warrant: interpretive
 defeated_if: >-

@@ -1,6 +1,6 @@
 ---
 number: 2110
-status: Proposed
+status: Active
 formerly:
 - THEORY-tmpgv0cr
 title: 'Cooperation is needed but not enough for morality'
@@ -10,7 +10,15 @@ statement: >-
   independent judgments of fairness coexist with group-minded cooperation
   and let children oppose group norms that treat others unequally, and peer
   conflict, not collaboration alone, drives moral change
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 source:
 - LIT-2927
 tags:

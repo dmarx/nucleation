@@ -1,6 +1,6 @@
 ---
 number: 2168
-status: Proposed
+status: Active
 formerly:
 - THEORY-tmpye6xs
 title: 'Integration time moves optimum off criticality'
@@ -20,7 +20,15 @@ promote_when: >-
   readout, finds discriminability of input rates maximal at a subcritical
   coupling that moves toward the critical point as the readout's
   integration time grows.
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". It is a premise of entries a manuscript's argument works in, and
+    the review found nothing on the record against holding it.
 tags:
 - neuroscience
 - complex-systems

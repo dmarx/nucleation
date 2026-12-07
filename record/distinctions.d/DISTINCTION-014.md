@@ -1,6 +1,6 @@
 ---
 number: 14
-status: Proposed
+status: Active
 formerly:
 - DISTINCTION-tmpkvut6
 title: 'How a norm arose, whether it binds and whether it is effective are three questions'
@@ -48,7 +48,15 @@ defeated_if: >-
   so that the observation above could never separate them; or that what
   persists after the reasons go is never the norm itself but always a new
   norm with new reasons, so that realization never outlasts validity.
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 tags:
 - ethics
 - social-ontology

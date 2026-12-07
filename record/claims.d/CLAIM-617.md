@@ -1,6 +1,6 @@
 ---
 number: 617
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmpjw473
 title: 'Judging succession helps make succession'
@@ -10,7 +10,7 @@ statement: >-
   succession: those who judge one successor illegitimate move their work to
   another, and the move transfers the productive organization the judgement
   was about
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-11-23'
@@ -19,6 +19,17 @@ history:
     membership pass of 2026-11-23, under ADR-104's rule: the revised
     manuscript in scratch/manuscripts/governance-of-possibility/ states
     its proposition or uses it as a step, in §3.0. No other change.
+- version: 3
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it. The
+    review's note: ARG-067's finding is that the instances so far do not
+    tell the claim from CLAIM-329 alone. That is a study not yet run, not
+    a defeat. CASE-411 is neutral, and its survey arm has not been run.
+    Open LEAD-185 carries the test, and LEAD-419 also advances it.
 role: thesis
 warrant: interpretive
 defeated_if: >-

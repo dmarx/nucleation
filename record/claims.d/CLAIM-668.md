@@ -1,6 +1,6 @@
 ---
 number: 668
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmpyp3u3
 title: 'A shared record shows standing, not belief'
@@ -9,7 +9,7 @@ statement: >-
   standing the record gives it, but not what any collaborator believes or
   that all of them know the current standing: access to the record is a
   precondition of coordinating on it, not evidence that they have
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-11-25'
@@ -17,6 +17,13 @@ history:
     Joins the work hyperarticles (ADR-145): Article 3 of A45 in the
     exchange "Hyper article interpretation" states its proposition or uses
     it as a step, in §9. No other change.
+- version: 3
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 role: thesis
 warrant: interpretive
 defeated_if: >-

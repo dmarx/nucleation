@@ -1,6 +1,6 @@
 ---
 number: 924
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmpqp1h6
 title: 'Success-rewarded authority mimics habit'
@@ -14,13 +14,20 @@ statement: >-
   outlasts a corrected belief, restricting the evidence turns that inertia
   into self-confirmation, and neither an audit nor a protected investigator
   removes the interaction between success feedback and restriction
-version: 1
+version: 2
 history:
 - version: 1
   date: '2026-11-22'
   note: >-
     Filed 2026-11-22 by the assistant, carrying out LEAD-076, from the run
     in CASE-346 (scratch/studies/lead-076/).
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 role: thesis
 warrant: empirical
 defeated_if: >-

@@ -2,7 +2,7 @@
 number: 743
 formerly:
 - CLAIM-tmpssfc1
-status: Proposed
+status: Active
 title: 'Valid release needs a normative power'
 statement: >-
   A demand owed to a party can cease to apply legitimately only by the
@@ -11,13 +11,20 @@ statement: >-
   which relief is judged; an institution's ceasing to count it changes only
   the set it recognizes, so what separates a valid release from suppression
   is whether a valid power was exercised, and by whom
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-11-17'
   note: >-
     Scanlon's "Reply to Leif Wenar" read; for promises the release is
     a power the promisee holds, corroborating the claim.
+- version: 3
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 role: thesis
 warrant: interpretive
 defeated_if: >-

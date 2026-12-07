@@ -1,6 +1,6 @@
 ---
 number: 58
-status: Proposed
+status: Active
 formerly:
 - THEORY-tmpybbhj
 promote_when: >-
@@ -26,7 +26,7 @@ statement: >-
   Mental disorders are maintained by self-reinforcing causal loops rather
   than expressing a latent common cause, which is how they can outlast their
   triggers
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-10-03'
@@ -34,6 +34,13 @@ history:
     Connections points to THEORY-069 (HKB coordination) as the
     record's measured case of the transition signatures promote_when asks
     for, and says it is not evidence about disorders.
+- version: 3
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 tags:
 - psychopathology-and-treatment
 - complex-systems

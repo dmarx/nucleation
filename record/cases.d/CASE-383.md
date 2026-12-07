@@ -1,6 +1,6 @@
 ---
 number: 383
-status: Proposed
+status: Active
 formerly:
 - CASE-tmprtp09
 title: 'Corrigible resolve and entrenchment, ablated'
@@ -12,7 +12,7 @@ statement: >-
   from imposed protection, ablating the timescale or yoking the values
   misreads resolve as inertia, and only revision under a defeater as the
   commitment ages separates resolve from entrenchment
-version: 1
+version: 2
 history:
 - version: 1
   date: '2026-11-22'
@@ -20,6 +20,13 @@ history:
     Filed 2026-11-22 by the assistant, carrying out LEAD-159. The code,
     tests and result files are committed beside it under
     scratch/studies/lead-159/.
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 standing: documented
 kind: executed-study
 tags:

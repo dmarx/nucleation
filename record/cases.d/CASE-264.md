@@ -1,6 +1,6 @@
 ---
 number: 264
-status: Proposed
+status: Active
 formerly:
 - CASE-tmpzh595
 title: 'Two workshops: withdrawal versus discretion'
@@ -8,7 +8,7 @@ statement: >-
   Two workshops with the same dependence and the same integration, the part
   able to withdraw and renegotiate in one and its terms set at the
   controlling agent's discretion in the other
-version: 3
+version: 4
 history:
 - version: 2
   date: '2026-11-15'
@@ -26,6 +26,13 @@ history:
     restates the case as "counterfactual authority" and proposes four
     variations as open arms; A49 §6 retells the workshops without
     naming the case. No other change.
+- version: 4
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 standing: fictional
 kind: thought-experiment
 tags:

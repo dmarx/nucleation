@@ -1,6 +1,6 @@
 ---
 number: 916
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmpke0ap
 title: 'What realizes a capacity fixes its constraints'
@@ -10,7 +10,7 @@ statement: >-
   production, at the least level at which what depends on it is still
   produced, so once the agent and the capacity are named only the agent's
   boundary is left to choose
-version: 3
+version: 4
 history:
 - version: 2
   date: '2026-11-23'
@@ -27,6 +27,13 @@ history:
     takes part in that line's argument. Applied in the ADR-085 sweep of
     2026-12-02, which brought the record into line with the rule. No
     other change.
+- version: 4
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 role: thesis
 warrant: interpretive
 defeated_if: >-

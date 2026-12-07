@@ -1,6 +1,6 @@
 ---
 number: 120
-status: Proposed
+status: Current
 formerly:
 - SYNTHESIS-tmpsejrp
 title: 'Drawing new distinctions: parts held, stages open'
@@ -16,7 +16,7 @@ statement: >-
   partial orders; sloppiness and singular strata meet in two places and part
   in one; and whether stages of learning are transitions among singular
   strata ordered as the semantic refinements stays open
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-11-23'
@@ -24,6 +24,13 @@ history:
     At the synthesis review of 2026-11-23, coverage: added QUESTION-518,
     an in-force entry of the line no account integrated, to the components
     filed after the coverage check. The title is unchanged.
+- version: 3
+  date: '2026-12-07'
+  note: >-
+    Current in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 defeated_if: >-
   A component misstated or misattributed here, with its scope conditions;
   an in-force entry of the learned-structure line on how a learned

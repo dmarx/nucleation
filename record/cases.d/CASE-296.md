@@ -1,6 +1,6 @@
 ---
 number: 296
-status: Proposed
+status: Active
 formerly:
 - CASE-tmpsjjgx
 title: 'Genres and audiences found by engagement'
@@ -10,7 +10,7 @@ statement: >-
   become distinctions a platform acts on and then feed back on the data they
   were found in: the owner's example, with a laboratory that separates
   classes inferred, classes used, and classes that reshape preferences
-version: 2
+version: 3
 standing: stipulated
 kind: proposed-study
 history:
@@ -22,6 +22,13 @@ history:
     part in that line's argument. Applied in the ADR-085 sweep of
     2026-12-02, which brought the record into line with the rule. No
     other change.
+- version: 3
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 tags:
 - network-science
 - social-science

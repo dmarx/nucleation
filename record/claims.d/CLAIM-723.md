@@ -2,7 +2,7 @@
 number: 723
 formerly:
 - CLAIM-tmpazi8a
-status: Proposed
+status: Active
 title: 'Preempting intervention is a wrong of its own'
 statement: >-
   Acting before a recognized opportunity for intervention can take effect is
@@ -11,7 +11,7 @@ statement: >-
   adequate justification makes the act's consequences irreversible before
   that standing can be exercised defeats it, even where the objection would
   have failed
-version: 5
+version: 6
 history:
 - version: 2
   date: '2026-11-17'
@@ -37,6 +37,13 @@ history:
     entry is in that scope's core fiber in the hyperarticle atlas v0.3
     (scratch/atlas/atlas-v0.3.md), and each atlas scope is documented as a
     line. No other change.
+- version: 6
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 role: thesis
 warrant: interpretive
 defeated_if: >-

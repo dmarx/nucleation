@@ -1,9 +1,9 @@
 ---
 number: 176
-status: Proposed
+status: Active
 formerly:
 - TERM-tmplpplx
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-11-24'
@@ -12,6 +12,13 @@ history:
     are necessary, and the title read them as sufficient ("because" for
     "only if"); and operational standing is not reducible to priority
     (TERM-174), which the Use section had contradicted.
+- version: 3
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 tags:
 - society-and-governance
 - social-ontology

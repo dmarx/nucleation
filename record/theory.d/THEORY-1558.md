@@ -1,6 +1,6 @@
 ---
 number: 1558
-status: Proposed
+status: Active
 formerly:
 - THEORY-tmppu8h2
 promote_when: >-
@@ -22,7 +22,7 @@ statement: >-
   another by constraint only while their rates stay separated: when the
   cycling rates converge, the control asymmetry and the distinction between
   the levels are lost, whatever the signal amplitude
-version: 2
+version: 3
 history:
 - version: 1
   date: '2026-11-06'
@@ -38,6 +38,13 @@ history:
   note: >-
     A dated note: CLAIM-781 grounds on this reading,
     and CLAIM-770 states its loss of levels in a barrier model. No change of status or title.
+- version: 3
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". It is a premise of entries a manuscript's argument works in, and
+    the review found nothing on the record against holding it.
 tags:
 - complex-systems
 - philosophy-of-science

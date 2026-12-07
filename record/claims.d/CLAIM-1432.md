@@ -1,6 +1,6 @@
 ---
 number: 1432
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmppuz0e
 title: 'Axiological and constitutional frontiers move apart'
@@ -13,7 +13,7 @@ statement: >-
   other, so knowledge of a practice without appreciation of it, a concern
   without the language to state it, and a recognized value without
   practical standing are each possible
-version: 2
+version: 3
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -31,6 +31,13 @@ history:
     #918): complements CLAIM-1356, as proposed in the black-sheep
     sections of the line summaries, rechecked and checked against
     ADR-085. No other change.
+- version: 3
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 tags:
 - learning-theory
 - motivation

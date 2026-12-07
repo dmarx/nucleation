@@ -1,6 +1,6 @@
 ---
 number: 684
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmpsmg1c
 title: 'Burden rises with durable narrowing'
@@ -9,7 +9,7 @@ statement: >-
   durably narrow the possibilities later open to those it affects, the
   burden of justifying it should rise with the size and the irreversibility
   of the narrowing
-version: 4
+version: 5
 history:
 - version: 2
   date: '2026-11-15'
@@ -34,6 +34,13 @@ history:
     #918): bears on QUESTION-526; and carries readiness as ADR-085 then
     requires, as proposed in the black-sheep sections of the line
     summaries, rechecked and checked against ADR-085. No other change.
+- version: 5
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 role: thesis
 warrant: interpretive
 defeated_if: >-

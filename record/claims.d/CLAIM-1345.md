@@ -1,6 +1,6 @@
 ---
 number: 1345
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmpzuzeh
 title: 'Distributed pathologies map onto organizations'
@@ -11,7 +11,15 @@ statement: >-
   correspondences for pathologies of organizations and of inquiry, each with
   its own mechanism and remedy, so that the remedy for one, more resources,
   higher priority or more information, need not relieve another
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 role: thesis
 warrant: interpretive
 defeated_if: >-

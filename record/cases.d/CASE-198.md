@@ -1,6 +1,6 @@
 ---
 number: 198
-status: Proposed
+status: Active
 formerly:
 - CASE-tmp06sg5
 title: 'An architecture-mediated transition'
@@ -8,13 +8,20 @@ statement: >-
   An architecture-mediated transition: moving between two configurations by
   first switching to a staging architecture under which the path is cheaper,
   moving, then switching back, lowers the peak resource need from 1.3 to 1.0
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-11-12'
   note: >-
     Names CASE-233, the example it alters, by variant_of, now that
     CLAIM-571's construction is a case (ADR-096). No other change.
+- version: 3
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 standing: fictional
 kind: construction
 tags:

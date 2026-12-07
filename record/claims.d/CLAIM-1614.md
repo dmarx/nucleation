@@ -1,6 +1,6 @@
 ---
 number: 1614
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmp0cmvc
 title: "Respecting a user's standing is not confirming the user"
@@ -12,7 +12,15 @@ statement: >-
   the user's purposes; so respecting a user's standing requires an
   arrangement in which the service can still disagree, and a service whose
   every evaluation is the user's approval cannot meet that requirement
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 role: thesis
 warrant: interpretive
 defeated_if: >-

@@ -1,6 +1,6 @@
 ---
 number: 218
-status: Proposed
+status: Active
 formerly:
 - TERM-tmpsff7q
 title: 'Justificatory debt'
@@ -11,7 +11,15 @@ statement: >-
   options and concentrated dependence, which can accumulate while every
   decision is sound; where the grounds can no longer be recovered at any
   cost it is justificatory loss
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 tags:
 - design-rationale
 - ethics

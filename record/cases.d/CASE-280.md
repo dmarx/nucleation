@@ -1,6 +1,6 @@
 ---
 number: 280
-status: Proposed
+status: Active
 formerly:
 - CASE-tmpyeqlj
 title: 'Corrective capacity kept or used up'
@@ -10,7 +10,7 @@ statement: >-
   intact and one whose decisions each use some of it up: with the rule
   revised after T days, the first can still correct its accumulated errors
   until T = 100, the second only until T = 20
-version: 3
+version: 4
 history:
 - version: 2
   date: '2026-11-16'
@@ -28,6 +28,13 @@ history:
     its CASE-285 (a proposed study varying the acting institution's
     speed) was compared with this construction and judged distinct; a
     sentence on the difference added. No change of status or title.
+- version: 4
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 standing: stipulated
 kind: construction
 tags:

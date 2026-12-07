@@ -2,7 +2,7 @@
 number: 285
 formerly:
 - CASE-tmpdn372
-status: Proposed
+status: Active
 title: 'Oversight against speed of irreversibility'
 statement: >-
   A proposed study: two arrangements whose overseer has the same authority
@@ -10,7 +10,15 @@ statement: >-
   actions irreversible, and precommitted limits, automatic suspension and
   pauses are added in turn, to tell the value of delay from the value of
   control over when execution is allowed
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 standing: stipulated
 kind: proposed-study
 tags:

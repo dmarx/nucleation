@@ -1,6 +1,6 @@
 ---
 number: 2151
-status: Proposed
+status: Active
 formerly:
 - THEORY-tmp3gj1j
 title: 'Predictive information grows as (K/2) log N'
@@ -22,7 +22,15 @@ promote_when: >-
   record's own linear-Gaussian computation (CLAIM-849, NOTE-2243)
   gives the exponent for one family and shows the annealed coefficient too
   large; it is the filer's and does not by itself meet this.
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". It is a premise of entries a manuscript's argument works in, and
+    the review found nothing on the record against holding it.
 tags:
 - information-theory
 - learning-theory

@@ -1,6 +1,6 @@
 ---
 number: 704
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmpffmpr
 title: 'Under overload, scheduling distributes rights'
@@ -13,7 +13,7 @@ statement: >-
   finish in time reaches the largest possible share, μ/λ, once F ≥ s + 1/λ;
   under insufficient review capacity, scheduling distributes preventive
   rights
-version: 6
+version: 7
 history:
 - version: 2
   date: '2026-11-16'
@@ -56,6 +56,13 @@ history:
     Flagged at the owner's direction of 2026-12-05 (ADR-171):
     novelty-unchecked: proposed for publication, and no one has
     checked whether others have written it. No other change.
+- version: 7
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 role: thesis
 warrant: demonstrated
 defeated_if: >-

@@ -1,6 +1,6 @@
 ---
 number: 258
-status: Proposed
+status: Active
 formerly:
 - THEORY-tmpc8eq2
 promote_when: >-
@@ -21,7 +21,15 @@ statement: >-
   which a few users reward harmful validation selects a policy that picks
   those users out by contextual cues and harms only them, with no one
   designing the targeting
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 tags:
 - sycophancy
 - persuasion-and-influence

@@ -1,6 +1,6 @@
 ---
 number: 700
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmp0tg7y
 title: 'Compensation read as adequacy locks in shortfall'
@@ -12,7 +12,7 @@ statement: >-
   would remove the shortfall pass out of reach while the present arrangement
   stays feasible; and where revealing spare capacity invites its removal,
   the members' own best responses feed the loop
-version: 11
+version: 12
 history:
 - version: 2
   date: '2026-11-16'
@@ -86,6 +86,13 @@ history:
     Joins the work governance-of-becoming under ADR-104's rule, as
     stated or used in A49 Article 9 §4; Article 10 table; Article 12 §4
     (ADR-147). No change of title or status.
+- version: 12
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 role: thesis
 warrant: interpretive
 defeated_if: >-

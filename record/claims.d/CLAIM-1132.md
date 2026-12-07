@@ -1,6 +1,6 @@
 ---
 number: 1132
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmplxi60
 title: 'Possibility is shaped by affordable legibility'
@@ -10,7 +10,7 @@ statement: >-
   empowered to let them do it, so adaptive governance needs maintained
   pathways by which locally intelligible inquiry acquires evidence,
   resources and authority
-version: 2
+version: 3
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -26,6 +26,13 @@ history:
     governing-possibility as well, as proposed in the black-sheep
     section of the realizability executive summary, rechecked and
     checked against ADR-085. No other change.
+- version: 3
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 tags:
 - society-and-governance
 - self-governance

@@ -1,6 +1,6 @@
 ---
 number: 858
-status: Proposed
+status: Active
 formerly:
 - THEORY-tmpvj1mm
 promote_when: >-
@@ -19,7 +19,7 @@ statement: >-
   underinvestment that electoral pressure on prices causes when the
   designers serve consumers, and entrenches capture, removing the electoral
   pressure that would correct it, when they serve the regulated industry
-version: 1
+version: 2
 history:
 - version: 1
   date: '2026-10-21'
@@ -30,6 +30,13 @@ history:
     which the narrowed laboratory result THEORY-856 supports and does
     not establish; routed under ADR-047 v4 as a generalization the source
     asserts.
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 tags:
 - society-and-governance
 - social-science

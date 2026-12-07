@@ -1,6 +1,6 @@
 ---
 number: 135
-status: Proposed
+status: Active
 formerly:
 - TERM-tmp5z2du
 title: 'hyperribbon'
@@ -8,7 +8,7 @@ statement: >-
   hyperribbon: a model manifold whose widths across successive orthogonal
   directions fall roughly geometrically, the prediction-space face of a
   sloppy Fisher spectrum
-version: 4
+version: 5
 history:
 - version: 2
   date: '2026-11-21'
@@ -52,6 +52,13 @@ history:
     and, under condition 2, the review's own singular models "that are not
     strictly boundaries, such as a the tip of a cone". The Sources line
     calling the 2023 review unread is replaced.
+- version: 5
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". It is a premise of entries a manuscript's argument works in, and
+    the review found nothing on the record against holding it.
 tags:
 - information-geometry
 - mathematical-statistics

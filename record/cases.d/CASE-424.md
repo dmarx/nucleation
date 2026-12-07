@@ -1,6 +1,6 @@
 ---
 number: 424
-status: Proposed
+status: Active
 formerly:
 - CASE-tmp3xxqg
 title: 'The Chubby planned outage'
@@ -11,7 +11,15 @@ statement: >-
   meet but not significantly exceed its service level objective,
   synthesizing a controlled outage in any quarter in which true failures
   have not brought availability below target
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 standing: documented
 kind: specimen
 tags:

@@ -1,6 +1,6 @@
 ---
 number: 279
-status: Proposed
+status: Active
 formerly:
 - CASE-tmpwrhkd
 title: 'Two couples, stipulated'
@@ -9,7 +9,7 @@ statement: >-
   the other; in the other the partner who strikes more often is the one
   controlled, and the other partner holds the money, the messages, the
   friendships and the exit
-version: 10
+version: 11
 history:
 - version: 2
   date: '2026-11-16'
@@ -54,6 +54,13 @@ history:
     a documented case of the divergence. Carried over at the
     reconciliation of 2026-11-18 from the continuation filing's
     duplicate entry.
+- version: 11
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 standing: fictional
 kind: thought-experiment
 tags:

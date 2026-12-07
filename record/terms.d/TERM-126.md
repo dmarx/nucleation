@@ -2,7 +2,7 @@
 number: 126
 formerly:
 - TERM-tmp4zjar
-status: Proposed
+status: Active
 title: 'answerability'
 statement: >-
   answerability, of an actor to a party concerning an action or governing
@@ -13,7 +13,7 @@ statement: >-
   may demand, assess and act on it), effective (whether it can become
   consequential) or maintained (whether it stays so); not the accountability
   mechanisms that realize it
-version: 3
+version: 4
 history:
 - version: 2
   date: '2026-11-17'
@@ -31,6 +31,13 @@ history:
     entry is in that scope's core fiber in the hyperarticle atlas v0.3
     (scratch/atlas/atlas-v0.3.md), and each atlas scope is documented as a
     line. No other change.
+- version: 4
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 tags:
 - ethics
 - society-and-governance

@@ -1,6 +1,6 @@
 ---
 number: 834
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmpp83vc
 title: 'Singularity theory may explain coarse-to-fine'
@@ -8,7 +8,15 @@ statement: >-
   Singularity theory's account of phase transitions in learning as
   resolutions of singularities might be useful for the account of
   progressive, coarse-to-fine learning the exchange had built
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 role: thesis
 warrant: interpretive
 defeated_if: >-

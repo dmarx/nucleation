@@ -1,6 +1,6 @@
 ---
 number: 1232
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmp590sw
 title: 'Memes can diversify the perspectives they touch'
@@ -10,7 +10,7 @@ statement: >-
   a meme is taken up by carriers whose own characters it seeds differently,
   so its circulation can diversify the perspectives it touches rather than
   copy one, as in the death of the author
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-11-25'
@@ -21,6 +21,13 @@ history:
     wording line the entry lacked (the review of the manuscript
     governance-of-becoming, Part III, Part A, corrections 2.3 and 2.18).
     No other change; no change of status.
+- version: 3
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 role: thesis
 warrant: interpretive
 defeated_if: >-

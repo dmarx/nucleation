@@ -1,6 +1,6 @@
 ---
 number: 307
-status: Proposed
+status: Active
 formerly:
 - CASE-tmpdcoyb
 title: 'Revision rates of claims with inbound edges'
@@ -10,7 +10,7 @@ statement: >-
   substantive revisions about 1.45 times as often as claims with none, and
   the fall in revision rate over an entry's life tracking its age, not its
   edges
-version: 1
+version: 2
 history:
 - version: 1
   date: '2026-11-22'
@@ -19,6 +19,13 @@ history:
     LEAD-199 (CASE-307), run at the owner's "triage leads relevant to
     the manuscript that you could feasibly handle on your own and get
     started". The count was run by a delegated analyst; its scripts, data and hand-checks are committed under scratch/studies/lead-199/.
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 standing: documented
 kind: executed-study
 tags:

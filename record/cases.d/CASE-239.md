@@ -1,6 +1,6 @@
 ---
 number: 239
-status: Proposed
+status: Active
 formerly:
 - CASE-tmp5ijqy
 title: 'Forager learning its own failure criteria'
@@ -10,7 +10,7 @@ statement: >-
   testing and action policy, to find whether it adapts its criteria of
   failure to changes nobody foresaw without the correct criterion being
   supplied
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-11-18'
@@ -18,6 +18,13 @@ history:
     Carries distributed-agency after its own line(s) under ADR-085,
     which it takes part in: bears_on QUESTION-285 (distributed-
     agency). Found at the line audit of 2026-11-18. No other change.
+- version: 3
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 standing: stipulated
 kind: proposed-study
 tags:

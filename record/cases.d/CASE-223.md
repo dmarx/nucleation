@@ -1,6 +1,6 @@
 ---
 number: 223
-status: Proposed
+status: Active
 formerly:
 - CASE-tmpcr92d
 title: 'Contested and accepted open-source successions'
@@ -11,7 +11,7 @@ statement: >-
   and the community's own verdict went, with the lag between a loss of
   recognized legitimacy and a loss of productive capability as the key
   measure
-version: 3
+version: 4
 history:
 - version: 2
   date: '2026-11-07'
@@ -27,6 +27,13 @@ history:
   note: >-
     Note of 2026-11-23 added: the design run on public records, and the
     results of the facts it listed to check. The study is unchanged.
+- version: 4
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". It is a premise of entries a manuscript's argument works in, and
+    the review found nothing on the record against holding it.
 standing: stipulated
 kind: proposed-study
 tags:

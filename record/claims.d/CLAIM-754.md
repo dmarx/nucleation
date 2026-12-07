@@ -1,6 +1,6 @@
 ---
 number: 754
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmp1l2s7
 title: 'Three separately moving learner frontiers'
@@ -14,7 +14,7 @@ statement: >-
   or learning processes independently of context, though one can once a task
   distribution, resource costs, horizon and evaluative preferences are
   declared
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-11-23'
@@ -23,6 +23,13 @@ history:
     membership pass of 2026-11-23, under ADR-104's rule: the revised
     manuscript in scratch/manuscripts/governance-of-possibility/ states
     its proposition or uses it as a step, in §11.2. No other change.
+- version: 3
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 role: thesis
 warrant: interpretive
 defeated_if: >-

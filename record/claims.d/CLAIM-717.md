@@ -2,7 +2,7 @@
 number: 717
 formerly:
 - CLAIM-tmp4o53g
-status: Proposed
+status: Active
 title: 'Blame and repair do not substitute'
 statement: >-
   Blame and repair do not substitute for each other: assigning blame for
@@ -11,7 +11,7 @@ statement: >-
   not show that those who bear them were to blame for it, so that treating
   one guilty official as a repair of the system is blame displacement, and
   loading the repair on whoever is nearest is remedial scapegoating
-version: 3
+version: 4
 history:
 - version: 2
   date: '2026-11-17'
@@ -26,6 +26,13 @@ history:
     blames no one and repairs nothing upstream, is this claim's blame
     displacement turned round; carries rightful-power after its own lines
     under ADR-085. No other change.
+- version: 4
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 role: thesis
 warrant: interpretive
 defeated_if: >-

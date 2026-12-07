@@ -1,6 +1,6 @@
 ---
 number: 1618
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmp2nu09
 title: 'Governing functions draw on the resources production needs, so governance is not free'
@@ -15,7 +15,15 @@ statement: >-
   and governing capabilities together, and the account of service
   provision applies recursively to its own governance, contestation
   included
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 role: thesis
 warrant: interpretive
 defeated_if: >-

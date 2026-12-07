@@ -1,6 +1,6 @@
 ---
 number: 236
-status: Proposed
+status: Active
 formerly:
 - CASE-tmpbbfq8
 title: 'Chain and complete graph on n + 1 configurations'
@@ -10,7 +10,15 @@ statement: >-
   every move spending one unit: every pair is joined at budget 1 in both,
   while the least cumulative cost from one end to the other is n in the
   chain and 1 in the complete graph
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 standing: fictional
 kind: construction
 tags:

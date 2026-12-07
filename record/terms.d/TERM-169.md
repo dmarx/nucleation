@@ -1,9 +1,9 @@
 ---
 number: 169
-status: Proposed
+status: Active
 formerly:
 - TERM-tmp383al
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-11-24'
@@ -14,6 +14,13 @@ history:
     legibility for its own objective while their justified claims gain no
     authority over what it does". The sense of institutional sociopathy
     moves to TERM-170.
+- version: 3
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 tags:
 - society-and-governance
 - privacy

@@ -1,6 +1,6 @@
 ---
 number: 313
-status: Proposed
+status: Active
 formerly:
 - CASE-tmpvn7wm
 title: 'Removing the core of Ito and Kaneko''s network'
@@ -9,7 +9,7 @@ statement: >-
   seeds the periphery refills it to its former size and one-way structure
   within a million steps; half a core removed is made up from the periphery;
   a core made rare in influence is recovered by its own members
-version: 1
+version: 2
 history:
 - version: 1
   date: '2026-11-22'
@@ -19,6 +19,13 @@ history:
     transcription of the equations, checked against arXiv's v1 of the
     paper. Script, tests, results and a README are under
     scratch/studies/lead-065/.
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". It is a premise of entries a manuscript's argument works in, and
+    the review found nothing on the record against holding it.
 standing: documented
 kind: executed-study
 tags:

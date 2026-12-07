@@ -1,6 +1,6 @@
 ---
 number: 1350
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmp0k78x
 title: 'An unconstituted purpose is not an inaccessible one'
@@ -12,7 +12,15 @@ statement: >-
   objects of concern, and generation, unlike activation, cannot be
   characterized by counting the reachable states of a presently
   articulated model, since it changes what the model's states are
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". It is a premise of entries a manuscript's argument works in, and
+    the review found nothing on the record against holding it.
 role: thesis
 warrant: interpretive
 defeated_if: >-

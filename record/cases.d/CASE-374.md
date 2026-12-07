@@ -1,6 +1,6 @@
 ---
 number: 374
-status: Proposed
+status: Active
 formerly:
 - CASE-tmpndpz3
 title: 'Assembly chain with two alternative seams'
@@ -13,13 +13,20 @@ statement: >-
   productive and of both a trap, and reallocating a fixed component stock
   between the seams slides the realised form from one fold to the other with
   the attainable set unchanged
-version: 1
+version: 2
 history:
 - version: 1
   date: '2026-11-22'
   note: >-
     Filed 2026-11-22 by the assistant, carrying out LEAD-116. The code,
     tests and outputs are under scratch/studies/lead-116/.
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 standing: documented
 kind: executed-study
 tags:

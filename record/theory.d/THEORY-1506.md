@@ -1,6 +1,6 @@
 ---
 number: 1506
-status: Proposed
+status: Active
 formerly:
 - THEORY-tmplxt7t
 promote_when: >-
@@ -27,7 +27,15 @@ statement: >-
   then decay quickly once slow radiation has lowered the core amplitude
   below the value at which its fluctuations stop being unstable; no
   topological invariant or conserved charge protects them
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". It is a premise of entries a manuscript's argument works in, and
+    the review found nothing on the record against holding it.
 tags:
 - natural-sciences
 - complex-systems

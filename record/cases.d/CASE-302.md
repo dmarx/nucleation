@@ -1,6 +1,6 @@
 ---
 number: 302
-status: Proposed
+status: Active
 formerly:
 - CASE-tmpb2gly
 title: 'Two mechanisms that merge'
@@ -12,7 +12,15 @@ statement: >-
   learning coefficient at a true point on the edge is 3/4 against 1 inside,
   and a smooth prior pushed into prediction space diverges at the edge as
   the inverse square root of the distance
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". It is a premise of entries a manuscript's argument works in, and
+    the review found nothing on the record against holding it.
 standing: stipulated
 kind: construction
 tags:

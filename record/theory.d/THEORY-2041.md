@@ -1,6 +1,6 @@
 ---
 number: 2041
-status: Proposed
+status: Active
 formerly:
 - THEORY-tmpqtb3q
 title: 'Trainable depth is set by a correlation scale'
@@ -12,13 +12,20 @@ statement: >-
   that gradients vanish or explode over the same scale on either side, that
   networks train when their depth is below about six times that scale, and
   that dropout removes the transition and so caps trainable depth
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-11-20'
   note: >-
     A dated note: CLAIM-767 reads the ordered phase as
     the contracting row of the record's drift model. No change of status or title.
+- version: 3
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". It is a premise of entries a manuscript's argument works in, and
+    the review found nothing on the record against holding it.
 source:
 - LIT-2825
 tags:

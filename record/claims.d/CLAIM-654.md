@@ -1,6 +1,6 @@
 ---
 number: 654
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmpff0cq
 title: 'Only budget-blind reach is monotone in budget'
@@ -11,7 +11,7 @@ statement: >-
   the remaining budget can reach a target at a small budget and miss it at a
   larger one, though the admissible-path reachability of the same
   architecture grows with the budget
-version: 3
+version: 4
 history:
 - version: 2
   date: '2026-11-18'
@@ -26,6 +26,13 @@ history:
     membership pass of 2026-11-23, under ADR-104's rule: the revised
     manuscript in scratch/manuscripts/governance-of-possibility/ states
     its proposition or uses it as a step, in §9.9. No other change.
+- version: 4
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 role: thesis
 warrant: demonstrated
 defeated_if: >-

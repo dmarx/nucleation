@@ -2,7 +2,7 @@
 number: 288
 formerly:
 - CASE-tmpm0rpn
-status: Proposed
+status: Active
 title: 'Three hospitals obtaining extra work'
 statement: >-
   Three hospitals with the same output, budget, staff competences and
@@ -11,13 +11,20 @@ statement: >-
   for, and an appeal to professional duty; the second and third both make
   withholding labour individually costly while the institution takes the
   benefit, by incentive in one and by conscience in the other
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-11-17'
   note: >-
     Keller (2016) read; his law-firm case and strike asymmetry give
     arm C a published counterpart, proposed as a draws_on check.
+- version: 3
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 standing: stipulated
 kind: thought-experiment
 tags:

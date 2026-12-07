@@ -2,7 +2,7 @@
 number: 735
 formerly:
 - CLAIM-tmplidg6
-status: Proposed
+status: Active
 title: 'Rights organize later justification'
 statement: >-
   Rights organize later justification: once justified, rights and normative
@@ -10,7 +10,7 @@ statement: >-
   occurs, fixing which later undertakings are valid, by whom and with what
   effect, so rights can be prior in organization to later exercises of
   authority even where principles are prior to them in justification
-version: 3
+version: 4
 history:
 - version: 2
   date: '2026-11-17'
@@ -29,6 +29,13 @@ history:
     Bears on QUESTION-483, as A's reply to Scanlon at U44 and evidence
     for its supplement answer; carries rightful-power after its own line
     under ADR-085. No other change.
+- version: 4
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 role: thesis
 warrant: interpretive
 defeated_if: >-

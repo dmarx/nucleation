@@ -1,6 +1,6 @@
 ---
 number: 253
-status: Proposed
+status: Active
 formerly:
 - CASE-tmppm4do
 title: 'Governed schema adaptation'
@@ -9,7 +9,7 @@ statement: >-
   whose grammar may or may not be adequate, under fixed or modifiable
   schemas crossed with informal or explicit change governance, scored on
   semantic correction without regressions
-version: 2
+version: 3
 history:
 - version: 1
   date: '2026-11-12'
@@ -21,6 +21,13 @@ history:
     prediction from CLAIM-667: the study now names a secondary estimand
     for it, CLAIM-665, on the tasks where no schema change is warranted,
     reported apart from the interaction. The arms are unchanged.
+- version: 3
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 standing: stipulated
 kind: proposed-study
 tags:

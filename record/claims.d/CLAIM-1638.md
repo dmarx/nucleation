@@ -1,6 +1,6 @@
 ---
 number: 1638
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmpj6rbi
 title: 'Class repair lifts the overload ceiling from μ/λ to min(1, kμ/λ)'
@@ -14,7 +14,15 @@ statement: >-
   ceiling is reached only if class reviews wait for full batches, so
   identifying the class pays as a change of corrective organization, and
   it pays in proportion to the share of challenges the class generates
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 role: thesis
 warrant: demonstrated
 defeated_if: >-

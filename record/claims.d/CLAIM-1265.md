@@ -1,6 +1,6 @@
 ---
 number: 1265
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmpdu9v6
 title: 'Obligation constrains exit, it is not a cost'
@@ -10,7 +10,7 @@ statement: >-
   affordable yet impermissible until alternatives are arranged or the duty
   is transferred, so a party who controls the circumstances that keep the
   restriction in place controls the other's exit without raising its price
-version: 3
+version: 4
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -34,6 +34,13 @@ history:
     Carries distributed-agency as well, at ADR-085: it bears on
     QUESTION-530, so it takes part in that line's argument. Found by the
     line view's ADR-085 check of 2026-12-02. No other change.
+- version: 4
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 tags:
 - ethics
 - society-and-governance

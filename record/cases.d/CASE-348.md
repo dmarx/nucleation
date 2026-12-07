@@ -1,6 +1,6 @@
 ---
 number: 348
-status: Proposed
+status: Active
 formerly:
 - CASE-tmp6btcq
 title: 'A collective improving its own improver'
@@ -13,7 +13,7 @@ statement: >-
   shed the checks that find damage, and with the suite's self-test removed
   an improver that reads its record of past moves kept verification where
   one that does not dropped it in 10 of 12 lineages
-version: 2
+version: 3
 history:
 - version: 1
   date: '2026-11-22'
@@ -28,6 +28,13 @@ history:
     whose first line is realizability, so it takes part in that line's
     argument. Applied in the ADR-085 sweep of 2026-12-02, which brought
     the record into line with the rule. No other change.
+- version: 3
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 standing: documented
 kind: executed-study
 tags:

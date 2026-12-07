@@ -1,6 +1,6 @@
 ---
 number: 931
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmp95c61
 title: 'Unset scores keep the loop from locking in'
@@ -11,13 +11,20 @@ statement: >-
   capture; evidence that arrives unselected keeps it sighted but does not
   anchor it while authority decides how it is attended, and the anchors are
   redundant, so none is necessary when the others are present
-version: 1
+version: 2
 history:
 - version: 1
   date: '2026-11-22'
   note: >-
     Filed 2026-11-22 by the assistant, carrying out LEAD-020, from the
     executed study CASE-353.
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 role: thesis
 warrant: empirical
 defeated_if: >-

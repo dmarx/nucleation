@@ -1,6 +1,6 @@
 ---
 number: 1244
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmp8bimm
 title: 'Regulatory surplus can be captured asymmetrically'
@@ -11,7 +11,15 @@ statement: >-
   relationship comes to rest on the party better at maintaining it, the
   other can divest its own regulatory capacity while the first keeps bearing
   the cost, under the same visible harmony as a relationship that shares it
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 role: thesis
 warrant: interpretive
 defeated_if: >-

@@ -1,6 +1,6 @@
 ---
 number: 780
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmpxi826
 title: 'Log commute time converges to the budget tree'
@@ -14,7 +14,7 @@ statement: >-
   ratio across it exceeds max(E, n − 1) squared; that the geometry is
   hyperbolic with bounded δ is not the content, since the logarithm of any
   metric is nearly an ultrametric
-version: 3
+version: 4
 history:
 - version: 2
   date: '2026-11-20'
@@ -45,6 +45,13 @@ history:
     and a level of the tree of classes reachable within a budget shows in
     that geometry once the rate ratio across it exceeds max(E, n − 1)
     squared".
+- version: 4
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 role: thesis
 warrant: demonstrated
 defeated_if: >-

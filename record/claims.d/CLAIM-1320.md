@@ -1,6 +1,6 @@
 ---
 number: 1320
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmpsh3og
 title: 'Standing without authority'
@@ -11,7 +11,7 @@ statement: >-
   representative governance does, so legibility without direct authority is
   a condition for institutional sociopathy and not the thing, which is its
   claims carrying no weight by any route, as when representation is captured
-version: 2
+version: 3
 role: thesis
 warrant: interpretive
 objects_to:
@@ -32,6 +32,13 @@ history:
     part in that line's argument. Applied in the ADR-085 sweep of
     2026-12-02, which brought the record into line with the rule. No
     other change.
+- version: 3
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 tags:
 - society-and-governance
 - ethics

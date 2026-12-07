@@ -2,7 +2,7 @@
 number: 732
 formerly:
 - CLAIM-tmpi68s2
-status: Proposed
+status: Active
 title: 'Objection needs six achievements together'
 statement: >-
   A protected objection is effective only if six achievements hold together,
@@ -11,7 +11,7 @@ statement: >-
   fail at any of them while its formal standing is unchanged, its chance of
   success is no greater than that of its weakest stage, and a reform that
   raises one stage's success can lower the whole
-version: 3
+version: 4
 history:
 - version: 2
   date: '2026-11-18'
@@ -25,6 +25,18 @@ history:
     membership pass of 2026-11-23, under ADR-104's rule: the revised
     manuscript in scratch/manuscripts/governance-of-possibility/ states
     its proposition or uses it as a step, in §13.3. No other change.
+- version: 4
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it. The
+    review's note: Note of 2026-11-18: it lacks an observed reform.
+    CLAIM-1624 supplies a constructed instance, so what is left is a wait.
+    Its premise CLAIM-523 is Active. Needs a LEAD: a documented
+    complaint-channel reform that raised one stage's success and lowered
+    effective correction overall. (LEAD-394 only mentions it.)
 role: thesis
 warrant: interpretive
 defeated_if: >-

@@ -1,6 +1,6 @@
 ---
 number: 119
-status: Proposed
+status: Current
 formerly:
 - SYNTHESIS-tmp69tyj
 title: 'A power law does not identify its mechanism'
@@ -13,7 +13,7 @@ statement: >-
   separation of scales fits a continuous transition approached from below;
   and what survives a change of scale is counted by several effective
   dimensions whose agreement is open
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-11-23'
@@ -21,6 +21,13 @@ history:
     At the synthesis review of 2026-11-23, coverage: added QUESTION-506,
     an in-force entry of the line no account integrated, to the components
     filed after the coverage check. The title is unchanged.
+- version: 3
+  date: '2026-12-07'
+  note: >-
+    Current in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 defeated_if: >-
   A component misstated or misattributed here, with its scope conditions;
   an in-force entry of the formal-apparatus line on power laws, scale-free

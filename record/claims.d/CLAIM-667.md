@@ -1,6 +1,6 @@
 ---
 number: 667
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmppk8g6
 title: 'Governed schema change helps where categories fail'
@@ -9,7 +9,7 @@ statement: >-
   inherited categories are inadequate: with review, rationale and migration,
   letting a collective change its schema improves justified correction more
   than it does without them
-version: 5
+version: 6
 history:
 - version: 1
   date: '2026-11-12'
@@ -46,6 +46,15 @@ history:
     U8–A15: A13 §10 places the claim in a wider set of experiments;
     A15 calls its R12 a generalization of it. The claim is
     unchanged.
+- version: 6
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it. Its
+    untested defeater is carried by LEAD-085, at the owner's ruling:
+    "promote them and move the untested defeaters into LEADs".
 role: thesis
 warrant: empirical
 defeated_if: >-

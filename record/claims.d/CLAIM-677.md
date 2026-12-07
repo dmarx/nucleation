@@ -1,6 +1,6 @@
 ---
 number: 677
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmpbypt7
 title: 'Technology can become compulsory without a rule'
@@ -10,7 +10,7 @@ statement: >-
   adoption, the alternatives left to those who decline it shrink, so the
   freedom an arrangement leaves is measured by what remains open to a
   non-adopter, not by what it lets adopters do
-version: 4
+version: 5
 history:
 - version: 2
   date: '2026-11-13'
@@ -35,6 +35,13 @@ history:
     #918): bears on QUESTION-462, as proposed in the black-sheep
     sections of the line summaries, rechecked and checked against
     ADR-085. No other change.
+- version: 5
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 role: thesis
 warrant: interpretive
 defeated_if: >-

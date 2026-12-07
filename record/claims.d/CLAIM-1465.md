@@ -1,6 +1,6 @@
 ---
 number: 1465
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmp4l9z2
 title: 'A stimulus can capture regulatory precedence without falsifying the signals it outweighs'
@@ -13,7 +13,15 @@ statement: >-
   strengthened competing claim, so that a change in which claims govern is
   distinct from a change in the messages and the two can have the same
   behavioural outcome
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 role: thesis
 warrant: interpretive
 defeated_if: >-

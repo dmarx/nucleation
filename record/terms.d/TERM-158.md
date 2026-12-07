@@ -1,6 +1,6 @@
 ---
 number: 158
-status: Proposed
+status: Active
 formerly:
 - TERM-tmp9lu6c
 title: 'richness'
@@ -9,7 +9,15 @@ statement: >-
   viable ways in which it can recognize possibilities, formulate demands and
   realize responses, in three dimensions that come apart, the
   representational, the functional and the developmental
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". It is a premise of entries a manuscript's argument works in, and
+    the review found nothing on the record against holding it.
 tags:
 - ecology
 - complex-systems

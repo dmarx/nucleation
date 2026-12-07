@@ -2,14 +2,14 @@
 number: 281
 formerly:
 - CASE-tmp07hx9
-status: Proposed
+status: Active
 title: 'Marshmallow task, reliable and unreliable adult'
 statement: >-
   The marshmallow task under a reliable and an unreliable experimenter:
   children who had seen an adult break a promise waited about a quarter as
   long, so the same refusal to wait can be impulsivity or sound judgment
   about the adult, and the same waiting can be self-government or obedience
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-11-17'
@@ -18,6 +18,13 @@ history:
     and Quan, and Sperber and colleagues read; A's figures check, the
     attentional arm is corrected, and 'Anything until read' can be
     narrowed.
+- version: 3
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". It is a premise of entries a manuscript's argument works in, and
+    the review found nothing on the record against holding it.
 standing: documented
 kind: reported-study
 tags:

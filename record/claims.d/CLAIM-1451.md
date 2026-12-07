@@ -1,6 +1,6 @@
 ---
 number: 1451
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmpxl7dc
 title: 'A grammar revision can make an inert distinction consequential'
@@ -12,7 +12,15 @@ statement: >-
   finding produce one, Δ_M = 0 while Δ_M′ > 0, so that changing the grammar
   is a third kind of intervention beside changing an entry and changing a
   relation, one that changes what can become consequential
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 role: thesis
 warrant: empirical
 defeated_if: >-

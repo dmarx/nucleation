@@ -1,6 +1,6 @@
 ---
 number: 1596
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmp3vjy0
 title: 'Operationalizing a distinction frees its use from recalling why'
@@ -13,7 +13,7 @@ statement: >-
   retrieving and re-deriving its rationale, though the choice of which side
   an entry falls on still needs the distinction understood at the moment of
   filing
-version: 2
+version: 3
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -30,6 +30,13 @@ history:
     Carries records-of-inquiry as well, at ADR-085: it bears on
     QUESTION-108, so it takes part in that line's argument. Found by the
     line view's ADR-085 check of 2026-12-02. No other change.
+- version: 3
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 tags:
 - design-rationale
 - epistemology

@@ -1,6 +1,6 @@
 ---
 number: 1652
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmptkuii
 title: "A rule's precedence in a model's context does not settle its effect where the model classifies its applicability"
@@ -14,7 +14,15 @@ statement: >-
   stay intact, so the presence of a rule in a model's context or
   constitution, however high its declared precedence, cannot by itself
   show that the rule governs what the model does
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 role: thesis
 warrant: demonstrated
 defeated_if: >-

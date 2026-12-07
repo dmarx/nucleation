@@ -1,6 +1,6 @@
 ---
 number: 256
-status: Proposed
+status: Active
 formerly:
 - CASE-tmpo7zlu
 title: 'Member and non-member, same harm'
@@ -10,7 +10,7 @@ statement: >-
   fixed, with the person a constituent of the organization in one case and
   affected by the same arrangement without being a constituent in the other,
   to test whether membership adds an obligation
-version: 3
+version: 4
 history:
 - version: 2
   date: '2026-11-15'
@@ -25,6 +25,13 @@ history:
   date: '2026-11-28'
   note: >-
     Dated note of 2026-11-28 from the exchange "Hyper Palatable Foods Explained" (ChatGPT, 2026-11-28), U8–A12. No other change.
+- version: 4
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 standing: stipulated
 kind: thought-experiment
 tags:

@@ -1,6 +1,6 @@
 ---
 number: 1629
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmpc0iug
 title: "Requiring claims in an institution's own categories can disable the standing of claimants who cannot afford the translation"
@@ -12,7 +12,15 @@ statement: >-
   consequential; a cheaper memory or procedure has then changed the
   conditions of standing, so its adequacy cannot be judged by processing
   cost alone
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 role: thesis
 warrant: interpretive
 defeated_if: >-

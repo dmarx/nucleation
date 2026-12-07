@@ -1,6 +1,6 @@
 ---
 number: 1288
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmpjoaj3
 title: 'Reactive work can consume transformative capacity'
@@ -11,7 +11,15 @@ statement: >-
   viable while its capacity to transform itself is consumed, and a standing
   reservation of capacity for transformation, enforced by returning the
   overflow to those whose activity generates it, breaks the loop
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 role: thesis
 warrant: interpretive
 defeated_if: >-

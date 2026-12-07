@@ -1,6 +1,6 @@
 ---
 number: 1136
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmpm9a3z
 title: 'Monitor effects do not outlast the monitor'
@@ -9,13 +9,20 @@ statement: >-
   penalised violations that an on-site monitor brings lasts only while the
   monitor is there, so what added sanction adds to a corporation's conduct
   does not outlast it; the measure counts penalties, not harms weighed
-version: 1
+version: 2
 history:
 - version: 1
   date: '2026-11-23'
   note: >-
     Filed by the lead run of 2026-11-23, as a delegated lead worker, from
     the study's quantitative arm.
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 role: thesis
 warrant: empirical
 defeated_if: >-

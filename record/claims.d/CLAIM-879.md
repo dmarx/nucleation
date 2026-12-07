@@ -1,6 +1,6 @@
 ---
 number: 879
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmpsaql8
 title: 'Earlier irreversibility erodes oversight gradually'
@@ -13,7 +13,7 @@ statement: >-
   automatic suspension the share detected in time, each delaying only what
   it holds, while a pause wins back capacity only by giving up the speed,
   and wins back none when speed also multiplies the volume of actions
-version: 2
+version: 3
 history:
 - version: 1
   date: '2026-11-22'
@@ -27,6 +27,13 @@ history:
     membership pass of 2026-11-23, under ADR-104's rule: the revised
     manuscript in scratch/manuscripts/governance-of-possibility/ states
     its proposition or uses it as a step, in §7.2. No other change.
+- version: 3
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 role: thesis
 warrant: demonstrated
 defeated_if: >-

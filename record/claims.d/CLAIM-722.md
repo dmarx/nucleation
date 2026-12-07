@@ -2,7 +2,7 @@
 number: 722
 formerly:
 - CLAIM-tmpa0wdv
-status: Proposed
+status: Active
 title: 'Unreachable remedy gains no normative power'
 statement: >-
   Succeeding in making a remedy unreachable gains a wrongdoer no normative
@@ -10,7 +10,7 @@ statement: >-
   while the correctability of its fitting remedy falls to zero, and an
   acceptance or settlement reached under the conditions the violation
   created does not by that fact authorize the violation
-version: 3
+version: 4
 history:
 - version: 2
   date: '2026-11-17'
@@ -25,6 +25,13 @@ history:
     #918): carries rightful-power as well, as proposed in the black-
     sheep sections of the line summaries, rechecked and checked against
     ADR-085. No other change.
+- version: 4
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 role: thesis
 warrant: interpretive
 defeated_if: >-

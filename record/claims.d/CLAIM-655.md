@@ -1,6 +1,6 @@
 ---
 number: 655
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmphgjbz
 title: 'Measured demand can move with no taste changing'
@@ -11,7 +11,7 @@ statement: >-
   groups, and when a design drives out the users it serves worst the first
   term alone moves the measured demand toward the design, so a metric can
   improve while the set of people for whom the product works shrinks
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-11-18'
@@ -20,6 +20,13 @@ history:
     ADR-085, which it takes part in: bears_on QUESTION-441
     (organizational-normativity). Found at the line audit of
     2026-11-18. No other change.
+- version: 3
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 role: thesis
 warrant: demonstrated
 defeated_if: >-

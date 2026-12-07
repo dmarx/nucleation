@@ -1,6 +1,6 @@
 ---
 number: 628
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmpkvgmj
 title: 'One configuration serves an indistinct class'
@@ -14,7 +14,7 @@ statement: >-
   disturbance only through its cohomology class, but whether one can be
   selected depends on its edgewise spread, so an agent that reads the
   cohomology class exactly need not be able to select one
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-11-11'
@@ -27,6 +27,13 @@ history:
     circumstances it cannot tell apart share an acceptable
     action', stated for tolerance-bounded compatibility.
     complements adds no line (ADR-085). No other change.
+- version: 3
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 role: thesis
 warrant: demonstrated
 defeated_if: >-

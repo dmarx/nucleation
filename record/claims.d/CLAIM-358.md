@@ -1,6 +1,6 @@
 ---
 number: 358
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmpmr1t8
 title: 'Local accommodation amortizes arbitration'
@@ -11,7 +11,7 @@ statement: >-
   repeated encounters than escalating each instance to a higher-level
   process that mediates or overrides, though local negotiation and the
   relations it needs are not free
-version: 7
+version: 8
 history:
 - version: 2
   date: '2026-10-28'
@@ -58,6 +58,13 @@ history:
     Explained' (ChatGPT, 2026-11-28) cite the claim's accommodation
     and suppression fluencies and list five routes by which visible
     coordination cost falls (CLAIM-1557). No other change.
+- version: 8
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 role: thesis
 warrant: interpretive
 defeated_if: >-

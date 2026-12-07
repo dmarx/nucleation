@@ -1,6 +1,6 @@
 ---
 number: 166
-status: Proposed
+status: Active
 formerly:
 - CASE-tmprl1px
 title: 'Northstar as a multilevel simulation'
@@ -13,7 +13,7 @@ statement: >-
   from fast authorization, and keeping the incident team's records through a
   commander handoff improves the company's estimate of its own state about
   eightfold while barely changing what it does
-version: 3
+version: 4
 history:
 - version: 1
   date: '2026-10-26'
@@ -38,6 +38,13 @@ history:
     Draws on THEORY-142 ("March's members, organizational code and
     turnover (LIT-729, THEORY-142)"). First application of draws_on
     (ADR-095). No other change.
+- version: 4
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 standing: stipulated
 kind: proposed-study
 tags:

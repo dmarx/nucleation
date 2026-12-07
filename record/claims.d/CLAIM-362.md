@@ -1,6 +1,6 @@
 ---
 number: 362
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmpqofon
 title: 'Non-domination is part of authenticity, not all'
@@ -11,7 +11,15 @@ statement: >-
   the lower-level ones already support it or settle their disagreement among
   themselves, and a process that rarely decides keeps access to the roles in
   which it is consequential
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 role: thesis
 warrant: interpretive
 defeated_if: >-

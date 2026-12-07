@@ -1,6 +1,6 @@
 ---
 number: 268
-status: Proposed
+status: Active
 formerly:
 - CASE-tmpqruw9
 title: 'Outside maintainers for mutual maintenance'
@@ -12,7 +12,15 @@ statement: >-
   internal production, the second by less as its delay shrinks, and no
   intervention on state separates the third until the internal pathway is
   cut
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 standing: fictional
 kind: construction
 tags:

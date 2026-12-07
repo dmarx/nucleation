@@ -2,7 +2,7 @@
 number: 284
 formerly:
 - CASE-tmpd0hyp
-status: Proposed
+status: Active
 title: 'Identical harm, different remedies'
 statement: >-
   Identical harm, different remedial assignments: two institutions produce
@@ -11,7 +11,7 @@ statement: >-
   and a separate public authority with jurisdiction and resources can; the
   duty to address the wrong is the same and the corrective paths differ,
   assigned without inventing blame
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-11-17'
@@ -19,6 +19,13 @@ history:
     Reading of Shaw-Young on Miller filed: the capacity ground the
     case calls unread is now on the record in Miller's words, as
     reported, though the 2001 article remains unread.
+- version: 3
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 standing: fictional
 kind: thought-experiment
 tags:

@@ -1,6 +1,6 @@
 ---
 number: 777
-status: Proposed
+status: Active
 formerly:
 - THEORY-tmpzyxwe
 promote_when: >-
@@ -23,7 +23,7 @@ statement: >-
   gradient of T_c stay within a factor of about two of their microscopic
   values, while the others fall by up to about six decades, in three groups
   whose decay is consistent with b^(2y−d) per step for y = 0, −2 and −4
-version: 1
+version: 2
 history:
 - version: 1
   date: '2026-10-20'
@@ -32,6 +32,13 @@ history:
     supplement §§VI–VII, the numerics on which LIT-1254's Eq. 21 rests.
     The decay factors were read from the rendered figure by the reader;
     the paper reports none, and no error bars.
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". It is a premise of entries a manuscript's argument works in, and
+    the review found nothing on the record against holding it.
 tags:
 - information-geometry
 - natural-sciences

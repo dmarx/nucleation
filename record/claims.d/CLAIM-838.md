@@ -1,6 +1,6 @@
 ---
 number: 838
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmpqqngq
 title: 'Directional bias acts at three scales'
@@ -12,7 +12,15 @@ statement: >-
   needed for an order-one cosine or a cone of fixed angle; so discrimination
   can change long before visible clustering, and occupancy curves that
   collapse under κ/√D or κ/D are explained by geometry alone
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". It is a premise of entries a manuscript's argument works in, and
+    the review found nothing on the record against holding it.
 role: thesis
 warrant: demonstrated
 defeated_if: >-

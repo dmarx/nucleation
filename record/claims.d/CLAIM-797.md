@@ -1,6 +1,6 @@
 ---
 number: 797
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmp41gfr
 title: 'High-dimensional geometry is a null baseline'
@@ -11,7 +11,15 @@ statement: >-
   of learned attraction, order or collapse; a thin annulus is not a
   low-dimensional manifold, and meaningful locality may be something
   learning has to produce
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 role: thesis
 warrant: demonstrated
 defeated_if: >-

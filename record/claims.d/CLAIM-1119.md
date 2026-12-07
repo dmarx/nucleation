@@ -1,6 +1,6 @@
 ---
 number: 1119
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmpjvllb
 title: 'Alternative perspectives are legibility regimes'
@@ -12,7 +12,15 @@ statement: >-
   and keeping a perspective able to do this means keeping its practices,
   expertise, channels and capacity for work, not only an archive of its
   ideas
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 role: thesis
 warrant: interpretive
 defeated_if: >-

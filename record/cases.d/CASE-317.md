@@ -1,6 +1,6 @@
 ---
 number: 317
-status: Proposed
+status: Active
 formerly:
 - CASE-tmpgustv
 title: 'Coupled meaning–influence model run'
@@ -12,7 +12,7 @@ statement: >-
   update made to about 0.05 under scoring by each demand's own residual;
   step size, noise and conditioning move it less, and the best fixed
   weighting chosen in hindsight does as well as the second rule
-version: 1
+version: 2
 history:
 - version: 1
   date: '2026-11-22'
@@ -20,6 +20,13 @@ history:
     Filed 2026-11-22 by the assistant, carrying out LEAD-081 at the owner's
     triage of leads it could handle on its own. The code, tests and result
     files are committed beside it under scratch/studies/lead-081/.
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 standing: documented
 kind: executed-study
 tags:

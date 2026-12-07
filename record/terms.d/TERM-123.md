@@ -1,6 +1,6 @@
 ---
 number: 123
-status: Proposed
+status: Active
 formerly:
 - TERM-tmp169d8
 title: 'exploitation'
@@ -10,7 +10,7 @@ statement: >-
   resources or standing, violate a standard declared with the judgment, so
   that with the arrangement, the beneficiary, the party exploited and the
   standard fixed the verdict can be false
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-11-15'
@@ -21,6 +21,13 @@ history:
     is in the part of the line on what wholes and parts owe and claim.
     No relation supplies organizational-normativity to it (ADR-085).
     No other change.
+- version: 3
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 tags:
 - ethics
 - society-and-governance

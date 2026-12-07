@@ -1,6 +1,6 @@
 ---
 number: 757
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmp5vg7p
 title: 'Relief''s deadline turns on how capacity is lost'
@@ -14,7 +14,7 @@ statement: >-
   point, and only an intervention that renews what was used up, such as
   reinitializing units, does, at any point; the evidence read so far fits
   the second
-version: 4
+version: 5
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -54,6 +54,13 @@ history:
     whose first line is realizability, so it takes part in that line's
     argument. Applied in the ADR-085 sweep of 2026-12-02, which brought
     the record into line with the rule. No other change.
+- version: 5
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 tags:
 - learning-theory
 - representation-learning

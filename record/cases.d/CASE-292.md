@@ -1,6 +1,6 @@
 ---
 number: 292
-status: Proposed
+status: Active
 formerly:
 - CASE-tmpnrxpi
 title: 'Uber automated-vehicle crash, Tempe 2018'
@@ -11,7 +11,7 @@ statement: >-
   distraction the probable cause and the company's safety culture, which had
   removed the second operator and left automation complacency unaddressed, a
   contributing one
-version: 5
+version: 6
 history:
 - version: 2
   date: '2026-11-18'
@@ -36,6 +36,13 @@ history:
   note: >-
     A dated note added: the prosecution read for LEAD-189, which the
     case had left unread. No change of status or title.
+- version: 6
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 standing: documented
 kind: specimen
 tags:

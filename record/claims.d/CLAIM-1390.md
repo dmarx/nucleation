@@ -1,6 +1,6 @@
 ---
 number: 1390
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmpc4o6j
 title: 'Alignment can be distributed across a governed organization'
@@ -14,7 +14,15 @@ statement: >-
   sole locus of normative competence; this complements alignment of the
   model and its control, and needs enforcement a record of representations
   does not supply
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 role: thesis
 warrant: interpretive
 defeated_if: >-

@@ -1,6 +1,6 @@
 ---
 number: 330
-status: Proposed
+status: Active
 formerly:
 - CASE-tmpjw1l1
 title: 'Fed rate decisions as two perspectives'
@@ -13,7 +13,7 @@ statement: >-
   of holding prevails in two, ambivalence is shown only for Burns's tenure
   and 1980–81 and only under some readings, and no persistence or resumption
   can be read
-version: 1
+version: 2
 history:
 - version: 1
   date: '2026-11-22'
@@ -23,6 +23,13 @@ history:
     procedure (CLAIM-899) run in this session; scripts and small
     results are committed under scratch/studies/lead-041/, the downloads
     are not.
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 standing: documented
 kind: executed-study
 tags:

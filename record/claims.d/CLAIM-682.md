@@ -1,6 +1,6 @@
 ---
 number: 682
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmpkjv7u
 title: 'Three-condition test for dominating dependence'
@@ -12,7 +12,7 @@ statement: >-
   protection, influence, challenge or justified withdrawal; this is a test
   for domination by an arrangement's controllers, not for every unfreedom,
   and impersonal constraint that no one holds is outside it
-version: 6
+version: 7
 history:
 - version: 2
   date: '2026-11-13'
@@ -56,6 +56,13 @@ history:
     Joins the work governance-of-becoming under ADR-104's rule, as
     stated or used in A49 Article 9 abstract (ADR-147). No change
     of title or status.
+- version: 7
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 role: thesis
 warrant: interpretive
 defeated_if: >-

@@ -1,6 +1,6 @@
 ---
 number: 1931
-status: Proposed
+status: Active
 formerly:
 - THEORY-tmpeq8z1
 title: 'Oversight counts only if it can keep pace'
@@ -13,7 +13,7 @@ statement: >-
   so that it comes before harm becomes irreversible, and where oversight
   cannot keep pace the agent's authority, scope or velocity should be
   reduced
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-11-18'
@@ -30,6 +30,13 @@ history:
     approver sees the substance and has the authority, time and
     practical ability to reject or stop, and an agent's speed is limited
     to what that oversight can review"
+- version: 3
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 tags:
 - society-and-governance
 - philosophy-of-technology

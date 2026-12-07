@@ -1,6 +1,6 @@
 ---
 number: 1234
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmp5fv9h
 title: 'Nucleation''s misfits were answered by generalizing'
@@ -10,7 +10,15 @@ statement: >-
   record: of the 22 decisions dated from Nucleation's first decision on, 17
   name Nucleation, so the evidence of generality is that its misfits were
   answered by generalizing, not that none arose
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 role: thesis
 warrant: interpretive
 defeated_if: >-

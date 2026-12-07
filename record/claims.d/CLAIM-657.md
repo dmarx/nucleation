@@ -1,6 +1,6 @@
 ---
 number: 657
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmpljkzy
 title: 'Two non-censoring routes to normative ignorance'
@@ -12,7 +12,7 @@ statement: >-
   needs deliberate suppression, and both differ from the counter-corrective
   weakening of the channels through which challenge succeeds, so that they
   should not be conflated in attributing responsibility
-version: 3
+version: 4
 history:
 - version: 2
   date: '2026-11-17'
@@ -29,6 +29,13 @@ history:
     Joins the work governance-of-becoming under ADR-104's rule, as
     stated or used in A49 Article 6 abstract, §5 (ADR-147). No
     change of title or status.
+- version: 4
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 role: thesis
 warrant: interpretive
 defeated_if: >-

@@ -2,7 +2,7 @@
 number: 721
 formerly:
 - CLAIM-tmp8wki5
-status: Proposed
+status: Active
 title: 'Competence restrictions confirm themselves'
 statement: >-
   Where competence is kept by use and lost with disuse, and a restriction is
@@ -10,7 +10,7 @@ statement: >-
   of competence lowers the competence it waits for, so that unless the
   restricting party supplies a route to practice or training, the
   restriction produces the evidence for its own continuation
-version: 3
+version: 4
 history:
 - version: 2
   date: '2026-11-18'
@@ -23,6 +23,13 @@ history:
     Joins the work capability-restraint-relational-freedom
     (ADR-104), the owner's manuscript from the exchange "Assess
     Depp Heard Abuse": A49 §8.1 states its proposition. No other change.
+- version: 4
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 role: thesis
 warrant: interpretive
 defeated_if: >-

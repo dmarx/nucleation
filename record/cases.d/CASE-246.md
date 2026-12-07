@@ -1,6 +1,6 @@
 ---
 number: 246
-status: Proposed
+status: Active
 formerly:
 - CASE-tmp34j9u
 title: 'Exit-driven drift toy'
@@ -10,7 +10,15 @@ statement: >-
   where the practice harms one group, whose members complain and leave at a
   rate rising with it, raises the practice from 0.05 to 0.223 as that
   group's share falls from 0.30 to 0.18, with no act against complaint
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 standing: stipulated
 kind: construction
 tags:

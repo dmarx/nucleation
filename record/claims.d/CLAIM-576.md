@@ -1,6 +1,6 @@
 ---
 number: 576
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmpisvzb
 title: 'A system is its process repertoire'
@@ -12,7 +12,7 @@ statement: >-
   existing transformation affordable, observational or computational
   capability makes an existing possibility discoverable or controllable, and
   a change of architecture alters which transformations are possible
-version: 4
+version: 5
 history:
 - version: 2
   date: '2026-11-11'
@@ -43,6 +43,15 @@ history:
     owner's manuscript from the exchange "Topological protection
     explained": A43 §4.1 and §4.2 state its proposition. No other
     change.
+- version: 5
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it. Its
+    untested defeater is carried by LEAD-tmpmvkpj, at the owner's ruling:
+    "promote them and move the untested defeaters into LEADs".
 role: thesis
 warrant: interpretive
 defeated_if: >-

@@ -1,6 +1,6 @@
 ---
 number: 713
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmpyjzi8
 title: 'Moral commitment is an exploitable resource'
@@ -11,7 +11,7 @@ statement: >-
   party, without deception, coercion or any unreasonable choice by the
   party, and an institution can come to run on what it so avoids paying,
   with the burden falling hardest on its most conscientious members
-version: 11
+version: 12
 history:
 - version: 2
   date: '2026-11-16'
@@ -78,6 +78,13 @@ history:
     Explained' (ChatGPT, 2026-11-28) prices the claim's burden by
     stage of correction and adds a depletion hypothesis, filed as
     CLAIM-1558, which rests on this claim. No other change.
+- version: 12
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 role: thesis
 warrant: interpretive
 defeated_if: >-

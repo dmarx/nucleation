@@ -2,7 +2,7 @@
 number: 719
 formerly:
 - CLAIM-tmp69o4u
-status: Proposed
+status: Active
 title: 'First-order responsiveness is not second-order'
 statement: >-
   An institution can be reliably responsive to reasons within its governing
@@ -11,7 +11,7 @@ statement: >-
   responsiveness at the first order is no evidence of responsiveness at the
   second; identical decisions can come from different capacities to be
   governed by reasons
-version: 3
+version: 4
 history:
 - version: 2
   date: '2026-11-18'
@@ -27,6 +27,13 @@ history:
     manuscript from the exchange "Explain First Contact RL": A48 §4.1 uses
     its distinction between recognized problems and revising the
     categories. No other change.
+- version: 4
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 role: thesis
 warrant: interpretive
 defeated_if: >-

@@ -1,6 +1,6 @@
 ---
 number: 86
-status: Proposed
+status: Current
 formerly:
 - SYNTHESIS-tmprfpxq
 title: 'Precommitment curbs capture only conditionally'
@@ -12,7 +12,15 @@ statement: >-
   couplings would and adds a slow mode they cannot, and feasibility,
   aggregation and epistemic coordination are separate obstructions of which
   a commitment protocol fixes only timing
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Current in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, so its wording is adopted,
+    and the review found nothing on the record against holding it.
 defeated_if: >-
   A component misstated or misattributed here; an in-force component of
   the capture part of the formal-apparatus line left out without a reason
