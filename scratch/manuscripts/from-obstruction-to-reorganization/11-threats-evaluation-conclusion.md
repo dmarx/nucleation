@@ -55,7 +55,7 @@ Sample the source exchanges and readings filed before each period. Have independ
 
 ### 19.3 Governed and ungoverned schema change
 
-CASE-253 (Proposed) crosses fixed against modifiable schemas with informal against explicit governance, for agents keeping a record. It tests CLAIM-667: governance raises the value of modifiability where inherited categories are inadequate. It also tests its secondary prediction, CLAIM-665: on routine tasks, governance adds cost and no benefit. The record has rejected one outside study as support for CLAIM-667 (ARG-098), so the hypothesis has no evidence behind it yet. Two further designs separate improving the record from improving the improver:
+CASE-253 (Proposed) crosses fixed against modifiable schemas with informal against explicit governance, for agents keeping a record. It tests CLAIM-667: governance raises the value of modifiability where inherited categories are inadequate. It also tests its secondary prediction, CLAIM-665: on routine tasks, governance adds cost and no benefit. The record has rejected one outside study as support for CLAIM-667, whose acceptance gate is governance's rival rather than governance (CLAIM-tmpei2nw), so the hypothesis has no evidence behind it yet. Two further designs separate improving the record from improving the improver:
 
 - CASE-254, which diagnoses before repairing;
 - CASE-255, which compares improvers across generations.

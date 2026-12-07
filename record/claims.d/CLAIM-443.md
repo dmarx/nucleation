@@ -236,7 +236,7 @@ A5 §8's third candidate (ChatGPT, 2026-11-28), "**Standing authority in reflexi
 
 ## Note of 2026-11-28: the exchange "Hyper Palatable Foods Explained", U10–A16
 
-<!-- inactive-ok-file: CASE-437 CLAIM-1549 — Proposed, Deferred, Unfetched or new; cited in this note from the exchange "Hyper Palatable Foods Explained" -->
+<!-- inactive-ok-file: CASE-437 — Proposed, Deferred, Unfetched or new; cited in this note from the exchange "Hyper Palatable Foods Explained" -->
 
 A16 §7 (ChatGPT) cites this claim's learned prior over governing relations as the analogue of what constituents learn about speaking up: "Psychological safety might similarly involve learned expectations about the future consequences of communicative acts", so that "Organizational history can be preserved in the dispositions of constituents long after the institutional arrangements responsible for those dispositions have been formally altered." An analogy, not an application of this claim's mechanism: the learned quantity in A16's model ([CASE-437](../cases.d/CASE-437.md)) is a constituent's expected risk and impact, not a prior over which process governs. Run, that model's memory of a punitive history is transient ([CLAIM-1549](CLAIM-1549.md)). The reading is the assistant's (Claude, in this session). No status change.
 

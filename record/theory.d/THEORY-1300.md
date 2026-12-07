@@ -49,7 +49,7 @@ summary: >-
   "Deliberately" also does work: inhibition can be wholly subpersonal.
 ---
 <!-- inactive-ok-file: ARG-051 CLAIM-355 THEORY-064 — Proposed or Open; the question, inference and neighbours this reading bears on, cited as open -->
-<!-- inactive-ok-file: THEORY-2264 THEORY-2265 THEORY-2266 — new in this filing and Proposed or Rejected; the readings of LEAD-141, cited as open -->
+<!-- inactive-ok-file: THEORY-2264 THEORY-2265 — new in this filing and Proposed or Rejected; the readings of LEAD-141, cited as open -->
 
 # THEORY-1300: Mind-wandering hides veto, doesn't remove it
 

@@ -26,7 +26,6 @@ summary: >-
 
 <!-- inactive-ok-file: THEORY-521 CLAIM-812 — Proposed or new, or a Deferred work registered from the exchange and not yet read -->
 <!-- inactive-ok-file: THEORY-2148 THEORY-2149 CLAIM-804 — Proposed; readings and a claim of 2026-11-21 cited in the dated note -->
-<!-- inactive-ok-file: THEORY-2157 — Proposed or Rejected entries filed on 2026-11-21 from the exchange "Rich Get Richer Power Laws" and from the readings of its works, or Deferred works not yet read -->
 
 # QUESTION-510: What replaces singular learning theory's fixed-dimension asymptotics, n → ∞ with the parameter count held fixed, when width or parameter count grows in proportion to the data, and does a learning coefficient estimated in that regime still measure the singular geometry?
 

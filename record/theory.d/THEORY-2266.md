@@ -1,6 +1,6 @@
 ---
 number: 2266
-status: Proposed
+status: Active
 formerly:
 - THEORY-tmpseev1
 promote_when: >-
@@ -18,7 +18,17 @@ statement: >-
   prefrontal cortex, with the montage of the original study, does not raise
   reported mind-wandering in a sustained-attention task, and the original
   positive result was most likely a false positive
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Promoted to Active on 2026-12-07 by the assistant's judgement of
+    stability, at the owner's word that promote_when is a guide and the
+    record decides for itself whether a reading is stable: the record
+    sides with it: CLAIM-tmp6x6bd holds that the original effect failed
+    this pre-registered three-lab replication, so THEORY-2264 stays
+    Proposed as its rival. Its promote_when is not met as written.
 tags:
 - neuroscience
 - cognition

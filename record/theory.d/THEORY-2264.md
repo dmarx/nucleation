@@ -39,7 +39,7 @@ summary: >-
   thought or control, which was not measured, and so it is not a test of
   Metzinger's H1, which the 2017 chapter ([LIT-1945](../literature.d/LIT-1945.md), p. 14) cited it for.
 ---
-<!-- inactive-ok-file: THEORY-2265 THEORY-2266 — new in this filing and Proposed; the readings and the support verdict, cited as open -->
+<!-- inactive-ok-file: THEORY-2265 — new in this filing and Proposed; the readings and the support verdict, cited as open -->
 <!-- inactive-ok-file: THEORY-1300 — Proposed; Metzinger's account, cited as open -->
 
 # THEORY-2264: Frontal tDCS raises mind-wandering

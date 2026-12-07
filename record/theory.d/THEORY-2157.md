@@ -1,6 +1,6 @@
 ---
 number: 2157
-status: Proposed
+status: Active
 formerly:
 - THEORY-tmpousrw
 title: 'LLC estimator is only calibrated in linear nets'
@@ -20,7 +20,17 @@ promote_when: >-
   at one scale or more, with γ and β* as stated; and the App. D conjecture
   confirmed as still unproved in the paper's latest version (a proof would
   change the title).
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Promoted to Active on 2026-12-07 by the assistant's judgement of
+    stability, at the owner's word that promote_when is a guide and the
+    record decides for itself whether a reading is stable: its statement
+    describes the estimator and what the paper calibrates, including that
+    convergence is only conjectured, and the paper was read. Its
+    promote_when is not met as written.
 tags:
 - learning-theory
 - loss-landscapes

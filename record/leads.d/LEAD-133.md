@@ -54,7 +54,7 @@ Readings that show commitment exploited by design test [CLAIM-713](../claims.d/C
 [CLAIM-703](../claims.d/CLAIM-703.md).
 
 ## Note of 2026-11-22: carried out; works not reached, the argument filed
-<!-- inactive-ok-file: ARG-210 THEORY-1985 THEORY-1979 — Rejected, Proposed; the argument filed and the two readings it starts from -->
+<!-- inactive-ok-file: ARG-210 — Rejected, Proposed; the argument filed and the two readings it starts from -->
 
 Carried out on a branch cut from staging. The four works were
 route-checked again; all remain Unfetched, and none was reached:
