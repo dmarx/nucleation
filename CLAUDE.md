@@ -159,7 +159,7 @@ upload or a work, and for reading registered works. Its steps are the
 view over its argument kept in `scratch/manuscripts/<work>/`. Its steps are
 the `write-manuscript` skill (`.claude/skills/write-manuscript/SKILL.md`).
 
-ADR-tmp0ao99 holds that an entry worked into a manuscript's argument is
+[ADR-tmp0ao99](record/decisions.d/ADR-tmp0ao99.md) holds that an entry worked into a manuscript's argument is
 held, and is promoted unless the record says otherwise. Its steps are the
 `promotion-review` skill (`.claude/skills/promotion-review/SKILL.md`).
 

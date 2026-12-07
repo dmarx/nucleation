@@ -27,8 +27,8 @@ summary: >-
 The four manuscripts in the repository cite 909 entries that are still
 Proposed: 558 claims, 107 cases, 78 THEORYs, 70 syntheses, 52 terms, 38
 arguments and 6 distinctions. About 680 of them say their wording is
-another assistant's, and adopting it is the owner's call (ADR-068).
-ADR-179 made Proposed mean doubt, not provenance, but it governs filing;
+another assistant's, and adopting it is the owner's call ([ADR-068](ADR-068.md)).
+[ADR-179](ADR-179.md) made Proposed mean doubt, not provenance, but it governs filing;
 it did not say when the doubt on entries filed before it lifts. Earlier on
 2026-12-07 the owner promoted six THEORYs whose claims a manuscript used,
 on the reasoning that use is a signal of holding and that promote_when is
@@ -43,7 +43,7 @@ wider pass: "yes and yes, go ahead".
 
 1. **Manuscript use is adoption.** An entry the owner has worked into a
 manuscript's argument (cited in its draft sections, outline, method or
-apparatus, the text ADR-178 reads for membership) is held by the record,
+apparatus, the text [ADR-178](ADR-178.md) reads for membership) is held by the record,
 and its wording is adopted, whoever wrote it.
 2. **A promotion review promotes it unless the record says otherwise.** The
 record says otherwise when an objection stands unanswered; a dated note
@@ -64,7 +64,7 @@ a history entry naming the review.
 - **Adopt each entry one by one.** What the record has done; 909 entries
 remain.
 - **Promote by script alone.** The script cannot read a dated note or tell
-an answered objection from an open one (ADR-181).
+an answered objection from an open one ([ADR-181](ADR-181.md)).
 - **Review every Proposed entry now.** The owner chose the manuscript-cited
 entries first, which bounds the pass and tests the method.
 
