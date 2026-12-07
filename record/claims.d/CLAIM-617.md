@@ -114,10 +114,6 @@ study that would test the claim.
 ## Note of 2026-11-19: Krohn and Weninger, read
 A parallel ([NOTE-2140](../notes.d/NOTE-2140.md)): participants' acts of reference may produce the community referred to, as judgements of legitimacy are here said to produce succession.
 
-## Note of 2026-11-20: what holds it back
-
-The claim is causal, and its ground [CASE-223](../cases.d/CASE-223.md) is a proposed study that has not been run ([LEAD-185](../leads.d/LEAD-185.md)): verdicts measured apart from the move and timed against it, with cost and incentive controlled. Its instances are A's reports, unverified. Until it is run, [ARG-067](../arguments.d/ARG-067.md)'s finding stands that the Freenode move is expected under [CLAIM-329](CLAIM-329.md)'s criterion alone, with no causal work done by the verdicts, which is the restatement half of the defeat condition.
-
 ## Note of 2026-11-23: the study run on public records
 
 <!-- inactive-ok-block: CLAIM-1067 CLAIM-1154 — new, Proposed; the run and its two readings -->

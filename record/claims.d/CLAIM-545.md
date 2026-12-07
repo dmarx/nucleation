@@ -259,14 +259,6 @@ A10 also proposed an "accommodation-profile set" of tolerances, cost bearers, le
 
 The wording of the axes is A's, sharpened by the reader; adopting them is the owner's call. No status changes.
 
-## Note of 2026-11-06: what holds it back
-
-Three premises are Proposed, [CLAIM-354](CLAIM-354.md), [CLAIM-404](CLAIM-404.md) and [CLAIM-533](CLAIM-533.md), and so are [TERM-100](../terms.d/TERM-100.md) and [TERM-086](../terms.d/TERM-086.md), which it uses. Its other premises are Active, [CLAIM-523](CLAIM-523.md) among them since this review.
-
-## Note of 2026-11-06: what holds it back
-
-[CLAIM-354](CLAIM-354.md) and [CLAIM-533](CLAIM-533.md) are Active since the twenty-seventh status review, and [CLAIM-404](CLAIM-404.md) and [TERM-100](../terms.d/TERM-100.md) are Active too, [CLAIM-404](CLAIM-404.md) since the twenty-eighth; so of what the note above names, only [TERM-086](../terms.d/TERM-086.md) remains unheld, and the claim waits on it alone.
-
 ## Note of 2026-11-07: dynamical subordination, from "Individuation, Possibility, and Disposition"
 
 A12 §4.3 of the exchange (2026-11-06 to 07) names "**dynamical subordination**: the degree to which one process controls another process's accessible rhythms, amplitudes, or responses", and says the oscillator setting "separates the *location of control* from its *legitimacy* and from the *capacity being controlled*". That is a dynamical reading of this claim's domination clause, with one difference: A's measure is control exercised, while this claim's domination is a capacity, used or not. A's caveat, "The dynamics alone do not establish the normative relationship", is kept in [CLAIM-616](CLAIM-616.md) and [CASE-225](../cases.d/CASE-225.md). Leaves the claim as it was; no status change.
@@ -388,7 +380,6 @@ A93 §2 calls Schlager and Ostrom's split of operational from collective-choice 
 No status changes.
 
 ## Note of 2026-11-24: the exchange 'Memes, Contracts, and Systemic Normativity', A42 §16
-
 
 A42 §16, on the owner's U27 ([CLAIM-1251](CLAIM-1251.md)), carries this claim outward:
 "**Freedom can involve effective participation in determining the

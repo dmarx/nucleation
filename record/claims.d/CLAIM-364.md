@@ -183,16 +183,6 @@ behaviour and cost and part only under intervention or in their history,
 with the defeat condition it already had. It undercuts the argument and no
 longer objects to [CLAIM-362](CLAIM-362.md), which it never said fails.
 
-## Note of 2026-10-30: what holds it back
-
-The title's "part only" is a universal its ground, [THEORY-1118](../theory.d/THEORY-1118.md), does not
-carry: the manipulation argument shows only that installed structure can
-meet a present-structure condition, and the body's tests are A45's list,
-not a proof that no other mark exists. A narrowing to "can coordinate" and
-"need not part except" was drafted in the nineteenth status review, but
-promoting it would reject [ARG-030](../arguments.d/ARG-030.md) on the authenticity line, set aside on
-2026-10-05, whose reopening is the owner's call.
-
 ## Note of 2026-11-04: imposed against negotiated tolerances, from "Organizational Nucleation and SLT"
 
 **A10 §5's case.** A10 §5, after the owner's U10, proposed a case that is this objection with tolerances made explicit:
@@ -207,10 +197,6 @@ promoting it would reject [ARG-030](../arguments.d/ARG-030.md) on the authentici
 **What A10 adds.** Only the object that differs: *who sets the tolerances* and whether they can be reopened. That ties this objection to [CLAIM-534](CLAIM-534.md)'s allocation part and to the note of 2026-11-03 on [CLAIM-545](CLAIM-545.md). A10's own measures were "whether the requirement becomes legible, whether it can influence decisions, whether a fitting revision is attempted, who bears its cost, and whether the system can restore coordination afterward."
 
 The case is not filed separately. No status changes.
-
-## Note of 2026-11-06: what holds it back
-
-Rechecked after [CLAIM-534](CLAIM-534.md) went Active and [CLAIM-545](CLAIM-545.md)'s grounds were corrected (2026-11-06). Neither bears on what holds it. Promoting the drafted narrowing would still reject [ARG-030](../arguments.d/ARG-030.md) on the authenticity line, whose reopening is the owner's call (note of 2026-10-30).
 
 ## Note of 2026-11-17: an institutional instance, from "Assess Depp Heard Abuse"
 <!-- inactive-ok-file: CLAIM-710 — Proposed or Open; filed from the first share of the same exchange (PR 510) and reconciled with this filing on 2026-11-18 -->

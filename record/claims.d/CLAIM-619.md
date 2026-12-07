@@ -233,10 +233,6 @@ a control, so it cannot show that a credible challenge causally lowers the
 chance of effective future challenge. Filed as `corroborates`. Chapters 1
 and 2 are the next reading. No status change.
 
-## Note of 2026-11-18: what holds it back
-
-It is stated in [TERM-118](../terms.d/TERM-118.md), which is not adopted: the term's settle condition, that every use of "disposition" says which bearer and which sense, is unmet in [ARG-069](../arguments.d/ARG-069.md), which leaves its bearer open, in [ARG-059](../arguments.d/ARG-059.md), which still calls this claim a fink of the disposition to be corrected though the term's finking row and this claim's version 2 say the diagnostic does not establish one, and in [CLAIM-697](CLAIM-697.md), which names its bearer but not its sense. Its premises [CLAIM-402](CLAIM-402.md) and [CLAIM-406](CLAIM-406.md) and its grounds are held, and no objection is filed.
-
 ## Note of 2026-11-28: the exchange "Hyper Palatable Foods Explained", U10–A16
 
 <!-- inactive-ok-file: CLAIM-1553 — Proposed, Deferred, Unfetched or new; cited in this note from the exchange "Hyper Palatable Foods Explained" -->

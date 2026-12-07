@@ -185,22 +185,6 @@ settles. Two consequences for this claim:
 
 The bearing is the assistant's reading. Neither paper is about arguments.
 
-## Note of 2026-10-30: what holds it back
-
-The test its own text names has not been run. No stretch of exchanges in
-the record has its turns per filed entry ([CASE-183](../cases.d/CASE-183.md)'s measure) set against
-the drift the workbench records for it, and there is no slow or
-differently anchored exchange to compare with the translation exchange.
-[ARG-028](../arguments.d/ARG-028.md), which would carry the measures to this claim, is Proposed.
-
-## Note of 2026-11-18: what holds it back
-
-Rechecked after [CASE-183](../cases.d/CASE-183.md)'s revision of 2026-11-07: inbound references per
-code are now counted, turns per filed entry still are not. The test this
-claim's text names, turns per filed entry set against the drift the
-workbench records for each stretch, has not been run, there is still no slow
-or differently anchored exchange to compare, and [ARG-028](../arguments.d/ARG-028.md) is still Proposed.
-
 ## Note of 2026-11-20: arrival against anchoring as a queue
 
 [CLAIM-777](CLAIM-777.md) models this claim's ratio. With ideas arriving at rate λ,

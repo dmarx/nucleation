@@ -219,16 +219,6 @@ revise the governing standards, [CLAIM-025](CLAIM-025.md)'s third capacity and t
 among processes. The two complement each other, and both answer
 [QUESTION-092](../questions.d/QUESTION-092.md).
 
-## Note of 2026-10-29: what holds it back
-
-[CLAIM-485](CLAIM-485.md), which says what this claim's endogeneity contributes and whose
-distinction this claim's narrowing adopts, is Active since the twelfth
-status review, grounded on what Kahl proposes ([THEORY-1165](../theory.d/THEORY-1165.md)), and it
-answers [QUESTION-092](../questions.d/QUESTION-092.md). Every premise of this claim is held and no
-objection to it is live. What remains is its own promotion: it is the
-record's central thesis about the self, and whether it is promoted is the
-next pass's question for the owner.
-
 ## Note of 2026-10-29: promoted
 
 The thirteenth status review decided the question the note above left

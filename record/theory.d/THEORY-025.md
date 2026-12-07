@@ -120,17 +120,6 @@ Robeyns ([LIT-287](../literature.d/LIT-287.md)) makes conversion one of the eigh
 - [LIT-146](../literature.d/LIT-146.md) treats Nussbaum's capabilities as a value theory for animals.
 - [THEORY-411](THEORY-411.md) states what Sen puts in place of the metrics this account rejects: weights left to public reasoning, and a partial ordering where admissible weightings agree.
 
-## Note of 2026-10-29: what holds it back
-
-Its promote_when is unmet: the resourcist reply (Pogge 2002, or Rawls on
-special needs) is unread, so whether a resource index specified without
-reference to individual conversion can register the contented disabled
-person's claim is untested here, and no controlled comparison showing
-income and achieved functionings coming apart at the individual level
-has been read. It could be narrowed to Sen's argument, which is held
-first-hand in [NOTE-258](../notes.d/NOTE-258.md), keeping the wide form as a Proposed THEORY under
-[ADR-047](../decisions.d/ADR-047.md)'s kind 1, if a claim comes to need only that.
-
 ## Note of 2026-11-13: readings for the exchange "Analyze technological civilization trap"
 
 Sen's 1985 Tanner Lectures ([THEORY-1845](THEORY-1845.md)) give a first-hand statement of this reading's negative thesis: opulence fails as the standard because commodities convert into living conditions differently with metabolism, illness, climate and custom (the richer but parasite-ridden person more undernourished than the poorer one). They do not give the resourcist reply this entry's promote_when asks for. Marcuse's false needs, through Farr ([THEORY-1849](THEORY-1849.md)), are kin to adaptive preferences, produced by social interests, not deprivation. No status change.

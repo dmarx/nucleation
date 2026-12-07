@@ -177,15 +177,6 @@ prevailing one's. The asymmetry of the kind clause goes the same way:
 both saliences rank states by their bearing on their own process's
 concerns.
 
-## Note of 2026-10-29: what holds it back
-
-Its "so" clause asserts the wanting–liking dissociation, which its one
-Proposed ground, [THEORY-893](../theory.d/THEORY-893.md), holds only through Berridge and Kringelbach's
-review. Its third defeater is untested: whether the relapsing addict's
-goal-conduciveness appraisal, measured apart from choice, is positive at
-the moment of taking, which [NOTE-1109](../notes.d/NOTE-1109.md) says the paper does not report; the
-record's only answer is [CLAIM-437](CLAIM-437.md)'s relativized sign, which is Proposed.
-
 ## Note of 2026-12-06: the addict's "goal", reread (the assistant's)
 
 The claim keeps the sign right for the addict who gets the drug and

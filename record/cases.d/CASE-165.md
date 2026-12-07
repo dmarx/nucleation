@@ -409,15 +409,6 @@ one on the model's form.
 
 The case is unchanged: its title, standing and status stand.
 
-## Note of 2026-10-30: what holds it back
-
-The title's third clause, that having a capacity and using it are "not
-identified from the outputs", is qualified by this case's note of
-2026-10-27 (later): under a prior on the activation the data favour "not
-held" over "held and unused", weakly. The clause needs narrowing to the
-confounds that are exact (absorption into the private map, co-occurring
-features identified only in sum) before the case can be promoted.
-
 ## Note of 2026-11-04: Gershman, Blei & Niv, "Context, learning, and extinction", read
 
 Gershman, Blei & Niv (2010), [LIT-2011](../literature.d/LIT-2011.md), read in [NOTE-1547](../notes.d/NOTE-1547.md), use the mixture counterpart of this case's latent-feature prior: a Chinese restaurant process rather than an Indian buffet, one cause per observation rather than several features. They set the product-style alternative aside for conditioning (pp. 204–205), so their success with a mixture says nothing against a feature allocation here, where members' activity can reflect several perspectives at once. It leaves open what distinguishes the two in data. No status changes.

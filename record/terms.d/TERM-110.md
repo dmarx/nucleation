@@ -161,10 +161,6 @@ In the constructed [CASE-200](../cases.d/CASE-200.md), any cut on unspent funds 
 
 [CLAIM-577](../claims.d/CLAIM-577.md) gives a ratchet's effect on reachability in its pure form: a budget set to last period's peak spending falls to the holding cost and stays there, so every transition that needs reconfiguration slack is lost without any choice to give it up. No status changes.
 
-## Note of 2026-11-06: what holds it back
-
-No claim of the record's own is stated in it, its settle condition, and Freixas, Guesnerie and Tirole ([LIT-2062](../literature.d/LIT-2062.md)) are Unfetched; [CLAIM-577](../claims.d/CLAIM-577.md) left its uses because its spend-matching organization does not anticipate the rule. Its uses now say which part they mean: [TERM-106](TERM-106.md) and [CASE-200](../cases.d/CASE-200.md) cite its revision rule alone.
-
 ## Note of 2026-11-06: Gerardi and Maestri, read
 
 The full reading ([NOTE-1599](../notes.d/NOTE-1599.md) v2) supports "It can stop learning altogether". Both quotations are the abstract's, verbatim. The mechanism is Lemma 3, checked from the journal's supplement: once the parties are patient enough, no pair of contracts both separates the two types and keeps both employed. [THEORY-1378](../theory.d/THEORY-1378.md) is now Active. No status changes; what holds the term back is unchanged.

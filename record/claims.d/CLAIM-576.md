@@ -157,10 +157,6 @@ needs.
   repertoires are defined beyond the composition of processes
   ([CLAIM-563](CLAIM-563.md)).
 
-## Note of 2026-11-06: what holds it back
-
-[CLAIM-583](CLAIM-583.md), narrowed and promoted at this review, shows that the compatibility complex does not carry reachability; its two systems have different sets of configurations, and with a fixed move rule the configurations and their moves do carry it, so it does not show what "The state space is not enough" draws from it. No comparison is on file that the repertoire makes and a costed configuration space with its moves ([TERM-114](../terms.d/TERM-114.md)) does not, which is what the first and novelty clauses of the defeat condition ask, and the observational way is held only through [CASE-194](../cases.d/CASE-194.md), which is Proposed.
-
 ## Note of 2026-11-07: a feature flag against a release, from "Individuation, Possibility, and Disposition"
 
 A, at A32 §8 of the exchange "Individuation, Possibility, and Disposition" (2026-11-06 to 07): "A feature flag changes which existing behavior is operative. A new release can change which behaviors exist at all." That is this claim's distinction between selecting within a repertoire of realizable processes and an architecture change that alters the repertoire. A34 §10 adds that the possibility space is itself constructed. A does not cite this claim. No status changes.
@@ -176,7 +172,3 @@ Readings filed on 2026-11-15 give the claim machine-learning cases on each side 
 - **The test.** ProRL ([THEORY-1908](../theory.d/THEORY-1908.md), [CLAIM-695](CLAIM-695.md)) reports new strategies under prolonged RL, with pass@k rising from zero on some tasks. It does not settle the matter, since "zero" is read at k ≤ 128 from a distilled start.
 
 The claim's question, whether a change makes a process possible or only cheaper, is here answered per training run, by matched-budget coverage. None of these readings is listed as corroborating the architecture clause: whether a change of weights is a change of architecture in this claim's sense is the claim's own question, and they do not answer it. No status change.
-
-## Note of 2026-11-20: what holds it back
-
-The wait of 2026-11-06 is not over. Its named entries have moved without supplying what it waits on: [CASE-194](../cases.d/CASE-194.md) was revised on 2026-11-11 (what it illustrates of [CLAIM-346](CLAIM-346.md), and a bearing on [QUESTION-097](../questions.d/QUESTION-097.md)) and is still Proposed, so the observational way is still held only through a Proposed case; [CLAIM-583](CLAIM-583.md)'s revision of 2026-11-11 corrected stale text; and [TERM-114](../terms.d/TERM-114.md) gained draws_on [THEORY-1435](../theory.d/THEORY-1435.md) (2026-11-12) and a note on a proposed authority component (2026-11-17), neither of which is a comparison. No comparison is yet on file that the repertoire makes and a costed configuration space with its moves ([TERM-114](../terms.d/TERM-114.md)) does not, which the first and novelty clauses of the defeat condition ask, and the readings of 2026-11-15 leave the architecture clause unanswered, as the note of that date says.

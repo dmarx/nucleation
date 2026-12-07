@@ -135,16 +135,6 @@ Neither reply cited it. [CLAIM-408](../claims.d/CLAIM-408.md)'s table of A19's f
 names this reading for the third and demonstrates only the first. The
 reading is Proposed and rests on a talk.
 
-## Note of 2026-10-29: what holds it back
-
-Kept Proposed by the fourteenth status review. Read in full ([NOTE-041](../notes.d/NOTE-041.md)),
-but the title states Doctorow's causal thesis, which the talk argues from
-examples chosen after the fact. Its promote_when, a comparison across
-platforms or periods that differ in the four constraints, is unmet in the
-record. Not split into what Doctorow argues, since [CLAIM-410](../claims.d/CLAIM-410.md), the one
-claim that cited it, uses it as an instance and now lists it as
-corroboration.
-
 ## Note of 2026-11-12: Montero-Porras, Smets and Lenaerts (2026), Enshittification of Algorithmic Recommendation: An Evolutionary Model of Platform-Creator Dynamics, read
 
 From the reading in [NOTE-1787](../notes.d/NOTE-1787.md) ([LIT-2386](../literature.d/LIT-2386.md)), the reader's assessment as

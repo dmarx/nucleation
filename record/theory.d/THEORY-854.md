@@ -116,14 +116,5 @@ The channels named, with the evidence the paper gives:
   is what this channel would violate. Showing that it does so in a given
   case needs the identification that promote_when asks for.
 
-## Note of 2026-10-29: what holds it back
-
-No study the record reads estimates the effect of a unit's published rank
-on the inputs to its next rank net of its quality. Both channels are cited
-from Sauder and Lancaster (2006) and Stake (2006), which the record does
-not hold, and footnote 14 cites Schmalbeck's (2001) null among the top 50.
-Until such an estimate is read, that differences which began as noise
-became real is the paper's argument from interviews.
-
 ## Note of 2026-11-19: Krohn and Weninger, read
 A parallel ([NOTE-2140](../notes.d/NOTE-2140.md)): self-fulfilling reference on Reddit, where naming a community that does not exist is sometimes followed by its creation.

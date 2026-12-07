@@ -258,7 +258,6 @@ inhibitory-learning account ([THEORY-914](../theory.d/THEORY-914.md)) the fear a
 competes for retrieval, so persistence and return of fear need no
 governance variable; a governance account has to say what it adds.
 
-
 **What the readings of 2026-10-24 support and do not.** They support the identifiability step in its clinical form: avoidance "can interfere with new learning by preventing any violation in expectancy" (Craske et al., [NOTE-1137](../notes.d/NOTE-1137.md)), and avoidance protects threat expectancy from extinction ([NOTE-1134](../notes.d/NOTE-1134.md), [THEORY-901](../theory.d/THEORY-901.md)). They support the causal premise that protective behaviour does work on symptoms. In Goodson et al.'s meta-analysis, reducing safety behaviours lowered symptoms (d = 0.43; d = 0.31 after trim-and-fill for publication bias), increasing them raised symptoms (d = 0.65, five studies), and there is a dose-response. The samples are mostly young, non-clinical, and concerned with appearance or social anxiety ([NOTE-1128](../notes.d/NOTE-1128.md), [THEORY-903](../theory.d/THEORY-903.md)). De Kleine et al. ([NOTE-1123](../notes.d/NOTE-1123.md), [THEORY-912](../theory.d/THEORY-912.md)) found more avoidance of the safety cue and higher threat expectancy in OCD and PTSD, and more relief in panic and PTSD. Groups did not differ in avoiding the danger cues, relief was already higher before avoidance was available, and that relief reinforces avoidance is the authors' untested reading. Chou et al. ([NOTE-1127](../notes.d/NOTE-1127.md), [THEORY-917](../theory.d/THEORY-917.md), [THEORY-907](../theory.d/THEORY-907.md)) narrow the evidence-acquisition clause. Less exploration fits state or somatic anxiety and foraging tasks; trait or cognitive anxiety goes with more directed exploration. Brown et al. ([NOTE-1120](../notes.d/NOTE-1120.md), [THEORY-897](../theory.d/THEORY-897.md), [THEORY-910](../theory.d/THEORY-910.md)) and Zorowitz et al. ([NOTE-1136](../notes.d/NOTE-1136.md), [THEORY-915](../theory.d/THEORY-915.md)) supply the rivals named in the test. None of these studies measured authority as this claim defines it, so the claim's distinctive part is still untested. Gangemi et al., on inferring danger from one's own safety behaviour, was sought and is Unavailable ([LIT-1498](../literature.d/LIT-1498.md)).
 
 ## What it does not say
@@ -379,17 +378,6 @@ and the classes are [THEORY-964](../theory.d/THEORY-964.md), and for every finit
 It does not show that anxious avoidance has this loss structure. The
 claim is unchanged.
 
-## Note of 2026-10-29: what holds it back
-
-Its premise [CLAIM-443](CLAIM-443.md) is Proposed. No result in the record measures
-defensive authority apart from threat belief, the uncertainty estimate
-and the belief about one's own future control, so the belief-maintained
-rivals of [THEORY-910](../theory.d/THEORY-910.md) and [THEORY-915](../theory.d/THEORY-915.md) ([QUESTION-325](../questions.d/QUESTION-325.md)) and the memory
-account of [THEORY-914](../theory.d/THEORY-914.md) are not excluded, and nothing yet meets or fails
-its defeated_if. The readings promoted on 2026-10-29 hold its laboratory
-steps in healthy people ([THEORY-901](../theory.d/THEORY-901.md), [THEORY-920](../theory.d/THEORY-920.md)) and the causal work of
-safety behaviour ([THEORY-903](../theory.d/THEORY-903.md)); none measures authority.
-
 ## Note of 2026-10-29: [CLAIM-443](CLAIM-443.md) promoted
 
 The fourteenth status review promoted [CLAIM-443](CLAIM-443.md), so the premise the note
@@ -441,10 +429,6 @@ No status changes.
 ## Note of 2026-11-04: Gershman, Blei & Niv, "Context, learning, and extinction", read
 
 Gershman, Blei & Niv (2010), [LIT-2011](../literature.d/LIT-2011.md), read in [NOTE-1547](../notes.d/NOTE-1547.md), offer a belief-level route by which repeated safety leaves a threat estimate standing. Safety trials can be assigned to a new latent cause, so the threat cause's statistics are never corrected, and threat returns when context points back to it. That is a rival to this claim's governance-maintained route, for the same observation. The paper models conditioning, not avoidance, so it does not show which route operates in anxiety. No status changes.
-
-## Note of 2026-11-06: what holds it back
-
-Rechecked after [CLAIM-549](CLAIM-549.md) went Active (2026-11-06) and Gershman, Blei and Niv ([LIT-2011](../literature.d/LIT-2011.md)) were read (2026-11-04). [LIT-2011](../literature.d/LIT-2011.md) adds a belief-level rival, latent-cause assignment, that leaves a threat estimate standing after safety; like [THEORY-910](../theory.d/THEORY-910.md), [THEORY-915](../theory.d/THEORY-915.md) and [THEORY-914](../theory.d/THEORY-914.md) it is not excluded. Every premise and ground is Active and nothing objects, so promotion needs one of two things: a ruling that the title's "may be" asserts only a possibility, or a result that measures defensive authority apart from threat belief.
 
 ## Note of 2026-11-22: no study found that measures authority apart from belief
 

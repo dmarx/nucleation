@@ -160,15 +160,6 @@ differ, not that the interpreter changed. [THEORY-481](../theory.d/THEORY-481.md
 weights carry a preconditioner fitted to the training distribution across
 contexts, and each context supplies only its own covariance.
 
-## Note of 2026-10-29: what holds it back
-
-Its promotion waits on the owner's ruling that test-time training whose
-update is discarded after the task is part of the signal. Manuscript §5 says
-test-time training "modifies the decoder itself", and the restatement
-departs from that sentence, though A44 §3B says "TTT terminology needs
-care". No premise or objection is on file, and nothing in the record meets
-its defeat condition.
-
 ## Note of 2026-10-29: promoted
 
 The blocker above was the owner's ruling on discarded test-time training,
@@ -181,7 +172,6 @@ weight updates is then a fact about the signal side and does not tell
 against the claim.
 
 ## Note of 2026-11-15: ReAct, skimmed
-
 
 Yao et al. ([LIT-2652](../literature.d/LIT-2652.md), skimmed in [NOTE-1953](../notes.d/NOTE-1953.md) for one use): a frozen model prompted to interleave reasoning with calls to a Wikipedia API takes in facts it did not hold, and on an outdated HotpotQA label "Only ReAct is able to retrieve up-to-date information". The weights do not change and the new fact arrives in context, so this is improving the signal, not the interpreter, in the claim's sense. It is a standard example that fits the distinction; it does not test it, since nothing in it could have shown the two sources mixed. No status change.
 
@@ -201,7 +191,6 @@ No status change.
 A parallel, close to evidence ([NOTE-2160](../notes.d/NOTE-2160.md)): Brown and colleagues' in-context learning is the signal side of this claim's distinction; the demonstrations supply signal, and the pretrained weights the interpreter.
 
 ## Note of 2026-11-26: von Oswald et al. (2023), read
-
 
 Evidence for the claim, and the cleanest case of the separation the record holds.
 

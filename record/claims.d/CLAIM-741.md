@@ -240,34 +240,6 @@ the order of this claim's title; the body numbers them as here, and Part
 B follows the body.) No change of status. The wording is the assistant's
 (Claude, in this session); adopting it is the owner's call.
 
-## Note of 2026-11-25: what holds it back
-
-A note for the targeted promotion review (write-manuscript step 6a), from
-the same draft.
-
-- **No premise.** It rests on no claim. Its only ground is [CASE-283](../cases.d/CASE-283.md)
-  (Proposed, construction, stipulated), whose "Checked" section is its
-  filer's.
-- **No objection.** No claim objects to it and no ARG concludes or
-  undercuts it; the record has not tested it dialectically.
-- **Checked only by its filer.** No history note, case or fact-check
-  records a second session rechecking the two constructions, as the
-  promotions delegated on 2026-11-24 for independently recomputed
-  demonstrated claims require.
-- **Its defeater is open, and narrow.** It asks for a history-only
-  representation that separates the two patient arrangements on the
-  consenting history, which the construction rules out, or an argument
-  that such rights protect only outcomes. No such argument is on the
-  record.
-
-What would clear it: a recheck of [CASE-283](../cases.d/CASE-283.md) by another session, and an
-objection filed and answered (the outcome-only reading of rights of
-refusal is the natural one). Several entries use it ([CLAIM-725](CLAIM-725.md),
-[CLAIM-735](CLAIM-735.md), [CLAIM-908](CLAIM-908.md), [CLAIM-571](CLAIM-571.md)'s note, [CLAIM-1251](CLAIM-1251.md)), so its use is
-evidence of reliance, not of truth. A candidate for promotion, not a
-promotion: that is the owner's call. The wording is the assistant's
-(Claude, in this session); adopting it is the owner's call.
-
 ## Note of 2026-11-25: rerun of the constructions, and what still holds it back
 
 Rerun on 2026-11-25 by the assistant, a session other than the filer's, in the recomputation pass of [LEAD-252](../leads.d/LEAD-252.md), at the owner's go-ahead of 2026-11-25 ("go ahead with the reruns"). The filer's check of [CASE-283](../cases.d/CASE-283.md) was not kept, so both separations were rebuilt from this entry and the case as `scratch/formal/patient_arrangements_check.py` (standard library), run with python3 -I. With π_A(c) = c, π_B(c) = 1 and the right of refusal Resp(1) = {treat, refrain}, Resp(0) = {refrain}: both give (1, 1) on the consenting history; A meets the test for both protected exercises and B fails it at c = 0; every one of the 16 verdict functions of the realized history (c, a) gives A and B the same verdict on the consenting occasion; and two histories to one endpoint, one through an authorization and one not, agree under every endpoint test and differ under a history test. A negative control, an evaluation of the policy's response to both choices, separates A and B. Everything reproduces. This is the second-session recheck the note of 2026-11-25 above asks for. What still holds it back: [ADR-057](../decisions.d/ADR-057.md)'s first criterion, its ground [CASE-283](../cases.d/CASE-283.md) being a Proposed construction; and the untested objection that note names (the outcome-only reading of rights of refusal), which is for the owner or a filed counter. The note is the assistant's (Claude, in this session). No status change.

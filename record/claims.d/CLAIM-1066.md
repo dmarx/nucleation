@@ -99,14 +99,6 @@ the demands that need those modes moved. Those whose slow modes are
 equally slow but controllable should meet them. If failures track
 slowness and not controllability, the claim fails.
 
-## Note of 2026-11-23: what holds it back
-
-Its third clause, that the appropriate stabilization is indexed to the
-timescales of the demands, is [CLAIM-1104](CLAIM-1104.md)'s central clause, and CLAIM-
-tmph25dl is Proposed, waiting on [CLAIM-478](CLAIM-478.md) and [CLAIM-758](CLAIM-758.md). Its other unheld
-premise, [CLAIM-1192](CLAIM-1192.md), went Active at the status review of 2026-11-23.
-[CLAIM-1070](CLAIM-1070.md) waits on this claim.
-
 ## Note of 2026-11-23: the manuscript governance-of-possibility
 
 Restatement. The central formulation of the owner's manuscript (ADR-

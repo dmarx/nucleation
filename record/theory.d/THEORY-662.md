@@ -114,24 +114,6 @@ precision reading itself was not exposed to any test.
 - Cross-modal fluency ([LIT-190](../literature.d/LIT-190.md), [NOTE-146](../notes.d/NOTE-146.md)) is the record's other reading of
   fluency misattribution.
 
-## Note of 2026-10-29: what holds it back
-
-The title states as the account of fluency what the paper proposes by
-analogy: no generative model with felt and unfelt fluency as variables has
-been built, and none has predicted a new reversal that an experiment then
-found, as the promote_when asks. A split into what Brouillet and Friston
-propose would free neither [CLAIM-337](../claims.d/CLAIM-337.md) (also grounded in [THEORY-564](THEORY-564.md) and
-[THEORY-577](THEORY-577.md)) nor [CLAIM-439](../claims.d/CLAIM-439.md) (resting on [CLAIM-440](../claims.d/CLAIM-440.md)), all Proposed.
-
-## Note of 2026-10-30: what holds it back
-
-Rechecked after [CLAIM-439](../claims.d/CLAIM-439.md)'s version 3 (2026-10-30), which repaired its edges
-to [THEORY-873](THEORY-873.md) and [THEORY-882](THEORY-882.md) and still rests on [CLAIM-440](../claims.d/CLAIM-440.md), Proposed. The wait
-is unchanged: no generative model with felt and unfelt fluency as variables
-has been built, and none has predicted a new reversal that an experiment then
-found. A split into what Brouillet and Friston propose would still free
-neither [CLAIM-337](../claims.d/CLAIM-337.md) nor [CLAIM-439](../claims.d/CLAIM-439.md).
-
 ## Note of 2026-11-22: Dorsch, Coeckelbergh and Vierkant, read
 
 A **parallel**, no edge ([LIT-2373](../literature.d/LIT-2373.md), [NOTE-2307](../notes.d/NOTE-2307.md)). Dorsch and colleagues'
@@ -144,6 +126,5 @@ introspection", is the cognitive-side reason that premise would hold. The
 paper does not cite it.
 
 ## Note of 2026-11-27: applied to insight
-
 
 At the owner's "double click on the felt quality of insight", [CLAIM-1374](../claims.d/CLAIM-1374.md) applies this account to the aha. Insight is a sudden rise in inferred precision, credited to the idea in view as its truth, and so it is a valid cue only when the rise comes from the idea's fit. A use of this account, not new evidence for it; no change to its status.

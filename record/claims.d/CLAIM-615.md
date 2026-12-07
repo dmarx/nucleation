@@ -277,10 +277,6 @@ on disposition (the dispositional reframing, since withdrawn), which rest on it.
 
 Under [ADR-075](../decisions.d/ADR-075.md)'s admission test, the integration must be able to fail while every component holds. It can. A mechanism maintained by one workshop loses a part and passes to an unrelated workshop that maintains it from then on, with nothing of the first workshop's maintaining organization transmitted; let the domain's continuation morphisms, which [CLAIM-593](CLAIM-593.md) says must be stipulated, count it the same mechanism by continuity of its remaining parts. [CLAIM-329](CLAIM-329.md) (about collectives), [CLAIM-593](CLAIM-593.md), [CLAIM-280](CLAIM-280.md) and [CLAIM-611](CLAIM-611.md) all hold, and identity runs through continuity of constituents, not transmission. Generalizing [CLAIM-329](CLAIM-329.md) beyond collectives is a step that can fail, so the claim is admitted. Its last three title clauses are components, marked as such in the body.
 
-## Note of 2026-11-20: what holds it back
-
-[CLAIM-329](CLAIM-329.md) went Active at the status review of this date, so [CLAIM-611](CLAIM-611.md), on what persists through changes of state and mode, is the one premise not held.
-
 ## Note of 2026-11-22: the admission slot, filled two ways
 
 For [LEAD-163](../leads.d/LEAD-163.md). The synthesis review of 2026-11-11 found the admission case

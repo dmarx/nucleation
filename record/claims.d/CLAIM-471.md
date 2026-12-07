@@ -351,25 +351,6 @@ stability. What the readings show:
   - Singer's model has no genuine obstruction. Every inconsistent cycle is
     noise, so it cannot tell holonomy from error.
 
-## Note of 2026-10-29: what holds it back
-
-Defeater (b) is pressed by the claim's own readings and unanswered. Of the
-measured correspondences the record holds, Singer's are validated only by
-cycle consistency under a noise model and Robinson's are trusted, so no held
-case checks a correspondence that measurement establishes against evidence
-it does not itself produce ([CLAIM-143](CLAIM-143.md)). Such a case, or narrowing
-"establish" to "estimate", would answer it.
-
-## Note of 2026-10-30: what holds it back
-
-Defeater (b) is still unanswered. No held case checks a correspondence that
-measurement establishes against evidence it does not itself produce: Singer's
-are validated only by cycle consistency under a noise model, and Robinson's
-are trusted. [CLAIM-143](CLAIM-143.md) is now Active as narrowed (2026-10-30), to assessment
-relative to a specified class of admissible correspondences, independently
-validated; that firms the standard and supplies no case. The remaining way
-out is to narrow "establish" to "estimate", in the title and in defeater (b).
-
 ## Note of 2026-11-04: three loci of change, from "Organizational Nucleation and SLT"
 
 Asked by the owner's U3 to "take a closer look at the sheaf theoretic

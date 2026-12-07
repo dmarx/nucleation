@@ -162,13 +162,6 @@ The status review of this date narrowed [CLAIM-061](CLAIM-061.md) to sufficiency
 filed its necessity half as [CLAIM-486](CLAIM-486.md). This claim's "neither
 necessary nor sufficient" now rests on both.
 
-## Note of 2026-10-29: what holds it back
-
-Two premises are Proposed, [CLAIM-082](CLAIM-082.md) and [CLAIM-486](CLAIM-486.md), and [CASE-055](../cases.d/CASE-055.md), the study
-its condition now presupposes, has not been run. [CLAIM-243](CLAIM-243.md)'s conceded
-ambiguity is answered only by [CLAIM-220](CLAIM-220.md), and whether [CLAIM-220](CLAIM-220.md) supersedes it
-is an owner ruling open since 2026-10-10.
-
 ## Note of 2026-10-29: superseded
 
 Superseded by [CLAIM-220](CLAIM-220.md), which the record had filed on 2026-10-10 as the

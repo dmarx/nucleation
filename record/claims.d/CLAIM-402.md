@@ -186,13 +186,6 @@ different interventions to separate: change the reporting regime with the
 policy fixed, or change the policy with raw outcomes observed
 independently.
 
-## Note of 2026-10-29: what holds it back
-
-Its remaining Proposed ground, [THEORY-273](../theory.d/THEORY-273.md), waits on readings of Lemeire
-(2018) and Slater (2015). The body cites it only under "What it does not
-say", as it cited [THEORY-036](../theory.d/THEORY-036.md), so the edge may be corroboration; the next
-pass should rule on it.
-
 ## Note of 2026-11-07: the loop as an equation, and a third reading, from "Individuation, Possibility, and Disposition"
 
 In the exchange "Individuation, Possibility, and Disposition" (2026-11-06 to 07), A41 §4 and §9 set Hacking's loop into the meaning–authority model as a fourth equation, z_{t+1} = Q(…), in which the classified population responds, and cited survey and qualitative evidence for parts of the loop (named in [CASE-222](../cases.d/CASE-222.md), not registered). A41 §9 added a third reading of later evidence beside prediction and causation: "the label is applied retrospectively to behavior that had independent causes." This supports the claim's warning; it does not test it, since no study cited separates the readings, and A says "The full causal loop therefore remains a research hypothesis." A did not cite this claim. No status changes.
@@ -246,7 +239,6 @@ through that use. Bearing: an extension to heuristics, held here rather
 than filed apart ([ADR-072](../decisions.d/ADR-072.md)). The claim is unchanged.
 
 ## Note of 2026-11-24: the exchange 'Memes, Contracts, and Systemic Normativity', A44 §5
-
 
 A44 §5, on the owner's U28 ("the tyranny of metrics"), restates this claim
 for public rankings after Espeland and Sauder ([NOTE-1050](../notes.d/NOTE-1050.md)): "The metric can

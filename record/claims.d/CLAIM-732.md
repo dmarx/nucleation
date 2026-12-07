@@ -166,10 +166,6 @@ produces those changes."
 - Not that influence over a stage is wrongful. A79 §10: "That capacity is
   not necessarily wrongful."
 
-## Note of 2026-11-18: what holds it back
-
-The decomposition and the bound hold, but the body says the claim also asserts that reforms of the kind in A81 §9 occur, and A81 §9's conditional probabilities are stipulated. The record holds no instance of a reform that raised one stage's success and lowered the whole; such a case, or a narrowing of the claim to the possibility, is what is missing.
-
 ## Note of 2026-12-02: a constructed instance, [CLAIM-1624](CLAIM-1624.md)
 
 The note of 2026-11-18 says the record holds no instance of a reform that raised one stage's success and lowered the whole. [CLAIM-1624](CLAIM-1624.md), filed from the sketch of "Branch · Branch · Propose Executive Summaries" (A60 §8), is a constructed one, run with python3 -I. Raising recognition, the share of problems noticed, at fixed review capacity lowers timely correction under first-come review: it peaks near p = 0.3 at 0.247, falls to 0.143 at p = 0.45 while still below capacity, and collapses past it. It is a construction, not an observed reform, so it answers the half of the gap that asks for a case of the possibility. Whether reforms of this kind occur remains open. The relation is written on the new claim as `corroborates`. The wording is the assistant's (Claude, in this session).

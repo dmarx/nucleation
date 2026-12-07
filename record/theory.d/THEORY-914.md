@@ -92,13 +92,3 @@ gone under all four procedures, as an unlearning account predicts.
   does not name: an old expectancy that survives correction and competes
   for retrieval. A governance account of persistence must say what it
   adds to this one.
-
-## Note of 2026-10-29: what holds it back
-
-The source is a clinical translation that names the four return-of-fear
-procedures and cites their evidence without reporting it. Neither
-Bouton's reviews nor a later systematic review of spontaneous recovery,
-renewal, reinstatement and rapid reacquisition has been read, and the
-reconsolidation evidence that would weaken the account is, by the
-source's own description, open. [CLAIM-446](../claims.d/CLAIM-446.md) cites this account only as a
-rival, so a split into what Craske et al. state would free nothing.

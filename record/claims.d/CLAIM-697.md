@@ -153,13 +153,6 @@ No status change.
 ## Note of 2026-11-19: Brown and colleagues, read
 A parallel ([NOTE-2160](../notes.d/NOTE-2160.md)): few-shot elicitation of a frozen model fits this resource-conditional disposition, with the number of demonstrations and the context window as operating budget.
 
-## Note of 2026-11-20: what holds it back
-
-It uses [TERM-118](../terms.d/TERM-118.md), which is not adopted: [ARG-069](../arguments.d/ARG-069.md) still leaves the forking
-disposition's bearer open, and [ARG-059](../arguments.d/ARG-059.md) still calls [CLAIM-619](CLAIM-619.md) a fink against
-the term's finking row. Its own demonstration is re-derived and its sense
-is now named, so once [TERM-118](../terms.d/TERM-118.md) is adopted nothing else holds it.
-
 ## Note of 2026-11-22: coverage after forgetting, in a toy
 <!-- inactive-ok-file: CASE-371 — new; the run of LEAD-043 -->
 

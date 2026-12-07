@@ -126,13 +126,6 @@ Ainslie's interests are aggregate or emergent, and will-organization is a
 claim about what governs how the profile changes. Planning theory and
 institutional theory are not placed.
 
-## Note of 2026-10-28: what holds it back
-
-Kept Proposed by the sixth status review. No comparison of the drive
-profiles [THEORY-067](../theory.d/THEORY-067.md), [THEORY-070](../theory.d/THEORY-070.md) and [CLAIM-027](CLAIM-027.md) predict for an agent resisting
-temptation is in the record, and [THEORY-067](../theory.d/THEORY-067.md)'s placement (aggregate or
-emergent) is undecided: "The précis does not say which".
-
 ## Note of 2026-10-28: grounded in what the account proposes
 
 At the owner's direction, CLAIM-159 now grounds on [THEORY-1110](../theory.d/THEORY-1110.md), the

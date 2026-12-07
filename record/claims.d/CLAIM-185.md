@@ -220,26 +220,7 @@ families clearer, but it "should not be used as evidence that the record
 itself is an agent". This bears on this claim's distinction between
 persisting and being correct (note of 2026-10-11).
 
-## Note of 2026-10-29: what holds it back
-
-The first defeater has not been checked against the one record that could
-check it. [CASE-183](../cases.d/CASE-183.md)'s inbound references per code, which would tell an
-anchor from a structure that only persists, have not been computed.
-[ARG-028](../arguments.d/ARG-028.md)'s open question, whether measures counted in the record's own
-grammar can show anchoring at all, is unanswered. [CLAIM-184](CLAIM-184.md) is no longer
-filed as an objection: it states a cost of this claim, not a denial.
-
-## Note of 2026-10-30: what holds it back
-
-Rechecked after [CLAIM-184](CLAIM-184.md)'s version 3 (2026-10-30), which drops the
-unread [LIT-917](../literature.d/LIT-917.md) from its grounds and leaves its text and its relation to
-this claim unchanged. The first defeater is still unchecked: [CASE-183](../cases.d/CASE-183.md)'s
-inbound references per code have not been computed, and [ARG-028](../arguments.d/ARG-028.md)'s
-question, whether the record's own grammar can show anchoring, is still
-open.
-
 ## Note of 2026-10-31: Simondon's crystal, at second hand, and the parent paper's other crystal
-
 
 The image this line is named for has an ancestor the claim did not name.
 Simondon builds individuation on crystallization from a metastable
@@ -322,14 +303,6 @@ Read at the owner's invitation to add readings to the DNA origami filing; the wo
 
 No status changes.
 
-## Note of 2026-11-06: what holds it back
-
-Rechecked after [CLAIM-595](CLAIM-595.md) went Active and [TERM-117](../terms.d/TERM-117.md) was adopted (2026-11-06). [CLAIM-595](CLAIM-595.md) separates persistence from productivity; a persisting trap is still built on, so it does not meet the second defeater. [CASE-183](../cases.d/CASE-183.md)'s inbound references per code were counted on 2026-11-06 by scratch/formal/claim184_185_counts.py, which has a control: distinct citing files per code, with a NOTE's `paper:` link left out. Almost every code is cited. The uncited are none of the 346 Active CLAIMs, 2 of 209 Proposed ones, 14 of 774 Proposed THEORYs, 1 of 1,611 Active LITs, 5 of 119 Unfetched ones and 5 of 47 Proposed or Rejected ARGs. So no trigger of persistence reliably leaves its structure unused, and the second defeater is not met on this record. The count cannot reach the first: content that never persisted has no code to count, so it still needs a comparison with structure restated afresh, and [ARG-028](../arguments.d/ARG-028.md)'s question, whether the record's own grammar can show anchoring, is still open.
-
-## Note of 2026-11-20: what holds it back
-
-Rechecked after [CASE-183](../cases.d/CASE-183.md)'s revision of 2026-11-07, which writes into that case the count of inbound references per code reported in the note of 2026-11-06 and changes nothing else; the second defeater stays unmet on that count. The first defeater still needs structure formed on content that persisted set beside structure formed on content restated afresh, which no count of codes can supply, and [ARG-028](../arguments.d/ARG-028.md)'s question, whether the record's own grammar can show anchoring, is still open.
-
 ## Note of 2026-11-22: generative entrenchment, background
 
 Read for [LEAD-176](../leads.d/LEAD-176.md): Wimsatt and Schank 2004 ([LIT-3138](../literature.d/LIT-3138.md), [NOTE-2365](../notes.d/NOTE-2365.md)),
@@ -360,7 +333,6 @@ philosophical inquiry." Bearing: a restatement, uncited, no change. The
 wording of this note is the assistant's (Claude, in this session),
 reporting A's (ChatGPT's) text; adopting what it reports is the owner's
 call.
-
 
 ## Note of 2026-11-26: the exchange "Alignment consequences brainstorm" (ChatGPT, U17–A34)
 

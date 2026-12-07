@@ -219,10 +219,6 @@ one hub and four paths, as contractibility requires.
 
 [CLAIM-581](CLAIM-581.md) states this claim's max-enriched hom as an ultrametric when moves are reversible, so the sublevel groupoids here nest into one merge tree as the budget grows; the additive base gives no such tree, as A's U/L/R toy ([CASE-199](../cases.d/CASE-199.md)) shows. No status changes.
 
-## Note of 2026-11-06: what holds it back
-
-It takes the vertex's configuration space, two folding modes meeting only at the flat state, and the folded states' coordinates from [CASE-206](../cases.d/CASE-206.md), which is Proposed and rests on Foschi, Hull and Ku's equations as read in part in [NOTE-1606](../notes.d/NOTE-1606.md). The filer's check samples those branches but does not derive them; [CASE-206](../cases.d/CASE-206.md) held, or the two-mode structure re-derived here, is what is missing.
-
 ## Note of 2026-11-06: Claude, read
 
 Lawvere states the Yoneda Lemma "for any closed V and any V-category A" (1973, p. 154; [NOTE-1585](../notes.d/NOTE-1585.md)), and says of R_cart, his max base, that "all of our general results may be reinterpreted as applying to ultrametric spaces" (p. 152). The internal hom used here, [a, b] = b if b > a and 0 otherwise, is his Hom for R_cart. So the max-enriched Yoneda step is a case of his theorem, and the filer's argument re-derives it; the body is corrected. [THEORY-1376](../theory.d/THEORY-1376.md) corroborates. No status change.

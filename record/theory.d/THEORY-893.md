@@ -123,21 +123,6 @@ learning ([LIT-584](../literature.d/LIT-584.md)) is the record's earlier reading
 programme. For [QUESTION-266](../questions.d/QUESTION-266.md), taste reactivity is a layer-2 marker
 that does not depend on choice.
 
-## Note of 2026-10-29: what holds it back
-
-The record holds the wanting–liking dissociation only as Berridge and
-Kringelbach's review reports it; [NOTE-1110](../notes.d/NOTE-1110.md) read none of the primary
-experiments. No primary study the record reads raises incentive salience
-by choice, effort or cue-triggered pursuit while taste reactivity stays
-flat, replicated outside the originating laboratories. The title's
-sensitization clause is the review's proposal ("Incentive-sensitization
-would produce addiction, by selectively magnifying cue-triggered
-'wanting'"), which [THEORY-895](THEORY-895.md) reads and holds to its own unmet promote_when.
-
-## Note of 2026-11-29: what holds it back
-
-The record still holds the wanting–liking dissociation only through Berridge and Kringelbach's review; [NOTE-1110](../notes.d/NOTE-1110.md) read none of the primary experiments (Berridge and Valenstein 1991, Peciña and Berridge 2005 and others), and no reading since, including the note of 2026-11-28 on [THEORY-895](THEORY-895.md), adds one. No primary study the record reads raises incentive salience while taste reactivity to the same reward stays flat, replicated outside the originating laboratories.
-
 ## Note of 2026-11-29: held under [ADR-161](../decisions.d/ADR-161.md)
 
 The note above, from the status review of this date, said what held this

@@ -80,10 +80,6 @@ solution, opposite in the complexity of navigating between solutions.
 - That the two layers are unrelated: every Schaefer language is also easy
   to navigate ([THEORY-1407](../theory.d/THEORY-1407.md)).
 
-## Note of 2026-11-06: what holds it back
-
-[THEORY-1407](../theory.d/THEORY-1407.md) and [THEORY-1413](../theory.d/THEORY-1413.md) are Proposed: Gopalan et al. and Schwerdtfeger were skimmed ([NOTE-1584](../notes.d/NOTE-1584.md), [NOTE-1613](../notes.d/NOTE-1613.md)), and the hard side's proofs were read only in outline. A reading of the PSPACE-completeness proof for positive NAE-3SAT and of the tractable side for positive 1-in-3 SAT, under the safely tight boundary, would meet it.
-
 ## Note of 2026-11-06: Claude, read
 
 Gopalan et al. and Schwerdtfeger are now read in full ([NOTE-1584](../notes.d/NOTE-1584.md), [NOTE-1613](../notes.d/NOTE-1613.md)). Positive 1-in-3 SAT is tight by the text (§2) and polynomial by Corollary 4.4's greedy flip, read with its proof; it is also safely tight in Schwerdtfeger's sense (Definition 4), checked by script (scratch/formal/gopalan_schwerdtfeger_checks.py), so the correction leaves it in P. Positive NAE-3SAT is not tight (checked by the same script), so not safely tight, and PSPACE-complete by Lemma 3.4, read in all four steps, with Lemma 3.6, read in full. The hold-back of the note above is met.

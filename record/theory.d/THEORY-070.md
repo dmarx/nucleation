@@ -169,33 +169,12 @@ this account describes.
   of habitual responses that EVC formalises descends from that tradition;
   the paper as retrieved does not cite them.
 
-## Note of 2026-10-28: what holds it back
-
-Kept Proposed by the sixth status review. [NOTE-446](../notes.d/NOTE-446.md) read the paper in full,
-and it "reports no new data". Neither promotion result is in the record: no
-fit of the EVC computation in which control intensity tracks payoff and
-cost better than a model without the cost term, and no dACC/lateral-PFC
-dissociation of specifying from implementing beyond the cingulotomy
-half-result. [THEORY-878](THEORY-878.md)'s selective regions are co-activation, not that
-dissociation. It now bears on [QUESTION-054](../questions.d/QUESTION-054.md), whose summary already said it
-asserts one answer.
-
 ## Note of 2026-10-28: the proposal split off
 
 What the paper proposes, as distinct from whether it is true, is now
 [THEORY-1110](THEORY-1110.md), Active, so that [CLAIM-159](../claims.d/CLAIM-159.md), which places this account in
 the top-down cell, can stand on the proposal alone. This entry keeps the
 question whether the proposal holds, and its `promote_when`.
-
-## Note of 2026-10-30: what holds it back
-
-Neither promotion result is held. There is no fit of the EVC computation in
-which control intensity tracks payoff and cost better than a model without
-the cost term, and no dACC/lateral-PFC dissociation of specifying from
-implementing beyond the cingulotomy half-result. [CLAIM-159](../claims.d/CLAIM-159.md) went Active on
-2026-10-29 on [THEORY-1110](THEORY-1110.md), the proposal split off; that bears on what the
-paper proposes, not on whether it holds. The title asserts the thesis, not
-a report of it, so it keeps its condition ([ADR-065](../decisions.d/ADR-065.md) §6).
 
 ## Note of 2026-11-22: a cost-side fit is now in the record (promote_when (1))
 

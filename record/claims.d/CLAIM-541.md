@@ -115,12 +115,6 @@ are Unavailable, so both the claim's formal instance and the source named in
 its defeater rest on unread works. OGY is one of PRL's milestone letters; if
 the APS makes those free it should be Unfetched.
 
-## Note of 2026-11-06: what holds it back
-
-The record has read no account of wu-wei: Slingerland ([LIT-1994](../literature.d/LIT-1994.md)) and Bruya ([LIT-910](../literature.d/LIT-910.md)) are Unavailable, so the sinological test its defeater names has not been run. Its formal instance, Ott, Grebogi and Yorke's method, is known here only second-hand ([LIT-1997](../literature.d/LIT-1997.md), [LIT-1972](../literature.d/LIT-1972.md), Unavailable). A reading of either would let the ruling be made.
-
-<!-- inactive-ok-file: CLAIM-1061 CLAIM-1122 CLAIM-711 — Proposed or Open; cited in the assistant's answer of 2026-11-23 on wu-wei -->
-
 ## Note of 2026-11-23: wu-wei across the exchange "Explain First Contact RL"
 
 The assistant, answering the owner's "relate the conversation to wuwei" (2026-11-23, this session), after the exchange's filing:
@@ -148,14 +142,3 @@ in the record's account of wu-wei. This claim's defeater is narrowed
 accordingly (version 3). A computational-mechanics reading is filed
 beside it: effortlessness as predictive economy of memory, with the
 feedback limit that keeps it from being mere prediction ([CLAIM-1071](CLAIM-1071.md)).
-
-## Note of 2026-11-23: what holds it back
-
-Checked after the owner's ruling ([CLAIM-1187](CLAIM-1187.md)) and [CLAIM-711](CLAIM-711.md)'s revision:
-the sinological half of the wait of 2026-11-06 is over, and [CLAIM-711](CLAIM-711.md)'s slow
-commitment is a further shape the title's "at least three" allows. What
-remains is its formal instance: no reading or demonstration of Ott, Grebogi
-and Yorke's control is in the record ([LIT-1997](../literature.d/LIT-1997.md) and [LIT-1972](../literature.d/LIT-1972.md) are
-Unavailable). A reading, or a checked simulation in scratch/ showing small
-parameter perturbations holding an unstable orbit of, say, the Hénon map,
-with the orbit lost once control stops, would let the ruling be made.

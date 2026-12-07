@@ -125,10 +125,6 @@ Cook 1998/2000, read ([THEORY-1998](../theory.d/THEORY-1998.md), corroborates). 
 
 No status changes.
 
-## Note of 2026-11-18: what holds it back
-
-Cook ([THEORY-1998](../theory.d/THEORY-1998.md)) corroborates the first half, that prevention leaves little trace while its lapse is seen. Nothing in the record shows an organization credited with outcomes its members' compensation produced, so the second half, credit and blame by different principles, rests on A's illustration of the ward alone; a case or reading that traces the credit for a compensated outcome is what is missing.
-
 ## Note of 2026-11-22: Merton's Matthew effect, read
 
 **A parallel** ([LIT-3002](../literature.d/LIT-3002.md), [NOTE-2268](../notes.d/NOTE-2268.md)). Merton documents credit

@@ -159,12 +159,6 @@ names, applied to institutions. A18 did not cite Sen or this claim. It is
 a second appearance. The sharp edge holds: authority over revision is not
 by that fact a fair process.
 
-## Note of 2026-10-29: what holds it back
-
-Its "no scalar without a standard" step stands on [THEORY-411](../theory.d/THEORY-411.md), which is
-Proposed and was not reviewed in this pass; its premises [CLAIM-079](CLAIM-079.md) and
-[CLAIM-027](CLAIM-027.md) are Active and it has no objection.
-
 ## Note of 2026-10-31: "agency without agents" falls on the reach side of this split
 
 Bencherki, Brummans and Vézy define agency as "the affective force that

@@ -199,13 +199,6 @@ defeat condition is now bound to a margin, a power and observables fixed
 before the data ([CLAIM-238](CLAIM-238.md)), with transfer tested between languages
 ([CLAIM-222](CLAIM-222.md)).
 
-## Note of 2026-10-29: what holds it back
-
-Four of its five premises are Proposed: [CLAIM-151](CLAIM-151.md), [CLAIM-142](CLAIM-142.md), [CLAIM-135](CLAIM-135.md) and
-[CLAIM-077](CLAIM-077.md). [CASE-055](../cases.d/CASE-055.md) has not been run, and [CLAIM-206](CLAIM-206.md) and [CLAIM-216](CLAIM-216.md) have no
-Active counter. Whether [CLAIM-204](CLAIM-204.md) supersedes it is an owner ruling open since
-2026-10-10.
-
 ## Note of 2026-10-29: superseded
 
 Superseded by [CLAIM-204](CLAIM-204.md), the restatement the record filed on 2026-10-10. The

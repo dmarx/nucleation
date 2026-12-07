@@ -123,10 +123,3 @@ institution with a positive reason not to inquire, which a later change
 that made inquiry cheaper would not remove. Nor anything about
 state-dependent policies, which may inquire near the end of the horizon
 when a violation found then cannot be penalized long.
-
-## Note of 2026-11-23: what holds it back
-
-[CASE-396](../cases.d/CASE-396.md) is now Active and reproduces, and this claim's figures match
-it. It was filed with [CLAIM-1120](CLAIM-1120.md) as alternative answers to [LEAD-181](../leads.d/LEAD-181.md)'s
-test, and which one answers it is the owner's choice under [ADR-127](../decisions.d/ADR-127.md); the
-review finds the two consistent as measurements.

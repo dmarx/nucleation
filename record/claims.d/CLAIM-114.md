@@ -81,21 +81,3 @@ manuscript's §8 bounds cumulative error by per-step error ([CLAIM-056](CLAIM-05
 the trajectories of invariants "need not coincide", but it has neither the pair
 of distances nor the transition. [CLAIM-031](CLAIM-031.md) is the same point made about
 constraints.
-
-## Note of 2026-10-29: what holds it back
-
-No chain the record holds has per-generation judgements of communicative
-configuration. [CASE-032](../cases.d/CASE-032.md), the one chain with a shift of act, has three
-generations written in one context, and its per-generation numbers are not
-in the transcript. So whether the change comes at a marked generation, which
-is what makes it a phase change and what the defeat condition tests, has no
-observation either way. [CLAIM-056](CLAIM-056.md) gives only that surface error can stay
-small while the act changes.
-
-## Note of 2026-11-20: what holds it back
-
-The wait of 2026-10-29 stands: no chain the record holds has
-per-generation judgements of communicative configuration, so whether a
-change of act comes at a marked generation, which the defeat condition
-tests, has no observation either way. Nothing it names has moved since;
-[LEAD-174](../leads.d/LEAD-174.md) holds the plan for per-generation estimates along a chain.

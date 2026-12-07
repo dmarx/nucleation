@@ -316,7 +316,6 @@ the only misleading entity in the self-model. The imagined social audience
 may also be organized into a false unity." That extension is filed as its
 own claim, [CLAIM-415](CLAIM-415.md), which complements this one.
 
-
 ## Note of 2026-10-27: the concept, not the account
 
 The status review of this date ([ADR-057](../decisions.d/ADR-057.md)) moved this claim from grounding
@@ -360,16 +359,6 @@ or gives A27's five-part list, is what a reading would settle. Until then
 the scheme this claim quotes from A27 is not to be credited to either 1999
 paper. The claim is unchanged.
 
-## Note of 2026-10-29: what holds it back
-
-Its working grounds are Proposed: [THEORY-064](../theory.d/THEORY-064.md) or [THEORY-691](../theory.d/THEORY-691.md) for the owner as
-a content, and [THEORY-125](../theory.d/THEORY-125.md) for a group state that is not its members' in
-aggregation. Drayson's objection ([THEORY-646](../theory.d/THEORY-646.md)), sharpened by Gładziejewski's
-lossy-compression reading (the note of 2026-10-22), is answered only
-conditionally: no case in the record shows a unified self-model
-misdescribing who controls what, which is what [CASE-114](../cases.d/CASE-114.md) is built to test
-and has not run.
-
 ## Note of 2026-11-01: Metzinger's later account
 
 The claim leans on [THEORY-064](../theory.d/THEORY-064.md)'s transparent self-model for "the owner as a
@@ -412,10 +401,6 @@ report were recorded apart. His 2017 chapter ([LIT-1945](../literature.d/LIT-194
 leaves open whether such self-representations constitute, enable or only
 accompany control. That is A26's reply to plain fictionalism, now
 [QUESTION-367](../questions.d/QUESTION-367.md). No status, title or warrant changes.
-
-## Note of 2026-11-06: what holds it back
-
-Rechecked after the Metzinger readings of 2026-11-01 ([LIT-1941](../literature.d/LIT-1941.md), [LIT-1943](../literature.d/LIT-1943.md), [LIT-1945](../literature.d/LIT-1945.md), [LIT-1946](../literature.d/LIT-1946.md)). They propose the misdescription the note of 2026-10-29 says the record lacks, but give no case with the cause and the report recorded apart. Drayson's objection is still answered only conditionally, [CASE-114](../cases.d/CASE-114.md)'s test has not run, and [THEORY-064](../theory.d/THEORY-064.md), [THEORY-691](../theory.d/THEORY-691.md) and [THEORY-125](../theory.d/THEORY-125.md) are still Proposed.
 
 ## Note of 2026-11-22: Metzinger, read
 

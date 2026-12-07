@@ -95,15 +95,6 @@ that gives a thing an address. Persistence is necessary but not enough.
   and citation after reconstruction happened at different times, for
   different reasons.
 
-## Note of 2026-10-29: what holds it back
-
-The comparison is not separated from who was reading. The re-derivations
-happened inside live exchanges with collaborators who kept no memory, and
-the citations came after reconstruction, from readers with the record open.
-No case counts re-derivation of the same stored content before and after its
-parts got addresses, which [CASE-183](../cases.d/CASE-183.md)'s inbound references per code could
-begin to supply.
-
 ## Note of 2026-11-15: keyed retrieval from superposed storage, an analogy
 
 <!-- inactive-ok-file: THEORY-1876 THEORY-1882 CASE-271 — Proposed; the readings and the case of 2026-11-15, cited as analogies, nothing here rests on them -->
@@ -118,17 +109,6 @@ CLAIM-182's distinction between keeping content and being able to address it has
 HRR adds a qualification. Keyed readout of a superposed store is noisy, and it becomes exact only through a second, content-addressed clean-up memory.
 
 These are models of addressability in a memory. They are not evidence about records or archives, the claim's own domain, and none bears on whether codes suppress re-derivation. No status change.
-
-## Note of 2026-11-18: what holds it back
-
-Rechecked against what moved since the note of 2026-10-29. [CASE-183](../cases.d/CASE-183.md)'s
-inbound references per code were counted on 2026-11-06 ([CLAIM-185](CLAIM-185.md)'s note of
-that date), and almost every code is cited; that tells an anchor from a kept
-structure only among things already coded, and does not count re-derivation
-of the same stored content before and after its parts got addresses, which
-is the comparison the claim needs. The readings of [LIT-2618](../literature.d/LIT-2618.md), [LIT-2624](../literature.d/LIT-2624.md) and
-[LIT-2644](../literature.d/LIT-2644.md) (the note of 2026-11-15) are models of keyed retrieval, not
-evidence about records. The before-and-after count is still not made.
 
 ## Note of 2026-11-23: a before-and-after count, censored
 
@@ -146,14 +126,6 @@ code, which this claim's "Stable identity and discoverability may matter
 too" allows. It reads the count as silent on the thesis itself. The
 before-and-after comparison the thesis needs still wants a transcript
 coded for every restatement. No change of status or title.
-
-## Note of 2026-11-23: what holds it back
-
-Checked [CLAIM-185](CLAIM-185.md)'s note of 2026-11-22 (entrenchment readings, background)
-and [QUESTION-271](../questions.d/QUESTION-271.md)'s ([LEAD-077](../leads.d/LEAD-077.md)'s run): neither counts re-derivation before and
-after addressing. [CASE-393](../cases.d/CASE-393.md)'s count is censored, since silence after a
-code may mean citation or absence ([CLAIM-1056](CLAIM-1056.md)); the comparison still
-wants a transcript coded for every restatement.
 
 ## Note of 2026-12-02: the exchange "Philosophical Discourse on Care Transfer", A10 §5 and A14
 

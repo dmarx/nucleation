@@ -160,10 +160,3 @@ It supports [CLAIM-412](../claims.d/CLAIM-412.md) narrowly, and limits it narrow
   bears more directly on them.
 - **[THEORY-057](THEORY-057.md).** Not tested. One category of affect, no variation across
   instances.
-
-## Note of 2026-10-30: what holds it back
-
-Its promote_when asks for a replication with Bayes-factor evidence for
-the null, in an independent sample or with another strategy, and for the
-version of record (Nature Neuroscience 2024), which is closed and was not
-read. Neither is held.

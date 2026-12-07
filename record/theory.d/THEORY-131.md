@@ -124,17 +124,6 @@ private reason differs from the corporation's.
   corporation that ground is a difficulty, since in his account a radical
   change of policy makes a new corporation.
 
-## Note of 2026-10-29: what holds it back
-
-Kept Proposed by the eleventh status review. Read in full ([NOTE-568](../notes.d/NOTE-568.md)), but
-the title states French's conclusion, which the paper reaches by licensed
-redescription with no test. The record's nearest case, [CASE-151](../cases.d/CASE-151.md), does not
-meet the promote_when's first half. There conduct persisted through some
-5,300 firings and was traced to the sales model, but it broke the bank's
-own rules, so on French's criterion it was not a corporate intentional
-act. The classic objection, Velasquez's ([LIT-1429](../literature.d/LIT-1429.md), [LIT-1432](../literature.d/LIT-1432.md)), is
-registered and unread, so it is unanswered.
-
 ## Note of 2026-11-22: Mulgan, read
 
 [LIT-1874](../literature.d/LIT-1874.md) ([NOTE-2306](../notes.d/NOTE-2306.md)) **bears on this account's moral-personhood half,

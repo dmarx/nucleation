@@ -168,21 +168,6 @@ are left to the book ([NOTE-460](../notes.d/NOTE-460.md), Limitations).
   what makes a motive the agent's own. The shapes are alike and the
   questions differ; the précis does not touch ownership of motives.
 
-## Note of 2026-10-30: what holds it back
-
-No reading in the record measures the attentional availability of
-self-model content together with reported selfhood, or reports a wholly
-opaque self-model either way. Metzinger 2013 ([LIT-1871](../literature.d/LIT-1871.md),
-[NOTE-1434](../notes.d/NOTE-1434.md)), read in full, narrows the test to the minimal case,
-"transparent spatiotemporal self-location is necessary and sufficient"
-for minimal selfhood. It names phenomenally opaque self-location in
-fully lucid bodiless dreams as the decisive case, and reports none. It
-also reads some meditative reports as identification with "phenomenality
-per se", not loss of self, so [THEORY-597](THEORY-597.md)'s "loss of basic self" cannot
-count as selfhood falling with opacity without a measure of opacity.
-Being No One ([LIT-467](../literature.d/LIT-467.md)) is Unavailable. [CLAIM-156](../claims.d/CLAIM-156.md) cites this reading as
-corroboration, and [CLAIM-355](../claims.d/CLAIM-355.md) still grounds on it.
-
 ## Note of 2026-11-01: transparency carried to epistemic openness
 
 *The Elephant and the Blind* (2024, [LIT-1943](../literature.d/LIT-1943.md), pp. 362–369) carries
@@ -190,8 +175,3 @@ this reading's transparency apparatus to the model of epistemic openness
 itself. It gives no test of the prediction that a fully opaque self-model
 would end selfhood. Meditation as "opacity control" names a mechanism
 but no measure. No status, title or warrant changes.
-
-
-## Note of 2026-11-06: what holds it back
-
-The Elephant and the Blind ([LIT-1943](../literature.d/LIT-1943.md), read in part 2026-11-01) and [CLAIM-355](../claims.d/CLAIM-355.md)'s note of that date add no measure of the attentional availability of self-model content and no report of a wholly opaque self-model either way. Being No One ([LIT-467](../literature.d/LIT-467.md)) is still Unavailable.

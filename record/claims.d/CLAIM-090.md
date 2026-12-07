@@ -91,25 +91,3 @@ a bias stated before the experiment, mostly whatever the starting function.
 Two of the eight negative-start families ended on the negative linear
 function, which is partial counter-evidence. The prior was taken from
 earlier studies rather than measured on these learners.
-
-## Note of 2026-10-29: what holds it back
-
-The claim's general form, that transmission is filtered by the transmitters'
-inductive biases, waits on a chain whose endpoint matches a prior measured
-on its own transmitters before transmission ([QUESTION-137](../questions.d/QUESTION-137.md)). [THEORY-489](../theory.d/THEORY-489.md)'s
-chains converge on a bias taken from earlier studies and do not tell
-sampling learners from MAP learners. [CASE-068](../cases.d/CASE-068.md)'s priors were measured after
-the experiment (Moussaïd), or predict less than the received message
-(Jagiello and Hills). [ARG-035](../arguments.d/ARG-035.md), from the two readings the manuscript cites,
-is Proposed because it holds only for sampling learners.
-
-## Note of 2026-11-20: what holds it back
-
-The wait of 2026-10-29 is not over: no chain the record holds ends on a
-prior or bias measured on its own transmitters before transmission
-([QUESTION-137](../questions.d/QUESTION-137.md); [LEAD-187](../leads.d/LEAD-187.md) is the plan to find or run one). The moves since
-were checked: version 4 added only a bearing, and [LIT-1895](../literature.d/LIT-1895.md) ([NOTE-1478](../notes.d/NOTE-1478.md)) is
-a formal instance with a stated bias whose endpoint is the zero function,
-measuring no human prior. Narrowing the title to [THEORY-489](../theory.d/THEORY-489.md)'s one
-function-learning task would free nothing, since [CLAIM-068](CLAIM-068.md) waits on
-chains from different stances and [CLAIM-191](CLAIM-191.md) on [CLAIM-182](CLAIM-182.md).

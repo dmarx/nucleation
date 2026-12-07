@@ -204,12 +204,6 @@ instance a proof that every validation procedure takes a fidelity judgement
 as an input. So the programme's studies test only the first disjunct, and
 only argument can defeat this claim on the circularity horn named above.
 
-## Note of 2026-10-29: what holds it back
-
-Its premise [CLAIM-004](CLAIM-004.md) is Proposed. The first disjunct needs pragmatic data
-with a correspondence validated independently, which no study has collected,
-and [QUESTION-005](../questions.d/QUESTION-005.md), which the second disjunct turns on, is Open.
-
 ## Note of 2026-11-11: its premises now
 
 The notes of 2026-10-13 and 2026-10-29 above name [CLAIM-004](CLAIM-004.md) as a premise,

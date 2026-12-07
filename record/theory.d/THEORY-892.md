@@ -122,12 +122,3 @@ The record's question on corporate psychopathy ([QUESTION-265](../questions.d/QU
 reading ([CLAIM-432](../claims.d/CLAIM-432.md)) and the objection to it ([CLAIM-431](../claims.d/CLAIM-431.md)). Bakan's
 *The Corporation* ([LIT-1430](../literature.d/LIT-1430.md)) applies the checklist to the corporation;
 Boddy ([LIT-1431](../literature.d/LIT-1431.md)) applies it to people in corporations.
-
-## Note of 2026-10-29: what holds it back
-
-The structure is stated as fact on one review by the instrument's author,
-whose evidence is largely forensic and several of whose antisocial items
-read criminal history. It waits on the four-factor, one-superordinate
-structure replicated by researchers independent of the instrument, and on
-the affective–antisocial ties shown in non-forensic samples measured
-without criminal history.
