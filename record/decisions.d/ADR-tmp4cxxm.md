@@ -74,7 +74,7 @@ as is the `retires_on` word.
   1,700 directives that say nothing a reader needs, at a cost that grows
   with every reading.
 - **Rejected ARG and Dissolved QUESTION as well.** A Rejected ARG is cited
-  to say that a route fails (ADR-136), which is sound, but its status is a
+  to say that a route fails ([ADR-136](ADR-136.md)), which is sound, but its status is a
   verdict against it. The owner, on 2026-12-07: "Rejected ARG and Dissolved
   QUESTION should be rare enough citations that we can continue require
   acknowledgements on those". Each such citation keeps its `inactive-ok`,
