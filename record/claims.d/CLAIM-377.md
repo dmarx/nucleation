@@ -47,7 +47,6 @@ summary: >-
 complements:
 - CLAIM-164
 ---
-<!-- inactive-ok-file: THEORY-084 — Proposed; the account this step was split from and that cites it, cited as open -->
 
 # CLAIM-377: Fisher equals Gauss–Newton and empirical NTK
 

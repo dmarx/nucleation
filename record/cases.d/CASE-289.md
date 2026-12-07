@@ -71,7 +71,6 @@ summary: >-
   checked on filing against case reporting; the scope of closure and the
   motive are the owner's characterization, recorded as such.
 ---
-<!-- inactive-ok-file: CLAIM-745 — filed from the exchange "Assess Depp Heard Abuse" (2026-11-17), new and Proposed -->
 
 # CASE-289: The 2026 immigrant-visa pause and vacatur
 
@@ -79,8 +78,8 @@ summary: >-
 
 **What is documented.** Checked on filing (2026-11-17) against the docket
 and law-firm summaries of the ruling, and since against the opinion
-itself, the Opinion and Order (ECF No. 83), read in NOTE-2054 and held as
-THEORY-1952. The later events in the last point are not in the opinion
+itself, the Opinion and Order (ECF No. 83), read in [NOTE-2054](../notes.d/NOTE-2054.md) and held as
+[THEORY-1952](../theory.d/THEORY-1952.md). The later events in the last point are not in the opinion
 and were not checked against any reading.
 
 - The State Department announced the policy on 2026-01-14, effective
@@ -116,7 +115,7 @@ and were not checked against any reading.
   guidance, and that the plaintiffs moved to enforce the judgment. These
   events come after ECF No. 83 and are reported, not checked.
 
-Sources: the opinion, LIT-2727 (read in NOTE-2054); the docket,
+Sources: the opinion, [LIT-2727](../literature.d/LIT-2727.md) (read in [NOTE-2054](../notes.d/NOTE-2054.md)); the docket,
 https://www.courtlistener.com/docket/72218277/catholic-legal-immigration-network-inc-v-rubio/;
 BAL's summary of the ruling,
 https://www.bal.com/immigration-news/united-states-federal-court-vacates-75-country-immigrant-visa-issuance-suspension/;
@@ -176,4 +175,4 @@ CLINIC v. Rubio, ECF No. 83, read ([NOTE-2054](../notes.d/NOTE-2054.md), [THEORY
 
 ## Note of 2026-12-07: corrected
 
-The hold the note of 2026-11-18 named is met: "What is documented" no longer says the record has not read the opinion, and the three corrections are written in, each checked against NOTE-2054's quotations and THEORY-1952: the Cable ordered refusal under § 221(g), quoted at p. 10; the nationality-discrimination holding is the court's own (p. 34), with § 1201(g) and 22 C.F.R. § 40.6 as a third ground; and the court held the policy not contrary to the public-charge provision (p. 32) and gave judgment to the Government on notice-and-comment (p. 47). The note of 2026-11-17 cites pp. 9 and 39 for the Cable's "not been refused under another ground of ineligibility"; NOTE-2054 does not quote that passage, so the corrected text cites the Cable by NOTE-2054's p. 10 quotation instead. The later events (the pause lifted, the interview pause, the motion to enforce) remain unchecked, and the text now says so. Written in by the assistant (Claude, in this session) in the follow-up to the promotion review of 2026-12-07 (curation entry of 2026-12-07, section 10), at the owner's word: "open the follow-up PR as recommended". No status change here.
+The hold the note of 2026-11-18 named is met: "What is documented" no longer says the record has not read the opinion, and the three corrections are written in, each checked against [NOTE-2054](../notes.d/NOTE-2054.md)'s quotations and [THEORY-1952](../theory.d/THEORY-1952.md): the Cable ordered refusal under § 221(g), quoted at p. 10; the nationality-discrimination holding is the court's own (p. 34), with § 1201(g) and 22 C.F.R. § 40.6 as a third ground; and the court held the policy not contrary to the public-charge provision (p. 32) and gave judgment to the Government on notice-and-comment (p. 47). The note of 2026-11-17 cites pp. 9 and 39 for the Cable's "not been refused under another ground of ineligibility"; [NOTE-2054](../notes.d/NOTE-2054.md) does not quote that passage, so the corrected text cites the Cable by [NOTE-2054](../notes.d/NOTE-2054.md)'s p. 10 quotation instead. The later events (the pause lifted, the interview pause, the motion to enforce) remain unchecked, and the text now says so. Written in by the assistant (Claude, in this session) in the follow-up to the promotion review of 2026-12-07 (curation entry of 2026-12-07, section 10), at the owner's word: "open the follow-up PR as recommended". No status change here.

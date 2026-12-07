@@ -29,7 +29,7 @@ summary: >-
   (Figs. 6–7).
 ---
 
-<!-- inactive-ok-file: THEORY-080 THEORY-084 — Proposed; named in the dated note of 2026-10-16 as citing this paper, nothing in the reading rests on them -->
+<!-- inactive-ok-file: THEORY-080 — Proposed; named in the dated note of 2026-10-16 as citing this paper, nothing in the reading rests on them -->
 
 # NOTE-481: The Convergence Rate of Neural Networks for Learned Functions of Different Frequencies
 

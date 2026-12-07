@@ -31,7 +31,7 @@ summary: >-
   session); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: THEORY-186 THEORY-084 THEORY-078 CLAIM-835 — Proposed or new; cited for the sense each fixes -->
+<!-- inactive-ok-file: THEORY-186 THEORY-078 — Proposed or new; cited for the sense each fixes -->
 <!-- inactive-ok-file: THEORY-2161 — Proposed, new or Deferred; filed on 2026-11-21 from the readings of that day -->
 
 # TERM-137: weak direction

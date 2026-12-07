@@ -60,7 +60,6 @@ Classes that reshape preferences only when used supports the reading of
 [CLAIM-762](../claims.d/CLAIM-762.md) the case was filed for.
 
 ## Note of 2026-11-22: the laboratory run
-<!-- inactive-ok-file: CASE-367 CLAIM-954 CLAIM-955 — new; the study run for this lead and the claims filed from it -->
 
 Run by the assistant as a delegated lead worker, as a numpy simulation
 (scratch/studies/lead-030/, branch claude/lead-030-genres-laboratory),

@@ -74,7 +74,6 @@ summary: >-
   owner's call.
 ---
 <!-- inactive-ok-file: CLAIM-327 — Proposed; the case this study runs and the claims it bears on -->
-<!-- inactive-ok-file: CASE-367 — new; the study this claim reports -->
 
 # CLAIM-954: Only randomized exposure separates class roles
 

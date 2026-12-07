@@ -60,7 +60,7 @@ summary: >-
   call.
 ---
 <!-- inactive-ok-file: CLAIM-1471 CLAIM-1563 — Proposed; filed from the same exchange -->
-<!-- inactive-ok-file: CLAIM-710 CLAIM-731 — Proposed; the held friction claims -->
+<!-- inactive-ok-file: CLAIM-710 — Proposed; the held friction claims -->
 
 # CLAIM-1560: What a whole counts as friction can be a part's attempt at regulation
 

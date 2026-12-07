@@ -99,7 +99,7 @@ summary: >-
   aquifer ([CASE-282](../cases.d/CASE-282.md)) that A's [QUESTION-484](../questions.d/QUESTION-484.md) is put to. The account adds
   nothing of its own; its standing is its components'.
 ---
-<!-- inactive-ok-file: CLAIM-745 CASE-289 CLAIM-729 CASE-282 — components, filed from the exchange "Assess Depp Heard Abuse" on 2026-11-17, new and Proposed or Open -->
+<!-- inactive-ok-file: CLAIM-729 CASE-282 — components, filed from the exchange "Assess Depp Heard Abuse" on 2026-11-17, new and Proposed or Open -->
 <!-- inactive-ok-file: CLAIM-747 SYNTHESIS-104 — filed on 2026-11-17, new and Proposed; citations, and the sibling part account -->
 <!-- inactive-ok-file: CLAIM-624 SYNTHESIS-094 ARG-063 — Proposed; citations, with their standing -->
 <!-- inactive-ok-file: THEORY-1962 THEORY-1964 THEORY-1994 THEORY-1954 THEORY-1992 THEORY-1970 THEORY-1965 — the readings of 2026-11-18, Proposed; cited as the support each component has -->

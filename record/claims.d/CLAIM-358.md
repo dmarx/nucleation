@@ -123,9 +123,8 @@ bears_on:
 ---
 <!-- inactive-ok-file: TERM-053 — Superseded by ADR-070 (conferral, TERM-103; grant, TERM-101); cited as the term of its time -->
 <!-- inactive-ok-file: THEORY-1283 — Open or Proposed; the outward route filed as a question, and Massumi's micropolitics set beside this claim -->
-<!-- inactive-ok-file: CLAIM-162 ARG-016 THEORY-056 THEORY-062 THEORY-077 CLAIM-364 — Proposed; the claims and readings this one rests on or is set beside, open -->
+<!-- inactive-ok-file: CLAIM-162 ARG-016 THEORY-056 THEORY-062 THEORY-077 — Proposed; the claims and readings this one rests on or is set beside, open -->
 <!-- inactive-ok-file: CLAIM-163 — Superseded; the objection as first filed, now ARG-016 -->
-<!-- inactive-ok-file: CASE-382 CLAIM-981 — new on 2026-11-22; the cost-side fit and its finding, cited in the note of 2026-11-22 -->
 
 # CLAIM-358: Local accommodation amortizes arbitration
 

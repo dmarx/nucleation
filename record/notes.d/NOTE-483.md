@@ -28,7 +28,6 @@ summary: >-
   degrees 1, 2, 4 in that order, also on three non-uniform densities.
 ---
 
-<!-- inactive-ok-file: THEORY-084 — Proposed; named in the dated note of 2026-10-16 as citing this paper, nothing in the reading rests on it -->
 
 # NOTE-483: Towards Understanding the Spectral Bias of Deep Learning
 

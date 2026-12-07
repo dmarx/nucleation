@@ -56,7 +56,6 @@ summary: >-
   to 18 % of their teachers themselves (k_T from 0.85 to 1.5). The wording is the assistant's
   (Claude, in this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CASE-365 — new; the run this claim is drawn from -->
 
 # CLAIM-951: A partial loop can need more outside supply
 

@@ -63,7 +63,6 @@ summary: >-
   over either if the case was ascertained by fame. The wording is the
   assistant's (Claude, in this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CASE-410 — new; filed by the lead run of 2026-11-23 -->
 <!-- inactive-ok-file: CLAIM-332 — Proposed; the thesis whose defeater is priced here -->
 
 # CLAIM-1026: One adopted line cannot settle the defeater

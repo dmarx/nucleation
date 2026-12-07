@@ -79,7 +79,6 @@ summary: >-
   assistant's (Claude, in this session); adopting it is the owner's call.
 ---
 <!-- inactive-ok-file: CLAIM-157 CLAIM-167 LIT-005 — Proposed; the block criterion this applies, the claim on one-way drive it is read with, and Bourrat's paper -->
-<!-- inactive-ok-file: CASE-347 — new, filed with this claim -->
 
 # CLAIM-926: Lagged block test cannot see common drive
 

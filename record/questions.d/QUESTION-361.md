@@ -32,7 +32,6 @@ summary: >-
   iterated reconstruction preserves task-relative sufficiency, by adding
   who runs the reconstruction and whether the successor can carry it on.
 ---
-<!-- inactive-ok-file: CASE-365 CLAIM-957 — new, filed under LEAD-093 on 2026-11-22 -->
 
 # QUESTION-361: Is an organization's recursive production usefully understood as self-distillation, each realization generating a specification of its own effective organization that constrains how its successor is built, and if so, what makes the distillation the organization's own rather than run by an outside optimizer, and what makes a successor a good teacher as well as a faithful student?
 

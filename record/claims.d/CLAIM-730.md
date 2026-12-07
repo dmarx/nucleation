@@ -76,7 +76,6 @@ works:
 <!-- inactive-ok-file: CLAIM-711 — Proposed or Open; filed from the first share of the same exchange (PR 510) -->
 <!-- inactive-ok-file: TERM-124 — Proposed; the claims this rests on and the record's term for domination -->
 <!-- inactive-ok-file: CLAIM-710 — Proposed or Open; filed from the first share of the same exchange (PR 510) and reconciled with this filing on 2026-11-18 -->
-<!-- inactive-ok-file: CLAIM-731 — filed from the exchange "Assess Depp Heard Abuse" on 2026-11-17 -->
 
 # CLAIM-730: Slow rules can dominate fast processes
 

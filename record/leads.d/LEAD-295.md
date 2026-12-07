@@ -46,7 +46,7 @@ summary: >-
   experiment would still be needed." The wording is A's (ChatGPT, in the
   exchange of 2026-11-26); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1365 CLAIM-1403 CLAIM-1380 CLAIM-184 TERM-186 — Proposed; the claims this would test, filed from the same exchange on 2026-11-26, and a held claim -->
+<!-- inactive-ok-file: CLAIM-1365 CLAIM-1403 CLAIM-1380 TERM-186 — Proposed; the claims this would test, filed from the same exchange on 2026-11-26, and a held claim -->
 
 # LEAD-295: Compare retention policies on a frozen snapshot of the record: complete corpus, standing-filtered retrieval, availability tiers, tiers with condensation and aggressive removal, on tasks drawn from the record's own work, with a historical replay
 

@@ -67,7 +67,7 @@ summary: >-
   it up. The wording is A's (ChatGPT, at A54 of the exchange "Explain
   First Contact RL"); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1001 CLAIM-1015 TERM-167 — Proposed; the claims this rests on, complements or is read against -->
+<!-- inactive-ok-file: CLAIM-1001 TERM-167 — Proposed; the claims this rests on, complements or is read against -->
 
 # CLAIM-1177: Adaptive governance maintains an inquiry ecology
 

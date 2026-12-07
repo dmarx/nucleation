@@ -18,7 +18,7 @@ line:
 advances:
 - THEORY-084
 summary: >-
-  THEORY-084's promote_when, moved into a lead at the owner's word of
+  [THEORY-084](../theory.d/THEORY-084.md)'s promote_when, moved into a lead at the owner's word of
   2026-12-07 ("promote them and move the untested defeaters into LEADs"):
   the numerical check of the Gauss–Newton spectrum of wide fully connected
   ReLU networks under squared loss on uniform data on the sphere, looking
@@ -27,18 +27,18 @@ summary: >-
   thresholds at gaps keep stable ones; and a held source for the
   Davis–Kahan-type step.
 ---
-<!-- inactive-ok-file: ADR-tmp0ao99 THEORY-084 — Proposed; the promotion rule and the account this lead advances -->
+<!-- inactive-ok-file: ADR-tmp0ao99 — Proposed; the promotion rule and the account this lead advances -->
 
 # LEAD-tmplnh63: Compute the lazy-regime Gauss–Newton spectrum of wide ReLU networks on the sphere and test whether thresholds are stable only at gaps between harmonic blocks
 
 ## What it would do
 
-The check THEORY-084's promote_when names, in its own terms:
+The check [THEORY-084](../theory.d/THEORY-084.md)'s promote_when names, in its own terms:
 
 1. **The spectrum.** Compute the Gauss–Newton spectrum of wide fully
    connected ReLU networks, with two layers and with at least three, under
    squared loss on uniform data on S^(d−1), at initialisation and after
-   training in the lazy regime. By CLAIM-377 its non-zero part is the
+   training in the lazy regime. By [CLAIM-377](../claims.d/CLAIM-377.md) its non-zero part is the
    empirical NTK Gram spectrum, so the n × n Gram matrix JJᵀ suffices.
    Look for plateaus of N(d, k) near-equal eigenvalues at heights
    proportional to µ_k, ordered by height.
@@ -53,18 +53,18 @@ thousands, run on a CPU in hours; the reading is one textbook or paper.
 
 ## What would count
 
-From THEORY-084's promote_when:
+From [THEORY-084](../theory.d/THEORY-084.md)'s promote_when:
 
 - **For the account:** thresholds inside a plateau keep subspaces that
   change from sample to sample, while thresholds at gaps keep stable
   ones, with stability tracking the gap as Cao et al.'s eigengap condition
-  (LIT-624) suggests.
+  ([LIT-624](../literature.d/LIT-624.md)) suggests.
 - **Against it:** no plateaus appear at widths where the lazy
   approximation otherwise holds; or thresholds inside a plateau keep
   stable subspaces, which would mean the splitting within a block is
   systematic rather than sampling noise.
 
-Spectra of classifiers trained with cross-entropy (LIT-613) cannot settle
+Spectra of classifiers trained with cross-entropy ([LIT-613](../literature.d/LIT-613.md)) cannot settle
 it, since that is a different matrix in a different regime.
 
 ## Where it came from
@@ -72,6 +72,6 @@ it, since that is a different matrix in a different regime.
 The promotion review of 2026-12-07 (curation entry of 2026-12-07, section
 10) found this test carried by no LEAD; the owner ruled untested tests go
 to LEADs. The account was held back on it; under that ruling it can be
-promoted on its manuscript use (ADR-tmp0ao99), and the test is kept here,
-as ADR-109 files a proposed test: a lead that advances the entry it bears
+promoted on its manuscript use ([ADR-tmp0ao99](../decisions.d/ADR-tmp0ao99.md)), and the test is kept here,
+as [ADR-109](../decisions.d/ADR-109.md) files a proposed test: a lead that advances the entry it bears
 on.

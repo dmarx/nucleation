@@ -300,7 +300,7 @@ application returns arbitrariness in a new form (§5.3). An independent instance
 coming apart. Relation: corroborates.
 
 ## Note of 2026-11-17: oversight pushed past its operating capacity by volume, from "Assess Depp Heard Abuse"
-<!-- inactive-ok-file: CLAIM-731 CLAIM-730 — filed from the exchange "Assess Depp Heard Abuse" on 2026-11-17 -->
+<!-- inactive-ok-file: CLAIM-730 — filed from the exchange "Assess Depp Heard Abuse" on 2026-11-17 -->
 
 A33 §1 of the exchange "Assess Depp Heard Abuse" (2026-11-15), after the
 owner pointed to the record's resource-boundedness (U16): "**Formal

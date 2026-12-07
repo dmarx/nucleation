@@ -70,7 +70,7 @@ works:
 - governance-of-becoming
 - organizational-origins-of-misalignment
 ---
-<!-- inactive-ok-file: TERM-124 CLAIM-364 CLAIM-670 — Proposed; the record's nearest entries, cited with their standing -->
+<!-- inactive-ok-file: TERM-124 CLAIM-670 — Proposed; the record's nearest entries, cited with their standing -->
 
 # CLAIM-728: Residual control leaves terms at discretion
 

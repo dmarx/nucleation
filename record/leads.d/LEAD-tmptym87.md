@@ -17,7 +17,7 @@ line:
 advances:
 - THEORY-495
 summary: >-
-  THEORY-495's promote_when, moved into a lead at the owner's word of
+  [THEORY-495](../theory.d/THEORY-495.md)'s promote_when, moved into a lead at the owner's word of
   2026-12-07 ("promote them and move the untested defeaters into LEADs"):
   experiments that hold collaboration fixed and vary only whether a joint
   commitment was made, run before age three and in non-WEIRD populations,
@@ -25,13 +25,13 @@ summary: >-
   joint spoils as outcomes. First step: search for such studies already
   published.
 ---
-<!-- inactive-ok-file: ADR-tmp0ao99 THEORY-495 CLAIM-766 — Proposed; the promotion rule, the account this lead advances, and the claim its neighbour LEAD-198 advances -->
+<!-- inactive-ok-file: ADR-tmp0ao99 — Proposed; the promotion rule, the account this lead advances, and the claim its neighbour LEAD-198 advances -->
 
 # LEAD-tmptym87: Test whether obligation-specific behaviours track joint commitment rather than collaboration before age three and in non-WEIRD samples
 
 ## What it would do
 
-THEORY-495's promote_when asks for "experiments that hold collaboration
+[THEORY-495](../theory.d/THEORY-495.md)'s promote_when asks for "experiments that hold collaboration
 fixed and vary only whether a joint commitment was made, run before age
 three and in non-WEIRD populations, with the obligation-specific behaviours
 (protest at a knowing defection, leave-taking, equal division of joint
@@ -48,13 +48,13 @@ spoils) as outcomes."
   at least one non-WEIRD population, collaborating with and without an
   explicit joint commitment, the collaboration itself held the same.
 
-LEAD-198 is a neighbour, not this test: it crosses commitment with a
-salient or known split at ages three and five, for CLAIM-766, and does not
+[LEAD-198](LEAD-198.md) is a neighbour, not this test: it crosses commitment with a
+salient or known split at ages three and five, for [CLAIM-766](../claims.d/CLAIM-766.md), and does not
 go below three or outside WEIRD samples.
 
 ## What would count
 
-From THEORY-495's promote_when:
+From [THEORY-495](../theory.d/THEORY-495.md)'s promote_when:
 
 - **For the account:** the obligation-specific behaviours track the
   commitment, and not the collaboration or the adult framing.
@@ -70,6 +70,6 @@ separate commitment from collaboration.
 The promotion review of 2026-12-07 (curation entry of 2026-12-07, section
 10) found this test carried by no LEAD; the owner ruled untested tests go
 to LEADs. The account was held back on it; under that ruling it can be
-promoted on its manuscript use (ADR-tmp0ao99), and the test is kept here,
-as ADR-109 files a proposed test: a lead that advances the entry it bears
+promoted on its manuscript use ([ADR-tmp0ao99](../decisions.d/ADR-tmp0ao99.md)), and the test is kept here,
+as [ADR-109](../decisions.d/ADR-109.md) files a proposed test: a lead that advances the entry it bears
 on, at stage idea unless it is worked out.

@@ -63,7 +63,7 @@ summary: >-
 ---
 <!-- inactive-ok-file: THEORY-1283 — Proposed; Massumi's micropolitics, a neighbouring form of non-domination -->
 <!-- inactive-ok-file: CLAIM-016 TERM-006 QUESTION-011 — Deferred; the set-aside authenticity line this claim is a candidate repair for, cited to say what it would repair -->
-<!-- inactive-ok-file: THEORY-040 THEORY-054 CLAIM-364 — Proposed; the claims and readings set beside this one, open -->
+<!-- inactive-ok-file: THEORY-040 THEORY-054 — Proposed; the claims and readings set beside this one, open -->
 
 # CLAIM-362: Non-domination is part of authenticity, not all
 

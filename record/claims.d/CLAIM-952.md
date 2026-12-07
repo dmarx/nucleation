@@ -64,7 +64,6 @@ summary: >-
   supply. The wording is the assistant's (Claude, in this session);
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CASE-365 — new; the run this claim is drawn from -->
 
 # CLAIM-952: Repair alone never frees a nucleus from supply
 

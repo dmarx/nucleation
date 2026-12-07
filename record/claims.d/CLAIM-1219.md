@@ -73,7 +73,7 @@ superseded_by:
 - CLAIM-1270
 ---
 
-<!-- inactive-ok-file: CLAIM-1309 CLAIM-364 — Proposed; the owner's theses this develops and the held equivalence claim -->
+<!-- inactive-ok-file: CLAIM-1309 — Proposed; the owner's theses this develops and the held equivalence claim -->
 
 # CLAIM-1219: Implicit contracts can't be read off behaviour
 

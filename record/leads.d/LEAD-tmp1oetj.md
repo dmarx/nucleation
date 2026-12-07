@@ -17,7 +17,7 @@ line:
 advances:
 - CLAIM-541
 summary: >-
-  CLAIM-541's remaining hold, moved into a lead at the owner's word of
+  [CLAIM-541](../claims.d/CLAIM-541.md)'s remaining hold, moved into a lead at the owner's word of
   2026-12-07 ("promote them and move the untested defeaters into LEADs"):
   its formal instance, Ott–Grebogi–Yorke control, is known to the record
   only second-hand. A checked simulation in scratch/ showing small
@@ -26,15 +26,15 @@ summary: >-
   control stops; or a reading of OGY or Shinbrot et al. if either becomes
   available.
 ---
-<!-- inactive-ok-file: ADR-tmp0ao99 CLAIM-541 LIT-1997 LIT-1972 — Proposed or Unavailable; the promotion rule, the claim this lead advances, and the unread works its formal instance rests on -->
+<!-- inactive-ok-file: ADR-tmp0ao99 LIT-1997 LIT-1972 — Proposed or Unavailable; the promotion rule, the claim this lead advances, and the unread works its formal instance rests on -->
 
 # LEAD-tmp1oetj: Simulate Ott–Grebogi–Yorke control on the Hénon map, holding an unstable orbit with small timed perturbations and losing it when control stops
 
 ## What it would do
 
-CLAIM-541's note of 2026-11-23 says what remains: "no reading or
+[CLAIM-541](../claims.d/CLAIM-541.md)'s note of 2026-11-23 says what remains: "no reading or
 demonstration of Ott, Grebogi and Yorke's control is in the record
-(LIT-1997 and LIT-1972 are Unavailable). A reading, or a checked
+([LIT-1997](../literature.d/LIT-1997.md) and [LIT-1972](../literature.d/LIT-1972.md) are Unavailable). A reading, or a checked
 simulation in scratch/ showing small parameter perturbations holding an
 unstable orbit of, say, the Hénon map, with the orbit lost once control
 stops, would let the ruling be made."
@@ -55,8 +55,8 @@ The simulation:
 5. Tests in scratch/: the orbit is a fixed point of the map, the
    linearization matches finite differences, and with δ = 0 nothing is held.
 
-Rough cost: one short script and its tests, an hour or two. If LIT-1997 or
-LIT-1972 becomes available, reading it does the same work.
+Rough cost: one short script and its tests, an hour or two. If [LIT-1997](../literature.d/LIT-1997.md) or
+[LIT-1972](../literature.d/LIT-1972.md) becomes available, reading it does the same work.
 
 ## What would count
 
@@ -77,8 +77,8 @@ grounds the formal instance the claim uses.
 The promotion review of 2026-12-07 (curation entry of 2026-12-07, section
 10) found this test carried by no LEAD; the owner ruled untested tests go
 to LEADs. The claim was held back on it, the sinological wait being over
-under the owner's ruling CLAIM-1187; under that ruling it can be promoted
-on its manuscript use (ADR-tmp0ao99), and the test is kept here, as
-ADR-109 files a proposed test: a lead that advances the entry it bears on.
-LEAD-231, the reading of Slingerland, carries the sinological check, not
+under the owner's ruling [CLAIM-1187](../claims.d/CLAIM-1187.md); under that ruling it can be promoted
+on its manuscript use ([ADR-tmp0ao99](../decisions.d/ADR-tmp0ao99.md)), and the test is kept here, as
+[ADR-109](../decisions.d/ADR-109.md) files a proposed test: a lead that advances the entry it bears on.
+[LEAD-231](LEAD-231.md), the reading of Slingerland, carries the sinological check, not
 this one.

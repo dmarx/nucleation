@@ -36,7 +36,6 @@ summary: >-
   networks or lagged dynamics that finds such a collective and still
   rejects mere common input.
 ---
-<!-- inactive-ok-file: CASE-347 CLAIM-926 — new, filed 2026-11-22 from LEAD-026's study -->
 
 # QUESTION-116: What is the time-lagged form of the block criterion, for a collective whose members are weakly coupled at every instant but strongly connected through time-respecting paths of transmission, across generations and through stored artifacts?
 

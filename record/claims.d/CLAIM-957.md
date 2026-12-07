@@ -61,7 +61,6 @@ summary: >-
   students there are. The wording is the assistant's (Claude, in this
   session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CASE-365 — new or Proposed; the run this claim is drawn from, and the case of governing rules that QUESTION-361 cites -->
 
 # CLAIM-957: Teaching gain alone decides succession
 

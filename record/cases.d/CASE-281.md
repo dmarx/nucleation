@@ -50,7 +50,7 @@ summary: >-
   record's use of it. Proposed because the reading is A's and the work
   unread.
 ---
-<!-- inactive-ok-file: THEORY-232 CLAIM-364 — Proposed; the record's nearest entries, cited with their standing -->
+<!-- inactive-ok-file: THEORY-232 — Proposed; the record's nearest entries, cited with their standing -->
 
 # CASE-281: Marshmallow task, reliable and unreliable adult
 

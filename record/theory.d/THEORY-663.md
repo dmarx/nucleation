@@ -41,7 +41,6 @@ summary: >-
   sham guilt" (p. 51). His "unfairness" is inequity in exchange, not the
   division of a disputed resource.
 ---
-<!-- inactive-ok-file: THEORY-495 — Proposed; Tomasello's account, named beside his book as a disagreement, not leaned on -->
 
 <!-- inactive-ok-file: LIT-503 — Proposed: Curry 2016, the statement of morality-as-cooperation; cited for the exchange domain it takes from Trivers -->
 <!-- inactive-ok-file: LIT-495 — Unavailable: Alexander 1987, The Biology of Moral Systems; cited as building moral systems on the indirect reciprocity this paper anticipates -->

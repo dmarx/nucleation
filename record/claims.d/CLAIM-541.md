@@ -125,7 +125,7 @@ the APS makes those free it should be Unfetched.
 
 The record has read no account of wu-wei: Slingerland ([LIT-1994](../literature.d/LIT-1994.md)) and Bruya ([LIT-910](../literature.d/LIT-910.md)) are Unavailable, so the sinological test its defeater names has not been run. Its formal instance, Ott, Grebogi and Yorke's method, is known here only second-hand ([LIT-1997](../literature.d/LIT-1997.md), [LIT-1972](../literature.d/LIT-1972.md), Unavailable). A reading of either would let the ruling be made.
 
-<!-- inactive-ok-file: CLAIM-998 CLAIM-1061 CLAIM-1122 CLAIM-711 — Proposed or Open; cited in the assistant's answer of 2026-11-23 on wu-wei -->
+<!-- inactive-ok-file: CLAIM-1061 CLAIM-1122 CLAIM-711 — Proposed or Open; cited in the assistant's answer of 2026-11-23 on wu-wei -->
 
 ## Note of 2026-11-23: wu-wei across the exchange "Explain First Contact RL"
 

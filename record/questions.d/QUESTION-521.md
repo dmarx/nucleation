@@ -25,7 +25,7 @@ summary: 'The owner''s question of 2026-11-23, under the dialectic regime, promp
   regularized; the two answers filed for it are the assistant''s.'
 ---
 
-<!-- inactive-ok-file: TERM-166 CLAIM-1015 CLAIM-1074 CLAIM-1153 SYNTHESIS-122 — Proposed or Open; the terms of the question and its answers -->
+<!-- inactive-ok-file: TERM-166 CLAIM-1074 CLAIM-1153 SYNTHESIS-122 — Proposed or Open; the terms of the question and its answers -->
 
 # QUESTION-521: Is there a principled distinction between a collective that is a pseudo-self and an ecosystem of such collectives that is not one, or is the difference a function of the order or scale from which the system is analyzed?
 

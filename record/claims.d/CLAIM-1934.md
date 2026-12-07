@@ -40,7 +40,6 @@ summary: >-
   governability". The wording is A's (ChatGPT, at A45 of the exchange
   "Contemporary Advertising Ecosystem"); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-364 — Proposed; the claims this one generalizes and sits beside -->
 
 # CLAIM-1934: Eliminating disagreement is not evidence of alignment
 

@@ -93,7 +93,6 @@ summary: >-
   part.
 ---
 <!-- inactive-ok-file: CASE-320 CLAIM-884 LIT-005 LIT-049 — new, filed 2026-11-22 from LEAD-167's computation, and the Proposed papers and reading it bears on -->
-<!-- inactive-ok-file: CASE-347 CLAIM-926 — new, filed 2026-11-22 from LEAD-026's study -->
 
 # QUESTION-115: Beyond what retention, dynamical independence and Ψ are known to track, can a collective's boundary, its temporal resolution and its macrostate be found together, by temporal information retention, dynamical independence, effective information and an Occam price on the candidate, and where these criteria disagree on one system, which level does each pick?
 

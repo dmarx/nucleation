@@ -111,7 +111,7 @@ summary: >-
 ---
 <!-- inactive-ok-file: ADR-145 CLAIM-1672 CLAIM-630 CLAIM-1829 QUESTION-489 THEORY-2432 — Proposed, Rejected or new; entries this filing cites as open -->
 <!-- inactive-ok-file: THEORY-2023 — Proposed; cited in this filing of 2026-11-19 -->
-<!-- inactive-ok-file: CLAIM-603 CLAIM-731 — Proposed; cited in this filing of 2026-11-19 -->
+<!-- inactive-ok-file: CLAIM-603 — Proposed; cited in this filing of 2026-11-19 -->
 
 # CLAIM-303: Filing is worth it only when reuse covers cost
 

@@ -56,7 +56,6 @@ summary: >-
 corroborates:
 - CLAIM-363
 ---
-<!-- inactive-ok-file: THEORY-495 — Proposed; Tomasello's account, named beside his book, not leaned on -->
 <!-- inactive-ok-file: THEORY-414 — Proposed; the rival account, named as one end of the rivalry -->
 <!-- inactive-ok-file: QUESTION-007 — Deferred; named to say why no answers edge is filed -->
 <!-- inactive-ok-file: THEORY-043 THEORY-057 — Proposed; accounts that use this paper in their bodies, named and not leaned on -->

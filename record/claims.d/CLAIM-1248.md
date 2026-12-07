@@ -47,7 +47,6 @@ summary: >-
   assistant (Claude, in this session); adopting it, and its membership, is
   the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-364 — Proposed; the component -->
 
 # CLAIM-1248: Conditioned and negotiated share maintenance
 

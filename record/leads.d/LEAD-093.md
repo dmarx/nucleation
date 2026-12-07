@@ -34,7 +34,7 @@ summary: >-
   Named in [QUESTION-399](../questions.d/QUESTION-399.md) and [QUESTION-361](../questions.d/QUESTION-361.md). Filed by the backlog audit of
   2026-11-19.
 ---
-<!-- inactive-ok-file: CASE-365 CLAIM-953 CLAIM-952 CLAIM-951 CLAIM-957 CLAIM-956 CLAIM-958 — new, filed under LEAD-093 on 2026-11-22 -->
+<!-- inactive-ok-file: CLAIM-956 CLAIM-958 — new, filed under LEAD-093 on 2026-11-22 -->
 
 # LEAD-093: Construct a nucleus that, once formed, takes part in producing or repairing the constraints of its own formation, and measure when the loop closes
 

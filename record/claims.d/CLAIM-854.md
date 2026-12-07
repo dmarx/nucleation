@@ -54,7 +54,7 @@ summary: >-
   session).
 ---
 <!-- inactive-ok-file: THEORY-2174 CLAIM-855 CLAIM-856 ARG-174 ARG-173 — Proposed or new; the readings of 2026-11-22 and the rival readings filed from them -->
-<!-- inactive-ok-file: THEORY-2162 ARG-162 TERM-143 CLAIM-835 — Proposed or new; the reading, its argument, its test and the term it uses -->
+<!-- inactive-ok-file: THEORY-2162 ARG-162 TERM-143 — Proposed or new; the reading, its argument, its test and the term it uses -->
 <!-- inactive-ok-file: LIT-3047 — Proposed, Deferred or new; the readings of 2026-11-22 (Wang, Wu and Fan; Yang, Steinhardt and Hu; Ansuini and colleagues; Cai and colleagues; Martínez-Sánchez and colleagues), their arguments, and the entries they bear on -->
 
 # CLAIM-854: Discrimination peaks in a truncated band

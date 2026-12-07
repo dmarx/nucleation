@@ -46,9 +46,8 @@ summary: 'The owner''s ruling of 2026-11-23, in this session, after the assistan
   the sinological perspective in our account." The owner''s. Applied in the
   same change to [CLAIM-541](CLAIM-541.md), [CLAIM-1061](CLAIM-1061.md), [CLAIM-998](CLAIM-998.md) and [LEAD-231](../leads.d/LEAD-231.md).'
 ---
-<!-- inactive-ok-file: CLAIM-541 — not in force; named in the line-hygiene history note as relation targets -->
 
-<!-- inactive-ok-file: CLAIM-998 CLAIM-1071 CLAIM-1061 — Proposed or Open; filed or revised at the owner's ruling of 2026-11-23 -->
+<!-- inactive-ok-file: CLAIM-1071 CLAIM-1061 — Proposed or Open; filed or revised at the owner's ruling of 2026-11-23 -->
 
 # CLAIM-1187: Wu-wei: dynamics perspectives over sinology
 

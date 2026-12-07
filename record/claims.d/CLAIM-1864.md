@@ -52,7 +52,6 @@ summary: >-
   Advertising Ecosystem"); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-656 — Proposed; the journalism claim this extends and the exploitation-through-access claim beside it -->
 
 # CLAIM-1864: An intermediary can improve access to distributed knowledge while depleting the resource flows that reproduce it
 

@@ -62,7 +62,7 @@ works:
 - governance-of-possibility
 ---
 
-<!-- inactive-ok-file: CLAIM-541 CLAIM-1122 LIT-1994 — Proposed or Unavailable; cited in the assistant's answer of 2026-11-23 on wu-wei -->
+<!-- inactive-ok-file: CLAIM-1122 LIT-1994 — Proposed or Unavailable; cited in the assistant's answer of 2026-11-23 on wu-wei -->
 
 # CLAIM-998: Effortless action has a direction
 

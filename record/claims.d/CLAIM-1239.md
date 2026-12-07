@@ -63,7 +63,7 @@ summary: >-
   Normativity'); the owner adopted it on
   2026-12-07.
 ---
-<!-- inactive-ok-file: CLAIM-364 CLAIM-728 — Proposed; cited as filed or held beside this entry, whatever its standing -->
+<!-- inactive-ok-file: CLAIM-728 — Proposed; cited as filed or held beside this entry, whatever its standing -->
 <!-- inactive-ok-file: LIT-3241 — Deferred; cited as filed or held beside this entry, whatever its standing -->
 
 # CLAIM-1239: Contract-like relations govern deviation

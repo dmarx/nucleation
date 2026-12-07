@@ -18,7 +18,7 @@ line:
 advances:
 - CLAIM-1520
 summary: >-
-  CLAIM-1520's first defeater, moved into a lead at the owner's word of
+  [CLAIM-1520](../claims.d/CLAIM-1520.md)'s first defeater, moved into a lead at the owner's word of
   2026-12-07 ("promote them and move the untested defeaters into LEADs"):
   whether the proposed family of reciprocal specification–realization
   processes adds anything beyond ordinary coupled dynamical systems. Find a
@@ -33,7 +33,7 @@ summary: >-
 
 ## What it would do
 
-CLAIM-1520's defeated_if: "a showing that the proposed common structure
+[CLAIM-1520](../claims.d/CLAIM-1520.md)'s defeated_if: "a showing that the proposed common structure
 is so general that it adds nothing beyond ordinary coupled dynamical
 systems, that is, no result about the family that does not hold of any
 two coupled processes under budgets; or that specification and
@@ -52,9 +52,9 @@ unanswered."
    the revisability of the coupling, that follows from them and fails for
    a coupled pair under budgets that lacks one of them.
 2. **The relabelling test.** Take two members the claim names,
-   question–answer (CLAIM-1031) and production–consumption, and check
+   question–answer ([CLAIM-1031](../claims.d/CLAIM-1031.md)) and production–consumption, and check
    whether specification and realization play the same causal role in
-   each, with Marx (LIT-3327) and Millikan (THEORY-2234) as the precedents.
+   each, with Marx ([LIT-3327](../literature.d/LIT-3327.md)) and Millikan ([THEORY-2234](../theory.d/THEORY-2234.md)) as the precedents.
 
 ## What would count
 
@@ -69,8 +69,8 @@ unanswered."
 
 The promotion review of 2026-12-07 (curation entry of 2026-12-07, section
 10) found this test carried by no LEAD; the owner ruled untested tests go
-to LEADs. CLAIM-1529's attack is on a primacy reading the claim's "may be"
+to LEADs. [CLAIM-1529](../claims.d/CLAIM-1529.md)'s attack is on a primacy reading the claim's "may be"
 does not make, so the defeater was the claim's hold; under that ruling it
-can be promoted on its manuscript use (ADR-tmp0ao99), and the test is
-kept here, as ADR-109 files a proposed test: a lead that advances the
+can be promoted on its manuscript use ([ADR-tmp0ao99](../decisions.d/ADR-tmp0ao99.md)), and the test is
+kept here, as [ADR-109](../decisions.d/ADR-109.md) files a proposed test: a lead that advances the
 entry it bears on, at stage idea unless it is worked out.

@@ -62,7 +62,7 @@ summary: >-
   no entry did. It is the alternative to [CLAIM-1196](CLAIM-1196.md); the owner chooses.
   The owner's proposal, in the reading A13 gave it.
 ---
-<!-- inactive-ok-file: CLAIM-861 CLAIM-820 CLAIM-835 — Proposed; sloppiness relative to observables, parameter and behavioural complexity, the term, metric-relative smallness and sloppiness against singularity, cited 2026-11-22 -->
+<!-- inactive-ok-file: CLAIM-861 CLAIM-820 — Proposed; sloppiness relative to observables, parameter and behavioural complexity, the term, metric-relative smallness and sloppiness against singularity, cited 2026-11-22 -->
 <!-- inactive-ok-file: CLAIM-1196 — new; the alternative reading, filed in the same batch of 2026-11-22 -->
 
 # CLAIM-1174: A self as a sloppy mess, in the technical sense

@@ -56,7 +56,6 @@ draws_on:
 - THEORY-424
 ---
 <!-- inactive-ok-file: THEORY-257 — Proposed; the decision and the readings named in the history note of 2026-11-12 -->
-<!-- inactive-ok-file: CASE-347 CLAIM-926 — new, filed 2026-11-22 from LEAD-026's study -->
 
 # CASE-101: Three populations, same turnover
 

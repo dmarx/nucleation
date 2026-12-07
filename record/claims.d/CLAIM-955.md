@@ -68,7 +68,6 @@ summary: >-
   is the assistant's (Claude, in this session); adopting it is the owner's
   call.
 ---
-<!-- inactive-ok-file: CASE-367 — new; the study this claim reports -->
 
 # CLAIM-955: Fit and stability favour exposure-made clusters
 

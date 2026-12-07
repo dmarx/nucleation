@@ -46,7 +46,6 @@ summary: >-
   specimen of it, by a note on that claim. The wording is the reader's;
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-745 — Proposed or new; the reading and the claim it grounds -->
 
 # THEORY-1952: Nationality visa ban vacated as unlawful
 

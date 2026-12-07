@@ -56,7 +56,7 @@ summary: >-
   The wording is A's (ChatGPT, at A27 of the exchange "Contemporary
   Advertising Ecosystem"); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-656 TERM-180 — Proposed; the owner's news claim and the term this claim is stated beside -->
+<!-- inactive-ok-file: TERM-180 — Proposed; the owner's news claim and the term this claim is stated beside -->
 
 # CLAIM-1906: Inquiry, civic coordination and contestation institutions realize legibility, efficacy and correctability
 

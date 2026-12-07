@@ -41,7 +41,6 @@ summary: >-
   construction, and on extensional equivalence of behaviour. The reply
   adds that a right is a bundle of others' regulative obligations.
 ---
-<!-- inactive-ok-file: THEORY-495 — Proposed; Tomasello's account, named beside his book, not leaned on -->
 <!-- inactive-ok-file: THEORY-625 — Proposed; the rival account, named as one end of the rivalry -->
 <!-- inactive-ok-file: LIT-473 — Unavailable, no lawful full text; Lewis's Convention, named as the account this paper extends, as the paper states it -->
 

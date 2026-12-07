@@ -32,7 +32,7 @@ summary: >-
   Advertising Ecosystem"); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-1867 CLAIM-656 ARG-088 THEORY-440 — new or Proposed; the shared claim, the news claim and its assessment, the support model, and the record's one reading on competitive authoritarianism -->
+<!-- inactive-ok-file: CLAIM-1867 ARG-088 THEORY-440 — new or Proposed; the shared claim, the news claim and its assessment, the support model, and the record's one reading on competitive authoritarianism -->
 
 # LEAD-422: Gather the evidence for each link of the advertising-to-authoritarian-susceptibility chain, link by link, against its rivals
 

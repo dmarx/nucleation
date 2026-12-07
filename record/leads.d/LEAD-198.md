@@ -35,7 +35,6 @@ summary: >-
   studies that already cross these factors. Filed with the developmental
   readings of 2026-11-20.
 ---
-<!-- inactive-ok-file: CLAIM-766 — Proposed; the claim this lead advances -->
 
 # LEAD-198: Test whether the joint commitment supplies the motive and the conspicuous split the content of children's equal division, by crossing commitment with the availability of a salient or known split
 

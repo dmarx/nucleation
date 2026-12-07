@@ -56,7 +56,7 @@ summary: >-
   assistant's (Claude, in this session); adopting either is the owner's
   call.
 ---
-<!-- inactive-ok-file: CLAIM-364 CLAIM-1219 CLAIM-1270 — Proposed, Rejected or new; entries this one reads or rests on, cited whatever their standing -->
+<!-- inactive-ok-file: CLAIM-1219 CLAIM-1270 — Proposed, Rejected or new; entries this one reads or rests on, cited whatever their standing -->
 
 # LEAD-256: Put the exchange's testbeds on one organizational state, participants, contracts, capabilities, authority, monitoring and resources, whose transition returns the organization its own activity changed, with normative evaluation kept outside the monitoring it changes, so the six experiment families extend one architecture and each compares regimes matched on ordinary performance by their divergence under perturbation of the governing relationships
 

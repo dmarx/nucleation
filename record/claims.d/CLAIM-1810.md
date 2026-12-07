@@ -36,7 +36,7 @@ summary: >-
   autonomy, intention and sovereignty. The wording is A's; adopting it is
   the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1398 CLAIM-1500 CLAIM-656 CLAIM-1808 LIT-3530 — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- inactive-ok-file: CLAIM-1398 CLAIM-1500 CLAIM-1808 LIT-3530 — Proposed, Rejected or new; entries this filing cites as open -->
 
 # CLAIM-1810: An attention market trades in access to the processes through which other people's knowledge, curiosity and commitments develop, not only in attention
 
