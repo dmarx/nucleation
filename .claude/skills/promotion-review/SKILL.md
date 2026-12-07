@@ -57,8 +57,10 @@ In the same pull request, or one per work when the ruling is split:
 
 - promote premises before what rests on them, so lint's `inverted_premise`
   and `inverted_ground` hold at each step;
-- each status changed with a version and a history entry naming the
-  review, the date and the owner's word;
+- change each status alone: no version, no history item, no dated note
+  (ADR-tmpsvjli). A doubt that remains goes in `status_note`. The
+  curation entry lists what changed, with the date and the owner's word,
+  and the pull request names the review;
 - run `promotion_consequences.py` on what is about to change, and push
   only when it reports nothing;
 - leave directives to CI's repair.
