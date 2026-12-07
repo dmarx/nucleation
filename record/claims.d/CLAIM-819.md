@@ -1,6 +1,6 @@
 ---
 number: 819
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmpewm5i
 title: 'Short correlation is not near-decomposability'
@@ -10,7 +10,16 @@ statement: >-
   in Simon's sense; near-decomposability is a condition on coupling
   strengths, which large blocks of a short-range system meet at a critical
   point too
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active, and a member of from-obstruction-to-reorganization, under
+    ADR-tmpwc5v5 v3 at the owner's word of 2026-12-07: the manuscript's
+    citation of ARG-125 passes here, since this claim holds the finding
+    the passage draws on. The assistant's claim, filed Active under
+    ADR-tmpt3it7, with no premise but THEORY-661 (Active).
 role: thesis
 warrant: demonstrated
 defeated_if: >-
@@ -28,6 +37,8 @@ tags:
 date: '2026-11-21'
 line:
 - formal-apparatus
+works:
+- from-obstruction-to-reorganization
 grounds:
 - THEORY-661
 complements:
@@ -50,8 +61,9 @@ summary: >-
   separation of fast dynamics inside parts from slow dynamics between
   them, because relaxation inside a block slows with its size ([CLAIM-626](CLAIM-626.md));
   the loss of separable levels at criticality goes through time scales,
-  not coupling. The wording is the assistant's (Claude, in this session);
-  adopting it is the owner's call.
+  not coupling. The wording is the assistant's (Claude, in this
+  session), filed Active on 2026-12-07 under ADR-tmpt3it7 and ADR-tmpwc5v5
+  v3.
 ---
 <!-- inactive-ok-file: ARG-125 TERM-138 CLAIM-478 CLAIM-826 — Proposed, Rejected or new; the route this states the finding of, and its users -->
 
@@ -70,4 +82,22 @@ Near-decomposability, in Simon's sense, is the first. A finite correlation lengt
 
 **Why it is held as a claim.** It was first recorded as the reason a route failed: A13 §9's bridge from a finite correlation length to Simon's condition ([ARG-125](../arguments.d/ARG-125.md), Rejected). Two entries already build on it as a positive finding: [TERM-138](../terms.d/TERM-138.md), the senses of separation, and the note of 2026-11-21 on [SYNTHESIS-054](../syntheses.d/SYNTHESIS-054.md). Under [ADR-136](../decisions.d/ADR-136.md) a finding entries build on is held as a claim, not only inside a Rejected argument.
 
-The wording is the assistant's (Claude, in this session); adopting it is the owner's call.
+The wording is the assistant's (Claude, in this session).
+
+## Note of 2026-12-07: the member of from-obstruction-to-reorganization for [ARG-125](../arguments.d/ARG-125.md)'s citation
+
+From-obstruction-to-reorganization cites the failed route, [ARG-125](../arguments.d/ARG-125.md), in
+01-theory §2.3 ("Levels are not classes"): "a finite correlation length
+does not by itself yield levels in Simon's sense". That sentence draws on
+the finding, which is this claim. Under [ADR-tmpwc5v5](../decisions.d/ADR-tmpwc5v5.md) as revised on
+2026-12-07, at the owner's word, the citation passes here: this claim
+becomes Active and a member of the work, and the manuscript now cites it.
+[ARG-125](../arguments.d/ARG-125.md) keeps the work in its own `works:` as provenance.
+
+[ARG-125](../arguments.d/ARG-125.md) is acknowledged as the route this finding came from. It was A's
+bridge (the other assistant, A13 §9 of the exchange "Rich Get Richer Power
+Laws") from a finite correlation length to Simon's near-decomposability
+([THEORY-661](../theory.d/THEORY-661.md)), toward [CLAIM-478](CLAIM-478.md). The assistant's verdict of 2026-11-21
+rejected that step for the reason this claim states. [CLAIM-478](CLAIM-478.md)'s own
+standing does not depend on it: it rests on a gap in rates, and holds by
+its own premises. The note is the assistant's (Claude, in this session).

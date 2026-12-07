@@ -48,8 +48,13 @@ under this skill.
   the entry as a dated note. A cited entry whose use the passage does not
   show is a member, marked "use not visible". A citation of a Superseded
   entry passes to its successor, which is the member; repoint the
-  manuscript's citation when you next revise it. Membership says nothing of
-  status (ADR-032).
+  manuscript's citation when you next revise it. A citation of a Rejected
+  entry, as an example or for its rejection, passes to an in-force CLAIM or
+  CASE that holds what the passage draws on: use the held one, or file one
+  Active, whose body cites the retired entry with its full context; repoint
+  the manuscript to it. Never remove a work from a retired entry: retiring
+  is by status, and the views filter it out.
+  Membership says nothing of status (ADR-032).
 - **Membership is revisited.** When a successor draft takes over a work,
   or a refresh adds steps, run a membership pass under ADR-tmpwc5v5 in its own
   pull request. Until one has run, the README says membership is as of

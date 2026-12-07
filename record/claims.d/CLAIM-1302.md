@@ -49,6 +49,8 @@ date: '2026-11-25'
 line:
 - records-of-inquiry
 - scholarly-publishing
+works:
+- hyperarticles
 uses:
 - TERM-177
 rests_on:
@@ -127,3 +129,14 @@ citation of a Superseded entry passes to its successor): Article 3 §6 of A45 st
 draws on nothing that [CLAIM-1572](CLAIM-1572.md) does not hold, and [CLAIM-1572](CLAIM-1572.md) is a member of hyperarticles, so
 this entry leaves the work. The note is the assistant's (Claude, in this
 session).
+
+## Note of 2026-12-07: hyperarticles restored
+
+At the owner's word of 2026-12-07: "retiring in the status should be
+sufficient without modifying field values like this that might be useful
+for reconstructing provenance". This entry was a member of hyperarticles
+before it was superseded, so the work is restored to its `works:` as
+provenance. The work's page leaves it out by status ([ADR-tmpwc5v5](../decisions.d/ADR-tmpwc5v5.md)). Its
+successor remains the in-force member that the work's citations pass to.
+The note above that took the work out is left as written. The note is the
+assistant's (Claude, in this session).
