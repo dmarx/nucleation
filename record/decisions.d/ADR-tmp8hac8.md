@@ -25,12 +25,12 @@ summary: >-
 
 ## Context
 
-ADR-163 persisted the briefs delegated workers receive, so that a run's
+[ADR-163](ADR-163.md) persisted the briefs delegated workers receive, so that a run's
 lessons stay with the brief. Each brief carries its rules in full. Rules
 that bind every worker are copied by hand into each brief that remembers
 them, and a brief written fresh does not.
 
-The promotion review of 2026-12-07 showed the cost. ADR-115 asks for
+The promotion review of 2026-12-07 showed the cost. [ADR-115](ADR-115.md) asks for
 devlog notes as the work goes. No current brief mentions devlog notes or
 the retrospective, so no worker in that review reported anything a note
 could be filed from, and the retrospective found no notes to answer. The owner, on that
@@ -43,11 +43,11 @@ that review rebuilt a brief that earlier audits could have supplied.
 
 The 17 current briefs repeat the same handful of rules with drift. Fifteen
 forbid committing, in several wordings; seven forbid sending an email
-address, five of them citing ADR-008, some with its full text and some
+address, five of them citing [ADR-008](ADR-008.md), some with its full text and some
 with a clause; three say to run Python on downloaded files with
 `python3 -I`; none mentions devlog notes. What a worker may write is the rule that varies most,
 and it varies by kind of worker, not by brief: a reader writes nothing in
-the record, a filer writes entries the lead commits (ADR-139), and one
+the record, a filer writes entries the lead commits ([ADR-139](ADR-139.md)), and one
 sweep commits its own branch.
 
 ## Decision
@@ -67,12 +67,12 @@ sweep commits its own branch.
 4. **A rule that should bind a class is added to the README, not to each
    brief.** Adding or changing one is a change to the README in its own
    pull request, which says which briefs it reaches.
-5. **The first members** are ADR-008 (no email address to an outside
-   service), ADR-054 (no `luria repair`, `link --fix`, `index` or `lint`),
+5. **The first members** are [ADR-008](ADR-008.md) (no email address to an outside
+   service), [ADR-054](ADR-054.md) (no `luria repair`, `link --fix`, `index` or `lint`),
    bare codes, untrusted downloads under `python3 -I`, opening an entry
    before stating what it holds, and a closing "For the retro" section in
    every report, which the lead files as devlog notes tagged `retro`
-   (ADR-115); and, by role, what the worker may write and who commits.
+   ([ADR-115](ADR-115.md)); and, by role, what the worker may write and who commits.
 6. **`.github/scripts/brief_classes.py` checks it**: a current brief that
    lacks `all`, names no single role, names a class the README does not
    define, or drops the pointer, fails.
@@ -82,7 +82,7 @@ sweep commits its own branch.
 - **Copy each standing rule into every brief.** The status quo. It is how
   the rules drifted and how the devlog rule went missing: a rule added
   later reaches only the briefs someone remembers to edit.
-- **One preamble for all workers, no classes.** Covers ADR-008 and the
+- **One preamble for all workers, no classes.** Covers [ADR-008](ADR-008.md) and the
   devlog rule, but cannot say what a worker may write, which is the rule
   workers most often get wrong and the one that differs by kind.
 - **Classes by subject** (promotion, manuscript, exchange). Subject is
