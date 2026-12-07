@@ -1,6 +1,6 @@
 ---
 number: 477
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmpmand1
 title: 'Relata are to relations as realizations to specs'
@@ -10,7 +10,7 @@ statement: >-
   entities and relations it can enter, and those constraints are themselves
   realized and maintained by something, so neither relata nor relations, nor
   specifications nor realizations, are prior without qualification
-version: 3
+version: 4
 history:
 - version: 2
   date: '2026-10-29'
@@ -34,6 +34,12 @@ history:
     model classes fix each other, over a fixed signature), and
     attributes the quoted words to A9. Edges, status and warrant
     unchanged.
+- version: 4
+  date: '2026-12-07'
+  note: >-
+    Promoted to Active with CLAIM-478, which rests on it, at the owner's
+    word of 2026-12-07 adopting CLAIM-478, under ADR-tmpt3it7: the owner's
+    claim, with its premise CLAIM-405 Active.
 role: thesis
 warrant: interpretive
 defeated_if: >-

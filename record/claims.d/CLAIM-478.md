@@ -1,6 +1,6 @@
 ---
 number: 478
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmpmx2ql
 title: 'Rate differences make structure'
@@ -13,7 +13,7 @@ statement: >-
   differences in turn, as when modes slow near an instability and become
   order parameters, so hierarchies of rates and constraints can produce one
   another
-version: 6
+version: 7
 history:
 - version: 2
   date: '2026-11-11'
@@ -59,6 +59,13 @@ history:
     manuscript from the exchange "Explain First Contact RL": A48 §3.1
     states its proposition, that fast settling makes a slow constraint. No
     other change.
+- version: 7
+  date: '2026-12-07'
+  note: >-
+    Promoted to Active at the owner's word of 2026-12-07 ("claim-478
+    should probably be adopted"), under ADR-tmpt3it7: the owner's claim,
+    Proposed only by the old provisional default; its premises CLAIM-331
+    (Active) and CLAIM-477 (promoted with it) are in force.
 role: thesis
 warrant: interpretive
 defeated_if: >-
