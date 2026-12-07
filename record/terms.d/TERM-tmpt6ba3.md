@@ -89,3 +89,11 @@ the six, and whether any succession failed with legal permission intact.
 [CASE-411](../cases.d/CASE-411.md) records "partial" moves where recognition split. Coding those
 cases for the six conditions is the test. This paragraph is the
 assistant's (Claude, in this session).
+
+## Note of 2026-12-07: forkability as constituting alternatives, in the exchange "Contemporary Advertising Ecosystem" (ChatGPT, turns U34 to U39, added 2026-12-07)
+
+A55 §9 restates the term with one addition: "Communities need more than permission to withdraw their support. They
+need viable organizational alternatives toward which support can be redirected. … The relevant freedom concerns not
+merely exit from an existing organization, but participation in the constitution of alternative organizations." It
+offers effective forkability as the remedy for the dependency–responsibility inversion, filed as [CLAIM-tmpd5py8](../claims.d/CLAIM-tmpd5py8.md), which
+uses this term. The note is the assistant's (Claude, in this session).

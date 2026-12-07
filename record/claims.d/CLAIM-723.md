@@ -63,6 +63,7 @@ line:
 works:
 - capability-restraint-relational-freedom
 - governance-of-becoming
+- atlas
 complements:
 - CLAIM-464
 - CLAIM-624

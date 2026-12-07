@@ -49,6 +49,7 @@ date: '2026-10-08'
 line: pragmatic-transport
 works:
 - what-survives-translation
+- atlas
 rests_on:
 - CLAIM-042
 grounds:

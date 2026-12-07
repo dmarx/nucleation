@@ -70,3 +70,11 @@ The "should" needs a normative premise [CLAIM-673](CLAIM-673.md) does not supply
 descriptive: an arrangement can erode the capacity to govern it). [CLAIM-511](CLAIM-511.md)
 (self-maintainers ought to keep corrigibility) is the record's nearest
 normative form.
+
+## Note of 2026-12-07: restated as a condition on healthy endorsement cycles, in the exchange "Contemporary Advertising Ecosystem" (ChatGPT, turns U34 to U39, added 2026-12-07)
+
+A55 §8: "The institutions designed to facilitate healthy endorsement cycles must themselves participate in healthy
+endorsement cycles", with the safeguards "the curators must not acquire authority over the conditions of their own
+evaluation, the admission of competitors or the legitimacy of challenges against them merely because they have
+become successful." That is this claim and [CLAIM-tmpww4yk](CLAIM-tmpww4yk.md) said of the cycle ([CLAIM-tmp69icj](CLAIM-tmp69icj.md) complements both, and
+reads its "answerable" through [CLAIM-tmpww4yk](CLAIM-tmpww4yk.md)'s three powers). No new entry. The note is the assistant's (Claude, in this session).
