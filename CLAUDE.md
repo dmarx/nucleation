@@ -59,7 +59,7 @@ file is wrong.
 - `.claude/briefs/`: the briefs delegated workers are given (readers,
   filers, summary writers, checkers), versioned with the runs they were
   used in. Each is a template rendered with the standing instructions of
-  its kind of worker (ADR-tmp8hac8): render it with
+  its kind of worker ([ADR-tmp8hac8](record/decisions.d/ADR-tmp8hac8.md)): render it with
   `scratch/tools/render_brief.py`, then point the worker at the rendered
   file with its parameters; do not paraphrase it. Fix a brief in the pull request of the run that showed
   its flaw ([ADR-163](record/decisions.d/ADR-163.md)).

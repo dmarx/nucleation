@@ -26,19 +26,19 @@ summary: >-
 
 ## Context
 
-ADR-163 persisted the briefs delegated workers receive, one Markdown file
+[ADR-163](ADR-163.md) persisted the briefs delegated workers receive, one Markdown file
 each in `.claude/briefs/`, so that a run's lessons stay with the brief.
 Each carries its rules in full. Rules that bind every worker are copied by
 hand into each brief that remembers them, and a brief written fresh does
 not.
 
-The promotion review of 2026-12-07 showed the cost. ADR-115 asks for
+The promotion review of 2026-12-07 showed the cost. [ADR-115](ADR-115.md) asks for
 devlog notes as the work goes. No brief mentions devlog notes or the
 retrospective, so no worker in that review reported anything a note could
 be filed from, and the retrospective found no notes to answer. The 17
 current briefs repeat the same rules with drift: fifteen forbid
 committing, in several wordings; seven forbid sending an email address,
-five of them citing ADR-008; three say to run Python on downloaded files
+five of them citing [ADR-008](ADR-008.md); three say to run Python on downloaded files
 with `python3 -I`. The index table in the briefs README had already
 dropped two briefs.
 
@@ -74,7 +74,7 @@ and fails on one that does not render. The style guide is such a view.
    a "Standing instructions" section from `parts/standing/all.md.j2` and
    the role's own file. The roles are `reader` (changes nothing in the
    record; writes at most the output file its brief names), `writer`
-   (creates or edits entries in a tree the lead commits, ADR-139) and
+   (creates or edits entries in a tree the lead commits, [ADR-139](ADR-139.md)) and
    `committer` (commits its own work on its own branch). A brief may be
    stricter than its standing instructions, never looser, and says why.
 4. **A brief cannot render without them.** The page refuses a brief whose
@@ -89,12 +89,12 @@ and fails on one that does not render. The style guide is such a view.
    view as `luria index`, and points the worker at the rendered file. The
    pages under `docs/briefs/` are regenerated on the default branch only,
    so they can lag a template changed on a branch.
-7. **The first standing instructions** are ADR-008 (no email address to an
-   outside service), ADR-054 (no `luria repair`, `link --fix`, `index` or
+7. **The first standing instructions** are [ADR-008](ADR-008.md) (no email address to an
+   outside service), [ADR-054](ADR-054.md) (no `luria repair`, `link --fix`, `index` or
    `lint`), bare codes, untrusted downloads under `python3 -I`, opening an
    entry before stating what it holds, and a closing "For the retro"
    section in every report, which the lead files as devlog notes tagged
-   `retro` (ADR-115); and, by role, what the worker may write and who
+   `retro` ([ADR-115](ADR-115.md)); and, by role, what the worker may write and who
    commits.
 
 ## Alternatives considered
@@ -109,7 +109,7 @@ and fails on one that does not render. The style guide is such a view.
 - **A script of our own that assembles briefs.** The same composition,
   but outside the machinery that already renders, lints and links the
   record's views, and one more tool to keep in step.
-- **One preamble for all workers, no roles.** Covers ADR-008 and the
+- **One preamble for all workers, no roles.** Covers [ADR-008](ADR-008.md) and the
   devlog rule, but cannot say what a worker may write, which is the rule
   that differs by kind of worker.
 
