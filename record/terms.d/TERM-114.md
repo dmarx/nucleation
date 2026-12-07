@@ -25,8 +25,7 @@ history:
   date: '2026-11-12'
   note: >-
     Now draws on THEORY-1435: "The readings say what the costed process
-    layer is in established terms". First application of draws_on (ADR-
-    tmpcd2gu). No other change.
+    layer is in established terms". First application of draws_on (ADR-095). No other change.
 - version: 4
   date: '2026-11-17'
   note: note

@@ -36,8 +36,7 @@ history:
     received over a window of time, retained so that it stays available
     to be consumed, with no account of why any item entered it; its one
     defining property is its memory, and the structure that would make
-    that memory's formation reconstructible belongs to a record (TERM-
-    tmpcxbrk), not to the feed".
+    that memory's formation reconstructible belongs to a record (TERM-196), not to the feed".
 tags:
 - information-retrieval
 - databases

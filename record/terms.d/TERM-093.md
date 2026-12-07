@@ -39,8 +39,7 @@ history:
   date: '2026-11-12'
   note: >-
     Now draws on THEORY-1088: "Adaptation can succeed at agreement by
-    changing what is compared". First application of draws_on (ADR-
-    tmpcd2gu). No other change.
+    changing what is compared". First application of draws_on (ADR-095). No other change.
 tags:
 - complex-systems
 - mathematics

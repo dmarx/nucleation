@@ -25,8 +25,7 @@ summary: >-
   pretraining of the exchange on developmental prediction the owner pasted
   on 2026-12-04, with the matrix the turn draws as an illustration. A
   notes that the surface is something the researchers have learned about
-  the model, not evidence that the model has a model of it (CLAIM-
-  tmpc0y7j). The wording is A's; adopting it is the owner's call.
+  the model, not evidence that the model has a model of it (CLAIM-1743). The wording is A's; adopting it is the owner's call.
 ---
 
 # TERM-232: developmental response surface

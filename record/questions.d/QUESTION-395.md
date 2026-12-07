@@ -77,11 +77,9 @@ Records kept of each capacity are settled by [QUESTION-498](QUESTION-498.md): th
 
 ## Note of 2026-11-23: the manuscript governance-of-possibility
 
-Parallel, left open. A48 §9.2 and §9.4 of the owner's manuscript (ADR-
-tmpsfjxu) pose this question, "we should not simply maximize reserve
+Parallel, left open. A48 §9.2 and §9.4 of the owner's manuscript (ADR-144) pose this question, "we should not simply maximize reserve
 capacity", without a criterion. The missing parameter is the contingency's
-probability times its loss against the reserve's cost per period; LEAD-
-tmpnblsf would sweep it.
+probability times its loss against the reserve's cost per period; LEAD-226 would sweep it.
 
 ## Note of 2026-11-23: a gap of the manuscript governance-of-possibility
 

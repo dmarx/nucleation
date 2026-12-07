@@ -19,8 +19,7 @@ history:
     Edited in place on 2026-11-22 after Newman's review, Clauset,
     Shalizi and Newman, and Broido and Clauset were read: the summary no
     longer calls those works unread, THEORY-2173 replaces LIT-2987
-    in grounds (ARG-172) and THEORY-2172 joins them (ARG-
-    tmpmt4gj). The thesis and status are unchanged.
+    in grounds (ARG-172) and THEORY-2172 joins them (ARG-170). The thesis and status are unchanged.
 role: thesis
 warrant: interpretive
 defeated_if: >-

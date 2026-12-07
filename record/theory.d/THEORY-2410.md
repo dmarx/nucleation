@@ -46,8 +46,7 @@ summary: >-
 
 Robert Geirhos, Jörn-Henrik Jacobsen, Claudio Michaelis, Richard Zemel,
 Wieland Brendel, Matthias Bethge and Felix A. Wichmann, "Shortcut Learning
-in Deep Neural Networks", Nature Machine Intelligence 2(11), 2020, LIT-
-tmpumlu7.
+in Deep Neural Networks", Nature Machine Intelligence 2(11), 2020, LIT-3380.
 
 ## The account, as expected
 

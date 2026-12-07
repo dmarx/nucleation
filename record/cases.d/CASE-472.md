@@ -42,8 +42,7 @@ summary: >-
   youtube advertising structure"); A45 §8 maps it onto [CLAIM-1390](../claims.d/CLAIM-1390.md)'s
   alignment functions and A46 Part VI makes it the manuscript sketch's
   constructive case. Its stages are A's instance of capability-preserving
-  incrementalism ([CLAIM-1895](../claims.d/CLAIM-1895.md), answering the owner's QUESTION-
-  tmpwog1c). Fictional: "a speculative institutional design, not an
+  incrementalism ([CLAIM-1895](../claims.d/CLAIM-1895.md), answering the owner's QUESTION-597). Fictional: "a speculative institutional design, not an
   established result about liquid democracy or an existing YouTube
   feature". The organizations and figures in it are illustrative. The
   construction is A's (ChatGPT, at A43 of the exchange "Contemporary

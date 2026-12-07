@@ -42,8 +42,7 @@ summary: >-
   claimed precedence is not granted authority ([CLAIM-283](CLAIM-283.md)), conferral apart
   from grant ([TERM-103](../terms.d/TERM-103.md), [TERM-101](../terms.d/TERM-101.md)) and exposure apart from governance
   centrality ([CLAIM-1516](CLAIM-1516.md)); it held nothing on liquid democracy, nor
-  delegation scoped by domain and kept apart from subscription. CASE-
-  tmpyx1pv is the design. The wording is A's (ChatGPT, at A43 of the
+  delegation scoped by domain and kept apart from subscription. CASE-472 is the design. The wording is A's (ChatGPT, at A43 of the
   exchange "Contemporary Advertising Ecosystem"); adopting it is the
   owner's call.
 ---

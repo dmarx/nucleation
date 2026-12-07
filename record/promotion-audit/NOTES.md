@@ -1983,7 +1983,7 @@ history note. THEORY-277 is requeued on this basis.
   directive naming the new Proposed entry, a version bump with a history
   note, and a dated body note; no status or title change.
 - (batch 068) THEORY-253's summary still names its QUESTION by a stale tmp
-  code ("QUESTION- tmpihczu", broken across a line, so luria repair never
+  code ("QUESTION-193", broken across a line, so luria repair never
   concretized it); it is QUESTION-193. Fixed in this batch, since
   THEORY-253 is touched anyway.
 - (batch 069) Triage-008's suggested titles end "as X proposes"; that is

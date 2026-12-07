@@ -66,8 +66,7 @@ work, which is unread.
 
 ## Bearing on the record
 
-It is part of the discourse the outline's Chapter 1 step 6 surveys (LEAD-
-tmpoobn7). It meets the manuscript's thesis [CLAIM-1664](../claims.d/CLAIM-1664.md) at one point:
+It is part of the discourse the outline's Chapter 1 step 6 surveys (LEAD-343). It meets the manuscript's thesis [CLAIM-1664](../claims.d/CLAIM-1664.md) at one point:
 once there are several principals the assistance problem inherits the
 social-choice problem, which predates AI. That is a reading of the account,
 not something the account claims, so no `corroborates` is written.

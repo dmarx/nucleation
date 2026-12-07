@@ -36,8 +36,7 @@ summary: >-
   (2010, [LIT-2812](../literature.d/LIT-2812.md)), which is Unfetched: it restates that paper's model
   prediction, not its cross-species measurements. Here because A15 of the
   exchange "Topological protection explained" cited pinwheels as defect-
-  like singularities that need not be functional units (QUESTION-
-  tmpcb0bf); the paper treats them only as countable markers and assigns
+  like singularities that need not be functional units (QUESTION-491); the paper treats them only as countable markers and assigns
   no function. Read in its NOTE.
 ---
 
