@@ -12,7 +12,7 @@ statement: >-
   while users and creators adapted, and fell when the same adaptation ran
   without them; concentration, fit to raw counts and stability rose with use
   alone and were highest for the exposure-made clusters
-version: 2
+version: 3
 history:
 - version: 1
   date: '2026-11-22'
@@ -28,6 +28,18 @@ history:
     part in that line's argument. Applied in the ADR-085 sweep of
     2026-12-02, which brought the record into line with the rule. No
     other change.
+- version: 3
+  date: '2026-12-07'
+  note: >-
+    Corrected the closure defect under adaptation and point 4 of "What it
+    can show": "negative in every adaptive arm" was false, since the
+    exposure world's popular + adapt arm ends at 0.000 [−0.000, 0.002];
+    the defect is negative in five of the six adaptive arms, and point 4
+    no longer says it turned negative wherever preferences homogenized,
+    as the note of 2026-11-25 gives from the rerun and as results.md
+    holds. Corrected in the follow-up to the promotion review of
+    2026-12-07, at the owner's word: 'open the follow-up PR as
+    recommended'. No other change; status unchanged.
 standing: documented
 kind: executed-study
 tags:
@@ -178,11 +190,13 @@ in [0.015, 0.034] across seeds, against [0.000, 0.012] for inferred + adapt.
 
 **The closure defect under adaptation.** At the end, the defect on random
 exposure was positive in the arms with fixed preferences (0.010 and 0.011
-nats per observation in the taste world) and negative in every adaptive
-arm, used or not (−0.013 to −0.022), where the score left [0, 1].
-Adaptation shrank the within-class spread of true preferences to between
-0.07 and 0.15 of its start in every adaptive arm, and the class model then
-beat the factor model fitted on stale data.
+nats per observation in the taste world) and negative in five of the six
+adaptive arms, used or not (−0.013 to −0.022), where the score left
+[0, 1]. The sixth, the exposure world's popular + adapt arm, ended at
+0.000 [−0.000, 0.002], not negative. Adaptation shrank the within-class
+spread of true preferences to between 0.07 and 0.15 of its start in every
+adaptive arm, that one included (0.11), and where the defect turned
+negative the class model beat the factor model fitted on stale data.
 
 ## What it can show
 
@@ -208,9 +222,12 @@ beat the factor model fitted on stale data.
    partition caught the confound in both forms. Filed as
    [CLAIM-955](../claims.d/CLAIM-955.md).
 4. **The closure defect does not separate the third kind from adaptation
-   in general.** It turned negative wherever preferences homogenized within
-   classes, with or without use. It registers homogenization within classes;
-   the random-exposure gap registers separation between them.
+   in general.** It turned negative in five of the six arms where
+   preferences homogenized within classes, with or without use; in the
+   exposure world's popular + adapt arm, where the spread also fell (to
+   0.11 of its start), it ended at 0.000. It tracks homogenization within
+   classes, though not in every run; the random-exposure gap registers
+   separation between them.
 
 ## What it cannot show
 
@@ -235,3 +252,7 @@ Rerun on 2026-11-25 by the assistant, a session other than the filer's, in the r
 - **Does not match.** "Negative in every adaptive arm, used or not (−0.013 to −0.022)". In the exposure world's popular + adapt arm the defect at the end is 0.000 [−0.000, 0.002], not negative, although its within-class spread fell to 0.11 of its start. The five other adaptive arms lie in −0.013 to −0.022. So point 4 under "What it can show", that the defect "turned negative wherever preferences homogenized within classes", has one exception in the runs.
 
 What holds it back: the misstated sentence and the overstatement in point 4 it carries. The run reproduces; the case's text does not at those two places. Whether this note suffices or the text is to be revised first is left to the owner or the next status pass. The finding [LEAD-030](../leads.d/LEAD-030.md) asked for (classes reshape preferences only when used: 0.35 to 0.36, 0.48 and 0.23) reproduces exactly. The note is the assistant's (Claude, in this session). No status change.
+
+## Note of 2026-12-07: corrected
+
+The hold the note of 2026-11-25 named, the misstated sentence and the overstatement in point 4 it carried, is met. "The closure defect under adaptation" now says the defect is negative in five of the six adaptive arms (−0.013 to −0.022) and 0.000 in the exposure world's popular + adapt arm, and point 4 says the defect turned negative in five of the six homogenizing arms, not wherever preferences homogenized. Checked against `scratch/studies/lead-030/results.md`, which the rerun reproduced byte for byte: the defect at the end on random exposure is −0.018, −0.022 and −0.013 in the taste world's three adaptive arms, −0.018, −0.019 and 0.000 [−0.000, 0.002] in the exposure world's, and that arm's within-class spread ends at 0.11 [0.09, 0.12] of its start. Written in by the assistant (Claude, in this session) in the follow-up to the promotion review of 2026-12-07 (curation entry of 2026-12-07, section 10), at the owner's word: "open the follow-up PR as recommended". Whether the case goes Active is the next status pass's; no status change here.
