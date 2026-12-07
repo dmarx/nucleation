@@ -11233,4 +11233,1355 @@ At the owner's "adopt" of 2026-11-21:
   verdict, not as notes on its components before the test. Both from the
   devlog notes of 2026-11-25 (03:30, 07:25), under the dialectic regime.
 
+### Added
+
+- **Promotion review of manuscript-cited entries.** [ADR-187](record/decisions.d/ADR-187.md) (Proposed):
+  an entry worked into a manuscript's argument is held, its wording adopted,
+  and a promotion review promotes it unless the record says otherwise. The
+  `promotion-review` skill carries its steps, with the briefs
+  `promotion-look`, `restatement-proposals` and `owner-choice-lean`, and the
+  gathering script `scratch/tools/promotion_signals.py`.
+- **The first review's findings**, in the curation entry of 2026-12-07
+  08:56: 1,039 Proposed entries read, sorted into promote, held behind a
+  premise, and leave with reasons, for the owner's ruling. No status has changed.
+- [LEAD-440](record/leads.d/LEAD-440.md) carries [CLAIM-576](record/claims.d/CLAIM-576.md)'s untested defeater, at the owner's word.
+
+### Changed
+
+- **The promotion review's follow-up.** The premise check of 2026-12-07
+  found these holding back manuscript-cited entries:
+  - **Eleven misplaced premise edges** are moved: eight claims' `rests_on`
+    to `complements`, [ARG-243](record/arguments.d/ARG-243.md)'s counter dropped, and [ARG-282](record/arguments.d/ARG-282.md) and [CLAIM-1690](record/claims.d/CLAIM-1690.md)
+    re-grounded on the reading they use.
+  - **Four corrections** are written in from values the record already
+    held: [CASE-365](record/cases.d/CASE-365.md), [CASE-367](record/cases.d/CASE-367.md), [CASE-347](record/cases.d/CASE-347.md) and [CASE-289](record/cases.d/CASE-289.md).
+  - **Ten premises** whose only hold was a test not yet run are Active,
+    with new LEADs carrying those tests; [CLAIM-1520](record/claims.d/CLAIM-1520.md), [CLAIM-899](record/claims.d/CLAIM-899.md) and
+    [CLAIM-1387](record/claims.d/CLAIM-1387.md) wait on the Open questions they answer.
+  - **The four corrected cases** are Active, and so are the 20 entries
+    they freed.
+
+### Added
+
+- Seven LEADs for tests no LEAD carried: commitment before age three
+  ([THEORY-495](record/theory.d/THEORY-495.md)), the Gauss–Newton spectrum ([THEORY-084](record/theory.d/THEORY-084.md)), a harmonious
+  self-like organization ([CLAIM-1015](record/claims.d/CLAIM-1015.md)), OGY control on the Hénon map
+  ([CLAIM-541](record/claims.d/CLAIM-541.md)), a frame-independent truth probe ([THEORY-1240](record/theory.d/THEORY-1240.md)), reciprocal
+  specification–realization ([CLAIM-1520](record/claims.d/CLAIM-1520.md)), and coding by first or second
+  occurrence ([CLAIM-176](record/claims.d/CLAIM-176.md)).
+
+### Added
+
+- `scratch/tools/promotion_consequences.py`, with tests: given the codes a
+  promotion review would promote, it names each promotion lint would fail
+  (a premise or ground left Proposed, an Open question answered). The
+  `promotion-review` skill runs it on every compile and before each push
+  that changes statuses. It answers the first recommendation of the
+  retrospective of 2026-12-07, at the owner's word ("I'm a fan").
+
+### Added
+
+- **A gate on retired citations in working documents.** docs-check and
+  docs-lint now fail when a brief, a skill or a view template cites a
+  Superseded, Rejected, Retracted or Dissolved entry without an
+  `inactive-ok` (`.github/scripts/retired_citations.py`, with tests). luria's
+  `retired-citations` warning also counts every citation of a Proposed
+  entry, so a brief following a replaced rule was reported and never
+  seen. It answers the fifth recommendation of the retrospective of
+  2026-12-07, at the owner's word.
+
+### Fixed
+
+- The write-manuscript skill took the superseded [ADR-104](record/decisions.d/ADR-104.md) as its model for
+  adding a work; it now names [ADR-106](record/decisions.d/ADR-106.md) alone. Historical mentions of [ADR-104](record/decisions.d/ADR-104.md),
+  [ADR-047](record/decisions.d/ADR-047.md) and [CLAIM-1219](record/claims.d/CLAIM-1219.md) in the skill and two briefs are acknowledged.
+
+### Added
+
+- **[ADR-188](record/decisions.d/ADR-188.md) (Proposed, style):** an entry's prose does not restate
+  its status. The reason for a status goes in `status_note:`, and the voice
+  line is "The wording is A's", without "adopting it is the owner's call".
+  The read-and-file and synthesis-review skills and the briefs
+  `exchange-filing` and `expected-readings` (v4) follow it. Existing prose
+  is corrected when next revised.
+
+### Added
+
+- **Briefs are templates rendered as views** ([ADR-189](record/decisions.d/ADR-189.md), Proposed).
+  Each of the 17 current briefs is a Jinja template that luria renders
+  into `docs/briefs/`, with the standing instructions of its kind of
+  worker composed in: rules for every worker (no email to outside
+  services, no `luria repair`, a closing "For the retro" section the lead
+  files as devlog notes) and, by role, what a reader, writer or committer
+  may touch. A brief without them does not render. The list of briefs is
+  generated from a new `briefs` vocabulary, and
+  `scratch/tools/render_brief.py` renders a brief from a branch.
+
+### Changed
+
+- **A worker's report is a file** ([ADR-190](record/decisions.d/ADR-190.md), Proposed). Every brief
+  now has its worker write the report to
+  `scratch/workers/<brief>/<run>/<shard>.md` on a branch of its own, and
+  reply only with where it is and the counts. The rule is in the standing
+  instructions every worker gets; the 17 current briefs say "Your report"
+  and are bumped a version. The briefs README says how the lead sets the
+  branches up and cleans them up.
+
+### Changed
+
+- **A status change alone writes nothing in the entry** ([ADR-191](record/decisions.d/ADR-191.md),
+  Proposed): no version bump, no history item, no dated note. A history
+  item or dated note a review occasioned names the review and its date,
+  not the decision it ran under. The promotion-review, adoption-review and
+  reading-review skills say so. Existing history is kept.
+
+### Changed
+
+- **A citation is membership** ([ADR-178](record/decisions.d/ADR-178.md)) is adopted at the owner's
+  word, as revised at v3: Superseded citations pass to the successor,
+  Rejected ones to an acknowledging in-force holder, and retiring never
+  changes `works`.
+
+### Changed
+
+- **[CLAIM-478](record/claims.d/CLAIM-478.md) adopted** at the owner's word: rate differences make
+  structure, and structure can make rate differences. Its premise
+  [CLAIM-477](record/claims.d/CLAIM-477.md) (relata are to relations as realizations to specifications),
+  also the owner's, is promoted with it so that no Active claim rests on a
+  Proposed one.
+
+### Changed
+
+- **[ADR-179](record/decisions.d/ADR-179.md) adopted:** an entry is filed Active when the filer holds
+  it and its premises are in force, and Proposed marks doubt. [ADR-068](record/decisions.d/ADR-068.md)'s
+  sixth invariant is amended to match. Voices stay separate, but voice no
+  longer sets status.
+- **Promoted to Active at the owner's word:** [CLAIM-1604](record/claims.d/CLAIM-1604.md) (alignment as the
+  maintenance of just cooperation), [CLAIM-1631](record/claims.d/CLAIM-1631.md) (operational standing
+  settles nothing about normative standing), [CLAIM-671](record/claims.d/CLAIM-671.md) (imposed
+  vulnerability strengthens responsibility) and [CLAIM-690](record/claims.d/CLAIM-690.md) (control of
+  terms sorts dependence). The three entries they held at Proposed follow
+  under the adopted rule: [CLAIM-1942](record/claims.d/CLAIM-1942.md), [CLAIM-1949](record/claims.d/CLAIM-1949.md) and [CLAIM-1945](record/claims.d/CLAIM-1945.md).
+- **Their premises, promoted at the owner's go-ahead**, since [CLAIM-1631](record/claims.d/CLAIM-1631.md)
+  and [CLAIM-690](record/claims.d/CLAIM-690.md) cannot be Active on Proposed premises: [CLAIM-1210](record/claims.d/CLAIM-1210.md), [CLAIM-1293](record/claims.d/CLAIM-1293.md)
+  and [CLAIM-428](record/claims.d/CLAIM-428.md) (the owner's theses), and [CLAIM-1212](record/claims.d/CLAIM-1212.md) and [CLAIM-1239](record/claims.d/CLAIM-1239.md) (A's
+  wording, adopted).
+
+### Changed
+
+- **Four decisions adopted** by the owner on 2026-12-05, Proposed → Active:
+  - [ADR-172](record/decisions.d/ADR-172.md): a lead's tier is its urgency, and its priority is a number
+    that orders the backlog;
+  - [ADR-173](record/decisions.d/ADR-173.md): a lead says whether an agent could carry it out alone;
+  - [ADR-174](record/decisions.d/ADR-174.md): a lead can be a publication;
+  - [ADR-171](record/decisions.d/ADR-171.md): three curation flags (publishable, untried,
+    novelty-unchecked).
+
+### Changed
+
+- **Six working practices adopted** at the owner's word: [ADR-183](record/decisions.d/ADR-183.md)
+  (cite a rule by its code), [ADR-182](record/decisions.d/ADR-182.md), [ADR-186](record/decisions.d/ADR-186.md), [ADR-185](record/decisions.d/ADR-185.md),
+  [ADR-181](record/decisions.d/ADR-181.md) and [ADR-184](record/decisions.d/ADR-184.md) are Active.
+
+### Fixed
+
+- **The record brought into line with [ADR-085](record/decisions.d/ADR-085.md).** 79 entries now carry
+  the first line of an entry they answer, object to or bear on, or of a
+  question they refine. Each gains a history note naming the relation.
+  The rule was adopted on 2026-11-10, but nothing kept entries in line
+  with it afterwards. The line view now derives it, which is how the
+  drift was found. The most lines added: realizability 22,
+  distributed-agency 16, pragmatic-transport 8.
+
+### Added
+
+- **Six working practices from the retrospective of 2026-12-07**, each a
+  Proposed decision: cite a rule by its code wherever it is relied on
+  ([ADR-183](record/decisions.d/ADR-183.md), style); search for a superseded rule's wording
+  ([ADR-182](record/decisions.d/ADR-182.md)); read an unwanted view result as a signal about its query
+  ([ADR-186](record/decisions.d/ADR-186.md)); say when a planned filing is dropped ([ADR-185](record/decisions.d/ADR-185.md)); open an entry before stating its facts ([ADR-181](record/decisions.d/ADR-181.md)); scope a
+  scripted change ([ADR-184](record/decisions.d/ADR-184.md)). CLAUDE.md, the briefs' README and the
+  membership-sweep brief (v5) apply them.
+
+### Added
+
+- **Two claims drawn across the filing of "Contemporary Advertising
+  Ecosystem"**, in the assistant's voice:
+  - [CLAIM-1937](record/claims.d/CLAIM-1937.md): under veto-only advertiser controls, a falling rate of
+    creator blocks does not show fewer objectionable placements. It joins
+    the filing to the self-correction line.
+  - [CLAIM-1936](record/claims.d/CLAIM-1936.md): the parts of reform capability exercised only at a
+    transition are lost first. It joins the filing to the readiness line,
+    with a lead to test it ([LEAD-438](record/leads.d/LEAD-438.md)).
+
+### Changed
+
+- **The U11 alternatives are settled on (a).** [DISTINCTION-022](record/distinctions.d/DISTINCTION-022.md) is
+  adopted as the reading of the owner's U11. The vocabulary revision noted
+  on [CLAIM-437](record/claims.d/CLAIM-437.md) is set aside.
+
+### Added
+
+- **The exchange "Contemporary Advertising Ecosystem" (ChatGPT,
+  2026-12-06), filed in full**: 33 owner turns on advertising as the
+  conferral of attention, and on what it does to communities, creators,
+  open source, LLM-mediated software, campaign finance and democratic
+  correctability. The owner's ideas are filed in the owner's voice and A's
+  as Proposed in A's. In all:
+  - 73 claims;
+  - eight terms, among them dark conferral ([TERM-257](record/terms.d/TERM-257.md)), dark curation
+    ([TERM-256](record/terms.d/TERM-256.md)), effective forkability ([TERM-259](record/terms.d/TERM-259.md)), associational
+    autonomy ([TERM-253](record/terms.d/TERM-253.md)), asymmetric curatorial permeability
+    ([TERM-255](record/terms.d/TERM-255.md)) and liquid-democratic patronage ([TERM-254](record/terms.d/TERM-254.md));
+  - three distinctions, among them conferral appropriation and community
+    appropriation ([DISTINCTION-023](record/distinctions.d/DISTINCTION-023.md));
+  - 13 questions, among them the owner's on whether the problem permits
+    incremental reform ([QUESTION-597](record/questions.d/QUESTION-597.md));
+  - eight cases, among them liquid-democratic YouTube advertising
+    ([CASE-472](record/cases.d/CASE-472.md)) and AI developers funding rival campaigns over AI
+    regulation ([CASE-471](record/cases.d/CASE-471.md), which states the filer's conflict of
+    interest);
+  - two arguments, one of them Rejected ([ARG-287](record/arguments.d/ARG-287.md));
+  - 29 leads, among them reading the liquid-democracy literature
+    ([LEAD-415](record/leads.d/LEAD-415.md)), which the record did not hold.
+- **Seventy-three works the exchange names, registered Deferred.** They
+  include the record's first works on liquid democracy (fourteen, among
+  them Blum and Zuber, [LIT-3703](record/literature.d/LIT-3703.md), and Kahng, Mackenzie and Procaccia,
+  [LIT-3679](record/literature.d/LIT-3679.md)). The rest are on online community governance and
+  migration, two-sided markets, private regulation, representation,
+  research funding, political-ad delivery, advertising in AI products
+  and campaign finance. The curation entry lists them.
+
+### Changed
+
+- **Dated notes on held entries** where the exchange applies, stretches
+  or miscites them. Among them, [CLAIM-1252](record/claims.d/CLAIM-1252.md), [CLAIM-1530](record/claims.d/CLAIM-1530.md), [CLAIM-1699](record/claims.d/CLAIM-1699.md) and
+  [CLAIM-605](record/claims.d/CLAIM-605.md) are notes of miscitation, and [DISTINCTION-009](record/distinctions.d/DISTINCTION-009.md) is overstated in
+  A's use. Where the exchange tells the owner's own earlier ideas as A's,
+  the note says so.
+
+### Added
+
+- 41 expected readings (Proposed THEORY) of 38 works the alignment
+  manuscript cites and the record has not read, filed from the
+  assistant's prior knowledge at the owner's direction: the alignment and
+  governance works registered for it, and older holdings such as Arrow,
+  Pettit, Goodin, Darwall, Hart and Moore, Hutchins and Fenichel. Eleven
+  works were skipped as too recent, known only by title, or already read
+  through another work.
+- A claim that a risk's being new in kind does not place its remedy at the
+  model, against the rival to the manuscript's thesis, and a question
+  whether debate and amplification escape a bounded evaluator's drift.
+
+### Changed
+
+- Eleven entries now name the reading they borrow from, among them the
+  Goodhart variants, shortcut learning, Topkis's theorem, Fenichel's
+  theorem, instrumental convergence and Pettit's non-domination.
+
+### Fixed
+
+- **[ARG-274](record/arguments.d/ARG-274.md) states the argument it rejects.** Its title and statement now
+  give the positive claim that A3's toy model was offered to show, a
+  consumption-induced capability trap. The Rejected status carries the
+  negation, as the owner's review on pull request 934 asked of Rejected
+  arguments. The verdict and its reasons are unchanged.
+
+### Fixed
+
+- [CLAIM-1235](record/claims.d/CLAIM-1235.md): step 3 of its derivation no longer says the chain is
+  irreducible whenever g > 0 or s > 0; it is not when b = s = 0 or
+  a = b = 1. The claim and its table are unchanged. [CASE-178](record/cases.d/CASE-178.md): the
+  document rate is 157 a day, not 158. Both found by the audits of
+  ChatGPT's manuscript sketch for organizational-origins-of-misalignment.
+
+### Added
+
+- **Practical authority** ([TERM-229](record/terms.d/TERM-229.md)), the record's long-used phrase
+  given a term: a demand's capacity to have its say in fact settle what
+  an organization decides, held in others' uptake rather than in its own
+  competence, with or without a grant.
+- **A distinction** ([DISTINCTION-019](record/distinctions.d/DISTINCTION-019.md)) between practical authority, a
+  grant of authority, claimed precedence and legitimate jurisdiction,
+  each of which can come apart from the others.
+
+### Changed
+
+- **Authority** ([TERM-239](record/terms.d/TERM-239.md)) is restated as a capacity held in an
+  organization's relations, with practical and granted authority as its
+  senses and legitimacy as a judgment on a grant, in place of a
+  descriptive and a normative sense in one definition. It is indexed to
+  a domain and an object, constitutional, regulatory or executive, after
+  sovereignty ([TERM-248](record/terms.d/TERM-248.md)).
+- **Capability** ([TERM-129](record/terms.d/TERM-129.md)) carries a note that its authority is the
+  granted sense, and that practical authority can part from it.
+- **Sovereignty** ([TERM-248](record/terms.d/TERM-248.md)) carries a note reading its effective
+  and rightful senses as ultimate practical authority and ultimate
+  legitimate jurisdiction.
+
+### Added
+
+- **Autonomy, intention, sovereignty and the engineering of susceptibility**,
+  filed from five turns of A after the turns on in-context learning and
+  thinking tokens.
+  - **Claims on autonomy and influence.** Governing the conditions of an
+    influence differs from resisting it. Cheap demands can exhaust
+    costly resistance. Influence comes in three orders, and education is
+    told from indoctrination by what it leaves contestable. Endorsement
+    does not show provenance. Manipulation can act on future
+    susceptibility. Delegating is not relinquishing.
+  - **Claims on intention and sovereignty.** An intention's governing is
+    not given by forming it. A purpose can become sovereign over its
+    bearer. No internal regulator is the sovereign self. A record can hold
+    externalized, revisable intentionality. A term for sovereignty, in its
+    effective and rightful senses.
+  - **Claims on intentional self-formation.** Points at which
+    susceptibility is engineered. Participation in one's own formation
+    without specifying its result, and its bearing on aspiration.
+    Parametric and constitutive engineering. Self-formation is not
+    self-optimization. Binding, irreversibility and the governance of
+    learnability.
+  - **Formal and mechanistic.** Three orders of intervention on a record.
+    Engineering susceptibility as a mixed derivative. Inquiry momentum is
+    not optimizer momentum. Amortized endorsement. A term, developmental
+    dual control, and a question on whether a model's representation of
+    what should govern reaches what governs.
+  - **Also.** A lead comparing organizations under different rules of
+    exposure and adoption. Eight works registered Deferred, among them
+    Duckworth, Gendler and Gross on situational self-control and Dworkin
+    on autonomy, with expected readings for four of them and for Paul's
+    Transformative Experience.
+
+### Added
+
+- **Ten works on organizational autonomy and closure**, registered
+  Deferred from a survey by A:
+  - Bich on regulatory control ([LIT-3531](record/literature.d/LIT-3531.md));
+  - Bich and Bechtel on integrated control ([LIT-3535](record/literature.d/LIT-3535.md));
+  - Brown and Vittadello's process-enablement graphs ([LIT-3538](record/literature.d/LIT-3538.md));
+  - Segura's second paper on viability-localized autopoiesis
+    ([LIT-3532](record/literature.d/LIT-3532.md));
+  - Kauffman and Roli on whether life and agency are expected
+    ([LIT-3536](record/literature.d/LIT-3536.md));
+  - two papers on Deacon's teleodynamics ([LIT-3534](record/literature.d/LIT-3534.md), [LIT-3539](record/literature.d/LIT-3539.md));
+  - Egbert and colleagues on ante-organisms ([LIT-3541](record/literature.d/LIT-3541.md));
+  - Barandiaran on autonomous agency ([LIT-3537](record/literature.d/LIT-3537.md));
+  - Ding on constitution and individuation at two speeds ([LIT-3540](record/literature.d/LIT-3540.md)).
+
+  Five of them have expected readings, which are unverified until the
+  works are read: [THEORY-2475](record/theory.d/THEORY-2475.md), [THEORY-2473](record/theory.d/THEORY-2473.md), [THEORY-2471](record/theory.d/THEORY-2471.md),
+  [THEORY-2472](record/theory.d/THEORY-2472.md) and [THEORY-2474](record/theory.d/THEORY-2474.md).
+- **A question** ([QUESTION-580](record/questions.d/QUESTION-580.md)): does catalytic closure suffice for
+  organizational closure?
+- **A lead** ([LEAD-393](record/leads.d/LEAD-393.md)): compare the record's formal account of
+  closure with the recent formal work on it.
+
+### Added
+
+- **Autopoiesis** ([TERM-249](record/terms.d/TERM-249.md)) has a term in its classic sense: a
+  system's continued production of the components and boundary that
+  realize it, which conserves an organization at a declared scale of
+  viability.
+- **A distinction** ([DISTINCTION-018](record/distinctions.d/DISTINCTION-018.md)) between autopoiesis and
+  self-formation ([TERM-099](record/terms.d/TERM-099.md)): the first conserves an organization, the
+  second adds a capacity to it, and each occurs without the other.
+- **Segura (2026)**, a topos-theoretic definition of autopoiesis
+  ([LIT-3515](record/literature.d/LIT-3515.md)), skimmed from its preview, with its account
+  ([THEORY-2443](record/theory.d/THEORY-2443.md)).
+- **Adaptivity** ([TERM-241](record/terms.d/TERM-241.md)) has a term in Di Paolo's sense: a
+  system's graded capacity to tell tendencies toward the edge of its
+  viability from those away from it, and to reverse the first. It sits
+  between autopoiesis and self-formation.
+
+### Added
+
+- The exchange "Philosophical Discourse on Care Transfer" (ChatGPT,
+  2026-12-02), filed. The owner's question whether there is a duty toward
+  justifiability, on the case of an EMT handing over a patient on oxygen,
+  is filed as the owner's claim and case, beside A's thesis that service
+  responsibility includes keeping the grounds others will need, its terms
+  (justificatory stewardship, justificatory debt), the claim that a
+  successful intervention can conceal the evidence of its own necessity,
+  and A's extensions to the perpetual newcomer, to making oneself
+  unnecessary under automation, and to the right to repair: 52 new entries
+  in all, three of them the assistant's (the premise that carries a duty
+  to the beneficiary over to the successor, its argument, and a lead for
+  a test), and dated notes on 30 held entries.
+- 56 works the exchange names, registered Deferred and unread, at the
+  owner's instruction that readings be filed Deferred.
+- 44 expected readings (Proposed THEORY) of 39 of those works, filed from
+  the assistant's prior knowledge at the owner's direction, each marked
+  unverified until the work is read, with three claims and two cases
+  they prompt.
+
+### Changed
+
+- Expected readings may be built on ([ADR-167](record/decisions.d/ADR-167.md), at the owner's
+  direction): the "grounds nothing until read" clause is gone from all 55,
+  and seven claims of this filing now rest on one, carrying its Proposed
+  standing; the relations their prose named are now written, none removed.
+
+### Changed
+
+- **[CASE-453](record/cases.d/CASE-453.md)** carries a dated note on Jayshree et al. ([THEORY-2476](record/theory.d/THEORY-2476.md)),
+  as a parallel: a gain in oversight, not output, and a failure from missing
+  context.
+
+### Changed
+
+- **Jayshree et al. is evidence on [QUESTION-458](record/questions.d/QUESTION-458.md)**, by the owner's ruling:
+  [THEORY-2476](record/theory.d/THEORY-2476.md) now `bears_on` the question, and the dated note and the
+  reading note say so.
+
+### Added
+
+- **Jayshree, Sharma, Agrawal and Jiang, "Causal Claim-to-Trust Graph"**
+  ([LIT-3533](record/literature.d/LIT-3533.md)), read in full ([NOTE-2449](record/notes.d/NOTE-2449.md)). Its account
+  ([THEORY-2476](record/theory.d/THEORY-2476.md)): an agent supervisor's trust is calibrated by an
+  explicit rule applied to a recorded cause of each failure, not by the
+  cause record alone and not by outcome history. Dated notes on
+  [QUESTION-458](record/questions.d/QUESTION-458.md) (a parallel to whether a change coupled to its recorded
+  reason and checks does work) and [CLAIM-277](record/claims.d/CLAIM-277.md) (a contrast to trust as a
+  regularity of outcomes).
+- **A lead** ([LEAD-377](record/leads.d/LEAD-377.md)): adapt the paper's matched-cause design,
+  its ladder of arms and its ablations to the proposed study of governed
+  schema adaptation ([CASE-253](record/cases.d/CASE-253.md)).
+
+### Changed
+
+- **A citation now makes membership in a work** ([ADR-178](record/decisions.d/ADR-178.md), superseding
+  [ADR-104](record/decisions.d/ADR-104.md)). An entry a manuscript cites, in its text, references, provenance
+  table or a section's anchor list, is a member unless reading shows the
+  citation mispaired. Thirty memberships follow: 27 in
+  political-economy-of-alignment (and so in
+  organizational-origins-of-misalignment), [CLAIM-354](record/claims.d/CLAIM-354.md) and [CLAIM-684](record/claims.d/CLAIM-684.md) in
+  capability-restraint-relational-freedom, and [CLAIM-354](record/claims.d/CLAIM-354.md) in
+  cost-structure-of-possibility.
+
+### Added
+
+- **A claim of the record's own can deny a reading** ([ADR-175](record/decisions.d/ADR-175.md)): a new
+  relation `denies`, CLAIM to THEORY, with converse `denied_by`, and two
+  patterns that put a denying claim in the `dialectic` thread of claims
+  grounded in or corroborated by the denied reading. First application:
+  [CLAIM-1860](record/claims.d/CLAIM-1860.md), alignment's lasting part is not loading values into one
+  system before it exists, denies [THEORY-2398](record/theory.d/THEORY-2398.md) (Bostrom's control problem).
+
+### Changed
+
+- **Colas et al. (2022) was registered twice.** [LIT-3480](record/literature.d/LIT-3480.md) is retired as
+  Superseded by [LIT-3484](record/literature.d/LIT-3484.md). The reading anticipated from it, [THEORY-2465](record/theory.d/THEORY-2465.md), is
+  retired as Superseded by [THEORY-2448](record/theory.d/THEORY-2448.md), the reading drawn from the work.
+
+### Added
+
+- **The exchange "Consolidate Luria Config"**, filed:
+  - the owner's question on the size of the record's configuration;
+  - the owner's claim that the topics grow by splitting, with their
+    hierarchy held only in co-occurrence;
+  - four of A's claims, on promoting vocabulary values to entries,
+    configuration as knowledge about the record, and topic genealogy and
+    co-occurrence;
+  - seven leads: TOPIC, WORK and LINE schemes, a review scheme weighed
+    against [ADR-115](record/decisions.d/ADR-115.md), EXEC, a luria relation registry and reusable fields,
+    and vocabularies derived from schemes;
+  - the owner's case of a proposed scheme merge caught by the decision
+    that had rejected it.
+
+### Fixed
+
+- **Supersession reads both ways on every scheme.** `superseded_by` now
+  declares its converse on all sixteen schemes. Before, only five did. An
+  entry's page now lists what it supersedes on LIT, NOTE, THEORY, ADR, DP,
+  QUESTION, CASE, ARG, LEAD, POSTMORTEM and RETRO as well. Nothing stored
+  changes: the new `supersedes` fields are derived.
+- **A question lists the accounts and summaries that bear on it.**
+  SYNTHESIS and EXEC now declare `bears_on` with its converse `bearing`, as
+  CLAIM, THEORY, CASE and DISTINCTION do.
+
+### Added
+
+- `lint.divergent_relations` is on (luria 1.19). It reports a reference
+  field declared as different relations on different schemes. `supports`
+  is acknowledged for its two converses, `grounds` and `rests_on`: it is
+  one derived field read off two primary relations. A third converse on
+  it would still be reported.
+
+### Added
+
+- **Ten works on active learning, experimental design, metareasoning and
+  curricula, read and filed from an exchange on developmental active
+  learning.** EPIG, Deep Adaptive Design, a survey of optimal
+  experimental design, adaptive submodularity, Russell and Wefald on the
+  value of computation, two papers on learned active learning, autotelic
+  agents, teacher–student curriculum learning and ALP-GMM. The exchange's
+  argument is filed with them: four terms, a distinction between epistemic
+  and formative acquisition, eight claims and four leads. Two of the
+  claims are the assistant's: that a fixed Bayesian learner's posterior is
+  its whole developmental state, and a bound on what foresight adds where
+  developmental returns diminish. Twenty held entries carry dated notes
+  on what the readings bear on.
+
+### Added
+
+- A synthesis another assistant wrote on developmental prediction and
+  causal organization, pasted by the owner on 2026-12-03 and filed
+  against [CLAIM-1580](record/claims.d/CLAIM-1580.md). Three works were read: Richens & Everitt 2024 on
+  robust agents and causal world models, the predictive state
+  representations of Littman, Sutton & Singh 2001, and Barnett &
+  Crutchfield's ε-transducer. The synthesis's "developmental predictive
+  state" is the record's causal state ([TERM-062](record/terms.d/TERM-062.md)) with acquisitions as
+  inputs. Filed in its voice: a question, seven Proposed claims (the 2ε
+  bound, the bound E/κ corrected to 2E/κ, the log-loss split with its
+  floor made explicit, and a restated closing thesis among them), a case
+  and two leads. Filed in the assistant's voice: three gap fills, on
+  confounded acquisitions, test families that are not states, and
+  interventions a learner cannot repeat on itself. Also filed: a Rejected
+  argument that the Richens results carry the developmental counterpart.
+- The assistant's own contributions from that filing, at the owner's
+  word: the 2ε bound restated over capability prices, the thesis that
+  intelligence in [CLAIM-1580](record/claims.d/CLAIM-1580.md)'s sense is partly a population achievement,
+  and the self-play lead specified with a forked-checkpoint control arm.
+- The exchange's second turn, pasted by the owner on 2026-12-04. Filed:
+  - A's precise version of the principle, revised as a separation-modulus
+    bound;
+  - three demonstrated results, on redundant tests, direct couplings in
+    a linear structural model, and representational capacity;
+  - the developmental hypothesis, held apart from the result;
+  - the term "developmental causal resolution";
+  - a question on when predictive sufficiency implies an internal causal
+    model;
+  - a pretraining study.
+  Shmueli's "To Explain or to Predict?" was read. It supports less than
+  it was cited for, since its argument is statistical, not interventional.
+
+### Added
+
+- **How to measure developmental intelligence during pretraining and in
+  self-play**, filed from two turns of the exchange on developmental
+  prediction. Six claims hold that:
+  - learning, learning to learn and intelligence come apart;
+  - developmental intelligence need not grow monotonically;
+  - its emergence can be dated, with a further reflexive stage;
+  - a researcher's model of a learner's development is not the learner's
+    own;
+  - self-play is an endogenous curriculum but not thereby a
+    developmentally informed one;
+  - strategic and developmental value come apart.
+
+  Three terms are added: the developmental response surface, developmental
+  metacognition and inquiry-policy competence. Seven leads include a
+  longitudinal Pythia study and counterfactual self-play. Seven works are
+  registered Deferred. Six carry expected readings, from AlphaZero to
+  prioritized level replay.
+
+### Added
+
+- **A work for A55's six-part organization**, "Justice, Conferral, and the
+  Developmental Organization of Alignment" ([ADR-180](record/decisions.d/ADR-180.md), at the owner's
+  word). It runs from conferral and individuation through the pathology
+  of endorsement, justice and standing, the political economy of
+  correction and autonomy-preserving representation, to developmental
+  alignment. It stands beside political-economy-of-alignment and is part
+  of organizational-origins-of-misalignment. 24 claims are members.
+
+### Changed
+
+- **The objections-and-replies page is a templated view, not a chain**
+  ([ADR-176](record/decisions.d/ADR-176.md)). It reads replies across schemes: a claim that objects to
+  a claim, that undercuts an argument concluding it, or that denies a
+  reading it rests on or is corroborated by. A new section lists each
+  reading the record denies. Mutual objections now show both sides, and
+  threads that close on themselves have a section of their own. The
+  patterns that fed undercuts and denials into the old chain are retired.
+
+### Added
+
+- **The migration as a case of a productive constraint**, at the owner's
+  word: [CASE-464](record/cases.d/CASE-464.md), with two alternative readings of the phrase,
+  [CLAIM-1862](record/claims.d/CLAIM-1862.md) (a constraint that refuses the narrow fix can force a
+  general one, given a review that sees the workaround's cost) and
+  [CLAIM-1861](record/claims.d/CLAIM-1861.md) (luria's one-scheme rule was enabling, keeping what a
+  chain checks).
+- **A term for it**, at the owner's word: [TERM-251](record/terms.d/TERM-251.md), productive
+  constraint (a constraint whose refusal of a narrow fix redirects the
+  answer to a more general one), kept apart from [TERM-234](record/terms.d/TERM-234.md)'s enabling
+  constraint by [DISTINCTION-021](record/distinctions.d/DISTINCTION-021.md); and, as the alternative,
+  [TERM-250](record/terms.d/TERM-250.md), a broad term covering both.
+
+### Added
+
+- **Endorsement cycles, from six more turns of "Contemporary Advertising
+  Ecosystem"** (ChatGPT, 2026-12-07). The owner's contrast of a white-hat
+  community with an authoritarian inner circle becomes a claim
+  ([CLAIM-1941](record/claims.d/CLAIM-1941.md)). A's development is filed as:
+  - the term "endorsement cycle";
+  - health as answerability;
+  - endogenous legibility;
+  - laundering by coerced endorsement;
+  - reporter anonymity;
+  - health is not justice;
+  - the independence of standing;
+  - the dependency–responsibility inversion;
+  - epistemic institutions as a path to standing;
+  - the deepest pathology;
+  - A56's thesis that conferral is a mechanism of individuation;
+  - a lead.
+
+  Ten works A cites are registered, unread, and eight held entries get dated
+  notes.
+- **[ADR-179](record/decisions.d/ADR-179.md) (Proposed):** an entry is filed Active when the filer holds
+  it and its premises are in force, and Proposed marks doubt. This filing is
+  its first application: six entries Active, six Proposed, each saying why.
+  The read-and-file skill's steps 9 and 12 follow it.
+
+### Changed
+
+- **[EXEC-001](record/summaries.d/EXEC-001.md) to [EXEC-004](record/summaries.d/EXEC-004.md) are Current**, at the owner's word, as the
+  twenty newer executive summaries already are. All twenty-four line
+  summaries are now Current.
+
+### Changed
+
+- **The twenty executive summaries promoted on 2026-12-02 are Current**,
+  at the owner's word. They are the record's reviewed readings of their
+  lines for an outside reader. [EXEC-001](record/summaries.d/EXEC-001.md) to [EXEC-004](record/summaries.d/EXEC-004.md) stay Proposed.
+
+### Added
+
+- **Executive summaries for twenty lines** ([ADR-162](record/decisions.d/ADR-162.md), [ADR-156](record/decisions.d/ADR-156.md)). The
+  record had four. Each was written from its line's generated view, with
+  every member gone through and no synthesis opened, then refreshed
+  against the current view. Each ends with a "Membership" section: what
+  was applied to the line, the drops that wait on the owner, and any line
+  proposed that does not yet exist. All are Proposed. Gamed-evaluators'
+  summary was rewritten for its grown line (109 members). The brief that
+  produced them is `.claude/briefs/exec-promote.md`.
+
+### Added
+
+- **The factorization of the research program, its re-audit, the reusable
+  holdout and benchmark depreciation**, filed from four turns of A.
+  - **The factorization.** Four kinds of work in the program and four
+    objects in each formal result. Epistemic and governing debt beside
+    justificatory debt. Development changing its own conditions as the
+    program's unifying hypothesis. A term, representational jurisdiction,
+    and terms for eight of A's fourteen theoretical objects: constraint,
+    distinction, dependence, standing, authority, temporality,
+    transmission and governance.
+  - **The re-audit.** Five kinds of open problem; inquiry against search
+    under resource bounds; five senses in which requirements develop;
+    from reconfiguration to legitimate self-governance; conditional
+    normative results; governance against routing; reach against
+    normative character; demonstrated against verified; and consolidation
+    over expansion. Two narrowed questions.
+  - **Evaluation.** Disclosure can deplete an unchanged reference's
+    validity. A demonstrated bound on the improvement a benchmark can
+    certify under adaptive exposure. A benchmark's history superimposes
+    capability, depreciation and exhausted resolution; depreciation tracks
+    exposure more than age; productive and evaluative capacity diverge;
+    benchmark succession as developing requirements.
+  - **Also.** Four leads, among them a retrospective study of benchmark
+    histories and a check of the reusable holdout's deferred proofs.
+    Eleven works registered Deferred, seven with expected readings, among
+    them Dwork and colleagues' two companion papers, the Ladder, Recht and
+    colleagues on ImageNet, and Hernandez and Brown on algorithmic
+    efficiency.
+
+<!-- inactive-ok-file: CLAIM-1393 — Proposed; the integrating claim the line was named for -->
+### Changed
+
+- **gamed-evaluators is the super-line over its five threads**
+  ([ADR-164](record/decisions.d/ADR-164.md), at the owner's word). The 92 entries tagged
+  `sycophancy`, `shortcut-learning`, `search-and-ranking`,
+  `persuasion-and-influence` or `insight-and-delusion` now carry the line
+  beside their own lines. The line had held only the integrating argument
+  around [CLAIM-1393](record/claims.d/CLAIM-1393.md); it now holds the threads too.
+
+### Changed
+
+- **Gap fills are members.** At the owner's ruling of 2026-12-07, a claim
+  filed for a manuscript (a gap fill, a join or a counter) is filed like
+  any other claim and is a member of its work; its pull request lists it
+  to draw the owner's attention, not to ask leave. [ADR-144](record/decisions.d/ADR-144.md), [ADR-145](record/decisions.d/ADR-145.md) and
+  [ADR-147](record/decisions.d/ADR-147.md) lose the clause that kept gap fills out unless the owner added
+  them, and the write-manuscript skill's step 6 says so. The membership
+  sweeps of governance-of-possibility and governance-of-becoming apply it.
+
+### Added
+
+- **The governance of becoming**, filed from A's synthesis and two turns
+  that followed it.
+  - **Terms.** Susceptibility, which the record had used without
+    defining, is now a term. So are its engineering and its governance,
+    held apart by a distinction, along with volitional provenance and
+    developmental preconditioning.
+  - **Claims from the synthesis.** The loci where learning is done,
+    kept and governed come apart. Autonomy is the governance of
+    susceptibility. The control of controllability. Luria as an apparatus
+    for governing developmental preconditioning. Institutional power over
+    others' formation.
+  - **Claims from the configuration turn.** A configuration change can
+    be self-formation. Compile the operation, not the assumption.
+    Preconditioning is selective.
+  - **Claims from the priors turn.** A demonstrated result: preconditioned
+    gradient descent selects the solution of a Gaussian prior whose mean is
+    the initialization and whose covariance is the preconditioner.
+  - **Also.** Two questions and two leads, one of which traces the
+    record's own configuration changes forward. Quiet-STaR is registered
+    Deferred, with an expected reading.
+
+### Added
+
+- The owner's claim that what a process is authorized to affect bears on
+  what it can harm only through the reach it governs.
+
+### Changed
+
+- The claim that jurisdiction, not the objective, sets what an optimizer
+  can harm is restated in effective reach (its version 2), the sense the
+  owner reads it in, and rests on the owner's claim. What to call
+  jurisdiction and reach is left open for the owner, with its
+  alternatives in a workbench entry.
+
+### Added
+
+- Krier (2026), "Intelligence as a Resource" (arXiv 2612.04545), read in
+  full at the owner's request. Filed:
+  - a NOTE and three Proposed readings: AI as a resource harnessed into
+    task-bounded services; instrumental convergence as a principal-agent
+    problem met by limiting authority; improvement without a self;
+  - corroborations of the record's claims that alignment is an
+    organizational problem ([CLAIM-1664](record/claims.d/CLAIM-1664.md), 1630, 1636, 1640, 1701, 1620,
+    1400), each narrowed in its note;
+  - dated notes on 55 held entries;
+  - eleven works the paper leans on, registered Deferred, among them
+    Drexler's Comprehensive AI Services report and Miller and Drexler's
+    agoric papers.
+- Drexler (2025, revised 2026), "The Resource Frame: What AI Doesn't
+  Inherit From Evolution", the post Krier builds on, read in full at the
+  owner's request ([NOTE-2451](record/notes.d/NOTE-2451.md), [THEORY-2561](record/theory.d/THEORY-2561.md)): AI is selected for task
+  performance and human utility, not its own persistence, so organism-like
+  drives are not its default. It corroborates [CLAIM-1387](record/claims.d/CLAIM-1387.md), [CLAIM-1398](record/claims.d/CLAIM-1398.md),
+  [CLAIM-1400](record/claims.d/CLAIM-1400.md) and [CLAIM-1640](record/claims.d/CLAIM-1640.md), rivals Hendrycks ([THEORY-2552](record/theory.d/THEORY-2552.md)), and four
+  works it cites are registered Deferred.
+- Expected readings of ten works Krier cites, and [QUESTION-584](record/questions.d/QUESTION-584.md) on what
+  market selection favours among deployed AI systems.
+
+### Changed
+
+- **Every Open lead now says whether an agent could carry it out alone**
+  ([ADR-173](record/decisions.d/ADR-173.md)): 232 `agent` and 129 `human` of 361, every reading-only lead among the agent's. The backlog's front
+  page lists the most pressing of the agent leads.
+
+### Changed
+
+- **A lead's tier is now `urgency`** ([ADR-172](record/decisions.d/ADR-172.md)): the field formerly
+  called `priority` (high, medium, low) is renamed on every lead, with its
+  vocabulary `lead-urgencies`. `priority` becomes a number from 0 to 100,
+  lower sooner, read as 50 when unset, and checked by the lint (luria
+  1.17). The leads of A's research shortlist of 2026-12-04 are seeded from
+  10 to 30.
+
+### Added
+
+- **The backlog** ([ADR-172](record/decisions.d/ADR-172.md)): a page per lead method, listing the Open
+  leads most pressing first, and a front page with the ten most pressing of
+  each method.
+- **A lead's delegation** ([ADR-173](record/decisions.d/ADR-173.md)): `agent` when an LLM agent could
+  carry it out alone, `human` when a step needs a person. The backlog's
+  front page opens with the most pressing leads an agent could do alone.
+
+### Changed
+
+- **Line hygiene on the other eighteen lines** ([ADR-162](record/decisions.d/ADR-162.md), after the
+  readiness and realizability pilot). The summaries' black-sheep
+  sections were rechecked and checked against [ADR-085](record/decisions.d/ADR-085.md). Their line
+  additions and links are applied to 189 Proposed entries: 114 lines
+  and 85 links, each with a history note. Four entries also carry the
+  line [ADR-085](record/decisions.d/ADR-085.md) then requires. Three earlier [ADR-085](record/decisions.d/ADR-085.md) gaps are closed:
+  [CLAIM-1265](record/claims.d/CLAIM-1265.md) from the pilot, and two claims filed from the exchange
+  "Propose Executive Summaries". At the owner's word, the same additive
+  edits are applied to 36 held entries (17 lines and 22 links), and
+  [ADR-162](record/decisions.d/ADR-162.md) no longer holds a summary's proposals back from held
+  entries. No line is dropped. Relations that are
+  judgements about support (`answers`, `rests_on`, `grounds`,
+  `corroborates`, `objects_to`) are left for the owner.
+
+### Changed
+
+- **Line-hygiene pilot on readiness and realizability** ([ADR-162](record/decisions.d/ADR-162.md)).
+  The two lines' executive summaries proposed, in their black-sheep
+  sections, which members should also carry another line and which links
+  were missing. Those proposals were rechecked, then checked against
+  [ADR-085](record/decisions.d/ADR-085.md) and across all twenty summaries, and are applied here to 36
+  Proposed entries. Most of the additions are governing-possibility,
+  which the regulation and timescale entries were about but did not
+  carry. No line is dropped in this pilot, and the six held entries
+  among the proposals are left for the owner.
+
+<!-- inactive-ok-file: CLAIM-671 — Proposed; a black sheep the transient-support test found -->
+### Added
+
+- **A generated line view as the map of a line**, proposed in
+  [ADR-162](record/decisions.d/ADR-162.md). For one line it shows:
+  - members and their standing;
+  - open questions and the answers offered;
+  - load-bearing members and promotion candidates;
+  - members derived but not yet adopted;
+  - the readings the line argues from;
+  - possible black sheep;
+  - every member, with its relations and other lines.
+
+  Under the proposal, an executive summary is written from the view and
+  carries a "Black sheep" section, whose proposals become line and
+  relation fixes. A line no longer needs a synthesis.
+
+  Two tests are in `scratch/line-views/`: summaries of readiness (a dense
+  line) and of transient-support (a sparse one), each written from the
+  view alone. Both reconstructed the line's argument. On readiness, about
+  70 of the line's 155 members turned out to tell other lines' stories.
+  On transient-support, most unlinked members belonged and one did not
+  ([CLAIM-671](record/claims.d/CLAIM-671.md)).
+
+### Changed
+
+- **[ADR-162](record/decisions.d/ADR-162.md) adopted** (the owner, 2026-12-02). EXEC's `summarizes`
+  is now optional. [ADR-156](record/decisions.d/ADR-156.md), [ADR-083](record/decisions.d/ADR-083.md), [ADR-078](record/decisions.d/ADR-078.md) and [ADR-151](record/decisions.d/ADR-151.md) carry history
+  notes saying where it amends them. The read-and-file and
+  synthesis-review skills no longer ask for a line account.
+
+### Added
+
+- **A page per line** ([ADR-170](record/decisions.d/ADR-170.md)). `docs/lines/` holds the map of each
+  line, generated by luria from the same template as a work's page. It
+  replaces the script the executive summaries were written from. It reads
+  each relation from either side, so a relation stated only on the other
+  entry now shows.
+
+<!-- inactive-ok-file: CLAIM-1664 — Proposed; the owner's thesis the outline now rests on -->
+### Added
+
+- **Manuscripts are outline-first** ([ADR-166](record/decisions.d/ADR-166.md), at the owner's word).
+  The write-manuscript skill gains two steps:
+  - an outline, seeded from the motivating draft and workshopped with the
+    owner before any prose;
+  - a revision of that outline after each draft, which guides the next
+    changes to it.
+
+  First application: the outline of the alignment manuscript
+  (`scratch/manuscripts/organizational-origins-of-misalignment/OUTLINE.md`,
+  version 1), for the owner to workshop. Its brief is persisted as
+  `.claude/briefs/manuscript-outline.md`.
+- **The alignment manuscript's thesis**, at the owner's word: so-called
+  alignment is an organizational problem that precedes AI
+  ([CLAIM-1664](record/claims.d/CLAIM-1664.md), in the owner's voice). The owner's earlier claim, that
+  the alignment discourse is overdue for a course correction, is now its
+  motivation, left implicit in the argument. The outline is at version 2.
+
+### Added
+
+- The exchange "Universal Memory Schema Argument" (ChatGPT, 2026-12-05),
+  which carries the owner's thesis that no memory schema is universally
+  optimal ([CLAIM-1611](record/claims.d/CLAIM-1611.md)) to tokenizers, to medical tokenizer adaptation, and
+  to the allocation of resolution (bin width, bandwidth, adaptive
+  optimization). Filed, all Proposed:
+  - 21 claims, among them the owner's U2 and U8 readings in the owner's
+    voice; the owner's "equivalently" and A's nonuniversality principle
+    are filed as alternatives;
+  - 8 cases, six of them reported medical tokenizer studies;
+  - 3 questions, 9 leads and one argument;
+  - dated notes on 24 held entries.
+  Six constructions were run. A's held as stated; one also showed the
+  workload-reversal case cannot support "frequency is not value", and one
+  answered the nesting question for token count. 45 works are
+  registered Deferred, with 35 expected readings.
+
+### Changed
+
+- The exchange-ledger brief (v2) asks each ledger for the works its
+  segment names. The exchange-filing brief (v3) dates notes by `{DATE}`,
+  not by the date of its first run.
+
+<!-- inactive-ok-file: CLAIM-644 CLAIM-1017 CLAIM-1103 CLAIM-1182 — Proposed; members of the new inherited-trauma line -->
+### Added
+
+- **Two lines** ([ADR-165](record/decisions.d/ADR-165.md), at the owner's word).
+  - `inherited-trauma`: by which route trauma's effects reach
+    descendants. Its members are [QUESTION-297](record/questions.d/QUESTION-297.md), its four answers, an
+    argument and a lead.
+  - `hyperbolic-codes`: trees coded in hyperbolic space, in embeddings,
+    neural codes and hyperbolic networks. Its members are [QUESTION-150](record/questions.d/QUESTION-150.md),
+    [QUESTION-153](record/questions.d/QUESTION-153.md) and [QUESTION-162](record/questions.d/QUESTION-162.md).
+
+  The executive summaries written from line views found that no line's
+  subject held these entries. Each keeps its earlier line second until
+  the owner rules on the drops the summaries proposed.
+
+### Changed
+
+- **Every Open lead that proposes work of its own carries a novelty flag**
+  ([ADR-171](record/decisions.d/ADR-171.md)): 27 are `untried`, a study the record's reading finds no
+  one has done, and 215 are `novelty-unchecked`. Reading-only leads, and
+  54 others (replications, audits, formal leads whose precursors were
+  read), carry neither.
+
+### Added
+
+- **Three flags for what could be published** ([ADR-171](record/decisions.d/ADR-171.md)):
+  `publishable`, a result held correct that a publication lead would write
+  up; `untried`, a lead proposing a study nobody has done; and
+  `novelty-unchecked`, an idea nobody has checked the literature for.
+
+### Added
+
+- **Thirty-eight works registered Deferred** from the exchange on
+  Nucleation's account of an organism and the literature around it, from
+  three of its turns:
+  - the field circa 2020: autopoiesis, basic autonomy, Deacon, RAF sets,
+    RNA networks, Everything Flows, Cusimano and Sterner's flame objection;
+  - the other discourse communities: Beer's gliders, Mingers on Luhmann,
+    Padgett and Powell, Ostrom, Markov blankets of life, Kitano;
+  - the adjacent neighbourhoods: Hofmeyr, reaction-network persistence,
+    Marletto, Dijkstra, Gonçalves and Warnick, Boekhoven, Sraffa, Fraser,
+    Teubner, Wimsatt and Griesemer.
+
+  The registrars also filed 36 expected readings and two documented
+  cases, all unread.
+- **A distinction** ([DISTINCTION-020](record/distinctions.d/DISTINCTION-020.md)): supplied, self-maintaining and
+  organizationally closed structures differ by the architecture of
+  constraint production.
+- **A claim** ([CLAIM-1838](record/claims.d/CLAIM-1838.md)): reproducing an organization need not
+  maintain its conditions.
+- **Two leads**: on reaction-network persistence ([LEAD-399](record/leads.d/LEAD-399.md)) and on
+  structural identifiability ([LEAD-398](record/leads.d/LEAD-398.md)).
+
+### Changed
+
+- The register-works brief, now at version 2, names its model LIT by its
+  permanent code.
+
+### Added
+
+- Two claims of the assistant's, from placing the care-transfer exchange
+  in the manuscript organizational-origins-of-misalignment: lost grounds
+  let a constraint be wrongly dropped or wrongly kept, which joins
+  concealment by success and stabilization by reliance as two errors of
+  one condition; and the reply to the reduction objection, that
+  justificatory stewardship reduces to familiar duties in its ground but
+  not in its content.
+
+### Changed
+
+- Three relations added between held and new entries, each with a dated
+  note: the repair case illustrates that benign operation cannot show the
+  absence of domination; the many-hands gap complements non-composition;
+  the perpetual newcomer complements the manuscript's thesis.
+
+### Added
+
+- **Persisted briefs** ([ADR-163](record/decisions.d/ADR-163.md), at the owner's word). The prompts
+  given to delegated workers now live in `.claude/briefs/`, each with:
+  - a version and a status;
+  - the runs it was used in, with their outcomes;
+  - its parameters;
+  - its known failure modes;
+  - its changes.
+
+  There are five so far: the exchange segment ledger, the segment filing,
+  the summary from a line view (version 2, with the corrected black-sheep
+  test), the black-sheep recheck, and the retired summary polish.
+
+### Added
+
+- **A focused work, The Political Economy of Alignment**
+  (`political-economy-of-alignment`), at the owner's word. It is the manuscript
+  ChatGPT drafted three times in the exchange "Contemporary Advertising
+  Ecosystem" (A27, A33, A46), and it is declared part of
+  `organizational-origins-of-misalignment`, whose worked case it is
+  ([ADR-177](record/decisions.d/ADR-177.md)). Sixty-five claims and an argument the drafts state or use, or that a passage offered for the manuscript states,
+  are members of both works; twenty-seven entries the drafts only list as
+  anchors wait for a reading.
+
+<!-- inactive-ok-file: SYNTHESIS-012 CLAIM-1406 CLAIM-832 CLAIM-1571 — Proposed; named as entries the dated notes qualify -->
+### Added
+
+- **The exchange "Propose Executive Summaries" (ChatGPT, 2026-11-30)**,
+  filed. The owner's theses are filed in the owner's voice:
+  - a service's complexity is relative to its horizon and its portfolio
+    of competing demands (U16);
+  - no memory schema is right for every user (U21), with its argument;
+  - the alignment discourse is overdue for a course correction (U23);
+  - a question on justice and the emergence of standing (U19).
+
+  About twenty of A's claims, terms, distinctions, questions and leads
+  are filed as Proposed. Among them are alignment as the maintenance of
+  just cooperation through organizational development, developmental
+  justice, specification capture, learning with the model fixed, and a
+  checked result that a monotone continuation value makes weakening a
+  constraint valuable.
+- **First line accounts for self-correction and
+  organization-of-perspective**, from A's drafts, corrected.
+- **The outline of the manuscript**
+  `organizational-origins-of-misalignment` and the owner's rulings on it,
+  in `scratch/manuscripts/organizational-origins-of-misalignment/`.
+
+### Changed
+
+- **Dated notes on forty-five entries** say what the exchange supports,
+  qualifies or finds stale. Among them:
+  - accounts that lag their lines ([SYNTHESIS-012](record/syntheses.d/SYNTHESIS-012.md), 016, 017, 031, 038,
+    094, 100, 106, 128);
+  - [CLAIM-1406](record/claims.d/CLAIM-1406.md)'s premise, which its own text says it does not need;
+  - [CLAIM-832](record/claims.d/CLAIM-832.md)'s statement, wider than its body;
+  - [CLAIM-1571](record/claims.d/CLAIM-1571.md)'s remedy at p = 0.
+
+  The changes these notes propose wait on the owner.
+
+### Changed
+
+- Readings now credited where the record's claims use them: [THEORY-152](record/theory.d/THEORY-152.md)
+  (Hirschman) corroborates [CLAIM-686](record/claims.d/CLAIM-686.md); [THEORY-1845](record/theory.d/THEORY-1845.md) and [THEORY-025](record/theory.d/THEORY-025.md) (Sen)
+  corroborate [CLAIM-681](record/claims.d/CLAIM-681.md) and [CLAIM-674](record/claims.d/CLAIM-674.md); [THEORY-2234](record/theory.d/THEORY-2234.md) (Millikan) [CLAIM-1520](record/claims.d/CLAIM-1520.md);
+  [THEORY-327](record/theory.d/THEORY-327.md) (Fricker) corroborates and bounds [CLAIM-277](record/claims.d/CLAIM-277.md); [THEORY-351](record/theory.d/THEORY-351.md)
+  (Hutchins) corroborates [CLAIM-761](record/claims.d/CLAIM-761.md); [THEORY-1975](record/theory.d/THEORY-1975.md) (Darwall, via Stern) and
+  [THEORY-1960](record/theory.d/THEORY-1960.md) (Pettit) bound [CLAIM-739](record/claims.d/CLAIM-739.md); [CLAIM-181](record/claims.d/CLAIM-181.md) grounds [LIT-756](record/literature.d/LIT-756.md)
+  (Shipman and Marshall). From the audits of the alignment manuscript's
+  sketch, at the owner's word to repair missing edges.
+
+### Added
+
+- 31 works registered, all Deferred and unread, for the manuscript
+  organizational-origins-of-misalignment (outline item F70), at the
+  owner's word of 2026-12-02 to "file the outstanding works". Among them:
+  Gabriel 2020; CIRL; the off-switch game; Hadfield-Menell and Hadfield on
+  incomplete contracting; Constitutional AI and Collective Constitutional
+  AI; Manheim and Garrabrant on Goodhart's law; Geirhos et al. on shortcut
+  learning; Topkis 1978; Bostrom's Superintelligence; and the alignment
+  and governance works of A85's map of the literature. CIRL and the
+  off-switch game, left unfiled as ML practice on 2026-10-18, are filed
+  under [ADR-048](record/decisions.d/ADR-048.md).
+
+### Changed
+
+- **Retiring an entry never removes its `works`** ([ADR-178](record/decisions.d/ADR-178.md) v3, at the
+  owner's word). A work's page leaves retired entries out by status, so
+  their `works` stays as provenance. The nine Superseded claims taken out
+  of their works in [#999](https://github.com/dmarx/nucleation/issues/999) have them restored: [CLAIM-066](record/claims.d/CLAIM-066.md), [CLAIM-069](record/claims.d/CLAIM-069.md), [CLAIM-072](record/claims.d/CLAIM-072.md)
+  and [CLAIM-115](record/claims.d/CLAIM-115.md) (what-survives-translation), [CLAIM-1219](record/claims.d/CLAIM-1219.md)
+  (governance-of-becoming), [CLAIM-1302](record/claims.d/CLAIM-1302.md) (hyperarticles), [CLAIM-190](record/claims.d/CLAIM-190.md)
+  (from-obstruction-to-reorganization), [CLAIM-278](record/claims.d/CLAIM-278.md)
+  (self-as-recursive-ecology) and [CLAIM-427](record/claims.d/CLAIM-427.md) (organization-of-perspective).
+- **A citation of a Rejected entry passes to an entry that holds its
+  finding** ([ADR-178](record/decisions.d/ADR-178.md) v3, at the owner's word). Where a manuscript cites
+  a Rejected argument or claim as an example or for its rejection, the
+  finding gets an in-force CLAIM or CASE whose body acknowledges the retired
+  entry in full context, and that entry joins the work. First application:
+  [CLAIM-819](record/claims.d/CLAIM-819.md) (a short correlation length is not near-decomposability)
+  becomes Active and a member of from-obstruction-to-reorganization for
+  [ARG-125](record/arguments.d/ARG-125.md)'s citation, and the manuscript cites it. The write-manuscript
+  skill and the membership-sweep brief (v4) say the same.
+
+### Added
+
+- **A retrospective of the session of 2026-12-05** ([RETRO-016](record/retrospectives.d/RETRO-016.md)): the
+  luria checks and registry, the batch merged into staging, and an
+  owner-merged promotion that was never back-merged, with five
+  recommendations.
+
+### Added
+
+- **[RETRO-018](record/retrospectives.d/RETRO-018.md) (Draft)**, a retrospective on the rest of the session of
+  2026-12-07: the earlier retro's recommendations filed as six decisions,
+  and the first promotion review of the manuscript-cited entries with its
+  follow-up. It makes seven recommendations, mostly to the
+  `promotion-review` skill and the briefs.
+
+### Changed
+
+- **The retrospective of 2026-12-06 and 07** ([RETRO-017](record/retrospectives.d/RETRO-017.md)) carries the
+  owner's response to its recommendations: one added (cite a rule's code
+  when invoking it), two softened, one withdrawn (the linter finds
+  non-active dependencies).
+
+### Added
+
+- **A retrospective of the session of 2026-12-06 and 07** ([RETRO-017](record/retrospectives.d/RETRO-017.md)):
+  the advertising exchange, citation made membership and its sweep, retired
+  entries kept as provenance, holder claims for Rejected arguments, and
+  [QUESTION-284](record/questions.d/QUESTION-284.md)'s split, with six recommendations.
+
+### Changed
+
+- The read-and-file skill and `scratch/tools/chatgpt_share.py` take a ChatGPT share from the share API (`backend-api/share/<id>`) as JSON when the share page answers HTTP 503 "Details could not be loaded.", as it did for every share fetched from a cloud session on 2026-12-06. The decoder reads the JSON as it reads a page; the skill's step 1 says when and how.
+
+### Added
+
+- **Seven leads for the items of A's research shortlist that had none**,
+  each with the priority its tier gives ([ADR-172](record/decisions.d/ADR-172.md)) and its delegation
+  ([ADR-173](record/decisions.d/ADR-173.md)):
+  - the sources of requirement change ([LEAD-385](record/leads.d/LEAD-385.md), 10);
+  - cases that tell apart the grounds of an owed reliance ([LEAD-382](record/leads.d/LEAD-382.md),
+    10), and the literature on them ([LEAD-395](record/leads.d/LEAD-395.md), 10, needs the owner's
+    copies);
+  - the orders of amendment and precedence ([LEAD-376](record/leads.d/LEAD-376.md), 25);
+  - the stewardship literature ([LEAD-386](record/leads.d/LEAD-386.md), 25);
+  - the corrective-capacity results gathered and rechecked
+    ([LEAD-394](record/leads.d/LEAD-394.md), 25);
+  - the memory-schema result stated on its own ([LEAD-378](record/leads.d/LEAD-378.md), 40).
+- **A publication method for leads** ([ADR-174](record/decisions.d/ADR-174.md)): a lead can be the
+  write-up of what the record holds as a bounded work. The corrective-capacity
+  and memory-schema leads take it, and the backlog has a publication page.
+- **Six publication leads**: four for the bounded papers A's audit of
+  2026-12-04 calls mature (justificatory stewardship, constraint as stored
+  work, matched performance with divergent readiness, the non-composition
+  of alignment), each with the novelty check it still needs, and two for
+  results whose novelty a reading of their precursors checked (luria's
+  coupling of schema change to a cited decision; the open problems of
+  directed transport).
+- **Three more publication leads**, for results whose novelty check is
+  thinner (political timescales and authority; robust compatibility and
+  shared budgets; access, authority and action on a signal), each reading
+  what its check missed first.
+
+### Added
+
+- The new ideas of ChatGPT's manuscript sketch for
+  organizational-origins-of-misalignment (A46 to A85 of "Branch · Branch ·
+  Propose Executive Summaries"), filed at the owner's word of 2026-12-02:
+  51 claims, 5 cases, 3 terms, 2 distinctions, 3 questions, 2 leads and 2
+  arguments, all Proposed. Among them the four domains of a criterion,
+  the rival "some alignment risks are distinctively artificial" with its
+  open question, the survey lead for both discourses, and runs for the
+  non-composition construction, the fast-slow bound, class repair, the
+  erosion model, the signal threshold, recognition against correction,
+  the one-bit and two-user schema cases, developmental inadequacy of a
+  schema, and [ADR-069](record/decisions.d/ADR-069.md)'s effect on findings. About 40 dated notes on held
+  entries record what the sketch supports or qualifies; changes they
+  propose wait on the owner. F36 and F65 failed [ADR-075](record/decisions.d/ADR-075.md) and were not
+  filed.
+
+### Changed
+
+- The exchange-filing brief (v2) lets a filer work from audits and an
+  outline's to-file list, and adds a section on models to run.
+
+### Changed
+
+- **[QUESTION-284](record/questions.d/QUESTION-284.md) is split** ([ADR-049](record/decisions.d/ADR-049.md), at the owner's word). Two parts that
+  Active entries settle are filed as Answered children:
+  - [QUESTION-598](record/questions.d/QUESTION-598.md): for part–whole constitution, interventions cannot in
+    general tell constitution from causal production, and one restricted
+    intervention can, given the parts and their levels ([CLAIM-528](record/claims.d/CLAIM-528.md),
+    [THEORY-1288](record/theory.d/THEORY-1288.md), [THEORY-1293](record/theory.d/THEORY-1293.md)).
+  - [QUESTION-599](record/questions.d/QUESTION-599.md): on [CASE-321](record/cases.d/CASE-321.md)'s model, no evidence tells a partition
+    an apparatus constitutes from the one recovered from the dynamics it
+    produces ([CLAIM-887](record/claims.d/CLAIM-887.md), now Active).
+
+  [QUESTION-284](record/questions.d/QUESTION-284.md) stays Open, narrowed to its core: for a stated kind, what
+  tells when relations constitute a relatum's identity or boundary, and
+  whether detected, maintained and constituted boundaries differ.
+- **[ADR-049](record/decisions.d/ADR-049.md)'s split procedure gains two steps** (at the owner's word):
+  every entry related to the parent is checked, and one that concerns only
+  an answered part moves to that child (its answers, bearings, the case
+  worked on and the lead that advances it); an answer the filer holds is
+  made Active with the split, and a lead whose work produced the answer is
+  set Done. Applied here: seven entries moved, [CLAIM-887](record/claims.d/CLAIM-887.md) Active, [LEAD-057](record/leads.d/LEAD-057.md)
+  Done.
+
+### Changed
+
+- **A citation of a Superseded entry passes to its successor**
+  ([ADR-178](record/decisions.d/ADR-178.md) v2, at the owner's word). The successor is the member. The
+  superseded entry stays a member only where the passage draws on what the
+  successor does not hold. Nine Superseded claims leave their works, each
+  with a dated note, because each successor holds what the passage drew on
+  and is already a member:
+  - [CLAIM-1219](record/claims.d/CLAIM-1219.md), out of governance-of-becoming;
+  - [CLAIM-072](record/claims.d/CLAIM-072.md), [CLAIM-066](record/claims.d/CLAIM-066.md), [CLAIM-069](record/claims.d/CLAIM-069.md) and [CLAIM-115](record/claims.d/CLAIM-115.md), out of
+    what-survives-translation;
+  - [CLAIM-278](record/claims.d/CLAIM-278.md), out of self-as-recursive-ecology;
+  - [CLAIM-427](record/claims.d/CLAIM-427.md), out of organization-of-perspective;
+  - [CLAIM-190](record/claims.d/CLAIM-190.md), out of from-obstruction-to-reorganization;
+  - [CLAIM-1302](record/claims.d/CLAIM-1302.md), out of hyperarticles.
+
+  The write-manuscript skill and the membership-sweep brief (v3) say the
+  same.
+
+### Added
+
+- **Susceptibility, in-context learning and thinking tokens**, filed from
+  four turns of A after the synthesis on the governance of becoming.
+  - **Claims on susceptibility and intelligence.** Intelligence read as a
+    model of developmental response operators. Levels of developmental
+    foresight. Compiled guidance and its obsolescence. Reflexive
+    developmental intelligence.
+  - **Claims on in-context learning.** A context can change how later
+    inputs affect a model. Prompt injection is a failure to separate the
+    channels a model learns through from those it is governed through.
+    A context's organization fixes the authority of its contents.
+    Recursive improvement needs no weight update.
+  - **Claims on thinking tokens.** Thinking tokens are formative. A span's
+    contribution to the final answer differs from its developmental
+    utility.
+  - **A demonstrated result.** A linear change of representation is
+    preconditioning.
+  - **Also.** A lead to score predictions of the record's own grammar
+    changes. Six works registered Deferred, five with expected readings,
+    among them DeepSeek-R1, the instruction hierarchy and function
+    vectors.
+
+### Changed
+
+- **atlas swept for membership under [ADR-178](record/decisions.d/ADR-178.md)**: the seventeen codes
+  [ADR-149](record/decisions.d/ADR-149.md) kept as citations only join the work; none is mispaired.
+
+### Changed
+
+- The work from-obstruction-to-reorganization is swept under [ADR-178](record/decisions.d/ADR-178.md): 167 claims and arguments its draft cites become members, with none mispaired, taking the work from 22 members to 189.
+
+### Changed
+
+- **The Governance of Becoming** is swept for membership under the rule
+  that a citation is membership ([ADR-178](record/decisions.d/ADR-178.md)): 321 claims and arguments
+  its articles, their apparatus, and A49 and A51 cite join the work, and
+  one citation, an A49 anchor, is read as mispaired and noted on its entry
+  (a second mispaired citation, in the overview, is noted on an entry that
+  is a member by its other citations).
+
+### Changed
+
+- **The work governance-of-possibility swept under [ADR-178](record/decisions.d/ADR-178.md).** The ten
+  draft chapters cite 183 claims and arguments; 153 were members. All 30
+  others join the work: 23 cited entries (stated, used or cited) and the
+  seven claims filed for the draft, which gap fills now are, at the owner's
+  ruling. No mispairing was found.
+
+### Changed
+
+- **hyperarticles swept for membership under [ADR-178](record/decisions.d/ADR-178.md)**: three entries
+  Article 3 cites join the work ([CLAIM-466](record/claims.d/CLAIM-466.md), [CLAIM-469](record/claims.d/CLAIM-469.md), [CLAIM-523](record/claims.d/CLAIM-523.md)); none
+  is mispaired.
+
+### Changed
+
+- **The Organizational Origins of Misalignment gains 536 members** by a
+  membership sweep under [ADR-178](record/decisions.d/ADR-178.md): every claim and argument its
+  workshopped outline, A's outline or A's manuscript sketch cites is now a
+  member, read against its citing passage. Three cited claims were
+  mispaired and are not members; each carries a dated note saying why.
+
+### Added
+
+- **Eleven Rejected arguments cited by manuscripts now have in-force
+  holders** ([ADR-178](record/decisions.d/ADR-178.md), at the owner's go-ahead). Ten new Active claims
+  state what each rejection found, acknowledging the argument in full
+  context: [CLAIM-1956](record/claims.d/CLAIM-1956.md), [CLAIM-1960](record/claims.d/CLAIM-1960.md), [CLAIM-1959](record/claims.d/CLAIM-1959.md), [CLAIM-1957](record/claims.d/CLAIM-1957.md), [CLAIM-1958](record/claims.d/CLAIM-1958.md), [CLAIM-1951](record/claims.d/CLAIM-1951.md), [CLAIM-1955](record/claims.d/CLAIM-1955.md), [CLAIM-1952](record/claims.d/CLAIM-1952.md), [CLAIM-1954](record/claims.d/CLAIM-1954.md), [CLAIM-1953](record/claims.d/CLAIM-1953.md).
+  [CLAIM-1549](record/claims.d/CLAIM-1549.md) holds [ARG-275](record/arguments.d/ARG-275.md)'s and becomes Active. The manuscripts of
+  from-obstruction-to-reorganization, governance-of-becoming and
+  organizational-origins-of-misalignment cite the holders. The Rejected
+  entries keep their `works`.
+
+### Added
+
+- **A third reading of the owner's U11 on wanting and liking**
+  ([CLAIM-1939](record/claims.d/CLAIM-1939.md)). An endorsed pursuit and what one is predisposed to
+  consume differ in the authority the will-organization grants them. They
+  do not differ in the kind of salience. Model-based against cached
+  control is a second axis that crosses this one. A workbench entry of
+  2026-12-06 weighs the three readings for the owner.
+- **The owner's pantry case** ([CASE-473](record/cases.d/CASE-473.md)) and the owner's mechanism
+  ([CLAIM-1938](record/claims.d/CLAIM-1938.md)): salience at the point of acquisition fills a cache of
+  options whose contents then govern consumption through availability.
+  [CLAIM-1939](record/claims.d/CLAIM-1939.md) rests on the case to show the two axes cross in an
+  everyday case.
+
+### Changed
+
+- **The U11 choice is settled on the will-organization reading.** The
+  owner chose it on 2026-12-06. [DISTINCTION-025](record/distinctions.d/DISTINCTION-025.md) (an endorsed pursuit
+  and a predisposition differ in whether their precedence is granted)
+  replaces [DISTINCTION-022](record/distinctions.d/DISTINCTION-022.md), which fused two axes. [CLAIM-437](record/claims.d/CLAIM-437.md) and
+  [CLAIM-438](record/claims.d/CLAIM-438.md) stand. [CLAIM-433](record/claims.d/CLAIM-433.md) and [QUESTION-267](record/questions.d/QUESTION-267.md) carry notes on what the
+  reading changes for them.
+
+### Fixed
+
+- **Temporary codes left in view templates and briefs** after promotion
+  are replaced by their permanent codes ([ADR-172](record/decisions.d/ADR-172.md), [ADR-175](record/decisions.d/ADR-175.md), [ADR-176](record/decisions.d/ADR-176.md),
+  [ADR-168](record/decisions.d/ADR-168.md), [ADR-178](record/decisions.d/ADR-178.md) and others in eleven briefs), and promotion now
+  rewrites codes in `record/views.d` and `.claude/briefs` as it does in the
+  skills (`luria.yaml`'s `code.globs`).
+
+### Added
+
+- **Will engineering, standing, the locus of learning, curiosity and
+  attention**, filed from ten turns of A after the turns on autonomy,
+  intention and sovereignty.
+  - **Will engineering.** Recursive improvement need not make a
+    persisting self. A process can realize an organization's demands
+    without being their source. Intelligence, interests and power
+    separate. Engineering a more effective will is not engineering a
+    better one, nor one that can revise itself. Four alignment problems.
+    A term, will engineering.
+  - **The will behind the machine and standing.** Delegated, constituted
+    and reflexively governed will. Danger through service. Justified,
+    recognized and effective claims diverge. Self-governability is not
+    legitimate governability. What Luria's status and warrant fields
+    record.
+  - **Learning and intelligence.** Four kinds of learning, three tests
+    for where learning happens, what transmission passes on, and
+    capability, knowledge and intelligence told apart.
+  - **Curiosity and ADHD.** Learning what is worth investigating,
+    protecting unpromising inquiry, reflexive curiosity, curiosity as
+    state regulation, the regulatory burden intelligence adds, temporal
+    failures of commitment, retaining questions, and vulnerability to
+    capture as a relation.
+  - **Attention.** Capture, redirection, hijacking and captured
+    governance; learned priority outlasting value; agency recruited
+    against autonomy; cheap inquiry; the attention market. A term,
+    attentional autonomy.
+  - **Also.** Three leads, among them A's crossed experiment varying the
+    model and the governing apparatus. Forty-two works registered
+    Deferred, with expected readings for twelve, among them Loewenstein
+    on curiosity, Barkley on ADHD, Anderson on value-driven capture and
+    Watzl on attention.
+
+### Changed
+
+- **A work's page lists only entries that are not retired** (at the owner's
+  word). Superseded and Rejected members are left out of its member table
+  and every section built on it, and the table loses its "retired" column.
+  A line's page is unchanged.
+
+### Added
+
+- **A work's page gains "Retired, bearing on members"** (at the owner's
+  suggestion): retired entries that point at a current member by
+  `concludes`, `objects_to`, `undercuts` or `counterexample_to`, whether or
+  not they carry the work, such as a Rejected argument for a member claim.
+
+### Added
+
+- **A page per work** ([ADR-168](record/decisions.d/ADR-168.md)). `docs/works/` holds one generated
+  page for each manuscript in the `works` vocabulary, and an index. Each
+  page gives the work's executive summary where one exists, its members by
+  scheme and standing, the members other claims rest on, the open questions
+  its members bear on, and the readings they use, all derived from the
+  entries that name the work.
+
+### Added
+
+- **Thirteen works**, at the owner's word, for the components of ChatGPT's
+  factorization of the research program: The Identity and Development of
+  Organization, A Theory of Distinctions, The Organization of Inquiry, The
+  Contracts We Become, The Architecture of Will, Developmental Justice,
+  Rightful Power, Justificatory Stewardship, The Organization of
+  Ignorance, The Governance of Memory, Memes That Make Worlds, the formal
+  companion The Mathematics of Governable Organization, and The
+  Developmental Dynamics of Evaluation. The factorization's Governance of
+  Possibility, Organizational Origins of Misalignment and From
+  Obstruction to Reorganization are works the record already holds.
+  Fourteen held claims join the new works as their first members.
+
 <!-- luria-insert-here -->
