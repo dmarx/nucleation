@@ -33,6 +33,7 @@ line:
 - formal-apparatus
 - distributed-agency
 works:
+- from-obstruction-to-reorganization
 - organizational-origins-of-misalignment
 rests_on:
 - CLAIM-581

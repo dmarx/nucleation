@@ -117,6 +117,7 @@ works:
 - conditions-of-correction
 - governance-of-becoming
 - organization-of-inquiry
+- from-obstruction-to-reorganization
 - organizational-origins-of-misalignment
 complements:
 - CLAIM-476

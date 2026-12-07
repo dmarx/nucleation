@@ -102,6 +102,7 @@ uses:
 works:
 - governance-of-possibility
 - governance-of-becoming
+- from-obstruction-to-reorganization
 - organizational-origins-of-misalignment
 ---
 <!-- inactive-ok-file: ADR-144 CLAIM-1639 CLAIM-1822 TERM-164 — Proposed, Rejected or new; entries this filing cites as open -->

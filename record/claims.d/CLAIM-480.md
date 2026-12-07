@@ -50,6 +50,7 @@ line:
 - distributed-agency
 - formal-apparatus
 works:
+- from-obstruction-to-reorganization
 - organizational-origins-of-misalignment
 corroborates:
 - CLAIM-477

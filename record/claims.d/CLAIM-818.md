@@ -31,6 +31,7 @@ line:
 - learned-structure
 - formal-apparatus
 works:
+- from-obstruction-to-reorganization
 - organizational-origins-of-misalignment
 bears_on:
 - QUESTION-515

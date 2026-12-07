@@ -57,6 +57,7 @@ line:
 - gamed-evaluators
 works:
 - governance-of-becoming
+- from-obstruction-to-reorganization
 - organizational-origins-of-misalignment
 grounds:
 - CASE-041

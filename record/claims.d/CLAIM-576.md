@@ -66,6 +66,7 @@ line:
 - realizability
 works:
 - cost-structure-of-possibility
+- from-obstruction-to-reorganization
 - organizational-origins-of-misalignment
 rests_on:
 - CLAIM-583

@@ -57,6 +57,7 @@ line:
 - distributed-agency
 - pragmatic-transport
 works:
+- from-obstruction-to-reorganization
 - organizational-origins-of-misalignment
 rests_on:
 - CLAIM-535

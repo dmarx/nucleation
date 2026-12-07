@@ -39,6 +39,7 @@ line:
 - formal-apparatus
 - distributed-agency
 works:
+- from-obstruction-to-reorganization
 - organizational-origins-of-misalignment
 grounds:
 - CASE-094

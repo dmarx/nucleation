@@ -121,6 +121,7 @@ works:
 - governance-of-possibility
 - political-economy-of-alignment
 - organizational-origins-of-misalignment
+- from-obstruction-to-reorganization
 ---
 
 <!-- inactive-ok-file: CLAIM-156 THEORY-050 THEORY-051 THEORY-052 — Proposed; open claims and readings cited as parallels or with their limits, nothing here rests on them -->

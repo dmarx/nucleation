@@ -28,6 +28,7 @@ date: '2026-11-21'
 line:
 - learned-structure
 works:
+- from-obstruction-to-reorganization
 - organizational-origins-of-misalignment
 bears_on:
 - QUESTION-363

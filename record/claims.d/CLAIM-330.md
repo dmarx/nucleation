@@ -40,6 +40,7 @@ date: '2026-10-16'
 line:
 - distributed-agency
 works:
+- from-obstruction-to-reorganization
 - organizational-origins-of-misalignment
 answers:
 - QUESTION-241

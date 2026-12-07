@@ -87,6 +87,7 @@ summary: >-
   wording is A's; adopting it is the owner's call.
 works:
 - luria-beyond-software
+- from-obstruction-to-reorganization
 - organizational-origins-of-misalignment
 ---
 <!-- inactive-ok-file: CLAIM-685 — filed from the exchange "Analyze technological civilization trap" (2026-11-13), Proposed -->

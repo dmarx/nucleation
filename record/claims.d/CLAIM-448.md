@@ -66,6 +66,7 @@ line:
 - distributed-agency
 works:
 - governance-of-becoming
+- from-obstruction-to-reorganization
 - organizational-origins-of-misalignment
 uses:
 - TERM-077

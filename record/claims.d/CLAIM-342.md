@@ -115,6 +115,7 @@ summary: >-
 works:
 - governance-of-possibility
 - governance-of-becoming
+- from-obstruction-to-reorganization
 - organizational-origins-of-misalignment
 ---
 <!-- inactive-ok-file: CASE-247 CLAIM-655 — Proposed; cited in the note of 2026-11-12 from the exchange of 2026-11-11 -->

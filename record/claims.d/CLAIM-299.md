@@ -86,6 +86,7 @@ works:
 - hyperarticles
 - conditions-of-correction
 - governance-of-becoming
+- from-obstruction-to-reorganization
 - organizational-origins-of-misalignment
 ---
 <!-- inactive-ok-file: ARG-028 — Proposed or Superseded; cited in the correction of 2026-11-07 -->

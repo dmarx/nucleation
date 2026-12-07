@@ -83,6 +83,7 @@ summary: >-
   assistant's (Claude, in this session); adopting it is the owner's call.
 works:
 - governance-of-possibility
+- from-obstruction-to-reorganization
 - organizational-origins-of-misalignment
 ---
 <!-- inactive-ok-file: THEORY-2137 THEORY-2141 — Proposed, Unfetched or new; filed in the readings of 2026-11-21 -->

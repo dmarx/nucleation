@@ -31,6 +31,7 @@ line:
 works:
 - governance-of-possibility
 - organization-of-will
+- from-obstruction-to-reorganization
 - organizational-origins-of-misalignment
 grounds:
 - THEORY-134

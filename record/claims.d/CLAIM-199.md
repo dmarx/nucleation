@@ -70,6 +70,7 @@ line:
 - formal-apparatus
 works:
 - governance-of-becoming
+- from-obstruction-to-reorganization
 - organizational-origins-of-misalignment
 grounds:
 - THEORY-1096

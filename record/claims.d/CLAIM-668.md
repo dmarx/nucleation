@@ -60,6 +60,7 @@ summary: >-
   call.
 works:
 - hyperarticles
+- from-obstruction-to-reorganization
 - organizational-origins-of-misalignment
 ---
 <!-- inactive-ok-file: TERM-119 ARG-097 THEORY-1732 — filed from the same exchange, Proposed -->

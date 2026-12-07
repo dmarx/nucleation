@@ -60,6 +60,7 @@ line:
 - formal-apparatus
 - distributed-agency
 works:
+- from-obstruction-to-reorganization
 - organizational-origins-of-misalignment
 bears_on:
 - QUESTION-204

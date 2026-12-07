@@ -58,6 +58,7 @@ line:
 - distributed-agency
 - readiness
 works:
+- from-obstruction-to-reorganization
 - organizational-origins-of-misalignment
 uses:
 - TERM-055

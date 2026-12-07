@@ -33,6 +33,7 @@ date: '2026-10-27'
 line:
 - record-as-apparatus
 works:
+- from-obstruction-to-reorganization
 - organizational-origins-of-misalignment
 grounds:
 - CASE-131

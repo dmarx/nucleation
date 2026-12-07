@@ -31,6 +31,7 @@ line:
 - records-of-inquiry
 - record-as-apparatus
 works:
+- from-obstruction-to-reorganization
 - organizational-origins-of-misalignment
 rests_on:
 - CLAIM-250

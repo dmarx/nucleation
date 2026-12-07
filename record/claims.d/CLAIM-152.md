@@ -73,6 +73,7 @@ line:
 works:
 - cost-structure-of-possibility
 - governance-of-becoming
+- from-obstruction-to-reorganization
 - organizational-origins-of-misalignment
 uses:
 - TERM-049

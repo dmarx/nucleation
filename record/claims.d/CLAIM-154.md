@@ -64,6 +64,7 @@ line:
 - distributed-agency
 - formal-apparatus
 works:
+- from-obstruction-to-reorganization
 - organizational-origins-of-misalignment
 complements:
 - CLAIM-164

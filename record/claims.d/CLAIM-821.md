@@ -26,6 +26,7 @@ line:
 - learning-and-inquiry
 - learned-structure
 works:
+- from-obstruction-to-reorganization
 - organizational-origins-of-misalignment
 rests_on:
 - CLAIM-402

@@ -122,6 +122,7 @@ summary: >-
 works:
 - governance-of-possibility
 - governance-of-becoming
+- from-obstruction-to-reorganization
 - organizational-origins-of-misalignment
 ---
 <!-- inactive-ok-file: NOTE-1901 — Skimmed; filed 2026-11-12 -->
