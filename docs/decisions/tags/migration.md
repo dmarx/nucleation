@@ -6,7 +6,7 @@
 
 **Migration** — what moves between this record and the Anthology of the SOTA, and why.
 
-0 of 191 decisions. Back to the [full index](../README.md).
+0 of 192 decisions. Back to the [full index](../README.md).
 
 | # | Title | Summary | Status |
 |---|---|---|---|

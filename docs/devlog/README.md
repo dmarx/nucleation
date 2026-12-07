@@ -6,6 +6,8 @@ Notes taken during the work, to revisit at the next retrospective (RETRO) - what
 
 ## Currently — [December 2026](2026-12.md)
 
+- [7 Dec 22:26 — A line wrap that breaks at a code's hyphen hides the code from every scan](2026-12.md#a-line-wrap-that-breaks-at-a-codes-hyphen-hides-the-code-from-every-scan)
+- [7 Dec 21:26 — A sweep that removes citations strands the directives that excused them](2026-12.md#a-sweep-that-removes-citations-strands-the-directives-that-excused-them)
 - [7 Dec 18:30 — Briefs as views: a wrong theory from a stale checkout, and a design the owner had to supply](2026-12.md#briefs-as-views-a-wrong-theory-from-a-stale-checkout-and-a-design-the-owner-had-to-supply)
 - [7 Dec 05:13 — Retiring is by status: removing a works value to hide an entry erased provenance](2026-12.md#retiring-is-by-status-removing-a-works-value-to-hide-an-entry-erased-provenance)
 - [7 Dec 03:26 — Provisional by default: gap fills held out, Proposed for everything, and a worker held back what the owner had already asked for](2026-12.md#provisional-by-default-gap-fills-held-out-proposed-for-everything-and-a-worker-held-back-what-the-owner-had-already-asked-for)
@@ -20,9 +22,9 @@ Notes taken during the work, to revisit at the next retrospective (RETRO) - what
 
 ## All books
 
-54 entries across 2 books, newest first.
+56 entries across 2 books, newest first.
 
 | Book | Entries | First | Last |
 |---|--:|---|---|
-| [2026-12](2026-12.md) | 11 | 2026-12-02 | 2026-12-07 |
+| [2026-12](2026-12.md) | 13 | 2026-12-02 | 2026-12-07 |
 | [2026-11](2026-11.md) | 43 | 2026-11-21 | 2026-11-30 |
