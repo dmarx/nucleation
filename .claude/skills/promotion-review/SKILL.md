@@ -3,7 +3,6 @@ name: promotion-review
 description: A review of the Proposed entries the record's manuscripts cite (claims, cases, terms, THEORYs, syntheses, distinctions, arguments), for promotion - an entry worked into a manuscript's argument is held unless the record says otherwise; it gathers the evidence by script, has each shard read by a worker, puts the promote and leave lists to the owner, and applies the ruling premises first. Use it when the owner asks for a promotion review, before manuscripts are linted, or when many cited entries are Proposed. ADR-187 holds the invariants.
 ---
 <!-- .claude/skills/promotion-review/SKILL.md -->
-<!-- inactive-ok-file: ADR-187 — Proposed; the decision this skill carries out, until the owner adopts it -->
 
 # Promotion review
 

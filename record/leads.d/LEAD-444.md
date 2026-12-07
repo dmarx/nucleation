@@ -30,7 +30,6 @@ summary: >-
   thresholds at gaps keep stable ones; and a held source for the
   Davis–Kahan-type step.
 ---
-<!-- inactive-ok-file: ADR-187 — Proposed; the promotion rule and the account this lead advances -->
 
 # LEAD-444: Compute the lazy-regime Gauss–Newton spectrum of wide ReLU networks on the sphere and test whether thresholds are stable only at gaps between harmonic blocks
 
