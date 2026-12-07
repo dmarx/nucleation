@@ -40,7 +40,7 @@ complements:
 - CLAIM-1275
 ---
 
-<!-- inactive-ok-file: ADR-tmpwc5v5 ARG-248 CLAIM-1230 CLAIM-1275 — Rejected, Proposed or otherwise not in force; the route this claim states the finding of, and the entries around it -->
+<!-- inactive-ok-file: ARG-248 CLAIM-1230 CLAIM-1275 — Rejected, Proposed or otherwise not in force; the route this claim states the finding of, and the entries around it -->
 
 # CLAIM-tmpd0wxl: Memetic nucleation needs no order among the properties of memetic success
 

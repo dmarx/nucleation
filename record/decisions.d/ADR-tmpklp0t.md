@@ -18,7 +18,7 @@ summary: >-
   political-economy-of-alignment around A55; making the new work part of
   it.
 ---
-<!-- inactive-ok-file: ADR-tmpq7oos ADR-tmpwc5v5 CLAIM-1252 CLAIM-1607 CLAIM-tmpo2hqh CLAIM-tmpxttfc CLAIM-tmp0awtw CLAIM-tmpwqcx4 CLAIM-tmp2ul15 CLAIM-tmpww4yk CLAIM-tmpkhxbu CLAIM-tmpku991 CLAIM-tmp028ap CLAIM-tmp8nck3 CLAIM-tmph55ee CLAIM-tmp15e1o — Proposed when this was filed; members of the work, cited whatever their standing, and the decisions it applies -->
+<!-- inactive-ok-file: ADR-tmpq7oos CLAIM-1252 CLAIM-1607 CLAIM-tmpo2hqh CLAIM-tmpxttfc CLAIM-tmp0awtw CLAIM-tmpwqcx4 CLAIM-tmp2ul15 CLAIM-tmpww4yk CLAIM-tmpkhxbu CLAIM-tmpku991 CLAIM-tmp028ap CLAIM-tmp8nck3 CLAIM-tmph55ee CLAIM-tmp15e1o — Proposed when this was filed; members of the work, cited whatever their standing, and the decisions it applies -->
 
 # ADR-tmpklp0t: A work for A55's six-part organization, Justice, Conferral, and the Developmental Organization of Alignment, is added beside political-economy-of-alignment and under organizational-origins-of-misalignment
 

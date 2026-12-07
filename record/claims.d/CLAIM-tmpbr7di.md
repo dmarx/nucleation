@@ -43,7 +43,7 @@ complements:
 - CLAIM-624
 ---
 
-<!-- inactive-ok-file: ADR-tmpwc5v5 ARG-071 CLAIM-624 — Rejected, Proposed or otherwise not in force; the route this claim states the finding of, and the entries around it -->
+<!-- inactive-ok-file: ARG-071 CLAIM-624 — Rejected, Proposed or otherwise not in force; the route this claim states the finding of, and the entries around it -->
 
 # CLAIM-tmpbr7di: Occlusion and blocked uptake can occur without a regime reproducing itself through its success
 

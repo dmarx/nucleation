@@ -1,7 +1,7 @@
 ---
-status: Proposed
+status: Active
 title: 'A citation is membership: an entry a manuscript cites is a member of its work unless reading shows the citation mispaired'
-version: 3
+version: 4
 history:
 - version: 2
   date: '2026-12-07'
@@ -25,6 +25,15 @@ history:
     `works`, and no rule here removes one; the views filter retired entries
     by status. The nine Superseded claims #999 took out of their works
     have them restored, and ARG-125 keeps its own.
+- version: 4
+  date: '2026-12-07'
+  note: >-
+    Adopted at the owner's word of 2026-12-07, "adopt ADR-tmpwc5v5", as it
+    stands at v3: a citation is membership unless reading shows it
+    mispaired; a Superseded citation passes to its successor, a Rejected
+    one cited for its finding to an acknowledging in-force holder, and
+    retiring never changes works. The stricter alternative it set out
+    (every citation counts, mispairings included) is not taken.
 tags:
 - record
 date: '2026-12-06'
