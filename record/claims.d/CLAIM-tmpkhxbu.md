@@ -27,6 +27,8 @@ line:
 - dependence-and-domination
 works:
 - rightful-power
+- developmental-organization-of-alignment
+- organizational-origins-of-misalignment
 rests_on:
 - CLAIM-673
 - CLAIM-727

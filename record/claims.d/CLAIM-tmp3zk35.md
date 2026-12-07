@@ -26,6 +26,7 @@ line:
 works:
 - political-economy-of-alignment
 - organizational-origins-of-misalignment
+- developmental-organization-of-alignment
 summary: >-
   The owner, U35 of the exchange "Contemporary Advertising Ecosystem"
   (ChatGPT, turns added 2026-12-07): "open source white hat community: -

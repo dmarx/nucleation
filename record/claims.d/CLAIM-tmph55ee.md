@@ -30,6 +30,9 @@ date: '2026-12-06'
 line:
 - organizational-affect
 - will-organization
+works:
+- developmental-organization-of-alignment
+- organizational-origins-of-misalignment
 rests_on:
 - CLAIM-1518
 - CLAIM-447

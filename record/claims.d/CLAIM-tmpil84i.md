@@ -28,6 +28,7 @@ line:
 works:
 - political-economy-of-alignment
 - organizational-origins-of-misalignment
+- developmental-organization-of-alignment
 complements:
 - CLAIM-tmp2ul15
 - CLAIM-1155
