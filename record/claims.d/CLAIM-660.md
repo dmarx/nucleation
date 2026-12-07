@@ -57,7 +57,6 @@ summary: >-
   owner's call.
 ---
 <!-- inactive-ok-file: ARG-094 THEORY-1717 — Proposed; filed from the same exchange -->
-<!-- inactive-ok-file: NOTE-1756 — Skimmed; the reading filed from the same exchange -->
 <!-- inactive-ok-file: CASE-244 — Proposed; filed from the same exchange -->
 <!-- inactive-ok-file: ARG-087 — filed from the same exchange, Proposed -->
 <!-- inactive-ok-file: THEORY-413 — Proposed; the four roles in units of selection, the beneficiary among them -->

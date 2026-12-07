@@ -41,7 +41,6 @@ summary: >-
   2026-12-02). The wording is the assistant's (Claude, in this session);
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: LIT-3594 — Deferred; the unread source of the expected account -->
 
 # THEORY-2522: A plug-in bandwidth that estimates the density's curvature with a pilot bandwidth of its own is a reliable data-based choice for kernel density estimation
 

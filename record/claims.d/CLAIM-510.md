@@ -37,7 +37,7 @@ summary: >-
   it to be possible, since the order asks for correspondences that are
   independently validated. No held case meets it yet.
 ---
-<!-- inactive-ok-file: CASE-387 NOTE-2371 THEORY-2281 — new; the case LEAD-164 filed and its reading -->
+<!-- inactive-ok-file: CASE-387 THEORY-2281 — new; the case LEAD-164 filed and its reading -->
 
 # CLAIM-510: Measurement can establish correspondence
 

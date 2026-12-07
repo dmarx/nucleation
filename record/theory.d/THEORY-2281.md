@@ -44,7 +44,7 @@ summary: >-
   did not produce.
 ---
 <!-- inactive-ok-file: CLAIM-510 — Proposed; the claim this account corroborates -->
-<!-- inactive-ok-file: NOTE-2371 CASE-387 — new; the reading and the case taken from it -->
+<!-- inactive-ok-file: CASE-387 — new; the reading and the case taken from it -->
 
 # THEORY-2281: Satellite clock comparisons agree with fibre
 

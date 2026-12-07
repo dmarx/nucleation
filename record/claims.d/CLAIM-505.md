@@ -41,7 +41,6 @@ summary: >-
   priorities among goals, satisficing across them, which the prevailing
   ordering may itself direct.
 ---
-<!-- inactive-ok-file: LIT-1445 — Unfetched, unread; Carver 2003, read through Fulford et al.'s restatement -->
 <!-- inactive-ok-file: CLAIM-468 CLAIM-440 — Proposed; the objection this answers and the account it bears on, cited as open -->
 <!-- ref::uses-file: TERM-076 — the "valence" and the "prevailing ordering" of "the system's own states by their bearing on its maintenance", whose hold the claim separates from one goal's priority, are TERM-076's goal-conduciveness valence and its potential -->
 

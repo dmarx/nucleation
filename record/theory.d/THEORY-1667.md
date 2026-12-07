@@ -34,7 +34,6 @@ summary: >-
   incompatibility (CI), in diplodiploid and haplodiploid hosts. It gives
   invasion criteria for single strains and for pairs of manipulators.
 ---
-<!-- inactive-ok-file: NOTE-1786 — Skimmed; the reading filed from the same exchange -->
 
 # THEORY-1667: Cytoplasmic incompatibility resists displacement
 

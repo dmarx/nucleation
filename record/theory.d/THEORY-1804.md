@@ -25,7 +25,6 @@ summary: >-
   The central account of [LIT-2324](../literature.d/LIT-2324.md), skimmed in [NOTE-1864](../notes.d/NOTE-1864.md). Proposed until
   its promote_when is met.
 ---
-<!-- inactive-ok-file: NOTE-1864 — filed from the exchange "luria experiment design", Proposed or Deferred; cited as filed alongside this entry -->
 
 # THEORY-1804: LLMs find inspirations, rank by position bias
 

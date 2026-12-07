@@ -42,7 +42,6 @@ summary: >-
 corroborates:
 - CLAIM-564
 ---
-<!-- inactive-ok-file: LIT-344 — Skimmed and new, Unavailable, or Proposed; cited from the reading of Ignatov (2015) as open -->
 
 # THEORY-1379: Concept lattices come from Galois connections
 

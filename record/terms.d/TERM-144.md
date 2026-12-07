@@ -33,7 +33,6 @@ summary: >-
 ---
 <!-- inactive-ok-file: TERM-145 — Proposed; the term filed with the reading of Merton -->
 <!-- inactive-ok-file: CLAIM-824 CLAIM-830 THEORY-2150 — Proposed; the claims that use the name and the readings its senses come from -->
-<!-- inactive-ok-file: LIT-3033 — Deferred; Simon (1955), registered and unread -->
 
 # TERM-144: Gibrat's law
 

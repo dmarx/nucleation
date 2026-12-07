@@ -37,9 +37,8 @@ summary: >-
   hazard rates, read through Fedus and colleagues because Sozou could not
   be fetched. Proposed until Sozou is read.
 ---
-<!-- inactive-ok-file: NOTE-2221 NOTE-2234 — Skimmed; cited in the readings of 2026-11-21 -->
 <!-- inactive-ok-file: THEORY-2150 — Proposed; the reading of Mitzenmacher, 2026-11-21 -->
-<!-- inactive-ok-file: LIT-2949 THEORY-067 CLAIM-198 — Proposed, Deferred, Unfetched or new; filed in this contribution of 2026-11-21 or the ones it builds on -->
+<!-- inactive-ok-file: THEORY-067 CLAIM-198 — Proposed, Deferred, Unfetched or new; filed in this contribution of 2026-11-21 or the ones it builds on -->
 <!-- inactive-ok-file: THEORY-2176 CLAIM-857 — Proposed; the reading of Beck and Cohen and the assistant's condition on the spread, 2026-11-22 -->
 
 # THEORY-2131: Hazard uncertainty yields hyperbolic discounting

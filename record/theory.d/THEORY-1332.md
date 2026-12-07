@@ -40,7 +40,6 @@ summary: >-
 corroborates:
 - CLAIM-533
 ---
-<!-- inactive-ok-file: NOTE-1535 — Proposed, Open, Deferred, Unfetched, Unavailable or new; cited as open -->
 
 # THEORY-1332: Chaos gives neither indeterminism nor freedom
 

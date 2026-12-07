@@ -48,7 +48,7 @@ summary: >-
   The wording is A's (the other assistant in the exchange "Rich Get Richer
   Power Laws", A29 and A30); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: THEORY-2194 NOTE-2290 LIT-3051 LIT-3061 LIT-2985 — new, Skimmed, Deferred or Unavailable; the Mermin–Wagner neighbours and the works registered from them, 2026-11-22 -->
+<!-- inactive-ok-file: THEORY-2194 — new, Skimmed, Deferred or Unavailable; the Mermin–Wagner neighbours and the works registered from them, 2026-11-22 -->
 <!-- inactive-ok-file: THEORY-2174 — Proposed, Deferred or new; the readings of 2026-11-22 and the entries they bear on -->
 <!-- inactive-ok-file: CLAIM-847 CLAIM-848 CLAIM-842 THEORY-1272 — new and Proposed, filed from the exchange "Rich Get Richer Power Laws" on 2026-11-21; Deferred works registered from that exchange and not read; Proposed entries the record already held, cited for context -->
 <!-- inactive-ok-file: THEORY-2189 — Proposed, Deferred or new; the readings of 2026-11-22 (Wang, Wu and Fan; Yang, Steinhardt and Hu; Ansuini and colleagues; Cai and colleagues; Martínez-Sánchez and colleagues), their arguments, and the entries they bear on -->

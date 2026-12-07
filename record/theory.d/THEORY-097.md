@@ -48,8 +48,6 @@ bears_on:
 ---
 <!-- inactive-ok-file: THEORY-088 — Proposed; filed in the same batch, named for contrast, nothing here rests on it -->
 <!-- inactive-ok-file: THEORY-063 — Proposed; named in Connections as an account of integration this one does not test, no relation claimed -->
-<!-- inactive-ok-file: LIT-385 — Unavailable, unread; Damasio's convergence-zone proposal, named as the older idea the reinstatement result resembles, no relation claimed -->
-<!-- inactive-ok-file: LIT-647 — Unavailable, unread; the traveling-wave review, named for contrast, nothing here rests on it -->
 
 # THEORY-097: Distant co-ripples carry forebrain coordination
 

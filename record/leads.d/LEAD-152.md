@@ -35,8 +35,7 @@ advances:
 summary: >-
   Named in [NOTE-2033](../notes.d/NOTE-2033.md). Filed by the backlog audit of 2026-11-19.
 ---
-<!-- inactive-ok-file: NOTE-1382 — Skimmed; the reading of LIT-1609 so far -->
-<!-- inactive-ok-file: CLAIM-710 LIT-1609 LIT-2660 LIT-2676 LIT-2685 — Deferred, Proposed, Unfetched; cited in the backlog audit of 2026-11-19 -->
+<!-- inactive-ok-file: CLAIM-710 — Deferred, Proposed, Unfetched; cited in the backlog audit of 2026-11-19 -->
 
 # LEAD-152: Read the works on procedural friction
 

@@ -46,7 +46,6 @@ summary: >-
 bears_on:
 - QUESTION-047
 ---
-<!-- inactive-ok-file: LIT-070 — Unavailable; a continuous-opinion model named for contrast -->
 
 # THEORY-649: Peer averaging often leaves someone inconsistent
 

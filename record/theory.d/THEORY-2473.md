@@ -42,7 +42,6 @@ summary: >-
   2026-12-05. The wording is the assistant's (Claude, in this session);
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: LIT-3535 — Deferred, Proposed or new; entries this filing cites as open -->
 
 # THEORY-2473: Organisms integrate their mechanisms through an organized control architecture
 

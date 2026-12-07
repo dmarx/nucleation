@@ -92,7 +92,7 @@ bears_on:
 - QUESTION-265
 - QUESTION-460
 ---
-<!-- inactive-ok-file: ADR-151 CASE-014 CASE-436 CLAIM-431 CLAIM-432 CLAIM-1547 CLAIM-1551 DISTINCTION-010 QUESTION-015 QUESTION-019 SYNTHESIS-021 SYNTHESIS-092 SYNTHESIS-130 SYNTHESIS-131 TERM-203 TERM-204 TERM-205 THEORY-055 THEORY-057 THEORY-101 THEORY-126 — not in force (Proposed, Open, Deferred, Rejected or Superseded); components and the entries the argument cites -->
+<!-- inactive-ok-file: ADR-151 CASE-014 CASE-436 CLAIM-431 CLAIM-432 CLAIM-1547 CLAIM-1551 DISTINCTION-010 QUESTION-019 SYNTHESIS-021 SYNTHESIS-092 SYNTHESIS-130 SYNTHESIS-131 TERM-203 TERM-204 TERM-205 THEORY-055 THEORY-057 THEORY-101 THEORY-126 — not in force (Proposed, Open, Deferred, Rejected or Superseded); components and the entries the argument cites -->
 
 # SYNTHESIS-018: Corporations can bear affect without experience
 

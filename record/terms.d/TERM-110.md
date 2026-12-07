@@ -50,7 +50,6 @@ summary: >-
 draws_on:
 - THEORY-1378
 ---
-<!-- inactive-ok-file: LIT-2062 LIT-1573 — Unfetched; works cited for their published abstract or as the source of a sense, nothing here rests on them -->
 <!-- inactive-ok-file: THEORY-1371 CASE-173 — Proposed; an account and a case cited as filed, nothing here rests on their being settled -->
 
 # TERM-110: ratchet effect

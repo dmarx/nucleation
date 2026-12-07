@@ -36,7 +36,6 @@ summary: >-
   The primer states the view and gives none of the book's arguments, so
   the account is held only as stated.
 ---
-<!-- inactive-ok-file: LIT-1228 — Unfetched; the book the primer summarizes -->
 
 # THEORY-2274: Situated knowledge can still be realist
 

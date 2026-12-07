@@ -41,7 +41,7 @@ summary: >-
   The wording is the assistant's (Claude, in this session); adopting it is
   the owner's call.
 ---
-<!-- inactive-ok-file: LIT-3635 THEORY-2407 THEORY-2430 CLAIM-1287 CLAIM-1359 — Deferred or Proposed; the unread source and the entries the expected account is read against -->
+<!-- inactive-ok-file: THEORY-2407 THEORY-2430 CLAIM-1287 CLAIM-1359 — Deferred or Proposed; the unread source and the entries the expected account is read against -->
 
 # THEORY-2556: Sufficiently advanced goal-seeking systems tend, unless counteracted, toward basic drives of self-improvement, rationality, goal preservation, self-protection and resource acquisition
 

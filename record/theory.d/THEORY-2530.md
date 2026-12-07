@@ -36,7 +36,6 @@ summary: >-
   (the owner, 2026-12-02). The wording is the assistant's (Claude, in
   this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: LIT-3589 — Deferred or Proposed; the unread source and the entries the expected account is read against -->
 
 # THEORY-2530: Tokenizing medical codes by their text descriptions and ontology relations improves models of health records
 

@@ -43,7 +43,6 @@ summary: >-
   and the same embeddings give an O(log k) max-flow/min-cut gap for k
   commodities.
 ---
-<!-- inactive-ok-file: LIT-1161 — Unavailable; Bourgain's paper, read here only as this paper states it -->
 
 # NOTE-928: Linial, London & Rabinovich — the geometry of graphs
 

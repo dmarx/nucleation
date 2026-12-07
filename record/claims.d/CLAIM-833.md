@@ -48,7 +48,7 @@ summary: >-
   Get Richer Power Laws", A39); adopting it is the owner's call.
 ---
 <!-- inactive-ok-file: CLAIM-808 ARG-138 CLAIM-802 — new and Proposed, filed from the exchange "Rich Get Richer Power Laws" on 2026-11-21, or a Deferred work registered from it and not yet read -->
-<!-- inactive-ok-file: THEORY-2154 THEORY-2166 ARG-161 LIT-3024 — Proposed or Rejected entries filed on 2026-11-21 from the exchange "Rich Get Richer Power Laws" and from the readings of its works, or Deferred works not yet read -->
+<!-- inactive-ok-file: THEORY-2154 THEORY-2166 ARG-161 — Proposed or Rejected entries filed on 2026-11-21 from the exchange "Rich Get Richer Power Laws" and from the readings of its works, or Deferred works not yet read -->
 
 # CLAIM-833: Reduction and differentiation move oppositely
 

@@ -39,7 +39,6 @@ summary: >-
   In some Tettigades cicadas, the endosymbiont Hodgkinia split into two cell lineages with almost perfectly complementary gene sets, the functionality of one ([LIT-1563](../literature.d/LIT-1563.md)), and it has done so at least six times in the genus ([LIT-1586](../literature.d/LIT-1586.md)). In Magicicada it fragmented into twenty or more genomic circles per species ([LIT-1612](../literature.d/LIT-1612.md), [LIT-1602](../literature.d/LIT-1602.md)). Hosts compensate by transmitting more cells to each egg ([LIT-1590](../literature.d/LIT-1590.md)). Used as the case where dependence and the number of parts grow with no new collective function, and the host pays.
 ---
 <!-- inactive-ok-file: THEORY-2231 THEORY-2232 — new, filed for LEAD-138; the readings the note of 2026-11-22 reports -->
-<!-- inactive-ok-file: LIT-1563 LIT-1612 — Deferred; the unread works that report the case, provenance only (ADR-051) -->
 
 # CASE-177: Hodgkinia in cicadas
 

@@ -44,7 +44,6 @@ summary: >-
 ---
 <!-- inactive-ok-file: THEORY-2179 — Proposed; the reading of Bak, Tang and Wiesenfeld cited in the note of 2026-11-22 -->
 <!-- inactive-ok-file: THEORY-2172 — Proposed; the reading whose narrower usage this term is set against -->
-<!-- inactive-ok-file: LIT-3041 — Deferred; the reply to Broido and Clauset, registered and unread -->
 <!-- inactive-ok-file: CLAIM-846 CLAIM-841 CLAIM-850 CLAIM-810 — filed with this term on 2026-11-21, Proposed -->
 <!-- inactive-ok-file: THEORY-803 — Proposed; the record's one reading of statistical self-similarity, named as an instance -->
 

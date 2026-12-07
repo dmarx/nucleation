@@ -36,7 +36,6 @@ summary: >-
   disagree for several matrix types, so "departs from the null" and
   "carries information" are not shown to coincide in general.
 ---
-<!-- inactive-ok-file: NOTE-2245 NOTE-2246 — Skimmed; readings of 2026-11-21 cited in the dated note -->
 <!-- inactive-ok-file: LIT-369 — Proposed; named as a neighbour in the random-matrix reading of trained weights, not leaned on -->
 <!-- inactive-ok-file: THEORY-078 — Proposed; named for the bulk-edge convention this reading qualifies, not as settled -->
 

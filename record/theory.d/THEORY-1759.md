@@ -28,7 +28,6 @@ summary: >-
   The central account of [LIT-2321](../literature.d/LIT-2321.md), skimmed in [NOTE-1876](../notes.d/NOTE-1876.md). Proposed until
   its promote_when is met.
 ---
-<!-- inactive-ok-file: NOTE-1876 — filed from the exchange "luria experiment design", Proposed or Deferred; cited as filed alongside this entry -->
 
 # THEORY-1759: LLM hypotheses predict but miss true rules
 

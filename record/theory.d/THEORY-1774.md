@@ -32,7 +32,6 @@ summary: >-
   The central account of [LIT-2499](../literature.d/LIT-2499.md), skimmed in [NOTE-1854](../notes.d/NOTE-1854.md). Proposed
   until its promote_when is met.
 ---
-<!-- inactive-ok-file: NOTE-1854 — filed from the exchange "luria experiment design", Proposed or Deferred; cited as filed alongside this entry -->
 
 # THEORY-1774: Semantics of change is ontology evolution's crux
 

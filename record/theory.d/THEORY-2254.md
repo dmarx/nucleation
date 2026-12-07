@@ -29,7 +29,6 @@ summary: >-
   generating dynamics is left open by the authors. Proposed until its
   promote_when is met.
 ---
-<!-- inactive-ok-file: NOTE-2345 — Skimmed; the reading this account comes from -->
 
 # THEORY-2254: Snapshots don't determine a temporal narrative
 

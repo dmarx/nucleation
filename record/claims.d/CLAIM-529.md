@@ -101,7 +101,6 @@ summary: >-
 ---
 <!-- inactive-ok-file: THEORY-2270 THEORY-2269 — Proposed; LEAD-176's readings of 2026-11-22, cited in its dated note -->
 <!-- inactive-ok-file: LIT-188 — Proposed: read in full; the sketch whose parts this claim sorts -->
-<!-- inactive-ok-file: LIT-1932 LIT-1937 — Unavailable since 2026-11-22, unread; named for what the reading of LIT-188 reports of them -->
 
 # CLAIM-529: Individuation without a declared candidate
 

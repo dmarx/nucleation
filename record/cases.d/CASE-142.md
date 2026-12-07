@@ -38,7 +38,6 @@ summary: >-
   judgement without the answer being read as evidence for it.
 ---
 <!-- inactive-ok-file: CASE-222 — filed from the same exchange, Proposed -->
-<!-- inactive-ok-file: LIT-1394 — Proposed, Deferred or Unavailable; claims, terms and works cited as open or unread, nothing here rests on their being settled -->
 <!-- inactive-ok-file: CLAIM-415 CLAIM-425 — Proposed; claims, cases and terms cited as open, nothing here rests on their being settled -->
 
 # CASE-142: The label confirmed by resistance

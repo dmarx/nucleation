@@ -90,7 +90,7 @@ party is found and the system goes unrepaired; [CASE-151](CASE-151.md) (Wells Fa
 the record's documented instance of that.
 
 ## Note of 2026-11-17: Miller's capacity ground, read through a neighbour
-<!-- inactive-ok-file: NOTE-2064 THEORY-1958 LIT-2755 — Skimmed, new or Unavailable; the reading filed on 2026-11-18 and the unread article -->
+<!-- inactive-ok-file: THEORY-1958 — Skimmed, new or Unavailable; the reading filed on 2026-11-18 and the unread article -->
 
 Shaw-Young 2008, read in part ([NOTE-2064](../notes.d/NOTE-2064.md), [THEORY-1958](../theory.d/THEORY-1958.md)), standing in weakly for Miller 2001 ([LIT-2755](../literature.d/LIT-2755.md)).
 

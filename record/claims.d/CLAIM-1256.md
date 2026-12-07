@@ -60,7 +60,7 @@ rests_on:
 - CLAIM-1216
 ---
 
-<!-- inactive-ok-file: CLAIM-603 LIT-3234 — Proposed, Deferred or new; filed or registered with the exchange 'Memes, Contracts, and Systemic Normativity', cited whatever their standing -->
+<!-- inactive-ok-file: CLAIM-603 — Proposed, Deferred or new; filed or registered with the exchange 'Memes, Contracts, and Systemic Normativity', cited whatever their standing -->
 
 # CLAIM-1256: Over-reliable providers lower resilience
 

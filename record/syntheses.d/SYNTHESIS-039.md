@@ -83,7 +83,6 @@ summary: >-
   its standing is its components'.
 ---
 <!-- inactive-ok-file: CLAIM-465 SYNTHESIS-020 — Proposed; components and citations, with their standing -->
-<!-- inactive-ok-file: QUESTION-292 — Answered; components and citations, with their standing -->
 
 # SYNTHESIS-039: Stability of a regime does not entail viability
 

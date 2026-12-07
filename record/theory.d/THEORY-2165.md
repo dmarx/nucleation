@@ -38,7 +38,6 @@ summary: >-
   eigenvalues per decade grows with the number of parameters (the
   reader's computation from Dataset S1, recomputed by the filer).
 ---
-<!-- inactive-ok-file: LIT-3021 — Deferred, registered 2026-11-21 from this reading, unread -->
 
 # THEORY-2165: Sloppy spectra span decades in 17 bio models
 

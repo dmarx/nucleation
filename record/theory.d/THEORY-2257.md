@@ -26,7 +26,6 @@ summary: >-
   review's account of where higher-order interactions come from; it reports
   others' derivations. Proposed until its promote_when is met.
 ---
-<!-- inactive-ok-file: NOTE-2348 — Skimmed; the reading this account comes from -->
 
 # THEORY-2257: Pairwise coupling yields higher-order phases
 

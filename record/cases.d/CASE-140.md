@@ -37,7 +37,7 @@ summary: >-
 bears_on:
 - QUESTION-119
 ---
-<!-- inactive-ok-file: CLAIM-415 LIT-1370 — Proposed or Unavailable; claims, questions, terms and readings cited as open, nothing here rests on their being settled -->
+<!-- inactive-ok-file: CLAIM-415 — Proposed or Unavailable; claims, questions, terms and readings cited as open, nothing here rests on their being settled -->
 
 # CASE-140: The attributed self
 

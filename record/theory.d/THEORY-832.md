@@ -51,7 +51,6 @@ summary: >-
   exactly when every grade is 1. Not read in the original; not
   re-derived.
 ---
-<!-- inactive-ok-file: LIT-1108 — Unavailable; the source of the bound, cited as reported by LIT-1115 -->
 
 # THEORY-832: Fagin's Algorithm is optimal for independent lists
 

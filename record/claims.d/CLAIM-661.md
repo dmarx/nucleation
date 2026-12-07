@@ -62,15 +62,9 @@ summary: >-
   boundary of the individual" and "the boundary of its governance" need
   not coincide. The wording is A's; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: NOTE-1756 — Skimmed; the reading filed from the same exchange -->
-<!-- inactive-ok-file: LIT-2439 — Unfetched; filed from the same exchange -->
-<!-- inactive-ok-file: NOTE-1758 — Skimmed; the reading filed from the same exchange -->
-<!-- inactive-ok-file: NOTE-1786 NOTE-1790 — Skimmed; the reading filed from the same exchange -->
-<!-- inactive-ok-file: NOTE-1755 — Skimmed; the reading filed from the same exchange -->
 <!-- inactive-ok-file: CLAIM-660 — Proposed; filed from the same exchange -->
 <!-- inactive-ok-file: CASE-244 THEORY-1658 — filed from the same exchange, Proposed -->
-<!-- inactive-ok-file: NOTE-2323 THEORY-2233 — new, filed for LEAD-138; the reading the note of 2026-11-22 reports -->
-<!-- inactive-ok-file: LIT-2364 until 2027-02-12 — Unavailable; a premise this entry depends on (`grounds`): no lawful copy was found when it was read on 2026-11-12; ask again whether a copy has appeared -->
+<!-- inactive-ok-file: THEORY-2233 — new, filed for LEAD-138; the reading the note of 2026-11-22 reports -->
 
 # CLAIM-661: Origin does not settle self-governance
 

@@ -40,7 +40,7 @@ summary: >-
   argument. It does not say that an unconditional gift exists, that
   reciprocity needs lost capability, or anything about aid.
 ---
-<!-- inactive-ok-file: NOTE-1658 CLAIM-603 — Proposed or new; cited from the reading of Mauss (1925) as open -->
+<!-- inactive-ok-file: CLAIM-603 — Proposed or new; cited from the reading of Mauss (1925) as open -->
 
 # THEORY-1475: Gifts oblige giving, receiving and returning
 

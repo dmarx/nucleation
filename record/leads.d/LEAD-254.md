@@ -308,7 +308,6 @@ The lead is unchanged in scope and stage.
 
 ## Note of 2026-11-26: the exchange "Alignment consequences brainstorm" (ChatGPT, U11–A19)
 
-<!-- inactive-ok-file: LIT-3288 LIT-3282 LIT-3303 LIT-3274 — Deferred or Proposed; registered and filed from the exchange of 2026-11-26, and a held claim -->
 
 Answering the owner's U11 ([QUESTION-546](../questions.d/QUESTION-546.md)), A19 §7 points this lead at a formal language: alternating-time temporal logic and coalition logic, whose ⟨⟨C⟩⟩Fφ "means that coalition C has a strategy ensuring that φ eventually holds, regardless of the modeled choices of other agents", with resource-bounded variants: Alechina, Logan, Nguyen and Rakib's coalition logic with bounded resources ([LIT-3288](../literature.d/LIT-3288.md)) and resource-bounded ATL ([LIT-3282](../literature.d/LIT-3282.md)), and the journal ATL with resource bounds ([LIT-3303](../literature.d/LIT-3303.md)). All registered, unread. "This is remarkably close to what we have been describing as actor-indexed reorganization readiness."
 

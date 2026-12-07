@@ -71,7 +71,7 @@ summary: >-
   that the exclusion is knowingly maintained. Filed in the owner's voice.
 ---
 
-<!-- inactive-ok-file: CLAIM-624 CLAIM-1322 LIT-1430 — Proposed or Unavailable; the held neighbours and the claims A48's reply was filed in -->
+<!-- inactive-ok-file: CLAIM-624 CLAIM-1322 — Proposed or Unavailable; the held neighbours and the claims A48's reply was filed in -->
 
 # CLAIM-1257: Shareholder value as willful ignorance
 
@@ -123,7 +123,7 @@ criterion of corporate purpose and practical authority."
 
 ## Note of 2026-11-26: the exchange "Alignment consequences brainstorm" (ChatGPT, U4–A6)
 
-<!-- inactive-ok-file: CLAIM-1398 LIT-3277 — filed from the exchange of 2026-11-26, Proposed or Deferred -->
+<!-- inactive-ok-file: CLAIM-1398 — filed from the exchange of 2026-11-26, Proposed or Deferred -->
 
 The owner's U4 ([CLAIM-1398](CLAIM-1398.md)) joins this claim from another side:
 shareholder value is a case of letting a narrow objective steer

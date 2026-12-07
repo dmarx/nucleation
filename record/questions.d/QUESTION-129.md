@@ -42,7 +42,6 @@ summary: >-
   authority that does not presuppose a normative standard.
 ---
 <!-- inactive-ok-file: THEORY-2268 THEORY-2274 THEORY-2272 CLAIM-987 — Proposed; the readings and the objection filed for LEAD-158 -->
-<!-- inactive-ok-file: LIT-1228 — Unfetched; Massimi's book, read through its author's primer -->
 <!-- inactive-ok-file: CLAIM-624 — filed from the same exchange, Proposed -->
 
 <!-- inactive-ok-file: QUESTION-007 CLAIM-104 CLAIM-096 — Deferred; set aside with the authenticity line, cited to say what this question meets there -->

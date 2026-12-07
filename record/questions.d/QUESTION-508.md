@@ -55,8 +55,7 @@ summary: >-
   Laws", A6, A8, A23); adopting it is the owner's call.
 ---
 <!-- inactive-ok-file: CLAIM-841 — filed with this question on 2026-11-21 -->
-<!-- inactive-ok-file: LIT-2969 LIT-3060 — Unfetched or Deferred; Kosterlitz and Thouless, read through neighbours, and the directed-percolation letter registered from Takeuchi and Sano -->
-<!-- inactive-ok-file: THEORY-2202 THEORY-2198 THEORY-2201 THEORY-2199 THEORY-2206 THEORY-2197 NOTE-2285 CLAIM-862 — Proposed, Skimmed or new; the readings of 2026-11-22 and the assistant's claim filed from them -->
+<!-- inactive-ok-file: THEORY-2202 THEORY-2198 THEORY-2201 THEORY-2199 THEORY-2206 THEORY-2197 CLAIM-862 — Proposed, Skimmed or new; the readings of 2026-11-22 and the assistant's claim filed from them -->
 <!-- inactive-ok-file: THEORY-2179 CLAIM-858 — Proposed or new; the reading of Bak, Tang and Wiesenfeld and the record's reproduction of the sandpile -->
 <!-- inactive-ok-file: THEORY-1095 — Proposed; Toner–Tu long-range order in two dimensions -->
 

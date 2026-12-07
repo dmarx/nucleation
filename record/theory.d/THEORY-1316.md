@@ -30,7 +30,7 @@ summary: >-
   hold that this cannot be settled with existing data, and the inference
   is [THEORY-1311](THEORY-1311.md)'s.
 ---
-<!-- inactive-ok-file: THEORY-1311 LIT-1954 — Proposed, Open or Unfetched; neighbours cited as open -->
+<!-- inactive-ok-file: THEORY-1311 — Proposed, Open or Unfetched; neighbours cited as open -->
 
 # THEORY-1316: BPNSFS items group by keying, not need
 

@@ -44,7 +44,7 @@ summary: >-
   session); adopting either is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-1262 CLAIM-1328 LIT-3202 LIT-3204 — Proposed, Deferred or new; filed or registered with the exchange 'Memes, Contracts, and Systemic Normativity', cited whatever their standing -->
+<!-- inactive-ok-file: CLAIM-1262 CLAIM-1328 — Proposed, Deferred or new; filed or registered with the exchange 'Memes, Contracts, and Systemic Normativity', cited whatever their standing -->
 
 # LEAD-265: Use simulated service ecologies as a testbed for the SRE readings: over-reliable providers and fallback erosion, retry amplification, operational overload under a protected allocation, error-budget precedence against fixed priorities, and utilization-funded recovery capabilities, each against a queueing or control baseline
 

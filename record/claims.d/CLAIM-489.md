@@ -44,7 +44,6 @@ summary: >-
   does not: that significance in use is fixed this way, and that contrast
   works instead of reference rather than alongside it.
 ---
-<!-- inactive-ok-file: LIT-775 until 2027-01-28 — Unavailable; Lévi-Strauss, unread here, the attribution the manuscript gives -->
 <!-- inactive-ok-file: CLAIM-082 CLAIM-242 — Proposed; the narrowed claim and the use-level reply, cited as open -->
 
 # CLAIM-489: Significance from contrast, not reference

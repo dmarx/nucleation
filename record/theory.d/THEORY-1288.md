@@ -36,7 +36,7 @@ summary: >-
   simultaneous whole–part dependence, not about a diachronic cause inside
   a system, which can be intervened on surgically.
 ---
-<!-- inactive-ok-file: LIT-1933 LIT-1925 THEORY-1294 — Open, Proposed or Unfetched; cited as open -->
+<!-- inactive-ok-file: THEORY-1294 — Open, Proposed or Unfetched; cited as open -->
 
 # THEORY-1288: Mutual manipulability is unsatisfiable
 

@@ -37,7 +37,7 @@ summary: >-
   2026-12-02). The wording is the assistant's (Claude, in this session);
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: LIT-3601 CLAIM-1721 — Deferred or Proposed; the unread source and the entries the expected account is read against -->
+<!-- inactive-ok-file: CLAIM-1721 — Deferred or Proposed; the unread source and the entries the expected account is read against -->
 
 # THEORY-2538: Adapting the geometry of gradient steps to the gradients seen so far achieves regret comparable to the best fixed geometry chosen in hindsight
 

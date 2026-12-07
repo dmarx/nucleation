@@ -22,8 +22,6 @@ advances:
 summary: >-
   Named in [CLAIM-082](../claims.d/CLAIM-082.md). Filed by the backlog audit of 2026-11-19.
 ---
-<!-- inactive-ok-file: LIT-3106 — Unfetched; the Nafaanra paper, not reached -->
-<!-- inactive-ok-file: LIT-3109, LIT-3110, LIT-3112, LIT-3111 — Deferred; registered by this lead, unread -->
 <!-- inactive-ok-file: THEORY-2240, THEORY-2239, THEORY-2238 — Proposed; readings filed by this lead -->
 <!-- inactive-ok-file: ARG-205 — Proposed; the support judgement filed by this lead -->
 <!-- inactive-ok-file: THEORY-159 — Proposed; the account whose promote_when this lead serves -->

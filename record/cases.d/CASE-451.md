@@ -42,7 +42,6 @@ summary: >-
   assistant's (Claude, in this session), from its prior knowledge of Torn
   Apart; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: LIT-3412 — Deferred or Proposed; the unread work the case is known from and the held claim it illustrates -->
 
 # CASE-451: Family policing under a protective mandate
 

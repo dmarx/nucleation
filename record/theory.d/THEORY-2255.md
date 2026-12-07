@@ -33,7 +33,6 @@ summary: >-
   Extends Hansen and Ghrist's account ([THEORY-1088](THEORY-1088.md)) with selective rigidity
   and rate bounds. Proposed until its promote_when is met.
 ---
-<!-- inactive-ok-file: NOTE-2346 — Skimmed; the reading this account comes from -->
 
 # THEORY-2255: Discourse sheaves settle by a Poisson equation
 

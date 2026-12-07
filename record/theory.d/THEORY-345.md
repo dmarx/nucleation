@@ -37,7 +37,6 @@ summary: >-
 bears_on:
 - QUESTION-114
 ---
-<!-- inactive-ok-file: LIT-1086 — Unavailable; named only to say what is not cited for the hardness -->
 
 # THEORY-345: Index selection is NP-hard; tools are heuristic
 

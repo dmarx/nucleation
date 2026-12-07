@@ -46,7 +46,6 @@ summary: >-
 corroborates:
 - CLAIM-060
 ---
-<!-- inactive-ok-file: LIT-753 — Unavailable; cited for context or as the source of this reading, nothing here rests on its being settled -->
 
 # THEORY-150: Platforms decay in three stages
 

@@ -43,7 +43,7 @@ summary: >-
   Systemic Normativity"); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: ARG-258 CLAIM-1274 CLAIM-1301 LIT-3201 LIT-3249 — Proposed, Deferred or Rejected; filed or cited in the filing of the exchange 'Memes, Contracts, and Systemic Normativity', whatever their standing -->
+<!-- inactive-ok-file: ARG-258 CLAIM-1274 CLAIM-1301 — Proposed, Deferred or Rejected; filed or cited in the filing of the exchange 'Memes, Contracts, and Systemic Normativity', whatever their standing -->
 
 # CLAIM-1315: Originalism errs in assuming exhaustiveness
 

@@ -46,7 +46,6 @@ summary: >-
   medical and dental 0.12. The laboratory–real-world gap holds at every
   cap; every slope shrinks as longer intervals are admitted.
 ---
-<!-- inactive-ok-file: LIT-2088 — Unfetched or new; the unread article and its OSF project, filed on 2026-11-22 -->
 
 # CASE-314: Refitting Tatel and Ackerman's data by task
 

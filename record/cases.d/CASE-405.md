@@ -210,7 +210,7 @@ whether the affect is functional, only on which affect.
 
 ## Note of 2026-11-26: the exchange "Alignment consequences brainstorm" (ChatGPT, U5–A8)
 
-<!-- inactive-ok-file: TERM-181 LIT-3266 — new or Proposed; the entries A8's reading of Purdue applies, and the registered release -->
+<!-- inactive-ok-file: TERM-181 — new or Proposed; the entries A8's reading of Purdue applies, and the registered release -->
 
 A parallel use of this study's Purdue sub-case, with no edge. A8 §4 reads
 Purdue not for reversion after a sanction, this study's question, but for

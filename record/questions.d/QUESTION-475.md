@@ -40,7 +40,6 @@ summary: >-
   is registered and Unfetched, and should be read before anything is filed
   as an answer. The wording is A's; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: LIT-1592 — Unfetched; the work on remedial equilibration, registered and not read -->
 <!-- inactive-ok-file: THEORY-1824 — Proposed; the reading of Ahmed A68 pairs with Fiss -->
 
 # QUESTION-475: Can a party's capacity to make remedies costly or unavailable change, over time, the standard those remedies are measured against, so that what correction is understood to require bends toward what correction can achieve?

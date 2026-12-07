@@ -45,7 +45,6 @@ summary: >-
   this session); adopting it is the owner's call.
 ---
 <!-- inactive-ok-file: THEORY-2277 THEORY-2284 — new; the readings it rests on -->
-<!-- inactive-ok-file: LIT-3149 LIT-3178 LIT-3171 LIT-3168 — Deferred; studies registered for the same lead, cited unread -->
 
 # CLAIM-1069: PTSD sampling account gets no support
 

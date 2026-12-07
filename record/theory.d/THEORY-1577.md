@@ -39,7 +39,6 @@ bears_on:
 - QUESTION-301
 - QUESTION-299
 ---
-<!-- inactive-ok-file: LIT-1754 — Unavailable; the works, notes, questions and claims the reading cites, cited with their standing -->
 
 # THEORY-1577: What matters depends on others surviving us
 

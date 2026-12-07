@@ -24,7 +24,6 @@ summary: >-
   Named in the curation entry of 2026-10-29 (205943). Filed by the backlog
   audit of 2026-11-19.
 ---
-<!-- inactive-ok-file: LIT-1205 LIT-1224 LIT-1823 — Unfetched; cited in the backlog audit of 2026-11-19 -->
 
 # LEAD-161: Read the radically open dialectical behaviour therapy works and the organizational flexibility sources
 

@@ -36,8 +36,7 @@ summary: >-
   ([THEORY-2206](THEORY-2206.md)) ([ARG-198](../arguments.d/ARG-198.md)), and the BKT case of [CLAIM-862](../claims.d/CLAIM-862.md).
   Proposed until checked against the primary papers.
 ---
-<!-- inactive-ok-file: NOTE-2295 THEORY-2206 ARG-198 CLAIM-862 — new or Skimmed; this reading, its companion and the entries it grounds -->
-<!-- inactive-ok-file: LIT-2969 LIT-3059 — Unfetched or Deferred -->
+<!-- inactive-ok-file: THEORY-2206 ARG-198 CLAIM-862 — new or Skimmed; this reading, its companion and the entries it grounds -->
 <!-- inactive-ok-file: CLAIM-841 — Proposed -->
 
 # THEORY-2197: 2D XY low-T phase is critical throughout

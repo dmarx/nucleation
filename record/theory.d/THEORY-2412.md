@@ -40,7 +40,6 @@ summary: >-
   The wording is the assistant's (Claude, in this session); adopting it is
   the owner's call.
 ---
-<!-- inactive-ok-file: LIT-3372 — Deferred or Proposed; the unread source and the entries the expected account is read against -->
 
 # THEORY-2412: With several principals an assistance game becomes preference aggregation, which principals have reason to bend
 

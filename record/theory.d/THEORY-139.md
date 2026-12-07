@@ -72,7 +72,6 @@ bears_on:
 - QUESTION-070
 ---
 <!-- inactive-ok-file: THEORY-536 — Proposed; the authors' replies and the realization-insensitivity account, named in Connections, not leaned on -->
-<!-- inactive-ok-file: LIT-742 — Unavailable, unread; Responsibility Incorporated, named as the paper the 2017 chapter restates -->
 
 # THEORY-139: Corporations can be responsible agents
 

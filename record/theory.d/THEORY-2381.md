@@ -37,7 +37,7 @@ summary: >-
   (the owner, 2026-12-02). The wording is the assistant's (Claude, in this
   session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: LIT-3370 CLAIM-940 — Deferred or Proposed; the unread source and the entries the expected account is read against -->
+<!-- inactive-ok-file: CLAIM-940 — Deferred or Proposed; the unread source and the entries the expected account is read against -->
 
 # THEORY-2381: Optimal solutions rise with a parameter that complements the decision
 

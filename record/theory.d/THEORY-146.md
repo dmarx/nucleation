@@ -52,7 +52,6 @@ bears_on:
 - QUESTION-047
 - QUESTION-315
 ---
-<!-- inactive-ok-file: LIT-751 — Unavailable; cited for context or as the source of this reading, nothing here rests on its being settled -->
 <!-- inactive-ok-file: ADR-047 THEORY-1174 — ADR-047 Superseded by ADR-057, which keeps its evidence rulings; THEORY-1174 Proposed, the reading that keeps the old title without its "only if" -->
 <!-- inactive-ok-file: THEORY-143 — Proposed; cited for context or as the source of this reading, nothing here rests on its being settled -->
 <!-- inactive-ok-file: THEORY-148 — Proposed; cited for context or as the source of this reading, nothing here rests on its being settled -->

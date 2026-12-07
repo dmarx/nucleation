@@ -37,7 +37,6 @@ summary: >-
   day later. Fan identification screened participants and was not
   varied. One game, one-day delay, small sample.
 ---
-<!-- inactive-ok-file: LIT-1125 — Unavailable; the works, notes, questions and claims the reading cites, cited with their standing -->
 
 # THEORY-1584: Fans recall plays by allegiance
 

@@ -101,7 +101,6 @@ bears_on:
 - QUESTION-507
 ---
 <!-- inactive-ok-file: THEORY-2169 THEORY-2173 THEORY-2172 — Proposed; the readings of 2026-11-22 cited in the notes -->
-<!-- inactive-ok-file: LIT-3041 — Deferred; the reply to Broido and Clauset, registered and unread -->
 <!-- inactive-ok-file: ARG-167 — Rejected; the route from Broido and Clauset to CLAIM-841 -->
 <!-- inactive-ok-file: ARG-141 — Proposed; the argument corrected on 2026-11-22 -->
 <!-- inactive-ok-file: ARG-125 ARG-127 — Proposed or Rejected; filed 2026-11-21 after the coverage check -->

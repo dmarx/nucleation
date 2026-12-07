@@ -52,7 +52,6 @@ summary: >-
 answers:
 - QUESTION-068
 ---
-<!-- inactive-ok-file: LIT-685 LIT-684 — Unavailable, unread; Wolf's book and Fischer and Ravizza's book, named as unread, nothing is quoted from them -->
 <!-- inactive-ok-file: THEORY-122 THEORY-118 — Proposed; Wolf's Reason View, her asymmetry and Fischer and Ravizza's account, named for how this account bears on them -->
 
 # THEORY-147: Attributability and accountability are independent

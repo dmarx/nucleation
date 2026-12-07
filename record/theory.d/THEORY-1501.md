@@ -46,7 +46,6 @@ summary: >-
   share the interaction property. The wording is the filer's, from the
   reader's report; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: LIT-2199 LIT-2210 — Unavailable or Proposed; cited from the reading of Zabusky & Porter (2010) as open -->
 
 # THEORY-1501: Solitons survive collisions unchanged
 

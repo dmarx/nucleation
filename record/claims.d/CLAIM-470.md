@@ -142,7 +142,6 @@ summary: >-
   investigates.
 ---
 <!-- inactive-ok-file: CLAIM-476 — Proposed; the frame this is a case of and the claims it sits beside, cited as open -->
-<!-- inactive-ok-file: LIT-1645 LIT-1651 LIT-1675 LIT-1641 LIT-1665 LIT-1637 — Deferred or Unavailable; registered from the exchange, unread, cited for what they are standardly cited for -->
 <!-- inactive-ok-file: THEORY-1785 THEORY-1812 — filed from the exchange "luria experiment design", Proposed or Deferred; cited as filed alongside this entry -->
 
 # CLAIM-470: Inquiry is a form of specification
@@ -330,7 +329,7 @@ Kolmogorov closes the case as a solution. Weighed for [CLAIM-949](CLAIM-949.md) 
 [ARG-245](../arguments.d/ARG-245.md). The claim is unchanged.
 
 ## Note of 2026-11-25: Martin-Löf, read
-<!-- inactive-ok-file: THEORY-2307 NOTE-2419 ARG-255 CLAIM-949 — Proposed or Skimmed; filed for LEAD-215 -->
+<!-- inactive-ok-file: THEORY-2307 ARG-255 CLAIM-949 — Proposed or Skimmed; filed for LEAD-215 -->
 
 A qualification of the formal reading of this claim's last clause (no
 edge), from Martin-Löf's universes ([THEORY-2307](../theory.d/THEORY-2307.md); [NOTE-2419](../notes.d/NOTE-2419.md);

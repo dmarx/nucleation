@@ -32,7 +32,6 @@ summary: >-
   book [LIT-495](../literature.d/LIT-495.md). A verbal model at the level of individual selection.
   Proposed until its promote_when is met.
 ---
-<!-- inactive-ok-file: LIT-495 — Unfetched; the book this account is meant to stand for -->
 
 # THEORY-2097: Morality is indirect reciprocity
 

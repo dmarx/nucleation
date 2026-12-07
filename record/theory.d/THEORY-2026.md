@@ -40,7 +40,6 @@ summary: >-
   tmpcb0bf); the paper treats them only as countable markers and assigns
   no function. Read in its NOTE.
 ---
-<!-- inactive-ok-file: LIT-2812 — Unfetched; cited in this filing of 2026-11-19 -->
 
 # THEORY-2026: Pinwheel density is π per hypercolumn
 

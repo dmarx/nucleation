@@ -68,7 +68,7 @@ summary: >-
   adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-298 LIT-3238 — Proposed or Deferred; the held frame claim and the unread work A11 cites -->
+<!-- inactive-ok-file: CLAIM-298 — Proposed or Deferred; the held frame claim and the unread work A11 cites -->
 
 # CLAIM-1269: Biases as spurious sensitivity or invariance
 

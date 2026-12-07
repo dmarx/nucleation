@@ -50,7 +50,6 @@ summary: >-
 corroborates:
 - CLAIM-341
 ---
-<!-- inactive-ok-file: LIT-636 — Unavailable; Block's book, the unread source of the main thesis's arguments, named and not leaned on -->
 <!-- inactive-ok-file: THEORY-096 THEORY-103 — Proposed; neighbouring accounts of the workspace and of perceptual consciousness, named in Connections, not leaned on -->
 <!-- inactive-ok-file: THEORY-541 — Proposed; a neighbouring account of concepts in perception, named in Connections, not leaned on -->
 

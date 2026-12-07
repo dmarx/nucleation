@@ -59,7 +59,6 @@ summary: >-
   independent synthesis agrees is open.
 ---
 <!-- inactive-ok-file: CASE-314 THEORY-2211 — new; filed for LEAD-124 on 2026-11-22 -->
-<!-- inactive-ok-file: LIT-2088 — Unfetched; the article the dissertation stands in for -->
 
 # THEORY-1424: Motor skills decay roughly linearly with disuse
 

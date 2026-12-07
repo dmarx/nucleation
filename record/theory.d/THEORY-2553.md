@@ -38,7 +38,7 @@ summary: >-
   The wording is the assistant's (Claude, in this session); adopting it is
   the owner's call.
 ---
-<!-- inactive-ok-file: LIT-3634 CLAIM-1815 THEORY-1793 — Deferred or Proposed; the unread source and the entries the expected account is read against -->
+<!-- inactive-ok-file: CLAIM-1815 THEORY-1793 — Deferred or Proposed; the unread source and the entries the expected account is read against -->
 
 # THEORY-2553: Recursively self-improving software can be defined and classified, and its improvement faces limits
 

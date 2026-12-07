@@ -32,8 +32,6 @@ reported_in:
 - NOTE-703
 - NOTE-706
 ---
-<!-- inactive-ok-file: NOTE-1767 — Skimmed; the reading filed from the same exchange -->
-<!-- inactive-ok-file: NOTE-1773 — Skimmed; the reading filed from the same exchange -->
 <!-- inactive-ok-file: CLAIM-157 CLAIM-166 — Proposed; the threshold criterion and the owner's claim this case serves, open -->
 
 # CASE-047: Gut microbes and the host's hunger and mood

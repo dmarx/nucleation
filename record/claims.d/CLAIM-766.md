@@ -60,7 +60,7 @@ summary: >-
   state as the norm but follow only after collaborating. Support is argued
   in [ARG-123](../arguments.d/ARG-123.md).
 ---
-<!-- inactive-ok-file: THEORY-2121 THEORY-2108 THEORY-2113 LIT-2909 — Proposed or newly filed; the accounts this claim draws on and the argument for it -->
+<!-- inactive-ok-file: THEORY-2121 THEORY-2108 THEORY-2113 — Proposed or newly filed; the accounts this claim draws on and the argument for it -->
 
 # CLAIM-766: Equal sharing: joint motive, conspicuous content
 

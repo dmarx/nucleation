@@ -57,7 +57,7 @@ summary: >-
   is the assistant's (Claude, in this session); adopting it is the owner's
   call.
 ---
-<!-- inactive-ok-file: CLAIM-1022 CLAIM-1052 NOTE-2396 NOTE-2412 NOTE-2411 — new; filed by the lead run of 2026-11-23 -->
+<!-- inactive-ok-file: CLAIM-1022 CLAIM-1052 — new; filed by the lead run of 2026-11-23 -->
 <!-- inactive-ok-file: CLAIM-332 — Proposed; the claim whose note this finding revises -->
 
 # CLAIM-1006: Only the actor testifies on the Juggernaut line

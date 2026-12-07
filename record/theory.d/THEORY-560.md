@@ -41,8 +41,6 @@ summary: >-
   because the source is a narrative industry review; the gap it describes
   runs against its authors' interest.
 ---
-<!-- inactive-ok-file: NOTE-1773 — Skimmed; the reading filed from the same exchange -->
-<!-- inactive-ok-file: NOTE-1738 — Skimmed; the reading filed from the same exchange -->
 <!-- inactive-ok-file: CLAIM-166 — Proposed; the owner's claim this account grounds -->
 <!-- inactive-ok-file: THEORY-045 — Proposed; the felt-affect reading named as the bridge, untested -->
 

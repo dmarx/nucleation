@@ -46,7 +46,7 @@ summary: >-
   the coefficient's decreases are unexplained; the estimator is run at one
   fixed nβ and γ per setting.
 ---
-<!-- inactive-ok-file: THEORY-2191 LIT-3049 — Proposed or Deferred; the reading of Lee et al. filed 2026-11-22, and Carroll et al., registered from it and unread -->
+<!-- inactive-ok-file: THEORY-2191 — Proposed or Deferred; the reading of Lee et al. filed 2026-11-22, and Carroll et al., registered from it and unread -->
 
 # THEORY-2160: LLC plateaus divide training into stages
 

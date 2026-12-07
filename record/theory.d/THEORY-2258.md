@@ -33,7 +33,6 @@ summary: >-
   of contracts eliminates latent variables. Proposed until its
   promote_when is met.
 ---
-<!-- inactive-ok-file: NOTE-2349 — Skimmed; the reading this account comes from -->
 
 # THEORY-2258: Composite contracts conjoin component contracts
 

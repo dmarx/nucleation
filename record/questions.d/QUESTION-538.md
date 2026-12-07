@@ -23,7 +23,7 @@ summary: >-
   assistant's (Claude, in this session); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: TERM-124 LIT-2531 — Proposed or Unavailable; the claim whose gap this is, the held supposition on vulnerability, the held claims and term on exploited commitment and control, and Goodin's book -->
+<!-- inactive-ok-file: TERM-124 — Proposed or Unavailable; the claim whose gap this is, the held supposition on vulnerability, the held claims and term on exploited commitment and control, and Goodin's book -->
 
 # QUESTION-538: When does one party's having come to rely on another's regular conduct make that conduct owed: only when the reliance was knowingly induced, when it was reasonable, when the relied-upon party controls what the reliance now needs, or only under a principle that vulnerability grounds special obligations?
 

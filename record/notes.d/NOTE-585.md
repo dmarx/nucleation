@@ -25,7 +25,6 @@ summary: >-
   combinations of interventions. Invariance and higher-level causation are
   not discussed.
 ---
-<!-- inactive-ok-file: LIT-723 — Unavailable, unread; Making Things Happen, named as the unread book -->
 
 # NOTE-585: Causation and Manipulability
 

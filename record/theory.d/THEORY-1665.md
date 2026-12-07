@@ -33,7 +33,6 @@ summary: >-
   yields by 6.4 bp three or more years after a closure, more for revenue
   bonds (about 10 bp), costing about $650 thousand per average issue.
 ---
-<!-- inactive-ok-file: NOTE-1761 — Skimmed; the reading filed from the same exchange -->
 
 # THEORY-1665: Newspaper closures raise local borrowing costs
 

@@ -38,7 +38,6 @@ summary: >-
   between collective states under a slowly drifting control parameter.
   Proposed until reproduced independently.
 ---
-<!-- inactive-ok-file: NOTE-2408 — Skimmed; the reading this account comes from -->
 
 # THEORY-2298: Less nonreciprocity turns embryo flocks crystal
 

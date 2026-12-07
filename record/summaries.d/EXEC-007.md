@@ -26,7 +26,6 @@ bears_on:
 ---
 <!-- inactive-ok-file: ARG-277 CLAIM-1571 CLAIM-1553 CLAIM-1546 CLAIM-1556 CLAIM-1568 CLAIM-1563 TERM-206 CLAIM-1564 CASE-437 — Proposed; the line's offered members, reported with their standing -->
 <!-- inactive-ok-file: ARG-275 — Rejected; the argument from the model check to CLAIM-1561, reported as rejected -->
-<!-- inactive-ok-file: LIT-3344 LIT-3342 LIT-3340 LIT-3333 — Deferred; the works the empirical claims cite, not yet read -->
 
 # EXEC-007: How an organization can know and fail to correct
 

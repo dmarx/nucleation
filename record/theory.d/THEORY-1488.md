@@ -64,7 +64,6 @@ corroborates:
 bears_on:
 - QUESTION-411
 ---
-<!-- inactive-ok-file: LIT-2145 — Unavailable; cited from the reading of Schubert et al. (2024) as open -->
 
 # THEORY-1488: Tree islands aid recruitment; pioneers persist
 

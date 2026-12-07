@@ -66,7 +66,6 @@ corroborates:
 bears_on:
 - QUESTION-420
 ---
-<!-- inactive-ok-file: NOTE-1680 — Skimmed; cited from the reading of Collins and Shester (2013) as open -->
 
 # THEORY-1470: Urban renewal raised city income, value, size
 

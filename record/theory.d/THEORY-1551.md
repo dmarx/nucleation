@@ -35,7 +35,6 @@ summary: >-
   carried, word for word.
 ---
 
-<!-- inactive-ok-file: LIT-2225 — Unavailable; Bainbridge's own text, whose reading would settle this -->
 
 # THEORY-1551: Automation leaves operators the hardest cases
 

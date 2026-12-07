@@ -70,10 +70,7 @@ summary: >-
 works:
 - organizational-origins-of-misalignment
 ---
-<!-- inactive-ok-file: NOTE-1747 NOTE-1793 — Skimmed; the reading filed from the same exchange -->
-<!-- inactive-ok-file: NOTE-1746 — Skimmed; the reading filed from the same exchange -->
 <!-- inactive-ok-file: CLAIM-653 — filed from the same exchange, Proposed -->
-<!-- inactive-ok-file: LIT-2452 — Deferred; registered from the same exchange, unread -->
 
 # CLAIM-658: A responsive minority can set a revenue design
 

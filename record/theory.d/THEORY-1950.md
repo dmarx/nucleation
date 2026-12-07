@@ -24,7 +24,7 @@ source:
 rivals:
 - THEORY-147
 ---
-<!-- inactive-ok-file: LIT-2718 THEORY-147 — Proposed or Deferred; filed from the exchange "Assess Depp Heard Abuse" or its readings, cited with its standing -->
+<!-- inactive-ok-file: THEORY-147 — Proposed or Deferred; filed from the exchange "Assess Depp Heard Abuse" or its readings, cited with its standing -->
 # THEORY-1950: Answerability is the only moral responsibility
 
 ## Source

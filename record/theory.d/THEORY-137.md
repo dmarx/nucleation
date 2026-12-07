@@ -65,7 +65,6 @@ corroborates:
 bounds:
 - CLAIM-271
 ---
-<!-- inactive-ok-file: LIT-483 — Unavailable, unread; Groups as Agents, named as unread -->
 
 # THEORY-137: Mind attributions shape the institutions
 

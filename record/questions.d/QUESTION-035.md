@@ -37,7 +37,6 @@ summary: >-
   [CLAIM-152](../claims.d/CLAIM-152.md) requires.
 ---
 <!-- inactive-ok-file: CLAIM-659 THEORY-1654 THEORY-1658 — Proposed; cited in the note of 2026-11-12 from the exchange of 2026-11-11 -->
-<!-- inactive-ok-file: LIT-902 — Unavailable, unread; named as the source of the compensation test -->
 <!-- inactive-ok-file: CLAIM-161 — Proposed; one of the candidate tests, open -->
 <!-- inactive-ok-file: CLAIM-010 — Rejected; cited as the permissiveness objection an answer must avoid, not as standing -->
 <!-- inactive-ok-file: QUESTION-009 — Deferred; the broader question this sharpens, set aside since the will paper -->

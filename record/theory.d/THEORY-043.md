@@ -111,12 +111,9 @@ bears_on:
 ---
 <!-- inactive-ok-file: THEORY-436 THEORY-538 THEORY-638 — Proposed; the accounts now filed from readings this one draws on, named in Connections, none a premise -->
 <!-- inactive-ok-file: THEORY-415 THEORY-507 THEORY-577 THEORY-633 THEORY-644 — Proposed; the accounts filed on 2026-10-16 for readings this account cites, named in Connections and not leaned on -->
-<!-- inactive-ok-file: LIT-483 — Unavailable; Tollefsen's book, named as unread, not leaned on -->
 <!-- inactive-ok-file: THEORY-583 THEORY-549 — Proposed; the accounts now filed for Levin, Ritchie and Epstein's survey, named in Connections; Levin's reading is a source, his account is not leaned on -->
 <!-- inactive-ok-file: THEORY-071 THEORY-065 — Proposed; named for how they bear on the agreement about agency, nothing here rests on them -->
-<!-- inactive-ok-file: LIT-393 — Unavailable, no lawful full text; Dennett's discharge of homunculi is cited as known through Stich's summary, which Dennett accepted, and the account says so -->
-<!-- inactive-ok-file: LIT-429 LIT-419 LIT-426 LIT-391 LIT-396 LIT-437 LIT-046 — Proposed or Unavailable; named as the unread or unsettled works this account says would move it, or as neighbours, not leaned on -->
-<!-- inactive-ok-file: NOTE-335 — Skimmed; Putnam's stipulation is cited from Block's and Kammerer's full readings, and the skim only confirms the wording -->
+<!-- inactive-ok-file: LIT-046 — Proposed or Unavailable; named as the unread or unsettled works this account says would move it, or as neighbours, not leaned on -->
 <!-- inactive-ok-file: THEORY-512 THEORY-596 — Proposed; accounts filed for readings this one cites, named in Connections, not leaned on -->
 <!-- inactive-ok-file: CASE-350, CLAIM-927 — new; the study and claim of the note of 2026-11-22 -->
 

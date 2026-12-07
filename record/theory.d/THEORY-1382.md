@@ -46,7 +46,6 @@ summary: >-
   does not classify systems or single instances, and says nothing about
   infinite domains or about moving between solutions.
 ---
-<!-- inactive-ok-file: NOTE-1572 — Skimmed and new, or Proposed; cited from the reading of Bulatov (2017) as open -->
 
 # THEORY-1382: Weak NU polymorphism makes CSPs polynomial
 

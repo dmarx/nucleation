@@ -47,7 +47,6 @@ bounds:
 - CLAIM-571
 ---
 <!-- inactive-ok-file: THEORY-128 — Proposed; the reef-recovery account, named for a parallel -->
-<!-- inactive-ok-file: LIT-738 — Unavailable, unread; Aubin's monograph, named as the general theory the notes restrict -->
 
 # THEORY-134: Viability kernel is the part that can persist
 

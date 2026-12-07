@@ -35,7 +35,6 @@ summary: >-
   products, recommender systems, nudging, sleep marketing, neuromarketing
   and closed-loop environments.
 ---
-<!-- inactive-ok-file: NOTE-1790 — Skimmed; the reading filed from the same exchange -->
 
 # THEORY-1710: Protect any data that infers mental states
 

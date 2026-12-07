@@ -54,7 +54,6 @@ bears_on:
 - QUESTION-202
 ---
 <!-- inactive-ok-file: THEORY-286 — Proposed; the account this core was split from and that extends it, cited as open -->
-<!-- inactive-ok-file: LIT-3011 LIT-3013 — Proposed, new or Deferred; filed on 2026-11-21 from the readings of that day -->
 
 # THEORY-738: Imbalanced max-margin optimum is simplex labels
 

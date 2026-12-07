@@ -28,7 +28,6 @@ summary: >-
   Technological pluralism; cosmotechnics; bifurcation of technological
   futures. A stand-in for the thesis of [LIT-2584](../literature.d/LIT-2584.md).
 ---
-<!-- inactive-ok-file: LIT-2584 — filed from the exchange "Analyze technological civilization trap" or its readings of 2026-11-13, Unavailable -->
 
 # THEORY-1865: There are many cosmotechnics, not one technology
 

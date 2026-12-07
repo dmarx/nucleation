@@ -27,7 +27,6 @@ summary: >-
   The central account of [LIT-2275](../literature.d/LIT-2275.md), skimmed in [NOTE-1860](../notes.d/NOTE-1860.md). Proposed until
   its promote_when is met.
 ---
-<!-- inactive-ok-file: NOTE-1860 — filed from the exchange "luria experiment design", Proposed or Deferred; cited as filed alongside this entry -->
 
 # THEORY-1811: Self-searched literature speeds hypothesis gains
 

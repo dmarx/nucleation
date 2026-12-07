@@ -65,7 +65,6 @@ summary: >-
   registered as LIT-3225 (Deferred, not read).
 ---
 <!-- inactive-ok-file: CLAIM-171 — Proposed; the owner's readings and the held claims this extends -->
-<!-- inactive-ok-file: LIT-3225 — Deferred; Barthes's essay, registered for this claim and not read -->
 
 # CLAIM-1232: Memes can diversify the perspectives they touch
 

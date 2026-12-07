@@ -34,7 +34,7 @@ summary: >-
   well-being measure". A3 did not know the record had raised it.
 ---
 <!-- inactive-ok-file: THEORY-2214 THEORY-2213 — Proposed; the readings of Martela and Ryan 2019 and 2021, 2026-11-22 -->
-<!-- inactive-ok-file: LIT-1980 THEORY-052 — Proposed, Open, Deferred or Unavailable; cited from the exchange "Assess SDT Coverage" of 2026-11-02 as open, works registered unread among them -->
+<!-- inactive-ok-file: THEORY-052 — Proposed, Open, Deferred or Unavailable; cited from the exchange "Assess SDT Coverage" of 2026-11-02 as open, works registered unread among them -->
 
 # QUESTION-369: What would show that an experience is a basic psychological need, something an organism's functioning requires, rather than something that reliably raises reported well-being, when self-determination theory identifies needs by their effects on well-being and treats well-being as the presence of need satisfaction?
 

@@ -44,7 +44,6 @@ summary: >-
   wording is A's (the other assistant in the exchange "Rich Get Richer
   Power Laws", A27 §9, A10 §2); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: NOTE-2295 NOTE-2285 — new or Skimmed; readings of 2026-11-22 -->
 <!-- inactive-ok-file: THEORY-2174 — Proposed, Deferred or new; the readings of 2026-11-22 and the entries they bear on -->
 <!-- inactive-ok-file: TERM-142 CLAIM-810 CLAIM-841 CLAIM-840 — filed from the same exchange on 2026-11-21 -->
 

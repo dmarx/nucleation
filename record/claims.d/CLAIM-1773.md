@@ -34,7 +34,7 @@ summary: >-
   after the turns on autonomy, intention and sovereignty. The wording is
   A's; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1784 LIT-3478 LIT-3520 — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- inactive-ok-file: CLAIM-1784 — Proposed, Rejected or new; entries this filing cites as open -->
 
 # CLAIM-1773: Curiosity can take as its object the adequacy of one's own learning and its governance, beyond the answer to a question
 

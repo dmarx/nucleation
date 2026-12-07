@@ -41,7 +41,7 @@ summary: >-
   of the researcher's locus. The wording is A's; adopting it is the
   owner's call.
 ---
-<!-- inactive-ok-file: LIT-3473 THEORY-2442 THEORY-2459 — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- inactive-ok-file: THEORY-2442 THEORY-2459 — Proposed, Rejected or new; entries this filing cites as open -->
 
 # CLAIM-1743: A model of a learner's development held by a researcher or a training organization is not evidence of the learner's own intelligence, so the locus of a developmental model must be declared
 

@@ -48,7 +48,6 @@ summary: >-
   owner's call.
 ---
 
-<!-- inactive-ok-file: LIT-3204 — Proposed, Deferred or new; filed or registered with the exchange 'Memes, Contracts, and Systemic Normativity', cited whatever their standing -->
 
 # CLAIM-1328: Adequate correctives can compose into a trap
 

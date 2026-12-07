@@ -137,7 +137,6 @@ summary: >-
 <!-- inactive-ok-file: ARG-081 — Rejected; a component, with its standing -->
 <!-- inactive-ok-file: CASE-263 — Proposed; citations at version 3, with their standing -->
 <!-- inactive-ok-file: CLAIM-624 — Proposed; a citation, with its standing -->
-<!-- inactive-ok-file: LIT-2721 — Unavailable; the work the reading stands in for -->
 
 # SYNTHESIS-091: Viability does not settle what ought to persist
 

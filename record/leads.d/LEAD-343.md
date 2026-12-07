@@ -40,7 +40,6 @@ summary: >-
   reading the works is the owner's call. The wording is the assistant's
   (Claude, in this session).
 ---
-<!-- inactive-ok-file: LIT-3309 LIT-2453 — Deferred or Unfetched; the one work of A85's map on the record, and a held alignment-side work -->
 
 # LEAD-343: Survey the alignment discourse from A85's map of its literature, for what it takes the object of alignment to be and where it already reaches the organization
 

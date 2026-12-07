@@ -63,7 +63,7 @@ summary: >-
 bears_on:
 - QUESTION-179
 ---
-<!-- inactive-ok-file: THEORY-035 LIT-240 — Rejected or Unavailable; the account this one sits beside, and the IB bound it argues against, cited for context -->
+<!-- inactive-ok-file: THEORY-035 — Rejected or Unavailable; the account this one sits beside, and the IB bound it argues against, cited for context -->
 
 # THEORY-238: Encoder alone bounds generalization error
 

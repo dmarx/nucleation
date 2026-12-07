@@ -134,7 +134,6 @@ test.
 
 ## Note of 2026-11-24: the exchange 'Memes, Contracts, and Systemic Normativity', A44 §6
 
-<!-- inactive-ok-file: LIT-3264 — Proposed or Deferred; filed or registered from A44 of the exchange 'Memes, Contracts, and Systemic Normativity' -->
 
 A44 §6, on the owner's U28 ("the tyranny of metrics", Muller,
 [LIT-3264](../literature.d/LIT-3264.md), registered unread), names "**metric-mediated motivational

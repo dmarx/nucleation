@@ -193,7 +193,6 @@ The aquifer, [CASE-282](../cases.d/CASE-282.md), puts all three to work in one a
   *claim-right* is not the same as an ordinary asserted *claim*."
 
 ## Note of 2026-11-17: Darwall, through Stern: an asserted demand has no warrant of its own, but obligation is legitimate demandability
-<!-- inactive-ok-file: LIT-2756 — new or Unavailable; the reading filed on 2026-11-18 and the unread book it stands in for -->
 
 Stern 2014, read ([NOTE-2065](../notes.d/NOTE-2065.md), [THEORY-1975](../theory.d/THEORY-1975.md)), standing in for Darwall 2006 ([LIT-2756](../literature.d/LIT-2756.md)). The THEORY now `corroborates` this claim, which does not rest on it.
 

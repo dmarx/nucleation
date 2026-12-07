@@ -30,7 +30,6 @@ summary: >-
   abstract and introduction, and the per-method tables were not read. The
   wording is the reader's; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: NOTE-1980 — Skimmed; the reading this account comes from -->
 
 # THEORY-1911: Pre-bound triggers survive concept erasure
 

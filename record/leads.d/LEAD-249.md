@@ -40,7 +40,7 @@ summary: >-
   person and was done in part as a reading. The wording is the
   assistant's (Claude, in this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-890 CLAIM-487 LEAD-089 CLAIM-174 — Done, Proposed; cited in prose with their standing, whatever it is -->
+<!-- inactive-ok-file: CLAIM-890 CLAIM-487 CLAIM-174 — Done, Proposed; cited in prose with their standing, whatever it is -->
 
 # LEAD-249: Model a second realizer with the Northstar construction's variables, a person such as the reluctant writer, whose relations of precedence, jurisdiction, suspension and override decide which regime becomes effective, and price it against the best model of that realizer's own field by the same log-evidence test
 

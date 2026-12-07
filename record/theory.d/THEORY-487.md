@@ -46,7 +46,6 @@ summary: >-
 ---
 <!-- inactive-ok-file: THEORY-625 THEORY-414 THEORY-549 — Proposed; a sibling account filed in the same batch, named in Connections and not leaned on -->
 <!-- inactive-ok-file: THEORY-043 THEORY-057 — Proposed; accounts that use this survey in their bodies, named and not leaned on -->
-<!-- inactive-ok-file: LIT-478 — Unavailable, only its introduction is lawfully readable; The Ant Trap, whose framework this account states from the entry and the précis -->
 
 # THEORY-487: Grounding and anchoring are separable questions
 

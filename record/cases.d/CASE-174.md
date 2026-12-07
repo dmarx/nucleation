@@ -60,7 +60,6 @@ summary: >-
 bears_on:
 - QUESTION-277
 ---
-<!-- inactive-ok-file: LIT-1621 LIT-1557 — Deferred; the unread works that report the case, provenance only (ADR-051) -->
 
 # CASE-174: Paulinella chromatophora
 

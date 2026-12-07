@@ -42,7 +42,6 @@ summary: >-
   adds that a right is a bundle of others' regulative obligations.
 ---
 <!-- inactive-ok-file: THEORY-625 — Proposed; the rival account, named as one end of the rivalry -->
-<!-- inactive-ok-file: LIT-473 — Unavailable, no lawful full text; Lewis's Convention, named as the account this paper extends, as the paper states it -->
 
 # THEORY-414: Institutions are rules in equilibrium
 

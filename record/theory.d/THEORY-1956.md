@@ -31,7 +31,6 @@ summary: >-
   activity to no party to the dispute. The wording is the reader's;
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: NOTE-2039 — Skimmed; cited with their standing, entries this reading bears on or files -->
 
 # THEORY-1956: Most anti-Heard tweets judged inauthentic
 

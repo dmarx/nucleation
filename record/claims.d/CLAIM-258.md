@@ -51,7 +51,6 @@ summary: >-
 <!-- inactive-ok-file: CLAIM-091 CLAIM-034 — Proposed; the compensation, interpreter and adaptive-translation claims this objection rests on or cites, open -->
 <!-- inactive-ok-file: CLAIM-128 — Proposed; the open problem beside this one or the profile claim, cited as open -->
 <!-- inactive-ok-file: CLAIM-115 CLAIM-139 — Superseded, by CLAIM-220 and CLAIM-204 respectively; the theses that rested on CLAIM-050, cited as they stood -->
-<!-- inactive-ok-file: LIT-778 — Unavailable; Torgersen, unread here, named as where the quantitative question lies and not leaned on -->
 <!-- inactive-ok-file: CLAIM-212 — Proposed; the record's reply to this objection and the directed decision term, cited as open -->
 
 # CLAIM-258: Blackwell misses the normal translation case

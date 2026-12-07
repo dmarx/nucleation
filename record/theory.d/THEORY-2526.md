@@ -36,7 +36,6 @@ summary: >-
   2026-12-02). The wording is the assistant's (Claude, in this session);
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: LIT-3586 — Deferred or Proposed; the unread source and the entries the expected account is read against -->
 
 # THEORY-2526: Refining a grid locally where the estimated error is large reaches a required accuracy with far less work than a uniformly fine grid
 

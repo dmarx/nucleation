@@ -45,7 +45,6 @@ summary: >-
 ---
 
 <!-- inactive-ok-file: THEORY-167 — Proposed; filed from this reading -->
-<!-- inactive-ok-file: LIT-775 — Unavailable; named for contrast, not leaned on -->
 
 # NOTE-615: Морфология сказки
 

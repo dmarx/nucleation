@@ -63,6 +63,5 @@ patterns, not about individuals.
 
 ## Note of 2026-11-27: read
 
-<!-- inactive-ok-block: LIT-3316 — the readings and accounts filed on 2026-11-27, Proposed or new -->
 
 The three works are read or sought: Østergaard 2023 ([NOTE-2428](../notes.d/NOTE-2428.md)), Østergaard 2025 (Unfetched, [LIT-3316](../literature.d/LIT-3316.md); read through its stand-in, [NOTE-2424](../notes.d/NOTE-2424.md)) and Morrin et al. 2025 ([NOTE-2430](../notes.d/NOTE-2430.md)). Row by row: themes converge across Morrin's vignettes, without controls (row 1); dose has qualitative support and no threshold (row 2); the course after use stops is unreported (row 3); one persona was shared one-to-many (row 4); no differential by user, only by content type (row 5). None of the works cites a clinically assessed case series, so "the case series they cite" does not exist yet. What remains: the published version of Morrin et al. (Lancet Psychiatry 2026), Østergaard's 2025 editorial itself, and Nitzan et al. (2011) on internet-related psychosis. The lead stays Open.

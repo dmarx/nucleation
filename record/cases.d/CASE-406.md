@@ -56,7 +56,7 @@ summary: >-
   the assistant's (Claude, in this session); adopting it is the owner's
   call.
 ---
-<!-- inactive-ok-file: CLAIM-1160 CLAIM-1107 CLAIM-1063 THEORY-2296 THEORY-2282 THEORY-2283 LIT-3186 — new; filed by the lead run of 2026-11-23 -->
+<!-- inactive-ok-file: CLAIM-1160 CLAIM-1107 CLAIM-1063 THEORY-2296 THEORY-2282 THEORY-2283 — new; filed by the lead run of 2026-11-23 -->
 
 # CASE-406: Equal-budget interventions at different places
 

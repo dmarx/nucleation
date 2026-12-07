@@ -97,7 +97,7 @@ a categorical label. [THEORY-199](../theory.d/THEORY-199.md) (Proposed) still po
 
 ## Note of 2026-11-15: erasure along a network, Elazar §7.1 and Goodfire §6
 
-<!-- inactive-ok-file: THEORY-1888 THEORY-1870 NOTE-1958 THEORY-1886 THEORY-199 — Proposed or Skimmed; the erasure readings of 2026-11-15 and the earlier partial answer, cited as bearing on the chain form, none answers it -->
+<!-- inactive-ok-file: THEORY-1888 THEORY-1870 THEORY-1886 THEORY-199 — Proposed or Skimmed; the erasure readings of 2026-11-15 and the earlier partial answer, cited as bearing on the chain form, none answers it -->
 
 Two readings of 2026-11-15 bear on the chain form of this question. Neither answers it.
 

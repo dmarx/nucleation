@@ -85,7 +85,6 @@ summary: >-
 ---
 <!-- inactive-ok-file: CLAIM-680 THEORY-1845 — Proposed; cited with its standing -->
 <!-- inactive-ok-file: THEORY-1861 ARG-106 ARG-102 — filed from the exchange "Analyze technological civilization trap" or its readings of 2026-11-13, Proposed -->
-<!-- inactive-ok-file: NOTE-1921 — Skimmed; the excerpt of Tools for Conviviality -->
 
 # CLAIM-674: Satisfied preferences do not show better lives
 
@@ -119,7 +118,6 @@ On the flourishing-and-meaning line ([ADR-099](../decisions.d/ADR-099.md)). It c
 
 ## Note of 2026-11-26: the exchange "Alignment consequences brainstorm" (ChatGPT, U10–A17, U12–A21)
 
-<!-- inactive-ok-file: LIT-3290 — Proposed or Deferred; filed and registered from the exchange of 2026-11-26 -->
 
 A21 §10 cites this claim as one that, "drawing on Susan Wolf, establishes the possibility that preference satisfaction and reported well-being improve while opportunities for worthwhile engagement contract". That is accurate.
 

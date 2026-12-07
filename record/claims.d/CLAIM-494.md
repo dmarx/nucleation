@@ -55,7 +55,6 @@ summary: >-
   unread, so the record holds the disagreement, not its resolution.
 ---
 <!-- inactive-ok-file: CLAIM-491 — Proposed or Open; the thesis objected to and its question -->
-<!-- inactive-ok-file: LIT-1700 LIT-1683 until 2027-04-29 — Unavailable, cited and read at second hand (NOTE-1274, NOTE-1282), not grounds; ask again whether the objection holds once they are read, or by this date -->
 
 # CLAIM-494: Empathic concern aims at the other's welfare
 

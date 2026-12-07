@@ -38,7 +38,6 @@ summary: >-
   case of [CLAIM-862](../claims.d/CLAIM-862.md). Proposed until the primary papers are read.
 ---
 <!-- inactive-ok-file: THEORY-2197 ARG-198 CLAIM-862 — new or Proposed; this reading, its companion and the entries it grounds -->
-<!-- inactive-ok-file: LIT-2969 LIT-3059 — Unfetched or Deferred -->
 <!-- inactive-ok-file: CLAIM-841 CLAIM-694 — Proposed -->
 
 # THEORY-2206: 2D rotors have a topological ordered phase

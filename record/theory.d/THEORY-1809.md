@@ -40,7 +40,6 @@ summary: >-
   The central account of [LIT-2482](../literature.d/LIT-2482.md), skimmed in [NOTE-1842](../notes.d/NOTE-1842.md). Proposed
   until its promote_when is met.
 ---
-<!-- inactive-ok-file: NOTE-1842 — filed from the exchange "luria experiment design", Proposed or Deferred; cited as filed alongside this entry -->
 
 # THEORY-1809: IAD analyses rules-in-use at nested levels
 

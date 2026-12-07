@@ -38,7 +38,6 @@ summary: >-
 bears_on:
 - QUESTION-217
 ---
-<!-- inactive-ok-file: LIT-1287 — Unavailable; the maximum-likelihood account this one is contrasted with, not read -->
 <!-- inactive-ok-file: THEORY-257 — Proposed; entries this bears on, nothing here rests on their being settled -->
 
 # THEORY-775: VAE slowness prior gives SFA only when whitened

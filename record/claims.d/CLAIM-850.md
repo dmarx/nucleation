@@ -56,8 +56,6 @@ summary: >-
 <!-- inactive-ok-file: THEORY-2179 — Proposed; the reading of Bak, Tang and Wiesenfeld cited in the note of 2026-11-22 -->
 <!-- inactive-ok-file: TERM-142 CLAIM-810 CLAIM-846 ARG-129 — filed with this claim on 2026-11-21 -->
 
-<!-- inactive-ok-file: LIT-2991 — Proposed or Unavailable; the reading of the NIPS 2004 companion and the work it stands in for, 2026-11-22 -->
-<!-- inactive-ok-file: LIT-3028 — Proposed or new; the reading of Azizpour and colleagues, 2026-11-22, and the Deferred work it names -->
 
 # CLAIM-850: Chaos, criticality and cascades are distinct
 

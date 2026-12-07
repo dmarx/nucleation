@@ -27,7 +27,6 @@ source:
 corroborates:
 - CLAIM-709
 ---
-<!-- inactive-ok-file: LIT-2715 — Proposed or Deferred; filed from the exchange "Assess Depp Heard Abuse" or its readings, cited with its standing -->
 # THEORY-1925: Partner violence types differ by control context
 
 ## Source

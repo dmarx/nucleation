@@ -58,7 +58,6 @@ summary: >-
   adopting it is the owner's call.
 ---
 <!-- inactive-ok-file: ARG-268 CLAIM-472 CLAIM-181 — Proposed; the argument filed beside this claim, and held claims cited -->
-<!-- inactive-ok-file: NOTE-147 NOTE-832 NOTE-1437 LIT-536 LIT-1004 — Skimmed notes and unreached works, cited in the note of 2026-12-02 as the perturbations of the Δ run -->
 
 # CLAIM-1451: A grammar revision can make an inert distinction consequential
 

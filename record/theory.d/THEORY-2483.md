@@ -40,7 +40,7 @@ summary: >-
   assistant's (Claude, in this session); adopting it is the owner's
   call.
 ---
-<!-- inactive-ok-file: LIT-3560 THEORY-514 — Deferred or Proposed; the unread source and the entries the expected account is read against -->
+<!-- inactive-ok-file: THEORY-514 — Deferred or Proposed; the unread source and the entries the expected account is read against -->
 
 # THEORY-2483: Luhmann does not show that social systems are autopoietic
 

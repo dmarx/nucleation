@@ -31,7 +31,6 @@ summary: >-
   linear conjunction-search slopes in human vision is the record's
   analogy, not the paper's claim.
 ---
-<!-- inactive-ok-file: LIT-1081 — Unavailable; the rival account of visual search, named as unread -->
 
 # THEORY-361: Top-k under min needs ~n/2 accesses at worst
 

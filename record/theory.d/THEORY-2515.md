@@ -36,7 +36,6 @@ summary: >-
   assistant's (Claude, in this session); adopting it is the owner's
   call.
 ---
-<!-- inactive-ok-file: LIT-3590 — Deferred; the unread source of the expected account -->
 
 # THEORY-2515: The histogram bin width that minimizes integrated mean squared error shrinks as the cube root of the sample size and is set by the roughness of the density
 

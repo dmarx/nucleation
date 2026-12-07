@@ -35,7 +35,6 @@ summary: >-
   which Żuradzki extends from personal identity to pregnancy and embryonic
   identity.
 ---
-<!-- inactive-ok-file: LIT-2409 — Unavailable; filed from the same exchange -->
 
 # THEORY-1666: Norms may break ties among pregnancy ontologies
 

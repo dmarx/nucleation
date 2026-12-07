@@ -32,7 +32,7 @@ summary: >-
   misunderstanding". The selection is the assistant's (Claude, in this
   session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1276 LIT-2243 — Proposed, Deferred or new; the entries this lead advances or reads -->
+<!-- inactive-ok-file: CLAIM-1276 — Proposed, Deferred or new; the entries this lead advances or reads -->
 
 # LEAD-239: Read the literature on concepts revised under counterexample and on cooperation without shared meaning, to test whether misunderstanding detects or creates distinctions and when leaving it unresolved is productive
 

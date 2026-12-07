@@ -27,8 +27,6 @@ summary: >-
   absent qualia, is the only one aimed at functionalism broadly, and it is
   explicitly prima facie.
 ---
-<!-- inactive-ok-file: LIT-396 — Unavailable; Putnam's paper, the target, read only as an excerpt and not leaned on -->
-<!-- inactive-ok-file: NOTE-335 — Skimmed; the excerpt of Putnam's paper, named and not leaned on -->
 <!-- inactive-ok-file: THEORY-043 THEORY-092 — Proposed; accounts this one narrows or sits beside, named in Connections, not leaned on -->
 
 # THEORY-471: Mental states aren't machine-table states

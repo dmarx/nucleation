@@ -225,7 +225,6 @@ own.
   accessible".
 
 ## Note of 2026-11-17: The attribution of the three-way split, confirmed in Shoemaker's words
-<!-- inactive-ok-file: NOTE-2048 LIT-2777 LIT-2718 — Skimmed, new or Unavailable; the readings filed on 2026-11-18 and the unread works they stand in for -->
 
 Shoemaker 2019, read in part ([NOTE-2048](../notes.d/NOTE-2048.md)), for Shoemaker 2011 ([LIT-2777](../literature.d/LIT-2777.md)); King 2013, read ([NOTE-2053](../notes.d/NOTE-2053.md)), for Watson 1996 ([LIT-2718](../literature.d/LIT-2718.md)).
 

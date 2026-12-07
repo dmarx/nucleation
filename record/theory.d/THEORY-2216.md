@@ -39,7 +39,6 @@ summary: >-
   temporally robust. It reports Velasquez's individualism second-hand,
   enough to name its premises, not to assess them.
 ---
-<!-- inactive-ok-file: LIT-1429 LIT-1432 — Unavailable; Velasquez's papers, reported here second-hand -->
 <!-- inactive-ok-file: CLAIM-431 CLAIM-432 — Proposed; the positions this one is set beside -->
 
 # THEORY-2216: Corporate agency must be moralised collectivism

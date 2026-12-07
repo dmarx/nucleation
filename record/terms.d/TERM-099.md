@@ -48,7 +48,6 @@ summary: >-
 <!-- inactive-ok-file: ADR-056 CLAIM-544 CLAIM-1738 — Proposed, Rejected or new; entries this filing cites as open -->
 <!-- inactive-ok-file: TERM-249 DISTINCTION-018 — new or Unfetched; cited in the note of 2026-12-04 -->
 <!-- inactive-ok-file: CLAIM-174 — Proposed; cited in the note of 2026-11-07 -->
-<!-- inactive-ok-file: LIT-1985 — Proposed, Open, Deferred or new; cited as open -->
 <!-- inactive-ok-file: THEORY-1746 — filed from the exchange "luria experiment design", Proposed or Deferred; cited as filed alongside this entry -->
 
 # TERM-099: self-formation

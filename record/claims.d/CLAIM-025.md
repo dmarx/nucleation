@@ -95,10 +95,8 @@ complements:
 bears_on:
 - QUESTION-388
 ---
-<!-- inactive-ok-file: LIT-2251 — filed from the same exchange, Proposed -->
 <!-- inactive-ok-file: TERM-053 — Superseded by ADR-070 (conferral, TERM-103; grant, TERM-101); cited as the term of its time -->
 <!-- ref::uses-file: TERM-020 — stated in "protective lock-in"; the body applies the term without naming it -->
-<!-- inactive-ok-file: LIT-1311 LIT-1329 — Unavailable; cited in the note of 2026-10-21, sought the same day and not reached, nothing here rests on them -->
 
 # CLAIM-025: Regime, governance and capacity fail separately
 

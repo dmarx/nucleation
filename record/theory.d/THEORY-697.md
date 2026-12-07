@@ -34,7 +34,6 @@ summary: >-
   attention are argument, not demonstration.
 ---
 <!-- inactive-ok-file: CLAIM-180 CLAIM-298 — Proposed; the record's own claims that use this reading, named in Connections -->
-<!-- inactive-ok-file: LIT-928 — Unavailable; Kanerva's book, named as the source of the critical distance, unread -->
 
 # THEORY-697: Attention approximates SDM reads only locally
 

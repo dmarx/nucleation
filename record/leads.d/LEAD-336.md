@@ -29,7 +29,6 @@ summary: >-
   Filed by the assistant (Claude, in this session) under the owner's
   go-ahead of 2026-11-29.
 ---
-<!-- inactive-ok-file: LIT-3326 — Deferred; a registered review that points to the primary studies, unread -->
 
 # LEAD-336: Read a primary wanting-liking dissociation study and an outside replication
 

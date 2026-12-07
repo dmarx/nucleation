@@ -46,7 +46,7 @@ summary: >-
   behind [TERM-249](../terms.d/TERM-249.md). Its warrant is the paper's own proofs, of which the
   preview shows Lemma 1's and Proposition 1's.
 ---
-<!-- inactive-ok-file: NOTE-2435 TERM-249 DISTINCTION-018 — new; this filing's work, reading and term -->
+<!-- inactive-ok-file: TERM-249 DISTINCTION-018 — new; this filing's work, reading and term -->
 
 # THEORY-2443: Autopoiesis can be defined as viability-localized self-production in a topos
 

@@ -26,7 +26,6 @@ summary: >-
   hand-built generative models. A conceptual critique; no new formal result
   and no data.
 ---
-<!-- inactive-ok-file: LIT-536 — Unavailable, unread; named for the autonomy tradition it systematises, not leaned on -->
 
 # NOTE-450: The Markov blanket trick: On the scope of the free energy principle and active inference
 

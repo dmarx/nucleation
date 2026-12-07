@@ -51,7 +51,6 @@ summary: >-
   predict a pass on the central defeat test. This claim adds Gutt's
   relevance-theoretic account. The book ([LIT-784](../literature.d/LIT-784.md)) stays unread.
 ---
-<!-- inactive-ok-file: LIT-784 — Unavailable; Gutt's book, unread here, of which the thesis read is the precursor -->
 
 # CLAIM-501: Defeat conditions can't exclude relevance theory
 

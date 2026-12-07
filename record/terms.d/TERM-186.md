@@ -37,7 +37,7 @@ summary: >-
   [LIT-3310](../literature.d/LIT-3310.md)). The wording is A's (ChatGPT, in the exchange of
   2026-11-26); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1365 CLAIM-1395 LIT-3271 LIT-3310 LIT-3269 CLAIM-1068 CLAIM-1403 — Proposed or Deferred; filed from the same exchange on 2026-11-26, and a held claim cited -->
+<!-- inactive-ok-file: CLAIM-1365 CLAIM-1395 CLAIM-1068 CLAIM-1403 — Proposed or Deferred; filed from the same exchange on 2026-11-26, and a held claim cited -->
 
 # TERM-186: availability
 

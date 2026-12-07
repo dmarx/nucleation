@@ -43,8 +43,6 @@ summary: >-
 ---
 <!-- inactive-ok-file: THEORY-2272 — Proposed; the reading of Monnier et al., 2026-11-22 -->
 <!-- inactive-ok-file: THEORY-2218 THEORY-1693 — Proposed; the reading of Caliari, 2026-11-22, and Freer and Nosratabadi's beside it -->
-<!-- inactive-ok-file: NOTE-1747 NOTE-1793 — Skimmed; the reading filed from the same exchange -->
-<!-- inactive-ok-file: NOTE-1746 — Skimmed; the reading filed from the same exchange -->
 <!-- inactive-ok-file: CLAIM-663 — filed from the same exchange, Proposed -->
 <!-- inactive-ok-file: CLAIM-627 — Proposed; jurisdiction over a concept's contexts, which A42 cites as held -->
 

@@ -37,7 +37,6 @@ summary: >-
   wording is A's (ChatGPT, at A48 of the exchange "Contemporary
   Advertising Ecosystem"); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: LIT-748 — Unavailable; named as A48 names it, a held work to use -->
 
 # LEAD-418: Read the literature on community governance, platform migration, advertising economics, private certification, representation, funding interruption and political advertising that A48 names
 

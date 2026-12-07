@@ -44,8 +44,7 @@ summary: >-
 bears_on:
 - QUESTION-066
 ---
-<!-- inactive-ok-file: LIT-556 — Unavailable: Cameron & Pierce (1994) is unread; described from the two meta-analyses that report it -->
-<!-- inactive-ok-file: LIT-545 THEORY-049 THEORY-154 — Proposed or Unavailable; named as neighbours, nothing here rests on them -->
+<!-- inactive-ok-file: THEORY-049 THEORY-154 — Proposed or Unavailable; named as neighbours, nothing here rests on them -->
 
 # THEORY-046: Expected engagement rewards lower later interest
 

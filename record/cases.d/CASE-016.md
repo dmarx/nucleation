@@ -21,7 +21,6 @@ summary: >-
 reported_in:
 - LIT-805
 ---
-<!-- inactive-ok-file: LIT-805 — Unavailable; set aside, and cited to say what was set aside with it -->
 
 # CASE-016: The Dual State
 

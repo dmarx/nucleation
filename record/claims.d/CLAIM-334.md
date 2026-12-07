@@ -36,7 +36,6 @@ summary: >-
   help, by [CLAIM-333](CLAIM-333.md).
 ---
 <!-- inactive-ok-file: THEORY-1314 — Proposed, Open, Deferred or new; cited from the reading of Jennings 2026 as open -->
-<!-- inactive-ok-file: LIT-1987 — Proposed, Open, Deferred or Unavailable; cited from the exchange "Assess SDT Coverage" of 2026-11-02 as open, works registered unread among them -->
 
 # CLAIM-334: Downward Granger causation is not intervention
 

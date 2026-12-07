@@ -52,7 +52,6 @@ summary: >-
   value function only partially. There is no application to data. That
   inefficiency can be a choice is the paper's premise, argued, not shown.
 ---
-<!-- inactive-ok-file: LIT-2076 — Unfetched; the unread paper this one stands in for, cited as open -->
 
 # THEORY-1401: Measured inefficiency can be rational slack
 

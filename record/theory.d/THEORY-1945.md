@@ -22,7 +22,6 @@ promote_when: >-
 source:
 - LIT-2700
 ---
-<!-- inactive-ok-file: LIT-2698 — Proposed or Deferred; filed from the exchange "Assess Depp Heard Abuse" or its readings, cited with its standing -->
 # THEORY-1945: Oppression burdens the virtue of the oppressed
 
 ## Source

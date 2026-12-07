@@ -44,7 +44,6 @@ summary: >-
 bears_on:
 - QUESTION-381
 ---
-<!-- inactive-ok-file: LIT-2043 — Unavailable and new; the unread original this neighbour stands in for, cited as open -->
 
 # THEORY-1433: Compliant mechanisms via topological derivative
 

@@ -30,8 +30,6 @@ summary: >-
   The central account of [LIT-2474](../literature.d/LIT-2474.md), skimmed in [NOTE-1825](../notes.d/NOTE-1825.md). Proposed
   until its promote_when is met.
 ---
-<!-- inactive-ok-file: LIT-2328 — Unfetched; the PNAS article, named in the proposal of 2026-11-22 -->
-<!-- inactive-ok-file: NOTE-1825 — filed from the exchange "luria experiment design", Proposed or Deferred; cited as filed alongside this entry -->
 
 # THEORY-1776: Verifier quality decides evolved constructions
 

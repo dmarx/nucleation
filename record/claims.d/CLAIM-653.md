@@ -67,12 +67,7 @@ summary: >-
   ([CASE-248](../cases.d/CASE-248.md)).
 ---
 <!-- inactive-ok-file: ARG-089 THEORY-1712 — Proposed; filed from the same exchange -->
-<!-- inactive-ok-file: NOTE-1747 NOTE-1793 — Skimmed; the reading filed from the same exchange -->
-<!-- inactive-ok-file: NOTE-1778 — Skimmed; the reading filed from the same exchange -->
-<!-- inactive-ok-file: LIT-2374 — Deferred; cited in the note of 2026-11-12 from the exchange of 2026-11-11 -->
 <!-- inactive-ok-file: ARG-095 CASE-248 — filed from the same exchange, Proposed -->
-<!-- inactive-ok-file: LIT-2372 LIT-2469 — Deferred; registered from the same exchange, unread -->
-<!-- inactive-ok-file: LIT-2389 until 2027-02-12 — Unavailable; a premise this entry depends on (`grounds`): no lawful copy was found when it was read on 2026-11-12; ask again whether a copy has appeared -->
 
 # CLAIM-653: Heaviest users set the content mainstream
 

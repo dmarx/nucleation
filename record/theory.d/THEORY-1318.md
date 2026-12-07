@@ -29,7 +29,7 @@ summary: >-
   terms). It does not rank the scales, test their validity, offer a
   criterion for need-hood, or take a side on the two-dimensional model.
 ---
-<!-- inactive-ok-file: THEORY-1311 LIT-1954 — Open, Proposed or Unfetched; neighbours cited as open -->
+<!-- inactive-ok-file: THEORY-1311 — Open, Proposed or Unfetched; neighbours cited as open -->
 
 # THEORY-1318: Most need scales measure satisfaction only
 

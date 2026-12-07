@@ -30,7 +30,7 @@ summary: >-
   The wording of the plan is the assistant's (Claude, in this session);
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: LIT-3538 LIT-3532 LIT-3531 LIT-1030 LIT-3540 THEORY-2475 THEORY-2443 — Deferred, Unfetched, Proposed or new; entries this filing cites as open -->
+<!-- inactive-ok-file: THEORY-2475 THEORY-2443 — Deferred, Unfetched, Proposed or new; entries this filing cites as open -->
 
 # LEAD-393: Compare the record's formal account of closure and production cycles with the recent formal and experimental work on organizational closure
 

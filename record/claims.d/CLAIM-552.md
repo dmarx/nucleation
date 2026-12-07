@@ -206,7 +206,6 @@ takes precedence is fixed jointly, not by the reliability concern alone.
 Bearing: an extension from a directed tolerance to an agreed one. The
 claim is unchanged. The wording of this note is the assistant's (Claude, in this session), reporting A's (ChatGPT's) text; adopting what it reports is the owner's call.
 
-<!-- inactive-ok-file: LIT-3260 — Proposed or Deferred; cited in the note of 2026-11-24 from the exchange 'Memes, Contracts, and Systemic Normativity', whatever its standing -->
 
 ## Note of 2026-12-06: the exchange "Contemporary Advertising Ecosystem", A5 §3
 

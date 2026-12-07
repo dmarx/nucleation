@@ -73,8 +73,7 @@ summary: >-
   until one is shown.
 ---
 <!-- inactive-ok-file: CLAIM-1490 — Proposed or new; cited in the note of 2026-11-28 on the exchange "Explain Questions Answer Game" -->
-<!-- inactive-ok-file: LIT-914 — Unavailable, unread; the flow literature, cited for the report this objection rests on and named as its weakest footing -->
-<!-- inactive-ok-file: CLAIM-872 THEORY-2208 THEORY-2207 LIT-3072 — new on 2026-11-22; the LEAD-054 search's readings, claim and registered works, cited in the dated note -->
+<!-- inactive-ok-file: CLAIM-872 THEORY-2208 THEORY-2207 — new on 2026-11-22; the LEAD-054 search's readings, claim and registered works, cited in the dated note -->
 
 # CLAIM-441: Flow tells against no-contest, no-valence
 

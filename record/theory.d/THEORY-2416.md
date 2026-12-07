@@ -39,7 +39,6 @@ summary: >-
   the assistant's (Claude, in this session); adopting it is the owner's
   call.
 ---
-<!-- inactive-ok-file: LIT-3357 — not in force; the unread source and the entries the expected account is read against, cited as not settled -->
 
 # THEORY-2416: Alignment should target standards fitting a system's social role, not preferences
 

@@ -61,7 +61,6 @@ summary: >-
 ---
 
 
-<!-- inactive-ok-file: LIT-3254 LIT-3251 — Proposed or Deferred; the owner's thesis, the companion claim and the works A42 cites, unread -->
 
 # CLAIM-1308: Access restrictions can condition individuation
 

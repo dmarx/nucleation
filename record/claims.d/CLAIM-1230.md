@@ -54,7 +54,7 @@ summary: >-
   is the owner's call.
 ---
 
-<!-- inactive-ok-file: ARG-248 LIT-3207 — Proposed, Deferred or Rejected; entries filed from the exchange 'Memes, Contracts, and Systemic Normativity' and held entries it is read against, cited whatever their standing -->
+<!-- inactive-ok-file: ARG-248 — Proposed, Deferred or Rejected; entries filed from the exchange 'Memes, Contracts, and Systemic Normativity' and held entries it is read against, cited whatever their standing -->
 
 # CLAIM-1230: Virality and generativity come apart
 

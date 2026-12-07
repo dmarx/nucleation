@@ -32,7 +32,6 @@ summary: >-
   lies; and its line between causation and constitution is simultaneity,
   which is sharp only at a fixed time resolution.
 ---
-<!-- inactive-ok-file: LIT-1925 LIT-1929 — Open, Proposed, Unfetched or Unavailable; cited as open -->
 
 # THEORY-1293: One intervention shows constituency, given levels
 

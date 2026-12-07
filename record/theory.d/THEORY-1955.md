@@ -31,7 +31,6 @@ summary: >-
   entitlement, not of contesting a decision. The wording is the
   reader's; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: LIT-2660 NOTE-2045 — Skimmed, Unfetched; cited with their standing, entries this reading bears on or files -->
 
 # THEORY-1955: Administrative burden is often a political choice
 

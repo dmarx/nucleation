@@ -36,7 +36,6 @@ summary: >-
   soliton held by no supply, running down slowly under weak loss. The
   wording is the reader's; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: LIT-2611 — Unavailable or Proposed; the work this stands in for, and a held reading of weak-loss decay -->
 
 # THEORY-1868: Vortex filaments carry NLS solitons
 

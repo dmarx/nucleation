@@ -62,7 +62,7 @@ summary: >-
   adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-942 LIT-493 — Proposed or Unavailable; the term this is stated in, the held claim on predicates, the stabilization claim filed with this, and Bicchieri's book -->
+<!-- inactive-ok-file: CLAIM-942 — Proposed or Unavailable; the term this is stated in, the held claim on predicates, the stabilization claim filed with this, and Bicchieri's book -->
 
 # CLAIM-1279: Norm, not prediction, when deviation is corrected
 

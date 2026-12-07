@@ -81,7 +81,6 @@ corroborates:
 bears_on:
 - QUESTION-432
 ---
-<!-- inactive-ok-file: LIT-2151 — Unavailable or new; cited from the reading of Coates et al. (2016) as open -->
 
 # THEORY-1492: Lasting exit needs resources and early linkage
 

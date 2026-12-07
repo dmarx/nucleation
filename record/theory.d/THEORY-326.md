@@ -53,7 +53,6 @@ summary: >-
 bounds:
 - CLAIM-406
 ---
-<!-- inactive-ok-file: LIT-1004 — Unavailable; the book, read only through its précis, named as what would settle this -->
 <!-- inactive-ok-file: THEORY-317 — Proposed; the précis-based account whose group condition this one shows is the systematic case only -->
 
 # THEORY-326: Hermeneutical injustice needs no powerless group

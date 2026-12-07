@@ -31,7 +31,6 @@ summary: >-
   patient autonomy and control over stimulation (57%), patient selection
   (39%), post-trial access (39%), personality and identity (30%).
 ---
-<!-- inactive-ok-file: NOTE-1755 — Skimmed; the reading filed from the same exchange -->
 
 # THEORY-1721: Adaptive DBS raises autonomy concerns
 

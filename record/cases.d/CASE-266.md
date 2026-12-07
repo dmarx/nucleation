@@ -46,7 +46,7 @@ summary: >-
   A's statement, not checked against a read source. Proposed because the
   construction is A's; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: THEORY-1507 NOTE-1950 — Proposed, Skimmed or new; the readings the construction uses and the claim it grounds -->
+<!-- inactive-ok-file: THEORY-1507 — Proposed, Skimmed or new; the readings the construction uses and the claim it grounds -->
 
 # CASE-266: Equal charge, different tokens
 

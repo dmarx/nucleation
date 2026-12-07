@@ -40,7 +40,6 @@ summary: >-
   traits can malfunction by the same standard. Conceptual, with a
   one-variable toy model.
 ---
-<!-- inactive-ok-file: LIT-536 — Unavailable; Moreno & Mossio's book, the source of the definitions criticized, cited as Barandiaran quotes it -->
 
 # NOTE-730: Barandiaran — Organizational Accounts of Malfunction
 

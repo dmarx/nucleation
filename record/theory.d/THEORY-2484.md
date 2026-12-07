@@ -37,7 +37,6 @@ summary: >-
   is the assistant's (Claude, in this session); adopting it is the
   owner's call.
 ---
-<!-- inactive-ok-file: LIT-3544 — Deferred or Proposed; the unread source and the held accounts the expected account is read against -->
 
 # THEORY-2484: The first computational model of autopoiesis depended on an unreported mechanism
 

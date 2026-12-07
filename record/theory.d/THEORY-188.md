@@ -53,7 +53,6 @@ summary: >-
 ---
 <!-- inactive-ok-file: CLAIM-817 — Proposed; the claim whose aside the note of 2026-11-22 sets against the chapter -->
 <!-- inactive-ok-file: THEORY-2172 — Proposed; the readings of 2026-11-22 cited in the notes -->
-<!-- inactive-ok-file: LIT-3041 — Deferred; registered and unread -->
 
 # THEORY-188: Hyperbolic geometry yields power laws, clustering
 

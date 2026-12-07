@@ -101,8 +101,6 @@ summary: >-
 <!-- inactive-ok-file: TERM-053 — Superseded by ADR-070 (conferral, TERM-103; grant, TERM-101); cited as the term of its time -->
 
 <!-- inactive-ok-file: CLAIM-276 CLAIM-281 THEORY-135 THEORY-141 — Proposed; claims this one complements and cites, and readings that corroborate it, nothing here rests on them -->
-<!-- inactive-ok-file: LIT-1206 LIT-1216 — Deferred; skimmed on 2026-10-29 and cited in the note of that date for the parts read, nothing here rests on them -->
-<!-- inactive-ok-file: LIT-1823 — Unfetched since 2026-10-29; Edmondson 1996, cited in the note of that date as not read, nothing here rests on it -->
 
 # CLAIM-359: Capture robustness lies in authority processes
 

@@ -42,7 +42,7 @@ summary: >-
   work sooner (the owner, 2026-12-02). The wording is the assistant's
   (Claude, in this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: LIT-3364 CLAIM-1430 — not in force; the unread source and the entries the expected account is read against, cited as not settled -->
+<!-- inactive-ok-file: CLAIM-1430 — not in force; the unread source and the entries the expected account is read against, cited as not settled -->
 
 # THEORY-2387: Where rewards change and can be influenced, no single notion of alignment is satisfactory
 

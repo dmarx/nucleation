@@ -116,7 +116,6 @@ summary: >-
   common attitudes, [CASE-104](../cases.d/CASE-104.md)); what is new is its place in a person's own
   organization.
 ---
-<!-- inactive-ok-file: LIT-1370 — Unavailable; works registered unread, or entries set aside, cited as such -->
 
 # CLAIM-415: Organized by a judgement no collective holds
 
@@ -276,7 +275,7 @@ unchanged.
 
 ## Note of 2026-11-24: the exchange "Memes, Contracts, and Systemic Normativity", U7/A8 and A10 §8
 
-<!-- inactive-ok-file: CLAIM-425 CLAIM-426 CLAIM-332 LIT-1394 — Proposed, Open or Unfetched; filed from or read against the exchange of 2026-11-24 -->
+<!-- inactive-ok-file: CLAIM-425 CLAIM-426 CLAIM-332 — Proposed, Open or Unfetched; filed from or read against the exchange of 2026-11-24 -->
 
 At U7 the owner asked to "apply this framework to probe the phrase 'I am
 whatever you say I am'". A8 found this claim and its neighbours ([LIT-1394](../literature.d/LIT-1394.md),

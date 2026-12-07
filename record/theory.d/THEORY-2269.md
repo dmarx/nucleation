@@ -40,7 +40,6 @@ summary: >-
   models. Its operative-cause definition assumes no feedback, which the
   constructive route is.
 ---
-<!-- inactive-ok-file: LIT-1940 — Unfetched; the model this paper restates -->
 
 # THEORY-2269: Scaffolds can impose Darwinian properties first
 

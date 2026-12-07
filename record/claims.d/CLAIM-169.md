@@ -56,7 +56,6 @@ bears_on:
 ---
 <!-- inactive-ok-file: CLAIM-156 CLAIM-162 — Proposed; the two routes that rest on this claim, open -->
 <!-- inactive-ok-file: THEORY-056 THEORY-062 — Proposed; named as the second axis of multiplicity this claim sets aside -->
-<!-- inactive-ok-file: LIT-591 — Unavailable; IFS, named as simultaneous parts, not leaned on -->
 <!-- inactive-ok-file: THEORY-067 — Proposed; the reading this claim is drawn from, with its untested mechanism stated -->
 
 # CLAIM-169: Desynchronized valuation produces interests
@@ -120,6 +119,6 @@ interests. No status change.
 
 ## Note of 2026-11-26: the exchange "Alignment consequences brainstorm" (ChatGPT, U12–A21)
 
-<!-- inactive-ok-file: CLAIM-1352 CLAIM-1454 LIT-3273 — Proposed or Deferred; filed and registered from the exchange of 2026-11-26 -->
+<!-- inactive-ok-file: CLAIM-1352 CLAIM-1454 — Proposed or Deferred; filed and registered from the exchange of 2026-11-26 -->
 
 A21 §4 cites this claim accurately: "drawing on George Ainslie, proposes that distinct interests can arise when valuations diverge across temporal horizons", and "This is a specific mechanism, and the claim remains Proposed." It then asks the general question this claim answers for one mechanism, "Under what conditions does a newly consequential evaluative distinction become a maintained organizational process?", and proposes a second mechanism, mutually supporting discrimination, valuation, action and learning ([CLAIM-1352](CLAIM-1352.md), A's), mapped to Hidi and Renninger's four phases ([LIT-3273](../literature.d/LIT-3273.md), unread). Its model carries the coupling and not the role of support ([CLAIM-1454](CLAIM-1454.md)). Bearing: complementary; the two mechanisms individuate interests differently, this one by where valuations cross, A21's by what sustains a valuation. No change of status or statement.

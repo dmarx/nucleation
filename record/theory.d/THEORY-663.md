@@ -43,7 +43,6 @@ summary: >-
 ---
 
 <!-- inactive-ok-file: LIT-503 — Proposed: Curry 2016, the statement of morality-as-cooperation; cited for the exchange domain it takes from Trivers -->
-<!-- inactive-ok-file: LIT-495 — Unavailable: Alexander 1987, The Biology of Moral Systems; cited as building moral systems on the indirect reciprocity this paper anticipates -->
 
 # THEORY-663: Reciprocal altruism can evolve between non-kin
 

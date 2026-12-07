@@ -25,7 +25,6 @@ summary: >-
   Crawford and Joler (2018), read in [NOTE-1917](../notes.d/NOTE-1917.md). AI as extraction;
   transparency not enough. A stand-in for [LIT-2593](../literature.d/LIT-2593.md).
 ---
-<!-- inactive-ok-file: LIT-2593 — filed from the exchange "Analyze technological civilization trap" or its readings of 2026-11-13, Unavailable -->
 
 # THEORY-1854: AI devices rest on planetary extraction
 

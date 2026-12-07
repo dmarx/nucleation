@@ -62,7 +62,6 @@ summary: >-
   coexistence means each species recovers from low density; neutral
   models are ρ = 1 with equal κ.
 ---
-<!-- inactive-ok-file: LIT-1826 LIT-1219 — Unfetched and Unavailable; the 1990 paper the source stands in for, and the 2000 review it cites, not read -->
 
 # THEORY-2287: Coexistence needs fitness ratio within overlap
 

@@ -31,7 +31,7 @@ summary: >-
   Named in [CLAIM-332](../claims.d/CLAIM-332.md). Filed by the backlog audit of 2026-11-19.
 ---
 <!-- inactive-ok-file: CLAIM-332 — Proposed; cited in the backlog audit of 2026-11-19 -->
-<!-- inactive-ok-file: NOTE-2396 NOTE-2412 NOTE-2411 CLAIM-1022 CLAIM-1052 — new; filed by the lead run of 2026-11-23 -->
+<!-- inactive-ok-file: CLAIM-1022 CLAIM-1052 — new; filed by the lead run of 2026-11-23 -->
 
 # LEAD-188: Find production testimony of how the fan redub reached the reshoot, and compare a circulation-network model with the list of identifiable contributions
 

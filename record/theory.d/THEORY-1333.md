@@ -51,9 +51,7 @@ summary: >-
 bounds:
 - CLAIM-334
 ---
-<!-- inactive-ok-file: NOTE-1535 — Proposed, Open, Deferred, Unfetched, Unavailable or new; cited as open -->
 <!-- inactive-ok-file: THEORY-1314 — Proposed; the reading of Jennings 2026 this corrects -->
-<!-- inactive-ok-file: LIT-1993 LIT-1987 — Unavailable or Unfetched; the book and paper the entry summarizes -->
 
 # THEORY-1333: Large-scale contexts constrain without new powers
 

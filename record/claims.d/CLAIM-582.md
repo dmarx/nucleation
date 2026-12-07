@@ -223,7 +223,6 @@ of the original demands needs a change of model. No status change.
 
 ## Note of 2026-11-24: the exchange 'Memes, Contracts, and Systemic Normativity', A11 and A13
 
-<!-- inactive-ok-file: LIT-3215 — Deferred; registered from the exchange of 2026-11-24, unread -->
 
 The exchange's integrating principle comes in two wordings. A11 §18: "A
 constraint does not merely prevent something from occurring. By

@@ -104,7 +104,6 @@ draws_on:
 <!-- inactive-ok-file: CLAIM-553 — Proposed; cited in the note of 2026-11-07 -->
 <!-- inactive-ok-file: CLAIM-620 — filed from the same exchange, Proposed -->
 <!-- inactive-ok-file: THEORY-841 — Proposed; Hayek's argument and James et al.'s bidirectionality, cited as readings that bear on the term, nothing rests on them -->
-<!-- inactive-ok-file: LIT-1321 LIT-1328 — Unavailable; Scott and Lan, named as works the term's sources lean on that no lawful copy reached -->
 
 # TERM-064: legibility
 

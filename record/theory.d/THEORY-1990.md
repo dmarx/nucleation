@@ -32,7 +32,6 @@ summary: >-
   (a note on that term). The wording is the reader's; adopting it is the
   owner's call.
 ---
-<!-- inactive-ok-file: NOTE-2076 — Skimmed; the reading -->
 
 # THEORY-1990: Subsistence is a basic right like security
 

@@ -23,7 +23,6 @@ summary: >-
   From the record's Deferred and Unfetched works. Filed by the backlog
   audit of 2026-11-19.
 ---
-<!-- inactive-ok-file: LIT-2671 LIT-2690 LIT-2714 LIT-2751 — Proposed, Unfetched; cited in the backlog audit of 2026-11-19 -->
 
 # LEAD-150: Read the works on bidirectional violence
 

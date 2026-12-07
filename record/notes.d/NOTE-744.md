@@ -30,7 +30,6 @@ summary: >-
   selecting algorithm, as open and lists five possible answers.
 ---
 <!-- inactive-ok-file: THEORY-040 — Open, Proposed or Deferred; the questions and claims this reading bears on, named and not leaned on -->
-<!-- inactive-ok-file: LIT-1003 LIT-1006 — Unavailable, unread or read in the same batch; named as related analyses -->
 
 # NOTE-744: Noggle — The Ethics of Manipulation
 

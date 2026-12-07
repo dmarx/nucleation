@@ -39,7 +39,6 @@ summary: >-
 bears_on:
 - QUESTION-299
 ---
-<!-- inactive-ok-file: LIT-1747 — Unavailable; the works, notes, questions and claims the reading cites, cited with their standing -->
 
 # THEORY-1567: Significance, persistence, contingency multiply
 

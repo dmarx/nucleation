@@ -54,7 +54,6 @@ summary: >-
   Explained"); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: LIT-3333 LIT-3336 LIT-3338 LIT-3344 — Proposed, Deferred, Unfetched or new; filed or cited in the filing of 2026-11-28 from the exchange "Hyper Palatable Foods Explained" -->
 
 # CLAIM-1553: A response's effect on the problem reported and its effect on future reporting are separate
 

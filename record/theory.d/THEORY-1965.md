@@ -37,7 +37,6 @@ summary: >-
   regime) and [QUESTION-480](../questions.d/QUESTION-480.md) (authority that owes no account). The
   wording is the reader's; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: NOTE-2050 — Skimmed; the reading -->
 
 # THEORY-1965: Property allocates authority, so needs justifying
 

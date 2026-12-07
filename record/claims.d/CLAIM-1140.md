@@ -148,4 +148,3 @@ it reports is the owner's call.
 
 <!-- inactive-ok-file: CASE-388 — Proposed or Deferred; cited in the note of 2026-11-24 from the exchange 'Memes, Contracts, and Systemic Normativity', whatever its standing -->
 
-<!-- inactive-ok-file: LIT-3257 — Proposed or Deferred; cited in the note of 2026-11-24 from the exchange 'Memes, Contracts, and Systemic Normativity' (A1–A6), whatever its standing -->

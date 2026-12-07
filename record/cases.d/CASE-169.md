@@ -65,8 +65,6 @@ summary: >-
 bears_on:
 - QUESTION-257
 ---
-<!-- inactive-ok-file: LIT-1598 LIT-1620 — Unavailable since 2026-10-29; Jeffery's works, sources of particulars kept as the exchange's, cited in the note of that date as not reached -->
-<!-- inactive-ok-file: LIT-1832 — Unfetched since 2026-10-29; Bancoult No 1, cited in the note of that date as not read, nothing here rests on it -->
 
 # CASE-169: The Chagossians, 1965 to now
 

@@ -39,7 +39,7 @@ summary: >-
   is the assistant's (Claude, in this session); adopting it is the
   owner's call.
 ---
-<!-- inactive-ok-file: LIT-3557 CLAIM-870 CLAIM-871 — Deferred or Proposed; the unread source and the entries the expected account is read against -->
+<!-- inactive-ok-file: CLAIM-870 CLAIM-871 — Deferred or Proposed; the unread source and the entries the expected account is read against -->
 
 # THEORY-2494: Game of Life gliders admit an autopoietic analysis of their domain of interactions
 

@@ -44,7 +44,6 @@ summary: >-
   2026-11-19.
 ---
 <!-- inactive-ok-file: CLAIM-890 — new; this lead's study, finding and reading -->
-<!-- inactive-ok-file: LIT-488 — Unavailable; the reading that could change the planning verdict -->
 <!-- inactive-ok-file: CLAIM-024 CLAIM-174 CLAIM-487 — Proposed; cited in the backlog audit of 2026-11-19 -->
 
 # LEAD-089: Model Northstar with control and metacontrol mechanisms alone and then with a will-organization over them, price the difference, and set planning, control and institutional theory beside the account

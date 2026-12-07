@@ -41,7 +41,7 @@ summary: >-
   2026-12-02). The wording is the assistant's (Claude, in this session);
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: LIT-3546 THEORY-072 THEORY-2220 THEORY-658 — Deferred or Proposed; the unread source and the held accounts the expected account is read against -->
+<!-- inactive-ok-file: THEORY-072 THEORY-2220 THEORY-658 — Deferred or Proposed; the unread source and the held accounts the expected account is read against -->
 
 # THEORY-2479: Constraint closure is not fixed independently of how the system is decomposed
 

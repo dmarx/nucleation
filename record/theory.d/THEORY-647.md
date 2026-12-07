@@ -47,7 +47,6 @@ summary: >-
   collapses the model back to the Lockean one, the author calls it
   "crude", and knowledge is set aside.
 ---
-<!-- inactive-ok-file: LIT-171 — Unavailable; a neighbour on credence and belief, not engaged -->
 
 # THEORY-647: Ultraclose credence dissolves the lottery paradox
 

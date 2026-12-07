@@ -122,7 +122,6 @@ summary: >-
 <!-- inactive-ok-file: CLAIM-603 — Proposed; cited in the note of 2026-12-06 -->
 <!-- inactive-ok-file: TERM-124 — filed with this claim, Proposed -->
 <!-- inactive-ok-file: CASE-257 — Proposed; the record's entries this claim joins or sets beside, cited with their standing -->
-<!-- inactive-ok-file: LIT-2531 until 2027-02-13 — Unavailable; Goodin, whose principle the obligation clause is conditional on; ask again whether a lawful copy has appeared -->
 
 # CLAIM-690: Control of terms sorts dependence, not magnitude
 
@@ -240,7 +239,7 @@ pair in a toy model. What would go against it is (a) in `defeated_if`.
 
 ## Note of 2026-11-26: the exchange "Alignment consequences brainstorm" (ChatGPT, U2–A4, U3–A5)
 
-<!-- inactive-ok-file: CLAIM-1364 LIT-3270 — filed from the exchange of 2026-11-26, Proposed, Deferred or Open -->
+<!-- inactive-ok-file: CLAIM-1364 — filed from the exchange of 2026-11-26, Proposed, Deferred or Open -->
 
 A4 §10 cites this claim accurately: "what distinguishes different forms of
 dependence is not merely their magnitude, but who controls the terms

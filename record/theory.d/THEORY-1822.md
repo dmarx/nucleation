@@ -24,7 +24,6 @@ promote_when: >-
 summary: >-
   Wardrope (2019), skimmed in [NOTE-1898](../notes.d/NOTE-1898.md) as a stand-in for Wardrope 2020. Community value extends, not replaces, members' value; respect is owed to fellow members and to the community as such.
 ---
-<!-- inactive-ok-file: NOTE-1898 — filed from the exchange "About Plantation Paradise" (2026-11-12), Skimmed -->
 
 # THEORY-1822: Land Ethic extends value to communities
 

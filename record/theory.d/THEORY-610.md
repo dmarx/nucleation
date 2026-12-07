@@ -41,7 +41,6 @@ summary: >-
   Ramsey sentences and the Newman objection belong to later work.
 ---
 <!-- inactive-ok-file: THEORY-594 THEORY-690 — Proposed; named as later or analogous accounts, not leaned on -->
-<!-- inactive-ok-file: LIT-342 — Unavailable; named as the later ontic turn, not leaned on -->
 
 # THEORY-610: Structure, not ontology, survives theory change
 

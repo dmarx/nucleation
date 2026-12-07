@@ -46,7 +46,6 @@ summary: >-
   "mental health" defence of early surgery, hold that errors of commission
   and omission are not symmetric, and invoke Feinberg's "right in trust".
 ---
-<!-- inactive-ok-file: NOTE-1799 — Skimmed; the reading filed from the same exchange -->
 
 # THEORY-1671: Child genital surgery only if strictly necessary
 

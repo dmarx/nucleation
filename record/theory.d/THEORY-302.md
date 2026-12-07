@@ -40,7 +40,6 @@ summary: >-
   vision, is the author's speculation.
 ---
 <!-- inactive-ok-file: THEORY-069 — Proposed; the later coordination-dynamics account and the claim that names the term, open -->
-<!-- inactive-ok-file: LIT-902 LIT-907 — Unavailable; Kelso et al. and Bernstein, named for lineage -->
 
 # THEORY-302: Action is controlled via coordinative structures
 

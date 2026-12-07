@@ -32,7 +32,6 @@ summary: >-
   what the pair is while dancing, and only after that whether it is a
   self.
 ---
-<!-- inactive-ok-file: LIT-902 — Unavailable; Kelso et al. 1984, named as the source of the signature, unread and not leaned on -->
 
 # CASE-046: A partner-dancing couple
 

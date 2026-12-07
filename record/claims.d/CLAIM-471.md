@@ -129,7 +129,6 @@ summary: >-
 ---
 <!-- inactive-ok-file: CASE-387 THEORY-2281 CLAIM-510 — new or Proposed; the case LEAD-164 filed, its reading, and the claim it bears on -->
 <!-- inactive-ok-file: CLAIM-473 — Proposed or new; the claims this rests on and sits beside, cited as open -->
-<!-- inactive-ok-file: LIT-1660 LIT-1639 — Deferred; registered from the exchange, unread, cited for what they are standardly cited for -->
 <!-- ref::uses-file: TERM-093 — the "correspondences among local descriptions" that measurement estimates and adaptive apparatuses revise, held apart from physical coupling, are TERM-093's correspondence structure, held as discovered or adapted -->
 
 # CLAIM-471: Gluing alone yields no physical relations

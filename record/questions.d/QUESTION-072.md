@@ -61,7 +61,6 @@ summary: >-
   The question asks whether that happens, and whether it is a wrong in
   Fricker's sense or only a bias in what persists.
 ---
-<!-- inactive-ok-file: LIT-1004 — Unavailable; the reading this question was filed ahead of, read only in the author's précis -->
 <!-- inactive-ok-file: THEORY-326 — Proposed; the accounts filed 2026-10-14 from Fricker's own papers, named in a dated note -->
 <!-- inactive-ok-file: THEORY-317 — Proposed; the account filed from the précis, answering part 2 in definitional terms, not settled -->
 <!-- inactive-ok-file: CLAIM-181 THEORY-864 THEORY-834 — Proposed; cited in the note of 2026-10-21, nothing here rests on them -->

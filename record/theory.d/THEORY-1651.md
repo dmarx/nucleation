@@ -36,7 +36,6 @@ summary: >-
   9.1%; CoRL 2.4% to 6.5%; EMNLP about 16.9%) but not in Nature-portfolio
   reviews.
 ---
-<!-- inactive-ok-file: NOTE-1757 — Skimmed; the reading filed from the same exchange -->
 
 # THEORY-1651: Up to 17% of ML reviews were LLM-modified
 

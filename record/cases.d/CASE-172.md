@@ -52,7 +52,6 @@ draws_on:
 
 <!-- inactive-ok-file: CLAIM-1927 CLAIM-1912 — new, filed from the exchange "Contemporary Advertising Ecosystem" -->
 <!-- inactive-ok-file: THEORY-151 — Proposed; the decision this entry's draws_on first applies and the readings it draws on, cited as open; nothing here rests on their being settled -->
-<!-- inactive-ok-file: LIT-1609 — Deferred; its introduction read on 2026-10-29 and cited in the note of that date for that part, nothing here rests on it -->
 
 # CASE-172: US federal science cuts, 2025–2026
 

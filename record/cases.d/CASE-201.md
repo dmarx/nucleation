@@ -49,7 +49,6 @@ summary: >-
   filer's, from A's fixed-material resource model; adopting it is the
   owner's call.
 ---
-<!-- inactive-ok-file: LIT-2025 — Unfetched; the 2026 study A cites for the packing–load trade-off, unread and its identification unconfirmed, named only as A's citation -->
 
 # CASE-201: Fixed material, variable usable capacity
 

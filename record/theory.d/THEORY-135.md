@@ -53,7 +53,6 @@ corroborates:
 - CLAIM-060
 - CLAIM-359
 ---
-<!-- inactive-ok-file: NOTE-1758 — Skimmed; the reading filed from the same exchange -->
 <!-- inactive-ok-file: THEORY-141 — Proposed; cited for context or as the source of this reading, nothing here rests on its being settled -->
 
 # THEORY-135: Multicellularity is a cheater-suppression system

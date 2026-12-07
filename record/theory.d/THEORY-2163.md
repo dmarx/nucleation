@@ -40,7 +40,6 @@ summary: >-
   approach is algebraic, u ∝ t^(−1/2) (the reader's derivation; the paper
   states no rate).
 ---
-<!-- inactive-ok-file: LIT-3017 — Deferred, registered 2026-11-21 from this reading, unread -->
 
 # THEORY-2163: Fisher singularities cause learning plateaus
 

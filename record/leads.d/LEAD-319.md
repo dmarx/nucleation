@@ -23,7 +23,7 @@ summary: >-
   Offered on 2026-11-26 in filing [CLAIM-1447](../claims.d/CLAIM-1447.md): Goffman's audience segregation is the classical source of the audience management that [CLAIM-317](../claims.d/CLAIM-317.md) states and [CLAIM-1447](../claims.d/CLAIM-1447.md) reads as control of the cover, and the record holds only Forms of Talk ([LIT-780](../literature.d/LIT-780.md)), Unavailable. The wording is the assistant's (Claude, in this session);
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1447 LIT-3278 THEORY-2323 — new or Proposed; the entries this lead would advance and the works it names -->
+<!-- inactive-ok-file: CLAIM-1447 THEORY-2323 — new or Proposed; the entries this lead would advance and the works it names -->
 
 # LEAD-319: Read Goffman's The Presentation of Self in Everyday Life for audience segregation
 

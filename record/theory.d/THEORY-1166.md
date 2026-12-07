@@ -32,7 +32,7 @@ summary: >-
   share (note 1), cases chosen to illustrate it, and its rival [THEORY-666](THEORY-666.md).
 ---
 <!-- inactive-ok-file: THEORY-628 THEORY-666 — Proposed; the account this is split from, which holds the question whether the argument is right, and its rival -->
-<!-- inactive-ok-file: THEORY-2443 NOTE-2435 — new or Unfetched; cited in the note of 2026-12-04 -->
+<!-- inactive-ok-file: THEORY-2443 — new or Unfetched; cited in the note of 2026-12-04 -->
 
 # THEORY-1166: Graded norms need adaptivity, not autopoiesis
 

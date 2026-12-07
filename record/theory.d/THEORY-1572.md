@@ -42,7 +42,7 @@ summary: >-
 bears_on:
 - QUESTION-301
 ---
-<!-- inactive-ok-file: CLAIM-491 LIT-1759 — Proposed or Unavailable; the works, notes, questions and claims the reading cites, cited with their standing -->
+<!-- inactive-ok-file: CLAIM-491 — Proposed or Unavailable; the works, notes, questions and claims the reading cites, cited with their standing -->
 
 # THEORY-1572: We are essentially embodied wills
 

@@ -68,7 +68,6 @@ summary: >-
 ---
 <!-- inactive-ok-file: CLAIM-009 THEORY-013 — Proposed; open, and cited as open: the claim, argument or reading is under test, not settled -->
 <!-- inactive-ok-file: CLAIM-073 — Rejected; answered or abandoned, and cited as the history this entry answers -->
-<!-- inactive-ok-file: LIT-316 — Unavailable; the work is unread here, cited as what the exchange or manuscript cites and not leaned on -->
 
 # CLAIM-041: Order effects do not prove nonclassicality
 

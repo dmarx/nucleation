@@ -60,7 +60,6 @@ complements:
 ---
 <!-- inactive-ok-file: THEORY-2268 CLAIM-988 — Proposed; Leffler's reading and reading (c) of the constitutivism test, filed for LEAD-158 -->
 <!-- inactive-ok-file: THEORY-1822 — Proposed, filed 2026-11-12 -->
-<!-- inactive-ok-file: LIT-1915 — Unavailable; Letiche and Moriceau, cited from its abstract as a doubt in this claim's direction -->
 
 # CLAIM-075: Viability does not settle what ought to persist
 

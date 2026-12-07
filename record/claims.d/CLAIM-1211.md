@@ -60,7 +60,6 @@ summary: >-
 ---
 <!-- inactive-ok-file: CLAIM-1343 — not in force; named in the line-hygiene history note as relation targets -->
 
-<!-- inactive-ok-file: LIT-3218 — Proposed, Deferred or new; filed or registered with the exchange 'Memes, Contracts, and Systemic Normativity', cited whatever their standing -->
 
 # CLAIM-1211: Emergency regimes are cheaper to enter than leave
 

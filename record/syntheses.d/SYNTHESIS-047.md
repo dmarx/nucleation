@@ -70,7 +70,6 @@ integrates:
 - QUESTION-440
 ---
 <!-- inactive-ok-file: ARG-067 ARG-075 CASE-222 CLAIM-157 CLAIM-161 CLAIM-167 CLAIM-170 CLAIM-327 CLAIM-367 CLAIM-417 CLAIM-426 CLAIM-544 CLAIM-613 CLAIM-620 SYNTHESIS-030 SYNTHESIS-036 SYNTHESIS-040 SYNTHESIS-041 TERM-063 TERM-086 THEORY-447 — Proposed; components and citations, with their standing -->
-<!-- inactive-ok-file: QUESTION-290 — Answered, by CLAIM-328; integrated with that standing -->
 <!-- inactive-ok-file: CASE-028 CLAIM-427 SYNTHESIS-001 SYNTHESIS-004 — Superseded; CASE-028 by CASE-006 and SYNTHESIS-001 by CLAIM-615, cited as such and not integrated, CLAIM-427 as QUESTION-276 cites it, SYNTHESIS-004 as an earlier account that named CLAIM-329 -->
 
 # SYNTHESIS-047: Collectives persist by transmission, not likeness

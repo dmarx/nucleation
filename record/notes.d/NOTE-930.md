@@ -40,7 +40,6 @@ summary: >-
   to the whole space with Lipschitz constant at most C(log n)^{1/2} times
   the original.
 ---
-<!-- inactive-ok-file: LIT-1161 — Unavailable; Bourgain, named where the checked observation says so -->
 
 # NOTE-930: Johnson & Lindenstrauss — extensions of Lipschitz mappings into a Hilbert space
 

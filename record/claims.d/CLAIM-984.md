@@ -93,7 +93,7 @@ agrees; the claim stays Proposed. The note names the reading as evidence,
 so [THEORY-2262](../theory.d/THEORY-2262.md) gains a `corroborates` edge to this claim ([ADR-093](../decisions.d/ADR-093.md)).
 
 ## Note of 2026-11-25: Martin-Löf, read
-<!-- inactive-ok-file: THEORY-2307 NOTE-2419 CLAIM-1289 — Proposed or Skimmed; filed for LEAD-215 -->
+<!-- inactive-ok-file: THEORY-2307 CLAIM-1289 — Proposed or Skimmed; filed for LEAD-215 -->
 
 A parallel on another axis (no edge), from Martin-Löf ([THEORY-2307](../theory.d/THEORY-2307.md);
 [NOTE-2419](../notes.d/NOTE-2419.md)). The book separates a set, given by rules that form its

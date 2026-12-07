@@ -62,7 +62,7 @@ summary: >-
   the assistant's (Claude, in this session), and adopting them is the
   owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1394 CLAIM-1369 CLAIM-1068 TERM-186 LIT-3310 — Proposed, or cited for its design; the hypotheses this trial tests and the measures it borrows, cited on 2026-11-26 -->
+<!-- inactive-ok-file: CLAIM-1394 CLAIM-1369 CLAIM-1068 TERM-186 — Proposed, or cited for its design; the hypotheses this trial tests and the measures it borrows, cited on 2026-11-26 -->
 
 # LEAD-307: Pilot logical cooling with ghost retrieval on one research line: a retention field independent of standing, working views that stand in for tiers without moving files, a catalogue of cooled entries, and a log of every recovery
 

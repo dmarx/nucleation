@@ -16,7 +16,6 @@ summary: >-
   same selectivity that makes retrieval cheap can make the evidence a judgement
   sees depend on where it started.
 ---
-<!-- inactive-ok-file: LIT-1078 — Unavailable; held without a reading, cited for what it would be read for, not leaned on -->
 
 # QUESTION-109: When does cue-dependent retrieval make bounded reasoning better, and when does it produce anchoring, path dependence or entrenchment?
 

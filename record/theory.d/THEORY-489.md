@@ -31,7 +31,6 @@ summary: >-
 corroborates:
 - CLAIM-049
 ---
-<!-- inactive-ok-file: LIT-768 — Unavailable; Bartlett's serial reproduction, named as the experimental lineage, not leaned on -->
 
 # THEORY-489: Iterated learners converge to positive linear
 

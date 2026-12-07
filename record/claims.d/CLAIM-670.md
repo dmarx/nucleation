@@ -177,7 +177,6 @@ No status changes.
 
 ## Note of 2026-11-24: the exchange 'Memes, Contracts, and Systemic Normativity', A22
 
-<!-- inactive-ok-file: LIT-3228 LIT-2742 — Proposed, Deferred or Unfetched; the hold-up paper registered on 2026-11-24, the held claim on exploited commitment, the fallback claim filed with this, and Hart and Moore -->
 
 A22 §7 (ChatGPT, 2026-11-24) cites this claim correctly for the first of
 "two directions of dependency exploitation": "Provider exploits recipient

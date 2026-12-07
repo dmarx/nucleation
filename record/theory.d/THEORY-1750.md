@@ -26,7 +26,6 @@ summary: >-
   The central account of [LIT-2490](../literature.d/LIT-2490.md), skimmed in [NOTE-1885](../notes.d/NOTE-1885.md). Proposed
   until its promote_when is met.
 ---
-<!-- inactive-ok-file: NOTE-1885 — filed from the exchange "luria experiment design", Proposed or Deferred; cited as filed alongside this entry -->
 
 # THEORY-1750: Graceful extensibility patterns found in Fyra
 

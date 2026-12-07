@@ -48,7 +48,6 @@ summary: >-
   translation case, which is [CLAIM-258](CLAIM-258.md)'s reading and is interpretive.
 ---
 <!-- inactive-ok-file: CLAIM-258 CLAIM-212 CLAIM-091 — Proposed; the objection this case was split from, the reply that reads it as a report case, and the compensation claim the objection applies it through, cited as open -->
-<!-- inactive-ok-file: LIT-778 — Unavailable; Torgersen, unread here, named as where the quantitative question lies and not leaned on -->
 
 # CLAIM-323: Renderings need not be garblings of the source
 

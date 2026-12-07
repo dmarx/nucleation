@@ -31,7 +31,7 @@ summary: >-
   this session); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: ARG-258 ARG-259 CLAIM-1266 CLAIM-1301 CLAIM-1313 LIT-3201 LIT-3203 LIT-3249 LIT-3255 — Proposed, Deferred or Rejected; filed or cited in the filing of the exchange 'Memes, Contracts, and Systemic Normativity', whatever their standing -->
+<!-- inactive-ok-file: ARG-258 ARG-259 CLAIM-1266 CLAIM-1301 CLAIM-1313 — Proposed, Deferred or Rejected; filed or cited in the filing of the exchange 'Memes, Contracts, and Systemic Normativity', whatever their standing -->
 
 # LEAD-253: Read originalism's, unitary executive theory's and conservatism's defenders in their own statements, to check the strawman marks on the exchange's three critiques and the three objections filed against them
 

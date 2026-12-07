@@ -43,7 +43,6 @@ summary: >-
 bears_on:
 - QUESTION-302
 ---
-<!-- inactive-ok-file: LIT-1732 NOTE-1283 — Skimmed or Unavailable; the works, notes, questions and claims the reading cites, cited with their standing -->
 
 # THEORY-1601: Planarian memory may survive decapitation
 

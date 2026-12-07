@@ -33,7 +33,6 @@ summary: >-
   Golden Rule, from intrinsic value, from moral risk, and the expressive
   argument against selective abortion).
 ---
-<!-- inactive-ok-file: NOTE-1788 — Skimmed; the reading filed from the same exchange -->
 
 # THEORY-1696: Abortion's wrongness is apart from its legality
 

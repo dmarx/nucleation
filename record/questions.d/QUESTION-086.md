@@ -39,7 +39,7 @@ summary: >-
   removal.
 ---
 <!-- inactive-ok-file: THEORY-1658 — Proposed; cited in the note of 2026-11-12 from the exchange of 2026-11-11 -->
-<!-- inactive-ok-file: NOTE-2435 THEORY-2443 LIT-1030 — new or Unfetched; cited in the note of 2026-12-04 -->
+<!-- inactive-ok-file: THEORY-2443 — new or Unfetched; cited in the note of 2026-12-04 -->
 <!-- inactive-ok-file: CASE-356 — new; the comparison case and the reading of LIT-2462, cited in the note of 2026-11-22 -->
 <!-- inactive-ok-file: THEORY-071 — Proposed or Unavailable; open claims, unread works and readings cited as open, nothing here rests on their being settled -->
 

@@ -64,7 +64,6 @@ summary: >-
 corroborates:
 - CLAIM-600
 ---
-<!-- inactive-ok-file: LIT-2140 — Unavailable, Proposed or new; cited from the reading of Evans (1996) as open -->
 
 # THEORY-1487: State–society synergy can be constructed
 

@@ -32,7 +32,6 @@ summary: >-
   From the record's Deferred and Unfetched works. Filed by the backlog
   audit of 2026-11-19.
 ---
-<!-- inactive-ok-file: LIT-1318 LIT-1401 LIT-1422 LIT-2440 LIT-2453 LIT-2532 LIT-2659 — Unfetched; cited in the backlog audit of 2026-11-19 -->
 
 # LEAD-074: Read the works on manipulation and outside governance
 

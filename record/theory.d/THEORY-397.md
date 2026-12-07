@@ -33,7 +33,6 @@ summary: >-
   being zero-mean. It says nothing about maps that go up in dimension or are
   followed by a threshold.
 ---
-<!-- inactive-ok-file: LIT-1158 — Unavailable; the fly paper, named as the case this account does not cover -->
 
 # THEORY-397: Random projections keep distances within 1 ± ε
 

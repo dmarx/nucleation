@@ -63,7 +63,6 @@ summary: >-
   alone.
 ---
 <!-- inactive-ok-file: CLAIM-491 THEORY-1114 — Proposed, Open or Deferred; the thesis objected to, its question, an unread work and a reading named as an example -->
-<!-- inactive-ok-file: LIT-1683 — Unavailable; Sober and Wilson, named for the objection's lineage and read at second hand in Stich (NOTE-1282), nothing here rests on it -->
 
 # CLAIM-492: Self-interest by definition rules nothing out
 

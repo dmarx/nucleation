@@ -39,7 +39,6 @@ summary: >-
   An advocate's survey, argued and not tested.
 ---
 <!-- inactive-ok-file: THEORY-411 — Proposed; related or rival accounts named in Connections, nothing here rests on their being settled -->
-<!-- inactive-ok-file: LIT-186 — Unavailable; a related work named by the reading, not leaned on for its content -->
 
 # THEORY-467: Rule-consequentialism doesn't collapse into act
 

@@ -36,7 +36,6 @@ source:
 - LIT-2693
 ---
 <!-- unresolved-ok-file: THEORY-tmpu7a06 — removed at the reconciliation of 2026-11-18; named for provenance -->
-<!-- inactive-ok-file: LIT-2663 LIT-2697 — Proposed or Deferred; filed from the exchange "Assess Depp Heard Abuse" or its readings, cited with its standing -->
 # THEORY-1934: Lefebvre's model yields two ethical systems
 
 ## Source

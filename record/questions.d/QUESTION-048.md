@@ -32,7 +32,7 @@ summary: >-
 ---
 <!-- inactive-ok-file: CLAIM-003 — Proposed; the compartmented-access claim this question bears on, its line reopened on 2026-10-23 -->
 <!-- inactive-ok-file: THEORY-298 — Proposed; the COGITATE readings, cited for the kind of evidence they are -->
-<!-- inactive-ok-file: THEORY-091 LIT-3097 LIT-3093 LIT-3091 THEORY-2229 THEORY-2227 THEORY-2228 LIT-3090 LIT-3092 LIT-3088 LIT-3095 LIT-3096 — Proposed, Deferred or Unfetched; readings and registrations of LEAD-112, cited in the note of 2026-11-22 -->
+<!-- inactive-ok-file: THEORY-091 THEORY-2229 THEORY-2227 THEORY-2228 — Proposed, Deferred or Unfetched; readings and registrations of LEAD-112, cited in the note of 2026-11-22 -->
 
 # QUESTION-048: What can report, no-report, deficit and architectural evidence each establish about experience as opposed to access, and does any of it survive in a system that lacks cortex or biology?
 

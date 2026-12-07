@@ -51,7 +51,6 @@ bounds:
 - CLAIM-342
 ---
 <!-- inactive-ok-file: THEORY-143 — Proposed; the claim and accounts this model bears on, cited as open -->
-<!-- inactive-ok-file: LIT-751 — Unavailable; Holman and Bruner's unread model, named for contrast -->
 
 # THEORY-855: Selective sharing misleads policymakers
 

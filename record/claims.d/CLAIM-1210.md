@@ -66,7 +66,7 @@ summary: >-
   [CLAIM-1212](CLAIM-1212.md) (an operative obligation is not thereby owed).
 ---
 
-<!-- inactive-ok-file: CLAIM-1219 CLAIM-603 CLAIM-728 LIT-3198 LIT-3259 LIT-473 — Proposed, Deferred or Unavailable; filed with this from U16–U19, the held claims it sits beside, and the works registered from A20 or held unread -->
+<!-- inactive-ok-file: CLAIM-1219 CLAIM-603 CLAIM-728 — Proposed, Deferred or Unavailable; filed with this from U16–U19, the held claims it sits beside, and the works registered from A20 or held unread -->
 
 # CLAIM-1210: Implicit contracts form without agreement
 

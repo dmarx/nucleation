@@ -30,7 +30,7 @@ summary: >-
   specification and realization play different causal roles in the two
   domains.
 ---
-<!-- inactive-ok-file: ADR-187 CLAIM-1529 LIT-3327 — Proposed or Deferred; the promotion rule, the claim this lead advances, the retreat that answers it, and a precedent it names -->
+<!-- inactive-ok-file: ADR-187 CLAIM-1529 — Proposed or Deferred; the promotion rule, the claim this lead advances, the retreat that answers it, and a precedent it names -->
 
 # LEAD-445: Find a result that holds of reciprocal specification–realization processes and fails of coupled processes under budgets in general
 

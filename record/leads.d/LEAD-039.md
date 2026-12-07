@@ -21,7 +21,6 @@ advances:
 summary: >-
   Named in [NOTE-976](../notes.d/NOTE-976.md). Filed by the backlog audit of 2026-11-19.
 ---
-<!-- inactive-ok-file: QUESTION-244 — Answered; cited as the split-off half the lead asks for -->
 
 # LEAD-039: Find the structural condition on the joint distribution under which information-bottleneck optima are nested, or an example of incomparable optima at finite beta
 

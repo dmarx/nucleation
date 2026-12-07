@@ -147,7 +147,6 @@ and ordinary reliance on conscientiousness is that the act is wrongful, which he
 the question's second half stays open. Relation: bears_on ([THEORY-1917](../theory.d/THEORY-1917.md)).
 
 ## Note of 2026-11-17: Keller read: for fiduciaries, activating obligations weakens their hand in bargaining
-<!-- inactive-ok-file: LIT-2682 LIT-2692 — new, Unfetched or Unavailable; the reading filed on 2026-11-18 and the works not reached -->
 
 Keller 2016, read ([NOTE-2005](../notes.d/NOTE-2005.md), [THEORY-1917](../theory.d/THEORY-1917.md), bears_on). Evidence toward yes, for fiduciaries. Whoever can influence a fiduciary's circumstances "will be able to influence the facts about what special obligations you have" (p. 22), and the exposure makes it "more difficult, morally, to keep control over her time and energy, and to bargain for better conditions at work" (p. 26). His teachers case uses the moral cost of withdrawal as leverage in bargaining over pay and conditions: their "sense of obligation to their students ... will make it very difficult for them to exercise" the right to strike (p. 24). That is the question's moral cost of withdrawing doing the work of control over exit. Keller does not frame it as dependence, and his cases are deliberate.
 

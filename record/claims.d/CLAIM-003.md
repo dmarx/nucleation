@@ -46,7 +46,7 @@ summary: >-
 answers:
 - QUESTION-061
 ---
-<!-- inactive-ok-file: LIT-3091 THEORY-2229 ARG-202 — Proposed or Unfetched; the reading, registration and argument of LEAD-112, cited in the note of 2026-11-22 -->
+<!-- inactive-ok-file: THEORY-2229 ARG-202 — Proposed or Unfetched; the reading, registration and argument of LEAD-112, cited in the note of 2026-11-22 -->
 
 # CLAIM-003: Global workspace access is compartmented
 

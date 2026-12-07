@@ -90,8 +90,6 @@ bears_on:
 - QUESTION-152
 ---
 <!-- inactive-ok-file: THEORY-536 — Proposed; the authors' replies, named in Connections, not leaned on -->
-<!-- inactive-ok-file: LIT-391 — Unavailable, no lawful full text; Group Agency, named as the book whose chapter 3 would settle this, not leaned on -->
-<!-- inactive-ok-file: LIT-707 — Unavailable, no lawful full text; Wimsatt on aggregativity, named for a conjecture kept out of the claim -->
 <!-- inactive-ok-file: THEORY-043 THEORY-065 — Proposed; named in Connections for how this bears on group agency, nothing here rests on them -->
 
 # THEORY-127: Robust group judgments can't be propositionwise

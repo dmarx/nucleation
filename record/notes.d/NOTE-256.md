@@ -42,7 +42,6 @@ summary: >-
   favours a short list of capabilities over the promotion of freedom
   across the board.
 ---
-<!-- inactive-ok-file: LIT-2519 — Unavailable; registered 2026-11-12 -->
 
 
 # NOTE-256: Capabilities as Fundamental Entitlements: Sen and Social Justice

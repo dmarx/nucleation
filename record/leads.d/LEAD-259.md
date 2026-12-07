@@ -32,7 +32,7 @@ summary: >-
   play. The wording is the assistant's (Claude, in this session);
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-959 CLAIM-960 LIT-2531 — Proposed or Unavailable; the alternatives that need the principle, the claim resting on Goodin's, Goodin's work, and the lead whose result is conditional on the principle -->
+<!-- inactive-ok-file: CLAIM-959 CLAIM-960 — Proposed or Unavailable; the alternatives that need the principle, the claim resting on Goodin's, Goodin's work, and the lead whose result is conditional on the principle -->
 
 # LEAD-259: Read the works on associative obligation and fair play, for whether membership in a cooperative scheme grounds obligations of its own
 

@@ -241,7 +241,7 @@ procedure that weighs harm to customers. It is the case on which
 
 ## Note of 2026-11-26: the exchange "Alignment consequences brainstorm" (ChatGPT, U5–A8, U6–A11)
 
-<!-- inactive-ok-file: CLAIM-1430 CLAIM-1443 ARG-265 LIT-3314 — new; the claims this case now illustrates, the argument that bounds their use of it and the registered settlement -->
+<!-- inactive-ok-file: CLAIM-1430 CLAIM-1443 ARG-265 — new; the claims this case now illustrates, the argument that bounds their use of it and the registered settlement -->
 
 An illustration, and A's reading of it. A8 §3 offers the case to the
 owner's U5 as "a corporation literally maximizing the number of accounts",

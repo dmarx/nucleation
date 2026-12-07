@@ -85,7 +85,6 @@ bears_on:
 - QUESTION-221
 - QUESTION-218
 ---
-<!-- inactive-ok-file: LIT-1127 LIT-1294 — Unavailable; the works this result stands in for, nothing rests on them -->
 
 # THEORY-771: Below ε_c, contracting slow–fast stays O(ε) close
 

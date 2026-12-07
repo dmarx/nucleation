@@ -45,7 +45,6 @@ summary: >-
   Palatable Foods Explained"); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: LIT-3323 LIT-3322 LIT-3325 LIT-3324 — filed or registered from the same exchange, Proposed or Deferred -->
 
 # CASE-433: Eating hyper-palatable food past fullness
 

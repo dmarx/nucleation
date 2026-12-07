@@ -63,7 +63,6 @@ summary: >-
   prevents convergence. The wording is A's (ChatGPT, at A54 of the exchange
   "Explain First Contact RL"); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: QUESTION-520 — not in force; named in the history note of the ADR-085 sweep as the entries this one relates to -->
 <!-- inactive-ok-file: THEORY-148 CLAIM-1195 — Proposed; the claim this develops, the gap fill, the reading A cites and the thesis that uses this -->
 
 # CLAIM-1002: Perspectives help only if failures independent

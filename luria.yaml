@@ -2020,6 +2020,9 @@ schemes:
             tags: [anthology-candidate, publishable, untried, novelty-unchecked]
     axis: tags
     retires_on: Superseded
+    # Settled, not replaced: citing one needs no `inactive-ok`
+    # (ADR-tmp4cxxm).
+    also_citable: [Deferred, Unavailable, Unfetched]
     successor: superseded_by
   NOTE:
     title: Readings
@@ -2068,6 +2071,9 @@ schemes:
         many: true
     axis: tags
     retires_on: Superseded
+    # Settled, not replaced: citing one needs no `inactive-ok`
+    # (ADR-tmp4cxxm).
+    also_citable: [Skimmed]
     successor: superseded_by
   THEORY:
     title: Accounts
@@ -2270,6 +2276,9 @@ schemes:
         vocabulary: question-statuses
     axis: line
     retires_on: Superseded
+    # Settled, not replaced: citing one needs no `inactive-ok`
+    # (ADR-tmp4cxxm).
+    also_citable: [Answered]
     successor: superseded_by
   CLAIM:
     title: Claims
@@ -2569,6 +2578,9 @@ schemes:
         required: true
     axis: line
     retires_on: Superseded
+    # Settled, not replaced: citing one needs no `inactive-ok`
+    # (ADR-tmp4cxxm).
+    also_citable: [Done]
     successor: superseded_by
 
   DISTINCTION:

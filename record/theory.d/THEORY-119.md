@@ -65,9 +65,7 @@ summary: >-
 answers:
 - QUESTION-068
 ---
-<!-- inactive-ok-file: LIT-1006 — Unavailable; Pereboom's book, read only in part (Introduction and Ch. 1 pp. 1–10), cited for what that reading did not reach -->
 <!-- inactive-ok-file: THEORY-118 THEORY-120 — Proposed; the rival declared here and the accounts named in prose -->
-<!-- inactive-ok-file: LIT-684 LIT-686 — Unavailable, unread; Fischer's and Wolf's primary texts and Frankfurt's 1982 essay, named as what would move this -->
 
 # THEORY-119: The alternate possibilities principle is false
 

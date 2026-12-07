@@ -115,7 +115,6 @@ bears_on:
 ---
 <!-- inactive-ok-file: TERM-053 — Superseded by ADR-070 (conferral, TERM-103; grant, TERM-101); cited as the term of its time -->
 <!-- inactive-ok-file: THEORY-864 — Proposed; readings of 2026-10-21 cited as the loop's empirical shape and as an assertion of it, corroboration and context, not grounds -->
-<!-- inactive-ok-file: LIT-1311 LIT-1329 — Unavailable; Pohlhaus and Dotson, named as works A24 drew on that no lawful copy reached -->
 <!-- inactive-ok-file: CLAIM-276 THEORY-317 THEORY-326 THEORY-151 — Proposed; claims and readings this one cites where it bears, nothing here rests on them -->
 <!-- inactive-ok-file: THEORY-1723 — filed from the exchange "luria experiment design", Proposed or Deferred; cited as filed alongside this entry -->
 <!-- inactive-ok-file: CLAIM-1568 — Proposed; filed from the exchange "Hyper Palatable Foods Explained" on 2026-11-28 -->

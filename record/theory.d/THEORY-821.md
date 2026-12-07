@@ -74,7 +74,6 @@ summary: >-
 bears_on:
 - QUESTION-219
 ---
-<!-- inactive-ok-file: NOTE-1027 — Skimmed; this entry's reading -->
 <!-- inactive-ok-file: THEORY-772 THEORY-776 THEORY-763 — Proposed; the L³-local, whole-box and two-signed accounts, cited for contrast -->
 # THEORY-821: Locally dissipative Euler solutions exist, α<1/15
 

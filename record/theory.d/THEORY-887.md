@@ -59,7 +59,6 @@ bears_on:
 - QUESTION-261
 ---
 <!-- inactive-ok-file: CLAIM-415 — Proposed; the claim and account this one bears on, named, not leaned on -->
-<!-- inactive-ok-file: LIT-1370 — Deferred or Unavailable; cited as a work the source names, not leaned on -->
 
 # THEORY-887: Rare attributes can look majority locally
 

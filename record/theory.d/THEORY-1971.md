@@ -46,7 +46,6 @@ summary: >-
   [QUESTION-485](../questions.d/QUESTION-485.md) (legitimacy as justifiability to each). The wording is
   the reader's; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: LIT-2721 — new or Unavailable; the neighbour, its reading, and the book it stands in for -->
 
 # THEORY-1971: Wrongness is what unrejectable principles forbid
 

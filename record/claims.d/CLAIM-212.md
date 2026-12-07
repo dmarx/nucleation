@@ -67,7 +67,6 @@ summary: >-
 ---
 <!-- inactive-ok-file: CLAIM-258 — Proposed; open, and cited as the objection this replies to, which stands for re-performance -->
 <!-- inactive-ok-file: CLAIM-091 CLAIM-128 — Proposed; the Blackwell thesis, the compensation claim and the profile claim, cited as open -->
-<!-- inactive-ok-file: LIT-778 — Unavailable; Torgersen, unread here, named and not leaned on -->
 <!-- inactive-ok-file: CLAIM-240 — Proposed; the weighting claim, cited in a dated note as the rival reading of a reception split, open -->
 
 # CLAIM-212: Report and re-performance are different targets

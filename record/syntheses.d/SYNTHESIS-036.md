@@ -125,7 +125,6 @@ summary: >-
 <!-- inactive-ok-file: ARG-046 ARG-057 CLAIM-010 CLAIM-089 — Rejected; components and citations, with their standing -->
 <!-- inactive-ok-file: CASE-014 — Deferred; components and citations, set aside -->
 <!-- inactive-ok-file: CLAIM-012 CLAIM-062 TERM-003 — Superseded; components and citations, with their standing (the syntheses among them carry content returned to claims, ADR-084) -->
-<!-- inactive-ok-file: QUESTION-015 — Answered; components and citations, with their standing -->
 
 # SYNTHESIS-036: Maintained efficacy relations decide the regime
 

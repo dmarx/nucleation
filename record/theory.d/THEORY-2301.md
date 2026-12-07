@@ -36,7 +36,6 @@ summary: >-
   [QUESTION-281](../questions.d/QUESTION-281.md) as measured metastable states and transitions. Proposed
   until reproduced independently.
 ---
-<!-- inactive-ok-file: NOTE-2399 — Skimmed; the reading this account comes from -->
 
 # THEORY-2301: Multiscale posture reveals slow behaviour states
 

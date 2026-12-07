@@ -35,7 +35,6 @@ summary: >-
   sample; it says nothing about cutting a person's own maintaining
   safety behaviour.
 ---
-<!-- inactive-ok-file: LIT-3122 LIT-3121 — Deferred or Proposed; the earlier null trial, the trial that cut patients' own safety behaviours, and the account whose promote_when this reading does not meet -->
 
 # THEORY-2242: Safety behaviours didn't hurt spider exposure
 

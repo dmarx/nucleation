@@ -29,7 +29,6 @@ summary: >-
   games without equilibrium refinements, and two online games with novel
   symbols show people drawing both implicatures without prior conventions.
 ---
-<!-- inactive-ok-file: LIT-473 — Unavailable; filed, not read, and cited only as the source of the signalling-game framing -->
 
 # NOTE-613: That's what she (could have) said
 

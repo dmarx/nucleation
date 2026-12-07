@@ -40,7 +40,6 @@ summary: >-
   2026-12-02). The wording is the assistant's (Claude, in this session);
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: LIT-2756 — the unread source and the entries not in force that the expected account is read against -->
 
 # THEORY-2390: Moral obligation is accountability to others with standing to demand
 

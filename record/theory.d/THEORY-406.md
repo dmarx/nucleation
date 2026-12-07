@@ -56,7 +56,6 @@ summary: >-
   is unread. Proposed because it rests on a skim and on unmeasured
   evidence.
 ---
-<!-- inactive-ok-file: NOTE-710 NOTE-1432 — Skimmed; the readings this account rests on, which is why it is Proposed -->
 <!-- inactive-ok-file: CLAIM-196 CLAIM-317 — Proposed; the record's own claims that ground in this reading, named in Connections -->
 
 # THEORY-406: Networked publics collapse audience boundaries

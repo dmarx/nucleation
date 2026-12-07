@@ -41,7 +41,6 @@ summary: >-
   reason to read the work sooner (the owner, 2026-12-02). The wording is the
   assistant's (Claude, in this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: LIT-3383 — Deferred or Proposed; the unread source and the entries the expected account is read against -->
 
 # THEORY-2397: Existential safety research is organized by delegation between humans and AI systems, and multi-multi delegation is most neglected
 

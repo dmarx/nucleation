@@ -43,7 +43,6 @@ summary: >-
   perspective from a collective agent. The wording is A's; adopting it is
   the owner's call.
 ---
-<!-- inactive-ok-file: LIT-1060 LIT-2243 — not in force (Deferred or Unavailable); cited as the predecessors A named -->
 <!-- inactive-ok-file: THEORY-1739 THEORY-1749 THEORY-1779 THEORY-1783 THEORY-1800 — filed from the exchange "luria experiment design", Proposed or Deferred; cited as filed alongside this entry -->
 
 # TERM-119: shared epistemic state

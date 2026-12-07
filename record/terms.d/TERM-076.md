@@ -94,9 +94,6 @@ draws_on:
 ---
 <!-- inactive-ok-file: THEORY-045 THEORY-055 THEORY-101 THEORY-628 — Proposed; readings this term draws on, and the decision its history note of 2026-11-12 applies -->
 <!-- inactive-ok-file: TERM-053 — Superseded by ADR-070 (conferral, TERM-103; grant, TERM-101); cited as the term of its time -->
-<!-- inactive-ok-file: LIT-1462 — Unavailable or Proposed; Monderer and Shapley, read second-hand, and its reading -->
-<!-- inactive-ok-file: LIT-1437 — Unavailable, abstract only; Fontaine et al. 2007, cited for the dimension it names -->
-<!-- inactive-ok-file: LIT-1441 — Unavailable, unread; Carver and Scheier 1990, read through Carver 2018 (LIT-1449) -->
 
 # TERM-076: goal-conduciveness valence
 

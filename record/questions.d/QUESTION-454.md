@@ -34,8 +34,6 @@ summary: >-
   directives. The record held no question on surrogate authority. The
   wording is A's.
 ---
-<!-- inactive-ok-file: NOTE-1799 — Skimmed; the reading filed from the same exchange -->
-<!-- inactive-ok-file: NOTE-1733 — Skimmed; the reading filed from the same exchange -->
 <!-- inactive-ok-file: THEORY-464 — Proposed; Dufner's reading that identity is not what decides -->
 
 # QUESTION-454: What makes one agent's authority to decide about another's body legitimate when the other has standing but cannot decide: the other's welfare, their earlier wishes, their projected future wishes, or the relation between them, and why do these differ between a parent's consent for an infant and an advance directive for one's own later self?

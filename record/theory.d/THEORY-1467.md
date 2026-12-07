@@ -50,7 +50,6 @@ summary: >-
 corroborates:
 - CLAIM-600
 ---
-<!-- inactive-ok-file: LIT-2146 — Unavailable; cited from the reading of Mussmann et al. (2017) as open -->
 
 # THEORY-1467: Translocation amid threats sustains reliance
 

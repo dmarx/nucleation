@@ -122,7 +122,7 @@ realization passes; Kolmogorov counts the proof of that as its solution.
 How far a question is such a problem is weighed in [ARG-245](../arguments.d/ARG-245.md). Unchanged.
 
 ## Note of 2026-11-25: Martin-Löf, read
-<!-- inactive-ok-file: THEORY-2307 NOTE-2419 CLAIM-1289 — Proposed or Skimmed; filed for LEAD-215 -->
+<!-- inactive-ok-file: THEORY-2307 CLAIM-1289 — Proposed or Skimmed; filed for LEAD-215 -->
 
 A qualification, from Martin-Löf's Intuitionistic Type Theory
 ([THEORY-2307](../theory.d/THEORY-2307.md); [NOTE-2419](../notes.d/NOTE-2419.md); [CLAIM-1289](../claims.d/CLAIM-1289.md)). The book uses this

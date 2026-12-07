@@ -41,7 +41,6 @@ summary: >-
   assistant's (Claude, in this session); adopting it is the owner's
   call.
 ---
-<!-- inactive-ok-file: LIT-3566 — Deferred or Proposed; the unread source and the entries the expected account is read against -->
 
 # THEORY-2502: A chemically fuelled gel exists only while fuel is consumed, and refuelling restores it
 

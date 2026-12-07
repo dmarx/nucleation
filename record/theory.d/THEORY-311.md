@@ -56,7 +56,6 @@ summary: >-
   the disparity does not guarantee use.
 ---
 <!-- inactive-ok-file: CLAIM-179 CLAIM-176 — Proposed; the claims this account bears on, open -->
-<!-- inactive-ok-file: LIT-759 — Unavailable; Grudin 1988, the earlier statement, not read here -->
 
 # THEORY-311: Groupware fails without a benefit to its users
 

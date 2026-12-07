@@ -75,7 +75,7 @@ Concern that follows measured continuity apart from caring supports
 alone counts against it.
 
 ## Note of 2026-11-22: searched, one neighbour read, the design specified
-<!-- inactive-ok-file: THEORY-2212 LIT-3083 LIT-3084 CASE-323 — new; filed by this lead's run on 2026-11-22 -->
+<!-- inactive-ok-file: THEORY-2212 CASE-323 — new; filed by this lead's run on 2026-11-22 -->
 
 Carried out on 2026-11-22 by a delegated worker.
 

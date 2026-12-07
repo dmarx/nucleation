@@ -38,7 +38,7 @@ summary: >-
   by the backlog audit of 2026-11-19.
 ---
 <!-- inactive-ok-file: THEORY-2216 — Proposed; the reading of Mulgan, 2026-11-22 -->
-<!-- inactive-ok-file: CLAIM-415 CLAIM-426 CLAIM-606 CLAIM-694 LIT-1031 LIT-1189 LIT-1211 LIT-1286 LIT-1394 LIT-1835 LIT-1858 LIT-1987 LIT-2787 LIT-2812 NOTE-1080 — Proposed, Skimmed, Unfetched; cited in the backlog audit of 2026-11-19 -->
+<!-- inactive-ok-file: CLAIM-415 CLAIM-426 CLAIM-606 CLAIM-694 — Proposed, Skimmed, Unfetched; cited in the backlog audit of 2026-11-19 -->
 
 # LEAD-092: Read the single unread works under central entries
 

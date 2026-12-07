@@ -38,7 +38,6 @@ summary: >-
   is the assistant's (Claude, in this session); adopting it is the
   owner's call.
 ---
-<!-- inactive-ok-file: LIT-3603 — Deferred or Proposed; the unread source and the entries the expected account is read against -->
 
 # THEORY-2529: A hypernetwork can give a pretrained language model working embeddings for a tokenizer it was not trained with
 

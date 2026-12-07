@@ -40,7 +40,6 @@ summary: >-
   the whole rate function, so on rare fluctuations as well as the
   variance. Long-time, steady-state, reversible transitions only.
 ---
-<!-- inactive-ok-file: LIT-3052 — Deferred; Pietzonka, Barato and Seifert, the companion conjecture of the generalized-current bound -->
 
 # THEORY-2196: Every current obeys the uncertainty relation
 

@@ -56,7 +56,6 @@ summary: >-
 ---
 
 <!-- inactive-ok-file: CLAIM-708 — Proposed; cited in the note of 2026-12-02 -->
-<!-- inactive-ok-file: LIT-2246 — Deferred; the record's nearest entries, cited with their standing -->
 <!-- inactive-ok-file: THEORY-122 THEORY-147 THEORY-207 — Proposed; the record's nearest entries, cited with their standing -->
 
 # TERM-127: responsibility
@@ -156,7 +155,7 @@ It adds: the record has no TERM for responsibility. [CLAIM-742](../claims.d/CLAI
 would be misread without it.
 
 ## Note of 2026-11-17: Miller is registered; Watson's and Shoemaker's senses through their neighbours
-<!-- inactive-ok-file: LIT-2755 NOTE-2064 NOTE-2048 THEORY-1958 THEORY-1987 THEORY-1974 — Unavailable, new or Proposed; the works and readings filed on 2026-11-18 and the sibling term -->
+<!-- inactive-ok-file: THEORY-1958 THEORY-1987 THEORY-1974 — Unavailable, new or Proposed; the works and readings filed on 2026-11-18 and the sibling term -->
 
 Shaw-Young 2008 for Miller ([NOTE-2064](../notes.d/NOTE-2064.md), [THEORY-1958](../theory.d/THEORY-1958.md)), King 2013 for Watson ([NOTE-2053](../notes.d/NOTE-2053.md), [THEORY-1987](../theory.d/THEORY-1987.md)), Shoemaker 2019 for Shoemaker 2011 ([NOTE-2048](../notes.d/NOTE-2048.md), [THEORY-1974](../theory.d/THEORY-1974.md)), and Mazinani & O'Connor 2026 ([NOTE-2000](../notes.d/NOTE-2000.md)), read.
 

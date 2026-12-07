@@ -47,7 +47,7 @@ bears_on:
 - QUESTION-131
 - QUESTION-451
 ---
-<!-- inactive-ok-file: THEORY-052 LIT-1954 — Proposed, Open, Deferred or Unfetched; the entries this bears on, cited as open -->
+<!-- inactive-ok-file: THEORY-052 — Proposed, Open, Deferred or Unfetched; the entries this bears on, cited as open -->
 
 # THEORY-1338: BPNSFS six-factor fit could be item keying
 

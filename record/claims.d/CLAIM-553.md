@@ -102,7 +102,7 @@ summary: >-
   sharpened by the reader; adopting it is the owner's call.
 ---
 <!-- inactive-ok-file: TERM-053 — Superseded by ADR-070; named as the former word for conferral -->
-<!-- inactive-ok-file: CLAIM-417 LIT-695 THEORY-054 THEORY-120 — Proposed, Deferred, Unavailable or new; cited from the exchange "Organizational Nucleation and SLT" of 2026-11-04 as open -->
+<!-- inactive-ok-file: CLAIM-417 THEORY-054 THEORY-120 — Proposed, Deferred, Unavailable or new; cited from the exchange "Organizational Nucleation and SLT" of 2026-11-04 as open -->
 <!-- ref::uses-file: TERM-060 — "a structurally frustrated individual", which "can become wholehearted only by changing a demand", is TERM-060's frustration of demands -->
 
 # CLAIM-553: Intervention is mobilization times legibility

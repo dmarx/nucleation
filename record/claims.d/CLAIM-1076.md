@@ -48,7 +48,6 @@ summary: >-
   this session); adopting it is the owner's call.
 ---
 <!-- inactive-ok-file: THEORY-2277 THEORY-2284 ARG-224 CLAIM-1069 — new; the readings this rests on, its argument and its alternative -->
-<!-- inactive-ok-file: LIT-3149 LIT-3178 LIT-3171 LIT-3168 LIT-3146 LIT-3167 — Deferred; studies registered for the same lead, cited unread -->
 
 # CLAIM-1076: PTSD and context sampling: weak support
 

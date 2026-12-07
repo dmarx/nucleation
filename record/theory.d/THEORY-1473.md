@@ -67,7 +67,6 @@ corroborates:
 bears_on:
 - QUESTION-398
 ---
-<!-- inactive-ok-file: LIT-2140 — Unavailable; cited from the reading of Watson (1995) as open -->
 
 # THEORY-1473: Condominial sewers last only with agency upkeep
 

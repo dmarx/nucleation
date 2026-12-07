@@ -31,7 +31,6 @@ summary: >-
   ethics, and placing the work in the shift from model-centric to
   data-centric AI.
 ---
-<!-- inactive-ok-file: NOTE-1736 — Skimmed; the reading filed from the same exchange -->
 
 # THEORY-1669: Judge journalism ML data by journalism ethics
 

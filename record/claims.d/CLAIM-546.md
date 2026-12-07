@@ -83,7 +83,6 @@ works:
 - organizational-origins-of-misalignment
 ---
 <!-- inactive-ok-file: CASE-257 — filed from the exchange of 2026-11-12, Proposed -->
-<!-- inactive-ok-file: LIT-1219 — Unavailable; Chesson's criterion, cited for the definition, not read here -->
 <!-- inactive-ok-file: TERM-124 — Proposed; filed 2026-11-13 from A's predicates kept in the note of 2026-11-12 -->
 
 # CLAIM-546: Coexistence does not make cooperation

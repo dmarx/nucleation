@@ -50,13 +50,9 @@ summary: >-
   of individuality open ([ARG-090](../arguments.d/ARG-090.md)).
 ---
 <!-- inactive-ok-file: CLAIM-661 — Proposed; filed from the same exchange -->
-<!-- inactive-ok-file: NOTE-1785 — Skimmed; the reading filed from the same exchange -->
 <!-- inactive-ok-file: THEORY-1715 — Proposed; filed from the same exchange -->
 <!-- inactive-ok-file: THEORY-448 — Proposed; Meincke's process view, which the owner's link extends -->
 <!-- inactive-ok-file: ARG-090 THEORY-1658 THEORY-1654 — filed from the same exchange, Proposed -->
-<!-- inactive-ok-file: LIT-2359 — Unfetched; the owner's sources at U5 and the paper behind the fourth -->
-<!-- inactive-ok-file: LIT-2466 until 2027-02-12 — Unfetched; a premise this entry depends on (`grounds`): a lawful copy is located but was blocked on 2026-11-12; ask again whether it can be fetched -->
-<!-- inactive-ok-file: LIT-2351 until 2027-02-12 — Unfetched; a premise this entry depends on (`grounds`): a lawful copy is located but was blocked on 2026-11-12; ask again whether it can be fetched -->
 <!-- inactive-ok-file: THEORY-443 — Proposed; evolutionary against physiological individuality -->
 
 # CLAIM-659: Microchimerism: separation unfinished at birth

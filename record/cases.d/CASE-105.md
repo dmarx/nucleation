@@ -32,7 +32,6 @@ summary: >-
   does not show that a fandom's identity branched.
 ---
 
-<!-- inactive-ok-file: LIT-1140 — Deferred; open claims, readings and works registered unread, cited as open, nothing here rests on their being settled -->
 # CASE-105: The Washington Senators and their successors
 
 ## The case

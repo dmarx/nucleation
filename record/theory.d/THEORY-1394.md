@@ -62,7 +62,6 @@ corroborates:
 - CLAIM-296
 - CLAIM-312
 ---
-<!-- inactive-ok-file: LIT-2105 — Unavailable; the unread original this account restates, cited as open -->
 
 # THEORY-1394: Hypercube Markov chain models busy units
 

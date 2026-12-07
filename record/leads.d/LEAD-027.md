@@ -34,7 +34,6 @@ advances:
 summary: >-
   Named in [QUESTION-475](../questions.d/QUESTION-475.md). Filed by the backlog audit of 2026-11-19.
 ---
-<!-- inactive-ok-file: LIT-1587 LIT-1592 LIT-1599 LIT-1613 LIT-1618 LIT-1832 — Unfetched; cited in the backlog audit of 2026-11-19 -->
 
 # LEAD-027: Read the works on remedies and correction, Levinson first
 

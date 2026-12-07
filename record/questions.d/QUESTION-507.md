@@ -51,11 +51,9 @@ summary: >-
 ---
 <!-- inactive-ok-file: THEORY-2051 — Proposed readings bearing on the question -->
 <!-- inactive-ok-file: CLAIM-805 — filed with this question from the same exchange, Proposed -->
-<!-- inactive-ok-file: LIT-2991 — Unavailable since 2026-11-22; read through its companion -->
 <!-- inactive-ok-file: ARG-196 — Proposed or new; the companion's reading and its argument, 2026-11-22 -->
 <!-- inactive-ok-file: CLAIM-850 — Proposed; the reading of 2026-11-21 and a claim it bears on -->
 
-<!-- inactive-ok-file: LIT-3028 — Proposed or new; the reading of Azizpour and colleagues, 2026-11-22, and the Deferred work it names -->
 <!-- inactive-ok-file: THEORY-2200 — Proposed; the reading of Crutchfield and Feldman, 2026-11-22 -->
 
 # QUESTION-507: Do systems near a dynamical transition, or with scale-free dynamics, have a distinctive computational capacity, or does nearness to the transition only redistribute a bounded capacity among kinds of computation, by task?
