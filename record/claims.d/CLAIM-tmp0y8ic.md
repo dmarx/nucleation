@@ -146,6 +146,27 @@ order" and "second-order" for influence on a person: on what they do, and on
 which influences become effective on them. The two senses are not the same,
 and this entry uses A3's only as A3's.
 
+## Admission
+
+A3 §8 and A4 §VI are syntheses, so what they add is filed as a claim only
+if it passes one of the three routes of ADR-075 (read-and-file, step 9b). It
+passes by **a separating case**, stipulated. Let every premise hold:
+protective regimes become self-maintaining as CLAIM-445 says, optimization
+erodes independent evaluators (CLAIM-1443), governance falls behind what it
+governs (CLAIM-1355), and healthy authority is the kind that does not become
+sovereign over its own renewal (CLAIM-1943). Now suppose that, outside
+protective regimes, authority delegated for a contribution never converts:
+because a contribution, unlike a threat averted, is observed when it is
+absent, every such delegation is re-judged on what it delivered, by
+evaluators the delegate does not fund or select. In that world the premises
+hold and this claim is false, since its widening to contribution-warranted
+authority fails. The case is coherent, and it separates exactly the
+widening, which is the claim's own content. The joining of conversion and
+lag adds nothing past CLAIM-445 and CLAIM-1355 taken together, and is not
+offered as a route. A's research question, held as QUESTION-tmpqh8ru, is
+where a discriminating prediction would come from; it has no design yet.
+The admission is the assistant's (Claude, in this session).
+
 ## What it does not say
 
 - That every institution whose authority grows is misaligned. Accumulated
