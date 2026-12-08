@@ -11,8 +11,22 @@
 
 ## Done
 
+- Copies located 2026-12-08 (downloads in the session scratchpad, lead-361/):
+  - LIT-3443 Ott et al.: nature.com PDF (CC BY 4.0), ott/ott.pdf. Read.
+  - LIT-3521 Martinez-Plumed et al.: the nature.com PDF link returned the
+    article's HTML page; the published version from RiuNet, UPV's
+    institutional repository (hdl 10251/182155), mp2/mp.pdf. Read.
+  - LIT-3453 Akhtar et al.: arxiv.org/pdf/2602.16763, akhtar/akhtar.pdf.
+  - LIT-3447 Recht et al.: arxiv.org/pdf/1902.10811, recht/recht.pdf.
+  - LIT-3494 Roelofs et al.: papers.nips.cc proceedings PDF,
+    roelofs/roelofs.pdf.
+
 ## Next
 
-- Locate copies of the five works.
+- Read LIT-3453, LIT-3447, LIT-3494; then file NOTE, THEORY, LIT update per work.
 
 ## Choices
+
+- Order: the lead's body names LIT-3443, LIT-3521, LIT-3453, LIT-3447,
+  LIT-3494; those five are all its Deferred works, so all five are read.
+- The worker reads the works itself (no sub-readers): five short papers.
