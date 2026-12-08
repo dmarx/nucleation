@@ -1,0 +1,1 @@
+**QUESTION-545 is Answered.** The question asked what a platform for governing an institution's alignment and development would need, on the record's account. CLAIM-1453 states those requirements and is now Active.
