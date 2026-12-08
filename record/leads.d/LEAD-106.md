@@ -79,3 +79,51 @@ What remains: the evidence the lead looks for does not yet exist. Reading
 Blekic and colleagues, and getting copies of the three Deferred works with
 no open copy found, would complete the near literature. The lead stays
 Open; whether to mark it Done is the owner's.
+
+## Note of 2026-12-08: the Deferred works read
+<!-- inactive-ok-file: THEORY-tmp1rhvp THEORY-tmpxlei9 THEORY-tmpvprk5 THEORY-tmp8bs4c ARG-tmpxhid2 CLAIM-1076 CLAIM-1069 — new or Proposed; filed by the lead's readings run of 2026-12-08, and the verdict and alternative it bears on -->
+
+A readings run on the branch claude/lead-106-readings took the seven
+works registered as Deferred by the note above, in its order, following
+the run-lead and read-and-file skills. No email address was sent to any
+service.
+
+**Read** (four): Blekic and colleagues 2025 (LIT-3149, NOTE-tmpdyn4c,
+THEORY-tmp1rhvp), Kimble and colleagues 2014 (LIT-3178, NOTE-tmpy0de3,
+THEORY-tmpxlei9), Andrews and colleagues 2023 (LIT-3180, NOTE-tmpo32s5,
+THEORY-tmpvprk5) and Tyson, Ehlers and Wild 2025 (LIT-3167,
+NOTE-tmpaksrp, THEORY-tmp8bs4c). **Not read** (three): Kimble, Cappello
+and Fleming 2023 (LIT-3171) is Unfetched, its only open copy an SSRN
+preprint behind a Cloudflare challenge; Milanak and colleagues 2018
+(LIT-3168) and Sack and colleagues 2016 (LIT-3146) are Unavailable, with
+no open copy found.
+
+**The lead's question, per work.** None of the four read measures
+attention to or sampling of context after cued trauma recall against
+trauma-exposed controls.
+
+- Blekic and colleagues: trauma-exposed controls and a measure of how
+  much is scanned, but no recall and no context. Shorter scanpaths in
+  PTSD, reliable against unexposed controls only (against trauma-exposed
+  controls p = .046, short of the corrected .016). Neither supports nor
+  contradicts the first prediction; ARG-tmpxhid2 rejects counting it for
+  CLAIM-1076.
+- Kimble and colleagues 2014: no PTSD and no recall. Instructed threat
+  search widened scanning of ambiguous scenes. Not a test of the first
+  prediction; it shows that expecting threat as such does not narrow
+  sampling.
+- Andrews and colleagues: cued personal moral-injury recall, then a
+  visual task, against exposed controls, but fMRI of being looked at,
+  with no eye tracking and no context. No bearing on either prediction
+  as evidence.
+- Tyson, Ehlers and Wild: matched analogue exposure, with a trained habit
+  of attending to present context against suppression; fewer intrusions
+  at one week. Weak, analogue support for the direction of the second
+  prediction; not lasting, not clinical, no sampling measure.
+
+**What remains.** The evidence the lead looks for still does not exist.
+Three works stay unread for want of a copy: LIT-3171 needs the SSRN host
+allowed or a copy from the owner; LIT-3168 and LIT-3146 need a copy from
+the owner. The second half's search for exposure-matched contrasts was
+not extended beyond the registered works. The lead stays Open; whether to
+mark it Done is the owner's.

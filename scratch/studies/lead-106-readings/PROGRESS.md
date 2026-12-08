@@ -43,11 +43,13 @@
 - LIT-3167 (Tyson 2025) read and filed: NOTE-tmpaksrp, THEORY-tmp8bs4c
   (bears_on QUESTION-303: weak analogue evidence for second half's
   direction), LIT-3167 Active v2.
+- Dated notes of 2026-12-08 on LEAD-106, QUESTION-303, CLAIM-1076,
+  CLAIM-1069, THEORY-285, NOTE-2406 (file-scope excuses: block scope
+  covers only the heading paragraph).
 
 ## Next
 
-- Dated notes on LEAD-106,
-  QUESTION-303, CLAIM-1076, CLAIM-1069; curation entry; changelog.
+- Curation entry; changelog fragment; final luria scan; report.
 
 ## Choices
 

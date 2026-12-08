@@ -32,7 +32,6 @@ summary: >-
   The reading is THEORY-tmp8bs4c.
 ---
 <!-- inactive-ok-file: THEORY-tmp8bs4c — new; this reading -->
-<!-- inactive-ok-file: LIT-3146 — Unavailable; the clinical trial this is set beside -->
 
 # NOTE-tmpaksrp: Tyson, Ehlers and Wild 2025, read for whether attending to present context during matched exposure changes outcomes
 

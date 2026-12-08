@@ -84,3 +84,53 @@ before analogue trauma films reduced intrusions against suppression
 
 The refutation condition, equal sampling with the belief kept, is untested.
 The question stays Open.
+
+## Note of 2026-12-08: the near literature read; neither half answered
+<!-- inactive-ok-file: THEORY-tmp1rhvp THEORY-tmpxlei9 THEORY-tmpvprk5 THEORY-tmp8bs4c ARG-tmpxhid2 CLAIM-1076 CLAIM-1069 — new or Proposed; filed by the lead's readings run of 2026-12-08, and the verdict and alternative it bears on -->
+
+LEAD-106's readings run read four of the seven studies the note above
+named from their abstracts; three could not be fetched (LIT-3171,
+LIT-3168, LIT-3146). None measures context sampling after cued trauma
+recall against trauma-exposed controls, so the first half stays without
+a test, and none runs the same exposure in people with PTSD with and
+without restored context sampling, so the second does too.
+
+**First prediction** (less sampling of disambiguating periphery after
+recall in PTSD than in trauma-exposed controls):
+
+- Blekic and colleagues (THEORY-tmp1rhvp, evidence, off-design): shorter
+  search scanpaths in PTSD over face arrays, with no recall and no
+  context; reliable against unexposed controls only. The note above, from
+  the abstract, put it against trauma-exposed controls; read, that
+  difference does not survive the authors' correction. Neither supports
+  nor contradicts.
+- Kimble and colleagues 2014 (THEORY-tmpxlei9, evidence, indirect): in
+  people without PTSD, an instructed expectation of threat widened
+  scanning of ambiguous scenes. It contradicts no prediction, but it
+  shows that a threat expectation by itself does not narrow sampling, so
+  the account must locate the narrowing in the prior's precision or in a
+  learned judgement that looking is uninformative, as the model does.
+- Andrews and colleagues (THEORY-tmpvprk5, background, no edge): the one
+  design with cued personal recall then a visual stimulus against
+  exposed controls, but brain imaging of being looked at, no gaze
+  measure. It shows the procedure is feasible.
+
+**Second prediction** (restoring context sampling during the same
+exposure produces lasting change the exposure alone does not):
+
+- Tyson, Ehlers and Wild (THEORY-tmp8bs4c, evidence, weak and analogue):
+  with the same trauma films for all, students trained to attend to how
+  a present trigger and its context differ from the trauma's had fewer
+  intrusions over a week than students trained to suppress. The
+  direction the second prediction expects, short of it in sample (no
+  PTSD), comparison (suppression, not the same exposure without the
+  component), measure (no sampling) and duration (one week).
+- The clinical neighbour, the EMDR trial with and without an external
+  visual focus (LIT-3146), could not be read.
+
+The precision-lowering drug contrast and the refutation condition, equal
+sampling with the belief kept, remain untested. The alternatives on the
+first half (CLAIM-1076, leaned to, and CLAIM-1069) stand; the reading of
+Blekic and colleagues takes one supporting item from the first and
+gives the second's "point both ways" two read studies. The question
+stays Open.
