@@ -9,6 +9,9 @@ Read in full, in the authorized Russian translation (see Provenance).
 - 2026-12-08: copy located (the authorized Russian translation).
 - 2026-12-08: read pp. 170-190 of the translation.
 - 2026-12-08: read pp. 190-202 (to the acknowledgements); report written.
+- 2026-12-08: filed in the shared tree (uncommitted, for the lead): LIT-tmpmsq95
+  (the translation), NOTE-tmpb5sww, THEORY-tmpl0jzg; LIT-tmplceu3 to Unfetched;
+  dated notes on nine entries.
 
 ## Provenance
 
