@@ -76,6 +76,8 @@ summary: >-
 answers:
 - QUESTION-265
 ---
+<!-- inactive-ok-file: THEORY-663 — Proposed; Trivers, the reading the lead set beside these -->
+<!-- inactive-ok-file: THEORY-tmp9pyba — new, filed by the lead's run of 2026-12-08 from the reading -->
 <!-- inactive-ok-file: THEORY-2216 — Proposed; the reading of Mulgan, 2026-11-22 -->
 
 <!-- inactive-ok-file: CLAIM-432 — Proposed; the claims and reading this objection argues from or against, cited as open -->
@@ -180,3 +182,22 @@ The status is unchanged.
 ## Note of 2026-11-28: the exchange "Hyper Palatable Foods Explained", U8–A12
 
 A12 §16 (ChatGPT) proposes "a counterfactual test of organizational concern" that is this claim's question without citing it: between two acts equivalent on the organization's "independently identified performance objectives", one improving a constituent's condition, a systematic preference for it "supplies some evidence that the constituent's condition has significance beyond its contribution to those objectives". A concedes this claim's point in its own words: willingness to bear costs "might reflect reputational benefits, expected future reciprocity or constraints not adequately controlled by the experiment". In the assistant's reading (Claude, in this session) the probe separates remorse, or direct concern, from prudence only if what is held equal includes everything this claim says installed concern serves, which is [CLAIM-1169](CLAIM-1169.md)'s condition for the reversion test; [LEAD-329](../leads.d/LEAD-329.md) files the probe with that condition. A10 §5's distinction between relieving a complaint's source and silencing the complaint ([DISTINCTION-010](../distinctions.d/DISTINCTION-010.md)) has the same limit, stated there. No status change.
+
+## Note of 2026-12-08: Scarantino (2017), Van Kleef (2009) and Keltner and Haidt (1999), read
+
+Qualifies, no edge. [LEAD-313](../leads.d/LEAD-313.md) asked what honest and dishonest emotional
+signalling look like beside Trivers ([THEORY-663](../theory.d/THEORY-663.md)). Scarantino ([NOTE-tmp3b3br](../notes.d/NOTE-tmp3b3br.md))
+separates two things this claim runs together. Sincerity: an expression's
+moves "are both sincere just in case the agent is angry" (p. 176), and an
+expression expresses an emotion whether or not it is there (p. 177).
+Credibility: a commitment conveyed by an expression is credible to the
+degree an internal mechanism surrenders control, and reputational costs
+add to it (pp. 180-181; [THEORY-tmp9pyba](../theory.d/THEORY-tmp9pyba.md)). For a corporation's expressed
+remorse, credibility is observable (procedures that bind its future
+conduct, costs of backing out), and sincerity is this claim's question. So
+the claim's objection stands for sincerity and does not reach
+credibility: a corporation's remorse can be a credible commitment however
+it came to be put there. Van Kleef ([NOTE-tmphg1e2](../notes.d/NOTE-tmphg1e2.md)) shows receivers
+responding to scripted, insincere emotion, and Keltner and Haidt
+([NOTE-tmpz6cut](../notes.d/NOTE-tmpz6cut.md)) that an embarrassment display signals "commitment to
+social norms" (ms. p. 9) whatever the motive behind it.

@@ -29,6 +29,7 @@ summary: >-
 ---
 <!-- inactive-ok-file: CLAIM-440 CLAIM-441 — Proposed, Unavailable; cited in the backlog audit of 2026-11-19 -->
 <!-- inactive-ok-file: CLAIM-872 THEORY-2208 THEORY-2207 — new on 2026-11-22; the LEAD-054 search's readings, claim and registered works, cited in the dated note -->
+<!-- inactive-ok-file: THEORY-tmpjr4yu THEORY-tmp6oh2g ARG-tmpxp12w — new on 2026-12-08; the readings and support judgement filed by the run of that date, cited in the dated note -->
 
 # LEAD-054: Settle where flow's affect lies: in-episode reports of flow, and a measure that separates intrinsic pleasantness from goal-conduciveness valence
 
@@ -96,3 +97,38 @@ reads flow as a discrete enjoyable state; reading Fullagar and Kelloway,
 reported to find flow followed by positive mood; an independent sample
 (Tavares et al. is the open one); and the separating measure, which may
 need a design rather than a search.
+
+## Note of 2026-12-08: the named studies, sought; one read, one stand-in
+
+**Read**: Vargas et al. ([LIT-3067](../literature.d/LIT-3067.md); [NOTE-tmpt1jaj](../notes.d/NOTE-tmpt1jaj.md), [THEORY-tmpjr4yu](../theory.d/THEORY-tmpjr4yu.md)), from
+the preprint through the OSF API: flow and happiness at the same momentary
+report, b = 0.61 within persons, in an independent sample, but with an
+enjoyment item inside the flow score ([ARG-tmpxp12w](../arguments.d/ARG-tmpxp12w.md)). And, as the stand-in
+for Fullagar and Kelloway, Ilies et al. ([LIT-tmpm6wo3](../literature.d/LIT-tmpm6wo3.md); [NOTE-tmpsylui](../notes.d/NOTE-tmpsylui.md),
+[THEORY-tmp6oh2g](../theory.d/THEORY-tmp6oh2g.md)): flow predicts end-of-day positive affect, partly through
+felt competence.
+
+**Not read** (2026-12-08): Fullagar and Kelloway ([LIT-3072](../literature.d/LIT-3072.md)), no lawful copy,
+Wiley not tried; Csikszentmihalyi and LeFevre ([LIT-3063](../literature.d/LIT-3063.md)), Unfetched, a
+CiteSeerX link redirecting to web.archive.org, whose connection the proxy
+closed; Holt ([LIT-3065](../literature.d/LIT-3065.md)), Unfetched, the UWE repository's Cloudflare
+challenge; Bassi and Delle Fave ([LIT-3064](../literature.d/LIT-3064.md)), Moneta and Csikszentmihalyi
+([LIT-3066](../literature.d/LIT-3066.md)) and Schallberger and Pfister ([LIT-3069](../literature.d/LIT-3069.md)), Unavailable. Tavares et
+al. ([LIT-3068](../literature.d/LIT-3068.md)) was not retried. Their abstracts were read and the LITs
+corrected where they differ from the registration.
+
+**Answer to the lead's question**, per work: Vargas et al. report flow and
+affect in the same episode and do not separate the valences; Fullagar and
+Kelloway, by the abstract, report both concurrently and lagged; Ilies et
+al. report affect only after flow, with a competence path; the others are
+unread. Which exit of [CLAIM-441](../claims.d/CLAIM-441.md) the evidence supports: none. Exit 3 stays
+unsupported, exit 1 open with signs both ways, exits 2 and 4 untouched
+([CLAIM-441](../claims.d/CLAIM-441.md)'s note of today).
+
+**What remains**: a lawful copy of Fullagar and Kelloway, whose
+cross-lagged test is the one [CLAIM-872](../claims.d/CLAIM-872.md)'s defeated_if names; a re-analysis
+of Vargas et al.'s posted data (Zenodo 10.5281/zenodo.10658188) without the
+enjoyment item, which would settle how much of their association is built
+in; Holt and Csikszentmihalyi and LeFevre, if the owner allows
+web.archive.org or the copies come another way; and the separating
+measure, which still looks like a design rather than a search.
