@@ -48,42 +48,30 @@ any service (ADR-008).
 
 ## Summary
 
-The paper asks what kind of trust operates toward institutions, economic ones
-above all markets: Hawley's "shallow" reliability owed to instruments, or the
-deeper trust owed to persons (pp. 1-2). It sets out three models of
-institutions in philosophy of mind and institutional economics: Denzau and
-North's shared mental models, Clark's scaffolding institutions on the
-extended-mind model, and the socially extended mind (SEM) or "cognitive
-institution" of Gallagher 2013 and Petracca & Gallagher 2020, which is
-constituted by social interaction and, after Slors 2019, by "task
-dependency" and division of labour (section 2). Clark and Chalmers' "trust
-and glue" criteria (reliable availability, automatic endorsement, easy
-access) are, the authors argue, criteria of reliability only, and
-institutions would fail them (section 3). With Hawley, reliability applies to
-impersonal resources and trustworthiness to relations involving assurance,
-responsibility or obligation; in SEM institutions trust goes to role-players
-as well as persons, and is distinct from reliability (the hungry judge,
-Boeing). Markets have moved, with capitalism, design and intermediation, from
-relational trust to reliance on mechanisms; Clark's scaffolding takes
-designed markets and zero-intelligence traders as its model ("zero-trust",
-"maximum-reliability" agents), while the relational paradigm (relational
-goods; Nelson) points toward the SEM view (section 4). Section 5 grants that
-purely impersonal mechanisms can extend minds, but argues that automatic
-endorsement is "dynamically unsustainable": it brings reification,
-counterperformativity, institutional lockout and reactance, and cognitive and
-relational atrophy; the 2008 crisis and vaccine-hesitancy communication
-illustrate the role of relational trust. Conclusion: trust is "a necessary
-glue-like ingredient in the constitution of social institutions" (p. 19).
+What kind of trust operates toward institutions, markets above all: Hawley's
+reliability, owed to instruments, or the trust owed to persons (pp. 1-2)?
+Three models (section 2): Denzau and North's shared mental models; Clark's
+scaffolding institutions (extended mind); and the socially extended mind
+(SEM) or cognitive institution, constituted by social interaction and task
+dependency (Slors). Section 3: Clark and Chalmers' "trust and glue"
+criteria test reliability only, and institutions fail them; in SEM
+institutions trust goes to role-players and differs from reliability (the
+hungry judge, Boeing). Section 4: markets have moved from relational trust to
+reliance on designed mechanisms, Clark's model ("zero-trust",
+"maximum-reliability" agents); the relational paradigm points the SEM way.
+Section 5: impersonal mechanisms do extend minds, but automatic endorsement
+is "dynamically unsustainable", bringing reification, counterperformativity,
+lockout, reactance and cognitive and relational atrophy (2008 crisis,
+vaccine communication). Conclusion: trust is "a necessary glue-like
+ingredient in the constitution of social institutions" (p. 19). A conceptual
+argument with no data of its own.
 
 ## Contribution
 
-A conceptual argument, with no data of its own, that (a) the extended-mind
-"trust and glue" criteria cover reliability, not trust; (b) cognitive
-institutions in the SEM sense involve trust in role-players beyond
-reliability; (c) institutions resting on reliance on impersonal mechanisms
-alone are unsustainable, so relational trust is a dynamic criterion of
-institutional mind extension. It applies Hawley's trust/reliability
-distinction to institutional extended cognition.
+It applies Hawley's trust/reliability distinction to institutional extended
+cognition: the extended-mind criteria cover reliability, not trust; and
+relational trust is proposed as a dynamic criterion of institutional mind
+extension, on the ground that reliance alone is unsustainable.
 
 ## Key results
 
