@@ -42,8 +42,6 @@ summary: >-
   history decides. The construction is A's, corrected by the reader;
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: ADR-076 — filed from the same exchange, Proposed -->
-<!-- inactive-ok-file: CLAIM-624 — filed from the same exchange, Proposed; the thesis this case illustrates -->
 
 # CASE-228: Reporting breaches of an hours cap
 
