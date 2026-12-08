@@ -296,3 +296,11 @@ Not needed: the work itself was read in full.
   want that stated.
 - Wrong theory: I expected the paper to argue against CLAIM-528's division;
   it in fact concedes diachronic constitution is causation (n. 9).
+
+## Filing (2026-12-08, into /home/user/nucleation, branch claude/read-hurley-batch-1, uncommitted for the lead)
+
+Created: NOTE-tmpc5vbt, THEORY-tmpzjlci (Proposed, interpretive, bears_on
+QUESTION-tmpm1lkd), LIT-tmp6s6qr (Hurley 2010, Deferred). Edited: LIT-tmp7t5yh
+(Active, v2); dated notes on QUESTION-tmpm1lkd, CLAIM-528, CLAIM-530,
+CLAIM-172, THEORY-582, THEORY-520, NOTE-456, LIT-571. Left out: QUESTION-598
+(the paper does not address it).
