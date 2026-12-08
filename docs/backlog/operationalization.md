@@ -8,7 +8,7 @@ most pressing first: by `priority`, lower first and 50 when unset, then by
 (`agent`) or it needs a person (`human`); blank is not yet judged. Generated from the leads' frontmatter ([ADR-172](../../record/decisions.d/ADR-172.md)). Edit the
 leads, not this page.*
 
-53 Open leads.
+54 Open leads.
 
 | priority | urgency | stage | delegation | lead | advances |
 |---|---|---|---|---|---|
@@ -65,3 +65,4 @@ leads, not this page.*
 | 50 |  | idea |  | [LEAD-426](../../record/leads.d/LEAD-426.md): Build a public advertiser assessment commons usable before any platform integrates it | [CLAIM-1873](../../record/claims.d/CLAIM-1873.md), [TERM-252](../../record/terms.d/TERM-252.md) |
 | 50 |  | idea |  | [LEAD-427](../../record/leads.d/LEAD-427.md): Compare arrangements matched in output, profit and satisfaction that differ in constitutional organization | [CLAIM-1868](../../record/claims.d/CLAIM-1868.md), [CLAIM-1932](../../record/claims.d/CLAIM-1932.md), [CLAIM-1892](../../record/claims.d/CLAIM-1892.md), [CLAIM-1905](../../record/claims.d/CLAIM-1905.md), [CLAIM-1931](../../record/claims.d/CLAIM-1931.md), [CLAIM-1927](../../record/claims.d/CLAIM-1927.md), [CLAIM-1895](../../record/claims.d/CLAIM-1895.md) |
 | 50 |  | idea |  | [LEAD-432](../../record/leads.d/LEAD-432.md): Build and trial a creator-facing ledger of the advertisers, placements and revenue a channel's work facilitated | [CLAIM-1881](../../record/claims.d/CLAIM-1881.md), [CLAIM-1869](../../record/claims.d/CLAIM-1869.md) |
+| 50 |  | idea | agent | [LEAD-449](../../record/leads.d/LEAD-449.md): Design interventions that tell influencing, enabling, reproducing and governing a perspective apart | [QUESTION-260](../../record/questions.d/QUESTION-260.md), [QUESTION-259](../../record/questions.d/QUESTION-259.md), [QUESTION-607](../../record/questions.d/QUESTION-607.md) |

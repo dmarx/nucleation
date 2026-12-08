@@ -15,7 +15,7 @@ what organizes practical efficacy in an agent, and how that organization becomes
 | scheme | in force | Proposed | retired | other | total |
 |---|---|---|---|---|---|
 | CLAIM | 117 | 135 | 5 | 0 | 257 |
-| QUESTION | 50 | 0 | 0 | 3 | 53 |
+| QUESTION | 51 | 0 | 0 | 3 | 54 |
 | TERM | 15 | 14 | 1 | 0 | 30 |
 | CASE | 34 | 13 | 0 | 1 | 48 |
 | ARG | 4 | 10 | 8 | 0 | 22 |
@@ -76,6 +76,7 @@ Most relied on first; the roots are usually at the top.
 - [QUESTION-589](../../record/questions.d/QUESTION-589.md) — What shows that a pursuit is maintained by a community rather than attributed to it by an observer? *(Open)*: no answer offered, no claim bearing on it
 - [QUESTION-590](../../record/questions.d/QUESTION-590.md) — How can an organization stay receptive to what becomes significant now without losing its capacity to pursue what it recognizes as significant across time? *(Open)*: no answer offered, no claim bearing on it
 - [QUESTION-593](../../record/questions.d/QUESTION-593.md) — How is an environment organized to decide which of an agent's processes, what it endorses pursuing or what it is predisposed to consume, acquires practical efficacy? *(Open)*: no answer offered, no claim bearing on it
+- [QUESTION-603](../../record/questions.d/QUESTION-603.md) — When is taking part in a collective unit of activity rational for a constituent, and does the answer depend on the unit being an agent? *(Open)*: no answer offered, no claim bearing on it
 
 ## Load-bearing members
 
@@ -131,12 +132,12 @@ luria's pending report counts.
 - [TERM-061](../../record/terms.d/TERM-061.md) — practical synchronization *(Active)*: 10 rest on it
 - [CASE-135](../../record/cases.d/CASE-135.md) — The Brookhollow Apartments fire, Wichita *(Active)*: 10 rest on it
 - [CLAIM-422](../../record/claims.d/CLAIM-422.md) — A recorded correction is not a maintained one *(Active)*: 8 rest on it, interpretive
+- [TERM-193](../../record/terms.d/TERM-193.md) — affective capture *(Active)*: 8 rest on it
 - [CASE-191](../../record/cases.d/CASE-191.md) — A construction of self-formation *(Active)*: 8 rest on it
 - [CLAIM-169](../../record/claims.d/CLAIM-169.md) — Desynchronized valuation produces interests *(Proposed)*: 7 rest on it, interpretive
 - [CLAIM-447](../../record/claims.d/CLAIM-447.md) — Model-based wanting ranks predicted futures *(Proposed)*: 7 rest on it, interpretive
 - [CLAIM-1104](../../record/claims.d/CLAIM-1104.md) — Revisable constraints matched to demand timescales *(Active)*: 7 rest on it, interpretive
 - [CLAIM-1293](../../record/claims.d/CLAIM-1293.md) — Contracts can form between processes *(Active)*: 7 rest on it, interpretive
-- [TERM-193](../../record/terms.d/TERM-193.md) — affective capture *(Active)*: 7 rest on it
 - [TERM-245](../../record/terms.d/TERM-245.md) — will engineering *(Proposed)*: 7 rest on it
 - [CLAIM-261](../../record/claims.d/CLAIM-261.md) — Acting as one needs no synchronization *(Active)*: 6 rest on it, interpretive
 - [CLAIM-344](../../record/claims.d/CLAIM-344.md) — Resolve is maintained organization, not slowness *(Active)*: 6 rest on it, interpretive
@@ -503,6 +504,7 @@ to the readings count as inside. Members [ADR-085](../../record/decisions.d/ADR-
 - [CLAIM-1795](../../record/claims.d/CLAIM-1795.md): 0 relation(s) inside, 3 outside; also on learning-and-inquiry: Developmental foresight comes in levels, from a specific acquisition to a formative arrangement and its governability, and the higher levels can remain adequate where the specific acquisitions cannot be predicted
 - [CLAIM-1808](../../record/claims.d/CLAIM-1808.md): 0 relation(s) inside, 3 outside; also on dependence-and-domination: An intelligent process can contribute to danger by serving the purposes it was recruited for exceptionally well
 - [CLAIM-1810](../../record/claims.d/CLAIM-1810.md): 1 relation(s) inside, 3 outside; also on dependence-and-domination: An attention market trades in access to the processes through which other people's knowledge, curiosity and commitments develop, not only in attention
+- [TERM-237](../../record/terms.d/TERM-237.md): 1 relation(s) inside, 3 outside; also on dependence-and-domination: attentional autonomy
 - [LEAD-276](../../record/leads.d/LEAD-276.md): 1 relation(s) inside, 3 outside; also on distributed-agency: Test formation and maintenance provenance for a maintained object richer than a scalar capacity, first in artificial agents, with interventions on the maintaining mechanism inside a declared boundary and dispositional models as the rival
 - [CLAIM-1730](../../record/claims.d/CLAIM-1730.md): 0 relation(s) inside, 2 outside; also on learning-and-inquiry: Curiosity recruits inquiry toward the inadequacies of intelligence's developmental models, so intelligence and curiosity develop each other
 - [CLAIM-1754](../../record/claims.d/CLAIM-1754.md): 1 relation(s) inside, 2 outside; also on gamed-evaluators: Governing organization should add value over routing only where evaluation is incomplete, endogenous or contested
@@ -510,7 +512,7 @@ to the readings count as inside. Members [ADR-085](../../record/decisions.d/ADR-
 - [CLAIM-1821](../../record/claims.d/CLAIM-1821.md): 0 relation(s) inside, 2 outside; also on learning-and-inquiry: Intelligence can enlarge the regulatory burden it helps to carry, by making more competing inquiries recognizably valuable
 - [CLAIM-1827](../../record/claims.d/CLAIM-1827.md): 1 relation(s) inside, 2 outside; also on distributed-agency: A context's organization, not only its content, fixes the practical authority its contributions have over later activity, so two conversations with the same information can organize intellectual activity differently
 - [CLAIM-1923](../../record/claims.d/CLAIM-1923.md): 1 relation(s) inside, 2 outside; also on rightful-power: Disclosure is adequate only on the timescale of the decision it is meant to govern
-- [TERM-237](../../record/terms.d/TERM-237.md): 1 relation(s) inside, 2 outside; also on dependence-and-domination: attentional autonomy
+- [QUESTION-603](../../record/questions.d/QUESTION-603.md): 0 relation(s) inside, 2 outside; also on distributed-agency: When is taking part in a collective unit of activity rational for a constituent, and does the answer depend on the unit being an agent?
 - [CASE-127](../../record/cases.d/CASE-127.md): 1 relation(s) inside, 2 outside: United 173 and Crew Resource Management
 - [CASE-134](../../record/cases.d/CASE-134.md): 0 relation(s) inside, 2 outside: Northstar's commander handoff
 - [CASE-435](../../record/cases.d/CASE-435.md): 1 relation(s) inside, 2 outside; also on organizational-affect: Consummatory feedback in a softmax pursuit model
@@ -844,6 +846,7 @@ lines.
 - [QUESTION-589](../../record/questions.d/QUESTION-589.md), Open, 0 rest on it: What shows that a pursuit is maintained by a community rather than attributed to it by an observer? (also: distributed-agency)
 - [QUESTION-590](../../record/questions.d/QUESTION-590.md), Open, 0 rest on it: How can an organization stay receptive to what becomes significant now without losing its capacity to pursue what it recognizes as significant across time? (also: dependence-and-domination)
 - [QUESTION-593](../../record/questions.d/QUESTION-593.md), Open, 0 rest on it: How is an environment organized to decide which of an agent's processes, what it endorses pursuing or what it is predisposed to consume, acquires practical efficacy? (also: organizational-affect)
+- [QUESTION-603](../../record/questions.d/QUESTION-603.md), Open, 0 rest on it: When is taking part in a collective unit of activity rational for a constituent, and does the answer depend on the unit being an agent? (also: distributed-agency)
 - [QUESTION-015](../../record/questions.d/QUESTION-015.md), Answered, 0 rest on it: Given an independently warranted agent with several available action-generating regimes, what maintained relations govern which of them becomes practically effective?
 - [QUESTION-292](../../record/questions.d/QUESTION-292.md), Answered ([ADR-085](../../record/decisions.d/ADR-085.md)), 0 rest on it: What evidence would show that a maintaining link, and not a regime's content, keeps a disorder in place: does the efficacy of a treatment that targets the link count, or only change in the link that is specific and comes before the outcome? [refines [QUESTION-045](../../record/questions.d/QUESTION-045.md)]
 - [QUESTION-304](../../record/questions.d/QUESTION-304.md), Answered ([ADR-085](../../record/decisions.d/ADR-085.md)), 0 rest on it: Does acting as one require that an agent's interests synchronize? [refines [QUESTION-078](../../record/questions.d/QUESTION-078.md)]
@@ -860,7 +863,7 @@ lines.
 - [TERM-099](../../record/terms.d/TERM-099.md), Active, 23 rest on it: self-formation [complements [TERM-100](../../record/terms.d/TERM-100.md); draws_on [THEORY-1746](../../record/theory.d/THEORY-1746.md); refines [TERM-023](../../record/terms.d/TERM-023.md)]
 - [TERM-050](../../record/terms.d/TERM-050.md), Active, 17 rest on it: intrapersonal synchronization [complements [TERM-061](../../record/terms.d/TERM-061.md); draws_on [THEORY-062](../../record/theory.d/THEORY-062.md), [THEORY-067](../../record/theory.d/THEORY-067.md), [THEORY-070](../../record/theory.d/THEORY-070.md)]
 - [TERM-061](../../record/terms.d/TERM-061.md), Active, 10 rest on it: practical synchronization [complements [TERM-050](../../record/terms.d/TERM-050.md)]
-- [TERM-193](../../record/terms.d/TERM-193.md), Active, 7 rest on it: affective capture (also: organizational-affect)
+- [TERM-193](../../record/terms.d/TERM-193.md), Active, 8 rest on it: affective capture (also: organizational-affect)
 - [TERM-102](../../record/terms.d/TERM-102.md), Active, 6 rest on it: higher-order volition [draws_on [THEORY-120](../../record/theory.d/THEORY-120.md)]
 - [TERM-174](../../record/terms.d/TERM-174.md), Active, 6 rest on it: operational standing [complements [TERM-017](../../record/terms.d/TERM-017.md)] (also: organizational-normativity)
 - [TERM-067](../../record/terms.d/TERM-067.md), Active, 5 rest on it: governance-response profile [draws_on [THEORY-843](../../record/theory.d/THEORY-843.md), [THEORY-848](../../record/theory.d/THEORY-848.md), [THEORY-849](../../record/theory.d/THEORY-849.md)]
@@ -873,11 +876,11 @@ lines.
 - [TERM-246](../../record/terms.d/TERM-246.md), Proposed, 2 rest on it: governance of susceptibility (also: rightful-power)
 - [TERM-003](../../record/terms.d/TERM-003.md), Superseded, 1 rest on it: will (higher-order attractor)
 - [TERM-207](../../record/terms.d/TERM-207.md), Proposed, 1 rest on it: pleasantness (also: organizational-affect)
+- [TERM-229](../../record/terms.d/TERM-229.md), Proposed, 1 rest on it: practical authority [refines [TERM-239](../../record/terms.d/TERM-239.md)] (also: rightful-power)
+- [TERM-237](../../record/terms.d/TERM-237.md), Proposed, 1 rest on it: attentional autonomy [draws_on [THEORY-2422](../../record/theory.d/THEORY-2422.md)] (also: dependence-and-domination)
 - [TERM-248](../../record/terms.d/TERM-248.md), Proposed, 1 rest on it: sovereignty (also: rightful-power)
 - [TERM-079](../../record/terms.d/TERM-079.md), Proposed, 0 rest on it: belief [draws_on [THEORY-127](../../record/theory.d/THEORY-127.md), [THEORY-536](../../record/theory.d/THEORY-536.md), [THEORY-538](../../record/theory.d/THEORY-538.md)]
 - [TERM-206](../../record/terms.d/TERM-206.md), Proposed, 0 rest on it: contestable fluency (also: dependence-and-domination, self-correction)
-- [TERM-229](../../record/terms.d/TERM-229.md), Proposed, 0 rest on it: practical authority [refines [TERM-239](../../record/terms.d/TERM-239.md)] (also: rightful-power)
-- [TERM-237](../../record/terms.d/TERM-237.md), Proposed, 0 rest on it: attentional autonomy [draws_on [THEORY-2422](../../record/theory.d/THEORY-2422.md)] (also: dependence-and-domination)
 - [TERM-239](../../record/terms.d/TERM-239.md), Proposed, 0 rest on it: authority (also: rightful-power)
 - [TERM-258](../../record/terms.d/TERM-258.md), Proposed, 0 rest on it: Organizationally induced collective akrasia (also: distributed-agency)
 

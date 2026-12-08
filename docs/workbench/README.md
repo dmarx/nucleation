@@ -6,15 +6,16 @@ Working sessions on the record's own arguments — what was proposed, objected t
 
 ## Currently — [December 2026](2026-12.md)
 
+- [8 Dec 01:30 — Adoption review of 2026-12-08: the 25 Proposed decisions on staging, sorted into adopt, adopt after a look, and a choice between alternatives](2026-12.md#adoption-review-of-2026-12-08-the-25-proposed-decisions-on-staging-sorted-into-adopt-adopt-after-a-look-and-a-choice-between-alternatives)
 - [6 Dec 21:53 — U11 and the record's account of wanting: is the reorganization a nuisance or a boon?](2026-12.md#u11-and-the-records-account-of-wanting-is-the-reorganization-a-nuisance-or-a-boon)
 - [2 Dec 22:49 — Naming jurisdiction and reach](2026-12.md#naming-jurisdiction-and-reach)
 
 ## All books
 
-140 entries across 3 books, newest first.
+141 entries across 3 books, newest first.
 
 | Book | Entries | First | Last |
 |---|--:|---|---|
-| [2026-12](2026-12.md) | 2 | 2026-12-02 | 2026-12-06 |
+| [2026-12](2026-12.md) | 3 | 2026-12-02 | 2026-12-08 |
 | [2026-11](2026-11.md) | 17 | 2026-11-03 | 2026-11-29 |
 | [2026-10](2026-10.md) | 121 | 2026-10-07 | 2026-10-31 |

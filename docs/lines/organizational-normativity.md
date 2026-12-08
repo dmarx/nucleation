@@ -15,7 +15,7 @@ whether an organization's own dynamics ground norms of function and failure, and
 | scheme | in force | Proposed | retired | other | total |
 |---|---|---|---|---|---|
 | CLAIM | 104 | 89 | 0 | 0 | 193 |
-| QUESTION | 28 | 0 | 0 | 2 | 30 |
+| QUESTION | 29 | 0 | 0 | 2 | 31 |
 | TERM | 22 | 5 | 0 | 0 | 27 |
 | CASE | 26 | 10 | 0 | 0 | 36 |
 | ARG | 9 | 17 | 4 | 1 | 31 |
@@ -54,6 +54,7 @@ Most relied on first; the roots are usually at the top.
 - [QUESTION-570](../../record/questions.d/QUESTION-570.md) — On what ground is justificatory stewardship owed *(Open)*: bearing on it: [CLAIM-1696](../../record/claims.d/CLAIM-1696.md), [CLAIM-1698](../../record/claims.d/CLAIM-1698.md)
 - [QUESTION-576](../../record/questions.d/QUESTION-576.md) — How should independently justified normative principles apply to developmental histories and accessible organizational transformations, and how are responsibilities for those transformations allocated? *(Open)*: no answer offered, no claim bearing on it
 - [QUESTION-586](../../record/questions.d/QUESTION-586.md) — How can evaluative institutions be financed without capturing their judgments? *(Open)*: bearing on it: [CLAIM-1866](../../record/claims.d/CLAIM-1866.md)
+- [QUESTION-606](../../record/questions.d/QUESTION-606.md) — Does interpretation need a condition of correctness, beyond its organization, to constitute meaning? *(Open)*: no answer offered, no claim bearing on it
 
 ## Load-bearing members
 
@@ -66,8 +67,8 @@ luria's pending report counts.
 - [CLAIM-1287](../../record/claims.d/CLAIM-1287.md) — Narrow optimizers value weakening constraints *(Proposed)*: 24 rest on it, interpretive
 - [TERM-127](../../record/terms.d/TERM-127.md) — responsibility *(Proposed)*: 20 rest on it
 - [TERM-059](../../record/terms.d/TERM-059.md) — relational normative realism *(Active)*: 19 rest on it
+- [TERM-214](../../record/terms.d/TERM-214.md) — effective reach *(Active)*: 19 rest on it
 - [CLAIM-363](../../record/claims.d/CLAIM-363.md) — Fixed relata make judgments definite, not relative *(Active)*: 18 rest on it, interpretive
-- [TERM-214](../../record/terms.d/TERM-214.md) — effective reach *(Active)*: 18 rest on it
 - [CLAIM-1702](../../record/claims.d/CLAIM-1702.md) — Authorization bears on what a process can harm only through the reach it governs *(Active)*: 17 rest on it, interpretive
 - [CLAIM-1334](../../record/claims.d/CLAIM-1334.md) — A governing metric allocates two powers *(Active)*: 16 rest on it, interpretive
 - [CLAIM-1400](../../record/claims.d/CLAIM-1400.md) — Effective reach, not the objective, sets what an optimizer can harm *(Active)*: 16 rest on it, interpretive
@@ -354,7 +355,7 @@ to the readings count as inside. Members [ADR-085](../../record/decisions.d/ADR-
 - [LEAD-131](../../record/leads.d/LEAD-131.md): 1 relation(s) inside, 2 outside; also on dependence-and-domination, distributed-agency: Fix who bears the duty not to reproduce projections and which sense of organization the claim uses
 - [LEAD-268](../../record/leads.d/LEAD-268.md): 1 relation(s) inside, 2 outside; also on will-organization: Let directed tolerances and the conditions of a grant be learned from the history of interaction, extending the forager that learns its own warning signs, and test whether learned tolerances do anything a fixed threshold does not
 - [TERM-176](../../record/terms.d/TERM-176.md): 0 relation(s) inside, 1 outside; also on dependence-and-domination: organizational contract
-- No relation at all: [QUESTION-536](../../record/questions.d/QUESTION-536.md), [QUESTION-576](../../record/questions.d/QUESTION-576.md), [TERM-211](../../record/terms.d/TERM-211.md), [TERM-216](../../record/terms.d/TERM-216.md), [TERM-235](../../record/terms.d/TERM-235.md)
+- No relation at all: [QUESTION-536](../../record/questions.d/QUESTION-536.md), [QUESTION-576](../../record/questions.d/QUESTION-576.md), [QUESTION-606](../../record/questions.d/QUESTION-606.md), [TERM-211](../../record/terms.d/TERM-211.md), [TERM-216](../../record/terms.d/TERM-216.md), [TERM-235](../../record/terms.d/TERM-235.md)
 
 ## All members
 
@@ -589,6 +590,7 @@ lines.
 - [QUESTION-570](../../record/questions.d/QUESTION-570.md), Open, 0 rest on it: On what ground is justificatory stewardship owed (also: distributed-agency)
 - [QUESTION-576](../../record/questions.d/QUESTION-576.md), Open, 0 rest on it: How should independently justified normative principles apply to developmental histories and accessible organizational transformations, and how are responsibilities for those transformations allocated? (also: dependence-and-domination)
 - [QUESTION-586](../../record/questions.d/QUESTION-586.md), Open, 0 rest on it: How can evaluative institutions be financed without capturing their judgments? (also: gamed-evaluators)
+- [QUESTION-606](../../record/questions.d/QUESTION-606.md), Open, 0 rest on it: Does interpretation need a condition of correctness, beyond its organization, to constitute meaning? (also: organization-of-perspective)
 - [QUESTION-478](../../record/questions.d/QUESTION-478.md), Answered, 0 rest on it: Under what conditions should a capability be restricted, and who may restrict it? (also: rightful-power, dependence-and-domination)
 - [QUESTION-480](../../record/questions.d/QUESTION-480.md), Answered, 0 rest on it: When is answerability required of an authority or governing capability: under what conditions is justification owed, to whom, and why? (also: rightful-power, dependence-and-domination)
 
@@ -596,7 +598,7 @@ lines.
 
 - [TERM-179](../../record/terms.d/TERM-179.md), Active, 26 rest on it: greedy agency (also: will-organization)
 - [TERM-059](../../record/terms.d/TERM-059.md), Active, 19 rest on it: relational normative realism
-- [TERM-214](../../record/terms.d/TERM-214.md), Active, 18 rest on it: effective reach (also: rightful-power)
+- [TERM-214](../../record/terms.d/TERM-214.md), Active, 19 rest on it: effective reach (also: rightful-power)
 - [TERM-083](../../record/terms.d/TERM-083.md), Active, 14 rest on it: moral standing [complements [TERM-081](../../record/terms.d/TERM-081.md), [TERM-174](../../record/terms.d/TERM-174.md); draws_on [THEORY-449](../../record/theory.d/THEORY-449.md), [THEORY-554](../../record/theory.d/THEORY-554.md), [THEORY-699](../../record/theory.d/THEORY-699.md)] (also: distributed-agency)
 - [TERM-171](../../record/terms.d/TERM-171.md), Active, 13 rest on it: agnotological character (also: distributed-agency)
 - [TERM-217](../../record/terms.d/TERM-217.md), Active, 11 rest on it: Justificatory stewardship

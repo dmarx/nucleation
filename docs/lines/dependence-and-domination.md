@@ -287,6 +287,7 @@ to the readings count as inside. Members [ADR-085](../../record/decisions.d/ADR-
 - [CASE-282](../../record/cases.d/CASE-282.md): 1 relation(s) inside, 4 outside; also on realizability, organizational-normativity: The aquifer with private recycling
 - [CLAIM-1533](../../record/claims.d/CLAIM-1533.md): 0 relation(s) inside, 3 outside; also on distributed-agency: A producer charged only for its own verification verifies less than the organization needs
 - [CLAIM-1692](../../record/claims.d/CLAIM-1692.md): 1 relation(s) inside, 3 outside; also on transient-support: A provider can grow more valuable by utilization as its relation grows less empowering
+- [TERM-237](../../record/terms.d/TERM-237.md): 1 relation(s) inside, 3 outside; also on will-organization: attentional autonomy
 - [CASE-290](../../record/cases.d/CASE-290.md): 1 relation(s) inside, 3 outside; also on will-organization, distributed-agency: Decomposing a fall in complaints
 - [CASE-432](../../record/cases.d/CASE-432.md): 1 relation(s) inside, 3 outside; also on readiness: The collapse of the northern cod fishery
 - [CLAIM-1798](../../record/claims.d/CLAIM-1798.md): 1 relation(s) inside, 2 outside; also on will-organization: Vulnerability to attentional capture is a relation between a regulatory organization and an environment able to recruit it, not a uniform trait
@@ -295,7 +296,6 @@ to the readings count as inside. Members [ADR-085](../../record/decisions.d/ADR-
 - [TERM-122](../../record/terms.d/TERM-122.md): 0 relation(s) inside, 2 outside: cross-scale concordance (relative)
 - [TERM-130](../../record/terms.d/TERM-130.md): 1 relation(s) inside, 2 outside; also on rightful-power: protected contestability
 - [TERM-162](../../record/terms.d/TERM-162.md): 1 relation(s) inside, 2 outside; also on distributed-agency: harmonious integration
-- [TERM-237](../../record/terms.d/TERM-237.md): 1 relation(s) inside, 2 outside; also on will-organization: attentional autonomy
 - [CASE-386](../../record/cases.d/CASE-386.md): 0 relation(s) inside, 2 outside; also on readiness: The employee's idea and the ten-day window
 - [LEAD-168](../../record/leads.d/LEAD-168.md): 0 relation(s) inside, 2 outside; also on distributed-agency: Construct three institutions in two arrangements alike in routine, one with enforcement independent of the executive and one in which the executive can condition it
 - [LEAD-262](../../record/leads.d/LEAD-262.md): 1 relation(s) inside, 2 outside; also on organizational-normativity: Build four systems matched on the ordinary course, mere coupling, unilateral dependence, coordinated adaptation and maintained conditional commitment, and test whether the probes for implicit contracts part them as predicted
@@ -599,10 +599,10 @@ lines.
 - [TERM-180](../../record/terms.d/TERM-180.md), Proposed, 5 rest on it: constitutional capability (also: rightful-power, governing-possibility)
 - [TERM-259](../../record/terms.d/TERM-259.md), Proposed, 4 rest on it: Effective forkability [complements [TERM-215](../../record/terms.d/TERM-215.md)] (also: rightful-power)
 - [TERM-162](../../record/terms.d/TERM-162.md), Proposed, 3 rest on it: harmonious integration (also: distributed-agency)
+- [TERM-237](../../record/terms.d/TERM-237.md), Proposed, 1 rest on it: attentional autonomy [draws_on [THEORY-2422](../../record/theory.d/THEORY-2422.md)] (also: will-organization)
 - [TERM-122](../../record/terms.d/TERM-122.md), Proposed, 0 rest on it: cross-scale concordance (relative)
 - [TERM-206](../../record/terms.d/TERM-206.md), Proposed, 0 rest on it: contestable fluency (also: will-organization, self-correction)
 - [TERM-222](../../record/terms.d/TERM-222.md), Proposed, 0 rest on it: dependence
-- [TERM-237](../../record/terms.d/TERM-237.md), Proposed, 0 rest on it: attentional autonomy [draws_on [THEORY-2422](../../record/theory.d/THEORY-2422.md)] (also: will-organization)
 - [TERM-255](../../record/terms.d/TERM-255.md), Proposed, 0 rest on it: Asymmetric curatorial permeability (also: distributed-agency)
 
 ### CASE
