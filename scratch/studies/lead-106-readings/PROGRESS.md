@@ -40,10 +40,13 @@
 - LIT-3180 (Andrews 2023) read and filed: NOTE-tmpo32s5, THEORY-tmpvprk5
   (no bears_on: background only), LIT-3180 Active v2. Correction:
   controls were MI-event-exposed (MIES), not unexposed.
+- LIT-3167 (Tyson 2025) read and filed: NOTE-tmpaksrp, THEORY-tmp8bs4c
+  (bears_on QUESTION-303: weak analogue evidence for second half's
+  direction), LIT-3167 Active v2.
 
 ## Next
 
-- Read and file LIT-3167. Then dated notes on LEAD-106,
+- Dated notes on LEAD-106,
   QUESTION-303, CLAIM-1076, CLAIM-1069; curation entry; changelog.
 
 ## Choices
