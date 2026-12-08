@@ -117,3 +117,43 @@ hold one source calling the relation causation and one showing the shape
 of the observation that could find more than causation, here finding
 none, in one domain (gaze). No `bears_on` written: an analogy gets a note
 and no edge. The wording is the assistant's (Claude, in this session).
+
+## Note of 2026-12-08: Kirchhoff and Kiverstein (2020), read
+
+LIT-3729, read in full in NOTE-tmppdl5b, account THEORY-tmp5dt0o, which
+carries `bears_on` to this question. It qualifies the question, and it is
+the paper A3 described. It keeps the concession recorded above from
+Jurgens and Kirchhoff (2019): constitution stays a kind of cause, "the
+relevant distinction is not between causation and constitution, per se;
+rather, it is between mere causes and constituent causes ... Diachronic
+constitution ... will include ultimate causes among its constituent
+causes" (p. 8). So for phenomenal attunement too, diachronic constitution
+takes the "production under another name" horn. It does not supply the
+observation this question's "Gap filled" asks for. Its twin case (p. 9)
+holds the twins' neural states fixed, and with them P∗, the present trace
+of each one's history, and varies only the present environment (Poland,
+Vancouver); its own model makes attunement a divergence between present
+expectations and present practices, "Cexp = DKL [P∗ || Po]" (p. 3). The
+history is screened off by its trace in the paper's own terms. Its
+interventions (p. 12) are on present practices or present expectations.
+The history claim proper rests on the dream passage, "indirectly
+constitutively dependent on a history of coupling" (p. 10), asserted. The
+authors' thesis is filed as CLAIM-tmps0njr (a counter, which
+`bears_on` this question), and ARG-tmp3f2v5 (Rejected) holds that the twin
+case does not show it. The question stays open. The wording is the
+reader's (Claude, in this session).
+
+## Note of 2026-12-08: Hurley (1994), read
+
+From Hurley's 1994 lecture "Unity and Objectivity" (LIT-tmpw84aa,
+NOTE-tmppd0h7). **A parallel, no relation.** Footnote 14 (p.71) is a
+hypothetical in which history decides what present integration does.
+External mechanisms of integration might support a unified consciousness
+"for an acallosal who has depended on them since infancy even though they
+would suggest communication between separate centres of consciousness in
+the case of a recently operated commissurotomy patient". Hurley says the
+difference "would need to be understood in objective terms" and "broadly
+functional terms". She does not say whether the history constitutes the
+unity or only produced a present functional organization that does. So
+the case poses this question and does not answer it. The question stays
+open.

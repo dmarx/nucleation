@@ -166,3 +166,14 @@ and Baumgartner and Wilutzky 2017 ([LIT-tmpryfly](../literature.d/LIT-tmpryfly.m
 result. It is a third route beside Leuridan's and Krickel's: keep the
 premises, change the criterion. The two accounts can both be right, so no
 `rivals` is written. No status change.
+
+## Note of 2026-12-08: Kirchhoff and Kiverstein (2020), read
+
+LIT-3729, read in NOTE-tmppdl5b, account THEORY-tmp5dt0o. Background,
+outside this account's scope. The paper rejects for processes the premise
+this result turns on, non-causal synchronic constitution, quoting Bennett
+(2011) and Shapiro (2011) as statements of the standard view (pp. 7-8), and
+puts constitution among causes (p. 8). It does not discuss mutual
+manipulability. This account's summary already limits it to simultaneous
+whole–part dependence; the paper's relation falls outside it. No relation
+written.

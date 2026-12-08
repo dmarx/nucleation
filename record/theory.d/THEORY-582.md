@@ -157,3 +157,15 @@ occur "when one autonomous system causally impacts the functioning of
 another" (p. 6). It does not argue the point, does not cite Adams and
 Aizawa, and declines "a final stand" (p. 19). No relation written; the
 account stands as it was. The wording is the reader's (Claude, in this session).
+
+## Note of 2026-12-08: Kirchhoff and Kiverstein (2020), read
+
+LIT-3729, read in NOTE-tmppdl5b, account THEORY-tmp5dt0o. Answered, not
+refuted, as Jurgens and Kirchhoff (2019) above. The paper meets the
+coupling-constitution charge by rejecting the internalist starting point,
+"Our argument for ECM does not rest on such an internalist starting point"
+(p. 11), and by a difference-making criterion: intervening on practices or
+expectations changes the experience, while oxygen is "at best an indirect
+(i.e., background) cause" (p. 12). That separates causes by how directly
+they act, not what makes a process conscious or cognitive, so the further
+premise this account asks for is not supplied. No relation written.

@@ -290,3 +290,18 @@ change in how one's own view is held. The claim is unchanged.
 
 <!-- inactive-ok-block: ARG-025 — Proposed; the competitor argument, unchanged -->
 A50 §5 adds a "dispositional basis" ([CLAIM-421](CLAIM-421.md)) beside realization, character and lineage; A52 §7 restores representation, which makes five objects. A50 again pairs habitus with Swidler, calling *Culture in Action* "a complementary account", the pairing this claim's note of 2026-10-22 flagged: Swidler's repertoire is not dispositional. A52 §16 concedes the competitor ("The novel contribution cannot be simply renaming those phenomena") and offers nothing that out-predicts it, so [ARG-025](../arguments.d/ARG-025.md) is unchanged.
+
+## Note of 2026-12-08: Kirchhoff and Kiverstein (2020), read
+
+LIT-3729, read in NOTE-tmppdl5b, account THEORY-tmp5dt0o. A parallel. The
+paper's individual is shaped by the practices she takes part in: "The
+individual isn't already fully formed but what the individual says and
+does is profoundly shaped and transformed by the practices they take part
+in" (p. 5); "Culture is not something external to the individual" (p. 11).
+That matches sense 2 here, a repertoire with the resources coupled to it.
+It cuts against the reading sense 2 adopts, habitus as dispositions
+deposited inside persons: the paper calls "the wrong model of how cultural
+learning works" (p. 6) the view that what is learned is "fully
+internalized" and the practice then idle. Nothing on the subject sense
+beyond the claim that attunement is phenomenal. No relation written. The
+wording is the reader's (Claude, in this session).

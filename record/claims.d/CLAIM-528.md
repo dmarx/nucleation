@@ -235,3 +235,30 @@ constituents. Its §4 conclusion, that genuine interactivity is "often the
 distal cause" of a representation that does the explanatory work (p. 21),
 is a causal claim: production, on this claim's division. None of the
 `defeated_if` conditions is met. No relation written. The wording is the reader's (Claude, in this session).
+
+## Note of 2026-12-08: Kirchhoff and Kiverstein (2020), read
+
+LIT-3729, read in NOTE-tmppdl5b, account THEORY-tmp5dt0o. A parallel, on
+this claim's terms. The paper's diachronic constitution is causal,
+"between mere causes and constituent causes" (p. 8), and its criterion for
+a constituent is an intervention that changes the experience (p. 12), so
+its relation falls on this claim's first reading, production over time,
+which interventions can show; it does not claim that interventions reveal
+a relation beyond causation. Its n. 7 bears on the time-resolution clause
+from the other side: "To say that a system is in some particular state X
+at a particular point in time is to say that the average of the system's
+states during that period of time was X" (p. 8). None of the
+`defeated_if` conditions is met. No relation written. The wording is the
+reader's (Claude, in this session).
+
+## Note of 2026-12-08: Hurley (2008), read
+
+LIT-3757, read in NOTE-tmp0bcji. **Background, no relation.** The shared
+circuits model gives the constitutive reading of QUESTION-605 its case,
+that understanding another's action is running one's own control circuits
+in reverse with output inhibited (pp. 16-17). It is offered as answering
+"how possibly?" rather than "how actually?" (p. 3), and reports no
+intervention; on this claim's division even the interventions Hurley's
+predictions invite (associated deficits, p. 18) would show the mechanism
+used, not that the capacity consists in it. None of the `defeated_if`
+conditions is met. The wording is the reader's (Claude, in this session).

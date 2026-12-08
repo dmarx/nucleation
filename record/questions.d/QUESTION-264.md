@@ -144,3 +144,16 @@ institutions at t–1" (p. 14), one organization reproducing the
 conditions of the other. No condition for coincidence or divergence; the
 question is unchanged. The wording is the reader's (Claude, in this
 session).
+
+## Note of 2026-12-08: Kirchhoff and Kiverstein (2020), read
+
+LIT-3729, read in NOTE-tmppdl5b. A parallel, one case. Culture shock is a
+divergence between the organization that formed what counts for a person
+and the one now operative: Eva's expectations, formed in Warsaw, "fail to
+align with the normative expectations regulative of people's activity in
+Vancouver" (p. 5), and the result is "phenomenal lack of attunement"
+(p. 5). It gives the felt cost of the divergence and one route to
+realignment, "Repeated engagement in these practices" (p. 4), not
+conditions under which the organizations coincide or diverge. No
+relation. The question is unchanged. The wording is the reader's (Claude,
+in this session).

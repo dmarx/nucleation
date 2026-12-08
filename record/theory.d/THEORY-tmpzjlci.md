@@ -116,3 +116,14 @@ only causes the infant's states; the paper does not separate the two.
   autonomy; this account adds a metaphysics of constitution to it.
 - Kirchhoff and Kiverstein (2020, [LIT-3729](../literature.d/LIT-3729.md)), unread, extends the idea
   to conscious experience.
+
+## Note of 2026-12-08: Kirchhoff and Kiverstein (2020), read
+
+LIT-3729, now read in NOTE-tmppdl5b, account THEORY-tmp5dt0o. It extends
+this account to a structure of conscious experience, phenomenal
+attunement, and keeps its concession: constitution is "between mere
+causes and constituent causes" (p. 8), not beyond causation. It adds a
+twin case and an intervention criterion for constituent causes (p. 12),
+both of which bear on present coupling rather than history
+(ARG-tmp3f2v5). The "unread" in Connections above is superseded by this
+note.

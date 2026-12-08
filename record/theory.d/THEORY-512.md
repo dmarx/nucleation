@@ -153,3 +153,23 @@ by an unquoted claim about the opponents; the second by an unshown search.
   circuits, which bears on Register's account of BCIs as body parts
   ([THEORY-540](THEORY-540.md), [LIT-138](../literature.d/LIT-138.md)).
 - Clark's book ([LIT-412](../literature.d/LIT-412.md)) is filed unread.
+
+## Note of 2026-12-08: Kirchhoff and Kiverstein (2020), read
+
+LIT-3729, read in NOTE-tmppdl5b, account THEORY-tmp5dt0o. A
+counter-instance to this account's remark on "the absence of any working
+twin case", and a weak one. Kirchhoff and Kiverstein offer a twin case for
+consciousness: neural duplicates, one in Poland and one in Vancouver,
+differ in phenomenal attunement, "One cannot hold the internal states of
+the agent constant while varying the external states of the environments
+without this affecting whether a subject experiences phenomenal
+attunement" (p. 9). Its weakness: the verdict that the twins differ is
+stipulated, the free-floating brain objection that denies it is set aside
+rather than answered (p. 10), the case is mis-stated (Eva is first in
+Vancouver, then in Poland, p. 9), and the environment's difference reaches
+the twins through perception, the indirect availability this account
+holds blocks extension; the paper does not address that criterion. So a
+twin case now exists in the literature the record holds; whether it works
+is not shown. No relation written: the account's conclusion is not
+contradicted by a working case. The wording is the reader's (Claude, in
+this session).

@@ -234,3 +234,13 @@ source: this account would stand without it.
   and the short-arm role, the twins' shared internal factor, does not.
   This account asks the functionalist to do for qualia what the two-factor
   theory does for content, and says nobody has.
+
+## Note of 2026-12-08: Kirchhoff and Kiverstein (2020), read
+
+LIT-3729, read in NOTE-tmppdl5b, account THEORY-tmp5dt0o. A contrast.
+Its neural-duplicate twins differ phenomenally by environment (p. 9),
+where on Inverted Earth molecule-identical twins keep qualitative content.
+The two need not collide: the paper argues for an affective structure,
+the feeling of being at home, not qualitative colour, and cites Block only
+for the free-floating brain (p. 10), not for Inverted Earth. No relation
+written.
