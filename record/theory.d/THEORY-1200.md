@@ -30,11 +30,10 @@ extends:
 bears_on:
 - QUESTION-277
 summary: >-
-  The wider thesis Imachi et al. assert, filed beside [THEORY-1108](THEORY-1108.md) by the
-  twenty-second status review ([ADR-065](../decisions.d/ADR-065.md) §3; [ADR-047](../decisions.d/ADR-047.md) kind 1). [THEORY-1108](THEORY-1108.md),
-  Active, holds what Imachi and colleagues' cultivation shows and what
-  they infer from it; whether the thesis holds is this entry's question, and
-  its promote_when is [THEORY-1108](THEORY-1108.md)'s old condition, word for word.
+  The wider thesis Imachi et al. assert, filed beside [THEORY-1108](THEORY-1108.md) by the twenty-second status review
+  ([ADR-065](../decisions.d/ADR-065.md) §3). [THEORY-1108](THEORY-1108.md), Active, holds what Imachi and colleagues' cultivation shows and what
+  they infer from it; whether the thesis holds is this entry's question, and its promote_when is [THEORY-1108](THEORY-1108.md)'s old condition, word
+  for word.
 ---
 
 # THEORY-1200: Asgard ancestor lived in hydrogen syntrophy

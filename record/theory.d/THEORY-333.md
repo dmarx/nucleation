@@ -17,10 +17,10 @@ history:
   date: '2026-10-20'
   note: >-
     Promoted from Proposed to Active, carrying out the promotion audit's
-    decision for THEORY-333 (batch 073, ADR-047 v3): one study read in full
-    in NOTE-892, every number in the title stated in its text, and the title
-    claiming no more than it measured. The promote_when, which asked for an
-    independent measurement, moves unchanged to QUESTION-238.
+    decision for THEORY-333 (batch 073): one study read in full in NOTE-892,
+    every number in the title stated in its text, and the title claiming no more
+    than it measured. The promote_when, which asked for an independent
+    measurement, moves unchanged to QUESTION-238.
 - version: 3
   date: '2026-11-11'
   note: >-
@@ -122,7 +122,7 @@ workload, time to prepare and no updates, "then sorting is a superior strategy."
 ## Note of 2026-10-20: promoted
 
 The promotion audit (batch 073) promoted this account on the one study it
-rests on, under [ADR-047](../decisions.d/ADR-047.md) v3. [LIT-1090](../literature.d/LIT-1090.md) was read in full in [NOTE-892](../notes.d/NOTE-892.md), with
+rests on. [LIT-1090](../literature.d/LIT-1090.md) was read in full in [NOTE-892](../notes.d/NOTE-892.md), with
 its figures checked against page images, and each clause of the title
 carries a number from the paper's text: 0.38 s for the first cracking
 select against 0.27 s for a scan and about 3 s more for sorting; 10 to 100

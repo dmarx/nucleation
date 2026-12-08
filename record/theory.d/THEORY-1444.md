@@ -16,28 +16,25 @@ history:
 - version: 2
   date: '2026-11-06'
   note: >-
-    Narrowed and promoted at the status review's ruling (the owner
-    delegated these rulings), under ADR-065: the narrowed title reports
-    only what the main text states, which NOTE-1629 reads in full. 'only
-    with week-long thermal ramps' overstated the authors' 'Many of the
-    structures require week-long thermal ramps', and the
-    six-helix-bundle clause rested on the unread Supplementary
-    Information (ADR-047 kind 3). The old title was 'Douglas and
-    colleagues report that custom multilayer DNA origami on a honeycomb
-    lattice folds in one pot, at 7 to 44 % of scaffold in monomer, only
-    with week-long thermal ramps at about 16 mM MgCl2 and low NaCl,
-    short ramps, low Mg2+ or high Na+ giving slow-migrating, grossly
-    misshapen products, whereas flat and six-helix-bundle origami fold
-    in 72-minute ramps'. The condition asked for the Supplementary
-    Information or an independent study, and it moves unchanged to
-    QUESTION-419, which lists it under this entry's code; this
-    entry bears_on it: 'The paper's Supplementary Information, or a
-    later independent study of multilayer honeycomb DNA origami, is read
-    and confirms that monomer yield is low under ramps of a few hours
-    and rises with ramp length over the same temperature span, that low
-    Mg2+ and high Na+ each impair folding, and that flat and
-    six-helix-bundle designs fold under ramps of about an hour in
-    comparable buffer.'
+    Narrowed and promoted at the status review's ruling (the owner delegated
+    these rulings), under ADR-065: the narrowed title reports only what the main
+    text states, which NOTE-1629 reads in full. 'only with week-long thermal
+    ramps' overstated the authors' 'Many of the structures require week-long
+    thermal ramps', and the six-helix-bundle clause rested on the unread
+    Supplementary Information. The old title was 'Douglas and colleagues report
+    that custom multilayer DNA origami on a honeycomb lattice folds in one pot,
+    at 7 to 44 % of scaffold in monomer, only with week-long thermal ramps at
+    about 16 mM MgCl2 and low NaCl, short ramps, low Mg2+ or high Na+ giving
+    slow-migrating, grossly misshapen products, whereas flat and
+    six-helix-bundle origami fold in 72-minute ramps'. The condition asked for
+    the Supplementary Information or an independent study, and it moves
+    unchanged to QUESTION-419, which lists it under this entry's code; this
+    entry bears_on it: 'The paper's Supplementary Information, or a later
+    independent study of multilayer honeycomb DNA origami, is read and confirms
+    that monomer yield is low under ramps of a few hours and rises with ramp
+    length over the same temperature span, that low Mg2+ and high Na+ each
+    impair folding, and that flat and six-helix-bundle designs fold under ramps
+    of about an hour in comparable buffer.'
 tags:
 - natural-sciences
 - complex-systems

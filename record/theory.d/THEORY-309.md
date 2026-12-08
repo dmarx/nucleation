@@ -71,7 +71,7 @@ nondisturbing correlations replace the nonsignalling ones, and with them
 "all maximally contextual correlations".
 
 **The general scenario** (checked in [NOTE-844](../notes.d/NOTE-844.md) and re-derived for
-the promotion audit, [ADR-047](../decisions.d/ADR-047.md) v2). A marginal scenario has observables X,
+the promotion audit). A marginal scenario has observables X,
 each with a finite outcome set O_X, and a cover of contexts C. A behaviour
 gives a distribution p_C on O_C = Π_{X∈C} O_X for each context, and it is
 nondisturbing when p_C and p_C′ have the same marginal on C ∩ C′.

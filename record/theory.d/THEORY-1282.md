@@ -14,24 +14,22 @@ history:
 - version: 2
   date: '2026-11-06'
   note: >-
-    Promoted at the twenty-seventh status review (ADR-057), at the
-    status review's ruling (the owner delegated these rulings), under
-    ADR-065: the title reports Massumi's definition and the status he
-    gives it, and NOTE-1488 read the interview in full. Its promote_when
-    asked for a way to tell, before an episode resolves, that
-    capacitation changed, which bears on whether the account is true,
-    not on what Massumi says; it moves word for word to THEORY-1533,
-    Proposed, which extends this entry (ADR-047, kind 1). The old
-    condition: A way to tell, in a given episode and before knowing how
-    it resolved, that a body's capacities to act and be acted on
-    changed, in which direction, and that the change was felt. That
-    would make "felt transition in capacitation" a description that
-    could fail. Applied to episodes, it would have to pick out cases
-    that an account in terms of emotion or appraisal does not. What
-    cannot settle it: more readings of the Spinozan lineage, which show
-    where the definition comes from, not that it carves anything.
-    LIT-1907, Unavailable and not reached, leaves source (ADR-058: an
-    unavailable work takes no edge); the body keeps the citation.
+    Promoted at the twenty-seventh status review (ADR-057), at the status
+    review's ruling (the owner delegated these rulings), under ADR-065: the
+    title reports Massumi's definition and the status he gives it, and NOTE-1488
+    read the interview in full. Its promote_when asked for a way to tell, before
+    an episode resolves, that capacitation changed, which bears on whether the
+    account is true, not on what Massumi says; it moves word for word to
+    THEORY-1533, Proposed, which extends this entry. The old condition: A way to
+    tell, in a given episode and before knowing how it resolved, that a body's
+    capacities to act and be acted on changed, in which direction, and that the
+    change was felt. That would make "felt transition in capacitation" a
+    description that could fail. Applied to episodes, it would have to pick out
+    cases that an account in terms of emotion or appraisal does not. What cannot
+    settle it: more readings of the Spinozan lineage, which show where the
+    definition comes from, not that it carves anything. LIT-1907, Unavailable
+    and not reached, leaves source (ADR-058: an unavailable work takes no edge);
+    the body keeps the citation.
 tags:
 - emotion-and-affect
 - metaphysics

@@ -27,10 +27,10 @@ history:
 - version: 1
   date: '2026-10-27'
   note: >-
-    Filed Proposed from NOTE-1206, as the claim the measured
-    THEORY-1042 leaves out (ADR-047 v4). The authors grade it
-    themselves: the families are "ad-hoc, human defined", some are
-    suspected "real", and "many others are categories of convenience".
+    Filed Proposed from NOTE-1206, as the claim the measured THEORY-1042 leaves
+    out. The authors grade it themselves: the families are "ad-hoc, human
+    defined", some are suspected "real", and "many others are categories of
+    convenience".
 tags:
 - representation-learning
 date: '2026-10-27'

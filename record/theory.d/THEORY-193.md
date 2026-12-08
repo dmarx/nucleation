@@ -64,6 +64,7 @@ summary: >-
 bears_on:
 - QUESTION-025
 ---
+<!-- inactive-ok-file: ADR-047 — Superseded; the rule a history item says this entry was promoted or narrowed under, cited as history -->
 <!-- inactive-ok-file: THEORY-188 THEORY-196 — Proposed or Open; cited as the accounts this one sits beside -->
 
 # THEORY-193: Combinatorial growth yields hyperbolic geometry

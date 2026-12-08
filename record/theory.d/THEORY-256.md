@@ -34,9 +34,9 @@ history:
 - version: 3
   date: '2026-10-20'
   note: >-
-    The narrowing-loss sweep (batch 070, ADR-047 v4) filed THEORY-808,
-    Proposed, to carry what the narrowing dropped. This entry's status,
-    title and claims are unchanged; a dated note says what moved.
+    The narrowing-loss sweep (batch 070) filed THEORY-808, Proposed, to carry
+    what the narrowing dropped. This entry's status, title and claims are
+    unchanged; a dated note says what moved.
 - version: 4
   date: '2026-11-11'
   note: >-
@@ -64,6 +64,7 @@ bears_on:
 - QUESTION-060
 - QUESTION-157
 ---
+<!-- inactive-ok-file: ADR-047 — Superseded; the rule a history item says this entry was promoted or narrowed under, cited as history -->
 <!-- inactive-ok-file: THEORY-808 — Proposed; the wider claim this entry's narrowing dropped, filed beside it and cited as open -->
 <!-- inactive-ok-file: THEORY-274 — Proposed; accounts on the same question, open -->
 

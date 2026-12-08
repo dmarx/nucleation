@@ -16,15 +16,14 @@ history:
 - version: 2
   date: '2026-10-19'
   note: >-
-    Narrowed and promoted, carrying out the promotion audit's decision file
-    for THEORY-290 (batch 041, ADR-047 v3). The study was read in full, and
-    its results are exact computations on one model, so it counts as one
-    study, as THEORY-178's model ensemble did. The title now claims no more
-    than the model showed: two debaters, three propositions, fixed
-    memoryless strategies, the most truth-conducive equilibrium, and the
-    accuracy dip confined to the band of mixed equilibria where it was
-    found. The promote_when, asking for groups or richer strategies, moves
-    unchanged to QUESTION-173.
+    Narrowed and promoted, carrying out the promotion audit's decision file for
+    THEORY-290 (batch 041). The study was read in full, and its results are
+    exact computations on one model, so it counts as one study, as THEORY-178's
+    model ensemble did. The title now claims no more than the model showed: two
+    debaters, three propositions, fixed memoryless strategies, the most
+    truth-conducive equilibrium, and the accuracy dip confined to the band of
+    mixed equilibria where it was found. The promote_when, asking for groups or
+    richer strategies, moves unchanged to QUESTION-173.
 - version: 3
   date: '2026-11-11'
   note: >-
@@ -143,7 +142,7 @@ The promotion audit reviewed this entry in batch 041. Its title is a model
 result, not an argument: "argument" there names what the debaters exchange.
 It is not a theorem either. The paper proves nothing, and checking it by
 hand would mean recomputing a 2,816-state Markov chain over a 17 × 17
-payoff table. So it was judged as one study under [ADR-047](../decisions.d/ADR-047.md) v3, on the
+payoff table. So it was judged as one study, on the
 precedent of [THEORY-178](THEORY-178.md).
 
 - **Kept:** the snowdrift equilibrium (§2.6.3, Table 1 at δ = 0.8, Fig 5)

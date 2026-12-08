@@ -15,18 +15,16 @@ history:
 - version: 2
   date: '2026-10-29'
   note: >-
-    Promoted by the thirteenth status review (ADR-057; ADR-047's
-    evidence ruling, read in full in NOTE-1120). Narrowed: the synthesis
-    is attributed to the authors, whose Table 2 the record read but
-    whose seven studies it did not. The old title: Across seven
-    computational learning studies selected without a systematic search,
-    anxiety goes with altered adjustment of learning rate to
-    uncertainty, mostly for aversive outcomes, while overall learning
-    rate, choice consistency and outcome valuation show little relation
-    to it. The promote_when moves unchanged to QUESTION-329, as
-    THEORY-285's did to QUESTION-303. CLAIM-446 now lists this reading
-    under corroborated_by, not grounds (ADR-058): the claim's argument
-    does not rest on it.
+    Promoted by the thirteenth status review (ADR-057; the evidence ruling, read
+    in full in NOTE-1120). Narrowed: the synthesis is attributed to the authors,
+    whose Table 2 the record read but whose seven studies it did not. The old
+    title: Across seven computational learning studies selected without a
+    systematic search, anxiety goes with altered adjustment of learning rate to
+    uncertainty, mostly for aversive outcomes, while overall learning rate,
+    choice consistency and outcome valuation show little relation to it. The
+    promote_when moves unchanged to QUESTION-329, as THEORY-285's did to
+    QUESTION-303. CLAIM-446 now lists this reading under corroborated_by, not
+    grounds (ADR-058): the claim's argument does not rest on it.
 tags:
 - psychopathology-and-treatment
 - learning-and-conditioning

@@ -16,13 +16,13 @@ history:
 - version: 1
   date: '2026-11-07'
   note: >-
-    Moved from CLAIM-620 (version 3) into the SYNTHESIS scheme, as ADR-076's demonstration. Its integrating claim, route, defeater and body are carried over unchanged; the claim's own history is kept on CLAIM-620, now Superseded by this entry.
+    Moved from CLAIM-620 (version 3) into the SYNTHESIS scheme, as the demonstration. Its integrating claim, route, defeater and body are carried over unchanged; the claim's own history is kept on CLAIM-620, now Superseded by this entry.
 - version: 2
   date: '2026-11-07'
   note: >-
-    CLAIM-336 moved into the SYNTHESIS scheme as SYNTHESIS-011 (ADR-077),
-    so its integrates, premises and defeated_if now name the synthesis.
-    The body's citations of CLAIM-336 are left as they were. No other change.
+    CLAIM-336 moved into the SYNTHESIS scheme as SYNTHESIS-011, so its
+    integrates, premises and defeated_if now name the synthesis. The body's
+    citations of CLAIM-336 are left as they were. No other change.
 - version: 3
   date: '2026-11-08'
   note: >-
@@ -76,27 +76,22 @@ bears_on:
 - QUESTION-439
 - QUESTION-360
 summary: >-
-  The thesis of U18 to U21 of the exchange "Individuation, Possibility,
-  and Disposition" (2026-11-06 to 07), from A39 §12 to A45 §XVI, the
-  version filed, with A52 §17's revisions to its clauses. The owner set
-  its course: meaning at U18, symbols and concepts with "anti-vax" and
-  the organizational perspective at U19, and will at U20. Its
-  integrating core, that meaning and will are one model, is the owner's
-  [CLAIM-336](../claims.d/CLAIM-336.md) (2026-10-16). A45 cites it as "foreshadowed" and calls the
-  unification "The crucial advance". What A adds is the step to
-  individuation: concepts persist under the transmission criterion of
-  [SYNTHESIS-001](SYNTHESIS-001.md), and the loop between meaning and will is one way
-  organizations individuate. Four of A45's misstatements are corrected
-  and marked. Version 2 adds A57's and A58's coupling from the second
-  share, at the owner's U26: a perspective's availability is a
-  maintained legibility regime, and the action the will commits to fixes
-  which distinctions must be legible ([CLAIM-535](../claims.d/CLAIM-535.md)). A58's corrections are
-  marked, the owner's [CLAIM-553](../claims.d/CLAIM-553.md) among them. The integration's wording is
-  A's, corrected by the filer; adopting it is the owner's call. Moved
-  from [CLAIM-620](../claims.d/CLAIM-620.md) into the SYNTHESIS scheme on 2026-11-07 (ADR-076);
-  it was admitted as an independent hypothesis under ADR-075.
+  The thesis of U18 to U21 of the exchange "Individuation, Possibility, and Disposition" (2026-11-06
+  to 07), from A39 §12 to A45 §XVI, the version filed, with A52 §17's revisions to its clauses. The
+  owner set its course: meaning at U18, symbols and concepts with "anti-vax" and the organizational
+  perspective at U19, and will at U20. Its integrating core, that meaning and will are one model, is
+  the owner's [CLAIM-336](../claims.d/CLAIM-336.md) (2026-10-16). A45 cites it as "foreshadowed" and
+  calls the unification "The crucial advance". What A adds is the step to individuation: concepts
+  persist under the transmission criterion of [SYNTHESIS-001](SYNTHESIS-001.md), and the loop
+  between meaning and will is one way organizations individuate. Four of A45's misstatements are
+  corrected and marked. Version 2 adds A57's and A58's coupling from the second share, at the
+  owner's U26: a perspective's availability is a maintained legibility regime, and the action the
+  will commits to fixes which distinctions must be legible ([CLAIM-535](../claims.d/CLAIM-535.md)).
+  A58's corrections are marked, the owner's [CLAIM-553](../claims.d/CLAIM-553.md) among them. The
+  integration's wording is A's, corrected by the filer; adopting it is the owner's call. Moved from
+  [CLAIM-620](../claims.d/CLAIM-620.md) into the SYNTHESIS scheme on 2026-11-07; it was admitted as
+  an independent hypothesis under ADR-075.
 ---
-<!-- inactive-ok-file: ADR-076 — filed from the same exchange, Proposed -->
 <!-- inactive-ok-file: CLAIM-620 — filed from the same exchange, Superseded -->
 <!-- inactive-ok-file: SYNTHESIS-001 CASE-222 CLAIM-627 CASE-226 — filed from the same exchange, Proposed; premise, the owner's case and A's components -->
 <!-- inactive-ok-file: CLAIM-336 CLAIM-417 CLAIM-276 — Proposed; components, cited with their standing -->

@@ -80,6 +80,7 @@ summary: >-
 corroborates:
 - CLAIM-412
 ---
+<!-- inactive-ok-file: ADR-047 — Superseded; the rule a history item says this entry was promoted or narrowed under, cited as history -->
 <!-- inactive-ok-file: CLAIM-412 THEORY-056 THEORY-680 THEORY-057 THEORY-878 — Proposed; the claim and accounts this bears on, named, nothing here rests on them -->
 
 # THEORY-871: Reappraisal leaves subcortical responses unchanged

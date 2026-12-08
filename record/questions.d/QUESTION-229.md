@@ -37,6 +37,7 @@ summary: >-
 
 
 ---
+<!-- inactive-ok-file: ADR-047 — Superseded; cited where its rule is the ground or the subject, not as provenance -->
 
 # QUESTION-229: Does the critical delay of a delayed random Lotka–Volterra community still fall with diversity when self-regulation is weak and interactions set the leading eigenvalue, is its Hopf bifurcation supercritical, and is the divergent phase reported past it real under a stiff delay-equation solver?
 

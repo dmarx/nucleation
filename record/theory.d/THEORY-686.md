@@ -46,6 +46,7 @@ summary: >-
   of generative effects is weaker than preserving all joins, and does not
   characterise the left adjoints.
 ---
+<!-- inactive-ok-file: ADR-047 — Superseded; the rule a history item says this entry was promoted or narrowed under, cited as history -->
 
 <!-- inactive-ok-file: CLAIM-119 — Proposed; named for the vocabulary it uses, not leaned on -->
 

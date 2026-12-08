@@ -18,15 +18,14 @@ history:
   date: '2026-10-20'
   note: >-
     Narrowed and promoted, carrying out the promotion audit's decision for
-    THEORY-674 (batch 074, ADR-047 v3 and v4): one study read in full in
-    NOTE-083, its §3 numbers re-checked against the arXiv v2 text. The title
-    now states what was measured, the output of the authors' extraction
-    pipeline, with the controlled slope the paper reports beside the raw
-    rise. The claim that the share of design-backed claims in economics
-    rose about fourfold leaves the title; the paper asserts it, so under
-    ADR-047 v4 it is filed as a new Proposed THEORY, THEORY-824, which
-    extends this one and takes the promote_when (an edge-level audit
-    against human labels) unchanged.
+    THEORY-674 (batch 074): one study read in full in NOTE-083, its §3 numbers
+    re-checked against the arXiv v2 text. The title now states what was
+    measured, the output of the authors' extraction pipeline, with the
+    controlled slope the paper reports beside the raw rise. The claim that the
+    share of design-backed claims in economics rose about fourfold leaves the
+    title; the paper asserts it, so it is filed as a new Proposed THEORY,
+    THEORY-824, which extends this one and takes the promote_when (an edge-level
+    audit against human labels) unchanged.
 tags:
 - social-science
 - causality
@@ -36,16 +35,12 @@ source:
 - LIT-079
 summary: >-
   Garg & Fetzer (2024; arXiv v2 2026), [LIT-079](../literature.d/LIT-079.md), read in full in [NOTE-083](../notes.d/NOTE-083.md).
-  GPT-4o-mini, nine passes per paper over the first 30 pages of 44,852
-  working papers, edges kept in at least 4 of 9 passes. The direction of the
-  trend holds across overlap thresholds, its level does not (mean causal
-  share 0.152 at EO = 1, 0.270 at EO = 9), and it nearly vanishes once
-  method mix and graph volume are controlled. Validation covers paper-level
-  method labels only, with RCT precision about 0.02. The association of
-  causal structure with top-five publication rests on year-fixed-effect
-  regressions over different subsamples and is not part of this claim.
-  Promoted 2026-10-20 on the measurement alone (ADR-047 v3); the economics
-  claim is held as THEORY-824.
+  GPT-4o-mini, nine passes per paper over the first 30 pages of 44,852 working papers, edges kept in at least 4 of 9 passes. The
+  direction of the trend holds across overlap thresholds, its level does not (mean causal share 0.152 at EO = 1, 0.270 at EO =
+  9), and it nearly vanishes once method mix and graph volume are controlled. Validation covers paper-level method labels only,
+  with RCT precision about 0.02. The association of causal structure with top-five publication rests on year-fixed-effect
+  regressions over different subsamples and is not part of this claim. Promoted 2026-10-20 on the measurement alone; the
+  economics claim is held as THEORY-824.
 ---
 <!-- inactive-ok-file: THEORY-451 — Proposed; Cartwright's account, named as a neighbour, nothing here rests on it -->
 <!-- inactive-ok-file: LIT-079 — Proposed by its close reading for edges never validated against human labels; the only source, and the narrowed title states that limit -->
@@ -119,7 +114,7 @@ every threshold (Fig. A1), though its level rises with the threshold too:
 ## Narrowed and promoted (2026-10-20)
 
 Batch 074 of the promotion audit narrowed the title to the measurement and
-promoted it under [ADR-047](../decisions.d/ADR-047.md) v3. The numbers it keeps are in the paper's
+promoted it. The numbers it keeps are in the paper's
 running text (§3): 7.7% (1990), 8.6% (2000), 21.5% (2010), 31.7% (2020),
 and the per-decade slopes +0.0187 unadjusted, +0.0174 with field controls
 and +0.0011 with method-mix and graph-volume controls. The units of the

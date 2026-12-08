@@ -23,41 +23,38 @@ history:
   date: '2026-10-30'
   note: >-
     Narrowed and promoted by the status review of 2026-10-30, at the status
-    review's ruling (the owner delegated these rulings; ADR-065, ADR-057;
-    ADR-047's evidence ruling), the source read in full in NOTE-1089.
-    Narrowed: attributed to the paper, its surveys, controls, instrument and
-    direct-effect estimate named, and the timing stated with the black vote
-    it includes. Corrected: the thermometer difference is about 0.32
-    standard deviations, not about a tenth (p. 626; ADR-047 kind 3).
-    Dropped: "which supports its origin in the incentives that emancipation
-    gave planters to repress black labor and votes, and its local
-    transmission thereafter", which the authors argue and NOTE-1089 rates
-    weak to moderate (C5) and weak (C6). The old title: Among white
-    Southerners today, those living in counties where a larger share of the
-    1860 population was enslaved are somewhat less Democratic, less
-    supportive of affirmative action, more racially resentful and colder
-    toward black Americans, by about a tenth of a standard deviation per
-    standard deviation of slave share; the difference is not accounted for
-    by the present black share of the population, and in voting it appeared
-    after Reconstruction rather than before the war, which supports its
-    origin in the incentives that emancipation gave planters to repress
-    black labor and votes, and its local transmission thereafter. The old
-    promote_when: An independent re-analysis or replication, by others than
-    the authors, that keeps the county association between 1860 slave share
-    and present white Southern attitudes after accounting for spatial
-    dependence among neighbouring counties and for where respondents'
-    families lived in the past rather than where respondents live now, and
-    that confirms the post-Reconstruction timing in data that separate white
-    from black voters. The transmission half needs more: evidence linking
-    the attitudes of parents or of earlier local populations to the 1860
-    slave share of their own county, so that intergenerational transmission
-    is shown for the counties in question and not inferred from a national
-    panel. It is refuted if the association disappears among residents whose
-    families were not in the county, or if it is accounted for by a
-    present-day confounder the instrument shares with attitudes. The wide
-    form, which the source asserts, is kept as THEORY-1225, Proposed,
-    with the thermometer figure corrected, which extends this entry and
-    inherits the promote_when word for word (ADR-047, kind 1).
+    review's ruling (the owner delegated these rulings; ADR-065, ADR-057; the
+    evidence ruling), the source read in full in NOTE-1089. Narrowed: attributed
+    to the paper, its surveys, controls, instrument and direct-effect estimate
+    named, and the timing stated with the black vote it includes. Corrected: the
+    thermometer difference is about 0.32 standard deviations, not about a tenth
+    (p. 626). Dropped: "which supports its origin in the incentives that
+    emancipation gave planters to repress black labor and votes, and its local
+    transmission thereafter", which the authors argue and NOTE-1089 rates weak
+    to moderate (C5) and weak (C6). The old title: Among white Southerners
+    today, those living in counties where a larger share of the 1860 population
+    was enslaved are somewhat less Democratic, less supportive of affirmative
+    action, more racially resentful and colder toward black Americans, by about
+    a tenth of a standard deviation per standard deviation of slave share; the
+    difference is not accounted for by the present black share of the
+    population, and in voting it appeared after Reconstruction rather than
+    before the war, which supports its origin in the incentives that
+    emancipation gave planters to repress black labor and votes, and its local
+    transmission thereafter. The old promote_when: An independent re-analysis or
+    replication, by others than the authors, that keeps the county association
+    between 1860 slave share and present white Southern attitudes after
+    accounting for spatial dependence among neighbouring counties and for where
+    respondents' families lived in the past rather than where respondents live
+    now, and that confirms the post-Reconstruction timing in data that separate
+    white from black voters. The transmission half needs more: evidence linking
+    the attitudes of parents or of earlier local populations to the 1860 slave
+    share of their own county, so that intergenerational transmission is shown
+    for the counties in question and not inferred from a national panel. It is
+    refuted if the association disappears among residents whose families were
+    not in the county, or if it is accounted for by a present-day confounder the
+    instrument shares with attitudes. The wide form, which the source asserts,
+    is kept as THEORY-1225, Proposed, with the thermometer figure corrected,
+    which extends this entry and inherits the promote_when word for word.
 - version: 3
   date: '2026-11-11'
   note: >-
@@ -87,7 +84,7 @@ summary: >-
 corroborates:
 - CLAIM-420
 ---
-<!-- inactive-ok-file: THEORY-1225 — Proposed; the wide form kept beside this narrowed reading (ADR-047, kind 1) -->
+<!-- inactive-ok-file: THEORY-1225 — Proposed; the wide form kept beside this narrowed reading -->
 
 # THEORY-889: Slavery's legacy shapes white Southern politics
 

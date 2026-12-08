@@ -14,21 +14,20 @@ history:
 - version: 2
   date: '2026-10-30'
   note: >-
-    Promoted to Active at the eighteenth status review (ADR-057), at the
-    status review's ruling (the owner delegated these rulings). Its
-    grounds, CASE-079, CASE-074 and THEORY-218, are Active. THEORY-218
-    shows the mechanism in one artwork, where a forum of 161 decided what
-    about 77,000 accounts placed. No objection is filed, and nothing in the
-    record meets the defeat condition. Narrowed, kind 3 of ADR-047's
-    routing: NOTE-724 reads coordination as one mechanism of several,
-    beside unequal use of the cap and automation, as the body already
-    said. The old title: Giving every member an equal budget of actions
-    does not equalize their influence, because coordination lets a
-    member's plan direct other members' actions, so a cap on
-    self-allocation constrains action and not authority. The body's "a
-    perfect ban on allocating oneself extra moves" is corrected to a ban
-    through one account, since 17.1% of 2023 actions came from accounts
-    above the cap's rate. The warrant and defeat condition are unchanged.
+    Promoted to Active at the eighteenth status review (ADR-057), at the status
+    review's ruling (the owner delegated these rulings). Its grounds, CASE-079,
+    CASE-074 and THEORY-218, are Active. THEORY-218 shows the mechanism in one
+    artwork, where a forum of 161 decided what about 77,000 accounts placed. No
+    objection is filed, and nothing in the record meets the defeat condition.
+    Narrowed, kind 3 of the routing: NOTE-724 reads coordination as one
+    mechanism of several, beside unequal use of the cap and automation, as the
+    body already said. The old title: Giving every member an equal budget of
+    actions does not equalize their influence, because coordination lets a
+    member's plan direct other members' actions, so a cap on self-allocation
+    constrains action and not authority. The body's "a perfect ban on allocating
+    oneself extra moves" is corrected to a ban through one account, since 17.1%
+    of 2023 actions came from accounts above the cap's rate. The warrant and
+    defeat condition are unchanged.
 - version: 3
   date: '2026-11-04'
   note: >-

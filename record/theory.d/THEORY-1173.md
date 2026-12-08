@@ -37,11 +37,10 @@ extends:
 bears_on:
 - QUESTION-322
 summary: >-
-  The wide form [THEORY-327](THEORY-327.md) held before the twelfth status review narrowed
-  it, kept as a Proposed reading by the [ADR-047](../decisions.d/ADR-047.md) kind-1 sweep of 2026-10-30:
-  the source asserts it, and [THEORY-327](THEORY-327.md), Active, is its evidence. Fricker
-  states the account as what testimonial injustice is, not only as her
-  usage; the record holds it as hers, in two papers read in full. Whether
+  The wide form [THEORY-327](THEORY-327.md) held before the twelfth status review narrowed it, kept as a
+  Proposed reading by the narrowing sweep of 2026-10-30: the source asserts it, and
+  [THEORY-327](THEORY-327.md), Active, is its evidence. Fricker states the account as what testimonial
+  injustice is, not only as her usage; the record holds it as hers, in two papers read in full. Whether
   the book states it so, and whether it is right about the wrong, is open.
 ---
 

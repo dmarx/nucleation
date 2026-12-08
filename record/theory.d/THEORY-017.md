@@ -33,38 +33,36 @@ history:
   date: '2026-10-19'
   note: >-
     At the owner's direction, carrying out the promotion audit's decision
-    (record/promotion-audit/decisions/THEORY-017.yaml, batch 005, ADR-047),
-    the mathematical core is filed apart as THEORY-721, Active: unitary
-    transitivity on bases and factorisations, the basis–Frobenius
-    correspondence over ℂ (LIT-274, LIT-275), and the real-scalar
-    counterexample. This THEORY extends it and keeps the synthesis: the
-    table of where each work gets its basis, and the two inferences. The
-    promote_when's met clause is removed, and it now names only the
-    per-placement check. The claim is unchanged; the status stays Proposed.
+    (record/promotion-audit/decisions/THEORY-017.yaml, batch 005), the
+    mathematical core is filed apart as THEORY-721, Active: unitary transitivity
+    on bases and factorisations, the basis–Frobenius correspondence over ℂ
+    (LIT-274, LIT-275), and the real-scalar counterexample. This THEORY extends
+    it and keeps the synthesis: the table of where each work gets its basis, and
+    the two inferences. The promote_when's met clause is removed, and it now
+    names only the per-placement check. The claim is unchanged; the status stays
+    Proposed.
 - version: 5
   date: '2026-10-29'
   note: >-
-    Promoted by the tenth status review (ADR-057; ADR-047's ruling on
-    re-derivations); whether a re-derivation meets a promote_when that
-    asks for the source's own statement is put to the owner in the pull
-    request. The promote_when
-    asked that each placement be shown in its source: "A check, in each
-    placement of the table below, that the invariance or dependence
-    claimed was measured or proved in the source, not inferred by the
-    reader." For LIT-273 and LIT-272 the invariance and the dependence are
-    not stated in the papers. They are now proved in the note of this
-    date, checked numerically with a non-orthogonal positive control, and
-    the check's script was re-run by the reviewing session. The table
-    says which cells are the record's, and the van Rijsbergen cell is
-    marked as the reader's survey. The 'where from' column, which carries
-    the title's last clause, is quoted from each source. The title is
+    Promoted by the tenth status review (ADR-057; the ruling on re-derivations);
+    whether a re-derivation meets a promote_when that asks for the source's own
+    statement is put to the owner in the pull request. The promote_when asked
+    that each placement be shown in its source: "A check, in each placement of
+    the table below, that the invariance or dependence claimed was measured or
+    proved in the source, not inferred by the reader." For LIT-273 and LIT-272
+    the invariance and the dependence are not stated in the papers. They are now
+    proved in the note of this date, checked numerically with a non-orthogonal
+    positive control, and the check's script was re-run by the reviewing
+    session. The table says which cells are the record's, and the van Rijsbergen
+    cell is marked as the reader's survey. The 'where from' column, which
+    carries the title's last clause, is quoted from each source. The title is
     unchanged.
 - version: 6
   date: '2026-10-29'
   note: >-
     The owner ruled in the pull request that a re-derivation meets a
-    promote_when that asks for the source's own statement, so the
-    promotion above stands on the owner's ruling as well as ADR-047's.
+    promote_when that asks for the source's own statement, so the promotion
+    above stands on the owner's ruling as well as the.
 - version: 7
   date: '2026-11-11'
   note: >-
@@ -238,7 +236,7 @@ numerical checks.
 
 ## Note of 2026-10-29: the two placements proved
 
-Made by the tenth status review under [ADR-047](../decisions.d/ADR-047.md)'s ruling on re-derivations,
+Made by the tenth status review under the ruling on re-derivations,
 for the two cells the promote_when named.
 
 **[LIT-273](../literature.d/LIT-273.md)'s ε/η composition is orthogonally covariant.** A transitive

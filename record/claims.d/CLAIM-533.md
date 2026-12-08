@@ -50,14 +50,14 @@ history:
 - version: 5
   date: '2026-11-06'
   note: >-
-    At the twenty-eighth status review, at the status review's ruling (the
-    owner delegated these rulings): the defeated_if is restated with
-    Kane's reply read (NOTE-1518), under ADR-047's kind 3, a clause out of
-    date. It read: "Kane's own reply, that the indeterminacy is internal
-    to the effort as a hindrance it overcomes, is the candidate, and the
-    record has not read it." The restated condition names what such an
-    account would have to do and why the reply, read, does not. Nothing in
-    the record meets the condition; the status stays Active.
+    At the twenty-eighth status review, at the status review's ruling (the owner
+    delegated these rulings): the defeated_if is restated with Kane's reply read
+    (NOTE-1518), under the kind 3, a clause out of date. It read: "Kane's own
+    reply, that the indeterminacy is internal to the effort as a hindrance it
+    overcomes, is the candidate, and the record has not read it." The restated
+    condition names what such an account would have to do and why the reply,
+    read, does not. Nothing in the record meets the condition; the status stays
+    Active.
 - version: 6
   date: '2026-11-11'
   note: >-

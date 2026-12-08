@@ -49,6 +49,7 @@ summary: >-
   general: the paper itself says the flat model should dominate at large
   topic counts.
 ---
+<!-- inactive-ok-file: ADR-047 — Superseded; the rule a history item says this entry was promoted or narrowed under, cited as history -->
 
 # THEORY-989: hLDA beats flat LDA on held-out JACM abstracts
 

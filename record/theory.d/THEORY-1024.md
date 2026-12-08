@@ -18,14 +18,13 @@ history:
 - version: 1
   date: '2026-10-27'
   note: >-
-    Filed Active from NOTE-1194, the reading of Hase et al. (2023)
-    in full. One study, but the title claims only what it measured, and
-    nothing in the record contradicts the measurements (ADR-047 v3):
-    THEORY-998's "best in middle layers" is an average over facts, which
-    this result leaves standing. The record checked the paper's averages
-    against its tables and found one table cell in conflict with the
-    figure (NOTE-1194), which does not touch the title. The
-    authors' account of why is the Proposed THEORY-1026.
+    Filed Active from NOTE-1194, the reading of Hase et al. (2023) in full. One
+    study, but the title claims only what it measured, and nothing in the record
+    contradicts the measurements: THEORY-998's "best in middle layers" is an
+    average over facts, which this result leaves standing. The record checked
+    the paper's averages against its tables and found one table cell in conflict
+    with the figure (NOTE-1194), which does not touch the title. The authors'
+    account of why is the Proposed THEORY-1026.
 - version: 2
   date: '2026-11-11'
   note: >-

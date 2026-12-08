@@ -16,11 +16,10 @@ history:
 - version: 1
   date: '2026-10-26'
   note: >-
-    Filed Active from NOTE-1171. The predictive (6) and the count (7)
-    are the paper's; conjugacy (5) is cited there from Kim (1999) and
-    Hjort (1990). The steps from (5) to (6) and (7), and the match to the
-    buffet, are re-derived below, which meets the condition for Active
-    under ADR-047 v2.
+    Filed Active from NOTE-1171. The predictive (6) and the count (7) are the
+    paper's; conjugacy (5) is cited there from Kim (1999) and Hjort (1990). The
+    steps from (5) to (6) and (7), and the match to the buffet, are re-derived
+    below, which meets the condition for Active.
 - version: 2
   date: '2026-11-11'
   note: >-

@@ -57,14 +57,13 @@ history:
   note: >-
     Split under ADR-043 at the owner's direction, carrying out the promotion
     audit's decision (record/promotion-audit/decisions/CLAIM-063.yaml, batch
-    002, ADR-047). The commutator identity and its norm bound, which this
-    claim used, are now CLAIM-373, demonstrated and Active, with a
-    proof. This claim rests on it and keeps the thesis: that how far
-    interpretive perspectives interfere can be part of what a translation
-    preserves. Its defeat condition is about measured order effects, which
-    is empirical with no observation under it, so by ADR-043's rule the
-    warrant is interpretive. The title and the defeat condition are
-    unchanged, and the status stays Proposed.
+    002). The commutator identity and its norm bound, which this claim used, are
+    now CLAIM-373, demonstrated and Active, with a proof. This claim rests on it
+    and keeps the thesis: that how far interpretive perspectives interfere can
+    be part of what a translation preserves. Its defeat condition is about
+    measured order effects, which is empirical with no observation under it, so
+    by ADR-043's rule the warrant is interpretive. The title and the defeat
+    condition are unchanged, and the status stays Proposed.
 - version: 3
   date: '2026-10-29'
   note: >-

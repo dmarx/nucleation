@@ -14,15 +14,14 @@ history:
 - version: 1
   date: '2026-10-19'
   note: >-
-    Split from THEORY-033 and filed Active at the owner's direction,
-    carrying out the promotion audit's decision
-    (record/promotion-audit/decisions/THEORY-033.yaml, batch 018, ADR-047).
-    NOTE-293 re-derived eqs. 2.5–2.7 and the hyperbola from App. D.1. The
-    derivation is re-derived again below and in the decision file (ADR-047
-    v2). The assumptions the authors call unfounded are in the title, so
-    this entry claims what follows from them and nothing about whether
-    training satisfies them. THEORY-033 keeps the measured prediction,
-    Proposed.
+    Split from THEORY-033 and filed Active at the owner's direction, carrying
+    out the promotion audit's decision
+    (record/promotion-audit/decisions/THEORY-033.yaml, batch 018). NOTE-293
+    re-derived eqs. 2.5–2.7 and the hyperbola from App. D.1. The derivation is
+    re-derived again below and in the decision file. The assumptions the authors
+    call unfounded are in the title, so this entry claims what follows from them
+    and nothing about whether training satisfies them. THEORY-033 keeps the
+    measured prediction, Proposed.
 tags:
 - learning-theory
 - mathematics

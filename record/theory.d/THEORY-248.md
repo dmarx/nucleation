@@ -19,15 +19,14 @@ history:
   note: >-
     Narrowed and promoted from Proposed to Active at the owner's direction,
     carrying out the promotion audit's decision
-    (record/promotion-audit/decisions/THEORY-248.yaml, batch 019, ADR-047).
-    The title said the lossy bound "stays finite where I(S;W) is
-    infinite". It now states the condition: the bound is finite wherever
-    the output law's rate-distortion function is finite at distortion
-    ε/(2L). The promote_when asked for a non-trivial value for an algorithm
-    with infinite I(S;W), which the body disclaims ("Not that it is
-    non-vacuous for networks"). It moves, unchanged, to QUESTION-155.
-    Theorem 4 and Corollary 6 are re-derived in the note of 2026-10-19
-    below, and NOTE-780 followed every proof step by step.
+    (record/promotion-audit/decisions/THEORY-248.yaml, batch 019). The title
+    said the lossy bound "stays finite where I(S;W) is infinite". It now states
+    the condition: the bound is finite wherever the output law's rate-distortion
+    function is finite at distortion ε/(2L). The promote_when asked for a
+    non-trivial value for an algorithm with infinite I(S;W), which the body
+    disclaims ("Not that it is non-vacuous for networks"). It moves, unchanged,
+    to QUESTION-155. Theorem 4 and Corollary 6 are re-derived in the note of
+    2026-10-19 below, and NOTE-780 followed every proof step by step.
 - version: 3
   date: '2026-11-11'
   note: >-
@@ -137,7 +136,7 @@ dimension. Here that enters only through the Lipschitz corollaries.
 
 ## Note of 2026-10-19: the bound, re-derived, and the narrowing
 
-Written for the promotion audit's batch 019 ([ADR-047](../decisions.d/ADR-047.md)). The re-derivation
+Written for the promotion audit's batch 019. The re-derivation
 is in record/promotion-audit/decisions/THEORY-248.yaml and is restated
 here. Write gen(s, w) = L_μ(w) − L_s(w).
 

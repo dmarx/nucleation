@@ -13,11 +13,10 @@ line: 'learned-structure'
 refines:
 - QUESTION-039
 summary: >-
-  Filed when the promotion audit (batch 036, [ADR-047](../decisions.d/ADR-047.md) v2) narrowed and
-  promoted [THEORY-229](../theory.d/THEORY-229.md) to initialization aligned with the top eigenvectors.
-  Simon et al.'s Result 4.6, for generic small initialization, is an
-  informal derivation; the former promote_when asked for its proof, and
-  this question holds it.
+  Filed when the promotion audit (batch 036) narrowed and promoted
+  [THEORY-229](../theory.d/THEORY-229.md) to initialization aligned with the top eigenvectors. Simon et
+  al.'s Result 4.6, for generic small initialization, is an informal derivation; the former
+  promote_when asked for its proof, and this question holds it.
 ---
 
 # QUESTION-175: From generic small initialization, does gradient flow on a symmetrized Barlow Twins loss with a linear or fixed-kernel model follow the aligned trajectory, learning the top eigenvectors one at a time in order of eigenvalue?

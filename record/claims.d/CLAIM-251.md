@@ -25,17 +25,16 @@ history:
   date: '2026-10-19'
   note: >-
     Corrected at the owner's direction, carrying out the promotion audit's
-    decision (record/promotion-audit/decisions/CLAIM-251.yaml, batch 002,
-    ADR-047). The title adopted the reading's "only the third [changing the
-    compatibility structure] directly engages gluing obstructions". As a
-    formal statement that is false. On a fixed CHSH cover, changing only the
-    response distribution takes an empirical model from noncontextual to
-    contextual, and changing the measurement domain changes the cover. The
-    title now sorts the changes into two kinds, of the scenario and of the
-    empirical model, and keeps the claim's point: determinate answerability
-    is the second kind. The quotation in the body is unchanged, and a note
-    corrects it. The status stays Proposed: the remedy, a separate name for
-    the operational notion, is the owner's decision.
+    decision (record/promotion-audit/decisions/CLAIM-251.yaml, batch 002). The
+    title adopted the reading's "only the third [changing the compatibility
+    structure] directly engages gluing obstructions". As a formal statement that
+    is false. On a fixed CHSH cover, changing only the response distribution
+    takes an empirical model from noncontextual to contextual, and changing the
+    measurement domain changes the cover. The title now sorts the changes into
+    two kinds, of the scenario and of the empirical model, and keeps the claim's
+    point: determinate answerability is the second kind. The quotation in the
+    body is unchanged, and a note corrects it. The status stays Proposed: the
+    remedy, a separate name for the operational notion, is the owner's decision.
 role: counter
 warrant: demonstrated
 tags:

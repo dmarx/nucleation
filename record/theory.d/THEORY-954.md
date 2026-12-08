@@ -19,12 +19,11 @@ history:
 - version: 1
   date: '2026-10-25'
   note: >-
-    Filed Active from NOTE-1161. The criteria are Chaloner and
-    Verdinelli's (15), (18) and (20) and their §4.4 on local optimality.
-    The turning-point example is their §7.2. The example's optimality,
-    which the review asserts as "straightforward to show", and its
-    consequence are re-derived below by Elfving's theorem, which meets
-    the condition for Active under ADR-047 v2. The application to
+    Filed Active from NOTE-1161. The criteria are Chaloner and Verdinelli's
+    (15), (18) and (20) and their §4.4 on local optimality. The turning-point
+    example is their §7.2. The example's optimality, which the review asserts as
+    "straightforward to show", and its consequence are re-derived below by
+    Elfving's theorem, which meets the condition for Active. The application to
     CASE-159 is the record's.
 tags:
 - mathematical-statistics

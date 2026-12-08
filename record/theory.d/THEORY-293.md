@@ -16,23 +16,22 @@ history:
 - version: 2
   date: '2026-10-19'
   note: >-
-    Narrowed and promoted at the owner's direction, carrying out the
-    promotion audit's decision for THEORY-293 (batch 036, ADR-047 v2 and
-    v3). Theorem 4.3 was re-derived by an exchange argument, in the dated
-    note below. The title now says the facts are learned in full only once
-    capacity exceeds the threshold by their total entropy, as the theorem
-    states, and that the Pythia models show a threshold, not the same
-    threshold: that the networks' thresholds are the optimal learner's
-    rests on one exponent with no interval (NOTE-796). The data are named
-    rather than called such mixtures, since web text is not shown to be
-    orthogonal to the biographies. The former promote_when, the test of
-    that link, moves to QUESTION-176.
+    Narrowed and promoted at the owner's direction, carrying out the promotion
+    audit's decision for THEORY-293 (batch 036). Theorem 4.3 was re-derived by
+    an exchange argument, in the dated note below. The title now says the facts
+    are learned in full only once capacity exceeds the threshold by their total
+    entropy, as the theorem states, and that the Pythia models show a threshold,
+    not the same threshold: that the networks' thresholds are the optimal
+    learner's rests on one exponent with no interval (NOTE-796). The data are
+    named rather than called such mixtures, since web text is not shown to be
+    orthogonal to the biographies. The former promote_when, the test of that
+    link, moves to QUESTION-176.
 - version: 3
   date: '2026-10-20'
   note: >-
-    The narrowing-loss sweep (batch 070, ADR-047 v4) filed THEORY-809,
-    Proposed, to carry what the narrowing dropped. This entry's status,
-    title and claims are unchanged; a dated note says what moved.
+    The narrowing-loss sweep (batch 070) filed THEORY-809, Proposed, to carry
+    what the narrowing dropped. This entry's status, title and claims are
+    unchanged; a dated note says what moved.
 - version: 4
   date: '2026-11-11'
   note: >-
@@ -176,7 +175,7 @@ t = r·p/(1 − r).
    M₀ = (αA(1 − r)/(r·p))^(1/(α+1)), which scales as
    (1/(r·p))^(1/(α+1)) for small r.
 
-The Pythia half is accepted under [ADR-047](../decisions.d/ADR-047.md) v3 as one study read in full
+The Pythia half is accepted as one study read in full
 ([NOTE-796](../notes.d/NOTE-796.md), C3): near-zero recall below a model size that falls as r
 rises, and below a mixing ratio at fixed size (70M: 0.4% at r ≤ 0.2 to
 58.1% at 0.45 over three seeds), then a steep rise. Whether those
@@ -184,7 +183,7 @@ thresholds are the optimal learner's is [QUESTION-176](../questions.d/QUESTION-1
 
 ## Note of 2026-10-20: the wider claim, filed Proposed
 
-Under [ADR-047](../decisions.d/ADR-047.md) v4 the narrowing-loss sweep (batch 070) filed [THEORY-809](THEORY-809.md)
+The narrowing-loss sweep (batch 070) filed [THEORY-809](THEORY-809.md)
 as Proposed, extending this entry. It carries the link this entry's title
 asserted before batch 036 narrowed it: that SGD-trained language models
 reach the capacity-optimal allocation, so their fact-learning thresholds in

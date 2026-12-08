@@ -16,12 +16,12 @@ history:
 - version: 1
   date: '2026-10-21'
   note: >-
-    Filed Active from NOTE-1046, which read the study in full. The title
-    claims no more than the study measured, and nothing in the record
-    contradicts it (ADR-047 v3). The count of 18 in 24 was rechecked from
-    Table 3; the two correlations could not be recomputed, since the paper
-    does not print the voters' issue distribution. The causal reading the
-    authors offer is filed apart, as THEORY-838.
+    Filed Active from NOTE-1046, which read the study in full. The title claims
+    no more than the study measured, and nothing in the record contradicts it.
+    The count of 18 in 24 was rechecked from Table 3; the two correlations could
+    not be recomputed, since the paper does not print the voters' issue
+    distribution. The causal reading the authors offer is filed apart, as
+    THEORY-838.
 - version: 2
   date: '2026-11-11'
   note: >-

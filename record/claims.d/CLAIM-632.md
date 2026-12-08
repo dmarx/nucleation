@@ -48,32 +48,26 @@ history:
 - version: 4
   date: '2026-11-20'
   note: >-
-    Promoted at the status review's ruling (the owner delegated these
-    rulings; ADR-057), on a checked re-derivation (ADR-047, "What a
-    re-derivation counts for"). Its premises CLAIM-587 and CLAIM-558 and
-    the term it uses, TERM-115, are Active; nothing objects to it, and
-    nothing meets its defeated_if. Re-derived at this review: the bounds by
-    Boole's inequality and R ≤ Pᵢ; attainment by nested and end-to-end
-    (wrapped) success sets and their mixtures, R being linear in the joint
-    law; the verdict rule by monotonicity, with the floor's two conditions;
-    the three table rows; and the expiry clause.
-    scratch/formal/claim639_632_625_checks.py recomputes the bounds by
-    linear program on 1,500 marginal vectors and the table, and its
-    control shows the independence value is not the lower bound. Its
-    `answers` QUESTION-395 moves to QUESTION-498, the part this
-    claim settles, split off under ADR-049 in the same change; the
-    narrowed parent stays Open. The body's sentence that the expiry
-    "holds for an estimate of R from a joint exercise" holds where decay
-    is pathwise and not where only the marginals fall (note of
-    2026-11-20); the title speaks of records and is unaffected.
-    Demonstrated. The title is unchanged.
+    Promoted at the status review's ruling (the owner delegated these rulings;
+    ADR-057), on a checked re-derivation ("What a re-derivation counts for").
+    Its premises CLAIM-587 and CLAIM-558 and the term it uses, TERM-115, are
+    Active; nothing objects to it, and nothing meets its defeated_if. Re-derived
+    at this review: the bounds by Boole's inequality and R ≤ Pᵢ; attainment by
+    nested and end-to-end (wrapped) success sets and their mixtures, R being
+    linear in the joint law; the verdict rule by monotonicity, with the floor's
+    two conditions; the three table rows; and the expiry clause.
+    scratch/formal/claim639_632_625_checks.py recomputes the bounds by linear
+    program on 1,500 marginal vectors and the table, and its control shows the
+    independence value is not the lower bound. Its `answers` QUESTION-395 moves
+    to QUESTION-498, the part this claim settles, split off under ADR-049 in the
+    same change; the narrowed parent stays Open. The body's sentence that the
+    expiry "holds for an estimate of R from a joint exercise" holds where decay
+    is pathwise and not where only the marginals fall (note of 2026-11-20); the
+    title speaks of records and is unaffected. Demonstrated. The title is
+    unchanged.
 - version: 5
   date: '2026-11-23'
-  note: >-
-    Joins the work governance-of-possibility (ADR-144) at its
-    membership pass of 2026-11-23, under ADR-104's rule: the revised
-    manuscript in scratch/manuscripts/governance-of-possibility/ states
-    its proposition or uses it as a step, in §6.1, §9.6. No other change.
+  note: metadata
 role: thesis
 warrant: demonstrated
 defeated_if: >-

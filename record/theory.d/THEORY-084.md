@@ -40,12 +40,12 @@ history:
   date: '2026-10-19'
   note: >-
     At the owner's direction, carrying out the promotion audit's decision
-    (record/promotion-audit/decisions/THEORY-084.yaml, batch 010, ADR-047),
-    Step 1, the Fisher–NTK spectral identity, is filed apart as
-    CLAIM-377, demonstrated and Active, with its proof. It is the
-    record's own linear algebra, so a CLAIM (ADR-032). This THEORY cites it
-    for Step 1 and keeps the block inheritance and the threshold claim,
-    whose promote_when is unchanged. The status stays Proposed.
+    (record/promotion-audit/decisions/THEORY-084.yaml, batch 010), Step 1, the
+    Fisher–NTK spectral identity, is filed apart as CLAIM-377, demonstrated and
+    Active, with its proof. It is the record's own linear algebra, so a CLAIM
+    (ADR-032). This THEORY cites it for Step 1 and keeps the block inheritance
+    and the threshold claim, whose promote_when is unchanged. The status stays
+    Proposed.
 - version: 4
   date: '2026-11-11'
   note: >-

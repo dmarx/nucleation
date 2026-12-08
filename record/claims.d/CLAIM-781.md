@@ -26,11 +26,7 @@ history:
     comparison in place of "one rate gap". Version 1's title: "One rate gap does two jobs in a hierarchy: at each level, the ratio of the rate between blocks to the rate within them is the margin by which the block aggregate is a slow manifold and the coarse variable closes, and its logarithm is the spacing between that level and the next in the tree the time geometry becomes; so dynamical hyperbolicity at every level makes the whole geometrically hyperbolic, which is how scale separation makes hierarchical structure and not only marks it".
 - version: 4
   date: '2026-11-23'
-  note: >-
-    Joins the work governance-of-possibility (ADR-144) at its
-    membership pass of 2026-11-23, under ADR-104's rule: the revised
-    manuscript in scratch/manuscripts/governance-of-possibility/ states
-    its proposition or uses it as a step, in §3.1. No other change.
+  note: metadata
 role: thesis
 warrant: interpretive
 defeated_if: >-

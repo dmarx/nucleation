@@ -15,15 +15,14 @@ history:
 - version: 2
   date: '2026-10-19'
   note: >-
-    The warrant was corrected from demonstrated to interpretive at the
-    owner's direction, carrying out the promotion audit's decision
-    (record/promotion-audit/decisions/CLAIM-126.yaml, batch 021, ADR-047).
-    The formal result about the two forms of stitching is CLAIM-268,
-    filed apart under ADR-040 and Active since batch 003. What this claim
-    adds is CLAIM-050's reading of stitching as a test of whether a
-    transport preserves decision-relevant information. That is
-    interpretation, not derivation. The title and the status are
-    unchanged.
+    The warrant was corrected from demonstrated to interpretive at the owner's
+    direction, carrying out the promotion audit's decision
+    (record/promotion-audit/decisions/CLAIM-126.yaml, batch 021). The formal
+    result about the two forms of stitching is CLAIM-268, filed apart under
+    ADR-040 and Active since batch 003. What this claim adds is CLAIM-050's
+    reading of stitching as a test of whether a transport preserves
+    decision-relevant information. That is interpretation, not derivation. The
+    title and the status are unchanged.
 - version: 3
   date: '2026-10-29'
   note: >-

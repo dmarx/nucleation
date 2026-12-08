@@ -19,15 +19,14 @@ history:
 - version: 2
   date: '2026-10-20'
   note: >-
-    Narrowed and promoted, carrying out the promotion audit's decision
-    for THEORY-377 (batch 054, ADR-047 v3). Olston, Loo and Widom (2001)
-    was read in full. The title is held to their simulations: the 1% is
-    one random walk and the 5% the eight walk settings; the trace results
-    are one 50-host trace; "matched" becomes "almost matched", as the paper
-    says; and the gain where queries tolerate imprecision is held to the
-    50-value cache, since with a cache of 20 it mostly disappears. The
-    convergence proof or independent trace study the promote_when asked
-    for moves to QUESTION-227.
+    Narrowed and promoted, carrying out the promotion audit's decision for
+    THEORY-377 (batch 054). Olston, Loo and Widom (2001) was read in full. The
+    title is held to their simulations: the 1% is one random walk and the 5% the
+    eight walk settings; the trace results are one 50-host trace; "matched"
+    becomes "almost matched", as the paper says; and the gain where queries
+    tolerate imprecision is held to the 50-value cache, since with a cache of 20
+    it mostly disappears. The convergence proof or independent trace study the
+    promote_when asked for moves to QUESTION-227.
 - version: 3
   date: '2026-11-11'
   note: >-
@@ -130,7 +129,7 @@ Caching.
 
 ## Note of 2026-10-20: what the title keeps
 
-Checked for the promotion audit (batch 054, [ADR-047](../decisions.d/ADR-047.md) v3), against
+Checked for the promotion audit (batch 054), against
 [NOTE-912](../notes.d/NOTE-912.md)'s full reading of the paper.
 
 - **The random walks (Section 4.2).** With steps uniform in [0.5, 1.5],

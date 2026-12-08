@@ -66,6 +66,7 @@ summary: >-
   data, or holding back, where a query or a standing word already settled
   the matter.
 ---
+<!-- inactive-ok-file: ADR-104 — Superseded; named by a review of work done under it -->
 
 # RETRO-017: The session of 2026-12-06 and 07: an exchange filed, citation made membership, retired entries kept as provenance, and a question split
 

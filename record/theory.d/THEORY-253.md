@@ -18,20 +18,20 @@ history:
   date: '2026-10-19'
   note: >-
     Narrowed and promoted, carrying out the promotion audit's decision for
-    THEORY-253 (batch 045, ADR-047 v3): one study read in full, whose text
-    states the results the title uses. "Sequential onset comes from the
-    optimizer" becomes the measured result in the Geometry model, with the
-    misalignment condition the rotated quadratic shows. The two-task and
-    rotated-quadratic results were reproduced by the record (dated note
-    below). The promote_when moves to QUESTION-193.
+    THEORY-253 (batch 045): one study read in full, whose text states the
+    results the title uses. "Sequential onset comes from the optimizer" becomes
+    the measured result in the Geometry model, with the misalignment condition
+    the rotated quadratic shows. The two-task and rotated-quadratic results were
+    reproduced by the record (dated note below). The promote_when moves to
+    QUESTION-193.
 - version: 3
   date: '2026-10-20'
   note: >-
     The wider claim this account dropped when it was narrowed, that sign-
-    descent-like optimizers such as Adam are one source of sequential
-    skill onset in trained networks, as the paper proposes, is filed as
-    the Proposed THEORY-783, which extends this one (ADR-047 v4,
-    narrowing-loss sweep, batch 068). Status and title are unchanged.
+    descent-like optimizers such as Adam are one source of sequential skill
+    onset in trained networks, as the paper proposes, is filed as the Proposed
+    THEORY-783, which extends this one (narrowing-loss sweep, batch 068). Status
+    and title are unchanged.
 - version: 5
   date: '2026-11-11'
   note: >-
@@ -179,7 +179,7 @@ new evidence about trained networks.
 ## Note of 2026-10-20: the wider claim, filed separately
 
 When this account was narrowed, its wider form went nowhere a later result
-could confirm or reject it. Under [ADR-047](../decisions.d/ADR-047.md) v4 it is now the Proposed
+could confirm or reject it. It is now the Proposed
 [THEORY-783](THEORY-783.md): that sign-descent-like optimizers such as Adam are one
 source of sequential skill onset in trained networks, as the paper
 proposes. This account is that one's evidence, and nothing here changes.

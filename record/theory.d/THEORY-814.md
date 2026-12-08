@@ -19,15 +19,13 @@ date: '2026-10-20'
 source:
 - LIT-988
 summary: >-
-  The general reading that [THEORY-295](THEORY-295.md) held before the
-  promotion audit narrowed it to the memoryless consensus model it proves.
-  Devezer, Nardin, Baumgaertner and Buzbas (2019),
-  [LIT-988](../literature.d/LIT-988.md), read in
-  [NOTE-792](../notes.d/NOTE-792.md), present the decoupling of
-  reproducibility from truth as a lesson for science, not only for their
-  model. Their model has no beliefs, no learning and no memory in the
-  consensus. Filed under [ADR-047](../decisions.d/ADR-047.md) v4 so the wide
-  form stays a thesis evidence can confirm or reject.
+  The general reading that [THEORY-295](THEORY-295.md) held before the promotion
+  audit narrowed it to the memoryless consensus model it proves. Devezer,
+  Nardin, Baumgaertner and Buzbas (2019), [LIT-988](../literature.d/LIT-988.md),
+  read in [NOTE-792](../notes.d/NOTE-792.md), present the decoupling of
+  reproducibility from truth as a lesson for science, not only for their model.
+  Their model has no beliefs, no learning and no memory in the consensus. Filed
+  so the wide form stays a thesis evidence can confirm or reject.
 extends:
 - THEORY-295
 answers:

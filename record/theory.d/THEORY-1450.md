@@ -17,25 +17,23 @@ history:
 - version: 2
   date: '2026-11-06'
   note: >-
-    Narrowed and promoted at the status review's ruling (the owner
-    delegated these rulings), under ADR-065: the title reports what
-    Douglas, Bachelet and Church built and measured, and NOTE-1634 reads
-    the report and captions in full. The authors' hedge on spontaneous
-    activation is restored (ADR-047 kind 3). The old title was 'Douglas,
-    Bachelet and Church built a DNA-origami barrel whose opening is
-    governed by two aptamer locks forming a logical AND gate over
+    Narrowed and promoted at the status review's ruling (the owner delegated
+    these rulings), under ADR-065: the title reports what Douglas, Bachelet and
+    Church built and measured, and NOTE-1634 reads the report and captions in
+    full. The authors' hedge on spontaneous activation is restored. The old
+    title was 'Douglas, Bachelet and Church built a DNA-origami barrel whose
+    opening is governed by two aptamer locks forming a logical AND gate over
     cell-surface antigen inputs, so that the device stays closed and
-    reconfigures to expose its payload only when both designated keys
-    are present, with the key concentration needed to open set by the
-    lock-duplex length, activation at about 10 pM for 16 to 23 bp
-    against about 1 nM for 30 to 44 bp'. The condition asked for the
-    unread Supporting Online Material or an independent replication, and
-    it moves unchanged to QUESTION-419, which lists it under this
-    entry's code; this entry bears_on it: 'A reading of the Supporting
-    Online Material, or an independent replication, confirms in
-    quantitative form the AND truth table across the lock-pair versions
-    (closed with neither or one key, open with both) and the dependence
-    of the key concentration needed to open on lock length.'
+    reconfigures to expose its payload only when both designated keys are
+    present, with the key concentration needed to open set by the lock-duplex
+    length, activation at about 10 pM for 16 to 23 bp against about 1 nM for 30
+    to 44 bp'. The condition asked for the unread Supporting Online Material or
+    an independent replication, and it moves unchanged to QUESTION-419, which
+    lists it under this entry's code; this entry bears_on it: 'A reading of the
+    Supporting Online Material, or an independent replication, confirms in
+    quantitative form the AND truth table across the lock-pair versions (closed
+    with neither or one key, open with both) and the dependence of the key
+    concentration needed to open on lock length.'
 - version: 3
   date: '2026-11-11'
   note: >-

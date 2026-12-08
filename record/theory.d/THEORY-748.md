@@ -45,6 +45,7 @@ summary: >-
 bears_on:
 - QUESTION-219
 ---
+<!-- inactive-ok-file: ADR-047 — Superseded; the rule a history item says this entry was promoted or narrowed under, cited as history -->
 
 # THEORY-748: Signed entropy rate doesn't detect cascades
 

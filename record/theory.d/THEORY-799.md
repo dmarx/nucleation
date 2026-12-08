@@ -18,7 +18,7 @@ date: '2026-10-20'
 source:
 - LIT-869
 summary: >-
-  The degree flow that [THEORY-190](THEORY-190.md)'s title carried before the promotion audit (batch 048) narrowed it to the asymptotic closure of the S¹ connection law. García-Pérez, Boguñá and Serrano (2017), [LIT-869](../literature.d/LIT-869.md), derive it to first order by treating the coarse-grained graph as an S¹ model at every separation. The record's exact computation shows that treatment fails between nearby supernodes, so the flow is unproved. Filed under [ADR-047](../decisions.d/ADR-047.md) v4.
+  The degree flow that [THEORY-190](THEORY-190.md)'s title carried before the promotion audit (batch 048) narrowed it to the asymptotic closure of the S¹ connection law. García-Pérez, Boguñá and Serrano (2017), [LIT-869](../literature.d/LIT-869.md), derive it to first order by treating the coarse-grained graph as an S¹ model at every separation. The record's exact computation shows that treatment fails between nearby supernodes, so the flow is unproved. Filed.
 extends:
 - THEORY-190
 answers:

@@ -17,13 +17,13 @@ history:
 - version: 2
   date: '2026-10-20'
   note: >-
-    Narrowed and promoted, carrying out the promotion audit's decision
-    for THEORY-368 (batch 053, ADR-047 v3): one study read in full,
-    rechecked against the arXiv text. The "until about 10%" clause is now
-    held to DiskANN, HNSW and NSG, the only indexes measured below that
-    queue length. Of the other seven, three were run from a survey's
-    reimplementations, not their authors' code. The promote_when asked for
-    an independent replication, which moves to QUESTION-230.
+    Narrowed and promoted, carrying out the promotion audit's decision for
+    THEORY-368 (batch 053): one study read in full, rechecked against the arXiv
+    text. The "until about 10%" clause is now held to DiskANN, HNSW and NSG, the
+    only indexes measured below that queue length. Of the other seven, three
+    were run from a survey's reimplementations, not their authors' code. The
+    promote_when asked for an independent replication, which moves to
+    QUESTION-230.
 - version: 3
   date: '2026-11-11'
   note: >-
@@ -117,8 +117,7 @@ does, and recall could have risen at small L.
 
 ## Note of 2026-10-20: what the paper measured, rechecked
 
-Rechecked against arXiv 2310.19126v1 for the promotion audit (batch 053,
-[ADR-047](../decisions.d/ADR-047.md) v3).
+Rechecked against arXiv 2310.19126v1 for the promotion audit (batch 053).
 
 - **Below L = 0.1n, only three builds.** The paper runs DiskANN with fast
   preprocessing (R = 70, L = 125, α = 2), HNSW (efConstruction = 200, M = 64)

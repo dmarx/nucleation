@@ -15,29 +15,26 @@ history:
 - version: 2
   date: '2026-11-06'
   note: >-
-    Narrowed and promoted at the status review's ruling (the owner
-    delegated these rulings), under ADR-065. Narrowed first: the authors
-    say decay "may operate outside the performer's awareness", so "and
-    out of the operator's awareness" becomes "and may do so out of the
-    operator's awareness", a mis-statement of their hedge (ADR-047 kind
-    3). The report is read in full in NOTE-1710, and nothing in the
-    record contradicts it. The old title: Macnamara and colleagues argue
-    that when automation performs a subtask while the operator goes on
-    doing the task, the operator's skill at that subtask decays from
-    disuse, the cognitive part more than the procedural part, and out of
-    the operator's awareness, because the task itself is still done and
-    still succeeds. Its promote_when asked that the authors be right,
-    which is more than the title asserts; it moves word for word to
-    THEORY-1545, Proposed, which extends this entry (ADR-047 kind
-    1). The old condition: A study, cited or new, measures operators'
-    unaided skill at a subtask after a period in which automation
-    performed that subtask while they continued the task, against
-    matched operators who performed the subtask themselves, and finds
-    the automated group's decrement larger on the subtask's cognitive
-    components than on its procedural ones, with the automated
-    operators' own assessment of their skill showing no matching
-    decline. A study that finds the decrement but measures no
-    self-assessment settles all but the last clause.
+    Narrowed and promoted at the status review's ruling (the owner delegated
+    these rulings), under ADR-065. Narrowed first: the authors say decay "may
+    operate outside the performer's awareness", so "and out of the operator's
+    awareness" becomes "and may do so out of the operator's awareness", a
+    mis-statement of their hedge. The report is read in full in NOTE-1710, and
+    nothing in the record contradicts it. The old title: Macnamara and
+    colleagues argue that when automation performs a subtask while the operator
+    goes on doing the task, the operator's skill at that subtask decays from
+    disuse, the cognitive part more than the procedural part, and out of the
+    operator's awareness, because the task itself is still done and still
+    succeeds. Its promote_when asked that the authors be right, which is more
+    than the title asserts; it moves word for word to THEORY-1545, Proposed,
+    which extends this entry. The old condition: A study, cited or new, measures
+    operators' unaided skill at a subtask after a period in which automation
+    performed that subtask while they continued the task, against matched
+    operators who performed the subtask themselves, and finds the automated
+    group's decrement larger on the subtask's cognitive components than on its
+    procedural ones, with the automated operators' own assessment of their skill
+    showing no matching decline. A study that finds the decrement but measures
+    no self-assessment settles all but the last clause.
 - version: 3
   date: '2026-11-06'
   note: >-
@@ -48,9 +45,7 @@ history:
     and nothing in it rests on this reading. No status change.
 - version: 4
   date: '2026-11-07'
-  note: >-
-    CLAIM-600 moved into the SYNTHESIS scheme as SYNTHESIS-010 (ADR-077),
-    so `corroborates` names the synthesis. No other change.
+  note: metadata
 tags:
 - cognition
 - learning-and-conditioning

@@ -52,7 +52,7 @@ summary: >-
 works:
 - hyperarticles
 ---
-<!-- inactive-ok-file: CLAIM-178 CLAIM-1292 CLAIM-1200 ADR-143 — Proposed; the premises and the supposition it complements -->
+<!-- inactive-ok-file: CLAIM-178 CLAIM-1292 CLAIM-1200 — Proposed; the premises and the supposition it complements -->
 
 # CLAIM-1258: Legible form is split from productive form
 

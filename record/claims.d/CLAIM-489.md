@@ -38,11 +38,10 @@ complements:
 - CLAIM-082
 - CLAIM-242
 summary: >-
-  [CLAIM-082](CLAIM-082.md)'s version 1 title, kept as its own Proposed entry when the
-  sixth status review narrowed [CLAIM-082](CLAIM-082.md) to what Saussure's value
-  supports ([ADR-047](../decisions.d/ADR-047.md)'s third ruling). It carries the two parts the reading
-  does not: that significance in use is fixed this way, and that contrast
-  works instead of reference rather than alongside it.
+  [CLAIM-082](CLAIM-082.md)'s version 1 title, kept as its own Proposed entry when the sixth status
+  review narrowed [CLAIM-082](CLAIM-082.md) to what Saussure's value supports (the third ruling). It
+  carries the two parts the reading does not: that significance in use is fixed this way, and that
+  contrast works instead of reference rather than alongside it.
 ---
 <!-- inactive-ok-file: CLAIM-082 CLAIM-242 — Proposed; the narrowed claim and the use-level reply, cited as open -->
 

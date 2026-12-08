@@ -16,22 +16,20 @@ history:
 - version: 2
   date: '2026-10-20'
   note: >-
-    Narrowed and promoted, carrying out the promotion audit's decision
-    for THEORY-272 (batch 051, ADR-047 v3). Hopfield (1982) was read
-    in full and gives its numbers in the text. The title is narrowed
-    to his simulations at N = 30 and 100. The fusion clause is held to
-    the one design at N = 100, and the overload clause to the measured
-    case, no stored pattern stable at N = 100 and n = 500. The
-    forgetting clause, reported only in words, is dropped. The dated
-    note below checks the energy argument and the crosstalk estimate.
-    The large-N request in the promote_when moves to
-    QUESTION-201.
+    Narrowed and promoted, carrying out the promotion audit's decision for
+    THEORY-272 (batch 051). Hopfield (1982) was read in full and gives its
+    numbers in the text. The title is narrowed to his simulations at N = 30 and
+    100. The fusion clause is held to the one design at N = 100, and the
+    overload clause to the measured case, no stored pattern stable at N = 100
+    and n = 500. The forgetting clause, reported only in words, is dropped. The
+    dated note below checks the energy argument and the crosstalk estimate. The
+    large-N request in the promote_when moves to QUESTION-201.
 - version: 3
   date: '2026-10-20'
   note: >-
-    The narrowing-loss sweep (batch 069, ADR-047 v4) filed THEORY-800,
-    Proposed, to carry what the narrowing dropped. This entry's status,
-    title and claims are unchanged; a dated note says what moved.
+    The narrowing-loss sweep (batch 069) filed THEORY-800, Proposed, to carry
+    what the narrowing dropped. This entry's status, title and claims are
+    unchanged; a dated note says what moved.
 - version: 4
   date: '2026-11-11'
   note: >-
@@ -129,7 +127,7 @@ n = 10, N = 100; observed 0.6).
 
 ## Note of 2026-10-20: what was measured, and the two checks
 
-Checked for the promotion audit (batch 051, [ADR-047](../decisions.d/ADR-047.md) v3).
+Checked for the promotion audit (batch 051).
 
 1. **The energy argument.** Take V in {0, 1}, T symmetric and Tᵢᵢ = 0.
    Updating unit i changes E = −½ Σᵢⱼ TᵢⱼVᵢVⱼ by ΔE = −ΔVᵢ Σⱼ TᵢⱼVⱼ. The
@@ -156,5 +154,5 @@ Checked for the promotion audit (batch 051, [ADR-047](../decisions.d/ADR-047.md)
 
 ## Note of 2026-10-20: the wider claim, filed Proposed
 
-Under [ADR-047](../decisions.d/ADR-047.md) v4 the narrowing-loss sweep (batch 069) filed [THEORY-800](THEORY-800.md)
+The narrowing-loss sweep (batch 069) filed [THEORY-800](THEORY-800.md)
 as Proposed, extending this entry. It carries Hopfield's large-N capacity of about 0.15N and his forgetting clause, which this entry's title carried before batch 051 narrowed it to his simulations at N = 30 and 100. This entry is its evidence and is not changed by the filing.

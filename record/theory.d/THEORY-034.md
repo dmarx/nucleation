@@ -24,22 +24,20 @@ history:
 - version: 3
   date: '2026-10-29'
   note: >-
-    Narrowed and promoted by the fifteenth status review (ADR-057;
-    ADR-047's evidence ruling: Chakravartty's chapter, LIT-196, read in
-    full in NOTE-149, and each placed text read in its NOTE, for a title
-    that claims no more than those readings show), at the status review's
-    ruling (the owner delegated these rulings). The census is now of the
-    seven texts placed in the table, not of the record's readings, so
-    reading another text cannot falsify it. The old title: Chakravartty's
-    dilemma reaches only structural realisms that keep relata but deny them
-    every intrinsic identity-fixing feature, and among the record's
-    readings two are of that kind: Floridi's informational structural
-    realism and Esfeld and Lam's moderate structural realism. The
-    promote_when asked for the founding texts (LIT-342, French and Ladyman
-    2003, LIT-301) to be read and placed, which the title does not claim.
-    Nobody has placed them, so the dropped clause is open scope (ADR-047,
-    kind 4), and the promote_when moves unchanged to QUESTION-336.
-    CLAIM-134 keeps this reading under grounds.
+    Narrowed and promoted by the fifteenth status review (ADR-057; the evidence
+    ruling: Chakravartty's chapter, LIT-196, read in full in NOTE-149, and each
+    placed text read in its NOTE, for a title that claims no more than those
+    readings show), at the status review's ruling (the owner delegated these
+    rulings). The census is now of the seven texts placed in the table, not of
+    the record's readings, so reading another text cannot falsify it. The old
+    title: Chakravartty's dilemma reaches only structural realisms that keep
+    relata but deny them every intrinsic identity-fixing feature, and among the
+    record's readings two are of that kind: Floridi's informational structural
+    realism and Esfeld and Lam's moderate structural realism. The promote_when
+    asked for the founding texts (LIT-342, French and Ladyman 2003, LIT-301) to
+    be read and placed, which the title does not claim. Nobody has placed them,
+    so the dropped clause is open scope, and the promote_when moves unchanged to
+    QUESTION-336. CLAIM-134 keeps this reading under grounds.
 - version: 4
   date: '2026-11-11'
   note: >-

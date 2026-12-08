@@ -43,21 +43,20 @@ history:
   date: '2026-10-20'
   note: >-
     Narrowed and promoted, carrying out the promotion audit's decision for
-    THEORY-194 (batch 061, ADR-047 v3). The title moves from "the
-    renormalization-group relevant one" for the 1D and 2D Ising and 2D
-    dimer models to what LIT-873, read in full in NOTE-674, measured on
-    the two 2D models, with the figures checked against the arXiv PDF. The
-    1D filter comparison is among three candidate filters, so it stays in
-    the body. The closing gloss, that which variables a compression keeps
-    is set by what it must stay informative about, is the record's
-    reading and moves to a dated note. The promote_when moves unchanged to
-    QUESTION-232.
+    THEORY-194 (batch 061). The title moves from "the renormalization-group
+    relevant one" for the 1D and 2D Ising and 2D dimer models to what LIT-873,
+    read in full in NOTE-674, measured on the two 2D models, with the figures
+    checked against the arXiv PDF. The 1D filter comparison is among three
+    candidate filters, so it stays in the body. The closing gloss, that which
+    variables a compression keeps is set by what it must stay informative about,
+    is the record's reading and moves to a dated note. The promote_when moves
+    unchanged to QUESTION-232.
 - version: 5
   date: '2026-10-20'
   note: >-
-    Note of 2026-10-20 added: the wider claim this entry's narrowing
-    dropped is now filed as THEORY-789, Proposed, which extends
-    this one (ADR-047 v4). The title and status are unchanged.
+    Note of 2026-10-20 added: the wider claim this entry's narrowing dropped is
+    now filed as THEORY-789, Proposed, which extends this one. The title and
+    status are unchanged.
 - version: 6
   date: '2026-11-11'
   note: >-
@@ -169,7 +168,7 @@ variable.
 
 ## Note of 2026-10-20: scope at promotion
 
-Promoted on one study read in full ([ADR-047](../decisions.d/ADR-047.md) v3). [NOTE-674](../notes.d/NOTE-674.md) read the
+Promoted on one study read in full. [NOTE-674](../notes.d/NOTE-674.md) read the
 figures from their captions. For the promotion they were checked against
 the arXiv PDF of [LIT-873](../literature.d/LIT-873.md) (18 pp.). Fig. 2(A) shows a single hidden unit
 weighting a 2 × 2 block uniformly. Fig. 4 shows 8 × 8 filters with the
@@ -195,7 +194,6 @@ with it but do not test it apart from the choice of environment.
 
 ## Note of 2026-10-20: the wider claim filed
 
-The promotion audit narrowed this entry to what was shown. Under
-[ADR-047](../decisions.d/ADR-047.md) v4 the claim the narrowing dropped, that the mutual-information criterion finds the renormalization-group-relevant variables in general, where they are not known beforehand. The record's gloss, that which variables a compression keeps is set by what it must stay informative about, is already carried by [CLAIM-152](../claims.d/CLAIM-152.md), which grounds on this entry, is now filed as
+The promotion audit narrowed this entry to what was shown. The claim the narrowing dropped, that the mutual-information criterion finds the renormalization-group-relevant variables in general, where they are not known beforehand. The record's gloss, that which variables a compression keeps is set by what it must stay informative about, is already carried by [CLAIM-152](../claims.d/CLAIM-152.md), which grounds on this entry, is now filed as
 [THEORY-789](THEORY-789.md), Proposed, which extends this entry and takes it as
 evidence. This entry's title and status are unchanged.

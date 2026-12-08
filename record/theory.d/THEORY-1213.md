@@ -29,11 +29,10 @@ promote_when: >-
   Neither can the local-friendliness theorems, which bear on absolute facts,
   not on agreement between perspectives.
 summary: >-
-  The general claim of Di Biagio and Rovelli (2025), [LIT-1676](../literature.d/LIT-1676.md), p. 5: "If the
-  variables couple correctly so as to get correlated, their perspectives
-  will agree". Kept here when the twenty-second status review promoted
-  [THEORY-1074](THEORY-1074.md) as a report of the worked examples ([ADR-065](../decisions.d/ADR-065.md); [ADR-047](../decisions.d/ADR-047.md), kind 1).
-  Asserted, not proved. [THEORY-621](THEORY-621.md) and [THEORY-1080](THEORY-1080.md) leave the same gap open.
+  The general claim of Di Biagio and Rovelli (2025), [LIT-1676](../literature.d/LIT-1676.md), p. 5: "If the variables couple correctly so as to get
+  correlated, their perspectives will agree". Kept here when the twenty-second status review promoted [THEORY-1074](THEORY-1074.md) as a report of the
+  worked examples ([ADR-065](../decisions.d/ADR-065.md)). Asserted, not proved. [THEORY-621](THEORY-621.md) and [THEORY-1080](THEORY-1080.md) leave the
+  same gap open.
 ---
 
 # THEORY-1213: Coupled RQM perspectives agree and combine

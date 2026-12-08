@@ -39,14 +39,11 @@ promote_when: >-
   the county, or if it is accounted for by a present-day confounder the
   instrument shares with attitudes.
 summary: >-
-  The wide form of Acharya, Blackwell and Sen (2016), [LIT-1388](../literature.d/LIT-1388.md), kept here
-  when the status review of 2026-10-30 narrowed [THEORY-889](THEORY-889.md) to what the
-  analysis measured and promoted it ([ADR-065](../decisions.d/ADR-065.md); [ADR-047](../decisions.d/ADR-047.md), kind 1). The paper
-  argues that the attitude difference originated in emancipation's
-  incentives to repress black labor and votes and was transmitted locally.
-  The causal reading rests on an untestable exclusion restriction, residence
-  stands in for descent, and the transmission evidence is not tied to county
-  slavery.
+  The wide form of Acharya, Blackwell and Sen (2016), [LIT-1388](../literature.d/LIT-1388.md), kept here when the status review of
+  2026-10-30 narrowed [THEORY-889](THEORY-889.md) to what the analysis measured and promoted it
+  ([ADR-065](../decisions.d/ADR-065.md)). The paper argues that the attitude difference originated in emancipation's incentives to
+  repress black labor and votes and was transmitted locally. The causal reading rests on an untestable exclusion restriction,
+  residence stands in for descent, and the transmission evidence is not tied to county slavery.
 ---
 
 # THEORY-1225: Slavery's legacy shapes white Southern attitudes

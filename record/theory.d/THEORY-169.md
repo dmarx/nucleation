@@ -18,15 +18,14 @@ history:
   date: '2026-10-19'
   note: >-
     Narrowed and promoted from Proposed to Active at the owner's direction,
-    carrying out the promotion audit's decision for THEORY-169 (batch 024,
-    ADR-047). The title said "linear attention" without qualification; Sun
-    et al.'s identity holds for the unnormalized causal form, and the title
-    now says so and names von Oswald et al.'s construction. The promote_when
-    asked for a check against an independent derivation of the
-    linear-attention/fast-weight correspondence, which the record does not
-    hold; under ADR-047 v2 the three identities are re-derived in the note
-    of 2026-10-19 below. Its scope test, whether the pattern extends to
-    further layer classes, moves unchanged to QUESTION-159.
+    carrying out the promotion audit's decision for THEORY-169 (batch 024). The
+    title said "linear attention" without qualification; Sun et al.'s identity
+    holds for the unnormalized causal form, and the title now says so and names
+    von Oswald et al.'s construction. The promote_when asked for a check against
+    an independent derivation of the linear-attention/fast-weight
+    correspondence, which the record does not hold; the three identities are
+    re-derived in the note of 2026-10-19 below. Its scope test, whether the
+    pattern extends to further layer classes, moves unchanged to QUESTION-159.
 - version: 3
   date: '2026-11-11'
   note: >-
@@ -134,7 +133,7 @@ the readings followed it.
 
 ## Note of 2026-10-19: the three identities, re-derived
 
-Written out for the promotion audit (batch 024, [ADR-047](../decisions.d/ADR-047.md) v2).
+Written out for the promotion audit (batch 024).
 
 - **Linear attention as one gradient step.** For ℓ(W; x_s) =
   ‖Wk_s − v_s‖² with k_s = θ_K x_s and v_s = θ_V x_s, the gradient is

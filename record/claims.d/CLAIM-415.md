@@ -35,17 +35,15 @@ history:
 - version: 4
   date: '2026-10-29'
   note: >-
-    Narrowed at the sixteenth status review (ADR-057), at the status
-    review's ruling (the owner delegated these rulings). The
-    comparison "as the owner can" asserted CLAIM-355, which is
-    Proposed and which the argument does not use; it is A40's gloss,
-    held as CLAIM-355 and linked by complements (ADR-047, kind 2).
-    LIT-1370 leaves grounds: it is Unavailable and unread, and is
-    cited in the body and in the defeat condition only. The old title:
-    A person can be organized by a judgement they attribute to a
-    collective that does not hold it: the audience in a self-model can
-    be a false unity as the owner can, and a judgement can shape a
-    person who rejects it, because resisting it makes it
+    Narrowed at the sixteenth status review (ADR-057), at the status review's
+    ruling (the owner delegated these rulings). The comparison "as the owner
+    can" asserted CLAIM-355, which is Proposed and which the argument does not
+    use; it is A40's gloss, held as CLAIM-355 and linked by complements.
+    LIT-1370 leaves grounds: it is Unavailable and unread, and is cited in the
+    body and in the defeat condition only. The old title: A person can be
+    organized by a judgement they attribute to a collective that does not hold
+    it: the audience in a self-model can be a false unity as the owner can, and
+    a judgement can shape a person who rejects it, because resisting it makes it
     consequential.
 - version: 5
   date: '2026-10-30'

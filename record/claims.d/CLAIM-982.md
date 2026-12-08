@@ -18,13 +18,6 @@ history:
   note: >-
     Filed 2026-11-22 by the assistant, carrying out LEAD-159, from the
     executed study CASE-383.
-- version: 2
-  date: '2026-11-23'
-  note: >-
-    Joins the work governance-of-possibility (ADR-144) at its
-    membership pass of 2026-11-23, under ADR-104's rule: the revised
-    manuscript in scratch/manuscripts/governance-of-possibility/ states
-    its proposition or uses it as a step, in §5.2. No other change.
 - version: 3
   date: '2026-12-07'
   note: status
@@ -70,7 +63,6 @@ summary: >-
 works:
 - governance-of-possibility
 ---
-<!-- inactive-ok-file: ADR-144 — Proposed, Rejected or new; entries this filing cites as open -->
 
 # CLAIM-982: Ablations tell resolve only in conjunction
 

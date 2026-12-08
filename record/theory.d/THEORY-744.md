@@ -30,13 +30,12 @@ history:
 - version: 2
   date: '2026-10-20'
   note: >-
-    Narrowed and promoted, carrying out the promotion audit's decision
-    for THEORY-744 (batch 060, ADR-047 v2). The source's Lemma 8, the
-    kernel expansion on a submanifold, is re-derived for a manifold
-    without boundary (the note below), which completes the interior
-    derivation. The title now says "without boundary" and "minus the
-    generator". The boundary rate and the semigroup limit move to
-    QUESTION-231.
+    Narrowed and promoted, carrying out the promotion audit's decision for
+    THEORY-744 (batch 060). The source's Lemma 8, the kernel expansion on a
+    submanifold, is re-derived for a manifold without boundary (the note below),
+    which completes the interior derivation. The title now says "without
+    boundary" and "minus the generator". The boundary rate and the semigroup
+    limit move to QUESTION-231.
 - version: 3
   date: '2026-11-11'
   note: >-

@@ -27,31 +27,28 @@ history:
 - version: 2
   date: '2026-10-30'
   note: >-
-    Narrowed and promoted by the twenty-fourth status review, at the
-    status review's ruling (the owner delegated these rulings; ADR-065).
-    The title now reports Friedkin's simulations only (NOTE-1374, read
-    in full; Table 2), with LIT-1404 its one source; nothing in the
-    record contradicts them. The old "almost every random strongly
-    connected group" stated a general law, beside re-runs that gave 93%
-    and 96% single leaders on sparser networks of density 0.4. The
-    comparison with the DeGroot–Friedkin step stays in THEORY-1232,
-    Proposed, which extends this entry and keeps the old title and
-    condition word for word (ADR-065 §3; ADR-047 kind 1), because it
-    puts the record's own re-run beside two papers, and a THEORY is a
-    reading of its source. The re-runs, including a second check on
-    2026-10-30 with its script and controls, are in the note of
-    2026-10-30. The old title: "Under reflected appraisal across issues,
-    whether power concentrates in one member depends on the single-issue
-    step: with Friedkin–Johnsen anchoring on initial positions almost
-    every random strongly connected group evolves to a single leader,
-    and with DeGroot consensus the same random complete networks keep
-    power spread". The old promote_when: "An analysis of the
-    Friedkin–Johnsen reflected-appraisal map (Eqs. 6, 9 and 10 of
-    LIT-1404) that finds its fixed points and their stability for
-    strongly connected relative weights, showing that the autocratic
-    fixed points attract almost every start, or a published simulation
-    by others that reproduces the contrast with the DeGroot–Friedkin map
-    on the same networks. A larger simulation by this record would not
+    Narrowed and promoted by the twenty-fourth status review, at the status
+    review's ruling (the owner delegated these rulings; ADR-065). The title now
+    reports Friedkin's simulations only (NOTE-1374, read in full; Table 2), with
+    LIT-1404 its one source; nothing in the record contradicts them. The old
+    "almost every random strongly connected group" stated a general law, beside
+    re-runs that gave 93% and 96% single leaders on sparser networks of density
+    0.4. The comparison with the DeGroot–Friedkin step stays in THEORY-1232,
+    Proposed, which extends this entry and keeps the old title and condition
+    word for word (ADR-065 §3), because it puts the record's own re-run beside
+    two papers, and a THEORY is a reading of its source. The re-runs, including
+    a second check on 2026-10-30 with its script and controls, are in the note
+    of 2026-10-30. The old title: "Under reflected appraisal across issues,
+    whether power concentrates in one member depends on the single-issue step:
+    with Friedkin–Johnsen anchoring on initial positions almost every random
+    strongly connected group evolves to a single leader, and with DeGroot
+    consensus the same random complete networks keep power spread". The old
+    promote_when: "An analysis of the Friedkin–Johnsen reflected-appraisal map
+    (Eqs. 6, 9 and 10 of LIT-1404) that finds its fixed points and their
+    stability for strongly connected relative weights, showing that the
+    autocratic fixed points attract almost every start, or a published
+    simulation by others that reproduces the contrast with the DeGroot–Friedkin
+    map on the same networks. A larger simulation by this record would not
     settle it."
 - version: 3
   date: '2026-11-11'

@@ -15,13 +15,12 @@ history:
 - version: 1
   date: '2026-10-21'
   note: >-
-    Split from THEORY-647 by the promotion audit (batch 078, ADR-040 and
-    ADR-047 v2), on the pattern of THEORY-770's split from THEORY-673 and
-    THEORY-779's from THEORY-209. THEORY-647 bundled this conditional
-    result with Wenmackers's thesis that outright belief works this way
-    and that the Lottery Paradox dissolves. The result was re-derived in
-    the review, step by step, as written out below; THEORY-647 keeps the
-    thesis and extends this one.
+    Split from THEORY-647 by the promotion audit (batch 078, ADR-040), on the
+    pattern of THEORY-770's split from THEORY-673 and THEORY-779's from
+    THEORY-209. THEORY-647 bundled this conditional result with Wenmackers's
+    thesis that outright belief works this way and that the Lottery Paradox
+    dissolves. The result was re-derived in the review, step by step, as written
+    out below; THEORY-647 keeps the thesis and extends this one.
 tags:
 - mathematics
 - epistemology

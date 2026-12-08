@@ -16,30 +16,11 @@ history:
 - version: 2
   date: '2026-10-30'
   note: >-
-    Promoted by the twenty-fourth status review, at the status review's
-    ruling (the owner delegated these rulings); ADR-065, ADR-057. The
-    first clause holds by definition, and the body sets out the step. The
-    second reports how the memo supports its further claim: "I think such
-    attempts will continue to fail" (NOTE-337, C7). NOTE-337 read the memo
-    in full, and nothing in the record contradicts either clause. The title
-    now names the memo's own target, "logistic" systems, which separate
-    propositions from general laws of inference. "Consistency-seeking
-    logical system" ran C7's target together with C8's separate claim about
-    consistency. That was an imprecise statement, and correcting it drops
-    nothing (ADR-047, kind 3). The old title: If commonsense knowledge includes defaults that later evidence displaces, a monotonic logic, in which an added axiom can never remove a theorem, cannot represent that displacement as it stands; Minsky's further claim, that no consistency-seeking logical system can carry commonsense knowledge, is asserted, not shown. The old promote_when
-    tested the further claim, which the title reports and does not assert:
-    "A reading of the non-monotonic formalisms the critique motivated
-    (default logic, circumscription and their successors), testing whether
-    they represent the memo's cases, defaults displaced by later evidence,
-    within a logical system with a stated consequence relation. If they do,
-    the memo's further claim, that no logistic system can carry
-    commonsense, is refuted, and the account narrows to its first half,
-    which holds by definition. If each repair gives up what made the system
-    logistic, the further claim is promoted. More examples of human
-    inconsistency, or of stereotypes overridden by evidence, cannot settle
-    it." The memo asserts the further claim, so it moves with that
-    condition, word for word, to THEORY-1239, Proposed, which extends this entry
-    (ADR-065 §3; ADR-047, kind 1).
+    Promoted by the twenty-fourth status review, at the status review's ruling (the owner delegated these rulings); ADR-065, ADR-057. The first clause holds by definition, and the body sets out the step. The second reports how the memo supports its further claim: "I think such attempts will continue to fail" (NOTE-337, C7). NOTE-337 read the memo in full, and nothing in the record
+    contradicts either clause. The title now names the memo's own target, "logistic" systems, which separate propositions from general laws of inference. "Consistency-seeking logical system" ran C7's target together with C8's separate claim about consistency. That was an imprecise statement, and correcting it drops nothing. The old title: If commonsense knowledge includes defaults
+    that later evidence displaces, a monotonic logic, in which an added axiom can never remove a theorem, cannot represent that displacement as it stands; Minsky's further claim, that no consistency-seeking logical system can carry commonsense knowledge, is asserted, not shown. The old promote_when tested the further claim, which the title reports and does not assert: "A reading of
+    the non-monotonic formalisms the critique motivated (default logic, circumscription and their successors), testing whether they represent the memo's cases, defaults displaced by later evidence, within a logical system with a stated consequence relation. If they do, the memo's further claim, that no logistic system can carry commonsense, is refuted, and the account narrows to
+    its first half, which holds by definition. If each repair gives up what made the system logistic, the further claim is promoted. More examples of human inconsistency, or of stereotypes overridden by evidence, cannot settle it." The memo asserts the further claim, so it moves with that condition, word for word, to THEORY-1239, Proposed, which extends this entry (ADR-065 §3).
 tags:
 - logic
 - cognition

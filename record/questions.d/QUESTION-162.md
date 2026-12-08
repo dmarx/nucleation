@@ -8,12 +8,7 @@ version: 3
 history:
 - version: 3
   date: '2026-12-02'
-  note: >-
-    Carries the new line hyperbolic-codes first, at ADR-165 (the
-    owner's word of 2026-12-02, "file the new lines"). Its earlier line,
-    learned-structure, pragmatic-transport, stays second: the executive
-    summary of that line proposed dropping it, and that drop is still
-    the owner's to decide. No other change.
+  note: metadata
 tags:
 - representation-learning
 date: '2026-10-19'
@@ -42,8 +37,7 @@ chart at the origin, so the curvature acts only through the Möbius bias
 translations and the distance-based output layer. Until that date
 [THEORY-566](../theory.d/THEORY-566.md)'s promote_when asked for an ablation tying the networks' gains
 to those two operations, which the title does not claim and the body
-disclaims. At the owner's direction, from the promotion audit's batch 027
-([ADR-047](../decisions.d/ADR-047.md)), the THEORY was promoted on the structural claim, and the
+disclaims. At the owner's direction, from the promotion audit's batch 027, the THEORY was promoted on the structural claim, and the
 condition moved here unchanged.
 
 It is open because the paper's comparisons are of whole hyperbolic and

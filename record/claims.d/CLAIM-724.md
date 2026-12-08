@@ -15,20 +15,6 @@ statement: >-
   outside them shows a wrong by the opponent as well
 version: 4
 history:
-- version: 2
-  date: '2026-11-23'
-  note: >-
-    Joins the work governance-of-possibility (ADR-144) at its
-    membership pass of 2026-11-23, under ADR-104's rule: the revised
-    manuscript in scratch/manuscripts/governance-of-possibility/ states
-    its proposition or uses it as a step, in §13.4. No other change.
-- version: 3
-  date: '2026-12-02'
-  note: >-
-    At the line-hygiene pilot of 2026-12-02 (ADR-162): carries
-    self-correction as well, as proposed in the black-sheep section of
-    the realizability executive summary, rechecked and checked against
-    ADR-085. No other change.
 - version: 4
   date: '2026-12-07'
   note: status

@@ -17,15 +17,14 @@ history:
 - version: 2
   date: '2026-10-19'
   note: >-
-    Corrected and promoted at the owner's direction, carrying out the
-    promotion audit's decision for THEORY-585 (batch 044, ADR-047 v2).
-    The failure the source asserts, (4.46) and the non-existence of an
-    operator realising the pull-back, is proved for finite dimensions in
-    the dated note below. The proof also shows the old title's "only on
-    contexts of the form V₁⊗ℂ1" was too strong: agreement is decided by
-    the context's projections, and holds, for instance, on a context of
-    maximally entangled projections. The title now states the exact
-    condition. The former promote_when's refutation route, a variant of
+    Corrected and promoted at the owner's direction, carrying out the promotion
+    audit's decision for THEORY-585 (batch 044). The failure the source asserts,
+    (4.46) and the non-existence of an operator realising the pull-back, is
+    proved for finite dimensions in the dated note below. The proof also shows
+    the old title's "only on contexts of the form V₁⊗ℂ1" was too strong:
+    agreement is decided by the context's projections, and holds, for instance,
+    on a context of maximally entangled projections. The title now states the
+    exact condition. The former promote_when's refutation route, a variant of
     the rules that repairs composites, moves to QUESTION-197.
 - version: 3
   date: '2026-11-11'

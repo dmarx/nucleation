@@ -17,19 +17,17 @@ history:
 - version: 2
   date: '2026-10-29'
   note: >-
-    Narrowed and promoted by the tenth status review (ADR-057; ADR-047's
-    evidence ruling, one study read in full for a title that claims no
-    more than it showed). Frankle et al. (NOTE-514) and Git Re-Basin
-    (NOTE-532) were each read in full, one for each half. The title now
-    names the networks measured, and the exception at initialization,
-    LeNet. The old title: Linear mode connectivity emerges during
-    training, not at initialization: copies trained from a shared state
-    become stable to SGD noise after 1.5–20% of training, and
-    independently trained networks become linearly connected after
-    alignment only gradually. The promote_when asked for evidence outside
-    image classification and beyond MLPs, which the narrowed title does
-    not claim. It moves unchanged to QUESTION-312, as THEORY-285's
-    did to QUESTION-303.
+    Narrowed and promoted by the tenth status review (ADR-057; the evidence
+    ruling, one study read in full for a title that claims no more than it
+    showed). Frankle et al. (NOTE-514) and Git Re-Basin (NOTE-532) were each
+    read in full, one for each half. The title now names the networks measured,
+    and the exception at initialization, LeNet. The old title: Linear mode
+    connectivity emerges during training, not at initialization: copies trained
+    from a shared state become stable to SGD noise after 1.5–20% of training,
+    and independently trained networks become linearly connected after alignment
+    only gradually. The promote_when asked for evidence outside image
+    classification and beyond MLPs, which the narrowed title does not claim. It
+    moves unchanged to QUESTION-312, as THEORY-285's did to QUESTION-303.
 tags:
 - loss-landscapes
 - anthology-candidate

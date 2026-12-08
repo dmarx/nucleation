@@ -17,12 +17,11 @@ history:
 - version: 1
   date: '2026-10-21'
   note: >-
-    Filed Active from NOTE-1048. The bound is Xu et al.'s Theorem 1,
-    with Lemmas 3–4. Its proof was checked step by step below: it is a
-    standard McDiarmid and symmetrization argument, and the one step the
-    paper leaves implicit, that the infimum's estimate is two-sided, is
-    supplied. That meets the condition for Active under ADR-047 v2.
-    Corollary 1.1's constants were read, not re-derived.
+    Filed Active from NOTE-1048. The bound is Xu et al.'s Theorem 1, with Lemmas
+    3–4. Its proof was checked step by step below: it is a standard McDiarmid
+    and symmetrization argument, and the one step the paper leaves implicit,
+    that the infimum's estimate is two-sided, is supplied. That meets the
+    condition for Active. Corollary 1.1's constants were read, not re-derived.
 tags:
 - learning-theory
 - information-theory

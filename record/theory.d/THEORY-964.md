@@ -6,13 +6,13 @@ formerly:
 superseded_by:
 - THEORY-963
 promote_when: >-
-  A step-by-step re-derivation, recorded under ADR-047 v2, of the upper
-  bound for locally observable games (CBP's Corollary 3 against stochastic
-  opponents, or a corrected NeighborhoodWatch bound against adversarial
-  ones), together with the T^2/3 lower bound of Theorem 4, or a reading of
-  a later complete source that restates the classification with its
-  proofs, such as Lattimore and Szepesvári's corrected adversarial
-  analysis. A citation of the classification by others does not count.
+  A step-by-step re-derivation, recorded, of the upper bound for locally
+  observable games (CBP's Corollary 3 against stochastic opponents, or a
+  corrected NeighborhoodWatch bound against adversarial ones), together with the
+  T^2/3 lower bound of Theorem 4, or a reading of a later complete source that
+  restates the classification with its proofs, such as Lattimore and
+  Szepesvári's corrected adversarial analysis. A citation of the classification
+  by others does not count.
 title: 'Partial monitoring has four regret rates'
 statement: >-
   The minimax regret of a finite partial-monitoring game takes one of four
@@ -35,26 +35,24 @@ history:
 - version: 2
   date: '2026-10-25'
   note: >-
-    Lattimore and Szepesvári are now read (LIT-1524, NOTE-1162), and
-    cited in place of the arXiv number. A dated note records that the
-    promote_when is met by its second disjunct, but that two clauses are
-    mis-stated: the trivial class is "no pair of neighbouring actions", and
-    the lower bound's v must lie in the kernel of every signal matrix in
-    N_ab (THEORY-961). The reading proposes that this entry be
-    Superseded by THEORY-963 rather than promoted, which is the owner's
-    decision under ADR-047. The status is unchanged.
+    Lattimore and Szepesvári are now read (LIT-1524, NOTE-1162), and cited in
+    place of the arXiv number. A dated note records that the promote_when is met
+    by its second disjunct, but that two clauses are mis-stated: the trivial
+    class is "no pair of neighbouring actions", and the lower bound's v must lie
+    in the kernel of every signal matrix in N_ab (THEORY-961). The reading
+    proposes that this entry be Superseded by THEORY-963 rather than promoted,
+    which is the owner's decision. The status is unchanged.
 - version: 3
   date: '2026-10-25'
   note: >-
-    Superseded by THEORY-963, at the owner's decision of 2026-10-25
-    under ADR-047, from the reading of Lattimore and Szepesvári
-    (NOTE-1162). That entry restates the classification for every
-    finite game with proofs of its missing pieces, as this entry's
-    promote_when asked. Two clauses here are mis-stated: the trivial class
-    is "no pair of neighbouring actions", not "one non-dominated action",
-    and the lower bound's v must lie in the kernel of every signal matrix
-    in N_ab (THEORY-961). Bartók et al.'s CBP results remain as read
-    in NOTE-1164. The body is unchanged.
+    Superseded by THEORY-963, at the owner's decision of 2026-10-25, from the
+    reading of Lattimore and Szepesvári (NOTE-1162). That entry restates the
+    classification for every finite game with proofs of its missing pieces, as
+    this entry's promote_when asked. Two clauses here are mis-stated: the
+    trivial class is "no pair of neighbouring actions", not "one non-dominated
+    action", and the lower bound's v must lie in the kernel of every signal
+    matrix in N_ab (THEORY-961). Bartók et al.'s CBP results remain as read in
+    NOTE-1164. The body is unchanged.
 tags:
 - learning-theory
 - game-theory
@@ -167,11 +165,11 @@ be Superseded by [THEORY-963](THEORY-963.md) rather than promoted:
 
 Its adversarial scope, non-degenerate games only, is also narrower than is
 now known. Whether to supersede or to correct in place and promote is the
-owner's decision under [ADR-047](../decisions.d/ADR-047.md). The status is unchanged.
+owner's decision. The status is unchanged.
 
 ## Superseded, 2026-10-25
 
-At the owner's decision under [ADR-047](../decisions.d/ADR-047.md), this entry is Superseded by
+At the owner's decision, this entry is Superseded by
 [THEORY-963](THEORY-963.md) rather than promoted, for the two mis-stated clauses in
 the note above. Cite [THEORY-963](THEORY-963.md) for the classification and
 [THEORY-961](THEORY-961.md) for the role of degenerate actions and the corrected lower

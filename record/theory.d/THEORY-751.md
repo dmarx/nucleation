@@ -16,23 +16,22 @@ history:
 - version: 1
   date: '2026-10-20'
   note: >-
-    Filed Proposed from NOTE-988. The characterization is the paper's
-    Theorem 2, the examples its §IV and §V-B. The converse is re-derived
-    below directly from the coding definitions, without the paper's
-    appeal to Ahlswede's no-excess-rate theorem, and the counterexample is
-    re-derived with its printing slips corrected. The achievability half
-    rests on El Gamal and Cover's cited theorem, and the Hamming channel
-    was checked numerically, not derived, so the entry is not Active under
-    ADR-047 v2.
+    Filed Proposed from NOTE-988. The characterization is the paper's Theorem 2,
+    the examples its §IV and §V-B. The converse is re-derived below directly
+    from the coding definitions, without the paper's appeal to Ahlswede's
+    no-excess-rate theorem, and the counterexample is re-derived with its
+    printing slips corrected. The achievability half rests on El Gamal and
+    Cover's cited theorem, and the Hamming channel was checked numerically, not
+    derived, so the entry is not Active.
 - version: 2
   date: '2026-10-20'
   note: >-
     Promoted with its title unchanged, carrying out the promotion audit's
-    decision for THEORY-751 (batch 060, ADR-047 v2). The two steps the
-    entry lacked are re-derived in the note below: achievability by
-    superposition coding, from the covering lemma and its conditional
-    form, and a degrading channel for the Hamming optima of every finite
-    source, in closed form from the optimality conditions.
+    decision for THEORY-751 (batch 060). The two steps the entry lacked are
+    re-derived in the note below: achievability by superposition coding, from
+    the covering lemma and its conditional form, and a degrading channel for the
+    Hamming optima of every finite source, in closed form from the optimality
+    conditions.
 tags:
 - information-theory
 - mathematics

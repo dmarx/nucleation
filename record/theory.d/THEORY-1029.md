@@ -15,12 +15,11 @@ history:
 - version: 1
   date: '2026-10-27'
   note: >-
-    Filed Active from NOTE-1195, the reading of the paren-balance post
-    in full. One study, and the title claims only what it measured: three
-    scores with their standard errors and the authors' stated
-    explanation (ADR-047 v3). Its mechanism is the one the main post's §7
-    and the appendix post's §6.1 argue in general (NOTE-1168, C6), which
-    this is the measured case of.
+    Filed Active from NOTE-1195, the reading of the paren-balance post in full.
+    One study, and the title claims only what it measured: three scores with
+    their standard errors and the authors' stated explanation. Its mechanism is
+    the one the main post's §7 and the appendix post's §6.1 argue in general
+    (NOTE-1168, C6), which this is the measured case of.
 - version: 2
   date: '2026-11-11'
   note: >-

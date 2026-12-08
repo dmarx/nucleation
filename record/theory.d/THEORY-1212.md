@@ -31,13 +31,11 @@ promote_when: >-
   closure, or if feedback about influence leaves closure unchanged. More
   issue-sequence data from self-reports alone cannot settle it.
 summary: >-
-  The wide form of Friedkin, Jia and Bullo (2016), [LIT-1482](../literature.d/LIT-1482.md), kept here when
-  the status review of 2026-10-30 narrowed [THEORY-902](THEORY-902.md) to what their
-  experiment measured and promoted it ([ADR-065](../decisions.d/ADR-065.md); [ADR-047](../decisions.d/ADR-047.md), kind 1). The
-  authors argue that a reflected-appraisal step, closure set by realized
-  influence, concentrates influence in deliberating groups. Closure and
-  influence came from one self-report, prior closure was not controlled, and
-  the predicted end state was not reached.
+  The wide form of Friedkin, Jia and Bullo (2016), [LIT-1482](../literature.d/LIT-1482.md), kept here when the status review of
+  2026-10-30 narrowed [THEORY-902](THEORY-902.md) to what their experiment measured and promoted it
+  ([ADR-065](../decisions.d/ADR-065.md)). The authors argue that a reflected-appraisal step, closure set by realized influence,
+  concentrates influence in deliberating groups. Closure and influence came from one self-report, prior closure was not
+  controlled, and the predicted end state was not reached.
 ---
 
 # THEORY-1212: Influence breeds closure, concentrating power

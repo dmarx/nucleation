@@ -16,16 +16,15 @@ history:
 - version: 2
   date: '2026-11-20'
   note: >-
-    Proposed → Active at the status review's ruling (the owner delegated
-    these rulings; ADR-057, ADR-047's rule on re-derivations). Both
-    premises, CLAIM-107 and CLAIM-270, are Active; no objection is filed.
-    The derivation was re-derived step by step by a second checker (the
-    note of 2026-11-20), and scratch/formal/claim635_conservation_retention_check.py
-    checks each step, the bound and the witness on 3,000 random reducible,
-    time-dependent chains over 40 steps, with three controls that fire.
-    The status is credence in the derivation, not in ADR-075, which is
-    Proposed and supplies only the admission route. The claim is
-    unchanged.
+    Proposed → Active at the status review's ruling (the owner delegated these
+    rulings; ADR-057, the rule on re-derivations). Both premises, CLAIM-107 and
+    CLAIM-270, are Active; no objection is filed. The derivation was re-derived step
+    by step by a second checker (the note of 2026-11-20), and
+    scratch/formal/claim635_conservation_retention_check.py checks each step, the
+    bound and the witness on 3,000 random reducible, time-dependent chains over 40
+    steps, with three controls that fire. The status is credence in the derivation,
+    not in ADR-075, which is Proposed and supplies only the admission route. The
+    claim is unchanged.
 - version: 3
   date: '2026-11-21'
   note: note

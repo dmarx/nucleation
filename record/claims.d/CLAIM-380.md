@@ -15,14 +15,13 @@ history:
 - version: 1
   date: '2026-10-19'
   note: >-
-    Split from CLAIM-326 and filed Active at the owner's direction, carrying
-    out the promotion audit's decision (record/promotion-audit/decisions/CLAIM-326.yaml,
-    batch 014, ADR-047). CLAIM-326's step (b) uses the converse of
-    Blackwell's theorem. With finitely many outcomes that converse is
-    THEORY-717, which is Active. For unrestricted outcome spaces it is
-    THEORY-156, which is Proposed. This claim is steps (a) to (d) on the
-    finite case, which is the case coded renderings fall in. CLAIM-326
-    keeps the general statement and rests on it.
+    Split from CLAIM-326 and filed Active at the owner's direction, carrying out the
+    promotion audit's decision (record/promotion-audit/decisions/CLAIM-326.yaml, batch
+    014). CLAIM-326's step (b) uses the converse of Blackwell's theorem. With finitely
+    many outcomes that converse is THEORY-717, which is Active. For unrestricted outcome
+    spaces it is THEORY-156, which is Proposed. This claim is steps (a) to (d) on the
+    finite case, which is the case coded renderings fall in. CLAIM-326 keeps the general
+    statement and rests on it.
 - version: 2
   date: '2026-10-29'
   note: >-

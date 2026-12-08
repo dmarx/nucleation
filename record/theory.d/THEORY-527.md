@@ -19,18 +19,18 @@ history:
   date: '2026-10-20'
   note: >-
     Narrowed and promoted, carrying out the promotion audit's decision for
-    THEORY-527 (batch 055, ADR-047 v2). Theorem 1 and Lemmas 1–2 were
-    re-derived. The verdicts on thermostats, design processes, RL training and
-    learnt policies leave the title: they are argued in prose from the
-    definition and are relative to the variables chosen, not derived. They
-    stay in the body as the authors' arguments. Whether the definition picks
-    out agency, the promote_when, moves to QUESTION-228.
+    THEORY-527 (batch 055). Theorem 1 and Lemmas 1–2 were re-derived. The
+    verdicts on thermostats, design processes, RL training and learnt policies
+    leave the title: they are argued in prose from the definition and are
+    relative to the variables chosen, not derived. They stay in the body as the
+    authors' arguments. Whether the definition picks out agency, the
+    promote_when, moves to QUESTION-228.
 - version: 3
   date: '2026-10-20'
   note: >-
-    The narrowing-loss sweep (batch 069, ADR-047 v4) filed THEORY-801,
-    Proposed, to carry what the narrowing dropped. This entry's status,
-    title and claims are unchanged; a dated note says what moved.
+    The narrowing-loss sweep (batch 069) filed THEORY-801, Proposed, to carry
+    what the narrowing dropped. This entry's status, title and claims are
+    unchanged; a dated note says what moved.
 - version: 4
   date: '2026-10-21'
   note: >-
@@ -186,5 +186,5 @@ paper's verdicts on particular systems are not consequences of it.
 
 ## Note of 2026-10-20: the wider claim, filed Proposed
 
-Under [ADR-047](../decisions.d/ADR-047.md) v4 the narrowing-loss sweep (batch 069) filed [THEORY-801](THEORY-801.md)
+The narrowing-loss sweep (batch 069) filed [THEORY-801](THEORY-801.md)
 as Proposed, extending this entry. It carries Kenton et al.'s definition of agency and the verdicts they argue from it (thermostat and design process, RL training and learnt policy, humans), which this entry's title carried before batch 055 narrowed it to the recovery theorem. This entry is its evidence and is not changed by the filing.

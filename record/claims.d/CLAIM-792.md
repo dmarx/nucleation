@@ -49,7 +49,6 @@ summary: >-
   improves its improver). The wording is the assistant's (Claude, in this
   session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: ADR-120 ADR-124 — Proposed or Open; filed on 2026-11-21 and cited in the refresh of this pull request -->
 
 
 # CLAIM-792: Noticing misfits delegated, not revision

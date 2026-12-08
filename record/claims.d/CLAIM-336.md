@@ -54,8 +54,8 @@ history:
   note: >-
     Superseded by SYNTHESIS-011, the same synthesis moved into the SYNTHESIS
     scheme at the synthesis review of 2026-11-07 (ADR-078), keeping its
-    standing (ADR-077). Corrections are marked there; the content here is
-    unchanged, and the claim is kept so that what cites it still resolves.
+    standing. Corrections are marked there; the content here is unchanged, and
+    the claim is kept so that what cites it still resolves.
 - version: 9
   date: '2026-11-08'
   note: >-

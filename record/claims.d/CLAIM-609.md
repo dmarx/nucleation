@@ -16,34 +16,32 @@ history:
 - version: 2
   date: '2026-11-06'
   note: >-
-    Promoted at the status review's ruling (the owner delegated these
-    rulings), under ADR-057: a demonstrated claim, proved in one line
-    (H = CᵀKC + T, so (H + λI)u = (T + λI)u when Cu = 0). Its only edge is
-    corroborated_by THEORY-1414, which is Active. The localization clause
-    is hedged to Tu not zero under ADR-047's kind 3. Read as the force's
-    direction, the old clause was met by the claim's own check: on network
-    A of scratch/formal/rocks_mehta_check.py, the braced strip, Tu = 0, and
-    the force λu lies mostly off the prestressed nodes at every λ (a share
-    of 0.48 to 0.95). The body already said "whenever Tu ≠ 0". The
-    twenty-eighth pass's second check, which re-ran the script, missed it.
-    The defeated_if's third clause is hedged to match, and a clause for the
-    rigid-cluster statement, which had none, is added. The script's own
-    check of the identity was circular, since it built H as CᵀKC + T; the
-    twenty-ninth pass added a finite-difference Hessian of the network's
-    energy. Re-run: it matches CᵀKC + T to at most 2.3e-10 in all twelve
-    runs, and (H_fd + λI)u = (T + λI)u for every u in ker C. Two wrong-T
-    controls fail as they must in all four prestressed runs: omitting T, and
-    the projector b̂b̂ᵀ in place of I − b̂b̂ᵀ. At the level of the force, the
-    wrong projector breaks the identity on network B, where Tu ≠ 0, and
-    cannot do so on network A, where Tu = 0. Old title: 'In a
-    central-force network at a stable ground state, the external force that
-    couples to a linear zero mode u is (T + λI)u, with T the prestress
-    matrix and λ the regularizer, so bond stiffness never redirects it, and
-    as λ goes to zero it is supported only on the nodes of prestressed
-    bonds; prestress carried by a cluster that every zero mode moves
-    rigidly redirects nothing'. Old third clause of the condition: "or in
-    which, as λ goes to zero, it has a component on a node incident to no
-    prestressed bond".
+    Promoted at the status review's ruling (the owner delegated these rulings),
+    under ADR-057: a demonstrated claim, proved in one line (H = CᵀKC + T, so (H
+    + λI)u = (T + λI)u when Cu = 0). Its only edge is corroborated_by
+    THEORY-1414, which is Active. The localization clause is hedged to Tu not
+    zero under the kind 3. Read as the force's direction, the old clause was met
+    by the claim's own check: on network A of
+    scratch/formal/rocks_mehta_check.py, the braced strip, Tu = 0, and the force
+    λu lies mostly off the prestressed nodes at every λ (a share of 0.48 to
+    0.95). The body already said "whenever Tu ≠ 0". The twenty-eighth pass's
+    second check, which re-ran the script, missed it. The defeated_if's third
+    clause is hedged to match, and a clause for the rigid-cluster statement,
+    which had none, is added. The script's own check of the identity was
+    circular, since it built H as CᵀKC + T; the twenty-ninth pass added a
+    finite-difference Hessian of the network's energy. Re-run: it matches CᵀKC +
+    T to at most 2.3e-10 in all twelve runs, and (H_fd + λI)u = (T + λI)u for
+    every u in ker C. Two wrong-T controls fail as they must in all four
+    prestressed runs: omitting T, and the projector b̂b̂ᵀ in place of I − b̂b̂ᵀ.
+    At the level of the force, the wrong projector breaks the identity on
+    network B, where Tu ≠ 0, and cannot do so on network A, where Tu = 0. Old
+    title: 'In a central-force network at a stable ground state, the external
+    force that couples to a linear zero mode u is (T + λI)u, with T the
+    prestress matrix and λ the regularizer, so bond stiffness never redirects
+    it, and as λ goes to zero it is supported only on the nodes of prestressed
+    bonds; prestress carried by a cluster that every zero mode moves rigidly
+    redirects nothing'. Old third clause of the condition: "or in which, as λ
+    goes to zero, it has a component on a node incident to no prestressed bond".
 - version: 3
   date: '2026-11-11'
   note: >-

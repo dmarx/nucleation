@@ -1,0 +1,101 @@
+---
+status: Proposed
+status_note: >-
+  Proposed: A's three-way split, corrected by the assistant into four; two
+  of the terms it uses ([TERM-229](../terms.d/TERM-229.md), [TERM-237](../terms.d/TERM-237.md)) are themselves Proposed, and no
+  case yet shows each pair apart.
+title: 'Available, salient and practically effective possibilities need not coincide'
+statement: >-
+  For an organization, the actions its environment and form of life afford,
+  the actions that become significant from its perspective, the actions its
+  processes can settle on, and the actions it can carry out are four sets,
+  and none of them is fixed by another
+version: 1
+role: thesis
+warrant: interpretive
+defeated_if: >-
+  A showing that for organizations one of the four sets is a function of
+  another, for example that what is salient from a perspective is just what
+  its practical authority can settle, so that no case can have an action in
+  one and not the other; or a showing that the split adds nothing to
+  DISTINCTION-009 (available against favoured) and QUESTION-264
+  (significance, effectiveness and persistence), every case it separates
+  being already separated there.
+tags:
+- agency
+- embodied-cognition
+- society-and-governance
+date: '2026-12-08'
+line:
+- governing-possibility
+- organization-of-perspective
+uses:
+- TERM-214
+- TERM-229
+- TERM-237
+bears_on:
+- QUESTION-264
+summary: >-
+  A4 §3 of the exchange "Susan Hurley Themes" (ChatGPT, 2026-12-08), on the
+  owner's U4: available, salient and practically effective possibilities,
+  which A offers as "my proposed mapping onto Nucleation's vocabulary, not a
+  claim that the Skilled Intentionality Framework makes exactly this
+  threefold distinction" (Rietveld and Kiverstein 2014, registered Deferred
+  in the same filing). The assistant splits A's third set in two, authorized
+  and realizable, which the record's terms already keep apart. The wording
+  of the three sets is A's (ChatGPT, at A4 of the exchange "Susan Hurley
+  Themes"); adopting it is the owner's call. The split of the third is the
+  assistant's (Claude, in this session).
+---
+<!-- inactive-ok-file: DISTINCTION-009 TERM-229 TERM-237 — Proposed; the nearest held distinction, named as what the claim must add to -->
+
+# CLAIM-tmp5xjyh: Available, salient and practically effective possibilities need not coincide
+
+## The claim
+
+A4 §3 (L740–754) distinguishes "three different kinds of possibility":
+**available** ("Actions that the wider environment and a form of life
+afford"), **salient** ("Actions that become meaningful or relevant from a
+particular perspective") and **practically effective** ("Actions that the
+organization can actually authorize and realize"), and says "These need not
+coincide."
+
+The record has the pieces. [DISTINCTION-009](../distinctions.d/DISTINCTION-009.md) separates deciding what is
+available from favouring some of it. [TERM-237](../terms.d/TERM-237.md) names the organization of
+attention that makes some things salient. [TERM-229](../terms.d/TERM-229.md) is practical authority,
+a process's capacity to settle what the organization decides, and [TERM-214](../terms.d/TERM-214.md)
+is effective reach, what a process can in fact influence "whether or not
+it is authorized". No entry holds the sets together and says they come
+apart.
+
+## Gap filled: "practically effective" is two sets
+
+A's third set joins "authorize" and "realize". The record keeps them apart:
+practical authority ([TERM-229](../terms.d/TERM-229.md)) is about what the organization's processes
+will settle on, effective reach ([TERM-214](../terms.d/TERM-214.md)) about what they can bring about
+"whether or not it is authorized". An organization can authorize what it
+cannot carry out (a board resolves on a project its staff cannot deliver)
+and carry out what nobody authorized (a unit's workaround). So the claim is
+stated over four sets. The wording of this section is the assistant's
+(Claude, in this session).
+
+## Cases of each pair apart
+
+- Available, not salient: an affordance a form of life offers that a
+  perspective does not register (A's own gloss on the Skilled
+  Intentionality Framework, unverified until read).
+- Salient, not authorized: a concern that is significant to members and
+  that no process of the organization will settle on ([QUESTION-264](../questions.d/QUESTION-264.md)'s
+  divergence of significance and effectiveness).
+- Authorized, not realizable, and realizable, not authorized: the two
+  cases above.
+
+These are stipulated, not documented. A case from the record for each pair
+is what would move the claim to Active.
+
+## What it does not say
+
+It does not say the four sets are independent in general, only that none
+is fixed by another; nor that the Skilled Intentionality Framework draws
+the distinction. It is not about what is good to make available, salient
+or effective.

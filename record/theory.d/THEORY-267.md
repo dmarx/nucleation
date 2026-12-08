@@ -18,19 +18,17 @@ history:
   date: '2026-10-20'
   note: >-
     Narrowed and promoted, carrying out the promotion audit's decision for
-    THEORY-267 (batch 050, ADR-047 v3): one primary study read in full, with
-    its regression tables. "A prediction-market price" becomes the Manifold
-    experiment's measured persistence, and "because later trading undoes
-    only part of it" becomes the paper's model, reported with the data's
-    inability to tell it from learning. The former promote_when moves to
-    QUESTION-212.
+    THEORY-267 (batch 050): one primary study read in full, with its regression
+    tables. "A prediction-market price" becomes the Manifold experiment's
+    measured persistence, and "because later trading undoes only part of it"
+    becomes the paper's model, reported with the data's inability to tell it
+    from learning. The former promote_when moves to QUESTION-212.
 - version: 3
   date: '2026-10-20'
   note: >-
-    The narrowing-loss sweep (batch 071, ADR-047 v4) filed
-    THEORY-810, Proposed, to carry what the narrowing dropped. This
-    entry's status, title and claims are unchanged; a dated note says what
-    moved.
+    The narrowing-loss sweep (batch 071) filed THEORY-810, Proposed, to carry
+    what the narrowing dropped. This entry's status, title and claims are
+    unchanged; a dated note says what moved.
 - version: 4
   date: '2026-11-11'
   note: >-
@@ -137,7 +135,7 @@ gives the counterfactual path that historical studies lacked.
 
 ## Note of 2026-10-20: narrowed to the measurement
 
-Promotion audit, batch 050, under [ADR-047](../decisions.d/ADR-047.md) v3. The study is one
+Promotion audit, batch 050. The study is one
 pre-registered randomised field experiment, read in full with its
 regression tables (Tables 2, 3, A1, A3 and A5).
 
@@ -158,4 +156,4 @@ regression tables (Tables 2, 3, A1, A3 and A5).
 
 ## Note of 2026-10-20: the wider claim, filed Proposed
 
-Under [ADR-047](../decisions.d/ADR-047.md) v4 the narrowing-loss sweep (batch 071) filed [THEORY-810](THEORY-810.md) as Proposed, extending this entry. It carries the general reading this entry's title carried before the promotion audit narrowed it: that prediction-market prices in general keep much of an unsupported shock for weeks, as Rasooly and Rozzi propose. This entry is its evidence and is not changed by the filing.
+The narrowing-loss sweep (batch 071) filed [THEORY-810](THEORY-810.md) as Proposed, extending this entry. It carries the general reading this entry's title carried before the promotion audit narrowed it: that prediction-market prices in general keep much of an unsupported shock for weeks, as Rasooly and Rozzi propose. This entry is its evidence and is not changed by the filing.

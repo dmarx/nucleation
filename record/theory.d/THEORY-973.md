@@ -17,12 +17,11 @@ history:
 - version: 1
   date: '2026-10-26'
   note: >-
-    Filed Active from NOTE-1173, the reading of Olsson et al. (2022) in
-    full. One study, but the title claims no more than it measured, its
-    own design supports it (ablation and co-perturbation, not only
-    co-occurrence), and nothing in the record contradicts it (ADR-047 v3).
-    The paper's wider thesis for large models is the Proposed
-    THEORY-990.
+    Filed Active from NOTE-1173, the reading of Olsson et al. (2022) in full.
+    One study, but the title claims no more than it measured, its own design
+    supports it (ablation and co-perturbation, not only co-occurrence), and
+    nothing in the record contradicts it. The paper's wider thesis for large
+    models is the Proposed THEORY-990.
 - version: 2
   date: '2026-10-27'
   note: note

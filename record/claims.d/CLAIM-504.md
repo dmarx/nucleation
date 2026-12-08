@@ -31,11 +31,10 @@ rests_on:
 - CLAIM-205
 summary: >-
   Split from [CLAIM-205](CLAIM-205.md) by the twenty-first status review ([ADR-057](../decisions.d/ADR-057.md);
-  [ADR-047](../decisions.d/ADR-047.md)'s kind 2, the record's own extrapolation). The interlocutor's
-  reading of 2026-10-12 proposed it as the fourth row of [CLAIM-202](CLAIM-202.md)'s
-  comparison. [CLAIM-205](CLAIM-205.md), narrowed, holds that the functional and
-  relevance-theoretic accounts need not fix one context or a static
-  profile; this claim says what their strongest operationalization is.
+  the record's own extrapolation). The interlocutor's reading of 2026-10-12 proposed it as the fourth row of
+  [CLAIM-202](CLAIM-202.md)'s comparison. [CLAIM-205](CLAIM-205.md), narrowed, holds that the functional and
+  relevance-theoretic accounts need not fix one context or a static profile; this claim says what their
+  strongest operationalization is.
 ---
 <!-- inactive-ok-file: CLAIM-202 — Proposed; the thesis whose rival set this claim proposes to extend, open -->
 

@@ -13,11 +13,10 @@ line: 'learned-structure'
 refines:
 - QUESTION-051
 summary: >-
-  Filed when the promotion audit (batch 038, [ADR-047](../decisions.d/ADR-047.md) v2 and v3) narrowed
-  and promoted [THEORY-278](../theory.d/THEORY-278.md) to [LIT-974](../literature.d/LIT-974.md)'s measured cells and its renormalized
-  model. The former promote_when asked whether ordinary training follows
-  that model's dynamics, and whether the central path holds in settings
-  the paper did not test. This question holds both.
+  Filed when the promotion audit (batch 038) narrowed and promoted [THEORY-278](../theory.d/THEORY-278.md) to
+  [LIT-974](../literature.d/LIT-974.md)'s measured cells and its renormalized model. The former promote_when asked whether ordinary
+  training follows that model's dynamics, and whether the central path holds in settings the paper did not test. This question holds
+  both.
 ---
 <!-- inactive-ok-file: CASE-352 CLAIM-933 — new; the study and the claim LEAD-035 filed on 2026-11-22 -->
 

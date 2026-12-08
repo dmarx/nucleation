@@ -32,14 +32,12 @@ promote_when: >-
   problems cannot settle it, and neither can a further derivation of
   which objectives are special cases.
 summary: >-
-  The general form of Friston, Da Costa, Hafner, Hesp and Parr (2020),
-  [LIT-577](../literature.d/LIT-577.md), under [THEORY-426](THEORY-426.md)'s old title. It was kept here when the
-  twenty-fourth status review narrowed [THEORY-426](THEORY-426.md) to the paper's runs and
-  promoted it ([ADR-065](../decisions.d/ADR-065.md) §3; [ADR-047](../decisions.d/ADR-047.md), kind 1). The paper shows the planning
-  claim only in single deterministic runs on a T-maze and an 8 × 8 maze
-  ([NOTE-454](../notes.d/NOTE-454.md), C2). It argues tractability from pruning and sparsity and
-  counts evaluations for one maze (C3). It tries no problem where many
-  outcomes stay plausible, and runs no Bayes-adaptive planner beside it.
+  The general form of Friston, Da Costa, Hafner, Hesp and Parr (2020), [LIT-577](../literature.d/LIT-577.md), under
+  [THEORY-426](THEORY-426.md)'s old title. It was kept here when the twenty-fourth status review narrowed
+  [THEORY-426](THEORY-426.md) to the paper's runs and promoted it ([ADR-065](../decisions.d/ADR-065.md) §3). The paper shows the
+  planning claim only in single deterministic runs on a T-maze and an 8 × 8 maze ([NOTE-454](../notes.d/NOTE-454.md), C2). It
+  argues tractability from pruning and sparsity and counts evaluations for one maze (C3). It tries no problem where many outcomes
+  stay plausible, and runs no Bayes-adaptive planner beside it.
 ---
 
 # THEORY-1245: Recursive EFE makes active inference tree search

@@ -15,15 +15,14 @@ history:
 - version: 1
   date: '2026-10-20'
   note: >-
-    Filed Active from NOTE-982, a full reading of the authors'
-    manuscript. The theorem and its proof are the paper's. Every step is
-    re-derived below, including the three the paper leaves to the reader
-    (the time mollification, the pressure, and the limit of the mollified
-    energy), and the misprinted middle line of its final estimate is
-    corrected. That meets the condition for Active under ADR-047 v2. The
-    identity (10) and the scalings (7), (8) and (12) were also checked
-    numerically on a synthetic field. The comparison with THEORY-754
-    and the shear-flow example are the record's.
+    Filed Active from NOTE-982, a full reading of the authors' manuscript. The
+    theorem and its proof are the paper's. Every step is re-derived below,
+    including the three the paper leaves to the reader (the time mollification,
+    the pressure, and the limit of the mollified energy), and the misprinted
+    middle line of its final estimate is corrected. That meets the condition for
+    Active. The identity (10) and the scalings (7), (8) and (12) were also
+    checked numerically on a synthetic field. The comparison with THEORY-754 and
+    the shear-flow example are the record's.
 - version: 2
   date: '2026-10-20'
   note: >-

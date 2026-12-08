@@ -35,12 +35,10 @@ promote_when: >-
   that solves a problem once someone has formalized it does not count, since
   that is the preparation the claim is about.
 summary: >-
-  The thesis Simon (1973), [LIT-1634](../literature.d/LIT-1634.md), proposes, kept here when the
-  twenty-second status review promoted [THEORY-1084](THEORY-1084.md) as a report of the
-  proposal ([ADR-065](../decisions.d/ADR-065.md); [ADR-047](../decisions.d/ADR-047.md), kind 1). The paper describes the architecture,
-  matches it to an architect, to battleship design and to a chess program,
-  and argues from the seriality of the solver; nothing is built or tested,
-  and Simon states the last part as what his analysis "suggests".
+  The thesis Simon (1973), [LIT-1634](../literature.d/LIT-1634.md), proposes, kept here when the twenty-second status review promoted
+  [THEORY-1084](THEORY-1084.md) as a report of the proposal ([ADR-065](../decisions.d/ADR-065.md)). The paper describes the
+  architecture, matches it to an architect, to battleship design and to a chess program, and argues from the seriality of the solver;
+  nothing is built or tested, and Simon states the last part as what his analysis "suggests".
 ---
 
 # THEORY-1216: Ill-structured problems need no new mechanisms

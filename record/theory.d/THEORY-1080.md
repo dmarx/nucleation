@@ -17,25 +17,23 @@ history:
 - version: 2
   date: '2026-10-30'
   note: >-
-    Promoted by the twenty-second status review, at the status review's
-    ruling (the owner delegated these rulings); ADR-065, ADR-057. The title
-    reports what Rovelli states and what the paper shows, consistency for
-    one measurement and asserted in general; NOTE-1227 read it in full from
-    arXiv v2, the condition never asked for the journal text and no
-    discrepancy is named, and nothing in the record contradicts the report
-    (NOTE-1226 finds it stands for 2021). The old promote_when asked that
-    consistency be proved in general: "A proof that, for an arbitrary
-    network of systems observing each other, rules (i) and (ii) of §III.D
-    (no state except within a further observer's information; no information
-    without interaction) exclude any contradiction between what a third
-    system predicts of two observers' information and what it finds on
-    interacting with them; or a scenario satisfying both rules in which they
-    conflict, which would refute it. Not settled by the single S–O–P case of
-    §II.D, which the paper already gives, nor by arguments that
-    observer-independent facts are impossible, which bear on the first half
-    only." It moves word for word to THEORY-1222, Proposed, which
-    carries Rovelli's general claim and extends this entry (ADR-065 §3;
-    ADR-047, kind 1).
+    Promoted by the twenty-second status review, at the status review's ruling
+    (the owner delegated these rulings); ADR-065, ADR-057. The title reports
+    what Rovelli states and what the paper shows, consistency for one
+    measurement and asserted in general; NOTE-1227 read it in full from arXiv
+    v2, the condition never asked for the journal text and no discrepancy is
+    named, and nothing in the record contradicts the report (NOTE-1226 finds it
+    stands for 2021). The old promote_when asked that consistency be proved in
+    general: "A proof that, for an arbitrary network of systems observing each
+    other, rules (i) and (ii) of §III.D (no state except within a further
+    observer's information; no information without interaction) exclude any
+    contradiction between what a third system predicts of two observers'
+    information and what it finds on interacting with them; or a scenario
+    satisfying both rules in which they conflict, which would refute it. Not
+    settled by the single S–O–P case of §II.D, which the paper already gives,
+    nor by arguments that observer-independent facts are impossible, which bear
+    on the first half only." It moves word for word to THEORY-1222, Proposed,
+    which carries Rovelli's general claim and extends this entry (ADR-065 §3).
 tags:
 - quantum-foundations
 - metaphysics

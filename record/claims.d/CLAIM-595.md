@@ -16,13 +16,12 @@ history:
 - version: 2
   date: '2026-11-06'
   note: >-
-    Narrowed and promoted at the status review's ruling (the owner
-    delegated these rulings; ADR-057, ADR-047 kind 3): the title began
-    "Persistence and nucleating productivity vary independently", and
-    the body concedes that the independence fails for success by a
-    deadline, so the title now says it holds in the committor sense.
-    Its one premise, TERM-117, was adopted in the same change; the
-    committor argument was followed and the deadline table re-run
+    Narrowed and promoted at the status review's ruling (the owner delegated
+    these rulings; ADR-057): the title began "Persistence and nucleating
+    productivity vary independently", and the body concedes that the
+    independence fails for success by a deadline, so the title now says it holds
+    in the committor sense. Its one premise, TERM-117, was adopted in the same
+    change; the committor argument was followed and the deadline table re-run
     (scratch/formal/dna_origami_toys.py, python3 -I).
 role: thesis
 warrant: demonstrated

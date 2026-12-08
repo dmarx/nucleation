@@ -29,11 +29,10 @@ history:
 - version: 1
   date: '2026-10-26'
   note: >-
-    Filed Proposed from NOTE-1178, as the paper's wider thesis, which
-    THEORY-987 and THEORY-992 leave out (ADR-047 v4). The
-    evidence for it is examples and steering of features the authors
-    selected, and a comparison with few-shot probes on seven cases chosen
-    where feature steering worked.
+    Filed Proposed from NOTE-1178, as the paper's wider thesis, which THEORY-987
+    and THEORY-992 leave out. The evidence for it is examples and steering of
+    features the authors selected, and a comparison with few-shot probes on
+    seven cases chosen where feature steering worked.
 tags:
 - representation-learning
 - causality

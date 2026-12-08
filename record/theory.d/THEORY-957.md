@@ -18,12 +18,11 @@ history:
 - version: 1
   date: '2026-10-25'
   note: >-
-    Filed Active from NOTE-1159. The estimate and its properties are
-    Kwon and Perchet's §4.1 and Lemma A.4, and the floor's tuning is
-    Theorem 4.1's γ. Lemma A.4 is re-derived below step by step and was
-    checked by simulation on the approach–avoid signals, which meets the
-    condition for Active under ADR-047 v2. The reading of the floor as
-    protected access is the record's.
+    Filed Active from NOTE-1159. The estimate and its properties are Kwon and
+    Perchet's §4.1 and Lemma A.4, and the floor's tuning is Theorem 4.1's γ.
+    Lemma A.4 is re-derived below step by step and was checked by simulation on
+    the approach–avoid signals, which meets the condition for Active. The
+    reading of the floor as protected access is the record's.
 - version: 2
   date: '2026-11-11'
   note: >-

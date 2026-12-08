@@ -18,7 +18,7 @@ date: '2026-10-20'
 source:
 - LIT-1201
 summary: >-
-  The thesis [THEORY-714](THEORY-714.md)'s title carried before the promotion audit (batch 056) corrected and narrowed it to what I_ccs is and which properties it has. Ince (2017), [LIT-1201](../literature.d/LIT-1201.md), proposes I_ccs as the redundancy measure and reads its negative atoms as misinformation and mechanistic redundancy. Filed under [ADR-047](../decisions.d/ADR-047.md) v4. The re-derivation found that I_ccs fails subset equality, the property Ince argues licenses the lattice, which counts against the thesis without settling it.
+  The thesis [THEORY-714](THEORY-714.md)'s title carried before the promotion audit (batch 056) corrected and narrowed it to what I_ccs is and which properties it has. Ince (2017), [LIT-1201](../literature.d/LIT-1201.md), proposes I_ccs as the redundancy measure and reads its negative atoms as misinformation and mechanistic redundancy. Filed. The re-derivation found that I_ccs fails subset equality, the property Ince argues licenses the lattice, which counts against the thesis without settling it.
 extends:
 - THEORY-714
 answers:

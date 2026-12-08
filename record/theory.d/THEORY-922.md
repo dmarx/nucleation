@@ -17,12 +17,11 @@ history:
 - version: 2
   date: '2026-10-29'
   note: >-
-    Promoted by the tenth status review (ADR-057; ADR-047's evidence
-    ruling, read in full in NOTE-1121); the title claims only
-    correlations in the selected sample, and is unchanged. The
-    promote_when, a replication with intention-to-treat handling and
-    a component design, moves unchanged to QUESTION-307, as
-    THEORY-285's did to QUESTION-303. CLAIM-443 now lists this
+    Promoted by the tenth status review (ADR-057; the evidence ruling, read in
+    full in NOTE-1121); the title claims only correlations in the selected
+    sample, and is unchanged. The promote_when, a replication with
+    intention-to-treat handling and a component design, moves unchanged to
+    QUESTION-307, as THEORY-285's did to QUESTION-303. CLAIM-443 now lists this
     reading under corroborated_by, not grounds (ADR-058).
 - version: 3
   date: '2026-11-11'

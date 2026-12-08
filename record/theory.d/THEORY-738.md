@@ -17,14 +17,13 @@ history:
 - version: 1
   date: '2026-10-19'
   note: >-
-    Split from THEORY-286 and filed Active at the owner's direction,
-    carrying out the promotion audit's decision for THEORY-286 (batch 024,
-    ADR-047). THEORY-286 joined this proved geometry to a conjecture that
-    gradient descent reaches it and to single-seed measurements of trained
-    networks. This THEORY holds LIT-994's Theorem 1 and Corollary 1.3. NOTE-764
-    followed that proof only as sketched, so it was re-derived for the
-    split, by a dual certificate written out below (ADR-047 v2). THEORY-286
-    keeps the rest and extends this one.
+    Split from THEORY-286 and filed Active at the owner's direction, carrying
+    out the promotion audit's decision for THEORY-286 (batch 024). THEORY-286
+    joined this proved geometry to a conjecture that gradient descent reaches it
+    and to single-seed measurements of trained networks. This THEORY holds
+    LIT-994's Theorem 1 and Corollary 1.3. NOTE-764 followed that proof only as
+    sketched, so it was re-derived for the split, by a dual certificate written
+    out below. THEORY-286 keeps the rest and extends this one.
 - version: 2
   date: '2026-11-11'
   note: >-

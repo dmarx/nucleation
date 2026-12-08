@@ -20,13 +20,13 @@ history:
   date: '2026-10-20'
   note: >-
     Narrowed and promoted, carrying out the promotion audit's decision for
-    THEORY-246 (batch 063, ADR-047 v3): one study read in full in NOTE-762,
-    every number in the title from its tables. The lead clause, that
-    objectives which tighten class clusters buy training-class accuracy and
-    pay in new tasks, is a general causal thesis the study measured only as
-    a nine-point correlation, and leaves the title; "fine-tuning removes it"
-    becomes the measured 1.3-point spread. The generality and mechanism
-    requests move unchanged to QUESTION-236.
+    THEORY-246 (batch 063): one study read in full in NOTE-762, every number in
+    the title from its tables. The lead clause, that objectives which tighten
+    class clusters buy training-class accuracy and pay in new tasks, is a
+    general causal thesis the study measured only as a nine-point correlation,
+    and leaves the title; "fine-tuning removes it" becomes the measured
+    1.3-point spread. The generality and mechanism requests move unchanged to
+    QUESTION-236.
 - version: 3
   date: '2026-11-11'
   note: >-
@@ -44,16 +44,14 @@ source:
 summary: >-
   Kornblith, Chen, Lee & Norouzi (2021), [LIT-1044](../literature.d/LIT-1044.md), read in
   [NOTE-762](../notes.d/NOTE-762.md). Across nine objectives for ResNet-50 on ImageNet,
-  penultimate class separation R² runs from 0.349 (softmax) to 0.845
-  (squared error), Papyan's Tr(Σ_W Σ_B†)/C from 21.2 to 0.33, and mean
-  linear transfer to eight new-class datasets falls with R² (Spearman
-  ρ = −0.93), from 75.9% to 48.3%. Cosine-softmax temperature raises R²
-  from 0.24 to 0.77 and lowers transfer from 76.0% to 58.9%. CKA puts the
-  differences in the last third of the network; fine-tuning erases them.
-  The cost is for new classes: relearning the training classes, more
-  separation helps. Networks early-stopped near 92% training accuracy;
-  one dataset; correlational across losses. Promoted 2026-10-20 on this
-  one study (ADR-047 v3), narrowed to what it measured.
+  penultimate class separation R² runs from 0.349 (softmax) to 0.845 (squared error),
+  Papyan's Tr(Σ_W Σ_B†)/C from 21.2 to 0.33, and mean linear transfer to eight new-class
+  datasets falls with R² (Spearman ρ = −0.93), from 75.9% to 48.3%. Cosine-softmax
+  temperature raises R² from 0.24 to 0.77 and lowers transfer from 76.0% to 58.9%. CKA
+  puts the differences in the last third of the network; fine-tuning erases them. The
+  cost is for new classes: relearning the training classes, more separation helps.
+  Networks early-stopped near 92% training accuracy; one dataset; correlational across
+  losses. Promoted 2026-10-20 on this one study, narrowed to what it measured.
 bears_on:
 - QUESTION-051
 - QUESTION-236
@@ -171,7 +169,7 @@ more separated features do better (Figure 6). On Oxford Pets, 25 of whose
 ## Note of 2026-10-20: narrowed and promoted
 
 The promotion audit (batch 063) narrowed the title to what [LIT-1044](../literature.d/LIT-1044.md)
-measured, and promoted it on that one study under [ADR-047](../decisions.d/ADR-047.md) v3. [NOTE-762](../notes.d/NOTE-762.md)
+measured, and promoted it on that one study. [NOTE-762](../notes.d/NOTE-762.md)
 read it in full, with every table checked against the extracted text and
 the Spearman coefficient recomputed from Tables 1 and 3. The title before
 this version opened with a general claim: that training objectives which

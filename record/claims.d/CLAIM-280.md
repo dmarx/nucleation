@@ -24,13 +24,6 @@ history:
     population question is QUESTION-169. The claim is an existence claim,
     which THEORY-216's Active existence clause carries. The claim is
     unchanged.
-- version: 3
-  date: '2026-11-23'
-  note: >-
-    Joins the work governance-of-possibility (ADR-144) at its
-    membership pass of 2026-11-23, under ADR-104's rule: the revised
-    manuscript in scratch/manuscripts/governance-of-possibility/ states
-    its proposition or uses it as a step, in §3.0. No other change.
 - version: 4
   date: '2026-11-24'
   note: metadata

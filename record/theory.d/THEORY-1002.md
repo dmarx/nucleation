@@ -17,11 +17,10 @@ history:
 - version: 1
   date: '2026-10-26'
   note: >-
-    Filed Active from NOTE-1192. One study read in full; the title
-    claims only the five numbers of its Figure 3 and the reading that
-    they bear, and nothing in the record contradicts it (ADR-047 v3). The
-    authors draw the opposite emphasis, that DAS "cannot construct
-    entirely new behaviors from random structure".
+    Filed Active from NOTE-1192. One study read in full; the title claims only
+    the five numbers of its Figure 3 and the reading that they bear, and nothing
+    in the record contradicts it. The authors draw the opposite emphasis, that
+    DAS "cannot construct entirely new behaviors from random structure".
 - version: 2
   date: '2026-11-11'
   note: >-

@@ -15,10 +15,9 @@ history:
 - version: 1
   date: '2026-10-26'
   note: >-
-    Filed Active from NOTE-1176, under ADR-047 v3: the title claims no
-    more than §6.1 measured, the reading was in full, and nothing in the
-    record contradicts it. The paper's own caveat on identifiability is
-    kept in the body.
+    Filed Active from NOTE-1176,: the title claims no more than §6.1 measured,
+    the reading was in full, and nothing in the record contradicts it. The
+    paper's own caveat on identifiability is kept in the body.
 - version: 2
   date: '2026-11-11'
   note: >-

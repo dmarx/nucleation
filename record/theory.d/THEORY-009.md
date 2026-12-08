@@ -61,21 +61,11 @@ history:
 - version: 7
   date: '2026-10-19'
   note: >-
-    Narrowed and promoted from Proposed to Active at the owner's direction,
-    carrying out the promotion audit's decision
-    (record/promotion-audit/decisions/THEORY-009.yaml, batch 007). As titled
-    the claim was contradicted by its own body, which names three routes
-    in the family where self-adjointness does not come from the
-    positive-pair distribution: Simon et al.'s symmetrized loss, Pfau et
-    al.'s precondition on k, and Zhai's composition of the
-    conditional-expectation operator with its adjoint. The title now
-    covers the positive-pair papers and names those routes. The reading of
-    LIT-258 and LIT-249 was checked again for the promotion: P(a, a′) =
-    Σ_z p(z)p(a|z)p(a′|z) = BᵀB, so D^(−½)PD^(−½) is symmetric and positive
-    semidefinite. The owner's rule of 2026-10-19 (ADR-047): a checked step-by-step re-derivation recorded in the decision file meets a promote_when that asks for a proof the record does not hold, and the THEORY is promoted. The promote_when asked for a
-    published analysis of an asymmetric objective, which tests an extension
-    the body disclaims. It moves, with its near misses, to QUESTION-141,
-    and is removed here.
+    Narrowed and promoted from Proposed to Active at the owner's direction, carrying out the promotion audit's decision (record/promotion-audit/decisions/THEORY-009.yaml, batch 007). As titled the claim was contradicted by its own body, which names
+    three routes in the family where self-adjointness does not come from the positive-pair distribution: Simon et al.'s symmetrized loss, Pfau et al.'s precondition on k, and Zhai's composition of the conditional-expectation operator with its adjoint.
+    The title now covers the positive-pair papers and names those routes. The reading of LIT-258 and LIT-249 was checked again for the promotion: P(a, a′) = Σ_z p(z)p(a|z)p(a′|z) = BᵀB, so D^(−½)PD^(−½) is symmetric and positive semidefinite. The
+    owner's rule of 2026-10-19: a checked step-by-step re-derivation recorded in the decision file meets a promote_when that asks for a proof the record does not hold, and the THEORY is promoted. The promote_when asked for a published analysis of an
+    asymmetric objective, which tests an extension the body disclaims. It moves, with its near misses, to QUESTION-141, and is removed here.
 - version: 8
   date: '2026-11-11'
   note: >-

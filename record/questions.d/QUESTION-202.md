@@ -29,11 +29,9 @@ refines:
 - QUESTION-051
 summary: >-
   The promotion condition formerly on [THEORY-083](../theory.d/THEORY-083.md), moved here when [THEORY-083](../theory.d/THEORY-083.md)
-  was narrowed to the runs Papyan, Han and Donoho plotted and promoted on
-  2026-10-20 ([ADR-047](../decisions.d/ADR-047.md) v3). Those runs had balanced classes, no
-  augmentation, dropout removed and one plotted run per learning rate.
-  Whether collapse holds outside that protocol, and why training reaches
-  it, is open.
+  was narrowed to the runs Papyan, Han and Donoho plotted and promoted on 2026-10-20. Those runs had balanced classes, no
+  augmentation, dropout removed and one plotted run per learning rate. Whether collapse holds outside that protocol, and why training
+  reaches it, is open.
 ---
 <!-- inactive-ok-file: THEORY-286 — Proposed; the conjecture that training reaches the endpoint, cited as open -->
 

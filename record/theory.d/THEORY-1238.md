@@ -29,12 +29,10 @@ source:
 extends:
 - THEORY-651
 summary: >-
-  The thesis Sánchez González et al. motivate, filed beside [THEORY-651](THEORY-651.md) by
-  the twenty-fourth status review ([ADR-065](../decisions.d/ADR-065.md) §3; [ADR-047](../decisions.d/ADR-047.md) kind 1).
-  [THEORY-651](THEORY-651.md), Active, holds the mapping and its demonstration; nothing
-  beyond ingestion was measured, so whether the representation is faithful
-  and whether sharing helps is this entry's question, with [THEORY-651](THEORY-651.md)'s
-  old condition.
+  The thesis Sánchez González et al. motivate, filed beside [THEORY-651](THEORY-651.md) by the twenty-fourth status
+  review ([ADR-065](../decisions.d/ADR-065.md) §3). [THEORY-651](THEORY-651.md), Active, holds the mapping and its
+  demonstration; nothing beyond ingestion was measured, so whether the representation is faithful and whether sharing
+  helps is this entry's question, with [THEORY-651](THEORY-651.md)'s old condition.
 ---
 <!-- inactive-ok-file: LIT-083 — Proposed; the preprint this thesis comes from, read in full in NOTE-028 -->
 

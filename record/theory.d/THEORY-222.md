@@ -21,18 +21,18 @@ history:
   date: '2026-10-20'
   note: >-
     Narrowed and promoted, carrying out the promotion audit's decision for
-    THEORY-222 (batch 049, ADR-047 v2). The dated note below gives a
-    four-state construction. The title now names the measure and the
-    intervention distribution; "the scale at which a system's causal
-    structure is most effective" becomes "the level at which effective
-    information is highest". The promote_when, which asks whether the gain
-    survives one distribution at both levels, moves to QUESTION-204.
+    THEORY-222 (batch 049). The dated note below gives a four-state
+    construction. The title now names the measure and the intervention
+    distribution; "the scale at which a system's causal structure is most
+    effective" becomes "the level at which effective information is highest".
+    The promote_when, which asks whether the gain survives one distribution at
+    both levels, moves to QUESTION-204.
 - version: 4
   date: '2026-10-20'
   note: >-
-    Note of 2026-10-20 added: the wider claim this entry's narrowing
-    dropped is now filed as THEORY-787, Proposed, which extends
-    this one (ADR-047 v4). The title and status are unchanged.
+    Note of 2026-10-20 added: the wider claim this entry's narrowing dropped is
+    now filed as THEORY-787, Proposed, which extends this one. The title and
+    status are unchanged.
 - version: 6
   date: '2026-11-11'
   note: >-
@@ -186,7 +186,7 @@ chosen to display it.
 
 ## Note of 2026-10-20: a four-state construction
 
-For the promotion audit (batch 049, [ADR-047](../decisions.d/ADR-047.md) v2). Take micro states a, b,
+For the promotion audit (batch 049). Take micro states a, b,
 c and d. Each of a, b and c moves to one of a, b, c uniformly at random,
 and d moves to itself. With interventions uniform over the four states,
 P(Y = a) = P(Y = b) = P(Y = c) = (3/4)(1/3) = 1/4 and P(Y = d) = 1/4, so
@@ -199,8 +199,7 @@ again at the macro level, which weights d at 1/2 instead of 1/4.
 
 ## Note of 2026-10-20: the wider claim filed
 
-The promotion audit narrowed this entry to what was shown. Under
-[ADR-047](../decisions.d/ADR-047.md) v4 the claim the narrowing dropped, that causation itself, not only effective information, can be most effective at a macro scale, is now filed as
+The promotion audit narrowed this entry to what was shown. The claim the narrowing dropped, that causation itself, not only effective information, can be most effective at a macro scale, is now filed as
 [THEORY-787](THEORY-787.md), Proposed, which extends this entry and takes it as
 evidence. This entry's title and status are unchanged.
 

@@ -16,33 +16,28 @@ history:
 - version: 2
   date: '2026-10-30'
   note: >-
-    Narrowed and promoted by the twenty-second status review, at the
-    status review's ruling (the owner delegated these rulings;
-    ADR-065; ADR-047 kind 3 for the narrowing): the title reports what
-    the model shows, with its hedges kept, and NOTE-002 read the paper
-    in full. "Only in the most favourable of five model solutions"
-    could be read as saying the other four fail; they were never
-    carried through (§6.2), so the title now says the result is shown
-    only for the one carried through. The thesis of the paper's title,
-    that the shower happened and made the cluster, moves to
-    THEORY-1195, Proposed, which extends this entry and keeps the
-    old condition (ADR-047 kind 1). The old title: "The breakup of the
-    Eulalia parent body beside the Jupiter 3:1 resonance, 785–965 Myr
-    ago, can plausibly have supplied the cluster of large lunar
-    craters dated near 800 Ma, but only in the most favourable of five
-    model solutions, with an average largest lunar impactor too small
-    for Copernicus, and with the cluster's absolute date inherited
-    from Copernicus alone" The old promote_when: "Radiometric ages
-    from samples of the other six craters in the ~800 Ma cluster
-    (Al-Khwarizmi, Stefan, Saha, Godin, Das, Lowell), or a CI-like
-    projectile signature at more than one of them. The account is
-    promoted if the sampled craters date inside the shower window the
-    model gives (about 700–850 Ma) and the projectile material is
-    carbonaceous. It is refuted if their sample ages scatter outside
+    Narrowed and promoted by the twenty-second status review, at the status
+    review's ruling (the owner delegated these rulings; ADR-065): the title
+    reports what the model shows, with its hedges kept, and NOTE-002 read the
+    paper in full. "Only in the most favourable of five model solutions" could
+    be read as saying the other four fail; they were never carried through
+    (§6.2), so the title now says the result is shown only for the one carried
+    through. The thesis of the paper's title, that the shower happened and made
+    the cluster, moves to THEORY-1195, Proposed, which extends this entry and
+    keeps the old condition. The old title: "The breakup of the Eulalia parent
+    body beside the Jupiter 3:1 resonance, 785–965 Myr ago, can plausibly have
+    supplied the cluster of large lunar craters dated near 800 Ma, but only in
+    the most favourable of five model solutions, with an average largest lunar
+    impactor too small for Copernicus, and with the cluster's absolute date
+    inherited from Copernicus alone" The old promote_when: "Radiometric ages
+    from samples of the other six craters in the ~800 Ma cluster (Al-Khwarizmi,
+    Stefan, Saha, Godin, Das, Lowell), or a CI-like projectile signature at more
+    than one of them. The account is promoted if the sampled craters date inside
+    the shower window the model gives (about 700–850 Ma) and the projectile
+    material is carbonaceous. It is refuted if their sample ages scatter outside
     it, since the cluster would then be an artefact of scaling N(1) to
-    Copernicus. More model runs cannot settle it, Solutions 1–4
-    carried through included: they bound what is plausible, not what
-    happened."
+    Copernicus. More model runs cannot settle it, Solutions 1–4 carried through
+    included: they bound what is plausible, not what happened."
 tags:
 - natural-sciences
 date: '2026-10-16'

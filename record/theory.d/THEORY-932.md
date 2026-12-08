@@ -20,19 +20,9 @@ history:
 - version: 2
   date: '2026-10-30'
   note: >-
-    Narrowed and promoted to Active at the status review's ruling (the
-    owner delegated these rulings), under ADR-065 §5 and §3 and ADR-047's
-    "Where a narrowing's dropped claims go". A second checker (the
-    twenty-fourth status review) re-derived the model from the all-update
-    rule, the factor x_i and the frequency adjustment, and checked them by
-    script with controls; the steps are in the note of 2026-10-30. The
-    title was narrowed in two ways. "Exact" is now limited to small steps
-    and to policies with every probability at least β, and the
-    experiment is reported with its hedges, three games, one temperature,
-    by eye. The wide form, which Kaisers and Tuyls assert, is kept as
-    THEORY-1234, Proposed, which extends this entry and inherits the
-    promote_when (ADR-047, kind 1). The old title: The replicator-plus-entropy model of Boltzmann Q-learning in two-player stateless games is exact for frequency-adjusted Q-learning, not for Q-learning, whose expected update carries an extra factor of each action's selection probability and whose trajectories in 2×2 games depart from the model depending on initialization. The old
-    promote_when: The 2003 derivation (LIT-1501) read and found to assume, as Kaisers and Tuyls say, that every Q-value changes at rate α; and a quantitative comparison, not only plots, of Q-learning and frequency-adjusted Q-learning against the model's predicted trajectories in 2×2 games over a range of temperatures, showing the frequency-adjusted learner within noise of the model and Q-learning off it in an initialization-dependent way. It is refuted if plain Q-learning with small steps matches the model as closely as the frequency-adjusted learner across initializations. Results in multi-state tasks are wider than this and neither promote nor refute it.
+    Narrowed and promoted to Active at the status review's ruling (the owner delegated these rulings), under ADR-065 §5 and §3 and the "Where a narrowing's dropped claims go". A second checker (the twenty-fourth status review) re-derived the model from the all-update rule, the factor x_i and the frequency adjustment, and checked them by script with controls; the steps are in the note of 2026-10-30. The title was narrowed in two ways. "Exact" is now limited to small steps and to policies with every probability at least β, and the experiment is reported with its hedges, three games, one temperature, by eye. The wide form, which Kaisers and Tuyls assert, is
+    kept as THEORY-1234, Proposed, which extends this entry and inherits the promote_when. The old title: The replicator-plus-entropy model of Boltzmann Q-learning in two-player stateless games is exact for frequency-adjusted Q-learning, not for Q-learning, whose expected update carries an extra factor of each action's selection probability and whose trajectories in 2×2 games depart from the model depending on initialization. The old promote_when: The 2003 derivation (LIT-1501) read and found to assume, as Kaisers and Tuyls say, that every Q-value changes at rate α; and a quantitative comparison, not only plots, of Q-learning and frequency-adjusted
+    Q-learning against the model's predicted trajectories in 2×2 games over a range of temperatures, showing the frequency-adjusted learner within noise of the model and Q-learning off it in an initialization-dependent way. It is refuted if plain Q-learning with small steps matches the model as closely as the frequency-adjusted learner across initializations. Results in multi-state tasks are wider than this and neither promote nor refute it.
 - version: 3
   date: '2026-11-11'
   note: >-
@@ -156,4 +146,4 @@ without condition, and that Q-learning's trajectories "in 2×2 games"
 depart from it depending on initialization. The paper asserts both in
 general, from three games at τ = 0.1 compared by eye. The general form is
 kept as [THEORY-1234](THEORY-1234.md), Proposed, which extends this entry and inherits
-the old promote_when ([ADR-047](../decisions.d/ADR-047.md)'s kind 1).
+the old promote_when.

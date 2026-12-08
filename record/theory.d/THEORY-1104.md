@@ -31,48 +31,41 @@ history:
 - version: 2
   date: '2026-10-30'
   note: >-
-    Promoted by the twenty-second status review, at the status review's
-    ruling (the owner delegated these rulings; ADR-065). The title
-    reports what Tobiasson and colleagues' survey finds and how the
-    authors read it; NOTE-1242 read the paper in full, and nothing in
-    the record contradicts the report. What the condition asked beyond
-    the title, that the authors be right, moves to THEORY-1197,
-    Proposed, which extends this entry and keeps the condition word for
-    word (ADR-065 §3). Narrowed first: "with no pathway from one donor"
-    was a mis-statement, since by NOTE-1242 Myxococcota leads Asgard in
-    nicotinate and nucleotide-sugar metabolism, so the title now names
-    that signal (ADR-047 kind 3; dated note below). The record's own
-    critique, "a reading the gene ancestries alone cannot establish", is
-    split off as CLAIM-508 (kind 2). The old title: "In Tobiasson,
-    Luo, Wolf and Koonin's constrained-tree survey of widespread
-    eukaryotic protein families, Asgard archaea are the largest single
-    prokaryotic source, with about half the likelihood weight in the
-    best-resolved families and the lead in nearly every functional
-    system, while Alphaproteobacteria contribute a small, coherent set
-    centred on the mitochondrion and other bacteria about a third of
-    families, scattered across functions with no pathway from one donor;
-    the authors read this as one Asgard host lineage, one endosymbiont
-    and piecemeal gene transfer rather than further symbioses, a reading
-    the gene ancestries alone cannot establish". The answers edge on QUESTION-277 is
-    moved to bears_on (ADR-060): the reading is evidence on the
-    question, not an answer to it as posed. The old promote_when: "An
-    independent reanalysis, on the genome sampling the authors call for
-    (complete Asgard genomes, closer relatives of the mitochondrial
-    ancestor, better-sampled bacterial phyla), that finds Asgard archaea
-    the largest single source of LECA-traced families both under this
-    paper's filters and under a more permissive pangenome filter such as
-    Bernabeu et al.'s. The share must be measured in a way that can be
-    compared across studies. For the further claim that the other
-    bacteria were not partners, it also needs a criterion other than
-    functional diffuseness that tells a symbiotic donor from a source of
-    transferred genes. Larger surveys run through the same pipeline
-    cannot settle it, and neither can further agreement on
-    information-processing genes, since neither tests the filters or the
-    reading. It is in trouble if the Asgard lead goes when the 50%
-    pangenome floor or the 0.4–0.99 weight window is relaxed. It is also
-    in trouble if one of the scattered bacterial donors turns out to
-    have a functionally coherent, time-clustered contribution like the
-    mitochondrion's."
+    Promoted by the twenty-second status review, at the status review's ruling (the
+    owner delegated these rulings; ADR-065). The title reports what Tobiasson and
+    colleagues' survey finds and how the authors read it; NOTE-1242 read the paper
+    in full, and nothing in the record contradicts the report. What the condition
+    asked beyond the title, that the authors be right, moves to THEORY-1197,
+    Proposed, which extends this entry and keeps the condition word for word
+    (ADR-065 §3). Narrowed first: "with no pathway from one donor" was a
+    mis-statement, since by NOTE-1242 Myxococcota leads Asgard in nicotinate and
+    nucleotide-sugar metabolism, so the title now names that signal (dated note
+    below). The record's own critique, "a reading the gene ancestries alone cannot
+    establish", is split off as CLAIM-508 (kind 2). The old title: "In Tobiasson,
+    Luo, Wolf and Koonin's constrained-tree survey of widespread eukaryotic protein
+    families, Asgard archaea are the largest single prokaryotic source, with about
+    half the likelihood weight in the best-resolved families and the lead in nearly
+    every functional system, while Alphaproteobacteria contribute a small, coherent
+    set centred on the mitochondrion and other bacteria about a third of families,
+    scattered across functions with no pathway from one donor; the authors read this
+    as one Asgard host lineage, one endosymbiont and piecemeal gene transfer rather
+    than further symbioses, a reading the gene ancestries alone cannot establish".
+    The answers edge on QUESTION-277 is moved to bears_on (ADR-060): the reading is
+    evidence on the question, not an answer to it as posed. The old promote_when:
+    "An independent reanalysis, on the genome sampling the authors call for
+    (complete Asgard genomes, closer relatives of the mitochondrial ancestor,
+    better-sampled bacterial phyla), that finds Asgard archaea the largest single
+    source of LECA-traced families both under this paper's filters and under a more
+    permissive pangenome filter such as Bernabeu et al.'s. The share must be
+    measured in a way that can be compared across studies. For the further claim
+    that the other bacteria were not partners, it also needs a criterion other than
+    functional diffuseness that tells a symbiotic donor from a source of transferred
+    genes. Larger surveys run through the same pipeline cannot settle it, and
+    neither can further agreement on information-processing genes, since neither
+    tests the filters or the reading. It is in trouble if the Asgard lead goes when
+    the 50% pangenome floor or the 0.4–0.99 weight window is relaxed. It is also in
+    trouble if one of the scattered bacterial donors turns out to have a
+    functionally coherent, time-clustered contribution like the mitochondrion's."
 - version: 3
   date: '2026-10-30'
   note: >-

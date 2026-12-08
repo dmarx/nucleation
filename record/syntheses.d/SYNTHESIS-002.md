@@ -16,7 +16,7 @@ history:
 - version: 1
   date: '2026-11-07'
   note: >-
-    Moved from CLAIM-624 (version 4) into the SYNTHESIS scheme, as ADR-076's demonstration. Its integrating claim, route, defeater and body are carried over unchanged; the claim's own history is kept on CLAIM-624, now Superseded by this entry.
+    Moved from CLAIM-624 (version 4) into the SYNTHESIS scheme, as the demonstration. Its integrating claim, route, defeater and body are carried over unchanged; the claim's own history is kept on CLAIM-624, now Superseded by this entry.
 - version: 2
   date: '2026-11-07'
   note: >-
@@ -76,22 +76,15 @@ bears_on:
 - QUESTION-129
 - QUESTION-041
 summary: >-
-  A's answer to the owner's U27 and U28 in the second share of the
-  exchange "Individuation, Possibility, and Disposition" (2026-11-06 to
-  07): A60 §6 and §12 to §13, then A62 §3 and §13, one thesis in three
-  versions, filed at its latest (A62 §13) under the synthesis audit of
-  [ADR-075](../decisions.d/ADR-075.md). The question and its presupposition are the owner's
-  ([CLAIM-614](../claims.d/CLAIM-614.md)). Most of its components are held: occlusion is
-  [CLAIM-348](../claims.d/CLAIM-348.md) with [CASE-110](../cases.d/CASE-110.md), the reproductive structure A calls new is
-  [CLAIM-445](../claims.d/CLAIM-445.md) and [TERM-020](../terms.d/TERM-020.md), and A62 §9 restates [CLAIM-462](../claims.d/CLAIM-462.md) uncited. What is
-  A's is the second-order duty of answerability, the five-condition
-  criterion and the claim that the wrong does not reduce to the loss.
-  Corrections are marked. The wording is A's; adopting it is the owner's
-  call. Moved from [CLAIM-624](../claims.d/CLAIM-624.md) into the SYNTHESIS scheme on
-  2026-11-07 ([ADR-076](../decisions.d/ADR-076.md)); it was admitted as an independent
-  hypothesis under [ADR-075](../decisions.d/ADR-075.md).
+  A's answer to the owner's U27 and U28 in the second share of the exchange "Individuation, Possibility, and Disposition" (2026-11-06 to 07): A60 §6 and
+  §12 to §13, then A62 §3 and §13, one thesis in three versions, filed at its latest (A62 §13) under the synthesis audit of
+  [ADR-075](../decisions.d/ADR-075.md). The question and its presupposition are the owner's ([CLAIM-614](../claims.d/CLAIM-614.md)). Most of its
+  components are held: occlusion is [CLAIM-348](../claims.d/CLAIM-348.md) with [CASE-110](../cases.d/CASE-110.md), the reproductive structure A calls new
+  is [CLAIM-445](../claims.d/CLAIM-445.md) and [TERM-020](../terms.d/TERM-020.md), and A62 §9 restates [CLAIM-462](../claims.d/CLAIM-462.md) uncited. What
+  is A's is the second-order duty of answerability, the five-condition criterion and the claim that the wrong does not reduce to the loss. Corrections are
+  marked. The wording is A's; adopting it is the owner's call. Moved from [CLAIM-624](../claims.d/CLAIM-624.md) into the SYNTHESIS scheme on 2026-11-07;
+  it was admitted as an independent hypothesis under [ADR-075](../decisions.d/ADR-075.md).
 ---
-<!-- inactive-ok-file: ADR-076 — filed from the same exchange, Proposed -->
 <!-- inactive-ok-file: CLAIM-624 — filed from the same exchange, Superseded -->
 <!-- inactive-ok-file: SYNTHESIS-004 SYNTHESIS-003 SYNTHESIS-001 — filed from the same exchange, Proposed or Deferred; cited as filed -->
 <!-- inactive-ok-file: CLAIM-016 TERM-086 — Deferred, Proposed; cited with their standing -->

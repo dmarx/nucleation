@@ -12,19 +12,6 @@ statement: >-
   convenience of breaching plus the cost of reporting
 version: 4
 history:
-- version: 2
-  date: '2026-11-07'
-  note: >-
-    Its `illustrates` now points to SYNTHESIS-002, the synthesis
-    CLAIM-624 was moved into (ADR-076), because it is about
-    the current account and not its archived predecessor. The text is
-    unchanged and still names the claim where it was written against it.
-- version: 3
-  date: '2026-11-08'
-  note: >-
-    The syntheses this pointed at returned to CLAIM at the decision that
-    a SYNTHESIS is an account (ADR-084), so `illustrates` names
-    CLAIM-624 for SYNTHESIS-002. No other change.
 - version: 4
   date: '2026-12-02'
   note: metadata
@@ -55,8 +42,6 @@ summary: >-
   history decides. The construction is A's, corrected by the reader;
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: ADR-076 — filed from the same exchange, Proposed -->
-<!-- inactive-ok-file: CLAIM-624 — filed from the same exchange, Proposed; the thesis this case illustrates -->
 
 # CASE-228: Reporting breaches of an hours cap
 

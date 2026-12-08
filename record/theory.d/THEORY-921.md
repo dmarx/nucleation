@@ -15,17 +15,16 @@ history:
 - version: 2
   date: '2026-10-29'
   note: >-
-    Promoted by the fourteenth status review, at the status review's
-    ruling (the owner delegated these rulings; ADR-057; ADR-047's evidence
-    ruling, read in full in NOTE-1137). Narrowed: attributed to the
-    review, which reports no data, and its human samples marked mostly
-    analog, as "What this does not say" already said. The old title: How
-    far fear falls during an extinction or exposure session, or across
-    sessions, does not predict how much fear is expressed at follow-up, in
-    animals, human laboratory samples and fearful human samples. The
-    promote_when moves unchanged to QUESTION-333, as THEORY-920's did
-    to QUESTION-327. CLAIM-446 now cites it as corroboration, not a
-    ground; its supports entry for that claim is removed.
+    Promoted by the fourteenth status review, at the status review's ruling (the
+    owner delegated these rulings; ADR-057; the evidence ruling, read in full in
+    NOTE-1137). Narrowed: attributed to the review, which reports no data, and
+    its human samples marked mostly analog, as "What this does not say" already
+    said. The old title: How far fear falls during an extinction or exposure
+    session, or across sessions, does not predict how much fear is expressed at
+    follow-up, in animals, human laboratory samples and fearful human samples.
+    The promote_when moves unchanged to QUESTION-333, as THEORY-920's did to
+    QUESTION-327. CLAIM-446 now cites it as corroboration, not a ground; its
+    supports entry for that claim is removed.
 tags:
 - psychopathology-and-treatment
 - learning-and-conditioning

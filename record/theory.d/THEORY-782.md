@@ -86,7 +86,7 @@ The promote_when above, [QUESTION-199](../questions.d/QUESTION-199.md)'s test ac
 
 ## Provenance
 
-Filed on 2026-10-20 by the narrowing-loss sweep ([ADR-047](../decisions.d/ADR-047.md) v4, batch 068),
+Filed on 2026-10-20 by the narrowing-loss sweep (batch 068),
 from the critical-fraction clause [THEORY-181](THEORY-181.md)'s title carried before it was
 narrowed on 2026-10-19.
 

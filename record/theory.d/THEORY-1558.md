@@ -28,11 +28,10 @@ history:
   date: '2026-11-06'
   note: >-
     Split from THEORY-1306 by the thirtieth status review, at the status
-    review's ruling (the owner delegated these rulings; ADR-047, kind 1): the
-    wide form that Juarrero's book asserts, kept Proposed while THEORY-1306,
-    narrowed to what the book holds, went Active. The title is THEORY-1306's
-    old title without its attribution; the promote_when is THEORY-1306's,
-    inherited verbatim.
+    review's ruling (the owner delegated these rulings): the wide form that
+    Juarrero's book asserts, kept Proposed while THEORY-1306, narrowed to what
+    the book holds, went Active. The title is THEORY-1306's old title without
+    its attribution; the promote_when is THEORY-1306's, inherited verbatim.
 - version: 3
   date: '2026-12-07'
   note: status

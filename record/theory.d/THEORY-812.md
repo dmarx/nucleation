@@ -19,15 +19,13 @@ date: '2026-10-20'
 source:
 - LIT-1160
 summary: >-
-  The general reading that [THEORY-391](THEORY-391.md) held before the
-  promotion audit narrowed it to what 2,948,000 optimizations at three
-  problem sizes showed. Donoho and Tanner (2009),
-  [LIT-1160](../literature.d/LIT-1160.md), read in
-  [NOTE-933](../notes.d/NOTE-933.md), state it as the hypothesis of "weak
-  universality" and pose the class of ensembles it holds for as an open
-  problem. Nothing about non-Gaussian ensembles is proved. Filed under
-  [ADR-047](../decisions.d/ADR-047.md) v4 so the wide form stays a thesis
-  evidence can confirm or reject.
+  The general reading that [THEORY-391](THEORY-391.md) held before the promotion
+  audit narrowed it to what 2,948,000 optimizations at three problem sizes
+  showed. Donoho and Tanner (2009), [LIT-1160](../literature.d/LIT-1160.md),
+  read in [NOTE-933](../notes.d/NOTE-933.md), state it as the hypothesis of
+  "weak universality" and pose the class of ensembles it holds for as an open
+  problem. Nothing about non-Gaussian ensembles is proved. Filed so the wide
+  form stays a thesis evidence can confirm or reject.
 extends:
 - THEORY-391
 answers:

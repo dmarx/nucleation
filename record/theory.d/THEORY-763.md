@@ -29,14 +29,13 @@ history:
 - version: 1
   date: '2026-10-20'
   note: >-
-    Filed Proposed from NOTE-974, a skim of Isett's paper. The
-    existence theorem is the paper's Theorem 1; its proof was read in
-    outline, with the step from the Main Lemma to the theorem (Section 18)
-    read in full and its limiting exponent checked by hand, and the long
-    estimates were not checked. So the entry is not Active under ADR-047
-    v2. The consequence for the coarse-grained flux, and its two signs, are
-    the record's, derived below from the energy balance re-derived in
-    THEORY-749.
+    Filed Proposed from NOTE-974, a skim of Isett's paper. The existence theorem
+    is the paper's Theorem 1; its proof was read in outline, with the step from
+    the Main Lemma to the theorem (Section 18) read in full and its limiting
+    exponent checked by hand, and the long estimates were not checked. So the
+    entry is not Active. The consequence for the coarse-grained flux, and its
+    two signs, are the record's, derived below from the energy balance
+    re-derived in THEORY-749.
 - version: 2
   date: '2026-10-20'
   note: >-

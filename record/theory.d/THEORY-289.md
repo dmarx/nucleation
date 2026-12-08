@@ -15,14 +15,13 @@ history:
 - version: 2
   date: '2026-10-19'
   note: >-
-    Narrowed and promoted at the owner's direction, carrying out the
-    promotion audit's decision for THEORY-289 (batch 042, ADR-047 v2).
-    Theorems 1 and 2 of Gerstgrasser et al. and the replace case were
-    re-derived, in the dated note below. The title now names ordinary
-    least squares on reused isotropic Gaussian covariates with T ≥ d + 2,
-    says the error is expected excess error, and says it stays below
-    π²/6 times the first fit's while rising every round. The former
-    promote_when, an extension beyond this setting, moves to
+    Narrowed and promoted at the owner's direction, carrying out the promotion
+    audit's decision for THEORY-289 (batch 042). Theorems 1 and 2 of
+    Gerstgrasser et al. and the replace case were re-derived, in the dated note
+    below. The title now names ordinary least squares on reused isotropic
+    Gaussian covariates with T ≥ d + 2, says the error is expected excess error,
+    and says it stays below π²/6 times the first fit's while rising every round.
+    The former promote_when, an extension beyond this setting, moves to
     QUESTION-189.
 - version: 3
   date: '2026-11-11'

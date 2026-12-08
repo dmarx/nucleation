@@ -54,10 +54,10 @@ complements:
 - CLAIM-050
 summary: >-
   The two steps of the manuscript's §5 that [CLAIM-050](CLAIM-050.md) carried until the
-  status review of 2026-10-28 and that rest on works the record has not
-  read: deficiency for the approximate case (Torgersen) and the Wyner-Ziv
-  form of decoder side information. Split off when [CLAIM-050](CLAIM-050.md) was narrowed
-  to what its read sources support ([ADR-047](../decisions.d/ADR-047.md)'s third ruling).
+  status review of 2026-10-28 and that rest on works the record has not read: deficiency
+  for the approximate case (Torgersen) and the Wyner-Ziv form of decoder side
+  information. Split off when [CLAIM-050](CLAIM-050.md) was narrowed to what its read
+  sources support (the third ruling).
 ---
 
 # CLAIM-488: Le Cam deficiency and Wyner-Ziv for translation

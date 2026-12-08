@@ -15,13 +15,13 @@ history:
 - version: 1
   date: '2026-10-19'
   note: >-
-    Split from THEORY-084 and filed Active at the owner's direction,
-    carrying out the promotion audit's decision
-    (record/promotion-audit/decisions/THEORY-084.yaml, batch 010, ADR-047).
-    Step 1 of THEORY-084 is linear algebra, the record's own, as its summary
-    and NOTE-475 say, and a result the record proves is a CLAIM (ADR-032).
-    The proof is written out below. THEORY-084 keeps the block inheritance
-    and the threshold claim, Proposed, and cites this claim for Step 1.
+    Split from THEORY-084 and filed Active at the owner's direction, carrying
+    out the promotion audit's decision
+    (record/promotion-audit/decisions/THEORY-084.yaml, batch 010). Step 1 of
+    THEORY-084 is linear algebra, the record's own, as its summary and NOTE-475
+    say, and a result the record proves is a CLAIM (ADR-032). The proof is
+    written out below. THEORY-084 keeps the block inheritance and the threshold
+    claim, Proposed, and cites this claim for Step 1.
 role: thesis
 warrant: demonstrated
 defeated_if: >-

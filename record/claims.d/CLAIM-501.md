@@ -32,12 +32,10 @@ rests_on:
 grounds:
 - LIT-1845
 summary: >-
-  Split from [CLAIM-233](CLAIM-233.md) by the nineteenth status review ([ADR-057](../decisions.d/ADR-057.md); [ADR-047](../decisions.d/ADR-047.md)'s
-  kind 2, the record's own extrapolation) and promoted by the
-  twenty-first, once Gutt's 1989 thesis (LIT-1845) was read. [CLAIM-233](CLAIM-233.md)
-  holds that functional equivalence and a proposition with its force both
-  predict a pass on the central defeat test. This claim adds Gutt's
-  relevance-theoretic account. The book ([LIT-784](../literature.d/LIT-784.md)) stays unread.
+  Split from [CLAIM-233](CLAIM-233.md) by the nineteenth status review ([ADR-057](../decisions.d/ADR-057.md); the record's own extrapolation) and
+  promoted by the twenty-first, once Gutt's 1989 thesis (LIT-1845) was read. [CLAIM-233](CLAIM-233.md) holds that functional equivalence and a
+  proposition with its force both predict a pass on the central defeat test. This claim adds Gutt's relevance-theoretic account. The book
+  ([LIT-784](../literature.d/LIT-784.md)) stays unread.
 ---
 
 # CLAIM-501: Defeat conditions can't exclude relevance theory

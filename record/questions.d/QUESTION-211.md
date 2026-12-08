@@ -11,11 +11,9 @@ date: '2026-10-20'
 line: 'pragmatic-transport'
 summary: >-
   The promotion condition formerly on [THEORY-175](../theory.d/THEORY-175.md). [THEORY-175](../theory.d/THEORY-175.md) was promoted
-  on 2026-10-20 ([ADR-047](../decisions.d/ADR-047.md) v3) on its invariance, re-derived, and on what
-  Moschella et al. measured: independently trained encoders agree in
-  their cosine profiles to matched anchors only approximately, enough for
-  untrained decoder transfer with loss, while their nearest neighbours
-  mostly differ. The source never fits a map between two spaces.
+  on 2026-10-20 on its invariance, re-derived, and on what Moschella et al. measured: independently trained encoders agree in their
+  cosine profiles to matched anchors only approximately, enough for untrained decoder transfer with loss, while their nearest
+  neighbours mostly differ. The source never fits a map between two spaces.
 ---
 
 # QUESTION-211: How far are independently trained latent spaces from a cosine-preserving map: is the held-out residual of the best orthogonal-times-scalar map close to that of the best linear map where anchor-based stitching works, and does the gap grow where it fails?

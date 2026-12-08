@@ -30,7 +30,7 @@ learner's train-then-predict step on its context, and that one linear
 self-attention layer with constructed weights carries one gradient step of
 in-context linear regression. Until that date its promote_when also asked
 for a test of scope. At the owner's direction, from the promotion audit's
-batch 024 ([ADR-047](../decisions.d/ADR-047.md)), the THEORY was narrowed and promoted on the proved
+batch 024, the THEORY was narrowed and promoted on the proved
 identities, which were re-derived, and that part of the condition moved
 here unchanged.
 

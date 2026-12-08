@@ -29,11 +29,10 @@ history:
 - version: 1
   date: '2026-10-26'
   note: >-
-    Filed Proposed from NOTE-1190, as the wider claim that
-    THEORY-996 leaves out (ADR-047 v4). The authors state it as an
-    expectation: "we think it likely that our results on the Pythia model
-    family will transfer to other LLM families", but "cannot rule out
-    qualitatively different behavior without further evidence".
+    Filed Proposed from NOTE-1190, as the wider claim that THEORY-996 leaves
+    out. The authors state it as an expectation: "we think it likely that our
+    results on the Pythia model family will transfer to other LLM families", but
+    "cannot rule out qualitatively different behavior without further evidence".
 - version: 2
   date: '2026-10-27'
   note: note

@@ -16,16 +16,16 @@ history:
 - version: 1
   date: '2026-10-19'
   note: >-
-    Split from THEORY-174 and filed Active at the owner's direction,
-    carrying out the promotion audit's decision
-    (record/promotion-audit/decisions/THEORY-174.yaml, batch 005, ADR-047).
-    THEORY-174's promote_when concerns only its characterisation half (the
-    corrected Theorem 44 of LIT-845) and says "the monotonicity half is
-    already proved in refereed venues". This THEORY holds that half.
-    NOTE-651 followed the proofs of Theorems 4.1, 4.3 and 4.5 of LIT-846
-    step by step, and NOTE-647 followed the no-cloning proof of LIT-847
-    Theorem 22. The monotonicity step was checked again for the split.
-    THEORY-174 keeps the characterisation and extends this one.
+    Split from THEORY-174 and filed Active at the owner's direction, carrying
+    out the promotion audit's decision
+    (record/promotion-audit/decisions/THEORY-174.yaml, batch 005). THEORY-174's
+    promote_when concerns only its characterisation half (the corrected Theorem
+    44 of LIT-845) and says "the monotonicity half is already proved in refereed
+    venues". This THEORY holds that half. NOTE-651 followed the proofs of
+    Theorems 4.1, 4.3 and 4.5 of LIT-846 step by step, and NOTE-647 followed the
+    no-cloning proof of LIT-847 Theorem 22. The monotonicity step was checked
+    again for the split. THEORY-174 keeps the characterisation and extends this
+    one.
 tags:
 - contextuality
 - mathematics

@@ -19,12 +19,12 @@ history:
   date: '2026-10-20'
   note: >-
     Narrowed and promoted, carrying out the promotion audit's decision for
-    THEORY-376 (batch 073, ADR-047 v3): one simulation study read in full in
-    NOTE-904. The 60% figure now carries the condition under which it was
-    measured (1% queries on an unindexed attribute with a disk cache), and
-    the clustering comparison names the indexes. The promote_when, which
-    asked for an implemented system or a simulation that charges the cache
-    reasoning, moves unchanged to QUESTION-237.
+    THEORY-376 (batch 073): one simulation study read in full in NOTE-904. The
+    60% figure now carries the condition under which it was measured (1% queries
+    on an unindexed attribute with a disk cache), and the clustering comparison
+    names the indexes. The promote_when, which asked for an implemented system
+    or a simulation that charges the cache reasoning, moves unchanged to
+    QUESTION-237.
 - version: 3
   date: '2026-11-11'
   note: >-
@@ -118,7 +118,7 @@ whole answers in cache often enough to avoid server scans.
 ## Note of 2026-10-20: narrowed and promoted
 
 The promotion audit (batch 073) narrowed the title and promoted it on the
-one study it rests on, under [ADR-047](../decisions.d/ADR-047.md) v3. [LIT-1113](../literature.d/LIT-1113.md) was read in full in
+one study it rests on. [LIT-1113](../literature.d/LIT-1113.md) was read in full in
 [NOTE-904](../notes.d/NOTE-904.md), with its tables and figures read from page images. The old title
 gave "answered over 60% of small queries without contacting the server"
 without its condition; the paper reports it for 1% queries on an unindexed

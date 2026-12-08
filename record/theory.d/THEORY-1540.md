@@ -24,11 +24,9 @@ source:
 extends:
 - THEORY-1489
 summary: >-
-  The thesis the authors assert, split from [THEORY-1489](THEORY-1489.md) when the
-  twenty-eighth status review promoted the report of their findings
-  ([ADR-065](../decisions.d/ADR-065.md); [ADR-047](../decisions.d/ADR-047.md) kind 1). [THEORY-1489](THEORY-1489.md) holds that they report the
-  trends and hold this; whether it is true is this entry's question,
-  under the condition [THEORY-1489](THEORY-1489.md) carried, word for word.
+  The thesis the authors assert, split from [THEORY-1489](THEORY-1489.md) when the twenty-eighth status review promoted the report of their
+  findings ([ADR-065](../decisions.d/ADR-065.md)). [THEORY-1489](THEORY-1489.md) holds that they report the trends and hold this; whether it is
+  true is this entry's question, under the condition [THEORY-1489](THEORY-1489.md) carried, word for word.
 ---
 
 # THEORY-1540: Hawai'i wetland birds need perpetual management

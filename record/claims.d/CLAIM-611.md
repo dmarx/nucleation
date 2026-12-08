@@ -25,9 +25,9 @@ history:
 - version: 3
   date: '2026-11-07'
   note: >-
-    Superseded by SYNTHESIS-003, the same synthesis moved into the
-    SYNTHESIS scheme (ADR-076). The content is unchanged; the claim
-    is kept so that what cites it still resolves.
+    Superseded by SYNTHESIS-003, the same synthesis moved into the SYNTHESIS
+    scheme. The content is unchanged; the claim is kept so that what cites it
+    still resolves.
 - version: 4
   date: '2026-11-08'
   note: >-
@@ -64,13 +64,6 @@ history:
     coverage (the owner's laboratory), statistical persistence,
     external maintenance and standing. Reported by the synthesis
     review of 2026-11-11 (seventh round). No other change.
-- version: 8
-  date: '2026-11-23'
-  note: >-
-    Joins the work governance-of-possibility (ADR-144) at its
-    membership pass of 2026-11-23, under ADR-104's rule: the revised
-    manuscript in scratch/manuscripts/governance-of-possibility/ states
-    its proposition or uses it as a step, in §3.0. No other change.
 - version: 9
   date: '2026-12-07'
   note: status

@@ -59,13 +59,6 @@ history:
     QUESTION-100 (an institutional form of its capture branch)" and on
     QUESTION-071 (manipulation). Reading review of 2026-11-11, by
     question. Under ADR-085 it takes will-organization. No other change.
-- version: 14
-  date: '2026-11-23'
-  note: >-
-    Joins the work governance-of-possibility (ADR-144) at its
-    membership pass of 2026-11-23, under ADR-104's rule: the revised
-    manuscript in scratch/manuscripts/governance-of-possibility/ states
-    its proposition or uses it as a step, in §13.5. No other change.
 - version: 15
   date: '2026-11-24'
   note: metadata

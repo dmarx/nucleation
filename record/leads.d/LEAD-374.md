@@ -25,7 +25,7 @@ summary: >-
   owner's request; A does not cite it. The wording is A's; adopting it
   is the owner's call.
 ---
-<!-- inactive-ok-file: ADR-115 CASE-453 — Proposed or new; entries this entry cites as open -->
+<!-- inactive-ok-file: CASE-453 — Proposed or new; entries this entry cites as open -->
 
 # LEAD-374: Weigh merging POSTMORTEM and RETRO into one review scheme with a kind, against the reasons they were kept apart
 

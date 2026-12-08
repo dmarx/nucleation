@@ -4,12 +4,12 @@ status: Proposed
 formerly:
 - THEORY-tmpb4ozq
 promote_when: >-
-  A step-by-step re-derivation, recorded under ADR-047 v2, of the upper
-  bound of Lattimore and Szepesvári's Theorem 3 (their Lemmas 7 and 8 and
-  the decreasing-rate exponential-weights argument of Appendix C), or a
-  reading of a later source that restates the bound with its proof. The
-  lower bound in F is already re-derived below and does not settle it, nor
-  does a citation of the bound by others.
+  A step-by-step re-derivation, recorded, of the upper bound of Lattimore and
+  Szepesvári's Theorem 3 (their Lemmas 7 and 8 and the decreasing-rate
+  exponential-weights argument of Appendix C), or a reading of a later source
+  that restates the bound with its proof. The lower bound in F is already
+  re-derived below and does not settle it, nor does a citation of the bound by
+  others.
 title: 'RelExp3 regret needs only local constants'
 statement: >-
   For a finite partial-monitoring game in which every two actions whose

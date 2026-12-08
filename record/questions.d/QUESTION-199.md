@@ -13,10 +13,9 @@ line: 'learned-structure'
 refines:
 - QUESTION-058
 summary: >-
-  Filed when the promotion audit (batch 043, [ADR-047](../decisions.d/ADR-047.md) v2 and v3) narrowed
-  and promoted [THEORY-181](../theory.d/THEORY-181.md) to the zero-loss injective model and to the one
-  size Liu et al. measured. The former promote_when asked for the
-  multi-size test; this question holds it.
+  Filed when the promotion audit (batch 043) narrowed and promoted
+  [THEORY-181](../theory.d/THEORY-181.md) to the zero-loss injective model and to the one size Liu et
+  al. measured. The former promote_when asked for the multi-size test; this question holds it.
 ---
 
 # QUESTION-199: Does the training fraction at which networks summing two learned embeddings generalise follow the fraction at which the training set's same-answer equations leave only translation and scale free, across group sizes?

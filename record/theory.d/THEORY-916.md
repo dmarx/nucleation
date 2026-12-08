@@ -33,38 +33,35 @@ history:
 - version: 2
   date: '2026-10-30'
   note: >-
-    The twenty-third status review, at the status review's ruling (the
-    owner delegated these rulings; ADR-065, ADR-058). The title is
-    narrowed to the paper's scope (NOTE-1135): Theorem 4.1 assumes a
-    strongly connected network, and Section 5's zero-power result is for
-    the reducible case the authors treat, where every member who is not
-    globally reachable ends with none, not only members no path reaches
-    (ADR-047 kind 3). The old title: "In the DeGroot–Friedkin model, where
-    a group reaches DeGroot consensus on each issue and each member's
-    self-weight on the next issue equals their control over the last,
-    with fixed relative interpersonal weights, self-weights converge from
-    every non-autocratic start to one equilibrium ordered by the
-    eigenvector centralities of those weights: power accumulates above a
-    centrality threshold, is autocratic exactly when the network is a
-    star and democratic exactly when it is doubly stochastic, and members
-    whom no path of influence reaches end with none". The promote_when now
-    asks only for what the title asserts, the proofs (ADR-065 §1). Its
-    second part, a test in groups, asks whether real groups behave as the
-    model does, which the authors do not assert ("an assessment of the
-    validity of the model has just begun", p. 386), so it moves to
-    QUESTION-348 (ADR-047 kind 4). The old promote_when: "Two things.
-    First, the proofs checked by a reader of this record (or a published
-    independent proof or extension that restates Theorem 4.1 and
-    Proposition 4.2), since this reading skimmed them. Second, because the
-    record would lean on the model as a description of groups, a test in
-    groups with a stable network of relative influence, measured
-    independently of the members' self-weights, showing that their
-    influence over outcomes across a sequence of issues orders as the
-    network's eigenvector centralities and concentrates above them. It is
-    refuted as a description if power in such groups orders otherwise, and
-    the theorems are refuted only by an error in the proofs. Simulations
-    of the model cannot settle the second part." CLAIM-448 moves from
-    supports to corroborates (ADR-058): the claim cites the model as its
+    The twenty-third status review, at the status review's ruling (the owner
+    delegated these rulings; ADR-065, ADR-058). The title is narrowed to the
+    paper's scope (NOTE-1135): Theorem 4.1 assumes a strongly connected network,
+    and Section 5's zero-power result is for the reducible case the authors
+    treat, where every member who is not globally reachable ends with none, not
+    only members no path reaches. The old title: "In the DeGroot–Friedkin model,
+    where a group reaches DeGroot consensus on each issue and each member's
+    self-weight on the next issue equals their control over the last, with fixed
+    relative interpersonal weights, self-weights converge from every
+    non-autocratic start to one equilibrium ordered by the eigenvector
+    centralities of those weights: power accumulates above a centrality
+    threshold, is autocratic exactly when the network is a star and democratic
+    exactly when it is doubly stochastic, and members whom no path of influence
+    reaches end with none". The promote_when now asks only for what the title
+    asserts, the proofs (ADR-065 §1). Its second part, a test in groups, asks
+    whether real groups behave as the model does, which the authors do not
+    assert ("an assessment of the validity of the model has just begun", p.
+    386), so it moves to QUESTION-348. The old promote_when: "Two things. First,
+    the proofs checked by a reader of this record (or a published independent
+    proof or extension that restates Theorem 4.1 and Proposition 4.2), since
+    this reading skimmed them. Second, because the record would lean on the
+    model as a description of groups, a test in groups with a stable network of
+    relative influence, measured independently of the members' self-weights,
+    showing that their influence over outcomes across a sequence of issues
+    orders as the network's eigenvector centralities and concentrates above
+    them. It is refuted as a description if power in such groups orders
+    otherwise, and the theorems are refuted only by an error in the proofs.
+    Simulations of the model cannot settle the second part." CLAIM-448 moves
+    from supports to corroborates (ADR-058): the claim cites the model as its
     baseline, a proved special case, and does not rest on it.
 tags:
 - network-science

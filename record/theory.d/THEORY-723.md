@@ -46,6 +46,7 @@ summary: >-
 presupposes:
 - THEORY-004
 ---
+<!-- inactive-ok-file: ADR-047 — Superseded; the rule a history item says this entry was promoted or narrowed under, cited as history -->
 <!-- inactive-ok-file: THEORY-002 — Proposed; the Platonic-hypothesis reading this core was split from and that extends it, cited as open -->
 
 # THEORY-723: Softmax fixes representations up to linear map

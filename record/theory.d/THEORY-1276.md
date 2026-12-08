@@ -14,29 +14,27 @@ history:
 - version: 2
   date: '2026-11-06'
   note: >-
-    Promoted at the twenty-seventh status review (ADR-057), at the
-    status review's ruling (the owner delegated these rulings), under
-    ADR-065: the title reports how two commentators read Simondon, and
-    both are read in full (NOTE-1485; NOTE-1483, from the authors'
-    manuscript, with no discrepancy named). "his organization-studies
-    readers" is replaced by the readers' names, since Iliadis 2013 and
-    Bencherki & Iliadis 2021 appeared in communication journals. The old
-    title: In Simondon's ontology, as his organization-studies readers
-    take it, information is not a signal transmitted between finished
-    entities but a disparity between two differently ordered domains of
-    a metastable system, and its meaning is the new structure that
-    transduction produces in resolving it. Its promote_when asked for a
-    reading of Simondon's own text, which is more than the title
-    asserts; it moves word for word to THEORY-1534, Proposed, which
-    extends this entry and states the wide form (ADR-047, kind 1). The
-    old condition: A reading of Simondon's own text, the French thesis
-    (1958/2005, or its second half published 1989) or the 2020 English
-    translation (LIT-1648), that confirms the quoted passages in
-    context: that information is "never a given thing", exists between
-    "two disparate realities", and is the meaning that arises when an
-    individuation makes them one system, with transduction as the
-    operation that does it. What cannot settle it: further secondary
-    readings that quote the same few pages of the 1989 volume.
+    Promoted at the twenty-seventh status review (ADR-057), at the status
+    review's ruling (the owner delegated these rulings), under ADR-065: the
+    title reports how two commentators read Simondon, and both are read in full
+    (NOTE-1485; NOTE-1483, from the authors' manuscript, with no discrepancy
+    named). "his organization-studies readers" is replaced by the readers'
+    names, since Iliadis 2013 and Bencherki & Iliadis 2021 appeared in
+    communication journals. The old title: In Simondon's ontology, as his
+    organization-studies readers take it, information is not a signal
+    transmitted between finished entities but a disparity between two
+    differently ordered domains of a metastable system, and its meaning is the
+    new structure that transduction produces in resolving it. Its promote_when
+    asked for a reading of Simondon's own text, which is more than the title
+    asserts; it moves word for word to THEORY-1534, Proposed, which extends this
+    entry and states the wide form. The old condition: A reading of Simondon's
+    own text, the French thesis (1958/2005, or its second half published 1989)
+    or the 2020 English translation (LIT-1648), that confirms the quoted
+    passages in context: that information is "never a given thing", exists
+    between "two disparate realities", and is the meaning that arises when an
+    individuation makes them one system, with transduction as the operation that
+    does it. What cannot settle it: further secondary readings that quote the
+    same few pages of the 1989 volume.
 tags:
 - individuation
 - metaphysics

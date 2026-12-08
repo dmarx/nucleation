@@ -17,12 +17,11 @@ history:
 - version: 1
   date: '2026-10-26'
   note: >-
-    Filed Active from NOTE-1175. The construction (3)–(5) is the
-    paper's, and so is the claim of IBP marginals. The per-item marginal
-    is re-derived below; the failure of the matrix marginal when the
-    shared process has positive variance, and the persistence numbers,
-    are the record's, derived and checked by simulation, which meets the
-    condition for Active under ADR-047 v2.
+    Filed Active from NOTE-1175. The construction (3)–(5) is the paper's, and so
+    is the claim of IBP marginals. The per-item marginal is re-derived below;
+    the failure of the matrix marginal when the shared process has positive
+    variance, and the persistence numbers, are the record's, derived and checked
+    by simulation, which meets the condition for Active.
 - version: 2
   date: '2026-11-11'
   note: >-

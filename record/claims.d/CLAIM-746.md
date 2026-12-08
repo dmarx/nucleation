@@ -18,14 +18,6 @@ history:
   note: >-
     Carries rightful-power after its own line(s) under ADR-085, taking
     part in its argument: bears_on QUESTION-485. No other change.
-- version: 4
-  date: '2026-11-23'
-  note: >-
-    Joins the work governance-of-possibility (ADR-144) at its
-    membership pass of 2026-11-23, under ADR-104's rule: the revised
-    manuscript in scratch/manuscripts/governance-of-possibility/ states
-    its proposition or uses it as a step, in §13.1, §13.4, §14.4. No other
-    change.
 - version: 5
   date: '2026-12-07'
   note: status

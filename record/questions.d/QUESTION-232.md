@@ -14,9 +14,8 @@ line: 'formal-apparatus'
 summary: >-
   The promotion condition formerly on [THEORY-194](../theory.d/THEORY-194.md), moved here when
   [THEORY-194](../theory.d/THEORY-194.md) was narrowed to what Koch-Janusz and Ringel measured on the
-  2D Ising and dimer models and promoted on 2026-10-20 ([ADR-047](../decisions.d/ADR-047.md) v3).
-  Every 2D case in that study had a known answer, and the link to a
-  short-ranged effective Hamiltonian is proved only for 1D and quasi-1D
+  2D Ising and dimer models and promoted on 2026-10-20. Every 2D case in that study had a known
+  answer, and the link to a short-ranged effective Hamiltonian is proved only for 1D and quasi-1D
   chains.
 ---
 

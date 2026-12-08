@@ -15,14 +15,13 @@ history:
   date: '2026-10-19'
   note: >-
     Warrant corrected from demonstrated to interpretive, carrying out the
-    promotion audit's batch 029 (the ADR-040 parent sweep, ADR-047).
-    Under ADR-040 its general content was filed as CLAIM-270, which is
-    Active. What this claim keeps is the reading of serial reconstruction
-    as such a chain, through CLAIM-056, which is interpretive, and its
-    defeat condition is a universal over real serial reconstruction with
-    no observation under it. Under ADR-043 that is interpretive, and a
-    warrant is not inherited along rests_on. Status, statement and defeat
-    condition are unchanged.
+    promotion audit's batch 029 (the ADR-040 parent sweep). Under ADR-040 its
+    general content was filed as CLAIM-270, which is Active. What this claim
+    keeps is the reading of serial reconstruction as such a chain, through
+    CLAIM-056, which is interpretive, and its defeat condition is a universal
+    over real serial reconstruction with no observation under it. Under ADR-043
+    that is interpretive, and a warrant is not inherited along rests_on. Status,
+    statement and defeat condition are unchanged.
 - version: 3
   date: '2026-10-29'
   note: >-

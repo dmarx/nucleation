@@ -44,6 +44,7 @@ summary: >-
   half is close to standard linear algebra and might be split off as
   demonstrated, if a reviewer writes it out.
 ---
+<!-- inactive-ok-file: ADR-047 — Superseded; the rule a history item says this entry was promoted or narrowed under, cited as history -->
 
 # THEORY-1554: Flexure permitted motions and constraints are dual
 

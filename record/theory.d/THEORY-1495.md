@@ -17,35 +17,26 @@ history:
 - version: 2
   date: '2026-11-06'
   note: >-
-    Narrowed and promoted at the status review's ruling (the owner
-    delegated these rulings); ADR-065, ADR-047: NOTE-1668 reads the
-    paper in full. The title read 'Araki, Berejikian, Ford and
-    Blouin find hatchery salmonids generally less fit in the wild
-    than wild fish, worst for nonlocal segregated stocks (lifetime
-    relative fitness 0.02–0.37), and show by a quantitative-genetic
-    model that domestication selection on a single trait can explain
-    a decline of more than 30% per hatchery generation only when
-    selection is strong in both captivity and the wild and
-    heritability is high, while arguing it plausible when selection
-    acts on several traits across the life cycle'; 'show by'
-    asserted the model's result rather than reporting it (kind 3,
-    note only). The condition, a check of Table 1 against its
-    sources and a reproduction of the model, moves unchanged to
-    QUESTION-417: 'Table 1 is checked against its sources and
-    shows hatchery salmonids' relative fitness in the wild generally
-    below one and lowest, at lifetime 0.02–0.37, for nonlocal
-    segregated stocks; and Eqn (3) with Figs 2–3 is reproduced,
-    showing that on one trait a decline of more than 30% per
-    generation needs strong truncation, high heritability and strong
-    wild selection together (LT ≤ 0.5, ω2 > 5 or h2 ≤ 0.2 each
-    failing). The multi-trait half is filed as the authors' argument
-    of plausibility and needs no computation beyond showing the
-    paper makes it.'
-- version: 3
-  date: '2026-11-07'
-  note: >-
-    CLAIM-600 moved into the SYNTHESIS scheme as SYNTHESIS-010 (ADR-077),
-    so `corroborates` names the synthesis. No other change.
+    Narrowed and promoted at the status review's ruling (the owner delegated
+    these rulings); ADR-065: NOTE-1668 reads the paper in full. The title read
+    'Araki, Berejikian, Ford and Blouin find hatchery salmonids generally less
+    fit in the wild than wild fish, worst for nonlocal segregated stocks
+    (lifetime relative fitness 0.02–0.37), and show by a quantitative-genetic
+    model that domestication selection on a single trait can explain a decline
+    of more than 30% per hatchery generation only when selection is strong in
+    both captivity and the wild and heritability is high, while arguing it
+    plausible when selection acts on several traits across the life cycle';
+    'show by' asserted the model's result rather than reporting it (kind 3, note
+    only). The condition, a check of Table 1 against its sources and a
+    reproduction of the model, moves unchanged to QUESTION-417: 'Table 1 is
+    checked against its sources and shows hatchery salmonids' relative fitness
+    in the wild generally below one and lowest, at lifetime 0.02–0.37, for
+    nonlocal segregated stocks; and Eqn (3) with Figs 2–3 is reproduced, showing
+    that on one trait a decline of more than 30% per generation needs strong
+    truncation, high heritability and strong wild selection together (LT ≤ 0.5,
+    ω2 > 5 or h2 ≤ 0.2 each failing). The multi-trait half is filed as the
+    authors' argument of plausibility and needs no computation beyond showing
+    the paper makes it.'
 - version: 4
   date: '2026-11-11'
   note: >-

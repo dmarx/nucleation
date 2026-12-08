@@ -17,16 +17,15 @@ history:
 - version: 2
   date: '2026-10-20'
   note: >-
-    Corrected and promoted, carrying out the promotion audit's decision
-    for THEORY-380 (batch 054, ADR-047 v2). The paper states Theorems 5.6,
-    6.4 and 6.5 without proof; the dated note below proves all three, which
-    is the read proof the promote_when asked for. The input instance is
-    made explicit as finite. The infinite-coefficient clause is corrected:
-    as the paper states it, with the unit-rule cycle passing through the
-    tuple itself, it is false. A cycle on any tuple in one of the tuple's
-    derivation trees suffices, and the note gives a four-rule
-    counterexample. The paper's own Monomial-Coefficient algorithm already
-    uses the corrected condition.
+    Corrected and promoted, carrying out the promotion audit's decision for
+    THEORY-380 (batch 054). The paper states Theorems 5.6, 6.4 and 6.5 without
+    proof; the dated note below proves all three, which is the read proof the
+    promote_when asked for. The input instance is made explicit as finite. The
+    infinite-coefficient clause is corrected: as the paper states it, with the
+    unit-rule cycle passing through the tuple itself, it is false. A cycle on
+    any tuple in one of the tuple's derivation trees suffices, and the note
+    gives a four-rule counterexample. The paper's own Monomial-Coefficient
+    algorithm already uses the corrected condition.
 - version: 3
   date: '2026-11-11'
   note: >-
@@ -120,7 +119,7 @@ paper; only Proposition 5.2 has a sketch. The record has not read a proof.
 
 ## Note of 2026-10-20: the three theorems, proved
 
-Proved for the promotion audit (batch 054, [ADR-047](../decisions.d/ADR-047.md) v2). The paper states
+Proved for the promotion audit (batch 054). The paper states
 Theorems 5.6, 6.4 and 6.5 without proof. Taken as given: in a commutative
 ω-continuous semiring K, a countable sum (the supremum of its finite
 partial sums) does not depend on order or grouping, + and · distribute

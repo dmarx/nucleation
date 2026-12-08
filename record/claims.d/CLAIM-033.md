@@ -28,15 +28,14 @@ history:
 - version: 3
   date: '2026-10-19'
   note: >-
-    Title restated on 2026-10-19 by the promotion audit, batch 034
-    (ADR-047). Version 2 made the defeat condition a prevalence test
-    after CLAIM-238 but left the title saying "can", which one
-    instance settles and no rate defeats. CLAIM-238's remedy is a
-    claim of prevalence, so the title now states one; the defeat
-    condition is unchanged. Version 2's title read: 'A translation
-    can broaden the region of possible readings along one dimension
-    while narrowing it along another, so loss is not
-    one-dimensional'. Status and warrant unchanged.
+    Title restated on 2026-10-19 by the promotion audit, batch 034. Version 2
+    made the defeat condition a prevalence test after CLAIM-238 but left the
+    title saying "can", which one instance settles and no rate defeats.
+    CLAIM-238's remedy is a claim of prevalence, so the title now states one;
+    the defeat condition is unchanged. Version 2's title read: 'A translation
+    can broaden the region of possible readings along one dimension while
+    narrowing it along another, so loss is not one-dimensional'. Status and
+    warrant unchanged.
 - version: 4
   date: '2026-10-29'
   note: >-

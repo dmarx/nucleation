@@ -51,6 +51,7 @@ summary: >-
   α = 1/N plays the learning rate, and the macro-policy is a stateless
   bandit policy over the members' types.
 ---
+<!-- inactive-ok-file: ADR-047 — Superseded; the rule a history item says this entry was promoted or narrowed under, cited as history -->
 
 # THEORY-899: Imitating populations run replicator learning
 

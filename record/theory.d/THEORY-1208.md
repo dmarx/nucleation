@@ -35,12 +35,10 @@ extends:
 bears_on:
 - QUESTION-277
 summary: >-
-  The wider thesis McCutcheon, Garber, Spencer & Warren assert, filed
-  beside [THEORY-1049](THEORY-1049.md) by the twenty-second status review ([ADR-065](../decisions.d/ADR-065.md) §3;
-  [ADR-047](../decisions.d/ADR-047.md) kind 1). [THEORY-1049](THEORY-1049.md), Active, holds what McCutcheon and
-  colleagues' survey shows and what they infer from it; whether the thesis
-  holds is this entry's question, and its promote_when is [THEORY-1049](THEORY-1049.md)'s old
-  condition, word for word.
+  The wider thesis McCutcheon, Garber, Spencer & Warren assert, filed beside [THEORY-1049](THEORY-1049.md) by the
+  twenty-second status review ([ADR-065](../decisions.d/ADR-065.md) §3). [THEORY-1049](THEORY-1049.md), Active,
+  holds what McCutcheon and colleagues' survey shows and what they infer from it; whether the thesis holds is this
+  entry's question, and its promote_when is [THEORY-1049](THEORY-1049.md)'s old condition, word for word.
 ---
 
 # THEORY-1208: Symbionts lose envelope, then translation genes

@@ -17,22 +17,21 @@ history:
 - version: 2
   date: '2026-10-19'
   note: >-
-    Narrowed and promoted at the owner's direction, carrying out the
-    promotion audit's decision for THEORY-270 (batch 044, ADR-047 v2).
-    The upper bound of the common-nonsense model (Theorem 3.4, with
-    Lemma C.1 and Proposition C.2) was re-derived from LIT-941's
-    Appendix C.1, in the dated note below; Theorem A.2 had been re-derived
-    in batch 038. The title is narrowed from "translation without parallel
-    data is learnable" to that model and its bound. The knowledge-graph
-    model and the lower bound stay in the body as the paper's statements.
-    The former promote_when, a bound outside the uniform, lossless models,
-    moves to QUESTION-195.
+    Narrowed and promoted at the owner's direction, carrying out the promotion
+    audit's decision for THEORY-270 (batch 044). The upper bound of the
+    common-nonsense model (Theorem 3.4, with Lemma C.1 and Proposition C.2) was
+    re-derived from LIT-941's Appendix C.1, in the dated note below; Theorem A.2
+    had been re-derived in batch 038. The title is narrowed from "translation
+    without parallel data is learnable" to that model and its bound. The
+    knowledge-graph model and the lower bound stay in the body as the paper's
+    statements. The former promote_when, a bound outside the uniform, lossless
+    models, moves to QUESTION-195.
 - version: 3
   date: '2026-10-20'
   note: >-
-    The narrowing-loss sweep (batch 070, ADR-047 v4) filed THEORY-806,
-    Proposed, to carry what the narrowing dropped. This entry's status,
-    title and claims are unchanged; a dated note says what moved.
+    The narrowing-loss sweep (batch 070) filed THEORY-806, Proposed, to carry
+    what the narrowing dropped. This entry's status, title and claims are
+    unchanged; a dated note says what moved.
 - version: 4
   date: '2026-11-11'
   note: >-
@@ -161,7 +160,7 @@ knowledge-graph bound (Theorem 3.2, App. D). The title claims neither.
 
 ## Note of 2026-10-20: the wider claim, filed Proposed
 
-Under [ADR-047](../decisions.d/ADR-047.md) v4 the narrowing-loss sweep (batch 070) filed [THEORY-806](THEORY-806.md)
+The narrowing-loss sweep (batch 070) filed [THEORY-806](THEORY-806.md)
 as Proposed, extending this entry. It carries the general reading this
 entry's title carried before batch 044 narrowed it to the common-nonsense
 model: that translation without parallel data, as of animal communication,

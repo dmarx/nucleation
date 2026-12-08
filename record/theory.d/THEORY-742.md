@@ -21,14 +21,13 @@ history:
 - version: 1
   date: '2026-10-20'
   note: >-
-    Filed Active from NOTE-972. The identity is the paper's Eqs. 14
-    and 15, the closure step its Eqs. 11–12 and the line after Eq. 15, and
-    the diffusion result its Eqs. 5–9. Each is re-derived below step by
-    step, which meets the condition for Active under ADR-047 v2; the
-    diffusion scaling was also checked numerically for μ = 3, 4, 5 and
-    n = 1, 2, 4, 8. The paper's further claims, that irrelevant directions
-    contract as b^−(d−2λ) and that relevant ones are preserved in general,
-    rest on a scaling argument and are kept out of the title.
+    Filed Active from NOTE-972. The identity is the paper's Eqs. 14 and 15, the
+    closure step its Eqs. 11–12 and the line after Eq. 15, and the diffusion
+    result its Eqs. 5–9. Each is re-derived below step by step, which meets the
+    condition for Active; the diffusion scaling was also checked numerically for
+    μ = 3, 4, 5 and n = 1, 2, 4, 8. The paper's further claims, that irrelevant
+    directions contract as b^−(d−2λ) and that relevant ones are preserved in
+    general, rest on a scaling argument and are kept out of the title.
 - version: 2
   date: '2026-10-20'
   note: >-

@@ -19,12 +19,12 @@ history:
 - version: 1
   date: '2026-10-26'
   note: >-
-    Filed Active from NOTE-1166, the reading of Meng et al. (2022) in
-    full. One study, but the title claims only what it measured, and the
-    record holds nothing that contradicts the measurements (ADR-047 v3):
-    LIT-968 contradicts the storage inference drawn from them, which is
-    the Proposed THEORY-1011, not these results. The record recomputed
-    Table 4's scores and checked the closed-form update.
+    Filed Active from NOTE-1166, the reading of Meng et al. (2022) in full. One
+    study, but the title claims only what it measured, and the record holds
+    nothing that contradicts the measurements: LIT-968 contradicts the storage
+    inference drawn from them, which is the Proposed THEORY-1011, not these
+    results. The record recomputed Table 4's scores and checked the closed-form
+    update.
 - version: 3
   date: '2026-11-11'
   note: >-

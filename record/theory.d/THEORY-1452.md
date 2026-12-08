@@ -19,28 +19,26 @@ history:
 - version: 2
   date: '2026-11-06'
   note: >-
-    Narrowed and promoted at the status review's ruling (the owner
-    delegated these rulings), under ADR-065: the title reports what
-    Scheckenbach and colleagues show, and NOTE-1636 reads the main text
-    in full. Selective uptake at damage-made toeholds is inferred, not
-    observed, and is narrowed to the toeholds made by design, with the
-    inference attributed (ADR-047 kind 3). The old title was
-    'Scheckenbach, Schubert, Forthmann, Glembockyte and Tinnefeld show
-    that folded DNA origami can be repaired from strands supplied in
-    solution, transiently bound labels regenerating indiscriminately
-    after photobleaching and staples being taken up selectively where
-    damage or design exposes a scaffold toehold, so that a matching
-    staple pool keeps 76 % of nanorulers intact over 11 days in 0.2 %
-    serum against 12 % without; such self-healing fails to outpace
-    damage at higher nuclease levels, and damage to the scaffold cannot
-    be repaired'. The condition asked for an independent experiment, and
-    it moves unchanged to QUESTION-419, which lists it under this
-    entry's code; this entry bears_on it: 'An independent experiment
-    shows, in folded DNA origami, that free staples are incorporated
-    selectively at toehold-exposing defects and not at intact sites;
-    that a matching staple pool preserves structural integrity under
-    low-rate nuclease damage beyond what non-matching DNA gives; and
-    that this advantage vanishes at a higher damage rate.'
+    Narrowed and promoted at the status review's ruling (the owner delegated
+    these rulings), under ADR-065: the title reports what Scheckenbach and
+    colleagues show, and NOTE-1636 reads the main text in full. Selective uptake
+    at damage-made toeholds is inferred, not observed, and is narrowed to the
+    toeholds made by design, with the inference attributed. The old title was
+    'Scheckenbach, Schubert, Forthmann, Glembockyte and Tinnefeld show that
+    folded DNA origami can be repaired from strands supplied in solution,
+    transiently bound labels regenerating indiscriminately after photobleaching
+    and staples being taken up selectively where damage or design exposes a
+    scaffold toehold, so that a matching staple pool keeps 76 % of nanorulers
+    intact over 11 days in 0.2 % serum against 12 % without; such self-healing
+    fails to outpace damage at higher nuclease levels, and damage to the
+    scaffold cannot be repaired'. The condition asked for an independent
+    experiment, and it moves unchanged to QUESTION-419, which lists it under
+    this entry's code; this entry bears_on it: 'An independent experiment shows,
+    in folded DNA origami, that free staples are incorporated selectively at
+    toehold-exposing defects and not at intact sites; that a matching staple
+    pool preserves structural integrity under low-rate nuclease damage beyond
+    what non-matching DNA gives; and that this advantage vanishes at a higher
+    damage rate.'
 tags:
 - natural-sciences
 - complex-systems

@@ -26,17 +26,16 @@ history:
 - version: 3
   date: '2026-10-29'
   note: >-
-    Narrowed and promoted by the fifteenth status review, at the status
-    review's ruling (the owner delegated these rulings; ADR-057; ADR-047's
-    evidence ruling, read in NOTE-628 from the main text, which states
-    every finding the title gives; the supplement was not read). Narrowed:
-    attributed to the paper, its design stated, and the mechanism stated
-    as the lagged association it was, as "What this does not say" already
-    said. The old title: In groups that build a new communication system,
-    larger groups make it more systematic, and the greater variety of
-    input they face drives the effect. The wide form, which the paper
-    asserts, is kept as THEORY-1171, Proposed, which extends this
-    entry and inherits the promote_when (ADR-047, kind 1).
+    Narrowed and promoted by the fifteenth status review, at the status review's
+    ruling (the owner delegated these rulings; ADR-057; the evidence ruling,
+    read in NOTE-628 from the main text, which states every finding the title
+    gives; the supplement was not read). Narrowed: attributed to the paper, its
+    design stated, and the mechanism stated as the lagged association it was, as
+    "What this does not say" already said. The old title: In groups that build a
+    new communication system, larger groups make it more systematic, and the
+    greater variety of input they face drives the effect. The wide form, which
+    the paper asserts, is kept as THEORY-1171, Proposed, which extends this
+    entry and inherits the promote_when.
 tags:
 - linguistics
 - compositionality

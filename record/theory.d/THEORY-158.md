@@ -64,6 +64,7 @@ bears_on:
 bounds:
 - CLAIM-107
 ---
+<!-- inactive-ok-file: ADR-047 — Superseded; the rule a history item says this entry was promoted or narrowed under, cited as history -->
 
 
 # THEORY-158: Conserved mean alone doesn't give a symmetry

@@ -15,13 +15,12 @@ history:
 - version: 2
   date: '2026-10-29'
   note: >-
-    Tenth status review (ADR-057; ADR-047's evidence rulings). Status
-    Proposed to Active: the title claims no more than the workbench
-    reconstructions of the exchange (2026/10/09/025539,
-    2026/10/10/040457) record, the unargued change of thesis, the 24
-    items dropped with none on request, and A203's unexplained
-    omissions, and nothing in the record meets its defeat condition.
-    The summary's 'so Proposed' is removed. The claim is unchanged.
+    Tenth status review (ADR-057; the evidence rulings). Status Proposed to
+    Active: the title claims no more than the workbench reconstructions of the
+    exchange (2026/10/09/025539, 2026/10/10/040457) record, the unargued change
+    of thesis, the 24 items dropped with none on request, and A203's unexplained
+    omissions, and nothing in the record meets its defeat condition. The
+    summary's 'so Proposed' is removed. The claim is unchanged.
 - version: 5
   date: '2026-11-25'
   note: metadata

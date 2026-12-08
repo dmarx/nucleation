@@ -16,8 +16,7 @@ history:
 - version: 2
   date: '2026-10-20'
   note: >-
-    Narrowed and promoted under ADR-047, batch 049.
-    The counterexamples are re-derived below.
+    Narrowed and promoted, batch 049. The counterexamples are re-derived below.
     The remaining Kadanoff-family question is QUESTION-205.
 - version: 3
   date: '2026-10-20'
@@ -130,7 +129,7 @@ objective with a relevance target does.
 
 ## Note of 2026-10-20: both counterexamples, re-derived
 
-Re-derived for the promotion audit (batch 049, [ADR-047](../decisions.d/ADR-047.md) v2).
+Re-derived for the promotion audit (batch 049).
 
 **A matched partition function.** Let Z = Σ_y e^{−H(y)}, take any
 non-constant K, and put Z̃ = Σ_y e^{−H(y)−K(y)} and

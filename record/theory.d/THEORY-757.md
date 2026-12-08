@@ -15,7 +15,7 @@ history:
 - version: 1
   date: '2026-10-20'
   note: >-
-    Filed Active from NOTE-981. The function case is the paper's Proposition 3 (Appendix B.4) and the binary case its Proposition 5 (Appendix B.7). The paper proves the binary case by citing Witsenhausen and Wyner for the shape of the region where F_β exceeds its convex envelope (its Lemma A3). The re-derivation below replaces that citation with a direct argument, that the curvature of F_β changes sign only through a quadratic with positive leading coefficient. With the paper's Lemma A2, re-derived here, every step is re-derived, which meets the condition for Active under ADR-047 v2. The paper's third case, jointly Gaussian variables (Proposition 2), rests on Kline and Palmer's semigroup result and is not claimed.
+    Filed Active from NOTE-981. The function case is the paper's Proposition 3 (Appendix B.4) and the binary case its Proposition 5 (Appendix B.7). The paper proves the binary case by citing Witsenhausen and Wyner for the shape of the region where F_β exceeds its convex envelope (its Lemma A3). The re-derivation below replaces that citation with a direct argument, that the curvature of F_β changes sign only through a quadratic with positive leading coefficient. With the paper's Lemma A2, re-derived here, every step is re-derived, which meets the condition for Active. The paper's third case, jointly Gaussian variables (Proposition 2), rests on Kline and Palmer's semigroup result and is not claimed.
 - version: 2
   date: '2026-11-11'
   note: >-

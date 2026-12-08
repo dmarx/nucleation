@@ -16,15 +16,14 @@ history:
 - version: 2
   date: '2026-10-19'
   note: >-
-    Narrowed and promoted, carrying out the promotion audit's decision
-    for THEORY-319 (batch 037, ADR-047 v2). Lemma 1, the change-of-measure
-    identity and Lemma 2 were re-derived step by step for a general joint
-    law of two views, in the dated note below. That is the independent
-    derivation the promote_when asked for. The title now says the
-    closeness is in mean squared error, and that the 1/m rate is for the
-    exact ratio, a bounded label and a square-integrable ratio. The
-    promote_when's clause about a learned ratio without a uniform bound
-    moves to QUESTION-182.
+    Narrowed and promoted, carrying out the promotion audit's decision for
+    THEORY-319 (batch 037). Lemma 1, the change-of-measure identity and Lemma 2
+    were re-derived step by step for a general joint law of two views, in the
+    dated note below. That is the independent derivation the promote_when asked
+    for. The title now says the closeness is in mean squared error, and that the
+    1/m rate is for the exact ratio, a bounded label and a square-integrable
+    ratio. The promote_when's clause about a learned ratio without a uniform
+    bound moves to QUESTION-182.
 - version: 3
   date: '2026-11-11'
   note: >-

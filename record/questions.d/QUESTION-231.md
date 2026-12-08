@@ -11,12 +11,10 @@ tags:
 date: '2026-10-20'
 line: 'formal-apparatus'
 summary: >-
-  The boundary and semigroup halves of the promotion condition formerly on
-  [THEORY-744](../theory.d/THEORY-744.md). [THEORY-744](../theory.d/THEORY-744.md) was narrowed to compact manifolds without
-  boundary and promoted on 2026-10-20 ([ADR-047](../decisions.d/ADR-047.md) v2), with the source's
-  kernel expansion re-derived. What it does not settle: the limit near a
-  boundary, at the rate the source prints, and the heat-kernel limit that
-  the source's Proposition 11 claims.
+  The boundary and semigroup halves of the promotion condition formerly on [THEORY-744](../theory.d/THEORY-744.md).
+  [THEORY-744](../theory.d/THEORY-744.md) was narrowed to compact manifolds without boundary and promoted on 2026-10-20,
+  with the source's kernel expansion re-derived. What it does not settle: the limit near a boundary, at the rate the source
+  prints, and the heat-kernel limit that the source's Proposition 11 claims.
 ---
 
 # QUESTION-231: Does Coifman and Lafon's α-normalized diffusion limit hold on a compact manifold with boundary, in L² on band-limited functions at a stated rate, and does the iterated operator P_{ε,α}^{t/ε} converge to the semigroup of the limit operator?

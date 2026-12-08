@@ -28,45 +28,39 @@ history:
 - version: 2
   date: '2026-10-30'
   note: >-
-    Promoted by the twenty-second status review, at the status review's
-    ruling (the owner delegated these rulings; ADR-065). The title
-    reports what Tobiasson and colleagues find and conclude; NOTE-1242
-    read the paper in full, and nothing in the record contradicts the
-    report. What the condition asked beyond the title, that the authors
-    be right, moves to THEORY-1201, Proposed, which extends this
-    entry and keeps the condition word for word (ADR-065 §3). Narrowed
-    first (ADR-047's routing): the authors' hedge "at least across the
-    long evolutionary timescales analysed here" is restored, and the
-    closing clause, which applied the result to orderings the paper does
-    not itself address, is dropped. Its general form goes to
-    THEORY-1201 (kind 1), and its application to particular
-    orderings to CLAIM-509 (kind 2). The old title: "Tobiasson,
-    Luo, Wolf and Koonin find, on 5,850 eukaryotic gene stems, that
-    normalized stem length does not behave as a clock of acquisition
-    time: alphaproteobacterial stems are longer than Asgard ones for the
-    70% of stems below 0.3 and shorter only above 0.35,
-    oxidative-phosphorylation genes presumed acquired together vary by
-    more than two orders of magnitude, and information-processing genes
-    have short stems; they suggest that adaptation after acquisition
-    lengthens stems, so that relative timings drawn from stem lengths
-    alone, including mitochondrion-late orderings and transfer waves,
-    are not supported by the method". The answers edge on QUESTION-277 is moved to
-    bears_on (ADR-060): the reading is evidence on the question, not an
-    answer to it as posed. The old promote_when: "A test of normalized
-    stem length on eukaryotic gene sets whose acquisition times are
-    known independently to be equal or to differ, such as genes moved
-    together from one endosymbiont, with enough families to measure
-    their spread. It must show whether co-acquired genes have stems as
-    dispersed as reported here, and identify what sets the spread
-    (adaptation after acquisition, rate variation, sampling). Agreement
-    or disagreement with an independent clock, such as dated gene
-    duplications, would also bear on it. Further stem-length analyses
-    that assume the clock, or functional classes giving overlapping
-    distributions, cannot settle it, since the dispute is whether a
-    factor other than time dominates. It is refuted if co-acquired
-    genes, after correction for the identified factors, cluster tightly
-    in stem length, or if stem-length orderings match an independent
-    clock across donors."
+    Promoted by the twenty-second status review, at the status review's ruling
+    (the owner delegated these rulings; ADR-065). The title reports what Tobiasson
+    and colleagues find and conclude; NOTE-1242 read the paper in full, and
+    nothing in the record contradicts the report. What the condition asked beyond
+    the title, that the authors be right, moves to THEORY-1201, Proposed, which
+    extends this entry and keeps the condition word for word (ADR-065 §3).
+    Narrowed first (the routing): the authors' hedge "at least across the long
+    evolutionary timescales analysed here" is restored, and the closing clause,
+    which applied the result to orderings the paper does not itself address, is
+    dropped. Its general form goes to THEORY-1201 (kind 1), and its application to
+    particular orderings to CLAIM-509 (kind 2). The old title: "Tobiasson, Luo,
+    Wolf and Koonin find, on 5,850 eukaryotic gene stems, that normalized stem
+    length does not behave as a clock of acquisition time: alphaproteobacterial
+    stems are longer than Asgard ones for the 70% of stems below 0.3 and shorter
+    only above 0.35, oxidative-phosphorylation genes presumed acquired together
+    vary by more than two orders of magnitude, and information-processing genes
+    have short stems; they suggest that adaptation after acquisition lengthens
+    stems, so that relative timings drawn from stem lengths alone, including
+    mitochondrion-late orderings and transfer waves, are not supported by the
+    method". The answers edge on QUESTION-277 is moved to bears_on (ADR-060): the
+    reading is evidence on the question, not an answer to it as posed. The old
+    promote_when: "A test of normalized stem length on eukaryotic gene sets whose
+    acquisition times are known independently to be equal or to differ, such as
+    genes moved together from one endosymbiont, with enough families to measure
+    their spread. It must show whether co-acquired genes have stems as dispersed
+    as reported here, and identify what sets the spread (adaptation after
+    acquisition, rate variation, sampling). Agreement or disagreement with an
+    independent clock, such as dated gene duplications, would also bear on it.
+    Further stem-length analyses that assume the clock, or functional classes
+    giving overlapping distributions, cannot settle it, since the dispute is
+    whether a factor other than time dominates. It is refuted if co-acquired
+    genes, after correction for the identified factors, cluster tightly in stem
+    length, or if stem-length orderings match an independent clock across donors."
 - version: 3
   date: '2026-10-30'
   note: >-

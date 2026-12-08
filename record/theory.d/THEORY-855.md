@@ -17,12 +17,11 @@ history:
 - version: 1
   date: '2026-10-21'
   note: >-
-    Filed Active from NOTE-1038, under ADR-047 v3: the title claims no
-    more than Weatherall, O'Connor and Bruner's simulations measured, the
-    NOTE read the paper in full, and nothing in the record contradicts it.
-    The record also re-ran the selective-sharing model from the paper's
-    description and found the same direction for each trend; the numbers
-    are below.
+    Filed Active from NOTE-1038,: the title claims no more than Weatherall,
+    O'Connor and Bruner's simulations measured, the NOTE read the paper in full,
+    and nothing in the record contradicts it. The record also re-ran the
+    selective-sharing model from the paper's description and found the same
+    direction for each trend; the numbers are below.
 - version: 2
   date: '2026-11-11'
   note: >-

@@ -22,30 +22,26 @@ history:
 - version: 2
   date: '2026-11-06'
   note: >-
-    Narrowed and promoted at the twenty-ninth status review's ruling
-    (the owner delegated these rulings), under ADR-065: NOTE-1690 v2
-    reads the working paper in full. Narrowed as overstatements
-    (ADR-047 kind 3): for aggregate manufacturing the best
-    multiple-equilibria fit passes the intercept-ordering criterion
-    and is rejected by fit (Table 6, p. 34); for population the
-    Schwarz criterion itself slightly prefers two equilibria (Table
-    4); slower recovery of the hardest hit is the authors' 'possible
-    reason' for a persistence of about 0.34, not a finding (p. 38);
-    and the eight industries are pooled, single industries lacking
-    power (p. 39). The old title was 'Davis and Weinstein find,
-    testing unique against multiple equilibria by threshold
-    regression on the Allied bombing of Japanese cities, that city
-    population, the city share of aggregate manufacturing and city
-    output in eight manufacturing industries all return after the
-    shock to their prior paths, with the data preferring a single
-    stable equilibrium at each level and the best-fitting
-    multiple-equilibria models failing the requirement that larger
-    negative shocks lead to lower equilibria; industry recovery is
-    slower where industries were hit hardest, chiefly in Hiroshima'.
-    The condition's version-of-record route is dropped under ADR-065
-    section 4 (no discrepancy named); its independent-test route,
-    with its refutation clause, moves to QUESTION-436, which
-    quotes it word for word.
+    Narrowed and promoted at the twenty-ninth status review's ruling (the owner
+    delegated these rulings), under ADR-065: NOTE-1690 v2 reads the working
+    paper in full. Narrowed as overstatements: for aggregate manufacturing the
+    best multiple-equilibria fit passes the intercept-ordering criterion and is
+    rejected by fit (Table 6, p. 34); for population the Schwarz criterion
+    itself slightly prefers two equilibria (Table 4); slower recovery of the
+    hardest hit is the authors' 'possible reason' for a persistence of about
+    0.34, not a finding (p. 38); and the eight industries are pooled, single
+    industries lacking power (p. 39). The old title was 'Davis and Weinstein
+    find, testing unique against multiple equilibria by threshold regression on
+    the Allied bombing of Japanese cities, that city population, the city share
+    of aggregate manufacturing and city output in eight manufacturing industries
+    all return after the shock to their prior paths, with the data preferring a
+    single stable equilibrium at each level and the best-fitting
+    multiple-equilibria models failing the requirement that larger negative
+    shocks lead to lower equilibria; industry recovery is slower where
+    industries were hit hardest, chiefly in Hiroshima'. The condition's
+    version-of-record route is dropped under ADR-065 section 4 (no discrepancy
+    named); its independent-test route, with its refutation clause, moves to
+    QUESTION-436, which quotes it word for word.
 tags:
 - social-science
 - society-and-governance

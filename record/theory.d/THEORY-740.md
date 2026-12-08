@@ -18,14 +18,13 @@ history:
 - version: 1
   date: '2026-10-19'
   note: >-
-    Split from THEORY-186 and filed Active at the owner's direction,
-    carrying out the promotion audit's decision for THEORY-186 (batch 024,
-    ADR-047). THEORY-186 joined this exact solution to a claim, supported
-    by simulation, that small random, unbalanced starts follow it. This
-    THEORY holds the exact solution and the shallow contrast, from LIT-862
-    and LIT-864. They were re-derived for the split, written out below
-    (ADR-047 v2). THEORY-186 keeps the random-start claim and extends this
-    one.
+    Split from THEORY-186 and filed Active at the owner's direction, carrying
+    out the promotion audit's decision for THEORY-186 (batch 024). THEORY-186
+    joined this exact solution to a claim, supported by simulation, that small
+    random, unbalanced starts follow it. This THEORY holds the exact solution
+    and the shallow contrast, from LIT-862 and LIT-864. They were re-derived for
+    the split, written out below. THEORY-186 keeps the random-start claim and
+    extends this one.
 - version: 2
   date: '2026-11-20'
   note: note

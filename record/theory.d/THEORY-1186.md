@@ -33,12 +33,11 @@ extends:
 bears_on:
 - QUESTION-330
 summary: >-
-  The wide form [THEORY-917](THEORY-917.md) held before the thirteenth status review
-  narrowed it, kept as a Proposed reading by the [ADR-047](../decisions.d/ADR-047.md) kind-1 sweep of
-  2026-10-30: the source asserts it, and [THEORY-917](THEORY-917.md), Active, is its
-  evidence. The old title's last clause, that random exploration shows
-  no relation to anxiety, is not kept: the review reports only that no
-  study links them, and [THEORY-917](THEORY-917.md)'s note of 2026-10-30 says why.
+  The wide form [THEORY-917](THEORY-917.md) held before the thirteenth status review narrowed it,
+  kept as a Proposed reading by the narrowing sweep of 2026-10-30: the source asserts it, and
+  [THEORY-917](THEORY-917.md), Active, is its evidence. The old title's last clause, that random
+  exploration shows no relation to anxiety, is not kept: the review reports only that no study links
+  them, and [THEORY-917](THEORY-917.md)'s note of 2026-10-30 says why.
 ---
 
 # THEORY-1186: Directed exploration splits by anxiety type

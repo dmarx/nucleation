@@ -18,13 +18,6 @@ history:
     Citron (2008) read; automation lowers the cost of deciding while
     challenge comes to need costly decoding of the system, which
     corroborates the claim.
-- version: 4
-  date: '2026-11-23'
-  note: >-
-    Joins the work governance-of-possibility (ADR-144) at its
-    membership pass of 2026-11-23, under ADR-104's rule: the revised
-    manuscript in scratch/manuscripts/governance-of-possibility/ states
-    its proposition or uses it as a step, in §13.3. No other change.
 - version: 6
   date: '2026-12-07'
   note: >-

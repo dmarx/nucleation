@@ -18,15 +18,14 @@ history:
 - version: 1
   date: '2026-10-19'
   note: >-
-    Split from THEORY-183 and filed Active at the owner's direction,
-    carrying out the promotion audit's decision
-    (record/promotion-audit/decisions/THEORY-183.yaml, batch 011, ADR-047).
-    THEORY-183's promote_when concerns only the empirical carry-over, that
-    trained embeddings and language models get their circles from this
-    symmetry, and it is unchanged there. The theorem was read with its
-    proofs followed step by step in NOTE-664. Proposition 1 and
-    Corollary 2 are re-derived below and in the decision file (ADR-047
-    v2). Propositions 3 and 4 are carried as read.
+    Split from THEORY-183 and filed Active at the owner's direction, carrying
+    out the promotion audit's decision
+    (record/promotion-audit/decisions/THEORY-183.yaml, batch 011). THEORY-183's
+    promote_when concerns only the empirical carry-over, that trained embeddings
+    and language models get their circles from this symmetry, and it is
+    unchanged there. The theorem was read with its proofs followed step by step
+    in NOTE-664. Proposition 1 and Corollary 2 are re-derived below and in the
+    decision file. Propositions 3 and 4 are carried as read.
 - version: 2
   date: '2026-11-14'
   note: >-

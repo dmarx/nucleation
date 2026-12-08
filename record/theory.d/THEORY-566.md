@@ -15,13 +15,13 @@ history:
 - version: 2
   date: '2026-10-19'
   note: >-
-    Promoted from Proposed to Active at the owner's direction, carrying out
-    the promotion audit's decision for THEORY-566 (batch 027, ADR-047). The
-    title is a structural fact about the construction, which the promote_when
-    itself called settled. It is re-derived in the note of 2026-10-19 below.
-    The promote_when asked for an ablation tying the networks' gains to the
-    two operations, which the title does not claim and the body disclaims. It
-    moves, unchanged, to QUESTION-162.
+    Promoted from Proposed to Active at the owner's direction, carrying out the
+    promotion audit's decision for THEORY-566 (batch 027). The title is a
+    structural fact about the construction, which the promote_when itself called
+    settled. It is re-derived in the note of 2026-10-19 below. The promote_when
+    asked for an ablation tying the networks' gains to the two operations, which
+    the title does not claim and the body disclaims. It moves, unchanged, to
+    QUESTION-162.
 - version: 3
   date: '2026-11-11'
   note: >-

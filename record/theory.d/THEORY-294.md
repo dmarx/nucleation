@@ -16,19 +16,18 @@ history:
   date: '2026-10-19'
   note: >-
     Narrowed and promoted, carrying out the promotion audit's decision for
-    THEORY-294 (batch 045, ADR-047 v2). The dated note below re-derives
-    Theorem 5.1: both kernels are a constant times x·x′ within a class and
-    zero across, and NC1 is a ratio of linear functionals of the kernel, so
-    it is unchanged. The title is held to that setting; "does not collapse
-    its features" in general and "on two-class Gaussian data" are dropped.
-    The promote_when moves to QUESTION-192.
+    THEORY-294 (batch 045). The dated note below re-derives Theorem 5.1: both
+    kernels are a constant times x·x′ within a class and zero across, and NC1 is
+    a ratio of linear functionals of the kernel, so it is unchanged. The title
+    is held to that setting; "does not collapse its features" in general and "on
+    two-class Gaussian data" are dropped. The promote_when moves to
+    QUESTION-192.
 - version: 3
   date: '2026-10-20'
   note: >-
-    The narrowing-loss sweep (batch 071, ADR-047 v4) filed
-    THEORY-813, Proposed, to carry what the narrowing dropped. This
-    entry's status, title and claims are unchanged; a dated note says what
-    moved.
+    The narrowing-loss sweep (batch 071) filed THEORY-813, Proposed, to carry
+    what the narrowing dropped. This entry's status, title and claims are
+    unchanged; a dated note says what moved.
 - version: 4
   date: '2026-11-11'
   note: >-
@@ -143,7 +142,7 @@ dimension, as the finite nets sometimes do.
 
 ## Note of 2026-10-19: Theorem 5.1, re-derived
 
-Re-derived for the promotion audit (batch 045, [ADR-047](../decisions.d/ADR-047.md) v2), in the
+Re-derived for the promotion audit (batch 045), in the
 theorem's setting. The network is two-layer ReLU in the infinite-width
 limit with zero bias. The inputs are one-dimensional, in two classes, and
 every product x·x′ of inputs from different classes is negative.
@@ -172,4 +171,4 @@ promote_when asked for, is [QUESTION-192](../questions.d/QUESTION-192.md).
 
 ## Note of 2026-10-20: the wider claim, filed Proposed
 
-Under [ADR-047](../decisions.d/ADR-047.md) v4 the narrowing-loss sweep (batch 071) filed [THEORY-813](THEORY-813.md) as Proposed, extending this entry. It carries the general reading this entry's title carried before the promotion audit narrowed it: that lazy-regime training does not collapse a wide network's features in general, so collapse needs feature learning, as Kothapalli and Tirer conclude. This entry is its evidence and is not changed by the filing.
+The narrowing-loss sweep (batch 071) filed [THEORY-813](THEORY-813.md) as Proposed, extending this entry. It carries the general reading this entry's title carried before the promotion audit narrowed it: that lazy-regime training does not collapse a wide network's features in general, so collapse needs feature learning, as Kothapalli and Tirer conclude. This entry is its evidence and is not changed by the filing.

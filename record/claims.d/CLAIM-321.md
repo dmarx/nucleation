@@ -34,20 +34,18 @@ history:
 - version: 4
   date: '2026-10-30'
   note: >-
-    Narrowed and promoted at the seventeenth status review (ADR-057,
-    ADR-047), at the status review's ruling (the owner delegated these
-    rulings). The readings it stands on (THEORY-522) find spatial
-    relations worst and attribute binding next, while interactions, a
-    non-spatial relation, are rated near ceiling by T2I-CompBench's
-    human raters (CLAIM-097); 'relations' in general was imprecise and
-    the sources' own ratings contradict it, so it gets this note only
-    (ADR-047, kind 3). Version 3's title read: 'In text-to-image
-    diffusion models each condition of a prompt can be met while their
-    conjunction or relational binding fails: benchmarks find single
-    objects rendered almost always and attribute binding and relations
-    failing most, and composing by adding scores does worst on
-    relations'. Every ground is Active and read in full; THEORY-678
-    stays corroboration. The defeat condition is unchanged.
+    Narrowed and promoted at the seventeenth status review (ADR-057), at the
+    status review's ruling (the owner delegated these rulings). The readings it
+    stands on (THEORY-522) find spatial relations worst and attribute binding
+    next, while interactions, a non-spatial relation, are rated near ceiling by
+    T2I-CompBench's human raters (CLAIM-097); 'relations' in general was
+    imprecise and the sources' own ratings contradict it, so it gets this note
+    only. Version 3's title read: 'In text-to-image diffusion models each
+    condition of a prompt can be met while their conjunction or relational
+    binding fails: benchmarks find single objects rendered almost always and
+    attribute binding and relations failing most, and composing by adding scores
+    does worst on relations'. Every ground is Active and read in full;
+    THEORY-678 stays corroboration. The defeat condition is unchanged.
 - version: 5
   date: '2026-11-11'
   note: >-

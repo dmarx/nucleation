@@ -18,7 +18,15 @@ tags:
 date: '2026-10-20'
 source:
 - LIT-941
-summary: The general reading that [THEORY-270](THEORY-270.md) held before the promotion audit narrowed it to the common-nonsense model its bound is proved in (batch 044). Goldwasser, Gruber, Kalai and Paradise (NeurIPS 2023), [LIT-941](../literature.d/LIT-941.md), read in [NOTE-804](../notes.d/NOTE-804.md), motivate their framework by translating animal communication and state its lesson for translation in general, while saying their stylised models are not intended to capture natural language. Filed under [ADR-047](../decisions.d/ADR-047.md) v4 so the wide form stays a thesis evidence can confirm or reject.
+summary: >-
+  The general reading that [THEORY-270](THEORY-270.md) held before the promotion
+  audit narrowed it to the common-nonsense model its bound is proved in (batch
+  044). Goldwasser, Gruber, Kalai and Paradise (NeurIPS 2023),
+  [LIT-941](../literature.d/LIT-941.md), read in
+  [NOTE-804](../notes.d/NOTE-804.md), motivate their framework by translating
+  animal communication and state its lesson for translation in general, while
+  saying their stylised models are not intended to capture natural language.
+  Filed so the wide form stays a thesis evidence can confirm or reject.
 extends:
 - THEORY-270
 answers:

@@ -20,31 +20,30 @@ history:
 - version: 2
   date: '2026-11-06'
   note: >-
-    Narrowed and promoted by the thirtieth status review, at the status
-    review's ruling (the owner delegated these rulings; ADR-065; ADR-047's
-    evidence ruling), chapter 15 having been read in full and its quotations
-    checked (NOTE-1532, now Read). Narrowed so that the attribution governs
-    the whole title, with Juarrero's hedge restored ("might be considered",
-    pp. 229, 231), the brain areas as the chapter gives them ("motor and
-    premotor cortexes", p. 224; PFC) and the selection vector marked as a
-    simulation's (p. 230). One misquotation corrected: p. 228 reads "the
-    behavior was constrained top down", not "is constrained". The old title:
-    Training forms a task-defined, low-dimensional subregion of prefrontal and
-    premotor population activity (a preparatory subspace, an axis of choice
-    organized as a line attractor) that constrains a monkey's delayed response
-    top down, holding behavior to what the task requires while the trial's cue
-    and evidence select within it; Juarrero's reading of Churchland et al.
-    2012 and Mante, Sussillo et al. 2013 as governing constraints and as
-    neural correlates of prior and proximate intentions. The wide form, which
-    the book asserts ("controls", p. 223; "proves", p. 229), is kept as
-    THEORY-1559, Proposed, which extends this entry and inherits its
-    promote_when (ADR-047, kind 1). The promote_when deleted here read: An
+    Narrowed and promoted by the thirtieth status review, at the status review's
+    ruling (the owner delegated these rulings; ADR-065; the evidence ruling),
+    chapter 15 having been read in full and its quotations checked (NOTE-1532,
+    now Read). Narrowed so that the attribution governs the whole title, with
+    Juarrero's hedge restored ("might be considered", pp. 229, 231), the brain
+    areas as the chapter gives them ("motor and premotor cortexes", p. 224; PFC)
+    and the selection vector marked as a simulation's (p. 230). One misquotation
+    corrected: p. 228 reads "the behavior was constrained top down", not "is
+    constrained". The old title: Training forms a task-defined, low-dimensional
+    subregion of prefrontal and premotor population activity (a preparatory
+    subspace, an axis of choice organized as a line attractor) that constrains a
+    monkey's delayed response top down, holding behavior to what the task
+    requires while the trial's cue and evidence select within it; Juarrero's
+    reading of Churchland et al. 2012 and Mante, Sussillo et al. 2013 as
+    governing constraints and as neural correlates of prior and proximate
+    intentions. The wide form, which the book asserts ("controls", p. 223;
+    "proves", p. 229), is kept as THEORY-1559, Proposed, which extends this
+    entry and inherits its promote_when. The promote_when deleted here read: An
     intervention on the population-level pattern itself: a perturbation of
-    prefrontal or premotor activity along the task-defined subspace (the axis
-    of choice, or the preparatory subregion) that changes the choice or
-    movement as that subspace's dynamics predict, with an equal perturbation
-    along orthogonal directions that does not, so that the subspace is shown
-    to constrain behavior and not only to predict it. Decoding, reaction-time
+    prefrontal or premotor activity along the task-defined subspace (the axis of
+    choice, or the preparatory subregion) that changes the choice or movement as
+    that subspace's dynamics predict, with an equal perturbation along
+    orthogonal directions that does not, so that the subspace is shown to
+    constrain behavior and not only to predict it. Decoding, reaction-time
     prediction, rotational structure in the data, or a trained network that
     reproduces the dynamics do not settle it, since a bottom-up mechanism with
     the same low-dimensional summary produces all of them.

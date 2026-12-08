@@ -21,13 +21,12 @@ history:
 - version: 1
   date: '2026-10-25'
   note: >-
-    Filed Active from NOTE-1158. The fusion step is the paper's Eq. 5,
-    and the guarantee its Proposition 3.1 with the proof of its proceedings
-    Appendix A. Both are re-derived below step by step and the fusion
-    checked numerically, which meets the condition for Active under ADR-047
-    v2. The correction for non-binary weights, the equivalence with
-    averaging noise predictions and the scope of the proposition are the
-    record's.
+    Filed Active from NOTE-1158. The fusion step is the paper's Eq. 5, and the
+    guarantee its Proposition 3.1 with the proof of its proceedings Appendix A.
+    Both are re-derived below step by step and the fusion checked numerically,
+    which meets the condition for Active. The correction for non-binary weights,
+    the equivalence with averaging noise predictions and the scope of the
+    proposition are the record's.
 tags:
 - compositionality
 - probabilistic-modeling

@@ -15,15 +15,14 @@ history:
 - version: 1
   date: '2026-10-19'
   note: >-
-    Split from THEORY-180 and filed Active at the owner's direction,
-    carrying out the promotion audit's decision
-    (record/promotion-audit/decisions/THEORY-180.yaml, batch 010, ADR-047).
-    THEORY-180 already separated a proved identity (LIT-857, Appendix A)
-    from a spectral law derived non-rigorously, and its promote_when tests
-    only the law. This THEORY holds the identity. It was re-derived for the
-    split, and the derivation is written out below (ADR-047 v2, the owner's
-    rule of 2026-10-19). THEORY-180 keeps the spectral law and extends this
-    one.
+    Split from THEORY-180 and filed Active at the owner's direction, carrying
+    out the promotion audit's decision
+    (record/promotion-audit/decisions/THEORY-180.yaml, batch 010). THEORY-180
+    already separated a proved identity (LIT-857, Appendix A) from a spectral
+    law derived non-rigorously, and its promote_when tests only the law. This
+    THEORY holds the identity. It was re-derived for the split, and the
+    derivation is written out below (the owner's rule of 2026-10-19). THEORY-180
+    keeps the spectral law and extends this one.
 tags:
 - learning-theory
 - mathematics

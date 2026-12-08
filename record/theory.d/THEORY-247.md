@@ -16,15 +16,14 @@ history:
   note: >-
     Narrowed and promoted from Proposed to Active at the owner's direction,
     carrying out the promotion audit's decision
-    (record/promotion-audit/decisions/THEORY-247.yaml, batch 006, ADR-047).
-    The title now names the fixed-point definition of the metric. Its
-    equality with the logical bisimulation metric, and that distance zero
-    means bisimilar, are cited in LIT-962, not proved, and are now under
-    "What this does not say". The promote_when asked for an independent
-    check of the identification and of Lemma 1, or a refereed derivation.
-    LIT-962 is refereed (NeurIPS 2024), and both steps were re-derived for
-    the review by an independent route, written out in the note below. The
-    promote_when is removed.
+    (record/promotion-audit/decisions/THEORY-247.yaml, batch 006). The title now
+    names the fixed-point definition of the metric. Its equality with the
+    logical bisimulation metric, and that distance zero means bisimilar, are
+    cited in LIT-962, not proved, and are now under "What this does not say".
+    The promote_when asked for an independent check of the identification and of
+    Lemma 1, or a refereed derivation. LIT-962 is refereed (NeurIPS 2024), and
+    both steps were re-derived for the review by an independent route, written
+    out in the note below. The promote_when is removed.
 - version: 3
   date: '2026-11-11'
   note: >-

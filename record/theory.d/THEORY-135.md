@@ -2,14 +2,13 @@
 number: 135
 status: Proposed
 status_note: >-
-  On 2026-10-29: Its promote_when is unmet: the review classifies
-  published reports and adds no data, and no experiment has been read in
-  which disrupting suppression in a lineage without described
-  cancer-like growth lets cheating cells arise and spread, nor
-  comparative work showing suppression scaling with body size across
-  independent origins of multicellularity. It could be narrowed to what
-  Aktipis et al. report and propose, keeping the wide form as a Proposed
-  THEORY under ADR-047's kind 1, if a claim comes to need only that.
+  On 2026-10-29: Its promote_when is unmet: the review classifies published
+  reports and adds no data, and no experiment has been read in which disrupting
+  suppression in a lineage without described cancer-like growth lets cheating
+  cells arise and spread, nor comparative work showing suppression scaling with
+  body size across independent origins of multicellularity. It could be narrowed
+  to what Aktipis et al. report and propose, keeping the wide form as a Proposed
+  THEORY under if a claim comes to need only that.
 formerly:
 - THEORY-tmp66bwr
 promote_when: >-

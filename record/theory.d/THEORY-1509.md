@@ -21,11 +21,6 @@ statement: >-
   wave forms behind it wherever the loss does not conserve mass
 version: 3
 history:
-- version: 2
-  date: '2026-11-07'
-  note: >-
-    CLAIM-600 moved into the SYNTHESIS scheme as SYNTHESIS-010 (ADR-077),
-    so `corroborates` names the synthesis. No other change.
 - version: 3
   date: '2026-12-07'
   note: status

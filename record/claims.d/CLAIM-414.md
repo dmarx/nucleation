@@ -23,14 +23,6 @@ history:
     theorem for the four properties. Nor is intervention the only way to tell
     the systems apart: knowing their mechanisms would. What fails is the
     matched passive observation. Status and warrant are unchanged.
-- version: 5
-  date: '2026-11-23'
-  note: >-
-    Joins the work governance-of-possibility (ADR-144) at its
-    membership pass of 2026-11-23, under ADR-104's rule: the revised
-    manuscript in scratch/manuscripts/governance-of-possibility/ states
-    its proposition or uses it as a step, in §1.1, §9.3, §10.2, §11.5. No
-    other change.
 - version: 6
   date: '2026-12-02'
   note: metadata

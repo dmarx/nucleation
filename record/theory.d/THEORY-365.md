@@ -20,20 +20,19 @@ history:
   date: '2026-10-19'
   note: >-
     Narrowed and promoted, carrying out the promotion audit's decision for
-    THEORY-365 (batch 039, ADR-047 v3). The title keeps what LIT-1098's
-    text reports, checked against the extracted text of arXiv v4. Three
-    phrasings that went past it are dropped. Single-layer graphs'
-    polylogarithmic growth is the paper's account of earlier work, and
-    only "below NSW at every size" was measured. At d = 4 the measured
-    quantity is the beam width, not the cost. "Makes" claimed an
-    isolated effect. The promote_when moves unchanged to
+    THEORY-365 (batch 039). The title keeps what LIT-1098's text reports,
+    checked against the extracted text of arXiv v4. Three phrasings that went
+    past it are dropped. Single-layer graphs' polylogarithmic growth is the
+    paper's account of earlier work, and only "below NSW at every size" was
+    measured. At d = 4 the measured quantity is the beam width, not the cost.
+    "Makes" claimed an isolated effect. The promote_when moves unchanged to
     QUESTION-187.
 - version: 3
   date: '2026-10-20'
   note: >-
-    The narrowing-loss sweep (batch 072, ADR-047 v4) filed THEORY-815,
-    Proposed, to carry what the narrowing dropped. This entry's status,
-    title and claims are unchanged; a dated note says what moved.
+    The narrowing-loss sweep (batch 072) filed THEORY-815, Proposed, to carry
+    what the narrowing dropped. This entry's status, title and claims are
+    unchanged; a dated note says what moved.
 - version: 4
   date: '2026-11-11'
   note: >-
@@ -169,7 +168,7 @@ than logarithmically", not "logarithmically".
 
 ## Note of 2026-10-20: the wider claim, filed Proposed
 
-Under [ADR-047](../decisions.d/ADR-047.md) v4 the narrowing-loss sweep (batch 072) filed [THEORY-815](THEORY-815.md)
+The narrowing-loss sweep (batch 072) filed [THEORY-815](THEORY-815.md)
 as Proposed, extending this entry. It carries the claim this entry's
 title gave up when batch 039 narrowed it: that the layered hierarchy is what makes greedy search logarithmic, where single-layer navigable graphs grow polylogarithmically, as Malkov and Yashunin argue, stated for data of low intrinsic dimension because the paper's own 200-million-vector SIFT measurement departs from a logarithm.
 This entry is its evidence and is not changed by the filing.

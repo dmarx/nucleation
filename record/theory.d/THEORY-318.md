@@ -15,14 +15,13 @@ history:
 - version: 2
   date: '2026-10-19'
   note: >-
-    Narrowed and promoted at the owner's direction, carrying out the
-    promotion audit's decision for THEORY-318 (batch 044, ADR-047 v2).
-    Theorem 2 and Lemma 5 of the Supplementary Material were re-derived,
-    in the dated note below. The title drops its third clause, "so a
-    holdout can validate many adaptively chosen statistics", which rests
-    on Thresholdout's Theorem 11 and on proofs held in companion papers
-    the record has not read. That clause and the former promote_when move
-    to QUESTION-196.
+    Narrowed and promoted at the owner's direction, carrying out the promotion
+    audit's decision for THEORY-318 (batch 044). Theorem 2 and Lemma 5 of the
+    Supplementary Material were re-derived, in the dated note below. The title
+    drops its third clause, "so a holdout can validate many adaptively chosen
+    statistics", which rests on Thresholdout's Theorem 11 and on proofs held in
+    companion papers the record has not read. That clause and the former
+    promote_when move to QUESTION-196.
 - version: 3
   date: '2026-11-11'
   note: >-

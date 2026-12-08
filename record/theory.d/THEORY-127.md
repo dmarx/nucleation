@@ -27,15 +27,14 @@ history:
   date: '2026-10-19'
   note: >-
     At the owner's direction, carrying out the promotion audit's decision
-    (record/promotion-audit/decisions/THEORY-127.yaml, batch 009, ADR-047),
-    the court-agenda results are filed apart as THEORY-725, Active.
-    These are Proposition 1, Proposition 4, weak discontinuity and
-    Proposition 5, with Propositions 1 and 4 re-derived under ADR-047 v2.
-    This THEORY extends it and keeps the general impossibility
-    (Propositions 2–3, cited and not proved in LIT-705), the wider agenda
-    classes and the extension to corporate attitudes. The promote_when now
-    says that it bears only on these. Proposition 3 is requeued for a
-    dedicated re-derivation pass. The status stays Proposed.
+    (record/promotion-audit/decisions/THEORY-127.yaml, batch 009), the
+    court-agenda results are filed apart as THEORY-725, Active. These are
+    Proposition 1, Proposition 4, weak discontinuity and Proposition 5, with
+    Propositions 1 and 4 re-derived. This THEORY extends it and keeps the
+    general impossibility (Propositions 2–3, cited and not proved in LIT-705),
+    the wider agenda classes and the extension to corporate attitudes. The
+    promote_when now says that it bears only on these. Proposition 3 is requeued
+    for a dedicated re-derivation pass. The status stays Proposed.
 - version: 4
   date: '2026-10-19'
   note: >-
@@ -89,6 +88,7 @@ extends:
 bears_on:
 - QUESTION-152
 ---
+<!-- inactive-ok-file: ADR-047 — Superseded; the rule a history item says this entry was promoted or narrowed under, cited as history -->
 <!-- inactive-ok-file: THEORY-536 — Proposed; the authors' replies, named in Connections, not leaned on -->
 <!-- inactive-ok-file: THEORY-043 THEORY-065 — Proposed; named in Connections for how this bears on group agency, nothing here rests on them -->
 

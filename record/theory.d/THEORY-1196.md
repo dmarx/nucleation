@@ -35,12 +35,10 @@ promote_when: >-
   data cannot settle it, since they share the task, the variables and the
   animals.
 summary: >-
-  The wide form of Posani et al. (2026), [LIT-708](../literature.d/LIT-708.md), kept here when the status
-  review of 2026-10-30 narrowed [THEORY-124](THEORY-124.md) to what their analysis of the IBL
-  Brainwide Map measured and promoted it ([ADR-065](../decisions.d/ADR-065.md); [ADR-047](../decisions.d/ADR-047.md), kind 1). The
-  paper asserts that cortical representations are rarely categorical and
-  highly separable. One task, overtrained mice, eight variables and a
-  lenient separability criterion.
+  The wide form of Posani et al. (2026), [LIT-708](../literature.d/LIT-708.md), kept here when the status review of 2026-10-30
+  narrowed [THEORY-124](THEORY-124.md) to what their analysis of the IBL Brainwide Map measured and promoted it
+  ([ADR-065](../decisions.d/ADR-065.md)). The paper asserts that cortical representations are rarely categorical and highly
+  separable. One task, overtrained mice, eight variables and a lenient separability criterion.
 ---
 
 # THEORY-1196: Typeless neurons still separate nearly all splits

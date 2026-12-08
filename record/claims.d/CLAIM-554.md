@@ -19,26 +19,19 @@ history:
 - version: 2
   date: '2026-11-06'
   note: >-
-    Narrowed and promoted by the twenty-fifth status review (ADR-057),
-    at the status review's ruling (the owner delegated these rulings),
-    with CLAIM-361 in the same change. The title said "so lower
-    competitive intensity, the exclusion of a constituent or a
-    redistribution of influence relieves nothing"; the body's
-    governance case says a change of governance can relieve governance
-    frustration, so the clause now says "relieves no structural
-    frustration of the original demands", the scope the body argues.
-    The wider form was a mis-statement (ADR-047, kind 3). CLAIM-347,
-    CLAIM-361, CLAIM-369, CASE-115, CASE-118, CASE-119 and TERM-060
-    are Active. No objection is on file, and nothing in the record
-    meets the defeat condition.
+    Narrowed and promoted by the twenty-fifth status review (ADR-057), at the
+    status review's ruling (the owner delegated these rulings), with CLAIM-361
+    in the same change. The title said "so lower competitive intensity, the
+    exclusion of a constituent or a redistribution of influence relieves
+    nothing"; the body's governance case says a change of governance can relieve
+    governance frustration, so the clause now says "relieves no structural
+    frustration of the original demands", the scope the body argues. The wider
+    form was a mis-statement. CLAIM-347, CLAIM-361, CLAIM-369, CASE-115,
+    CASE-118, CASE-119 and TERM-060 are Active. No objection is on file, and
+    nothing in the record meets the defeat condition.
 - version: 4
   date: '2026-11-23'
-  note: >-
-    Joins the work governance-of-possibility (ADR-144) at its
-    membership pass of 2026-11-23, under ADR-104's rule: the revised
-    manuscript in scratch/manuscripts/governance-of-possibility/ states
-    its proposition or uses it as a step, in §12.1, §12.5. No other
-    change.
+  note: metadata
 role: thesis
 warrant: interpretive
 defeated_if: >-

@@ -16,18 +16,17 @@ history:
 - version: 2
   date: '2026-10-19'
   note: >-
-    Narrowed and promoted at the owner's direction, carrying out the
-    promotion audit's decision for THEORY-324 (batch 032, ADR-047 v2).
-    Ashby's two deductions were re-derived step by step, in the dated
-    note below, which is the second reader's check the promote_when
-    asked for. The title now says the parameters change whenever, and
-    for as long as, an essential variable is outside its limits. A jump
-    only on leaving the limits can settle in a field whose equilibrium
-    lies outside them, which was the promote_when's second refuter. The
-    unknown environment is now stated as Ashby states it: one whose
-    effect on the essential variables the system does not know. The
-    promote_when's wider form, any system that comes to keep its
-    essential variables within limits, moves to QUESTION-170.
+    Narrowed and promoted at the owner's direction, carrying out the promotion
+    audit's decision for THEORY-324 (batch 032). Ashby's two deductions were
+    re-derived step by step, in the dated note below, which is the second
+    reader's check the promote_when asked for. The title now says the parameters
+    change whenever, and for as long as, an essential variable is outside its
+    limits. A jump only on leaving the limits can settle in a field whose
+    equilibrium lies outside them, which was the promote_when's second refuter.
+    The unknown environment is now stated as Ashby states it: one whose effect
+    on the essential variables the system does not know. The promote_when's
+    wider form, any system that comes to keep its essential variables within
+    limits, moves to QUESTION-170.
 - version: 3
   date: '2026-11-11'
   note: >-

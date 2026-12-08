@@ -17,18 +17,17 @@ history:
   date: '2026-10-20'
   note: >-
     Narrowed and promoted, carrying out the promotion audit's decision for
-    THEORY-243 (batch 062, ADR-047 v2). The tie was re-derived and checked
-    numerically for every pair of inputs. The title now states what the
-    constructed network proves, and no longer generalises to "fixed only
-    relative to a chosen decomposition into units". A tie in a trained
-    network, or a uniqueness bound, the former promote_when, moves to
-    QUESTION-234.
+    THEORY-243 (batch 062). The tie was re-derived and checked numerically for
+    every pair of inputs. The title now states what the constructed network
+    proves, and no longer generalises to "fixed only relative to a chosen
+    decomposition into units". A tie in a trained network, or a uniqueness
+    bound, the former promote_when, moves to QUESTION-234.
 - version: 3
   date: '2026-10-20'
   note: >-
-    The narrowing-loss sweep (batch 069, ADR-047 v4) filed THEORY-802,
-    Proposed, to carry what the narrowing dropped. This entry's status,
-    title and claims are unchanged; a dated note says what moved.
+    The narrowing-loss sweep (batch 069) filed THEORY-802, Proposed, to carry
+    what the narrowing dropped. This entry's status, title and claims are
+    unchanged; a dated note says what moved.
 - version: 4
   date: '2026-11-11'
   note: >-
@@ -174,5 +173,5 @@ still supplies that.
 
 ## Note of 2026-10-20: the wider claim, filed Proposed
 
-Under [ADR-047](../decisions.d/ADR-047.md) v4 the narrowing-loss sweep (batch 069) filed [THEORY-802](THEORY-802.md)
+The narrowing-loss sweep (batch 069) filed [THEORY-802](THEORY-802.md)
 as Proposed, extending this entry. It carries the general reading this entry's title carried before batch 062 narrowed it: that interchange interventions leave the mediating direction fixed only relative to a chosen decomposition into units, in trained networks as well, with several correct abstractions expected in complex models, as Wu et al. conjecture. This entry is its evidence and is not changed by the filing.

@@ -18,10 +18,10 @@ history:
 - version: 1
   date: '2026-10-26'
   note: >-
-    Filed Active from NOTE-1169. One study read in full, whose Table 3
-    states the numbers the title uses; the record tabulated the cells. The
-    title claims no more than the study measured, so a replication request
-    does not hold it back (ADR-047 v3).
+    Filed Active from NOTE-1169. One study read in full, whose Table 3 states
+    the numbers the title uses; the record tabulated the cells. The title claims
+    no more than the study measured, so a replication request does not hold it
+    back.
 - version: 2
   date: '2026-11-11'
   note: >-

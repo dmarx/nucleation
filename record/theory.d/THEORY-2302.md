@@ -28,11 +28,11 @@ promote_when: 'A second reading of the chapter, or another of Google''s publishe
   (whether feature velocity trumps reliability) are raised in the review of repeated
   incidents rather than in the single postmortem. Whether the practice achieves
   its aims is not asserted.'
-summary: 'What [THEORY-2294](THEORY-2294.md) reports Rogers and colleagues as presenting, stated
-  as Google''s practice. Split off at the status review of 2026-11-23 ([ADR-047](../decisions.d/ADR-047.md),
-  kind 1; [ADR-065](../decisions.d/ADR-065.md)), when the attribution went Active on its reading: the confirmation
-  the old condition asked for belongs to this wider thesis, which keeps it word
-  for word.'
+summary: >-
+  What [THEORY-2294](THEORY-2294.md) reports Rogers and colleagues as presenting, stated as Google's practice.
+  Split off at the status review of 2026-11-23 ([ADR-065](../decisions.d/ADR-065.md)), when the attribution went
+  Active on its reading: the confirmation the old condition asked for belongs to this wider thesis, which keeps it
+  word for word.
 ---
 
 # THEORY-2302: Blameless postmortems target systems, not people
@@ -40,6 +40,6 @@ summary: 'What [THEORY-2294](THEORY-2294.md) reports Rogers and colleagues as pr
 
 ## The reading
 
-What [THEORY-2294](THEORY-2294.md) reports Rogers and colleagues as presenting, stated as Google's practice. Split off at the status review of 2026-11-23 ([ADR-047](../decisions.d/ADR-047.md), kind 1; [ADR-065](../decisions.d/ADR-065.md)), when the attribution went Active on its reading: the confirmation the old condition asked for belongs to this wider thesis, which keeps it word for word.
+What [THEORY-2294](THEORY-2294.md) reports Rogers and colleagues as presenting, stated as Google's practice. Split off at the status review of 2026-11-23 ([ADR-065](../decisions.d/ADR-065.md)), when the attribution went Active on its reading: the confirmation the old condition asked for belongs to this wider thesis, which keeps it word for word.
 
 The source is the same as [THEORY-2294](THEORY-2294.md)'s, read in full; what it asserts beyond the attribution waits on the condition above.

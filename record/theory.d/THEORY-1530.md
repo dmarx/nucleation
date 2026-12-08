@@ -38,10 +38,9 @@ source:
 extends:
 - THEORY-1341
 summary: >-
-  The account Jennings (2026), [LIT-1963](../literature.d/LIT-1963.md), proposes, filed beside the Active
-  report [THEORY-1341](THEORY-1341.md) by the twenty-seventh status review ([ADR-065](../decisions.d/ADR-065.md), [ADR-047](../decisions.d/ADR-047.md)
-  kind 1). The criterion is inferred, not tested, and the stalemate
-  mechanism is taken from one model, Voigt 2022.
+  The account Jennings (2026), [LIT-1963](../literature.d/LIT-1963.md), proposes, filed beside the Active report [THEORY-1341](THEORY-1341.md) by the
+  twenty-seventh status review ([ADR-065](../decisions.d/ADR-065.md)). The criterion is inferred, not tested, and the stalemate mechanism is taken
+  from one model, Voigt 2022.
 ---
 <!-- inactive-ok-file: THEORY-1314 — Proposed; the paper's metaphysical half, cited as open -->
 

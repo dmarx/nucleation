@@ -35,11 +35,9 @@ extends:
 bears_on:
 - QUESTION-277
 summary: >-
-  The wider thesis Tobiasson, Luo, Wolf & Koonin assert, filed beside
-  [THEORY-1101](THEORY-1101.md) by the twenty-second status review ([ADR-065](../decisions.d/ADR-065.md) §3; [ADR-047](../decisions.d/ADR-047.md) kind
-  1). [THEORY-1101](THEORY-1101.md), Active, holds what Tobiasson and colleagues find and
-  conclude; whether the thesis holds is this entry's question, and its
-  promote_when is [THEORY-1101](THEORY-1101.md)'s old condition, word for word.
+  The wider thesis Tobiasson, Luo, Wolf & Koonin assert, filed beside [THEORY-1101](THEORY-1101.md) by the twenty-second status review
+  ([ADR-065](../decisions.d/ADR-065.md) §3). [THEORY-1101](THEORY-1101.md), Active, holds what Tobiasson and colleagues find and conclude; whether the
+  thesis holds is this entry's question, and its promote_when is [THEORY-1101](THEORY-1101.md)'s old condition, word for word.
 ---
 
 # THEORY-1201: Stem length is not a clock of acquisition

@@ -22,12 +22,10 @@ date: '2026-10-20'
 line: distributed-agency
 summary: >-
   The promotion condition formerly on [THEORY-334](../theory.d/THEORY-334.md), moved unchanged when that
-  account was narrowed to what Ballard et al. (1997) observed in block
-  copying and promoted on 2026-10-20 ([ADR-047](../decisions.d/ADR-047.md) v3). Open: whether holding
-  information carries a cost beyond time, as Ballard et al. infer, or
+  account was narrowed to what Ballard et al. (1997) observed in block copying and promoted on
+  2026-10-20. Open: whether holding information carries a cost beyond time, as Ballard et al. infer, or
   people's choices follow total time, as Gray et al.'s model ([THEORY-346](../theory.d/THEORY-346.md))
   does.
-
 refines:
 - QUESTION-095
 ---

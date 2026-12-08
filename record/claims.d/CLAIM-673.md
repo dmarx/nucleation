@@ -23,11 +23,7 @@ history:
     erosion from CLAIM-605's deadline. No change of title.
 - version: 5
   date: '2026-11-23'
-  note: >-
-    Joins the work governance-of-possibility (ADR-144) at its
-    membership pass of 2026-11-23, under ADR-104's rule: the revised
-    manuscript in scratch/manuscripts/governance-of-possibility/ states
-    its proposition or uses it as a step, in §13.2. No other change.
+  note: metadata
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -80,7 +76,7 @@ summary: >-
 ---
 
 <!-- inactive-ok-file: CLAIM-1443 CLAIM-1906 CLAIM-1898 — Proposed or new; cited in the note of 2026-12-06 -->
-<!-- inactive-ok-file: ADR-144 CLAIM-1712 — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- inactive-ok-file: CLAIM-1712 — Proposed, Rejected or new; entries this filing cites as open -->
 
 <!-- inactive-ok-file: CLAIM-603 — Proposed; the record's account of dependency against division of labour, cited with its standing -->
 

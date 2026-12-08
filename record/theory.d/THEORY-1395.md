@@ -25,22 +25,21 @@ history:
   date: '2026-11-06'
   note: >-
     Narrowed and promoted by the twenty-ninth status review, at the status
-    review's ruling (the owner delegated these rulings); ADR-065; ADR-047,
-    kind 3. NOTE-1563 v2 reads in full the parts of the neighbour the title
-    rests on (§§1, 3, 4.1–4.3, 4.5–4.6, 7). The title now reports the
-    neighbour's account. The old title asserted Smallwood and Sondik's
-    results directly. The neighbour cites them only for sufficiency,
-    jointly with another work, and derives the piecewise-linear convex form
-    itself. The attribution is recorded in LIT-2038's status note, and the
-    original stays unread. The old title: Smallwood and Sondik: when a
-    finite-state Markov process is controlled through noisy observations
-    over a finite horizon, the probability distribution over its states is
-    a sufficient statistic for control, and the optimal value with finitely
-    many steps left is a piecewise-linear convex function of that
-    distribution, so it can be computed by finitely many linear pieces. The
-    old promote_when: "The original (Smallwood & Sondik 1973) is read and
-    states that the state distribution is a sufficient statistic and that
-    the finite-horizon optimal value is piecewise-linear and convex in it."
+    review's ruling (the owner delegated these rulings); ADR-065. NOTE-1563 v2
+    reads in full the parts of the neighbour the title rests on (§§1, 3,
+    4.1–4.3, 4.5–4.6, 7). The title now reports the neighbour's account. The old
+    title asserted Smallwood and Sondik's results directly. The neighbour cites
+    them only for sufficiency, jointly with another work, and derives the
+    piecewise-linear convex form itself. The attribution is recorded in
+    LIT-2038's status note, and the original stays unread. The old title:
+    Smallwood and Sondik: when a finite-state Markov process is controlled
+    through noisy observations over a finite horizon, the probability
+    distribution over its states is a sufficient statistic for control, and the
+    optimal value with finitely many steps left is a piecewise-linear convex
+    function of that distribution, so it can be computed by finitely many linear
+    pieces. The old promote_when: "The original (Smallwood & Sondik 1973) is
+    read and states that the state distribution is a sufficient statistic and
+    that the finite-horizon optimal value is piecewise-linear and convex in it."
 - version: 3
   date: '2026-11-11'
   note: >-

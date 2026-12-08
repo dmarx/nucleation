@@ -30,12 +30,11 @@ history:
 - version: 1
   date: '2026-10-30'
   note: >-
-    Filed by the twenty-fourth status review beside THEORY-870, which
-    was narrowed to the one study (ADR-065 §3; ADR-047 kind 1). The
-    title is THEORY-870's old title. The condition is THEORY-870's old
-    one, less its version-of-record route, dropped because no
-    discrepancy is named (ADR-065 §4): "or a first-hand reading of the
-    version of record with its data".
+    Filed by the twenty-fourth status review beside THEORY-870, which was
+    narrowed to the one study (ADR-065 §3). The title is THEORY-870's old title.
+    The condition is THEORY-870's old one, less its version-of-record route,
+    dropped because no discrepancy is named (ADR-065 §4): "or a first-hand
+    reading of the version of record with its data".
 tags:
 - consciousness
 - neuroscience
@@ -46,12 +45,10 @@ source:
 extends:
 - THEORY-870
 summary: >-
-  The general form of Chandia-Jorquera et al.'s finding, filed beside
-  [THEORY-870](THEORY-870.md) by the twenty-fourth status review ([ADR-065](../decisions.d/ADR-065.md) §3; [ADR-047](../decisions.d/ADR-047.md) kind
-  1). [THEORY-870](THEORY-870.md), Active, holds what the one study measured; whether
-  practitioners in general report more pure awareness, robustly to demand,
-  and whether EEG separates the practice from other effortless ones, is
-  this entry's question.
+  The general form of Chandia-Jorquera et al.'s finding, filed beside [THEORY-870](THEORY-870.md) by the twenty-fourth status review
+  ([ADR-065](../decisions.d/ADR-065.md) §3). [THEORY-870](THEORY-870.md), Active, holds what the one study measured; whether practitioners in
+  general report more pure awareness, robustly to demand, and whether EEG separates the practice from other effortless ones, is this entry's
+  question.
 ---
 
 # THEORY-1241: TM pure awareness reports not tied to EEG

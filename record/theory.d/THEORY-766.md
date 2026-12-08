@@ -18,16 +18,14 @@ history:
 - version: 2
   date: '2026-10-20'
   note: >-
-    Promoted from Proposed to Active, carrying out the promotion
-    audit's decision for THEORY-766 (batch 075, ADR-047 v3 and v4):
-    the report differences, the weaker ownership item and the drift
-    dissociation each rest on studies read in full, and the title now
-    adds that the standard controls do not equalise expectations, so
-    it claims no more than was measured. The promote_when tested only
-    the causal reading, that the stimulation produces the difference;
-    that reading, Ehrsson et al.'s, is filed with the promote_when
-    unchanged as the new Proposed THEORY-827, which extends this
-    one.
+    Promoted from Proposed to Active, carrying out the promotion audit's
+    decision for THEORY-766 (batch 075): the report differences, the weaker
+    ownership item and the drift dissociation each rest on studies read in full,
+    and the title now adds that the standard controls do not equalise
+    expectations, so it claims no more than was measured. The promote_when
+    tested only the causal reading, that the stimulation produces the
+    difference; that reading, Ehrsson et al.'s, is filed with the promote_when
+    unchanged as the new Proposed THEORY-827, which extends this one.
 - version: 3
   date: '2026-11-11'
   note: >-
@@ -55,17 +53,14 @@ source:
 corrects:
 - THEORY-765
 summary: >-
-  Botvinick & Cohen (1998) and four replications read here give a synchrony
-  effect on reports of referred touch and ownership. Rohde et al. (2011)
-  and Abdulkarim & Ehrsson (2016) separate drift from ownership. The
-  suggestion debate (Lush 2020; Lush et al. 2020; Ehrsson et al. 2022;
-  Lush & Seth 2022; Roseboom & Lush 2022) shows that the standard controls
-  do not equalise expectations. The ownership report is weaker than the
-  referred-touch report and tracks trait suggestibility. Whether the
-  synchronous stimulation, not expectation, produces the report difference
-  is not settled.
-  Promoted 2026-10-20 on the report differences measured ([ADR-047](../decisions.d/ADR-047.md) v3);
-  the perceptual reading is [THEORY-827](THEORY-827.md).
+  Botvinick & Cohen (1998) and four replications read here give a synchrony effect on reports of
+  referred touch and ownership. Rohde et al. (2011) and Abdulkarim & Ehrsson (2016) separate drift
+  from ownership. The suggestion debate (Lush 2020; Lush et al. 2020; Ehrsson et al. 2022; Lush &
+  Seth 2022; Roseboom & Lush 2022) shows that the standard controls do not equalise expectations.
+  The ownership report is weaker than the referred-touch report and tracks trait suggestibility.
+  Whether the synchronous stimulation, not expectation, produces the report difference is not
+  settled. Promoted 2026-10-20 on the report differences measured; the perceptual reading is
+  [THEORY-827](THEORY-827.md).
 bears_on:
 - QUESTION-048
 ---
@@ -187,11 +182,11 @@ ownership arises.
 
 ## Narrowed and promoted (2026-10-20)
 
-The promotion audit (batch 075) promoted this entry under [ADR-047](../decisions.d/ADR-047.md) v3. Its
+The promotion audit (batch 075) promoted this entry. Its
 title already rested on ten works read in full and claimed no causal
 attribution; the clause on expectations is added so that "raises reports"
 cannot be read as saying the stimulation produces the difference.
 
 That reading, Ehrsson et al.'s claim that the illusion is perceptual and
-multisensory ([NOTE-997](../notes.d/NOTE-997.md), C8), went to [THEORY-827](THEORY-827.md) under [ADR-047](../decisions.d/ADR-047.md) v4,
+multisensory ([NOTE-997](../notes.d/NOTE-997.md), C8), went to [THEORY-827](THEORY-827.md),
 with this entry's former promote_when, which is its test.

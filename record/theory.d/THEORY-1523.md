@@ -17,18 +17,17 @@ history:
 - version: 2
   date: '2026-11-06'
   note: >-
-    Promoted at the status review's ruling (the owner delegated these
-    rulings), under ADR-065 and ADR-047's one-study rule: the title
-    reports what one study read in NOTE-1709 found, with its hedges
-    kept, and nothing in the record contradicts it. The robustness
-    section, searched but not read line by line, carries no clause of
-    the title. The replication and refutation clauses move word for word
-    to QUESTION-408. The old condition: The positive interaction of
-    R&D intensity with distance to the productivity frontier on
-    productivity growth is replicated in an independent cross-country
-    industry or firm panel, or holds under an external instrument for
-    R&D, and the share of R&D's return it implies for units at about
-    half the frontier's productivity stays near or above half.
+    Promoted at the status review's ruling (the owner delegated these rulings),
+    under ADR-065 and the one-study rule: the title reports what one study read
+    in NOTE-1709 found, with its hedges kept, and nothing in the record
+    contradicts it. The robustness section, searched but not read line by line,
+    carries no clause of the title. The replication and refutation clauses move
+    word for word to QUESTION-408. The old condition: The positive interaction
+    of R&D intensity with distance to the productivity frontier on productivity
+    growth is replicated in an independent cross-country industry or firm panel,
+    or holds under an external instrument for R&D, and the share of R&D's return
+    it implies for units at about half the frontier's productivity stays near or
+    above half.
 tags:
 - social-science
 date: '2026-11-05'

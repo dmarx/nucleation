@@ -19,14 +19,13 @@ history:
   date: '2026-10-21'
   note: >-
     Narrowed and promoted, carrying out the promotion audit's decision for
-    THEORY-374 (batch 076, ADR-047 v2). The primary proofs (Abiteboul and
-    Duschka 1998; Duschka, Genesereth and Levy 2000) are unread; the
-    inverse-rules construction, the open-world certain answers and the
-    closed-world co-NP-hardness were re-derived step by step for the
-    review, and the exact-rewriting part is THEORY-389's. The survey's
-    "in many open-world cases" is replaced by the condition re-derived:
-    conjunctive views with a conjunctive or datalog query. The
-    promote_when is removed.
+    THEORY-374 (batch 076). The primary proofs (Abiteboul and Duschka 1998;
+    Duschka, Genesereth and Levy 2000) are unread; the inverse-rules
+    construction, the open-world certain answers and the closed-world
+    co-NP-hardness were re-derived step by step for the review, and the
+    exact-rewriting part is THEORY-389's. The survey's "in many open-world
+    cases" is replaced by the condition re-derived: conjunctive views with a
+    conjunctive or datalog query. The promote_when is removed.
 tags:
 - databases
 - logic
@@ -36,15 +35,12 @@ source:
 - LIT-1100
 summary: >-
   Halevy (2001), [LIT-1116](../literature.d/LIT-1116.md), read in [NOTE-921](../notes.d/NOTE-921.md), reporting Levy et al.
-  1995 ([LIT-1100](../literature.d/LIT-1100.md), read), Duschka, Genesereth and Levy, and Abiteboul
-  and Duschka 1998 (not read). Reuse of stored views is graded: certifying
-  an exact rewriting is NP-complete in the size of the definitions, building
-  everything the views give (maximally contained) is polynomial, and the
-  certain answers can cost a co-NP-hard search in the size of the stored
-  data. Promoted 2026-10-21 on a re-derivation of the last two parts
-  (ADR-047 v2); the primary papers they come from are unread.
-  None of it prices recognition for definitions outside conjunctive queries
-  and datalog, or says how costly recognition is on typical queries.
+  1995 ([LIT-1100](../literature.d/LIT-1100.md), read), Duschka, Genesereth and Levy, and Abiteboul and Duschka 1998 (not
+  read). Reuse of stored views is graded: certifying an exact rewriting is NP-complete in the size of the definitions,
+  building everything the views give (maximally contained) is polynomial, and the certain answers can cost a co-NP-hard
+  search in the size of the stored data. Promoted 2026-10-21 on a re-derivation of the last two parts; the primary papers
+  they come from are unread. None of it prices recognition for definitions outside conjunctive queries and datalog, or says
+  how costly recognition is on typical queries.
 bears_on:
 - QUESTION-114
 ---
@@ -123,8 +119,7 @@ conjunctive views, would put an NP-complete problem in P.
 
 ## Narrowed and promoted (2026-10-21)
 
-Batch 076 of the promotion audit promoted this account under [ADR-047](../decisions.d/ADR-047.md) v2
-on a re-derivation. The inverse rules give, from the stored extensions,
+Batch 076 of the promotion audit promoted this account on a re-derivation. The inverse rules give, from the stored extensions,
 one database whose constant answers to the query are exactly the
 open-world certain answers: it is consistent with the extensions, and it
 maps homomorphically into every database that is, so a conjunctive or

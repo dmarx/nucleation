@@ -23,13 +23,12 @@ source:
 extends:
 - THEORY-174
 summary: >-
-  The adaptive analogue of Theorem 44 that Barbosa, Karvonen and Mansfield
-  assert in Closing Bell ([LIT-845](../literature.d/LIT-845.md), §6.2) without proof, split from
-  [THEORY-174](THEORY-174.md) when the fifteenth status review narrowed that entry to the
-  non-adaptive procedures its re-derivation covers and promoted it
-  ([ADR-047](../decisions.d/ADR-047.md), kind 1: a dropped clause the source asserts). The non-adaptive
-  route does not transfer as it stands, since Lemma 39 fails for adaptive
-  procedures. Proposed until a proof is read or re-derived.
+  The adaptive analogue of Theorem 44 that Barbosa, Karvonen and Mansfield assert in Closing Bell
+  ([LIT-845](../literature.d/LIT-845.md), §6.2) without proof, split from [THEORY-174](THEORY-174.md)
+  when the fifteenth status review narrowed that entry to the non-adaptive procedures its re-derivation
+  covers and promoted it (kind 1: a dropped clause the source asserts). The non-adaptive route does not
+  transfer as it stands, since Lemma 39 fails for adaptive procedures. Proposed until a proof is read
+  or re-derived.
 ---
 
 # THEORY-1170: Classical adaptive maps are non-contextual models

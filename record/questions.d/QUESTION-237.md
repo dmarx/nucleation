@@ -20,9 +20,8 @@ refines:
 - QUESTION-095
 summary: >-
   The promotion condition formerly on [THEORY-376](../theory.d/THEORY-376.md), moved unchanged when that
-  account was narrowed and promoted on 2026-10-20 on the one simulation it
-  rests on ([ADR-047](../decisions.d/ADR-047.md) v3). Open: whether semantic caching's advantage survives
-  charging the client for reasoning about what its cache holds.
+  account was narrowed and promoted on 2026-10-20 on the one simulation it rests on. Open: whether
+  semantic caching's advantage survives charging the client for reasoning about what its cache holds.
 ---
 
 # QUESTION-237: Does semantic caching keep its ordering against page caching once probe and remainder computation and region upkeep are charged, or in an implemented client-server system?

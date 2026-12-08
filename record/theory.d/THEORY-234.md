@@ -17,19 +17,18 @@ history:
   note: >-
     Narrowed and promoted from Proposed to Active at the owner's direction,
     carrying out the promotion audit's decision
-    (record/promotion-audit/decisions/THEORY-234.yaml, batch 012, ADR-047).
-    The title said a relational property is shared by all equivalent
-    models or none "only when" it lies in the subspaces that enter the
-    logits. Theorem 14 gives that as a sufficient condition, and the body
-    already said so ("Theorem 14 gives sufficient conditions"). The title
-    now says "when", and "can fail to be shared otherwise", which is
-    App. D.1's construction. The promote_when asked for a second reader's
-    check of Theorems 5 and 14 and either an independent derivation of
-    the extended linear equivalence or a measurement in trained models.
-    The note of 2026-10-19 below re-derives both theorems, which under
-    ADR-047 v2 (the owner's rule of 2026-10-19) meets the first alternative.
-    The measurement, which concerns trained models and which the body
-    disclaims, moves unchanged to QUESTION-149.
+    (record/promotion-audit/decisions/THEORY-234.yaml, batch 012). The title
+    said a relational property is shared by all equivalent models or none "only
+    when" it lies in the subspaces that enter the logits. Theorem 14 gives that
+    as a sufficient condition, and the body already said so ("Theorem 14 gives
+    sufficient conditions"). The title now says "when", and "can fail to be
+    shared otherwise", which is App. D.1's construction. The promote_when asked
+    for a second reader's check of Theorems 5 and 14 and either an independent
+    derivation of the extended linear equivalence or a measurement in trained
+    models. The note of 2026-10-19 below re-derives both theorems, which (the
+    owner's rule of 2026-10-19) meets the first alternative. The measurement,
+    which concerns trained models and which the body disclaims, moves unchanged
+    to QUESTION-149.
 - version: 3
   date: '2026-11-11'
   note: >-

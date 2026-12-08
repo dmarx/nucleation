@@ -18,13 +18,12 @@ history:
 - version: 2
   date: '2026-10-20'
   note: >-
-    Promoted with a corrected title, carrying out the promotion audit's
-    decision for THEORY-332 (batch 053, ADR-047 v2). The old title left
-    open whether the rule stays within three when every saving is small
-    next to the build cost. A construction shows it does not, for any
-    positive bound on step size: the ratio approaches 3 + 2f. The title
-    now states that lower bound. The promote_when asked for an upper
-    bound, which moves to QUESTION-224.
+    Promoted with a corrected title, carrying out the promotion audit's decision
+    for THEORY-332 (batch 053). The old title left open whether the rule stays
+    within three when every saving is small next to the build cost. A
+    construction shows it does not, for any positive bound on step size: the
+    ratio approaches 3 + 2f. The title now states that lower bound. The
+    promote_when asked for an upper bound, which moves to QUESTION-224.
 - version: 3
   date: '2026-11-11'
   note: >-
@@ -122,7 +121,7 @@ With every |δ| at most B_I/10, the worst ratio found was 2.4.
 
 ## Note of 2026-10-20: the lower bound, derived
 
-Derived for the promotion audit (batch 053, [ADR-047](../decisions.d/ADR-047.md) v2), in the paper's
+Derived for the promotion audit (batch 053), in the paper's
 single-index model. A statement is (c0, c1), its cost without and with the
 index. Its saving is c0 − c1, and D is the running sum of savings.
 

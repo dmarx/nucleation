@@ -33,12 +33,10 @@ source:
 extends:
 - THEORY-1468
 summary: >-
-  The thesis Kadowaki and colleagues (2018), [LIT-2165](../literature.d/LIT-2165.md), assert, split
-  from [THEORY-1468](THEORY-1468.md) when the twenty-eighth status review promoted the
-  report of their account ([ADR-065](../decisions.d/ADR-065.md); [ADR-047](../decisions.d/ADR-047.md) kind 1). [THEORY-1468](THEORY-1468.md) holds
-  that it is their account; whether the cases they cite bear it out is
-  this entry's question, under the condition [THEORY-1468](THEORY-1468.md) carried, word
-  for word.
+  The thesis Kadowaki and colleagues (2018), [LIT-2165](../literature.d/LIT-2165.md), assert, split from [THEORY-1468](THEORY-1468.md) when the
+  twenty-eighth status review promoted the report of their account ([ADR-065](../decisions.d/ADR-065.md)). [THEORY-1468](THEORY-1468.md) holds
+  that it is their account; whether the cases they cite bear it out is this entry's question, under the condition [THEORY-1468](THEORY-1468.md)
+  carried, word for word.
 ---
 
 # THEORY-1542: Degraded-phase legacies need biotic manipulation

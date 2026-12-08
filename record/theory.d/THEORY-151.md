@@ -2,14 +2,13 @@
 number: 151
 status: Proposed
 status_note: >-
-  On 2026-10-29: Its promote_when is unmet in both halves: the books in
-  which Longino makes the argument (LIT-717, LIT-732) are unread, so the
-  norms and the underdetermination premise are checked only against her
-  own summary in §5 of the SEP entry, and no evidence has been read that
-  communities meeting the four norms, measured independently, track
-  truth better or correct error faster. It could be narrowed to what the
-  entry argues, keeping the wide form as a Proposed THEORY under
-  ADR-047's kind 1, if a claim comes to need only that.
+  On 2026-10-29: Its promote_when is unmet in both halves: the books in which
+  Longino makes the argument (LIT-717, LIT-732) are unread, so the norms and the
+  underdetermination premise are checked only against her own summary in §5 of
+  the SEP entry, and no evidence has been read that communities meeting the four
+  norms, measured independently, track truth better or correct error faster. It
+  could be narrowed to what the entry argues, keeping the wide form as a
+  Proposed THEORY under if a claim comes to need only that.
 formerly:
 - THEORY-tmpv9j17
 promote_when: >-

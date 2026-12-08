@@ -21,13 +21,13 @@ history:
 - version: 1
   date: '2026-11-07'
   note: >-
-    Moved from CLAIM-600 (version 3) at the synthesis review of
-    2026-11-07, admitted by hypothesis; Active as a claim since the status
-    review of 2026-11-06, so Current here (ADR-077). Title, body, grounds
-    and question bearings carried over. Corrected at the move, marked: the
-    conditions are judged before withdrawal, and the defeater's clause on
-    the length of substitutive support, which the title dropped on
-    2026-11-05, is removed. The claim's history stays on CLAIM-600.
+    Moved from CLAIM-600 (version 3) at the synthesis review of 2026-11-07,
+    admitted by hypothesis; Active as a claim since the status review of
+    2026-11-06, so Current here. Title, body, grounds and question bearings
+    carried over. Corrected at the move, marked: the conditions are judged
+    before withdrawal, and the defeater's clause on the length of substitutive
+    support, which the title dropped on 2026-11-05, is removed. The claim's
+    history stays on CLAIM-600.
 - version: 2
   date: '2026-11-08'
   note: >-
@@ -82,40 +82,31 @@ bears_on:
 - QUESTION-398
 - QUESTION-399
 summary: >-
-  The assistant's, at the owner's request of 2026-11-05 to characterize
-  "what differentiates transient support that induces dependency and is
-  hazardous to remove from transient support that builds new capabilities
-  and is safe to remove", with reintroduction and ecological recovery
-  proposed as cases. It draws together the branch's three domains: DNA
-  origami, aid and development, and ecology. Three conditions decide it.
-  First, the support starts a self-sustaining process on an ambient flux
-  instead of doing the upkeep. Planted tree islands, weeded for 2.5 years,
-  kept their advantage to 16–18 years because established trees keep
-  drawing seed dispersers (Holl et al.; Schubert et al.). Supplied repair,
-  by contrast, never becomes optional ([CLAIM-597](../claims.d/CLAIM-597.md)). Second, the threat it
-  stood in for is gone. Conservation-reliant species stay reliant while
-  fire is suppressed or habitat threats persist (Mussmann et al.; Brown et
-  al.). Third, the party did the work throughout. Support that does the
+  The assistant's, at the owner's request of 2026-11-05 to characterize "what differentiates
+  transient support that induces dependency and is hazardous to remove from transient support that
+  builds new capabilities and is safe to remove", with reintroduction and ecological recovery
+  proposed as cases. It draws together the branch's three domains: DNA origami, aid and development,
+  and ecology. Three conditions decide it. First, the support starts a self-sustaining process on an
+  ambient flux instead of doing the upkeep. Planted tree islands, weeded for 2.5 years, kept their
+  advantage to 16–18 years because established trees keep drawing seed dispersers (Holl et al.;
+  Schubert et al.). Supplied repair, by contrast, never becomes optional
+  ([CLAIM-597](../claims.d/CLAIM-597.md)). Second, the threat it stood in for is gone.
+  Conservation-reliant species stay reliant while fire is suppressed or habitat threats persist
+  (Mussmann et al.; Brown et al.). Third, the party did the work throughout. Support that does the
   work wears capacity down by disuse ([CLAIM-558](../claims.d/CLAIM-558.md)), by slack effort (Ostrom
-  et al.) or by selection for the supported conditions, which costs
-  hatchery steelhead fitness in the wild within one generation (Christie
-  et al.). Captive-bred translocated stock shows negative population
-  growth (Morris et al.). Persistence must be shown after withdrawal:
-  impact at exit and judged success both overstate it. Revised the same
-  day after two counterpoints the owner asked for. Evidence against the
-  lazy-poor stereotype finds no slack effort in poor households: cash
-  transfers barely change work, and one-off graduation packages raise it.
-  So that route is confined to help that is assured and permanent. A
-  household asset threshold (Balboni et al.) adds a condition on size:
-  support too small decays with no dependence at all. Urban development
-  adds three cautions. Some public inputs are a standing part of a
-  coproduced service (Evans; Watson). Forty years of persistence can be
-  slow reversion (Kline and Moretti). And a place can last while the
-  people it served are dispersed (Collins and Shester; LaVoice). The
-  wording is the assistant's (Claude, in this session); adopting it is the
-  owner's call. Moved into the SYNTHESIS scheme on 2026-11-07 ([ADR-077](../decisions.d/ADR-077.md)),
-  keeping the standing the status review of 2026-11-06 gave it under the
-  rulings the owner delegated.
+  et al.) or by selection for the supported conditions, which costs hatchery steelhead fitness in the
+  wild within one generation (Christie et al.). Captive-bred translocated stock shows negative
+  population growth (Morris et al.). Persistence must be shown after withdrawal: impact at exit and
+  judged success both overstate it. Revised the same day after two counterpoints the owner asked for.
+  Evidence against the lazy-poor stereotype finds no slack effort in poor households: cash transfers
+  barely change work, and one-off graduation packages raise it. So that route is confined to help
+  that is assured and permanent. A household asset threshold (Balboni et al.) adds a condition on
+  size: support too small decays with no dependence at all. Urban development adds three cautions.
+  Some public inputs are a standing part of a coproduced service (Evans; Watson). Forty years of
+  persistence can be slow reversion (Kline and Moretti). And a place can last while the people it
+  served are dispersed (Collins and Shester; LaVoice). The wording is the assistant's (Claude, in
+  this session); adopting it is the owner's call. Moved into the SYNTHESIS scheme on 2026-11-07,
+  keeping the standing the status review of 2026-11-06 gave it under the rulings the owner delegated.
 ---
 <!-- inactive-ok-file: CLAIM-603 CLAIM-606 — Proposed; components and readings cited with their standing -->
 

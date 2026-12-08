@@ -17,13 +17,12 @@ history:
   date: '2026-10-20'
   note: >-
     Narrowed and promoted, carrying out the promotion audit's decision for
-    THEORY-133 (batch 047, ADR-047 v2): the downward-exclusion result is
-    re-derived in the paper's framework (dated note below). The title is
-    corrected in two places where it was false as written: it now requires
-    that the higher-level property is itself a difference-maker, and it says
-    the effect occurs in some nearest situation, not that it would occur.
-    The promote_when, evidence about a particular system, moves to
-    QUESTION-213.
+    THEORY-133 (batch 047): the downward-exclusion result is re-derived in the
+    paper's framework (dated note below). The title is corrected in two places
+    where it was false as written: it now requires that the higher-level
+    property is itself a difference-maker, and it says the effect occurs in some
+    nearest situation, not that it would occur. The promote_when, evidence about
+    a particular system, moves to QUESTION-213.
 - version: 3
   date: '2026-11-11'
   note: >-

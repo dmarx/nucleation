@@ -26,13 +26,12 @@ history:
 - version: 3
   date: '2026-10-19'
   note: >-
-    Split at the owner's direction, carrying out the promotion audit's
-    decision (record/promotion-audit/decisions/CLAIM-326.yaml, batch 014,
-    ADR-047). Steps (a) to (d) for finitely many outcomes are now
-    CLAIM-380, demonstrated and Active, on THEORY-717. This claim
-    rests on it and keeps the unrestricted statement, whose step (b)
-    needs the general converse (THEORY-156, Proposed). The claim is
-    unchanged, and the status stays Proposed.
+    Split at the owner's direction, carrying out the promotion audit's decision
+    (record/promotion-audit/decisions/CLAIM-326.yaml, batch 014). Steps (a) to
+    (d) for finitely many outcomes are now CLAIM-380, demonstrated and Active,
+    on THEORY-717. This claim rests on it and keeps the unrestricted statement,
+    whose step (b) needs the general converse (THEORY-156, Proposed). The claim
+    is unchanged, and the status stays Proposed.
 - version: 4
   date: '2026-10-29'
   note: >-
@@ -43,21 +42,19 @@ history:
 - version: 5
   date: '2026-10-29'
   note: >-
-    Promoted and narrowed by the thirteenth status review (ADR-057;
-    ADR-047's ruling that a checked re-derivation meets a request for a
-    proof). Every premise is Active since THEORY-156's promotion, and
-    steps (a) to (d) and the worked case were rechecked
-    (p13/claim326_dplus.py). THEORY-156's step 3 needs the simulated
-    experiment's space standard Borel, and in step (b) that is the source,
-    not the rendering as version 4 said. The old title: 'With losses in
-    [0, 1] and a stated prior, the positive part of the Bayes-risk
-    increase on the same decision problem, D⁺_Q(U → V; π), is directed, is
-    zero from a garbling back to its source, vanishes for every finite
-    problem and prior exactly when the rendering is at least as
-    informative as the source in Blackwell's order over finitely many
-    states, and has A86's D_Q, with the identity on tasks, as its
-    symmetrization'. Arbitrary spaces stay QUESTION-321, on which this
-    claim now bears.
+    Promoted and narrowed by the thirteenth status review (ADR-057; the ruling
+    that a checked re-derivation meets a request for a proof). Every premise is
+    Active since THEORY-156's promotion, and steps (a) to (d) and the worked
+    case were rechecked (p13/claim326_dplus.py). THEORY-156's step 3 needs the
+    simulated experiment's space standard Borel, and in step (b) that is the
+    source, not the rendering as version 4 said. The old title: 'With losses in
+    [0, 1] and a stated prior, the positive part of the Bayes-risk increase on
+    the same decision problem, D⁺_Q(U → V; π), is directed, is zero from a
+    garbling back to its source, vanishes for every finite problem and prior
+    exactly when the rendering is at least as informative as the source in
+    Blackwell's order over finitely many states, and has A86's D_Q, with the
+    identity on tasks, as its symmetrization'. Arbitrary spaces stay
+    QUESTION-321, on which this claim now bears.
 role: thesis
 warrant: demonstrated
 defeated_if: >-

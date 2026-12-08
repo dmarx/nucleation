@@ -13,13 +13,13 @@ history:
 - version: 1
   date: '2026-10-19'
   note: >-
-    Split from THEORY-604 and filed Active at the owner's direction,
-    carrying out the promotion audit's decision
-    (record/promotion-audit/decisions/THEORY-604.yaml, batch 009, ADR-047).
-    LIT-115 states the construction (§3, p. 58) without proof. The proof is
-    re-derived below under ADR-047 v2 (the owner's rule of 2026-10-19).
-    THEORY-604 keeps the thesis that most mathematical dualities have this
-    form, and the verdicts on physicists' dualities, and extends this one.
+    Split from THEORY-604 and filed Active at the owner's direction, carrying
+    out the promotion audit's decision
+    (record/promotion-audit/decisions/THEORY-604.yaml, batch 009). LIT-115
+    states the construction (§3, p. 58) without proof. The proof is re-derived
+    below (the owner's rule of 2026-10-19). THEORY-604 keeps the thesis that
+    most mathematical dualities have this form, and the verdicts on physicists'
+    dualities, and extends this one.
 tags:
 - mathematics
 - philosophy-of-mathematics
@@ -44,7 +44,7 @@ summary: >-
 
 Corfield (2017), [LIT-115](../literature.d/LIT-115.md), §3, p. 58, read in full in [NOTE-141](../notes.d/NOTE-141.md). The paper
 states the construction, with Pontrjagin duality as its example, and gives
-no proof. The proof below is the record's ([ADR-047](../decisions.d/ADR-047.md) v2).
+no proof. The proof below is the record's.
 
 ## What was actually shown
 

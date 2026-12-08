@@ -25,13 +25,12 @@ history:
   date: '2026-10-20'
   note: >-
     Narrowed and promoted, carrying out the promotion audit's decision for
-    THEORY-030 (batch 047, ADR-047 v2): the promote_when asked for a
-    derivation for stated dynamics, and the record now holds one (dated note
-    below). The title is corrected where the derivation and its own source
-    show it false: learning has a minimum cost in total entropy production
-    (Goldt and Seifert's Eq. 16), and what has no floor is the heat. The
-    open part of the promote_when (weaker assumptions, Earman and Norton,
-    Landauer 1961) moves to QUESTION-215.
+    THEORY-030 (batch 047): the promote_when asked for a derivation for stated
+    dynamics, and the record now holds one (dated note below). The title is
+    corrected where the derivation and its own source show it false: learning
+    has a minimum cost in total entropy production (Goldt and Seifert's Eq. 16),
+    and what has no floor is the heat. The open part of the promote_when (weaker
+    assumptions, Earman and Norton, Landauer 1961) moves to QUESTION-215.
 - version: 4
   date: '2026-11-11'
   note: >-

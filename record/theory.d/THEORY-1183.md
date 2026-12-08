@@ -34,14 +34,13 @@ extends:
 bears_on:
 - QUESTION-320
 summary: >-
-  The wide form [THEORY-214](THEORY-214.md) held before the twelfth status review narrowed
-  it, kept as a Proposed reading by the [ADR-047](../decisions.d/ADR-047.md) kind-1 sweep of 2026-10-30:
-  the source asserts it, and [THEORY-214](THEORY-214.md), Active, is its evidence.
-  Falmagne, Stephenson and Levin (2026), [LIT-1025](../literature.d/LIT-1025.md), frame a defended image
-  as an equilibrium of attack and repair and read several of the
-  precursors of its overthrow as the defending community's conduct. The
-  framing is presupposed by their state variable, and the social reading
-  is their own conjecture from SHAP curves.
+  The wide form [THEORY-214](THEORY-214.md) held before the twelfth status review narrowed it, kept as a
+  Proposed reading by the narrowing sweep of 2026-10-30: the source asserts it, and
+  [THEORY-214](THEORY-214.md), Active, is its evidence. Falmagne, Stephenson and Levin (2026),
+  [LIT-1025](../literature.d/LIT-1025.md), frame a defended image as an equilibrium of attack and repair
+  and read several of the precursors of its overthrow as the defending community's conduct. The framing
+  is presupposed by their state variable, and the social reading is their own conjecture from SHAP
+  curves.
 ---
 
 # THEORY-1183: r/place overthrows have varied precursors or none

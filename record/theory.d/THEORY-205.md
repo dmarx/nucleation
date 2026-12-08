@@ -20,14 +20,13 @@ history:
   date: '2026-10-19'
   note: >-
     Narrowed and promoted, carrying out the promotion audit's decision for
-    THEORY-205 (batch 039, ADR-047 v2). The derivation is re-derived step
-    by step in a dated note below and is exact, not leading-order.
-    "At its first transition" becomes "first loses stability". The
-    uninformative encoder can stop being optimal at a smaller β, shown on
-    a 3-state chain. The transfer matrix is stated as symmetric with a
-    non-degenerate leading excited eigenvalue, and the CFT reading is
-    marked as cited. The promote_when, widened to ask when the two
-    thresholds coincide, moves to QUESTION-185.
+    THEORY-205 (batch 039). The derivation is re-derived step by step in a dated
+    note below and is exact, not leading-order. "At its first transition"
+    becomes "first loses stability". The uninformative encoder can stop being
+    optimal at a smaller β, shown on a 3-state chain. The transfer matrix is
+    stated as symmetric with a non-degenerate leading excited eigenvalue, and
+    the CFT reading is marked as cited. The promote_when, widened to ask when
+    the two thresholds coincide, moves to QUESTION-185.
 - version: 3
   date: '2026-11-11'
   note: >-

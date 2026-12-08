@@ -16,12 +16,11 @@ tags:
 date: '2026-10-20'
 line: learned-structure
 summary: >-
-  Filed when the promotion audit (batch 062, [ADR-047](../decisions.d/ADR-047.md) v2) narrowed and
-  promoted [THEORY-243](../theory.d/THEORY-243.md) to what the constructed three-unit network proves:
-  two basis-related alignments tie on every interchange intervention on
-  the input. Whether such ties occur in trained networks, or are ruled
-  out for some class up to a symmetry, was the old promote_when, and it
-  moves here.
+  Filed when the promotion audit (batch 062) narrowed and promoted
+  [THEORY-243](../theory.d/THEORY-243.md) to what the constructed three-unit network proves: two
+  basis-related alignments tie on every interchange intervention on the input. Whether such ties
+  occur in trained networks, or are ruled out for some class up to a symmetry, was the old
+  promote_when, and it moves here.
 ---
 <!-- inactive-ok-file: THEORY-802 — Proposed; the answer this question is set beside, cited for its dated note, not leaned on -->
 

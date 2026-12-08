@@ -12,12 +12,10 @@ date: '2026-10-19'
 line: learned-structure
 summary: >-
   The promotion condition formerly on [THEORY-306](../theory.d/THEORY-306.md), moved here when [THEORY-306](../theory.d/THEORY-306.md)
-  was narrowed to MSN's and SwAV's explicit prior and one study's
-  imbalanced-batch measurement, and promoted on 2026-10-19 ([ADR-047](../decisions.d/ADR-047.md) v3).
-  [LIT-231](../literature.d/LIT-231.md) reaches the same prior for VICReg only through an informal
-  reduction of a simplified loss to K-means, and for SimCLR only through a
-  cited equivalence. Its imbalance experiment uses two to eight ImageNet
-  classes per batch, not a natural long tail.
+  was narrowed to MSN's and SwAV's explicit prior and one study's imbalanced-batch measurement, and promoted on 2026-10-19.
+  [LIT-231](../literature.d/LIT-231.md) reaches the same prior for VICReg only through an informal reduction of a simplified loss to
+  K-means, and for SimCLR only through a cited equivalence. Its imbalance experiment uses two to eight ImageNet classes per batch, not
+  a natural long tail.
 ---
 
 # QUESTION-171: Do volume-maximizing joint-embedding objectives prefer equal-sized clusters as they are actually trained, and does the preference cost semantic transfer on naturally long-tailed data?

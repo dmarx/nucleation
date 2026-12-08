@@ -15,16 +15,15 @@ history:
 - version: 1
   date: '2026-10-19'
   note: >-
-    Split from THEORY-127 and filed Active at the owner's direction,
-    carrying out the promotion audit's decision
-    (record/promotion-audit/decisions/THEORY-127.yaml, batch 009, ADR-047).
-    LIT-705 sketches Proposition 1 and gives short arguments for
-    Propositions 4 and 5, and NOTE-550 read them. The re-derivations of
-    Propositions 1 and 4, and the weak-discontinuity witness, are written
-    out below under ADR-047 v2 (the owner's rule of 2026-10-19). THEORY-127
-    keeps the general impossibility (Propositions 2–3, cited and not proved
-    in the source), the wider agenda classes and the extension to corporate
-    attitudes, and extends this one.
+    Split from THEORY-127 and filed Active at the owner's direction, carrying
+    out the promotion audit's decision
+    (record/promotion-audit/decisions/THEORY-127.yaml, batch 009). LIT-705
+    sketches Proposition 1 and gives short arguments for Propositions 4 and 5,
+    and NOTE-550 read them. The re-derivations of Propositions 1 and 4, and the
+    weak-discontinuity witness, are written out below (the owner's rule of
+    2026-10-19). THEORY-127 keeps the general impossibility (Propositions 2–3,
+    cited and not proved in the source), the wider agenda classes and the
+    extension to corporate attitudes, and extends this one.
 - version: 2
   date: '2026-11-11'
   note: >-

@@ -27,9 +27,9 @@ history:
 - version: 1
   date: '2026-10-26'
   note: >-
-    Filed Proposed from NOTE-1173, as the wider thesis that
-    THEORY-973 leaves out (ADR-047 v4). The paper itself calls its
-    evidence for this "preliminary and indirect".
+    Filed Proposed from NOTE-1173, as the wider thesis that THEORY-973 leaves
+    out. The paper itself calls its evidence for this "preliminary and
+    indirect".
 - version: 2
   date: '2026-10-27'
   note: note

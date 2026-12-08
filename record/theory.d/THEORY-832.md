@@ -26,13 +26,12 @@ history:
 - version: 1
   date: '2026-10-21'
   note: >-
-    Filed by the promotion audit (batch 077, ADR-047 v4) when THEORY-379
-    was narrowed to Fagin's Algorithm's upper bound and correctness, which
-    the review re-derived. This entry carries the lower bound THEORY-379
-    dropped. Fagin asserts it; Fagin, Lotem and Naor report it; the record
-    has not read the proof and the review did not re-derive it. It
-    inherits THEORY-379's promote_when, widened to say which accesses
-    are counted.
+    Filed by the promotion audit (batch 077) when THEORY-379 was narrowed to
+    Fagin's Algorithm's upper bound and correctness, which the review
+    re-derived. This entry carries the lower bound THEORY-379 dropped. Fagin
+    asserts it; Fagin, Lotem and Naor report it; the record has not read the
+    proof and the review did not re-derive it. It inherits THEORY-379's
+    promote_when, widened to say which accesses are counted.
 tags:
 - databases
 - information-retrieval

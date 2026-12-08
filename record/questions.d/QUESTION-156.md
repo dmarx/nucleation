@@ -38,7 +38,7 @@ summary: >-
 weight on a lattice and "and" is the meet, then µ(A and B) ≤ min(µ(A),
 µ(B)), whatever the negation. On 2026-10-19 it was narrowed and promoted
 at the owner's direction, carrying out the promotion audit's batch 018
-(`record/promotion-audit/decisions/THEORY-255.yaml`, [ADR-047](../decisions.d/ADR-047.md)). Its former
+(`record/promotion-audit/decisions/THEORY-255.yaml`). Its former
 promote_when also asked for a reading of a second quantum model of the
 concept-combination data, to confirm that it too puts the guppy-type
 deviations outside the lattice meet.

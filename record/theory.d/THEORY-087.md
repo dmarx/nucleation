@@ -32,24 +32,22 @@ history:
 - version: 3
   date: '2026-10-29'
   note: >-
-    Promoted by the tenth status review (ADR-057; ADR-047's ruling on
-    re-derivations). The promote_when is met by the routes it named. The
-    regular expansion is met by a Laplace argument with its conditions,
-    re-derived step by step in the note of this date. The singular half
-    is met by the direct check it named: an exact free energy, by
-    quadrature, in singular models whose RLCT is known, CASE-152's
-    (λ = ½, m = 2) and a degenerate point (λ = 1/6), with regular
-    controls at slope d/2. The check's scripts were re-run by the
-    reviewing session and reproduce the figures. Watanabe's §7.1 remark is
-    re-derived from Eq. 18 and narrowed: read against Eq. 14, it fails
-    for an optimal set of finitely many non-degenerate points, where
-    λ = d/2, as the same check confirms. Theorem 2 in general is still
-    held as cited; what is now held is its prediction, checked where it
-    can be computed exactly. The old title: The Bayesian complexity
-    penalty grows as (d/2) log n in a regular model, where the curvature
-    at the optimum sets the Occam factor, and as λ log n in a singular
-    one, where λ is the real log canonical threshold and falls below d/2
-    when the prior is positive on the optimal set.
+    Promoted by the tenth status review (ADR-057; the ruling on re-derivations).
+    The promote_when is met by the routes it named. The regular expansion is met
+    by a Laplace argument with its conditions, re-derived step by step in the
+    note of this date. The singular half is met by the direct check it named: an
+    exact free energy, by quadrature, in singular models whose RLCT is known,
+    CASE-152's (λ = ½, m = 2) and a degenerate point (λ = 1/6), with regular
+    controls at slope d/2. The check's scripts were re-run by the reviewing
+    session and reproduce the figures. Watanabe's §7.1 remark is re-derived from
+    Eq. 18 and narrowed: read against Eq. 14, it fails for an optimal set of
+    finitely many non-degenerate points, where λ = d/2, as the same check
+    confirms. Theorem 2 in general is still held as cited; what is now held is
+    its prediction, checked where it can be computed exactly. The old title: The
+    Bayesian complexity penalty grows as (d/2) log n in a regular model, where
+    the curvature at the optimum sets the Occam factor, and as λ log n in a
+    singular one, where λ is the real log canonical threshold and falls below
+    d/2 when the prior is positive on the optimal set.
 - version: 4
   date: '2026-11-11'
   note: >-
@@ -215,7 +213,7 @@ and by approximation otherwise.
 
 ## Note of 2026-10-29: the re-derivation and the check
 
-Made by the tenth status review under [ADR-047](../decisions.d/ADR-047.md)'s ruling on re-derivations.
+Made by the tenth status review under the ruling on re-derivations.
 
 **The regular half, by Laplace's method.** Write the free energy as
 F = −log Z_n with Z_n = ∫ φ(w) exp(−n L_n(w)) dw. The conditions:

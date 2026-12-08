@@ -30,13 +30,12 @@ history:
 - version: 2
   date: '2026-10-19'
   note: >-
-    Kuditipudi et al.'s Theorem 1, with Draxler et al.'s concatenation
-    bound, is split into THEORY-736, filed Active, carrying out the
-    promotion audit's decision for this entry (batch 030, ADR-047). This
-    account extends it. It stays Proposed for what the body already calls
-    extrapolated (one connected set), for whether training produces
-    dropout-stable solutions, and for Theorem 4. Its promote_when is
-    unchanged.
+    Kuditipudi et al.'s Theorem 1, with Draxler et al.'s concatenation bound, is
+    split into THEORY-736, filed Active, carrying out the promotion audit's
+    decision for this entry (batch 030). This account extends it. It stays
+    Proposed for what the body already calls extrapolated (one connected set),
+    for whether training produces dropout-stable solutions, and for Theorem 4.
+    Its promote_when is unchanged.
 tags:
 - loss-landscapes
 - anthology-candidate

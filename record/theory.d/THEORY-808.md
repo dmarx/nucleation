@@ -18,7 +18,19 @@ tags:
 date: '2026-10-20'
 source:
 - LIT-986
-summary: The general reading that [THEORY-256](THEORY-256.md) held before the promotion audit narrowed it to the five Mess3 and Bloch Walk factors and the 4-layer GPT-2-style models tested (batch 019). Shai et al. (2026), [LIT-986](../literature.d/LIT-986.md), read in [NOTE-758](../notes.d/NOTE-758.md), present next-token training (the paper is titled “Transformers learn factored representations”) as yielding factored, orthogonal belief representations; [NOTE-758](../notes.d/NOTE-758.md)'s claims C2 to C4 are each shown on one family of synthetic processes. Filed under [ADR-047](../decisions.d/ADR-047.md) v4 so the wide form stays a thesis evidence can confirm or reject. It does not include the paper's inference that the preference is architectural (C5), which App. D.4 leaves open, or the claim that the factored form persists at convergence under strong noise, which Fig. 12 contradicts.
+summary: >-
+  The general reading that [THEORY-256](THEORY-256.md) held before the promotion
+  audit narrowed it to the five Mess3 and Bloch Walk factors and the 4-layer
+  GPT-2-style models tested (batch 019). Shai et al. (2026),
+  [LIT-986](../literature.d/LIT-986.md), read in
+  [NOTE-758](../notes.d/NOTE-758.md), present next-token training (the paper is
+  titled “Transformers learn factored representations”) as yielding factored,
+  orthogonal belief representations; [NOTE-758](../notes.d/NOTE-758.md)'s claims
+  C2 to C4 are each shown on one family of synthetic processes. Filed so the
+  wide form stays a thesis evidence can confirm or reject. It does not include
+  the paper's inference that the preference is architectural (C5), which App.
+  D.4 leaves open, or the claim that the factored form persists at convergence
+  under strong noise, which Fig. 12 contradicts.
 extends:
 - THEORY-256
 answers:

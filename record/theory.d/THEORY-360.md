@@ -47,6 +47,7 @@ summary: >-
 bears_on:
 - QUESTION-095
 ---
+<!-- inactive-ok-file: ADR-047 — Superseded; the rule a history item says this entry was promoted or narrowed under, cited as history -->
 <!-- inactive-ok-file: THEORY-355 — Proposed; the maintained-arrangement case from the same author, named as a neighbour, nothing here rests on it -->
 <!-- inactive-ok-file: THEORY-823 — Proposed; the epistemic-action reading of these moves, filed when the narrowing dropped it -->
 

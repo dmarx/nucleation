@@ -17,11 +17,11 @@ history:
 - version: 1
   date: '2026-10-27'
   note: >-
-    Filed Active from NOTE-1198, the reading of Cammarata et al.
-    (2020) in full. One study, read in full; the title claims no more than
-    the article measured and states, and nothing in the record contradicts
-    it (ADR-047 v3). The authors' fuller claim, that the units detect
-    curves causally, generally and purely, is THEORY-1022, Proposed.
+    Filed Active from NOTE-1198, the reading of Cammarata et al. (2020) in full.
+    One study, read in full; the title claims no more than the article measured
+    and states, and nothing in the record contradicts it. The authors' fuller
+    claim, that the units detect curves causally, generally and purely, is
+    THEORY-1022, Proposed.
 - version: 2
   date: '2026-10-27'
   note: note

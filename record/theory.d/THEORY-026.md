@@ -26,19 +26,18 @@ history:
   date: '2026-10-19'
   note: >-
     Narrowed and promoted, carrying out the promotion audit's decision for
-    THEORY-026 (batch 045, ADR-047 v2). The dated note below derives the
-    per-switch identity, proves the nostalgia nonnegative under a Markov
-    drive and the summed bound when each kernel keeps its equilibrium
-    stationary, and recomputes the feedback channel. "Equals" is held to one
-    switch, the two conditions enter the title, and the feedback clause is
-    held to the one proved channel. The rest of the promote_when moves to
-    QUESTION-191.
+    THEORY-026 (batch 045). The dated note below derives the per-switch
+    identity, proves the nostalgia nonnegative under a Markov drive and the
+    summed bound when each kernel keeps its equilibrium stationary, and
+    recomputes the feedback channel. "Equals" is held to one switch, the two
+    conditions enter the title, and the feedback clause is held to the one
+    proved channel. The rest of the promote_when moves to QUESTION-191.
 - version: 4
   date: '2026-10-20'
   note: >-
-    The narrowing-loss sweep (batch 072, ADR-047 v4) filed THEORY-817,
-    Proposed, to carry what the narrowing dropped. This entry's status,
-    title and claims are unchanged; a dated note says what moved.
+    The narrowing-loss sweep (batch 072) filed THEORY-817, Proposed, to carry
+    what the narrowing dropped. This entry's status, title and claims are
+    unchanged; a dated note says what moved.
 - version: 5
   date: '2026-11-11'
   note: >-
@@ -112,7 +111,7 @@ Read together, the two papers bound the claim. Predictive memory is what thermod
 
 ## Note of 2026-10-19: the identity and the bound, re-derived
 
-Re-derived for the promotion audit (batch 045, [ADR-047](../decisions.d/ADR-047.md) v2). The setup is
+Re-derived for the promotion audit (batch 045). The setup is
 [LIT-327](../literature.d/LIT-327.md)'s. A system with state s is driven by x. Energies are E(s, x),
 and p_eq(s|x) ∝ exp(−βE(s, x)). At each step the drive switches
 x_t → x_{t+1} with s_t held, which is where work is done. Then s relaxes
@@ -154,7 +153,7 @@ built, and neither is a physical test; both are [QUESTION-191](../questions.d/QU
 
 ## Note of 2026-10-20: the wider claim, filed Proposed
 
-Under [ADR-047](../decisions.d/ADR-047.md) v4 the narrowing-loss sweep (batch 072) filed [THEORY-817](THEORY-817.md)
+The narrowing-loss sweep (batch 072) filed [THEORY-817](THEORY-817.md)
 as Proposed, extending this entry. It carries the claim this entry's
 title gave up when batch 045 narrowed it: that once actions feed back on the drive, maximal prediction is generally not what thermodynamic efficiency requires, which Fiderer et al. assert from their one proved binary channel.
 This entry is its evidence and is not changed by the filing.

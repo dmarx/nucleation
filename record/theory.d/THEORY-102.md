@@ -18,15 +18,13 @@ history:
   date: '2026-10-21'
   note: >-
     Narrowed and promoted, carrying out the promotion audit's decision for
-    THEORY-102 (batch 076, ADR-047 v3 and v4): one study read in full in
-    NOTE-499, with the numbers in its text. The title now states what
-    Vishne et al. measured: their method, sample, durations and the
-    sampled frontal sites. The general claim, that a sustained seen image
-    (and a percept) is carried by a stable sensory code with
-    frontoparietal cortex marking onset, is filed as a new Proposed
-    THEORY, THEORY-830, which extends this one and takes the
-    promote_when (a second method or cohort, and percept and input
-    apart) unchanged.
+    THEORY-102 (batch 076): one study read in full in NOTE-499, with the numbers
+    in its text. The title now states what Vishne et al. measured: their method,
+    sample, durations and the sampled frontal sites. The general claim, that a
+    sustained seen image (and a percept) is carried by a stable sensory code
+    with frontoparietal cortex marking onset, is filed as a new Proposed THEORY,
+    THEORY-830, which extends this one and takes the promote_when (a second
+    method or cohort, and percept and input apart) unchanged.
 - version: 3
   date: '2026-10-29'
   note: >-
@@ -221,7 +219,7 @@ amplitude as Vishne et al. did.
 ## Narrowed and promoted (2026-10-21)
 
 Batch 076 of the promotion audit narrowed the title to Vishne et al.'s
-measurement and promoted it under [ADR-047](../decisions.d/ADR-047.md) v3: one study read in full,
+measurement and promoted it: one study read in full,
 with the decoding and amplitude figures stated in its text. The general
 reading the old title carried, that the content of a sustained seen image
 lives in a stable sensory code while frontoparietal cortex marks only its

@@ -35,30 +35,28 @@ history:
   date: '2026-10-19'
   note: >-
     At the owner's direction, carrying out the promotion audit's decision
-    (record/promotion-audit/decisions/THEORY-565.yaml, batch 010, ADR-047),
-    the finite-data construction and its isometry are filed apart as
-    THEORY-728, Active, with the derivation written out (ADR-047 v2).
-    This THEORY extends it and keeps the α-family and Theorem 2.1. Its
-    promote_when already concerned only those and is unchanged. The claim
-    is unchanged, and the status stays Proposed.
+    (record/promotion-audit/decisions/THEORY-565.yaml, batch 010), the
+    finite-data construction and its isometry are filed apart as THEORY-728,
+    Active, with the derivation written out. This THEORY extends it and keeps
+    the α-family and Theorem 2.1. Its promote_when already concerned only those
+    and is unchanged. The claim is unchanged, and the status stays Proposed.
 - version: 3
   date: '2026-10-30'
   note: >-
-    The twenty-first status review, at the status review's ruling (the
-    owner delegated these rulings). LIT-981 is read in full with every
-    equation seen (NOTE-1441), and the text is corrected from it
-    (ADR-047 kind 3). (1) It gave the diffusion distance as "the distance
-    between the m-step transition distributions from two points, weighted
-    by the inverse stationary density (the standard definition; the
-    paper's formula was not seen)"; the paper defines it as the distance
-    the symmetric kernel ã^(m) induces, which is the companion's and
-    THEORY-728's weighted distance only after each coordinate is
-    rescaled. (2) It said truncation "is approximately isometric for m
-    beyond some m₀"; the paper claims a relative error 1 + O(e^{−αm}),
-    the form THEORY-745 shows wrong for nearby points. (3) It said the
-    companion paper is one "which the record does not hold"; it is
-    LIT-1246, read in NOTE-985 on 2026-10-20. It now extends THEORY-744,
-    the Active α-family limit. The title and status are unchanged.
+    The twenty-first status review, at the status review's ruling (the owner
+    delegated these rulings). LIT-981 is read in full with every equation seen
+    (NOTE-1441), and the text is corrected from it. (1) It gave the diffusion
+    distance as "the distance between the m-step transition distributions from
+    two points, weighted by the inverse stationary density (the standard
+    definition; the paper's formula was not seen)"; the paper defines it as the
+    distance the symmetric kernel ã^(m) induces, which is the companion's and
+    THEORY-728's weighted distance only after each coordinate is rescaled. (2)
+    It said truncation "is approximately isometric for m beyond some m₀"; the
+    paper claims a relative error 1 + O(e^{−αm}), the form THEORY-745 shows
+    wrong for nearby points. (3) It said the companion paper is one "which the
+    record does not hold"; it is LIT-1246, read in NOTE-985 on 2026-10-20. It
+    now extends THEORY-744, the Active α-family limit. The title and status are
+    unchanged.
 tags:
 - mathematics
 - representation-learning

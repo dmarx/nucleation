@@ -12,11 +12,10 @@ date: '2026-10-19'
 line: 'distributed-agency'
 summary: >-
   The promotion condition formerly on [THEORY-216](../theory.d/THEORY-216.md), moved here when [THEORY-216](../theory.d/THEORY-216.md)
-  was narrowed to what Wu and Silva measured on the 2017 r/place log and
-  promoted on 2026-10-19 ([ADR-047](../decisions.d/ADR-047.md) v3). [LIT-1032](../literature.d/LIT-1032.md) shows persistence under
-  attack in ten illustrated lifecycles and low early predictability from
-  four coalition-state features. How common the first is, and whether the
-  second is in the dynamics or in the feature set, are untested.
+  was narrowed to what Wu and Silva measured on the 2017 r/place log and promoted on 2026-10-19.
+  [LIT-1032](../literature.d/LIT-1032.md) shows persistence under attack in ten illustrated lifecycles and low early predictability
+  from four coalition-state features. How common the first is, and whether the second is in the dynamics or in the feature set, are
+  untested.
 ---
 
 # QUESTION-169: On a contested shared canvas, do lasting artworks as a population receive sustained overwrites and repairs, and does adding interaction features make coalition survival predictable early?

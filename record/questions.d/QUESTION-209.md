@@ -15,12 +15,9 @@ refines:
 - QUESTION-167
 summary: >-
   The promotion condition formerly on [THEORY-172](../theory.d/THEORY-172.md). [THEORY-172](../theory.d/THEORY-172.md) was promoted
-  on 2026-10-20 ([ADR-047](../decisions.d/ADR-047.md) v3) on what was measured: in Frank and Goodman's
-  reference games listeners' mean bets matched a parameter-free inverted
-  informative speaker with a measured salience prior, and in Bergen,
-  Goodman and Levy's signalling games listeners read a novel signal by its
-  alternative. The evidence is a fit of condition means with no rival
-  model fitted.
+  on 2026-10-20 on what was measured: in Frank and Goodman's reference games listeners' mean bets matched a parameter-free inverted
+  informative speaker with a measured salience prior, and in Bergen, Goodman and Levy's signalling games listeners read a novel
+  signal by its alternative. The evidence is a fit of condition means with no rival model fitted.
 ---
 
 # QUESTION-209: Do listeners in reference and signalling games invert an informative speaker when alternatives and costs are manipulated with the uttered form held fixed, the model's parameters are set in advance, and its predictions are tested on trial-level data against a literal listener and a likelihood-only model?

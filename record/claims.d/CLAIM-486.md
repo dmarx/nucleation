@@ -28,13 +28,12 @@ history:
 - version: 2
   date: '2026-10-29'
   note: >-
-    At the sixteenth status review (ADR-057), at the status review's
-    ruling (the owner delegated these rulings), CASE-031 leaves
-    grounds: its note of 2026-10-10 found that the renderings it
-    reaches keep Marot's propositions and change only words, and
-    passed the necessity role to CASE-056. The body's "further
-    candidate, pending a reading of LIT-766" is corrected to say so
-    (ADR-047, kind 3). The claim is unchanged.
+    At the sixteenth status review (ADR-057), at the status review's ruling (the
+    owner delegated these rulings), CASE-031 leaves grounds: its note of
+    2026-10-10 found that the renderings it reaches keep Marot's propositions
+    and change only words, and passed the necessity role to CASE-056. The body's
+    "further candidate, pending a reading of LIT-766" is corrected to say so.
+    The claim is unchanged.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -54,12 +53,11 @@ grounds:
 complements:
 - CLAIM-061
 summary: >-
-  The necessity half of [CLAIM-061](CLAIM-061.md)'s version 1, split off when the status
-  review of 2026-10-28 narrowed [CLAIM-061](CLAIM-061.md) to sufficiency ([ADR-047](../decisions.d/ADR-047.md)'s third
-  ruling). Its one documented case is Phillips's handshake for Paul's holy
-  kiss ([CASE-056](../cases.d/CASE-056.md)), which competent judges took to keep the greeting. The
-  defender of necessity has a reply the record does not answer: the
-  proposition worth keeping is the coarser one, and the handshake keeps it.
+  The necessity half of [CLAIM-061](CLAIM-061.md)'s version 1, split off when the status review of 2026-10-28 narrowed
+  [CLAIM-061](CLAIM-061.md) to sufficiency (the third ruling). Its one documented case is Phillips's handshake for
+  Paul's holy kiss ([CASE-056](../cases.d/CASE-056.md)), which competent judges took to keep the greeting. The
+  defender of necessity has a reply the record does not answer: the proposition worth keeping is the coarser one, and
+  the handshake keeps it.
 ---
 
 # CLAIM-486: Communicative act survives a changed proposition

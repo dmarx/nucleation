@@ -31,12 +31,11 @@ history:
 - version: 1
   date: '2026-10-27'
   note: >-
-    Filed Proposed from NOTE-1205, as the claim the demonstrated
-    THEORY-1036 leaves out (ADR-047 v4). The authors offer it as a
-    suspicion: the framework "is getting at some important aspects of
-    what's going on in the training process for real neural networks,
-    though probably the story in large models is probably substantially
-    messier" (the announcing post).
+    Filed Proposed from NOTE-1205, as the claim the demonstrated THEORY-1036
+    leaves out. The authors offer it as a suspicion: the framework "is getting
+    at some important aspects of what's going on in the training process for
+    real neural networks, though probably the story in large models is probably
+    substantially messier" (the announcing post).
 tags:
 - representation-learning
 date: '2026-10-27'

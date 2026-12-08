@@ -19,11 +19,11 @@ history:
 - version: 1
   date: '2026-11-06'
   note: >-
-    Filed at the thirtieth status review (ADR-047 kind 1, ADR-065) when
-    THEORY-1381 was narrowed to what the paper derives and promoted. This
-    is the wider clause the narrowing dropped ("and are disconnected when
-    the sector angles do not sum to 2π"), which the paper asserts in §V B.
-    It keeps THEORY-1381's version-1 promote_when word for word.
+    Filed at the thirtieth status review (ADR-065) when THEORY-1381 was narrowed
+    to what the paper derives and promoted. This is the wider clause the
+    narrowing dropped ("and are disconnected when the sector angles do not sum
+    to 2π"), which the paper asserts in §V B. It keeps THEORY-1381's version-1
+    promote_when word for word.
 tags:
 - mathematics
 date: '2026-11-06'
@@ -33,10 +33,9 @@ extends:
 - THEORY-1381
 summary: >-
   The wide form of Foschi, Hull and Ku (2022), [LIT-2055](../literature.d/LIT-2055.md), kept here when the
-  thirtieth status review narrowed [THEORY-1381](THEORY-1381.md) to what the paper derives
-  and promoted it ([ADR-047](../decisions.d/ADR-047.md), kind 1). The paper asserts it in §V B from one
-  worked example (Example 1), with no theorem and no stated convention for
-  folding angles at ±π. Read in full in [NOTE-1606](../notes.d/NOTE-1606.md).
+  thirtieth status review narrowed [THEORY-1381](THEORY-1381.md) to what the paper derives and promoted
+  it. The paper asserts it in §V B from one worked example (Example 1), with no theorem and no stated
+  convention for folding angles at ±π. Read in full in [NOTE-1606](../notes.d/NOTE-1606.md).
 ---
 
 # THEORY-1557: Non-flat degree-4 vertex modes are disconnected

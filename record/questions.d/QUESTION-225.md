@@ -32,10 +32,8 @@ refines:
 - QUESTION-105
 summary: >-
   Formerly part of [THEORY-367](../theory.d/THEORY-367.md)'s title. [THEORY-367](../theory.d/THEORY-367.md) was promoted on 2026-10-20
-  ([ADR-047](../decisions.d/ADR-047.md) v2) for what is re-derived: minimal witnesses are invariant across
-  equivalent SPJU queries, and where-provenance is not. Whether the paper's
-  rewrite system preserves why- and where-provenance, and whether traceability
-  is necessary, is open.
+  for what is re-derived: minimal witnesses are invariant across equivalent SPJU queries, and where-provenance is not. Whether the
+  paper's rewrite system preserves why- and where-provenance, and whether traceability is necessary, is open.
 ---
 
 <!-- unresolved-ok-file: QUESTION-000 — the placeholder a new document replaces -->

@@ -13,11 +13,9 @@ line: 'pragmatic-transport'
 refines:
 - QUESTION-016
 summary: >-
-  Filed when the promotion audit (batch 042, [ADR-047](../decisions.d/ADR-047.md) v2) narrowed and
-  promoted [THEORY-289](../theory.d/THEORY-289.md). The closed form of Gerstgrasser et al. ([LIT-971](../literature.d/LIT-971.md)) was
-  re-derived for ordinary least squares on reused isotropic Gaussian
-  covariates. Its extension to other settings was the former promote_when,
-  and this question holds it.
+  Filed when the promotion audit (batch 042) narrowed and promoted [THEORY-289](../theory.d/THEORY-289.md). The closed form of
+  Gerstgrasser et al. ([LIT-971](../literature.d/LIT-971.md)) was re-derived for ordinary least squares on reused isotropic Gaussian
+  covariates. Its extension to other settings was the former promote_when, and this question holds it.
 ---
 
 # QUESTION-189: Does keeping every earlier round's data bound the error of a model refit on its own outputs beyond least squares with reused Gaussian covariates, when covariates are regenerated or the model class is nonlinear or over-parameterised?

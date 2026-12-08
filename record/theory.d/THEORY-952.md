@@ -18,13 +18,12 @@ history:
 - version: 1
   date: '2026-10-25'
   note: >-
-    Filed Active from NOTE-1165, the reading of the copy the owner
-    supplied on 2026-10-25. The test is Wald's (3.8)–(3.10), the
-    inequalities his (3.16)–(3.19) and (3.24)–(3.30). They are re-derived
-    below and checked by simulation, which meets the condition for Active
-    under ADR-047 v2. The Bayesian reading of the walk with a prior is
-    Wald's §3.1. Its use for the record's replicator walk is the
-    record's.
+    Filed Active from NOTE-1165, the reading of the copy the owner supplied on
+    2026-10-25. The test is Wald's (3.8)–(3.10), the inequalities his
+    (3.16)–(3.19) and (3.24)–(3.30). They are re-derived below and checked by
+    simulation, which meets the condition for Active. The Bayesian reading of
+    the walk with a prior is Wald's §3.1. Its use for the record's replicator
+    walk is the record's.
 tags:
 - mathematical-statistics
 - probabilistic-modeling

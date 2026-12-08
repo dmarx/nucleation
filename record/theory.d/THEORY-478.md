@@ -18,16 +18,14 @@ history:
 - version: 2
   date: '2026-10-19'
   note: >-
-    Narrowed and promoted under ADR-047 v2, carrying out the promotion
-    audit's batch 026 decision for THEORY-478. The hypothesis "behaves
-    like the heat kernel of a latent tree" is replaced by the two
-    Hellinger bounds the proof uses, and the admissible range becomes
-    α < θ/β. LIT-870's 0 < α < 1/2 is the case β = 2, θ = 1, and
-    NOTE-675's repaired Proposition C.5 gives θ = 1/2, so α < 1/4. The
-    equivalence holds for pairs above the finest scale. The re-derivation
-    is in the dated note below. The promote_when, the tree heat-kernel
-    bounds and the bridge from sampled data, moves unchanged to
-    QUESTION-160.
+    Narrowed and promoted, carrying out the promotion audit's batch 026 decision
+    for THEORY-478. The hypothesis "behaves like the heat kernel of a latent
+    tree" is replaced by the two Hellinger bounds the proof uses, and the
+    admissible range becomes α < θ/β. LIT-870's 0 < α < 1/2 is the case β = 2, θ
+    = 1, and NOTE-675's repaired Proposition C.5 gives θ = 1/2, so α < 1/4. The
+    equivalence holds for pairs above the finest scale. The re-derivation is in
+    the dated note below. The promote_when, the tree heat-kernel bounds and the
+    bridge from sampled data, moves unchanged to QUESTION-160.
 - version: 3
   date: '2026-11-11'
   note: >-
@@ -140,7 +138,7 @@ does not.
 
 ## Note of 2026-10-19: the equivalence re-derived
 
-From the promotion audit (batch 026, [ADR-047](../decisions.d/ADR-047.md) v2). Let d = d_T(i, j),
+From the promotion audit (batch 026). Let d = d_T(i, j),
 t_k = 2^(−k) for k = 0, …, K, and h_k = ‖φ_i^k − φ_j^k‖₂, a Hellinger
 distance, so 0 ≤ h_k ≤ √2. The distance is
 D = Σ_k 2 sinh⁻¹(2^(1−kα) h_k). Assume, uniformly:

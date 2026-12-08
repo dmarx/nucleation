@@ -17,10 +17,9 @@ history:
 - version: 1
   date: '2026-10-21'
   note: >-
-    Filed Active from NOTE-1044. The result is Perdomo et al.'s
-    Theorem 3.5 and Proposition 3.6. The proof of Theorem 3.5 and the
-    counterexamples (a) and (c) were re-derived below, which meets the
-    condition for Active under ADR-047 v2.
+    Filed Active from NOTE-1044. The result is Perdomo et al.'s Theorem 3.5 and
+    Proposition 3.6. The proof of Theorem 3.5 and the counterexamples (a) and
+    (c) were re-derived below, which meets the condition for Active.
 - version: 2
   date: '2026-11-11'
   note: >-

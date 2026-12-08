@@ -34,13 +34,12 @@ line:
 rests_on:
 - CLAIM-689
 summary: >-
-  The clause dropped when [CLAIM-689](CLAIM-689.md) was narrowed at the status review of
-  2026-11-18: its old title said a critique of produced wants "cannot rest
-  on their origin alone", wider than its argument, which covers social
-  origin as such. Accounts that discriminate by how a want was formed, such
-  as introjection under controlling conditions, are not answered by "every
-  preference is socially formed". The record's own extrapolation, filed
-  Proposed under [ADR-047](../decisions.d/ADR-047.md)'s rule for a narrowing's dropped claims (kind 2).
+  The clause dropped when [CLAIM-689](CLAIM-689.md) was narrowed at the status review of 2026-11-18:
+  its old title said a critique of produced wants "cannot rest on their origin alone", wider than its
+  argument, which covers social origin as such. Accounts that discriminate by how a want was formed,
+  such as introjection under controlling conditions, are not answered by "every preference is socially
+  formed". The record's own extrapolation, filed Proposed under the rule for a narrowing's dropped
+  claims (kind 2).
 ---
 
 # CLAIM-753: Formation alone cannot ground want critique

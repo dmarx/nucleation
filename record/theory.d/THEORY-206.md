@@ -19,15 +19,14 @@ history:
   note: >-
     Narrowed and promoted from Proposed to Active at the owner's direction,
     carrying out the promotion audit's decision
-    (record/promotion-audit/decisions/THEORY-206.yaml, batch 006, ADR-047).
-    The title's "to approximate" bundled two theorems. The Taylor-matching
-    bound for bias-free networks is proved in LIT-890 (Theorem 4.2) and
-    checked in NOTE-693, and its lower bound was re-derived for the review,
-    as written in the note below. The uniform-approximation lower bound
-    rests on a step that fails, and the biased case is untreated. The
-    promote_when asked for those two, and it moves unchanged to
-    QUESTION-139. The title now says "match its Taylor polynomial at
-    the origin", keeping the uniform upper bounds.
+    (record/promotion-audit/decisions/THEORY-206.yaml, batch 006). The title's
+    "to approximate" bundled two theorems. The Taylor-matching bound for
+    bias-free networks is proved in LIT-890 (Theorem 4.2) and checked in
+    NOTE-693, and its lower bound was re-derived for the review, as written in
+    the note below. The uniform-approximation lower bound rests on a step that
+    fails, and the biased case is untreated. The promote_when asked for those
+    two, and it moves unchanged to QUESTION-139. The title now says "match its
+    Taylor polynomial at the origin", keeping the uniform upper bounds.
 - version: 3
   date: '2026-11-11'
   note: >-

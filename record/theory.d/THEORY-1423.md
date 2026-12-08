@@ -16,24 +16,23 @@ history:
 - version: 2
   date: '2026-11-06'
   note: >-
-    Narrowed and promoted at the twenty-fifth status review (ADR-057,
-    ADR-065), at the status review's ruling (the owner delegated these
-    rulings). Old title: "Berry, Lee-Trimble and Santangelo show that near
-    the flat state a non-intersecting rigid origami vertex with positive
-    Gaussian curvature has a configuration space split into two components
-    (popped up and popped down) that no rigid, non-tearing motion joins,
-    while a negative-curvature vertex's components stay joined by a neck".
-    'Show' becomes 'find', and the curvature is small, as the paper's
-    expansion requires. The negative clause is corrected for degree four,
-    which §II finds split for both signs (ADR-047 kind 3, a mis-statement:
-    noted here only). The old condition, "An independent derivation or
-    simulation confirming that, for small positive vertex curvature and
-    fold angles held in (−π, π), the popped-up and popped-down nappes of a
-    single rigid origami vertex near the flat state are disconnected, and
-    that for small negative curvature they are connected.", asks for an
-    independent test of a result the source asserts. It moves word for
-    word to THEORY-1526, which extends this entry (ADR-047 kind 1).
-    Read in full in NOTE-1605 (arXiv v1).
+    Narrowed and promoted at the twenty-fifth status review (ADR-057, ADR-065),
+    at the status review's ruling (the owner delegated these rulings). Old
+    title: "Berry, Lee-Trimble and Santangelo show that near the flat state a
+    non-intersecting rigid origami vertex with positive Gaussian curvature has a
+    configuration space split into two components (popped up and popped down)
+    that no rigid, non-tearing motion joins, while a negative-curvature vertex's
+    components stay joined by a neck". 'Show' becomes 'find', and the curvature
+    is small, as the paper's expansion requires. The negative clause is
+    corrected for degree four, which §II finds split for both signs (a
+    mis-statement: noted here only). The old condition, "An independent
+    derivation or simulation confirming that, for small positive vertex
+    curvature and fold angles held in (−π, π), the popped-up and popped-down
+    nappes of a single rigid origami vertex near the flat state are
+    disconnected, and that for small negative curvature they are connected.",
+    asks for an independent test of a result the source asserts. It moves word
+    for word to THEORY-1526, which extends this entry. Read in full in NOTE-1605
+    (arXiv v1).
 tags:
 - mathematics
 - natural-sciences

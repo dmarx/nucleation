@@ -33,13 +33,6 @@ history:
     others", and it "denies that slowness alone settles which level
     governs". It gains will-organization, the question's first line,
     after its own (ADR-085). No other change.
-- version: 6
-  date: '2026-11-23'
-  note: >-
-    Joins the work governance-of-possibility (ADR-144) at its
-    membership pass of 2026-11-23, under ADR-104's rule: the revised
-    manuscript in scratch/manuscripts/governance-of-possibility/ states
-    its proposition or uses it as a step, in §7.0, §10.3. No other change.
 - version: 7
   date: '2026-12-07'
   note: status

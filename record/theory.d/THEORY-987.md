@@ -16,12 +16,11 @@ history:
 - version: 1
   date: '2026-10-26'
   note: >-
-    Filed Active from NOTE-1178, the reading of Templeton et al. (2024)
-    in full. One study; the title claims no more than its two-prompt
-    comparison measured, with every active feature ablated, and nothing in
-    the record contradicts it (ADR-047 v3). That activation is a poor guide
-    to role in general is not claimed; the authors call the example
-    "somewhat cherry-picked".
+    Filed Active from NOTE-1178, the reading of Templeton et al. (2024) in full.
+    One study; the title claims no more than its two-prompt comparison measured,
+    with every active feature ablated, and nothing in the record contradicts it.
+    That activation is a poor guide to role in general is not claimed; the
+    authors call the example "somewhat cherry-picked".
 - version: 2
   date: '2026-11-11'
   note: >-

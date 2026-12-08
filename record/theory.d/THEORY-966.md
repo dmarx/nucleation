@@ -16,10 +16,10 @@ history:
 - version: 1
   date: '2026-10-26'
   note: >-
-    Filed Active from NOTE-1170. Conmy et al. show the one-input
-    outcome in a toy (Appendix M); the record re-derived it, including the
-    dependence on visiting order, which the paper does not state for the
-    toy, and checked both orders numerically (ADR-047 v2).
+    Filed Active from NOTE-1170. Conmy et al. show the one-input outcome in a
+    toy (Appendix M); the record re-derived it, including the dependence on
+    visiting order, which the paper does not state for the toy, and checked both
+    orders numerically.
 - version: 2
   date: '2026-11-11'
   note: >-

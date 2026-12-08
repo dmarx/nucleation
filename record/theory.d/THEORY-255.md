@@ -20,24 +20,23 @@ history:
     Narrowed and promoted from Proposed to Active at the owner's direction,
     carrying out the promotion audit's decision
     (record/promotion-audit/decisions/THEORY-255.yaml, batch 018). The
-    promote_when asked for a written check of the generalisation from
-    Theorem 9 to any lattice with an order-preserving weight. It is met by
-    the derivation in the note of 2026-10-19 below and in the decision
-    file. The owner's rule of 2026-10-19 (ADR-047): a checked step-by-step
-    re-derivation recorded in the decision file meets a promote_when that
-    asks for a proof the record does not hold. Its second clause asked for
-    a second quantum model confirming that the guppy-type deviations sit
-    outside the meet. That follows from the derivation, so what remains is
-    which published models drop which assumption. That moves to
-    QUESTION-156. The title's "need an emergent concept" overstated
-    the theorem, which forces only that the meet or monotonicity be
+    promote_when asked for a written check of the generalisation from Theorem 9
+    to any lattice with an order-preserving weight. It is met by the derivation
+    in the note of 2026-10-19 below and in the decision file. The owner's rule
+    of 2026-10-19: a checked step-by-step re-derivation recorded in the decision
+    file meets a promote_when that asks for a proof the record does not hold.
+    Its second clause asked for a second quantum model confirming that the
+    guppy-type deviations sit outside the meet. That follows from the
+    derivation, so what remains is which published models drop which assumption.
+    That moves to QUESTION-156. The title's "need an emergent concept"
+    overstated the theorem, which forces only that the meet or monotonicity be
     dropped, and is narrowed. The promote_when is removed.
 - version: 3
   date: '2026-10-20'
   note: >-
-    The narrowing-loss sweep (batch 070, ADR-047 v4) filed THEORY-807,
-    Proposed, to carry what the narrowing dropped. This entry's status,
-    title and claims are unchanged; a dated note says what moved.
+    The narrowing-loss sweep (batch 070) filed THEORY-807, Proposed, to carry
+    what the narrowing dropped. This entry's status, title and claims are
+    unchanged; a dated note says what moved.
 - version: 4
   date: '2026-11-11'
   note: >-
@@ -191,7 +190,7 @@ Written for the promotion audit's batch 018
 
 ## Note of 2026-10-20: the wider claim, filed Proposed
 
-Under [ADR-047](../decisions.d/ADR-047.md) v4 the narrowing-loss sweep (batch 070) filed [THEORY-807](THEORY-807.md)
+The narrowing-loss sweep (batch 070) filed [THEORY-807](THEORY-807.md)
 as Proposed, extending this entry. It carries Aerts's emergence reading,
 which this entry's title carried before batch 018 narrowed it to what
 Theorem 9 forces: that the guppy-type deviations arise because a combined

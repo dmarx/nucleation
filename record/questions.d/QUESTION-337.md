@@ -13,10 +13,9 @@ date: '2026-10-29'
 line: distributed-agency
 summary: >-
   The promotion condition formerly on [THEORY-265](../theory.d/THEORY-265.md), moved here when the
-  sixteenth status review promoted it on [ADR-047](../decisions.d/ADR-047.md)'s ruling on one study.
-  The model was run on one clean game; whether the mechanism survives
-  overlap, frustration or output coupling is open scope nobody asserts,
-  and it is this question.
+  sixteenth status review promoted it on the ruling on one study. The model was run on one clean
+  game; whether the mechanism survives overlap, frustration or output coupling is open scope nobody
+  asserts, and it is this question.
 ---
 
 # QUESTION-337: Does payoff-driven phase synchronisation still form along the strong couplings, and still turn those groups into units that switch as one, when modules overlap or constraints are frustrated, or when entrainment runs through the units' outputs rather than a payoff gradient on phase?

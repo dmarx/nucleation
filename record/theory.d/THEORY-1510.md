@@ -17,24 +17,22 @@ history:
 - version: 2
   date: '2026-11-06'
   note: >-
-    Promoted at the status review's ruling (the owner delegated these
-    rulings), under ADR-065: the title reports what the source holds,
-    read in full in NOTE-1700, and nothing in the record contradicts the
-    report. The demand for a second reader of pp. 47–50 asks for a check
-    of the reading, not for anything the title asserts, and is dropped;
-    NOTE-1700 quotes the Hudson Bay case it names (p. 50). The authors'
-    thesis, stated generally, is filed beside it as THEORY-1544,
-    Proposed, which extends this entry (ADR-047 kind 1), under a
-    condition of its own. The old condition: A second reader of pp.
-    47–50 of the paper confirms that it presents at least one case in
-    which restoring the historical conditions or reducing the pressure
-    failed to return the community, and an intervention aimed at a named
-    feedback or state variable (such as transplanting plugs of a former
-    dominant, digging micro-catchments, or removing a species with
-    strong biogeochemical effects) then succeeded, attributed by the
-    authors to that feedback. It does not need a test of alternative
-    stable states, which the title does not assert, nor evidence on what
-    happens after the intervention stops.
+    Promoted at the status review's ruling (the owner delegated these rulings),
+    under ADR-065: the title reports what the source holds, read in full in
+    NOTE-1700, and nothing in the record contradicts the report. The demand for
+    a second reader of pp. 47–50 asks for a check of the reading, not for
+    anything the title asserts, and is dropped; NOTE-1700 quotes the Hudson Bay
+    case it names (p. 50). The authors' thesis, stated generally, is filed
+    beside it as THEORY-1544, Proposed, which extends this entry, under a
+    condition of its own. The old condition: A second reader of pp. 47–50 of the
+    paper confirms that it presents at least one case in which restoring the
+    historical conditions or reducing the pressure failed to return the
+    community, and an intervention aimed at a named feedback or state variable
+    (such as transplanting plugs of a former dominant, digging micro-catchments,
+    or removing a species with strong biogeochemical effects) then succeeded,
+    attributed by the authors to that feedback. It does not need a test of
+    alternative stable states, which the title does not assert, nor evidence on
+    what happens after the intervention stops.
 - version: 3
   date: '2026-11-11'
   note: >-

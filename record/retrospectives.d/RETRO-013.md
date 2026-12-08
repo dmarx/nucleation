@@ -53,7 +53,6 @@ summary: >-
   reading docs/record.md before a relation not used before, and a reading
   batch chosen by the owner from the eight open leads.
 ---
-<!-- inactive-ok-file: ADR-153 — Proposed or new; the decisions this retrospective reviews -->
 
 # RETRO-013: The dialectic session of 2026-11-26 and 27
 

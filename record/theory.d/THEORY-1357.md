@@ -22,29 +22,28 @@ history:
 - version: 2
   date: '2026-11-06'
   note: >-
-    Narrowed and promoted by the thirtieth status review, at the status
-    review's ruling (the owner delegated these rulings; ADR-065; ADR-047's
-    evidence ruling): one study's measurements, read in full in the main text
-    and in the Supplementary Materials' lesions, methods and results
-    (NOTE-1542, now Read). The lesion clause was mis-stated (ADR-047, kind 3):
-    the learning-to-learn lesion that raised classification error is
-    token-level, and removing the learned type-level priors left
-    classification unchanged (3.5%, SM §6.1) and exemplar generation not
-    reliably worse, degrading only the generation of new characters. The
-    independent replication the promote_when asked for moves to
-    QUESTION-446. The old title: Lake, Salakhutdinov and Tenenbaum show
-    that a model representing handwritten characters as probabilistic
-    programs, composing strokes from primitives learned on other alphabets
-    into types whose executions produce tokens, classifies new characters from
-    one example as accurately as people and generates exemplars and new
-    characters that judges mostly cannot tell from people's, and that removing
-    either compositionality or the learned priors degrades both. The
-    promote_when deleted here read: An independent replication on the Omniglot
-    one-shot task, or a comparable held-out set of characters, confirms that
-    the program-induction model reaches human one-shot classification
-    accuracy, that its generated exemplars and characters are near chance in
-    human-against-machine identification, and that the lesions without
-    compositionality or without learned priors do worse on both.
+    Narrowed and promoted by the thirtieth status review, at the status review's
+    ruling (the owner delegated these rulings; ADR-065; the evidence ruling):
+    one study's measurements, read in full in the main text and in the
+    Supplementary Materials' lesions, methods and results (NOTE-1542, now Read).
+    The lesion clause was mis-stated: the learning-to-learn lesion that raised
+    classification error is token-level, and removing the learned type-level
+    priors left classification unchanged (3.5%, SM §6.1) and exemplar generation
+    not reliably worse, degrading only the generation of new characters. The
+    independent replication the promote_when asked for moves to QUESTION-446.
+    The old title: Lake, Salakhutdinov and Tenenbaum show that a model
+    representing handwritten characters as probabilistic programs, composing
+    strokes from primitives learned on other alphabets into types whose
+    executions produce tokens, classifies new characters from one example as
+    accurately as people and generates exemplars and new characters that judges
+    mostly cannot tell from people's, and that removing either compositionality
+    or the learned priors degrades both. The promote_when deleted here read: An
+    independent replication on the Omniglot one-shot task, or a comparable
+    held-out set of characters, confirms that the program-induction model
+    reaches human one-shot classification accuracy, that its generated exemplars
+    and characters are near chance in human-against-machine identification, and
+    that the lesions without compositionality or without learned priors do worse
+    on both.
 - version: 3
   date: '2026-11-11'
   note: >-

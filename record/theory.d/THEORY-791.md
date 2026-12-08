@@ -46,7 +46,7 @@ summary: >-
 ## Source
 
 [LIT-810](../literature.d/LIT-810.md), [LIT-338](../literature.d/LIT-338.md). Filed by the promotion audit's narrowing-loss sweep
-(batch 066, [ADR-047](../decisions.d/ADR-047.md) v4) on 2026-10-20, to carry the wider claim that the
+(batch 066) on 2026-10-20, to carry the wider claim that the
 narrowing of [THEORY-163](THEORY-163.md) dropped. [THEORY-163](THEORY-163.md) is Active and is this
 THEORY's evidence; this one stays Proposed.
 

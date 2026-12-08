@@ -16,28 +16,24 @@ history:
 - version: 2
   date: '2026-11-06'
   note: >-
-    Narrowed and promoted at the status review's ruling (the owner
-    delegated these rulings); ADR-065, ADR-047: the title reports
-    what St John holds, and NOTE-1662 reads the essay in full. The
-    title read 'St John holds that Burning Man's gifting carries no
-    obligation on the recipient to reciprocate, yet sustains
-    circulation through gratitude that recipients return to the
-    community in later labour, a generalized rather than bilateral
-    reciprocity, and that the most pressing threat to it is
-    non-participation, which the organization answered in part by
-    reforming how theme camps are registered and placed', which
-    dropped his 'perhaps' (kind 3, note only). Whether he is right
-    moves to THEORY-1546, which extends this entry and keeps the
-    old condition word for word: 'An ethnographic, survey or
-    archival study of Burning Man, or of a comparable gift-based
-    event, showing both that participants who return a gift mostly
-    return it to the event or to third parties, in later giving or
-    labour, rather than to the original giver, with no return
-    enforced on the recipient; and that the organization answered
-    non-participating camps by changing how theme camps are
-    registered and placed. Not satisfied by the organization's own
-    statements of what gifting should be, nor by evidence that the
-    placement reform worked, which the account does not assert.'
+    Narrowed and promoted at the status review's ruling (the owner delegated
+    these rulings); ADR-065: the title reports what St John holds, and NOTE-1662
+    reads the essay in full. The title read 'St John holds that Burning Man's
+    gifting carries no obligation on the recipient to reciprocate, yet sustains
+    circulation through gratitude that recipients return to the community in
+    later labour, a generalized rather than bilateral reciprocity, and that the
+    most pressing threat to it is non-participation, which the organization
+    answered in part by reforming how theme camps are registered and placed',
+    which dropped his 'perhaps' (kind 3, note only). Whether he is right moves
+    to THEORY-1546, which extends this entry and keeps the old condition word
+    for word: 'An ethnographic, survey or archival study of Burning Man, or of a
+    comparable gift-based event, showing both that participants who return a
+    gift mostly return it to the event or to third parties, in later giving or
+    labour, rather than to the original giver, with no return enforced on the
+    recipient; and that the organization answered non-participating camps by
+    changing how theme camps are registered and placed. Not satisfied by the
+    organization's own statements of what gifting should be, nor by evidence
+    that the placement reform worked, which the account does not assert.'
 - version: 3
   date: '2026-11-11'
   note: >-

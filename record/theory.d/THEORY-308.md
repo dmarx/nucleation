@@ -16,11 +16,11 @@ history:
   date: '2026-10-19'
   note: >-
     Narrowed and promoted, carrying out the promotion audit's decision for
-    THEORY-308 (batch 025, ADR-047 v2). The promote_when asked for a proof
-    closing NOTE-828's two gaps. Both close, by a re-derivation written out
-    in the decision file and summarised in the note of 2026-10-19 below.
-    The title now names the assumptions of the sample-complexity clause.
-    promote_when is removed.
+    THEORY-308 (batch 025). The promote_when asked for a proof closing
+    NOTE-828's two gaps. Both close, by a re-derivation written out in the
+    decision file and summarised in the note of 2026-10-19 below. The title now
+    names the assumptions of the sample-complexity clause. promote_when is
+    removed.
 tags:
 - information-theory
 - mathematical-statistics
@@ -104,7 +104,7 @@ in the number of parameters, and only samples enter.
 
 ## Note of 2026-10-19: the two gaps closed
 
-Re-derived for the promotion audit (batch 025, [ADR-047](../decisions.d/ADR-047.md) v2). The full
+Re-derived for the promotion audit (batch 025). The full
 steps are in the audit's decision file for THEORY-308.
 
 - **Lemma 3 with a lower truncation.** Take T_M = max(−M, min(T*, M)).

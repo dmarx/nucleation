@@ -13,11 +13,10 @@ line: 'distributed-agency'
 refines:
 - QUESTION-040
 summary: >-
-  Filed when the promotion audit (batch 044, [ADR-047](../decisions.d/ADR-047.md) v2) narrowed and
-  promoted THEORY-318 to the two results the record has re-derived:
-  max-information bounds the chance of overfitting, and ε-differential
-  privacy bounds max-information. The holdout clause, and the former
-  promote_when's request for the deferred proofs, are held here.
+  Filed when the promotion audit (batch 044) narrowed and promoted [THEORY-318](../theory.d/THEORY-318.md) to the two results
+  the record has re-derived: max-information bounds the chance of overfitting, and ε-differential
+  privacy bounds max-information. The holdout clause, and the former promote_when's request for
+  the deferred proofs, are held here.
 ---
 
 # QUESTION-196: Does Thresholdout keep every one of m adaptively chosen statistical queries within τ of its true mean, with probability 1 − β, on a holdout whose size grows only logarithmically in m, as Dwork and co-authors' Theorem 11 states?

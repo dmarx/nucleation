@@ -23,10 +23,8 @@ line: 'pragmatic-transport'
 
 summary: >-
   The promotion condition formerly on [THEORY-419](../theory.d/THEORY-419.md). [THEORY-419](../theory.d/THEORY-419.md) was narrowed to
-  the do-operator as Pearl defines it in the pages of Causality that [NOTE-696](../notes.d/NOTE-696.md)
-  read, and promoted on 2026-10-20 ([ADR-047](../decisions.d/ADR-047.md) v2). Whether the book defines
-  intervention the same way in the chapters not read is open.
-
+  the do-operator as Pearl defines it in the pages of Causality that [NOTE-696](../notes.d/NOTE-696.md) read, and promoted on
+  2026-10-20. Whether the book defines intervention the same way in the chapters not read is open.
 ---
 
 

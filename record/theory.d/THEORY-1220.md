@@ -28,11 +28,10 @@ source:
 extends:
 - THEORY-1139
 summary: >-
-  The wider thesis of Bodnar et al. (2022), [LIT-1811](../literature.d/LIT-1811.md), kept here when the
-  twenty-second status review promoted [THEORY-1139](THEORY-1139.md), the reading of what
-  was measured ([ADR-065](../decisions.d/ADR-065.md); [ADR-047](../decisions.d/ADR-047.md) kind 1). The learned maps were inspected
-  only in the synthetic bipartite case; whether the maps learned on real
-  graphs have this geometry, and whether accuracy depends on it, is open.
+  The wider thesis of Bodnar et al. (2022), [LIT-1811](../literature.d/LIT-1811.md), kept here when the twenty-second status review
+  promoted [THEORY-1139](THEORY-1139.md), the reading of what was measured ([ADR-065](../decisions.d/ADR-065.md)). The learned maps
+  were inspected only in the synthetic bipartite case; whether the maps learned on real graphs have this geometry, and whether
+  accuracy depends on it, is open.
 ---
 
 # THEORY-1220: Sheaf networks win by class-aligned transports

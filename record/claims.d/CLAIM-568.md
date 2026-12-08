@@ -15,21 +15,19 @@ history:
 - version: 2
   date: '2026-11-06'
   note: >-
-    Promoted at the twenty-sixth status review (ADR-057), at the status
-    review's ruling (the owner delegated these rulings); interpretive, so
-    listed for the owner. THEORY-1423, THEORY-1417, THEORY-1427 and
-    THEORY-1383 move from grounds to corroborated_by (ADR-058): the body
-    cites each as one mechanical case of an obstruction, and the argued
-    core, that more resource meets a finite threshold and none meets an
-    infinite one, is CLAIM-571's, now in rests_on. The defeat condition's
-    first clause, "A failed transition, in a declared model, that falls
-    under none of the four", made the four exhaustive, which the body
-    disclaims; it is removed as a mis-statement (ADR-047 kind 3), and
+    Promoted at the twenty-sixth status review (ADR-057), at the status review's
+    ruling (the owner delegated these rulings); interpretive, so listed for the
+    owner. THEORY-1423, THEORY-1417, THEORY-1427 and THEORY-1383 move from
+    grounds to corroborated_by (ADR-058): the body cites each as one mechanical
+    case of an obstruction, and the argued core, that more resource meets a
+    finite threshold and none meets an infinite one, is CLAIM-571's, now in
+    rests_on. The defeat condition's first clause, "A failed transition, in a
+    declared model, that falls under none of the four", made the four
+    exhaustive, which the body disclaims; it is removed as a mis-statement, and
     whether a failure of information is a fifth obstruction, as CASE-194's
-    observational arm and CLAIM-556 suggest, goes to QUESTION-404
-    (ADR-047 kind 4). The body now says that paths are directed where moves
-    are one-way, so a deadlock (CLAIM-591) is a disconnection. No objection
-    is on file.
+    observational arm and CLAIM-556 suggest, goes to QUESTION-404. The body now
+    says that paths are directed where moves are one-way, so a deadlock
+    (CLAIM-591) is a disconnection. No objection is on file.
 - version: 3
   date: '2026-11-23'
   note: metadata

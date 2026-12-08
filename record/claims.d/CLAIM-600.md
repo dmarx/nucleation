@@ -22,28 +22,27 @@ history:
 - version: 2
   date: '2026-11-06'
   note: >-
-    At the twenty-eighth status review, at the status review's ruling (the
-    owner delegated these rulings). Under ADR-058 the claims and readings
-    the synthesis cites as instances, parallels or one route among several
-    move from rests_on and grounds to corroborated_by: CLAIM-558 and
-    CLAIM-603 (disuse and slack effort, two of three routes; CLAIM-602
-    carries the condition), and THEORY-1488, THEORY-1477, THEORY-1467,
-    THEORY-1482, THEORY-1468, THEORY-1464, THEORY-1495, THEORY-1478,
-    THEORY-1480, THEORY-1471, THEORY-1466, THEORY-1486, THEORY-1493,
-    THEORY-1472, THEORY-1487 and THEORY-1470; THEORY-1509, which already
-    corroborates it, is listed. THEORY-1485 leaves grounds: Schröder,
-    Persson and De Roos are credited for the turnover test, an
-    attribution, and the body keeps the citation. THEORY-1481 and
-    THEORY-1483 are dropped: the body never uses them. The defeated_if's
-    second clause is restated under ADR-047's kind 3 to match the title's
-    caution that slow reversion can mimic persistence, which the revision
-    of 2026-11-05 added to the title and not to the condition; it ended
-    "after whose withdrawal the party nonetheless persisted through a
-    turnover", which the record's own reading of the Tennessee Valley
-    Authority (THEORY-1461) could be read to meet. No status change: the
-    ruling waits on a revision of the title (note of 2026-11-06). The note
-    of 2026-11-06 on what holds it back is replaced: its statement that
-    CLAIM-566 was not held is out of date.
+    At the twenty-eighth status review, at the status review's ruling (the owner
+    delegated these rulings). Under ADR-058 the claims and readings the
+    synthesis cites as instances, parallels or one route among several move from
+    rests_on and grounds to corroborated_by: CLAIM-558 and CLAIM-603 (disuse and
+    slack effort, two of three routes; CLAIM-602 carries the condition), and
+    THEORY-1488, THEORY-1477, THEORY-1467, THEORY-1482, THEORY-1468,
+    THEORY-1464, THEORY-1495, THEORY-1478, THEORY-1480, THEORY-1471,
+    THEORY-1466, THEORY-1486, THEORY-1493, THEORY-1472, THEORY-1487 and
+    THEORY-1470; THEORY-1509, which already corroborates it, is listed.
+    THEORY-1485 leaves grounds: Schröder, Persson and De Roos are credited for
+    the turnover test, an attribution, and the body keeps the citation.
+    THEORY-1481 and THEORY-1483 are dropped: the body never uses them. The
+    defeated_if's second clause is restated under the kind 3 to match the
+    title's caution that slow reversion can mimic persistence, which the
+    revision of 2026-11-05 added to the title and not to the condition; it ended
+    "after whose withdrawal the party nonetheless persisted through a turnover",
+    which the record's own reading of the Tennessee Valley Authority
+    (THEORY-1461) could be read to meet. No status change: the ruling waits on a
+    revision of the title (note of 2026-11-06). The note of 2026-11-06 on what
+    holds it back is replaced: its statement that CLAIM-566 was not held is out
+    of date.
 - version: 3
   date: '2026-11-06'
   note: >-
@@ -81,8 +80,8 @@ history:
   note: >-
     Superseded by SYNTHESIS-010, the same synthesis moved into the SYNTHESIS
     scheme at the synthesis review of 2026-11-07 (ADR-078), keeping its
-    standing (ADR-077). Corrections are marked there; the content here is
-    unchanged, and the claim is kept so that what cites it still resolves.
+    standing. Corrections are marked there; the content here is unchanged, and
+    the claim is kept so that what cites it still resolves.
 - version: 5
   date: '2026-11-08'
   note: >-
@@ -132,23 +131,6 @@ history:
     arrangement, support that fails these leaves dependence or
     decay, and persistence after withdrawal is needed to tell which,
     though slow reversion can mimic it".
-- version: 9
-  date: '2026-11-11'
-  note: >-
-    At the completion of the readiness split (ADR-088,
-    2026-11-11): transient-support is now its first line, in place
-    of realizability; it no longer carries realizability: it bears
-    on QUESTION-398 and QUESTION-399, both now first in
-    transient-support, and on no realizability-first entry
-    (ADR-085). No other change.
-- version: 10
-  date: '2026-11-23'
-  note: >-
-    Joins the work governance-of-possibility (ADR-144) at its
-    membership pass of 2026-11-23, under ADR-104's rule: the revised
-    manuscript in scratch/manuscripts/governance-of-possibility/ states
-    its proposition or uses it as a step, in §12.4, §12.7. No other
-    change.
 - version: 11
   date: '2026-12-02'
   note: metadata
@@ -198,41 +180,32 @@ bears_on:
 - QUESTION-399
 - QUESTION-462
 summary: >-
-  The assistant's, at the owner's request of 2026-11-05 to characterize
-  "what differentiates transient support that induces dependency and is
-  hazardous to remove from transient support that builds new capabilities
-  and is safe to remove", with reintroduction and ecological recovery
-  proposed as cases. It draws together the branch's three domains: DNA
-  origami, aid and development, and ecology. Three conditions are needed for it.
-  First, the support starts a self-sustaining process on an ambient flux
-  instead of doing the upkeep. Planted tree islands, weeded for 2.5 years,
-  kept their advantage to 16–18 years because established trees keep
-  drawing seed dispersers (Holl et al.; Schubert et al.). Supplied repair,
-  by contrast, never becomes optional ([CLAIM-597](CLAIM-597.md)). Second, the threat it
-  stood in for is gone. Conservation-reliant species stay reliant while
-  fire is suppressed or habitat threats persist (Mussmann et al.; Brown et
-  al.). Third, the party did the work throughout. Support that does the
-  work wears capacity down by disuse ([CLAIM-558](CLAIM-558.md)), by slack effort (Ostrom
-  et al.) or by selection for the supported conditions, which costs
-  hatchery steelhead fitness in the wild within one generation (Christie
-  et al.). Captive-bred translocated stock shows negative population
-  growth (Morris et al.). Persistence must be shown after withdrawal:
-  impact at exit and judged success both overstate it. Revised the same
-  day after two counterpoints the owner asked for. Evidence against the
-  lazy-poor stereotype finds no slack effort in poor households: cash
-  transfers barely change work, and one-off graduation packages raise it.
-  So that route is confined to help that is assured and permanent. A
-  household asset threshold (Balboni et al.) adds a condition on size:
-  support too small decays with no dependence at all. Urban development
-  adds three cautions. Some public inputs are a standing part of a
-  coproduced service (Evans; Watson). Forty years of persistence can be
-  slow reversion (Kline and Moretti). And a place can last while the
-  people it served are dispersed (Collins and Shester; LaVoice). The
-  wording is the assistant's (Claude, in this session); adopting it is the
-  owner's call. Moved into the SYNTHESIS scheme on 2026-11-07 ([ADR-077](../decisions.d/ADR-077.md))
-  and returned to CLAIM on 2026-11-08 (ADR-084), keeping the standing
-  the status review of 2026-11-06 gave it under the rulings the owner
-  delegated.
+  The assistant's, at the owner's request of 2026-11-05 to characterize "what differentiates
+  transient support that induces dependency and is hazardous to remove from transient support that
+  builds new capabilities and is safe to remove", with reintroduction and ecological recovery
+  proposed as cases. It draws together the branch's three domains: DNA origami, aid and development,
+  and ecology. Three conditions are needed for it. First, the support starts a self-sustaining
+  process on an ambient flux instead of doing the upkeep. Planted tree islands, weeded for 2.5
+  years, kept their advantage to 16–18 years because established trees keep drawing seed dispersers
+  (Holl et al.; Schubert et al.). Supplied repair, by contrast, never becomes optional
+  ([CLAIM-597](CLAIM-597.md)). Second, the threat it stood in for is gone. Conservation-reliant
+  species stay reliant while fire is suppressed or habitat threats persist (Mussmann et al.; Brown
+  et al.). Third, the party did the work throughout. Support that does the work wears capacity down
+  by disuse ([CLAIM-558](CLAIM-558.md)), by slack effort (Ostrom et al.) or by selection for the
+  supported conditions, which costs hatchery steelhead fitness in the wild within one generation
+  (Christie et al.). Captive-bred translocated stock shows negative population growth (Morris et
+  al.). Persistence must be shown after withdrawal: impact at exit and judged success both overstate
+  it. Revised the same day after two counterpoints the owner asked for. Evidence against the
+  lazy-poor stereotype finds no slack effort in poor households: cash transfers barely change work,
+  and one-off graduation packages raise it. So that route is confined to help that is assured and
+  permanent. A household asset threshold (Balboni et al.) adds a condition on size: support too
+  small decays with no dependence at all. Urban development adds three cautions. Some public inputs
+  are a standing part of a coproduced service (Evans; Watson). Forty years of persistence can be
+  slow reversion (Kline and Moretti). And a place can last while the people it served are dispersed
+  (Collins and Shester; LaVoice). The wording is the assistant's (Claude, in this session); adopting
+  it is the owner's call. Moved into the SYNTHESIS scheme on 2026-11-07 and returned to CLAIM on
+  2026-11-08 (ADR-084), keeping the standing the status review of 2026-11-06 gave it under the
+  rulings the owner delegated.
 works:
 - governance-of-possibility
 - governance-of-becoming

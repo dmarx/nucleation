@@ -11,11 +11,10 @@ tags:
 date: '2026-10-20'
 line: 'formal-apparatus'
 summary: >-
-  Filed when the promotion audit (batch 056, [ADR-047](../decisions.d/ADR-047.md) v2) corrected and
-  promoted [THEORY-714](../theory.d/THEORY-714.md). What I_ccs is and which axioms it keeps is now
-  settled, including that it fails subset equality. Whether it is the
-  right redundancy measure is not: that was the old promote_when, and it
-  moves here.
+  Filed when the promotion audit (batch 056) corrected and promoted
+  [THEORY-714](../theory.d/THEORY-714.md). What I_ccs is and which axioms it keeps is now settled,
+  including that it fails subset equality. Whether it is the right redundancy measure is not: that
+  was the old promote_when, and it moves here.
 ---
 
 # QUESTION-223: Is Ince's common change in surprisal a correct redundancy measure: is it continuous, does it agree with a redundancy fixed by mechanism where rivals with non-negative atoms do not, may unique information depend on the source-source marginal, and can a modified sign rule restore subset equality?

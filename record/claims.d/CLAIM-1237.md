@@ -299,7 +299,7 @@ values (4.000, 3.917, 0.041, 0.0035; the script prints 3.916 and
 o_P is nondecreasing in C. The reader also gave the derivation above.
 That is the second-session check this section asked for before any
 promotion; promotion is the owner's call. A candidate member of
-governance-of-becoming under [ADR-104](../decisions.d/ADR-104.md)'s rule (it is stated in §9.4);
+governance-of-becoming under the rule (it is stated in §9.4);
 adding it is the owner's call.
 
 ## Note of 2026-11-25: rerun, and what holds it back

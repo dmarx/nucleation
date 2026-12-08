@@ -19,34 +19,31 @@ history:
   date: '2026-10-30'
   note: >-
     Narrowed and promoted by the status review of 2026-10-30, at the status
-    review's ruling (the owner delegated these rulings; ADR-065, ADR-057;
-    ADR-047's evidence ruling), the source read in full in NOTE-657.
-    Narrowed: attributed to the paper, the strain named, "about four" and
-    "about seven" stated as the sampled generations, the iron link stated as
-    a reporter correlation plus perturbation, since iron was never measured,
-    and the switch exclusion as the authors' reading of a model fitted to
-    two time points. Dropped: that the state is a transient inherited state
-    that tracks the cell's iron status, which the paper asserts as a
-    heritable iron memory. The old title: In genetically identical E. coli,
-    a cell's swarming potential is a transient inherited state: its
-    descendants share it for about four generations and lose it by about
-    seven, and it tracks the cell's iron status rather than a bistable
-    switch. The old promote_when: A first-hand reading of an experiment, by
-    the same or another laboratory, in which the founding cell's
-    intracellular iron (or a second, chromosomal reporter of Fur activity)
-    is measured directly in single E. coli cells and its lineages are
-    sampled at every generation, showing that descendants share the
-    founder's swarming class for a few generations and then relax to the
-    population distribution, with the relaxation following the iron
-    variable. Refuted if, with iron measured directly, swarming potential is
-    shown to be inherited independently of it, or if sibling homogeneity at
-    four generations does not replicate. What would not settle it: further
-    correlations with the same plasmid reporter; refits of the switching
-    model to the same two time points; and demonstrations of bistable
-    switches, which are a different mechanism. The wide form, which the
-    source asserts, is kept as THEORY-1209, Proposed, which extends
-    this entry and inherits the promote_when word for word (ADR-047, kind
-    1).
+    review's ruling (the owner delegated these rulings; ADR-065, ADR-057; the
+    evidence ruling), the source read in full in NOTE-657. Narrowed: attributed
+    to the paper, the strain named, "about four" and "about seven" stated as the
+    sampled generations, the iron link stated as a reporter correlation plus
+    perturbation, since iron was never measured, and the switch exclusion as the
+    authors' reading of a model fitted to two time points. Dropped: that the
+    state is a transient inherited state that tracks the cell's iron status,
+    which the paper asserts as a heritable iron memory. The old title: In
+    genetically identical E. coli, a cell's swarming potential is a transient
+    inherited state: its descendants share it for about four generations and
+    lose it by about seven, and it tracks the cell's iron status rather than a
+    bistable switch. The old promote_when: A first-hand reading of an
+    experiment, by the same or another laboratory, in which the founding cell's
+    intracellular iron (or a second, chromosomal reporter of Fur activity) is
+    measured directly in single E. coli cells and its lineages are sampled at
+    every generation, showing that descendants share the founder's swarming
+    class for a few generations and then relax to the population distribution,
+    with the relaxation following the iron variable. Refuted if, with iron
+    measured directly, swarming potential is shown to be inherited independently
+    of it, or if sibling homogeneity at four generations does not replicate.
+    What would not settle it: further correlations with the same plasmid
+    reporter; refits of the switching model to the same two time points; and
+    demonstrations of bistable switches, which are a different mechanism. The
+    wide form, which the source asserts, is kept as THEORY-1209, Proposed, which
+    extends this entry and inherits the promote_when word for word.
 tags:
 - natural-sciences
 - complex-systems
@@ -63,7 +60,7 @@ summary: >-
   paper's "memory", "conditioning" and "decision-making" are functional
   labels, not evidence of learning.
 ---
-<!-- inactive-ok-file: THEORY-1209 — Proposed; the wide form kept beside this narrowed reading (ADR-047, kind 1) -->
+<!-- inactive-ok-file: THEORY-1209 — Proposed; the wide form kept beside this narrowed reading -->
 
 # THEORY-179: Iron-linked swarm states switch after a delay
 

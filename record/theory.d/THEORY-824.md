@@ -66,14 +66,11 @@ source:
 # What the index table shows.
 summary: >-
   Garg and Fetzer (2024; arXiv v2 2026), [LIT-079](../literature.d/LIT-079.md), read in full in [NOTE-083](../notes.d/NOTE-083.md),
-  read the rise in their extraction's design-backed share as a change in
-  economics: "economic papers have increasingly incorporated causal
-  inference methods to substantiate their claims over the past three
-  decades". The record holds as shown, in [THEORY-674](THEORY-674.md), only the extraction's
-  series, whose edges were never checked against human labels and whose
-  per-decade slope nearly vanishes with method-mix and graph-volume
-  controls. This is the paper's reading, filed under [ADR-047](../decisions.d/ADR-047.md) v4 when the
-  narrowing dropped it.
+  read the rise in their extraction's design-backed share as a change in economics: "economic papers have increasingly incorporated
+  causal inference methods to substantiate their claims over the past three decades". The record holds as shown, in
+  [THEORY-674](THEORY-674.md), only the extraction's series, whose edges were never checked against human labels and whose
+  per-decade slope nearly vanishes with method-mix and graph-volume controls. This is the paper's reading, filed when the narrowing
+  dropped it.
 extends:
 - THEORY-674
 ---

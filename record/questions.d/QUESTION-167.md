@@ -11,13 +11,12 @@ tags:
 date: '2026-10-19'
 line: pragmatic-transport
 summary: >-
-  Filed when the promotion audit (batch 025, [ADR-047](../decisions.d/ADR-047.md) v3) narrowed and
-  promoted [THEORY-472](../theory.d/THEORY-472.md) to its derivation and to what Frank, Goodman, Lai
-  and Tenenbaum measured. In their displays the informative-speaker
-  learner and a plain size-principle learner coincide by construction, so
-  the bets (r = .93) fit both. [THEORY-472](../theory.d/THEORY-472.md)'s former promote_when, which asks
-  for a discriminating experiment, moves here unchanged. It bears on
-  [THEORY-172](../theory.d/THEORY-172.md), the listener-side account that extends [THEORY-472](../theory.d/THEORY-472.md).
+  Filed when the promotion audit (batch 025) narrowed and promoted [THEORY-472](../theory.d/THEORY-472.md) to its
+  derivation and to what Frank, Goodman, Lai and Tenenbaum measured. In their displays the informative-speaker learner and
+  a plain size-principle learner coincide by construction, so the bets (r = .93) fit both.
+  [THEORY-472](../theory.d/THEORY-472.md)'s former promote_when, which asks for a discriminating experiment, moves here
+  unchanged. It bears on [THEORY-172](../theory.d/THEORY-172.md), the listener-side account that extends
+  [THEORY-472](../theory.d/THEORY-472.md).
 ---
 
 # QUESTION-167: Do word learners reason about an informative speaker, or only apply the size principle, when displays are built so that the two predict different bets?

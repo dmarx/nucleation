@@ -14,13 +14,12 @@ history:
 - version: 2
   date: '2026-10-20'
   note: >-
-    Promoted, carrying out the promotion audit's decision for
-    THEORY-282 (batch 051, ADR-047 v2). The title states a
-    possibility, and the dated note below re-derives the construction
-    that proves it (Eq. 3 and Lemma A.1). The promote_when asked for
-    more than the title claims, a replication and a test of the
-    measured cases against the cancelling-subspaces reading, so it
-    moves to a new QUESTION. The title is unchanged.
+    Promoted, carrying out the promotion audit's decision for THEORY-282 (batch
+    051). The title states a possibility, and the dated note below re-derives
+    the construction that proves it (Eq. 3 and Lemma A.1). The promote_when
+    asked for more than the title claims, a replication and a test of the
+    measured cases against the cancelling-subspaces reading, so it moves to a
+    new QUESTION. The title is unchanged.
 - version: 3
   date: '2026-11-11'
   note: >-
@@ -146,7 +145,7 @@ removal of the null-space component, as the residual-stream effect did.
 
 ## Note of 2026-10-20: the construction, re-derived
 
-Re-derived for the promotion audit (batch 051, [ADR-047](../decisions.d/ADR-047.md) v2).
+Re-derived for the promotion audit (batch 051).
 
 1. **The patch.** Patching run B from run A along a unit vector v sets
    act_B′ = act_B + (vᵀact_A − vᵀact_B)v. Take v = cos θ·v_d + sin θ·v_o,

@@ -30,14 +30,11 @@ source:
 extends:
 - THEORY-1510
 summary: >-
-  The thesis Suding, Gross and Houseman (2004), [LIT-2169](../literature.d/LIT-2169.md), assert, split
-  from [THEORY-1510](THEORY-1510.md) when the twenty-eighth status review promoted the
-  report of it ([ADR-065](../decisions.d/ADR-065.md); [ADR-047](../decisions.d/ADR-047.md) kind 1). [THEORY-1510](THEORY-1510.md) holds that they
-  assert it; whether it is true is this entry's question. [THEORY-1510](THEORY-1510.md)'s
-  old condition asked only for a second reader of the paper, so this
-  entry's condition is new, drafted at that review: the authors concede
-  that rigorous tests of alternative stable states are beyond most
-  restoration efforts, and [THEORY-136](THEORY-136.md)'s bar applies.
+  The thesis Suding, Gross and Houseman (2004), [LIT-2169](../literature.d/LIT-2169.md), assert, split from [THEORY-1510](THEORY-1510.md) when
+  the twenty-eighth status review promoted the report of it ([ADR-065](../decisions.d/ADR-065.md)). [THEORY-1510](THEORY-1510.md) holds that they
+  assert it; whether it is true is this entry's question. [THEORY-1510](THEORY-1510.md)'s old condition asked only for a second reader of the
+  paper, so this entry's condition is new, drafted at that review: the authors concede that rigorous tests of alternative stable states are
+  beyond most restoration efforts, and [THEORY-136](THEORY-136.md)'s bar applies.
 ---
 
 # THEORY-1544: Degraded feedbacks block restoration

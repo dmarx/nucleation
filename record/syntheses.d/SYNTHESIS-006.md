@@ -22,13 +22,12 @@ history:
 - version: 1
   date: '2026-11-07'
   note: >-
-    Moved from CLAIM-474 (version 4) at the decision that a migration keeps
-    the claim's standing and relations (ADR-077), as its
-    demonstration. Admitted by hypothesis at the synthesis review of
-    2026-11-07; Active as a claim since the status review of 2026-11-06, so
-    Current here. Title, body, grounds, terms and corroboration carried
-    over; the defeater's exemption for special classes is bounded and
-    marked; the claim's own history stays on CLAIM-474.
+    Moved from CLAIM-474 (version 4) at the decision that a migration keeps the
+    claim's standing and relations, as its demonstration. Admitted by hypothesis
+    at the synthesis review of 2026-11-07; Active as a claim since the status
+    review of 2026-11-06, so Current here. Title, body, grounds, terms and
+    corroboration carried over; the defeater's exemption for special classes is
+    bounded and marked; the claim's own history stays on CLAIM-474.
 - version: 2
   date: '2026-11-08'
   note: >-
@@ -81,21 +80,14 @@ bears_on:
 - QUESTION-281
 - QUESTION-115
 summary: >-
-  Filed as [CLAIM-474](../claims.d/CLAIM-474.md) at the owner's review of 2026-10-27, which asked for
-  a synthesis "From Interconnection to Individuation: A Relational
-  Constraint Research Program" that would make the theory "legible as a
-  research program with distinct testable transitions, rather than a
-  cluster of philosophically suggestive analogies". It references the
-  record's claims rather than restating them: the places where one
-  achievement does not yield the next, each with a source the record has
-  read. Its premises, [CLAIM-471](../claims.d/CLAIM-471.md), [CLAIM-480](../claims.d/CLAIM-480.md), [CLAIM-481](../claims.d/CLAIM-481.md), [CLAIM-470](../claims.d/CLAIM-470.md) and
-  [CLAIM-475](../claims.d/CLAIM-475.md), are Active. The central experiment is [CASE-179](../cases.d/CASE-179.md). Moved into
-  the SYNTHESIS scheme on 2026-11-07 ([ADR-077](../decisions.d/ADR-077.md)), keeping the standing
-  the status review of 2026-11-06 gave it under the rulings the owner
-  delegated.
+  Filed as [CLAIM-474](../claims.d/CLAIM-474.md) at the owner's review of 2026-10-27, which asked for a synthesis "From Interconnection to Individuation: A Relational Constraint
+  Research Program" that would make the theory "legible as a research program with distinct testable transitions, rather than a cluster of philosophically suggestive analogies". It
+  references the record's claims rather than restating them: the places where one achievement does not yield the next, each with a source the record has read. Its premises,
+  [CLAIM-471](../claims.d/CLAIM-471.md), [CLAIM-480](../claims.d/CLAIM-480.md), [CLAIM-481](../claims.d/CLAIM-481.md), [CLAIM-470](../claims.d/CLAIM-470.md) and
+  [CLAIM-475](../claims.d/CLAIM-475.md), are Active. The central experiment is [CASE-179](../cases.d/CASE-179.md). Moved into the SYNTHESIS scheme on 2026-11-07, keeping the
+  standing the status review of 2026-11-06 gave it under the rulings the owner delegated.
 ---
 <!-- inactive-ok-file: CLAIM-157 — Proposed; components and a corroborating reading, cited with their standing -->
-<!-- inactive-ok-file: ADR-077 — Proposed; the audit, the review and the decision that moved this entry -->
 
 # SYNTHESIS-006: Achievements form a partial order, not a nesting
 

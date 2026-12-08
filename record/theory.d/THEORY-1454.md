@@ -19,33 +19,30 @@ history:
 - version: 2
   date: '2026-11-06'
   note: >-
-    Narrowed and promoted at the status review's ruling (the owner
-    delegated these rulings), under ADR-065: the title reports what
-    Majikes and colleagues find for one fold and what they infer without
-    testing, and NOTE-1632 reads the main text, captions and tables in
-    full. The fold-distance figure is narrowed to the authors' 'can be >
-    10°C' (ADR-047 kind 3). The supplement demand asks for more than the
-    title asserts and names no internal-validity dispute. The old title
-    was 'Majikes and colleagues find, in a single-fold DNA origami model
-    measured by FRET melting with affine baseline correction, that
-    closing a fold with an already anchored staple is unimolecular and
-    more stable than bimolecular binding of the same domain, and that
-    the fold's melting temperature falls as fold distance grows, by more
-    than 10 °C from short to long, through a configurational-entropy
-    cost; from this they infer, without testing it, that origami folds
-    by nucleation and growth, a staple's longest domain binding first
-    and short, entropically cheap folds then making neighbouring folds
-    cheaper'. The condition asked for the unread supplement and an
-    independent measurement, and it moves unchanged to
-    QUESTION-410, which lists it under this entry's code; this
-    entry bears_on it: 'A reading of the paper's supplement confirms the
-    affine correction and the fits as described, and an independent
-    measurement of a single staple fold on a DNA origami scaffold, by
-    another group or another readout (calorimetry on the full scaffold,
-    or fluorescence followed on the anneal as well as the melt),
-    reproduces both that the anchored fold melts higher than bimolecular
-    binding of the same domain and that its melting temperature falls
-    with fold distance, by several degrees from short to long folds.'
+    Narrowed and promoted at the status review's ruling (the owner delegated
+    these rulings), under ADR-065: the title reports what Majikes and colleagues
+    find for one fold and what they infer without testing, and NOTE-1632 reads
+    the main text, captions and tables in full. The fold-distance figure is
+    narrowed to the authors' 'can be > 10°C'. The supplement demand asks for
+    more than the title asserts and names no internal-validity dispute. The old
+    title was 'Majikes and colleagues find, in a single-fold DNA origami model
+    measured by FRET melting with affine baseline correction, that closing a
+    fold with an already anchored staple is unimolecular and more stable than
+    bimolecular binding of the same domain, and that the fold's melting
+    temperature falls as fold distance grows, by more than 10 °C from short to
+    long, through a configurational-entropy cost; from this they infer, without
+    testing it, that origami folds by nucleation and growth, a staple's longest
+    domain binding first and short, entropically cheap folds then making
+    neighbouring folds cheaper'. The condition asked for the unread supplement
+    and an independent measurement, and it moves unchanged to QUESTION-410,
+    which lists it under this entry's code; this entry bears_on it: 'A reading
+    of the paper's supplement confirms the affine correction and the fits as
+    described, and an independent measurement of a single staple fold on a DNA
+    origami scaffold, by another group or another readout (calorimetry on the
+    full scaffold, or fluorescence followed on the anneal as well as the melt),
+    reproduces both that the anchored fold melts higher than bimolecular binding
+    of the same domain and that its melting temperature falls with fold
+    distance, by several degrees from short to long folds.'
 tags:
 - natural-sciences
 - thermodynamics

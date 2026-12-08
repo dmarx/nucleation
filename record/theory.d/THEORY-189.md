@@ -16,12 +16,11 @@ history:
 - version: 2
   date: '2026-10-19'
   note: >-
-    Promoted, carrying out the promotion audit's decision for THEORY-189
-    (batch 043, ADR-047 v2). The source asserts the transitivity of the
-    closed-form family (its Theorem 4) without proof; the proof, for every
-    dimension, is in the dated note below, and meets the promote_when. The
-    bound on K is corrected to ε/(1 − ε²), as the source's Eq. 25 reads.
-    Title unchanged.
+    Promoted, carrying out the promotion audit's decision for THEORY-189 (batch
+    043). The source asserts the transitivity of the closed-form family (its
+    Theorem 4) without proof; the proof, for every dimension, is in the dated
+    note below, and meets the promote_when. The bound on K is corrected to ε/(1
+    − ε²), as the source's Eq. 25 reads. Title unchanged.
 tags:
 - mathematics
 - representation-learning
@@ -130,7 +129,7 @@ a half-space. They do not.
 
 ## Note of 2026-10-19: Theorem 4 proved, in every dimension
 
-The promotion audit (batch 043, [ADR-047](../decisions.d/ADR-047.md) v2) proved the source's Theorem 4: the
+The promotion audit (batch 043) proved the source's Theorem 4: the
 family sin ψ(x) = K(1 − ‖x‖²)/‖x‖ on Dⁿ \ B(O, ε), with
 K ≤ ε/(1 − ε²), is transitive in every dimension n ≥ 2. The source
 asserts this and gives no proof.

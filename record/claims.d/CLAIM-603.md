@@ -29,32 +29,6 @@ statement: >-
   framed as reciprocity
 version: 9
 history:
-- version: 2
-  date: '2026-11-07'
-  note: >-
-    CLAIM-600 moved into the SYNTHESIS scheme as SYNTHESIS-010 (ADR-077),
-    so `corroborates` names the synthesis. No other change.
-- version: 3
-  date: '2026-11-08'
-  note: >-
-    The syntheses this pointed at returned to CLAIM at the decision that
-    a SYNTHESIS is an account (ADR-084), so `corroborates` names
-    CLAIM-600 for SYNTHESIS-010. No other change.
-- version: 6
-  date: '2026-11-11'
-  note: >-
-    At the completion of the readiness split (ADR-088,
-    2026-11-11): transient-support is now its first line, in place
-    of realizability; it no longer carries realizability, which no
-    relation to a realizability-first entry supplies (ADR-085). No
-    other change.
-- version: 7
-  date: '2026-11-23'
-  note: >-
-    Joins the work governance-of-possibility (ADR-144) at its
-    membership pass of 2026-11-23, under ADR-104's rule: the revised
-    manuscript in scratch/manuscripts/governance-of-possibility/ states
-    its proposition or uses it as a step, in §12.4. No other change.
 - version: 9
   date: '2026-11-26'
   note: >-

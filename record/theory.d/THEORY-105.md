@@ -17,15 +17,14 @@ history:
 - version: 2
   date: '2026-10-20'
   note: >-
-    Narrowed and promoted from Proposed to Active, carrying out the
-    promotion audit's decision for THEORY-105 (batch 075, ADR-047 v3
-    and v4): one study read in full in NOTE-515. The title now keeps
-    only the results with numbers in the text, for the one model and
-    task type measured, with loss as a linear probe's. The edge
-    clause, which rests on extrapolation curves read only from
-    captions, and the reading of averaging as moving inward leave the
-    title and are filed, with the promote_when unchanged, as the new
-    Proposed THEORY-828, which extends this one.
+    Narrowed and promoted from Proposed to Active, carrying out the promotion
+    audit's decision for THEORY-105 (batch 075): one study read in full in
+    NOTE-515. The title now keeps only the results with numbers in the text, for
+    the one model and task type measured, with loss as a linear probe's. The
+    edge clause, which rests on extrapolation curves read only from captions,
+    and the reading of averaging as moving inward leave the title and are filed,
+    with the promote_when unchanged, as the new Proposed THEORY-828, which
+    extends this one.
 tags:
 - loss-landscapes
 - anthology-candidate
@@ -36,18 +35,14 @@ extends:
 - THEORY-115
 summary: >-
   Gueta et al. (2023), [LIT-658](../literature.d/LIT-658.md): RoBERTa-base models fine-tuned on the
-  same dataset, the same task family, or any of 12 GLUE and SuperGLUE
-  datasets cluster in weight space. Sampled points in the convex hull of
-  each group beat the group's own members in 88% to 96.7% of comparisons.
-  Extrapolating past the members raises the loss quickly, so the members
-  sit near the region's edge and averaging moves inward. The paper calls
-  the region convex, but shows only that the hull lies inside it, by a
-  probe-based loss. Its reading of model soups and SWA as picking points
-  inside the region is argued in its §8, not tested. Moving from the
-  centroid towards the origin stays low-loss far past the members, which
-  the authors cannot explain.
-  Promoted 2026-10-20 on the probe-loss comparisons measured (ADR-047
-  v3); the geometric thesis is THEORY-828.
+  same dataset, the same task family, or any of 12 GLUE and SuperGLUE datasets cluster in weight
+  space. Sampled points in the convex hull of each group beat the group's own members in 88% to
+  96.7% of comparisons. Extrapolating past the members raises the loss quickly, so the members sit
+  near the region's edge and averaging moves inward. The paper calls the region convex, but shows
+  only that the hull lies inside it, by a probe-based loss. Its reading of model soups and SWA as
+  picking points inside the region is argued in its §8, not tested. Moving from the centroid
+  towards the origin stays low-loss far past the members, which the authors cannot explain.
+  Promoted 2026-10-20 on the probe-loss comparisons measured; the geometric thesis is THEORY-828.
 bears_on:
 - QUESTION-069
 ---
@@ -150,14 +145,13 @@ better on 9 of 12 datasets, equal on 2 and worse on 1 (§7, Table 2).
 
 ## Narrowed and promoted (2026-10-20)
 
-The promotion audit (batch 075) narrowed this entry and promoted it under
-[ADR-047](../decisions.d/ADR-047.md) v3: one study read in full, [NOTE-515](../notes.d/NOTE-515.md), with the title keeping only
+The promotion audit (batch 075) narrowed this entry and promoted it: one study read in full, [NOTE-515](../notes.d/NOTE-515.md), with the title keeping only
 results stated with numbers in the text. The extrapolation behind "near the
 edge" was read only from figure captions and the text's "a relatively flat
 base and steep cliffs", so it left the title, and Appendix F's origin
 direction is already an exception to it.
 
-What the narrowing dropped went to [THEORY-828](THEORY-828.md) under [ADR-047](../decisions.d/ADR-047.md) v4: that
+What the narrowing dropped went to [THEORY-828](THEORY-828.md): that
 fine-tuning typically lands near the edge of a task-specific low-loss
 region containing the hull, and that averaging works by moving inward. It
 carries this entry's former promote_when.

@@ -44,14 +44,13 @@ history:
 - version: 3
   date: '2026-10-20'
   note: >-
-    Promoted Active at the owner's direction, carrying out the promotion
-    audit's decision (record/promotion-audit/decisions/THEORY-771.yaml).
-    The promote_when asked for step-by-step re-derivations of Lemma 1 in a
-    state- and time-dependent metric and of the passage to O(ε) from an
-    arbitrary fast state. Both are recorded in the decision file (R2 and R5
-    of NOTE-1020), so the condition is met under ADR-047 v2. Lemma 4 is
-    bypassed, not repaired. "What this does not say" gains the two
-    precisions R2 makes explicit.
+    Promoted Active at the owner's direction, carrying out the promotion audit's
+    decision (record/promotion-audit/decisions/THEORY-771.yaml). The
+    promote_when asked for step-by-step re-derivations of Lemma 1 in a state-
+    and time-dependent metric and of the passage to O(ε) from an arbitrary fast
+    state. Both are recorded in the decision file (R2 and R5 of NOTE-1020), so
+    the condition is met. Lemma 4 is bypassed, not repaired. "What this does not
+    say" gains the two precisions R2 makes explicit.
 - version: 5
   date: '2026-11-11'
   note: >-

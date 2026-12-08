@@ -28,34 +28,32 @@ history:
   date: '2026-10-30'
   note: >-
     Narrowed and promoted by the twenty-second status review, at the status
-    review's ruling (the owner delegated these rulings); ADR-065; ADR-047,
-    kind 3. The coarseness of the convergence is now attributed to Isaac as
-    his concession, since the comparisons it rests on are cited and not read
-    here. The old title: On Isaac's structuralist account, the strongest
-    evidence that a quality-space model targets phenomenal experience, and
-    not only behaviour or neural activity, is convergence between models of
-    the same space derived through different behavioural procedures, since
-    experience is what those procedures share; the convergence observed is
-    coarse, with discrepancies that often exceed each method's own
-    uncertainty, and the models average over subjects, so what they converge
-    on is a standard observer. NOTE-1163 read the paper in full from the
-    version of record, and nothing in the record contradicts the report;
-    THEORY-868 and THEORY-880 cite it as compatible or as sharing its gap.
-    The old promote_when asked that convergence be shown beyond a null: "A
+    review's ruling (the owner delegated these rulings); ADR-065. The coarseness
+    of the convergence is now attributed to Isaac as his concession, since the
+    comparisons it rests on are cited and not read here. The old title: On
+    Isaac's structuralist account, the strongest evidence that a quality-space
+    model targets phenomenal experience, and not only behaviour or neural
+    activity, is convergence between models of the same space derived through
+    different behavioural procedures, since experience is what those procedures
+    share; the convergence observed is coarse, with discrepancies that often
+    exceed each method's own uncertainty, and the models average over subjects,
+    so what they converge on is a standard observer. NOTE-1163 read the paper in
+    full from the version of record, and nothing in the record contradicts the
+    report; THEORY-868 and THEORY-880 cite it as compatible or as sharing its
+    gap. The old promote_when asked that convergence be shown beyond a null: "A
     comparison, for one quality space, of models built from behaviourally
     different procedures (matching, judgements of equal distance, descriptor
     ratings), in which their agreement is measured against what a shared
     stimulus geometry or a shared response process would produce without any
     common experience, and the agreement beyond that null is shown, with its
-    residual discrepancies explained by identified procedural effects.
-    Coarse agreement between two colour models, or more examples of
-    convergence, does not meet it, since those are what the rival
-    explanations also predict. It is refuted for a modality if the
-    discrepancies between methods persist beyond their stated uncertainties
-    after the identified effects are corrected, as the critics of visual,
-    colour and odour metrics hold." It moves word for word to
-    THEORY-1204, Proposed, which carries Isaac's thesis and extends this
-    entry (ADR-065 §3; ADR-047, kind 1).
+    residual discrepancies explained by identified procedural effects. Coarse
+    agreement between two colour models, or more examples of convergence, does
+    not meet it, since those are what the rival explanations also predict. It is
+    refuted for a modality if the discrepancies between methods persist beyond
+    their stated uncertainties after the identified effects are corrected, as
+    the critics of visual, colour and odour metrics hold." It moves word for
+    word to THEORY-1204, Proposed, which carries Isaac's thesis and extends this
+    entry (ADR-065 §3).
 - version: 3
   date: '2026-11-11'
   note: >-

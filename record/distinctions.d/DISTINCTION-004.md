@@ -51,7 +51,7 @@ summary: >-
   that operationalization can be mapped to theory. The wording is the
   assistant's (Claude, in this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: TERM-076 TERM-188 CLAIM-1366 CLAIM-1413 ADR-153 — Proposed or new; the terms bound, the result the observation rests on, the claim that uses the distinction, the open question, and the decision -->
+<!-- inactive-ok-file: TERM-076 TERM-188 CLAIM-1366 CLAIM-1413 — Proposed or new; the terms bound, the result the observation rests on, the claim that uses the distinction, the open question, and the decision -->
 
 # DISTINCTION-004: Goal-conduciveness valence is not an outcome's pull
 

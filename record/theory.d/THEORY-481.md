@@ -21,44 +21,41 @@ history:
   date: '2026-10-19'
   note: >-
     Corrected at the owner's direction, carrying out the promotion audit's
-    decision (record/promotion-audit/decisions/THEORY-481.yaml, batch 016,
-    ADR-047). NOTE-658 had followed the source's Wishart step as stated.
-    Re-deriving it from LIT-859's Appendix A.11 shows that the paper
-    commutes the rotated empirical covariance Ŝ with diagonal matrices at
-    (A71) and (A73), but Ŝ is not diagonal at finite N. The correct moment
-    couples the modes through a 1/N term. So the per-mode logistic dynamics,
-    the per-mode conservation law, and s^∞_α = ((N+1)s_α + Tr S)/N are
-    exact as N → ∞, and at finite N for isotropic inputs with equal modes,
-    but not in general. The title and body now say so, and the corrected
-    derivation is under "The finite-context step, corrected". The status
-    stays Proposed. A review for narrowing and promotion follows separately.
+    decision (record/promotion-audit/decisions/THEORY-481.yaml, batch 016).
+    NOTE-658 had followed the source's Wishart step as stated. Re-deriving it
+    from LIT-859's Appendix A.11 shows that the paper commutes the rotated
+    empirical covariance Ŝ with diagonal matrices at (A71) and (A73), but Ŝ is
+    not diagonal at finite N. The correct moment couples the modes through a 1/N
+    term. So the per-mode logistic dynamics, the per-mode conservation law, and
+    s^∞_α = ((N+1)s_α + Tr S)/N are exact as N → ∞, and at finite N for
+    isotropic inputs with equal modes, but not in general. The title and body
+    now say so, and the corrected derivation is under "The finite-context step,
+    corrected". The status stays Proposed. A review for narrowing and promotion
+    follows separately.
 - version: 3
   date: '2026-10-29'
   note: >-
-    Narrowed and promoted by the ninth status review (ADR-057;
-    ADR-047's evidence ruling, one study read in full for a title that
-    claims no more than it showed, and a checked re-derivation for the
-    proof). The review found two faults in version 2's correction: the
-    finite-N flow for q is not the p flow with p and q exchanged,
-    since the coupling term is not symmetric, checked against the loss
-    by finite differences; and Eq. 11's fixed point holds at finite N
-    only for isotropic inputs with equal modes, checked by integrating
-    the corrected flow, with the Wishart moment it rests on checked by
-    Monte Carlo. Both are fixed in the body. The title now says the
-    flow is averaged over tasks and data, names the long-context
-    preconditioner, and adds the equal-mode condition. It extends
-    THEORY-740, the exact two-layer solution from an aligned start,
-    not THEORY-186. The old title: A linear-attention layer trained on
-    in-context regression learns as a two-layer linear network does:
-    when tasks share the input covariance's eigenbasis and the weights
-    stay aligned with it, then in the long-context limit each input
-    mode is learned on its own logistic curve whose timescale falls
-    with the square of its variance, so learning is staged by the
-    input spectrum, and the layer converges to a preconditioned
-    estimator; at finite context length the modes decouple exactly
-    only when inputs are isotropic, and otherwise couple at order 1/N.
-    The promote_when asked for alignment from misaligned starts, which
-    the title assumes and never claimed; it moves unchanged to
+    Narrowed and promoted by the ninth status review (ADR-057; the evidence
+    ruling, one study read in full for a title that claims no more than it
+    showed, and a checked re-derivation for the proof). The review found two
+    faults in version 2's correction: the finite-N flow for q is not the p flow
+    with p and q exchanged, since the coupling term is not symmetric, checked
+    against the loss by finite differences; and Eq. 11's fixed point holds at
+    finite N only for isotropic inputs with equal modes, checked by integrating
+    the corrected flow, with the Wishart moment it rests on checked by Monte
+    Carlo. Both are fixed in the body. The title now says the flow is averaged
+    over tasks and data, names the long-context preconditioner, and adds the
+    equal-mode condition. It extends THEORY-740, the exact two-layer solution
+    from an aligned start, not THEORY-186. The old title: A linear-attention
+    layer trained on in-context regression learns as a two-layer linear network
+    does: when tasks share the input covariance's eigenbasis and the weights
+    stay aligned with it, then in the long-context limit each input mode is
+    learned on its own logistic curve whose timescale falls with the square of
+    its variance, so learning is staged by the input spectrum, and the layer
+    converges to a preconditioned estimator; at finite context length the modes
+    decouple exactly only when inputs are isotropic, and otherwise couple at
+    order 1/N. The promote_when asked for alignment from misaligned starts,
+    which the title assumes and never claimed; it moves unchanged to
     QUESTION-305, as THEORY-285's moved to QUESTION-303.
 - version: 4
   date: '2026-10-29'

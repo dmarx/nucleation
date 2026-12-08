@@ -17,12 +17,12 @@ history:
 - version: 1
   date: '2026-10-20'
   note: >-
-    Split from THEORY-201 by the promotion audit (batch 063, ADR-040 and
-    ADR-047 v2), on the pattern of THEORY-770's split from THEORY-673.
-    THEORY-201 bundled these derived statistics with measured learning
-    curves and an argued link between them. The derivation was re-derived
-    to leading order and checked by exact computation in the review; this
-    THEORY holds it, and THEORY-201 keeps the rest and extends this one.
+    Split from THEORY-201 by the promotion audit (batch 063, ADR-040), on the
+    pattern of THEORY-770's split from THEORY-673. THEORY-201 bundled these
+    derived statistics with measured learning curves and an argued link between
+    them. The derivation was re-derived to leading order and checked by exact
+    computation in the review; this THEORY holds it, and THEORY-201 keeps the
+    rest and extends this one.
 - version: 2
   date: '2026-11-11'
   note: >-

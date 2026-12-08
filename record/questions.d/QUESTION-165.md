@@ -22,7 +22,7 @@ summary: >-
 
 ## Why it is a question
 
-[THEORY-195](../theory.d/THEORY-195.md), narrowed on 2026-10-19 under [ADR-047](../decisions.d/ADR-047.md) v3, holds what Cagnetta
+[THEORY-195](../theory.d/THEORY-195.md), narrowed on 2026-10-19, holds what Cagnetta
 et al. ([LIT-877](../literature.d/LIT-877.md)) measured: deep CNNs matched to the tree learn the Random
 Hierarchy Model from about n_c m^L examples, at the same training-set size
 at which their hidden layers become invariant to synonym swaps, while
@@ -31,7 +31,7 @@ input space. The paper's explanation is a large-v scaling estimate: the
 class statistics of input patches rise above sampling noise at the same
 n_c m^L. Until that date [THEORY-195](../theory.d/THEORY-195.md)'s title also asserted that explanation,
 and its promote_when asked for a way to test it. At the owner's direction,
-from the promotion audit's batch 027 ([ADR-047](../decisions.d/ADR-047.md)), the THEORY was narrowed to
+from the promotion audit's batch 027, the THEORY was narrowed to
 the measured result, and the condition moved here unchanged.
 
 It is open because, in the model as given, the threshold and the grammar's

@@ -14,21 +14,20 @@ history:
 - version: 2
   date: '2026-10-19'
   note: >-
-    Narrowed and promoted at the owner's direction, carrying out the
-    promotion audit's decision file for THEORY-306 (batch 033, ADR-047
-    v3). The title keeps what is exact and what one study, read in full,
-    measured. MSN's and SwAV's prior holds by their definitions, and a
-    dated note below gives the identity. The imbalance result is stated
-    for the methods and batches tested. The class-wide claim is dropped,
-    because VICReg's prior rests on a reduction of a simplified loss and
-    SimCLR's on a cited equivalence. The promote_when moves unchanged to
-    QUESTION-171.
+    Narrowed and promoted at the owner's direction, carrying out the promotion
+    audit's decision file for THEORY-306 (batch 033). The title keeps what is
+    exact and what one study, read in full, measured. MSN's and SwAV's prior
+    holds by their definitions, and a dated note below gives the identity. The
+    imbalance result is stated for the methods and batches tested. The
+    class-wide claim is dropped, because VICReg's prior rests on a reduction of
+    a simplified loss and SimCLR's on a cited equivalence. The promote_when
+    moves unchanged to QUESTION-171.
 - version: 3
   date: '2026-10-20'
   note: >-
-    The narrowing-loss sweep (batch 070, ADR-047 v4) filed THEORY-805,
-    Proposed, to carry what the narrowing dropped. This entry's status,
-    title and claims are unchanged; a dated note says what moved.
+    The narrowing-loss sweep (batch 070) filed THEORY-805, Proposed, to carry
+    what the narrowing dropped. This entry's status, title and claims are
+    unchanged; a dated note says what moved.
 - version: 4
   date: '2026-11-11'
   note: >-
@@ -157,7 +156,7 @@ needs Propositions 2 or 4, which are the sketches [NOTE-850](../notes.d/NOTE-850
 
 ## Note of 2026-10-20: the wider claim, filed Proposed
 
-Under [ADR-047](../decisions.d/ADR-047.md) v4 the narrowing-loss sweep (batch 070) filed [THEORY-805](THEORY-805.md)
+The narrowing-loss sweep (batch 070) filed [THEORY-805](THEORY-805.md)
 as Proposed, extending this entry. It carries the general reading this
 entry's title carried before batch 033 narrowed it: that volume-maximizing
 joint-embedding objectives as a class, VICReg and SimCLR included, carry a

@@ -25,13 +25,12 @@ history:
   date: '2026-10-19'
   note: >-
     Narrowed and promoted, carrying out the promotion audit's decision for
-    THEORY-237 (batch 043, ADR-047 v2). The optimum of each member is
-    derived in the dated note below, including InfoNCE's, which the source
-    cites to Ma & Collins; that meets the promote_when. The title's
-    "tight" did not fit InfoNCE, whose supremum is at most log K and
-    generally below the mutual information, so it now says "attains its
-    supremum", names the members that then equal the mutual information,
-    and states the absolute-continuity condition.
+    THEORY-237 (batch 043). The optimum of each member is derived in the dated
+    note below, including InfoNCE's, which the source cites to Ma & Collins;
+    that meets the promote_when. The title's "tight" did not fit InfoNCE, whose
+    supremum is at most log K and generally below the mutual information, so it
+    now says "attains its supremum", names the members that then equal the
+    mutual information, and states the absolute-continuity condition.
 tags:
 - information-theory
 - representation-learning
@@ -125,7 +124,7 @@ for Donsker–Varadhan, a function of y for I_UBA and InfoNCE.
 
 ## Note of 2026-10-19: every member's optimum derived, InfoNCE's included
 
-The promotion audit (batch 043, [ADR-047](../decisions.d/ADR-047.md) v2) derived the optimum of each
+The promotion audit (batch 043) derived the optimum of each
 member, InfoNCE's included. The source cites that one to Ma & Collins
 and does not derive it. Assume the joint P and the product of the
 marginals Q are mutually absolutely continuous, and write

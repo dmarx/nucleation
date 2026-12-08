@@ -14,11 +14,11 @@ history:
 - version: 2
   date: '2026-10-19'
   note: >-
-    Promoted, carrying out the promotion audit's decision for THEORY-314
-    (batch 025, ADR-047 v2). The promote_when asked for a proof over the
-    full completed RKHS with the conditions for a minimizer to exist. Both
-    are re-derived in the decision file and summarised in the note of
-    2026-10-19 below. promote_when is removed.
+    Promoted, carrying out the promotion audit's decision for THEORY-314 (batch
+    025). The promote_when asked for a proof over the full completed RKHS with
+    the conditions for a minimizer to exist. Both are re-derived in the decision
+    file and summarised in the note of 2026-10-19 below. promote_when is
+    removed.
 tags:
 - mathematics
 - learning-theory
@@ -92,7 +92,7 @@ closes that.
 
 ## Note of 2026-10-19: over the completed RKHS, with existence
 
-Re-derived for the promotion audit (batch 025, ADR-047 v2). The full
+Re-derived for the promotion audit (batch 025). The full
 steps are in the audit's decision file for THEORY-314.
 
 - **The theorem over H_k.** S = span{k(·, x_i)} is finite-dimensional,

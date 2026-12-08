@@ -17,7 +17,16 @@ tags:
 date: '2026-10-20'
 source:
 - LIT-231
-summary: The general reading that [THEORY-306](THEORY-306.md) held before the promotion audit narrowed it to the explicit priors of MSN and SwAV and to one experiment with two to eight classes per batch (batch 033). Assran et al. (2022), [LIT-231](../literature.d/LIT-231.md), read in [NOTE-850](../notes.d/NOTE-850.md), argue the prior for the whole class, VICReg through an informal reduction to K-means and SimCLR through a cited equivalence, and read it as the cause of the degradation reported on real long-tailed data. Filed under [ADR-047](../decisions.d/ADR-047.md) v4 so the wide form stays a thesis evidence can confirm or reject.
+summary: >-
+  The general reading that [THEORY-306](THEORY-306.md) held before the promotion
+  audit narrowed it to the explicit priors of MSN and SwAV and to one experiment
+  with two to eight classes per batch (batch 033). Assran et al. (2022),
+  [LIT-231](../literature.d/LIT-231.md), read in
+  [NOTE-850](../notes.d/NOTE-850.md), argue the prior for the whole class,
+  VICReg through an informal reduction to K-means and SimCLR through a cited
+  equivalence, and read it as the cause of the degradation reported on real
+  long-tailed data. Filed so the wide form stays a thesis evidence can confirm
+  or reject.
 extends:
 - THEORY-306
 answers:

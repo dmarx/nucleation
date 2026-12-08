@@ -16,13 +16,13 @@ history:
 - version: 1
   date: '2026-10-26'
   note: >-
-    Filed Active from NOTE-1174. One study read in full; the title
-    claims no more than its §4 measured, with the authors' own hedges on the
-    learning rate and the seed kept, so a replication request does not hold
-    it back (ADR-047 v3). Gemma Scope's contrary result (NOTE-482) is on
-    another model and does not contradict the title as scoped. The paper's
-    general claim that transcoders improve on MLP SAEs (NOTE-1174, C6)
-    is a ranking of interpretability methods, and is left in the NOTE.
+    Filed Active from NOTE-1174. One study read in full; the title claims no
+    more than its §4 measured, with the authors' own hedges on the learning rate
+    and the seed kept, so a replication request does not hold it back. Gemma
+    Scope's contrary result (NOTE-482) is on another model and does not
+    contradict the title as scoped. The paper's general claim that transcoders
+    improve on MLP SAEs (NOTE-1174, C6) is a ranking of interpretability
+    methods, and is left in the NOTE.
 tags:
 - representation-learning
 date: '2026-10-26'

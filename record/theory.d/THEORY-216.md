@@ -17,23 +17,21 @@ history:
   date: '2026-10-19'
   note: >-
     Narrowed and promoted, carrying out the promotion audit's decision for
-    THEORY-216 (batch 031, ADR-047 v3). The one study was read in full,
-    and the title now claims no more than it measured. Its scope is the
-    2017 log and the recovered coalitions. "Barely predictable" stays
-    relative to the four features tried. "Lasting artworks are those whose
-    coalitions keep working under continual overwriting" becomes an
-    existence clause, since it rests on ten illustrated lifecycles. The
-    promote_when, a population measure of repair and a test with
+    THEORY-216 (batch 031). The one study was read in full, and the title now
+    claims no more than it measured. Its scope is the 2017 log and the recovered
+    coalitions. "Barely predictable" stays relative to the four features tried.
+    "Lasting artworks are those whose coalitions keep working under continual
+    overwriting" becomes an existence clause, since it rests on ten illustrated
+    lifecycles. The promote_when, a population measure of repair and a test with
     interaction features, moves unchanged to QUESTION-169.
 - version: 3
   date: '2026-10-20'
   note: >-
-    Dated note added under ADR-047 v4 (the narrowing-loss sweep, batch
-    067). The wider claim this entry's narrowing dropped, the thesis that
-    lasting artworks, as a population, are those whose coalitions keep
-    repairing them under overwriting (the source's claim C6, shown in ten
-    lifecycles), is now carried by THEORY-795, which extends this
-    entry. Status and title are unchanged.
+    Dated note added (the narrowing-loss sweep, batch 067). The wider claim this
+    entry's narrowing dropped, the thesis that lasting artworks, as a
+    population, are those whose coalitions keep repairing them under overwriting
+    (the source's claim C6, shown in ten lifecycles), is now carried by
+    THEORY-795, which extends this entry. Status and title are unchanged.
 - version: 4
   date: '2026-11-11'
   note: >-
@@ -69,7 +67,7 @@ bears_on:
 bounds:
 - CLAIM-272
 ---
-<!-- inactive-ok-file: THEORY-795 — Proposed; the population thesis this entry's narrowing dropped, filed apart under ADR-047 v4 and extending this one -->
+<!-- inactive-ok-file: THEORY-795 — Proposed; the population thesis this entry's narrowing dropped, filed apart and extending this one -->
 
 # THEORY-216: r/place coalition survival is barely predictable
 
@@ -148,7 +146,7 @@ recovered coalitions.
 
 ## Note of 2026-10-20: the wider claim, filed apart
 
-Under [ADR-047](../decisions.d/ADR-047.md) v4, what this entry's narrowing dropped is filed as its own
+What this entry's narrowing dropped is filed as its own
 Proposed entry, so that evidence can later confirm or reject it as a
 thesis. [THEORY-795](THEORY-795.md) carries the thesis that lasting artworks, as a population, are those whose coalitions keep repairing them under overwriting (the source's claim C6, shown in ten lifecycles). It extends this entry, whose
 measured or derived content is its evidence. Nothing here changes.

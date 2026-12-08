@@ -29,14 +29,13 @@ history:
 - version: 1
   date: '2026-10-27'
   note: >-
-    Filed Proposed at the owner's decision (2026-10-27, "make em so"),
-    from the rejection of THEORY-1011. THEORY-1011 bundled the localized
-    factual association hypothesis with this conjecture, and Hase et al.
-    (THEORY-1024) met its refutation clause for the localization part
-    only. Under ADR-047's rule on where a narrowing's dropped claims go,
-    this is kind 1, a generalization the source asserts, so it keeps
-    the source's wording and gets its own entry. Its promote_when
-    carries over THEORY-1011's clean-input ablation test and adds a
+    Filed Proposed at the owner's decision (2026-10-27, "make em so"), from the
+    rejection of THEORY-1011. THEORY-1011 bundled the localized factual
+    association hypothesis with this conjecture, and Hase et al. (THEORY-1024)
+    met its refutation clause for the localization part only. Under the rule on
+    where a narrowing's dropped claims go, this is kind 1, a generalization the
+    source asserts, so it keeps the source's wording and gets its own entry. Its
+    promote_when carries over THEORY-1011's clean-input ablation test and adds a
     control for edits that write an association wherever they are made.
 tags:
 - representation-learning

@@ -14,21 +14,10 @@ history:
 - version: 2
   date: '2026-11-06'
   note: >-
-    Narrowed and promoted at the twenty-sixth status review (ADR-057), at
-    the status review's ruling (the owner delegated these rulings). The old
-    title: "Two constraint systems can have the same compatibility complex, the same move rule and the same costs and differ in whether a configuration meeting one demand reaches one meeting another, so compatibility equivalence does not imply equivalence of reachability; and of two constraint languages both NP-complete to satisfy, navigation can be polynomial for one and PSPACE-complete for the other".
-    The clause on constraint languages stands on THEORY-1407 and
-    THEORY-1413, whose sources are Skimmed in NOTE-1584 and NOTE-1613,
-    and the construction does not use it; it moves, with the paragraph
-    that argued it and its defeat clause, to CLAIM-607, Proposed and
-    grounded in both readings, the record's own conditional demonstration
-    (ADR-047's routing; README §2). The old defeat clause: "or an error in the cited classifications, so that deciding whether two solutions of a positive 1-in-3 SAT formula are joined by single flips is not polynomial, or that of a positive NAE-3SAT formula not PSPACE-complete".
-    The grounds THEORY-1407 and THEORY-1413 are removed. Its premise
-    CLAIM-347 and its term TERM-114 are Active, no objection is filed, and
-    nothing meets its defeater; the reviewer re-enumerated the
-    construction. The DNA origami readings look for an experimental
-    instance and find none, which the claim does not need. The summary's
-    "Shown here twice." is dropped with the second showing.
+    Narrowed and promoted at the twenty-sixth status review (ADR-057), at the status review's ruling (the owner delegated these rulings). The old title: "Two constraint systems can have the same compatibility complex, the same move rule and the same costs and differ in whether a configuration meeting one demand reaches one meeting another, so compatibility equivalence does not imply equivalence of
+    reachability; and of two constraint languages both NP-complete to satisfy, navigation can be polynomial for one and PSPACE-complete for the other". The clause on constraint languages stands on THEORY-1407 and THEORY-1413, whose sources are Skimmed in NOTE-1584 and NOTE-1613, and the construction does not use it; it moves, with the paragraph that argued it and its defeat clause, to CLAIM-607,
+    Proposed and grounded in both readings, the record's own conditional demonstration (the routing; README §2). The old defeat clause: "or an error in the cited classifications, so that deciding whether two solutions of a positive 1-in-3 SAT formula are joined by single flips is not polynomial, or that of a positive NAE-3SAT formula not PSPACE-complete". The grounds THEORY-1407 and THEORY-1413 are
+    removed. Its premise CLAIM-347 and its term TERM-114 are Active, no objection is filed, and nothing meets its defeater; the reviewer re-enumerated the construction. The DNA origami readings look for an experimental instance and find none, which the claim does not need. The summary's "Shown here twice." is dropped with the second showing.
 - version: 3
   date: '2026-11-11'
   note: >-
@@ -40,11 +29,7 @@ history:
     says so. No other change.
 - version: 4
   date: '2026-11-23'
-  note: >-
-    Joins the work governance-of-possibility (ADR-144) at its
-    membership pass of 2026-11-23, under ADR-104's rule: the revised
-    manuscript in scratch/manuscripts/governance-of-possibility/ states
-    its proposition or uses it as a step, in §2.4. No other change.
+  note: metadata
 role: thesis
 warrant: demonstrated
 defeated_if: >-

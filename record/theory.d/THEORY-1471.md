@@ -18,24 +18,17 @@ history:
 - version: 2
   date: '2026-11-06'
   note: >-
-    Promoted at the status review's ruling (the owner delegated these
-    rulings), under ADR-065 and ADR-047's one-study rule: the title
-    reports what the authors' pooled re-analysis measured, with its
-    intervals, and NOTE-1685 reads the article in full. The condition
-    asked for an independent re-analysis and moves unchanged to
-    QUESTION-429: 'An independent re-analysis of the same
+    Promoted at the status review's ruling (the owner delegated these rulings),
+    under ADR-065 and the one-study rule: the title reports what the authors'
+    pooled re-analysis measured, with its intervals, and NOTE-1685 reads the
+    article in full. The condition asked for an independent re-analysis and
+    moves unchanged to QUESTION-429: 'An independent re-analysis of the same
     harmonized micro-data, or a further pooled analysis of randomized
-    evaluations of government cash transfer programmes, that finds no
-    systematic effect of the transfers on whether adults work or on
-    their weekly hours, with moderate reductions excluded for men.
-    Evidence on what happens after transfers stop, or on larger
-    transfers, is not asked for: the title asserts only the effect
-    while small transfers are being paid.'
-- version: 3
-  date: '2026-11-07'
-  note: >-
-    CLAIM-600 moved into the SYNTHESIS scheme as SYNTHESIS-010 (ADR-077),
-    so `corroborates` names the synthesis. No other change.
+    evaluations of government cash transfer programmes, that finds no systematic
+    effect of the transfers on whether adults work or on their weekly hours,
+    with moderate reductions excluded for men. Evidence on what happens after
+    transfers stop, or on larger transfers, is not asked for: the title asserts
+    only the effect while small transfers are being paid.'
 - version: 4
   date: '2026-11-11'
   note: >-

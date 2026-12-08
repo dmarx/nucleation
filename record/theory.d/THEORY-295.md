@@ -14,22 +14,20 @@ history:
 - version: 2
   date: '2026-10-19'
   note: >-
-    Narrowed and promoted at the owner's direction, carrying out the
-    promotion audit's decision (record/promotion-audit/decisions/THEORY-295.yaml,
-    batch 020, ADR-047 v3). The study was read in full, and the title now
-    claims no more than it showed. Its scope is narrowed to a consensus
-    that a single test can replace, which is the only rule the model ran,
-    and "does not track" becomes "need not track", since four of the five
-    populations show a positive correlation. The S23 argument is re-derived
-    in a dated note below. The promote_when, a model with memory or a real
-    field, moves unchanged to QUESTION-151.
+    Narrowed and promoted at the owner's direction, carrying out the promotion
+    audit's decision (record/promotion-audit/decisions/THEORY-295.yaml, batch
+    020). The study was read in full, and the title now claims no more than it
+    showed. Its scope is narrowed to a consensus that a single test can replace,
+    which is the only rule the model ran, and "does not track" becomes "need not
+    track", since four of the five populations show a positive correlation. The
+    S23 argument is re-derived in a dated note below. The promote_when, a model
+    with memory or a real field, moves unchanged to QUESTION-151.
 - version: 3
   date: '2026-10-20'
   note: >-
-    The narrowing-loss sweep (batch 071, ADR-047 v4) filed
-    THEORY-814, Proposed, to carry what the narrowing dropped. This
-    entry's status, title and claims are unchanged; a dated note says what
-    moved.
+    The narrowing-loss sweep (batch 071) filed THEORY-814, Proposed, to carry
+    what the narrowing dropped. This entry's status, title and claims are
+    unchanged; a dated note says what moved.
 - version: 4
   date: '2026-11-11'
   note: >-
@@ -165,4 +163,4 @@ on the Bo-dominant population: near-perfect reproducibility, 25% (AIC) or
 
 ## Note of 2026-10-20: the wider claim, filed Proposed
 
-Under [ADR-047](../decisions.d/ADR-047.md) v4 the narrowing-loss sweep (batch 071) filed [THEORY-814](THEORY-814.md) as Proposed, extending this entry. It carries the general reading this entry's title carried before the promotion audit narrowed it: that in real scientific communities high reproducibility is not evidence that the consensus is true, as Devezer et al. draw the lesson. This entry is its evidence and is not changed by the filing.
+The narrowing-loss sweep (batch 071) filed [THEORY-814](THEORY-814.md) as Proposed, extending this entry. It carries the general reading this entry's title carried before the promotion audit narrowed it: that in real scientific communities high reproducibility is not evidence that the consensus is true, as Devezer et al. draw the lesson. This entry is its evidence and is not changed by the filing.

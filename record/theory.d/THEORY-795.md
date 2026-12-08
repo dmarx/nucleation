@@ -29,9 +29,8 @@ extends:
 - THEORY-216
 summary: >-
   Wu & Silva (2024; v3 2026), [LIT-1032](../literature.d/LIT-1032.md), read in [NOTE-724](../notes.d/NOTE-724.md), claim C6 (weak).
-  The persistence thesis drawn from ten illustrated lifecycles, filed apart
-  from what the 2017 log measured ([THEORY-216](THEORY-216.md)) under [ADR-047](../decisions.d/ADR-047.md) v4. It is the
-  population form of what [CLAIM-280](../claims.d/CLAIM-280.md) needs.
+  The persistence thesis drawn from ten illustrated lifecycles, filed apart from what the 2017 log measured
+  ([THEORY-216](THEORY-216.md)). It is the population form of what [CLAIM-280](../claims.d/CLAIM-280.md) needs.
 ---
 
 

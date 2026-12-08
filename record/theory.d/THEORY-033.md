@@ -26,15 +26,15 @@ history:
 - version: 2
   date: '2026-10-19'
   note: >-
-    Split and corrected at the owner's direction, carrying out the
-    promotion audit's decision (record/promotion-audit/decisions/THEORY-033.yaml,
-    batch 018, ADR-047). The derivation under the local quadratic model,
-    re-derived, is now THEORY-735, Active, and this entry extends it.
-    The title kept a "because" whose premises the authors call unfounded,
-    and said "within an order of magnitude" where Table 1 has two of eight
-    tasks at about 20×. It now states the measured tracking and the
-    condition it depends on. The status stays Proposed, and the
-    promote_when, which concerns the prediction only, is unchanged.
+    Split and corrected at the owner's direction, carrying out the promotion
+    audit's decision (record/promotion-audit/decisions/THEORY-033.yaml, batch
+    018). The derivation under the local quadratic model, re-derived, is now
+    THEORY-735, Active, and this entry extends it. The title kept a "because"
+    whose premises the authors call unfounded, and said "within an order of
+    magnitude" where Table 1 has two of eight tasks at about 20×. It now states
+    the measured tracking and the condition it depends on. The status stays
+    Proposed, and the promote_when, which concerns the prediction only, is
+    unchanged.
 tags:
 - learning-theory
 date: '2026-09-30'

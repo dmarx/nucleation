@@ -49,23 +49,20 @@ history:
 - version: 6
   date: '2026-10-29'
   note: >-
-    Promoted by the sixteenth status review (ADR-057), at the status
-    review's ruling (the owner delegated these rulings). Its grounds
-    THEORY-214, THEORY-216, LIT-516 and CASE-079 and its term TERM-054
-    are Active, it has no objection, and nothing in the record meets
-    its defeat condition. THEORY-224 moves from grounds to
-    corroborated_by (ADR-058): that a design copied from off the
-    canvas has imported order is what CASE-079 records, and Adams et
-    al.'s untested CNN only corroborates it. The title is brought to
-    its body, which already says only copied artworks import their
-    order (ADR-047, kind 3). It read "A maintained r/place artwork is
-    a dissipative structure in Prigogine's structural sense, order
-    held only by a sustained flow of repair against rival coalitions
-    and against unaffiliated placement whose rate falls over the
-    event, but its order is imported from a design and not born of an
-    instability". Objects that spread by a local recolouring rule,
-    such as the Blue Corner, were covered by the old title and
-    excluded by its body.
+    Promoted by the sixteenth status review (ADR-057), at the status review's
+    ruling (the owner delegated these rulings). Its grounds THEORY-214,
+    THEORY-216, LIT-516 and CASE-079 and its term TERM-054 are Active, it has no
+    objection, and nothing in the record meets its defeat condition. THEORY-224
+    moves from grounds to corroborated_by (ADR-058): that a design copied from
+    off the canvas has imported order is what CASE-079 records, and Adams et
+    al.'s untested CNN only corroborates it. The title is brought to its body,
+    which already says only copied artworks import their order. It read "A
+    maintained r/place artwork is a dissipative structure in Prigogine's
+    structural sense, order held only by a sustained flow of repair against
+    rival coalitions and against unaffiliated placement whose rate falls over
+    the event, but its order is imported from a design and not born of an
+    instability". Objects that spread by a local recolouring rule, such as the
+    Blue Corner, were covered by the old title and excluded by its body.
 - version: 7
   date: '2026-11-11'
   note: >-

@@ -12,12 +12,9 @@ date: '2026-10-20'
 line: 'formal-apparatus'
 summary: >-
   The promotion condition formerly on [THEORY-202](../theory.d/THEORY-202.md). [THEORY-202](../theory.d/THEORY-202.md) was narrowed
-  and promoted on 2026-10-20 ([ADR-047](../decisions.d/ADR-047.md) v2): over general Boltzmann
-  machines, neither a matched partition function nor Kadanoff's exact
-  trace condition fixes which variables a coarse-graining keeps. Its
-  second counterexample needs visible–visible couplings, so it lies
-  outside Kadanoff's kernel families. Whether the trace condition
-  suffices inside those families is open.
+  and promoted on 2026-10-20: over general Boltzmann machines, neither a matched partition function nor Kadanoff's exact trace
+  condition fixes which variables a coarse-graining keeps. Its second counterexample needs visible–visible couplings, so it lies
+  outside Kadanoff's kernel families. Whether the trace condition suffices inside those families is open.
 ---
 
 # QUESTION-205: Inside Kadanoff's kernel families, where each hidden spin couples to a block through a kernel of fixed form, does the exact trace condition force the coarse Hamiltonian to keep the relevant operators, or does some further stated condition still have to choose them?

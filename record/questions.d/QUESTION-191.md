@@ -11,13 +11,10 @@ tags:
 date: '2026-10-19'
 line: 'formal-apparatus'
 summary: >-
-  The promotion condition formerly on [THEORY-026](../theory.d/THEORY-026.md), with the part met
-  removed. [THEORY-026](../theory.d/THEORY-026.md) was promoted on 2026-10-19 ([ADR-047](../decisions.d/ADR-047.md) v2) on a
-  derivation that the per-step nostalgia I[s_t;x_t] − I[s_t;x_{t+1}] is
-  nonnegative under a Markov drive and, summed, bounds dissipation from
-  below when the kernel keeps each equilibrium stationary. What is left is
-  whether the bound fails when either condition is dropped, and a
-  physical system.
+  The promotion condition formerly on [THEORY-026](../theory.d/THEORY-026.md), with the part met removed.
+  [THEORY-026](../theory.d/THEORY-026.md) was promoted on 2026-10-19 on a derivation that the per-step nostalgia I[s_t;x_t]
+  − I[s_t;x_{t+1}] is nonnegative under a Markov drive and, summed, bounds dissipation from below when the kernel keeps each
+  equilibrium stationary. What is left is whether the bound fails when either condition is dropped, and a physical system.
 ---
 
 # QUESTION-191: Does the per-step nostalgia of a driven system without feedback fail to bound its dissipation when the drive is not Markov or the kernel does not keep each equilibrium stationary, and does any physical system show dissipation tracking nonpredictive information?

@@ -14,18 +14,17 @@ history:
 - version: 2
   date: '2026-11-06'
   note: >-
-    Promoted at the twenty-sixth status review (ADR-057), at the status
-    review's ruling (the owner delegated these rulings), under ADR-057's
-    four criteria. Its premises CLAIM-574 and CLAIM-581 are Active, no
-    objection is filed, and nothing in the record meets its defeater: the
-    DNA origami readings of 2026-11-05 bear on whether physical probe
-    families are nested, which the claim takes as its hypothesis. One
-    sentence of "Where the two meet" corrected, a mis-statement (ADR-047
-    kind 3): it read "A configuration that is its own class from outside
-    but merged with others from inside is one the system can leave
-    without anyone noticing", but a configuration observers can tell from
-    every other is noticed whenever it is left; the unnoticed case is one
-    merged with others both from outside and from inside.
+    Promoted at the twenty-sixth status review (ADR-057), at the status review's
+    ruling (the owner delegated these rulings), under ADR-057's four criteria.
+    Its premises CLAIM-574 and CLAIM-581 are Active, no objection is filed, and
+    nothing in the record meets its defeater: the DNA origami readings of
+    2026-11-05 bear on whether physical probe families are nested, which the
+    claim takes as its hypothesis. One sentence of "Where the two meet"
+    corrected, a mis-statement: it read "A configuration that is its own class
+    from outside but merged with others from inside is one the system can leave
+    without anyone noticing", but a configuration observers can tell from every
+    other is noticed whenever it is left; the unnoticed case is one merged with
+    others both from outside and from inside.
 - version: 3
   date: '2026-12-04'
   note: metadata

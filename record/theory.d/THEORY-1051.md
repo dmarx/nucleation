@@ -32,39 +32,35 @@ history:
 - version: 2
   date: '2026-10-30'
   note: >-
-    Narrowed and promoted by the twenty-fourth status review, at the
-    status review's ruling (the owner delegated these rulings; ADR-065).
-    The title reports the model's results, read in full in NOTE-1211,
-    with two hedges the old title dropped: only equal within-collective
-    rates were simulated, and the carrying-capacity condition is shown
-    sufficient, not necessary, so "rises at all only if" overstated it
-    (ADR-047 kind 3; see the note of 2026-10-30). Nothing in the record
-    contradicts the report. The condition asked for comparative and
-    demographic evidence from real symbioses, which the authors call
-    imperative but do not assert, so it moves to QUESTION-353
-    (ADR-065 §3). The answers edge on QUESTION-277 is moved to bears_on
-    (ADR-060). The old title: "In Athreya, Czuppon and Gokhale's model
-    of an incipient endosymbiosis, the partner with the larger and
-    faster-growing population evolves faster and becomes fully obligate
-    first, a Red King effect in which the collective's shared fate
-    aligns interests; the other partner's dependence then stays where it
-    was, rises to full dependence, or falls to none, according to
-    whether partners are born or die inside the collective, and
-    dependence rises at all only if the collective's carrying capacity
-    is high enough, so a full transition to a mutually dependent,
-    co-reproducing pair is a parameter-dependent outcome and not the
-    default". The old promote_when: "Comparative or experimental
-    evidence relating the partners' population growth parameters to
-    which becomes obligate first, across independent symbioses, with the
-    faster-evolving partner (larger population, faster growth) found
-    obligate first more often than chance; and, for at least one
-    symbiosis, measured rates of partner birth and death inside the
-    collective, with the host's dependence matching the model's
-    prediction from their balance (deaths dominating: host fully
-    dependent; births dominating: host independent). The model's own
-    simulations, or the observation that symbionts are often more
-    obligate than hosts, cannot settle it, since symbionts live inside
-    hosts for other reasons. It is refuted if slower-evolving partners
+    Narrowed and promoted by the twenty-fourth status review, at the status
+    review's ruling (the owner delegated these rulings; ADR-065). The title
+    reports the model's results, read in full in NOTE-1211, with two hedges the
+    old title dropped: only equal within-collective rates were simulated, and
+    the carrying-capacity condition is shown sufficient, not necessary, so
+    "rises at all only if" overstated it (see the note of 2026-10-30). Nothing
+    in the record contradicts the report. The condition asked for comparative
+    and demographic evidence from real symbioses, which the authors call
+    imperative but do not assert, so it moves to QUESTION-353 (ADR-065 §3). The
+    answers edge on QUESTION-277 is moved to bears_on (ADR-060). The old title:
+    "In Athreya, Czuppon and Gokhale's model of an incipient endosymbiosis, the
+    partner with the larger and faster-growing population evolves faster and
+    becomes fully obligate first, a Red King effect in which the collective's
+    shared fate aligns interests; the other partner's dependence then stays
+    where it was, rises to full dependence, or falls to none, according to
+    whether partners are born or die inside the collective, and dependence rises
+    at all only if the collective's carrying capacity is high enough, so a full
+    transition to a mutually dependent, co-reproducing pair is a
+    parameter-dependent outcome and not the default". The old promote_when:
+    "Comparative or experimental evidence relating the partners' population
+    growth parameters to which becomes obligate first, across independent
+    symbioses, with the faster-evolving partner (larger population, faster
+    growth) found obligate first more often than chance; and, for at least one
+    symbiosis, measured rates of partner birth and death inside the collective,
+    with the host's dependence matching the model's prediction from their
+    balance (deaths dominating: host fully dependent; births dominating: host
+    independent). The model's own simulations, or the observation that symbionts
+    are often more obligate than hosts, cannot settle it, since symbionts live
+    inside hosts for other reasons. It is refuted if slower-evolving partners
     are as often obligate first, or if host dependence is unrelated to
     within-collective demography."
 - version: 3

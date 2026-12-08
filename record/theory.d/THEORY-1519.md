@@ -18,30 +18,26 @@ history:
 - version: 2
   date: '2026-11-06'
   note: >-
-    Narrowed and promoted at the twenty-ninth status review's ruling
-    (the owner delegated these rulings), under ADR-065: the title
-    reports what the authors argue, and NOTE-1711 v2 reads the paper
-    in full. Narrowed as an overstatement (ADR-047 kind 3): 'easy
-    tasks are easier to automate' is offered as 'One explanation' of
-    polarization in automation generally (section 2.4, cited to Lee
-    and Seppelt), not as the mechanism for generative AI, for which
-    section 2.4 names the evaluation shift, restructuring,
-    interruptions, subtle errors and overwhelming suggestions. The
-    old title was 'Simkute, Tankelevitch and colleagues argue that
-    generative AI repeats an irony of automation: because easy tasks
-    are the easier to automate, it makes easy tasks easier and hard
-    tasks harder, leaving the user the hard share of the work with
-    the added task of evaluating the system's output'. Its
-    condition asked for a controlled study of the wider thesis,
-    which the paper asserts (sections 1 and 3.5); it moves word for
-    word to THEORY-1553, which extends this entry. The condition
-    was: 'A controlled study of a generative-AI assistant, over
-    tasks graded by difficulty, finds the assistant's benefit in
-    time or errors largest on the easy tasks and nil or negative on
-    the hard ones, and finds the hard-task cost accounted for by the
-    time users spend evaluating, correcting or overriding the
-    assistant's output rather than by the tasks' difficulty
-    alone.'
+    Narrowed and promoted at the twenty-ninth status review's ruling (the owner
+    delegated these rulings), under ADR-065: the title reports what the authors
+    argue, and NOTE-1711 v2 reads the paper in full. Narrowed as an
+    overstatement: 'easy tasks are easier to automate' is offered as 'One
+    explanation' of polarization in automation generally (section 2.4, cited to
+    Lee and Seppelt), not as the mechanism for generative AI, for which section
+    2.4 names the evaluation shift, restructuring, interruptions, subtle errors
+    and overwhelming suggestions. The old title was 'Simkute, Tankelevitch and
+    colleagues argue that generative AI repeats an irony of automation: because
+    easy tasks are the easier to automate, it makes easy tasks easier and hard
+    tasks harder, leaving the user the hard share of the work with the added
+    task of evaluating the system's output'. Its condition asked for a
+    controlled study of the wider thesis, which the paper asserts (sections 1
+    and 3.5); it moves word for word to THEORY-1553, which extends this entry.
+    The condition was: 'A controlled study of a generative-AI assistant, over
+    tasks graded by difficulty, finds the assistant's benefit in time or errors
+    largest on the easy tasks and nil or negative on the hard ones, and finds
+    the hard-task cost accounted for by the time users spend evaluating,
+    correcting or overriding the assistant's output rather than by the tasks'
+    difficulty alone.'
 tags:
 - cognition
 - agency

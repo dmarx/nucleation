@@ -40,12 +40,10 @@ promote_when: >-
   the flexible ones. More readouts from the lens, or more case studies from
   one model family, cannot settle it.
 summary: >-
-  The wide form of Gurnee, Sofroniew et al. (2026), [LIT-1347](../literature.d/LIT-1347.md), kept here when
-  the status review of 2026-10-30 narrowed [THEORY-865](THEORY-865.md) to what their
-  experiments measured and promoted it ([ADR-065](../decisions.d/ADR-065.md); [ADR-047](../decisions.d/ADR-047.md), kind 1). The paper
-  asserts that verbalizable representations form a global workspace in
-  language models. Its tests are on four models of one family, by their
-  makers, with a selectivity split partly defined by the result; no
+  The wide form of Gurnee, Sofroniew et al. (2026), [LIT-1347](../literature.d/LIT-1347.md), kept here when the status review of
+  2026-10-30 narrowed [THEORY-865](THEORY-865.md) to what their experiments measured and promoted it
+  ([ADR-065](../decisions.d/ADR-065.md)). The paper asserts that verbalizable representations form a global workspace in language
+  models. Its tests are on four models of one family, by their makers, with a selectivity split partly defined by the result; no
   independent replication is reported.
 ---
 

@@ -21,13 +21,6 @@ history:
     is an existence claim, and CASE-105 (Active, documented) is a case
     of it. No objection is filed. Which successor relation is
     persistence stays QUESTION-118's.
-- version: 6
-  date: '2026-11-23'
-  note: >-
-    Joins the work governance-of-possibility (ADR-144) at its
-    membership pass of 2026-11-23, under ADR-104's rule: the revised
-    manuscript in scratch/manuscripts/governance-of-possibility/ states
-    its proposition or uses it as a step, in §3.0. No other change.
 - version: 7
   date: '2026-11-25'
   note: metadata

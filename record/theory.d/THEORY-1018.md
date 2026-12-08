@@ -18,12 +18,11 @@ history:
 - version: 1
   date: '2026-10-26'
   note: >-
-    Filed Active from NOTE-1181, v2, after the article was read in
-    full. One case study, read in full (Life of a Jailbreak); the title
-    claims no more than it measured on one prompt, and nothing in the record
-    contradicts it (ADR-047 v3). It is filed beside THEORY-1017 as the
-    case in the same article where the output was not represented before it
-    was written, which bears on THEORY-982.
+    Filed Active from NOTE-1181, v2, after the article was read in full. One
+    case study, read in full (Life of a Jailbreak); the title claims no more
+    than it measured on one prompt, and nothing in the record contradicts it. It
+    is filed beside THEORY-1017 as the case in the same article where the output
+    was not represented before it was written, which bears on THEORY-982.
 tags:
 - representation-learning
 - cognition

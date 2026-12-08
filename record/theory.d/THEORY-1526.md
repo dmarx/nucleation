@@ -26,13 +26,11 @@ source:
 extends:
 - THEORY-1423
 summary: >-
-  The thesis Berry, Lee-Trimble and Santangelo (2020), [LIT-2024](../literature.d/LIT-2024.md), assert,
-  filed beside [THEORY-1423](THEORY-1423.md), the Active report that they find it, at the
-  twenty-fifth status review ([ADR-047](../decisions.d/ADR-047.md) kind 1). It keeps [THEORY-1423](THEORY-1423.md)'s old
-  condition word for word. The authors call the quadratic-order proof
-  "somewhat involved" and confirm it numerically on one symmetric 5-fold
-  vertex. The inherited condition does not name degree four, which the
-  title excepts.
+  The thesis Berry, Lee-Trimble and Santangelo (2020), [LIT-2024](../literature.d/LIT-2024.md), assert, filed beside
+  [THEORY-1423](THEORY-1423.md), the Active report that they find it, at the twenty-fifth status review. It keeps
+  [THEORY-1423](THEORY-1423.md)'s old condition word for word. The authors call the quadratic-order proof "somewhat
+  involved" and confirm it numerically on one symmetric 5-fold vertex. The inherited condition does not name degree
+  four, which the title excepts.
 ---
 
 # THEORY-1526: Vertex curvature sign decides flat-state split

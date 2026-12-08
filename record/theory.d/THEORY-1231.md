@@ -37,13 +37,11 @@ promote_when: >-
   nor refute it.
 summary: >-
   The wide form of Yang et al. (2018), [LIT-1512](../literature.d/LIT-1512.md), kept here when the
-  twenty-fourth status review narrowed [THEORY-945](THEORY-945.md) to the re-derived
-  expansion and to what the paper states and ran, and promoted it
-  ([ADR-047](../decisions.d/ADR-047.md), kind 1). The paper asserts that mean field Q-learning
-  converges to the Nash Q-value under its assumptions, and that it makes
-  many-agent learning tractable. Its proof does not reconcile a
-  high-temperature contraction with a greedy limit, and its many-agent
-  evidence is one task at two sizes.
+  twenty-fourth status review narrowed [THEORY-945](THEORY-945.md) to the re-derived expansion and
+  to what the paper states and ran, and promoted it. The paper asserts that mean field Q-learning
+  converges to the Nash Q-value under its assumptions, and that it makes many-agent learning
+  tractable. Its proof does not reconcile a high-temperature contraction with a greedy limit, and
+  its many-agent evidence is one task at two sizes.
 ---
 
 # THEORY-1231: Mean-field Q-learning reduces to two-body terms

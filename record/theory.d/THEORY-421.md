@@ -17,13 +17,12 @@ history:
   date: '2026-10-20'
   note: >-
     Narrowed and promoted, carrying out the promotion audit's decision for
-    THEORY-421 (batch 073, ADR-047 v3 and v4): one study read in full in
-    NOTE-669, with Figure 2's inset statistics and Table 9 re-checked
-    against arXiv:2306.09118v1. The title names HGCN and the two trees,
-    which is all that was measured; the pairwise-distance clause was
-    re-derived in the decision file. The general claim for hyperbolic
-    models, which the paper asserts without data, moves with the old
-    promote_when to THEORY-825.
+    THEORY-421 (batch 073): one study read in full in NOTE-669, with Figure 2's
+    inset statistics and Table 9 re-checked against arXiv:2306.09118v1. The
+    title names HGCN and the two trees, which is all that was measured; the
+    pairwise-distance clause was re-derived in the decision file. The general
+    claim for hyperbolic models, which the paper asserts without data, moves
+    with the old promote_when to THEORY-825.
 - version: 3
   date: '2026-11-11'
   note: >-
@@ -126,13 +125,13 @@ minimum and the order could have been near complete. Neither held.
 ## Note of 2026-10-20: narrowed and promoted
 
 The promotion audit (batch 073) narrowed the title to what [LIT-871](../literature.d/LIT-871.md)
-measured and promoted it on that one study, under [ADR-047](../decisions.d/ADR-047.md) v3. [NOTE-669](../notes.d/NOTE-669.md)
+measured and promoted it on that one study. [NOTE-669](../notes.d/NOTE-669.md)
 read it in full; the review re-checked Figure 2's inset statistics (ROOT
 against MIN: 3.1/2.0, 1.8/1.2, 3.3/2.1, 2.7/2.4) and Table 9 (72.5%,
 68.9%, 75.3%, 73.7%) against the arXiv PDF. The old title opened with
 hyperbolic graph embeddings in general; the paper shows HGCN only and
 asserts the rest ("other hyperbolic models have demonstrated comparable
-results"). Under [ADR-047](../decisions.d/ADR-047.md) v4 that general claim is not dropped: it is filed
+results"). That general claim is not dropped: it is filed
 as the Proposed [THEORY-825](THEORY-825.md), which extends this account and inherits
 its former promote_when. The pairwise-distance clause is the record's own
 and was re-derived step by step: a loss that depends only on pairwise

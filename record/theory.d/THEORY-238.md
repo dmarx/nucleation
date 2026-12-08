@@ -21,19 +21,18 @@ history:
 - version: 3
   date: '2026-10-19'
   note: >-
-    Narrowed and promoted, carrying out the promotion audit's decision
-    for THEORY-238 (batch 038, ADR-047 v2). The promote_when asked first
-    for a check of the constant in Theorem 4's proof, which applies
-    Lemma 3 under λ/n < 1.36 against the lemma's λ/n < 0.68. The proof
-    applies the lemma at λ/2, so the two conditions agree; the closing
-    steps of the proof and Lemma 3's own proof were re-derived step by
-    step, in the dated note below, and the constants stand. Its second
-    request, a numerical evaluation showing whether the bound is
-    non-vacuous, concerns whether the quantity accounts for
-    generalization in practice, which this account does not claim; it
-    moves to QUESTION-179. The last clause is narrowed: lossy
-    compression can keep the bound finite for deterministic continuous
-    encoders, as the paper's constructed example shows, not in general.
+    Narrowed and promoted, carrying out the promotion audit's decision for
+    THEORY-238 (batch 038). The promote_when asked first for a check of the
+    constant in Theorem 4's proof, which applies Lemma 3 under λ/n < 1.36
+    against the lemma's λ/n < 0.68. The proof applies the lemma at λ/2, so the
+    two conditions agree; the closing steps of the proof and Lemma 3's own proof
+    were re-derived step by step, in the dated note below, and the constants
+    stand. Its second request, a numerical evaluation showing whether the bound
+    is non-vacuous, concerns whether the quantity accounts for generalization in
+    practice, which this account does not claim; it moves to QUESTION-179. The
+    last clause is narrowed: lossy compression can keep the bound finite for
+    deterministic continuous encoders, as the paper's constructed example shows,
+    not in general.
 - version: 4
   date: '2026-11-11'
   note: >-

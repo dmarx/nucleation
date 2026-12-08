@@ -44,8 +44,7 @@ summary: >-
   and a rule against inferring names.
 ---
 <!-- inactive-ok-file: TERM-131 — Proposed; cited as open -->
-<!-- inactive-ok-file: POSTMORTEM-003 ADR-115 — Superseded or Proposed; the postmortem this converts, and the decision converting it -->
-<!-- inactive-ok-file: ADR-110 — Proposed or newly filed; the decisions this postmortem reviews -->
+<!-- inactive-ok-file: POSTMORTEM-003 — Superseded or Proposed; the postmortem this converts, and the decision converting it -->
 
 # RETRO-002: The batch of 2026-11-19 and 20: pull requests 541 to 545, parallel pull requests appending notes to the same entries
 

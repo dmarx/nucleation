@@ -29,13 +29,11 @@ extends:
 summary: >-
   The generalization Stern, Pinson & Murugan (2017), [LIT-2074](../literature.d/LIT-2074.md), read in
   [NOTE-1571](../notes.d/NOTE-1571.md), assert: in their abstract, that "even crease patterns with
-  only one designed folding motion inevitably contain an exponential
-  number of ‘distractor’ folding branches", and in their results, that the
-  union of folding islands is "a much better predictor of folding success
-  than just the number of actuators". Split from [THEORY-1418](THEORY-1418.md) at its
-  narrowing by the status review of 2026-11-06 ([ADR-047](../decisions.d/ADR-047.md) kind 1), keeping
-  its old promote_when. One study: idealized rigid panels, zero-temperature
-  descent, meshes up to 6 × 6, actuation on one 4 × 4 pattern.
+  only one designed folding motion inevitably contain an exponential number of ‘distractor’ folding
+  branches", and in their results, that the union of folding islands is "a much better predictor of
+  folding success than just the number of actuators". Split from [THEORY-1418](THEORY-1418.md) at its
+  narrowing by the status review of 2026-11-06, keeping its old promote_when. One study: idealized
+  rigid panels, zero-temperature descent, meshes up to 6 × 6, actuation on one 4 × 4 pattern.
 ---
 
 # THEORY-1528: Actuator placement predicts folding, not count
