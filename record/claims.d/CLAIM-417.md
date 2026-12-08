@@ -290,3 +290,29 @@ change in how one's own view is held. The claim is unchanged.
 
 <!-- inactive-ok-block: ARG-025 — Proposed; the competitor argument, unchanged -->
 A50 §5 adds a "dispositional basis" ([CLAIM-421](CLAIM-421.md)) beside realization, character and lineage; A52 §7 restores representation, which makes five objects. A50 again pairs habitus with Swidler, calling *Culture in Action* "a complementary account", the pairing this claim's note of 2026-10-22 flagged: Swidler's repertoire is not dispositional. A52 §16 concedes the competitor ("The novel contribution cannot be simply renaming those phenomena") and offers nothing that out-predicts it, so [ARG-025](../arguments.d/ARG-025.md) is unchanged.
+
+## Note of 2026-12-08: Kirchhoff and Kiverstein (2020), read
+
+[LIT-3729](../literature.d/LIT-3729.md), read in [NOTE-tmppdl5b](../notes.d/NOTE-tmppdl5b.md), account [THEORY-tmp5dt0o](../theory.d/THEORY-tmp5dt0o.md). A parallel. The
+paper's individual is shaped by the practices she takes part in: "The
+individual isn't already fully formed but what the individual says and
+does is profoundly shaped and transformed by the practices they take part
+in" (p. 5); "Culture is not something external to the individual" (p. 11).
+That matches sense 2 here, a repertoire with the resources coupled to it.
+It cuts against the reading sense 2 adopts, habitus as dispositions
+deposited inside persons: the paper calls "the wrong model of how cultural
+learning works" (p. 6) the view that what is learned is "fully
+internalized" and the practice then idle. Nothing on the subject sense
+beyond the claim that attunement is phenomenal. No relation written. The
+wording is the reader's (Claude, in this session).
+
+## Note of 2026-12-08: Segundo-Ortin (2022), read
+
+From [NOTE-tmpjojae](../notes.d/NOTE-tmpjojae.md) ([LIT-3730](../literature.d/LIT-3730.md)). **Background, on the side of the rival this
+claim's status notes keep live; no relation.** The paper explains how
+members come to perceive and act by their community's norms through
+dispositions alone: "habit-based preferences and attention habits" (p. 15),
+Deweyan habit, acquired by guided participation. It names no
+organizational perspective and needs none. It is an individual-level
+account of the kind "habitus and transposable schemas" stand for, and it
+makes no comparison of predictive power. The claim is unchanged.

@@ -44,3 +44,15 @@ do they hold two views of one object together.
 
 A theoretical chapter reviewing the authors' and others' developmental
 experiments.
+
+## Note of 2026-12-08: Hurley (2008), read
+
+A rival route, no relation. [QUESTION-605](../questions.d/QUESTION-605.md) asks whether modelling another
+perspective can develop out of regulating one's own. Hurley's shared
+circuits model ([LIT-3757](../literature.d/LIT-3757.md), read in [NOTE-tmp0bcji](../notes.d/NOTE-tmp0bcji.md)) builds understanding of
+others' actions from motor control circuits run in reverse, while this
+account builds perspective-taking from joint attention. They need not
+conflict: Hurley's model reaches goals and means of action, and leaves
+false belief to "language-based theorizing" (p. 18), which is the later
+end of this account's sequence. Hurley discusses Meltzoff's "like me"
+stages (p. 10), not joint attention. The wording is the reader's (Claude, in this session).

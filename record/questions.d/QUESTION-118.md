@@ -329,3 +329,10 @@ schism half bears on the branching part, was not reached; Sani and Reicher
 2000 ([LIT-3765](../literature.d/LIT-3765.md)), which states the schism model ("lack of consensus
 indicates the existence of different groups", in its abstract), is
 registered Deferred. No relation. The question stays Open.
+
+## Note of 2026-12-08: Kirchhoff and Kiverstein (2020), read
+
+[LIT-3729](../literature.d/LIT-3729.md), read in [NOTE-tmppdl5b](../notes.d/NOTE-tmppdl5b.md). Background only: patterns of practice
+"form out of the interactions of individuals over time" (p. 7), but the
+paper gives no criterion of a practice's or a collective's persistence.
+No relation. The question stays Open.

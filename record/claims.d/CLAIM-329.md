@@ -366,3 +366,14 @@ group's persistence asks about transmission and causal connection. It is
 members' perception, measured by agreement with statements, so it is no
 evidence on what persistence through turnover consists in, and it does not
 meet the defeater. No `corroborates` is written. The claim is unchanged.
+
+## Note of 2026-12-08: Kirchhoff and Kiverstein (2020), read
+
+[LIT-3729](../literature.d/LIT-3729.md), read in [NOTE-tmppdl5b](../notes.d/NOTE-tmppdl5b.md). Background only. The paper is about an
+individual's experience, not a collective's persistence. It rejects
+modelling cultural transmission as "transmission of information among
+individuals" after which "there is no longer any work left for cultural
+practices to do" (p. 6), which is consonant with transmission of an
+organization rather than of contents, but it says nothing of what keeps a
+collective the same through turnover. No relation written. The claim is
+unchanged.

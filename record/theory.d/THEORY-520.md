@@ -149,3 +149,29 @@ so the refutation clause is not met. It does sharpen promote_when: a
 measurement should hold fixed the participants' belief that they are
 interacting, not only the coupling. The two accounts can both be right, so
 no `rivals`. The wording is the reader's (Claude, in this session).
+
+## Note of 2026-12-08: De Jaegher, Di Paolo and Gallagher (2010), read
+
+[LIT-3732](../literature.d/LIT-3732.md), read in full in [NOTE-tmpbletg](../notes.d/NOTE-tmpbletg.md), account [THEORY-tmp2w9og](THEORY-tmp2w9og.md).
+**Supports by report; promote_when is not met.** The paper reports the
+shape of measurement promote_when asks for, from Auvray, Lenay and
+Stewart's perceptual-crossing experiment (2009, [LIT-tmp52jl1](../literature.d/LIT-tmp52jl1.md), registered
+Deferred, unread): "participants individually cannot tell the difference
+between touching the other's sensor and the other's shadow", individual
+strategies "function the same whether scanning sensors or shadows", and
+"The variation in the number of clicks is attributable only to the
+differences in the stability of the coupling" (pp. 444-445). That is the
+same individuals succeeding depending on the dynamics of the encounter, but
+it is only reported here, with the figures (65.9% against 23% of clicks;
+52.2% against 15.2% of encounters) and no analysis of its own, so it is not
+the measurement itself; [LIT-tmp52jl1](../literature.d/LIT-tmp52jl1.md) is the one to read before promote_when
+is judged. The refutation clause is not met. On Schönherr and Westra's
+sharpening (hold fixed the belief of interacting): in this design the
+belief is the same for sensor and shadow contacts, since participants are
+told a partner is present (p. 444) and cannot tell the two apart (p. 445);
+that this meets the sharpening is the reader's inference, not the paper's.
+The definition it uses differs from the 2007 one in form: "a co-regulated
+coupling between at least two autonomous agents" whose co-regulation and
+coupling "mutually affect each other, constituting an autonomous
+self-sustaining organization in the domain of relational dynamics"
+(pp. 442-443). The wording is the reader's (Claude, in this session).

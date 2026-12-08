@@ -82,3 +82,39 @@ minority that grows with game size, and note it needs a belief that the
 other team-reasons; Perez-Zapata and colleagues ([THEORY-2122](THEORY-2122.md)) find
 tacit coordination in children from 4–5. Team reasoning avoids nested
 beliefs but conditions on expecting the partner to reason alike.
+
+## Note of 2026-12-08: Browne (2018), read
+
+A contrast. Browne (2018), [LIT-3747](../literature.d/LIT-3747.md), read in [NOTE-tmpyw718](../notes.d/NOTE-tmpyw718.md)
+([THEORY-tmp0s0hn](THEORY-tmp0s0hn.md)), argues from Sugden's 2003 distinction between the
+internal and external problem (p. 190) that "the conditions needed to
+give to a team member reason to employ team reasoning make team reasoning
+unnecessary" (p. 197), because given assurance Gauthier's constrained
+maximizers reach the same outcomes (p. 196). Sugden's schema here binds
+only given reciprocal reason to believe the others endorse it, the kind
+of assurance Browne's argument turns on. This reading's case is against
+social preferences, not against Gauthier's dispositions, so Browne's rival
+is unanswered here; Browne does not discuss Sugden 2015. No change.
+
+## Note of 2026-12-08: Petersson (2017), read
+
+A contrast. Petersson (2017), [LIT-3727](../literature.d/LIT-3727.md), read in [NOTE-tmpsi67d](../notes.d/NOTE-tmpsi67d.md)
+([THEORY-tmptyr9z](THEORY-tmptyr9z.md)), works with Bacharach's profile-selecting team reasoner,
+the version this account sets Sugden's cooperative team reasoning against,
+but puts the difference from the team benefactor in perspective, not in the
+objective: "the concept of team reasoning need not involve any substantial
+assumptions about what exactly the team reasoner wants or prefers" (§7,
+p. 216). He cites Sugden only in passing.
+
+## Note of 2026-12-08: Hurley (2003), read
+
+A parallel. Hurley ([LIT-3763](../literature.d/LIT-3763.md), [NOTE-tmp9nzcv](../notes.d/NOTE-tmp9nzcv.md); [THEORY-tmp5btet](THEORY-tmp5btet.md)) separates
+the unit of agency from the source of evaluation, "collective agency does
+not require collective preferences" (p. 165), as this account separates
+members' common interests from the team's collective interest. Her
+requirement that "cooperation must be conditioned on the methods of
+choice, not the choices, of others", with circumspection about lapses
+(p. 165), parallels the schema's reciprocal reason to believe the others
+endorse it. The difference: her participant acts on her own preferences
+over what the collective agent can produce, not on a mutual-benefit
+benchmark. Neither account is evidence for the other; no relation.

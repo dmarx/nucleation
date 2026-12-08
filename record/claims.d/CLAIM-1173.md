@@ -104,3 +104,22 @@ for instance by prices and penalties on a fixed set of options. Then
 never generative, so the claim's first disjunct is empty there. What the
 claim adds is that real regimes are not of this kind: rights, standards
 and institutions change the dynamics. That is its `defeated_if`.
+
+## Note of 2026-12-08: Werner and Hardt (2026), read
+
+[LIT-3726](../literature.d/LIT-3726.md), read in full in [NOTE-tmpljsb7](../notes.d/NOTE-tmpljsb7.md); its account is [THEORY-tmpyddfn](../theory.d/THEORY-tmpyddfn.md).
+Qualifies. For possible actions that are untried and unroutinized, the
+paper says they "cannot be directly institutionalized" yet "nevertheless
+require some indirect institutional framework", namely "constraints
+imposed directly on the capability for problem-solution specification"
+(p. 13): no ungoverned possibility there either, only an indirect
+organization of it. But it also says attempts to exclude groups "cannot
+affect the realm of opportunities itself" (p. 14), so on that reading
+regulation governs access to such possibilities and not which ones are
+attainable, less than this claim says. The paper's p. 16 points the
+other way (a group's opportunities "are determined by what problems
+emerge in the domain of realization", and realizations are
+institutionally allocated, p. 10), and the paper does not reconcile the
+two. [ARG-tmp7pg0u](../arguments.d/ARG-tmp7pg0u.md) holds the judgement; no `corroborates` edge is written,
+since the support turns on which statement holds. The claim's status is
+unchanged. The wording is the reader's (Claude, in this session).

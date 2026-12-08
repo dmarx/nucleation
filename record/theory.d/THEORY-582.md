@@ -157,3 +157,58 @@ occur "when one autonomous system causally impacts the functioning of
 another" (p. 6). It does not argue the point, does not cite Adams and
 Aizawa, and declines "a final stand" (p. 19). No relation written; the
 account stands as it was. The wording is the reader's (Claude, in this session).
+
+## Note of 2026-12-08: Kirchhoff and Kiverstein (2020), read
+
+[LIT-3729](../literature.d/LIT-3729.md), read in [NOTE-tmppdl5b](../notes.d/NOTE-tmppdl5b.md), account [THEORY-tmp5dt0o](THEORY-tmp5dt0o.md). Answered, not
+refuted, as Jurgens and Kirchhoff (2019) above. The paper meets the
+coupling-constitution charge by rejecting the internalist starting point,
+"Our argument for ECM does not rest on such an internalist starting point"
+(p. 11), and by a difference-making criterion: intervening on practices or
+expectations changes the experience, while oxygen is "at best an indirect
+(i.e., background) cause" (p. 12). That separates causes by how directly
+they act, not what makes a process conscious or cognitive, so the further
+premise this account asks for is not supplied. No relation written.
+
+## Note of 2026-12-08: De Jaegher, Di Paolo and Gallagher (2010), read
+
+[LIT-3732](../literature.d/LIT-3732.md), read in full in [NOTE-tmpbletg](../notes.d/NOTE-tmpbletg.md). **Background: a case of the
+inference this account says needs a further premise; no relation.** De
+Jaegher, Di Paolo and Gallagher conclude from the dynamics of coupling in
+perceptual crossing that "the interaction process is not only enabling but
+plays a constitutive role" (p. 445), with constitution defined as being
+"part of the processes that produce X" (p. 443). They do not say what makes
+the interaction part of a cognitive process rather than its cause, and do
+not mention the objection. The wording is the reader's (Claude, in this
+session).
+
+## Note of 2026-12-08: Downey (2016), read
+
+Downey's PhD thesis, [LIT-tmpdgpmu](../literature.d/LIT-tmpdgpmu.md), Chapter Four read in [NOTE-tmpglxer](../notes.d/NOTE-tmpglxer.md) (the
+neighbour of [LIT-3746](../literature.d/LIT-3746.md), Unfetched); account [THEORY-tmp7o4p0](THEORY-tmp7o4p0.md). **Background: a
+case of the inference this account says needs a further premise; no
+relation.** Downey argues from split-brain patients' coupling with body
+and world (cross-cueing) to the cues' being "constitutive of experience"
+(thesis p. 141), by Clark and Chalmers's parity principle (p. 124) and
+Hurley's rejection of a "magical membrane boundary" (p. 125). He names
+the objection himself, that Kinsbourne's head-tilt may only play "the
+causal role of exposing each hemisphere to the same stimuli" (p. 126 n.
+57), and answers only that the constitutive reading is "a nomological
+possibility". His further premise, so far as he supplies one, is his own
+theory of perception as skilled activity, on which minds are "extensive as
+opposed to extended" (p. 150); the account's question, what makes the
+cues part of the perceptual process rather than its cause, is not
+answered by it. The wording is the reader's (Claude, in this session).
+
+## Note of 2026-12-08: Gallagher (2013), read
+
+[LIT-3761](../literature.d/LIT-3761.md), read in [NOTE-tmp2ufur](../notes.d/NOTE-tmp2ufur.md) (account [THEORY-tmpy34d4](THEORY-tmpy34d4.md)). **A reply that
+grants the point.** Gallagher concedes it: "Clearly Adams and Aizawa are
+correct to suggest that some factors are causal and not constitutive"
+(manuscript p. 8). His further premise is a modal test, "The idea that x is
+a constitutive factor, however, suggests that it may not be possible to
+think that way without x" (p. 9), with engagement "in the right way"
+(p. 10). He declines the theory of the cognitive this account says the
+argument needs: the mark of the mental "is just not the right question"
+(p. 12). So the reply does not meet this account's demand; it rejects it.
+No change.

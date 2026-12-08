@@ -84,3 +84,27 @@ dance does. On her account it is a sign whose producer is responsible for
 one correspondence and whose consumer for another (p. 8). Background,
 with no edge: it confirms the source's sense of the term this account
 uses. The status is unchanged.
+
+## Note of 2026-12-08: Browne (2018), read
+
+A parallel. Browne (2018), [LIT-3747](../literature.d/LIT-3747.md), read in [NOTE-tmpyw718](../notes.d/NOTE-tmpyw718.md), also splits
+team membership in two: "an agency transformation from an individual
+agent to a team (or group) agent", then the member adopting "the team's
+preferences as her own" (p. 189). Her cut is identification against
+preference adoption, not perspective-taking against self-transformation,
+and she argues that what the transformation buys can be had without it
+(p. 196). No relation.
+
+## Note of 2026-12-08: Petersson (2017), read
+
+A close neighbour, and a contrast. Petersson (2017), [LIT-3727](../literature.d/LIT-3727.md), read in
+[NOTE-tmpsi67d](../notes.d/NOTE-tmpsi67d.md) ([THEORY-tmptyr9z](THEORY-tmptyr9z.md)), draws the same line between the team
+benefactor and the team reasoner, from Bacharach: "What should I do for
+us?" against "What should we do?" (§4, p. 207; §7, p. 216). He makes the
+switch of perspective itself the agency transformation, "a change of the
+subject of intention, albeit in the head of a single ontological subject"
+(§6, p. 214), where this account separates adopting the group's perspective
+from self-transformation and reserves identification for the second. Both
+hold that the shift is not under rational control (Petersson §6, p. 215).
+They differ on which process carries the transformation; they need not both
+be wrong, so no `rivals`.

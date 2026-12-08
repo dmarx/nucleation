@@ -282,3 +282,105 @@ Tested against the question's conditions:
 
 So it is a candidate of the right form and does not answer the question.
 No status, title or warrant changes.
+
+## Note of 2026-12-08: Hurley (1994), read
+
+This bearing is from Hurley's 1994 British Academy lecture "Unity and
+Objectivity" ([LIT-tmpw84aa](../literature.d/LIT-tmpw84aa.md), read in full in [NOTE-tmppd0h7](../notes.d/NOTE-tmppd0h7.md), account
+[THEORY-tmpu3q7j](../theory.d/THEORY-tmpu3q7j.md)). It was read as a neighbour of her 2003 chapter [LIT-3738](../literature.d/LIT-3738.md),
+which was named here and could not be fetched. It is not a reading of the
+chapter.
+
+**A parallel, supporting the second contrast** (perspective against a
+representation of one). Hurley argues that what settles whether
+simultaneous conscious states are co-conscious cannot be more content: "In
+the absence of objective context, first-person or 'I' contents do not
+determine the unity of consciousness; they are just more contents for which
+the unity issue arises again" (p.61). A system's representation of itself
+as one experiencer therefore cannot by itself fix which states form one
+perspective. That is the question's point that a perspective and a
+representation of one come apart.
+
+**A parallel to the perspectival-target problem.** Her footnote 14 (p.71)
+imagines external mechanisms of integration that "might support a unified
+consciousness in some conditions but not others", a difference that
+"evidently could not be read off neuroanatomy". It is to be understood "in
+broadly functional terms" meeting "the relevant functional criteria (which
+remain to be specified!)". The lecture names the need for a criterion that
+is neither content nor anatomy. It offers none, so it does not answer the
+question. Whether the 2003 chapter supplies one, as dynamical organization
+or otherwise, is unread. [THEORY-tmpu3q7j](../theory.d/THEORY-tmpu3q7j.md) `bears_on` this question. No
+status changes.
+
+## Note of 2026-12-08: Godfrey-Smith (2020), review of Schechter, read
+
+Read as the neighbour of [LIT-3741](../literature.d/LIT-3741.md) (Godfrey-Smith 2021), which is
+Unfetched; the bearing is the review's ([LIT-tmp0aew4](../literature.d/LIT-tmp0aew4.md), [NOTE-tmpk5in0](../notes.d/NOTE-tmpk5in0.md),
+[THEORY-tmplzq1x](../theory.d/THEORY-tmplzq1x.md)), not the paper's. A parallel, no relation. The review
+lets the count of minds in one brain change with the information flow an
+experiment imposes, anatomy fixed: "If a mind is, roughly speaking, a
+pattern of activity, then it seems that it might come into being
+suddenly. In everyday life, a pattern of the right kind exists only in the
+activity of the whole, while in the experiment this pattern of activity
+divides into two instances." That is the perspectival-target problem met
+from the phenomenal side: the intervention chosen, lateralized
+presentation, changes the individuation. It offers no criterion for which
+pattern is "of the right kind". The question is unchanged.
+
+## Note of 2026-12-08: Downey (2016), read
+
+Downey's PhD thesis, [LIT-tmpdgpmu](../literature.d/LIT-tmpdgpmu.md), Chapter Four read in [NOTE-tmpglxer](../notes.d/NOTE-tmpglxer.md), as
+the neighbour of his 2017 paper [LIT-3746](../literature.d/LIT-3746.md) (Unfetched); the bearing is the
+thesis's, not the paper's. Account [THEORY-tmp7o4p0](../theory.d/THEORY-tmp7o4p0.md), which now bears on
+this question. A contrast, and background for the organizational half.
+
+- **The perspectival-target problem, in a case.** Downey's verdict on
+  split-brain patients depends on which regime is taken as the target:
+  everyday life, where he holds the perceptual field unified, or the
+  laboratory, which he treats as an intervention, "effectively equivalent
+  to the subject under-going a second (temporary) split-brain procedure"
+  (thesis p. 143). That is the choice of interventions and timescale this
+  question says must be justified independently; Downey justifies it by
+  ecological normality, not by the unity it yields, though everyday unity
+  is itself read from behaviour.
+- **A criterion of the organizational kind.** Hurley's test, as Downey
+  uses it (p. 130): deliberate, personal-level use of external cues is
+  "evidence that two separate centres of consciousness are engaged in
+  co-operation"; automatic use makes the cues part of one sub-personal
+  system. It is stated without report. The step from one sub-personal
+  system to one phenomenal field is taken by parity, not argued, so it
+  leaves the phenomenal half where it was.
+- **A criterion this question excludes.** Downey's theory requires the
+  occurrent exercise of sensorimotor skill for perceptual consciousness
+  (p. 45: a sleeper is not "occurrently exercising sensorimotor
+  knowledge"), the current coupling the grounding condition bars, and it
+  sets the envatted brain aside as question-begging (p. 220) rather than
+  covering it. Its claims are about perceptual consciousness only.
+
+The question is unchanged. The wording is the reader's (Claude, in this
+session).
+
+## Note of 2026-12-08: Hurley and Noë (2003), read
+
+[LIT-3754](../literature.d/LIT-3754.md), read in full in [NOTE-tmpuo5b0](../notes.d/NOTE-tmpuo5b0.md), account [THEORY-tmp6io3w](../theory.d/THEORY-tmp6io3w.md). A
+parallel that qualifies. The grounding paragraph above allows a criterion
+to require "the counterfactual sensorimotor organization of the
+interpreting system"; this paper is a worked account of that kind, but
+only of which character an experience has, not of whether there is
+experience, or a perspective, at all. Its comparative questions begin
+"assuming that there is something it is like for the agent" (p. 147), and
+the absolute gap is set aside (p. 132). So it speaks to neither half of
+the question as the note of 2026-10-22 divides it: not the organizational
+half, since it individuates no perspective, and not the phenomenal half,
+since it presupposes experience. Two points carry over. Its conditions are
+partly developmental: the agent must "explore and learn the new operative
+contingencies" (p. 158). Whether the know-how must be exercised now is
+left open ("It would be interesting to know what would happen if TMS were
+applied to visual cortex when no Braille reading activity by the subject
+is taking place", p. 158), so it does not settle whether its account meets
+the grounding condition; read as a learned space of "sensorimotor
+possibilities" (p. 150), it does. That phrase parallels the candidate
+above, an organization of possibilities as well as actual states (A7 §8).
+Its evidence is report, and it gives no verdict on firms or language
+models. [THEORY-tmp6io3w](../theory.d/THEORY-tmp6io3w.md) carries `bears_on` to this question. The question
+is unchanged.

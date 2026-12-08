@@ -205,6 +205,19 @@ characterization this claim uses ([TERM-094](../terms.d/TERM-094.md)) does not i
 organization's currency regime would be felt is [CLAIM-440](CLAIM-440.md)'s further step,
 which the record has not taken; it is not this claim's.
 
+## Note of 2026-12-08: Godfrey-Smith (2020), review of Schechter, read
+
+Read as the neighbour of [LIT-3741](../literature.d/LIT-3741.md) ([LIT-tmp0aew4](../literature.d/LIT-tmp0aew4.md), [NOTE-tmpk5in0](../notes.d/NOTE-tmpk5in0.md)).
+Background, no relation. The note of 2026-11-22 found the split brain
+unified "for action control, not affect". The review reports affect
+crossing the split: "A distressing stimulus shown to the nonverbal right
+hemisphere seems to affect the mood of the verbal left hemisphere as
+well", and reads it as possible partial unity, while agreeing that "the
+evidence for partial unity seems far from clear". That is affect shared
+across a divided brain, with whose experience it is left open; it does not
+separate functional affect from experience, which is what this claim
+needs. The claim is unchanged.
+
 ## Note of 2026-12-08: LEAD-112's second readings do not reach functional affect
 
 LEAD-112 names this claim among those it advances. Its second readings

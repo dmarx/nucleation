@@ -150,3 +150,65 @@ claim with an evaluative standard left open. At the owner's word of
 [QUESTION-464](../questions.d/QUESTION-464.md), which asks which procedure of evaluation fixes the
 purposes a whole's trajectory is said to diverge from; the exchange does
 not say. No change to this claim.
+
+## Note of 2026-12-08: García-Godínez (2024), read
+
+A qualification: a parallel on the negative half and a contrast on the
+positive half. García-Godínez (2024), [LIT-3736](../literature.d/LIT-3736.md), read in full in
+[NOTE-tmpibl46](../notes.d/NOTE-tmpibl46.md), his account [THEORY-tmp7rpxu](../theory.d/THEORY-tmp7rpxu.md). Institutional action needs
+no shared intention among the members who perform it, "John's intention
+to rule a trial ... need not be the same as the intention of Louise (the
+court registrar) to swear in the jury" (p. 18), and no caring (p. 21); it
+"cannot be analysed simply as agglomerations of individual actions"
+(p. 21). That is this claim's negative half.
+
+The positive half it does not carry. The paper anchors institutional
+action in members' "we-intentions towards acting according to their
+corresponding formal roles" (Th1, p. 14) and in rule-specified
+action-types (Th3, p. 19), with institutions designed so that people
+"keep acting on their roles" (p. 17). Nothing in it evolves apart from
+what members intend. Its "expectation" (p. 12) is one member's
+prediction that others conform, not an aggregate over members'
+intentions.
+
+So the reading does not `corroborate` this claim; [ARG-tmpvne69](../arguments.d/ARG-tmpvne69.md), Rejected,
+says why. Its cases, the jury trial among them, are where the claim's
+drift would have to be shown against a role-based rival. No status
+change.
+
+## Note of 2026-12-08: Browne (2018), read
+
+Not an objection. The exchange "Susan Hurley Themes" (A3) offered Browne
+(2018), [LIT-3747](../literature.d/LIT-3747.md), as a potential defeater for strong distributed-agency
+hypotheses, and its registration set it against this claim. Read in full
+([NOTE-tmpyw718](../notes.d/NOTE-tmpyw718.md)), it does not bear on the claim. Its "team" is each
+member's mode of reasoning from the team's payoffs (pp. 188-189), its
+question is whether adopting that mode is rational for the individual,
+and it says nothing of organized wholes or of mechanisms that fix a
+whole's operative intention. [ARG-tmpul9cd](../arguments.d/ARG-tmpul9cd.md) files the route as Rejected;
+A's objection itself is held as [CLAIM-tmpakngn](CLAIM-tmpakngn.md), which `objects_to` this
+claim. No change to this claim.
+
+## Note of 2026-12-08: Petersson (2017), read
+
+Background, no edge. Petersson (2017), [LIT-3727](../literature.d/LIT-3727.md), read in [NOTE-tmpsi67d](../notes.d/NOTE-tmpsi67d.md),
+works within mental individualism and sets group agents aside (fn. 3,
+p. 201), so it is not about a whole's operative intention. Its nearest
+contact is that a member's intention resting on expectations of the others'
+parts ("given beliefs about how others act upon their preferences on behalf
+of the group", §3, p. 205) can fail to reach the profile a team reasoner
+selects.
+
+## Note of 2026-12-08: Hurley (2003), read
+
+A parallel. [LIT-3763](../literature.d/LIT-3763.md) ([NOTE-tmp9nzcv](../notes.d/NOTE-tmp9nzcv.md)) holds that "lower-level rationality
+(or irrationality) may coexist with, or even explain, higher-level
+irrationality (or rationality)": a group "can behave irrationally as a
+unit, although the agents composing it are individually rational", and
+conversely (p. 164). That speaks to the gap between levels, not to a
+whole's operative intention or the mechanisms producing it, so it is not
+evidence for the claim as stated. Colman's reply (Response, section R8,
+[LIT-tmpoivqc](../literature.d/LIT-tmpoivqc.md)) runs parallel to the claim's grounds [THEORY-127](../theory.d/THEORY-127.md) and
+[THEORY-725](../theory.d/THEORY-725.md) for preferences rather than judgments: by Arrow's theorem
+"there can be no rational collective agency implementing the preferences
+of a group". No relation; no status change.
