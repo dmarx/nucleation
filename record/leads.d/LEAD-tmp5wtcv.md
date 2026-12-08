@@ -1,6 +1,6 @@
 ---
 status: Open
-title: 'Read a standard treatment of kinks and topological solitons for the general wording of THEORY-1507, beyond Tong''s BPS solitons at critical couplings'
+title: 'Read a standard treatment of kinks and topological solitons, beyond BPS solitons at critical couplings'
 version: 1
 stage: idea
 delegation: agent
@@ -24,7 +24,7 @@ summary: >-
   [LEAD-092](LEAD-092.md) is generic and does not name it.
 ---
 
-# LEAD-tmp5wtcv: Read a standard treatment of kinks and topological solitons for the general wording of [THEORY-1507](../theory.d/THEORY-1507.md), beyond Tong's BPS solitons at critical couplings
+# LEAD-tmp5wtcv: Read a standard treatment of kinks and topological solitons, beyond BPS solitons at critical couplings
 
 ## The plan
 

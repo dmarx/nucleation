@@ -1,6 +1,6 @@
 ---
 status: Open
-title: 'Build a version of CASE-116''s arm C with a stated cost of forming the rule, so that the archived rule''s saving is computed, not implied'
+title: 'Build a version of the slow-register case''s arm C with a stated cost of forming the rule, so that the archived rule''s saving is computed, not implied'
 version: 1
 stage: idea
 delegation: agent
@@ -24,7 +24,7 @@ summary: >-
   filed, and does not build this version.
 ---
 
-# LEAD-tmprsv24: Build a version of [CASE-116](../cases.d/CASE-116.md)'s arm C with a stated cost of forming the rule, so that the archived rule's saving is computed, not implied
+# LEAD-tmprsv24: Build a version of the slow-register case's arm C with a stated cost of forming the rule, so that the archived rule's saving is computed, not implied
 
 ## The plan
 

@@ -1,6 +1,6 @@
 ---
 status: Open
-title: 'Find a documented escalation with no release condition, built in or explicit, in a domain other than fire command, for CLAIM-465''s second case'
+title: 'Find a documented escalation with no release condition, built in or explicit, in a domain other than fire command'
 version: 1
 stage: idea
 delegation: agent
@@ -26,7 +26,7 @@ summary: >-
   (dmarx/nucleation#1063; curation entry of 2026-12-08, 192353).
 ---
 
-# LEAD-tmp2anmy: Find a documented escalation with no release condition, built in or explicit, in a domain other than fire command, for [CLAIM-465](../claims.d/CLAIM-465.md)'s second case
+# LEAD-tmp2anmy: Find a documented escalation with no release condition, built in or explicit, in a domain other than fire command
 
 ## The plan
 

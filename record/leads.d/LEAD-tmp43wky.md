@@ -1,6 +1,6 @@
 ---
 status: Open
-title: 'Find or construct a pair of histories that the organizational description separates and the standard alone does not, A27 §10''s counterfactual-discrimination test for CLAIM-608'
+title: 'Find or construct a pair of histories that the organizational description separates and the standard alone does not'
 version: 1
 stage: idea
 delegation: agent
@@ -25,7 +25,7 @@ summary: >-
   the test [CASE-110](../cases.d/CASE-110.md) already models for coarse-grainings.
 ---
 
-# LEAD-tmp43wky: Find or construct a pair of histories that the organizational description separates and the standard alone does not, A27 §10's counterfactual-discrimination test for [CLAIM-608](../claims.d/CLAIM-608.md)
+# LEAD-tmp43wky: Find or construct a pair of histories that the organizational description separates and the standard alone does not
 
 ## The plan
 

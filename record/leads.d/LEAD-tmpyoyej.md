@@ -1,6 +1,6 @@
 ---
 status: Open
-title: 'Simulate the cubic–quintic complex Ginzburg–Landau equation, or read the numerical work it rests on, for the four tests of THEORY-1548''s promote_when'
+title: 'Simulate the cubic–quintic complex Ginzburg–Landau equation, or read the numerical work it rests on, for the four tests its reading names'
 version: 1
 stage: idea
 delegation: agent
@@ -25,7 +25,7 @@ summary: >-
   192353), which found no LEAD for it.
 ---
 
-# LEAD-tmpyoyej: Simulate the cubic–quintic complex Ginzburg–Landau equation, or read the numerical work it rests on, for the four tests of [THEORY-1548](../theory.d/THEORY-1548.md)'s promote_when
+# LEAD-tmpyoyej: Simulate the cubic–quintic complex Ginzburg–Landau equation, or read the numerical work it rests on, for the four tests its reading names
 
 ## The plan
 
