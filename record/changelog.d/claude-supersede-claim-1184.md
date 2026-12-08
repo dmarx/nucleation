@@ -1,0 +1,1 @@
+**CLAIM-1184 is superseded by its negation, a new claim held at the owner's word.** CLAIM-1184 was the objection that standing to contest a harm matters only through the harm. The new claim says standing to contest a harm is not only a means against the harm: defeating it wrongs those affected even where actual and expected harm are matched. It rests on CLAIM-1155 and CLAIM-723.
