@@ -67,12 +67,12 @@ from the work, which is unread.
 
 ## Bearing on the record
 
-It bears on QUESTION-580, and is one of the works LEAD-399 sets against
-CLAIM-516. The cores do not admit a one-reaction case. Under the paper's
+It bears on [QUESTION-580](../questions.d/QUESTION-580.md), and is one of the works [LEAD-399](../leads.d/LEAD-399.md) sets against
+[CLAIM-516](../claims.d/CLAIM-516.md). The cores do not admit a one-reaction case. Under the paper's
 convention every core is a strongly connected cycle of at least two
-species, so the stoichiometric cores give no case that CLAIM-516 would not
+species, so the stoichiometric cores give no case that [CLAIM-516](../claims.d/CLAIM-516.md) would not
 count as closure. A case of that kind arises on the RAF side instead
-(CLAIM-1972). Corrected on 2026-12-08, with the statement, as THEORY-2631
+([CLAIM-1972](../claims.d/CLAIM-1972.md)). Corrected on 2026-12-08, with the statement, as [THEORY-2631](THEORY-2631.md)
 and the note of 2026-12-08 found.
 
 ## What it does not show

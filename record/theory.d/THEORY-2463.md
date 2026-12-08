@@ -59,7 +59,7 @@ work, which is unread.
 
 ## What it does not show
 
-That the work states it, until the work is read; whatever rests on it is as provisional as it is. The guarantees concern statistical queries on i.i.d. samples; their transfer to evaluating arguments or schemas is not shown. The written proofs of the moment-method transfer theorems (Theorems 9 and 10) rest on a moment lemma that is false as stated (CLAIM-1970). Whether Corollary 16's quadratic count goes through Theorem 10 is unchecked.
+That the work states it, until the work is read; whatever rests on it is as provisional as it is. The guarantees concern statistical queries on i.i.d. samples; their transfer to evaluating arguments or schemas is not shown. The written proofs of the moment-method transfer theorems (Theorems 9 and 10) rest on a moment lemma that is false as stated ([CLAIM-1970](../claims.d/CLAIM-1970.md)). Whether Corollary 16's quadratic count goes through Theorem 10 is unchecked.
 
 ## Note of 2026-12-08: Dwork et al. (2015), the STOC and NeurIPS companion papers, read
 
