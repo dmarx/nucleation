@@ -42,20 +42,20 @@ corroborates:
 bears_on:
 - QUESTION-580
 summary: >-
-  Blokhuis, Lacoste and Nghe (2020), LIT-3570, read in NOTE-tmp7mn5f from
+  Blokhuis, Lacoste and Nghe (2020), [LIT-3570](../literature.d/LIT-3570.md), read in [NOTE-tmp7mn5f](../notes.d/NOTE-tmp7mn5f.md) from
   the authors' HAL deposit. It corrects the expected reading
-  THEORY-2498, which had the smallest core a single reaction returning
+  [THEORY-2498](THEORY-2498.md), which had the smallest core a single reaction returning
   two copies of its reactant: under the paper's convention no core has a
   self-loop, and a self-catalysing species is a two-species cycle. It
-  corroborates CLAIM-516's "necessary, not sufficient" in a stochastic
-  setting (ARG-tmpby9ai). The wording is the assistant's (Claude, in this
+  corroborates [CLAIM-516](../claims.d/CLAIM-516.md)'s "necessary, not sufficient" in a stochastic
+  setting ([ARG-tmpby9ai](../arguments.d/ARG-tmpby9ai.md)). The wording is the assistant's (Claude, in this
   session); adopting it is the owner's call.
 ---
 <!-- inactive-ok-file: THEORY-2498 ARG-tmpby9ai — Proposed or new; the expected reading this one corrects, and the support judgement for the corroboration -->
 
 # THEORY-tmpxaahf: Minimal autocatalytic motifs are strongly connected cycles of five types, and their survival depends on rates and type
 
-Blokhuis, Lacoste and Nghe (2020), LIT-3570; read in NOTE-tmp7mn5f.
+Blokhuis, Lacoste and Nghe (2020), [LIT-3570](../literature.d/LIT-3570.md); read in [NOTE-tmp7mn5f](../notes.d/NOTE-tmp7mn5f.md).
 
 ## The account
 
@@ -75,14 +75,14 @@ more internal catalytic cycles survive higher failure rates (Fig. 3).
 
 ## Bearing on the record
 
-CLAIM-516: every core contains a cycle and none is guaranteed to survive,
+[CLAIM-516](../claims.d/CLAIM-516.md): every core contains a cycle and none is guaranteed to survive,
 which corroborates "a cycle is necessary and not sufficient" from a
 stochastic model the claim does not rest on. Its last clause, that a
 one-member cycle is not closure, is not tested by the cores: a
 self-catalysing species is the two-species Type I core of the species and
 its bound intermediate, and that second species is not a second constraint.
 
-QUESTION-580: on this account a catalyst is an allocatalytic cycle of
+[QUESTION-580](../questions.d/QUESTION-580.md): on this account a catalyst is an allocatalytic cycle of
 species, and RAF status depends on the level of description ("the level of
 description is critical in assessing whether a network is a RAF-set or
 not", SI D.5), so catalytic closure in Hordijk and Steel's sense is a

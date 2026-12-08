@@ -39,13 +39,13 @@ grounds:
 bears_on:
 - QUESTION-580
 summary: >-
-  Filed from LEAD-399's reading of Hordijk's restatement of the RAF
-  definition (LIT-tmprh06x, stand-in for LIT-3552), which counts food
+  Filed from [LEAD-399](../leads.d/LEAD-399.md)'s reading of Hordijk's restatement of the RAF
+  definition ([LIT-tmprh06x](../literature.d/LIT-tmprh06x.md), stand-in for [LIT-3552](../literature.d/LIT-3552.md)), which counts food
   molecules as catalysts and has no bar on a reaction catalysed by its
-  own product. It answers QUESTION-580 for the degenerate RAFs only: they
+  own product. It answers [QUESTION-580](../questions.d/QUESTION-580.md) for the degenerate RAFs only: they
   meet catalytic closure and fail organizational closure, the missing
   architecture being a second constraint. The interpretive step is
-  reading a RAF's catalyst as a constraint, which QUESTION-580 itself
+  reading a RAF's catalyst as a constraint, which [QUESTION-580](../questions.d/QUESTION-580.md) itself
   does. The wording is the assistant's (Claude, in this session);
   adopting it is the owner's call.
 ---
@@ -56,36 +56,36 @@ summary: >-
 ## The argument
 
 - **The RAF side.** By the definition as restated by Hordijk
-  (THEORY-tmpmatog), a set R′ is RAF if each reaction has at least one
+  ([THEORY-tmpmatog](../theory.d/THEORY-tmpmatog.md)), a set R′ is RAF if each reaction has at least one
   catalyst and all its reactants in the closure of the food set under R′,
   the closure computed regardless of catalysis. Take R′ = {f → p}, food
   {f}, catalysis (p, f → p). The closure of {f} is {f, p}; p catalyses the
   reaction and f is its reactant, so R′ is a RAF, irreducible. With
   catalysis (f, f → p) instead, the same holds. The RAF algorithm returns
-  both (CASE-tmpo6hrx).
+  both ([CASE-tmpo6hrx](../cases.d/CASE-tmpo6hrx.md)).
 - **The closure side.** Read the catalyst p as a constraint on the
-  conversion f → p, as QUESTION-580 does when it sets catalytic closure
+  conversion f → p, as [QUESTION-580](../questions.d/QUESTION-580.md) does when it sets catalytic closure
   against constraint closure. In the first RAF, p's production depends on
-  p alone: a one-member production cycle, which CLAIM-516 says satisfies
-  its necessary condition and is not closure, and which CLAIM-395 shows
+  p alone: a one-member production cycle, which [CLAIM-516](CLAIM-516.md) says satisfies
+  its necessary condition and is not closure, and which [CLAIM-395](CLAIM-395.md) shows
   cannot be closure, a closed set needing at least two constraints. In the
-  second, the constraint is food, supplied from outside: CLAIM-516's
+  second, the constraint is food, supplied from outside: [CLAIM-516](CLAIM-516.md)'s
   externally maintained case.
 - **So** catalytic closure, as Hordijk and Steel define it, is met by
   systems that fail organizational closure, and the missing architecture
   in these is a second constraint dependent on the first and the first on
-  it. This is one branch of QUESTION-580's "What would count as an
+  it. This is one branch of [QUESTION-580](../questions.d/QUESTION-580.md)'s "What would count as an
   answer", for the degenerate RAFs.
 
 ## What it does not say
 
 - Anything about RAFs whose catalysts are two or more mutually produced
-  molecules. Whether they meet closure turns on CLAIM-395's slow and fast
+  molecules. Whether they meet closure turns on [CLAIM-395](CLAIM-395.md)'s slow and fast
   dependences: each catalyst would have to be conserved at the time scale
   of the reaction it catalyses and produced at a slower one, and the RAF
   definition has no time scales. That remains open.
 - That the reading of a catalyst as a constraint is forced. Blokhuis,
-  Lacoste and Nghe (LIT-3570) write a catalyst as an allocatalytic cycle of
+  Lacoste and Nghe ([LIT-3570](../literature.d/LIT-3570.md)) write a catalyst as an allocatalytic cycle of
   species, and note that whether a network is a RAF depends on the level of
   description; on their convention a self-catalysing species is a
   two-species core, but its second species is the catalyst's bound

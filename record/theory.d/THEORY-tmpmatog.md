@@ -36,9 +36,9 @@ source:
 bears_on:
 - QUESTION-580
 summary: >-
-  Hordijk (2023), LIT-tmprh06x, read in NOTE-tmpqhuwn as the stand-in for
-  Hordijk and Steel (2004), LIT-3552, whose expected reading is
-  THEORY-2480. It confirms that reading's account at second hand and adds
+  Hordijk (2023), [LIT-tmprh06x](../literature.d/LIT-tmprh06x.md), read in [NOTE-tmpqhuwn](../notes.d/NOTE-tmpqhuwn.md) as the stand-in for
+  Hordijk and Steel (2004), [LIT-3552](../literature.d/LIT-3552.md), whose expected reading is
+  [THEORY-2480](THEORY-2480.md). It confirms that reading's account at second hand and adds
   that food molecules count as catalysts and that a RAF is structural, not
   dynamic. The wording is the assistant's (Claude, in this session);
   adopting it is the owner's call.
@@ -47,7 +47,7 @@ summary: >-
 
 # THEORY-tmpmatog: A RAF set is found by pruning to the largest set whose reactions all have food-generated reactants and catalysts
 
-Hordijk (2023), LIT-tmprh06x; read in NOTE-tmpqhuwn.
+Hordijk (2023), [LIT-tmprh06x](../literature.d/LIT-tmprh06x.md); read in [NOTE-tmpqhuwn](../notes.d/NOTE-tmpqhuwn.md).
 
 ## The account
 
@@ -61,15 +61,15 @@ the definition and the algorithm to Hordijk and Steel (2004). A RAF may be
 
 ## Bearing on the record
 
-On CLAIM-516's production graph, translated so that each capacity is made
+On [CLAIM-516](../claims.d/CLAIM-516.md)'s production graph, translated so that each capacity is made
 from food by a reaction its producers catalyse, the maxRAF is exactly the
 set of capacities with a production cycle among their ancestors
-(CLAIM-tmpq6a70). The RAF condition is CLAIM-516's necessary condition in
-structural form; CLAIM-516's proof that everything else decays is not in
+([CLAIM-tmpq6a70](../claims.d/CLAIM-tmpq6a70.md)). The RAF condition is [CLAIM-516](../claims.d/CLAIM-516.md)'s necessary condition in
+structural form; [CLAIM-516](../claims.d/CLAIM-516.md)'s proof that everything else decays is not in
 the RAF account.
 
-For QUESTION-580: a single reaction catalysed by its own product is a RAF,
-and so is one catalysed by food alone (CLAIM-tmptl3mq).
+For [QUESTION-580](../questions.d/QUESTION-580.md): a single reaction catalysed by its own product is a RAF,
+and so is one catalysed by food alone ([CLAIM-tmptl3mq](../claims.d/CLAIM-tmptl3mq.md)).
 
 ## What it does not show
 

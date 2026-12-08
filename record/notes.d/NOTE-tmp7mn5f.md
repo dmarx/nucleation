@@ -118,39 +118,39 @@ the autocatalysts actually amplify is a separate, kinetic question.
 
 ## Bearing on the record
 
-- **CLAIM-516, its last clause** (a one-member cycle is not closure).
-  LEAD-399 asked whether any core is a single species catalysing its own
+- **[CLAIM-516](../claims.d/CLAIM-516.md), its last clause** (a one-member cycle is not closure).
+  [LEAD-399](../leads.d/LEAD-399.md) asked whether any core is a single species catalysing its own
   production. None is, under the paper's convention: a core is strongly
   connected, without self-loops, and a catalyst cannot be reactant and
   product of one reaction, so the record's self-loop (B makes more B from
   food) is written A + B → AB → 2B, a two-species Type I core {B, AB}. The
   single-species autocatalytic loop survives only in the compact notation
   the paper sets aside (it cites Bagley et al.'s loop of n = 1). So the
-  minimal cores' count of species does not test CLAIM-516's clause: the
+  minimal cores' count of species does not test [CLAIM-516](../claims.d/CLAIM-516.md)'s clause: the
   second member of a Type I core is the catalyst's own bound intermediate,
   not a second constraint. This is a correction of the expected reading
-  THEORY-2498, which had the smallest type "a single reaction that
+  [THEORY-2498](../theory.d/THEORY-2498.md), which had the smallest type "a single reaction that
   consumes one copy of a species and returns two".
-- **CLAIM-516, "a cycle is necessary and not sufficient".** Corroborated
+- **[CLAIM-516](../claims.d/CLAIM-516.md), "a cycle is necessary and not sufficient".** Corroborated
   independently, in a stochastic setting: every core contains a cycle
   (Prop. 5) and is strongly connected, and a core goes extinct with
   certainty when its doubling probability is below one half (eq. S7). The
-  paper's "competition" between production and degradation is CLAIM-516's
-  rate dependence. ARG-tmpby9ai states this support.
-- **QUESTION-580.** Bears on it in two ways. The paper's warning that RAF
+  paper's "competition" between production and degradation is [CLAIM-516](../claims.d/CLAIM-516.md)'s
+  rate dependence. [ARG-tmpby9ai](../arguments.d/ARG-tmpby9ai.md) states this support.
+- **[QUESTION-580](../questions.d/QUESTION-580.md).** Bears on it in two ways. The paper's warning that RAF
   status depends on the level of description means catalytic closure in
   Hordijk and Steel's sense is not invariant under writing a catalytic step
   out in full, while the stoichiometric core is. And the record's
-  undecided mapping (LEAD-399: do capacities map onto species or onto
+  undecided mapping ([LEAD-399](../leads.d/LEAD-399.md): do capacities map onto species or onto
   catalysts?) has an answer on the paper's side: a catalyst is an
   allocatalytic cycle of species, so a constraint corresponds to a
   weight-symmetric cycle, not to a species. The paper does not discuss time
   scales, so it does not decide whether a core's allocatalysts are
-  conserved at the time scale of the steps they enable, which CLAIM-395
-  needs. See CLAIM-tmptl3mq for the RAF side.
-- **THEORY-2480** (the expected RAF reading). The paper confirms, at second
+  conserved at the time scale of the steps they enable, which [CLAIM-395](../claims.d/CLAIM-395.md)
+  needs. See [CLAIM-tmptl3mq](../claims.d/CLAIM-tmptl3mq.md) for the RAF side.
+- **[THEORY-2480](../theory.d/THEORY-2480.md)** (the expected RAF reading). The paper confirms, at second
   hand, the RAF definition, and adds the coarse-graining caveat.
-- **CLAIM-956 and CLAIM-958** (the closing-nucleus loop read as closure and
+- **[CLAIM-956](../claims.d/CLAIM-956.md) and [CLAIM-958](../claims.d/CLAIM-958.md)** (the closing-nucleus loop read as closure and
   as autocatalysis): background; autocatalysis in the paper's sense is
   checkable on a stoichiometric matrix, which those claims could be posed
   in.

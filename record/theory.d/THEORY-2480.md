@@ -78,12 +78,12 @@ raises.
 <!-- inactive-ok-block: THEORY-tmpmatog CLAIM-tmpq6a70 CLAIM-tmptl3mq — Proposed or new; the stand-in's account and the claims that use it -->
 
 The work itself is Unfetched (its one located copy is behind a Cloudflare
-challenge). Its author's 2023 restatement (LIT-tmprh06x, NOTE-tmpqhuwn,
-THEORY-tmpmatog) matches this account: the definition, food molecules
+challenge). Its author's 2023 restatement ([LIT-tmprh06x](../literature.d/LIT-tmprh06x.md), [NOTE-tmpqhuwn](../notes.d/NOTE-tmpqhuwn.md),
+[THEORY-tmpmatog](THEORY-tmpmatog.md)) matches this account: the definition, food molecules
 counting as catalysts, the pruning algorithm and the unique maxRAF. That is
 confirmation at second hand; the `promote_when` asks for a reading of the
 2004 work and is not met. The analogy in "Bearing on the record" holds
 exactly once the production graph is translated: the maxRAF is the set of
-capacities with a cycle among their ancestors (CLAIM-tmpq6a70). For
-QUESTION-580, a reaction catalysed by its own product is a RAF
-(CLAIM-tmptl3mq).
+capacities with a cycle among their ancestors ([CLAIM-tmpq6a70](../claims.d/CLAIM-tmpq6a70.md)). For
+[QUESTION-580](../questions.d/QUESTION-580.md), a reaction catalysed by its own product is a RAF
+([CLAIM-tmptl3mq](../claims.d/CLAIM-tmptl3mq.md)).

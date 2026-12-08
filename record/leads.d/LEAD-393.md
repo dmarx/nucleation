@@ -59,8 +59,8 @@ been looked for.
 ## Note of 2026-12-08: reaction-network readings for the comparison
 <!-- inactive-ok-block: THEORY-tmp5qru2 THEORY-tmpq73w6 THEORY-tmpxaahf THEORY-tmpmatog CLAIM-tmpq6a70 — Proposed or new; readings and the claim filed by a reading run of this date -->
 
-LEAD-399 read three of the formal works this lead names and a stand-in for
-the fourth (LIT-3552, Unfetched): THEORY-tmp5qru2, THEORY-tmpq73w6,
-THEORY-tmpxaahf, THEORY-tmpmatog. CLAIM-tmpq6a70 states how the record's
+[LEAD-399](LEAD-399.md) read three of the formal works this lead names and a stand-in for
+the fourth ([LIT-3552](../literature.d/LIT-3552.md), Unfetched): [THEORY-tmp5qru2](../theory.d/THEORY-tmp5qru2.md), [THEORY-tmpq73w6](../theory.d/THEORY-tmpq73w6.md),
+[THEORY-tmpxaahf](../theory.d/THEORY-tmpxaahf.md), [THEORY-tmpmatog](../theory.d/THEORY-tmpmatog.md). [CLAIM-tmpq6a70](../claims.d/CLAIM-tmpq6a70.md) states how the record's
 production-cycle result sits among them: its necessary condition is their
 structural condition, its extinction result is in none of them.

@@ -35,7 +35,7 @@ summary: >-
   the unique maximal RAF in polynomial time by repeatedly removing
   reactions that fail either condition. A RAF is a structural property:
   "although the RAF set is present topologically", it may take a waiting
-  time to be realized dynamically. Read as the stand-in for LIT-3552.
+  time to be realized dynamically. Read as the stand-in for [LIT-3552](LIT-3552.md).
 ---
 
 # LIT-tmprh06x: A Concise and Formal Definition of RAF Sets and the RAF Algorithm
@@ -57,8 +57,8 @@ Hordijk (2023), arXiv 2303.01809.
 
 ## Standing in the record
 
-Read on 2026-12-08 for LEAD-399 as the neighbour of Hordijk and Steel
-(2004), LIT-3552, which could not be fetched. It restates that paper's
+Read on 2026-12-08 for [LEAD-399](../leads.d/LEAD-399.md) as the neighbour of Hordijk and Steel
+(2004), [LIT-3552](LIT-3552.md), which could not be fetched. It restates that paper's
 definition and algorithm and its sub-quadratic average running time, and
 attributes them to it; it does not restate the 2004 paper's random polymer
 model or its numerical results.

@@ -60,7 +60,7 @@ and which side wins is a matter of rates the combinatorics does not see.
 
 ## Key results
 
-- **Definitions** (Def. 3.1, p. 8): a siphon, as in LIT-3567; critical, no
+- **Definitions** (Def. 3.1, p. 8): a siphon, as in [LIT-3567](../literature.d/LIT-3567.md); critical, no
   positive conservation law supported in the set; self-replicable, a
   pathway y →* y′ raising every member; drainable, one lowering every
   member.
@@ -99,32 +99,32 @@ and which side wins is a matter of rates the combinatorics does not see.
 
 ## Bearing on the record
 
-- **CLAIM-516.** In CLAIM-516's model written as a reaction network
+- **[CLAIM-516](../claims.d/CLAIM-516.md).** In [CLAIM-516](../claims.d/CLAIM-516.md)'s model written as a reaction network
   (catalytic production per edge, decay per capacity), every nonempty set is
   critical and drainable, since decay can lower anything and nothing is
   conserved. So Theorem 6.2 never applies, and the network is never
   persistent in the paper's all-rates sense: some choice of rates
-  extinguishes any of them, which is CLAIM-516's "a cycle is necessary and
+  extinguishes any of them, which is [CLAIM-516](../claims.d/CLAIM-516.md)'s "a cycle is necessary and
   not sufficient" in the paper's terms. A minimal siphon is
   self-replicable exactly when it contains a production cycle, a self-loop
-  included (CLAIM-tmpq6a70, checked in CASE-tmpo6hrx). So CLAIM-516's
+  included ([CLAIM-tmpq6a70](../claims.d/CLAIM-tmpq6a70.md), checked in [CASE-tmpo6hrx](../cases.d/CASE-tmpo6hrx.md)). So [CLAIM-516](../claims.d/CLAIM-516.md)'s
   necessary cycle is the paper's self-replicability, and its acyclic
   extinction is the case of a drainable siphon that is not self-replicable.
-  The paper proves no extinction theorem for that case; CLAIM-516 does,
+  The paper proves no extinction theorem for that case; [CLAIM-516](../claims.d/CLAIM-516.md) does,
   for its class. Theorem 5.3.3 does not apply to acyclic networks, which
   are not consistent (a capacity with no producer has decay and no
   production). The "competition" of Remark 6.4, left open, is the
-  question CLAIM-516 leaves to the rates and CASE-189 illustrates.
-- **THEORY-2504**, the expected reading, needs correction. Its title, that
+  question [CLAIM-516](../claims.d/CLAIM-516.md) leaves to the rates and [CASE-189](../cases.d/CASE-189.md) illustrates.
+- **[THEORY-2504](../theory.d/THEORY-2504.md)**, the expected reading, needs correction. Its title, that
   the sets which can go extinct together are autocatalytic, holds for
   consistent networks only (Theorem 5.3.3 with the proof of Theorem 6.2);
   in general the paper shows them drainable, which is weaker. Its
   persistence statement should read "no drainable siphon", not "no
-  autocatalytic siphon". And its bearing on CLAIM-516, that the structure
+  autocatalytic siphon". And its bearing on [CLAIM-516](../claims.d/CLAIM-516.md), that the structure
   by which a set sustains itself is the one by which it is lost together,
-  does not fit CLAIM-516's acyclic case, whose extinction sets are drained
+  does not fit [CLAIM-516](../claims.d/CLAIM-516.md)'s acyclic case, whose extinction sets are drained
   and not self-replicable.
-- **QUESTION-580.** Background: the paper's autocatalysis is a property of
+- **[QUESTION-580](../questions.d/QUESTION-580.md).** Background: the paper's autocatalysis is a property of
   species sets under consumption and production, and its catalysis (Section
   7) is enablement of a conversion, neither of which separates a catalyst
   conserved at the time scale of its reaction from a reactant. It gives no
@@ -142,6 +142,6 @@ and which side wins is a matter of rates the combinatorics does not see.
 ## Open questions
 
 When does self-replication "dominate" draining (Remark 6.4)? For
-CLAIM-516's class the answer is a rate threshold, as in CASE-189 and the
-two-cycle of CASE-tmpo6hrx (persisting at production rate 1.1 against decay
+[CLAIM-516](../claims.d/CLAIM-516.md)'s class the answer is a rate threshold, as in [CASE-189](../cases.d/CASE-189.md) and the
+two-cycle of [CASE-tmpo6hrx](../cases.d/CASE-tmpo6hrx.md) (persisting at production rate 1.1 against decay
 1, dying at 0.9).

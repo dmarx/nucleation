@@ -55,24 +55,24 @@ autocatalytic set shown to meet catalytic closure and fail organizational
 closure, with the missing architecture named: a boundary, a separation of
 time scales, regulation, or something else.
 
-## Note of 2026-12-08: the RAF definition, autocatalytic cores and siphons, read for LEAD-399
-<!-- inactive-ok-block: THEORY-tmpmatog THEORY-tmpxaahf THEORY-tmp5qru2 THEORY-tmpq73w6 CLAIM-tmptl3mq CLAIM-tmpq6a70 — Proposed or new; the readings and claims filed by the lead's run of this date -->
+## Note of 2026-12-08: the RAF definition, autocatalytic cores and siphons, read for [LEAD-399](../leads.d/LEAD-399.md)
+<!-- inactive-ok-block: THEORY-tmpmatog CLAIM-tmptl3mq — Proposed or new; the readings and claims filed by the lead's run of this date -->
 
 A partial answer, for the degenerate case. Hordijk's restatement of the RAF
-definition (THEORY-tmpmatog, standing in for LIT-3552, Unfetched) counts a
+definition ([THEORY-tmpmatog](../theory.d/THEORY-tmpmatog.md), standing in for [LIT-3552](../literature.d/LIT-3552.md), Unfetched) counts a
 single reaction catalysed by its own product as a RAF, and one catalysed by
 food alone; read with the catalyst as the constraint, neither is closure,
-since CLAIM-395 needs two constraints (CLAIM-tmptl3mq). So catalytic closure
+since [CLAIM-395](../claims.d/CLAIM-395.md) needs two constraints ([CLAIM-tmptl3mq](../claims.d/CLAIM-tmptl3mq.md)). So catalytic closure
 does not by itself bring organizational closure; the missing architecture
 in these cases is a second, mutually dependent constraint. Whether a RAF of
 two or more mutually catalysing members does turns on time scales the RAF
 definition lacks, and remains open.
 
-Blokhuis, Lacoste and Nghe (THEORY-tmpxaahf) add two qualifications: whether
+Blokhuis, Lacoste and Nghe ([THEORY-tmpxaahf](../theory.d/THEORY-tmpxaahf.md)) add two qualifications: whether
 a network is a RAF "is critical" on the level of description, and on their
 convention a catalyst is an allocatalytic cycle of species, which is one
 answer to the record's open choice between mapping constraints onto species
-or onto catalysts. Angeli, De Leenheer and Sontag (THEORY-tmp5qru2) and
-Deshpande and Gopalkrishnan (THEORY-tmpq73w6) are background here: their
-autocatalysis is stoichiometric and has no time scales. CLAIM-tmpq6a70
+or onto catalysts. Angeli, De Leenheer and Sontag ([THEORY-tmp5qru2](../theory.d/THEORY-tmp5qru2.md)) and
+Deshpande and Gopalkrishnan ([THEORY-tmpq73w6](../theory.d/THEORY-tmpq73w6.md)) are background here: their
+autocatalysis is stoichiometric and has no time scales. [CLAIM-tmpq6a70](../claims.d/CLAIM-tmpq6a70.md)
 states how the production-cycle result sits in both literatures.

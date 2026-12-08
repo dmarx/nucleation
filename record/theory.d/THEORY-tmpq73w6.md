@@ -41,8 +41,8 @@ corrects:
 bears_on:
 - QUESTION-580
 summary: >-
-  Deshpande and Gopalkrishnan (2014), LIT-3575, read in NOTE-tmp20goq
-  from arXiv 1309.3957v4. It corrects the expected reading THEORY-2504,
+  Deshpande and Gopalkrishnan (2014), [LIT-3575](../literature.d/LIT-3575.md), read in [NOTE-tmp20goq](../notes.d/NOTE-tmp20goq.md)
+  from arXiv 1309.3957v4. It corrects the expected reading [THEORY-2504](THEORY-2504.md),
   which had the sets that can go extinct together autocatalytic in
   general and persistence following from the absence of autocatalytic
   siphons: the paper proves them drainable, and autocatalytic only in
@@ -54,7 +54,7 @@ summary: >-
 
 # THEORY-tmpq73w6: Every minimal critical siphon is drainable or autocatalytic, and a network with no drainable siphon persists
 
-Deshpande and Gopalkrishnan (2014), LIT-3575; read in NOTE-tmp20goq.
+Deshpande and Gopalkrishnan (2014), [LIT-3575](../literature.d/LIT-3575.md); read in [NOTE-tmp20goq](../notes.d/NOTE-tmp20goq.md).
 
 ## The account
 
@@ -71,14 +71,14 @@ domination the authors "leave ... vague" (Remark 6.4, p. 20).
 
 ## Bearing on the record
 
-For CLAIM-516's model written as a reaction network (CLAIM-tmpq6a70): every
+For [CLAIM-516](../claims.d/CLAIM-516.md)'s model written as a reaction network ([CLAIM-tmpq6a70](../claims.d/CLAIM-tmpq6a70.md)): every
 set is critical and drainable, so the paper's persistence theorem never
 applies and no such network is persistent for all rates; a minimal siphon is
-self-replicable exactly when it contains a production cycle. CLAIM-516's
+self-replicable exactly when it contains a production cycle. [CLAIM-516](../claims.d/CLAIM-516.md)'s
 necessary cycle is self-replicability; its acyclic extinction is the
 drainable, non-self-replicable case, for which the paper proves no
 extinction; and its "not sufficient" is the paper's open competition,
-which for CLAIM-516's class is settled by a rate threshold (CASE-189).
+which for [CLAIM-516](../claims.d/CLAIM-516.md)'s class is settled by a rate threshold ([CASE-189](../cases.d/CASE-189.md)).
 
 ## What it does not show
 

@@ -84,14 +84,14 @@ reactions they constrain ([CLAIM-395](../claims.d/CLAIM-395.md)), and a Petri ne
 catalysts from reactants unless the net is written to.
 
 ## Note of 2026-12-08: what the run did
-<!-- inactive-ok-block: THEORY-tmp5qru2 THEORY-tmpq73w6 THEORY-tmpxaahf THEORY-tmpmatog CLAIM-tmpq6a70 CLAIM-tmptl3mq ARG-tmpm6r3x ARG-tmpby9ai THEORY-2480 THEORY-2498 THEORY-2504 THEORY-2507 — Proposed, Rejected or new; entries filed or checked by the lead's run of this date -->
+<!-- inactive-ok-block: THEORY-tmp5qru2 THEORY-tmpq73w6 THEORY-tmpxaahf THEORY-tmpmatog — Proposed, Rejected or new; entries filed or checked by the lead's run of this date -->
 
-Run on branch claude/lead-399-readings. Read: LIT-3567 (arXiv preprint, in
-full; NOTE-tmpy5u9i, THEORY-tmp5qru2), LIT-3575 (arXiv v4; NOTE-tmp20goq,
-THEORY-tmpq73w6), LIT-3570 (the authors' HAL deposit, Europe PMC having
-answered HTTP 500; NOTE-tmp7mn5f, THEORY-tmpxaahf). LIT-3552 is Unfetched:
+Run on branch claude/lead-399-readings. Read: [LIT-3567](../literature.d/LIT-3567.md) (arXiv preprint, in
+full; [NOTE-tmpy5u9i](../notes.d/NOTE-tmpy5u9i.md), [THEORY-tmp5qru2](../theory.d/THEORY-tmp5qru2.md)), [LIT-3575](../literature.d/LIT-3575.md) (arXiv v4; [NOTE-tmp20goq](../notes.d/NOTE-tmp20goq.md),
+[THEORY-tmpq73w6](../theory.d/THEORY-tmpq73w6.md)), [LIT-3570](../literature.d/LIT-3570.md) (the authors' HAL deposit, Europe PMC having
+answered HTTP 500; [NOTE-tmp7mn5f](../notes.d/NOTE-tmp7mn5f.md), [THEORY-tmpxaahf](../theory.d/THEORY-tmpxaahf.md)). [LIT-3552](../literature.d/LIT-3552.md) is Unfetched:
 its one located copy is behind a Cloudflare challenge; its stand-in,
-Hordijk (2023), LIT-tmprh06x, was read (NOTE-tmpqhuwn, THEORY-tmpmatog).
+Hordijk (2023), [LIT-tmprh06x](../literature.d/LIT-tmprh06x.md), was read ([NOTE-tmpqhuwn](../notes.d/NOTE-tmpqhuwn.md), [THEORY-tmpmatog](../theory.d/THEORY-tmpmatog.md)).
 
 The lead's question, per work:
 
@@ -99,27 +99,27 @@ The lead's question, per work:
   converse direction (what vanishes is a siphon), and its sufficient
   condition never applies with turnover, as the lead expected.
 - **Deshpande and Gopalkrishnan**: neither proves nor contradicts; their
-  self-replicable siphon is CLAIM-516's cycle, their open "competition" is
+  self-replicable siphon is [CLAIM-516](../claims.d/CLAIM-516.md)'s cycle, their open "competition" is
   its "not sufficient", and their persistence theorem never applies.
 - **Blokhuis, Lacoste and Nghe**: corroborates "necessary, not sufficient"
-  (ARG-tmpby9ai); does not test the one-member clause, since no core has a
+  ([ARG-tmpby9ai](../arguments.d/ARG-tmpby9ai.md)); does not test the one-member clause, since no core has a
   self-loop under their convention (the lead's third bullet).
 - **Hordijk and Steel, via Hordijk (2023)**: the maxRAF of the translated
-  system is exactly CLAIM-516's set of capacities with a cycle among their
-  ancestors; structural, not dynamic. ARG-tmpm6r3x (Rejected): the
-  literature does not prove CLAIM-516.
+  system is exactly [CLAIM-516](../claims.d/CLAIM-516.md)'s set of capacities with a cycle among their
+  ancestors; structural, not dynamic. [ARG-tmpm6r3x](../arguments.d/ARG-tmpm6r3x.md) (Rejected): the
+  literature does not prove [CLAIM-516](../claims.d/CLAIM-516.md).
 
 The correspondence the lead proposed holds for production that vanishes
 only when every producer does (siphons are exactly the ancestor-closed
-sets) and one way for production needing every producer (CLAIM-tmpq6a70,
-CASE-tmpo6hrx, scratch/studies/lead-399/). QUESTION-580 gets a partial
-answer for degenerate RAFs (CLAIM-tmptl3mq). Three expected readings were
-checked: THEORY-2507 is confirmed and its `promote_when` met; THEORY-2504
-and THEORY-2498 are corrected by the new readings; THEORY-2480 is
+sets) and one way for production needing every producer ([CLAIM-tmpq6a70](../claims.d/CLAIM-tmpq6a70.md),
+[CASE-tmpo6hrx](../cases.d/CASE-tmpo6hrx.md), scratch/studies/lead-399/). [QUESTION-580](../questions.d/QUESTION-580.md) gets a partial
+answer for degenerate RAFs ([CLAIM-tmptl3mq](../claims.d/CLAIM-tmptl3mq.md)). Three expected readings were
+checked: [THEORY-2507](../theory.d/THEORY-2507.md) is confirmed and its `promote_when` met; [THEORY-2504](../theory.d/THEORY-2504.md)
+and [THEORY-2498](../theory.d/THEORY-2498.md) are corrected by the new readings; [THEORY-2480](../theory.d/THEORY-2480.md) is
 confirmed at second hand only.
 
-What remains: a copy of LIT-3552 (the owner may supply one); the mapping of
+What remains: a copy of [LIT-3552](../literature.d/LIT-3552.md) (the owner may supply one); the mapping of
 capacities onto species or catalysts, which the run fixed one way and
 flagged; and whether a RAF of two or more mutually catalysing members can
-meet CLAIM-395's slow and fast dependences. Status and stage are the
+meet [CLAIM-395](../claims.d/CLAIM-395.md)'s slow and fast dependences. Status and stage are the
 owner's.

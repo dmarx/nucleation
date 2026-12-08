@@ -80,25 +80,25 @@ the level of catalysis needed for RAFs to appear, or its simulations.
 
 ## Bearing on the record
 
-- **THEORY-2480** (the expected reading of Hordijk and Steel 2004): its
+- **[THEORY-2480](../theory.d/THEORY-2480.md)** (the expected reading of Hordijk and Steel 2004): its
   statement matches this note's definition and algorithm, including food
   molecules as catalysts. This is a confirmation at second hand: the
   expected reading's `promote_when` asks for a reading of the 2004 work,
   which this is not.
-- **CLAIM-516.** Translate its production graph into a reaction system in
+- **[CLAIM-516](../claims.d/CLAIM-516.md).** Translate its production graph into a reaction system in
   which each capacity is made from food by a reaction catalysed by its
   producers. The maxRAF is then exactly the set of capacities with a
-  production cycle among their ancestors (CLAIM-tmpq6a70, proved there and
-  checked in CASE-tmpo6hrx): the RAF algorithm computes the set CLAIM-516
+  production cycle among their ancestors ([CLAIM-tmpq6a70](../claims.d/CLAIM-tmpq6a70.md), proved there and
+  checked in [CASE-tmpo6hrx](../cases.d/CASE-tmpo6hrx.md)): the RAF algorithm computes the set [CLAIM-516](../claims.d/CLAIM-516.md)
   does not rule out. The algorithm is structural, so it proves nothing about
-  decay, which is what CLAIM-516 adds; the record's summary that the result
+  decay, which is what [CLAIM-516](../claims.d/CLAIM-516.md) adds; the record's summary that the result
   is "known in substance from autocatalytic-set theory" is right about the
   structure and not about the dynamics.
-- **QUESTION-580.** A single reaction catalysed by its own product, f → p
+- **[QUESTION-580](../questions.d/QUESTION-580.md).** A single reaction catalysed by its own product, f → p
   catalysed by p, is a RAF (an iRAF of one reaction), and so is a reaction
-  catalysed only by a food molecule. The first is CLAIM-516's one-member
+  catalysed only by a food molecule. The first is [CLAIM-516](../claims.d/CLAIM-516.md)'s one-member
   cycle, the second its externally maintained case; neither is closure in
-  CLAIM-395's sense. CLAIM-tmptl3mq states the consequence for the
+  [CLAIM-395](../claims.d/CLAIM-395.md)'s sense. [CLAIM-tmptl3mq](../claims.d/CLAIM-tmptl3mq.md) states the consequence for the
   question.
 
 ## Limitations

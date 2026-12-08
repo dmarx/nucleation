@@ -40,9 +40,9 @@ source:
 bears_on:
 - QUESTION-580
 summary: >-
-  Angeli, De Leenheer and Sontag (2007), LIT-3567, read in NOTE-tmpy5u9i
+  Angeli, De Leenheer and Sontag (2007), [LIT-3567](../literature.d/LIT-3567.md), read in [NOTE-tmpy5u9i](../notes.d/NOTE-tmpy5u9i.md)
   from the arXiv preprint q-bio/0608019v2. The account adds to the
-  expected reading THEORY-2507, whose sufficient condition it confirms,
+  expected reading [THEORY-2507](THEORY-2507.md), whose sufficient condition it confirms,
   the necessary side that holds without conservation (Props. 5.4 and
   5.5), which is the part that applies to networks with turnover. The
   wording is the assistant's (Claude, in this session); adopting it is
@@ -52,7 +52,7 @@ summary: >-
 
 # THEORY-tmp5qru2: The species that vanish together at a limit of a reaction network form a siphon, which once emptied stays empty
 
-Angeli, De Leenheer and Sontag (2007), LIT-3567; read in NOTE-tmpy5u9i.
+Angeli, De Leenheer and Sontag (2007), [LIT-3567](../literature.d/LIT-3567.md); read in [NOTE-tmpy5u9i](../notes.d/NOTE-tmpy5u9i.md).
 
 ## The account
 
@@ -73,16 +73,16 @@ The first two need no conservation law and no bound on solutions.
 
 ## Bearing on the record
 
-Applied to CLAIM-516's model written as a reaction network
-(CLAIM-tmpq6a70): the capacities that vanish at a limit point form a
+Applied to [CLAIM-516](../claims.d/CLAIM-516.md)'s model written as a reaction network
+([CLAIM-tmpq6a70](../claims.d/CLAIM-tmpq6a70.md)): the capacities that vanish at a limit point form a
 siphon, and with production that vanishes only as every producer does,
 siphons are the ancestor-closed sets. So extinction can only take a set of
-capacities together with all their producers. CLAIM-516 proves the other
+capacities together with all their producers. [CLAIM-516](../claims.d/CLAIM-516.md) proves the other
 direction, that a capacity with no cycle among its ancestors vanishes. The
 sufficient condition never applies to a model with turnover, since decay
 leaves no conserved quantity.
 
-For QUESTION-580 it gives the formal sense of a loss that cannot be undone
+For [QUESTION-580](../questions.d/QUESTION-580.md) it gives the formal sense of a loss that cannot be undone
 from inside: an emptied siphon, refillable only by a reaction from outside
 it.
 
@@ -91,6 +91,6 @@ it.
 - That a cycle among the ancestors suffices, or anything else about which
   siphons are emptied; that is the rates' business.
 - Anything for time-varying rates or rates that are only continuous, which
-  CLAIM-516 allows.
+  [CLAIM-516](../claims.d/CLAIM-516.md) allows.
 - Anything about catalysis as distinct from consumption: a catalyst is
   simply a reactant that is also a product.

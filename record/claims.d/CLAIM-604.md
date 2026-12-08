@@ -199,7 +199,7 @@ In the exchange "Individuation, Possibility, and Disposition" (2026-11-06 to 07;
 A parallel, no edge. Angeli, De Leenheer and Sontag prove that a set is a
 siphon, every reaction producing a member consuming one, exactly when the
 state with the set absent cannot be left: "once emptied a siphon will never
-be full again" (NOTE-tmpy5u9i, THEORY-tmp5qru2). A structure repaired at a
+be full again" ([NOTE-tmpy5u9i](../notes.d/NOTE-tmpy5u9i.md), [THEORY-tmp5qru2](../theory.d/THEORY-tmp5qru2.md)). A structure repaired at a
 rate proportional to its intact share has, written as a reaction network,
 its intact parts as a siphon that does not contain the supply, so the
 outage after which restoring the supply does not relight it is the

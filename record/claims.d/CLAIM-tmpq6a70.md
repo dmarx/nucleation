@@ -49,14 +49,14 @@ grounds:
 bears_on:
 - QUESTION-580
 summary: >-
-  Filed from LEAD-399's readings of Angeli, De Leenheer and Sontag
-  (LIT-3567), Deshpande and Gopalkrishnan (LIT-3575) and Hordijk's
-  restatement of the RAF algorithm (LIT-tmprh06x), checking the
+  Filed from [LEAD-399](../leads.d/LEAD-399.md)'s readings of Angeli, De Leenheer and Sontag
+  ([LIT-3567](../literature.d/LIT-3567.md)), Deshpande and Gopalkrishnan ([LIT-3575](../literature.d/LIT-3575.md)) and Hordijk's
+  restatement of the RAF algorithm ([LIT-tmprh06x](../literature.d/LIT-tmprh06x.md)), checking the
   correspondence the lead proposed (a siphon is an ancestor-closed set),
   which holds for "or" production and only one way for "and" production.
   It answers the lead's question for the two persistence papers: neither
-  proves nor contradicts CLAIM-516; both meet it at its necessary
-  condition. Proofs below; checked numerically in CASE-tmpo6hrx. The
+  proves nor contradicts [CLAIM-516](CLAIM-516.md); both meet it at its necessary
+  condition. Proofs below; checked numerically in [CASE-tmpo6hrx](../cases.d/CASE-tmpo6hrx.md). The
   wording is the assistant's (Claude, in this session); adopting it is the
   owner's call.
 ---
@@ -66,10 +66,10 @@ summary: >-
 
 ## The translation
 
-CLAIM-516's capacities c₁, …, cₙ become species C₁, …, Cₙ. Production of
+[CLAIM-516](CLAIM-516.md)'s capacities c₁, …, cₙ become species C₁, …, Cₙ. Production of
 cᵢ by its parents j becomes, under **"or" production**, one catalytic
 reaction C_j → C_j + C_i per edge, so that Pᵢ = Σⱼ kⱼᵢcⱼ vanishes only when
-every parent does, which is CLAIM-516's hypothesis read literally; under
+every parent does, which is [CLAIM-516](CLAIM-516.md)'s hypothesis read literally; under
 **"and" production**, one reaction Σⱼ C_j → Σⱼ C_j + C_i, vanishing when
 any parent does, which also meets it. Each capacity decays, C_i → 0. A
 catalyst appears as both reactant and product, as in both papers'
@@ -80,7 +80,7 @@ formalisms.
 1. **Siphons are ancestor-closed sets ("or").** The reactions that produce
    Cᵢ are its production reactions, one per parent, each consuming (and
    returning) that parent; decay produces nothing. A set Z is a siphon
-   (THEORY-tmp5qru2) iff every reaction producing a member consumes a
+   ([THEORY-tmp5qru2](../theory.d/THEORY-tmp5qru2.md)) iff every reaction producing a member consumes a
    member, iff every parent of every member is in Z. Under "and"
    production the single reaction producing Cᵢ consumes all its parents, so
    Z is a siphon iff every member with a parent has some parent in Z;
@@ -91,7 +91,7 @@ formalisms.
    critical, and Angeli, De Leenheer and Sontag's Theorems 1 and 2 never
    apply. Decay reactions lower any chosen set, so every set is drainable,
    and Deshpande and Gopalkrishnan's Theorem 6.2 never applies
-   (THEORY-tmpq73w6).
+   ([THEORY-tmpq73w6](../theory.d/THEORY-tmpq73w6.md)).
 3. **A minimal siphon is self-replicable iff it holds a cycle ("or").** With
    dilution, the production reaction of Cᵢ can fire whenever Cᵢ has a parent,
    adding eᵢ and returning the catalyst; nothing else raises Cᵢ. So a set is
@@ -101,7 +101,7 @@ formalisms.
    capacity without a self-loop, that is, when it contains a cycle.
 4. **The maxRAF is the cycle-ancestry set.** Translate each capacity into a
    reaction f → cᵢ from the food f, catalysed by cᵢ's parents. The food's
-   closure contains every cᵢ whatever the catalysis (THEORY-tmpmatog), so
+   closure contains every cᵢ whatever the catalysis ([THEORY-tmpmatog](../theory.d/THEORY-tmpmatog.md)), so
    the RAF algorithm removes rᵢ exactly when none of cᵢ's parents' reactions
    remains, and returns the largest set in which every member has a parent
    in the set. Every capacity with a cycle among its ancestors has a parent
@@ -110,25 +110,25 @@ formalisms.
    parents backward inside any set where every member has one must, in a
    finite graph, close a cycle among each member's ancestors. So the maxRAF
    is exactly that set.
-5. **What follows for CLAIM-516.** CLAIM-516's necessary condition, a cycle
+5. **What follows for [CLAIM-516](CLAIM-516.md).** [CLAIM-516](CLAIM-516.md)'s necessary condition, a cycle
    among the ancestors, is the RAF condition and, for minimal siphons,
    self-replicability. Its extinction of everything else is proved by
-   CLAIM-516 and by neither literature: Angeli, De Leenheer and Sontag prove
+   [CLAIM-516](CLAIM-516.md) and by neither literature: Angeli, De Leenheer and Sontag prove
    only the converse direction (what vanishes is a siphon, so takes its
    producers along), and Deshpande and Gopalkrishnan prove no extinction
    at all. Its "a cycle is necessary and not sufficient" is their Remark
    6.4's open "competition between extinction and autocatalytic growth",
-   settled in CLAIM-516's class by a rate threshold (CASE-189; the
-   two-cycle of CASE-tmpo6hrx).
+   settled in [CLAIM-516](CLAIM-516.md)'s class by a rate threshold ([CASE-189](../cases.d/CASE-189.md); the
+   two-cycle of [CASE-tmpo6hrx](../cases.d/CASE-tmpo6hrx.md)).
 
 ## What it does not say
 
 - That the translation is the only one. Production that consumes its
   producer, or catalysts written as separate species with bound
-  intermediates (Blokhuis, Lacoste and Nghe's convention, LIT-3570), gives
+  intermediates (Blokhuis, Lacoste and Nghe's convention, [LIT-3570](../literature.d/LIT-3570.md)), gives
   other networks; and the record's open choice between mapping capacities
-  onto species or onto catalysts (LEAD-399) is not settled here.
-- Anything about time-varying decay rates, which CLAIM-516 allows and the
+  onto species or onto catalysts ([LEAD-399](../leads.d/LEAD-399.md)) is not settled here.
+- Anything about time-varying decay rates, which [CLAIM-516](CLAIM-516.md) allows and the
   reaction-network results do not.
-- That RAF theory or siphon theory "proves" CLAIM-516: they share its
+- That RAF theory or siphon theory "proves" [CLAIM-516](CLAIM-516.md): they share its
   structure, not its dynamics.

@@ -35,14 +35,14 @@ draws_on:
 bears_on:
 - QUESTION-580
 summary: >-
-  Run on 2026-12-08 for LEAD-399 by scratch/studies/lead-399/crn_check.py
+  Run on 2026-12-08 for [LEAD-399](../leads.d/LEAD-399.md) by scratch/studies/lead-399/crn_check.py
   (tested by test_crn_check.py; output in crn_check_results.json; seed
   399), CPU, numpy and scipy, about ten seconds. It checks by enumeration
   and linear programming the definitions of Angeli, De Leenheer and Sontag
   (siphon, P-semiflow), Deshpande and Gopalkrishnan (critical, drainable,
-  self-replicable) and Hordijk (the RAF algorithm) on CLAIM-516's model,
+  self-replicable) and Hordijk (the RAF algorithm) on [CLAIM-516](../claims.d/CLAIM-516.md)'s model,
   and runs the mass-action dynamics with a crowding term 2C → C to bound
-  them. A check of CLAIM-tmpq6a70's proofs on small cases, not a proof.
+  them. A check of [CLAIM-tmpq6a70](../claims.d/CLAIM-tmpq6a70.md)'s proofs on small cases, not a proof.
   The wording is the assistant's (Claude, in this session); adopting it is
   the owner's call.
 ---
@@ -52,9 +52,9 @@ summary: >-
 
 ## Set-up
 
-CLAIM-516's capacities are written as species. Production is a catalytic
+[CLAIM-516](../claims.d/CLAIM-516.md)'s capacities are written as species. Production is a catalytic
 reaction C_j → C_j + C_i for each production edge j → i ("or" production:
-Pᵢ = Σⱼ kⱼᵢcⱼ, vanishing only when every producer does, CLAIM-516's
+Pᵢ = Σⱼ kⱼᵢcⱼ, vanishing only when every producer does, [CLAIM-516](../claims.d/CLAIM-516.md)'s
 hypothesis read literally), or one reaction Σⱼ C_j → Σⱼ C_j + C_i needing
 every producer ("and" production, vanishing when any producer does). Each
 capacity decays, C_i → 0, and for the runs also crowds, 2C_i → C_i. Random
@@ -81,12 +81,12 @@ are each returned as RAFs.
 
 ## What it shows and does not
 
-It confirms on small cases the correspondences that CLAIM-tmpq6a70 proves:
+It confirms on small cases the correspondences that [CLAIM-tmpq6a70](../claims.d/CLAIM-tmpq6a70.md) proves:
 the record's ancestor-closed sets are Angeli, De Leenheer and Sontag's
 siphons (under "or" production only), its production cycle is Deshpande
 and Gopalkrishnan's self-replicability and Hordijk and Steel's RAF
 condition, and its model never meets either paper's persistence condition.
-It illustrates CLAIM-516: acyclic graphs die whatever the production rate,
+It illustrates [CLAIM-516](../claims.d/CLAIM-516.md): acyclic graphs die whatever the production rate,
 and a cycle persists or not with the rate. Random graphs of this size and
 one seed are not a proof, and the runs are finite-time: "extinct" means
 every amount below 10⁻⁶ at time 400.

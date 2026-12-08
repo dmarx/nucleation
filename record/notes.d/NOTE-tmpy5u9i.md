@@ -94,39 +94,39 @@ supported inside it guarantees.
 
 ## Bearing on the record
 
-- **CLAIM-516** (persistent capacities need a production cycle). Written as
+- **[CLAIM-516](../claims.d/CLAIM-516.md)** (persistent capacities need a production cycle). Written as
   a reaction network, with one catalytic reaction per production edge and a
-  decay reaction per capacity, CLAIM-516's model has no P-semiflow at all:
+  decay reaction per capacity, [CLAIM-516](../claims.d/CLAIM-516.md)'s model has no P-semiflow at all:
   each decay column forces the conserved weight of its species to zero. So
-  Theorem 2 never applies to it, as LEAD-399 expected, and Theorem 1 says
+  Theorem 2 never applies to it, as [LEAD-399](../leads.d/LEAD-399.md) expected, and Theorem 1 says
   nothing either. What does apply is Proposition 5.4, which holds without
   conservation: the capacities that vanish at a limit point form a siphon.
   With production that vanishes only when every producer does, the siphons
-  are exactly the ancestor-closed sets (CLAIM-tmpq6a70, checked in
-  CASE-tmpo6hrx), so the paper proves that whatever vanishes takes its
-  producers with it. That is the converse direction to CLAIM-516, which
+  are exactly the ancestor-closed sets ([CLAIM-tmpq6a70](../claims.d/CLAIM-tmpq6a70.md), checked in
+  [CASE-tmpo6hrx](../cases.d/CASE-tmpo6hrx.md)), so the paper proves that whatever vanishes takes its
+  producers with it. That is the converse direction to [CLAIM-516](../claims.d/CLAIM-516.md), which
   proves that whatever has no cycle among its ancestors vanishes. Neither
-  result implies the other. The paper also does not cover CLAIM-516's
+  result implies the other. The paper also does not cover [CLAIM-516](../claims.d/CLAIM-516.md)'s
   time-varying turnover rates dᵢ(t), and it asks real-analytic rates where
-  CLAIM-516 asks continuous ones.
+  [CLAIM-516](../claims.d/CLAIM-516.md) asks continuous ones.
 - **"No basal production" is a siphon condition.** In the same translation,
   the set of all capacities is a siphon exactly when nothing is produced
-  from outside, which is CLAIM-516's hypothesis. Proposition 5.5 is then the
+  from outside, which is [CLAIM-516](../claims.d/CLAIM-516.md)'s hypothesis. Proposition 5.5 is then the
   statement that the all-zero state cannot be left, the externally
   maintained case being the one where it can.
-- **CLAIM-604** (an outage after which restoring the supply does not
+- **[CLAIM-604](../claims.d/CLAIM-604.md)** (an outage after which restoring the supply does not
   relight). A parallel, no edge: in a structure whose repair needs its own
   intact share, the intact parts form a siphon that does not contain the
   supply, and Proposition 5.5 is the reaction-network form of "restoring
   the supply does not relight it".
-- **THEORY-2507**, the expected reading of this work, is confirmed in
+- **[THEORY-2507](../theory.d/THEORY-2507.md)**, the expected reading of this work, is confirmed in
   substance, and its `promote_when` is met: Theorem 2 is a structural
   sufficient condition, independent of the rate constants within the
   paper's class of kinetics. Two corrections: the paper's kinetics are
   general monotone ones, not only "positive kinetics in a broad class" of
   mass-action type; and its claim that extinction runs along a siphon
   (Prop. 5.4) needs no boundedness.
-- **QUESTION-580**: background only. The paper does not mention
+- **[QUESTION-580](../questions.d/QUESTION-580.md)**: background only. The paper does not mention
   catalysis or autocatalysis.
 
 ## Limitations
@@ -144,4 +144,4 @@ supported inside it guarantees.
 
 What decides persistence when a siphon carries no conservation law, as
 every siphon of a network with turnover does. Deshpande and Gopalkrishnan
-(LIT-3575) take this up.
+([LIT-3575](../literature.d/LIT-3575.md)) take this up.

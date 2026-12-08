@@ -26,10 +26,10 @@ line:
 - distributed-agency
 summary: >-
   A support judgement made when Blokhuis, Lacoste and Nghe (2020),
-  LIT-3570, was read for LEAD-399 (NOTE-tmp7mn5f). The corroborates edge
-  from THEORY-tmpxaahf to CLAIM-516 is for the "necessary, not
+  [LIT-3570](../literature.d/LIT-3570.md), was read for [LEAD-399](../leads.d/LEAD-399.md) ([NOTE-tmp7mn5f](../notes.d/NOTE-tmp7mn5f.md)). The corroborates edge
+  from [THEORY-tmpxaahf](../theory.d/THEORY-tmpxaahf.md) to [CLAIM-516](../claims.d/CLAIM-516.md) is for the "necessary, not
   sufficient" clause only. Proposed: the paper's setting (dilute,
-  first-order, branching-process survival) differs from CLAIM-516's
+  first-order, branching-process survival) differs from [CLAIM-516](../claims.d/CLAIM-516.md)'s
   deterministic one, and whether that difference matters is the owner's
   call. The wording is the assistant's (Claude, in this session);
   adopting it is the owner's call.
@@ -46,7 +46,7 @@ needs a cycle. "Stoichiometric conditions do not guarantee that
 autocatalysts within motifs amplify": a Type I cycle is extinguished with
 certainty when its doubling probability falls below one half (eq. S7), and
 "Viability results from a competition between reactions that produce
-autocatalysts and side-reactions such as degradation". That is CLAIM-516's
+autocatalysts and side-reactions such as degradation". That is [CLAIM-516](../claims.d/CLAIM-516.md)'s
 "a cycle is necessary and not sufficient", reached in a different model.
 
 ## Critical questions
@@ -57,10 +57,10 @@ autocatalysts and side-reactions such as degradation". That is CLAIM-516's
   half is not: a model in which any autocatalytic cycle persisted would
   contradict it, and the paper's threshold is a computed result.
 - **Does it tell the hypothesis apart from its rivals?** The rival is that
-  structure decides persistence. The paper, like CLAIM-516 and Deshpande
-  and Gopalkrishnan's open competition (THEORY-tmpq73w6), puts the
+  structure decides persistence. The paper, like [CLAIM-516](../claims.d/CLAIM-516.md) and Deshpande
+  and Gopalkrishnan's open competition ([THEORY-tmpq73w6](../theory.d/THEORY-tmpq73w6.md)), puts the
   decision in the rates.
 - **Scope.** The model is stochastic and dilute, with chemostatted food;
-  CLAIM-516's is deterministic, with turnover. The paper says nothing about
+  [CLAIM-516](../claims.d/CLAIM-516.md)'s is deterministic, with turnover. The paper says nothing about
   acyclic architectures (they are not autocatalytic and not studied), and
-  its cores do not test the one-member clause (NOTE-tmp7mn5f).
+  its cores do not test the one-member clause ([NOTE-tmp7mn5f](../notes.d/NOTE-tmp7mn5f.md)).
