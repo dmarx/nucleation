@@ -195,7 +195,7 @@ No status changes.
 ## Note of 2026-12-08: a gene-driven active material, read
 
 Silverman et al. (2026) ([LIT-2233](../literature.d/LIT-2233.md), read in full; [THEORY-tmpqa4cr](../theory.d/THEORY-tmpqa4cr.md)),
-read in the transient-support lead's run (LEAD-025), is a parallel, not a
+read in the transient-support lead's run ([LEAD-025](../leads.d/LEAD-025.md)), is a parallel, not a
 molecular instance of the model. A microtubule active material becomes
 independent of its founding production, the gene expression that made the
 motors, but not of what feeds it: active flow runs on a supplied energy

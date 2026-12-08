@@ -41,7 +41,7 @@ source:
 bears_on:
 - QUESTION-398
 summary: >-
-  Koseska, Volkov and Kurths (2013), LIT-2234, skimmed in NOTE-tmpcg4ae
+  Koseska, Volkov and Kurths (2013), [LIT-2234](../literature.d/LIT-2234.md), skimmed in [NOTE-tmpcg4ae](../notes.d/NOTE-tmpcg4ae.md)
   from the authors' personal copy: the paradigm of §2 (pp. 176–177), the
   OD and AD sections read, and the summary (pp. 193–194). The sharp edge:
   the review's results are bifurcation diagrams in the coupling strength;
@@ -52,7 +52,7 @@ summary: >-
 
 ## Source
 
-Koseska, Volkov and Kurths (2013), LIT-2234, read in NOTE-tmpcg4ae.
+Koseska, Volkov and Kurths (2013), [LIT-2234](../literature.d/LIT-2234.md), read in [NOTE-tmpcg4ae](../notes.d/NOTE-tmpcg4ae.md).
 
 ## What was actually shown
 
@@ -80,7 +80,7 @@ did not coexist with oscillation.
   drop in coupling depends on where the units are.
 - **Nothing about lasting loss.** The models have no slow capacity
   variable, so a quench cannot wear the capacity down however long it
-  lasts. That is suppression, not atrophy (CASE-225's terms).
+  lasts. That is suppression, not atrophy ([CASE-225](../cases.d/CASE-225.md)'s terms).
 - **Nothing about control or legitimacy.** "Stabilization control" (p.
   175) is the review's engineering word; which unit or party governs is
   not its question.

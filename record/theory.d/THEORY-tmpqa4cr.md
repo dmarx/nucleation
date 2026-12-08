@@ -44,7 +44,7 @@ bears_on:
 - QUESTION-398
 - QUESTION-399
 summary: >-
-  Silverman et al. (2026), LIT-2233, read in full in NOTE-tmpi0v6j from the
+  Silverman et al. (2026), [LIT-2233](../literature.d/LIT-2233.md), read in full in [NOTE-tmpi0v6j](../notes.d/NOTE-tmpi0v6j.md) from the
   publisher's open-access PDF. A material that makes its own motors but not
   its own energy or filaments, and whose flow does not feed back on the
   expression that makes the motors: it assembles and persists while a
@@ -56,8 +56,8 @@ summary: >-
 
 ## Source
 
-Silverman, Zerbib, Garenne, Aharoni, Noireaux and Tayar (2026), LIT-2233,
-read in NOTE-tmpi0v6j.
+Silverman, Zerbib, Garenne, Aharoni, Noireaux and Tayar (2026), [LIT-2233](../literature.d/LIT-2233.md),
+read in [NOTE-tmpi0v6j](../notes.d/NOTE-tmpi0v6j.md).
 
 ## What was actually shown
 

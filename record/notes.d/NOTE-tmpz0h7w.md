@@ -119,10 +119,10 @@ withdrawal matter to the record:
 
 1. **The capacity was the unit's throughout.** The oscillator oscillates
    with or without input; the input only moved a parameter. That is
-   CLAIM-600's condition that the support "left the work to the party",
+   [CLAIM-600](../claims.d/CLAIM-600.md)'s condition that the support "left the work to the party",
    in the cleanest form a model can give.
 2. **The learned frequency is held by indifference, not maintenance.**
-   Nothing restores ω and nothing decays it. That is CLAIM-602's model at
+   Nothing restores ω and nothing decays it. That is [CLAIM-602](../claims.d/CLAIM-602.md)'s model at
    μ = 0, where disuse costs nothing; any later input, noise included,
    moves ω again, which the paper shows only for the chaotic case, where
    the input "kicked" ω out of a narrow basin (p. 276). (The point about
@@ -134,25 +134,25 @@ withdrawal matter to the record:
    "Individuation, Possibility, and Disposition" (A12) between transient
    entrainment and a lasting change. A's description of the work holds.
 
-- **QUESTION-398** (independence of the intervention that established
+- **[QUESTION-398](../questions.d/QUESTION-398.md)** (independence of the intervention that established
   it). Evidence of a limit case: a partial organization (the learned
   frequency) is independent of its establishing input at once, because
   the unit already ran on its own and the input set only a parameter with
   no decay.
-- **CLAIM-600.** Consistent with its conditions, and no test of them:
+- **[CLAIM-600](../claims.d/CLAIM-600.md).** Consistent with its conditions, and no test of them:
   persistence after withdrawal is assured by construction, so the case
   cannot tell a self-sustaining process from slow reversion; there is no
   reversion at all.
-- **CLAIM-602.** The μ = 0 boundary, which the claim's scope ("decays
+- **[CLAIM-602](../claims.d/CLAIM-602.md).** The μ = 0 boundary, which the claim's scope ("decays
   with disuse") excludes.
-- **CLAIM-616** (synchronization as a laboratory), Proposed: a parallel.
+- **[CLAIM-616](../claims.d/CLAIM-616.md)** (synchronization as a laboratory), Proposed: a parallel.
   Forcing for support, entrainment for dependence, and learning as the
   route by which the forcing leaves something behind.
-- **CLAIM-606** (three ways a localized structure persists), Proposed: a
+- **[CLAIM-606](../claims.d/CLAIM-606.md)** (three ways a localized structure persists), Proposed: a
   parallel. The oscillation persists by an internal balance needing no
   supply, and the frequency by neutral stability, a route the claim does
   not list.
-- **CASE-225** (the forced Stuart–Landau oscillator): a complement. Its
+- **[CASE-225](../cases.d/CASE-225.md)** (the forced Stuart–Landau oscillator): a complement. Its
   withdrawal of the drive alone ends a damped unit's output and leaves a
   self-sustained unit's capacity; this paper adds a slow variable that the
   drive moves, so withdrawal can leave a change behind.

@@ -737,7 +737,7 @@ Silverman et al. (2026) ([LIT-2233](../literature.d/LIT-2233.md), read in full; 
 which A offered at A20 section 7 of the exchange "Individuation,
 Possibility, and Disposition" as a platform where control parameters become
 internal variables, was read in the transient-support lead's run
-(LEAD-025). A's reading is borne out and sharpened: the material separates
+([LEAD-025](../leads.d/LEAD-025.md)). A's reading is borne out and sharpened: the material separates
 a fast mechanical rate from a slow gene-expression rate by construction,
 and the slow layer carries a further regulatory layer (CI repression, PRC1
 cross-linking) that governs the motor supply. The motor concentration,

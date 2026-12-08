@@ -134,7 +134,7 @@ No status changes.
 ## Note of 2026-12-08: a gene-driven active material that does not close the loop, read
 
 Silverman et al. (2026) ([LIT-2233](../literature.d/LIT-2233.md), read in full; [THEORY-tmpqa4cr](../theory.d/THEORY-tmpqa4cr.md)),
-read in the transient-support lead's run (LEAD-025), is a negative
+read in the transient-support lead's run ([LEAD-025](../leads.d/LEAD-025.md)), is a negative
 instance of the question's most demanding step. Cell-free gene expression
 inside a microtubule sheet makes the sheet's own motors, cross-linkers and
 regulators, and gene circuits program steady, arrested, pulsed and ~30 min

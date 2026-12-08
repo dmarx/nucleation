@@ -119,7 +119,7 @@ oscillation, and adaptive capacities.
 ## Note of 2026-12-08: three synchronization and active-matter primaries, read
 
 Three primaries behind this claim's laboratory were read in the
-transient-support lead's run (LEAD-025), each a parallel that fits the
+transient-support lead's run ([LEAD-025](../leads.d/LEAD-025.md)), each a parallel that fits the
 claim's framing without testing it.
 
 - **Koseska, Volkov and Kurths (2013)** ([LIT-2234](../literature.d/LIT-2234.md), read in part;

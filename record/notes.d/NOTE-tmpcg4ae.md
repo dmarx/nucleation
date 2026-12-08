@@ -119,18 +119,18 @@ returns the capacity to oscillate. For OD the return is not guaranteed by
 the parameter alone, since limit cycles and OD coexist over a range:
 which one the units sit in depends on where they are.
 
-- **CASE-225 and CLAIM-602 (suppression against disuse decay).** The
+- **[CASE-225](../cases.d/CASE-225.md) and [CLAIM-602](../claims.d/CLAIM-602.md) (suppression against disuse decay).** The
   review confirms A's gloss in the exchange "Individuation, Possibility,
   and Disposition", A12, that AD and OD are distinct mechanisms, and its
   models carry no slow capacity variable: quenching here is suppression,
-  not atrophy. That matches CASE-225's withdrawal of drive and control,
-  and leaves CLAIM-602's disuse decay outside these models.
-- **CLAIM-616 (synchronization as an organizational laboratory).**
+  not atrophy. That matches [CASE-225](../cases.d/CASE-225.md)'s withdrawal of drive and control,
+  and leaves [CLAIM-602](../claims.d/CLAIM-602.md)'s disuse decay outside these models.
+- **[CLAIM-616](../claims.d/CLAIM-616.md) (synchronization as an organizational laboratory).**
   Proposed. A parallel: coupling that quenches is a control held by the
   relation, not by either unit, which fits the claim's "driven and
   suppressed oscillator". The review frames AD as "stabilization control"
   and OD as a source of differentiation; it says nothing of legitimacy.
-- **CLAIM-606 (three ways a localized structure persists).** Proposed.
+- **[CLAIM-606](../claims.d/CLAIM-606.md) (three ways a localized structure persists).** Proposed.
   A contrast only: OD's coexistence of a steady state and a limit cycle
   is a bistability whose history decides the state, which is the kind of
   case in which only an intervention tells the routes apart.

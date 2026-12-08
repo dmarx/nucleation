@@ -181,7 +181,7 @@ No status change.
 
 ## Note of 2026-12-08: the adaptive-oscillator and gene-driven active-matter primaries, read
 
-Two primaries were read in the transient-support lead's run (LEAD-025).
+Two primaries were read in the transient-support lead's run ([LEAD-025](../leads.d/LEAD-025.md)).
 
 - **Righetti, Buchli and Ijspeert (2006)** ([LIT-2237](../literature.d/LIT-2237.md), read;
   [THEORY-tmp2von5](../theory.d/THEORY-tmp2von5.md)) is a clean limit case. A self-sustained oscillator

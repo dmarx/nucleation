@@ -248,7 +248,7 @@ assistant's (Claude, in this session).
 ## Note of 2026-12-08: a gene-driven active material in which the three come apart, read
 
 Silverman et al. (2026) ([LIT-2233](../literature.d/LIT-2233.md), read in full; [THEORY-tmpqa4cr](../theory.d/THEORY-tmpqa4cr.md),
-Proposed), read in the transient-support lead's run (LEAD-025), is an
+Proposed), read in the transient-support lead's run ([LEAD-025](../leads.d/LEAD-025.md)), is an
 experimental instance of the claim's distinction. A microtubule sheet
 powered by cell-free gene expression assembles (alignment, buckling,
 active turbulence), persists while a supplied energy stock lasts (flow

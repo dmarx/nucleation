@@ -116,7 +116,7 @@ Rerun on 2026-11-25 by the assistant, a session other than the filer's, in the r
 ## Note of 2026-12-08: the oscillation-quenching and adaptive-oscillator primaries, read
 
 Two works this case named were read in the transient-support lead's run
-(LEAD-025).
+([LEAD-025](../leads.d/LEAD-025.md)).
 
 - **Koseska, Volkov and Kurths (2013), the oscillation-quenching review
   the case cites** ([LIT-2234](../literature.d/LIT-2234.md), read in part; [THEORY-tmpwicv1](../theory.d/THEORY-tmpwicv1.md)). The DOI the

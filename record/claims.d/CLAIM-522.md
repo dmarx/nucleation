@@ -309,7 +309,7 @@ the assistant's (Claude, in this session).
 Koseska, Volkov and Kurths (2013) ([LIT-2234](../literature.d/LIT-2234.md), read in part;
 [THEORY-tmpwicv1](../theory.d/THEORY-tmpwicv1.md)), the review behind the suppression row of the
 exchange's regime table, was read in the transient-support lead's run
-(LEAD-025). It confirms that coupling quenches oscillation by two distinct
+([LEAD-025](../leads.d/LEAD-025.md)). It confirms that coupling quenches oscillation by two distinct
 mechanisms, amplitude death and oscillation death, and that the quenched
 state is held by the coupling with no slow capacity variable, so the output
 alone does not reveal whether the capacity is present or suppressed, only an

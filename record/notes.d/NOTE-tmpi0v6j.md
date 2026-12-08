@@ -136,32 +136,32 @@ active state is not needed for it to persist for a while, and its
 persistence is spending a stock, not maintaining itself: nothing in the
 material replaces the motors or the energy.
 
-- **CLAIM-597 (independent of founders, never of feeders).** A parallel,
+- **[CLAIM-597](../claims.d/CLAIM-597.md) (independent of founders, never of feeders).** A parallel,
   not a case: the material becomes independent of its founding
   production (the gene expression that made the motors) but not of what
   feeds it (the energy stock). Flow decays once the stock is spent, as
   the claim's e^(−dt) predicts, though no run here measures the decay.
-- **QUESTION-398 (independence of the establishing intervention).**
+- **[QUESTION-398](../questions.d/QUESTION-398.md) (independence of the establishing intervention).**
   Evidence: the active state becomes independent of the expression that
   established it, for a few hours, while still depending on a supplied
   flux it cannot renew. The timescale separation the paper names
   (expression sets when; ATP sets how long) is the question's
   distinction between formation and maintenance, shown in one system.
-- **QUESTION-399 (when a nucleus becomes self-maintaining).** A negative
+- **[QUESTION-399](../questions.d/QUESTION-399.md) (when a nucleus becomes self-maintaining).** A negative
   instance: the material never closes the loop. It makes its own motors
   but not its own energy or filaments, and the flow it generates does not
   feed back on the expression that makes the motors (Supplementary Fig.
   3). So it assembles and persists without producing the constraints that
-  would regenerate it, which is CLAIM-566's distinction exactly.
-- **CLAIM-566 (assembly, persistence, regeneration differ).** The clearest
+  would regenerate it, which is [CLAIM-566](../claims.d/CLAIM-566.md)'s distinction exactly.
+- **[CLAIM-566](../claims.d/CLAIM-566.md) (assembly, persistence, regeneration differ).** The clearest
   bearing. The sheet assembles, persists while a stock lasts, and does not
   regenerate: the three come apart in one experiment.
-- **CLAIM-603 (the supply, not the loss, decides dependency).** Proposed.
+- **[CLAIM-603](../claims.d/CLAIM-603.md) (the supply, not the loss, decides dependency).** Proposed.
   A parallel only, not evidence: the supply here is one-way and set at
   assembly, and when it ends the activity ends; the material has no way to
   turn to another source. That is the one-way supply the claim contrasts
   with reciprocity. (The connection is the reader's, not the authors'.)
-- **CLAIM-478 (rate differences make structure).** The paper separates
+- **[CLAIM-478](../claims.d/CLAIM-478.md) (rate differences make structure).** The paper separates
   rates by hand: fast mechanics, slow gene expression. A's reading in the
   exchange (A20, §7) offered it as a platform where control parameters
   (motor concentration) become internal variables; the reading bears that

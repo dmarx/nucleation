@@ -239,7 +239,7 @@ No status change.
 
 ## Note of 2026-12-08: the oscillation-quenching and adaptive-oscillator primaries, read
 
-Two primaries were read in the transient-support lead's run (LEAD-025),
+Two primaries were read in the transient-support lead's run ([LEAD-025](../leads.d/LEAD-025.md)),
 both parallels to the claim's point that thresholds appear on every route,
 so that only withdrawing the supply tells which route a structure is on.
 

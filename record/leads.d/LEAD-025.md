@@ -119,8 +119,8 @@ route on 2026-12-08: OpenAlex shows no open-access copy of either, and
 their recorded hosts (USAID, FANTA and UNT for the synthesis; Cambridge
 and the author's Princeton site for Ahmed) are all already recorded as
 blocked or refused, so neither was retried. They stay as they are. The
-works this lead's earlier runs tried without reaching a copy (LIT-2221,
-LIT-2140, LIT-2225, LIT-2176, LIT-2145, LIT-2179, LIT-2227, LIT-2599) were
+works this lead's earlier runs tried without reaching a copy ([LIT-2221](../literature.d/LIT-2221.md),
+[LIT-2140](../literature.d/LIT-2140.md), [LIT-2225](../literature.d/LIT-2225.md), [LIT-2176](../literature.d/LIT-2176.md), [LIT-2145](../literature.d/LIT-2145.md), [LIT-2179](../literature.d/LIT-2179.md), [LIT-2227](../literature.d/LIT-2227.md), [LIT-2599](../literature.d/LIT-2599.md)) were
 left untouched. The lead's own question, whether the line's primaries hold
 a withdrawal episode meeting [CLAIM-600](../claims.d/CLAIM-600.md)'s conditions, still has no
 positive instance: the three read here give a suppression with no decay, a

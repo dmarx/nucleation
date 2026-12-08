@@ -36,7 +36,7 @@ source:
 bears_on:
 - QUESTION-398
 summary: >-
-  Righetti, Buchli and Ijspeert (2006), LIT-2237, read in NOTE-tmpz0h7w
+  Righetti, Buchli and Ijspeert (2006), [LIT-2237](../literature.d/LIT-2237.md), read in [NOTE-tmpz0h7w](../notes.d/NOTE-tmpz0h7w.md)
   from the SciSpace copy of the published version. Retention after
   withdrawal is stated in the introduction (p. 270) and follows from the
   rule, since ω̇ = 0 when F = 0. The sharp edge: no run in the paper
@@ -47,7 +47,7 @@ summary: >-
 
 ## Source
 
-Righetti, Buchli and Ijspeert (2006), LIT-2237, read in NOTE-tmpz0h7w.
+Righetti, Buchli and Ijspeert (2006), [LIT-2237](../literature.d/LIT-2237.md), read in [NOTE-tmpz0h7w](../notes.d/NOTE-tmpz0h7w.md).
 
 ## What was actually shown
 

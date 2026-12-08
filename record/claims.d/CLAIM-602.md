@@ -305,7 +305,7 @@ the passage is not evidence for the model.
 ## Note of 2026-12-08: the oscillation-quenching and adaptive-oscillator primaries, read
 
 Two works from the suppression material were read in the transient-support
-lead's run (LEAD-025), and both land at the claim's boundary rather than
+lead's run ([LEAD-025](../leads.d/LEAD-025.md)), and both land at the claim's boundary rather than
 inside it.
 
 - **Koseska, Volkov and Kurths (2013)** ([LIT-2234](../literature.d/LIT-2234.md), read in part;

@@ -564,7 +564,7 @@ No status changes.
 ## Note of 2026-12-08: the adaptive-oscillator and gene-driven active-matter primaries, read
 
 Two of the line's primaries were read in the transient-support lead's run
-(LEAD-025); neither supplies the withdrawal episode the claim's conditions
+([LEAD-025](../leads.d/LEAD-025.md)); neither supplies the withdrawal episode the claim's conditions
 need to be tested, and one comes close.
 
 - **Righetti, Buchli and Ijspeert (2006)** ([LIT-2237](../literature.d/LIT-2237.md), read;
