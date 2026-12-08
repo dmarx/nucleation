@@ -156,3 +156,14 @@ Tronick.
   paradigms and to measures of coordination but proposes no test.
 - How do breakdowns and repairs over many encounters change individual
   capacities, the developmental route the authors name?
+
+## Note of 2026-12-08: Jurgens and Kirchhoff (2019), read
+
+Background. Jurgens and Kirchhoff (2019, LIT-tmp7t5yh, read in
+NOTE-tmpc5vbt) build an enactive account of social cognition on the same
+programme (De Jaegher, Di Paolo and Gallagher 2010; Fuchs and De Jaegher
+2009) without citing this paper, and add a metaphysics of constitution:
+"diachronic constitution", which they count "a species of causation" (n. 9,
+ms. p. 6). It answers neither open question above: it proposes no
+measurement that would show an interaction, rather than its participants,
+sustaining a pattern.

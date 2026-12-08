@@ -115,3 +115,15 @@ object. The reported result is that it depends on both partners searching.
   model ([LIT-601](../literature.d/LIT-601.md)), whose phase-transition account is [THEORY-069](THEORY-069.md).
 - The enactive autonomy it applies to social encounters is the same group's
   ([LIT-566](../literature.d/LIT-566.md)).
+
+## Note of 2026-12-08: Jurgens and Kirchhoff (2019), read
+
+LIT-tmp7t5yh, read in full in NOTE-tmpc5vbt. A parallel from the same
+programme, not evidence toward promote_when. It restates the interaction's
+autonomy as engagement "starting to acquire a momentum of its own" (ms.
+p. 7, after De Jaegher et al. 2010) and dyadic emotion regulation as "a
+process of the ensemble" (p. 14). Its cases are reported (the still-face
+experiment; matched affect "30% of the time", Fuchs and De Jaegher 2009,
+p. 14) and none holds the individuals' capacities fixed. It does not cite
+De Jaegher and Di Paolo (2007). The wording is the reader's (Claude, in
+this session).

@@ -167,3 +167,21 @@ says they cannot for realization at a time, so [LEAD-tmpru4se](../leads.d/LEAD-t
 the other four. Kirchhoff and Kiverstein is the opposing view to read: a
 contrast, not evidence, so no relation is written. The wording is the
 assistant's (Claude, in this session).
+
+## Note of 2026-12-08: Jurgens and Kirchhoff (2019), read
+
+LIT-tmp7t5yh, read in full in NOTE-tmpc5vbt. A parallel, consistent with
+this claim and not evidence for it, so no relation is written. The
+"diachronic constitution" the 2026-12-08 note above set against this claim
+is, in its 2019 statement, "a species of causation, i.e., constitutive
+causation" (n. 9, ms. p. 6): a dependence through time, called causal,
+which is this claim's reading 1. The paper also pairs scale with time
+scale, "macroscale processes ... exist over a longer timescale than
+microscale events" (p. 7; n. 10), as part 3 does, but does not conclude
+that the verdict of constitution is relative to resolution. Its bet that
+"interventionism ... or mutual manipulation" settles the constitutive
+relation (n. 12, p. 9) is compatible with this claim only because its
+constitution is diachronic; read synchronically it is the view this claim
+denies. None of the defeated_if conditions is met. QUESTION-tmpm1lkd's note
+of the same date records the concession. The wording is the reader's
+(Claude, in this session).

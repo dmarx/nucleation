@@ -200,3 +200,16 @@ population. The case illustrates the claim; being unrun, it does not ground
 it. No status change. A tension the owner should resolve is recorded in the
 case: [LEAD-051](../leads.d/LEAD-051.md)'s one-line "what would count" reads the opposite labelling of
 support from the owner-accepted [QUESTION-086](../questions.d/QUESTION-086.md) note on which this claim turns.
+
+## Note of 2026-12-08: Jurgens and Kirchhoff (2019), read
+
+LIT-tmp7t5yh, read in full in NOTE-tmpc5vbt. A contrast the paper does not
+address: having argued that social interaction constitutes social
+cognition, the authors leave the criterion open and place their "bet on
+how to determine what makes up the constitutive relation" on
+"interventionism (Kirchhoff & Meyer 2017; Meyer 2018) or mutual
+manipulation (Kaplan 2012; Kirchhoff 2017)" (n. 12, ms. p. 9). On this
+claim, mutual manipulability would place an interaction partner inside or
+outside the system only through a parthood clause the experiments
+presuppose. No relation is written; the paper argues neither way. The
+wording is the reader's (Claude, in this session).

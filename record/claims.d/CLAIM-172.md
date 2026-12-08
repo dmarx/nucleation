@@ -245,3 +245,15 @@ A parallel, no edge. In Augustsson and colleagues' adaptive network
 themselves into a mutually entrained cluster and a desynchronized group;
 the cluster carries a collective frequency neither group's members have
 alone. It does not test the claim's sufficiency.
+
+## Note of 2026-12-08: Jurgens and Kirchhoff (2019), read
+
+LIT-tmp7t5yh, read in full in NOTE-tmpc5vbt. A parallel. Facing Adams and
+Aizawa's pendulums, Jurgens and Kirchhoff concede that coupled dancers stay
+"ontologically distinct" and say only that "the activity of the two agents
+co-constitute one another in the sense of reciprocally causing the ongoing
+and temporally extended act of dancing" (ms. p. 9). This claim's route,
+individuating a new system by a collective variable without inferring
+parthood in the members, is the one that passage approaches without taking:
+the paper names no collective variable. No relation is written. The wording
+is the reader's (Claude, in this session).

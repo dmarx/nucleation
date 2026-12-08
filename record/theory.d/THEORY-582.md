@@ -107,3 +107,19 @@ part of a process. None of the counter-cases is of that kind.
   thesis ([THEORY-512](THEORY-512.md)) rests on parity instead.
 - **Mereology.** It offers no account of parthood for processes; it only
   blocks one route to it ([NOTE-368](../notes.d/NOTE-368.md), Bearing on the record).
+
+## Note of 2026-12-08: Jurgens and Kirchhoff (2019), read
+
+LIT-tmp7t5yh, read in full in NOTE-tmpc5vbt. A contrast that leaves this
+account standing. Jurgens and Kirchhoff answer the coupling-constitution
+fallacy with Hurley (2010, LIT-tmp6s6qr, unread): it assumes "that only
+constitutive factors are internal to an organism and causal factors are
+external to organism" (n. 13, ms. p. 12). This account does not need that
+assumption: its counter-cases, the thermostat's strip and the kidney, are
+not internal/external splits. The authors concede the missing premise is
+not supplied: "we do not explicitly address this issue here" (n. 12,
+p. 9). Their dancing case grants the point for individuals: "We would not
+want to say that the ontology of the individuals is in question" (p. 9).
+They quote Adams and Aizawa's pendulum reply as from 2008 (p. 11); the
+record holds the 2001 paper and the 2010 reply, not the 2008 book. The
+wording is the reader's (Claude, in this session).
