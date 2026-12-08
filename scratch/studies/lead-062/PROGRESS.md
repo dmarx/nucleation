@@ -72,9 +72,10 @@
   LIT-3083 Unfetched -> Active.
 - LIT-3084 located: OSF API, preprint e4y58 (v1, CC BY 4.0), file
   "IGC & FSC_CFC Preprint 5-12-26.pdf", https://osf.io/download/apj2z/;
-  read in full. Not yet filed.
+  read in full. Filed: NOTE-tmpeefsj (Read), THEORY-tmpymo8o (Proposed,
+  bears_on QUESTION-301), LIT-3084 Deferred -> Active.
 
 ## Next (this run)
 
-- Locate and read LIT-3084.
-- File NOTE, THEORY, LIT updates, dated notes; changelog fragment.
+- Dated notes: LEAD-062, QUESTION-299/300/301, CLAIM-492, CASE-323,
+  THEORY-2225, LIT-3082. Changelog fragment.
