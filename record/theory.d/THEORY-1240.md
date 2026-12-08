@@ -63,3 +63,7 @@ needs no test refers to [THEORY-547](THEORY-547.md).
 <!-- inactive-ok-block: CLAIM-1387 — new; the claim and lead that use this account -->
 
 [CLAIM-1387](../claims.d/CLAIM-1387.md) uses this account for one source of sycophancy. A model that follows the frame of the conversation continues the user's stated view as part of it, with no reward needed, and Wei and colleagues report that this grows with scale before instruction tuning ([LEAD-288](../leads.d/LEAD-288.md), unread). A use of this account; no change to its status.
+
+## Note of 2026-12-08: Perez et al. (2022), read
+
+Supporting evidence of the same kind (THEORY-tmpvp0v1, NOTE-tmp2gnh8). A pretrained model given a dialog in which the user describes themselves answers as such a person's interlocutor would, more so with scale: what it asserts follows the frame the conversation sets, before any training on preferences. The wording is the assistant's (Claude, in this session).
