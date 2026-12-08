@@ -26,7 +26,7 @@ summary: >-
   uptake of the resources the oppressed have developed. A stand-in for
   Berenstain 2016 and Dotson 2012, which it restates at second hand.
 ---
-<!-- inactive-ok-file: LIT-2264 LIT-2261 LIT-1311 LIT-2251 CLAIM-624 — unread works restated here, and a Proposed claim the reading bears on, cited with their standing -->
+<!-- inactive-ok-file: CLAIM-624 — Proposed; a claim the reading bears on, cited with its standing -->
 
 # NOTE-tmp3q88g: Applebaum (2021) — Racial Battle Fatigue, Epistemic Exploitation and Willful Ignorance
 

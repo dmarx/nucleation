@@ -235,3 +235,17 @@ separately is this claim; the reliability vocabulary relabels its three
 levels and splits the middle one. The split itself is [CLAIM-523](CLAIM-523.md)'s three
 achievements and [CLAIM-422](CLAIM-422.md)'s correction, procedure and maintained
 capacity. No status change. The wording of this note is the assistant's (Claude, in this session), reporting A's (ChatGPT's) text; adopting what it reports is the owner's call.
+
+## Note of 2026-12-08: Applebaum, read
+
+Applebaum 2021 (LIT-tmptk6qe, NOTE-tmp3q88g), read for LEAD-130, gives the
+note "Organized ignorance" a further statement from the epistemic-injustice
+literature, after Dotson: "dominant systems of meaning ... contain the
+'seeds of their own preservation'" (p. 66), sustained by willful
+ignorance, "a tenacious refusal that does not seem like a refusal at all
+because it is buttressed by dominant epistemic frames" (p. 68). As with
+A24's account, the source of the insulation is social position, not
+defensive routine, and the subject is dominant knowers, not an
+organization's regime. A parallel; no relation written. Dotson 2012
+(LIT-2261), which the note's line of thought would most want, was not
+reached. No status change.

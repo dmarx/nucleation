@@ -38,7 +38,7 @@ source:
 bears_on:
 - QUESTION-468
 ---
-<!-- inactive-ok-file: LIT-2264 LIT-2261 CLAIM-624 — unread works this account restates, and a Proposed claim it parallels, cited with their standing -->
+<!-- inactive-ok-file: CLAIM-624 — Proposed; a claim this account parallels, cited with its standing -->
 
 # THEORY-tmppez48: Epistemic exploitation and contributory injustice are willful ignorance
 

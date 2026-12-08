@@ -52,7 +52,6 @@ summary: >-
   exchanges is a reasonable response. A stand-in here for Berenstain 2016
   and Dotson 2012, restating both at second hand.
 ---
-<!-- inactive-ok-file: LIT-2264 LIT-2261 LIT-1311 — unread works this one restates, cited with their standing -->
 
 # LIT-tmptk6qe: Racial Battle Fatigue, Epistemic Exploitation and Willful Ignorance
 
