@@ -355,3 +355,14 @@ participation without a collective agent; it does not show that, since
 Hurley grounds participation in "a collective agent, of which I am merely
 a part" (p. 165). ARG-tmp55hs1 rejects that inference. No relation; no
 status change.
+
+## Note of 2026-12-08: Gallagher (2013), read
+
+LIT-3761, read in NOTE-tmp2ufur (account THEORY-tmpy34d4). **A parallel, no
+relation.** In Gallagher's legal scenarios one judgment runs across a lay
+judge, experts and the institution's rules: "There is a distribution
+across a number of participants – including the experts, where the
+distribution is different in each scenario", and engaged "in the right
+way, the system does some of the cognitive work" (manuscript p. 5). The
+boundary of the cognitive process and that of the judging agent differ,
+as part 2 allows; the paper says nothing about agency. No change.

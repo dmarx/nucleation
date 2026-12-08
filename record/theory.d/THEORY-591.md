@@ -136,3 +136,13 @@ either way.
   question-begging ([LIT-422](../literature.d/LIT-422.md), n. 87).
 - Clark's 2005 reply ([LIT-403](../literature.d/LIT-403.md)) and his book ([LIT-412](../literature.d/LIT-412.md), unread) are the
   answers on the other side.
+
+## Note of 2026-12-08: Gallagher (2013), read
+
+LIT-3761, read in NOTE-tmp2ufur (account THEORY-tmpy34d4). **A contrast, not
+a rival.** Gallagher answers the non-derived-content mark by setting the
+question aside: it "is just not the right question" (manuscript p. 12), and
+"Cognition is not about content (whether non-derived or derived) being
+carried by vehicles (whether neural or extra-neural)" (p. 13). He does not
+argue that external processes have the two marks; he argues from a
+different conception of cognition. No change.

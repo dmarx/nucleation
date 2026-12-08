@@ -166,3 +166,16 @@ reasoning "to result in decisions and actions" open (§7, p. 216). The split
 between how the situation is framed and what makes it effective is a thin
 parallel to this question's split between meaning and effectiveness; it has
 nothing on persistence or authority.
+
+## Note of 2026-12-08: Gallagher (2013), read
+
+From NOTE-tmp2ufur (LIT-3761); its account is THEORY-tmpy34d4. **A parallel,
+no relation.** One institutional practice sits differently for different
+parties: a charity's way of presenting an identifiable victim "may play a
+causal role" in how donors decide, while, adopted by the charity, "this
+instituted practice may help to constitute the way its members or
+management staff think" (manuscript p. 10). That is a split between what
+shapes the staff's thinking and what moves the donors' conduct, asserted
+and not shown, and the paper calls the difference "less important than the
+outcome" (p. 14). It gives no conditions for coinciding or diverging. The
+question is unchanged.

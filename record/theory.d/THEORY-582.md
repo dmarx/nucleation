@@ -199,3 +199,16 @@ theory of perception as skilled activity, on which minds are "extensive as
 opposed to extended" (p. 150); the account's question, what makes the
 cues part of the perceptual process rather than its cause, is not
 answered by it. The wording is the reader's (Claude, in this session).
+
+## Note of 2026-12-08: Gallagher (2013), read
+
+LIT-3761, read in NOTE-tmp2ufur (account THEORY-tmpy34d4). **A reply that
+grants the point.** Gallagher concedes it: "Clearly Adams and Aizawa are
+correct to suggest that some factors are causal and not constitutive"
+(manuscript p. 8). His further premise is a modal test, "The idea that x is
+a constitutive factor, however, suggests that it may not be possible to
+think that way without x" (p. 9), with engagement "in the right way"
+(p. 10). He declines the theory of the cognitive this account says the
+argument needs: the mark of the mental "is just not the right question"
+(p. 12). So the reply does not meet this account's demand; it rejects it.
+No change.
