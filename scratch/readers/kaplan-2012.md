@@ -360,3 +360,12 @@ intervention on Ψin reaches φ only along the mechanism's causal path.
   could not be inspected.
 - A theory that turned out wrong: I expected the Macquarie research page
   (named in the LIT) to carry an accepted manuscript; it lists none.
+
+## Filed 2026-12-08 (in the shared tree, uncommitted; the lead commits)
+
+LIT-tmpb7c97 set Unavailable (v2). B&W 2017 registered as LIT-tmpryfly,
+NOTE-tmpyto2q (Read), THEORY-tmpdl02r (Proposed). Dated notes on CLAIM-528,
+CLAIM-530, THEORY-1287, THEORY-1288, THEORY-1294, QUESTION-598,
+LEAD-tmpru4se. Page corrections: B&W's "possible to conclusively establish
+... does not constitute" passage is draft p. 3, not p. 2; the supervenience
+assumption is p. 4. Gillett et al. (LIT-tmpcqtu5) untouched, as instructed.
