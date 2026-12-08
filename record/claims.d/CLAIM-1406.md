@@ -5,16 +5,20 @@ formerly:
 - CLAIM-tmpgmvhl
 title: 'A shortcut is the earliest-learnable correlate that is reliable over the training family'
 statement: >-
-  When both a truthmaker and a correlate of it are reliable over the family
-  a learner is trained on, the learner acquires whichever is cheaper to
-  learn first, and networks learn low-order, low-frequency structure first;
-  once the correlate makes the training answers reliable, the error that
-  would have driven the learner toward the truthmaker is gone, so a
-  shortcut is the earliest-learnable correlate that is reliable over the
-  training family, it fails exactly on interventions that separate the
-  correlate from the truthmaker, and it is prevented by training families
-  in which the correlate is not reliable
-version: 3
+  When both a truthmaker and a correlate of it are reliable over the
+  family a learner is trained on, the learner acquires whichever is
+  cheaper to learn first, and networks learn low-order, low-frequency
+  structure first; once the correlate makes the training answers
+  reliable, the pressure toward the truthmaker is gone where the
+  objective is satisfied by the correlate (a zero-one loss, or a
+  margin loss at its margin), and elsewhere need not be directed toward it,
+  since under cross-entropy the gradient that remains can go on
+  strengthening the correlate; so a shortcut is the earliest-learnable
+  correlate that is reliable over the training family, it fails
+  exactly on interventions that separate the correlate from the
+  truthmaker, and it is prevented by training families in which the
+  correlate is not reliable
+version: 4
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -40,6 +44,17 @@ history:
     section 10): by its own words it needs only the diagnosis CLAIM-1086
     and CLAIM-1028 share. The premise check found the edge misplaced. No
     change to the statement.
+- version: 4
+  date: '2026-12-08'
+  note: >-
+    Narrowed at the owner's word of 2026-12-08, after the promotion
+    review of that day (dmarx/nucleation#1063), as the note of
+    2026-12-02 found: the step that correct training answers remove
+    the pressure toward the truthmaker holds where the objective is
+    satisfied by the correlate, not under cross-entropy, whose
+    gradient is nonzero at every finite logit (A18 §6, A20 §5). The
+    claim stays Proposed until its expected reading of Geirhos et al.
+    is read (LEAD-286).
 tags:
 - shortcut-learning
 - learning-theory
@@ -163,3 +178,12 @@ statement along A20's proposed wording, wait on the owner.
 ## Note of 2026-12-02: grounded on an expected reading
 
 Added `grounds: THEORY-2410`, an expected reading filed at the owner's direction of 2026-12-02 ("go ahead and write expected readings where they're still needed"). The claim takes its definition of a shortcut from Geirhos et al., beside [THEORY-279](../theory.d/THEORY-279.md). Under [ADR-167](../decisions.d/ADR-167.md) the reading's Proposed standing carries to this entry, and the dependence marks the work as one to read sooner. The edge is the assistant's (Claude's).
+
+## Note of 2026-12-08: narrowed
+
+The statement now carries the restriction the note of 2026-12-02 found.
+Correct training answers remove the pressure toward the truthmaker only
+where the objective is satisfied by the correlate. Under cross-entropy the
+pressure remains, but it need not be directed toward the truthmaker. The first
+defeater and the second, which tests whether that pressure finds the
+truthmaker, are unchanged.

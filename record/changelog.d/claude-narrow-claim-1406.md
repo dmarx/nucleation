@@ -1,0 +1,1 @@
+**CLAIM-1406 is narrowed.** The claim defines a shortcut as the earliest-learnable correlate that is reliable over the training family. Correct training answers remove the pressure toward the truthmaker only where the objective is satisfied by the correlate. Under cross-entropy loss some pressure remains, but it need not be directed toward the truthmaker.
