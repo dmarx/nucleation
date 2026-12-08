@@ -18,7 +18,7 @@ line:
 advances:
 - THEORY-1483
 summary: >-
-  THEORY-1483's status_note of 2026-11-06 says a reconstruction could
+  [THEORY-1483](../theory.d/THEORY-1483.md)'s status_note of 2026-11-06 says a reconstruction could
   not reproduce the stability of the high-aid point M, and that the
   paper's own sense of "locally stable" is what is missing; named by the
   promotion review of 2026-12-08 (dmarx/nucleation#1063; curation entry
@@ -29,7 +29,7 @@ summary: >-
 
 ## The plan
 
-THEORY-1483's statement includes "a stable high-aid, low-capacity
+[THEORY-1483](../theory.d/THEORY-1483.md)'s statement includes "a stable high-aid, low-capacity
 equilibrium" for the planner who internalizes learning. The paper (p. 7,
 Appendix) says P "is a saddle point while the high-aid, low-tax-efficiency
 equilibrium M is locally stable". The reconstruction of the twenty-fifth
@@ -39,7 +39,7 @@ stability. In its state–costate system both of M's eigenvalues have real
 part δ/2 > 0, so M has no stable manifold. That rules out saddle-path
 stability in the reconstruction, not in the paper.
 
-Reread LIT-2156's phase diagram, its Appendix and the text around p. 7
+Reread [LIT-2156](../literature.d/LIT-2156.md)'s phase diagram, its Appendix and the text around p. 7
 and p. 12 ("paths to M are fully rational") and say:
 
 1. which system the paper linearizes: the state–costate system, or a

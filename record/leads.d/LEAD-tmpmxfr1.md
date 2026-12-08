@@ -20,8 +20,8 @@ line:
 advances:
 - CLAIM-1062
 summary: >-
-  CLAIM-1062's status_note and its 'What would settle it' name this
-  evidence; LEAD-189's note of 2026-11-22 lists it as what remains but
+  [CLAIM-1062](../claims.d/CLAIM-1062.md)'s status_note and its 'What would settle it' name this
+  evidence; [LEAD-189](LEAD-189.md)'s note of 2026-11-22 lists it as what remains but
   does not advance the claim. named by the promotion review of
   2026-12-08 (dmarx/nucleation#1063; curation entry of 2026-12-08,
   192353).
@@ -31,12 +31,12 @@ summary: >-
 
 ## The plan
 
-CLAIM-1062 objects to how CLAIM-750 is tested: Google's practice routes
+[CLAIM-1062](../claims.d/CLAIM-1062.md) objects to how [CLAIM-750](../claims.d/CLAIM-750.md) is tested: Google's practice routes
 questions about priorities set above the team to reviews of repeated
 incidents, a cross-functional review with organizational leaders and a
 vice-president's review, so a per-postmortem coding could miss upstream
-provenance kept across incidents. THEORY-2294 says only that these
-channels exist. LEAD-189's note of 2026-11-22 names this as what remains.
+provenance kept across incidents. [THEORY-2294](../theory.d/THEORY-2294.md) says only that these
+channels exist. [LEAD-189](LEAD-189.md)'s note of 2026-11-22 names this as what remains.
 
 Search Google's published SRE material (the books, sre.google articles,
 conference talks and papers by its SREs) and any independent account of
@@ -50,8 +50,8 @@ the practice for a report of what these reviews produced:
 Read what is found under the read-and-file skill.
 
 - Findings or actions addressed above the teams support the objection.
-  CLAIM-750's conditional answer to QUESTION-476 then needs restating for
-  the practice, and LEAD-119's proposed unit (an organization's review
+  [CLAIM-750](../claims.d/CLAIM-750.md)'s conditional answer to [QUESTION-476](../questions.d/QUESTION-476.md) then needs restating for
+  the practice, and [LEAD-119](LEAD-119.md)'s proposed unit (an organization's review
   system for an incident, its note of 2026-12-02) gains its ground.
-- Their absence, or no record, defeats the objection, and CLAIM-750's unit
+- Their absence, or no record, defeats the objection, and [CLAIM-750](../claims.d/CLAIM-750.md)'s unit
   stands.

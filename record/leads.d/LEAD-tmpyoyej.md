@@ -18,19 +18,19 @@ line:
 advances:
 - THEORY-1548
 summary: >-
-  THEORY-1548's promote_when, which THEORY-1504 handed it word for word,
+  [THEORY-1548](../theory.d/THEORY-1548.md)'s promote_when, which [THEORY-1504](../theory.d/THEORY-1504.md) handed it word for word,
   asks for a computation or a reading of the primary numerical work, not
   the review's own statements; named by the promotion review of
   2026-12-08 (dmarx/nucleation#1063; curation entry of 2026-12-08,
   192353), which found no LEAD for it.
 ---
 
-# LEAD-tmpyoyej: Simulate the cubic–quintic complex Ginzburg–Landau equation, or read the numerical work it rests on, for the four tests of THEORY-1548's promote_when
+# LEAD-tmpyoyej: Simulate the cubic–quintic complex Ginzburg–Landau equation, or read the numerical work it rests on, for the four tests of [THEORY-1548](../theory.d/THEORY-1548.md)'s promote_when
 
 ## The plan
 
-THEORY-1548 holds Grelu and Akhmediev's thesis that a dissipative soliton
-is a single attractor, not a member of a family. THEORY-1504 holds only
+[THEORY-1548](../theory.d/THEORY-1548.md) holds Grelu and Akhmediev's thesis that a dissipative soliton
+is a single attractor, not a member of a family. [THEORY-1504](../theory.d/THEORY-1504.md) holds only
 that they assert it; its promote_when moved here word for word. What the
 record lacks is the evidence itself.
 
@@ -55,4 +55,4 @@ give a family whose amplitude follows the initial data.
 - A parameter set in the soliton regime where the final profile depends
   on the initial data narrows the thesis to the regimes where it does not.
 
-CLAIM-606's gain-and-loss route grounds on this entry.
+[CLAIM-606](../claims.d/CLAIM-606.md)'s gain-and-loss route grounds on this entry.

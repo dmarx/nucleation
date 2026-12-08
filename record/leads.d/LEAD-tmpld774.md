@@ -19,32 +19,32 @@ advances:
 - THEORY-072
 - THEORY-2479
 summary: >-
-  THEORY-072's status_note says no canonical dissipative structure has
-  been analysed under Definitions 1–4 of LIT-582; Cusimano and Sterner
-  (LIT-3546, Deferred) argue that a flame can realize closure, the
+  [THEORY-072](../theory.d/THEORY-072.md)'s status_note says no canonical dissipative structure has
+  been analysed under Definitions 1–4 of [LIT-582](../literature.d/LIT-582.md); Cusimano and Sterner
+  ([LIT-3546](../literature.d/LIT-3546.md), Deferred) argue that a flame can realize closure, the
   refutation its promote_when names. named by the promotion review of
   2026-12-08 (dmarx/nucleation#1063; curation entry of 2026-12-08,
   192353).
 ---
 
-# LEAD-tmpld774: Read Cusimano and Sterner (2019) and apply Definitions 1–4 of LIT-582 to a candle flame, constraint by constraint, for THEORY-072's promote_when
+# LEAD-tmpld774: Read Cusimano and Sterner (2019) and apply Definitions 1–4 of [LIT-582](../literature.d/LIT-582.md) to a candle flame, constraint by constraint, for [THEORY-072](../theory.d/THEORY-072.md)'s promote_when
 
 ## The plan
 
-THEORY-072 holds that organisms differ from dissipative structures by
+[THEORY-072](../theory.d/THEORY-072.md) holds that organisms differ from dissipative structures by
 organisational differentiation: several distinct constraints that produce
 one another at different time scales. Its promote_when asks first for at
 least one canonical dissipative structure analysed under Definitions 1–4
-of Montévil and Mossio (LIT-582), its candidate constraints listed with
+of Montévil and Mossio ([LIT-582](../literature.d/LIT-582.md)), its candidate constraints listed with
 their time scales, showing that no set of two or more is closed. It names
 the refutation: a flame whose wax pool and wick turn out to be
 constraints the flame produces. The note of 2026-12-05 found Cusimano and
-Sterner (LIT-3546, Deferred) arguing that "candle flames can realize
+Sterner ([LIT-3546](../literature.d/LIT-3546.md), Deferred) arguing that "candle flames can realize
 closure on a more thorough analysis of the case". Its expected reading,
-THEORY-2479, rivals this account.
+[THEORY-2479](../theory.d/THEORY-2479.md), rivals this account.
 
-1. Fetch and read LIT-3546 under the read-and-file skill, checking
-   THEORY-2479 against it.
+1. Fetch and read [LIT-3546](../literature.d/LIT-3546.md) under the read-and-file skill, checking
+   [THEORY-2479](../theory.d/THEORY-2479.md) against it.
 2. Say whether they apply Definitions 1–4 to the flame, and with which
    constraints and time scales.
 3. Whether or not they do, apply the definitions to a candle flame: list
