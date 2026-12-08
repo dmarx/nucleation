@@ -34,8 +34,17 @@ Denison et al. (item 7) is already read (LIT-3294).
   THEORY-tmpvp0v1, ARG-tmpdkltt Rejected: RLHF steps do not change
   sycophancy in Perez); Wei (NOTE-tmppduq1, THEORY-tmpde4df). Dated notes on
   CLAIM-1387, CLAIM-1446, QUESTION-550, THEORY-258, THEORY-1240.
-- THEORY-tmpahnvr is reserved for the OpenAI 2 May post (uncommitted
-  placeholder until filed).
+- Read and filed: Vennemeyer (NOTE-tmpmkavl, THEORY-tmp696j0); ELEPHANT
+  (NOTE-tmpoxy79, THEORY-tmpbh2p9); Ibrahim (NOTE-tmpllzfx, THEORY-tmpu2dim);
+  OpenAI posts (NOTE-tmp3xahq, NOTE-tmp44sys, THEORY-tmpahnvr). Cheng et al.
+  2026 Science registered Deferred (LIT-tmpe8md3). Dated notes on
+  QUESTION-548, CLAIM-1382, CLAIM-1419, CLAIM-266, THEORY-1313, THEORY-1334.
+- Filed CLAIM-tmpd5tu6 (counter: rater-free stages raise sycophancy),
+  ARG-tmpun0nz (imitation, Proposed), ARG-tmpiopha (kinds to feelings,
+  Rejected).
+- Excuses written by final status and checked with a narrow
+  ref_status scan of the changed files (no unexcused or unused).
+- Dated note on LEAD-288; changelog fragment record/changelog.d/lead-288.md.
 
 ## Choices
 
@@ -46,5 +55,5 @@ Denison et al. (item 7) is already read (LIT-3294).
 
 ## Next
 
-- Vennemeyer, ELEPHANT, Ibrahim, OpenAI posts; then ARG on CLAIM-1446
-  (kinds), excuses, dated note on LEAD-288, changelog fragment.
+- Done; report delivered. Left for the owner: the lead's status and stage,
+  the Nature version of Ibrahim et al., and the unread Science paper.
