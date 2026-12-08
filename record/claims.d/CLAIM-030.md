@@ -198,3 +198,17 @@ contact is that a member's intention resting on expectations of the others'
 parts ("given beliefs about how others act upon their preferences on behalf
 of the group", §3, p. 205) can fail to reach the profile a team reasoner
 selects.
+
+## Note of 2026-12-08: Hurley (2003), read
+
+A parallel. LIT-3763 (NOTE-tmp9nzcv) holds that "lower-level rationality
+(or irrationality) may coexist with, or even explain, higher-level
+irrationality (or rationality)": a group "can behave irrationally as a
+unit, although the agents composing it are individually rational", and
+conversely (p. 164). That speaks to the gap between levels, not to a
+whole's operative intention or the mechanisms producing it, so it is not
+evidence for the claim as stated. Colman's reply (Response, section R8,
+LIT-tmpoivqc) runs parallel to the claim's grounds THEORY-127 and
+THEORY-725 for preferences rather than judgments: by Arrow's theorem
+"there can be no rational collective agency implementing the preferences
+of a group". No relation; no status change.

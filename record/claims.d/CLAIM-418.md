@@ -341,3 +341,17 @@ this claim for that half. On the same account, adopting the perspective "is
 a genuine agency transformation" (§6, p. 214), of the subject of intention,
 not of the ontological subject; it makes no new agent, but it does change
 the agency. ARG-tmpef1w6 weighs how far the case carries.
+
+## Note of 2026-12-08: Hurley (2003), read
+
+Background and a parallel, not support. LIT-3763 (NOTE-tmp9nzcv) says
+nothing of perspectives. Its nearest points are that units of agency "can
+overlap" and that persons "participate in different units" (p. 165), and
+that the unit of agency need not be the source of evaluation: "collective
+agency does not require collective preferences" (p. 165), one more pair of
+boundaries that need not coincide. ChatGPT (A2 of the exchange "Susan
+Hurley Themes") suggested the work sharpens this claim by showing rational
+participation without a collective agent; it does not show that, since
+Hurley grounds participation in "a collective agent, of which I am merely
+a part" (p. 165). ARG-tmp55hs1 rejects that inference. No relation; no
+status change.

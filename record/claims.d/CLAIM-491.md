@@ -420,3 +420,15 @@ the team reasoner by profile selection and a change of the subject of
 intention (§6, p. 214), not by self-transformation, and holds the reasoner
 need not "have a conception of the collective in any important sense" (§6,
 p. 214). It says nothing on whose good either one aims at.
+
+## Note of 2026-12-08: Hurley (2003), read
+
+A contrast. In LIT-3763 (NOTE-tmp9nzcv), the participant acts as part of
+a collective agent while the source of evaluation stays her own: "a
+collective agent, of which I am merely a part, can produce results I
+prefer to any I could bring about by acting as an individual" (p. 165).
+The unit of agency extends; the self whose good is aimed at need not.
+That is a case beside the team reasoner and the team benefactor of the
+note of 2026-10-29: self-interested participation that needs no extended
+self, which the thesis neither covers nor is contradicted by. No relation;
+no status change.

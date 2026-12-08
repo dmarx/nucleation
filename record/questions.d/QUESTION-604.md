@@ -105,3 +105,17 @@ shift of frames that constitutes an agency transformation, rather than a
 matter of rational choice" (§6, p. 215). THEORY-1605 (Salice and Miyazono)
 draws the line elsewhere, between adopting the perspective and
 self-transformation into a member.
+
+## Note of 2026-12-08: Hurley (2003), read
+
+A parallel, on the agency side. LIT-3763 (NOTE-tmp9nzcv; THEORY-tmp5btet)
+holds that "Persons can and often do participate in different units, and
+so face the question of which unit they should participate in" (p. 165),
+and that acting "as part of a group rather than as an individual" can be
+rational while the source of evaluation stays the individual's:
+"collective agency does not require collective preferences" (p. 165). On
+that account the change is in the unit whose options are evaluated, not
+in what the agent wants. Unlike Petersson above, Hurley treats which unit
+operates as a question for rationality, which theory "has yet to
+endogenize" (p. 165). Relation: THEORY-tmp5btet `bears_on`. No status
+change.

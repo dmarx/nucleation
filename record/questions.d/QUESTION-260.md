@@ -196,3 +196,14 @@ agent's practical organization when it is the subject of intention, and
 merely influences it when it figures in content. He says nothing on whether
 a perspective can be agentic in its own right, and sets group agents aside
 (fn. 3).
+
+## Note of 2026-12-08: Hurley (2003), read
+
+Background. LIT-3763 (NOTE-tmp9nzcv; THEORY-tmp5btet) asks the
+agency-side form of the question, "If units of agency are not exogenously
+fixed, how are units formed and selected?" (p. 165), and names two routes:
+Regan's "nonlocal" identification of the class of cooperators, and local
+rules such as Howard's Mirror Strategy, from which a group "may emerge
+from decentralized encounters". It gives no criterion for when a unit is
+the agent's own, and says nothing on perspectives. Relation:
+THEORY-tmp5btet `bears_on`. No status change.

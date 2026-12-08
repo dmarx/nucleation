@@ -83,3 +83,12 @@ perspective in TERM-072's second sense: "mature mindreading ... (including
 understanding false beliefs) requires both simulation and language-based
 theorizing" (p. 18). An answer built on SCM would answer a narrower
 question, about action understanding. The question is unchanged. The wording is the reader's (Claude, in this session).
+
+## Note of 2026-12-08: Hurley (2003), read
+
+Background. LIT-3763 (NOTE-tmp9nzcv) ties the formation of collective
+units of agency to mind-reading: since "cooperation must be conditioned on
+the methods of choice, not the choices, of others", "Collective action
+would require mindreading, not just smart behavior-reading" (p. 165). It
+asks what mind-reading is needed for, not where it comes from, so it
+leaves the question as it was. No relation; no status change.

@@ -101,3 +101,16 @@ individuals, not of a group agent against individually organized agents;
 Petersson sets group agents aside (fn. 3). It answers Browne's challenge
 only in part, as it stands: the posit it needs is a change of the subject of
 intention in each head (§6, p. 214), not an agent at the collective level.
+
+## Note of 2026-12-08: Hurley (2003), read
+
+Background for the design. LIT-3763 (NOTE-tmp9nzcv) offers a candidate
+for what positing a collective agent explains: "the possibility of
+collective agency has explanatory power", accounting for why some cases
+of supposedly evidential reasoning (Newcomb's Problem, Quattrone and
+Tversky's voting result) appeal and others (the smoking gene) do not
+(p. 165, citing Hurley's other work); and a collective unit "can have
+different possible outcomes within its causal power" than its members
+(p. 164). Like Petersson's, her posit is a unit of agency selected by its
+members, not shown here to be more than coordinated individuals. No
+relation.

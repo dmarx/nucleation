@@ -119,3 +119,29 @@ Her rival route, Gauthier's constrained maximization (LIT-tmpgd2fp), is
 not the classical theory either (fn 2), so her result leaves open
 whether rational participation needs a change in how the constituent
 reasons.
+
+## Note of 2026-12-08: Hurley (2003), read
+
+A partial answer to the first half, and a correction to the source of the
+second. LIT-3763, read in full in NOTE-tmp9nzcv (THEORY-tmp5btet), gives
+the condition under which taking part is rational for a constituent: "as
+an individual I can recognize that a collective agent, of which I am
+merely a part, can produce results I prefer to any I could bring about by
+acting as an individual, and that my doing the latter would interfere.
+Acting instead in a way that partly constitutes the valuable collective
+action can be rational" (p. 165). The standard is the constituent's own
+instrumental preferences.
+
+The second half rests on ChatGPT's misdescription of this work. A2 §5
+said that "A person can rationally participate in collective activity
+without the collective necessarily possessing agency in its own right",
+and the summary above took that as Hurley's. She says the opposite on
+agency: what a collective need not have is preferences of its own, not
+agency. "There is no theoretical need to identify the unit of agency with
+the source of evaluations of outcomes; collective agency does not require
+collective preferences" (p. 165). On her account the answer does turn on
+a collective unit of agency operating. Whether it must, on other
+accounts, stays open here; ARG-tmp55hs1 rejects the inference to
+CLAIM-418 built on the misdescription. Relation: THEORY-tmp5btet
+`bears_on`. No status change; the question's wording stays the owner's
+call.

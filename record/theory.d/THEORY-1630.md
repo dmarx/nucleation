@@ -105,3 +105,16 @@ but puts the difference from the team benefactor in perspective, not in the
 objective: "the concept of team reasoning need not involve any substantial
 assumptions about what exactly the team reasoner wants or prefers" (§7,
 p. 216). He cites Sugden only in passing.
+
+## Note of 2026-12-08: Hurley (2003), read
+
+A parallel. Hurley (LIT-3763, NOTE-tmp9nzcv; THEORY-tmp5btet) separates
+the unit of agency from the source of evaluation, "collective agency does
+not require collective preferences" (p. 165), as this account separates
+members' common interests from the team's collective interest. Her
+requirement that "cooperation must be conditioned on the methods of
+choice, not the choices, of others", with circumspection about lapses
+(p. 165), parallels the schema's reciprocal reason to believe the others
+endorse it. The difference: her participant acts on her own preferences
+over what the collective agent can produce, not on a mutual-benefit
+benchmark. Neither account is evidence for the other; no relation.
