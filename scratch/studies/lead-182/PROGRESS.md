@@ -44,12 +44,24 @@
 
 ## Done
 
+- All three read in full (texts in the scratchpad lead-182/ subdirectory).
+- recheck_readings.py + tests (9 pass): Snow Queen reproduces 0.452 and
+  [0.226, 0.668] exactly; all-responses 0.276 (published 0.279, rounding).
+  Faces: every one of the 20 coins is NONcontextual under the cyclic
+  criterion and by LP. The paper takes s_odd = 3 for a four-cycle of
+  perfect anticorrelations; it is 2 = n - 2, so the system cannot be
+  contextual whatever the signalling. Their nine "contextual" coins are an
+  error of the criterion, not a finding. (Coin 15's printed Delta 0.26
+  should be 0.28 from its p's.)
+
 ## Next
 
-- Fetch and read LIT-3099 (arXiv 1711.00418).
-- Fetch and read LIT-3101 (Europe PMC PMC10822712).
-- Try LIT-3100 by the PMC OA bucket once.
-- File NOTEs, THEORYs, LIT updates, dated notes, changelog.
+- File NOTEs and THEORYs for LIT-3099, LIT-3101, LIT-3100; update the LITs.
+- Dated notes: LEAD-182, CASE-053 (quote check), CLAIM-009, CLAIM-105,
+  CLAIM-325, CLAIM-219, CLAIM-037, CASE-329, CASE-328 as they bear.
+- ARG for the faces result (Bruza et al. do not show contextuality) and
+  maybe for Wang-Sadrzadeh vs CLAIM-037.
+- Changelog fragment.
 - 2026-12-08: copies obtained (in the scratchpad, not committed): LIT-3099 from
   arxiv.org/pdf/1711.00418 (the current version); LIT-3101 from Europe PMC
   fullTextXML (isOpenAccess Y, CC BY); LIT-3100 from the PMC Open Access

@@ -1,0 +1,392 @@
+{
+ "snow_correct": {
+  "delta_c_from_table": 0.452,
+  "rebuilt_counts": [
+   [
+    377,
+    0,
+    0,
+    48
+   ],
+   [
+    343,
+    0,
+    0,
+    67
+   ],
+   [
+    0,
+    243,
+    145,
+    0
+   ],
+   [
+    361,
+    0,
+    0,
+    68
+   ]
+  ],
+  "bootstrap_99_99": [
+   0.226,
+   0.668
+  ],
+  "lp_coupling_exists": false
+ },
+ "snow_all": {
+  "delta_c_from_table": 0.2764,
+  "rebuilt_counts": [
+   [
+    377,
+    9,
+    13,
+    48
+   ],
+   [
+    343,
+    31,
+    5,
+    67
+   ],
+   [
+    61,
+    243,
+    145,
+    4
+   ],
+   [
+    361,
+    8,
+    16,
+    68
+   ]
+  ],
+  "bootstrap_99_99": [
+   0.012,
+   0.502
+  ],
+  "lp_coupling_exists": false
+ },
+ "faces": [
+  {
+   "coin": 1,
+   "their_delta": 0.28,
+   "their_value": 0.72,
+   "their_delta_recomputed": 0.28,
+   "correlations": [
+    -1.0,
+    -1.0,
+    -1.0,
+    -1.0
+   ],
+   "s_odd": 2.0,
+   "delta_pm1": 0.56,
+   "delta_c": -0.56,
+   "lp_coupling_exists": true
+  },
+  {
+   "coin": 2,
+   "their_delta": 0.24,
+   "their_value": 0.76,
+   "their_delta_recomputed": 0.24,
+   "correlations": [
+    -1.0,
+    -1.0,
+    -1.0,
+    -1.0
+   ],
+   "s_odd": 2.0,
+   "delta_pm1": 0.48,
+   "delta_c": -0.48,
+   "lp_coupling_exists": true
+  },
+  {
+   "coin": 3,
+   "their_delta": 0.96,
+   "their_value": 0.04,
+   "their_delta_recomputed": 0.96,
+   "correlations": [
+    -1.0,
+    -1.0,
+    -1.0,
+    -1.0
+   ],
+   "s_odd": 2.0,
+   "delta_pm1": 1.92,
+   "delta_c": -1.92,
+   "lp_coupling_exists": true
+  },
+  {
+   "coin": 4,
+   "their_delta": 1.32,
+   "their_value": -0.32,
+   "their_delta_recomputed": 1.32,
+   "correlations": [
+    -1.0,
+    -1.0,
+    -1.0,
+    -1.0
+   ],
+   "s_odd": 2.0,
+   "delta_pm1": 2.64,
+   "delta_c": -2.64,
+   "lp_coupling_exists": true
+  },
+  {
+   "coin": 5,
+   "their_delta": 1.2,
+   "their_value": -0.2,
+   "their_delta_recomputed": 1.2,
+   "correlations": [
+    -1.0,
+    -1.0,
+    -1.0,
+    -1.0
+   ],
+   "s_odd": 2.0,
+   "delta_pm1": 2.4,
+   "delta_c": -2.4,
+   "lp_coupling_exists": true
+  },
+  {
+   "coin": 6,
+   "their_delta": 0.56,
+   "their_value": 0.44,
+   "their_delta_recomputed": 0.56,
+   "correlations": [
+    -1.0,
+    -1.0,
+    -1.0,
+    -1.0
+   ],
+   "s_odd": 2.0,
+   "delta_pm1": 1.12,
+   "delta_c": -1.12,
+   "lp_coupling_exists": true
+  },
+  {
+   "coin": 7,
+   "their_delta": 0.72,
+   "their_value": 0.28,
+   "their_delta_recomputed": 0.72,
+   "correlations": [
+    -1.0,
+    -1.0,
+    -1.0,
+    -1.0
+   ],
+   "s_odd": 2.0,
+   "delta_pm1": 1.44,
+   "delta_c": -1.44,
+   "lp_coupling_exists": true
+  },
+  {
+   "coin": 8,
+   "their_delta": 0.58,
+   "their_value": 0.42,
+   "their_delta_recomputed": 0.58,
+   "correlations": [
+    -1.0,
+    -1.0,
+    -1.0,
+    -1.0
+   ],
+   "s_odd": 2.0,
+   "delta_pm1": 1.16,
+   "delta_c": -1.16,
+   "lp_coupling_exists": true
+  },
+  {
+   "coin": 9,
+   "their_delta": 0.6,
+   "their_value": 0.4,
+   "their_delta_recomputed": 0.6,
+   "correlations": [
+    -1.0,
+    -1.0,
+    -1.0,
+    -1.0
+   ],
+   "s_odd": 2.0,
+   "delta_pm1": 1.2,
+   "delta_c": -1.2,
+   "lp_coupling_exists": true
+  },
+  {
+   "coin": 10,
+   "their_delta": 0.88,
+   "their_value": 0.12,
+   "their_delta_recomputed": 0.88,
+   "correlations": [
+    -1.0,
+    -1.0,
+    -1.0,
+    -1.0
+   ],
+   "s_odd": 2.0,
+   "delta_pm1": 1.76,
+   "delta_c": -1.76,
+   "lp_coupling_exists": true
+  },
+  {
+   "coin": 11,
+   "their_delta": 1.16,
+   "their_value": -0.16,
+   "their_delta_recomputed": 1.16,
+   "correlations": [
+    -1.0,
+    -1.0,
+    -1.0,
+    -1.0
+   ],
+   "s_odd": 2.0,
+   "delta_pm1": 2.32,
+   "delta_c": -2.32,
+   "lp_coupling_exists": true
+  },
+  {
+   "coin": 12,
+   "their_delta": 0.48,
+   "their_value": 0.52,
+   "their_delta_recomputed": 0.48,
+   "correlations": [
+    -1.0,
+    -1.0,
+    -1.0,
+    -1.0
+   ],
+   "s_odd": 2.0,
+   "delta_pm1": 0.96,
+   "delta_c": -0.96,
+   "lp_coupling_exists": true
+  },
+  {
+   "coin": 13,
+   "their_delta": 0.36,
+   "their_value": 0.64,
+   "their_delta_recomputed": 0.36,
+   "correlations": [
+    -1.0,
+    -1.0,
+    -1.0,
+    -1.0
+   ],
+   "s_odd": 2.0,
+   "delta_pm1": 0.72,
+   "delta_c": -0.72,
+   "lp_coupling_exists": true
+  },
+  {
+   "coin": 14,
+   "their_delta": 1.04,
+   "their_value": -0.04,
+   "their_delta_recomputed": 1.04,
+   "correlations": [
+    -1.0,
+    -1.0,
+    -1.0,
+    -1.0
+   ],
+   "s_odd": 2.0,
+   "delta_pm1": 2.08,
+   "delta_c": -2.08,
+   "lp_coupling_exists": true
+  },
+  {
+   "coin": 15,
+   "their_delta": 0.26,
+   "their_value": 0.74,
+   "their_delta_recomputed": 0.28,
+   "correlations": [
+    -1.0,
+    -1.0,
+    -1.0,
+    -1.0
+   ],
+   "s_odd": 2.0,
+   "delta_pm1": 0.56,
+   "delta_c": -0.56,
+   "lp_coupling_exists": true
+  },
+  {
+   "coin": 16,
+   "their_delta": 0.52,
+   "their_value": 0.48,
+   "their_delta_recomputed": 0.52,
+   "correlations": [
+    -1.0,
+    -1.0,
+    -1.0,
+    -1.0
+   ],
+   "s_odd": 2.0,
+   "delta_pm1": 1.04,
+   "delta_c": -1.04,
+   "lp_coupling_exists": true
+  },
+  {
+   "coin": 17,
+   "their_delta": 0.52,
+   "their_value": 0.48,
+   "their_delta_recomputed": 0.52,
+   "correlations": [
+    -1.0,
+    -1.0,
+    -1.0,
+    -1.0
+   ],
+   "s_odd": 2.0,
+   "delta_pm1": 1.04,
+   "delta_c": -1.04,
+   "lp_coupling_exists": true
+  },
+  {
+   "coin": 18,
+   "their_delta": 1.12,
+   "their_value": -0.12,
+   "their_delta_recomputed": 1.12,
+   "correlations": [
+    -1.0,
+    -1.0,
+    -1.0,
+    -1.0
+   ],
+   "s_odd": 2.0,
+   "delta_pm1": 2.24,
+   "delta_c": -2.24,
+   "lp_coupling_exists": true
+  },
+  {
+   "coin": 19,
+   "their_delta": 1.0,
+   "their_value": 0.0,
+   "their_delta_recomputed": 1.0,
+   "correlations": [
+    -1.0,
+    -1.0,
+    -1.0,
+    -1.0
+   ],
+   "s_odd": 2.0,
+   "delta_pm1": 2.0,
+   "delta_c": -2.0,
+   "lp_coupling_exists": true
+  },
+  {
+   "coin": 20,
+   "their_delta": 0.68,
+   "their_value": 0.32,
+   "their_delta_recomputed": 0.68,
+   "correlations": [
+    -1.0,
+    -1.0,
+    -1.0,
+    -1.0
+   ],
+   "s_odd": 2.0,
+   "delta_pm1": 1.36,
+   "delta_c": -1.36,
+   "lp_coupling_exists": true
+  }
+ ]
+}
