@@ -291,3 +291,88 @@ The LIT summary (A4 §4, as filed) is **partly right**.
   case is shown to meet the two conditions. That HR selection targets
   "weak spots" is stated without a source.
 - **Production faults:** two "(see ?)" citations.
+
+## Candidate THEORY
+
+- Title: "Slaby holds that affect-intensive social domains invade rather
+  than extend their members' minds"
+- promote_when: "A reading confirms that Slaby (2016) argues that social
+  domains such as the corporate workplace frame and modulate their
+  members' affectivity from without, against their prior orientations
+  and to the detriment of their flourishing, and calls this mind invasion
+  as against mind extension."
+
+## Recheck
+
+Searched claims.d, theory.d, questions.d, cases.d, terms.d,
+distinctions.d and leads.d for Slaby, Protevi, invaded mind, presence
+bleed, Gregg, structure of feeling, user/resource, affective niche or
+scaffold, Colombetti, subjectification, Berlant, existential modulation,
+Boltanski, Berardi, extended emotion, Hochschild, emotional labour,
+self-exploitation, adaptive preference, extended mind, outside-in,
+workplace. No entry cites Slaby except CLAIM-tmpb6gpn, and none holds
+mind invasion, user/resource or presence bleed. Held entries the first
+search missed, opened:
+
+- **QUESTION-260** (Open; named in the LIT summary): when is a perspective
+  "constitutive of an agent's practical organization, rather than one of
+  the perspectives that influence the agent". Slaby is direct material:
+  domain affect is "prior to and formative of individual emotion
+  repertoires" (Introduction, para 4), and "they are us" (result 9). A
+  case where the influencing perspective becomes constitutive by
+  habituation, not by the agent's adoption.
+- **CLAIM-424** (Active; named in the LIT summary): reflexive governance
+  is a capacity some have. Result 14 presses on it: the capacity to
+  examine one's arrangements is itself formed by them.
+- **QUESTION-071** (Open): can a will be manipulated with nothing in its
+  present structure showing it, and what history would tell. Slaby's
+  Outlook is the same problem from affect: "It can be hard to tell, in a
+  given case, what deserves my wholehearted endorsement—and what is an
+  unwanted mind invader". His answer points to history (habituation by a
+  domain), not present structure. A parallel.
+- **THEORY-1837** (Han): achievement-society subjects "exploit themselves
+  in a freedom that coincides with constraint". Parallel to Slaby's
+  "self-exploitation might then unfold smoothly and with a smile"
+  (result 8).
+- **THEORY-1948** (care robots and care-work exploitation): "workers'
+  satisfaction in caring can mask the exploitation". Parallel to result
+  12, the rewarding and the draining in one routine.
+- **CASE-288** (three hospitals obtaining extra work; incentive versus
+  conscience). Presence bleed's "sense of responsibility workers feel in
+  making themselves ready and willing to work beyond paid hours" (Gregg,
+  quoted in Socially invaded mind II, para 1) is the conscience arm,
+  carried by devices.
+- **THEORY-1930** (ride-hail drivers' workplace games): meaning-making
+  under a platform. A neighbour on how workers become attached to the
+  platform; Slaby does not discuss games.
+- **CLAIM-175** (a dancing couple as one extended cognitive form):
+  Slaby's fn 3 favours complementarity over parity, so that agent and
+  machinery "form a single integrated system ... a whole new 'agent' or
+  assemblage". It supports CLAIM-175's framing.
+- QUESTION-562 (named in the LIT summary): when governing what a
+  collective selects becomes governing its perspective. Slaby is about
+  persons, not collectives. Background only.
+
+## Other works read or quoted
+
+None read. Quoted only as Slaby quotes them, at second hand: Colombetti
+and Krueger 2015 (handbag, styles), Stephan et al. 2014 (distributed
+affect), Gregg 2011 (presence bleed), Berardi 2009 ("Putting the soul to
+work"), Sutton 2010. Nothing here relies on them beyond Slaby's use.
+
+## Neighbours
+
+Not needed: the work itself was read in full.
+
+## For the retro
+
+- Right: Europe PMC's REST interface (ADR-101) served the full published
+  text first time. Converting the JATS XML to text by section made
+  section-level citation easy.
+- Wrong: nothing went wrong in the fetch. The report runs past the
+  brief's 250 lines, because six bearings plus a recheck of nine entries
+  need room.
+- Theory held and found wrong: I expected the integration-without-autonomy
+  sentence to be Slaby's, since the claim quotes it next to his name. It
+  is A's. The paper defines invasion against extension, not as a kind of
+  extension.
