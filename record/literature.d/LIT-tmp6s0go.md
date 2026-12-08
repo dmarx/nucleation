@@ -55,24 +55,24 @@ Jimmy Lewis-Martin (2022), Synthese 200(4), 283.
 
 ## Key takeaways
 
-- Not fetched. Its version in the author's thesis, chapter 1 (LIT-tmpggw76),
-  was read in its place (NOTE-tmp2he7n; THEORY-tmpkg428).
+- Not fetched. Its version in the author's thesis, chapter 1 ([LIT-tmpggw76](LIT-tmpggw76.md)),
+  was read in its place ([NOTE-tmp2he7n](../notes.d/NOTE-tmp2he7n.md); [THEORY-tmpkg428](../theory.d/THEORY-tmpkg428.md)).
 
 ## Standing in the record
 
 Unfetched: an open copy exists at the publisher, and this client could not
 fetch it (status note). Unread, it grounds nothing. Its neighbour, chapter 1
-of the author's thesis (LIT-tmpggw76), stands in for it: the chapter says
+of the author's thesis ([LIT-tmpggw76](LIT-tmpggw76.md)), stands in for it: the chapter says
 "A version of this chapter is published in Synthese, 2022. 200(283)", and
 its abstract is this article's published abstract word for word. The
-reading (NOTE-tmp2he7n) and the account (THEORY-tmpkg428, group agents are
+reading ([NOTE-tmp2he7n](../notes.d/NOTE-tmp2he7n.md)) and the account ([THEORY-tmpkg428](../theory.d/THEORY-tmpkg428.md), group agents are
 operationally closed, precarious systems) are filed on the chapter's code.
 Read in the chapter, the exchange's description is right: the paper argues
 that group-agency work has overlooked individuality and brings the enactive
 account of autonomy to it, against Rovane and Tuomela. It leaves out the
 List and Pettit comparison and the case verdicts. Named in A4 and in the
 owner's list at U5 of the exchange "Susan Hurley Themes". The chapter bears
-on CLAIM-418, QUESTION-260 and QUESTION-093, and beside LIT-566; for
-CLAIM-388, which the exchange named, it bears only as a caution that its
+on [CLAIM-418](../claims.d/CLAIM-418.md), [QUESTION-260](../questions.d/QUESTION-260.md) and [QUESTION-093](../questions.d/QUESTION-093.md), and beside [LIT-566](LIT-566.md); for
+[CLAIM-388](../claims.d/CLAIM-388.md), which the exchange named, it bears only as a caution that its
 operational closure is not that claim's closure. Fetching this article
 would let the filing confirm the journal wording.

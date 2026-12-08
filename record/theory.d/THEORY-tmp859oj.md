@@ -38,7 +38,7 @@ bears_on:
 - QUESTION-301
 summary: >-
   Sani, Herrera and Bowe (2009), read in full in the accepted manuscript
-  (NOTE-tmpzpfr9): one experiment, N = 88 Spanish students, the Spanish
+  ([NOTE-tmpzpfr9](../notes.d/NOTE-tmpzpfr9.md)): one experiment, N = 88 Spanish students, the Spanish
   national group. The sharp edge: the mediation sits at Sobel 1.96,
   "p = .05", on measures taken once, in a paradigm that failed to
   replicate in Many Labs 4; that groups buffer death because they seem
@@ -50,7 +50,7 @@ summary: >-
 
 ## Source
 
-Sani, Herrera & Bowe (2009), LIT-tmpmt0id, read in full in NOTE-tmpzpfr9
+Sani, Herrera & Bowe (2009), [LIT-tmpmt0id](../literature.d/LIT-tmpmt0id.md), read in full in [NOTE-tmpzpfr9](../notes.d/NOTE-tmpzpfr9.md)
 from the authors' accepted manuscript on HAL: method (pp. 4–6), results
 (pp. 6–8), discussion (pp. 9–11), Figure 1.
 
@@ -84,7 +84,7 @@ the reverse model failed (p. 8).
   personal existence ... are potent symbols of transcendence" (p. 11) is
   the interpretation; anxiety and transcendence were not measured.
 - **Not that it replicates.** One study, at the edge of significance; the
-  mortality-salience effect failed in Many Labs 4 (NOTE-1322).
+  mortality-salience effect failed in Many Labs 4 ([NOTE-1322](../notes.d/NOTE-1322.md)).
 - **Not what makes a group persist.** PCC is what members perceive. That
   its dimensions are transmission and causal connection says how people
   represent continuity, not that continuity consists in them.
@@ -92,13 +92,13 @@ the reverse model failed (p. 8).
 
 ## Connections
 
-- **QUESTION-301** (`bears_on`): the authors' conclusion is the question's
+- **[QUESTION-301](../questions.d/QUESTION-301.md)** (`bears_on`): the authors' conclusion is the question's
   move in time, "something larger than him or herself, something that
   includes and temporally extends the self" (p. 10).
-- **THEORY-1615**: the same design with perceived continuity in place of
+- **[THEORY-1615](THEORY-1615.md)**: the same design with perceived continuity in place of
   entitativity, adding a mediation. No edge is written: the lead may judge
   whether this `extends` it.
-- **CLAIM-329, CLAIM-615**: a parallel. Perceived continuity is defined by
+- **[CLAIM-329](../claims.d/CLAIM-329.md), [CLAIM-615](../claims.d/CLAIM-615.md)**: a parallel. Perceived continuity is defined by
   transmission and causal connection, the represented counterpart of the
   persistence these claims hold. No edge: it is no evidence on what
   persistence is.

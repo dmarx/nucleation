@@ -104,7 +104,7 @@ condition, not a theory of agency, and it is not minimal agency in
 ## Note of 2026-12-08: Rust (2025), read
 
 A contrast at a different level, no relation. Rust (2025),
-LIT-tmpli34g, read in NOTE-tmpnpw8t, grants a group minimal agency when it
+[LIT-tmpli34g](../literature.d/LIT-tmpli34g.md), read in [NOTE-tmpnpw8t](../notes.d/NOTE-tmpnpw8t.md), grants a group minimal agency when it
 enacts "a temporally inﬂected priority procedure" (p. 47), a standing rule
 by which earlier group attitudes take priority. This proposal would count
 that rule as one of the fixed higher-order criteria that coordinate without

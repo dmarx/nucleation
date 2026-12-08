@@ -42,15 +42,15 @@ corroborates:
 bears_on:
 - QUESTION-598
 summary: >-
-  Gillett, Whyte, Hewitson and Kaplan (2022), LIT-tmpcqtu5, read in full
-  in NOTE-tmp1kuxg; the reformulation is Craver, Glennan and Povich's
-  (2021, LIT-1931, unread), reported here. Proposed: the single-path claim
+  Gillett, Whyte, Hewitson and Kaplan (2022), [LIT-tmpcqtu5](../literature.d/LIT-tmpcqtu5.md), read in full
+  in [NOTE-tmp1kuxg](../notes.d/NOTE-tmp1kuxg.md); the reformulation is Craver, Glennan and Povich's
+  (2021, [LIT-1931](../literature.d/LIT-1931.md), unread), reported here. Proposed: the single-path claim
   on which "not fat-handed" rests is asserted for the block-copying case,
   not shown. The sharp edge: it answers the fat-handedness objection by
   changing the criterion, not by showing the original one satisfiable, and
   what the recast experiments show is causal relevance; constitution needs
   parthood, given separately. It does not meet the common-cause
-  underdetermination result of THEORY-1288.
+  underdetermination result of [THEORY-1288](THEORY-1288.md).
 ---
 
 # THEORY-tmp8c20u: Recast as causal-betweenness experiments, top-down mutual manipulability experiments are not fat-handed
@@ -59,7 +59,7 @@ summary: >-
 
 Gillett, Whyte, Hewitson and Kaplan (2022), "Defending the use of the
 mutual manipulability criterion in the extended cognition debate",
-LIT-tmpcqtu5, read in full in NOTE-tmp1kuxg from the published version
+[LIT-tmpcqtu5](../literature.d/LIT-tmpcqtu5.md), read in full in [NOTE-tmp1kuxg](../notes.d/NOTE-tmp1kuxg.md) from the published version
 served by Europe PMC: the sections "Mutual manipulability reformulated" and
 "Applying the reformulated version of mutual manipulability to the extended
 cognition debate", and footnotes 1 and 5. The published text has no page
@@ -67,8 +67,8 @@ numbers.
 
 ## What was actually shown
 
-**The objection.** Baumgartner and Gebharter (2016, LIT-1934) and
-Baumgartner and Wilutzky (2017, LIT-tmpryfly) argue that since a phenomenon
+**The objection.** Baumgartner and Gebharter (2016, [LIT-1934](../literature.d/LIT-1934.md)) and
+Baumgartner and Wilutzky (2017, [LIT-tmpryfly](../literature.d/LIT-tmpryfly.md)) argue that since a phenomenon
 supervenes on its components, "intervening on S's Ψ-ing will also directly
 and simultaneously change X's ϕ-ing via another distinct route", so
 Kaplan's top-down condition (M2) asks for an intervention that cannot be
@@ -99,7 +99,7 @@ asserts that it does not; it does not check other routes.
 
 - **That the original criterion is satisfiable.** The paper grants the
   supervenience premise and changes what a top-down experiment is. Kaplan's
-  M2, an intervention that sets Ψ, is left as THEORY-1288 finds it.
+  M2, an intervention that sets Ψ, is left as [THEORY-1288](THEORY-1288.md) finds it.
 - **That interventions show constitution at a time.** Parthood is what
   makes the relevance constitutive, and it is given separately (fn 1). The
   metaphysics of constitution, and its temporal line with causation, are
@@ -108,18 +108,18 @@ asserts that it does not; it does not check other routes.
   for or against EC" (Applying), and the case shows a bodily component,
   saccades, not an environmental one.
 - **Anything about common-cause underdetermination.** Baumgartner and
-  Casini (2017, LIT-1939) and Baumgartner, Casini and Krickel (2020,
-  LIT-1924) are not cited.
+  Casini (2017, [LIT-1939](../literature.d/LIT-1939.md)) and Baumgartner, Casini and Krickel (2020,
+  [LIT-1924](../literature.d/LIT-1924.md)) are not cited.
 
 ## Connections
 
-- **CLAIM-528** (`corroborates`): the defending side's own criterion tests
+- **[CLAIM-528](../claims.d/CLAIM-528.md)** (`corroborates`): the defending side's own criterion tests
   whether a part lies on a causal path, the claim's first reading, and
   leaves constitution at a time to parthood and metaphysics.
-- **CLAIM-530** (`corroborates`): under the recast criterion parthood is
+- **[CLAIM-530](../claims.d/CLAIM-530.md)** (`corroborates`): under the recast criterion parthood is
   what turns causal relevance into constitutive relevance; the experiments
   do not supply it.
-- **QUESTION-598** (`bears_on`): consistent with its answer, from the side
+- **[QUESTION-598](../questions.d/QUESTION-598.md)** (`bears_on`): consistent with its answer, from the side
   that defends mutual manipulability.
-- **THEORY-1288**: its reach is qualified, not contradicted. The two can
+- **[THEORY-1288](THEORY-1288.md)**: its reach is qualified, not contradicted. The two can
   both be right, so no `rivals` is written.

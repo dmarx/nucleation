@@ -49,8 +49,8 @@ bears_on:
 - QUESTION-260
 - QUESTION-tmp1mwq4
 summary: >-
-  Rust (2025), LIT-tmpli34g, read in full in NOTE-tmpnpw8t. He applies
-  THEORY-1119's three conditions to human groups and reads them his own
+  Rust (2025), [LIT-tmpli34g](../literature.d/LIT-tmpli34g.md), read in full in [NOTE-tmpnpw8t](../notes.d/NOTE-tmpnpw8t.md). He applies
+  [THEORY-1119](THEORY-1119.md)'s three conditions to human groups and reads them his own
   way. Closure is read off robustness to membership change, asymmetry off
   causal powers, and normativity as retentive. The verdicts: Dworkin's
   "true political community" qualifies, while for-profit corporations
@@ -67,8 +67,8 @@ summary: >-
 
 ## Source
 
-Rust (2025), "Minimal Group Agency: A Bio-Social Ontology", LIT-tmpli34g,
-read in full in NOTE-tmpnpw8t from the publisher's open-access PDF: §2 (the
+Rust (2025), "Minimal Group Agency: A Bio-Social Ontology", [LIT-tmpli34g](../literature.d/LIT-tmpli34g.md),
+read in full in [NOTE-tmpnpw8t](../notes.d/NOTE-tmpnpw8t.md) from the publisher's open-access PDF: §2 (the
 three conditions), §3 (closure), §4 (asymmetry and Petersson), §5 (the two
 normativities, the protentive case and the retentive case), §6 (four
 objections) and §7.
@@ -79,7 +79,7 @@ The paper argues from examples and from other theorists' accounts. It
 measures nothing.
 
 **The conditions.** Rust takes Barandiaran, Rohde and Di Paolo's
-conditions (THEORY-1119), with "Condition (3) ... the diﬀerentiating
+conditions ([THEORY-1119](THEORY-1119.md)), with "Condition (3) ... the diﬀerentiating
 feature of minimal agents" (p. 33).
 
 **Closure.** Groups "straightforwardly satisfy this condition because, in
@@ -87,7 +87,7 @@ Bratman's words, they are robust with respect to certain changes in
 participants" (p. 36).
 
 **Asymmetry.** Rust reads it as causal power (p. 34), and group powers are
-taken for granted (p. 39). Petersson's (2007, LIT-tmpzn4g1) non-intentional
+taken for granted (p. 39). Petersson's (2007, [LIT-tmpzn4g1](../literature.d/LIT-tmpzn4g1.md)) non-intentional
 collective activity meets this condition. Petersson's extension of agency
 to chemicals is "one step too far" (p. 40).
 
@@ -119,30 +119,30 @@ some groups.
 
 - **Not that such groups are morally responsible.** Minimal agency does
   not preclude moral agency and is "insuﬃcient for moral agency" (p. 31).
-  This is not THEORY-139's claim.
+  This is not [THEORY-139](THEORY-139.md)'s claim.
 - **Not that closure in groups has been shown.** No production graph is
   given. Membership robustness is the dynamical sense of individuation
-  (TERM-088), and it cannot tell a closed group from one supplied from
-  outside (DISTINCTION-020).
-- **Not LIT-566's normativity unchanged.** Retentive norms concede no
-  failure: "This isn't about failure" (p. 52). LIT-566's generative
+  ([TERM-088](../terms.d/TERM-088.md)), and it cannot tell a closed group from one supplied from
+  outside ([DISTINCTION-020](../distinctions.d/DISTINCTION-020.md)).
+- **Not [LIT-566](../literature.d/LIT-566.md)'s normativity unchanged.** Retentive norms concede no
+  failure: "This isn't about failure" (p. 52). [LIT-566](../literature.d/LIT-566.md)'s generative
   definition, modulation that maintains the system, is the protentive kind
   Rust sets aside.
 - **Not that List and Pettit hold it.** "I simply assume the possibility of
   some reconciliation between the two accounts" (p. 46). Their examples
   are "almost exclusively premise-based" (p. 47).
-- **Not evidence for THEORY-071's promotion.** It applies the conditions by
-  argument, not by the measured procedure THEORY-071's `promote_when`
+- **Not evidence for [THEORY-071](THEORY-071.md)'s promotion.** It applies the conditions by
+  argument, not by the measured procedure [THEORY-071](THEORY-071.md)'s `promote_when`
   asks for.
 
 ## Connections
 
-- **THEORY-1119 / THEORY-071.** Extends the proposal to groups, and reads
-  two conditions differently from it (dated note on THEORY-071).
-- **THEORY-1165.** A contrast at a different level. Kahl denies attributive
+- **[THEORY-1119](THEORY-1119.md) / [THEORY-071](THEORY-071.md).** Extends the proposal to groups, and reads
+  two conditions differently from it (dated note on [THEORY-071](THEORY-071.md)).
+- **[THEORY-1165](THEORY-1165.md).** A contrast at a different level. Kahl denies attributive
   agency to rule-driven revision. Rust grants minimal agency on a standing
   temporal priority rule. Both can be right.
-- **CLAIM-174.** A contrast. The paper calls intentional-stance
+- **[CLAIM-174](../claims.d/CLAIM-174.md).** A contrast. The paper calls intentional-stance
   attributions "extrinsic" (p. 42).
-- **QUESTION-260 and QUESTION-tmp1mwq4.** Bears on both; see the dated
+- **[QUESTION-260](../questions.d/QUESTION-260.md) and [QUESTION-tmp1mwq4](../questions.d/QUESTION-tmp1mwq4.md).** Bears on both; see the dated
   notes there.

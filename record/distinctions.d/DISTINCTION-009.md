@@ -109,7 +109,7 @@ proposal is the assistant's (Claude, in this session).
 
 ## Note of 2026-12-08: Rietveld and Kiverstein (2014), read
 
-Read in full in the authorized Russian translation (LIT-tmpmsq95, NOTE-tmpb5sww; the original is LIT-tmplceu3, Unfetched); quotes are the translation's Russian with the reader's English glosses, pages the translation's. A parallel in another domain, no relation. The paper
+Read in full in the authorized Russian translation ([LIT-tmpmsq95](../literature.d/LIT-tmpmsq95.md), [NOTE-tmpb5sww](../notes.d/NOTE-tmpb5sww.md); the original is [LIT-tmplceu3](../literature.d/LIT-tmplceu3.md), Unfetched); quotes are the translation's Russian with the reader's English glosses, pages the translation's. A parallel in another domain, no relation. The paper
 separates an affordance's existence, fixed by the material environment and
 the abilities available in a form of life, from its solicitation of an
 individual, fixed by that individual's concerns: solicitation is tied to

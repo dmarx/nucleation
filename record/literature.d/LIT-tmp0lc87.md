@@ -99,13 +99,13 @@ Unfetched: its open copy sits behind a Cloudflare challenge, and only its
 abstract and references were read, so it grounds nothing. Its abstract
 names two topics, "the perceived temporal persistence of the group" and
 "the processes leading to group fragmentation and schism". For the first,
-Sani, Herrera and Bowe 2009 (LIT-tmpmt0id, NOTE-tmpzpfr9) stands in: it
+Sani, Herrera and Bowe 2009 ([LIT-tmpmt0id](LIT-tmpmt0id.md), [NOTE-tmpzpfr9](../notes.d/NOTE-tmpzpfr9.md)) stands in: it
 defines perceived collective continuity by norms seen as transmitted
 across generations and periods seen as causally linked, which is the
-represented side of CLAIM-329 and QUESTION-118. Nothing read stands in for
-the second; Sani and Reicher 2000 (LIT-tmp03k8l) states the schism model
-and is Deferred. It bears on QUESTION-118, which asks, when several later
+represented side of [CLAIM-329](../claims.d/CLAIM-329.md) and [QUESTION-118](../questions.d/QUESTION-118.md). Nothing read stands in for
+the second; Sani and Reicher 2000 ([LIT-tmp03k8l](LIT-tmp03k8l.md)) states the schism model
+and is Deferred. It bears on [QUESTION-118](../questions.d/QUESTION-118.md), which asks, when several later
 collectives each continue an earlier one, which successor relation is its
-persistence (schism is that case), and on CLAIM-329, persistence by
+persistence (schism is that case), and on [CLAIM-329](../claims.d/CLAIM-329.md), persistence by
 transmission, not resemblance; perceived continuity is what A4 calls
 represented continuity, one of five it separates.

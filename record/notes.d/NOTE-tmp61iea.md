@@ -180,7 +180,7 @@ successive realizations; A4's placing of it under "historical
 persistence" was too generous. Its answer is non-causal: stipulated unity
 of slices, an invariant determinable structure, or a goal.
 
-- **CLAIM-329** (persistence by transmission, not resemblance):
+- **[CLAIM-329](../claims.d/CLAIM-329.md)** (persistence by transmission, not resemblance):
   **contrast, with partial support.** It supports the against-resemblance
   arm: a coarse structure "would at the same time be realized by numerous
   other four-piece sets all over the world—and surely, this cannot be the
@@ -189,12 +189,12 @@ of slices, an invariant determinable structure, or a goal.
   (no causal path), and Pham does not consider it. No case in it is a
   continuation without a causal path, so it does not meet the claim's
   defeater.
-- **QUESTION-118**: **a rival candidate answer, not causal.** A group
+- **[QUESTION-118](../questions.d/QUESTION-118.md)**: **a rival candidate answer, not causal.** A group
   persists "as long as there is still an overarching goal that remains"
   (p. 111). It has no machinery for plural successors and defers verdicts
   (fn 43). Fn 44's Sugababes is a total-turnover case the question could
   take up.
-- **CLAIM-615**: **supports layer 3's two directions for social groups,
+- **[CLAIM-615](../claims.d/CLAIM-615.md)**: **supports layer 3's two directions for social groups,
   contrasts on "has to be historical".** The court persists through
   non-isomorphic change (pp. 100–101; fn 21, "either model will involve a
   structural change"); isomorphic dyads are two (pp. 108–109). Pham
@@ -203,42 +203,42 @@ of slices, an invariant determinable structure, or a goal.
   Determinable Property is an invariant-structure account of persistence,
   the kind the claim's `defeated_if` names, but none of its cases is one
   in which nothing was transmitted.
-- **CLAIM-593**: **parallel, supporting, in the social domain.** Both
+- **[CLAIM-593](../claims.d/CLAIM-593.md)**: **parallel, supporting, in the social domain.** Both
   directions (pp. 100–101, 108–109); "what kind of information it should
   specify" (p. 110) parallels its "structure added by assumptions about
   the domain".
-- **CLAIM-328**: **background.** No plural-successor case. The
+- **[CLAIM-328](../claims.d/CLAIM-328.md)**: **background.** No plural-successor case. The
   universalist four-dimensionalist's many overlapping groups, picked by
   "intention and interest" (p. 107), are many entities, not many
   successor relations, and do not meet its defeater.
-- **TERM-071**: **qualifies.** Pham's "persistence" is numerical identity,
+- **[TERM-071](../terms.d/TERM-071.md)**: **qualifies.** Pham's "persistence" is numerical identity,
   by invariant determinable type or by goal, which none of the five senses
   is. The Property view's group "may exist independently of any
   realization of it—including before and after any such realizations"
   (p. 99) resembles sense 5, which the term says is not identity.
-- **LIT-486, NOTE-389** (Ritchie 2020): **a direct answer to NOTE-389's
+- **[LIT-486](../literature.d/LIT-486.md), [NOTE-389](NOTE-389.md)** (Ritchie 2020): **a direct answer to [NOTE-389](NOTE-389.md)'s
   open question, and a critique.** Pham places Ritchie under Realization
   (p. 98) and supplies the conditions Ritchie said "could be supplied"
   (p. 101). Her claim that the Beatles–Queen "would satisfy ... Ritchie's
   identity conditions" (p. 107) is weaker than worded: the condition she
   quotes is "only if" (fn 23), a necessary condition.
-- **THEORY-549** (Ritchie 2013): §3 offers candidate persistence
+- **[THEORY-549](../theory.d/THEORY-549.md)** (Ritchie 2013): §3 offers candidate persistence
   conditions through structural change, which its `promote_when` asks
   for, but does not meet it; see the note there.
-- **THEORY-575**: background; Pham restricts to organized groups (fn 2).
-- **CLAIM-611**: contrast; Pham locates continuity in the goal, not in
+- **[THEORY-575](../theory.d/THEORY-575.md)**: background; Pham restricts to organized groups (fn 2).
+- **[CLAIM-611](../claims.d/CLAIM-611.md)**: contrast; Pham locates continuity in the goal, not in
   the organization that keeps a repertoire realizable.
-- **CLAIM-1165**: parallel; a group persists through revision of its
+- **[CLAIM-1165](../claims.d/CLAIM-1165.md)**: parallel; a group persists through revision of its
   goals (p. 111), with no account of the means of revision.
-- **CLAIM-287**: contrast with the Property view's unrealized group.
-- **THEORY-1814** (Thompson): contrast; Pham works on numerical identity,
+- **[CLAIM-287](../claims.d/CLAIM-287.md)**: contrast with the Property view's unrealized group.
+- **[THEORY-1814](../theory.d/THEORY-1814.md)** (Thompson): contrast; Pham works on numerical identity,
   Thompson on succession without it.
-- **QUESTION-393**: Pham's structural changes are instances, for social
+- **[QUESTION-393](../questions.d/QUESTION-393.md)**: Pham's structural changes are instances, for social
   groups, of transformations "of time".
-- CLAIM-983, CLAIM-986 and CASE-105: the paper has no maintainer and no
+- [CLAIM-983](../claims.d/CLAIM-983.md), [CLAIM-986](../claims.d/CLAIM-986.md) and [CASE-105](../cases.d/CASE-105.md): the paper has no maintainer and no
   plural-successor case; no bearing beyond the neighbourhood.
 
-Filed from it: THEORY-tmplre4u.
+Filed from it: [THEORY-tmplre4u](../theory.d/THEORY-tmplre4u.md).
 
 ## Limitations
 

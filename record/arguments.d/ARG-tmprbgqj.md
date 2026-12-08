@@ -24,13 +24,13 @@ line:
 summary: >-
   A support judgement on A4 §4 of the exchange "Susan Hurley Themes"
   (ChatGPT, 2026-12-08), made when Slaby (2016) was read in full
-  (NOTE-tmp5rsca). Rejected as a source: Slaby never speaks of integration
+  ([NOTE-tmp5rsca](../notes.d/NOTE-tmp5rsca.md)). Rejected as a source: Slaby never speaks of integration
   or measures by autonomy, and sets mind invasion against mind extension
   rather than counting it as an extension that subordinates. What the
   reading does carry is the claim's shape, augmentation that also
-  encroaches against prior orientations, and THEORY-tmp3zlnh
-  `corroborates` CLAIM-tmpb6gpn for that much. The conclusion's standing
-  lives in CLAIM-tmpb6gpn, in A's voice, now version 2 with the attribution
+  encroaches against prior orientations, and [THEORY-tmp3zlnh](../theory.d/THEORY-tmp3zlnh.md)
+  `corroborates` [CLAIM-tmpb6gpn](../claims.d/CLAIM-tmpb6gpn.md) for that much. The conclusion's standing
+  lives in [CLAIM-tmpb6gpn](../claims.d/CLAIM-tmpb6gpn.md), in A's voice, now version 2 with the attribution
   corrected. The wording is the assistant's (Claude, in this session);
   adopting it is the owner's call.
 ---
@@ -45,9 +45,9 @@ A4 §4 drew on Slaby's "mind invasion" for the sentence "greater cognitive
 integration does not necessarily imply greater autonomy for the
 constituent agents", with an employee who becomes better at recognizing
 what matters to their employer and worse at recognizing what matters to
-themselves. CLAIM-tmpb6gpn, as first filed, cited Slaby (2016) for it.
-Premise: THEORY-tmp3zlnh, the record's reading of Slaby. Conclusion:
-CLAIM-tmpb6gpn.
+themselves. [CLAIM-tmpb6gpn](../claims.d/CLAIM-tmpb6gpn.md), as first filed, cited Slaby (2016) for it.
+Premise: [THEORY-tmp3zlnh](../theory.d/THEORY-tmp3zlnh.md), the record's reading of Slaby. Conclusion:
+[CLAIM-tmpb6gpn](../claims.d/CLAIM-tmpb6gpn.md).
 
 ## Critical questions
 
@@ -73,5 +73,5 @@ CLAIM-tmpb6gpn.
   shape and not its terms.
 
 The claim keeps its own standing: it is A's, Proposed, and the
-`corroborates` edge from THEORY-tmp3zlnh records what Slaby does lend it.
+`corroborates` edge from [THEORY-tmp3zlnh](../theory.d/THEORY-tmp3zlnh.md) records what Slaby does lend it.
 The wording is the assistant's (Claude, in this session).

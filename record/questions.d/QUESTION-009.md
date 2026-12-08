@@ -94,7 +94,7 @@ bears_on this question.
 
 ## Note of 2026-12-08: Schönherr and Westra (2017), read
 
-LIT-tmplxyuz, read in full in NOTE-tmp8oih1. A deflationary
+[LIT-tmplxyuz](../literature.d/LIT-tmplxyuz.md), read in full in [NOTE-tmp8oih1](../notes.d/NOTE-tmp8oih1.md). A deflationary
 contrast, not evidence. Its "Minimal Social Interaction" ("When two or
 more conscious human beings mutually and knowingly affect one another's
 actions", p. 9) is built to make interaction carry no new system: it

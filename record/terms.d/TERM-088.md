@@ -232,12 +232,12 @@ In the exchange "Explain First Contact RL" (ChatGPT, shared 2026-11-22), A13 §4
 
 ## Note of 2026-12-08: Lewis-Martin (2023), read
 
-A use of the "organizational autonomy" sense, and an example of why a claim should name its sense. LIT-tmpggw76 (NOTE-tmp2he7n) uses "individuality" and "individuation" for the enactive sense: a group is an individual when its processes are operationally closed and precarious (pp. 44–46). It sets aside the social theorists' "individualism" (fn. 1, p. 34). It also rejects physical cohesion, nearer this term's descriptive or dynamical senses, as insufficient: "individuality cannot be defined in strictly physical terms" (p. 42). Its autonomy is a network of mutually enabling processes, not TERM-070's closure of constraints. With precariousness dropped, which the chapter allows, a crystal would count as "self-individuating" (p. 46). A parallel, not evidence. No change to the definition. No status change.
+A use of the "organizational autonomy" sense, and an example of why a claim should name its sense. [LIT-tmpggw76](../literature.d/LIT-tmpggw76.md) ([NOTE-tmp2he7n](../notes.d/NOTE-tmp2he7n.md)) uses "individuality" and "individuation" for the enactive sense: a group is an individual when its processes are operationally closed and precarious (pp. 44–46). It sets aside the social theorists' "individualism" (fn. 1, p. 34). It also rejects physical cohesion, nearer this term's descriptive or dynamical senses, as insufficient: "individuality cannot be defined in strictly physical terms" (p. 42). Its autonomy is a network of mutually enabling processes, not [TERM-070](TERM-070.md)'s closure of constraints. With precariousness dropped, which the chapter allows, a crystal would count as "self-individuating" (p. 46). A parallel, not evidence. No change to the definition. No status change.
 
 ## Note of 2026-12-08: Rust (2025), read
 
 A parallel, and an instance of the slide this term guards
-against. Rust (2025), LIT-tmpli34g, read in NOTE-tmpnpw8t, names his sense:
+against. Rust (2025), [LIT-tmpli34g](../literature.d/LIT-tmpli34g.md), read in [NOTE-tmpnpw8t](../notes.d/NOTE-tmpnpw8t.md), names his sense:
 "I take 'individuality' as a simple synonym for 'operational closure'"
 (fn 4, p. 33). He sets aside the fuller biological senses (evolutionary
 role, genidentity). That is the rule this term asks of a claim.

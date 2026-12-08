@@ -1,7 +1,7 @@
 ---
 status: Active
 status_note: >-
-  Read in full 2026-12-08 (NOTE-tmpucw31) from the publisher's open-access
+  Read in full 2026-12-08 ([NOTE-tmpucw31](../notes.d/NOTE-tmpucw31.md)) from the publisher's open-access
   version of record. Worth reading for its application of Hawley's
   distinction between reliability and trust to institutional extended
   cognition: the extended-mind "trust and glue" criteria test reliability
@@ -9,7 +9,7 @@ status_note: >-
   limit: a conceptual argument with no data, in which the unsustainability
   of reliance-only institutions rests on pathologies drawn from other
   literatures and cognitive atrophy is a suspicion, not a finding. Source
-  of THEORY-tmpb8wwy.
+  of [THEORY-tmpb8wwy](../theory.d/THEORY-tmpb8wwy.md).
 title: 'Trust as the glue of cognitive institutions'
 version: 2
 history:
@@ -54,7 +54,7 @@ keywords: ['trust', 'reliability', 'cognitive institutions', 'socially extended 
 implementations: []
 summary: >-
   Shaun Gallagher and Enrico Petracca (2024), Philosophical Psychology
-  37(1), 216-239; online 2022-10-16. Read in full (NOTE-tmpucw31). Using
+  37(1), 216-239; online 2022-10-16. Read in full ([NOTE-tmpucw31](../notes.d/NOTE-tmpucw31.md)). Using
   Hawley's distinction, the authors argue that Clark and Chalmers'
   "trust and glue" criteria for mind extension "are all about reliability"
   (p. 8); that institutions in the socially extended sense are constituted
@@ -66,8 +66,8 @@ summary: >-
   2008 crisis are the main cases. ChatGPT's description in the exchange
   "Susan Hurley Themes" is partly right: the paper argues, and does not
   show, that trust sustains institutions, and its cognitive atrophy is a
-  suspicion. Its account is THEORY-tmpb8wwy, which bears on QUESTION-264;
-  it is a parallel to CLAIM-602 and background to CLAIM-424.
+  suspicion. Its account is [THEORY-tmpb8wwy](../theory.d/THEORY-tmpb8wwy.md), which bears on [QUESTION-264](../questions.d/QUESTION-264.md);
+  it is a parallel to [CLAIM-602](../claims.d/CLAIM-602.md) and background to [CLAIM-424](../claims.d/CLAIM-424.md).
 ---
 
 # LIT-tmpjh637: Trust as the glue of cognitive institutions
@@ -85,6 +85,6 @@ Shaun Gallagher and Enrico Petracca (2024), Philosophical Psychology 37(1), 216-
 
 ## Standing in the record
 
-Active, read in full in NOTE-tmpucw31; source of THEORY-tmpb8wwy. A
-conceptual argument with no data. It bears on QUESTION-264, is a parallel to
-CLAIM-602 and CLAIM-673, and is background to CLAIM-424 and QUESTION-259.
+Active, read in full in [NOTE-tmpucw31](../notes.d/NOTE-tmpucw31.md); source of [THEORY-tmpb8wwy](../theory.d/THEORY-tmpb8wwy.md). A
+conceptual argument with no data. It bears on [QUESTION-264](../questions.d/QUESTION-264.md), is a parallel to
+[CLAIM-602](../claims.d/CLAIM-602.md) and [CLAIM-673](../claims.d/CLAIM-673.md), and is background to [CLAIM-424](../claims.d/CLAIM-424.md) and [QUESTION-259](../questions.d/QUESTION-259.md).

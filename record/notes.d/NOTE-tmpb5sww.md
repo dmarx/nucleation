@@ -210,7 +210,7 @@ intentionality".
 
 ## Bearing on the record
 
-- **CLAIM-tmp5xjyh** (four sets of possibility need not coincide).
+- **[CLAIM-tmp5xjyh](../claims.d/CLAIM-tmp5xjyh.md)** (four sets of possibility need not coincide).
   Supports, in part, and qualifies. The paper has two of the sets:
   available to a form of life, and soliciting an individual. That most
   available affordances solicit no one in particular (p.193) documents
@@ -219,41 +219,41 @@ intentionality".
   lacking the ability for what its form of life affords (p.184). The
   closed state palaces (p.185) are a parallel for "available, not
   authorized", which the paper does not frame so.
-- **TERM-237** (attentional autonomy). Parallel and contrast. Education of
+- **[TERM-237](../terms.d/TERM-237.md)** (attentional autonomy). Parallel and contrast. Education of
   attention (p.178) is others shaping what becomes salient as part of
   learning a skill, which fits the term's clause that it does not require
   excluding outside influence; the DBS field's width, depth and height
   (p.201) parallel the term's dimensions. The paper says nothing about who
   governs the arrangements that shape salience.
-- **DISTINCTION-009** (quality assurance decides what is available;
+- **[DISTINCTION-009](../distinctions.d/DISTINCTION-009.md)** (quality assurance decides what is available;
   curation favours some of it). Parallel, in another domain: existence of
   an affordance against its solicitation of an individual, "в отличие от
   существования самого аффорданса" (p.192), is an available set against
   weights over it. The available set is relative to a chosen grain of form
   of life (p.176), as the distinction's note of 2026-12-06 has it relative
   to a declared organization.
-- **QUESTION-264** (when the organizations of significance, effectiveness
+- **[QUESTION-264](../questions.d/QUESTION-264.md)** (when the organizations of significance, effectiveness
   and persistence coincide). Background, partial: existence is fixed at the
   form-of-life level and solicitation at the individual's, so the two
   diverge by default (p.193); the one condition given for their meeting is
   grip (p.192), and selection is called unsolved (p.191). Affordances last
   as long as the form of life keeps the abilities (p.189), a parallel to
   the reproducing organization.
-- **TERM-072** (perspective). Parallel: sense 1 conditions availability,
+- **[TERM-072](../terms.d/TERM-072.md)** (perspective). Parallel: sense 1 conditions availability,
   significance and efficacy together; the paper has availability
   (landscape) and significance (solicitation by concerns) joined by
   skilled responsiveness, for individuals, not organizations.
-- **TERM-094**, **CLAIM-1386**, **THEORY-2334** (action readiness).
+- **[TERM-094](../terms.d/TERM-094.md)**, **[CLAIM-1386](../claims.d/CLAIM-1386.md)**, **[THEORY-2334](../theory.d/THEORY-2334.md)** (action readiness).
   Background: the paper uses Frijda's action readiness for how a
   solicitation shows in the body (pp.192-193), a concern-relative
-  potentiation like CLAIM-1386's.
-- **CLAIM-296** (deployability is a relation). Parallel: the relational
+  potentiation like [CLAIM-1386](../claims.d/CLAIM-1386.md)'s.
+- **[CLAIM-296](../claims.d/CLAIM-296.md)** (deployability is a relation). Parallel: the relational
   definition (p.183) and the gap between what a form of life affords and
   what one individual can use (p.184).
-- **CLAIM-275** (intervention can precede interpretation). Weak parallel:
+- **[CLAIM-275](../claims.d/CLAIM-275.md)** (intervention can precede interpretation). Weak parallel:
   an affordance available before anyone used it (p.189).
 
-THEORY-tmpl0jzg is filed from this reading.
+[THEORY-tmpl0jzg](../theory.d/THEORY-tmpl0jzg.md) is filed from this reading.
 
 ## Limitations
 

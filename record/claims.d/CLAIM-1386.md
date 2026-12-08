@@ -109,7 +109,7 @@ it, or [TERM-076](../terms.d/TERM-076.md)'s sign of position. That is [CLAIM-141
 
 ## Note of 2026-12-08: Rietveld and Kiverstein (2014), read
 
-Read in full in the authorized Russian translation (LIT-tmpmsq95, NOTE-tmpb5sww; the original is LIT-tmplceu3, Unfetched); quotes are the translation's Russian with the reader's English glosses, pages the translation's. A parallel at the level of the environment, no
+Read in full in the authorized Russian translation ([LIT-tmpmsq95](../literature.d/LIT-tmpmsq95.md), [NOTE-tmpb5sww](../notes.d/NOTE-tmpb5sww.md); the original is [LIT-tmplceu3](../literature.d/LIT-tmplceu3.md), Unfetched); quotes are the translation's Russian with the reader's English glosses, pages the translation's. A parallel at the level of the environment, no
 relation. The paper's solicitation is concern-relative, as this claim's
 potentiation is: an affordance "становится требованием, когда он
 соответствует нашим динамично изменяющимся потребностям" [becomes a

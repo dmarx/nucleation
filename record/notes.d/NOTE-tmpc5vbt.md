@@ -167,46 +167,46 @@ for synchronic and "Reciprocal causation" for diachronic constitution
 ## Connections
 
 It builds on Kirchhoff (2015, 2017), Gallagher (2018) and De Jaegher, Di
-Paolo and Gallagher (2010, LIT-tmp7szsv), and borrows its dynamics from
+Paolo and Gallagher (2010, [LIT-tmp7szsv](../literature.d/LIT-tmp7szsv.md)), and borrows its dynamics from
 Haken and its account of practice from Hutchins (2011). Its opponents are
-Block (2005), Adams and Aizawa (2001, LIT-438; 2008) and Carruthers (2015).
-Its reply to them is Hurley (2010, LIT-tmp6s6qr), read here only as
-quoted. Kirchhoff and Kiverstein (2020, LIT-tmp60pat) is the later
+Block (2005), Adams and Aizawa (2001, [LIT-438](../literature.d/LIT-438.md); 2008) and Carruthers (2015).
+Its reply to them is Hurley (2010, [LIT-tmp6s6qr](../literature.d/LIT-tmp6s6qr.md)), read here only as
+quoted. Kirchhoff and Kiverstein (2020, [LIT-tmp60pat](../literature.d/LIT-tmp60pat.md)) is the later
 statement for conscious experience.
 
 ## Bearing on the record
 
-- **QUESTION-tmpm1lkd** (can a history constitute a present perspective,
+- **[QUESTION-tmpm1lkd](../questions.d/QUESTION-tmpm1lkd.md)** (can a history constitute a present perspective,
   and what observation tells it from production?): qualifies it, by
   concession on one horn. For social cognition, the authors' diachronic
   constitution is causation by their own statement (n. 9, p. 6), so on
-  CLAIM-528's division it is production with reciprocity added. They give
+  [CLAIM-528](../claims.d/CLAIM-528.md)'s division it is production with reciprocity added. They give
   no observation that separates it from diachronic causation; the one test
   they cite, the still-face "lesion" (p. 14), is a causal intervention.
-- **CLAIM-528**: a parallel, consistent with it, not evidence for it. The
+- **[CLAIM-528](../claims.d/CLAIM-528.md)**: a parallel, consistent with it, not evidence for it. The
   paper's constitution is a dependence through time called causal (n. 9;
-  Table 1), CLAIM-528's reading 1. Its pairing of scale with time scale
+  Table 1), [CLAIM-528](../claims.d/CLAIM-528.md)'s reading 1. Its pairing of scale with time scale
   (p. 7; n. 10) parallels part 3, without the conclusion that the verdict
   is relative to resolution. None of its defeated_if conditions is met.
-- **CLAIM-530**: n. 12 bets on interventionism or mutual manipulation to
-  fix the constitutive relation; CLAIM-530 holds that mutual manipulability
+- **[CLAIM-530](../claims.d/CLAIM-530.md)**: n. 12 bets on interventionism or mutual manipulation to
+  fix the constitutive relation; [CLAIM-530](../claims.d/CLAIM-530.md) holds that mutual manipulability
   places the boundary only through a parthood clause the experiments
   presuppose. A contrast the paper does not address.
-- **THEORY-582**: a contrast that leaves it standing. The Hurley reply
-  attacks an internal/external alignment that THEORY-582 does not need (its
+- **[THEORY-582](../theory.d/THEORY-582.md)**: a contrast that leaves it standing. The Hurley reply
+  attacks an internal/external alignment that [THEORY-582](../theory.d/THEORY-582.md) does not need (its
   counter-cases, strip and kidney, are not internal/external splits), and
   the paper concedes the missing premise is not supplied (n. 12). The
   dancing passage (p. 9) grants Adams and Aizawa's pendulum point for
   individuals.
-- **CLAIM-172**: a parallel. Its peers' collective variable, with no
-  parthood inferred, is the record's route past THEORY-582 that the
+- **[CLAIM-172](../claims.d/CLAIM-172.md)**: a parallel. Its peers' collective variable, with no
+  parthood inferred, is the record's route past [THEORY-582](../theory.d/THEORY-582.md) that the
   dancing passage approaches without taking.
-- **THEORY-520**, LIT-571, NOTE-456: background and a parallel.
+- **[THEORY-520](../theory.d/THEORY-520.md)**, [LIT-571](../literature.d/LIT-571.md), [NOTE-456](NOTE-456.md): background and a parallel.
   Engagement "starting to acquire a momentum of its own" (p. 7) restates
   the interaction's autonomy; De Jaegher and Di Paolo (2007) is not cited.
   The evidence is reported and does not hold individual capacities fixed,
-  so nothing toward THEORY-520's promote_when.
-- THEORY-tmpzjlci is filed from this reading.
+  so nothing toward [THEORY-520](../theory.d/THEORY-520.md)'s promote_when.
+- [THEORY-tmpzjlci](../theory.d/THEORY-tmpzjlci.md) is filed from this reading.
 - No instruction for machine-learning practice.
 
 ## Limitations

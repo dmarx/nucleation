@@ -98,11 +98,11 @@ Not read. From the abstract (Macquarie page) and as reported by others:
   distinguish "components of cognition from causal background conditions
   and lower-level correlates" and make extended cognition "a legitimate
   empirical hypothesis amenable to experimental test and confirmation".
-- As reported by Baumgartner & Wilutzky (LIT-tmpryfly), draft p. 7 n. 2:
+- As reported by Baumgartner & Wilutzky ([LIT-tmpryfly](LIT-tmpryfly.md)), draft p. 7 n. 2:
   "Kaplan (2012) interprets MM as a criterion for demarcating the
   boundaries of mechanisms. We believe that this is a misinterpretation
   due to the fact that he disregards MM's parthood condition." Gillett et
-  al. 2022 (LIT-tmpcqtu5), with Kaplan as co-author, p. 2 n. 1:
+  al. 2022 ([LIT-tmpcqtu5](LIT-tmpcqtu5.md)), with Kaplan as co-author, p. 2 n. 1:
   "Regrettably, Kaplan (2012) omitted the parthood requirement on MM."
 - As reported by Baumgartner & Wilutzky, p. 6, Kaplan (2012, 562–564)
   reads Ballard et al.'s block copying as a top-down and a bottom-up
@@ -116,10 +116,10 @@ Not read. From the abstract (Macquarie page) and as reported by others:
 Unavailable: no lawful full text was reached, so it grounds nothing. The
 abstract bears out A4 (§6): it proposes mutual manipulability as the
 criterion of the boundaries of cognition. As Baumgartner & Wilutzky
-(LIT-tmpryfly) and Gillett et al. (LIT-tmpcqtu5) report it, it applies
+([LIT-tmpryfly](LIT-tmpryfly.md)) and Gillett et al. ([LIT-tmpcqtu5](LIT-tmpcqtu5.md)) report it, it applies
 the criterion without its parthood condition, which is what makes it a
-boundary criterion and what CLAIM-530 says the manipulability conditions
+boundary criterion and what [CLAIM-530](../claims.d/CLAIM-530.md) says the manipulability conditions
 cannot do. Baumgartner & Wilutzky apply to it the result
 [THEORY-1288](../theory.d/THEORY-1288.md) reports ([LIT-1934](LIT-1934.md), [LIT-1939](LIT-1939.md), [LIT-1924](LIT-1924.md)), in
-THEORY-tmpdl02r. Krickel's [LIT-1925](LIT-1925.md) tries to save the criterion; it bears on
+[THEORY-tmpdl02r](../theory.d/THEORY-tmpdl02r.md). Krickel's [LIT-1925](LIT-1925.md) tries to save the criterion; it bears on
 [QUESTION-598](../questions.d/QUESTION-598.md).

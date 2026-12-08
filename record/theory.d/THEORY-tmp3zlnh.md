@@ -40,7 +40,7 @@ bears_on:
 - QUESTION-070
 - QUESTION-260
 summary: >-
-  Slaby (2016), LIT-tmps1m5i, read in full in NOTE-tmp5rsca. Affect-intensive
+  Slaby (2016), [LIT-tmps1m5i](../literature.d/LIT-tmps1m5i.md), read in full in [NOTE-tmp5rsca](../notes.d/NOTE-tmp5rsca.md). Affect-intensive
   domains, the corporate workplace above all, habituate members toward the
   domain's goals by contagion, sanctioning, selection for "weak spots" and
   devices that carry the office into private life; where this runs against
@@ -57,8 +57,8 @@ summary: >-
 ## Source
 
 Slaby (2016), "Mind Invasion: Situated Affectivity and the Corporate Life
-Hack", Frontiers in Psychology 7, 266, LIT-tmps1m5i, read in full in
-NOTE-tmp5rsca from the published version (Europe PMC). The copy has no page
+Hack", Frontiers in Psychology 7, 266, [LIT-tmps1m5i](../literature.d/LIT-tmps1m5i.md), read in full in
+[NOTE-tmp5rsca](../notes.d/NOTE-tmp5rsca.md) from the published version (Europe PMC). The copy has no page
 numbers; references are to sections.
 
 ## What was actually shown
@@ -95,7 +95,7 @@ devices "buzzing with customized heteronomy".
 ## What this does not say
 
 - **Not that integration does not imply autonomy.** That sentence, which
-  CLAIM-tmpb6gpn quotes, is ChatGPT's (A4 of the exchange "Susan Hurley
+  [CLAIM-tmpb6gpn](../claims.d/CLAIM-tmpb6gpn.md) quotes, is ChatGPT's (A4 of the exchange "Susan Hurley
   Themes"), not Slaby's. Slaby sets invasion against extension, and doubts
   there are "fully constituted 'users'—i.e., autonomous individuals—to
   begin with".
@@ -112,14 +112,14 @@ devices "buzzing with customized heteronomy".
 
 ## Connections
 
-- **CLAIM-tmpb6gpn** (`corroborates`, partly): the shape of a capacity
+- **[CLAIM-tmpb6gpn](../claims.d/CLAIM-tmpb6gpn.md)** (`corroborates`, partly): the shape of a capacity
   gained with encroachment on the ends it serves; not its integration and
   autonomy terms.
-- **QUESTION-070** (`bears_on`): a case of an organized domain whose
+- **[QUESTION-070](../questions.d/QUESTION-070.md)** (`bears_on`): a case of an organized domain whose
   affective intentionality is not its members', not filed as manipulation.
-- **QUESTION-260** (`bears_on`): a perspective that becomes constitutive by
+- **[QUESTION-260](../questions.d/QUESTION-260.md)** (`bears_on`): a perspective that becomes constitutive by
   habituation, "they are us".
-- **TERM-193**: a close parallel, affective capture of a person by a
+- **[TERM-193](../terms.d/TERM-193.md)**: a close parallel, affective capture of a person by a
   domain, with prior orientations as the independent concerns.
-- **CLAIM-1628**, **CLAIM-424**, **QUESTION-071**, **TERM-066**: the
-  formed evaluator; see NOTE-tmp5rsca.
+- **[CLAIM-1628](../claims.d/CLAIM-1628.md)**, **[CLAIM-424](../claims.d/CLAIM-424.md)**, **[QUESTION-071](../questions.d/QUESTION-071.md)**, **[TERM-066](../terms.d/TERM-066.md)**: the
+  formed evaluator; see [NOTE-tmp5rsca](../notes.d/NOTE-tmp5rsca.md).

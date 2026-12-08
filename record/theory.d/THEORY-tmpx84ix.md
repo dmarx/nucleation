@@ -34,8 +34,8 @@ source:
 bears_on:
 - QUESTION-264
 summary: >-
-  Petracca & Gallagher (2025), LIT-tmpiy5qh, read in full in
-  NOTE-tmp98gmw. Against Frolov's post-Northian account, which keeps
+  Petracca & Gallagher (2025), [LIT-tmpiy5qh](../literature.d/LIT-tmpiy5qh.md), read in full in
+  [NOTE-tmp98gmw](../notes.d/NOTE-tmp98gmw.md). Against Frolov's post-Northian account, which keeps
   mental models as the content of norms, they place a norm "in the
   relation between individuals and institutions" (p. 2), as "a
   rule-in-action" (p. 10). The sharp edge: a conceptual argument from a
@@ -52,8 +52,8 @@ summary: >-
 ## Source
 
 Petracca & Gallagher (2025), "Norms are relational: cognitive
-institutions, practices, and the 'where' question", LIT-tmpiy5qh, read in
-full in NOTE-tmp98gmw from the publisher's open-access PDF: pp. 8–13 (the
+institutions, practices, and the 'where' question", [LIT-tmpiy5qh](../literature.d/LIT-tmpiy5qh.md), read in
+full in [NOTE-tmp98gmw](../notes.d/NOTE-tmp98gmw.md) from the publisher's open-access PDF: pp. 8–13 (the
 'where' question, norms in the practice, market rules as practices) and
 notes 6–8.
 
@@ -92,7 +92,7 @@ The authors argue they do not; they offer no observation that tests it.
   Bourdieu in n. 8; the rule-following problem is named and not worked.
 - **It says nothing on validity.** "Normativity" takes in cognitive,
   behavioural and moral dimensions together (p. 2). Whether a norm in
-  force is binding is a separate question (DISTINCTION-014), which the
+  force is binding is a separate question ([DISTINCTION-014](../distinctions.d/DISTINCTION-014.md)), which the
   account does not ask.
 - **It does not deny that rules are written.** Formal rules exist and help
   learners (p. 11); the claim is that practice comes first and they are
@@ -102,15 +102,15 @@ The authors argue they do not; they offer no observation that tests it.
 
 ## Connections
 
-- **QUESTION-264** (`bears_on`): for norms, the account makes the
+- **[QUESTION-264](../questions.d/QUESTION-264.md)** (`bears_on`): for norms, the account makes the
   meaningful, the effective and the reproducing organization one
   practice. It is evidence that they can coincide, not an answer to when.
-- **DISTINCTION-014**: the account fuses realization with existence, so
+- **[DISTINCTION-014](../distinctions.d/DISTINCTION-014.md)**: the account fuses realization with existence, so
   an unrealized warranted requirement is not a norm on it.
-- **THEORY-414**: a contrast on representation, not a rival; the authors
+- **[THEORY-414](THEORY-414.md)**: a contrast on representation, not a rival; the authors
   accept rules in coordination if the coordination is "of and about
   practices" (p. 16).
-- **TERM-229**: the placement of what settles conduct in the system's
+- **[TERM-229](../terms.d/TERM-229.md)**: the placement of what settles conduct in the system's
   uptake is a parallel; no edge.
-- **CLAIM-1284**: a different stability mechanism (habit, sedimentation),
+- **[CLAIM-1284](../claims.d/CLAIM-1284.md)**: a different stability mechanism (habit, sedimentation),
   not evidence for the reliance loop; no edge.

@@ -268,7 +268,7 @@ unchanged.
 
 ## Note of 2026-12-08: Pham (2025), read
 
-From the reading in NOTE-tmp61iea (LIT-tmpog7d8). **A contrast.** Pham
+From the reading in [NOTE-tmp61iea](../notes.d/NOTE-tmp61iea.md) ([LIT-tmpog7d8](../literature.d/LIT-tmpog7d8.md)). **A contrast.** Pham
 locates what carries an organized group through change in its goal or
 function, not in its members or "mere structure" (p. 112). This claim
 locates it in the particular organization that keeps the repertoire

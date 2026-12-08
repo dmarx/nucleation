@@ -83,8 +83,8 @@ a reading confirm the work states this account.
 
 ## Note of 2026-12-08: Rust (2025), read
 
-A parallel, no relation. Rust (2025), LIT-tmpli34g, read in
-NOTE-tmpnpw8t, fn 9 (p. 37), following Elder-Vass, grants that Luhmann's
+A parallel, no relation. Rust (2025), [LIT-tmpli34g](../literature.d/LIT-tmpli34g.md), read in
+[NOTE-tmpnpw8t](../notes.d/NOTE-tmpnpw8t.md), fn 9 (p. 37), following Elder-Vass, grants that Luhmann's
 self-perpetuating communications may meet closure. He says Luhmann's
 account "either struggles to satisfy the second, interactional asymmetry
 condition, or is at least conspicuously silent on how it would do so". It

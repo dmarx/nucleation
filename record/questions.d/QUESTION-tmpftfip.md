@@ -47,7 +47,7 @@ the mechanism is used, not that the capacity consists in it. The wording is the 
 
 ## Note of 2026-12-08: Schönherr and Westra (2017), read
 
-LIT-tmplxyuz, read in full in NOTE-tmp8oih1. Background, reported
+[LIT-tmplxyuz](../literature.d/LIT-tmplxyuz.md), read in full in [NOTE-tmp8oih1](../notes.d/NOTE-tmp8oih1.md). Background, reported
 second-hand. It reports Level-2 perspective-taking arising spontaneously
 when a co-present partner with a similar goal sees a numeral differently,
 though "the actions of the other agent were always irrelevant" (p. 13,

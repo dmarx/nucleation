@@ -160,7 +160,7 @@ proposed. The wording of the note is the assistant's (Claude, in this session); 
 
 ## Note of 2026-12-08: Slaby (2016), read
 
-From NOTE-tmp5rsca (LIT-tmps1m5i). **A parallel, and it qualifies.** Slaby's
+From [NOTE-tmp5rsca](../notes.d/NOTE-tmp5rsca.md) ([LIT-tmps1m5i](../literature.d/LIT-tmps1m5i.md)). **A parallel, and it qualifies.** Slaby's
 "enough of a say in determining the further course that the technical and
 institutional infrastructures will take" (Moving beyond the user/resource
 model) is a governing capacity in this claim's sense. He adds a route the
@@ -173,7 +173,7 @@ about affect and the reading gives no evidence on it as stated.
 
 ## Note of 2026-12-08: Gallagher and Petracca (2022), read
 
-From NOTE-tmpucw31 (LIT-tmpjh637), filed as THEORY-tmpb8wwy. **Partly a
+From [NOTE-tmpucw31](../notes.d/NOTE-tmpucw31.md) ([LIT-tmpjh637](../literature.d/LIT-tmpjh637.md)), filed as [THEORY-tmpb8wwy](../theory.d/THEORY-tmpb8wwy.md). **Partly a
 contrast, partly a parallel.** The paper does not ask which capacity a
 support takes over: its atrophy worry attaches to automatic endorsement of
 reliable mechanisms in general (p. 17), and pencil-and-paper arithmetic is

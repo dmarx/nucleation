@@ -95,22 +95,22 @@ The question is unchanged.
 
 ## Note of 2026-12-08: Lewis-Martin (2023), read
 
-Thin background, with no relation written. In LIT-tmpggw76 (NOTE-tmp2he7n), a group's demands are reproduced among "goal-blind" members through "felt pressures": from members who enforce the rules, from non-members' expectations, and from economic or political circumstances (p. 53). Collective acceptance plays no part. That bears on part 1, reproduction without the members endorsing what they reproduce. Part 2, reflexive governance, is not addressed in the chapter. The question is unchanged.
+Thin background, with no relation written. In [LIT-tmpggw76](../literature.d/LIT-tmpggw76.md) ([NOTE-tmp2he7n](../notes.d/NOTE-tmp2he7n.md)), a group's demands are reproduced among "goal-blind" members through "felt pressures": from members who enforce the rules, from non-members' expectations, and from economic or political circumstances (p. 53). Collective acceptance plays no part. That bears on part 1, reproduction without the members endorsing what they reproduce. Part 2, reflexive governance, is not addressed in the chapter. The question is unchanged.
 
 ## Note of 2026-12-08: Slaby, Mühlhoff and Wüschner (2017), read
 
-From NOTE-tmp8zo1u (LIT-tmpe8dxl), filed as THEORY-tmptao4j. **Supports
+From [NOTE-tmp8zo1u](../notes.d/NOTE-tmp8zo1u.md) ([LIT-tmpe8dxl](../literature.d/LIT-tmpe8dxl.md)), filed as [THEORY-tmptao4j](../theory.d/THEORY-tmptao4j.md). **Supports
 part 1, as a description.** An affective arrangement is a heterogeneous
 ensemble, "persons, things, artifacts, spaces, discourses, behaviors, and
 expressions" (p. 4), that reproduces its patterns through sedimented
 habituation, "'conservation devices'" (p. 8), partly arranged by
 management and partly self-arranging, "always going beyond what was
 planned" (p. 7). No data, and part 2, reflexive governance, is not
-addressed. Relation: THEORY-tmptao4j `bears_on`. The question is unchanged.
+addressed. Relation: [THEORY-tmptao4j](../theory.d/THEORY-tmptao4j.md) `bears_on`. The question is unchanged.
 
 ## Note of 2026-12-08: Gallagher and Petracca (2022), read
 
-From NOTE-tmpucw31 (LIT-tmpjh637). **Background, no relation.** The paper's
+From [NOTE-tmpucw31](../notes.d/NOTE-tmpucw31.md) ([LIT-tmpjh637](../literature.d/LIT-tmpjh637.md)). **Background, no relation.** The paper's
 socially extended institutions are "built upon (constituted by) social
 interactions" (p. 6) and organized by task dependency, after Slors (p. 6).
 It says how such an institution is sustained, not how it comes to govern

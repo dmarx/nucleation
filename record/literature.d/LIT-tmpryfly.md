@@ -1,14 +1,14 @@
 ---
 status: Active
 status_note: >-
-  read in full 2026-12-08 (NOTE-tmpyto2q) from the authors' penultimate
+  read in full 2026-12-08 ([NOTE-tmpyto2q](../notes.d/NOTE-tmpyto2q.md)) from the authors' penultimate
   draft; worth keeping as the application of the fat-handedness result to
   extended cognition and to Kaplan's mutual-manipulability criterion
-  (LIT-tmpb7c97): surgical mutual manipulability makes cognition
+  ([LIT-tmpb7c97](LIT-tmpb7c97.md)): surgical mutual manipulability makes cognition
   constituted neither in nor outside the brain, its fat-handed relaxation
   presupposes the boundary it was meant to find and leaves constitution
   underdetermined, so no experiment shows that an extracerebral process
-  constitutes a cognitive one (THEORY-tmpdl02r). Main limit: the closing
+  constitutes a cognitive one ([THEORY-tmpdl02r](../theory.d/THEORY-tmpdl02r.md)). Main limit: the closing
   claim that the inference to constitution is pragmatic is sketched, not
   worked through on cases.
 title: 'Is it possible to experimentally determine the extension of cognition?'
@@ -69,7 +69,7 @@ summary: >-
 
 Baumgartner, M., & Wilutzky, W. (2017). Is it possible to experimentally determine the extension of cognition? *Philosophical Psychology*, 30(8), 1104–1125.
 
-Read in full in NOTE-tmpyto2q.
+Read in full in [NOTE-tmpyto2q](../notes.d/NOTE-tmpyto2q.md).
 
 ## Key takeaways
 
@@ -90,8 +90,8 @@ Read in full in NOTE-tmpyto2q.
 
 ## Standing in the record
 
-It stands in for Kaplan 2012 (LIT-tmpb7c97) for that paper's criterion
+It stands in for Kaplan 2012 ([LIT-tmpb7c97](LIT-tmpb7c97.md)) for that paper's criterion
 and its block-copying application, as Baumgartner and Wilutzky
 reconstruct them, not for Kaplan's argument against rival criteria. It
-extends THEORY-1288's result (LIT-1934, LIT-1939) to extended cognition
-and bears on CLAIM-528, CLAIM-530 and QUESTION-598.
+extends [THEORY-1288](../theory.d/THEORY-1288.md)'s result ([LIT-1934](LIT-1934.md), [LIT-1939](LIT-1939.md)) to extended cognition
+and bears on [CLAIM-528](../claims.d/CLAIM-528.md), [CLAIM-530](../claims.d/CLAIM-530.md) and [QUESTION-598](../questions.d/QUESTION-598.md).

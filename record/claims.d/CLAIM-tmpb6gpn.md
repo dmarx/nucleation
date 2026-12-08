@@ -70,7 +70,7 @@ a different organization of practical significance." A calls mind invasion
 for the constituent agents."
 
 These sentences and the employee example are A's, not Slaby's. Slaby's
-paper (read in NOTE-tmp5rsca) defines mind invasion as domain shaping that
+paper (read in [NOTE-tmp5rsca](../notes.d/NOTE-tmp5rsca.md)) defines mind invasion as domain shaping that
 "goes discernibly against these individuals' prior orientations" and is
 "in the long run detrimental to their personal flourishing"
 (Introduction), sets it against "mind extension" rather than treating it
@@ -107,8 +107,8 @@ does not imply the second.
 
 ## Note of 2026-12-08: Slaby (2016), read
 
-From Slaby's paper, read in full in NOTE-tmp5rsca (LIT-tmps1m5i), filed as
-THEORY-tmp3zlnh. The reading **qualifies** the claim. It supports the shape:
+From Slaby's paper, read in full in [NOTE-tmp5rsca](../notes.d/NOTE-tmp5rsca.md) ([LIT-tmps1m5i](../literature.d/LIT-tmps1m5i.md)), filed as
+[THEORY-tmp3zlnh](../theory.d/THEORY-tmp3zlnh.md). The reading **qualifies** the claim. It supports the shape:
 "The world of unlimited access, while empowering, also encroaches upon
 various spheres of existence" (The socially invaded mind II), and the
 domain's objectives come to "seem natural" to those it habituates
@@ -118,12 +118,12 @@ that the technical and institutional infrastructures will take?" (Moving
 beyond the user/resource model). It does not support the claim's terms:
 Slaby's mind invasion is set against extension, it shapes dispositions and
 identity rather than capacities, and its criterion is prior orientations and
-flourishing, not autonomy. Relation: THEORY-tmp3zlnh `corroborates`, for the
+flourishing, not autonomy. Relation: [THEORY-tmp3zlnh](../theory.d/THEORY-tmp3zlnh.md) `corroborates`, for the
 shape only. The attribution is corrected in version 2.
 
 ## Note of 2026-12-08: Slaby, Mühlhoff and Wüschner (2017), read
 
-From NOTE-tmp8zo1u (LIT-tmpe8dxl). **Background.** The paper does not state
+From [NOTE-tmp8zo1u](../notes.d/NOTE-tmp8zo1u.md) ([LIT-tmpe8dxl](../literature.d/LIT-tmpe8dxl.md)). **Background.** The paper does not state
 the claim and has no measure of a capacity gained against governance lost.
 The nearest passages: a team coheres through "affective roles which are
 thus always to some extent self-alienating and group dependent" (p. 7), and

@@ -23,10 +23,10 @@ line:
 - organization-of-perspective
 summary: >-
   A support judgement made when Rietveld and Kiverstein (2014) was read in
-  its authorized Russian translation (NOTE-tmpb5sww). The reading is
+  its authorized Russian translation ([NOTE-tmpb5sww](../notes.d/NOTE-tmpb5sww.md)). The reading is
   evidence for one of the claim's separations, the afforded against the
-  significant, and the `corroborates` edge from THEORY-tmpl0jzg to
-  CLAIM-tmp5xjyh is for that much only. The claim's other two sets,
+  significant, and the `corroborates` edge from [THEORY-tmpl0jzg](../theory.d/THEORY-tmpl0jzg.md) to
+  [CLAIM-tmp5xjyh](../claims.d/CLAIM-tmp5xjyh.md) is for that much only. The claim's other two sets,
   authorized and realizable (the assistant's split of A4's third set), and
   its scope over organizations rather than skilled individuals, need other
   evidence. Proposed: the inference holds for the pair; whether a partial
@@ -40,9 +40,9 @@ summary: >-
 
 ## The inference
 
-CLAIM-tmp5xjyh holds that, for an organization, the afforded, the
+[CLAIM-tmp5xjyh](../claims.d/CLAIM-tmp5xjyh.md) holds that, for an organization, the afforded, the
 significant, the settleable and the realizable actions are four sets, none
-fixed by another. THEORY-tmpl0jzg reads Rietveld and Kiverstein as holding
+fixed by another. [THEORY-tmpl0jzg](../theory.d/THEORY-tmpl0jzg.md) reads Rietveld and Kiverstein as holding
 that affordances are relations between aspects of the material environment
 and abilities available to a form of life (p.183 of the translation), and
 that of the affordances available at a place and time "большинство будет

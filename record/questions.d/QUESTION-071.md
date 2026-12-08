@@ -395,7 +395,7 @@ governability.
 
 ## Note of 2026-12-08: Slaby (2016), read
 
-From NOTE-tmp5rsca (LIT-tmps1m5i). **A parallel**, from affect: "It can be
+From [NOTE-tmp5rsca](../notes.d/NOTE-tmp5rsca.md) ([LIT-tmps1m5i](../literature.d/LIT-tmps1m5i.md)). **A parallel**, from affect: "It can be
 hard to tell, in a given case, what deserves my wholehearted endorsement—and
 what is an unwanted mind invader instead" (Outlook). Slaby's test is
 historical (habituation by a domain, against prior orientations), not

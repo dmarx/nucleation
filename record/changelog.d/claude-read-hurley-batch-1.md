@@ -4,5 +4,5 @@
 
 ### Changed
 
-- CLAIM-tmpb6gpn no longer attributes its integration-and-autonomy sentence to Slaby: it is ChatGPT's, and Slaby's paper supports only its shape.
+- [CLAIM-tmpb6gpn](record/claims.d/CLAIM-tmpb6gpn.md) no longer attributes its integration-and-autonomy sentence to Slaby: it is ChatGPT's, and Slaby's paper supports only its shape.
 - The filer's brief is persisted as `file-reading` v1, and the read-and-file skill names it.

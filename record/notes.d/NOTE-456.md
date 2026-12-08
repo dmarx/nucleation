@@ -159,8 +159,8 @@ Tronick.
 
 ## Note of 2026-12-08: Jurgens and Kirchhoff (2019), read
 
-Background. Jurgens and Kirchhoff (2019, LIT-tmp7t5yh, read in
-NOTE-tmpc5vbt) build an enactive account of social cognition on the same
+Background. Jurgens and Kirchhoff (2019, [LIT-tmp7t5yh](../literature.d/LIT-tmp7t5yh.md), read in
+[NOTE-tmpc5vbt](NOTE-tmpc5vbt.md)) build an enactive account of social cognition on the same
 programme (De Jaegher, Di Paolo and Gallagher 2010; Fuchs and De Jaegher
 2009) without citing this paper, and add a metaphysics of constitution:
 "diachronic constitution", which they count "a species of causation" (n. 9,
@@ -170,7 +170,7 @@ sustaining a pattern.
 
 ## Note of 2026-12-08: Schönherr and Westra (2017), read
 
-LIT-tmplxyuz, read in full in NOTE-tmp8oih1. It widens one
+[LIT-tmplxyuz](../literature.d/LIT-tmplxyuz.md), read in full in [NOTE-tmp8oih1](NOTE-tmp8oih1.md). It widens one
 limitation above and disputes two claims. The limitation that
 "autonomous" for a minutes-long interaction stretches precarious
 operational closure is echoed by its autonomy dilemma (pp. 6–8), aimed at

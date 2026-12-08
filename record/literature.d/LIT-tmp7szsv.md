@@ -69,8 +69,8 @@ causing it.
 
 ## Note of 2026-12-08: Schönherr and Westra (2017), read
 
-Read by citation in Schönherr and Westra (2017), LIT-tmplxyuz,
-NOTE-tmp8oih1, whose main target this paper is. They quote its
+Read by citation in Schönherr and Westra (2017), [LIT-tmplxyuz](LIT-tmplxyuz.md),
+[NOTE-tmp8oih1](../notes.d/NOTE-tmp8oih1.md), whose main target this paper is. They quote its
 definition of social interaction (p. 441) as "the most influential" (their
 p. 5), strike its clause "their relational dynamics acquire an autonomy of
 their own" (p. 6), argue that its autonomy is either vacuous or too

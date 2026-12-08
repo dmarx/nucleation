@@ -1,7 +1,7 @@
 ---
 status: Active
 status_note: >-
-  Read in full 2026-12-08 (NOTE-tmp61iea) from the publisher's open PDF
+  Read in full 2026-12-08 ([NOTE-tmp61iea](../notes.d/NOTE-tmp61iea.md)) from the publisher's open PDF
   (journalofsocialontology.org/index.php/jso/article/download/8699/9675,
   CC BY 4.0). Worth reading for the clearest map of structuralist options
   for how an organized group survives a change of structure as well as of
@@ -59,7 +59,7 @@ keywords:
 implementations: []
 summary: >-
   Quyen Pham (2025), Journal of Social Ontology 11(1), 92-116,
-  doi:10.25365/jso-2025-8699, read in NOTE-tmp61iea. Structuralism
+  doi:10.25365/jso-2025-8699, read in [NOTE-tmp61iea](../notes.d/NOTE-tmp61iea.md). Structuralism
   about organized groups (clubs, teams, bands, courts) must allow
   structural change, a group gaining or losing roles, as well as change
   of members. Pham splits it into a Realization view (Ritchie, Fine) and
@@ -69,10 +69,10 @@ summary: >-
   group nor tell structurally identical dyads apart. She proposes
   essential and then functional conceptions of structure, concluding
   that a group's goal or function matters more to its identity and
-  continuity than its members or structure (THEORY-tmplre4u). Nothing
-  causal is considered: on QUESTION-118 and CLAIM-329 it is a rival,
-  non-causal answer; it answers the persistence gap NOTE-389 records for
-  Ritchie's view (LIT-486) and addresses, without meeting, THEORY-549's
+  continuity than its members or structure ([THEORY-tmplre4u](../theory.d/THEORY-tmplre4u.md)). Nothing
+  causal is considered: on [QUESTION-118](../questions.d/QUESTION-118.md) and [CLAIM-329](../claims.d/CLAIM-329.md) it is a rival,
+  non-causal answer; it answers the persistence gap [NOTE-389](../notes.d/NOTE-389.md) records for
+  Ritchie's view ([LIT-486](LIT-486.md)) and addresses, without meeting, [THEORY-549](../theory.d/THEORY-549.md)'s
   promote_when.
 ---
 <!-- inactive-ok-file: THEORY-549 — Proposed; Ritchie 2013, whose promote_when this reading addresses and does not meet -->
@@ -97,14 +97,14 @@ Quyen Pham (2025), Journal of Social Ontology 11(1), 92-116, doi:10.25365/jso-20
 
 ## Standing in the record
 
-Active, read in full in NOTE-tmp61iea; THEORY-tmplre4u carries its
+Active, read in full in [NOTE-tmp61iea](../notes.d/NOTE-tmp61iea.md); [THEORY-tmplre4u](../theory.d/THEORY-tmplre4u.md) carries its
 account. It was registered from the exchange "Susan Hurley Themes", whose
 A4 filed it under historical persistence. That was too generous: the
-paper offers no causal or historical criterion. It bears on QUESTION-118
+paper offers no causal or historical criterion. It bears on [QUESTION-118](../questions.d/QUESTION-118.md)
 as a rival, non-causal candidate answer (persistence by a maintained
-goal), contrasts with CLAIM-329 and CLAIM-615 on the remedy while sharing
+goal), contrasts with [CLAIM-329](../claims.d/CLAIM-329.md) and [CLAIM-615](../claims.d/CLAIM-615.md) on the remedy while sharing
 their premise that resemblance of structure is not enough, and supplies
 the persistence conditions through structural change that Ritchie's
-structuralism (LIT-486, read in NOTE-389) left open. It sits beside
-Thompson on groups across turnover (LIT-2520), who works on succession
+structuralism ([LIT-486](LIT-486.md), read in [NOTE-389](../notes.d/NOTE-389.md)) left open. It sits beside
+Thompson on groups across turnover ([LIT-2520](LIT-2520.md)), who works on succession
 rather than identity.

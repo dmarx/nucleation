@@ -38,8 +38,8 @@ source:
 bears_on:
 - QUESTION-tmpm1lkd
 summary: >-
-  Jurgens and Kirchhoff (2019), LIT-tmp7t5yh, read in the accepted
-  manuscript in NOTE-tmpc5vbt. Social cognition's relata are processes;
+  Jurgens and Kirchhoff (2019), [LIT-tmp7t5yh](../literature.d/LIT-tmp7t5yh.md), read in the accepted
+  manuscript in [NOTE-tmpc5vbt](../notes.d/NOTE-tmpc5vbt.md). Social cognition's relata are processes;
   local and global dynamics co-constitute one another by reciprocal
   causation, after Haken's slaving principle; anticipation is realised in
   coupling, not in a tacit theory. The sharp edge: the authors make this
@@ -54,8 +54,8 @@ summary: >-
 ## Source
 
 Jurgens and Kirchhoff (2019), "Enactive social cognition: Diachronic
-constitution & coupled anticipation", LIT-tmp7t5yh, read in full in
-NOTE-tmpc5vbt from the authors' accepted manuscript: §2 (pp. 4-10, with
+constitution & coupled anticipation", [LIT-tmp7t5yh](../literature.d/LIT-tmp7t5yh.md), read in full in
+[NOTE-tmpc5vbt](../notes.d/NOTE-tmpc5vbt.md) from the authors' accepted manuscript: §2 (pp. 4-10, with
 Tables 1-2 and nn. 8-12), §3 (pp. 10-12, n. 13) and §4 (pp. 12-15). Pages
 are the manuscript's.
 
@@ -103,16 +103,16 @@ only causes the infant's states; the paper does not separate the two.
 
 ## Connections
 
-- **QUESTION-tmpm1lkd** (`bears_on`): for social cognition, the account
+- **[QUESTION-tmpm1lkd](../questions.d/QUESTION-tmpm1lkd.md)** (`bears_on`): for social cognition, the account
   takes the horn on which diachronic constitution is production under
   another name, and offers no observation that tells it from diachronic
   causation.
-- **CLAIM-528**: a parallel; the account's constitution falls on that
+- **[CLAIM-528](../claims.d/CLAIM-528.md)**: a parallel; the account's constitution falls on that
   claim's reading 1, dependence through time. No edge: the paper argues
   neither for nor against interventions' reach.
-- **THEORY-582**: answered by way of Hurley (2010, LIT-tmp6s6qr), but not
-  refuted; the further premise THEORY-582 asks for is not supplied.
-- **THEORY-520**: the same enactive programme's interaction-level
+- **[THEORY-582](THEORY-582.md)**: answered by way of Hurley (2010, [LIT-tmp6s6qr](../literature.d/LIT-tmp6s6qr.md)), but not
+  refuted; the further premise [THEORY-582](THEORY-582.md) asks for is not supplied.
+- **[THEORY-520](THEORY-520.md)**: the same enactive programme's interaction-level
   autonomy; this account adds a metaphysics of constitution to it.
-- Kirchhoff and Kiverstein (2020, LIT-tmp60pat), unread, extends the idea
+- Kirchhoff and Kiverstein (2020, [LIT-tmp60pat](../literature.d/LIT-tmp60pat.md)), unread, extends the idea
   to conscious experience.

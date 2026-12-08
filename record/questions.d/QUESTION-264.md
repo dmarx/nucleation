@@ -92,7 +92,7 @@ change in evaluation, not in authority. The question is unchanged.
 
 ## Note of 2026-12-08: Rietveld and Kiverstein (2014), read
 
-Read in full in the authorized Russian translation (LIT-tmpmsq95, NOTE-tmpb5sww; the original is LIT-tmplceu3, Unfetched); quotes are the translation's Russian with the reader's English glosses, pages the translation's. Background, partial; THEORY-tmpl0jzg `bears_on` this
+Read in full in the authorized Russian translation ([LIT-tmpmsq95](../literature.d/LIT-tmpmsq95.md), [NOTE-tmpb5sww](../notes.d/NOTE-tmpb5sww.md); the original is [LIT-tmplceu3](../literature.d/LIT-tmplceu3.md), Unfetched); quotes are the translation's Russian with the reader's English glosses, pages the translation's. Background, partial; [THEORY-tmpl0jzg](../theory.d/THEORY-tmpl0jzg.md) `bears_on` this
 question. For individual agents, the paper fixes what is available at the
 level of the form of life and what solicits (what counts, for that agent)
 at the individual's, so the two diverge by default: "большинство будет
@@ -108,8 +108,8 @@ unchanged.
 
 ## Note of 2026-12-08: Petracca and Gallagher (2025), read
 
-LIT-tmpiy5qh, read in full in NOTE-tmp98gmw; its account is
-THEORY-tmpx84ix, which now bears_on this question. For the norms of a
+[LIT-tmpiy5qh](../literature.d/LIT-tmpiy5qh.md), read in full in [NOTE-tmp98gmw](../notes.d/NOTE-tmp98gmw.md); its account is
+[THEORY-tmpx84ix](../theory.d/THEORY-tmpx84ix.md), which now bears_on this question. For the norms of a
 cognitive institution, the paper makes the three organizations one
 practice: the practice is "meaningful ('contentful') per se" (p. 10), it
 is what settles conduct ("the rule is not in the traffic warden's gesture
@@ -121,7 +121,7 @@ divergence. The wording is the reader's (Claude, in this session).
 
 ## Note of 2026-12-08: Gallagher and Petracca (2022), read
 
-From NOTE-tmpucw31 (LIT-tmpjh637); its account is THEORY-tmpb8wwy, which
+From [NOTE-tmpucw31](../notes.d/NOTE-tmpucw31.md) ([LIT-tmpjh637](../literature.d/LIT-tmpjh637.md)); its account is [THEORY-tmpb8wwy](../theory.d/THEORY-tmpb8wwy.md), which
 now `bears_on` this question. **On the reproducing organization.** The
 authors argue that an institution can extend cognition through reliance on
 impersonal mechanisms (p. 15) but cannot keep doing so: "the lack of both

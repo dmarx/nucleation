@@ -137,7 +137,7 @@ of the whole that leaves all parts alone.
 
 ## Note of 2026-12-08: Baumgartner and Wilutzky (2017), read
 
-Read in full in NOTE-tmpyto2q (LIT-tmpryfly), filed as THEORY-tmpdl02r.
+Read in full in [NOTE-tmpyto2q](../notes.d/NOTE-tmpyto2q.md) ([LIT-tmpryfly](../literature.d/LIT-tmpryfly.md)), filed as [THEORY-tmpdl02r](THEORY-tmpdl02r.md).
 **Supports; the same result, by the same first author, applied to
 cognition.** "every cause of a cognitive phenomenon necessarily is a
 common cause of that phenomenon and at least one of its constituents.
@@ -147,22 +147,22 @@ with Woodward's 2015 interventions, "To every model featuring
 constitutive dependencies there exists an experimentally equivalent pure
 common-cause model" (p. 14). It is not independent of this account's
 sources, so no relation is written. Its target is Kaplan's criterion
-(LIT-tmpb7c97), as Baumgartner and Wilutzky reconstruct it; Gillett
-et al. 2022 (LIT-tmpcqtu5, read separately) reply to it. The wording is the reader's (Claude, in this session).
+([LIT-tmpb7c97](../literature.d/LIT-tmpb7c97.md)), as Baumgartner and Wilutzky reconstruct it; Gillett
+et al. 2022 ([LIT-tmpcqtu5](../literature.d/LIT-tmpcqtu5.md), read separately) reply to it. The wording is the reader's (Claude, in this session).
 
 ## Note of 2026-12-08: Gillett, Whyte, Hewitson and Kaplan (2022), read
 
-Qualifies its reach; does not contradict it. LIT-tmpcqtu5 (NOTE-tmp1kuxg)
+Qualifies its reach; does not contradict it. [LIT-tmpcqtu5](../literature.d/LIT-tmpcqtu5.md) ([NOTE-tmp1kuxg](../notes.d/NOTE-tmp1kuxg.md))
 grants the premise, "one cannot intervene to change the phenomenon (the
 whole) without necessarily changing at least something about the
 components" ("Challenges to mutual manipulability"), and answers by
 redefining the top-down experiment as an intervention on the phenomenon's
 input that does "not involve a direct intervention into the phenomenon as a
-whole" ("Mutual manipulability reformulated"; THEORY-tmp8c20u). This
+whole" ("Mutual manipulability reformulated"; [THEORY-tmp8c20u](THEORY-tmp8c20u.md)). This
 result therefore still holds of mutual manipulability as Kaplan stated it, an
 intervention that sets Ψ. The paper answers Baumgartner and Gebharter 2016
-and Baumgartner and Wilutzky 2017 (LIT-tmpryfly) only; it does not cite
-LIT-1939 or LIT-1924 and does not meet the common-cause underdetermination
+and Baumgartner and Wilutzky 2017 ([LIT-tmpryfly](../literature.d/LIT-tmpryfly.md)) only; it does not cite
+[LIT-1939](../literature.d/LIT-1939.md) or [LIT-1924](../literature.d/LIT-1924.md) and does not meet the common-cause underdetermination
 result. It is a third route beside Leuridan's and Krickel's: keep the
 premises, change the criterion. The two accounts can both be right, so no
 `rivals` is written. No status change.

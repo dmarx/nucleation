@@ -149,7 +149,7 @@ setting the other. The argument is that composition rules this out.
 
 ## Note of 2026-12-08: Gillett, Whyte, Hewitson and Kaplan (2022), read
 
-A parallel. LIT-tmpcqtu5 (NOTE-tmp1kuxg) relays Woodward's (2015)
+A parallel. [LIT-tmpcqtu5](../literature.d/LIT-tmpcqtu5.md) ([NOTE-tmp1kuxg](../notes.d/NOTE-tmp1kuxg.md)) relays Woodward's (2015)
 Independent Fixability, "causal dependency relations satisfy IF, whereas
 non-causal dependency relations such as constitution and supervenience
 manifestly do not" ("Mutual manipulability reformulated"), the principle

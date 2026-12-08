@@ -157,9 +157,9 @@ the right word is invasion, not extension.
 
 ## Bearing on the record
 
-Filed as THEORY-tmp3zlnh.
+Filed as [THEORY-tmp3zlnh](../theory.d/THEORY-tmp3zlnh.md).
 
-- **CLAIM-tmpb6gpn** (qualifies). The claim's two quotations, "greater
+- **[CLAIM-tmpb6gpn](../claims.d/CLAIM-tmpb6gpn.md)** (qualifies). The claim's two quotations, "greater
   cognitive integration does not necessarily imply greater autonomy for
   the constituent agents" and the employee example, are A's (ChatGPT,
   A4), not Slaby's. Slaby never speaks of integration and doubts the
@@ -167,29 +167,29 @@ Filed as THEORY-tmp3zlnh.
   augmentation with encroachment (result 10), and a domain's objectives
   made to "seem natural" (Introduction, para 5). His mind invasion is set
   against extension, not a kind of it.
-- **TERM-193** (a close parallel). Mind invasion is near affective capture
+- **[TERM-193](../terms.d/TERM-193.md)** (a close parallel). Mind invasion is near affective capture
   of a person by a social domain, with "prior orientations" as the
   independent concerns, and Slaby's mechanisms map onto the six. He adds
   flourishing as a second condition, and his Outlook (result 14) presses on
   whether a formed subject has independent concerns to specify.
-- **QUESTION-070** (a parallel case, not an answer). Result 5 places the
+- **[QUESTION-070](../questions.d/QUESTION-070.md)** (a parallel case, not an answer). Result 5 places the
   intentionality in the domain, not in members; result 6 says it is often
   designed, and the paper never separates the two. Slaby does not call it
   manipulation.
-- **QUESTION-260** (material for it). A domain's perspective becoming
+- **[QUESTION-260](../questions.d/QUESTION-260.md)** (material for it). A domain's perspective becoming
   constitutive by habituation, not by adoption (results 4, 9).
-- **CLAIM-1628** (a parallel, and it qualifies). Result 13's "say" over the
+- **[CLAIM-1628](../claims.d/CLAIM-1628.md)** (a parallel, and it qualifies). Result 13's "say" over the
   infrastructure is a governing capacity. Slaby adds a route the claim does
   not consider: the arrangement forms the outlook that would govern it.
-- **CLAIM-424** (presses on it): the capacity to examine one's arrangements
+- **[CLAIM-424](../claims.d/CLAIM-424.md)** (presses on it): the capacity to examine one's arrangements
   is itself formed by them (result 14).
-- **QUESTION-071** (a parallel): "It can be hard to tell, in a given case,
+- **[QUESTION-071](../questions.d/QUESTION-071.md)** (a parallel): "It can be hard to tell, in a given case,
   what deserves my wholehearted endorsement—and what is an unwanted mind
   invader instead" (Outlook, para 1).
-- **TERM-066** (a weak parallel), **CLAIM-602** (background),
-  **THEORY-1837** and **THEORY-1948** (parallels on self-exploitation and
-  satisfaction masking exploitation), **CASE-288** (presence bleed as the
-  conscience route to extra work), **CLAIM-175** (fn 3 favours
+- **[TERM-066](../terms.d/TERM-066.md)** (a weak parallel), **[CLAIM-602](../claims.d/CLAIM-602.md)** (background),
+  **[THEORY-1837](../theory.d/THEORY-1837.md)** and **[THEORY-1948](../theory.d/THEORY-1948.md)** (parallels on self-exploitation and
+  satisfaction masking exploitation), **[CASE-288](../cases.d/CASE-288.md)** (presence bleed as the
+  conscience route to extra work), **[CLAIM-175](../claims.d/CLAIM-175.md)** (fn 3 favours
   complementarity, a single integrated system).
 
 No instruction for machine-learning practice.

@@ -155,7 +155,7 @@ depend on an observer, or on its members' acceptance, to be one.
   operational closure plus precariousness.
 - **Operational closure**: constitutive processes that together produce and
   sustain those same processes. This is a network of processes, not
-  TERM-070's closure of constraints and not TERM-068's closure of a
+  [TERM-070](../terms.d/TERM-070.md)'s closure of constraints and not [TERM-068](../terms.d/TERM-068.md)'s closure of a
   variable.
 - **Precariousness**: each process would stop or run down without the
   network's enabling relations.
@@ -182,68 +182,68 @@ comparison with Rovane and Tuomela (results 8–9). The article's abstract
 does not mention the case verdicts of §6 (results 10–12), or List and
 Pettit. Their presence in the article is likely, given the reviewer
 footnotes the chapter keeps (fns. 1, 3, 7, 8), but it is not confirmed.
-LIT-tmp6s0go remains unread.
+[LIT-tmp6s0go](../literature.d/LIT-tmp6s0go.md) remains unread.
 
-Its sources are LIT-566 (the three conditions and the individuality
+Its sources are [LIT-566](../literature.d/LIT-566.md) (the three conditions and the individuality
 criterion, pp. 34 and 38), Di Paolo and Thompson 2014 and Di Paolo et al.
 2017 (autonomy), and Jonas 1966 (needful freedom, goal-blindness). Its
 targets are Rovane 2019, Tuomela 2013, and List and Pettit 2011. The thesis
 cites Stapleton and Froese 2015, "Is Collective Agency a Coherent Idea?", as
 the earlier enactive treatment of collective agency (p. 9). The record
-holds none of these except LIT-566, and their passages here are as the
+holds none of these except [LIT-566](../literature.d/LIT-566.md), and their passages here are as the
 chapter quotes them.
 
 ## Bearing on the record
 
-- **THEORY-071 (individuality alone is not agency): supports, and extends
+- **[THEORY-071](../theory.d/THEORY-071.md) (individuality alone is not agency): supports, and extends
   it to groups.** "All agents need to be self-individuating systems, but not
   all self-individuating systems need to be agents" (p. 46).
-  **Qualification:** LIT-566's autonomy includes running down in
+  **Qualification:** [LIT-566](../literature.d/LIT-566.md)'s autonomy includes running down in
   isolation, and the chapter makes precariousness optional (p. 46). **Gap:**
   §6 calls the rescue chain and the university group agents after checking
-  only individuality, which runs together what THEORY-071 keeps apart.
-- **LIT-566 and NOTE-458: background.** The chapter takes its three
-  conditions from LIT-566 (pp. 368–372; the individuality criterion,
+  only individuality, which runs together what [THEORY-071](../theory.d/THEORY-071.md) keeps apart.
+- **[LIT-566](../literature.d/LIT-566.md) and [NOTE-458](NOTE-458.md): background.** The chapter takes its three
+  conditions from [LIT-566](../literature.d/LIT-566.md) (pp. 368–372; the individuality criterion,
   p. 369). Its reading of individuality as observer-independent, following
-  Jonas, matches NOTE-458's, and it is a worked attempt at the social
-  application that NOTE-458 records Varela-style autonomy as allowing.
-- **TERM-063 (agent, Barandiaran et al.): applies it.** The chapter puts
+  Jonas, matches [NOTE-458](NOTE-458.md)'s, and it is a worked attempt at the social
+  application that [NOTE-458](NOTE-458.md) records Varela-style autonomy as allowing.
+- **[TERM-063](../terms.d/TERM-063.md) (agent, Barandiaran et al.): applies it.** The chapter puts
   groups under this term's criterion, and so sides with it against
-  TERM-044's predictive and interventional criteria.
-- **QUESTION-093 (which of predictive autonomy, interventional autonomy,
+  [TERM-044](../terms.d/TERM-044.md)'s predictive and interventional criteria.
+- **[QUESTION-093](../questions.d/QUESTION-093.md) (which of predictive autonomy, interventional autonomy,
   organizational closure and self-individuation a coalition needs):
   evidence on one side.** From the enactive side, self-individuation by
   closure is necessary. Predictive and interventional autonomy are not
   considered.
-- **QUESTION-260 (when a perspective is constitutive of an agent and when
+- **[QUESTION-260](../questions.d/QUESTION-260.md) (when a perspective is constitutive of an agent and when
   it only influences one): a parallel that supplies a candidate
   criterion,** stated for processes, not perspectives. Whatever "enable[s]
   the system ... while not ... being enabled by the system" lies outside it
   (p. 45). Extending this to perspectives is the record's step, not the
   chapter's.
-- **QUESTION-259 (how perspectives are reproduced; reflexive governance):
+- **[QUESTION-259](../questions.d/QUESTION-259.md) (how perspectives are reproduced; reflexive governance):
   thin background.** A group's demands are reproduced among goal-blind
   members through "felt pressures" from members, non-members and
   circumstances (p. 53). Reflexive governance is not addressed.
-- **CLAIM-418 (a perspective does not make an agent): supports, by
+- **[CLAIM-418](../claims.d/CLAIM-418.md) (a perspective does not make an agent): supports, by
   parallel.** Shared intention makes only a mere collective (p. 34), so a
   shared outlook is not sufficient. Members can be goal-blind (p. 53), so
   it is not necessary either. The separation of members from "interested
   parties" (p. 50) parallels its non-coinciding boundaries.
-- **CLAIM-174 (three tests for agency, a fourth for will): contrast.** The
+- **[CLAIM-174](../claims.d/CLAIM-174.md) (three tests for agency, a fourth for will): contrast.** The
   chapter treats "beliefs", "preferences" and "commitment" as metaphors to
   be replaced (p. 50), against test 2's intentional description. It
   partly converges in reading "belief and desire" as "particular
   characteristic kinds of activity" (p. 58).
-- **TERM-088 (individuation): placed in its "organizational autonomy"
+- **[TERM-088](../terms.d/TERM-088.md) (individuation): placed in its "organizational autonomy"
   sense,** after setting aside "individualism" (fn. 1) and physical
   cohesion (p. 42). It shows the need to name a sense: without
   precariousness, a crystal would count as "self-individuating" (p. 46).
-- **LEAD-tmp2s146 (a matched-outcome contrast for group agency): an
+- **[LEAD-tmp2s146](../leads.d/LEAD-tmp2s146.md) (a matched-outcome contrast for group agency): an
   instance of its intervention.** The John-and-Jane test (pp. 56–57)
   removes a member and asks whether the other's activity stops, which is
   the lead's "removing a member" intervention applied to individuality.
-- **Not a bearing:** CLAIM-388, which the LIT summary for LIT-tmp6s0go
+- **Not a bearing:** [CLAIM-388](../claims.d/CLAIM-388.md), which the LIT summary for [LIT-tmp6s0go](../literature.d/LIT-tmp6s0go.md)
   named. Its "closure" is closure of a variable's dynamics, and the
   chapter's operational closure is mutual production of processes. The two
   should not be joined.
@@ -270,7 +270,7 @@ chapter quotes them.
    coupling-constitution fallacy (p. 49). The claim that Tuomela's account
    accepts the rescue chain (pp. 59–60) cites no passage. Adams and Aizawa
    are dated 2009 in the text and 2008 in the references.
-7. **This is the thesis version of LIT-tmp6s0go.** The journal's wording
+7. **This is the thesis version of [LIT-tmp6s0go](../literature.d/LIT-tmp6s0go.md).** The journal's wording
    may differ.
 
 ## Open questions

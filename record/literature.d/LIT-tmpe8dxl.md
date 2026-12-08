@@ -1,7 +1,7 @@
 ---
 status: Active
 status_note: >-
-  Read in full (NOTE-tmp8zo1u). Worth reading for its concept of an
+  Read in full ([NOTE-tmp8zo1u](../notes.d/NOTE-tmp8zo1u.md)). Worth reading for its concept of an
   affective arrangement: a local ensemble of persons, things, spaces,
   discourses and practices whose set-up and live affective dynamics are
   taken as one formation, with knowledge-work teamwork as the case, and
@@ -54,7 +54,7 @@ implementations: []
 summary: >-
   Jan Slaby, Rainer Mühlhoff and Philipp Wüschner (2017; issue 2019),
   Emotion Review 11(1), 3-12, doi:10.1177/1754073917722214, read in full
-  in NOTE-tmp8zo1u and filed as THEORY-tmptao4j. Proposes "affective
+  in [NOTE-tmp8zo1u](../notes.d/NOTE-tmp8zo1u.md) and filed as [THEORY-tmptao4j](../theory.d/THEORY-tmptao4j.md). Proposes "affective
   arrangement", after Deleuze and Guattari's agencement: "a
   material-discursive formation as part of which affect is patterned,
   channeled, and modulated in recurrent and repeatable ways", whose
@@ -65,8 +65,8 @@ summary: >-
   treating affect as organized through configurations of people,
   materials, practices and relationships; the paper adds that affect is
   constitutive of the arrangement, and warns against reading purposes or
-  strategies into it. It bears on QUESTION-259, QUESTION-070,
-  QUESTION-461 and TERM-193.
+  strategies into it. It bears on [QUESTION-259](../questions.d/QUESTION-259.md), [QUESTION-070](../questions.d/QUESTION-070.md),
+  [QUESTION-461](../questions.d/QUESTION-461.md) and [TERM-193](../terms.d/TERM-193.md).
 ---
 <!-- inactive-ok-file: CLAIM-1473 — Proposed; a parallel this reading bears on, named and not leaned on -->
 
@@ -89,7 +89,7 @@ Jan Slaby, Rainer Mühlhoff and Philipp Wüschner (2017; issue 2019), Emotion Re
 
 ## Standing in the record
 
-Active. Read in full in NOTE-tmp8zo1u; its account is THEORY-tmptao4j
-(Proposed). It bears on QUESTION-259, QUESTION-070 and QUESTION-461, and
-is a parallel to TERM-193 and CLAIM-1473. It does not carry the
-mind-invasion argument behind CLAIM-tmpb6gpn, which is Slaby (2016).
+Active. Read in full in [NOTE-tmp8zo1u](../notes.d/NOTE-tmp8zo1u.md); its account is [THEORY-tmptao4j](../theory.d/THEORY-tmptao4j.md)
+(Proposed). It bears on [QUESTION-259](../questions.d/QUESTION-259.md), [QUESTION-070](../questions.d/QUESTION-070.md) and [QUESTION-461](../questions.d/QUESTION-461.md), and
+is a parallel to [TERM-193](../terms.d/TERM-193.md) and [CLAIM-1473](../claims.d/CLAIM-1473.md). It does not carry the
+mind-invasion argument behind [CLAIM-tmpb6gpn](../claims.d/CLAIM-tmpb6gpn.md), which is Slaby (2016).
