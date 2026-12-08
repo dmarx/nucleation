@@ -290,3 +290,91 @@ LIT-1925 also tries to", on the defending side with Kaplan 2012.
   produced changes that component only along the causal path from the input,
   so that it meets Woodward's conditions on an ideal intervention with
   respect to it.
+
+## Recheck
+
+Searched {TREE}/record/ (claims.d, theory.d, questions.d, cases.d, terms.d,
+distinctions.d, leads.d, arguments.d) for: causal betweenness/inbetweenness,
+Craver 2021, Harinen, Prychitko, Wilutzky, trivial extendedness, constitutive
+background, Ballard/block copying, cognitive bloat, Independent Fixability,
+Kirchhoff, vortex, input-output profile, hybrid causal, fat-handed, extended
+cognition/bounds of cognition. No hits for Prychitko, Wilutzky, trivial
+extendedness, input-output profile, hybrid causal. Held entries the first
+pass (the BEARS_ON list) missed, each opened:
+
+- **CLAIM-530** (Active, "Where maintenance is realized turns on parthood"):
+  an internal producer and an outside controller meet MM's two
+  manipulability conditions identically, "so what puts one inside and the
+  other outside is parthood, a boundary the experiments presuppose and do
+  not find". Its defeated_if names "interlevel experiments grounded in causal
+  betweenness (LIT-1931)" whose non-parthood conditions an outside
+  controller fails. **This paper supports CLAIM-530**: under the causal-
+  betweenness MM, parthood is what makes the relation constitutive (fn 1),
+  and nothing in the reformulation would separate an outside controller on
+  the Ψin-Ψout path from an inside one. It does not trigger the defeater; it
+  reports the 2021 criterion secondhand and adds no non-parthood condition.
+  Its Conclusion's "boundaries are set through inquiry" is the opposite
+  assertion, unargued (see Limitations).
+- **THEORY-1287** (Active, "Mechanist experiments don't fix boundaries"):
+  Craver and Bechtel's experiments show only prima facie that an item is a
+  component and give no test of integration. **Parallel**: the paper's own
+  assumption that a boundary is wherever the components are (Original) and
+  its reliance on given parthood leave the same gap.
+- **LEAD-126** (Open, "Read the work on constitutive relevance for where
+  maintenance is realized"): lists Craver, Glennan and Povich 2021 (LIT-1931,
+  Unfetched) and Harinen (LIT-1938, Unfetched), all of whose free copies were
+  challenged. **This paper is an open, CC BY secondhand report of LIT-1931's
+  reformulation** (results 6-7, with page citations 8801, 8812, 8821), useful
+  to the lead as a stand-in, not a substitute. Worth noting in the lead.
+- **THEORY-334** (Active, "Block copiers look back rather than memorize";
+  Ballard, Hayhoe, Pook and Rao 1997, LIT-1075): the same block-copying
+  paradigm. The paper relays Ballard et al. 1995's central-fixation control
+  ("approximately three times longer"), which THEORY-334 does not report;
+  secondhand only. CLAIM-891 cites the same case ("Defer and re-read").
+- **THEORY-582** (Active, "Coupling alone doesn't make cognition extended",
+  from Adams and Aizawa, LIT-438, LIT-455): **contrast**. Gillett et al. take
+  MM to answer cognitive bloat; THEORY-582 says coupling needs a further
+  premise about what makes a process cognitive, which MM's
+  content-neutrality (Conclusion: "no special assumptions about the nature of
+  cognition") explicitly declines to supply.
+- **THEORY-612** (Proposed, "Niche construction can't cause selection
+  itself"): uses Independent Fixability to deny a whole-part causal relation;
+  a **parallel** use of the principle the paper relays (result 4).
+- **THEORY-1294** (Proposed, constitution inferred only abductively): the
+  paper does not address the abductive route; no bearing beyond THEORY-1288.
+- **QUESTION-tmpm1lkd** (Open, can a history constitute a present
+  perspective): fn 5's pointer to Kirchhoff 2017's temporal proposal is
+  background only; the paper sets it aside.
+
+## Other works read or quoted
+
+Only this paper was read. Everything below is quoted secondhand from it
+(Europe PMC full text, as above); none was fetched.
+
+- Craver, Glennan and Povich (2021), held as LIT-1931 (Unfetched): pp. 8801,
+  8812, 8821 quoted (results 1, 6).
+- Kaplan (2012), held as LIT-tmpb7c97 (Deferred): p. 557 M1/M2, p. 565.
+- Woodward (2008) p. 209 (fat-handedness definition); Woodward (2015)
+  p. 316 (Independent Fixability). Not held, as far as first_author search
+  shows (Woodward's held LITs are LIT-713 and LIT-723, other works).
+- Krickel (2020), pp. 548, 554: not held (record holds Krickel 2018 only).
+- Baumgartner and Wilutzky (2017), p. 1113: not held.
+- Ballard et al. (1995), block copying with central-fixation control: not
+  held (the record holds Ballard, Hayhoe, Pook and Rao 1997, LIT-1075).
+
+## Neighbours
+
+Not needed: the work itself was read in full.
+
+## For the retro
+
+- **Went right:** Europe PMC's REST fullTextXML (ADR-101) served the whole
+  published text on the first request, so no web host was touched; a small
+  JATS-to-text converter made the read quick and section-citable.
+- **Went wrong:** nothing material. The XML has no page numbers, so results
+  are cited by section and footnote.
+- **Theory that turned out wrong:** I expected, from the LIT summary, a
+  direct reply to Baumgartner and Casini's unsatisfiability result; the
+  paper answers only the earlier fat-handedness form (B&G 2016, B&W 2017)
+  and does so by changing the criterion. The LIT summary's framing should be
+  corrected when the work is filed.
