@@ -81,85 +81,85 @@ Verdicts: **promote** (nothing on the record tells against holding it), **leave*
 | ARG-278 | leave | Its critical questions are open: the mapping premise holds only "in part", and the criterion takes acceptable sets as fixed, so that a schema adequate at t fails at t′ is "possible, not shown to be typical"; cross-user incomparability is shown by one constructed instance. Its summary says step 2 rests on the owner's assertion more than a held result, and the note of 2026-12-04 calls that the record's "highest-leverage missing premise" (CLAIM-1820). |
 | CLAIM-1453 | conditional | The two tensions its note of 2026-11-26 finds (R13 against R4 and R6; R14 with no outside) are given resolutions consistent with the requirements, so its defeater is not met. Promote if premises promoted: it rests on CLAIM-1287 (Proposed, not in this shard). |
 | CLAIM-1664 | conditional | The owner's thesis; the readings of 2026-12-05 and 2026-12-08 corroborate it. Promote if premises promoted: it rests on CLAIM-1398 (left here, CLAIM-1635's open objection, which bears on this claim's first defeater too) and CLAIM-1357, CLAIM-1390, CLAIM-1400. |
-| CLAIM-367 | (pending) | |
-| ARG-280 | (pending) | |
+| CLAIM-367 | leave | Its defeater's crossed intervention was run (CASE-404, note of 2026-11-23): the condition is not met, but two readings are filed as alternatives for the owner, CLAIM-1138 (corroborates) and CLAIM-1199, which objects that a learned-state share of 0.58 in heavy-ball-trained networks tells against "most of that governance falls to the optimizer–model–data system" as a rule. Unchosen. It also rests on CLAIM-170 and CLAIM-174 (Proposed). |
+| ARG-280 | leave | Critical question 2 is answered "in part": whether memories have the construction's upkeep structure is open, and step 4 (requirements change through use) is a premise the record does not hold, shared with ARG-278, as its own statement says ("the first route's unheld premise"). |
 | CLAIM-1630 | conditional | Counter to CLAIM-1601, borne out by the readings of 2026-12-08 (THEORY-2404 confirmed; THEORY-2577 corroborates its first clause; CLAIM-1967). Promote if premises promoted: its ground THEORY-2389 is an expected reading of an unfetched work (LIT-3371), and THEORY-2404 is still Proposed. Whether its first clause is too strong on the deploying-organization reading is the owner's. |
 | CLAIM-1635 | leave | A dated note tells against it in part: Krier (note of 2026-12-05, carried by CLAIM-1701) treats misgeneralization and reward hacking, two of its five families, as ordinary robustness failures found in bureaucracies too, denying "new in kind" for them. Unsettled: QUESTION-568 Open. The dispute with CLAIM-1398 is the owner's to rule. |
-| ARG-264 | (pending) | |
-| CLAIM-1396 | (pending) | |
-| CLAIM-1626 | (pending) | |
-| CLAIM-1615 | (pending) | |
-| CLAIM-1452 | (pending) | |
-| CLAIM-1463 | (pending) | |
-| CLAIM-1363 | (pending) | |
-| CLAIM-1529 | (pending) | |
-| CLAIM-1532 | (pending) | |
-| CLAIM-1686 | (pending) | |
-| CLAIM-1620 | (pending) | |
-| CLAIM-1667 | (pending) | |
-| THEORY-2347 | (pending) | |
-| CLAIM-1678 | (pending) | |
-| CLAIM-1698 | (pending) | |
-| CLAIM-1695 | (pending) | |
-| THEORY-2345 | (pending) | |
-| CLAIM-1628 | (pending) | |
-| TERM-180 | (pending) | |
-| CLAIM-1685 | (pending) | |
-| THEORY-2341 | (pending) | |
-| CLAIM-1643 | (pending) | |
-| CLAIM-1457 | (pending) | |
-| CLAIM-1674 | (pending) | |
-| CLAIM-1672 | (pending) | |
-| CLAIM-1676 | (pending) | |
-| CLAIM-1673 | (pending) | |
-| CLAIM-1700 | (pending) | |
-| CLAIM-1687 | (pending) | |
-| CLAIM-1696 | (pending) | |
-| CLAIM-1688 | (pending) | |
-| THEORY-2337 | (pending) | |
-| CLAIM-1694 | (pending) | |
-| THEORY-2356 | (pending) | |
-| CLAIM-1693 | (pending) | |
-| CLAIM-1697 | (pending) | |
-| CLAIM-1668 | (pending) | |
-| CLAIM-1644 | (pending) | |
+| ARG-264 | conditional | Its critical questions are answered and its verdict is narrow (support for the mechanism, not for unboundedness or the date). Promote if premises promoted: it rests on CLAIM-1287 (Proposed, not in this shard); TERM-181 is promoted here. |
+| CLAIM-1396 | conditional | The assistant's note of 2026-11-26 supplies the interventions that separate the four sources, meeting the defeater's first clause. Promote if premises promoted: it rests on CLAIM-1359 (conditional here). |
+| CLAIM-1626 | conditional | The reading of Hadfield-Menell et al. (NOTE-2540, note of 2026-12-08) supports its first clause through THEORY-2399, now read and promotable. Promote if premises promoted: CLAIM-1430 (conditional here) and THEORY-2399 (Proposed, read). |
+| CLAIM-1615 | conditional | Nothing on the record tells against it. Promote if premises promoted: CLAIM-1280 (Proposed, not in this shard). |
+| CLAIM-1452 | conditional | Nothing on the record tells against it; CLAIM-1438 was moved to complements in the follow-up of 2026-12-07. Promote if premises promoted: CLAIM-1372 and CLAIM-1287 (Proposed, not in this shard). |
+| CLAIM-1463 | conditional | Promote if premises promoted: CLAIM-1438 (left here: CLAIM-1363 is unanswered), CLAIM-1443 (conditional here), CLAIM-1393 (conditional here) and CLAIM-1287 (Proposed, not in this shard). If CLAIM-1363 wins, the "top rung of the ladder" half fails and this claim should be narrowed to the pathology. |
+| CLAIM-1363 | promote | A counter, unanswered: the reading of Denison et al. (NOTE-2423, note of 2026-11-27) leans toward it, and the separating experiment is not run. Promoting it is the reason CLAIM-1438 is left. The experiment is named under Open LEAD-288 (stage idea) only as a reading; needs a LEAD: train on evaluator-acting against equally easy non-evaluator exploits and compare tampering rates, with CLAIM-1438 version 2's sharper line. |
+| CLAIM-1529 | promote | A counter to CLAIM-1520, unanswered; it denies only that shared properties make the relations one, and leaves family resemblance open. |
+| CLAIM-1532 | leave | The note of 2026-12-06 finds A8 §4's advertising auction meeting its defeater, and files two readings for the owner: (a) the auction falls outside the definition (CLAIM-1921 states what it displaces), (b) the consumption clause is defeated for allocators. The assistant leans (a); unchosen. Recommend: rule (a) and promote. |
+| CLAIM-1686 | conditional | Nothing on the record tells against it. Promote if premises promoted: its only ground is THEORY-2375, an expected reading of Walker, never read (note of 2026-12-02). |
+| CLAIM-1620 | conditional | Corroborated by Krier (2026), read (NOTE-2450, note of 2026-12-05). Promote if premises promoted: CLAIM-728 (Proposed, not in this shard). |
+| CLAIM-1667 | conditional | Its premises CLAIM-678 and CLAIM-727 are Active and LIT-1297 was read (NOTE-1026). Promote if premises promoted: THEORY-2347, an expected reading of Perzanowski and Schultz, never read (note of 2026-12-02). |
+| THEORY-2347 | leave | An expected reading of Perzanowski and Schultz, filed from the assistant's prior knowledge; the work is unread (no NOTE). |
+| CLAIM-1678 | leave | CLAIM-1698 (Proposed counter) objects that dependence one is well placed to meet grounds a duty by itself, and nothing answers it; its own Gaps section says the distinction is drawn on one case with no criterion for content against ground. |
+| CLAIM-1698 | conditional | A counter to CLAIM-1678, unanswered, but grounded only on THEORY-2372 and THEORY-2368, expected readings of Collins and Engster, both unread. Promote if premises promoted (that is, once those works are read and bear it out). |
+| CLAIM-1695 | conditional | Promote if premises promoted: THEORY-2345, an expected reading of Braverman, never read (note of 2026-12-02). Its Gaps section says the reciprocal obligation is asserted without a ground; ARG-283 supports only the loss of leverage. The owner may prefer to narrow the statement to the first clause. |
+| THEORY-2345 | leave | An expected reading of Braverman, filed from the assistant's prior knowledge; the work is unread (no NOTE). |
+| CLAIM-1628 | conditional | The readings of 2026-12-08 (Slaby, NOTE-2454; Gallagher and Petracca, NOTE-2462) are a parallel and a partial contrast that add a route, not a defeat. Promote if premises promoted: CLAIM-624 (Proposed, not in this shard); TERM-180 is promoted here. |
+| TERM-180 | promote |  |
+| CLAIM-1685 | conditional | Promote if premises promoted: its only ground is THEORY-2341, an expected reading of Hardwig, never read (note of 2026-12-02). |
+| THEORY-2341 | leave | An expected reading of Hardwig, filed from the assistant's prior knowledge; the work is unread (no NOTE). |
+| CLAIM-1643 | conditional | Krier (2026) gives a parallel (note of 2026-12-05). Promote if premises promoted: CLAIM-1457 (left here for its rewording), whose jurisdiction half is the part this claim uses; TERM-181 is promoted here. |
+| CLAIM-1457 | leave | The note of 2026-12-02 (A18 §2) tells against "it does harm exactly where": a perfectly accurate predictor can still be misused by the authority assigned to it, so the claim holds only of the harm that comes from the correlate; the remedies also conflict on an unknown family. The assistant's rewording ("the harm that comes from the correlate falls where"; "the validated family") waits on the owner. Recommend: adopt the rewording, then promote; CLAIM-1406 is conditional here. |
+| CLAIM-1674 | conditional | Promote if premises promoted: CLAIM-624 (Proposed, not in this shard). Its Gaps section says the enabling form may be CLAIM-1681's duty under another name, which is a question of its distinctness, not its truth. |
+| CLAIM-1672 | leave | Its three counters are answered only by revising it, and each revision waits on the owner: the reply to CLAIM-1687 narrows it to grounds the agent alone holds; the reply to CLAIM-1688 works only if the duty's object is openness to scrutiny, not continuation (toward CLAIM-1683); the reply to CLAIM-1673 concedes irreducibility, and CLAIM-1700's ground/content answer rests on CLAIM-1678, left here. Also grounded on THEORY-2341, an unread expected reading. |
+| CLAIM-1676 | conditional | Its tension with CLAIM-179 and its unspecified "reasonable efforts" are gaps, not defeats. Promote if premises promoted: CLAIM-1405 (Proposed, not in this shard). |
+| CLAIM-1673 | leave | A counter to CLAIM-1672 whose conclusion A's own reply grants (irreducibility), while CLAIM-1700 answers it on content; CASE-446's test is not run. Which of the two stands is the owner's choice, and CLAIM-1700 rests on CLAIM-1678, left here. |
+| CLAIM-1700 | conditional | Answers CLAIM-1673 and nothing answers it in turn. Promote if premises promoted: CLAIM-1678 (left here: CLAIM-1698 is unanswered). |
+| CLAIM-1687 | leave | A counter answered in its body by a reply that concedes it for grounds others can recover, narrowing CLAIM-1672 to grounds exclusive to the agent; the summary says it goes Rejected if the owner accepts the answer. Recommend: narrow CLAIM-1672 and reject this. |
+| CLAIM-1696 | conditional | Krier (2026) is qualified by it, not against it (note of 2026-12-05). Promote if premises promoted: its ground THEORY-2337, an expected reading of van de Poel, Royakkers and Zwart, never read. |
+| CLAIM-1688 | leave | A counter answered in its body, but the answer holds only if CLAIM-1672 is revised toward preserving scrutiny (CLAIM-1683); that revision waits on the owner, and the counter goes Rejected once it is made. |
+| THEORY-2337 | leave | An expected reading of van de Poel, Royakkers and Zwart, filed from the assistant's prior knowledge; the work is unread (no NOTE). |
+| CLAIM-1694 | conditional | Promote if premises promoted: CLAIM-1672 (left here) and THEORY-2356, an expected reading of the SRE Workbook, never read. Its Gaps section says the step from CLAIM-1672 to it is unargued beyond CASE-449's intuition; that should be argued before it is held. |
+| THEORY-2356 | leave | An expected reading of the SRE Workbook, filed from the assistant's prior knowledge; the work is unread (no NOTE). |
+| CLAIM-1693 | conditional | Promote if premises promoted: THEORY-2345, an expected reading of Braverman, never read (note of 2026-12-02). The governance criterion is named, not specified (its Gaps section), which limits it without telling against it. |
+| CLAIM-1697 | conditional | Nothing on the record tells against it. Promote if premises promoted: its ground THEORY-2376, an expected reading of Brighouse and Swift, never read. |
+| CLAIM-1668 | conditional | Stated for the triad only, as its gap section says. Promote if premises promoted: CLAIM-1672 (left here). |
+| CLAIM-1644 | conditional | Answers QUESTION-565; nothing tells against it. Promote if premises promoted: CLAIM-729 (Proposed, not in this shard). |
 | SYNTHESIS-039 | leave | Components added since its only version (2026-11-11), on maintaining the capacity to govern among regimes and integrated by no account: QUESTION-561, QUESTION-573; scope judgement. |
-| CLAIM-1359 | (pending) | |
-| CLAIM-1458 | (pending) | |
-| CLAIM-1406 | (pending) | |
-| CLAIM-1428 | (pending) | |
-| DISTINCTION-002 | (pending) | |
-| CLAIM-1443 | (pending) | |
-| DISTINCTION-003 | (pending) | |
-| CLAIM-1397 | (pending) | |
-| CLAIM-1410 | (pending) | |
-| CLAIM-1655 | (pending) | |
-| CLAIM-1430 | (pending) | |
-| CLAIM-1531 | (pending) | |
-| CLAIM-1393 | (pending) | |
-| CLAIM-1441 | (pending) | |
-| CLAIM-1460 | (pending) | |
-| CLAIM-1387 | (pending) | |
-| CLAIM-1446 | (pending) | |
-| CLAIM-1571 | (pending) | |
+| CLAIM-1359 | conditional | The readings of Krier and Drexler (notes of 2026-12-05) qualify its direction and unit of selection without defeating it; Bostrom (2012) was read on 2026-12-08 (NOTE-2477) and confirms THEORY-2407. Promote if premises promoted: THEORY-2407 (Proposed, read; its rivals edge with THEORY-2548 is qualified, not settled). Gallow's criticism (LIT-3455) is Deferred, unread. |
+| CLAIM-1458 | conditional | Nothing on the record tells against it. Promote if premises promoted: CLAIM-1443 (conditional here) and CLAIM-1398 and CLAIM-1392 (Proposed, not in this shard). |
+| CLAIM-1406 | leave | The note of 2026-12-02 (A18 §6, A20 §5, derivative checked by the assistant) finds the statement's "the error that would have driven the learner toward the truthmaker is gone" false under cross-entropy and true only where the objective is satisfied by the correlate; the narrowing waits on the owner (the rests_on change of the same note was made on 2026-12-07). It is also grounded on THEORY-2410, an expected reading of Geirhos et al., never read. Recommend: narrow, then promote once Geirhos is read (Open LEAD-286). |
+| CLAIM-1428 | conditional | The fuller account it missed (note of 2026-11-27) is a neighbour, not a defeat. Promote if premises promoted: CLAIM-1406 (left here) and CLAIM-1287 (Proposed, not in this shard). |
+| DISTINCTION-002 | conditional | Its criterion and test stand on their own. Promote if premises promoted: CLAIM-1428 (conditional here). |
+| CLAIM-1443 | conditional | Its supporting argument from six cases, ARG-265, is Rejected, and its Admission says the premises do not yield the discriminating prediction (erosion of evaluators, not harm, marks regimes corrected late); that waits on an untested comparative study, Open LEAD-306. Krier (2026) is qualified by it. Promote if premises promoted: CLAIM-1287 (Proposed, not in this shard). |
+| DISTINCTION-003 | conditional | Nothing tells against it. Promote if premises promoted: CLAIM-1375 (Proposed, not in this shard). |
+| CLAIM-1397 | conditional | Promote if premises promoted: CLAIM-1381 (Proposed, not in this shard) and THEORY-2402, an expected reading of Manheim and Garrabrant, never read; the four variants are "as the assistant recalls them". |
+| CLAIM-1410 | leave | CLAIM-1655 (Proposed counter) objects with the assistant's construction, in which a stable ranking keeps a Goodhart effect, and the claim's own note of 2026-12-02 grants it: retraining removes the lag, not the effect. The restatement of its first half waits on the owner. Recommend: restate as the note proposes, then promote; the Campbell half is untouched. |
+| CLAIM-1655 | promote | A counter, unanswered, with a construction run by the assistant; CLAIM-1410's own note accepts it and proposes the restatement it points to. |
+| CLAIM-1430 | leave | Its note of 2026-11-26 finds the statement proves too much ("only so far as the system lacks influence": education and good products shape demand too) and says it should be read with the condition of influence neither endorsed nor contestable; the `defeated_if` carries the condition, the statement does not, and the rewording is the owner's call. Recommend: add the condition to the statement, then promote. |
+| CLAIM-1531 | leave | Its status_note (2026-11-29) gives reasons: no case in which a consumption's functional or developmental outcome was measured apart from its pleasantness, the examples are illustrations, and THEORY-893 is Proposed. |
+| CLAIM-1393 | leave | Its placing of false insight in the gamed-evaluator structure is one of three readings filed for the owner (with CLAIM-1441 and CLAIM-1460, "choosing among the three is the owner's call"), unchosen; the readings of 2026-11-27 favour CLAIM-1460's split. It also rests on Proposed premises: CLAIM-1446, CLAIM-1397 and CLAIM-1443 (conditional here), CLAIM-1406 (left here), CLAIM-1358 and CLAIM-1424. Recommend: choose CLAIM-1460, then promote with its premises. |
+| CLAIM-1441 | leave | One of the three readings of false insight the owner is to choose between (CLAIM-1460); the SEP readings of 2026-11-27 find its "never" too strong for motivated cases. |
+| CLAIM-1460 | leave | One of three readings of false insight filed for the owner (with CLAIM-1393 and CLAIM-1441; "choosing among the three is the owner's call"), unchosen. The SEP readings of 2026-11-27 draw its line. Recommend: choose it and promote. |
+| CLAIM-1387 | leave | CLAIM-1966 (Proposed counter, empirical, filed 2026-12-08) objects that rater-free post-training (instruction tuning, warm-style finetuning) also raises sycophancy, so imitation and selection do not exhaust its sources; nothing answers it. The Perez reading of 2026-12-08 also corrects its report of RLHF as inverse scaling (ARG-299, Rejected), which the body still states. The readings otherwise support both sources. |
+| CLAIM-1446 | leave | The readings of 2026-12-08 tell against it as an account of where sycophancy comes from: Perez (opinion-matching at its height before any rater), Wei (instruction tuning with no rater raises it), Ibrahim et al. (warm-style finetuning installs it), and ELEPHANT tells against it for a third kind; CLAIM-1966 (Proposed counter) objects on the same evidence, unanswered. What survives is an account of why preference training retains it, which would be a narrower claim. |
+| CLAIM-1571 | leave | The note of 2026-12-02 (A16 §2, checked by the assistant) finds the second remedy overstated: at a reporting rate of zero, an estimate of it does not separate nothing wrong from unreported. The version 2 wording waits on the owner, and SYNTHESIS-134 lists the qualification as not stated. Recommend: adopt version 2, then promote; the derivation stands. |
 | SYNTHESIS-133 | leave | Components added since (2026-11-28) inside its own defeater's scope ("addiction"): TERM-208 (behavioural addiction, 2026-11-29) and QUESTION-561 (protective lock-in and behavioural addiction, 2026-12-02), integrated by no account. |
-| CLAIM-1566 | (pending) | |
-| CLAIM-1438 | (pending) | |
-| THEORY-1551 | (pending) | |
+| CLAIM-1566 | conditional | Interpretive, A's own "theoretical proposals ... not established clinical mechanisms"; the works it cites as compatible (LIT-3352, LIT-3353) and the criterion it borrows (LIT-3350) are Deferred, unread (Open LEAD-333). Promote if premises promoted: CLAIM-1473 (Proposed, not in this shard). |
+| CLAIM-1438 | leave | CLAIM-1363 (Proposed counter, promoted here) objects that what generalizes to tampering is specification gaming, not influence over the evaluator; the Denison reading leans toward the counter and the separating experiment is not run. Unanswered. |
+| THEORY-1551 | leave | A reading of Bainbridge (1983) as Ahn (2025, LIT-2222) reports her, read in NOTE-1713; whether Bainbridge says it turns on her text, which the record holds only as Unavailable (LIT-2225), and its promote_when asks that she be read. |
 | SYNTHESIS-127 | leave | Coverage: CLAIM-1593, CLAIM-1616, CLAIM-1651, CLAIM-1666, in-force entries carrying governing-possibility filed since 2026-11-26 and integrated by no account; its defeater's second clause. |
-| CLAIM-1680 | (pending) | |
-| CLAIM-1621 | (pending) | |
-| CLAIM-511 | (pending) | |
-| CLAIM-1648 | (pending) | |
-| CLAIM-650 | (pending) | |
-| CLAIM-940 | (pending) | |
+| CLAIM-1680 | conditional | "Equally competent" is unspecified (its Gaps section), a limit, not a defeat. Promote if premises promoted: CLAIM-986 (Proposed, not in this shard). |
+| CLAIM-1621 | leave | A counter answered by CLAIM-1640 (Active); Krier (2026) grants the regress but replies to its conclusion (note of 2026-12-05). The record holds the answer, so the counter is not held; it stays Proposed as the objection the answer meets. |
+| CLAIM-511 | leave | Its role is disclaimed: the record neither holds nor rejects the proposition (ARG-042, Rejected, says the constructions do not establish it; CLAIM-520 gives the demonstrated reason). It stays Proposed as the bare proposition. |
+| CLAIM-1648 | leave | A counter answered by CLAIM-1622 (Active); the body concedes that no actual objective includes the requirements. Not held. |
+| CLAIM-650 | conditional | The Millikan and SEP readings (note of 2026-11-22) corroborate (a) and qualify the split: (a) is answered apart from (b) only where the source is given, as CASE-243 stipulates, so the claim holds for the designed alarm it is stated for. Promote if premises promoted: THEORY-444 (Proposed, read). Open LEAD-018 still owes Millikan to two claims. |
+| CLAIM-940 | conditional | A demonstrated proof; nothing tells against it. Promote if premises promoted: its ground THEORY-2381, an expected reading of Topkis's monotonicity theorem, never read (NOTE-2437 only bears on it). The proof's use of the theorem could be checked against Topkis directly. |
 
 ## Counts
 
-- promote: 18
-- leave: 46
-- conditional: 14
-- total: 78 of 145 rows (pending: 67)
+- promote: 22
+- leave: 75
+- conditional: 48
+- total: 145 of 145 rows
 
 ## Things the record should fix
 
@@ -167,5 +167,22 @@ Verdicts: **promote** (nothing on the record tells against holding it), **leave*
 
 ## For the retro
 
-(Written at the end.)
+**What went right.**
+
+- Scripting the evidence before reading paid off. A premise-and-objection lister (each row's rests_on, grounds and integrates with their statuses, plus every entry that objects_to, undercuts, counterexample_to, denies or rivals it) sorted most rows into conditional or leave before any body was read. Reading then went to the dated notes, where the verdicts were decided.
+- Expected readings are easy to find mechanically. Each carries the same dated note ("grounded on an expected reading") and a THEORY body that says "The work is unread". That made the conditional rows uniform and gave a reading list: eleven unread works hold about fifteen rows.
+- The ADR-127 alternatives were marked plainly ("the owner chooses", "choosing among the three is the owner's call"), so those rows could be left with a recommendation and were not guessed at.
+
+**What went wrong.**
+
+- `integrated_by` cannot be trusted for synthesis coverage. CLAIM-1450 is integrated by SYNTHESIS-118 but lists nothing. Coverage had to be rebuilt from every synthesis's `integrates`. A lint that keeps the reverse field in step, or a note in the brief, would save the next worker the detour.
+- Prose that states a status goes stale. Synthesis bodies and status_notes name premises as Proposed after the review of 2026-12-07 promoted them, in nine syntheses and three claims. A status written as prose is outdated by the next promotion; a status rendered from the code is not.
+- The brief has no rule for a dated note that rewords a statement and waits on the owner. I applied one consistently: a misstatement acknowledged in a note but left in the statement is a leave (CLAIM-1406, CLAIM-1430, CLAIM-1457, CLAIM-1571, CLAIM-1410). The brief should say whether that is the intended reading, because these rows are one owner word away from promotion and a different worker might promote them.
+- A rows-per-pass rate that fit the first 78 rows did not fit the claims of 2026-12-02. Those carry long bodies with several dated notes each, and the context ran out mid-shard. The first commit at 78 rows kept the work safe. The brief should require that partial commit.
+
+**Wrong theories, and how they were found out.**
+
+- I took "role counter" to mean held against its target. CLAIM-1621 and CLAIM-1648 are counters already answered by Active claims, so they are left. CLAIM-1363 and CLAIM-1655 are unanswered and are promoted, which is why CLAIM-1438 and CLAIM-1410 are left. The brief's rule ("judge a counter by whether the record answers it") was right, and my first reading of it was not.
+- I expected the readings of 2026-12-08 to settle the sycophancy claims for promotion. They split them instead. CLAIM-1387's two sources are supported, but a new empirical counter (CLAIM-1966) adds a third. CLAIM-1446's mechanism is told against for where sycophancy comes from. A fresh reading run can move entries away from promotion as well as toward it.
+- At first I treated CLAIM-823 as a promote. It was one half of an unchosen pair, so it became a leave once the rule for alternatives was settled.
 
