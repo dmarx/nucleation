@@ -1,6 +1,6 @@
 ---
 status: Open
-title: 'Read Cusimano and Sterner (2019) and apply Montévil and Mossio's definitions of closure of constraints to a candle flame, constraint by constraint'
+title: 'Read Cusimano and Sterner (2019) and apply Montévil and Mossio''s definitions of closure of constraints to a candle flame, constraint by constraint'
 version: 1
 stage: idea
 delegation: agent
