@@ -32,6 +32,7 @@ source:
 - LIT-3067
 corroborates:
 - CLAIM-872
+- CLAIM-441
 summary: >-
   Vargas et al. (2025), LIT-3067, read in NOTE-tmpt1jaj. An experience-sampling
   study at work, independent of the Potsdam sample, that reports flow and

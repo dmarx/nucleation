@@ -173,6 +173,7 @@ summary: >-
 <!-- inactive-ok-file: THEORY-055 THEORY-056 THEORY-101 TERM-076 — Proposed; the claims, readings and term this claim rests on or is stated in, cited as open; it is Proposed with them -->
 <!-- ref::uses-file: TERM-094 — Frijda's appraisal "eliciting action readiness with control precedence", read as a claim to authority over action, is TERM-094's sense -->
 <!-- inactive-ok-file: CLAIM-872 THEORY-2208 THEORY-2207 — new on 2026-11-22; the LEAD-054 search's readings, claim and registered works, cited in the dated note -->
+<!-- inactive-ok-file: THEORY-tmpjr4yu THEORY-tmp6oh2g ARG-tmpxp12w — new on 2026-12-08; the readings and support judgement filed by the lead's run of that date, cited in the dated note -->
 
 # CLAIM-440: Appraisal is negotiation among perspectives
 
@@ -538,3 +539,18 @@ system whose rankings agree on every pair", the case consequence 1 still
 calls absent. The change waits on the owner. A20 also proposes measuring
 experienced valence, goal-conduciveness, control precedence, persistence
 and latent disagreement apart; that is a design, not filed here.
+
+## Note of 2026-12-08: the flow objection, after a second batch of readings (LEAD-054)
+
+CLAIM-441's third exit stays unsupported: Vargas et al. (THEORY-tmpjr4yu)
+add a concurrent flow-happiness association in an independent sample,
+weakly (ARG-tmpxp12w). One result bears on the first exit and so on this
+claim: in Ilies et al. (THEORY-tmp6oh2g), a third of flow's effect on
+positive affect after work runs through felt competence at the task ("How
+successful do you feel"), a report that the course in hand is going well.
+That is the shape of goal-conduciveness valence, and it leans against
+reading flow's positivity as intrinsic pleasantness alone, the exit that
+would leave "no contest, no valence" untouched. A parallel, with no edge:
+the outcome is later, general positive affect, not valence during flow,
+and whether the success is progress along a contested ordering is exit 2's
+question, which nothing here measures.
