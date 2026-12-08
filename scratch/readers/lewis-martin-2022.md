@@ -135,3 +135,9 @@ The work's own text was not reached. The thesis chapter is the neighbour, and it
 - **Went right:** after the repository website's WAF challenge, the institutional repository's documented API (Figshare, ADR-101) reached the author's thesis. Checking the Crossref abstract against the chapter's abstract turned "a neighbour" into "a version of the article", without touching a blocked host.
 - **Went wrong:** every route to the CC BY article itself was blocked: the Springer client challenge, the Wollongong WAF, CORE behind Cloudflare, 403s at PhilPapers, academia.edu and OUCI, and a permission refusal for Semantic Scholar's PDF host. An open-licence article can be Unfetched from this environment.
 - **A theory that turned out wrong:** I expected OpenAlex's Research Online location to hold the article. It is a submitted-version record with no file, and the usable copy was under the thesis record instead.
+
+## Filing (2026-12-08, in the shared tree, uncommitted there; the lead commits)
+
+- Created: LIT-tmpggw76 (thesis chapter 1 as the unit read), NOTE-tmp2he7n (Read), THEORY-tmpkg428 (Proposed, interpretive; extends THEORY-071, bears_on QUESTION-093 and QUESTION-260, corroborates CLAIM-418).
+- LIT-tmp6s0go set to Unfetched, with history version 2 and its standing rewritten.
+- Dated notes added to: QUESTION-260, QUESTION-259, QUESTION-093, TERM-088, TERM-063, THEORY-071, LIT-566, NOTE-458, CLAIM-418, CLAIM-174, LEAD-tmp2s146 and THEORY-536.
