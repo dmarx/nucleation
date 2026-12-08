@@ -173,3 +173,36 @@ twin case now exists in the literature the record holds; whether it works
 is not shown. No relation written: the account's conclusion is not
 contradicted by a working case. The wording is the reader's (Claude, in
 this session).
+
+## Note of 2026-12-08: Downey (2016), read
+
+LIT-tmpdgpmu, Chapter Four read in NOTE-tmpglxer (the neighbour of
+LIT-3746, Downey's 2017 paper, Unfetched); account THEORY-tmp7o4p0. A
+candidate of the kind this account's consciousness half says would refute
+it, not a defeat. The summary holds that half refuted "by an Olga and Twin
+Olga case: internal duplicates whose experience differs because of a
+perceptually coupled device". Downey offers one subject in place of two
+twins: a split-brain patient whose anatomy is the same in everyday life
+and in the laboratory, whose perceptual field is unified in the first and
+split in the second because the laboratory blocks the bodily and
+environmental cues that "act as a functional replacement for the corpus
+callosum" (thesis p. 143). It is not yet a working case, for three
+reasons. Everyday unity is read from behavioural normality, not measured;
+the cues' constitutive role is taken from Hurley's parity argument, which
+Downey concedes Kinsbourne's example may meet only causally (p. 126 n.
+57); and the cues reach each hemisphere through perception, the indirect
+availability this account's directness criterion says blocks extension,
+which the thesis does not address. Like the Kirchhoff and Kiverstein case
+in the note above, a candidate exists and does not work as shown. No
+relation written. The wording is the reader's (Claude, in this session).
+
+## Note of 2026-12-08: Hurley and Noë (2003), read
+
+LIT-3754, read in NOTE-tmpuo5b0, account THEORY-tmp6io3w. A contrast. A
+sensorimotor account of experience, but not of extended consciousness:
+the authors hold that "Qualitative character may supervene on neural
+properties even if the qualitative expression of neural activity is
+determined ... by dynamic sensorimotor considerations" (p. 161). It offers
+no internal duplicates whose experience differs, so it does not meet this
+account's refutation condition, and its externalism is about explanation,
+not about where experience is realized. The account is unchanged.

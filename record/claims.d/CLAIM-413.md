@@ -225,3 +225,15 @@ The works the exchange cited for the open objection were read on
   ([LIT-1350](../literature.d/LIT-1350.md), [LIT-1343](../literature.d/LIT-1343.md)). The claim's use of each rests on the
   exchange's description.
 
+
+## Note of 2026-12-08: Hurley and Noë (2003), read
+
+LIT-3754, read in full in NOTE-tmpuo5b0, account THEORY-tmp6io3w. A
+parallel. The paper does not speak of grounding, but its conditions for
+cortical deference fall under this claim's developmental sense: the agent
+must be "able to explore and learn the new operative contingencies"
+(p. 158), and adaptation to tactile vision substitution fails when "someone
+else controls" the camera (p. 142). Whether current coupling is also
+needed once the know-how is learned is left open (p. 158). It is a
+perceptual case in which developmental and current grounding could be
+told apart, not yet run. The claim is unchanged.

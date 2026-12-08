@@ -244,3 +244,16 @@ The two need not collide: the paper argues for an affective structure,
 the feeling of being at home, not qualitative colour, and cites Block only
 for the free-floating brain (p. 10), not for Inverted Earth. No relation
 written.
+
+## Note of 2026-12-08: Hurley and Noë (2003), read
+
+LIT-3754, read in NOTE-tmpuo5b0, account THEORY-tmp6io3w. A contrast. On
+their account, which character an experience has follows a sensorimotor
+pattern that runs through the world and the subject's know-how of it, so
+external rerouting (reversing goggles) can change character once the
+subject relearns the pattern (pp. 151-152), and where know-how does not
+differ "there would be no qualitative difference either" (p. 155). That is
+nearer the long-arm side than the internal accounts this reading leaves
+standing. But they keep neural supervenience (p. 161), so they need not
+deny that internal duplicates share character, and they address neither
+Inverted Earth nor colour. The account is unchanged.

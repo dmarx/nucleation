@@ -43,3 +43,14 @@ against purely electrical, nervous systems.
 ## Evidence
 
 Conceptual argument with comparative neurobiology.
+
+## Note of 2026-12-08: Hurley and Noë (2003), read
+
+LIT-3754, read in NOTE-tmpuo5b0, account THEORY-tmp6io3w. A parallel on
+role against realizer, for which character an experience has: tactile
+vision substitution gives visual-like experience from somatosensory cortex
+(p. 145), and Braille readers' visual cortex gives tactile experience
+(p. 139), so the cortical realizer does not fix the modality. The role
+they mean is sensorimotor, not computational, and they keep supervenience
+on neural properties (p. 161). Nothing on AI or simple animals. The
+account is unchanged.
