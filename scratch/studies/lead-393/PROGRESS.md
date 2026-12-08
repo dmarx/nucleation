@@ -16,8 +16,22 @@ contradict or generalize a record result, and does it already hold a result the 
 
 ## Done
 
+- Copies located (2026-12-08):
+  - LIT-3538: arXiv 2411.17012v2 (14 Mar 2025, retitled "Studying self-organisation across the biosphere with process-enablement graphs"); read in full.
+  - LIT-3532: only open copy SSRN 6961119; papers.ssrn.com answered HTTP 403 with cf-mitigated: challenge. Unfetched. PubMed abstract read via NCBI efetch.
+  - LIT-1030: not retried at SSRN (challenged 2026-10-13); PubMed abstract (PMID 42637075) via Europe PMC REST now has the full abstract.
+  - LIT-3531: HAL hal-04587178 (Wiley CC BY typeset PDF) and PhilSci 23476; read in full.
+  - LIT-3545 (Montévil and Mossio 2020): Europe PMC fullTextXML PMC7311753.
+  - LIT-3540: closed (OpenAlex is_oa false; Europe PMC "Subscription required"); no PhilSci copy. Abstract via Europe PMC.
+  - LIT-3575 (Deshpande and Gopalkrishnan): arXiv 1309.3957. LIT-3567 (Angeli, De Leenheer, Sontag): arXiv q-bio/0608019.
+
 ## Next
 
-- Locate copies for each work, in order.
+- Read LIT-3545, LIT-3575, LIT-3567; file NOTEs, THEORYs, LIT updates; dated notes.
 
 ## Choices
+
+- The eight works: the lead's order (LIT-3538, LIT-3532, LIT-1030, LIT-3531, Montévil beyond LIT-582, LIT-3540), with
+  Montévil's work chosen as LIT-3545 (Montévil and Mossio 2020), the record's only Deferred Montévil work; then two of the
+  Deferred formal works whose LITs name this lead and that bear most directly on CLAIM-516: LIT-3575 and LIT-3567.
+  Left: LIT-3552, LIT-3570, LIT-3576, LIT-3577 (cap of eight).
