@@ -92,3 +92,25 @@ present conflict (p. 48). That is a history that works on the present as
 precedent, not only as a past cause. Rust asserts it and gives no
 observation that would tell constitution from production, so it does not
 answer the question.
+
+## Note of 2026-12-08: Schönherr and Westra (2017), read
+
+LIT-tmplxyuz, read in full in NOTE-tmp8oih1, account THEORY-tmptfjdu.
+A parallel in structure, not an answer, and the link is the assistant's
+inference, which the paper does not draw. The paper is synchronic and
+about social cognition, not history or perspective. But its §4 runs the
+kind of test this question's "Gap filled" sets, a difference the real
+cause makes that its present trace does not, applied to an interaction
+instead of a history: comparing live partners with pre-programmed ones
+believed to be live, it finds that "it was the 'mere belief of being
+seen' ... that accounted for the distinct pattern of neural activation;
+actual interaction seemed irrelevant" (p. 20), and concludes that
+genuine interactivity is "often the distal cause of such
+representations" but "does not play a special role in explaining these
+effects" (p. 21). That is a screening-off result: the participant's
+present representation screens off the interaction that caused it.
+Beside Jurgens and Kirchhoff's concession above, the record would then
+hold one source calling the relation causation and one showing the shape
+of the observation that could find more than causation, here finding
+none, in one domain (gaze). No `bears_on` written: an analogy gets a note
+and no edge. The wording is the assistant's (Claude, in this session).

@@ -203,3 +203,35 @@ common-cause model" (p. 14). Their footnote 4 matches the claim's first
 sense: a causal chain A → B → C shows that A is no constituent of C, so
 only the common-cause structure is indistinguishable from constitution.
 None of the defeated_if conditions is met. The wording is the reader's (Claude, in this session).
+
+## Note of 2026-12-08: Gillett, Whyte, Hewitson and Kaplan (2022), read
+
+Supports, from the side that defends mutual manipulability (independent
+evidence; `corroborates` written on THEORY-tmp8c20u). LIT-tmpcqtu5, read in
+NOTE-tmp1kuxg, answers the fat-handedness objection by adopting Craver,
+Glennan and Povich's reformulation: "constitutive relevance is reframed as
+a relationship of 'causal betweenness'", and a top-down experiment tests
+"the relationship between Ψin and ϕ in conditions where Ψout is produced"
+("Mutual manipulability reformulated"). So what the defenders' own
+experiments test is whether a part lies on a causal path from input to
+output, this claim's first reading. What makes that relevance constitutive
+is a parthood condition given separately (fn 1), and the metaphysics of
+constitution, "temporal duration" included, is set aside (fn 5). The paper
+does not claim that interventions show constitution at a time, so the
+second reading stands. Fn 5's pointer to temporal proposals (Kirchhoff
+2017, Krickel 2020) is a parallel to the third part, not an argument for
+it. No status change.
+
+## Note of 2026-12-08: Schönherr and Westra (2017), read
+
+LIT-tmplxyuz, read in full in NOTE-tmp8oih1, account THEORY-tmptfjdu.
+Background; no defeater. The paper does not discuss interventions on
+constitution. Its §3 is an argument about confounded causes: an
+interactive-versus-observational manipulation changes co-presence,
+knowledge of the partner's task, communication and attention at once,
+so it cannot show what interaction as such does (pp. 10, 12), a
+methodological cousin of fat-handedness that concerns causes, not
+constituents. Its §4 conclusion, that genuine interactivity is "often the
+distal cause" of a representation that does the explanatory work (p. 21),
+is a causal claim: production, on this claim's division. None of the
+`defeated_if` conditions is met. No relation written. The wording is the reader's (Claude, in this session).

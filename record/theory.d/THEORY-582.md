@@ -133,3 +133,27 @@ individuals engage and create the right coupling with the resource"
 (p. 7). That limits extension to engagement; it does not supply the
 premise this account asks for, what makes the engaged process cognitive.
 The wording is the reader's (Claude, in this session).
+
+## Note of 2026-12-08: Gillett, Whyte, Hewitson and Kaplan (2022), read
+
+A contrast. LIT-tmpcqtu5 (NOTE-tmp1kuxg) offers mutual manipulability as
+the answer to "cognitive bloat" and praises it as requiring "no special
+assumptions about the nature of cognition" (Conclusion, quoting Kaplan
+2012). That is the premise this account says an argument from coupling to
+extended cognition needs. Mutual manipulability with parthood separates
+components from background conditions; it does not say what makes a
+component's process cognitive.
+
+## Note of 2026-12-08: Schönherr and Westra (2017), read
+
+LIT-tmplxyuz, read in full in NOTE-tmp8oih1, account THEORY-tmptfjdu.
+A parallel by citation, not evidence. The paper reports the
+interactionist claim that interactions "literally constitute social
+cognition" and says "a number of authors have argued that this claim
+amounts to a confusion of constitution and causation (Herschbach [2012];
+Carruthers [2015])" (p. 6): the social-cognition counterpart of the
+coupling-constitution fallacy. The definition it quotes takes coupling to
+occur "when one autonomous system causally impacts the functioning of
+another" (p. 6). It does not argue the point, does not cite Adams and
+Aizawa, and declines "a final stand" (p. 19). No relation written; the
+account stands as it was. The wording is the reader's (Claude, in this session).
