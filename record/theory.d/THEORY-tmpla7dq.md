@@ -31,7 +31,7 @@ date: '2026-12-08'
 source:
 - LIT-3521
 summary: >-
-  Martínez-Plumed and colleagues (2021), LIT-3521, read in NOTE-tmpqnja8.
+  Martínez-Plumed and colleagues (2021), [LIT-3521](../literature.d/LIT-3521.md), read in [NOTE-tmpqnja8](../notes.d/NOTE-tmpqnja8.md).
   The account is theirs. It counts who advances a benchmark and how
   activity responds; every result is taken at face value, so it says
   nothing on whether the advances generalize or reflect adaptation to the
@@ -43,7 +43,7 @@ summary: >-
 ## Source
 
 Martínez-Plumed, Barredo, Ó hÉigeartaigh and Hernández-Orallo (2021),
-LIT-3521, read in NOTE-tmpqnja8.
+[LIT-3521](../literature.d/LIT-3521.md), read in [NOTE-tmpqnja8](../notes.d/NOTE-tmpqnja8.md).
 
 ## What was actually shown
 
@@ -63,6 +63,6 @@ low; across countries, 0.33.
 That community structure produces the jumps: the authors note success may
 attract collaboration. Nor anything about whether a jump is a capability
 gain or adaptation to the benchmark, since no result is re-evaluated. For
-the record's LEAD-361 it supplies the activity counts and the persistence of
+the record's [LEAD-361](../leads.d/LEAD-361.md) it supplies the activity counts and the persistence of
 groups that an exposure measure and a record of technical inheritance
 would need, per benchmark; communities are not matched across benchmarks.

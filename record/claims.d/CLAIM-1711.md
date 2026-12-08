@@ -84,7 +84,7 @@ this claim's budget would otherwise use.
 
 ## Note of 2026-12-08: Roelofs et al. (2019), read
 
-A parallel. Read in NOTE-tmp87qpn, the Kaggle meta-analysis finds the
+A parallel. Read in [NOTE-tmp87qpn](../notes.d/NOTE-tmp87qpn.md), the Kaggle meta-analysis finds the
 competitions with large public–private gaps are those with effectively
 small test sets (private splits of 100 to 209 examples, a public split of
 90), and suggests "at least 10,000 examples is a reasonable minimum test

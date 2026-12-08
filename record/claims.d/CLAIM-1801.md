@@ -63,28 +63,28 @@ substantive extension.
 
 The wording is A's; adopting it is the owner's call.
 
-## Note of 2026-12-08: the five works LEAD-361 names, read
+## Note of 2026-12-08: the five works [LEAD-361](../leads.d/LEAD-361.md) names, read
 
 - **Fresh evaluations separate two of the three processes, by kind
-  (ARG-tmpm8jzh, Proposed).** Recht and colleagues' re-collected test sets
-  (THEORY-2420) show that leaderboard growth was capability, with no
+  ([ARG-tmpm8jzh](../arguments.d/ARG-tmpm8jzh.md), Proposed).** Recht and colleagues' re-collected test sets
+  ([THEORY-2420](../theory.d/THEORY-2420.md)) show that leaderboard growth was capability, with no
   growing adaptivity gap, but leave a constant adaptivity penalty
   confounded with the distribution gap. Roelofs and colleagues' i.i.d.
-  private splits (THEORY-tmpqeje5) measure the adaptivity gap itself. The
+  private splits ([THEORY-tmpqeje5](../theory.d/THEORY-tmpqeje5.md)) measure the adaptivity gap itself. The
   claim's requirement of independent evaluations is supported, with the
   qualification that a re-collected set anchors the change of the
   depreciation term but not its level. `corroborates` from both readings
   is written.
-- **Resolution exhaustion.** Akhtar and colleagues (THEORY-tmpy9u7j)
+- **Resolution exhaustion.** Akhtar and colleagues ([THEORY-tmpy9u7j](../theory.d/THEORY-tmpy9u7j.md))
   operationalize the third process as top-model score compression against
   a size-dependent noise term, and distinguish saturation (near the
   ceiling) from stagnation; their index's test-size dependence is partly
-  built in (CASE-tmp5in95). A parallel, measuring the process without
+  built in ([CASE-tmp5in95](../cases.d/CASE-tmp5in95.md)). A parallel, measuring the process without
   separating it from the other two.
-- **The trajectory alone.** Ott and colleagues (THEORY-tmp2gt7o) name
+- **The trajectory alone.** Ott and colleagues ([THEORY-tmp2gt7o](../theory.d/THEORY-tmp2gt7o.md)) name
   three causes of a plateau, technical stagnation, waning research
   interest and a reached ceiling, and separate none: a parallel to the
   claim's premise that the trajectory cannot do it. Martínez-Plumed and
   colleagues remark that the SOTA front's extreme values move with the
   number of submissions, the extreme-value concern of the lead, without
-  measuring it (NOTE-tmpqnja8).
+  measuring it ([NOTE-tmpqnja8](../notes.d/NOTE-tmpqnja8.md)).

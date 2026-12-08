@@ -106,15 +106,15 @@ relative to the noise its size implies, whether or not the task is solved.
 
 ## Connections
 
-It cites Ott and colleagues (LIT-3443) as describing saturation
+It cites Ott and colleagues ([LIT-3443](../literature.d/LIT-3443.md)) as describing saturation
 "descriptively" and Hardy and colleagues for lifecycle management, and
 reads its age effect through contamination work (Zhou et al., Balloccu et
-al., Deng et al.). It does not cite Recht and colleagues (LIT-3447) or
-Roelofs and colleagues (LIT-3494).
+al., Deng et al.). It does not cite Recht and colleagues ([LIT-3447](../literature.d/LIT-3447.md)) or
+Roelofs and colleagues ([LIT-3494](../literature.d/LIT-3494.md)).
 
 ## Computation
 
-From eqs. (1)–(4) (scratch/studies/lead-361/, CASE-tmp5in95): with top scores of 0.90 and 0.85 (a 5-point spread) on 1,000
+From eqs. (1)–(4) (scratch/studies/lead-361/, [CASE-tmp5in95](../cases.d/CASE-tmp5in95.md)): with top scores of 0.90 and 0.85 (a 5-point spread) on 1,000
 items, the index is 0.70, "high", under α = 0.5; with the nominal n
 (α = 1) the same spread is 3.4 standard errors and the index is about 0.
 At a fixed spread the index falls as n grows, by construction (n_eff
@@ -129,20 +129,20 @@ putting only 18.3% of benchmarks in the same bin (Table 1).
   arises equally from adaptive overfitting, contamination, a capability
   ceiling or coarse resolution, and no fresh or private-versus-public
   comparison of the same models enters. What it measures is the third of
-  CLAIM-1801's processes, resolution exhaustion, and with an index whose
+  [CLAIM-1801](../claims.d/CLAIM-1801.md)'s processes, resolution exhaustion, and with an index whose
   n-dependence is partly mechanical.
-- **CLAIM-1749.** The record expected it as a rival, associating
+- **[CLAIM-1749](../claims.d/CLAIM-1749.md).** The record expected it as a rival, associating
   saturation with age. Read, it is weaker and aimed elsewhere: the age
   effect is directional and not significant on its own; adoption proxies
   (citations, report appearances) do not predict the index once age is
   controlled, which is the nearest it comes to comparing age with
   exposure; and its outcome is resolution, not loss to adaptive
   overfitting. It neither tells against the claim nor supports it; see
-  ARG-tmp3l87d.
-- **CLAIM-1851.** Its test-size and uncertainty-reporting recommendations
+  [ARG-tmp3l87d](../arguments.d/ARG-tmp3l87d.md).
+- **[CLAIM-1851](../claims.d/CLAIM-1851.md).** Its test-size and uncertainty-reporting recommendations
   restate the claim's point that resolution must be developed and
   protected; a parallel, with the caveat on the index's construction.
-- **CLAIM-1801.** Its saturation–stagnation distinction (near the ceiling
+- **[CLAIM-1801](../claims.d/CLAIM-1801.md).** Its saturation–stagnation distinction (near the ceiling
   or not) is the claim's distinction between resolution exhaustion and
   other plateaus, drawn on leaderboard data; the authors concede it is
   hard to draw in practice.

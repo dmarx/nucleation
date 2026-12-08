@@ -32,11 +32,11 @@ date: '2026-12-08'
 source:
 - LIT-3453
 summary: >-
-  Akhtar, Reuel and colleagues (2026), LIT-3453, read in NOTE-tmpk9lo8.
+  Akhtar, Reuel and colleagues (2026), [LIT-3453](../literature.d/LIT-3453.md), read in [NOTE-tmpk9lo8](../notes.d/NOTE-tmpk9lo8.md).
   The account is theirs. Its outcome is lost resolution among top
   models, not loss to adaptive overfitting; the age effect is
   cross-sectional and weak; and the test-size effect is partly built into
-  the index (CASE-tmp5in95).
+  the index ([CASE-tmp5in95](../cases.d/CASE-tmp5in95.md)).
 ---
 <!-- inactive-ok-file: CLAIM-1749 — Proposed; the claim this account is not a test of -->
 
@@ -44,7 +44,7 @@ summary: >-
 
 ## Source
 
-Akhtar, Reuel and colleagues (2026), LIT-3453, read in NOTE-tmpk9lo8.
+Akhtar, Reuel and colleagues (2026), [LIT-3453](../literature.d/LIT-3453.md), read in [NOTE-tmpk9lo8](../notes.d/NOTE-tmpk9lo8.md).
 
 ## What was actually shown
 
@@ -69,7 +69,7 @@ capability ceiling or coarse resolution, and no fresh evaluation of the
 same models enters. The index falls with n at a fixed spread by
 construction, so part of the test-size effect is the measure's, and a
 5-point spread on 1,000 items, 3.4 nominal standard errors, scores 0.70,
-"high" (CASE-tmp5in95). Four private benchmarks cannot show that private
+"high" ([CASE-tmp5in95](../cases.d/CASE-tmp5in95.md)). Four private benchmarks cannot show that private
 test sets do not protect. Age here is calendar time since release on one
 snapshot, not a measured exposure, so the study is not the age-against-
-exposure comparison the record's CLAIM-1749 calls for.
+exposure comparison the record's [CLAIM-1749](../claims.d/CLAIM-1749.md) calls for.

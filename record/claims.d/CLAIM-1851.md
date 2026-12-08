@@ -81,13 +81,13 @@ capabilities are evaluated.**"
 
 ## Note of 2026-12-08: Akhtar et al. and Roelofs et al., read
 
-Two parallels. Akhtar and colleagues (NOTE-tmpk9lo8) recommend larger
+Two parallels. Akhtar and colleagues ([NOTE-tmpk9lo8](../notes.d/NOTE-tmpk9lo8.md)) recommend larger
 test sets, uncertainty-aware reporting and lifecycle criteria because
 saturation is "primarily a structural consequence of exposure dynamics and
 measurement resolution" (p. 7), the claim's two sides; their index's
-dependence on test size is partly built in (CASE-tmp5in95), so the
-empirical support is weaker than it reads (THEORY-tmpy9u7j). Roelofs and
-colleagues (NOTE-tmp87qpn) find the Kaggle competitions with large
+dependence on test size is partly built in ([CASE-tmp5in95](../cases.d/CASE-tmp5in95.md)), so the
+empirical support is weaker than it reads ([THEORY-tmpy9u7j](../theory.d/THEORY-tmpy9u7j.md)). Roelofs and
+colleagues ([NOTE-tmp87qpn](../notes.d/NOTE-tmp87qpn.md)) find the Kaggle competitions with large
 public–private gaps are those with small test sets and suggest 10,000
 examples as a minimum, the protection side of the claim in one access
 regime.

@@ -32,10 +32,10 @@ draws_on:
 - THEORY-tmpqeje5
 - THEORY-tmpy9u7j
 summary: >-
-  Run on 2026-12-08 for LEAD-361 by scratch/studies/lead-361/tables.py
+  Run on 2026-12-08 for [LEAD-361](../leads.d/LEAD-361.md) by scratch/studies/lead-361/tables.py
   (tested by test_tables.py; output in results.json), CPU, numpy, under a
   second. Arithmetic on numbers typed in from the papers' tables and
-  equations, as read in NOTE-tmpw98xc, NOTE-tmp87qpn and NOTE-tmpk9lo8;
+  equations, as read in [NOTE-tmpw98xc](../notes.d/NOTE-tmpw98xc.md), [NOTE-tmp87qpn](../notes.d/NOTE-tmp87qpn.md) and [NOTE-tmpk9lo8](../notes.d/NOTE-tmpk9lo8.md);
   no data downloaded. The wording is the assistant's (Claude, in this
   session); adopting it is the owner's call.
 ---
@@ -48,17 +48,17 @@ summary: >-
 far a published result separates capability gains from adaptive
 overfitting or resolution loss.
 
-1. **Recht et al. 2019 (LIT-3447).** Ordinary least squares of the gap,
+1. **Recht et al. 2019 ([LIT-3447](../literature.d/LIT-3447.md)).** Ordinary least squares of the gap,
    original minus new top-1 accuracy, on original accuracy, for the rows
    of Table 1; and the gap implied by the published fits acc_new =
    1.11·acc_orig − 20.2 (ImageNet) and 1.69·acc_orig − 72.7 (CIFAR-10).
    Prototypical adaptive overfitting predicts a gap that grows with
    original accuracy.
-2. **Roelofs et al. 2019 (LIT-3494).** For the four largest accuracy
+2. **Roelofs et al. 2019 ([LIT-3494](../literature.d/LIT-3494.md)).** For the four largest accuracy
    competitions of Table 1, the sampling standard deviation of public
    minus private accuracy for a fixed submission whose errors are split at
    random, √(p(1 − p)(1/n_pub + 1/n_priv)), at p = 0.5 and 0.9.
-3. **Akhtar et al. 2026 (LIT-3453).** The saturation index of eqs. (1)–(4)
+3. **Akhtar et al. 2026 ([LIT-3453](../literature.d/LIT-3453.md)).** The saturation index of eqs. (1)–(4)
    for top scores 0.90 and 0.88 or 0.85, test sizes 100, 1,000 and 10,000,
    and α = 0.5 (the paper's default) or 1 (nominal n).
 

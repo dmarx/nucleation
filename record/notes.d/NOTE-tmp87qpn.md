@@ -119,7 +119,7 @@ often statistically detectable but practically small.
 
 ## Computation
 
-From Table 1 (scratch/studies/lead-361/, CASE-tmp5in95). Under the binomial null the
+From Table 1 (scratch/studies/lead-361/, [CASE-tmp5in95](../cases.d/CASE-tmp5in95.md)). Under the binomial null the
 standard deviation of public minus private accuracy is 0.08 to 0.25
 points for three of the four largest accuracy competitions and 0.9 for
 competition 7634, whose public split has 3,171 examples. The roughly 1%
@@ -130,7 +130,7 @@ as "53,0455"; the computation reads it as 530,455.
 
 ## Connections
 
-It is the follow-up the authors of LIT-3447 proposed, by an overlapping
+It is the follow-up the authors of [LIT-3447](../literature.d/LIT-3447.md) proposed, by an overlapping
 group. Its theory side is Dwork and colleagues' adaptive data analysis,
 the Ladder of Blum and Hardt, and model-similarity and multiclass
 arguments (Mania et al., Feldman et al.). Kaggle's own "shake-up"
@@ -146,23 +146,23 @@ analyses of rank changes are set aside as noisy for this purpose.
   evidence is per-submission scores from MetaKaggle with a null model for
   sampling error. It shows the separation is possible, and that the
   adaptivity term in these competitions was small but, at large n, not
-  zero. The support judgement is ARG-tmpm8jzh.
-- **THEORY-2449.** Its expected reading is confirmed in substance and
+  zero. The support judgement is [ARG-tmpm8jzh](../arguments.d/ARG-tmpm8jzh.md).
+- **[THEORY-2449](../theory.d/THEORY-2449.md).** Its expected reading is confirmed in substance and
   overstated in one clause: public and private scores do not "agree within
   sampling noise in most" competitions; at the finest level most of the
   four examined show more large gaps than the null allows, with small
-  effect sizes. See the dated note there and THEORY-tmpqeje5.
-- **CLAIM-1749.** A negative control: up to 35,000 adaptive submissions in
+  effect sizes. See the dated note there and [THEORY-tmpqeje5](../theory.d/THEORY-tmpqeje5.md).
+- **[CLAIM-1749](../claims.d/CLAIM-1749.md).** A negative control: up to 35,000 adaptive submissions in
   a competition did not produce a large adaptivity gap, so counting
   evaluations overestimates adaptive dependence, as the claim concedes.
   It also supplies the claim a test bed: MetaKaggle has, per competition,
   the submission counts an exposure measure needs and the private scores
   that measure depreciation.
-- **CLAIM-1711.** Its finding that test size governs the gap (the outliers
+- **[CLAIM-1711](../claims.d/CLAIM-1711.md).** Its finding that test size governs the gap (the outliers
   are the small splits; 10,000 as a minimum) is the empirical face of the
   claim's bound, in which the certifiable resolution scales with
   √(k/n). A parallel; the paper does not estimate max-information.
-- **CLAIM-1801.** It shows that an i.i.d. private split anchors the
+- **[CLAIM-1801](../claims.d/CLAIM-1801.md).** It shows that an i.i.d. private split anchors the
   depreciation term directly, which is the fresh evaluation the claim
   needs; Kaggle's short, prize-driven competitions are a particular
   access regime.

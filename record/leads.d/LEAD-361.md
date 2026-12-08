@@ -70,42 +70,42 @@ The wording is A's; adopting it is the owner's call.
 ## Note of 2026-12-08: the reading part, done
 
 The five works the lead names were read on branch
-claude/lead-361-readings (NOTE-tmpexj8g, NOTE-tmpqnja8, NOTE-tmpk9lo8,
-NOTE-tmpw98xc, NOTE-tmp87qpn); all five LITs are Active. The lead's
+claude/lead-361-readings ([NOTE-tmpexj8g](../notes.d/NOTE-tmpexj8g.md), [NOTE-tmpqnja8](../notes.d/NOTE-tmpqnja8.md), [NOTE-tmpk9lo8](../notes.d/NOTE-tmpk9lo8.md),
+[NOTE-tmpw98xc](../notes.d/NOTE-tmpw98xc.md), [NOTE-tmp87qpn](../notes.d/NOTE-tmp87qpn.md)); all five LITs are Active. The lead's
 question for each, what it shows about separating capability gains from
 adaptive overfitting to the benchmark, and with what evidence:
 
-- **Ott and colleagues (LIT-3443).** Nothing on the separation: they name
+- **Ott and colleagues ([LIT-3443](../literature.d/LIT-3443.md)).** Nothing on the separation: they name
   three causes of a plateau and separate none; no fresh evaluation enters.
   A reconstruction source: released SOTA series and lifecycles for 3,765
   benchmarks, about a third of published SOTA results, SOTA values only
-  (THEORY-tmp2gt7o).
-- **Martínez-Plumed and colleagues (LIT-3521).** Nothing on the
+  ([THEORY-tmp2gt7o](../theory.d/THEORY-tmp2gt7o.md)).
+- **Martínez-Plumed and colleagues ([LIT-3521](../literature.d/LIT-3521.md)).** Nothing on the
   separation; every result is taken at face value. A source for the
   activity counts and research groups phase 1 asks for, all entries not
-  only SOTA, for 25 benchmarks including ImageNet (THEORY-tmpla7dq).
-- **Akhtar and colleagues (LIT-3453).** Nothing on the separation: its
+  only SOTA, for 25 benchmarks including ImageNet ([THEORY-tmpla7dq](../theory.d/THEORY-tmpla7dq.md)).
+- **Akhtar and colleagues ([LIT-3453](../literature.d/LIT-3453.md)).** Nothing on the separation: its
   index measures score compression among top models, lost resolution
   whatever its cause, from one snapshot per benchmark; the age effect is
   not significant alone, and the index's test-size effect is partly built
-  in (CASE-tmp5in95). Not a rival test of CLAIM-1749 (ARG-tmp3l87d,
+  in ([CASE-tmp5in95](../cases.d/CASE-tmp5in95.md)). Not a rival test of [CLAIM-1749](../claims.d/CLAIM-1749.md) ([ARG-tmp3l87d](../arguments.d/ARG-tmp3l87d.md),
   Rejected); an operationalization of resolution exhaustion
-  (THEORY-tmpy9u7j).
-- **Recht and colleagues (LIT-3447).** Separates in part: fresh accuracy
+  ([THEORY-tmpy9u7j](../theory.d/THEORY-tmpy9u7j.md)).
+- **Recht and colleagues ([LIT-3447](../literature.d/LIT-3447.md)).** Separates in part: fresh accuracy
   is linear in reused accuracy with slope above 1, so the decade's
   ImageNet and CIFAR-10 gains were capability, with no growing adaptivity
   gap. A constant adaptivity penalty stays confounded with the
   distribution gap, and on ImageNet the gap is nearly constant
-  (THEORY-2420 confirmed; CASE-tmp5in95).
-- **Roelofs and colleagues (LIT-3494).** Separates cleanly for one access
+  ([THEORY-2420](../theory.d/THEORY-2420.md) confirmed; [CASE-tmp5in95](../cases.d/CASE-tmp5in95.md)).
+- **Roelofs and colleagues ([LIT-3494](../literature.d/LIT-3494.md)).** Separates cleanly for one access
   regime: the i.i.d. private split measures the adaptivity gap per
   submission, about a point or less, detectable at large n
-  (THEORY-tmpqeje5; THEORY-2449 overstates it).
+  ([THEORY-tmpqeje5](../theory.d/THEORY-tmpqeje5.md); [THEORY-2449](../theory.d/THEORY-2449.md) overstates it).
 
-Across them (ARG-tmpm8jzh): a re-collected test set anchors the growth of
+Across them ([ARG-tmpm8jzh](../arguments.d/ARG-tmpm8jzh.md)): a re-collected test set anchors the growth of
 the depreciation term, an i.i.d. hidden split its level. For phase 1,
 MetaKaggle offers per competition both exposure (submission counts by
 time) and depreciation (private minus public), the first place the
 exposure-against-age comparison can be run. What remains: phases 1–4
-themselves, and the owner's choices on THEORY-2420 (promote_when met) and
-THEORY-2449 (supersede by THEORY-tmpqeje5 rather than promote).
+themselves, and the owner's choices on [THEORY-2420](../theory.d/THEORY-2420.md) (promote_when met) and
+[THEORY-2449](../theory.d/THEORY-2449.md) (supersede by [THEORY-tmpqeje5](../theory.d/THEORY-tmpqeje5.md) rather than promote).

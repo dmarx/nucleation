@@ -30,7 +30,7 @@ date: '2026-12-08'
 source:
 - LIT-3443
 summary: >-
-  Ott and colleagues (2022), LIT-3443, read in NOTE-tmpexj8g. The account
+  Ott and colleagues (2022), [LIT-3443](../literature.d/LIT-3443.md), read in [NOTE-tmpexj8g](../notes.d/NOTE-tmpexj8g.md). The account
   is theirs. It describes shapes; the authors name technological
   stagnation, waning research intensity and a reached ceiling as causes
   of a plateau and do not tell them apart, and the study has no fresh
@@ -41,8 +41,8 @@ summary: >-
 
 ## Source
 
-Ott, Barbosa-Silva, Blagec, Brauner and Samwald (2022), LIT-3443, read in
-NOTE-tmpexj8g.
+Ott, Barbosa-Silva, Blagec, Brauner and Samwald (2022), [LIT-3443](../literature.d/LIT-3443.md), read in
+[NOTE-tmpexj8g](../notes.d/NOTE-tmpexj8g.md).
 
 ## What was actually shown
 
@@ -65,5 +65,5 @@ Nothing in the study tells capability gains from adaptive overfitting: no
 fresh test set, private split or exposure measure enters, and the
 normalization by a trajectory's own range makes a benchmark with a narrow
 observed range look as saturated as one at a true ceiling. The record's
-LEAD-361 can use the released trajectories as a reconstruction source,
+[LEAD-361](../leads.d/LEAD-361.md) can use the released trajectories as a reconstruction source,
 not as evidence on depreciation.

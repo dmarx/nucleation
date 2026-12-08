@@ -24,11 +24,11 @@ date: '2026-12-08'
 line:
 - gamed-evaluators
 summary: >-
-  A support judgement made in LEAD-361's reading of Akhtar et al. on
-  2026-12-08 (NOTE-tmpk9lo8). CLAIM-1749 names the work as a rival to
+  A support judgement made in [LEAD-361](../leads.d/LEAD-361.md)'s reading of Akhtar et al. on
+  2026-12-08 ([NOTE-tmpk9lo8](../notes.d/NOTE-tmpk9lo8.md)). [CLAIM-1749](../claims.d/CLAIM-1749.md) names the work as a rival to
   compare; read, it bears on neither side of the claim. Rejected as an
-  inference, which leaves CLAIM-1749 where it stood: Proposed, with
-  LEAD-361 as its test, and THEORY-2420 and THEORY-tmpqeje5 as the
+  inference, which leaves [CLAIM-1749](../claims.d/CLAIM-1749.md) where it stood: Proposed, with
+  [LEAD-361](../leads.d/LEAD-361.md) as its test, and [THEORY-2420](../theory.d/THEORY-2420.md) and [THEORY-tmpqeje5](../theory.d/THEORY-tmpqeje5.md) as the
   constraints it keeps. The wording is the assistant's (Claude, in this
   session); adopting it is the owner's call.
 ---
@@ -39,24 +39,24 @@ summary: >-
 
 ## The inference
 
-Premise: THEORY-tmpy9u7j, read in NOTE-tmpk9lo8: across 60 text benchmarks,
+Premise: [THEORY-tmpy9u7j](../theory.d/THEORY-tmpy9u7j.md), read in [NOTE-tmpk9lo8](../notes.d/NOTE-tmpk9lo8.md): across 60 text benchmarks,
 a saturation index from one leaderboard snapshot rises with age
 (directionally; significant only in a joint model), and citation counts,
 citation growth and appearances in technical reports do not predict it once
 age is controlled.
 
 Proposed conclusion: that calendar age, not adaptive exposure, drives
-depreciation, against CLAIM-1749.
+depreciation, against [CLAIM-1749](../claims.d/CLAIM-1749.md).
 
 ## Critical questions
 
 - **Does the measure measure what it is said to?** No, for this
-  conclusion. CLAIM-1749's depreciation is the loss of a benchmark's
+  conclusion. [CLAIM-1749](../claims.d/CLAIM-1749.md)'s depreciation is the loss of a benchmark's
   ability to certify generalizable improvement under adaptive use. The
   index measures how tightly the top five scores cluster relative to a
   noise term; compression arises equally from adaptive overfitting,
   contamination, a capability ceiling or a small test set, and its
-  dependence on test size is partly built in (CASE-tmp5in95). No fresh or
+  dependence on test size is partly built in ([CASE-tmp5in95](../cases.d/CASE-tmp5in95.md)). No fresh or
   hidden evaluation of the same models enters, so adaptive depreciation is
   not observed.
 - **Would the evidence be expected if the claim were true?** Yes. If
@@ -70,8 +70,8 @@ depreciation, against CLAIM-1749.
   statistically significant at conventional thresholds".
 
 The inference fails at the first question, so it is Rejected. The work
-remains useful to LEAD-361 as an operationalization of resolution
-exhaustion, the third of CLAIM-1801's processes, not of depreciation.
+remains useful to [LEAD-361](../leads.d/LEAD-361.md) as an operationalization of resolution
+exhaustion, the third of [CLAIM-1801](../claims.d/CLAIM-1801.md)'s processes, not of depreciation.
 
 The wording is the assistant's (Claude, in this session); adopting it is
 the owner's call.

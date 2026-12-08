@@ -107,7 +107,7 @@ mostly come from the new set being harder, not from tuning.
 ## Computation
 
 From Table 1 and the published fits (scratch/studies/lead-361/,
-CASE-tmp5in95). The gap
+[CASE-tmp5in95](../cases.d/CASE-tmp5in95.md)). The gap
 original minus new is nearly flat across the eight ImageNet rows of
 Table 1 (slope −0.007; about 11–12 points from Fisher vectors at 35% to
 PNASNet at 83%), and the full-testbed fit implies a gap falling from 13.6
@@ -118,7 +118,7 @@ penalty and a uniform distribution gap would look the same.
 
 ## Connections
 
-Roelofs and colleagues (LIT-3494), the same group, extend the test to 120
+Roelofs and colleagues ([LIT-3494](../literature.d/LIT-3494.md)), the same group, extend the test to 120
 Kaggle competitions where the private split is i.i.d., removing the
 distribution gap as a confounder, as they say this study could not. Blum
 and Hardt's Ladder and Dwork and colleagues' adaptive data analysis are
@@ -134,13 +134,13 @@ the theory it appeals to.
   constant adaptivity penalty cannot be told from the distribution gap,
   because the fresh sets are re-collected rather than i.i.d.; on ImageNet
   the gap is in fact close to constant. The support judgement is
-  ARG-tmpm8jzh.
-- **THEORY-2420.** Its expected reading is confirmed on every clause;
+  [ARG-tmpm8jzh](../arguments.d/ARG-tmpm8jzh.md).
+- **[THEORY-2420](../theory.d/THEORY-2420.md).** Its expected reading is confirmed on every clause;
   precisions are given in the dated note there.
-- **CLAIM-1749.** A negative control, as the lead says: the most heavily
+- **[CLAIM-1749](../claims.d/CLAIM-1749.md).** A negative control, as the lead says: the most heavily
   reused image benchmarks show no exposure-driven depreciation of the
   certified ordering. Exposure models must predict this.
-- **CLAIM-1801.** It is the fresh evaluation the claim says is needed, and
+- **[CLAIM-1801](../claims.d/CLAIM-1801.md).** It is the fresh evaluation the claim says is needed, and
   shows what a re-collected set can and cannot anchor: the growth of a
   depreciation term, yes; its level, no.
 

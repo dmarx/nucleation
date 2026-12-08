@@ -68,28 +68,28 @@ compare. [LEAD-361](../leads.d/LEAD-361.md) is the test.
 
 The wording is A's; adopting it is the owner's call.
 
-## Note of 2026-12-08: the five works LEAD-361 names, read
+## Note of 2026-12-08: the five works [LEAD-361](../leads.d/LEAD-361.md) names, read
 
-- **The two findings it keeps (THEORY-2420, THEORY-2449).** Both hold as
-  constraints. Recht and colleagues (NOTE-tmpw98xc): a decade of reuse
+- **The two findings it keeps ([THEORY-2420](../theory.d/THEORY-2420.md), [THEORY-2449](../theory.d/THEORY-2449.md)).** Both hold as
+  constraints. Recht and colleagues ([NOTE-tmpw98xc](../notes.d/NOTE-tmpw98xc.md)): a decade of reuse
   produced no growing adaptivity gap on ImageNet or CIFAR-10. Roelofs and
-  colleagues (NOTE-tmp87qpn): up to 35,000 adaptive submissions per Kaggle
+  colleagues ([NOTE-tmp87qpn](../notes.d/NOTE-tmp87qpn.md)): up to 35,000 adaptive submissions per Kaggle
   competition left public–private gaps of about a point or less, often
-  detectable at large n. THEORY-2449 overstates the Kaggle result
-  ("within sampling noise in most"); THEORY-tmpqeje5 states it as read,
+  detectable at large n. [THEORY-2449](../theory.d/THEORY-2449.md) overstates the Kaggle result
+  ("within sampling noise in most"); [THEORY-tmpqeje5](../theory.d/THEORY-tmpqeje5.md) states it as read,
   and replacing the ground is the owner's call. Both readings fit the
   claim's own caution that counting evaluations overestimates adaptive
   dependence; neither tells exposure from age.
-- **The rival (Akhtar and colleagues).** Read in NOTE-tmpk9lo8, it is not
+- **The rival (Akhtar and colleagues).** Read in [NOTE-tmpk9lo8](../notes.d/NOTE-tmpk9lo8.md), it is not
   the rival the claim expected. Its outcome is score compression among
   top models, lost resolution whatever its cause; its age effect is "not
   statistically significant at conventional thresholds" on its own; and
   what it compares with age is adoption (citations, report appearances),
   not exposure in the claim's sense. It neither supports nor tells
-  against the claim (ARG-tmp3l87d, Rejected).
+  against the claim ([ARG-tmp3l87d](../arguments.d/ARG-tmp3l87d.md), Rejected).
 - **What a test needs.** Roelofs and colleagues' data source, MetaKaggle,
   has per competition both an exposure count (submissions, by team and
   time) and a depreciation measure (private minus public scores), so a
   first test of exposure against age is feasible on it; the fresh-set
   evaluations of the ImageNet line anchor depreciation only in its
-  growth, not its level (ARG-tmpm8jzh).
+  growth, not its level ([ARG-tmpm8jzh](../arguments.d/ARG-tmpm8jzh.md)).

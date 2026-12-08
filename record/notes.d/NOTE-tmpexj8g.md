@@ -111,15 +111,15 @@ leave them unseparated.
 
 ## Connections
 
-It cites Martínez-Plumed and colleagues (LIT-3521) for community dynamics
+It cites Martínez-Plumed and colleagues ([LIT-3521](../literature.d/LIT-3521.md)) for community dynamics
 and Koch and colleagues for dataset concentration, and Dynabench and
 Bowman and Dahl for the claim that saturated NLP benchmarks reward
-artifacts. Akhtar and colleagues (LIT-3453) cite it as describing
+artifacts. Akhtar and colleagues ([LIT-3453](../literature.d/LIT-3453.md)) cite it as describing
 saturation "descriptively" and build a statistical criterion instead.
 
 ## Bearing on the record
 
-- **LEAD-361, phase 1.** A ready-made reconstruction resource: per-benchmark
+- **[LEAD-361](../leads.d/LEAD-361.md), phase 1.** A ready-made reconstruction resource: per-benchmark
   SOTA trajectories, first-result dates and lifecycle classes for 3,765
   benchmarks (Zenodo 10.5281/zenodo.7110147, ITO 10.5281/zenodo.5561990).
   It records only SOTA-advancing values for most analyses, which is the
@@ -130,11 +130,11 @@ saturation "descriptively" and build a statistical criterion instead.
   plateau) but has no fresh evaluation, no access-regime data and no
   exposure measure; a flattening curve here is equally read as
   capability stagnation, waning interest or a ceiling.
-- **CLAIM-1801.** Supports the claim's premise that the trajectory alone
+- **[CLAIM-1801](../claims.d/CLAIM-1801.md).** Supports the claim's premise that the trajectory alone
   cannot separate its processes: the authors themselves list them and
   leave them apart. It is a parallel, not evidence for the claim's
   three-way decomposition, which it does not test.
-- **CLAIM-1781.** Its consecutive-versions pattern (VQA 1 to VQA 2,
+- **[CLAIM-1781](../claims.d/CLAIM-1781.md).** Its consecutive-versions pattern (VQA 1 to VQA 2,
   CIFAR-10 to CIFAR-100, Fig. 2) and the 2020 shift of new NLP benchmarks
   toward "high-level tasks associated with inference and reasoning, likely
   because of increasing model capabilities" (p. 5) are candidate

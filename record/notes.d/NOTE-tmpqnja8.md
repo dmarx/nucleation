@@ -110,12 +110,12 @@ is most of what happens and may hold the disruptive ideas.
 
 It builds on the disrupt–develop literature on team size (Wu, Wang and
 Evans) and on the authors' own call for measuring neglected dimensions of
-progress (compute, data, generality). Ott and colleagues (LIT-3443) cite
+progress (compute, data, generality). Ott and colleagues ([LIT-3443](../literature.d/LIT-3443.md)) cite
 it for its community findings.
 
 ## Bearing on the record
 
-- **LEAD-361, phase 1.** It supplies what the lead's reconstruction calls
+- **[LEAD-361](../leads.d/LEAD-361.md), phase 1.** It supplies what the lead's reconstruction calls
   research activity and technical inheritance at the level of groups:
   per-benchmark entries, communities and SOTA jumps for 25 benchmarks
   including ImageNet and CIFAR-100 classification, CIFAR-10 image
@@ -126,16 +126,16 @@ it for its community findings.
   adaptive overfitting, and does not try: no fresh, private or re-collected
   evaluation enters, and every result is taken at face value. What it adds
   is the denominator: attempts, and who makes them, are counted.
-- **CLAIM-1749.** Its activity counts are a candidate for the research
+- **[CLAIM-1749](../claims.d/CLAIM-1749.md).** Its activity counts are a candidate for the research
   intensity a_b(t) in the exposure model; its finding that jumps are not
   followed by more activity weakly cuts against a model in which visible
   gains drive further exposure. A bearing of measurement, not evidence for
   or against the thesis.
-- **CLAIM-1781.** SQuAD1.1 to SQuAD2.0 is a documented episode of
+- **[CLAIM-1781](../claims.d/CLAIM-1781.md).** SQuAD1.1 to SQuAD2.0 is a documented episode of
   attention moving to a harder successor; the "challenge-solve-and-replace"
   phrase states the succession dynamic the claim discusses, without
   saying which of the claim's explanations holds. A parallel.
-- **CLAIM-1801.** The authors' caution about overfitting and their remark
+- **[CLAIM-1801](../claims.d/CLAIM-1801.md).** The authors' caution about overfitting and their remark
   that extreme values rise with the number of submissions restate two of
   the claim's concerns (adaptive depreciation, and the SOTA front as an
   extreme-value statistic) without measuring either. A parallel.

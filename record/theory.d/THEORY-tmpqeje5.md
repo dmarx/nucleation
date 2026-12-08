@@ -35,9 +35,9 @@ source:
 corroborates:
 - CLAIM-1801
 summary: >-
-  Roelofs and colleagues (2019), LIT-3494, read in NOTE-tmp87qpn. The
+  Roelofs and colleagues (2019), [LIT-3494](../literature.d/LIT-3494.md), read in [NOTE-tmp87qpn](../notes.d/NOTE-tmp87qpn.md). The
   account is theirs, stated as the reading found it. It replaces, for the
-  record's use, the expected reading THEORY-2449, whose title says public
+  record's use, the expected reading [THEORY-2449](THEORY-2449.md), whose title says public
   and private scores agree within sampling noise in most competitions;
   the paper finds the gaps small but, at the finest level, usually larger
   than noise. Which entry the record holds is the owner's call.
@@ -49,7 +49,7 @@ summary: >-
 ## Source
 
 Roelofs, Shankar, Recht, Fridovich-Keil, Hardt, Miller and Schmidt
-(2019), LIT-3494, read in NOTE-tmp87qpn.
+(2019), [LIT-3494](../literature.d/LIT-3494.md), read in [NOTE-tmp87qpn](../notes.d/NOTE-tmp87qpn.md).
 
 ## What was actually shown
 
@@ -64,7 +64,7 @@ competitions in the tail of the mean public–private difference have a
 non-i.i.d. split or effectively tiny test sets. AUC, MAP@K and log-loss
 competitions look alike, without uncertainty estimates. Under the null,
 the roughly one-point gap in competition 3788 is about four standard
-deviations (CASE-tmp5in95).
+deviations ([CASE-tmp5in95](../cases.d/CASE-tmp5in95.md)).
 
 What could have come out otherwise: a plateau of private scores while
 public scores kept rising, the signature of overfitting the authors looked
@@ -78,4 +78,4 @@ test set for years and passes results on through papers and code. It
 does not say overfitting is absent; at large n it is measurable. It
 separates adaptive overfitting from capability gain only because the
 private split is i.i.d. with the public one; a re-collected test set, as in
-LIT-3447, cannot do the same for a constant offset.
+[LIT-3447](../literature.d/LIT-3447.md), cannot do the same for a constant offset.
