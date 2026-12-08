@@ -32,6 +32,7 @@ summary: >-
   factorization's components. The wording is A's; adopting it is the
   owner's call.
 ---
+<!-- inactive-ok-file: THEORY-tmpqeje5 ARG-tmp3l87d ARG-tmpm8jzh — Proposed, Rejected or new; entries the readings run of 2026-12-08 cites -->
 <!-- inactive-ok-file: THEORY-2420 THEORY-2449 — Proposed, Rejected or new; entries this filing cites as open -->
 
 # CLAIM-1749: A benchmark's depreciation tracks the community's adaptive exposure to it better than its calendar age
@@ -66,3 +67,29 @@ consequential and public test data not; their results are a rival to
 compare. [LEAD-361](../leads.d/LEAD-361.md) is the test.
 
 The wording is A's; adopting it is the owner's call.
+
+## Note of 2026-12-08: the five works LEAD-361 names, read
+
+- **The two findings it keeps (THEORY-2420, THEORY-2449).** Both hold as
+  constraints. Recht and colleagues (NOTE-tmpw98xc): a decade of reuse
+  produced no growing adaptivity gap on ImageNet or CIFAR-10. Roelofs and
+  colleagues (NOTE-tmp87qpn): up to 35,000 adaptive submissions per Kaggle
+  competition left public–private gaps of about a point or less, often
+  detectable at large n. THEORY-2449 overstates the Kaggle result
+  ("within sampling noise in most"); THEORY-tmpqeje5 states it as read,
+  and replacing the ground is the owner's call. Both readings fit the
+  claim's own caution that counting evaluations overestimates adaptive
+  dependence; neither tells exposure from age.
+- **The rival (Akhtar and colleagues).** Read in NOTE-tmpk9lo8, it is not
+  the rival the claim expected. Its outcome is score compression among
+  top models, lost resolution whatever its cause; its age effect is "not
+  statistically significant at conventional thresholds" on its own; and
+  what it compares with age is adoption (citations, report appearances),
+  not exposure in the claim's sense. It neither supports nor tells
+  against the claim (ARG-tmp3l87d, Rejected).
+- **What a test needs.** Roelofs and colleagues' data source, MetaKaggle,
+  has per competition both an exposure count (submissions, by team and
+  time) and a depreciation measure (private minus public scores), so a
+  first test of exposure against age is feasible on it; the fresh-set
+  evaluations of the ImageNet line anchor depreciation only in its
+  growth, not its level (ARG-tmpm8jzh).

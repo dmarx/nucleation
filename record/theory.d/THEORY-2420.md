@@ -25,6 +25,8 @@ tags:
 date: '2026-12-04'
 source:
 - LIT-3447
+corroborates:
+- CLAIM-1801
 summary: >-
   Recht and colleagues, do ImageNet classifiers generalize to ImageNet?
   (2019). The account the record expects to draw from the work, attributed
@@ -37,6 +39,7 @@ summary: >-
   the assistant's (Claude, in this session); adopting it is the owner's
   call.
 ---
+<!-- inactive-ok-file: THEORY-tmpqeje5 ARG-tmpm8jzh — Proposed, Rejected or new; entries the readings run of 2026-12-08 cites -->
 <!-- inactive-ok-file: CLAIM-1749 CLAIM-1801 — Proposed, Rejected or new; entries this filing cites as open -->
 
 # THEORY-2420: On new test sets built like the originals, accuracy drops but improvements on CIFAR-10 and ImageNet largely carry over, which points to distribution shift rather than adaptive overfitting
@@ -57,3 +60,22 @@ It is the negative control A sets against an overly general thesis of benchmark 
 ## What it does not show
 
 That the work states it, until the work is read; whatever rests on it is as provisional as it is. Resilience on two benchmarks does not show resilience for benchmarks with different access regimes or communities.
+
+## Note of 2026-12-08: Recht et al. (2019), read
+
+Confirmation of the expected reading. Read in NOTE-tmpw98xc, the work
+states every clause: drops of 3–15 points on CIFAR-10 and 11–14 on
+ImageNet, the order "almost exactly preserved", new accuracy linear in
+original with slopes 1.69 and 1.11 (bootstrap intervals above 1), and the
+drop attributed to the distribution gap, "the lack of diminishing returns
+in our experiments points towards the distribution gap as the primary
+reason" (p. 12). One precision the statement leaves out: the authors say
+their experiments "do not exclude all variants" of adaptive overfitting,
+in particular a roughly constant drop for every model (p. 11), and on
+ImageNet the gap is in fact close to constant (CASE-tmp5in95). So the work
+shows gains transferred and no growing adaptivity gap, not that the
+adaptivity gap is zero; an i.i.d. split (THEORY-tmpqeje5) can show that.
+The promote_when is met, by a reading independent of the prior knowledge
+that filed this account; promotion is the owner's. `corroborates`
+CLAIM-1801 is added: the reading is independent evidence for the claim's
+requirement of fresh evaluations (ARG-tmpm8jzh).

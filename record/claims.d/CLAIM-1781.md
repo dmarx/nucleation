@@ -58,3 +58,18 @@ benchmark generations could tell them apart.
 [LEAD-361](../leads.d/LEAD-361.md) the study that would trace it.
 
 The wording is A's; adopting it is the owner's call.
+
+## Note of 2026-12-08: Ott et al. and Martínez-Plumed et al., read
+
+Two candidate succession episodes, as parallels. Ott and colleagues
+(NOTE-tmpexj8g) show consecutive versions (VQA 1 to VQA 2, CIFAR-10 to
+CIFAR-100) and report new NLP benchmarks in 2020 concentrating on
+"high-level tasks associated with inference and reasoning, likely
+because of increasing model capabilities in these areas" (p. 5).
+Martínez-Plumed and colleagues (NOTE-tmpqnja8) attribute SQuAD1.1's
+declining activity from 2018 to "the introduction of the new (and much
+more difficult) version of the benchmark (SQuAD2.0), with attention moving
+to the new challenge", and name a "challenge-solve-and-replace" dynamic.
+Neither traces the historical relations between generations that would
+tell the claim's explanations apart; both are sources of dated episodes
+for LEAD-361's succession phase.

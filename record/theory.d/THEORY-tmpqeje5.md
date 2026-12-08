@@ -32,6 +32,8 @@ tags:
 date: '2026-12-08'
 source:
 - LIT-3494
+corroborates:
+- CLAIM-1801
 summary: >-
   Roelofs and colleagues (2019), LIT-3494, read in NOTE-tmp87qpn. The
   account is theirs, stated as the reading found it. It replaces, for the

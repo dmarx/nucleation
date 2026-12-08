@@ -81,3 +81,14 @@ probability, and Theorem 20, which on i.i.d. data bounds the
 β-approximate max-information of an ε-private mechanism by about
 ε²n/2 + ε√(n ln(2/β)/2) nats, far below the εn·log₂e of the pure bound
 this claim's budget would otherwise use.
+
+## Note of 2026-12-08: Roelofs et al. (2019), read
+
+A parallel. Read in NOTE-tmp87qpn, the Kaggle meta-analysis finds the
+competitions with large public–private gaps are those with effectively
+small test sets (private splits of 100 to 209 examples, a public split of
+90), and suggests "at least 10,000 examples is a reasonable minimum test
+set size to protect against adaptive overfitting" (p. 7). That is the
+empirical face of the claim's bound, in which the certifiable resolution
+scales with √(k/n); the paper estimates no max-information, so it is not
+evidence for the bound's form.
