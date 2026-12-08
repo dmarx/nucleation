@@ -11,16 +11,26 @@ promote_when: >-
 title: 'Bounded max-information between data and an analysis''s output bounds overfitting, and a holdout consulted only through noisy thresholds can be reused many times'
 statement: >-
   Dwork, Feldman, Hardt, Pitassi, Reingold and Roth define the max-
-  information between a dataset and the output of an analysis, show that
-  bounding it bounds the probability that an adaptively chosen analysis
-  behaves on the data as it would not on fresh data, that differential
-  privacy and short description length both bound it and that the bounds
-  compose; their Thresholdout mechanism consults the holdout only when the
-  training and holdout estimates differ by more than a noisy threshold,
-  then returns a noised holdout value, so that many adaptive queries can
-  be checked with a holdout whose size grows only logarithmically in the
-  number of queries, given a budget of detected overfitting events
-version: 1
+  information between a dataset and the output of an analysis, show
+  that bounding it bounds the probability that an adaptively chosen
+  analysis behaves on the data as it would not on fresh data, that
+  pure differential privacy and short description length both bound it
+  and that the bounds compose; their Thresholdout mechanism consults
+  the holdout only when the training and holdout estimates differ by
+  more than a noisy threshold, then returns a noised holdout value, so
+  that many adaptive queries can be checked with a holdout whose size
+  grows only logarithmically in the number of queries, given a budget
+  of queries whose training estimates are in fact more than τ/2 off
+version: 2
+history:
+- version: 2
+  date: '2026-12-08'
+  note: >-
+    At the promotion review of 2026-12-08 (dmarx/nucleation#1063), the
+    statement is corrected: Thresholdout's budget is on queries whose
+    training estimate is in fact more than τ/2 off, not on detections
+    (Theorem 25), and the max-information bound is for pure differential
+    privacy (NOTE-2519, CLAIM-1968).
 tags:
 - mathematical-statistics
 - learning-theory

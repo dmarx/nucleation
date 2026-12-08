@@ -11,14 +11,24 @@ title: 'Purposiveness rests on regulatory control, not on closure alone'
 statement: >-
   Bich argues that the organisational account of biological teleology,
   which grounds an organism's purposiveness in the closure of
-  constraints by which it maintains itself, is too narrow, since closure
-  explains why the organism's activity contributes to its own conditions
-  but not its capacity to act for ends under changing conditions;
-  purposiveness is grounded instead in regulatory control, dedicated
-  second-order constraints that the organism produces and that,
-  triggered by perturbations, modulate which of its constitutive
+  constraints by which it maintains itself, is too narrow, since
+  closure explains why the organism's activity contributes to its own
+  conditions but not its capacity to act for ends under changing
+  conditions; purposiveness is grounded in regulated closure, closure
+  together with regulatory control: dedicated second-order constraints
+  that the organism produces and that, sensitive to the state of the
+  system or its environment, modulate which of its constitutive
   constraints operate and so steer it among viable regimes
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-08'
+  note: >-
+    At the promotion review of 2026-12-08 (dmarx/nucleation#1063), the
+    statement is corrected: Bich grounds purposiveness in regulated
+    closure, not regulation instead of closure, and control constraints
+    are sensitive to state, not triggered by perturbations (NOTE-2489,
+    pp. 8-9).
 tags:
 - philosophy-of-biology
 - agency

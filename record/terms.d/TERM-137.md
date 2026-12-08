@@ -6,7 +6,14 @@ formerly:
 title: 'weak direction'
 statement: >-
   weak direction (in a learned model), in six senses that come apart
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-08'
+  note: >-
+    At the promotion review of 2026-12-08 (dmarx/nucleation#1063), the
+    statement is corrected: sense 4's "what small means" says the
+    identification is local (the note of 2026-11-21, Transtrum et al.).
 tags:
 - information-geometry
 - learning-theory
@@ -47,7 +54,7 @@ small. The term is always used with its sense stated. Six senses:
 | 1. low variance | vᵀC_repr v | representation | little of the data's spread lies along v |
 | 2. small singular value | vᵀWᵀWv | input of a weight matrix W | W amplifies v little |
 | 3. low curvature | vᵀHv | parameters | the loss changes little to second order |
-| 4. sloppy | vᵀIv, with I invertible | parameters | predictions change little; identified given enough data |
+| 4. sloppy | vᵀIv, with I invertible | parameters | predictions change little; identified locally given enough data |
 | 5. singular | vᵀIv = 0, higher-order effect nonzero | parameters, on a stratum | no first-order effect on the predictions, but an effect at higher order (a²b² at the origin) |
 | 6. redundant | the function does not change at any order | parameters | a true symmetry: permutation, rescaling, a dead unit |
 

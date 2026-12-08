@@ -10,15 +10,24 @@ promote_when: >-
   overfitting. Whether the account is right is not asserted.
 title: 'On new test sets built like the originals, accuracy drops but improvements on CIFAR-10 and ImageNet largely carry over, which points to distribution shift rather than adaptive overfitting'
 statement: >-
-  Recht, Roelofs, Schmidt and Shankar rebuilt test sets for CIFAR-10 and
-  ImageNet by following the original data-collection procedures and
-  evaluated many published models on them; accuracy fell by several to
-  more than ten percentage points, yet the models' order was largely kept
-  and accuracy on the new sets was close to a linear function of accuracy
-  on the old, so gains on the original test sets mostly transferred; they
-  attribute the drop to the new sets' slightly harder distribution rather
-  than to adaptive overfitting from years of reuse
-version: 1
+  Recht, Roelofs, Schmidt and Shankar rebuilt test sets for CIFAR-10
+  and ImageNet by following the original data-collection procedures
+  and evaluated many published models on them; accuracy fell by
+  several to more than ten percentage points, yet the models' order
+  was largely kept and accuracy on the new sets was close to a linear
+  function of accuracy on the old, so gains on the original test sets
+  mostly transferred; they attribute the drop mainly to the new sets'
+  slightly harder distribution, finding no adaptivity gap growing from
+  years of reuse, without excluding a roughly constant one
+version: 2
+history:
+- version: 2
+  date: '2026-12-08'
+  note: >-
+    At the promotion review of 2026-12-08 (dmarx/nucleation#1063), the
+    statement is corrected: the authors' attribution stated as theirs:
+    the distribution gap the primary reason, a constant adaptivity drop
+    not excluded (NOTE-2532, p. 11; CASE-475).
 tags:
 - learning-theory
 - mathematical-statistics
