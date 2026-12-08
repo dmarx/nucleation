@@ -232,3 +232,18 @@ Whether perceptual-crossing results survive a control for the belief of
 interacting, and whether any domain shows an effect when co-presence,
 knowledge of the partner's task and communication are fixed and only
 actual coupling varies.
+
+## Note of 2026-12-08: the works it quotes at second hand, now held
+
+This reading quotes or relies on the works below only as the work read
+reports them. Each now has an entry, so that the quotation can be traced
+(ADR-114, point 5); none of them was read for this note.
+
+- **Herschbach 2012**: LIT-tmpgf8hk, registered Deferred on 2026-12-08, unread.
+- **Carruthers 2015**: LIT-tmpoxaru, registered Deferred on 2026-12-08, unread.
+- **Sebanz et al. 2003**: LIT-tmpn6vs6, registered Deferred on 2026-12-08, unread.
+- **Vlainic et al. 2010**: LIT-tmp3bfo6, registered Deferred on 2026-12-08, unread.
+- **Freundlieb et al. 2015**: LIT-tmpso9a2, registered Deferred on 2026-12-08, unread; OpenAlex dates the issue 2016, and whether the paper shows what this note reports waits on reading it.
+- **Elekes et al. 2016**: LIT-tmpt8q0a, registered Deferred on 2026-12-08, unread.
+- **Matheson et al. 2013**: LIT-tmpbrcbh, registered Deferred on 2026-12-08, unread.
+- **Cavallo et al. 2015**: LIT-tmp4gp7j, registered Deferred on 2026-12-08, unread.
