@@ -37,10 +37,13 @@
   (corroborates CLAIM-1069), LIT-3178 Active v2.
 - LIT-3171 -> Unfetched (SSRN Cloudflare); LIT-3168, LIT-3146 ->
   Unavailable; each with history v2, status note, dated note.
+- LIT-3180 (Andrews 2023) read and filed: NOTE-tmpo32s5, THEORY-tmpvprk5
+  (no bears_on: background only), LIT-3180 Active v2. Correction:
+  controls were MI-event-exposed (MIES), not unexposed.
 
 ## Next
 
-- Read and file LIT-3180, then LIT-3167. Then dated notes on LEAD-106,
+- Read and file LIT-3167. Then dated notes on LEAD-106,
   QUESTION-303, CLAIM-1076, CLAIM-1069; curation entry; changelog.
 
 ## Choices
