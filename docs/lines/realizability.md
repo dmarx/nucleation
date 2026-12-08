@@ -15,7 +15,7 @@ what a constrained system can realize, reach, tell apart and become under comput
 | scheme | in force | Proposed | retired | other | total |
 |---|---|---|---|---|---|
 | CLAIM | 112 | 42 | 0 | 0 | 154 |
-| QUESTION | 46 | 0 | 0 | 0 | 46 |
+| QUESTION | 47 | 0 | 0 | 0 | 47 |
 | TERM | 6 | 5 | 0 | 0 | 11 |
 | CASE | 24 | 20 | 0 | 0 | 44 |
 | ARG | 4 | 15 | 0 | 0 | 19 |
@@ -71,6 +71,7 @@ Most relied on first; the roots are usually at the top.
 - [QUESTION-543](../../record/questions.d/QUESTION-543.md) — Is work deferred to a later time a movement of work of its own, beside moving it earlier, into upkeep or to other parties, and does it differ from a transfer in that a deferred cost can grow before it is paid? *(Open)*: bearing on it: [CLAIM-1557](../../record/claims.d/CLAIM-1557.md)
 - [QUESTION-546](../../record/questions.d/QUESTION-546.md) — How are the record's several geometries of possibility related, and can a modal logic whose accessibility is indexed by resources, actors and authority state them in one language, including changes of the language itself? *(Open)*: bearing on it: [CLAIM-1439](../../record/claims.d/CLAIM-1439.md)
 - [QUESTION-564](../../record/questions.d/QUESTION-564.md) — Is migrating a record's grammar a transition whose least peak cost exceeds what holding the grammar costs, so that an effort budget set by use loses migrations? *(Open)*: no answer offered, no claim bearing on it
+- [QUESTION-602](../../record/questions.d/QUESTION-602.md) — Which properties of biological self-constitution carry over to institutions and computational systems? *(Open)*: no answer offered, no claim bearing on it
 
 ## Load-bearing members
 
@@ -385,7 +386,7 @@ to the readings count as inside. Members [ADR-085](../../record/decisions.d/ADR-
 - [QUESTION-522](../../record/questions.d/QUESTION-522.md): 0 relation(s) inside, 1 outside; also on organizational-normativity: By what mechanism is an organization's classification of signal against noise revised, and what observation would measure its responsiveness to reasons for revising that classification, apart from its responsiveness within it?
 - [TERM-164](../../record/terms.d/TERM-164.md): 0 relation(s) inside, 1 outside; also on readiness, governing-possibility: destructive lock-in
 - [CASE-201](../../record/cases.d/CASE-201.md): 0 relation(s) inside, 1 outside; also on readiness: Fixed material, variable usable capacity
-- No relation at all: [QUESTION-528](../../record/questions.d/QUESTION-528.md), [QUESTION-564](../../record/questions.d/QUESTION-564.md)
+- No relation at all: [QUESTION-528](../../record/questions.d/QUESTION-528.md), [QUESTION-564](../../record/questions.d/QUESTION-564.md), [QUESTION-602](../../record/questions.d/QUESTION-602.md)
 
 ## All members
 
@@ -599,6 +600,7 @@ lines.
 - [QUESTION-546](../../record/questions.d/QUESTION-546.md), Open, 0 rest on it: How are the record's several geometries of possibility related, and can a modal logic whose accessibility is indexed by resources, actors and authority state them in one language, including changes of the language itself? (also: formal-apparatus, governing-possibility)
 - [QUESTION-564](../../record/questions.d/QUESTION-564.md), Open, 0 rest on it: Is migrating a record's grammar a transition whose least peak cost exceeds what holding the grammar costs, so that an effort budget set by use loses migrations? (also: record-as-apparatus)
 - [QUESTION-565](../../record/questions.d/QUESTION-565.md), Open, 0 rest on it: Why does the availability of proportionate relief bear on whether the burdens of a present incompatibility are justified? (also: rightful-power)
+- [QUESTION-602](../../record/questions.d/QUESTION-602.md), Open, 0 rest on it: Which properties of biological self-constitution carry over to institutions and computational systems? (also: distributed-agency)
 
 ### TERM
 

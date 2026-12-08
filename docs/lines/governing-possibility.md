@@ -14,7 +14,7 @@ regulation as the governance of which organizations a system can attain, sustain
 
 | scheme | in force | Proposed | retired | other | total |
 |---|---|---|---|---|---|
-| CLAIM | 25 | 14 | 0 | 0 | 39 |
+| CLAIM | 25 | 15 | 0 | 0 | 40 |
 | QUESTION | 3 | 0 | 0 | 0 | 3 |
 | TERM | 3 | 8 | 0 | 0 | 11 |
 | CASE | 3 | 0 | 0 | 0 | 3 |
@@ -76,9 +76,10 @@ to or bears on, and of each question it refines. A line so implied is never
 a black-sheep drop.
 
 - Entries the rule puts on this line that do not carry it: 0.
-- Members missing a line the rule implies: 2:
+- Members missing a line the rule implies: 3:
   - [CLAIM-1651](../../record/claims.d/CLAIM-1651.md) lacks records-of-inquiry
   - [CLAIM-1666](../../record/claims.d/CLAIM-1666.md) lacks readiness
+  - [CLAIM-1961](../../record/claims.d/CLAIM-1961.md) lacks distributed-agency
 
 ## Possible black sheep
 
@@ -97,6 +98,7 @@ to the readings count as inside. Members [ADR-085](../../record/decisions.d/ADR-
 - [CLAIM-1628](../../record/claims.d/CLAIM-1628.md): 1 relation(s) inside, 5 outside; also on dependence-and-domination: The capacities support must preserve are the governing ones
 - [LEAD-267](../../record/leads.d/LEAD-267.md): 0 relation(s) inside, 5 outside; also on rightful-power, readiness: Simulate four constitutional organizations under changing environments, one with stable specifications and costly revision, one with concentrated executive direction, one preserving inherited relational constraints, one with differentiated authority and protected inquiry and reconfiguration pathways, measuring ordinary performance, coordination cost, continuity of commitments, upkeep, independent corrective capacity and the ability to realize legitimate revisions
 - [CLAIM-1350](../../record/claims.d/CLAIM-1350.md): 1 relation(s) inside, 4 outside; also on learning-and-inquiry, distributed-agency: An unconstituted purpose is not an inaccessible one
+- [CLAIM-1961](../../record/claims.d/CLAIM-1961.md): 0 relation(s) inside, 4 outside; also on organization-of-perspective: Available, salient and practically effective possibilities need not coincide
 - [CASE-412](../../record/cases.d/CASE-412.md): 1 relation(s) inside, 4 outside; also on readiness, formal-apparatus, realizability: Regulation model under six budget regimes
 - [LEAD-256](../../record/leads.d/LEAD-256.md): 0 relation(s) inside, 4 outside; also on distributed-agency, dependence-and-domination, readiness: Put the exchange's testbeds on one organizational state, participants, contracts, capabilities, authority, monitoring and resources, whose transition returns the organization its own activity changed, with normative evaluation kept outside the monitoring it changes, so the six experiment families extend one architecture and each compares regimes matched on ordinary performance by their divergence under perturbation of the governing relationships
 - [CLAIM-1794](../../record/claims.d/CLAIM-1794.md): 1 relation(s) inside, 3 outside; also on learning-and-inquiry: Governing how one learns differs from being able to learn: an organization's realization, its susceptibility and the development of its susceptibility are three orders of achievement, each with its own control problem
@@ -161,6 +163,7 @@ lines.
 - [CLAIM-1814](../../record/claims.d/CLAIM-1814.md), Proposed (interpretive, thesis), 0 rest on it: Allocating all inquiry by present estimates of developmental value can exclude the experiences through which those estimates would improve, so protected exploration maintains intelligence [grounds [THEORY-2450](../../record/theory.d/THEORY-2450.md)] (also: learning-and-inquiry)
 - [CLAIM-1868](../../record/claims.d/CLAIM-1868.md), Proposed (interpretive, thesis), 0 rest on it: An aligned organization reproduces the conditions under which its alignment can continue to be legitimately determined [uses [TERM-189](../../record/terms.d/TERM-189.md)] (also: organizational-normativity)
 - [CLAIM-1904](../../record/claims.d/CLAIM-1904.md), Proposed (interpretive, thesis), 0 rest on it: A reform is constitutionally promising when it keeps or enlarges the set of viable reorganizations reachable within budget and deadline [uses [TERM-167](../../record/terms.d/TERM-167.md)] (also: readiness, realizability)
+- [CLAIM-1961](../../record/claims.d/CLAIM-1961.md), Proposed (interpretive, thesis), 0 rest on it: Available, salient and practically effective possibilities need not coincide (also: organization-of-perspective)
 
 ### QUESTION
 

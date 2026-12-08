@@ -53,7 +53,7 @@ Members on which three or more entries rest, counted through the chain as
 luria's pending report counts.
 
 - [TERM-181](../../record/terms.d/TERM-181.md) — optimization jurisdiction *(Proposed)*: 31 rest on it
-- [TERM-214](../../record/terms.d/TERM-214.md) — effective reach *(Active)*: 18 rest on it
+- [TERM-214](../../record/terms.d/TERM-214.md) — effective reach *(Active)*: 19 rest on it
 - [CLAIM-1702](../../record/claims.d/CLAIM-1702.md) — Authorization bears on what a process can harm only through the reach it governs *(Active)*: 17 rest on it, interpretive
 - [CLAIM-1400](../../record/claims.d/CLAIM-1400.md) — Effective reach, not the objective, sets what an optimizer can harm *(Active)*: 16 rest on it, interpretive
 - [CLAIM-727](../../record/claims.d/CLAIM-727.md) — Authority over decision is not over challenge *(Active)*: 14 rest on it, interpretive
@@ -411,7 +411,7 @@ lines.
 
 ### TERM
 
-- [TERM-214](../../record/terms.d/TERM-214.md), Active, 18 rest on it: effective reach (also: organizational-normativity)
+- [TERM-214](../../record/terms.d/TERM-214.md), Active, 19 rest on it: effective reach (also: organizational-normativity)
 - [TERM-260](../../record/terms.d/TERM-260.md), Active, 6 rest on it: endorsement cycle (also: organizational-normativity)
 - [TERM-126](../../record/terms.d/TERM-126.md), Active, 1 rest on it: answerability (also: dependence-and-domination)
 - [TERM-130](../../record/terms.d/TERM-130.md), Active, 1 rest on it: protected contestability (also: dependence-and-domination)
@@ -424,11 +424,11 @@ lines.
 - [TERM-180](../../record/terms.d/TERM-180.md), Proposed, 5 rest on it: constitutional capability (also: dependence-and-domination, governing-possibility)
 - [TERM-259](../../record/terms.d/TERM-259.md), Proposed, 4 rest on it: Effective forkability (also: dependence-and-domination)
 - [TERM-246](../../record/terms.d/TERM-246.md), Proposed, 2 rest on it: governance of susceptibility (also: will-organization)
+- [TERM-229](../../record/terms.d/TERM-229.md), Proposed, 1 rest on it: practical authority [refines [TERM-239](../../record/terms.d/TERM-239.md)] (also: will-organization)
 - [TERM-248](../../record/terms.d/TERM-248.md), Proposed, 1 rest on it: sovereignty (also: will-organization)
 - [TERM-253](../../record/terms.d/TERM-253.md), Proposed, 1 rest on it: Associational autonomy (also: distributed-agency)
 - [TERM-257](../../record/terms.d/TERM-257.md), Proposed, 1 rest on it: Dark conferral (also: distributed-agency)
 - [TERM-223](../../record/terms.d/TERM-223.md), Proposed, 0 rest on it: governance (also: governing-possibility)
-- [TERM-229](../../record/terms.d/TERM-229.md), Proposed, 0 rest on it: practical authority [refines [TERM-239](../../record/terms.d/TERM-239.md)] (also: will-organization)
 - [TERM-235](../../record/terms.d/TERM-235.md), Proposed, 0 rest on it: standing (also: organizational-normativity)
 - [TERM-239](../../record/terms.d/TERM-239.md), Proposed, 0 rest on it: authority (also: will-organization)
 - [TERM-243](../../record/terms.d/TERM-243.md), Proposed, 0 rest on it: representational jurisdiction (also: records-of-inquiry)

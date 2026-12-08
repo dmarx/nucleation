@@ -2,23 +2,23 @@
 
 <!-- GENERATED below this line by `luria index` — edit README.stub instead. -->
 
-**[The record](tags/record.md)** (18) — what the schemes hold, and the rules between them:
+**The record** (18) — what the schemes hold, and the rules between them:
 [001](../../record/retrospectives.d/RETRO-001.md) · [002](../../record/retrospectives.d/RETRO-002.md) · [003](../../record/retrospectives.d/RETRO-003.md) · [004](../../record/retrospectives.d/RETRO-004.md) · [005](../../record/retrospectives.d/RETRO-005.md) · [006](../../record/retrospectives.d/RETRO-006.md) · [007](../../record/retrospectives.d/RETRO-007.md) · [008](../../record/retrospectives.d/RETRO-008.md) · [009](../../record/retrospectives.d/RETRO-009.md) · [010](../../record/retrospectives.d/RETRO-010.md) · [011](../../record/retrospectives.d/RETRO-011.md) · [012](../../record/retrospectives.d/RETRO-012.md) · [013](../../record/retrospectives.d/RETRO-013.md) · [014](../../record/retrospectives.d/RETRO-014.md) · [015](../../record/retrospectives.d/RETRO-015.md) · [016](../../record/retrospectives.d/RETRO-016.md) · [017](../../record/retrospectives.d/RETRO-017.md) · [018](../../record/retrospectives.d/RETRO-018.md)
 
-**[Taxonomy](tags/taxonomy.md)** (1) — the topic vocabulary and what enforces it:
+**Taxonomy** (1) — the topic vocabulary and what enforces it:
 [004](../../record/retrospectives.d/RETRO-004.md)
 
-**[Mechanism](tags/mechanism.md)** (3) — identifiers, generation, the lint:
+**Mechanism** (3) — identifiers, generation, the lint:
 [016](../../record/retrospectives.d/RETRO-016.md) · [017](../../record/retrospectives.d/RETRO-017.md) · [018](../../record/retrospectives.d/RETRO-018.md)
 
-**[Migration](tags/migration.md)** (0) — what moves between this record and the Anthology of the SOTA, and why.
+**Migration** (0) — what moves between this record and the Anthology of the SOTA, and why.
 
-**[Style](tags/style.md)** (0) — a standing rule for how entries are written, applied each time one is; the style guide (docs/style-guide.md) is generated from the decisions carrying this tag.
+**Style** (0) — a standing rule for how entries are written, applied each time one is; the style guide (docs/style-guide.md) is generated from the decisions carrying this tag.
 
-**[process](tags/process.md)** (6):
+**process** (6):
 [001](../../record/retrospectives.d/RETRO-001.md) · [002](../../record/retrospectives.d/RETRO-002.md) · [003](../../record/retrospectives.d/RETRO-003.md) · [005](../../record/retrospectives.d/RETRO-005.md) · [006](../../record/retrospectives.d/RETRO-006.md) · [007](../../record/retrospectives.d/RETRO-007.md)
 
-**By status:** [Draft](status/Draft.md) (17) · [Accepted](status/Accepted.md) (1) · [Superseded](status/Superseded.md) (0)
+**By status:** Draft (17) · Accepted (1) · Superseded (0)
 
 What the status column means in this scheme — the words are luria's, the meanings are this project's.
 
