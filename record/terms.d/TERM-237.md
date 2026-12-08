@@ -60,3 +60,17 @@ must be set against, and Watzl's 2026 paper on attentional landscaping,
 registered in the pull request filing the turns on autonomy, intention and sovereignty, is the constructive counterpart A cites.
 
 The wording is A's; adopting it is the owner's call.
+
+## Note of 2026-12-08: Rietveld and Kiverstein (2014), read
+
+Read in full in the authorized Russian translation (LIT-tmpmsq95, NOTE-tmpb5sww; the original is LIT-tmplceu3, Unfetched); quotes are the translation's Russian with the reader's English glosses, pages the translation's. A parallel and a contrast, no relation. The paper's
+education of attention (p.178), in which experienced practitioners "могут
+избирательно показывать новичку нужные аспекты" [can selectively show the
+novice the relevant aspects], is others shaping what becomes salient as
+part of learning a skill; it fits this term's clause that attentional
+autonomy does not require excluding outside influence. Its field of
+relevant affordances in obsessive-compulsive disorder, assessed by width,
+depth and height (p.201), is a dimensional assessment of the organization
+of salience beside this term's list of dimensions. The contrast: the paper
+says nothing about who governs the arrangements that shape salience,
+which is this term's centre. The term is unchanged.

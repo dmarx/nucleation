@@ -106,3 +106,17 @@ only once the boundary of the available set is declared. A proposed
 change, waiting on the owner: name in `criterion` that the available set
 is relative to a declared organization. The reading is A's (A8); the
 proposal is the assistant's (Claude, in this session).
+
+## Note of 2026-12-08: Rietveld and Kiverstein (2014), read
+
+Read in full in the authorized Russian translation (LIT-tmpmsq95, NOTE-tmpb5sww; the original is LIT-tmplceu3, Unfetched); quotes are the translation's Russian with the reader's English glosses, pages the translation's. A parallel in another domain, no relation. The paper
+separates an affordance's existence, fixed by the material environment and
+the abilities available in a form of life, from its solicitation of an
+individual, fixed by that individual's concerns: solicitation is tied to
+concerns "в отличие от существования самого аффорданса" [unlike the
+existence of the affordance itself] (p.192). That is this distinction's
+shape, an available set against weights over it. It also bears on the note
+of 2026-12-06: the paper's available set is relative to a form of life
+taken at a chosen grain, the human form of life, a practice, an
+individual's use (p.176), as A8 makes the available set relative to a
+declared organization. The distinction is unchanged.

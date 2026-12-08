@@ -136,3 +136,12 @@ is the claim's order, and they bear on it in three ways.
   is proposed, not shown.
 
 The claim is unchanged.
+
+## Note of 2026-12-08: Rietveld and Kiverstein (2014), read
+
+Read in full in the authorized Russian translation (LIT-tmpmsq95, NOTE-tmpb5sww; the original is LIT-tmplceu3, Unfetched); quotes are the translation's Russian with the reader's English glosses, pages the translation's. A weak parallel, no relation. The paper holds that an
+affordance can be available before anyone uses it: given the existing skill
+of binding pigment, drying oils afforded oil paint, "аффорданс или ресурс
+был доступен еще до того, как кто-либо его использовал" [the affordance or
+resource was available before anyone used it] (p.189). It says nothing on
+whether intervention precedes interpretation. The claim is unchanged.

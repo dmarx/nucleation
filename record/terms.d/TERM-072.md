@@ -305,3 +305,13 @@ In the exchange "Individuation, Possibility, and Disposition" (2026-11-06 to 07)
 ## Note of 2026-11-07: a dormant perspective, from the second share of "Individuation, Possibility, and Disposition"
 
 A55 §3 of the second share of the exchange "Individuation, Possibility, and Disposition" (2026-11-06 to 07; https://chatgpt.com/share/6aeea2bc-d280-83e9-ac1f-f6772adf263c), answering the owner's U25, proposes cross-referencing [CLAIM-421](../claims.d/CLAIM-421.md) and [CLAIM-417](../claims.d/CLAIM-417.md) here, so that a "dormant perspective" is not "mistaken for an actually operating perspective". This term cites [CLAIM-417](../claims.d/CLAIM-417.md) and has not cited [CLAIM-421](../claims.d/CLAIM-421.md). Sense 1 is "A dynamically realized regime"; [CLAIM-421](../claims.d/CLAIM-421.md) (Active) holds that its enactment can cease while "the dispositions, capacities or reproductive relationships from which it can be reinstated" remain. A claim about a perspective that is not running is a claim about those dispositions, which [TERM-118](TERM-118.md), filed from the same exchange, calls the bearer's standing repertoire (its sense 3), not about a sense-1 perspective. The term is unchanged.
+
+## Note of 2026-12-08: Rietveld and Kiverstein (2014), read
+
+Read in full in the authorized Russian translation (LIT-tmpmsq95, NOTE-tmpb5sww; the original is LIT-tmplceu3, Unfetched); quotes are the translation's Russian with the reader's English glosses, pages the translation's. A parallel, no relation. Sense 1 has availability,
+significance and efficacy mutually conditioned. The paper has two of them
+for individual agents: what is available (the landscape of affordances of a
+form of life) and what is significant to the agent (the affordances that
+solicit it, by its concerns, p.192), joined by skilled responsiveness. It
+does not use "perspective" as a term; Whyte's "Olympian perspective"
+(p.176) is a level of description. The term is unchanged.

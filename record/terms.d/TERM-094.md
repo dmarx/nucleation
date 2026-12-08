@@ -89,3 +89,11 @@ precedence and granted authority.
 Frijda, Ridderinkhof and Rietveld (2014), [LIT-540](../literature.d/LIT-540.md), read in full in [NOTE-433](../notes.d/NOTE-433.md).
 The paper cites the concept to Frijda's The Emotions ([LIT-546](../literature.d/LIT-546.md)), which is
 Unavailable and unread.
+
+## Note of 2026-12-08: Rietveld and Kiverstein (2014), read
+
+Read in full in the authorized Russian translation (LIT-tmpmsq95, NOTE-tmpb5sww; the original is LIT-tmplceu3, Unfetched); quotes are the translation's Russian with the reader's English glosses, pages the translation's. Background. The paper uses action readiness for how a
+solicitation shows in the body: detecting an affordance that fits the
+individual's concerns gives rise to bodily "готовности к действиям"
+[readiness for action] (pp.192-193, citing Frijda 1986, 2007). The term is
+unchanged.

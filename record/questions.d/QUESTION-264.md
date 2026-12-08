@@ -89,3 +89,19 @@ units at face value chose by unit and lost 12 of 12; scoring each member
 against its own history realigned the two, whichever mechanism carried
 it. A small instance of the two coming apart and being realigned by a
 change in evaluation, not in authority. The question is unchanged.
+
+## Note of 2026-12-08: Rietveld and Kiverstein (2014), read
+
+Read in full in the authorized Russian translation (LIT-tmpmsq95, NOTE-tmpb5sww; the original is LIT-tmplceu3, Unfetched); quotes are the translation's Russian with the reader's English glosses, pages the translation's. Background, partial; THEORY-tmpl0jzg `bears_on` this
+question. For individual agents, the paper fixes what is available at the
+level of the form of life and what solicits (what counts, for that agent)
+at the individual's, so the two diverge by default: "большинство будет
+неактуально для индивида" [most will be irrelevant to the individual]
+(p.193). The one condition it gives for an affordance to become a
+solicitation is that it improves the agent's grip (p.192), and it calls the
+selection among affordances "одна из нерешенных и острых научных проблем"
+[one of the unsolved and pressing scientific problems] (p.191). On
+persistence, affordances last as long as the form of life keeps the
+abilities: if people forgot how to play, pianos would stop affording music
+(p.189). It says nothing on authority or on organizations. The question is
+unchanged.

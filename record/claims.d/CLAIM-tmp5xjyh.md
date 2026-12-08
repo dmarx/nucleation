@@ -99,3 +99,26 @@ It does not say the four sets are independent in general, only that none
 is fixed by another; nor that the Skilled Intentionality Framework draws
 the distinction. It is not about what is good to make available, salient
 or effective.
+
+## Note of 2026-12-08: Rietveld and Kiverstein (2014), read
+
+Read in full in the authorized Russian translation (LIT-tmpmsq95, NOTE-tmpb5sww; the original is LIT-tmplceu3, Unfetched); quotes are the translation's Russian with the reader's English glosses, pages the translation's. Supports in part, and qualifies. The paper has two of
+the sets, and only two: affordances available to a form of life, and the
+affordances that solicit an individual. It has nothing on authorization
+or practical effectiveness; it is about individual skilled agents, not
+organizations, so A4's third set and the assistant's split of it into
+authorized and realizable have no counterpart there. For the first pair it
+documents the case this claim only stipulated, available and not salient:
+of the affordances available to a member of a form of life at a place and
+time, "большинство будет неактуально для индивида" [most will be irrelevant
+to the individual] (p.193), and solicitation is "связано с текущими
+заботами индивида (в отличие от существования самого аффорданса)" [tied to
+the individual's current concerns (unlike the existence of the affordance
+itself)] (p.192). The nearest it comes to the third set is an individual
+lacking an ability its form of life has (p.184). Two parallels, not
+evidence: state palaces "закрытые для посетителей" [closed to visitors]
+still afford action, the paper says (p.185), which is available and not
+permitted; and vacant buildings await experiment "когда будет открыт
+доступ" [once access is opened] (p.201). The paper does not frame either
+as authorization. THEORY-tmpl0jzg `corroborates` this claim for the
+available/salient pair only. The claim's status is unchanged.

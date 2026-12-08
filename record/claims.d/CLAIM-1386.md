@@ -106,3 +106,13 @@ also includes interrupting other activity and resuming after interruption,
 which a static threshold does not model. Nor does it settle whether
 "valence" should name the direction of predisposition, as the owner uses
 it, or [TERM-076](../terms.d/TERM-076.md)'s sign of position. That is [CLAIM-1413](CLAIM-1413.md)'s question.
+
+## Note of 2026-12-08: Rietveld and Kiverstein (2014), read
+
+Read in full in the authorized Russian translation (LIT-tmpmsq95, NOTE-tmpb5sww; the original is LIT-tmplceu3, Unfetched); quotes are the translation's Russian with the reader's English glosses, pages the translation's. A parallel at the level of the environment, no
+relation. The paper's solicitation is concern-relative, as this claim's
+potentiation is: an affordance "становится требованием, когда он
+соответствует нашим динамично изменяющимся потребностям" [becomes a
+solicitation when it fits our dynamically changing needs] (p.192), and
+shows as action readiness. It gives no threshold model. The claim is
+unchanged.
