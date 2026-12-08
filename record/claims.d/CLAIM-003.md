@@ -122,3 +122,16 @@ report reads it only once loaded. Access differs by consumer, which is
 this claim's compartmenting at the level of one model. [CLAIM-1418](CLAIM-1418.md)
 states the general form: access is a relation between a format and the
 consumers that can read it. No status change.
+
+## Note of 2026-12-08: blindsight is not the compartment it might seem
+
+<!-- inactive-ok-block: THEORY-tmp8d1h7 — Proposed, Deferred, Unfetched or new; readings, registrations and the argument of the lead's run of 2026-12-08 -->
+
+From LEAD-112's second readings. A reader might cite blindsight for this
+claim's access half: the same information reaches forced choice and not
+the yes/no report. Phillips 2021 (THEORY-tmp8d1h7, NOTE-tmpc057s) reads
+that pattern as one signal under two response criteria, with
+forced-choice and yes/no sensitivity "perfectly correlated" for moving
+stimuli (pp. 18-19). So blindsight is not support for the claim, and the
+record has not cited it as such. Background; no relation is written. The
+split brain (ARG-202) remains the nearest case. The claim is unchanged.

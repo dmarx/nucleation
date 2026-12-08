@@ -204,3 +204,13 @@ conditions, not with evaluation or readiness as such, so the
 characterization this claim uses ([TERM-094](../terms.d/TERM-094.md)) does not import it. Whether an
 organization's currency regime would be felt is [CLAIM-440](CLAIM-440.md)'s further step,
 which the record has not taken; it is not this claim's.
+
+## Note of 2026-12-08: LEAD-112's second readings do not reach functional affect
+
+LEAD-112 names this claim among those it advances. Its second readings
+(blindsight, a no-report EEG study and a review of tests for
+consciousness; QUESTION-048, note of this date) each find the evidence
+following report, perception or access, and none separating experience
+from access. None concerns affect or a functional characterization of it,
+so none bears on whether functional affect comes apart from experience.
+No relation is written. The claim is unchanged.

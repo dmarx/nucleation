@@ -190,3 +190,18 @@ same content outside the format that flexible consumers read. The
 candidate is that format, together with its consumers. It is measurable by
 swaps and not by report. Whether it makes an interpretation experiential is
 not settled, so the claim's question stays open. No status change.
+
+## Note of 2026-12-08: blindsight's standing as a case of unconscious processing
+
+<!-- inactive-ok-block: THEORY-tmp8d1h7 THEORY-tmplsac6 — Proposed, Deferred, Unfetched or new; readings, registrations and the argument of the lead's run of 2026-12-08 -->
+
+This claim names blindsight's "apparently unconscious visual
+discrimination" among the processing that meets the broad definition
+without being shown experiential. Phillips 2021 (LIT-3097,
+NOTE-tmpc057s, THEORY-tmp8d1h7) and Overgaard et al. 2008 (LIT-3093,
+NOTE-tmp8bz6h, THEORY-tmplsac6), read for LEAD-112, argue that it is
+degraded conscious vision under a conservative report criterion. The
+qualifier "apparently" already allows for this, and the claim does not
+need blindsight: masked priming, automatic motor control and subpersonal
+inference remain. Bearing: an example qualified; no relation is written.
+The claim is unchanged.

@@ -86,3 +86,37 @@ the host's allowing this client; Frässle et al. 2014; and a wider search
 (OpenAlex, citation chasing from Brascamp et al. 2015 for any intracranial
 version of its design). The architectural kind was not searched for
 separately beyond the split brain. Status and stage are the owner's.
+
+## Note of 2026-12-08: the second readings run, what was done and what remains
+
+<!-- inactive-ok-block: ARG-tmpbbaxq CLAIM-1418 CLAIM-643 LIT-3088 LIT-3090 LIT-3095 LIT-tmp6eldj LIT-tmp6nwt0 LIT-tmp90k2a THEORY-091 THEORY-094 THEORY-298 THEORY-tmp8d1h7 THEORY-tmpbt723 THEORY-tmpdr1tu THEORY-tmplsac6 — Proposed, Deferred, Unfetched or new; readings, registrations and the argument of the lead's run of 2026-12-08 -->
+
+On branch claude/lead-112-readings (progress in
+scratch/studies/lead-112/PROGRESS.md):
+
+- Read and filed four registered works: Phillips 2021 (LIT-3097,
+  NOTE-tmpc057s, THEORY-tmp8d1h7), Overgaard et al. 2008 (LIT-3093,
+  NOTE-tmp8bz6h, THEORY-tmplsac6), Canales-Johnson et al. 2023 (LIT-3092,
+  NOTE-tmpvrlfx, THEORY-tmpdr1tu) and Bayne et al. 2024 (LIT-3096,
+  NOTE-tmpm4hxc, THEORY-tmpbt723); each LIT now Active.
+- Could not fetch Lau and Passingham 2006 (LIT-3088: Europe PMC 503 and
+  500, efetch front matter only, PNAS behind a Cloudflare challenge) or
+  Dwarakanath et al. (LIT-3090: bioRxiv full text behind a Cloudflare
+  challenge, one try); both now Unfetched.
+- Registered three works Phillips quotes or the record relies on through
+  him, Deferred: LIT-tmp6nwt0, LIT-tmp6eldj, LIT-tmp90k2a.
+- ARG-tmpbbaxq: the four readings support CLAIM-643, kind by kind. Dated
+  notes on QUESTION-048, QUESTION-061, CLAIM-003, CLAIM-039, CLAIM-643,
+  CLAIM-411, CLAIM-1418, THEORY-091, THEORY-094 and THEORY-298.
+
+Found: none of the four shows access and experience coming apart. In
+blindsight the deficit evidence follows the report criterion, with access
+and experience together; the no-report EEG study separates report from
+perception; the review of tests for consciousness offers no marker
+validated without report. The superblindsight test now lacks its starting
+case.
+
+Remains: LIT-3088 and LIT-3090 (the owner's copies, or the hosts allowing
+this client); Persaud et al. 2011 (LIT-3095, subscription, not looked for
+again); Pinto et al. 2017 first-hand; Frässle et al. 2014; the wider
+search; and the architectural kind. Status and stage are the owner's.

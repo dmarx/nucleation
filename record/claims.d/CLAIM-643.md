@@ -120,3 +120,29 @@ trained on human output adds mimicry ([THEORY-023](../theory.d/THEORY-023.md)).
 Most of its grounds are Proposed readings ([THEORY-091](../theory.d/THEORY-091.md), [THEORY-094](../theory.d/THEORY-094.md),
 [THEORY-100](../theory.d/THEORY-100.md), [THEORY-023](../theory.d/THEORY-023.md), [THEORY-298](../theory.d/THEORY-298.md)). The claim is the record's
 synthesis of their limits, and adopting it is the owner's call.
+
+## Note of 2026-12-08: four readings, none a defeater
+
+<!-- inactive-ok-block: ARG-tmpbbaxq LIT-3088 THEORY-tmp8d1h7 THEORY-tmpbt723 THEORY-tmpdr1tu THEORY-tmplsac6 — Proposed, Deferred, Unfetched or new; readings, registrations and the argument of the lead's run of 2026-12-08 -->
+
+LEAD-112's second readings tested four of its registered candidates
+against this claim's defeater, "a case ... in which access and experience
+come apart and one of the four kinds of evidence follows experience".
+None meets it:
+
+- deficit: blindsight is degraded conscious vision under a conservative
+  report criterion (THEORY-tmp8d1h7, Phillips 2021), and in GR graded
+  report restores the link between rated clarity and accuracy
+  (THEORY-tmplsac6, Overgaard et al. 2008). The deficit evidence follows
+  the report criterion, and this also removes the superblindsight case
+  the defeater names as its starting point;
+- no-report: a feedback EEG measure follows a bistable percept without
+  report, in what its authors call a no-report and not a no-cognition
+  design (THEORY-tmpdr1tu, Canales-Johnson et al. 2023);
+- marker: the field's own review of tests for consciousness offers none
+  validated without report and prefers a route that starts from report
+  (THEORY-tmpbt723, Bayne et al. 2024).
+
+Each `corroborates` the claim, argued in ARG-tmpbbaxq. The architectural
+kind is untouched, and the report kind's relative-blindsight design
+(LIT-3088) was not fetched. No status change.

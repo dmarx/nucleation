@@ -137,3 +137,51 @@ So far, for each kind the search reached, the evidence follows access and
 leaves experience undetermined, which is what "What would answer it" says
 more of the same cannot change. That is a finding about what was found in
 one bounded search, not that none exists. The question is unchanged.
+
+## Note of 2026-12-08: LEAD-112's second readings, kind by kind
+
+<!-- inactive-ok-block: ARG-tmpbbaxq CLAIM-643 LIT-3088 LIT-3090 LIT-3095 LIT-tmp90k2a THEORY-tmp8d1h7 THEORY-tmpbt723 THEORY-tmpdr1tu THEORY-tmplsac6 — Proposed, Deferred, Unfetched or new; readings, registrations and the argument of the lead's run of 2026-12-08 -->
+
+LEAD-112's second run read four of the works its search registered and
+could not fetch two. The question each was read for: does it show access
+and experience coming apart, with one kind of evidence following one of
+them? None does.
+
+- **Deficit.** Phillips 2021 (LIT-3097, NOTE-tmpc057s, THEORY-tmp8d1h7)
+  argues that blindsight is "severely and qualitatively degraded but
+  nonetheless conscious vision, unacknowledged due to conservative
+  response biases", with the information "clearly available to inform
+  voluntary action" (p. 24). Overgaard et al. 2008 (LIT-3093,
+  NOTE-tmp8bz6h, THEORY-tmplsac6) show it in one patient: under binary
+  report GR has blindsight; on a four-point scale accuracy follows rated
+  clarity in the blind field, and no stimulus rated not seen was
+  identified. So the deficit evidence that defines blindsight follows the
+  report criterion, and access and experience go together in it. The
+  kind's starting case for superblindsight is gone (THEORY-091, note of
+  this date). Evidence on the question; each reading `bears_on` it.
+- **No-report.** Canales-Johnson et al. 2023 (LIT-3092, NOTE-tmpvrlfx,
+  THEORY-tmpdr1tu): front-to-back directed information in scalp EEG
+  follows a bistable percept with and without report, frontal
+  differentiation only with report. That separates report from
+  perception. The authors call it a "no-report paradigm" and not "the
+  stricter 'no-cognition paradigm'", and the percept is read from eye
+  movements through a decoder trained on reports. Still no intracranial
+  recording with switches made inconspicuous.
+- **Report.** Lau and Passingham 2006 (LIT-3088) could not be fetched
+  (Unfetched). Phillips restates its design and Jannati and Di Lollo's
+  criticism (LIT-tmp90k2a): the two matched-performance conditions give
+  different percepts, so reported awareness differs with the percept, not
+  at matched access.
+- **Marker.** Bayne et al. 2024 (LIT-3096, NOTE-tmpm4hxc,
+  THEORY-tmpbt723): "we have no independent way of assessing whether the
+  members of the target population are conscious" (p. 459), and the
+  preferred validation starts from a population picked out "first and
+  foremost" by report. No marker accepted in advance is offered. Its Box 4
+  worry, that validation from human markers is "unacceptably
+  anthropocentric" if consciousness is multiply realized, is this
+  question's second half.
+- **Architectural.** Nothing read bears on it.
+
+Dwarakanath et al. (LIT-3090) could not be fetched; Persaud et al.
+(LIT-3095) was not looked for again. ARG-tmpbbaxq argues that the four
+readings support CLAIM-643 limb by limb. The question is unchanged.

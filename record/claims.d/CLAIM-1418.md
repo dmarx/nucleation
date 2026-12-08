@@ -143,3 +143,19 @@ without becoming subject to reflective control. Being represented, being
 accessible and being causally effective are three properties.
 [QUESTION-573](../questions.d/QUESTION-573.md) asks which a representation of which process should govern
 has.
+
+## Note of 2026-12-08: blindsight as an example
+
+<!-- inactive-ok-block: THEORY-tmp8d1h7 THEORY-tmplsac6 — Proposed, Deferred, Unfetched or new; readings, registrations and the argument of the lead's run of 2026-12-08 -->
+
+The claim's body calls blindsight one of the standard cases of
+"unconscious access". Phillips 2021 (LIT-3097, NOTE-tmpc057s,
+THEORY-tmp8d1h7) and Overgaard et al. 2008 (LIT-3093, NOTE-tmp8bz6h,
+THEORY-tmplsac6), read for LEAD-112, argue that blindsight is degraded
+conscious vision, its information available to voluntary choice and its
+reports set by a conservative criterion. If so, it is not a case of use
+without access consciousness, and the claim's format reading would not
+be needed for it. The claim's grounds are the language-model results
+(THEORY-865, THEORY-227), not blindsight, so its thesis is untouched.
+Bearing: an example qualified; no relation is written. The claim is
+unchanged.
