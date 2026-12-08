@@ -82,17 +82,17 @@ So, on this reading, the record holds no evidence from people on
   instance [QUESTION-045](../questions.d/QUESTION-045.md)'s lock-in, as a separate bearing.
 
 ## Note of 2026-12-08: two of the scanning studies read
-<!-- inactive-ok-file: THEORY-tmp1rhvp THEORY-tmpxlei9 ARG-tmpxhid2 — new; filed by the lead's readings run of 2026-12-08 -->
+<!-- inactive-ok-file: THEORY-tmp1rhvp THEORY-tmpxlei9 — new; filed by the lead's readings run of 2026-12-08 -->
 
-LEAD-106's readings run read two of the studies this claim cites from
+[LEAD-106](../leads.d/LEAD-106.md)'s readings run read two of the studies this claim cites from
 their abstracts, and both now corroborate its sentence that the scanning
-studies "point both ways": Blekic and colleagues (THEORY-tmp1rhvp)
+studies "point both ways": Blekic and colleagues ([THEORY-tmp1rhvp](../theory.d/THEORY-tmp1rhvp.md))
 on the narrowing side, shorter search scanpaths in PTSD, reliable against
-unexposed controls only; Kimble and colleagues 2014 (THEORY-tmpxlei9) on
+unexposed controls only; Kimble and colleagues 2014 ([THEORY-tmpxlei9](../theory.d/THEORY-tmpxlei9.md)) on
 the widening side, more and wider fixations under instructed threat
 search in people without PTSD. Both are written as `corroborates` from
 those readings. The claim's `defeated_if` asks whether the studies point
 one way once restricted to PTSD against trauma-exposed controls; read,
 Blekic and colleagues give no reliable difference against that group,
-and the other two studies cited here (LIT-3171, LIT-3168) could not be
+and the other two studies cited here ([LIT-3171](../literature.d/LIT-3171.md), [LIT-3168](../literature.d/LIT-3168.md)) could not be
 read, so the condition is not met.

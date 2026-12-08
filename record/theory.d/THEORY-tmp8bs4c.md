@@ -34,10 +34,10 @@ source:
 bears_on:
 - QUESTION-303
 summary: >-
-  Tyson, Ehlers & Wild (2025), LIT-3167, read in full in NOTE-tmpaksrp.
+  Tyson, Ehlers & Wild (2025), [LIT-3167](../literature.d/LIT-3167.md), read in full in [NOTE-tmpaksrp](../notes.d/NOTE-tmpaksrp.md).
   An analogue, preventive trial with matched film exposure in which a
   trained habit of attending to present context beat suppression at one
-  week. The nearest study found to QUESTION-303's second half, and
+  week. The nearest study found to [QUESTION-303](../questions.d/QUESTION-303.md)'s second half, and
   short of it: no PTSD, no gaze measure, an active control, no lasting
   follow-up.
 ---
@@ -47,8 +47,8 @@ summary: >-
 ## Source
 
 Tyson, Ehlers and Wild (2025), *European Journal of Psychotraumatology*
-16(1): 2558385, LIT-3167, read in full from the PubMed Central
-open-access text in NOTE-tmpaksrp.
+16(1): 2558385, [LIT-3167](../literature.d/LIT-3167.md), read in full from the PubMed Central
+open-access text in [NOTE-tmpaksrp](../notes.d/NOTE-tmpaksrp.md).
 
 ## What was actually shown
 
@@ -75,9 +75,9 @@ control.
 
 ## Connections
 
-- **QUESTION-303**: weak, analogue evidence in the direction of the
+- **[QUESTION-303](../questions.d/QUESTION-303.md)**: weak, analogue evidence in the direction of the
   second half: with exposure matched, the arm taught to attend to its
   present context did better. It is not the design the question names.
-- **THEORY-285**: a parallel. The technique instructs the observer to
+- **[THEORY-285](THEORY-285.md)**: a parallel. The technique instructs the observer to
   gather the present-context evidence the model's vulnerable agent
   withholds; nothing here shows that is how it works.

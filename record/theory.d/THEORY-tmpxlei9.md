@@ -36,7 +36,7 @@ corroborates:
 - CLAIM-1069
 summary: >-
   Kimble, Boxwala, Bean, Maletsky, Halper, Spollen & Fleming (2014),
-  LIT-3178, read in full in NOTE-tmpy0de3. An analogue of hypervigilance,
+  [LIT-3178](../literature.d/LIT-3178.md), read in full in [NOTE-tmpy0de3](../notes.d/NOTE-tmpy0de3.md). An analogue of hypervigilance,
   made by instruction in a non-clinical sample, widened visual sampling of
   ambiguous scenes. Not PTSD, not after recall, and the scenes carry no
   information about safety; it shows only that expecting threat need not
@@ -49,8 +49,8 @@ summary: >-
 ## Source
 
 Kimble and colleagues (2014), *Journal of Anxiety Disorders* 28(2):
-241–245, LIT-3178, read in full from the author manuscript in PubMed
-Central in NOTE-tmpy0de3.
+241–245, [LIT-3178](../literature.d/LIT-3178.md), read in full from the author manuscript in PubMed
+Central in [NOTE-tmpy0de3](../notes.d/NOTE-tmpy0de3.md).
 
 ## What was actually shown
 
@@ -79,10 +79,10 @@ would suggest, or left scanning unchanged.
 
 ## Connections
 
-- **QUESTION-303**: indirect evidence that expecting threat, as such,
+- **[QUESTION-303](../questions.d/QUESTION-303.md)**: indirect evidence that expecting threat, as such,
   widens sampling. The sampling account needs the narrowing to come from
   the prior's precision making looking seem useless, which this design
   does not touch.
-- **CLAIM-1069**: corroborates that the scanning studies point both ways.
-- **THEORY-285**: the opposite behaviour under the opposite belief about
+- **[CLAIM-1069](../claims.d/CLAIM-1069.md)**: corroborates that the scanning studies point both ways.
+- **[THEORY-285](THEORY-285.md)**: the opposite behaviour under the opposite belief about
   the value of looking; a contrast, not a test.

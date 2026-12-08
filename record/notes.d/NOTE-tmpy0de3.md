@@ -25,8 +25,8 @@ summary: >-
   group made more fixations, covered more of each scene and had larger
   pupils, with no difference in self-reported anxiety. Expecting threat
   widened scanning of ambiguous scenes; it is the opposite sign to the
-  attenuation THEORY-285 models, in a design with no PTSD, no recall and
-  no information in the scene. The reading is THEORY-tmpxlei9.
+  attenuation [THEORY-285](../theory.d/THEORY-285.md) models, in a design with no PTSD, no recall and
+  no information in the scene. The reading is [THEORY-tmpxlei9](../theory.d/THEORY-tmpxlei9.md).
 ---
 <!-- inactive-ok-file: THEORY-tmpxlei9 THEORY-tmp1rhvp CLAIM-1076 CLAIM-1069 — new or Proposed; this reading, a reading filed beside it, and the verdict and alternative it bears on -->
 
@@ -91,7 +91,7 @@ hypervigilance.
 
 ## Bearing on the record
 
-- **QUESTION-303** (evidence, indirect and against the direction in a
+- **[QUESTION-303](../questions.d/QUESTION-303.md)** (evidence, indirect and against the direction in a
   different population): the account predicts that a precise prior of
   harm makes sampling of the surround look uninformative, so less is
   sampled. Here an instructed expectation of threat, in people without
@@ -102,13 +102,13 @@ hypervigilance.
   come from something more than expecting danger, such as the
   precision of the prior or a learned judgement that looking does not
   help.
-- **CLAIM-1069** (corroborated): its "point both ways" now has this study,
-  read, on the widening side, and Blekic and colleagues (THEORY-tmp1rhvp)
+- **[CLAIM-1069](../claims.d/CLAIM-1069.md)** (corroborated): its "point both ways" now has this study,
+  read, on the widening side, and Blekic and colleagues ([THEORY-tmp1rhvp](../theory.d/THEORY-tmp1rhvp.md))
   on the narrowing side.
-- **CLAIM-1076** (qualified, no edge): it says studies finding more
+- **[CLAIM-1076](../claims.d/CLAIM-1076.md)** (qualified, no edge): it says studies finding more
   scanning without recall do not defeat it, which holds; this one is of
   that kind.
-- **THEORY-285** (contrast): the model's attenuation follows from a prior
+- **[THEORY-285](../theory.d/THEORY-285.md)** (contrast): the model's attenuation follows from a prior
   so precise that sampling seems to carry no information. Kimble and
   colleagues' participants were told the scene held a threat to find, so
   sampling was the way to avoid harm. The two are compatible; the study

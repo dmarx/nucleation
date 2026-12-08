@@ -88,14 +88,14 @@ works registered as Deferred by the note above, in its order, following
 the run-lead and read-and-file skills. No email address was sent to any
 service.
 
-**Read** (four): Blekic and colleagues 2025 (LIT-3149, NOTE-tmpdyn4c,
-THEORY-tmp1rhvp), Kimble and colleagues 2014 (LIT-3178, NOTE-tmpy0de3,
-THEORY-tmpxlei9), Andrews and colleagues 2023 (LIT-3180, NOTE-tmpo32s5,
-THEORY-tmpvprk5) and Tyson, Ehlers and Wild 2025 (LIT-3167,
-NOTE-tmpaksrp, THEORY-tmp8bs4c). **Not read** (three): Kimble, Cappello
-and Fleming 2023 (LIT-3171) is Unfetched, its only open copy an SSRN
+**Read** (four): Blekic and colleagues 2025 ([LIT-3149](../literature.d/LIT-3149.md), [NOTE-tmpdyn4c](../notes.d/NOTE-tmpdyn4c.md),
+[THEORY-tmp1rhvp](../theory.d/THEORY-tmp1rhvp.md)), Kimble and colleagues 2014 ([LIT-3178](../literature.d/LIT-3178.md), [NOTE-tmpy0de3](../notes.d/NOTE-tmpy0de3.md),
+[THEORY-tmpxlei9](../theory.d/THEORY-tmpxlei9.md)), Andrews and colleagues 2023 ([LIT-3180](../literature.d/LIT-3180.md), [NOTE-tmpo32s5](../notes.d/NOTE-tmpo32s5.md),
+[THEORY-tmpvprk5](../theory.d/THEORY-tmpvprk5.md)) and Tyson, Ehlers and Wild 2025 ([LIT-3167](../literature.d/LIT-3167.md),
+[NOTE-tmpaksrp](../notes.d/NOTE-tmpaksrp.md), [THEORY-tmp8bs4c](../theory.d/THEORY-tmp8bs4c.md)). **Not read** (three): Kimble, Cappello
+and Fleming 2023 ([LIT-3171](../literature.d/LIT-3171.md)) is Unfetched, its only open copy an SSRN
 preprint behind a Cloudflare challenge; Milanak and colleagues 2018
-(LIT-3168) and Sack and colleagues 2016 (LIT-3146) are Unavailable, with
+([LIT-3168](../literature.d/LIT-3168.md)) and Sack and colleagues 2016 ([LIT-3146](../literature.d/LIT-3146.md)) are Unavailable, with
 no open copy found.
 
 **The lead's question, per work.** None of the four read measures
@@ -106,8 +106,8 @@ trauma-exposed controls.
   much is scanned, but no recall and no context. Shorter scanpaths in
   PTSD, reliable against unexposed controls only (against trauma-exposed
   controls p = .046, short of the corrected .016). Neither supports nor
-  contradicts the first prediction; ARG-tmpxhid2 rejects counting it for
-  CLAIM-1076.
+  contradicts the first prediction; [ARG-tmpxhid2](../arguments.d/ARG-tmpxhid2.md) rejects counting it for
+  [CLAIM-1076](../claims.d/CLAIM-1076.md).
 - Kimble and colleagues 2014: no PTSD and no recall. Instructed threat
   search widened scanning of ambiguous scenes. Not a test of the first
   prediction; it shows that expecting threat as such does not narrow
@@ -122,8 +122,8 @@ trauma-exposed controls.
   prediction; not lasting, not clinical, no sampling measure.
 
 **What remains.** The evidence the lead looks for still does not exist.
-Three works stay unread for want of a copy: LIT-3171 needs the SSRN host
-allowed or a copy from the owner; LIT-3168 and LIT-3146 need a copy from
+Three works stay unread for want of a copy: [LIT-3171](../literature.d/LIT-3171.md) needs the SSRN host
+allowed or a copy from the owner; [LIT-3168](../literature.d/LIT-3168.md) and [LIT-3146](../literature.d/LIT-3146.md) need a copy from
 the owner. The second half's search for exposure-matched contrasts was
 not extended beyond the registered works. The lead stays Open; whether to
 mark it Done is the owner's.

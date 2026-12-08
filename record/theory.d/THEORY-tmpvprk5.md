@@ -34,10 +34,10 @@ source:
 - LIT-3180
 summary: >-
   Andrews, Lloyd, Densmore, Kearney, Harricharan, McKinnon, Théberge,
-  Jetly & Lanius (2023), LIT-3180, read in full in NOTE-tmpo32s5. A
+  Jetly & Lanius (2023), [LIT-3180](../literature.d/LIT-3180.md), read in full in [NOTE-tmpo32s5](../notes.d/NOTE-tmpo32s5.md). A
   brain-imaging result about being looked at after trauma-related recall,
   with exposed controls and no eye tracking. Filed for completeness of
-  LEAD-106's reading; it bears on no question of the record as evidence.
+  [LEAD-106](../leads.d/LEAD-106.md)'s reading; it bears on no question of the record as evidence.
 ---
 
 # THEORY-tmpvprk5: After moral-injury recall, direct gaze engages the temporoparietal junction more in PTSD
@@ -45,8 +45,8 @@ summary: >-
 ## Source
 
 Andrews and colleagues (2023), *Social Cognitive and Affective
-Neuroscience* 18(1): nsad053, LIT-3180, read in full from the Europe PMC
-open-access text in NOTE-tmpo32s5.
+Neuroscience* 18(1): nsad053, [LIT-3180](../literature.d/LIT-3180.md), read in full from the Europe PMC
+open-access text in [NOTE-tmpo32s5](../notes.d/NOTE-tmpo32s5.md).
 
 ## What was actually shown
 
@@ -75,7 +75,7 @@ increase instead.
 
 ## Connections
 
-- **QUESTION-303** (background only, no edge): its procedure, personal
+- **[QUESTION-303](../questions.d/QUESTION-303.md)** (background only, no edge): its procedure, personal
   scripted recall followed at once by a visual stimulus with exposed
   controls, is the procedure the question's first half would need, with
   eye tracking and a scene in place of the face.

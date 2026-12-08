@@ -34,8 +34,8 @@ bears_on:
 corroborates:
 - CLAIM-1069
 summary: >-
-  Blekic, Rossignol & D'Hondt (2025), LIT-3149, read in full in
-  NOTE-tmpdyn4c. Narrower visual search in PTSD, reliable against unexposed
+  Blekic, Rossignol & D'Hondt (2025), [LIT-3149](../literature.d/LIT-3149.md), read in full in
+  [NOTE-tmpdyn4c](../notes.d/NOTE-tmpdyn4c.md). Narrower visual search in PTSD, reliable against unexposed
   controls only, in a speeded face task with no recall and no context.
   The abstract's "in comparison with HC and TEHC" goes beyond the results
   section, and so did the record's earlier summary of the work.
@@ -47,8 +47,8 @@ summary: >-
 ## Source
 
 Blekic, Rossignol and D'Hondt (2025), *European Journal of
-Psychotraumatology* 16(1): 2462489, LIT-3149, read in full from the
-Europe PMC open-access text in NOTE-tmpdyn4c.
+Psychotraumatology* 16(1): 2462489, [LIT-3149](../literature.d/LIT-3149.md), read in full from the
+Europe PMC open-access text in [NOTE-tmpdyn4c](../notes.d/NOTE-tmpdyn4c.md).
 
 ## What was actually shown
 
@@ -78,11 +78,11 @@ hypervigilant scanpaths in PTSD, and found the opposite sign.
 
 ## Connections
 
-- **QUESTION-303**: weak, off-design evidence on how much people with
+- **[QUESTION-303](../questions.d/QUESTION-303.md)**: weak, off-design evidence on how much people with
   PTSD scan; it does not meet the first half's design and against
   trauma-exposed controls it is not reliable.
-- **CLAIM-1069**: corroborates its sentence that scanning studies point both
+- **[CLAIM-1069](../claims.d/CLAIM-1069.md)**: corroborates its sentence that scanning studies point both
   ways, as the narrowing side, beside the widening found under threat
-  expectation by Kimble and colleagues 2014 (THEORY-tmpxlei9).
-- **CLAIM-1076** counted this study as reduced sampling against
-  trauma-exposed controls; ARG-tmpxhid2 finds it carries less.
+  expectation by Kimble and colleagues 2014 ([THEORY-tmpxlei9](THEORY-tmpxlei9.md)).
+- **[CLAIM-1076](../claims.d/CLAIM-1076.md)** counted this study as reduced sampling against
+  trauma-exposed controls; [ARG-tmpxhid2](../arguments.d/ARG-tmpxhid2.md) finds it carries less.

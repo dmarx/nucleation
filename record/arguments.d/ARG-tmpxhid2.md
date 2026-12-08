@@ -19,16 +19,16 @@ date: '2026-12-08'
 line:
 - will-organization
 summary: >-
-  For LEAD-106, filed by the lead's readings run of 2026-12-08.
-  CLAIM-1076 counted Blekic and colleagues' result, read from the
+  For [LEAD-106](../leads.d/LEAD-106.md), filed by the lead's readings run of 2026-12-08.
+  [CLAIM-1076](../claims.d/CLAIM-1076.md) counted Blekic and colleagues' result, read from the
   abstract, as reduced sampling in PTSD against trauma-exposed controls in
-  the predicted direction. Read in full (THEORY-tmp1rhvp), the contrast
+  the predicted direction. Read in full ([THEORY-tmp1rhvp](../theory.d/THEORY-tmp1rhvp.md)), the contrast
   with trauma-exposed controls misses the authors' corrected threshold
   (p = .046 against .016), and the measure is search length in a speeded
   face task, not sampling of context after recall. Rejected: the study
   adds nothing reliable to that claim's direction. The claim's standing
   does not depend on this route; it rests on Zidda and colleagues
-  (ARG-224), and CLAIM-1069 holds the alternative that the near
+  ([ARG-224](ARG-224.md)), and [CLAIM-1069](../claims.d/CLAIM-1069.md) holds the alternative that the near
   evidence is null or mixed. The wording is the assistant's (Claude, in
   this session); adopting it is the owner's call.
 ---
@@ -38,10 +38,10 @@ summary: >-
 
 ## The inference
 
-CLAIM-1076 lists, among the unread near literature, "shorter scanpaths
+[CLAIM-1076](../claims.d/CLAIM-1076.md) lists, among the unread near literature, "shorter scanpaths
 in PTSD than in trauma-exposed controls in a search task" as "in the same
 direction" as its thesis. The inference under test: Blekic and
-colleagues' scanpath result (THEORY-tmp1rhvp) is evidence that people
+colleagues' scanpath result ([THEORY-tmp1rhvp](../theory.d/THEORY-tmp1rhvp.md)) is evidence that people
 with PTSD sample a scene less than trauma-exposed controls, and so adds to
 the direction the claim reports.
 
@@ -60,12 +60,12 @@ the direction the claim reports.
   or plain speed predicts the same shorter path without any reduced
   sampling of evidence.
 - **Does the measure measure what it is said to?** No, for the question.
-  QUESTION-303 asks about sampling of disambiguating context after cued
+  [QUESTION-303](../questions.d/QUESTION-303.md) asks about sampling of disambiguating context after cued
   trauma recall. The measure is the length of a search over nine faces
   with no recall and no context; nothing in the array tells a safe from a
   harmful situation.
 
 All three fail, so the inference is rejected. What survives is a
 directional hint against trauma-exposed controls and a reliable narrowing
-against unexposed controls, both held in THEORY-tmp1rhvp, which
-corroborates CLAIM-1069's "point both ways" rather than CLAIM-1076.
+against unexposed controls, both held in [THEORY-tmp1rhvp](../theory.d/THEORY-tmp1rhvp.md), which
+corroborates [CLAIM-1069](../claims.d/CLAIM-1069.md)'s "point both ways" rather than [CLAIM-1076](../claims.d/CLAIM-1076.md).

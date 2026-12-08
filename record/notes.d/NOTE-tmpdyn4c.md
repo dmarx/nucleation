@@ -25,9 +25,9 @@ summary: >-
   significant against the unexposed controls only: against the
   trauma-exposed group the scanpath difference (p = .046) missed the
   authors' Bonferroni threshold, which corrects the abstract and the
-  record's earlier summary. Not the design QUESTION-303 asks for, and
+  record's earlier summary. Not the design [QUESTION-303](../questions.d/QUESTION-303.md) asks for, and
   against trauma-exposed controls not a reliable result. The reading is
-  THEORY-tmp1rhvp.
+  [THEORY-tmp1rhvp](../theory.d/THEORY-tmp1rhvp.md).
 ---
 <!-- inactive-ok-file: THEORY-tmp1rhvp THEORY-tmpxlei9 ARG-tmpxhid2 CLAIM-1076 CLAIM-1069 — new or Proposed; this reading, its argument, and the verdict and alternative it bears on -->
 
@@ -95,7 +95,7 @@ emotional targets, though reliably so only against unexposed controls.
 
 ## Bearing on the record
 
-- **QUESTION-303** (evidence, weak and off-design): the question's
+- **[QUESTION-303](../questions.d/QUESTION-303.md)** (evidence, weak and off-design): the question's
   first half needs cued traumatic recall, disambiguating periphery,
   trauma-exposed controls and a direct measure of context sampling. This
   study has the controls and a measure of how much is scanned, but no
@@ -104,15 +104,15 @@ emotional targets, though reliably so only against unexposed controls.
   survive the authors' own correction. It neither supports nor
   contradicts the first prediction; the refutation condition is not
   touched.
-- **CLAIM-1076** cited this study, from the abstract, as reduced sampling
+- **[CLAIM-1076](../claims.d/CLAIM-1076.md)** cited this study, from the abstract, as reduced sampling
   in PTSD against trauma-exposed controls "in the same direction". The
   full text shows the direction (2670 against 2964 px) but not a reliable
-  difference; argued in ARG-tmpxhid2.
-- **CLAIM-1069** (corroborated): it said the studies of how widely people
+  difference; argued in [ARG-tmpxhid2](../arguments.d/ARG-tmpxhid2.md).
+- **[CLAIM-1069](../claims.d/CLAIM-1069.md)** (corroborated): it said the studies of how widely people
   scan point both ways. Read, this one points toward less scanning in
-  PTSD, and Kimble and colleagues 2014 (LIT-3178, THEORY-tmpxlei9), read in the same run, toward more
+  PTSD, and Kimble and colleagues 2014 ([LIT-3178](../literature.d/LIT-3178.md), [THEORY-tmpxlei9](../theory.d/THEORY-tmpxlei9.md)), read in the same run, toward more
   scanning under threat expectation.
-- **THEORY-285** (contrast in kind): narrower search here is read by the
+- **[THEORY-285](../theory.d/THEORY-285.md)** (contrast in kind): narrower search here is read by the
   authors as a lowered threshold for detecting emotion, not as withheld
   evidence; the task gives no evidence to withhold.
 

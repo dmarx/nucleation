@@ -26,10 +26,10 @@ summary: >-
   56 analysed reported fewer intrusions, less distress and lower
   film-related PCL-5 scores after discrimination training. The exposure
   was matched and the trained difference is attention to present context,
-  so it is the nearest the literature found to QUESTION-303's second
+  so it is the nearest the literature found to [QUESTION-303](../questions.d/QUESTION-303.md)'s second
   half; but it is analogue, preventive, one week long, against an active
   control that may itself raise intrusions, and with no gaze measure.
-  The reading is THEORY-tmp8bs4c.
+  The reading is [THEORY-tmp8bs4c](../theory.d/THEORY-tmp8bs4c.md).
 ---
 <!-- inactive-ok-file: THEORY-tmp8bs4c — new; this reading -->
 
@@ -93,7 +93,7 @@ and compliance checks to earlier community studies.
 
 ## Bearing on the record
 
-- **QUESTION-303** (evidence, weak and analogue, for the second half's
+- **[QUESTION-303](../questions.d/QUESTION-303.md)** (evidence, weak and analogue, for the second half's
   direction): the second half asks whether restoring context sampling
   during the same exposure produces lasting change that the exposure
   without it does not. Here the exposure was matched and what differed
@@ -107,9 +107,9 @@ and compliance checks to earlier community studies.
   sampling or gaze was measured, so whether participants looked at their
   context more is not shown. The precision-lowering drug contrast is not
   touched.
-- **LIT-3146**, the EMDR trial with and without an external visual focus,
+- **[LIT-3146](../literature.d/LIT-3146.md)**, the EMDR trial with and without an external visual focus,
   is the clinical neighbour; it could not be read in this run.
-- **THEORY-285** (a parallel, no edge): the model's corrective is evidence
+- **[THEORY-285](../theory.d/THEORY-285.md)** (a parallel, no edge): the model's corrective is evidence
   from the periphery that the context is now safe; stimulus discrimination
   is a therapeutic instruction to gather exactly that evidence when the
   memory is triggered.

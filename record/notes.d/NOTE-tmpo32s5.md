@@ -25,8 +25,8 @@ summary: >-
   junction more in PTSD than in controls; after neutral recall, nothing
   differed. No eye tracking: the measure is the brain's response to being
   looked at, not where participants look. It has cued recall and exposed
-  controls but measures nothing QUESTION-303 asks for. The reading is
-  THEORY-tmpvprk5.
+  controls but measures nothing [QUESTION-303](../questions.d/QUESTION-303.md) asks for. The reading is
+  [THEORY-tmpvprk5](../theory.d/THEORY-tmpvprk5.md).
 ---
 <!-- inactive-ok-file: THEORY-tmpvprk5 — new; this reading -->
 
@@ -89,14 +89,14 @@ mentalizing, which they read as compensatory.
 
 ## Bearing on the record
 
-- **QUESTION-303** (background, not evidence; no edge): it is the one
+- **[QUESTION-303](../questions.d/QUESTION-303.md)** (background, not evidence; no edge): it is the one
   study found that follows cued, personal, trauma-related recall with a
   visual stimulus against exposed controls, so it shows the first half's
   procedure is feasible in the scanner. It measures no gaze, no context
   and no sampling, and its stimulus is a face, not a scene with
   disambiguating periphery. It neither supports nor contradicts either
   prediction.
-- The record's earlier note on this work (LIT-3180, and the lead's
+- The record's earlier note on this work ([LIT-3180](../literature.d/LIT-3180.md), and the lead's
   note of 2026-11-22) said it has no trauma-exposed control group. That
   is too strong: the controls were screened for exposure to potentially
   morally injurious events, though not for criterion-A trauma, and they
