@@ -323,3 +323,86 @@ from this paper's text only.
   history's trace fixed and varies only the present environment.
 - pdftotext's default (non-layout) mode interleaves columns; page markers
   were still recoverable, and quotes were checked against them.
+
+## Filing (2026-12-08, brief file-reading v1)
+
+FILES CREATED
+record/notes.d/NOTE-tmppdl5b.md
+record/theory.d/THEORY-tmp5dt0o.md
+record/claims.d/CLAIM-tmps0njr.md
+record/arguments.d/ARG-tmp3f2v5.md
+
+FILES EDITED
+record/literature.d/LIT-3729.md
+record/questions.d/QUESTION-607.md
+record/claims.d/CLAIM-528.md
+record/theory.d/THEORY-1288.md
+record/theory.d/THEORY-1291.md
+record/claims.d/CLAIM-329.md
+record/questions.d/QUESTION-118.md
+record/claims.d/CLAIM-417.md
+record/questions.d/QUESTION-264.md
+record/theory.d/THEORY-512.md
+record/theory.d/THEORY-582.md
+record/theory.d/THEORY-095.md
+record/theory.d/THEORY-tmpzjlci.md
+
+What was filed:
+- NOTE-tmppdl5b, Read; history names the publisher's CC BY PDF and the
+  Europe PMC HTTP 500. The p. 9 Eva/Eva* mis-statement is in Limitations.
+- THEORY-tmp5dt0o, Proposed, warrant interpretive, scoped to phenomenal
+  attunement; source LIT-3729; bears_on QUESTION-607.
+- CLAIM-tmps0njr (lead-approved), Proposed, role counter (on the authors'
+  behalf; "thesis" is the record's own position per claim-roles), warrant
+  interpretive, grounds LIT-3729, bears_on QUESTION-607; A3 named as having
+  raised it.
+- ARG-tmp3f2v5, Rejected, form evidence, grounds THEORY-tmp5dt0o, concludes
+  CLAIM-tmps0njr: the twin case does not show the history claim.
+- ARG (b) not filed: an ARG concludes only CLAIM or TERM (docs/record.md),
+  so THEORY-512 gets a dated note naming the twin case and its weakness.
+- LIT-3729: Deferred to Active ("Read" is a NOTE status, not a LIT one),
+  version 2, status_note, summary and body rewritten; Kiverstein-Hurley
+  collaboration kept as unverified.
+- Dated notes on 12 entries (list above), appended at the end below
+  existing notes; no version bumps, no status changes.
+
+Quotes the filing leans on:
+- "the relevant distinction is not between causation and constitution, per
+  se; rather, it is between mere causes and constituent causes" (p. 8)
+- "will include ultimate causes among its constituent causes" (p. 8)
+- "Cexp = DKL [P∗ || Po]" (p. 3)
+- "One cannot hold the internal states of the agent constant while varying
+  the external states of the environments without this affecting whether a
+  subject experiences phenomenal attunement" (p. 9)
+- "Eva, however, is living in her home country, Poland, and Eva∗ has left
+  to take up a new life in Vancouver. Note that it would be Eva∗, and not
+  Eva, who experiences culture shock" (p. 9), against "Eva, situated in
+  Vancouver, is experiencing culture shock" (p. 9)
+- "The key difference is Eva's coupling to her local cultural environment.
+  It is the coupling that is being intervened in in this scenario" (p. 9)
+- "indirectly constitutively dependent on a history of coupling" (p. 10)
+- "What is of interest to us are possible worlds closer to home" (p. 10)
+- "at best an indirect (i.e., background) cause" (p. 12)
+- "we restrict our argument to a phenomenological structure of everyday
+  lived experience we term 'phenomenal attunement'" (p. 2)
+- "Constitution is not only wide; it is also diachronic" (p. 11)
+
+promote_when met: none (THEORY-1291's names the case type, but the paper
+does not test the translation; THEORY-tmpzjlci's is not met).
+
+Bearings left out: CLAIM-412, CLAIM-478, CLAIM-480: parallels drawn by
+the reader, not the paper; too loose for a dated note. Named in the NOTE's
+Bearing on the record.
+
+Works quoted: the NOTE quotes only the paper. Works relied on are held:
+Hurley 1998 (LIT-3739), Hurley 2010 (LIT-tmp6s6qr), Slaby 2016 (LIT-3756),
+Ladyman and Ross 2007 (LIT-301), Jurgens and Kirchhoff 2019 (LIT-3733).
+Mentioned only, no LIT: Hoffman 1989 (via Wexler 2008), Bennett 2011,
+Shapiro 2011, Hohwy and Bayne 2015, Roepstorff et al. 2012 (a quote of it
+was cut from the draft NOTE to keep it a mention). No unidentified work.
+
+For the retro (filing): the ARG scheme's `concludes` takes only CLAIM or
+TERM, so an "X does not show Y" judgement against a paper's thesis needs
+a CLAIM holding that thesis first; asking the lead before creating it
+cost one round and was answered at once. The brief's "Status Read" meant
+the NOTE; LIT statuses have no Read.
