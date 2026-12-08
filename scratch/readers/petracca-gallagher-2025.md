@@ -310,3 +310,11 @@ quote them; none was checked at source.
 - Wrong theory: I expected ChatGPT's "not exclusively in mental models"
   to be a fair gloss; the paper's position is stronger (no mental models
   at all), so the hedge misstates it.
+
+## Filed (2026-12-08, in the shared tree, branch claude/read-hurley-batch-1, uncommitted for the lead)
+
+NOTE-tmp98gmw (Read), THEORY-tmpx84ix (Proposed, interpretive, bears_on
+QUESTION-264); LIT-tmpiy5qh to Active, v2. Dated notes on DISTINCTION-014,
+TERM-229, THEORY-414, LIT-481, CLAIM-1284, LIT-1721, THEORY-1194,
+THEORY-582, QUESTION-264. Left out: LIT-tmpjh637, QUESTION-259,
+CLAIM-tmpb6gpn, CLAIM-1326, THEORY-528, THEORY-890, TERM-149, NOTE-395.
