@@ -34,7 +34,7 @@ summary: >-
   cannot produce contextuality is the reading's, checked in
   scratch/studies/lead-182/recheck_readings.py.
 ---
-<!-- inactive-ok-file: NOTE-tmpwaapn CLAIM-tmp52ucw — new; the reading and the claim that rejects this account -->
+<!-- inactive-ok-file: CLAIM-tmp52ucw — Proposed; the claim that rejects this account -->
 
 # THEORY-tmp5j2hn: Nine of twenty real-fake face sets reported CbD-contextual
 

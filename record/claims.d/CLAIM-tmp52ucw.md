@@ -36,6 +36,7 @@ summary: >-
   owner's call.
 ---
 <!-- inactive-ok-file: THEORY-tmp5j2hn — Rejected; the account this claim denies -->
+<!-- inactive-ok-file: CASE-329 — Proposed; a design this claim does not touch -->
 
 # CLAIM-tmp52ucw: A forced one-of-two choice on a four-cycle cannot be contextual
 

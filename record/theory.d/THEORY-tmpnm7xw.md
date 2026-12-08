@@ -36,7 +36,6 @@ summary: >-
   that differ by the word added, and so not the direct influence a CbD
   test on judgements discounts, is the reading's.
 ---
-<!-- inactive-ok-file: NOTE-tmprtimq — new; the reading this account comes from -->
 
 # THEORY-tmpnm7xw: Signalling fraction of language-model parses tracks garden-path difficulty
 
