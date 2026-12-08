@@ -32,8 +32,8 @@ summary: >-
   2026-12-08). A5 §4.5: a randomized field experiment over more than 600
   Indonesian road projects, in which raising the probability of a
   government audit from 4% to 100% cut missing expenditures by about 8
-  percentage points. It bears on CLAIM-404 (governing an organization
-  through its evidence) and CLAIM-1943 on healthy endorsement cycles; A5
+  percentage points. It bears on [CLAIM-404](../claims.d/CLAIM-404.md) (governing an organization
+  through its evidence) and [CLAIM-1943](../claims.d/CLAIM-1943.md) on healthy endorsement cycles; A5
   itself says these studies establish bounded results about particular
   interventions, not protection against recursive capture. What the source
   says of the work is unverified until read.
@@ -51,8 +51,8 @@ Benjamin A. Olken (2007), Journal of Political Economy 115(2), 200-249.
 
 Deferred: registered from A5 of the exchange "Academic Research on Prisons"
 and not read, pending the owner's choice of which to read; unread, it grounds
-nothing. It bears on CLAIM-404 (governing an organization through its
-evidence) and CLAIM-1943 on healthy endorsement cycles; A5 itself says these
+nothing. It bears on [CLAIM-404](../claims.d/CLAIM-404.md) (governing an organization through its
+evidence) and [CLAIM-1943](../claims.d/CLAIM-1943.md) on healthy endorsement cycles; A5 itself says these
 studies establish bounded results about particular interventions, not
 protection against recursive capture. The summary gives what A5 says of the
 work, unverified until read.

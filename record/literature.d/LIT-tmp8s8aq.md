@@ -34,7 +34,7 @@ summary: >-
   article is filed in the same batch): said to examine how criminal
   justice contact reduces political participation, institutional trust
   and expectations of governmental responsiveness. Unverified until
-  read. It bears on CLAIM-445, whose self-maintaining regime shifts the
+  read. It bears on [CLAIM-445](../claims.d/CLAIM-445.md), whose self-maintaining regime shifts the
   capacities of its constituents, and on the loop A3 proposes, that
   incarceration weakens the capacity to contest incarceration, which no
   entry yet holds as its own claim.
@@ -54,7 +54,7 @@ Deferred, pending the owner's choice of which to read. Unread, it grounds
 nothing. Named in A3 §5 with the 2010 article (the record's entry for that
 article is filed in the same batch): said to examine how criminal justice
 contact reduces political participation, institutional trust and
-expectations of governmental responsiveness. It bears on CLAIM-445, whose
+expectations of governmental responsiveness. It bears on [CLAIM-445](../claims.d/CLAIM-445.md), whose
 self-maintaining regime shifts the capacities of its constituents, and on
 the loop A3 proposes, that incarceration weakens the capacity to contest
 incarceration, which no entry yet holds as its own claim.

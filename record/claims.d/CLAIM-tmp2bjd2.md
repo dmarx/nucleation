@@ -31,14 +31,14 @@ bears_on:
 - QUESTION-tmptogsv
 status_note: >-
   Asserted by A, not derived: neither A5 nor A6 shows an intervention that
-  works at one stage and fails at another. Its premise CLAIM-1211 makes
+  works at one stage and fails at another. Its premise [CLAIM-1211](CLAIM-1211.md) makes
   the point for emergency regimes only.
 summary: >-
   A5's "preliminary finding" and A6 §4's seven kinds of intervention, in
   the exchange "Academic Research on Prisons" (ChatGPT, 2026-12-08), on
   the owner's U5. A5: "preventing capture, detecting capture and reversing
   capture are distinct organizational problems. An intervention effective
-  at one stage need not be effective at another." CLAIM-1211 makes the same
+  at one stage need not be effective at another." [CLAIM-1211](CLAIM-1211.md) makes the same
   separation for entering, maintaining and dissolving an emergency regime.
   The wording is A's (ChatGPT, at A5 and A6 of the exchange "Academic
   Research on Prisons").
@@ -50,7 +50,7 @@ summary: >-
 
 ## The claim
 
-A5 sorts the owner's question (QUESTION-tmptogsv) into four:
+A5 sorts the owner's question ([QUESTION-tmptogsv](../questions.d/QUESTION-tmptogsv.md)) into four:
 
 - "**Genesis:** How does a healthy institution begin developing
   pathological feedback mechanisms?"
@@ -90,26 +90,26 @@ exercise them."
 The seven refine the claim's three: detection is A5's middle problem;
 containment, correction, restoration and transformation divide reversal;
 maintenance underlies all of them. That the six depend on maintenance is
-asserted by A, not shown. The record's nearest statements are CLAIM-1288,
-in which reactive work consumes the capacity to transform, and CASE-186,
+asserted by A, not shown. The record's nearest statements are [CLAIM-1288](CLAIM-1288.md),
+in which reactive work consumes the capacity to transform, and [CASE-186](../cases.d/CASE-186.md),
 which designs a test of whether an organization keeps its corrective
 machinery after a first correction.
 
 ## Where the record stands
 
-- CLAIM-1211 (Active): recruiting, maintaining and dissolving an emergency
+- [CLAIM-1211](CLAIM-1211.md) (Active): recruiting, maintaining and dissolving an emergency
   regime are separable capacities, and a regime cheaper to enter than to
   leave can outlast its justification. This claim generalizes that
   separation from emergency regimes to capture.
-- CLAIM-025 (Active): an operative regime, the governing organization
+- [CLAIM-025](CLAIM-025.md) (Active): an operative regime, the governing organization
   among regimes and the capacity to transform it persist or fail
   separately. Reversal draws on the third.
-- CLAIM-tmpsxnaq gives one reason the stages differ in cost: where the
+- [CLAIM-tmpsxnaq](CLAIM-tmpsxnaq.md) gives one reason the stages differ in cost: where the
   regimes are bistable, removing the cause does not undo the capture.
 - A5's own example of a failed reversal, replacing a captured regulator's
   leadership while its dependence on the regulated industry remains, is
-  held in CLAIM-tmpxn42j. Replacing a lost source of funds is a reversal
-  that needs governance of its own, as CLAIM-1918 says.
+  held in [CLAIM-tmpxn42j](CLAIM-tmpxn42j.md). Replacing a lost source of funds is a reversal
+  that needs governance of its own, as [CLAIM-1918](CLAIM-1918.md) says.
 
 ## What it does not say
 

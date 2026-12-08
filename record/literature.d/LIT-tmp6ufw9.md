@@ -30,8 +30,8 @@ summary: >-
   public-sector bodies, prison guard unions included, can have
   institutional interests in maintaining incarceration, so that removing
   private prisons would not remove the incentives behind it. Unverified
-  until read. It bears on CLAIM-445 (protective regimes become
-  self-maintaining) and CLAIM-1202, on capture by the parties an
+  until read. It bears on [CLAIM-445](../claims.d/CLAIM-445.md) (protective regimes become
+  self-maintaining) and [CLAIM-1202](../claims.d/CLAIM-1202.md), on capture by the parties an
   institution sustains.
 ---
 
@@ -47,5 +47,5 @@ Burkhardt (2019), Criminology & Public Policy 18(2), 401-418. doi: 10.1111/1745-
 
 Deferred, unread, pending the owner's choice of which to read. Unread, it
 grounds nothing. Named in the exchange "Academic Research on Prisons", A1;
-it bears on CLAIM-445 (protective regimes become self-maintaining) and
-CLAIM-1202, on capture by the parties an institution sustains.
+it bears on [CLAIM-445](../claims.d/CLAIM-445.md) (protective regimes become self-maintaining) and
+[CLAIM-1202](../claims.d/CLAIM-1202.md), on capture by the parties an institution sustains.

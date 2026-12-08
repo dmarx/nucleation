@@ -24,12 +24,12 @@ illustrates:
 - CLAIM-1946
 summary: >-
   A3 §2 of the exchange "Academic Research on Prisons" (ChatGPT,
-  2026-12-08), applying CLAIM-1869's alienated conferral to incarceration
+  2026-12-08), applying [CLAIM-1869](../claims.d/CLAIM-1869.md)'s alienated conferral to incarceration
   at the owner's U3. A calls it "an especially stark case of the
   separation between conferral and endorsement". It is the boundary case of
-  CLAIM-1869 carried to incarceration: under TERM-103 conferral runs from
+  [CLAIM-1869](../claims.d/CLAIM-1869.md) carried to incarceration: under [TERM-103](../terms.d/TERM-103.md) conferral runs from
   an intervention available to the one who confers, and confinement is not
-  the confined person's intervention. The case illustrates CLAIM-1946's
+  the confined person's intervention. The case illustrates [CLAIM-1946](../claims.d/CLAIM-1946.md)'s
   first clause, that causal contribution, endorsement and authorization
   come apart, whichever way its question is answered. The wording is A's
   (ChatGPT, at A3 of the exchange "Academic Research on Prisons"); the
@@ -57,11 +57,11 @@ Held fixed: an operator paid for occupied beds or days of confinement (A3
 choice of operator; no act of the person's needed for the revenue beyond
 being held.
 
-TERM-103 defines conferral counterfactually, C_ij = ∂I_j/∂u_i, "where u_i is
+[TERM-103](../terms.d/TERM-103.md) defines conferral counterfactually, C_ij = ∂I_j/∂u_i, "where u_i is
 an intervention available to i". The confined person's presence raises the
 operator's revenue and so, through what revenue buys, its future influence.
 But the presence is the state's intervention and the operator's, not the
-person's. TERM-101 makes a grant a conferral through "a maintained relation
+person's. [TERM-101](../terms.d/TERM-101.md) makes a grant a conferral through "a maintained relation
 of granting, delegation, eligibility or support", which the person does not
 keep.
 
@@ -71,19 +71,19 @@ Two readings, and the case does not choose between them:
 
 - **Conferral without agency.** If any causal contribution to another's
   influence counts, the person confers, and the case is the limit of
-  CLAIM-1869's separation of producing social authority from governing its
+  [CLAIM-1869](../claims.d/CLAIM-1869.md)'s separation of producing social authority from governing its
   exercise: production with no governance left to the producer at all.
 - **Extraction, not conferral.** If conferral needs an intervention the
   conferrer could have withheld, the person confers nothing; the operator
   is conferred on by the polity, through its delegation, and draws value
   from the person as from a resource.
 
-On the second reading the case tells against A3's application of CLAIM-1869
-to incarceration as stated: there the alienated party in CLAIM-1869 is the
+On the second reading the case tells against A3's application of [CLAIM-1869](../claims.d/CLAIM-1869.md)
+to incarceration as stated: there the alienated party in [CLAIM-1869](../claims.d/CLAIM-1869.md) is the
 creator, whose own work generates the conferral, and in incarceration that
 place is empty. The party whose conferral is redirected would be the
 polity, which does grant, by delegation. Either way the case illustrates
-CLAIM-1946's first clause: evaluation, endorsement, conferral and
+[CLAIM-1946](../claims.d/CLAIM-1946.md)'s first clause: evaluation, endorsement, conferral and
 authorization come apart, here with no endorsement at all.
 
 Its standing is stipulated: per-diem contracting is the common form A

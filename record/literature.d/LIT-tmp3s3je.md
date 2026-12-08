@@ -34,9 +34,9 @@ summary: >-
   even a cheaper, safer, more effective private jailer would not thereby
   have authority to punish; legitimacy is not reducible to measurable
   outcomes. A2 says it has not verified that the paper cites HSV.
-  Unverified until read. It bears on CLAIM-404 (governing an organization
-  through its evidence), CLAIM-1943 (authority answerable to what it
-  derives from) and CLAIM-1940 (justice as a constraint on conferral).
+  Unverified until read. It bears on [CLAIM-404](../claims.d/CLAIM-404.md) (governing an organization
+  through its evidence), [CLAIM-1943](../claims.d/CLAIM-1943.md) (authority answerable to what it
+  derives from) and [CLAIM-1940](../claims.d/CLAIM-1940.md) (justice as a constraint on conferral).
 ---
 
 <!-- inactive-ok-file: CLAIM-1940 — Proposed; cited as an entry the work may bear on, nothing here rests on it -->
@@ -53,6 +53,6 @@ Dorfman and Harel (2013), Philosophy & Public Affairs 41(1), 67-102. doi: 10.111
 
 Deferred, unread, pending the owner's choice of which to read. Unread, it
 grounds nothing. Named in the exchange "Academic Research on Prisons", A2;
-it bears on CLAIM-404 (governing an organization through its evidence),
-CLAIM-1943 (authority answerable to what it derives from) and CLAIM-1940
+it bears on [CLAIM-404](../claims.d/CLAIM-404.md) (governing an organization through its evidence),
+[CLAIM-1943](../claims.d/CLAIM-1943.md) (authority answerable to what it derives from) and [CLAIM-1940](../claims.d/CLAIM-1940.md)
 (justice as a constraint on conferral).

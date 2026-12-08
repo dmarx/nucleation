@@ -29,8 +29,8 @@ summary: >-
   political-science research identifying growing prisoner litigation as a
   significant driver of governments' turn to privatization, beyond
   lobbying and the usual economic arguments; A1 lists it among books worth
-  reading. Unverified until read. It bears on CLAIM-445 (protective
-  regimes become self-maintaining) and CLAIM-1355, on how a governing
+  reading. Unverified until read. It bears on [CLAIM-445](../claims.d/CLAIM-445.md) (protective
+  regimes become self-maintaining) and [CLAIM-1355](../claims.d/CLAIM-1355.md), on how a governing
   body's own constraints push it to delegate.
 ---
 
@@ -46,5 +46,5 @@ Gunderson (2022), Oxford University Press. doi: 10.1093/oso/9780197624135.001.00
 
 Deferred, unread, pending the owner's choice of which to read. Unread, it
 grounds nothing. Named in the exchange "Academic Research on Prisons", A1;
-it bears on CLAIM-445 (protective regimes become self-maintaining) and
-CLAIM-1355, on how a governing body's own constraints push it to delegate.
+it bears on [CLAIM-445](../claims.d/CLAIM-445.md) (protective regimes become self-maintaining) and
+[CLAIM-1355](../claims.d/CLAIM-1355.md), on how a governing body's own constraints push it to delegate.

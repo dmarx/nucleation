@@ -34,9 +34,9 @@ summary: >-
   close to alienated conferral and impaired collective observability; A
   calls it perhaps the closest substantive bridge between the record's
   advertising and incarceration investigations. Unverified until read.
-  It bears on CLAIM-1869 (alienated conferral, which A3 extends to
-  incarceration), CLAIM-445 (the evidence by which a regime is judged)
-  and CLAIM-1943 (answerability of an endorsement cycle to the processes
+  It bears on [CLAIM-1869](../claims.d/CLAIM-1869.md) (alienated conferral, which A3 extends to
+  incarceration), [CLAIM-445](../claims.d/CLAIM-445.md) (the evidence by which a regime is judged)
+  and [CLAIM-1943](../claims.d/CLAIM-1943.md) (answerability of an endorsement cycle to the processes
   it derives from).
 ---
 
@@ -58,7 +58,7 @@ show that obscured public-private relationships distort public understanding
 of and support for penal institutions, close to alienated conferral and
 impaired collective observability; A calls it perhaps the closest
 substantive bridge between the record's advertising and incarceration
-investigations. It bears on CLAIM-1869 (alienated conferral, which A3
-extends to incarceration), CLAIM-445 (the evidence by which a regime is
-judged) and CLAIM-1943 (answerability of an endorsement cycle to the
+investigations. It bears on [CLAIM-1869](../claims.d/CLAIM-1869.md) (alienated conferral, which A3
+extends to incarceration), [CLAIM-445](../claims.d/CLAIM-445.md) (the evidence by which a regime is
+judged) and [CLAIM-1943](../claims.d/CLAIM-1943.md) (answerability of an endorsement cycle to the
 processes it derives from).

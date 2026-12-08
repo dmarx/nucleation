@@ -2,7 +2,7 @@
 status: Proposed
 status_note: >-
   A's report of a 2018 GAO investigation the record has not registered, of
-  Mettler (2014, LIT-tmpngyf0) and of Cellini and Turner (LIT-tmpk0ddp),
+  Mettler (2014, [LIT-tmpngyf0](../literature.d/LIT-tmpngyf0.md)) and of Cellini and Turner ([LIT-tmpk0ddp](../literature.d/LIT-tmpk0ddp.md)),
   none read; unverified until read.
 title: 'For-profit colleges managing the default rates that keep their aid'
 statement: >-
@@ -68,7 +68,7 @@ A sets out "The organizational inversion":
 "Suzanne Mettler's *Degrees of Inequality* (2014) also examines how the
 for-profit education industry developed political influence that could
 be exercised against regulatory reform." A's grounding is Cellini and
-Turner (2019), LIT-tmpk0ddp (A links the NBER working paper; the record
+Turner (2019), [LIT-tmpk0ddp](../literature.d/LIT-tmpk0ddp.md) (A links the NBER working paper; the record
 holds the journal version). A's summary line: "The institution can
 preserve its apparent success while displacing the consequences of
 failure onto its intended beneficiaries."
@@ -78,16 +78,16 @@ failure onto its intended beneficiaries."
 Documented in its first mechanism, so a specimen of an institution
 managing the measure it is held to. It illustrates:
 
-- **CLAIM-1334**: keeping the authority to define success apart from the
+- **[CLAIM-1334](../claims.d/CLAIM-1334.md)**: keeping the authority to define success apart from the
   authority to pursue it. Here the institution pursuing success came to
   shape when failure is recorded, which is part of defining it.
-- **CLAIM-1443**: optimization turning pathological as it undermines the
+- **[CLAIM-1443](../claims.d/CLAIM-1443.md)**: optimization turning pathological as it undermines the
   mechanisms that evaluate it. Managing default timing compromises the
   evaluator; lobbying against reform reaches toward constitutional
   capture.
 
 Managing the metric and political influence against its reform are two
-mechanisms in one industry, so it is an instance for QUESTION-tmpwc2c3;
+mechanisms in one industry, so it is an instance for [QUESTION-tmpwc2c3](../questions.d/QUESTION-tmpwc2c3.md);
 it does not show that the coupling made a different regime.
 
 ## What it cannot show

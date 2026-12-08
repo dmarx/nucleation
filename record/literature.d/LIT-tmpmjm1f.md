@@ -29,7 +29,7 @@ summary: >-
   "Academic Research on Prisons" (ChatGPT, 2026-12-08), A1. In A1's list
   of books worth reading, how fiscal pressures and economic considerations
   shape criminal justice reform. Unverified until read. It bears on
-  CLAIM-1211 (regimes cheaper to enter than leave) and CLAIM-1355, on how
+  [CLAIM-1211](../claims.d/CLAIM-1211.md) (regimes cheaper to enter than leave) and [CLAIM-1355](../claims.d/CLAIM-1355.md), on how
   institutions pass between regimes.
 ---
 
@@ -45,5 +45,5 @@ Aviram (2015), University of California Press. doi: 10.1525/9780520960329.
 
 Deferred, unread, pending the owner's choice of which to read. Unread, it
 grounds nothing. Named in the exchange "Academic Research on Prisons", A1;
-it bears on CLAIM-1211 (regimes cheaper to enter than leave) and CLAIM-1355,
+it bears on [CLAIM-1211](../claims.d/CLAIM-1211.md) (regimes cheaper to enter than leave) and [CLAIM-1355](../claims.d/CLAIM-1355.md),
 on how institutions pass between regimes.

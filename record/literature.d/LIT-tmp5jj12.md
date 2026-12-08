@@ -32,8 +32,8 @@ summary: >-
   similar but that methodological weaknesses prevent firm conclusions, and
   (in A1's recidivism table) some evidence of increased recidivism with
   little high-quality causal research. Unverified until read. It bears on
-  CLAIM-404 (governing an organization through its evidence) and
-  CLAIM-1334, as evidence on what the comparisons can show.
+  [CLAIM-404](../claims.d/CLAIM-404.md) (governing an organization through its evidence) and
+  [CLAIM-1334](../claims.d/CLAIM-1334.md), as evidence on what the comparisons can show.
 ---
 
 # LIT-tmp5jj12: Current status of prison privatization research on American prisons and jails
@@ -48,5 +48,5 @@ Gaes (2019), Criminology & Public Policy 18(2), 269-293. doi: 10.1111/1745-9133.
 
 Deferred, unread, pending the owner's choice of which to read. Unread, it
 grounds nothing. Named in the exchange "Academic Research on Prisons", A1;
-it bears on CLAIM-404 (governing an organization through its evidence) and
-CLAIM-1334, as evidence on what the comparisons can show.
+it bears on [CLAIM-404](../claims.d/CLAIM-404.md) (governing an organization through its evidence) and
+[CLAIM-1334](../claims.d/CLAIM-1334.md), as evidence on what the comparisons can show.

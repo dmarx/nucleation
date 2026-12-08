@@ -32,8 +32,8 @@ summary: >-
   "Academic Research on Prisons" (ChatGPT, 2026-12-08), A1. In A1's list
   of books worth reading, a broader historical and political explanation
   of the growth of the American carceral state. Unverified until read. It
-  bears on CLAIM-445 (protective regimes become self-maintaining) and
-  CLAIM-1211 (regimes cheaper to enter than leave).
+  bears on [CLAIM-445](../claims.d/CLAIM-445.md) (protective regimes become self-maintaining) and
+  [CLAIM-1211](../claims.d/CLAIM-1211.md) (regimes cheaper to enter than leave).
 ---
 
 # LIT-tmpu68vk: The Prison and the Gallows: The Politics of Mass Incarceration in America
@@ -48,5 +48,5 @@ Gottschalk (2006), Cambridge University Press. doi: 10.1017/cbo9780511791093.
 
 Deferred, unread, pending the owner's choice of which to read. Unread, it
 grounds nothing. Named in the exchange "Academic Research on Prisons", A1;
-it bears on CLAIM-445 (protective regimes become self-maintaining) and
-CLAIM-1211 (regimes cheaper to enter than leave).
+it bears on [CLAIM-445](../claims.d/CLAIM-445.md) (protective regimes become self-maintaining) and
+[CLAIM-1211](../claims.d/CLAIM-1211.md) (regimes cheaper to enter than leave).

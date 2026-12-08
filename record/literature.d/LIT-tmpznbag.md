@@ -31,8 +31,8 @@ summary: >-
   elicit more effort: where people care about the social value of their
   work, government can elicit that effort better than profit-maximizing
   firms, so weak public incentives need not mean inefficiency. Unverified
-  until read. It bears on CLAIM-1334 (the authority to define success and
-  to pursue it) and CLAIM-1943 (authority answerable to what it derives
+  until read. It bears on [CLAIM-1334](../claims.d/CLAIM-1334.md) (the authority to define success and
+  to pursue it) and [CLAIM-1943](../claims.d/CLAIM-1943.md) (authority answerable to what it derives
   from).
 ---
 
@@ -48,5 +48,5 @@ Francois (2000), Journal of Public Economics 78(3), 275-299. doi: 10.1016/S0047-
 
 Deferred, unread, pending the owner's choice of which to read. Unread, it
 grounds nothing. Named in the exchange "Academic Research on Prisons", A2;
-it bears on CLAIM-1334 (the authority to define success and to pursue it)
-and CLAIM-1943 (authority answerable to what it derives from).
+it bears on [CLAIM-1334](../claims.d/CLAIM-1334.md) (the authority to define success and to pursue it)
+and [CLAIM-1943](../claims.d/CLAIM-1943.md) (authority answerable to what it derives from).

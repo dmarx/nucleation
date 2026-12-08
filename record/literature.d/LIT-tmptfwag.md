@@ -39,9 +39,9 @@ summary: >-
   lockdowns, contraband, disciplinary findings and some grievances; A
   notes it is a government investigation that could not fully isolate
   population differences, and that it identified problems with contract
-  oversight. Unverified until read. It bears on CLAIM-1202 (weak return
-  channels prevent evaluator capture) and CLAIM-404, on how a contracting
-  authority monitors what it delegates, and CLAIM-1355.
+  oversight. Unverified until read. It bears on [CLAIM-1202](../claims.d/CLAIM-1202.md) (weak return
+  channels prevent evaluator capture) and [CLAIM-404](../claims.d/CLAIM-404.md), on how a contracting
+  authority monitors what it delegates, and [CLAIM-1355](../claims.d/CLAIM-1355.md).
 ---
 
 # LIT-tmptfwag: Review of the Federal Bureau of Prisons' Monitoring of Contract Prisons
@@ -56,6 +56,6 @@ U.S. Department of Justice, Office of the Inspector General, Evaluation and Insp
 
 Deferred, unread, pending the owner's choice of which to read. Unread, it
 grounds nothing. Named in the exchange "Academic Research on Prisons", A1;
-it bears on CLAIM-1202 (weak return channels prevent evaluator capture) and
-CLAIM-404, on how a contracting authority monitors what it delegates, and
-CLAIM-1355.
+it bears on [CLAIM-1202](../claims.d/CLAIM-1202.md) (weak return channels prevent evaluator capture) and
+[CLAIM-404](../claims.d/CLAIM-404.md), on how a contracting authority monitors what it delegates, and
+[CLAIM-1355](../claims.d/CLAIM-1355.md).

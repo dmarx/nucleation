@@ -31,10 +31,10 @@ summary: >-
   citation, strategically timed publication and editorial decisions that
   inflate journal impact factors; A reads the case as journals acquiring
   the capacity to influence the metrics that justify their prestige, and
-  likens it to CLAIM-1869. Unverified until read. It bears on CLAIM-1943
-  and CLAIM-1942 (healthy and unhealthy endorsement cycles), CLAIM-1869
-  (alienated conferral), CLAIM-1334 (who holds the authority to define
-  success) and CLAIM-1443 (optimization eroding its evaluators).
+  likens it to [CLAIM-1869](../claims.d/CLAIM-1869.md). Unverified until read. It bears on [CLAIM-1943](../claims.d/CLAIM-1943.md)
+  and [CLAIM-1942](../claims.d/CLAIM-1942.md) (healthy and unhealthy endorsement cycles), [CLAIM-1869](../claims.d/CLAIM-1869.md)
+  (alienated conferral), [CLAIM-1334](../claims.d/CLAIM-1334.md) (who holds the authority to define
+  success) and [CLAIM-1443](../claims.d/CLAIM-1443.md) (optimization eroding its evaluators).
 ---
 
 <!-- inactive-ok-file: CLAIM-1869 — Proposed; cited as an entry the work bears on -->
@@ -55,7 +55,7 @@ prestige, as grounding for the claim that researchers have documented
 coercive citation, strategically timed publication and editorial decisions
 that inflate journal impact factors; A reads the case as journals acquiring
 the capacity to influence the metrics that justify their prestige, and
-likens it to CLAIM-1869. It bears on CLAIM-1943 and CLAIM-1942 (healthy and
-unhealthy endorsement cycles), CLAIM-1869 (alienated conferral), CLAIM-1334
-(who holds the authority to define success) and CLAIM-1443 (optimization
+likens it to [CLAIM-1869](../claims.d/CLAIM-1869.md). It bears on [CLAIM-1943](../claims.d/CLAIM-1943.md) and [CLAIM-1942](../claims.d/CLAIM-1942.md) (healthy and
+unhealthy endorsement cycles), [CLAIM-1869](../claims.d/CLAIM-1869.md) (alienated conferral), [CLAIM-1334](../claims.d/CLAIM-1334.md)
+(who holds the authority to define success) and [CLAIM-1443](../claims.d/CLAIM-1443.md) (optimization
 eroding its evaluators).

@@ -28,8 +28,8 @@ summary: >-
   exchange "Academic Research on Prisons" (ChatGPT, 2026-12-08), A1. In
   A1, "a separate 2020 study" that also found evidence linking increases
   in private prison capacity to higher incarceration rates and longer
-  sentences. Unverified until read. It bears on CLAIM-1692 (a provider
-  growing more valuable by utilization) and CLAIM-445 (protective regimes
+  sentences. Unverified until read. It bears on [CLAIM-1692](../claims.d/CLAIM-1692.md) (a provider
+  growing more valuable by utilization) and [CLAIM-445](../claims.d/CLAIM-445.md) (protective regimes
   become self-maintaining).
 ---
 
@@ -45,5 +45,5 @@ Galinato and Rohla (2020), Labour Economics 67, 101908. doi: 10.1016/j.labeco.20
 
 Deferred, unread, pending the owner's choice of which to read. Unread, it
 grounds nothing. Named in the exchange "Academic Research on Prisons", A1;
-it bears on CLAIM-1692 (a provider growing more valuable by utilization) and
-CLAIM-445 (protective regimes become self-maintaining).
+it bears on [CLAIM-1692](../claims.d/CLAIM-1692.md) (a provider growing more valuable by utilization) and
+[CLAIM-445](../claims.d/CLAIM-445.md) (protective regimes become self-maintaining).

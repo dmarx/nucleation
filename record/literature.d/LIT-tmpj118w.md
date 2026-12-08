@@ -34,8 +34,8 @@ summary: >-
   safety and respect, finding problems with low staffing, inexperience and
   turnover in private prisons, and rejecting the reduction of
   privatization's politics to measured performance. Unverified until read.
-  It bears on CLAIM-404 (governing an organization through its evidence)
-  and CLAIM-1942.
+  It bears on [CLAIM-404](../claims.d/CLAIM-404.md) (governing an organization through its evidence)
+  and [CLAIM-1942](../claims.d/CLAIM-1942.md).
 ---
 
 # LIT-tmpj118w: Staff-Prisoner Relationships, Staff Professionalism, and the Use of Authority in Public- and Private-Sector Prisons
@@ -50,5 +50,5 @@ Crewe, Liebling and Hulley (2015), Law & Social Inquiry 40(2), 309-344. doi: 10.
 
 Deferred, unread, pending the owner's choice of which to read. Unread, it
 grounds nothing. Named in the exchange "Academic Research on Prisons", A2;
-it bears on CLAIM-404 (governing an organization through its evidence) and
-CLAIM-1942.
+it bears on [CLAIM-404](../claims.d/CLAIM-404.md) (governing an organization through its evidence) and
+[CLAIM-1942](../claims.d/CLAIM-1942.md).

@@ -38,9 +38,9 @@ summary: >-
   Prisons" (ChatGPT, 2026-12-08). A5 §4.3: it analyzes 91 studies
   evaluating Ostrom's design principles, among them participation by
   affected parties in modifying rules and monitoring accountable to
-  resource users. It bears on CLAIM-1692 (a provider can grow more
+  resource users. It bears on [CLAIM-1692](../claims.d/CLAIM-1692.md) (a provider can grow more
   valuable by utilization as its relation grows less empowering) and
-  CLAIM-1334 (a governing metric allocates two powers), on constituents
+  [CLAIM-1334](../claims.d/CLAIM-1334.md) (a governing metric allocates two powers), on constituents
   keeping the capacity to govern delegated functions. What the source says
   of the work is unverified until read.
 ---
@@ -57,8 +57,8 @@ Michael Cox, Gwen Arnold and Sergio Villamayor Tomás (2010), Ecology and Societ
 
 Deferred: registered from A5 of the exchange "Academic Research on Prisons"
 and not read, pending the owner's choice of which to read; unread, it grounds
-nothing. It bears on CLAIM-1692 (a provider can grow more valuable by
-utilization as its relation grows less empowering) and CLAIM-1334 (a governing
+nothing. It bears on [CLAIM-1692](../claims.d/CLAIM-1692.md) (a provider can grow more valuable by
+utilization as its relation grows less empowering) and [CLAIM-1334](../claims.d/CLAIM-1334.md) (a governing
 metric allocates two powers), on constituents keeping the capacity to govern
 delegated functions. The summary gives what A5 says of the work, unverified
 until read.

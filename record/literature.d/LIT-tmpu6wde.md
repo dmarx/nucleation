@@ -42,10 +42,10 @@ summary: >-
   (incentives diverge from delegated purposes), which HSV analyses, and
   second-order misalignment (accumulated authority reshapes how purposes
   and performance are judged). Unverified until read. It bears on the
-  record's account of disconnected incentives: CLAIM-1334 (a governing
+  record's account of disconnected incentives: [CLAIM-1334](../claims.d/CLAIM-1334.md) (a governing
   metric allocates the authority to define success and the authority to
-  pursue it), CLAIM-404 (governing an organization through its evidence)
-  and, by A3's contrast, CLAIM-445 and CLAIM-1443.
+  pursue it), [CLAIM-404](../claims.d/CLAIM-404.md) (governing an organization through its evidence)
+  and, by A3's contrast, [CLAIM-445](../claims.d/CLAIM-445.md) and [CLAIM-1443](../claims.d/CLAIM-1443.md).
 ---
 
 # LIT-tmpu6wde: The Proper Scope of Government: Theory and an Application to Prisons
@@ -61,6 +61,6 @@ Hart, Shleifer and Vishny (1997), The Quarterly Journal of Economics 112(4), 112
 Deferred, unread, pending the owner's choice of which to read. Unread, it
 grounds nothing. Named in the exchange "Academic Research on Prisons", A1,
 A2 and A3; it bears on the record's account of disconnected incentives:
-CLAIM-1334 (a governing metric allocates the authority to define success and
-the authority to pursue it), CLAIM-404 (governing an organization through
-its evidence) and, by A3's contrast, CLAIM-445 and CLAIM-1443.
+[CLAIM-1334](../claims.d/CLAIM-1334.md) (a governing metric allocates the authority to define success and
+the authority to pursue it), [CLAIM-404](../claims.d/CLAIM-404.md) (governing an organization through
+its evidence) and, by A3's contrast, [CLAIM-445](../claims.d/CLAIM-445.md) and [CLAIM-1443](../claims.d/CLAIM-1443.md).

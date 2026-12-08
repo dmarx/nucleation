@@ -327,9 +327,9 @@ Two readings, for the owner to choose between:
   evaluative capture, impaired contestability) as a coding scheme for its
   test. A4 gives no rule for scoring a case on them, and says "Ordinary
   conflicts of interest need not satisfy all five."
-- **A new claim resting on this one.** CLAIM-tmp0y8ic files the refined
-  thesis in A's voice, resting on this claim, CLAIM-1443, CLAIM-1355 and
-  CLAIM-1943. Its own content is the joint statement, conversion together
+- **A new claim resting on this one.** [CLAIM-tmp0y8ic](CLAIM-tmp0y8ic.md) files the refined
+  thesis in A's voice, resting on this claim, [CLAIM-1443](CLAIM-1443.md), [CLAIM-1355](CLAIM-1355.md) and
+  [CLAIM-1943](CLAIM-1943.md). Its own content is the joint statement, conversion together
   with the lag of the capacity to govern it, and the extension beyond
   protective regimes.
 
@@ -337,9 +337,9 @@ The second is filed; the first would be a change to this claim's
 statement, and waits on the owner. A3 opened "Having read the relevant entries"
 and cited neither this claim, which already holds most of its §§3, 5 and 8,
 including Pierson's policy feedback that A3 §6 calls "a theoretical
-precursor", nor CLAIM-1946, which holds dependent endorsement read as
+precursor", nor [CLAIM-1946](CLAIM-1946.md), which holds dependent endorsement read as
 independent evidence, the shape of A3 §3's point that "the institution
 participates in producing the evidence that could justify the continuation
 of its own activity". A3 §5's feedback through constituents' capacities is
-filed as CLAIM-tmprjdj1, which rests on this claim. No status change. The
+filed as [CLAIM-tmprjdj1](CLAIM-tmprjdj1.md), which rests on this claim. No status change. The
 wording of this note is the assistant's (Claude, in this session).

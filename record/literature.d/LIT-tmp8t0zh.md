@@ -43,8 +43,8 @@ summary: >-
   19 autocratization episodes since 1900, about 23%, avoided breakdown by
   the episode's end, and strong judicial constraints and established
   democratic institutions went with greater resilience. It bears on
-  CLAIM-1211 (emergency regimes are cheaper to enter than leave) and
-  CLAIM-445 (protective regimes become self-maintaining), and the
+  [CLAIM-1211](../claims.d/CLAIM-1211.md) (emergency regimes are cheaper to enter than leave) and
+  [CLAIM-445](../claims.d/CLAIM-445.md) (protective regimes become self-maintaining), and the
   distinction the exchange draws between preventing, detecting and
   reversing capture. What the source says of the work is unverified until
   read.
@@ -62,7 +62,7 @@ Vanessa A. Boese, Amanda B. Edgell, Sebastian Hellmeier, Seraphine F. Maerz and 
 
 Deferred: registered from A5 of the exchange "Academic Research on Prisons"
 and not read, pending the owner's choice of which to read; unread, it grounds
-nothing. It bears on CLAIM-1211 (emergency regimes are cheaper to enter than
-leave) and CLAIM-445 (protective regimes become self-maintaining), and the
+nothing. It bears on [CLAIM-1211](../claims.d/CLAIM-1211.md) (emergency regimes are cheaper to enter than
+leave) and [CLAIM-445](../claims.d/CLAIM-445.md) (protective regimes become self-maintaining), and the
 distinction the exchange draws between preventing, detecting and reversing
 capture. The summary gives what A5 says of the work, unverified until read.

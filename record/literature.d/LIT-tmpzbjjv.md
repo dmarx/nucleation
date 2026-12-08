@@ -38,9 +38,9 @@ summary: >-
   Prisons" (ChatGPT, 2026-12-08). A5 §2.2: an important qualification to
   the early-warning literature: early warning signals can give false
   positives, and not all transitions show critical slowing down. It bears
-  on CLAIM-948 and the record's other models of transitions between
+  on [CLAIM-948](../claims.d/CLAIM-948.md) and the record's other models of transitions between
   governable and captured regimes, which A5 §8 proposes mapping including
-  finite disturbances, and CLAIM-1211 (emergency regimes are cheaper to
+  finite disturbances, and [CLAIM-1211](../claims.d/CLAIM-1211.md) (emergency regimes are cheaper to
   enter than leave), on hysteresis. What the source says of the work is
   unverified until read.
 ---
@@ -57,8 +57,8 @@ Carl Boettiger and Alan Hastings (2012), Journal of the Royal Society Interface 
 
 Deferred: registered from A5 of the exchange "Academic Research on Prisons"
 and not read, pending the owner's choice of which to read; unread, it grounds
-nothing. It bears on CLAIM-948 and the record's other models of transitions
+nothing. It bears on [CLAIM-948](../claims.d/CLAIM-948.md) and the record's other models of transitions
 between governable and captured regimes, which A5 §8 proposes mapping
-including finite disturbances, and CLAIM-1211 (emergency regimes are cheaper
+including finite disturbances, and [CLAIM-1211](../claims.d/CLAIM-1211.md) (emergency regimes are cheaper
 to enter than leave), on hysteresis. The summary gives what A5 says of the
 work, unverified until read.

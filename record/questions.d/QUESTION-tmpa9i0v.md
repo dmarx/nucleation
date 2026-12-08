@@ -43,19 +43,19 @@ paid by a fixed budget has no revenue tied to its quantity.
 
 ## What the record holds near it
 
-- CLAIM-1692 (Active) gives the mark of the misalignment: a provider
+- [CLAIM-1692](../claims.d/CLAIM-1692.md) (Active) gives the mark of the misalignment: a provider
   whose measured use grows with the dependence it reproduces. It says
   what an unaligned provider looks like, not whether one can be aligned.
-- CLAIM-1334 (Active) names a safeguard, keeping the authority to define
+- [CLAIM-1334](../claims.d/CLAIM-1334.md) (Active) names a safeguard, keeping the authority to define
   success apart from the authority to pursue it; whether it suffices
   where payment is per unit is part of this question.
-- CLAIM-1664 frames alignment as an organizational problem that precedes
+- [CLAIM-1664](../claims.d/CLAIM-1664.md) frames alignment as an organizational problem that precedes
   AI, of which this would be an instance.
-- QUESTION-461 asks when an organization's dependence on those it
+- [QUESTION-461](QUESTION-461.md) asks when an organization's dependence on those it
   subordinates becomes their authority over it; a confined population is
   a limiting case of it.
 
-CASE-tmptk933 (Mississippi's per-diem prisons) bears on it as an instance
+[CASE-tmptk933](../cases.d/CASE-tmptk933.md) (Mississippi's per-diem prisons) bears on it as an instance
 of the misalignment, not an answer.
 
 ## What would count as an answer

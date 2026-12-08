@@ -64,18 +64,18 @@ effective interventions."
 Several of the record's own results already have this form: each names a
 mechanism of persistence and a remedy that acts on it.
 
-- CLAIM-342 (Active): what keeps a judgement–observation loop from
+- [CLAIM-342](CLAIM-342.md) (Active): what keeps a judgement–observation loop from
   confirming itself is evidence whose arrival or scoring does not pass
   through the interpretation it tests.
-- CLAIM-1202 (Active): in the two-institution model, informational
+- [CLAIM-1202](CLAIM-1202.md) (Active): in the two-institution model, informational
   independence does not prevent capture while a resource channel runs,
   and a return channel too weak to close the loop does. This is A's
   regulator example in a model: changing who reads the evidence leaves
   the loop.
-- CLAIM-502 (Active): leave-one-out delegation removes the recycling of
-  authority without removing delegation. CLAIM-282 (Active) is the
+- [CLAIM-502](CLAIM-502.md) (Active): leave-one-out delegation removes the recycling of
+  authority without removing delegation. [CLAIM-282](CLAIM-282.md) (Active) is the
   symptom-level remedy that fails, a ban on self-grants.
-- CLAIM-1918: a replacement source of funding that depends on the
+- [CLAIM-1918](CLAIM-1918.md): a replacement source of funding that depends on the
   discretion of those the capability scrutinizes reproduces the dependence
   it was meant to end.
 

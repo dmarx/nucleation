@@ -15,8 +15,8 @@ summary: >-
   2026-12-08), after its taxonomy of nine mechanisms: "An important
   research question would be whether their coupling produces
   qualitatively different organizational regimes." The record keeps
-  mechanisms apart in its own design (CLAIM-1429) and codes them
-  separately in a planned comparison (LEAD-306); no question asks whether
+  mechanisms apart in its own design ([CLAIM-1429](../claims.d/CLAIM-1429.md)) and codes them
+  separately in a planned comparison ([LEAD-306](../leads.d/LEAD-306.md)); no question asks whether
   their coupling changes the regime. The wording is A's (ChatGPT, in the
   exchange "Academic Research on Prisons").
 ---
@@ -53,20 +53,20 @@ provider) no longer works because another mechanism blocks it.
 "Qualitatively different" is undefined in A4. An answer needs a
 criterion of regime, such as which correction routes remain open, and a
 comparison of institutions with one mechanism and with several, coded
-separately as LEAD-306 codes them.
+separately as [LEAD-306](../leads.d/LEAD-306.md) codes them.
 
 ## Where the record stands
 
-- CLAIM-1443's three stages, which need not come in order or all occur,
+- [CLAIM-1443](../claims.d/CLAIM-1443.md)'s three stages, which need not come in order or all occur,
   are a coarser version of the same question: whether reaching
   constitutional capture makes a regime different in kind from objective
   displacement alone. The claim does not say.
-- CLAIM-1429 holds that Luria keeps apart, as separate mechanisms, what
+- [CLAIM-1429](../claims.d/CLAIM-1429.md) holds that Luria keeps apart, as separate mechanisms, what
   misaligned institutions couple; it is a design response that presumes
   coupling matters.
 - The credit rating and for-profit college cases filed from A4
-  (CASE-tmpjjvty, CASE-tmpoy3g4) each show two mechanisms in one
+  ([CASE-tmpjjvty](../cases.d/CASE-tmpjjvty.md), [CASE-tmpoy3g4](../cases.d/CASE-tmpoy3g4.md)) each show two mechanisms in one
   institution, instances rather than tests.
-- The conversion thesis filed from A4 §III (CLAIM-tmpjf4m6) bears on it:
+- The conversion thesis filed from A4 §III ([CLAIM-tmpjf4m6](../claims.d/CLAIM-tmpjf4m6.md)) bears on it:
   if the pathology is conversion between kinds of authority, coupling
   across kinds is what would make a regime different.

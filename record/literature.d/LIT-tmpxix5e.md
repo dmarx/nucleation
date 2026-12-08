@@ -35,10 +35,10 @@ summary: >-
   changes citizens' later political capabilities; A builds on it a
   second feedback, more coercive authority, less capacity to contest it,
   weaker accountability, more entrenchment. Unverified until read. It
-  bears on CLAIM-445, whose self-maintaining regime shifts the
+  bears on [CLAIM-445](../claims.d/CLAIM-445.md), whose self-maintaining regime shifts the
   capacities of its constituents, and on the loop A3 proposes, that
   incarceration weakens the capacity to contest incarceration, which no
-  entry yet holds as its own claim; beside CLAIM-1443, on optimization
+  entry yet holds as its own claim; beside [CLAIM-1443](../claims.d/CLAIM-1443.md), on optimization
   eroding its evaluators.
 ---
 
@@ -59,7 +59,7 @@ institutional trust and expectations of governmental responsiveness, that
 is, how exercising state authority changes citizens' later political
 capabilities; A builds on it a second feedback, more coercive authority,
 less capacity to contest it, weaker accountability, more entrenchment. It
-bears on CLAIM-445, whose self-maintaining regime shifts the capacities of
+bears on [CLAIM-445](../claims.d/CLAIM-445.md), whose self-maintaining regime shifts the capacities of
 its constituents, and on the loop A3 proposes, that incarceration weakens
 the capacity to contest incarceration, which no entry yet holds as its own
-claim; beside CLAIM-1443, on optimization eroding its evaluators.
+claim; beside [CLAIM-1443](../claims.d/CLAIM-1443.md), on optimization eroding its evaluators.

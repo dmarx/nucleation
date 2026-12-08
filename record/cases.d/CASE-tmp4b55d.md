@@ -2,7 +2,7 @@
 status: Proposed
 status_note: >-
   A's report of the Department of Justice's 2015 investigation
-  (LIT-tmpqegeg), registered and not read; the feedback A draws from it is
+  ([LIT-tmpqegeg](../literature.d/LIT-tmpqegeg.md)), registered and not read; the feedback A draws from it is
   unverified until the report is read.
 title: "Ferguson's policing financed by its own fines and fees"
 statement: >-
@@ -55,18 +55,18 @@ enforcement." The investigation "also documented unconstitutional
 practices and the use of warrants to enforce payment, burdening residents
 subject to the system." A's summary line: "The relevant unit of analysis
 is organizational self-reproduction, not public versus private
-ownership." The source is LIT-tmpqegeg.
+ownership." The source is [LIT-tmpqegeg](../literature.d/LIT-tmpqegeg.md).
 
 ## What it can show
 
 Documented, so a specimen of revenue dependence on enforcement as the
 report describes it. It illustrates:
 
-- **CLAIM-1287**: an institution whose discipline depends on a state its
+- **[CLAIM-1287](../claims.d/CLAIM-1287.md)**: an institution whose discipline depends on a state its
   own actions change values weakening that discipline, "with no change in
   the character of those who run it". Here the dependence runs through
   the budget, not through private profit, which is A's point.
-- **CLAIM-445**: a regime becomes self-maintaining when what it authorizes
+- **[CLAIM-445](../claims.d/CLAIM-445.md)**: a regime becomes self-maintaining when what it authorizes
   shifts "the capacities of its constituents" in its favour; the residents
   burdened by fines and warrants are those constituents.
 

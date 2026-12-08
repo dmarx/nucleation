@@ -105,12 +105,12 @@ second criterion beside answerability. No change to the claim.
 
 **A4 §IV, capability beside answerability.** "The thesis would be too
 broad if it treated every self-reinforcing institution as pathological."
-A cites Campbell (2003, LIT-tmpbcxau,
+A cites Campbell (2003, [LIT-tmpbcxau](../literature.d/LIT-tmpbcxau.md),
 registered, unread): Social Security "helped develop the political
 participation of senior citizens, including people with relatively
 limited incomes. This political participation in turn helped sustain the
 program." That is filed as a case illustrating this claim,
-CASE-tmp8nltq. A's conclusion, "Neither the presence of a positive
+[CASE-tmp8nltq](../cases.d/CASE-tmp8nltq.md). A's conclusion, "Neither the presence of a positive
 feedback loop nor the durability of an institution establishes capture",
 is this claim's "durable without becoming sovereign". But A's criterion
 is not answerability: "The important distinction is what happens to the
@@ -123,18 +123,18 @@ rule, the entry of rivals or the adjudication of challenges. A's
 criterion is a property of the constituents: whether their capacity to
 evaluate and contest grows or withers. An authority can leave all three
 powers open while those entitled to use them lose the capacity to (the
-divergence TERM-248's body names, where an institution "can formally
+divergence [TERM-248](../terms.d/TERM-248.md)'s body names, where an institution "can formally
 reserve ultimate authority to its members while its practical
 organization leaves them unable to use it");
 and constituents can grow more capable while the authority holds the
 adjudication of challenges against itself. A's criterion is the
-developmental side, close to CLAIM-1355's commensurate development and to
-TERM-180's constitutional capabilities; answerability is the structural
+developmental side, close to [CLAIM-1355](CLAIM-1355.md)'s commensurate development and to
+[TERM-180](../terms.d/TERM-180.md)'s constitutional capabilities; answerability is the structural
 side. The filer reads them as joint conditions of a healthy cycle, not
 rivals. Whether to add the capability criterion to the statement, or to
 file it as a claim that complements this one, waits on the owner.
 
-**A5 §4.4, Fox's voice and teeth.** A reads Fox (2015, LIT-tmp1d9s7,
+**A5 §4.4, Fox's voice and teeth.** A reads Fox (2015, [LIT-tmp1d9s7](../literature.d/LIT-tmp1d9s7.md),
 registered, unread), "Social Accountability: What Does the Evidence
 Really Say?", as "the closest empirical-policy literature to Nucleation's
 idea of healthy endorsement cycles", quoting "Voice needs teeth to have

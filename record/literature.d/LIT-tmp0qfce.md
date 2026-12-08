@@ -39,7 +39,7 @@ summary: >-
   exchange "Academic Research on Prisons" (ChatGPT, 2026-12-08). A5 §1.5:
   it examines normalization of deviance across high-risk industries, the
   process by which an uneventful departure from a standard becomes
-  evidence that the departure was acceptable. It bears on CLAIM-1443
+  evidence that the departure was acceptable. It bears on [CLAIM-1443](../claims.d/CLAIM-1443.md)
   (optimization turns pathological by eroding its evaluators). What the
   source says of the work is unverified until read.
 ---
@@ -56,6 +56,6 @@ Nejc Sedlar, Amy Irwin, Douglas S. Martin and Ruby Roberts (2023), Journal of Sa
 
 Deferred: registered from A5 of the exchange "Academic Research on Prisons"
 and not read, pending the owner's choice of which to read; unread, it grounds
-nothing. It bears on CLAIM-1443 (optimization turns pathological by eroding
+nothing. It bears on [CLAIM-1443](../claims.d/CLAIM-1443.md) (optimization turns pathological by eroding
 its evaluators). The summary gives what A5 says of the work, unverified until
 read.

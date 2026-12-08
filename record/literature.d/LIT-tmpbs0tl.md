@@ -34,9 +34,9 @@ summary: >-
   incarceration provided. A3 reads it through the endorsement-cycle frame:
   the disciplinary record that justifies continued incarceration is partly
   produced by the institution paid for it. Unverified until read. It bears
-  on CLAIM-404 (governing an organization through its evidence),
-  CLAIM-1443 (optimization eroding its evaluators), CLAIM-1692 (a provider
-  growing more valuable by utilization) and CLAIM-1334.
+  on [CLAIM-404](../claims.d/CLAIM-404.md) (governing an organization through its evidence),
+  [CLAIM-1443](../claims.d/CLAIM-1443.md) (optimization eroding its evaluators), [CLAIM-1692](../claims.d/CLAIM-1692.md) (a provider
+  growing more valuable by utilization) and [CLAIM-1334](../claims.d/CLAIM-1334.md).
 ---
 
 # LIT-tmpbs0tl: Impacts of Private Prison Contracting on Inmate Time Served and Recidivism
@@ -51,6 +51,6 @@ Mukherjee (2021), American Economic Journal: Economic Policy 13(2), 408-438. doi
 
 Deferred, unread, pending the owner's choice of which to read. Unread, it
 grounds nothing. Named in the exchange "Academic Research on Prisons", A1,
-A2 and A3; it bears on CLAIM-404 (governing an organization through its
-evidence), CLAIM-1443 (optimization eroding its evaluators), CLAIM-1692 (a
-provider growing more valuable by utilization) and CLAIM-1334.
+A2 and A3; it bears on [CLAIM-404](../claims.d/CLAIM-404.md) (governing an organization through its
+evidence), [CLAIM-1443](../claims.d/CLAIM-1443.md) (optimization eroding its evaluators), [CLAIM-1692](../claims.d/CLAIM-1692.md) (a
+provider growing more valuable by utilization) and [CLAIM-1334](../claims.d/CLAIM-1334.md).

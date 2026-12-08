@@ -32,8 +32,8 @@ summary: >-
   inside publicly operated prisons shift financial burdens onto
   incarcerated people and their families, so that commercialization
   reaches well beyond the share held in private facilities. Unverified
-  until read. It bears on CLAIM-1692 (a provider growing more valuable by
-  utilization as its relation grows less empowering) and CLAIM-1942 (a
+  until read. It bears on [CLAIM-1692](../claims.d/CLAIM-1692.md) (a provider growing more valuable by
+  utilization as its relation grows less empowering) and [CLAIM-1942](../claims.d/CLAIM-1942.md) (a
   healthy cycle can be unjust toward those outside it).
 ---
 
@@ -49,6 +49,6 @@ Swanson and Katzenstein (2021), Perspectives on Politics 19(4), 1247-1257. doi: 
 
 Deferred, unread, pending the owner's choice of which to read. Unread, it
 grounds nothing. Named in the exchange "Academic Research on Prisons", A1;
-it bears on CLAIM-1692 (a provider growing more valuable by utilization as
-its relation grows less empowering) and CLAIM-1942 (a healthy cycle can be
+it bears on [CLAIM-1692](../claims.d/CLAIM-1692.md) (a provider growing more valuable by utilization as
+its relation grows less empowering) and [CLAIM-1942](../claims.d/CLAIM-1942.md) (a healthy cycle can be
 unjust toward those outside it).

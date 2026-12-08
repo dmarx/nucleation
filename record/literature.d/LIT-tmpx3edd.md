@@ -34,7 +34,7 @@ summary: >-
   and incentive contracts to its framework: a technical challenge to the
   original model's robustness from within the same economic tradition;
   first in A2's suggested reading order. Unverified until read. It bears
-  on CLAIM-1334 (what a governing metric allocates), as the economic line
+  on [CLAIM-1334](../claims.d/CLAIM-1334.md) (what a governing metric allocates), as the economic line
   the record's account of disconnected incentives is set against.
 ---
 
@@ -50,5 +50,5 @@ Schmitz (2023), European Economic Review 157, 104511. doi: 10.1016/j.euroecorev.
 
 Deferred, unread, pending the owner's choice of which to read. Unread, it
 grounds nothing. Named in the exchange "Academic Research on Prisons", A2;
-it bears on CLAIM-1334 (what a governing metric allocates), as the economic
+it bears on [CLAIM-1334](../claims.d/CLAIM-1334.md) (what a governing metric allocates), as the economic
 line the record's account of disconnected incentives is set against.

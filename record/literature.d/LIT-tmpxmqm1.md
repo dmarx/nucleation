@@ -34,9 +34,9 @@ summary: >-
   commercial institutions reorganize scientific evaluation; A calls it a
   potential theoretical precursor, capture operating upstream of
   evaluation, through the production of evidence. Unverified until read.
-  It bears on CLAIM-445 (a regime shifting the evidence by which it is
-  judged), CLAIM-404 (governing an organization through its evidence)
-  and CLAIM-1443 (optimization eroding its evaluators).
+  It bears on [CLAIM-445](../claims.d/CLAIM-445.md) (a regime shifting the evidence by which it is
+  judged), [CLAIM-404](../claims.d/CLAIM-404.md) (governing an organization through its evidence)
+  and [CLAIM-1443](../claims.d/CLAIM-1443.md) (optimization eroding its evaluators).
 ---
 
 # LIT-tmpxmqm1: The Science for Profit Model—How and why corporations influence science and the use of science in policy and practice
@@ -56,6 +56,6 @@ which corporations across eight sectors influence science and its use, and
 to offer a cross-industry account of how commercial institutions reorganize
 scientific evaluation; A calls it a potential theoretical precursor, capture
 operating upstream of evaluation, through the production of evidence. It
-bears on CLAIM-445 (a regime shifting the evidence by which it is judged),
-CLAIM-404 (governing an organization through its evidence) and CLAIM-1443
+bears on [CLAIM-445](../claims.d/CLAIM-445.md) (a regime shifting the evidence by which it is judged),
+[CLAIM-404](../claims.d/CLAIM-404.md) (governing an organization through its evidence) and [CLAIM-1443](../claims.d/CLAIM-1443.md)
 (optimization eroding its evaluators).

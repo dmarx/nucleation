@@ -2,9 +2,9 @@
 status: Proposed
 status_note: >-
   Reported, not read: A names the Perspectives on Politics paper
-  (LIT-tmpa3nv6, Deferred) and gives its finding in one sentence. That
+  ([LIT-tmpa3nv6](../literature.d/LIT-tmpa3nv6.md), Deferred) and gives its finding in one sentence. That
   the payers cannot exit and are not party to the contract is the
-  assistant's premise, the step that makes it an instance of CLAIM-690.
+  assistant's premise, the step that makes it an instance of [CLAIM-690](../claims.d/CLAIM-690.md).
 title: 'Captive-market services inside public prisons'
 statement: >-
   Inside publicly operated prisons, commercial providers of
@@ -56,7 +56,7 @@ construction and maintenance", "Electronic ankle monitoring",
 A names a paper in *Perspectives on Politics* (its title is dropped from
 A's text and survives in the turn's link list: "Turning Over the Keys:
 Public Prisons, Private Equity, and the Normalization of Markets Behind
-Bars", registered as LIT-tmpa3nv6) which "examines how commercial
+Bars", registered as [LIT-tmpa3nv6](../literature.d/LIT-tmpa3nv6.md)) which "examines how commercial
 arrangements within publicly operated prisons can shift financial
 burdens onto incarcerated people and their families", and concludes:
 "Under this broader understanding, the commercialization of
@@ -69,7 +69,7 @@ monitoring, detention and labor aside.
 
 ## What it can show
 
-The assistant's reading (Claude, in this session). CLAIM-690 holds that
+The assistant's reading (Claude, in this session). [CLAIM-690](../claims.d/CLAIM-690.md) holds that
 what sorts a dependence is who controls the terms on which it is met,
 exit, renegotiation and the conditions of supply, not its magnitude.
 Here the terms are set between the prison and the provider; the people

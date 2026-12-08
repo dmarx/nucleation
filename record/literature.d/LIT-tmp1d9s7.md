@@ -36,8 +36,8 @@ summary: >-
   reinforcing capacities in civil society and the state ("Voice needs
   teeth to have bite"), and reviews mixed evidence suggesting more promise
   from coordinated strategies than isolated information interventions. It
-  bears on CLAIM-1943, on when an endorsement cycle's authority stays
-  answerable to the processes it derives from, and CLAIM-1940 (Proposed),
+  bears on [CLAIM-1943](../claims.d/CLAIM-1943.md), on when an endorsement cycle's authority stays
+  answerable to the processes it derives from, and [CLAIM-1940](../claims.d/CLAIM-1940.md) (Proposed),
   which A5 relates to "reciprocal individuation". What the source says of
   the work is unverified until read.
 ---
@@ -56,7 +56,7 @@ Jonathan Fox (2015), World Development 72, 346-361.
 
 Deferred: registered from A5 of the exchange "Academic Research on Prisons"
 and not read, pending the owner's choice of which to read; unread, it grounds
-nothing. It bears on CLAIM-1943, on when an endorsement cycle's authority
-stays answerable to the processes it derives from, and CLAIM-1940 (Proposed),
+nothing. It bears on [CLAIM-1943](../claims.d/CLAIM-1943.md), on when an endorsement cycle's authority
+stays answerable to the processes it derives from, and [CLAIM-1940](../claims.d/CLAIM-1940.md) (Proposed),
 which A5 relates to "reciprocal individuation". The summary gives what A5 says
 of the work, unverified until read.

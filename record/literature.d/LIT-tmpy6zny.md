@@ -35,8 +35,8 @@ summary: >-
   (ChatGPT, 2026-12-08). A5 §2.1: it distinguishes maintenance, resistance
   and recovery resilience, and its exploratory comparative analysis shows
   how hard it is to identify factors that reliably explain recovery. It
-  bears on CLAIM-1211 (emergency regimes are cheaper to enter than leave)
-  and CLAIM-445 (protective regimes become self-maintaining), and the
+  bears on [CLAIM-1211](../claims.d/CLAIM-1211.md) (emergency regimes are cheaper to enter than leave)
+  and [CLAIM-445](../claims.d/CLAIM-445.md) (protective regimes become self-maintaining), and the
   distinction the exchange draws between preventing, detecting and
   reversing capture. What the source says of the work is unverified until
   read.
@@ -54,7 +54,7 @@ Aurel Croissant and Lars Pelke (2025), Political Studies 74(3), 901-928 (2026 is
 
 Deferred: registered from A5 of the exchange "Academic Research on Prisons"
 and not read, pending the owner's choice of which to read; unread, it grounds
-nothing. It bears on CLAIM-1211 (emergency regimes are cheaper to enter than
-leave) and CLAIM-445 (protective regimes become self-maintaining), and the
+nothing. It bears on [CLAIM-1211](../claims.d/CLAIM-1211.md) (emergency regimes are cheaper to enter than
+leave) and [CLAIM-445](../claims.d/CLAIM-445.md) (protective regimes become self-maintaining), and the
 distinction the exchange draws between preventing, detecting and reversing
 capture. The summary gives what A5 says of the work, unverified until read.

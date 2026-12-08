@@ -115,18 +115,18 @@ Two things in it bear on this claim. Both are the assistant's reading
    asks whether the organization recognizes the standing of those
    "affected by it", which includes outsiders, so on A6's definition the
    cartel is not healthy. A6 uses "health" for health and justice
-   together, where this claim and CLAIM-1943 use it for the answerability
+   together, where this claim and [CLAIM-1943](CLAIM-1943.md) use it for the answerability
    of the cycle's authority. A6 does not say that it departs from the
    record here. The record has two senses of "institutional health" and
-   should keep them apart. A DISTINCTION between cycle health (CLAIM-1943)
+   should keep them apart. A DISTINCTION between cycle health ([CLAIM-1943](CLAIM-1943.md))
    and A6's institutional health would do it. It is not filed here, and it
    waits on the owner.
-2. **"Relational adequacy" repeats CLAIM-1940's wording without credit.**
-   CLAIM-1940's statement requires "that the developing organization
+2. **"Relational adequacy" repeats [CLAIM-1940](CLAIM-1940.md)'s wording without credit.**
+   [CLAIM-1940](CLAIM-1940.md)'s statement requires "that the developing organization
    recognize the independently justified standing of those who
    constitute, sustain and are affected by it". A6's "recognize the
    legitimate standing of those who constitute, sustain and are affected
-   by it" is the same clause, given as A's own proposal. CLAIM-1940 makes
+   by it" is the same clause, given as A's own proposal. [CLAIM-1940](CLAIM-1940.md) makes
    it a demand of justice, not a part of health, which is this claim's
    split again.
 

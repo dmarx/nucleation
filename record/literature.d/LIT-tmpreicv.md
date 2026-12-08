@@ -33,7 +33,7 @@ summary: >-
   is associated with significantly higher recidivism than all three, and
   the costs of later offending negate its short-term savings over
   nonprofit management, separating privatization from profit maximization.
-  Unverified until read. It bears on CLAIM-1334 and CLAIM-1692 (a provider
+  Unverified until read. It bears on [CLAIM-1334](../claims.d/CLAIM-1334.md) and [CLAIM-1692](../claims.d/CLAIM-1692.md) (a provider
   growing more valuable by utilization).
 ---
 
@@ -49,5 +49,5 @@ Bayer and Pozen (2005), The Journal of Law and Economics 48(2), 549-589. doi: 10
 
 Deferred, unread, pending the owner's choice of which to read. Unread, it
 grounds nothing. Named in the exchange "Academic Research on Prisons", A2;
-it bears on CLAIM-1334 and CLAIM-1692 (a provider growing more valuable by
+it bears on [CLAIM-1334](../claims.d/CLAIM-1334.md) and [CLAIM-1692](../claims.d/CLAIM-1692.md) (a provider growing more valuable by
 utilization).

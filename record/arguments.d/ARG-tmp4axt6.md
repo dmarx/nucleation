@@ -2,7 +2,7 @@
 status: Proposed
 status_note: >-
   Turns on who records the disciplinary violations, which A does not say;
-  to be checked when Mukherjee (LIT-tmpbs0tl) is read.
+  to be checked when Mukherjee ([LIT-tmpbs0tl](../literature.d/LIT-tmpbs0tl.md)) is read.
 title: 'The Mississippi per-diem prisons, as an instance, show one controller holding the power to pursue a metric and part of the power to define it'
 statement: >-
   The Mississippi per-diem prisons (CASE-tmptk933) are evidence for
@@ -27,12 +27,12 @@ line:
 - dependence-and-domination
 summary: >-
   A support judgement made when the exchange "Academic Research on Prisons" (ChatGPT, 2026-12-08) was filed: the per-diem
-  case is named as an instance of CLAIM-1334 in the claim's dated note,
-  and the step it turns on is the assistant's, not A's. CLAIM-1334's
-  standing lives on CLAIM-1334 and does not depend on this case. The
+  case is named as an instance of [CLAIM-1334](../claims.d/CLAIM-1334.md) in the claim's dated note,
+  and the step it turns on is the assistant's, not A's. [CLAIM-1334](../claims.d/CLAIM-1334.md)'s
+  standing lives on [CLAIM-1334](../claims.d/CLAIM-1334.md) and does not depend on this case. The
   wording is the assistant's (Claude, in this session).
 ---
-<!-- inactive-ok-file: CASE-tmptk933 LIT-tmpbs0tl — new or Deferred; the case argued from and the unread study it reports -->
+<!-- inactive-ok-file: CASE-tmptk933 — new or Deferred; the case argued from and the unread study it reports -->
 
 # ARG-tmp4axt6: The Mississippi per-diem prisons, as an instance, show one controller holding the power to pursue a metric and part of the power to define it
 
@@ -46,7 +46,7 @@ supposed to constitute evidence justifying continued incarceration. But it
 is partly produced by the institution that receives revenue from continued
 incarceration."
 
-CLAIM-1334: a governing metric allocates two powers, to make processes
+[CLAIM-1334](../claims.d/CLAIM-1334.md): a governing metric allocates two powers, to make processes
 legible and to decide what follows; "keeping the authority to define
 success apart from the authority to pursue it" is a safeguard. Here the
 quantity pursued is days held, and the conduct record is part of what

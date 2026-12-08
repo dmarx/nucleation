@@ -34,9 +34,9 @@ summary: >-
   differences in payments; A parallels it with private prisons, the
   insurer taking part in producing the records that set its revenue, and
   notes that more intensive coding can also find real conditions.
-  Unverified until read. It bears on CLAIM-445 (a regime shifting the
-  evidence by which it is judged), CLAIM-404 (governing an organization
-  through its evidence) and CLAIM-1334 (separating the authority to
+  Unverified until read. It bears on [CLAIM-445](../claims.d/CLAIM-445.md) (a regime shifting the
+  evidence by which it is judged), [CLAIM-404](../claims.d/CLAIM-404.md) (governing an organization
+  through its evidence) and [CLAIM-1334](../claims.d/CLAIM-1334.md) (separating the authority to
   define success from the authority to pursue it).
 ---
 
@@ -57,6 +57,6 @@ intensity between Medicare Advantage and traditional Medicare, with
 associated differences in payments; A parallels it with private prisons, the
 insurer taking part in producing the records that set its revenue, and notes
 that more intensive coding can also find real conditions. It bears on
-CLAIM-445 (a regime shifting the evidence by which it is judged), CLAIM-404
-(governing an organization through its evidence) and CLAIM-1334 (separating
+[CLAIM-445](../claims.d/CLAIM-445.md) (a regime shifting the evidence by which it is judged), [CLAIM-404](../claims.d/CLAIM-404.md)
+(governing an organization through its evidence) and [CLAIM-1334](../claims.d/CLAIM-1334.md) (separating
 the authority to define success from the authority to pursue it).

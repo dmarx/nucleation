@@ -29,9 +29,9 @@ summary: >-
   A4 §I.7 of the exchange "Academic Research on Prisons" (ChatGPT,
   2026-12-08), on the owner's U4: "apply your candidate thesis to identify
   additional cases that illustrate it". The record held the general claim
-  (CLAIM-673) and no case of procurement. A asks whether "delegating the
+  ([CLAIM-673](../claims.d/CLAIM-673.md)) and no case of procurement. A asks whether "delegating the
   performance of a capability also erodes the capacity to govern that
-  capability", which CLAIM-673 already answers in the record's terms. The
+  capability", which [CLAIM-673](../claims.d/CLAIM-673.md) already answers in the record's terms. The
   GAO reports are not registered. The wording is A's (ChatGPT, in the
   exchange "Academic Research on Prisons").
 ---
@@ -66,11 +66,11 @@ without requiring deceptive evaluation."
 Documented, so a specimen of dependence built by delegation. It
 illustrates:
 
-- **CLAIM-673**: an arrangement that does the work through which a
+- **[CLAIM-673](../claims.d/CLAIM-673.md)**: an arrangement that does the work through which a
   collective's governing capacities are exercised can erode them. A's
   question, whether delegating performance erodes the capacity to govern,
   is that claim.
-- **CLAIM-462**: effectiveness can grow as correctability decays. The
+- **[CLAIM-462](../claims.d/CLAIM-462.md)**: effectiveness can grow as correctability decays. The
   contractor's excellence and the government's loss of the means to
   replace it are A's instance.
 

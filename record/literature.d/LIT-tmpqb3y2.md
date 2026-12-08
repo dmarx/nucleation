@@ -35,8 +35,8 @@ summary: >-
   "Academic Research on Prisons" (ChatGPT, 2026-12-08). A5 §2.1 lists it
   as research infrastructure for studying democratic resilience, in work
   that compares cases with similar deterioration and different outcomes.
-  It bears on CLAIM-1211 (emergency regimes are cheaper to enter than
-  leave) and CLAIM-445 (protective regimes become self-maintaining), and
+  It bears on [CLAIM-1211](../claims.d/CLAIM-1211.md) (emergency regimes are cheaper to enter than
+  leave) and [CLAIM-445](../claims.d/CLAIM-445.md) (protective regimes become self-maintaining), and
   the distinction the exchange draws between preventing, detecting and
   reversing capture. What the source says of the work is unverified until
   read.
@@ -54,7 +54,7 @@ Myles Williamson, Christopher Akor and Amanda B. Edgell (2024), Cambridge Univer
 
 Deferred: registered from A5 of the exchange "Academic Research on Prisons"
 and not read, pending the owner's choice of which to read; unread, it grounds
-nothing. It bears on CLAIM-1211 (emergency regimes are cheaper to enter than
-leave) and CLAIM-445 (protective regimes become self-maintaining), and the
+nothing. It bears on [CLAIM-1211](../claims.d/CLAIM-1211.md) (emergency regimes are cheaper to enter than
+leave) and [CLAIM-445](../claims.d/CLAIM-445.md) (protective regimes become self-maintaining), and the
 distinction the exchange draws between preventing, detecting and reversing
 capture. The summary gives what A5 says of the work, unverified until read.

@@ -343,7 +343,7 @@ answering the former does not resolve the latter." The wording is A's
 
 What it bears on here. This account's first clause, that the grounds of
 a restriction are kept apart from the authority to impose it, is
-CLAIM-737's: that a limit is warranted and that a given party may impose
+[CLAIM-737](../claims.d/CLAIM-737.md)'s: that a limit is warranted and that a given party may impose
 it are separate conclusions. A2's split is the same separation applied
 to who may exercise a coercive power rather than who may restrict one:
 that a private operator can deliver incarceration as well as, or better
@@ -351,16 +351,16 @@ than, a public one (the market-failure question) does not settle whether
 it may punish (the legitimacy question). A2 §3 puts the second in
 Dorfman and Harel's terms: "even if a private corporation could
 incarcerate people more cheaply, safely and effectively, would that
-establish its legitimate authority to punish them?" CLAIM-1949, that
+establish its legitimate authority to punish them?" [CLAIM-1949](../claims.d/CLAIM-1949.md), that
 effective influence can neither establish nor extinguish justified
 claims, is the near neighbour on the side of those governed.
 
 What it leaves open. A gives no criterion for which activities are
 inappropriate for markets, and defers to Dorfman and Harel, "The Case
 Against Privatization" (2013), registered Deferred and unread
-(LIT-tmp3s3je). That reading is the outside work that would ground the
+([LIT-tmp3s3je](../literature.d/LIT-tmp3s3je.md)). That reading is the outside work that would ground the
 second kind of critique; read, it would be a THEORY this account cites
-as support for the CLAIM-737 clause, in the way the version 2 readings
+as support for the [CLAIM-737](../claims.d/CLAIM-737.md) clause, in the way the version 2 readings
 support their components. A test the assistant proposes (Claude, in this
 session) for telling the two critiques apart: an objection of the first
 kind lapses if contracting were perfect and outcomes equal; one of the

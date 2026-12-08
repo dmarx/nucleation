@@ -31,10 +31,10 @@ line:
 summary: >-
   A support judgement made when the exchange "Academic Research on Prisons" (ChatGPT, 2026-12-08) was filed: A's
   application of alienated conferral to incarceration, which the
-  filing's dated note on CLAIM-1869 doubts. The verdict is on the
-  inference; CLAIM-1869's own standing lives on CLAIM-1869 and is
+  filing's dated note on [CLAIM-1869](../claims.d/CLAIM-1869.md) doubts. The verdict is on the
+  inference; [CLAIM-1869](../claims.d/CLAIM-1869.md)'s own standing lives on [CLAIM-1869](../claims.d/CLAIM-1869.md) and is
   untouched. What A adds beyond the claim, revenue financing influence
-  over later delegations, is held as CLAIM-445's political-institutional
+  over later delegations, is held as [CLAIM-445](../claims.d/CLAIM-445.md)'s political-institutional
   feedback. The wording is the assistant's (Claude, in this session).
 ---
 <!-- inactive-ok-file: CLAIM-1869 CASE-tmpr0hf2 CASE-tmptk933 — Proposed or new; the claim A applies and the two cases it is tested on -->
@@ -48,11 +48,11 @@ enforce laws. A commercial entity receives a delegation of some of that
 authority and can convert its exercise into private revenue." The revenue
 "can then support capabilities ... that potentially influence subsequent
 delegations of authority". A concludes that this "is the commercialization
-of the exercise of socially constituted power", an instance of CLAIM-1869,
+of the exercise of socially constituted power", an instance of [CLAIM-1869](../claims.d/CLAIM-1869.md),
 and that the compelled participation of the incarcerated makes it "an
 especially stark case of the separation between conferral and endorsement".
 
-CLAIM-1869 says a process can generate influence while another holds the
+[CLAIM-1869](../claims.d/CLAIM-1869.md) says a process can generate influence while another holds the
 authority to decide who receives it: the creator still confers influence on
 advertisers, but through a grant to the intermediary, so "what is
 appropriated is the creator's capacity to confer influence, not its
@@ -62,29 +62,29 @@ capacity to produce".
 
 **In what respect are the cases alike, and is it the respect the conclusion
 needs?** Both have an intermediary that earns from a relation another party
-constitutes (CASE-tmptk933: the operator paid per occupied bed). The
+constitutes ([CASE-tmptk933](../cases.d/CASE-tmptk933.md): the operator paid per occupied bed). The
 conclusion needs more: a party whose own work generates a conferral it
 could have directed, and whose capacity to direct it passes to the
 intermediary. Neither candidate in A3 is that party.
 
-**What relevant difference is there?** The polity grants (TERM-101): its
+**What relevant difference is there?** The polity grants ([TERM-101](../terms.d/TERM-101.md)): its
 delegation to the operator is the conferral, not an alienation of one. It
 would be alienated only where the delegation outruns the relation the
-polity maintains over it, and that is CLAIM-445's question, not this
+polity maintains over it, and that is [CLAIM-445](../claims.d/CLAIM-445.md)'s question, not this
 claim's. The confined person, the other candidate, contributes causally,
-but under TERM-103 conferral runs from "an intervention available to" the
+but under [TERM-103](../terms.d/TERM-103.md) conferral runs from "an intervention available to" the
 one who confers, and confinement is not the confined person's
-intervention. CASE-tmpr0hf2 holds that open as a boundary case; on its
+intervention. [CASE-tmpr0hf2](../cases.d/CASE-tmpr0hf2.md) holds that open as a boundary case; on its
 extraction reading the person confers nothing to alienate.
 
 **What transfers, and what does not?** The intermediary's position
-transfers, and with it CLAIM-1692's provider that gains by utilization as
+transfers, and with it [CLAIM-1692](../claims.d/CLAIM-1692.md)'s provider that gains by utilization as
 the relation empowers less. The alienation of a producer's capacity to
 confer does not. The loop from revenue to later delegations transfers too,
-but it is CLAIM-445's, which A3 does not cite.
+but it is [CLAIM-445](../claims.d/CLAIM-445.md)'s, which A3 does not cite.
 
 ## Verdict
 
 Rejected: the cases do not show alienated conferral in incarceration.
-CLAIM-1869 is neither weakened nor extended by this; its scope stays with
+[CLAIM-1869](../claims.d/CLAIM-1869.md) is neither weakened nor extended by this; its scope stays with
 conferral its producer could have withheld.

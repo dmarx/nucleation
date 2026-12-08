@@ -35,8 +35,8 @@ summary: >-
   between resource users and public infrastructure providers a determinant
   of institutional robustness, which A5 reads as bearing on delegation
   that progressively erodes constituents' capacity to govern delegated
-  functions. It bears on CLAIM-1692 (a provider can grow more valuable by
-  utilization as its relation grows less empowering) and CLAIM-1334 (a
+  functions. It bears on [CLAIM-1692](../claims.d/CLAIM-1692.md) (a provider can grow more valuable by
+  utilization as its relation grows less empowering) and [CLAIM-1334](../claims.d/CLAIM-1334.md) (a
   governing metric allocates two powers). What the source says of the work
   is unverified until read.
 ---
@@ -53,7 +53,7 @@ John M. Anderies, Marco A. Janssen and Elinor Ostrom (2004), Ecology and Society
 
 Deferred: registered from A5 of the exchange "Academic Research on Prisons"
 and not read, pending the owner's choice of which to read; unread, it grounds
-nothing. It bears on CLAIM-1692 (a provider can grow more valuable by
-utilization as its relation grows less empowering) and CLAIM-1334 (a governing
+nothing. It bears on [CLAIM-1692](../claims.d/CLAIM-1692.md) (a provider can grow more valuable by
+utilization as its relation grows less empowering) and [CLAIM-1334](../claims.d/CLAIM-1334.md) (a governing
 metric allocates two powers). The summary gives what A5 says of the work,
 unverified until read.

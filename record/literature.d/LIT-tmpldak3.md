@@ -31,8 +31,8 @@ summary: >-
   comparative studies, per the link text) finding savings generally small
   and unreliable and quality of confinement broadly comparable, with
   public prisons somewhat better on skills training and grievances.
-  Unverified until read. It bears on CLAIM-404 (governing an organization
-  through its evidence) and CLAIM-1334 (what a governing metric
+  Unverified until read. It bears on [CLAIM-404](../claims.d/CLAIM-404.md) (governing an organization
+  through its evidence) and [CLAIM-1334](../claims.d/CLAIM-1334.md) (what a governing metric
   allocates), as evidence on what the cost and quality comparisons can
   show.
 ---
@@ -49,6 +49,6 @@ Lundahl, Kunz, Brownell, Harris and Van Vleet (2009), Research on Social Work Pr
 
 Deferred, unread, pending the owner's choice of which to read. Unread, it
 grounds nothing. Named in the exchange "Academic Research on Prisons", A1;
-it bears on CLAIM-404 (governing an organization through its evidence) and
-CLAIM-1334 (what a governing metric allocates), as evidence on what the cost
+it bears on [CLAIM-404](../claims.d/CLAIM-404.md) (governing an organization through its evidence) and
+[CLAIM-1334](../claims.d/CLAIM-1334.md) (what a governing metric allocates), as evidence on what the cost
 and quality comparisons can show.

@@ -32,9 +32,9 @@ summary: >-
   comparing public and private performance: privatization alters the
   relation between citizens, institutions and collective responsibility,
   and could undermine democratic accountability even where measured
-  outcomes improve. Unverified until read. It bears on CLAIM-1943
-  (authority answerable to what it derives from), CLAIM-1942 (a healthy
-  cycle can be unjust toward those outside it) and CLAIM-404.
+  outcomes improve. Unverified until read. It bears on [CLAIM-1943](../claims.d/CLAIM-1943.md)
+  (authority answerable to what it derives from), [CLAIM-1942](../claims.d/CLAIM-1942.md) (a healthy
+  cycle can be unjust toward those outside it) and [CLAIM-404](../claims.d/CLAIM-404.md).
 ---
 
 # LIT-tmp9fb2h: Against Privatisation As Such
@@ -49,6 +49,6 @@ Dorfman and Harel (2016), Oxford Journal of Legal Studies 36(2), 400-427. doi: 1
 
 Deferred, unread, pending the owner's choice of which to read. Unread, it
 grounds nothing. Named in the exchange "Academic Research on Prisons", A2;
-it bears on CLAIM-1943 (authority answerable to what it derives from),
-CLAIM-1942 (a healthy cycle can be unjust toward those outside it) and
-CLAIM-404.
+it bears on [CLAIM-1943](../claims.d/CLAIM-1943.md) (authority answerable to what it derives from),
+[CLAIM-1942](../claims.d/CLAIM-1942.md) (a healthy cycle can be unjust toward those outside it) and
+[CLAIM-404](../claims.d/CLAIM-404.md).

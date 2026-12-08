@@ -35,8 +35,8 @@ summary: >-
   (2019)" (its link, in A3's link list, is this DOI): said to study
   struggles over the interpretive frameworks through which prison
   privatization is publicly evaluated. Unverified until read. It bears
-  on CLAIM-445 (a regime shifting the evidence by which it is judged)
-  and CLAIM-1334 (separating the authority to define success from the
+  on [CLAIM-445](../claims.d/CLAIM-445.md) (a regime shifting the evidence by which it is judged)
+  and [CLAIM-1334](../claims.d/CLAIM-1334.md) (separating the authority to define success from the
   authority to pursue it).
 ---
 
@@ -54,6 +54,6 @@ Deferred, pending the owner's choice of which to read. Unread, it grounds
 nothing. Named in A3 §6's table as "Brett Burkhardt (2019)" (its link, in
 A3's link list, is this DOI): said to study struggles over the interpretive
 frameworks through which prison privatization is publicly evaluated. It
-bears on CLAIM-445 (a regime shifting the evidence by which it is judged)
-and CLAIM-1334 (separating the authority to define success from the
+bears on [CLAIM-445](../claims.d/CLAIM-445.md) (a regime shifting the evidence by which it is judged)
+and [CLAIM-1334](../claims.d/CLAIM-1334.md) (separating the authority to define success from the
 authority to pursue it).

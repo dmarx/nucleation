@@ -30,8 +30,8 @@ summary: >-
   which ownership should rest with the party that values the public good
   more, moving the question from who has the strongest financial incentive
   to who values the social outcome. Unverified until read. It bears on
-  CLAIM-1334 (the authority to define success and to pursue it) and
-  CLAIM-1943 (authority answerable to what it derives from).
+  [CLAIM-1334](../claims.d/CLAIM-1334.md) (the authority to define success and to pursue it) and
+  [CLAIM-1943](../claims.d/CLAIM-1943.md) (authority answerable to what it derives from).
 ---
 
 # LIT-tmps75n3: Government Versus Private Ownership of Public Goods
@@ -46,5 +46,5 @@ Besley and Ghatak (2001), The Quarterly Journal of Economics 116(4), 1343-1372. 
 
 Deferred, unread, pending the owner's choice of which to read. Unread, it
 grounds nothing. Named in the exchange "Academic Research on Prisons", A2;
-it bears on CLAIM-1334 (the authority to define success and to pursue it)
-and CLAIM-1943 (authority answerable to what it derives from).
+it bears on [CLAIM-1334](../claims.d/CLAIM-1334.md) (the authority to define success and to pursue it)
+and [CLAIM-1943](../claims.d/CLAIM-1943.md) (authority answerable to what it derives from).

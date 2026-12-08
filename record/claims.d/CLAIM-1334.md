@@ -155,9 +155,9 @@ analogy, and it holds at the level of a record's entries only; no edge.
 
 ## Note of 2026-12-08: the exchange "Academic Research on Prisons", A1 §2 and A2 §2
 
-A new instance, filed as CASE-tmptk933 (which `illustrates` this claim):
+A new instance, filed as [CASE-tmptk933](../cases.d/CASE-tmptk933.md) (which `illustrates` this claim):
 per-diem private prisons in Mississippi, as A reports Mukherjee (2021),
-unread (LIT-tmpbs0tl). People held in them served about 90 more days,
+unread ([LIT-tmpbs0tl](../literature.d/LIT-tmpbs0tl.md)). People held in them served about 90 more days,
 erasing about half the savings of contracting, with "No clear change" in
 recidivism, and "The additional time served was associated with higher
 rates of disciplinary violations, which can affect eligibility for early
@@ -174,4 +174,4 @@ and part of the authority to define it. The step that the operator's own
 staff record the violations is not in A's text and waits on the reading.
 It needs no bad faith, as A says ("It does not, however, establish that
 every disciplinary violation was deliberately manufactured for profit");
-CLAIM-1287 is the record's reason. No change to this claim is proposed.
+[CLAIM-1287](CLAIM-1287.md) is the record's reason. No change to this claim is proposed.

@@ -36,9 +36,9 @@ summary: >-
   favour firefighting, its capabilities erode, and the beliefs that
   justified the allocation are reinforced; corrective capabilities may be
   disadvantaged by the ordinary allocation of resources, which can distort
-  the endorsement cycle. It bears on CLAIM-1443 (optimization turns
-  pathological by eroding its evaluators), CLAIM-1355 (governance can
-  improve and still fall behind what it governs) and CLAIM-1943 on
+  the endorsement cycle. It bears on [CLAIM-1443](../claims.d/CLAIM-1443.md) (optimization turns
+  pathological by eroding its evaluators), [CLAIM-1355](../claims.d/CLAIM-1355.md) (governance can
+  improve and still fall behind what it governs) and [CLAIM-1943](../claims.d/CLAIM-1943.md) on
   endorsement cycles. What the source says of the work is unverified until
   read.
 ---
@@ -55,7 +55,7 @@ Nelson P. Repenning and John D. Sterman (2002), Administrative Science Quarterly
 
 Deferred: registered from A5 of the exchange "Academic Research on Prisons"
 and not read, pending the owner's choice of which to read; unread, it grounds
-nothing. It bears on CLAIM-1443 (optimization turns pathological by eroding
-its evaluators), CLAIM-1355 (governance can improve and still fall behind what
-it governs) and CLAIM-1943 on endorsement cycles. The summary gives what A5
+nothing. It bears on [CLAIM-1443](../claims.d/CLAIM-1443.md) (optimization turns pathological by eroding
+its evaluators), [CLAIM-1355](../claims.d/CLAIM-1355.md) (governance can improve and still fall behind what
+it governs) and [CLAIM-1943](../claims.d/CLAIM-1943.md) on endorsement cycles. The summary gives what A5
 says of the work, unverified until read.

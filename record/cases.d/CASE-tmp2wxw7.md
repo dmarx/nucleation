@@ -1,7 +1,7 @@
 ---
 status: Proposed
 status_note: >-
-  A's report of Jung, Feldman and Carlin (2023, LIT-tmpeb6kz), registered
+  A's report of Jung, Feldman and Carlin (2023, [LIT-tmpeb6kz](../literature.d/LIT-tmpeb6kz.md)), registered
   and not read; A itself says the recursive mechanism "remains to be
   demonstrated".
 title: 'Medicare Advantage insurers shaping the diagnoses their payments are indexed to'
@@ -32,7 +32,7 @@ summary: >-
   A4 §I.8 of the exchange "Academic Research on Prisons" (ChatGPT,
   2026-12-08), on the owner's U4: "apply your candidate thesis to identify
   additional cases that illustrate it". The record held no case of risk
-  adjustment; the nearest construction is CASE-123, a party coming to
+  adjustment; the nearest construction is [CASE-123](CASE-123.md), a party coming to
   supply the evidence its regulator reads. The wording is A's (ChatGPT, in
   the exchange "Academic Research on Prisons").
 ---
@@ -53,7 +53,7 @@ medical needs":
 "Research has identified significant differences in coding intensity
 between Medicare Advantage and traditional Medicare, with associated
 differences in government payments." A's grounding is Jung, Feldman and
-Carlin (2023), LIT-tmpeb6kz. A pairs it with private incarceration
+Carlin (2023), [LIT-tmpeb6kz](../literature.d/LIT-tmpeb6kz.md). A pairs it with private incarceration
 ("Disciplinary records influence continued confinement" against
 "Diagnostic records influence reimbursement"), a column that rests on
 A3's claims about prisons. A's caution: "more intensive coding can also
@@ -66,7 +66,7 @@ recursive entrenchment mechanism remains to be demonstrated."
 ## What it can show
 
 Documented, so a specimen of a funded party influencing the evidence of
-its own need. It illustrates **CLAIM-445**: a regime becomes
+its own need. It illustrates **[CLAIM-445](../claims.d/CLAIM-445.md)**: a regime becomes
 self-maintaining when what it does shifts "the evidence used to judge its
 necessity". Here the evidence is the diagnostic record and the judgement
 is the payment.

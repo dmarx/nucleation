@@ -33,9 +33,9 @@ summary: >-
   rating inflation in structured products, the case's point being that
   evaluative authority becomes infrastructural authority once ratings
   are constitutive of regulatory eligibility. Unverified until read. It
-  bears on CLAIM-445 (a regime that comes to shape the conditions of its
-  own renewal), CLAIM-1202 (weak return channels prevent evaluator
-  capture) and CLAIM-1443 (optimization eroding its evaluators).
+  bears on [CLAIM-445](../claims.d/CLAIM-445.md) (a regime that comes to shape the conditions of its
+  own renewal), [CLAIM-1202](../claims.d/CLAIM-1202.md) (weak return channels prevent evaluator
+  capture) and [CLAIM-1443](../claims.d/CLAIM-1443.md) (optimization eroding its evaluators).
 ---
 
 # LIT-tmp72lx1: Markets: The Credit Rating Agencies
@@ -54,6 +54,6 @@ crisis, as academic grounding with Pagano and Volpin (2010): the two are
 said to document regulatory dependence, conflicts of interest and rating
 inflation in structured products, the case's point being that evaluative
 authority becomes infrastructural authority once ratings are constitutive of
-regulatory eligibility. It bears on CLAIM-445 (a regime that comes to shape
-the conditions of its own renewal), CLAIM-1202 (weak return channels prevent
-evaluator capture) and CLAIM-1443 (optimization eroding its evaluators).
+regulatory eligibility. It bears on [CLAIM-445](../claims.d/CLAIM-445.md) (a regime that comes to shape
+the conditions of its own renewal), [CLAIM-1202](../claims.d/CLAIM-1202.md) (weak return channels prevent
+evaluator capture) and [CLAIM-1443](../claims.d/CLAIM-1443.md) (optimization eroding its evaluators).

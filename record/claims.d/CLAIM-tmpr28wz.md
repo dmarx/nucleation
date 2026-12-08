@@ -27,7 +27,7 @@ bears_on:
 - QUESTION-tmptogsv
 status_note: >-
   The co-evolution is A's account of Carpenter and Moss (2014), registered
-  here unread (LIT-tmpco8dp); the record has no reading or case of a
+  here unread ([LIT-tmpco8dp](../literature.d/LIT-tmpco8dp.md)); the record has no reading or case of a
   safeguard displacing capture onto a new channel.
 summary: >-
   A5 §4.1 of the exchange "Academic Research on Prisons" (ChatGPT,
@@ -45,7 +45,7 @@ summary: >-
 
 ## The claim
 
-A5 §4.1, on Carpenter and Moss's edited volume (LIT-tmpco8dp, registered
+A5 §4.1, on Carpenter and Moss's edited volume ([LIT-tmpco8dp](../literature.d/LIT-tmpco8dp.md), registered
 Deferred on this branch): "One especially useful insight is that
 mechanisms of capture and mechanisms of prevention co-evolve. A safeguard
 can interrupt a particular influence channel while creating incentives to
@@ -69,18 +69,18 @@ anyone's adaptation.
 
 ## Where the record stands
 
-- CLAIM-1003 (Active) is the same shape for inquiry: an organization can
+- [CLAIM-1003](CLAIM-1003.md) (Active) is the same shape for inquiry: an organization can
   grow better at its established questions while becoming less able to
   formulate new ones, and the second loss is harder to detect because it
   leaves no recorded failure. This claim is that shape applied to capture.
-- CLAIM-1054 (Active): routine questioning can set a capability trap in
+- [CLAIM-1054](CLAIM-1054.md) (Active): routine questioning can set a capability trap in
   which the capacities only an unasked query needs are optimized away. A
   safeguard regime tested only against known mechanisms is such a routine
   family.
-- TERM-163 defines readiness for a *declared* family of future demands.
+- [TERM-163](../terms.d/TERM-163.md) defines readiness for a *declared* family of future demands.
   The capacity this claim names is for demands not yet declared, which
   the term leaves outside.
-- LEAD-218 would model early warning of declining corrective capacity, the
+- [LEAD-218](../leads.d/LEAD-218.md) would model early warning of declining corrective capacity, the
   measurement this claim says routine oversight lacks.
 
 ## What it does not say

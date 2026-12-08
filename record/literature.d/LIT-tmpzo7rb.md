@@ -38,9 +38,9 @@ summary: >-
   behaviour at one moment that change endogenously as a consequence of
   that behaviour, so that an institution's ordinary operation can alter
   the conditions supporting its own equilibrium and change which
-  arrangements are sustainable. It bears on CLAIM-445 (protective regimes
-  become self-maintaining), CLAIM-1443 (optimization turns pathological by
-  eroding its evaluators) and CLAIM-1355 (governance can improve and still
+  arrangements are sustainable. It bears on [CLAIM-445](../claims.d/CLAIM-445.md) (protective regimes
+  become self-maintaining), [CLAIM-1443](../claims.d/CLAIM-1443.md) (optimization turns pathological by
+  eroding its evaluators) and [CLAIM-1355](../claims.d/CLAIM-1355.md) (governance can improve and still
   fall behind what it governs). What the source says of the work is
   unverified until read.
 ---
@@ -57,7 +57,7 @@ Avner Greif and David D. Laitin (2004), American Political Science Review 98(4),
 
 Deferred: registered from A5 of the exchange "Academic Research on Prisons"
 and not read, pending the owner's choice of which to read; unread, it grounds
-nothing. It bears on CLAIM-445 (protective regimes become self-maintaining),
-CLAIM-1443 (optimization turns pathological by eroding its evaluators) and
-CLAIM-1355 (governance can improve and still fall behind what it governs). The
+nothing. It bears on [CLAIM-445](../claims.d/CLAIM-445.md) (protective regimes become self-maintaining),
+[CLAIM-1443](../claims.d/CLAIM-1443.md) (optimization turns pathological by eroding its evaluators) and
+[CLAIM-1355](../claims.d/CLAIM-1355.md) (governance can improve and still fall behind what it governs). The
 summary gives what A5 says of the work, unverified until read.

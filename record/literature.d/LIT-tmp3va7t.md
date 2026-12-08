@@ -30,8 +30,8 @@ summary: >-
   "Academic Research on Prisons" (ChatGPT, 2026-12-08), A1. In A1's list
   of books worth reading, a critical examination of the private prison
   industry, corporate power and the political economy of punishment.
-  Unverified until read. It bears on CLAIM-445 (protective regimes become
-  self-maintaining) and CLAIM-1202 (capture).
+  Unverified until read. It bears on [CLAIM-445](../claims.d/CLAIM-445.md) (protective regimes become
+  self-maintaining) and [CLAIM-1202](../claims.d/CLAIM-1202.md) (capture).
 ---
 
 # LIT-tmp3va7t: Punishment for Sale: Private Prisons, Big Business, and the Incarceration Binge
@@ -46,5 +46,5 @@ Selman and Leighton (2010), Rowman & Littlefield. doi: 10.5040/9798216385332.
 
 Deferred, unread, pending the owner's choice of which to read. Unread, it
 grounds nothing. Named in the exchange "Academic Research on Prisons", A1;
-it bears on CLAIM-445 (protective regimes become self-maintaining) and
-CLAIM-1202 (capture).
+it bears on [CLAIM-445](../claims.d/CLAIM-445.md) (protective regimes become self-maintaining) and
+[CLAIM-1202](../claims.d/CLAIM-1202.md) (capture).

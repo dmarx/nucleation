@@ -2,7 +2,7 @@
 status: Proposed
 status_note: >-
   A's report of two works the record has registered and not read
-  (LIT-tmp72lx1, LIT-tmp18zew); every fact here is unverified until they
+  ([LIT-tmp72lx1](../literature.d/LIT-tmp72lx1.md), [LIT-tmp18zew](../literature.d/LIT-tmp18zew.md)); every fact here is unverified until they
   are read.
 title: 'Credit rating agencies under issuer-pays and regulatory reliance'
 statement: >-
@@ -36,8 +36,8 @@ summary: >-
   A4 §I.1 of the exchange "Academic Research on Prisons" (ChatGPT,
   2026-12-08), on the owner's U4: "apply your candidate thesis to identify
   additional cases that illustrate it". The record held rating agencies
-  only as a named absence (CLAIM-1866's summary: "the record holds no
-  entry on it") and as a place to look in LEAD-244. A runs two mechanisms
+  only as a named absence ([CLAIM-1866](../claims.d/CLAIM-1866.md)'s summary: "the record holds no
+  entry on it") and as a place to look in [LEAD-244](../leads.d/LEAD-244.md). A runs two mechanisms
   together, regulatory embedding and the issuer-pays conflict. The wording
   is A's (ChatGPT, in the exchange "Academic Research on Prisons").
 ---
@@ -68,7 +68,7 @@ authority". And: "once ratings become constitutive of regulatory
 eligibility, the institution's position is no longer determined solely by
 the quality of its evaluations." Its summary line: "Evaluative authority
 becomes infrastructural authority." A's grounding is White (2010),
-LIT-tmp72lx1, and Pagano and Volpin (2010), LIT-tmp18zew, which "document
+[LIT-tmp72lx1](../literature.d/LIT-tmp72lx1.md), and Pagano and Volpin (2010), [LIT-tmp18zew](../literature.d/LIT-tmp18zew.md), which "document
 regulatory dependence, conflicts of interest and rating inflation in
 structured financial products".
 
@@ -77,29 +77,29 @@ structured financial products".
 Documented, so a specimen of the two mechanisms A names, as the works
 report them. It illustrates:
 
-- **CLAIM-1866**: evaluators paid by those they approve are rewarded for
+- **[CLAIM-1866](../claims.d/CLAIM-1866.md)**: evaluators paid by those they approve are rewarded for
   approval. The issuer-pays model is the familiar analogue that claim's
   summary says A did not name.
-- **CLAIM-1334**: a governing metric allocates the power to decide what
+- **[CLAIM-1334](../claims.d/CLAIM-1334.md)**: a governing metric allocates the power to decide what
   follows from what it makes legible. Once ratings decide eligibility,
   that second power is the rating's, apart from its accuracy.
 
 A says the case "is closely related to Nucleation's distinction between
 warranted trust and entrenched authority". No entry holds that
-distinction. The nearest are CLAIM-277 (trust as a regularity of earned
+distinction. The nearest are [CLAIM-277](../claims.d/CLAIM-277.md) (trust as a regularity of earned
 grants, where "the same loop entrenches whatever gained influence
-early"), CLAIM-406 (the loop "cannot tell perpetuated privilege from
-merited expertise") and CLAIM-1943 (answerability, not topology, tells a
+early"), [CLAIM-406](../claims.d/CLAIM-406.md) (the loop "cannot tell perpetuated privilege from
+merited expertise") and [CLAIM-1943](../claims.d/CLAIM-1943.md) (answerability, not topology, tells a
 healthy endorsement cycle from a captured one).
 
 Two mechanisms coupled in one institution, rule-embedding and the
-payer's conflict, make it an instance for QUESTION-tmpwc2c3; it does not
+payer's conflict, make it an instance for [QUESTION-tmpwc2c3](../questions.d/QUESTION-tmpwc2c3.md); it does not
 show that the coupling changed the regime.
 
 ## What it cannot show
 
 Which of the two mechanisms carries the recursive step A claims; A does
 not argue it. Nor does it separate capture from misplaced reliance: the
-note of 2026-12-08 on TERM-066 reads the evidence on rating agencies as
+note of 2026-12-08 on [TERM-066](../terms.d/TERM-066.md) reads the evidence on rating agencies as
 "misplaced reliance on an evaluator, not evaluation driven by the party
 evaluated". The case would need the works read to tell the two apart.

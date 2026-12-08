@@ -33,7 +33,7 @@ summary: >-
   32(1), 24-47. Named in the exchange "Academic Research on Prisons"
   (ChatGPT, 2026-12-08), A1. In A1's recidivism table, inconclusive
   evidence on post-release success. Unverified until read. It bears on
-  CLAIM-1334 (what a governing metric allocates), as evidence on whether
+  [CLAIM-1334](../claims.d/CLAIM-1334.md) (what a governing metric allocates), as evidence on whether
   private operation changes rehabilitation.
 ---
 
@@ -49,5 +49,5 @@ Kim (2019 online; 2022 issue), International Criminal Justice Review 32(1), 24-4
 
 Deferred, unread, pending the owner's choice of which to read. Unread, it
 grounds nothing. Named in the exchange "Academic Research on Prisons", A1;
-it bears on CLAIM-1334 (what a governing metric allocates), as evidence on
+it bears on [CLAIM-1334](../claims.d/CLAIM-1334.md) (what a governing metric allocates), as evidence on
 whether private operation changes rehabilitation.

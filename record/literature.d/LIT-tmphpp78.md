@@ -36,8 +36,8 @@ summary: >-
   the increase is concentrated in the two months after an opening; A says
   this suggests capacity and ownership can influence sentencing without
   showing that companies pressured judges. Unverified until read. It bears
-  on CLAIM-1692 (a provider growing more valuable by utilization) and
-  CLAIM-445 (protective regimes become self-maintaining).
+  on [CLAIM-1692](../claims.d/CLAIM-1692.md) (a provider growing more valuable by utilization) and
+  [CLAIM-445](../claims.d/CLAIM-445.md) (protective regimes become self-maintaining).
 ---
 
 # LIT-tmphpp78: Do Private Prisons Affect Criminal Sentencing?
@@ -52,5 +52,5 @@ Dippel and Poyker (2023), The Journal of Law and Economics 66(3), 511-534. doi: 
 
 Deferred, unread, pending the owner's choice of which to read. Unread, it
 grounds nothing. Named in the exchange "Academic Research on Prisons", A1;
-it bears on CLAIM-1692 (a provider growing more valuable by utilization) and
-CLAIM-445 (protective regimes become self-maintaining).
+it bears on [CLAIM-1692](../claims.d/CLAIM-1692.md) (a provider growing more valuable by utilization) and
+[CLAIM-445](../claims.d/CLAIM-445.md) (protective regimes become self-maintaining).

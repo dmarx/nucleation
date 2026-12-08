@@ -36,9 +36,9 @@ summary: >-
   student debt, as its academic grounding, with no finding stated; the
   case's claim is that an institution can preserve its apparent success
   while displacing the consequences of failure onto its intended
-  beneficiaries. Unverified until read. It bears on CLAIM-1692 (a
+  beneficiaries. Unverified until read. It bears on [CLAIM-1692](../claims.d/CLAIM-1692.md) (a
   provider can grow more valuable by utilization as its relation grows
-  less empowering) and CLAIM-445.
+  less empowering) and [CLAIM-445](../claims.d/CLAIM-445.md).
 ---
 
 # LIT-tmpk0ddp: Gainfully Employed? Assessing the Employment and Earnings of For-Profit College Students Using Administrative Data
@@ -56,5 +56,5 @@ nothing. Named in A4's fourth case, for-profit higher education and student
 debt, as its academic grounding, with no finding stated; the case's claim is
 that an institution can preserve its apparent success while displacing the
 consequences of failure onto its intended beneficiaries. It bears on
-CLAIM-1692 (a provider can grow more valuable by utilization as its relation
-grows less empowering) and CLAIM-445.
+[CLAIM-1692](../claims.d/CLAIM-1692.md) (a provider can grow more valuable by utilization as its relation
+grows less empowering) and [CLAIM-445](../claims.d/CLAIM-445.md).

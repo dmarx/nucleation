@@ -28,11 +28,11 @@ line:
 - distributed-agency
 summary: >-
   A support judgement made when the exchange "Academic Research on Prisons" (ChatGPT, 2026-12-08) was filed: A4 §I.5 likens
-  academic publishing to CLAIM-1869, and the case offers that and
-  CLAIM-277 as alternatives for the owner. This argument is alternative
+  academic publishing to [CLAIM-1869](../claims.d/CLAIM-1869.md), and the case offers that and
+  [CLAIM-277](../claims.d/CLAIM-277.md) as alternatives for the owner. This argument is alternative
   (a), narrowed to the one practice where the analogy holds; alternative
-  (b) is the plain illustrates link to CLAIM-277. CLAIM-1869's standing
-  lives on CLAIM-1869. The wording is the assistant's (Claude, in this
+  (b) is the plain illustrates link to [CLAIM-277](../claims.d/CLAIM-277.md). [CLAIM-1869](../claims.d/CLAIM-1869.md)'s standing
+  lives on [CLAIM-1869](../claims.d/CLAIM-1869.md). The wording is the assistant's (Claude, in this
   session).
 ---
 <!-- inactive-ok-file: CLAIM-1869 CASE-tmpcf5g7 — Proposed or new; the claim A likens the case to and the case itself -->
@@ -46,16 +46,16 @@ reviewing papers, citing publications and recognizing editorial
 judgments", and "Scientists collectively generate the intellectual labor
 and evaluative authority that constitute academic publishing, while
 editorial institutions acquire disproportionate control over the
-distribution of that authority." A calls the similarity to CLAIM-1869
+distribution of that authority." A calls the similarity to [CLAIM-1869](../claims.d/CLAIM-1869.md)
 "substantial".
 
 ## Critical questions
 
 **In what respect are they alike, and is it the respect the conclusion
-needs?** CLAIM-1869 needs a producer whose own work generates a conferral
+needs?** [CLAIM-1869](../claims.d/CLAIM-1869.md) needs a producer whose own work generates a conferral
 and an intermediary that holds the grant of it. Submitting and reviewing
 are grants researchers make to the journal knowingly: that is earned trust
-becoming leverage, CLAIM-277, not alienation. Coercive citation is
+becoming leverage, [CLAIM-277](../claims.d/CLAIM-277.md), not alienation. Coercive citation is
 different: the author's citation is the author's conferral, made by the
 author's own work, and the editor decides where part of it goes. That is
 the respect the conclusion needs.
@@ -63,7 +63,7 @@ the respect the conclusion needs.
 **What relevant difference is there?** In programmatic advertising the
 creator's conferral is routed without the creator's choice; in coercive
 citation the author chooses to comply under pressure. The appropriation is
-of direction, not of the act, which is still within CLAIM-1869's "capacity
+of direction, not of the act, which is still within [CLAIM-1869](../claims.d/CLAIM-1869.md)'s "capacity
 to confer".
 
 **What transfers, and what does not?** The appropriation of a producer's

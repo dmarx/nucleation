@@ -31,8 +31,8 @@ summary: >-
   case, academic publishing and scientific prestige, beside Wilhite and
   Fong (2012), as grounding for the claim that editorial decisions can
   inflate citations and journal impact factors. Unverified until read.
-  It bears on CLAIM-1943 and CLAIM-1942 (healthy and unhealthy
-  endorsement cycles), CLAIM-1869 (alienated conferral) and CLAIM-1443
+  It bears on [CLAIM-1943](../claims.d/CLAIM-1943.md) and [CLAIM-1942](../claims.d/CLAIM-1942.md) (healthy and unhealthy
+  endorsement cycles), [CLAIM-1869](../claims.d/CLAIM-1869.md) (alienated conferral) and [CLAIM-1443](../claims.d/CLAIM-1443.md)
   (optimization eroding its evaluators).
 ---
 
@@ -52,6 +52,6 @@ Deferred, pending the owner's choice of which to read. Unread, it grounds
 nothing. Named, by title and year only, in A4's fifth case, academic
 publishing and scientific prestige, beside Wilhite and Fong (2012), as
 grounding for the claim that editorial decisions can inflate citations and
-journal impact factors. It bears on CLAIM-1943 and CLAIM-1942 (healthy and
-unhealthy endorsement cycles), CLAIM-1869 (alienated conferral) and
-CLAIM-1443 (optimization eroding its evaluators).
+journal impact factors. It bears on [CLAIM-1943](../claims.d/CLAIM-1943.md) and [CLAIM-1942](../claims.d/CLAIM-1942.md) (healthy and
+unhealthy endorsement cycles), [CLAIM-1869](../claims.d/CLAIM-1869.md) (alienated conferral) and
+[CLAIM-1443](../claims.d/CLAIM-1443.md) (optimization eroding its evaluators).

@@ -28,7 +28,7 @@ summary: >-
   the exchange "Academic Research on Prisons" (ChatGPT, 2026-12-08), A1.
   In A1's recidivism table, increased risk of rearrest and reconviction
   among people housed in a private facility in Minnesota. Unverified until
-  read. It bears on CLAIM-1334 (what a governing metric allocates), on
+  read. It bears on [CLAIM-1334](../claims.d/CLAIM-1334.md) (what a governing metric allocates), on
   A1's point that a contract paid by occupancy rewards no reduction in
   future demand.
 ---
@@ -45,5 +45,5 @@ Duwe and Clark (2013), Criminal Justice Review 38(3), 375-394. doi: 10.1177/0734
 
 Deferred, unread, pending the owner's choice of which to read. Unread, it
 grounds nothing. Named in the exchange "Academic Research on Prisons", A1;
-it bears on CLAIM-1334 (what a governing metric allocates), on A1's point
+it bears on [CLAIM-1334](../claims.d/CLAIM-1334.md) (what a governing metric allocates), on A1's point
 that a contract paid by occupancy rewards no reduction in future demand.

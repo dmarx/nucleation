@@ -33,9 +33,9 @@ summary: >-
   citizens, including those with limited incomes, which in turn helped
   sustain the program; A offers it as the contrast to criminal justice
   institutions that diminish the participation of those subject to them.
-  Unverified until read. It bears on CLAIM-1943 (an endorsement cycle is
+  Unverified until read. It bears on [CLAIM-1943](../claims.d/CLAIM-1943.md) (an endorsement cycle is
   healthy when its authority stays answerable to the processes it
-  derives from) and CLAIM-1942, and as a contrast to CLAIM-445 and to
+  derives from) and [CLAIM-1942](../claims.d/CLAIM-1942.md), and as a contrast to [CLAIM-445](../claims.d/CLAIM-445.md) and to
   the loop A3 proposes, that incarceration weakens the capacity to
   contest incarceration.
 ---
@@ -56,7 +56,7 @@ examine how Social Security helped develop the political participation of
 senior citizens, including those with limited incomes, which in turn helped
 sustain the program; A offers it as the contrast to criminal justice
 institutions that diminish the participation of those subject to them. It
-bears on CLAIM-1943 (an endorsement cycle is healthy when its authority
-stays answerable to the processes it derives from) and CLAIM-1942, and as a
-contrast to CLAIM-445 and to the loop A3 proposes, that incarceration
+bears on [CLAIM-1943](../claims.d/CLAIM-1943.md) (an endorsement cycle is healthy when its authority
+stays answerable to the processes it derives from) and [CLAIM-1942](../claims.d/CLAIM-1942.md), and as a
+contrast to [CLAIM-445](../claims.d/CLAIM-445.md) and to the loop A3 proposes, that incarceration
 weakens the capacity to contest incarceration.

@@ -37,9 +37,9 @@ summary: >-
   warrants used to enforce payment; A reads a feedback, more
   enforcement, more fines and fees, more dependence on that revenue,
   more pressure for enforcement, with no private profit involved.
-  Unverified until read. It bears on CLAIM-445 (protective regimes
+  Unverified until read. It bears on [CLAIM-445](../claims.d/CLAIM-445.md) (protective regimes
   become self-maintaining) and on A4's point that the unit of analysis
-  is organizational self-reproduction, not ownership; beside CLAIM-1692
+  is organizational self-reproduction, not ownership; beside [CLAIM-1692](../claims.d/CLAIM-1692.md)
   (a provider growing more valuable by utilization).
 ---
 
@@ -60,7 +60,7 @@ substantially distorted policing and municipal court practices, and to
 document unconstitutional practices and warrants used to enforce payment; A
 reads a feedback, more enforcement, more fines and fees, more dependence on
 that revenue, more pressure for enforcement, with no private profit
-involved. It bears on CLAIM-445 (protective regimes become self-maintaining)
+involved. It bears on [CLAIM-445](../claims.d/CLAIM-445.md) (protective regimes become self-maintaining)
 and on A4's point that the unit of analysis is organizational
-self-reproduction, not ownership; beside CLAIM-1692 (a provider growing more
+self-reproduction, not ownership; beside [CLAIM-1692](../claims.d/CLAIM-1692.md) (a provider growing more
 valuable by utilization).

@@ -1,8 +1,8 @@
 ---
 status: Proposed
 status_note: >-
-  A's report of two works registered and not read (LIT-tmpaf3mk,
-  LIT-tmp3wh5k); the step from the documented practices to the journals'
+  A's report of two works registered and not read ([LIT-tmpaf3mk](../literature.d/LIT-tmpaf3mk.md),
+  [LIT-tmp3wh5k](../literature.d/LIT-tmp3wh5k.md)); the step from the documented practices to the journals'
   prestige is A's and unverified. Which claim it illustrates is offered as
   two alternatives.
 title: 'Journals influencing the citation metrics that justify their prestige'
@@ -36,9 +36,9 @@ summary: >-
   A4 §I.5 of the exchange "Academic Research on Prisons" (ChatGPT,
   2026-12-08), on the owner's U4: "apply your candidate thesis to identify
   additional cases that illustrate it". The record's scholarly-publishing
-  line held the proxy problem (CLAIM-1223) and nothing on journals
+  line held the proxy problem ([CLAIM-1223](../claims.d/CLAIM-1223.md)) and nothing on journals
   capturing their own metrics. A likens the case to alienated conferral
-  (CLAIM-1869); the fit is loose, and it fits entrenchment (CLAIM-277) as
+  ([CLAIM-1869](../claims.d/CLAIM-1869.md)); the fit is loose, and it fits entrenchment ([CLAIM-277](../claims.d/CLAIM-277.md)) as
   well, so the case illustrates both, as alternatives for the owner. The
   wording is A's (ChatGPT, in the exchange "Academic Research on
   Prisons").
@@ -64,28 +64,28 @@ become dependent, "Editors acquire evaluative leverage", "Prestige
 reinforces dependence". "Researchers have documented practices such as
 coercive citation, strategically timed publication and editorial
 decisions that inflate journal impact factors." The works are Wilhite and
-Fong (2012), LIT-tmpaf3mk, and Wilhite, Fong and Wilhite (2019),
-LIT-tmp3wh5k. A's summary line: "An institution can appropriate the
+Fong (2012), [LIT-tmpaf3mk](../literature.d/LIT-tmpaf3mk.md), and Wilhite, Fong and Wilhite (2019),
+[LIT-tmp3wh5k](../literature.d/LIT-tmp3wh5k.md). A's summary line: "An institution can appropriate the
 evaluative capacities of the community whose evaluations constituted its
 authority."
 
 ## What it can show: two readings
 
 Documented in its practices, so a specimen of editors acting on the
-metric that ranks their journal. A says "The similarity to CLAIM-1869 is
+metric that ranks their journal. A says "The similarity to [CLAIM-1869](../claims.d/CLAIM-1869.md) is
 substantial." Two claims could take it, and they would file it
 differently; the owner chooses.
 
-- **(a) Alienated conferral, CLAIM-1869.** "Scientists collectively
+- **(a) Alienated conferral, [CLAIM-1869](../claims.d/CLAIM-1869.md).** "Scientists collectively
   generate the intellectual labor and evaluative authority that
   constitute academic publishing, while editorial institutions acquire
   disproportionate control over the distribution of that authority." On
   this reading the journal is the intermediary that holds the grant a
-  researcher's work generates. The fit is loose: CLAIM-1869's intermediary
+  researcher's work generates. The fit is loose: [CLAIM-1869](../claims.d/CLAIM-1869.md)'s intermediary
   decides who receives the influence a creator's work generates, while a
   journal is itself a recipient of conferral that then governs its
   distribution.
-- **(b) Entrenchment, CLAIM-277.** Trust as a regularity of earned grants,
+- **(b) Entrenchment, [CLAIM-277](../claims.d/CLAIM-277.md).** Trust as a regularity of earned grants,
   where "the same loop entrenches whatever gained influence early". On
   this reading the journal is an early winner whose standing feeds the
   indicators (citations, impact factor) by which it is re-granted, and

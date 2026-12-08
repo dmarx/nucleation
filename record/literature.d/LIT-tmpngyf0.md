@@ -32,8 +32,8 @@ summary: >-
   for-profit higher education and student debt: said to examine how the
   for-profit education industry developed political influence that could
   be exercised against regulatory reform. Unverified until read. It
-  bears on CLAIM-445 (resources from a delegation turned into influence
-  over later delegations) and CLAIM-1355 (governance can improve and
+  bears on [CLAIM-445](../claims.d/CLAIM-445.md) (resources from a delegation turned into influence
+  over later delegations) and [CLAIM-1355](../claims.d/CLAIM-1355.md) (governance can improve and
   still fall behind what it governs).
 ---
 
@@ -51,6 +51,6 @@ Deferred, pending the owner's choice of which to read. Unread, it grounds
 nothing. Named in A4's fourth case, for-profit higher education and student
 debt: said to examine how the for-profit education industry developed
 political influence that could be exercised against regulatory reform. It
-bears on CLAIM-445 (resources from a delegation turned into influence over
-later delegations) and CLAIM-1355 (governance can improve and still fall
+bears on [CLAIM-445](../claims.d/CLAIM-445.md) (resources from a delegation turned into influence over
+later delegations) and [CLAIM-1355](../claims.d/CLAIM-1355.md) (governance can improve and still fall
 behind what it governs).

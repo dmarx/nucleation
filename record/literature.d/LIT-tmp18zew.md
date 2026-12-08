@@ -34,8 +34,8 @@ summary: >-
   401-431. Named in A4's first case, credit rating agencies, as academic
   grounding with White (2010): the two are said to document regulatory
   dependence, conflicts of interest and rating inflation in structured
-  products. Unverified until read. It bears on CLAIM-445, CLAIM-1202
-  (weak return channels prevent evaluator capture) and CLAIM-1443
+  products. Unverified until read. It bears on [CLAIM-445](../claims.d/CLAIM-445.md), [CLAIM-1202](../claims.d/CLAIM-1202.md)
+  (weak return channels prevent evaluator capture) and [CLAIM-1443](../claims.d/CLAIM-1443.md)
   (optimization eroding its evaluators).
 ---
 
@@ -53,5 +53,5 @@ Deferred, pending the owner's choice of which to read. Unread, it grounds
 nothing. Named in A4's first case, credit rating agencies, as academic
 grounding with White (2010): the two are said to document regulatory
 dependence, conflicts of interest and rating inflation in structured
-products. It bears on CLAIM-445, CLAIM-1202 (weak return channels prevent
-evaluator capture) and CLAIM-1443 (optimization eroding its evaluators).
+products. It bears on [CLAIM-445](../claims.d/CLAIM-445.md), [CLAIM-1202](../claims.d/CLAIM-1202.md) (weak return channels prevent
+evaluator capture) and [CLAIM-1443](../claims.d/CLAIM-1443.md) (optimization eroding its evaluators).

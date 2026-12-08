@@ -214,18 +214,18 @@ not a second source.
 
 One stage differs. A renames the middle stage **evaluative
 entrenchment**: where this claim's jurisdictional expansion is the
-criterion gaining influence over further domains (reach, as CLAIM-1400
+criterion gaining influence over further domains (reach, as [CLAIM-1400](CLAIM-1400.md)
 holds it), A's is the institution gaining influence over "the evidence,
 criteria and allocations that sustain it". That moves part of what this
 claim puts in its third stage (compromising the mechanisms that could
 identify or constrain the consequences) into the second, and drops reach
 from the sequence. A does not argue the change. The A4 cases filed with
-it (credit ratings, CASE-tmpjjvty; for-profit colleges, CASE-tmpoy3g4;
-Medicare Advantage, CASE-tmp2wxw7) fit evaluative entrenchment better
+it (credit ratings, [CASE-tmpjjvty](../cases.d/CASE-tmpjjvty.md); for-profit colleges, [CASE-tmpoy3g4](../cases.d/CASE-tmpoy3g4.md);
+Medicare Advantage, [CASE-tmp2wxw7](../cases.d/CASE-tmp2wxw7.md)) fit evaluative entrenchment better
 than jurisdictional expansion, which is some reason to think the claim
 may want a fourth stage or a split second one. That revision waits on
 the owner; the claim is unchanged.
 
-A4 §V's research hypotheses, filed as LEAD-tmp6zwbf, advance this claim;
-the for-profit college case (CASE-tmpoy3g4) illustrates it; and A4's own caveat, "a selective
-collection rather than a systematic comparative study", is ARG-265's.
+A4 §V's research hypotheses, filed as [LEAD-tmp6zwbf](../leads.d/LEAD-tmp6zwbf.md), advance this claim;
+the for-profit college case ([CASE-tmpoy3g4](../cases.d/CASE-tmpoy3g4.md)) illustrates it; and A4's own caveat, "a selective
+collection rather than a systematic comparative study", is [ARG-265](../arguments.d/ARG-265.md)'s.

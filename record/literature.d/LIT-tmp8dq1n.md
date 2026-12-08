@@ -31,7 +31,7 @@ summary: >-
   "Academic Research on Prisons" (ChatGPT, 2026-12-08), A1. In A1's list
   of books worth reading, an influential study of capitalism, geography,
   racial inequality and prison expansion in California. Unverified until
-  read. It bears on CLAIM-445 (protective regimes become
+  read. It bears on [CLAIM-445](../claims.d/CLAIM-445.md) (protective regimes become
   self-maintaining).
 ---
 
@@ -47,4 +47,4 @@ Gilmore (2007), University of California Press. doi: 10.1525/9780520938038.
 
 Deferred, unread, pending the owner's choice of which to read. Unread, it
 grounds nothing. Named in the exchange "Academic Research on Prisons", A1;
-it bears on CLAIM-445 (protective regimes become self-maintaining).
+it bears on [CLAIM-445](../claims.d/CLAIM-445.md) (protective regimes become self-maintaining).

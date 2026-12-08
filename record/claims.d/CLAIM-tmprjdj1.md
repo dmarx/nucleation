@@ -46,16 +46,15 @@ summary: >-
   extremely analogous" to the record's findings on "disconnected incentives
   and endorsement cycles in advertising ecosystems". A offers it as "where
   the prison case could extend the advertising research rather than merely
-  instantiate it". CLAIM-445 already lists "the capacities of its
+  instantiate it". [CLAIM-445](CLAIM-445.md) already lists "the capacities of its
   constituents" among what a self-maintaining regime shifts; this claim
-  makes that feedback its own loop for coercive authority. CLAIM-1867
+  makes that feedback its own loop for coercive authority. [CLAIM-1867](CLAIM-1867.md)
   answers another part of the same concern, the weakening of the
   institutions through which a polity evaluates authority by the allocation
   of resources. The wording is A's (ChatGPT, at A3 of the exchange
   "Academic Research on Prisons").
 ---
 <!-- inactive-ok-file: CLAIM-1867 CLAIM-1778 CLAIM-1933 — Proposed; cited as neighbours, nothing here rests on their being settled -->
-<!-- inactive-ok-file: LIT-tmpxix5e LIT-tmp8s8aq — Deferred; registered from this exchange and not read, named as the literature the claim would ground on -->
 
 # CLAIM-tmprjdj1: Incarceration can weaken the capacity to contest incarceration
 
@@ -77,18 +76,18 @@ evaluative capabilities of people over whom they exercise authority while
 extracting value from the exercise of that authority." Then: "Importantly,
 this mechanism is not exclusive to privately operated prisons."
 
-CLAIM-445 holds the general mechanism: a protective regime becomes
+[CLAIM-445](CLAIM-445.md) holds the general mechanism: a protective regime becomes
 self-maintaining when its interventions shift, among other things, "the
 capacities of its constituents" in ways that favour its continuation. This
 claim is that clause made a loop of its own, for coercive authority whose
-subjects are among those entitled to contest it. CLAIM-1867 complements it:
+subjects are among those entitled to contest it. [CLAIM-1867](CLAIM-1867.md) complements it:
 there a polity's capacity to evaluate authority weakens through what
 resource allocation sustains; here through what coercion does to those it
 is exercised on.
 
 **The literature it would ground on.** A cites Vesla Weaver and Amy Lerman's
-2010 paper, "Political Consequences of the Carceral State" (LIT-tmpxix5e),
-and their 2014 book, *Arresting Citizenship* (LIT-tmp8s8aq), which, in A's
+2010 paper, "Political Consequences of the Carceral State" ([LIT-tmpxix5e](../literature.d/LIT-tmpxix5e.md)),
+and their 2014 book, *Arresting Citizenship* ([LIT-tmp8s8aq](../literature.d/LIT-tmp8s8aq.md)), which, in A's
 words, "examine how criminal justice contact reduces political
 participation, institutional trust and expectations of governmental
 responsiveness". Both are registered Deferred from this exchange and are
@@ -98,15 +97,15 @@ would be the evidence it lacks.
 ## What it does not say
 
 - That the capacity to contest is one of the three powers of answerability
-  A3 §5 attributes to CLAIM-1943 (who controls the criteria, the admission
+  A3 §5 attributes to [CLAIM-1943](CLAIM-1943.md) (who controls the criteria, the admission
   of rival evaluators and the adjudication of challenges). Those powers are
-  CLAIM-1933's, and they concern control; this claim concerns capacity, and
+  [CLAIM-1933](CLAIM-1933.md)'s, and they concern control; this claim concerns capacity, and
   the exchange states no link between the two.
 - That the loop is specific to private prisons, or that its operators
   intend it.
 - That lowered participation is the whole of the reduced capacity. A names
   political, economic and organizational capacities and gives evidence, at
   second hand, only for the political.
-- CLAIM-1778's sense, of influence that develops or suppresses a person's
+- [CLAIM-1778](CLAIM-1778.md)'s sense, of influence that develops or suppresses a person's
   capacity to contest what it installs, is a neighbour about education and
   indoctrination, not this claim's mechanism.

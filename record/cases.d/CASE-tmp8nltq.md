@@ -1,7 +1,7 @@
 ---
 status: Proposed
 status_note: >-
-  A's report of Campbell (2003, LIT-tmpbcxau), registered and not read;
+  A's report of Campbell (2003, [LIT-tmpbcxau](../literature.d/LIT-tmpbcxau.md)), registered and not read;
   unverified until read.
 title: 'Social Security building the participation of the seniors who sustain it'
 statement: >-
@@ -29,7 +29,7 @@ summary: >-
   2026-12-08), "A discriminating comparison: healthy self-reinforcement",
   on the owner's U4: "apply your candidate thesis to identify additional
   cases that illustrate it". The record held healthy endorsement cycles
-  (CLAIM-1943) and policy feedback read through Pierson (THEORY-885), and
+  ([CLAIM-1943](../claims.d/CLAIM-1943.md)) and policy feedback read through Pierson ([THEORY-885](../theory.d/THEORY-885.md)), and
   no case of a program building its constituents' participation. The
   wording is A's (ChatGPT, in the exchange "Academic Research on
   Prisons").
@@ -60,13 +60,13 @@ the durability of an institution establishes capture."
 ## What it can show
 
 Documented, so a specimen of a positive feedback that is not capture. It
-illustrates **CLAIM-1943**: recursive conferral can yield a regime in
+illustrates **[CLAIM-1943](../claims.d/CLAIM-1943.md)**: recursive conferral can yield a regime in
 which authority helps reproduce the conditions of its own warranted
 evaluation, and durability alone does not tell it from capture. A's
 criterion here, what happens to "the **governing capabilities of its
-constituents**", sits beside CLAIM-1943's answerability; the note of
-2026-12-08 on CLAIM-1943 sets the two side by side. The capabilities at
-stake are constitutional in TERM-180's sense: taking part in determining
+constituents**", sits beside [CLAIM-1943](../claims.d/CLAIM-1943.md)'s answerability; the note of
+2026-12-08 on [CLAIM-1943](../claims.d/CLAIM-1943.md) sets the two side by side. The capabilities at
+stake are constitutional in [TERM-180](../terms.d/TERM-180.md)'s sense: taking part in determining
 and contesting a program's arrangements.
 
 ## What it cannot show

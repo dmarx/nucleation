@@ -59,11 +59,11 @@ summary: >-
   privatization "feels extremely analogous" to the record's findings on
   "disconnected incentives and endorsement cycles in advertising
   ecosystems". Its parts are held: conversion into authority over the
-  evidence, judges and constituents of a regime is CLAIM-445's mechanism
-  for protective regimes; erosion of independent evaluators is CLAIM-1443;
-  the lag of governing capacity behind what it governs is CLAIM-1355; and
+  evidence, judges and constituents of a regime is [CLAIM-445](CLAIM-445.md)'s mechanism
+  for protective regimes; erosion of independent evaluators is [CLAIM-1443](CLAIM-1443.md);
+  the lag of governing capacity behind what it governs is [CLAIM-1355](CLAIM-1355.md); and
   answerability as what separates durable from sovereign authority is
-  CLAIM-1943. Its own content is the joint statement and the extension to
+  [CLAIM-1943](CLAIM-1943.md). Its own content is the joint statement and the extension to
   any delegated authority. The wording is A's (ChatGPT, at A3 and A4 of the
   exchange "Academic Research on Prisons").
 ---
@@ -98,7 +98,7 @@ than the capabilities required to govern them." It "avoids presupposing that
 capture requires malevolent intent, private ownership or even poor immediate
 performance." The statement above is the refined form, with A3's three
 objects of conversion (evaluation, reproduction, further authorization)
-spelled out as CLAIM-445 lists them.
+spelled out as [CLAIM-445](CLAIM-445.md) lists them.
 
 A4 §0 operationalizes it by five diagnostic criteria: original warrant,
 accumulation, recursive conversion ("Those capabilities are converted into
@@ -107,21 +107,21 @@ impaired contestability. "Ordinary conflicts of interest need not satisfy
 all five. The stronger cases exhibit a developmental trajectory in which the
 institution becomes increasingly difficult to govern from outside itself."
 
-**What is held, and what is new.** CLAIM-445 already says that a protective
+**What is held, and what is new.** [CLAIM-445](CLAIM-445.md) already says that a protective
 regime "in a person, an institution or a system of states" becomes
 self-maintaining when its interventions shift "the evidence used to judge
 its necessity, the authority and resources of those who judge it, the
-capacities of its constituents". A3 did not cite it. CLAIM-1443 holds the
-erosion of independent evaluators by an optimization process, CLAIM-1355
+capacities of its constituents". A3 did not cite it. [CLAIM-1443](CLAIM-1443.md) holds the
+erosion of independent evaluators by an optimization process, [CLAIM-1355](CLAIM-1355.md)
 that governance can improve and still fall behind what it governs, which is
-A4's "fail to develop commensurately", and CLAIM-1943 that healthy authority
+A4's "fail to develop commensurately", and [CLAIM-1943](CLAIM-1943.md) that healthy authority
 becomes "durable without becoming sovereign over the conditions of its own
 renewal". This claim adds two things. It states the conversion and the lag
 as one process, so that a case is scored on both; and it widens the scope
 from protective regimes, where the warrant is a threat, to any authority
 delegated for a contribution, where the warrant is a purpose. Whether the
-widening is a new claim or CLAIM-445's scope read more broadly is the
-alternative CLAIM-445's note of 2026-12-08 puts to the owner.
+widening is a new claim or [CLAIM-445](CLAIM-445.md)'s scope read more broadly is the
+alternative [CLAIM-445](CLAIM-445.md)'s note of 2026-12-08 puts to the owner.
 
 **Two orders of misalignment.** A3 §7 frames the thesis as a critique of
 Hart, Shleifer and Vishny's account of prison contracting:
@@ -141,7 +141,7 @@ oversight is conducted." This claim is about the second order. A concedes
 that Hart, Shleifer and Vishny's paper "also incorporates corruption and
 political patronage" and "is not entirely oblivious to the latter"; their
 model is not stated in the exchange, so how much of the second order it
-covers is unchecked. The words collide with CLAIM-1778, which uses "first-
+covers is unchecked. The words collide with [CLAIM-1778](CLAIM-1778.md), which uses "first-
 order" and "second-order" for influence on a person: on what they do, and on
 which influences become effective on them. The two senses are not the same,
 and this entry uses A3's only as A3's.
@@ -149,12 +149,12 @@ and this entry uses A3's only as A3's.
 ## Admission
 
 A3 §8 and A4 §VI are syntheses, so what they add is filed as a claim only
-if it passes one of the three routes of ADR-075 (read-and-file, step 9b). It
+if it passes one of the three routes of [ADR-075](../decisions.d/ADR-075.md) (read-and-file, step 9b). It
 passes by **a separating case**, stipulated. Let every premise hold:
-protective regimes become self-maintaining as CLAIM-445 says, optimization
-erodes independent evaluators (CLAIM-1443), governance falls behind what it
-governs (CLAIM-1355), and healthy authority is the kind that does not become
-sovereign over its own renewal (CLAIM-1943). Now suppose that, outside
+protective regimes become self-maintaining as [CLAIM-445](CLAIM-445.md) says, optimization
+erodes independent evaluators ([CLAIM-1443](CLAIM-1443.md)), governance falls behind what it
+governs ([CLAIM-1355](CLAIM-1355.md)), and healthy authority is the kind that does not become
+sovereign over its own renewal ([CLAIM-1943](CLAIM-1943.md)). Now suppose that, outside
 protective regimes, authority delegated for a contribution never converts:
 because a contribution, unlike a threat averted, is observed when it is
 absent, every such delegation is re-judged on what it delivered, by
@@ -162,15 +162,15 @@ evaluators the delegate does not fund or select. In that world the premises
 hold and this claim is false, since its widening to contribution-warranted
 authority fails. The case is coherent, and it separates exactly the
 widening, which is the claim's own content. The joining of conversion and
-lag adds nothing past CLAIM-445 and CLAIM-1355 taken together, and is not
-offered as a route. A's research question, held as QUESTION-tmpqh8ru, is
+lag adds nothing past [CLAIM-445](CLAIM-445.md) and [CLAIM-1355](CLAIM-1355.md) taken together, and is not
+offered as a route. A's research question, held as [QUESTION-tmpqh8ru](../questions.d/QUESTION-tmpqh8ru.md), is
 where a discriminating prediction would come from; it has no design yet.
 The admission is the assistant's (Claude, in this session).
 
 ## What it does not say
 
 - That every institution whose authority grows is misaligned. Accumulated
-  authority can be warranted; CLAIM-1943 holds that reciprocal endorsement,
+  authority can be warranted; [CLAIM-1943](CLAIM-1943.md) holds that reciprocal endorsement,
   concentrated expertise and durable authority may each be justified. The
   claim turns on the conversion into authority over one's own evaluation
   together with the lag of the capacity to govern it.

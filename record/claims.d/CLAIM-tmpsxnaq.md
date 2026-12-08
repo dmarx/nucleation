@@ -37,8 +37,8 @@ bears_on:
 - QUESTION-tmptogsv
 status_note: >-
   "Cheaper" is inferred from hysteresis, not costed: no model in the record
-  prices prevention against recovery. CLAIM-948 shows hysteresis in a
-  reduced two-specialist model, and CLAIM-1561 is interpretive.
+  prices prevention against recovery. [CLAIM-948](CLAIM-948.md) shows hysteresis in a
+  reduced two-specialist model, and [CLAIM-1561](CLAIM-1561.md) is interpretive.
 summary: >-
   A5 §2.2 and §3.3 of the exchange "Academic Research on Prisons"
   (ChatGPT, 2026-12-08). §2.2: "where multiple stable regimes exist,
@@ -46,7 +46,7 @@ summary: >-
   previous regime. This suggests a general reason why preventive
   interventions could be much less costly than recovery interventions."
   §3.3 separates local stability, basin robustness and recoverability.
-  The record's hysteresis results are CLAIM-948 and CLAIM-1561; CLAIM-408
+  The record's hysteresis results are [CLAIM-948](CLAIM-948.md) and [CLAIM-1561](CLAIM-1561.md); [CLAIM-408](CLAIM-408.md)
   is the limiting case without it. The wording is A's (ChatGPT, at A5 of
   the exchange "Academic Research on Prisons").
 ---
@@ -73,7 +73,7 @@ says so.
 
 ## Three properties that come apart
 
-A5 §3.3, reading CLAIM-1021, distinguishes:
+A5 §3.3, reading [CLAIM-1021](CLAIM-1021.md), distinguishes:
 
 | Property | Question (A5) |
 |---|---|
@@ -88,29 +88,29 @@ leadership transition or major technological disruption."
 
 The record holds a model result for each gap:
 
-- **Local stability without basin robustness.** In CLAIM-1021, resources
+- **Local stability without basin robustness.** In [CLAIM-1021](CLAIM-1021.md), resources
   that scale how strongly the evaluator answers agreement leave the linear
   condition unchanged, yet a large enough push captures the evaluator's
-  reading below it. CLAIM-459 is the converse: below a threshold an
+  reading below it. [CLAIM-459](CLAIM-459.md) is the converse: below a threshold an
   input moves the balance within the current basin and does not switch
   the regime.
-- **Capture without recoverability.** In CLAIM-948's reduced model,
+- **Capture without recoverability.** In [CLAIM-948](CLAIM-948.md)'s reduced model,
   sweeping the corpus imbalance up and down flips authority at about
   ±0.12, in a loop about 0.23 wide. Returning the imbalance to where it
-  was before the flip does not flip authority back. CLAIM-1561 says the
+  was before the flip does not flip authority back. [CLAIM-1561](CLAIM-1561.md) says the
   same of an organization: lifting a suppression does not restore
   perspectives whose holders have left.
 
 ## The limiting case
 
-CLAIM-408 (Active, demonstrated) is a transition without hysteresis. In
+[CLAIM-408](CLAIM-408.md) (Active, demonstrated) is a transition without hysteresis. In
 ḋ = (α − κ)d − βd³ the equal allocation loses stability when the shared
 constraint κ falls below the self-reinforcement α, and "restoring κ > α
 restores the equal allocation". There, reversing the driver is enough, and
 recovery costs no more than prevention in the driver's units. The claim
 therefore depends on the shape of the transition. A supercritical
-pitchfork like CLAIM-408's gives no saving from prevention; a fold with a
-bistable range like CLAIM-948's does. Even in CLAIM-408, a captured state
+pitchfork like [CLAIM-408](CLAIM-408.md)'s gives no saving from prevention; a fold with a
+bistable range like [CLAIM-948](CLAIM-948.md)'s does. Even in [CLAIM-408](CLAIM-408.md), a captured state
 held near the threshold is weakly stable, so recovery may be slow. That
 is a cost in time, not in the driver.
 
@@ -119,12 +119,12 @@ is a cost in time, not in the driver.
 A writes as though hysteresis were the general case. The record's own
 models show both shapes, so the claim is stated as a conditional. Which
 shape a real institution's capture takes is an empirical matter the record
-has not tested. The conditional and the reading of CLAIM-408 as its
+has not tested. The conditional and the reading of [CLAIM-408](CLAIM-408.md) as its
 limiting case are the assistant's (Claude, in this session), not A's.
 
 ## What it does not say
 
 That prevention is always cheaper. Prevention has its own costs, and some
-safeguards fail: A5's §3.4 table collects six, of which CLAIM-282 is the
+safeguards fail: A5's §3.4 table collects six, of which [CLAIM-282](CLAIM-282.md) is the
 first. The claim compares preventing a given capture with reversing
 it once it has happened, not prevention with doing nothing.

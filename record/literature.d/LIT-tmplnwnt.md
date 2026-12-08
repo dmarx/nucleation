@@ -35,7 +35,7 @@ summary: >-
   leadership transitions, experience in outside activist organizations and
   support for innovation from wider union structures as factors associated
   with renewal; one of two recovery cases A5 singles out. It bears on
-  CLAIM-1943, on when an endorsement cycle's authority stays answerable to
+  [CLAIM-1943](../claims.d/CLAIM-1943.md), on when an endorsement cycle's authority stays answerable to
   the processes it derives from, as a case of an organization that
   reversed an entrenched oligarchic tendency. What the source says of the
   work is unverified until read.
@@ -53,7 +53,7 @@ Kim Voss and Rachel Sherman (2000), American Journal of Sociology 106(2), 303-34
 
 Deferred: registered from A5 of the exchange "Academic Research on Prisons"
 and not read, pending the owner's choice of which to read; unread, it grounds
-nothing. It bears on CLAIM-1943, on when an endorsement cycle's authority
+nothing. It bears on [CLAIM-1943](../claims.d/CLAIM-1943.md), on when an endorsement cycle's authority
 stays answerable to the processes it derives from, as a case of an
 organization that reversed an entrenched oligarchic tendency. The summary
 gives what A5 says of the work, unverified until read.

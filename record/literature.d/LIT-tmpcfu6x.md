@@ -35,10 +35,10 @@ summary: >-
   exploiting dependencies the institution actually needs to satisfy, so
   that removing the arrangement without an alternative impairs the
   institution; A5 §8 ties it to the financial sustainability of
-  independent accountability. It bears on CLAIM-445, that protective
+  independent accountability. It bears on [CLAIM-445](../claims.d/CLAIM-445.md), that protective
   regimes become self-maintaining (the source: a pathological arrangement
   persists because it has become part of how legitimate capabilities are
-  maintained), and CLAIM-404 and CLAIM-1202 on evaluators dependent on
+  maintained), and [CLAIM-404](../claims.d/CLAIM-404.md) and [CLAIM-1202](../claims.d/CLAIM-1202.md) on evaluators dependent on
   what they evaluate. What the source says of the work is unverified until
   read.
 ---
@@ -55,8 +55,8 @@ Dennis F. Thompson (2018), Annual Review of Political Science 21, 495-513 (a rev
 
 Deferred: registered from A5 of the exchange "Academic Research on Prisons"
 and not read, pending the owner's choice of which to read; unread, it grounds
-nothing. It bears on CLAIM-445, that protective regimes become
+nothing. It bears on [CLAIM-445](../claims.d/CLAIM-445.md), that protective regimes become
 self-maintaining (the source: a pathological arrangement persists because it
-has become part of how legitimate capabilities are maintained), and CLAIM-404
-and CLAIM-1202 on evaluators dependent on what they evaluate. The summary
+has become part of how legitimate capabilities are maintained), and [CLAIM-404](../claims.d/CLAIM-404.md)
+and [CLAIM-1202](../claims.d/CLAIM-1202.md) on evaluators dependent on what they evaluate. The summary
 gives what A5 says of the work, unverified until read.

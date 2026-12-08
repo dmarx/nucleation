@@ -2,7 +2,7 @@
 status: Proposed
 status_note: >-
   Reported, not read. The figures, the natural experiment and the
-  mechanism are A's account of Mukherjee's paper (LIT-tmpbs0tl, Deferred);
+  mechanism are A's account of Mukherjee's paper ([LIT-tmpbs0tl](../literature.d/LIT-tmpbs0tl.md), Deferred);
   that the operator's own staff write up the violations that delay
   release is the assistant's reading of the mechanism A names, to be
   checked when the paper is read.
@@ -82,7 +82,7 @@ operating costs can overlook changes in the punishment itself."
 
 All figures, and A2's statement that Mukherjee "explicitly engages with
 HSV and extends their model", are A's; the paper is registered
-(LIT-tmpbs0tl) and not read.
+([LIT-tmpbs0tl](../literature.d/LIT-tmpbs0tl.md)) and not read.
 
 ## What A adds around it
 
@@ -109,21 +109,21 @@ The assistant's reading (Claude, in this session). The case is an
 instance of two held claims, and of the link between them that no entry
 states:
 
-- CLAIM-1692: the operator's revenue is a measure of use (bed-days), and
+- [CLAIM-1692](../claims.d/CLAIM-1692.md): the operator's revenue is a measure of use (bed-days), and
   the case is one where the use grows without a change in the need
   (recidivism unchanged), so that "a service's use is no measure of its
   value".
-- CLAIM-1334: the safeguard of keeping "the authority to define success
+- [CLAIM-1334](../claims.d/CLAIM-1334.md): the safeguard of keeping "the authority to define success
   apart from the authority to pursue it" is missing here in a literal
   form. Under a per-diem contract the measured quantity is days held; a
   conduct violation, recorded within the operator's own facility, is an
   input to that quantity. The operator pursues the quantity and also
   produces part of the record that defines it.
 
-It does not need bad faith, as A says. CLAIM-1287 gives the reason the
+It does not need bad faith, as A says. [CLAIM-1287](../claims.d/CLAIM-1287.md) gives the reason the
 record holds: a narrow optimizer comes to value weakening the
 constraints on it with no change in the character of those who run it.
-And CLAIM-404, governing an institution through the evidence its own
+And [CLAIM-404](../claims.d/CLAIM-404.md), governing an institution through the evidence its own
 procedures receive, is the general form of which a violation record is
 one kind of evidence.
 

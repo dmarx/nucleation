@@ -32,8 +32,8 @@ summary: >-
   transformation of democratic authority rather than merely a change in
   service provision. Unverified until read. It bears on the record's
   critique of Hart, Shleifer and Vishny in A3 §7 (first- and
-  second-order misalignment), on CLAIM-1334 (who holds the authority to
-  define success) and on CLAIM-445.
+  second-order misalignment), on [CLAIM-1334](../claims.d/CLAIM-1334.md) (who holds the authority to
+  define success) and on [CLAIM-445](../claims.d/CLAIM-445.md).
 ---
 
 # LIT-tmpql6ew: The Privatized State
@@ -51,4 +51,4 @@ nothing. Named in A3 §6's table, without a link: said to develop a theory of
 privatization as a transformation of democratic authority rather than merely
 a change in service provision. It bears on the record's critique of Hart,
 Shleifer and Vishny in A3 §7 (first- and second-order misalignment), on
-CLAIM-1334 (who holds the authority to define success) and on CLAIM-445.
+[CLAIM-1334](../claims.d/CLAIM-1334.md) (who holds the authority to define success) and on [CLAIM-445](../claims.d/CLAIM-445.md).

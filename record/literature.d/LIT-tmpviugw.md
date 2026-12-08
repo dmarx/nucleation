@@ -50,7 +50,7 @@ summary: >-
   independent of the membership whose support constituted their authority,
   "almost exactly the developmental sequence" the exchange's thesis
   identifies; later research challenges its inevitability. It bears on
-  CLAIM-445 (protective regimes become self-maintaining) and CLAIM-1943,
+  [CLAIM-445](../claims.d/CLAIM-445.md) (protective regimes become self-maintaining) and [CLAIM-1943](../claims.d/CLAIM-1943.md),
   on when an endorsement cycle's authority stays answerable to the
   processes it derives from. What the source says of the work is
   unverified until read.
@@ -68,7 +68,7 @@ Robert Michels (1915), translated by Eden and Cedar Paul, New York: Hearst's Int
 
 Deferred: registered from A5 of the exchange "Academic Research on Prisons"
 and not read, pending the owner's choice of which to read; unread, it grounds
-nothing. It bears on CLAIM-445 (protective regimes become self-maintaining)
-and CLAIM-1943, on when an endorsement cycle's authority stays answerable to
+nothing. It bears on [CLAIM-445](../claims.d/CLAIM-445.md) (protective regimes become self-maintaining)
+and [CLAIM-1943](../claims.d/CLAIM-1943.md), on when an endorsement cycle's authority stays answerable to
 the processes it derives from. The summary gives what A5 says of the work,
 unverified until read.

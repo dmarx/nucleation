@@ -34,8 +34,8 @@ summary: >-
   incomplete contract theory "does not provide a comprehensive picture";
   it argues the model neglects institutional environments, the
   distribution of decision rights and revenue design, without opposing
-  privatization outright. Unverified until read. It bears on CLAIM-1334
-  (the allocation of authority a governing metric makes) and CLAIM-1202
+  privatization outright. Unverified until read. It bears on [CLAIM-1334](../claims.d/CLAIM-1334.md)
+  (the allocation of authority a governing metric makes) and [CLAIM-1202](../claims.d/CLAIM-1202.md)
   (return channels and capture).
 ---
 
@@ -51,5 +51,5 @@ Cabral and Saussier (2013), BAR - Brazilian Administration Review 10(1), 100-120
 
 Deferred, unread, pending the owner's choice of which to read. Unread, it
 grounds nothing. Named in the exchange "Academic Research on Prisons", A2;
-it bears on CLAIM-1334 (the allocation of authority a governing metric
-makes) and CLAIM-1202 (return channels and capture).
+it bears on [CLAIM-1334](../claims.d/CLAIM-1334.md) (the allocation of authority a governing metric
+makes) and [CLAIM-1202](../claims.d/CLAIM-1202.md) (return channels and capture).

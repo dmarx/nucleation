@@ -36,9 +36,9 @@ summary: >-
   failure (Rasmussen, Vaughan, resilience engineering): it explicitly
   investigates how competing priorities generate drift toward unsafe
   operating boundaries through repeated, locally reasonable adaptations.
-  It bears on CLAIM-1443 (optimization turns pathological by eroding its
+  It bears on [CLAIM-1443](../claims.d/CLAIM-1443.md) (optimization turns pathological by eroding its
   evaluators) and, through A5's point that a successful local adaptation
-  gains authority because its cumulative harm goes unobserved, CLAIM-1943
+  gains authority because its cumulative harm goes unobserved, [CLAIM-1943](../claims.d/CLAIM-1943.md)
   on endorsement cycles. What the source says of the work is unverified
   until read.
 ---
@@ -55,8 +55,8 @@ J. Bradley Morrison and Robert L. Wears (2021), Cognition, Technology & Work 24(
 
 Deferred: registered from A5 of the exchange "Academic Research on Prisons"
 and not read, pending the owner's choice of which to read; unread, it grounds
-nothing. It bears on CLAIM-1443 (optimization turns pathological by eroding
+nothing. It bears on [CLAIM-1443](../claims.d/CLAIM-1443.md) (optimization turns pathological by eroding
 its evaluators) and, through A5's point that a successful local adaptation
-gains authority because its cumulative harm goes unobserved, CLAIM-1943 on
+gains authority because its cumulative harm goes unobserved, [CLAIM-1943](../claims.d/CLAIM-1943.md) on
 endorsement cycles. The summary gives what A5 says of the work, unverified
 until read.
