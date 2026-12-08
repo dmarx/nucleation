@@ -113,10 +113,10 @@ separates continuity with future people from caring" stands.
 <!-- inactive-ok-file: THEORY-tmpyw6zp THEORY-tmpymo8o — new; filed by the lead's readings run of 2026-12-08 -->
 
 Carried out on 2026-12-08 by a delegated worker, the reading part only; no
-study was designed. The lead names four works; LIT-3081 and LIT-3082 were
+study was designed. The lead names four works; [LIT-3081](../literature.d/LIT-3081.md) and [LIT-3082](../literature.d/LIT-3082.md) were
 read before, so the run read the other two. Neither is the test.
 
-- **LIT-3083, read in full** (NOTE-tmp9t2w8; THEORY-tmpyw6zp), from the
+- **[LIT-3083](../literature.d/LIT-3083.md), read in full** ([NOTE-tmp9t2w8](../notes.d/NOTE-tmp9t2w8.md); [THEORY-tmpyw6zp](../theory.d/THEORY-tmpyw6zp.md)), from the
   PMC Open Access bucket on Amazon S3, after Europe PMC's three failures of
   2026-11-22. **Not the test.** It measures no extent of the self at all.
   The "interconnectedness of people across time" its abstract says the
@@ -126,7 +126,7 @@ read before, so the run read the other two. Neither is the test.
   caring is held apart from nothing; legacy and who will know are absent.
   The note of 2026-11-22 called it the likeliest to hold the test; it does
   not hold it.
-- **LIT-3084, read in full** (NOTE-tmpeefsj; THEORY-tmpymo8o), from the
+- **[LIT-3084](../literature.d/LIT-3084.md), read in full** ([NOTE-tmpeefsj](../notes.d/NOTE-tmpeefsj.md); [THEORY-tmpymo8o](../theory.d/THEORY-tmpymo8o.md)), from the
   authors' preprint through the OSF API. **Not the test, but the nearest
   datum.** It measures one extent of the self apart from caring, overlap
   with one's own future self 25 years on, and asks whether concern for
@@ -136,9 +136,9 @@ read before, so the run read the other two. Neither is the test.
   people or a legacy, and legacy is not measured.
 - **The lead's finding stands**: no study read measures continuity with
   future people or with one's legacy apart from caring and asks whether
-  concern follows it, and none varies whether anyone will know. CASE-323
-  remains the design; LIT-3084 adds a warning that a single circles item
+  concern follows it, and none varies whether anyone will know. [CASE-323](../cases.d/CASE-323.md)
+  remains the design; [LIT-3084](../literature.d/LIT-3084.md) adds a warning that a single circles item
   for continuity is the least stable of its measures (test-retest about .5).
-- **What remains**: running or commissioning CASE-323. No named, unread,
+- **What remains**: running or commissioning [CASE-323](../cases.d/CASE-323.md). No named, unread,
   non-book work of the lead is left. The lead's status and stage are
   unchanged.

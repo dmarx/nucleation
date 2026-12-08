@@ -110,12 +110,12 @@ equally (Author contributions).
 
 The intervention is the one Syropoulos and colleagues used earlier to raise
 intergenerational concern (the paper's references 6 and 75). The same group's
-work on future-self continuity is LIT-3082 and LIT-3084; this paper
+work on future-self continuity is [LIT-3082](../literature.d/LIT-3082.md) and [LIT-3084](../literature.d/LIT-3084.md); this paper
 uses neither future-self continuity nor any identification measure.
 
 ## Bearing on the record
 
-- **LEAD-062's question: no.** It does not measure the self's
+- **[LEAD-062](../leads.d/LEAD-062.md)'s question: no.** It does not measure the self's
   extent at all, toward future people, toward one's legacy or toward one's
   own future. Its "interconnectedness" is the causal premise of an argument
   shown to participants, not a measured or manipulated felt connection. Its
@@ -123,19 +123,19 @@ uses neither future-self continuity nor any identification measure.
   apart from anything. Legacy and whether anyone will know are absent. The
   lead's note of 2026-11-22 called it the likeliest to hold the test; it
   does not hold it.
-- **QUESTION-299**: evidence on the question's point that lay judgement
+- **[QUESTION-299](../questions.d/QUESTION-299.md)**: evidence on the question's point that lay judgement
   reaches the far future only when prompted. At baseline concern fades
   after about seven generations; an argument about harm and duty extends it
   to about forty. Nothing in it says what grounds the obligation.
-- **QUESTION-300**: no direct bearing. Concern for future people is moved
+- **[QUESTION-300](../questions.d/QUESTION-300.md)**: no direct bearing. Concern for future people is moved
   by an argument with no self term in it, but since no self-extent measure
   was taken, the paper cannot say the concern moved without one.
-- **QUESTION-301**: no bearing on legacy. The intervention asks what one
+- **[QUESTION-301](../questions.d/QUESTION-301.md)**: no bearing on legacy. The intervention asks what one
   can do for later people, not how one will be remembered.
-- **CASE-323**: draws nothing it can use for the self-extent measures;
+- **[CASE-323](../cases.d/CASE-323.md)**: draws nothing it can use for the self-extent measures;
   the generational Moral Expansiveness Scale is a ready measure of concern
   across generations if the case wanted one beyond fifty years.
-- Account filed: THEORY-tmpyw6zp.
+- Account filed: [THEORY-tmpyw6zp](../theory.d/THEORY-tmpyw6zp.md).
 
 ## Limitations
 
@@ -155,5 +155,5 @@ uses neither future-self continuity nor any identification measure.
 
 Whether the intervention moves felt continuity with future people, and
 whether concern follows that continuity with the argument's content held
-fixed: the test LEAD-062 asks for, which a manipulation check of
+fixed: the test [LEAD-062](../leads.d/LEAD-062.md) asks for, which a manipulation check of
 identification added to this design would begin.

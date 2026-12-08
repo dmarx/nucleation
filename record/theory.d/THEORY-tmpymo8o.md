@@ -38,7 +38,7 @@ bears_on:
 - QUESTION-301
 summary: >-
   Law, Young and Syropoulos (2026), PsyArXiv, read in full in
-  NOTE-tmpeefsj (Read). N = 2,090 at baseline, 613 at twelve months;
+  [NOTE-tmpeefsj](../notes.d/NOTE-tmpeefsj.md) (Read). N = 2,090 at baseline, 613 at twelve months;
   random-intercept cross-lagged models chosen after pre-registration. The
   sharp edge: continuity is with one's own future self 25 years on, on a
   single circles item; continuity with future people and legacy are not
@@ -49,8 +49,8 @@ summary: >-
 
 ## Source
 
-K. F. Law, L. Young and S. Syropoulos (2026), LIT-3084, read in
-NOTE-tmpeefsj.
+K. F. Law, L. Young and S. Syropoulos (2026), [LIT-3084](../literature.d/LIT-3084.md), read in
+[NOTE-tmpeefsj](../notes.d/NOTE-tmpeefsj.md).
 
 ## What was actually shown
 
@@ -74,7 +74,7 @@ predicted paths both ways (p. 6).
 
 ## Bearing
 
-On QUESTION-301, as evidence against the bridge from prudence to
+On [QUESTION-301](../questions.d/QUESTION-301.md), as evidence against the bridge from prudence to
 posterity: continuity with one's own future self does not lead concern for
 future people over a year; concern leads it, slightly. Legacy is not
 measured.

@@ -179,11 +179,11 @@ the replication) or identification with them (null in both). No edge.
 
 **Consistent with this claim, no test of it**, no edge.
 
-- LIT-3084 (NOTE-tmpeefsj) measures an extent of the self that comes apart
+- [LIT-3084](../literature.d/LIT-3084.md) ([NOTE-tmpeefsj](../notes.d/NOTE-tmpeefsj.md)) measures an extent of the self that comes apart
   from concern: overlap with one's own future self, on a circles item with
   no caring in it, correlates only .12 to .21 with concern for future
   generations, and does not predict later concern within persons. It is a
   criterion of the kind this claim asks for, in time and toward one's own
   future; concern for future people does not follow it.
-- LIT-3083 (NOTE-tmp9t2w8) measures no extent of the self, so it cannot
+- [LIT-3083](../literature.d/LIT-3083.md) ([NOTE-tmp9t2w8](../notes.d/NOTE-tmp9t2w8.md)) measures no extent of the self, so it cannot
   bear on the criterion.

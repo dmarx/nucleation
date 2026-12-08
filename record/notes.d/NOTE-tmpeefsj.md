@@ -39,7 +39,7 @@ summary: >-
 
 The longitudinal follow-up to the same group's cross-sectional work linking
 self-oriented prospection to responsibility for future generations
-(LIT-3082). It asks which comes first within a person over a year: concern
+([LIT-3082](../literature.d/LIT-3082.md)). It asks which comes first within a person over a year: concern
 for future generations, or continuity with and concern for one's own
 future. Authors: Kyle Fiore Law, Liane Young and Stylianos Syropoulos
 (title page).
@@ -94,21 +94,21 @@ future. Authors: Kyle Fiore Law, Liane Young and Stylianos Syropoulos
 - **CFC**: consideration of future consequences, Strathman's 12 items.
 - **IIB**: impartial intergenerational beneficence, an average of 75 or
   more within each of the four timeframes (p. 8). The sister paper
-  LIT-3083 scores it differently (above 75 at 1,000 years and no lower
+  [LIT-3083](../literature.d/LIT-3083.md) scores it differently (above 75 at 1,000 years and no lower
   thereafter).
 
 ## Connections
 
-It extends LIT-3082, which it cites as published: Law, Syropoulos, Coleman
+It extends [LIT-3082](../literature.d/LIT-3082.md), which it cites as published: Law, Syropoulos, Coleman
 and Young (2025), "A future beyond ourselves: Self-oriented prospection
 predicts increased intergenerational responsibility", *Personality and
 Individual Differences* 233, 112915 (p. 20). That paper's experiments
 raised future-self continuity without reliably raising responsibility
-(NOTE-2315); this panel reaches the same place by another design.
+([NOTE-2315](NOTE-2315.md)); this panel reaches the same place by another design.
 
 ## Bearing on the record
 
-- **LEAD-062's question: in part, and the answer is no for the part it
+- **[LEAD-062](../leads.d/LEAD-062.md)'s question: in part, and the answer is no for the part it
   tests.** It measures one extent of the self, overlap with one's own
   future self, by an item with no caring in it, and tests whether concern
   for future generations follows it over time: within persons, it does not
@@ -116,26 +116,26 @@ raised future-self continuity without reliably raising responsibility
   future people or a legacy; concern for future people is the outcome and
   is not split into caring and anything else; legacy and whether anyone
   will know are absent. It is not the lead's test.
-- **QUESTION-301**: evidence against the bridge from prudence to
+- **[QUESTION-301](../questions.d/QUESTION-301.md)**: evidence against the bridge from prudence to
   posterity, Hershfield's guess that the future self continues in one's
-  offspring (NOTE-1259). Within persons the path
+  offspring ([NOTE-1259](NOTE-1259.md)). Within persons the path
   runs from concern to future-self continuity, small (β = 0.05), and not
   back. It leaves legacy untouched: no legacy measure was taken.
-- **QUESTION-299**: background only; it says what predicts concern, not
+- **[QUESTION-299](../questions.d/QUESTION-299.md)**: background only; it says what predicts concern, not
   what grounds obligation.
-- **QUESTION-300**: no direct bearing.
-- **CLAIM-492**: an instance of a self-extent measure that comes apart
+- **[QUESTION-300](../questions.d/QUESTION-300.md)**: no direct bearing.
+- **[CLAIM-492](../claims.d/CLAIM-492.md)**: an instance of a self-extent measure that comes apart
   from concern (between-person r about .15), with concern not following it.
   It does not test the claim's conditional. No edge.
-- **THEORY-2225**: its `promote_when` names "the same group's
+- **[THEORY-2225](../theory.d/THEORY-2225.md)**: its `promote_when` names "the same group's
   longitudinal follow-up, read, confirms the direction of the
   association". This is that follow-up, and it finds no path from
   future-self continuity to later concern, which agrees with the account's
   "association, not cause" from self to future others.
-- **CASE-323**: a design warning. Future-self continuity is the least
+- **[CASE-323](../cases.d/CASE-323.md)**: a design warning. Future-self continuity is the least
   stable of the three measures (test-retest about .5), so a single circles
   item for continuity is a noisy extent measure.
-- Account filed: THEORY-tmpymo8o.
+- Account filed: [THEORY-tmpymo8o](../theory.d/THEORY-tmpymo8o.md).
 
 ## Limitations
 

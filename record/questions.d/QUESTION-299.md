@@ -248,7 +248,7 @@ The run's results are in [QUESTION-297](QUESTION-297.md)'s note of today.
 <!-- inactive-ok-file: THEORY-tmpyw6zp THEORY-tmpymo8o — new; filed by the lead's readings run of 2026-12-08 -->
 
 **Evidence on the lay psychology this question records, not on the
-ground** (LIT-3083, NOTE-tmp9t2w8; THEORY-tmpyw6zp, which `bears_on` this
+ground** ([LIT-3083](../literature.d/LIT-3083.md), [NOTE-tmp9t2w8](../notes.d/NOTE-tmp9t2w8.md); [THEORY-tmpyw6zp](../theory.d/THEORY-tmpyw6zp.md), which `bears_on` this
 question). It supports the summary's "Lay judgement reaches the far future
 only when prompted": at baseline, moral concern stays high for about seven
 generations and then falls to the fringe, and a reflection on harm to
@@ -258,7 +258,7 @@ for twice as many future generations as moral concern"). What grounds the
 obligation is not asked; participants were handed one ("Harm is harm,
 whenever it occurs").
 
-The same group's panel (LIT-3084, NOTE-tmpeefsj; THEORY-tmpymo8o) is
+The same group's panel ([LIT-3084](../literature.d/LIT-3084.md), [NOTE-tmpeefsj](../notes.d/NOTE-tmpeefsj.md); [THEORY-tmpymo8o](../theory.d/THEORY-tmpymo8o.md)) is
 background only here: it orders concern before future-self continuity and
 says nothing about what grounds the obligation. No edge from it to this
 question.

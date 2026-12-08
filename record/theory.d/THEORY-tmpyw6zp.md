@@ -40,7 +40,7 @@ defeated_if: >-
 bears_on:
 - QUESTION-299
 summary: >-
-  Law, Syropoulos, Young and O'Connor (2025), read in full in NOTE-tmp9t2w8
+  Law, Syropoulos, Young and O'Connor (2025), read in full in [NOTE-tmp9t2w8](../notes.d/NOTE-tmp9t2w8.md)
   (Read). Five pre-registered online US studies; the intervention result is
   Study 2 (N = 1,029), d about 0.34, same-session self-report. The sharp
   edge: no self is measured. The "interconnectedness of people across time"
@@ -53,8 +53,8 @@ summary: >-
 
 ## Source
 
-K. F. Law, S. Syropoulos, L. Young and B. B. O'Connor (2025), LIT-3083,
-read in NOTE-tmp9t2w8.
+K. F. Law, S. Syropoulos, L. Young and B. B. O'Connor (2025), [LIT-3083](../literature.d/LIT-3083.md),
+read in [NOTE-tmp9t2w8](../notes.d/NOTE-tmp9t2w8.md).
 
 ## What was actually shown
 
@@ -83,6 +83,6 @@ is positive-sum, and the present generation could have absorbed the rise.
 
 ## Bearing
 
-On QUESTION-299, as evidence for its summary's point that lay judgement
-reaches the far future only when prompted. Not on QUESTION-301: legacy
+On [QUESTION-299](../questions.d/QUESTION-299.md), as evidence for its summary's point that lay judgement
+reaches the far future only when prompted. Not on [QUESTION-301](../questions.d/QUESTION-301.md): legacy
 and being remembered are absent.
