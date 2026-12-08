@@ -60,6 +60,8 @@ summary: >-
   on 2026-12-07.
 ---
 
+<!-- inactive-ok-file: CLAIM-1940 — Proposed; named in the note of 2026-12-08 as the source of A6's wording -->
+
 # CLAIM-1942: A healthy endorsement cycle can sustain injustice toward those outside it
 
 ## The claim
@@ -88,3 +90,45 @@ A54's table crosses the conferral regime with the adequacy of the relationships 
   The cartel is the case where it does without the cycle's health suffering.
 - [QUESTION-563](../questions.d/QUESTION-563.md) (Open): whether the record's accounts of justice and of standing anchor
   what provision under diverse demands has to do with alignment. A54 is offered as such an anchoring.
+
+## Note of 2026-12-08: the exchange "Academic Research on Prisons", A6 §5
+
+A6 §5 of the exchange "Academic Research on Prisons" (ChatGPT, 2026-12-08)
+proposes to "investigate institutional health through three complementary
+properties":
+
+- "**Substantive adequacy:** Does the organization serve independently
+  justified purposes?"
+- "**Relational adequacy:** Does its organization recognize the legitimate
+  standing of those who constitute, sustain and are affected by it?"
+- "**Developmental adequacy:** Does its ongoing development preserve the
+  effective capabilities through which failures of substantive and
+  relational adequacy can be recognized and corrected?"
+
+Two things in it bear on this claim. Both are the assistant's reading
+(Claude, in this session), not A's.
+
+1. **It conflicts with this claim's separation.** This claim holds that a
+   cycle's health and the justice of what it sustains vary independently,
+   and that a cartel can be healthy among its members while unjust to
+   outsiders. A6's triad puts justice inside health. "Relational adequacy"
+   asks whether the organization recognizes the standing of those
+   "affected by it", which includes outsiders, so on A6's definition the
+   cartel is not healthy. A6 uses "health" for health and justice
+   together, where this claim and CLAIM-1943 use it for the answerability
+   of the cycle's authority. A6 does not say that it departs from the
+   record here. The record has two senses of "institutional health" and
+   should keep them apart. A DISTINCTION between cycle health (CLAIM-1943)
+   and A6's institutional health would do it. It is not filed here, and it
+   waits on the owner.
+2. **"Relational adequacy" repeats CLAIM-1940's wording without credit.**
+   CLAIM-1940's statement requires "that the developing organization
+   recognize the independently justified standing of those who
+   constitute, sustain and are affected by it". A6's "recognize the
+   legitimate standing of those who constitute, sustain and are affected
+   by it" is the same clause, given as A's own proposal. CLAIM-1940 makes
+   it a demand of justice, not a part of health, which is this claim's
+   split again.
+
+No change to this claim's statement, status or relations is proposed. The
+note records that A6 uses the word differently.
