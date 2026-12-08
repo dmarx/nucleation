@@ -26,6 +26,7 @@
 - Faggion filed (LIT, NOTE, THEORY).
 - Adobor filed (LIT, NOTE, THEORY), as a neighbour of LIT-2531 and LIT-2535.
 - LIT-3398 Unavailable (v2, status note, dated note correcting its description); LIT-2535 and LIT-2531 dated notes.
+- CLAIM-tmp02pi0 filed (assistant's synthesis: what each ground makes owed).
 
 ## Next
 
