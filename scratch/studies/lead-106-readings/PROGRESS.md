@@ -33,6 +33,8 @@
   ARG-tmpxhid2 (Rejected: does not add to CLAIM-1076), LIT-3149 Active v2.
   Correction: scanpath and dwell differences significant vs unexposed
   controls only; vs trauma-exposed p = .046 > Bonferroni .016.
+- LIT-3178 (Kimble 2014) read and filed: NOTE-tmpy0de3, THEORY-tmpxlei9
+  (corroborates CLAIM-1069), LIT-3178 Active v2.
 
 ## Next
 
