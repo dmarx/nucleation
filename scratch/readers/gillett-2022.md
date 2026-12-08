@@ -326,3 +326,10 @@ Not needed: the work itself was read in full.
   Baumgartner and Casini's unsatisfiability result; the paper answers only the earlier
   fat-handedness form (B&G 2016, B&W 2017) and does so by changing the criterion. The LIT
   summary's framing should be corrected when the work is filed.
+
+## Filed (2026-12-08, uncommitted in /home/user/nucleation on claude/read-hurley-batch-1)
+
+NOTE-tmp1kuxg (Read), THEORY-tmp8c20u (Proposed, interpretive; corroborates CLAIM-528,
+CLAIM-530; bears_on QUESTION-598); LIT-tmpcqtu5 to Active, v2. Dated notes on CLAIM-528,
+THEORY-1288, QUESTION-598, LEAD-tmpru4se, LIT-1925, CLAIM-530, THEORY-1287, LEAD-126,
+LIT-1931, THEORY-334, THEORY-582, THEORY-612.
