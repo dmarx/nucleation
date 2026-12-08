@@ -45,7 +45,7 @@ summary: >-
   is the owner's call.
 ---
 
-<!-- inactive-ok-file: ADR-143 TERM-168 — Proposed, Open or new; the thesis it completes, the owner's, the tolerance result, the manuscript protocol, the route term and the holonomy question -->
+<!-- inactive-ok-file: TERM-168 — Proposed, Open or new; the thesis it completes, the owner's, the tolerance result, the manuscript protocol, the route term and the holonomy question -->
 
 # CLAIM-1238: Pairwise views can fail around a cycle
 

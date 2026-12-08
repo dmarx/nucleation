@@ -58,7 +58,6 @@ summary: >-
   session); adopting either is the owner's call.
 ---
 
-<!-- inactive-ok-file: ADR-124 — Proposed; the candidates and the decision this lead extends, cited whatever their standing -->
 
 # LEAD-235: Review for promotion the Proposed entries the record functionally treats as held, found from executed studies that reproduce, demonstrated claims whose premises are held, terms in settled use and entries that Active entries and manuscripts rely on, with reliance as a reason to review and never as warrant
 

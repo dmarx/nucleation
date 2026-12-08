@@ -202,7 +202,7 @@ The owner, at U21 of the exchange "Propose Executive Summaries" (ChatGPT, 2026-1
 
 This states the design intent behind the coupling this question asks about: luria couples schema change to governance because, on the owner's argument, no schema can be fixed in advance, so change must be expected and must be governed. The argument is filed as the owner's thesis ([CLAIM-1611](../claims.d/CLAIM-1611.md), bears_on this question), with A's development as [ARG-278](../arguments.d/ARG-278.md). It bears on the question's first half, what distinguishes luria from ontology and metamodel evolution, by giving the reason for the coupling. It does not answer the second half, whether the coupling does work that argumentation-governed or performance-gated evolution does not; that remains empirical, and [CLAIM-667](../claims.d/CLAIM-667.md)'s comparison is the design for it. A41 §7 of the same exchange puts the distinction as "a general framework for governed memory and a universal grammar of remembered content". The question stays Open. The wording is the assistant's (Claude, in this session); adopting it is the owner's call.
 
-<!-- inactive-ok-file: CASE-453 ADR-115 — new or Proposed; filed with the exchange "Consolidate Luria Config" -->
+<!-- inactive-ok-file: CASE-453 — new or Proposed; filed with the exchange "Consolidate Luria Config" -->
 
 ## Note of 2026-12-05: a proposal caught by a recorded decision
 

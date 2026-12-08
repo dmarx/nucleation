@@ -50,7 +50,7 @@ summary: >-
   wording is the assistant's (Claude, in this session), after [CLAIM-545](../claims.d/CLAIM-545.md) and
   A's; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: ADR-167 CLAIM-730 CLAIM-1706 CLAIM-1722 THEORY-2379 — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- inactive-ok-file: CLAIM-730 CLAIM-1706 CLAIM-1722 THEORY-2379 — Proposed, Rejected or new; entries this filing cites as open -->
 <!-- inactive-ok-file: CLAIM-624 CLAIM-603 — Proposed; the record's entries this term draws its wording from or sets beside, cited with their standing -->
 
 # TERM-124: domination

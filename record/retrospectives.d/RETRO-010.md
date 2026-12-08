@@ -56,7 +56,6 @@ summary: >-
   bookkeeping edits on many entries are the right granularity.
 ---
 
-<!-- inactive-ok-file: ADR-143 ADR-151 — Proposed; the decisions this retrospective reviews -->
 
 # RETRO-010: The stretch from the governance-of-possibility manuscript to the syntheses rule, 2026-11-23 to 2026-11-25: owner corrections were turned into decisions and skills within the hour, but the same error recurred in five forms, filing the wrong kind of object because the rules' letter was followed over their purpose
 

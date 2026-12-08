@@ -73,7 +73,7 @@ integrates:
 ---
 <!-- inactive-ok-file: CLAIM-179 CLAIM-301 CLAIM-314 CLAIM-315 — Proposed; components and citations, with their standing -->
 <!-- inactive-ok-file: THEORY-1736 — filed from the exchange "luria experiment design", Proposed or Deferred; cited as filed alongside this entry -->
-<!-- inactive-ok-file: CLAIM-1403 ARG-262 CLAIM-1394 CLAIM-1369 CLAIM-1380 SYNTHESIS-016 SYNTHESIS-017 ADR-151 — Proposed or Open; filed from the exchange "Alignment consequences brainstorm" on 2026-11-26, the syntheses it is read beside, and the decision on how a synthesis is written -->
+<!-- inactive-ok-file: CLAIM-1403 ARG-262 CLAIM-1394 CLAIM-1369 CLAIM-1380 SYNTHESIS-016 SYNTHESIS-017 — Proposed or Open; filed from the exchange "Alignment consequences brainstorm" on 2026-11-26, the syntheses it is read beside, and the decision on how a synthesis is written -->
 
 # SYNTHESIS-015: Anchoring entrenches; filing pays only on reuse
 

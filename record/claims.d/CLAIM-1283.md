@@ -51,7 +51,7 @@ works:
 - hyperarticles
 ---
 
-<!-- inactive-ok-file: CLAIM-178 ADR-143 CLAIM-1273 TERM-175 CLAIM-179 CLAIM-1344 TERM-177 CLAIM-1330 — Proposed; the claim generalized and its procedure, A's separable ideas, the reading and claims it meets, the assistant's gap fill on citing a version, and the owner's U4 to U6 -->
+<!-- inactive-ok-file: CLAIM-178 CLAIM-1273 TERM-175 CLAIM-179 CLAIM-1344 TERM-177 CLAIM-1330 — Proposed; the claim generalized and its procedure, A's separable ideas, the reading and claims it meets, the assistant's gap fill on citing a version, and the owner's U4 to U6 -->
 
 # CLAIM-1283: Publish the work, not the paper
 

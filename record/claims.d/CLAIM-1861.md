@@ -38,7 +38,7 @@ summary: >-
   the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-1862 CASE-464 TERM-234 ADR-176 — Proposed; the alternative reading, the episode, the term it uses and the decision it describes -->
+<!-- inactive-ok-file: CLAIM-1862 CASE-464 TERM-234 — Proposed; the alternative reading, the episode, the term it uses and the decision it describes -->
 
 # CLAIM-1861: The one-scheme rule kept what a chain checks
 

@@ -31,7 +31,7 @@ summary: >-
   and [CLAIM-1312](../claims.d/CLAIM-1312.md) (an account over accounts, later). The owner chooses.
 ---
 
-<!-- inactive-ok-file: ADR-146 ADR-145 CLAIM-1261 CLAIM-1312 — Proposed; the decisions that set up the atlas and the two alternative answers -->
+<!-- inactive-ok-file: CLAIM-1261 CLAIM-1312 — Proposed; the decisions that set up the atlas and the two alternative answers -->
 
 # QUESTION-540: Should the hyperarticle atlas be filed as an account of the record's argument, or as a manuscript composed of manuscripts
 

@@ -171,7 +171,6 @@ not by drift.
   record's norms rather than its entries.
 
 ## Reframings
-<!-- inactive-ok-file: ADR-120 — Proposed; the decision this section follows, 2026-11-21 -->
 
 **2026-11-20, the owner at U5 of the session ([ADR-120](../decisions.d/ADR-120.md)).** The same turn
 that reframed [CLAIM-772](CLAIM-772.md). Before: an entry's degrees of freedom narrowed "as

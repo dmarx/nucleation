@@ -70,7 +70,6 @@ summary: >-
 works:
 - governance-of-possibility
 ---
-<!-- inactive-ok-file: ADR-144 — Proposed, Rejected or new; entries this filing cites as open -->
 
 # CLAIM-982: Ablations tell resolve only in conjunction
 
