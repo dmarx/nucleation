@@ -1,0 +1,50 @@
+{
+ "seed": 399,
+ "n_graphs": 300,
+ "siphons_or_equal_ancestor_closed": 300,
+ "siphons_and_contain_ancestor_closed": 300,
+ "and_graphs_with_siphon_not_ancestor_closed": 209,
+ "no_p_semiflow": 300,
+ "every_siphon_critical_and_drainable": 300,
+ "minimal_siphon_selfreplicable_iff_cycle": 300,
+ "maxraf_equals_cycle_ancestry": 300,
+ "dynamics_runs": 60,
+ "dag_all_extinct": 60,
+ "cyclic_zero_sets_are_siphons": 60,
+ "two_cycle_sweep": [
+  {
+   "production_rate": 0.5,
+   "final": [
+    -0.0,
+    -0.0
+   ]
+  },
+  {
+   "production_rate": 0.9,
+   "final": [
+    -0.0,
+    -0.0
+   ]
+  },
+  {
+   "production_rate": 1.1,
+   "final": [
+    0.1,
+    0.1
+   ]
+  },
+  {
+   "production_rate": 2.0,
+   "final": [
+    1.0,
+    1.0
+   ]
+  }
+ ],
+ "raf_single_self_catalysed_reaction": [
+  "r"
+ ],
+ "raf_food_catalysed_reaction": [
+  "r"
+ ]
+}

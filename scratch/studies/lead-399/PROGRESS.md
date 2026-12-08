@@ -16,7 +16,31 @@ lead's siphon correspondence is welcome.
 
 ## Done
 
+- Copies located and read (2026-12-08), in the scratchpad lead-399/dl:
+  - LIT-3567: arXiv q-bio/0608019v2 (21 pp.), read in full.
+  - LIT-3575: arXiv 1309.3957v4 (29 pp.), read: abstract, sections 1-3,
+    5.3-5.4, 6, 7, 8; section 4 (convex rank-nullity) skimmed.
+  - LIT-3570: Europe PMC fullTextXML for PMC7568248 returned HTTP 500
+    (isOpenAccess N; NCBI efetch: publisher does not allow XML). Read the
+    authors' HAL deposit hal-03008600 (published version with SI, 36 pp.):
+    main text in full; SI Appendix A.3.c and B.1-B.3 read.
+  - LIT-3552: the one located lawful copy, ir.canterbury.ac.nz bitstream
+    74a31f99-..., answered with a Cloudflare challenge (HTTP 403),
+    2026-12-08; not retried. Unfetched. Neighbour read instead: Hordijk
+    2023, arXiv 2303.01809 (not held in the record), in full.
+- Numeric check crn_check.py + tests (7 pass); results in
+  crn_check_results.json; all checks hold.
+
+## Choices
+
+- Order: the lead's (LIT-3567, LIT-3575, LIT-3570, then LIT-3552 as the
+  first comparison). Four works; no others named.
+- Capacity-to-species mapping: capacities as species, production as
+  catalytic reactions; both "or" and "and" readings of production checked.
+
 ## Next
 
-- Locate copies (arXiv q-bio/0608019, arXiv 1309.3957, Europe PMC
-  PMC7568248, Hordijk-Steel author copy).
+- File NOTE + THEORY + LIT update per work; neighbour LIT/NOTE/THEORY for
+  Hordijk 2023; dated notes on CLAIM-516, QUESTION-580, THEORY-2480,
+  LEAD-399, LEAD-393, CLAIM-604; CASE for the numeric check; ARGs;
+  changelog fragment.
