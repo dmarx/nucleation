@@ -45,7 +45,7 @@ Anything first-hand of Vallor's argument.
 
 ## Note of 2026-12-08: Gallagher and Petracca (2022), read
 
-From [NOTE-tmpucw31](../notes.d/NOTE-tmpucw31.md) ([LIT-3745](../literature.d/LIT-3745.md)), filed as [THEORY-tmpb8wwy](THEORY-tmpb8wwy.md). **A
+From [NOTE-2462](../notes.d/NOTE-2462.md) ([LIT-3745](../literature.d/LIT-3745.md)), filed as [THEORY-2565](THEORY-2565.md). **A
 parallel.** Gallagher and Petracca likewise suspect that reliance on
 reliable mechanisms "may preempt anything like imaginative cognitive
 engagement and simply lead to cognitive atrophy" (p. 17), unshown there as

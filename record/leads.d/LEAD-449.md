@@ -66,7 +66,7 @@ assistant's (Claude, in this session).
 
 ## Note of 2026-12-08: Baumgartner and Wilutzky (2017), read
 
-Read in full in [NOTE-tmpyto2q](../notes.d/NOTE-tmpyto2q.md) ([LIT-tmpryfly](../literature.d/LIT-tmpryfly.md)), filed as [THEORY-tmpdl02r](../theory.d/THEORY-tmpdl02r.md).
+Read in full in [NOTE-2463](../notes.d/NOTE-2463.md) ([LIT-3803](../literature.d/LIT-3803.md)), filed as [THEORY-2566](../theory.d/THEORY-2566.md).
 **Qualifies; it supports leaving "realize" out.** It is the critique of
 the mutual-manipulability literature A4 §6 hoped would make the roles
 experimentally tractable, applied to Kaplan (2012, [LIT-3737](../literature.d/LIT-3737.md), as
@@ -84,7 +84,7 @@ address it. The wording is the reader's (Claude, in this session).
 ## Note of 2026-12-08: Gillett, Whyte, Hewitson and Kaplan (2022), read
 
 Background, and a contrast on the lead's scope. [LIT-3740](../literature.d/LIT-3740.md)
-([NOTE-tmp1kuxg](../notes.d/NOTE-tmp1kuxg.md)) gives a design template the lead can use for its four
+([NOTE-2452](../notes.d/NOTE-2452.md)) gives a design template the lead can use for its four
 roles: intervene on the input and monitor the candidate process while
 checking that the output is still produced (top-down); inhibit the
 candidate and monitor the output (bottom-up), as in the block-copying case

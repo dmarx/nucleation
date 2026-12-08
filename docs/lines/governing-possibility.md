@@ -18,7 +18,7 @@ regulation as the governance of which organizations a system can attain, sustain
 | QUESTION | 3 | 0 | 0 | 0 | 3 |
 | TERM | 3 | 8 | 0 | 0 | 11 |
 | CASE | 3 | 0 | 0 | 0 | 3 |
-| ARG | 2 | 0 | 0 | 0 | 2 |
+| ARG | 2 | 1 | 0 | 0 | 3 |
 | DISTINCTION | 0 | 1 | 0 | 0 | 1 |
 | LEAD | 7 | 0 | 0 | 0 | 7 |
 
@@ -63,6 +63,7 @@ THEORY, LIT and NOTE entries a member names, or that name a member, with
 the members they touch. A member linked only through a reading is attached
 through it.
 
+- [THEORY-2568](../../record/theory.d/THEORY-2568.md) — Rietveld and Kiverstein hold that affordances are relations between aspects of the material environment and abilities available in a form of life *(Proposed)* ← [CLAIM-1961](../../record/claims.d/CLAIM-1961.md), [ARG-289](../../record/arguments.d/ARG-289.md)
 - [THEORY-153](../../record/theory.d/THEORY-153.md) — Viability needs five recursive subsystems *(Proposed)* ← [CLAIM-099](../../record/claims.d/CLAIM-099.md)
 - [THEORY-1335](../../record/theory.d/THEORY-1335.md) — Enabling constraints yield top-down governance *(Active)* ← [CLAIM-582](../../record/claims.d/CLAIM-582.md)
 - [THEORY-2261](../../record/theory.d/THEORY-2261.md) — Dual control trades performance for information *(Proposed)* ← [TERM-244](../../record/terms.d/TERM-244.md)
@@ -98,7 +99,6 @@ to the readings count as inside. Members [ADR-085](../../record/decisions.d/ADR-
 - [CLAIM-1628](../../record/claims.d/CLAIM-1628.md): 1 relation(s) inside, 5 outside; also on dependence-and-domination: The capacities support must preserve are the governing ones
 - [LEAD-267](../../record/leads.d/LEAD-267.md): 0 relation(s) inside, 5 outside; also on rightful-power, readiness: Simulate four constitutional organizations under changing environments, one with stable specifications and costly revision, one with concentrated executive direction, one preserving inherited relational constraints, one with differentiated authority and protected inquiry and reconfiguration pathways, measuring ordinary performance, coordination cost, continuity of commitments, upkeep, independent corrective capacity and the ability to realize legitimate revisions
 - [CLAIM-1350](../../record/claims.d/CLAIM-1350.md): 1 relation(s) inside, 4 outside; also on learning-and-inquiry, distributed-agency: An unconstituted purpose is not an inaccessible one
-- [CLAIM-1961](../../record/claims.d/CLAIM-1961.md): 0 relation(s) inside, 4 outside; also on organization-of-perspective: Available, salient and practically effective possibilities need not coincide
 - [CASE-412](../../record/cases.d/CASE-412.md): 1 relation(s) inside, 4 outside; also on readiness, formal-apparatus, realizability: Regulation model under six budget regimes
 - [LEAD-256](../../record/leads.d/LEAD-256.md): 0 relation(s) inside, 4 outside; also on distributed-agency, dependence-and-domination, readiness: Put the exchange's testbeds on one organizational state, participants, contracts, capabilities, authority, monitoring and resources, whose transition returns the organization its own activity changed, with normative evaluation kept outside the monitoring it changes, so the six experiment families extend one architecture and each compares regimes matched on ordinary performance by their divergence under perturbation of the governing relationships
 - [CLAIM-1794](../../record/claims.d/CLAIM-1794.md): 1 relation(s) inside, 3 outside; also on learning-and-inquiry: Governing how one learns differs from being able to learn: an organization's realization, its susceptibility and the development of its susceptibility are three orders of achievement, each with its own control problem
@@ -195,6 +195,7 @@ lines.
 
 - [ARG-077](../../record/arguments.d/ARG-077.md), Active, 0 rest on it: Capacity barrier → reaching costs more [grounds [CASE-233](../../record/cases.d/CASE-233.md)] (also: realizability, readiness)
 - [ARG-238](../../record/arguments.d/ARG-238.md), Active, 0 rest on it: Stored work → governance across time [concludes [CLAIM-1060](../../record/claims.d/CLAIM-1060.md)] (also: readiness, realizability)
+- [ARG-289](../../record/arguments.d/ARG-289.md), Proposed, 0 rest on it: Rietveld and Kiverstein's landscape of affordances, as evidence, shows that what a form of life affords and what solicits an individual need not coincide [grounds [THEORY-2568](../../record/theory.d/THEORY-2568.md); concludes [CLAIM-1961](../../record/claims.d/CLAIM-1961.md)] (also: organization-of-perspective)
 
 ### DISTINCTION
 

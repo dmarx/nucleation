@@ -71,7 +71,7 @@ reading holds the join as the authors' proposal, not a finding.
 
 ## Note of 2026-12-08: Sani, Herrera and Bowe (2009), read
 
-From the reading in [NOTE-tmpzpfr9](../notes.d/NOTE-tmpzpfr9.md) ([LIT-tmpmt0id](../literature.d/LIT-tmpmt0id.md); [THEORY-tmp859oj](THEORY-tmp859oj.md)), read as a stand-in for Sani 2025 ([LIT-3725](../literature.d/LIT-3725.md), Unfetched) for its perceived-persistence half only.
+From the reading in [NOTE-2464](../notes.d/NOTE-2464.md) ([LIT-3795](../literature.d/LIT-3795.md); [THEORY-2563](THEORY-2563.md)), read as a stand-in for Sani 2025 ([LIT-3725](../literature.d/LIT-3725.md), Unfetched) for its perceived-persistence half only.
 **The same design, a refinement.** Sani, Herrera and Bowe cite Castano et
 al. (2002) for the effect this account reports (p. 3) and put perceived
 collective continuity where this account puts perceived entitativity: a
@@ -82,4 +82,4 @@ on continuity (pp. 7–8). It is the same mechanism, a group perceived as
 lasting beyond the self, with the perceived property named and tested as a
 mediator; neither measures entitativity and continuity together. The same
 replication caveat holds ([NOTE-1322](../notes.d/NOTE-1322.md)). No status change; no edge is written
-here, and whether [THEORY-tmp859oj](THEORY-tmp859oj.md) `extends` this one is left to the lead.
+here, and whether [THEORY-2563](THEORY-2563.md) `extends` this one is left to the lead.

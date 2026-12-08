@@ -68,7 +68,7 @@ identity at all, stays with [QUESTION-284](QUESTION-284.md).
 
 ## Note of 2026-12-08: Baumgartner and Wilutzky (2017), read
 
-Read in full in [NOTE-tmpyto2q](../notes.d/NOTE-tmpyto2q.md) ([LIT-tmpryfly](../literature.d/LIT-tmpryfly.md)), filed as [THEORY-tmpdl02r](../theory.d/THEORY-tmpdl02r.md)
+Read in full in [NOTE-2463](../notes.d/NOTE-2463.md) ([LIT-3803](../literature.d/LIT-3803.md)), filed as [THEORY-2566](../theory.d/THEORY-2566.md)
 (`bears_on` this question). **Supports the answer "in general, no"**, for
 cognitive phenomena: "There cannot exist an experimentum crucis for
 constitution" (draft p. 16). It adds an asymmetry the answer does not
@@ -81,8 +81,8 @@ intervention given known levels. The wording is the reader's (Claude, in this se
 ## Note of 2026-12-08: Gillett, Whyte, Hewitson and Kaplan (2022), read
 
 Consistent with the answer, from the side that defends mutual
-manipulability (`bears_on` written on [THEORY-tmp8c20u](../theory.d/THEORY-tmp8c20u.md)). [LIT-3740](../literature.d/LIT-3740.md)
-([NOTE-tmp1kuxg](../notes.d/NOTE-tmp1kuxg.md)) recasts the experiments as tests of whether a part lies
+manipulability (`bears_on` written on [THEORY-2564](../theory.d/THEORY-2564.md)). [LIT-3740](../literature.d/LIT-3740.md)
+([NOTE-2452](../notes.d/NOTE-2452.md)) recasts the experiments as tests of whether a part lies
 causally between a phenomenon's input and output, a diachronic question,
 and takes parthood as given (fn 1), setting "the distinction of causation
 and constitution" aside (fn 5). It does not claim that interventions tell

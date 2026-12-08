@@ -186,6 +186,7 @@ through it.
 - [THEORY-2357](../../record/theory.d/THEORY-2357.md) — Liberation lies in shrinking heteronomous work and enlarging autonomous activity *(Proposed)* ← [CLAIM-681](../../record/claims.d/CLAIM-681.md)
 - [THEORY-2358](../../record/theory.d/THEORY-2358.md) — The work ethic should be contested and postwork demands made *(Proposed)* ← [CLAIM-681](../../record/claims.d/CLAIM-681.md)
 - [THEORY-2376](../../record/theory.d/THEORY-2376.md) — Familial relationship goods ground parents' rights and license only the partiality those goods require *(Proposed)* ← [CLAIM-1697](../../record/claims.d/CLAIM-1697.md)
+- [THEORY-2563](../../record/theory.d/THEORY-2563.md) — Death reminders raise perceived group continuity, which raises identification *(Proposed)* ← [QUESTION-301](../../record/questions.d/QUESTION-301.md)
 - [LIT-1728](../../record/literature.d/LIT-1728.md) — Reinterpreting the empathy–altruism relationship: When one into one equals oneness *(Active)* ← [CLAIM-491](../../record/claims.d/CLAIM-491.md)
 - [LIT-1729](../../record/literature.d/LIT-1729.md) — Empirical Approaches to Altruism *(Active)* ← [CLAIM-494](../../record/claims.d/CLAIM-494.md)
 

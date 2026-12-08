@@ -145,7 +145,7 @@ design.
 
 ## Note of 2026-12-08: Pham (2025), read
 
-From the reading in [NOTE-tmp61iea](../notes.d/NOTE-tmp61iea.md) ([LIT-3753](../literature.d/LIT-3753.md)). **Does §3 meet this
+From the reading in [NOTE-2455](../notes.d/NOTE-2455.md) ([LIT-3753](../literature.d/LIT-3753.md)). **Does §3 meet this
 account's `promote_when`? No.** The `promote_when` asks for three things.
 
 - *Persistence conditions through a change of structure.* §3 offers

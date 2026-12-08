@@ -189,7 +189,7 @@ the capacity to revise well. No change to this claim.
 
 ## Note of 2026-12-08: Slaby (2016), read
 
-From [NOTE-tmp5rsca](../notes.d/NOTE-tmp5rsca.md) ([LIT-3756](../literature.d/LIT-3756.md)). **Presses on it.** Slaby's Outlook: the
+From [NOTE-2454](../notes.d/NOTE-2454.md) ([LIT-3756](../literature.d/LIT-3756.md)). **Presses on it.** Slaby's Outlook: the
 capacity to examine a domain is itself formed by it ("whether there can even
 be so much as a space for critical assessment of those very domains ...
 which have brought about our subjective and evaluative perspectives"),
@@ -199,7 +199,7 @@ capacity to revise well. No relation.
 
 ## Note of 2026-12-08: Gallagher and Petracca (2022), read
 
-From [NOTE-tmpucw31](../notes.d/NOTE-tmpucw31.md) ([LIT-3745](../literature.d/LIT-3745.md)). **Background.** The paper's nearest
+From [NOTE-2462](../notes.d/NOTE-2462.md) ([LIT-3745](../literature.d/LIT-3745.md)). **Background.** The paper's nearest
 passage is the 2008 counterfactual, that relational trust could have let
 "dissenting voices about the unreliability of the pricing mechanism" be
 heard (p. 18), which touches an institution's capacity to correct a

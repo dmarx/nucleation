@@ -136,7 +136,7 @@ No status changes.
 
 ## Note of 2026-12-08: Slaby (2016), read
 
-From [NOTE-tmp5rsca](../notes.d/NOTE-tmp5rsca.md) ([LIT-3756](../literature.d/LIT-3756.md)). **A parallel** to the conscience arm.
+From [NOTE-2454](../notes.d/NOTE-2454.md) ([LIT-3756](../literature.d/LIT-3756.md)). **A parallel** to the conscience arm.
 Slaby quotes Gregg's presence bleed, "the sense of responsibility workers
 feel in making themselves ready and willing to work beyond paid hours" (The
 socially invaded mind II), carried by networked devices rather than by an

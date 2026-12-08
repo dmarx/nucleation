@@ -347,6 +347,7 @@ through it.
 - [THEORY-2520](../../record/theory.d/THEORY-2520.md) — Chunking, which stores the result of each resolved impasse as a production, is a general learning mechanism *(Proposed)* ← [CLAIM-761](../../record/claims.d/CLAIM-761.md)
 - [THEORY-2525](../../record/theory.d/THEORY-2525.md) — With a suitable tokenizer even a unigram model over tokens comes near the optimal loss on Markov data that transformers fail to learn from characters *(Proposed)* ← [CLAIM-761](../../record/claims.d/CLAIM-761.md)
 - [THEORY-2540](../../record/theory.d/THEORY-2540.md) — A program learner that alternates solving tasks with compressing its solutions into a library grows a language in which later tasks are easier to solve *(Proposed)* ← [CLAIM-761](../../record/claims.d/CLAIM-761.md)
+- [THEORY-2573](../../record/theory.d/THEORY-2573.md) — Groups bound by their own precedent are minimal agents *(Proposed)* ← [QUESTION-602](../../record/questions.d/QUESTION-602.md)
 - [LIT-582](../../record/literature.d/LIT-582.md) — Biological organisation as closure of constraints *(Active)* ← [CLAIM-478](../../record/claims.d/CLAIM-478.md)
 - [LIT-905](../../record/literature.d/LIT-905.md) — The Architecture of Complexity *(Active)* ← [CLAIM-478](../../record/claims.d/CLAIM-478.md)
 
@@ -386,7 +387,7 @@ to the readings count as inside. Members [ADR-085](../../record/decisions.d/ADR-
 - [QUESTION-522](../../record/questions.d/QUESTION-522.md): 0 relation(s) inside, 1 outside; also on organizational-normativity: By what mechanism is an organization's classification of signal against noise revised, and what observation would measure its responsiveness to reasons for revising that classification, apart from its responsiveness within it?
 - [TERM-164](../../record/terms.d/TERM-164.md): 0 relation(s) inside, 1 outside; also on readiness, governing-possibility: destructive lock-in
 - [CASE-201](../../record/cases.d/CASE-201.md): 0 relation(s) inside, 1 outside; also on readiness: Fixed material, variable usable capacity
-- No relation at all: [QUESTION-528](../../record/questions.d/QUESTION-528.md), [QUESTION-564](../../record/questions.d/QUESTION-564.md), [QUESTION-602](../../record/questions.d/QUESTION-602.md)
+- No relation at all: [QUESTION-528](../../record/questions.d/QUESTION-528.md), [QUESTION-564](../../record/questions.d/QUESTION-564.md)
 
 ## All members
 

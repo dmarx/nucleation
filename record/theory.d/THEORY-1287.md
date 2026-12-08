@@ -114,7 +114,7 @@ read in [NOTE-1491](../notes.d/NOTE-1491.md).
 
 ## Note of 2026-12-08: Baumgartner and Wilutzky (2017), read
 
-Read in full in [NOTE-tmpyto2q](../notes.d/NOTE-tmpyto2q.md) ([LIT-tmpryfly](../literature.d/LIT-tmpryfly.md)), filed as [THEORY-tmpdl02r](THEORY-tmpdl02r.md).
+Read in full in [NOTE-2463](../notes.d/NOTE-2463.md) ([LIT-3803](../literature.d/LIT-3803.md)), filed as [THEORY-2566](THEORY-2566.md).
 **Supports, and checks second-hand a reading this entry left unchecked.**
 "What this does not say" reports that mutual manipulability adds a
 parthood condition and that neither text was reached. Baumgartner and
@@ -128,7 +128,7 @@ remove. No relation is written: both are readings. The wording is the reader's (
 
 ## Note of 2026-12-08: Gillett, Whyte, Hewitson and Kaplan (2022), read
 
-A parallel. [LIT-3740](../literature.d/LIT-3740.md) ([NOTE-tmp1kuxg](../notes.d/NOTE-tmp1kuxg.md)) defines a boundary by its
+A parallel. [LIT-3740](../literature.d/LIT-3740.md) ([NOTE-2452](../notes.d/NOTE-2452.md)) defines a boundary by its
 components, "under the reasonable assumption that a mechanism or system's
 boundaries fall in such a way as to include all its components"
 ("Original formulation of mutual manipulability"), and makes parthood a

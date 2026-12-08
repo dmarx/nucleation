@@ -312,7 +312,7 @@ allocate such influence ([QUESTION-594](../questions.d/QUESTION-594.md)).
 
 ## Note of 2026-12-08: Gallagher and Petracca (2022), read
 
-From [NOTE-tmpucw31](../notes.d/NOTE-tmpucw31.md) ([LIT-3745](../literature.d/LIT-3745.md)). **A contrast.** With Hawley, the paper
+From [NOTE-2462](../notes.d/NOTE-2462.md) ([LIT-3745](../literature.d/LIT-3745.md)). **A contrast.** With Hawley, the paper
 classes as reliability what this claim calls trust: "reliability applies to
 impersonal resources", while trustworthiness applies "where some form of
 assurance, responsibility or obligation is involved" (p. 8). A regularity

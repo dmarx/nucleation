@@ -51,7 +51,7 @@ What fixes the content of members' entitlements, or which successor bears an obl
 
 ## Note of 2026-12-08: Pham (2025), read
 
-Pham (2025), [LIT-3753](../literature.d/LIT-3753.md), read in [NOTE-tmp61iea](../notes.d/NOTE-tmp61iea.md), is a **contrast**: she
+Pham (2025), [LIT-3753](../literature.d/LIT-3753.md), read in [NOTE-2455](../notes.d/NOTE-2455.md), is a **contrast**: she
 works on numerical identity through change of members and structure, by
 structure and finally by goal (p. 112), where Thompson argues that
 obligations pass to successors whether or not they are the same group. No

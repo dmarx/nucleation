@@ -37,6 +37,8 @@ Grouped by `tags`, which every line holds in common — a line about two things 
 
 - [THEORY-071](../record/theory.d/THEORY-071.md) — Individuality alone is not agency *(Proposed)*
   - [THEORY-1119](../record/theory.d/THEORY-1119.md) — Minimal agency needs three sufficient marks *(Active)*
+    - [THEORY-2573](../record/theory.d/THEORY-2573.md) — Groups bound by their own precedent are minimal agents *(Proposed)*
+  - [THEORY-2567](../record/theory.d/THEORY-2567.md) — Group agents are operationally closed, precarious systems *(Proposed)*
 
 ### From Agency needs a standpoint that revises standards
 
@@ -674,6 +676,8 @@ Grouped by `tags`, which every line holds in common — a line about two things 
 
 - [THEORY-071](../record/theory.d/THEORY-071.md) — Individuality alone is not agency *(Proposed)*
   - [THEORY-1119](../record/theory.d/THEORY-1119.md) — Minimal agency needs three sufficient marks *(Active)*
+    - [THEORY-2573](../record/theory.d/THEORY-2573.md) — Groups bound by their own precedent are minimal agents *(Proposed)*
+  - [THEORY-2567](../record/theory.d/THEORY-2567.md) — Group agents are operationally closed, precarious systems *(Proposed)*
 
 ### From Graded intrinsic norms need adaptivity
 
@@ -964,11 +968,6 @@ Grouped by `tags`, which every line holds in common — a line about two things 
 - [THEORY-066](../record/theory.d/THEORY-066.md) — Markov blankets exist around almost any set *(Active)*
   - [THEORY-073](../record/theory.d/THEORY-073.md) — Blanket placement is fixed by prior modelling *(Active)*
     - [THEORY-1097](../record/theory.d/THEORY-1097.md) — No Markov blanket formulation individuates *(Proposed)*
-
-### From Individuality alone is not agency
-
-- [THEORY-071](../record/theory.d/THEORY-071.md) — Individuality alone is not agency *(Proposed)*
-  - [THEORY-1119](../record/theory.d/THEORY-1119.md) — Minimal agency needs three sufficient marks *(Active)*
 
 ### From Dependence-first bias rests on one mapping
 
@@ -2072,11 +2071,6 @@ Grouped by `tags`, which every line holds in common — a line about two things 
   - [THEORY-1246](../record/theory.d/THEORY-1246.md) — 'Contentless' meditation states aren't, nor alike *(Proposed)*
 
 ## philosophy-of-biology
-
-### From Individuality alone is not agency
-
-- [THEORY-071](../record/theory.d/THEORY-071.md) — Individuality alone is not agency *(Proposed)*
-  - [THEORY-1119](../record/theory.d/THEORY-1119.md) — Minimal agency needs three sufficient marks *(Active)*
 
 ### From Graded intrinsic norms need adaptivity
 

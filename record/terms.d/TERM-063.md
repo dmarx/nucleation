@@ -127,12 +127,12 @@ an agent and which autonomy it needs.
 
 ## Note of 2026-12-08: Lewis-Martin (2023), read
 
-The term's criterion applied to groups. [LIT-tmpggw76](../literature.d/LIT-tmpggw76.md) ([NOTE-tmp2he7n](../notes.d/NOTE-tmp2he7n.md); [THEORY-tmpkg428](../theory.d/THEORY-tmpkg428.md)) takes this term's three conditions from [LIT-566](../literature.d/LIT-566.md) as the core shared by group-agency accounts (§2). It then works out only the first, individuality, for groups, as operational closure plus precariousness of the group's processes. It explicitly refuses mentalistic criteria: "Agents are not necessarily mental beings" (p. 48). On the rivalry with [TERM-044](TERM-044.md), it sits with this term, though it does not discuss predictive or interventional criteria. It never checks a group for asymmetry or normativity. A use of the term, not evidence for it. No status change.
+The term's criterion applied to groups. [LIT-3789](../literature.d/LIT-3789.md) ([NOTE-2453](../notes.d/NOTE-2453.md); [THEORY-2567](../theory.d/THEORY-2567.md)) takes this term's three conditions from [LIT-566](../literature.d/LIT-566.md) as the core shared by group-agency accounts (§2). It then works out only the first, individuality, for groups, as operational closure plus precariousness of the group's processes. It explicitly refuses mentalistic criteria: "Agents are not necessarily mental beings" (p. 48). On the rivalry with [TERM-044](TERM-044.md), it sits with this term, though it does not discuss predictive or interventional criteria. It never checks a group for asymmetry or normativity. A use of the term, not evidence for it. No status change.
 
 ## Note of 2026-12-08: Rust (2025), read
 
-Rust (2025), [LIT-3749](../literature.d/LIT-3749.md), read in [NOTE-tmpnpw8t](../notes.d/NOTE-tmpnpw8t.md), works in this
-sense of agent and applies it to human groups ([THEORY-tmpxw75q](../theory.d/THEORY-tmpxw75q.md)). He reads
+Rust (2025), [LIT-3749](../literature.d/LIT-3749.md), read in [NOTE-2461](../notes.d/NOTE-2461.md), works in this
+sense of agent and applies it to human groups ([THEORY-2573](../theory.d/THEORY-2573.md)). He reads
 the norm condition as possibly "retentive", norms set by the system's own
 history of response, which concede no condition of failure (p. 52). Under
 that reading the term would class a precedent-bound group as an agent and a

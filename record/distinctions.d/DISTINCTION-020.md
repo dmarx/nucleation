@@ -113,7 +113,7 @@ and a fast dependence. [TERM-088](../terms.d/TERM-088.md) already calls the conv
 ## Note of 2026-12-08: Rust (2025), read
 
 A contrast that exposes a gap in the reading; no relation. Rust
-(2025), [LIT-3749](../literature.d/LIT-3749.md), read in [NOTE-tmpnpw8t](../notes.d/NOTE-tmpnpw8t.md), takes operational closure from
+(2025), [LIT-3749](../literature.d/LIT-3749.md), read in [NOTE-2461](../notes.d/NOTE-2461.md), takes operational closure from
 Di Paolo, Buhrmann and Barandiaran (2017) as a self-producing network of
 processes. He counts autocatalytic sets as closed (p. 33), and reads
 closure in human groups off role refilling: groups "are robust with respect

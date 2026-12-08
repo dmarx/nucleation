@@ -16,6 +16,7 @@ brief's parameters. To change a brief, edit its template; how is in
 | [Idea ledger for one segment of a long exchange](exchange-ledger.md) | reading one segment of a long exchange into an idea ledger |
 | [Promote a workshop summary to an EXEC entry](exec-promote.md) | promoting a workshop summary to an EXEC entry, refreshed against the current view |
 | [File the readings the record expects from unread works](expected-readings.md) | filing, from prior knowledge and unread, the accounts the record expects from registered works, marked as expected |
+| [File a reading in a shared tree](file-reading.md) | filing a reading just made, as a drafter in a shared tree - its NOTE, THEORY, LIT update, dated notes, quoted works and support judgements (read-and-file steps 8 and 9) |
 | [Judge whether a lead can be delegated to an agent](judge-delegation.md) | judging, for each of a list of LEADs, whether an agent could carry it out alone, and writing the `delegation` field |
 | [Judge whether a lead proposes untried work, or work nobody has checked for](judge-novelty.md) | judging, for each of a list of LEADs, whether its study is untried or its precedent unchecked, with the record's evidence |
 | [Draft a manuscript's outline](manuscript-outline.md) | drafting a manuscript's outline for the owner to workshop before any prose (write-manuscript step 2a) |
