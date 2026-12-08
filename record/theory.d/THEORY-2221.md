@@ -36,6 +36,7 @@ summary: >-
   A stand-in, in part, for [LIT-536](../literature.d/LIT-536.md).
 ---
 <!-- inactive-ok-file: THEORY-072 — Proposed; the account this one bears on -->
+<!-- inactive-ok-file: NOTE-tmpcefmd — new; the reading of 2026-12-08 cited in the dated note -->
 
 # THEORY-2221: Regulation is second-order control
 
@@ -57,3 +58,16 @@ locations. Its cases are prokaryotic (chemotaxis, the lac operon), and
 
 On [THEORY-072](THEORY-072.md): differentiation at distinct time scales, on this account, is
 a condition organisms meet beyond closure, not part of it.
+
+## Note of 2026-12-08: Bich (2024), read
+
+**Consistent; an extension by one of the authors**, no edge. Bich's
+"Organisational teleology 2.0" (LIT-3531, NOTE-tmpcefmd) takes this
+account of regulation over and makes it the ground of biological teleology,
+as "regulated closure" (p. 9). It applies the distinction to an ecological
+case, reporting after Nunes-Neto and colleagues that ecosystems realise "a
+form of closure of constraints, but not regulatory control" (p. 11), and
+leaves open whether they could. That does not meet this theory's
+`promote_when`: Bich is an author of the 2016 paper, and the verdict is
+reported rather than reached by the five requirements. The note is the
+assistant's (Claude, in this session).
