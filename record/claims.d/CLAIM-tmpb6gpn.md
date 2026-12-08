@@ -1,0 +1,82 @@
+---
+status: Proposed
+status_note: >-
+  Proposed: "integration" is undefined in A's statement and its example
+  gives no mechanism; the assistant's reading below narrows it to the
+  extension of a capacity, which the record can test against TERM-193.
+title: 'Greater cognitive integration does not imply greater autonomy for the integrated'
+statement: >-
+  An outside structure that extends what a member can do may at the same
+  time subordinate those capacities to another organization's
+  significance, so that the member's capacities grow while the member's
+  governance of the ends they serve shrinks
+version: 1
+role: thesis
+warrant: interpretive
+defeated_if: >-
+  A showing that every extension of a member's cognitive capacities by an
+  outside structure also extends the member's governance over the ends
+  those capacities serve, so that the employee case cannot occur; or that
+  the claim adds nothing to TERM-193 and CLAIM-602, every case it covers
+  being affective capture or supplied work eroding a learned capacity.
+tags:
+- emotion-and-affect
+- agency
+- embodied-cognition
+date: '2026-12-08'
+line:
+- organizational-affect
+- distributed-agency
+uses:
+- TERM-193
+bears_on:
+- QUESTION-070
+summary: >-
+  A4 §4 of the exchange "Susan Hurley Themes" (ChatGPT, 2026-12-08), on the
+  owner's U4, from Slaby's "mind invasion" as A describes it (Slaby 2016,
+  registered Deferred in the same filing): "greater cognitive integration
+  does not necessarily imply greater autonomy for the constituent agents",
+  with the example of an employee who becomes "increasingly effective at
+  recognizing what matters to their employer while becoming less capable of
+  recognizing what matters to themselves". Near TERM-193 (affective
+  capture) and CLAIM-602 (supplied work erodes learned capacity), neither
+  of which states it. The wording is A's (ChatGPT, at A4 of the exchange
+  "Susan Hurley Themes"); adopting it is the owner's call.
+---
+
+# CLAIM-tmpb6gpn: Greater cognitive integration does not imply greater autonomy for the integrated
+
+## The claim
+
+A4 §4 (L782–797): "An external structure may extend an individual's
+cognitive capacities while simultaneously subordinating those capacities to
+a different organization of practical significance." A calls mind invasion
+"a counterpart to extended cognition", and draws the caution that
+"greater cognitive integration does not necessarily imply greater autonomy
+for the constituent agents."
+
+The record holds affective capture (TERM-193), the persistent redirection
+of an organization's dispositions toward outcomes that diverge from its own
+concerns, and holds that supplied work erodes a learned capacity
+(CLAIM-602). Neither says that a capacity can grow while the governance of
+its ends shrinks: affective capture is about dispositions, not capacities,
+and CLAIM-602 about a capacity lost, not gained.
+
+## Gap filled: what "integration" has to mean
+
+A does not define "integration", and the employee example asserts the
+trade-off without a mechanism. Read as the extension of a capacity by an
+outside structure (the extended-mind sense A contrasts it with), the
+claim needs two measures that can move apart: what the member can do, and
+how far the member sets what that capacity is used for. The example then
+has a mechanism of TERM-193's kind: the structure that supplies the
+capacity also supplies the significance that directs it, by training
+attention on what matters to the employer. That makes the claim a case of
+affective capture with a gain in capacity, which is what it adds to
+TERM-193. The wording of this section is the assistant's (Claude, in this
+session).
+
+## What it does not say
+
+That integration reduces autonomy, or usually does. Only that the first
+does not imply the second.
