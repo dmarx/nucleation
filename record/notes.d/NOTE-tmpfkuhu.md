@@ -170,7 +170,7 @@ with very high objectives.
   notification to a human, page or ticket (footnote 2). Its "the
   requirements of the organization" (Table 5-9) is the nearest the chapter
   comes to the organizational reading, which is the claim's own.
-- The reading is filed as a Proposed THEORY.
+- The reading is filed as THEORY-tmpry50e, Proposed; the support judgement on CLAIM-1262 as ARG-tmppihgg.
 
 ## Limitations
 
