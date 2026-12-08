@@ -38,12 +38,20 @@ tags:
 date: '2026-12-08'
 source:
 - LIT-2233
+corroborates:
+- CLAIM-566
 bears_on:
 - QUESTION-398
 - QUESTION-399
+summary: >-
+  Silverman et al. (2026), LIT-2233, read in full in NOTE-tmpi0v6j from the
+  publisher's open-access PDF. A material that makes its own motors but not
+  its own energy or filaments, and whose flow does not feed back on the
+  expression that makes the motors: it assembles and persists while a
+  supplied stock lasts, and does not regenerate. The sharp edge: the
+  withdrawal of production is a side effect of a batch reaction depleting,
+  not a designed removal, and the final decay of flow is not plotted.
 ---
-<!-- inactive-ok-file: NOTE-tmpi0v6j — new; this work's reading, filed with it -->
-
 # THEORY-tmpqa4cr: Gene circuits make an active material's motor supply a programmed internal variable
 
 ## Source

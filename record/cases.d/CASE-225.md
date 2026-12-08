@@ -50,6 +50,7 @@ summary: >-
   numbers. A's caveat is kept: none of this says whether the control is
   coercive. The wording is A's; adopting it is the owner's call.
 ---
+<!-- inactive-ok-file: THEORY-tmpwicv1 THEORY-tmp2von5 — Proposed; the readings filed by the lead's run of 2026-12-08, cited in its dated note -->
 
 # CASE-225: Forced Stuart–Landau oscillator
 
@@ -110,3 +111,26 @@ Kurths, "Oscillation quenching mechanisms", registered unread as
 ## Note of 2026-11-25: rerun by a session other than the filer's
 
 Rerun on 2026-11-25 by the assistant, a session other than the filer's, in the recomputation pass of [LEAD-252](../leads.d/LEAD-252.md), at the owner's go-ahead of 2026-11-25 ("go ahead with the reruns"). The reader's rerun was not kept, so it was rebuilt from the case's text as `scratch/formal/forced_stuart_landau_check.py` (numpy and scipy), run with python3 -I, at μ = 0.5, u = 1, ω = 1, F = 0.02, Ω = 1.3. The driven amplitude under control is 0.03424 (mean over the last 50 time units of 400), against the predicted 0.03430 and the case's 0.03428. With the drive removed and the control kept, |z| falls to 1.6 × 10⁻¹⁴, the integrator's tolerance (the case's 4 × 10⁻³⁶ is the same decay taken further). With both removed, |z| = 0.7071 = √μ (the case's 0.7075 is short of convergence). And with u = 0 and a drive large enough to lock (F = 0.3), a self-sustained (μ = 0.5) and a damped (μ = −0.5) oscillator both run at the drive's frequency 1.3000, and only the drive's withdrawal parts them (0.7071 against 0). Everything reproduces. No status change: a construction, A's, whose adoption is the owner's call. The note is the assistant's (Claude, in this session).
+
+
+## Note of 2026-12-08: the oscillation-quenching and adaptive-oscillator primaries, read
+
+Two works this case named were read in the transient-support lead's run
+(LEAD-025).
+
+- **Koseska, Volkov and Kurths (2013), the oscillation-quenching review
+  the case cites** ([LIT-2234](../literature.d/LIT-2234.md), read in part; [THEORY-tmpwicv1](../theory.d/THEORY-tmpwicv1.md)). The DOI the
+  case attributes to Saxena, Prasad and Ramaswamy is confirmed as Koseska,
+  Volkov and Kurths. The review separates amplitude death (a homogeneous
+  steady state, no oscillation left) from oscillation death (an
+  inhomogeneous steady state coexisting with oscillation), and its models
+  carry no slow capacity variable, so the quenching is suppression, not
+  atrophy, as the case says. Both are held by the coupling: at zero
+  coupling each unit is on its own limit cycle.
+- **Righetti, Buchli and Ijspeert (2006)** ([LIT-2237](../literature.d/LIT-2237.md), read;
+  [THEORY-tmp2von5](../theory.d/THEORY-tmp2von5.md)) is the complement the case lacks: an adaptive
+  oscillator whose drive moves a slow frequency variable, so that
+  withdrawing the drive leaves a lasting change behind, where this case's
+  withdrawal of the drive alone leaves nothing but the unit's own capacity.
+
+No status changes.

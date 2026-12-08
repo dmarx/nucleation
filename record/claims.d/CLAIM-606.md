@@ -107,6 +107,7 @@ summary: >-
   and by whether an outflow is measured. The wording is the assistant's
   (Claude, in this session); adopting it is the owner's call.
 ---
+<!-- inactive-ok-file: THEORY-tmpwicv1 THEORY-tmp2von5 — Proposed; the readings filed by the lead's run of 2026-12-08, cited in its dated note -->
 <!-- inactive-ok-file: THEORY-2206 — Unfetched or new; Kosterlitz and Thouless and the lecture read in their place, 2026-11-22 -->
 <!-- inactive-ok-file: THEORY-2010 THEORY-2022 THEORY-2032 THEORY-2040 — Proposed; cited in this filing of 2026-11-19 -->
 <!-- inactive-ok-file: THEORY-2051 — Proposed; cited in this filing of 2026-11-19 -->
@@ -234,3 +235,21 @@ row's "how it ends": a vortex ends by meeting an antivortex, and the BKT
 transition is the temperature at which free pairs unbind. No edge; the
 claim's table is about isolated structures, the lecture about a phase.
 No status change.
+
+
+## Note of 2026-12-08: the oscillation-quenching and adaptive-oscillator primaries, read
+
+Two primaries were read in the transient-support lead's run (LEAD-025),
+both parallels to the claim's point that thresholds appear on every route,
+so that only withdrawing the supply tells which route a structure is on.
+
+- **Koseska, Volkov and Kurths (2013)** ([LIT-2234](../literature.d/LIT-2234.md), read in part;
+  [THEORY-tmpwicv1](../theory.d/THEORY-tmpwicv1.md)): oscillation death coexists with a limit cycle, a
+  bistability whose history decides the state, the kind of case in which
+  only an intervention tells the states apart.
+- **Righetti, Buchli and Ijspeert (2006)** ([LIT-2237](../literature.d/LIT-2237.md), read;
+  [THEORY-tmp2von5](../theory.d/THEORY-tmp2von5.md)): a localized oscillation that persists by an internal
+  balance needing no supply, with its frequency held by neutral stability,
+  a route not on the claim's list of three.
+
+No status changes.

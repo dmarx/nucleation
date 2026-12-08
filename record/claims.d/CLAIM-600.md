@@ -211,6 +211,7 @@ works:
 - governance-of-becoming
 - organizational-origins-of-misalignment
 ---
+<!-- inactive-ok-file: THEORY-tmp2von5 THEORY-tmpqa4cr — Proposed; the readings filed by the lead's run of 2026-12-08, cited in its dated note -->
 <!-- inactive-ok-file: CLAIM-603 CLAIM-606 THEORY-1477 — Proposed; components and readings cited with their standing -->
 
 # CLAIM-600: Safe withdrawal needs a self-sustaining process
@@ -557,4 +558,31 @@ Cohen and Levinthal (1990), now read ([NOTE-1712](../notes.d/NOTE-1712.md)), sup
 
 The one-and-two-dimensional "never ends" is for small and moderate amplitudes; above an amplitude
 where the energy peaks, "currently unknown", such oscillons may be unstable ([NOTE-1698](../notes.d/NOTE-1698.md), §2.8.6).
+No status changes.
+
+
+## Note of 2026-12-08: the adaptive-oscillator and gene-driven active-matter primaries, read
+
+Two of the line's primaries were read in the transient-support lead's run
+(LEAD-025); neither supplies the withdrawal episode the claim's conditions
+need to be tested, and one comes close.
+
+- **Righetti, Buchli and Ijspeert (2006)** ([LIT-2237](../literature.d/LIT-2237.md), read;
+  [THEORY-tmp2von5](../theory.d/THEORY-tmp2von5.md)) is consistent with the conditions and tests none of
+  them. The supported unit did all the work throughout (it oscillates with
+  or without input), and the learned change has no decay, so persistence
+  after withdrawal is assured by construction and cannot tell a
+  self-sustaining process from slow reversion: there is no reversion to
+  tell apart. Retention is stated and derived, not shown by a run.
+- **Silverman et al. (2026)** ([LIT-2233](../literature.d/LIT-2233.md), read in full;
+  [THEORY-tmpqa4cr](../theory.d/THEORY-tmpqa4cr.md)) is the nearest thing to a withdrawal episode the run
+  found, but it is unplanned: a batch reaction's gene expression stops when
+  shared resources deplete at ~6 h, and the active flow persists ~4 h
+  longer on a supplied energy stock it does not renew. The persistence is
+  spending a stock, not a self-sustaining process, which is the claim's
+  first condition read as a negative: support that supplies a stock rather
+  than starting something that keeps itself going is spent. No run restores
+  the resources to test for an ignition point or an outage ([CLAIM-604](CLAIM-604.md)),
+  and the final decay is not plotted.
+
 No status changes.

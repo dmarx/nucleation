@@ -65,6 +65,7 @@ summary: >-
   cycle, so over horizons longer than turnover the two converge. The
   wording is A's; adopting it is the owner's call.
 ---
+<!-- inactive-ok-file: THEORY-tmpqa4cr — Proposed; the readings filed by the lead's run of 2026-12-08, cited in its dated note -->
 <!-- inactive-ok-file: THEORY-2008 THEORY-2024 — Proposed; cited in this filing of 2026-11-19 -->
 
 # CLAIM-566: Assembly, persistence, regeneration differ
@@ -242,3 +243,17 @@ sophisticated self-maintenance while their constitutive rules remain
 externally specified". In this claim's terms, they regenerate without
 closure. Both are analogies, so no relation is written. The note is the
 assistant's (Claude, in this session).
+
+
+## Note of 2026-12-08: a gene-driven active material in which the three come apart, read
+
+Silverman et al. (2026) ([LIT-2233](../literature.d/LIT-2233.md), read in full; [THEORY-tmpqa4cr](../theory.d/THEORY-tmpqa4cr.md),
+Proposed), read in the transient-support lead's run (LEAD-025), is an
+experimental instance of the claim's distinction. A microtubule sheet
+powered by cell-free gene expression assembles (alignment, buckling,
+active turbulence), persists while a supplied energy stock lasts (flow
+outlasts protein synthesis by ~4 h on regenerated ATP), and does not
+regenerate (it makes its own motors but not its own energy or filaments,
+and flow does not feed back on expression). The three properties come
+apart in one system, which the claim holds they can. [THEORY-tmpqa4cr](../theory.d/THEORY-tmpqa4cr.md)
+`corroborates` this claim. No status changes.

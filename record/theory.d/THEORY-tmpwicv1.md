@@ -48,8 +48,6 @@ summary: >-
   it never switches a coupling off in time, and its models have no slow
   variable through which a long quench could become a lasting loss.
 ---
-<!-- inactive-ok-file: NOTE-tmpcg4ae — Skimmed; this work's reading, filed with it -->
-
 # THEORY-tmpwicv1: Amplitude death and oscillation death are distinct quenchings, both held by coupling
 
 ## Source

@@ -58,6 +58,7 @@ summary: >-
   owner's. The qualification is A's, tied to the record by the reader;
   the wording is A's; adopting it is the owner's call.
 ---
+<!-- inactive-ok-file: THEORY-tmpwicv1 THEORY-tmp2von5 — Proposed; the readings filed by the lead's run of 2026-12-08, cited in its dated note -->
 <!-- inactive-ok-file: CLAIM-163 — Superseded; cited as the earlier objection this claim is distinguished from -->
 <!-- inactive-ok-file: ARG-016 — Proposed; cited as the argument that superseded CLAIM-163 -->
 <!-- inactive-ok-file: CLAIM-618 — filed from the same exchange, Proposed -->
@@ -113,3 +114,26 @@ oscillation, and adaptive capacities.
 ## Note of 2026-11-22: the first project run, from [LEAD-098](../leads.d/LEAD-098.md)
 
 [LEAD-098](../leads.d/LEAD-098.md) ran the first project this claim names, [CASE-179](../cases.d/CASE-179.md)'s study with A12's three arms, as [CASE-333](../cases.d/CASE-333.md). The arms could have come out otherwise and showed what the output alone did not: under a drive, coupled and uncoupled, self-sustained and damped networks all locked, and only withdrawal told them apart; a suppressed network recovered after a short suppression and not after a long one, once a reciprocally maintained capacity had decayed; a unit whose capacity was knocked out kept oscillating, carried by its neighbours, until decoupling showed the loss. Displacing one member's drive separated common drive from coupling ([CLAIM-903](CLAIM-903.md)). The defeat condition asks for an arm that could come out otherwise; whether these meet it is the owner's call. No status change.
+
+
+## Note of 2026-12-08: three synchronization and active-matter primaries, read
+
+Three primaries behind this claim's laboratory were read in the
+transient-support lead's run (LEAD-025), each a parallel that fits the
+claim's framing without testing it.
+
+- **Koseska, Volkov and Kurths (2013)** ([LIT-2234](../literature.d/LIT-2234.md), read in part;
+  [THEORY-tmpwicv1](../theory.d/THEORY-tmpwicv1.md)): coupling that quenches oscillation is a control held
+  by the relation, not by either unit, which fits the claim's driven and
+  suppressed oscillator. The review frames amplitude death as
+  "stabilization control" and says nothing of legitimacy, as the claim
+  holds a drive fixes where control lies, not whether it is legitimate.
+- **Righetti, Buchli and Ijspeert (2006)** ([LIT-2237](../literature.d/LIT-2237.md), read;
+  [THEORY-tmp2von5](../theory.d/THEORY-tmp2von5.md)): external forcing for support and dependence, and
+  entrainment against learning as the route by which forcing leaves a
+  lasting change, which is the claim's individuation transition.
+- **Silverman et al. (2026)** ([LIT-2233](../literature.d/LIT-2233.md), read): a material whose activity
+  a gene circuit governs from within, a parallel to the claim's "a drive
+  fixes where control lies".
+
+No status changes.

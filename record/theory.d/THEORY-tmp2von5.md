@@ -43,8 +43,6 @@ summary: >-
   removes the input, and the learned frequency is kept because nothing
   restores or decays it, not because anything maintains it.
 ---
-<!-- inactive-ok-file: NOTE-tmpz0h7w — new; this work's reading, filed with it -->
-
 # THEORY-tmp2von5: An adaptive oscillator learns its input's frequency and keeps it when the input stops
 
 ## Source
