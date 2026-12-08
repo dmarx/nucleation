@@ -123,3 +123,13 @@ want to say that the ontology of the individuals is in question" (p. 9).
 They quote Adams and Aizawa's pendulum reply as from 2008 (p. 11); the
 record holds the 2001 paper and the 2010 reply, not the 2008 book. The
 wording is the reader's (Claude, in this session).
+
+## Note of 2026-12-08: Petracca and Gallagher (2025), read
+
+LIT-tmpiy5qh, read in full in NOTE-tmp98gmw. A contrast that leaves this
+account standing. The third-wave reply to cognitive bloat makes engaged
+coupling constitutive: "External resources become cognitive only when
+individuals engage and create the right coupling with the resource"
+(p. 7). That limits extension to engagement; it does not supply the
+premise this account asks for, what makes the engaged process cognitive.
+The wording is the reader's (Claude, in this session).

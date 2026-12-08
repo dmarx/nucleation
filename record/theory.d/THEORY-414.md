@@ -164,3 +164,19 @@ the mechanism this account presupposes for selecting among several
 equilibria: focal points, options the shared situation makes prominent and
 unique, on which mutual expectations converge. Support for the selection
 step, read from the account's source of salience.
+
+## Note of 2026-12-08: Petracca and Gallagher (2025), read
+
+LIT-tmpiy5qh, read in full in NOTE-tmp98gmw; its account is
+THEORY-tmpx84ix. A contrast, not a rival: the authors cite Hindriks and
+Guala (2015) and agree "that coordination revolves around rules", "if it
+is also specified that coordination is of and about practices, not about
+contentful rules located in the head" (p. 16). That denies this account's
+condition that players represent the equilibrium as rules, which the
+promote_when already names as needing a test; the paper supplies none.
+They also offer Aoki's self-enforcing equilibrium, "costly to break", as
+one explanation of stopping at the warden that needs no contentful rule
+(p. 11). Hindriks 2013 ("The location problem in social ontology"),
+which they cite for the 'where' question, is a different paper and not
+held. The promote_when is not met. The wording is the reader's (Claude,
+in this session).

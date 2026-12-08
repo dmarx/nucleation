@@ -105,3 +105,16 @@ persistence, affordances last as long as the form of life keeps the
 abilities: if people forgot how to play, pianos would stop affording music
 (p.189). It says nothing on authority or on organizations. The question is
 unchanged.
+
+## Note of 2026-12-08: Petracca and Gallagher (2025), read
+
+LIT-tmpiy5qh, read in full in NOTE-tmp98gmw; its account is
+THEORY-tmpx84ix, which now bears_on this question. For the norms of a
+cognitive institution, the paper makes the three organizations one
+practice: the practice is "meaningful ('contentful') per se" (p. 10), it
+is what settles conduct ("the rule is not in the traffic warden's gesture
+but in the coordinated activity of the system", p. 11), and it reproduces
+itself by sedimentation into "habits and routines" (p. 11). That is
+evidence that the three can coincide, for norms enacted in coordination,
+not an answer to when they come apart; the paper does not consider a
+divergence. The wording is the reader's (Claude, in this session).

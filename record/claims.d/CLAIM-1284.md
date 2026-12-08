@@ -246,3 +246,16 @@ bistability table. No change of status, statement or relations. The note
 is the assistant's (Claude, in this session); the derivation it checks is
 A's (ChatGPT, at A54 of the exchange "Branch · Branch · Propose Executive
 Summaries").
+
+## Note of 2026-12-08: Petracca and Gallagher (2025), read
+
+LIT-tmpiy5qh, read in full in NOTE-tmp98gmw. Background, no edge: the
+paper explains the stability of norms by habit ("at least since Thorstein
+Veblen", p. 12) and by "repeated interactions and sedimentations" into
+"relatively stable formations like habits and routines" (p. 11), and
+mentions Aoki's self-enforcing equilibrium "that could be costly to
+break" (p. 11). It has no loop through dependent investment, so it is
+neither evidence for this claim nor against it. The equilibrium
+explanation is one of the rivals this claim's defeater names; the paper
+names it and does not test it. No change. The wording is the reader's
+(Claude, in this session).

@@ -94,3 +94,16 @@ claimed precedence ([CLAIM-283](../claims.d/CLAIM-283.md)) and to legitimate jur
 
 The wording is the assistant's (Claude, in this session); adopting it is
 the owner's call.
+
+## Note of 2026-12-08: Petracca and Gallagher (2025), read
+
+LIT-tmpiy5qh, read in full in NOTE-tmp98gmw. A parallel, no edge. At the
+crossroads "the rule is not in the traffic warden's gesture but in the
+coordinated activity of the system comprising the traffic warden, car
+drivers, bikers, skaters, pedestrians" (p. 11): what settles conduct is
+placed in the system's uptake, not in the signaller, as this term places
+practical authority. The paper's passer-by who holds up a hand for
+children in the road, with "no rule prescribing to stop at that command;
+yet most of us would stop" (p. 11), is the case of practical authority
+without a grant. The paper does not use the word authority; the parallel
+is the reader's (Claude, in this session).
