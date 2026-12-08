@@ -256,16 +256,12 @@ and the second half, the rationality location problem and coordination
 
 ## Recheck
 
-Searched claims.d, theory.d, questions.d, cases.d, terms.d, distinctions.d,
-leads.d for: cognitive institution, socially extended mind, shared mental
-model, Frolov, Denzau, Gode/zero-intelligence, ecological rationality,
-location problem, cognitive bloat, parity principle, Menary/cognitive
-integration, Slors, Malafouris, habitus, Werner, rule-following, sediment,
-coordinative rationality, Aoki, Petracca, nudge/boost, mutual
-manipulability, extended mind, enactiv, mental model, norm located, Bourdieu,
-Wittgenstein, Hodgson/Veblen. No hit for cognitive institution, socially
-extended mind, Frolov, Denzau, ecological rationality, Slors, Malafouris,
-rule-following, coordinative rationality or Petracca. Held entries the
+Searched the seven schemes for about thirty terms the reading surfaced
+(cognitive institution, socially extended mind, Frolov, mental model,
+parity principle, cognitive bloat, ecological rationality, location
+problem, habitus, sediment, Aoki, Petracca, and others); none for
+cognitive institution, socially extended mind, Frolov, ecological
+rationality or Petracca. Held entries the
 first search missed, opened:
 
 - **THEORY-414** (Proposed), "Institutions are rules in equilibrium": the
@@ -294,8 +290,8 @@ first search missed, opened:
   habitus): a parallel - practice and habit rather than represented ends.
 - **TERM-149** (Proposed), shared perspective vs "socially learned norms":
   background; P&G's norms are neither shared models nor learned contents.
-- False hits set aside: CLAIM-570, THEORY-1396 ("location problem" in other
-  senses), THEORY-1492/CLAIM-1111/THEORY-1060 (Gode matched Kegode/Gödel).
+- False hits set aside after opening: CLAIM-570, THEORY-1396, THEORY-1492,
+  CLAIM-1111, THEORY-1060.
 
 ## Other works read or quoted
 
