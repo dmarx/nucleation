@@ -4,7 +4,7 @@ status_note: >-
   read in full 2026-12-08 ([NOTE-tmpyto2q](../notes.d/NOTE-tmpyto2q.md)) from the authors' penultimate
   draft; worth keeping as the application of the fat-handedness result to
   extended cognition and to Kaplan's mutual-manipulability criterion
-  ([LIT-tmpb7c97](LIT-tmpb7c97.md)): surgical mutual manipulability makes cognition
+  ([LIT-3737](LIT-3737.md)): surgical mutual manipulability makes cognition
   constituted neither in nor outside the brain, its fat-handed relaxation
   presupposes the boundary it was meant to find and leaves constitution
   underdetermined, so no experiment shows that an extracerebral process
@@ -17,7 +17,7 @@ history:
 - version: 1
   date: '2026-12-08'
   note: >-
-    Registered and read as a stand-in for Kaplan 2012 (LIT-tmpb7c97),
+    Registered and read as a stand-in for Kaplan 2012 (LIT-3737),
     whose lawful full text was not reached: it reconstructs Kaplan's
     criterion and his block-copying application, with page citations of
     Kaplan, and argues against them. Read in full, except the references,
@@ -90,7 +90,7 @@ Read in full in [NOTE-tmpyto2q](../notes.d/NOTE-tmpyto2q.md).
 
 ## Standing in the record
 
-It stands in for Kaplan 2012 ([LIT-tmpb7c97](LIT-tmpb7c97.md)) for that paper's criterion
+It stands in for Kaplan 2012 ([LIT-3737](LIT-3737.md)) for that paper's criterion
 and its block-copying application, as Baumgartner and Wilutzky
 reconstruct them, not for Kaplan's argument against rival criteria. It
 extends [THEORY-1288](../theory.d/THEORY-1288.md)'s result ([LIT-1934](LIT-1934.md), [LIT-1939](LIT-1939.md)) to extended cognition

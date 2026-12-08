@@ -151,7 +151,7 @@ Velasquez's objection is reported, not answered. The status is unchanged.
 
 ## Note of 2026-12-08: Rust (2025), read
 
-A contrast, no relation. Rust (2025), [LIT-tmpli34g](../literature.d/LIT-tmpli34g.md), read in
+A contrast, no relation. Rust (2025), [LIT-3749](../literature.d/LIT-3749.md), read in
 [NOTE-tmpnpw8t](../notes.d/NOTE-tmpnpw8t.md), separates group agency from responsibility. "some systems
 could qualify as minimal agents without being able to carry the reactive
 attitudes" (p. 31), which he sets against Björnsson and Hess's conditional,

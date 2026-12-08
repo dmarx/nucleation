@@ -154,7 +154,7 @@ person, moves unchanged to [QUESTION-235](../questions.d/QUESTION-235.md).
 
 ## Note of 2026-12-08: Gillett, Whyte, Hewitson and Kaplan (2022), read
 
-Background, secondhand. [LIT-tmpcqtu5](../literature.d/LIT-tmpcqtu5.md) ([NOTE-tmp1kuxg](../notes.d/NOTE-tmp1kuxg.md)) uses the same
+Background, secondhand. [LIT-3740](../literature.d/LIT-3740.md) ([NOTE-tmp1kuxg](../notes.d/NOTE-tmp1kuxg.md)) uses the same
 block-copying paradigm, from Ballard et al. 1995, as its worked case for
 mutual manipulability, and relays a control this entry does not report:
 under central fixation the task took "approximately three times longer"

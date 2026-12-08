@@ -109,7 +109,7 @@ The argument from the record's readings:
 
 ## Note of 2026-12-08: Slaby (2016), read
 
-From [NOTE-tmp5rsca](../notes.d/NOTE-tmp5rsca.md) ([LIT-tmps1m5i](../literature.d/LIT-tmps1m5i.md)). **Background.** Slaby's footnote 3 favours
+From [NOTE-tmp5rsca](../notes.d/NOTE-tmp5rsca.md) ([LIT-3756](../literature.d/LIT-3756.md)). **Background.** Slaby's footnote 3 favours
 complementarity over parity in extended-mind arguments: agent and machinery
 "form a single integrated system", "a whole new 'agent' or assemblage",
 which fits treating the couple as one combined form. No relation.

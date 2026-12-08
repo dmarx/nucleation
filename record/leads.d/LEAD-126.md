@@ -80,7 +80,7 @@ on; then Krickel, for [CLAIM-528](../claims.d/CLAIM-528.md)'s time scale.
 
 ## Note of 2026-12-08: Gillett, Whyte, Hewitson and Kaplan (2022), read
 
-An open, secondhand account of [LIT-1931](../literature.d/LIT-1931.md). [LIT-tmpcqtu5](../literature.d/LIT-tmpcqtu5.md) (Frontiers in
+An open, secondhand account of [LIT-1931](../literature.d/LIT-1931.md). [LIT-3740](../literature.d/LIT-3740.md) (Frontiers in
 Psychology, CC BY; read in full in [NOTE-tmp1kuxg](../notes.d/NOTE-tmp1kuxg.md) through Europe PMC's REST
 interface) reports Craver, Glennan and Povich's reformulation and quotes
 it at pp. 8801, 8812 and 8821: phenomena individuated by an input–output

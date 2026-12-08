@@ -1,6 +1,6 @@
 ---
 status: Read
-paper: 'LIT-tmpog7d8'
+paper: 'LIT-3753'
 title: 'Pham — Social Groups, Structure, and Change'
 version: 1
 history:

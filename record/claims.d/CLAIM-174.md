@@ -297,7 +297,7 @@ A contrast in method, with no relation written. [LIT-tmpggw76](../literature.d/L
 
 ## Note of 2026-12-08: Rust (2025), read
 
-A contrast, no relation. Rust (2025), [LIT-tmpli34g](../literature.d/LIT-tmpli34g.md), read in
+A contrast, no relation. Rust (2025), [LIT-3749](../literature.d/LIT-3749.md), read in
 [NOTE-tmpnpw8t](../notes.d/NOTE-tmpnpw8t.md), works wholly in the rival sense of agent, [TERM-063](../terms.d/TERM-063.md), which
 this claim does not claim. One point bears on test 2.
 

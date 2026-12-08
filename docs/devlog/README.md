@@ -6,6 +6,11 @@ Notes taken during the work, to revisit at the next retrospective (RETRO) - what
 
 ## Currently — [December 2026](2026-12.md)
 
+- [8 Dec 05:14 — ADR-002 leaves open a print month that precedes an exact online date](2026-12.md#adr-002-leaves-open-a-print-month-that-precedes-an-exact-online-date)
+- [8 Dec 05:14 — register-works at 1,040 remote branches: the per-ref grep was killed, and the first fix assumed a merge base the shallow clone lacks](2026-12.md#register-works-at-1040-remote-branches-the-per-ref-grep-was-killed-and-the-first-fix-assumed-a-merge-base-the-shallow-clone-lacks)
+- [8 Dec 05:14 — Filing "Susan Hurley Themes": searching by mechanism found the entries A missed, and opening codes found three A had wrong](2026-12.md#filing-susan-hurley-themes-searching-by-mechanism-found-the-entries-a-missed-and-opening-codes-found-three-a-had-wrong)
+- [8 Dec 03:08 — The Pages build ran out of heap; the record now generates no value pages](2026-12.md#the-pages-build-ran-out-of-heap-the-record-now-generates-no-value-pages)
+- [8 Dec 02:24 — A sweep's edit guard matched names: "conditions-of-correction" and "revised manuscript" kept 149 frivolous history items as edits](2026-12.md#a-sweeps-edit-guard-matched-names-conditions-of-correction-and-revised-manuscript-kept-149-frivolous-history-items-as-edits)
 - [7 Dec 22:26 — A line wrap that breaks at a code's hyphen hides the code from every scan](2026-12.md#a-line-wrap-that-breaks-at-a-codes-hyphen-hides-the-code-from-every-scan)
 - [7 Dec 21:26 — A sweep that removes citations strands the directives that excused them](2026-12.md#a-sweep-that-removes-citations-strands-the-directives-that-excused-them)
 - [7 Dec 18:30 — Briefs as views: a wrong theory from a stale checkout, and a design the owner had to supply](2026-12.md#briefs-as-views-a-wrong-theory-from-a-stale-checkout-and-a-design-the-owner-had-to-supply)
@@ -22,9 +27,9 @@ Notes taken during the work, to revisit at the next retrospective (RETRO) - what
 
 ## All books
 
-56 entries across 2 books, newest first.
+61 entries across 2 books, newest first.
 
 | Book | Entries | First | Last |
 |---|--:|---|---|
-| [2026-12](2026-12.md) | 13 | 2026-12-02 | 2026-12-07 |
+| [2026-12](2026-12.md) | 18 | 2026-12-02 | 2026-12-08 |
 | [2026-11](2026-11.md) | 43 | 2026-11-21 | 2026-11-30 |

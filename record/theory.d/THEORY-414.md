@@ -167,7 +167,7 @@ step, read from the account's source of salience.
 
 ## Note of 2026-12-08: Petracca and Gallagher (2025), read
 
-[LIT-tmpiy5qh](../literature.d/LIT-tmpiy5qh.md), read in full in [NOTE-tmp98gmw](../notes.d/NOTE-tmp98gmw.md); its account is
+[LIT-3744](../literature.d/LIT-3744.md), read in full in [NOTE-tmp98gmw](../notes.d/NOTE-tmp98gmw.md); its account is
 [THEORY-tmpx84ix](THEORY-tmpx84ix.md). A contrast, not a rival: the authors cite Hindriks and
 Guala (2015) and agree "that coordination revolves around rules", "if it
 is also specified that coordination is of and about practices, not about

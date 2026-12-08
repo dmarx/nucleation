@@ -2,25 +2,25 @@
 
 <!-- GENERATED below this line by `luria index` — edit README.stub instead. -->
 
-**[The record](tags/record.md)** (3) — what the schemes hold, and the rules between them:
+**The record** (3) — what the schemes hold, and the rules between them:
 [001](../../record/postmortems.d/POSTMORTEM-001.md) · [002](../../record/postmortems.d/POSTMORTEM-002.md) · [003](../../record/postmortems.d/POSTMORTEM-003.md)
 
-**[Taxonomy](tags/taxonomy.md)** (1) — the topic vocabulary and what enforces it:
+**Taxonomy** (1) — the topic vocabulary and what enforces it:
 [002](../../record/postmortems.d/POSTMORTEM-002.md)
 
-**[Mechanism](tags/mechanism.md)** (0) — identifiers, generation, the lint.
+**Mechanism** (0) — identifiers, generation, the lint.
 
-**[Migration](tags/migration.md)** (0) — what moves between this record and the Anthology of the SOTA, and why.
+**Migration** (0) — what moves between this record and the Anthology of the SOTA, and why.
 
-**[Style](tags/style.md)** (0) — a standing rule for how entries are written, applied each time one is; the style guide (docs/style-guide.md) is generated from the decisions carrying this tag.
+**Style** (0) — a standing rule for how entries are written, applied each time one is; the style guide (docs/style-guide.md) is generated from the decisions carrying this tag.
 
-**[ci](tags/ci.md)** (1):
+**ci** (1):
 [004](../../record/postmortems.d/POSTMORTEM-004.md)
 
-**[process](tags/process.md)** (3):
+**process** (3):
 [001](../../record/postmortems.d/POSTMORTEM-001.md) · [003](../../record/postmortems.d/POSTMORTEM-003.md) · [004](../../record/postmortems.d/POSTMORTEM-004.md)
 
-**By status:** [Draft](status/Draft.md) (1) · [Accepted](status/Accepted.md) (0) · [Superseded](status/Superseded.md) (3)
+**By status:** Draft (1) · Accepted (0) · Superseded (3)
 
 What the status column means in this scheme — the words are luria's, the meanings are this project's.
 

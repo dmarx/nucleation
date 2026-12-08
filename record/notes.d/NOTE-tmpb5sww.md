@@ -19,7 +19,7 @@ history:
     reality of affordances; the individual and affordances; affordances
     for "higher" cognition; conclusion) and the translators' footnotes.
     Skipped: the acknowledgements and the reference list (pp. 202-206).
-    The English original (LIT-tmplceu3) could not be fetched: the
+    The English original (LIT-3748) could not be fetched: the
     publisher's open-access PDF and academia.edu answered with a
     Cloudflare challenge, erikrietveld.com with HTTP 429. Quotes below are
     the translation's Russian, verbatim, with the reader's English glosses
@@ -210,7 +210,7 @@ intentionality".
 
 ## Bearing on the record
 
-- **[CLAIM-tmp5xjyh](../claims.d/CLAIM-tmp5xjyh.md)** (four sets of possibility need not coincide).
+- **[CLAIM-1961](../claims.d/CLAIM-1961.md)** (four sets of possibility need not coincide).
   Supports, in part, and qualifies. The paper has two of the sets:
   available to a form of life, and soliciting an individual. That most
   available affordances solicit no one in particular (p.193) documents

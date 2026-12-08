@@ -203,7 +203,7 @@ support from the owner-accepted [QUESTION-086](../questions.d/QUESTION-086.md) n
 
 ## Note of 2026-12-08: Jurgens and Kirchhoff (2019), read
 
-[LIT-tmp7t5yh](../literature.d/LIT-tmp7t5yh.md), read in full in [NOTE-tmpc5vbt](../notes.d/NOTE-tmpc5vbt.md). A contrast the paper does not
+[LIT-3733](../literature.d/LIT-3733.md), read in full in [NOTE-tmpc5vbt](../notes.d/NOTE-tmpc5vbt.md). A contrast the paper does not
 address: having argued that social interaction constitutes social
 cognition, the authors leave the criterion open and place their "bet on
 how to determine what makes up the constitutive relation" on
@@ -218,21 +218,21 @@ wording is the reader's (Claude, in this session).
 
 Read in full in [NOTE-tmpyto2q](../notes.d/NOTE-tmpyto2q.md) ([LIT-tmpryfly](../literature.d/LIT-tmpryfly.md)), filed as [THEORY-tmpdl02r](../theory.d/THEORY-tmpdl02r.md).
 **Independent support for the parthood point** (`corroborates` on
-[THEORY-tmpdl02r](../theory.d/THEORY-tmpdl02r.md)). Of Kaplan (2012, [LIT-tmpb7c97](../literature.d/LIT-tmpb7c97.md), unread), as they report
+[THEORY-tmpdl02r](../theory.d/THEORY-tmpdl02r.md)). Of Kaplan (2012, [LIT-3737](../literature.d/LIT-3737.md), unread), as they report
 it: "Kaplan (2012) interprets MM as a criterion for demarcating the
 boundaries of mechanisms. We believe that this is a misinterpretation due
 to the fact that he disregards MM's parthood condition." MM "is not
 designed for mechanism demarcation but for identifying constituents,
 given that it is clear what the boundaries of the relevant mechanism
 are" (draft p. 7 n. 2). Gillett, Whyte, Hewitson and Kaplan (2022,
-[LIT-tmpcqtu5](../literature.d/LIT-tmpcqtu5.md), read separately) concede the omission. Kaplan's criterion,
+[LIT-3740](../literature.d/LIT-3740.md), read separately) concede the omission. Kaplan's criterion,
 as these two papers report it, is the manipulability-only boundary test
 this claim says cannot place an outside controller outside. The wording is the reader's (Claude, in this session).
 
 ## Note of 2026-12-08: Gillett, Whyte, Hewitson and Kaplan (2022), read
 
 Supports, from the side that defends mutual manipulability (independent
-evidence; `corroborates` written on [THEORY-tmp8c20u](../theory.d/THEORY-tmp8c20u.md)). [LIT-tmpcqtu5](../literature.d/LIT-tmpcqtu5.md)
+evidence; `corroborates` written on [THEORY-tmp8c20u](../theory.d/THEORY-tmp8c20u.md)). [LIT-3740](../literature.d/LIT-3740.md)
 ([NOTE-tmp1kuxg](../notes.d/NOTE-tmp1kuxg.md)), working with the causal-betweenness criterion this claim's
 defeater names ([LIT-1931](../literature.d/LIT-1931.md)), says the parthood condition "is needed to ensure
 that the relationship between the component and phenomenon variables in MM

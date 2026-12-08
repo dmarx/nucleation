@@ -1,6 +1,6 @@
 ---
 status: Read
-paper: LIT-tmpli34g
+paper: LIT-3749
 title: 'Rust — Minimal Group Agency: A Bio-Social Ontology'
 version: 1
 history:
@@ -148,7 +148,7 @@ merely active system.
 
 Rust builds on Barandiaran, Rohde and Di Paolo ([LIT-566](../literature.d/LIT-566.md)). His Petersson is
 "Collectivity and Circularity" (2007, [LIT-tmpzn4g1](../literature.d/LIT-tmpzn4g1.md)), not the Petersson
-(2017) of [LIT-tmp3t2la](../literature.d/LIT-tmp3t2la.md). He cites Hurley (2005, [LIT-tmp5cjw1](../literature.d/LIT-tmp5cjw1.md)), Bratman
+(2017) of [LIT-3727](../literature.d/LIT-3727.md). He cites Hurley (2005, [LIT-3728](../literature.d/LIT-3728.md)), Bratman
 (2022, [LIT-3386](../literature.d/LIT-3386.md)) and List and Pettit (2011, [LIT-391](../literature.d/LIT-391.md)) without reading them
 anew. Rust's own earlier papers (2022, 2023a, 2024b) develop the retentive
 account, the Dworkin case and agent exclusion at length (fn 20, p. 50), and
@@ -171,9 +171,9 @@ Its account is [THEORY-tmpxw75q](../theory.d/THEORY-tmpxw75q.md).
 - **[DISTINCTION-020](../distinctions.d/DISTINCTION-020.md).** A contrast that exposes a gap in the paper.
 - **[TERM-088](../terms.d/TERM-088.md).** A parallel, and an instance of the slide between senses the
   term warns against.
-- **[QUESTION-tmp1mwq4](../questions.d/QUESTION-tmp1mwq4.md).** A direct attempt at the question.
-- **[LEAD-tmp2s146](../leads.d/LEAD-tmp2s146.md).** A worked instance of a matched-outcome contrast.
-- **Weaker bearings:** [QUESTION-tmpm1lkd](../questions.d/QUESTION-tmpm1lkd.md) (a parallel), [QUESTION-tmp6at3h](../questions.d/QUESTION-tmp6at3h.md)
+- **[QUESTION-602](../questions.d/QUESTION-602.md).** A direct attempt at the question.
+- **[LEAD-448](../leads.d/LEAD-448.md).** A worked instance of a matched-outcome contrast.
+- **Weaker bearings:** [QUESTION-607](../questions.d/QUESTION-607.md) (a parallel), [QUESTION-603](../questions.d/QUESTION-603.md)
   (background), [THEORY-139](../theory.d/THEORY-139.md) (a contrast), [THEORY-725](../theory.d/THEORY-725.md) (background),
   [THEORY-2483](../theory.d/THEORY-2483.md) and [THEORY-2488](../theory.d/THEORY-2488.md) (parallels), [TERM-063](../terms.d/TERM-063.md) (the sense the paper
   works in).

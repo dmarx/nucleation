@@ -22,7 +22,7 @@ history:
     "Copyright - All rights reserved"; the repository's notice: "You may
     print or download ONE copy of this document for the purpose of your own
     research or study." The chapter was read as the stand-in for
-    LIT-tmp6s0go (Synthese 2022), whose open CC BY copy was not fetched;
+    LIT-3731 (Synthese 2022), whose open CC BY copy was not fetched;
     the chapter's abstract was checked word for word against the article's
     abstract as Crossref serves it. Page numbers are the thesis's.
 date: '2026-12-08'
@@ -182,7 +182,7 @@ comparison with Rovane and Tuomela (results 8–9). The article's abstract
 does not mention the case verdicts of §6 (results 10–12), or List and
 Pettit. Their presence in the article is likely, given the reviewer
 footnotes the chapter keeps (fns. 1, 3, 7, 8), but it is not confirmed.
-[LIT-tmp6s0go](../literature.d/LIT-tmp6s0go.md) remains unread.
+[LIT-3731](../literature.d/LIT-3731.md) remains unread.
 
 Its sources are [LIT-566](../literature.d/LIT-566.md) (the three conditions and the individuality
 criterion, pp. 34 and 38), Di Paolo and Thompson 2014 and Di Paolo et al.
@@ -239,11 +239,11 @@ chapter quotes them.
   sense,** after setting aside "individualism" (fn. 1) and physical
   cohesion (p. 42). It shows the need to name a sense: without
   precariousness, a crystal would count as "self-individuating" (p. 46).
-- **[LEAD-tmp2s146](../leads.d/LEAD-tmp2s146.md) (a matched-outcome contrast for group agency): an
+- **[LEAD-448](../leads.d/LEAD-448.md) (a matched-outcome contrast for group agency): an
   instance of its intervention.** The John-and-Jane test (pp. 56–57)
   removes a member and asks whether the other's activity stops, which is
   the lead's "removing a member" intervention applied to individuality.
-- **Not a bearing:** [CLAIM-388](../claims.d/CLAIM-388.md), which the LIT summary for [LIT-tmp6s0go](../literature.d/LIT-tmp6s0go.md)
+- **Not a bearing:** [CLAIM-388](../claims.d/CLAIM-388.md), which the LIT summary for [LIT-3731](../literature.d/LIT-3731.md)
   named. Its "closure" is closure of a variable's dynamics, and the
   chapter's operational closure is mutual production of processes. The two
   should not be joined.
@@ -270,7 +270,7 @@ chapter quotes them.
    coupling-constitution fallacy (p. 49). The claim that Tuomela's account
    accepts the rescue chain (pp. 59–60) cites no passage. Adams and Aizawa
    are dated 2009 in the text and 2008 in the references.
-7. **This is the thesis version of [LIT-tmp6s0go](../literature.d/LIT-tmp6s0go.md).** The journal's wording
+7. **This is the thesis version of [LIT-3731](../literature.d/LIT-3731.md).** The journal's wording
    may differ.
 
 ## Open questions

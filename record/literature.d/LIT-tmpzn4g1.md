@@ -1,6 +1,6 @@
 ---
 status: Deferred
-status_note: 'Registered 2026-12-08 from the reading of Rust (2025), [LIT-tmpli34g](LIT-tmpli34g.md) ([NOTE-tmpnpw8t](../notes.d/NOTE-tmpnpw8t.md)), which quotes it at pp. 39-40 and fn 11; not read. Not the Petersson (2017) of [LIT-tmp3t2la](LIT-tmp3t2la.md). No copy was sought.'
+status_note: 'Registered 2026-12-08 from the reading of Rust (2025), [LIT-3749](LIT-3749.md) ([NOTE-tmpnpw8t](../notes.d/NOTE-tmpnpw8t.md)), which quotes it at pp. 39-40 and fn 11; not read. Not the Petersson (2017) of [LIT-3727](LIT-3727.md). No copy was sought.'
 title: 'Collectivity and Circularity'
 version: 1
 history:
@@ -32,7 +32,7 @@ summary: >-
   preferences, goals, or intentions", p. 147 as Rust quotes it). It does
   so on a broad, powers-based notion of causal agency that includes
   chemicals, and it departs from Hurley's units of activity, which carry
-  goals (fn 11). Distinct from Petersson (2017), [LIT-tmp3t2la](LIT-tmp3t2la.md).
+  goals (fn 11). Distinct from Petersson (2017), [LIT-3727](LIT-3727.md).
 ---
 
 # LIT-tmpzn4g1: Collectivity and Circularity
@@ -48,6 +48,6 @@ Björn Petersson (2007), The Journal of Philosophy 104(3), 138-156.
 
 Deferred. Unread, it grounds nothing. Registered because Rust (2025)
 quotes it on non-intentional collective activity and on its departure from
-Hurley ([LIT-tmp5cjw1](LIT-tmp5cjw1.md)), and the record's notes on [QUESTION-tmp6at3h](../questions.d/QUESTION-tmp6at3h.md) rely on
-that report. Keep it distinct from Petersson (2017), [LIT-tmp3t2la](LIT-tmp3t2la.md), on team
+Hurley ([LIT-3728](LIT-3728.md)), and the record's notes on [QUESTION-603](../questions.d/QUESTION-603.md) rely on
+that report. Keep it distinct from Petersson (2017), [LIT-3727](LIT-3727.md), on team
 reasoning.

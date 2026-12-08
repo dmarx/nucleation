@@ -160,17 +160,17 @@ filing), on which "historical processes can be constitutive of present
 mental phenomena, rather than merely their antecedent causes"; on this
 claim's division a dependence through time is production, so diachronic
 constitution is either production renamed or a third relation the division
-leaves out. [QUESTION-tmpm1lkd](../questions.d/QUESTION-tmpm1lkd.md) asks which, and what observation would tell.
+leaves out. [QUESTION-607](../questions.d/QUESTION-607.md) asks which, and what observation would tell.
 A4 §6 hopes interventions can tell a process that "realizes" a perspective
 from one that influences, enables, reproduces or governs it; this claim
-says they cannot for realization at a time, so [LEAD-tmpru4se](../leads.d/LEAD-tmpru4se.md) designs for
+says they cannot for realization at a time, so [LEAD-449](../leads.d/LEAD-449.md) designs for
 the other four. Kirchhoff and Kiverstein is the opposing view to read: a
 contrast, not evidence, so no relation is written. The wording is the
 assistant's (Claude, in this session).
 
 ## Note of 2026-12-08: Jurgens and Kirchhoff (2019), read
 
-[LIT-tmp7t5yh](../literature.d/LIT-tmp7t5yh.md), read in full in [NOTE-tmpc5vbt](../notes.d/NOTE-tmpc5vbt.md). A parallel, consistent with
+[LIT-3733](../literature.d/LIT-3733.md), read in full in [NOTE-tmpc5vbt](../notes.d/NOTE-tmpc5vbt.md). A parallel, consistent with
 this claim and not evidence for it, so no relation is written. The
 "diachronic constitution" the 2026-12-08 note above set against this claim
 is, in its 2019 statement, "a species of causation, i.e., constitutive
@@ -182,7 +182,7 @@ that the verdict of constitution is relative to resolution. Its bet that
 "interventionism ... or mutual manipulation" settles the constitutive
 relation (n. 12, p. 9) is compatible with this claim only because its
 constitution is diachronic; read synchronically it is the view this claim
-denies. None of the defeated_if conditions is met. [QUESTION-tmpm1lkd](../questions.d/QUESTION-tmpm1lkd.md)'s note
+denies. None of the defeated_if conditions is met. [QUESTION-607](../questions.d/QUESTION-607.md)'s note
 of the same date records the concession. The wording is the reader's
 (Claude, in this session).
 
@@ -192,7 +192,7 @@ Read in full in [NOTE-tmpyto2q](../notes.d/NOTE-tmpyto2q.md) ([LIT-tmpryfly](../
 penultimate draft; filed as [THEORY-tmpdl02r](../theory.d/THEORY-tmpdl02r.md). **Independent evidence for
 the claim's second sense, by application** (`corroborates` on
 [THEORY-tmpdl02r](../theory.d/THEORY-tmpdl02r.md)). Baumgartner and Wilutzky run the common-cause argument
-on the case Kaplan (2012, [LIT-tmpb7c97](../literature.d/LIT-tmpb7c97.md), unread) used for extended
+on the case Kaplan (2012, [LIT-3737](../literature.d/LIT-3737.md), unread) used for extended
 cognition, as they reconstruct it: if saccades constitute block copying,
 engaging subjects "causes the cognitive phenomenon on a first path and
 the neural activity with ensuing saccades on a second path" (draft p. 8),
@@ -207,7 +207,7 @@ None of the defeated_if conditions is met. The wording is the reader's (Claude, 
 ## Note of 2026-12-08: Gillett, Whyte, Hewitson and Kaplan (2022), read
 
 Supports, from the side that defends mutual manipulability (independent
-evidence; `corroborates` written on [THEORY-tmp8c20u](../theory.d/THEORY-tmp8c20u.md)). [LIT-tmpcqtu5](../literature.d/LIT-tmpcqtu5.md), read in
+evidence; `corroborates` written on [THEORY-tmp8c20u](../theory.d/THEORY-tmp8c20u.md)). [LIT-3740](../literature.d/LIT-3740.md), read in
 [NOTE-tmp1kuxg](../notes.d/NOTE-tmp1kuxg.md), answers the fat-handedness objection by adopting Craver,
 Glennan and Povich's reformulation: "constitutive relevance is reframed as
 a relationship of 'causal betweenness'", and a top-down experiment tests
@@ -224,7 +224,7 @@ it. No status change.
 
 ## Note of 2026-12-08: Schönherr and Westra (2017), read
 
-[LIT-tmplxyuz](../literature.d/LIT-tmplxyuz.md), read in full in [NOTE-tmp8oih1](../notes.d/NOTE-tmp8oih1.md), account [THEORY-tmptfjdu](../theory.d/THEORY-tmptfjdu.md).
+[LIT-3750](../literature.d/LIT-3750.md), read in full in [NOTE-tmp8oih1](../notes.d/NOTE-tmp8oih1.md), account [THEORY-tmptfjdu](../theory.d/THEORY-tmptfjdu.md).
 Background; no defeater. The paper does not discuss interventions on
 constitution. Its §3 is an argument about confounded causes: an
 interactive-versus-observational manipulation changes co-presence,

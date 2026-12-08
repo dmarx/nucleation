@@ -54,7 +54,7 @@ bears_on:
 summary: >-
   Baumgartner & Wilutzky (2017), [LIT-tmpryfly](../literature.d/LIT-tmpryfly.md), read in full in the
   authors' penultimate draft in [NOTE-tmpyto2q](../notes.d/NOTE-tmpyto2q.md); aimed at Kaplan (2012,
-  [LIT-tmpb7c97](../literature.d/LIT-tmpb7c97.md)) and Zednik (2011). The fat-handedness result of
+  [LIT-3737](../literature.d/LIT-3737.md)) and Zednik (2011). The fat-handedness result of
   [THEORY-1288](THEORY-1288.md) applied to extended cognition, with Ballard et al.'s block
   copying as the worked case. The sharp edge: it is conditional on
   supervenience, non-identity and non-causal constitution; the
@@ -127,7 +127,7 @@ externalism.
   common-cause structure is indistinguishable from constitution.
 - **It does not answer the input-side reply.** Craver, Glennan and Povich
   (2021, [LIT-1931](../literature.d/LIT-1931.md)) and Gillett, Whyte, Hewitson and Kaplan (2022,
-  [LIT-tmpcqtu5](../literature.d/LIT-tmpcqtu5.md)), both later, recast top-down experiments as interventions
+  [LIT-3740](../literature.d/LIT-3740.md)), both later, recast top-down experiments as interventions
   on the phenomenon's input. Whether that shows constitution or only
   causal betweenness is not settled here.
 - **It does not check Kaplan's text.** The reconstruction of Kaplan 2012

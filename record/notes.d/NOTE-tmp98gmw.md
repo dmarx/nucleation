@@ -1,6 +1,6 @@
 ---
 status: Read
-paper: LIT-tmpiy5qh
+paper: LIT-3744
 title: 'Petracca & Gallagher — Norms are relational'
 version: 1
 history:
@@ -30,7 +30,7 @@ summary: >-
   coordination instead. A conceptual argument from two examples
   (crossroads, double auction); validity is not addressed.
 ---
-<!-- inactive-ok-file: TERM-229 THEORY-414 THEORY-528 TERM-149 CLAIM-tmpb6gpn — Proposed; entries this reading bears on, named and not leaned on -->
+<!-- inactive-ok-file: TERM-229 THEORY-414 THEORY-528 TERM-149 CLAIM-1962 — Proposed; entries this reading bears on, named and not leaned on -->
 
 # NOTE-tmp98gmw: Petracca & Gallagher — Norms are relational
 
@@ -211,9 +211,9 @@ it ends up in every head, law book and manual that carries the content.
   practice: the practice is meaningful per se (p. 10), is what settles
   conduct (p. 11), and reproduces itself by sedimentation (p. 11).
 - Background only: [THEORY-528](../theory.d/THEORY-528.md) (Rupert, cited for bloat, p. 7, and not
-  answered), [CLAIM-tmpb6gpn](../claims.d/CLAIM-tmpb6gpn.md) (the agent as "part of" the institution,
+  answered), [CLAIM-1962](../claims.d/CLAIM-1962.md) (the agent as "part of" the institution,
   p. 15, with no word on subordination), [THEORY-890](../theory.d/THEORY-890.md) and [TERM-149](../terms.d/TERM-149.md).
-- [LIT-tmpjh637](../literature.d/LIT-tmpjh637.md) (Gallagher & Petracca, "Trust as the glue of cognitive
+- [LIT-3745](../literature.d/LIT-3745.md) (Gallagher & Petracca, "Trust as the glue of cognitive
   institutions") is cited once, in a list (p. 2), with nothing of its
   content.
 

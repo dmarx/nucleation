@@ -1,6 +1,6 @@
 ---
 status: Deferred
-status_note: 'Registered 2026-12-08 from [NOTE-tmpnpw8t](../notes.d/NOTE-tmpnpw8t.md) (the reading of Rust (2025), [LIT-tmpli34g](LIT-tmpli34g.md)); not read, because it is quoted at second hand in a reading and was not itself read. Open: the published version at Europe PMC, https://europepmc.org/articles/PMC528498, and PubMed Central, https://pmc.ncbi.nlm.nih.gov/articles/PMC528498/ (repositories), as OpenAlex lists them. No copy was sought beyond the identifier lookup.'
+status_note: 'Registered 2026-12-08 from [NOTE-tmpnpw8t](../notes.d/NOTE-tmpnpw8t.md) (the reading of Rust (2025), [LIT-3749](LIT-3749.md)); not read, because it is quoted at second hand in a reading and was not itself read. Open: the published version at Europe PMC, https://europepmc.org/articles/PMC528498, and PubMed Central, https://pmc.ncbi.nlm.nih.gov/articles/PMC528498/ (repositories), as OpenAlex lists them. No copy was sought beyond the identifier lookup.'
 title: 'Enzyme Induction as an All-Or-None Phenomenon'
 version: 1
 history:
@@ -8,7 +8,7 @@ history:
   date: '2026-12-08'
   note: >-
     Filed, not read. Quoted at second hand in NOTE-tmpnpw8t (the reading
-    of Rust (2025), LIT-tmpli34g), filed 2026-12-08 in the batch reading
+    of Rust (2025), LIT-3749), filed 2026-12-08 in the batch reading
     the works of the exchange "Susan Hurley Themes"; ADR-114 point 5
     asks that a NOTE quoting another work name its code. The record (the
     working tree of claude/read-hurley-batch-1, and the literature files

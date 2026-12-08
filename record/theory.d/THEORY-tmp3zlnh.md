@@ -33,14 +33,14 @@ tags:
 - self-governance
 date: '2026-12-08'
 source:
-- LIT-tmps1m5i
+- LIT-3756
 corroborates:
-- CLAIM-tmpb6gpn
+- CLAIM-1962
 bears_on:
 - QUESTION-070
 - QUESTION-260
 summary: >-
-  Slaby (2016), [LIT-tmps1m5i](../literature.d/LIT-tmps1m5i.md), read in full in [NOTE-tmp5rsca](../notes.d/NOTE-tmp5rsca.md). Affect-intensive
+  Slaby (2016), [LIT-3756](../literature.d/LIT-3756.md), read in full in [NOTE-tmp5rsca](../notes.d/NOTE-tmp5rsca.md). Affect-intensive
   domains, the corporate workplace above all, habituate members toward the
   domain's goals by contagion, sanctioning, selection for "weak spots" and
   devices that carry the office into private life; where this runs against
@@ -57,7 +57,7 @@ summary: >-
 ## Source
 
 Slaby (2016), "Mind Invasion: Situated Affectivity and the Corporate Life
-Hack", Frontiers in Psychology 7, 266, [LIT-tmps1m5i](../literature.d/LIT-tmps1m5i.md), read in full in
+Hack", Frontiers in Psychology 7, 266, [LIT-3756](../literature.d/LIT-3756.md), read in full in
 [NOTE-tmp5rsca](../notes.d/NOTE-tmp5rsca.md) from the published version (Europe PMC). The copy has no page
 numbers; references are to sections.
 
@@ -95,7 +95,7 @@ devices "buzzing with customized heteronomy".
 ## What this does not say
 
 - **Not that integration does not imply autonomy.** That sentence, which
-  [CLAIM-tmpb6gpn](../claims.d/CLAIM-tmpb6gpn.md) quotes, is ChatGPT's (A4 of the exchange "Susan Hurley
+  [CLAIM-1962](../claims.d/CLAIM-1962.md) quotes, is ChatGPT's (A4 of the exchange "Susan Hurley
   Themes"), not Slaby's. Slaby sets invasion against extension, and doubts
   there are "fully constituted 'users'—i.e., autonomous individuals—to
   begin with".
@@ -112,7 +112,7 @@ devices "buzzing with customized heteronomy".
 
 ## Connections
 
-- **[CLAIM-tmpb6gpn](../claims.d/CLAIM-tmpb6gpn.md)** (`corroborates`, partly): the shape of a capacity
+- **[CLAIM-1962](../claims.d/CLAIM-1962.md)** (`corroborates`, partly): the shape of a capacity
   gained with encroachment on the ends it serves; not its integration and
   autonomy terms.
 - **[QUESTION-070](../questions.d/QUESTION-070.md)** (`bears_on`): a case of an organized domain whose

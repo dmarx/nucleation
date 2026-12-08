@@ -1,7 +1,7 @@
 ---
 status: Deferred
 status_note: >-
-  Registered 2026-12-08 on reading [LIT-tmp7t5yh](LIT-tmp7t5yh.md) ([NOTE-tmpc5vbt](../notes.d/NOTE-tmpc5vbt.md)), which
+  Registered 2026-12-08 on reading [LIT-3733](LIT-3733.md) ([NOTE-tmpc5vbt](../notes.d/NOTE-tmpc5vbt.md)), which
   quotes it (p. 106) for the "causal-constitutive error error"; not read.
   No copy was looked for.
 title: 'The Varieties of Externalism'
@@ -10,7 +10,7 @@ history:
 - version: 1
   date: '2026-12-08'
   note: >-
-    Filed, not read, because Jurgens and Kirchhoff (2019, LIT-tmp7t5yh)
+    Filed, not read, because Jurgens and Kirchhoff (2019, LIT-3733)
     quote it and their reply to the coupling-constitution fallacy rests on
     it (ADR-114). The working tree of the filing branch was searched for
     the title and for "Hurley" in literature.d; not held. Crossref
@@ -33,7 +33,7 @@ implementations: []
 summary: >-
   Susan L. Hurley (2010), "The Varieties of Externalism", in R. Menary
   (ed.), The Extended Mind, MIT Press, pp. 101-153. Unread. Known here only
-  as quoted by Jurgens and Kirchhoff (2019, [LIT-tmp7t5yh](LIT-tmp7t5yh.md), [NOTE-tmpc5vbt](../notes.d/NOTE-tmpc5vbt.md),
+  as quoted by Jurgens and Kirchhoff (2019, [LIT-3733](LIT-3733.md), [NOTE-tmpc5vbt](../notes.d/NOTE-tmpc5vbt.md),
   ms. p. 11): "explanations tend to be treated as causal or constitutive
   with no independent justification, in accord with prior assumptions or
   intuitions about boundaries, which often themselves have no clear basis
@@ -50,7 +50,7 @@ Press, pp. 101-153, doi:10.7551/mitpress/9780262014038.003.0006.
 
 ## Key takeaways
 
-- Not read. As quoted by Jurgens and Kirchhoff (2019, [LIT-tmp7t5yh](LIT-tmp7t5yh.md), ms.
+- Not read. As quoted by Jurgens and Kirchhoff (2019, [LIT-3733](LIT-3733.md), ms.
   p. 11), it diagnoses a "causal-constitutive error error": "explanations
   tend to be treated as causal or constitutive with no independent
   justification, in accord with prior assumptions or intuitions about
@@ -58,7 +58,7 @@ Press, pp. 101-153, doi:10.7551/mitpress/9780262014038.003.0006.
 
 ## Standing in the record
 
-Deferred: registered as the source of the argument [LIT-tmp7t5yh](LIT-tmp7t5yh.md) uses
+Deferred: registered as the source of the argument [LIT-3733](LIT-3733.md) uses
 against the coupling-constitution fallacy ([THEORY-582](../theory.d/THEORY-582.md)), and a primary text
 for the Hurley themes the exchange "Susan Hurley Themes" raised. Whether
 Hurley's own argument goes beyond the citing paper's gloss is unknown until

@@ -81,7 +81,7 @@ intervention given known levels. The wording is the reader's (Claude, in this se
 ## Note of 2026-12-08: Gillett, Whyte, Hewitson and Kaplan (2022), read
 
 Consistent with the answer, from the side that defends mutual
-manipulability (`bears_on` written on [THEORY-tmp8c20u](../theory.d/THEORY-tmp8c20u.md)). [LIT-tmpcqtu5](../literature.d/LIT-tmpcqtu5.md)
+manipulability (`bears_on` written on [THEORY-tmp8c20u](../theory.d/THEORY-tmp8c20u.md)). [LIT-3740](../literature.d/LIT-3740.md)
 ([NOTE-tmp1kuxg](../notes.d/NOTE-tmp1kuxg.md)) recasts the experiments as tests of whether a part lies
 causally between a phenomenon's input and output, a diachronic question,
 and takes parthood as given (fn 1), setting "the distinction of causation

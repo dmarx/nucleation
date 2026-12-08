@@ -25,7 +25,7 @@ tags:
 - causality
 date: '2026-12-08'
 source:
-- LIT-tmpcqtu5
+- LIT-3740
 warrant: interpretive
 defeated_if: >-
   An analysis of a recast top-down experiment, the block-copying case or
@@ -42,7 +42,7 @@ corroborates:
 bears_on:
 - QUESTION-598
 summary: >-
-  Gillett, Whyte, Hewitson and Kaplan (2022), [LIT-tmpcqtu5](../literature.d/LIT-tmpcqtu5.md), read in full
+  Gillett, Whyte, Hewitson and Kaplan (2022), [LIT-3740](../literature.d/LIT-3740.md), read in full
   in [NOTE-tmp1kuxg](../notes.d/NOTE-tmp1kuxg.md); the reformulation is Craver, Glennan and Povich's
   (2021, [LIT-1931](../literature.d/LIT-1931.md), unread), reported here. Proposed: the single-path claim
   on which "not fat-handed" rests is asserted for the block-copying case,
@@ -59,7 +59,7 @@ summary: >-
 
 Gillett, Whyte, Hewitson and Kaplan (2022), "Defending the use of the
 mutual manipulability criterion in the extended cognition debate",
-[LIT-tmpcqtu5](../literature.d/LIT-tmpcqtu5.md), read in full in [NOTE-tmp1kuxg](../notes.d/NOTE-tmp1kuxg.md) from the published version
+[LIT-3740](../literature.d/LIT-3740.md), read in full in [NOTE-tmp1kuxg](../notes.d/NOTE-tmp1kuxg.md) from the published version
 served by Europe PMC: the sections "Mutual manipulability reformulated" and
 "Applying the reformulated version of mutual manipulability to the extended
 cognition debate", and footnotes 1 and 5. The published text has no page

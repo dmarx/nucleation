@@ -1,13 +1,13 @@
 ---
 status: Active
-status_note: 'read in full 2026-12-08 ([NOTE-tmp2he7n](../notes.d/NOTE-tmp2he7n.md)): chapter 1 of the author''s PhD thesis, which the chapter itself says is "A version of this chapter is published in Synthese, 2022" ([LIT-tmp6s0go](LIT-tmp6s0go.md)), with the same abstract word for word; it stands in for that article, which was not fetched. Worth reading as the enactive account of what makes a group an individual and so a candidate agent: operational closure and precariousness of its constituent processes, not shared intention, acceptance or mental states; with case verdicts (Tuomela''s painting dyad no, a painting firm with interdependent roles yes, List and Pettit''s rescue chain yes, a university yes). Main limit: only the individuality condition is checked, and closure is applied now to persons, now to roles, without a procedure for either. Chapters 2–5 of the thesis are unread.'
+status_note: 'read in full 2026-12-08 ([NOTE-tmp2he7n](../notes.d/NOTE-tmp2he7n.md)): chapter 1 of the author''s PhD thesis, which the chapter itself says is "A version of this chapter is published in Synthese, 2022" ([LIT-3731](LIT-3731.md)), with the same abstract word for word; it stands in for that article, which was not fetched. Worth reading as the enactive account of what makes a group an individual and so a candidate agent: operational closure and precariousness of its constituent processes, not shared intention, acceptance or mental states; with case verdicts (Tuomela''s painting dyad no, a painting firm with interdependent roles yes, List and Pettit''s rescue chain yes, a university yes). Main limit: only the individuality condition is checked, and closure is applied now to persons, now to roles, without a procedure for either. Chapters 2–5 of the thesis are unread.'
 title: 'The Halls Have Eyes, chapter 1: What Kinds of Groups are Group Agents?'
 version: 1
 history:
 - version: 1
   date: '2026-12-08'
   note: >-
-    Registered as a stand-in for LIT-tmp6s0go (Lewis-Martin 2022, Synthese
+    Registered as a stand-in for LIT-3731 (Lewis-Martin 2022, Synthese
     200, 283), whose open CC BY copy could not be fetched. The unit
     registered and read is chapter 1 (thesis pp. 31–65) of Jimmy
     Lewis-Martin, The Halls Have Eyes: How the Groups We Make Motivate and
@@ -37,7 +37,7 @@ implementations: []
 summary: >-
   Jimmy Lewis-Martin (2023), PhD thesis, University of Wollongong, chapter 1,
   pp. 31–65; "A version of this chapter is published in Synthese, 2022"
-  ([LIT-tmp6s0go](LIT-tmp6s0go.md)), for which it stands in. A group is an agent only if it is
+  ([LIT-3731](LIT-3731.md)), for which it stands in. A group is an agent only if it is
   an individual, and it is one only if it is autonomous in the enactive
   sense: its constituent processes produce and sustain one another
   (operational closure) and would run down without one another
@@ -75,7 +75,7 @@ pp. 31–65. Research Online record (url above).
 
 ## Standing in the record
 
-Registered as the stand-in for [LIT-tmp6s0go](LIT-tmp6s0go.md), the Synthese article the
+Registered as the stand-in for [LIT-3731](LIT-3731.md), the Synthese article the
 owner chose to read, whose open copy was not fetched. The chapter states
 that it is a version of that article, and its abstract (p. 33) matches the
 article's published abstract word for word; it is the reviewed text

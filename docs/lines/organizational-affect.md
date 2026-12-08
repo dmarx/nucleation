@@ -14,7 +14,7 @@ affective states as properties of organized systems, read through Frijda — the
 
 | scheme | in force | Proposed | retired | other | total |
 |---|---|---|---|---|---|
-| CLAIM | 29 | 99 | 0 | 0 | 128 |
+| CLAIM | 29 | 100 | 0 | 0 | 129 |
 | QUESTION | 17 | 0 | 1 | 1 | 19 |
 | TERM | 5 | 14 | 0 | 0 | 19 |
 | CASE | 7 | 5 | 0 | 1 | 13 |
@@ -63,10 +63,10 @@ luria's pending report counts.
 - [TERM-104](../../record/terms.d/TERM-104.md) — motivating perspective *(Active)*: 11 rest on it
 - [CLAIM-434](../../record/claims.d/CLAIM-434.md) — A potential exists iff winning moves are acyclic *(Active)*: 8 rest on it, demonstrated
 - [CLAIM-1471](../../record/claims.d/CLAIM-1471.md) — Affect is level-conditional *(Proposed)*: 8 rest on it, interpretive
+- [TERM-193](../../record/terms.d/TERM-193.md) — affective capture *(Active)*: 8 rest on it
 - [TERM-200](../../record/terms.d/TERM-200.md) — curation (consumption that redistributes further consumption) *(Proposed)*: 8 rest on it
 - [CASE-405](../../record/cases.d/CASE-405.md) — Corporate sanctions that ended *(Active)*: 8 rest on it
 - [CLAIM-447](../../record/claims.d/CLAIM-447.md) — Model-based wanting ranks predicted futures *(Proposed)*: 7 rest on it, interpretive
-- [TERM-193](../../record/terms.d/TERM-193.md) — affective capture *(Active)*: 7 rest on it
 - [CLAIM-448](../../record/claims.d/CLAIM-448.md) — An acyclic record can be legibility's artifact *(Active)*: 6 rest on it, interpretive
 - [CLAIM-1896](../../record/claims.d/CLAIM-1896.md) — An environment of immediately available options short-circuits an endorsed pursuit *(Proposed)*: 6 rest on it, interpretive
 - [TERM-194](../../record/terms.d/TERM-194.md) — evaluative capability *(Proposed)*: 6 rest on it
@@ -362,6 +362,7 @@ lines.
 - [CLAIM-1916](../../record/claims.d/CLAIM-1916.md), Proposed (interpretive, thesis), 0 rest on it: An advertiser can profit from the gap between what an agent is susceptible to and what serves it, and adaptive targeting has an incentive to keep the gap open (also: dependence-and-domination)
 - [CLAIM-1938](../../record/claims.d/CLAIM-1938.md), Proposed (interpretive, thesis), 0 rest on it: Salience at the point of acquisition fills a cache whose contents then govern consumption through availability [rests_on [CLAIM-1896](../../record/claims.d/CLAIM-1896.md); grounds [CASE-473](../../record/cases.d/CASE-473.md)] (also: will-organization, distributed-agency)
 - [CLAIM-1939](../../record/claims.d/CLAIM-1939.md), Proposed (interpretive, thesis, [ADR-085](../../record/decisions.d/ADR-085.md)), 0 rest on it: An endorsed pursuit and what one is predisposed to consume differ in the authority granted them, not in the kind of salience, and model-based against cached control is a second axis that crosses that difference [rests_on [CLAIM-1896](../../record/claims.d/CLAIM-1896.md), [CLAIM-442](../../record/claims.d/CLAIM-442.md), [CLAIM-447](../../record/claims.d/CLAIM-447.md); grounds [CASE-473](../../record/cases.d/CASE-473.md), [LIT-584](../../record/literature.d/LIT-584.md), [THEORY-062](../../record/theory.d/THEORY-062.md); uses [DISTINCTION-025](../../record/distinctions.d/DISTINCTION-025.md); bears_on [QUESTION-267](../../record/questions.d/QUESTION-267.md)] (also: will-organization)
+- [CLAIM-1962](../../record/claims.d/CLAIM-1962.md), Proposed (interpretive, thesis), 0 rest on it: Greater cognitive integration does not imply greater autonomy for the integrated [uses [TERM-193](../../record/terms.d/TERM-193.md)] (also: distributed-agency)
 
 ### QUESTION
 
@@ -390,7 +391,7 @@ lines.
 - [TERM-078](../../record/terms.d/TERM-078.md), Active, 37 rest on it: persistent potential [draws_on [THEORY-2334](../../record/theory.d/THEORY-2334.md)]
 - [TERM-197](../../record/terms.d/TERM-197.md), Active, 16 rest on it: feed (cache) (also: records-of-inquiry)
 - [TERM-104](../../record/terms.d/TERM-104.md), Active, 11 rest on it: motivating perspective [draws_on [THEORY-055](../../record/theory.d/THEORY-055.md), [THEORY-2334](../../record/theory.d/THEORY-2334.md)]
-- [TERM-193](../../record/terms.d/TERM-193.md), Active, 7 rest on it: affective capture (also: will-organization)
+- [TERM-193](../../record/terms.d/TERM-193.md), Active, 8 rest on it: affective capture (also: will-organization)
 - [TERM-208](../../record/terms.d/TERM-208.md), Active, 1 rest on it: behavioural addiction (also: will-organization)
 - [TERM-076](../../record/terms.d/TERM-076.md), Proposed, 48 rest on it: goal-conduciveness valence [draws_on [THEORY-045](../../record/theory.d/THEORY-045.md), [THEORY-055](../../record/theory.d/THEORY-055.md), [THEORY-101](../../record/theory.d/THEORY-101.md), [THEORY-324](../../record/theory.d/THEORY-324.md), [THEORY-628](../../record/theory.d/THEORY-628.md), [THEORY-893](../../record/theory.d/THEORY-893.md), [THEORY-894](../../record/theory.d/THEORY-894.md), [THEORY-896](../../record/theory.d/THEORY-896.md); refines [TERM-078](../../record/terms.d/TERM-078.md)]
 - [TERM-200](../../record/terms.d/TERM-200.md), Proposed, 8 rest on it: curation (consumption that redistributes further consumption) (also: distributed-agency)

@@ -8,7 +8,7 @@ most pressing first: by `priority`, lower first and 50 when unset, then by
 (`agent`) or it needs a person (`human`); blank is not yet judged. Generated from the leads' frontmatter ([ADR-172](../../record/decisions.d/ADR-172.md)). Edit the
 leads, not this page.*
 
-124 Open leads.
+125 Open leads.
 
 | priority | urgency | stage | delegation | lead | advances |
 |---|---|---|---|---|---|
@@ -136,3 +136,4 @@ leads, not this page.*
 | 50 |  | idea | agent | [LEAD-443](../../record/leads.d/LEAD-443.md): Find a self-like organization unified by harmonious integration without a single perspective | [CLAIM-1015](../../record/claims.d/CLAIM-1015.md) |
 | 50 |  | specified | agent | [LEAD-444](../../record/leads.d/LEAD-444.md): Compute the lazy-regime Gauss–Newton spectrum of wide ReLU networks on the sphere and test whether thresholds are stable only at gaps between harmonic blocks | [THEORY-084](../../record/theory.d/THEORY-084.md) |
 | 50 |  | idea | human | [LEAD-447](../../record/leads.d/LEAD-447.md): Test whether obligation-specific behaviours track joint commitment rather than collaboration before age three and in non-WEIRD samples | [THEORY-495](../../record/theory.d/THEORY-495.md) |
+| 50 |  | idea | agent | [LEAD-448](../../record/leads.d/LEAD-448.md): Design a matched-outcome contrast for group agency | [CLAIM-418](../../record/claims.d/CLAIM-418.md), [QUESTION-260](../../record/questions.d/QUESTION-260.md), [QUESTION-603](../../record/questions.d/QUESTION-603.md) |

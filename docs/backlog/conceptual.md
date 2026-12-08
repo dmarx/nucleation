@@ -8,7 +8,7 @@ most pressing first: by `priority`, lower first and 50 when unset, then by
 (`agent`) or it needs a person (`human`); blank is not yet judged. Generated from the leads' frontmatter ([ADR-172](../../record/decisions.d/ADR-172.md)). Edit the
 leads, not this page.*
 
-43 Open leads.
+45 Open leads.
 
 | priority | urgency | stage | delegation | lead | advances |
 |---|---|---|---|---|---|
@@ -55,3 +55,5 @@ leads, not this page.*
 | 50 |  | idea |  | [LEAD-437](../../record/leads.d/LEAD-437.md): Trace the hypothesized chain from concentrated resources to eroded correctability, link by link | [CLAIM-1880](../../record/claims.d/CLAIM-1880.md), [CLAIM-1927](../../record/claims.d/CLAIM-1927.md) |
 | 50 |  | idea | agent | [LEAD-443](../../record/leads.d/LEAD-443.md): Find a self-like organization unified by harmonious integration without a single perspective | [CLAIM-1015](../../record/claims.d/CLAIM-1015.md) |
 | 50 |  | idea | agent | [LEAD-445](../../record/leads.d/LEAD-445.md): Find a result that holds of reciprocal specification–realization processes and fails of coupled processes under budgets in general | [CLAIM-1520](../../record/claims.d/CLAIM-1520.md) |
+| 50 |  | idea | agent | [LEAD-448](../../record/leads.d/LEAD-448.md): Design a matched-outcome contrast for group agency | [CLAIM-418](../../record/claims.d/CLAIM-418.md), [QUESTION-260](../../record/questions.d/QUESTION-260.md), [QUESTION-603](../../record/questions.d/QUESTION-603.md) |
+| 50 |  | idea | agent | [LEAD-449](../../record/leads.d/LEAD-449.md): Design interventions that tell influencing, enabling, reproducing and governing a perspective apart | [QUESTION-260](../../record/questions.d/QUESTION-260.md), [QUESTION-259](../../record/questions.d/QUESTION-259.md), [QUESTION-607](../../record/questions.d/QUESTION-607.md) |

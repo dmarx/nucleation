@@ -4,11 +4,20 @@
 
 ---
 name: register-works
-version: 3
+version: 5
 status: current
 purpose: >-
   Check a list of works a source names against the record, verify their identifiers, and register each one not held as a Deferred LIT, unread, in a shared tree.
 used:
+- date: '2026-12-08'
+  pr: https://github.com/dmarx/nucleation/pull/1039
+  outcome: >-
+    Three registrars over 41 works from A1 to A4 of the exchange "Susan
+    Hurley Themes": 41 registered, none held, none unidentified, open
+    copies recorded from OpenAlex. The per-ref remote search was killed at
+    1,040 branches, and parallel registrars overwrote each other's helper
+    script (both fixed in v5). Crossref rate-limited one registrar on its
+    sixth call.
 - date: '2026-12-05'
   pr: https://github.com/dmarx/nucleation/pull/973
   outcome: >-
@@ -84,6 +93,16 @@ Workers that create or edit record entries in a tree the lead commits
   and history notes.
 - `{WORKS}`: the numbered list of works assigned to you, each with the
   turn and line numbers of `{SOURCE}` where it is named.
+- `{DEFERRED_BECAUSE}`: why the works are registered and not read, in
+  one clause, for the status note (for example "at the owner's instruction
+  that readings be filed Deferred", or "pending the owner's choice of
+  which to read").
+- `{AVAILABILITY}`: `yes` or `no`. With `yes`, record for each work every
+  open copy OpenAlex lists (`https://api.openalex.org/works/doi:<doi>`,
+  its `open_access` and `locations`), with its address and kind, and the
+  publisher's own open-access statement if Crossref gives a licence.
+  This is still the identifier lookup: fetch no copy and search no
+  further.
 - `{BEARS_ON}`: a paragraph, the lead's text, naming the held entries and
   the new argument the works bear on, so each summary can say why the work
   is here.
@@ -91,9 +110,11 @@ Workers that create or edit record entries in a tree the lead commits
 ## The brief
 
 You are registering works for the Nucleation record (a Luria research
-record) in the working tree `{TREE}` (branch `{BRANCH}`). The owner asked
-that every reading be filed **Deferred**: register the work, do not read
-it, do not look for a copy beyond what the identifier lookup returns.
+record) in the working tree `{TREE}` (branch `{BRANCH}`). Every work is
+registered **Deferred**, {DEFERRED_BECAUSE}: register the work, do not
+read it, do not look for a copy beyond what the identifier lookup returns
+(with `{AVAILABILITY}` `yes`, OpenAlex's locations are part of that
+lookup).
 
 Other workers write in the same tree at the same time.
 
@@ -122,7 +143,13 @@ Other workers write in the same tree at the same time.
 2. **Check the record.** Search `{TREE}/record/literature.d` by DOI, arXiv
    id, exact title and first author, case-insensitively, and the heads of
    the remote branches too:
-   `git -C {TREE} grep -il -e '<title words>' $(git -C {TREE} for-each-ref --format='%(refname)' refs/remotes/origin) -- record/literature.d`.
+   not by grepping every ref (at about 1,040 remote branches that is
+   killed before it ends), but by collecting the literature files the
+   heads add or change against staging, once for all your works:
+   `for r in $(git -C {TREE} for-each-ref --format='%(refname)' refs/remotes/origin); do git -C {TREE} diff --raw --no-abbrev --diff-filter=AM origin/staging $r -- record/literature.d; done | awk '{print $4}' | sort -u > <your scratch dir>/blobs`
+   then `git -C {TREE} cat-file --batch < <your scratch dir>/blobs` and
+   grep that output for every work's DOI, title phrase and first author
+   at once.
    If it is held, register nothing: report the code, its status and its
    title. A different edition or a chapter of a held book counts as held
    unless the source's point needs the other text; say which.
@@ -144,9 +171,11 @@ Other workers write in the same tree at the same time.
    still holds it under a temporary code); never cite a model by a
    temporary code, which promotion retires:
    - `status: Deferred`, with a `status_note`: "Registered {DATE} from the
-     exchange "{EXCHANGE}" (A<n>); not read, at the owner's instruction
-     that readings be filed Deferred." Add what the lookup showed about an
-     open copy, if anything, without searching further;
+     exchange "{EXCHANGE}" (A<n>); not read, {DEFERRED_BECAUSE}." Add what
+     the lookup showed about an open copy, if anything, without searching
+     further; with `{AVAILABILITY}` `yes`, give each open location's
+     address and kind (repository, publisher, author page), or "OpenAlex
+     lists no open copy";
    - `history` version 1: "Filed, not read.", the search made (tree and
      remote heads), the services that confirmed the identifier and date,
      any correction to the source's attribution, and "No email address
@@ -174,10 +203,21 @@ Other workers write in the same tree at the same time.
 
 Under 150 lines: a table of every assigned work (held, with code and
 status / registered, with temp code, corrected citation and `published`
-/ not identified, with why), corrections to the source's attributions,
+/ not identified, with why), with `{AVAILABILITY}` `yes` a column of
+open copies, corrections to the source's attributions,
 any service that refused you, then `FILES`.
 
 ## Known failure modes
+
+- **The per-ref remote search does not finish** at about 1,040 remote
+  branches (two registrars' greps were killed). Search the blobs the heads
+  add or change against staging, deduplicated, as step 2 says.
+- **Registrars in parallel overwrite each other's scripts** when each
+  writes a helper of the same name at the top of the shared scratchpad.
+  Keep yours in a folder named for your shard.
+- **Catalogue pages carry wrong identifiers** (a repository portal gave
+  another paper's DOI for Ward 2016). Check a catalogue's metadata as you
+  check the source's.
 
 - **A model named by a temporary code** goes stale at the next
   promotion. Name models by permanent codes.
@@ -190,6 +230,15 @@ any service that refused you, then `FILES`.
 
 ## Changes
 
+- v5 (2026-12-08): the remote-heads search collects the changed
+  literature blobs once instead of grepping every ref, and scripts go in a
+  folder per shard; both failed in the run v4 was written for.
+
+- v4 (2026-12-08): the reason for deferring is a parameter,
+  `{DEFERRED_BECAUSE}`, and an availability check from OpenAlex's
+  locations is optional, `{AVAILABILITY}`. v3 hard-coded "at the owner's
+  instruction that readings be filed Deferred", which was false for a run
+  the owner had asked to check full-text availability, not to defer.
 - v3 (2026-12-07): the report is a file, `{FINDINGS}`, on the worker's own
   branch, and the reply points to it ([ADR-190](../../record/decisions.d/ADR-190.md)).
 - v2 (2026-12-05): the model LIT is named by its permanent code, with a

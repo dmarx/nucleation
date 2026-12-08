@@ -1,6 +1,6 @@
 ---
 status: Read
-paper: LIT-tmps1m5i
+paper: LIT-3756
 title: 'Slaby — Mind Invasion: Situated Affectivity and the Corporate Life Hack'
 version: 1
 history:
@@ -159,7 +159,7 @@ the right word is invasion, not extension.
 
 Filed as [THEORY-tmp3zlnh](../theory.d/THEORY-tmp3zlnh.md).
 
-- **[CLAIM-tmpb6gpn](../claims.d/CLAIM-tmpb6gpn.md)** (qualifies). The claim's two quotations, "greater
+- **[CLAIM-1962](../claims.d/CLAIM-1962.md)** (qualifies). The claim's two quotations, "greater
   cognitive integration does not necessarily imply greater autonomy for
   the constituent agents" and the employee example, are A's (ChatGPT,
   A4), not Slaby's. Slaby never speaks of integration and doubts the

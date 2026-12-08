@@ -14,12 +14,12 @@ how a perspective is organized, held and changed by an individual or a collectiv
 
 | scheme | in force | Proposed | retired | other | total |
 |---|---|---|---|---|---|
-| CLAIM | 4 | 4 | 0 | 0 | 8 |
-| QUESTION | 5 | 0 | 0 | 0 | 5 |
+| CLAIM | 4 | 5 | 0 | 0 | 9 |
+| QUESTION | 10 | 0 | 0 | 0 | 10 |
 | TERM | 2 | 2 | 0 | 0 | 4 |
 | CASE | 5 | 1 | 0 | 0 | 6 |
 | ARG | 0 | 2 | 0 | 0 | 2 |
-| LEAD | 7 | 0 | 0 | 0 | 7 |
+| LEAD | 8 | 0 | 0 | 0 | 8 |
 
 ## Open questions
 
@@ -28,8 +28,13 @@ Most relied on first; the roots are usually at the top.
 - [QUESTION-118](../../record/questions.d/QUESTION-118.md) — When a collective reproduces its organization through the replacement of all its members, what must stay causally continuous for the later organization to be the earlier one persisting, and not a similar one produced anew, and when several later collectives each continue it in a different respect, which successor relation, if any, is its persistence? *(Open)*: bearing on it: [CLAIM-1041](../../record/claims.d/CLAIM-1041.md), [CLAIM-1047](../../record/claims.d/CLAIM-1047.md), [CLAIM-1067](../../record/claims.d/CLAIM-1067.md), [CLAIM-1128](../../record/claims.d/CLAIM-1128.md), [CLAIM-1129](../../record/claims.d/CLAIM-1129.md), [CLAIM-1154](../../record/claims.d/CLAIM-1154.md), [CLAIM-1158](../../record/claims.d/CLAIM-1158.md), [CLAIM-1159](../../record/claims.d/CLAIM-1159.md), [CLAIM-1206](../../record/claims.d/CLAIM-1206.md), [CLAIM-1647](../../record/claims.d/CLAIM-1647.md), [CLAIM-420](../../record/claims.d/CLAIM-420.md), [CLAIM-544](../../record/claims.d/CLAIM-544.md), [CLAIM-615](../../record/claims.d/CLAIM-615.md), [CLAIM-617](../../record/claims.d/CLAIM-617.md), [CLAIM-983](../../record/claims.d/CLAIM-983.md), [CLAIM-986](../../record/claims.d/CLAIM-986.md)
 - [QUESTION-257](../../record/questions.d/QUESTION-257.md) — When an organizational perspective stops being enacted, what distinguishes a temporary loss of activation, a loss of the conditions for enacting it, an interruption of its social reproduction, and irreversible loss or later reconstruction, and what survives when a practice survives but the arrangements that authorized, interpreted and reproduced it do not? *(Open)*: bearing on it: [CLAIM-421](../../record/claims.d/CLAIM-421.md)
 - [QUESTION-259](../../record/questions.d/QUESTION-259.md) — How do populations of heterogeneous processes generate, reproduce and transform organizational perspectives, and what further conditions let such a perspective become the object of its own effective governance? *(Open)*: bearing on it: [CLAIM-1044](../../record/claims.d/CLAIM-1044.md), [CLAIM-1175](../../record/claims.d/CLAIM-1175.md), [CLAIM-430](../../record/claims.d/CLAIM-430.md)
-- [QUESTION-264](../../record/questions.d/QUESTION-264.md) — Under what conditions do the organization that determines what counts as meaningful, the organization that determines what becomes effective in action, and the organization that reproduces either one through time coincide, diverge, and reorganize one another? *(Open)*: bearing on it: [CLAIM-418](../../record/claims.d/CLAIM-418.md)
+- [QUESTION-264](../../record/questions.d/QUESTION-264.md) — Under what conditions do the organization that determines what counts as meaningful, the organization that determines what becomes effective in action, and the organization that reproduces either one through time coincide, diverge, and reorganize one another? *(Open)*: bearing on it: [CLAIM-1961](../../record/claims.d/CLAIM-1961.md), [CLAIM-418](../../record/claims.d/CLAIM-418.md)
 - [QUESTION-562](../../record/questions.d/QUESTION-562.md) — When does governing what a collective selects become governing the perspective it is? *(Open)*: no answer offered, no claim bearing on it
+- [QUESTION-604](../../record/questions.d/QUESTION-604.md) — When does adopting a perspective transform the unit of agency rather than change what an existing agent knows or wants? *(Open)*: no answer offered, no claim bearing on it
+- [QUESTION-605](../../record/questions.d/QUESTION-605.md) — Can the capacity to model another perspective develop out of the capacity to regulate one's own? *(Open)*: no answer offered, no claim bearing on it
+- [QUESTION-606](../../record/questions.d/QUESTION-606.md) — Does interpretation need a condition of correctness, beyond its organization, to constitute meaning? *(Open)*: no answer offered, no claim bearing on it
+- [QUESTION-607](../../record/questions.d/QUESTION-607.md) — Can a history constitute a present perspective rather than only produce it, and what observation would tell the two apart? *(Open)*: no answer offered, no claim bearing on it
+- [QUESTION-608](../../record/questions.d/QUESTION-608.md) — Can one mechanism serve as interpretation in one organization of perspective and as action in another? *(Open)*: no answer offered, no claim bearing on it
 
 ## Load-bearing members
 
@@ -78,7 +83,10 @@ to or bears on, and of each question it refines. A line so implied is never
 a black-sheep drop.
 
 - Entries the rule puts on this line that do not carry it: 0.
-- Members missing a line the rule implies: 0.
+- Members missing a line the rule implies: 3:
+  - [CLAIM-1961](../../record/claims.d/CLAIM-1961.md) lacks distributed-agency
+  - [QUESTION-605](../../record/questions.d/QUESTION-605.md) lacks distributed-agency
+  - [QUESTION-608](../../record/questions.d/QUESTION-608.md) lacks distributed-agency
 
 ## Possible black sheep
 
@@ -91,12 +99,14 @@ to the readings count as inside. Members [ADR-085](../../record/decisions.d/ADR-
 - [ARG-025](../../record/arguments.d/ARG-025.md): 1 relation(s) inside, 5 outside; also on distributed-agency: Matched trajectories → organizational self
 - [QUESTION-257](../../record/questions.d/QUESTION-257.md): 1 relation(s) inside, 4 outside; also on distributed-agency: When an organizational perspective stops being enacted, what distinguishes a temporary loss of activation, a loss of the conditions for enacting it, an interruption of its social reproduction, and irreversible loss or later reconstruction, and what survives when a practice survives but the arrangements that authorized, interpreted and reproduced it do not?
 - [CASE-138](../../record/cases.d/CASE-138.md): 1 relation(s) inside, 4 outside; also on will-organization, distributed-agency, self-correction: Challenger to Columbia
+- [CLAIM-1961](../../record/claims.d/CLAIM-1961.md): 1 relation(s) inside, 3 outside; also on governing-possibility: Available, salient and practically effective possibilities need not coincide
 - [LEAD-236](../../record/leads.d/LEAD-236.md): 0 relation(s) inside, 3 outside; also on distributed-agency: Vary the direction of a social attribution while holding its stated grounds fixed, and estimate the part of each person's response that reverses with the attribution, to tell conformity and defiance, which share it, from a response governed by the grounds
 - [CASE-143](../../record/cases.d/CASE-143.md): 0 relation(s) inside, 2 outside; also on distributed-agency: Franklin's borrowed book
 - [LEAD-120](../../record/leads.d/LEAD-120.md): 0 relation(s) inside, 2 outside; also on distributed-agency: Read the contact works and search for single studies that contrast extended with direct contact, or the order of cooperation and debate
 - [LEAD-326](../../record/leads.d/LEAD-326.md): 0 relation(s) inside, 2 outside; also on distributed-agency: Test the restorative and evidential readings of shared perspective by introducing deviant content into a feed network
+- [QUESTION-604](../../record/questions.d/QUESTION-604.md): 0 relation(s) inside, 1 outside; also on distributed-agency: When does adopting a perspective transform the unit of agency rather than change what an existing agent knows or wants?
 - [CASE-462](../../record/cases.d/CASE-462.md): 0 relation(s) inside, 1 outside; also on record-as-apparatus: One proposition under five epistemic attitudes: a memory that keeps only the proposition lets an assistant's suggestion pass for the user's belief
-- No relation at all: [QUESTION-562](../../record/questions.d/QUESTION-562.md), [TERM-121](../../record/terms.d/TERM-121.md), [TERM-256](../../record/terms.d/TERM-256.md)
+- No relation at all: [QUESTION-562](../../record/questions.d/QUESTION-562.md), [QUESTION-606](../../record/questions.d/QUESTION-606.md), [TERM-121](../../record/terms.d/TERM-121.md), [TERM-256](../../record/terms.d/TERM-256.md)
 
 ## All members
 
@@ -115,6 +125,7 @@ lines.
 - [CLAIM-417](../../record/claims.d/CLAIM-417.md), Proposed (interpretive, thesis), 0 rest on it: Organizational perspectives explain the self [uses [TERM-072](../../record/terms.d/TERM-072.md); complements [CLAIM-418](../../record/claims.d/CLAIM-418.md)] (also: distributed-agency)
 - [CLAIM-1564](../../record/claims.d/CLAIM-1564.md), Proposed (interpretive, thesis), 0 rest on it: Affective governance can transform its members' concerns, not only select among them (also: will-organization, self-correction)
 - [CLAIM-1864](../../record/claims.d/CLAIM-1864.md), Proposed (interpretive, thesis), 0 rest on it: An intermediary can improve access to distributed knowledge while depleting the resource flows that reproduce it (also: dependence-and-domination)
+- [CLAIM-1961](../../record/claims.d/CLAIM-1961.md), Proposed (interpretive, thesis), 0 rest on it: Available, salient and practically effective possibilities need not coincide [bears_on [QUESTION-264](../../record/questions.d/QUESTION-264.md)] (also: governing-possibility)
 
 ### QUESTION
 
@@ -123,6 +134,11 @@ lines.
 - [QUESTION-259](../../record/questions.d/QUESTION-259.md), Open, 0 rest on it: How do populations of heterogeneous processes generate, reproduce and transform organizational perspectives, and what further conditions let such a perspective become the object of its own effective governance? (also: distributed-agency)
 - [QUESTION-264](../../record/questions.d/QUESTION-264.md), Open, 0 rest on it: Under what conditions do the organization that determines what counts as meaningful, the organization that determines what becomes effective in action, and the organization that reproduces either one through time coincide, diverge, and reorganize one another? [refines [QUESTION-259](../../record/questions.d/QUESTION-259.md)] (also: distributed-agency)
 - [QUESTION-562](../../record/questions.d/QUESTION-562.md), Open, 0 rest on it: When does governing what a collective selects become governing the perspective it is? (also: self-correction)
+- [QUESTION-604](../../record/questions.d/QUESTION-604.md), Open, 0 rest on it: When does adopting a perspective transform the unit of agency rather than change what an existing agent knows or wants? (also: distributed-agency)
+- [QUESTION-605](../../record/questions.d/QUESTION-605.md), Open, 0 rest on it: Can the capacity to model another perspective develop out of the capacity to regulate one's own? [refines [QUESTION-259](../../record/questions.d/QUESTION-259.md)]
+- [QUESTION-606](../../record/questions.d/QUESTION-606.md), Open, 0 rest on it: Does interpretation need a condition of correctness, beyond its organization, to constitute meaning? (also: organizational-normativity)
+- [QUESTION-607](../../record/questions.d/QUESTION-607.md), Open, 0 rest on it: Can a history constitute a present perspective rather than only produce it, and what observation would tell the two apart? [refines [QUESTION-264](../../record/questions.d/QUESTION-264.md)] (also: distributed-agency)
+- [QUESTION-608](../../record/questions.d/QUESTION-608.md), Open, 0 rest on it: Can one mechanism serve as interpretation in one organization of perspective and as action in another? [refines [QUESTION-259](../../record/questions.d/QUESTION-259.md)]
 
 ### TERM
 
@@ -154,6 +170,7 @@ lines.
 - [LEAD-185](../../record/leads.d/LEAD-185.md), Open, 0 rest on it: Study contested and accepted open-source successions, timing the community's verdicts against the move [advances [CLAIM-329](../../record/claims.d/CLAIM-329.md), [QUESTION-118](../../record/questions.d/QUESTION-118.md)] (also: distributed-agency)
 - [LEAD-236](../../record/leads.d/LEAD-236.md), Open, 0 rest on it: Vary the direction of a social attribution while holding its stated grounds fixed, and estimate the part of each person's response that reverses with the attribution, to tell conformity and defiance, which share it, from a response governed by the grounds (also: distributed-agency)
 - [LEAD-326](../../record/leads.d/LEAD-326.md), Open, 0 rest on it: Test the restorative and evidential readings of shared perspective by introducing deviant content into a feed network (also: distributed-agency)
+- [LEAD-449](../../record/leads.d/LEAD-449.md), Open, 0 rest on it: Design interventions that tell influencing, enabling, reproducing and governing a perspective apart [advances [QUESTION-259](../../record/questions.d/QUESTION-259.md), [QUESTION-607](../../record/questions.d/QUESTION-607.md)] (also: distributed-agency)
 
 ## Existing accounts
 

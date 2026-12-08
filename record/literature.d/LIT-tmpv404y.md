@@ -1,6 +1,6 @@
 ---
 status: Deferred
-status_note: 'Registered 2026-12-08 from [NOTE-tmp1kuxg](../notes.d/NOTE-tmp1kuxg.md) (the reading of Gillett, Whyte, Hewitson and Kaplan (2022), [LIT-tmpcqtu5](LIT-tmpcqtu5.md)) and [NOTE-tmpyto2q](../notes.d/NOTE-tmpyto2q.md) (the reading of Baumgartner and Wilutzky (2017), [LIT-tmpryfly](LIT-tmpryfly.md)); not read, because it is quoted at second hand in a reading and was not itself read. OpenAlex lists no open copy. No copy was sought beyond the identifier lookup.'
+status_note: 'Registered 2026-12-08 from [NOTE-tmp1kuxg](../notes.d/NOTE-tmp1kuxg.md) (the reading of Gillett, Whyte, Hewitson and Kaplan (2022), [LIT-3740](LIT-3740.md)) and [NOTE-tmpyto2q](../notes.d/NOTE-tmpyto2q.md) (the reading of Baumgartner and Wilutzky (2017), [LIT-tmpryfly](LIT-tmpryfly.md)); not read, because it is quoted at second hand in a reading and was not itself read. OpenAlex lists no open copy. No copy was sought beyond the identifier lookup.'
 title: 'Interventionism and Causal Exclusion'
 version: 1
 history:
@@ -8,7 +8,7 @@ history:
   date: '2026-12-08'
   note: >-
     Filed, not read. Quoted at second hand in NOTE-tmp1kuxg (the reading
-    of Gillett, Whyte, Hewitson and Kaplan (2022), LIT-tmpcqtu5) and
+    of Gillett, Whyte, Hewitson and Kaplan (2022), LIT-3740) and
     NOTE-tmpyto2q (the reading of Baumgartner and Wilutzky (2017),
     LIT-tmpryfly), filed 2026-12-08 in the batch reading the works of
     the exchange "Susan Hurley Themes"; ADR-114 point 5 asks that a NOTE

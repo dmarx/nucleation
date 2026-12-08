@@ -30,11 +30,11 @@ tags:
 - embodied-cognition
 date: '2026-12-08'
 source:
-- LIT-tmpiy5qh
+- LIT-3744
 bears_on:
 - QUESTION-264
 summary: >-
-  Petracca & Gallagher (2025), [LIT-tmpiy5qh](../literature.d/LIT-tmpiy5qh.md), read in full in
+  Petracca & Gallagher (2025), [LIT-3744](../literature.d/LIT-3744.md), read in full in
   [NOTE-tmp98gmw](../notes.d/NOTE-tmp98gmw.md). Against Frolov's post-Northian account, which keeps
   mental models as the content of norms, they place a norm "in the
   relation between individuals and institutions" (p. 2), as "a
@@ -52,7 +52,7 @@ summary: >-
 ## Source
 
 Petracca & Gallagher (2025), "Norms are relational: cognitive
-institutions, practices, and the 'where' question", [LIT-tmpiy5qh](../literature.d/LIT-tmpiy5qh.md), read in
+institutions, practices, and the 'where' question", [LIT-3744](../literature.d/LIT-3744.md), read in
 full in [NOTE-tmp98gmw](../notes.d/NOTE-tmp98gmw.md) from the publisher's open-access PDF: pp. 8–13 (the
 'where' question, norms in the practice, market rules as practices) and
 notes 6–8.

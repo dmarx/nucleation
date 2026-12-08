@@ -237,7 +237,7 @@ A use of the "organizational autonomy" sense, and an example of why a claim shou
 ## Note of 2026-12-08: Rust (2025), read
 
 A parallel, and an instance of the slide this term guards
-against. Rust (2025), [LIT-tmpli34g](../literature.d/LIT-tmpli34g.md), read in [NOTE-tmpnpw8t](../notes.d/NOTE-tmpnpw8t.md), names his sense:
+against. Rust (2025), [LIT-3749](../literature.d/LIT-3749.md), read in [NOTE-tmpnpw8t](../notes.d/NOTE-tmpnpw8t.md), names his sense:
 "I take 'individuality' as a simple synonym for 'operational closure'"
 (fn 4, p. 33). He sets aside the fuller biological senses (evolutionary
 role, genidentity). That is the rule this term asks of a claim.

@@ -231,7 +231,7 @@ Supported, and extended to groups by [THEORY-tmpkg428](THEORY-tmpkg428.md) (rela
 ## Note of 2026-12-08: Rust (2025), read
 
 Background, and it qualifies the account; no relation beyond
-[THEORY-tmpxw75q](THEORY-tmpxw75q.md)'s `extends` [THEORY-1119](THEORY-1119.md). Rust (2025), [LIT-tmpli34g](../literature.d/LIT-tmpli34g.md), read in
+[THEORY-tmpxw75q](THEORY-tmpxw75q.md)'s `extends` [THEORY-1119](THEORY-1119.md). Rust (2025), [LIT-3749](../literature.d/LIT-3749.md), read in
 [NOTE-tmpnpw8t](../notes.d/NOTE-tmpnpw8t.md), adopts the three conditions and their order: "Condition (3)
 is the diﬀerentiating feature of minimal agents" (p. 33). He applies them
 to human groups ([THEORY-tmpxw75q](THEORY-tmpxw75q.md)), and reads two of them differently from

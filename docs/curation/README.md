@@ -6,6 +6,10 @@ Why things entered this record, and why they left for the anthology or anywhere 
 
 ## Currently — [December 2026](2026-12.md)
 
+- [8 Dec 05:13 — The exchange "Susan Hurley Themes" (ChatGPT, 2026-12-08): Hurley, her successors and the enactive social-ontology neighbourhood, 41 works registered Deferred](2026-12.md#the-exchange-susan-hurley-themes-chatgpt-2026-12-08-hurley-her-successors-and-the-enactive-social-ontology-neighbourhood-41-works-registered-deferred)
+- [8 Dec 03:27 — Superseded-decision citations swept from summaries and bodies: 391 fields and paragraphs drop the citation, 11 keep it acknowledged, and decisions and reviews acknowledge theirs](2026-12.md#superseded-decision-citations-swept-from-summaries-and-bodies-391-fields-and-paragraphs-drop-the-citation-11-keep-it-acknowledged-and-decisions-and-reviews-acknowledge-theirs)
+- [8 Dec 02:24 — History sweep of 2026-12-08: citations of superseded decisions dropped from 610 history items, 212 more frivolous items flushed, 46 load-bearing citations acknowledged](2026-12.md#history-sweep-of-2026-12-08-citations-of-superseded-decisions-dropped-from-610-history-items-212-more-frivolous-items-flushed-46-load-bearing-citations-acknowledged)
+- [8 Dec 01:54 — Adoption review of 2026-12-08 applied: 23 decisions Active and ADR-142 Rejected for its alternative ADR-141](2026-12.md#adoption-review-of-2026-12-08-applied-23-decisions-active-and-adr-142-rejected-for-its-alternative-adr-141)
 - [7 Dec 21:18 — History sweep of 2026-12-07: status-only, note-pointer and metadata items, and stale holds](2026-12.md#history-sweep-of-2026-12-07-status-only-note-pointer-and-metadata-items-and-stale-holds)
 - [7 Dec 18:05 — Lint review of 2026-12-07: what the lint reports, what a reader can act on, and how to make it say so](2026-12.md#lint-review-of-2026-12-07-what-the-lint-reports-what-a-reader-can-act-on-and-how-to-make-it-say-so)
 - [7 Dec 08:56 — Promotion review of 2026-12-07: the Proposed entries the manuscripts cite](2026-12.md#promotion-review-of-2026-12-07-the-proposed-entries-the-manuscripts-cite)
@@ -38,11 +42,11 @@ Why things entered this record, and why they left for the anthology or anywhere 
 
 ## All books
 
-395 entries across 4 books, newest first.
+399 entries across 4 books, newest first.
 
 | Book | Entries | First | Last |
 |---|--:|---|---|
-| [2026-12](2026-12.md) | 29 | 2026-12-02 | 2026-12-07 |
+| [2026-12](2026-12.md) | 33 | 2026-12-02 | 2026-12-08 |
 | [2026-11](2026-11.md) | 169 | 2026-11-01 | 2026-11-28 |
 | [2026-10](2026-10.md) | 150 | 2026-10-01 | 2026-10-31 |
 | [2026-09](2026-09.md) | 47 | 2026-09-25 | 2026-09-30 |

@@ -118,7 +118,7 @@ object. The reported result is that it depends on both partners searching.
 
 ## Note of 2026-12-08: Jurgens and Kirchhoff (2019), read
 
-[LIT-tmp7t5yh](../literature.d/LIT-tmp7t5yh.md), read in full in [NOTE-tmpc5vbt](../notes.d/NOTE-tmpc5vbt.md). A parallel from the same
+[LIT-3733](../literature.d/LIT-3733.md), read in full in [NOTE-tmpc5vbt](../notes.d/NOTE-tmpc5vbt.md). A parallel from the same
 programme, not evidence toward promote_when. It restates the interaction's
 autonomy as engagement "starting to acquire a momentum of its own" (ms.
 p. 7, after De Jaegher et al. 2010) and dyadic emotion regulation as "a
@@ -130,7 +130,7 @@ this session).
 
 ## Note of 2026-12-08: Schönherr and Westra (2017), read
 
-[LIT-tmplxyuz](../literature.d/LIT-tmplxyuz.md), read in full in [NOTE-tmp8oih1](../notes.d/NOTE-tmp8oih1.md), account [THEORY-tmptfjdu](THEORY-tmptfjdu.md).
+[LIT-3750](../literature.d/LIT-3750.md), read in full in [NOTE-tmp8oih1](../notes.d/NOTE-tmp8oih1.md), account [THEORY-tmptfjdu](THEORY-tmptfjdu.md).
 It qualifies this account conceptually and is not evidence either way on
 promote_when. It strikes "their relational dynamics acquire an autonomy of
 their own" from De Jaegher et al.'s definition (p. 6) and argues that the

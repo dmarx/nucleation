@@ -2,7 +2,7 @@
 status: Active
 status_note: >-
   Read in full ([NOTE-tmpb5sww](../notes.d/NOTE-tmpb5sww.md)). The authorized Russian translation of
-  [LIT-tmplceu3](LIT-tmplceu3.md), read because every lawful English copy was blocked; it
+  [LIT-3748](LIT-3748.md), read because every lawful English copy was blocked; it
   stands in for the original in full. Worth reading for the two-level
   account of affordances: existence fixed by the material environment and
   the abilities available in a form of life, solicitation of an individual
@@ -15,7 +15,7 @@ history:
 - version: 1
   date: '2026-12-08'
   note: >-
-    Registered as the copy read of LIT-tmplceu3 (Rietveld and Kiverstein
+    Registered as the copy read of LIT-3748 (Rietveld and Kiverstein
     2014, Ecological Psychology 26(4), 325-352), whose English copies
     could not be fetched. Read in full the same day (NOTE-tmpb5sww) from
     the journal's PDF, https://socofpower.ranepa.ru/jour/article/download/110/108
@@ -51,7 +51,7 @@ summary: >-
   Erik Rietveld and Julian Kiverstein, "Богатый ландшафт аффордансов",
   tr. N. Volkova, Sociology of Power 36(2), 170-206 (2024),
   doi:10.22394/2074-0492-2024-2-170-206: the authorized Russian
-  translation of their 2014 paper ([LIT-tmplceu3](LIT-tmplceu3.md)). Affordances are
+  translation of their 2014 paper ([LIT-3748](LIT-3748.md)). Affordances are
   possibilities for action the environment offers to a form of life, and
   are "отношения между аспектами материальной среды и способностями,
   доступными для данной формы жизни" [relations between aspects of the
@@ -70,7 +70,7 @@ Rietveld, E. and Kiverstein, J. (2024), "Богатый ландшафт афф�
 tr. N. Volkova, Sociology of Power 36(2), 170-206,
 doi:10.22394/2074-0492-2024-2-170-206. Authorized translation of
 Rietveld and Kiverstein (2014), Ecological Psychology 26(4), 325-352
-([LIT-tmplceu3](LIT-tmplceu3.md)).
+([LIT-3748](LIT-3748.md)).
 
 ## Key takeaways
 
@@ -88,7 +88,7 @@ Rietveld and Kiverstein (2014), Ecological Psychology 26(4), 325-352
 
 ## Standing in the record
 
-The copy read of [LIT-tmplceu3](LIT-tmplceu3.md), whose publisher's open-access copy, author
+The copy read of [LIT-3748](LIT-3748.md), whose publisher's open-access copy, author
 upload and author's page could not be fetched on 2026-12-08. Quotes from
 the reading are this translation's Russian, with the reader's English
 glosses; pages are this translation's.

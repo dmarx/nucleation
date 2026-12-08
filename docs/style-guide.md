@@ -178,6 +178,40 @@ same pull request that files this decision. Intake applies it from now on.
   one at a time, each in its own pull request, with a sample reviewed before
   the bulk.
 
+## A synthesis states its scope's argument as one argument, not an inventory of its components; an exchange is taken into account by revising the syntheses of the lines it advanced; and a manuscript argues for its reader, with the record's apparatus in its README ([ADR-151](../record/decisions.d/ADR-151.md))
+
+- **Words.** A synthesis is the integration of parts into one argument.
+  "Account" is used only in the sense of an explanation, an account of
+  something; never a ledger. The SYNTHESIS scheme's description and the
+  skills are reworded to match. The scheme's code and entries stay.
+- **What a synthesis says.** Its body states, in prose:
+  - the scope's question;
+  - the argument that answers it, in the order its steps depend on each
+    other, each step citing in parentheses the entry that holds it;
+  - where the argument is firm and where it is open, said where it
+    matters, not item by item;
+  - what the components do not establish: a link no entry states is filed
+    as a claim when it passes [ADR-075](../record/decisions.d/ADR-075.md)'s test, or named as open.
+
+  It still adds nothing ([ADR-084](../record/decisions.d/ADR-084.md)): a step no component holds is not
+  asserted by the synthesis. Its `integrates` field is the list of
+  components. Their statuses and voices are in their own entries and the
+  generated views; the body does not restate them, and names a voice only
+  where the argument turns on whose a step is.
+- **Exchanges.** An exchange gets no synthesis of its own. Its filing ends
+  by revising the syntheses of the lines it advanced, as new versions, so
+  that they take its progress into account. The map of turns to codes
+  stays in the curation entry. The exchange syntheses held ([SYNTHESIS-100](../record/syntheses.d/SYNTHESIS-100.md),
+  [SYNTHESIS-122](../record/syntheses.d/SYNTHESIS-122.md), [SYNTHESIS-125](../record/syntheses.d/SYNTHESIS-125.md)) are Superseded as their lines'
+  syntheses are revised.
+- **Manuscripts.** A draft argues for its thesis to a reader outside the
+  record. Its steps cite the entries that hold them, in parentheses, as
+  the owner asked of the hyperarticle drafts (U20 of "Hyper article
+  interpretation"). Standings, voices, provenance, reviews and the
+  record's process go in the README and a short note on method, not in the
+  argument. The draft still keeps its scope conditions, and its joins
+  still go back to the record (the write-manuscript skill, step 6).
+
 ## No expressed amazement, and no congratulation ([ADR-159](../record/decisions.d/ADR-159.md))
 
 - **No performed emotion.** The assistant does not express shock,
@@ -285,43 +319,3 @@ restates its status is corrected when it is next revised. A sweep of the
 5. **Nothing already written is changed.** Existing history items and
    dated notes are true history and stay. Whether to sweep them is the
    owner's.
-
----
-
-# Proposed rules
-
-*Not yet in force: offered, awaiting the owner.*
-
-## A synthesis states its scope's argument as one argument, not an inventory of its components; an exchange is taken into account by revising the syntheses of the lines it advanced; and a manuscript argues for its reader, with the record's apparatus in its README ([ADR-151](../record/decisions.d/ADR-151.md))
-
-- **Words.** A synthesis is the integration of parts into one argument.
-  "Account" is used only in the sense of an explanation, an account of
-  something; never a ledger. The SYNTHESIS scheme's description and the
-  skills are reworded to match. The scheme's code and entries stay.
-- **What a synthesis says.** Its body states, in prose:
-  - the scope's question;
-  - the argument that answers it, in the order its steps depend on each
-    other, each step citing in parentheses the entry that holds it;
-  - where the argument is firm and where it is open, said where it
-    matters, not item by item;
-  - what the components do not establish: a link no entry states is filed
-    as a claim when it passes [ADR-075](../record/decisions.d/ADR-075.md)'s test, or named as open.
-
-  It still adds nothing ([ADR-084](../record/decisions.d/ADR-084.md)): a step no component holds is not
-  asserted by the synthesis. Its `integrates` field is the list of
-  components. Their statuses and voices are in their own entries and the
-  generated views; the body does not restate them, and names a voice only
-  where the argument turns on whose a step is.
-- **Exchanges.** An exchange gets no synthesis of its own. Its filing ends
-  by revising the syntheses of the lines it advanced, as new versions, so
-  that they take its progress into account. The map of turns to codes
-  stays in the curation entry. The exchange syntheses held ([SYNTHESIS-100](../record/syntheses.d/SYNTHESIS-100.md),
-  [SYNTHESIS-122](../record/syntheses.d/SYNTHESIS-122.md), [SYNTHESIS-125](../record/syntheses.d/SYNTHESIS-125.md)) are Superseded as their lines'
-  syntheses are revised.
-- **Manuscripts.** A draft argues for its thesis to a reader outside the
-  record. Its steps cite the entries that hold them, in parentheses, as
-  the owner asked of the hyperarticle drafts (U20 of "Hyper article
-  interpretation"). Standings, voices, provenance, reviews and the
-  record's process go in the README and a short note on method, not in the
-  argument. The draft still keeps its scope conditions, and its joins
-  still go back to the record (the write-manuscript skill, step 6).

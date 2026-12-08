@@ -16,7 +16,7 @@ history:
     authors' note, Figure 1). Nothing skipped. The text is the accepted
     manuscript, not the typeset article, and may differ from it in
     wording. Page numbers below are the manuscript's running heads. Read as
-    a stand-in for Sani 2025 (LIT-tmp0lc87), for its perceived-continuity
+    a stand-in for Sani 2025 (LIT-3725), for its perceived-continuity
     half only.
 date: '2026-12-08'
 summary: >-

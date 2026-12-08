@@ -248,7 +248,7 @@ alone. It does not test the claim's sufficiency.
 
 ## Note of 2026-12-08: Jurgens and Kirchhoff (2019), read
 
-[LIT-tmp7t5yh](../literature.d/LIT-tmp7t5yh.md), read in full in [NOTE-tmpc5vbt](../notes.d/NOTE-tmpc5vbt.md). A parallel. Facing Adams and
+[LIT-3733](../literature.d/LIT-3733.md), read in full in [NOTE-tmpc5vbt](../notes.d/NOTE-tmpc5vbt.md). A parallel. Facing Adams and
 Aizawa's pendulums, Jurgens and Kirchhoff concede that coupled dancers stay
 "ontologically distinct" and say only that "the activity of the two agents
 co-constitute one another in the sense of reciprocally causing the ongoing
@@ -260,7 +260,7 @@ is the reader's (Claude, in this session).
 
 ## Note of 2026-12-08: Schönherr and Westra (2017), read
 
-[LIT-tmplxyuz](../literature.d/LIT-tmplxyuz.md), read in full in [NOTE-tmp8oih1](../notes.d/NOTE-tmp8oih1.md). A contrast. Its minimal
+[LIT-3750](../literature.d/LIT-3750.md), read in full in [NOTE-tmp8oih1](../notes.d/NOTE-tmp8oih1.md). A contrast. Its minimal
 definition of interaction (mutual, knowing effect on actions, p. 9)
 commits to no collective variable. The case closest to one, turn-taking,
 which "truly has no non-interactive equivalent" (p. 18), it explains by

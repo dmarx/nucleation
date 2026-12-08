@@ -34,13 +34,13 @@ tags:
 - embodied-cognition
 date: '2026-12-08'
 source:
-- LIT-tmpe8dxl
+- LIT-3743
 bears_on:
 - QUESTION-070
 - QUESTION-259
 - QUESTION-461
 summary: >-
-  Slaby, Mühlhoff and Wüschner (2017), [LIT-tmpe8dxl](../literature.d/LIT-tmpe8dxl.md), read in full in
+  Slaby, Mühlhoff and Wüschner (2017), [LIT-3743](../literature.d/LIT-3743.md), read in full in
   [NOTE-tmp8zo1u](../notes.d/NOTE-tmp8zo1u.md). A working concept after Deleuze and Guattari's agencement:
   an affective arrangement is "a material-discursive formation as part of
   which affect is patterned, channeled, and modulated in recurrent and
@@ -58,7 +58,7 @@ summary: >-
 ## Source
 
 Slaby, Mühlhoff and Wüschner (2017; issue 2019), "Affective
-Arrangements", Emotion Review 11(1), 3-12, [LIT-tmpe8dxl](../literature.d/LIT-tmpe8dxl.md), read in full in
+Arrangements", Emotion Review 11(1), 3-12, [LIT-3743](../literature.d/LIT-3743.md), read in full in
 [NOTE-tmp8zo1u](../notes.d/NOTE-tmp8zo1u.md) from the published version on the first author's homepage.
 Pages are the journal's.
 
@@ -120,5 +120,5 @@ authors argue they cannot, but by description, not by a study.
   standard.
 - **[CLAIM-1473](../claims.d/CLAIM-1473.md)**: a parallel; sedimented roles are architecture in its
   sense.
-- **[CLAIM-tmpb6gpn](../claims.d/CLAIM-tmpb6gpn.md)**, **[TERM-066](../terms.d/TERM-066.md)**: background and contrast; see
+- **[CLAIM-1962](../claims.d/CLAIM-1962.md)**, **[TERM-066](../terms.d/TERM-066.md)**: background and contrast; see
   [NOTE-tmp8zo1u](../notes.d/NOTE-tmp8zo1u.md).

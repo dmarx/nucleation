@@ -131,7 +131,7 @@ The term's criterion applied to groups. [LIT-tmpggw76](../literature.d/LIT-tmpgg
 
 ## Note of 2026-12-08: Rust (2025), read
 
-Rust (2025), [LIT-tmpli34g](../literature.d/LIT-tmpli34g.md), read in [NOTE-tmpnpw8t](../notes.d/NOTE-tmpnpw8t.md), works in this
+Rust (2025), [LIT-3749](../literature.d/LIT-3749.md), read in [NOTE-tmpnpw8t](../notes.d/NOTE-tmpnpw8t.md), works in this
 sense of agent and applies it to human groups ([THEORY-tmpxw75q](../theory.d/THEORY-tmpxw75q.md)). He reads
 the norm condition as possibly "retentive", norms set by the system's own
 history of response, which concede no condition of failure (p. 52). Under

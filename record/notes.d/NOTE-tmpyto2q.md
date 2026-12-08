@@ -16,7 +16,7 @@ history:
     reference list. Page numbers below are the draft's printed numbers,
     not the journal's (Philosophical Psychology 30, 1104–1125); the
     published wording may differ. Read as a stand-in for Kaplan 2012
-    (LIT-tmpb7c97), not reached: what it says of Kaplan's paper is its
+    (LIT-3737), not reached: what it says of Kaplan's paper is its
     reconstruction, with its page citations of Kaplan.
 date: '2026-12-08'
 summary: >-
@@ -38,7 +38,7 @@ summary: >-
 It takes the fat-handedness result of Baumgartner and Gebharter ([LIT-1934](../literature.d/LIT-1934.md))
 into the extended-cognition debate, against the most developed attempt to
 settle that debate by Craver's mutual manipulability, Kaplan's 2012 paper
-([LIT-tmpb7c97](../literature.d/LIT-tmpb7c97.md)). It shows the attempt fails on both readings of MM, and it
+([LIT-3737](../literature.d/LIT-3737.md)). It shows the attempt fails on both readings of MM, and it
 generalizes to the claim that the extension of cognition cannot be
 settled experimentally. It also states, in passing, the misreadings it
 finds in Kaplan: that MM is only sufficient, and that MM can demarcate a
@@ -167,10 +167,10 @@ mechanism once its parthood condition is set aside.
   fat-handed coupling as the mark, inductive corroboration, and
   preference by explanatory power. It does not meet [THEORY-1294](../theory.d/THEORY-1294.md)'s
   promote_when, which this note does not test.
-- **[LEAD-tmpru4se](../leads.d/LEAD-tmpru4se.md)** (Open): **qualifies; it supports dropping "realize"**.
+- **[LEAD-449](../leads.d/LEAD-449.md)** (Open): **qualifies; it supports dropping "realize"**.
   The lead's enabling role (a precondition whose removal stops the
   perspective) is the kind of falsifying, surgical result p. 17 allows.
-- **[LIT-tmpb7c97](../literature.d/LIT-tmpb7c97.md)** (Kaplan 2012, Unavailable): this reading reports its
+- **[LIT-3737](../literature.d/LIT-3737.md)** (Kaplan 2012, Unavailable): this reading reports its
   criterion and application; see its status note.
 - **[THEORY-582](../theory.d/THEORY-582.md)** and **[THEORY-591](../theory.d/THEORY-591.md)**: background only; the internalist and
   coupling-constitution positions MM was meant to arbitrate (pp. 1–2).
@@ -189,7 +189,7 @@ mechanism once its parthood condition is set aside.
   which pp. 12–13 say cannot be done for MM*, is not addressed.
 - It does not engage the later reply that recasts top-down experiments as
   interventions on the phenomenon's input (Craver, Glennan & Povich 2021,
-  [LIT-1931](../literature.d/LIT-1931.md); Gillett et al. 2022, [LIT-tmpcqtu5](../literature.d/LIT-tmpcqtu5.md)), which postdate it.
+  [LIT-1931](../literature.d/LIT-1931.md); Gillett et al. 2022, [LIT-3740](../literature.d/LIT-3740.md)), which postdate it.
 - What it reports of Kaplan 2012 is its reconstruction; Kaplan's own
   wording was not checked.
 

@@ -1,6 +1,6 @@
 ---
 status: Deferred
-status_note: 'Registered 2026-12-08 from [NOTE-tmp8oih1](../notes.d/NOTE-tmp8oih1.md) (the reading of Schönherr and Westra (2017), [LIT-tmplxyuz](LIT-tmplxyuz.md)); not read, because it is quoted at second hand in a reading and was not itself read. Open: the publisher''s version under CC BY at Frontiers, https://www.frontiersin.org/articles/10.3389/fpsyg.2010.00208/pdf, the published version at PubMed Central, https://pmc.ncbi.nlm.nih.gov/articles/PMC3153814/ (repository), and a submitted version at MPG.PuRe, http://hdl.handle.net/11858/00-001M-0000-0011-F3ED-B (repository), as OpenAlex lists them. No copy was sought beyond the identifier lookup.'
+status_note: 'Registered 2026-12-08 from [NOTE-tmp8oih1](../notes.d/NOTE-tmp8oih1.md) (the reading of Schönherr and Westra (2017), [LIT-3750](LIT-3750.md)); not read, because it is quoted at second hand in a reading and was not itself read. Open: the publisher''s version under CC BY at Frontiers, https://www.frontiersin.org/articles/10.3389/fpsyg.2010.00208/pdf, the published version at PubMed Central, https://pmc.ncbi.nlm.nih.gov/articles/PMC3153814/ (repository), and a submitted version at MPG.PuRe, http://hdl.handle.net/11858/00-001M-0000-0011-F3ED-B (repository), as OpenAlex lists them. No copy was sought beyond the identifier lookup.'
 title: 'The Virtual Co-Actor: The Social Simon Effect does not Rely on Online Feedback from the Other'
 version: 1
 history:
@@ -8,7 +8,7 @@ history:
   date: '2026-12-08'
   note: >-
     Filed, not read. Quoted at second hand in NOTE-tmp8oih1 (the reading
-    of Schönherr and Westra (2017), LIT-tmplxyuz), filed 2026-12-08 in
+    of Schönherr and Westra (2017), LIT-3750), filed 2026-12-08 in
     the batch reading the works of the exchange "Susan Hurley Themes";
     ADR-114 point 5 asks that a NOTE quoting another work name its code.
     The record (the working tree of claude/read-hurley-batch-1, and the

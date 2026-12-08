@@ -1,7 +1,7 @@
 ---
 status: Proposed
 promote_when: >-
-  A reading of the paper's English text (LIT-tmplceu3) that confirms it
+  A reading of the paper's English text (LIT-3748) that confirms it
   defines affordances as relations between aspects of the material
   environment and the abilities available in a form of life, as the
   authorized translation does (p.183). Whether the account of affordances
@@ -29,12 +29,12 @@ date: '2026-12-08'
 source:
 - LIT-tmpmsq95
 corroborates:
-- CLAIM-tmp5xjyh
+- CLAIM-1961
 bears_on:
 - QUESTION-264
 summary: >-
   Rietveld and Kiverstein (2014), read in full in its authorized Russian
-  translation ([LIT-tmpmsq95](../literature.d/LIT-tmpmsq95.md), [NOTE-tmpb5sww](../notes.d/NOTE-tmpb5sww.md); the original is [LIT-tmplceu3](../literature.d/LIT-tmplceu3.md)).
+  translation ([LIT-tmpmsq95](../literature.d/LIT-tmpmsq95.md), [NOTE-tmpb5sww](../notes.d/NOTE-tmpb5sww.md); the original is [LIT-3748](../literature.d/LIT-3748.md)).
   Quotes are the translation's Russian with the reader's English glosses;
   pages are the translation's. The sharp edge: the account is about
   individual skilled agents within a form of life, with two levels,
@@ -48,7 +48,7 @@ summary: >-
 ## Source
 
 Rietveld and Kiverstein, "A Rich Landscape of Affordances", Ecological
-Psychology 26(4), 325-352 (2014), [LIT-tmplceu3](../literature.d/LIT-tmplceu3.md), read in full in the
+Psychology 26(4), 325-352 (2014), [LIT-3748](../literature.d/LIT-3748.md), read in full in the
 authorized Russian translation, Sociology of Power 36(2), 170-206 (2024),
 [LIT-tmpmsq95](../literature.d/LIT-tmpmsq95.md), in [NOTE-tmpb5sww](../notes.d/NOTE-tmpb5sww.md). Quotes below are the translation's
 Russian, verbatim, with the reader's English glosses in brackets; the
@@ -97,7 +97,7 @@ palaces afford nothing; they reject that consequence as absurd (p.185).
   individual agents within a form of life. It has two of the record's sets
   of possibility, available and soliciting, and no third: nothing on what
   an organization can authorize or make practically effective. A4's
-  threefold split, cited in [CLAIM-tmp5xjyh](../claims.d/CLAIM-tmp5xjyh.md), is A4's.
+  threefold split, cited in [CLAIM-1961](../claims.d/CLAIM-1961.md), is A4's.
 - **No fixed grain.** A form of life may be humanity or one practice
   (p.176); the paper does not say which fixes an affordance's existence
   when they differ.
@@ -110,7 +110,7 @@ palaces afford nothing; they reject that consequence as absurd (p.185).
 
 ## Connections
 
-- **[CLAIM-tmp5xjyh](../claims.d/CLAIM-tmp5xjyh.md)** (`corroborates`, in part). Independent evidence for
+- **[CLAIM-1961](../claims.d/CLAIM-1961.md)** (`corroborates`, in part). Independent evidence for
   the available/salient pair: most affordances available to a form of
   life solicit no given individual (p.193). Nothing for the authorized and
   realizable sets.
