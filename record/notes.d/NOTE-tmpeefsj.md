@@ -117,8 +117,8 @@ raised future-self continuity without reliably raising responsibility
   is not split into caring and anything else; legacy and whether anyone
   will know are absent. It is not the lead's test.
 - **QUESTION-301**: evidence against the bridge from prudence to
-  posterity, the guess that a self extended in time carries concern for
-  those who come after (Hershfield's, NOTE-1259). Within persons the path
+  posterity, Hershfield's guess that the future self continues in one's
+  offspring (NOTE-1259). Within persons the path
   runs from concern to future-self continuity, small (β = 0.05), and not
   back. It leaves legacy untouched: no legacy measure was taken.
 - **QUESTION-299**: background only; it says what predicts concern, not

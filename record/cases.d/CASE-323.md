@@ -197,3 +197,20 @@ form, and the paper's fuller scale adds empathy and perspective-taking. Its
 manipulations, writing about one's future self and a framing that
 generations "remain the same over time", did not raise identification; a
 salience arm built on such tasks may not move the self's extent at all.
+
+## Note of 2026-12-08: Law and colleagues 2025 and 2026, read
+
+**A measurement warning and a ready concern measure**, no edge.
+
+- **Continuity on one item is noisy** (LIT-3084, NOTE-tmpeefsj). Future-self
+  continuity on a single overlapping-circles item had the lowest test-retest
+  correlation of the panel's three measures (.46 to .57 over a year, against
+  .66 to .81 for concern). If the case measures continuity with the group's
+  future members on one such item, its reliability may cap what the
+  continuity arm can show; a multi-item measure, or repeated items, would
+  help.
+- **Concern across generations** (LIT-3083, NOTE-tmp9t2w8). The
+  generational Moral Expansiveness Scale, fifty generations each placed in
+  one of four rings, is an available measure if the case wants concern for
+  the group's members beyond fifty years.
+- Neither work is the test the case designs; the design stands as filed.

@@ -233,3 +233,24 @@ identification (pp. 7–8). That a group's continuity is valued as an
 extension of the self is their interpretation; no measure of self-extension
 or of legacy was taken. [THEORY-2563](../theory.d/THEORY-2563.md) `bears_on` this question. It stays
 Open.
+
+## Note of 2026-12-08: Law, Young and Syropoulos's panel, read
+<!-- inactive-ok-file: THEORY-tmpymo8o — new; filed by the lead's readings run of 2026-12-08 -->
+
+**Evidence against the bridge from prudence to posterity, now read**
+(LIT-3084, NOTE-tmpeefsj; THEORY-tmpymo8o, which `bears_on` this
+question). The panel's report, unverified in the notes of 2026-11-22, holds
+in the text: within persons over a year, "IGC predicted increases in FSC
+across waves (β = 0.05, SE = 0.02, p = .025), whereas FSC did not predict
+subsequent changes in IGC (β = 0.01, SE = 0.02, p = .497)" (p. 11). So
+continuity with one's own future self does not lead concern for future
+people, and Hershfield's guess that the future self continues in one's
+offspring (NOTE-1259) gets no support from the ordering. It does not
+reach legacy: being remembered and acting for one's legacy are not
+measured, and the continuity measured is with one's own future self, not
+with future people. Small effects, heavy attrition (2,090 to 613). The
+question stays open.
+
+Law, Syropoulos, Young and O'Connor (LIT-3083, NOTE-tmp9t2w8), read the
+same day, has no bearing on legacy: its intervention asks what one can do
+for later people, not how one will be remembered.

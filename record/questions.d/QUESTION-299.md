@@ -243,3 +243,22 @@ run read are on routes of inherited trauma: donor-gamete, three-generation
 and sperm studies, and a scoping review. None says anything about what
 the living owe far-future people. Nothing is filed against this question.
 The run's results are in [QUESTION-297](QUESTION-297.md)'s note of today.
+
+## Note of 2026-12-08: Law, Syropoulos, Young and O'Connor, read
+<!-- inactive-ok-file: THEORY-tmpyw6zp THEORY-tmpymo8o — new; filed by the lead's readings run of 2026-12-08 -->
+
+**Evidence on the lay psychology this question records, not on the
+ground** (LIT-3083, NOTE-tmp9t2w8; THEORY-tmpyw6zp, which `bears_on` this
+question). It supports the summary's "Lay judgement reaches the far future
+only when prompted": at baseline, moral concern stays high for about seven
+generations and then falls to the fringe, and a reflection on harm to
+future people and present duty extends it from about 250 to about 1,000
+years. Participants say obligation outlasts concern ("obligation persists
+for twice as many future generations as moral concern"). What grounds the
+obligation is not asked; participants were handed one ("Harm is harm,
+whenever it occurs").
+
+The same group's panel (LIT-3084, NOTE-tmpeefsj; THEORY-tmpymo8o) is
+background only here: it orders concern before future-self continuity and
+says nothing about what grounds the obligation. No edge from it to this
+question.

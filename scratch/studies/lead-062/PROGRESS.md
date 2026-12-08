@@ -74,8 +74,24 @@
   "IGC & FSC_CFC Preprint 5-12-26.pdf", https://osf.io/download/apj2z/;
   read in full. Filed: NOTE-tmpeefsj (Read), THEORY-tmpymo8o (Proposed,
   bears_on QUESTION-301), LIT-3084 Deferred -> Active.
+- Dated notes of 2026-12-08: LEAD-062, QUESTION-299, QUESTION-300,
+  QUESTION-301, CLAIM-492, CASE-323, THEORY-2225 (promote_when's second
+  clause reads as met; owner's call), LIT-3082 (published version cited).
+- Changelog fragment record/changelog.d/lead-062.md.
+
+## Choices (this run)
+
+- No ARG filed: no claim of the record states the bridge from future-self
+  continuity to concern, and the judgements concern questions and THEORYs
+  (dated notes), not claims.
+- THEORY of LIT-3083 bears_on QUESTION-299 only (its summary's "lay
+  judgement reaches the far future only when prompted"); THEORY of LIT-3084
+  bears_on QUESTION-301 only.
+- No new LIT for the published version of LIT-3082 (same work); a dated
+  note records the citation.
+- NOTE-1280 and CLAIM-491 get no note: neither reading bears on them
+  beyond what the questions' notes say.
 
 ## Next (this run)
 
-- Dated notes: LEAD-062, QUESTION-299/300/301, CLAIM-492, CASE-323,
-  THEORY-2225, LIT-3082. Changelog fragment.
+- Nothing on this branch. Report to the lead; the lead opens the PR.
