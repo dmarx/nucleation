@@ -25,7 +25,7 @@ summary: >-
   in most of the four largest competitions, but effect sizes stay small,
   and the five outliers have small or non-i.i.d. test splits.
 ---
-<!-- inactive-ok-file: CLAIM-1711 CLAIM-1749 CLAIM-1801 THEORY-2449 — Proposed; the claims this reading bears on and its expected reading -->
+<!-- inactive-ok-file: CLAIM-1711 CLAIM-1749 CLAIM-1801 THEORY-2449 THEORY-tmpqeje5 ARG-tmpm8jzh — Proposed; the claims this reading bears on, its expected reading and what was filed from it -->
 
 # NOTE-tmp87qpn: Roelofs et al. — A meta-analysis of overfitting in machine learning
 
@@ -119,7 +119,7 @@ often statistically detectable but practically small.
 
 ## Computation
 
-From Table 1 (scratch/studies/lead-361/). Under the binomial null the
+From Table 1 (scratch/studies/lead-361/, CASE-tmp5in95). Under the binomial null the
 standard deviation of public minus private accuracy is 0.08 to 0.25
 points for three of the four largest accuracy competitions and 0.9 for
 competition 7634, whose public split has 3,171 examples. The roughly 1%
@@ -146,13 +146,12 @@ analyses of rank changes are set aside as noisy for this purpose.
   evidence is per-submission scores from MetaKaggle with a null model for
   sampling error. It shows the separation is possible, and that the
   adaptivity term in these competitions was small but, at large n, not
-  zero.
+  zero. The support judgement is ARG-tmpm8jzh.
 - **THEORY-2449.** Its expected reading is confirmed in substance and
   overstated in one clause: public and private scores do not "agree within
   sampling noise in most" competitions; at the finest level most of the
   four examined show more large gaps than the null allows, with small
-  effect sizes. See the dated note there and the THEORY filed with this
-  reading.
+  effect sizes. See the dated note there and THEORY-tmpqeje5.
 - **CLAIM-1749.** A negative control: up to 35,000 adaptive submissions in
   a competition did not produce a large adaptivity gap, so counting
   evaluations overestimates adaptive dependence, as the claim concedes.

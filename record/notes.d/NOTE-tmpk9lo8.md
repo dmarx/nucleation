@@ -23,7 +23,7 @@ summary: >-
   benchmarks). The index measures resolution, not adaptive overfitting,
   and its test-size dependence is partly built in.
 ---
-<!-- inactive-ok-file: CLAIM-1749 CLAIM-1801 CLAIM-1851 — Proposed; the claims this reading bears on -->
+<!-- inactive-ok-file: CLAIM-1749 CLAIM-1801 CLAIM-1851 ARG-tmp3l87d — Proposed or Rejected; the claims this reading bears on and the argument filed from it -->
 
 # NOTE-tmpk9lo8: Akhtar et al. — When AI benchmarks plateau
 
@@ -114,8 +114,7 @@ Roelofs and colleagues (LIT-3494).
 
 ## Computation
 
-From eqs. (1)–(4) (scratch/studies/lead-361/, CASE filed with this
-reading): with top scores of 0.90 and 0.85 (a 5-point spread) on 1,000
+From eqs. (1)–(4) (scratch/studies/lead-361/, CASE-tmp5in95): with top scores of 0.90 and 0.85 (a 5-point spread) on 1,000
 items, the index is 0.70, "high", under α = 0.5; with the nominal n
 (α = 1) the same spread is 3.4 standard errors and the index is about 0.
 At a fixed spread the index falls as n grows, by construction (n_eff
@@ -139,7 +138,7 @@ putting only 18.3% of benchmarks in the same bin (Table 1).
   controlled, which is the nearest it comes to comparing age with
   exposure; and its outcome is resolution, not loss to adaptive
   overfitting. It neither tells against the claim nor supports it; see
-  the ARG filed with this reading.
+  ARG-tmp3l87d.
 - **CLAIM-1851.** Its test-size and uncertainty-reporting recommendations
   restate the claim's point that resolution must be developed and
   protected; a parallel, with the caveat on the index's construction.

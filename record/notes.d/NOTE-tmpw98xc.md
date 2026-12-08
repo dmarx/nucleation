@@ -23,7 +23,7 @@ summary: >-
   to a distribution gap, and say a constant adaptivity offset is not
   excluded.
 ---
-<!-- inactive-ok-file: CLAIM-1749 CLAIM-1801 THEORY-2420 — Proposed; the claims this reading bears on and its expected reading -->
+<!-- inactive-ok-file: CLAIM-1749 CLAIM-1801 THEORY-2420 ARG-tmpm8jzh — Proposed; the claims this reading bears on, its expected reading and what was filed from it -->
 
 # NOTE-tmpw98xc: Recht et al. — Do ImageNet classifiers generalize to ImageNet?
 
@@ -106,7 +106,8 @@ mostly come from the new set being harder, not from tuning.
 
 ## Computation
 
-From Table 1 and the published fits (scratch/studies/lead-361/). The gap
+From Table 1 and the published fits (scratch/studies/lead-361/,
+CASE-tmp5in95). The gap
 original minus new is nearly flat across the eight ImageNet rows of
 Table 1 (slope −0.007; about 11–12 points from Fisher vectors at 35% to
 PNASNet at 83%), and the full-testbed fit implies a gap falling from 13.6
@@ -132,7 +133,8 @@ the theory it appeals to.
   gap; the evidence is the slope above 1 of fresh on reused accuracy. A
   constant adaptivity penalty cannot be told from the distribution gap,
   because the fresh sets are re-collected rather than i.i.d.; on ImageNet
-  the gap is in fact close to constant.
+  the gap is in fact close to constant. The support judgement is
+  ARG-tmpm8jzh.
 - **THEORY-2420.** Its expected reading is confirmed on every clause;
   precisions are given in the dated note there.
 - **CLAIM-1749.** A negative control, as the lead says: the most heavily
