@@ -95,3 +95,62 @@ Contextual factor; enabling condition; constitutive element; individualist (inte
 - **Went right:** the brief's "look at the authors' own pages early" found the copy. OpenAlex, Europe PMC, Semantic Scholar's API and three institutional repositories all said closed or metadata only; the co-author's publications page linked the corresponding author's faculty-page PDF of the published version.
 - **Went wrong:** time spent on the Figshare API for UOW, whose search is fuzzy and does not hold this record; the UOW landing page had already returned a challenge (202, empty body). CiteSeerX now redirects to web.archive.org, which the network reset.
 - **Wrong theory:** the LIT summary's (A4's) framing, that the paper warns against reading causal interdependence as constitution, would have led a filer to cite it on the wrong side of CLAIM-528; the paper argues the opposite way.
+
+## Filing (2026-12-08, file-reading brief v1, in /home/user/nucleation on claude/read-hurley-batch-2)
+
+FILES CREATED
+record/notes.d/NOTE-tmpbletg.md
+record/theory.d/THEORY-tmp2w9og.md
+record/literature.d/LIT-tmp52jl1.md
+record/literature.d/LIT-tmp86nj3.md
+
+FILES EDITED
+record/literature.d/LIT-3732.md
+record/questions.d/QUESTION-607.md
+record/questions.d/QUESTION-598.md
+record/claims.d/CLAIM-528.md
+record/claims.d/CLAIM-tmps0njr.md
+record/theory.d/THEORY-520.md
+record/theory.d/THEORY-582.md
+record/theory.d/THEORY-tmptfjdu.md
+record/theory.d/THEORY-tmpzjlci.md
+record/notes.d/NOTE-456.md
+record/literature.d/LIT-571.md
+record/leads.d/LEAD-449.md
+
+- **LIT-3732**: Deferred to **Active** (the LIT vocabulary has no "Read"; the NOTE is `Read`), version 2, status_note, history, summary, Key takeaways and Standing rewritten. Correction recorded: the paper does not warn against treating causal interdependence as constitution; that is its critics' (Herschbach, LIT-tmpgf8hk; Carruthers, LIT-tmpoxaru); it argues from coupling dynamics to a constitutive role. The Schönherr and Westra note's "This paper itself remains unread" is another filer's text and was left as it is.
+- **NOTE-tmpbletg** (Read), **THEORY-tmp2w9og** (Proposed, warrant interpretive, `source: LIT-3732`, `bears_on: QUESTION-607`).
+- **Registered Deferred (ADR-114)**: LIT-tmp52jl1, Auvray, Lenay and Stewart (2009), doi:10.1016/j.newideapsych.2007.12.002, named in THEORY-520's note as {CHANGES} asked; LIT-tmp86nj3, Di Paolo, Rohde and Iizuka (2008), doi:10.1016/j.newideapsych.2007.07.006, the enabling case the NOTE relies on (OpenAlex lists a green copy on Rohde's site, not fetched). Murray and Trevarthen (1985) is left as a mention: a book chapter named as the experiment explained, with no result of its own relied on.
+- **Dated notes** ("Note of 2026-12-08: De Jaegher, Di Paolo and Gallagher (2010), read"), each re-read immediately before appending and appended at the end: QUESTION-607 (qualifies; p. 443 "same time frame"), CLAIM-tmps0njr (the K&K filer's new claim; a contrast citing p. 443), THEORY-520 (supports by report; promote_when not met; names LIT-tmp52jl1), QUESTION-598 (background), CLAIM-528 (parallel on part 3, contrast in definition), NOTE-456 and LIT-571 (background), THEORY-tmptfjdu (contrast; quotations verified), THEORY-tmpzjlci (contrast on time), LEAD-449 (parallel), THEORY-582 (background).
+- **Relations written**: only THEORY-tmp2w9og `bears_on` QUESTION-607. No `corroborates`, `bounds` or `rivals`: no note names the reading as evidence for a claim.
+- **ARGs**: none filed. The one support judgement, that the paper's report does not meet THEORY-520's promote_when, concerns a THEORY, which an ARG cannot conclude (ARG `concludes` takes CLAIM or TERM); it is stated in THEORY-520's note. No claim cited LIT-3732 before the reading, so no grounds moved.
+
+### Quotes the filing leans on (check against the PDF)
+
+- p. 443: "F is a contextual factor if variations in F produce variations in X, C is an enabling condition if the absence of C prevents X from occurring and P is a constitutive element if P is part of the processes that produce X."
+- p. 443: "necessary (either contemporaneously or historically) for X to occur. A constitutive element is part of the phenomenon (it must be present in the same time frame as the phenomenon)."
+- p. 443: "What exact role (if any) an element plays in X depends on how one chooses to describe and observe X."
+- p. 443: "The definition excludes such cases, for example situations of strong coercion."
+- pp. 442-443: "a co-regulated coupling between at least two autonomous agents ... constituting an autonomous self-sustaining organization in the domain of relational dynamics".
+- p. 445: "participants individually cannot tell the difference between touching the other's sensor and the other's shadow"; "Both events are followed by clicks with comparable probabilities"; "function the same whether scanning sensors or shadows. The variation in the number of clicks is attributable only to the differences in the stability of the coupling"; "This experiment shows that the interaction process is not only enabling but plays a constitutive role."
+- p. 444: 65.9% / 23% of clicks; p. 445: 52.2% / 15.2% of encounters.
+- p. 441: "This focus is not meant to be normative"; Glossary "acquires a momentum of its own"; abstract "complement and even replace individual mechanisms".
+- Box 1, p. 442: "yielded predictions that were later verified [32]".
+
+### promote_when
+
+None met. THEORY-520's is reported in shape at second hand only (note there).
+
+### Bearings left out
+
+None of those the report names. LIT-tmpgf8hk and LIT-tmpoxaru (the critics, Deferred) got no note: unread, nothing to say beyond naming them in the LIT history.
+
+### Works quoted not identified
+
+None.
+
+### For the retro (filing)
+
+- Went right: the ruling in {CHANGES} matched the report, so the filing was mechanical; the shared CLAIM-tmps0njr already existed and took a short contrast note.
+- Went wrong: {CHANGES} asked for LIT status "Read", which is a NOTE status; filed as LIT Active and NOTE Read. The remote-head search for the registered works, by merge-base diffs over about 1,086 refs, ran for many minutes alongside other filers' scans; a single `git grep` per ref on literature.d is the faster form.
+- Wrong theory: none.
