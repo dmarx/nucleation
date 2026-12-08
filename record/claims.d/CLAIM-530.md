@@ -200,3 +200,47 @@ population. The case illustrates the claim; being unrun, it does not ground
 it. No status change. A tension the owner should resolve is recorded in the
 case: [LEAD-051](../leads.d/LEAD-051.md)'s one-line "what would count" reads the opposite labelling of
 support from the owner-accepted [QUESTION-086](../questions.d/QUESTION-086.md) note on which this claim turns.
+
+## Note of 2026-12-08: Jurgens and Kirchhoff (2019), read
+
+[LIT-3733](../literature.d/LIT-3733.md), read in full in [NOTE-tmpc5vbt](../notes.d/NOTE-tmpc5vbt.md). A contrast the paper does not
+address: having argued that social interaction constitutes social
+cognition, the authors leave the criterion open and place their "bet on
+how to determine what makes up the constitutive relation" on
+"interventionism (Kirchhoff & Meyer 2017; Meyer 2018) or mutual
+manipulation (Kaplan 2012; Kirchhoff 2017)" (n. 12, ms. p. 9). On this
+claim, mutual manipulability would place an interaction partner inside or
+outside the system only through a parthood clause the experiments
+presuppose. No relation is written; the paper argues neither way. The
+wording is the reader's (Claude, in this session).
+
+## Note of 2026-12-08: Baumgartner and Wilutzky (2017), read
+
+Read in full in [NOTE-tmpyto2q](../notes.d/NOTE-tmpyto2q.md) ([LIT-tmpryfly](../literature.d/LIT-tmpryfly.md)), filed as [THEORY-tmpdl02r](../theory.d/THEORY-tmpdl02r.md).
+**Independent support for the parthood point** (`corroborates` on
+[THEORY-tmpdl02r](../theory.d/THEORY-tmpdl02r.md)). Of Kaplan (2012, [LIT-3737](../literature.d/LIT-3737.md), unread), as they report
+it: "Kaplan (2012) interprets MM as a criterion for demarcating the
+boundaries of mechanisms. We believe that this is a misinterpretation due
+to the fact that he disregards MM's parthood condition." MM "is not
+designed for mechanism demarcation but for identifying constituents,
+given that it is clear what the boundaries of the relevant mechanism
+are" (draft p. 7 n. 2). Gillett, Whyte, Hewitson and Kaplan (2022,
+[LIT-3740](../literature.d/LIT-3740.md), read separately) concede the omission. Kaplan's criterion,
+as these two papers report it, is the manipulability-only boundary test
+this claim says cannot place an outside controller outside. The wording is the reader's (Claude, in this session).
+
+## Note of 2026-12-08: Gillett, Whyte, Hewitson and Kaplan (2022), read
+
+Supports, from the side that defends mutual manipulability (independent
+evidence; `corroborates` written on [THEORY-tmp8c20u](../theory.d/THEORY-tmp8c20u.md)). [LIT-3740](../literature.d/LIT-3740.md)
+([NOTE-tmp1kuxg](../notes.d/NOTE-tmp1kuxg.md)), working with the causal-betweenness criterion this claim's
+defeater names ([LIT-1931](../literature.d/LIT-1931.md)), says the parthood condition "is needed to ensure
+that the relationship between the component and phenomenon variables in MM
+is interpreted as one of constitutive relevance rather than causal
+relevance" (fn 1). Nothing in its recast experiments separates an outside
+controller on the input–output path from an inside producer. So the
+defeater, a condition other than parthood that such a controller fails, is
+not met. The paper's Conclusion asserts the opposite, "the boundaries are
+set through inquiry rather than being pre-defined", without argument
+beyond fn 1's "parthood is necessary but not sufficient for constitution".
+Its report of [LIT-1931](../literature.d/LIT-1931.md) is secondhand. No status change.

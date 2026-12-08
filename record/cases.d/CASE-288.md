@@ -133,3 +133,11 @@ Two differences. Keller's cases are deliberate; the case's arm C "appeals to pro
 Proposed, for the owner: CASE-288 `draws_on` [THEORY-1917](../theory.d/THEORY-1917.md), as a check its arm C is set against ([ADR-095](../decisions.d/ADR-095.md)). The case is the filer's to change only with the owner's or lead's agreement, so it is not written here.
 
 No status changes.
+
+## Note of 2026-12-08: Slaby (2016), read
+
+From [NOTE-tmp5rsca](../notes.d/NOTE-tmp5rsca.md) ([LIT-3756](../literature.d/LIT-3756.md)). **A parallel** to the conscience arm.
+Slaby quotes Gregg's presence bleed, "the sense of responsibility workers
+feel in making themselves ready and willing to work beyond paid hours" (The
+socially invaded mind II), carried by networked devices rather than by an
+appeal to professional duty. No relation.

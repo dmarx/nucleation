@@ -311,3 +311,30 @@ section takes the replica, are the owner's.
 
 <!-- inactive-ok-block: CLAIM-1165 — new; the restatement, the kernel it is tested by and the correction to its distance -->
 A64b of the exchange "Explain First Contact RL" (ChatGPT, the branch of 2026-11-23 08:51) reached this claim's criterion for a collective without citing it: "Two independently formed organizations might have identical response kernels without being the same historically continuous organization", so collective identity needs "historical organizational continuity" and "maintained, revisable causal organization"; "The first distinguishes continuation from duplication." Its thesis is [CLAIM-1165](CLAIM-1165.md), which rests on this claim. What it adds is which relations carry a collective: those of its question–answer game, the means of revising its rules included. With the repair in [CLAIM-1095](CLAIM-1095.md), duplicates are at observational distance zero and differ only historically, as this claim says. The note is the assistant's (Claude, in this session); adopting it is the owner's call.
+
+## Note of 2026-12-08: Pham (2025), read
+
+From the reading in [NOTE-tmp61iea](../notes.d/NOTE-tmp61iea.md) ([LIT-3753](../literature.d/LIT-3753.md); [THEORY-tmplre4u](../theory.d/THEORY-tmplre4u.md)).
+**Supports layer 3's two directions for social groups; a contrast on "has
+to be historical".** The Supreme Court persists through the addition of two
+seats in 1837, a change of structure (pp. 100–101; fn 21: "either model
+will involve a structural change"), and structurally identical dyads (Fry
+and Laurie, Key and Peele) are two groups (pp. 108–109). Pham reaches the
+claim's diagnosis, that a purely formal structure "is not sufficient to do
+all the work we would like it to do" (p. 109), and repairs it with de re and
+functional content rather than history. Her Determinable Property view is
+a persistence-by-invariant-structure account of the kind the `defeated_if`
+names, but none of her cases is a succession in which nothing of the
+organization was transmitted, so it does not meet the defeater. No
+`corroborates` is written, for the reason given on [CLAIM-329](CLAIM-329.md). The claim is
+unchanged.
+
+## Note of 2026-12-08: Sani, Herrera and Bowe (2009), read
+
+From the reading in [NOTE-tmpzpfr9](../notes.d/NOTE-tmpzpfr9.md) ([LIT-tmpmt0id](../literature.d/LIT-tmpmt0id.md); [THEORY-tmp859oj](../theory.d/THEORY-tmp859oj.md)), read as a stand-in for Sani 2025 ([LIT-3725](../literature.d/LIT-3725.md), Unfetched) for its perceived-persistence half only.
+**Background.** The cultural dimension of perceived collective continuity
+is norms "seen as transmitted from one generation to another" (p. 5): the
+represented counterpart of this claim's transmission, for norms rather than
+for the organization that sustains a repertoire. Nothing on structure
+changing, which is this claim's step beyond [CLAIM-329](CLAIM-329.md). No relation. The
+claim is unchanged.

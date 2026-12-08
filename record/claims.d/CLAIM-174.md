@@ -290,3 +290,27 @@ combinations never seen, worse than an additive control gate
 ([CLAIM-889](CLAIM-889.md)). Test 4's "describes it better" therefore needs to be scored on
 held-out interventions, not on observations under the arrangements already
 seen. Reported for the owner; the tests are unchanged.
+
+## Note of 2026-12-08: Lewis-Martin (2023), read
+
+A contrast in method, with no relation written. [LIT-tmpggw76](../literature.d/LIT-tmpggw76.md) ([NOTE-tmp2he7n](../notes.d/NOTE-tmp2he7n.md); [THEORY-tmpkg428](../theory.d/THEORY-tmpkg428.md)) individuates a group agent by operational closure of its processes, the enactive criterion of [TERM-063](../terms.d/TERM-063.md). It treats "beliefs", "preferences" and "commitment" as metaphors to be replaced by such an account (p. 50). Against test 2, it denies that agency needs an intentional description: "Agents are not necessarily mental beings" (p. 48). It partly converges with test 2 when it reads List and Pettit's "belief and desire" as "particular characteristic kinds of activity" (p. 58). Its removal test, whether Jane's painting stops when John is injured (p. 56), is an intervention like test 3's. But it asks whether one member's activity depends on another's, not whether the policy would adapt. The tests are unchanged.
+
+## Note of 2026-12-08: Rust (2025), read
+
+A contrast, no relation. Rust (2025), [LIT-3749](../literature.d/LIT-3749.md), read in
+[NOTE-tmpnpw8t](../notes.d/NOTE-tmpnpw8t.md), works wholly in the rival sense of agent, [TERM-063](../terms.d/TERM-063.md), which
+this claim does not claim. One point bears on test 2.
+
+**Test 2.** Test 2 descends from the intentional stance. Rust holds that
+the stance yields attributions that "remain extrinsic" (p. 42). His
+retentive minimal agents act with "no further goal the system might be
+trying to realize" (p. 42). Such a system may then be an agent in his
+sense while a goal-directed description does not beat a device model.
+Whether it does is not tested.
+
+**Test 3.** Test 3 asks that the policy adapt if consequences change,
+whereas retentive norms keep the earlier response. That they may part is
+the reader's inference; Rust does not discuss Kenton et al.
+
+It is not a counterexample under the defeated_if, which excludes passers
+that fail the further, minimal-agency sense. No change to the claim.

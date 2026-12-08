@@ -165,3 +165,14 @@ figures, the three-server example re-derived from the book's inputs
 Martins ([NOTE-1621](../notes.d/NOTE-1621.md)) are also read in full. In both, a busy unit is
 present but not deployable, as that note says; nothing read since changes
 it. No status changes.
+
+## Note of 2026-12-08: Rietveld and Kiverstein (2014), read
+
+Read in full in the authorized Russian translation ([LIT-tmpmsq95](../literature.d/LIT-tmpmsq95.md), [NOTE-tmpb5sww](../notes.d/NOTE-tmpb5sww.md); the original is [LIT-3748](../literature.d/LIT-3748.md), Unfetched); quotes are the translation's Russian with the reader's English glosses, pages the translation's. A parallel, no relation. The paper defines affordances
+as relations between aspects of the material environment and the abilities
+available in a form of life (p.183), and separates what a form of life
+affords from what one member can use: an affordance for one skilled agent
+"для другого ... аффордансом являться не будет из-за недостатка
+соответствующих способностей" [will not be one for another, for lack of
+the abilities] (p.184). That is this claim's gap between what a system has
+and what an agent can deploy, at another level. The claim is unchanged.

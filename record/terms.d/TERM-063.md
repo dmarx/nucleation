@@ -124,3 +124,17 @@ an agent and which autonomy it needs.
   organizational closure, not a subject or self-governance.
 - **Not a change to the claims stated in [TERM-044](TERM-044.md)** ([CLAIM-155](../claims.d/CLAIM-155.md), [CLAIM-157](../claims.d/CLAIM-157.md),
   [CLAIM-167](../claims.d/CLAIM-167.md), [CLAIM-168](../claims.d/CLAIM-168.md), [CLAIM-170](../claims.d/CLAIM-170.md) and [CLAIM-174](../claims.d/CLAIM-174.md)). They are unchanged.
+
+## Note of 2026-12-08: Lewis-Martin (2023), read
+
+The term's criterion applied to groups. [LIT-tmpggw76](../literature.d/LIT-tmpggw76.md) ([NOTE-tmp2he7n](../notes.d/NOTE-tmp2he7n.md); [THEORY-tmpkg428](../theory.d/THEORY-tmpkg428.md)) takes this term's three conditions from [LIT-566](../literature.d/LIT-566.md) as the core shared by group-agency accounts (§2). It then works out only the first, individuality, for groups, as operational closure plus precariousness of the group's processes. It explicitly refuses mentalistic criteria: "Agents are not necessarily mental beings" (p. 48). On the rivalry with [TERM-044](TERM-044.md), it sits with this term, though it does not discuss predictive or interventional criteria. It never checks a group for asymmetry or normativity. A use of the term, not evidence for it. No status change.
+
+## Note of 2026-12-08: Rust (2025), read
+
+Rust (2025), [LIT-3749](../literature.d/LIT-3749.md), read in [NOTE-tmpnpw8t](../notes.d/NOTE-tmpnpw8t.md), works in this
+sense of agent and applies it to human groups ([THEORY-tmpxw75q](../theory.d/THEORY-tmpxw75q.md)). He reads
+the norm condition as possibly "retentive", norms set by the system's own
+history of response, which concede no condition of failure (p. 52). Under
+that reading the term would class a precedent-bound group as an agent and a
+culture-less corporation as not (p. 50). It is a use of the sense, not a
+change to it. No change to the definition.

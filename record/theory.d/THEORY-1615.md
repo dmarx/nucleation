@@ -68,3 +68,18 @@ temporal and social extensions of the self meet, and its note of 2026-10-29 says
 authors "state the join of the social and temporal self as a
 conjecture" and that their one experiment "measures no self". The
 reading holds the join as the authors' proposal, not a finding.
+
+## Note of 2026-12-08: Sani, Herrera and Bowe (2009), read
+
+From the reading in [NOTE-tmpzpfr9](../notes.d/NOTE-tmpzpfr9.md) ([LIT-tmpmt0id](../literature.d/LIT-tmpmt0id.md); [THEORY-tmp859oj](THEORY-tmp859oj.md)), read as a stand-in for Sani 2025 ([LIT-3725](../literature.d/LIT-3725.md), Unfetched) for its perceived-persistence half only.
+**The same design, a refinement.** Sani, Herrera and Bowe cite Castano et
+al. (2002) for the effect this account reports (p. 3) and put perceived
+collective continuity where this account puts perceived entitativity: a
+death reminder raised perceived continuity (p < .01) and identification
+(p < .05), and perceived continuity mediated the effect on identification
+(Sobel "1.96, p = .05"), while identification did not mediate the effect
+on continuity (pp. 7–8). It is the same mechanism, a group perceived as
+lasting beyond the self, with the perceived property named and tested as a
+mediator; neither measures entitativity and continuity together. The same
+replication caveat holds ([NOTE-1322](../notes.d/NOTE-1322.md)). No status change; no edge is written
+here, and whether [THEORY-tmp859oj](THEORY-tmp859oj.md) `extends` this one is left to the lead.

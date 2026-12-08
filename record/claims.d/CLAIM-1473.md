@@ -118,3 +118,15 @@ That architecture is easy to measure. A's own condition, that the
 sensitivity survive control for shared causes, is the hard part, and
 [QUESTION-063](../questions.d/QUESTION-063.md) records that directional measures under a one-sided drive need
 not follow the coupling.
+
+## Note of 2026-12-08: Slaby, Mühlhoff and Wüschner (2017), read
+
+From [NOTE-tmp8zo1u](../notes.d/NOTE-tmp8zo1u.md) ([LIT-3743](../literature.d/LIT-3743.md)), filed as [THEORY-tmptao4j](../theory.d/THEORY-tmptao4j.md). **A parallel.**
+The paper's affective roles are "the dynamically stabilized product of a
+process of relational coconstitution" (p. 7), and arrangements are
+"'conservation devices' in which histories of interaction and of collective
+habituation have become sedimented" (p. 8): changes of architecture in this
+claim's sense, learned by socialization. The paper's own split is another
+one, an arrangement's "organizational set-up" against "its intensive
+processuality" (p. 6), not configuration against architecture, and it
+offers no interventional test. No relation.

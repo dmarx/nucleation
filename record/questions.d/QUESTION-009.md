@@ -91,3 +91,14 @@ the third kind that emerge from individuals' intentional acts; a shared
 agent needs a joint goal, roles and mutual knowledge. Evidence for the
 negative side for emergent regularities. Relation written: [THEORY-2128](../theory.d/THEORY-2128.md)
 bears_on this question.
+
+## Note of 2026-12-08: Schönherr and Westra (2017), read
+
+[LIT-3750](../literature.d/LIT-3750.md), read in full in [NOTE-tmp8oih1](../notes.d/NOTE-tmp8oih1.md). A deflationary
+contrast, not evidence. Its "Minimal Social Interaction" ("When two or
+more conscious human beings mutually and knowingly affect one another's
+actions", p. 9) is built to make interaction carry no new system: it
+drops De Jaegher et al.'s "their relational dynamics acquire an autonomy
+of their own" as a contested ontology that should not be hardwired into
+a definition (p. 6). It leaves the question where it was. No relation
+written. The wording is the reader's (Claude, in this session).

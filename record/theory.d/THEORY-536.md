@@ -126,3 +126,7 @@ that redundancy comes in degrees.
   told apart ([QUESTION-049](../questions.d/QUESTION-049.md)).
 - **Ritchie** ([THEORY-575](THEORY-575.md)). The groups at issue are organized social
   groups in her sense.
+
+## Note of 2026-12-08: Lewis-Martin (2023), read
+
+A contrast, not a rival. [LIT-tmpggw76](../literature.d/LIT-tmpggw76.md) ([NOTE-tmp2he7n](../notes.d/NOTE-tmp2he7n.md); [THEORY-tmpkg428](THEORY-tmpkg428.md)) does not deny that corporations are group agents. It denies that group agency consists in having attitudes. List and Pettit's "single system of belief and desire" (p. 58) is to be read either as "particular characteristic kinds of activity" or not at all. Its verdicts differ: List and Pettit's chain of rescuers, no group agent for them, is one on the operational-closure test (pp. 58–59). The two can both be right if they are about different conditions, attitude-holding here and individuality there, so no `rivals` edge is written. No status change.

@@ -156,3 +156,28 @@ Tronick.
   paradigms and to measures of coordination but proposes no test.
 - How do breakdowns and repairs over many encounters change individual
   capacities, the developmental route the authors name?
+
+## Note of 2026-12-08: Jurgens and Kirchhoff (2019), read
+
+Background. Jurgens and Kirchhoff (2019, [LIT-3733](../literature.d/LIT-3733.md), read in
+[NOTE-tmpc5vbt](NOTE-tmpc5vbt.md)) build an enactive account of social cognition on the same
+programme (De Jaegher, Di Paolo and Gallagher 2010; Fuchs and De Jaegher
+2009) without citing this paper, and add a metaphysics of constitution:
+"diachronic constitution", which they count "a species of causation" (n. 9,
+ms. p. 6). It answers neither open question above: it proposes no
+measurement that would show an interaction, rather than its participants,
+sustaining a pattern.
+
+## Note of 2026-12-08: Schönherr and Westra (2017), read
+
+[LIT-3750](../literature.d/LIT-3750.md), read in full in [NOTE-tmp8oih1](NOTE-tmp8oih1.md). It widens one
+limitation above and disputes two claims. The limitation that
+"autonomous" for a minutes-long interaction stretches precarious
+operational closure is echoed by its autonomy dilemma (pp. 6–8), aimed at
+the agents' autonomy rather than the interaction's. C2 (social only while
+the interactors remain autonomous) is disputed by the coercion argument
+(p. 7). C5 (individual-mechanism explanations re-describe rather than
+explain) meets §3.4: turn-taking, which "truly has no non-interactive
+equivalent", is explained by covert imitation and priming, so "we owe our
+understanding of it to individualistic research" (p. 18). It answers
+neither open question: it does not test perceptual crossing. The wording is the reader's (Claude, in this session).

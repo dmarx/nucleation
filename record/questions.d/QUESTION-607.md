@@ -59,3 +59,61 @@ traces), or concedes that the relation is resolution-relative and says at
 which resolution the record describes perspectives. The record also holds
 [QUESTION-598](QUESTION-598.md), Answered, on whether interventions can tell constitution
 from production at a time. The wording is the assistant's (Claude, in this session).
+
+## Note of 2026-12-08: Jurgens and Kirchhoff (2019), read
+
+[LIT-3733](../literature.d/LIT-3733.md), read in full in [NOTE-tmpc5vbt](../notes.d/NOTE-tmpc5vbt.md), account [THEORY-tmpzjlci](../theory.d/THEORY-tmpzjlci.md). It
+qualifies the question by conceding one horn, for social cognition rather
+than for a perspective. Jurgens and Kirchhoff write: "We take our
+conception of diachronic constitution to be a species of causation, i.e.,
+constitutive causation" (n. 9, ms. p. 6), and Table 1 (p. 8) lists
+"Non-causal" for synchronic constitution and "Reciprocal causation" for
+diachronic. On [CLAIM-528](../claims.d/CLAIM-528.md)'s division their diachronic constitution is then
+production, with reciprocity between local and global dynamics added, not
+a third relation. Their history claim is that "the dynamics at t1 are
+partly constitutive of the configuration of the wave at t2" (p. 7) and that
+mutual affective resonance is "informed by a history of engagement"
+(p. 15). They give no observation on which the history makes a difference
+that no present trace of it makes. The one test they cite, the still-face
+experiment read as a "lesion" of the coupling (p. 14), is a causal
+intervention. The question stays open; the reading shows that at least one
+statement of diachronic constitution takes the "production under another
+name" horn by its own account. Its footnote also calls constitutive
+causation both "unidirectional" and "continuous reciprocal causation", an
+inconsistency left standing. This is the 2019 paper, not Kirchhoff and
+Kiverstein (2020, [LIT-3729](../literature.d/LIT-3729.md)), which A3 described; whether the later
+paper keeps the concession is unread. [THEORY-tmpzjlci](../theory.d/THEORY-tmpzjlci.md) carries `bears_on`
+to this question. The wording is the reader's (Claude, in this session).
+
+## Note of 2026-12-08: Rust (2025), read
+
+A parallel, no relation. On the retentive account of Rust
+(2025), [LIT-3749](../literature.d/LIT-3749.md), read in [NOTE-tmpnpw8t](../notes.d/NOTE-tmpnpw8t.md), the norms a system is
+sensitive to "are a function of what it has done in the past under similar
+circumstances" (p. 42). For a group, an earlier accepted attitude settles a
+present conflict (p. 48). That is a history that works on the present as
+precedent, not only as a past cause. Rust asserts it and gives no
+observation that would tell constitution from production, so it does not
+answer the question.
+
+## Note of 2026-12-08: Schönherr and Westra (2017), read
+
+[LIT-3750](../literature.d/LIT-3750.md), read in full in [NOTE-tmp8oih1](../notes.d/NOTE-tmp8oih1.md), account [THEORY-tmptfjdu](../theory.d/THEORY-tmptfjdu.md).
+A parallel in structure, not an answer, and the link is the assistant's
+inference, which the paper does not draw. The paper is synchronic and
+about social cognition, not history or perspective. But its §4 runs the
+kind of test this question's "Gap filled" sets, a difference the real
+cause makes that its present trace does not, applied to an interaction
+instead of a history: comparing live partners with pre-programmed ones
+believed to be live, it finds that "it was the 'mere belief of being
+seen' ... that accounted for the distinct pattern of neural activation;
+actual interaction seemed irrelevant" (p. 20), and concludes that
+genuine interactivity is "often the distal cause of such
+representations" but "does not play a special role in explaining these
+effects" (p. 21). That is a screening-off result: the participant's
+present representation screens off the interaction that caused it.
+Beside Jurgens and Kirchhoff's concession above, the record would then
+hold one source calling the relation causation and one showing the shape
+of the observation that could find more than causation, here finding
+none, in one domain (gaze). No `bears_on` written: an analogy gets a note
+and no edge. The wording is the assistant's (Claude, in this session).

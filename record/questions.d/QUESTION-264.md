@@ -89,3 +89,44 @@ units at face value chose by unit and lost 12 of 12; scoring each member
 against its own history realigned the two, whichever mechanism carried
 it. A small instance of the two coming apart and being realigned by a
 change in evaluation, not in authority. The question is unchanged.
+
+## Note of 2026-12-08: Rietveld and Kiverstein (2014), read
+
+Read in full in the authorized Russian translation ([LIT-tmpmsq95](../literature.d/LIT-tmpmsq95.md), [NOTE-tmpb5sww](../notes.d/NOTE-tmpb5sww.md); the original is [LIT-3748](../literature.d/LIT-3748.md), Unfetched); quotes are the translation's Russian with the reader's English glosses, pages the translation's. Background, partial; [THEORY-tmpl0jzg](../theory.d/THEORY-tmpl0jzg.md) `bears_on` this
+question. For individual agents, the paper fixes what is available at the
+level of the form of life and what solicits (what counts, for that agent)
+at the individual's, so the two diverge by default: "большинство будет
+неактуально для индивида" [most will be irrelevant to the individual]
+(p.193). The one condition it gives for an affordance to become a
+solicitation is that it improves the agent's grip (p.192), and it calls the
+selection among affordances "одна из нерешенных и острых научных проблем"
+[one of the unsolved and pressing scientific problems] (p.191). On
+persistence, affordances last as long as the form of life keeps the
+abilities: if people forgot how to play, pianos would stop affording music
+(p.189). It says nothing on authority or on organizations. The question is
+unchanged.
+
+## Note of 2026-12-08: Petracca and Gallagher (2025), read
+
+[LIT-3744](../literature.d/LIT-3744.md), read in full in [NOTE-tmp98gmw](../notes.d/NOTE-tmp98gmw.md); its account is
+[THEORY-tmpx84ix](../theory.d/THEORY-tmpx84ix.md), which now bears_on this question. For the norms of a
+cognitive institution, the paper makes the three organizations one
+practice: the practice is "meaningful ('contentful') per se" (p. 10), it
+is what settles conduct ("the rule is not in the traffic warden's gesture
+but in the coordinated activity of the system", p. 11), and it reproduces
+itself by sedimentation into "habits and routines" (p. 11). That is
+evidence that the three can coincide, for norms enacted in coordination,
+not an answer to when they come apart; the paper does not consider a
+divergence. The wording is the reader's (Claude, in this session).
+
+## Note of 2026-12-08: Gallagher and Petracca (2022), read
+
+From [NOTE-tmpucw31](../notes.d/NOTE-tmpucw31.md) ([LIT-3745](../literature.d/LIT-3745.md)); its account is [THEORY-tmpb8wwy](../theory.d/THEORY-tmpb8wwy.md), which
+now `bears_on` this question. **On the reproducing organization.** The
+authors argue that an institution can extend cognition through reliance on
+impersonal mechanisms (p. 15) but cannot keep doing so: "the lack of both
+interpersonal relationships and relational trust makes institutional mind
+extension fundamentally unsustainable" (p. 16). So what makes an
+institution effective now (reliable mechanisms) and what reproduces it
+(relational trust) can diverge. Argued from pathologies and cases, not
+shown; the question is unchanged.

@@ -265,3 +265,13 @@ and a competent unrelated replacement would not supply it. On either,
 the outside controller of the admission case above breaks continuity
 only if its production law was not taken from the system. The claim is
 unchanged.
+
+## Note of 2026-12-08: Pham (2025), read
+
+From the reading in [NOTE-tmp61iea](../notes.d/NOTE-tmp61iea.md) ([LIT-3753](../literature.d/LIT-3753.md)). **A contrast.** Pham
+locates what carries an organized group through change in its goal or
+function, not in its members or "mere structure" (p. 112). This claim
+locates it in the particular organization that keeps the repertoire
+realizable. The two meet if the goal is held in that organization; Pham
+does not say how a goal is fixed through total turnover. No relation. The
+claim is unchanged.

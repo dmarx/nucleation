@@ -115,3 +115,37 @@ object. The reported result is that it depends on both partners searching.
   model ([LIT-601](../literature.d/LIT-601.md)), whose phase-transition account is [THEORY-069](THEORY-069.md).
 - The enactive autonomy it applies to social encounters is the same group's
   ([LIT-566](../literature.d/LIT-566.md)).
+
+## Note of 2026-12-08: Jurgens and Kirchhoff (2019), read
+
+[LIT-3733](../literature.d/LIT-3733.md), read in full in [NOTE-tmpc5vbt](../notes.d/NOTE-tmpc5vbt.md). A parallel from the same
+programme, not evidence toward promote_when. It restates the interaction's
+autonomy as engagement "starting to acquire a momentum of its own" (ms.
+p. 7, after De Jaegher et al. 2010) and dyadic emotion regulation as "a
+process of the ensemble" (p. 14). Its cases are reported (the still-face
+experiment; matched affect "30% of the time", Fuchs and De Jaegher 2009,
+p. 14) and none holds the individuals' capacities fixed. It does not cite
+De Jaegher and Di Paolo (2007). The wording is the reader's (Claude, in
+this session).
+
+## Note of 2026-12-08: Schönherr and Westra (2017), read
+
+[LIT-3750](../literature.d/LIT-3750.md), read in full in [NOTE-tmp8oih1](../notes.d/NOTE-tmp8oih1.md), account [THEORY-tmptfjdu](THEORY-tmptfjdu.md).
+It qualifies this account conceptually and is not evidence either way on
+promote_when. It strikes "their relational dynamics acquire an autonomy of
+their own" from De Jaegher et al.'s definition (p. 6) and argues that the
+agents' autonomy faces a dilemma: technical autonomy makes interactions
+"so ubiquitous and variable that they do not form a category of scientific
+interest", normative autonomy makes them "so rare that it is not clear
+whether they occur at all" (p. 8). Against the condition that coercion
+ends the interaction (De Jaegher and Di Paolo 2007, p. 495), it argues
+that it is "hard to see how it could be destroyed simply by demanding,
+'Your money or your life!'" (p. 7). It does not examine the double
+influence between coordination and the encounter's continuation, so the
+interaction's own autonomy is set aside, not refuted. Perceptual crossing
+is accepted as interaction (p. 9) and not tested; its real-versus-believed
+result concerns gaze and mPFC activation (p. 20), not partner recognition,
+so the refutation clause is not met. It does sharpen promote_when: a
+measurement should hold fixed the participants' belief that they are
+interacting, not only the coupling. The two accounts can both be right, so
+no `rivals`. The wording is the reader's (Claude, in this session).

@@ -167,3 +167,71 @@ says they cannot for realization at a time, so [LEAD-449](../leads.d/LEAD-449.md
 the other four. Kirchhoff and Kiverstein is the opposing view to read: a
 contrast, not evidence, so no relation is written. The wording is the
 assistant's (Claude, in this session).
+
+## Note of 2026-12-08: Jurgens and Kirchhoff (2019), read
+
+[LIT-3733](../literature.d/LIT-3733.md), read in full in [NOTE-tmpc5vbt](../notes.d/NOTE-tmpc5vbt.md). A parallel, consistent with
+this claim and not evidence for it, so no relation is written. The
+"diachronic constitution" the 2026-12-08 note above set against this claim
+is, in its 2019 statement, "a species of causation, i.e., constitutive
+causation" (n. 9, ms. p. 6): a dependence through time, called causal,
+which is this claim's reading 1. The paper also pairs scale with time
+scale, "macroscale processes ... exist over a longer timescale than
+microscale events" (p. 7; n. 10), as part 3 does, but does not conclude
+that the verdict of constitution is relative to resolution. Its bet that
+"interventionism ... or mutual manipulation" settles the constitutive
+relation (n. 12, p. 9) is compatible with this claim only because its
+constitution is diachronic; read synchronically it is the view this claim
+denies. None of the defeated_if conditions is met. [QUESTION-607](../questions.d/QUESTION-607.md)'s note
+of the same date records the concession. The wording is the reader's
+(Claude, in this session).
+
+## Note of 2026-12-08: Baumgartner and Wilutzky (2017), read
+
+Read in full in [NOTE-tmpyto2q](../notes.d/NOTE-tmpyto2q.md) ([LIT-tmpryfly](../literature.d/LIT-tmpryfly.md)), from the authors'
+penultimate draft; filed as [THEORY-tmpdl02r](../theory.d/THEORY-tmpdl02r.md). **Independent evidence for
+the claim's second sense, by application** (`corroborates` on
+[THEORY-tmpdl02r](../theory.d/THEORY-tmpdl02r.md)). Baumgartner and Wilutzky run the common-cause argument
+on the case Kaplan (2012, [LIT-3737](../literature.d/LIT-3737.md), unread) used for extended
+cognition, as they reconstruct it: if saccades constitute block copying,
+engaging subjects "causes the cognitive phenomenon on a first path and
+the neural activity with ensuing saccades on a second path" (draft p. 8),
+and on a cerebral model the same holds of the neural processes
+(pp. 9–10). With fat-handed interventions, "To every model featuring
+constitutive dependencies there exists an experimentally equivalent pure
+common-cause model" (p. 14). Their footnote 4 matches the claim's first
+sense: a causal chain A → B → C shows that A is no constituent of C, so
+only the common-cause structure is indistinguishable from constitution.
+None of the defeated_if conditions is met. The wording is the reader's (Claude, in this session).
+
+## Note of 2026-12-08: Gillett, Whyte, Hewitson and Kaplan (2022), read
+
+Supports, from the side that defends mutual manipulability (independent
+evidence; `corroborates` written on [THEORY-tmp8c20u](../theory.d/THEORY-tmp8c20u.md)). [LIT-3740](../literature.d/LIT-3740.md), read in
+[NOTE-tmp1kuxg](../notes.d/NOTE-tmp1kuxg.md), answers the fat-handedness objection by adopting Craver,
+Glennan and Povich's reformulation: "constitutive relevance is reframed as
+a relationship of 'causal betweenness'", and a top-down experiment tests
+"the relationship between Ψin and ϕ in conditions where Ψout is produced"
+("Mutual manipulability reformulated"). So what the defenders' own
+experiments test is whether a part lies on a causal path from input to
+output, this claim's first reading. What makes that relevance constitutive
+is a parthood condition given separately (fn 1), and the metaphysics of
+constitution, "temporal duration" included, is set aside (fn 5). The paper
+does not claim that interventions show constitution at a time, so the
+second reading stands. Fn 5's pointer to temporal proposals (Kirchhoff
+2017, Krickel 2020) is a parallel to the third part, not an argument for
+it. No status change.
+
+## Note of 2026-12-08: Schönherr and Westra (2017), read
+
+[LIT-3750](../literature.d/LIT-3750.md), read in full in [NOTE-tmp8oih1](../notes.d/NOTE-tmp8oih1.md), account [THEORY-tmptfjdu](../theory.d/THEORY-tmptfjdu.md).
+Background; no defeater. The paper does not discuss interventions on
+constitution. Its §3 is an argument about confounded causes: an
+interactive-versus-observational manipulation changes co-presence,
+knowledge of the partner's task, communication and attention at once,
+so it cannot show what interaction as such does (pp. 10, 12), a
+methodological cousin of fat-handedness that concerns causes, not
+constituents. Its §4 conclusion, that genuine interactivity is "often the
+distal cause" of a representation that does the explanatory work (p. 21),
+is a causal claim: production, on this claim's division. None of the
+`defeated_if` conditions is met. No relation written. The wording is the reader's (Claude, in this session).

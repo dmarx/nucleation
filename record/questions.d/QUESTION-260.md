@@ -101,3 +101,40 @@ makes constitutiveness come in degrees. Two cautions:
    "constitutive" may need asking on each dimension separately.
 
 [THEORY-2315](../theory.d/THEORY-2315.md) `bears_on` this question. No status change.
+
+## Note of 2026-12-08: Slaby (2016), read
+
+From [NOTE-tmp5rsca](../notes.d/NOTE-tmp5rsca.md) ([LIT-3756](../literature.d/LIT-3756.md)), [THEORY-tmp3zlnh](../theory.d/THEORY-tmp3zlnh.md). **Material for the
+question.** Slaby describes a domain's perspective becoming constitutive of
+its members by habituation, not adoption: domain affect is "prior to and
+formative of individual emotion repertoires" (Introduction), and the
+attachments are hard to shake "for the simple reason that they are us
+(Berlant, 2012)" (The socially invaded mind I). He gives no criterion for
+when influence has become constitution. Relation: [THEORY-tmp3zlnh](../theory.d/THEORY-tmp3zlnh.md)
+`bears_on`.
+
+## Note of 2026-12-08: Lewis-Martin (2023), read
+
+A parallel that supplies a candidate criterion, though it does not answer the question. [LIT-tmpggw76](../literature.d/LIT-tmpggw76.md) is chapter 1 of Lewis-Martin's thesis, a version of his Synthese article [LIT-3731](../literature.d/LIT-3731.md), and it is read in [NOTE-tmp2he7n](../notes.d/NOTE-tmp2he7n.md). It separates a group's constituent processes from its enabling conditions, which are processes that "enable the system in question while not themselves being enabled by the system" (p. 45). Its examples are the sun for a plant and "the conditions of capitalism broadly" for a corporation. On that test, something is constitutive when the system's own processes sustain it in turn, and it only influences when it enables the system without being sustained by it. The chapter states the test for processes and never mentions perspectives. Carrying it over to perspectives would be the record's step: a tradition would be constitutive of an agent when the agent's own activity is part of what keeps the tradition going, and only an influence otherwise. The chapter gives no procedure for applying the test ([NOTE-tmp2he7n](../notes.d/NOTE-tmp2he7n.md), Limitations 4–5). Relation: [THEORY-tmpkg428](../theory.d/THEORY-tmpkg428.md) `bears_on`. No status change.
+
+## Note of 2026-12-08: Rust (2025), read
+
+A candidate partial answer, under one criterion. Rust (2025),
+[LIT-3749](../literature.d/LIT-3749.md), read in [NOTE-tmpnpw8t](../notes.d/NOTE-tmpnpw8t.md), makes a historically formed outlook,
+such as a "corporate culture" (p. 50) or a judiciary's precedent (p. 53),
+what makes a group a minimal agent. It does so where the outlook binds the
+group's resolution of present conflicts, "by privileging earlier attitudes
+over present attitudes" (p. 48).
+
+On the first half of the question, this gives a mark: a perspective is the
+group's own when it works as the group's precedent, not only as an
+influence on members.
+
+On the second half, Rust classifies cases under his retentive reading of
+[TERM-063](../terms.d/TERM-063.md) only, with nothing on [TERM-044](../terms.d/TERM-044.md):
+- Dworkin's community qualifies (p. 49).
+- For-profit corporations "not suﬃciently bound by a history of response"
+  do not, nor does the Townsend Organization (p. 50).
+
+The mark is argued from examples, not tested against rivals.
+[THEORY-tmpxw75q](../theory.d/THEORY-tmpxw75q.md) `bears_on` this question. No status change.

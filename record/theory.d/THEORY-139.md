@@ -148,3 +148,14 @@ tracks some underlying metaphysical reality" (pp. 906–907). He cites Kusch's
 objection that their view permits enslaving corporations (footnote 6),
 which the record does not hold. It does not meet the promote_when, and
 Velasquez's objection is reported, not answered. The status is unchanged.
+
+## Note of 2026-12-08: Rust (2025), read
+
+A contrast, no relation. Rust (2025), [LIT-3749](../literature.d/LIT-3749.md), read in
+[NOTE-tmpnpw8t](../notes.d/NOTE-tmpnpw8t.md), separates group agency from responsibility. "some systems
+could qualify as minimal agents without being able to carry the reactive
+attitudes" (p. 31), which he sets against Björnsson and Hess's conditional,
+that a rational group agent must be capable of them. Pettit's
+corporations, which correct inconsistency by authorised avowal, would be
+"reasoning agents" in Rust's terms. Rust doubts a purely reasoning
+corporation could exist without retentive norms (p. 54). No change.

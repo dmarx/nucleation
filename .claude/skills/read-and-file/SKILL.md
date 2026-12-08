@@ -224,7 +224,9 @@ Bare codes only. Never write a link target, and do not run `luria repair`,
   For an exchange too long to read alone, use the persisted briefs
   (ADR-163): the brief `exchange-ledger` for one reader per segment, then
   `exchange-filing` for the same worker to file its segment, each
-  rendered with `scratch/tools/render_brief.py` (ADR-189).
+  rendered with `scratch/tools/render_brief.py` (ADR-189). When a reader
+  is to file its own reading, give it the brief `file-reading` once its
+  report is in, rendered the same way.
   Each worker writes its report to a findings file on a branch of its
   own, and its reply points to it (ADR-190; the briefs README says how
   to set it up). The reader's running notes below are that file.

@@ -1,0 +1,123 @@
+{% from ".claude/briefs/parts/standing.md.j2" import standing %}
+{#- .claude/briefs/file-reading.md.j2: the brief's template, rendered with its standing instructions into docs/briefs/file-reading.md (ADR-189) -#}
+---
+name: file-reading
+version: 1
+status: current
+purpose: >-
+  File a reading the worker has just made, as a drafter in a shared tree: its NOTE, THEORY, LIT update, dated notes, the works it quotes, and the support judgements it makes (read-and-file steps 8 and 9).
+used:
+- date: '2026-12-08'
+  pr: https://github.com/dmarx/nucleation/pull/1040
+  outcome: >-
+    Fifteen filers, unpersisted, as a scratchpad brief written by the
+    lead (v0). Its hard rules allowed only `luria new note` and `luria new
+    theory`, contradicting its own point on quoted works and the step 9
+    it quoted: two filers registered the works they quoted, the rest
+    left them, and none filed an ARG, so the lead filed two ARGs and a
+    registration sweep afterwards. Persisted as v1 with the rule fixed.
+---
+
+# Brief: file the reading you just made, in the shared tree
+
+{{ standing("writer") }}
+
+## Parameters
+
+- `{TREE}`, `{BRANCH}`: the filing branch's working tree, shared with
+  other filers, and its branch (cut from staging).
+- `{FINDINGS}`: your running-notes file (ADR-108), on your own
+  `claude/readers/<key>` branch, which holds the reader's report you file
+  from. Your filing report goes there too, as a section "Filing" (ADR-190).
+- `{LIT}`: the code of the work you read. For a neighbour or stand-in
+  (ADR-114), the lead also gives the original's code and says what to
+  file under each.
+- `{DATE}`: the date of the filing, for the dated notes' headings.
+- `{SHARED}`: the entries other filers are writing to at the same time,
+  so that you append below their notes instead of editing them.
+- `{CHANGES}`: anything the lead rules for this filing: the status of an
+  unread original, a copy's standing under ADR-074, a bearing to skip.
+
+## The brief
+
+You read one work for the Nucleation record and wrote a report in
+`{FINDINGS}`. Now file it in `{TREE}` (branch `{BRANCH}`). The lead checks
+every quote you lean on against the source text before committing
+(read-and-file step 7), so quote exactly, with the page or section.
+
+**Read steps 8, 9 and 9a of `.claude/skills/read-and-file/SKILL.md` in
+full and follow them.** This brief adds the house rules for a shared tree
+and the reply; where it is silent, the skill governs. Apply `{CHANGES}`.
+
+### Hard rules
+
+- **Create entries only with `luria new <scheme> --title "..."`**, run
+  from `{TREE}`, then edit the file it prints. The schemes you may need:
+  `note`, `theory`, `lit` (a work you quoted or relied on, ADR-114), and
+  `arg` (a support judgement, step 9, ADR-061). Ask the lead before
+  creating any other kind.
+- **Edit existing entries only by appending** a dated note at the end,
+  below any note already there, except the LIT you read (and, if the lead
+  says so in `{CHANGES}`, an entry whose attribution the reading
+  corrects, with a new history version). Several filers write to the same
+  entries in `{SHARED}`.
+- **Do not change the status of any held entry** except the LIT you read.
+  If the reading meets a THEORY's `promote_when`, say so in a dated note
+  on it and in your reply; the lead decides.
+- Do not run `luria repair`, `link --fix`, `index` or `lint` (ADR-054).
+- Bare codes only; never write a link target. Titles and H1 headings
+  carry no codes.
+- Every code you cite in prose whose entry is not in force (a Proposed
+  CLAIM, THEORY, TERM, DISTINCTION or ARG; a Deferred QUESTION) gets an
+  `<!-- inactive-ok-file: CODE — reason -->` directive below the
+  frontmatter. Temporary codes of entries filed in this run, Open
+  questions, Active or Read entries, and Unfetched, Unavailable or
+  Deferred LITs need none. An unused directive is dead weight; leave none.
+- No email address to any service (ADR-008).
+
+### What to file, in short
+
+1. **A NOTE** on the LIT (`paper:`), status `Read` or `Skimmed`, chosen
+   honestly; its history names the exact copy (address, kind, licence),
+   what was read and skipped, and each copy that was stopped and why.
+2. **A THEORY**, `Proposed`, the work's central account attributed to
+   its authors, with `source:`, a `promote_when` asking only for what the
+   title asserts (ADR-065), `warrant` and `defeated_if`, and its relations
+   where the report names the reading as evidence (`corroborates`,
+   `bounds`, `bears_on`; ADR-058, ADR-094, ADR-093).
+3. **The LIT**: status, `status_note`, a new history version and the
+   summary rewritten from the reading. Correct the citation from the text,
+   and correct what the record said of the work before it was read where
+   the reading shows it wrong.
+4. **A dated note on every entry the reading bears on**, headed
+   `## Note of {DATE}: <Authors> (<year>), read`, naming the kind of
+   bearing. No version bumps.
+5. **Every other work the NOTE quotes or relies on**, at second hand
+   included, gets its own LIT, Deferred if you did not read it (ADR-114,
+   points 1 and 5). Search the tree and every remote head for it first,
+   by DOI and title, as the `register-works` brief does, and name its code
+   in the NOTE beside the quotation. A work merely cited in passing is a
+   mention and needs none (ADR-114, point 3).
+6. **An ARG for each support judgement** the filing makes that is
+   load-bearing or contested (step 9, ADR-061): where the reading carries
+   less than a claim cited it for, narrows what it corroborates, or does
+   not show what it was said to. "X does not show Y" is the ARG from X to
+   Y, Rejected; its title names its route (ADR-136).
+
+### Your report
+
+Add a section "Filing" to `{FINDINGS}`, commit and push it there, and
+reply with the path, the branch and the last commit. The section gives:
+the files you created and the files you edited, each repo-relative
+path on its own line under `FILES CREATED` and `FILES EDITED`; the quotes
+the filing leans on (in titles, the THEORY, ARGs, status changes), each
+with its page or section; any `promote_when` met; any bearing left out,
+with why; and any work quoted that you could not identify.
+
+## Changes
+
+- v1 (2026-12-08): persisted from the scratchpad brief of the "Susan
+  Hurley Themes" reading batch (v0), whose hard rules allowed only NOTEs
+  and THEORYs. Filers may now create the LITs of works they quote and the
+  ARGs of their support judgements, as steps 5 and 9 require; steps 8 to
+  9a are read from the skill rather than copied, so they cannot drift.
