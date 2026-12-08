@@ -376,3 +376,15 @@ Not needed: the work itself was read in full.
   sentence to be Slaby's, since the claim quotes it next to his name. It
   is A's. The paper defines invasion against extension, not as a kind of
   extension.
+
+## Filing (2026-12-08, drafted in the shared tree, uncommitted there)
+
+Created NOTE-tmp5rsca (Read) and THEORY-tmp3zlnh (Proposed; corroborates
+CLAIM-tmpb6gpn for the shape only; bears_on QUESTION-070, QUESTION-260).
+LIT-tmps1m5i Deferred to Active, v2. CLAIM-tmpb6gpn v2: attribution
+corrected (the integration/autonomy sentence and employee example are
+A4's). Dated notes on TERM-193, CLAIM-602, QUESTION-070, TERM-066,
+CLAIM-1628, QUESTION-260, CLAIM-424, QUESTION-071, THEORY-1837,
+THEORY-1948, CASE-288, CLAIM-175. Left out: THEORY-1930 and QUESTION-562,
+too loose. Correction to the report above: Protevi 2013 is *Life War
+Earth: Deleuze and the Sciences* (reference list), not checked before.
