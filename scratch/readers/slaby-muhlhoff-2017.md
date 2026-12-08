@@ -276,3 +276,9 @@ author's homepage offers at https://janslaby.com/static/publications/Slaby_Affec
   carry the mind-invasion and autonomy argument. It does not; that is Slaby 2016. This paper is a
   conceptual framework whose critical edge is brief (pp. 6-9). The BEARS_ON list over-reaches for
   CLAIM-602 and TERM-066.
+
+## Filed (2026-12-08, drafted in the shared tree, uncommitted there)
+
+NOTE-tmp8zo1u, THEORY-tmptao4j (bears_on QUESTION-070, QUESTION-259, QUESTION-461), LIT-tmpe8dxl
+to Active (v2); dated notes on TERM-193, CLAIM-tmpb6gpn, QUESTION-070, TERM-066, CLAIM-1473,
+QUESTION-461, QUESTION-259. CLAIM-602 skipped (no bearing).
