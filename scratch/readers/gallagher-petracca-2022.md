@@ -292,3 +292,12 @@ to the PDF's.
   and neither holds a file, so the LIT's "source's address" was a dead end for text.
 - Theory held that turned out wrong: that the Wollongong or Memphis record would carry an
   author's manuscript; neither did (Wollongong unfetched).
+
+## Filed (2026-12-08, uncommitted in /home/user/nucleation on claude/read-hurley-batch-1)
+
+Copy ruled lawful by the lead (ADR-074). Created NOTE-tmpucw31 (Read) and
+THEORY-tmpb8wwy (Proposed, interpretive, bears_on QUESTION-264); LIT-tmpjh637
+set Active (v2). Dated notes on CLAIM-602, CLAIM-1628, TERM-066, CLAIM-424,
+QUESTION-264, QUESTION-259, LIT-1721, LIT-tmpx9no5, CLAIM-673, CLAIM-1456,
+CLAIM-277, THEORY-1857. Left out as too loose: CLAIM-1355, CLAIM-1209,
+CLAIM-426, THEORY-512, LEAD-347, LIT-412.
