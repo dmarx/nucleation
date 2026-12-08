@@ -109,15 +109,15 @@ over a bare list from about ten or more to under two.
 
 ## Note of 2026-12-08: split
 
-The part CLAIM-493 answers is QUESTION-tmpm8dhr. Under outside conflict,
+The part [CLAIM-493](../claims.d/CLAIM-493.md) answers is [QUESTION-tmpm8dhr](QUESTION-tmpm8dhr.md). Under outside conflict,
 a fanbase's extreme members become more prototypical, so a minority can
-fix the public stance by a group process. CLAIM-493's `answers` link moved
-there with LEAD-tmpdw7fb, its fanbase test. Everything else stays here,
+fix the public stance by a group process. [CLAIM-493](../claims.d/CLAIM-493.md)'s `answers` link moved
+there with [LEAD-tmpdw7fb](../leads.d/LEAD-tmpdw7fb.md), its fanbase test. Everything else stays here,
 because it bears on the general criterion or on effects:
 
-- CLAIM-490 (stance weighted toward the committed) is a different route.
-- CLAIM-332 and the Juggernaut entries concern effects.
-- CASE-104's four readings are this question's test.
-- LEAD-136 specifies the measures that would separate them.
-- QUESTION-261 concerns a norm a private majority rejects.
-- SYNTHESIS-052 integrates the whole line.
+- [CLAIM-490](../claims.d/CLAIM-490.md) (stance weighted toward the committed) is a different route.
+- [CLAIM-332](../claims.d/CLAIM-332.md) and the Juggernaut entries concern effects.
+- [CASE-104](../cases.d/CASE-104.md)'s four readings are this question's test.
+- [LEAD-136](../leads.d/LEAD-136.md) specifies the measures that would separate them.
+- [QUESTION-261](QUESTION-261.md) concerns a norm a private majority rejects.
+- [SYNTHESIS-052](../syntheses.d/SYNTHESIS-052.md) integrates the whole line.

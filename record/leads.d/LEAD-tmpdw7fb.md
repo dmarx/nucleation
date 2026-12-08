@@ -17,8 +17,8 @@ line:
 advances:
 - CLAIM-493
 summary: >-
-  The fanbase test CLAIM-493's status_note waits on, made a lead when the
-  claim was promoted with the split of QUESTION-119 on 2026-12-08, at the
+  The fanbase test [CLAIM-493](../claims.d/CLAIM-493.md)'s status_note waits on, made a lead when the
+  claim was promoted with the split of [QUESTION-119](../questions.d/QUESTION-119.md) on 2026-12-08, at the
   owner's word.
 ---
 
@@ -26,8 +26,8 @@ summary: >-
 
 ## The plan
 
-CLAIM-493 rests on the metacontrast principle (THEORY-1114) and on
-CASE-104. Neither step has been measured in a fanbase. The test would
+[CLAIM-493](../claims.d/CLAIM-493.md) rests on the metacontrast principle ([THEORY-1114](../theory.d/THEORY-1114.md)) and on
+[CASE-104](../cases.d/CASE-104.md). Neither step has been measured in a fanbase. The test would
 first find a fanbase in a salient dispute with its club's owner and one
 that is not. In each, members would rate which fellow fans or stated
 positions are most typical of the fanbase. Under the claim, the

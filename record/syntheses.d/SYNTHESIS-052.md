@@ -106,7 +106,7 @@ summary: >-
   nothing of its own; its standing is its components'.
 ---
 <!-- inactive-ok-file: SYNTHESIS-093 — Proposed; the organizational-normativity part account cited at version 2 -->
-<!-- inactive-ok-file: CLAIM-332 CLAIM-415 CLAIM-425 CLAIM-426 CLAIM-490 CLAIM-493 CLAIM-192 CLAIM-417 CLAIM-432 CLAIM-610 CLAIM-620 TERM-096 TERM-080 ARG-067 THEORY-137 THEORY-1111 — Proposed; components and citations, with their standing -->
+<!-- inactive-ok-file: CLAIM-332 CLAIM-415 CLAIM-425 CLAIM-426 CLAIM-490 CLAIM-192 CLAIM-417 CLAIM-432 CLAIM-610 CLAIM-620 TERM-096 TERM-080 ARG-067 THEORY-137 THEORY-1111 — Proposed; components and citations, with their standing -->
 <!-- inactive-ok-file: CASE-007 — Superseded by CASE-025; integrated as a member of the part, and not relied on -->
 <!-- inactive-ok-file: CLAIM-278 SYNTHESIS-005 — Superseded; cited as named by members, or as the account that once listed a member -->
 <!-- inactive-ok-file: QUESTION-009 — Deferred; cited as the question set aside -->

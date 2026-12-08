@@ -2,11 +2,11 @@
 number: 493
 status: Active
 status_note: >-
-  On 2026-12-08: Promoted with the split of QUESTION-119, at the owner's
-  word after the promotion review of that day. Its ground THEORY-1114 is
+  On 2026-12-08: Promoted with the split of [QUESTION-119](../questions.d/QUESTION-119.md), at the owner's
+  word after the promotion review of that day. Its ground [THEORY-1114](../theory.d/THEORY-1114.md) is
   in force. Neither step is tested in a fanbase: no measurement shows
   judged typicality shifting toward the extreme while a dispute with the
-  owner is salient (LEAD-tmpdw7fb), and the step from prototypicality to influence
+  owner is salient ([LEAD-tmpdw7fb](../leads.d/LEAD-tmpdw7fb.md)), and the step from prototypicality to influence
   rests on Turner 2005, unread, reported only by Hornsey.
 formerly:
 - CLAIM-tmpxw0rc
