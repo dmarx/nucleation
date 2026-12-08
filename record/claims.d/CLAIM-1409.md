@@ -73,3 +73,22 @@ it.
   forcing function or a break is one way to restore it.
 - **The second remedy has a cost of its own.** A simplified summary is also a
   presentation someone controls ([CLAIM-1405](CLAIM-1405.md)).
+
+## Note of 2026-12-08: Moles Velázquez (2007), read
+
+A contrast. Moles Velázquez's Warwick thesis, LIT-tmpb7ejk, was skimmed
+in NOTE-tmpskl5o as a neighbour of Hurley 2004, and its account is
+THEORY-tmpj2cj0. It answers influence that bypasses judgement with a
+defence that is not a load intervention at the moment of decision. It
+controls exposure before contamination occurs, delegated to "democratic and
+public procedures" (p. 80): "Controlling exposure to the serious sources of
+biasing might be a necessary condition for autonomy" (p. 81). Hurley's
+counter-speech, as Moles quotes it (Hurley 2006, LIT-tmppyzr2, pp. 322-3,
+at p. 204), informs people that their behaviour is "subject to such
+direct, automatic [...] influences". Neither restores time or capacity
+when the person decides. Moles's reason for exposure control is still
+about cost: it means "saving mental resources for other purposes" (p. 80),
+the cost that this claim's last clause says the target must be willing to
+pay. Exposure control moves the payment from the target to a public
+procedure. Not evidence; no relation. The wording is the reader's
+(Claude, in this session).

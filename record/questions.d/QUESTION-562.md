@@ -96,3 +96,21 @@ paper offers no criterion separating the three outcomes this question
 asks for, and no restoration or transmission test; the Republic of
 Letters (p. 15) is an illustration. The question is unchanged. The
 wording is the reader's (Claude, in this session).
+
+## Note of 2026-12-08: Moles Velázquez (2007), read
+
+A parallel, at the individual level. It comes from a neighbour, not from
+Hurley (2004), LIT-3751, whose text was not reached. Moles Velázquez's
+Warwick thesis, LIT-tmpb7ejk, was skimmed in NOTE-tmpskl5o, and its account
+is THEORY-tmpj2cj0. The thesis gives the individual form of this question,
+raised in the note above from A3, a criterion. Influence that bypasses the
+judgement a person would exercise differs from influence that passes
+through it: "if speech bypasses that ability (through mental
+contamination), then autonomy cannot be used as an exception to the harm
+principle" (p. 132). It also gives an intervention, removing the trigger
+rather than restoring the judgement: "Controlling exposure to the serious
+sources of biasing might be a necessary condition for autonomy" (p. 81).
+Neither is about a collective's selection, and the thesis offers no test
+of whether a changed disposition survives the trigger's removal or passes
+to newcomers. Not evidence; no relation. The question is unchanged. The
+wording is the reader's (Claude, in this session).
