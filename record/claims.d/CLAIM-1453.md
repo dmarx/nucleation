@@ -1,6 +1,6 @@
 ---
 number: 1453
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmpygs06
 title: 'A platform for institutional alignment must govern development'

@@ -164,7 +164,6 @@ application, not a revision; the term is unchanged.
 
 ## Note of 2026-11-26: the exchange "Alignment consequences brainstorm" (ChatGPT, U8–A15)
 
-<!-- inactive-ok-file: CLAIM-1453 — new or Proposed; the claims of 2026-11-26 the note corrects and uses, and the held readiness term -->
 
 A correction, the assistant's, to a use of this term.
 

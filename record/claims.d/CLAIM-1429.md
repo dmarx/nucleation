@@ -57,7 +57,6 @@ summary: >-
   Luria as a response to the couplings of [CLAIM-1334](CLAIM-1334.md) and [CLAIM-1064](CLAIM-1064.md). The wording is A's (ChatGPT, in the exchange "Alignment consequences brainstorm"); adopting it is the owner's call.
 ---
 <!-- inactive-ok-file: CLAIM-1449 — Proposed or new; claims it rests on or is set beside, and the claims filed with it -->
-<!-- inactive-ok-file: CLAIM-1453 — Proposed; cited in the note of 2026-12-02 -->
 
 # CLAIM-1429: Luria keeps apart what misaligned institutions couple
 

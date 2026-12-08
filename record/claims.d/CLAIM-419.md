@@ -272,7 +272,6 @@ The census reaches only decisions, so it does not touch this claim's caveat, tha
 
 ## Note of 2026-11-26: the exchange "Alignment consequences brainstorm" (ChatGPT, U7–A13, U8–A15)
 
-<!-- inactive-ok-file: CLAIM-1453 — new or Proposed; the claims of 2026-11-26 that apply this one, and the claim whose term A15 uses -->
 
 Support for an application, from two turns.
 

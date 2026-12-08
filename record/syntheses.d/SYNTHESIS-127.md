@@ -61,7 +61,7 @@ bears_on:
 - QUESTION-546
 - QUESTION-545
 ---
-<!-- inactive-ok-file: CLAIM-1414 CLAIM-1453 CLAIM-1416 CLAIM-1445 — Proposed or Open; filed from the exchange "Alignment consequences brainstorm" on 2026-11-26 -->
+<!-- inactive-ok-file: CLAIM-1414 CLAIM-1416 CLAIM-1445 — Proposed or Open; filed from the exchange "Alignment consequences brainstorm" on 2026-11-26 -->
 
 # SYNTHESIS-127: Governing possibility: what a system can still become
 
