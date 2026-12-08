@@ -128,3 +128,59 @@ It also corrects Kaplan 2012 on one point (the parthood condition, fn 1).
 12. **Boundaries found, not presupposed** (Conclusion): "Using MM, the
     boundaries are set through inquiry rather than being pre-defined", which
     they say refutes B&W's charge that mechanists "assume constituents".
+
+## Assumptions
+
+- The phenomenon is individuated by its input-output profile (Ψin, Ψout)
+  (Reformulated, citing Craver 2007b, Kaiser and Krickel 2017).
+- Parthood of the putative component is given independently (fn 1).
+- MM is a sufficient evidential condition; its metaphysical reading, and the
+  temporal line between causation and constitution, are bracketed (fn 5).
+- In each experiment there is a single causal path from the intervention to
+  the measured variable (Applying, asserted).
+- Woodward's interventionism is the right standard for well-controlled
+  experiments (Original).
+
+## Concepts
+
+- **Mutual manipulability (MM)**, bottom-up (M1) and top-down (M2)
+  interlevel experiments; excitatory and inhibitory variants.
+- **Fat-handed intervention** (Woodward 2008, p. 209, quoted in Challenges:
+  affecting "not just X and other variables lying on the route from I to X to
+  Y, but also other variables that are not on this route and that affect Y").
+- **Independent Fixability** and **ideal\* intervention** (Woodward 2015).
+- **Causal betweenness** (Harinen 2018, Prychitko 2019, Craver et al. 2021):
+  a component lies on the causal path between Ψin and Ψout.
+- **Hybrid causal-constitutive relationships** (Craver and Bechtel 2007).
+- **Cognitive bloat** (Adams and Aizawa 2001); **trivial extendedness** and
+  **constitutive background** (Krickel 2020).
+- **Mechanism boundary** as the set including all components (Original:
+  "under the reasonable assumption that a mechanism or system's boundaries
+  fall in such a way as to include all its components").
+
+## Verdict on the source's characterization
+
+The LIT summary (from A4 §6, ChatGPT) says it is "a defence of
+intervention-based criteria against later objections" and that it answers the
+objection THEORY-1288 reports, that MM is unsatisfiable, "as Krickel's
+LIT-1925 also tries to", on the defending side with Kaplan 2012.
+
+- **Defence of intervention-based criteria against later objections: right.**
+- **Answers THEORY-1288's objection: partly right.** It answers the
+  fat-handedness objection as Baumgartner and Gebharter 2016 and Baumgartner
+  and Wilutzky 2017 put it (Challenges). It does not cite Baumgartner and
+  Casini 2017 or Baumgartner, Casini and Krickel 2020, and does not engage
+  the second half of THEORY-1288, that once interventions are relaxed every
+  constitution model has an observationally equivalent common-cause model.
+  And it answers not by showing the original M2 satisfiable but by replacing
+  it: top-down experiments become interventions on Ψin, and constitutive
+  relevance becomes causal betweenness (results 6-7). The theorem is
+  sidestepped, not refuted.
+- **"As Krickel's LIT-1925 also tries to": not checkable here, and loose.**
+  The paper does not cite Krickel 2018; it cites Krickel 2020 (trivial
+  extendedness) and, in fn 5, Krickel 2020 and Kirchhoff 2017 for temporal
+  proposals it sets aside. Both routes do make MM causal; this one does it
+  through Craver et al. 2021, not through temporal parts.
+- **Defending side with Kaplan 2012: right**; Kaplan is a co-author, and the
+  paper also corrects Kaplan 2012 (fn 1; and "his answer was incomplete" on
+  arm movements, Applying).
