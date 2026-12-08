@@ -111,3 +111,19 @@ surveys the candidates and finds none accepted.
 From the reading in [NOTE-1737](../notes.d/NOTE-1737.md) ([LIT-2354](../literature.d/LIT-2354.md)), the reader's assessment as
 checked by the filer: Hasler concedes the gut cannot report and relies on
 markers whose validation is the problem THEORY-298 names.
+
+## Note of 2026-12-08: Bayne et al. 2024, read
+
+<!-- inactive-ok-block: THEORY-tmpbt723 — Proposed, Deferred, Unfetched or new; readings, registrations and the argument of the lead's run of 2026-12-08 -->
+
+Bayne et al. ([LIT-3096](../literature.d/LIT-3096.md), [NOTE-tmpm4hxc](../notes.d/NOTE-tmpm4hxc.md), [THEORY-tmpbt723](THEORY-tmpbt723.md)) widen this
+account's second half from posterior sufficiency to tests for
+consciousness generally: "we have no independent way of assessing whether
+the members of the target population are conscious" (p. 459);
+redeployment presupposes an accepted test; theory-based validation
+"faces the threat of circularity" (p. 461); and the preferred iterative
+strategy validates first in a population with "agreed-upon ways of
+identifying the presence of consciousness (first and foremost, report)"
+(p. 462). That supports the account, but not independently: Seth and
+Bayne are authors of both, so it does not meet the promote_when's "second,
+independent source". No relation is written; no status change.

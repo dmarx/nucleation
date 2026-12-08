@@ -217,3 +217,13 @@ evidence for partial unity seems far from clear". That is affect shared
 across a divided brain, with whose experience it is left open; it does not
 separate functional affect from experience, which is what this claim
 needs. The claim is unchanged.
+
+## Note of 2026-12-08: [LEAD-112](../leads.d/LEAD-112.md)'s second readings do not reach functional affect
+
+[LEAD-112](../leads.d/LEAD-112.md) names this claim among those it advances. Its second readings
+(blindsight, a no-report EEG study and a review of tests for
+consciousness; [QUESTION-048](../questions.d/QUESTION-048.md), note of this date) each find the evidence
+following report, perception or access, and none separating experience
+from access. None concerns affect or a functional characterization of it,
+so none bears on whether functional affect comes apart from experience.
+No relation is written. The claim is unchanged.

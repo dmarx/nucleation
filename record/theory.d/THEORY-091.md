@@ -175,3 +175,30 @@ vision" (Phillips 2021, [LIT-3097](../literature.d/LIT-3097.md); Overgaard et al
 is missing, and superblindsight would have to start from a deficit not yet
 found. The split brain ([THEORY-2229](THEORY-2229.md)) is a deficit of the same pattern:
 access divides, experience is undetermined. No status change.
+
+## Note of 2026-12-08: Phillips and Overgaard et al., read
+
+<!-- inactive-ok-block: THEORY-tmp8d1h7 THEORY-tmplsac6 — Proposed, Deferred, Unfetched or new; readings, registrations and the argument of the lead's run of 2026-12-08 -->
+
+The note of 2026-11-22 said blindsight itself is contested. Read now: on
+Phillips's account ([LIT-3097](../literature.d/LIT-3097.md), [NOTE-tmpc057s](../notes.d/NOTE-tmpc057s.md), [THEORY-tmp8d1h7](THEORY-tmp8d1h7.md)) blindsight
+is degraded conscious vision under conservative report criteria, the
+information "clearly available to inform voluntary action" (p. 24); in
+GR ([LIT-3093](../literature.d/LIT-3093.md), [NOTE-tmp8bz6h](../notes.d/NOTE-tmp8bz6h.md), [THEORY-tmplsac6](THEORY-tmplsac6.md)) a graded scale restores the
+link between rated clarity and accuracy, with no correct identification
+on trials rated not seen. Phillips also calls the thirsty-patient example
+this account discusses "fanciful", since blindsight lacks form and object
+perception (p. 22).
+
+Bearing: it qualifies the promote_when, not the account. The account's
+claim, that joint loss does not show a phenomenal function because access
+is lost too, stands, and Phillips's reading agrees that blindsight cannot
+decide a function of consciousness (p. 57). But superblindsight, as the
+promote_when describes it, starts from a patient without blind-field
+experience whose access is then restored. If these readings are right,
+the blindsight patient already has degraded experience and access to
+voluntary choice, and one who reasoned from blind-field information while
+denying seeing would be what Phillips predicts, not superblindsight. A
+test of this account would need a deficit in which absence of experience
+is shown by more than a binary report. No relation is written (the
+readings bound the test, not a claim's scope). No status change.
