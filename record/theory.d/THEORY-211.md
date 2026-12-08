@@ -157,7 +157,7 @@ full rank for every live neuron, so the drift does not vanish (Theorem 2).
 
 ## Note of 2026-10-19: the law of balance re-derived
 
-Carried out for the promotion audit's batch 027 ([ADR-047](../decisions.d/ADR-047.md) v2). Let every
+Carried out for the promotion audit's batch 027. Let every
 per-sample loss satisfy ℓ(λu, w/λ, ·) = ℓ(u, w, ·) for λ > 0, so that
 uᵀ∇_uℓ − wᵀ∇_wℓ = 0 sample by sample. Model SGD as
 dθ = −∇L dt + √(TΣ(θ)) dW with T = η/S, and let J = ‖u‖² − ‖w‖².
@@ -190,7 +190,7 @@ convergence.
 
 When this THEORY was narrowed to what its source showed, the wider claim
 it had stated was left with nowhere to go but this body and a QUESTION.
-Under [ADR-047](../decisions.d/ADR-047.md) v4 it is now its own Proposed THEORY, [THEORY-790](THEORY-790.md), which extends
+It is now its own Proposed THEORY, [THEORY-790](THEORY-790.md), which extends
 this one: the law of balance in deep networks trained on real data, which the authors present as general. This entry is that THEORY's evidence and is not
 changed by it.
 

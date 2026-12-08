@@ -173,5 +173,5 @@ still supplies that.
 
 ## Note of 2026-10-20: the wider claim, filed Proposed
 
-Under [ADR-047](../decisions.d/ADR-047.md) v4 the narrowing-loss sweep (batch 069) filed [THEORY-802](THEORY-802.md)
+The narrowing-loss sweep (batch 069) filed [THEORY-802](THEORY-802.md)
 as Proposed, extending this entry. It carries the general reading this entry's title carried before batch 062 narrowed it: that interchange interventions leave the mediating direction fixed only relative to a chosen decomposition into units, in trained networks as well, with several correct abstractions expected in complex models, as Wu et al. conjecture. This entry is its evidence and is not changed by the filing.

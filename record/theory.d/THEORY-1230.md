@@ -32,11 +32,9 @@ source:
 extends:
 - THEORY-1081
 summary: >-
-  The consistency Di Biagio and Rovelli claim for relational quantum
-  mechanics, filed beside [THEORY-1081](THEORY-1081.md) by the twenty-fourth status review
-  ([ADR-065](../decisions.d/ADR-065.md) §3; [ADR-047](../decisions.d/ADR-047.md) kind 1). [THEORY-1081](THEORY-1081.md), Active, holds what they
-  argue; whether relative facts cohere in general is this entry's
-  question, with [THEORY-1081](THEORY-1081.md)'s old condition.
+  The consistency Di Biagio and Rovelli claim for relational quantum mechanics, filed beside [THEORY-1081](THEORY-1081.md) by the twenty-fourth
+  status review ([ADR-065](../decisions.d/ADR-065.md) §3). [THEORY-1081](THEORY-1081.md), Active, holds what they argue; whether relative facts
+  cohere in general is this entry's question, with [THEORY-1081](THEORY-1081.md)'s old condition.
 ---
 <!-- inactive-ok-file: THEORY-621 — Proposed; the sibling account from another source, cited as open -->
 

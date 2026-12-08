@@ -21,17 +21,15 @@ date: '2026-10-20'
 source:
 - LIT-985
 summary: >-
-  The general reading that [THEORY-294](THEORY-294.md) held before the
-  promotion audit narrowed it to the one-dimensional, zero-bias, two-class
-  case it proves. Kothapalli and Tirer (2024),
-  [LIT-985](../literature.d/LIT-985.md), read in
+  The general reading that [THEORY-294](THEORY-294.md) held before the promotion
+  audit narrowed it to the one-dimensional, zero-bias, two-class case it proves.
+  Kothapalli and Tirer (2024), [LIT-985](../literature.d/LIT-985.md), read in
   [NOTE-774](../notes.d/NOTE-774.md), draw it as their conclusion: the lazy
-  regime does not collapse anything, so the data-dependence of collapse has
-  to come from a kernel that moves with the data. Beyond the solved case
-  their support is simulation on two-class Gaussian data, where the NTK
-  comes out less collapsed than the NNGP. Filed under
-  [ADR-047](../decisions.d/ADR-047.md) v4 so the wide form stays a thesis
-  evidence can confirm or reject.
+  regime does not collapse anything, so the data-dependence of collapse has to
+  come from a kernel that moves with the data. Beyond the solved case their
+  support is simulation on two-class Gaussian data, where the NTK comes out less
+  collapsed than the NNGP. Filed so the wide form stays a thesis evidence can
+  confirm or reject.
 extends:
 - THEORY-294
 answers:

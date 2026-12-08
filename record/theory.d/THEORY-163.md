@@ -126,6 +126,6 @@ not in the data, a stated failure.
 
 When this THEORY was narrowed to what its source showed, the wider claim
 it had stated was left with nowhere to go but this body and a QUESTION.
-Under [ADR-047](../decisions.d/ADR-047.md) v4 it is now its own Proposed THEORY, [THEORY-791](THEORY-791.md), which extends
+It is now its own Proposed THEORY, [THEORY-791](THEORY-791.md), which extends
 this one: the general claim about the world's languages. This entry is that THEORY's evidence and is not
 changed by it.

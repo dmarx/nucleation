@@ -28,10 +28,9 @@ extends:
 bears_on:
 - QUESTION-333
 summary: >-
-  The wide form [THEORY-921](THEORY-921.md) held before the fourteenth status review
-  narrowed it, kept as a Proposed reading by the [ADR-047](../decisions.d/ADR-047.md) kind-1 sweep of
-  2026-10-30: the source asserts it, and [THEORY-921](THEORY-921.md), Active, is its
-  evidence.
+  The wide form [THEORY-921](THEORY-921.md) held before the fourteenth status review narrowed it,
+  kept as a Proposed reading by the narrowing sweep of 2026-10-30: the source asserts it, and
+  [THEORY-921](THEORY-921.md), Active, is its evidence.
 ---
 
 # THEORY-1193: Fear reduction in session doesn't forecast relapse

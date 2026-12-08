@@ -149,7 +149,7 @@ observed.
 
 ## Note of 2026-10-19: the sandwich, the equality case and the gap, re-derived
 
-The promotion audit (batch 043, [ADR-047](../decisions.d/ADR-047.md) v2) re-derived each part. It did
+The promotion audit (batch 043) re-derived each part. It did
 not check appendix B line by line; it gave an independent derivation of
 the gap bound instead. Setting (A1): X compact, k continuous, positive
 definite, k(x, x) = 1, base measure τ with covariance Σ.
@@ -200,4 +200,4 @@ as the source asserts, is held in [QUESTION-198](../questions.d/QUESTION-198.md)
 
 ## Note of 2026-10-20: the wider claim, filed Proposed
 
-Under [ADR-047](../decisions.d/ADR-047.md) v4 the narrowing-loss sweep (batch 071) filed [THEORY-811](THEORY-811.md) as Proposed, extending this entry. It carries the general reading this entry's title carried before the promotion audit narrowed it: that the O(σ²) gap holds for translation-invariant kernels generally and on compact groups, as Bach asserts. This entry is its evidence and is not changed by the filing.
+The narrowing-loss sweep (batch 071) filed [THEORY-811](THEORY-811.md) as Proposed, extending this entry. It carries the general reading this entry's title carried before the promotion audit narrowed it: that the O(σ²) gap holds for translation-invariant kernels generally and on compact groups, as Bach asserts. This entry is its evidence and is not changed by the filing.

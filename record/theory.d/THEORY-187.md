@@ -162,7 +162,7 @@ still need the balanced start, or something close to it.
 
 ## Note of 2026-10-19: the depth law re-derived for the decoupled start
 
-Carried out for the promotion audit's batch 027 ([ADR-047](../decisions.d/ADR-047.md) v2). Let
+Carried out for the promotion audit's batch 027. Let
 m = N_l − 1 be the number of weight layers.
 
 1. **Mode equations.** On the decoupled set with whitened inputs, a mode of
@@ -191,7 +191,7 @@ modes couple and step 1 fails, which is why the general case is
 
 When this THEORY was narrowed to what its source showed, the wider claim
 it had stated was left with nowhere to go but this body and a QUESTION.
-Under [ADR-047](../decisions.d/ADR-047.md) v4 it is now its own Proposed THEORY, [THEORY-792](THEORY-792.md), which extends
+It is now its own Proposed THEORY, [THEORY-792](THEORY-792.md), which extends
 this one: the depth law from generic starts, such as random orthogonal weights, which the paper argues from simulation. This entry is that THEORY's evidence and is not
 changed by it.
 

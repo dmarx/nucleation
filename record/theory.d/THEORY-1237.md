@@ -57,13 +57,12 @@ source:
 extends:
 - THEORY-871
 summary: >-
-  The wider thesis Bo et al. assert ("subcortical affective processes are
-  less modifiable by reappraisal than previously thought", p. 20), filed
-  beside [THEORY-871](THEORY-871.md) by the twenty-fourth status review ([ADR-065](../decisions.d/ADR-065.md) §3;
-  [ADR-047](../decisions.d/ADR-047.md) kind 1). [THEORY-871](THEORY-871.md), Active, holds what their two midlife
-  samples measured under one instructed strategy. Whether the result holds
-  for reappraisal at large is this entry's question, and its promote_when
-  is [THEORY-871](THEORY-871.md)'s old condition, without the version-of-record clause.
+  The wider thesis Bo et al. assert ("subcortical affective processes are less modifiable by reappraisal than
+  previously thought", p. 20), filed beside [THEORY-871](THEORY-871.md) by the twenty-fourth status review
+  ([ADR-065](../decisions.d/ADR-065.md) §3). [THEORY-871](THEORY-871.md), Active, holds what their two midlife
+  samples measured under one instructed strategy. Whether the result holds for reappraisal at large is this
+  entry's question, and its promote_when is [THEORY-871](THEORY-871.md)'s old condition, without the
+  version-of-record clause.
 ---
 
 # THEORY-1237: Reappraisal leaves subcortical threat response

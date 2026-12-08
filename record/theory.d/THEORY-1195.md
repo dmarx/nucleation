@@ -27,11 +27,10 @@ source:
 extends:
 - THEORY-499
 summary: >-
-  The thesis of Bottke et al. (2026), [LIT-009](../literature.d/LIT-009.md), in its title, kept here when
-  the twenty-second status review narrowed and promoted [THEORY-499](THEORY-499.md), the
-  reading of the plausibility model ([ADR-065](../decisions.d/ADR-065.md); [ADR-047](../decisions.d/ADR-047.md) kind 1). The model
-  shows that a source could have done it; only Copernicus of the seven
-  craters has a sample age.
+  The thesis of Bottke et al. (2026), [LIT-009](../literature.d/LIT-009.md), in its title, kept here when the twenty-second status
+  review narrowed and promoted [THEORY-499](THEORY-499.md), the reading of the plausibility model
+  ([ADR-065](../decisions.d/ADR-065.md)). The model shows that a source could have done it; only Copernicus of the seven craters
+  has a sample age.
 ---
 
 # THEORY-1195: Eulalia breakup made the 800 Ma lunar craters

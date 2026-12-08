@@ -70,6 +70,7 @@ summary: >-
   O(log n) cost. It says nothing at the (k/2) log n scale of parametric
   model selection, and nothing about K(A) + K(x | A).
 ---
+<!-- inactive-ok-file: ADR-047 — Superseded; cited where its rule is the ground or the subject, not as provenance -->
 <!-- inactive-ok-file: THEORY-036 — Proposed; the companion theories filed today and the entries named under Connections -->
 
 # THEORY-277: Shortest two-part code gives best-fit model

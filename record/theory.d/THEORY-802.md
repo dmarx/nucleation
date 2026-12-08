@@ -30,7 +30,7 @@ source:
 - LIT-961
 - LIT-968
 summary: >-
-  The general reading that [THEORY-243](THEORY-243.md) held before the promotion audit narrowed it to the three-unit network it proves (batch 062). Wu et al. (2024), [LIT-961](../literature.d/LIT-961.md), conjecture that complex models have "multiple distinct fully correct abstractions" and that the causal-abstraction framework cannot settle structural equivalence; Makelov et al. (2023), [LIT-968](../literature.d/LIT-968.md), §8, grant that crossing component boundaries makes "illusory" tenuous, and answer by privileging components. Filed under [ADR-047](../decisions.d/ADR-047.md) v4 so the wide form stays a thesis evidence can confirm or reject. Its only support is the constructed tie.
+  The general reading that [THEORY-243](THEORY-243.md) held before the promotion audit narrowed it to the three-unit network it proves (batch 062). Wu et al. (2024), [LIT-961](../literature.d/LIT-961.md), conjecture that complex models have "multiple distinct fully correct abstractions" and that the causal-abstraction framework cannot settle structural equivalence; Makelov et al. (2023), [LIT-968](../literature.d/LIT-968.md), §8, grant that crossing component boundaries makes "illusory" tenuous, and answer by privileging components. Filed so the wide form stays a thesis evidence can confirm or reject. Its only support is the constructed tie.
 extends:
 - THEORY-243
 answers:

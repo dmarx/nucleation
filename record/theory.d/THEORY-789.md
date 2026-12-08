@@ -58,7 +58,7 @@ source:
 # this on provenance and on the sharp edge: who said it, and what it does not
 # say. Prose, so bare codes in it get linked by `luria link --fix`.
 summary: >-
-  Koch-Janusz and Ringel (2017), [LIT-873](../literature.d/LIT-873.md), propose that their mutual-information criterion finds a system's relevant degrees of freedom with no prior knowledge of them. What the record holds as shown, [THEORY-194](THEORY-194.md), is that it recovered variables renormalization already uses, on 2D models whose answer was known. This is the general thesis that result was offered for, filed under [ADR-047](../decisions.d/ADR-047.md) v4 when the narrowing dropped it.
+  Koch-Janusz and Ringel (2017), [LIT-873](../literature.d/LIT-873.md), propose that their mutual-information criterion finds a system's relevant degrees of freedom with no prior knowledge of them. What the record holds as shown, [THEORY-194](THEORY-194.md), is that it recovered variables renormalization already uses, on 2D models whose answer was known. This is the general thesis that result was offered for, filed when the narrowing dropped it.
 extends:
 - THEORY-194
 answers:

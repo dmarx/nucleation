@@ -146,4 +146,4 @@ without condition, and that Q-learning's trajectories "in 2×2 games"
 depart from it depending on initialization. The paper asserts both in
 general, from three games at τ = 0.1 compared by eye. The general form is
 kept as [THEORY-1234](THEORY-1234.md), Proposed, which extends this entry and inherits
-the old promote_when ([ADR-047](../decisions.d/ADR-047.md)'s kind 1).
+the old promote_when.

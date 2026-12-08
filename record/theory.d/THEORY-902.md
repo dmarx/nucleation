@@ -68,7 +68,7 @@ summary: >-
 bears_on:
 - QUESTION-348
 ---
-<!-- inactive-ok-file: THEORY-1212 — Proposed; the wide form kept beside this narrowed reading (ADR-047, kind 1) -->
+<!-- inactive-ok-file: THEORY-1212 — Proposed; the wide form kept beside this narrowed reading -->
 <!-- inactive-ok-file: THEORY-916 — Proposed or Deferred; the claim, account and companion work this bears on, named, nothing here rests on them -->
 
 # THEORY-902: Past centrality raises closure to influence

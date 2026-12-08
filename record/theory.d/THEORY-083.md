@@ -198,8 +198,7 @@ training reaches it, is [QUESTION-202](../questions.d/QUESTION-202.md).
 
 ## Note of 2026-10-20: the wider claim filed
 
-The promotion audit narrowed this entry to what was shown. Under
-[ADR-047](../decisions.d/ADR-047.md) v4 the claim the narrowing dropped, neural collapse as a general law of training past zero error, beyond Papyan, Han and Donoho's protocol, is now filed as
+The promotion audit narrowed this entry to what was shown. The claim the narrowing dropped, neural collapse as a general law of training past zero error, beyond Papyan, Han and Donoho's protocol, is now filed as
 [THEORY-788](THEORY-788.md), Proposed, which extends this entry and takes it as
 evidence. This entry's title and status are unchanged.
 

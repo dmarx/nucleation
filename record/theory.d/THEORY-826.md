@@ -56,12 +56,10 @@ source:
 # say. Prose, so bare codes in it get linked by `luria link --fix`.
 summary: >-
   Barsade (2002), [LIT-706](../literature.d/LIT-706.md), read in [NOTE-551](../notes.d/NOTE-551.md), presents emotional contagion as a
-  general phenomenon of work groups and states its effect on group process
-  causally: "this contagion improved cooperation, decreased conflict". The
-  record holds as shown, in [THEORY-123](THEORY-123.md), only what her two studies measured:
-  ad hoc student groups, one actor as the source, and a process link that is a
-  correlation with measured contagion. This is her wider claim, filed under
-  [ADR-047](../decisions.d/ADR-047.md) v4 when the narrowing dropped it.
+  general phenomenon of work groups and states its effect on group process causally: "this contagion improved cooperation, decreased
+  conflict". The record holds as shown, in [THEORY-123](THEORY-123.md), only what her two studies measured: ad hoc student groups, one
+  actor as the source, and a process link that is a correlation with measured contagion. This is her wider claim, filed when the
+  narrowing dropped it.
 extends:
 - THEORY-123
 ---

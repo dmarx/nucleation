@@ -61,7 +61,7 @@ summary: >-
 bears_on:
 - QUESTION-211
 ---
-<!-- inactive-ok-file: THEORY-798 — Proposed; the wider hypothesis this entry's narrowing dropped, filed apart under ADR-047 v4 and extending this one -->
+<!-- inactive-ok-file: THEORY-798 — Proposed; the wider hypothesis this entry's narrowing dropped, filed apart and extending this one -->
 
 # THEORY-175: Relative representations transfer only roughly
 
@@ -166,7 +166,7 @@ rather than listing it.
 
 ## Note of 2026-10-20: the wider claim, filed apart
 
-Under [ADR-047](../decisions.d/ADR-047.md) v4, what this entry's narrowing dropped is filed as its own
+What this entry's narrowing dropped is filed as its own
 Proposed entry, so that evidence can later confirm or reject it as a
 thesis. [THEORY-798](THEORY-798.md) carries the hypothesis that independently trained latent spaces differ mainly by an angle-preserving map, which the source assumes and tests only through its consequences. It extends this entry, whose
 measured or derived content is its evidence. Nothing here changes.

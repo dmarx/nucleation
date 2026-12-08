@@ -11,10 +11,9 @@ date: '2026-10-20'
 line: distributed-agency
 summary: >-
   The promotion condition formerly on [THEORY-333](../theory.d/THEORY-333.md), moved unchanged when that
-  account was promoted on 2026-10-20 on the one study it rests on ([ADR-047](../decisions.d/ADR-047.md)
-  v3). Open: whether cracking's measured first-query overhead, per-query
-  convergence and break-even against sort-then-search hold outside Idreos,
-  Kersten and Manegold's MonetDB runs.
+  account was promoted on 2026-10-20 on the one study it rests on. Open: whether cracking's measured
+  first-query overhead, per-query convergence and break-even against sort-then-search hold outside
+  Idreos, Kersten and Manegold's MonetDB runs.
 refines:
 - QUESTION-114
 ---
@@ -29,7 +28,7 @@ select about 40% dearer than a scan and far cheaper than sorting, per-query
 cost falling with use, and sorting overtaking cracking in cumulative cost
 only after about 10^5 queries. That is one implementation on one machine
 with no variance reported. Until 2026-10-20 the account's promote_when
-asked for an independent measurement, and under [ADR-047](../decisions.d/ADR-047.md) v3 that request
+asked for an independent measurement, and that request
 moves here.
 
 ## What would answer it

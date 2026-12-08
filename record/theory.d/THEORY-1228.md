@@ -36,12 +36,11 @@ extends:
 bears_on:
 - QUESTION-277
 summary: >-
-  The wider thesis Sørensen, Stiller, Kröninger & Nowack assert ("EGT is
-  not a precondition for the genetic integration of an endosymbiont"),
-  filed beside [THEORY-1100](THEORY-1100.md) by the twenty-third status review ([ADR-065](../decisions.d/ADR-065.md) §3;
-  [ADR-047](../decisions.d/ADR-047.md) kind 1). [THEORY-1100](THEORY-1100.md), Active, holds what the review reports;
-  whether the thesis holds is this entry's question, and its
-  promote_when is [THEORY-1100](THEORY-1100.md)'s old condition, word for word.
+  The wider thesis Sørensen, Stiller, Kröninger & Nowack assert ("EGT is not a precondition for the genetic integration
+  of an endosymbiont"), filed beside [THEORY-1100](THEORY-1100.md) by the twenty-third status review
+  ([ADR-065](../decisions.d/ADR-065.md) §3). [THEORY-1100](THEORY-1100.md), Active, holds what the review reports;
+  whether the thesis holds is this entry's question, and its promote_when is [THEORY-1100](THEORY-1100.md)'s old
+  condition, word for word.
 ---
 
 # THEORY-1228: Organelles need imported host proteins, not EGT

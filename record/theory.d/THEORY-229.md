@@ -192,6 +192,6 @@ That is [QUESTION-175](../questions.d/QUESTION-175.md).
 
 When this THEORY was narrowed to what its source showed, the wider claim
 it had stated was left with nowhere to go but this body and a QUESTION.
-Under [ADR-047](../decisions.d/ADR-047.md) v4 it is now its own Proposed THEORY, [THEORY-793](THEORY-793.md), which extends
+It is now its own Proposed THEORY, [THEORY-793](THEORY-793.md), which extends
 this one: the stepwise order from generic small initialization, which the paper derives informally (Result 4.6). This entry is that THEORY's evidence and is not
 changed by it.

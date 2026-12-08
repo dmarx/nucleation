@@ -17,8 +17,7 @@ refines:
 summary: >-
   The promotion condition formerly on [THEORY-275](../theory.d/THEORY-275.md), moved here when
   [THEORY-275](../theory.d/THEORY-275.md) was narrowed to the one bead system of [LIT-947](../literature.d/LIT-947.md) and promoted
-  on 2026-10-19 ([ADR-047](../decisions.d/ADR-047.md) v3). In that system the one-way regime under
-  strong drive is a simulation of the fitted model, not a measurement.
+  on 2026-10-19. In that system the one-way regime under strong drive is a simulation of the fitted model, not a measurement.
 ---
 
 # QUESTION-186: In a second system with a known reciprocal coupling and one unit driven at graded strengths, does the measured transfer-entropy asymmetry grow to one-way flow under strong drive while the coupling stays symmetric?

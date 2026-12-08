@@ -33,11 +33,9 @@ extends:
 bears_on:
 - QUESTION-277
 summary: >-
-  The wider thesis Campbell et al. assert, filed beside [THEORY-1106](THEORY-1106.md) by the
-  twenty-second status review ([ADR-065](../decisions.d/ADR-065.md) §3; [ADR-047](../decisions.d/ADR-047.md) kind 1). [THEORY-1106](THEORY-1106.md),
-  Active, holds what Campbell and colleagues measured and how they read
-  it; whether the thesis holds is this entry's question, and its promote_when
-  is [THEORY-1106](THEORY-1106.md)'s old condition, word for word.
+  The wider thesis Campbell et al. assert, filed beside [THEORY-1106](THEORY-1106.md) by the twenty-second status review
+  ([ADR-065](../decisions.d/ADR-065.md) §3). [THEORY-1106](THEORY-1106.md), Active, holds what Campbell and colleagues measured and how they read
+  it; whether the thesis holds is this entry's question, and its promote_when is [THEORY-1106](THEORY-1106.md)'s old condition, word for word.
 ---
 
 # THEORY-1214: Cicadas raise Hodgkinia titre to keep lineages

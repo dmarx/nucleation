@@ -169,7 +169,7 @@ unquotiented description in which equivalent procedures stay distinct.
 
 ## Note of 2026-10-19: the chain re-derived
 
-From the promotion audit (batch 026, [ADR-047](../decisions.d/ADR-047.md) v2). The definitions are as
+From the promotion audit (batch 026). The definitions are as
 stated above from §§V, VI and VIII. The construction of the theories in
 §§II–IV was not read.
 

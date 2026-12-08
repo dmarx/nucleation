@@ -13,12 +13,11 @@ line: 'pragmatic-transport'
 refines:
 - QUESTION-052
 summary: >-
-  Filed when the promotion audit (batch 037, [ADR-047](../decisions.d/ADR-047.md) v2) narrowed and
-  promoted [THEORY-319](../theory.d/THEORY-319.md) to Tosh, Krishnamurthy and Hsu's redundancy and
-  landmark bounds for the exact density ratio, re-derived step by step.
-  Its former promote_when also asked whether a learned ratio keeps the
-  rate without the uniform bound Theorems 10–11 assume. This question
-  holds that clause.
+  Filed when the promotion audit (batch 037) narrowed and promoted
+  [THEORY-319](../theory.d/THEORY-319.md) to Tosh, Krishnamurthy and Hsu's redundancy and landmark
+  bounds for the exact density ratio, re-derived step by step. Its former promote_when also asked
+  whether a learned ratio keeps the rate without the uniform bound Theorems 10–11 assume. This
+  question holds that clause.
 ---
 
 # QUESTION-182: Does the landmark readout of a learned contrastive density ratio keep its 1/m rate under a finite second moment of the ratio alone, without a uniform bound on it?

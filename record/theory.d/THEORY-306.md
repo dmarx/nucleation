@@ -156,7 +156,7 @@ needs Propositions 2 or 4, which are the sketches [NOTE-850](../notes.d/NOTE-850
 
 ## Note of 2026-10-20: the wider claim, filed Proposed
 
-Under [ADR-047](../decisions.d/ADR-047.md) v4 the narrowing-loss sweep (batch 070) filed [THEORY-805](THEORY-805.md)
+The narrowing-loss sweep (batch 070) filed [THEORY-805](THEORY-805.md)
 as Proposed, extending this entry. It carries the general reading this
 entry's title carried before batch 033 narrowed it: that volume-maximizing
 joint-embedding objectives as a class, VICReg and SimCLR included, carry a

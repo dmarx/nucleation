@@ -60,7 +60,7 @@ summary: >-
   paper's "memory", "conditioning" and "decision-making" are functional
   labels, not evidence of learning.
 ---
-<!-- inactive-ok-file: THEORY-1209 — Proposed; the wide form kept beside this narrowed reading (ADR-047, kind 1) -->
+<!-- inactive-ok-file: THEORY-1209 — Proposed; the wide form kept beside this narrowed reading -->
 
 # THEORY-179: Iron-linked swarm states switch after a delay
 

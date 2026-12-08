@@ -31,10 +31,9 @@ promote_when: >-
   arguments that observer-independent facts are impossible, which bear on
   the first half only.
 summary: >-
-  Rovelli's general consistency claim (1996), [LIT-1635](../literature.d/LIT-1635.md), §III.D, p. 15, kept
-  here when the twenty-second status review promoted [THEORY-1080](THEORY-1080.md) as a report
-  ([ADR-065](../decisions.d/ADR-065.md); [ADR-047](../decisions.d/ADR-047.md), kind 1). Shown for one measurement (p. 9) and
-  introduced in general with "The reader may convince himself".
+  Rovelli's general consistency claim (1996), [LIT-1635](../literature.d/LIT-1635.md), §III.D, p. 15, kept here when the
+  twenty-second status review promoted [THEORY-1080](THEORY-1080.md) as a report ([ADR-065](../decisions.d/ADR-065.md)).
+  Shown for one measurement (p. 9) and introduced in general with "The reader may convince himself".
 ---
 
 # THEORY-1222: RQM's rules exclude observer contradictions

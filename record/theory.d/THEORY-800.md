@@ -20,7 +20,7 @@ date: '2026-10-20'
 source:
 - LIT-918
 summary: >-
-  The large-N and forgetting clauses that [THEORY-272](THEORY-272.md)'s title carried before the promotion audit (batch 051) narrowed it to Hopfield's simulations at N = 30 and 100. Hopfield (1982), [LIT-918](../literature.d/LIT-918.md), expects the 0.15N figure "for all large N" from a crosstalk estimate, and states in words that overload makes every memory irretrievable unless old ones are forgotten, with saturating couplings as the mechanism. Filed under [ADR-047](../decisions.d/ADR-047.md) v4.
+  The large-N and forgetting clauses that [THEORY-272](THEORY-272.md)'s title carried before the promotion audit (batch 051) narrowed it to Hopfield's simulations at N = 30 and 100. Hopfield (1982), [LIT-918](../literature.d/LIT-918.md), expects the 0.15N figure "for all large N" from a crosstalk estimate, and states in words that overload makes every memory irretrievable unless old ones are forgotten, with saturating couplings as the mechanism. Filed.
 extends:
 - THEORY-272
 answers:

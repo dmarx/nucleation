@@ -38,11 +38,9 @@ extends:
 bears_on:
 - QUESTION-277
 summary: >-
-  The wider thesis Tobiasson, Luo, Wolf & Koonin assert, filed beside
-  [THEORY-1104](THEORY-1104.md) by the twenty-second status review ([ADR-065](../decisions.d/ADR-065.md) §3; [ADR-047](../decisions.d/ADR-047.md) kind
-  1). [THEORY-1104](THEORY-1104.md), Active, holds what Tobiasson and colleagues' survey
-  finds and how the authors read it; whether the thesis holds is this entry's
-  question, and its promote_when is [THEORY-1104](THEORY-1104.md)'s old condition, word for
+  The wider thesis Tobiasson, Luo, Wolf & Koonin assert, filed beside [THEORY-1104](THEORY-1104.md) by the twenty-second status review
+  ([ADR-065](../decisions.d/ADR-065.md) §3). [THEORY-1104](THEORY-1104.md), Active, holds what Tobiasson and colleagues' survey finds and how the
+  authors read it; whether the thesis holds is this entry's question, and its promote_when is [THEORY-1104](THEORY-1104.md)'s old condition, word for
   word.
 ---
 

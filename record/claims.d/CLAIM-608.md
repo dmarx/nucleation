@@ -43,14 +43,11 @@ rests_on:
 - CLAIM-518
 - CLAIM-363
 summary: >-
-  The clause [CLAIM-518](CLAIM-518.md) dropped at its version 3, routed under [ADR-047](../decisions.d/ADR-047.md) as
-  the record's own gloss (kind 2). The record first read the owner's U26
-  of the exchange "Analyze nucleation concepts" (2026-10-31) "as an
-  addition to [CLAIM-363](CLAIM-363.md)" (workbench of 2026-10-31), and [CLAIM-518](CLAIM-518.md)'s
-  version 2 said "That is the owner's insight, beside [CLAIM-363](CLAIM-363.md)'s
-  standpoint, standard, scale and context." Conditional on A27 §10's
-  tests. Its objection is [CLAIM-512](CLAIM-512.md), whose broad horn this claim takes as
-  its condition.
+  The clause [CLAIM-518](CLAIM-518.md) dropped at its version 3, routed as the record's own gloss (kind 2). The
+  record first read the owner's U26 of the exchange "Analyze nucleation concepts" (2026-10-31) "as an addition to
+  [CLAIM-363](CLAIM-363.md)" (workbench of 2026-10-31), and [CLAIM-518](CLAIM-518.md)'s version 2 said "That is the
+  owner's insight, beside [CLAIM-363](CLAIM-363.md)'s standpoint, standard, scale and context." Conditional on A27
+  §10's tests. Its objection is [CLAIM-512](CLAIM-512.md), whose broad horn this claim takes as its condition.
 ---
 
 # CLAIM-608: History is a further relatum of judgment

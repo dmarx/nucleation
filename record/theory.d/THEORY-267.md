@@ -135,7 +135,7 @@ gives the counterfactual path that historical studies lacked.
 
 ## Note of 2026-10-20: narrowed to the measurement
 
-Promotion audit, batch 050, under [ADR-047](../decisions.d/ADR-047.md) v3. The study is one
+Promotion audit, batch 050. The study is one
 pre-registered randomised field experiment, read in full with its
 regression tables (Tables 2, 3, A1, A3 and A5).
 
@@ -156,4 +156,4 @@ regression tables (Tables 2, 3, A1, A3 and A5).
 
 ## Note of 2026-10-20: the wider claim, filed Proposed
 
-Under [ADR-047](../decisions.d/ADR-047.md) v4 the narrowing-loss sweep (batch 071) filed [THEORY-810](THEORY-810.md) as Proposed, extending this entry. It carries the general reading this entry's title carried before the promotion audit narrowed it: that prediction-market prices in general keep much of an unsupported shock for weeks, as Rasooly and Rozzi propose. This entry is its evidence and is not changed by the filing.
+The narrowing-loss sweep (batch 071) filed [THEORY-810](THEORY-810.md) as Proposed, extending this entry. It carries the general reading this entry's title carried before the promotion audit narrowed it: that prediction-market prices in general keep much of an unsupported shock for weeks, as Rasooly and Rozzi propose. This entry is its evidence and is not changed by the filing.

@@ -179,7 +179,7 @@ new evidence about trained networks.
 ## Note of 2026-10-20: the wider claim, filed separately
 
 When this account was narrowed, its wider form went nowhere a later result
-could confirm or reject it. Under [ADR-047](../decisions.d/ADR-047.md) v4 it is now the Proposed
+could confirm or reject it. It is now the Proposed
 [THEORY-783](THEORY-783.md): that sign-descent-like optimizers such as Adam are one
 source of sequential skill onset in trained networks, as the paper
 proposes. This account is that one's evidence, and nothing here changes.

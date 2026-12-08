@@ -14,12 +14,9 @@ refines:
 - QUESTION-027
 summary: >-
   The promotion condition formerly on [THEORY-230](../theory.d/THEORY-230.md). [THEORY-230](../theory.d/THEORY-230.md) was narrowed
-  and promoted on 2026-10-20 ([ADR-047](../decisions.d/ADR-047.md) v2 and v3). Its identification is
-  re-derived: the Fisher–Rao geometry of next-token laws is a function of
-  the laws. Its measurement is one study read in full: mean rank agreement
-  0.88 against 0.62 in Picozzi's ten models, and about 9% of the top
-  eigenvector overlap beyond a displacement-matched null. Replication, and
-  a test that varies the law, are open.
+  and promoted on 2026-10-20. Its identification is re-derived: the Fisher–Rao geometry of next-token laws is a function of the
+  laws. Its measurement is one study read in full: mean rank agreement 0.88 against 0.62 in Picozzi's ten models, and about 9% of
+  the top eigenvector overlap beyond a displacement-matched null. Replication, and a test that varies the law, are open.
 ---
 
 # QUESTION-216: Does the output Fisher–Rao geometry agreement across language models replicate with released code, and does it fall when models are fitted to different laws while their activation geometry stays as it was, with only a small part of the shared eigenvector structure exceeding a fair law-matched null?

@@ -71,25 +71,18 @@ integrates:
 bears_on:
 - QUESTION-284
 summary: >-
-  A7 of the exchange "Individuation, Possibility, and Disposition"
-  (2026-11-06 to 07), answering the owner's U3: "what might the
-  synthesized positive account look like if the repositories assumptions
-  and main hypotheses were demonstrated to be correct?" The owner asked
-  for the supposition and stated none of its content. A7 calls it "my
-  proposed reconstruction, not a thesis already established in that
-  complete form by the repository", so it is filed in the supposed
-  voice. Its parts are held: [CLAIM-474](../claims.d/CLAIM-474.md)'s partial order, [CLAIM-405](../claims.d/CLAIM-405.md)'s
+  A7 of the exchange "Individuation, Possibility, and Disposition" (2026-11-06 to 07), answering the owner's U3: "what
+  might the synthesized positive account look like if the repositories assumptions and main hypotheses were demonstrated to
+  be correct?" The owner asked for the supposition and stated none of its content. A7 calls it "my proposed reconstruction,
+  not a thesis already established in that complete form by the repository", so it is filed in the supposed voice. Its
+  parts are held: [CLAIM-474](../claims.d/CLAIM-474.md)'s partial order, [CLAIM-405](../claims.d/CLAIM-405.md)'s
   criterion-relative individuation, [CLAIM-329](../claims.d/CLAIM-329.md)'s transmission,
-  [CLAIM-027](../claims.d/CLAIM-027.md)'s will-organization and SYNTHESIS-007's governance of one's own
-  governability, this last A's phrase from an earlier exchange resting
-  on two of the owner's claims. What it adds is the relation between the
-  levels: each organizes the conditions of the one below. Two
-  corrections are made and marked. The integration's wording is A's,
-  corrected by the filer; adopting it is the owner's call. Moved from
-  [CLAIM-610](../claims.d/CLAIM-610.md) into the SYNTHESIS scheme on 2026-11-07 ([ADR-076](../decisions.d/ADR-076.md));
-  it was admitted as an independent hypothesis under [ADR-075](../decisions.d/ADR-075.md).
+  [CLAIM-027](../claims.d/CLAIM-027.md)'s will-organization and SYNTHESIS-007's governance of one's own governability, this
+  last A's phrase from an earlier exchange resting on two of the owner's claims. What it adds is the relation between the
+  levels: each organizes the conditions of the one below. Two corrections are made and marked. The integration's wording is
+  A's, corrected by the filer; adopting it is the owner's call. Moved from [CLAIM-610](../claims.d/CLAIM-610.md) into the
+  SYNTHESIS scheme on 2026-11-07; it was admitted as an independent hypothesis under [ADR-075](../decisions.d/ADR-075.md).
 ---
-<!-- inactive-ok-file: ADR-076 — filed from the same exchange, Proposed -->
 <!-- inactive-ok-file: CLAIM-610 — filed from the same exchange, Superseded -->
 <!-- inactive-ok-file: SYNTHESIS-003 — filed from the same exchange, Proposed; the proposed thesis this supposed one is not a version of -->
 <!-- inactive-ok-file: CLAIM-487 SYNTHESIS-007 — Proposed or Superseded; parts of the supposed account, cited as held -->

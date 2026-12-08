@@ -56,7 +56,7 @@ summary: >-
   institutional weak to moderate, and the US policy recommendations
   advocacy. Written before the 2022 invasion.
 ---
-<!-- inactive-ok-file: THEORY-1207 — Proposed; the wide form kept beside this narrowed reading (ADR-047, kind 1) -->
+<!-- inactive-ok-file: THEORY-1207 — Proposed; the wide form kept beside this narrowed reading -->
 
 # THEORY-488: Russian 'hybrid war' names an aim, not a means
 

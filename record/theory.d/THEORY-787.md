@@ -72,7 +72,7 @@ source:
 # this on provenance and on the sharp edge: who said it, and what it does not
 # say. Prose, so bare codes in it get linked by `luria link --fix`.
 summary: >-
-  Hoel, Albantakis and Tononi (2013), [LIT-1038](../literature.d/LIT-1038.md), argue that macro can beat micro: the scale at which effective information peaks is where a system's causal structure is, so causation can emerge at a macro level. The record holds as shown, in [THEORY-222](THEORY-222.md), only the arithmetic: under uniform interventions imposed separately at each level, a macro description can have more effective information. This is the causal thesis, filed under [ADR-047](../decisions.d/ADR-047.md) v4 when the narrowing dropped it.
+  Hoel, Albantakis and Tononi (2013), [LIT-1038](../literature.d/LIT-1038.md), argue that macro can beat micro: the scale at which effective information peaks is where a system's causal structure is, so causation can emerge at a macro level. The record holds as shown, in [THEORY-222](THEORY-222.md), only the arithmetic: under uniform interventions imposed separately at each level, a macro description can have more effective information. This is the causal thesis, filed when the narrowing dropped it.
 extends:
 - THEORY-222
 answers:

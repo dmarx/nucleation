@@ -40,9 +40,9 @@ promote_when: >-
   balancing losses produce competent specialists, rather than equally used
   ones, is a separate question.
 summary: >-
-  The authors' explanation in Shazeer et al. (2017), [LIT-1507](../literature.d/LIT-1507.md), p. 5, stated
-  and not tested. Kept here when the twenty-second status review promoted
-  [THEORY-927](THEORY-927.md) as the report ([ADR-065](../decisions.d/ADR-065.md); [ADR-047](../decisions.d/ADR-047.md), kind 1).
+  The authors' explanation in Shazeer et al. (2017), [LIT-1507](../literature.d/LIT-1507.md), p. 5, stated and not tested. Kept
+  here when the twenty-second status review promoted [THEORY-927](THEORY-927.md) as the report
+  ([ADR-065](../decisions.d/ADR-065.md)).
 ---
 
 # THEORY-1218: MoE gate collapse is self-reinforcing

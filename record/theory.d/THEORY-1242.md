@@ -29,11 +29,9 @@ source:
 extends:
 - THEORY-336
 summary: >-
-  The thesis Geisler's review asserts, filed beside [THEORY-336](THEORY-336.md) by the status
-  review of 2026-10-30 ([ADR-065](../decisions.d/ADR-065.md) §3; [ADR-047](../decisions.d/ADR-047.md) kind 1). [THEORY-336](THEORY-336.md), Active,
-  holds what the review reports; whether the parallel holds is this entry's
-  question, and none of the primary stage-by-stage studies (Geisler 1989;
-  Banks, Geisler and Bennett 1987) is read.
+  The thesis Geisler's review asserts, filed beside [THEORY-336](THEORY-336.md) by the status review of 2026-10-30
+  ([ADR-065](../decisions.d/ADR-065.md) §3). [THEORY-336](THEORY-336.md), Active, holds what the review reports; whether the parallel holds is this
+  entry's question, and none of the primary stage-by-stage studies (Geisler 1989; Banks, Geisler and Bennett 1987) is read.
 ---
 
 # THEORY-1242: Early vision tracks retinal info, losses central

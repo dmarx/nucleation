@@ -60,7 +60,7 @@ source:
 # this on provenance and on the sharp edge: who said it, and what it does not
 # say. Prose, so bare codes in it get linked by `luria link --fix`.
 summary: >-
-  Papyan, Han and Donoho (2020), [LIT-618](../literature.d/LIT-618.md), title their paper on the "prevalence" of neural collapse and present it as a pervasive outcome of the terminal phase of training. The record holds as shown, in [THEORY-083](THEORY-083.md), only what their runs measured: three architectures with cross-entropy on seven balanced datasets without augmentation. This is the general law, filed under [ADR-047](../decisions.d/ADR-047.md) v4 when the narrowing dropped it.
+  Papyan, Han and Donoho (2020), [LIT-618](../literature.d/LIT-618.md), title their paper on the "prevalence" of neural collapse and present it as a pervasive outcome of the terminal phase of training. The record holds as shown, in [THEORY-083](THEORY-083.md), only what their runs measured: three architectures with cross-entropy on seven balanced datasets without augmentation. This is the general law, filed when the narrowing dropped it.
 extends:
 - THEORY-083
 answers:

@@ -28,15 +28,12 @@ promote_when: >-
   further claim is promoted. More examples of human inconsistency, or of
   stereotypes overridden by evidence, cannot settle it.
 summary: >-
-  Minsky's (1974) further claim against logic, from the frames memo's
-  appendix ([LIT-410](../literature.d/LIT-410.md), read in [NOTE-337](../notes.d/NOTE-337.md), C7). It was kept here when the
-  twenty-fourth status review promoted [THEORY-462](THEORY-462.md) ([ADR-065](../decisions.d/ADR-065.md) §3; [ADR-047](../decisions.d/ADR-047.md),
-  kind 1). Monotonicity is a correct observation about classical logic.
-  The memo asserts that no repair can succeed: "I think such attempts will
-  continue to fail". The record holds no reading of the non-monotonic
-  logics that were built to repair it. The condition is carried over word
-  for word, so "the account" in it now means this entry, and "its first
-  half" means [THEORY-462](THEORY-462.md).
+  Minsky's (1974) further claim against logic, from the frames memo's appendix ([LIT-410](../literature.d/LIT-410.md), read in
+  [NOTE-337](../notes.d/NOTE-337.md), C7). It was kept here when the twenty-fourth status review promoted [THEORY-462](THEORY-462.md)
+  ([ADR-065](../decisions.d/ADR-065.md) §3). Monotonicity is a correct observation about classical logic. The memo asserts that no repair can
+  succeed: "I think such attempts will continue to fail". The record holds no reading of the non-monotonic logics that were built to repair it.
+  The condition is carried over word for word, so "the account" in it now means this entry, and "its first half" means
+  [THEORY-462](THEORY-462.md).
 ---
 
 # THEORY-1239: Logistic systems can't carry commonsense defaults

@@ -26,12 +26,10 @@ source:
 extends:
 - THEORY-906
 summary: >-
-  The wider thesis Dagan and Benvenisty assert ("the study demonstrates a
-  clear link", para. 12), filed beside [THEORY-906](THEORY-906.md) by the twenty-third
-  status review ([ADR-065](../decisions.d/ADR-065.md) §3; [ADR-047](../decisions.d/ADR-047.md) kind 1). [THEORY-906](THEORY-906.md), Active, holds
-  what their summary reports of five cases chosen because they
-  autocratized; whether the link holds is this entry's question, and its
-  promote_when is [THEORY-906](THEORY-906.md)'s old condition, word for word.
+  The wider thesis Dagan and Benvenisty assert ("the study demonstrates a clear link", para. 12), filed beside [THEORY-906](THEORY-906.md) by the
+  twenty-third status review ([ADR-065](../decisions.d/ADR-065.md) §3). [THEORY-906](THEORY-906.md), Active, holds what their summary reports of
+  five cases chosen because they autocratized; whether the link holds is this entry's question, and its promote_when is
+  [THEORY-906](THEORY-906.md)'s old condition, word for word.
 ---
 
 # THEORY-1229: Emergency powers go with democratic erosion

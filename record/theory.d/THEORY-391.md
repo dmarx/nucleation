@@ -118,4 +118,4 @@ claim. At the sizes tried, none did.
 
 ## Note of 2026-10-20: the wider claim, filed Proposed
 
-Under [ADR-047](../decisions.d/ADR-047.md) v4 the narrowing-loss sweep (batch 071) filed [THEORY-812](THEORY-812.md) as Proposed, extending this entry. It carries the general reading this entry's title carried before the promotion audit narrowed it: that the ℓ₁ transition is weakly universal across a broad class of random-matrix ensembles, as Donoho and Tanner hypothesise. This entry is its evidence and is not changed by the filing.
+The narrowing-loss sweep (batch 071) filed [THEORY-812](THEORY-812.md) as Proposed, extending this entry. It carries the general reading this entry's title carried before the promotion audit narrowed it: that the ℓ₁ transition is weakly universal across a broad class of random-matrix ensembles, as Donoho and Tanner hypothesise. This entry is its evidence and is not changed by the filing.

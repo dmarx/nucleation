@@ -14,11 +14,9 @@ refines:
 - QUESTION-114
 summary: >-
   The promotion condition formerly on [THEORY-382](../theory.d/THEORY-382.md). [THEORY-382](../theory.d/THEORY-382.md) was promoted
-  on 2026-10-19 ([ADR-047](../decisions.d/ADR-047.md) v3) on what Labrinidis and Roussopoulos measured:
-  in one synthetic simulation with fixed costs, their OVIS greedy tracked
-  the freshness threshold, answered faster than caching alone and
-  recovered from overload. No run compares it with the best plan, and its
-  optimality under the cap is asserted, not proved.
+  on 2026-10-19 on what Labrinidis and Roussopoulos measured: in one synthetic simulation with fixed costs, their OVIS greedy
+  tracked the freshness threshold, answered faster than caching alone and recovered from overload. No run compares it with the best
+  plan, and its optimality under the cap is asserted, not proved.
 ---
 
 # QUESTION-194: How far is a periodic greedy that switches a capped number of page fragments between caching and materializing, to keep the share of fresh fragments served above a threshold, from the best plan that meets the same threshold?

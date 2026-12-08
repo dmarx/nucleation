@@ -18,12 +18,9 @@ refines:
 - QUESTION-093
 summary: >-
   The promotion condition formerly on [THEORY-222](../theory.d/THEORY-222.md). [THEORY-222](../theory.d/THEORY-222.md) was narrowed
-  and promoted on 2026-10-20 ([ADR-047](../decisions.d/ADR-047.md) v2) to the statement about
-  effective information that holds by construction. With uniform
-  interventions imposed separately at each level, a macro description can
-  have higher EI than the micro one. Whether that gain survives a single
-  intervention distribution, and whether the EI peak marks where
-  causation happens, is open.
+  and promoted on 2026-10-20 to the statement about effective information that holds by construction. With uniform interventions
+  imposed separately at each level, a macro description can have higher EI than the micro one. Whether that gain survives a single
+  intervention distribution, and whether the EI peak marks where causation happens, is open.
 ---
 <!-- inactive-ok-file: THEORY-787 — Rejected on 2026-10-30; the causal thesis this question was filed to test, cited as such -->
 <!-- inactive-ok-file: ARG-041 — Proposed or Open; the record's own answer, its argument and the case split off, cited in the note of 2026-10-30 -->

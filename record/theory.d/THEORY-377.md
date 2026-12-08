@@ -129,7 +129,7 @@ Caching.
 
 ## Note of 2026-10-20: what the title keeps
 
-Checked for the promotion audit (batch 054, [ADR-047](../decisions.d/ADR-047.md) v3), against
+Checked for the promotion audit (batch 054), against
 [NOTE-912](../notes.d/NOTE-912.md)'s full reading of the paper.
 
 - **The random walks (Section 4.2).** With steps uniform in [0.5, 1.5],

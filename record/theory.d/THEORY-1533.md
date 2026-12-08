@@ -26,12 +26,10 @@ source:
 extends:
 - THEORY-1282
 summary: >-
-  The wide form of [THEORY-1282](THEORY-1282.md), kept when the twenty-seventh status
-  review promoted that entry as a report ([ADR-065](../decisions.d/ADR-065.md); [ADR-047](../decisions.d/ADR-047.md), kind 1):
-  Massumi's account of affect taken as true, not as reported. He offers
-  it as a proposition, after Spinoza and Deleuze, with no evidence, and
-  refuses its use as a criterion; whether it picks out anything an
-  account of emotion or appraisal does not is open.
+  The wide form of [THEORY-1282](THEORY-1282.md), kept when the twenty-seventh status review promoted that entry as a report
+  ([ADR-065](../decisions.d/ADR-065.md)): Massumi's account of affect taken as true, not as reported. He offers it as a
+  proposition, after Spinoza and Deleuze, with no evidence, and refuses its use as a criterion; whether it picks out anything
+  an account of emotion or appraisal does not is open.
 ---
 
 # THEORY-1533: Affect is felt change in capacity to act

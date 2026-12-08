@@ -36,9 +36,8 @@ extends:
 bears_on:
 - QUESTION-277
 summary: >-
-  The Black Queen Hypothesis itself, filed beside [THEORY-1048](THEORY-1048.md) by the
-  twenty-fourth status review ([ADR-065](../decisions.d/ADR-065.md) §3; [ADR-047](../decisions.d/ADR-047.md) kind 1). [THEORY-1048](THEORY-1048.md),
-  Active, holds what the hypothesis says; whether it is true is this
+  The Black Queen Hypothesis itself, filed beside [THEORY-1048](THEORY-1048.md) by the twenty-fourth status review
+  ([ADR-065](../decisions.d/ADR-065.md) §3). [THEORY-1048](THEORY-1048.md), Active, holds what the hypothesis says; whether it is true is this
   entry's question, with [THEORY-1048](THEORY-1048.md)'s old condition word for word.
 ---
 

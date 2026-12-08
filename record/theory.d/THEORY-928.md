@@ -162,7 +162,7 @@ factor x_i that the equation lacks ([THEORY-932](THEORY-932.md)). The old title 
 "Hamiltonian in zero-sum games" with no condition, where the source
 states the result for an interior Nash equilibrium. Both conditions are
 the source's own. These clauses were mis-statements, so they are
-recorded here only ([ADR-047](../decisions.d/ADR-047.md)'s kind 3), and the title now states the
+recorded here only, and the title now states the
 conditions.
 
 The version-of-record demand concerned Eq. 14. v2 prints the three-agent

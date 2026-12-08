@@ -95,7 +95,7 @@ step, which is why `promote_when` asks for that step to be read.
 
 ## Note of 2026-10-19: the quoted step, derived
 
-Derived for the promotion audit (batch 045, [ADR-047](../decisions.d/ADR-047.md) v2) from the
+Derived for the promotion audit (batch 045) from the
 causal-model side, as the promote_when allows. A canonical model has
 context C and background Λ, with Λ independent of C. The definition of
 direct influence as P(Λ ∈ {λ : F_q(λ, c) ≠ F_q(λ, c′)}), unconditional on

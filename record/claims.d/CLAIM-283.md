@@ -129,7 +129,7 @@ instance, for [CLAIM-047](CLAIM-047.md) as much as here; [THEORY-500](../theory.
 mechanism stays Proposed. The audit suggested splitting this claim, the
 analytical separation of claimed precedence from granted authority apart
 from the identification of internal conflict with the gap, and auditing
-the first for promotion under [ADR-047](../decisions.d/ADR-047.md). Not done here.
+the first for promotion. Not done here.
 
 
 ## Note of 2026-10-27: the concept, not the account

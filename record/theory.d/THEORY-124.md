@@ -66,7 +66,7 @@ summary: >-
 bears_on:
 - QUESTION-042
 ---
-<!-- inactive-ok-file: THEORY-1196 — Proposed; the wide form kept beside this narrowed reading (ADR-047, kind 1) -->
+<!-- inactive-ok-file: THEORY-1196 — Proposed; the wide form kept beside this narrowed reading -->
 
 # THEORY-124: Selectivity clusters in only 3 of ~20 areas
 

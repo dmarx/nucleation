@@ -133,7 +133,7 @@ the readings followed it.
 
 ## Note of 2026-10-19: the three identities, re-derived
 
-Written out for the promotion audit (batch 024, [ADR-047](../decisions.d/ADR-047.md) v2).
+Written out for the promotion audit (batch 024).
 
 - **Linear attention as one gradient step.** For ℓ(W; x_s) =
   ‖Wk_s − v_s‖² with k_s = θ_K x_s and v_s = θ_V x_s, the gradient is

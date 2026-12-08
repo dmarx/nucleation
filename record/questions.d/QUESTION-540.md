@@ -41,7 +41,7 @@ with a microabstract, an outline and a "core fiber" of entries. The record
 has two kinds of entry an object like that could be: an account
 (SYNTHESIS), which maps a scope of the argument and adds nothing
 ([ADR-084](../decisions.d/ADR-084.md)), and a work, a manuscript in the `works` vocabulary whose members
-are found by reading its text ([ADR-104](../decisions.d/ADR-104.md)).
+are found by reading its text.
 
 The owner's words: "the atlas should probably be filed as a synthesis? or
 maybe a manuscript comprised of manuscripts?"

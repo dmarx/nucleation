@@ -30,12 +30,10 @@ source:
 extends:
 - THEORY-1159
 summary: >-
-  Zeng et al.'s (2024) attribution of HOT's gains to joint alignment
-  ([NOTE-1334](../notes.d/NOTE-1334.md)'s C6, asserted without an ablation), kept here when the
-  twenty-second status review narrowed and promoted [THEORY-1159](THEORY-1159.md) ([ADR-065](../decisions.d/ADR-065.md);
-  [ADR-047](../decisions.d/ADR-047.md) kind 1). No ablation in the record holds the RWR cost and the
-  clustering fixed, and every benchmark's truth is consistent by
-  construction.
+  Zeng et al.'s (2024) attribution of HOT's gains to joint alignment ([NOTE-1334](../notes.d/NOTE-1334.md)'s C6,
+  asserted without an ablation), kept here when the twenty-second status review narrowed and promoted
+  [THEORY-1159](THEORY-1159.md) ([ADR-065](../decisions.d/ADR-065.md)). No ablation in the record holds the RWR cost and
+  the clustering fixed, and every benchmark's truth is consistent by construction.
 ---
 
 

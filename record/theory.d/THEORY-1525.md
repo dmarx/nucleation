@@ -31,11 +31,9 @@ source:
 extends:
 - THEORY-1463
 summary: >-
-  The thesis the authors assert, split from [THEORY-1463](THEORY-1463.md) when the
-  twenty-fifth status review promoted the report of their argument
-  ([ADR-065](../decisions.d/ADR-065.md); [ADR-047](../decisions.d/ADR-047.md) kind 1). [THEORY-1463](THEORY-1463.md) holds that they argue it;
-  whether it is true is this entry's question, under the condition
-  [THEORY-1463](THEORY-1463.md) carried, word for word.
+  The thesis the authors assert, split from [THEORY-1463](THEORY-1463.md) when the twenty-fifth status review promoted the report of their
+  argument ([ADR-065](../decisions.d/ADR-065.md)). [THEORY-1463](THEORY-1463.md) holds that they argue it; whether it is true is this entry's
+  question, under the condition [THEORY-1463](THEORY-1463.md) carried, word for word.
 ---
 
 # THEORY-1525: Mimicry and premature loading stall states

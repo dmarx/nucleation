@@ -120,7 +120,7 @@ theorem.
 
 ## Note of 2026-10-20: Theorem 1 and the shortest-path step, re-derived
 
-Re-derived for the promotion audit (batch 051, [ADR-047](../decisions.d/ADR-047.md) v2), under
+Re-derived for the promotion audit (batch 051), under
 Hypotheses 1 and 2. Write c = √(−2g′(0)) > 0.
 
 1. **One step.** For d = d_f(z, z′) ≤ ε, put u = ϕ(z) and v = ϕ(z′) on the

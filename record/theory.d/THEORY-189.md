@@ -129,7 +129,7 @@ a half-space. They do not.
 
 ## Note of 2026-10-19: Theorem 4 proved, in every dimension
 
-The promotion audit (batch 043, [ADR-047](../decisions.d/ADR-047.md) v2) proved the source's Theorem 4: the
+The promotion audit (batch 043) proved the source's Theorem 4: the
 family sin ψ(x) = K(1 − ‖x‖²)/‖x‖ on Dⁿ \ B(O, ε), with
 K ≤ ε/(1 − ε²), is transitive in every dimension n ≥ 2. The source
 asserts this and gives no proof.

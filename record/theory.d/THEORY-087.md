@@ -213,7 +213,7 @@ and by approximation otherwise.
 
 ## Note of 2026-10-29: the re-derivation and the check
 
-Made by the tenth status review under [ADR-047](../decisions.d/ADR-047.md)'s ruling on re-derivations.
+Made by the tenth status review under the ruling on re-derivations.
 
 **The regular half, by Laplace's method.** Write the free energy as
 F = −log Z_n with Z_n = ∫ φ(w) exp(−n L_n(w)) dw. The conditions:

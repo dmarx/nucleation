@@ -104,7 +104,7 @@ Theorem 4.1.
 
 ## Note of 2026-10-20: Theorems 4.1, 6.1 and 6.2, re-derived
 
-Re-derived for the promotion audit (batch 053, [ADR-047](../decisions.d/ADR-047.md) v2).
+Re-derived for the promotion audit (batch 053).
 
 1. **Counts are multiplicities.** Join multiplies them, union adds them,
    and projection sums over the tuples it merges. By induction on strata,

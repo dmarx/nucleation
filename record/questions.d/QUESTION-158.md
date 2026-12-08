@@ -31,7 +31,7 @@ target-agnostic spectral estimator attains the thresholds and the optimal
 weighted error, and that a network given that estimator as its first layer
 attains them in excess risk ([LIT-940](../literature.d/LIT-940.md)). Until that date its promote_when
 asked for more. At the owner's direction, from the promotion audit's batch
-024 ([ADR-047](../decisions.d/ADR-047.md)), the THEORY was narrowed and promoted on the proved results,
+024, the THEORY was narrowed and promoted on the proved results,
 and the condition moved here unchanged. It refines [QUESTION-039](QUESTION-039.md)'s question
 of what sets the order and moment of acquisition.
 

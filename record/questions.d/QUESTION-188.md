@@ -18,12 +18,11 @@ line:
 refines:
 - QUESTION-105
 summary: >-
-  Filed when the promotion audit (batch 042, [ADR-047](../decisions.d/ADR-047.md) v2) narrowed and
-  promoted [THEORY-387](../theory.d/THEORY-387.md). Theorem 7.1 of Gupta, Mumick and Subrahmanian
+  Filed when the promotion audit (batch 042) narrowed and promoted
+  [THEORY-387](../theory.d/THEORY-387.md). Theorem 7.1 of Gupta, Mumick and Subrahmanian
   ([LIT-1114](../literature.d/LIT-1114.md)) was re-derived for positive recursive Datalog under set
-  semantics. The paper asserts the extension to stratified negation and
-  aggregation and leaves its proof to an unseen 1992 report; it measures
-  no overestimate. This question holds both.
+  semantics. The paper asserts the extension to stratified negation and aggregation and leaves its
+  proof to an unseen 1992 report; it measures no overestimate. This question holds both.
 ---
 
 # QUESTION-188: Is delete-and-rederive correct for recursive Datalog views with stratified negation and aggregation, and how large is its overestimate of deletions against the deletions actually needed?

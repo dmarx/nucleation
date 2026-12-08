@@ -11,12 +11,10 @@ tags:
 date: '2026-10-19'
 line: 'learned-structure'
 summary: >-
-  Filed when the promotion audit (batch 036, [ADR-047](../decisions.d/ADR-047.md) v2) promoted
-  [THEORY-263](../theory.d/THEORY-263.md). Its second clause was re-derived in general spaces by the
-  disintegrated change of measure, with no coding argument. The former
-  promote_when also asked for a second source deriving a PAC-Bayes bound
-  from a variable-rate covering outside finite alphabets; this question
-  holds that request.
+  Filed when the promotion audit (batch 036) promoted [THEORY-263](../theory.d/THEORY-263.md). Its
+  second clause was re-derived in general spaces by the disintegrated change of measure, with no
+  coding argument. The former promote_when also asked for a second source deriving a PAC-Bayes bound
+  from a variable-rate covering outside finite alphabets; this question holds that request.
 ---
 
 # QUESTION-174: Outside finite alphabets, is a variable-rate covering argument, rather than a change of measure alone, what yields data-dependent PAC-Bayes bounds?

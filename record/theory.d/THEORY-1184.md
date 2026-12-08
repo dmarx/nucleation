@@ -33,13 +33,11 @@ extends:
 bears_on:
 - QUESTION-327
 summary: >-
-  The wide form [THEORY-920](THEORY-920.md) held before the thirteenth status review
-  narrowed it, kept as a Proposed reading by the [ADR-047](../decisions.d/ADR-047.md) kind-1 sweep of
-  2026-10-30: the source asserts it, and [THEORY-920](THEORY-920.md), Active, is its
-  evidence. The old title's clause "though not their skin conductance or
-  startle in the one study that measured them" is not kept: it read more
-  into the review than it says, and [THEORY-920](THEORY-920.md)'s note of 2026-10-30 says
-  why.
+  The wide form [THEORY-920](THEORY-920.md) held before the thirteenth status review narrowed it,
+  kept as a Proposed reading by the narrowing sweep of 2026-10-30: the source asserts it, and
+  [THEORY-920](THEORY-920.md), Active, is its evidence. The old title's clause "though not their skin
+  conductance or startle in the one study that measured them" is not kept: it read more into the
+  review than it says, and [THEORY-920](THEORY-920.md)'s note of 2026-10-30 says why.
 ---
 
 # THEORY-1184: Removing safe avoidance raises threat expectancy

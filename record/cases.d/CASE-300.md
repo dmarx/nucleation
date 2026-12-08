@@ -57,7 +57,7 @@ summary: >-
 ---
 <!-- inactive-ok-file: CLAIM-1738 — Proposed, Rejected or new; entries this filing cites as open -->
 
-<!-- inactive-ok-file: ADR-047 ADR-076 ADR-077 ADR-080 — Superseded; cited as decisions the census coded -->
+<!-- inactive-ok-file: ADR-047 ADR-076 ADR-077 ADR-080 ADR-104 — Superseded; cited as decisions the census coded -->
 <!-- inactive-ok-file: ARG-028 CLAIM-181 — Proposed; cited in this filing of 2026-11-20 -->
 
 # CASE-300: Who changes the record's grammar

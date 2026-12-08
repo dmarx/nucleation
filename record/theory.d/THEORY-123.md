@@ -34,22 +34,18 @@ source:
 - LIT-706
 summary: >-
   Barsade (2002), [LIT-706](../literature.d/LIT-706.md), read from the August 2001 manuscript, so
-  every number is the manuscript's. Study 1 (94 undergraduates, 29 groups):
-  a confederate randomly assigned to show pleasant or unpleasant mood moved
-  members' self-reported mood by +.41 or −.26 (χ²(1) = 9.97), and blind
-  video-coders rated members' mood 2.75 against 2.33 (χ²(1) = 10.30).
-  Members who caught more pleasant mood were rated more cooperative, and
-  at group level coder-rated contagion correlated with cooperativeness
-  (r = .44) and against conflict (r = −.42). Study 2 (113 MBA students, 26
-  groups, no confederate): the ICC of members' mood rose from .00 to .24,
-  and contagion correlated with members' ratings of cooperation (.49) and
-  conflict (−.49). Members related how pleasantly they behaved to others'
-  conduct but showed "absolutely no awareness" of mood bearing on their
-  judged effectiveness. Valence and energy hypotheses failed or were
-  marginal. Limits: one experiment, one actor, retrospective mood,
-  correlational process effects.
-  Promoted 2026-10-20 on what the manuscript measured (ADR-047 v3); the
-  wider claim is THEORY-826.
+  every number is the manuscript's. Study 1 (94 undergraduates, 29 groups): a confederate
+  randomly assigned to show pleasant or unpleasant mood moved members' self-reported mood by +.41
+  or −.26 (χ²(1) = 9.97), and blind video-coders rated members' mood 2.75 against 2.33 (χ²(1) =
+  10.30). Members who caught more pleasant mood were rated more cooperative, and at group level
+  coder-rated contagion correlated with cooperativeness (r = .44) and against conflict (r =
+  −.42). Study 2 (113 MBA students, 26 groups, no confederate): the ICC of members' mood rose
+  from .00 to .24, and contagion correlated with members' ratings of cooperation (.49) and
+  conflict (−.49). Members related how pleasantly they behaved to others' conduct but showed
+  "absolutely no awareness" of mood bearing on their judged effectiveness. Valence and energy
+  hypotheses failed or were marginal. Limits: one experiment, one actor, retrospective mood,
+  correlational process effects. Promoted 2026-10-20 on what the manuscript measured; the wider
+  claim is THEORY-826.
 bears_on:
 - QUESTION-053
 ---
@@ -172,12 +168,12 @@ opposite of the prediction (pp. 27–28).
 ## Narrowed and promoted (2026-10-20)
 
 The promotion audit (batch 075) narrowed this entry to the setting Barsade
-measured and promoted it under [ADR-047](../decisions.d/ADR-047.md) v3: one article read in full,
+measured and promoted it: one article read in full,
 [NOTE-551](../notes.d/NOTE-551.md), with the title claiming no more than it reports measuring. The
 read was of the August 2001 manuscript, so the title says the numbers are
 the manuscript's; the published ASQ article has not been read.
 
-What the narrowing dropped went to [THEORY-826](THEORY-826.md) under [ADR-047](../decisions.d/ADR-047.md) v4: that
+What the narrowing dropped went to [THEORY-826](THEORY-826.md): that
 in work groups generally a member's mood spreads, and that pleasant
 contagion improves cooperation and reduces conflict. It carries this entry's
 former promote_when, which is the test of that wider claim.

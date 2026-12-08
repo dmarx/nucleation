@@ -11,12 +11,11 @@ tags:
 date: '2026-10-19'
 line: distributed-agency
 summary: >-
-  Filed when the promotion audit (batch 032, [ADR-047](../decisions.d/ADR-047.md) v2) narrowed and
-  promoted [THEORY-324](../theory.d/THEORY-324.md). Ashby's necessity was re-derived for systems that
-  follow the trial-and-error rule, where it is close to definitional. The
-  former promote_when asked it of any system that comes to keep its
-  essential variables within limits, which is wider. This question holds
-  that wider form.
+  Filed when the promotion audit (batch 032) narrowed and promoted
+  [THEORY-324](../theory.d/THEORY-324.md). Ashby's necessity was re-derived for systems that follow
+  the trial-and-error rule, where it is close to definitional. The former promote_when asked it of
+  any system that comes to keep its essential variables within limits, which is wider. This question
+  holds that wider form.
 ---
 
 # QUESTION-170: When no single setting of a regulator is stable in every environment it may meet, must any system that comes to keep its essential variables within limits carry a channel from those variables to the parameters of its regulation, whether or not it adapts by trial and error?

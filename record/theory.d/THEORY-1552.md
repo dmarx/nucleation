@@ -42,12 +42,10 @@ extends:
 bears_on:
 - QUESTION-398
 summary: >-
-  The thesis the source asserts, split from [THEORY-1512](THEORY-1512.md) when the
-  twenty-eighth status review promoted the report of it ([ADR-065](../decisions.d/ADR-065.md);
-  [ADR-047](../decisions.d/ADR-047.md) kind 1). [THEORY-1512](THEORY-1512.md) holds that the authors assert it; whether
-  it is true is this entry's question, under the condition [THEORY-1512](THEORY-1512.md)
-  carried, word for word. The source contradicts itself on SIMV: its
-  abstract calls it the most effective method after failed trials, its
+  The thesis the source asserts, split from [THEORY-1512](THEORY-1512.md) when the twenty-eighth status review promoted
+  the report of it ([ADR-065](../decisions.d/ADR-065.md)). [THEORY-1512](THEORY-1512.md) holds that the authors assert
+  it; whether it is true is this entry's question, under the condition [THEORY-1512](THEORY-1512.md) carried, word for
+  word. The source contradicts itself on SIMV: its abstract calls it the most effective method after failed trials, its
   body and conclusion the least; this entry follows the body.
 ---
 

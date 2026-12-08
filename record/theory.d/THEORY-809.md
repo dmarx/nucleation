@@ -17,7 +17,15 @@ tags:
 date: '2026-10-20'
 source:
 - LIT-984
-summary: The link that [THEORY-293](THEORY-293.md)'s title asserted before the promotion audit narrowed it (batch 036) to the optimal learner's theorem and the observation of a threshold in Pythia models. Gu, Lyu, Li and Zhang (2025), [LIT-984](../literature.d/LIT-984.md), read in [NOTE-796](../notes.d/NOTE-796.md), explain the trained models' thresholds by the optimal learner's. The one quantitative check, a size exponent of 1.152 against a predicted 1.283, is recorded against it. Filed under [ADR-047](../decisions.d/ADR-047.md) v4 so the wide form stays a thesis evidence can confirm or reject.
+summary: >-
+  The link that [THEORY-293](THEORY-293.md)'s title asserted before the
+  promotion audit narrowed it (batch 036) to the optimal learner's theorem and
+  the observation of a threshold in Pythia models. Gu, Lyu, Li and Zhang (2025),
+  [LIT-984](../literature.d/LIT-984.md), read in
+  [NOTE-796](../notes.d/NOTE-796.md), explain the trained models' thresholds by
+  the optimal learner's. The one quantitative check, a size exponent of 1.152
+  against a predicted 1.283, is recorded against it. Filed so the wide form
+  stays a thesis evidence can confirm or reject.
 extends:
 - THEORY-293
 answers:

@@ -117,8 +117,7 @@ does, and recall could have risen at small L.
 
 ## Note of 2026-10-20: what the paper measured, rechecked
 
-Rechecked against arXiv 2310.19126v1 for the promotion audit (batch 053,
-[ADR-047](../decisions.d/ADR-047.md) v3).
+Rechecked against arXiv 2310.19126v1 for the promotion audit (batch 053).
 
 - **Below L = 0.1n, only three builds.** The paper runs DiskANN with fast
   preprocessing (R = 70, L = 125, α = 2), HNSW (efConstruction = 200, M = 64)

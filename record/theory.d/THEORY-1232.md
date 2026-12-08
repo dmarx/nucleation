@@ -28,13 +28,10 @@ source:
 extends:
 - THEORY-1161
 summary: >-
-  The general contrast, filed beside [THEORY-1161](THEORY-1161.md) by the twenty-fourth
-  status review ([ADR-065](../decisions.d/ADR-065.md) §3; [ADR-047](../decisions.d/ADR-047.md) kind 1). [THEORY-1161](THEORY-1161.md), Active, holds
-  what Friedkin's simulations showed; whether the anchored step's
-  autocratic fixed points attract almost every start, and the DeGroot
-  step's do not, is this entry's question. Re-runs on sparse networks of
-  density 0.4 gave 93% and 96% single leaders; the DeGroot side rests on
-  [THEORY-916](THEORY-916.md), Proposed.
+  The general contrast, filed beside [THEORY-1161](THEORY-1161.md) by the twenty-fourth status review ([ADR-065](../decisions.d/ADR-065.md) §3).
+  [THEORY-1161](THEORY-1161.md), Active, holds what Friedkin's simulations showed; whether the anchored step's autocratic fixed points attract
+  almost every start, and the DeGroot step's do not, is this entry's question. Re-runs on sparse networks of density 0.4 gave 93% and 96% single
+  leaders; the DeGroot side rests on [THEORY-916](THEORY-916.md), Proposed.
 ---
 <!-- inactive-ok-file: THEORY-916 — Proposed; the DeGroot–Friedkin account the comparison rests on, cited as open -->
 

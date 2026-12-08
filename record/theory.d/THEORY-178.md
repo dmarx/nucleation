@@ -137,7 +137,7 @@ direction of change well and the irreversibility prediction only weakly
 ## Note of 2026-10-19: why the positive-circuit condition is stated for this network
 
 The promotion audit tried to re-derive the paper's necessity argument as a
-general theorem ([ADR-047](../decisions.d/ADR-047.md) v2). It does not hold for synchronous Boolean
+general theorem. It does not hold for synchronous Boolean
 networks in general.
 
 1. Take a negative 2-cycle, a → b and b ⊣ a, with a' = ¬b and b' = a.
@@ -162,7 +162,7 @@ condition as measured in this network.
 ## Note of 2026-10-20: the wider claim, filed separately
 
 When this account was narrowed, its wider form went nowhere a later result
-could confirm or reject it. Under [ADR-047](../decisions.d/ADR-047.md) v4 it is now the Proposed
+could confirm or reject it. It is now the Proposed
 [THEORY-780](THEORY-780.md): that transcriptional regulation alone can give a
 bacterium's expression state a memory of a transient disturbance, as the
 paper predicts for cells. This account is that one's evidence, and nothing

@@ -67,7 +67,7 @@ summary: >-
 bears_on:
 - QUESTION-048
 ---
-<!-- inactive-ok-file: THEORY-1224 — Proposed; the wide form kept beside this narrowed reading (ADR-047, kind 1) -->
+<!-- inactive-ok-file: THEORY-1224 — Proposed; the wide form kept beside this narrowed reading -->
 <!-- inactive-ok-file: THEORY-577 THEORY-633 THEORY-023 — Proposed; accounts this one is set beside, not leaned on -->
 <!-- inactive-ok-file: CLAIM-412 — Proposed; the batch's claim, cited as open -->
 

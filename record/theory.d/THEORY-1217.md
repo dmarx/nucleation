@@ -28,11 +28,10 @@ promote_when: >-
   across the episodes showing them constant. A further fit of the same model
   to the same episodes does not settle it.
 summary: >-
-  The finding of Szeidl and Szucs (2021), [LIT-1315](../literature.d/LIT-1315.md), without the condition on
-  their identifying assumptions, which the authors call "arguably strong"
-  for print and weaker for online. Kept here when the twenty-second status
-  review promoted [THEORY-852](THEORY-852.md) as the conditional estimate ([ADR-065](../decisions.d/ADR-065.md) §3 and §7;
-  [ADR-047](../decisions.d/ADR-047.md), kind 1).
+  The finding of Szeidl and Szucs (2021), [LIT-1315](../literature.d/LIT-1315.md), without the condition on their
+  identifying assumptions, which the authors call "arguably strong" for print and weaker for online. Kept here when the
+  twenty-second status review promoted [THEORY-852](THEORY-852.md) as the conditional estimate
+  ([ADR-065](../decisions.d/ADR-065.md) §3 and §7).
 ---
 
 # THEORY-1217: Ideology and favors both cut corruption coverage

@@ -57,7 +57,7 @@ source:
 # this on provenance and on the sharp edge: who said it, and what it does not
 # say. Prose, so bare codes in it get linked by `luria link --fix`.
 summary: >-
-  Cagnetta, Petrini, Tomasini, Favero and Wyart (2023), [LIT-877](../literature.d/LIT-877.md), propose that deep networks learn compositional data by detecting the correlations between input patches and the class, and that the sample complexity is where those correlations emerge from sampling noise. The record holds as shown, in [THEORY-195](THEORY-195.md), the measured law and the synonym-invariance it coincides with. This is the mechanism, filed under [ADR-047](../decisions.d/ADR-047.md) v4 when the narrowing dropped it.
+  Cagnetta, Petrini, Tomasini, Favero and Wyart (2023), [LIT-877](../literature.d/LIT-877.md), propose that deep networks learn compositional data by detecting the correlations between input patches and the class, and that the sample complexity is where those correlations emerge from sampling noise. The record holds as shown, in [THEORY-195](THEORY-195.md), the measured law and the synonym-invariance it coincides with. This is the mechanism, filed when the narrowing dropped it.
 extends:
 - THEORY-195
 answers:

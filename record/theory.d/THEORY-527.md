@@ -186,5 +186,5 @@ paper's verdicts on particular systems are not consequences of it.
 
 ## Note of 2026-10-20: the wider claim, filed Proposed
 
-Under [ADR-047](../decisions.d/ADR-047.md) v4 the narrowing-loss sweep (batch 069) filed [THEORY-801](THEORY-801.md)
+The narrowing-loss sweep (batch 069) filed [THEORY-801](THEORY-801.md)
 as Proposed, extending this entry. It carries Kenton et al.'s definition of agency and the verdicts they argue from it (thermostat and design process, RL training and learnt policy, humans), which this entry's title carried before batch 055 narrowed it to the recovery theorem. This entry is its evidence and is not changed by the filing.

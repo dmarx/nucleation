@@ -162,7 +162,6 @@ follow the alternatives by a simpler route, is [QUESTION-209](../questions.d/QUE
 
 ## Note of 2026-10-20: the wider claim filed
 
-The promotion audit narrowed this entry to what was shown. Under
-[ADR-047](../decisions.d/ADR-047.md) v4 the claim the narrowing dropped, that listeners interpret utterances by inverting an informative speaker, as the mechanism and not only a fit to mean bets, is now filed as
+The promotion audit narrowed this entry to what was shown. The claim the narrowing dropped, that listeners interpret utterances by inverting an informative speaker, as the mechanism and not only a fit to mean bets, is now filed as
 [THEORY-785](THEORY-785.md), Proposed, which extends this entry and takes it as
 evidence. This entry's title and status are unchanged.

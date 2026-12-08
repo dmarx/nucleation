@@ -27,12 +27,10 @@ source:
 extends:
 - THEORY-1522
 summary: >-
-  The reading of Bainbridge (1983) that Ahn (2025), [LIT-2222](../literature.d/LIT-2222.md), asserts,
-  split from [THEORY-1522](THEORY-1522.md) when the twenty-eighth status review promoted
-  the report of it ([ADR-065](../decisions.d/ADR-065.md); [ADR-047](../decisions.d/ADR-047.md) kind 1). [THEORY-1522](THEORY-1522.md) holds that Ahn
-  reads her so; whether she says it turns on her text, which the record
-  holds only as Unavailable ([LIT-2225](../literature.d/LIT-2225.md)), under the condition [THEORY-1522](THEORY-1522.md)
-  carried, word for word.
+  The reading of Bainbridge (1983) that Ahn (2025), [LIT-2222](../literature.d/LIT-2222.md), asserts, split from [THEORY-1522](THEORY-1522.md) when
+  the twenty-eighth status review promoted the report of it ([ADR-065](../decisions.d/ADR-065.md)). [THEORY-1522](THEORY-1522.md) holds that Ahn
+  reads her so; whether she says it turns on her text, which the record holds only as Unavailable ([LIT-2225](../literature.d/LIT-2225.md)), under
+  the condition [THEORY-1522](THEORY-1522.md) carried, word for word.
 ---
 
 

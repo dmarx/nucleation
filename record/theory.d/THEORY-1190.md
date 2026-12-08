@@ -34,13 +34,12 @@ extends:
 bears_on:
 - QUESTION-325
 summary: >-
-  The wide form [THEORY-915](THEORY-915.md) held before the thirteenth status review
-  narrowed it, kept as a Proposed reading by the [ADR-047](../decisions.d/ADR-047.md) kind-1 sweep of
-  2026-10-30: the source asserts it, and [THEORY-915](THEORY-915.md), Active, is its
-  evidence. Zorowitz, Momennejad and Daw (2020), [LIT-1496](../literature.d/LIT-1496.md), state it of
-  Markov decision processes in general and show it in the environments
-  they simulate. The inherited promote_when asks for data in people, which
-  the paper leaves to future work.
+  The wide form [THEORY-915](THEORY-915.md) held before the thirteenth status review narrowed it,
+  kept as a Proposed reading by the narrowing sweep of 2026-10-30: the source asserts it, and
+  [THEORY-915](THEORY-915.md), Active, is its evidence. Zorowitz, Momennejad and Daw (2020),
+  [LIT-1496](../literature.d/LIT-1496.md), state it of Markov decision processes in general and show
+  it in the environments they simulate. The inherited promote_when asks for data in people, which the
+  paper leaves to future work.
 ---
 
 # THEORY-1190: Pessimistic future-step values mimic anxiety

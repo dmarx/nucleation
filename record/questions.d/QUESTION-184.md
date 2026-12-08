@@ -14,11 +14,10 @@ line: 'distributed-agency'
 refines:
 - QUESTION-047
 summary: >-
-  Filed when the promotion audit (batch 036, [ADR-047](../decisions.d/ADR-047.md) v2) narrowed and
-  promoted [THEORY-321](../theory.d/THEORY-321.md) to the theorem within DeGroot's model for a strongly
-  connected society. The former promote_when asked for a case outside the
-  model; this question holds it, together with a check of the theorem for
-  societies with several closed groups.
+  Filed when the promotion audit (batch 036) narrowed and promoted
+  [THEORY-321](../theory.d/THEORY-321.md) to the theorem within DeGroot's model for a strongly
+  connected society. The former promote_when asked for a case outside the model; this question holds
+  it, together with a check of the theorem for societies with several closed groups.
 ---
 <!-- inactive-ok-file: CLAIM-914 CASE-340 — Proposed; filed 2026-11-22 by LEAD-061, cited in its dated note -->
 

@@ -38,13 +38,11 @@ promote_when: >-
   find no difference. No result of this kind can show whether the reports
   are of an experience.
 summary: >-
-  The wide form of Gurnee, Sofroniew et al. (2026), [LIT-1347](../literature.d/LIT-1347.md), section 3.5.3,
-  kept here when the status review of 2026-10-30 narrowed [THEORY-869](THEORY-869.md) to what
-  the ablation measured and promoted it ([ADR-065](../decisions.d/ADR-065.md); [ADR-047](../decisions.d/ADR-047.md), kind 1). The
-  authors conclude that "the J-space supports the model's propensity to
-  provide rich experiential reports, whether about itself or another entity"
-  (p. 28). The measure is a model-graded register on few prompts, in one
-  company's models, with no register control and no blind human rating.
+  The wide form of Gurnee, Sofroniew et al. (2026), [LIT-1347](../literature.d/LIT-1347.md), section 3.5.3, kept here when the
+  status review of 2026-10-30 narrowed [THEORY-869](THEORY-869.md) to what the ablation measured and promoted it
+  ([ADR-065](../decisions.d/ADR-065.md)). The authors conclude that "the J-space supports the model's propensity to provide rich
+  experiential reports, whether about itself or another entity" (p. 28). The measure is a model-graded register on few prompts,
+  in one company's models, with no register control and no blind human rating.
 ---
 
 # THEORY-1224: Ablating J-space mutes experiential register

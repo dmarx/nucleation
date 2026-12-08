@@ -67,13 +67,10 @@ source:
 summary: >-
   Kirsh and Maglio (1994), [LIT-1054](../literature.d/LIT-1054.md), read in full in [NOTE-878](../notes.d/NOTE-878.md), with Kirsh
   (1995), [LIT-1076](../literature.d/LIT-1076.md), read in [NOTE-871](../notes.d/NOTE-871.md), argue that the extra, early and
-  checking moves of Tetris players are epistemic actions: physical moves
-  whose primary function is to cut the space, time or unreliability of the
-  player's own computation. The record holds as shown, in [THEORY-360](THEORY-360.md), only
-  the early-rotation timing and the drop-length difference after the wall
-  check. Over-rotation and the rise of the check with drop height rest on
-  figures without printed numbers, and the saving is argued from a
-  three-player pilot, not measured. Filed under [ADR-047](../decisions.d/ADR-047.md) v4 when the
+  checking moves of Tetris players are epistemic actions: physical moves whose primary function is to cut the space, time or
+  unreliability of the player's own computation. The record holds as shown, in [THEORY-360](THEORY-360.md), only the
+  early-rotation timing and the drop-length difference after the wall check. Over-rotation and the rise of the check with drop
+  height rest on figures without printed numbers, and the saving is argued from a three-player pilot, not measured. Filed when the
   narrowing dropped it.
 extends:
 - THEORY-360

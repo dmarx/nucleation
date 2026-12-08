@@ -34,11 +34,10 @@ source:
 extends:
 - THEORY-175
 summary: >-
-  Moschella, Maiorca, Fumero, Norelli, Locatello & Rodolà (2022; ICLR 2023),
-  [LIT-849](../literature.d/LIT-849.md), read in [NOTE-652](../notes.d/NOTE-652.md). The hypothesis behind relative representations,
-  filed apart from what their experiments measured ([THEORY-175](THEORY-175.md)) under
-  [ADR-047](../decisions.d/ADR-047.md) v4. The source assumes it and tests it only through its
-  consequences; it never fits a map between two spaces.
+  Moschella, Maiorca, Fumero, Norelli, Locatello & Rodolà (2022; ICLR 2023), [LIT-849](../literature.d/LIT-849.md), read in
+  [NOTE-652](../notes.d/NOTE-652.md). The hypothesis behind relative representations, filed apart from what their experiments
+  measured ([THEORY-175](THEORY-175.md)). The source assumes it and tests it only through its consequences; it never fits a map
+  between two spaces.
 ---
 
 # THEORY-798: Encoders differ by an angle-preserving map

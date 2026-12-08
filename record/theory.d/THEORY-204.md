@@ -177,7 +177,7 @@ former promote_when, is now [QUESTION-233](../questions.d/QUESTION-233.md).
 ## Note of 2026-10-20: the wider claim, filed separately
 
 When this account was narrowed, its wider form went nowhere a later result
-could confirm or reject it. Under [ADR-047](../decisions.d/ADR-047.md) v4 it is now the Proposed
+could confirm or reject it. It is now the Proposed
 [THEORY-784](THEORY-784.md): that the horizon is why language models show the data-
 limited exponent γ/(2β), as the paper proposes. This account is that one's
 evidence, and nothing here changes.

@@ -56,6 +56,7 @@ bears_on:
 - QUESTION-109
 - QUESTION-323
 ---
+<!-- inactive-ok-file: ADR-047 — Superseded; cited where its rule is the ground or the subject, not as provenance -->
 <!-- inactive-ok-file: CLAIM-298 — Proposed; open claims and accounts cited as open, nothing here rests on their being settled -->
 
 # THEORY-335: Selective accessibility's key step is unmeasured

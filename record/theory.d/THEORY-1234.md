@@ -32,12 +32,10 @@ promote_when: >-
   neither promote nor refute it.
 summary: >-
   The wide form of Kaisers & Tuyls (AAMAS 2010), [LIT-1511](../literature.d/LIT-1511.md), kept here when
-  the twenty-fourth status review narrowed [THEORY-932](THEORY-932.md) to what the
-  derivation proves and what their three games showed, and promoted it
-  ([ADR-047](../decisions.d/ADR-047.md), kind 1). The paper asserts that the model is exact for
-  frequency-adjusted Q-learning and that Q-learning departs from it
-  depending on initialization. Its plots are three games, one
-  temperature, compared by eye.
+  the twenty-fourth status review narrowed [THEORY-932](THEORY-932.md) to what the derivation proves and
+  what their three games showed, and promoted it. The paper asserts that the model is exact for
+  frequency-adjusted Q-learning and that Q-learning departs from it depending on initialization. Its
+  plots are three games, one temperature, compared by eye.
 ---
 
 # THEORY-1234: Replicator model fits FAQ, not plain Q-learning

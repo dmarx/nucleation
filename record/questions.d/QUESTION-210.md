@@ -13,12 +13,9 @@ date: '2026-10-20'
 line: 'pragmatic-transport'
 summary: >-
   The promotion condition formerly on [THEORY-166](../theory.d/THEORY-166.md). [THEORY-166](../theory.d/THEORY-166.md) was promoted
-  on 2026-10-20 ([ADR-047](../decisions.d/ADR-047.md) v3) on what Wang, Solloway, Shiffrin and Busemeyer
-  measured: across the 66 Pew surveys of 2001-2011 that varied the order of
-  two back-to-back questions, order changed the answers but not the
-  probability of agreeing answers. The pairs were chosen by the
-  equality's proposers' team from one organisation's archive, and no
-  constrained classical rival was fitted.
+  on 2026-10-20 on what Wang, Solloway, Shiffrin and Busemeyer measured: across the 66 Pew surveys of 2001-2011 that varied the
+  order of two back-to-back questions, order changed the answers but not the probability of agreeing answers. The pairs were chosen
+  by the equality's proposers' team from one organisation's archive, and no constrained classical rival was fitted.
 ---
 
 # QUESTION-210: Does the QQ equality of survey question-order data hold in question pairs chosen in advance by investigators other than its proposers, and does a classical model with memory, constrained to satisfy it, fit the per-pair tables as well as the projection model?

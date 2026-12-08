@@ -2,14 +2,13 @@
 number: 137
 status: Proposed
 status_note: >-
-  On 2026-10-29: Its promote_when is unmet: the paper assumes the
-  regulative view rather than defending it, and asserts without
-  documenting that banks built compliance systems because of the Bank of
-  New England ruling; no comparative case has been read in which an
-  institution attributed a state it lacked then built the structure that
-  made the attribution true, beyond what the penalty alone explains. It
-  could be narrowed to what Tollefsen argues, keeping the wide form as a
-  Proposed THEORY under ADR-047's kind 1, if a claim comes to need only
+  On 2026-10-29: Its promote_when is unmet: the paper assumes the regulative
+  view rather than defending it, and asserts without documenting that banks
+  built compliance systems because of the Bank of New England ruling; no
+  comparative case has been read in which an institution attributed a state it
+  lacked then built the structure that made the attribution true, beyond what
+  the penalty alone explains. It could be narrowed to what Tollefsen argues,
+  keeping the wide form as a Proposed THEORY under if a claim comes to need only
   that.
 formerly:
 - THEORY-tmpab84w

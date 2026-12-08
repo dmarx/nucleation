@@ -38,11 +38,9 @@ line:
 grounds:
 - THEORY-275
 summary: >-
-  The record's generalization of one study (Das, Manikandan and Banerjee,
-  [THEORY-275](../theory.d/THEORY-275.md)) beyond its system, filed under [ADR-047](../decisions.d/ADR-047.md) v4 as the record's
-  own claim, since the source makes no general claim. It bears on the
-  claims that read peer or hierarchical architecture from the direction
-  of coupling.
+  The record's generalization of one study (Das, Manikandan and Banerjee, [THEORY-275](../theory.d/THEORY-275.md)) beyond its
+  system, filed as the record's own claim, since the source makes no general claim. It bears on the claims that read peer or
+  hierarchical architecture from the direction of coupling.
 ---
 
 <!-- inactive-ok-file: CLAIM-167 — Proposed; the architecture claims this one qualifies, open -->

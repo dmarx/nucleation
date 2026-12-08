@@ -143,7 +143,7 @@ interventional query separates them.
 
 ## Note of 2026-10-20: the two consequences, derived
 
-Derived for the promotion audit (batch 054, [ADR-047](../decisions.d/ADR-047.md) v2), taking the
+Derived for the promotion audit (batch 054), taking the
 surgery and conditioning definitions as stated on pp. 157–158, 417 and 421.
 
 1. **Same observations, different interventions.** In M (x = u + ε₁,

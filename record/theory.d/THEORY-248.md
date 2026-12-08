@@ -136,7 +136,7 @@ dimension. Here that enters only through the Lipschitz corollaries.
 
 ## Note of 2026-10-19: the bound, re-derived, and the narrowing
 
-Written for the promotion audit's batch 019 ([ADR-047](../decisions.d/ADR-047.md)). The re-derivation
+Written for the promotion audit's batch 019. The re-derivation
 is in record/promotion-audit/decisions/THEORY-248.yaml and is restated
 here. Write gen(s, w) = L_μ(w) − L_s(w).
 

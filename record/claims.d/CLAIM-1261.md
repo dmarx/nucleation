@@ -19,9 +19,9 @@ history:
 role: thesis
 warrant: interpretive
 defeated_if: >-
-  The atlas's text turns out to state no proposition of its own, only lists
-  of entries, so that ADR-104's rule gives it no members; or the owner rules
-  that a work must have a single manuscript text, not a plan of articles.
+  The atlas's text turns out to state no proposition of its own, only lists of
+  entries, so that the rule gives it no members; or the owner rules that a work
+  must have a single manuscript text, not a plan of articles.
 tags:
 - design-rationale
 - epistemology
@@ -36,16 +36,13 @@ status_note: >-
   decision, held in ADR-149.
 summary: >-
   An answer to [QUESTION-540](../questions.d/QUESTION-540.md): what the atlas is, a plan of fifteen views over the
-  record, is a series work. The record has the pattern already:
-  governance-of-becoming is a series whose Article 2 is the work
-  governance-of-possibility, "kept a work of its own" ([ADR-147](../decisions.d/ADR-147.md)). The
-  atlas would be a work defined on the v0.3 text, with the scopes that are
-  already works (seven, and the three of [ADR-145](../decisions.d/ADR-145.md)) as articles of their
-  own, and its own members found by [ADR-104](../decisions.d/ADR-104.md)'s rule in its outlines: an
-  outline beat that states a proposition counts, the bare fiber lists are
-  citations. Registering it is a decision and a luria.yaml change, which
-  wait on the owner. The alternative is [CLAIM-1312](CLAIM-1312.md). The wording is the
-  assistant's (Claude, in this session); adopting it is the owner's call.
+  record, is a series work. The record has the pattern already: governance-of-becoming is a series whose Article 2
+  is the work governance-of-possibility, "kept a work of its own" ([ADR-147](../decisions.d/ADR-147.md)). The
+  atlas would be a work defined on the v0.3 text, with the scopes that are already works (seven, and the three of
+  [ADR-145](../decisions.d/ADR-145.md)) as articles of their own, and its own members found by the rule in its
+  outlines: an outline beat that states a proposition counts, the bare fiber lists are citations. Registering it
+  is a decision and a luria.yaml change, which wait on the owner. The alternative is [CLAIM-1312](CLAIM-1312.md).
+  The wording is the assistant's (Claude, in this session); adopting it is the owner's call.
 ---
 
 <!-- inactive-ok-file: CLAIM-1312 — Proposed or Open; the question, the alternative and the precedents -->
@@ -64,7 +61,7 @@ What the form would be:
 - its articles: the existing works its scopes name, and the three of
   [ADR-145](../decisions.d/ADR-145.md), each kept a work of its own, as governance-of-becoming
   keeps governance-of-possibility;
-- its members by [ADR-104](../decisions.d/ADR-104.md)'s rule, read against the outlines. "Define inquiry
+- its members by the rule, read against the outlines. "Define inquiry
   in terms of language, answer space, interventions, observations,
   criteria, and resources ([TERM-095](../terms.d/TERM-095.md), [CLAIM-470](CLAIM-470.md))" states [CLAIM-470](CLAIM-470.md)'s
   proposition, so [CLAIM-470](CLAIM-470.md) is a member; a fiber list is a citation.

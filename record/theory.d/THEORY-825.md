@@ -30,11 +30,9 @@ extends:
 - THEORY-421
 summary: >-
   Yang, Zhou, Ying, Chen & King (2023), [LIT-871](../literature.d/LIT-871.md), read in [NOTE-669](../notes.d/NOTE-669.md), assert
-  for hyperbolic graph models in general what they measured for HGCN on two
-  synthetic trees: the root is not innermost and radius reads level only
-  partly. The general form was the lead clause of [THEORY-421](THEORY-421.md) until that
-  account was narrowed to the measurement on 2026-10-20 ([ADR-047](../decisions.d/ADR-047.md) v4); it is
-  filed here so that it stays a thesis evidence can confirm or reject.
+  for hyperbolic graph models in general what they measured for HGCN on two synthetic trees: the root is not innermost and radius
+  reads level only partly. The general form was the lead clause of [THEORY-421](THEORY-421.md) until that account was narrowed to
+  the measurement on 2026-10-20; it is filed here so that it stays a thesis evidence can confirm or reject.
 ---
 <!-- inactive-ok-file: THEORY-196 — Proposed; the tree-embedding result this is set beside, named, not leaned on -->
 

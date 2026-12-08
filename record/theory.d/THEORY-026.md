@@ -111,7 +111,7 @@ Read together, the two papers bound the claim. Predictive memory is what thermod
 
 ## Note of 2026-10-19: the identity and the bound, re-derived
 
-Re-derived for the promotion audit (batch 045, [ADR-047](../decisions.d/ADR-047.md) v2). The setup is
+Re-derived for the promotion audit (batch 045). The setup is
 [LIT-327](../literature.d/LIT-327.md)'s. A system with state s is driven by x. Energies are E(s, x),
 and p_eq(s|x) ∝ exp(−βE(s, x)). At each step the drive switches
 x_t → x_{t+1} with s_t held, which is where work is done. Then s relaxes
@@ -153,7 +153,7 @@ built, and neither is a physical test; both are [QUESTION-191](../questions.d/QU
 
 ## Note of 2026-10-20: the wider claim, filed Proposed
 
-Under [ADR-047](../decisions.d/ADR-047.md) v4 the narrowing-loss sweep (batch 072) filed [THEORY-817](THEORY-817.md)
+The narrowing-loss sweep (batch 072) filed [THEORY-817](THEORY-817.md)
 as Proposed, extending this entry. It carries the claim this entry's
 title gave up when batch 045 narrowed it: that once actions feed back on the drive, maximal prediction is generally not what thermodynamic efficiency requires, which Fiderer et al. assert from their one proved binary channel.
 This entry is its evidence and is not changed by the filing.

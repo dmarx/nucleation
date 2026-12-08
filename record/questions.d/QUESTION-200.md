@@ -27,10 +27,8 @@ refines:
 - QUESTION-030
 summary: >-
   The promotion condition formerly on [THEORY-282](../theory.d/THEORY-282.md). [THEORY-282](../theory.d/THEORY-282.md) was promoted
-  on 2026-10-20 ([ADR-047](../decisions.d/ADR-047.md) v2) for what its construction proves: a subspace
-  patch can reproduce a variable's output effect without localizing it.
-  Whether the measured cases are such patches, rather than two cancelling
-  subspaces in the patched component, is open.
+  on 2026-10-20 for what its construction proves: a subspace patch can reproduce a variable's output effect without localizing it.
+  Whether the measured cases are such patches, rather than two cancelling subspaces in the patched component, is open.
 ---
 
 <!-- unresolved-ok-file: QUESTION-000 — the placeholder a new document replaces -->

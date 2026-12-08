@@ -27,12 +27,10 @@ source:
 extends:
 - THEORY-1474
 summary: >-
-  The thesis Heins, Unrau and Avram (2018), [LIT-2178](../literature.d/LIT-2178.md), carry from Mauss
-  and Dillon, split from [THEORY-1474](THEORY-1474.md) when the twenty-eighth status
-  review promoted the report of it ([ADR-065](../decisions.d/ADR-065.md); [ADR-047](../decisions.d/ADR-047.md) kind 1).
-  [THEORY-1474](THEORY-1474.md) holds that they hold and report it; whether it is true
-  is this entry's question, under the condition [THEORY-1474](THEORY-1474.md) carried,
-  word for word.
+  The thesis Heins, Unrau and Avram (2018), [LIT-2178](../literature.d/LIT-2178.md), carry from Mauss and Dillon, split
+  from [THEORY-1474](THEORY-1474.md) when the twenty-eighth status review promoted the report of it
+  ([ADR-065](../decisions.d/ADR-065.md)). [THEORY-1474](THEORY-1474.md) holds that they hold and report it; whether it
+  is true is this entry's question, under the condition [THEORY-1474](THEORY-1474.md) carried, word for word.
 ---
 
 # THEORY-1550: Unrepayable international gifts breed resentment

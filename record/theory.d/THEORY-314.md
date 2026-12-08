@@ -92,7 +92,7 @@ closes that.
 
 ## Note of 2026-10-19: over the completed RKHS, with existence
 
-Re-derived for the promotion audit (batch 025, ADR-047 v2). The full
+Re-derived for the promotion audit (batch 025). The full
 steps are in the audit's decision file for THEORY-314.
 
 - **The theorem over H_k.** S = span{k(·, x_i)} is finite-dimensional,

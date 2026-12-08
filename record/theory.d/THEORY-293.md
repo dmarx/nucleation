@@ -175,7 +175,7 @@ t = r·p/(1 − r).
    M₀ = (αA(1 − r)/(r·p))^(1/(α+1)), which scales as
    (1/(r·p))^(1/(α+1)) for small r.
 
-The Pythia half is accepted under [ADR-047](../decisions.d/ADR-047.md) v3 as one study read in full
+The Pythia half is accepted as one study read in full
 ([NOTE-796](../notes.d/NOTE-796.md), C3): near-zero recall below a model size that falls as r
 rises, and below a mixing ratio at fixed size (70M: 0.4% at r ≤ 0.2 to
 58.1% at 0.45 over three seeds), then a steep rise. Whether those
@@ -183,7 +183,7 @@ thresholds are the optimal learner's is [QUESTION-176](../questions.d/QUESTION-1
 
 ## Note of 2026-10-20: the wider claim, filed Proposed
 
-Under [ADR-047](../decisions.d/ADR-047.md) v4 the narrowing-loss sweep (batch 070) filed [THEORY-809](THEORY-809.md)
+The narrowing-loss sweep (batch 070) filed [THEORY-809](THEORY-809.md)
 as Proposed, extending this entry. It carries the link this entry's title
 asserted before batch 036 narrowed it: that SGD-trained language models
 reach the capacity-optimal allocation, so their fact-learning thresholds in

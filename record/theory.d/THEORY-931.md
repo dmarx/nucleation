@@ -39,6 +39,7 @@ summary: >-
   naive learners. Table 3's naive-learner tit-for-tat figure (20.8%) does
   not square with their return (−1.98), and the NOTE says so.
 ---
+<!-- inactive-ok-file: ADR-047 — Superseded; cited where its rule is the ground or the subject, not as provenance -->
 
 # THEORY-931: Opponent shaping reaches tit-for-tat
 

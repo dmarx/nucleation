@@ -33,12 +33,10 @@ extends:
 bears_on:
 - QUESTION-277
 summary: >-
-  The wider thesis Karnkowska et al. assert, filed beside [THEORY-1098](THEORY-1098.md) by
-  the twenty-second status review ([ADR-065](../decisions.d/ADR-065.md) §3; [ADR-047](../decisions.d/ADR-047.md) kind 1).
-  [THEORY-1098](THEORY-1098.md), Active, holds what Karnkowska and colleagues' genome
-  analysis finds and infers; whether the thesis holds is this entry's
-  question, and its promote_when is [THEORY-1098](THEORY-1098.md)'s old condition, word for
-  word.
+  The wider thesis Karnkowska et al. assert, filed beside [THEORY-1098](THEORY-1098.md) by the twenty-second status
+  review ([ADR-065](../decisions.d/ADR-065.md) §3). [THEORY-1098](THEORY-1098.md), Active, holds what Karnkowska and
+  colleagues' genome analysis finds and infers; whether the thesis holds is this entry's question, and its promote_when
+  is [THEORY-1098](THEORY-1098.md)'s old condition, word for word.
 ---
 
 # THEORY-1223: Monocercomonoides lost mitochondria in steps

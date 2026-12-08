@@ -26,10 +26,9 @@ extends:
 - THEORY-1427
 summary: >-
   The generalization Chen and Santangelo (2018), [LIT-2021](../literature.d/LIT-2021.md), assert from
-  numerics, split from [THEORY-1427](THEORY-1427.md) when the twenty-seventh status review
-  narrowed that reading to what was computed and proven ([ADR-047](../decisions.d/ADR-047.md) kind 1,
-  [ADR-065](../decisions.d/ADR-065.md)). Proven only for Henneberg-1 triangulations, a vanishing fraction
-  of all.
+  numerics, split from [THEORY-1427](THEORY-1427.md) when the twenty-seventh status review narrowed that
+  reading to what was computed and proven ([ADR-065](../decisions.d/ADR-065.md)). Proven only for
+  Henneberg-1 triangulations, a vanishing fraction of all.
 ---
 
 # THEORY-1532: Folding from flat is exponentially ambiguous

@@ -56,13 +56,10 @@ complements:
 - CLAIM-330
 - CLAIM-342
 summary: >-
-  Split from [CLAIM-357](CLAIM-357.md) by the eighteenth status review ([ADR-057](../decisions.d/ADR-057.md); [ADR-047](../decisions.d/ADR-047.md)'s
-  kind 2, the record's own extrapolation). [CLAIM-357](CLAIM-357.md) separates structural
-  infeasibility, realized violation and minimax suboptimality, and says
-  none of them identifies thwarting. This claim is the thesis that its old
-  defeat condition tested: that the governance-induced kind does work an
-  optimizer analysis does not, because some satisfiable demands go unmet
-  through the allocation of influence. Untested; A39's case study 2 on
+  Split from [CLAIM-357](CLAIM-357.md) by the eighteenth status review ([ADR-057](../decisions.d/ADR-057.md); the record's own extrapolation).
+  [CLAIM-357](CLAIM-357.md) separates structural infeasibility, realized violation and minimax suboptimality, and says none of them identifies
+  thwarting. This claim is the thesis that its old defeat condition tested: that the governance-induced kind does work an optimizer analysis does
+  not, because some satisfiable demands go unmet through the allocation of influence. Untested; A39's case study 2 on
   [CASE-099](../cases.d/CASE-099.md) would test it.
 ---
 <!-- inactive-ok-file: TERM-053 — Superseded by ADR-070 (conferral, TERM-103; grant, TERM-101); cited as the term of its time -->

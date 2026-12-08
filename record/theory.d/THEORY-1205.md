@@ -37,12 +37,10 @@ extends:
 bears_on:
 - QUESTION-277
 summary: >-
-  The wider thesis Santana-Molina, Williams, Snel & Spang assert, filed
-  beside [THEORY-1109](THEORY-1109.md) by the twenty-second status review ([ADR-065](../decisions.d/ADR-065.md) §3;
-  [ADR-047](../decisions.d/ADR-047.md) kind 1). [THEORY-1109](THEORY-1109.md), Active, holds what Santana-Molina and
-  colleagues find and how they read it; whether the thesis holds is this
-  entry's question, and its promote_when is [THEORY-1109](THEORY-1109.md)'s old condition,
-  word for word.
+  The wider thesis Santana-Molina, Williams, Snel & Spang assert, filed beside [THEORY-1109](THEORY-1109.md) by the
+  twenty-second status review ([ADR-065](../decisions.d/ADR-065.md) §3). [THEORY-1109](THEORY-1109.md), Active,
+  holds what Santana-Molina and colleagues find and how they read it; whether the thesis holds is this entry's
+  question, and its promote_when is [THEORY-1109](THEORY-1109.md)'s old condition, word for word.
 ---
 
 # THEORY-1205: Eukaryotes began as a fermenter–respirer syntrophy

@@ -19,14 +19,13 @@ date: '2026-10-20'
 source:
 - LIT-255
 summary: >-
-  The general reading that [THEORY-313](THEORY-313.md) held before the
-  promotion audit narrowed it to the one kernel family on the torus that the
-  rate is shown for. Bach (2022), [LIT-255](../literature.d/LIT-255.md),
-  read in [NOTE-837](../notes.d/NOTE-837.md), asserts that other
-  translation-invariant kernels and kernels on compact groups behave alike,
-  and sketches a leverage-score argument without completing it. Filed under
-  [ADR-047](../decisions.d/ADR-047.md) v4 so the wide form stays a thesis
-  evidence can confirm or reject.
+  The general reading that [THEORY-313](THEORY-313.md) held before the promotion
+  audit narrowed it to the one kernel family on the torus that the rate is shown
+  for. Bach (2022), [LIT-255](../literature.d/LIT-255.md), read in
+  [NOTE-837](../notes.d/NOTE-837.md), asserts that other translation-invariant
+  kernels and kernels on compact groups behave alike, and sketches a
+  leverage-score argument without completing it. Filed so the wide form stays a
+  thesis evidence can confirm or reject.
 extends:
 - THEORY-313
 answers:

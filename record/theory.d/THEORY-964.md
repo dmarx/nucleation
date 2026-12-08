@@ -6,13 +6,13 @@ formerly:
 superseded_by:
 - THEORY-963
 promote_when: >-
-  A step-by-step re-derivation, recorded under ADR-047 v2, of the upper
-  bound for locally observable games (CBP's Corollary 3 against stochastic
-  opponents, or a corrected NeighborhoodWatch bound against adversarial
-  ones), together with the T^2/3 lower bound of Theorem 4, or a reading of
-  a later complete source that restates the classification with its
-  proofs, such as Lattimore and Szepesvári's corrected adversarial
-  analysis. A citation of the classification by others does not count.
+  A step-by-step re-derivation, recorded, of the upper bound for locally
+  observable games (CBP's Corollary 3 against stochastic opponents, or a
+  corrected NeighborhoodWatch bound against adversarial ones), together with the
+  T^2/3 lower bound of Theorem 4, or a reading of a later complete source that
+  restates the classification with its proofs, such as Lattimore and
+  Szepesvári's corrected adversarial analysis. A citation of the classification
+  by others does not count.
 title: 'Partial monitoring has four regret rates'
 statement: >-
   The minimax regret of a finite partial-monitoring game takes one of four
@@ -165,11 +165,11 @@ be Superseded by [THEORY-963](THEORY-963.md) rather than promoted:
 
 Its adversarial scope, non-degenerate games only, is also narrower than is
 now known. Whether to supersede or to correct in place and promote is the
-owner's decision under [ADR-047](../decisions.d/ADR-047.md). The status is unchanged.
+owner's decision. The status is unchanged.
 
 ## Superseded, 2026-10-25
 
-At the owner's decision under [ADR-047](../decisions.d/ADR-047.md), this entry is Superseded by
+At the owner's decision, this entry is Superseded by
 [THEORY-963](THEORY-963.md) rather than promoted, for the two mis-stated clauses in
 the note above. Cite [THEORY-963](THEORY-963.md) for the classification and
 [THEORY-961](THEORY-961.md) for the role of degenerate actions and the corrected lower

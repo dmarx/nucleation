@@ -46,11 +46,11 @@ source:
 extends:
 - THEORY-911
 summary: >-
-  The thesis of Bjørnskov, Voigt & Khesali's abstract (2022; working paper
-  2021), [LIT-1473](../literature.d/LIT-1473.md), kept here when the twenty-second status review narrowed
-  [THEORY-911](THEORY-911.md) to the counts the paper reports and promoted it ([ADR-065](../decisions.d/ADR-065.md);
-  [ADR-047](../decisions.d/ADR-047.md) kind 1). Its coding of lawfulness is from news and NGO reports,
-  and part of the duration gap is built in by the coding.
+  The thesis of Bjørnskov, Voigt & Khesali's abstract (2022; working paper 2021),
+  [LIT-1473](../literature.d/LIT-1473.md), kept here when the twenty-second status review narrowed
+  [THEORY-911](THEORY-911.md) to the counts the paper reports and promoted it
+  ([ADR-065](../decisions.d/ADR-065.md)). Its coding of lawfulness is from news and NGO reports, and part of the
+  duration gap is built in by the coding.
 ---
 
 # THEORY-1198: Unlawful emergencies follow turmoil, last longer

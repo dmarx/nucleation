@@ -190,7 +190,7 @@ Written for the promotion audit's batch 018
 
 ## Note of 2026-10-20: the wider claim, filed Proposed
 
-Under [ADR-047](../decisions.d/ADR-047.md) v4 the narrowing-loss sweep (batch 070) filed [THEORY-807](THEORY-807.md)
+The narrowing-loss sweep (batch 070) filed [THEORY-807](THEORY-807.md)
 as Proposed, extending this entry. It carries Aerts's emergence reading,
 which this entry's title carried before batch 018 narrowed it to what
 Theorem 9 forces: that the guppy-type deviations arise because a combined

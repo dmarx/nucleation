@@ -142,7 +142,7 @@ The promotion audit reviewed this entry in batch 041. Its title is a model
 result, not an argument: "argument" there names what the debaters exchange.
 It is not a theorem either. The paper proves nothing, and checking it by
 hand would mean recomputing a 2,816-state Markov chain over a 17 × 17
-payoff table. So it was judged as one study under [ADR-047](../decisions.d/ADR-047.md) v3, on the
+payoff table. So it was judged as one study, on the
 precedent of [THEORY-178](THEORY-178.md).
 
 - **Kept:** the snowdrift equilibrium (§2.6.3, Table 1 at δ = 0.8, Fig 5)

@@ -14,11 +14,9 @@ refines:
 - QUESTION-033
 summary: >-
   The promotion condition formerly on [THEORY-133](../theory.d/THEORY-133.md). [THEORY-133](../theory.d/THEORY-133.md) was narrowed and
-  promoted on 2026-10-20 ([ADR-047](../decisions.d/ADR-047.md) v2) as a result inside List and Menzies's
-  difference-making account: a higher-level property that makes a
-  difference is the cause, and its realizer is not, exactly when in some
-  nearest situation the property is realized differently and the effect
-  still occurs. Which systems meet that condition is the open part.
+  promoted on 2026-10-20 as a result inside List and Menzies's difference-making account: a higher-level property that makes a
+  difference is the cause, and its realizer is not, exactly when in some nearest situation the property is realized differently and the
+  effect still occurs. Which systems meet that condition is the open part.
 ---
 
 # QUESTION-213: In which causal systems would the effect still occur had a higher-level property been realized differently, and how would an intervention show it?

@@ -31,11 +31,9 @@ source:
 extends:
 - THEORY-1497
 summary: >-
-  The thesis St John asserts, split from [THEORY-1497](THEORY-1497.md) when the
-  twenty-eighth status review promoted the report of his account
-  ([ADR-065](../decisions.d/ADR-065.md); [ADR-047](../decisions.d/ADR-047.md) kind 1). [THEORY-1497](THEORY-1497.md) holds that he holds it; whether
-  it is true is this entry's question, under the condition [THEORY-1497](THEORY-1497.md)
-  carried, word for word.
+  The thesis St John asserts, split from [THEORY-1497](THEORY-1497.md) when the twenty-eighth status review promoted the report of his account
+  ([ADR-065](../decisions.d/ADR-065.md)). [THEORY-1497](THEORY-1497.md) holds that he holds it; whether it is true is this entry's question, under
+  the condition [THEORY-1497](THEORY-1497.md) carried, word for word.
 ---
 
 # THEORY-1546: Unreciprocated gifts circulate through gratitude

@@ -29,11 +29,9 @@ source:
 extends:
 - THEORY-1481
 summary: >-
-  The thesis the authors assert, split from [THEORY-1481](THEORY-1481.md) when the
-  twenty-fifth status review promoted the report of their argument
-  ([ADR-065](../decisions.d/ADR-065.md); [ADR-047](../decisions.d/ADR-047.md) kind 1). [THEORY-1481](THEORY-1481.md) holds that they argue it;
-  whether it is true is this entry's question, under the condition
-  [THEORY-1481](THEORY-1481.md) carried, word for word.
+  The thesis the authors assert, split from [THEORY-1481](THEORY-1481.md) when the twenty-fifth status review promoted the report of their
+  argument ([ADR-065](../decisions.d/ADR-065.md)). [THEORY-1481](THEORY-1481.md) holds that they argue it; whether it is true is this entry's
+  question, under the condition [THEORY-1481](THEORY-1481.md) carried, word for word.
 ---
 
 # THEORY-1524: PDIA escapes the isomorphic-mimicry trap

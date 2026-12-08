@@ -40,7 +40,7 @@ refines:
 
 ## Why it is a question
 
-[THEORY-478](../theory.d/THEORY-478.md), narrowed and promoted on 2026-10-19 under [ADR-047](../decisions.d/ADR-047.md) v2, makes
+[THEORY-478](../theory.d/THEORY-478.md), narrowed and promoted on 2026-10-19, makes
 a conditional statement. Suppose the diffusion densities' Hellinger
 distances obey a Hölder bound with exponent θ in d_T / t^(1/β), and a
 separation bound once d_T exceeds a multiple of t^(1/β). Then for

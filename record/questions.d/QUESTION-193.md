@@ -17,12 +17,10 @@ refines:
 - QUESTION-039
 summary: >-
   The promotion condition formerly on [THEORY-253](../theory.d/THEORY-253.md). [THEORY-253](../theory.d/THEORY-253.md) was narrowed
-  to what Liu, Liu, Michaud, Gore and Tegmark measured in their Geometry
-  model and promoted on 2026-10-19 ([ADR-047](../decisions.d/ADR-047.md) v3): skills progress together
-  under gradient descent and in sequence under sign descent, with the
-  ratio of onset times saturating at 2, and on a rotated quadratic only
-  when the eigendirections are misaligned with the coordinates. That is
-  simulation. A derivation, and a test on a trained network, are open.
+  to what Liu, Liu, Michaud, Gore and Tegmark measured in their Geometry model and promoted on 2026-10-19: skills progress together
+  under gradient descent and in sequence under sign descent, with the ratio of onset times saturating at 2, and on a rotated
+  quadratic only when the eigendirections are misaligned with the coordinates. That is simulation. A derivation, and a test on a
+  trained network, are open.
 ---
 
 # QUESTION-193: Does sign descent provably delay each weaker skill until the stronger one is learned when a loss's eigendirections are misaligned with the coordinates, and does changing only the optimizer turn a trained network's simultaneous skill onsets into a sequence?

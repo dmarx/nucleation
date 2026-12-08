@@ -27,8 +27,7 @@ refines:
 - QUESTION-114
 summary: >-
   The promotion condition formerly on [THEORY-368](../theory.d/THEORY-368.md). [THEORY-368](../theory.d/THEORY-368.md) was promoted on
-  2026-10-20 ([ADR-047](../decisions.d/ADR-047.md) v3) for what Indyk and Xu's one study measured. An
-  independent replication on their instances, and the same test on natural
+  2026-10-20 for what Indyk and Xu's one study measured. An independent replication on their instances, and the same test on natural
   data with adversarial queries, are open.
 ---
 
