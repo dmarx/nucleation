@@ -41,10 +41,38 @@ experience coming apart, with one kind of evidence following one of them?
   "Just a moment" challenge, 2026-12-08. Stopped. Located lawful copy (PMC1693736) not
   read: Unfetched. Phillips (pp. 15-16) restates it.
 
+- Dwarakanath et al. (LIT-3090): bioRxiv API listed 4 versions; the v1 source.xml
+  https://www.biorxiv.org/content/early/2020/01/30/2020.01.29.924928.source.xml
+  answered 403 Cloudflare challenge, 2026-12-08. One try. Unfetched.
+- Bayne et al. 2024 (LIT-3096): read from the publisher's OA version (CC BY-NC)
+  in AIR, University of Milan
+  (air.unimi.it/bitstream/2434/1057808/2/1-s2.0-S136466132400010X-main.pdf),
+  pp. 454-466 in full. cell.com not tried. Europe PMC search API timed out that morning.
+- Filed: NOTE/THEORY for Phillips (NOTE-tmpc057s, THEORY-tmp8d1h7), Overgaard
+  (NOTE-tmp8bz6h, THEORY-tmplsac6), Canales-Johnson (NOTE-tmpvrlfx,
+  THEORY-tmpdr1tu), Bayne (NOTE-tmpm4hxc, THEORY-tmpbt723); the four LITs Active;
+  LIT-3088 and LIT-3090 Unfetched; three Deferred LITs Phillips quotes
+  (LIT-tmp6nwt0 Azzopardi & Cowey 1998, LIT-tmp6eldj Stoerig & Barth 2001,
+  LIT-tmp90k2a Jannati & Di Lollo 2012); ARG-tmpbbaxq to CLAIM-643; dated notes
+  on QUESTION-048, QUESTION-061, CLAIM-003, CLAIM-039, CLAIM-643, CLAIM-411,
+  CLAIM-1418, THEORY-091, THEORY-094, THEORY-298, LEAD-112; changelog fragment.
+- Checks: scratchpad tools check.py (YAML, title, H1) and quotes.py (quotes against
+  the downloaded text) on every changed file.
+
 ## Next
 
-- File Phillips (NOTE, THEORY, LIT), then fetch the PMC works through Europe PMC.
+- Done for this run; the report goes to the lead.
+- Remains: LIT-3088, LIT-3090 (owner's copies or hosts allowing the client),
+  LIT-3095, Pinto 2017 first-hand, Frässle 2014, wider search, architectural kind.
 
 ## Choices made
 
-(none yet)
+- Persaud et al. 2011 left untouched (subscription; not looked for, as briefed).
+- CLAIM-643 (not in the lead's advances) given the corroborates edges and the ARG,
+  since it is the claim whose defeater the lead's cases would meet.
+- One ARG with four grounds rather than four ARGs: each reading supports one limb
+  of the same claim in the same way (ADR-061 allows one verdict filed once).
+- No ARG to THEORY-091/094/298 or QUESTIONs: an ARG concludes only a CLAIM or TERM;
+  those judgements are in dated notes.
+- Excuses for new in-force entries (Read NOTEs, Active LITs) omitted, as in the
+  first run's filings.
