@@ -118,3 +118,37 @@ stable alone; the stated model, an accumulator that does not correct for
 its selection, has no threshold. So A11's model is an instance of this claim
 only with that condition added. Bearing: an application, qualified. The
 claim is unchanged.
+
+## Note of 2026-12-08: the exchange "Academic Research on Prisons", A3 §4
+
+A3 §4 of the exchange "Academic Research on Prisons" (ChatGPT, 2026-12-08)
+reinterprets this claim's model for institutions, as "an illustrative
+adaptation": a_t "accumulated institutional authority", m_t "the prevailing
+interpretation of the need for that institution", β "the effect of
+perceived necessity on authority", γ "the effect of authority on perceived
+necessity". It states this claim's condition with its assumptions: "Under
+the nonnegative coupling and stability assumptions specified in the record,
+amplification occurs when", in its notation, βγ > (1 − α)(1 − δ), and its widget, at α = δ =
+0.60, shows the threshold 0.160. A labels it hypothetical: "Parameters are
+hypothetical, not estimates from prison or advertising data." Its reading,
+"neither process needs to be independently unstable. Their coupling can
+generate the instability", is this claim's "only the loop can do it".
+
+Recomputed (python3 -I, numpy): (1 − 0.6)(1 − 0.6) = 0.16, so 0.160 is
+correct. With α = δ the leading eigenvalue is 0.6 + √(βγ): β = γ = 0.5 gives
+1.100 (amplifies); β = 0.3, γ = 0.5 gives 0.987 (does not); βγ = 0.16 gives
+exactly 1.
+
+    import numpy as np
+    a = d = 0.6
+    for b, g in [(0.5, 0.5), (0.3, 0.5), (0.4, 0.4), (0.2, 0.8)]:
+        lam = max(abs(np.linalg.eigvals(np.array([[a, b], [g, d]]))))
+        print(b, g, b * g, round(lam, 4), round(0.6 + np.sqrt(b * g), 4))
+
+The application is illustrative, A's, and hypothetical, and gives no reason
+that γ is nonnegative for an institution's authority and the perceived need
+for it, or that a linearization about a symmetric state applies to prisons,
+the conditions this claim's defeater sets. Bearing: an application,
+correct as mathematics and untested as a model of institutions. The
+claim is unchanged. The wording of this note is the assistant's (Claude, in
+this session).

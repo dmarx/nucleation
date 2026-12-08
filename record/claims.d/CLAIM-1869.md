@@ -97,3 +97,34 @@ and outlets ([THEORY-850](../theory.d/THEORY-850.md), [THEORY-852](../theory.d/T
 censored or uncompensated: "The creator is not necessarily being censored,
 coerced into speech or deprived of compensation. Instead, the social
 efficacy of their activity is being partly governed on their behalf."
+
+## Note of 2026-12-08: the exchange "Academic Research on Prisons", A3 §2
+
+A3 §2 of the exchange "Academic Research on Prisons" (ChatGPT, 2026-12-08)
+quotes this claim accurately, as identifying "a separation between the
+production of social authority and the governance of its exercise", and
+carries it to prison privatization at the owner's U3: "Political
+communities collectively constitute the authority to enforce laws. A
+commercial entity receives a delegation of some of that authority and can
+convert its exercise into private revenue." The revenue then supports
+capabilities "that potentially influence subsequent delegations of
+authority". A calls it "the commercialization of the exercise of socially
+constituted power". It does not mention that this claim is Proposed in §2,
+and concedes it in general in §8.
+
+The application does not keep this claim's structure. Here the alienated
+party is the creator, whose own work generates the conferral, and what is
+appropriated is "the creator's capacity to confer influence". In A3 the
+party in that place is either the polity, which does grant (TERM-101), by
+delegation, so that nothing of its conferral is alienated unless the
+delegation outruns its maintained relation; or the confined person, who
+contributes causally and is compelled. CASE-tmpr0hf2 files the second as a
+boundary case: under TERM-103 conferral runs from "an intervention available
+to" the one who confers, and confinement is not the confined person's
+intervention, so whether the person confers or is simply extracted from is
+open. On the extraction reading the case tells against the application as
+stated, and the claim's scope stays with conferral its producer could have
+withheld. The revenue-to-later-delegation loop A adds is CLAIM-445's
+political-institutional feedback, not this claim. No change to this claim
+is proposed. The wording of this note is the assistant's (Claude, in this
+session).

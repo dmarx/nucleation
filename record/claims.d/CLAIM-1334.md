@@ -152,3 +152,26 @@ design response to the problem identified in" this claim: "It separates
 the capacity to make something visible from the authority to determine
 what follows from its visibility" ([CLAIM-1429](CLAIM-1429.md), A's). That is an
 analogy, and it holds at the level of a record's entries only; no edge.
+
+## Note of 2026-12-08: the exchange "Academic Research on Prisons", A1 §2 and A2 §2
+
+A new instance, filed as CASE-tmptk933 (which `illustrates` this claim):
+per-diem private prisons in Mississippi, as A reports Mukherjee (2021),
+unread (LIT-tmpbs0tl). People held in them served about 90 more days,
+erasing about half the savings of contracting, with "No clear change" in
+recidivism, and "The additional time served was associated with higher
+rates of disciplinary violations, which can affect eligibility for early
+release." A2 §2 reads the study as adding to Hart, Shleifer and Vishny
+"the amount of incarceration actually provided". The wording is A's
+(ChatGPT, at A1 and A2 of the exchange "Academic Research on Prisons").
+
+The assistant's reading (Claude, in this session): it is this claim's
+second safeguard missing in a literal form. Under a per-diem contract
+the quantity the operator is paid for is days held, and a conduct
+violation recorded inside its own facility is an input to that quantity,
+so the operator holds both the authority to pursue the measured outcome
+and part of the authority to define it. The step that the operator's own
+staff record the violations is not in A's text and waits on the reading.
+It needs no bad faith, as A says ("It does not, however, establish that
+every disciplinary violation was deliberately manufactured for profit");
+CLAIM-1287 is the record's reason. No change to this claim is proposed.
