@@ -205,10 +205,10 @@ this claim does not describe: flow-regulation, the capacity to enter,
 sustain, interrupt and recover fluent coordination ([CLAIM-1075](CLAIM-1075.md),
 Proposed). The claim is unchanged.
 
-## Note of 2026-12-08: the second batch of flow readings (LEAD-054)
+## Note of 2026-12-08: the second batch of flow readings ([LEAD-054](../leads.d/LEAD-054.md))
 
-Background, with no edge. Vargas et al. (THEORY-tmpjr4yu) and Ilies et al.
-(THEORY-tmp6oh2g) sample flow at work, where the longer-run stake is
+Background, with no edge. Vargas et al. ([THEORY-tmpjr4yu](../theory.d/THEORY-tmpjr4yu.md)) and Ilies et al.
+([THEORY-tmp6oh2g](../theory.d/THEORY-tmp6oh2g.md)) sample flow at work, where the longer-run stake is
 present by design; neither measures whether any interest is overridden, so
 neither tests this conjecture. Ilies et al.'s flow is the challenge-skill
 quadrant, which they call "the conditions that facilitate flow, rather than

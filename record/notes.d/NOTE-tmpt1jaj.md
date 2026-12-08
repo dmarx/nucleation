@@ -104,28 +104,28 @@ and absorbing than usual for them, they also call themselves happier; but
 ## Connections
 
 It cites Nakamura and Csikszentmihalyi's "The concept of flow" (its
-reference 50; the record's LIT-914, unread) for flow's association with
-positive mood, and Csikszentmihalyi and LeFevre (1989; LIT-3063) for flow
+reference 50; the record's [LIT-914](../literature.d/LIT-914.md), unread) for flow's association with
+positive mood, and Csikszentmihalyi and LeFevre (1989; [LIT-3063](../literature.d/LIT-3063.md)) for flow
 at work. It does not cite Engeser and Baumann or Rheinberg et al.
-(THEORY-2208, THEORY-2207), whose within-person correlations of .31 and
+([THEORY-2208](../theory.d/THEORY-2208.md), [THEORY-2207](../theory.d/THEORY-2207.md)), whose within-person correlations of .31 and
 .30 are smaller, with flow scales that have no enjoyment item.
 
 ## Bearing on the record
 
-- **CLAIM-441, exit 3** (the positivity comes after the episode). The
+- **[CLAIM-441](../claims.d/CLAIM-441.md), exit 3** (the positivity comes after the episode). The
   study reports flow and affect within the same episode, in a sample
   independent of the Potsdam one. Their strong association at the moment
   is what exit 3 says is absent. But it measures nothing later, so it
   cannot tell concurrent positivity from positivity that also follows;
   and the association is partly built in, since the flow score contains
   "I enjoy doing this activity" and was always asked just before
-  happiness. It corroborates CLAIM-872 weakly, as ARG-tmpxp12w argues.
-- **CLAIM-441, exit 1, and CLAIM-433** (which valence). It does not
+  happiness. It corroborates [CLAIM-872](../claims.d/CLAIM-872.md) weakly, as [ARG-tmpxp12w](../arguments.d/ARG-tmpxp12w.md) argues.
+- **[CLAIM-441](../claims.d/CLAIM-441.md), exit 1, and [CLAIM-433](../claims.d/CLAIM-433.md)** (which valence). It does not
   separate intrinsic pleasantness from goal-conduciveness valence: the
   happiness items are general, and the enjoyment item in the flow score is
   itself a liking report. If anything, it makes a flow score's correlation
   with affect harder to read, because liking is inside the flow measure.
-- **CLAIM-440.** Background only: the sampled activities are all work
+- **[CLAIM-440](../claims.d/CLAIM-440.md).** Background only: the sampled activities are all work
   tasks, so goals are present, but no item measures progress or conflict.
 
 ## Limitations

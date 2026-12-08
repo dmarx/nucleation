@@ -28,10 +28,10 @@ date: '2026-12-08'
 source:
 - LIT-tmpm6wo3
 summary: >-
-  Ilies et al. (2016/2017), LIT-tmpm6wo3, read in NOTE-tmpsylui as the
-  stand-in for Fullagar and Kelloway (LIT-3072). Positive affect follows
+  Ilies et al. (2016/2017), [LIT-tmpm6wo3](../literature.d/LIT-tmpm6wo3.md), read in [NOTE-tmpsylui](../notes.d/NOTE-tmpsylui.md) as the
+  stand-in for Fullagar and Kelloway ([LIT-3072](../literature.d/LIT-3072.md)). Positive affect follows
   flow at the end of the day, a little, and a third of the effect runs
-  through felt competence. It bears on CLAIM-441's third exit without
+  through felt competence. It bears on [CLAIM-441](../claims.d/CLAIM-441.md)'s third exit without
   deciding it, since affect was not measured during flow, and on its first,
   where the competence path leans against flow's positivity being intrinsic
   pleasantness alone. No edge is written: it neither corroborates nor tells
@@ -45,7 +45,7 @@ summary: >-
 
 Remus Ilies, David Wagner, Kelly Wilson, Lucia Ceja, Michael Johnson, Scott
 DeRue and Dan Ilgen (2016), *Applied Psychology* 66(1): 3-24,
-LIT-tmpm6wo3, read in NOTE-tmpsylui.
+[LIT-tmpm6wo3](../literature.d/LIT-tmpm6wo3.md), read in [NOTE-tmpsylui](../notes.d/NOTE-tmpsylui.md).
 
 ## What was actually shown
 
@@ -64,8 +64,8 @@ autonomy (self-determination theory joined to flow theory).
 
 ## Where it bears
 
-On CLAIM-441's third exit: it finds positive affect after flow but did not
+On [CLAIM-441](../claims.d/CLAIM-441.md)'s third exit: it finds positive affect after flow but did not
 measure affect during it, so it cannot show the positivity is only after.
 On the first exit: the part of the effect carried by felt success at the
 task is a goal-conduciveness route, which leans against flow's positivity
-being intrinsic pleasantness alone (NOTE-tmpsylui, "Bearing on the record").
+being intrinsic pleasantness alone ([NOTE-tmpsylui](../notes.d/NOTE-tmpsylui.md), "Bearing on the record").

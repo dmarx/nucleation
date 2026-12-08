@@ -96,32 +96,32 @@ that runs through feeling successful and effective at the task.
 
 ## Connections
 
-It reports Fullagar and Kelloway (2009; LIT-3072) as finding, "At the
+It reports Fullagar and Kelloway (2009; [LIT-3072](../literature.d/LIT-3072.md)) as finding, "At the
 daily level of analysis, … that employees who experienced higher levels of
 flow also reported being more alert, happy, involved, excited", and
 Demerouti, Bakker, Sonnentag and Fullagar (2012) as finding that flow
 "influences positive affect right after the flow experience" and spills
 over into off-job time; neither is read here, and neither is registered,
 since the filing does not rely on them. It reports Csikszentmihalyi and
-LeFevre (1989; LIT-3063) for happier, more cheerful reports among those
+LeFevre (1989; [LIT-3063](../literature.d/LIT-3063.md)) for happier, more cheerful reports among those
 more often in flow. It does not restate Fullagar and Kelloway's
 cross-lagged test, so it stands in for the question that study addresses,
 affect after flow, and not for its result.
 
 ## Bearing on the record
 
-- **CLAIM-441, exit 3** (the positivity comes after the episode). It
+- **[CLAIM-441](../claims.d/CLAIM-441.md), exit 3** (the positivity comes after the episode). It
   shows positive affect after flow, at the end of the day, which exit 3
   predicts. It does not show the positivity is absent during flow, which
   exit 3 also needs: no affect was measured at the momentary reports. So it
-  neither supports exit 3 against CLAIM-872 nor tells against it; it is
+  neither supports exit 3 against [CLAIM-872](../claims.d/CLAIM-872.md) nor tells against it; it is
   compatible with positivity during flow that lingers, the reading that
-  CLAIM-872's "what it does not say" leaves open. The effect is small (2
+  [CLAIM-872](../claims.d/CLAIM-872.md)'s "what it does not say" leaves open. The effect is small (2
   per cent of within-person variance) and prior affect is not controlled.
-  Engeser and Baumann (THEORY-2208), with prior valence controlled, found
+  Engeser and Baumann ([THEORY-2208](../theory.d/THEORY-2208.md)), with prior valence controlled, found
   no lagged effect two hours on; the two are not in conflict, since Ilies
   et al. test a day aggregate without that control.
-- **CLAIM-441, exit 1, and CLAIM-433** (which valence). The one result here
+- **[CLAIM-441](../claims.d/CLAIM-441.md), exit 1, and [CLAIM-433](../claims.d/CLAIM-433.md)** (which valence). The one result here
   that bears on which valence: a third of the flow-to-affect effect runs
   through felt competence, "How successful do you feel", which is a report
   of progress toward the task's goal, the stuff of goal-conduciveness
@@ -130,9 +130,9 @@ affect after flow, and not for its result.
   outcome is later and general positive affect (PANAS: "interested",
   "excited", "determined"), not valence during flow, and two-thirds of the
   effect is not carried by competence or autonomy.
-- **CLAIM-440.** Background: felt success during flow is a report that
+- **[CLAIM-440](../claims.d/CLAIM-440.md).** Background: felt success during flow is a report that
   the course in hand is going well. Whether that requires a contested pair
-  is CLAIM-441's second exit, which nothing here measures.
+  is [CLAIM-441](../claims.d/CLAIM-441.md)'s second exit, which nothing here measures.
 
 ## Limitations
 

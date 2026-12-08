@@ -93,14 +93,14 @@ The two studies appear to report one Potsdam sample, so they are one
 piece of evidence, not two. The unread studies the search registered
 (Tavares et al., [LIT-3068](../literature.d/LIT-3068.md), among them) could add independent samples.
 
-## Note of 2026-12-08: a third in-episode report, and affect after flow (LEAD-054)
+## Note of 2026-12-08: a third in-episode report, and affect after flow ([LEAD-054](../leads.d/LEAD-054.md))
 
-Vargas et al. (THEORY-tmpjr4yu) is a third in-episode report and the first
+Vargas et al. ([THEORY-tmpjr4yu](../theory.d/THEORY-tmpjr4yu.md)) is a third in-episode report and the first
 from a sample other than Potsdam's: within persons momentary flow predicts
 momentary happiness (b = 0.61). It is written as corroborating this claim,
 weakly, since its flow score includes "I enjoy doing this activity" and was
-always asked first (ARG-tmpxp12w). On "That nothing follows flow": Ilies et
-al. (THEORY-tmp6oh2g), the stand-in for Fullagar and Kelloway (LIT-3072,
+always asked first ([ARG-tmpxp12w](../arguments.d/ARG-tmpxp12w.md)). On "That nothing follows flow": Ilies et
+al. ([THEORY-tmp6oh2g](../theory.d/THEORY-tmp6oh2g.md)), the stand-in for Fullagar and Kelloway ([LIT-3072](../literature.d/LIT-3072.md),
 Unavailable), find end-of-day positive affect higher on days with more flow
 (b = .12, 2 per cent of within-person variance), with no affect measured at
 the flow reports and no control for earlier affect. That is not the second

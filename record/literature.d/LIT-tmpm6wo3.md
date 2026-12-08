@@ -1,8 +1,8 @@
 ---
 status: Active
 status_note: >-
-  read in full 2026-12-08 (NOTE-tmpsylui), as a stand-in for Fullagar and
-  Kelloway (LIT-3072), which has no lawful copy. Flow, coded from
+  read in full 2026-12-08 ([NOTE-tmpsylui](../notes.d/NOTE-tmpsylui.md)), as a stand-in for Fullagar and
+  Kelloway ([LIT-3072](LIT-3072.md)), which has no lawful copy. Flow, coded from
   above-average challenge with above-average skill at three momentary
   reports a workday, predicts positive affect and job satisfaction reported
   at the end of the day (standardized b = .12 and .15), partly through felt
@@ -53,7 +53,7 @@ summary: >-
   the variance), a third of the affect effect running through felt
   competence and autonomy. Affect was measured only at the end of the day.
   Here as the stand-in for Fullagar and Kelloway's lagged result, for
-  CLAIM-441's third exit and its first.
+  [CLAIM-441](../claims.d/CLAIM-441.md)'s third exit and its first.
 ---
 <!-- inactive-ok-file: CLAIM-441 — Proposed; the claim this reading bears on -->
 
@@ -80,7 +80,7 @@ DeRue and Dan Ilgen (2016). *Applied Psychology: An International Review*
 ## Standing in the record
 
 Registered on 2026-12-08 as a stand-in for Fullagar and Kelloway
-(LIT-3072), whose cross-lagged result it is nearest to; it restates
-neither their sample nor their concurrent correlation (NOTE-tmpsylui,
-Connections). It bears on CLAIM-441's third exit, as a report of affect
+([LIT-3072](LIT-3072.md)), whose cross-lagged result it is nearest to; it restates
+neither their sample nor their concurrent correlation ([NOTE-tmpsylui](../notes.d/NOTE-tmpsylui.md),
+Connections). It bears on [CLAIM-441](../claims.d/CLAIM-441.md)'s third exit, as a report of affect
 after flow, and on its first, through the competence path.

@@ -540,12 +540,12 @@ calls absent. The change waits on the owner. A20 also proposes measuring
 experienced valence, goal-conduciveness, control precedence, persistence
 and latent disagreement apart; that is a design, not filed here.
 
-## Note of 2026-12-08: the flow objection, after a second batch of readings (LEAD-054)
+## Note of 2026-12-08: the flow objection, after a second batch of readings ([LEAD-054](../leads.d/LEAD-054.md))
 
-CLAIM-441's third exit stays unsupported: Vargas et al. (THEORY-tmpjr4yu)
+[CLAIM-441](CLAIM-441.md)'s third exit stays unsupported: Vargas et al. ([THEORY-tmpjr4yu](../theory.d/THEORY-tmpjr4yu.md))
 add a concurrent flow-happiness association in an independent sample,
-weakly (ARG-tmpxp12w). One result bears on the first exit and so on this
-claim: in Ilies et al. (THEORY-tmp6oh2g), a third of flow's effect on
+weakly ([ARG-tmpxp12w](../arguments.d/ARG-tmpxp12w.md)). One result bears on the first exit and so on this
+claim: in Ilies et al. ([THEORY-tmp6oh2g](../theory.d/THEORY-tmp6oh2g.md)), a third of flow's effect on
 positive affect after work runs through felt competence at the task ("How
 successful do you feel"), a report that the course in hand is going well.
 That is the shape of goal-conduciveness valence, and it leans against

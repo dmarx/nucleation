@@ -34,13 +34,13 @@ corroborates:
 - CLAIM-872
 - CLAIM-441
 summary: >-
-  Vargas et al. (2025), LIT-3067, read in NOTE-tmpt1jaj. An experience-sampling
+  Vargas et al. (2025), [LIT-3067](../literature.d/LIT-3067.md), read in [NOTE-tmpt1jaj](../notes.d/NOTE-tmpt1jaj.md). An experience-sampling
   study at work, independent of the Potsdam sample, that reports flow and
   happiness at the same moment and finds them strongly associated within
-  persons. It corroborates CLAIM-872's finding that what positivity flow has is
+  persons. It corroborates [CLAIM-872](../claims.d/CLAIM-872.md)'s finding that what positivity flow has is
   during the episode, but weakly: its flow score includes "I enjoy doing this
   activity", flow was always asked first, and nothing later was measured
-  (ARG-tmpxp12w). It does not separate intrinsic pleasantness from
+  ([ARG-tmpxp12w](../arguments.d/ARG-tmpxp12w.md)). It does not separate intrinsic pleasantness from
   goal-conduciveness valence.
 ---
 <!-- inactive-ok-file: CLAIM-872 CLAIM-441 ARG-tmpxp12w — Proposed or new; the claims this reading bears on and the support judgement filed with it -->
@@ -51,7 +51,7 @@ summary: >-
 
 Ricardo J. Vargas, Osvaldo Santos, Mónica Fialho, Joana Costa, Nicole
 Eifler, Pedro Marques-Quinteiro and Luís Curral (2025), PsyArXiv preprint,
-LIT-3067, read in NOTE-tmpt1jaj.
+[LIT-3067](../literature.d/LIT-3067.md), read in [NOTE-tmpt1jaj](../notes.d/NOTE-tmpt1jaj.md).
 
 ## What was actually shown
 
@@ -73,9 +73,9 @@ and is "theoretically more related with a eudaimonic perspective" (Discussion).
 
 ## Where it bears
 
-On CLAIM-441's third exit, through CLAIM-872: a concurrent association of
+On [CLAIM-441](../claims.d/CLAIM-441.md)'s third exit, through [CLAIM-872](../claims.d/CLAIM-872.md): a concurrent association of
 flow with happiness is what the exit says is absent, so this is a third
 in-episode report against it, from a sample independent of the Potsdam one.
-It is weak evidence for the reasons ARG-tmpxp12w gives: the enjoyment item
+It is weak evidence for the reasons [ARG-tmpxp12w](../arguments.d/ARG-tmpxp12w.md) gives: the enjoyment item
 in the flow score, the fixed item order, and no later measure. On exit 1 it
 is silent.
