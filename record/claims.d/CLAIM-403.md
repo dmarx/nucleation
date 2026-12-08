@@ -344,3 +344,15 @@ expertise still exists. What changes is the relationship between that
 knowledge and the processes governing the distribution of advertisements.
 This is a distinction between **distributed knowledge and distributed
 epistemic authority**." Filed as [CLAIM-1921](CLAIM-1921.md).
+
+## Note of 2026-12-08: Applebaum, read
+
+Applebaum 2021 ([LIT-tmptk6qe](../literature.d/LIT-tmptk6qe.md), [NOTE-tmp3q88g](../notes.d/NOTE-tmp3q88g.md)), read for [LEAD-130](../leads.d/LEAD-130.md),
+restates Dotson's contributory injustice as "the persistent deference to
+dominant hermeneutical resources that prevents the proper uptake of the
+resources that the oppressed have developed" (p. 66). That is a failure at
+this ladder's later stages, uptake and the contributor's part in revising
+the standards of uptake, with admission granted: the marginalized are
+present and speak, and what they offer does not move the shared
+resources. A parallel at the level of a community, at second hand for
+Dotson 2012 ([LIT-2261](../literature.d/LIT-2261.md), Unavailable); no relation written. No status change.

@@ -36,6 +36,7 @@ summary: >-
   are [TERM-123](../terms.d/TERM-123.md) and [TERM-124](../terms.d/TERM-124.md). The wording is the assistant's
   (Claude, in this session); adopting it is the owner's call.
 ---
+<!-- inactive-ok-file: THEORY-tmppez48 — Proposed; filed by the readings run of 2026-12-08 -->
 <!-- inactive-ok-file: TERM-124 — filed with this question, Proposed -->
 <!-- inactive-ok-file: CLAIM-670 CLAIM-603 CLAIM-624 — Proposed; the record's nearest entries, cited with their standing -->
 
@@ -210,3 +211,22 @@ as revelation); identification of an implicit contract by perturbation
 rather than routine behaviour ([CLAIM-1219](../claims.d/CLAIM-1219.md)); and the regulatory surplus
 whose capture is a candidate mechanism of exploitation ([CLAIM-1244](../claims.d/CLAIM-1244.md)).
 The question stays Open.
+
+## Note of 2026-12-08: Applebaum, read, for the unread Berenstain
+
+[LEAD-130](../leads.d/LEAD-130.md) asked whether Berenstain's "Epistemic Exploitation" ([LIT-2264](../literature.d/LIT-2264.md))
+draws this question's distinction before the record did. It could not be
+read (Unfetched; its LIT says why). Applebaum 2021 ([LIT-tmptk6qe](../literature.d/LIT-tmptk6qe.md),
+[NOTE-tmp3q88g](../notes.d/NOTE-tmp3q88g.md), [THEORY-tmppez48](../theory.d/THEORY-tmppez48.md)), read as a neighbour, restates it: "the
+unremunerated labor that the marginalized are expected to provide" to
+educate the privileged, met by a "default skepticism" that "keeps the rules
+of the game in dominantly situated knowers' hands" (p. 69). On that
+restatement Berenstain does not separate exploitation from dependence or
+domination (part 1) and declares no standard (part 2). What it offers part
+1 is a candidate mark: benefit to one party together with that party's
+control of the terms, which joins [CLAIM-690](../claims.d/CLAIM-690.md)'s control criterion for
+domination to a benefit condition. That is a hypothesis for a test, not a
+test. Part 3 is untouched: the paper asks educators to question
+themselves and names no bearer of a remedy. Relation written: bears_on
+from [THEORY-tmppez48](../theory.d/THEORY-tmppez48.md). Whether Berenstain's own text says what makes the
+labour exploitation rather than merely unpaid stays open until it is read.

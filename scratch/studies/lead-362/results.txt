@@ -1,0 +1,78 @@
+Theorem 25 sufficient n (tau=0.05, beta=0.05) and the four O-forms
+B m n_thm25 n0 n1 n/record n/sm n/neurips n/derived
+10 1e+03 6.936e+07 6.936e+07 3.473e+09 1751 1751 2408 1751
+10 1e+06 1.118e+08 1.118e+08 6.720e+09 1663 1663 2180 1663
+10 1e+09 1.542e+08 1.542e+08 1.059e+10 1626 1626 2071 1626
+10 1e+12 1.967e+08 1.967e+08 1.501e+10 1606 1606 2004 1606
+100 1e+03 6.936e+08 6.936e+08 1.098e+10 1751 1751 7614 4875
+100 1e+06 1.118e+09 1.118e+09 2.125e+10 1663 1663 6893 3736
+100 1e+09 1.542e+09 1.542e+09 3.350e+10 1626 1626 6549 3145
+100 1e+12 1.967e+09 1.967e+09 4.746e+10 1606 1606 6338 2769
+1000 1e+03 6.936e+09 6.936e+09 3.473e+10 1751 3934 24078 15417
+1000 1e+06 1.118e+10 1.118e+10 6.720e+10 1663 2867 21798 11814
+1000 1e+09 1.542e+10 1.542e+10 1.059e+11 1626 2360 20711 9947
+1000 1e+12 1.967e+10 1.967e+10 1.501e+11 1606 2051 20042 8756
+
+n1 / form at B = 10^6, tau = 0.05, beta = 0.05, as m grows (bounded ratio: the O-form holds; growing ratio: it does not)
+m n1/record n1/sm n1/neurips n1/derived
+1e+06 3854 17235 131022 71009
+1e+09 3625 16213 142258 68322
+1e+12 3500 15654 152937 66816
+1e+18 3367 15058 172289 65182
+1e+30 3254 14552 204862 63768
+1e+60 3165 14154 266792 62637
+
+Lemma 24's constant 80: largest tau*beta for which it suffices
+tau=0.1: tau*beta <= 3.83e-14
+tau=0.01: tau*beta <= 5.79e-15
+tau=0.001: tau*beta <= 1.43e-15
+In Theorem 25 Lemma 24 is applied at tau/8, beta/(2m); m needed for constant 80 at tau=beta=0.05:
+  m >= 3.70e+10
+Ratio n_required(NS15 route)/n1 at Theorem 25's parameters:
+  m=1e+03: ratio 1.083; NS15 side condition n >= 2.001e+08 vs n1(B=1) 1.098e+09
+  m=1e+06: ratio 1.035; NS15 side condition n >= 2.599e+08 vs n1(B=1) 2.125e+09
+  m=1e+12: ratio 0.993; NS15 side condition n >= 3.795e+08 vs n1(B=1) 4.746e+09
+
+Theorem 25 noise union (claimed <= beta/2 = 0.025):
+  B=10, m=1e+03: 1.595e-07
+  B=1000, m=1e+06: 1.566e-10
+
+STOC Theorem 10 via Lemma 31, before rescaling (need first <= beta/2, delta term <= beta/4); n at the theorem's minimum
+tau beta ell first_exact first_lemma30 delta_term
+0.2 0.1 1 1.97e-04 1.37e-04 7.20e-08
+0.2 0.1 2 1.85e-04 1.05e-04 1.57e-06
+0.2 0.1 5 2.26e-03 2.26e-03 3.90e-17
+0.1 0.05 1 1.21e-05 9.38e-06 6.19e-23
+0.1 0.05 2 4.43e-06 2.77e-06 2.66e-16
+0.1 0.05 5 1.79e-05 8.77e-06 1.79e-14
+0.1 0.05 10 3.44e-04 3.44e-04 2.27e-39
+0.05 0.01 1 1.30e-07 1.09e-07 1.18e-76
+0.05 0.01 2 1.66e-08 1.17e-08 7.56e-61
+0.05 0.01 10 1.26e-07 4.69e-08 5.35e-36
+0.05 0.01 20 1.10e-05 1.10e-05 7.09e-106
+
+STOC Lemma 30 (M_k <= p^k + (k ln n + 1)(k/n)^k) against the exact binomial moment and a Monte Carlo estimate (2e6 draws, seed 0)
+n p k k/(np) exact MC lemma30 exact/lemma30
+1107 0.2 15 0.068 4.7256e-11 4.7275e-11 3.2768e-11 1.442
+1107 0.5 15 0.027 3.3516e-05 3.3516e-05 3.0518e-05 1.098
+200 0.05 15 1.500 1.2364e-17 1.2134e-17 1.0755e-15 0.011
+100 0.5 5 0.100 3.4422e-02 3.4420e-02 3.1258e-02 1.101
+50 0.02 40 40.000 2.6108e-34 4.0310e-38 2.0933e-02 0.000
+
+Thm 25 sufficient n vs fresh data per query (tau=0.05, beta=0.05)
+B m n_thm25 n_fresh ratio
+1 1e+03 6.94e+06 2.12e+06 3.27
+1 1e+04 8.35e+06 2.58e+07 0.32
+1 1e+05 9.77e+06 3.04e+08 0.03
+1 1e+06 1.12e+07 3.50e+09 0.00
+1 1e+09 1.54e+07 4.88e+12 0.00
+10 1e+03 6.94e+07 2.12e+06 32.73
+10 1e+04 8.35e+07 2.58e+07 3.24
+10 1e+05 9.77e+07 3.04e+08 0.32
+10 1e+06 1.12e+08 3.50e+09 0.03
+10 1e+09 1.54e+08 4.88e+12 0.00
+100 1e+03 6.94e+08 2.12e+06 327.29
+100 1e+04 8.35e+08 2.58e+07 32.37
+100 1e+05 9.77e+08 3.04e+08 3.21
+100 1e+06 1.12e+09 3.50e+09 0.32
+100 1e+09 1.54e+09 4.88e+12 0.00

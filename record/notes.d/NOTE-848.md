@@ -171,3 +171,12 @@ motivating failure.
   chosen model or partition, by Theorem 2's generality, with a usable
   max-information bound. The SM says Theorem 2 holds for any discrete
   output but bounds max-information only through differential privacy.
+
+## Note of 2026-12-08: Dwork et al. (2015), the STOC and NeurIPS companion papers, read
+
+The deferred proofs are read ([NOTE-tmpqes1d](NOTE-tmpqes1d.md), [NOTE-tmpojvg0](NOTE-tmpojvg0.md)). One
+transcription in this note is corrected: Theorem 11's bound is printed on
+p. 7 as O(ln(m/β)/τ²)·min{B, √(B ln(m/β)/τ)}, with τ under the root, not
+√(B ln(m/β))/τ as written above, and the paper's own n0 and n1 give
+√(B ln(m/(τβ))) ([CASE-tmp0g74f](../cases.d/CASE-tmp0g74f.md)). The statement of Theorem 8 here (ln(8/β))
+is the one the STOC proof supports; the STOC v3 statement has ln(4/β).

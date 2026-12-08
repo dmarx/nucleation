@@ -201,3 +201,25 @@ promotion.
 The decisive study would put Brascamp et al.'s display in front of Kapoor
 et al.'s arrays. The search found none (scratch/studies/lead-112/search.md).
 Frässle et al. 2014 is still unread. No status change.
+
+## Note of 2026-12-08: Canales-Johnson et al., read
+
+<!-- inactive-ok-block: THEORY-tmpdr1tu — Proposed, Deferred, Unfetched or new; readings, registrations and the argument of the lead's run of 2026-12-08 -->
+
+Canales-Johnson et al. 2023 ([LIT-3092](../literature.d/LIT-3092.md), [NOTE-tmpvrlfx](../notes.d/NOTE-tmpvrlfx.md), [THEORY-tmpdr1tu](THEORY-tmpdr1tu.md))
+contrast report and passive viewing of a bistable plaid, with percepts
+read from eye movements. A front-to-back information measure follows the
+percept in both; frontal differentiation and frontal theta only with
+report. The authors state this account's diagnosis in their own words:
+the design is "a so-called 'no-report paradigm' and not the stricter
+'no-cognition paradigm'", and "We cannot and did not control what
+observers were doing during passive viewing".
+
+Bearing: supports the diagnosis as a field's own caveat, not as a
+demonstration that the confound operates. The measure that survives
+removing report is the one that would also carry percept-aligned thought,
+and nothing in the design removes it. Scalp EEG and a two-percept
+integration contrast, not percept-specific prefrontal content recorded
+intracranially with switches inconspicuous, so the promote_when is not
+met. Dwarakanath et al. ([LIT-3090](../literature.d/LIT-3090.md)), the intracranial companion to Kapoor
+et al., could not be fetched. No relation is written; no status change.
