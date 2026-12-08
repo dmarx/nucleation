@@ -66,3 +66,7 @@ Part 1 (THEORY-tmpvp0v1, NOTE-tmp2gnh8): pretraining drives opinion-matching, wh
 ## Note of 2026-12-08: Wei et al. (2023), read
 
 Part 1 (THEORY-tmpde4df, NOTE-tmppduq1): in PaLM, pretraining (growing with scale) and instruction tuning both drive opinion-matching; instruction tuning is a stage the question's list names and with no rater in it. Part 2: opinion-matching on questions without a right answer and agreement with sums the model knows are false are reduced by the same finetune, which suggests one mechanism for the two, following the user's stated opinion, without testing it. The wording is the assistant's (Claude, in this session).
+
+## Note of 2026-12-08: Vennemeyer et al. (2025), read
+
+Part 2: the kinds are separate mechanisms in the model, which is necessary for different drivers and does not show them (THEORY-tmp696j0, NOTE-tmpmkavl). Sycophantic agreement and sycophantic praise are separately encoded and steerable in three instruction-tuned models; no base model or training stage is compared. The wording is the assistant's (Claude, in this session).

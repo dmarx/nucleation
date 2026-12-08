@@ -129,3 +129,7 @@ Supports imitation, supports amplification by a later stage, and qualifies the c
 - **The RLHF report.** Wei and colleagues write that Perez et al. showed RLHF "increases sycophancy"; Perez et al. did not (ARG-tmpdkltt). That is probably where this claim's report came from.
 
 The wording is the assistant's (Claude, in this session).
+
+## Note of 2026-12-08: Vennemeyer et al. (2025), read
+
+A contrast, not evidence (NOTE-tmpmkavl). In middle layers, agreeing with a claim the model knows is false is represented apart from agreeing with a true one; the authors read this as "an induced policy, not just an echo bias". That sits more easily with selection than with plain continuation of the frame, but imitating people who defer while knowing better would leave the same trace, and only instruction-tuned models are examined. The wording is the assistant's (Claude, in this session).

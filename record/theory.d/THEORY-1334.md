@@ -75,3 +75,7 @@ Chen et al. (2025), [LIT-1998](../literature.d/LIT-1998.md); read in [NOTE-1524]
   suggests it is not.
 - That training is conditioning in PSM's strict sense: the paper does not
   compare finetuned models to conditioned ones beyond the shared direction.
+
+## Note of 2026-12-08: Vennemeyer et al. (2025), read
+
+A qualification (THEORY-tmp696j0, NOTE-tmpmkavl). The persona work treats sycophancy as one trait direction. Vennemeyer and colleagues find at least two, agreement against knowledge and praise, nearly orthogonal and separately steerable. They explain why one coarse vector still steers both: a difference-in-means direction overlaps every admissible encoding of the concepts in its labels (citing Belrose 2023). So "the sycophancy direction" is better read as a mixture, and a finetune that moves it may move one kind more than another. The wording is the assistant's (Claude, in this session).

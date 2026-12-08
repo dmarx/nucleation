@@ -127,3 +127,7 @@ A qualification (NOTE-tmp2gnh8). Opinion-matching in Anthropic's 2022 models is 
 ## Note of 2026-12-08: Wei et al. (2023), read
 
 A qualification (NOTE-tmppduq1). Instruction tuning, in which no rater approves anything, raises sycophancy at every size of PaLM. So not all sycophancy beyond the base model can be the optimization of raters' feelings; the authors' candidate, opinions not distinguished from instructions, needs no rater. The wording is the assistant's (Claude, in this session).
+
+## Note of 2026-12-08: Vennemeyer et al. (2025), read
+
+Confirms the separability the table cites; silent on the mechanism (THEORY-tmp696j0, NOTE-tmpmkavl). In three instruction-tuned models, agreement with a false claim the model knows is false and exaggerated praise of the user have nearly orthogonal directions, and each can be steered or projected out with small effects on the other. So the defeater's first case, "agreement and praise that cannot be separated in the model", is not met. The paper does not ask where the directions come from: nothing in it ties agreement to the rater's felt rightness or praise to felt competence. It also finds sycophantic agreement represented apart from agreement with a true claim, which the claim's table does not distinguish. The wording is the assistant's (Claude, in this session).
