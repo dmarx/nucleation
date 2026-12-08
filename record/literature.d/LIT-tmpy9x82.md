@@ -39,9 +39,9 @@ summary: >-
   participating in collective units of activity can itself be rational, in
   the Prisoner's Dilemma and coordination games; A2 adds that rational
   participation need not make the collective an agent, which may sharpen
-  rather than support CLAIM-418. Unverified until read. It bears on
-  CLAIM-418, CLAIM-030 and QUESTION-260, and on the team-reasoning
-  readings LIT-1698 (Sugden) and THEORY-1630 (team reasoning represents
+  rather than support [CLAIM-418](../claims.d/CLAIM-418.md). Unverified until read. It bears on
+  [CLAIM-418](../claims.d/CLAIM-418.md), [CLAIM-030](../claims.d/CLAIM-030.md) and [QUESTION-260](../questions.d/QUESTION-260.md), and on the team-reasoning
+  readings [LIT-1698](LIT-1698.md) (Sugden) and [THEORY-1630](../theory.d/THEORY-1630.md) (team reasoning represents
   trust and exchange).
 ---
 
@@ -57,6 +57,6 @@ Susan Hurley (2003). Behavioral and Brain Sciences 26(2): 164-165
 ## Standing in the record
 
 Deferred, pending the owner's choice of which to read. Unread, it grounds
-nothing. It bears on CLAIM-418, CLAIM-030 and QUESTION-260, and on the
-team-reasoning readings LIT-1698 (Sugden) and THEORY-1630 (team reasoning
+nothing. It bears on [CLAIM-418](../claims.d/CLAIM-418.md), [CLAIM-030](../claims.d/CLAIM-030.md) and [QUESTION-260](../questions.d/QUESTION-260.md), and on the
+team-reasoning readings [LIT-1698](LIT-1698.md) (Sugden) and [THEORY-1630](../theory.d/THEORY-1630.md) (team reasoning
 represents trust and exchange).

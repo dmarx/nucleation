@@ -31,7 +31,7 @@ summary: >-
   Susan Hurley (2004). Philosophical Studies 117(1-2): 165-218. In the
   exchange "Susan Hurley Themes" (ChatGPT, 2026-12-08), A2 lists it for
   autonomy, cultural transmission and nonconscious influence. Unverified
-  until read. It bears on CLAIM-329 and QUESTION-562 (when governing what
+  until read. It bears on [CLAIM-329](../claims.d/CLAIM-329.md) and [QUESTION-562](../questions.d/QUESTION-562.md) (when governing what
   a collective selects becomes governing the perspective it is), on
   influence that bypasses the deliberation a perspective would govern.
 ---
@@ -47,6 +47,6 @@ Susan Hurley (2004). Philosophical Studies 117(1-2): 165-218.
 ## Standing in the record
 
 Deferred, pending the owner's choice of which to read. Unread, it grounds
-nothing. It bears on CLAIM-329 and QUESTION-562 (when governing what a
+nothing. It bears on [CLAIM-329](../claims.d/CLAIM-329.md) and [QUESTION-562](../questions.d/QUESTION-562.md) (when governing what a
 collective selects becomes governing the perspective it is), on influence
 that bypasses the deliberation a perspective would govern.

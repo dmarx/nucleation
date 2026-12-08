@@ -32,10 +32,10 @@ summary: >-
   Hurley's argument that conscious unity may be achieved by processes
   extending outside the brain, arguing that split-brain patients actually
   achieve perceptual unity through external means. Unverified until read. It
-  bears on QUESTION-254 (what separates an interpretive organization that
+  bears on [QUESTION-254](../questions.d/QUESTION-254.md) (what separates an interpretive organization that
   constitutes an experiential perspective) and on the dissociation of
   anatomical, behavioural, agential and phenomenal unity that the exchange
-  ties to TERM-072.
+  ties to [TERM-072](../terms.d/TERM-072.md).
 ---
 
 # LIT-tmpkblrq: Split-brain syndrome and extended perceptual consciousness
@@ -53,7 +53,7 @@ nothing. Named in A3, seventh in its priority queue of the exchange "Susan
 Hurley Themes": said to extend Hurley's argument that conscious unity may be
 achieved by processes extending outside the brain, arguing that split-brain
 patients actually achieve perceptual unity through external means. It bears
-on QUESTION-254 (what separates an interpretive organization that
+on [QUESTION-254](../questions.d/QUESTION-254.md) (what separates an interpretive organization that
 constitutes an experiential perspective) and on the dissociation of
 anatomical, behavioural, agential and phenomenal unity that the exchange
-ties to TERM-072.
+ties to [TERM-072](../terms.d/TERM-072.md).

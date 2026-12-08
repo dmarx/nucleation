@@ -43,8 +43,8 @@ summary: >-
   a mechanistic bridge, on which self/other, actual/possible and
   perception/action need not be separate mechanisms, and ties it to how a
   perspective becomes the object of its own governance. Unverified until
-  read. It bears on CLAIM-424 (reflexive governance is a capacity some
-  have), QUESTION-259, and LIT-571 (participatory sense-making), which A3
+  read. It bears on [CLAIM-424](../claims.d/CLAIM-424.md) (reflexive governance is a capacity some
+  have), [QUESTION-259](../questions.d/QUESTION-259.md), and [LIT-571](LIT-571.md) (participatory sense-making), which A3
   sets beside it as the organization of the interaction rather than of the
   individual mechanism.
 ---
@@ -60,7 +60,7 @@ Susan Hurley (2008). Behavioral and Brain Sciences 31(1): 1-22.
 ## Standing in the record
 
 Deferred, pending the owner's choice of which to read. Unread, it grounds
-nothing. It bears on CLAIM-424 (reflexive governance is a capacity some
-have), QUESTION-259, and LIT-571 (participatory sense-making), which A3 sets
+nothing. It bears on [CLAIM-424](../claims.d/CLAIM-424.md) (reflexive governance is a capacity some
+have), [QUESTION-259](../questions.d/QUESTION-259.md), and [LIT-571](LIT-571.md) (participatory sense-making), which A3 sets
 beside it as the organization of the interaction rather than of the
 individual mechanism.

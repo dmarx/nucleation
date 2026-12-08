@@ -37,10 +37,10 @@ summary: >-
   part of an account of conscious unity, using neuropsychological cases
   where unity varies with activity, and proposes it as a third dimension,
   phenomenal unity, beside dynamical individuality and agency. Unverified
-  until read. It bears on TERM-072 (perspective: organizational,
-  represented, phenomenal), QUESTION-254 (what separates an interpretive
-  organization that constitutes an experiential perspective), QUESTION-259
-  and CLAIM-388.
+  until read. It bears on [TERM-072](../terms.d/TERM-072.md) (perspective: organizational,
+  represented, phenomenal), [QUESTION-254](../questions.d/QUESTION-254.md) (what separates an interpretive
+  organization that constitutes an experiential perspective), [QUESTION-259](../questions.d/QUESTION-259.md)
+  and [CLAIM-388](../claims.d/CLAIM-388.md).
 ---
 
 # LIT-tmpbyz18: Consciousness in Action
@@ -54,6 +54,6 @@ S. L. Hurley (1998). Consciousness in Action. Harvard University Press.
 ## Standing in the record
 
 Deferred, pending the owner's choice of which to read. Unread, it grounds
-nothing. It bears on TERM-072 (perspective: organizational, represented,
-phenomenal), QUESTION-254 (what separates an interpretive organization that
-constitutes an experiential perspective), QUESTION-259 and CLAIM-388.
+nothing. It bears on [TERM-072](../terms.d/TERM-072.md) (perspective: organizational, represented,
+phenomenal), [QUESTION-254](../questions.d/QUESTION-254.md) (what separates an interpretive organization that
+constitutes an experiential perspective), [QUESTION-259](../questions.d/QUESTION-259.md) and [CLAIM-388](../claims.d/CLAIM-388.md).

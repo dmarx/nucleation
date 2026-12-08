@@ -41,10 +41,10 @@ summary: >-
   own conditions of existence, and offers it as a check on
   substrate-general organizational accounts: which properties of
   biological self-constitution generalize to institutions and machines.
-  Unverified until read. It bears on CLAIM-417 (organizational
-  perspectives explain the self), CLAIM-418, CLAIM-424 and QUESTION-259,
+  Unverified until read. It bears on [CLAIM-417](../claims.d/CLAIM-417.md) (organizational
+  perspectives explain the self), [CLAIM-418](../claims.d/CLAIM-418.md), [CLAIM-424](../claims.d/CLAIM-424.md) and [QUESTION-259](../questions.d/QUESTION-259.md),
   and on the record's readings of the free energy principle's scope
-  (LIT-598) and of closure (LIT-582).
+  ([LIT-598](LIT-598.md)) and of closure ([LIT-582](LIT-582.md)).
 ---
 
 <!-- inactive-ok-file: CLAIM-417 — Proposed; named as what the work bears on -->
@@ -60,6 +60,6 @@ Kathryn Nave (2025). MIT Press.
 ## Standing in the record
 
 Deferred, pending the owner's choice of which to read. Unread, it grounds
-nothing. It bears on CLAIM-417 (organizational perspectives explain the
-self), CLAIM-418, CLAIM-424 and QUESTION-259, and on the record's readings
-of the free energy principle's scope (LIT-598) and of closure (LIT-582).
+nothing. It bears on [CLAIM-417](../claims.d/CLAIM-417.md) (organizational perspectives explain the
+self), [CLAIM-418](../claims.d/CLAIM-418.md), [CLAIM-424](../claims.d/CLAIM-424.md) and [QUESTION-259](../questions.d/QUESTION-259.md), and on the record's readings
+of the free energy principle's scope ([LIT-598](LIT-598.md)) and of closure ([LIT-582](LIT-582.md)).

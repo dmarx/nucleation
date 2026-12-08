@@ -49,10 +49,10 @@ summary: >-
   external structure may extend a person's capacities while
   subordinating them to another organization of practical significance,
   so that greater cognitive integration need not mean greater autonomy
-  for the constituents. Unverified until read. It bears on QUESTION-260,
+  for the constituents. Unverified until read. It bears on [QUESTION-260](../questions.d/QUESTION-260.md),
   on when a perspective is constitutive of an agent rather than one that
-  influences it; on QUESTION-562, on when governing what a collective
-  selects becomes governing the perspective it is; and on CLAIM-424,
+  influences it; on [QUESTION-562](../questions.d/QUESTION-562.md), on when governing what a collective
+  selects becomes governing the perspective it is; and on [CLAIM-424](../claims.d/CLAIM-424.md),
   that reflexive governance is a capacity some systems have, which A4's
   caution about integration without autonomy presses on.
 ---
@@ -74,9 +74,9 @@ against their prior dispositions, and offers "mind invasion" as a
 counterpart to extended cognition: an external structure may extend a
 person's capacities while subordinating them to another organization of
 practical significance, so that greater cognitive integration need not mean
-greater autonomy for the constituents. It bears on QUESTION-260, on when a
+greater autonomy for the constituents. It bears on [QUESTION-260](../questions.d/QUESTION-260.md), on when a
 perspective is constitutive of an agent rather than one that influences it;
-on QUESTION-562, on when governing what a collective selects becomes
-governing the perspective it is; and on CLAIM-424, that reflexive governance
+on [QUESTION-562](../questions.d/QUESTION-562.md), on when governing what a collective selects becomes
+governing the perspective it is; and on [CLAIM-424](../claims.d/CLAIM-424.md), that reflexive governance
 is a capacity some systems have, which A4's caution about integration
 without autonomy presses on.

@@ -30,9 +30,9 @@ summary: >-
   Economics 21, e39. Named in A4 and in the owner's list at U5 of the
   exchange "Susan Hurley Themes" (ChatGPT, 2026-12-08): said to locate
   normativity in agent-institution relationships rather than exclusively in
-  internal mental models. Unverified until read. It bears on QUESTION-264
-  and QUESTION-259, and beside Werner's work on enacted institutions and the
-  held participatory sense-making work LIT-571.
+  internal mental models. Unverified until read. It bears on [QUESTION-264](../questions.d/QUESTION-264.md)
+  and [QUESTION-259](../questions.d/QUESTION-259.md), and beside Werner's work on enacted institutions and the
+  held participatory sense-making work [LIT-571](LIT-571.md).
 ---
 
 # LIT-tmpiy5qh: Norms are relational: cognitive institutions, practices, and the 'where' question
@@ -49,5 +49,5 @@ Deferred, pending the owner's choice of which to read; unread, it grounds
 nothing. Named in A4 and in the owner's list at U5 of the exchange "Susan
 Hurley Themes": said to locate normativity in agent-institution
 relationships rather than exclusively in internal mental models. It bears on
-QUESTION-264 and QUESTION-259, and beside Werner's work on enacted
-institutions and the held participatory sense-making work LIT-571.
+[QUESTION-264](../questions.d/QUESTION-264.md) and [QUESTION-259](../questions.d/QUESTION-259.md), and beside Werner's work on enacted
+institutions and the held participatory sense-making work [LIT-571](LIT-571.md).

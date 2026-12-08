@@ -35,9 +35,9 @@ summary: >-
   foundational problems of nudging and personal autonomy; the exchange reads
   it as distinguishing governing someone's actions from governing the
   perspective through which they decide what actions are appropriate.
-  Unverified until read. It bears on CLAIM-416 (perspectives compete over
-  their tests), CLAIM-424 (reflexive governance is a capacity some have),
-  CLAIM-1527 and QUESTION-562 (when governing what a collective selects
+  Unverified until read. It bears on [CLAIM-416](../claims.d/CLAIM-416.md) (perspectives compete over
+  their tests), [CLAIM-424](../claims.d/CLAIM-424.md) (reflexive governance is a capacity some have),
+  [CLAIM-1527](../claims.d/CLAIM-1527.md) and [QUESTION-562](../questions.d/QUESTION-562.md) (when governing what a collective selects
   becomes governing the perspective it is).
 ---
 
@@ -59,7 +59,7 @@ online in the prose) of the exchange "Susan Hurley Themes": said to develop
 the arguments of Hurley's Natural Reasons to address foundational problems
 of nudging and personal autonomy; the exchange reads it as distinguishing
 governing someone's actions from governing the perspective through which
-they decide what actions are appropriate. It bears on CLAIM-416
-(perspectives compete over their tests), CLAIM-424 (reflexive governance is
-a capacity some have), CLAIM-1527 and QUESTION-562 (when governing what a
+they decide what actions are appropriate. It bears on [CLAIM-416](../claims.d/CLAIM-416.md)
+(perspectives compete over their tests), [CLAIM-424](../claims.d/CLAIM-424.md) (reflexive governance is
+a capacity some have), [CLAIM-1527](../claims.d/CLAIM-1527.md) and [QUESTION-562](../questions.d/QUESTION-562.md) (when governing what a
 collective selects becomes governing the perspective it is).

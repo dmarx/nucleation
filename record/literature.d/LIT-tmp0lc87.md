@@ -46,10 +46,10 @@ summary: >-
   historical continuity and organizational fragmentation. Its abstract
   (Crossref) says it discusses the perceived temporal persistence of a
   group and the processes that lead to fragmentation and schism.
-  Unverified until read. It bears on QUESTION-118, which asks, when
+  Unverified until read. It bears on [QUESTION-118](../questions.d/QUESTION-118.md), which asks, when
   several later collectives each continue an earlier one, which
   successor relation is its persistence (schism is that case), and on
-  CLAIM-329, persistence by transmission, not resemblance; perceived
+  [CLAIM-329](../claims.d/CLAIM-329.md), persistence by transmission, not resemblance; perceived
   continuity is what A4 calls represented continuity, one of five it
   separates.
 ---
@@ -68,8 +68,8 @@ Deferred, pending the owner's choice of which to read. Unread, it grounds
 nothing. A4 (§5) lists it for perceived historical continuity and
 organizational fragmentation. Its abstract (Crossref) says it discusses the
 perceived temporal persistence of a group and the processes that lead to
-fragmentation and schism. It bears on QUESTION-118, which asks, when several
+fragmentation and schism. It bears on [QUESTION-118](../questions.d/QUESTION-118.md), which asks, when several
 later collectives each continue an earlier one, which successor relation is
-its persistence (schism is that case), and on CLAIM-329, persistence by
+its persistence (schism is that case), and on [CLAIM-329](../claims.d/CLAIM-329.md), persistence by
 transmission, not resemblance; perceived continuity is what A4 calls
 represented continuity, one of five it separates.

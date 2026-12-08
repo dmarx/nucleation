@@ -137,6 +137,6 @@ is a much richer question than merely asking why an equilibrium persists."
 On this distinction A's question joins three: "experienced as
 authoritative" is a question about realization, "obligatory" one about
 validity, and "meaningful" neither. The mechanism the record holds for the
-first is reliance (CLAIM-1284, CLAIM-1326). When Werner is read, the note
+first is reliance ([CLAIM-1284](../claims.d/CLAIM-1284.md), [CLAIM-1326](../claims.d/CLAIM-1326.md)). When Werner is read, the note
 to file is which of the three his account answers. The wording is the
 assistant's (Claude, in this session).

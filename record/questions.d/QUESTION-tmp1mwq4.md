@@ -28,14 +28,14 @@ summary: >-
 A3 (L572–578) says Nave's arguments "could help prevent an organizational
 account of agency from becoming so general that it loses its explanatory
 power". The record distinguishes supplied, self-maintaining and
-organizationally closed structures (DISTINCTION-020), autopoiesis from
-self-formation (DISTINCTION-018), and holds organizational accounts of
-biological function (LIT-570, LIT-3086). None asks the transfer question
+organizationally closed structures ([DISTINCTION-020](../distinctions.d/DISTINCTION-020.md)), autopoiesis from
+self-formation ([DISTINCTION-018](../distinctions.d/DISTINCTION-018.md)), and holds organizational accounts of
+biological function ([LIT-570](../literature.d/LIT-570.md), [LIT-3086](../literature.d/LIT-3086.md)). None asks the transfer question
 as such.
 
 ## Gap filled
 
-A lists no candidate properties. DISTINCTION-020's axis supplies a list to
+A lists no candidate properties. [DISTINCTION-020](../distinctions.d/DISTINCTION-020.md)'s axis supplies a list to
 test one by one: whether a non-living organization produces the
 constraints that maintain it (closure), whether it repairs them
 (self-maintenance), and whether its persistence depends on its own

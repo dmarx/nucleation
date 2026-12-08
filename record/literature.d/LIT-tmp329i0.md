@@ -33,7 +33,7 @@ summary: >-
   determining the possibilities for action, distinguishing a theory of
   choosing among available alternatives from a theory of what constitutes
   the available alternatives in the first place. Unverified until read. It
-  bears on QUESTION-264 and QUESTION-562, and on the record's
+  bears on [QUESTION-264](../questions.d/QUESTION-264.md) and [QUESTION-562](../questions.d/QUESTION-562.md), and on the record's
   governing-possibility concerns, how what is reachable is constituted.
 ---
 
@@ -52,5 +52,5 @@ nothing. Named in A4, without authors of the exchange "Susan Hurley Themes":
 said to treat institutions as structures determining the possibilities for
 action, distinguishing a theory of choosing among available alternatives
 from a theory of what constitutes the available alternatives in the first
-place. It bears on QUESTION-264 and QUESTION-562, and on the record's
+place. It bears on [QUESTION-264](../questions.d/QUESTION-264.md) and [QUESTION-562](../questions.d/QUESTION-562.md), and on the record's
 governing-possibility concerns, how what is reachable is constituted.

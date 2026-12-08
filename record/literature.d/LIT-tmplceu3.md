@@ -44,10 +44,10 @@ summary: >-
   threefold split of its own, available, salient and practically
   effective possibilities, and says plainly that the split is its
   proposal, not the paper's. Unverified until read. It bears on
-  TERM-072, the record's term for perspective, and on CLAIM-418, which
+  [TERM-072](../terms.d/TERM-072.md), the record's term for perspective, and on [CLAIM-418](../claims.d/CLAIM-418.md), which
   separates what can matter to a system from what it can do: the gap
   between a salient and a practically effective possibility is that gap.
-  It bears too on QUESTION-264, on when the organization of what counts
+  It bears too on [QUESTION-264](../questions.d/QUESTION-264.md), on when the organization of what counts
   as meaningful and the organization of what becomes effective coincide
   or diverge.
 ---
@@ -69,9 +69,9 @@ Framework and says it situates possibilities for action within socially and
 historically constituted forms of life. A4 maps the framework onto a
 threefold split of its own, available, salient and practically effective
 possibilities, and says plainly that the split is its proposal, not the
-paper's. It bears on TERM-072, the record's term for perspective, and on
-CLAIM-418, which separates what can matter to a system from what it can do:
+paper's. It bears on [TERM-072](../terms.d/TERM-072.md), the record's term for perspective, and on
+[CLAIM-418](../claims.d/CLAIM-418.md), which separates what can matter to a system from what it can do:
 the gap between a salient and a practically effective possibility is that
-gap. It bears too on QUESTION-264, on when the organization of what counts
+gap. It bears too on [QUESTION-264](../questions.d/QUESTION-264.md), on when the organization of what counts
 as meaningful and the organization of what becomes effective coincide or
 diverge.

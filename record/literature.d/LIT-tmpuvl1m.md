@@ -50,10 +50,10 @@ summary: >-
   responses tied to other dimensions of a person's normativity; A4
   offers it for internal conflict and for the relation between
   constituent and collective interests. Unverified until read. It bears
-  on CLAIM-030, that a whole's intention is not its members'
-  expectation; on CLAIM-416, that perspectives compete over their tests;
-  on QUESTION-260, on when an organizational perspective is constitutive
-  of an agent rather than one that influences it; and on QUESTION-264.
+  on [CLAIM-030](../claims.d/CLAIM-030.md), that a whole's intention is not its members'
+  expectation; on [CLAIM-416](../claims.d/CLAIM-416.md), that perspectives compete over their tests;
+  on [QUESTION-260](../questions.d/QUESTION-260.md), on when an organizational perspective is constitutive
+  of an agent rather than one that influences it; and on [QUESTION-264](../questions.d/QUESTION-264.md).
 ---
 
 # LIT-tmpuvl1m: Enactive behaviour settings: situating agency, normativity and transformation
@@ -72,7 +72,7 @@ transform environments structured by competing norms, and that taking part
 in an institution can require suppressing responses tied to other dimensions
 of a person's normativity; A4 offers it for internal conflict and for the
 relation between constituent and collective interests. It bears on
-CLAIM-030, that a whole's intention is not its members' expectation; on
-CLAIM-416, that perspectives compete over their tests; on QUESTION-260, on
+[CLAIM-030](../claims.d/CLAIM-030.md), that a whole's intention is not its members' expectation; on
+[CLAIM-416](../claims.d/CLAIM-416.md), that perspectives compete over their tests; on [QUESTION-260](../questions.d/QUESTION-260.md), on
 when an organizational perspective is constitutive of an agent rather than
-one that influences it; and on QUESTION-264.
+one that influences it; and on [QUESTION-264](../questions.d/QUESTION-264.md).

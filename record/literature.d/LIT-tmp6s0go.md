@@ -30,10 +30,10 @@ summary: >-
   2026-12-08): said to argue that the group-agency literature has neglected
   individuation, and to import the enactive conception of autonomous
   individuality into social ontology, comparing it with Rovane's and
-  Tuomela's accounts. Unverified until read. It bears on CLAIM-388 (closure
-  needs no nearly decomposable block), CLAIM-418 and QUESTION-260, and
-  beside the held LIT-566 (defining agency) and the social-groups readings
-  LIT-486 and LIT-487.
+  Tuomela's accounts. Unverified until read. It bears on [CLAIM-388](../claims.d/CLAIM-388.md) (closure
+  needs no nearly decomposable block), [CLAIM-418](../claims.d/CLAIM-418.md) and [QUESTION-260](../questions.d/QUESTION-260.md), and
+  beside the held [LIT-566](LIT-566.md) (defining agency) and the social-groups readings
+  [LIT-486](LIT-486.md) and [LIT-487](LIT-487.md).
 ---
 
 # LIT-tmp6s0go: What kinds of groups are group agents?
@@ -51,6 +51,6 @@ nothing. Named in A4 and in the owner's list at U5 of the exchange "Susan
 Hurley Themes": said to argue that the group-agency literature has neglected
 individuation, and to import the enactive conception of autonomous
 individuality into social ontology, comparing it with Rovane's and Tuomela's
-accounts. It bears on CLAIM-388 (closure needs no nearly decomposable
-block), CLAIM-418 and QUESTION-260, and beside the held LIT-566 (defining
-agency) and the social-groups readings LIT-486 and LIT-487.
+accounts. It bears on [CLAIM-388](../claims.d/CLAIM-388.md) (closure needs no nearly decomposable
+block), [CLAIM-418](../claims.d/CLAIM-418.md) and [QUESTION-260](../questions.d/QUESTION-260.md), and beside the held [LIT-566](LIT-566.md) (defining
+agency) and the social-groups readings [LIT-486](LIT-486.md) and [LIT-487](LIT-487.md).

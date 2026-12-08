@@ -16,7 +16,7 @@ summary: >-
   conditions?", with A's reason that an organization can reproduce its
   interpretations "while systematically misunderstanding its environment".
   The half that organizational coherence is not rationality is held
-  (CLAIM-424, TERM-128, CLAIM-339); the sufficiency question is not.
+  ([CLAIM-424](../claims.d/CLAIM-424.md), [TERM-128](../terms.d/TERM-128.md), [CLAIM-339](../claims.d/CLAIM-339.md)); the sufficiency question is not.
   The wording is A's (ChatGPT, at A2 of the exchange "Susan Hurley Themes"); adopting it is the owner's call.
 ---
 
@@ -32,15 +32,15 @@ reproduce its interpretations, regulate its behavior, and maintain its
 existence while systematically misunderstanding its environment."
 
 That coherence is not correctness the record holds: a capacity to revise
-is not a capacity to revise well (CLAIM-424), a loop can confirm itself
-(CLAIM-339), and normative governability is its own property (TERM-128).
-What it does not hold is an answer to whether TERM-073's interpretation,
+is not a capacity to revise well ([CLAIM-424](../claims.d/CLAIM-424.md)), a loop can confirm itself
+([CLAIM-339](../claims.d/CLAIM-339.md)), and normative governability is its own property ([TERM-128](../terms.d/TERM-128.md)).
+What it does not hold is an answer to whether [TERM-073](../terms.d/TERM-073.md)'s interpretation,
 which the record defines by organization (what becomes significant for
 whom), needs a condition of correctness to count as meaning at all.
 
 ## Gap filled
 
-A's question needs a statement of what "meaning" adds to TERM-073's
+A's question needs a statement of what "meaning" adds to [TERM-073](../terms.d/TERM-073.md)'s
 significance. Two answers are on offer and give different questions: if
 meaning is content with satisfaction conditions, the question is whether
 organization fixes those conditions (a teleosemantic or interpretationist

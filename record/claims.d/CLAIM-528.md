@@ -160,10 +160,10 @@ filing), on which "historical processes can be constitutive of present
 mental phenomena, rather than merely their antecedent causes"; on this
 claim's division a dependence through time is production, so diachronic
 constitution is either production renamed or a third relation the division
-leaves out. QUESTION-tmpm1lkd asks which, and what observation would tell.
+leaves out. [QUESTION-tmpm1lkd](../questions.d/QUESTION-tmpm1lkd.md) asks which, and what observation would tell.
 A4 §6 hopes interventions can tell a process that "realizes" a perspective
 from one that influences, enables, reproduces or governs it; this claim
-says they cannot for realization at a time, so LEAD-tmpru4se designs for
+says they cannot for realization at a time, so [LEAD-tmpru4se](../leads.d/LEAD-tmpru4se.md) designs for
 the other four. Kirchhoff and Kiverstein is the opposing view to read: a
 contrast, not evidence, so no relation is written. The wording is the
 assistant's (Claude, in this session).

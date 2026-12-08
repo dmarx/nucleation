@@ -43,9 +43,9 @@ summary: >-
   doi:10.1007/s10539-012-9308-4. A4 (§6) says it proposes mutual
   manipulability as a criterion of constitutive membership, to demarcate
   the boundaries of cognition. Unverified until read. It is the
-  criterion THEORY-1288 reports Baumgartner and colleagues showing
-  unsatisfiable (LIT-1934, LIT-1939, LIT-1924), and that Krickel's
-  LIT-1925 tries to save; it bears on QUESTION-598.
+  criterion [THEORY-1288](../theory.d/THEORY-1288.md) reports Baumgartner and colleagues showing
+  unsatisfiable ([LIT-1934](LIT-1934.md), [LIT-1939](LIT-1939.md), [LIT-1924](LIT-1924.md)), and that Krickel's
+  [LIT-1925](LIT-1925.md) tries to save; it bears on [QUESTION-598](../questions.d/QUESTION-598.md).
 ---
 
 
@@ -62,6 +62,6 @@ David Michael Kaplan (2012), Biology & Philosophy 27(4), 545-570, doi:10.1007/s1
 Deferred, pending the owner's choice of which to read. Unread, it grounds
 nothing. A4 (§6) says it proposes mutual manipulability as a criterion of
 constitutive membership, to demarcate the boundaries of cognition. It is the
-criterion THEORY-1288 reports Baumgartner and colleagues showing
-unsatisfiable (LIT-1934, LIT-1939, LIT-1924), and that Krickel's LIT-1925
-tries to save; it bears on QUESTION-598.
+criterion [THEORY-1288](../theory.d/THEORY-1288.md) reports Baumgartner and colleagues showing
+unsatisfiable ([LIT-1934](LIT-1934.md), [LIT-1939](LIT-1939.md), [LIT-1924](LIT-1924.md)), and that Krickel's [LIT-1925](LIT-1925.md)
+tries to save; it bears on [QUESTION-598](../questions.d/QUESTION-598.md).

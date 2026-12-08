@@ -36,8 +36,8 @@ summary: >-
   justice relate, given that even the capacities people choose with are
   shaped by circumstances they did not choose; A2 lists it last, for
   responsibility, justice and the conditions of agency. Unverified until
-  read. It bears on CLAIM-424 (reflexive governance is a capacity some
-  have) and QUESTION-260, more distantly than the other Hurley works.
+  read. It bears on [CLAIM-424](../claims.d/CLAIM-424.md) (reflexive governance is a capacity some
+  have) and [QUESTION-260](../questions.d/QUESTION-260.md), more distantly than the other Hurley works.
 ---
 
 # LIT-tmpzqlv9: Justice, Luck, and Knowledge
@@ -51,5 +51,5 @@ S. L. Hurley (2003). Justice, Luck, and Knowledge. Harvard University Press.
 ## Standing in the record
 
 Deferred, pending the owner's choice of which to read. Unread, it grounds
-nothing. It bears on CLAIM-424 (reflexive governance is a capacity some
-have) and QUESTION-260, more distantly than the other Hurley works.
+nothing. It bears on [CLAIM-424](../claims.d/CLAIM-424.md) (reflexive governance is a capacity some
+have) and [QUESTION-260](../questions.d/QUESTION-260.md), more distantly than the other Hurley works.

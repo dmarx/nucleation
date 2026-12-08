@@ -3,7 +3,7 @@ status: Proposed
 status_note: >-
   Proposed: "integration" is undefined in A's statement and its example
   gives no mechanism; the assistant's reading below narrows it to the
-  extension of a capacity, which the record can test against TERM-193.
+  extension of a capacity, which the record can test against [TERM-193](../terms.d/TERM-193.md).
 title: 'Greater cognitive integration does not imply greater autonomy for the integrated'
 statement: >-
   An outside structure that extends what a member can do may at the same
@@ -38,8 +38,8 @@ summary: >-
   does not necessarily imply greater autonomy for the constituent agents",
   with the example of an employee who becomes "increasingly effective at
   recognizing what matters to their employer while becoming less capable of
-  recognizing what matters to themselves". Near TERM-193 (affective
-  capture) and CLAIM-602 (supplied work erodes learned capacity), neither
+  recognizing what matters to themselves". Near [TERM-193](../terms.d/TERM-193.md) (affective
+  capture) and [CLAIM-602](CLAIM-602.md) (supplied work erodes learned capacity), neither
   of which states it. The wording is A's (ChatGPT, at A4 of the exchange
   "Susan Hurley Themes"); adopting it is the owner's call.
 ---
@@ -55,12 +55,12 @@ a different organization of practical significance." A calls mind invasion
 "greater cognitive integration does not necessarily imply greater autonomy
 for the constituent agents."
 
-The record holds affective capture (TERM-193), the persistent redirection
+The record holds affective capture ([TERM-193](../terms.d/TERM-193.md)), the persistent redirection
 of an organization's dispositions toward outcomes that diverge from its own
 concerns, and holds that supplied work erodes a learned capacity
-(CLAIM-602). Neither says that a capacity can grow while the governance of
+([CLAIM-602](CLAIM-602.md)). Neither says that a capacity can grow while the governance of
 its ends shrinks: affective capture is about dispositions, not capacities,
-and CLAIM-602 about a capacity lost, not gained.
+and [CLAIM-602](CLAIM-602.md) about a capacity lost, not gained.
 
 ## Gap filled: what "integration" has to mean
 
@@ -69,11 +69,11 @@ trade-off without a mechanism. Read as the extension of a capacity by an
 outside structure (the extended-mind sense A contrasts it with), the
 claim needs two measures that can move apart: what the member can do, and
 how far the member sets what that capacity is used for. The example then
-has a mechanism of TERM-193's kind: the structure that supplies the
+has a mechanism of [TERM-193](../terms.d/TERM-193.md)'s kind: the structure that supplies the
 capacity also supplies the significance that directs it, by training
 attention on what matters to the employer. That makes the claim a case of
 affective capture with a gain in capacity, which is what it adds to
-TERM-193. The wording of this section is the assistant's (Claude, in this
+[TERM-193](../terms.d/TERM-193.md). The wording of this section is the assistant's (Claude, in this
 session).
 
 ## What it does not say

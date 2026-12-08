@@ -48,9 +48,9 @@ summary: >-
   (§3) lists it, without an author, as one of two further readings on
   the Skilled Intentionality Framework, for how culturally acquired
   skills and norms shape intentional activity. Unverified until read. It
-  bears on QUESTION-259, on how heterogeneous processes generate and
+  bears on [QUESTION-259](../questions.d/QUESTION-259.md), on how heterogeneous processes generate and
   reproduce organizational perspectives (here, how norms a practice
-  transmits come to shape what its members intend), and on TERM-072,
+  transmits come to shape what its members intend), and on [TERM-072](../terms.d/TERM-072.md),
   perspective.
 ---
 
@@ -67,7 +67,7 @@ Miguel Segundo-Ortin (2022; issue 2024), Phenomenology and the Cognitive Science
 Deferred, pending the owner's choice of which to read. Unread, it grounds
 nothing. A4 (§3) lists it, without an author, as one of two further readings
 on the Skilled Intentionality Framework, for how culturally acquired skills
-and norms shape intentional activity. It bears on QUESTION-259, on how
+and norms shape intentional activity. It bears on [QUESTION-259](../questions.d/QUESTION-259.md), on how
 heterogeneous processes generate and reproduce organizational perspectives
 (here, how norms a practice transmits come to shape what its members
-intend), and on TERM-072, perspective.
+intend), and on [TERM-072](../terms.d/TERM-072.md), perspective.
