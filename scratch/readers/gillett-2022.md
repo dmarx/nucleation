@@ -184,3 +184,109 @@ LIT-1925 also tries to", on the defending side with Kaplan 2012.
 - **Defending side with Kaplan 2012: right**; Kaplan is a co-author, and the
   paper also corrects Kaplan 2012 (fn 1; and "his answer was incomplete" on
   arm movements, Applying).
+
+## Bearing on each named code
+
+- **CLAIM-528** (Active; interventions show production, not constitution).
+  **Supports, from the defending side (a convergence).** The defence works
+  by making what MM's experiments test a causal relation: a component is
+  constitutively relevant when it is "a necessary link in the causal chain
+  between Ψin and Ψout", and the top-down experiment is a causal
+  intervention on Ψin (Reformulated, results 6-7). That is CLAIM-528's
+  reading 1, production through a pathway, shown surgically. What makes it
+  constitution rather than causal relevance is the parthood condition, given
+  independently (fn 1), and the metaphysics of constitution and its temporal
+  line are left aside (fn 5). So even MM's defenders do not claim that
+  interventions show synchronic constitution; CLAIM-528's reading 2 is
+  untouched. Fn 5's naming of "temporal duration and the distinction of
+  causation and constitution" as an open issue is a parallel to CLAIM-528's
+  part 3, not an argument for it.
+- **THEORY-1288** (Active; MM is unsatisfiable). **Qualifies its reach,
+  does not contradict it.** The paper accepts the objection's premise
+  (supervenience means "one cannot intervene to change the phenomenon (the
+  whole) without necessarily changing at least something about the
+  components", Challenges) and escapes by denying that real top-down
+  experiments intervene on the whole: they "do not involve a direct
+  intervention into the phenomenon as a whole (whatever that means)"
+  (Reformulated). So THEORY-1288 holds of MM as originally stated (Kaplan's
+  M2, result 2), and the defence relocates the criterion. It does not
+  address the underdetermination half (common-cause models), nor B&C 2017 or
+  BCK 2020. THEORY-1288's "What this does not say" already lists Leuridan and
+  Krickel as rejecting premises; this paper is a third route: change the
+  criterion, keep the premises.
+- **QUESTION-598** (Answered: in general no; given parts and levels, one
+  restricted intervention can). **Consistent with the answer; a parallel.**
+  The paper's interventions distinguish whether ϕ lies causally between Ψin
+  and Ψout, a diachronic question, and leave whole-part dependence at a time
+  to parthood and metaphysics (fn 1, fn 5). It does not claim interventions
+  tell synchronic constitution from causation. Its presupposed parthood
+  matches the answer's "given the parts".
+- **LEAD-tmpru4se** (Open; design interventions for influencing, enabling,
+  reproducing, governing). **Background, and a contrast on scope.** The
+  Ψin/Ψout design (intervene on the input; monitor the candidate process
+  while checking the output is still produced; inhibit the candidate and
+  monitor the output) is a ready template for the lead's four roles. It also
+  bears on why the lead leaves out "realize": if "realize" is read as causal
+  betweenness, as this paper reads constitutive relevance, it is
+  interventionally testable and could be put back as a fifth design, with
+  parthood stated as an input. The lead's exclusion is right only for
+  realization at a time. Which reading A meant is the lead's call.
+- **LIT-1925** (Krickel 2018, Unfetched). **Background; no new information
+  on its content.** Not cited. The paper cites Krickel 2020 for trivial
+  extendedness and the operationalisation test (Applying, p. 554) and for a
+  temporal proposal it sets aside (fn 5). The LIT summary's pairing of the
+  two as parallel defences is only loosely borne out (see Verdict).
+- **LIT-tmpb7c97** (Kaplan 2012, Deferred). **Secondary report, by its own
+  author among others.** Confirms A4's description: Kaplan "introduced the
+  mutual manipulability criterion ... as a relatively neutral arbiter in the
+  debate" (Introduction), with M1/M2 at p. 557 and the fish swimming case at
+  p. 565 (Original), and earlier criteria (non-derived content, information
+  bandwidth) judged inadequate. It also records two faults: the omitted
+  parthood requirement (fn 1) and an "incomplete" answer on arm movements
+  (Applying). Secondary only; Kaplan 2012 itself was not read.
+
+## Limitations
+
+- **The single-path claim is asserted, not shown** (Applying: "there is only
+  one causal path mediating between Ψin and Ψout"). Ψout is by definition
+  the output of the very process whose components are monitored, and Ψin
+  (e.g. the instructions) can reach the saccades and the performance by
+  several routes; no argument excludes them.
+- **The underdetermination result is not met.** Recasting the experiments
+  as causal shows ϕ is a cause between Ψin and Ψout; it does not answer B&C's
+  point that the constitutive model and a common-cause model predict the
+  same data. The paper's answer is in effect to stop claiming constitution
+  beyond causal betweenness plus parthood, which it does not say outright.
+- **Parthood presupposed vs. boundaries "set through inquiry".** Fn 1 makes
+  parthood the condition that turns causal into constitutive relevance; the
+  Conclusion says MM sets boundaries rather than assuming them. In the EC
+  debate whether the vortex or notebook is a part of the cognitive system is
+  close to the question at issue; fn 1's reply ("parthood is necessary but
+  not sufficient") does not say how parthood of an outside item is
+  established. Compare CLAIM-530 (below).
+- **The case is embodied, not extended.** Saccades are bodily; the authors
+  grant "one might consider that this example only involves embodied
+  cognitive processing" (Applying). The external store (the model area) is
+  not itself tested as a component, so the case does not show an
+  environment-located component.
+- **Trivial extendedness is relayed, not resolved.** Krickel's
+  operationalisation test is reported; eye movements "plausibly" pass. Not
+  applied in detail, and not stated as the authors' own criterion.
+- **Bottom-up experiment reads as causal relevance only.** Central fixation
+  slowing the task threefold shows saccades are causally relevant; the step
+  to "component" rests entirely on the unargued parthood condition.
+- **Short paper; heavy reliance on Craver et al. 2021**, whose arguments are
+  reported, not reproduced. All quotations from Craver et al., Woodward,
+  Krickel and Kaplan here are secondhand.
+
+## Candidate THEORY sentence
+
+- **Title-like sentence:** Gillett, Whyte, Hewitson and Kaplan (2022): read
+  as causal-betweenness experiments, top-down mutual-manipulability
+  experiments intervene on a phenomenon's input, not on the whole, and so are
+  not fat-handed.
+- **promote_when:** A reading confirms that an experiment which sets a
+  phenomenon's input and records a putative component while the output is
+  produced changes that component only along the causal path from the input,
+  so that it meets Woodward's conditions on an ideal intervention with
+  respect to it.
