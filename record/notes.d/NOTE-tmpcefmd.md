@@ -24,7 +24,7 @@ summary: >-
   constraints. An organism then not only has its goal but acts to pursue
   it. The account is conceptual; it has no formal result.
 ---
-<!-- inactive-ok-file: THEORY-2475 LIT-3546 — the Proposed expected reading this note checks, and an unread work it cites -->
+<!-- inactive-ok-file: THEORY-2475 — Proposed; the expected reading this note checks -->
 
 # NOTE-tmpcefmd: Bich (2024) — Organisational teleology 2.0: Grounding biological purposiveness in regulatory control
 

@@ -27,7 +27,7 @@ summary: >-
   different grains, and whether an autocatalytic set realises closure
   turns out to depend on the grain.
 ---
-<!-- inactive-ok-file: THEORY-2471 THEORY-221 THEORY-2443 LIT-3577 — Proposed readings this note sets the work against, and an unread work it uses -->
+<!-- inactive-ok-file: THEORY-2471 THEORY-221 THEORY-2443 — Proposed readings this note sets the work against -->
 
 # NOTE-tmp04ler: Brown and Vittadello (2025) — Studying organisational closure in biological systems with process-enablement graphs
 

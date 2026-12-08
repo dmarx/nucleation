@@ -24,7 +24,7 @@ summary: >-
   proximity tracks organisational proximity, and variation bounds the class
   in time. No formal result.
 ---
-<!-- inactive-ok-file: THEORY-2443 LIT-1030 — Proposed or Unfetched; the formal reading and the unread work this note compares -->
+<!-- inactive-ok-file: THEORY-2443 — Proposed; the formal reading this note compares -->
 
 # NOTE-tmp3uhm0: Montévil and Mossio (2020) — The Identity of Organisms in Scientific Practice
 
