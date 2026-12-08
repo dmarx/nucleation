@@ -35,11 +35,13 @@
   controls only; vs trauma-exposed p = .046 > Bonferroni .016.
 - LIT-3178 (Kimble 2014) read and filed: NOTE-tmpy0de3, THEORY-tmpxlei9
   (corroborates CLAIM-1069), LIT-3178 Active v2.
+- LIT-3171 -> Unfetched (SSRN Cloudflare); LIT-3168, LIT-3146 ->
+  Unavailable; each with history v2, status note, dated note.
 
 ## Next
 
-- Read and file LIT-3149, LIT-3178, LIT-3180, LIT-3167 in that order;
-  record LIT-3171 Unfetched, LIT-3168 and LIT-3146 Unavailable.
+- Read and file LIT-3180, then LIT-3167. Then dated notes on LEAD-106,
+  QUESTION-303, CLAIM-1076, CLAIM-1069; curation entry; changelog.
 
 ## Choices
 
