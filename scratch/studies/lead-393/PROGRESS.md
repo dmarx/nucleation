@@ -25,9 +25,16 @@ contradict or generalize a record result, and does it already hold a result the 
   - LIT-3540: closed (OpenAlex is_oa false; Europe PMC "Subscription required"); no PhilSci copy. Abstract via Europe PMC.
   - LIT-3575 (Deshpande and Gopalkrishnan): arXiv 1309.3957. LIT-3567 (Angeli, De Leenheer, Sontag): arXiv q-bio/0608019.
 
+- LIT-3538 filed: NOTE-tmp04ler (Read), THEORY-tmpc3uo3 (Proposed), LIT-3538 Active v2.
+- Read (not yet filed): LIT-3531 Bich (HAL copy), LIT-3545 Montévil and Mossio 2020 (Europe PMC XML).
+  Scaffolds made: NOTE-tmpcefmd (Bich), NOTE-tmp3uhm0 and THEORY-tmpfqcv8 (Montévil and Mossio).
+
 ## Next
 
-- Read LIT-3545, LIT-3575, LIT-3567; file NOTEs, THEORYs, LIT updates; dated notes.
+- File Bich NOTE; dated note on THEORY-2475 (promote_when met, with corrections), THEORY-2221.
+- File Montévil and Mossio NOTE and THEORY; LIT-3545 Active.
+- LIT-3532 Unfetched (SSRN challenge), LIT-3540 Unavailable; dated note on LIT-1030.
+- Dated notes: CLAIM-516, CLAIM-395, QUESTION-580, QUESTION-086, THEORY-2443, LEAD-393. Changelog, curation.
 
 ## Choices
 
@@ -35,3 +42,9 @@ contradict or generalize a record result, and does it already hold a result the 
   Montévil's work chosen as LIT-3545 (Montévil and Mossio 2020), the record's only Deferred Montévil work; then two of the
   Deferred formal works whose LITs name this lead and that bear most directly on CLAIM-516: LIT-3575 and LIT-3567.
   Left: LIT-3552, LIT-3570, LIT-3576, LIT-3577 (cap of eight).
+- Revised: LIT-3575 and LIT-3567 dropped (downloaded, skimmed, not filed): they are the works of LEAD-399
+  (persistence results of reaction network theory against CLAIM-516), which already has THEORY-2504 and
+  THEORY-2507 filed as their expected readings; reading them here would collide with that lead's run.
+  LIT-3576 and LIT-3577 (Hofmeyr) are closed per OpenAlex and have no arXiv copy; left Deferred, not filed.
+  So six works: LIT-3538, LIT-3532, LIT-1030, LIT-3531, LIT-3545, LIT-3540.
+- LIT-3531: THEORY-2475 is already its expected reading; no second THEORY (ADR-072); a dated note instead.
