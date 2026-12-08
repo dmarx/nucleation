@@ -34,19 +34,17 @@
   link.springer.com PDF returned a "Client Challenge" page (2026-12-08);
   no other copy (OpenAlex, Semantic Scholar, arXiv) -> Unfetched.
 - All seven read.
-- Filed: NOTE-tmp6biuu (Bostrom), LIT-3309 Active v2, dated notes on
-  THEORY-2380, THEORY-2407.
-
-## Scaffolded, to fill
-
-- NOTE-tmpzpzs5 CIRL, NOTE-tmphn0c4 Corrigibility, NOTE-tmpt9grn AI
-  Control, NOTE-tmp5tvoh Hadfield 2026, NOTE-tmpxr1um Gabriel 2020,
-  NOTE-tmp1rot6 Hadfield-Menell and Hadfield; THEORY-tmp0z4r9 (Hadfield
-  2026, no expected reading existed); CLAIM-tmplgoyz (survey finding);
-  ARG-tmpib8ix (finding to CLAIM-1601).
+- Filed, all committed and pushed: NOTE-tmp6biuu (Bostrom), NOTE-tmpzpzs5
+  (CIRL), NOTE-tmphn0c4 (Corrigibility), NOTE-tmpt9grn (AI Control),
+  NOTE-tmpxr1um (Gabriel 2020), NOTE-tmp1rot6 (Hadfield-Menell and
+  Hadfield), NOTE-tmp5tvoh (Hadfield 2026); their LITs Active v2; dated
+  notes on THEORY-2380, 2407, 2399, 2409, 2404, 2418, 2403, CLAIM-1626,
+  CLAIM-1664; THEORY-tmp0z4r9 (Hadfield 2026); LIT-3371 Unfetched with a
+  note on THEORY-2389; finding CLAIM-tmplgoyz and ARG-tmpib8ix; dated notes
+  on CLAIM-1601, CLAIM-1630, QUESTION-568, LEAD-343; bears_on QUESTION-568
+  on THEORY-2407, 2409, 2403; changelog fragment lead-343.md.
 
 ## Next
 
-- Fill the six NOTEs, update their LITs, dated notes on the expected
-  readings; LIT-3371 Unfetched; finding claim and ARG; dated notes on
-  CLAIM-1601, CLAIM-1630, QUESTION-568, CLAIM-1664, LEAD-343; changelog.
+- Run complete. The report goes to the caller. Remaining for the lead:
+  twenty-one other works it names, LIT-3371 by a human reader, step 5.
