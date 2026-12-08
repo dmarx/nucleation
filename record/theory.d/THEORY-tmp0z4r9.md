@@ -46,7 +46,7 @@ summary: >-
   the owner's call.
 ---
 
-<!-- inactive-ok-file: THEORY-2403 CLAIM-1630 CLAIM-1601 ARG-tmpib8ix — Proposed or new; the earlier account this extends, the claims it bears on and the argument filed beside it -->
+<!-- inactive-ok-file: THEORY-2403 CLAIM-1630 CLAIM-1601 CLAIM-tmplgoyz ARG-tmpib8ix — Proposed or new; the earlier account this extends, the claims it bears on and the finding and argument filed beside it -->
 
 # THEORY-tmp0z4r9: AI agents are aligned by taking part in a dynamic normative order, not by encoding its values
 
@@ -89,8 +89,8 @@ contracting account by two of the same authors, from a capacity of the
 model to a capacity of the model plus institutions. It bears on
 QUESTION-568: the risks it treats as new are of scale and of substitution
 (AI partners replacing human ones in decentralized enforcement), and it
-places part of their remedy outside the model. For CLAIM-1601, see ARG-tmpib8ix,
-filed beside this reading.
+places part of their remedy outside the model. For CLAIM-1601, see CLAIM-tmplgoyz
+and ARG-tmpib8ix, filed beside this reading.
 
 ## What this does not say
 
