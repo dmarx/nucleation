@@ -119,3 +119,14 @@ the extended-mind model; the authors show they do not.
 - The same authors' later account of norms, from [LIT-3744](../literature.d/LIT-3744.md), is
   [THEORY-2572](THEORY-2572.md); the two share the SEM frame and neither depends on the
   other.
+
+## Note of 2026-12-08: Gallagher (2013), read
+
+[LIT-3761](../literature.d/LIT-3761.md), read in [NOTE-tmp2ufur](../notes.d/NOTE-tmp2ufur.md) from the author's submitted version, is the
+paper this account's authors cite as the source of the socially extended
+mind. **Background: the trust distinction is absent there.** In 2013
+Gallagher calls Clark's automatic-endorsement criterion "suspect" and says
+institutional processes may be "even more trustworthy or reliable, than
+biological memory" (manuscript p. 3), using the two words together. The
+line between reliability and trust that carries this account is the 2022
+paper's own. No change.

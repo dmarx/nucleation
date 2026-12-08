@@ -105,3 +105,24 @@ cases. It is not a definition of manipulation:
 
 The test does fit [THEORY-235](../theory.d/THEORY-235.md)'s harm, covert influence that exploits a
 person's decision-making vulnerabilities. Working memory is one.
+
+## Note of 2026-12-08: Moles Velázquez (2007), read
+
+A parallel, with a rival reading. Moles Velázquez's Warwick thesis,
+[LIT-tmpb7ejk](../literature.d/LIT-tmpb7ejk.md), was skimmed in [NOTE-tmpskl5o](../notes.d/NOTE-tmpskl5o.md) as a neighbour of Hurley 2004,
+and its account is [THEORY-tmpj2cj0](../theory.d/THEORY-tmpj2cj0.md). Like this claim, it marks off influence
+that routes around evaluation: speech that "bypasses" the audience's
+ability to judge it (p. 132). Part of its story is about cost, and so fits
+this claim. Correcting the bias "might prove just too costly; lots of
+mental resources are required for 'policing'" (p. 80), and controlling
+automatic processes "requires a great amount of attention and effort" (p.
+69). The rival reading: the bypass the thesis leans on most, the chameleon
+effect ("the mere perception of a piece of behaviour increases the
+likelihood of an agent acting likewise without the intention of doing so",
+p. 30) and ideomotor activation (p. 70), is not described as needing any
+shortage of capacity. If it works as well with time and quiet, it is a case
+of influence routing around evaluation outside this claim's load-dependent
+class, which the restoring-capacity test would not sort. The claim does
+not say the class is exhaustive, so this is a limit, not a defeater. The
+passages read do not settle which reading holds. Not evidence; no relation.
+The wording is the reader's (Claude, in this session).

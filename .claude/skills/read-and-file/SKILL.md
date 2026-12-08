@@ -590,5 +590,23 @@ Send each reader:
   every other work you read and quote, even for one passage, with its own
   provenance, so the filer can give it an entry (ADR-114). In the work's
   own report, say which neighbour stands in for it and how far.
+- **Known routes and traps** (from the "Susan Hurley Themes" batches of
+  2026-12-08; send them with the brief):
+  - Try the repositories' machine interfaces first (ADR-101): Europe PMC
+    REST `fullTextXML` (check `isOpenAccess`), NCBI efetch, the Figshare
+    API for university repositories, DSpace REST when a web page fails.
+  - Look early for the author's or a co-author's own copy: their site,
+    often linked from their ORCID record, or a faculty page. A thesis in
+    the author's university repository often carries a draft of the work.
+  - A mirror or second address of a challenged service is the same host:
+    PhilArchive and PhilPapers, Edinburgh's research portal and its Pure
+    host.
+  - Expect challenges at link.springer.com, tandfonline, Wiley, SAGE,
+    PhilPapers and PhilArchive, ResearchGate, academia.edu, CORE, PMC's
+    web pages, UK Pure and EPrints repositories, and Ergo's host.
+    CiteSeerX's PDF links now redirect to web.archive.org, which this
+    session cannot reach.
+  - A "captcha" string in a page's HTML may be a form setting, not a
+    challenge; a challenge is a refused or interstitial response.
 - **And**: if neither the work nor a neighbour is reached, say so and
   stop. Write nothing from memory.

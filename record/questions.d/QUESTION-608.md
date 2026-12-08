@@ -51,3 +51,16 @@ significant for one organization while being an effect another
 organization produces in the world. A held case may already be one:
 [CLAIM-341](../claims.d/CLAIM-341.md)'s loop, where a judgement that is the agent's action relative to
 the world is an interpretation relative to the loop. The wording is the assistant's (Claude, in this session).
+
+## Note of 2026-12-08: Hurley (2008), read
+
+[LIT-3757](../literature.d/LIT-3757.md), read in [NOTE-tmp0bcji](../notes.d/NOTE-tmp0bcji.md). **A parallel, at the subpersonal level.**
+The paper's Table 1 (p. 19) has one pair of mechanisms in four roles:
+forward-model prediction serves online control and, with output inhibited,
+deliberation among possible acts; mirroring serves copying and, with output
+inhibited, understanding of another's action. What switches the role is
+monitored inhibition, not an organization of perspective, and the roles
+are action and understanding, not [TERM-073](../terms.d/TERM-073.md)'s interpretation. It gives the
+question a model of a mechanism whose role is fixed by how it is deployed,
+"overlain by monitored inhibition" (p. 19), not a case of the kind the
+question asks for. No relation written. The question is unchanged. The wording is the reader's (Claude, in this session).

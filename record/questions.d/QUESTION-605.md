@@ -59,3 +59,36 @@ forward models "repurposed for the covert imitation and prediction of
 observed actions" (p. 18). Both concern mechanisms the constitutive
 reading of this question is about; neither addresses development. No
 relation written. The wording is the reader's (Claude, in this session).
+
+## Note of 2026-12-08: Hurley (2008), read
+
+[LIT-3757](../literature.d/LIT-3757.md), read in [NOTE-tmp0bcji](../notes.d/NOTE-tmp0bcji.md) (the target article; the commentaries were
+not read), filed as [THEORY-tmpbme1p](../theory.d/THEORY-tmpbme1p.md), which `bears_on` this question.
+**Qualifies it**, as evidence on both readings. The constitutive reading:
+the shared circuits model is a worked "how possibly" case, in which
+understanding another's action is one's own control circuits run in
+reverse with motor output inhibited; "Mirroring in effect runs the
+predictive simulations of forward models in reverse" (p. 13). The paper
+shows no data, and [CLAIM-528](../claims.d/CLAIM-528.md)'s division applies: a use of the mechanism
+would not show that the capacity consists in it. The developmental
+reading splits. Mirroring is built from instrumental control, which Hurley
+calls non-negotiable, "mirroring as an exaptive reversal of online
+prediction" (p. 19). But regulation that tells one's own act from another's
+does not come first: "self-centering and other-centering of agency arrive
+together" (p. 17), and "The numbering of layers is largely heuristic"
+(p. 19). What comes first is control of movement against the world
+(layer 2, p. 13), not the regulation of one's own perspective. And what is
+modelled is the means/ends structure of another's action, not a
+perspective in [TERM-072](../terms.d/TERM-072.md)'s second sense: "mature mindreading ... (including
+understanding false beliefs) requires both simulation and language-based
+theorizing" (p. 18). An answer built on SCM would answer a narrower
+question, about action understanding. The question is unchanged. The wording is the reader's (Claude, in this session).
+
+## Note of 2026-12-08: Hurley (2003), read
+
+Background. [LIT-3763](../literature.d/LIT-3763.md) ([NOTE-tmp9nzcv](../notes.d/NOTE-tmp9nzcv.md)) ties the formation of collective
+units of agency to mind-reading: since "cooperation must be conditioned on
+the methods of choice, not the choices, of others", "Collective action
+would require mindreading, not just smart behavior-reading" (p. 165). It
+asks what mind-reading is needed for, not where it comes from, so it
+leaves the question as it was. No relation; no status change.

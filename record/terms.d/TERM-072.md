@@ -315,3 +315,88 @@ form of life) and what is significant to the agent (the affordances that
 solicit it, by its concerns, p.192), joined by skilled responsiveness. It
 does not use "perspective" as a term; Whyte's "Olympian perspective"
 (p.176) is a level of description. The term is unchanged.
+
+## Note of 2026-12-08: Hurley (1994), read
+
+This bearing is from Hurley's 1994 lecture "Unity and Objectivity"
+([LIT-tmpw84aa](../literature.d/LIT-tmpw84aa.md), [NOTE-tmppd0h7](../notes.d/NOTE-tmppd0h7.md), [THEORY-tmpu3q7j](../theory.d/THEORY-tmpu3q7j.md)), read as a neighbour of
+[LIT-3738](../literature.d/LIT-3738.md), her 2003 chapter, which could not be fetched. It is not a
+reading of the chapter.
+
+**Qualifies** the definition's "several overlapping, nested, or partially
+integrated regimes may exist". In the phenomenal sense (sense 3), Hurley's
+weak unity is a partially integrated regime: without transitivity of
+co-consciousness, "consciousness at a time may have a branching structure"
+(p.68). But she argues that a partially integrated case cannot be told from
+contents alone apart from two separate regimes that each hold a copy of
+the same content: "Whether such nontransitivity obtains or not depends on
+whether a state of type 'r' is duplicated ... that, surely, is not open to
+consciousness" (p.73). "Partially integrated" and "overlapping" regimes
+therefore differ in the token identity of the states they share. Telling
+them apart needs an organizational criterion of that identity, which the
+term does not yet give. This supports the term's keeping integration apart
+from individuation. No relation; the term is unchanged.
+
+## Note of 2026-12-08: Godfrey-Smith (2020), review of Schechter, read
+
+Read as the neighbour of [LIT-3741](../literature.d/LIT-3741.md) (Godfrey-Smith 2021), which is
+Unfetched; the bearing is the review's ([LIT-tmp0aew4](../literature.d/LIT-tmp0aew4.md), [NOTE-tmpk5in0](../notes.d/NOTE-tmpk5in0.md),
+[THEORY-tmplzq1x](../theory.d/THEORY-tmplzq1x.md)), not the paper's. A parallel in sense 3, no relation.
+The definition allows that "several overlapping, nested, or partially
+integrated regimes may exist". The review's partial unity puts that for
+experience: "there is no simple count of subjects or minds, even at a
+given time ... Perhaps a component of experience E1 can be present with
+another, E2, and also present with E3, but in a situation E2 and E3 are
+not present with each other." The dissociation of anatomical, dynamical,
+behavioural, agential and phenomenal unity that the exchange "Susan
+Hurley Themes" tied to this term is not in the term; the review separates
+only anatomical unity from the count of minds ("much remains physically
+unified"). The term is unchanged.
+
+## Note of 2026-12-08: Downey (2016), read
+
+Downey's PhD thesis, [LIT-tmpdgpmu](../literature.d/LIT-tmpdgpmu.md), Chapter Four read in [NOTE-tmpglxer](../notes.d/NOTE-tmpglxer.md), as
+the neighbour of his 2017 paper [LIT-3746](../literature.d/LIT-3746.md) (Unfetched); the bearing is the
+thesis's, not the paper's. A parallel, no relation. Sense 1 "can be
+studied through dynamics and interventions without assuming
+consciousness". Downey's split-brain patient is a regime of integration
+that runs through body and world, is broken by an intervention (the
+laboratory controls, "a second (temporary) split-brain procedure",
+thesis p. 143) and re-forms outside it, and he uses Hurley's test for one
+integrated system against two co-operating ones: deliberate use of
+external cues is "evidence that two separate centres of consciousness are
+engaged in co-operation" (p. 130), automatic use is not. His split between
+group cognition, which needs no "something it is like", and group
+consciousness, which does (p. 147), keeps an integration across carriers
+from settling sense 3, as this term does; but he draws the line by
+denying group attention (pp. 148-150), not by any difference of
+organization. The anatomical, behavioural, agential and phenomenal unity
+that the exchange ties to this term is not in the term; the thesis
+separates anatomy from perceptual unity, and agency (group cognition) from
+consciousness. The term is unchanged.
+
+## Note of 2026-12-08: Hurley and Noë (2003), read
+
+[LIT-3754](../literature.d/LIT-3754.md), read in full in [NOTE-tmpuo5b0](../notes.d/NOTE-tmpuo5b0.md). A parallel, no relation. The
+paper does not use "perspective" in any of this term's senses; the word
+appears only as a visual effect ("parallax, perspective, looming",
+p. 144). The parallel is with sense 1's mutual conditioning: a cortical
+area's qualitative expression depends on its place in "higher-order ...
+relations between mappings" from inputs to cortex and from cortex back out
+to those inputs (p. 146), not on the area. That concerns which character an
+experience has, not a perspective, and the registration's gloss that the
+paper bears on "whether what fixes a perspective's character is its
+organization or its realizer" is corrected on [LIT-3754](../literature.d/LIT-3754.md). The term is
+unchanged.
+
+## Note of 2026-12-08: Segundo-Ortin (2022), read
+
+From [NOTE-tmpjojae](../notes.d/NOTE-tmpjojae.md) ([LIT-3730](../literature.d/LIT-3730.md)). **A parallel, no relation.** Sense 1 has
+availability, significance and efficacy mutually conditioned. The paper
+has, for an individual, significance (educated intention) conditioning
+what becomes perceptually available: with the information held fixed, "What
+changes, I hold, is our tendency to seek this information in different
+situations" (p. 8), and intention "also makes it possible that we access
+information not previously present" (p. 7). "Perspective" is not a term of
+the paper; "from a socio-normative perspective" (p. 2) is ordinary usage.
+The term is unchanged.

@@ -235,3 +235,76 @@ constituents. Its §4 conclusion, that genuine interactivity is "often the
 distal cause" of a representation that does the explanatory work (p. 21),
 is a causal claim: production, on this claim's division. None of the
 `defeated_if` conditions is met. No relation written. The wording is the reader's (Claude, in this session).
+
+## Note of 2026-12-08: Kirchhoff and Kiverstein (2020), read
+
+[LIT-3729](../literature.d/LIT-3729.md), read in [NOTE-tmppdl5b](../notes.d/NOTE-tmppdl5b.md), account [THEORY-tmp5dt0o](../theory.d/THEORY-tmp5dt0o.md). A parallel, on
+this claim's terms. The paper's diachronic constitution is causal,
+"between mere causes and constituent causes" (p. 8), and its criterion for
+a constituent is an intervention that changes the experience (p. 12), so
+its relation falls on this claim's first reading, production over time,
+which interventions can show; it does not claim that interventions reveal
+a relation beyond causation. Its n. 7 bears on the time-resolution clause
+from the other side: "To say that a system is in some particular state X
+at a particular point in time is to say that the average of the system's
+states during that period of time was X" (p. 8). None of the
+`defeated_if` conditions is met. No relation written. The wording is the
+reader's (Claude, in this session).
+
+## Note of 2026-12-08: Hurley (2008), read
+
+[LIT-3757](../literature.d/LIT-3757.md), read in [NOTE-tmp0bcji](../notes.d/NOTE-tmp0bcji.md). **Background, no relation.** The shared
+circuits model gives the constitutive reading of [QUESTION-605](../questions.d/QUESTION-605.md) its case,
+that understanding another's action is running one's own control circuits
+in reverse with output inhibited (pp. 16-17). It is offered as answering
+"how possibly?" rather than "how actually?" (p. 3), and reports no
+intervention; on this claim's division even the interventions Hurley's
+predictions invite (associated deficits, p. 18) would show the mechanism
+used, not that the capacity consists in it. None of the `defeated_if`
+conditions is met. The wording is the reader's (Claude, in this session).
+
+## Note of 2026-12-08: De Jaegher, Di Paolo and Gallagher (2010), read
+
+[LIT-3732](../literature.d/LIT-3732.md), read in full in [NOTE-tmpbletg](../notes.d/NOTE-tmpbletg.md). **A parallel on part 3, a
+contrast in definition; no relation, and none of the defeated_if
+conditions is met.** "What exact role (if any) an element plays in X
+depends on how one chooses to describe and observe X" (p. 443) is this
+claim's description-relativity, stated for the contextual, enabling and
+constitutive roles and not tied to time resolution. Its constitutive
+element is "part of the processes that produce X" and yet "must be present
+in the same time frame as the phenomenon" (p. 443): it straddles this
+claim's reading 1 (produced through) and reading 2 (consists in), and
+leaves the time frame, the resolution part 3 says fixes the verdict,
+unspecified. Its own constitutive case is an over-time dynamical account
+(more sensor-sensor encounters because mutual scanning is stable,
+pp. 444-445), which on this claim's division is production. It offers no
+intervention that changes a synchronic capacity while sparing other parts.
+The wording is the reader's (Claude, in this session).
+
+## Note of 2026-12-08: Hurley and Noë (2003), read
+
+[LIT-3754](../literature.d/LIT-3754.md), read in [NOTE-tmpuo5b0](../notes.d/NOTE-tmpuo5b0.md). Background. Their best human evidence
+for cortical deference is an intervention, TMS to visual cortex of early
+blind Braille readers (p. 139, reporting Cohen et al. 1997, [LIT-tmp4d3s6](../literature.d/LIT-tmp4d3s6.md)),
+from which they conclude to the area's "qualitative expression". They do
+not separate production from constitution, and their explanatory claim is
+made compatible with neural supervenience (p. 161), a synchronic relation.
+Nothing here bears on the claim's division. The claim is unchanged.
+
+## Note of 2026-12-08: Downey (2016), read
+
+Downey's PhD thesis, [LIT-tmpdgpmu](../literature.d/LIT-tmpdgpmu.md), Chapter Four read in [NOTE-tmpglxer](../notes.d/NOTE-tmpglxer.md) (the
+neighbour of [LIT-3746](../literature.d/LIT-3746.md), Unfetched); account [THEORY-tmp7o4p0](../theory.d/THEORY-tmp7o4p0.md). **Background,
+no relation; none of the defeated_if conditions is met.** Downey reads two
+interventions as showing constitution: Gazzaniga's head restraint, which
+stopped split-brain monkeys' cross-cueing (thesis p. 129, [LIT-tmp2qhyt](../literature.d/LIT-tmp2qhyt.md)),
+and laboratory controls in general, which block the skill and act as "a
+second (temporary) split-brain procedure" (p. 143). From them, and from
+the skill's becoming automatic, he concludes that the cues "should
+therefore be considered to be constitutive of experience" (p. 141). On
+this claim's division both interventions show a route through which
+unity is produced, not that unity consists in it, and Downey concedes the
+causal reading for Kinsbourne's head-tilt (p. 126 n. 57), answering only
+that the constitutive one is possible. His learning-over-years mechanism
+is itself a dependence through time. The wording is the reader's (Claude,
+in this session).

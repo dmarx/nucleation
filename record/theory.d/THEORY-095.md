@@ -234,3 +234,26 @@ source: this account would stand without it.
   and the short-arm role, the twins' shared internal factor, does not.
   This account asks the functionalist to do for qualia what the two-factor
   theory does for content, and says nobody has.
+
+## Note of 2026-12-08: Kirchhoff and Kiverstein (2020), read
+
+[LIT-3729](../literature.d/LIT-3729.md), read in [NOTE-tmppdl5b](../notes.d/NOTE-tmppdl5b.md), account [THEORY-tmp5dt0o](THEORY-tmp5dt0o.md). A contrast.
+Its neural-duplicate twins differ phenomenally by environment (p. 9),
+where on Inverted Earth molecule-identical twins keep qualitative content.
+The two need not collide: the paper argues for an affective structure,
+the feeling of being at home, not qualitative colour, and cites Block only
+for the free-floating brain (p. 10), not for Inverted Earth. No relation
+written.
+
+## Note of 2026-12-08: Hurley and Noë (2003), read
+
+[LIT-3754](../literature.d/LIT-3754.md), read in [NOTE-tmpuo5b0](../notes.d/NOTE-tmpuo5b0.md), account [THEORY-tmp6io3w](THEORY-tmp6io3w.md). A contrast. On
+their account, which character an experience has follows a sensorimotor
+pattern that runs through the world and the subject's know-how of it, so
+external rerouting (reversing goggles) can change character once the
+subject relearns the pattern (pp. 151-152), and where know-how does not
+differ "there would be no qualitative difference either" (p. 155). That is
+nearer the long-arm side than the internal accounts this reading leaves
+standing. But they keep neural supervenience (p. 161), so they need not
+deny that internal duplicates share character, and they address neither
+Inverted Earth nor colour. The account is unchanged.

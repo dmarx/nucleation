@@ -130,3 +130,52 @@ extension fundamentally unsustainable" (p. 16). So what makes an
 institution effective now (reliable mechanisms) and what reproduces it
 (relational trust) can diverge. Argued from pathologies and cases, not
 shown; the question is unchanged.
+
+## Note of 2026-12-08: Werner and Hardt (2026), read
+
+[LIT-3726](../literature.d/LIT-3726.md), read in full in [NOTE-tmpljsb7](../notes.d/NOTE-tmpljsb7.md); its account is [THEORY-tmpyddfn](../theory.d/THEORY-tmpyddfn.md).
+Background, partial, with one parallel; no relation. The paper has
+nothing on what counts as meaningful: it makes "no claims about how
+individuals evaluate, rank, or trade off the scenarios" (p. 8). On the
+effective side it separates what is afforded to a collective from who
+may realize it, which institutions allocate (pp. 10–11). On persistence,
+a parallel: capacities allocated at one moment were "conditioned by
+institutions at t–1" (p. 14), one organization reproducing the
+conditions of the other. No condition for coincidence or divergence; the
+question is unchanged. The wording is the reader's (Claude, in this
+session).
+
+## Note of 2026-12-08: Kirchhoff and Kiverstein (2020), read
+
+[LIT-3729](../literature.d/LIT-3729.md), read in [NOTE-tmppdl5b](../notes.d/NOTE-tmppdl5b.md). A parallel, one case. Culture shock is a
+divergence between the organization that formed what counts for a person
+and the one now operative: Eva's expectations, formed in Warsaw, "fail to
+align with the normative expectations regulative of people's activity in
+Vancouver" (p. 5), and the result is "phenomenal lack of attunement"
+(p. 5). It gives the felt cost of the divergence and one route to
+realignment, "Repeated engagement in these practices" (p. 4), not
+conditions under which the organizations coincide or diverge. No
+relation. The question is unchanged. The wording is the reader's (Claude,
+in this session).
+
+## Note of 2026-12-08: Petersson (2017), read
+
+Background. Petersson (2017), [LIT-3727](../literature.d/LIT-3727.md), read in [NOTE-tmpsi67d](../notes.d/NOTE-tmpsi67d.md), treats one
+agent's frame and leaves "causal, epistemic etc." conditions for team
+reasoning "to result in decisions and actions" open (§7, p. 216). The split
+between how the situation is framed and what makes it effective is a thin
+parallel to this question's split between meaning and effectiveness; it has
+nothing on persistence or authority.
+
+## Note of 2026-12-08: Gallagher (2013), read
+
+From [NOTE-tmp2ufur](../notes.d/NOTE-tmp2ufur.md) ([LIT-3761](../literature.d/LIT-3761.md)); its account is [THEORY-tmpy34d4](../theory.d/THEORY-tmpy34d4.md). **A parallel,
+no relation.** One institutional practice sits differently for different
+parties: a charity's way of presenting an identifiable victim "may play a
+causal role" in how donors decide, while, adopted by the charity, "this
+instituted practice may help to constitute the way its members or
+management staff think" (manuscript p. 10). That is a split between what
+shapes the staff's thinking and what moves the donors' conduct, asserted
+and not shown, and the paper calls the difference "less important than the
+outcome" (p. 14). It gives no conditions for coinciding or diverging. The
+question is unchanged.

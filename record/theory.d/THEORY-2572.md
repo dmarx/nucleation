@@ -117,3 +117,34 @@ The authors argue they do not; they offer no observation that tests it.
   uptake is a parallel; no edge.
 - **[CLAIM-1284](../claims.d/CLAIM-1284.md)**: a different stability mechanism (habit, sedimentation),
   not evidence for the reliance loop; no edge.
+
+## Note of 2026-12-08: Segundo-Ortin (2022), read
+
+From [NOTE-tmpjojae](../notes.d/NOTE-tmpjojae.md) ([LIT-3730](../literature.d/LIT-3730.md)), filed as [THEORY-tmpt7tsp](THEORY-tmpt7tsp.md). **A parallel,
+largely convergent, differing on where a norm is; no edge.** Both deny
+that a norm needs a represented seat. Both give stability to habit. Both
+make explicit rules secondary to practice: explicit norms "articulate the
+regularities that are already manifest in the coordinated behaviour of a
+community" (Rietveld 2008, [LIT-tmpzxl1s](../literature.d/LIT-tmpzxl1s.md), quoted p. 15), and rules are
+made "in situ as we reflect upon our habits" (p. 15). They differ on
+location. Segundo-Ortin has individuals "developing habit-based preferences
+and attention habits" (p. 15), closer to the "in individuals" placement
+Petracca and Gallagher reject. They place the norm in the relation and the
+practice. Segundo-Ortin does not ask the 'where' question. On this
+reading's first gap, how a practice fixes correctness, he offers a little
+more: correction by others in guided participation, with novices supervised
+by "others who will intervene if correction is needed" (p. 11). He does not
+work it out. They are not rivals. The status is unchanged.
+
+## Note of 2026-12-08: Gallagher (2013), read
+
+[LIT-3761](../literature.d/LIT-3761.md), read in [NOTE-tmp2ufur](../notes.d/NOTE-tmp2ufur.md), is the earlier statement of the socially
+extended mind this account builds on ([THEORY-tmpy34d4](THEORY-tmpy34d4.md)). **Background, a
+contrast in emphasis.** In 2013 the legal system's answer types and rules
+are "part of a system – stored in a system – a system previously
+established in cognitive processes, and maintained in textual,
+technological, institutional procedures or cultural practices" (manuscript
+p. 5): stored rules and texts carry the institution beside practices. The
+2025 account places norms in practices and not in stored content. The
+earlier paper already credits "local custom/practice" with cognitive work
+(p. 11). No change.

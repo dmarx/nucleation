@@ -2,7 +2,7 @@
 {#- .claude/briefs/file-reading.md.j2: the brief's template, rendered with its standing instructions into docs/briefs/file-reading.md (ADR-189) -#}
 ---
 name: file-reading
-version: 1
+version: 2
 status: current
 purpose: >-
   File a reading the worker has just made, as a drafter in a shared tree: its NOTE, THEORY, LIT update, dated notes, the works it quotes, and the support judgements it makes (read-and-file steps 8 and 9).
@@ -16,6 +16,15 @@ used:
     it quoted: two filers registered the works they quoted, the rest
     left them, and none filed an ARG, so the lead filed two ARGs and a
     registration sweep afterwards. Persisted as v1 with the rule fixed.
+- date: '2026-12-08'
+  pr: https://github.com/dmarx/nucleation/pull/1043
+  outcome: >-
+    Twenty filers under v1, after the second batch's readers. They
+    registered the works they quoted and filed their ARGs. Two points
+    needed a ruling again and again: the lead's "status Read" for a LIT,
+    which has no such status, and an ARG for a judgement whose target is
+    a QUESTION or THEORY, or whose rejected conclusion no entry holds.
+    v2 states both.
 ---
 
 # Brief: file the reading you just made, in the shared tree
@@ -85,7 +94,8 @@ and the reply; where it is silent, the skill governs. Apply `{CHANGES}`.
    title asserts (ADR-065), `warrant` and `defeated_if`, and its relations
    where the report names the reading as evidence (`corroborates`,
    `bounds`, `bears_on`; ADR-058, ADR-094, ADR-093).
-3. **The LIT**: status, `status_note`, a new history version and the
+3. **The LIT**: status (`Active` once read, whatever the lead's
+   shorthand; `Read` is the NOTE's status, not the LIT's), `status_note`, a new history version and the
    summary rewritten from the reading. Correct the citation from the text,
    and correct what the record said of the work before it was read where
    the reading shows it wrong.
@@ -102,7 +112,11 @@ and the reply; where it is silent, the skill governs. Apply `{CHANGES}`.
    load-bearing or contested (step 9, ADR-061): where the reading carries
    less than a claim cited it for, narrows what it corroborates, or does
    not show what it was said to. "X does not show Y" is the ARG from X to
-   Y, Rejected; its title names its route (ADR-136).
+   Y, Rejected; its title names its route (ADR-136). An ARG concludes
+   only a CLAIM or a TERM. A judgement about a QUESTION or a THEORY goes
+   in a dated note on it. Where the conclusion the reading rejects is
+   held by no entry, ask the lead for a counter CLAIM in the voice of
+   whoever put it forward, and have the ARG conclude that (step 9).
 
 ### Your report
 
@@ -115,6 +129,11 @@ with its page or section; any `promote_when` met; any bearing left out,
 with why; and any work quoted that you could not identify.
 
 ## Changes
+
+- v2 (2026-12-08): a read LIT is `Active`, not `Read`. An ARG concludes
+  only a CLAIM or a TERM; a judgement about a QUESTION or THEORY is a
+  dated note, and a rejected conclusion no entry holds gets a counter
+  CLAIM, with the lead's go-ahead.
 
 - v1 (2026-12-08): persisted from the scratchpad brief of the "Susan
   Hurley Themes" reading batch (v0), whose hard rules allowed only NOTEs

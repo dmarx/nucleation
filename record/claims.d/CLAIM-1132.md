@@ -82,3 +82,13 @@ A56 §8's study is [CASE-388](../cases.d/CASE-388.md).
 ## Standing
 
 Proposed, in A's voice.
+
+## Note of 2026-12-08: Werner and Hardt (2026), read
+
+[LIT-3726](../literature.d/LIT-3726.md) ([NOTE-tmpljsb7](../notes.d/NOTE-tmpljsb7.md), [THEORY-tmpyddfn](../theory.d/THEORY-tmpyddfn.md)). A parallel, not evidence: the
+paper's institutions reach untried possibilities through "a subset
+dedicated to problem-solution specification, thus constraining the
+capability for reaching beyond the existing realizations" (p. 14), as
+this claim's possibility space is shaped by what members can make
+intelligible to those empowered to let them act. No relation; the claim
+is unchanged. The wording is the reader's (Claude, in this session).
