@@ -294,3 +294,11 @@ Not needed: the work was read in full.
 - Wrong theory: from the LIT summary I expected an argument against
   interaction constituting social cognition; the paper brackets it and
   argues methodology.
+
+## Filed (2026-12-08, in the shared tree, uncommitted)
+
+NOTE-tmp8oih1 (Read), THEORY-tmptfjdu (Proposed, interpretive, no
+relations), LIT-tmplxyuz to Active (version 2 corrects the constitution
+overstatement). Dated notes on THEORY-582, CLAIM-528, THEORY-520, LIT-571,
+NOTE-456, QUESTION-tmpm1lkd (assistant's inference, no edge), QUESTION-009,
+CLAIM-172, QUESTION-tmpftfip, LIT-tmp7szsv. CLAIM-173 left out (Rejected).
