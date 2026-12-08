@@ -295,3 +295,23 @@ transmission, or a place's history, is filed two ways ([CLAIM-1129](../claims.d/
 the run's lean; [CLAIM-1206](../claims.d/CLAIM-1206.md)), and turns on this question's open part,
 whether supporters' memory is transmission. The question is unchanged and
 stays Open.
+
+## Note of 2026-12-08: Pham (2025), read
+
+From the reading in NOTE-tmp61iea (LIT-tmpog7d8; THEORY-tmplre4u,
+which now `bears_on` this question). **A rival, non-causal candidate
+answer.** Pham's account of what carries an organized group through change
+of members and of structure is its goal or function: the group "persists as
+long as there is still an overarching goal that remains", and radical
+changes end it "because the group would then cease to serve its original
+goal or function" (p. 111). The goal separates look-alike groups only when
+individuated de re, each team's goal being "that it wins, specifically"
+(p. 112). It is not an answer here: it gives no criterion separating
+continuation, branching descent and independent reconstitution, hands
+verdicts on cases to social scientists and historians (fn 43), and never
+considers causal continuity. Two things it offers the question: the
+Beatles–Queen "trout-turkey" (pp. 106–107), an independent reconstitution
+in the question's sense that formal structure cannot exclude; and the
+Sugababes, cited as a real case of gradual total turnover, "the Ship of
+Theseus problem for groups", left open (fn 44, p. 113). The question is
+unchanged and stays Open.

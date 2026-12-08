@@ -48,3 +48,11 @@ The reading in [NOTE-1895](../notes.d/NOTE-1895.md); its key results are quoted 
 ## What it does not say
 
 What fixes the content of members' entitlements, or which successor bears an obligation in a contested succession. It does not answer whether a later collective is the earlier one; it argues the question can be bypassed for responsibility.
+
+## Note of 2026-12-08: Pham (2025), read
+
+Pham (2025), LIT-tmpog7d8, read in NOTE-tmp61iea, is a **contrast**: she
+works on numerical identity through change of members and structure, by
+structure and finally by goal (p. 112), where Thompson argues that
+obligations pass to successors whether or not they are the same group. No
+relation.

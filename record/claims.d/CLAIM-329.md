@@ -334,3 +334,21 @@ major-league club as one tradition across three organizations with no
 transmission between them, which meets the defeater unless supporters'
 memory counts as transmission. The league's own pages were not reached.
 The claim is unchanged.
+
+## Note of 2026-12-08: Pham (2025), read
+
+From the reading in NOTE-tmp61iea (LIT-tmpog7d8; THEORY-tmplre4u).
+**A contrast, with partial support.** Pham supports the against-resemblance
+arm for organized groups: a coarse group structure "would at the same time
+be realized by numerous other four-piece sets all over the world—and
+surely, this cannot be the correct result" (p. 108), and structurally
+identical dyads are two groups (pp. 108–109). Her remedy is not causal
+transmission but a de re goal: a group "persists as long as there is still
+an overarching goal that remains" (p. 111). She never considers a causal
+criterion, though her Beatles–Queen case (pp. 106–107) is one it decides
+directly, since nothing passed from the one band's organization to the
+other's; her realization views decide it only "by stipulating, as a fact
+of the world" (p. 107). No case in the paper is a continuation without a
+causal path, so it does not meet this claim's defeater. No `corroborates`
+is written: the reading supports the premise the claim shares with it, not
+the claim's thesis, on which it offers a rival. The claim is unchanged.

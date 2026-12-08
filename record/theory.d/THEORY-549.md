@@ -142,3 +142,31 @@ design.
   realizes several structures, each a distinct group, there are several
   coincident candidates for what citizens represent. The application is
   the record's ([NOTE-390](../notes.d/NOTE-390.md)).
+
+## Note of 2026-12-08: Pham (2025), read
+
+From the reading in NOTE-tmp61iea (LIT-tmpog7d8). **Does §3 meet this
+account's `promote_when`? No.** The `promote_when` asks for three things.
+
+- *Persistence conditions through a change of structure.* §3 offers
+  them, and this is the first reading in the record that does: for the
+  realization view this account holds, Four-Dimensional Realization
+  ("Social groups are perdurant material objects whose temporal parts are
+  realizations of structures", p. 102) and Three-Dimensional Realization
+  ("endurant material objects constituted by realizations of structures",
+  p. 103). But they are frames, not conditions: which realizations make
+  one group is settled "by stipulating, as a fact of the world" (p. 107),
+  and the condition the paper does state, Determinable Property (p. 105),
+  belongs to the Property view this account rejects and meets a dilemma
+  Pham leaves open (p. 108). The positive view is not finished.
+- *An occupation condition that survives vacancies.* Assumed away: "let
+  us assume, here and henceforth, that all replacements happen instantly;
+  there is never a vacant seat" (fn 22, p. 100).
+- *Coincidence met head on.* Pham's case is the Simpsons as a family and
+  a bowling team: "It is the team that plays and wins, not the family; the
+  trophy then belongs to the team, not the family" (p. 95). That is
+  another example of the kind the `promote_when` says cannot settle it,
+  about a fact the record does not hold, and Uzquiano's alternative is
+  cited (fn 16) but not engaged.
+
+The status is unchanged; the lead and the owner decide.

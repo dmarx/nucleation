@@ -165,3 +165,13 @@ arm C.
 ## Note of 2026-11-07: cited for collectives, from the second share of "Individuation, Possibility, and Disposition"
 
 A55 §2 of the second share of the exchange "Individuation, Possibility, and Disposition" (2026-11-06 to 07; https://chatgpt.com/share/6aeea2bc-d280-83e9-ac1f-f6772adf263c), answering the owner's U25, says this claim "already explicitly permits organizational histories to branch, merge, and overlap", and A55 §4 has the Freenode and Redis successions illustrate it. The words are in this claim's body, from A10, but the claim is about a self that persists through inactivity. For collectives the record's entry is [CLAIM-328](CLAIM-328.md) (Active), with plural successors and no branching identity, answering [QUESTION-290](../questions.d/QUESTION-290.md); A55 does not cite either. The succession instances are gathered in [CASE-223](../cases.d/CASE-223.md), which illustrates [CLAIM-328](CLAIM-328.md). Unchanged.
+
+## Note of 2026-12-08: Pham (2025), read
+
+From the reading in NOTE-tmp61iea (LIT-tmpog7d8). **A contrast.** Pham's
+Property view lets a group "exist independently of any realization of
+it—including before and after any such realizations" (p. 99), so a
+dormant group would be the same group, numerically, when realized again.
+This claim holds that reinstatement can branch and so is not identity;
+Pham does not discuss two realizations of one structure at once except as
+a defect (p. 108). No relation. The claim is unchanged.

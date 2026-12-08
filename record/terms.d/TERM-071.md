@@ -132,3 +132,16 @@ rather than its continuous running", which is sense 5. So the arm has
 senses 3 and 5 without senses 1 and 2: the two entries do not disagree
 on the arm, but "without the others" overstates it. The definition is
 unchanged.
+
+## Note of 2026-12-08: Pham (2025), read
+
+From the reading in NOTE-tmp61iea (LIT-tmpog7d8).
+**Qualifies.** Pham's "persistence" is numerical identity over time; the
+Beatles' end is an "existential" change, not a "qualitative" one (p. 107).
+Her persistence-makers are an invariant determinable structure (p. 105)
+and a maintained goal (p. 111), and neither is one of this term's five
+senses. Her Property view lets a group "exist independently of any
+realization of it—including before and after any such realizations"
+(p. 99), which resembles sense 5 but is offered as identity, which this
+term says sense 5 is not. An entry citing Pham should say that her sense
+is identity by type or by goal. The definition is unchanged.

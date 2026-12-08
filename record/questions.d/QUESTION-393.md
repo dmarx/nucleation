@@ -158,3 +158,13 @@ The owner, at U15 of the exchange "Individuation, Possibility, and Disposition" 
 > sounds like we might be developing an argument for a form of Structuralism
 
 The quoted lines are A's; the building on them is the owner's. The owner's observation, that identity as "a maintained set of commitments" is "a form of Structuralism", carries this question's transformations "of time" from the individuation of objects and kinds to an individual's persistence. The record's structuralism ([CLAIM-136](../claims.d/CLAIM-136.md), [CLAIM-134](../claims.d/CLAIM-134.md)) comes from the translation and realizability lines and is about communicative kinds and objects, not persistence. A34 §3 gives the obstacle: the structure itself changes, S_0 → S_1 → … under maps that are not isomorphisms. A34 §4 gives the fork, where two structurally equivalent repositories become two individuals; that is [CLAIM-134](../claims.d/CLAIM-134.md)'s point that numerical plurality without relational differentiation concedes a non-relational ground. Open.
+
+## Note of 2026-12-08: Pham (2025), read
+
+From the reading in NOTE-tmp61iea (LIT-tmpog7d8). **Instances for social
+groups.** Pham's structural changes, roles added (two seats on the Supreme
+Court in 1837) or altered (the 25th Amendment) (p. 100), are
+transformations "of time" under which, she holds, a group stays
+individuated, and her structurally identical dyads (pp. 108–109) are cases
+where relational structure fails to individuate. Her answer is to add
+goals to the structure (p. 111). No relation; the question stays Open.

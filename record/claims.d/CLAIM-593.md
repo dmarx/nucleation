@@ -209,3 +209,15 @@ In A55 §1 of the second share of the exchange "Individuation, Possibility, and 
 
 ## Note of 2026-11-19: Carnap, read
 Background ([NOTE-2110](../notes.d/NOTE-2110.md)). Carnap's isomorphic state-descriptions share every structural feature yet differ in which individuals have which properties (§§26–27, 34), and he separates a law's content, invariant under L-equivalent reformulation, from its formulation (§38). Isomorphism there is a relation between descriptions, not persistence of anything, which is consistent with the claim. No relation.
+
+## Note of 2026-12-08: Pham (2025), read
+
+From the reading in NOTE-tmp61iea (LIT-tmpog7d8).
+**A parallel in the social domain.** Both directions appear for organized
+groups: a court persists through added seats (pp. 100–101), and
+structurally identical dyads are two (pp. 108–109). Pham's conclusion that
+the issue "is not merely a matter of what level of determination or
+specificity the relevant structure should be at, but what kind of
+information it should specify" (p. 110) parallels this claim's "structure
+added by assumptions about the domain". It is an analogy from groups to
+mechanisms, so no relation. The claim is unchanged.
