@@ -31,6 +31,8 @@ summary: >-
   (Claude, in this session); adopting it is the owner's call.
 ---
 
+<!-- inactive-ok-file: THEORY-tmp3qprc THEORY-tmpuhn33 THEORY-tmpqvkna THEORY-tmpmgdt6 CLAIM-tmp02pi0 — Proposed; the readings and claim filed by the readings run of 2026-12-08 -->
+
 # LEAD-395: Read the literature on vulnerability-based obligation and on reasonable reliance, assurance and legitimate expectations, for the ground of an owed reliance
 
 ## What it would do
@@ -49,3 +51,29 @@ The lead is marked `agent` all the same, at the owner's ruling of
 for a lawful copy, and asks the owner for one only if none is reached.
 Its case work is [LEAD-382](LEAD-382.md). Which works on reliance and assurance to
 register.
+
+## Note of 2026-12-08: readings run
+
+Carried out by a delegated worker on the branch claude/lead-395-readings.
+What was done, in the lead's order:
+
+- **Faulkner** (LIT-3398): no lawful copy; now Unavailable. Its abstract
+  and the editors' summary were read and recorded in its dated note, which
+  corrects its description.
+- **Goodin's article** (LIT-2535): tried again, still no lawful copy; the
+  1988 restatement's course copy now needs a login. The book (LIT-2531) was
+  not in scope (no whole books) but its route was checked with the
+  article's. A neighbour was read instead: Adobor 2022 (THEORY-tmp3qprc).
+- **Registered and read**, as the works on reliance, assurance and
+  legitimate expectations the lead calls for: Brown 2017
+  (THEORY-tmpuhn33), Colla 2017 (THEORY-tmpqvkna), Faggion 2025
+  (THEORY-tmpmgdt6), and Adobor 2022 above.
+- **Filed**: CLAIM-tmp02pi0, the assistant's answer in part to
+  QUESTION-538, and dated notes on QUESTION-538, CLAIM-1212, CLAIM-671,
+  CLAIM-690 and CLAIM-713.
+
+What remains: Goodin's own text, for which the lead's fallback is to ask
+the owner for a copy; and the classic promissory works not reached,
+Scanlon's "Promises and Practices" (1990) and Kolodny and Wallace (2003),
+both on subscription only, and Rivera-López (2005), whose repository
+returned HTTP 403. The lead's status and stage are the owner's.

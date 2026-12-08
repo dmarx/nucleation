@@ -33,5 +33,5 @@
 
 
 
-- Dated note on LEAD-395.
-- Changelog fragment record/changelog.d/lead-395.md.
+- Dated note on LEAD-395 and changelog fragment: done. Run complete; report sent.
+
