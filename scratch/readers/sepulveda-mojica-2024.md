@@ -266,9 +266,9 @@ mention Mojica).
 - Provenance: publisher's open-access PDF (CC BY per OpenAlex),
   https://link.springer.com/content/pdf/10.1007/s11229-025-05308-9.pdf,
   HTTP 200, 2026-12-08, 25 pp. Read: abstract (p. 1) and the passages
-  citing the work (pp. 13–14, Sect. 3); searched the whole text for
+  citing the work (p. 8 of 25, Sect. 3; the "13" in the extracted text is not a page number); searched the whole text for
   "tension", "inhibit", "dialectic", "transform".
-- What it says of the work, by the second author: p. 13, "Behavior
+- What it says of the work, by the second author: Sect. 3, p. 8, "Behavior
   settings are actively sustained and potentially transformed by
   individuals' activities (Sepúlveda-Pedro & Mojica, 2024), but they do not
   depend on a particular individual's use. If one person stops using these
