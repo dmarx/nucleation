@@ -388,3 +388,15 @@ experience has, not a perspective, and the registration's gloss that the
 paper bears on "whether what fixes a perspective's character is its
 organization or its realizer" is corrected on LIT-3754. The term is
 unchanged.
+
+## Note of 2026-12-08: Segundo-Ortin (2022), read
+
+From NOTE-tmpjojae (LIT-3730). **A parallel, no relation.** Sense 1 has
+availability, significance and efficacy mutually conditioned. The paper
+has, for an individual, significance (educated intention) conditioning
+what becomes perceptually available: with the information held fixed, "What
+changes, I hold, is our tendency to seek this information in different
+situations" (p. 8), and intention "also makes it possible that we access
+information not previously present" (p. 7). "Perspective" is not a term of
+the paper; "from a socio-normative perspective" (p. 2) is ordinary usage.
+The term is unchanged.

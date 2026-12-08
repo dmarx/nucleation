@@ -141,3 +141,34 @@ depended on them since infancy" and not for "a recently operated
 commissurotomy patient". That bears on how a single unity forms (see
 QUESTION-607), not on either part of this question. The question is
 unchanged.
+
+## Note of 2026-12-08: Segundo-Ortin (2022), read
+
+From NOTE-tmpjojae (LIT-3730), filed as THEORY-tmpt7tsp. **A parallel for
+part 1, at the level of individuals; background for part 2. No relation.**
+The paper gives a mechanism by which a community's norms become its
+members' habits without the members representing them: guided
+participation in roles, "By actively participating in social roles,
+individuals educate their intention according to what is socially expected
+from them" (p. 12), with no forcing, "novices need not be forced to comply
+with certain norms" (p. 12). That fits part 1's reproduction without
+reflexive governance, beside the Lewis-Martin note's reproduction without
+endorsement. It is an account of how individuals acquire norms. It does not
+say how the community's norms persist or change as a whole, or who arranges
+the "field of promoted action" (p. 11). On part 2 it has only a hint:
+explicit norms are made "in situ as we reflect upon our habits" (p. 15), and
+making one explicit is "a way to negotiate the situation itself" (fn 13,
+p. 16). That is not developed. The question is unchanged.
+
+## Note of 2026-12-08: Gallagher (2013), read
+
+From NOTE-tmp2ufur (LIT-3761); its account is THEORY-tmpy34d4. **Background,
+part 1, no relation.** Mental institutions are made "via our own (shared)
+mental processes, or we inherit them as products constituted in mental
+processes already accomplished by others" (manuscript p. 6), and the
+judgments made through them "contribute to the continued working of the
+system in the form of precedents" (p. 5): reproduction through use,
+described and not explained. On part 2 the paper only asks critical theory
+to "turn its critical reflective eye" on "the instituted practices of such
+reflections" (p. 13), a call for reflexive scrutiny, not conditions for
+it. The question is unchanged.

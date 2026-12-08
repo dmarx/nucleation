@@ -305,3 +305,14 @@ learning works" (p. 6) the view that what is learned is "fully
 internalized" and the practice then idle. Nothing on the subject sense
 beyond the claim that attunement is phenomenal. No relation written. The
 wording is the reader's (Claude, in this session).
+
+## Note of 2026-12-08: Segundo-Ortin (2022), read
+
+From NOTE-tmpjojae (LIT-3730). **Background, on the side of the rival this
+claim's status notes keep live; no relation.** The paper explains how
+members come to perceive and act by their community's norms through
+dispositions alone: "habit-based preferences and attention habits" (p. 15),
+Deweyan habit, acquired by guided participation. It names no
+organizational perspective and needs none. It is an individual-level
+account of the kind "habitus and transposable schemas" stand for, and it
+makes no comparison of predictive power. The claim is unchanged.

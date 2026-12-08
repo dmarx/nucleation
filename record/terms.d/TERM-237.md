@@ -74,3 +74,15 @@ depth and height (p.201), is a dimensional assessment of the organization
 of salience beside this term's list of dimensions. The contrast: the paper
 says nothing about who governs the arrangements that shape salience,
 which is this term's centre. The term is unchanged.
+
+## Note of 2026-12-08: Segundo-Ortin (2022), read
+
+From NOTE-tmpjojae (LIT-3730). **A parallel and a contrast, no relation.** To
+the education of attention, which the note on Rietveld and Kiverstein reads
+as others shaping salience, the paper adds that others educate what one
+*seeks*, through roles and a "field of promoted action" (p. 11). The
+result is "an unnoticed identification of the individual with the norm"
+(p. 12). That bears on this term's
+clause on "whether the arrangements producing those influences remain
+contestable". The paper does not ask whether they are. The term is
+unchanged.

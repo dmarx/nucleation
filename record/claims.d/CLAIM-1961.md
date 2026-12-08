@@ -148,3 +148,25 @@ partly depend on the realizable one for that group. THEORY-tmpyddfn
 `corroborates` this claim for the afforded/realizable pair only
 (ARG-tmp6gpme). The claim's status is unchanged. The wording is the
 reader's (Claude, in this session).
+
+## Note of 2026-12-08: Segundo-Ortin (2022), read
+
+From NOTE-tmpjojae (LIT-3730), filed as THEORY-tmpt7tsp. **A parallel at the
+individual level, with a further set: the permitted. No edge.** The
+education of intention is learning "what affordances we are allowed to take
+advantage of" (p. 8), "what affordances are appropriate to seek and
+actualize given the situation" (p. 8). That is a normative filter between
+the available and the salient: what one may seek, learned from others. It is
+the individual counterpart of this claim's authorized set, which is an
+organization's. Roles distribute it, constraining "what affordances can be
+utilized, by whom, and when" (Reed 1993, LIT-tmpf5sqp, quoted p. 4). The
+paper's cases are of the available and not sought: office tables whose
+climbability is "equally present in all circumstances" (p. 8), and insects
+not perceived as food (pp. 4, 15). They are all at second hand, and all
+individuals'. They are no case of an organization's sets coming apart, so
+no relation is written. The paper also makes salience follow permission
+("it is only after the individuals know what it is acceptable for them to
+do (education of intention) that they can educate their attention", p. 2).
+That runs against the claim's "none of them is fixed by another" for the
+individual case, but only as an ordering of learning, not a fixing of one
+set by another. The claim is unchanged.
