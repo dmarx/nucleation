@@ -180,3 +180,52 @@ A13 §7 reads authoritarian consolidation as constitutional capture:
 "acquiring influence over the processes through which that organization
 evaluates authority itself". That is filed within [CLAIM-1867](CLAIM-1867.md). Both
 applications are illustrations; the claim is unchanged.
+
+## Note of 2026-12-08: the exchange "Academic Research on Prisons", A4 §VI
+
+A4 §VI (A's voice, on the owner's U4, "apply your candidate thesis to
+identify additional cases that illustrate it") restates this claim's
+three stages almost word for word, as its own proposal:
+
+> **Stage 1 — Objective displacement**
+>
+> The institution optimizes an activity or metric that diverges from its
+> independently justified purpose.
+>
+> **Stage 2 — Evaluative entrenchment**
+>
+> The institution acquires capabilities through which it can influence
+> the evidence, criteria and allocations that sustain it.
+>
+> **Stage 3 — Constitutional capture**
+>
+> The institution's reproduction becomes increasingly insulated from the
+> effective authority of those entitled to govern, challenge or
+> reorganize it.
+
+"Analytically distinguishable stages, not a necessary chronological
+sequence", which is this claim's "need not come in order or all occur".
+A offers them as new: "The proposed taxonomy and refined thesis are new
+suggestions for the research program, not established findings", having
+"not checked all of them against Nucleation's extensive existing case
+registry for duplication". They are this claim, filed from the exchange
+"Alignment consequences brainstorm"; the duplication is unacknowledged,
+not a second source.
+
+One stage differs. A renames the middle stage **evaluative
+entrenchment**: where this claim's jurisdictional expansion is the
+criterion gaining influence over further domains (reach, as CLAIM-1400
+holds it), A's is the institution gaining influence over "the evidence,
+criteria and allocations that sustain it". That moves part of what this
+claim puts in its third stage (compromising the mechanisms that could
+identify or constrain the consequences) into the second, and drops reach
+from the sequence. A does not argue the change. The A4 cases filed with
+it (credit ratings, CASE-tmpjjvty; for-profit colleges, CASE-tmpoy3g4;
+Medicare Advantage, CASE-tmp2wxw7) fit evaluative entrenchment better
+than jurisdictional expansion, which is some reason to think the claim
+may want a fourth stage or a split second one. That revision waits on
+the owner; the claim is unchanged.
+
+A4 §V's research hypotheses, filed as LEAD-tmp6zwbf, advance this claim;
+the for-profit college case (CASE-tmpoy3g4) illustrates it; and A4's own caveat, "a selective
+collection rather than a systematic comparative study", is ARG-265's.
