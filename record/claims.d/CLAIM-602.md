@@ -288,3 +288,14 @@ Slaby's harm runs through habituated affect, not through capacity lost to
 substituted work. His nearest passage, that devices give access that
 "quickly exceeds what an individual employee can reliably process" (The
 socially invaded mind II), is overload, not erosion. No relation.
+
+## Note of 2026-12-08: Gallagher and Petracca (2022), read
+
+From NOTE-tmpucw31 (LIT-tmpjh637), filed as THEORY-tmpb8wwy. **A parallel,
+qualitative and weaker.** The paper suspects that "a consistent practice of
+automatic endorsement may cause the atrophy of cognitive capacities rather
+than the extension of those capacities" (p. 17): the same direction as this
+claim's erosion, stated as a suspicion ("It is easy to suspect"), without a
+model, a disuse premise or the order-of-use result. It adds that
+"relational capacities would become atrophic as well" (p. 17). No relation:
+the passage is not evidence for the model.

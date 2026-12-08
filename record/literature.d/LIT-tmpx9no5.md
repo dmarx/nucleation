@@ -52,3 +52,12 @@ institutions and social practices as constituents of cognitive activity, not
 only external constraints on individual decision-making. It bears on
 [QUESTION-259](../questions.d/QUESTION-259.md) and [QUESTION-264](../questions.d/QUESTION-264.md), and on the distributed-agency line's question
 of where a cognitive organization's boundary falls.
+
+## Note of 2026-12-08: Gallagher and Petracca (2022), read
+
+LIT-tmpjh637 (NOTE-tmpucw31) cites this paper as the source of the socially
+extended mind and the cognitive institution (pp. 2, 5), and quotes
+Gallagher 2018 for the legal system: institutions "allow us to think in
+ways that would not be possible without such institutions" (p. 5). That is
+consistent with this entry's description, at second hand; this work's own
+text is still unread.

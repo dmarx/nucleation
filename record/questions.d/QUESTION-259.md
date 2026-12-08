@@ -107,3 +107,11 @@ habituation, "'conservation devices'" (p. 8), partly arranged by
 management and partly self-arranging, "always going beyond what was
 planned" (p. 7). No data, and part 2, reflexive governance, is not
 addressed. Relation: THEORY-tmptao4j `bears_on`. The question is unchanged.
+
+## Note of 2026-12-08: Gallagher and Petracca (2022), read
+
+From NOTE-tmpucw31 (LIT-tmpjh637). **Background, no relation.** The paper's
+socially extended institutions are "built upon (constituted by) social
+interactions" (p. 6) and organized by task dependency, after Slors (p. 6).
+It says how such an institution is sustained, not how it comes to govern
+itself.

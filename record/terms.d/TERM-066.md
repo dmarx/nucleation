@@ -274,3 +274,13 @@ such subliminal affective resonances—able to resonate with others so as to
 influence and control group decisions and implicit norms?" (p. 7). That is
 the channel without an evaluation of evidence or a standard from outside.
 No relation.
+
+## Note of 2026-12-08: Gallagher and Petracca (2022), read
+
+From NOTE-tmpucw31 (LIT-tmpjh637). **Background only.** The paper's rating
+agencies issued high ratings through "organizational imbalances within
+rating agencies" and "an inadequate evaluation model" (p. 18), and their
+ratings "de facto had normative value for investment institutions" (p. 18).
+That is misplaced reliance on an evaluator, not evaluation driven by the
+party evaluated, and the paper does not say which sense of capture, if any,
+applies. No relation.

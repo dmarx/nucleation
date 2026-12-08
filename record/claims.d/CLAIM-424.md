@@ -196,3 +196,12 @@ which have brought about our subjective and evaluative perspectives"),
 answered by a stance, "enlightened involvement", not a mechanism. It
 consists with the claim's rider that the capacity to revise is not the
 capacity to revise well. No relation.
+
+## Note of 2026-12-08: Gallagher and Petracca (2022), read
+
+From NOTE-tmpucw31 (LIT-tmpjh637). **Background.** The paper's nearest
+passage is the 2008 counterfactual, that relational trust could have let
+"dissenting voices about the unreliability of the pricing mechanism" be
+heard (p. 18), which touches an institution's capacity to correct a
+mechanism it relies on. It does not discuss an institution examining or
+revising its own standards. No relation.

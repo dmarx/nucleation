@@ -118,3 +118,15 @@ itself by sedimentation into "habits and routines" (p. 11). That is
 evidence that the three can coincide, for norms enacted in coordination,
 not an answer to when they come apart; the paper does not consider a
 divergence. The wording is the reader's (Claude, in this session).
+
+## Note of 2026-12-08: Gallagher and Petracca (2022), read
+
+From NOTE-tmpucw31 (LIT-tmpjh637); its account is THEORY-tmpb8wwy, which
+now `bears_on` this question. **On the reproducing organization.** The
+authors argue that an institution can extend cognition through reliance on
+impersonal mechanisms (p. 15) but cannot keep doing so: "the lack of both
+interpersonal relationships and relational trust makes institutional mind
+extension fundamentally unsustainable" (p. 16). So what makes an
+institution effective now (reliable mechanisms) and what reproduces it
+(relational trust) can diverge. Argued from pathologies and cases, not
+shown; the question is unchanged.

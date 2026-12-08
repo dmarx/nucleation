@@ -170,3 +170,15 @@ evaluative outlook that would govern it (Outlook: the critics are "the
 'products'" of the domain). An arrangement could keep every governing means
 the claim lists while shaping who uses them. No relation: the claim is not
 about affect and the reading gives no evidence on it as stated.
+
+## Note of 2026-12-08: Gallagher and Petracca (2022), read
+
+From NOTE-tmpucw31 (LIT-tmpjh637), filed as THEORY-tmpb8wwy. **Partly a
+contrast, partly a parallel.** The paper does not ask which capacity a
+support takes over: its atrophy worry attaches to automatic endorsement of
+reliable mechanisms in general (p. 17), and pencil-and-paper arithmetic is
+its model case of mind extension, not of loss (p. 4). Its parallel is the
+2008 passage: relational trust could have helped by "allowing dissenting
+voices about the unreliability of the pricing mechanism to be heard within
+the financial community" (p. 18), a capacity to challenge an arrangement's
+representations in this claim's sense. No relation.
