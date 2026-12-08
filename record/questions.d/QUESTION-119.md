@@ -3,8 +3,17 @@ number: 119
 status: Open
 formerly:
 - QUESTION-tmpxrbo1
-title: 'When a diffusely organized population with no procedure for collective judgment is credited with a stance, or with an effect on an outside institution, when is the credit due to the population as organized, and when is it a biased sample of what some members said or did?'
-version: 1
+title: 'When a diffusely organized population with no procedure for collective judgment is credited with a stance, or with an effect on an outside institution, what in general separates credit due to the population as organized from a biased sample of what some members said or did, beyond the one route of a minority made prototypical by outside conflict?'
+version: 2
+history:
+- version: 2
+  date: '2026-12-08'
+  note: >-
+    Split at the owner's word after the promotion review of 2026-12-08
+    (ADR-049). The answered part, whether under outside conflict a group
+    process can fix a fanbase's public stance, is QUESTION-tmpm8dhr,
+    answered by CLAIM-493. This question is narrowed to the general
+    criterion and stays Open.
 tags:
 - social-ontology
 - agency
@@ -25,7 +34,7 @@ summary: >-
 
 <!-- inactive-ok-file: CLAIM-1022 CLAIM-1052 — new; filed by the lead run of 2026-11-23 -->
 <!-- inactive-ok-file: CLAIM-192 — Proposed; open claims, readings and works registered unread, cited as open, nothing here rests on their being settled -->
-# QUESTION-119: When a diffusely organized population with no procedure for collective judgment is credited with a stance, or with an effect on an outside institution, when is the credit due to the population as organized, and when is it a biased sample of what some members said or did?
+# QUESTION-119: When a diffusely organized population with no procedure for collective judgment is credited with a stance, or with an effect on an outside institution, what in general separates credit due to the population as organized from a biased sample of what some members said or did, beyond the one route of a minority made prototypical by outside conflict?
 
 ## Why it is a question
 
@@ -97,3 +106,18 @@ shows where this question's "biased sample" worry enters an effect:
 the record knows of the case because the video was famous, and allowing
 for that ascertainment takes the observation's factor for circulation
 over a bare list from about ten or more to under two.
+
+## Note of 2026-12-08: split
+
+The part CLAIM-493 answers is QUESTION-tmpm8dhr. Under outside conflict,
+a fanbase's extreme members become more prototypical, so a minority can
+fix the public stance by a group process. CLAIM-493's `answers` link moved
+there with LEAD-tmpdw7fb, its fanbase test. Everything else stays here,
+because it bears on the general criterion or on effects:
+
+- CLAIM-490 (stance weighted toward the committed) is a different route.
+- CLAIM-332 and the Juggernaut entries concern effects.
+- CASE-104's four readings are this question's test.
+- LEAD-136 specifies the measures that would separate them.
+- QUESTION-261 concerns a norm a private majority rejects.
+- SYNTHESIS-052 integrates the whole line.
