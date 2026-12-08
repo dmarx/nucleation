@@ -228,3 +228,19 @@ are" (draft p. 7 n. 2). Gillett, Whyte, Hewitson and Kaplan (2022,
 LIT-tmpcqtu5, read separately) concede the omission. Kaplan's criterion,
 as these two papers report it, is the manipulability-only boundary test
 this claim says cannot place an outside controller outside. The wording is the reader's (Claude, in this session).
+
+## Note of 2026-12-08: Gillett, Whyte, Hewitson and Kaplan (2022), read
+
+Supports, from the side that defends mutual manipulability (independent
+evidence; `corroborates` written on THEORY-tmp8c20u). LIT-tmpcqtu5
+(NOTE-tmp1kuxg), working with the causal-betweenness criterion this claim's
+defeater names (LIT-1931), says the parthood condition "is needed to ensure
+that the relationship between the component and phenomenon variables in MM
+is interpreted as one of constitutive relevance rather than causal
+relevance" (fn 1). Nothing in its recast experiments separates an outside
+controller on the input–output path from an inside producer. So the
+defeater, a condition other than parthood that such a controller fails, is
+not met. The paper's Conclusion asserts the opposite, "the boundaries are
+set through inquiry rather than being pre-defined", without argument
+beyond fn 1's "parthood is necessary but not sufficient for constitution".
+Its report of LIT-1931 is secondhand. No status change.

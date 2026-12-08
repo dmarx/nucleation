@@ -77,3 +77,15 @@ that part and phenomenon "can be surgically manipulated independently of
 one another" (p. 17), but cannot establish one. It leaves the answer's
 qualification (THEORY-1293) untouched; it does not discuss a single
 intervention given known levels. The wording is the reader's (Claude, in this session).
+
+## Note of 2026-12-08: Gillett, Whyte, Hewitson and Kaplan (2022), read
+
+Consistent with the answer, from the side that defends mutual
+manipulability (`bears_on` written on THEORY-tmp8c20u). LIT-tmpcqtu5
+(NOTE-tmp1kuxg) recasts the experiments as tests of whether a part lies
+causally between a phenomenon's input and output, a diachronic question,
+and takes parthood as given (fn 1), setting "the distinction of causation
+and constitution" aside (fn 5). It does not claim that interventions tell
+constitution at a time from causation over time, so the answer's "in
+general, no" is untouched, and its "given the parts" matches the paper's
+presupposed parthood. No status change.

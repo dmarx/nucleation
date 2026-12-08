@@ -77,3 +77,17 @@ that recasts top-down experiments as interventions on the phenomenon's
 input (Gillett et al. 2022, LIT-tmpcqtu5, being read separately) is a
 possible template for the diachronic roles; this reading does not
 address it. The wording is the reader's (Claude, in this session).
+
+## Note of 2026-12-08: Gillett, Whyte, Hewitson and Kaplan (2022), read
+
+Background, and a contrast on the lead's scope. LIT-tmpcqtu5
+(NOTE-tmp1kuxg) gives a design template the lead can use for its four
+roles: intervene on the input and monitor the candidate process while
+checking that the output is still produced (top-down); inhibit the
+candidate and monitor the output (bottom-up), as in the block-copying case
+("Applying the reformulated version of mutual manipulability to the
+extended cognition debate"). It also bears on why "realize" is left out:
+read as causal betweenness, as the paper reads constitutive relevance,
+realization is testable by intervention and could be a fifth design, with
+parthood stated as an input (fn 1). The exclusion is right only for
+realization at a time (CLAIM-528). Which reading A meant is for the lead.
