@@ -29,12 +29,16 @@ contradict or generalize a record result, and does it already hold a result the 
 - Read (not yet filed): LIT-3531 Bich (HAL copy), LIT-3545 Montévil and Mossio 2020 (Europe PMC XML).
   Scaffolds made: NOTE-tmpcefmd (Bich), NOTE-tmp3uhm0 and THEORY-tmpfqcv8 (Montévil and Mossio).
 
+- Bich filed: NOTE-tmpcefmd; LIT-3531 Active v2; dated notes on THEORY-2475 (promote_when met, two corrections; bears_on QUESTION-580 added) and THEORY-2221.
+- Montévil and Mossio 2020 filed: NOTE-tmp3uhm0, THEORY-tmpfqcv8; LIT-3545 Active v2.
+- LIT-3532 Unfetched v2; LIT-3540 Unavailable v2; dated note on LIT-1030 (full abstract).
+- Dated notes: CLAIM-516, CLAIM-395, QUESTION-580, QUESTION-086, THEORY-2443, LEAD-393.
+- Curation entry record/curation.d/2026/12/08/151133.md; changelog fragment record/changelog.d/lead-393.md.
+
 ## Next
 
-- File Bich NOTE; dated note on THEORY-2475 (promote_when met, with corrections), THEORY-2221.
-- File Montévil and Mossio NOTE and THEORY; LIT-3545 Active.
-- LIT-3532 Unfetched (SSRN challenge), LIT-3540 Unavailable; dated note on LIT-1030.
-- Dated notes: CLAIM-516, CLAIM-395, QUESTION-580, QUESTION-086, THEORY-2443, LEAD-393. Changelog, curation.
+- Nothing; report to the lead. Remaining for the owner: promote THEORY-2475 (and revise its statement?),
+  the lead's status. Unread: LIT-3532 and LIT-1030 (SSRN challenge), LIT-3540 (no copy).
 
 ## Choices
 

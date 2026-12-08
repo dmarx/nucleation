@@ -61,7 +61,7 @@ the family of descriptions and the maps between them.
 - **Static graphs.** A pe-graph is a connected directed graph of
   processes "occurring contemporaneously in a particular system S over a
   particular time interval τ" (Definition 3.1, p. 5). Loops are allowed,
-  parallel edges are not. The conclusion says "the formalism presented in
+  parallel edges are not. The paper says "the formalism presented in
   this paper is static, not dynamic" (p. 3).
 - **No time scales and no constraints as a separate kind.** "constraints
   are themselves processes and therefore, systems that realise a closure
