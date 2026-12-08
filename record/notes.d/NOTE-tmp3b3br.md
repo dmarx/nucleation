@@ -33,7 +33,6 @@ summary: >-
   it calls the act the expression and leaves the emotion the state.
 ---
 <!-- inactive-ok-file: CLAIM-1437 THEORY-2311 CLAIM-431 THEORY-663 THEORY-055 CLAIM-442 CLAIM-1479 — Proposed; the claims and readings this reading is set against -->
-<!-- inactive-ok-file: LIT-3301 — Deferred; Fridlund's book, quoted here at second hand -->
 <!-- inactive-ok-file: ARG-tmpyoh21 CLAIM-tmpzanrt — new, filed by the lead's run of 2026-12-08 from this reading -->
 
 # NOTE-tmp3b3br: Scarantino — How to Do Things with Emotional Expressions: The Theory of Affective Pragmatics

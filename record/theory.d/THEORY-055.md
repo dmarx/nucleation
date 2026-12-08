@@ -90,6 +90,7 @@ summary: >-
 answers:
 - QUESTION-044
 ---
+<!-- inactive-ok-file: THEORY-tmp9pyba — new, filed by the lead's run of 2026-12-08 from the reading -->
 <!-- inactive-ok-file: THEORY-057 THEORY-045 THEORY-056 — Proposed; the rival and the neighbours, stated as such -->
 
 # THEORY-055: Appraisal elicits emotion as action readiness
@@ -213,3 +214,15 @@ well as substance.
 - **Lazarus's version is not held.** Concern pertinence here is Frijda's
   term. Whether Lazarus's relational themes are the same account is not
   something the record can say until [LIT-550](../literature.d/LIT-550.md) is read.
+
+## Note of 2026-12-08: Scarantino (2017), read
+
+A use, no edge. Scarantino (NOTE-tmp3b3br, for LEAD-313) lists Frijda's
+identification of emotions with action tendencies as one of three live
+accounts, beside emotions causing or containing them, and does not choose
+(p. 172). He relies on control precedence to explain why an emotional
+expression commits the expresser: "It is the presence of control
+precedence that justifies the claim that emotions lead to commitments to
+actions" (p. 180; THEORY-tmp9pyba). A communicative account can therefore
+keep Frijda's readiness as what is communicated, which was LEAD-313's
+first question.

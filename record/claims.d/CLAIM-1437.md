@@ -58,6 +58,7 @@ summary: >-
   epistemic. The wording is the assistant's, from the owner's proposal;
   adopting it is the owner's call.
 ---
+<!-- inactive-ok-file: CLAIM-tmpzanrt THEORY-tmplm3bk THEORY-tmp9pyba ARG-tmpyoh21 ARG-tmpo7mps THEORY-tmprrt7e — new, filed by the lead's run of 2026-12-08 from the readings -->
 <!-- inactive-ok-file: CLAIM-1479 CLAIM-1492 — Proposed or new; cited in the note of 2026-11-28 on the exchange "Explain Questions Answer Game" -->
 <!-- inactive-ok-file: CLAIM-1349 CLAIM-1348 CLAIM-1347 — new; the question, the sibling alternatives and the reading lead -->
 <!-- inactive-ok-file: CLAIM-431 CLAIM-439 CLAIM-442 CLAIM-1262 THEORY-055 THEORY-663 — Proposed; cited with their standing -->
@@ -151,3 +152,45 @@ puts pressure on the claim's definition of emotion as a claim to
 precedence: an expression of appreciation or a piece of curatorial
 instruction solicits development, not mobilization. It neither supports nor
 defeats the claim.
+
+## Note of 2026-12-08: Scarantino (2017), Van Kleef (2009) and Keltner and Haidt (1999), read
+
+The three non-book works LEAD-313 named were read in full on this date:
+Scarantino in NOTE-tmp3b3br, Van Kleef in NOTE-tmphg1e2, Keltner and Haidt
+in NOTE-tmpz6cut. The lead asked whether each supports, rivals or bounds
+this claim.
+
+- **Scarantino: supports three parts, is against the naming.** His theory
+  of affective pragmatics keeps an emotional state apart from the
+  expression that communicates it; counts as communication a signal
+  "designed to influence recipients" by intention or by selection, with no
+  uptake required (p. 169), which is the thin sense this claim asks for
+  and a line against counting every influential state, answering the
+  second clause of the defeater (THEORY-tmplm3bk, which now `corroborates`
+  this claim); and lets an expression express an emotion that is absent
+  (p. 177), which is misreport. It keeps Frijda's readiness as the content
+  communicated: the expression commits the expresser because the emotion's
+  action tendency has control precedence (THEORY-tmp9pyba). But it calls
+  the state the emotion and the act the expression, and an unexpressed
+  emotion is still an emotion; it gives no internal addressee. The support
+  judgement is ARG-tmpyoh21 (partial). The alternative that keeps
+  Scarantino's names, and so does not split TERM-094, is CLAIM-tmpzanrt,
+  filed beside this claim; which naming to adopt is the owner's call.
+- **Van Kleef: supports the receiver side.** An expressed emotion moves an
+  observer by inference and by affective reaction, and the same anger can
+  draw concession or retaliation (pp. 185-187). A grant is one kind of
+  uptake, as version 2 says; ARG-tmpo7mps files the evidence for
+  CLAIM-1468. Concessions to scripted anger from a simulated opponent
+  (p. 185) show a misreport working. Bounded: the observer is always
+  another person, and the expression is information, not a claim.
+- **Keltner and Haidt: a frame and a bound.** Their levels place this
+  claim's addressees: the individual level, where emotions inform and act
+  as "interrupts" that prioritize goals (ms. pp. 2, 5), is the internal
+  addressee, and the group level, where displays negotiate roles and
+  status (ms. p. 7), is the organization's. The bound is THEORY-tmprrt7e:
+  functional claims are firm where selection shapes the trait and only
+  interpretive above the dyad, so "a signal whose function is to obtain
+  authority" needs, for an organization's processes, a named mechanism
+  that selects such signals.
+
+No status or statement changes.

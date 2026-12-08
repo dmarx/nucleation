@@ -35,13 +35,21 @@
   to Active, dated note on THEORY-2314 (promote_when met, two
   corrections), THEORY-tmprrt7e (graded functionalism).
 
+- 2026-12-08: dated notes on CLAIM-1437, CLAIM-283, CLAIM-442,
+  QUESTION-544, CLAIM-1468, CLAIM-431, CLAIM-1471, THEORY-055, THEORY-663,
+  LIT-3301 and LEAD-313; changelog fragment lead-313.md.
+
 ## Next
 
-- Dated notes on CLAIM-1437, CLAIM-283, CLAIM-442, QUESTION-544,
-  CLAIM-1468, CLAIM-431, CLAIM-1471, THEORY-055, LIT-3301, LEAD-313;
-  changelog fragment.
+- Report. Nothing else remains of the run.
 
 ## Choices
+
+- CLAIM-tmpzanrt filed as an alternative beside CLAIM-1437 (owner's
+  choice of naming), not as an objection.
+- Edges written: THEORY-2328 corroborates CLAIM-1468; THEORY-tmplm3bk
+  corroborates CLAIM-1437. All other bearings are dated notes without
+  edges (parallels or partial mappings).
 
 - The expected THEORYs (2311, 2328, 2314) are confirmed by dated notes, not
   duplicated (ADR-072), as LEAD-362's run did for THEORY-2462; promotion

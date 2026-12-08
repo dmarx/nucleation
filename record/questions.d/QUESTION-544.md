@@ -21,6 +21,8 @@ summary: >-
   [CLAIM-1349](../claims.d/CLAIM-1349.md), [CLAIM-1348](../claims.d/CLAIM-1348.md) and [CLAIM-1347](../claims.d/CLAIM-1347.md) are three alternative
   answers, filed for the owner to choose among.
 ---
+<!-- inactive-ok-file: THEORY-2328 — Proposed; the confirmed reading of Van Kleef -->
+<!-- inactive-ok-file: CLAIM-tmpzanrt THEORY-tmp9pyba THEORY-tmplm3bk THEORY-tmprrt7e ARG-tmpo7mps — new, filed by the lead's run of 2026-12-08 from the readings -->
 <!-- inactive-ok-file: CLAIM-440 CLAIM-442 CLAIM-527 CLAIM-435 TERM-076 THEORY-101 — Proposed; the entries this question asks about, with their standing -->
 <!-- inactive-ok-file: CLAIM-1349 CLAIM-1348 CLAIM-1347 CLAIM-1437 CLAIM-1376 — Proposed or new; the alternative answers filed with this question -->
 
@@ -92,3 +94,29 @@ session); which, if any, the record adopts is the owner's call.
 <!-- inactive-ok-file: CLAIM-1472 CLAIM-1471 CLAIM-1470 CLAIM-1474 — filed from the exchange "Hyper Palatable Foods Explained" on 2026-11-28, Proposed or Open -->
 
 A5 §8 (ChatGPT, 2026-11-28) says its first two candidates "bear most directly on QUESTION-544 (*Open*), particularly alternatives D and E". Filed from the exchange, each Proposed: the owner's U3 extended by A, that affective communication and its grant need no experience ([CLAIM-1472](../claims.d/CLAIM-1472.md)); the owner's U5, that affect is level-conditional ([CLAIM-1471](../claims.d/CLAIM-1471.md)), which holds on D and E and would have to be stated kind by kind on C; A's objection to D's "a grant is the claim's uptake" ([CLAIM-1468](../claims.d/CLAIM-1468.md)); A's conditions for attributing affect at a level ([CLAIM-1470](../claims.d/CLAIM-1470.md)); and inter-level communication as translation ([CLAIM-1474](../claims.d/CLAIM-1474.md)), which fits E's recursion. None chooses among A to E. The question stays open.
+
+## Note of 2026-12-08: the communicative accounts of emotion, read
+
+LEAD-313's three non-book works were read for alternative D,
+CLAIM-1437: Scarantino (2017, NOTE-tmp3b3br), Van Kleef (2009,
+NOTE-tmphg1e2) and Keltner and Haidt (1999, NOTE-tmpz6cut). Fridlund's
+book (LIT-3301) is out of the run's scope.
+
+- A communicative account can keep Frijda's action readiness as the
+  content communicated: Scarantino's does, and needs it, since an
+  expression's commitment is credible because the emotion's tendency has
+  control precedence (THEORY-tmp9pyba).
+- It does so with the state named the emotion and the act named the
+  expression. That arrangement is filed as an alternative beside D,
+  CLAIM-tmpzanrt, which keeps D's split without splitting TERM-094. The
+  owner chooses between them, or neither.
+- A grant is one kind of an expression's effect among others (Van Kleef's
+  inference and affective reaction; THEORY-2328, ARG-tmpo7mps for
+  CLAIM-1468).
+- "Communicating" has a worked thin sense, designed by intention or
+  selection to influence through information (THEORY-tmplm3bk), but for an
+  organization's processes the design must be argued, not assumed
+  (THEORY-tmprrt7e).
+
+The readings bear on D and its variant; they say nothing for or against
+A, B or C.

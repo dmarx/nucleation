@@ -61,6 +61,7 @@ summary: >-
   the exchange "Hyper Palatable Foods Explained"); adopting it is the
   owner's call.
 ---
+<!-- inactive-ok-file: THEORY-tmprrt7e — new, filed by the lead's run of 2026-12-08 from the reading -->
 
 <!-- inactive-ok-file: CLAIM-437 CLAIM-1376 CLAIM-1437 CLAIM-661 — Proposed; the held entries this claim is set beside -->
 <!-- inactive-ok-file: CLAIM-1470 TERM-192 CLAIM-1467 CLAIM-1474 — filed from the same exchange, Proposed -->
@@ -125,3 +126,16 @@ case for self-governance).
 - **Which answer to [QUESTION-544](../questions.d/QUESTION-544.md) is right.** The claim holds on D
   ([CLAIM-1437](CLAIM-1437.md)) and on E; on C, "affect names no single kind", it would
   have to be stated for each kind.
+
+## Note of 2026-12-08: Keltner and Haidt (1999), read
+
+A parallel, no edge. Keltner and Haidt (NOTE-tmpz6cut, for LEAD-313)
+sort emotion's social functions by four levels, individual, dyad, group
+and culture, each the system the function is for. Their levels are of
+function, not of affect, and they expect functions at adjoining levels to
+"work in tandem", conflicts being "possible in principle" (ms. p. 8); this
+claim's case, an event significant with one sign at one level and the
+other at another, is that possible conflict. Their warning that functional
+explanation weakens from selected function to interpretive fit as the
+level rises (THEORY-tmprrt7e) applies to any function this claim
+attributes at an organization's level.
