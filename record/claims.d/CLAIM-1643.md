@@ -51,7 +51,7 @@ summary: >-
   Summaries"); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-1457 TERM-181 CLAIM-1443 — Proposed; shortcut jurisdiction, valid normative change, optimization jurisdiction and the claims on power not gained by success, cited with their standing -->
+<!-- inactive-ok-file: CLAIM-1457 — Proposed; shortcut jurisdiction, valid normative change, optimization jurisdiction and the claims on power not gained by success, cited with their standing -->
 
 # CLAIM-1643: Competence and jurisdiction extend separately
 

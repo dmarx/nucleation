@@ -55,7 +55,7 @@ summary: >-
   the assistant's (Claude, in this session); adopting it is the owner's
   call.
 ---
-<!-- inactive-ok-file: CLAIM-864 CLAIM-1422 — Proposed; the study, its readings and the entries this fill is filed among on 2026-11-26 -->
+<!-- inactive-ok-file: CLAIM-1422 — Proposed; the study, its readings and the entries this fill is filed among on 2026-11-26 -->
 
 # CLAIM-1362: Reliance and revision arrive together here
 

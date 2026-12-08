@@ -37,7 +37,7 @@ summary: >-
   adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-1398 TERM-181 — Proposed; the term whose senses this one separates, and the owner's paperclip claim -->
+<!-- inactive-ok-file: CLAIM-1398 — Proposed; the term whose senses this one separates, and the owner's paperclip claim -->
 
 # TERM-213: legitimate jurisdiction
 

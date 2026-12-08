@@ -60,7 +60,7 @@ summary: >-
   pathologies. The wording is A's (ChatGPT, in the exchange 'Memes,
   Contracts, and Systemic Normativity'); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-670 CLAIM-1287 — Proposed, Rejected or new; entries this one reads or rests on, cited whatever their standing -->
+<!-- inactive-ok-file: CLAIM-670 — Proposed, Rejected or new; entries this one reads or rests on, cited whatever their standing -->
 
 # CLAIM-1331: Pathologies can come from success
 

@@ -1,6 +1,6 @@
 ---
 number: 131
-status: Proposed
+status: Active
 status_note: >-
   On 2026-11-23: The definition is not settled: a candidate version 3,
   asking each claim that uses the term to say whether the retention it

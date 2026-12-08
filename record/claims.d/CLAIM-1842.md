@@ -47,7 +47,7 @@ summary: >-
   of the exchange "Universal Memory Schema Argument"); adopting it is the
   owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1741 CLAIM-1738 CLAIM-1453 — Proposed; the neighbour it complements and the entries it is set beside -->
+<!-- inactive-ok-file: CLAIM-1741 CLAIM-1738 — Proposed; the neighbour it complements and the entries it is set beside -->
 
 # CLAIM-1842: Intelligence includes the capacity to acquire, anticipate the consequences of and govern the development of the representational organizations it works through
 

@@ -41,7 +41,6 @@ summary: >-
   while its correctability by others decays. The wording is A's; adopting
   it is the owner's call.
 ---
-<!-- inactive-ok-file: TERM-167 — Proposed, Rejected or new; entries this filing cites as open -->
 
 # CLAIM-1777: Making the governing configuration a state with its own input channels separates controlling an organization from controlling the relationships through which it can be controlled, and an organization can gain the first while losing the second
 

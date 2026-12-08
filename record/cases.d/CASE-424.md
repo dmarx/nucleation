@@ -39,7 +39,7 @@ summary: >-
   Normativity"); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-603 CLAIM-1343 — Proposed, Deferred or new; filed or registered with the exchange 'Memes, Contracts, and Systemic Normativity', cited whatever their standing -->
+<!-- inactive-ok-file: CLAIM-603 — Proposed, Deferred or new; filed or registered with the exchange 'Memes, Contracts, and Systemic Normativity', cited whatever their standing -->
 
 # CASE-424: The Chubby planned outage
 

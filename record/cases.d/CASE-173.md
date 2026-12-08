@@ -1,6 +1,6 @@
 ---
 number: 173
-status: Proposed
+status: Active
 formerly:
 - CASE-tmpoa9h4
 title: 'Aphids and Buchnera'

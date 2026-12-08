@@ -104,8 +104,6 @@ works:
 - organizational-origins-of-misalignment
 ---
 <!-- inactive-ok-file: ARG-025 — Proposed; the argument that holds the grades of evidence CLAIM-427 set out, cited for the grading -->
-<!-- inactive-ok-file: CLAIM-614 — filed from the same exchange, Proposed -->
-<!-- inactive-ok-file: CLAIM-624 — filed from the same exchange, Proposed -->
 <!-- inactive-ok-file: CLAIM-1566 — Proposed; filed from the exchange "Hyper Palatable Foods Explained" on 2026-11-28 -->
 
 # CLAIM-445: Protective regimes become self-maintaining
@@ -222,7 +220,6 @@ filed. The exchange's broader ratchet, a technology made compulsory for
 those who decline it, is [CLAIM-677](CLAIM-677.md), a different mechanism. No change.
 
 ## Note of 2026-11-17: an interpersonal instance, where the shifted evidence is the target's own conduct, from "Assess Depp Heard Abuse"
-<!-- inactive-ok-file: CLAIM-726 — filed from the exchange "Assess Depp Heard Abuse" on 2026-11-17 -->
 
 A9 §6 of the exchange "Assess Depp Heard Abuse" (2026-11-15) gives this
 claim's loop between two persons: "A repeatedly punishes B for

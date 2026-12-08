@@ -49,7 +49,7 @@ summary: >-
   compressed statement whose account of function is cited, not given.
 ---
 <!-- inactive-ok-file: ARG-204 CLAIM-920 — Proposed; filed for LEAD-018 in this batch -->
-<!-- inactive-ok-file: CLAIM-650 CLAIM-648 THEORY-220 — Proposed; held entries this reading bears on, cited with their standing -->
+<!-- inactive-ok-file: CLAIM-648 THEORY-220 — Proposed; held entries this reading bears on, cited with their standing -->
 
 # THEORY-2234: Sign content comes from producer–consumer history
 

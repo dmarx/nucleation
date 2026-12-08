@@ -37,7 +37,7 @@ integrates:
 - CLAIM-189
 - QUESTION-099
 ---
-<!-- inactive-ok-file: CLAIM-178 CLAIM-180 CLAIM-191 CLAIM-192 CLAIM-483 — Proposed; components and citations, with their standing -->
+<!-- inactive-ok-file: CLAIM-180 CLAIM-191 CLAIM-192 — Proposed; components and citations, with their standing -->
 
 # SYNTHESIS-014: Memoryless exchanges lose what was said
 

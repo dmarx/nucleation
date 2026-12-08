@@ -1,6 +1,6 @@
 ---
 number: 1615
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmp20lmg
 title: 'Where no relationship yet fixes the act, preference inference has no target, and prediction cannot stand in for forming the relationship'
@@ -58,7 +58,7 @@ summary: >-
   "Branch · Branch · Propose Executive Summaries"); adopting it is the
   owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1280 CLAIM-911 CLAIM-912 CLAIM-913 — Proposed; the held kinds of relational uncertainty, the claims on resolving them, and the open alternatives on sole say -->
+<!-- inactive-ok-file: CLAIM-911 CLAIM-912 CLAIM-913 — Proposed; the held kinds of relational uncertainty, the claims on resolving them, and the open alternatives on sole say -->
 
 # CLAIM-1615: Where no relationship yet fixes the act, preference inference has no target, and prediction cannot stand in for forming the relationship
 

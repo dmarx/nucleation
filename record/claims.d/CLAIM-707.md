@@ -120,7 +120,6 @@ summary: >-
 <!-- inactive-ok-file: CLAIM-708 — filed from the same exchange, Proposed -->
 <!-- inactive-ok-file: TERM-127 CLAIM-715 — filed from the continuation of the same exchange on 2026-11-17, Proposed or Open -->
 <!-- inactive-ok-file: CASE-261 — Proposed; a stipulated neighbour, cited with its standing -->
-<!-- inactive-ok-file: CLAIM-614 — Proposed; the record's non-legibility and power-over-technology claims, cited with their standing -->
 
 # CLAIM-707: Blame can fall where control is least
 

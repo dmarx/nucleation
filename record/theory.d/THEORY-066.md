@@ -31,7 +31,6 @@ summary: >-
   the later sparse-coupling definitions at nonequilibrium steady state,
   which the record has not read.
 ---
-<!-- inactive-ok-file: THEORY-072 — Proposed; the wider claims this one supports or sits beside, not leaned on -->
 
 # THEORY-066: Markov blankets exist around almost any set
 

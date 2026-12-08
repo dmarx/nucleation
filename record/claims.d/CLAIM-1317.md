@@ -119,7 +119,6 @@ Proposed, in A's voice.
 
 ## Note of 2026-11-24: the neighbours filed from A22 and A24, the closing pass
 
-<!-- inactive-ok-file: CLAIM-1276 — Proposed; filed from the same exchange -->
 
 A22 §13, held as [CLAIM-1231](CLAIM-1231.md), already gave a party "disproportionate
 influence over how an implicit contract is interpreted"; its dangerous

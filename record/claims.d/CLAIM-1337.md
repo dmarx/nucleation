@@ -37,7 +37,7 @@ summary: >-
   [CLAIM-1277](CLAIM-1277.md), and [LEAD-255](../leads.d/LEAD-255.md) would test it on this exchange.
 ---
 
-<!-- inactive-ok-file: CLAIM-764 CLAIM-1277 CLAIM-483 SYNTHESIS-013 — Proposed, Open or new; the claim it complements, its development and test, and the neighbouring entries it is set against -->
+<!-- inactive-ok-file: CLAIM-764 CLAIM-1277 SYNTHESIS-013 — Proposed, Open or new; the claim it complements, its development and test, and the neighbouring entries it is set against -->
 
 # CLAIM-1337: Stable classes are one way inquiry progresses
 

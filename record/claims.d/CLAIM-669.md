@@ -85,7 +85,6 @@ summary: >-
   [CLAIM-670](CLAIM-670.md). Alicea ([LIT-2522](../literature.d/LIT-2522.md)) is Unavailable. Interpretive. The
   wording is A's; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CASE-257 — filed from the exchange "About Plantation Paradise" (2026-11-12), Proposed -->
 <!-- inactive-ok-file: CLAIM-603 — Proposed; the record's claims this one joins or sets beside, cited with their standing -->
 <!-- inactive-ok-file: THEORY-1817 ARG-100 CLAIM-670 — filed with the readings of 2026-11-12, Proposed -->
 

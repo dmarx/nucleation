@@ -51,7 +51,7 @@ summary: >-
   wording is the assistant's (Claude, in this session); adopting it is the
   owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1437 CLAIM-1262 CLAIM-439 CLAIM-442 THEORY-2311 — Proposed; the claim this is an alternative to, its cases, and the expected reading -->
+<!-- inactive-ok-file: CLAIM-1437 CLAIM-439 CLAIM-442 — Proposed; the claim this is an alternative to, its cases, and the expected reading -->
 <!-- inactive-ok-file: THEORY-2595 THEORY-2609 — new, filed by the lead's run of 2026-12-08; the readings this alternative draws on -->
 
 # CLAIM-1973: The emotion is the state of readiness, and its expression is the claim to precedence

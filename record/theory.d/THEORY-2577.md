@@ -49,7 +49,7 @@ summary: >-
   the owner's call.
 ---
 
-<!-- inactive-ok-file: THEORY-2403 CLAIM-1630 CLAIM-1601 CLAIM-1967 ARG-302 — Proposed or new; the earlier account this extends, the claims it bears on and the finding and argument filed beside it -->
+<!-- inactive-ok-file: CLAIM-1630 CLAIM-1601 CLAIM-1967 ARG-302 — Proposed or new; the earlier account this extends, the claims it bears on and the finding and argument filed beside it -->
 
 # THEORY-2577: AI agents are aligned by taking part in a dynamic normative order, not by encoding its values
 

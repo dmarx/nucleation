@@ -56,7 +56,7 @@ summary: >-
   [ARG-266](../arguments.d/ARG-266.md) says why it is not yet one, and [LEAD-312](../leads.d/LEAD-312.md) carries the
   test. The wording is A's (ChatGPT, in the exchange "Alignment consequences brainstorm"); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: TERM-180 ARG-266 — Proposed, open or new; the question it bears on, the claims and term it is set beside, and the argument and lead filed with it -->
+<!-- inactive-ok-file: ARG-266 — Proposed, open or new; the question it bears on, the claims and term it is set beside, and the argument and lead filed with it -->
 
 # CLAIM-1449: Delegating a record's upkeep can widen its governance
 

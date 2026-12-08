@@ -58,7 +58,7 @@ extends:
 - THEORY-831
 ---
 
-<!-- inactive-ok-file: THEORY-072 THEORY-532 THEORY-671 — Proposed; named as accounts this one is contrasted with, not leaned on -->
+<!-- inactive-ok-file: THEORY-532 THEORY-671 — Proposed; named as accounts this one is contrasted with, not leaned on -->
 
 # THEORY-412: Driven matter looks adapted without replication
 

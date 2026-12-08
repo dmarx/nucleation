@@ -1,6 +1,6 @@
 ---
 number: 1655
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmpvz8qw
 title: 'A performatively stable ranking can keep its Goodhart effect'

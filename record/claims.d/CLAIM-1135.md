@@ -54,7 +54,7 @@ works:
 - governance-of-possibility
 ---
 
-<!-- inactive-ok-file: CLAIM-327 TERM-167 — Proposed; cited in this filing of 2026-11-23 (third share) -->
+<!-- inactive-ok-file: CLAIM-327 — Proposed; cited in this filing of 2026-11-23 (third share) -->
 
 # CLAIM-1135: Identity and adaptability are two achievements
 

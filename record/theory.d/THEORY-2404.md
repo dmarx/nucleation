@@ -1,6 +1,6 @@
 ---
 number: 2404
-status: Proposed
+status: Active
 formerly:
 - THEORY-tmpkxi78
 promote_when: >-

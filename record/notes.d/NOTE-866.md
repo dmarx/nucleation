@@ -39,7 +39,6 @@ summary: >-
   as an open area in which most proposals carry an ordering of worlds or an entrenchment
   relation as the state, not a base.
 ---
-<!-- inactive-ok-file: CLAIM-295 — Proposed; open claims and accounts cited as open, nothing here rests on their being settled -->
 
 # NOTE-866: Hansson — Logic of Belief Revision (SEP, revision of 29 July 2026)
 

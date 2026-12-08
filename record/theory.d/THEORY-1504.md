@@ -54,7 +54,6 @@ summary: >-
   integrable case; it does not say that a dissipative soliton exists only
   above a pump threshold, or that it is bistable or hysteretic.
 ---
-<!-- inactive-ok-file: THEORY-1548 — Proposed; the wide form of this reading, split off by the status review of 2026-11-06 -->
 
 # THEORY-1504: Dissipative solitons are single attractors
 

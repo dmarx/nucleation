@@ -1,6 +1,6 @@
 ---
 number: 388
-status: Proposed
+status: Active
 formerly:
 - CASE-tmp1ptqp
 title: 'Proposal review regimes compared'

@@ -1,23 +1,35 @@
 ---
 number: 1262
-status: Proposed
+status: Active
 status_note: >-
-  On 2026-11-29: Its ground, the SRE workbook's Alerting on SLOs
-  ([LIT-3216](../literature.d/LIT-3216.md)), is Deferred and no NOTE reads it, so how burn-rate
-  alerting ranks discrepancies in practice rests on a table checked but
-  not on a reading. Nothing in the record argues from the claim yet:
-  [CLAIM-1493](CLAIM-1493.md) complements it, and [CLAIM-1437](CLAIM-1437.md) and [CLAIM-1465](CLAIM-1465.md) cite it as an
-  example.
+  On 2026-12-08: Its ground [LIT-3216](../literature.d/LIT-3216.md) is read ([NOTE-tmpfkuhu](../notes.d/NOTE-tmpfkuhu.md)). The
+  chapter bears out the narrowed statement: an alert fires on a set
+  share of the budget spent per window, and its urgency, page or
+  ticket, follows the rate. The step from a page or ticket to an
+  organization's corrective mobilization in general is the claim's
+  own.
 formerly:
 - CLAIM-tmpcet1g
 title: 'Mobilization scaled by tolerance and horizon'
 statement: >-
-  An organization's corrective mobilization can be scaled by its tolerance
-  and horizon rather than by the bare size of a discrepancy: burn-rate
-  alerting recruits response by how fast an error budget is being spent
-  relative to its window, so that a small sustained discrepancy and a large
-  brief one are ranked by what they cost the allowance
-version: 1
+  An organization's corrective mobilization can be scaled by its
+  tolerance and horizon rather than by the bare size of a discrepancy:
+  burn-rate alerting admits a discrepancy for response once it has
+  spent a set share of an error budget within a window, so that a
+  small sustained discrepancy can recruit response its present size
+  alone would not, and it ranks the urgency of response by how soon
+  the budget would run out at the present rate
+version: 2
+history:
+- version: 2
+  date: '2026-12-08'
+  note: >-
+    Narrowed on the reading of LIT-3216 (NOTE-tmpfkuhu, ARG-tmppihgg),
+    at the owner's word of 2026-12-08 after the promotion review of
+    that day: the chapter does not rank a small sustained discrepancy
+    and a large brief one by what they cost the allowance. Cost
+    decides whether a discrepancy alerts at all, and rate decides how
+    urgently (Tables 5-6 to 5-8). The statement now says so.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -106,3 +118,46 @@ group.
 ## Note of 2026-11-28: the exchange "Hyper Palatable Foods Explained", U4–A5
 
 A5 §7 (ChatGPT, 2026-11-28) cites this claim correctly, burn-rate alerting as "a service can detect a threat to its maintained performance requirements, recruit resources and initiate corrective action. No human being need be aware of the incident for the response to occur", in a table pairing hunger with an organization's (metabolic deficit with resource shortage, reflex with automated incident response, hyper-palatable stimulus with "External stimulus disproportionately recruiting organizational resources"). It then asks "whether an external actor could learn to produce stimuli that disproportionately recruit the organization's resources by exploiting those same regulatory pathways", filed as [CLAIM-1465](CLAIM-1465.md). An analogy; no change.
+
+## Note of 2026-12-08: Thurgood et al., Alerting on SLOs, read
+
+[LIT-3216](../literature.d/LIT-3216.md) was read in full ([NOTE-tmpfkuhu](../notes.d/NOTE-tmpfkuhu.md), [THEORY-tmpry50e](../theory.d/THEORY-tmpry50e.md)); the support
+judgement is [ARG-tmppihgg](../arguments.d/ARG-tmppihgg.md). The chapter supports the claim in a narrower
+form.
+
+**What it supports.** Its rules are scaled by the objective and the window,
+not by the bare error rate: "Burn rate is how fast, relative to the SLO,
+the service consumes the error budget", and "Five percent of a 30-day error
+budget spend over one hour requires a burn rate of 36" (approach 4). It
+rejects the bare discrepancy explicitly: a threshold at the objective
+fires on "A 0.1% error rate for 10 minutes ... while consuming only 0.02%
+of the monthly error budget" (Table 5-1). And it recruits response by
+rate: "Multiple burn rates allow you to adjust the alert to give
+appropriate priority based on how quickly you have to respond. If an issue
+will exhaust the error budget within hours or a few days, sending an
+active notification is appropriate. Otherwise, a ticket-based notification
+to address the alert the next working day is more appropriate" (approach
+5). The gap fill above is borne out: no rule uses the remaining budget.
+
+**What it does not support.** That a small sustained discrepancy and a
+large brief one "are ranked by what they cost the allowance". Cost decides
+whether an event alerts at all (a fixed share per window: 2% in an hour,
+5% in six hours, 10% in three days; Table 5-8); rate decides how urgently:
+the first two page, the third only tickets. A large brief spend of 2% is
+ranked above a sustained one of 10%. The chapter's own summary: "alert
+quickly if the error rate is high; alert eventually if the error rate is
+low but sustained" (Table 5-7).
+
+**The narrower wording the chapter carries**: corrective mobilization can
+be scaled by tolerance and horizon rather than by the bare size of a
+discrepancy: burn-rate alerting admits a discrepancy for response once it
+has spent a set share of the allowance within a window, so that a small
+sustained discrepancy can recruit response that its present size alone
+would not, and it ranks urgency by how soon the allowance would run out at
+the present rate. "Corrective mobilization" is, in the chapter, a page or a
+ticket ("pages and tickets are the only valid ways to get a human to take
+action", footnote 2); the organizational reading is A's.
+
+The status and statement are unchanged; rewording is the owner's call.
+The chapter does not meet `defeated_if`. Its limits (low-traffic services,
+extreme objectives) are in the NOTE.

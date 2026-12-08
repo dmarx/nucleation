@@ -75,7 +75,6 @@ complements:
 bears_on:
 - QUESTION-440
 ---
-<!-- inactive-ok-file: CASE-222 — filed from the same exchange, Proposed -->
 <!-- inactive-ok-file: CLAIM-327 CLAIM-417 — Proposed; claims, questions, terms and readings cited as open, nothing here rests on their being settled -->
 
 # CLAIM-423: Political timescales are not merely nested

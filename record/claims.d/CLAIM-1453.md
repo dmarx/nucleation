@@ -1,6 +1,6 @@
 ---
 number: 1453
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmpygs06
 title: 'A platform for institutional alignment must govern development'
@@ -67,7 +67,7 @@ summary: >-
   The gaps in the note below, and the correction to the formal criterion
   in the note of 2026-11-26 on [TERM-167](../terms.d/TERM-167.md), are the assistant's. The wording is A's (ChatGPT, in the exchange "Alignment consequences brainstorm"); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1287 SYNTHESIS-102 SYNTHESIS-103 SYNTHESIS-111 SYNTHESIS-124 SYNTHESIS-093 TERM-162 TERM-167 TERM-181 — Proposed, open or new; the claims it rests on, the accounts it cites, the terms its formal criterion uses, and the entries filed with it -->
+<!-- inactive-ok-file: SYNTHESIS-102 SYNTHESIS-103 SYNTHESIS-111 SYNTHESIS-124 SYNTHESIS-093 — Proposed, open or new; the claims it rests on, the accounts it cites, the terms its formal criterion uses, and the entries filed with it -->
 <!-- inactive-ok-file: CLAIM-730 — Proposed; cited in the note of 2026-12-02 -->
 
 # CLAIM-1453: A platform for institutional alignment must govern development

@@ -35,7 +35,6 @@ summary: >-
   after the turns on autonomy, intention and sovereignty. The wording is
   A's; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: TERM-131 — Proposed, Rejected or new; entries this filing cites as open -->
 
 # CLAIM-1796: An organization's learning can be epistemic, procedural, volitional or reflexive, and all four can occur while a participating model stays unchanged
 

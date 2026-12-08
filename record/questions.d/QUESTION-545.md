@@ -1,6 +1,6 @@
 ---
 number: 545
-status: Open
+status: Answered
 formerly:
 - QUESTION-tmp5jhwd
 title: "What would a platform for governing an institution's alignment and ongoing development have to do, on the record's account, if it were designed without Luria as a model?"
@@ -26,7 +26,6 @@ summary: >-
   its own objects ([CLAIM-469](../claims.d/CLAIM-469.md)) and questions of what a governed record does
   to its collaborators ([QUESTION-519](QUESTION-519.md)), not this question.
 ---
-<!-- inactive-ok-file: CLAIM-1453 — new; the answer and lead filed from the same exchange -->
 
 # QUESTION-545: What would a platform for governing an institution's alignment and ongoing development have to do, on the record's account, if it were designed without Luria as a model?
 

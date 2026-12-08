@@ -24,7 +24,6 @@ summary: >-
   primary and secondary contributions. Reproduction is left to future
   "second-order" self-maintaining systems.
 ---
-<!-- inactive-ok-file: THEORY-072 — Proposed; named as the THEORY filed for this note's candidate, nothing here rests on it -->
 
 # NOTE-444: An Organizational Account of Biological Functions
 

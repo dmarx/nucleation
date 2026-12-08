@@ -58,7 +58,7 @@ summary: >-
   it. The wording is the assistant's (Claude, in this session); adopting it
   is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1398 CLAIM-1443 CLAIM-1392 TERM-181 — Proposed, Open or new; the account it reads search through, the question, and the claims beside it -->
+<!-- inactive-ok-file: CLAIM-1398 CLAIM-1392 — Proposed, Open or new; the account it reads search through, the question, and the claims beside it -->
 
 # CLAIM-1458: Search is a paperclip problem on both sides of the ranking
 

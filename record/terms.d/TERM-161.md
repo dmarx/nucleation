@@ -39,7 +39,7 @@ summary: >-
   A means. The wording is A's (ChatGPT, in the exchange of 2026-11-22);
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: TERM-166 CLAIM-1019 CLAIM-417 — Proposed; the term and claim filed beside this one, and neighbours -->
+<!-- inactive-ok-file: CLAIM-1019 CLAIM-417 — Proposed; the term and claim filed beside this one, and neighbours -->
 
 # TERM-161: singularity
 

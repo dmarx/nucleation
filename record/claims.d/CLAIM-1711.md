@@ -33,7 +33,7 @@ summary: >-
   checked by the assistant. The wording is A's; adopting it is the owner's
   call.
 ---
-<!-- inactive-ok-file: THEORY-2462 THEORY-2470 — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- inactive-ok-file: THEORY-2470 — Proposed, Rejected or new; entries this filing cites as open -->
 
 # CLAIM-1711: A bound on adaptive exposure fixes the finest improvement a benchmark can certify
 

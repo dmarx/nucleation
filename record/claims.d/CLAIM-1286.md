@@ -66,7 +66,6 @@ summary: >-
   the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-624 — Proposed, Deferred or Rejected; entries filed from the exchange 'Memes, Contracts, and Systemic Normativity' and held entries it is read against, cited whatever their standing -->
 
 # CLAIM-1286: Perspectives transmit ignorance without falsehood
 

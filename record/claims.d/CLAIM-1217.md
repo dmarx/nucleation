@@ -49,7 +49,7 @@ summary: >-
   the assistant's check of one step of that development is [ARG-252](../arguments.d/ARG-252.md).
 ---
 
-<!-- inactive-ok-file: ARG-252 THEORY-468 CLAIM-1209 CLAIM-1309 — Proposed; A's development and the assistant's check, the readings on morality and cooperation, and the claims filed with this from U16–U17 -->
+<!-- inactive-ok-file: ARG-252 THEORY-468 — Proposed; A's development and the assistant's check, the readings on morality and cooperation, and the claims filed with this from U16–U17 -->
 
 # CLAIM-1217: Reliance account clarifies morality
 

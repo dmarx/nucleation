@@ -40,7 +40,6 @@ summary: >-
   The wording is the assistant's (Claude, in this session); adopting it is
   the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-624 — not in force; the unread source and the entries the expected account is read against, cited as not settled -->
 
 # THEORY-2335: Responsibility is answerability to demands for justification
 

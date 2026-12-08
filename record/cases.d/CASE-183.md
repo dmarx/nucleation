@@ -33,7 +33,6 @@ summary: >-
   relations and statuses. Inbound references per code were counted on 2026-11-06 (CLAIM-185's note
   of that date); turns per filed entry have not been computed.
 ---
-<!-- inactive-ok-file: CLAIM-181 — Proposed; open, cited as the claims the measures are proposed for and the worry about the grammar, not as settled -->
 <!-- inactive-ok-file: CLAIM-190 — Superseded; the claim about these measures, moved to an ARG under ADR-061 -->
 <!-- inactive-ok-file: ARG-028 — Proposed; the argument from these measures, open -->
 

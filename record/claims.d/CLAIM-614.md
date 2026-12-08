@@ -1,6 +1,6 @@
 ---
 number: 614
-status: Proposed
+status: Active
 status_note: >-
   On 2026-11-18: The body states the thesis as the owner's
   presupposition and gives no argument that reproducing the projections
@@ -107,8 +107,7 @@ summary: >-
   answers are [CLAIM-624](CLAIM-624.md) and [CLAIM-619](CLAIM-619.md), which are A's and not
   the owner's.
 ---
-<!-- inactive-ok-file: CASE-257 — filed from the exchange of 2026-11-12, Proposed -->
-<!-- inactive-ok-file: CLAIM-620 CLAIM-624 — filed from the same exchange, Proposed; the synthesis this complements and A's answers -->
+<!-- inactive-ok-file: CLAIM-620 — filed from the same exchange, Proposed; the synthesis this complements and A's answers -->
 
 # CLAIM-614: Reproducing non-legibility is a further wrong
 

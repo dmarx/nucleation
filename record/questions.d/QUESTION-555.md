@@ -38,7 +38,6 @@ summary: >-
   game is the same thing ([QUESTION-556](QUESTION-556.md)), and A9 retreats to
   composition ([CLAIM-1529](../claims.d/CLAIM-1529.md)).
 ---
-<!-- inactive-ok-file: CLAIM-1529 — Proposed; the compositional reading the manuscript draft adopts, cited in the note of 2026-12-02 -->
 
 <!-- inactive-ok-file: CLAIM-1073 CLAIM-1165 — Proposed, Deferred or Skimmed; the held entries it names -->
 

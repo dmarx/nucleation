@@ -26,7 +26,6 @@ summary: >-
   symbionts and by nested separated closures for levels. Applied only to
   schematic examples; closure is not claimed to define organisms.
 ---
-<!-- inactive-ok-file: THEORY-072 — Proposed; named as the THEORY filed for this note's candidate, nothing here rests on it -->
 
 # NOTE-468: Biological organisation as closure of constraints
 

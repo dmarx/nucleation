@@ -1,16 +1,16 @@
 ---
 number: 811
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmpcbfdj
 title: 'Relaxation rate not fixed by learning coefficient'
 statement: >-
-  Gradient flow into a degenerate minimum relaxes algebraically, not
-  exponentially, and how slowly is not fixed by the learning coefficient: on
-  the balanced line of a k-fold product loss the decay is t^(−1/(2k−2))
-  while the real log canonical threshold stays ½ and only its multiplicity
-  grows to k
-version: 2
+  On the balanced line of a k-fold product loss, gradient flow into a
+  degenerate minimum relaxes algebraically, not exponentially, and how
+  slowly is not fixed by the learning coefficient: there the decay is
+  t^(−1/(2k−2)) while the real log canonical threshold stays ½ and
+  only its multiplicity grows to k
+version: 3
 history:
 - version: 2
   date: '2026-11-21'
@@ -22,6 +22,13 @@ history:
     part's law, independent of the claim's derivation, so its reading
     corroborates the claim (ARG-158). The claim and its status are
     unchanged; "What it does not say" is updated.
+- version: 3
+  date: '2026-12-08'
+  note: >-
+    At the promotion review of 2026-12-08 (dmarx/nucleation#1063), the
+    statement is corrected: the first clause carries the restriction to
+    the balanced line, which the body and the defeater already made (the
+    note of 2026-12-02).
 role: thesis
 warrant: demonstrated
 defeated_if: >-

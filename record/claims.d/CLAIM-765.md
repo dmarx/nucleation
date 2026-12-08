@@ -52,7 +52,7 @@ summary: >-
   already holds. The case for each is the filer's assembly; adopting the
   claim is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-519 THEORY-2058 THEORY-2059 THEORY-2060 THEORY-2062 TERM-131 — Proposed or newly filed; cited in this filing of 2026-11-19 -->
+<!-- inactive-ok-file: CLAIM-519 THEORY-2058 THEORY-2059 THEORY-2060 THEORY-2062 — Proposed or newly filed; cited in this filing of 2026-11-19 -->
 
 # CLAIM-765: Identifiability and localization come apart
 

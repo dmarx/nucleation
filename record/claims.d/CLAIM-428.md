@@ -52,7 +52,6 @@ summary: >-
   state of a relationship, and the question is when it changes the
   coupling.
 ---
-<!-- inactive-ok-file: CASE-257 — filed from the exchange of 2026-11-12, Proposed -->
 
 # CLAIM-428: Interdependence does not fix its organization
 

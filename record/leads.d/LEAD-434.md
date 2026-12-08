@@ -30,7 +30,6 @@ summary: >-
   of the exchange "Contemporary Advertising Ecosystem"); adopting it is
   the owner's call.
 ---
-<!-- inactive-ok-file: TERM-180 CLAIM-624 — Proposed; the entries the assessment would operationalize -->
 
 # LEAD-434: Specify a constitutional capability impact assessment that scores an arrangement on independent evaluation, maintainability, migration, alternatives and contestation beside its present performance
 

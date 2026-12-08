@@ -34,7 +34,6 @@ summary: >-
   owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-1301 — Proposed, Deferred or Rejected; filed or cited in the filing of the exchange 'Memes, Contracts, and Systemic Normativity', whatever their standing -->
 
 # LEAD-238: Compare across interpretive methodologies the actual distribution of interpretive authority, evidential burdens and correction costs, to test whether recovering historical meaning relocates discretion rather than eliminating it
 

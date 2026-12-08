@@ -58,7 +58,7 @@ summary: >-
   prose.
 ---
 <!-- inactive-ok-file: CLAIM-476 — Proposed; the claim that rests on this one, cited as open -->
-<!-- inactive-ok-file: CLAIM-181 CLAIM-190 — Proposed or Superseded; claims, questions, terms and readings cited as open, nothing here rests on their being settled -->
+<!-- inactive-ok-file: CLAIM-190 — Proposed or Superseded; claims, questions, terms and readings cited as open, nothing here rests on their being settled -->
 <!-- inactive-ok-file: THEORY-1742 THEORY-1746 THEORY-1756 THEORY-1768 THEORY-1774 THEORY-1775 THEORY-1807 — filed from the exchange "luria experiment design", Proposed or Deferred; cited as filed alongside this entry -->
 
 # CLAIM-419: Ungrammatical moves amend the grammar
@@ -272,7 +272,6 @@ The census reaches only decisions, so it does not touch this claim's caveat, tha
 
 ## Note of 2026-11-26: the exchange "Alignment consequences brainstorm" (ChatGPT, U7–A13, U8–A15)
 
-<!-- inactive-ok-file: CLAIM-1453 — new or Proposed; the claims of 2026-11-26 that apply this one, and the claim whose term A15 uses -->
 
 Support for an application, from two turns.
 

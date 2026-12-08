@@ -1,6 +1,6 @@
 ---
 number: 1062
-status: Proposed
+status: Active
 status_note: >-
   On 2026-11-23: The result its own 'What would settle it' names is
   missing: evidence of what Google's reviews of repeated incidents and

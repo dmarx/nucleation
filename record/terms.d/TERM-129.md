@@ -2,20 +2,29 @@
 number: 129
 formerly:
 - TERM-tmprcm2c
-status: Proposed
+status: Active
 title: 'capability'
 statement: >-
-  capability, decomposed for restriction: competence (the skill, knowledge,
-  equipment or capacity to act), exercise (whether the act can be performed
-  here and now), authority (who is entitled to decide whether it proceeds)
-  and governance (who can set and revise the relations fixing the other
-  three), which vary independently, so that a restriction on one is not a
-  restriction on another
-version: 2
+  capability, decomposed for restriction: competence (the skill,
+  knowledge, equipment or capacity to act), exercise (whether the act
+  can be performed here and now), authority (who is entitled to decide
+  whether it proceeds) and governance (who can set and revise the
+  relations fixing the other three), which vary independently at a
+  time, so that a restriction on one is not then a restriction on
+  another, and are coupled over time where competence is kept by
+  exercise
+version: 3
 history:
 - version: 2
   date: '2026-12-02'
   note: metadata
+- version: 3
+  date: '2026-12-08'
+  note: >-
+    At the promotion review of 2026-12-08 (dmarx/nucleation#1063), the
+    statement is corrected: the independence of the four components is
+    stated at a time, and their coupling over time where competence is
+    kept by exercise is added (the note of 2026-12-06, CLAIM-605).
 tags:
 - agency
 - society-and-governance

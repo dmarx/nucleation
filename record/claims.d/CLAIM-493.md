@@ -1,14 +1,13 @@
 ---
 number: 493
-status: Proposed
+status: Active
 status_note: >-
-  On 2026-10-30: Its premise [THEORY-1114](../theory.d/THEORY-1114.md) is Proposed: no study that
-  varies only the comparative frame and measures who is judged typical
-  has been read, and the two primary studies the record names are
-  Unavailable. Neither step is tested in a fanbase: no measurement shows
+  On 2026-12-08: Promoted with the split of [QUESTION-119](../questions.d/QUESTION-119.md), at the owner's
+  word after the promotion review of that day. Its ground [THEORY-1114](../theory.d/THEORY-1114.md) is
+  in force. Neither step is tested in a fanbase: no measurement shows
   judged typicality shifting toward the extreme while a dispute with the
-  owner is salient, and the step from prototypicality to influence rests
-  on Turner 2005, unread, reported only by Hornsey.
+  owner is salient ([LEAD-tmpdw7fb](../leads.d/LEAD-tmpdw7fb.md)), and the step from prototypicality to influence
+  rests on Turner 2005, unread, reported only by Hornsey.
 formerly:
 - CLAIM-tmpxw0rc
 title: 'Outside conflict makes extremes prototypical'
@@ -49,7 +48,7 @@ line:
 works:
 - governance-of-becoming
 answers:
-- QUESTION-119
+- QUESTION-tmpm8dhr
 grounds:
 - THEORY-1114
 - CASE-104
@@ -65,7 +64,6 @@ summary: >-
   that A2's preference falsification and amplification do not need. It
   does not say that the private majority agrees.
 ---
-<!-- inactive-ok-file: THEORY-1114 — Open, Proposed or Deferred; the question answered, the reading and unread work it derives from, and its companion claim -->
 
 # CLAIM-493: Outside conflict makes extremes prototypical
 

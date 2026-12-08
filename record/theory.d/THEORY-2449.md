@@ -38,7 +38,7 @@ summary: >-
   call.
 ---
 <!-- inactive-ok-file: THEORY-2619 — Proposed, Rejected or new; entries the readings run of 2026-12-08 cites -->
-<!-- inactive-ok-file: CLAIM-1749 THEORY-2420 — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- inactive-ok-file: CLAIM-1749 — Proposed, Rejected or new; entries this filing cites as open -->
 
 # THEORY-2449: Across more than a hundred Kaggle competitions, public and private leaderboard scores agree within sampling noise in most, so substantial adaptive overfitting is uncommon
 

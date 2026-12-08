@@ -29,7 +29,7 @@ summary: >-
   factorization's components. The wording is A's; adopting it is the
   owner's call.
 ---
-<!-- inactive-ok-file: THEORY-2420 THEORY-2619 THEORY-2579 THEORY-2634 ARG-306 — Proposed, Rejected or new; entries the readings run of 2026-12-08 cites -->
+<!-- inactive-ok-file: THEORY-2619 THEORY-2579 THEORY-2634 ARG-306 — Proposed, Rejected or new; entries the readings run of 2026-12-08 cites -->
 <!-- inactive-ok-file: CLAIM-1711 CLAIM-1749 — Proposed, Rejected or new; entries this filing cites as open -->
 
 # CLAIM-1801: A benchmark is part of the organization its community develops around, and its history superimposes capability development, evaluative depreciation and resolution exhaustion

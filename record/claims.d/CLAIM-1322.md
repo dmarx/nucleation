@@ -58,7 +58,7 @@ summary: >-
   Normativity"); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-432 CLAIM-431 CLAIM-624 — Proposed or Unavailable; the rival answers, the owner's thread and Bakan, cited by A46 -->
+<!-- inactive-ok-file: CLAIM-432 CLAIM-431 — Proposed or Unavailable; the rival answers, the owner's thread and Bakan, cited by A46 -->
 
 # CLAIM-1322: Sociopathy: legibility without standing
 

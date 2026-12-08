@@ -1,6 +1,6 @@
 ---
 number: 2418
-status: Proposed
+status: Active
 formerly:
 - THEORY-tmpw4o1o
 promote_when: >-

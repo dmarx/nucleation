@@ -37,7 +37,7 @@ summary: 'One of two answers to the owner''s question of 2026-11-23 ([QUESTION-5
   in this session); adopting it is the owner''s call.'
 ---
 
-<!-- inactive-ok-file: CLAIM-157 TERM-166 CLAIM-1074 — Proposed; the premise, the term and the alternative -->
+<!-- inactive-ok-file: CLAIM-157 CLAIM-1074 — Proposed; the premise, the term and the alternative -->
 
 # CLAIM-1153: Pseudo-self or ecosystem is regime-relative
 

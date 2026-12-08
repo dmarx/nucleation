@@ -49,7 +49,6 @@ summary: >-
 bears_on:
 - QUESTION-298
 ---
-<!-- inactive-ok-file: THEORY-1114 — Proposed; the self-categorization account this is compared with -->
 
 # THEORY-1113: Rivalry boosts cohesion via reciprocity
 

@@ -58,7 +58,6 @@ summary: >-
   call.
 ---
 
-<!-- inactive-ok-file: CLAIM-710 TERM-164 — Proposed; the record's nearest entries, cited with their standing -->
 
 # CLAIM-1666: Abstraction is not enclosure
 

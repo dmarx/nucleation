@@ -43,7 +43,7 @@ summary: >-
   organisms is asserted, with the one contrast (colony against ant)
   presupposing its verdict. Proposed.
 ---
-<!-- inactive-ok-file: THEORY-072 THEORY-443 THEORY-446 — Proposed; neighbouring accounts named in Connections, nothing here rests on them -->
+<!-- inactive-ok-file: THEORY-443 THEORY-446 — Proposed; neighbouring accounts named in Connections, nothing here rests on them -->
 
 # THEORY-514: Constraint closure doesn't single out organisms
 

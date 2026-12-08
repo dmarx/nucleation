@@ -61,7 +61,7 @@ summary: >-
 <!-- inactive-ok-file: CLAIM-1973 THEORY-2609 THEORY-2595 ARG-314 ARG-307 THEORY-2621 — new, filed by the lead's run of 2026-12-08 from the readings -->
 <!-- inactive-ok-file: CLAIM-1479 CLAIM-1492 — Proposed or new; cited in the note of 2026-11-28 on the exchange "Explain Questions Answer Game" -->
 <!-- inactive-ok-file: CLAIM-1349 CLAIM-1348 CLAIM-1347 — new; the question, the sibling alternatives and the reading lead -->
-<!-- inactive-ok-file: CLAIM-431 CLAIM-439 CLAIM-442 CLAIM-1262 THEORY-055 THEORY-663 — Proposed; cited with their standing -->
+<!-- inactive-ok-file: CLAIM-431 CLAIM-439 CLAIM-442 THEORY-055 THEORY-663 — Proposed; cited with their standing -->
 
 # CLAIM-1437: Emotion communicates affect to the grantor
 

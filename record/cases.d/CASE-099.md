@@ -45,7 +45,6 @@ summary: >-
 bears_on:
 - QUESTION-124
 ---
-<!-- inactive-ok-file: CLAIM-500 — Proposed or new; cited in the note of 2026-11-22 -->
 <!-- inactive-ok-file: TERM-053 — Superseded by ADR-070 (conferral, TERM-103; grant, TERM-101); cited as the term of its time -->
 
 

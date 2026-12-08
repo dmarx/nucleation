@@ -1,6 +1,6 @@
 ---
 number: 166
-status: Proposed
+status: Active
 status_note: >-
   On 2026-11-23: Its 'integrated' is schematic, as its Limits say: the
   coupling diagnostic is necessary and not sufficient, and 'contributes

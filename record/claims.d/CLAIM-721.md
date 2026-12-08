@@ -65,7 +65,6 @@ summary: >-
   ([QUESTION-478](../questions.d/QUESTION-478.md)). The wording is A's; adopting it is the owner's
   call.
 ---
-<!-- inactive-ok-file: TERM-129 — filed from the same exchange, Proposed or new -->
 
 # CLAIM-721: Competence restrictions confirm themselves
 

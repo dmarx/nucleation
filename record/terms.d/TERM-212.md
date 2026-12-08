@@ -35,7 +35,7 @@ summary: >-
   adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-1457 TERM-181 — Proposed; the term whose senses this one separates, and the shortcut claim -->
+<!-- inactive-ok-file: CLAIM-1457 — Proposed; the term whose senses this one separates, and the shortcut claim -->
 
 # TERM-212: validated domain
 

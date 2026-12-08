@@ -25,7 +25,7 @@ summary: >-
   owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-666 SYNTHESIS-012 — Proposed; the migration claim and study, and the apparatus account, cited for what each says -->
+<!-- inactive-ok-file: SYNTHESIS-012 — Proposed; the migration claim and study, and the apparatus account, cited for what each says -->
 
 # QUESTION-564: Is migrating a record's grammar a transition whose least peak cost exceeds what holding the grammar costs, so that an effort budget set by use loses migrations?
 

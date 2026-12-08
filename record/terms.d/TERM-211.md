@@ -37,7 +37,6 @@ summary: >-
   wording is A's (ChatGPT, at A34, A35 and A39 of the exchange "Propose
   Executive Summaries"); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: TERM-131 TERM-180 — Proposed; the neighbouring terms -->
 
 # TERM-211: constitutional learning
 

@@ -58,7 +58,7 @@ summary: >-
   adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-1377 ARG-263 TERM-180 — filed from the same exchange, Proposed -->
+<!-- inactive-ok-file: CLAIM-1377 ARG-263 — filed from the same exchange, Proposed -->
 
 # CLAIM-1456: Retained-skill models cannot weigh net empowerment
 

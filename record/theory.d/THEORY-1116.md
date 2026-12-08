@@ -40,7 +40,6 @@ summary: >-
   percentages whose denominator does not match the analysed n, and
   cross-sectional associations.
 ---
-<!-- inactive-ok-file: THEORY-1114 — Proposed; the self-categorization account this is compared with -->
 
 # THEORY-1116: Fans can hold a European identity too
 

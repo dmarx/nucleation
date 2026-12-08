@@ -77,7 +77,7 @@ summary: >-
   the exchange "Rich Get Richer Power Laws", A31 and A32); adopting it is
   the owner's call.
 ---
-<!-- inactive-ok-file: ARG-166 ARG-171 CLAIM-837 TERM-143 — Proposed, Deferred or new; the readings of 2026-11-22, their arguments and the works registered from them -->
+<!-- inactive-ok-file: ARG-166 ARG-171 TERM-143 — Proposed, Deferred or new; the readings of 2026-11-22, their arguments and the works registered from them -->
 <!-- inactive-ok-file: THEORY-2148 ARG-145 ARG-151 ARG-143 — Proposed; the readings and arguments of 2026-11-21 -->
 <!-- inactive-ok-file: CLAIM-804 THEORY-078 — new and Proposed, filed from the exchange "Rich Get Richer Power Laws" on 2026-11-21; Deferred works registered from that exchange and not read; Proposed entries the record already held, cited for context -->
 <!-- inactive-ok-file: ARG-188 — Proposed, Deferred or new; the readings of 2026-11-22 (Wang, Wu and Fan; Yang, Steinhardt and Hu; Ansuini and colleagues; Cai and colleagues; Martínez-Sánchez and colleagues), their arguments, and the entries they bear on -->

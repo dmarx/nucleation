@@ -51,7 +51,7 @@ summary: >-
   Summaries"); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: TERM-131 CLAIM-1449 — Proposed; the term the claim is stated in and the neighbours it is set beside -->
+<!-- inactive-ok-file: CLAIM-1449 — Proposed; the term the claim is stated in and the neighbours it is set beside -->
 
 # CLAIM-1595: An organization can learn while its model stays fixed
 

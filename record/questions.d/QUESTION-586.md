@@ -21,7 +21,6 @@ summary: >-
   The wording is A's (ChatGPT, at A48 of the exchange "Contemporary
   Advertising Ecosystem"); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1453 — Proposed; the platform requirement cited -->
 
 # QUESTION-586: How can evaluative institutions be financed without capturing their judgments?
 

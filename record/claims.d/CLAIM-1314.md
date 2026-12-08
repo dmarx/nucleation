@@ -53,7 +53,6 @@ summary: >-
 works:
 - hyperarticles
 ---
-<!-- inactive-ok-file: CLAIM-250 — not in force; named in the line-hygiene history note as relation targets -->
 
 <!-- inactive-ok-file: CLAIM-1213 CLAIM-1299 — new; filed from the same exchange -->
 

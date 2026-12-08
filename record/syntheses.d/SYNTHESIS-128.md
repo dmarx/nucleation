@@ -72,7 +72,7 @@ bears_on:
 - QUESTION-549
 - QUESTION-550
 ---
-<!-- inactive-ok-file: CLAIM-1461 CLAIM-1463 CLAIM-1438 CLAIM-1443 — Proposed; the two claims that now state joins this account lists as not stated, and the claims they join -->
+<!-- inactive-ok-file: CLAIM-1461 CLAIM-1463 CLAIM-1438 — Proposed; the two claims that now state joins this account lists as not stated, and the claims they join -->
 <!-- inactive-ok-file: CLAIM-1393 CLAIM-1441 CLAIM-1460 DISTINCTION-001 CLAIM-1424 CLAIM-1354 CLAIM-1446 CLAIM-1406 CLAIM-1397 CLAIM-1410 CLAIM-1458 CLAIM-1358 CLAIM-1436 CLAIM-1409 CLAIM-1405 CLAIM-1434 CLAIM-1444 CLAIM-1420 THEORY-2331 THEORY-2332 THEORY-2330 — Proposed or new; the line's argument, the claims it rests on and cites, and the readings of 2026-11-27 -->
 
 # SYNTHESIS-128: Gamed evaluators: the account

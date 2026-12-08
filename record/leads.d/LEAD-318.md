@@ -40,7 +40,7 @@ summary: >-
   it is the owner's call.
 ---
 
-<!-- inactive-ok-file: TERM-181 CLAIM-1398 — filed from the same exchange, Proposed -->
+<!-- inactive-ok-file: CLAIM-1398 — filed from the same exchange, Proposed -->
 
 # LEAD-318: Operationalize optimization jurisdiction and test whether it explains outcomes beyond incentive and regulatory-capture accounts
 

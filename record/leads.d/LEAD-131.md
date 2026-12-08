@@ -33,7 +33,6 @@ summary: >-
   it. Named in the curation entry of 2026-11-15 (044148). Filed by the
   backlog audit of 2026-11-19.
 ---
-<!-- inactive-ok-file: CLAIM-624 — Proposed; cited in the backlog audit of 2026-11-19 -->
 
 # LEAD-131: Fix who bears the duty not to reproduce projections and which sense of organization the claim uses
 

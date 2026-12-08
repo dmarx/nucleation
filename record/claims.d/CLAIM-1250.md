@@ -1,6 +1,6 @@
 ---
 number: 1250
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmp9v9yl
 title: 'Conservative theories can fall short of themselves'
@@ -36,7 +36,7 @@ summary: >-
   assistant's (Claude, in this session); the claim is the owner's.
 ---
 
-<!-- inactive-ok-file: CLAIM-1266 CLAIM-1274 CLAIM-1301 CLAIM-1313 — Proposed, Deferred or Rejected; filed or cited in the filing of the exchange 'Memes, Contracts, and Systemic Normativity', whatever their standing -->
+<!-- inactive-ok-file: CLAIM-1274 — Proposed, Deferred or Rejected; filed or cited in the filing of the exchange 'Memes, Contracts, and Systemic Normativity', whatever their standing -->
 
 # CLAIM-1250: Conservative theories can fall short of themselves
 

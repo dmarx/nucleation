@@ -1,6 +1,6 @@
 ---
 number: 2403
-status: Proposed
+status: Active
 formerly:
 - THEORY-tmpkdcrk
 promote_when: >-

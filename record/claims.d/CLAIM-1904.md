@@ -48,7 +48,6 @@ summary: >-
   the exchange "Contemporary Advertising Ecosystem"); adopting it is the
   owner's call.
 ---
-<!-- inactive-ok-file: TERM-167 — Proposed; the principle and the term this criterion builds on -->
 
 # CLAIM-1904: A reform is constitutionally promising when it keeps or enlarges the set of viable reorganizations reachable within budget and deadline
 

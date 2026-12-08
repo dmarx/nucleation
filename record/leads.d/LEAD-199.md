@@ -32,7 +32,6 @@ summary: >-
   [CLAIM-768](../claims.d/CLAIM-768.md) it cannot by itself say whether exact copying or contraction
   did the settling, which is what [LEAD-201](LEAD-201.md) adds.
 ---
-<!-- inactive-ok-file: CLAIM-864 — Proposed; LEAD-199's study of 2026-11-22 and its two readings -->
 <!-- inactive-ok-file: CLAIM-778 CLAIM-768 — Proposed or Open; filed in this contribution of 2026-11-20 -->
 <!-- inactive-ok-file: ARG-028 — Proposed; its inbound-reference measure is the one reused here -->
 

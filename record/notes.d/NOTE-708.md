@@ -44,7 +44,7 @@ summary: >-
   barrier is negligible, so heterogeneous substrates must act on the
   prefactor, not the barrier.
 ---
-<!-- inactive-ok-file: CLAIM-176 CLAIM-181 — Proposed; open, and cited as open: the theses and objections of the nucleating-argument line are under test, not settled -->
+<!-- inactive-ok-file: CLAIM-176 — Proposed; open, and cited as open: the theses and objections of the nucleating-argument line are under test, not settled -->
 
 # NOTE-708: Vekilov — Nucleation
 

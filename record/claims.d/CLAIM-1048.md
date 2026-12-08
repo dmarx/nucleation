@@ -44,7 +44,7 @@ summary: >-
   Contact RL"); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-1126 CLAIM-1153 CLAIM-1172 CLAIM-1179 TERM-166 — Proposed; entries filed from this exchange or neighbours cited, not leaned on as in force -->
+<!-- inactive-ok-file: CLAIM-1126 CLAIM-1153 CLAIM-1172 CLAIM-1179 — Proposed; entries filed from this exchange or neighbours cited, not leaned on as in force -->
 
 # CLAIM-1048: Best pseudo-self is an integrated organization
 

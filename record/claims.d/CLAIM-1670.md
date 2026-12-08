@@ -59,7 +59,6 @@ summary: >-
   is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-1266 — Proposed; cited as neighbours and as the converse, not as settled -->
 
 # CLAIM-1670: A successful intervention can conceal the evidence of its own necessity
 

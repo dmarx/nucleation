@@ -1,6 +1,6 @@
 ---
 number: 608
-status: Proposed
+status: Active
 status_note: >-
   On 2026-11-06: None of A27 §10's three tests has been carried out on
   the record. Bencherki's checklist and daycare (ARG-043) separate two

@@ -1,6 +1,6 @@
 ---
 number: 222
-status: Proposed
+status: Active
 formerly:
 - CASE-tmpb16ru
 title: 'The contested expression "anti-vax"'

@@ -88,7 +88,7 @@ works:
 - from-obstruction-to-reorganization
 - organizational-origins-of-misalignment
 ---
-<!-- inactive-ok-file: CLAIM-1822 TERM-164 — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- inactive-ok-file: CLAIM-1822 — Proposed, Rejected or new; entries this filing cites as open -->
 <!-- inactive-ok-file: THEORY-2019 THEORY-2034 — Proposed; cited in this filing of 2026-11-19 -->
 <!-- inactive-ok-file: THEORY-1353 — Proposed; cited in this filing of 2026-11-19 -->
 
@@ -291,7 +291,6 @@ reused features. No status change.
 
 ## Note of 2026-11-26: the exchange "Alignment consequences brainstorm" (ChatGPT, U1–A2)
 
-<!-- inactive-ok-file: SYNTHESIS-105 — Proposed; the frontier account A2 cites -->
 
 A2 §5 carries this claim to alignment training, citing [SYNTHESIS-105](../syntheses.d/SYNTHESIS-105.md)'s
 three frontiers: "post-training may improve alignment metrics while

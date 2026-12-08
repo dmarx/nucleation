@@ -1,6 +1,6 @@
 ---
 number: 789
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmp0kqq4
 title: 'Exact copying conserves staleness'

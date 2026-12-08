@@ -43,7 +43,7 @@ summary: >-
   tell the living from the non-living.
 ---
 
-<!-- inactive-ok-file: THEORY-072 THEORY-412 THEORY-492 THEORY-671 THEORY-517 — Proposed; named as neighbouring and contrary accounts, not leaned on -->
+<!-- inactive-ok-file: THEORY-412 THEORY-492 THEORY-671 THEORY-517 — Proposed; named as neighbouring and contrary accounts, not leaned on -->
 
 # THEORY-532: Life degrades applied gradients faster
 

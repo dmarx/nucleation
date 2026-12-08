@@ -35,7 +35,6 @@ summary: >-
   alignment". Overlaps held leads in two rows: organizational continuity
   is [LEAD-227](LEAD-227.md)'s comparison, and governed schema change is [LEAD-085](LEAD-085.md)'s. The wording is A's (ChatGPT, in the exchange "Alignment consequences brainstorm"); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1443 — Proposed; cited in the note of 2026-12-02 for the measures A adds -->
 
 # LEAD-316: Run institutional-alignment experiments on governed records kept by AI collectives, varying one governing arrangement at a time
 

@@ -59,7 +59,6 @@ summary: >-
   at A37, A39 and A43 of the exchange "Propose Executive Summaries");
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: TERM-162 CLAIM-1453 — Proposed; the record's neighbouring positive conception of alignment -->
 
 # CLAIM-1604: Alignment is the maintenance of just cooperation through organizational development
 

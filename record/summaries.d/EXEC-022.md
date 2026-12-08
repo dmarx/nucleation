@@ -23,7 +23,7 @@ bears_on:
 - QUESTION-392
 - QUESTION-404
 ---
-<!-- inactive-ok-file: ARG-053 CLAIM-584 CLAIM-1259 TERM-164 CLAIM-1060 CASE-201 CLAIM-1195 CLAIM-1378 CLAIM-1541 CASE-203 CLAIM-1576 CLAIM-1577 CLAIM-1578 CLAIM-1050 CLAIM-1534 CLAIM-1523 CASE-205 CASE-432 — Proposed, except ARG-053 (Rejected, the argument the line rejects) and QUESTION-498 (Answered); the entries the summary reports, counts as promotion candidates, or names in its membership proposals -->
+<!-- inactive-ok-file: ARG-053 CLAIM-584 CASE-201 CLAIM-1195 CLAIM-1378 CLAIM-1541 CASE-203 CLAIM-1576 CLAIM-1577 CLAIM-1578 CLAIM-1050 CLAIM-1534 CLAIM-1523 CASE-205 CASE-432 — Proposed, except ARG-053 (Rejected, the argument the line rejects) and QUESTION-498 (Answered); the entries the summary reports, counts as promotion candidates, or names in its membership proposals -->
 
 # EXEC-022: Readiness and slack
 

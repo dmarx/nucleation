@@ -16,7 +16,6 @@ summary: >-
   maturing. Asking for the crystallized argument asks for a readout of the
   current terminal state, not for a new act of formation.
 ---
-<!-- inactive-ok-file: CLAIM-178 — Proposed; open, and cited as open: the theses of the nucleating-argument line are under test, not settled -->
 
 # TERM-052: crystallized argument
 

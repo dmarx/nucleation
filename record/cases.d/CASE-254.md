@@ -1,6 +1,6 @@
 ---
 number: 254
-status: Proposed
+status: Active
 formerly:
 - CASE-tmpvq90k
 title: 'One surface failure, several hidden causes'

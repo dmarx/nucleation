@@ -1,6 +1,6 @@
 ---
 number: 483
-status: Proposed
+status: Active
 status_note: >-
   On 2026-10-29: The comparison was counted in one exchange and the
   population is one owner and one assistant family. It waits on the
@@ -14,6 +14,11 @@ status_note: >-
   not whether such an argument fails mainly at identity. The
   move-by-move reading of a second exchange, and of one with another
   owner or assistant family, is still not in the record.
+
+  On 2026-12-08: Promoted at the promotion review of that day. The
+  move-by-move reading of a second exchange, and of one with another
+  owner or assistant family, is no longer a hold: under the owner's
+  ruling of 2026-12-07 it is LEAD-079.
 formerly:
 - CLAIM-tmpuhp12
 title: 'Memoryless collaboration fails at identity'
@@ -55,7 +60,6 @@ summary: >-
 ---
 <!-- inactive-ok-file: CASE-306 — Proposed; the move-by-move study of 2026-11-22 -->
 <!-- inactive-ok-file: CLAIM-176 — Proposed; the dependent whose "exactly" leans on this half -->
-<!-- inactive-ok-file: CASE-254 — filed from the exchange "luria experiment design", Proposed or Deferred; cited in the note of 2026-11-12 -->
 
 # CLAIM-483: Memoryless collaboration fails at identity
 

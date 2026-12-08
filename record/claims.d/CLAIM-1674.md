@@ -1,6 +1,6 @@
 ---
 number: 1674
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmpbqq0r
 title: 'Answerability can enable conduct as well as correct violations'
@@ -46,7 +46,6 @@ summary: >-
   Transfer"); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-624 — Proposed; the corrective form this claim sets the enabling form beside -->
 
 # CLAIM-1674: Answerability can enable conduct as well as correct violations
 

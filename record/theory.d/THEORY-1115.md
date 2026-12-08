@@ -53,7 +53,7 @@ summary: >-
 corroborates:
 - CLAIM-491
 ---
-<!-- inactive-ok-file: THEORY-1114 THEORY-1112 THEORY-126 — Proposed; neighbouring accounts of group self-perception and the "we", compared, not leaned on -->
+<!-- inactive-ok-file: THEORY-1112 THEORY-126 — Proposed; neighbouring accounts of group self-perception and the "we", compared, not leaned on -->
 
 # THEORY-1115: We-identity needs no depersonalization
 

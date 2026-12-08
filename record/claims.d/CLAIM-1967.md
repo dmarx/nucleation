@@ -44,7 +44,7 @@ summary: >-
 ---
 
 <!-- inactive-ok-file: CLAIM-1601 CLAIM-1630 CLAIM-1664 ARG-302 — Proposed or new; the claims this finding bears on, the argument for it and the question it informs -->
-<!-- inactive-ok-file: THEORY-2380 THEORY-2407 THEORY-2399 THEORY-2409 THEORY-2404 THEORY-2418 THEORY-2403 THEORY-2577 — Proposed; the readings the finding is drawn from -->
+<!-- inactive-ok-file: THEORY-2407 THEORY-2577 — Proposed; the readings the finding is drawn from -->
 
 # CLAIM-1967: The alignment literature A85 maps takes an agent, a principal or a society as the object of alignment, not the organization a model acts in
 

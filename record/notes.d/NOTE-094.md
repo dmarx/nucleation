@@ -59,7 +59,7 @@ summary: >-
   commitments (§4.2: García-Valdecasas's Aristotelian case for Deacon over
   the Organizational Approach).
 ---
-<!-- inactive-ok-file: THEORY-072 THEORY-071 — Proposed; named as the accounts that now bear on this paper's questions, nothing here rests on them -->
+<!-- inactive-ok-file: THEORY-071 — Proposed; named as the accounts that now bear on this paper's questions, nothing here rests on them -->
 
 # NOTE-094: Nahas & Sachs — What's at stake in naturalizing teleology
 

@@ -23,7 +23,6 @@ summary: >-
   owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-1443 — Proposed; the held neighbour -->
 
 # QUESTION-585: Can an authority condition the continued existence of the capabilities needed to evaluate its own conduct?
 

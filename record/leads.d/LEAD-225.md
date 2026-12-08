@@ -34,7 +34,7 @@ summary: Proposed with the two answers to the owner's question of 2026-11-23 ([Q
   call.
 ---
 
-<!-- inactive-ok-file: CLAIM-1074 CLAIM-1153 TERM-166 — Proposed; the answers and the term -->
+<!-- inactive-ok-file: CLAIM-1074 CLAIM-1153 — Proposed; the answers and the term -->
 
 # LEAD-225: Tell the structural and the regime-relative answers apart on an industrial ecosystem that adopts a shared standard: compute the pseudo-self integration diagnostic at two horizons, before and after adoption, and look for a threshold at a fixed horizon
 

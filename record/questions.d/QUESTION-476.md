@@ -174,7 +174,7 @@ The question's second half, for engineering postmortems, now has a pilot bearing
 No status changes. The question stays Open.
 
 ## Note of 2026-11-22: the SRE example postmortem, the workbook and the Tempe prosecution, read
-<!-- inactive-ok-file: THEORY-2285 CLAIM-1062 CASE-418 — new; filed by the lead run on 2026-11-22 -->
+<!-- inactive-ok-file: THEORY-2285 CASE-418 — new; filed by the lead run on 2026-11-22 -->
 
 Read for [LEAD-189](../leads.d/LEAD-189.md) on 2026-11-22; each reading now carries `bears_on` this question.
 

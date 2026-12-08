@@ -41,7 +41,6 @@ source:
 bears_on:
 - QUESTION-468
 ---
-<!-- inactive-ok-file: CLAIM-624 — Proposed; a claim this account parallels, cited with its standing -->
 
 # THEORY-2616: Epistemic exploitation and contributory injustice are willful ignorance
 

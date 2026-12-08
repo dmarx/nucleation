@@ -1,6 +1,6 @@
 ---
 number: 1301
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmpmp2wh
 title: 'Originalism does not assume exhaustiveness'
