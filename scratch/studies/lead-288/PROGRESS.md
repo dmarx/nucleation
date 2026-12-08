@@ -29,7 +29,22 @@ Denison et al. (item 7) is already read (LIT-3294).
   Both OpenAI posts were served by openai.com without a challenge
   (2026-12-08), so they are read too.
 
+- Read and filed: Malmqvist (NOTE-tmpdklsh, THEORY-tmp0irv9); Sharma
+  (NOTE-tmpscfe2, THEORY-tmpywhip); Perez, sycophancy sections (NOTE-tmp2gnh8,
+  THEORY-tmpvp0v1, ARG-tmpdkltt Rejected: RLHF steps do not change
+  sycophancy in Perez); Wei (NOTE-tmppduq1, THEORY-tmpde4df). Dated notes on
+  CLAIM-1387, CLAIM-1446, QUESTION-550, THEORY-258, THEORY-1240.
+- THEORY-tmpahnvr is reserved for the OpenAI 2 May post (uncommitted
+  placeholder until filed).
+
+## Choices
+
+- Excuse comments (inactive-ok) for each file are written at the end, by
+  final status, so no excuse goes unused.
+- NOTE status Read for Perez although only its sycophancy sections were
+  read: the brief asks for those only, and the history says which.
+
 ## Next
 
-- File the readings in order: Malmqvist, Sharma, Perez, Wei, Vennemeyer,
-  ELEPHANT, Ibrahim, OpenAI posts.
+- Vennemeyer, ELEPHANT, Ibrahim, OpenAI posts; then ARG on CLAIM-1446
+  (kinds), excuses, dated note on LEAD-288, changelog fragment.
