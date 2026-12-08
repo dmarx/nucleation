@@ -17,6 +17,20 @@ object to them).
 
 ## Done
 
+- Searches (2026-12-08). Berenstain: Ergo's quod.lib.umich.edu copy, Cloudflare 403 via doi.org;
+  PhilArchive NOREE-2, 403; a Wayback capture (20240907003109) of the quod PDF, connection reset.
+  Ergo's current platform (journals.publishing.umich.edu) holds only the 2024 correction notice
+  (doi:10.3998/ergo.5640), read; vols 1-7 link back to quod.
+  Dotson: Project MUSE closed; a copy found on an unidentified Squarespace site (ProQuest-derived,
+  stamped "Further reproduction prohibited without permission"); its host could not be identified,
+  so it is not established as a lawful copy under ADR-074; not read beyond the first two pages
+  seen on checking what the file was. Owner's call.
+  MacLean & Behnam: SSRN 403, ResearchGate (Behnam's upload) 403. No other copy.
+  Harding: Waseda copy not retried (Cloudflare 403 of 2026-10-21); no other copy found.
+  Rubel 2019: Semantic Scholar still lists only PhilArchive; no new route.
+- Neighbour found and read: Applebaum 2021 (doi:10.47925/76.4.060, publisher's free PDF),
+  restating Berenstain and Dotson. LIT-tmptk6qe and NOTE-tmp3q88g filed.
+
 ## Next
 
 - Berenstain 2016
