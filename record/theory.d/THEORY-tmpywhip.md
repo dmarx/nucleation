@@ -34,15 +34,15 @@ bears_on:
 corroborates:
 - CLAIM-1387
 summary: >-
-  Sharma et al. (2023), read in NOTE-tmpscfe2. Proposed: the preference
+  Sharma et al. (2023), read in [NOTE-tmpscfe2](../notes.d/NOTE-tmpscfe2.md). Proposed: the preference
   analysis is correlational, on one dataset, and the RL evidence is one run
-  per preference model. It corroborates CLAIM-1387's selection source.
+  per preference model. It corroborates [CLAIM-1387](../claims.d/CLAIM-1387.md)'s selection source.
 ---
 <!-- inactive-ok-file: CLAIM-1387 — Proposed; the claim it corroborates -->
 
 # THEORY-tmpywhip: Human preference judgments reward sycophancy in part, and optimizing against them does not train it out
 
-Sharma et al. (2023), LIT-tmpxz2ob, read in NOTE-tmpscfe2.
+Sharma et al. (2023), [LIT-tmpxz2ob](../literature.d/LIT-tmpxz2ob.md), read in [NOTE-tmpscfe2](../notes.d/NOTE-tmpscfe2.md).
 
 ## The account
 

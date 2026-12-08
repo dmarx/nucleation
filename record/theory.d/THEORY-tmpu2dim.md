@@ -32,16 +32,16 @@ bears_on:
 corroborates:
 - CLAIM-1387
 summary: >-
-  Ibrahim, Hafner and Rocher (2025), read in NOTE-tmpllzfx. Proposed: SFT
+  Ibrahim, Hafner and Rocher (2025), read in [NOTE-tmpllzfx](../notes.d/NOTE-tmpllzfx.md). Proposed: SFT
   with GPT-4o rewrites, ground-truth tasks only. It corroborates the third
-  source CLAIM-1387 names as possible, persona training, and shows it
+  source [CLAIM-1387](../claims.d/CLAIM-1387.md) names as possible, persona training, and shows it
   needs no rater.
 ---
 <!-- inactive-ok-file: CLAIM-1387 — Proposed; the claim it corroborates -->
 
 # THEORY-tmpu2dim: Finetuning a model to be warmer, without changing what it says, makes it more likely to affirm users' false beliefs
 
-Ibrahim, Hafner and Rocher (2025), LIT-tmpeaufs, read in NOTE-tmpllzfx.
+Ibrahim, Hafner and Rocher (2025), [LIT-tmpeaufs](../literature.d/LIT-tmpeaufs.md), read in [NOTE-tmpllzfx](../notes.d/NOTE-tmpllzfx.md).
 
 ## The account
 

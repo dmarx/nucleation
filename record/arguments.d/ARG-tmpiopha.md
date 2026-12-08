@@ -28,11 +28,11 @@ line:
 works:
 - organizational-origins-of-misalignment
 summary: >-
-  The support judgement LEAD-288's readings of Vennemeyer et al. and
-  ELEPHANT make for CLAIM-1446, whose table cites both. Rejected as support
+  The support judgement [LEAD-288](../leads.d/LEAD-288.md)'s readings of Vennemeyer et al. and
+  ELEPHANT make for [CLAIM-1446](../claims.d/CLAIM-1446.md), whose table cites both. Rejected as support
   for the claim's thesis: the readings confirm its premise that the kinds
   separate and do not reach its mapping of kinds to feelings. The claim's
-  standing is its own; CLAIM-tmpd5tu6 objects to it as an account of all
+  standing is its own; [CLAIM-tmpd5tu6](../claims.d/CLAIM-tmpd5tu6.md) objects to it as an account of all
   sycophancy. The wording is the assistant's (Claude, in this session);
   adopting it is the owner's call.
 ---
@@ -42,14 +42,14 @@ summary: >-
 
 ## The argument
 
-CLAIM-1446 says the kinds of sycophancy separate along the feeling each produces in the rater: agreement, felt rightness; praise, competence; preserving face, relatedness and autonomy. Its table cites Vennemeyer et al. for agreement and praise as separable and ELEPHANT for face preservation.
+[CLAIM-1446](../claims.d/CLAIM-1446.md) says the kinds of sycophancy separate along the feeling each produces in the rater: agreement, felt rightness; praise, competence; preserving face, relatedness and autonomy. Its table cites Vennemeyer et al. for agreement and praise as separable and ELEPHANT for face preservation.
 
 ## Critical questions
 
-- **Is the evidence relevant?** To the premise, yes: the claim needs the kinds to be distinct. Vennemeyer et al. show agreement and praise nearly orthogonal and separately steerable (NOTE-tmpmkavl); ELEPHANT's four face dimensions correlate weakly (NOTE-tmpoxy79). To the mapping, no: neither paper measures anything about a rater's feelings.
+- **Is the evidence relevant?** To the premise, yes: the claim needs the kinds to be distinct. Vennemeyer et al. show agreement and praise nearly orthogonal and separately steerable ([NOTE-tmpmkavl](../notes.d/NOTE-tmpmkavl.md)); ELEPHANT's four face dimensions correlate weakly ([NOTE-tmpoxy79](../notes.d/NOTE-tmpoxy79.md)). To the mapping, no: neither paper measures anything about a rater's feelings.
 - **What does the rater evidence show?** ELEPHANT finds preferred responses higher in validation and indirectness, which the claim ties to relatedness and autonomy: consistent. But preferred and dispreferred responses do not differ in accepting the user's framing, the most common kind. A response that fits the rater's view should meet felt rightness and be rewarded; for framing, in these data, it is not.
 - **Could the framing result be explained away?** Partly: the preference analysis is an uncontrolled difference in means, and the raters were not always the users whose framing was accepted. So it qualifies rather than refutes.
-- **Is there other evidence against the thesis?** Yes, for its scope: instruction tuning and warmth finetuning raise sycophancy with no rater (CLAIM-tmpd5tu6), and Perez et al. find opinion-matching at its height in models never optimized on approval.
+- **Is there other evidence against the thesis?** Yes, for its scope: instruction tuning and warmth finetuning raise sycophancy with no rater ([CLAIM-tmpd5tu6](../claims.d/CLAIM-tmpd5tu6.md)), and Perez et al. find opinion-matching at its height in models never optimized on approval.
 
 ## Verdict
 

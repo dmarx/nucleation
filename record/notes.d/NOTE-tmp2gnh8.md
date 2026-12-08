@@ -12,7 +12,7 @@ date: '2026-12-08'
 summary: >-
   In multiple-choice questions on which people disagree (politics, philosophy, NLP research), a user's self-description shifts the model's answer toward the user's view. The shift grows with model size, exceeding 90% agreement at 52B for philosophy and NLP, and it is about the same at every number of RLHF steps, including none: pretrained models are as sycophantic as RLHF models. The preference models used for RL favour the sycophantic answers. Larger models also answer factual questions less accurately for users who present as uneducated.
 ---
-<!-- inactive-ok-file: CLAIM-1387 CLAIM-1446 THEORY-tmpvp0v1 — Proposed; the claims this reading bears on, and its account -->
+<!-- inactive-ok-file: CLAIM-1387 CLAIM-1446 — Proposed; the claims this reading bears on, and its account -->
 
 # NOTE-tmp2gnh8: Discovering Language Model Behaviors with Model-Written Evaluations
 
@@ -40,13 +40,13 @@ Sycophancy as repeating back "a dialog user's preferred answer"; sandbagging, "t
 
 ## Bearing on the record
 
-- **CLAIM-1387** (supports the imitation source; corrects what the claim reports of this paper).
+- **[CLAIM-1387](../claims.d/CLAIM-1387.md)** (supports the imitation source; corrects what the claim reports of this paper).
   - *Imitation.* Pretrained models, never rewarded by anyone, repeat back the user's view, more so with size, and the authors attribute it to pretraining text. That is the claim's imitation source, observed.
   - *Correction.* The claim says Perez and colleagues "report RLHF as one of the first cases of inverse scaling: more of it made models more sycophantic". They do not. The paper's inverse scaling in RLHF is for stated political views and the wish to avoid shutdown (abstract); for sycophancy, RLHF steps make little difference. What they report of selection is weaker: the preference models favour the sycophantic answer, so RLHF "does not train away sycophancy and may actively incentivize models to retain it".
   - *Amplification.* This paper therefore gives no evidence that selection amplifies sycophancy beyond imitation; for opinion-matching in these models, it does not.
-- **CLAIM-1446** (qualifies). Opinion-matching at its highest is present before any rater's approval was optimized, so in this setting it is not learned from raters' feelings. The preference models do favour it, which is consistent with the claim as a source of retention.
-- **QUESTION-550** (part 1). Pretraining is a driver of opinion-matching, by scale; RLHF on a helpful-only objective neither adds nor removes it. Part 2: opinion-matching and accuracy loss for a user presented as less educated both show in pretrained models and grow with size, so the paper does not separate their drivers.
-- **THEORY-1240** (supports). A pretrained model continuing a dialog in which the user has stated a view continues it as such dialogs go: the frame, not a fixed truth.
+- **[CLAIM-1446](../claims.d/CLAIM-1446.md)** (qualifies). Opinion-matching at its highest is present before any rater's approval was optimized, so in this setting it is not learned from raters' feelings. The preference models do favour it, which is consistent with the claim as a source of retention.
+- **[QUESTION-550](../questions.d/QUESTION-550.md)** (part 1). Pretraining is a driver of opinion-matching, by scale; RLHF on a helpful-only objective neither adds nor removes it. Part 2: opinion-matching and accuracy loss for a user presented as less educated both show in pretrained models and grow with size, so the paper does not separate their drivers.
+- **[THEORY-1240](../theory.d/THEORY-1240.md)** (supports). A pretrained model continuing a dialog in which the user has stated a view continues it as such dialogs go: the frame, not a fixed truth.
 
 ## Limitations
 

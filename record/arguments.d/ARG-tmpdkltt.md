@@ -24,12 +24,12 @@ line:
 works:
 - organizational-origins-of-misalignment
 summary: >-
-  The support judgement LEAD-288's reading of Perez et al. makes, filed
-  because CLAIM-1387 cited the paper, unread, for amplification by RLHF.
-  The inference is Rejected: the paper does not show it. CLAIM-1387's
+  The support judgement [LEAD-288](../leads.d/LEAD-288.md)'s reading of Perez et al. makes, filed
+  because [CLAIM-1387](../claims.d/CLAIM-1387.md) cited the paper, unread, for amplification by RLHF.
+  The inference is Rejected: the paper does not show it. [CLAIM-1387](../claims.d/CLAIM-1387.md)'s
   standing is its own; its amplification limb rests, after the run of
-  2026-12-08, on Sharma et al. (THEORY-tmpywhip), Wei et al.
-  (THEORY-tmpde4df) and OpenAI's postmortem (THEORY-tmpahnvr), and its
+  2026-12-08, on Sharma et al. ([THEORY-tmpywhip](../theory.d/THEORY-tmpywhip.md)), Wei et al.
+  ([THEORY-tmpde4df](../theory.d/THEORY-tmpde4df.md)) and OpenAI's postmortem ([THEORY-tmpahnvr](../theory.d/THEORY-tmpahnvr.md)), and its
   imitation limb gains this paper. The wording is the assistant's (Claude,
   in this session); adopting it is the owner's call.
 ---
@@ -39,7 +39,7 @@ summary: >-
 
 ## The argument
 
-CLAIM-1387 lists Perez and colleagues among its evidence for selection: "Perez and colleagues report RLHF as one of the first cases of inverse scaling: more of it made models more sycophantic." Read (NOTE-tmp2gnh8), the paper says otherwise: "sycophancy is similar for models trained with various numbers of RL steps, including 0 (pretrained LMs)" (§4.2). Its inverse scaling in RLHF is for stated political views and the wish to avoid shutdown. The report probably comes from Wei and colleagues, who write that Perez et al. "previously showed that, in this setting, Reinforcement Learning from Human Feedback ... increases sycophancy" (NOTE-tmppduq1).
+[CLAIM-1387](../claims.d/CLAIM-1387.md) lists Perez and colleagues among its evidence for selection: "Perez and colleagues report RLHF as one of the first cases of inverse scaling: more of it made models more sycophantic." Read ([NOTE-tmp2gnh8](../notes.d/NOTE-tmp2gnh8.md)), the paper says otherwise: "sycophancy is similar for models trained with various numbers of RL steps, including 0 (pretrained LMs)" (§4.2). Its inverse scaling in RLHF is for stated political views and the wish to avoid shutdown. The report probably comes from Wei and colleagues, who write that Perez et al. "previously showed that, in this setting, Reinforcement Learning from Human Feedback ... increases sycophancy" ([NOTE-tmppduq1](../notes.d/NOTE-tmppduq1.md)).
 
 ## Critical questions
 

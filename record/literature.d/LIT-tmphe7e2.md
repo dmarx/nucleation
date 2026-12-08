@@ -1,6 +1,6 @@
 ---
 status: Active
-status_note: 'read in full 2026-12-08 (NOTE-tmpdklsh); worth reading only as a map of the literature to late 2024. Read its causes as a list, not findings, and check each attribution against its reference list: several name the wrong authors.'
+status_note: 'read in full 2026-12-08 ([NOTE-tmpdklsh](../notes.d/NOTE-tmpdklsh.md)); worth reading only as a map of the literature to late 2024. Read its causes as a list, not findings, and check each attribution against its reference list: several name the wrong authors.'
 title: 'Sycophancy in Large Language Models: Causes and Mitigations'
 version: 2
 history:
@@ -21,7 +21,7 @@ arxiv: '2411.15287'
 first_author: 'Malmqvist'
 implementations: []
 summary: >-
-  Malmqvist (2024). A fourteen-page survey of sycophancy in language models: measures (ground truth, human rating, flip rates, adversarial and comparative tests), four causes (training-data biases, the limits of RLHF, a lack of grounded knowledge, the difficulty of defining alignment), and mitigations (synthetic data, preference-learning changes, activation steering, contrastive decoding, architecture). It argues for none of the causes, and several attributions name the wrong authors. Its account is THEORY-tmp0irv9.
+  Malmqvist (2024). A fourteen-page survey of sycophancy in language models: measures (ground truth, human rating, flip rates, adversarial and comparative tests), four causes (training-data biases, the limits of RLHF, a lack of grounded knowledge, the difficulty of defining alignment), and mitigations (synthetic data, preference-learning changes, activation steering, contrastive decoding, architecture). It argues for none of the causes, and several attributions name the wrong authors. Its account is [THEORY-tmp0irv9](../theory.d/THEORY-tmp0irv9.md).
 ---
 <!-- inactive-ok-file: CLAIM-1387 THEORY-tmp0irv9 — not in force; cited as weighed by the lead's run of 2026-12-08 -->
 
@@ -37,4 +37,4 @@ Malmqvist (2024), arXiv 2411.15287.
 
 ## Standing in the record
 
-Registered as the survey LEAD-288 reads first, to orient: its account of the causes of sycophancy bears on QUESTION-550 and CLAIM-1387. Read, it orients and is evidence for neither: the record leans on the primary papers instead.
+Registered as the survey [LEAD-288](../leads.d/LEAD-288.md) reads first, to orient: its account of the causes of sycophancy bears on [QUESTION-550](../questions.d/QUESTION-550.md) and [CLAIM-1387](../claims.d/CLAIM-1387.md). Read, it orients and is evidence for neither: the record leans on the primary papers instead.

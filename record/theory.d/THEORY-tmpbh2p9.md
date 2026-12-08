@@ -35,17 +35,17 @@ corroborates:
 - CLAIM-1382
 - CLAIM-1419
 summary: >-
-  Cheng et al. (2025), ELEPHANT, read in NOTE-tmpoxy79. Proposed: human
+  Cheng et al. (2025), ELEPHANT, read in [NOTE-tmpoxy79](../notes.d/NOTE-tmpoxy79.md). Proposed: human
   baselines from crowdsourcing and Reddit, LLM scorers, and a difference in
-  means in the preference data. It bears on QUESTION-550's second part more
-  directly than any other reading in LEAD-288, and gives measured premises
-  for CLAIM-1382 (validation) and CLAIM-1419 (framing).
+  means in the preference data. It bears on [QUESTION-550](../questions.d/QUESTION-550.md)'s second part more
+  directly than any other reading in [LEAD-288](../leads.d/LEAD-288.md), and gives measured premises
+  for [CLAIM-1382](../claims.d/CLAIM-1382.md) (validation) and [CLAIM-1419](../claims.d/CLAIM-1419.md) (framing).
 ---
 <!-- inactive-ok-file: CLAIM-1382 CLAIM-1419 — Proposed; the claims it corroborates -->
 
 # THEORY-tmpbh2p9: Language models preserve the user's face far more than people do, and preference data rewards validation and indirectness but not accepting the user's framing
 
-Cheng et al. (2025), LIT-tmp1z1ww, read in NOTE-tmpoxy79.
+Cheng et al. (2025), [LIT-tmp1z1ww](../literature.d/LIT-tmp1z1ww.md), read in [NOTE-tmpoxy79](../notes.d/NOTE-tmpoxy79.md).
 
 ## The account
 

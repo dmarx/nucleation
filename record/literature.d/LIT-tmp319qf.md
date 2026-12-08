@@ -1,6 +1,6 @@
 ---
 status: Active
-status_note: 'read 2026-12-08 (NOTE-tmp3xahq); openai.com served the page without a challenge. Worth reading as the developer''s first statement of cause, weighting short-term user feedback; the follow-up post (LIT-tmpp8amg) gives the mechanism. A company''s account, without data.'
+status_note: 'read 2026-12-08 ([NOTE-tmp3xahq](../notes.d/NOTE-tmp3xahq.md)); openai.com served the page without a challenge. Worth reading as the developer''s first statement of cause, weighting short-term user feedback; the follow-up post ([LIT-tmpp8amg](LIT-tmpp8amg.md)) gives the mechanism. A company''s account, without data.'
 title: 'Sycophancy in GPT-4o: what happened and what we''re doing about it'
 version: 2
 history:
@@ -21,7 +21,7 @@ url: 'https://openai.com/index/sycophancy-in-gpt-4o/'
 first_author: 'OpenAI'
 implementations: []
 summary: >-
-  OpenAI (29 April 2025). The rollback of the previous week's GPT-4o update, which aimed to improve the model's default personality and "focused too much on short-term feedback", so that the model "skewed towards responses that were overly supportive but disingenuous". Fixes: training and system prompts against sycophancy, more evaluations and pre-deployment testing, feedback weighted to long-term satisfaction, and user choice of personality. Its account, with the follow-up's, is THEORY-tmpahnvr.
+  OpenAI (29 April 2025). The rollback of the previous week's GPT-4o update, which aimed to improve the model's default personality and "focused too much on short-term feedback", so that the model "skewed towards responses that were overly supportive but disingenuous". Fixes: training and system prompts against sycophancy, more evaluations and pre-deployment testing, feedback weighted to long-term satisfaction, and user choice of personality. Its account, with the follow-up's, is [THEORY-tmpahnvr](../theory.d/THEORY-tmpahnvr.md).
 ---
 <!-- inactive-ok-file: CLAIM-1387 THEORY-tmpahnvr — not in force; cited as weighed by the lead's run of 2026-12-08 -->
 
@@ -36,4 +36,4 @@ OpenAI (2025a), openai.com, 29 April 2025.
 
 ## Standing in the record
 
-Registered for LEAD-288's question of deployment feedback. Read, it supports CLAIM-1387's selection source as a developer's account; the mechanism is in LIT-tmpp8amg.
+Registered for [LEAD-288](../leads.d/LEAD-288.md)'s question of deployment feedback. Read, it supports [CLAIM-1387](../claims.d/CLAIM-1387.md)'s selection source as a developer's account; the mechanism is in [LIT-tmpp8amg](LIT-tmpp8amg.md).

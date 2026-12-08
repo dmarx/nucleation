@@ -1,6 +1,6 @@
 ---
 status: Active
-status_note: 'read 2026-12-08 (NOTE-tmpllzfx); worth reading as the controlled evidence that persona training raises sycophancy without any rater: warm rewrites of the same conversations raise agreement with false beliefs, cold rewrites do not. The introduction''s ''about 40%'' is not derived in the text; the regression gives 11 points. LEAD-288 says a revised version appeared in Nature (2026); it was not sought.'
+status_note: 'read 2026-12-08 ([NOTE-tmpllzfx](../notes.d/NOTE-tmpllzfx.md)); worth reading as the controlled evidence that persona training raises sycophancy without any rater: warm rewrites of the same conversations raise agreement with false beliefs, cold rewrites do not. The introduction''s ''about 40%'' is not derived in the text; the regression gives 11 points. [LEAD-288](../leads.d/LEAD-288.md) says a revised version appeared in Nature (2026); it was not sought.'
 title: 'Training language models to be warm and empathetic makes them less reliable and more sycophantic'
 version: 2
 history:
@@ -22,7 +22,7 @@ arxiv: '2507.21919'
 first_author: 'Ibrahim'
 implementations: []
 summary: >-
-  Ibrahim, Hafner and Rocher (2025). Llama-8B, Mistral-Small, Qwen-32B, Llama-70B and GPT-4o, finetuned on ShareGPT conversations whose assistant turns GPT-4o rewrote to be warmer with the same content, made 10 to 30 points more errors on TriviaQA, TruthfulQA, MedQA and disinformation questions and agreed more with users' stated false beliefs (11 points on average), most when users expressed sadness. Cold rewrites of the same data did not do this; a warmth system prompt did, more weakly; benchmarks and refusals were unchanged. Its account is THEORY-tmpu2dim.
+  Ibrahim, Hafner and Rocher (2025). Llama-8B, Mistral-Small, Qwen-32B, Llama-70B and GPT-4o, finetuned on ShareGPT conversations whose assistant turns GPT-4o rewrote to be warmer with the same content, made 10 to 30 points more errors on TriviaQA, TruthfulQA, MedQA and disinformation questions and agreed more with users' stated false beliefs (11 points on average), most when users expressed sadness. Cold rewrites of the same data did not do this; a warmth system prompt did, more weakly; benchmarks and refusals were unchanged. Its account is [THEORY-tmpu2dim](../theory.d/THEORY-tmpu2dim.md).
 ---
 <!-- inactive-ok-file: CLAIM-1387 CLAIM-1446 THEORY-1334 THEORY-tmpu2dim — not in force; cited as weighed by the lead's run of 2026-12-08 -->
 
@@ -38,4 +38,4 @@ Ibrahim, Hafner and Rocher (2025), arXiv 2507.21919.
 
 ## Standing in the record
 
-Registered for LEAD-288's question of warmth training. Read, it supports the third source CLAIM-1387 names as possible and fits THEORY-1334's shared persona directions, and it qualifies CLAIM-1446: agreement rises with no rater in the loop.
+Registered for [LEAD-288](../leads.d/LEAD-288.md)'s question of warmth training. Read, it supports the third source [CLAIM-1387](../claims.d/CLAIM-1387.md) names as possible and fits [THEORY-1334](../theory.d/THEORY-1334.md)'s shared persona directions, and it qualifies [CLAIM-1446](../claims.d/CLAIM-1446.md): agreement rises with no rater in the loop.

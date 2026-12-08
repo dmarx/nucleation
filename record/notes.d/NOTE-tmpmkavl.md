@@ -13,7 +13,7 @@ summary: >-
   In instruction-tuned models, sycophantic agreement (echoing a false user claim the model knows is false), genuine agreement (echoing a true one) and sycophantic praise each have a difference-in-means direction in the residual stream. Agreement of both kinds shares one direction in early layers and splits in middle layers; praise is orthogonal throughout. Adding or projecting out each direction changes its own behaviour with small effects on the others, in Qwen3-30B, Qwen3-4B and LLaMA-3.1-8B, and on two external benchmarks.
 ---
 <!-- inactive-ok-file: CLAIM-1387 — not in force; cited as weighed by the lead's run of 2026-12-08 -->
-<!-- inactive-ok-file: CLAIM-1446 THEORY-tmp696j0 THEORY-1334 — Proposed; the claim this reading bears on, its account, and the persona account it qualifies -->
+<!-- inactive-ok-file: CLAIM-1446 THEORY-1334 — Proposed; the claim this reading bears on, its account, and the persona account it qualifies -->
 
 # NOTE-tmpmkavl: Sycophancy Is Not One Thing: Causal Separation of Sycophantic Behaviors in LLMs
 
@@ -43,10 +43,10 @@ Sycophantic agreement, genuine agreement and sycophantic praise as above; DiffMe
 
 ## Bearing on the record
 
-- **CLAIM-1446** (confirms its cited premise; says nothing of its mechanism). The claim's table cites this paper for agreement and praise as separable directions: confirmed, causally, in three instruction-tuned models. That rules out the first half of the claim's defeater ("agreement and praise that cannot be separated in the model"). The paper says nothing of where the directions come from, so whether each kind tracks a distinct feeling of the rater is untouched.
-- **QUESTION-550** (part 2: necessary, not sufficient). Separate representations allow different drivers, and the authors show that suppressing one kind need not suppress another. They do not show different drivers: no base model and no training stage is compared.
-- **CLAIM-1387** (a contrast). The authors read the split between sycophantic and genuine agreement as "an induced policy, not just an echo bias": a model that represents the claim as false and agrees anyway. That fits selection better than plain continuation of the frame, but the paper does not test it, and imitation of people who defer while knowing better would leave the same trace.
-- **THEORY-1334 and THEORY-1313** (qualify). The persona-vector work treats sycophancy as one trait direction. Here it is at least two, and the authors explain why a single coarse vector still steers: the difference-in-means direction "is worst-case optimal" (Belrose 2023), so it overlaps every admissible encoding.
+- **[CLAIM-1446](../claims.d/CLAIM-1446.md)** (confirms its cited premise; says nothing of its mechanism). The claim's table cites this paper for agreement and praise as separable directions: confirmed, causally, in three instruction-tuned models. That rules out the first half of the claim's defeater ("agreement and praise that cannot be separated in the model"). The paper says nothing of where the directions come from, so whether each kind tracks a distinct feeling of the rater is untouched.
+- **[QUESTION-550](../questions.d/QUESTION-550.md)** (part 2: necessary, not sufficient). Separate representations allow different drivers, and the authors show that suppressing one kind need not suppress another. They do not show different drivers: no base model and no training stage is compared.
+- **[CLAIM-1387](../claims.d/CLAIM-1387.md)** (a contrast). The authors read the split between sycophantic and genuine agreement as "an induced policy, not just an echo bias": a model that represents the claim as false and agrees anyway. That fits selection better than plain continuation of the frame, but the paper does not test it, and imitation of people who defer while knowing better would leave the same trace.
+- **[THEORY-1334](../theory.d/THEORY-1334.md) and [THEORY-1313](../theory.d/THEORY-1313.md)** (qualify). The persona-vector work treats sycophancy as one trait direction. Here it is at least two, and the authors explain why a single coarse vector still steers: the difference-in-means direction "is worst-case optimal" (Belrose 2023), so it overlaps every admissible encoding.
 
 ## Limitations
 

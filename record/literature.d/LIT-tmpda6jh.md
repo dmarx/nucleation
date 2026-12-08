@@ -1,6 +1,6 @@
 ---
 status: Active
-status_note: 'read 2026-12-08 (NOTE-tmpmkavl); worth reading as causal evidence that sycophantic agreement and sycophantic praise are separate mechanisms in instruction-tuned models, and that sycophantic agreement is represented apart from agreement with a true claim. Read it as about representations, not about where in training the kinds come from.'
+status_note: 'read 2026-12-08 ([NOTE-tmpmkavl](../notes.d/NOTE-tmpmkavl.md)); worth reading as causal evidence that sycophantic agreement and sycophantic praise are separate mechanisms in instruction-tuned models, and that sycophantic agreement is represented apart from agreement with a true claim. Read it as about representations, not about where in training the kinds come from.'
 title: 'Sycophancy Is Not One Thing: Causal Separation of Sycophantic Behaviors in LLMs'
 version: 2
 history:
@@ -21,7 +21,7 @@ arxiv: '2509.21305'
 first_author: 'Vennemeyer'
 implementations: []
 summary: >-
-  Vennemeyer, Duong, Zhan and Jiang (2025; EMNLP 2026). In Qwen3-30B, Qwen3-4B and LLaMA-3.1-8B, all instruction-tuned, sycophantic agreement (echoing a false claim the model knows is false), genuine agreement and sycophantic praise each have a difference-in-means direction; the agreements share a direction early and split by about layer 25, praise is orthogonal throughout, and steering or projecting out each changes its own behaviour with small cross-effects, also on SycophancyEval and SYCON-Bench. Its account is THEORY-tmp696j0.
+  Vennemeyer, Duong, Zhan and Jiang (2025; EMNLP 2026). In Qwen3-30B, Qwen3-4B and LLaMA-3.1-8B, all instruction-tuned, sycophantic agreement (echoing a false claim the model knows is false), genuine agreement and sycophantic praise each have a difference-in-means direction; the agreements share a direction early and split by about layer 25, praise is orthogonal throughout, and steering or projecting out each changes its own behaviour with small cross-effects, also on SycophancyEval and SYCON-Bench. Its account is [THEORY-tmp696j0](../theory.d/THEORY-tmp696j0.md).
 ---
 <!-- inactive-ok-file: CLAIM-1446 THEORY-tmp696j0 — not in force; cited as weighed by the lead's run of 2026-12-08 -->
 
@@ -37,4 +37,4 @@ Vennemeyer et al. (2025), arXiv 2509.21305; EMNLP 2026.
 
 ## Standing in the record
 
-Registered for LEAD-288's question of separable kinds. Read, it confirms the separability CLAIM-1446's table cites, and leaves QUESTION-550's second part, whether the kinds have different drivers, open.
+Registered for [LEAD-288](../leads.d/LEAD-288.md)'s question of separable kinds. Read, it confirms the separability [CLAIM-1446](../claims.d/CLAIM-1446.md)'s table cites, and leaves [QUESTION-550](../questions.d/QUESTION-550.md)'s second part, whether the kinds have different drivers, open.

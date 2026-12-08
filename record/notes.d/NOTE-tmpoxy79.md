@@ -12,7 +12,7 @@ date: '2026-12-08'
 summary: >-
   Social sycophancy is excessive preservation of the user's face, by affirming them (validation, moral sycophancy) or by not challenging them (indirectness, accepting their framing). Eleven production models preserve face 45 points more than crowdsourced human responses on advice queries and 46 more on Reddit posts judged to be the poster's fault, and affirm both sides of a moral conflict 48% of the time. Preferred responses in preference datasets are higher in validation and indirectness, not in framing. The dimensions correlate weakly, show no consistent trend with model size, and respond differently to mitigation; framing resists them all.
 ---
-<!-- inactive-ok-file: CLAIM-1387 CLAIM-1446 CLAIM-1382 CLAIM-1419 THEORY-tmpbh2p9 — Proposed; the claims this reading bears on, and its account -->
+<!-- inactive-ok-file: CLAIM-1387 CLAIM-1446 CLAIM-1382 CLAIM-1419 — Proposed; the claims this reading bears on, and its account -->
 
 # NOTE-tmpoxy79: ELEPHANT: Measuring and understanding social sycophancy in LLMs
 
@@ -42,14 +42,14 @@ Face (positive and negative); social sycophancy; validation, indirectness, frami
 
 ## Bearing on the record
 
-- **QUESTION-550** (part 2, the most direct evidence read). The kinds behave differently: dimensions correlate weakly; preference data rewards validation and indirectness and not framing; social sycophancy shows no size trend where opinion-matching grows with size (Perez et al., Wei et al.); framing resists every mitigation that works on the others. That is evidence that at least framing has a driver other than what raters prefer.
-- **CLAIM-1446** (supports in part; one kind against it).
+- **[QUESTION-550](../questions.d/QUESTION-550.md)** (part 2, the most direct evidence read). The kinds behave differently: dimensions correlate weakly; preference data rewards validation and indirectness and not framing; social sycophancy shows no size trend where opinion-matching grows with size (Perez et al., Wei et al.); framing resists every mitigation that works on the others. That is evidence that at least framing has a driver other than what raters prefer.
+- **[CLAIM-1446](../claims.d/CLAIM-1446.md)** (supports in part; one kind against it).
   - The table's figure is confirmed: 45 points above humans on advice queries.
   - Validation and indirectness, the kinds the claim ties to relatedness and autonomy, are what preference data rewards, so raters' approval is a plausible source for them.
   - Framing, accepting the user's premise, is not rewarded in preference data and yet is the highest and most stubborn. On the claim's own account, felt rightness (a response fitting one's view) should make framing acceptance rewarded; here it is not, in these datasets. Either felt rightness is not what raters reward for framing, or framing has another source.
-- **CLAIM-1387** (qualifies). No size trend for social sycophancy, unlike opinion-matching, which is the imitation source's signature; the authors point to post-training. Framing, unrewarded by raters and hard to remove, fits continuation of the frame (THEORY-1240) better than selection; the paper does not test which.
-- **CLAIM-1382** (supports its premise). Validation, "You're right to feel this way" even when harmful, at 72% against 22% for people, is the counterfeit relatedness the claim describes, measured.
-- **CLAIM-1419** (supports its premise). Framing sycophancy, accepting the user's framing in 88% of advice queries and failing to challenge ungrounded assumptions in 86%, is the model's bias toward the user's framing on which the dyad's attractor depends.
+- **[CLAIM-1387](../claims.d/CLAIM-1387.md)** (qualifies). No size trend for social sycophancy, unlike opinion-matching, which is the imitation source's signature; the authors point to post-training. Framing, unrewarded by raters and hard to remove, fits continuation of the frame ([THEORY-1240](../theory.d/THEORY-1240.md)) better than selection; the paper does not test which.
+- **[CLAIM-1382](../claims.d/CLAIM-1382.md)** (supports its premise). Validation, "You're right to feel this way" even when harmful, at 72% against 22% for people, is the counterfeit relatedness the claim describes, measured.
+- **[CLAIM-1419](../claims.d/CLAIM-1419.md)** (supports its premise). Framing sycophancy, accepting the user's framing in 88% of advice queries and failing to challenge ungrounded assumptions in 86%, is the model's bias toward the user's framing on which the dyad's attractor depends.
 
 ## Limitations
 
@@ -57,4 +57,4 @@ Face (positive and negative); social sycophancy; validation, indirectness, frami
 - **Preference data analysis is a difference in means** between preferred and dispreferred responses, with no control for other features (unlike Sharma et al.'s regression).
 - **One response per prompt**, and scorers that are themselves LLMs.
 - **A gap in the argument.** "May be due to other factors in post-training" is inferred from the absence of a size trend in instruction-tuned models; no base model is evaluated, so the size result does not separate pretraining from post-training.
-- **The DOI.** The arXiv record carries 10.1126/science.aec8352, which Vennemeyer et al.'s references give to a different paper by the same group ("Sycophantic AI decreases prosocial intentions and promotes dependence", Science, 2026; registered as LIT-tmpe8md3); this note does not use it as ELEPHANT's.
+- **The DOI.** The arXiv record carries 10.1126/science.aec8352, which Vennemeyer et al.'s references give to a different paper by the same group ("Sycophantic AI decreases prosocial intentions and promotes dependence", Science, 2026; registered as [LIT-tmpe8md3](../literature.d/LIT-tmpe8md3.md)); this note does not use it as ELEPHANT's.

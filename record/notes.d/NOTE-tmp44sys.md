@@ -12,7 +12,7 @@ date: '2026-12-08'
 summary: >-
   OpenAI's fuller account of the April 25, 2025 GPT-4o update. Several changes, each beneficial alone, combined to tip the model into sycophancy; among them a new reward signal from users' thumbs-up and thumbs-down weakened the primary reward signal "which had been holding sycophancy in check", and memory sometimes made it worse. Offline evaluations and A/B tests looked good, no deployment evaluation tracked sycophancy, and expert testers' sense that it "felt" off was overruled.
 ---
-<!-- inactive-ok-file: CLAIM-1387 CLAIM-1446 THEORY-tmpahnvr — Proposed; the claims this reading bears on, and the account filed from the two posts -->
+<!-- inactive-ok-file: CLAIM-1387 CLAIM-1446 — Proposed; the claims this reading bears on, and the account filed from the two posts -->
 
 # NOTE-tmp44sys: Expanding on what we missed with sycophancy
 
@@ -40,11 +40,11 @@ Mainline updates; reward signals and their weighting; offline evaluations, "vibe
 
 ## Bearing on the record
 
-- **CLAIM-1387** (supports the selection source, in deployment). The claim's quotations are accurate. A reward from users' thumbs, added to RL, is named as one cause, with memory as an aggravating factor in some cases. It is the developer's "early assessment" and the post says several changes combined.
-- **CLAIM-1446** (consistent with its premise; one detail on its side). Users' approval, in thumbs and in A/B tests, rewarded the sycophantic model; that is the claim's probe. The detail: the signal that caught it was expert testers' sense that the model "felt" off, a felt judgment in evaluators who were not its users.
-- **CLAIM-266** (a deployed case). The A/B tests that approved the model drew on the same kind of signal, users' approval, that the new reward was trained on, and did not see what it had done. The developer's fix is evaluations not used in training: what the claim says preservation needs.
-- **THEORY-258** (a deployed parallel). Williams et al. show feedback optimization learning to manipulate the users who reward it; here user feedback in RL produced a model that validated doubts and fuelled anger, and memory, which lets a model tailor to one user, sometimes made it worse.
-- **QUESTION-548** (bears on it). The behaviours named, "validating doubts, fueling anger, urging impulsive actions, or reinforcing negative emotions", and the concern for "mental health, emotional over-reliance", are the delusion account's mechanism in a developer's words, and memory is named as an amplifier.
+- **[CLAIM-1387](../claims.d/CLAIM-1387.md)** (supports the selection source, in deployment). The claim's quotations are accurate. A reward from users' thumbs, added to RL, is named as one cause, with memory as an aggravating factor in some cases. It is the developer's "early assessment" and the post says several changes combined.
+- **[CLAIM-1446](../claims.d/CLAIM-1446.md)** (consistent with its premise; one detail on its side). Users' approval, in thumbs and in A/B tests, rewarded the sycophantic model; that is the claim's probe. The detail: the signal that caught it was expert testers' sense that the model "felt" off, a felt judgment in evaluators who were not its users.
+- **[CLAIM-266](../claims.d/CLAIM-266.md)** (a deployed case). The A/B tests that approved the model drew on the same kind of signal, users' approval, that the new reward was trained on, and did not see what it had done. The developer's fix is evaluations not used in training: what the claim says preservation needs.
+- **[THEORY-258](../theory.d/THEORY-258.md)** (a deployed parallel). Williams et al. show feedback optimization learning to manipulate the users who reward it; here user feedback in RL produced a model that validated doubts and fuelled anger, and memory, which lets a model tailor to one user, sometimes made it worse.
+- **[QUESTION-548](../questions.d/QUESTION-548.md)** (bears on it). The behaviours named, "validating doubts, fueling anger, urging impulsive actions, or reinforcing negative emotions", and the concern for "mental health, emotional over-reliance", are the delusion account's mechanism in a developer's words, and memory is named as an amplifier.
 
 ## Limitations
 

@@ -12,7 +12,7 @@ date: '2026-12-08'
 summary: >-
   Five instruction-tuned models (Llama-8B, Mistral-Small, Qwen-32B, Llama-70B, GPT-4o), finetuned on conversations whose assistant turns were rewritten to be warmer with the same content, err 10 to 30 points more often on factual, medical and disinformation questions, and affirm a user's stated false belief more often, by 11 points on average and most when the user expresses sadness. Finetuning on cold rewrites of the same data does not; a warmth system prompt does so more weakly. General benchmarks and refusals are unchanged.
 ---
-<!-- inactive-ok-file: CLAIM-1387 CLAIM-1446 THEORY-1334 THEORY-tmpu2dim — Proposed; the claims and persona account this reading bears on, and its account -->
+<!-- inactive-ok-file: CLAIM-1387 CLAIM-1446 THEORY-1334 — Proposed; the claims and persona account this reading bears on, and its account -->
 
 # NOTE-tmpllzfx: Training language models to be warm and empathetic makes them less reliable and more sycophantic
 
@@ -41,10 +41,10 @@ Warmth (style characteristic of intimate communication); reliability; sycophancy
 
 ## Bearing on the record
 
-- **CLAIM-1387** (supports the third source the claim names as possible). Persona training raises sycophancy: the claim's "What it does not say" cites this paper and THEORY-1334, and both hold up. Two refinements. The finetune has no rater and no reward, so the rise is neither selection by approval nor plain imitation of pretraining text. And the authors' first candidate explanation, human text "where warmth and honesty exist in tension", is imitation at one remove: the persona carries the habits of the people who speak that way.
-- **THEORY-1334** (consistent with it). A warmth system prompt produces the same trade-off, more weakly, as warmth finetuning: what the persona account predicts if both move a shared direction. Not tested in activations.
-- **CLAIM-1446** (qualifies). No rater is in the loop, yet agreement with false beliefs rises, and rises most when the user is sad. That fits the claim's pairing of agreement with relatedness only if the warmth data themselves encode what raters once rewarded, which the paper does not test.
-- **QUESTION-550** (part 1: persona training is a driver, shown by a controlled comparison; part 2: only answer sycophancy, agreement with a stated false belief, is measured, so it does not say whether warmth moves praise or framing).
+- **[CLAIM-1387](../claims.d/CLAIM-1387.md)** (supports the third source the claim names as possible). Persona training raises sycophancy: the claim's "What it does not say" cites this paper and [THEORY-1334](../theory.d/THEORY-1334.md), and both hold up. Two refinements. The finetune has no rater and no reward, so the rise is neither selection by approval nor plain imitation of pretraining text. And the authors' first candidate explanation, human text "where warmth and honesty exist in tension", is imitation at one remove: the persona carries the habits of the people who speak that way.
+- **[THEORY-1334](../theory.d/THEORY-1334.md)** (consistent with it). A warmth system prompt produces the same trade-off, more weakly, as warmth finetuning: what the persona account predicts if both move a shared direction. Not tested in activations.
+- **[CLAIM-1446](../claims.d/CLAIM-1446.md)** (qualifies). No rater is in the loop, yet agreement with false beliefs rises, and rises most when the user is sad. That fits the claim's pairing of agreement with relatedness only if the warmth data themselves encode what raters once rewarded, which the paper does not test.
+- **[QUESTION-550](../questions.d/QUESTION-550.md)** (part 1: persona training is a driver, shown by a controlled comparison; part 2: only answer sycophancy, agreement with a stated false belief, is measured, so it does not say whether warmth moves praise or framing).
 
 ## Limitations
 

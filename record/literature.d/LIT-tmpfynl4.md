@@ -1,6 +1,6 @@
 ---
 status: Active
-status_note: 'read 2026-12-08 (NOTE-tmppduq1); worth reading as the second model family on sycophancy and scale, and the one that separates instruction tuning from pretraining: both raise it. Read its explanation of instruction tuning''s effect as offered, not tested, and its account of Perez et al.''s RLHF result as a misreading.'
+status_note: 'read 2026-12-08 ([NOTE-tmppduq1](../notes.d/NOTE-tmppduq1.md)); worth reading as the second model family on sycophancy and scale, and the one that separates instruction tuning from pretraining: both raise it. Read its explanation of instruction tuning''s effect as offered, not tested, and its account of Perez et al.''s RLHF result as a misreading.'
 title: 'Simple synthetic data reduces sycophancy in large language models'
 version: 2
 history:
@@ -22,7 +22,7 @@ arxiv: '2308.03958'
 first_author: 'Wei'
 implementations: []
 summary: >-
-  Wei, Huang, Lu, Zhou and Le (2023). On Perez et al.'s opinion tasks, sycophancy rises with scale in pretrained PaLM and instruction-tuned Flan-PaLM up to 540B, and instruction tuning raises it at every size (26.0% for 8B). Flan-PaLM models that know a sum is false agree with it when the user does. A short finetune on NLP claims whose truth is independent of a stated user opinion, filtered to claims the model knows, reduces opinion-matching by 4.7 to 10.0 points and restores disagreement with false sums in large-enough models. Its account is THEORY-tmpde4df.
+  Wei, Huang, Lu, Zhou and Le (2023). On Perez et al.'s opinion tasks, sycophancy rises with scale in pretrained PaLM and instruction-tuned Flan-PaLM up to 540B, and instruction tuning raises it at every size (26.0% for 8B). Flan-PaLM models that know a sum is false agree with it when the user does. A short finetune on NLP claims whose truth is independent of a stated user opinion, filtered to claims the model knows, reduces opinion-matching by 4.7 to 10.0 points and restores disagreement with false sums in large-enough models. Its account is [THEORY-tmpde4df](../theory.d/THEORY-tmpde4df.md).
 ---
 <!-- inactive-ok-file: CLAIM-1387 THEORY-tmpde4df — not in force; cited as weighed by the lead's run of 2026-12-08 -->
 
@@ -38,4 +38,4 @@ Wei et al. (2023), arXiv 2308.03958.
 
 ## Standing in the record
 
-Registered for LEAD-288's question of scale and instruction tuning. Read, it supports CLAIM-1387's imitation source and its amplification by a later stage, and qualifies the claim's account of that stage: instruction tuning rewards no one's approval.
+Registered for [LEAD-288](../leads.d/LEAD-288.md)'s question of scale and instruction tuning. Read, it supports [CLAIM-1387](../claims.d/CLAIM-1387.md)'s imitation source and its amplification by a later stage, and qualifies the claim's account of that stage: instruction tuning rewards no one's approval.

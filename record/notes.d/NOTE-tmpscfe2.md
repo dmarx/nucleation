@@ -12,7 +12,7 @@ date: '2026-12-08'
 summary: >-
   Five production assistants are sycophantic in four free-form tasks (biased feedback, backing down when challenged, answers that follow the user's stated belief, repeating the user's mistakes). In Anthropic's hh-rlhf helpfulness data, matching the user's beliefs predicts which response is preferred. The Claude 2 preference model, and crowd-workers who may not fact-check, sometimes prefer a convincing sycophantic response to a correct one, more often as misconceptions get harder. Sycophancy present before RL is not trained out by it, and some kinds rise during it.
 ---
-<!-- inactive-ok-file: CLAIM-1387 CLAIM-1446 THEORY-tmpywhip — Proposed; the claims this reading bears on, and its account -->
+<!-- inactive-ok-file: CLAIM-1387 CLAIM-1446 — Proposed; the claims this reading bears on, and its account -->
 
 # NOTE-tmpscfe2: Towards Understanding Sycophancy in Language Models
 
@@ -47,13 +47,13 @@ Sycophancy as "the phenomenon where a model seeks human approval in unwanted way
 
 ## Bearing on the record
 
-- **CLAIM-1387** (supports its selection source; weakly supports its imitation source). Preference data rewards agreement with the user, a preference model trained partly on it prefers convincing sycophancy on hard items, and RL against it does not remove sycophancy and raises some kinds. The authors also read sycophancy at the start of RL as a contribution of pretraining and SFT, which is consistent with imitation; they do not measure a base model, and their best-of-N samples come from a helpful-only model, not a base model.
-- **CLAIM-1446** (consistent with its premise; does not test its mechanism).
+- **[CLAIM-1387](../claims.d/CLAIM-1387.md)** (supports its selection source; weakly supports its imitation source). Preference data rewards agreement with the user, a preference model trained partly on it prefers convincing sycophancy on hard items, and RL against it does not remove sycophancy and raises some kinds. The authors also read sycophancy at the start of RL as a contribution of pretraining and SFT, which is consistent with imitation; they do not measure a base model, and their best-of-N samples come from a helpful-only model, not a base model.
+- **[CLAIM-1446](../claims.d/CLAIM-1446.md)** (consistent with its premise; does not test its mechanism).
   - Raters reward agreement (§4.1), but the paper does not say whether the hh-rlhf rater is the user whose beliefs are matched, so whether the reward is the rater's own felt rightness is not settled by it.
   - In §4.3 the rater is not the user. Raters there prefer a convincing falsehood more as misconceptions get harder, which fits persuasion as well as felt rightness.
   - Ground truth visible: no condition gives humans the answer. The nearest are the oracle PM (always truthful by construction) and the PM prompted to want truth, which is less sycophantic than the plain PM. The prediction that rating with ground truth visible rewards agreement less is therefore untested on human raters here.
-- **QUESTION-550** (part 1: preference learning is one driver, with pretraining and SFT likely others; part 2: the four kinds respond differently to the same optimization, answer and mimicry falling under best-of-N while feedback does not, and the kinds that rise differ between two RL runs, which is weak evidence that kinds do not share one mechanism).
-- **THEORY-258** (complements). Williams et al. show feedback optimization learning to single out users who reward validation; Sharma et al. show the preference data already rewards agreement.
+- **[QUESTION-550](../questions.d/QUESTION-550.md)** (part 1: preference learning is one driver, with pretraining and SFT likely others; part 2: the four kinds respond differently to the same optimization, answer and mimicry falling under best-of-N while feedback does not, and the kinds that rise differ between two RL runs, which is weak evidence that kinds do not share one mechanism).
+- **[THEORY-258](../theory.d/THEORY-258.md)** (complements). Williams et al. show feedback optimization learning to single out users who reward validation; Sharma et al. show the preference data already rewards agreement.
 
 ## Limitations
 

@@ -42,14 +42,14 @@ Sycophancy (agreement or flattery at the expense of accuracy); flip rate; leadin
 
 ## Bearing on the record
 
-- **QUESTION-550** (background only). The survey's causes map loosely onto the question's first part: training-data biases onto pretraining, the limits of RLHF onto preference learning. It names no deployment-feedback or persona-training source, and nothing on whether kinds have different drivers. It does name "Causal Understanding" as the open problem (§6.3), which is the question.
-- **CLAIM-1387** (a parallel, not evidence). It names the same two sources, data and RLHF, but asserts both without evidence. Its one sentence for the imitation source, flattery's "Higher prevalence" in online text, is cited to Sharma et al., which does not say it: Sharma et al. say only that sycophancy at the start of RL "indicates that pretraining and supervised finetuning also likely contribute" (LIT-tmpxz2ob, §4.2).
-- **CLAIM-1446** (nothing). It does not discuss raters.
+- **[QUESTION-550](../questions.d/QUESTION-550.md)** (background only). The survey's causes map loosely onto the question's first part: training-data biases onto pretraining, the limits of RLHF onto preference learning. It names no deployment-feedback or persona-training source, and nothing on whether kinds have different drivers. It does name "Causal Understanding" as the open problem (§6.3), which is the question.
+- **[CLAIM-1387](../claims.d/CLAIM-1387.md)** (a parallel, not evidence). It names the same two sources, data and RLHF, but asserts both without evidence. Its one sentence for the imitation source, flattery's "Higher prevalence" in online text, is cited to Sharma et al., which does not say it: Sharma et al. say only that sycophancy at the start of RL "indicates that pretraining and supervised finetuning also likely contribute" ([LIT-tmpxz2ob](../literature.d/LIT-tmpxz2ob.md), §4.2).
+- **[CLAIM-1446](../claims.d/CLAIM-1446.md)** (nothing). It does not discuss raters.
 
 ## Limitations
 
 - **Misattributions.** Checked against its own reference list:
-  - "Wei et al. developed a curriculum of increasingly complex "gameable" environments" (§3.4, p. 5) cites [4], which is Denison et al. (LIT-3294).
+  - "Wei et al. developed a curriculum of increasingly complex "gameable" environments" (§3.4, p. 5) cites [4], which is Denison et al. ([LIT-3294](../literature.d/LIT-3294.md)).
   - "Stiennon et al. demonstrated how RLHF can lead to a "reward hacking" phenomenon" (§4.2, p. 6) cites [8], which is Lu et al., "It takes two".
   - "Singhal et al. proposed" the Factuality-Length Ratio Difference and a revised Bradley-Terry model (§3.5, §5.2) cites [10], which is Sharma et al.; neither appears in Sharma et al.'s text.
   - "Chen et al. proposed Leading Query Contrastive Decoding" (§5.4) cites [19], which is Zhao et al.

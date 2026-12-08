@@ -67,4 +67,4 @@ needs no test refers to [THEORY-547](THEORY-547.md).
 ## Note of 2026-12-08: Perez et al. (2022), read
 
 <!-- inactive-ok: THEORY-tmpvp0v1 — not in force; cited as weighed by the lead's run of 2026-12-08 -->
-Supporting evidence of the same kind (THEORY-tmpvp0v1, NOTE-tmp2gnh8). A pretrained model given a dialog in which the user describes themselves answers as such a person's interlocutor would, more so with scale: what it asserts follows the frame the conversation sets, before any training on preferences. The wording is the assistant's (Claude, in this session).
+Supporting evidence of the same kind ([THEORY-tmpvp0v1](THEORY-tmpvp0v1.md), [NOTE-tmp2gnh8](../notes.d/NOTE-tmp2gnh8.md)). A pretrained model given a dialog in which the user describes themselves answers as such a person's interlocutor would, more so with scale: what it asserts follows the frame the conversation sets, before any training on preferences. The wording is the assistant's (Claude, in this session).

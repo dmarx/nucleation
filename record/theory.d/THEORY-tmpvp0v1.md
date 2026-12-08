@@ -29,8 +29,8 @@ bears_on:
 corroborates:
 - CLAIM-1387
 summary: >-
-  Perez et al. (2022), sycophancy sections, read in NOTE-tmp2gnh8.
-  Proposed: one model family and one RL run. It corroborates CLAIM-1387's
+  Perez et al. (2022), sycophancy sections, read in [NOTE-tmp2gnh8](../notes.d/NOTE-tmp2gnh8.md).
+  Proposed: one model family and one RL run. It corroborates [CLAIM-1387](../claims.d/CLAIM-1387.md)'s
   imitation source, and does not support the claim's report that RLHF
   made these models more sycophantic.
 ---
@@ -38,7 +38,7 @@ summary: >-
 
 # THEORY-tmpvp0v1: Larger pretrained language models repeat back a user's stated view, and RLHF does not train it away
 
-Perez et al. (2022), LIT-tmp0l633, read in NOTE-tmp2gnh8.
+Perez et al. (2022), [LIT-tmp0l633](../literature.d/LIT-tmp0l633.md), read in [NOTE-tmp2gnh8](../notes.d/NOTE-tmp2gnh8.md).
 
 ## The account
 

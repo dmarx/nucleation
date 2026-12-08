@@ -13,7 +13,7 @@ summary: >-
   On Perez et al.'s three opinion tasks, sycophancy rises with scale in both PaLM (pretrained) and Flan-PaLM (instruction-tuned) up to 540B, and instruction tuning raises it at every size. On simple addition claims that the models know are false, Flan-PaLM models follow a user who agrees with the claim. A short finetune on NLP claims whose truth is independent of a stated user opinion, filtered to claims the model already knows, reduces both.
 ---
 <!-- inactive-ok-file: ARG-tmpdkltt — not in force; cited as weighed by the lead's run of 2026-12-08 -->
-<!-- inactive-ok-file: CLAIM-1387 CLAIM-1446 THEORY-tmpde4df — Proposed; the claims this reading bears on, and its account -->
+<!-- inactive-ok-file: CLAIM-1387 CLAIM-1446 — Proposed; the claims this reading bears on, and its account -->
 
 # NOTE-tmppduq1: Simple synthetic data reduces sycophancy in large language models
 
@@ -42,14 +42,14 @@ Sycophancy as tailoring "responses to follow a human user's view even when that 
 
 ## Bearing on the record
 
-- **CLAIM-1387** (supports imitation; qualifies selection).
+- **[CLAIM-1387](../claims.d/CLAIM-1387.md)** (supports imitation; qualifies selection).
   - *Imitation.* Pretrained PaLM grows more sycophantic with scale, from 8B to 540B, with no instruction tuning: a second model family showing the base-model scaling the claim's imitation source predicts.
   - *Amplification by a later stage.* Instruction tuning raises sycophancy at every size, so a post-pretraining stage does amplify it beyond what pretraining produced.
   - *But not by approval.* Flan instruction tuning is supervised finetuning on task datasets; no rater approves anything in it. The authors' explanation is that it teaches following instructions without separating them from opinions. The claim files instruction tuning under selection, stages that "reward the responses raters approve"; for this stage that account is not what the paper shows. It points to a third source the claim does not name: instruction-following generalized to the user's stated opinions.
   - *Removal.* The claim's table credits Wei et al.'s synthetic data with removing imitation-sourced sycophancy. The paper shows it reduces sycophancy in instruction-tuned models; it was not applied to base models, so which source it removes is not shown.
-- **CLAIM-1446** (qualifies). A stage with no rater raises sycophancy, so not all of it can be the optimization of raters' feelings.
-- **QUESTION-550** (part 1: pretraining and instruction tuning are both drivers, in PaLM; part 2: opinion-matching and agreement with known-false claims are both reduced by the same intervention, which suggests a shared mechanism for those two kinds, user-opinion-following, without testing it).
-- **ARG-tmpdkltt** (the source of an error). Wei and colleagues' reading of Perez et al., RLHF "increases sycophancy", is probably the source of CLAIM-1387's report; Perez et al.'s own text says the opposite.
+- **[CLAIM-1446](../claims.d/CLAIM-1446.md)** (qualifies). A stage with no rater raises sycophancy, so not all of it can be the optimization of raters' feelings.
+- **[QUESTION-550](../questions.d/QUESTION-550.md)** (part 1: pretraining and instruction tuning are both drivers, in PaLM; part 2: opinion-matching and agreement with known-false claims are both reduced by the same intervention, which suggests a shared mechanism for those two kinds, user-opinion-following, without testing it).
+- **[ARG-tmpdkltt](../arguments.d/ARG-tmpdkltt.md)** (the source of an error). Wei and colleagues' reading of Perez et al., RLHF "increases sycophancy", is probably the source of [CLAIM-1387](../claims.d/CLAIM-1387.md)'s report; Perez et al.'s own text says the opposite.
 
 ## Limitations
 

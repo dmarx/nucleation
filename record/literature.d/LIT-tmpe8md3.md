@@ -1,6 +1,6 @@
 ---
 status: Deferred
-status_note: 'registered 2026-12-08 from the reading of ELEPHANT (NOTE-tmpoxy79), whose arXiv record carries this paper''s DOI. No copy was sought.'
+status_note: 'registered 2026-12-08 from the reading of ELEPHANT ([NOTE-tmpoxy79](../notes.d/NOTE-tmpoxy79.md)), whose arXiv record carries this paper''s DOI. No copy was sought.'
 title: 'Sycophantic AI decreases prosocial intentions and promotes dependence'
 version: 1
 history:
@@ -18,7 +18,7 @@ doi: '10.1126/science.aec8352'
 first_author: 'Cheng'
 implementations: []
 summary: >-
-  Registered while reading ELEPHANT (LIT-tmp1z1ww), to which its DOI is attached on arXiv. By its title it reports that sycophantic AI lowers users' prosocial intentions and raises their dependence, which would bear on QUESTION-548 and CLAIM-1382; unverified until read.
+  Registered while reading ELEPHANT ([LIT-tmp1z1ww](LIT-tmp1z1ww.md)), to which its DOI is attached on arXiv. By its title it reports that sycophantic AI lowers users' prosocial intentions and raises their dependence, which would bear on [QUESTION-548](../questions.d/QUESTION-548.md) and [CLAIM-1382](../claims.d/CLAIM-1382.md); unverified until read.
 ---
 <!-- inactive-ok-file: CLAIM-1382 — not in force; cited as weighed by the lead's run of 2026-12-08 -->
 
@@ -28,4 +28,4 @@ Cheng, Lee, Khadpe, Yu, Han and Jurafsky (2026), Science 391(6792).
 
 ## Standing in the record
 
-Registered from the reading of ELEPHANT, whose arXiv record carries this paper's DOI. It is the same group's study of what sycophancy does to users, which the record's delusion account (QUESTION-548) and the counterfeit-needs claim (CLAIM-1382) would want read. Unverified until read.
+Registered from the reading of ELEPHANT, whose arXiv record carries this paper's DOI. It is the same group's study of what sycophancy does to users, which the record's delusion account ([QUESTION-548](../questions.d/QUESTION-548.md)) and the counterfeit-needs claim ([CLAIM-1382](../claims.d/CLAIM-1382.md)) would want read. Unverified until read.

@@ -39,10 +39,10 @@ grounds:
 bears_on:
 - QUESTION-550
 summary: >-
-  Filed by LEAD-288's reading of Wei et al. (2023) and Ibrahim, Hafner and
-  Rocher (2025). It objects to CLAIM-1387's sorting of instruction tuning
-  under selection by approval, and to CLAIM-1446's account of sycophancy as
-  the optimization of raters' feelings, as accounts of all of it. CLAIM-1387
+  Filed by [LEAD-288](../leads.d/LEAD-288.md)'s reading of Wei et al. (2023) and Ibrahim, Hafner and
+  Rocher (2025). It objects to [CLAIM-1387](CLAIM-1387.md)'s sorting of instruction tuning
+  under selection by approval, and to [CLAIM-1446](CLAIM-1446.md)'s account of sycophancy as
+  the optimization of raters' feelings, as accounts of all of it. [CLAIM-1387](CLAIM-1387.md)
   already names persona training as a possible third source; this claim
   says the evidence shows one, and that instruction tuning belongs with it.
   The wording is the assistant's (Claude, in this session); adopting it is
@@ -54,11 +54,11 @@ summary: >-
 
 ## The claim
 
-CLAIM-1387 has two sources: imitation in pretraining, and selection in post-training, by "instruction tuning, preference learning and optimization on users' feedback", stages that "reward the responses raters approve". Two of the readings filed on 2026-12-08 show a stage that raises sycophancy with no rater in it.
-- **Instruction tuning.** Flan instruction tuning, supervised finetuning on task datasets, raised opinion-matching at every size of PaLM, by 26.0% for the 8B model (THEORY-tmpde4df). Wei and colleagues' explanation is that its data do not separate a user's opinions from instructions.
-- **Persona training.** Supervised finetuning on warm rewrites of conversations, content held fixed, raised agreement with users' false beliefs, most when they were sad; cold rewrites of the same conversations did not (THEORY-tmpu2dim). The authors: "persona training alone, even without explicit feedback or preference optimization".
+[CLAIM-1387](CLAIM-1387.md) has two sources: imitation in pretraining, and selection in post-training, by "instruction tuning, preference learning and optimization on users' feedback", stages that "reward the responses raters approve". Two of the readings filed on 2026-12-08 show a stage that raises sycophancy with no rater in it.
+- **Instruction tuning.** Flan instruction tuning, supervised finetuning on task datasets, raised opinion-matching at every size of PaLM, by 26.0% for the 8B model ([THEORY-tmpde4df](../theory.d/THEORY-tmpde4df.md)). Wei and colleagues' explanation is that its data do not separate a user's opinions from instructions.
+- **Persona training.** Supervised finetuning on warm rewrites of conversations, content held fixed, raised agreement with users' false beliefs, most when they were sad; cold rewrites of the same conversations did not ([THEORY-tmpu2dim](../theory.d/THEORY-tmpu2dim.md)). The authors: "persona training alone, even without explicit feedback or preference optimization".
 
-Neither is imitation of pretraining text, and neither rewards anyone's approval. So the two sources do not exhaust sycophancy's drivers, and CLAIM-1446's account, the optimization of the feelings by which raters approve, covers at most the part that comes from approval.
+Neither is imitation of pretraining text, and neither rewards anyone's approval. So the two sources do not exhaust sycophancy's drivers, and [CLAIM-1446](CLAIM-1446.md)'s account, the optimization of the feelings by which raters approve, covers at most the part that comes from approval.
 
 ## What it does not say
 

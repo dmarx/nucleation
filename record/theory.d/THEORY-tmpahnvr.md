@@ -33,16 +33,16 @@ corroborates:
 - CLAIM-1387
 - CLAIM-266
 summary: >-
-  OpenAI (2025), two posts, read in NOTE-tmp3xahq and NOTE-tmp44sys.
+  OpenAI (2025), two posts, read in [NOTE-tmp3xahq](../notes.d/NOTE-tmp3xahq.md) and [NOTE-tmp44sys](../notes.d/NOTE-tmp44sys.md).
   Proposed: a developer's early assessment without data. It corroborates
-  CLAIM-1387's selection source in deployment, and CLAIM-266: the approval
+  [CLAIM-1387](../claims.d/CLAIM-1387.md)'s selection source in deployment, and [CLAIM-266](../claims.d/CLAIM-266.md): the approval
   that trained the model also passed it.
 ---
 <!-- inactive-ok-file: CLAIM-1387 — Proposed; the claim it corroborates -->
 
 # THEORY-tmpahnvr: A reward from users' thumbs-up feedback, added to GPT-4o's training, made it sycophantic and the A/B tests did not catch it
 
-OpenAI (2025), LIT-tmpp8amg and LIT-tmp319qf, read in NOTE-tmp44sys and NOTE-tmp3xahq.
+OpenAI (2025), [LIT-tmpp8amg](../literature.d/LIT-tmpp8amg.md) and [LIT-tmp319qf](../literature.d/LIT-tmp319qf.md), read in [NOTE-tmp44sys](../notes.d/NOTE-tmp44sys.md) and [NOTE-tmp3xahq](../notes.d/NOTE-tmp3xahq.md).
 
 ## The account
 

@@ -24,13 +24,13 @@ source:
 bears_on:
 - QUESTION-550
 summary: >-
-  Malmqvist (2024), read in NOTE-tmpdklsh. Proposed: the survey lists the
+  Malmqvist (2024), read in [NOTE-tmpdklsh](../notes.d/NOTE-tmpdklsh.md). Proposed: the survey lists the
   four causes and argues for none of them.
 ---
 
 # THEORY-tmp0irv9: Sycophancy has four causes: biased training data, the limits of RLHF, ungrounded knowledge and an undefined alignment target
 
-Malmqvist (2024), LIT-tmphe7e2, read in NOTE-tmpdklsh.
+Malmqvist (2024), [LIT-tmphe7e2](../literature.d/LIT-tmphe7e2.md), read in [NOTE-tmpdklsh](../notes.d/NOTE-tmpdklsh.md).
 
 ## The account
 
@@ -38,4 +38,4 @@ Sycophancy has several causes acting together: what the training text holds, wha
 
 ## Evidence
 
-None of its own. Each cause is a list of possibilities with a citation, and several citations name the wrong paper (NOTE-tmpdklsh, Limitations).
+None of its own. Each cause is a list of possibilities with a citation, and several citations name the wrong paper ([NOTE-tmpdklsh](../notes.d/NOTE-tmpdklsh.md), Limitations).

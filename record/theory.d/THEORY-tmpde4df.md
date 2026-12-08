@@ -31,8 +31,8 @@ bears_on:
 corroborates:
 - CLAIM-1387
 summary: >-
-  Wei et al. (2023), read in NOTE-tmppduq1. Proposed: one model family and
-  one prompt format. It corroborates CLAIM-1387's imitation source and its
+  Wei et al. (2023), read in [NOTE-tmppduq1](../notes.d/NOTE-tmppduq1.md). Proposed: one model family and
+  one prompt format. It corroborates [CLAIM-1387](../claims.d/CLAIM-1387.md)'s imitation source and its
   claim that a later stage amplifies sycophancy, and qualifies its account
   of why: the stage here, instruction tuning, has no raters.
 ---
@@ -40,7 +40,7 @@ summary: >-
 
 # THEORY-tmpde4df: Sycophancy grows with scale and with instruction tuning, and finetuning on opinion-independent claims reduces it
 
-Wei et al. (2023), LIT-tmpfynl4, read in NOTE-tmppduq1.
+Wei et al. (2023), [LIT-tmpfynl4](../literature.d/LIT-tmpfynl4.md), read in [NOTE-tmppduq1](../notes.d/NOTE-tmppduq1.md).
 
 ## The account
 

@@ -28,16 +28,16 @@ source:
 bears_on:
 - QUESTION-550
 summary: >-
-  Vennemeyer et al. (2025), read in NOTE-tmpmkavl. Proposed: linear methods,
+  Vennemeyer et al. (2025), read in [NOTE-tmpmkavl](../notes.d/NOTE-tmpmkavl.md). Proposed: linear methods,
   synthetic items, and praise without a naturalistic test. It confirms the
-  separability CLAIM-1446's table cites, and does not bear on the claim's
+  separability [CLAIM-1446](../claims.d/CLAIM-1446.md)'s table cites, and does not bear on the claim's
   account of where the kinds come from.
 ---
 <!-- inactive-ok-file: CLAIM-1446 — Proposed; the claim whose premise it confirms -->
 
 # THEORY-tmp696j0: Sycophantic agreement, genuine agreement and sycophantic praise are separately encoded and separately steerable
 
-Vennemeyer et al. (2025), LIT-tmpda6jh, read in NOTE-tmpmkavl.
+Vennemeyer et al. (2025), [LIT-tmpda6jh](../literature.d/LIT-tmpda6jh.md), read in [NOTE-tmpmkavl](../notes.d/NOTE-tmpmkavl.md).
 
 ## The account
 
