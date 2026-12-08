@@ -25,10 +25,11 @@
 - Colla filed (LIT, NOTE, THEORY).
 - Faggion filed (LIT, NOTE, THEORY).
 - Adobor filed (LIT, NOTE, THEORY), as a neighbour of LIT-2531 and LIT-2535.
+- LIT-3398 Unavailable (v2, status note, dated note correcting its description); LIT-2535 and LIT-2531 dated notes.
 
 ## Next
 
 
-- LIT-3398 -> Unavailable; LIT-2535 and LIT-2531 dated notes.
+
 - Dated notes: QUESTION-538, CLAIM-1212, CLAIM-671, CLAIM-690, LEAD-395.
 - Changelog fragment record/changelog.d/lead-395.md.
