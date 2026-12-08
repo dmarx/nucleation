@@ -2,16 +2,20 @@
 {#- .claude/briefs/register-works.md.j2: the brief's template, rendered with its standing instructions into docs/briefs/register-works.md (ADR-189) -#}
 ---
 name: register-works
-version: 4
+version: 5
 status: current
 purpose: >-
   Check a list of works a source names against the record, verify their identifiers, and register each one not held as a Deferred LIT, unread, in a shared tree.
 used:
 - date: '2026-12-08'
-  pr: the filing of the exchange "Susan Hurley Themes" (pull request into staging)
+  pr: https://github.com/dmarx/nucleation/pull/1039
   outcome: >-
-    First use of v4, with the reason for deferring and the availability
-    check as parameters.
+    Three registrars over 41 works from A1 to A4 of the exchange "Susan
+    Hurley Themes": 41 registered, none held, none unidentified, open
+    copies recorded from OpenAlex. The per-ref remote search was killed at
+    1,040 branches, and parallel registrars overwrote each other's helper
+    script (both fixed in v5). Crossref rate-limited one registrar on its
+    sixth call.
 - date: '2026-12-05'
   pr: https://github.com/dmarx/nucleation/pull/973
   outcome: >-
@@ -91,7 +95,13 @@ Other workers write in the same tree at the same time.
 2. **Check the record.** Search `{TREE}/record/literature.d` by DOI, arXiv
    id, exact title and first author, case-insensitively, and the heads of
    the remote branches too:
-   `git -C {TREE} grep -il -e '<title words>' $(git -C {TREE} for-each-ref --format='%(refname)' refs/remotes/origin) -- record/literature.d`.
+   not by grepping every ref (at about 1,040 remote branches that is
+   killed before it ends), but by collecting the literature files the
+   heads add or change against staging, once for all your works:
+   `for r in $(git -C {TREE} for-each-ref --format='%(refname)' refs/remotes/origin); do git -C {TREE} diff --raw --no-abbrev --diff-filter=AM origin/staging $r -- record/literature.d; done | awk '{print $4}' | sort -u > <your scratch dir>/blobs`
+   then `git -C {TREE} cat-file --batch < <your scratch dir>/blobs` and
+   grep that output for every work's DOI, title phrase and first author
+   at once.
    If it is held, register nothing: report the code, its status and its
    title. A different edition or a chapter of a held book counts as held
    unless the source's point needs the other text; say which.
@@ -151,6 +161,16 @@ any service that refused you, then `FILES`.
 
 ## Known failure modes
 
+- **The per-ref remote search does not finish** at about 1,040 remote
+  branches (two registrars' greps were killed). Search the blobs the heads
+  add or change against staging, deduplicated, as step 2 says.
+- **Registrars in parallel overwrite each other's scripts** when each
+  writes a helper of the same name at the top of the shared scratchpad.
+  Keep yours in a folder named for your shard.
+- **Catalogue pages carry wrong identifiers** (a repository portal gave
+  another paper's DOI for Ward 2016). Check a catalogue's metadata as you
+  check the source's.
+
 - **A model named by a temporary code** goes stale at the next
   promotion. Name models by permanent codes.
 
@@ -161,6 +181,10 @@ any service that refused you, then `FILES`.
   host may go unconfirmed; report it rather than registering from memory.
 
 ## Changes
+
+- v5 (2026-12-08): the remote-heads search collects the changed
+  literature blobs once instead of grepping every ref, and scripts go in a
+  folder per shard; both failed in the run v4 was written for.
 
 - v4 (2026-12-08): the reason for deferring is a parameter,
   `{DEFERRED_BECAUSE}`, and an availability check from OpenAlex's
