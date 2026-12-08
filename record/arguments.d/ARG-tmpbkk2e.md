@@ -1,57 +1,84 @@
 ---
-# Don't copy this file by hand — run `luria new arg`. An ARG holds what the
-# record says about support between its entries: that these premises do, or
-# do not, establish this conclusion (ADR-061). File one when the record
-# argues a support relation, doubts one, concedes one fails, or needs one as
-# a second line. "X does not show Y" is the ARG from X to Y, Rejected, with
-# the failing critical question answered in the body. A claim's own
-# `rests_on` still needs no ARG (ADR-032).
-
-# Active | Proposed | Deferred | Superseded | Rejected — whether the
-# INFERENCE holds, which is not whether its conclusion is true.
 status: Proposed
-
 title: 'Exact answers from a fixed holdout overfit under adaptive reuse, by generalization from statistical queries, so protecting an evaluation channel does not preserve its validity'
-
-version: 1
-
-# analogy | contrast | existence | formal-application | generalization |
-# abduction | cause-to-effect | reductio. The form's critical questions are
-# in luria.yaml; answer each in the body, or expect an objection.
-form: analogy
-
-# Premises: the record's own claims in `rests_on`, readings, cases and works
-# in `grounds`. At least one of the two.
-rests_on:
-- CLAIM-000
-# grounds:
-# - THEORY-000
-# The thesis or theses the inference arrives at: several when the same
-# premises bear on each in the same way, so the verdict is filed once.
+statement: >-
+  The companion papers show, for statistical estimation, that an
+  unaltered sample answered exactly loses its validity under adaptive
+  questioning (a single round of adaptivity can exhaust it, and a reused
+  holdout reports 63% accuracy for a classifier at chance), and that
+  validity is kept only by limiting what the answers reveal. Generalized,
+  this supports CLAIM-1736: protecting an evaluation channel from
+  revision does not preserve its corrective capacity, since repeated
+  disclosure can deplete it without changing it
+form: generalization
+grounds:
+- THEORY-2462
+- THEORY-2463
 concludes:
-- CLAIM-000
-# The TERMs the inference is stated in, and the manuscripts it is argued in.
-# uses: [TERM-000]
-# works: [organization-of-will]
-
+- CLAIM-1736
 tags:
-- agency
+- mathematical-statistics
+- epistemology
 date: '2026-12-08'
-# REQUIRED: the line or lines of inquiry, from `lines` in luria.yaml, primary first.
 line:
-- will-organization
-
+- gamed-evaluators
+- self-correction
+summary: >-
+  A support judgement made in LEAD-362's reading of the two companion
+  papers on 2026-12-08 (NOTE-tmpqes1d, NOTE-tmpojvg0), which CLAIM-1736
+  names in its grounds. Proposed: the papers carry the thesis for
+  statistical queries on i.i.d. samples, by proof and by experiment; the
+  step to evaluation channels in general, the record's own evaluations
+  among them, is an interpretive generalization whose conditions are
+  stated below. The wording is the assistant's (Claude, in this session);
+  adopting it is the owner's call.
 ---
-
-<!-- unresolved-ok-file: CLAIM-000, THEORY-000 — the placeholder a new document replaces -->
+<!-- inactive-ok-file: THEORY-2462 THEORY-2463 CLAIM-1736 — Proposed; the readings argued from and the claim argued to -->
 
 # ARG-tmpbkk2e: Exact answers from a fixed holdout overfit under adaptive reuse, by generalization from statistical queries, so protecting an evaluation channel does not preserve its validity
 
 ## The inference
 
-How the premises yield the conclusion.
+Premises: [THEORY-2463](../theory.d/THEORY-2463.md) and [THEORY-2462](../theory.d/THEORY-2462.md), the readings of the STOC and
+NeurIPS papers, as checked in [NOTE-tmpojvg0](../notes.d/NOTE-tmpojvg0.md) and [NOTE-tmpqes1d](../notes.d/NOTE-tmpqes1d.md).
+
+- Exact empirical answers on a fixed sample can be made wrong after a
+  number of queries linear in its size, "a single round of adaptivity"
+  enough (STOC §1.1, p. 3).
+- A holdout kept apart from training and never altered, but reported
+  exactly to an analyst selecting variables, reports "accuracy of over
+  63%" where none above 50% is possible (NeurIPS §5, p. 21).
+- Validity is restored by limiting what each answer reveals about the
+  sample (bounded max-information, differential privacy), not by
+  protecting the sample from change.
+
+Conclusion: [CLAIM-1736](../claims.d/CLAIM-1736.md), that protecting an evaluation channel from
+revision does not preserve its corrective capacity, since repeated
+disclosure can deplete its validity without changing it.
 
 ## Critical questions
 
-Each question the form raises, and its answer. For an analogy: the respect
-in which the cases are alike, what transfers, and what does not.
+- **Are the instances typical of the class generalized to?** They are
+  evaluation channels in the claim's sense: a reference the evaluated
+  process cannot rewrite, consulted repeatedly, whose verdicts feed the
+  process's next choice. The holdout in §5 is exactly that.
+- **Is the property the instances share the one claimed?** Yes for the
+  core: the sample is unchanged and protected, and its validity falls
+  with what the process learns from it. The papers also show the converse
+  that the claim needs, that controlling exposure restores validity
+  (Theorem 25), so exposure is the operative variable, not tampering.
+- **Are there counter-instances?** Evaluations whose verdicts do not feed
+  the evaluated process's choices, or which are scored on fresh data each
+  time, are not depleted; the claim's scope must exclude them, and its
+  text does by speaking of repeated interaction.
+- **Does the generalization reach beyond the statistical setting?** Not
+  by the papers' proofs, which need i.i.d. samples and [0, 1]-valued
+  queries. For an evaluation of arguments or schemas, depletion needs a
+  sense in which the reference is a sample of what it is meant to
+  represent and the process can tune to its particulars. Where that
+  holds, the mechanism transfers; whether the record's own evaluations
+  meet it is [LEAD-370](../leads.d/LEAD-370.md)'s question. That is why the argument stays
+  Proposed.
+
+The wording is the assistant's (Claude, in this session); adopting it is
+the owner's call.
