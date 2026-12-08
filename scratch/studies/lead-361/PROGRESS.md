@@ -25,14 +25,26 @@
 - Computation: tables.py, test_tables.py, results.json, README.md
   (three checks from published tables; tests pass).
 
+- Filed: NOTEs tmpexj8g (Ott), tmpqnja8 (Martinez-Plumed), tmpk9lo8
+  (Akhtar), tmpw98xc (Recht), tmp87qpn (Roelofs); THEORYs tmp2gt7o,
+  tmpla7dq, tmpy9u7j, tmpqeje5; CASE-tmp5in95; ARG-tmpm8jzh (to
+  CLAIM-1801, Proposed), ARG-tmp3l87d (to CLAIM-1749, Rejected); the five
+  LITs Active; dated notes on THEORY-2420, THEORY-2449, CLAIM-1711,
+  CLAIM-1749, CLAIM-1781, CLAIM-1801, CLAIM-1851, LEAD-361; corroborates
+  CLAIM-1801 from THEORY-2420 and THEORY-tmpqeje5; changelog fragment.
+
 ## Next
 
-- File per work: NOTE, THEORY (or revise expectation via dated note), LIT update.
-- Dated notes on CLAIM-1749, CLAIM-1801, CLAIM-1781, LEAD-361, THEORY-2420, THEORY-2449.
-- ARGs where support is load-bearing; changelog fragment; curation entry.
+- Nothing in the reading part. The owner decides on THEORY-2420
+  (promote_when met) and THEORY-2449 (supersede by THEORY-tmpqeje5).
 
 ## Choices
 
 - Order: the lead's body names LIT-3443, LIT-3521, LIT-3453, LIT-3447,
   LIT-3494; those five are all its Deferred works, so all five are read.
 - The worker reads the works itself (no sub-readers): five short papers.
+- THEORY-2420 confirmed by dated note, no new THEORY (as LEAD-362 did).
+- THEORY-2449 overstates the paper; a new THEORY (tmpqeje5) states it as
+  read; superseding is left to the owner.
+- No curation entry: every bearing reported was noted; no second-hand
+  quotation needed registering.
