@@ -46,10 +46,13 @@
 - Dated notes of 2026-12-08 on LEAD-106, QUESTION-303, CLAIM-1076,
   CLAIM-1069, THEORY-285, NOTE-2406 (file-scope excuses: block scope
   covers only the heading paragraph).
+- Curation entry record/curation.d/2026/12/08/151425.md; changelog
+  fragment record/changelog.d/lead-106.md; luria ref_status scan and
+  title check clean on all changed files.
 
 ## Next
 
-- Curation entry; changelog fragment; final luria scan; report.
+- Report to the lead (done when this is pushed). Nothing else in scope.
 
 ## Choices
 
