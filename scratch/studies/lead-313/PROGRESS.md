@@ -31,13 +31,15 @@
   corroborates CLAIM-1437), THEORY-tmp9pyba (commitment via control
   precedence), CLAIM-tmpzanrt (alternative to CLAIM-1437 keeping
   Scarantino's names), ARG-tmpyoh21 (partial support for CLAIM-1437).
+- 2026-12-08: Keltner and Haidt 1999 filed: NOTE-tmpz6cut (Read), LIT-3300
+  to Active, dated note on THEORY-2314 (promote_when met, two
+  corrections), THEORY-tmprrt7e (graded functionalism).
 
 ## Next
 
-- File Keltner and Haidt (NOTE-tmpz6cut,
-  LIT-3300, THEORY-2314 note, THEORY for graded functionalism).
-- Then dated notes: NOTE, LIT update, notes on THEORY-2311/2328/2314 and
-  the lead's advances.
+- Dated notes on CLAIM-1437, CLAIM-283, CLAIM-442, QUESTION-544,
+  CLAIM-1468, CLAIM-431, CLAIM-1471, THEORY-055, LIT-3301, LEAD-313;
+  changelog fragment.
 
 ## Choices
 
