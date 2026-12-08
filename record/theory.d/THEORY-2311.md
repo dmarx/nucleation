@@ -29,6 +29,7 @@ summary: >-
   this session); adopting it is the owner's call.
 ---
 <!-- inactive-ok-file: CLAIM-1437 — Deferred or new; the unread source and the entries the expected account is read against -->
+<!-- inactive-ok-file: THEORY-tmp9pyba THEORY-tmplm3bk ARG-tmpyoh21 CLAIM-tmpzanrt — new, filed by the lead's run of 2026-12-08 from the reading -->
 
 # THEORY-2311: Emotional expressions do things as speech acts do
 
@@ -49,3 +50,31 @@ Its directive function is the nearest held candidate for [CLAIM-1437](../claims.
 
 That the work states it, until the work is read; whatever rests on it is as provisional as it is. The `promote_when` asks only that a
 reading confirm the work states this account.
+
+## Note of 2026-12-08: Scarantino (2017), read
+
+Confirmation of the expected reading. Read in full in NOTE-tmp3b3br, the
+work states each clause: "the core tenet of TAP is that emotional
+expressions are a means not only of expressing what's inside but also of
+directing other people's behavior, of representing what the world is like
+and of committing to future courses of action" (p. 165), on the model of
+Searle's taxonomy (pp. 173-176), as means of influence ("natural
+information transfer designed to influence recipients", p. 169). Three
+precisions. The moves are performed by natural information, not by
+communicative intention, so they are speech-act analogues, not speech
+acts (p. 175). The directive move is called an Imperative and its content
+a demand, not a request (p. 178). And Scarantino doubts a fifth, analogue
+of Searle's declarations (n. 14, p. 176). The promote_when is met, by a
+reading independent of the prior knowledge that filed this account;
+promotion is the owner's.
+
+The "Bearing on the record" above needs one correction. Its directive
+function is the nearest candidate for CLAIM-1437's claim to precedence
+only in part: the precedence lives in the commissive move, which commits
+the expresser because the emotion's action tendency has control
+precedence (THEORY-tmp9pyba), while the imperative move demands of the
+receiver. And Scarantino's uptake is not a grant: a receiver's compliance
+is a communicative effect, the analogue of a perlocution (p. 175).
+Scarantino's notion of communication is filed as THEORY-tmplm3bk; the
+support judgement for CLAIM-1437 is ARG-tmpyoh21, and the alternative that
+keeps his naming of state and act is CLAIM-tmpzanrt.

@@ -25,12 +25,16 @@
 - 2026-12-08: Scarantino 2017 and Keltner and Haidt 1999 read in full
   (texts in scratchpad lead-313/dl); NOTE-tmp3b3br and NOTE-tmpz6cut
   scaffolded.
+- 2026-12-08: Scarantino 2017 filed: NOTE-tmp3b3br (Read), LIT-3285 to
+  Active, dated note on THEORY-2311 (promote_when met, its bearing
+  corrected), THEORY-tmplm3bk (communication as designed influence,
+  corroborates CLAIM-1437), THEORY-tmp9pyba (commitment via control
+  precedence), CLAIM-tmpzanrt (alternative to CLAIM-1437 keeping
+  Scarantino's names), ARG-tmpyoh21 (partial support for CLAIM-1437).
 
 ## Next
 
-- File Scarantino (NOTE-tmp3b3br, LIT-3285, THEORY-2311 note, new THEORYs
-  for his notion of communication and for commitment via control
-  precedence, ARG to CLAIM-1437) and Keltner and Haidt (NOTE-tmpz6cut,
+- File Keltner and Haidt (NOTE-tmpz6cut,
   LIT-3300, THEORY-2314 note, THEORY for graded functionalism).
 - Then dated notes: NOTE, LIT update, notes on THEORY-2311/2328/2314 and
   the lead's advances.
