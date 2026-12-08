@@ -115,3 +115,29 @@ socially extended institutions are "built upon (constituted by) social
 interactions" (p. 6) and organized by task dependency, after Slors (p. 6).
 It says how such an institution is sustained, not how it comes to govern
 itself.
+
+## Note of 2026-12-08: Hurley (2008), read
+
+LIT-3757, read in NOTE-tmp0bcji. **Background, no relation.** The shared
+circuits model is one individual's subpersonal architecture, not a
+population generating or reproducing a perspective (part 1). On part 2, its
+only self-directed operation is monitoring whether one's own output is
+inhibited, and its deliberation compares simulated results "for the
+closest match to a target" (p. 16), with the target given (p. 12); nothing
+in it examines or revises its targets. The exchange "Susan Hurley Themes"
+tied the model to how a perspective becomes the object of its own
+governance; the paper does not. The question is unchanged. The wording is the reader's (Claude, in this session).
+
+## Note of 2026-12-08: Hurley (1994), read
+
+From Hurley's 1994 lecture "Unity and Objectivity" (LIT-tmpw84aa,
+NOTE-tmppd0h7), read as a neighbour of LIT-3738, her 2003 chapter, which
+could not be fetched. It is not a reading of the chapter. **Background, no
+relation.** The lecture concerns the unity of one subject's consciousness
+at a time, not how a population generates, reproduces or governs a
+perspective. The nearest passage is footnote 14 (p.71). There the same
+external integration might unify consciousness for an acallosal "who has
+depended on them since infancy" and not for "a recently operated
+commissurotomy patient". That bears on how a single unity forms (see
+QUESTION-607), not on either part of this question. The question is
+unchanged.

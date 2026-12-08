@@ -205,3 +205,19 @@ passage is the 2008 counterfactual, that relational trust could have let
 heard (p. 18), which touches an institution's capacity to correct a
 mechanism it relies on. It does not discuss an institution examining or
 revising its own standards. No relation.
+
+## Note of 2026-12-08: Hurley (2008), read
+
+LIT-3757, read in NOTE-tmp0bcji. **A contrast, no relation.** The shared
+circuits model's deliberation selects among simulated possible actions
+"for the closest match to a target" (p. 16), and its targets are given, "A
+target or reference signal (e.g., target room temperature for a
+thermostat)" (p. 12). That is governance of action under a standard, not
+of the standard: on this claim's levels, operating a regime and choosing
+within it, never revising what it is evaluated by. The exchange's tie of
+the model to reflexive governance is the exchange's, not the paper's. No
+change. The wording is the reader's (Claude, in this session).
+
+## Note of 2026-12-08: Nave (2022), read
+
+From Nave's 2022 PhD thesis LIT-tmpzt7uk, skimmed in NOTE-tmpcmm5g as the neighbour of Nave (2026), LIT-3742, which was not reached; the bearing is the thesis's. **A parallel and a contrast.** Nave puts switching between organizations at the bacterial level: "the organism can also abandon a failing organization in favour of a new one in service of the ultimate norm of self-production" (p. 321), with second-order constraints coordinating "the transition between different constraint-closed organizations" (p. 326). That is CLAIM-025's regime-switching, not this claim's revision of the standards of evaluation; the ultimate norm itself is not revisable on her account. It fits the claim's view that reflexive governance is not what is basic, and gives no account of revising a standard. No change.

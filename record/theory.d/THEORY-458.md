@@ -188,3 +188,13 @@ What it does not do:
   accounts of the self at a moment.
 - **Experience.** Tani's robot is a machine self-model with no claim about
   experience, which is the line [THEORY-023](THEORY-023.md) draws.
+
+## Note of 2026-12-08: Hurley (2008), read
+
+Consistent background, no relation. Hurley's shared circuits model
+(LIT-3757, read in NOTE-tmp0bcji) uses the same comparator of efference
+copy against feedback for its layer 2, which gives resources "to
+distinguish the self's activity from environmental events" (p. 13), and
+cites Frith's account of schizophrenic self-monitoring for it (n. 14). It
+is a model, not a test of the comparator, so it leaves this account's
+limits as they were. The wording is the reader's (Claude, in this session).
