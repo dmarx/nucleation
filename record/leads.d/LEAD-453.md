@@ -1,5 +1,8 @@
 ---
+number: 453
 status: Open
+formerly:
+- LEAD-tmp2anmy
 title: 'Find a documented escalation with no release condition, built in or explicit, in a domain other than fire command'
 version: 1
 stage: idea
@@ -26,7 +29,7 @@ summary: >-
   (dmarx/nucleation#1063; curation entry of 2026-12-08, 192353).
 ---
 
-# LEAD-tmp2anmy: Find a documented escalation with no release condition, built in or explicit, in a domain other than fire command
+# LEAD-453: Find a documented escalation with no release condition, built in or explicit, in a domain other than fire command
 
 ## The plan
 

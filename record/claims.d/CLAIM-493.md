@@ -6,7 +6,7 @@ status_note: >-
   word after the promotion review of that day. Its ground [THEORY-1114](../theory.d/THEORY-1114.md) is
   in force. Neither step is tested in a fanbase: no measurement shows
   judged typicality shifting toward the extreme while a dispute with the
-  owner is salient ([LEAD-tmpdw7fb](../leads.d/LEAD-tmpdw7fb.md)), and the step from prototypicality to influence
+  owner is salient ([LEAD-450](../leads.d/LEAD-450.md)), and the step from prototypicality to influence
   rests on Turner 2005, unread, reported only by Hornsey.
 formerly:
 - CLAIM-tmpxw0rc
@@ -48,7 +48,7 @@ line:
 works:
 - governance-of-becoming
 answers:
-- QUESTION-tmpm8dhr
+- QUESTION-609
 grounds:
 - THEORY-1114
 - CASE-104

@@ -14,13 +14,13 @@ what makes power over others' capabilities rightful and keeps it so — when a c
 
 | scheme | in force | Proposed | retired | other | total |
 |---|---|---|---|---|---|
-| CLAIM | 72 | 74 | 0 | 0 | 146 |
+| CLAIM | 79 | 67 | 0 | 0 | 146 |
 | QUESTION | 20 | 0 | 0 | 2 | 22 |
-| TERM | 8 | 15 | 0 | 0 | 23 |
+| TERM | 11 | 12 | 0 | 0 | 23 |
 | CASE | 11 | 8 | 0 | 0 | 19 |
-| ARG | 0 | 8 | 2 | 0 | 10 |
+| ARG | 1 | 7 | 2 | 0 | 10 |
 | DISTINCTION | 3 | 1 | 0 | 0 | 4 |
-| LEAD | 22 | 0 | 0 | 1 | 23 |
+| LEAD | 23 | 0 | 0 | 1 | 24 |
 
 ## Open questions
 
@@ -52,7 +52,7 @@ Most relied on first; the roots are usually at the top.
 Members on which three or more entries rest, counted through the chain as
 luria's pending report counts.
 
-- [TERM-181](../../record/terms.d/TERM-181.md) — optimization jurisdiction *(Proposed)*: 31 rest on it
+- [TERM-181](../../record/terms.d/TERM-181.md) — optimization jurisdiction *(Active)*: 31 rest on it
 - [TERM-214](../../record/terms.d/TERM-214.md) — effective reach *(Active)*: 19 rest on it
 - [CLAIM-1702](../../record/claims.d/CLAIM-1702.md) — Authorization bears on what a process can harm only through the reach it governs *(Active)*: 17 rest on it, interpretive
 - [CLAIM-1400](../../record/claims.d/CLAIM-1400.md) — Effective reach, not the objective, sets what an optimizer can harm *(Active)*: 16 rest on it, interpretive
@@ -60,12 +60,12 @@ luria's pending report counts.
 - [CLAIM-725](../../record/claims.d/CLAIM-725.md) — Satisfaction conditions do not carry warrant *(Active)*: 13 rest on it, interpretive
 - [CLAIM-703](../../record/claims.d/CLAIM-703.md) — Manipulation can create a genuine obligation *(Active)*: 10 rest on it, interpretive
 - [CLAIM-1398](../../record/claims.d/CLAIM-1398.md) — Paperclip maximizing is already here, in which objectives may steer behaviour *(Proposed)*: 10 rest on it, interpretive
-- [TERM-129](../../record/terms.d/TERM-129.md) — capability *(Proposed)*: 8 rest on it
+- [TERM-129](../../record/terms.d/TERM-129.md) — capability *(Active)*: 8 rest on it
 - [CLAIM-1681](../../record/claims.d/CLAIM-1681.md) — A duty to a common beneficiary can ground a duty to a co-provider *(Active)*: 6 rest on it, interpretive
 - [TERM-260](../../record/terms.d/TERM-260.md) — endorsement cycle *(Active)*: 6 rest on it
 - [CASE-336](../../record/cases.d/CASE-336.md) — Courier platform matched constructions *(Active)*: 6 rest on it
 - [CLAIM-1894](../../record/claims.d/CLAIM-1894.md) — Display advertising ignores the creator's standing over which advertisers they platform *(Proposed)*: 5 rest on it, interpretive
-- [TERM-180](../../record/terms.d/TERM-180.md) — constitutional capability *(Proposed)*: 5 rest on it
+- [TERM-180](../../record/terms.d/TERM-180.md) — constitutional capability *(Active)*: 5 rest on it
 - [CLAIM-1220](../../record/claims.d/CLAIM-1220.md) — Unity of activity is not unity of authority *(Active)*: 4 rest on it, interpretive
 - [CLAIM-1252](../../record/claims.d/CLAIM-1252.md) — Standing constrains what an agent may optimize *(Active)*: 4 rest on it, interpretive
 - [CLAIM-1357](../../record/claims.d/CLAIM-1357.md) — Aligning each component does not align what they compose *(Active)*: 4 rest on it, interpretive
@@ -81,7 +81,7 @@ luria's pending report counts.
 - [CLAIM-1605](../../record/claims.d/CLAIM-1605.md) — An inadequate representational grammar can obstruct the effective realization of standing *(Active)*: 3 rest on it, interpretive
 - [CLAIM-1941](../../record/claims.d/CLAIM-1941.md) — A healthy endorsement cycle rewards making failures legible, and a coerced one punishes it *(Active)*: 3 rest on it, interpretive
 
-Promotion candidates (Proposed, 5 or more rest on it): [CLAIM-1398](../../record/claims.d/CLAIM-1398.md), [CLAIM-1894](../../record/claims.d/CLAIM-1894.md), [TERM-129](../../record/terms.d/TERM-129.md), [TERM-180](../../record/terms.d/TERM-180.md), [TERM-181](../../record/terms.d/TERM-181.md).
+Promotion candidates (Proposed, 5 or more rest on it): [CLAIM-1398](../../record/claims.d/CLAIM-1398.md), [CLAIM-1894](../../record/claims.d/CLAIM-1894.md).
 
 ## Derived but not yet adopted
 
@@ -121,11 +121,11 @@ through it.
 - [THEORY-1997](../../record/theory.d/THEORY-1997.md) — Just-culture sorting can carry blame along power *(Proposed)* ← [CLAIM-750](../../record/claims.d/CLAIM-750.md), [QUESTION-476](../../record/questions.d/QUESTION-476.md)
 - [THEORY-2347](../../record/theory.d/THEORY-2347.md) — Manufacturers control repair through law, contract and design, against owners *(Proposed)* ← [CLAIM-722](../../record/claims.d/CLAIM-722.md), [CLAIM-1667](../../record/claims.d/CLAIM-1667.md)
 - [THEORY-2375](../../record/theory.d/THEORY-2375.md) — Morality is a socially embodied practice of distributing responsibilities, not a theory applied to cases *(Proposed)* ← [CLAIM-739](../../record/claims.d/CLAIM-739.md), [QUESTION-480](../../record/questions.d/QUESTION-480.md)
-- [THEORY-2403](../../record/theory.d/THEORY-2403.md) — AI misalignment is incomplete contracting, which humans complete with external normative structure *(Proposed)* ← [CLAIM-1664](../../record/claims.d/CLAIM-1664.md), [ARG-302](../../record/arguments.d/ARG-302.md)
-- [THEORY-2404](../../record/theory.d/THEORY-2404.md) — Safety can be sought from protocols around a model that may be subverting them *(Proposed)* ← [CLAIM-1630](../../record/claims.d/CLAIM-1630.md), [ARG-302](../../record/arguments.d/ARG-302.md)
+- [THEORY-2403](../../record/theory.d/THEORY-2403.md) — AI misalignment is incomplete contracting, which humans complete with external normative structure *(Active)* ← [CLAIM-1664](../../record/claims.d/CLAIM-1664.md), [ARG-302](../../record/arguments.d/ARG-302.md)
+- [THEORY-2404](../../record/theory.d/THEORY-2404.md) — Safety can be sought from protocols around a model that may be subverting them *(Active)* ← [CLAIM-1630](../../record/claims.d/CLAIM-1630.md), [ARG-302](../../record/arguments.d/ARG-302.md)
 - [THEORY-2407](../../record/theory.d/THEORY-2407.md) — Agents with varied final goals converge on instrumental goals *(Proposed)* ← [CLAIM-1359](../../record/claims.d/CLAIM-1359.md), [ARG-302](../../record/arguments.d/ARG-302.md)
 - [THEORY-2414](../../record/theory.d/THEORY-2414.md) — A model's constitution can be drafted by public deliberation, and a model trained on it performs comparably *(Proposed)* ← [CLAIM-1630](../../record/claims.d/CLAIM-1630.md), [QUESTION-481](../../record/questions.d/QUESTION-481.md)
-- [THEORY-2418](../../record/theory.d/THEORY-2418.md) — Alignment's target is a question of fair principles, not only of technique *(Proposed)* ← [CLAIM-1630](../../record/claims.d/CLAIM-1630.md), [ARG-302](../../record/arguments.d/ARG-302.md)
+- [THEORY-2418](../../record/theory.d/THEORY-2418.md) — Alignment's target is a question of fair principles, not only of technique *(Active)* ← [CLAIM-1630](../../record/claims.d/CLAIM-1630.md), [ARG-302](../../record/arguments.d/ARG-302.md)
 - [THEORY-2548](../../record/theory.d/THEORY-2548.md) — Instrumental convergence needs a persistent utility maximizer with an open-ended action space, and what remains is a principal-agent problem met by limiting authority *(Proposed)* ← [CLAIM-1400](../../record/claims.d/CLAIM-1400.md), [CLAIM-1620](../../record/claims.d/CLAIM-1620.md)
 - [THEORY-2552](../../record/theory.d/THEORY-2552.md) — Competition among AI developers and agents is a Darwinian process that favours selfish AI traits and tends toward human disempowerment *(Proposed)* ← [CLAIM-1359](../../record/claims.d/CLAIM-1359.md), [QUESTION-584](../../record/questions.d/QUESTION-584.md)
 - [THEORY-2577](../../record/theory.d/THEORY-2577.md) — AI agents are aligned by taking part in a dynamic normative order, not by encoding its values *(Proposed)* ← [CLAIM-1630](../../record/claims.d/CLAIM-1630.md), [ARG-302](../../record/arguments.d/ARG-302.md)
@@ -159,14 +159,14 @@ through it.
 - [THEORY-2345](../../record/theory.d/THEORY-2345.md) — Scientific management degrades work by separating conception from execution *(Proposed)* ← [CLAIM-1693](../../record/claims.d/CLAIM-1693.md)
 - [THEORY-2351](../../record/theory.d/THEORY-2351.md) — Work's visibility is made by its organization, and making it visible cuts both ways *(Proposed)* ← [CLAIM-1693](../../record/claims.d/CLAIM-1693.md)
 - [THEORY-2366](../../record/theory.d/THEORY-2366.md) — The child welfare system polices and separates Black and poor families under a protective mandate, and should be abolished *(Proposed)* ← [CLAIM-727](../../record/claims.d/CLAIM-727.md)
-- [THEORY-2380](../../record/theory.d/THEORY-2380.md) — Any level of intelligence can pursue almost any final goal *(Proposed)* ← [ARG-302](../../record/arguments.d/ARG-302.md)
+- [THEORY-2380](../../record/theory.d/THEORY-2380.md) — Any level of intelligence can pursue almost any final goal *(Active)* ← [ARG-302](../../record/arguments.d/ARG-302.md)
 - [THEORY-2389](../../record/theory.d/THEORY-2389.md) — Alignment is the fair treatment of the claims of those a system affects, not fidelity to one party *(Proposed)* ← [CLAIM-1630](../../record/claims.d/CLAIM-1630.md)
 - [THEORY-2390](../../record/theory.d/THEORY-2390.md) — Moral obligation is accountability to others with standing to demand *(Proposed)* ← [QUESTION-480](../../record/questions.d/QUESTION-480.md)
 - [THEORY-2395](../../record/theory.d/THEORY-2395.md) — Cooperation among many agents is an open problem for AI, beside aligning one *(Proposed)* ← [CLAIM-1630](../../record/claims.d/CLAIM-1630.md)
 - [THEORY-2397](../../record/theory.d/THEORY-2397.md) — Existential safety research is organized by delegation between humans and AI systems, and multi-multi delegation is most neglected *(Proposed)* ← [CLAIM-1630](../../record/claims.d/CLAIM-1630.md)
-- [THEORY-2399](../../record/theory.d/THEORY-2399.md) — Assistance is a cooperative game in which the robot learns a fixed human reward *(Proposed)* ← [ARG-302](../../record/arguments.d/ARG-302.md)
+- [THEORY-2399](../../record/theory.d/THEORY-2399.md) — Assistance is a cooperative game in which the robot learns a fixed human reward *(Active)* ← [ARG-302](../../record/arguments.d/ARG-302.md)
 - [THEORY-2405](../../record/theory.d/THEORY-2405.md) — Fairness abstracted from its sociotechnical system falls into five traps *(Proposed)* ← [CLAIM-1664](../../record/claims.d/CLAIM-1664.md)
-- [THEORY-2409](../../record/theory.d/THEORY-2409.md) — Corrigibility is open, and indifference to the shutdown button does not solve it *(Proposed)* ← [ARG-302](../../record/arguments.d/ARG-302.md)
+- [THEORY-2409](../../record/theory.d/THEORY-2409.md) — Corrigibility is open, and indifference to the shutdown button does not solve it *(Active)* ← [ARG-302](../../record/arguments.d/ARG-302.md)
 - [THEORY-2410](../../record/theory.d/THEORY-2410.md) — Many failures of deep networks are shortcut learning, rules that pass standard tests and fail to transfer *(Proposed)* ← [CLAIM-1457](../../record/claims.d/CLAIM-1457.md)
 - [THEORY-2416](../../record/theory.d/THEORY-2416.md) — Alignment should target standards fitting a system's social role, not preferences *(Proposed)* ← [CLAIM-1630](../../record/claims.d/CLAIM-1630.md)
 - [THEORY-2554](../../record/theory.d/THEORY-2554.md) — Least authority is good modular design, so security is not a separable concern *(Proposed)* ← [CLAIM-1400](../../record/claims.d/CLAIM-1400.md)
@@ -292,12 +292,18 @@ lines.
 - [CLAIM-950](../../record/claims.d/CLAIM-950.md), Active (demonstrated, thesis, [ADR-085](../../record/decisions.d/ADR-085.md)), 0 rest on it: The competence-restriction loop is demonstrable [grounds [CASE-364](../../record/cases.d/CASE-364.md); uses [TERM-129](../../record/terms.d/TERM-129.md); bears_on [QUESTION-478](../../record/questions.d/QUESTION-478.md); corroborates [CLAIM-721](../../record/claims.d/CLAIM-721.md)] (also: dependence-and-domination, transient-support)
 - [CLAIM-1005](../../record/claims.d/CLAIM-1005.md), Active (empirical, thesis, [ADR-085](../../record/decisions.d/ADR-085.md)), 0 rest on it: Tempe: criminal law convicted only the operator [grounds [CASE-292](../../record/cases.d/CASE-292.md), [THEORY-1932](../../record/theory.d/THEORY-1932.md), [THEORY-2289](../../record/theory.d/THEORY-2289.md); bears_on [QUESTION-476](../../record/questions.d/QUESTION-476.md); complements [CLAIM-751](../../record/claims.d/CLAIM-751.md)] (also: organizational-normativity)
 - [CLAIM-1033](../../record/claims.d/CLAIM-1033.md), Active (interpretive, counter, [ADR-085](../../record/decisions.d/ADR-085.md)), 0 rest on it: Tempe contrast is criminal law vs investigation [grounds [THEORY-2289](../../record/theory.d/THEORY-2289.md); bears_on [QUESTION-476](../../record/questions.d/QUESTION-476.md); objects_to [CLAIM-1005](../../record/claims.d/CLAIM-1005.md)] (also: organizational-normativity)
+- [CLAIM-1062](../../record/claims.d/CLAIM-1062.md), Active (interpretive, counter, [ADR-085](../../record/decisions.d/ADR-085.md)), 0 rest on it: One postmortem is the wrong unit [grounds [THEORY-2294](../../record/theory.d/THEORY-2294.md); bears_on [QUESTION-476](../../record/questions.d/QUESTION-476.md); objects_to [CLAIM-750](../../record/claims.d/CLAIM-750.md)] (also: organizational-normativity)
 - [CLAIM-1211](../../record/claims.d/CLAIM-1211.md), Active (interpretive, thesis), 0 rest on it: Emergency regimes are cheaper to enter than leave [grounds [LIT-3218](../../record/literature.d/LIT-3218.md); complements [CLAIM-1343](../../record/claims.d/CLAIM-1343.md)] (also: organizational-affect)
 - [CLAIM-1231](../../record/claims.d/CLAIM-1231.md), Active (interpretive, thesis), 0 rest on it: Normative capture is self-sealing [complements [CLAIM-727](../../record/claims.d/CLAIM-727.md)] (also: dependence-and-domination)
 - [CLAIM-1241](../../record/claims.d/CLAIM-1241.md), Active (interpretive, thesis), 0 rest on it: Independent checks can fail in common mode [grounds [LIT-3239](../../record/literature.d/LIT-3239.md); bears_on [QUESTION-482](../../record/questions.d/QUESTION-482.md); complements [CLAIM-1220](../../record/claims.d/CLAIM-1220.md)] (also: distributed-agency, dependence-and-domination)
+- [CLAIM-1250](../../record/claims.d/CLAIM-1250.md), Active (interpretive, thesis), 0 rest on it: Conservative theories can fall short of themselves [complements [CLAIM-1254](../../record/claims.d/CLAIM-1254.md), [CLAIM-1274](../../record/claims.d/CLAIM-1274.md)]
 - [CLAIM-1257](../../record/claims.d/CLAIM-1257.md), Active (interpretive, thesis), 0 rest on it: Shareholder value as willful ignorance [complements [CLAIM-1252](../../record/claims.d/CLAIM-1252.md), [CLAIM-1340](../../record/claims.d/CLAIM-1340.md), [CLAIM-1398](../../record/claims.d/CLAIM-1398.md)] (also: organizational-normativity)
+- [CLAIM-1266](../../record/claims.d/CLAIM-1266.md), Active (interpretive, counter, [ADR-085](../../record/decisions.d/ADR-085.md)), 0 rest on it: Conservatism is a presumption under uncertainty [grounds [LIT-3255](../../record/literature.d/LIT-3255.md); objects_to [CLAIM-1294](../../record/claims.d/CLAIM-1294.md)] (also: organizational-normativity)
+- [CLAIM-1301](../../record/claims.d/CLAIM-1301.md), Active (interpretive, counter, [ADR-085](../../record/decisions.d/ADR-085.md)), 0 rest on it: Originalism does not assume exhaustiveness [grounds [LIT-3201](../../record/literature.d/LIT-3201.md), [LIT-3249](../../record/literature.d/LIT-3249.md); objects_to [CLAIM-1315](../../record/claims.d/CLAIM-1315.md)] (also: organizational-normativity)
+- [CLAIM-1313](../../record/claims.d/CLAIM-1313.md), Active (interpretive, counter, [ADR-085](../../record/decisions.d/ADR-085.md)), 0 rest on it: Unitarism rests on vesting and accountability [grounds [LIT-3203](../../record/literature.d/LIT-3203.md); objects_to [CLAIM-1295](../../record/claims.d/CLAIM-1295.md)] (also: will-organization)
 - [CLAIM-1336](../../record/claims.d/CLAIM-1336.md), Active (interpretive, thesis), 0 rest on it: Tolerances are not normative constraints [grounds [LIT-3256](../../record/literature.d/LIT-3256.md); complements [CLAIM-741](../../record/claims.d/CLAIM-741.md)] (also: organizational-normativity)
 - [CLAIM-1340](../../record/claims.d/CLAIM-1340.md), Active (interpretive, thesis), 0 rest on it: Shareholder-value belief binds beyond the law [complements [CLAIM-1252](../../record/claims.d/CLAIM-1252.md), [CLAIM-1257](../../record/claims.d/CLAIM-1257.md)] (also: organizational-normativity)
+- [CLAIM-1343](../../record/claims.d/CLAIM-1343.md), Active (interpretive, thesis), 0 rest on it: Reliance on restraint makes departures costly [grounds [LIT-3236](../../record/literature.d/LIT-3236.md), [LIT-3262](../../record/literature.d/LIT-3262.md); complements [CLAIM-1211](../../record/claims.d/CLAIM-1211.md)] (also: dependence-and-domination)
 - [CLAIM-1606](../../record/claims.d/CLAIM-1606.md), Active (interpretive, thesis), 0 rest on it: Alignment names six questions, and the first three do not settle the rest [rests_on [CLAIM-1357](../../record/claims.d/CLAIM-1357.md); uses [TERM-181](../../record/terms.d/TERM-181.md)] (also: distributed-agency)
 - [CLAIM-1614](../../record/claims.d/CLAIM-1614.md), Active (interpretive, thesis), 0 rest on it: Respecting a user's standing is not confirming the user [complements [CLAIM-1252](../../record/claims.d/CLAIM-1252.md)] (also: gamed-evaluators)
 - [CLAIM-1622](../../record/claims.d/CLAIM-1622.md), Active (interpretive, thesis, [ADR-085](../../record/decisions.d/ADR-085.md)), 0 rest on it: Writing a requirement into an objective does not give the organization what it requires [rests_on [CLAIM-732](../../record/claims.d/CLAIM-732.md); objects_to [CLAIM-1648](../../record/claims.d/CLAIM-1648.md)] (also: distributed-agency)
@@ -310,6 +316,7 @@ lines.
 - [CLAIM-1659](../../record/claims.d/CLAIM-1659.md), Active (interpretive, thesis, [ADR-085](../../record/decisions.d/ADR-085.md)), 0 rest on it: Joint infeasibility does not defeat a demand's warrant [rests_on [CLAIM-725](../../record/claims.d/CLAIM-725.md); grounds [THEORY-1914](../../record/theory.d/THEORY-1914.md); bears_on [QUESTION-565](../../record/questions.d/QUESTION-565.md)] (also: realizability)
 - [CLAIM-1660](../../record/claims.d/CLAIM-1660.md), Active (demonstrated, thesis), 0 rest on it: Joint realizability of demands that include rights over choices is a question about policies, not histories [rests_on [CLAIM-741](../../record/claims.d/CLAIM-741.md)] (also: organizational-normativity, distributed-agency)
 - [CLAIM-1661](../../record/claims.d/CLAIM-1661.md), Active (demonstrated, thesis), 0 rest on it: One status shared by two objects can express only their agreement (also: record-as-apparatus, formal-apparatus)
+- [CLAIM-1674](../../record/claims.d/CLAIM-1674.md), Active (interpretive, thesis, [ADR-085](../../record/decisions.d/ADR-085.md)), 0 rest on it: Answerability can enable conduct as well as correct violations [bears_on [QUESTION-480](../../record/questions.d/QUESTION-480.md)] (also: organizational-normativity)
 - [CLAIM-1945](../../record/claims.d/CLAIM-1945.md), Active (interpretive, thesis), 0 rest on it: Dependence can raise an organization's responsibilities to its constituents while lowering their power to hold it to them [uses [TERM-259](../../record/terms.d/TERM-259.md); complements [CLAIM-687](../../record/claims.d/CLAIM-687.md)] (also: dependence-and-domination)
 - [CLAIM-1946](../../record/claims.d/CLAIM-1946.md), Active (interpretive, thesis), 0 rest on it: Coerced endorsement launders authority into apparent legitimacy [complements [CLAIM-1869](../../record/claims.d/CLAIM-1869.md)] (also: dependence-and-domination)
 - [CLAIM-1948](../../record/claims.d/CLAIM-1948.md), Active (empirical, thesis), 0 rest on it: Protecting a reporter's identity can make an organization's operation more transparent [complements [CLAIM-1944](../../record/claims.d/CLAIM-1944.md)] (also: self-correction)
@@ -332,17 +339,11 @@ lines.
 - [CLAIM-913](../../record/claims.d/CLAIM-913.md), Proposed (interpretive, thesis, [ADR-085](../../record/decisions.d/ADR-085.md)), 0 rest on it: Sole say is no less legitimate when use is fixed [grounds [CASE-336](../../record/cases.d/CASE-336.md); bears_on [QUESTION-483](../../record/questions.d/QUESTION-483.md), [QUESTION-484](../../record/questions.d/QUESTION-484.md)] (also: organizational-normativity)
 - [CLAIM-978](../../record/claims.d/CLAIM-978.md), Proposed (demonstrated, thesis), 0 rest on it: Fixed policies part only at a withheld order [grounds [CASE-380](../../record/cases.d/CASE-380.md); bears_on [QUESTION-482](../../record/questions.d/QUESTION-482.md); complements [CLAIM-979](../../record/claims.d/CLAIM-979.md)] (also: distributed-agency, dependence-and-domination)
 - [CLAIM-979](../../record/claims.d/CLAIM-979.md), Proposed (demonstrated, thesis), 0 rest on it: Anticipating agents part before execution [grounds [CASE-380](../../record/cases.d/CASE-380.md); bears_on [QUESTION-482](../../record/questions.d/QUESTION-482.md); complements [CLAIM-978](../../record/claims.d/CLAIM-978.md)] (also: distributed-agency, dependence-and-domination)
-- [CLAIM-1062](../../record/claims.d/CLAIM-1062.md), Proposed (interpretive, counter, [ADR-085](../../record/decisions.d/ADR-085.md)), 0 rest on it: One postmortem is the wrong unit [grounds [THEORY-2294](../../record/theory.d/THEORY-2294.md); bears_on [QUESTION-476](../../record/questions.d/QUESTION-476.md); objects_to [CLAIM-750](../../record/claims.d/CLAIM-750.md)] (also: organizational-normativity)
-- [CLAIM-1250](../../record/claims.d/CLAIM-1250.md), Proposed (interpretive, thesis), 0 rest on it: Conservative theories can fall short of themselves [complements [CLAIM-1254](../../record/claims.d/CLAIM-1254.md), [CLAIM-1274](../../record/claims.d/CLAIM-1274.md)]
 - [CLAIM-1254](../../record/claims.d/CLAIM-1254.md), Proposed (interpretive, thesis), 0 rest on it: Three authorities that conservatism conflates [complements [CLAIM-1250](../../record/claims.d/CLAIM-1250.md)]
-- [CLAIM-1266](../../record/claims.d/CLAIM-1266.md), Proposed (interpretive, counter, [ADR-085](../../record/decisions.d/ADR-085.md)), 0 rest on it: Conservatism is a presumption under uncertainty [grounds [LIT-3255](../../record/literature.d/LIT-3255.md); objects_to [CLAIM-1294](../../record/claims.d/CLAIM-1294.md)] (also: organizational-normativity)
 - [CLAIM-1274](../../record/claims.d/CLAIM-1274.md), Proposed (interpretive, thesis), 0 rest on it: Framework can diagnose conservative theories [complements [CLAIM-1250](../../record/claims.d/CLAIM-1250.md)]
 - [CLAIM-1294](../../record/claims.d/CLAIM-1294.md), Proposed (interpretive, thesis), 0 rest on it: Preservationism mistakes endurance for adequacy [rests_on [CLAIM-1253](../../record/claims.d/CLAIM-1253.md)] (also: organizational-normativity)
 - [CLAIM-1295](../../record/claims.d/CLAIM-1295.md), Proposed (interpretive, thesis), 0 rest on it: Unitarism overreaches to conditions of correction [rests_on [CLAIM-1220](../../record/claims.d/CLAIM-1220.md); complements [CLAIM-727](../../record/claims.d/CLAIM-727.md)] (also: will-organization)
-- [CLAIM-1301](../../record/claims.d/CLAIM-1301.md), Proposed (interpretive, counter, [ADR-085](../../record/decisions.d/ADR-085.md)), 0 rest on it: Originalism does not assume exhaustiveness [grounds [LIT-3201](../../record/literature.d/LIT-3201.md), [LIT-3249](../../record/literature.d/LIT-3249.md); objects_to [CLAIM-1315](../../record/claims.d/CLAIM-1315.md)] (also: organizational-normativity)
-- [CLAIM-1313](../../record/claims.d/CLAIM-1313.md), Proposed (interpretive, counter, [ADR-085](../../record/decisions.d/ADR-085.md)), 0 rest on it: Unitarism rests on vesting and accountability [grounds [LIT-3203](../../record/literature.d/LIT-3203.md); objects_to [CLAIM-1295](../../record/claims.d/CLAIM-1295.md)] (also: will-organization)
 - [CLAIM-1315](../../record/claims.d/CLAIM-1315.md), Proposed (interpretive, thesis), 0 rest on it: Originalism errs in assuming exhaustiveness [rests_on [CLAIM-1255](../../record/claims.d/CLAIM-1255.md)] (also: organizational-normativity)
-- [CLAIM-1343](../../record/claims.d/CLAIM-1343.md), Proposed (interpretive, thesis), 0 rest on it: Reliance on restraint makes departures costly [grounds [LIT-3236](../../record/literature.d/LIT-3236.md), [LIT-3262](../../record/literature.d/LIT-3262.md); complements [CLAIM-1211](../../record/claims.d/CLAIM-1211.md)] (also: dependence-and-domination)
 - [CLAIM-1601](../../record/claims.d/CLAIM-1601.md), Proposed (interpretive, thesis), 0 rest on it: The discourse on alignment is myopic and overdue for a course correction [rests_on [CLAIM-1357](../../record/claims.d/CLAIM-1357.md), [CLAIM-1398](../../record/claims.d/CLAIM-1398.md), [CLAIM-1604](../../record/claims.d/CLAIM-1604.md), [CLAIM-1664](../../record/claims.d/CLAIM-1664.md)] (also: distributed-agency)
 - [CLAIM-1620](../../record/claims.d/CLAIM-1620.md), Proposed (interpretive, thesis), 0 rest on it: Incomplete specification is no argument for unrestricted discretion [rests_on [CLAIM-1610](../../record/claims.d/CLAIM-1610.md)] (also: dependence-and-domination)
 - [CLAIM-1621](../../record/claims.d/CLAIM-1621.md), Proposed (interpretive, counter), 0 rest on it: Distributing alignment across an organization only relocates the alignment problem (also: distributed-agency)
@@ -351,7 +352,6 @@ lines.
 - [CLAIM-1644](../../record/claims.d/CLAIM-1644.md), Proposed (interpretive, thesis, [ADR-085](../../record/decisions.d/ADR-085.md)), 0 rest on it: Available relief bears on present burdens through a duty to help establish what is needed [rests_on [CLAIM-1607](../../record/claims.d/CLAIM-1607.md); grounds [THEORY-1977](../../record/theory.d/THEORY-1977.md); answers [QUESTION-565](../../record/questions.d/QUESTION-565.md); complements [CLAIM-687](../../record/claims.d/CLAIM-687.md)] (also: realizability, organizational-normativity)
 - [CLAIM-1648](../../record/claims.d/CLAIM-1648.md), Proposed (interpretive, counter, [ADR-085](../../record/decisions.d/ADR-085.md)), 0 rest on it: An adequately specified objective could include every requirement the organization must meet [objects_to [CLAIM-1400](../../record/claims.d/CLAIM-1400.md)] (also: distributed-agency)
 - [CLAIM-1667](../../record/claims.d/CLAIM-1667.md), Proposed (interpretive, thesis), 0 rest on it: Transfer of an artifact need not transfer its governability [rests_on [CLAIM-727](../../record/claims.d/CLAIM-727.md); grounds [LIT-1297](../../record/literature.d/LIT-1297.md), [THEORY-2347](../../record/theory.d/THEORY-2347.md)] (also: dependence-and-domination)
-- [CLAIM-1674](../../record/claims.d/CLAIM-1674.md), Proposed (interpretive, thesis, [ADR-085](../../record/decisions.d/ADR-085.md)), 0 rest on it: Answerability can enable conduct as well as correct violations [bears_on [QUESTION-480](../../record/questions.d/QUESTION-480.md)] (also: organizational-normativity)
 - [CLAIM-1693](../../record/claims.d/CLAIM-1693.md), Proposed (interpretive, thesis), 0 rest on it: Externalizing a capability does not settle whom it empowers [grounds [THEORY-2345](../../record/theory.d/THEORY-2345.md)] (also: dependence-and-domination)
 - [CLAIM-1704](../../record/claims.d/CLAIM-1704.md), Proposed (interpretive, thesis), 0 rest on it: An intention legitimate within a jurisdiction does not warrant expanding it, and a purpose can become sovereign over the person or institution pursuing it, so the sovereignty of a purpose is not the sovereignty of its bearer [rests_on [CLAIM-1371](../../record/claims.d/CLAIM-1371.md); uses [TERM-248](../../record/terms.d/TERM-248.md)] (also: will-organization)
 - [CLAIM-1719](../../record/claims.d/CLAIM-1719.md), Proposed (interpretive, thesis), 0 rest on it: Binding oneself to an arrangement that governs one's future susceptibility reaches further than binding oneself to an activity, and authorizing a transformative relationship does not authorize it to extinguish one's authority to reconsider it [rests_on [CLAIM-720](../../record/claims.d/CLAIM-720.md)] (also: will-organization)
@@ -416,17 +416,17 @@ lines.
 
 ### TERM
 
+- [TERM-181](../../record/terms.d/TERM-181.md), Active, 31 rest on it: optimization jurisdiction (also: dependence-and-domination, organizational-normativity)
 - [TERM-214](../../record/terms.d/TERM-214.md), Active, 19 rest on it: effective reach (also: organizational-normativity)
+- [TERM-129](../../record/terms.d/TERM-129.md), Active, 8 rest on it: capability (also: dependence-and-domination)
 - [TERM-260](../../record/terms.d/TERM-260.md), Active, 6 rest on it: endorsement cycle (also: organizational-normativity)
+- [TERM-180](../../record/terms.d/TERM-180.md), Active, 5 rest on it: constitutional capability (also: dependence-and-domination, governing-possibility)
 - [TERM-126](../../record/terms.d/TERM-126.md), Active, 1 rest on it: answerability (also: dependence-and-domination)
 - [TERM-130](../../record/terms.d/TERM-130.md), Active, 1 rest on it: protected contestability (also: dependence-and-domination)
 - [TERM-210](../../record/terms.d/TERM-210.md), Active, 1 rest on it: relational normative standing (also: dependence-and-domination)
 - [TERM-178](../../record/terms.d/TERM-178.md), Active, 0 rest on it: constitutional regeneration (also: readiness)
 - [TERM-212](../../record/terms.d/TERM-212.md), Active, 0 rest on it: validated domain (also: organizational-normativity)
 - [TERM-213](../../record/terms.d/TERM-213.md), Active, 0 rest on it: legitimate jurisdiction (also: organizational-normativity)
-- [TERM-181](../../record/terms.d/TERM-181.md), Proposed, 31 rest on it: optimization jurisdiction (also: dependence-and-domination, organizational-normativity)
-- [TERM-129](../../record/terms.d/TERM-129.md), Proposed, 8 rest on it: capability (also: dependence-and-domination)
-- [TERM-180](../../record/terms.d/TERM-180.md), Proposed, 5 rest on it: constitutional capability (also: dependence-and-domination, governing-possibility)
 - [TERM-259](../../record/terms.d/TERM-259.md), Proposed, 4 rest on it: Effective forkability (also: dependence-and-domination)
 - [TERM-246](../../record/terms.d/TERM-246.md), Proposed, 2 rest on it: governance of susceptibility (also: will-organization)
 - [TERM-229](../../record/terms.d/TERM-229.md), Proposed, 1 rest on it: practical authority [refines [TERM-239](../../record/terms.d/TERM-239.md)] (also: will-organization)
@@ -464,6 +464,7 @@ lines.
 
 ### ARG
 
+- [ARG-264](../../record/arguments.d/ARG-264.md), Active, 0 rest on it: The paperclip maximizer, by analogy, carries to the firm and the attention economy for a narrow criterion steering behaviour, not for unbounded maximization [uses [TERM-181](../../record/terms.d/TERM-181.md); concludes [CLAIM-1398](../../record/claims.d/CLAIM-1398.md)] (also: dependence-and-domination)
 - [ARG-118](../../record/arguments.d/ARG-118.md), Proposed, 0 rest on it: NTSB on Tempe → provenance without blame [grounds [CASE-292](../../record/cases.d/CASE-292.md), [THEORY-1932](../../record/theory.d/THEORY-1932.md), [THEORY-1999](../../record/theory.d/THEORY-1999.md); concludes [CLAIM-751](../../record/claims.d/CLAIM-751.md)]
 - [ARG-203](../../record/arguments.d/ARG-203.md), Proposed, 0 rest on it: Courier constructions → reasonable rejection [grounds [CASE-336](../../record/cases.d/CASE-336.md), [THEORY-1967](../../record/theory.d/THEORY-1967.md), [THEORY-1971](../../record/theory.d/THEORY-1971.md); concludes [CLAIM-908](../../record/claims.d/CLAIM-908.md)] (also: organizational-normativity)
 - [ARG-219](../../record/arguments.d/ARG-219.md), Proposed, 0 rest on it: Turndown postmortem → trace stops at governor [grounds [CASE-418](../../record/cases.d/CASE-418.md), [THEORY-2294](../../record/theory.d/THEORY-2294.md); concludes [CLAIM-750](../../record/claims.d/CLAIM-750.md)]
@@ -472,7 +473,6 @@ lines.
 - [ARG-258](../../record/arguments.d/ARG-258.md), Rejected, 0 rest on it: Fidelity with drift → originalism's exhaustiveness [rests_on [CLAIM-1255](../../record/claims.d/CLAIM-1255.md); concludes [CLAIM-1315](../../record/claims.d/CLAIM-1315.md)]
 - [ARG-259](../../record/arguments.d/ARG-259.md), Rejected, 0 rest on it: Structure, not capacities → endurance not adequacy [rests_on [CLAIM-1253](../../record/claims.d/CLAIM-1253.md); concludes [CLAIM-1294](../../record/claims.d/CLAIM-1294.md)]
 - [ARG-260](../../record/arguments.d/ARG-260.md), Proposed, 0 rest on it: Unity of activity → unitarism overreaches [rests_on [CLAIM-1220](../../record/claims.d/CLAIM-1220.md); concludes [CLAIM-1295](../../record/claims.d/CLAIM-1295.md)]
-- [ARG-264](../../record/arguments.d/ARG-264.md), Proposed, 0 rest on it: The paperclip maximizer, by analogy, carries to the firm and the attention economy for a narrow criterion steering behaviour, not for unbounded maximization [uses [TERM-181](../../record/terms.d/TERM-181.md); concludes [CLAIM-1398](../../record/claims.d/CLAIM-1398.md)] (also: dependence-and-domination)
 - [ARG-302](../../record/arguments.d/ARG-302.md), Proposed, 0 rest on it: From seven readings of A85's map, its alignment literature does not take the organization a model acts in as its object [grounds [THEORY-2380](../../record/theory.d/THEORY-2380.md), [THEORY-2399](../../record/theory.d/THEORY-2399.md), [THEORY-2403](../../record/theory.d/THEORY-2403.md), [THEORY-2404](../../record/theory.d/THEORY-2404.md), [THEORY-2407](../../record/theory.d/THEORY-2407.md), [THEORY-2409](../../record/theory.d/THEORY-2409.md), [THEORY-2418](../../record/theory.d/THEORY-2418.md), [THEORY-2577](../../record/theory.d/THEORY-2577.md); concludes [CLAIM-1967](../../record/claims.d/CLAIM-1967.md)] (also: distributed-agency)
 
 ### DISTINCTION
@@ -506,6 +506,7 @@ lines.
 - [LEAD-426](../../record/leads.d/LEAD-426.md), Open, 0 rest on it: Build a public advertiser assessment commons usable before any platform integrates it [advances [CLAIM-1873](../../record/claims.d/CLAIM-1873.md), [TERM-252](../../record/terms.d/TERM-252.md)]
 - [LEAD-434](../../record/leads.d/LEAD-434.md), Open, 0 rest on it: Specify a constitutional capability impact assessment that scores an arrangement on independent evaluation, maintainability, migration, alternatives and contestation beside its present performance [advances [CLAIM-1897](../../record/claims.d/CLAIM-1897.md), [TERM-180](../../record/terms.d/TERM-180.md)] (also: dependence-and-domination)
 - [LEAD-439](../../record/leads.d/LEAD-439.md), Open, 0 rest on it: Compare the career consequences of accurate negative evaluation under transparency- and opacity-reinforcing regimes [advances [CLAIM-1941](../../record/claims.d/CLAIM-1941.md), [CLAIM-1944](../../record/claims.d/CLAIM-1944.md)] (also: self-correction)
+- [LEAD-457](../../record/leads.d/LEAD-457.md), Open, 0 rest on it: Find what Google's reviews of repeated incidents and its cross-functional postmortem review produce: whether any finding or action reaches decisions above the teams [advances [CLAIM-1062](../../record/claims.d/CLAIM-1062.md)] (also: organizational-normativity)
 - [LEAD-104](../../record/leads.d/LEAD-104.md), Done, 0 rest on it: Write the model of the competence-restriction loop, with reinstatement made a threshold on capacity [advances [CLAIM-721](../../record/claims.d/CLAIM-721.md)] (also: dependence-and-domination, transient-support)
 
 ## Existing accounts

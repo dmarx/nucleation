@@ -11,7 +11,7 @@ history:
   note: >-
     Split at the owner's word after the promotion review of 2026-12-08
     (ADR-049). The answered part, whether under outside conflict a group
-    process can fix a fanbase's public stance, is QUESTION-tmpm8dhr,
+    process can fix a fanbase's public stance, is QUESTION-609,
     answered by CLAIM-493. This question is narrowed to the general
     criterion and stays Open.
 tags:
@@ -109,10 +109,10 @@ over a bare list from about ten or more to under two.
 
 ## Note of 2026-12-08: split
 
-The part [CLAIM-493](../claims.d/CLAIM-493.md) answers is [QUESTION-tmpm8dhr](QUESTION-tmpm8dhr.md). Under outside conflict,
+The part [CLAIM-493](../claims.d/CLAIM-493.md) answers is [QUESTION-609](QUESTION-609.md). Under outside conflict,
 a fanbase's extreme members become more prototypical, so a minority can
 fix the public stance by a group process. [CLAIM-493](../claims.d/CLAIM-493.md)'s `answers` link moved
-there with [LEAD-tmpdw7fb](../leads.d/LEAD-tmpdw7fb.md), its fanbase test. Everything else stays here,
+there with [LEAD-450](../leads.d/LEAD-450.md), its fanbase test. Everything else stays here,
 because it bears on the general criterion or on effects:
 
 - [CLAIM-490](../claims.d/CLAIM-490.md) (stance weighted toward the committed) is a different route.

@@ -8,7 +8,7 @@ most pressing first: by `priority`, lower first and 50 when unset, then by
 (`agent`) or it needs a person (`human`); blank is not yet judged. Generated from the leads' frontmatter ([ADR-172](../../record/decisions.d/ADR-172.md)). Edit the
 leads, not this page.*
 
-35 Open leads.
+38 Open leads.
 
 | priority | urgency | stage | delegation | lead | advances |
 |---|---|---|---|---|---|
@@ -33,6 +33,9 @@ leads, not this page.*
 | 50 | medium | idea | agent | [LEAD-353](../../record/leads.d/LEAD-353.md): Trace the record's configuration changes forward, measuring which perturbations each made consequential, what work it amortized, what it made possible, what it cost and whether it stayed revisable | [CLAIM-1738](../../record/claims.d/CLAIM-1738.md), [CLAIM-1766](../../record/claims.d/CLAIM-1766.md), [CLAIM-1740](../../record/claims.d/CLAIM-1740.md), [CLAIM-1451](../../record/claims.d/CLAIM-1451.md) |
 | 50 | medium | idea | human | [LEAD-355](../../record/leads.d/LEAD-355.md): Before each change to the record grammar, have the proposer predict which inquiries it will make cheaper, which it will make dearer and what it will cost to maintain, and score the predictions against what follows | [CLAIM-1818](../../record/claims.d/CLAIM-1818.md), [CLAIM-1580](../../record/claims.d/CLAIM-1580.md) |
 | 50 | medium | idea | human | [LEAD-361](../../record/leads.d/LEAD-361.md): Reconstruct benchmark histories, starting with ImageNet and Kaggle, to separate capability development, adaptive depreciation and resolution exhaustion, and test whether exposure predicts depreciation better than age | [CLAIM-1749](../../record/claims.d/CLAIM-1749.md), [CLAIM-1801](../../record/claims.d/CLAIM-1801.md), [CLAIM-1781](../../record/claims.d/CLAIM-1781.md) |
+| 50 | medium | idea | agent | [LEAD-453](../../record/leads.d/LEAD-453.md): Find a documented escalation with no release condition, built in or explicit, in a domain other than fire command | [CLAIM-465](../../record/claims.d/CLAIM-465.md) |
+| 50 | medium | idea | agent | [LEAD-454](../../record/leads.d/LEAD-454.md): Find or construct a pair of histories that the organizational description separates and the standard alone does not | [CLAIM-608](../../record/claims.d/CLAIM-608.md) |
+| 50 | medium | idea | agent | [LEAD-457](../../record/leads.d/LEAD-457.md): Find what Google's reviews of repeated incidents and its cross-functional postmortem review produce: whether any finding or action reaches decisions above the teams | [CLAIM-1062](../../record/claims.d/CLAIM-1062.md) |
 | 50 | low | idea | human | [LEAD-242](../../record/leads.d/LEAD-242.md): Test whether an institution's answerability to those it affects survives perturbations that make it unprofitable or unobserved, such as credible alternatives appearing, scrutiny ending, a hidden harm coming to light, costly internal objection and leadership turnover | [CLAIM-1322](../../record/claims.d/CLAIM-1322.md), [CLAIM-1252](../../record/claims.d/CLAIM-1252.md) |
 | 50 | low | idea | human | [LEAD-413](../../record/leads.d/LEAD-413.md): Compare the donor disclosure available before and after consequential political decisions, measuring reconstructible provenance and capacity for scrutiny | [CLAIM-1923](../../record/claims.d/CLAIM-1923.md) |
 | 50 | low | idea | human | [LEAD-435](../../record/leads.d/LEAD-435.md): Compare attention with actual investigative follow-up across institutions with different continuity mechanisms, separating interruption from resumption and correction | [CLAIM-1890](../../record/claims.d/CLAIM-1890.md), [CLAIM-1893](../../record/claims.d/CLAIM-1893.md) |

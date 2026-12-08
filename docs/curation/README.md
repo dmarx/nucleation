@@ -6,6 +6,7 @@ Why things entered this record, and why they left for the anthology or anywhere 
 
 ## Currently — [December 2026](2026-12.md)
 
+- [8 Dec 19:23 — Promotion review of 2026-12-08: the manuscript-cited entries, their blocking premises, and the THEORYs read today](2026-12.md#promotion-review-of-2026-12-08-the-manuscript-cited-entries-their-blocking-premises-and-the-theorys-read-today)
 - [8 Dec 15:14 — LEAD-106 readings: the Deferred works on context sampling after trauma recall](2026-12.md#lead-106-readings-the-deferred-works-on-context-sampling-after-trauma-recall)
 - [8 Dec 15:11 — Readings for the closure-comparison lead: formal work on organisational closure set against the record's results](2026-12.md#readings-for-the-closure-comparison-lead-formal-work-on-organisational-closure-set-against-the-records-results)
 - [8 Dec 15:08 — The named experience-sampling studies of flow, sought: one read, one stand-in, six left unread with their abstracts, and none of the flow objection's exits supported](2026-12.md#the-named-experience-sampling-studies-of-flow-sought-one-read-one-stand-in-six-left-unread-with-their-abstracts-and-none-of-the-flow-objections-exits-supported)
@@ -47,11 +48,11 @@ Why things entered this record, and why they left for the anthology or anywhere 
 
 ## All books
 
-404 entries across 4 books, newest first.
+405 entries across 4 books, newest first.
 
 | Book | Entries | First | Last |
 |---|--:|---|---|
-| [2026-12](2026-12.md) | 38 | 2026-12-02 | 2026-12-08 |
+| [2026-12](2026-12.md) | 39 | 2026-12-02 | 2026-12-08 |
 | [2026-11](2026-11.md) | 169 | 2026-11-01 | 2026-11-28 |
 | [2026-10](2026-10.md) | 150 | 2026-10-01 | 2026-10-31 |
 | [2026-09](2026-09.md) | 47 | 2026-09-25 | 2026-09-30 |

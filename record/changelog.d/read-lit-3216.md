@@ -1,8 +1,8 @@
 ### Added
 
 - A reading of the SRE workbook's Alerting on SLOs ([LIT-3216](record/literature.d/LIT-3216.md), now Active;
-  [NOTE-tmpfkuhu](record/notes.d/NOTE-tmpfkuhu.md), [THEORY-tmpry50e](record/theory.d/THEORY-tmpry50e.md)), for [CLAIM-1262](record/claims.d/CLAIM-1262.md), which rests on it alone.
-  [ARG-tmppihgg](record/arguments.d/ARG-tmppihgg.md) and a dated note on the claim say the chapter supports it in
+  [NOTE-2541](record/notes.d/NOTE-2541.md), [THEORY-2639](record/theory.d/THEORY-2639.md)), for [CLAIM-1262](record/claims.d/CLAIM-1262.md), which rests on it alone.
+  [ARG-315](record/arguments.d/ARG-315.md) and a dated note on the claim say the chapter supports it in
   a narrower form: response is scaled by tolerance and horizon, but ranked
   by how fast the budget is spent, not by what it costs.
 

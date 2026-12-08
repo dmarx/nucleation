@@ -1,5 +1,8 @@
 ---
+number: 451
 status: Open
+formerly:
+- LEAD-tmphhvzd
 title: 'Search for a replication of the coverage-over-volume result for compositional generalization with checkpoints chosen without the unseen pairs'
 version: 1
 stage: idea
@@ -23,7 +26,7 @@ summary: >-
   after the promotion review of that day, which left both.
 ---
 
-# LEAD-tmphhvzd: Search for a replication of the coverage-over-volume result for compositional generalization with checkpoints chosen without the unseen pairs
+# LEAD-451: Search for a replication of the coverage-over-volume result for compositional generalization with checkpoints chosen without the unseen pairs
 
 ## The plan
 

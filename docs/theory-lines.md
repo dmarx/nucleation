@@ -438,7 +438,7 @@ Grouped by `tags`, which every line holds in common — a line about two things 
 ### From Dissipative solitons are single attractors
 
 - [THEORY-1504](../record/theory.d/THEORY-1504.md) — Dissipative solitons are single attractors *(Active)*
-  - [THEORY-1548](../record/theory.d/THEORY-1548.md) — Dissipative solitons are attractors, not families *(Proposed)*
+  - [THEORY-1548](../record/theory.d/THEORY-1548.md) — Dissipative solitons are attractors, not families *(Active)*
 
 ### From Restoration must first break degraded feedbacks
 
@@ -473,7 +473,7 @@ Grouped by `tags`, which every line holds in common — a line about two things 
 
 ### From Every autocatalytic network contains one of five kinds of minimal autocatalytic core
 
-- [THEORY-2498](../record/theory.d/THEORY-2498.md) — Every autocatalytic network contains one of five kinds of minimal autocatalytic core *(Proposed)*
+- [THEORY-2498](../record/theory.d/THEORY-2498.md) — Every autocatalytic network contains one of five kinds of minimal autocatalytic core *(Active)*
   - [THEORY-2631](../record/theory.d/THEORY-2631.md) — Minimal autocatalytic motifs are strongly connected cycles of five types, and their survival depends on rates and type *(Proposed)*
 
 ### From In reaction networks, the species sets that can go extinct together are autocatalytic
@@ -997,7 +997,7 @@ Grouped by `tags`, which every line holds in common — a line about two things 
 ### From Information is disparity, meaning is transduction
 
 - [THEORY-1276](../record/theory.d/THEORY-1276.md) — Information is disparity, meaning is transduction *(Active)*
-  - [THEORY-1534](../record/theory.d/THEORY-1534.md) — Information is disparity, not a signal *(Proposed)*
+  - [THEORY-1534](../record/theory.d/THEORY-1534.md) — Information is disparity, not a signal *(Active)*
 
 ### From Persons and organizations are coexisting levels
 
@@ -1125,7 +1125,7 @@ Grouped by `tags`, which every line holds in common — a line about two things 
 
 ### From AI misalignment is incomplete contracting, which humans complete with external normative structure
 
-- [THEORY-2403](../record/theory.d/THEORY-2403.md) — AI misalignment is incomplete contracting, which humans complete with external normative structure *(Proposed)*
+- [THEORY-2403](../record/theory.d/THEORY-2403.md) — AI misalignment is incomplete contracting, which humans complete with external normative structure *(Active)*
   - [THEORY-2577](../record/theory.d/THEORY-2577.md) — AI agents are aligned by taking part in a dynamic normative order, not by encoding its values *(Proposed)*
 
 ## learning-and-conditioning
@@ -1587,7 +1587,7 @@ Grouped by `tags`, which every line holds in common — a line about two things 
 
 ### From Every autocatalytic network contains one of five kinds of minimal autocatalytic core
 
-- [THEORY-2498](../record/theory.d/THEORY-2498.md) — Every autocatalytic network contains one of five kinds of minimal autocatalytic core *(Proposed)*
+- [THEORY-2498](../record/theory.d/THEORY-2498.md) — Every autocatalytic network contains one of five kinds of minimal autocatalytic core *(Active)*
   - [THEORY-2631](../record/theory.d/THEORY-2631.md) — Minimal autocatalytic motifs are strongly connected cycles of five types, and their survival depends on rates and type *(Proposed)*
 
 ### From In reaction networks, the species sets that can go extinct together are autocatalytic
@@ -1667,7 +1667,7 @@ Grouped by `tags`, which every line holds in common — a line about two things 
 ### From Information is disparity, meaning is transduction
 
 - [THEORY-1276](../record/theory.d/THEORY-1276.md) — Information is disparity, meaning is transduction *(Active)*
-  - [THEORY-1534](../record/theory.d/THEORY-1534.md) — Information is disparity, not a signal *(Proposed)*
+  - [THEORY-1534](../record/theory.d/THEORY-1534.md) — Information is disparity, not a signal *(Active)*
 
 ### From Affect is a felt shift in capacity to act
 
@@ -1863,7 +1863,7 @@ Grouped by `tags`, which every line holds in common — a line about two things 
 ### From Dissipative solitons are single attractors
 
 - [THEORY-1504](../record/theory.d/THEORY-1504.md) — Dissipative solitons are single attractors *(Active)*
-  - [THEORY-1548](../record/theory.d/THEORY-1548.md) — Dissipative solitons are attractors, not families *(Proposed)*
+  - [THEORY-1548](../record/theory.d/THEORY-1548.md) — Dissipative solitons are attractors, not families *(Active)*
 
 ### From Controlled ventilation weakens the diaphragm
 
@@ -1902,7 +1902,7 @@ Grouped by `tags`, which every line holds in common — a line about two things 
 
 ### From Every autocatalytic network contains one of five kinds of minimal autocatalytic core
 
-- [THEORY-2498](../record/theory.d/THEORY-2498.md) — Every autocatalytic network contains one of five kinds of minimal autocatalytic core *(Proposed)*
+- [THEORY-2498](../record/theory.d/THEORY-2498.md) — Every autocatalytic network contains one of five kinds of minimal autocatalytic core *(Active)*
   - [THEORY-2631](../record/theory.d/THEORY-2631.md) — Minimal autocatalytic motifs are strongly connected cycles of five types, and their survival depends on rates and type *(Proposed)*
 
 ### From In reaction networks, the species sets that can go extinct together are autocatalytic
@@ -2138,7 +2138,7 @@ Grouped by `tags`, which every line holds in common — a line about two things 
 
 ### From Meaning works through recognized intention
 
-- [THEORY-444](../record/theory.d/THEORY-444.md) — Meaning works through recognized intention *(Proposed)*
+- [THEORY-444](../record/theory.d/THEORY-444.md) — Meaning works through recognized intention *(Active)*
   - [THEORY-511](../record/theory.d/THEORY-511.md) — Non-conventional illocutions are overt intentions *(Proposed)*
 
 ## philosophy-of-mathematics
@@ -2201,7 +2201,7 @@ Grouped by `tags`, which every line holds in common — a line about two things 
 
 ### From AI misalignment is incomplete contracting, which humans complete with external normative structure
 
-- [THEORY-2403](../record/theory.d/THEORY-2403.md) — AI misalignment is incomplete contracting, which humans complete with external normative structure *(Proposed)*
+- [THEORY-2403](../record/theory.d/THEORY-2403.md) — AI misalignment is incomplete contracting, which humans complete with external normative structure *(Active)*
   - [THEORY-2577](../record/theory.d/THEORY-2577.md) — AI agents are aligned by taking part in a dynamic normative order, not by encoding its values *(Proposed)*
 
 ### From Sufficiently advanced goal-seeking systems tend, unless counteracted, toward basic drives of self-improvement, rationality, goal preservation, self-protection and resource acquisition
@@ -2220,7 +2220,7 @@ Grouped by `tags`, which every line holds in common — a line about two things 
 
 ### From Meaning works through recognized intention
 
-- [THEORY-444](../record/theory.d/THEORY-444.md) — Meaning works through recognized intention *(Proposed)*
+- [THEORY-444](../record/theory.d/THEORY-444.md) — Meaning works through recognized intention *(Active)*
   - [THEORY-511](../record/theory.d/THEORY-511.md) — Non-conventional illocutions are overt intentions *(Proposed)*
 
 ## probabilistic-modeling

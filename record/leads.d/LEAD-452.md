@@ -1,5 +1,8 @@
 ---
+number: 452
 status: Open
+formerly:
+- LEAD-tmp0uka6
 title: 'When a lawful copy is found, read Simondon''s own text on information as disparity'
 version: 1
 stage: idea
@@ -26,7 +29,7 @@ summary: >-
   of 2026-12-08, 192353).
 ---
 
-# LEAD-tmp0uka6: When a lawful copy is found, read Simondon's own text on information as disparity
+# LEAD-452: When a lawful copy is found, read Simondon's own text on information as disparity
 
 ## The plan
 

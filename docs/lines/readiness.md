@@ -14,9 +14,9 @@ what it takes to keep, reach and pay for capacities whose value lies in rare cir
 
 | scheme | in force | Proposed | retired | other | total |
 |---|---|---|---|---|---|
-| CLAIM | 63 | 36 | 1 | 0 | 100 |
+| CLAIM | 65 | 34 | 1 | 0 | 100 |
 | QUESTION | 22 | 0 | 0 | 2 | 24 |
-| TERM | 8 | 10 | 0 | 0 | 18 |
+| TERM | 11 | 7 | 0 | 0 | 18 |
 | CASE | 17 | 6 | 0 | 0 | 23 |
 | ARG | 3 | 2 | 2 | 0 | 7 |
 | LEAD | 25 | 0 | 0 | 1 | 26 |
@@ -73,7 +73,7 @@ luria's pending report counts.
 - [CLAIM-679](../../record/claims.d/CLAIM-679.md) — Cutting slack to need freezes the configuration *(Active)*: 7 rest on it, demonstrated
 - [CLAIM-1004](../../record/claims.d/CLAIM-1004.md) — Persisted perspectives as nucleation sites *(Active)*: 6 rest on it, interpretive
 - [CLAIM-1087](../../record/claims.d/CLAIM-1087.md) — Co-adapting standard converges to no target *(Active)*: 6 rest on it, demonstrated
-- [TERM-167](../../record/terms.d/TERM-167.md) — reorganization viability kernel *(Proposed)*: 6 rest on it
+- [TERM-167](../../record/terms.d/TERM-167.md) — reorganization viability kernel *(Active)*: 6 rest on it
 - [CLAIM-577](../../record/claims.d/CLAIM-577.md) — Last-peak budgeting shrinks what is reachable *(Active)*: 5 rest on it, demonstrated
 - [CLAIM-1148](../../record/claims.d/CLAIM-1148.md) — Maintained nuclei shorten time to response *(Active)*: 5 rest on it, interpretive
 - [CLAIM-1246](../../record/claims.d/CLAIM-1246.md) — Irreversibility gives waiting an option value *(Active)*: 5 rest on it, demonstrated
@@ -88,11 +88,11 @@ luria's pending report counts.
 - [CLAIM-1012](../../record/claims.d/CLAIM-1012.md) — Hardest queries are not good governance *(Active)*: 3 rest on it, interpretive
 - [CLAIM-1256](../../record/claims.d/CLAIM-1256.md) — Over-reliable providers lower resilience *(Active)*: 3 rest on it, interpretive
 - [CLAIM-1755](../../record/claims.d/CLAIM-1755.md) — Predicting how an inquiry moves under an acquisition is predicting the effect of an intervention *(Proposed)*: 3 rest on it, interpretive
-- [TERM-164](../../record/terms.d/TERM-164.md) — destructive lock-in *(Proposed)*: 3 rest on it
+- [TERM-164](../../record/terms.d/TERM-164.md) — destructive lock-in *(Active)*: 3 rest on it
 - [CASE-213](../../record/cases.d/CASE-213.md) — Provisional dispatch and cancellation *(Active)*: 3 rest on it
 - [CASE-343](../../record/cases.d/CASE-343.md) — Maintenance-funding loop with decoupling *(Active)*: 3 rest on it
 
-Promotion candidates (Proposed, 5 or more rest on it): [TERM-167](../../record/terms.d/TERM-167.md), [TERM-242](../../record/terms.d/TERM-242.md).
+Promotion candidates (Proposed, 5 or more rest on it): [TERM-242](../../record/terms.d/TERM-242.md).
 
 ## Derived but not yet adopted
 
@@ -295,6 +295,7 @@ lines.
 - [CLAIM-1038](../../record/claims.d/CLAIM-1038.md), Active (interpretive, thesis, [ADR-085](../../record/decisions.d/ADR-085.md)), 1 rest on it: Diversity tracks richness via independent routes [bears_on [QUESTION-395](../../record/questions.d/QUESTION-395.md); complements [CLAIM-1002](../../record/claims.d/CLAIM-1002.md), [CLAIM-1177](../../record/claims.d/CLAIM-1177.md)] (also: realizability, distributed-agency)
 - [CLAIM-1099](../../record/claims.d/CLAIM-1099.md), Active (demonstrated, counter, [ADR-085](../../record/decisions.d/ADR-085.md)), 1 rest on it: Redesign lowers the reserve, rarely replaces it [rests_on [CLAIM-571](../../record/claims.d/CLAIM-571.md), [CLAIM-577](../../record/claims.d/CLAIM-577.md), [CLAIM-679](../../record/claims.d/CLAIM-679.md); objects_to [CLAIM-1093](../../record/claims.d/CLAIM-1093.md)] (also: realizability)
 - [CLAIM-1198](../../record/claims.d/CLAIM-1198.md), Active (interpretive, thesis), 1 rest on it: Conserve capabilities, not current performers [rests_on [CLAIM-556](../../record/claims.d/CLAIM-556.md)] (also: dependence-and-domination, distributed-agency)
+- [CLAIM-1259](../../record/claims.d/CLAIM-1259.md), Active (interpretive, thesis, [ADR-085](../../record/decisions.d/ADR-085.md)), 1 rest on it: Rarer capabilities are lost sooner [rests_on [CLAIM-921](../../record/claims.d/CLAIM-921.md); grounds [CASE-343](../../record/cases.d/CASE-343.md); bears_on [QUESTION-386](../../record/questions.d/QUESTION-386.md)] (also: formal-apparatus)
 - [CLAIM-1288](../../record/claims.d/CLAIM-1288.md), Active (interpretive, thesis), 1 rest on it: Reactive work can consume transformative capacity [grounds [LIT-3202](../../record/literature.d/LIT-3202.md), [LIT-3222](../../record/literature.d/LIT-3222.md); complements [CLAIM-1542](../../record/claims.d/CLAIM-1542.md), [CLAIM-571](../../record/claims.d/CLAIM-571.md), [CLAIM-700](../../record/claims.d/CLAIM-700.md), [CLAIM-921](../../record/claims.d/CLAIM-921.md)] (also: dependence-and-domination)
 - [CLAIM-1561](../../record/claims.d/CLAIM-1561.md), Active (interpretive, thesis), 1 rest on it: Suppressing what members say can end in losing what they can know, which lifting the suppression does not restore [complements [CLAIM-569](../../record/claims.d/CLAIM-569.md), [CLAIM-757](../../record/claims.d/CLAIM-757.md)] (also: self-correction, distributed-agency, will-organization)
 - [CLAIM-559](../../record/claims.d/CLAIM-559.md), Active (demonstrated, thesis, [ADR-085](../../record/decisions.d/ADR-085.md)), 0 rest on it: Activate-then-cancel can both be optimal [rests_on [CLAIM-561](../../record/claims.d/CLAIM-561.md); uses [TERM-109](../../record/terms.d/TERM-109.md); bears_on [QUESTION-394](../../record/questions.d/QUESTION-394.md)] (also: formal-apparatus)
@@ -306,6 +307,7 @@ lines.
 - [CLAIM-757](../../record/claims.d/CLAIM-757.md), Active (interpretive, thesis), 0 rest on it: Relief's deadline turns on how capacity is lost [rests_on [CLAIM-758](../../record/claims.d/CLAIM-758.md); bears_on [QUESTION-495](../../record/questions.d/QUESTION-495.md); complements [CLAIM-1561](../../record/claims.d/CLAIM-1561.md)] (also: learned-structure, realizability)
 - [CLAIM-878](../../record/claims.d/CLAIM-878.md), Active (demonstrated, thesis, [ADR-085](../../record/decisions.d/ADR-085.md)), 0 rest on it: Peak budgets favour provisional dispatch [rests_on [CLAIM-577](../../record/claims.d/CLAIM-577.md); grounds [CASE-315](../../record/cases.d/CASE-315.md); uses [TERM-109](../../record/terms.d/TERM-109.md); bears_on [QUESTION-386](../../record/questions.d/QUESTION-386.md), [QUESTION-394](../../record/questions.d/QUESTION-394.md); complements [CLAIM-561](../../record/claims.d/CLAIM-561.md), [CLAIM-921](../../record/claims.d/CLAIM-921.md)] (also: formal-apparatus)
 - [CLAIM-922](../../record/claims.d/CLAIM-922.md), Active (demonstrated, thesis), 0 rest on it: Staging creates reachability only if disconnected [rests_on [CLAIM-571](../../record/claims.d/CLAIM-571.md); grounds [CASE-345](../../record/cases.d/CASE-345.md); uses [TERM-115](../../record/terms.d/TERM-115.md); bears_on [QUESTION-392](../../record/questions.d/QUESTION-392.md); complements [CLAIM-1114](../../record/claims.d/CLAIM-1114.md), [CLAIM-568](../../record/claims.d/CLAIM-568.md)] (also: realizability)
+- [CLAIM-1060](../../record/claims.d/CLAIM-1060.md), Active (interpretive, thesis), 0 rest on it: Governance allocates resources across time (also: realizability, governing-possibility)
 - [CLAIM-1093](../../record/claims.d/CLAIM-1093.md), Active (interpretive, thesis, [ADR-085](../../record/decisions.d/ADR-085.md)), 0 rest on it: Reserve and redesign are complementary [rests_on [CLAIM-571](../../record/claims.d/CLAIM-571.md), [CLAIM-577](../../record/claims.d/CLAIM-577.md); bears_on [QUESTION-395](../../record/questions.d/QUESTION-395.md)] (also: realizability)
 - [CLAIM-1137](../../record/claims.d/CLAIM-1137.md), Active (demonstrated, thesis), 0 rest on it: Adaptation speed times passed noise is constant [uses [TERM-115](../../record/terms.d/TERM-115.md)] (also: realizability, governing-possibility)
 - [CLAIM-1177](../../record/claims.d/CLAIM-1177.md), Active (interpretive, thesis), 0 rest on it: Adaptive governance maintains an inquiry ecology [rests_on [CLAIM-1002](../../record/claims.d/CLAIM-1002.md), [CLAIM-1004](../../record/claims.d/CLAIM-1004.md), [CLAIM-1148](../../record/claims.d/CLAIM-1148.md); complements [CLAIM-1038](../../record/claims.d/CLAIM-1038.md)] (also: learning-and-inquiry, distributed-agency, governing-possibility)
@@ -320,7 +322,6 @@ lines.
 - [CLAIM-1755](../../record/claims.d/CLAIM-1755.md), Proposed (interpretive, thesis), 3 rest on it: Predicting how an inquiry moves under an acquisition is predicting the effect of an intervention [bears_on [QUESTION-558](../../record/questions.d/QUESTION-558.md), [QUESTION-575](../../record/questions.d/QUESTION-575.md); complements [CLAIM-1575](../../record/claims.d/CLAIM-1575.md)] (also: learning-and-inquiry)
 - [CLAIM-1853](../../record/claims.d/CLAIM-1853.md), Proposed (interpretive, thesis), 2 rest on it: Resolution is several resolutions, observational, representational, evaluative, transformational, developmental and temporal, which need not develop together (also: learning-and-inquiry)
 - [CLAIM-1895](../../record/claims.d/CLAIM-1895.md), Proposed (interpretive, thesis, [ADR-085](../../record/decisions.d/ADR-085.md)), 2 rest on it: Incremental reform is viable only while the capability to reform is reproduced [rests_on [CLAIM-1246](../../record/claims.d/CLAIM-1246.md), [CLAIM-679](../../record/claims.d/CLAIM-679.md); uses [TERM-106](../../record/terms.d/TERM-106.md), [TERM-167](../../record/terms.d/TERM-167.md); answers [QUESTION-597](../../record/questions.d/QUESTION-597.md); complements [CLAIM-1878](../../record/claims.d/CLAIM-1878.md)] (also: dependence-and-domination, self-correction)
-- [CLAIM-1259](../../record/claims.d/CLAIM-1259.md), Proposed (interpretive, thesis, [ADR-085](../../record/decisions.d/ADR-085.md)), 1 rest on it: Rarer capabilities are lost sooner [rests_on [CLAIM-921](../../record/claims.d/CLAIM-921.md); grounds [CASE-343](../../record/cases.d/CASE-343.md); bears_on [QUESTION-386](../../record/questions.d/QUESTION-386.md)] (also: formal-apparatus)
 - [CLAIM-1526](../../record/claims.d/CLAIM-1526.md), Proposed (demonstrated, thesis), 1 rest on it: The toy model of mutual production–consumption decay has no trap: its long-run capacity is set by independent maintenance alone (also: formal-apparatus, learning-and-inquiry)
 - [CLAIM-1534](../../record/claims.d/CLAIM-1534.md), Proposed (demonstrated, thesis), 1 rest on it: Under a fixed review budget, more submissions let through more inadequate work, by volume, quality and congestion together (also: scholarly-publishing)
 - [CLAIM-1576](../../record/claims.d/CLAIM-1576.md), Proposed (interpretive, thesis), 1 rest on it: Reachable questions split the two readings of intelligence [rests_on [CLAIM-1575](../../record/claims.d/CLAIM-1575.md); bears_on [QUESTION-558](../../record/questions.d/QUESTION-558.md); complements [CLAIM-1574](../../record/claims.d/CLAIM-1574.md), [CLAIM-1577](../../record/claims.d/CLAIM-1577.md)] (also: learning-and-inquiry)
@@ -331,7 +332,6 @@ lines.
 - [CLAIM-1823](../../record/claims.d/CLAIM-1823.md), Proposed (interpretive, thesis), 1 rest on it: A learner cannot repeat an intervention on its own development, so its developmental model is identified only through assumptions linking its states [rests_on [CLAIM-1755](../../record/claims.d/CLAIM-1755.md); bears_on [QUESTION-575](../../record/questions.d/QUESTION-575.md)] (also: learning-and-inquiry)
 - [CLAIM-584](../../record/claims.d/CLAIM-584.md), Proposed (interpretive, disclaimed, [ADR-085](../../record/decisions.d/ADR-085.md)), 0 rest on it: Unused specialized capability is wasteful [bears_on [QUESTION-386](../../record/questions.d/QUESTION-386.md), [QUESTION-395](../../record/questions.d/QUESTION-395.md)]
 - [CLAIM-1050](../../record/claims.d/CLAIM-1050.md), Proposed (demonstrated, thesis), 0 rest on it: Weak anchoring shows compliance before adequacy [rests_on [CLAIM-1087](../../record/claims.d/CLAIM-1087.md)] (also: formal-apparatus, gamed-evaluators)
-- [CLAIM-1060](../../record/claims.d/CLAIM-1060.md), Proposed (interpretive, thesis), 0 rest on it: Governance allocates resources across time (also: realizability, governing-possibility)
 - [CLAIM-1073](../../record/claims.d/CLAIM-1073.md), Proposed (interpretive, thesis, [ADR-085](../../record/decisions.d/ADR-085.md)), 0 rest on it: Questioning and answering are exchanged roles [bears_on [QUESTION-524](../../record/questions.d/QUESTION-524.md); complements [CLAIM-1031](../../record/claims.d/CLAIM-1031.md)] (also: distributed-agency, learning-and-inquiry)
 - [CLAIM-1195](../../record/claims.d/CLAIM-1195.md), Proposed (demonstrated, thesis), 0 rest on it: Holding a nucleus costs decay times level [rests_on [CLAIM-1148](../../record/claims.d/CLAIM-1148.md); complements [CLAIM-921](../../record/claims.d/CLAIM-921.md)] (also: learning-and-inquiry, transient-support)
 - [CLAIM-1378](../../record/claims.d/CLAIM-1378.md), Proposed (interpretive, thesis), 0 rest on it: A collective can want a transition and lack the readiness for it [complements [CLAIM-577](../../record/claims.d/CLAIM-577.md)] (also: distributed-agency, dependence-and-domination)
@@ -387,18 +387,18 @@ lines.
 - [TERM-108](../../record/terms.d/TERM-108.md), Active, 18 rest on it: proxy objective [draws_on [THEORY-1384](../../record/theory.d/THEORY-1384.md)]
 - [TERM-106](../../record/terms.d/TERM-106.md), Active, 13 rest on it: reconfiguration slack [refines [TERM-107](../../record/terms.d/TERM-107.md)]
 - [TERM-115](../../record/terms.d/TERM-115.md), Active, 10 rest on it: scenario-conditioned readiness [complements [TERM-163](../../record/terms.d/TERM-163.md), [TERM-167](../../record/terms.d/TERM-167.md)] (also: governing-possibility)
+- [TERM-167](../../record/terms.d/TERM-167.md), Active, 6 rest on it: reorganization viability kernel [complements [TERM-115](../../record/terms.d/TERM-115.md), [TERM-163](../../record/terms.d/TERM-163.md)] (also: realizability, governing-possibility)
 - [TERM-109](../../record/terms.d/TERM-109.md), Active, 4 rest on it: provisional commitment
+- [TERM-164](../../record/terms.d/TERM-164.md), Active, 3 rest on it: destructive lock-in (also: realizability, governing-possibility)
 - [TERM-110](../../record/terms.d/TERM-110.md), Active, 2 rest on it: ratchet effect [draws_on [THEORY-1378](../../record/theory.d/THEORY-1378.md)]
 - [TERM-107](../../record/terms.d/TERM-107.md), Active, 0 rest on it: organizational slack [draws_on [THEORY-1401](../../record/theory.d/THEORY-1401.md), [THEORY-1416](../../record/theory.d/THEORY-1416.md), [THEORY-1421](../../record/theory.d/THEORY-1421.md)]
+- [TERM-163](../../record/terms.d/TERM-163.md), Active, 0 rest on it: adaptive inquiry readiness [complements [TERM-115](../../record/terms.d/TERM-115.md), [TERM-167](../../record/terms.d/TERM-167.md), [TERM-178](../../record/terms.d/TERM-178.md)] (also: learning-and-inquiry)
 - [TERM-178](../../record/terms.d/TERM-178.md), Active, 0 rest on it: constitutional regeneration [complements [TERM-163](../../record/terms.d/TERM-163.md)] (also: rightful-power)
-- [TERM-167](../../record/terms.d/TERM-167.md), Proposed, 6 rest on it: reorganization viability kernel [complements [TERM-115](../../record/terms.d/TERM-115.md), [TERM-163](../../record/terms.d/TERM-163.md)] (also: realizability, governing-possibility)
 - [TERM-242](../../record/terms.d/TERM-242.md), Proposed, 5 rest on it: developmental preconditioning (also: learning-and-inquiry, learned-structure)
-- [TERM-164](../../record/terms.d/TERM-164.md), Proposed, 3 rest on it: destructive lock-in (also: realizability, governing-possibility)
 - [TERM-226](../../record/terms.d/TERM-226.md), Proposed, 1 rest on it: developmental acquisition function (also: learning-and-inquiry)
 - [TERM-238](../../record/terms.d/TERM-238.md), Proposed, 1 rest on it: developmental causal resolution (also: learning-and-inquiry)
 - [TERM-112](../../record/terms.d/TERM-112.md), Proposed, 0 rest on it: unit of last resort [draws_on [THEORY-1394](../../record/theory.d/THEORY-1394.md)]
 - [TERM-113](../../record/terms.d/TERM-113.md), Proposed, 0 rest on it: coverage [draws_on [THEORY-1396](../../record/theory.d/THEORY-1396.md)]
-- [TERM-163](../../record/terms.d/TERM-163.md), Proposed, 0 rest on it: adaptive inquiry readiness [complements [TERM-115](../../record/terms.d/TERM-115.md), [TERM-167](../../record/terms.d/TERM-167.md), [TERM-178](../../record/terms.d/TERM-178.md)] (also: learning-and-inquiry)
 - [TERM-232](../../record/terms.d/TERM-232.md), Proposed, 0 rest on it: developmental response surface (also: learning-and-inquiry)
 - [TERM-240](../../record/terms.d/TERM-240.md), Proposed, 0 rest on it: temporality (also: governing-possibility)
 
@@ -477,7 +477,7 @@ are kept as they are.
 - [SYNTHESIS-031](../../record/syntheses.d/SYNTHESIS-031.md) — Readiness: two accounts meeting at budget rules *(Proposed)*: the line's own, last revised 2026-11-23
 - [SYNTHESIS-112](../../record/syntheses.d/SYNTHESIS-112.md) — Forming, keeping and moving into a capacity differ *(Proposed)*: filed under learning-and-inquiry, last revised 2026-11-20
 - [SYNTHESIS-113](../../record/syntheses.d/SYNTHESIS-113.md) — Kept capacities decay unseen without tests *(Proposed)*: filed under learning-and-inquiry, last revised 2026-11-20
-- [SYNTHESIS-122](../../record/syntheses.d/SYNTHESIS-122.md) — First Contact RL exchange: the self thesis mapped *(Proposed)*: filed under distributed-agency, last revised 2026-11-23
+- [SYNTHESIS-122](../../record/syntheses.d/SYNTHESIS-122.md) — First Contact RL exchange: the self thesis mapped *(Current)*: filed under distributed-agency, last revised 2026-11-23
 - [SYNTHESIS-124](../../record/syntheses.d/SYNTHESIS-124.md) — Use-based budgets keep routes only if drilled *(Proposed)*: the line's own, last revised 2026-11-23
 - [SYNTHESIS-125](../../record/syntheses.d/SYNTHESIS-125.md) — Memes, Contracts exchange: norms from reliance *(Proposed)*: filed under distributed-agency, last revised 2026-11-25
 

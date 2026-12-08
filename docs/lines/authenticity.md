@@ -130,6 +130,6 @@ lines.
 SYNTHESIS entries touching the line. Under [ADR-162](../../record/decisions.d/ADR-162.md) a line needs none; these
 are kept as they are.
 
-- [SYNTHESIS-023](../../record/syntheses.d/SYNTHESIS-023.md) — Authenticity, deferred, gains non-domination *(Proposed)*: the line's own, last revised 2026-11-10
+- [SYNTHESIS-023](../../record/syntheses.d/SYNTHESIS-023.md) — Authenticity, deferred, gains non-domination *(Current)*: the line's own, last revised 2026-11-10
 
 The line's chains of support are in `docs/argument-lines.md`.

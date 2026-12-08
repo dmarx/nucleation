@@ -82,7 +82,7 @@
 ## From Implicit contracts can't be read off behaviour
 
 - [CLAIM-1219](../record/claims.d/CLAIM-1219.md) — Implicit contracts can't be read off behaviour *(Superseded)*
-  - [CLAIM-1270](../record/claims.d/CLAIM-1270.md) — Process contracts hide in ordinary behaviour *(Proposed)*
+  - [CLAIM-1270](../record/claims.d/CLAIM-1270.md) — Process contracts hide in ordinary behaviour *(Active)*
 
 ## From A feed's memory is provenance, not cache
 

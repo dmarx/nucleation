@@ -1,5 +1,8 @@
 ---
+number: 455
 status: Open
+formerly:
+- LEAD-tmp5wtcv
 title: 'Read a standard treatment of kinks and topological solitons, beyond BPS solitons at critical couplings'
 version: 1
 stage: idea
@@ -24,7 +27,7 @@ summary: >-
   [LEAD-092](LEAD-092.md) is generic and does not name it.
 ---
 
-# LEAD-tmp5wtcv: Read a standard treatment of kinks and topological solitons, beyond BPS solitons at critical couplings
+# LEAD-455: Read a standard treatment of kinks and topological solitons, beyond BPS solitons at critical couplings
 
 ## The plan
 

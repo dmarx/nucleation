@@ -10,7 +10,14 @@ purpose: >-
   Read one shard of a promotion review (the promotion-review skill): the
   Proposed entries a manuscript cites, pre-sorted by script, and return a
   verdict on each, promote or leave, with the reason. Read-only.
-used: []
+used:
+- date: '2026-12-08'
+  pr: https://github.com/dmarx/nucleation/pull/1063
+  outcome: >-
+    Three shards (165, 145, 47 rows) read in full; 84 promote, 10 after a
+    correction, 65 conditional on premises, 5 answers held for Open
+    questions, 194 leave. Conditional verdicts needed cross-shard
+    resolution by the lead; no flaw in the brief shown.
 ---
 
 # Brief: a promotion review, one shard

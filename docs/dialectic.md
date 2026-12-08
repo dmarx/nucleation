@@ -320,12 +320,12 @@ so an open objection is a counter still Proposed ([ADR-032](../record/decisions.
 ## From Recurrence triggers persistence
 
 - [CLAIM-176](../record/claims.d/CLAIM-176.md) — Recurrence triggers persistence *(thesis, Proposed)*
-  - [CLAIM-181](../record/claims.d/CLAIM-181.md) — Record fixes the grammar, not the shape *(counter, Proposed)*
+  - [CLAIM-181](../record/claims.d/CLAIM-181.md) — Record fixes the grammar, not the shape *(counter, Active)*
     - [CLAIM-419](../record/claims.d/CLAIM-419.md) — Ungrammatical moves amend the grammar *(counter, Active)*
 
 ## From A manuscript is a view over the argument
 
-- [CLAIM-178](../record/claims.d/CLAIM-178.md) — A manuscript is a view over the argument *(thesis, Proposed)*
+- [CLAIM-178](../record/claims.d/CLAIM-178.md) — A manuscript is a view over the argument *(thesis, Active)*
   - [CLAIM-181](../record/claims.d/CLAIM-181.md) — Record fixes the grammar, not the shape, its thread above
 
 ## From Drift is retrieval failure beyond a distance
@@ -387,7 +387,7 @@ so an open objection is a counter still Proposed ([ADR-032](../record/decisions.
 
 ## From Records of justification widen sufficiency
 
-- [CLAIM-295](../record/claims.d/CLAIM-295.md) — Records of justification widen sufficiency *(thesis, Proposed)*
+- [CLAIM-295](../record/claims.d/CLAIM-295.md) — Records of justification widen sufficiency *(thesis, Active)*
   - [CLAIM-293](../record/claims.d/CLAIM-293.md) — Support topology does not fix revision *(granted, Active)*
 
 ## From Retrieval can turn framings into premises
@@ -525,17 +525,17 @@ so an open objection is a counter still Proposed ([ADR-032](../record/decisions.
 
 ## From History is a further relatum of judgment
 
-- [CLAIM-608](../record/claims.d/CLAIM-608.md) — History is a further relatum of judgment *(thesis, Proposed)*
+- [CLAIM-608](../record/claims.d/CLAIM-608.md) — History is a further relatum of judgment *(thesis, Active)*
   - [CLAIM-512](../record/claims.d/CLAIM-512.md) — Dilemma against the diachronic thesis, its thread above
 
 ## From Reproducing non-legibility is a further wrong
 
-- [CLAIM-614](../record/claims.d/CLAIM-614.md) — Reproducing non-legibility is a further wrong *(thesis, Proposed)*
+- [CLAIM-614](../record/claims.d/CLAIM-614.md) — Reproducing non-legibility is a further wrong *(thesis, Active)*
   - [CLAIM-1184](../record/claims.d/CLAIM-1184.md) — Standing matters only through harm *(counter, Proposed)*
 
 ## From A second-order duty of answerability
 
-- [CLAIM-624](../record/claims.d/CLAIM-624.md) — A second-order duty of answerability *(thesis, Proposed)*
+- [CLAIM-624](../record/claims.d/CLAIM-624.md) — A second-order duty of answerability *(thesis, Active)*
   - [CLAIM-1954](../record/claims.d/CLAIM-1954.md) — Occlusion and blocked uptake can occur without a regime reproducing itself through its success *(thesis, Active)* — through [ARG-071](../record/arguments.d/ARG-071.md)
 
 ## From Bickhard gives debugging an endogenous norm
@@ -560,7 +560,7 @@ so an open objection is a counter still Proposed ([ADR-032](../record/decisions.
 
 ## From Removing friction can remove interruptibility
 
-- [CLAIM-710](../record/claims.d/CLAIM-710.md) — Removing friction can remove interruptibility *(thesis, Proposed)*
+- [CLAIM-710](../record/claims.d/CLAIM-710.md) — Removing friction can remove interruptibility *(thesis, Active)*
   - [CLAIM-711](../record/claims.d/CLAIM-711.md) — Frictionless processes can be interruptible *(counter, Proposed)*
 
 ## From Residual control leaves terms at discretion
@@ -571,23 +571,23 @@ so an open objection is a counter still Proposed ([ADR-032](../record/decisions.
 ## From Comply, support, establish: three duties
 
 - [CLAIM-729](../record/claims.d/CLAIM-729.md) — Comply, support, establish: three duties *(thesis, Proposed)*
-  - [CLAIM-752](../record/claims.d/CLAIM-752.md) — Comply and support may be one duty *(counter, Proposed)*
+  - [CLAIM-752](../record/claims.d/CLAIM-752.md) — Comply and support may be one duty *(counter, Active)*
 
 ## From Blameless review's trace stops at its governor
 
 - [CLAIM-750](../record/claims.d/CLAIM-750.md) — Blameless review's trace stops at its governor *(thesis, Proposed)*
-  - [CLAIM-1062](../record/claims.d/CLAIM-1062.md) — One postmortem is the wrong unit *(counter, Proposed)*
+  - [CLAIM-1062](../record/claims.d/CLAIM-1062.md) — One postmortem is the wrong unit *(counter, Active)*
 
 ## From Forgetting and anchoring are one contraction
 
 - [CLAIM-772](../record/claims.d/CLAIM-772.md) — Forgetting and anchoring are one contraction *(thesis, Proposed)*
-  - [CLAIM-789](../record/claims.d/CLAIM-789.md) — Exact copying conserves staleness *(counter, Proposed)*
+  - [CLAIM-789](../record/claims.d/CLAIM-789.md) — Exact copying conserves staleness *(counter, Active)*
   - [CLAIM-793](../record/claims.d/CLAIM-793.md) — Re-reading settles at a fixed offset *(counter, Proposed)*
 
 ## From An entry's local freedoms narrow like a prior
 
 - [CLAIM-778](../record/claims.d/CLAIM-778.md) — An entry's local freedoms narrow like a prior *(thesis, Proposed)*
-  - [CLAIM-864](../record/claims.d/CLAIM-864.md) — Cited claims are revised more, not less *(counter, Proposed)*
+  - [CLAIM-864](../record/claims.d/CLAIM-864.md) — Cited claims are revised more, not less *(counter, Active)*
 
 ## From Rich-get-richer and criticality: opposite routes
 
@@ -637,7 +637,7 @@ so an open objection is a counter still Proposed ([ADR-032](../record/decisions.
 
 ## From Bare arrangements add no constituent duties
 
-- [CLAIM-960](../record/claims.d/CLAIM-960.md) — Bare arrangements add no constituent duties *(thesis, Proposed)*
+- [CLAIM-960](../record/claims.d/CLAIM-960.md) — Bare arrangements add no constituent duties *(thesis, Active)*
   - [CLAIM-959](../record/claims.d/CLAIM-959.md) — Thick membership can ground associative duties *(supposed, Proposed)*
 
 ## From Choice point unpassable from dynamics alone
@@ -760,7 +760,7 @@ so an open objection is a counter still Proposed ([ADR-032](../record/decisions.
 ## From Regulations operationalize demand specifications
 
 - [CLAIM-1201](../record/claims.d/CLAIM-1201.md) — Regulations operationalize demand specifications *(thesis, Active)*
-  - [CLAIM-1108](../record/claims.d/CLAIM-1108.md) — No optimum until commitments are declared *(counter, Proposed)*
+  - [CLAIM-1108](../record/claims.d/CLAIM-1108.md) — No optimum until commitments are declared *(counter, Active)*
 
 ## From Virality and generativity come apart
 
@@ -780,17 +780,17 @@ so an open objection is a counter still Proposed ([ADR-032](../record/decisions.
 ## From Preservationism mistakes endurance for adequacy
 
 - [CLAIM-1294](../record/claims.d/CLAIM-1294.md) — Preservationism mistakes endurance for adequacy *(thesis, Proposed)*
-  - [CLAIM-1266](../record/claims.d/CLAIM-1266.md) — Conservatism is a presumption under uncertainty *(counter, Proposed)*
+  - [CLAIM-1266](../record/claims.d/CLAIM-1266.md) — Conservatism is a presumption under uncertainty *(counter, Active)*
 
 ## From Unitarism overreaches to conditions of correction
 
 - [CLAIM-1295](../record/claims.d/CLAIM-1295.md) — Unitarism overreaches to conditions of correction *(thesis, Proposed)*
-  - [CLAIM-1313](../record/claims.d/CLAIM-1313.md) — Unitarism rests on vesting and accountability *(counter, Proposed)*
+  - [CLAIM-1313](../record/claims.d/CLAIM-1313.md) — Unitarism rests on vesting and accountability *(counter, Active)*
 
 ## From Originalism errs in assuming exhaustiveness
 
 - [CLAIM-1315](../record/claims.d/CLAIM-1315.md) — Originalism errs in assuming exhaustiveness *(thesis, Proposed)*
-  - [CLAIM-1301](../record/claims.d/CLAIM-1301.md) — Originalism does not assume exhaustiveness *(counter, Proposed)*
+  - [CLAIM-1301](../record/claims.d/CLAIM-1301.md) — Originalism does not assume exhaustiveness *(counter, Active)*
 
 ## From Morality is not cooperation
 
@@ -804,8 +804,8 @@ so an open objection is a counter still Proposed ([ADR-032](../record/decisions.
 
 ## From Productive misunderstanding detects a distinction
 
-- [CLAIM-1329](../record/claims.d/CLAIM-1329.md) — Productive misunderstanding detects a distinction *(thesis, Proposed)*
-  - [CLAIM-1276](../record/claims.d/CLAIM-1276.md) — Unresolved misunderstanding can be productive *(counter, Proposed)*
+- [CLAIM-1329](../record/claims.d/CLAIM-1329.md) — Productive misunderstanding detects a distinction *(thesis, Active)*
+  - [CLAIM-1276](../record/claims.d/CLAIM-1276.md) — Unresolved misunderstanding can be productive *(counter, Active)*
 
 ## From Competence and valuation can sustain an interest
 
@@ -844,7 +844,7 @@ so an open objection is a counter still Proposed ([ADR-032](../record/decisions.
 ## From Performative stability is the Campbell effect with the Goodhart effect retrained away
 
 - [CLAIM-1410](../record/claims.d/CLAIM-1410.md) — Performative stability is the Campbell effect with the Goodhart effect retrained away *(thesis, Proposed)*
-  - [CLAIM-1655](../record/claims.d/CLAIM-1655.md) — A performatively stable ranking can keep its Goodhart effect *(counter, Proposed)*
+  - [CLAIM-1655](../record/claims.d/CLAIM-1655.md) — A performatively stable ranking can keep its Goodhart effect *(counter, Active)*
 
 ## From Emotion communicates affect to the grantor
 
@@ -854,11 +854,11 @@ so an open objection is a counter still Proposed ([ADR-032](../record/decisions.
 ## From Sycophancy is reflexive control of the evaluator, and reward tampering is its limit
 
 - [CLAIM-1438](../record/claims.d/CLAIM-1438.md) — Sycophancy is reflexive control of the evaluator, and reward tampering is its limit *(thesis, Proposed)*
-  - [CLAIM-1363](../record/claims.d/CLAIM-1363.md) — What generalizes to reward tampering is specification gaming, not influence over the evaluator *(counter, Proposed)*
+  - [CLAIM-1363](../record/claims.d/CLAIM-1363.md) — What generalizes to reward tampering is specification gaming, not influence over the evaluator *(counter, Active)*
 
 ## From Optimization turns pathological by eroding its evaluators
 
-- [CLAIM-1443](../record/claims.d/CLAIM-1443.md) — Optimization turns pathological by eroding its evaluators *(thesis, Proposed)*
+- [CLAIM-1443](../record/claims.d/CLAIM-1443.md) — Optimization turns pathological by eroding its evaluators *(thesis, Active)*
   - [CLAIM-1953](../record/claims.d/CLAIM-1953.md) — Cases chosen because they failed cannot show what marks a pathology *(thesis, Active)* — through [ARG-265](../record/arguments.d/ARG-265.md)
 
 ## From Sycophancy is optimization of the feelings by which raters approve
@@ -884,7 +884,7 @@ so an open objection is a counter still Proposed ([ADR-032](../record/decisions.
 ## From Questioning and answering, production and consumption, may be members of one family of reciprocal specification–realization processes
 
 - [CLAIM-1520](../record/claims.d/CLAIM-1520.md) — Questioning and answering, production and consumption, may be members of one family of reciprocal specification–realization processes *(thesis, Active)*
-  - [CLAIM-1529](../record/claims.d/CLAIM-1529.md) — The coupled relations compose into one ecology; they are not reducible to one fundamental dyad *(counter, Proposed)*
+  - [CLAIM-1529](../record/claims.d/CLAIM-1529.md) — The coupled relations compose into one ecology; they are not reducible to one fundamental dyad *(counter, Active)*
 
 ## From The discourse on alignment is myopic and overdue for a course correction
 
