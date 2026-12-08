@@ -62,10 +62,10 @@ both: rational given membership, and rational to take up membership. The wording
 
 ## Note of 2026-12-08: Rust (2025), read
 
-Background, no relation. Rust (2025), LIT-tmpli34g, read in
-NOTE-tmpnpw8t, reports (fn 11, p. 40) that Petersson (2007), LIT-tmpzn4g1,
+Background, no relation. Rust (2025), [LIT-tmpli34g](../literature.d/LIT-tmpli34g.md), read in
+[NOTE-tmpnpw8t](../notes.d/NOTE-tmpnpw8t.md), reports (fn 11, p. 40) that Petersson (2007), [LIT-tmpzn4g1](../literature.d/LIT-tmpzn4g1.md),
 bases his causal agency on Hurley's unit of activity and departs from it.
 Hurley's units carry goals; Petersson's causal agents need not: "All
 causal agents are not units of activity in Hurley's sense". Rust's
-Petersson is the 2007 paper, not the 2017 one (LIT-tmp3t2la). Rust says
+Petersson is the 2007 paper, not the 2017 one ([LIT-tmp3t2la](../literature.d/LIT-tmp3t2la.md)). Rust says
 nothing on when taking part is rational for a constituent.

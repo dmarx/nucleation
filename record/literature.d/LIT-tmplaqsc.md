@@ -2,15 +2,15 @@
 status: Deferred
 status_note: >-
   Registered 2026-12-08 as a neighbour of Sepúlveda-Pedro and Mojica 2024
-  (LIT-tmpuvl1m), whose full text was not reached; this is the theme-issue
+  ([LIT-tmpuvl1m](LIT-tmpuvl1m.md)), whose full text was not reached; this is the theme-issue
   introduction that paper appeared in. Not read: only its paragraph on
   that paper was seen, from the full text served by Europe PMC's REST
   route,
   https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11338565/fullTextXML
-  (repository's documented interface, ADR-101), HTTP 200 on 2026-12-08.
+  (repository's documented interface, [ADR-101](../decisions.d/ADR-101.md)), HTTP 200 on 2026-12-08.
   Open access, CC BY 4.0 (the XML: "Published by the Royal Society under
   the terms of the Creative Commons Attribution License"). It does not
-  stand in for LIT-tmpuvl1m: one paragraph of summary by the issue's
+  stand in for [LIT-tmpuvl1m](LIT-tmpuvl1m.md): one paragraph of summary by the issue's
   editors.
 title: 'People, places, things and communities: expanding behaviour settings theory in the twenty-first century'
 version: 1
@@ -45,7 +45,7 @@ summary: >-
   doi:10.1098/rstb.2023.0282: the introduction to the theme issue
   "People, places, things and communities: expanding behaviour settings
   theory in the twenty-first century". Not read. Its paragraph on
-  Sepúlveda-Pedro and Mojica 2024 (LIT-tmpuvl1m) says they "note how the
+  Sepúlveda-Pedro and Mojica 2024 ([LIT-tmpuvl1m](LIT-tmpuvl1m.md)) says they "note how the
   successful enactment of behaviour settings depends on a balancing of
   tensions between the demands of the setting and the needs of the
   participants", tensions that "can result in a disruption or
@@ -62,7 +62,7 @@ Marek McGann, Miranda Lucas, Cillian McHugh and Louise Barrett (2024), Philosoph
 
 ## Standing in the record
 
-Deferred. Registered as a neighbour of LIT-tmpuvl1m, whose full text was
+Deferred. Registered as a neighbour of [LIT-tmpuvl1m](LIT-tmpuvl1m.md), whose full text was
 not reached on 2026-12-08; only this introduction's paragraph on that paper
 was seen, in the section "The present issue":
 
@@ -76,6 +76,6 @@ was seen, in the section "The present issue":
 > disruption or transformation of the setting."
 
 It is the editors' summary, not the paper's argument, and grounds nothing
-about LIT-tmpuvl1m. The introduction as a whole (behaviour settings theory
+about [LIT-tmpuvl1m](LIT-tmpuvl1m.md). The introduction as a whole (behaviour settings theory
 and the challenges to building on it) is open access and readable through
 the same route.

@@ -149,48 +149,48 @@ co-constitution rather than of individual psychology.
 
 ## Bearing on the record
 
-Filed as THEORY-tmptao4j. Dated notes on each entry below.
+Filed as [THEORY-tmptao4j](../theory.d/THEORY-tmptao4j.md). Dated notes on each entry below.
 
-- **TERM-193** (affective capture): a parallel that partly qualifies. Key
+- **[TERM-193](../terms.d/TERM-193.md)** (affective capture): a parallel that partly qualifies. Key
   results 6, 9 and 13 describe organizations arranging affect that work
   "runs on", with an opaque, exhausting backside: close to persistent
   redirection. But the paper gives no independently specified concerns
   (only "self-alienating", p. 7), and key result 11 says an arrangement
   may redirect affect with no strategy behind it. Its sedimented
   habituation (key results 12, 14) fits architectural capture.
-- **CLAIM-tmpb6gpn**: background. The paper does not state it; the nearest
+- **[CLAIM-tmpb6gpn](../claims.d/CLAIM-tmpb6gpn.md)**: background. The paper does not state it; the nearest
   passages are self-alienating roles that make a team cohere (p. 7) and
   opacity of an arrangement's strategy to members (p. 9). No measure of
   capacity gained against governance lost. Working arrangements (p. 9) are
   a qualification: members are not passive.
-- **QUESTION-070**: a parallel. An arrangement "exploit[s]" relations
+- **[QUESTION-070](../questions.d/QUESTION-070.md)**: a parallel. An arrangement "exploit[s]" relations
   (p. 6) while the authors warn against reading purposes into it (p. 8):
   an effect like manipulation with no one intending it. The paper does not
   speak of manipulation or a wrong.
-- **TERM-066**: a contrast only. The paper's nearest point, who in a team
+- **[TERM-066](../terms.d/TERM-066.md)**: a contrast only. The paper's nearest point, who in a team
   is "able to resonate with others so as to influence and control group
   decisions and implicit norms?" (p. 7), is affect allocating influence,
   with no evaluation and no outside standard.
-- **CLAIM-602**: no bearing. Dispositions as "sedimented remainders"
+- **[CLAIM-602](../claims.d/CLAIM-602.md)**: no bearing. Dispositions as "sedimented remainders"
   (p. 9) fit learning by doing, but there is no supply or decay.
-- **QUESTION-259**: supports, as a description: a heterogeneous ensemble
+- **[QUESTION-259](../questions.d/QUESTION-259.md)**: supports, as a description: a heterogeneous ensemble
   reproducing its patterns through sedimented habituation, partly planned,
   partly self-arranging (key results 1, 9, 12). Nothing on the conditions
   for self-governance.
-- **QUESTION-461**: a case. Affect as what work "runs on" (p. 6) with an
+- **[QUESTION-461](../questions.d/QUESTION-461.md)**: a case. Affect as what work "runs on" (p. 6) with an
   exhausting backside (p. 9) is dependence on members' contributions; the
   paper does not address when it becomes a claim on the organization.
-- **CLAIM-1473** (affective architecture is not configuration): a
+- **[CLAIM-1473](../claims.d/CLAIM-1473.md)** (affective architecture is not configuration): a
   parallel. Sedimented habituation and role distribution are architecture
   in its sense; the paper's two planes split set-up from live dynamics,
   not configuration from architecture.
-- Background, no notes filed: THEORY-1282 and THEORY-1533 (affect as
+- Background, no notes filed: [THEORY-1282](../theory.d/THEORY-1282.md) and [THEORY-1533](../theory.d/THEORY-1533.md) (affect as
   "the felt transition of a body's power to affect and be affected"), the
-  paper's Spinozist notion (note 6); THEORY-1280 (agents as effects),
+  paper's Spinozist notion (note 6); [THEORY-1280](../theory.d/THEORY-1280.md) (agents as effects),
   parallel to individuals manifesting "secondarily as results of patterns
-  of intra-action" (p. 7); CLAIM-1488 (organizational taste), parallel to
-  "conservation devices"; CLAIM-1474; THEORY-1948 (satisfaction masking
-  exploitation), parallel to key result 13. TERM-072: the paper does not
+  of intra-action" (p. 7); [CLAIM-1488](../claims.d/CLAIM-1488.md) (organizational taste), parallel to
+  "conservation devices"; [CLAIM-1474](../claims.d/CLAIM-1474.md); [THEORY-1948](../theory.d/THEORY-1948.md) (satisfaction masking
+  exploitation), parallel to key result 13. [TERM-072](../terms.d/TERM-072.md): the paper does not
   use the term.
 
 ## Limitations

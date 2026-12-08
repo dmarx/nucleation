@@ -1,6 +1,6 @@
 ---
 status: Active
-status_note: 'Read in full 2026-12-08 (NOTE-tmpnpw8t) from the publisher''s open-access PDF (CC BY 4.0), https://journalofsocialontology.org/index.php/jso/article/download/8918/9553 (publisher). Worth reading as the one paper that applies the enactivist conditions for minimal agency to human groups, for its retentive (precedential) reading of intrinsic normativity, and for its verdicts on Dworkin''s community, corporations and the Townsend Organization. Main limit: closure in groups is read off membership robustness and asserted rather than shown, group powers are taken for granted, and the reconciliation with List and Pettit is assumed.'
+status_note: 'Read in full 2026-12-08 ([NOTE-tmpnpw8t](../notes.d/NOTE-tmpnpw8t.md)) from the publisher''s open-access PDF (CC BY 4.0), https://journalofsocialontology.org/index.php/jso/article/download/8918/9553 (publisher). Worth reading as the one paper that applies the enactivist conditions for minimal agency to human groups, for its retentive (precedential) reading of intrinsic normativity, and for its verdicts on Dworkin''s community, corporations and the Townsend Organization. Main limit: closure in groups is read off membership robustness and asserted rather than shown, group powers are taken for granted, and the reconciliation with List and Pettit is assumed.'
 title: 'Minimal Group Agency: A Bio-Social Ontology'
 version: 2
 history:
@@ -42,7 +42,7 @@ keywords: ['group agency', 'enactivism', 'normativity', 'intentionality', 'moral
 implementations: []
 summary: >-
   Joshua Rust (2025), Journal of Social Ontology 11(1), 28-62, read in full
-  in NOTE-tmpnpw8t. Rust applies Barandiaran, Rohde and Di Paolo's three
+  in [NOTE-tmpnpw8t](../notes.d/NOTE-tmpnpw8t.md). Rust applies Barandiaran, Rohde and Di Paolo's three
   conditions for minimal agency to human groups. Closure is read off
   robustness to membership change, interactional asymmetry off causal
   powers, and intrinsic normativity as "retentive": norms set by the
@@ -51,7 +51,7 @@ summary: >-
   in Dworkin's "true political community". No existing account meets all
   three conditions, and a List and Pettit account with an operationally
   closed paradigm could. Minimal agency neither requires nor yields moral
-  responsibility. Its account is THEORY-tmpxw75q. Registered from the
+  responsibility. Its account is [THEORY-tmpxw75q](../theory.d/THEORY-tmpxw75q.md). Registered from the
   exchange "Susan Hurley Themes".
 ---
 <!-- inactive-ok-file: CLAIM-174 THEORY-071 DISTINCTION-020 — Proposed; entries this reading bears on, named in its standing -->
@@ -76,9 +76,9 @@ Joshua Rust (2025), Journal of Social Ontology 11(1), 28-62.
 
 ## Standing in the record
 
-Active, read in full in NOTE-tmpnpw8t. Its account is THEORY-tmpxw75q,
-Proposed. Dated notes of 2026-12-08 record its bearing on CLAIM-174,
-THEORY-071, THEORY-1165, QUESTION-260, CLAIM-418, DISTINCTION-020,
-TERM-088, QUESTION-tmp1mwq4, LEAD-tmp2s146 and others. It quotes Petersson
-(2007), registered as LIT-tmpzn4g1, which is not the Petersson (2017) of
-LIT-tmp3t2la.
+Active, read in full in [NOTE-tmpnpw8t](../notes.d/NOTE-tmpnpw8t.md). Its account is [THEORY-tmpxw75q](../theory.d/THEORY-tmpxw75q.md),
+Proposed. Dated notes of 2026-12-08 record its bearing on [CLAIM-174](../claims.d/CLAIM-174.md),
+[THEORY-071](../theory.d/THEORY-071.md), [THEORY-1165](../theory.d/THEORY-1165.md), [QUESTION-260](../questions.d/QUESTION-260.md), [CLAIM-418](../claims.d/CLAIM-418.md), [DISTINCTION-020](../distinctions.d/DISTINCTION-020.md),
+[TERM-088](../terms.d/TERM-088.md), [QUESTION-tmp1mwq4](../questions.d/QUESTION-tmp1mwq4.md), [LEAD-tmp2s146](../leads.d/LEAD-tmp2s146.md) and others. It quotes Petersson
+(2007), registered as [LIT-tmpzn4g1](LIT-tmpzn4g1.md), which is not the Petersson (2017) of
+[LIT-tmp3t2la](LIT-tmp3t2la.md).

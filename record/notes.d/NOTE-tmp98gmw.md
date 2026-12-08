@@ -173,47 +173,47 @@ it ends up in every head, law book and manual that carries the content.
 
 ## Bearing on the record
 
-- **DISTINCTION-014** (genesis, validity, realization): qualifies. The
+- **[DISTINCTION-014](../distinctions.d/DISTINCTION-014.md)** (genesis, validity, realization): qualifies. The
   paper speaks to genesis (practice first, sedimentation, p. 11) and to
   realization, but fuses realization with existence: a norm "does not
   exist outside of a set of practices that instantiate it" (p. 10). On
   that ontology an unrealized warranted requirement is not a norm of the
   institution at all. Validity is not addressed; "normativity" lumps the
   cognitive, behavioural and moral (p. 2).
-- **TERM-229** (practical authority): a parallel. The rule "is not in the
+- **[TERM-229](../terms.d/TERM-229.md)** (practical authority): a parallel. The rule "is not in the
   traffic warden's gesture but in the coordinated activity of the system"
   (p. 11) places what settles conduct in uptake, not in the signaller; the
   passer-by's raised hand is a stop signal with no grant that is taken up.
-- **LIT-481, THEORY-414** (rules in equilibrium): a contrast with
+- **[LIT-481](../literature.d/LIT-481.md), [THEORY-414](../theory.d/THEORY-414.md)** (rules in equilibrium): a contrast with
   qualified agreement. The authors accept that coordination revolves
   around rules only if it is "of and about practices, not about contentful
   rules located in the head" (p. 16), which denies Hindriks and Guala's
   condition that players represent the equilibrium as rules. Hindriks 2013
   is a different paper, cited for the location problem.
-- **CLAIM-1284** (reliance can stabilize a norm): background. The
+- **[CLAIM-1284](../claims.d/CLAIM-1284.md)** (reliance can stabilize a norm): background. The
   paper's stability mechanisms are habit, sedimentation (pp. 11–12) and
   Aoki's self-enforcing equilibrium "that could be costly to break"
   (p. 11); it has no dependent-investment loop. The equilibrium
   explanation is one of the rivals the claim's defeater names; the paper
-  mentions it and does not test it. CLAIM-1326's persistence by reliance
+  mentions it and does not test it. [CLAIM-1326](../claims.d/CLAIM-1326.md)'s persistence by reliance
   is in the same position.
-- **LIT-1721** (León, we-identities): a parallel. Both use the socially
+- **[LIT-1721](../literature.d/LIT-1721.md)** (León, we-identities): a parallel. Both use the socially
   extended mind against an internalist account; León through second-wave
   integrationist criteria, the authors through the third wave.
-- **THEORY-1194** (Clark and Chalmers): qualifies for institutions. The
+- **[THEORY-1194](../theory.d/THEORY-1194.md)** (Clark and Chalmers): qualifies for institutions. The
   authors argue that the availability and endorsement conditions "would
   rule out the very possibility of institutional mind extension" (p. 7).
-- **THEORY-582** (coupling is not constitution): a contrast. The
+- **[THEORY-582](../theory.d/THEORY-582.md)** (coupling is not constitution): a contrast. The
   third-wave reply to bloat makes engaged coupling constitutive (p. 7)
   without the further premise this account asks for.
-- **QUESTION-264** (meaningful, effective and reproducing organization):
+- **[QUESTION-264](../questions.d/QUESTION-264.md)** (meaningful, effective and reproducing organization):
   the paper's answer, for norms, is that the three coincide in one
   practice: the practice is meaningful per se (p. 10), is what settles
   conduct (p. 11), and reproduces itself by sedimentation (p. 11).
-- Background only: THEORY-528 (Rupert, cited for bloat, p. 7, and not
-  answered), CLAIM-tmpb6gpn (the agent as "part of" the institution,
-  p. 15, with no word on subordination), THEORY-890 and TERM-149.
-- LIT-tmpjh637 (Gallagher & Petracca, "Trust as the glue of cognitive
+- Background only: [THEORY-528](../theory.d/THEORY-528.md) (Rupert, cited for bloat, p. 7, and not
+  answered), [CLAIM-tmpb6gpn](../claims.d/CLAIM-tmpb6gpn.md) (the agent as "part of" the institution,
+  p. 15, with no word on subordination), [THEORY-890](../theory.d/THEORY-890.md) and [TERM-149](../terms.d/TERM-149.md).
+- [LIT-tmpjh637](../literature.d/LIT-tmpjh637.md) (Gallagher & Petracca, "Trust as the glue of cognitive
   institutions") is cited once, in a list (p. 2), with nothing of its
   content.
 

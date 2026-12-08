@@ -255,7 +255,7 @@ difference between them is internal versus external structure.
 
 This reading's first open question, "What are the persistence conditions
 of organized social groups through change of structure?", is the question
-of Pham (2025), LIT-tmpog7d8, read in NOTE-tmp61iea. She quotes this
+of Pham (2025), [LIT-tmpog7d8](../literature.d/LIT-tmpog7d8.md), read in [NOTE-tmp61iea](NOTE-tmp61iea.md). She quotes this
 paper's admission at p. 412 (her p. 101) and offers three answers:
 four-dimensional Realization, three-dimensional Realization and
 Determinable Property (§3). The Realization answers, the ones that fit

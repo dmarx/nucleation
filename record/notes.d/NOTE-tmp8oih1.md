@@ -169,9 +169,9 @@ real and believed interaction have been compared, the belief did the work.
 
 ## Connections
 
-Its target text is De Jaegher, Di Paolo and Gallagher 2010 (LIT-tmp7szsv,
+Its target text is De Jaegher, Di Paolo and Gallagher 2010 ([LIT-tmp7szsv](../literature.d/LIT-tmp7szsv.md),
 Deferred), whose definition it quotes (p. 5) and whose replacement claim it
-quotes in n. 7. It cites De Jaegher and Di Paolo 2007 (LIT-571) for the
+quotes in n. 7. It cites De Jaegher and Di Paolo 2007 ([LIT-571](../literature.d/LIT-571.md)) for the
 interactive turn and the coercion exclusion. It takes the constitution
 objection from Herschbach 2012 and Carruthers 2015, neither held. Its
 empirical material is Sebanz, Elekes, Matheson, Shimpi, Pickering and
@@ -179,25 +179,25 @@ Garrod, Branigan, Schilbach and Cavallo, all reported second-hand here.
 
 ## Bearing on the record
 
-- **THEORY-520** (interaction can gain autonomy of its own). Qualifies it
+- **[THEORY-520](../theory.d/THEORY-520.md)** (interaction can gain autonomy of its own). Qualifies it
   conceptually: the autonomy dilemma and the coercion argument hit its two
   load-bearing notions. It gives nothing on its promote_when: perceptual
   crossing is classified, not tested (p. 9).
-- **LIT-571 and NOTE-456.** A critique of one point (coercion, p. 7) of
-  the held work; it widens NOTE-456's limitation on autonomy and disputes
+- **[LIT-571](../literature.d/LIT-571.md) and [NOTE-456](NOTE-456.md).** A critique of one point (coercion, p. 7) of
+  the held work; it widens [NOTE-456](NOTE-456.md)'s limitation on autonomy and disputes
   its C2.
-- **THEORY-582.** A parallel by citation: the "confusion of constitution
-  and causation" (p. 6), not argued. CLAIM-173 states the same line and is
+- **[THEORY-582](../theory.d/THEORY-582.md).** A parallel by citation: the "confusion of constitution
+  and causation" (p. 6), not argued. [CLAIM-173](../claims.d/CLAIM-173.md) states the same line and is
   Rejected; the paper bears not on why.
-- **CLAIM-528.** Background; §3 is a confounded-causes argument, not one
+- **[CLAIM-528](../claims.d/CLAIM-528.md).** Background; §3 is a confounded-causes argument, not one
   about interventions on constitution. No defeater.
-- **QUESTION-tmpm1lkd.** A parallel in structure, in the assistant's
+- **[QUESTION-tmpm1lkd](../questions.d/QUESTION-tmpm1lkd.md).** A parallel in structure, in the assistant's
   inference: §4 runs a screening-off test on an interaction.
-- **QUESTION-009, CLAIM-172.** Contrasts: the minimal definition makes
+- **[QUESTION-009](../questions.d/QUESTION-009.md), [CLAIM-172](../claims.d/CLAIM-172.md).** Contrasts: the minimal definition makes
   interaction carry no new system and no collective variable.
-- **QUESTION-tmpftfip.** Background on perspective-taking and covert
+- **[QUESTION-tmpftfip](../questions.d/QUESTION-tmpftfip.md).** Background on perspective-taking and covert
   imitation, reported.
-- Filed as THEORY-tmptfjdu. No instruction for machine-learning practice.
+- Filed as [THEORY-tmptfjdu](../theory.d/THEORY-tmptfjdu.md). No instruction for machine-learning practice.
 
 ## Limitations
 

@@ -337,7 +337,7 @@ The claim is unchanged.
 
 ## Note of 2026-12-08: Pham (2025), read
 
-From the reading in NOTE-tmp61iea (LIT-tmpog7d8; THEORY-tmplre4u).
+From the reading in [NOTE-tmp61iea](../notes.d/NOTE-tmp61iea.md) ([LIT-tmpog7d8](../literature.d/LIT-tmpog7d8.md); [THEORY-tmplre4u](../theory.d/THEORY-tmplre4u.md)).
 **A contrast, with partial support.** Pham supports the against-resemblance
 arm for organized groups: a coarse group structure "would at the same time
 be realized by numerous other four-piece sets all over the world—and
@@ -355,7 +355,7 @@ the claim's thesis, on which it offers a rival. The claim is unchanged.
 
 ## Note of 2026-12-08: Sani, Herrera and Bowe (2009), read
 
-From the reading in NOTE-tmpzpfr9 (LIT-tmpmt0id; THEORY-tmp859oj), read as a stand-in for Sani 2025 (LIT-tmp0lc87, Unfetched) for its perceived-persistence half only.
+From the reading in [NOTE-tmpzpfr9](../notes.d/NOTE-tmpzpfr9.md) ([LIT-tmpmt0id](../literature.d/LIT-tmpmt0id.md); [THEORY-tmp859oj](../theory.d/THEORY-tmp859oj.md)), read as a stand-in for Sani 2025 ([LIT-tmp0lc87](../literature.d/LIT-tmp0lc87.md), Unfetched) for its perceived-persistence half only.
 **A parallel, on the represented side.** Sani's perceived collective
 continuity is defined in this claim's terms and not by resemblance:
 "perceived cultural continuity", group norms "seen as transmitted from one

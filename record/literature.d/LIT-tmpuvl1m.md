@@ -1,14 +1,14 @@
 ---
 status: Unfetched
 status_note: >-
-  A lawful free copy is located and was not fetched (ADR-053): the
+  A lawful free copy is located and was not fetched ([ADR-053](../decisions.d/ADR-053.md)): the
   published version in PubMed Central,
   https://pmc.ncbi.nlm.nih.gov/articles/PMC11338577/ (repository; the
   only open location OpenAlex and Semantic Scholar list), which showed
   "Checking your browser - reCAPTCHA" on 2026-12-08. Other routes tried
   the same day: Europe PMC's REST route,
   https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11338577/fullTextXML
-  (documented interface, ADR-101), HTTP 500 twice, the article being
+  (documented interface, [ADR-101](../decisions.d/ADR-101.md)), HTTP 500 twice, the article being
   outside the open-access subset that route serves (Europe PMC's search
   API: `isOpenAccess: "N"`); NCBI E-utilities efetch, db=pmc,
   id=11338577 (documented interface), HTTP 200 with front matter only and
@@ -80,8 +80,8 @@ summary: >-
   ... are resolved". A4 (§3) of the exchange "Susan Hurley Themes"
   described it as about institutions and offered it for constituent and
   collective interests; the abstract is about behaviour settings, and A4
-  drops its "sometimes". It may bear on CLAIM-030, CLAIM-416,
-  QUESTION-260 and QUESTION-264; unread, it grounds nothing.
+  drops its "sometimes". It may bear on [CLAIM-030](../claims.d/CLAIM-030.md), [CLAIM-416](../claims.d/CLAIM-416.md),
+  [QUESTION-260](../questions.d/QUESTION-260.md) and [QUESTION-264](../questions.d/QUESTION-264.md); unread, it grounds nothing.
 ---
 
 # LIT-tmpuvl1m: Enactive behaviour settings: situating agency, normativity and transformation
@@ -138,14 +138,14 @@ abstract sets a participant's bodily norms against a setting's order, not
 a member's interest against a collective agent's. The theme issue's
 editors read it as "a balancing of tensions between the demands of the
 setting and the needs of the participants" (McGann et al. 2024,
-LIT-tmplaqsc), nearer A4 but still about a setting.
+[LIT-tmplaqsc](LIT-tmplaqsc.md)), nearer A4 but still about a setting.
 
-A4 offered it for CLAIM-030, that a whole's intention is not its members'
-expectation; CLAIM-416, that perspectives compete over their tests;
-QUESTION-260, on when an organizational perspective is constitutive of an
-agent rather than one that influences it; and QUESTION-264. From the
-abstract it touches neither CLAIM-030 (a setting is not presented as
-having an intention) nor CLAIM-416 (no evaluative tests); a participant's
-inhibited responses are a case shape QUESTION-260 and QUESTION-264's
+A4 offered it for [CLAIM-030](../claims.d/CLAIM-030.md), that a whole's intention is not its members'
+expectation; [CLAIM-416](../claims.d/CLAIM-416.md), that perspectives compete over their tests;
+[QUESTION-260](../questions.d/QUESTION-260.md), on when an organizational perspective is constitutive of an
+agent rather than one that influences it; and [QUESTION-264](../questions.d/QUESTION-264.md). From the
+abstract it touches neither [CLAIM-030](../claims.d/CLAIM-030.md) (a setting is not presented as
+having an intention) nor [CLAIM-416](../claims.d/CLAIM-416.md) (no evaluative tests); a participant's
+inhibited responses are a case shape [QUESTION-260](../questions.d/QUESTION-260.md) and [QUESTION-264](../questions.d/QUESTION-264.md)'s
 divergence of significance and effectiveness could use. These bearings
 wait on a reading.

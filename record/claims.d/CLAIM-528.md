@@ -170,7 +170,7 @@ assistant's (Claude, in this session).
 
 ## Note of 2026-12-08: Jurgens and Kirchhoff (2019), read
 
-LIT-tmp7t5yh, read in full in NOTE-tmpc5vbt. A parallel, consistent with
+[LIT-tmp7t5yh](../literature.d/LIT-tmp7t5yh.md), read in full in [NOTE-tmpc5vbt](../notes.d/NOTE-tmpc5vbt.md). A parallel, consistent with
 this claim and not evidence for it, so no relation is written. The
 "diachronic constitution" the 2026-12-08 note above set against this claim
 is, in its 2019 statement, "a species of causation, i.e., constitutive
@@ -182,17 +182,17 @@ that the verdict of constitution is relative to resolution. Its bet that
 "interventionism ... or mutual manipulation" settles the constitutive
 relation (n. 12, p. 9) is compatible with this claim only because its
 constitution is diachronic; read synchronically it is the view this claim
-denies. None of the defeated_if conditions is met. QUESTION-tmpm1lkd's note
+denies. None of the defeated_if conditions is met. [QUESTION-tmpm1lkd](../questions.d/QUESTION-tmpm1lkd.md)'s note
 of the same date records the concession. The wording is the reader's
 (Claude, in this session).
 
 ## Note of 2026-12-08: Baumgartner and Wilutzky (2017), read
 
-Read in full in NOTE-tmpyto2q (LIT-tmpryfly), from the authors'
-penultimate draft; filed as THEORY-tmpdl02r. **Independent evidence for
+Read in full in [NOTE-tmpyto2q](../notes.d/NOTE-tmpyto2q.md) ([LIT-tmpryfly](../literature.d/LIT-tmpryfly.md)), from the authors'
+penultimate draft; filed as [THEORY-tmpdl02r](../theory.d/THEORY-tmpdl02r.md). **Independent evidence for
 the claim's second sense, by application** (`corroborates` on
-THEORY-tmpdl02r). Baumgartner and Wilutzky run the common-cause argument
-on the case Kaplan (2012, LIT-tmpb7c97, unread) used for extended
+[THEORY-tmpdl02r](../theory.d/THEORY-tmpdl02r.md)). Baumgartner and Wilutzky run the common-cause argument
+on the case Kaplan (2012, [LIT-tmpb7c97](../literature.d/LIT-tmpb7c97.md), unread) used for extended
 cognition, as they reconstruct it: if saccades constitute block copying,
 engaging subjects "causes the cognitive phenomenon on a first path and
 the neural activity with ensuing saccades on a second path" (draft p. 8),
@@ -207,8 +207,8 @@ None of the defeated_if conditions is met. The wording is the reader's (Claude, 
 ## Note of 2026-12-08: Gillett, Whyte, Hewitson and Kaplan (2022), read
 
 Supports, from the side that defends mutual manipulability (independent
-evidence; `corroborates` written on THEORY-tmp8c20u). LIT-tmpcqtu5, read in
-NOTE-tmp1kuxg, answers the fat-handedness objection by adopting Craver,
+evidence; `corroborates` written on [THEORY-tmp8c20u](../theory.d/THEORY-tmp8c20u.md)). [LIT-tmpcqtu5](../literature.d/LIT-tmpcqtu5.md), read in
+[NOTE-tmp1kuxg](../notes.d/NOTE-tmp1kuxg.md), answers the fat-handedness objection by adopting Craver,
 Glennan and Povich's reformulation: "constitutive relevance is reframed as
 a relationship of 'causal betweenness'", and a top-down experiment tests
 "the relationship between Ψin and ϕ in conditions where Ψout is produced"
@@ -224,7 +224,7 @@ it. No status change.
 
 ## Note of 2026-12-08: Schönherr and Westra (2017), read
 
-LIT-tmplxyuz, read in full in NOTE-tmp8oih1, account THEORY-tmptfjdu.
+[LIT-tmplxyuz](../literature.d/LIT-tmplxyuz.md), read in full in [NOTE-tmp8oih1](../notes.d/NOTE-tmp8oih1.md), account [THEORY-tmptfjdu](../theory.d/THEORY-tmptfjdu.md).
 Background; no defeater. The paper does not discuss interventions on
 constitution. Its §3 is an argument about confounded causes: an
 interactive-versus-observational manipulation changes co-presence,

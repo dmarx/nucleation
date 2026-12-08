@@ -149,48 +149,48 @@ institution, and relational trust is what holds it together over time.
 
 ## Connections
 
-It builds on Gallagher 2013 (LIT-tmpx9no5, Deferred, unread) for the SEM
+It builds on Gallagher 2013 ([LIT-tmpx9no5](../literature.d/LIT-tmpx9no5.md), Deferred, unread) for the SEM
 institution and on Petracca & Gallagher 2020 for the cognitive institution;
-the same authors' later paper on norms, LIT-tmpiy5qh (filed in this batch,
-NOTE-tmp98gmw), cites this one only in a list. Clark 2008's criteria are
-quoted from *Supersizing the Mind* (LIT-412, Unavailable), at second hand.
+the same authors' later paper on norms, [LIT-tmpiy5qh](../literature.d/LIT-tmpiy5qh.md) (filed in this batch,
+[NOTE-tmp98gmw](NOTE-tmp98gmw.md)), cites this one only in a list. Clark 2008's criteria are
+quoted from *Supersizing the Mind* ([LIT-412](../literature.d/LIT-412.md), Unavailable), at second hand.
 The other works it quotes (Hawley 2014 and 2017, Slors 2019, Beckert 2005,
 Ratcliffe 2017, Altay et al. 2021, Denzau and North 1994, North 2005) are
 quoted for a passage each and were not read; none is held.
 
 ## Bearing on the record
 
-Filed as THEORY-tmpb8wwy, which `bears_on` QUESTION-264.
+Filed as [THEORY-tmpb8wwy](../theory.d/THEORY-tmpb8wwy.md), which `bears_on` [QUESTION-264](../questions.d/QUESTION-264.md).
 
-- **QUESTION-264**: evidence on the reproducing organization. The paper says
+- **[QUESTION-264](../questions.d/QUESTION-264.md)**: evidence on the reproducing organization. The paper says
   what an institution needs to keep reproducing itself: relational trust,
   not reliance alone (p. 16). Argued, not shown.
-- **CLAIM-602**, **CLAIM-673**: a parallel. The p. 17 suspicion runs the
+- **[CLAIM-602](../claims.d/CLAIM-602.md)**, **[CLAIM-673](../claims.d/CLAIM-673.md)**: a parallel. The p. 17 suspicion runs the
   same way, reliance that does the work erodes the capacity, but it is a
   suspicion, without a model, a disuse assumption or the order-of-use
   result. It adds that relational capacities atrophy too. No relation.
-- **CLAIM-1628**: partly a contrast. The paper does not ask which capacity is
+- **[CLAIM-1628](../claims.d/CLAIM-1628.md)**: partly a contrast. The paper does not ask which capacity is
   substituted; its worry attaches to automatic endorsement in general. Its
   2008 passage, dissent about the pricing mechanism not "heard" (p. 18), is
   a parallel to the claim's capacity to challenge an arrangement's
   representations. No relation.
-- **CLAIM-1456**: a contrast. The paper counts only loss; its own premise,
+- **[CLAIM-1456](../claims.d/CLAIM-1456.md)**: a contrast. The paper counts only loss; its own premise,
   that institutions make cognition possible (p. 5), is the gain the claim
   says a retained-skill account leaves out.
-- **CLAIM-277**: a contrast. Trust as "the temporal regularity of grants
+- **[CLAIM-277](../claims.d/CLAIM-277.md)**: a contrast. Trust as "the temporal regularity of grants
   that policies earn by being right often" is what this paper, with Hawley,
   would class as reliability.
-- **CLAIM-424**, **QUESTION-259**: background. The p. 18 passage on
+- **[CLAIM-424](../claims.d/CLAIM-424.md)**, **[QUESTION-259](../questions.d/QUESTION-259.md)**: background. The p. 18 passage on
   dissenting voices touches an institution's capacity to correct itself; the
   paper does not discuss an institution revising its own standards.
-- **TERM-066**: background only. The rating agencies (p. 18) are misplaced
+- **[TERM-066](../terms.d/TERM-066.md)**: background only. The rating agencies (p. 18) are misplaced
   reliance from "organizational imbalances" and "an inadequate evaluation
   model", not evaluation driven by the rated party.
-- **THEORY-1857**: a parallel, another deskilling thesis about reliance on
+- **[THEORY-1857](../theory.d/THEORY-1857.md)**: a parallel, another deskilling thesis about reliance on
   mechanisms, likewise unshown.
-- **LIT-1721** (León): a parallel; both set interpersonal, non-substitutable
+- **[LIT-1721](../literature.d/LIT-1721.md)** (León): a parallel; both set interpersonal, non-substitutable
   relations against an impersonal model within the socially extended mind.
-- **LIT-tmpx9no5** (Gallagher 2013): cited for the SEM institution (pp. 2,
+- **[LIT-tmpx9no5](../literature.d/LIT-tmpx9no5.md)** (Gallagher 2013): cited for the SEM institution (pp. 2,
   5), consistent with that LIT's description, at second hand.
 
 No instruction for machine-learning practice appears, so nothing here

@@ -314,7 +314,7 @@ A64b of the exchange "Explain First Contact RL" (ChatGPT, the branch of 2026-11-
 
 ## Note of 2026-12-08: Pham (2025), read
 
-From the reading in NOTE-tmp61iea (LIT-tmpog7d8; THEORY-tmplre4u).
+From the reading in [NOTE-tmp61iea](../notes.d/NOTE-tmp61iea.md) ([LIT-tmpog7d8](../literature.d/LIT-tmpog7d8.md); [THEORY-tmplre4u](../theory.d/THEORY-tmplre4u.md)).
 **Supports layer 3's two directions for social groups; a contrast on "has
 to be historical".** The Supreme Court persists through the addition of two
 seats in 1837, a change of structure (pp. 100–101; fn 21: "either model
@@ -326,15 +326,15 @@ functional content rather than history. Her Determinable Property view is
 a persistence-by-invariant-structure account of the kind the `defeated_if`
 names, but none of her cases is a succession in which nothing of the
 organization was transmitted, so it does not meet the defeater. No
-`corroborates` is written, for the reason given on CLAIM-329. The claim is
+`corroborates` is written, for the reason given on [CLAIM-329](CLAIM-329.md). The claim is
 unchanged.
 
 ## Note of 2026-12-08: Sani, Herrera and Bowe (2009), read
 
-From the reading in NOTE-tmpzpfr9 (LIT-tmpmt0id; THEORY-tmp859oj), read as a stand-in for Sani 2025 (LIT-tmp0lc87, Unfetched) for its perceived-persistence half only.
+From the reading in [NOTE-tmpzpfr9](../notes.d/NOTE-tmpzpfr9.md) ([LIT-tmpmt0id](../literature.d/LIT-tmpmt0id.md); [THEORY-tmp859oj](../theory.d/THEORY-tmp859oj.md)), read as a stand-in for Sani 2025 ([LIT-tmp0lc87](../literature.d/LIT-tmp0lc87.md), Unfetched) for its perceived-persistence half only.
 **Background.** The cultural dimension of perceived collective continuity
 is norms "seen as transmitted from one generation to another" (p. 5): the
 represented counterpart of this claim's transmission, for norms rather than
 for the organization that sustains a repertoire. Nothing on structure
-changing, which is this claim's step beyond CLAIM-329. No relation. The
+changing, which is this claim's step beyond [CLAIM-329](CLAIM-329.md). No relation. The
 claim is unchanged.

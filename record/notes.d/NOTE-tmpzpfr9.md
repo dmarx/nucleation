@@ -118,27 +118,27 @@ interconnected" (p. 5), not by the group's resemblance to its past.
 
 ## Bearing on the record
 
-- **CLAIM-329, CLAIM-615: a parallel, on the represented side.** The two
+- **[CLAIM-329](../claims.d/CLAIM-329.md), [CLAIM-615](../claims.d/CLAIM-615.md): a parallel, on the represented side.** The two
   dimensions of PCC are defined by transmission and causal connection
   (p. 5), the terms these claims use for persistence, and not by
   resemblance. What is measured is members' perception, so it is no
   evidence on what persistence consists in.
-- **QUESTION-118: background.** A validated measure of how participants
+- **[QUESTION-118](../questions.d/QUESTION-118.md): background.** A validated measure of how participants
   see a group's continuity, one of the competing answers A5 names
   ("participant recognition"). It says nothing about branching or
   successors.
-- **CLAIM-328: background only.** Nothing on plural succession. The
+- **[CLAIM-328](../claims.d/CLAIM-328.md): background only.** Nothing on plural succession. The
   schism half of Sani 2025 was seen only in the abstract of Sani & Reicher
-  2000 (LIT-tmp03k8l, Deferred), which grounds nothing.
-- **THEORY-1615: the same design, a refinement.** Castano et al. proposed
+  2000 ([LIT-tmp03k8l](../literature.d/LIT-tmp03k8l.md), Deferred), which grounds nothing.
+- **[THEORY-1615](../theory.d/THEORY-1615.md): the same design, a refinement.** Castano et al. proposed
   that the group must be perceived as a "real" entity; this paper puts
   perceived continuity in that place and shows it mediating.
-- **QUESTION-301: evidence on it.** The paper's own conclusion (p. 10) is
+- **[QUESTION-301](../questions.d/QUESTION-301.md): evidence on it.** The paper's own conclusion (p. 10) is
   the question's move in time: investment in a group as a self extended in
   time, against death.
-- **THEORY-2212: the past counterpart.** Its future collective continuity
+- **[THEORY-2212](../theory.d/THEORY-2212.md): the past counterpart.** Its future collective continuity
   is the forward-looking companion of PCC.
-- **CLAIM-1206: background.** The historical dimension, periods seen as
+- **[CLAIM-1206](../claims.d/CLAIM-1206.md): background.** The historical dimension, periods seen as
   linked into "a coherent and intelligible narrative" (p. 5), is the kind
   of continuity participants' statements in that claim assert.
 
@@ -146,7 +146,7 @@ interconnected" (p. 5), not by the group's resemblance to its past.
 
 - One study, one nation, 88 students; the mediation is at the threshold
   (Sobel 1.96, "p = .05"), and the mortality-salience effect it builds on
-  failed to replicate in Many Labs 4 (NOTE-1322).
+  failed to replicate in Many Labs 4 ([NOTE-1322](NOTE-1322.md)).
 - The step from mediation to "people enhance the perceived continuity
   through time of the ingroup, which in turn increases their group
   identification" (p. 9) rests on regressions over measures taken once.

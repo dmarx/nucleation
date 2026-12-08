@@ -88,9 +88,9 @@ attachment.
 
 ## Note of 2026-12-08: Sani, Herrera and Bowe (2009), read
 
-From the reading in NOTE-tmpzpfr9 (LIT-tmpmt0id; THEORY-tmp859oj), read as a stand-in for Sani 2025 (LIT-tmp0lc87, Unfetched) for its perceived-persistence half only.
+From the reading in [NOTE-tmpzpfr9](../notes.d/NOTE-tmpzpfr9.md) ([LIT-tmpmt0id](../literature.d/LIT-tmpmt0id.md); [THEORY-tmp859oj](THEORY-tmp859oj.md)), read as a stand-in for Sani 2025 ([LIT-tmp0lc87](../literature.d/LIT-tmp0lc87.md), Unfetched) for its perceived-persistence half only.
 **The past counterpart.** Perceived collective continuity, the construct
-NOTE-2302 calls past collective continuity "in Sani et al.'s sense", is
+[NOTE-2302](../notes.d/NOTE-2302.md) calls past collective continuity "in Sani et al.'s sense", is
 defined in this reading by norms "seen as transmitted from one generation
 to another" and periods "seen as causally interconnected" (p. 5), and it
 loads apart from identification (p. 7). This account's future collective

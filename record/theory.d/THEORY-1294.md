@@ -132,7 +132,7 @@ across expansions the relation holds throughout or not at all.
 
 ## Note of 2026-12-08: Baumgartner and Wilutzky (2017), read
 
-Read in full in NOTE-tmpyto2q (LIT-tmpryfly), filed as THEORY-tmpdl02r.
+Read in full in [NOTE-tmpyto2q](../notes.d/NOTE-tmpyto2q.md) ([LIT-tmpryfly](../literature.d/LIT-tmpryfly.md)), filed as [THEORY-tmpdl02r](THEORY-tmpdl02r.md).
 **A parallel and a further statement of this account**, by the same
 first author, applied to cognition: constitution relates levels "in such
 a way that they can only be manipulated with a fat hand" (draft p. 16);

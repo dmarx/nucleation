@@ -40,7 +40,7 @@ defeated_if: >-
   changes of structure; disagreement with the account's truth does not
   defeat it as a reading.
 summary: >-
-  Pham (2025), LIT-tmpog7d8, read in full in NOTE-tmp61iea from the
+  Pham (2025), [LIT-tmpog7d8](../literature.d/LIT-tmpog7d8.md), read in full in [NOTE-tmp61iea](../notes.d/NOTE-tmp61iea.md) from the
   publisher's open PDF. The taxonomy (Realization against Property, each
   refined) is argued with care; the closing step to goals is a proposal,
   argued from examples, that borrows de re content it has just found
@@ -55,7 +55,7 @@ summary: >-
 ## Source
 
 Pham (2025), "Social Groups, Structure, and Change", Journal of Social
-Ontology 11(1), 92–116, LIT-tmpog7d8, read in full in NOTE-tmp61iea from
+Ontology 11(1), 92–116, [LIT-tmpog7d8](../literature.d/LIT-tmpog7d8.md), read in full in [NOTE-tmp61iea](../notes.d/NOTE-tmp61iea.md) from
 the publisher's PDF: §2 (the challenge), §3 (refinements), §4 (stress
 cases), §5 (essential and functional conceptions), fns 21–23, 34, 37–44.
 
@@ -118,18 +118,18 @@ stress cases. Neither is tested against anything but intuition.
 
 ## Connections
 
-- **QUESTION-118** (`bears_on`). A rival, non-causal candidate answer:
+- **[QUESTION-118](../questions.d/QUESTION-118.md)** (`bears_on`). A rival, non-causal candidate answer:
   persistence by a maintained overarching goal. It is not filed as
   `answers`, since it gives no criterion that separates continuation,
   branching descent and independent reconstitution in stated cases.
-- **CLAIM-329, CLAIM-615.** A rival account of what carries a group
+- **[CLAIM-329](../claims.d/CLAIM-329.md), [CLAIM-615](../claims.d/CLAIM-615.md).** A rival account of what carries a group
   through change. It shares their premise that resemblance of structure
   is not enough (pp. 108–109), and differs on the remedy: a de re goal,
   not causal transmission. The two could both be right if the goal is
   what is transmitted, so no `rivals`; the dated notes on the claims say
   why no `corroborates` is written.
-- **CLAIM-593.** A parallel in the social domain for both directions; an
+- **[CLAIM-593](../claims.d/CLAIM-593.md).** A parallel in the social domain for both directions; an
   analogy, so no edge.
-- **THEORY-549** and **LIT-486** (Ritchie). Pham classifies Ritchie's view
+- **[THEORY-549](THEORY-549.md)** and **[LIT-486](../literature.d/LIT-486.md)** (Ritchie). Pham classifies Ritchie's view
   as a Realization view and supplies the persistence conditions Ritchie
-  left open (p. 101); see the dated note on THEORY-549.
+  left open (p. 101); see the dated note on [THEORY-549](THEORY-549.md).

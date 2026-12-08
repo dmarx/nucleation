@@ -146,36 +146,36 @@ merely active system.
 
 ## Connections
 
-Rust builds on Barandiaran, Rohde and Di Paolo (LIT-566). His Petersson is
-"Collectivity and Circularity" (2007, LIT-tmpzn4g1), not the Petersson
-(2017) of LIT-tmp3t2la. He cites Hurley (2005, LIT-tmp5cjw1), Bratman
-(2022, LIT-3386) and List and Pettit (2011, LIT-391) without reading them
+Rust builds on Barandiaran, Rohde and Di Paolo ([LIT-566](../literature.d/LIT-566.md)). His Petersson is
+"Collectivity and Circularity" (2007, [LIT-tmpzn4g1](../literature.d/LIT-tmpzn4g1.md)), not the Petersson
+(2017) of [LIT-tmp3t2la](../literature.d/LIT-tmp3t2la.md). He cites Hurley (2005, [LIT-tmp5cjw1](../literature.d/LIT-tmp5cjw1.md)), Bratman
+(2022, [LIT-3386](../literature.d/LIT-3386.md)) and List and Pettit (2011, [LIT-391](../literature.d/LIT-391.md)) without reading them
 anew. Rust's own earlier papers (2022, 2023a, 2024b) develop the retentive
 account, the Dworkin case and agent exclusion at length (fn 20, p. 50), and
 the record holds none of them.
 
 ## Bearing on the record
 
-Its account is THEORY-tmpxw75q.
+Its account is [THEORY-tmpxw75q](../theory.d/THEORY-tmpxw75q.md).
 
-- **CLAIM-174.** A contrast. Test 2 descends from the intentional stance,
+- **[CLAIM-174](../claims.d/CLAIM-174.md).** A contrast. Test 2 descends from the intentional stance,
   and Rust holds that the stance's attributions "remain extrinsic"
   (p. 42).
-- **THEORY-071.** Background, and it qualifies the account. Rust reads
+- **[THEORY-071](../theory.d/THEORY-071.md).** Background, and it qualifies the account. Rust reads
   asymmetry as causal power and drops the failure condition. It is no
   evidence for promotion.
-- **THEORY-1165.** A contrast at a different level: minimal agency, not
+- **[THEORY-1165](../theory.d/THEORY-1165.md).** A contrast at a different level: minimal agency, not
   attributive agency.
-- **QUESTION-260.** A candidate partial answer under one criterion.
-- **CLAIM-418.** Consistent, with a parallel.
-- **DISTINCTION-020.** A contrast that exposes a gap in the paper.
-- **TERM-088.** A parallel, and an instance of the slide between senses the
+- **[QUESTION-260](../questions.d/QUESTION-260.md).** A candidate partial answer under one criterion.
+- **[CLAIM-418](../claims.d/CLAIM-418.md).** Consistent, with a parallel.
+- **[DISTINCTION-020](../distinctions.d/DISTINCTION-020.md).** A contrast that exposes a gap in the paper.
+- **[TERM-088](../terms.d/TERM-088.md).** A parallel, and an instance of the slide between senses the
   term warns against.
-- **QUESTION-tmp1mwq4.** A direct attempt at the question.
-- **LEAD-tmp2s146.** A worked instance of a matched-outcome contrast.
-- **Weaker bearings:** QUESTION-tmpm1lkd (a parallel), QUESTION-tmp6at3h
-  (background), THEORY-139 (a contrast), THEORY-725 (background),
-  THEORY-2483 and THEORY-2488 (parallels), TERM-063 (the sense the paper
+- **[QUESTION-tmp1mwq4](../questions.d/QUESTION-tmp1mwq4.md).** A direct attempt at the question.
+- **[LEAD-tmp2s146](../leads.d/LEAD-tmp2s146.md).** A worked instance of a matched-outcome contrast.
+- **Weaker bearings:** [QUESTION-tmpm1lkd](../questions.d/QUESTION-tmpm1lkd.md) (a parallel), [QUESTION-tmp6at3h](../questions.d/QUESTION-tmp6at3h.md)
+  (background), [THEORY-139](../theory.d/THEORY-139.md) (a contrast), [THEORY-725](../theory.d/THEORY-725.md) (background),
+  [THEORY-2483](../theory.d/THEORY-2483.md) and [THEORY-2488](../theory.d/THEORY-2488.md) (parallels), [TERM-063](../terms.d/TERM-063.md) (the sense the paper
   works in).
 
 Each has a dated note of 2026-12-08. No instruction for machine-learning

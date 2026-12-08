@@ -98,7 +98,7 @@ application must supply; without it every change of disposition counts.
 
 ## Note of 2026-12-08: Slaby (2016), read
 
-From NOTE-tmp5rsca (LIT-tmps1m5i), THEORY-tmp3zlnh. **A close parallel**,
+From [NOTE-tmp5rsca](../notes.d/NOTE-tmp5rsca.md) ([LIT-tmps1m5i](../literature.d/LIT-tmps1m5i.md)), [THEORY-tmp3zlnh](../theory.d/THEORY-tmp3zlnh.md). **A close parallel**,
 applying the term to a person and a workplace. Slaby's mind invasion is
 affect "dynamically framed and modulated from without, often contrary to the
 prior orientations of the individuals in question" (Abstract), habituated
@@ -115,7 +115,7 @@ ultimately, the 'products'". No relation: a parallel.
 
 ## Note of 2026-12-08: Slaby, Mühlhoff and Wüschner (2017), read
 
-From NOTE-tmp8zo1u (LIT-tmpe8dxl), filed as THEORY-tmptao4j. **A parallel
+From [NOTE-tmp8zo1u](../notes.d/NOTE-tmp8zo1u.md) ([LIT-tmpe8dxl](../literature.d/LIT-tmpe8dxl.md)), filed as [THEORY-tmptao4j](../theory.d/THEORY-tmptao4j.md). **A parallel
 that partly qualifies.** The paper describes organizations arranging the
 affect that work runs on: teamwork arrangements "generate, stabilize, and
 exploit affective relations" (p. 6), with "a backside where pressure is

@@ -168,7 +168,7 @@ A55 §2 of the second share of the exchange "Individuation, Possibility, and Dis
 
 ## Note of 2026-12-08: Pham (2025), read
 
-From the reading in NOTE-tmp61iea (LIT-tmpog7d8). **A contrast.** Pham's
+From the reading in [NOTE-tmp61iea](../notes.d/NOTE-tmp61iea.md) ([LIT-tmpog7d8](../literature.d/LIT-tmpog7d8.md)). **A contrast.** Pham's
 Property view lets a group "exist independently of any realization of
 it—including before and after any such realizations" (p. 99), so a
 dormant group would be the same group, numerically, when realized again.

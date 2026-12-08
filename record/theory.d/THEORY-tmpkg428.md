@@ -43,9 +43,9 @@ defeated_if: >-
   that the criterion imposes individuality instead of finding it. Arguments
   that groups lack minds do not bear on it, since it claims no mind.
 summary: >-
-  Lewis-Martin (2023), thesis chapter 1, LIT-tmpggw76, a version of his
-  Synthese article (LIT-tmp6s0go), read in NOTE-tmp2he7n. It applies the
-  enactive individuality criterion of LIT-566 to groups: a group is an
+  Lewis-Martin (2023), thesis chapter 1, [LIT-tmpggw76](../literature.d/LIT-tmpggw76.md), a version of his
+  Synthese article ([LIT-tmp6s0go](../literature.d/LIT-tmp6s0go.md)), read in [NOTE-tmp2he7n](../notes.d/NOTE-tmp2he7n.md). It applies the
+  enactive individuality criterion of [LIT-566](../literature.d/LIT-566.md) to groups: a group is an
   individual when its processes are operationally closed and precarious,
   so reading groups and couples held together by shared intention are "mere
   collectives", and members may be goal-blind or replaced by machines. The
@@ -60,11 +60,11 @@ summary: >-
 ## Source
 
 Lewis-Martin (2023), *The Halls Have Eyes*, chapter 1, "What Kinds of
-Groups are Group Agents?", LIT-tmpggw76, read in full in NOTE-tmp2he7n:
+Groups are Group Agents?", [LIT-tmpggw76](../literature.d/LIT-tmpggw76.md), read in full in [NOTE-tmp2he7n](../notes.d/NOTE-tmp2he7n.md):
 §2 (agency and its three conditions), §3 (the conditions of individuality),
 §4 (the autonomous individuation account), §5 (Rovane and Tuomela), §6
 (cases). The chapter states: "A version of this chapter is published in
-Synthese, 2022. 200(283)" (p. 31). That article, LIT-tmp6s0go, was not
+Synthese, 2022. 200(283)" (p. 31). That article, [LIT-tmp6s0go](../literature.d/LIT-tmp6s0go.md), was not
 fetched, and this account rests on the chapter. Page numbers are the
 thesis's.
 
@@ -72,7 +72,7 @@ thesis's.
 
 The chapter argues from definitions and cases. It measures nothing.
 
-**Individuality is a necessary and neglected condition.** Taking LIT-566's
+**Individuality is a necessary and neglected condition.** Taking [LIT-566](../literature.d/LIT-566.md)'s
 three conditions as the shared core of group-agency accounts, "It is, I
 contend, the first of these that is most often overlooked, despite being a
 necessary condition of agency" (p. 40). Individuality cannot be imposed by
@@ -106,7 +106,7 @@ out otherwise is only each case's verdict, and these are informal.
   self-individuating systems need to be agents" (p. 46), and the chapter
   never checks a group for interactional asymmetry or normativity, though
   §6 speaks of group agents. Individuality is the condition this account
-  establishes. THEORY-071's separation holds.
+  establishes. [THEORY-071](THEORY-071.md)'s separation holds.
 - **It does not say the group has a mind.** "Beliefs", "preferences" and
   "commitment" are treated as metaphors to be replaced (p. 50).
 - **It gives no procedure.** Which processes a group has, and whether they
@@ -119,30 +119,30 @@ out otherwise is only each case's verdict, and these are informal.
   replaceable (p. 57).
 - **Its "operational closure" is not the record's other closures.** It is
   mutual production among processes, after Di Paolo and Thompson. It is not
-  TERM-070's closure of constraints, and not TERM-068's closure of a
-  variable, which CLAIM-388 studies.
+  [TERM-070](../terms.d/TERM-070.md)'s closure of constraints, and not [TERM-068](../terms.d/TERM-068.md)'s closure of a
+  variable, which [CLAIM-388](../claims.d/CLAIM-388.md) studies.
 
 ## Connections
 
-- **THEORY-071 (individuality alone is not agency): extended.** This
-  account takes LIT-566's individuality condition and widens it to groups.
+- **[THEORY-071](THEORY-071.md) (individuality alone is not agency): extended.** This
+  account takes [LIT-566](../literature.d/LIT-566.md)'s individuality condition and widens it to groups.
   It agrees that individuality is necessary and not sufficient (p. 46). It
-  differs in treating precariousness as optional, where LIT-566's autonomy
+  differs in treating precariousness as optional, where [LIT-566](../literature.d/LIT-566.md)'s autonomy
   requires running down in isolation.
-- **QUESTION-093:** evidence that self-individuation by closure is needed
+- **[QUESTION-093](../questions.d/QUESTION-093.md):** evidence that self-individuation by closure is needed
   before a coalition is an agent. Predictive and interventional autonomy
   are not discussed.
-- **QUESTION-260:** supplies a candidate test for constitutive against
+- **[QUESTION-260](../questions.d/QUESTION-260.md):** supplies a candidate test for constitutive against
   influencing, enabled by the system against only enabling it (p. 45),
   stated for processes. Extending it to perspectives is the record's step.
-- **CLAIM-418:** independent support for part 1 at the level of groups.
+- **[CLAIM-418](../claims.d/CLAIM-418.md):** independent support for part 1 at the level of groups.
   Shared intention is neither sufficient (p. 34) nor necessary (goal-blind
   members, p. 53) for a group to be one agent.
-- **CLAIM-174 (contrast) and TERM-063 (applied):** this sits with TERM-063's
-  enactive criterion against the intentional-stance test 2 of CLAIM-174.
-  It is a contrast in method, and not a `rivals` edge, since CLAIM-174 is a
+- **[CLAIM-174](../claims.d/CLAIM-174.md) (contrast) and [TERM-063](../terms.d/TERM-063.md) (applied):** this sits with [TERM-063](../terms.d/TERM-063.md)'s
+  enactive criterion against the intentional-stance test 2 of [CLAIM-174](../claims.d/CLAIM-174.md).
+  It is a contrast in method, and not a `rivals` edge, since [CLAIM-174](../claims.d/CLAIM-174.md) is a
   claim and the two can be held of different senses of "agent".
-- **THEORY-139 and THEORY-536 (Pettit; group attitudes are real):** these
+- **[THEORY-139](THEORY-139.md) and [THEORY-536](THEORY-536.md) (Pettit; group attitudes are real):** these
   are the mentalistic line the chapter argues against (§§5–6). The chapter
   does not deny that corporations are agents, only that their agency
   consists in having attitudes. It is a dated-note matter, not `rivals`.

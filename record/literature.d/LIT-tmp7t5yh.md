@@ -1,7 +1,7 @@
 ---
 status: Active
 status_note: >-
-  Read in full 2026-12-08 (NOTE-tmpc5vbt) from the authors' accepted
+  Read in full 2026-12-08 ([NOTE-tmpc5vbt](../notes.d/NOTE-tmpc5vbt.md)) from the authors' accepted
   manuscript in the University of Wollongong repository, by its Figshare
   API. Worth reading as a compact statement of diachronic constitution for
   enactive social cognition, with a table setting it against synchronic
@@ -66,7 +66,7 @@ implementations: []
 summary: >-
   Alan Jurgens and Michael D. Kirchhoff (2019), Consciousness and
   Cognition 70, 1-10, doi:10.1016/j.concog.2019.02.001; read in
-  NOTE-tmpc5vbt. Against cognitivist internalism, it argues that
+  [NOTE-tmpc5vbt](../notes.d/NOTE-tmpc5vbt.md). Against cognitivist internalism, it argues that
   face-to-face social cognition is constituted diachronically: local and
   global dynamics co-constitute each other by reciprocal causation over
   time (the Mexican wave, infant-caretaker emotion regulation, the
@@ -74,9 +74,9 @@ summary: >-
   with Hurley's (2010) charge that it begs the question by aligning
   constitution with the internal, and Carruthers's anticipation objection
   by placing anticipation in coupling. It counts diachronic constitution
-  "a species of causation" (n. 9), which bears on QUESTION-tmpm1lkd, and
+  "a species of causation" (n. 9), which bears on [QUESTION-tmpm1lkd](../questions.d/QUESTION-tmpm1lkd.md), and
   leaves the criterion of constitution to a bet on interventionism or
-  mutual manipulation (n. 12). Account: THEORY-tmpzjlci.
+  mutual manipulation (n. 12). Account: [THEORY-tmpzjlci](../theory.d/THEORY-tmpzjlci.md).
 ---
 
 
@@ -100,9 +100,9 @@ Alan Jurgens and Michael D. Kirchhoff (2019), Consciousness and Cognition 70, 1-
 
 ## Standing in the record
 
-Active: read in full in NOTE-tmpc5vbt, its account filed as
-THEORY-tmpzjlci (Proposed). It concedes, for social cognition, the horn of
-QUESTION-tmpm1lkd on which diachronic constitution is causation, and so
-sits on CLAIM-528's reading 1. It answers THEORY-582 without supplying the
+Active: read in full in [NOTE-tmpc5vbt](../notes.d/NOTE-tmpc5vbt.md), its account filed as
+[THEORY-tmpzjlci](../theory.d/THEORY-tmpzjlci.md) (Proposed). It concedes, for social cognition, the horn of
+[QUESTION-tmpm1lkd](../questions.d/QUESTION-tmpm1lkd.md) on which diachronic constitution is causation, and so
+sits on [CLAIM-528](../claims.d/CLAIM-528.md)'s reading 1. It answers [THEORY-582](../theory.d/THEORY-582.md) without supplying the
 premise that account asks for. It sits beside participatory sense-making
-(LIT-571, read in NOTE-456) without citing it.
+([LIT-571](LIT-571.md), read in [NOTE-456](../notes.d/NOTE-456.md)) without citing it.

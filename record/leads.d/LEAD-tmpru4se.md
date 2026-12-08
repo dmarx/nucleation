@@ -63,10 +63,10 @@ assistant's (Claude, in this session).
 
 ## Note of 2026-12-08: Baumgartner and Wilutzky (2017), read
 
-Read in full in NOTE-tmpyto2q (LIT-tmpryfly), filed as THEORY-tmpdl02r.
+Read in full in [NOTE-tmpyto2q](../notes.d/NOTE-tmpyto2q.md) ([LIT-tmpryfly](../literature.d/LIT-tmpryfly.md)), filed as [THEORY-tmpdl02r](../theory.d/THEORY-tmpdl02r.md).
 **Qualifies; it supports leaving "realize" out.** It is the critique of
 the mutual-manipulability literature A4 §6 hoped would make the roles
-experimentally tractable, applied to Kaplan (2012, LIT-tmpb7c97, as
+experimentally tractable, applied to Kaplan (2012, [LIT-tmpb7c97](../literature.d/LIT-tmpb7c97.md), as
 Baumgartner and Wilutzky reconstruct it): no experiment establishes that
 a process constitutes a cognitive one (draft p. 16), so realization at a
 time is not a role an intervention can show. What it allows is
@@ -74,14 +74,14 @@ refutation by surgical, independent manipulation (p. 17), which is the
 form the lead's "enabling" test would take: a precondition whose removal
 stops the perspective, shown surgical and not common-cause. The reply
 that recasts top-down experiments as interventions on the phenomenon's
-input (Gillett et al. 2022, LIT-tmpcqtu5, being read separately) is a
+input (Gillett et al. 2022, [LIT-tmpcqtu5](../literature.d/LIT-tmpcqtu5.md), being read separately) is a
 possible template for the diachronic roles; this reading does not
 address it. The wording is the reader's (Claude, in this session).
 
 ## Note of 2026-12-08: Gillett, Whyte, Hewitson and Kaplan (2022), read
 
-Background, and a contrast on the lead's scope. LIT-tmpcqtu5
-(NOTE-tmp1kuxg) gives a design template the lead can use for its four
+Background, and a contrast on the lead's scope. [LIT-tmpcqtu5](../literature.d/LIT-tmpcqtu5.md)
+([NOTE-tmp1kuxg](../notes.d/NOTE-tmp1kuxg.md)) gives a design template the lead can use for its four
 roles: intervene on the input and monitor the candidate process while
 checking that the output is still produced (top-down); inhibit the
 candidate and monitor the output (bottom-up), as in the block-copying case
@@ -90,4 +90,4 @@ extended cognition debate"). It also bears on why "realize" is left out:
 read as causal betweenness, as the paper reads constitutive relevance,
 realization is testable by intervention and could be a fifth design, with
 parthood stated as an input (fn 1). The exclusion is right only for
-realization at a time (CLAIM-528). Which reading A meant is for the lead.
+realization at a time ([CLAIM-528](../claims.d/CLAIM-528.md)). Which reading A meant is for the lead.

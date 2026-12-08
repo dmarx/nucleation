@@ -52,10 +52,10 @@ corroborates:
 bears_on:
 - QUESTION-598
 summary: >-
-  Baumgartner & Wilutzky (2017), LIT-tmpryfly, read in full in the
-  authors' penultimate draft in NOTE-tmpyto2q; aimed at Kaplan (2012,
-  LIT-tmpb7c97) and Zednik (2011). The fat-handedness result of
-  THEORY-1288 applied to extended cognition, with Ballard et al.'s block
+  Baumgartner & Wilutzky (2017), [LIT-tmpryfly](../literature.d/LIT-tmpryfly.md), read in full in the
+  authors' penultimate draft in [NOTE-tmpyto2q](../notes.d/NOTE-tmpyto2q.md); aimed at Kaplan (2012,
+  [LIT-tmpb7c97](../literature.d/LIT-tmpb7c97.md)) and Zednik (2011). The fat-handedness result of
+  [THEORY-1288](THEORY-1288.md) applied to extended cognition, with Ballard et al.'s block
   copying as the worked case. The sharp edge: it is conditional on
   supervenience, non-identity and non-causal constitution; the
   generalization to "any other variant of the mutual manipulability
@@ -69,8 +69,8 @@ summary: >-
 ## Source
 
 Baumgartner and Wilutzky (2017), "Is it possible to experimentally
-determine the extension of cognition?", LIT-tmpryfly, read in full in
-NOTE-tmpyto2q from the authors' penultimate draft; page numbers are the
+determine the extension of cognition?", [LIT-tmpryfly](../literature.d/LIT-tmpryfly.md), read in full in
+[NOTE-tmpyto2q](../notes.d/NOTE-tmpyto2q.md) from the authors' penultimate draft; page numbers are the
 draft's.
 
 ## What was actually shown
@@ -126,8 +126,8 @@ externalism.
   Footnote 4: a chain A → B → C shows A is no constituent of C; only the
   common-cause structure is indistinguishable from constitution.
 - **It does not answer the input-side reply.** Craver, Glennan and Povich
-  (2021, LIT-1931) and Gillett, Whyte, Hewitson and Kaplan (2022,
-  LIT-tmpcqtu5), both later, recast top-down experiments as interventions
+  (2021, [LIT-1931](../literature.d/LIT-1931.md)) and Gillett, Whyte, Hewitson and Kaplan (2022,
+  [LIT-tmpcqtu5](../literature.d/LIT-tmpcqtu5.md)), both later, recast top-down experiments as interventions
   on the phenomenon's input. Whether that shows constitution or only
   causal betweenness is not settled here.
 - **It does not check Kaplan's text.** The reconstruction of Kaplan 2012
@@ -135,14 +135,14 @@ externalism.
 
 ## Connections
 
-- **THEORY-1288** (Active): the same result, from Baumgartner and
+- **[THEORY-1288](THEORY-1288.md)** (Active): the same result, from Baumgartner and
   Gebharter and Baumgartner and Casini, here applied to cognition; the
   draft cites the 2015 advance-access paper for the impossibility step
   (p. 10).
-- **CLAIM-528** and **CLAIM-530** (Active): corroborated, the first for
+- **[CLAIM-528](../claims.d/CLAIM-528.md)** and **[CLAIM-530](../claims.d/CLAIM-530.md)** (Active): corroborated, the first for
   its synchronic sense and the second for its parthood point (p. 7 n. 2).
-- **QUESTION-598** (Answered): evidence for the answer "in general, no".
-- **THEORY-1287** (Active): supports its claim that the experiments do not
+- **[QUESTION-598](../questions.d/QUESTION-598.md)** (Answered): evidence for the answer "in general, no".
+- **[THEORY-1287](THEORY-1287.md)** (Active): supports its claim that the experiments do not
   fix a mechanism's boundary.
-- **THEORY-1294** (Proposed): the abductive account of constitution, of
+- **[THEORY-1294](THEORY-1294.md)** (Proposed): the abductive account of constitution, of
   which pp. 16–18 are an earlier statement.

@@ -84,24 +84,24 @@ Erik Rietveld and Julian Kiverstein (2014), Ecological Psychology 26(4), 325-352
 
 ## Key takeaways
 
-- Read in its authorized Russian translation, LIT-tmpmsq95; the reading
-  is NOTE-tmpb5sww and the account THEORY-tmpl0jzg.
+- Read in its authorized Russian translation, [LIT-tmpmsq95](LIT-tmpmsq95.md); the reading
+  is [NOTE-tmpb5sww](../notes.d/NOTE-tmpb5sww.md) and the account [THEORY-tmpl0jzg](../theory.d/THEORY-tmpl0jzg.md).
 
 ## Standing in the record
 
 Unfetched: the publisher's open-access copy, an author upload and the
 first author's site were located and could not be fetched on 2026-12-08
 (the status note gives each address and obstacle). The work was read in
-full in its authorized Russian translation, LIT-tmpmsq95 (Sociology of
+full in its authorized Russian translation, [LIT-tmpmsq95](LIT-tmpmsq95.md) (Sociology of
 Power 36(2), 170-206, 2024), which stands in for it: the reading is
-NOTE-tmpb5sww, and THEORY-tmpl0jzg states the account, with quotes in the
+[NOTE-tmpb5sww](../notes.d/NOTE-tmpb5sww.md), and [THEORY-tmpl0jzg](../theory.d/THEORY-tmpl0jzg.md) states the account, with quotes in the
 translation's Russian and pages of the translation. The reading checked
 A4's description: the paper situates affordances in forms of life,
 socially constituted; "historically" is A4's gloss. It does not name the
 Skilled Intentionality Framework, and of A4's three kinds of possibility
 it has two, available (to a form of life) and soliciting (an individual),
 and nothing on practical effectiveness. A reading of the English text
-would confirm the translation's wording (THEORY-tmpl0jzg's
+would confirm the translation's wording ([THEORY-tmpl0jzg](../theory.d/THEORY-tmpl0jzg.md)'s
 `promote_when`).
 
 Before the reading: Deferred, pending the owner's choice of which to read.
@@ -111,8 +111,8 @@ and says it situates possibilities for action within socially and
 historically constituted forms of life. A4 maps the framework onto a
 threefold split of its own, available, salient and practically effective
 possibilities, and says plainly that the split is its proposal, not the
-paper's. It bears on TERM-072, the record's term for perspective, and on
-CLAIM-418, which separates what can matter to a system from what it can
-do. It bears too on QUESTION-264, on when the organization of what counts
+paper's. It bears on [TERM-072](../terms.d/TERM-072.md), the record's term for perspective, and on
+[CLAIM-418](../claims.d/CLAIM-418.md), which separates what can matter to a system from what it can
+do. It bears too on [QUESTION-264](../questions.d/QUESTION-264.md), on when the organization of what counts
 as meaningful and the organization of what becomes effective coincide or
 diverge.

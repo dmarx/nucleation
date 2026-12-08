@@ -86,7 +86,7 @@ Proposed, in A's voice. Its observable side, the developmental response kernel, 
 
 ## Note of 2026-12-08: Pham (2025), read
 
-From the reading in NOTE-tmp61iea (LIT-tmpog7d8). **A parallel.** Pham
+From the reading in [NOTE-tmp61iea](../notes.d/NOTE-tmp61iea.md) ([LIT-tmpog7d8](../literature.d/LIT-tmpog7d8.md)). **A parallel.** Pham
 lets a group "evolve over time by adopting new goals" and persist "as long
 as there is still an overarching goal that remains" (p. 111), even when the
 goal is to change radically (fn 39). She gives no account of the means by

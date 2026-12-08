@@ -1,7 +1,7 @@
 ---
 status: Active
 status_note: >-
-  Read in full 2026-12-08 (NOTE-tmp8oih1), from the second author's own
+  Read in full 2026-12-08 ([NOTE-tmp8oih1](../notes.d/NOTE-tmp8oih1.md)), from the second author's own
   upload of the published advance-access article, linked from his
   research page. Worth reading as the methodological critique of the
   interactive turn in social cognition research: a minimal definition of
@@ -72,7 +72,7 @@ implementations: []
 summary: >-
   Julius Schönherr and Evan Westra (2017; issue 2019), The British
   Journal for the Philosophy of Science 70(1), 27-52,
-  doi:10.1093/bjps/axx041, read in full in NOTE-tmp8oih1. A critique of
+  doi:10.1093/bjps/axx041, read in full in [NOTE-tmp8oih1](../notes.d/NOTE-tmp8oih1.md). A critique of
   the "interactive turn" in social cognition research. De Jaegher et
   al.'s definition of interaction is pared to "Minimal Social
   Interaction" (conscious humans mutually and knowingly affecting one
@@ -82,7 +82,7 @@ summary: >-
   knowledge of another's task, communication, attention), and believing
   one interacts does as well as interacting in the gaze studies
   reviewed. It brackets whether interaction constitutes social
-  cognition. Its account is THEORY-tmptfjdu.
+  cognition. Its account is [THEORY-tmptfjdu](../theory.d/THEORY-tmptfjdu.md).
 ---
 <!-- inactive-ok-file: THEORY-520 — Proposed; an account this reading qualifies, named and not leaned on -->
 
@@ -104,7 +104,7 @@ Julius Schönherr and Evan Westra (2017; issue 2019), The British Journal for th
 
 ## Standing in the record
 
-Active, read in full in NOTE-tmp8oih1; its account is THEORY-tmptfjdu
-(Proposed). It qualifies THEORY-520 conceptually and criticizes LIT-571 on
+Active, read in full in [NOTE-tmp8oih1](../notes.d/NOTE-tmp8oih1.md); its account is [THEORY-tmptfjdu](../theory.d/THEORY-tmptfjdu.md)
+(Proposed). It qualifies [THEORY-520](../theory.d/THEORY-520.md) conceptually and criticizes [LIT-571](LIT-571.md) on
 one point (coercion). Version 1's description of it as a critic of the
 constitution claim was an overstatement (history, version 2).

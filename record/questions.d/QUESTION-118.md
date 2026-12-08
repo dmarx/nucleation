@@ -298,7 +298,7 @@ stays Open.
 
 ## Note of 2026-12-08: Pham (2025), read
 
-From the reading in NOTE-tmp61iea (LIT-tmpog7d8; THEORY-tmplre4u,
+From the reading in [NOTE-tmp61iea](../notes.d/NOTE-tmp61iea.md) ([LIT-tmpog7d8](../literature.d/LIT-tmpog7d8.md); [THEORY-tmplre4u](../theory.d/THEORY-tmplre4u.md),
 which now `bears_on` this question). **A rival, non-causal candidate
 answer.** Pham's account of what carries an organized group through change
 of members and of structure is its goal or function: the group "persists as
@@ -318,7 +318,7 @@ unchanged and stays Open.
 
 ## Note of 2026-12-08: Sani, Herrera and Bowe (2009), read
 
-From the reading in NOTE-tmpzpfr9 (LIT-tmpmt0id; THEORY-tmp859oj), read as a stand-in for Sani 2025 (LIT-tmp0lc87, Unfetched) for its perceived-persistence half only.
+From the reading in [NOTE-tmpzpfr9](../notes.d/NOTE-tmpzpfr9.md) ([LIT-tmpmt0id](../literature.d/LIT-tmpmt0id.md); [THEORY-tmp859oj](../theory.d/THEORY-tmp859oj.md)), read as a stand-in for Sani 2025 ([LIT-tmp0lc87](../literature.d/LIT-tmp0lc87.md), Unfetched) for its perceived-persistence half only.
 **Background.** It offers a validated measure for one of the competing
 answers A5 named, "participant recognition": a 12-item scale of how
 continuous members see their group, in two dimensions, norms "seen as
@@ -326,6 +326,6 @@ transmitted from one generation to another" and periods "seen as causally
 interconnected" (p. 5), distinct from identification (p. 7). It says
 nothing about branching or which successor continues. Sani 2025, whose
 schism half bears on the branching part, was not reached; Sani and Reicher
-2000 (LIT-tmp03k8l), which states the schism model ("lack of consensus
+2000 ([LIT-tmp03k8l](../literature.d/LIT-tmp03k8l.md)), which states the schism model ("lack of consensus
 indicates the existence of different groups", in its abstract), is
 registered Deferred. No relation. The question stays Open.

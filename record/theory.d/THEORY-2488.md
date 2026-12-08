@@ -84,8 +84,8 @@ asks only that a reading confirm the work states this account.
 
 ## Note of 2026-12-08: Rust (2025), read
 
-A parallel, no relation. Rust (2025), LIT-tmpli34g, read in
-NOTE-tmpnpw8t, also keeps a system's own maintenance (operational closure)
+A parallel, no relation. Rust (2025), [LIT-tmpli34g](../literature.d/LIT-tmpli34g.md), read in
+[NOTE-tmpnpw8t](../notes.d/NOTE-tmpnpw8t.md), also keeps a system's own maintenance (operational closure)
 apart from its being a source of activity (interactional asymmetry). He
 notes that autocatalytic sets meet both and are not agents (pp. 33-35). He
 grounds agents' norms in the closed organization, as this account does.

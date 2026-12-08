@@ -1,7 +1,7 @@
 ---
 status: Active
 status_note: >-
-  read in full 2026-12-08 (NOTE-tmp98gmw) from the publisher's open-access
+  read in full 2026-12-08 ([NOTE-tmp98gmw](../notes.d/NOTE-tmp98gmw.md)) from the publisher's open-access
   PDF (CC BY 4.0) at Cambridge Core; worth reading as the shortest case
   for locating a norm of a cognitive institution in practice rather than
   in mental models, against Frolov's post-Northian account, and for the
@@ -53,7 +53,7 @@ summary: >-
   A second location problem: adaptation fails as a criterion of
   rationality where an institution cannot be told apart from its
   environment, and coordination is proposed instead. Read in
-  NOTE-tmp98gmw; its account is THEORY-tmpx84ix. ChatGPT's description in
+  [NOTE-tmp98gmw](../notes.d/NOTE-tmp98gmw.md); its account is [THEORY-tmpx84ix](../theory.d/THEORY-tmpx84ix.md). ChatGPT's description in
   the exchange "Susan Hurley Themes" ("rather than exclusively in internal
   mental models") was partly right: the paper gives mental models no place
   at all.
@@ -80,11 +80,11 @@ Enrico Petracca and Shaun Gallagher (2025), Journal of Institutional Economics 2
 
 ## Standing in the record
 
-Read in full in NOTE-tmp98gmw; its account is THEORY-tmpx84ix (Proposed).
-It bears on DISTINCTION-014, TERM-229, THEORY-414, CLAIM-1284 and
-QUESTION-264, and runs parallel to the socially extended account of
-LIT-1721. It cites Werner 2024 (p. 16) only as interest from outside
-economics, and LIT-tmpjh637 only in a list (p. 2).
+Read in full in [NOTE-tmp98gmw](../notes.d/NOTE-tmp98gmw.md); its account is [THEORY-tmpx84ix](../theory.d/THEORY-tmpx84ix.md) (Proposed).
+It bears on [DISTINCTION-014](../distinctions.d/DISTINCTION-014.md), [TERM-229](../terms.d/TERM-229.md), [THEORY-414](../theory.d/THEORY-414.md), [CLAIM-1284](../claims.d/CLAIM-1284.md) and
+[QUESTION-264](../questions.d/QUESTION-264.md), and runs parallel to the socially extended account of
+[LIT-1721](LIT-1721.md). It cites Werner 2024 (p. 16) only as interest from outside
+economics, and [LIT-tmpjh637](LIT-tmpjh637.md) only in a list (p. 2).
 
 ### Before reading
 

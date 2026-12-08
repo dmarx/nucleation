@@ -226,16 +226,16 @@ constraints on the system."
 
 ## Note of 2026-12-08: Lewis-Martin (2023), read
 
-Supported, and extended to groups by THEORY-tmpkg428 (relation `extends`). LIT-tmpggw76 (NOTE-tmp2he7n), chapter 1 of Lewis-Martin's thesis and a version of his Synthese article, takes LIT-566's individuality condition as the overlooked one in group-agency work (p. 40). It agrees that individuality is necessary and not sufficient: "All agents need to be self-individuating systems, but not all self-individuating systems need to be agents" (p. 46). It qualifies the account in one respect: it treats precariousness as "not as vital" as operational closure (p. 46), whereas LIT-566's autonomy includes running down in isolation. It also falls short of this account's own separation. Its §6 calls a rescue chain and a university group agents after checking only individuality, never asymmetry or normativity. This does not meet the `promote_when`, since it adds no case to Table 1's sorting and argues from the same definitions. No status change.
+Supported, and extended to groups by [THEORY-tmpkg428](THEORY-tmpkg428.md) (relation `extends`). [LIT-tmpggw76](../literature.d/LIT-tmpggw76.md) ([NOTE-tmp2he7n](../notes.d/NOTE-tmp2he7n.md)), chapter 1 of Lewis-Martin's thesis and a version of his Synthese article, takes [LIT-566](../literature.d/LIT-566.md)'s individuality condition as the overlooked one in group-agency work (p. 40). It agrees that individuality is necessary and not sufficient: "All agents need to be self-individuating systems, but not all self-individuating systems need to be agents" (p. 46). It qualifies the account in one respect: it treats precariousness as "not as vital" as operational closure (p. 46), whereas [LIT-566](../literature.d/LIT-566.md)'s autonomy includes running down in isolation. It also falls short of this account's own separation. Its §6 calls a rescue chain and a university group agents after checking only individuality, never asymmetry or normativity. This does not meet the `promote_when`, since it adds no case to Table 1's sorting and argues from the same definitions. No status change.
 
 ## Note of 2026-12-08: Rust (2025), read
 
 Background, and it qualifies the account; no relation beyond
-THEORY-tmpxw75q's `extends` THEORY-1119. Rust (2025), LIT-tmpli34g, read in
-NOTE-tmpnpw8t, adopts the three conditions and their order: "Condition (3)
+[THEORY-tmpxw75q](THEORY-tmpxw75q.md)'s `extends` [THEORY-1119](THEORY-1119.md). Rust (2025), [LIT-tmpli34g](../literature.d/LIT-tmpli34g.md), read in
+[NOTE-tmpnpw8t](../notes.d/NOTE-tmpnpw8t.md), adopts the three conditions and their order: "Condition (3)
 is the diﬀerentiating feature of minimal agents" (p. 33). He applies them
-to human groups (THEORY-tmpxw75q), and reads two of them differently from
-LIT-566:
+to human groups ([THEORY-tmpxw75q](THEORY-tmpxw75q.md)), and reads two of them differently from
+[LIT-566](../literature.d/LIT-566.md):
 
 - **Asymmetry.** Rust reads it as causal power (p. 34), not as the
   parametric modulation of Eqs. 1-3. He calls it "the least worked out of

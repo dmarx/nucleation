@@ -38,8 +38,8 @@ date: '2026-12-08'
 source:
 - LIT-tmplxyuz
 summary: >-
-  Schönherr and Westra (2017), LIT-tmplxyuz, read in full in
-  NOTE-tmp8oih1. A methodological account, argued from four literatures
+  Schönherr and Westra (2017), [LIT-tmplxyuz](../literature.d/LIT-tmplxyuz.md), read in full in
+  [NOTE-tmp8oih1](../notes.d/NOTE-tmp8oih1.md). A methodological account, argued from four literatures
   (joint Simon, Level-2 perspective-taking, infant imitation,
   conversational alignment) and from gaze fMRI studies, all reported, no
   new data. The sharp edge: it does not argue that interaction cannot
@@ -55,7 +55,7 @@ summary: >-
 
 Schönherr and Westra (2017; BJPS 70(1), 27–52, 2019), "Beyond
 'Interaction': How to Understand Social Effects on Social Cognition",
-LIT-tmplxyuz, read in full in NOTE-tmp8oih1 from the second author's
+[LIT-tmplxyuz](../literature.d/LIT-tmplxyuz.md), read in full in [NOTE-tmp8oih1](../notes.d/NOTE-tmp8oih1.md) from the second author's
 upload of the advance-access article. Pages are the advance-access PDF's.
 
 ## What was actually shown
@@ -112,10 +112,10 @@ report neither.
 ## Connections
 
 - It is the methodological counterpart of the paper's conceptual critique
-  of the autonomy definition, which bears on THEORY-520 (dated note
+  of the autonomy definition, which bears on [THEORY-520](THEORY-520.md) (dated note
   there). The two accounts can both be right: this one is about what
-  contrasts show, THEORY-520 about what an interaction is, so no `rivals`.
+  contrasts show, [THEORY-520](THEORY-520.md) about what an interaction is, so no `rivals`.
 - Its screening-off move (real interaction as a distal cause screened off
   by the participant's representation, p. 21) has the shape of the test
-  QUESTION-tmpm1lkd asks for; that link is the assistant's inference and
+  [QUESTION-tmpm1lkd](../questions.d/QUESTION-tmpm1lkd.md) asks for; that link is the assistant's inference and
   is recorded as a note on the question, not as an edge.

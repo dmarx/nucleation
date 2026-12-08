@@ -37,8 +37,8 @@ defeated_if: >-
 bears_on:
 - QUESTION-264
 summary: >-
-  Gallagher and Petracca (online 2022), LIT-tmpjh637, read in full in
-  NOTE-tmpucw31. Using Hawley's distinction between reliability and trust,
+  Gallagher and Petracca (online 2022), [LIT-tmpjh637](../literature.d/LIT-tmpjh637.md), read in full in
+  [NOTE-tmpucw31](../notes.d/NOTE-tmpucw31.md). Using Hawley's distinction between reliability and trust,
   they argue that the extended-mind criteria for mind extension test only
   reliability, and that cognitive institutions need relational trust to be
   sustained. The sharp edge: it is a conceptual argument with no data; the
@@ -53,8 +53,8 @@ summary: >-
 ## Source
 
 Gallagher and Petracca, "Trust as the glue of cognitive institutions",
-Philosophical Psychology, online 2022-10-16, LIT-tmpjh637, read in full in
-NOTE-tmpucw31 from the publisher's version of record. Pages are the
+Philosophical Psychology, online 2022-10-16, [LIT-tmpjh637](../literature.d/LIT-tmpjh637.md), read in full in
+[NOTE-tmpucw31](../notes.d/NOTE-tmpucw31.md) from the publisher's version of record. Pages are the
 online-first article's 1-21.
 
 ## What was actually shown
@@ -105,14 +105,14 @@ the extended-mind model; the authors show they do not.
 
 ## Connections
 
-- **QUESTION-264** (`bears_on`): an account of what an institution needs to
+- **[QUESTION-264](../questions.d/QUESTION-264.md)** (`bears_on`): an account of what an institution needs to
   reproduce itself through time, relational trust and not reliance alone.
-- **CLAIM-602**, **CLAIM-673**: a parallel; the suspected atrophy runs the
+- **[CLAIM-602](../claims.d/CLAIM-602.md)**, **[CLAIM-673](../claims.d/CLAIM-673.md)**: a parallel; the suspected atrophy runs the
   same way as their erosion by disuse, without their model or premises. No
   relation: a suspicion is not evidence.
-- **CLAIM-1456**: a contrast; the account counts only loss.
-- **CLAIM-277**: a contrast; trust as a regularity of earned grants is
+- **[CLAIM-1456](../claims.d/CLAIM-1456.md)**: a contrast; the account counts only loss.
+- **[CLAIM-277](../claims.d/CLAIM-277.md)**: a contrast; trust as a regularity of earned grants is
   reliability in this account's terms.
-- The same authors' later account of norms, from LIT-tmpiy5qh, is
-  THEORY-tmpx84ix; the two share the SEM frame and neither depends on the
+- The same authors' later account of norms, from [LIT-tmpiy5qh](../literature.d/LIT-tmpiy5qh.md), is
+  [THEORY-tmpx84ix](THEORY-tmpx84ix.md); the two share the SEM frame and neither depends on the
   other.

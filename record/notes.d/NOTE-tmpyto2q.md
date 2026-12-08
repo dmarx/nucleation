@@ -35,10 +35,10 @@ summary: >-
 
 ## Contribution
 
-It takes the fat-handedness result of Baumgartner and Gebharter (LIT-1934)
+It takes the fat-handedness result of Baumgartner and Gebharter ([LIT-1934](../literature.d/LIT-1934.md))
 into the extended-cognition debate, against the most developed attempt to
 settle that debate by Craver's mutual manipulability, Kaplan's 2012 paper
-(LIT-tmpb7c97). It shows the attempt fails on both readings of MM, and it
+([LIT-tmpb7c97](../literature.d/LIT-tmpb7c97.md)). It shows the attempt fails on both readings of MM, and it
 generalizes to the claim that the extension of cognition cannot be
 settled experimentally. It also states, in passing, the misreadings it
 finds in Kaplan: that MM is only sufficient, and that MM can demarcate a
@@ -141,38 +141,38 @@ mechanism once its parthood condition is set aside.
 
 ## Bearing on the record
 
-- **THEORY-1288** (Active): **supports; the same result applied to
+- **[THEORY-1288](../theory.d/THEORY-1288.md)** (Active): **supports; the same result applied to
   cognition**, by the same first author. Pp. 9–10 and 14 restate both
   halves: impossibility of ideal top-down interventions, and a
   common-cause model for every constitutive one.
-- **CLAIM-528** (Active): **corroborates** its second sense. On
+- **[CLAIM-528](../claims.d/CLAIM-528.md)** (Active): **corroborates** its second sense. On
   Kaplan's own case, every manipulation of block matching also changes a
   part on another path (pp. 7–10). Footnote 4's point that a chain rules
   out constitution matches the claim's first sense, that a diachronic
   pathway can be located as a cause.
-- **QUESTION-598** (Answered): **bears on it, supporting the answer "in
+- **[QUESTION-598](../questions.d/QUESTION-598.md)** (Answered): **bears on it, supporting the answer "in
   general, no"**: "There cannot exist an experimentum crucis for
   constitution" (p. 16).
-- **CLAIM-530** (Active): **corroborates.** The record's claim that the
+- **[CLAIM-530](../claims.d/CLAIM-530.md)** (Active): **corroborates.** The record's claim that the
   manipulability conditions cannot put an outside controller outside and
   an internal producer inside, so parthood does it, is p. 7 n. 2's point:
   MM "is not designed for mechanism demarcation".
-- **THEORY-1287** (Active): **supports, and checks second-hand a reading
-  it left unchecked.** THEORY-1287 says MM is "reported to add a parthood
+- **[THEORY-1287](../theory.d/THEORY-1287.md)** (Active): **supports, and checks second-hand a reading
+  it left unchecked.** [THEORY-1287](../theory.d/THEORY-1287.md) says MM is "reported to add a parthood
   condition" and that this was not checked. P. 5 states MM with parthood
   as condition (i), citing Craver 2007, 159; that is a report, not
   Craver's text.
-- **THEORY-1294** (Proposed): **parallel and further source.** Pp. 16–18
-  give the abductive account of constitution THEORY-1294 states:
+- **[THEORY-1294](../theory.d/THEORY-1294.md)** (Proposed): **parallel and further source.** Pp. 16–18
+  give the abductive account of constitution [THEORY-1294](../theory.d/THEORY-1294.md) states:
   fat-handed coupling as the mark, inductive corroboration, and
-  preference by explanatory power. It does not meet THEORY-1294's
+  preference by explanatory power. It does not meet [THEORY-1294](../theory.d/THEORY-1294.md)'s
   promote_when, which this note does not test.
-- **LEAD-tmpru4se** (Open): **qualifies; it supports dropping "realize"**.
+- **[LEAD-tmpru4se](../leads.d/LEAD-tmpru4se.md)** (Open): **qualifies; it supports dropping "realize"**.
   The lead's enabling role (a precondition whose removal stops the
   perspective) is the kind of falsifying, surgical result p. 17 allows.
-- **LIT-tmpb7c97** (Kaplan 2012, Unavailable): this reading reports its
+- **[LIT-tmpb7c97](../literature.d/LIT-tmpb7c97.md)** (Kaplan 2012, Unavailable): this reading reports its
   criterion and application; see its status note.
-- **THEORY-582** and **THEORY-591**: background only; the internalist and
+- **[THEORY-582](../theory.d/THEORY-582.md)** and **[THEORY-591](../theory.d/THEORY-591.md)**: background only; the internalist and
   coupling-constitution positions MM was meant to arbitrate (pp. 1–2).
   No note filed on them.
 
@@ -180,7 +180,7 @@ mechanism once its parthood condition is set aside.
 
 - It is conditional on supervenience, non-identity and non-causal
   constitution (pp. 3–4); a reader who drops non-causal constitution
-  (Leuridan's route, which THEORY-1288 records) escapes it.
+  (Leuridan's route, which [THEORY-1288](../theory.d/THEORY-1288.md) records) escapes it.
 - The pragmatic conclusion (pp. 17–18) is sketched on one pair of models,
   not worked through on cases.
 - The falsification half (p. 17: showing "that Φi and Ψ can be surgically
@@ -189,7 +189,7 @@ mechanism once its parthood condition is set aside.
   which pp. 12–13 say cannot be done for MM*, is not addressed.
 - It does not engage the later reply that recasts top-down experiments as
   interventions on the phenomenon's input (Craver, Glennan & Povich 2021,
-  LIT-1931; Gillett et al. 2022, LIT-tmpcqtu5), which postdate it.
+  [LIT-1931](../literature.d/LIT-1931.md); Gillett et al. 2022, [LIT-tmpcqtu5](../literature.d/LIT-tmpcqtu5.md)), which postdate it.
 - What it reports of Kaplan 2012 is its reconstruction; Kaplan's own
   wording was not checked.
 

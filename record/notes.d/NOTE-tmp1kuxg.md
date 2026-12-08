@@ -46,13 +46,13 @@ summary: >-
 The paper brings the 2021 "causal betweenness" version of mutual
 manipulability (MM) into the extended cognition (EC) debate, and argues
 that it disarms the fat-handedness objection there. That objection, from
-Baumgartner and Gebharter (2016, LIT-1934) and Baumgartner and Wilutzky
-(2017, LIT-tmpryfly), says a top-down intervention on a whole also changes
+Baumgartner and Gebharter (2016, [LIT-1934](../literature.d/LIT-1934.md)) and Baumgartner and Wilutzky
+(2017, [LIT-tmpryfly](../literature.d/LIT-tmpryfly.md)), says a top-down intervention on a whole also changes
 its components by another route, so MM settles nothing inside the head or
 out. The paper adds no formal result. Its contribution is a redescription:
 interlevel experiments become causal interventions on a phenomenon's
 input, with a worked case (Ballard et al.'s 1995 block copying). It also
-corrects Kaplan 2012 (LIT-tmpb7c97), one of its authors' papers, on the
+corrects Kaplan 2012 ([LIT-tmpb7c97](../literature.d/LIT-tmpb7c97.md)), one of its authors' papers, on the
 parthood condition.
 
 ## Key insight
@@ -104,7 +104,7 @@ constitutive.
    "would then likely not apply to any real-world experimental
    interventions" (the idealized spherical-neuron example).
 6. **The reformulation** (Reformulated, after Craver et al. 2021,
-   LIT-1931): "constitutive relevance is reframed as a relationship of
+   [LIT-1931](../literature.d/LIT-1931.md)): "constitutive relevance is reframed as a relationship of
    'causal betweenness'"; bottom-up experiments "test whether some putative
    component, ϕ-ing, is a necessary link in the causal chain between Ψin
    and Ψout"; top-down experiments "test the relationship between Ψin and ϕ
@@ -158,54 +158,54 @@ constitutive.
 
 ## Bearing on the record
 
-THEORY-tmp8c20u is filed from this reading.
+[THEORY-tmp8c20u](../theory.d/THEORY-tmp8c20u.md) is filed from this reading.
 
-- **CLAIM-528** (interventions show production, not constitution):
+- **[CLAIM-528](../claims.d/CLAIM-528.md)** (interventions show production, not constitution):
   supported, from the defending side. The defence makes what MM's
   experiments test a causal relation (results 6–7), which is the claim's
   first reading, and leaves synchronic constitution to parthood and
   metaphysics (fn 1, fn 5). Fn 5's "temporal duration" parallels the
   claim's third part without arguing it. Written as `corroborates`.
-- **THEORY-1288** (MM is unsatisfiable): its reach is qualified, and it is
+- **[THEORY-1288](../theory.d/THEORY-1288.md)** (MM is unsatisfiable): its reach is qualified, and it is
   not contradicted. The paper grants the premise ("one cannot intervene to
   change the phenomenon (the whole) without necessarily changing at least
   something about the components", Challenges) and escapes by redefining
   top-down experiments. It does not cite Baumgartner and Casini 2017
-  (LIT-1939) or Baumgartner, Casini and Krickel 2020 (LIT-1924), and does
+  ([LIT-1939](../literature.d/LIT-1939.md)) or Baumgartner, Casini and Krickel 2020 ([LIT-1924](../literature.d/LIT-1924.md)), and does
   not meet the common-cause underdetermination result.
-- **QUESTION-598**: consistent with its answer. The paper's interventions
+- **[QUESTION-598](../questions.d/QUESTION-598.md)**: consistent with its answer. The paper's interventions
   test whether a part lies causally between input and output, a
   diachronic question, and take parthood as given. Written as `bears_on`.
-- **CLAIM-530** (where maintenance is realized turns on parthood):
+- **[CLAIM-530](../claims.d/CLAIM-530.md)** (where maintenance is realized turns on parthood):
   supported. Under the causal-betweenness criterion parthood is what makes
   relevance constitutive (fn 1), and nothing in the reformulation separates
   an outside controller on the Ψin–Ψout path from an inside one. The
   claim's defeater, a condition other than parthood that such a controller
   fails, is not met. Written as `corroborates`.
-- **THEORY-1287** (mechanist experiments don't fix boundaries): a parallel.
+- **[THEORY-1287](../theory.d/THEORY-1287.md)** (mechanist experiments don't fix boundaries): a parallel.
   The paper assumes a boundary falls wherever the components are
   (Original) and relies on given parthood.
-- **LEAD-tmpru4se**: background and a contrast on scope. The Ψin/Ψout
+- **[LEAD-tmpru4se](../leads.d/LEAD-tmpru4se.md)**: background and a contrast on scope. The Ψin/Ψout
   design is a template for its four roles. If "realize" is read as causal
   betweenness, it is testable by intervention too.
-- **LEAD-126, LIT-1931**: the paper is an open, CC BY, secondhand account
+- **[LEAD-126](../leads.d/LEAD-126.md), [LIT-1931](../literature.d/LIT-1931.md)**: the paper is an open, CC BY, secondhand account
   of Craver, Glennan and Povich's reformulation (pp. 8801, 8812, 8821
-  quoted). It stands in for nothing; LIT-1931 stays unread.
-- **LIT-1925** (Krickel 2018): not cited. The paper cites Krickel 2020.
-- **LIT-tmpb7c97** (Kaplan 2012): a secondhand report by its own author
+  quoted). It stands in for nothing; [LIT-1931](../literature.d/LIT-1931.md) stays unread.
+- **[LIT-1925](../literature.d/LIT-1925.md)** (Krickel 2018): not cited. The paper cites Krickel 2020.
+- **[LIT-tmpb7c97](../literature.d/LIT-tmpb7c97.md)** (Kaplan 2012): a secondhand report by its own author
   among others, with two corrections (fn 1; "his answer was incomplete" on
   arm movements, Applying).
-- **LIT-tmpryfly** (Baumgartner and Wilutzky 2017; NOTE-tmpyto2q): the
+- **[LIT-tmpryfly](../literature.d/LIT-tmpryfly.md)** (Baumgartner and Wilutzky 2017; [NOTE-tmpyto2q](NOTE-tmpyto2q.md)): the
   paper's main target.
-- **THEORY-334** (block copiers look back rather than memorize; Ballard et
+- **[THEORY-334](../theory.d/THEORY-334.md)** (block copiers look back rather than memorize; Ballard et
   al. 1997): the same paradigm. The paper relays Ballard et al. 1995's
-  central-fixation control, which THEORY-334 does not report. Secondhand.
-- **THEORY-582** (coupling alone doesn't make cognition extended): a
+  central-fixation control, which [THEORY-334](../theory.d/THEORY-334.md) does not report. Secondhand.
+- **[THEORY-582](../theory.d/THEORY-582.md)** (coupling alone doesn't make cognition extended): a
   contrast. The paper offers MM against cognitive bloat as needing "no
   special assumptions about the nature of cognition" (Conclusion), which
-  is the premise THEORY-582 says such an argument needs.
-- **THEORY-612**: a parallel use of Independent Fixability against a
-  whole–part causal relation. THEORY-1294 (abductive inference of
+  is the premise [THEORY-582](../theory.d/THEORY-582.md) says such an argument needs.
+- **[THEORY-612](../theory.d/THEORY-612.md)**: a parallel use of Independent Fixability against a
+  whole–part causal relation. [THEORY-1294](../theory.d/THEORY-1294.md) (abductive inference of
   constitution) is not engaged.
 
 Quoted secondhand and not held: Woodward (2008, p. 209), Woodward (2015,

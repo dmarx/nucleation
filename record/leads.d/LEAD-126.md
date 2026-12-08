@@ -80,8 +80,8 @@ on; then Krickel, for [CLAIM-528](../claims.d/CLAIM-528.md)'s time scale.
 
 ## Note of 2026-12-08: Gillett, Whyte, Hewitson and Kaplan (2022), read
 
-An open, secondhand account of LIT-1931. LIT-tmpcqtu5 (Frontiers in
-Psychology, CC BY; read in full in NOTE-tmp1kuxg through Europe PMC's REST
+An open, secondhand account of [LIT-1931](../literature.d/LIT-1931.md). [LIT-tmpcqtu5](../literature.d/LIT-tmpcqtu5.md) (Frontiers in
+Psychology, CC BY; read in full in [NOTE-tmp1kuxg](../notes.d/NOTE-tmp1kuxg.md) through Europe PMC's REST
 interface) reports Craver, Glennan and Povich's reformulation and quotes
 it at pp. 8801, 8812 and 8821: phenomena individuated by an input–output
 profile, "constitutive relevance is reframed as a relationship of 'causal
@@ -89,6 +89,6 @@ betweenness'", and top-down experiments "test the relationship between Ψin
 and ϕ in conditions where Ψout is produced" (quoting p. 8821; "Mutual
 manipulability reformulated"). It reports, and does not reproduce, the
 arguments, and adds no condition beyond parthood that would decide where
-CLAIM-522 locates maintenance (see the note of this date on CLAIM-530). It
-is a stand-in for orientation only: LIT-1931 stays Unfetched and the lead
+[CLAIM-522](../claims.d/CLAIM-522.md) locates maintenance (see the note of this date on [CLAIM-530](../claims.d/CLAIM-530.md)). It
+is a stand-in for orientation only: [LIT-1931](../literature.d/LIT-1931.md) stays Unfetched and the lead
 stays open.

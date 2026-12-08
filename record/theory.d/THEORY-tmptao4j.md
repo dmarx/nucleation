@@ -40,8 +40,8 @@ bears_on:
 - QUESTION-259
 - QUESTION-461
 summary: >-
-  Slaby, Mühlhoff and Wüschner (2017), LIT-tmpe8dxl, read in full in
-  NOTE-tmp8zo1u. A working concept after Deleuze and Guattari's agencement:
+  Slaby, Mühlhoff and Wüschner (2017), [LIT-tmpe8dxl](../literature.d/LIT-tmpe8dxl.md), read in full in
+  [NOTE-tmp8zo1u](../notes.d/NOTE-tmp8zo1u.md). A working concept after Deleuze and Guattari's agencement:
   an affective arrangement is "a material-discursive formation as part of
   which affect is patterned, channeled, and modulated in recurrent and
   repeatable ways", its set-up and its live dynamics "two sides of the
@@ -58,8 +58,8 @@ summary: >-
 ## Source
 
 Slaby, Mühlhoff and Wüschner (2017; issue 2019), "Affective
-Arrangements", Emotion Review 11(1), 3-12, LIT-tmpe8dxl, read in full in
-NOTE-tmp8zo1u from the published version on the first author's homepage.
+Arrangements", Emotion Review 11(1), 3-12, [LIT-tmpe8dxl](../literature.d/LIT-tmpe8dxl.md), read in full in
+[NOTE-tmp8zo1u](../notes.d/NOTE-tmp8zo1u.md) from the published version on the first author's homepage.
 Pages are the journal's.
 
 ## What was actually shown
@@ -100,7 +100,7 @@ authors argue they cannot, but by description, not by a study.
   "backside where pressure is exerted" (pp. 6, 7, 9) are asserted, with no
   account of members' own concerns against which to judge them.
 - **Not mind invasion or autonomy.** Those are Slaby (2016),
-  THEORY-tmp3zlnh; this paper cites it only as a bridge to cultural
+  [THEORY-tmp3zlnh](THEORY-tmp3zlnh.md); this paper cites it only as a bridge to cultural
   studies (p. 4).
 - **No boundary criterion.** Arrangements are "nearly ubiquitous in social
   life" (p. 5), bounded by "thresholds of intensity" not operationalized.
@@ -109,16 +109,16 @@ authors argue they cannot, but by description, not by a study.
 
 ## Connections
 
-- **QUESTION-259** (`bears_on`): a description of heterogeneous processes
+- **[QUESTION-259](../questions.d/QUESTION-259.md)** (`bears_on`): a description of heterogeneous processes
   reproducing a pattern through sedimented habituation, "conservation
   devices" (p. 8); nothing on the conditions for self-governance.
-- **QUESTION-070** (`bears_on`): a parallel, exploitation without a
+- **[QUESTION-070](../questions.d/QUESTION-070.md)** (`bears_on`): a parallel, exploitation without a
   strategy behind it; not called manipulation.
-- **QUESTION-461** (`bears_on`): a case of an organization running on its
+- **[QUESTION-461](../questions.d/QUESTION-461.md)** (`bears_on`): a case of an organization running on its
   members' affect; no conditions given.
-- **TERM-193**: a parallel; architectural capture without an independent
+- **[TERM-193](../terms.d/TERM-193.md)**: a parallel; architectural capture without an independent
   standard.
-- **CLAIM-1473**: a parallel; sedimented roles are architecture in its
+- **[CLAIM-1473](../claims.d/CLAIM-1473.md)**: a parallel; sedimented roles are architecture in its
   sense.
-- **CLAIM-tmpb6gpn**, **TERM-066**: background and contrast; see
-  NOTE-tmp8zo1u.
+- **[CLAIM-tmpb6gpn](../claims.d/CLAIM-tmpb6gpn.md)**, **[TERM-066](../terms.d/TERM-066.md)**: background and contrast; see
+  [NOTE-tmp8zo1u](../notes.d/NOTE-tmp8zo1u.md).
