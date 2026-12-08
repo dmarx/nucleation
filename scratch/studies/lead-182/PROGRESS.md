@@ -50,3 +50,8 @@
 - Fetch and read LIT-3101 (Europe PMC PMC10822712).
 - Try LIT-3100 by the PMC OA bucket once.
 - File NOTEs, THEORYs, LIT updates, dated notes, changelog.
+- 2026-12-08: copies obtained (in the scratchpad, not committed): LIT-3099 from
+  arxiv.org/pdf/1711.00418 (the current version); LIT-3101 from Europe PMC
+  fullTextXML (isOpenAccess Y, CC BY); LIT-3100 from the PMC Open Access
+  bucket, pmc-oa-opendata.s3.amazonaws.com/PMC12386047.1/PMC12386047.1.xml
+  (CC BY), a route the 2026-11-22 run had not tried.
