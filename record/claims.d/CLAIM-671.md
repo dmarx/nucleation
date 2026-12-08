@@ -108,6 +108,7 @@ summary: >-
 <!-- inactive-ok-file: ARG-099 — filed from the same exchange, Rejected -->
 <!-- inactive-ok-file: CLAIM-603 — Proposed; cited with their standing -->
 <!-- inactive-ok-file: CLAIM-096 QUESTION-007 — Deferred; the authenticity line's reciprocal agency and its question, cited for the note that interdependence does not entail obligation -->
+<!-- inactive-ok-file: THEORY-tmp3qprc THEORY-tmpuhn33 THEORY-tmpmgdt6 — Proposed; the readings filed by the lead's run of 2026-12-08 -->
 
 # CLAIM-671: Imposed vulnerability strengthens responsibility
 
@@ -314,3 +315,27 @@ this claim among its "Nucleation anchors". The sketch builds a section
 on a claim whose role is supposed, resting on a principle the record
 does not hold (see "Why it is filed as supposed"); a manuscript drawn
 from it carries that condition with it. No change proposed.
+
+## Note of 2026-12-08: Goodin again, through a second restatement, for [LEAD-395](../leads.d/LEAD-395.md)
+
+Goodin's book and article ([LIT-2531](../literature.d/LIT-2531.md), [LIT-2535](../literature.d/LIT-2535.md)) were tried again on
+2026-12-08 and not reached. A second open restatement was read, Adobor
+(2022), [THEORY-tmp3qprc](../theory.d/THEORY-tmp3qprc.md), which `corroborates` this claim weakly: it
+confirms at second hand that the supposition is Goodin's ("It is
+dependency and vulnerability rather than voluntary acts of will which give
+rise to. . our most fundamental moral duties", cited to p. 34), that the
+duty is graded by how much the agent's choices affect the vulnerable
+party's interests (cited to p. 779), and that it is limited where others
+are willing to help, a cognate of the transfer route the claim's defeaters
+already list. It adds Goodin's remark that no dependency "is wholly
+natural" (cited to p. 191), which fits the claim's "imposed" vulnerability.
+It gives no argument for the principle and does not reach "Invulnerability
+as an Alternative" or the criteria of acceptable dependency.
+
+A contrast from the same run: Brown ([THEORY-tmpuhn33](../theory.d/THEORY-tmpuhn33.md)) and Faggion
+([THEORY-tmpmgdt6](../theory.d/THEORY-tmpmgdt6.md)) ground what is owed to a relier without any principle
+about vulnerability, in the obligated party's responsibility for the
+expectation or undertaking. On them, a transformation that raises a
+constituent's vulnerability strengthens the agent's responsibility only
+where the agent also created the expectation or holds the decision, which
+is [CLAIM-690](CLAIM-690.md)'s condition. No status change.
