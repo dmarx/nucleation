@@ -82,7 +82,6 @@ summary: >-
   SYNTHESIS scheme on 2026-11-07; it was admitted as an independent hypothesis under
   [ADR-075](../decisions.d/ADR-075.md).
 ---
-<!-- inactive-ok-file: ADR-076 — filed from the same exchange, Superseded -->
 <!-- inactive-ok-file: CLAIM-623 CLAIM-616 CLAIM-618 CASE-224 — filed from the same exchange, Proposed; components and restored owner contributions -->
 <!-- inactive-ok-file: SYNTHESIS-001 — filed from the same exchange, Superseded by CLAIM-615; the later thesis that rested on this one -->
 

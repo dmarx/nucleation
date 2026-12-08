@@ -85,7 +85,6 @@ summary: >-
   marked. The wording is A's; adopting it is the owner's call. Moved from [CLAIM-624](../claims.d/CLAIM-624.md) into the SYNTHESIS scheme on 2026-11-07;
   it was admitted as an independent hypothesis under [ADR-075](../decisions.d/ADR-075.md).
 ---
-<!-- inactive-ok-file: ADR-076 — filed from the same exchange, Proposed -->
 <!-- inactive-ok-file: CLAIM-624 — filed from the same exchange, Superseded -->
 <!-- inactive-ok-file: SYNTHESIS-004 SYNTHESIS-003 SYNTHESIS-001 — filed from the same exchange, Proposed or Deferred; cited as filed -->
 <!-- inactive-ok-file: CLAIM-016 TERM-086 — Deferred, Proposed; cited with their standing -->

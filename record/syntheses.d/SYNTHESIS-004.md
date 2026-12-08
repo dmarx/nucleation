@@ -83,7 +83,6 @@ summary: >-
   A's, corrected by the filer; adopting it is the owner's call. Moved from [CLAIM-610](../claims.d/CLAIM-610.md) into the
   SYNTHESIS scheme on 2026-11-07; it was admitted as an independent hypothesis under [ADR-075](../decisions.d/ADR-075.md).
 ---
-<!-- inactive-ok-file: ADR-076 — filed from the same exchange, Proposed -->
 <!-- inactive-ok-file: CLAIM-610 — filed from the same exchange, Superseded -->
 <!-- inactive-ok-file: SYNTHESIS-003 — filed from the same exchange, Proposed; the proposed thesis this supposed one is not a version of -->
 <!-- inactive-ok-file: CLAIM-487 SYNTHESIS-007 — Proposed or Superseded; parts of the supposed account, cited as held -->
