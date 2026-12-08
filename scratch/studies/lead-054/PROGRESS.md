@@ -37,11 +37,22 @@
   negative activation. Schallberger 2006 (zhaw.ch) restates this in a
   sentence only; not filed.
 
+## Filed (2026-12-08)
+
+- Vargas: NOTE-tmpt1jaj, THEORY-tmpjr4yu (corroborates CLAIM-872, CLAIM-441),
+  ARG-tmpxp12w; LIT-3067 Active.
+- Ilies et al.: LIT-tmpm6wo3, NOTE-tmpsylui, THEORY-tmp6oh2g (no edge).
+- LIT-3072/3064/3066/3069 Unavailable; LIT-3063/3065 Unfetched.
+- Dated notes: CLAIM-441, CLAIM-872, CLAIM-440, CLAIM-162, LEAD-054.
+- Curation entry record/curation.d/2026/12/08/150820.md; changelog
+  fragment record/changelog.d/lead-054.md.
+
 ## Next
 
-- File Vargas (NOTE, THEORY, LIT Active) and Ilies et al. (new LIT, NOTE,
-  THEORY), the status moves of the five unread LITs, dated notes on
-  CLAIM-441, CLAIM-872, LEAD-054, an ARG on Vargas's support, changelog.
+- Nothing in this run's scope. Remaining for the lead: a copy of Fullagar
+  and Kelloway; re-analysis of Vargas et al.'s Zenodo data without the
+  enjoyment item; web.archive.org for Csikszentmihalyi and LeFevre; the
+  separating measure.
 
 ## Choices
 
