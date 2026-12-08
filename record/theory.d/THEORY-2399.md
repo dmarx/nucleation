@@ -81,3 +81,7 @@ authors could relax; the paper is known to present CIRL as a framework, and
 later work by the same group extends it to changing and influenceable
 rewards. That does not touch [CLAIM-1626](../claims.d/CLAIM-1626.md)'s second clause, which is about
 warrant, not representation.
+
+## Note of 2026-12-08: Hadfield-Menell et al. (2016), read
+
+Confirmation of the expected reading. Read in NOTE-tmpzpzs5, from arXiv 1606.03137v4, for LEAD-343. Every clause of the statement is in the text: a "two-player Markov game with identical payoffs between a human or principal, H, and a robot or agent, R", with "Θ a set of possible static reward parameters, only observed by H", sampled once with the initial state (Definition 1, p.4); optimal policies that produce "active teaching, active learning, and communicative actions" (abstract); a reduction to "a (single-actor) POMDP" (Theorem 1, p.5); and a demonstrator acting optimally in isolation as not, in general, the human's best response (Theorem 3, p.6). The promote_when is met, by a reading independent of the prior knowledge that filed this account; promotion is the owner's. One addition the record may want: the paper's own reason for the formalism is that "In AI, misalignment arises entirely from the information asymmetry between the principal and the agent" (p.4), the principal-agent problem without the agent's own desires. The wording is the assistant's (Claude, in this session).
