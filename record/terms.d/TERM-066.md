@@ -265,3 +265,12 @@ link is the standard from outside the captured process: in Slaby's
 workplace, "the very subjects whose evaluative outlooks are needed to make
 these critical assessments are themselves the targets" (Outlook), so the
 evaluation is formed by the party it would judge. No relation.
+
+## Note of 2026-12-08: Slaby, Mühlhoff and Wüschner (2017), read
+
+From NOTE-tmp8zo1u (LIT-tmpe8dxl). **A contrast only.** The paper's nearest
+point is affect allocating influence in a team: "who is—on the level of
+such subliminal affective resonances—able to resonate with others so as to
+influence and control group decisions and implicit norms?" (p. 7). That is
+the channel without an evaluation of evidence or a standard from outside.
+No relation.

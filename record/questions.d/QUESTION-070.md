@@ -207,3 +207,16 @@ the designed case from the emergent one, which is what the question needs.
 He does not call it manipulation ("hack", "invasion", "exploit"). For part
 2 he names the domain and its "operative goals", not an agent who answers
 for them. Relation: THEORY-tmp3zlnh `bears_on`.
+
+## Note of 2026-12-08: Slaby, Mühlhoff and Wüschner (2017), read
+
+From NOTE-tmp8zo1u (LIT-tmpe8dxl), filed as THEORY-tmptao4j. **A parallel,
+not an answer.** For part 1, the paper describes arrangements that
+"exploit affective relations" (p. 6) while warning that a focus on
+"'purposes,' 'intentions,' or 'strategies'" "risks molding affective
+arrangements in a too linearly rational direction" (p. 8); they are often
+"the result of tinkering, deliria, pathological processes, historical
+drift, or accidental encounters" (p. 8). That is the question's shape, an
+exploitative effect with no one intending it, but the paper does not speak
+of manipulation or of a wrong, and says nothing on part 2. Relation:
+THEORY-tmptao4j `bears_on`.
