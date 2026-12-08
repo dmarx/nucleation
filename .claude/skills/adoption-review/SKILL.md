@@ -16,11 +16,17 @@ this file holds the steps, and changes when a step proves wrong.
 
 Cut a branch from `staging`. Run
 
-    python3 -I scratch/tools/adoption_signals.py . <scratchpad>/signals.json
+    python3 -I scratch/tools/adoption_signals.py . <scratchpad>/signals.json \
+      --lint=<scratchpad>/lint.log
 
-which prints, for each Proposed ADR: age in days; files citing it;
-`inactive-ok` directives excusing it, and how many say it is being applied;
-and citations from CLAUDE.md, skills, workflows and `luria.yaml`. Keep the
+which prints, for each Proposed ADR: age in days; the sites the lint lists
+as citing it unacknowledged (`unack`); files citing it; `inactive-ok`
+directives excusing it, and how many say it is being applied; and citations
+from CLAUDE.md, skills, workflows and `luria.yaml`. Take the lint log from
+the latest Promote or Docs run on main (`gh api
+repos/<owner>/<repo>/actions/jobs/<lint job id>/logs`). Its count and the
+directives are what the owner sees: adopting a decision clears both, since
+CI's repair prunes a directive that no longer excuses anything. Keep the
 output for the workbench entry. Do not trust the counts as verdicts: a
 decision can be cited often because it is argued over.
 
