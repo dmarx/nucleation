@@ -68,3 +68,7 @@ claim does not argue from it, so no relation is written.
   goals likely systems will have. A known objection, named as such: moral
   realists and some Kantians argue that sufficient rationality constrains
   final goals.
+
+## Note of 2026-12-08: Bostrom (2012), read
+
+Confirmation of the expected reading. Read in full in NOTE-tmp6biuu, from the author's own copy, for LEAD-343. The paper states the thesis in the words the statement paraphrases: "Intelligence and final goals are orthogonal axes along which possible agents can freely vary. In other words, more or less any level of intelligence could in principle be combined with more or less any final goal" (§1.2, p.3), with "intelligence" meaning "something like instrumental rationality—skill at prediction, planning, and means-ends reasoning in general" (p.4). The conclusion that a superintelligence's goals "need not resemble human values" is the paper's: "we cannot blithely assume that a superintelligence will necessarily share any of the final values stereotypically associated with wisdom and intellectual development in humans" (p.14). Two precisions: the thesis holds "modulo some weak constraints" (memory, functional integration, self-modification, p.3), and it is a claim of possibility, not ease (fn.4). The promote_when is met, by a reading independent of the prior knowledge that filed this account; promotion is the owner's. The wording is the assistant's (Claude, in this session).

@@ -25,6 +25,28 @@
 
 ## Done
 
+- Copies located 2026-12-08 (downloads in the scratchpad's lead-343/dl,
+  not committed): Bostrom (nickbostrom.com PDF), CIRL (arXiv 1606.03137v4),
+  Corrigibility (intelligence.org PDF), AI Control (arXiv 2312.06942v5),
+  Gabriel 2020 (arXiv 2001.09768, the published CC BY PDF), Hadfield-Menell
+  and Hadfield (arXiv 1804.04268v1), Hadfield, Trivedi, Hadfield-Menell
+  2026 (Knight Institute HTML, full text). Gabriel and Keeling 2025:
+  link.springer.com PDF returned a "Client Challenge" page (2026-12-08);
+  no other copy (OpenAlex, Semantic Scholar, arXiv) -> Unfetched.
+- All seven read.
+- Filed: NOTE-tmp6biuu (Bostrom), LIT-3309 Active v2, dated notes on
+  THEORY-2380, THEORY-2407.
+
+## Scaffolded, to fill
+
+- NOTE-tmpzpzs5 CIRL, NOTE-tmphn0c4 Corrigibility, NOTE-tmpt9grn AI
+  Control, NOTE-tmp5tvoh Hadfield 2026, NOTE-tmpxr1um Gabriel 2020,
+  NOTE-tmp1rot6 Hadfield-Menell and Hadfield; THEORY-tmp0z4r9 (Hadfield
+  2026, no expected reading existed); CLAIM-tmplgoyz (survey finding);
+  ARG-tmpib8ix (finding to CLAIM-1601).
+
 ## Next
 
-- Locate copies.
+- Fill the six NOTEs, update their LITs, dated notes on the expected
+  readings; LIT-3371 Unfetched; finding claim and ARG; dated notes on
+  CLAIM-1601, CLAIM-1630, QUESTION-568, CLAIM-1664, LEAD-343; changelog.
