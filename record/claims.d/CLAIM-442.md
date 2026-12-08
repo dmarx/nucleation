@@ -129,6 +129,7 @@ bears_on:
 ---
 <!-- inactive-ok-file: TERM-053 — Superseded by ADR-070 (conferral, TERM-103; grant, TERM-101); cited as the term of its time -->
 <!-- inactive-ok-file: CLAIM-432 — Proposed; the identification of conflict with the gap, and the claim whose reading of remorse disagrees with this one's, cited as open -->
+<!-- inactive-ok-file: CLAIM-1437 — Proposed; the alternative whose reading of this claim the note of 2026-12-08 addresses -->
 <!-- ref::uses-file: TERM-017 — noticing an impulse "suspends the step from its momentary dominance to its control of action", a change in grants with claims fixed, is TERM-017's suspension -->
 <!-- ref::uses-file: TERM-094 — the emotion of the title, "action readiness claiming control precedence", put on the claim side of the gap, is TERM-094's sense -->
 
@@ -227,3 +228,16 @@ changes nothing in the claim.
   disagree about the case on that condition. [CLAIM-432](CLAIM-432.md)'s note of the
   same date states the disagreement from its side, and neither entry
   settles whether such an appraisal is the corporation's.
+
+## Note of 2026-12-08: Scarantino (2017) and Van Kleef (2009), read
+
+A parallel, no edge. [CLAIM-1437](CLAIM-1437.md) needs this claim's "a perspective's
+valence is read on its claims" taken epistemically. Both readings of
+[LEAD-313](../leads.d/LEAD-313.md) take expressions that way. Scarantino: an expression carries
+natural information about an emotion, a probabilistic difference-maker,
+whether or not the emotion is there (p. 177; [NOTE-tmp3b3br](../notes.d/NOTE-tmp3b3br.md)). Van Kleef:
+observers infer the expresser's feelings, appraisals and intentions from
+the expression (p. 185; [NOTE-tmphg1e2](../notes.d/NOTE-tmphg1e2.md)). Neither says anything about
+grants, or about the system's valence. The epistemic reading is the one
+the literature on emotional communication uses; the constitutive reading
+has no support in it.

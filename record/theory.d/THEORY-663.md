@@ -130,3 +130,15 @@ the idea he calls indirect reciprocity, under Trivers's name "generalized
 reciprocity" (note 3, p. 18), and cites it for the cost condition and for
 self-deception (pp. 12–13). Background: it confirms the record's reading
 that the multiparty section anticipates indirect reciprocity.
+
+## Note of 2026-12-08: Scarantino (2017) and Van Kleef (2009), read
+
+A parallel, no edge. For [LEAD-313](../leads.d/LEAD-313.md)'s question of honest and dishonest
+emotional signalling. Scarantino ([NOTE-tmp3b3br](../notes.d/NOTE-tmp3b3br.md)) builds sham emotion into
+expression: a feigned anger display "naturally mean[s] anger and
+consequently express[es] it, whether or not anger is actually
+instantiated" (p. 177); credibility rests on control precedence and on
+reputational costs (pp. 180-181), which is a mechanism by which sham
+versions can be detected or discounted. Van Kleef ([NOTE-tmphg1e2](../notes.d/NOTE-tmphg1e2.md)) reports
+people using displays of emotion strategically, "such as expressing
+sadness to solicit help" (p. 185).
