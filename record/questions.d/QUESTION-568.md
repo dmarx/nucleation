@@ -114,3 +114,28 @@ literature's own account of these risks says which are new in kind.
 <!-- inactive-ok-file: THEORY-2549 — Proposed; the readings filed from Krier (2026) and the entries this note sets beside it -->
 
 Evidence, written as `bears_on` from [THEORY-2549](../theory.d/THEORY-2549.md). Krier (2026), read in full ([NOTE-2450](../notes.d/NOTE-2450.md)), offers a reply of the second kind the question lists, inseparability by mechanism, for two of the rival's families. Reward hacking and misgeneralization are "a standard statistical robustness and specification failure" (p.18); bureaucracies reward-hack too, which the Government Accountability Office exists to discourage (p.11) and Jensen and Meckling's monitoring and bonding mitigate (pp.20–21); and the remedy is shared, "better RL … (on the model side) and better scaffolds and sandboxes (on the deployment side)" (p.18). It meets the question's "reason the shared mechanism needs a shared remedy" only in part, since it keeps a model-side remedy. It says nothing on unfamiliar capabilities or rapid scalable execution beyond the general claim that harness boundaries hold. The reply is argued, not shown. If the owner wants it filed as an answer candidate, it would be a claim in Krier's voice tested against [ADR-075](../decisions.d/ADR-075.md); this note does not file one.
+
+## Note of 2026-12-08: what seven works of A85's map hold new in kind
+
+<!-- inactive-ok-file: THEORY-2407 THEORY-2409 THEORY-2404 THEORY-2403 THEORY-tmp0z4r9 — Proposed or new; the readings named as evidence -->
+
+LEAD-343 read seven works of A85's map and asked each which risks it holds
+new in kind. Most of the technical works give an organizational analogue
+for their own mechanism. Bostrom (2012, THEORY-2407) applies instrumental
+convergence to humans throughout and says its countervailing reasons
+"often" come into play for them (p.10); Hadfield-Menell et al. (2016) call
+the AI case the principal-agent problem without the agent's own desires;
+Soares et al. (2015, THEORY-2409) present resistance to correction as a
+default of goal-directed rationality, not of artificial agents; Greenblatt
+et al. (2024, THEORY-2404) liken intentional subversion to an insider
+threat; and Hadfield-Menell and Hadfield (2018, THEORY-2403) read even
+strongly strategic AI through hold-up and renegotiation. What the works
+leave as artificial is of degree and setting: capability beyond what
+trusted labour can check, which AI control says no protocol it builds
+meets (p.18); a superintelligent singleton without the competitors that
+condition the human case (Bostrom, pp.11, 13); and the scale and
+substitution of AI agents in a society's decentralized enforcement
+(Hadfield, Trivedi and Hadfield-Menell 2026, THEORY-tmp0z4r9, §4). These
+are the material for a bounded concession: the mechanisms are
+organizational, the residue is the capability gap and the scale. No reply
+is filed; the question stays Open.

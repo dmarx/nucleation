@@ -133,3 +133,24 @@ and oversight. None is one of A85's central interlocutors.
 <!-- inactive-ok-file: CLAIM-1601 CLAIM-1630 — Proposed; the readings filed from Krier (2026) and the entries this note sets beside it -->
 
 The paper belongs in the survey. Krier (2026), read in full ([NOTE-2450](../notes.d/NOTE-2450.md)), is an insider's map and critique of the alignment discourse's canonical concepts (singletons, instrumental convergence, preference stability, selection, recursive self-improvement, "solving" alignment), citing Bostrom, Omohundro, Yudkowsky, Hendrycks, Bengio, Christiano, Cotra, Carlsmith, Greenblatt and Kokotajlo. It also shows where the discourse already reaches the institution: the GDM control roadmap (Phuong et al. 2026, p.22), multi-agent market design (Tomašev et al.), and Omohundro's own turn to "software 'harnesses' around potentially risky AI models" (p.18). Its bearing on the lead's three targets is in the notes of 2026-12-05 on [CLAIM-1601](../claims.d/CLAIM-1601.md), [CLAIM-1630](../claims.d/CLAIM-1630.md) and [QUESTION-568](../questions.d/QUESTION-568.md). The lead's scope, stage and status are unchanged.
+
+## Note of 2026-12-08: first run, seven works read
+
+<!-- inactive-ok-file: CLAIM-1601 CLAIM-1630 CLAIM-tmplgoyz ARG-tmpib8ix LIT-3371 LIT-3377 LIT-3362 — Proposed, new, Deferred or Unfetched; the claims, the finding and the works this note names -->
+
+A delegated run read seven works of A85's map in full: LIT-3309 (Bostrom
+2012), LIT-3361 (CIRL), LIT-3366 (Corrigibility), LIT-3355 (AI Control),
+LIT-3368 (Gabriel 2020), LIT-3375 (Hadfield-Menell and Hadfield 2018) and
+LIT-3384 (Hadfield, Trivedi and Hadfield-Menell 2026), each now Active with
+a NOTE; six confirm their expected readings, and the seventh is filed as
+THEORY-tmp0z4r9. LIT-3371 (Gabriel and Keeling 2025) answered a bot
+challenge and is Unfetched. No work needed registering. The finding is
+CLAIM-tmplgoyz, argued by ARG-tmpib8ix: none of the seven takes as its
+object the organization in which a model's capabilities are exercised,
+which corroborates CLAIM-1601 read strictly and bears out CLAIM-1630's
+narrowing; the dated notes of 2026-12-08 on CLAIM-1601, CLAIM-1630 and
+QUESTION-568 give the detail. What remains: the twenty-one other works the
+lead names, among them the Off-Switch Game (LIT-3377) and Safely
+Interruptible Agents (LIT-3362), the sociotechnical discourse, LIT-3371 by
+a human reader, and step 5, testing the map row by row. The lead's status
+and stage are unchanged.

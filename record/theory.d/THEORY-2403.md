@@ -29,6 +29,8 @@ source:
 - LIT-3375
 corroborates:
 - CLAIM-1664
+bears_on:
+- QUESTION-568
 summary: >-
   Hadfield-Menell and Hadfield, Incomplete Contracting and AI Alignment
   (2019). The account the record expects to draw from the work, attributed

@@ -28,6 +28,8 @@ rivals:
 - THEORY-2548
 extends:
 - THEORY-2556
+bears_on:
+- QUESTION-568
 summary: >-
   Bostrom, The Superintelligent Will (2012). The account the record expects
   to draw from the work, attributed at the owner's direction of 2026-12-02

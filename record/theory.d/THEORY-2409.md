@@ -26,6 +26,8 @@ tags:
 date: '2026-12-02'
 source:
 - LIT-3366
+bears_on:
+- QUESTION-568
 summary: >-
   Soares, Fallenstein, Yudkowsky and Armstrong, Corrigibility (2015). The
   account the record expects to draw from the work, attributed at the
