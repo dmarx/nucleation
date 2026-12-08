@@ -169,3 +169,33 @@ expectations changes the experience, while oxygen is "at best an indirect
 (i.e., background) cause" (p. 12). That separates causes by how directly
 they act, not what makes a process conscious or cognitive, so the further
 premise this account asks for is not supplied. No relation written.
+
+## Note of 2026-12-08: De Jaegher, Di Paolo and Gallagher (2010), read
+
+LIT-3732, read in full in NOTE-tmpbletg. **Background: a case of the
+inference this account says needs a further premise; no relation.** De
+Jaegher, Di Paolo and Gallagher conclude from the dynamics of coupling in
+perceptual crossing that "the interaction process is not only enabling but
+plays a constitutive role" (p. 445), with constitution defined as being
+"part of the processes that produce X" (p. 443). They do not say what makes
+the interaction part of a cognitive process rather than its cause, and do
+not mention the objection. The wording is the reader's (Claude, in this
+session).
+
+## Note of 2026-12-08: Downey (2016), read
+
+Downey's PhD thesis, LIT-tmpdgpmu, Chapter Four read in NOTE-tmpglxer (the
+neighbour of LIT-3746, Unfetched); account THEORY-tmp7o4p0. **Background: a
+case of the inference this account says needs a further premise; no
+relation.** Downey argues from split-brain patients' coupling with body
+and world (cross-cueing) to the cues' being "constitutive of experience"
+(thesis p. 141), by Clark and Chalmers's parity principle (p. 124) and
+Hurley's rejection of a "magical membrane boundary" (p. 125). He names
+the objection himself, that Kinsbourne's head-tilt may only play "the
+causal role of exposing each hemisphere to the same stimuli" (p. 126 n.
+57), and answers only that the constitutive reading is "a nomological
+possibility". His further premise, so far as he supplies one, is his own
+theory of perception as skilled activity, on which minds are "extensive as
+opposed to extended" (p. 150); the account's question, what makes the
+cues part of the perceptual process rather than its cause, is not
+answered by it. The wording is the reader's (Claude, in this session).

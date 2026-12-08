@@ -119,3 +119,22 @@ report neither.
   by the participant's representation, p. 21) has the shape of the test
   [QUESTION-607](../questions.d/QUESTION-607.md) asks for; that link is the assistant's inference and
   is recorded as a note on the question, not as an edge.
+
+## Note of 2026-12-08: De Jaegher, Di Paolo and Gallagher (2010), read
+
+LIT-3732, the paper Schönherr and Westra target, read in full in
+NOTE-tmpbletg. **A contrast; the two can both be right, so no `rivals`.**
+Their quotations check out: the Glossary definition with "their relational
+dynamics acquire an autonomy of their own" is on p. 441, and "complement
+and even replace individual mechanisms" is the abstract (p. 441). The
+exclusion of coercion they attack in the 2007 paper is here too: "The
+definition excludes such cases, for example situations of strong coercion"
+(p. 443). The paper's constitutive case, perceptual crossing, is a design
+in which co-presence, knowledge of the task and the belief that a partner
+is present stay the same across sensor and shadow contacts and only the
+coupling differs (pp. 444-445), which is the condition of this account's
+defeated_if; but perceptual crossing is not among the domains the account
+reviews, and the data are reported, not the paper's, so the defeated_if
+is not met. The paper also disclaims normativity: "This focus is not meant
+to be normative, as if interactive explanations were always preferable"
+(p. 441). The wording is the reader's (Claude, in this session).

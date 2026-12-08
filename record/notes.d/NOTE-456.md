@@ -181,3 +181,21 @@ explain) meets §3.4: turn-taking, which "truly has no non-interactive
 equivalent", is explained by covert imitation and priming, so "we owe our
 understanding of it to individualistic research" (p. 18). It answers
 neither open question: it does not test perceptual crossing. The wording is the reader's (Claude, in this session).
+
+## Note of 2026-12-08: De Jaegher, Di Paolo and Gallagher (2010), read
+
+LIT-3732, read in full in NOTE-tmpbletg. **Background: the same authors'
+restatement, with a role scheme added.** It recasts this paper's
+definition ("see [11], p. 493", p. 443) and answers in part the first open
+question above: Box 1 lists methods for studying interaction (dual EEG,
+Motion Energy Analysis, second-person methods; p. 442), and p. 444
+proposes a test, "testing the infant's susceptibility to external
+distraction when engaged vs. disengaged from the interaction". It gives the
+figures for the perceptual-crossing result C4 reports (65.9% against 23%
+of clicks; 52.2% against 15.2% of encounters; pp. 444-445), still
+second-hand (Auvray et al. 2009, LIT-tmp52jl1). It restates C5 more
+strongly and still without evidence: mirror-neuron activity "might even
+turn out to be epiphenomenal" (p. 445). The coercion exclusion C2 rests on
+is repeated: "The definition excludes such cases, for example situations
+of strong coercion" (p. 443). The wording is the reader's (Claude, in this
+session).

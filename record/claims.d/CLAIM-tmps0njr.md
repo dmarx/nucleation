@@ -75,3 +75,17 @@ can constitute and what would show it.
   ARG-tmp3f2v5 finds the twin case does not.
 - **That all conscious experience is so constituted.** The paper argues
   for one structure, phenomenal attunement (p. 2).
+
+## Note of 2026-12-08: De Jaegher, Di Paolo and Gallagher (2010), read
+
+LIT-3732, read in full in NOTE-tmpbletg. **A contrast, from the programme
+the claim's authors build on; no relation.** De Jaegher, Di Paolo and
+Gallagher's role scheme puts historical necessity under enabling, not
+constitution: an enabling condition is "necessary (either contemporaneously
+or historically) for X to occur", while "A constitutive element is part of
+the phenomenon (it must be present in the same time frame as the
+phenomenon)" (p. 443). On that scheme a history of coupling at most
+enables present experience. The paper does not argue against diachronic
+constitution, which postdates it, and leaves "the same time frame"
+unspecified, so it is a contrast in definition, not an objection. The
+wording is the reader's (Claude, in this session).
