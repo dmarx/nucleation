@@ -31,11 +31,10 @@ promote_when: >-
   beyond their stated uncertainties after the identified effects are
   corrected, as the critics of visual, colour and odour metrics hold.
 summary: >-
-  Isaac's "own considered view" (2025), [LIT-1361](../literature.d/LIT-1361.md), §5, kept here when the
-  twenty-second status review narrowed [THEORY-953](THEORY-953.md) and promoted it as a
-  report ([ADR-065](../decisions.d/ADR-065.md); [ADR-047](../decisions.d/ADR-047.md), kind 1). The argument does not rule out a shared
-  stimulus geometry or a shared response process as the common factor, and
-  the convergence is partial by the paper's own account.
+  Isaac's "own considered view" (2025), [LIT-1361](../literature.d/LIT-1361.md), §5, kept here when the twenty-second status review
+  narrowed [THEORY-953](THEORY-953.md) and promoted it as a report ([ADR-065](../decisions.d/ADR-065.md)). The argument does not rule
+  out a shared stimulus geometry or a shared response process as the common factor, and the convergence is partial by the paper's own
+  account.
 ---
 
 # THEORY-1204: Convergent quality spaces best indicate experience

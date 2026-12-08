@@ -11,11 +11,10 @@ tags:
 date: '2026-10-29'
 line: will-organization
 summary: >-
-  The promotion condition formerly on [THEORY-912](../theory.d/THEORY-912.md), moved here when the
-  thirteenth status review promoted [THEORY-912](../theory.d/THEORY-912.md), whose title claims only
-  what one cross-sectional study measured ([ADR-047](../decisions.d/ADR-047.md)'s one-study ruling), as
-  [THEORY-285](../theory.d/THEORY-285.md)'s moved to [QUESTION-303](QUESTION-303.md). Whether the pattern replicates is
-  this question.
+  The promotion condition formerly on [THEORY-912](../theory.d/THEORY-912.md), moved here when the thirteenth status
+  review promoted [THEORY-912](../theory.d/THEORY-912.md), whose title claims only what one cross-sectional study
+  measured (the one-study ruling), as [THEORY-285](../theory.d/THEORY-285.md)'s moved to
+  [QUESTION-303](QUESTION-303.md). Whether the pattern replicates is this question.
 ---
 
 # QUESTION-331: In a second, preferably pre-registered sample with a cost attached to avoiding, do anxiety-disorder patients again avoid a safety cue more than controls but danger cues no more, keep a higher threat expectancy after effective avoidance, and report more relief at omissions, with rated aversiveness matched or controlled?

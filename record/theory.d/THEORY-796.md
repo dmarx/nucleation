@@ -33,10 +33,9 @@ extends:
 summary: >-
   Wang, Solloway, Shiffrin & Busemeyer (2014), [LIT-795](../literature.d/LIT-795.md), after Wang &
   Busemeyer (2013), [LIT-834](../literature.d/LIT-834.md). The general law the PNAS paper proposes, filed
-  apart from what its 66 Pew surveys and 72 studies measured ([THEORY-166](THEORY-166.md))
-  under [ADR-047](../decisions.d/ADR-047.md) v4. The equality is a symmetry of Lüders projectors and a
-  classical model with order events can meet it, so the law does not by
-  itself favour quantum probability.
+  apart from what its 66 Pew surveys and 72 studies measured ([THEORY-166](THEORY-166.md)). The equality
+  is a symmetry of Lüders projectors and a classical model with order events can meet it, so the law does
+  not by itself favour quantum probability.
 ---
 
 # THEORY-796: Question-order effects obey the QQ equality

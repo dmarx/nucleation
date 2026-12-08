@@ -119,7 +119,7 @@ condition does not suffice for deterministic maps, and it holds.
 
 ## Note of 2026-10-20: the cap and its attainment, re-derived
 
-Re-derived for the promotion audit (batch 051, [ADR-047](../decisions.d/ADR-047.md) v2). X has finite
+Re-derived for the promotion audit (batch 051). X has finite
 support; A is the concept; Z is produced from X alone, possibly with
 independent randomness, so A → X → Z.
 

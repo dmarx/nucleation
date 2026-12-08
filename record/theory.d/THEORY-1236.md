@@ -35,11 +35,10 @@ rivals:
 bears_on:
 - QUESTION-032
 summary: >-
-  The relative definition of agency Orseau, McGill and Legg propose, filed
-  beside [THEORY-624](THEORY-624.md) by the twenty-fourth status review ([ADR-065](../decisions.d/ADR-065.md) §3;
-  [ADR-047](../decisions.d/ADR-047.md) kind 1). [THEORY-624](THEORY-624.md), Active, holds what the paper does and
-  argues; whether the comparison is a criterion of agency for real systems
-  is this entry's question, with [THEORY-624](THEORY-624.md)'s old condition word for word.
+  The relative definition of agency Orseau, McGill and Legg propose, filed beside [THEORY-624](THEORY-624.md) by
+  the twenty-fourth status review ([ADR-065](../decisions.d/ADR-065.md) §3). [THEORY-624](THEORY-624.md), Active,
+  holds what the paper does and argues; whether the comparison is a criterion of agency for real systems is this
+  entry's question, with [THEORY-624](THEORY-624.md)'s old condition word for word.
 ---
 <!-- inactive-ok-file: THEORY-801 — Proposed or Open; the rival account and the questions this bears on, nothing here rests on them -->
 

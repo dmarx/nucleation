@@ -14,12 +14,9 @@ refines:
 - QUESTION-003
 summary: >-
   The promotion condition formerly on [THEORY-163](../theory.d/THEORY-163.md). [THEORY-163](../theory.d/THEORY-163.md) was narrowed to
-  what Zaslavsky, Kemp, Regier and Tishby measured and promoted on
-  2026-10-20 ([ADR-047](../decisions.d/ADR-047.md) v3): the World Color Survey languages and English lie
-  near the information-bottleneck curve at a trade-off parameter just above
-  1, nearer than hue-rotated variants of themselves, with a need
-  distribution estimated from the naming data. A test with an
-  independently measured source, or in a second domain, is open.
+  what Zaslavsky, Kemp, Regier and Tishby measured and promoted on 2026-10-20: the World Color Survey languages and English lie near
+  the information-bottleneck curve at a trade-off parameter just above 1, nearer than hue-rotated variants of themselves, with a need
+  distribution estimated from the naming data. A test with an independently measured source, or in a second domain, is open.
 ---
 
 # QUESTION-214: Do colour-naming systems stay near the information-bottleneck bound when the need distribution is measured independently of the naming data, and do lexicons in a second semantic domain?

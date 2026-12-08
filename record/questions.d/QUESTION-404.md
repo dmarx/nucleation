@@ -18,13 +18,11 @@ line:
 - realizability
 - readiness
 summary: >-
-  [CLAIM-568](../claims.d/CLAIM-568.md)'s defeat condition made its four obstructions to a transition
-  exhaustive, which its body disclaimed. The twenty-sixth status review
-  ([ADR-057](../decisions.d/ADR-057.md)) removed that clause as a mis-statement and moved the open case
-  here ([ADR-047](../decisions.d/ADR-047.md) kind 4). The candidate is [CASE-194](../cases.d/CASE-194.md)'s observational arm,
-  repaired by supplying observation and not by enlarging actuation.
-  [CLAIM-556](../claims.d/CLAIM-556.md)'s six-level table lacks the level too, and [CLAIM-535](../claims.d/CLAIM-535.md) holds what
-  a policy needs where acceptable actions differ.
+  [CLAIM-568](../claims.d/CLAIM-568.md)'s defeat condition made its four obstructions to a transition exhaustive, which its body
+  disclaimed. The twenty-sixth status review ([ADR-057](../decisions.d/ADR-057.md)) removed that clause as a mis-statement and
+  moved the open case here. The candidate is [CASE-194](../cases.d/CASE-194.md)'s observational arm, repaired by supplying
+  observation and not by enlarging actuation. [CLAIM-556](../claims.d/CLAIM-556.md)'s six-level table lacks the level too, and
+  [CLAIM-535](../claims.d/CLAIM-535.md) holds what a policy needs where acceptable actions differ.
 ---
 
 # QUESTION-404: Is a failure of information, where a path exists and the inputs could execute it but the system cannot tell which state it is in or which response its context calls for, a fifth obstruction to a transition beside the four obstructions the record's account of failed transitions names, or a kind of control limitation, and what repairs it?

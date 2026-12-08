@@ -18,6 +18,10 @@ RULES = [
   (rf"(?<=\()(?:{TOK} and |{TOK}, ){C}{SUF}(?:; |, )?", ""),
   # "(ADR-047's kind 2)": the kind alone says nothing once the code is gone
   (rf" \({C}'s kind \d+\)", ""),
+  # "; ADR-047's kind 2, the record's own ..." -> "; the record's own ..."
+  (rf"\b{C}'s kind \d+, ", ""),
+  # ", under ADR-047 v3." -> "." (the comma goes with the clause)
+  (rf", (?:under|per|by) {TOK}(?=[.;:)])", ""),
   # possessives: "ADR-047's evidence ruling" -> "the evidence ruling"
   (rf"\b{C}'s\b", "the"),
   # "under ADR-047 v3", "as ADR-076's demonstration" handled above; "under ADR-047 and ADR-065"

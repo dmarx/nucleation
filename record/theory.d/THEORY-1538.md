@@ -27,11 +27,10 @@ source:
 extends:
 - THEORY-1467
 summary: >-
-  The thesis Mussmann and colleagues (2017), [LIT-2183](../literature.d/LIT-2183.md), assert, split
-  from [THEORY-1467](THEORY-1467.md) when the twenty-eighth status review promoted the
-  report of their argument ([ADR-065](../decisions.d/ADR-065.md); [ADR-047](../decisions.d/ADR-047.md) kind 1). [THEORY-1467](THEORY-1467.md)
-  holds that they argue it; whether it is true is this entry's
-  question, under the condition [THEORY-1467](THEORY-1467.md) carried, word for word.
+  The thesis Mussmann and colleagues (2017), [LIT-2183](../literature.d/LIT-2183.md), assert, split from [THEORY-1467](THEORY-1467.md) when
+  the twenty-eighth status review promoted the report of their argument ([ADR-065](../decisions.d/ADR-065.md)). [THEORY-1467](THEORY-1467.md)
+  holds that they argue it; whether it is true is this entry's question, under the condition [THEORY-1467](THEORY-1467.md) carried, word for
+  word.
 ---
 
 # THEORY-1538: Reliance ends only if all threats are relieved

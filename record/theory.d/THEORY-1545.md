@@ -28,11 +28,10 @@ source:
 extends:
 - THEORY-1521
 summary: >-
-  The thesis the source asserts, split from [THEORY-1521](THEORY-1521.md) when the
-  twenty-eighth status review promoted the report of it ([ADR-065](../decisions.d/ADR-065.md);
-  [ADR-047](../decisions.d/ADR-047.md) kind 1). [THEORY-1521](THEORY-1521.md) holds that the authors assert it; whether
-  it is true is this entry's question, under the condition [THEORY-1521](THEORY-1521.md)
-  carried, word for word.
+  The thesis the source asserts, split from [THEORY-1521](THEORY-1521.md) when the twenty-eighth status review promoted
+  the report of it ([ADR-065](../decisions.d/ADR-065.md)). [THEORY-1521](THEORY-1521.md) holds that the authors assert
+  it; whether it is true is this entry's question, under the condition [THEORY-1521](THEORY-1521.md) carried, word for
+  word.
 ---
 
 # THEORY-1545: Automated subtask skills decay unnoticed

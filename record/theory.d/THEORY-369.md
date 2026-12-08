@@ -104,8 +104,7 @@ bound. At d = 50 and N = 500,000, under 0.1% of vectors survived the
 filter and about 20 were read for k = 10. On the image data it was fastest
 for d ≥ 6.
 
-**The asymptotic statement, proved.** This proof is the record's
-([ADR-047](../decisions.d/ADR-047.md) v2), and it uses each query's own nearest-neighbour distance. Let
+**The asymptotic statement, proved.** This proof is the record's, and it uses each query's own nearest-neighbour distance. Let
 X_1, …, X_N and q be independent and uniform on [0, 1]^d, with N fixed.
 For distinct points U and V among them, |U − V|² is a sum of d independent
 bounded terms of mean E(U_k − V_k)² = 1/6. So |U − V|²/d → 1/6 in

@@ -48,12 +48,10 @@ line:
 grounds:
 - THEORY-1134
 summary: >-
-  The record's reading of Guerreiro et al.'s Table 5, split from
-  [THEORY-1134](../theory.d/THEORY-1134.md) when the twenty-second status review narrowed it to the
-  measurements and promoted it ([ADR-065](../decisions.d/ADR-065.md); [ADR-047](../decisions.d/ADR-047.md) kind 2). An instance of
-  [CLAIM-496](CLAIM-496.md)'s distinction between coherence and fidelity. The statistics
-  compared differ (Pearson between heads; Kendall and F1 against humans),
-  and converted to one scale the gap is smaller than it looks.
+  The record's reading of Guerreiro et al.'s Table 5, split from [THEORY-1134](../theory.d/THEORY-1134.md) when the twenty-second
+  status review narrowed it to the measurements and promoted it ([ADR-065](../decisions.d/ADR-065.md)). An instance of
+  [CLAIM-496](CLAIM-496.md)'s distinction between coherence and fidelity. The statistics compared differ (Pearson between heads;
+  Kendall and F1 against humans), and converted to one scale the gap is smaller than it looks.
 ---
 
 # CLAIM-507: xCOMET heads agree with each other, not experts

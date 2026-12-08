@@ -74,7 +74,7 @@ bears_on:
 - QUESTION-181
 ---
 <!-- inactive-ok-file: THEORY-039 THEORY-286 — Proposed; the record's statement of collapse, its account of limiting dynamics, its comparison of late phases, and the imbalance account filed beside this one -->
-<!-- inactive-ok-file: THEORY-797 — Proposed; the wider proposal this entry's narrowing dropped, filed apart under ADR-047 v4 and extending this one -->
+<!-- inactive-ok-file: THEORY-797 — Proposed; the wider proposal this entry's narrowing dropped, filed apart and extending this one -->
 
 # THEORY-278: MSE training follows a central path to collapse
 
@@ -194,7 +194,7 @@ training and persists into TPT".
 
 ## Note of 2026-10-20: the wider claim, filed apart
 
-Under [ADR-047](../decisions.d/ADR-047.md) v4, what this entry's narrowing dropped is filed as its own
+What this entry's narrowing dropped is filed as its own
 Proposed entry, so that evidence can later confirm or reject it as a
 thesis. [THEORY-797](THEORY-797.md) carries the proposal that trained networks themselves follow the renormalized central-path dynamics to neural collapse, which rests on the unmeasured assumption A3. It extends this entry, whose
 measured or derived content is its evidence. Nothing here changes.

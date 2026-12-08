@@ -13,12 +13,10 @@ line: 'pragmatic-transport'
 refines:
 - QUESTION-008
 summary: >-
-  Filed when the promotion audit (batch 042, [ADR-047](../decisions.d/ADR-047.md) v2) narrowed and
-  promoted [THEORY-280](../theory.d/THEORY-280.md). Theorem 1 of Calo et al. ([LIT-948](../literature.d/LIT-948.md)) was re-checked: an
-  ε-accurate estimate from O((|X||Y|(|X|+|Y|) + (|X|+|Y|)log(1/δ))/((1−γ)²ε²))
-  independent occupancy samples per chain. That the ε⁻² rate is optimal was
-  part of the former promote_when, and this question holds it, with the
-  single-stream case the authors expect but do not test.
+  Filed when the promotion audit (batch 042) narrowed and promoted [THEORY-280](../theory.d/THEORY-280.md). Theorem 1 of Calo et al.
+  ([LIT-948](../literature.d/LIT-948.md)) was re-checked: an ε-accurate estimate from O((|X||Y|(|X|+|Y|) +
+  (|X|+|Y|)log(1/δ))/((1−γ)²ε²)) independent occupancy samples per chain. That the ε⁻² rate is optimal was part of the former
+  promote_when, and this question holds it, with the single-stream case the authors expect but do not test.
 ---
 
 # QUESTION-190: Is the ε⁻² sample complexity of estimating the bisimulation metric between finite Markov chains from occupancy samples optimal, and does an estimator keep a polynomial guarantee on samples from one running trajectory?

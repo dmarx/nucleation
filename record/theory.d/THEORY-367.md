@@ -131,7 +131,7 @@ record has not seen proved.
 
 ## Note of 2026-10-20: minimal witnesses, proved invariant
 
-Proved for the promotion audit (batch 053, [ADR-047](../decisions.d/ADR-047.md) v2), for SPJU relational
+Proved for the promotion audit (batch 053), for SPJU relational
 queries.
 
 1. **Witnesses are semantic.** A witness for an output tuple t is a

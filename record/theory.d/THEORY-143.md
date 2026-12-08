@@ -2,14 +2,13 @@
 number: 143
 status: Proposed
 status_note: >-
-  On 2026-10-29: Its promote_when is unmet: all of the evidence is
-  simulation of one model family, and no laboratory or field study has
-  been read that varies communication structure in groups learning by
-  trying options and measures accuracy and speed against the difficulty
-  of the problem. It could be narrowed to the result within the bandit
-  models, as THEORY-422 states the wider survey, keeping the wide form
-  as a Proposed THEORY under ADR-047's kind 1, if a claim comes to need
-  only that.
+  On 2026-10-29: Its promote_when is unmet: all of the evidence is simulation of
+  one model family, and no laboratory or field study has been read that varies
+  communication structure in groups learning by trying options and measures
+  accuracy and speed against the difficulty of the problem. It could be narrowed
+  to the result within the bandit models, as THEORY-422 states the wider survey,
+  keeping the wide form as a Proposed THEORY under if a claim comes to need only
+  that.
 formerly:
 - THEORY-tmpgo526
 promote_when: >-

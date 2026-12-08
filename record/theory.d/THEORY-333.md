@@ -122,7 +122,7 @@ workload, time to prepare and no updates, "then sorting is a superior strategy."
 ## Note of 2026-10-20: promoted
 
 The promotion audit (batch 073) promoted this account on the one study it
-rests on, under [ADR-047](../decisions.d/ADR-047.md) v3. [LIT-1090](../literature.d/LIT-1090.md) was read in full in [NOTE-892](../notes.d/NOTE-892.md), with
+rests on. [LIT-1090](../literature.d/LIT-1090.md) was read in full in [NOTE-892](../notes.d/NOTE-892.md), with
 its figures checked against page images, and each clause of the title
 carries a number from the paper's text: 0.38 s for the first cracking
 select against 0.27 s for a scan and about 3 s more for sorting; 10 to 100

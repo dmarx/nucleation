@@ -17,10 +17,10 @@ line: distributed-agency
 refines:
 - QUESTION-047
 summary: >-
-  Filed when the promotion audit (batch 050, [ADR-047](../decisions.d/ADR-047.md) v3) narrowed and
-  promoted [THEORY-267](../theory.d/THEORY-267.md) to what Rasooly and Rozzi measured on Manifold. The
-  former promote_when asked for a second randomised experiment elsewhere,
-  or a design that measures traders' beliefs; this question holds it.
+  Filed when the promotion audit (batch 050) narrowed and promoted
+  [THEORY-267](../theory.d/THEORY-267.md) to what Rasooly and Rozzi measured on Manifold. The former
+  promote_when asked for a second randomised experiment elsewhere, or a design that measures traders'
+  beliefs; this question holds it.
 ---
 
 # QUESTION-212: Does a one-off random shock to a prediction-market price persist for weeks on other platforms and at real-money stakes, and do the traders come to believe the shocked price?

@@ -11,11 +11,9 @@ tags:
 date: '2026-10-30'
 line: distributed-agency
 summary: >-
-  The second half of [THEORY-916](../theory.d/THEORY-916.md)'s promotion condition, moved here when
-  the twenty-third status review narrowed that condition to the proofs
-  the title asserts ([ADR-065](../decisions.d/ADR-065.md); [ADR-047](../decisions.d/ADR-047.md) kind 4). The model proves where
-  reflected appraisal goes; whether groups bear it out is this question,
-  and the authors say its assessment "has just begun".
+  The second half of [THEORY-916](../theory.d/THEORY-916.md)'s promotion condition, moved here when the twenty-third status
+  review narrowed that condition to the proofs the title asserts ([ADR-065](../decisions.d/ADR-065.md)). The model proves where
+  reflected appraisal goes; whether groups bear it out is this question, and the authors say its assessment "has just begun".
 ---
 <!-- inactive-ok-file: THEORY-916 — Proposed; the model whose condition moved here and the Friedkin–Johnsen comparison, cited as open -->
 

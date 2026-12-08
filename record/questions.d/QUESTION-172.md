@@ -19,11 +19,9 @@ line:
 - transient-support
 summary: >-
   The promotion condition formerly on [THEORY-178](../theory.d/THEORY-178.md), moved here when [THEORY-178](../theory.d/THEORY-178.md)
-  was narrowed to the Boolean model ensemble it was shown in and promoted on
-  2026-10-19 ([ADR-047](../decisions.d/ADR-047.md) v3). [LIT-854](../literature.d/LIT-854.md) predicts lasting expression changes after
-  a transient single-gene perturbation of E. coli's regulatory core, but no
-  such perturbation has been done in cells. Filed under the
-  nucleating-argument line because [CLAIM-184](../claims.d/CLAIM-184.md), the claim that grounds on
+  was narrowed to the Boolean model ensemble it was shown in and promoted on 2026-10-19. [LIT-854](../literature.d/LIT-854.md) predicts
+  lasting expression changes after a transient single-gene perturbation of E. coli's regulatory core, but no such perturbation has been
+  done in cells. Filed under the nucleating-argument line because [CLAIM-184](../claims.d/CLAIM-184.md), the claim that grounds on
   [THEORY-178](../theory.d/THEORY-178.md), reads it as evidence about what a lasting state needs.
 ---
 

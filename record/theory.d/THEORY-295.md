@@ -163,4 +163,4 @@ on the Bo-dominant population: near-perfect reproducibility, 25% (AIC) or
 
 ## Note of 2026-10-20: the wider claim, filed Proposed
 
-Under [ADR-047](../decisions.d/ADR-047.md) v4 the narrowing-loss sweep (batch 071) filed [THEORY-814](THEORY-814.md) as Proposed, extending this entry. It carries the general reading this entry's title carried before the promotion audit narrowed it: that in real scientific communities high reproducibility is not evidence that the consensus is true, as Devezer et al. draw the lesson. This entry is its evidence and is not changed by the filing.
+The narrowing-loss sweep (batch 071) filed [THEORY-814](THEORY-814.md) as Proposed, extending this entry. It carries the general reading this entry's title carried before the promotion audit narrowed it: that in real scientific communities high reproducibility is not evidence that the consensus is true, as Devezer et al. draw the lesson. This entry is its evidence and is not changed by the filing.

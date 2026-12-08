@@ -44,7 +44,7 @@ summary: >-
 
 Corfield (2017), [LIT-115](../literature.d/LIT-115.md), §3, p. 58, read in full in [NOTE-141](../notes.d/NOTE-141.md). The paper
 states the construction, with Pontrjagin duality as its example, and gives
-no proof. The proof below is the record's ([ADR-047](../decisions.d/ADR-047.md) v2).
+no proof. The proof below is the record's.
 
 ## What was actually shown
 

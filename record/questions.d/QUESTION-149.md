@@ -30,7 +30,7 @@ distribution exactly when they are extended-linearly equivalent
 (Theorem 5). And a relational linear property is shared by all such models
 or none when it lies in the subspaces that enter the logits: Γ ⊆ N, with
 Γ_q ⊆ M (Theorem 14). Both were re-derived for the promotion audit's
-batch 012 ([ADR-047](../decisions.d/ADR-047.md)). Until that date, [THEORY-234](../theory.d/THEORY-234.md)'s promote_when also asked,
+batch 012. Until that date, [THEORY-234](../theory.d/THEORY-234.md)'s promote_when also asked,
 as an alternative, for "a measurement in released language models of the
 subspaces M, N and Γ_q for relations where linearity has been reported,
 showing whether Theorem 14's conditions hold there". That asks whether the

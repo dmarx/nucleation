@@ -145,7 +145,7 @@ removal of the null-space component, as the residual-stream effect did.
 
 ## Note of 2026-10-20: the construction, re-derived
 
-Re-derived for the promotion audit (batch 051, [ADR-047](../decisions.d/ADR-047.md) v2).
+Re-derived for the promotion audit (batch 051).
 
 1. **The patch.** Patching run B from run A along a unit vector v sets
    act_B′ = act_B + (vᵀact_A − vᵀact_B)v. Take v = cos θ·v_d + sin θ·v_o,

@@ -53,12 +53,11 @@ grounds:
 complements:
 - CLAIM-061
 summary: >-
-  The necessity half of [CLAIM-061](CLAIM-061.md)'s version 1, split off when the status
-  review of 2026-10-28 narrowed [CLAIM-061](CLAIM-061.md) to sufficiency ([ADR-047](../decisions.d/ADR-047.md)'s third
-  ruling). Its one documented case is Phillips's handshake for Paul's holy
-  kiss ([CASE-056](../cases.d/CASE-056.md)), which competent judges took to keep the greeting. The
-  defender of necessity has a reply the record does not answer: the
-  proposition worth keeping is the coarser one, and the handshake keeps it.
+  The necessity half of [CLAIM-061](CLAIM-061.md)'s version 1, split off when the status review of 2026-10-28 narrowed
+  [CLAIM-061](CLAIM-061.md) to sufficiency (the third ruling). Its one documented case is Phillips's handshake for
+  Paul's holy kiss ([CASE-056](../cases.d/CASE-056.md)), which competent judges took to keep the greeting. The
+  defender of necessity has a reply the record does not answer: the proposition worth keeping is the coarser one, and
+  the handshake keeps it.
 ---
 
 # CLAIM-486: Communicative act survives a changed proposition

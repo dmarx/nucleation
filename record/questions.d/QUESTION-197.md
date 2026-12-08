@@ -12,12 +12,11 @@ tags:
 date: '2026-10-19'
 line: 'formal-apparatus'
 summary: >-
-  Filed when the promotion audit (batch 044, [ADR-047](../decisions.d/ADR-047.md) v2) proved, for
-  finite dimensions, the failure that THEORY-585 had held as asserted: along
-  a tensor product the pull-back of a non-scalar quantity disagrees with the
-  composite's quantity at some context, and no operator realises it. The
-  former promote_when's refutation route, a variant of the rules that
-  repairs the composite, is held here.
+  Filed when the promotion audit (batch 044) proved, for finite dimensions, the failure that
+  THEORY-585 had held as asserted: along a tensor product the pull-back of a non-scalar quantity
+  disagrees with the composite's quantity at some context, and no operator realises it. The
+  former promote_when's refutation route, a variant of the rules that repairs the composite, is
+  held here.
 ---
 
 # QUESTION-197: Is there a variant of the Döring–Isham rules, or of the context category, under which tensor-product composites of quantum systems satisfy the translation condition?

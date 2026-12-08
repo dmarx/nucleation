@@ -126,5 +126,4 @@ needs a temperature above K/2 for its contraction, while it assumes a
 greedy limit. So convergence is reported, not held. The title also said
 "tasks" of 500 and 1000 agents where it was one task at two sizes. The
 wide form, which the paper asserts, is kept as [THEORY-1231](THEORY-1231.md), Proposed,
-which extends this entry and inherits the old promote_when ([ADR-047](../decisions.d/ADR-047.md)'s kind
-1). The plural "tasks" was a mis-statement and is recorded here only.
+which extends this entry and inherits the old promote_when. The plural "tasks" was a mis-statement and is recorded here only.

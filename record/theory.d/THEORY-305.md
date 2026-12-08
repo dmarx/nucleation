@@ -120,7 +120,7 @@ nothing about minimizers.
 
 ## Note of 2026-10-19: the identity written out, and a minimizer that is not an eigenvector embedding
 
-The promotion audit (batch 043, [ADR-047](../decisions.d/ADR-047.md) v2) checked both clauses.
+The promotion audit (batch 043) checked both clauses.
 
 **The identity, written out.** π is row-stochastic and symmetric
 ([NOTE-846](../notes.d/NOTE-846.md)), so it is doubly stochastic, with π_ii = 0; L = I − π. With

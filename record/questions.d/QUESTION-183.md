@@ -13,11 +13,11 @@ line: 'pragmatic-transport'
 refines:
 - QUESTION-052
 summary: >-
-  Filed when the promotion audit (batch 037, [ADR-047](../decisions.d/ADR-047.md) v2) narrowed and
-  promoted [THEORY-228](../theory.d/THEORY-228.md) to HaoChen et al.'s guarantee on a finite
-  augmentation space, re-derived step by step. Its former promote_when
-  asked for two further results, and this question holds both: a proof
-  off a finite space, and a measurement showing the bound is non-vacuous.
+  Filed when the promotion audit (batch 037) narrowed and promoted
+  [THEORY-228](../theory.d/THEORY-228.md) to HaoChen et al.'s guarantee on a finite augmentation
+  space, re-derived step by step. Its former promote_when asked for two further results, and this
+  question holds both: a proof off a finite space, and a measurement showing the bound is
+  non-vacuous.
 ---
 
 # QUESTION-183: Does the spectral contrastive guarantee hold off a finite augmentation space, and is it non-vacuous on a real augmentation graph?

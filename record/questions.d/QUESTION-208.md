@@ -11,11 +11,10 @@ tags:
 date: '2026-10-20'
 line: formal-apparatus
 summary: >-
-  Filed when the promotion audit (batch 050, [ADR-047](../decisions.d/ADR-047.md) v2) narrowed and
-  promoted [THEORY-244](../theory.d/THEORY-244.md) to the entropy and mutual-information bridges, which
-  it re-derived. The distortion-rate bridge rests on a step in Theorem
-  6.27 that the reading found asserted, so it left the title. The former
-  promote_when's clause for it is held here.
+  Filed when the promotion audit (batch 050) narrowed and promoted
+  [THEORY-244](../theory.d/THEORY-244.md) to the entropy and mutual-information bridges, which it
+  re-derived. The distortion-rate bridge rests on a step in Theorem 6.27 that the reading found
+  asserted, so it left the title. The former promote_when's clause for it is held here.
 ---
 
 # QUESTION-208: Does the expected structure function of a computable i.i.d. source match its distortion-rate function, with the right-hand step of Grünwald and Vitányi's Theorem 6.27 filled in?

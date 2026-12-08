@@ -12,12 +12,9 @@ date: '2026-10-20'
 line: 'formal-apparatus'
 summary: >-
   The open part of the promotion condition formerly on [THEORY-030](../theory.d/THEORY-030.md). [THEORY-030](../theory.d/THEORY-030.md)
-  was narrowed and promoted on 2026-10-20 ([ADR-047](../decisions.d/ADR-047.md) v2) on a derivation that
-  assumes the memory and its environment evolve reversibly together and
-  start uncorrelated. Whether the bound survives without that assumption
-  (the Earman–Norton charge that it is circular), what Landauer 1961 itself
-  states, and whether any logically reversible step has a positive floor
-  are open.
+  was narrowed and promoted on 2026-10-20 on a derivation that assumes the memory and its environment evolve reversibly together and
+  start uncorrelated. Whether the bound survives without that assumption (the Earman–Norton charge that it is circular), what Landauer
+  1961 itself states, and whether any logically reversible step has a positive floor are open.
 ---
 
 # QUESTION-215: Does Landauer's bound hold without assuming reversible microdynamics, and does any logically reversible operation have a positive entropy floor?

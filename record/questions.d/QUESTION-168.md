@@ -13,12 +13,11 @@ line: formal-apparatus
 refines:
 - QUESTION-120
 summary: >-
-  Filed when the promotion audit (batch 025, [ADR-047](../decisions.d/ADR-047.md) v3) narrowed and
-  promoted [THEORY-391](../theory.d/THEORY-391.md) to what Donoho and Tanner measured. In 2,948,000
-  optimizations at N = 200, 400 and 1600, eight non-Gaussian ensembles
-  approached the Gaussian curve, consistent with N^(−1/2) gaps. Whether
-  that agreement is a limit theorem is [THEORY-391](../theory.d/THEORY-391.md)'s former promote_when,
-  moved here unchanged.
+  Filed when the promotion audit (batch 025) narrowed and promoted
+  [THEORY-391](../theory.d/THEORY-391.md) to what Donoho and Tanner measured. In 2,948,000
+  optimizations at N = 200, 400 and 1600, eight non-Gaussian ensembles approached the Gaussian curve,
+  consistent with N^(−1/2) gaps. Whether that agreement is a limit theorem is
+  [THEORY-391](../theory.d/THEORY-391.md)'s former promote_when, moved here unchanged.
 ---
 
 # QUESTION-168: Does the ℓ₁ recovery transition of some non-Gaussian measurement ensemble provably converge to the Gaussian curve ρ(δ) as N → ∞, or do simulations an order of magnitude beyond N = 1600 keep the gap shrinking as N^(−1/2) for an ensemble not used to choose that exponent?

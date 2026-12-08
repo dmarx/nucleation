@@ -160,7 +160,7 @@ knowledge-graph bound (Theorem 3.2, App. D). The title claims neither.
 
 ## Note of 2026-10-20: the wider claim, filed Proposed
 
-Under [ADR-047](../decisions.d/ADR-047.md) v4 the narrowing-loss sweep (batch 070) filed [THEORY-806](THEORY-806.md)
+The narrowing-loss sweep (batch 070) filed [THEORY-806](THEORY-806.md)
 as Proposed, extending this entry. It carries the general reading this
 entry's title carried before batch 044 narrowed it to the common-nonsense
 model: that translation without parallel data, as of animal communication,

@@ -168,7 +168,7 @@ than logarithmically", not "logarithmically".
 
 ## Note of 2026-10-20: the wider claim, filed Proposed
 
-Under [ADR-047](../decisions.d/ADR-047.md) v4 the narrowing-loss sweep (batch 072) filed [THEORY-815](THEORY-815.md)
+The narrowing-loss sweep (batch 072) filed [THEORY-815](THEORY-815.md)
 as Proposed, extending this entry. It carries the claim this entry's
 title gave up when batch 039 narrowed it: that the layered hierarchy is what makes greedy search logarithmic, where single-layer navigable graphs grow polylogarithmically, as Malkov and Yashunin argue, stated for data of low intrinsic dimension because the paper's own 200-million-vector SIFT measurement departs from a logarithm.
 This entry is its evidence and is not changed by the filing.

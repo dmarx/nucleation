@@ -44,11 +44,10 @@ complements:
 - CLAIM-471
 - CLAIM-143
 summary: >-
-  The clause [CLAIM-471](CLAIM-471.md) dropped when the twenty-fourth status review
-  narrowed "establish" to "estimate" ([ADR-047](../decisions.d/ADR-047.md), kind 2). It is the record's
-  own wording, and no source asserts it. [CLAIM-143](CLAIM-143.md)'s order of tests needs
-  it to be possible, since the order asks for correspondences that are
-  independently validated. No held case meets it yet.
+  The clause [CLAIM-471](CLAIM-471.md) dropped when the twenty-fourth status review narrowed
+  "establish" to "estimate". It is the record's own wording, and no source asserts it.
+  [CLAIM-143](CLAIM-143.md)'s order of tests needs it to be possible, since the order asks for
+  correspondences that are independently validated. No held case meets it yet.
 ---
 <!-- inactive-ok-file: CASE-387 THEORY-2281 — new; the case LEAD-164 filed and its reading -->
 

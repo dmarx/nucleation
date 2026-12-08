@@ -43,15 +43,11 @@ source:
 - LIT-1075
 summary: >-
   Ballard, Hayhoe, Pook and Rao (1997), [LIT-1075](../literature.d/LIT-1075.md), read in [NOTE-883](../notes.d/NOTE-883.md). Fixations are
-  modelled as pointers that bind a program's variable to a place in the world, so
-  that only the task-relevant feature is fetched, just before use. In block
-  copying, look-model, pick-up, look-model, drop was the commonest cycle (about
-  43% of cycles), at about 3 s a block against 1.5 s from memory; 70° separation cut
-  looks from 1.3 to 1.0 per block, and one-colour patterns to 0.7. A colour changed
-  mid-saccade mostly went unnoticed and cost time only once colour was held. The
-  "carrying cost" of working memory is inferred from choice, not measured, and
-  what is left in the world is raw input, not a computed result.
-  Promoted 2026-10-20 on the observations alone (ADR-047 v3).
+  modelled as pointers that bind a program's variable to a place in the world, so that only the task-relevant feature is fetched, just
+  before use. In block copying, look-model, pick-up, look-model, drop was the commonest cycle (about 43% of cycles), at about 3 s a block
+  against 1.5 s from memory; 70° separation cut looks from 1.3 to 1.0 per block, and one-colour patterns to 0.7. A colour changed
+  mid-saccade mostly went unnoticed and cost time only once colour was held. The "carrying cost" of working memory is inferred from
+  choice, not measured, and what is left in the world is raw input, not a computed result. Promoted 2026-10-20 on the observations alone.
 bears_on:
 - QUESTION-095
 - QUESTION-235
@@ -137,7 +133,7 @@ or of holding. Neither happened.
 ## Note of 2026-10-20: narrowed and promoted
 
 The promotion audit (batch 063) narrowed the title to what [LIT-1075](../literature.d/LIT-1075.md)
-reports observing, and promoted it on that one study under [ADR-047](../decisions.d/ADR-047.md) v3.
+reports observing, and promoted it on that one study.
 [NOTE-883](../notes.d/NOTE-883.md) read the target article in full, and the review checked Table 7
 and §3.2 against the same author-posted PDF. Table 7 is titled "Speed vs.
 memory tradeoffs observed", so the per-block times are the authors'

@@ -12,10 +12,9 @@ tags:
 date: '2026-10-19'
 line: 'pragmatic-transport'
 summary: >-
-  Filed when the promotion audit (batch 044, [ADR-047](../decisions.d/ADR-047.md) v2) narrowed and
-  promoted THEORY-270 to Goldwasser and co-authors' common-nonsense theorem,
-  re-derived from its appendix. The former promote_when, a bound outside the
-  uniform, lossless models, is held here.
+  Filed when the promotion audit (batch 044) narrowed and promoted THEORY-270 to Goldwasser and
+  co-authors' common-nonsense theorem, re-derived from its appendix. The former promote_when, a
+  bound outside the uniform, lossless models, is held here.
 ---
 
 # QUESTION-195: Does prior-scored translation without parallel data keep an error bound that falls in the common ground and the size of the source language when the languages are not uniform or the translators are lossy?

@@ -52,9 +52,8 @@ bears_on:
 - QUESTION-277
 summary: >-
   Split from [THEORY-1102](../theory.d/THEORY-1102.md) and [THEORY-1101](../theory.d/THEORY-1101.md) by the twenty-second status
-  review ([ADR-065](../decisions.d/ADR-065.md); [ADR-047](../decisions.d/ADR-047.md)'s kind 2, the record's own extrapolation). The
-  two readings, now Active, report what the papers find; this claim is the
-  record's judgement of what stem lengths can establish.
+  review ([ADR-065](../decisions.d/ADR-065.md); the record's own extrapolation). The two readings, now Active, report what the
+  papers find; this claim is the record's judgement of what stem lengths can establish.
 ---
 
 # CLAIM-509: Stem lengths don't fix acquisition order

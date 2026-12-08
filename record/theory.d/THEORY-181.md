@@ -132,7 +132,7 @@ anything the network discovers.
 
 ## Note of 2026-10-19: the theorem re-derived, and the measurement held to one size
 
-The promotion audit (batch 043, [ADR-047](../decisions.d/ADR-047.md) v2 and v3) re-derived the theorem
+The promotion audit (batch 043) re-derived the theorem
 and held the measurement to what was measured.
 
 **The theorem.** The model is (a, b) ↦ Dec(E_a + E_b), with embeddings
@@ -155,7 +155,7 @@ addition with p = 10 and one-dimensional embeddings, the probability that
 a random training set has nullity 2 jumps near a fraction of 0.4, a value
 the text states. The steps trained networks need to realise 95% of the
 parallelograms diverge at the same fraction (Fig. 4a–b). That is one study
-at one size, so the title is held to it ([ADR-047](../decisions.d/ADR-047.md) v3). That the critical
+at one size, so the title is held to it. That the critical
 fraction tracks the nullity threshold at other sizes, which the former
 promote_when asked, is [QUESTION-199](../questions.d/QUESTION-199.md). Power et al.'s critical fraction
 comes from a different task, modular arithmetic with a transformer, and
@@ -164,7 +164,7 @@ the title no longer names it.
 ## Note of 2026-10-20: the wider claim, filed separately
 
 When this account was narrowed, its wider form went nowhere a later result
-could confirm or reject it. Under [ADR-047](../decisions.d/ADR-047.md) v4 it is now the Proposed
+could confirm or reject it. It is now the Proposed
 [THEORY-782](THEORY-782.md): that grokking's critical training fraction is where the
 training set fixes the representation, for addition at every group size,
 as the paper proposes. This account is that one's evidence, and nothing

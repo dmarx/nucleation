@@ -12,12 +12,11 @@ tags:
 date: '2026-10-20'
 line: learned-structure
 summary: >-
-  Filed when the promotion audit (batch 062, [ADR-047](../decisions.d/ADR-047.md) v2 and v3) narrowed
-  and promoted [THEORY-204](../theory.d/THEORY-204.md). That the fitted data-limited exponent matches
-  γ/(2β) on TinyStories and WikiText-103, and that assumed per-lag
-  scaling forms give min(δ, γ/(2β)), is settled. Whether real learners
-  show the exponent for the horizon reason was the old promote_when, and
-  it moves here.
+  Filed when the promotion audit (batch 062) narrowed and promoted
+  [THEORY-204](../theory.d/THEORY-204.md). That the fitted data-limited exponent matches γ/(2β) on
+  TinyStories and WikiText-103, and that assumed per-lag scaling forms give min(δ, γ/(2β)), is
+  settled. Whether real learners show the exponent for the horizon reason was the old promote_when,
+  and it moves here.
 ---
 
 # QUESTION-233: Do language models show the data-limited exponent γ/(2β) because data limits the usable horizon: does the exponent track γ/(2β) when one corpus statistic is moved and the other held, and does the match survive at horizons of thousands of tokens with γ estimated outside the model class?

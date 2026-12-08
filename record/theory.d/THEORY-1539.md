@@ -27,12 +27,10 @@ source:
 extends:
 - THEORY-1462
 summary: >-
-  The thesis Haushofer and Fehr (2014), [LIT-2152](../literature.d/LIT-2152.md), assert, split from
-  [THEORY-1462](THEORY-1462.md) when the twenty-eighth status review promoted the report
-  of their account ([ADR-065](../decisions.d/ADR-065.md); [ADR-047](../decisions.d/ADR-047.md) kind 1). [THEORY-1462](THEORY-1462.md) holds that
-  they hold it; whether it is true outside the laboratory is this
-  entry's question, under the condition [THEORY-1462](THEORY-1462.md) carried, word for
-  word.
+  The thesis Haushofer and Fehr (2014), [LIT-2152](../literature.d/LIT-2152.md), assert, split from [THEORY-1462](THEORY-1462.md) when the
+  twenty-eighth status review promoted the report of their account ([ADR-065](../decisions.d/ADR-065.md)). [THEORY-1462](THEORY-1462.md) holds
+  that they hold it; whether it is true outside the laboratory is this entry's question, under the condition [THEORY-1462](THEORY-1462.md)
+  carried, word for word.
 ---
 
 # THEORY-1539: Poverty's stress makes people present-biased

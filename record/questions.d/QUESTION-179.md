@@ -11,11 +11,10 @@ tags:
 date: '2026-10-19'
 line: 'learned-structure'
 summary: >-
-  Filed when the promotion audit (batch 038, [ADR-047](../decisions.d/ADR-047.md) v2) narrowed and
-  promoted [THEORY-238](../theory.d/THEORY-238.md). The constant in Theorem 4 was re-derived and the
-  bound holds as stated. The former promote_when also asked whether the
-  bound is small for a real network, which the account does not claim.
-  This question holds that request.
+  Filed when the promotion audit (batch 038) narrowed and promoted
+  [THEORY-238](../theory.d/THEORY-238.md). The constant in Theorem 4 was re-derived and the bound
+  holds as stated. The former promote_when also asked whether the bound is small for a real network,
+  which the account does not claim. This question holds that request.
 ---
 
 # QUESTION-179: Is the latent-variable MDL bound of Theorem 4 in Sefidgaran et al. non-vacuous for a trained encoder, with a type-III symmetric prior that does not use the ghost data?

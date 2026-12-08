@@ -32,7 +32,7 @@ difference of squared norms receives no noise and drifts, at a rate
 proportional to learning rate over batch size, to the point where the two
 groups' gradient-noise traces are equal. Until that date [THEORY-211](../theory.d/THEORY-211.md)'s
 promote_when asked for the law measured in a deep network on real data. At
-the owner's direction, from the promotion audit's batch 027 ([ADR-047](../decisions.d/ADR-047.md)), the
+the owner's direction, from the promotion audit's batch 027, the
 THEORY was narrowed and promoted on the model, and the condition moved
 here unchanged.
 

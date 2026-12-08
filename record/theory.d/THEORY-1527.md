@@ -44,13 +44,11 @@ source:
 extends:
 - THEORY-1435
 summary: >-
-  The closure result of Marsden & Zwart (CSL 2018), [LIT-2054](../literature.d/LIT-2054.md), read in full
-  in [NOTE-1602](../notes.d/NOTE-1602.md), whose proofs the paper sketches. Split from [THEORY-1435](THEORY-1435.md) by
-  the status review of 2026-11-06 ([ADR-047](../decisions.d/ADR-047.md) kind 1, [ADR-065](../decisions.d/ADR-065.md) §3): that entry
-  reports the proposal and is Active; this one asserts the result and keeps
-  the old condition word for word. A re-derivation of Proposition 37 for
-  Q-profunctors is below, awaiting a second checker ([ADR-065](../decisions.d/ADR-065.md) §5); Corollary
-  38's wider scope is not re-derived.
+  The closure result of Marsden & Zwart (CSL 2018), [LIT-2054](../literature.d/LIT-2054.md), read in full in
+  [NOTE-1602](../notes.d/NOTE-1602.md), whose proofs the paper sketches. Split from [THEORY-1435](THEORY-1435.md) by the status
+  review of 2026-11-06 ([ADR-065](../decisions.d/ADR-065.md) §3): that entry reports the proposal and is Active; this one asserts
+  the result and keeps the old condition word for word. A re-derivation of Proposition 37 for Q-profunctors is below, awaiting a
+  second checker ([ADR-065](../decisions.d/ADR-065.md) §5); Corollary 38's wider scope is not re-derived.
 ---
 
 # THEORY-1527: Profunctor endomorphisms generate free monads

@@ -162,5 +162,5 @@ rule could restore the property is [QUESTION-223](../questions.d/QUESTION-223.md
 
 ## Note of 2026-10-20: the wider claim, filed Proposed
 
-Under [ADR-047](../decisions.d/ADR-047.md) v4 the narrowing-loss sweep (batch 069) filed [THEORY-804](THEORY-804.md)
+The narrowing-loss sweep (batch 069) filed [THEORY-804](THEORY-804.md)
 as Proposed, extending this entry. It carries Ince's thesis that I_ccs is a correct redundancy measure and that its negative atoms are local misinformation and mechanistic redundancy, which this entry's title carried before batch 056 corrected and narrowed it. This entry is its evidence and is not changed by the filing.

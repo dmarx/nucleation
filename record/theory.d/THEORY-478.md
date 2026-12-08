@@ -138,7 +138,7 @@ does not.
 
 ## Note of 2026-10-19: the equivalence re-derived
 
-From the promotion audit (batch 026, [ADR-047](../decisions.d/ADR-047.md) v2). Let d = d_T(i, j),
+From the promotion audit (batch 026). Let d = d_T(i, j),
 t_k = 2^(−k) for k = 0, …, K, and h_k = ‖φ_i^k − φ_j^k‖₂, a Hellinger
 distance, so 0 ≤ h_k ≤ √2. The distance is
 D = Σ_k 2 sinh⁻¹(2^(1−kα) h_k). Assume, uniformly:

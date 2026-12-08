@@ -34,11 +34,9 @@ extends:
 bears_on:
 - QUESTION-277
 summary: >-
-  The inference Athreya, Czuppon and Gokhale draw for nature, filed beside
-  [THEORY-1050](THEORY-1050.md) by the twenty-fourth status review ([ADR-065](../decisions.d/ADR-065.md) §3; [ADR-047](../decisions.d/ADR-047.md) kind
-  1). [THEORY-1050](THEORY-1050.md), Active, holds the model result and its dependence on
-  the trait mapping; whether real symbioses are dependence-first is this
-  entry's question, with [THEORY-1050](THEORY-1050.md)'s old condition.
+  The inference Athreya, Czuppon and Gokhale draw for nature, filed beside [THEORY-1050](THEORY-1050.md) by the twenty-fourth status review
+  ([ADR-065](../decisions.d/ADR-065.md) §3). [THEORY-1050](THEORY-1050.md), Active, holds the model result and its dependence on the trait mapping;
+  whether real symbioses are dependence-first is this entry's question, with [THEORY-1050](THEORY-1050.md)'s old condition.
 ---
 
 # THEORY-1243: Endosymbiotic dependence precedes cohesion

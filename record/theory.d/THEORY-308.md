@@ -104,7 +104,7 @@ in the number of parameters, and only samples enter.
 
 ## Note of 2026-10-19: the two gaps closed
 
-Re-derived for the promotion audit (batch 025, [ADR-047](../decisions.d/ADR-047.md) v2). The full
+Re-derived for the promotion audit (batch 025). The full
 steps are in the audit's decision file for THEORY-308.
 
 - **Lemma 3 with a lower truncation.** Take T_M = max(−M, min(T*, M)).

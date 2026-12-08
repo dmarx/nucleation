@@ -31,7 +31,7 @@ in 1D, and in D dimensions when capture by a hyperplane of blocks amounts
 to capture by each block and no existing couplings cancel. So the
 renormalized Hamiltonian gains no range. Until that date, [THEORY-198](../theory.d/THEORY-198.md)'s
 promote_when asked about the case short of full capture. At the owner's
-direction, from the promotion audit's batch 019 ([ADR-047](../decisions.d/ADR-047.md)), the THEORY was
+direction, from the promotion audit's batch 019, the THEORY was
 narrowed and promoted on the proved case, and the condition moved here
 unchanged.
 

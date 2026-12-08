@@ -62,6 +62,7 @@ extends:
 bears_on:
 - QUESTION-025
 ---
+<!-- inactive-ok-file: ADR-047 — Superseded; cited where its rule is the ground or the subject, not as provenance -->
 
 # THEORY-201: Training size sets the depth of learned hierarchy
 

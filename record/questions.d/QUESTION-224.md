@@ -27,10 +27,8 @@ refines:
 - QUESTION-114
 summary: >-
   The promotion condition formerly on [THEORY-332](../theory.d/THEORY-332.md). [THEORY-332](../theory.d/THEORY-332.md) was promoted
-  on 2026-10-20 ([ADR-047](../decisions.d/ADR-047.md) v2) for the lower bound its construction proves: with
-  every step at most fB, Online-SI can cost nearly 3 + 2f times the optimum,
-  and one step above B makes the ratio unbounded. Whether any constant bounds
-  it from above on such workloads is open.
+  on 2026-10-20 for the lower bound its construction proves: with every step at most fB, Online-SI can cost nearly 3 + 2f times the
+  optimum, and one step above B makes the ratio unbounded. Whether any constant bounds it from above on such workloads is open.
 ---
 
 <!-- unresolved-ok-file: QUESTION-000 — the placeholder a new document replaces -->

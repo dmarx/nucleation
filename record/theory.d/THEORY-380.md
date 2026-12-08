@@ -119,7 +119,7 @@ paper; only Proposition 5.2 has a sketch. The record has not read a proof.
 
 ## Note of 2026-10-20: the three theorems, proved
 
-Proved for the promotion audit (batch 054, [ADR-047](../decisions.d/ADR-047.md) v2). The paper states
+Proved for the promotion audit (batch 054). The paper states
 Theorems 5.6, 6.4 and 6.5 without proof. Taken as given: in a commutative
 ω-continuous semiring K, a countable sum (the supremum of its finite
 partial sums) does not depend on order or grouping, + and · distribute

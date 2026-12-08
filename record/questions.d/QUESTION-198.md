@@ -11,10 +11,9 @@ tags:
 date: '2026-10-19'
 line: 'formal-apparatus'
 summary: >-
-  Filed when the promotion audit (batch 043, [ADR-047](../decisions.d/ADR-047.md) v2) narrowed and
-  promoted [THEORY-313](../theory.d/THEORY-313.md) to the kernel family Bach (2022) works out. The
-  former promote_when asked for a confirmation of the O(σ²) gap beyond
-  the torus; this question holds it.
+  Filed when the promotion audit (batch 043) narrowed and promoted
+  [THEORY-313](../theory.d/THEORY-313.md) to the kernel family Bach (2022) works out. The former
+  promote_when asked for a confirmation of the O(σ²) gap beyond the torus; this question holds it.
 ---
 
 # QUESTION-198: Does the O(σ²) gap between the kernel and Shannon relative entropies hold for translation-invariant kernels on the torus beyond the exponential Fourier family, and on other compact spaces?

@@ -30,10 +30,9 @@ source:
 extends:
 - THEORY-329
 summary: >-
-  Chuai and Zhao's (2020) thesis, [LIT-379](../literature.d/LIT-379.md), kept here when the
-  twenty-second status review narrowed [THEORY-329](THEORY-329.md) to the association their
-  corpus measured and promoted it ([ADR-065](../decisions.d/ADR-065.md); [ADR-047](../decisions.d/ADR-047.md) kind 1). The design is
-  observational, and the fake set is selected for having spread.
+  Chuai and Zhao's (2020) thesis, [LIT-379](../literature.d/LIT-379.md), kept here when the twenty-second status review narrowed
+  [THEORY-329](THEORY-329.md) to the association their corpus measured and promoted it ([ADR-065](../decisions.d/ADR-065.md)). The
+  design is observational, and the fake set is selected for having spread.
 ---
 
 # THEORY-1221: Anger makes fake news viral

@@ -13,12 +13,11 @@ line: 'pragmatic-transport'
 refines:
 - QUESTION-025
 summary: >-
-  Filed when the promotion audit (batch 037, [ADR-047](../decisions.d/ADR-047.md) v2) narrowed and
-  promoted [THEORY-185](../theory.d/THEORY-185.md), Korchinski et al.'s conditional theorem: under
-  independent, multiplicative binary attributes the PMI is affine in the
-  attributes and its spectral embedding gives exact parallelograms. The
-  theorem is conditional on that premise. Its former promote_when asked
-  for the premise to be measured on real text, and this question holds
+  Filed when the promotion audit (batch 037) narrowed and promoted
+  [THEORY-185](../theory.d/THEORY-185.md), Korchinski et al.'s conditional theorem: under
+  independent, multiplicative binary attributes the PMI is affine in the attributes and its
+  spectral embedding gives exact parallelograms. The theorem is conditional on that premise. Its
+  former promote_when asked for the premise to be measured on real text, and this question holds
   that request.
 ---
 <!-- inactive-ok-file: CASE-344 — new, filed today by LEAD-147 -->

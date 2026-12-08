@@ -142,7 +142,7 @@ dimension, as the finite nets sometimes do.
 
 ## Note of 2026-10-19: Theorem 5.1, re-derived
 
-Re-derived for the promotion audit (batch 045, [ADR-047](../decisions.d/ADR-047.md) v2), in the
+Re-derived for the promotion audit (batch 045), in the
 theorem's setting. The network is two-layer ReLU in the infinite-width
 limit with zero bias. The inputs are one-dimensional, in two classes, and
 every product x·x′ of inputs from different classes is negative.
@@ -171,4 +171,4 @@ promote_when asked for, is [QUESTION-192](../questions.d/QUESTION-192.md).
 
 ## Note of 2026-10-20: the wider claim, filed Proposed
 
-Under [ADR-047](../decisions.d/ADR-047.md) v4 the narrowing-loss sweep (batch 071) filed [THEORY-813](THEORY-813.md) as Proposed, extending this entry. It carries the general reading this entry's title carried before the promotion audit narrowed it: that lazy-regime training does not collapse a wide network's features in general, so collapse needs feature learning, as Kothapalli and Tirer conclude. This entry is its evidence and is not changed by the filing.
+The narrowing-loss sweep (batch 071) filed [THEORY-813](THEORY-813.md) as Proposed, extending this entry. It carries the general reading this entry's title carried before the promotion audit narrowed it: that lazy-regime training does not collapse a wide network's features in general, so collapse needs feature learning, as Kothapalli and Tirer conclude. This entry is its evidence and is not changed by the filing.

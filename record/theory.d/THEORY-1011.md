@@ -57,6 +57,7 @@ summary: >-
   any one of the middle MLP layers". The support is causal tracing and the
   success of rank-one edits at the traced site.
 ---
+<!-- inactive-ok-file: ADR-047 — Superseded; cited where its rule is the ground or the subject, not as provenance -->
 <!-- inactive-ok-file: THEORY-1026 — Proposed; Hase et al.'s account of why tracing and editing come apart, cited beside the conjecture it resembles -->
 <!-- inactive-ok-file: THEORY-1039 — Proposed; the conjecture split out of this entry when it was rejected -->
 
@@ -178,8 +179,7 @@ The entry was also inconsistent with itself, which is why it is split
 rather than simply rejected. Its title includes Meng et al.'s conjecture
 that "any middle layer could store a given fact equally", and that
 conjecture predicts exactly the result the promote_when counted as a
-refutation. The conjecture is not refuted, and the source asserts it, so
-under [ADR-047](../decisions.d/ADR-047.md) (kind 1) it is filed as its own Proposed entry,
+refutation. The conjecture is not refuted, and the source asserts it, so (kind 1) it is filed as its own Proposed entry,
 [THEORY-1039](THEORY-1039.md). Its promote_when carries over this entry's clean-input
 ablation test and adds a control for edits that create an association
 wherever they are made ([LIT-968](../literature.d/LIT-968.md)). Hase et al.'s own account, that

@@ -29,7 +29,7 @@ rate-distortion function of the output's law at distortion ε/(2L), which
 can be finite where I(S;W) is infinite. Until that date, [THEORY-248](../theory.d/THEORY-248.md)'s
 promote_when asked for the bound to be evaluated for such an algorithm and
 found non-trivial. At the owner's direction, from the promotion audit's
-batch 019 ([ADR-047](../decisions.d/ADR-047.md)), the THEORY was narrowed and promoted on the proved
+batch 019, the THEORY was narrowed and promoted on the proved
 bound, and the condition moved here unchanged.
 
 It is open because the bound depends on the unknown data distribution,

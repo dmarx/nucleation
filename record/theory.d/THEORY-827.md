@@ -58,15 +58,13 @@ source:
 # this on provenance and on the sharp edge: who said it, and what it does not
 # say. Prose, so bare codes in it get linked by `luria link --fix`.
 summary: >-
-  Ehrsson et al. (2022), [LIT-1264](../literature.d/LIT-1264.md), read in
-  [NOTE-997](../notes.d/NOTE-997.md), conclude that the rubber hand illusion is a perceptual illusion
-  driven primarily by multisensory mechanisms ([NOTE-997](../notes.d/NOTE-997.md), C8), from the synchrony difference's
-  independence of hypnotisability in Lush et al.'s 353 participants. Lush and
-  Seth's reply, [LIT-1267](../literature.d/LIT-1267.md), shows that uniform but unequal expectations predict the
-  same null. The record holds as shown, in [THEORY-766](THEORY-766.md), only the report
-  differences and that the standard controls do not equalise expectations. This
-  is the perceptual reading, filed under [ADR-047](../decisions.d/ADR-047.md) v4 when that narrowing set it
-  aside.
+  Ehrsson et al. (2022), [LIT-1264](../literature.d/LIT-1264.md), read in [NOTE-997](../notes.d/NOTE-997.md), conclude
+  that the rubber hand illusion is a perceptual illusion driven primarily by multisensory mechanisms
+  ([NOTE-997](../notes.d/NOTE-997.md), C8), from the synchrony difference's independence of hypnotisability in Lush et
+  al.'s 353 participants. Lush and Seth's reply, [LIT-1267](../literature.d/LIT-1267.md), shows that uniform but
+  unequal expectations predict the same null. The record holds as shown, in [THEORY-766](THEORY-766.md), only the
+  report differences and that the standard controls do not equalise expectations. This is the perceptual reading, filed
+  when that narrowing set it aside.
 extends:
 - THEORY-766
 ---

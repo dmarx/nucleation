@@ -39,6 +39,7 @@ summary: >-
   briefs written from memory of the rules, and promoted entries whose text
   still speaks as Proposed.
 ---
+<!-- inactive-ok-file: ADR-047 — Superseded; named by a review of work done under it -->
 
 # RETRO-018: The session of 2026-12-07, continued: the retro's recommendations filed, and the first promotion review of the manuscript-cited entries
 

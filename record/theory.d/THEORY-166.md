@@ -64,7 +64,7 @@ bears_on:
 ---
 
 <!-- inactive-ok-file: THEORY-013 — Proposed; named as the neighbouring account this one is consistent with -->
-<!-- inactive-ok-file: THEORY-796 — Proposed; the general law this entry's narrowing dropped, filed apart under ADR-047 v4 and extending this one -->
+<!-- inactive-ok-file: THEORY-796 — Proposed; the general law this entry's narrowing dropped, filed apart and extending this one -->
 
 # THEORY-166: Question-order equality doesn't favour quantum
 
@@ -147,7 +147,7 @@ tables occur; it does not by itself require noncommuting operations.
 
 ## Note of 2026-10-20: the wider claim, filed apart
 
-Under [ADR-047](../decisions.d/ADR-047.md) v4, what this entry's narrowing dropped is filed as its own
+What this entry's narrowing dropped is filed as its own
 Proposed entry, so that evidence can later confirm or reject it as a
 thesis. [THEORY-796](THEORY-796.md) carries the general law that question-order effects leave the agreement probability unchanged, which the source proposes beyond the surveys it tested. It extends this entry, whose
 measured or derived content is its evidence. Nothing here changes.

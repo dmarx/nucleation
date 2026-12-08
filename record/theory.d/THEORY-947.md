@@ -4,12 +4,11 @@ status: Proposed
 formerly:
 - THEORY-tmp172nr
 promote_when: >-
-  A step-by-step re-derivation, recorded under ADR-047 v2, of Theorem
-  4.1's bound through Lemmas B.1–B.9 (or of Theorem 4.3's, whose proof the
-  paper omits), or a reading of an independent source that proves the
-  same rates for approachability under partial monitoring. The cited
-  lower bounds are not in question here; the upper bounds are what is not
-  yet checked.
+  A step-by-step re-derivation, recorded, of Theorem 4.1's bound through Lemmas
+  B.1–B.9 (or of Theorem 4.3's, whose proof the paper omits), or a reading of an
+  independent source that proves the same rates for approachability under
+  partial monitoring. The cited lower bounds are not in question here; the upper
+  bounds are what is not yet checked.
 title: 'Partial-monitoring approachability at T^-1/3'
 statement: >-
   For Blackwell approachability of an approachable polytope under partial

@@ -21,15 +21,14 @@ date: '2026-10-20'
 source:
 - LIT-958
 summary: >-
-  The general reading that [THEORY-267](THEORY-267.md) held before the
-  promotion audit narrowed it to the 817 Manifold play-money markets
-  measured. Rasooly and Rozzi (2025), [LIT-958](../literature.d/LIT-958.md),
-  read in [NOTE-778](../notes.d/NOTE-778.md), set the result against the
-  received view (Wolfers and Zitzewitz, 2004) that manipulation matters only
-  briefly, and offer it as a finding about prediction markets. Their
-  evidence is one platform, at play-money stakes. Filed under
-  [ADR-047](../decisions.d/ADR-047.md) v4 so the wide form stays a thesis
-  evidence can confirm or reject.
+  The general reading that [THEORY-267](THEORY-267.md) held before the promotion
+  audit narrowed it to the 817 Manifold play-money markets measured. Rasooly and
+  Rozzi (2025), [LIT-958](../literature.d/LIT-958.md), read in
+  [NOTE-778](../notes.d/NOTE-778.md), set the result against the received view
+  (Wolfers and Zitzewitz, 2004) that manipulation matters only briefly, and
+  offer it as a finding about prediction markets. Their evidence is one
+  platform, at play-money stakes. Filed so the wide form stays a thesis evidence
+  can confirm or reject.
 extends:
 - THEORY-267
 answers:

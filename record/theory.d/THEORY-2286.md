@@ -24,10 +24,10 @@ promote_when: A court record, a prosecutor's statement or a second independent r
   pleaded guilty to endangerment and was sentenced to three years of supervised
   probation, and that prosecutors declined to charge Uber as a corporation. Why
   they declined is not asserted.
-summary: 'What [THEORY-2289](THEORY-2289.md) reports the Associated Press as reporting, stated
-  as fact. Split off at the status review of 2026-11-23 ([ADR-047](../decisions.d/ADR-047.md), kind 1; [ADR-065](../decisions.d/ADR-065.md)),
-  when the attribution went Active on its reading: the confirmation the old condition
-  asked for belongs to this wider thesis, which keeps it word for word.'
+summary: >-
+  What [THEORY-2289](THEORY-2289.md) reports the Associated Press as reporting, stated as fact. Split off at the status review of 2026-11-23
+  ([ADR-065](../decisions.d/ADR-065.md)), when the attribution went Active on its reading: the confirmation the old condition asked for
+  belongs to this wider thesis, which keeps it word for word.
 ---
 
 # THEORY-2286: Uber operator got probation; Uber uncharged
@@ -35,6 +35,6 @@ summary: 'What [THEORY-2289](THEORY-2289.md) reports the Associated Press as rep
 
 ## The reading
 
-What [THEORY-2289](THEORY-2289.md) reports the Associated Press as reporting, stated as fact. Split off at the status review of 2026-11-23 ([ADR-047](../decisions.d/ADR-047.md), kind 1; [ADR-065](../decisions.d/ADR-065.md)), when the attribution went Active on its reading: the confirmation the old condition asked for belongs to this wider thesis, which keeps it word for word.
+What [THEORY-2289](THEORY-2289.md) reports the Associated Press as reporting, stated as fact. Split off at the status review of 2026-11-23 ([ADR-065](../decisions.d/ADR-065.md)), when the attribution went Active on its reading: the confirmation the old condition asked for belongs to this wider thesis, which keeps it word for word.
 
 The source is the same as [THEORY-2289](THEORY-2289.md)'s, read in full; what it asserts beyond the attribution waits on the condition above.

@@ -56,10 +56,8 @@ bears_on:
 - QUESTION-277
 summary: >-
   Split from [THEORY-1109](../theory.d/THEORY-1109.md) by the twenty-second status review ([ADR-065](../decisions.d/ADR-065.md);
-  [ADR-047](../decisions.d/ADR-047.md)'s kind 2, the record's own extrapolation). [THEORY-1109](../theory.d/THEORY-1109.md) reports
-  what Santana-Molina and colleagues find and that they read it as support
-  for syntrophy; this claim is the record's judgement that the split
-  cannot carry that reading.
+  the record's own extrapolation). [THEORY-1109](../theory.d/THEORY-1109.md) reports what Santana-Molina and colleagues find and
+  that they read it as support for syntrophy; this claim is the record's judgement that the split cannot carry that reading.
 ---
 
 # CLAIM-506: LECA's metabolic split doesn't imply syntrophy
@@ -74,4 +72,4 @@ Not that syntrophy is wrong. The claim is that this evidence does not tell it fr
 
 ## Note of 2026-10-30: the clause narrowed out
 
-The title said "any origin in which an archaeal host took up a bacterium with a TCA cycle predicts it". By [NOTE-1239](../notes.d/NOTE-1239.md) and [THEORY-1109](../theory.d/THEORY-1109.md), the split counts against an origin of that kind, one in which the host's carbon metabolism was replaced by the symbiont's, so the clause was too wide ([ADR-047](../decisions.d/ADR-047.md) kind 3). The title now names the hosts it holds for.
+The title said "any origin in which an archaeal host took up a bacterium with a TCA cycle predicts it". By [NOTE-1239](../notes.d/NOTE-1239.md) and [THEORY-1109](../theory.d/THEORY-1109.md), the split counts against an origin of that kind, one in which the host's carbon metabolism was replaced by the symbiont's, so the clause was too wide. The title now names the hosts it holds for.

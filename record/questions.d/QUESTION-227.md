@@ -23,10 +23,8 @@ line: 'distributed-agency'
 
 summary: >-
   The promotion condition formerly on [THEORY-377](../theory.d/THEORY-377.md). [THEORY-377](../theory.d/THEORY-377.md) was narrowed to
-  Olston, Loo and Widom's simulations and promoted on 2026-10-20 ([ADR-047](../decisions.d/ADR-047.md)
-  v3). Whether their width-setting rule converges, and whether it holds up
+  Olston, Loo and Widom's simulations and promoted on 2026-10-20. Whether their width-setting rule converges, and whether it holds up
   on other data, is open.
-
 refines:
 - QUESTION-114
 ---

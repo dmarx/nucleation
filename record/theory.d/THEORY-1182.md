@@ -33,10 +33,9 @@ extends:
 bears_on:
 - QUESTION-329
 summary: >-
-  The wide form [THEORY-897](THEORY-897.md) held before the thirteenth status review
-  narrowed it, kept as a Proposed reading by the [ADR-047](../decisions.d/ADR-047.md) kind-1 sweep of
-  2026-10-30: the source asserts it, and [THEORY-897](THEORY-897.md), Active, is its
-  evidence.
+  The wide form [THEORY-897](THEORY-897.md) held before the thirteenth status review narrowed it,
+  kept as a Proposed reading by the narrowing sweep of 2026-10-30: the source asserts it, and
+  [THEORY-897](THEORY-897.md), Active, is its evidence.
 ---
 
 # THEORY-1182: Anxiety alters learning-rate tuning to uncertainty

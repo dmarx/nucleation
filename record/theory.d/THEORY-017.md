@@ -236,7 +236,7 @@ numerical checks.
 
 ## Note of 2026-10-29: the two placements proved
 
-Made by the tenth status review under [ADR-047](../decisions.d/ADR-047.md)'s ruling on re-derivations,
+Made by the tenth status review under the ruling on re-derivations,
 for the two cells the promote_when named.
 
 **[LIT-273](../literature.d/LIT-273.md)'s ε/η composition is orthogonally covariant.** A transitive

@@ -35,11 +35,9 @@ source:
 extends:
 - THEORY-866
 summary: >-
-  Woods, Windt and Carter's thesis about the experiences, filed beside
-  [THEORY-866](THEORY-866.md) by the twenty-fourth status review ([ADR-065](../decisions.d/ADR-065.md) §3; [ADR-047](../decisions.d/ADR-047.md) kind
-  1). [THEORY-866](THEORY-866.md), Active, holds what the teachers' texts describe; whether
-  practitioners' experience is so is this entry's question, with
-  [THEORY-866](THEORY-866.md)'s old condition.
+  Woods, Windt and Carter's thesis about the experiences, filed beside [THEORY-866](THEORY-866.md) by the twenty-fourth status review
+  ([ADR-065](../decisions.d/ADR-065.md) §3). [THEORY-866](THEORY-866.md), Active, holds what the teachers' texts describe; whether practitioners'
+  experience is so is this entry's question, with [THEORY-866](THEORY-866.md)'s old condition.
 ---
 
 # THEORY-1246: 'Contentless' meditation states aren't, nor alike

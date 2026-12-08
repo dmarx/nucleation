@@ -29,7 +29,7 @@ date: '2026-10-20'
 source:
 - LIT-909
 summary: >-
-  The definition and verdicts [THEORY-527](THEORY-527.md)'s title carried before the promotion audit (batch 055) narrowed it to the recovery theorem. Kenton, Kumar, Farquhar, Richens, MacDermott and Everitt (2022), [LIT-909](../literature.d/LIT-909.md), propose the definition and argue the verdicts from it in §1 and §4; that it "reliably classifies humans as agents" is asserted. The verdicts are relative to the variables chosen, which the paper states. Filed under [ADR-047](../decisions.d/ADR-047.md) v4.
+  The definition and verdicts [THEORY-527](THEORY-527.md)'s title carried before the promotion audit (batch 055) narrowed it to the recovery theorem. Kenton, Kumar, Farquhar, Richens, MacDermott and Everitt (2022), [LIT-909](../literature.d/LIT-909.md), propose the definition and argue the verdicts from it in §1 and §4; that it "reliably classifies humans as agents" is asserted. The verdicts are relative to the variables chosen, which the paper states. Filed.
 extends:
 - THEORY-527
 answers:

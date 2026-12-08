@@ -22,12 +22,9 @@ date: '2026-10-20'
 line: 'learned-structure'
 summary: >-
   The promotion condition formerly on [THEORY-246](../theory.d/THEORY-246.md), moved unchanged when that
-  account was narrowed to what Kornblith et al. (2021) measured and
-  promoted on 2026-10-20 ([ADR-047](../decisions.d/ADR-047.md) v3). Open: whether the inverse relation
-  between penultimate class separation and new-class transfer holds in
-  other pretraining settings, and whether separation, rather than the
-  loss, is what moves transfer.
-
+  account was narrowed to what Kornblith et al. (2021) measured and promoted on 2026-10-20. Open:
+  whether the inverse relation between penultimate class separation and new-class transfer holds in
+  other pretraining settings, and whether separation, rather than the loss, is what moves transfer.
 refines:
 - QUESTION-051
 ---

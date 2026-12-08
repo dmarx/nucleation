@@ -36,10 +36,9 @@ bears_on:
 - QUESTION-277
 summary: >-
   Split from [THEORY-1104](../theory.d/THEORY-1104.md) by the twenty-second status review ([ADR-065](../decisions.d/ADR-065.md);
-  [ADR-047](../decisions.d/ADR-047.md)'s kind 2, the record's own extrapolation). [THEORY-1104](../theory.d/THEORY-1104.md) reports
-  Tobiasson and colleagues' reading of diffuse bacterial genes as
-  transfer; [THEORY-1105](../theory.d/THEORY-1105.md) reports Bernabeu and colleagues' concession about
-  their own donors. This claim is what the record draws from both.
+  the record's own extrapolation). [THEORY-1104](../theory.d/THEORY-1104.md) reports Tobiasson and colleagues' reading of diffuse
+  bacterial genes as transfer; [THEORY-1105](../theory.d/THEORY-1105.md) reports Bernabeu and colleagues' concession about their
+  own donors. This claim is what the record draws from both.
 ---
 <!-- inactive-ok-file: CLAIM-661 — Proposed; filed from the same exchange -->
 <!-- inactive-ok-file: THEORY-1658 — Proposed; cited in the note of 2026-11-12 from the exchange of 2026-11-11 -->

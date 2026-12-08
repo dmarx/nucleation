@@ -136,7 +136,7 @@ h_i = p_i L_i / S, and use ∂p_j/∂x_i = p_j(δ_ij − p_i).
    and 171 with eight, and the best-fitting expert's proportion fell in 6
    to 16% of draws with three or more. So the old title's "gains
    responsibility" was a mis-statement for the mixing proportion. It
-   holds for the gate's logit, and the title now says so ([ADR-047](../decisions.d/ADR-047.md) kind 3).
+   holds for the gate's logit, and the title now says so.
 6. **[NOTE-1147](../notes.d/NOTE-1147.md)'s ordering.** With equal p_i, |∂E/∂o_i| is proportional to
    e_i under Eq. 1.4 and to e_i exp(−e_i²/2) under Eq. 1.5. The second
    falls with e_i for e_i > 1, so the best expert takes the smallest step
@@ -156,6 +156,5 @@ person re-ran moe_check.py and moe_check_p.py on 2026-10-30 and got the
 same counts.
 
 The backpropagation networks had "roughly equal parameter counts"
-([NOTE-1147](../notes.d/NOTE-1147.md)), so "of equal size" became "of roughly equal parameter count"
-([ADR-047](../decisions.d/ADR-047.md) kind 3). The replication the condition asked for is
+([NOTE-1147](../notes.d/NOTE-1147.md)), so "of equal size" became "of roughly equal parameter count". The replication the condition asked for is
 [QUESTION-349](../questions.d/QUESTION-349.md).

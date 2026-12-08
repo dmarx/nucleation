@@ -32,12 +32,10 @@ promote_when: >-
   to the same two time points; and demonstrations of bistable switches,
   which are a different mechanism.
 summary: >-
-  The wide form of Bhattacharyya et al. (2023), [LIT-853](../literature.d/LIT-853.md), kept here when the
-  status review of 2026-10-30 narrowed [THEORY-179](THEORY-179.md) to what the assays
-  measured and promoted it ([ADR-065](../decisions.d/ADR-065.md); [ADR-047](../decisions.d/ADR-047.md), kind 1). The paper asserts a
-  heritable iron memory. Iron was read only through a plasmid promoter
-  reporter, inheritance rests on few founders and four sampled generations,
-  and the delay model is fitted to two time points.
+  The wide form of Bhattacharyya et al. (2023), [LIT-853](../literature.d/LIT-853.md), kept here when the status review of
+  2026-10-30 narrowed [THEORY-179](THEORY-179.md) to what the assays measured and promoted it
+  ([ADR-065](../decisions.d/ADR-065.md)). The paper asserts a heritable iron memory. Iron was read only through a plasmid promoter
+  reporter, inheritance rests on few founders and four sampled generations, and the delay model is fitted to two time points.
 ---
 
 # THEORY-1209: E. coli swarming is a transient inherited state

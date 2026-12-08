@@ -30,12 +30,10 @@ promote_when: >-
   grows, nor about invariance to copies. Results on those neither promote
   nor refute it.
 summary: >-
-  The half of Omidshafiei et al.'s Theorem 2.4.24 that [THEORY-942](THEORY-942.md) does not
-  assert, kept here when the twenty-fourth status review promoted
-  [THEORY-942](THEORY-942.md) on the other half ([ADR-047](../decisions.d/ADR-047.md), kind 1). The paper's proof
-  conjugates the interior flow to a volume-preserving one, and then
-  argues inductively that an attractor reaches a vertex. [NOTE-1156](../notes.d/NOTE-1156.md) found
-  that step asserted, not carried out.
+  The half of Omidshafiei et al.'s Theorem 2.4.24 that [THEORY-942](THEORY-942.md) does not assert, kept here
+  when the twenty-fourth status review promoted [THEORY-942](THEORY-942.md) on the other half. The paper's proof
+  conjugates the interior flow to a volume-preserving one, and then argues inductively that an attractor reaches
+  a vertex. [NOTE-1156](../notes.d/NOTE-1156.md) found that step asserted, not carried out.
 ---
 
 # THEORY-1233: Stable replicator sinks hold better-response sinks

@@ -130,7 +130,7 @@ when the symmetry is removed by reparametrization (Fig. 3).
 
 ## Note of 2026-10-20: the exact half, re-derived
 
-Re-derived for the promotion audit (batch 049, [ADR-047](../decisions.d/ADR-047.md) v2). Appendix C's
+Re-derived for the promotion audit (batch 049). Appendix C's
 proofs were not checked, so this stands on its own.
 
 **Setting.** O has orthonormal columns, R = I − 2OOᵀ (symmetric and
@@ -158,7 +158,7 @@ neurons is a reflection across θ_a − θ_b, whose subspace is θ_a = θ_b.
 ## Note of 2026-10-20: the wider claim, filed separately
 
 When this account was narrowed, its wider form went nowhere a later result
-could confirm or reject it. Under [ADR-047](../decisions.d/ADR-047.md) v4 it is now the Proposed
+could confirm or reject it. It is now the Proposed
 [THEORY-781](THEORY-781.md): that strong SGD noise makes a mirror's subspace
 attracting even at a saddle, giving sparsity, low rank and identical
 neurons in SGD-trained networks, as the paper argues. This account is that

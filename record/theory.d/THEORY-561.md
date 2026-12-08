@@ -2,16 +2,15 @@
 number: 561
 status: Proposed
 status_note: >-
-  On 2026-10-29: Read in full (NOTE-698). The title already claims only
-  the conditional the threshold model yields, and the reading of the
-  examples. The promote_when asks for the unconditional account Floridi
-  asserts. The record holds neither a threshold rule stated before the
-  cases nor a case of heterogeneous, individually neutral acts combining
-  non-additively; every example is a designed aggregator summing like
-  contributions. Promoting the conditional would need a kind-1 reading
-  to carry the unconditional form and its promote_when (ADR-047), and it
-  would free nothing: THEORY-207, its one dependent, is held by its own
-  unmet promote_when.
+  On 2026-10-29: Read in full (NOTE-698). The title already claims only the
+  conditional the threshold model yields, and the reading of the examples. The
+  promote_when asks for the unconditional account Floridi asserts. The record
+  holds neither a threshold rule stated before the cases nor a case of
+  heterogeneous, individually neutral acts combining non-additively; every
+  example is a designed aggregator summing like contributions. Promoting the
+  conditional would need a kind-1 reading to carry the unconditional form and
+  its promote_when, and it would free nothing: THEORY-207, its one dependent, is
+  held by its own unmet promote_when.
 formerly:
 - THEORY-tmpjywiq
 promote_when: >-

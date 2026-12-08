@@ -186,7 +186,7 @@ chosen to display it.
 
 ## Note of 2026-10-20: a four-state construction
 
-For the promotion audit (batch 049, [ADR-047](../decisions.d/ADR-047.md) v2). Take micro states a, b,
+For the promotion audit (batch 049). Take micro states a, b,
 c and d. Each of a, b and c moves to one of a, b, c uniformly at random,
 and d moves to itself. With interventions uniform over the four states,
 P(Y = a) = P(Y = b) = P(Y = c) = (3/4)(1/3) = 1/4 and P(Y = d) = 1/4, so
@@ -199,8 +199,7 @@ again at the macro level, which weights d at 1/2 instead of 1/4.
 
 ## Note of 2026-10-20: the wider claim filed
 
-The promotion audit narrowed this entry to what was shown. Under
-[ADR-047](../decisions.d/ADR-047.md) v4 the claim the narrowing dropped, that causation itself, not only effective information, can be most effective at a macro scale, is now filed as
+The promotion audit narrowed this entry to what was shown. The claim the narrowing dropped, that causation itself, not only effective information, can be most effective at a macro scale, is now filed as
 [THEORY-787](THEORY-787.md), Proposed, which extends this entry and takes it as
 evidence. This entry's title and status are unchanged.
 

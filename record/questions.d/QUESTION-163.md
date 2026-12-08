@@ -30,7 +30,7 @@ functions of each other can stitch differently is an existence claim. A
 two-position, one-channel example, in which a 1×1 stitcher cannot undo a
 swap of positions, now shows it. Until that date [THEORY-176](../theory.d/THEORY-176.md)'s promote_when
 asked for that possibility measured in trained networks. At the owner's
-direction, from the promotion audit's batch 027 ([ADR-047](../decisions.d/ADR-047.md)), the THEORY was
+direction, from the promotion audit's batch 027, the THEORY was
 promoted on the example, and the condition moved here unchanged.
 
 It is open because the example shows the possibility, not its size in

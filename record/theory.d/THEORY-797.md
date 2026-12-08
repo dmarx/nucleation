@@ -48,11 +48,9 @@ extends:
 - THEORY-278
 summary: >-
   Han, Papyan & Donoho (2021; ICLR 2022), [LIT-974](../literature.d/LIT-974.md), read in [NOTE-783](../notes.d/NOTE-783.md). The
-  paper's proposed explanation of neural collapse under MSE in real
-  networks, filed apart from its measured central-path proximity and its
-  derivation in a renormalized model ([THEORY-278](THEORY-278.md)) under [ADR-047](../decisions.d/ADR-047.md) v4.
-  Renormalization is imposed, not measured, and every experiment used weight
-  decay, which the derivation excludes.
+  paper's proposed explanation of neural collapse under MSE in real networks, filed apart from its measured central-path
+  proximity and its derivation in a renormalized model ([THEORY-278](THEORY-278.md)). Renormalization is imposed, not measured,
+  and every experiment used weight decay, which the derivation excludes.
 answers:
 - QUESTION-181
 ---

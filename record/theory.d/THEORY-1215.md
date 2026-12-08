@@ -37,12 +37,10 @@ extends:
 bears_on:
 - QUESTION-277
 summary: >-
-  The wider thesis Bernabeu, Manzano-Morales, Marcet-Houben & Gabaldón
-  assert, filed beside [THEORY-1105](THEORY-1105.md) by the twenty-second status review
-  ([ADR-065](../decisions.d/ADR-065.md) §3; [ADR-047](../decisions.d/ADR-047.md) kind 1). [THEORY-1105](THEORY-1105.md), Active, holds what Bernabeu
-  and colleagues' reconstruction finds and how the authors read it;
-  whether that is true is this entry's question, and its promote_when is
-  [THEORY-1105](THEORY-1105.md)'s old condition, word for word.
+  The wider thesis Bernabeu, Manzano-Morales, Marcet-Houben & Gabaldón assert, filed beside [THEORY-1105](THEORY-1105.md) by the twenty-second
+  status review ([ADR-065](../decisions.d/ADR-065.md) §3). [THEORY-1105](THEORY-1105.md), Active, holds what Bernabeu and colleagues' reconstruction
+  finds and how the authors read it; whether that is true is this entry's question, and its promote_when is [THEORY-1105](THEORY-1105.md)'s old
+  condition, word for word.
 ---
 
 # THEORY-1215: Myxococcota, Planctomycetota gave genes in waves

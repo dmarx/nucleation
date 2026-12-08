@@ -12,12 +12,10 @@ date: '2026-10-20'
 line: 'learned-structure'
 summary: >-
   The promotion condition formerly on [THEORY-117](../theory.d/THEORY-117.md). [THEORY-117](../theory.d/THEORY-117.md) was narrowed to
-  what Uselis, Dittadi and Oh measured and promoted on 2026-10-20 ([ADR-047](../decisions.d/ADR-047.md)
-  v3), with a determination result the record re-derived: from-scratch
-  ResNet-50s on two-concept grids, with checkpoints chosen on the unseen
-  pairs, reach unseen combinations as coverage grows and not under up to
-  four times more data of the same combinations. Whether that survives
-  honest model selection, another architecture or more concepts is open.
+  what Uselis, Dittadi and Oh measured and promoted on 2026-10-20, with a determination result the record re-derived: from-scratch
+  ResNet-50s on two-concept grids, with checkpoints chosen on the unseen pairs, reach unseen combinations as coverage grows and not
+  under up to four times more data of the same combinations. Whether that survives honest model selection, another architecture or
+  more concepts is open.
 ---
 
 # QUESTION-207: Without choosing checkpoints on the unseen pairs, does coverage of combinations still beat volume for compositional generalization, in a second architecture or with more than two concepts?

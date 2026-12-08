@@ -186,6 +186,6 @@ components". The limit chain also has transitions out of profiles that
 are not in any sink. It moves along weakly better deviations everywhere.
 It is the MCC only on the sinks, which are its closed classes. The old
 wording was imprecise rather than false in substance, so it is recorded
-here only ([ADR-047](../decisions.d/ADR-047.md)'s kind 3). The paper's Theorem 2.5.1 says "the
+here only. The paper's Theorem 2.5.1 says "the
 macro-model's transition probabilities become the MCC transitions"
 ([NOTE-1156](../notes.d/NOTE-1156.md)), with the same ellipsis.

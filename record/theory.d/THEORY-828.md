@@ -58,11 +58,10 @@ source:
 summary: >-
   Gueta, Venezian, Raffel, Slonim, Katz and Choshen (2023), [LIT-658](../literature.d/LIT-658.md), read in
   [NOTE-515](../notes.d/NOTE-515.md), conclude that fine-tuning "typically" yields models on the boundary
-  of a region whose centre is better, and read model soups and SWA as picking
-  points inside it (§§8–9). The record holds as shown, in [THEORY-105](THEORY-105.md), only the
-  probe-loss comparisons of hull points with members and the BitFit result, for
-  RoBERTa-base on English classification. This is their geometric thesis, filed
-  under [ADR-047](../decisions.d/ADR-047.md) v4 when the narrowing dropped it.
+  of a region whose centre is better, and read model soups and SWA as picking points inside it (§§8–9).
+  The record holds as shown, in [THEORY-105](THEORY-105.md), only the probe-loss comparisons of hull
+  points with members and the BitFit result, for RoBERTa-base on English classification. This is their
+  geometric thesis, filed when the narrowing dropped it.
 extends:
 - THEORY-105
 bears_on:

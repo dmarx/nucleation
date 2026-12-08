@@ -19,7 +19,7 @@ date: '2026-10-20'
 source:
 - LIT-869
 summary: >-
-  The empirical claim [THEORY-190](THEORY-190.md) set aside when the promotion audit (batch 048) narrowed it to the model. García-Pérez, Boguñá and Serrano (2017), [LIT-869](../literature.d/LIT-869.md), find six embedded real networks self-similar under the renormalization and call this new evidence of hidden metric spaces. The collapse was judged by eye over two to five layers with no null ordering of the circle. Filed under [ADR-047](../decisions.d/ADR-047.md) v4.
+  The empirical claim [THEORY-190](THEORY-190.md) set aside when the promotion audit (batch 048) narrowed it to the model. García-Pérez, Boguñá and Serrano (2017), [LIT-869](../literature.d/LIT-869.md), find six embedded real networks self-similar under the renormalization and call this new evidence of hidden metric spaces. The collapse was judged by eye over two to five layers with no null ordering of the circle. Filed.
 extends:
 - THEORY-190
 ---

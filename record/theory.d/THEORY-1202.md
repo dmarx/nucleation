@@ -30,10 +30,9 @@ extends:
 - THEORY-898
 summary: >-
   Ku and Finch's ontological agency ([LIT-1478](../literature.d/LIT-1478.md), read in [NOTE-1133](../notes.d/NOTE-1133.md)), filed
-  beside [THEORY-898](THEORY-898.md) when the status review of 2026-10-30 narrowed and
-  promoted that entry under [ADR-065](../decisions.d/ADR-065.md) ([ADR-047](../decisions.d/ADR-047.md) kind 1). The Gangneung
-  observations illustrate it; inner states were not measured, and
-  habituation and low perceived risk were not tested against it.
+  beside [THEORY-898](THEORY-898.md) when the status review of 2026-10-30 narrowed and promoted that entry under
+  [ADR-065](../decisions.d/ADR-065.md). The Gangneung observations illustrate it; inner states were not measured, and habituation
+  and low perceived risk were not tested against it.
 ---
 
 # THEORY-1202: Securitized publics keep threat anxiety latent

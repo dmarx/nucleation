@@ -170,5 +170,4 @@ A random search over models with 2 to 4 signals found 8 such models in
 about 20,000 under the quadratic rule, none of them with two signals, and
 none at all under the log rule. For two signals the clause does hold in
 general, but that is the record's own derivation and is not filed. The
-general clause is shown false, so it is recorded here only ([ADR-047](../decisions.d/ADR-047.md)'s kind
-3), and the title now states the authors' example.
+general clause is shown false, so it is recorded here only, and the title now states the authors' example.

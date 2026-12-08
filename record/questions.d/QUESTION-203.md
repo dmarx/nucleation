@@ -12,11 +12,9 @@ date: '2026-10-20'
 line: 'formal-apparatus'
 summary: >-
   The degree-flow part of the promotion condition formerly on [THEORY-190](../theory.d/THEORY-190.md).
-  [THEORY-190](../theory.d/THEORY-190.md) was promoted on 2026-10-20 ([ADR-047](../decisions.d/ADR-047.md) v2) narrowed to what was
-  proved: the coarse-grained link probability tends to the S¹ form as the
-  supernodes' separation grows, and exceeds it between nearby supernodes.
-  The source's flow of ⟨k⟩ as r^ν, and its phase boundaries, rest on the
-  closure holding at every separation and on a power-law approximation.
+  [THEORY-190](../theory.d/THEORY-190.md) was promoted on 2026-10-20 narrowed to what was proved: the coarse-grained link
+  probability tends to the S¹ form as the supernodes' separation grows, and exceeds it between nearby supernodes. The source's flow
+  of ⟨k⟩ as r^ν, and its phase boundaries, rest on the closure holding at every separation and on a power-law approximation.
 ---
 
 # QUESTION-203: How does the average degree of the S¹ hidden-metric model flow under geometric coarse-graining when the closure fails between nearby supernodes, and does an exact ν(γ, β, r) confirm or move the phase boundaries γ = 3 and β = 2?

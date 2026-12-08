@@ -30,13 +30,11 @@ promote_when: >-
   is about.
 summary: >-
   The wide form of Raviv, Meyer and Lev-Ari (2019), [LIT-825](../literature.d/LIT-825.md), kept here when
-  the fifteenth status review narrowed [THEORY-164](THEORY-164.md) to what their experiment
-  showed and promoted it ([ADR-047](../decisions.d/ADR-047.md), kind 1). The paper asserts that larger
-  groups make an emerging language more systematic and that the greater
-  variety of input they face drives the effect. One laboratory study with
-  two group sizes found the size effect, and the mechanism rests on lagged
-  association within its data; whether the effect replicates, and whether
-  variability causes it, is open.
+  the fifteenth status review narrowed [THEORY-164](THEORY-164.md) to what their experiment showed and
+  promoted it. The paper asserts that larger groups make an emerging language more systematic and that
+  the greater variety of input they face drives the effect. One laboratory study with two group sizes
+  found the size effect, and the mechanism rests on lagged association within its data; whether the
+  effect replicates, and whether variability causes it, is open.
 ---
 
 # THEORY-1171: Larger groups build more systematic languages

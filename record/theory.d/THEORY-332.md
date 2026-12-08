@@ -121,7 +121,7 @@ With every |δ| at most B_I/10, the worst ratio found was 2.4.
 
 ## Note of 2026-10-20: the lower bound, derived
 
-Derived for the promotion audit (batch 053, [ADR-047](../decisions.d/ADR-047.md) v2), in the paper's
+Derived for the promotion audit (batch 053), in the paper's
 single-index model. A statement is (c0, c1), its cost without and with the
 index. Its saving is c0 − c1, and D is the running sum of savings.
 

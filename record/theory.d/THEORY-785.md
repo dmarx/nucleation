@@ -60,7 +60,7 @@ source:
 # this on provenance and on the sharp edge: who said it, and what it does not
 # say. Prose, so bare codes in it get linked by `luria link --fix`.
 summary: >-
-  Frank and Goodman (2012), [LIT-821](../literature.d/LIT-821.md), and Goodman and Frank's review (2016), [LIT-816](../literature.d/LIT-816.md), present listener inference as the inversion of an informative speaker, the rational speech act account. The record holds as shown, in [THEORY-172](THEORY-172.md), the fits of that model to mean bets in one-shot reference games and Bergen, Goodman and Levy's signalling-game result. This is the mechanism the fits were offered for, filed under [ADR-047](../decisions.d/ADR-047.md) v4 when the narrowing dropped it.
+  Frank and Goodman (2012), [LIT-821](../literature.d/LIT-821.md), and Goodman and Frank's review (2016), [LIT-816](../literature.d/LIT-816.md), present listener inference as the inversion of an informative speaker, the rational speech act account. The record holds as shown, in [THEORY-172](THEORY-172.md), the fits of that model to mean bets in one-shot reference games and Bergen, Goodman and Levy's signalling-game result. This is the mechanism the fits were offered for, filed when the narrowing dropped it.
 extends:
 - THEORY-172
 answers:

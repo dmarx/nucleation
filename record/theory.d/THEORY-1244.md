@@ -26,11 +26,9 @@ source:
 extends:
 - THEORY-344
 summary: >-
-  The RUM conjecture as its authors intend it, filed beside [THEORY-344](THEORY-344.md) by
-  the status review of 2026-10-30 ([ADR-065](../decisions.d/ADR-065.md) §3; [ADR-047](../decisions.d/ADR-047.md) kind 1). [THEORY-344](THEORY-344.md),
-  Active, reports the conjecture and what its formal wording and toy
-  extremes do and do not show; whether the trade holds, quantified, is this
-  entry's question.
+  The RUM conjecture as its authors intend it, filed beside [THEORY-344](THEORY-344.md) by the status review of 2026-10-30
+  ([ADR-065](../decisions.d/ADR-065.md) §3). [THEORY-344](THEORY-344.md), Active, reports the conjecture and what its formal wording and toy extremes
+  do and do not show; whether the trade holds, quantified, is this entry's question.
 ---
 
 # THEORY-1244: No access method optimizes read, update, memory

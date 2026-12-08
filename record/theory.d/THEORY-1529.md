@@ -31,11 +31,10 @@ source:
 extends:
 - THEORY-1352
 summary: >-
-  The thesis Van Lange and Bergmann (2026), [LIT-2002](../literature.d/LIT-2002.md), propose, filed beside
-  the Active report [THEORY-1352](THEORY-1352.md) by the twenty-seventh status review
-  ([ADR-065](../decisions.d/ADR-065.md), [ADR-047](../decisions.d/ADR-047.md) kind 1). Assembled from the authors' selection of
-  laboratory and field work, with no new data and no pooled effect sizes;
-  the stages are not tested together.
+  The thesis Van Lange and Bergmann (2026), [LIT-2002](../literature.d/LIT-2002.md), propose, filed beside the Active report
+  [THEORY-1352](THEORY-1352.md) by the twenty-seventh status review ([ADR-065](../decisions.d/ADR-065.md)). Assembled from the
+  authors' selection of laboratory and field work, with no new data and no pooled effect sizes; the stages are not tested
+  together.
 ---
 
 # THEORY-1529: In-group cooperation can fuel intergroup conflict

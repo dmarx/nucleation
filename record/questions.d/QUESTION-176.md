@@ -13,11 +13,10 @@ line: 'learned-structure'
 refines:
 - QUESTION-039
 summary: >-
-  Filed when the promotion audit (batch 036, [ADR-047](../decisions.d/ADR-047.md) v2 and v3) narrowed
-  and promoted [THEORY-293](../theory.d/THEORY-293.md). The theorem about the optimal capacity-bounded
-  learner was re-derived, and Gu et al.'s Pythia runs were accepted as
-  showing a threshold. That the trained networks' thresholds are the
-  optimal learner's was the former promote_when, and this question holds
+  Filed when the promotion audit (batch 036) narrowed and promoted
+  [THEORY-293](../theory.d/THEORY-293.md). The theorem about the optimal capacity-bounded learner was
+  re-derived, and Gu et al.'s Pythia runs were accepted as showing a threshold. That the trained
+  networks' thresholds are the optimal learner's was the former promote_when, and this question holds
   it.
 ---
 

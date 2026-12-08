@@ -12,11 +12,9 @@ date: '2026-10-19'
 line: 'formal-apparatus'
 summary: >-
   The promotion condition formerly on [THEORY-205](../theory.d/THEORY-205.md), widened. [THEORY-205](../theory.d/THEORY-205.md) was
-  narrowed to the point where the uninformative IB encoder loses
-  stability, β = (λ0/λ1)^(2L_B), and promoted on 2026-10-19 ([ADR-047](../decisions.d/ADR-047.md) v2).
-  The global threshold, where the uninformative encoder stops being
-  optimal, is 1/s*. It can come earlier, as it does on a skewed 3-state
-  chain. In the circumference-3 Ising check the two agree.
+  narrowed to the point where the uninformative IB encoder loses stability, β = (λ0/λ1)^(2L_B), and promoted on 2026-10-19. The
+  global threshold, where the uninformative encoder stops being optimal, is 1/s*. It can come earlier, as it does on a skewed
+  3-state chain. In the circumference-3 Ising check the two agree.
 ---
 
 # QUESTION-185: When does the information bottleneck's first global transition between a lattice block and its far environment coincide with the point where the uninformative encoder loses stability, and is the first feature the leading excited transfer-matrix mode beyond the Ising check?

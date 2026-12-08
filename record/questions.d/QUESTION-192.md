@@ -14,12 +14,10 @@ refines:
 - QUESTION-051
 summary: >-
   The promotion condition formerly on [THEORY-294](../theory.d/THEORY-294.md). [THEORY-294](../theory.d/THEORY-294.md) was narrowed
-  to Kothapalli and Tirer's Theorem 5.1 and promoted on 2026-10-19
-  ([ADR-047](../decisions.d/ADR-047.md) v2): for a wide two-layer ReLU network with zero bias on
-  one-dimensional data whose classes lie on opposite sides of the origin,
-  the tangent kernel is a constant multiple of the initialization kernel,
-  so NC1 is unchanged. Whether lazy training leaves NC1 in place where the
-  kernels are not proportional is open.
+  to Kothapalli and Tirer's Theorem 5.1 and promoted on 2026-10-19: for a wide two-layer ReLU network with zero bias on
+  one-dimensional data whose classes lie on opposite sides of the origin, the tangent kernel is a constant multiple of the
+  initialization kernel, so NC1 is unchanged. Whether lazy training leaves NC1 in place where the kernels are not proportional is
+  open.
 ---
 
 # QUESTION-192: Does lazy-regime training leave the within-class variability of a network's features at its initial value beyond one-dimensional, zero-bias, two-class data, where the tangent and initialization kernels are not proportional?

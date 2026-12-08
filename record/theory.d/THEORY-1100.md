@@ -153,7 +153,7 @@ The twenty-third status review promoted this reading under [ADR-065](../decision
 twenty-second promoted its siblings: it reports what Sørensen and
 colleagues' review says, and [NOTE-1241](../notes.d/NOTE-1241.md) read the review in full. Two
 clauses of the old title went past the review, and the title now follows
-it ([ADR-047](../decisions.d/ADR-047.md) kind 3). The old title said the replacing genes are mostly the
+it. The old title said the replacing genes are mostly the
 host's own; the review says that of the imported proteins, some of which
 "add novel functionality". And it lost the review's hedge for the
 nitroplast, where "Evidence for EGT has not been found". The title now

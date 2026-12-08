@@ -28,10 +28,8 @@ line:
 - learned-structure
 summary: >-
   The promotion condition formerly on [THEORY-272](../theory.d/THEORY-272.md). [THEORY-272](../theory.d/THEORY-272.md) was narrowed
-  to Hopfield's 1982 simulations at N = 30 and 100 and promoted on
-  2026-10-20 ([ADR-047](../decisions.d/ADR-047.md) v3). Whether the capacity, collapse and fusion it
+  to Hopfield's 1982 simulations at N = 30 and 100 and promoted on 2026-10-20. Whether the capacity, collapse and fusion it
   measured hold at large N is open.
-
 # refines: [QUESTION-000]   # the broader question this sharpens
 
 ---

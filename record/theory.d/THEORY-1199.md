@@ -30,11 +30,9 @@ extends:
 - THEORY-930
 summary: >-
   Czarnecki et al.'s hypothesis ([LIT-1504](../literature.d/LIT-1504.md), read in [NOTE-1146](../notes.d/NOTE-1146.md)), filed
-  beside [THEORY-930](THEORY-930.md) when the status review of 2026-10-30 narrowed and
-  promoted that entry under [ADR-065](../decisions.d/ADR-065.md) ([ADR-047](../decisions.d/ADR-047.md) kind 1). The paper's body
-  says it does not prove that real games have this geometry; its evidence
-  is [THEORY-930](THEORY-930.md)'s sampled profiles, whose shape the sampler and the
-  maximum-entropy equilibrium help set.
+  beside [THEORY-930](THEORY-930.md) when the status review of 2026-10-30 narrowed and promoted that entry under
+  [ADR-065](../decisions.d/ADR-065.md). The paper's body says it does not prove that real games have this geometry; its evidence
+  is [THEORY-930](THEORY-930.md)'s sampled profiles, whose shape the sampler and the maximum-entropy equilibrium help set.
 ---
 
 # THEORY-1199: Skill games have a spinning-top geometry

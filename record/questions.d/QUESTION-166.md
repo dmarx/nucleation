@@ -29,7 +29,7 @@ whitened inputs and initial weights on the decoupled set, balanced across
 layers. There each mode is a scalar, and the plateau and the iteration
 count follow by integration. Until that date [THEORY-187](../theory.d/THEORY-187.md)'s promote_when
 asked whether the same law holds from starts off the decoupled set. At the
-owner's direction, from the promotion audit's batch 027 ([ADR-047](../decisions.d/ADR-047.md)), the
+owner's direction, from the promotion audit's batch 027, the
 THEORY was narrowed and promoted on the exact case, and the condition moved
 here unchanged.
 

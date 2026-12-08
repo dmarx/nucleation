@@ -15,11 +15,9 @@ refines:
 - QUESTION-047
 summary: >-
   The promotion condition formerly on [THEORY-295](../theory.d/THEORY-295.md), moved here when [THEORY-295](../theory.d/THEORY-295.md)
-  was narrowed to a consensus that a single test can replace and promoted on
-  2026-10-19 ([ADR-047](../decisions.d/ADR-047.md) v3). [LIT-988](../literature.d/LIT-988.md) shows the decoupling only for a
-  memoryless consensus and agents that do not learn. Whether a population
-  that never pits the true model against the consensus still holds a
-  reproducible false consensus once the consensus has memory is untested.
+  was narrowed to a consensus that a single test can replace and promoted on 2026-10-19. [LIT-988](../literature.d/LIT-988.md) shows
+  the decoupling only for a memoryless consensus and agents that do not learn. Whether a population that never pits the true model
+  against the consensus still holds a reproducible false consensus once the consensus has memory is untested.
 ---
 
 # QUESTION-151: Does the decoupling of reproducibility from convergence survive a consensus with memory, where a challenger must win repeatedly or evidence accumulates, and scientists can learn?

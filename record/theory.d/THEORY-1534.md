@@ -37,11 +37,10 @@ source:
 extends:
 - THEORY-1276
 summary: >-
-  The wide form of the reading in [THEORY-1276](THEORY-1276.md), kept when the
-  twenty-seventh status review promoted that entry as a report ([ADR-065](../decisions.d/ADR-065.md);
-  [ADR-047](../decisions.d/ADR-047.md), kind 1). Iliadis (2013) and Bencherki & Iliadis (2021) assert
-  that this is Simondon's view. Whether it is turns on his own text,
-  which the record holds only as Unavailable ([LIT-1648](../literature.d/LIT-1648.md), [LIT-1900](../literature.d/LIT-1900.md)).
+  The wide form of the reading in [THEORY-1276](THEORY-1276.md), kept when the twenty-seventh status review promoted that entry
+  as a report ([ADR-065](../decisions.d/ADR-065.md)). Iliadis (2013) and Bencherki & Iliadis (2021) assert that this is
+  Simondon's view. Whether it is turns on his own text, which the record holds only as Unavailable
+  ([LIT-1648](../literature.d/LIT-1648.md), [LIT-1900](../literature.d/LIT-1900.md)).
 bounds:
 - CLAIM-525
 ---

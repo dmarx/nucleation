@@ -27,13 +27,12 @@ extends:
 bears_on:
 - QUESTION-321
 summary: >-
-  The wide form [THEORY-156](THEORY-156.md) held before the twelfth status review narrowed
-  it, kept as a Proposed reading by the [ADR-047](../decisions.d/ADR-047.md) kind-1 sweep of 2026-10-30:
-  the source asserts it, and [THEORY-156](THEORY-156.md), Active, is its evidence.
-  Blackwell (1953), [LIT-781](../literature.d/LIT-781.md), claims the equivalence for any outcome space,
-  through Theorem 2, quoted from his 1951 paper. The record's
-  re-derivation reaches only outcome spaces that are standard Borel, since
-  its last step needs a regular conditional distribution.
+  The wide form [THEORY-156](THEORY-156.md) held before the twelfth status review narrowed it, kept as a
+  Proposed reading by the narrowing sweep of 2026-10-30: the source asserts it, and
+  [THEORY-156](THEORY-156.md), Active, is its evidence. Blackwell (1953),
+  [LIT-781](../literature.d/LIT-781.md), claims the equivalence for any outcome space, through Theorem
+  2, quoted from his 1951 paper. The record's re-derivation reaches only outcome spaces that are
+  standard Borel, since its last step needs a regular conditional distribution.
 ---
 
 # THEORY-1177: Informativeness equals simulability by garbling

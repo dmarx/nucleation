@@ -94,7 +94,7 @@ bounds:
 ---
 <!-- inactive-ok-file: CLAIM-167 — Proposed; the claim whose scope this reading bounds, cited in the history note of 2026-11-11 -->
 <!-- inactive-ok-file: THEORY-129 — Proposed; the architecture claims this account qualifies and the shared-cue account set beside it, open -->
-<!-- inactive-ok-file: CLAIM-396 — Proposed; the record's generalization this entry's narrowing dropped, filed apart under ADR-047 v4 with this entry in its grounds -->
+<!-- inactive-ok-file: CLAIM-396 — Proposed; the record's generalization this entry's narrowing dropped, filed apart with this entry in its grounds -->
 
 # THEORY-275: Information flow follows drive, not coupling
 
@@ -195,7 +195,7 @@ Das, Manikandan and Banerjee (2025), *Physical Review Applied* 24,
 
 ## Note of 2026-10-19: scope at promotion
 
-Promoted on one study read in full ([ADR-047](../decisions.d/ADR-047.md) v3). Each ordering in the
+Promoted on one study read in full. Each ordering in the
 title is stated in [LIT-947](../literature.d/LIT-947.md)'s text: the moderate-drive orderings beside
 Figs. 3–4 and in App. F, strong drive in App. D, no drive in App. H. [NOTE-788](../notes.d/NOTE-788.md) read the figures from their
 captions, so the title gives orderings and no values. The general claim,
@@ -206,7 +206,7 @@ c_xy(τ)² − c_yx(τ)², computable from the stationary covariance.
 
 ## Note of 2026-10-20: the wider claim, filed apart
 
-Under [ADR-047](../decisions.d/ADR-047.md) v4, what this entry's narrowing dropped is filed as its own
+What this entry's narrowing dropped is filed as its own
 Proposed entry, so that evidence can later confirm or reject it as a
 thesis. [CLAIM-396](../claims.d/CLAIM-396.md) carries the generalization beyond this system, that
 directional information measures between reciprocally coupled units follow

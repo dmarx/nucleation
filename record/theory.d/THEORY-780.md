@@ -88,6 +88,6 @@ fails ([THEORY-178](THEORY-178.md), note of 2026-10-19).
 
 ## Provenance
 
-Filed on 2026-10-20 by the narrowing-loss sweep ([ADR-047](../decisions.d/ADR-047.md) v4, batch 068),
+Filed on 2026-10-20 by the narrowing-loss sweep (batch 068),
 from the wider title [THEORY-178](THEORY-178.md) carried before it was narrowed on
 2026-10-19.

@@ -22,12 +22,8 @@ date: '2026-10-20'
 line: 'distributed-agency'
 summary: >-
   The promotion condition formerly on [THEORY-527](../theory.d/THEORY-527.md). [THEORY-527](../theory.d/THEORY-527.md) was narrowed
-  to Kenton et al.'s recovery theorem, stated on their definition of
-  agents, and promoted on 2026-10-20 ([ADR-047](../decisions.d/ADR-047.md) v2). Whether that definition
-  picks out agency, and whether the procedure can be run on real systems,
-  is open.
-
-
+  to Kenton et al.'s recovery theorem, stated on their definition of agents, and promoted on 2026-10-20. Whether that definition
+  picks out agency, and whether the procedure can be run on real systems, is open.
 refines:
 - QUESTION-032
 ---
