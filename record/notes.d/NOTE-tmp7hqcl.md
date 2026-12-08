@@ -27,7 +27,7 @@ summary: >-
   inadvertence (past practice, procedural expectations only), negligence
   (failing to warn of a change it foresaw) or intention (representation,
   assurance, promise). Such agencies owe a prima facie obligation to fulfil
-  what they created. For QUESTION-538 it joins inducement, widened, to
+  what they created. For [QUESTION-538](../questions.d/QUESTION-538.md) it joins inducement, widened, to
   control, and denies that reliance alone or vulnerability alone suffices.
 ---
 
@@ -125,26 +125,26 @@ state (Meyer and Sanklecha) (§I, AM pp. 3-12).
 
 ## Bearing on the record
 
-- **QUESTION-538** (answers in part). Brown's ground is neither knowing
+- **[QUESTION-538](../questions.d/QUESTION-538.md)** (answers in part). Brown's ground is neither knowing
   inducement alone nor reasonableness alone. It is responsibility for
   the expectation (intention, negligence, or awareness of an inadvertent
   effect) conjoined with role-held discretion over what the expectation
-  concerns. The second conjunct is QUESTION-538's control ground, which
+  concerns. The second conjunct is [QUESTION-538](../questions.d/QUESTION-538.md)'s control ground, which
   Brown justifies by the relier's having "no real option but to rely".
   Reliance without the expected party's input never suffices; vulnerability
-  is not named as a ground. The volunteer case of QUESTION-538: a private
+  is not named as a ground. The volunteer case of [QUESTION-538](../questions.d/QUESTION-538.md): a private
   party whose help came to be relied on without encouragement owes nothing
   on Brown's account, since ordinarily private parties have no duty to
   warn; the employer who induced reliance and holds the decision owes.
-- **CLAIM-1212** (corroborates). The claim's second part, that reliance
+- **[CLAIM-1212](../claims.d/CLAIM-1212.md)** (corroborates). The claim's second part, that reliance
   makes something owed only under a further principle about how it arose,
   is Brown's thesis for one domain; his principle supplies the conditions
   A named without one. His mode (1) is the claim's first part in law:
   past practice alone yields only a procedural expectation.
-- **CLAIM-690** (parallel). Brown's role element is the claim's control of
+- **[CLAIM-690](../claims.d/CLAIM-690.md)** (parallel). Brown's role element is the claim's control of
   the terms; but Brown makes control a condition of legitimacy, not of
   vulnerability, and needs responsibility for the expectation as well.
-- **CLAIM-671** (contrast). Brown grounds the obligation without any
+- **[CLAIM-671](../claims.d/CLAIM-671.md)** (contrast). Brown grounds the obligation without any
   principle about vulnerability; his account would make a transformation
   that raises vulnerability strengthen responsibility only where the agent
   also created the expectation.

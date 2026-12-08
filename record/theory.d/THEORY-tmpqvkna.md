@@ -44,7 +44,7 @@ bears_on:
 corroborates:
 - CLAIM-1212
 summary: >-
-  Colla (2017), read in full in NOTE-tmpkn41b. A descriptive framework for
+  Colla (2017), read in full in [NOTE-tmpkn41b](../notes.d/NOTE-tmpkn41b.md). A descriptive framework for
   the legal principle: reasonableness fixes whose expectation counts (p.
   4); invitation of trust and imposed frameworks strengthen it (p. 12);
   protection is a balance in which "none of these elements is decisive"
@@ -55,7 +55,7 @@ summary: >-
 
 # THEORY-tmpqvkna: The protection a legitimate expectation of legal stability deserves is weighed, not owed outright
 
-Anne-France Colla (2017), LIT-tmpfkygh.
+Anne-France Colla (2017), [LIT-tmpfkygh](../literature.d/LIT-tmpfkygh.md).
 
 ## The account
 

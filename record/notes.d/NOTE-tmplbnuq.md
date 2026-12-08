@@ -28,7 +28,7 @@ summary: >-
   arises from dependency and vulnerability "rather than voluntary acts of
   will", in proportion to how much one's choices affect another's
   interests, limited by capacity, awareness and others' readiness to help,
-  and shared conjunctively where a group is best placed. For QUESTION-538
+  and shared conjunctively where a group is best placed. For [QUESTION-538](../questions.d/QUESTION-538.md)
   it gives the vulnerability ground at second hand: no condition on how the
   dependence arose, inducement and reasonableness idle, and the role of the
   agent (task responsibility) doing work it does not separate.
@@ -104,7 +104,7 @@ clear, even if limited by certain conditions."
 
 ## Bearing on the record
 
-- **QUESTION-538** (bears on). The vulnerability ground at second hand:
+- **[QUESTION-538](../questions.d/QUESTION-538.md)** (bears on). The vulnerability ground at second hand:
   responsibility follows from how much B's interests turn on A's choices,
   "rather than voluntary acts of will", so on Goodin's principle as
   restated a party relied upon may owe though it never induced the
@@ -114,17 +114,17 @@ clear, even if limited by certain conditions."
   substitute is "best placed". The paper does not separate vulnerability
   from role (its physicians also hold task responsibility), so it does not
   show that vulnerability alone grounds the obligation.
-- **CLAIM-671** (corroborates, weakly). It confirms, at second hand, that
+- **[CLAIM-671](../claims.d/CLAIM-671.md)** (corroborates, weakly). It confirms, at second hand, that
   the claim's supposition (vulnerability to an agent's discretionary
   choices grounds special obligations) is Goodin's, and adds Goodin's
   statement that dependencies are socially created, shaped or sustained.
   It does not supply Goodin's argument. Carroll and Crutchfield's
-  restatement (in LIT-2531's note of 2026-11-12) and this one agree on the
+  restatement (in [LIT-2531](../literature.d/LIT-2531.md)'s note of 2026-11-12) and this one agree on the
   principle and its graded strength.
-- **CLAIM-690** (parallel). Adobor's gloss, a special duty of "those in
+- **[CLAIM-690](../claims.d/CLAIM-690.md)** (parallel). Adobor's gloss, a special duty of "those in
   positions of power" toward those dependent on them, is the claim's
   route from discretionary control to vulnerability to responsibility.
-- **CLAIM-1212** (contrast). The vulnerability route is a candidate for the
+- **[CLAIM-1212](../claims.d/CLAIM-1212.md)** (contrast). The vulnerability route is a candidate for the
   "further principle" the claim requires, one with no condition on how the
   reliance arose; if it held as stated, the claim's second defeater would be
   approached, since reliance that makes B's interests turn on A's choices

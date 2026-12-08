@@ -1,10 +1,10 @@
 ---
 status: Active
 status_note: >-
-  Read (NOTE-tmplbnuq). Worth reading as the nearest open restatement of
+  Read ([NOTE-tmplbnuq](../notes.d/NOTE-tmplbnuq.md)). Worth reading as the nearest open restatement of
   Goodin's vulnerability principle, with page-cited quotations of
-  Protecting the Vulnerable (LIT-2531) and of the 1985 APSR article
-  (LIT-2535), both Unavailable, applied to doctors' strikes. It stands in
+  Protecting the Vulnerable ([LIT-2531](LIT-2531.md)) and of the 1985 APSR article
+  ([LIT-2535](LIT-2535.md)), both Unavailable, applied to doctors' strikes. It stands in
   for Goodin's statement of the principle, its relativity of degree, its
   three kinds of responsibility and its collective form, at second hand; it
   does not stand in for Goodin's arguments, for "Invulnerability as an
@@ -51,7 +51,7 @@ summary: >-
   which it restates with quotations: "It is dependency and vulnerability
   rather than voluntary acts of will which give rise to. . our most
   fundamental moral duties" (Goodin 1985, p. 34, as quoted). A neighbour of
-  LIT-2531 and LIT-2535. For QUESTION-538, the vulnerability ground at
+  [LIT-2531](LIT-2531.md) and [LIT-2535](LIT-2535.md). For [QUESTION-538](../questions.d/QUESTION-538.md), the vulnerability ground at
   second hand, with no condition on how the dependence arose.
 ---
 
@@ -79,5 +79,5 @@ Professions. *Medicine, Health Care and Philosophy* 25(3), 333-349.
 
 ## Standing in the record
 
-A neighbour of LIT-2531 and LIT-2535 (ADR-114), read because their copies
-were not reached. Read in NOTE-tmplbnuq; account THEORY-tmp3qprc.
+A neighbour of [LIT-2531](LIT-2531.md) and [LIT-2535](LIT-2535.md) ([ADR-114](../decisions.d/ADR-114.md)), read because their copies
+were not reached. Read in [NOTE-tmplbnuq](../notes.d/NOTE-tmplbnuq.md); account [THEORY-tmp3qprc](../theory.d/THEORY-tmp3qprc.md).

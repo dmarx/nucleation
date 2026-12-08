@@ -49,7 +49,7 @@ answers:
 corroborates:
 - CLAIM-1212
 summary: >-
-  Brown (2017), read in full in NOTE-tmp7hqcl. Against the law-based,
+  Brown (2017), read in full in [NOTE-tmp7hqcl](../notes.d/NOTE-tmp7hqcl.md). Against the law-based,
   justice-based and legitimate-authority-based accounts, legitimacy is the
   expected party's two-fold responsibility: holding the decision, so that
   the relier has "no real option but to rely" (AM p. 21), and having
@@ -63,7 +63,7 @@ summary: >-
 
 # THEORY-tmpuhn33: Legitimate expectations rest on the expected party's responsibility for creating them
 
-Alexander Brown (2017), LIT-tmpjwzlu.
+Alexander Brown (2017), [LIT-tmpjwzlu](../literature.d/LIT-tmpjwzlu.md).
 
 ## The account
 

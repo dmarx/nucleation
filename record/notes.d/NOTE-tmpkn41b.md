@@ -27,7 +27,7 @@ summary: >-
   Protection is then weighed against the loss (primary, preliminary,
   mitigated), the equal sharing of the change's burden and competing
   interests, and may be grandfathering, phase-in, delay or partial
-  compensation. For QUESTION-538: reasonableness is a threshold, inducement
+  compensation. For [QUESTION-538](../questions.d/QUESTION-538.md): reasonableness is a threshold, inducement
   and control are strengtheners, and what is owed is a weighed remedy, not
   performance.
 ---
@@ -101,7 +101,7 @@ throughout by retirement age, aluminium pans and shale gas.
 
 ## Bearing on the record
 
-- **QUESTION-538** (bears on). Colla's structure sorts the four grounds by
+- **[QUESTION-538](../questions.d/QUESTION-538.md)** (bears on). Colla's structure sorts the four grounds by
   role. Reasonableness is a threshold on whose expectation counts and
   replaces actual reliance; knowing inducement (incentive laws, "ask the
   persons to place their trust") and control (mandatory laws, where the
@@ -111,11 +111,11 @@ throughout by retirement age, aluminium pans and shale gas.
   the weighing of protection, not in legitimacy. None of the grounds yields
   an entitlement to continuation: protection may be partial compensation
   or a phase-in.
-- **CLAIM-1212** (corroborates, for law). That being expected, being relied
+- **[CLAIM-1212](../claims.d/CLAIM-1212.md)** (corroborates, for law). That being expected, being relied
   on and being owed come apart is built into the framework's two
   questions: an expectation can be reasonable and legitimate and still not
   be protected, or be protected only partly.
-- **CLAIM-690** (parallel). The mandatory-law case is the claim's
+- **[CLAIM-690](../claims.d/CLAIM-690.md)** (parallel). The mandatory-law case is the claim's
   discretionary control of the terms, with the relier unable to choose or
   exit, and Colla draws the same conclusion about where the burden of a
   change falls ("should then bear an important part of the risks", p. 14).

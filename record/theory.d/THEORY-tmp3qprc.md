@@ -41,7 +41,7 @@ bears_on:
 corroborates:
 - CLAIM-671
 summary: >-
-  Adobor (2022), read in NOTE-tmplbnuq, applying Goodin's vulnerability
+  Adobor (2022), read in [NOTE-tmplbnuq](../notes.d/NOTE-tmplbnuq.md), applying Goodin's vulnerability
   principle to doctors' strikes. Quoted from Goodin: "It is dependency and
   vulnerability rather than voluntary acts of will which give rise to. .
   our most fundamental moral duties" (p. 34, as quoted). Every Goodin
@@ -52,8 +52,8 @@ summary: >-
 
 # THEORY-tmp3qprc: Vulnerability to another's choices grounds that agent's obligation to protect
 
-Henry Adobor (2022), LIT-tmpvs6xv, restating Goodin (1985; LIT-2531,
-LIT-2535).
+Henry Adobor (2022), [LIT-tmpvs6xv](../literature.d/LIT-tmpvs6xv.md), restating Goodin (1985; [LIT-2531](../literature.d/LIT-2531.md),
+[LIT-2535](../literature.d/LIT-2535.md)).
 
 ## The account
 

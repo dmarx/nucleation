@@ -73,35 +73,35 @@ Unavailable, and read through others for [CLAIM-671](../claims.d/CLAIM-671.md)).
 grounds an obligation, an institution that induced a member's conscientious
 reliance may owe what it now takes for granted.
 
-## Note of 2026-12-08: the reliance, assurance and vulnerability literature, read for LEAD-395
+## Note of 2026-12-08: the reliance, assurance and vulnerability literature, read for [LEAD-395](../leads.d/LEAD-395.md)
 
 Six works were sought; four were read. Each work's answer to this
 question, plainly:
 
-- **Faulkner, Fiduciary Grounds and Reasons** (LIT-3398): not read, no
+- **Faulkner, Fiduciary Grounds and Reasons** ([LIT-3398](../literature.d/LIT-3398.md)): not read, no
   lawful copy; Unavailable. From the abstract and the editors' summary, it
   grounds a fiduciary's position in the beneficiary's consent, actual or
   presumed, both involving trust. None of the four grounds as stated; the
   nearest is knowing inducement turned around (an authorization the
   dependent gave). Nothing on dependence never consented to is known.
-- **Goodin, Vulnerabilities and Responsibilities** (LIT-2535) and the book
-  (LIT-2531): not read, still no lawful copy. Through a neighbour, Adobor
-  2022 (THEORY-tmp3qprc), at second hand: the **vulnerability** ground,
+- **Goodin, Vulnerabilities and Responsibilities** ([LIT-2535](../literature.d/LIT-2535.md)) and the book
+  ([LIT-2531](../literature.d/LIT-2531.md)): not read, still no lawful copy. Through a neighbour, Adobor
+  2022 ([THEORY-tmp3qprc](../theory.d/THEORY-tmp3qprc.md)), at second hand: the **vulnerability** ground,
   "rather than voluntary acts of will", graded by how much one's choices
   affect another's interests and limited by others' readiness to help. No
   condition on how the dependence arose. Unconfirmed until Goodin is read.
-- **Brown 2017** (THEORY-tmpuhn33): **inducement**, widened to negligence
+- **Brown 2017** ([THEORY-tmpuhn33](../theory.d/THEORY-tmpuhn33.md)): **inducement**, widened to negligence
   and knowing practice, **conjoined with control** (the expected party
   holds the decision, so the relier has "no real option but to rely"). Not
   reasonableness alone, not vulnerability: "A legitimate expectation can
   never be based on a unilateral leap of faith". The obligation is to
   fulfil, prima facie. Argued for public administration.
-- **Colla 2017** (THEORY-tmpqvkna): **reasonableness** as the threshold of
+- **Colla 2017** ([THEORY-tmpqvkna](../theory.d/THEORY-tmpqvkna.md)): **reasonableness** as the threshold of
   whose expectation counts; **inducement** (incentive laws) and
   **control** (laws imposed on those who cannot choose) as strengtheners.
   What is owed is weighed against loss and competing interests, often a
   phase-in or partial compensation. Argued for changes of law.
-- **Faggion 2025** (THEORY-tmpmgdt6): for promises, performance is owed
+- **Faggion 2025** ([THEORY-tmpmgdt6](../theory.d/THEORY-tmpmgdt6.md)): for promises, performance is owed
   only on an accepted offer of assurance; knowing or negligent inducement
   of a reasonable expectation grounds only care, warning and loss
   prevention (as Faggion reports Scanlon's neighbouring principles).
@@ -109,7 +109,7 @@ question, plainly:
 
 **What this does to the question.** The grounds part company less on
 whether something is owed than on what: notice and loss prevention, or the
-conduct itself. The assistant files that as CLAIM-tmp02pi0, answering the
+conduct itself. The assistant files that as [CLAIM-tmp02pi0](../claims.d/CLAIM-tmp02pi0.md), answering the
 question in part: inducement and reasonableness reach notice and loss
 prevention; continuation needs an accepted undertaking, or control joined
 to responsibility for the expectation; uncreated reliance makes neither

@@ -26,7 +26,7 @@ summary: >-
   by way of an obligation, given knowing the assurance is valuable to her.
   The neighbouring principles, against manipulating and negligently
   causing expectations and for preventing reliance losses, require only
-  care, warning or compensation. For QUESTION-538: knowing inducement and
+  care, warning or compensation. For [QUESTION-538](../questions.d/QUESTION-538.md): knowing inducement and
   reasonableness ground at most those weaker duties; performance is owed
   only on an accepted undertaking.
 ---
@@ -115,7 +115,7 @@ whose performance has no value to the promisee.
 
 ## Bearing on the record
 
-- **QUESTION-538** (bears on). Faggion does not address unpromised
+- **[QUESTION-538](../questions.d/QUESTION-538.md)** (bears on). Faggion does not address unpromised
   regular conduct, but the account fixes what each of the question's
   first two grounds can deliver. Knowing or negligent inducement of a
   reasonable expectation falls under the neighbouring principles (as
@@ -125,12 +125,12 @@ whose performance has no value to the promisee.
   was relied upon, without any offer of assurance, owes at most notice or
   compensation on this view. Control and vulnerability are not grounds in
   it.
-- **CLAIM-1212** (corroborates). The claim's distinction between being
+- **[CLAIM-1212](../claims.d/CLAIM-1212.md)** (corroborates). The claim's distinction between being
   relied on, being committed and owing is the distinction Faggion draws
   between the reliance principles and fidelity; and A's "knowingly induced
   reasonable reliance" is the condition of the reliance principles, which
   on this account makes a warning owed, not the conduct.
-- **CLAIM-713** (bears on, weakly). If an institution induced a member's
+- **[CLAIM-713](../claims.d/CLAIM-713.md)** (bears on, weakly). If an institution induced a member's
   reliance without undertaking to continue, this account owes the member
   notice or loss prevention, not what the institution now takes for
   granted.

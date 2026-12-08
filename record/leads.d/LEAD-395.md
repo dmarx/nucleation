@@ -57,20 +57,20 @@ register.
 Carried out by a delegated worker on the branch claude/lead-395-readings.
 What was done, in the lead's order:
 
-- **Faulkner** (LIT-3398): no lawful copy; now Unavailable. Its abstract
+- **Faulkner** ([LIT-3398](../literature.d/LIT-3398.md)): no lawful copy; now Unavailable. Its abstract
   and the editors' summary were read and recorded in its dated note, which
   corrects its description.
-- **Goodin's article** (LIT-2535): tried again, still no lawful copy; the
-  1988 restatement's course copy now needs a login. The book (LIT-2531) was
+- **Goodin's article** ([LIT-2535](../literature.d/LIT-2535.md)): tried again, still no lawful copy; the
+  1988 restatement's course copy now needs a login. The book ([LIT-2531](../literature.d/LIT-2531.md)) was
   not in scope (no whole books) but its route was checked with the
-  article's. A neighbour was read instead: Adobor 2022 (THEORY-tmp3qprc).
+  article's. A neighbour was read instead: Adobor 2022 ([THEORY-tmp3qprc](../theory.d/THEORY-tmp3qprc.md)).
 - **Registered and read**, as the works on reliance, assurance and
   legitimate expectations the lead calls for: Brown 2017
-  (THEORY-tmpuhn33), Colla 2017 (THEORY-tmpqvkna), Faggion 2025
-  (THEORY-tmpmgdt6), and Adobor 2022 above.
-- **Filed**: CLAIM-tmp02pi0, the assistant's answer in part to
-  QUESTION-538, and dated notes on QUESTION-538, CLAIM-1212, CLAIM-671,
-  CLAIM-690 and CLAIM-713.
+  ([THEORY-tmpuhn33](../theory.d/THEORY-tmpuhn33.md)), Colla 2017 ([THEORY-tmpqvkna](../theory.d/THEORY-tmpqvkna.md)), Faggion 2025
+  ([THEORY-tmpmgdt6](../theory.d/THEORY-tmpmgdt6.md)), and Adobor 2022 above.
+- **Filed**: [CLAIM-tmp02pi0](../claims.d/CLAIM-tmp02pi0.md), the assistant's answer in part to
+  [QUESTION-538](../questions.d/QUESTION-538.md), and dated notes on [QUESTION-538](../questions.d/QUESTION-538.md), [CLAIM-1212](../claims.d/CLAIM-1212.md), [CLAIM-671](../claims.d/CLAIM-671.md),
+  [CLAIM-690](../claims.d/CLAIM-690.md) and [CLAIM-713](../claims.d/CLAIM-713.md).
 
 What remains: Goodin's own text, for which the lead's fallback is to ask
 the owner for a copy; and the classic promissory works not reached,

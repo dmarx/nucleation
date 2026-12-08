@@ -1,7 +1,7 @@
 ---
 status: Active
 status_note: >-
-  Read in full (NOTE-tmpkn41b). Worth reading for QUESTION-538 as the
+  Read in full ([NOTE-tmpkn41b](../notes.d/NOTE-tmpkn41b.md)). Worth reading for [QUESTION-538](../questions.d/QUESTION-538.md) as the
   legal-philosophical framework of legitimate expectations of legal
   stability: who may expect is fixed by a reasonableness criterion, not by
   actual belief; an expectation's strength grows with the trust the
@@ -55,7 +55,7 @@ summary: >-
   lowered by a legislative gap. Protection: weighed against the loss, the
   equal sharing of the change's burden and competing interests, by
   grandfathering, phase-in, delay or full or partial compensation. For
-  QUESTION-538, reasonableness fixes whose expectation counts, while
+  [QUESTION-538](../questions.d/QUESTION-538.md), reasonableness fixes whose expectation counts, while
   inducement and control fix its strength.
 ---
 
@@ -83,5 +83,5 @@ Expectations. *Moral Philosophy and Politics* 4(2), 283-305.
 
 ## Standing in the record
 
-Read for LEAD-395, toward QUESTION-538. Read in NOTE-tmpkn41b; account
-THEORY-tmpqvkna.
+Read for [LEAD-395](../leads.d/LEAD-395.md), toward [QUESTION-538](../questions.d/QUESTION-538.md). Read in [NOTE-tmpkn41b](../notes.d/NOTE-tmpkn41b.md); account
+[THEORY-tmpqvkna](../theory.d/THEORY-tmpqvkna.md).

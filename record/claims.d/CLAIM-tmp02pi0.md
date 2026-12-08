@@ -46,16 +46,16 @@ answers:
 complements:
 - CLAIM-1212
 summary: >-
-  The readings of LEAD-395 sort QUESTION-538's grounds by what each makes
-  owed. Faggion (THEORY-tmpmgdt6): induced expectations call only for care,
+  The readings of [LEAD-395](../leads.d/LEAD-395.md) sort [QUESTION-538](../questions.d/QUESTION-538.md)'s grounds by what each makes
+  owed. Faggion ([THEORY-tmpmgdt6](../theory.d/THEORY-tmpmgdt6.md)): induced expectations call only for care,
   warning or loss prevention; performance needs an accepted offer of
-  assurance. Brown (THEORY-tmpuhn33): an agency holding the decision owes,
+  assurance. Brown ([THEORY-tmpuhn33](../theory.d/THEORY-tmpuhn33.md)): an agency holding the decision owes,
   prima facie, the fulfilment of expectations it created by intention,
   negligence or knowing practice, but "A legitimate expectation can never
-  be based on a unilateral leap of faith". Colla (THEORY-tmpqvkna): even a
+  be based on a unilateral leap of faith". Colla ([THEORY-tmpqvkna](../theory.d/THEORY-tmpqvkna.md)): even a
   legitimate expectation is owed a weighed remedy, often a phase-in or
   partial compensation. Vulnerability (Goodin, read at second hand through
-  THEORY-tmp3qprc) is the one ground with no condition on how the reliance
+  [THEORY-tmp3qprc](../theory.d/THEORY-tmp3qprc.md)) is the one ground with no condition on how the reliance
   arose, and is left as the claim's open defeater. The wording is the
   assistant's (Claude, in this session); adopting it is the owner's call.
 ---
@@ -66,7 +66,7 @@ summary: >-
 
 ## The claim
 
-QUESTION-538 asks which of four grounds makes reliance on another's
+[QUESTION-538](../questions.d/QUESTION-538.md) asks which of four grounds makes reliance on another's
 regular conduct a ground of what is owed: knowing inducement,
 reasonableness, control, vulnerability. The readings answer a prior
 question first: owed what? Three things can be owed to a relier: care not
@@ -74,21 +74,21 @@ to create a false expectation, warning and the prevention of reliance
 losses when the conduct will stop, and the conduct itself.
 
 - **Inducement and reasonableness reach the first two.** On the assurance
-  account (Faggion, THEORY-tmpmgdt6, reporting Scanlon's neighbouring
+  account (Faggion, [THEORY-tmpmgdt6](../theory.d/THEORY-tmpmgdt6.md), reporting Scanlon's neighbouring
   principles), intentionally or negligently causing a reasonable
   expectation calls for care, warning or loss prevention; a promise is
   distinguished precisely because it "goes beyond merely warning the
   promisee of a change in intention or compensating for any reliance
-  losses" (p. 30). Colla (THEORY-tmpqvkna) makes reasonableness the
+  losses" (p. 30). Colla ([THEORY-tmpqvkna](../theory.d/THEORY-tmpqvkna.md)) makes reasonableness the
   threshold for whose expectation counts and invitation of trust a
   strengthener, and still owes a weighed remedy, not continuation.
 - **The conduct itself needs more.** Either an undertaking accepted
   (Faggion's Assurance via Acceptance Principle), or the conjunction Brown
-  defends (THEORY-tmpuhn33): the relied-upon party holds discretion over
+  defends ([THEORY-tmpuhn33](../theory.d/THEORY-tmpuhn33.md)): the relied-upon party holds discretion over
   the matter, so that the relier has "no real option but to rely" (AM p.
   21), and is responsible for the expectation by intention, negligence or
   knowing practice. Then fulfilment is owed prima facie. That conjunction
-  is QUESTION-538's control ground joined to its inducement ground, and
+  is [QUESTION-538](../questions.d/QUESTION-538.md)'s control ground joined to its inducement ground, and
   neither alone.
 - **Reliance the relied-upon party did nothing to create makes neither
   owed.** Brown: "A legitimate expectation can never be based on a
@@ -96,7 +96,7 @@ losses when the conduct will stop, and the conduct itself.
   ordinarily private parties cannot be blamed for not warning that their
   conduct may change (AM p. 26).
 
-For QUESTION-538's volunteer case: the volunteer whose help the employer
+For [QUESTION-538](../questions.d/QUESTION-538.md)'s volunteer case: the volunteer whose help the employer
 came to rely on without encouragement owes nothing; had the volunteer
 knowingly encouraged it, notice; the employer who induced the volunteer's
 reliance on continued employment and holds the decision owes, prima facie,
@@ -105,7 +105,7 @@ the continuation, and at least notice and loss prevention.
 ## What it does not say
 
 - Not that vulnerability is idle. Goodin's principle, read only through
-  Adobor (THEORY-tmp3qprc), grounds responsibility in vulnerability to
+  Adobor ([THEORY-tmp3qprc](../theory.d/THEORY-tmp3qprc.md)), grounds responsibility in vulnerability to
   another's choices with no condition on how it arose, graded by impact and
   limited by others' readiness to help. If his own text bears that out, the
   third clause fails for a dependent with no substitute, which is the

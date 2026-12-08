@@ -1,7 +1,7 @@
 ---
 status: Active
 status_note: >-
-  Read in full (NOTE-tmp7hqcl). Worth reading for QUESTION-538: the clearest
+  Read in full ([NOTE-tmp7hqcl](../notes.d/NOTE-tmp7hqcl.md)). Worth reading for [QUESTION-538](../questions.d/QUESTION-538.md): the clearest
   open statement that an expectation about another's future conduct is
   legitimate because the other is responsible for having created it, by
   inadvertence, negligence or intention, while holding a role with
@@ -52,7 +52,7 @@ summary: >-
   inadvertently through past practice (procedural expectations only),
   negligently by failing to warn of a change it foresaw, or intentionally
   by representation, assurance or promise. Such agencies have a prima facie
-  obligation to fulfil the expectations they created. The ground QUESTION-538
+  obligation to fulfil the expectations they created. The ground [QUESTION-538](../questions.d/QUESTION-538.md)
   calls inducement, widened to negligence and inadvertence, joined with the
   ground it calls control.
 ---
@@ -81,5 +81,5 @@ Political Philosophy* 25(4), 435-460.
 
 ## Standing in the record
 
-Read for LEAD-395, toward QUESTION-538. Read in NOTE-tmp7hqcl; account
-THEORY-tmpuhn33.
+Read for [LEAD-395](../leads.d/LEAD-395.md), toward [QUESTION-538](../questions.d/QUESTION-538.md). Read in [NOTE-tmp7hqcl](../notes.d/NOTE-tmp7hqcl.md); account
+[THEORY-tmpuhn33](../theory.d/THEORY-tmpuhn33.md).

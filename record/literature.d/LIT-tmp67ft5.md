@@ -1,7 +1,7 @@
 ---
 status: Active
 status_note: >-
-  Read in full (NOTE-tmp87goq). Worth reading for QUESTION-538 as a recent,
+  Read in full ([NOTE-tmp87goq](../notes.d/NOTE-tmp87goq.md)). Worth reading for [QUESTION-538](../questions.d/QUESTION-538.md) as a recent,
   open restatement of the assurance account of promising and of where it
   stands to the reliance principles beside it: induced expectations,
   intentional or negligent, call for care, warning or compensation, and
@@ -51,7 +51,7 @@ summary: >-
   assurance; meeting these conditions is necessary as well as sufficient.
   Expectations induced intentionally or negligently fall under other
   principles, which ask only for care, warning or compensation. For
-  QUESTION-538 it separates owing performance from owing warning.
+  [QUESTION-538](../questions.d/QUESTION-538.md) it separates owing performance from owing warning.
 ---
 
 <!-- inactive-ok-file: THEORY-tmpmgdt6 — Proposed; the account filed from this reading -->
@@ -78,5 +78,5 @@ Obligations. *Disputatio* 17(76), 29-50.
 
 ## Standing in the record
 
-Read for LEAD-395, toward QUESTION-538. Read in NOTE-tmp87goq; account
-THEORY-tmpmgdt6.
+Read for [LEAD-395](../leads.d/LEAD-395.md), toward [QUESTION-538](../questions.d/QUESTION-538.md). Read in [NOTE-tmp87goq](../notes.d/NOTE-tmp87goq.md); account
+[THEORY-tmpmgdt6](../theory.d/THEORY-tmpmgdt6.md).

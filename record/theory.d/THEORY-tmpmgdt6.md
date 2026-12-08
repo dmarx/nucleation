@@ -42,7 +42,7 @@ bears_on:
 corroborates:
 - CLAIM-1212
 summary: >-
-  Faggion (2025), read in full in NOTE-tmp87goq. The Assurance via
+  Faggion (2025), read in full in [NOTE-tmp87goq](../notes.d/NOTE-tmp87goq.md). The Assurance via
   Acceptance Principle (pp. 35-36) grounds the promissory obligation in the
   promisee's acceptance of an offer of assurance, escaping the circularity
   of Scanlon's Principle F and explaining the Profligate Pal. Reliance
@@ -55,7 +55,7 @@ summary: >-
 
 # THEORY-tmpmgdt6: Promissory obligation rests on an accepted offer of assurance
 
-Andrea Faggion (2025), LIT-tmp67ft5.
+Andrea Faggion (2025), [LIT-tmp67ft5](../literature.d/LIT-tmp67ft5.md).
 
 ## The account
 

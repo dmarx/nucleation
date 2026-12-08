@@ -297,16 +297,16 @@ for this claim; it extends its consequence from the member to the
 organization. The cross-level form, a whole fluent because its parts bear
 the cost, is [CLAIM-1554](CLAIM-1554.md).
 
-## Note of 2026-12-08: induced reliance and what it makes owed, from LEAD-395
+## Note of 2026-12-08: induced reliance and what it makes owed, from [LEAD-395](../leads.d/LEAD-395.md)
 
-A weak bearing, through QUESTION-538's remark that if knowing inducement
+A weak bearing, through [QUESTION-538](../questions.d/QUESTION-538.md)'s remark that if knowing inducement
 grounds an obligation, an institution that induced a member's
 conscientious reliance may owe what it now takes for granted. The readings
-of LEAD-395 qualify the "if": on Faggion (THEORY-tmpmgdt6), knowingly
+of [LEAD-395](../leads.d/LEAD-395.md) qualify the "if": on Faggion ([THEORY-tmpmgdt6](../theory.d/THEORY-tmpmgdt6.md)), knowingly
 inducing reliance without undertaking anything makes owed notice and the
 prevention of reliance losses, not the conduct relied on; on Brown
-(THEORY-tmpuhn33), fulfilment is owed prima facie by a party that both
+([THEORY-tmpuhn33](../theory.d/THEORY-tmpuhn33.md)), fulfilment is owed prima facie by a party that both
 created the expectation and holds the decision over it, which an
 institution typically does. So the institution's debt, on these readings,
 runs through its control of the terms as well as its inducement. The
-assistant's filing of the two routes is CLAIM-tmp02pi0. No status change.
+assistant's filing of the two routes is [CLAIM-tmp02pi0](CLAIM-tmp02pi0.md). No status change.
