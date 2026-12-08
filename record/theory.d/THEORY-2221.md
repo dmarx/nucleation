@@ -36,7 +36,6 @@ summary: >-
   A stand-in, in part, for [LIT-536](../literature.d/LIT-536.md).
 ---
 <!-- inactive-ok-file: THEORY-072 — Proposed; the account this one bears on -->
-<!-- inactive-ok-file: NOTE-tmpcefmd — new; the reading of 2026-12-08 cited in the dated note -->
 
 # THEORY-2221: Regulation is second-order control
 

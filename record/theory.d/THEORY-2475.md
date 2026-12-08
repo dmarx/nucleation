@@ -39,7 +39,6 @@ summary: >-
   the owner's call.
 ---
 <!-- inactive-ok-file: TERM-241 TERM-249 — Deferred, Proposed or new; entries this filing cites as open -->
-<!-- inactive-ok-file: NOTE-tmpcefmd — new; the reading of 2026-12-08 cited in the dated note -->
 
 # THEORY-2475: Purposiveness rests on regulatory control, not on closure alone
 

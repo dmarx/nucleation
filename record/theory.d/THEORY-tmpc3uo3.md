@@ -42,7 +42,6 @@ summary: >-
   closure in three ways: processes for constraints, no time scales, and a
   self-loop counts as closed. Filed by LEAD-393's run of 2026-12-08.
 ---
-<!-- inactive-ok-file: NOTE-tmp04ler — new; this filing's reading -->
 
 # THEORY-tmpc3uo3: Organisational closure of processes is a property of process-enablement graphs, whose strictly closed subgraphs are their cycles
 
