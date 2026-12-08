@@ -152,5 +152,5 @@ None.
 ### For the retro (filing)
 
 - Went right: the ruling in {CHANGES} matched the report, so the filing was mechanical; the shared CLAIM-tmps0njr already existed and took a short contrast note.
-- Went wrong: {CHANGES} asked for LIT status "Read", which is a NOTE status; filed as LIT Active and NOTE Read. The remote-head search for the registered works, by merge-base diffs over about 1,086 refs, ran for many minutes alongside other filers' scans; a single `git grep` per ref on literature.d is the faster form.
+- Went wrong: {CHANGES} asked for LIT status "Read", which is a NOTE status; filed as LIT Active and NOTE Read. The remote-head search for the registered works, by merge-base diffs over about 1,086 refs, ran for many minutes alongside other filers' scans and was stopped; a parallel `git grep` per ref over record/literature.d (all 1,086 remote heads, both DOIs and titles) took 80 seconds and found neither work. That first scan ran a `git fetch` in the shared tree, which updates remote refs only; no pull, commit or checkout was made there.
 - Wrong theory: none.
