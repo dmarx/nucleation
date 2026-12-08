@@ -1938,8 +1938,6 @@ schemes:
       Unavailable. Ported unchanged from the Anthology of the SOTA, so a work can move between
       the two records (ADR-001).
     dir: record/literature.d
-    templates:
-      value: record/views.d/value.md.j2
     output: docs/literature
     active: Active
     render: index
@@ -2033,8 +2031,6 @@ schemes:
       was read. Its status says Read or Skimmed, honestly. A reading is not the work's standing,
       which is the LIT's, and the two may disagree. No NOTE means the work is unread.
     dir: record/notes.d
-    templates:
-      value: record/views.d/value.md.j2
     output: docs/notes
     active: Read
     render: index
@@ -2088,8 +2084,6 @@ schemes:
       it, and asks only for what its title asserts (ADR-065); an Active one may say in defeated_if what
       would make the record give it up.
     dir: record/theory.d
-    templates:
-      value: record/views.d/value.md.j2
     output: docs/theory
     active: Active
     render: index
@@ -2189,8 +2183,6 @@ schemes:
       when the choice changes, and corrected in place, with its version bumped, when only a
       reason was wrong.
     dir: record/decisions.d
-    templates:
-      value: record/views.d/value.md.j2
     output: docs/decisions
     active: Active
     render: index
@@ -2220,8 +2212,6 @@ schemes:
       A standing value that decisions cite by number, stated as a claim someone could disagree
       with. Read as one page.
     dir: record/principles.d
-    templates:
-      value: record/views.d/value.md.j2
     active: Active
     render: document
     output: docs/design-principles.md
@@ -2250,8 +2240,6 @@ schemes:
       Active claim or account answers it. A partly answered one splits into an Answered child
       and a narrowed Open parent (ADR-049).
     dir: record/questions.d
-    templates:
-      value: record/views.d/value.md.j2
     output: docs/questions
     active: Open
     render: index
@@ -2301,8 +2289,6 @@ schemes:
       joins claims and grounds points outside them, so an argument and its objections render as
       chains.
     dir: record/claims.d
-    templates:
-      value: record/views.d/value.md.j2
     output: docs/claims
     active: Active
     render: index
@@ -2380,8 +2366,6 @@ schemes:
       construction, or a study reported, proposed or executed (ADR-042). Its standing says how
       much of it is fact, and reported_in says where the record got it (ADR-051).
     dir: record/cases.d
-    templates:
-      value: record/views.d/value.md.j2
     output: docs/cases
     active: Active
     render: index
@@ -2430,8 +2414,6 @@ schemes:
       apart is not stated on either: it is a DISTINCTION, which binds them (the decision adding
       the DISTINCTION scheme).
     dir: record/terms.d
-    templates:
-      value: record/views.d/value.md.j2
     output: docs/terms
     active: Active
     render: index
@@ -2490,8 +2472,6 @@ schemes:
       the conclusion. "X does not show Y" is the ARG from X to Y, Rejected, with the form's
       critical questions answered in its body.
     dir: record/arguments.d
-    templates:
-      value: record/views.d/value.md.j2
     output: docs/arguments
     active: Active
     render: index
@@ -2544,8 +2524,6 @@ schemes:
       has been worked out. A lead is a plan, not a finding: what it yields is filed as readings,
       claims and cases (ADR-109).
     dir: record/leads.d
-    templates:
-      value: record/views.d/value.md.j2
     output: docs/leads
     active: Open
     render: index
@@ -2617,8 +2595,6 @@ schemes:
       collapse finds the claims that kept the sides apart (the decision adding the DISTINCTION
       scheme).
     dir: record/distinctions.d
-    templates:
-      value: record/views.d/value.md.j2
     output: docs/distinctions
     active: Active
     render: index
@@ -2674,8 +2650,6 @@ schemes:
       including what went right (the decision adding the POSTMORTEM scheme; the decision adding the
       RETRO scheme).
     dir: record/postmortems.d
-    templates:
-      value: record/views.d/value.md.j2
     output: docs/postmortems
     active: Accepted
     render: index
@@ -2727,8 +2701,6 @@ schemes:
       record believes about its subject; something that went wrong and needs its own account is a
       POSTMORTEM (the decision adding the RETRO scheme).
     dir: record/retrospectives.d
-    templates:
-      value: record/views.d/value.md.j2
     output: docs/retrospectives
     active: Accepted
     render: index
@@ -2779,8 +2751,6 @@ schemes:
       integration, not an inventory: its components keep their own status and voice, which
       `integrates` and the generated views give, and its body does not restate them (ADR-151).
     dir: record/syntheses.d
-    templates:
-      value: record/views.d/value.md.j2
     output: docs/syntheses
     active: Current
     render: index
@@ -2825,8 +2795,6 @@ schemes:
       manuscript's abstract (the decision adding the EXEC scheme; the decision making the line view
       the map of a line).
     dir: record/summaries.d
-    templates:
-      value: record/views.d/value.md.j2
     output: docs/summaries
     active: Current
     render: index
@@ -3186,3 +3154,60 @@ views:
     output: docs/briefs/README.md
 site:
   social_cards: false
+  # The per-value pages (`<view>/<field>/<value>.md`) are generated but not
+  # published: they were a third of the vault, and Quartz ran out of heap
+  # building it (ADR-tmppxwl6). One line per grouped field; a field that
+  # gains pages publishes them until it is listed here.
+  exclude:
+  - docs/literature/tags/*
+  - docs/literature/status/*
+  - docs/notes/tags/*
+  - docs/notes/status/*
+  - docs/theory/tags/*
+  - docs/theory/warrant/*
+  - docs/theory/status/*
+  - docs/decisions/tags/*
+  - docs/decisions/status/*
+  - docs/questions/line/*
+  - docs/questions/status/*
+  - docs/questions/tags/*
+  - docs/claims/line/*
+  - docs/claims/role/*
+  - docs/claims/warrant/*
+  - docs/claims/status/*
+  - docs/claims/tags/*
+  - docs/claims/works/*
+  - docs/cases/tags/*
+  - docs/cases/status/*
+  - docs/cases/standing/*
+  - docs/cases/kind/*
+  - docs/cases/line/*
+  - docs/terms/tags/*
+  - docs/terms/status/*
+  - docs/terms/line/*
+  - docs/arguments/tags/*
+  - docs/arguments/form/*
+  - docs/arguments/line/*
+  - docs/arguments/status/*
+  - docs/arguments/works/*
+  - docs/leads/line/*
+  - docs/leads/status/*
+  - docs/leads/stage/*
+  - docs/leads/urgency/*
+  - docs/leads/delegation/*
+  - docs/leads/method/*
+  - docs/leads/tags/*
+  - docs/distinctions/line/*
+  - docs/distinctions/status/*
+  - docs/distinctions/tags/*
+  - docs/postmortems/tags/*
+  - docs/postmortems/status/*
+  - docs/retrospectives/tags/*
+  - docs/retrospectives/status/*
+  - docs/syntheses/line/*
+  - docs/syntheses/status/*
+  - docs/syntheses/tags/*
+  - docs/summaries/line/*
+  - docs/summaries/status/*
+  - docs/summaries/works/*
+  - docs/summaries/tags/*
