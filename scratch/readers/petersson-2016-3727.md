@@ -267,3 +267,97 @@ Not needed: the work itself was read in full.
 - Theory found wrong: I expected the paper to frame the we-perspective as a "mode" (as the LIT summary
   says); it explicitly resists that label. A source's paraphrase can be right in gist and wrong in the
   very term the record would key a QUESTION on (QUESTION-604's summary quotes it).
+
+## Filing (2026-12-08, into /home/user/nucleation on claude/read-hurley-batch-2; not committed there)
+
+FILES CREATED
+record/notes.d/NOTE-tmpsi67d.md
+record/theory.d/THEORY-tmptyr9z.md
+record/arguments.d/ARG-tmpef1w6.md
+record/literature.d/LIT-tmpmr6fi.md
+record/literature.d/LIT-tmph1eid.md
+record/literature.d/LIT-tmpu6qy5.md
+record/literature.d/LIT-tmp45xbe.md
+
+FILES EDITED
+record/literature.d/LIT-3727.md
+record/questions.d/QUESTION-604.md
+record/questions.d/QUESTION-260.md
+record/questions.d/QUESTION-264.md
+record/claims.d/CLAIM-418.md
+record/claims.d/CLAIM-491.md
+record/claims.d/CLAIM-030.md
+record/theory.d/THEORY-1605.md
+record/theory.d/THEORY-1630.md
+record/terms.d/TERM-080.md
+record/leads.d/LEAD-448.md
+
+What was filed:
+- NOTE-tmpsi67d, Read, paper LIT-3727; history names the LUP copy, what was read and skipped, the
+  Europe PMC 500, the copies not tried.
+- THEORY-tmptyr9z, Proposed, "Team reasoning changes the subject of intention"; warrant interpretive;
+  bears_on QUESTION-604, QUESTION-260; corroborates CLAIM-418.
+- ARG-tmpef1w6, Proposed, form existence, grounds THEORY-tmptyr9z, concludes CLAIM-418: supports the
+  "need not coincide" half, qualifies the other (adopting the perspective is an agency transformation on
+  Petersson's account).
+- LIT-3727: Deferred -> Active, status_note, history v2 (two corrections: not situated in Hurley's
+  critique; not "mode" but subject of intention), summary and body rewritten.
+- Four LITs Deferred for works the NOTE quotes at second hand (ADR-114): Bacharach 1999 (LIT-tmpmr6fi,
+  doi 10.1006/reec.1999.0188), Pacherie 2011 (LIT-tmph1eid, doi 10.1007/s13164-011-0052-5), Recanati
+  2007 Perspectival Thought (LIT-tmpu6qy5, doi 10.1093/acprof:oso/9780199230532.001.0001; Petersson
+  cites 2009), Tuomela 2007 Philosophy of Sociality (LIT-tmp45xbe, doi
+  10.1093/acprof:oso/9780195313390.001.0001). Searched in literature.d and in the 6053 literature blobs
+  the remote heads add or change against staging, by DOI, title and first author: none held. Identifiers
+  confirmed from OpenAlex and Crossref; no email sent. Held already and cited: Hurley 2005 (LIT-3728),
+  Tuomela 2013 (LIT-tmptdr78), Bratman 2014 (LIT-488), Petersson 2007 (LIT-tmpzn4g1).
+- Dated notes "Note of 2026-12-08: Petersson (2017), read", appended at the end of: QUESTION-604
+  (answer + the "mode" correction quoting §5 p. 213; summary not rewritten, per CHANGES), QUESTION-260
+  (partial answer), CLAIM-418 (supports/qualifies), THEORY-1605 (neighbour/contrast), THEORY-1630
+  (contrast), CLAIM-491, TERM-080, LEAD-448, QUESTION-264, CLAIM-030 (background).
+
+Quotes the filing leans on (journal pages):
+- §6, p. 214: "Switching from I-perspective to we-perspective is a genuine agency transformation: it
+  constitutes a change of the subject of intention, albeit in the head of a single ontological subject"
+  (THEORY title and statement, QUESTION-604 note, ARG).
+- §5, p. 213: "would be potentially misleading in virtue of the conventional use of "mode" ..."; "my
+  approach assigns an additional, agent perspectival, feature to some kinds of attitudes, besides mode
+  and content" (LIT-3727 correction, QUESTION-604 note).
+- §5, p. 212: "the subject of intention is a perspectival feature of intending rather an element in its
+  content"; §5, p. 213: "there is no contradiction in assuming that an intention in the head of an
+  individual can be held from her group's perspective" (ARG, CLAIM-418 note).
+- §3, p. 205: "the group merely figures in the content of her attitudes, and that this content is
+  conceived from an individual perspective. No agency transformation occurs."
+- §4, p. 209: "rationality will not prevent a group-caring agent ... from concluding that she should do
+  her part in the joint action B,B"; §4, p. 210: "we need a perspectival condition on the we-mode ...".
+- §6, p. 215: "it is a brute fact that some situations prompt the shift of frames that constitutes an
+  agency transformation, rather than a matter of rational choice".
+- §2, p. 203: "a mere preference transformation"; §7, p. 216: "need not involve any substantial
+  assumptions about what exactly the team reasoner wants or prefers".
+
+promote_when met: none. The reading meets no held THEORY's promote_when (THEORY-1605 and THEORY-1630 are
+Active).
+
+Bearings left out: LIT-1698 (Sugden 2015) gets no note: Petersson does not engage that paper (Sugden
+appears only in passing), and the contrast with Sugden's account is in the note on THEORY-1630, the
+reading of it the record holds. No edges written for background or contrast bearings (THEORY-1605,
+THEORY-1630, CLAIM-491, TERM-080, LEAD-448, QUESTION-264, CLAIM-030).
+
+Works quoted and not identified: none. Not registered, as mentions or not quoted in the NOTE: Bacharach
+2006, Gold and Sugden 2007, Gold 2013, Smerilli 2012, Mathiesen 2002, Recanati 2007 "It is raining
+(somewhere)" (quoted by Petersson in fn. 15 but not in the NOTE), Searle 1983, Townsend 2015, Szigeti
+2015, van Hees and Roy 2007, Colman et al. 2008, Petersson 2015.
+
+Notes for the lead: QUESTION-604's summary still says "changes the mode of intending" (left for the
+owner, per CHANGES). LIT-3727's year: the record writes 2017 (issue) with online 2016-08-05; I kept
+"Petersson (2017)" in all headings to match.
+
+### For the retro (filing)
+
+- Right: the remote-heads blob search (per the register-works brief) took about two minutes and ran in
+  the background while filing went on; worth doing first.
+- Right: drafting all dated notes in the scratchpad, then appending each in one read-then-write step,
+  kept the window for clobbering another filer's note to a single write.
+- Wrong: I ran `luria new arg` with a placeholder title "x" before deciding the ARG, then retitled it;
+  harmless here but a dropped plan would have left a stray file.
+- Theory found wrong: I expected the ARG to be a Rejected "does not show"; on writing it out, the
+  case supports half of CLAIM-418, so it is Proposed with its limit stated.
