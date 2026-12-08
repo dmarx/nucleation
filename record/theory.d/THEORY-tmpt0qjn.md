@@ -10,6 +10,10 @@ promote_when: >-
 title: 'Incentives and an instruction to test one''s expectancy end avoidance before fear falls, and the approach that follows extinguishes it'
 version: 1
 warrant: empirical
+defeated_if: >-
+  The published version or a replication finds threat expectancy falling
+  before or with avoidance under incentive or instruction, or finds fear
+  returning at an avoidance-free test as often as without intervention.
 tags:
 - learning-and-conditioning
 - psychopathology-and-treatment

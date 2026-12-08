@@ -10,6 +10,10 @@ promote_when: >-
 title: 'Lorazepam and amygdala lesions reduce loss-adaptive caution in a human approach-avoidance conflict task'
 version: 1
 warrant: empirical
+defeated_if: >-
+  A placebo-controlled replication finds no reduction of loss-adaptive
+  caution under a benzodiazepine, or finds the reduction explained by
+  sedation or slowed escape.
 tags:
 - psychopathology-and-treatment
 - neuroscience

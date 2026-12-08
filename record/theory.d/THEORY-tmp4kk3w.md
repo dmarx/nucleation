@@ -8,6 +8,10 @@ promote_when: >-
 title: 'Low-cost avoidance returns when it becomes available again after extinction with response prevention'
 version: 1
 warrant: empirical
+defeated_if: >-
+  An adequately powered replication with extinction carried to criterion
+  finds no return of avoidance when the response becomes available again,
+  or finds it equal for danger and safety cues.
 tags:
 - learning-and-conditioning
 - psychopathology-and-treatment
