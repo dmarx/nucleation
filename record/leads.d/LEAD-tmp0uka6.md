@@ -1,6 +1,6 @@
 ---
 status: Open
-title: 'When a lawful copy is found, read Simondon''s own text on information as disparity, for THEORY-1534''s promote_when'
+title: 'When a lawful copy is found, read Simondon''s own text on information as disparity'
 version: 1
 stage: idea
 delegation: human
@@ -26,7 +26,7 @@ summary: >-
   of 2026-12-08, 192353).
 ---
 
-# LEAD-tmp0uka6: When a lawful copy is found, read Simondon's own text on information as disparity, for [THEORY-1534](../theory.d/THEORY-1534.md)'s promote_when
+# LEAD-tmp0uka6: When a lawful copy is found, read Simondon's own text on information as disparity
 
 ## The plan
 

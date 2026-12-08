@@ -1,6 +1,6 @@
 ---
 status: Open
-title: 'Read Cusimano and Sterner (2019) and apply Definitions 1–4 of LIT-582 to a candle flame, constraint by constraint, for THEORY-072''s promote_when'
+title: 'Read Cusimano and Sterner (2019) and apply Montévil and Mossio's definitions of closure of constraints to a candle flame, constraint by constraint'
 version: 1
 stage: idea
 delegation: agent
@@ -27,7 +27,7 @@ summary: >-
   192353).
 ---
 
-# LEAD-tmpld774: Read Cusimano and Sterner (2019) and apply Definitions 1–4 of [LIT-582](../literature.d/LIT-582.md) to a candle flame, constraint by constraint, for [THEORY-072](../theory.d/THEORY-072.md)'s promote_when
+# LEAD-tmpld774: Read Cusimano and Sterner (2019) and apply Montévil and Mossio's definitions of closure of constraints to a candle flame, constraint by constraint
 
 ## The plan
 
