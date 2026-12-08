@@ -203,7 +203,7 @@ support from the owner-accepted [QUESTION-086](../questions.d/QUESTION-086.md) n
 
 ## Note of 2026-12-08: Jurgens and Kirchhoff (2019), read
 
-[LIT-3733](../literature.d/LIT-3733.md), read in full in [NOTE-tmpc5vbt](../notes.d/NOTE-tmpc5vbt.md). A contrast the paper does not
+[LIT-3733](../literature.d/LIT-3733.md), read in full in [NOTE-2460](../notes.d/NOTE-2460.md). A contrast the paper does not
 address: having argued that social interaction constitutes social
 cognition, the authors leave the criterion open and place their "bet on
 how to determine what makes up the constitutive relation" on
@@ -216,9 +216,9 @@ wording is the reader's (Claude, in this session).
 
 ## Note of 2026-12-08: Baumgartner and Wilutzky (2017), read
 
-Read in full in [NOTE-tmpyto2q](../notes.d/NOTE-tmpyto2q.md) ([LIT-tmpryfly](../literature.d/LIT-tmpryfly.md)), filed as [THEORY-tmpdl02r](../theory.d/THEORY-tmpdl02r.md).
+Read in full in [NOTE-2463](../notes.d/NOTE-2463.md) ([LIT-3803](../literature.d/LIT-3803.md)), filed as [THEORY-2566](../theory.d/THEORY-2566.md).
 **Independent support for the parthood point** (`corroborates` on
-[THEORY-tmpdl02r](../theory.d/THEORY-tmpdl02r.md)). Of Kaplan (2012, [LIT-3737](../literature.d/LIT-3737.md), unread), as they report
+[THEORY-2566](../theory.d/THEORY-2566.md)). Of Kaplan (2012, [LIT-3737](../literature.d/LIT-3737.md), unread), as they report
 it: "Kaplan (2012) interprets MM as a criterion for demarcating the
 boundaries of mechanisms. We believe that this is a misinterpretation due
 to the fact that he disregards MM's parthood condition." MM "is not
@@ -232,8 +232,8 @@ this claim says cannot place an outside controller outside. The wording is the r
 ## Note of 2026-12-08: Gillett, Whyte, Hewitson and Kaplan (2022), read
 
 Supports, from the side that defends mutual manipulability (independent
-evidence; `corroborates` written on [THEORY-tmp8c20u](../theory.d/THEORY-tmp8c20u.md)). [LIT-3740](../literature.d/LIT-3740.md)
-([NOTE-tmp1kuxg](../notes.d/NOTE-tmp1kuxg.md)), working with the causal-betweenness criterion this claim's
+evidence; `corroborates` written on [THEORY-2564](../theory.d/THEORY-2564.md)). [LIT-3740](../literature.d/LIT-3740.md)
+([NOTE-2452](../notes.d/NOTE-2452.md)), working with the causal-betweenness criterion this claim's
 defeater names ([LIT-1931](../literature.d/LIT-1931.md)), says the parthood condition "is needed to ensure
 that the relationship between the component and phenomenon variables in MM
 is interpreted as one of constitutive relevance rather than causal

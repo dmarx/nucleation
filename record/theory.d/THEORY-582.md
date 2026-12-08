@@ -110,9 +110,9 @@ part of a process. None of the counter-cases is of that kind.
 
 ## Note of 2026-12-08: Jurgens and Kirchhoff (2019), read
 
-[LIT-3733](../literature.d/LIT-3733.md), read in full in [NOTE-tmpc5vbt](../notes.d/NOTE-tmpc5vbt.md). A contrast that leaves this
+[LIT-3733](../literature.d/LIT-3733.md), read in full in [NOTE-2460](../notes.d/NOTE-2460.md). A contrast that leaves this
 account standing. Jurgens and Kirchhoff answer the coupling-constitution
-fallacy with Hurley (2010, [LIT-tmp6s6qr](../literature.d/LIT-tmp6s6qr.md), unread): it assumes "that only
+fallacy with Hurley (2010, [LIT-3774](../literature.d/LIT-3774.md), unread): it assumes "that only
 constitutive factors are internal to an organism and causal factors are
 external to organism" (n. 13, ms. p. 12). This account does not need that
 assumption: its counter-cases, the thermostat's strip and the kidney, are
@@ -126,7 +126,7 @@ wording is the reader's (Claude, in this session).
 
 ## Note of 2026-12-08: Petracca and Gallagher (2025), read
 
-[LIT-3744](../literature.d/LIT-3744.md), read in full in [NOTE-tmp98gmw](../notes.d/NOTE-tmp98gmw.md). A contrast that leaves this
+[LIT-3744](../literature.d/LIT-3744.md), read in full in [NOTE-2458](../notes.d/NOTE-2458.md). A contrast that leaves this
 account standing. The third-wave reply to cognitive bloat makes engaged
 coupling constitutive: "External resources become cognitive only when
 individuals engage and create the right coupling with the resource"
@@ -136,7 +136,7 @@ The wording is the reader's (Claude, in this session).
 
 ## Note of 2026-12-08: Gillett, Whyte, Hewitson and Kaplan (2022), read
 
-A contrast. [LIT-3740](../literature.d/LIT-3740.md) ([NOTE-tmp1kuxg](../notes.d/NOTE-tmp1kuxg.md)) offers mutual manipulability as
+A contrast. [LIT-3740](../literature.d/LIT-3740.md) ([NOTE-2452](../notes.d/NOTE-2452.md)) offers mutual manipulability as
 the answer to "cognitive bloat" and praises it as requiring "no special
 assumptions about the nature of cognition" (Conclusion, quoting Kaplan
 2012). That is the premise this account says an argument from coupling to
@@ -146,7 +146,7 @@ component's process cognitive.
 
 ## Note of 2026-12-08: Schönherr and Westra (2017), read
 
-[LIT-3750](../literature.d/LIT-3750.md), read in full in [NOTE-tmp8oih1](../notes.d/NOTE-tmp8oih1.md), account [THEORY-tmptfjdu](THEORY-tmptfjdu.md).
+[LIT-3750](../literature.d/LIT-3750.md), read in full in [NOTE-2456](../notes.d/NOTE-2456.md), account [THEORY-2571](THEORY-2571.md).
 A parallel by citation, not evidence. The paper reports the
 interactionist claim that interactions "literally constitute social
 cognition" and says "a number of authors have argued that this claim

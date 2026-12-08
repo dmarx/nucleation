@@ -462,6 +462,7 @@ through it.
 - [THEORY-2525](../../record/theory.d/THEORY-2525.md) — With a suitable tokenizer even a unigram model over tokens comes near the optimal loss on Markov data that transformers fail to learn from characters *(Proposed)* ← [CLAIM-761](../../record/claims.d/CLAIM-761.md)
 - [THEORY-2540](../../record/theory.d/THEORY-2540.md) — A program learner that alternates solving tasks with compressing its solutions into a library grows a language in which later tasks are easier to solve *(Proposed)* ← [CLAIM-761](../../record/claims.d/CLAIM-761.md)
 - [THEORY-2545](../../record/theory.d/THEORY-2545.md) — The best tokenizer differs between tasks that must be robust to language variation and tasks that must be sensitive to it *(Proposed)* ← [CLAIM-455](../../record/claims.d/CLAIM-455.md)
+- [THEORY-2567](../../record/theory.d/THEORY-2567.md) — Group agents are operationally closed, precarious systems *(Proposed)* ← [CLAIM-418](../../record/claims.d/CLAIM-418.md)
 - [LIT-221](../../record/literature.d/LIT-221.md) — Yoneda lemma *(Active)* ← [CLAIM-264](../../record/claims.d/CLAIM-264.md)
 - [LIT-269](../../record/literature.d/LIT-269.md) — Attention Approximates Sparse Distributed Memory *(Active)* ← [CLAIM-180](../../record/claims.d/CLAIM-180.md)
 - [LIT-756](../../record/literature.d/LIT-756.md) — Formality Considered Harmful: Experiences, Emerging Themes, and Directions on the Use of Formal Representations in Interactive Systems *(Active)* ← [CLAIM-181](../../record/claims.d/CLAIM-181.md)
@@ -490,7 +491,7 @@ through it.
 Signals for reading, not verdicts. Relations are counted both ways; links
 to the readings count as inside.
 
-- [CLAIM-418](../../record/claims.d/CLAIM-418.md): 0 relation(s) inside, 30 outside; also on distributed-agency, organization-of-perspective: A perspective does not make an agent
+- [CLAIM-418](../../record/claims.d/CLAIM-418.md): 1 relation(s) inside, 30 outside; also on distributed-agency, organization-of-perspective: A perspective does not make an agent
 - [CLAIM-762](../../record/claims.d/CLAIM-762.md): 1 relation(s) inside, 17 outside; also on formal-apparatus, learned-structure: Collapsed equivalences become new distinctions
 - [CLAIM-424](../../record/claims.d/CLAIM-424.md): 1 relation(s) inside, 14 outside; also on distributed-agency, organization-of-perspective: Reflexive governance is a capacity some have
 - [CLAIM-421](../../record/claims.d/CLAIM-421.md): 0 relation(s) inside, 11 outside; also on distributed-agency: Ceased enactment need not lose a perspective

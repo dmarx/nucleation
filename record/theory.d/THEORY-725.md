@@ -127,7 +127,7 @@ and the group's set is still wholly fixed by the members' judgments
 ## Note of 2026-12-08: Rust (2025), read
 
 Background, no relation. Rust (2025), [LIT-3749](../literature.d/LIT-3749.md), read in
-[NOTE-tmpnpw8t](../notes.d/NOTE-tmpnpw8t.md), turns from List and Pettit's premise-based priority
+[NOTE-2461](../notes.d/NOTE-2461.md), turns from List and Pettit's premise-based priority
 procedure to their precedent-based one, which sequences propositions "by
 temporal order" (p. 47, quoting List 2004). He calls a precedent-based
 procedure "more evolutionarily rudimentary", since only reasoning agents

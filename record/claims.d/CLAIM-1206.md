@@ -79,7 +79,7 @@ not a collective, and the run leans to it.
 
 ## Note of 2026-12-08: Sani, Herrera and Bowe (2009), read
 
-From the reading in [NOTE-tmpzpfr9](../notes.d/NOTE-tmpzpfr9.md) ([LIT-tmpmt0id](../literature.d/LIT-tmpmt0id.md); [THEORY-tmp859oj](../theory.d/THEORY-tmp859oj.md)), read as a stand-in for Sani 2025 ([LIT-3725](../literature.d/LIT-3725.md), Unfetched) for its perceived-persistence half only.
+From the reading in [NOTE-2464](../notes.d/NOTE-2464.md) ([LIT-3795](../literature.d/LIT-3795.md); [THEORY-2563](../theory.d/THEORY-2563.md)), read as a stand-in for Sani 2025 ([LIT-3725](../literature.d/LIT-3725.md), Unfetched) for its perceived-persistence half only.
 **Background.** The historical dimension of Sani's perceived collective
 continuity, periods of a group's history "seen as causally interconnected
 and as forming a coherent and intelligible narrative" (p. 5), is the kind of

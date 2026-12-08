@@ -49,7 +49,7 @@ with a case. The wording is the assistant's (Claude, in this session).
 ## Note of 2026-12-08: Rust (2025), read
 
 Bears on the question directly. Rust (2025), [LIT-3749](../literature.d/LIT-3749.md), read in
-[NOTE-tmpnpw8t](../notes.d/NOTE-tmpnpw8t.md), is an attempt to carry the enactivist marks of biological
+[NOTE-2461](../notes.d/NOTE-2461.md), is an attempt to carry the enactivist marks of biological
 agency over to human institutions, and he says which carry and which do
 not:
 
@@ -64,4 +64,4 @@ not:
 
 It does not say how closure is shown for an institution; see the note of
 2026-12-08 on [DISTINCTION-020](../distinctions.d/DISTINCTION-020.md). Nothing on computational systems.
-[THEORY-tmpxw75q](../theory.d/THEORY-tmpxw75q.md) `bears_on` this question.
+[THEORY-2573](../theory.d/THEORY-2573.md) `bears_on` this question.

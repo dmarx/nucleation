@@ -211,7 +211,7 @@ assistant's (Claude, in this session), relaying A's text.
 
 ## Note of 2026-12-08: Gallagher and Petracca (2022), read
 
-From [NOTE-tmpucw31](../notes.d/NOTE-tmpucw31.md) ([LIT-3745](../literature.d/LIT-3745.md)). **A parallel.** The paper suspects that
+From [NOTE-2462](../notes.d/NOTE-2462.md) ([LIT-3745](../literature.d/LIT-3745.md)). **A parallel.** The paper suspects that
 automatic endorsement of reliable mechanisms "may cause the atrophy of
 cognitive capacities" and of "relational capacities" (p. 17), and joins
 this with counterperformativity to make the arrangement unsustainable. It

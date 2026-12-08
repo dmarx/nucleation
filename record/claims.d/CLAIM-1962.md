@@ -19,7 +19,7 @@ history:
   date: '2026-12-08'
   note: >-
     Attribution corrected after Slaby (2016) was read in full
-    (NOTE-tmp5rsca): "greater cognitive integration does not necessarily
+    (NOTE-2454): "greater cognitive integration does not necessarily
     imply greater autonomy for the constituent agents" and the employee
     example are A's (ChatGPT, A4 §4), not Slaby's, who sets mind invasion
     against extension and never speaks of integration. The statement and
@@ -51,10 +51,10 @@ summary: >-
   employee who becomes "increasingly effective at recognizing what matters
   to their employer while becoming less capable of recognizing what
   matters to themselves". Both the sentence and the example are A's, drawn
-  by A from Slaby's "mind invasion" (Slaby 2016, read in NOTE-tmp5rsca);
+  by A from Slaby's "mind invasion" (Slaby 2016, read in NOTE-2454);
   neither is in Slaby's paper, which sets invasion against extension rather
   than treating it as a kind of integration. Slaby supports the shape only:
-  augmentation that also encroaches (THEORY-tmp3zlnh). Near TERM-193
+  augmentation that also encroaches (THEORY-2562). Near TERM-193
   (affective capture) and CLAIM-602 (supplied work erodes learned
   capacity), neither of which states it. The wording is A's (ChatGPT, at
   A4 of the exchange "Susan Hurley Themes"); adopting it is the owner's
@@ -73,7 +73,7 @@ a different organization of practical significance." A calls mind invasion
 for the constituent agents."
 
 These sentences and the employee example are A's, not Slaby's. Slaby's
-paper (read in [NOTE-tmp5rsca](../notes.d/NOTE-tmp5rsca.md)) defines mind invasion as domain shaping that
+paper (read in [NOTE-2454](../notes.d/NOTE-2454.md)) defines mind invasion as domain shaping that
 "goes discernibly against these individuals' prior orientations" and is
 "in the long run detrimental to their personal flourishing"
 (Introduction), sets it against "mind extension" rather than treating it
@@ -110,8 +110,8 @@ does not imply the second.
 
 ## Note of 2026-12-08: Slaby (2016), read
 
-From Slaby's paper, read in full in [NOTE-tmp5rsca](../notes.d/NOTE-tmp5rsca.md) ([LIT-3756](../literature.d/LIT-3756.md)), filed as
-[THEORY-tmp3zlnh](../theory.d/THEORY-tmp3zlnh.md). The reading **qualifies** the claim. It supports the shape:
+From Slaby's paper, read in full in [NOTE-2454](../notes.d/NOTE-2454.md) ([LIT-3756](../literature.d/LIT-3756.md)), filed as
+[THEORY-2562](../theory.d/THEORY-2562.md). The reading **qualifies** the claim. It supports the shape:
 "The world of unlimited access, while empowering, also encroaches upon
 various spheres of existence" (The socially invaded mind II), and the
 domain's objectives come to "seem natural" to those it habituates
@@ -121,12 +121,12 @@ that the technical and institutional infrastructures will take?" (Moving
 beyond the user/resource model). It does not support the claim's terms:
 Slaby's mind invasion is set against extension, it shapes dispositions and
 identity rather than capacities, and its criterion is prior orientations and
-flourishing, not autonomy. Relation: [THEORY-tmp3zlnh](../theory.d/THEORY-tmp3zlnh.md) `corroborates`, for the
+flourishing, not autonomy. Relation: [THEORY-2562](../theory.d/THEORY-2562.md) `corroborates`, for the
 shape only. The attribution is corrected in version 2.
 
 ## Note of 2026-12-08: Slaby, Mühlhoff and Wüschner (2017), read
 
-From [NOTE-tmp8zo1u](../notes.d/NOTE-tmp8zo1u.md) ([LIT-3743](../literature.d/LIT-3743.md)). **Background.** The paper does not state
+From [NOTE-2457](../notes.d/NOTE-2457.md) ([LIT-3743](../literature.d/LIT-3743.md)). **Background.** The paper does not state
 the claim and has no measure of a capacity gained against governance lost.
 The nearest passages: a team coheres through "affective roles which are
 thus always to some extent self-alienating and group dependent" (p. 7), and

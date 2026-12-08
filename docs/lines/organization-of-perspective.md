@@ -18,7 +18,7 @@ how a perspective is organized, held and changed by an individual or a collectiv
 | QUESTION | 10 | 0 | 0 | 0 | 10 |
 | TERM | 2 | 2 | 0 | 0 | 4 |
 | CASE | 5 | 1 | 0 | 0 | 6 |
-| ARG | 0 | 2 | 0 | 0 | 2 |
+| ARG | 0 | 3 | 0 | 0 | 3 |
 | LEAD | 8 | 0 | 0 | 0 | 8 |
 
 ## Open questions
@@ -64,6 +64,7 @@ THEORY, LIT and NOTE entries a member names, or that name a member, with
 the members they touch. A member linked only through a reading is attached
 through it.
 
+- [THEORY-2568](../../record/theory.d/THEORY-2568.md) — Rietveld and Kiverstein hold that affordances are relations between aspects of the material environment and abilities available in a form of life *(Proposed)* ← [CLAIM-1961](../../record/claims.d/CLAIM-1961.md), [QUESTION-264](../../record/questions.d/QUESTION-264.md), [ARG-289](../../record/arguments.d/ARG-289.md)
 - [THEORY-1279](../../record/theory.d/THEORY-1279.md) — Radial categories change as they are applied *(Proposed)* ← [QUESTION-259](../../record/questions.d/QUESTION-259.md), [ARG-044](../../record/arguments.d/ARG-044.md)
 - [THEORY-1284](../../record/theory.d/THEORY-1284.md) — Organization is a secondary effect of change *(Proposed)* ← [QUESTION-259](../../record/questions.d/QUESTION-259.md), [ARG-044](../../record/arguments.d/ARG-044.md)
 - [THEORY-060](../../record/theory.d/THEORY-060.md) — Life story is the form of diachronic identity *(Proposed)* ← [CASE-137](../../record/cases.d/CASE-137.md)
@@ -74,6 +75,12 @@ through it.
 - [THEORY-1814](../../record/theory.d/THEORY-1814.md) — Group obligations pass to successor agents *(Active)* ← [QUESTION-118](../../record/questions.d/QUESTION-118.md)
 - [THEORY-1819](../../record/theory.d/THEORY-1819.md) — Organizations lack moral status; members have it *(Active)* ← [QUESTION-118](../../record/questions.d/QUESTION-118.md)
 - [THEORY-2315](../../record/theory.d/THEORY-2315.md) — BDSM self-definition spans scene roles to identification *(Proposed)* ← [QUESTION-257](../../record/questions.d/QUESTION-257.md)
+- [THEORY-2565](../../record/theory.d/THEORY-2565.md) — Reliance alone cannot sustain cognitive institutions; relational trust is their glue *(Proposed)* ← [QUESTION-264](../../record/questions.d/QUESTION-264.md)
+- [THEORY-2567](../../record/theory.d/THEORY-2567.md) — Group agents are operationally closed, precarious systems *(Proposed)* ← [CLAIM-418](../../record/claims.d/CLAIM-418.md)
+- [THEORY-2569](../../record/theory.d/THEORY-2569.md) — Goal matters more than structure to group identity *(Proposed)* ← [QUESTION-118](../../record/questions.d/QUESTION-118.md)
+- [THEORY-2570](../../record/theory.d/THEORY-2570.md) — Affect is patterned in local arrangements whose set-up and live dynamics are one formation *(Proposed)* ← [QUESTION-259](../../record/questions.d/QUESTION-259.md)
+- [THEORY-2572](../../record/theory.d/THEORY-2572.md) — Norms lie in practices, not mental models *(Proposed)* ← [QUESTION-264](../../record/questions.d/QUESTION-264.md)
+- [THEORY-2574](../../record/theory.d/THEORY-2574.md) — Social cognition is constituted over time by reciprocal causation in interaction *(Proposed)* ← [QUESTION-607](../../record/questions.d/QUESTION-607.md)
 - [LIT-1902](../../record/literature.d/LIT-1902.md) — Agency Without Agents: Affective Forces, Communicative Events, and Organizational Becomings *(Active)* ← [ARG-044](../../record/arguments.d/ARG-044.md)
 
 ## Lines implied by [ADR-085](../../record/decisions.d/ADR-085.md)
@@ -99,7 +106,6 @@ to the readings count as inside. Members [ADR-085](../../record/decisions.d/ADR-
 - [ARG-025](../../record/arguments.d/ARG-025.md): 1 relation(s) inside, 5 outside; also on distributed-agency: Matched trajectories → organizational self
 - [QUESTION-257](../../record/questions.d/QUESTION-257.md): 1 relation(s) inside, 4 outside; also on distributed-agency: When an organizational perspective stops being enacted, what distinguishes a temporary loss of activation, a loss of the conditions for enacting it, an interruption of its social reproduction, and irreversible loss or later reconstruction, and what survives when a practice survives but the arrangements that authorized, interpreted and reproduced it do not?
 - [CASE-138](../../record/cases.d/CASE-138.md): 1 relation(s) inside, 4 outside; also on will-organization, distributed-agency, self-correction: Challenger to Columbia
-- [CLAIM-1961](../../record/claims.d/CLAIM-1961.md): 1 relation(s) inside, 3 outside; also on governing-possibility: Available, salient and practically effective possibilities need not coincide
 - [LEAD-236](../../record/leads.d/LEAD-236.md): 0 relation(s) inside, 3 outside; also on distributed-agency: Vary the direction of a social attribution while holding its stated grounds fixed, and estimate the part of each person's response that reverses with the attribution, to tell conformity and defiance, which share it, from a response governed by the grounds
 - [CASE-143](../../record/cases.d/CASE-143.md): 0 relation(s) inside, 2 outside; also on distributed-agency: Franklin's borrowed book
 - [LEAD-120](../../record/leads.d/LEAD-120.md): 0 relation(s) inside, 2 outside; also on distributed-agency: Read the contact works and search for single studies that contrast extended with direct contact, or the order of cooperation and debate
@@ -160,6 +166,7 @@ lines.
 
 - [ARG-025](../../record/arguments.d/ARG-025.md), Proposed, 0 rest on it: Matched trajectories → organizational self [concludes [CLAIM-417](../../record/claims.d/CLAIM-417.md)] (also: distributed-agency)
 - [ARG-044](../../record/arguments.d/ARG-044.md), Proposed, 0 rest on it: MSF meeting → taking part precedes reframing [grounds [LIT-1902](../../record/literature.d/LIT-1902.md), [THEORY-1279](../../record/theory.d/THEORY-1279.md), [THEORY-1284](../../record/theory.d/THEORY-1284.md)] (also: distributed-agency)
+- [ARG-289](../../record/arguments.d/ARG-289.md), Proposed, 0 rest on it: Rietveld and Kiverstein's landscape of affordances, as evidence, shows that what a form of life affords and what solicits an individual need not coincide [grounds [THEORY-2568](../../record/theory.d/THEORY-2568.md); concludes [CLAIM-1961](../../record/claims.d/CLAIM-1961.md)] (also: governing-possibility)
 
 ### LEAD
 

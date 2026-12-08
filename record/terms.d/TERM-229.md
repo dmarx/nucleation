@@ -97,7 +97,7 @@ the owner's call.
 
 ## Note of 2026-12-08: Petracca and Gallagher (2025), read
 
-[LIT-3744](../literature.d/LIT-3744.md), read in full in [NOTE-tmp98gmw](../notes.d/NOTE-tmp98gmw.md). A parallel, no edge. At the
+[LIT-3744](../literature.d/LIT-3744.md), read in full in [NOTE-2458](../notes.d/NOTE-2458.md). A parallel, no edge. At the
 crossroads "the rule is not in the traffic warden's gesture but in the
 coordinated activity of the system comprising the traffic warden, car
 drivers, bikers, skaters, pedestrians" (p. 11): what settles conduct is

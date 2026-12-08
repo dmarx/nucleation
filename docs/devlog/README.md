@@ -6,6 +6,11 @@ Notes taken during the work, to revisit at the next retrospective (RETRO) - what
 
 ## Currently — [December 2026](2026-12.md)
 
+- [8 Dec 06:55 — Registering second-hand works: the readers' reference lists did the identification, and the lead's lists over-reached](2026-12.md#registering-second-hand-works-the-readers-reference-lists-did-the-identification-and-the-leads-lists-over-reached)
+- [8 Dec 06:44 — Reading the Hurley batch: an unpersisted filer brief contradicted itself, and the lead filed what it forbade](2026-12.md#reading-the-hurley-batch-an-unpersisted-filer-brief-contradicted-itself-and-the-lead-filed-what-it-forbade)
+- [8 Dec 06:43 — Reading the Hurley batch: what the record said of a work before reading it was wrong eight times in fifteen](2026-12.md#reading-the-hurley-batch-what-the-record-said-of-a-work-before-reading-it-was-wrong-eight-times-in-fifteen)
+- [8 Dec 06:43 — Reading the Hurley batch: bot checks kept five open-licence works from the client](2026-12.md#reading-the-hurley-batch-bot-checks-kept-five-open-licence-works-from-the-client)
+- [8 Dec 06:43 — Reading the Hurley batch: repository interfaces and author pages reached what the web hosts blocked](2026-12.md#reading-the-hurley-batch-repository-interfaces-and-author-pages-reached-what-the-web-hosts-blocked)
 - [8 Dec 05:14 — ADR-002 leaves open a print month that precedes an exact online date](2026-12.md#adr-002-leaves-open-a-print-month-that-precedes-an-exact-online-date)
 - [8 Dec 05:14 — register-works at 1,040 remote branches: the per-ref grep was killed, and the first fix assumed a merge base the shallow clone lacks](2026-12.md#register-works-at-1040-remote-branches-the-per-ref-grep-was-killed-and-the-first-fix-assumed-a-merge-base-the-shallow-clone-lacks)
 - [8 Dec 05:14 — Filing "Susan Hurley Themes": searching by mechanism found the entries A missed, and opening codes found three A had wrong](2026-12.md#filing-susan-hurley-themes-searching-by-mechanism-found-the-entries-a-missed-and-opening-codes-found-three-a-had-wrong)
@@ -27,9 +32,9 @@ Notes taken during the work, to revisit at the next retrospective (RETRO) - what
 
 ## All books
 
-61 entries across 2 books, newest first.
+66 entries across 2 books, newest first.
 
 | Book | Entries | First | Last |
 |---|--:|---|---|
-| [2026-12](2026-12.md) | 18 | 2026-12-02 | 2026-12-08 |
+| [2026-12](2026-12.md) | 23 | 2026-12-02 | 2026-12-08 |
 | [2026-11](2026-11.md) | 43 | 2026-11-21 | 2026-11-30 |

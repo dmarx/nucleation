@@ -56,6 +56,7 @@ through it.
 - [THEORY-563](../../record/theory.d/THEORY-563.md) — Consciousness is a coarse real pattern *(Proposed)* ← [CLAIM-355](../../record/claims.d/CLAIM-355.md)
 - [THEORY-691](../../record/theory.d/THEORY-691.md) — The self is a narrative centre of gravity *(Active)* ← [CLAIM-355](../../record/claims.d/CLAIM-355.md)
 - [THEORY-872](../../record/theory.d/THEORY-872.md) — The self is real as a pattern, not a substance *(Proposed)* ← [CLAIM-355](../../record/claims.d/CLAIM-355.md)
+- [THEORY-2567](../../record/theory.d/THEORY-2567.md) — Group agents are operationally closed, precarious systems *(Proposed)* ← [CLAIM-418](../../record/claims.d/CLAIM-418.md)
 - [LIT-1396](../../record/literature.d/LIT-1396.md) — Hyperstition: An Introduction *(Active)* ← [CLAIM-426](../../record/claims.d/CLAIM-426.md)
 - [LIT-1397](../../record/literature.d/LIT-1397.md) — Fallibility, reflexivity, and the human uncertainty principle *(Active)* ← [CLAIM-426](../../record/claims.d/CLAIM-426.md)
 

@@ -971,6 +971,7 @@ through it.
 - [THEORY-2552](../../record/theory.d/THEORY-2552.md) — Competition among AI developers and agents is a Darwinian process that favours selfish AI traits and tends toward human disempowerment *(Proposed)* ← [CLAIM-1359](../../record/claims.d/CLAIM-1359.md)
 - [THEORY-2554](../../record/theory.d/THEORY-2554.md) — Least authority is good modular design, so security is not a separable concern *(Proposed)* ← [CLAIM-1400](../../record/claims.d/CLAIM-1400.md)
 - [THEORY-2559](../../record/theory.d/THEORY-2559.md) — Advanced AI can be delivered as comprehensive services bounded in task, time and resources, without a unitary agent *(Proposed)* ← [CLAIM-1400](../../record/claims.d/CLAIM-1400.md)
+- [THEORY-2567](../../record/theory.d/THEORY-2567.md) — Group agents are operationally closed, precarious systems *(Proposed)* ← [CLAIM-418](../../record/claims.d/CLAIM-418.md)
 - [LIT-016](../../record/literature.d/LIT-016.md) — The sheaf-theoretic structure of non-locality and contextuality *(Active)* ← [CLAIM-471](../../record/claims.d/CLAIM-471.md)
 - [LIT-184](../../record/literature.d/LIT-184.md) — Effective Ontic Structural Realism *(Active)* ← [CLAIM-477](../../record/claims.d/CLAIM-477.md)
 - [LIT-269](../../record/literature.d/LIT-269.md) — Attention Approximates Sparse Distributed Memory *(Active)* ← [CLAIM-180](../../record/claims.d/CLAIM-180.md)

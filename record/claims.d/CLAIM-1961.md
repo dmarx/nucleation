@@ -105,7 +105,7 @@ or effective.
 
 ## Note of 2026-12-08: Rietveld and Kiverstein (2014), read
 
-Read in full in the authorized Russian translation ([LIT-tmpmsq95](../literature.d/LIT-tmpmsq95.md), [NOTE-tmpb5sww](../notes.d/NOTE-tmpb5sww.md); the original is [LIT-3748](../literature.d/LIT-3748.md), Unfetched); quotes are the translation's Russian with the reader's English glosses, pages the translation's. Supports in part, and qualifies. The paper has two of
+Read in full in the authorized Russian translation ([LIT-3794](../literature.d/LIT-3794.md), [NOTE-2459](../notes.d/NOTE-2459.md); the original is [LIT-3748](../literature.d/LIT-3748.md), Unfetched); quotes are the translation's Russian with the reader's English glosses, pages the translation's. Supports in part, and qualifies. The paper has two of
 the sets, and only two: affordances available to a form of life, and the
 affordances that solicit an individual. It has nothing on authorization
 or practical effectiveness; it is about individual skilled agents, not
@@ -123,7 +123,7 @@ evidence: state palaces "закрытые для посетителей" [closed
 still afford action, the paper says (p.185), which is available and not
 permitted; and vacant buildings await experiment "когда будет открыт
 доступ" [once access is opened] (p.201). The paper does not frame either
-as authorization. [THEORY-tmpl0jzg](../theory.d/THEORY-tmpl0jzg.md) `corroborates` this claim for the
+as authorization. [THEORY-2568](../theory.d/THEORY-2568.md) `corroborates` this claim for the
 available/salient pair only. The claim's status is unchanged.
 
 ## Note of 2026-12-08: Werner and Hardt (2026), read

@@ -298,7 +298,7 @@ stays Open.
 
 ## Note of 2026-12-08: Pham (2025), read
 
-From the reading in [NOTE-tmp61iea](../notes.d/NOTE-tmp61iea.md) ([LIT-3753](../literature.d/LIT-3753.md); [THEORY-tmplre4u](../theory.d/THEORY-tmplre4u.md),
+From the reading in [NOTE-2455](../notes.d/NOTE-2455.md) ([LIT-3753](../literature.d/LIT-3753.md); [THEORY-2569](../theory.d/THEORY-2569.md),
 which now `bears_on` this question). **A rival, non-causal candidate
 answer.** Pham's account of what carries an organized group through change
 of members and of structure is its goal or function: the group "persists as
@@ -318,7 +318,7 @@ unchanged and stays Open.
 
 ## Note of 2026-12-08: Sani, Herrera and Bowe (2009), read
 
-From the reading in [NOTE-tmpzpfr9](../notes.d/NOTE-tmpzpfr9.md) ([LIT-tmpmt0id](../literature.d/LIT-tmpmt0id.md); [THEORY-tmp859oj](../theory.d/THEORY-tmp859oj.md)), read as a stand-in for Sani 2025 ([LIT-3725](../literature.d/LIT-3725.md), Unfetched) for its perceived-persistence half only.
+From the reading in [NOTE-2464](../notes.d/NOTE-2464.md) ([LIT-3795](../literature.d/LIT-3795.md); [THEORY-2563](../theory.d/THEORY-2563.md)), read as a stand-in for Sani 2025 ([LIT-3725](../literature.d/LIT-3725.md), Unfetched) for its perceived-persistence half only.
 **Background.** It offers a validated measure for one of the competing
 answers A5 named, "participant recognition": a 12-item scale of how
 continuous members see their group, in two dimensions, norms "seen as
@@ -326,7 +326,7 @@ transmitted from one generation to another" and periods "seen as causally
 interconnected" (p. 5), distinct from identification (p. 7). It says
 nothing about branching or which successor continues. Sani 2025, whose
 schism half bears on the branching part, was not reached; Sani and Reicher
-2000 ([LIT-tmp03k8l](../literature.d/LIT-tmp03k8l.md)), which states the schism model ("lack of consensus
+2000 ([LIT-3765](../literature.d/LIT-3765.md)), which states the schism model ("lack of consensus
 indicates the existence of different groups", in its abstract), is
 registered Deferred. No relation. The question stays Open.
 

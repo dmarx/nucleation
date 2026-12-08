@@ -4,7 +4,7 @@
 
 Each claim an argument concludes, its arguments beneath it, and beneath each argument the claims that undercut it. An argument's status is credence in its inference, not in its conclusion ([ADR-059](../record/decisions.d/ADR-059.md)), so a Rejected argument under an Active claim is one route that failed.
 
-**argued_for** · `(c:CLAIM)<-[:concludes]-(g:ARG)` · 307 matches
+**argued_for** · `(c:CLAIM)<-[:concludes]-(g:ARG)` · 309 matches
 
 **argued_for_undercut** · `(c:CLAIM)<-[:concludes]-(g:ARG)<-[:undercuts]-(u:CLAIM)` · 41 matches
 
@@ -228,6 +228,10 @@ Each claim an argument concludes, its arguments beneath it, and beneath each arg
   - [ARG-028](../record/arguments.d/ARG-028.md) — Anchoring measures → persistence and drift *(Proposed, evidence)*
 - [CLAIM-1915](../record/claims.d/CLAIM-1915.md) — Delegating regulatory work to an intermediary can leave it the surplus and the delegator without the capability to renegotiate *(Proposed, thesis)*
   - [ARG-287](../record/arguments.d/ARG-287.md) — Regulatory surplus capture, applied in reverse, does not show that a publisher delegating to an ad intermediary loses capability while the intermediary takes the surplus *(Rejected, analogy)*
+- [CLAIM-1961](../record/claims.d/CLAIM-1961.md) — Available, salient and practically effective possibilities need not coincide *(Proposed, thesis)*
+  - [ARG-289](../record/arguments.d/ARG-289.md) — Rietveld and Kiverstein's landscape of affordances, as evidence, shows that what a form of life affords and what solicits an individual need not coincide *(Proposed, evidence)*
+- [CLAIM-1962](../record/claims.d/CLAIM-1962.md) — Greater cognitive integration does not imply greater autonomy for the integrated *(Proposed, thesis)*
+  - [ARG-290](../record/arguments.d/ARG-290.md) — Slaby's mind invasion, read as a source, shows that greater cognitive integration does not imply greater autonomy for the integrated *(Rejected, source)*
 - [CLAIM-202](../record/claims.d/CLAIM-202.md) — Context-indexed profile beats static pragmatics *(Proposed, thesis)*
   - [ARG-031](../record/arguments.d/ARG-031.md) — Discriminating study → indexed profile wins *(Rejected, evidence)*
     - [CLAIM-205](../record/claims.d/CLAIM-205.md) — Nida, Nord and Gutt need not fix one context *(Active, counter)*

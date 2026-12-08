@@ -66,7 +66,7 @@ both: rational given membership, and rational to take up membership. The wording
 ## Note of 2026-12-08: Rust (2025), read
 
 Background, no relation. Rust (2025), [LIT-3749](../literature.d/LIT-3749.md), read in
-[NOTE-tmpnpw8t](../notes.d/NOTE-tmpnpw8t.md), reports (fn 11, p. 40) that Petersson (2007), [LIT-tmpzn4g1](../literature.d/LIT-tmpzn4g1.md),
+[NOTE-2461](../notes.d/NOTE-2461.md), reports (fn 11, p. 40) that Petersson (2007), [LIT-3814](../literature.d/LIT-3814.md),
 bases his causal agency on Hurley's unit of activity and departs from it.
 Hurley's units carry goals; Petersson's causal agents need not: "All
 causal agents are not units of activity in Hurley's sense". Rust's

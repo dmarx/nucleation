@@ -58,12 +58,12 @@ The wording is the assistant's (Claude, in this session).
 
 ## Note of 2026-12-08: Lewis-Martin (2023), read
 
-A ready instance of the intervention this lead asks for. In [LIT-tmpggw76](../literature.d/LIT-tmpggw76.md) ([NOTE-tmp2he7n](../notes.d/NOTE-tmp2he7n.md), pp. 56–57), John and Jane form Tuomela's house-painting dyad. Remove John ("due to an injury say") and Jane goes on painting: "Her activity is not sustained by John's activity", so the dyad is no group agent. In the same pair's painting firm, John books the jobs and Jane paints: "If John stops booking jobs, Jane will have nothing to paint", so the firm can be one. The outcome, a painted house, can be matched across the two arrangements, while the response to removing a member differs. That is the second step this lead's contrast needs. The chapter applies it to individuality only ([THEORY-tmpkg428](../theory.d/THEORY-tmpkg428.md)), and leaves open how replaceable members, which it also allows (p. 57), fit the test. The lead is unchanged.
+A ready instance of the intervention this lead asks for. In [LIT-3789](../literature.d/LIT-3789.md) ([NOTE-2453](../notes.d/NOTE-2453.md), pp. 56–57), John and Jane form Tuomela's house-painting dyad. Remove John ("due to an injury say") and Jane goes on painting: "Her activity is not sustained by John's activity", so the dyad is no group agent. In the same pair's painting firm, John books the jobs and Jane paints: "If John stops booking jobs, Jane will have nothing to paint", so the firm can be one. The outcome, a painted house, can be matched across the two arrangements, while the response to removing a member differs. That is the second step this lead's contrast needs. The chapter applies it to individuality only ([THEORY-2567](../theory.d/THEORY-2567.md)), and leaves open how replaceable members, which it also allows (p. 57), fit the test. The lead is unchanged.
 
 ## Note of 2026-12-08: Rust (2025), read
 
 A worked instance from the literature, no relation. Rust
-(2025), [LIT-3749](../literature.d/LIT-3749.md), read in [NOTE-tmpnpw8t](../notes.d/NOTE-tmpnpw8t.md), runs this lead's contrast
+(2025), [LIT-3749](../literature.d/LIT-3749.md), read in [NOTE-2461](../notes.d/NOTE-2461.md), runs this lead's contrast
 against one form of group agency, in §5.2. Messinger read the Townsend
 Organization's turn from pensions to recreation as a group survival goal.
 Rust, after conflict and strategic-contingency theorists, answers that

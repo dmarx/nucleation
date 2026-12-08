@@ -62,7 +62,7 @@ from production at a time. The wording is the assistant's (Claude, in this sessi
 
 ## Note of 2026-12-08: Jurgens and Kirchhoff (2019), read
 
-[LIT-3733](../literature.d/LIT-3733.md), read in full in [NOTE-tmpc5vbt](../notes.d/NOTE-tmpc5vbt.md), account [THEORY-tmpzjlci](../theory.d/THEORY-tmpzjlci.md). It
+[LIT-3733](../literature.d/LIT-3733.md), read in full in [NOTE-2460](../notes.d/NOTE-2460.md), account [THEORY-2574](../theory.d/THEORY-2574.md). It
 qualifies the question by conceding one horn, for social cognition rather
 than for a perspective. Jurgens and Kirchhoff write: "We take our
 conception of diachronic constitution to be a species of causation, i.e.,
@@ -82,13 +82,13 @@ name" horn by its own account. Its footnote also calls constitutive
 causation both "unidirectional" and "continuous reciprocal causation", an
 inconsistency left standing. This is the 2019 paper, not Kirchhoff and
 Kiverstein (2020, [LIT-3729](../literature.d/LIT-3729.md)), which A3 described; whether the later
-paper keeps the concession is unread. [THEORY-tmpzjlci](../theory.d/THEORY-tmpzjlci.md) carries `bears_on`
+paper keeps the concession is unread. [THEORY-2574](../theory.d/THEORY-2574.md) carries `bears_on`
 to this question. The wording is the reader's (Claude, in this session).
 
 ## Note of 2026-12-08: Rust (2025), read
 
 A parallel, no relation. On the retentive account of Rust
-(2025), [LIT-3749](../literature.d/LIT-3749.md), read in [NOTE-tmpnpw8t](../notes.d/NOTE-tmpnpw8t.md), the norms a system is
+(2025), [LIT-3749](../literature.d/LIT-3749.md), read in [NOTE-2461](../notes.d/NOTE-2461.md), the norms a system is
 sensitive to "are a function of what it has done in the past under similar
 circumstances" (p. 42). For a group, an earlier accepted attitude settles a
 present conflict (p. 48). That is a history that works on the present as
@@ -98,7 +98,7 @@ answer the question.
 
 ## Note of 2026-12-08: Schönherr and Westra (2017), read
 
-[LIT-3750](../literature.d/LIT-3750.md), read in full in [NOTE-tmp8oih1](../notes.d/NOTE-tmp8oih1.md), account [THEORY-tmptfjdu](../theory.d/THEORY-tmptfjdu.md).
+[LIT-3750](../literature.d/LIT-3750.md), read in full in [NOTE-2456](../notes.d/NOTE-2456.md), account [THEORY-2571](../theory.d/THEORY-2571.md).
 A parallel in structure, not an answer, and the link is the assistant's
 inference, which the paper does not draw. The paper is synchronic and
 about social cognition, not history or perspective. But its §4 runs the

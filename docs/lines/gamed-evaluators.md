@@ -171,6 +171,8 @@ through it.
 - [THEORY-2549](../../record/theory.d/THEORY-2549.md) — Advanced AI is better understood as a resource harnessed into ecosystems of task-bounded services than as a creature or a unitary rational agent *(Proposed)* ← [QUESTION-568](../../record/questions.d/QUESTION-568.md)
 - [THEORY-2558](../../record/theory.d/THEORY-2558.md) — Machines, bureaucracies and markets are kindred artificial intelligences, so experience in governing the older two applies to the newest *(Proposed)* ← [QUESTION-568](../../record/questions.d/QUESTION-568.md)
 - [THEORY-2561](../../record/theory.d/THEORY-2561.md) — AI is selected for task performance and human utility, not for its own persistence, so organism-like drives do not arise by default *(Proposed)* ← [CLAIM-1387](../../record/claims.d/CLAIM-1387.md)
+- [THEORY-2562](../../record/theory.d/THEORY-2562.md) — Affect-intensive social domains invade rather than extend their members' minds *(Proposed)* ← [QUESTION-070](../../record/questions.d/QUESTION-070.md)
+- [THEORY-2570](../../record/theory.d/THEORY-2570.md) — Affect is patterned in local arrangements whose set-up and live dynamics are one formation *(Proposed)* ← [QUESTION-070](../../record/questions.d/QUESTION-070.md)
 
 ## Lines implied by [ADR-085](../../record/decisions.d/ADR-085.md)
 

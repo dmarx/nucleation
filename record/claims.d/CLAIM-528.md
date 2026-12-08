@@ -170,7 +170,7 @@ assistant's (Claude, in this session).
 
 ## Note of 2026-12-08: Jurgens and Kirchhoff (2019), read
 
-[LIT-3733](../literature.d/LIT-3733.md), read in full in [NOTE-tmpc5vbt](../notes.d/NOTE-tmpc5vbt.md). A parallel, consistent with
+[LIT-3733](../literature.d/LIT-3733.md), read in full in [NOTE-2460](../notes.d/NOTE-2460.md). A parallel, consistent with
 this claim and not evidence for it, so no relation is written. The
 "diachronic constitution" the 2026-12-08 note above set against this claim
 is, in its 2019 statement, "a species of causation, i.e., constitutive
@@ -188,10 +188,10 @@ of the same date records the concession. The wording is the reader's
 
 ## Note of 2026-12-08: Baumgartner and Wilutzky (2017), read
 
-Read in full in [NOTE-tmpyto2q](../notes.d/NOTE-tmpyto2q.md) ([LIT-tmpryfly](../literature.d/LIT-tmpryfly.md)), from the authors'
-penultimate draft; filed as [THEORY-tmpdl02r](../theory.d/THEORY-tmpdl02r.md). **Independent evidence for
+Read in full in [NOTE-2463](../notes.d/NOTE-2463.md) ([LIT-3803](../literature.d/LIT-3803.md)), from the authors'
+penultimate draft; filed as [THEORY-2566](../theory.d/THEORY-2566.md). **Independent evidence for
 the claim's second sense, by application** (`corroborates` on
-[THEORY-tmpdl02r](../theory.d/THEORY-tmpdl02r.md)). Baumgartner and Wilutzky run the common-cause argument
+[THEORY-2566](../theory.d/THEORY-2566.md)). Baumgartner and Wilutzky run the common-cause argument
 on the case Kaplan (2012, [LIT-3737](../literature.d/LIT-3737.md), unread) used for extended
 cognition, as they reconstruct it: if saccades constitute block copying,
 engaging subjects "causes the cognitive phenomenon on a first path and
@@ -207,8 +207,8 @@ None of the defeated_if conditions is met. The wording is the reader's (Claude, 
 ## Note of 2026-12-08: Gillett, Whyte, Hewitson and Kaplan (2022), read
 
 Supports, from the side that defends mutual manipulability (independent
-evidence; `corroborates` written on [THEORY-tmp8c20u](../theory.d/THEORY-tmp8c20u.md)). [LIT-3740](../literature.d/LIT-3740.md), read in
-[NOTE-tmp1kuxg](../notes.d/NOTE-tmp1kuxg.md), answers the fat-handedness objection by adopting Craver,
+evidence; `corroborates` written on [THEORY-2564](../theory.d/THEORY-2564.md)). [LIT-3740](../literature.d/LIT-3740.md), read in
+[NOTE-2452](../notes.d/NOTE-2452.md), answers the fat-handedness objection by adopting Craver,
 Glennan and Povich's reformulation: "constitutive relevance is reframed as
 a relationship of 'causal betweenness'", and a top-down experiment tests
 "the relationship between Ψin and ϕ in conditions where Ψout is produced"
@@ -224,7 +224,7 @@ it. No status change.
 
 ## Note of 2026-12-08: Schönherr and Westra (2017), read
 
-[LIT-3750](../literature.d/LIT-3750.md), read in full in [NOTE-tmp8oih1](../notes.d/NOTE-tmp8oih1.md), account [THEORY-tmptfjdu](../theory.d/THEORY-tmptfjdu.md).
+[LIT-3750](../literature.d/LIT-3750.md), read in full in [NOTE-2456](../notes.d/NOTE-2456.md), account [THEORY-2571](../theory.d/THEORY-2571.md).
 Background; no defeater. The paper does not discuss interventions on
 constitution. Its §3 is an argument about confounded causes: an
 interactive-versus-observational manipulation changes co-presence,

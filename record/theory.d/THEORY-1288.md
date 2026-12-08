@@ -137,7 +137,7 @@ of the whole that leaves all parts alone.
 
 ## Note of 2026-12-08: Baumgartner and Wilutzky (2017), read
 
-Read in full in [NOTE-tmpyto2q](../notes.d/NOTE-tmpyto2q.md) ([LIT-tmpryfly](../literature.d/LIT-tmpryfly.md)), filed as [THEORY-tmpdl02r](THEORY-tmpdl02r.md).
+Read in full in [NOTE-2463](../notes.d/NOTE-2463.md) ([LIT-3803](../literature.d/LIT-3803.md)), filed as [THEORY-2566](THEORY-2566.md).
 **Supports; the same result, by the same first author, applied to
 cognition.** "every cause of a cognitive phenomenon necessarily is a
 common cause of that phenomenon and at least one of its constituents.
@@ -152,16 +152,16 @@ et al. 2022 ([LIT-3740](../literature.d/LIT-3740.md), read separately) reply to 
 
 ## Note of 2026-12-08: Gillett, Whyte, Hewitson and Kaplan (2022), read
 
-Qualifies its reach; does not contradict it. [LIT-3740](../literature.d/LIT-3740.md) ([NOTE-tmp1kuxg](../notes.d/NOTE-tmp1kuxg.md))
+Qualifies its reach; does not contradict it. [LIT-3740](../literature.d/LIT-3740.md) ([NOTE-2452](../notes.d/NOTE-2452.md))
 grants the premise, "one cannot intervene to change the phenomenon (the
 whole) without necessarily changing at least something about the
 components" ("Challenges to mutual manipulability"), and answers by
 redefining the top-down experiment as an intervention on the phenomenon's
 input that does "not involve a direct intervention into the phenomenon as a
-whole" ("Mutual manipulability reformulated"; [THEORY-tmp8c20u](THEORY-tmp8c20u.md)). This
+whole" ("Mutual manipulability reformulated"; [THEORY-2564](THEORY-2564.md)). This
 result therefore still holds of mutual manipulability as Kaplan stated it, an
 intervention that sets Ψ. The paper answers Baumgartner and Gebharter 2016
-and Baumgartner and Wilutzky 2017 ([LIT-tmpryfly](../literature.d/LIT-tmpryfly.md)) only; it does not cite
+and Baumgartner and Wilutzky 2017 ([LIT-3803](../literature.d/LIT-3803.md)) only; it does not cite
 [LIT-1939](../literature.d/LIT-1939.md) or [LIT-1924](../literature.d/LIT-1924.md) and does not meet the common-cause underdetermination
 result. It is a third route beside Leuridan's and Krickel's: keep the
 premises, change the criterion. The two accounts can both be right, so no

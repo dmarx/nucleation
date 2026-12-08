@@ -51,7 +51,7 @@ That this constraint is domination by another; Han denies it.
 
 ## Note of 2026-12-08: Slaby (2016), read
 
-From [NOTE-tmp5rsca](../notes.d/NOTE-tmp5rsca.md) ([LIT-3756](../literature.d/LIT-3756.md)). **A parallel.** Slaby, of the workplace:
+From [NOTE-2454](../notes.d/NOTE-2454.md) ([LIT-3756](../literature.d/LIT-3756.md)). **A parallel.** Slaby, of the workplace:
 niches habituated into identity, so that "self-exploitation might then
 unfold smoothly and with a smile" (The socially invaded mind I). He locates
 the mechanism in a domain's designed affective arrangement, where Han

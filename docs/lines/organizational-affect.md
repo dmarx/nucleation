@@ -18,7 +18,7 @@ affective states as properties of organized systems, read through Frijda — the
 | QUESTION | 17 | 0 | 1 | 1 | 19 |
 | TERM | 5 | 14 | 0 | 0 | 19 |
 | CASE | 7 | 5 | 0 | 1 | 13 |
-| ARG | 1 | 3 | 1 | 0 | 5 |
+| ARG | 1 | 3 | 2 | 0 | 6 |
 | DISTINCTION | 0 | 6 | 1 | 0 | 7 |
 | LEAD | 24 | 0 | 0 | 1 | 25 |
 
@@ -121,6 +121,7 @@ through it.
 - [THEORY-2207](../../record/theory.d/THEORY-2207.md) — Flow is higher at work, happiness at leisure *(Proposed)* ← [CLAIM-441](../../record/claims.d/CLAIM-441.md), [CLAIM-872](../../record/claims.d/CLAIM-872.md)
 - [THEORY-2208](../../record/theory.d/THEORY-2208.md) — Flow doesn't predict later valence *(Proposed)* ← [CLAIM-441](../../record/claims.d/CLAIM-441.md), [CLAIM-872](../../record/claims.d/CLAIM-872.md)
 - [THEORY-2334](../../record/theory.d/THEORY-2334.md) — Frijda characterizes emotion as action readiness with control precedence *(Active)* ← [TERM-078](../../record/terms.d/TERM-078.md), [TERM-104](../../record/terms.d/TERM-104.md)
+- [THEORY-2562](../../record/theory.d/THEORY-2562.md) — Affect-intensive social domains invade rather than extend their members' minds *(Proposed)* ← [CLAIM-1962](../../record/claims.d/CLAIM-1962.md), [ARG-290](../../record/arguments.d/ARG-290.md)
 - [LIT-1451](../../record/literature.d/LIT-1451.md) — Emotions are emergent processes: they require a dynamic computational architecture *(Active)* ← [CLAIM-439](../../record/claims.d/CLAIM-439.md), [CLAIM-440](../../record/claims.d/CLAIM-440.md)
 - [LIT-1458](../../record/literature.d/LIT-1458.md) — Levels of valence *(Active)* ← [CLAIM-433](../../record/claims.d/CLAIM-433.md), [CLAIM-437](../../record/claims.d/CLAIM-437.md)
 - [LIT-1878](../../record/literature.d/LIT-1878.md) — On the mechanics of goal striving: Experimental evidence of coasting and shifting *(Active)* ← [CLAIM-468](../../record/claims.d/CLAIM-468.md), [CLAIM-505](../../record/claims.d/CLAIM-505.md)
@@ -431,6 +432,7 @@ lines.
 - [ARG-225](../../record/arguments.d/ARG-225.md), Proposed, 0 rest on it: Gallo–Lynch–Tomy → corporation lacks remorse [grounds [CASE-405](../../record/cases.d/CASE-405.md), [THEORY-2304](../../record/theory.d/THEORY-2304.md); concludes [CLAIM-432](../../record/claims.d/CLAIM-432.md)] (also: distributed-agency)
 - [ARG-271](../../record/arguments.d/ARG-271.md), Proposed, 0 rest on it: The reflex, by analogy, shows affective communication needs no experience only with functional affect granted [rests_on [CLAIM-039](../../record/claims.d/CLAIM-039.md); grounds [CASE-434](../../record/cases.d/CASE-434.md); concludes [CLAIM-1472](../../record/claims.d/CLAIM-1472.md)] (also: evidence-for-experience)
 - [ARG-273](../../record/arguments.d/ARG-273.md), Rejected, 0 rest on it: The softmax pursuit model, by formal application, separates feedback strength from its authority [rests_on [CLAIM-1477](../../record/claims.d/CLAIM-1477.md); grounds [CASE-435](../../record/cases.d/CASE-435.md); concludes [CLAIM-1491](../../record/claims.d/CLAIM-1491.md)] (also: formal-apparatus)
+- [ARG-290](../../record/arguments.d/ARG-290.md), Rejected, 0 rest on it: Slaby's mind invasion, read as a source, shows that greater cognitive integration does not imply greater autonomy for the integrated [grounds [THEORY-2562](../../record/theory.d/THEORY-2562.md); concludes [CLAIM-1962](../../record/claims.d/CLAIM-1962.md)] (also: distributed-agency)
 
 ### DISTINCTION
 

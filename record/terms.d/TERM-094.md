@@ -92,7 +92,7 @@ Unavailable and unread.
 
 ## Note of 2026-12-08: Rietveld and Kiverstein (2014), read
 
-Read in full in the authorized Russian translation ([LIT-tmpmsq95](../literature.d/LIT-tmpmsq95.md), [NOTE-tmpb5sww](../notes.d/NOTE-tmpb5sww.md); the original is [LIT-3748](../literature.d/LIT-3748.md), Unfetched); quotes are the translation's Russian with the reader's English glosses, pages the translation's. Background. The paper uses action readiness for how a
+Read in full in the authorized Russian translation ([LIT-3794](../literature.d/LIT-3794.md), [NOTE-2459](../notes.d/NOTE-2459.md); the original is [LIT-3748](../literature.d/LIT-3748.md), Unfetched); quotes are the translation's Russian with the reader's English glosses, pages the translation's. Background. The paper uses action readiness for how a
 solicitation shows in the body: detecting an affordance that fits the
 individual's concerns gives rise to bodily "готовности к действиям"
 [readiness for action] (pp.192-193, citing Frijda 1986, 2007). The term is

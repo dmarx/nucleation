@@ -288,12 +288,12 @@ bypass) rests on this claim for that scope. A's voice; no change proposed.
 
 ## Note of 2026-12-08: Lewis-Martin (2023), read
 
-Independent support for part 1, at the level of groups. [LIT-tmpggw76](../literature.d/LIT-tmpggw76.md) ([NOTE-tmp2he7n](../notes.d/NOTE-tmp2he7n.md)) holds that groups held together by shared intention, such as "reading groups, friend groups, and romantic couples", are "nothing other than the sum of their parts" (p. 34). It also holds that members of a group agent may be "goal-blind": "there need not be anything like a collective acceptance of p in order for there to be a group acceptance of p" (p. 53). So a shared practical outlook is neither sufficient nor necessary for a group to be one agent. It parallels part 2 as well. Rovane's commitment criterion is faulted for not separating "genuine members of the group" from "interested parties" (p. 50), so the boundary of who shares an orientation and the boundary of the agent come apart. The chapter speaks of shared intentions and attitudes, not of perspectives, so the support runs through that identification. Relation: [THEORY-tmpkg428](../theory.d/THEORY-tmpkg428.md) `corroborates`. No change proposed.
+Independent support for part 1, at the level of groups. [LIT-3789](../literature.d/LIT-3789.md) ([NOTE-2453](../notes.d/NOTE-2453.md)) holds that groups held together by shared intention, such as "reading groups, friend groups, and romantic couples", are "nothing other than the sum of their parts" (p. 34). It also holds that members of a group agent may be "goal-blind": "there need not be anything like a collective acceptance of p in order for there to be a group acceptance of p" (p. 53). So a shared practical outlook is neither sufficient nor necessary for a group to be one agent. It parallels part 2 as well. Rovane's commitment criterion is faulted for not separating "genuine members of the group" from "interested parties" (p. 50), so the boundary of who shares an orientation and the boundary of the agent come apart. The chapter speaks of shared intentions and attitudes, not of perspectives, so the support runs through that identification. Relation: [THEORY-2567](../theory.d/THEORY-2567.md) `corroborates`. No change proposed.
 
 ## Note of 2026-12-08: Rust (2025), read
 
 Consistent, with a parallel; no relation. Rust (2025),
-[LIT-3749](../literature.d/LIT-3749.md), read in [NOTE-tmpnpw8t](../notes.d/NOTE-tmpnpw8t.md), needs closure and causal powers as
+[LIT-3749](../literature.d/LIT-3749.md), read in [NOTE-2461](../notes.d/NOTE-2461.md), needs closure and causal powers as
 well as a binding tradition before a group is a minimal agent (§§3-4). So
 a perspective alone is not an agent there either (part 1).
 

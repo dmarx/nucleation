@@ -196,7 +196,7 @@ to any member. Relation: bears_on (on [THEORY-1940](../theory.d/THEORY-1940.md))
 
 ## Note of 2026-12-08: Slaby (2016), read
 
-From [NOTE-tmp5rsca](../notes.d/NOTE-tmp5rsca.md) ([LIT-3756](../literature.d/LIT-3756.md)), filed as [THEORY-tmp3zlnh](../theory.d/THEORY-tmp3zlnh.md). **A parallel
+From [NOTE-2454](../notes.d/NOTE-2454.md) ([LIT-3756](../literature.d/LIT-3756.md)), filed as [THEORY-2562](../theory.d/THEORY-2562.md). **A parallel
 case, not an answer.** For part 1, Slaby places the "affective
 intentionality" of a workplace in the domain: it "is not the intentionality
 of the individuals involved, but rather that which is structurally
@@ -206,11 +206,11 @@ deliberately machinated" (The socially invaded mind I), and never separates
 the designed case from the emergent one, which is what the question needs.
 He does not call it manipulation ("hack", "invasion", "exploit"). For part
 2 he names the domain and its "operative goals", not an agent who answers
-for them. Relation: [THEORY-tmp3zlnh](../theory.d/THEORY-tmp3zlnh.md) `bears_on`.
+for them. Relation: [THEORY-2562](../theory.d/THEORY-2562.md) `bears_on`.
 
 ## Note of 2026-12-08: Slaby, Mühlhoff and Wüschner (2017), read
 
-From [NOTE-tmp8zo1u](../notes.d/NOTE-tmp8zo1u.md) ([LIT-3743](../literature.d/LIT-3743.md)), filed as [THEORY-tmptao4j](../theory.d/THEORY-tmptao4j.md). **A parallel,
+From [NOTE-2457](../notes.d/NOTE-2457.md) ([LIT-3743](../literature.d/LIT-3743.md)), filed as [THEORY-2570](../theory.d/THEORY-2570.md). **A parallel,
 not an answer.** For part 1, the paper describes arrangements that
 "exploit affective relations" (p. 6) while warning that a focus on
 "'purposes,' 'intentions,' or 'strategies'" "risks molding affective
@@ -219,4 +219,4 @@ arrangements in a too linearly rational direction" (p. 8); they are often
 drift, or accidental encounters" (p. 8). That is the question's shape, an
 exploitative effect with no one intending it, but the paper does not speak
 of manipulation or of a wrong, and says nothing on part 2. Relation:
-[THEORY-tmptao4j](../theory.d/THEORY-tmptao4j.md) `bears_on`.
+[THEORY-2570](../theory.d/THEORY-2570.md) `bears_on`.

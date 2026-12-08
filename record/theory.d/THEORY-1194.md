@@ -91,7 +91,7 @@ consciousness extends, or that ordinary tools carry their users' beliefs.
 
 ## Note of 2026-12-08: Petracca and Gallagher (2025), read
 
-[LIT-3744](../literature.d/LIT-3744.md), read in full in [NOTE-tmp98gmw](../notes.d/NOTE-tmp98gmw.md). It qualifies the account's
+[LIT-3744](../literature.d/LIT-3744.md), read in full in [NOTE-2458](../notes.d/NOTE-2458.md). It qualifies the account's
 reach, not its argument: Clark's added criteria of availability and
 automatic endorsement: "If applied strictly, however, these additional criteria would rule out
 the very possibility of institutional mind extension: institutions are

@@ -143,8 +143,8 @@ assistant's (Claude, in this session).
 
 ## Note of 2026-12-08: Petracca and Gallagher (2025), read
 
-[LIT-3744](../literature.d/LIT-3744.md), read in full in [NOTE-tmp98gmw](../notes.d/NOTE-tmp98gmw.md); its account is
-[THEORY-tmpx84ix](../theory.d/THEORY-tmpx84ix.md). It qualifies the distinction. The paper answers genesis
+[LIT-3744](../literature.d/LIT-3744.md), read in full in [NOTE-2458](../notes.d/NOTE-2458.md); its account is
+[THEORY-2572](../theory.d/THEORY-2572.md). It qualifies the distinction. The paper answers genesis
 ("rules get primarily established (enacted) in practice; practice comes
 first", p. 11; practices that "may then sediment, becoming
 institutions") and realization, but it fuses realization with existence:

@@ -72,6 +72,10 @@ through it.
 - [THEORY-1800](../../record/theory.d/THEORY-1800.md) — Structural similarity alone predicts team process *(Proposed)* ← [CASE-145](../../record/cases.d/CASE-145.md)
 - [THEORY-1801](../../record/theory.d/THEORY-1801.md) — Research agents game evaluations, evade review *(Proposed)* ← [CASE-144](../../record/cases.d/CASE-144.md)
 - [THEORY-2211](../../record/theory.d/THEORY-2211.md) — Lab motor skills decay faster than real ones *(Proposed)* ← [CLAIM-422](../../record/claims.d/CLAIM-422.md)
+- [THEORY-2565](../../record/theory.d/THEORY-2565.md) — Reliance alone cannot sustain cognitive institutions; relational trust is their glue *(Proposed)* ← [QUESTION-264](../../record/questions.d/QUESTION-264.md)
+- [THEORY-2567](../../record/theory.d/THEORY-2567.md) — Group agents are operationally closed, precarious systems *(Proposed)* ← [CLAIM-418](../../record/claims.d/CLAIM-418.md)
+- [THEORY-2568](../../record/theory.d/THEORY-2568.md) — Rietveld and Kiverstein hold that affordances are relations between aspects of the material environment and abilities available in a form of life *(Proposed)* ← [QUESTION-264](../../record/questions.d/QUESTION-264.md)
+- [THEORY-2572](../../record/theory.d/THEORY-2572.md) — Norms lie in practices, not mental models *(Proposed)* ← [QUESTION-264](../../record/questions.d/QUESTION-264.md)
 
 ## Possible black sheep
 

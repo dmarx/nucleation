@@ -308,7 +308,7 @@ A55 §3 of the second share of the exchange "Individuation, Possibility, and Dis
 
 ## Note of 2026-12-08: Rietveld and Kiverstein (2014), read
 
-Read in full in the authorized Russian translation ([LIT-tmpmsq95](../literature.d/LIT-tmpmsq95.md), [NOTE-tmpb5sww](../notes.d/NOTE-tmpb5sww.md); the original is [LIT-3748](../literature.d/LIT-3748.md), Unfetched); quotes are the translation's Russian with the reader's English glosses, pages the translation's. A parallel, no relation. Sense 1 has availability,
+Read in full in the authorized Russian translation ([LIT-3794](../literature.d/LIT-3794.md), [NOTE-2459](../notes.d/NOTE-2459.md); the original is [LIT-3748](../literature.d/LIT-3748.md), Unfetched); quotes are the translation's Russian with the reader's English glosses, pages the translation's. A parallel, no relation. Sense 1 has availability,
 significance and efficacy mutually conditioned. The paper has two of them
 for individual agents: what is available (the landscape of affordances of a
 form of life) and what is significant to the agent (the affordances that

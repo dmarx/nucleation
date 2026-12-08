@@ -4,11 +4,20 @@
 
 ---
 name: register-works
-version: 5
+version: 6
 status: current
 purpose: >-
   Check a list of works a source names against the record, verify their identifiers, and register each one not held as a Deferred LIT, unread, in a shared tree.
 used:
+- date: '2026-12-08'
+  pr: https://github.com/dmarx/nucleation/pull/1040
+  outcome: >-
+    Two registrars over the works thirteen new NOTEs quote at second hand,
+    the source being the NOTEs rather than a transcript: 63 works, 42
+    registered, 19 held, 2 not identified. The v5 remote search took
+    under 40 seconds over 1,056 branches. Crossref returned 429 within six
+    calls for both, and the filers' lists named works the NOTEs did not
+    contain (both fixed in v6).
 - date: '2026-12-08'
   pr: https://github.com/dmarx/nucleation/pull/1039
   outcome: >-
@@ -88,7 +97,13 @@ Workers that create or edit record entries in a tree the lead commits
 - `{TREE}`, `{BRANCH}`: the filing branch's working tree, shared with other
   workers, and its branch (cut from staging).
 - `{SOURCE}`: the verbatim decoded transcript or text the works are named
-  in, to read what it says about each.
+  in, to read what it says about each. It may be a set of NOTEs instead,
+  for the works a reading quotes at second hand ([ADR-114](../../record/decisions.d/ADR-114.md), point 5): then
+  "what the source says" is what the NOTE says the work read says of it.
+  Register only a work the NOTE quotes or relies on; one it names in
+  passing is a mention and needs no entry ([ADR-114](../../record/decisions.d/ADR-114.md), point 3). Take the
+  list of works from the NOTE's text, not from the lead's list or the
+  paper's references, which name works the NOTE may not contain.
 - `{EXCHANGE}`, `{DATE}`: the source's title and date, as used in summaries
   and history notes.
 - `{WORKS}`: the numbered list of works assigned to you, each with the
@@ -153,9 +168,11 @@ Other workers write in the same tree at the same time.
    If it is held, register nothing: report the code, its status and its
    title. A different edition or a chapter of a held book counts as held
    unless the source's point needs the other text; say which.
-3. **Verify the identifier**, in this order: the arXiv API, Crossref
-   (`https://api.crossref.org/works/<doi>` or `?query.bibliographic=`),
-   DataCite, doi.org, OpenAlex. Correct the source's attribution from
+3. **Verify the identifier**, in this order: the arXiv API, OpenAlex
+   (`https://api.openalex.org/works/doi:<doi>`, or `?search=`), then
+   Crossref (`https://api.crossref.org/works/<doi>` or
+   `?query.bibliographic=`) for what OpenAlex lacks, chiefly books and
+   chapters, then DataCite and doi.org. Correct the source's attribution from
    what they return: authors, year, title, venue, article type. The source
    is often wrong on these.
    - `published:` is the earliest exact date the sources give ([ADR-002](../../record/decisions.d/ADR-002.md));
@@ -222,13 +239,22 @@ any service that refused you, then `FILES`.
 - **A model named by a temporary code** goes stale at the next
   promotion. Name models by permanent codes.
 
-- **Crossref rate limits** (HTTP 429) a registrar after about a dozen
-  calls in quick succession. Space calls, and use OpenAlex for the rest.
+- **Crossref rate limits** (HTTP 429) a registrar within a few calls,
+  sooner when registrars run at once: in v5's run both were refused by
+  the sixth call, spaced three to four seconds apart. Use OpenAlex first
+  and keep Crossref for what OpenAlex lacks; a cited paper's own reference
+  list, from Crossref or OpenAlex's `referenced_works`, identifies most
+  works it quotes without a search.
 - **Government and archive hosts refuse automated fetches** (ftc.gov,
   eur-lex, the Wayback Machine, PhilArchive): a work known only from such a
   host may go unconfirmed; report it rather than registering from memory.
 
 ## Changes
+
+- v6 (2026-12-08): OpenAlex comes before Crossref in the lookup order,
+  since Crossref refused both registrars of the v5 run within six calls;
+  and the source may be a set of NOTEs, for the works a reading quotes at
+  second hand, with the line between relying and mentioning stated.
 
 - v5 (2026-12-08): the remote-heads search collects the changed
   literature blobs once instead of grepping every ref, and scripts go in a

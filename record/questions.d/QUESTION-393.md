@@ -161,7 +161,7 @@ The quoted lines are A's; the building on them is the owner's. The owner's obser
 
 ## Note of 2026-12-08: Pham (2025), read
 
-From the reading in [NOTE-tmp61iea](../notes.d/NOTE-tmp61iea.md) ([LIT-3753](../literature.d/LIT-3753.md)). **Instances for social
+From the reading in [NOTE-2455](../notes.d/NOTE-2455.md) ([LIT-3753](../literature.d/LIT-3753.md)). **Instances for social
 groups.** Pham's structural changes, roles added (two seats on the Supreme
 Court in 1837) or altered (the 25th Amendment) (p. 100), are
 transformations "of time" under which, she holds, a group stays

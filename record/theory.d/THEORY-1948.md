@@ -61,7 +61,7 @@ exploitation) and [QUESTION-461](../questions.d/QUESTION-461.md) (why dependence
 
 ## Note of 2026-12-08: Slaby (2016), read
 
-From [NOTE-tmp5rsca](../notes.d/NOTE-tmp5rsca.md) ([LIT-3756](../literature.d/LIT-3756.md)). **A parallel** on satisfaction masking
+From [NOTE-2454](../notes.d/NOTE-2454.md) ([LIT-3756](../literature.d/LIT-3756.md)). **A parallel** on satisfaction masking
 exploitation: "a pleasurable, joyful, or otherwise affectively rewarding
 experience is generated as part of routines that also work in draining,
 exploitative, anxiety-evoking ways" (The socially invaded mind II), of
