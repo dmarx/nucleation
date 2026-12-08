@@ -24,6 +24,7 @@ summary: >-
   that separates the pair, or an argument that none can short of the
   removal.
 ---
+<!-- inactive-ok-file: THEORY-tmpfqcv8 — new or Proposed; readings cited in the note of 2026-12-08, not leaned on -->
 <!-- inactive-ok-file: THEORY-1658 — Proposed; cited in the note of 2026-11-12 from the exchange of 2026-11-11 -->
 <!-- inactive-ok-file: THEORY-2443 — new or Unfetched; cited in the note of 2026-12-04 -->
 <!-- inactive-ok-file: CASE-356 — new; the comparison case and the reading of LIT-2462, cited in the note of 2026-11-22 -->
@@ -266,3 +267,31 @@ construction; and the paper defers empirical protocols to a companion
 manuscript. [LIT-1030](../literature.d/LIT-1030.md), the same author's paper on experimental probes of
 self-maintenance, registered for this question and still Unfetched, is
 where such a protocol would be.
+
+## Note of 2026-12-08: the Segura condition confirmed from the abstract, and two readings
+
+**A correction.** This question says of Segura 2026 (LIT-1030) that the
+condition on assay sets is "reported, unconfirmed (its abstract does not say
+it)". The full abstract, read through Europe PMC on 2026-12-08 (PMID
+42637075), does say it: "Equivalence of restricted profiles establishes
+organizational equivalence only when that protocol family is conservative on
+a specified class of candidate models." So the relativity to a class of
+candidate models is the paper's own statement, though the paper is still
+unread. Its worked example "discriminate[s] highly resilient from fragile
+self-maintaining organizations while the causal closure remains defined by
+the reaction network itself": perturbation profiles separate organizations
+by resilience, and closure is not read off the profile. Segura's second paper
+(LIT-3532, Unfetched) reports, from its abstract, a separation that bears on
+"by what intervention": failure of a repair relation calibrated in one
+context "does not imply absence of a shared relation".
+
+**Two readings, background.** Brown and Vittadello (LIT-3538,
+NOTE-tmp04ler) define each edge of a closure graph by the counterfactual
+removal of a process (Definition 2.5), the intervention this question asks
+to go beyond, and show that two models of one system can differ in whether
+they realise closure. Montévil and Mossio (2020; LIT-3545, NOTE-tmp3uhm0,
+THEORY-tmpfqcv8) fix the identity of organisms by an explicit partial
+closure plus genealogical control of everything the model leaves out, the
+part written χ, which is assumed rather than tested. Neither names an
+intervention that separates a self-maintained from an externally maintained
+constraint. The note is the assistant's (Claude, in this session).

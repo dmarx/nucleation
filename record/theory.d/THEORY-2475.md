@@ -25,6 +25,8 @@ tags:
 date: '2026-12-05'
 source:
 - LIT-3531
+bears_on:
+- QUESTION-580
 summary: >-
   Bich, Organisational teleology 2.0 (2024). The account the record
   expects to draw from the work, attributed at the owner's direction of

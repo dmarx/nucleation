@@ -176,3 +176,31 @@ reading [THEORY-2479](../theory.d/THEORY-2479.md)), who argue that a candle flam
 on a fuller analysis. If they are right, this claim is untouched and its
 third part does not reach the flame, as "What this does not say" already
 allows. The note is the assistant's (Claude, in this session).
+
+## Note of 2026-12-08: Brown and Vittadello (2025) and Bich (2024), read
+
+**Brown and Vittadello: a weaker closure in which this claim fails, by
+definition, not by counterexample**; no edge. Their closure of processes
+(LIT-3538, NOTE-tmp04ler) modifies Montévil and Mossio's Definition 4: a
+process-enablement graph is closed when every process has an enabler and an
+enabled process in it, with no requirement that these be other processes,
+and with no time scales ("We also avoid the problem of constraints at one
+time scale becoming processes at another", p. 2). A single process with a
+loop is then strictly closed (Theorem 3.4), so neither part 1 nor part 2 of
+this claim holds in their formalism. This claim is stated for Montévil and
+Mossio's definition and is untouched. The step of its proof that iterating
+the generator map on a finite set reaches a cycle is their Theorem 3.3's
+argument in another form, which is elementary.
+
+**Bich: the third part's condition, stated.** Bich (LIT-3531, NOTE-tmpcefmd)
+writes "Dissipative structures have only one constraint. They are not
+organised" (p. 11), the condition this claim's third part takes as a
+hypothesis, asserted without derivation, and adds a reason this claim does
+not give: a single-constraint system "cannot employ, even in principle,
+control constraints". Consistent, no edge, as with the 2010 and 2016 papers
+noted on 2026-11-22.
+
+Ding (LIT-3540, unread; abstract only) speaks of two speeds of one process,
+constitution and individuation, which are not the slow and fast dependences
+among constraints this claim is about. The note is the assistant's (Claude,
+in this session).
