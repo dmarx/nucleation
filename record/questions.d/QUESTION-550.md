@@ -46,3 +46,7 @@ Two parts.
 The record's account of co-created delusions makes sycophancy the mechanism.
 If its drivers are known, so are the places to intervene, and the account's
 predictions about which models and which users are at risk become testable.
+
+## Note of 2026-12-08: Malmqvist (2024), read
+
+Background only (THEORY-tmp0irv9, NOTE-tmpdklsh). The survey lists four causes, training-data biases, the limits of RLHF, a lack of grounded knowledge and the difficulty of defining alignment, and argues for none. It names "Causal Understanding", better causal models of how the factors contribute, as the open problem (§6.3): this question's first part. It says nothing on the second. The wording is the assistant's (Claude, in this session).

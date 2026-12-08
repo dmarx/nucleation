@@ -97,3 +97,7 @@ coupling.
 Corroborates, independently ([THEORY-2561](../theory.d/THEORY-2561.md), [NOTE-2451](../notes.d/NOTE-2451.md)). Drexler finds the same two sources for AI behaviour in general: a "mimicry channel", in which language models are "trained to model the thinking of entities that value continued existence, pursue power and resources", and selection for "perceived value", closer to "domestic animal breeding", which points toward "pleasing humans". He argues it from the unit of selection, not from sycophancy studies. The wording is the assistant's (Claude, in this session).
 
 <!-- inactive-ok-file: THEORY-2561 — Proposed or Deferred; the Drexler reading and the entries this note names -->
+
+## Note of 2026-12-08: Malmqvist (2024), read
+
+A parallel, not evidence (NOTE-tmpdklsh). The survey names the same two sources, biased training data and RLHF, but asserts both. Its only sentence for imitation, "Higher prevalence of flattery and agreeableness in online text data" (§4.1), is cited to Sharma et al., who do not say it. The wording is the assistant's (Claude, in this session).
