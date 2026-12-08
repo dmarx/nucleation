@@ -72,3 +72,50 @@ Hurley's units carry goals; Petersson's causal agents need not: "All
 causal agents are not units of activity in Hurley's sense". Rust's
 Petersson is the 2007 paper, not the 2017 one ([LIT-3727](../literature.d/LIT-3727.md)). Rust says
 nothing on when taking part is rational for a constituent.
+
+## Note of 2026-12-08: Hurley (2005), not reached
+
+A partial answer, no relation. The chapter, LIT-3728, was not reached
+(Unfetched); this rests on its opening paragraph, served by IDEAS/RePEc, and
+on second-hand reports in Gold and Colman 2018, LIT-tmpswy0n, and
+Schwenkenbecher 2024, LIT-tmpjpcih. On the second half of the question,
+Hurley's answer is no by design: rationality is claimed for "participation
+in collective units of activity" in Prisoner's Dilemma and Hi-Lo, and her
+topic is "collective activity, not collective intentions or goals; that is,
+collective means, not collective ends" (opening paragraph). On the first
+half, the standard is instrumental: consequences "evaluated instrumentally,
+in light of the goals of the whole unit or of parts of it" (opening
+paragraph); p. 203, as Gold and Colman quote it, puts it from a
+constituent's preference: "a collective unit of which I am merely a part
+can bring about outcomes that I prefer to any that I could bring about by
+acting as an individual unit". Schwenkenbecher (p. 183) quotes the companion
+article, LIT-tmp0ji7l, p. 594, to the same effect: "instrumentally rational,
+by reference to the ends of a component of the relevant collective". That
+answers "rational given membership" in a form with no collective end. It
+leaves open "rational to take up membership": Gold and Colman (section 7)
+argue Hurley's position faces a bind there, since privileging individual
+preference or an agent-neutral standard gives no instrumentally rational
+choice of the unit. The chapter's own argument, and its case that some
+unit-forming processes need mind-reading, are unread; "Social heuristics"
+(LIT-tmp0ji7l, Deferred, not reached either) is the closest stand-in.
+
+## Note of 2026-12-08: Browne (2018), read
+
+An answer to the second half, for one standard of rationality. Browne
+(2018), LIT-3747, read in full in NOTE-tmpyw718 (THEORY-tmp0s0hn, which
+now `bears_on` this question), asks whether it is rational for an
+individual to become a team member, and grants Hurley that this can be
+judged by the individual's own preferences. She argues it is rational
+only given assurance that others will too, and that where the assurance
+is had, "the conditions needed to give to a team member reason to employ
+team reasoning make team reasoning unnecessary" (p. 197). Two corrections
+to the gap note above, which described her before she was read. She does
+not speak of a collective agent in the record's sense: her "team" is each
+member's mode of reasoning (p. 188), and what she denies is that taking up
+that mode is needed for the payoff advantages. And she reports a third
+answer the question should allow, Sugden's and Bacharach's: that becoming
+a member "is not something that can be rationally evaluated" (p. 191).
+Her rival route, Gauthier's constrained maximization (LIT-tmpgd2fp), is
+not the classical theory either (fn 2), so her result leaves open
+whether rational participation needs a change in how the constituent
+reasons.
