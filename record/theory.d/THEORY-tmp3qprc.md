@@ -50,8 +50,6 @@ summary: >-
   separate vulnerability from the physicians' task responsibility.
 ---
 
-<!-- inactive-ok-file: LIT-2531 LIT-2535 — Unavailable; Goodin's book and article, whose reading would settle this account -->
-
 # THEORY-tmp3qprc: Vulnerability to another's choices grounds that agent's obligation to protect
 
 Henry Adobor (2022), LIT-tmpvs6xv, restating Goodin (1985; LIT-2531,

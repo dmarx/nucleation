@@ -24,6 +24,7 @@ summary: >-
 ---
 
 <!-- inactive-ok-file: TERM-124 — Proposed or Unavailable; the claim whose gap this is, the held supposition on vulnerability, the held claims and term on exploited commitment and control, and Goodin's book -->
+<!-- inactive-ok-file: THEORY-tmp3qprc THEORY-tmpuhn33 THEORY-tmpqvkna THEORY-tmpmgdt6 CLAIM-tmp02pi0 — Proposed; the readings and claim filed by the lead's run of 2026-12-08 -->
 
 # QUESTION-538: When does one party's having come to rely on another's regular conduct make that conduct owed: only when the reliance was knowingly induced, when it was reasonable, when the relied-upon party controls what the reliance now needs, or only under a principle that vulnerability grounds special obligations?
 
@@ -71,3 +72,50 @@ and reliance that the record holds in part: the survey of contractualism
 Unavailable, and read through others for [CLAIM-671](../claims.d/CLAIM-671.md)). The question also bears on [CLAIM-713](../claims.d/CLAIM-713.md): if knowing inducement
 grounds an obligation, an institution that induced a member's conscientious
 reliance may owe what it now takes for granted.
+
+## Note of 2026-12-08: the reliance, assurance and vulnerability literature, read for LEAD-395
+
+Six works were sought; four were read. Each work's answer to this
+question, plainly:
+
+- **Faulkner, Fiduciary Grounds and Reasons** (LIT-3398): not read, no
+  lawful copy; Unavailable. From the abstract and the editors' summary, it
+  grounds a fiduciary's position in the beneficiary's consent, actual or
+  presumed, both involving trust. None of the four grounds as stated; the
+  nearest is knowing inducement turned around (an authorization the
+  dependent gave). Nothing on dependence never consented to is known.
+- **Goodin, Vulnerabilities and Responsibilities** (LIT-2535) and the book
+  (LIT-2531): not read, still no lawful copy. Through a neighbour, Adobor
+  2022 (THEORY-tmp3qprc), at second hand: the **vulnerability** ground,
+  "rather than voluntary acts of will", graded by how much one's choices
+  affect another's interests and limited by others' readiness to help. No
+  condition on how the dependence arose. Unconfirmed until Goodin is read.
+- **Brown 2017** (THEORY-tmpuhn33): **inducement**, widened to negligence
+  and knowing practice, **conjoined with control** (the expected party
+  holds the decision, so the relier has "no real option but to rely"). Not
+  reasonableness alone, not vulnerability: "A legitimate expectation can
+  never be based on a unilateral leap of faith". The obligation is to
+  fulfil, prima facie. Argued for public administration.
+- **Colla 2017** (THEORY-tmpqvkna): **reasonableness** as the threshold of
+  whose expectation counts; **inducement** (incentive laws) and
+  **control** (laws imposed on those who cannot choose) as strengtheners.
+  What is owed is weighed against loss and competing interests, often a
+  phase-in or partial compensation. Argued for changes of law.
+- **Faggion 2025** (THEORY-tmpmgdt6): for promises, performance is owed
+  only on an accepted offer of assurance; knowing or negligent inducement
+  of a reasonable expectation grounds only care, warning and loss
+  prevention (as Faggion reports Scanlon's neighbouring principles).
+  Control and vulnerability play no part.
+
+**What this does to the question.** The grounds part company less on
+whether something is owed than on what: notice and loss prevention, or the
+conduct itself. The assistant files that as CLAIM-tmp02pi0, answering the
+question in part: inducement and reasonableness reach notice and loss
+prevention; continuation needs an accepted undertaking, or control joined
+to responsibility for the expectation; uncreated reliance makes neither
+owed. Vulnerability is the one ground that would break the last clause, and
+it is the one read only at second hand. What remains open is Goodin's own
+text, and whether a principle for private parties (Brown says his duty to
+warn "might well be idiosyncratic to government") exists in the promissory
+literature not reached: Scanlon 1990 and Kolodny and Wallace 2003
+(paywalled) and Rivera-López 2005 (HTTP 403).

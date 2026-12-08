@@ -60,7 +60,7 @@ summary: >-
   assistant's (Claude, in this session); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: THEORY-tmpuhn33 THEORY-tmpqvkna THEORY-tmpmgdt6 THEORY-tmp3qprc LIT-2531 LIT-2535 — Proposed or Unavailable; the readings filed by the lead's run of 2026-12-08, and Goodin's book and article, unread -->
+<!-- inactive-ok-file: THEORY-tmpuhn33 THEORY-tmpqvkna THEORY-tmpmgdt6 THEORY-tmp3qprc — Proposed; the readings filed by the lead's run of 2026-12-08 -->
 
 # CLAIM-tmp02pi0: Induced reliance makes notice owed; continuation needs an undertaking or the decision
 

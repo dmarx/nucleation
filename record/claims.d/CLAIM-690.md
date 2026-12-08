@@ -89,6 +89,7 @@ summary: >-
 <!-- inactive-ok-file: CLAIM-603 — Proposed; cited in the note of 2026-12-06 -->
 <!-- inactive-ok-file: TERM-124 — filed with this claim, Proposed -->
 <!-- inactive-ok-file: CASE-257 — Proposed; the record's entries this claim joins or sets beside, cited with their standing -->
+<!-- inactive-ok-file: THEORY-tmpuhn33 THEORY-tmpqvkna CLAIM-tmp02pi0 — Proposed; the readings and claim filed by the lead's run of 2026-12-08 -->
 
 # CLAIM-690: Control of terms sorts dependence, not magnitude
 
@@ -307,3 +308,21 @@ practice realize gives none ([TERM-259](../terms.d/TERM-259.md), effective forka
 gives no source for the republican premise. It is consistent with the
 claim and extends it. No change proposed. The additions of this note are
 the assistant's (Claude, in this session), relaying A's text.
+
+## Note of 2026-12-08: control in the legitimate-expectations literature, read for LEAD-395
+
+A parallel, not evidence for the claim's sorting. Brown (THEORY-tmpuhn33)
+makes the expected party's role, its "role responsibility, competence, or
+discretion" over the matter, half of what makes an expectation legitimate,
+because the relier then has "no real option but to rely" (AM p. 21); but
+he needs the party's responsibility for creating the expectation as well,
+so on his account control without inducement grounds nothing. Colla
+(THEORY-tmpqvkna) treats laws imposed on those who cannot choose as
+strengthening their expectation, since the authorities "not only propose a
+legal framework, they also impose it. At the same time, they are able to
+modify it" (p. 12), and holds that the authority "should then bear an
+important part of the risks" of changing it (p. 14). Both route the
+obligation through control of the terms, as this claim's last clause does,
+but neither through vulnerability. CLAIM-tmp02pi0 files the conjunction
+of control and responsibility as one of two routes by which continued
+conduct is owed.

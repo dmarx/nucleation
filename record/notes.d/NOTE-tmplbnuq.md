@@ -34,8 +34,6 @@ summary: >-
   agent (task responsibility) doing work it does not separate.
 ---
 
-<!-- inactive-ok-file: LIT-2531 LIT-2535 — Unavailable; Goodin's book and article, quoted at second hand -->
-
 # NOTE-tmplbnuq: Adobor — Vulnerability, Moral responsibility, and Moral Obligations
 
 ## Contribution

@@ -64,6 +64,7 @@ summary: >-
   2026-12-07.
 ---
 
+<!-- inactive-ok-file: THEORY-tmpuhn33 THEORY-tmpqvkna THEORY-tmpmgdt6 THEORY-tmp3qprc CLAIM-tmp02pi0 — Proposed; the readings and claim filed by the lead's run of 2026-12-08 -->
 
 # CLAIM-1212: Reliance alone does not make something owed
 
@@ -149,3 +150,30 @@ party takes to be owed and what the relationship carries.
 A37 §1 of the exchange "Propose Executive Summaries" (ChatGPT, 2026-11-30), at the owner's U19, sets this claim's normalization beside a five-stage progression from the provider's side: "Reliable provision", "Accumulated reliance", "Developmental dependence", "Asymmetric control" ("The producer acquires influence over conditions of the consumer's activity") and "Normative reconsideration", captioned "A possible developmental mechanism, not an inevitable sequence or a deduction of moral obligations from dependence alone." It cites this claim in A's own gloss, "Reliance can generate operative obligations, but genuine normative obligations require additional warrant", which matches part 2, and draws the same conclusion: "We must not infer that every dependency creates an entitlement to continued service."
 
 What A adds and this claim does not hold is the fourth stage. The ladder here runs from accommodation to an enforced norm, and is about what the recipient comes to expect; A's progression adds that the provider gains control over the conditions of the consumer's activity as the consumer's alternatives lapse. That step is asserted, not derived: nothing in A shows that dependence yields control rather than, say, mutual dependence. It matters because the record's accountability claim ([CLAIM-687](CLAIM-687.md)) attaches to indispensability and control, not to reliance, so it is the step that would carry reliance into answerability. A's directed claims arising from such developments are filed as relational normative standing ([TERM-210](../terms.d/TERM-210.md)). A also cites [CLAIM-1284](CLAIM-1284.md) and, in Section 16.4, gives paired histories (a service understood as temporary, and one whose provider encouraged long-term commitments) that [CLAIM-1326](CLAIM-1326.md) already covers. No change to this claim is proposed. The wording is the assistant's (Claude, in this session); adopting it is the owner's call.
+
+## Note of 2026-12-08: the reliance and legitimate-expectations literature, read for LEAD-395
+
+Three readings corroborate the claim's second part independently
+(`corroborates` written on each THEORY). Brown (THEORY-tmpuhn33) makes it
+a thesis for public administration: an expectation is legitimate only if
+the expected party, holding the decision, was responsible for creating it,
+and "A legitimate expectation can never be based on a unilateral leap of
+faith made by the expectation holder" (AM p. 22); his mode of inadvertent
+creation by past practice yields only procedural expectations, which is
+the claim's first part as law treats it. Colla (THEORY-tmpqvkna) separates
+whether an expectation is legitimate from what protection it deserves, so
+expected, relied on and owed come apart even inside the law. Faggion
+(THEORY-tmpmgdt6) separates what an induced reasonable expectation makes
+owed (care, warning, loss prevention) from what an accepted undertaking
+makes owed (performance), which is the claim's distinction between being
+relied on, being committed and owing.
+
+A's "knowingly induced reasonable reliance" is therefore, on these
+readings, a ground of notice and loss prevention, not of the conduct
+itself; the conduct is owed only with an accepted undertaking or with
+control joined to responsibility for the expectation. The assistant files
+that as CLAIM-tmp02pi0, which complements this claim. The vulnerability
+route, read only at second hand (THEORY-tmp3qprc, restating Goodin), is
+the one candidate that would approach this claim's second defeater, since
+it sets no condition on how the reliance arose; Goodin's own text remains
+unread. No status change.

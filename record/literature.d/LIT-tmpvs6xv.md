@@ -55,7 +55,7 @@ summary: >-
   second hand, with no condition on how the dependence arose.
 ---
 
-<!-- inactive-ok-file: LIT-2531 LIT-2535 THEORY-tmp3qprc — Unavailable or Proposed; Goodin's book and article, unread, and the account filed from this reading -->
+<!-- inactive-ok-file: THEORY-tmp3qprc — Proposed; the account filed from this reading -->
 
 # LIT-tmpvs6xv: Vulnerability, Moral responsibility, and Moral Obligations: the case of Industrial Action in the Medical and Allied Professions
 
