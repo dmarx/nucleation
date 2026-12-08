@@ -37,8 +37,8 @@ summary: >-
   10.7551/mitpress/5330.001.0001; vol. 2: doi
   10.7551/mitpress/5331.001.0001. In the exchange "Susan Hurley Themes"
   (ChatGPT, 2026-12-08), A1 lists it among her major works, for social
-  cognition and imitation. Unverified until read. It bears on CLAIM-329
-  (persistence by transmission, not resemblance) and QUESTION-259 (how
+  cognition and imitation. Unverified until read. It bears on [CLAIM-329](../claims.d/CLAIM-329.md)
+  (persistence by transmission, not resemblance) and [QUESTION-259](../questions.d/QUESTION-259.md) (how
   heterogeneous processes generate and reproduce organizational
   perspectives), as the mechanisms by which a practice is transmitted.
 ---
@@ -56,7 +56,7 @@ Neuroscience to Social Science, 2 vols. MIT Press. Vol. 1: doi
 ## Standing in the record
 
 Deferred, pending the owner's choice of which to read. Unread, it grounds
-nothing. It bears on CLAIM-329 (persistence by transmission, not
-resemblance) and QUESTION-259 (how heterogeneous processes generate and
+nothing. It bears on [CLAIM-329](../claims.d/CLAIM-329.md) (persistence by transmission, not
+resemblance) and [QUESTION-259](../questions.d/QUESTION-259.md) (how heterogeneous processes generate and
 reproduce organizational perspectives), as the mechanisms by which a
 practice is transmitted.

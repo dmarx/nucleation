@@ -42,8 +42,8 @@ summary: >-
   Philosophy of Science Part A 59, 11-21,
   doi:10.1016/j.shpsa.2016.05.002. A4 (§6) lists it, without authors, as
   a refinement of intervention-based criteria for demarcating cognitive
-  systems. Unverified until read. It bears on THEORY-1288, that mutual
-  manipulability is unsatisfiable (LIT-1934), and on QUESTION-598.
+  systems. Unverified until read. It bears on [THEORY-1288](../theory.d/THEORY-1288.md), that mutual
+  manipulability is unsatisfiable ([LIT-1934](LIT-1934.md)), and on [QUESTION-598](../questions.d/QUESTION-598.md).
 ---
 
 
@@ -60,5 +60,5 @@ Dingmar van Eck and Huib Looren de Jong (2016), Studies in History and Philosoph
 Deferred, pending the owner's choice of which to read. Unread, it grounds
 nothing. A4 (§6) lists it, without authors, as a refinement of
 intervention-based criteria for demarcating cognitive systems. It bears on
-THEORY-1288, that mutual manipulability is unsatisfiable (LIT-1934), and on
-QUESTION-598.
+[THEORY-1288](../theory.d/THEORY-1288.md), that mutual manipulability is unsatisfiable ([LIT-1934](LIT-1934.md)), and on
+[QUESTION-598](../questions.d/QUESTION-598.md).

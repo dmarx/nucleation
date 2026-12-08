@@ -29,9 +29,9 @@ summary: >-
   (ChatGPT, 2026-12-08): said to develop arguments related to Downey's,
   bringing comparative animal cognition, and lateralized brains, into the
   question of how experience is integrated. Unverified until read. It bears
-  on QUESTION-254 and on the dissociation of anatomical, dynamical,
+  on [QUESTION-254](../questions.d/QUESTION-254.md) and on the dissociation of anatomical, dynamical,
   behavioural, agential and phenomenal unity that the exchange ties to
-  TERM-072.
+  [TERM-072](../terms.d/TERM-072.md).
 ---
 
 # LIT-tmpduyb1: Integration, lateralization, and animal experience
@@ -48,6 +48,6 @@ Deferred, pending the owner's choice of which to read; unread, it grounds
 nothing. Named in A3, tenth in its priority queue of the exchange "Susan
 Hurley Themes": said to develop arguments related to Downey's, bringing
 comparative animal cognition, and lateralized brains, into the question of
-how experience is integrated. It bears on QUESTION-254 and on the
+how experience is integrated. It bears on [QUESTION-254](../questions.d/QUESTION-254.md) and on the
 dissociation of anatomical, dynamical, behavioural, agential and phenomenal
-unity that the exchange ties to TERM-072.
+unity that the exchange ties to [TERM-072](../terms.d/TERM-072.md).

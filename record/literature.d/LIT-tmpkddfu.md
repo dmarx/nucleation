@@ -32,9 +32,9 @@ summary: >-
   rational, arguing that the advantages of cooperation and coordination do
   not require transforming the unit of agency; the exchange offers it as a
   potential defeater for strong distributed-agency hypotheses. Unverified
-  until read. It bears, as a possible objection, on CLAIM-030 and
-  QUESTION-260, and beside the held team-reasoning work LIT-1698 (Sugden)
-  and THEORY-1630.
+  until read. It bears, as a possible objection, on [CLAIM-030](../claims.d/CLAIM-030.md) and
+  [QUESTION-260](../questions.d/QUESTION-260.md), and beside the held team-reasoning work [LIT-1698](LIT-1698.md) (Sugden)
+  and [THEORY-1630](../theory.d/THEORY-1630.md).
 ---
 
 # LIT-tmpkddfu: Why should we team reason?
@@ -54,5 +54,5 @@ argument that becoming part of a collective unit of agency is rational,
 arguing that the advantages of cooperation and coordination do not require
 transforming the unit of agency; the exchange offers it as a potential
 defeater for strong distributed-agency hypotheses. It bears, as a possible
-objection, on CLAIM-030 and QUESTION-260, and beside the held team-reasoning
-work LIT-1698 (Sugden) and THEORY-1630.
+objection, on [CLAIM-030](../claims.d/CLAIM-030.md) and [QUESTION-260](../questions.d/QUESTION-260.md), and beside the held team-reasoning
+work [LIT-1698](LIT-1698.md) (Sugden) and [THEORY-1630](../theory.d/THEORY-1630.md).

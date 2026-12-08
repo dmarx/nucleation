@@ -33,11 +33,11 @@ says Hurley's "might help explain not just how an agent is constituted, but
 why participating in the constitution of a particular agent might be
 rational for its constituents." A2 §5 (L349–353) adds that rational
 participation does not need a collective agent, so that Hurley's work "may
-help sharpen CLAIM-418 rather than simply support a strong conception of
+help sharpen [CLAIM-418](../claims.d/CLAIM-418.md) rather than simply support a strong conception of
 collective agency."
 
-The record holds that a perspective does not make an agent (CLAIM-418)
-and holds readings on team reasoning (THEORY-1630, THEORY-2123; LIT-1698),
+The record holds that a perspective does not make an agent ([CLAIM-418](../claims.d/CLAIM-418.md))
+and holds readings on team reasoning ([THEORY-1630](../theory.d/THEORY-1630.md), [THEORY-2123](../theory.d/THEORY-2123.md); [LIT-1698](../literature.d/LIT-1698.md)),
 but no entry asks when taking part is rational for the part, or whether
 that answer turns on the whole being an agent. An answer says for which
 units, and by which standard of rationality, participation is rational,
@@ -49,12 +49,12 @@ step at which it does.
 Reading Hurley 2003 ("The Limits of Individualism Are Not the Limits of
 Rationality") and 2005 ("Rational Agency, Cooperation and Mind-reading"),
 Petersson 2017 and Browne 2018, all registered Deferred in the same
-filing; and the matched-outcome contrast of LEAD-tmp2s146.
+filing; and the matched-outcome contrast of [LEAD-tmp2s146](../leads.d/LEAD-tmp2s146.md).
 
 ## Gap filled
 
 A does not say which standard of rationality is meant. Team-reasoning
-accounts (THEORY-1630) make participation rational from the team's point of
+accounts ([THEORY-1630](../theory.d/THEORY-1630.md)) make participation rational from the team's point of
 view once the agent reasons as a member, which leaves open whether it is
 rational to become one; Browne (as A describes her, unread) denies that
 the second needs a collective agent. The question is put so that it covers

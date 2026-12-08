@@ -46,11 +46,11 @@ summary: >-
   and David M. Kaplan (2022), Frontiers in Psychology 13, 1043747,
   doi:10.3389/fpsyg.2022.1043747. A4 (§6) lists it, without authors, as
   a defence of intervention-based criteria against later objections.
-  Unverified until read. It answers the objection THEORY-1288 reports,
-  that mutual manipulability is unsatisfiable (LIT-1934, LIT-1939,
-  LIT-1924), as Krickel's LIT-1925 also tries to; with Kaplan's 2012
+  Unverified until read. It answers the objection [THEORY-1288](../theory.d/THEORY-1288.md) reports,
+  that mutual manipulability is unsatisfiable ([LIT-1934](LIT-1934.md), [LIT-1939](LIT-1939.md),
+  [LIT-1924](LIT-1924.md)), as Krickel's [LIT-1925](LIT-1925.md) also tries to; with Kaplan's 2012
   paper, by one of the same authors, it is the defending side of that
-  exchange. It bears on QUESTION-598.
+  exchange. It bears on [QUESTION-598](../questions.d/QUESTION-598.md).
 ---
 
 
@@ -67,7 +67,7 @@ Alexander James Gillett, Christopher J. Whyte, Christopher L. Hewitson and David
 Deferred, pending the owner's choice of which to read. Unread, it grounds
 nothing. A4 (§6) lists it, without authors, as a defence of
 intervention-based criteria against later objections. It answers the
-objection THEORY-1288 reports, that mutual manipulability is unsatisfiable
-(LIT-1934, LIT-1939, LIT-1924), as Krickel's LIT-1925 also tries to; with
+objection [THEORY-1288](../theory.d/THEORY-1288.md) reports, that mutual manipulability is unsatisfiable
+([LIT-1934](LIT-1934.md), [LIT-1939](LIT-1939.md), [LIT-1924](LIT-1924.md)), as Krickel's [LIT-1925](LIT-1925.md) also tries to; with
 Kaplan's 2012 paper, by one of the same authors, it is the defending side of
-that exchange. It bears on QUESTION-598.
+that exchange. It bears on [QUESTION-598](../questions.d/QUESTION-598.md).

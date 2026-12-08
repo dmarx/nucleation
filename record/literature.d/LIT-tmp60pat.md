@@ -32,10 +32,10 @@ summary: >-
   attunement to an environment can be constitutive of present conscious
   experience, not merely its antecedent causes (diachronic constitution);
   the exchange adds that Kiverstein had begun collaborating with Hurley
-  shortly before her death. Unverified until read. It bears on CLAIM-329
-  (persistence by transmission, not resemblance), CLAIM-417 (organizational
-  perspectives explain the self), QUESTION-118 and QUESTION-264, and on the
-  constitution-versus-causation readings THEORY-1288 and THEORY-1291.
+  shortly before her death. Unverified until read. It bears on [CLAIM-329](../claims.d/CLAIM-329.md)
+  (persistence by transmission, not resemblance), [CLAIM-417](../claims.d/CLAIM-417.md) (organizational
+  perspectives explain the self), [QUESTION-118](../questions.d/QUESTION-118.md) and [QUESTION-264](../questions.d/QUESTION-264.md), and on the
+  constitution-versus-causation readings [THEORY-1288](../theory.d/THEORY-1288.md) and [THEORY-1291](../theory.d/THEORY-1291.md).
 ---
 
 <!-- inactive-ok-file: CLAIM-417 — Proposed, cited as an entry the work bears on -->
@@ -58,7 +58,7 @@ and to argue that historical processes of attunement to an environment can
 be constitutive of present conscious experience, not merely its antecedent
 causes (diachronic constitution); the exchange adds that Kiverstein had
 begun collaborating with Hurley shortly before her death. It bears on
-CLAIM-329 (persistence by transmission, not resemblance), CLAIM-417
-(organizational perspectives explain the self), QUESTION-118 and
-QUESTION-264, and on the constitution-versus-causation readings THEORY-1288
-and THEORY-1291.
+[CLAIM-329](../claims.d/CLAIM-329.md) (persistence by transmission, not resemblance), [CLAIM-417](../claims.d/CLAIM-417.md)
+(organizational perspectives explain the self), [QUESTION-118](../questions.d/QUESTION-118.md) and
+[QUESTION-264](../questions.d/QUESTION-264.md), and on the constitution-versus-causation readings [THEORY-1288](../theory.d/THEORY-1288.md)
+and [THEORY-1291](../theory.d/THEORY-1291.md).

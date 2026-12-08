@@ -33,7 +33,7 @@ summary: >-
   In the exchange "Susan Hurley Themes" (ChatGPT, 2026-12-08), A1 lists it
   among her major works for brain-body-environment relationships; A2 for
   "organizational invariance across physical realizations". Unverified
-  until read. It bears on TERM-072 and QUESTION-254, on whether what fixes
+  until read. It bears on [TERM-072](../terms.d/TERM-072.md) and [QUESTION-254](../questions.d/QUESTION-254.md), on whether what fixes
   a perspective's character is its organization or its realizer.
 ---
 
@@ -48,5 +48,5 @@ Susan Hurley and Alva Noë (2003). Biology and Philosophy 18(1): 131-168.
 ## Standing in the record
 
 Deferred, pending the owner's choice of which to read. Unread, it grounds
-nothing. It bears on TERM-072 and QUESTION-254, on whether what fixes a
+nothing. It bears on [TERM-072](../terms.d/TERM-072.md) and [QUESTION-254](../questions.d/QUESTION-254.md), on whether what fixes a
 perspective's character is its organization or its realizer.

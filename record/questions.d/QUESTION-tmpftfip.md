@@ -15,7 +15,7 @@ summary: >-
   A2 §4 of the exchange "Susan Hurley Themes" (ChatGPT, 2026-12-08), from Hurley's Shared Circuits Model as A describes it
   (unread: control, mirroring and simulation as shared mechanisms of acting
   and of understanding others). The record's term for a perspective one
-  system represents is TERM-072's second sense; no entry asks where the
+  system represents is [TERM-072](../terms.d/TERM-072.md)'s second sense; no entry asks where the
   capacity comes from. The wording is A's (ChatGPT, at A2 of the exchange "Susan Hurley Themes"); adopting it is the owner's call.
 ---
 
@@ -30,8 +30,8 @@ one's own action, imitation, mindreading and deliberation "draw upon
 overlapping underlying mechanisms of control, mirroring, and simulation".
 
 The record distinguishes an organizational perspective from a represented
-one (TERM-072) and has reflexive governance as a capacity some
-organizations have (CLAIM-424). It does not ask whether representing
+one ([TERM-072](../terms.d/TERM-072.md)) and has reflexive governance as a capacity some
+organizations have ([CLAIM-424](../claims.d/CLAIM-424.md)). It does not ask whether representing
 another's perspective is built from the machinery of regulating one's own.
 
 ## Gap filled
@@ -42,5 +42,5 @@ regulate oneself. The constitutive one: modelling another *is* running
 one's own regulator offline on another's inputs. They come apart: a system
 could acquire both capacities independently and later share mechanisms, or
 share them from the start. An answer says which reading it addresses.
-CLAIM-528 bears on the constitutive reading: interventions can show that
+[CLAIM-528](../claims.d/CLAIM-528.md) bears on the constitutive reading: interventions can show that
 the mechanism is used, not that the capacity consists in it. The wording is the assistant's (Claude, in this session).

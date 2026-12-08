@@ -37,7 +37,7 @@ summary: >-
   Themes" (ChatGPT, 2026-12-08), A3 names it with A Drive to Survive as
   Nave's recent work on the organizational conditions of living systems,
   against explaining agency and purpose by control. Unverified until read.
-  It bears on CLAIM-418, CLAIM-424 and QUESTION-260, and on LIT-566
+  It bears on [CLAIM-418](../claims.d/CLAIM-418.md), [CLAIM-424](../claims.d/CLAIM-424.md) and [QUESTION-260](../questions.d/QUESTION-260.md), and on [LIT-566](LIT-566.md)
   (defining agency), the enactive account it would revisit.
 ---
 
@@ -52,5 +52,5 @@ Kathryn Nave (2026). Adaptive Behavior.
 ## Standing in the record
 
 Deferred, pending the owner's choice of which to read. Unread, it grounds
-nothing. It bears on CLAIM-418, CLAIM-424 and QUESTION-260, and on LIT-566
+nothing. It bears on [CLAIM-418](../claims.d/CLAIM-418.md), [CLAIM-424](../claims.d/CLAIM-424.md) and [QUESTION-260](../questions.d/QUESTION-260.md), and on [LIT-566](LIT-566.md)
 (defining agency), the enactive account it would revisit.

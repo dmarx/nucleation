@@ -40,9 +40,9 @@ summary: >-
   Cognition 70, 1-10, doi:10.1016/j.concog.2019.02.001. A4 (§6) lists
   it, without authors, as explicitly building on Hurley to challenge the
   conventional boundary between causation and constitution. Unverified
-  until read. It bears on QUESTION-598, whether interventions can tell
+  until read. It bears on [QUESTION-598](../questions.d/QUESTION-598.md), whether interventions can tell
   constitution from causation, by answering it diachronically, and sits
-  beside participatory sense-making (LIT-571, read in NOTE-456).
+  beside participatory sense-making ([LIT-571](LIT-571.md), read in [NOTE-456](../notes.d/NOTE-456.md)).
 ---
 
 
@@ -59,6 +59,6 @@ Alan Jurgens and Michael D. Kirchhoff (2019), Consciousness and Cognition 70, 1-
 Deferred, pending the owner's choice of which to read. Unread, it grounds
 nothing. A4 (§6) lists it, without authors, as explicitly building on Hurley
 to challenge the conventional boundary between causation and constitution.
-It bears on QUESTION-598, whether interventions can tell constitution from
+It bears on [QUESTION-598](../questions.d/QUESTION-598.md), whether interventions can tell constitution from
 causation, by answering it diachronically, and sits beside participatory
-sense-making (LIT-571, read in NOTE-456).
+sense-making ([LIT-571](LIT-571.md), read in [NOTE-456](../notes.d/NOTE-456.md)).

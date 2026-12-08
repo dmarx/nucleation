@@ -33,10 +33,10 @@ summary: >-
   that influential theories of collective intentionality fail to capture the
   transformation of agency team reasoning requires: adopting a collective
   perspective changes the mode of intending, not only the content of an
-  individual's intentions. Unverified until read. It bears on CLAIM-030 (a
-  whole's intention is not its members' expectation), CLAIM-418,
-  QUESTION-260 and QUESTION-264, and beside the held team-reasoning work
-  LIT-1698 (Sugden) and THEORY-1630.
+  individual's intentions. Unverified until read. It bears on [CLAIM-030](../claims.d/CLAIM-030.md) (a
+  whole's intention is not its members' expectation), [CLAIM-418](../claims.d/CLAIM-418.md),
+  [QUESTION-260](../questions.d/QUESTION-260.md) and [QUESTION-264](../questions.d/QUESTION-264.md), and beside the held team-reasoning work
+  [LIT-1698](LIT-1698.md) (Sugden) and [THEORY-1630](../theory.d/THEORY-1630.md).
 ---
 
 # LIT-tmp3t2la: Team Reasoning and Collective Intentionality
@@ -56,6 +56,6 @@ individualistic rationality and to argue that influential theories of
 collective intentionality fail to capture the transformation of agency team
 reasoning requires: adopting a collective perspective changes the mode of
 intending, not only the content of an individual's intentions. It bears on
-CLAIM-030 (a whole's intention is not its members' expectation), CLAIM-418,
-QUESTION-260 and QUESTION-264, and beside the held team-reasoning work
-LIT-1698 (Sugden) and THEORY-1630.
+[CLAIM-030](../claims.d/CLAIM-030.md) (a whole's intention is not its members' expectation), [CLAIM-418](../claims.d/CLAIM-418.md),
+[QUESTION-260](../questions.d/QUESTION-260.md) and [QUESTION-264](../questions.d/QUESTION-264.md), and beside the held team-reasoning work
+[LIT-1698](LIT-1698.md) (Sugden) and [THEORY-1630](../theory.d/THEORY-1630.md).

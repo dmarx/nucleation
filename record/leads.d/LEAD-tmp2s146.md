@@ -25,7 +25,7 @@ summary: >-
   explanatory work is being done by positing an additional agent at the
   collective level? That is precisely the sort of matched-outcome contrast I
   would want the record to investigate." The record uses matched
-  trajectories against rival accounts of the self (ARG-025), not against
+  trajectories against rival accounts of the self ([ARG-025](../arguments.d/ARG-025.md)), not against
   group agency. The wording is A's (ChatGPT, at A3); the design note is the
   assistant's (Claude, in this session).
 ---
@@ -44,7 +44,7 @@ reply.
 ## Gap filled
 
 Equal outcomes alone cannot do the work A asks of them: if the outcomes are
-matched, nothing in them tells the two apart. ARG-025's design, which this
+matched, nothing in them tells the two apart. [ARG-025](../arguments.d/ARG-025.md)'s design, which this
 would follow, matches trajectories and then looks for different responses
 to the same intervention. The contrast needs that second step: an
 intervention (removing a member, changing the decision procedure, changing

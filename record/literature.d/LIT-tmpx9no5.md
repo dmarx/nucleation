@@ -31,7 +31,7 @@ summary: >-
   A4 of the exchange "Susan Hurley Themes" (ChatGPT, 2026-12-08): said to
   treat institutions and social practices as constituents of cognitive
   activity, not only external constraints on individual decision-making.
-  Unverified until read. It bears on QUESTION-259 and QUESTION-264, and on
+  Unverified until read. It bears on [QUESTION-259](../questions.d/QUESTION-259.md) and [QUESTION-264](../questions.d/QUESTION-264.md), and on
   the distributed-agency line's question of where a cognitive organization's
   boundary falls.
 ---
@@ -50,5 +50,5 @@ Deferred, pending the owner's choice of which to read; unread, it grounds
 nothing. Named in A4 of the exchange "Susan Hurley Themes": said to treat
 institutions and social practices as constituents of cognitive activity, not
 only external constraints on individual decision-making. It bears on
-QUESTION-259 and QUESTION-264, and on the distributed-agency line's question
+[QUESTION-259](../questions.d/QUESTION-259.md) and [QUESTION-264](../questions.d/QUESTION-264.md), and on the distributed-agency line's question
 of where a cognitive organization's boundary falls.

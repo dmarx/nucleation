@@ -49,9 +49,9 @@ summary: >-
   it treats affect as organized through configurations of people,
   material environments, practices and relationships, and offers it to
   the record's line on organizational affect. Unverified until read. It
-  bears on QUESTION-259, on how heterogeneous processes generate and
+  bears on [QUESTION-259](../questions.d/QUESTION-259.md), on how heterogeneous processes generate and
   reproduce organizational perspectives, an arrangement being one such
-  configuration, and on TERM-072, perspective.
+  configuration, and on [TERM-072](../terms.d/TERM-072.md), perspective.
 ---
 
 # LIT-tmpe8dxl: Affective Arrangements
@@ -67,7 +67,7 @@ Jan Slaby, Rainer Mühlhoff and Philipp Wüschner (2017; issue 2019), Emotion Re
 Deferred, pending the owner's choice of which to read. Unread, it grounds
 nothing. A4 (§4) says it treats affect as organized through configurations
 of people, material environments, practices and relationships, and offers it
-to the record's line on organizational affect. It bears on QUESTION-259, on
+to the record's line on organizational affect. It bears on [QUESTION-259](../questions.d/QUESTION-259.md), on
 how heterogeneous processes generate and reproduce organizational
-perspectives, an arrangement being one such configuration, and on TERM-072,
+perspectives, an arrangement being one such configuration, and on [TERM-072](../terms.d/TERM-072.md),
 perspective.

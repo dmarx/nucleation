@@ -40,11 +40,11 @@ summary: >-
   on agency, that perception and agency co-emerge from interconnected
   capacities for sensorimotor control, and that causal and constitutive
   interdependence must be distinguished even when explaining the same
-  phenomena. Unverified until read. It bears on TERM-072 (perspective),
-  CLAIM-418 (a perspective does not make an agent), QUESTION-259 and
-  QUESTION-260, and, through the causal-constitutive distinction, on the
-  record's mutual-manipulability readings THEORY-1288 and THEORY-1291; the
-  held LIT-1356 is Ward's later "What Is Enactivism?".
+  phenomena. Unverified until read. It bears on [TERM-072](../terms.d/TERM-072.md) (perspective),
+  [CLAIM-418](../claims.d/CLAIM-418.md) (a perspective does not make an agent), [QUESTION-259](../questions.d/QUESTION-259.md) and
+  [QUESTION-260](../questions.d/QUESTION-260.md), and, through the causal-constitutive distinction, on the
+  record's mutual-manipulability readings [THEORY-1288](../theory.d/THEORY-1288.md) and [THEORY-1291](../theory.d/THEORY-1291.md); the
+  held [LIT-1356](LIT-1356.md) is Ward's later "What Is Enactivism?".
 ---
 
 <!-- inactive-ok-file: THEORY-1291 — Proposed, cited as an entry the work bears on -->
@@ -67,7 +67,7 @@ unity of conscious perception depends constitutively on agency, that
 perception and agency co-emerge from interconnected capacities for
 sensorimotor control, and that causal and constitutive interdependence must
 be distinguished even when explaining the same phenomena. It bears on
-TERM-072 (perspective), CLAIM-418 (a perspective does not make an agent),
-QUESTION-259 and QUESTION-260, and, through the causal-constitutive
-distinction, on the record's mutual-manipulability readings THEORY-1288 and
-THEORY-1291; the held LIT-1356 is Ward's later "What Is Enactivism?".
+[TERM-072](../terms.d/TERM-072.md) (perspective), [CLAIM-418](../claims.d/CLAIM-418.md) (a perspective does not make an agent),
+[QUESTION-259](../questions.d/QUESTION-259.md) and [QUESTION-260](../questions.d/QUESTION-260.md), and, through the causal-constitutive
+distinction, on the record's mutual-manipulability readings [THEORY-1288](../theory.d/THEORY-1288.md) and
+[THEORY-1291](../theory.d/THEORY-1291.md); the held [LIT-1356](LIT-1356.md) is Ward's later "What Is Enactivism?".

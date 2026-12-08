@@ -36,8 +36,8 @@ summary: >-
   Binding, Integration, and Dissociation, Oxford University Press, pp.
   72-92. In the exchange "Susan Hurley Themes" (ChatGPT, 2026-12-08), A2
   ranks it as a shorter route into her account of conscious unity than
-  Consciousness in Action. Unverified until read. It bears on TERM-072,
-  QUESTION-254 and QUESTION-259, on when dynamical organization
+  Consciousness in Action. Unverified until read. It bears on [TERM-072](../terms.d/TERM-072.md),
+  [QUESTION-254](../questions.d/QUESTION-254.md) and [QUESTION-259](../questions.d/QUESTION-259.md), on when dynamical organization
   constitutes phenomenal unity.
 ---
 
@@ -53,5 +53,5 @@ Binding, Integration, and Dissociation, Oxford University Press, pp. 72-92.
 ## Standing in the record
 
 Deferred, pending the owner's choice of which to read. Unread, it grounds
-nothing. It bears on TERM-072, QUESTION-254 and QUESTION-259, on when
+nothing. It bears on [TERM-072](../terms.d/TERM-072.md), [QUESTION-254](../questions.d/QUESTION-254.md) and [QUESTION-259](../questions.d/QUESTION-259.md), on when
 dynamical organization constitutes phenomenal unity.

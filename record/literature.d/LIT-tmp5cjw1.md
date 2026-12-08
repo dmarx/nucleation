@@ -34,8 +34,8 @@ summary: >-
   Perspectives, Palgrave Macmillan, pp. 200-215. In the exchange "Susan
   Hurley Themes" (ChatGPT, 2026-12-08), A2 ranks it third, for connecting
   collective agency with cognitive mechanisms. Unverified until read. It
-  bears on CLAIM-418, QUESTION-260 and the team-reasoning readings
-  LIT-1698 and THEORY-1630.
+  bears on [CLAIM-418](../claims.d/CLAIM-418.md), [QUESTION-260](../questions.d/QUESTION-260.md) and the team-reasoning readings
+  [LIT-1698](LIT-1698.md) and [THEORY-1630](../theory.d/THEORY-1630.md).
 ---
 
 # LIT-tmp5cjw1: Rational Agency, Cooperation and Mind-reading
@@ -50,5 +50,5 @@ Perspectives, Palgrave Macmillan, pp. 200-215.
 ## Standing in the record
 
 Deferred, pending the owner's choice of which to read. Unread, it grounds
-nothing. It bears on CLAIM-418, QUESTION-260 and the team-reasoning readings
-LIT-1698 and THEORY-1630.
+nothing. It bears on [CLAIM-418](../claims.d/CLAIM-418.md), [QUESTION-260](../questions.d/QUESTION-260.md) and the team-reasoning readings
+[LIT-1698](LIT-1698.md) and [THEORY-1630](../theory.d/THEORY-1630.md).

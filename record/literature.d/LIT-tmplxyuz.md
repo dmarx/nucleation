@@ -47,9 +47,9 @@ summary: >-
   doi:10.1093/bjps/axx041. A4 (§6) lists it, without authors, as a
   critique of circular definitions and experimental confounds in
   interactionist theories of social cognition. Unverified until read. It
-  is a critic of participatory sense-making (LIT-571, read in NOTE-456)
+  is a critic of participatory sense-making ([LIT-571](LIT-571.md), read in [NOTE-456](../notes.d/NOTE-456.md))
   and of De Jaegher, Di Paolo and Gallagher's claim that interaction can
-  constitute social cognition, and bears on QUESTION-598.
+  constitute social cognition, and bears on [QUESTION-598](../questions.d/QUESTION-598.md).
 ---
 
 
@@ -66,6 +66,6 @@ Julius Schönherr and Evan Westra (2017; issue 2019), The British Journal for th
 Deferred, pending the owner's choice of which to read. Unread, it grounds
 nothing. A4 (§6) lists it, without authors, as a critique of circular
 definitions and experimental confounds in interactionist theories of social
-cognition. It is a critic of participatory sense-making (LIT-571, read in
-NOTE-456) and of De Jaegher, Di Paolo and Gallagher's claim that interaction
-can constitute social cognition, and bears on QUESTION-598.
+cognition. It is a critic of participatory sense-making ([LIT-571](LIT-571.md), read in
+[NOTE-456](../notes.d/NOTE-456.md)) and of De Jaegher, Di Paolo and Gallagher's claim that interaction
+can constitute social cognition, and bears on [QUESTION-598](../questions.d/QUESTION-598.md).

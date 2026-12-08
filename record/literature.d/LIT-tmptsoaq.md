@@ -37,8 +37,8 @@ summary: >-
   social practice in one framework, on which interactions become partly
   autonomous from their participants, meaning arises in interaction, and
   social practices reproduce their own conditions of existence. Unverified
-  until read. It extends LIT-571 (participatory sense-making) and LIT-566,
-  and bears on QUESTION-259, CLAIM-329 and QUESTION-264 (when the
+  until read. It extends [LIT-571](LIT-571.md) (participatory sense-making) and [LIT-566](LIT-566.md),
+  and bears on [QUESTION-259](../questions.d/QUESTION-259.md), [CLAIM-329](../claims.d/CLAIM-329.md) and [QUESTION-264](../questions.d/QUESTION-264.md) (when the
   organizations of significance, action and persistence coincide or
   diverge).
 ---
@@ -55,6 +55,6 @@ Press.
 ## Standing in the record
 
 Deferred, pending the owner's choice of which to read. Unread, it grounds
-nothing. It extends LIT-571 (participatory sense-making) and LIT-566, and
-bears on QUESTION-259, CLAIM-329 and QUESTION-264 (when the organizations of
+nothing. It extends [LIT-571](LIT-571.md) (participatory sense-making) and [LIT-566](LIT-566.md), and
+bears on [QUESTION-259](../questions.d/QUESTION-259.md), [CLAIM-329](../claims.d/CLAIM-329.md) and [QUESTION-264](../questions.d/QUESTION-264.md) (when the organizations of
 significance, action and persistence coincide or diverge).

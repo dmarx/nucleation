@@ -24,7 +24,7 @@ summary: >-
   owner's U4: "whether we can use interventions to discriminate among"
   processes that influence, enable, realize, reproduce and govern a
   perspective, with the mutual-manipulability literature as the means.
-  CLAIM-528 (Active) says interventions cannot show realization at a time,
+  [CLAIM-528](../claims.d/CLAIM-528.md) (Active) says interventions cannot show realization at a time,
   so the lead covers the other four and says why. The wording of the five
   roles is A's (ChatGPT, at A4); the scoping is the assistant's (Claude, in
   this session).
@@ -45,18 +45,18 @@ the process and which change in the perspective would show it: influence
 (a change in what is significant, the organization unchanged), enabling (a
 precondition whose removal stops the perspective without changing how it
 works while present), reproduction (a change that shows up in the
-perspective's later states and not its present ones, CLAIM-329's
+perspective's later states and not its present ones, [CLAIM-329](../claims.d/CLAIM-329.md)'s
 transmission), and governance (a change in how the perspective revises
-itself, CLAIM-424).
+itself, [CLAIM-424](../claims.d/CLAIM-424.md)).
 
 ## Gap filled: why not "realize"
 
-A does not engage the record's CLAIM-528, which holds that interventions
+A does not engage the record's [CLAIM-528](../claims.d/CLAIM-528.md), which holds that interventions
 show production over time and not constitution at a time: every
 intervention on a whole that consists in its parts also changes some part
-along another path. QUESTION-598 is Answered on the same point, and the
-literature A cites is held in part (LIT-832, LIT-1925, LIT-1930, LIT-1931,
-LIT-1933, LIT-1938, mostly Unfetched or Unavailable). So realization is left
-out of the design, and an answer that needs it goes by QUESTION-tmpm1lkd's
-route or CLAIM-528's own defeater. The wording of this section is the
+along another path. [QUESTION-598](../questions.d/QUESTION-598.md) is Answered on the same point, and the
+literature A cites is held in part ([LIT-832](../literature.d/LIT-832.md), [LIT-1925](../literature.d/LIT-1925.md), [LIT-1930](../literature.d/LIT-1930.md), [LIT-1931](../literature.d/LIT-1931.md),
+[LIT-1933](../literature.d/LIT-1933.md), [LIT-1938](../literature.d/LIT-1938.md), mostly Unfetched or Unavailable). So realization is left
+out of the design, and an answer that needs it goes by [QUESTION-tmpm1lkd](../questions.d/QUESTION-tmpm1lkd.md)'s
+route or [CLAIM-528](../claims.d/CLAIM-528.md)'s own defeater. The wording of this section is the
 assistant's (Claude, in this session).

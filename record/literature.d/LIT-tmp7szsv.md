@@ -42,8 +42,8 @@ summary: >-
   distinguishes contextual, enabling and constitutive roles in
   explanation, against the danger of treating causal interdependence as
   evidence of constitution. Unverified until read. It sits beside
-  participatory sense-making (LIT-571, read in NOTE-456), by two of the
-  same authors, and bears on QUESTION-598, whether interventions can
+  participatory sense-making ([LIT-571](LIT-571.md), read in [NOTE-456](../notes.d/NOTE-456.md)), by two of the
+  same authors, and bears on [QUESTION-598](../questions.d/QUESTION-598.md), whether interventions can
   tell a part's constituting a whole's behaviour from its causing it.
 ---
 
@@ -62,7 +62,7 @@ Deferred, pending the owner's choice of which to read. Unread, it grounds
 nothing. A4 (§6, "Distinguishing constitution from causal influence") says
 it distinguishes contextual, enabling and constitutive roles in explanation,
 against the danger of treating causal interdependence as evidence of
-constitution. It sits beside participatory sense-making (LIT-571, read in
-NOTE-456), by two of the same authors, and bears on QUESTION-598, whether
+constitution. It sits beside participatory sense-making ([LIT-571](LIT-571.md), read in
+[NOTE-456](../notes.d/NOTE-456.md)), by two of the same authors, and bears on [QUESTION-598](../questions.d/QUESTION-598.md), whether
 interventions can tell a part's constituting a whole's behaviour from its
 causing it.

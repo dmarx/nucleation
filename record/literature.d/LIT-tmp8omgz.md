@@ -38,8 +38,8 @@ summary: >-
   rational agency; A2 ranks it first among the works to register, for
   cross-scale rationality and the parallel between the organization of
   persons and of institutions. Unverified until read. It bears on
-  CLAIM-030 (whole's intention is not members' expectation), CLAIM-418 (a
-  perspective does not make an agent) and QUESTION-260 (when a perspective
+  [CLAIM-030](../claims.d/CLAIM-030.md) (whole's intention is not members' expectation), [CLAIM-418](../claims.d/CLAIM-418.md) (a
+  perspective does not make an agent) and [QUESTION-260](../questions.d/QUESTION-260.md) (when a perspective
   is constitutive of an agent).
 ---
 
@@ -55,6 +55,6 @@ University Press.
 ## Standing in the record
 
 Deferred, pending the owner's choice of which to read. Unread, it grounds
-nothing. It bears on CLAIM-030 (whole's intention is not members'
-expectation), CLAIM-418 (a perspective does not make an agent) and
-QUESTION-260 (when a perspective is constitutive of an agent).
+nothing. It bears on [CLAIM-030](../claims.d/CLAIM-030.md) (whole's intention is not members'
+expectation), [CLAIM-418](../claims.d/CLAIM-418.md) (a perspective does not make an agent) and
+[QUESTION-260](../questions.d/QUESTION-260.md) (when a perspective is constitutive of an agent).

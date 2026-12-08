@@ -34,8 +34,8 @@ summary: >-
   groups can satisfy enactive criteria for minimal agency without being
   intentional or morally responsible agents, bringing together
   organizational closure, power, normativity and social ontology. Unverified
-  until read. It bears on CLAIM-388, CLAIM-418 and QUESTION-260, on a graded
-  taxonomy of organizational agency, and beside the held LIT-566.
+  until read. It bears on [CLAIM-388](../claims.d/CLAIM-388.md), [CLAIM-418](../claims.d/CLAIM-418.md) and [QUESTION-260](../questions.d/QUESTION-260.md), on a graded
+  taxonomy of organizational agency, and beside the held [LIT-566](LIT-566.md).
 ---
 
 # LIT-tmpli34g: Minimal Group Agency: A Bio-Social Ontology
@@ -53,6 +53,6 @@ nothing. Named in A4 (by title) and in the owner's list at U5 (naming Joshua
 Rust) of the exchange "Susan Hurley Themes": said to ask whether groups can
 satisfy enactive criteria for minimal agency without being intentional or
 morally responsible agents, bringing together organizational closure, power,
-normativity and social ontology. It bears on CLAIM-388, CLAIM-418 and
-QUESTION-260, on a graded taxonomy of organizational agency, and beside the
-held LIT-566.
+normativity and social ontology. It bears on [CLAIM-388](../claims.d/CLAIM-388.md), [CLAIM-418](../claims.d/CLAIM-418.md) and
+[QUESTION-260](../questions.d/QUESTION-260.md), on a graded taxonomy of organizational agency, and beside the
+held [LIT-566](LIT-566.md).

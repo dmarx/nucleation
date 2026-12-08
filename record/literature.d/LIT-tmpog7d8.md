@@ -50,12 +50,12 @@ summary: >-
   structures, and that it confronts a limit of structuralist ontology:
   if structure constitutes a group's identity, how can the group change
   its structure and stay itself. A4 says it bears directly on
-  QUESTION-118 and CLAIM-329. Unverified until read. It bears on
-  QUESTION-118, on what must stay causally continuous when a collective
-  replaces all its members, and on CLAIM-329, persistence by
+  [QUESTION-118](../questions.d/QUESTION-118.md) and [CLAIM-329](../claims.d/CLAIM-329.md). Unverified until read. It bears on
+  [QUESTION-118](../questions.d/QUESTION-118.md), on what must stay causally continuous when a collective
+  replaces all its members, and on [CLAIM-329](../claims.d/CLAIM-329.md), persistence by
   transmission, not resemblance. It is a structuralist answer to the
-  problem Ritchie's structuralism (LIT-486, read in NOTE-389) leaves
-  open, and sits beside Thompson on groups across turnover (LIT-2520).
+  problem Ritchie's structuralism ([LIT-486](LIT-486.md), read in [NOTE-389](../notes.d/NOTE-389.md)) leaves
+  open, and sits beside Thompson on groups across turnover ([LIT-2520](LIT-2520.md)).
 ---
 
 # LIT-tmpog7d8: Social Groups, Structure, and Change
@@ -74,9 +74,9 @@ organizational identity") says it explains how groups survive changes to
 both their members and their organizational structures, and that it
 confronts a limit of structuralist ontology: if structure constitutes a
 group's identity, how can the group change its structure and stay itself. A4
-says it bears directly on QUESTION-118 and CLAIM-329. It bears on
-QUESTION-118, on what must stay causally continuous when a collective
-replaces all its members, and on CLAIM-329, persistence by transmission, not
+says it bears directly on [QUESTION-118](../questions.d/QUESTION-118.md) and [CLAIM-329](../claims.d/CLAIM-329.md). It bears on
+[QUESTION-118](../questions.d/QUESTION-118.md), on what must stay causally continuous when a collective
+replaces all its members, and on [CLAIM-329](../claims.d/CLAIM-329.md), persistence by transmission, not
 resemblance. It is a structuralist answer to the problem Ritchie's
-structuralism (LIT-486, read in NOTE-389) leaves open, and sits beside
-Thompson on groups across turnover (LIT-2520).
+structuralism ([LIT-486](LIT-486.md), read in [NOTE-389](../notes.d/NOTE-389.md)) leaves open, and sits beside
+Thompson on groups across turnover ([LIT-2520](LIT-2520.md)).

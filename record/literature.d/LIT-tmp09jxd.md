@@ -29,10 +29,10 @@ summary: >-
   (ChatGPT, 2026-12-08): said to connect participatory sense-making with
   theories of institutions as combinations of rules and equilibria, and to
   ask how socially enacted patterns acquire motivational strength for their
-  participants. Unverified until read. It bears on QUESTION-264 (when
+  participants. Unverified until read. It bears on [QUESTION-264](../questions.d/QUESTION-264.md) (when
   significance, practical authority and persistence coincide or diverge) and
-  QUESTION-259, and beside the held participatory sense-making work LIT-571
-  and NOTE-456.
+  [QUESTION-259](../questions.d/QUESTION-259.md), and beside the held participatory sense-making work [LIT-571](LIT-571.md)
+  and [NOTE-456](../notes.d/NOTE-456.md).
 ---
 
 # LIT-tmp09jxd: Enacted institutions, participatory sense-making and social norms
@@ -50,7 +50,7 @@ nothing. Named in A4 and in the owner's list at U5 (naming Konrad Werner) of
 the exchange "Susan Hurley Themes": said to connect participatory
 sense-making with theories of institutions as combinations of rules and
 equilibria, and to ask how socially enacted patterns acquire motivational
-strength for their participants. It bears on QUESTION-264 (when
+strength for their participants. It bears on [QUESTION-264](../questions.d/QUESTION-264.md) (when
 significance, practical authority and persistence coincide or diverge) and
-QUESTION-259, and beside the held participatory sense-making work LIT-571
-and NOTE-456.
+[QUESTION-259](../questions.d/QUESTION-259.md), and beside the held participatory sense-making work [LIT-571](LIT-571.md)
+and [NOTE-456](../notes.d/NOTE-456.md).

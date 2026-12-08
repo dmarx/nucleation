@@ -33,7 +33,7 @@ summary: >-
   U5 of the exchange "Susan Hurley Themes" (ChatGPT, 2026-12-08): said to
   show how trust sustains distributed cognitive organization and how
   institutional arrangements can produce cognitive atrophy. Unverified until
-  read. It bears on QUESTION-259 and QUESTION-264, and on CLAIM-424
+  read. It bears on [QUESTION-259](../questions.d/QUESTION-259.md) and [QUESTION-264](../questions.d/QUESTION-264.md), and on [CLAIM-424](../claims.d/CLAIM-424.md)
   (reflexive governance is a capacity some have).
 ---
 
@@ -51,5 +51,5 @@ Deferred, pending the owner's choice of which to read; unread, it grounds
 nothing. Named in A4 and in the owner's list at U5 of the exchange "Susan
 Hurley Themes": said to show how trust sustains distributed cognitive
 organization and how institutional arrangements can produce cognitive
-atrophy. It bears on QUESTION-259 and QUESTION-264, and on CLAIM-424
+atrophy. It bears on [QUESTION-259](../questions.d/QUESTION-259.md) and [QUESTION-264](../questions.d/QUESTION-264.md), and on [CLAIM-424](../claims.d/CLAIM-424.md)
 (reflexive governance is a capacity some have).
