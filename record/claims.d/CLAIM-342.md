@@ -94,6 +94,7 @@ works:
 - from-obstruction-to-reorganization
 - organizational-origins-of-misalignment
 ---
+<!-- inactive-ok-file: CLAIM-1736 — Proposed; named in the dated note of 2026-12-08 on the reusable-holdout readings -->
 <!-- inactive-ok-file: TERM-053 — Superseded by ADR-070 (conferral, TERM-103; grant, TERM-101); cited as the term of its time -->
 <!-- inactive-ok-file: TERM-066 — Proposed; cited in the note of 2026-10-21, nothing here rests on them -->
 
@@ -377,3 +378,19 @@ not human versus automated review. It is independent versus dependent
 assurance" ([CLAIM-1524](CLAIM-1524.md)). That is this claim's criterion, evidence
 that does not pass through the interpretation it tests, applied to
 review; it is cited correctly.
+
+## Note of 2026-12-08: Dwork et al. (2015), the STOC and NeurIPS companion papers, read
+
+A qualification, no edge. [LEAD-362](../leads.d/LEAD-362.md) asked what [THEORY-318](../theory.d/THEORY-318.md) implies for
+this claim. The reusable-holdout papers give a case where evidence whose
+arrival and scoring are both independent of the interpretation still
+lets it confirm itself: a fixed holdout, scored by a fixed rule, reported
+exactly, is overfit once the analyst's later choices are made from its
+earlier verdicts ([NOTE-tmpqes1d](../notes.d/NOTE-tmpqes1d.md), §5). The evidence's arrival and scoring
+do not pass through the interpretation; the interpretation's next move
+passes through the evidence. So independent arrival and scoring suffice
+for one use, or for fresh evidence each time, and not for evidence
+consulted repeatedly, where what the interpretation learns from it must
+also be bounded (by max-information, [THEORY-318](../theory.d/THEORY-318.md)). This is the gap
+[CLAIM-1736](CLAIM-1736.md) names. It narrows the claim's sufficiency for reused
+evidence; it does not touch its necessity half.

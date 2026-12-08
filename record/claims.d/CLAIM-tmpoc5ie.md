@@ -86,7 +86,7 @@ Material's Theorem 6 is the STOC paper's Theorem 11, proved soundly by
 McDiarmid's inequality, and Corollary 7 follows from it. Lemma 10 is
 the NeurIPS Lemma 23, proved soundly. Theorem 8 is the STOC Theorem 10,
 whose written proof rests on a false lemma ([CLAIM-tmprq7ni](CLAIM-tmprq7ni.md)); Thresholdout
-does not use it, going through Nissim and Stemmer's theorem instead,
+does not use it, going through Nissim and Stemmer's theorem ([LIT-tmpd4z0u](../literature.d/LIT-tmpd4z0u.md)) instead,
 which the record has not read and which is taken here as stated.
 
 ## What it does not say

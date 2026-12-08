@@ -103,7 +103,8 @@ agrees with it, can therefore be reused until the revelations add up.
   which for f = E_S[φ] is ε = τ and, two-sided, 6e^{−τ²n}.
 - **Theorem 8 (p. 8).** Nissim and Stemmer's: for (ε, δ)-private A
   outputting φ: X → [0, 1] and n ≥ 2 ln(8/δ)/ε²,
-  P[|P[φ] − E_S[φ]| ≥ 13ε] ≤ (2δ/ε) ln(2/ε). Stated, not proved here.
+  P[|P[φ] − E_S[φ]| ≥ 13ε] ≤ (2δ/ε) ln(2/ε). Stated, not proved here;
+  the work is registered as [LIT-tmpd4z0u](../literature.d/LIT-tmpd4z0u.md).
 - **Lemma 23 (p. 15).** Thresholdout is (2B/(σn), 0)-private and
   (√(32B ln(2/δ))/(σn), δ)-private. Proof checked: sparse vector with
   c = B and noise rate 2σ, plus the Laplace mechanism at σ, each

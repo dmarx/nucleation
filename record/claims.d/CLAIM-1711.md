@@ -71,3 +71,13 @@ bound on max-information, re-derived on 2026-10-19. [THEORY-2462](../theory.d/TH
 [THEORY-2470](../theory.d/THEORY-2470.md) are the mechanisms that keep k small.
 
 The wording is A's; adopting it is the owner's call.
+
+## Note of 2026-12-08: Dwork et al. (2015), the STOC and NeurIPS companion papers, read
+
+Background, no edge. The max-information bound this claim uses is the
+NeurIPS paper's Theorem 13 with β = 0 ([NOTE-tmpqes1d](../notes.d/NOTE-tmpqes1d.md)), as stated here. The
+paper also gives the approximate form, which adds β to the bad-event
+probability, and Theorem 20, which on i.i.d. data bounds the
+β-approximate max-information of an ε-private mechanism by about
+ε²n/2 + ε√(n ln(2/β)/2) nats, far below the εn·log₂e of the pure bound
+this claim's budget would otherwise use.

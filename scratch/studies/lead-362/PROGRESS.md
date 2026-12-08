@@ -32,7 +32,19 @@
   not sum (harmless: the Laplace tails are squared, slack covers it);
   Lemma 24's n1 constant 80 holds only for very small tau*beta.
 
+- Numeric checks: bounds.py, test_bounds.py (7 pass), results.txt, README.
+  Found also: STOC Lemma 30 false as stated (k=2, n=10000, p=0.5).
+- Filed: NOTE-tmpqes1d (LIT-3479), NOTE-tmpojvg0 (LIT-3528), both LITs
+  Active v2; CLAIM-tmpoc5ie (answers QUESTION-196), CLAIM-tmprq7ni (Lemma
+  30); CASE-tmp0g74f (numeric check); ARG-tmpbkk2e (to CLAIM-1736);
+  LIT-tmpd4z0u (Nissim-Stemmer, Deferred); dated notes on LEAD-362,
+  QUESTION-196, THEORY-2462/2463 (+bears_on QUESTION-196), THEORY-318,
+  LIT-964, NOTE-848, CLAIM-1736, -342, -1024, -1183, -1185, -1711;
+  changelog fragment lead-362.md.
+- Choice: no new THEORY filed; the expected readings THEORY-2462/2463 are
+  the accounts of these works and are confirmed (ADR-072 against a second
+  code); promotion left to the owner.
+
 ## Next
 
-- Numeric check script + pytest under scratch/studies/lead-362/.
-- File NOTEs, LIT updates, dated notes, ARG, changelog.
+- Report to the lead. Nothing else pending.

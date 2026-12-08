@@ -89,6 +89,7 @@ works:
 - governance-of-becoming
 - organizational-origins-of-misalignment
 ---
+<!-- inactive-ok-file: CLAIM-1736 — Proposed; named in the dated note of 2026-12-08 on the reusable-holdout readings -->
 
 # CLAIM-1185: A miscalibrated protected beacon bounds correction
 
@@ -129,3 +130,15 @@ It is one model, with the miscalibration fixed and the survey assumed
 correct. It does not show that every protected anchor must be revisable.
 A protected anchor that is correct is [LEAD-177](../leads.d/LEAD-177.md)'s main result and needs no
 survey.
+
+## Note of 2026-12-08: Dwork et al. (2015), the STOC and NeurIPS companion papers, read
+
+A parallel, no edge. [LEAD-362](../leads.d/LEAD-362.md) asked what [THEORY-318](../theory.d/THEORY-318.md) implies for this
+claim. Thresholdout's guarantee ([CLAIM-tmpoc5ie](CLAIM-tmpoc5ie.md)) is a statement about the
+distribution the holdout is drawn from: a holdout drawn from P′ ≠ P
+certifies answers about P′, however well it is protected and however
+little is disclosed from it. The theorem thus makes formal this claim's
+point that a protected reference bounds correction at its own
+calibration, and shows that controlling exposure, the remedy for the
+failure [CLAIM-1736](CLAIM-1736.md) names, does nothing for miscalibration: the two
+failures are independent, as [CLAIM-1736](CLAIM-1736.md)'s table of dimensions has them.

@@ -71,6 +71,7 @@ works:
 - organization-of-ignorance
 - governance-of-becoming
 ---
+<!-- inactive-ok-file: CLAIM-1736 — Proposed; named in the dated note of 2026-12-08 on the reusable-holdout readings -->
 
 # CLAIM-1183: Only unrewritable beacons improve accuracy
 
@@ -121,3 +122,15 @@ the error down to 0.122. So protection is necessary here, and it secures
 accuracy only relative to the anchor. That qualification is
 [CLAIM-1185](CLAIM-1185.md), a complement to this claim. The note on [CASE-390](../cases.d/CASE-390.md)
 gives the table.
+
+## Note of 2026-12-08: Dwork et al. (2015), the STOC and NeurIPS companion papers, read
+
+A boundary, no edge. [LEAD-362](../leads.d/LEAD-362.md) asked what [THEORY-318](../theory.d/THEORY-318.md) implies for this
+claim. In the study the beacon events are fresh draws, 300 of them, each
+used once, and accuracy is scored on positions the network did not
+choose, so the network cannot tune itself to a reused reference; the
+depletion the reusable-holdout papers prove ([NOTE-tmpqes1d](../notes.d/NOTE-tmpqes1d.md)) does not
+arise. The claim's result would need a further check for an anchor
+consulted repeatedly as a fixed set, where an unrewritable, unrefused
+beacon map could still be overfit through what revision learns from it
+([CLAIM-1736](CLAIM-1736.md)).

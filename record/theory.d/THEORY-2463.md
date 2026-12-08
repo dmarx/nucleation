@@ -24,6 +24,8 @@ tags:
 - mathematical-statistics
 - learning-theory
 date: '2026-12-04'
+bears_on:
+- QUESTION-196
 source:
 - LIT-3528
 summary: >-
@@ -58,3 +60,18 @@ work, which is unread.
 ## What it does not show
 
 That the work states it, until the work is read; whatever rests on it is as provisional as it is. The guarantees concern statistical queries on i.i.d. samples; their transfer to evaluating arguments or schemas is not shown.
+
+## Note of 2026-12-08: Dwork et al. (2015), the STOC and NeurIPS companion papers, read
+
+Confirmation of the expected reading. Read in [NOTE-tmpojvg0](../notes.d/NOTE-tmpojvg0.md), the work
+states it: private answers keep adaptively chosen queries valid
+(Theorems 9-11, with post-processing, Fact 13); Laplace noise answers m
+queries for n growing as √m (Theorem 2, Corollary 16), quadratically
+many in n; exact empirical answers can fail after linearly many (§1.1).
+It also gives what the statement omits: an inefficient mechanism
+answering nearly exponentially many queries (Theorem 1), and the
+computational lower bound of others showing about n² is the limit for
+efficient ones. One qualification: the written proofs of Theorems 9 and
+10 rest on a moment lemma that is false as stated ([CLAIM-tmprq7ni](../claims.d/CLAIM-tmprq7ni.md));
+Theorem 11, proved by McDiarmid's inequality, is sound. The promote_when
+is met; promotion is the owner's. `bears_on` [QUESTION-196](../questions.d/QUESTION-196.md) is added.
