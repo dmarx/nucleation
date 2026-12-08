@@ -10,6 +10,14 @@
 
 ## Done
 
+- 2026-12-08: copies located. Van Kleef 2009: UvA Pure, published version
+  under Taverne (https://pure.uva.nl/ws/files/1119982/75196_309689.pdf), read
+  in full. Scarantino 2017: author's site
+  (https://andreascarantino.pages.dev/pdfs/how-to-do-things-affective-pragmatics.pdf).
+  Keltner and Haidt 1999: author's final manuscript on a USC course page
+  (https://people.ict.usc.edu/~gratch/CSCI534/Readings/keltner.haidt.social-functions-at-four-levels.pdf).
+  Downloads in the scratchpad's lead-313/dl.
+
 ## Next
 
 - Locate lawful copies (authors' pages first).
