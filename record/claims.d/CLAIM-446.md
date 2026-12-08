@@ -148,6 +148,9 @@ bears_on:
 - QUESTION-325
 - QUESTION-045
 ---
+<!-- inactive-ok-file: THEORY-tmp4kk3w ARG-tmpfm1ej — new or Rejected; the reading of Vervliet and Indekeu filed by the lead's run of 2026-12-08, cited in the note of that date -->
+<!-- inactive-ok-file: THEORY-tmpt0qjn ARG-tmpxapk4 — new; the reading of Pittig and Wong filed by the lead's run of 2026-12-08, cited in the note of that date -->
+<!-- inactive-ok-file: THEORY-tmpkmqfx ARG-tmpielt5 — new; the reading of Korn et al. filed by the lead's run of 2026-12-08, cited in the note of that date -->
 <!-- inactive-ok-file: THEORY-2242 — new; the reading cited in the note of 2026-11-22 (LEAD-032) -->
 <!-- inactive-ok-file: ARG-025 — new or Proposed; filed by LEAD-076 on 2026-11-22 and cited in its note of that date, ARG-025 for the grading -->
 <!-- inactive-ok-file: THEORY-964 — Superseded by THEORY-963; the classification as Bartók et al. state it, cited in the note of 2026-10-25 for the class of each variant beside THEORY-963 (Active), which the reading of Lattimore and Szepesvári proposes supersede it; nothing here rests on it -->
@@ -496,3 +499,60 @@ access, with only interventions on reinforcement telling the two apart.
 So the condition is not met. But it is a concession: in the model, three
 of the claim's four separations do not separate governance from habit,
 and the claim's distinctive test is the reinforcement correction.
+
+## Note of 2026-12-08: Korn et al., "Amygdala Lesions Reduce Anxiety-like Behavior in a Human Benzodiazepine-Sensitive Approach–Avoidance Conflict Test", read
+
+[LEAD-047](../leads.d/LEAD-047.md)'s readings of 2026-12-08 read Korn et al. (2017), [LIT-3078](../literature.d/LIT-3078.md),
+in [NOTE-tmp7aw1i](../notes.d/NOTE-tmp7aw1i.md) ([THEORY-tmpkmqfx](../theory.d/THEORY-tmpkmqfx.md)). In the same approach-avoidance
+conflict game as Vestring et al., lorazepam against placebo
+(randomized, double-blind, 59 adults) reduced the growth of caution as
+the tokens at stake accumulated, and "There was no group difference in
+explicit ratings of predator probability" (p. 525); covarying those
+ratings left the effect. So, unlike [NOTE-2300](../notes.d/NOTE-2300.md), the represented threat
+probability is measured, once, after play, and does not move while the
+defensive policy does. That is evidence, weak, for this claim's
+dissociation of threat belief from the defence's weight, and the
+`corroborates` edge from [THEORY-tmpkmqfx](../theory.d/THEORY-tmpkmqfx.md) is for that much only
+([ARG-tmpielt5](../arguments.d/ARG-tmpielt5.md), Proposed). It does not separate authority from the
+represented cost of capture, salience or affect, none of which was
+measured, and the game withholds no evidence from an avoider, so the
+evidence-access part and the test's decisive case are untouched.
+Nothing meets or fails the defeated_if. No status change.
+
+## Note of 2026-12-08: Pittig & Wong, "Incentive-based, instructed, and social observational extinction of avoidance", read
+
+[LEAD-047](../leads.d/LEAD-047.md)'s readings of 2026-12-08 read Pittig & Wong (2021), [LIT-3075](../literature.d/LIT-3075.md),
+from its preprint, in [NOTE-tmpq1qj8](../notes.d/NOTE-tmpq1qj8.md) ([THEORY-tmpt0qjn](../theory.d/THEORY-tmpt0qjn.md)). With shocks
+withdrawn, a small reward for not avoiding or the instruction to stop
+avoiding "to test your expectancy" ended avoidance while US expectancy
+stayed "as high as at the end of fear acquisition" (preprint p. 14);
+expectancy then fell and did not return when the button was removed,
+while avoidance left alone protected it. That is evidence for this
+claim's identifiability step and for its decisive case's restoration of
+evidence: approach obtained without first changing the threat estimate
+lets the absent harm correct it. The `corroborates` edge from
+[THEORY-tmpt0qjn](../theory.d/THEORY-tmpt0qjn.md) is for that much ([ARG-tmpxapk4](../arguments.d/ARG-tmpxapk4.md), Proposed). It is not an
+intervention on authority: a reward for the alternative and a request
+leave the defence's own weight where it was, and an expected-value agent
+with a fixed estimate does the same. The instructed group's motivation to
+avoid, after its expectancy had been extinguished, did not differ from
+the no-intervention group's, which fits "the regime can outlast a
+corrected belief" on one post-task rating. No status change.
+
+## Note of 2026-12-08: Vervliet & Indekeu, "Low-Cost Avoidance Behaviors are Resistant to Fear Extinction in Humans", read
+
+[LEAD-047](../leads.d/LEAD-047.md)'s readings of 2026-12-08 read Vervliet & Indekeu (2015),
+[LIT-3074](../literature.d/LIT-3074.md), in [NOTE-tmptfhv1](../notes.d/NOTE-tmptfhv1.md) ([THEORY-tmp4kk3w](../theory.d/THEORY-tmp4kk3w.md)). The note of 2026-11-22
+above cited it, from the abstract, among works showing avoidance
+outlasting a corrected or low threat belief. The text shows less:
+costless avoidance of the danger cue returned when the button came back,
+but "extinction was not complete" (p. 6) in both experiments, and the
+authors allow that "the residual fear levels were responsible for the
+subsequent return of avoidance" (p. 11). So it is avoidance outlasting a
+reduced belief, which a belief-maintained account also predicts; the
+inference to this claim's "can outlast a corrected belief" is
+[ARG-tmpfm1ej](../arguments.d/ARG-tmpfm1ej.md), Rejected. Danger ratings fell when the button returned and
+rose when it was removed again, which fits this claim's remark that
+available avoidance can itself read as a cue; the authors propose that
+"avoidance availability signals both safety and threat" (p. 10). No
+intervention on authority. No relation written; no status change.
