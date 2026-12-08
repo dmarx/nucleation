@@ -81,3 +81,26 @@ against Gilbert's joint commitment. So the account is expected to supply the
 structure the duty would serve, not the duty's ground. Critics also question
 whether the continuity between individual and institutional agency survives
 large, impersonal institutions.
+
+## Note of 2026-12-08: García-Godínez (2024), read
+
+A published critique of this account, the one "What it does not show"
+anticipates; note only, since THEORY has no relation for contesting an
+account other than `rivals`, which THEORY-tmp7rpxu carries to this entry.
+García-Godínez (2024), LIT-3736, read in full in NOTE-tmpibl46, argues
+that Bratman's continuity thesis "simply reiterates what was already
+presupposed" (p. 7) and is "unsound—for it in fact requires group agency"
+(p. 22). Shared policies over a group whose members do not know one
+another, he argues, leave each with "an individual intention with an
+irrational content, viz., the expectation or prediction that those
+people—whoever they are—conform to R" (p. 12), and people conform to
+institutional rules "because we take those rules, policies, etc. as
+authoritative" (p. 13), not through shared policies. His rival is role
+holders' we-mode intentions under a commitment incurred by taking on a
+role (THEORY-tmp7rpxu).
+
+The paper also quotes Bratman (2022), e.g. "Our shared policy in favor of
+our conforming to R involves my policy/general intention in favor of our
+conformity to R" (2022: 45, at p. 11), which fits the account as
+expected. These are quotations at second hand, so the `promote_when`, a
+reading of the work itself, is not met. No status change.

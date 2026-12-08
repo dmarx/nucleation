@@ -138,3 +138,40 @@ On the second half, Rust classifies cases under his retentive reading of
 
 The mark is argued from examples, not tested against rivals.
 [THEORY-tmpxw75q](../theory.d/THEORY-tmpxw75q.md) `bears_on` this question. No status change.
+
+## Note of 2026-12-08: García-Godínez (2024), read
+
+A candidate partial answer, under a third criterion: commitment, not
+precedent or closure. García-Godínez (2024), LIT-3736, read in full in
+NOTE-tmpibl46, his account THEORY-tmp7rpxu. On the first half of the
+question, a group's ethos is constitutive of an institution's practical
+organization where members are committed, by taking on formal roles, to
+act on the group reasons it supplies. Those reasons then have
+"authoritative character" in their deliberation (p. 21), whether or not
+the members care: the commitment "does not imply that individual members
+have the belief or desire that they are doing something for the group"
+(p. 17). The mark is normative, incurred at a datable act (signing a
+contract, taking an oath, p. 14), where Rust's is historical and
+Lewis-Martin's self-productive.
+
+On the second half, the paper classifies under neither TERM-044 nor
+TERM-063. It holds that institutional groups "are not phenomenological
+entities" but that "this is no reason against thinking of them as genuine
+agents" (p. 15), while denying that their actions are "performed by
+supra-individual agents" (p. 21). By inference, not the paper's
+statement, its criterion admits any formally organized group, including
+the for-profit corporations Rust excludes; its own examples are public
+bodies, a party and a department (p. 20).
+
+The criterion is argued from examples, and how a contractual commitment
+becomes the we-mode intention the account requires is not shown
+(NOTE-tmpibl46, Limitations). THEORY-tmp7rpxu `bears_on` this question.
+No status change.
+
+## Note of 2026-12-08: Browne (2018), read
+
+Background. Browne (2018), LIT-3747, read in NOTE-tmpyw718, takes
+identifying as a team member to be "an agency transformation from an
+individual agent to a team (or group) agent" (p. 189), and assumes it
+rather than giving conditions for it. The question's refinements
+QUESTION-603 and QUESTION-604 carry what she bears on.

@@ -150,3 +150,40 @@ claim with an evaluative standard left open. At the owner's word of
 [QUESTION-464](../questions.d/QUESTION-464.md), which asks which procedure of evaluation fixes the
 purposes a whole's trajectory is said to diverge from; the exchange does
 not say. No change to this claim.
+
+## Note of 2026-12-08: García-Godínez (2024), read
+
+A qualification: a parallel on the negative half and a contrast on the
+positive half. García-Godínez (2024), LIT-3736, read in full in
+NOTE-tmpibl46, his account THEORY-tmp7rpxu. Institutional action needs
+no shared intention among the members who perform it, "John's intention
+to rule a trial ... need not be the same as the intention of Louise (the
+court registrar) to swear in the jury" (p. 18), and no caring (p. 21); it
+"cannot be analysed simply as agglomerations of individual actions"
+(p. 21). That is this claim's negative half.
+
+The positive half it does not carry. The paper anchors institutional
+action in members' "we-intentions towards acting according to their
+corresponding formal roles" (Th1, p. 14) and in rule-specified
+action-types (Th3, p. 19), with institutions designed so that people
+"keep acting on their roles" (p. 17). Nothing in it evolves apart from
+what members intend. Its "expectation" (p. 12) is one member's
+prediction that others conform, not an aggregate over members'
+intentions.
+
+So the reading does not `corroborate` this claim; ARG-tmpvne69, Rejected,
+says why. Its cases, the jury trial among them, are where the claim's
+drift would have to be shown against a role-based rival. No status
+change.
+
+## Note of 2026-12-08: Browne (2018), read
+
+Not an objection. The exchange "Susan Hurley Themes" (A3) offered Browne
+(2018), LIT-3747, as a potential defeater for strong distributed-agency
+hypotheses, and its registration set it against this claim. Read in full
+(NOTE-tmpyw718), it does not bear on the claim. Its "team" is each
+member's mode of reasoning from the team's payoffs (pp. 188-189), its
+question is whether adopting that mode is rational for the individual,
+and it says nothing of organized wholes or of mechanisms that fix a
+whole's operative intention. ARG-tmpul9cd files the route as Rejected.
+No change to this claim.

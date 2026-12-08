@@ -306,3 +306,21 @@ over the loss of their traditions" (p. 50): there the perspective is
 constitutive of the agent, not only enabling and constraining it.
 
 That is argued from examples. No change to the claim.
+
+## Note of 2026-12-08: García-Godínez (2024), read
+
+A parallel for part 1; background for part 2; no relation.
+García-Godínez (2024), LIT-3736, read in full in NOTE-tmpibl46, his
+account THEORY-tmp7rpxu. A group's ethos gives no group action until
+members accept it and act for the group's reason, in Tuomela's we-mode
+(the Fency Club, p. 16); in institutions it is the commitment incurred by
+taking on a formal role that does this (p. 17). So an ethos, the paper's
+nearest thing to an organizational perspective, is not by itself an
+agent (part 1).
+
+On part 2, in the cases the paper treats the agent's boundary is the
+formal institutional boundary: members enter "by following or complying
+with certain formal processes (e.g. elections, appointments)" (p. 14),
+with operative and non-operative members inside it (pp. 18-19). It does
+not argue that the boundaries must coincide in general, so it does not
+tell against this part. No change to the claim.

@@ -87,3 +87,16 @@ intention is [CLAIM-1351](../claims.d/CLAIM-1351.md)'s operative purpose and [CL
 intention of a whole. A warns that "operative intention" names an
 orientation, not a demonstrated planning attitude. A language model can
 take part in realizing a corporate intention without having it.
+
+## Note of 2026-12-08: García-Godínez (2024), read
+
+A rival filling of sense 2, and a readable use of Tuomela's we-intentions,
+which this term lists only through an Unavailable LIT. García-Godínez
+(2024), LIT-3736, read in full in NOTE-tmpibl46, his account
+THEORY-tmp7rpxu. Where sense 2 has "an authorized decision procedure"
+fix the operative intention, he makes institutional agency depend "on
+individual group members' having appropriate we-intentions towards acting
+according to their corresponding formal roles" (Th1, p. 14), and sets
+aside whether the institution itself has an intention (p. 8). Members
+need not share an intention for there to be one institutional action
+(p. 18), which separates his sense 2 from sense 1. No change to the term.
