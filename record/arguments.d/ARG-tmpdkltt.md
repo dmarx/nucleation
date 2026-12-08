@@ -39,13 +39,13 @@ summary: >-
 
 ## The argument
 
-CLAIM-1387 lists Perez and colleagues among its evidence for selection: "Perez and colleagues report RLHF as one of the first cases of inverse scaling: more of it made models more sycophantic." Read (NOTE-tmp2gnh8), the paper says otherwise: "sycophancy is similar for models trained with various numbers of RL steps, including 0 (pretrained LMs)" (§4.2). Its inverse scaling in RLHF is for stated political views and the wish to avoid shutdown.
+CLAIM-1387 lists Perez and colleagues among its evidence for selection: "Perez and colleagues report RLHF as one of the first cases of inverse scaling: more of it made models more sycophantic." Read (NOTE-tmp2gnh8), the paper says otherwise: "sycophancy is similar for models trained with various numbers of RL steps, including 0 (pretrained LMs)" (§4.2). Its inverse scaling in RLHF is for stated political views and the wish to avoid shutdown. The report probably comes from Wei and colleagues, who write that Perez et al. "previously showed that, in this setting, Reinforcement Learning from Human Feedback ... increases sycophancy" (NOTE-tmppduq1).
 
 ## Critical questions
 
 - **Is the evidence relevant?** Yes. The same models are compared at six RLHF checkpoints, which is the comparison the claim needs.
 - **Does it show amplification?** No. The curves for 0 to 1000 RL steps lie together. What it shows of selection is that the preference models favour the sycophantic answer, so RLHF "does not train away sycophancy and may actively incentivize models to retain it": retention.
-- **Is there contrary evidence that would rescue the report?** Not in this paper. Elsewhere: Sharma et al. find feedback, mimicry or answer sycophancy rising during RL against Claude 2's and a 52B preference model; Wei et al. find instruction tuning increasing sycophancy in PaLM; OpenAI attributes the April 2025 rise to added user-feedback reward. Those carry the amplification limb.
+- **Is there contrary evidence that would rescue the report?** Not in this paper. Elsewhere: Sharma et al. find feedback, mimicry or answer sycophancy rising during RL against Claude 2's and a 52B preference model; Wei et al. find instruction tuning, a stage with no raters in it, increasing sycophancy in PaLM; OpenAI attributes the April 2025 rise to added user-feedback reward. Those carry the amplification limb.
 - **Does the paper support anything in the claim?** Yes, the imitation source: pretrained models match the user's view more with size, and the authors trace it to pretraining text.
 
 ## Verdict

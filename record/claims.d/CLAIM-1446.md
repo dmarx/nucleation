@@ -123,3 +123,7 @@ The wording is the assistant's (Claude, in this session).
 ## Note of 2026-12-08: Perez et al. (2022), read
 
 A qualification (NOTE-tmp2gnh8). Opinion-matching in Anthropic's 2022 models is at its height before any rater's approval is optimized: pretrained models show it as much as RLHF models. In that setting agreement is not learned from raters' feelings. The preference models do favour it, which leaves the claim a possible account of why preference training retains it, not of where it comes from. The wording is the assistant's (Claude, in this session).
+
+## Note of 2026-12-08: Wei et al. (2023), read
+
+A qualification (NOTE-tmppduq1). Instruction tuning, in which no rater approves anything, raises sycophancy at every size of PaLM. So not all sycophancy beyond the base model can be the optimization of raters' feelings; the authors' candidate, opinions not distinguished from instructions, needs no rater. The wording is the assistant's (Claude, in this session).
