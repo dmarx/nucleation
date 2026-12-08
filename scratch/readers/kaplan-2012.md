@@ -334,32 +334,17 @@ the fate of the criterion.
 
 ## Neighbour report: Gillett, Whyte, Hewitson & Kaplan 2022 (held, LIT-tmpcqtu5)
 
-How far it stands in: co-authored by Kaplan, it restates the 2012
-criterion and its cases and revises it; it stands in for the 2012 paper's
-criterion and fish example, not for its argument against rival criteria.
-
-- Summary: defends an epistemic MM revised after Craver, Glennan & Povich
-  2021: phenomena are individuated by input-output profiles; top-down
-  experiments "test the relationship between Ψin and φ in conditions where
-  Ψout is produced" (p. 5); so they are not fat-handed (p. 5: "These are
-  not fat-handed interventions"). Applied to Ballard et al.: saccades are
-  components by M1 (central fixation tripled completion time) and the
-  revised M2 (p. 7).
-- Key results: concession that Kaplan 2012 omitted parthood, defended as
-  not question-begging since "parthood is necessary but not sufficient for
-  constitution" (p. 2 n. 1); revised top-down experiment (p. 5); arm
-  movements as "constitutive background" by Krickel's all-operationalisations
-  test (p. 7); "Using MM, the boundaries are set through inquiry rather
-  than being pre-defined" (p. 8).
-- Bearing: as under each code above; it is a contrast to CLAIM-528 only in
-  appearance, since what it shows is causal betweenness, which CLAIM-528
-  grants.
-- Candidate THEORY sentence: "Recast as causal betweenness, mutual
-  manipulability avoids fat-handedness" (Gillett, Whyte, Hewitson &
-  Kaplan 2022). promote_when: an argument that the input intervention on
-  Ψin reaches φ only through the mechanism's causal path, and an account
-  of how a causal-betweenness test separates a component from an outside
-  controller on the same path (CLAIM-530).
+Held, so not reported in full here; its results are given under Key
+results and Bearing above, with pages. How far it stands in: co-authored
+by Kaplan, it restates the 2012 criterion (p. 557 conditions) and its
+fish and block-copying cases, concedes the missing parthood condition
+(p. 2 n. 1), and revises top-down experiments as interventions on Ψin
+watched through to Ψout (p. 5, after Craver, Glennan & Povich 2021). It
+does not stand in for Kaplan's argument against rival criteria.
+Candidate THEORY sentence, for whoever files LIT-tmpcqtu5: "Recast as
+causal betweenness, mutual manipulability avoids fat-handedness" (Gillett,
+Whyte, Hewitson & Kaplan 2022); promote_when: an argument that the
+intervention on Ψin reaches φ only along the mechanism's causal path.
 
 ## For the retro (ADR-115)
 
