@@ -13,7 +13,7 @@ line: 'distributed-agency'
 refines:
 - QUESTION-040
 summary: >-
-  Filed when the promotion audit (batch 044) narrowed and promoted THEORY-318 to the two results
+  Filed when the promotion audit (batch 044) narrowed and promoted [THEORY-318](../theory.d/THEORY-318.md) to the two results
   the record has re-derived: max-information bounds the chance of overfitting, and ε-differential
   privacy bounds max-information. The holdout clause, and the former promote_when's request for
   the deferred proofs, are held here.

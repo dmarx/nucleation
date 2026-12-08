@@ -13,7 +13,7 @@ date: '2026-10-19'
 line: 'formal-apparatus'
 summary: >-
   Filed when the promotion audit (batch 044) proved, for finite dimensions, the failure that
-  THEORY-585 had held as asserted: along a tensor product the pull-back of a non-scalar quantity
+  [THEORY-585](../theory.d/THEORY-585.md) had held as asserted: along a tensor product the pull-back of a non-scalar quantity
   disagrees with the composite's quantity at some context, and no operator realises it. The
   former promote_when's refutation route, a variant of the rules that repairs the composite, is
   held here.

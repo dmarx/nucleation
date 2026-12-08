@@ -12,7 +12,7 @@ tags:
 date: '2026-10-19'
 line: 'pragmatic-transport'
 summary: >-
-  Filed when the promotion audit (batch 044) narrowed and promoted THEORY-270 to Goldwasser and
+  Filed when the promotion audit (batch 044) narrowed and promoted [THEORY-270](../theory.d/THEORY-270.md) to Goldwasser and
   co-authors' common-nonsense theorem, re-derived from its appendix. The former promote_when, a
   bound outside the uniform, lossless models, is held here.
 ---
