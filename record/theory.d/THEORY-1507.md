@@ -1,6 +1,6 @@
 ---
 number: 1507
-status: Proposed
+status: Active
 status_note: >-
   On 2026-11-06: NOTE-1694 is Skimmed (four passages of 139 pages), and
   the title is stated for any field theory with a kink, while the parts

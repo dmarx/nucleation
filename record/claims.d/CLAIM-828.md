@@ -1,6 +1,6 @@
 ---
 number: 828
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmpl9zw4
 title: 'Gated features follow a partial order'

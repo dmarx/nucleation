@@ -1,6 +1,6 @@
 ---
 number: 2314
-status: Proposed
+status: Active
 formerly:
 - THEORY-tmpaxrfe
 promote_when: >-

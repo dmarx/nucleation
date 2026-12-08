@@ -1,6 +1,6 @@
 ---
 number: 137
-status: Proposed
+status: Active
 formerly:
 - TERM-tmpnxjq4
 title: 'weak direction'

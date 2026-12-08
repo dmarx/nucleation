@@ -1,6 +1,6 @@
 ---
 number: 650
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmpqboxc
 title: 'A designed alarm''s content can be false'

@@ -1,6 +1,6 @@
 ---
 number: 811
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmpcbfdj
 title: 'Relaxation rate not fixed by learning coefficient'

@@ -1,6 +1,6 @@
 ---
 number: 807
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmp9bp04
 title: 'Newly active feature is quiet but consequential'

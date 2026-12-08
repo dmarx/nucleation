@@ -2,7 +2,7 @@
 number: 129
 formerly:
 - TERM-tmprcm2c
-status: Proposed
+status: Active
 title: 'capability'
 statement: >-
   capability, decomposed for restriction: competence (the skill,

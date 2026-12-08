@@ -1,6 +1,6 @@
 ---
 number: 606
-status: Proposed
+status: Active
 status_note: >-
   On 2026-11-06: Its three routes are the findings of seven Proposed
   readings, none yet promoted, and it uses TERM-088, not adopted; two of

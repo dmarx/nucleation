@@ -1,6 +1,6 @@
 ---
 number: 2498
-status: Proposed
+status: Active
 formerly:
 - THEORY-tmp14hf2
 promote_when: >-

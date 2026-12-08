@@ -1,6 +1,6 @@
 ---
 number: 2420
-status: Proposed
+status: Active
 formerly:
 - THEORY-tmp0gqy5
 promote_when: >-

@@ -1,6 +1,6 @@
 ---
 number: 1443
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmpv3frk
 title: 'Optimization turns pathological by eroding its evaluators'

@@ -1,6 +1,6 @@
 ---
 number: 837
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmpqbo50
 title: 'Active features hide in the noise bulk'
