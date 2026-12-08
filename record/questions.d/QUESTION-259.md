@@ -92,3 +92,7 @@ built a model of it ([CASE-166](../cases.d/CASE-166.md)), whose analyzer found "
 organizational modes" only. How one would know that such a population had
 formed a perspective is [QUESTION-276](QUESTION-276.md), which refines this question.
 The question is unchanged.
+
+## Note of 2026-12-08: Lewis-Martin (2023), read
+
+Thin background, with no relation written. In LIT-tmpggw76 (NOTE-tmp2he7n), a group's demands are reproduced among "goal-blind" members through "felt pressures": from members who enforce the rules, from non-members' expectations, and from economic or political circumstances (p. 53). Collective acceptance plays no part. That bears on part 1, reproduction without the members endorsing what they reproduce. Part 2, reflexive governance, is not addressed in the chapter. The question is unchanged.

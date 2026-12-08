@@ -1,0 +1,148 @@
+---
+status: Proposed
+promote_when: >-
+  A group, described independently of this account, shown to meet each of
+  Barandiaran, Rohde and Di Paolo's three conditions, with each condition
+  established for the group in a way that could have failed. Closure needs
+  a production cycle among the group's own constraints, as opposed to
+  persistence underwritten from outside; membership robustness alone does
+  not show this. Asymmetry needs group-level powers not redundant with
+  the members' interactions. Normativity needs the group's resolution of
+  present conflicts by its own precedent to be a norm of the group, as
+  opposed to only of the members who feel it. Refuted by a precedent-bound
+  group that meets these and is plainly not acting, or by an argument that
+  a norm with no condition of failure is not intrinsic normativity in the
+  conditions' own sense. What cannot settle it: more examples chosen to
+  fit (Dworkin's community, the judiciary), or whether such groups are
+  morally responsible, which the account does not claim.
+title: 'Groups bound by their own precedent are minimal agents'
+statement: >-
+  Rust argues that a human group can be a minimal agent in the enactivist
+  sense without being an intentional or morally responsible agent. It
+  qualifies when it persists by refilling its roles, bears genuine causal
+  powers, and resolves present practical conflicts by privileging its
+  earlier accepted attitudes. This retentive, precedential normativity,
+  not a survival goal, is the intrinsic norm, and List and Pettit's
+  precedent-based priority procedure and Dworkin's community of integrity
+  supply it.
+version: 1
+warrant: interpretive
+defeated_if: >-
+  A close reading showing the paper does not hold this: that it makes
+  group minimal agency turn on a survival goal, or on intentionality, or
+  does not claim that a precedent-bound group meets all three conditions.
+  Or the account's own steps failing: List and Pettit's precedent-based
+  procedure shown not to yield group-level coherence, or a group meeting
+  Rust's three tests shown to be maintained wholly from outside, so that
+  his test for closure passes what is not closed.
+tags:
+- agency
+- social-ontology
+- philosophy-of-biology
+- embodied-cognition
+date: '2026-12-08'
+source:
+- LIT-tmpli34g
+extends:
+- THEORY-1119
+bears_on:
+- QUESTION-260
+- QUESTION-tmp1mwq4
+summary: >-
+  Rust (2025), LIT-tmpli34g, read in full in NOTE-tmpnpw8t. He applies
+  THEORY-1119's three conditions to human groups and reads them his own
+  way. Closure is read off robustness to membership change, asymmetry off
+  causal powers, and normativity as retentive. The verdicts: Dworkin's
+  "true political community" qualifies, while for-profit corporations
+  without a binding "corporate culture" and the Townsend Organization do
+  not. The sharp edge: closure in groups is asserted in one paragraph,
+  group powers are "take[n] for granted", and the List and Pettit
+  reconciliation is assumed. Retentive norms have no condition of
+  failure, which departs from the conditions it claims to apply. It does
+  not say such groups are responsible agents.
+---
+<!-- inactive-ok-file: THEORY-071 DISTINCTION-020 CLAIM-174 — Proposed; the account whose conditions this applies and entries it is set against, named and not leaned on -->
+
+# THEORY-tmpxw75q: Groups bound by their own precedent are minimal agents
+
+## Source
+
+Rust (2025), "Minimal Group Agency: A Bio-Social Ontology", LIT-tmpli34g,
+read in full in NOTE-tmpnpw8t from the publisher's open-access PDF: §2 (the
+three conditions), §3 (closure), §4 (asymmetry and Petersson), §5 (the two
+normativities, the protentive case and the retentive case), §6 (four
+objections) and §7.
+
+## What was actually shown
+
+The paper argues from examples and from other theorists' accounts. It
+measures nothing.
+
+**The conditions.** Rust takes Barandiaran, Rohde and Di Paolo's
+conditions (THEORY-1119), with "Condition (3) ... the diﬀerentiating
+feature of minimal agents" (p. 33).
+
+**Closure.** Groups "straightforwardly satisfy this condition because, in
+Bratman's words, they are robust with respect to certain changes in
+participants" (p. 36).
+
+**Asymmetry.** Rust reads it as causal power (p. 34), and group powers are
+taken for granted (p. 39). Petersson's (2007, LIT-tmpzn4g1) non-intentional
+collective activity meets this condition. Petersson's extension of agency
+to chemicals is "one step too far" (p. 40).
+
+**Normativity.** Rust sets aside the protentive reading, a survival goal,
+for groups on three grounds (p. 45):
+- unicells cannot hold such a goal;
+- stakeholders' interests explain an institution's adaptivity without one;
+- enactivists' moral reservations.
+
+He adopts the retentive reading, in which norms are "a function of what it
+has done in the past under similar circumstances" (p. 42). List and
+Pettit's priority procedure by temporal order is that normativity at group
+level: "present practical conﬂicts are resolved by privileging earlier
+attitudes over present attitudes" (p. 48).
+
+**Verdicts.** Dworkin's community qualifies (p. 49). For-profit
+corporations "not suﬃciently bound by a history of response" do not
+(p. 50).
+
+**Agent exclusion.** "multi-level agential copresence is possible and the
+agent-exclusion principle is falsiﬁed" (p. 50).
+
+What could have come out otherwise: the verdicts on the Townsend
+Organization and on culture-less corporations. Rust reaches them against
+Messinger's protentive verdict, so the retentive criterion does exclude
+some groups.
+
+## What this does not say
+
+- **Not that such groups are morally responsible.** Minimal agency does
+  not preclude moral agency and is "insuﬃcient for moral agency" (p. 31).
+  This is not THEORY-139's claim.
+- **Not that closure in groups has been shown.** No production graph is
+  given. Membership robustness is the dynamical sense of individuation
+  (TERM-088), and it cannot tell a closed group from one supplied from
+  outside (DISTINCTION-020).
+- **Not LIT-566's normativity unchanged.** Retentive norms concede no
+  failure: "This isn't about failure" (p. 52). LIT-566's generative
+  definition, modulation that maintains the system, is the protentive kind
+  Rust sets aside.
+- **Not that List and Pettit hold it.** "I simply assume the possibility of
+  some reconciliation between the two accounts" (p. 46). Their examples
+  are "almost exclusively premise-based" (p. 47).
+- **Not evidence for THEORY-071's promotion.** It applies the conditions by
+  argument, not by the measured procedure THEORY-071's `promote_when`
+  asks for.
+
+## Connections
+
+- **THEORY-1119 / THEORY-071.** Extends the proposal to groups, and reads
+  two conditions differently from it (dated note on THEORY-071).
+- **THEORY-1165.** A contrast at a different level. Kahl denies attributive
+  agency to rule-driven revision. Rust grants minimal agency on a standing
+  temporal priority rule. Both can be right.
+- **CLAIM-174.** A contrast. The paper calls intentional-stance
+  attributions "extrinsic" (p. 42).
+- **QUESTION-260 and QUESTION-tmp1mwq4.** Bears on both; see the dated
+  notes there.

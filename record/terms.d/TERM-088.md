@@ -229,3 +229,21 @@ No change to the definition. No status change.
 ## Note of 2026-11-22: two more rows between the descriptive and the dynamical senses
 
 In the exchange "Explain First Contact RL" (ChatGPT, shared 2026-11-22), A13 §4 split "separating", "individuating" and "constituting" perspectives within a self, which are this term's descriptive, dynamical and constitutive senses applied to perspectives. A15 §1 then gave five questions, "Can we tell two response profiles apart?" (observational separation), "Do they have different causal roles?" (functional differentiation), "Are they maintained as distinct organizations?" (dynamical individuation), "Are they governed by separate authorities?" (organizational differentiation), and "Do they constitute different selves?" ("a further, much stronger claim"). The second and fourth are not senses of individuation in this term's list. Functional differentiation is what [CLAIM-414](../claims.d/CLAIM-414.md) shows can hide under matched ordinary trajectories; organizational differentiation is [CLAIM-454](../claims.d/CLAIM-454.md)'s relations of access, uptake and authority. A15's revised account of the self, [CLAIM-1175](../claims.d/CLAIM-1175.md), uses the five rows; this term is unchanged. A parallel, not evidence. No change to the definition. No status change.
+
+## Note of 2026-12-08: Lewis-Martin (2023), read
+
+A use of the "organizational autonomy" sense, and an example of why a claim should name its sense. LIT-tmpggw76 (NOTE-tmp2he7n) uses "individuality" and "individuation" for the enactive sense: a group is an individual when its processes are operationally closed and precarious (pp. 44–46). It sets aside the social theorists' "individualism" (fn. 1, p. 34). It also rejects physical cohesion, nearer this term's descriptive or dynamical senses, as insufficient: "individuality cannot be defined in strictly physical terms" (p. 42). Its autonomy is a network of mutually enabling processes, not TERM-070's closure of constraints. With precariousness dropped, which the chapter allows, a crystal would count as "self-individuating" (p. 46). A parallel, not evidence. No change to the definition. No status change.
+
+## Note of 2026-12-08: Rust (2025), read
+
+A parallel, and an instance of the slide this term guards
+against. Rust (2025), LIT-tmpli34g, read in NOTE-tmpnpw8t, names his sense:
+"I take 'individuality' as a simple synonym for 'operational closure'"
+(fn 4, p. 33). He sets aside the fuller biological senses (evolutionary
+role, genidentity). That is the rule this term asks of a claim.
+
+His evidence in §3, persistence through changes of membership (p. 36), is
+the dynamical sense. His conclusion is closure, the organizational-autonomy
+sense. This term already says why the step needs more: "A pattern can be
+dynamically individuated while sustained wholly from outside". No change
+to the definition.

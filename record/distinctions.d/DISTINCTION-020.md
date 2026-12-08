@@ -109,3 +109,18 @@ and a fast dependence. [TERM-088](../terms.d/TERM-088.md) already calls the conv
 - **Not that closure makes an organism.** Closure does not single out
   organisms ([THEORY-514](../theory.d/THEORY-514.md)), and [CLAIM-395](../claims.d/CLAIM-395.md) notes the 2015 paper denies
   it too.
+
+## Note of 2026-12-08: Rust (2025), read
+
+A contrast that exposes a gap in the reading; no relation. Rust
+(2025), LIT-tmpli34g, read in NOTE-tmpnpw8t, takes operational closure from
+Di Paolo, Buhrmann and Barandiaran (2017) as a self-producing network of
+processes. He counts autocatalytic sets as closed (p. 33), and reads
+closure in human groups off role refilling: groups "are robust with respect
+to certain changes in participants" (p. 36). He gives no production graph.
+
+By this distinction's criterion, a group whose roles are refilled by an
+outside appointer, or whose upkeep is underwritten from outside, is
+supplied, not closed. Membership robustness does not tell the two apart.
+The gap is the reader's finding; the paper does not consider outside
+supply. No change.
