@@ -148,6 +148,7 @@ bears_on:
 - QUESTION-325
 - QUESTION-045
 ---
+<!-- inactive-ok-file: NOTE-tmp7aw1i THEORY-tmpkmqfx ARG-tmpielt5 — new; the reading of Korn et al. filed by the lead's run of 2026-12-08, cited in the note of that date -->
 <!-- inactive-ok-file: THEORY-2242 — new; the reading cited in the note of 2026-11-22 (LEAD-032) -->
 <!-- inactive-ok-file: ARG-025 — new or Proposed; filed by LEAD-076 on 2026-11-22 and cited in its note of that date, ARG-025 for the grading -->
 <!-- inactive-ok-file: THEORY-964 — Superseded by THEORY-963; the classification as Bartók et al. state it, cited in the note of 2026-10-25 for the class of each variant beside THEORY-963 (Active), which the reading of Lattimore and Szepesvári proposes supersede it; nothing here rests on it -->
@@ -496,3 +497,22 @@ access, with only interventions on reinforcement telling the two apart.
 So the condition is not met. But it is a concession: in the model, three
 of the claim's four separations do not separate governance from habit,
 and the claim's distinctive test is the reinforcement correction.
+
+## Note of 2026-12-08: Korn et al., "Amygdala Lesions Reduce Anxiety-like Behavior in a Human Benzodiazepine-Sensitive Approach–Avoidance Conflict Test", read
+
+LEAD-047's readings of 2026-12-08 read Korn et al. (2017), LIT-3078,
+in NOTE-tmp7aw1i (THEORY-tmpkmqfx). In the same approach-avoidance
+conflict game as Vestring et al., lorazepam against placebo
+(randomized, double-blind, 59 adults) reduced the growth of caution as
+the tokens at stake accumulated, and "There was no group difference in
+explicit ratings of predator probability" (p. 525); covarying those
+ratings left the effect. So, unlike NOTE-2300, the represented threat
+probability is measured, once, after play, and does not move while the
+defensive policy does. That is evidence, weak, for this claim's
+dissociation of threat belief from the defence's weight, and the
+`corroborates` edge from THEORY-tmpkmqfx is for that much only
+(ARG-tmpielt5, Proposed). It does not separate authority from the
+represented cost of capture, salience or affect, none of which was
+measured, and the game withholds no evidence from an avoider, so the
+evidence-access part and the test's decisive case are untouched.
+Nothing meets or fails the defeated_if. No status change.

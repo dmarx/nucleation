@@ -15,8 +15,21 @@
 
 ## Done
 
+- LIT-3078 Korn et al. 2017: read (Europe PMC fullTextXML; supplement from
+  the PMC OA S3 bucket after Europe PMC supplementaryFiles gave HTTP 500).
+  NOTE-tmp7aw1i, THEORY-tmpkmqfx (corroborates CLAIM-446), ARG-tmpielt5,
+  LIT Active, dated note on CLAIM-446. Answer: partly; rated threat
+  probability measured post-task and unchanged under lorazepam; cost of
+  capture, salience, affect not measured; no evidence-access element.
+
 ## Next
 
-- LIT-3078 Korn et al. 2017
+- LIT-3075 Pittig & Wong 2021 (PsyArXiv)
 
 ## Choices
+
+- Dated notes on CLAIM-445 and QUESTION-325 are written once at the end,
+  covering every reading, since each reading bears on them only as
+  background; CLAIM-446 gets one note per reading.
+- Korn: a corroborates edge with a Proposed ARG, for the dissociation
+  premise only (precedent ARG-289's partial-ground pattern).
