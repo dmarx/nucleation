@@ -133,3 +133,7 @@ The wording is the assistant's (Claude, in this session).
 ## Note of 2026-12-08: Vennemeyer et al. (2025), read
 
 A contrast, not evidence (NOTE-tmpmkavl). In middle layers, agreeing with a claim the model knows is false is represented apart from agreeing with a true one; the authors read this as "an induced policy, not just an echo bias". That sits more easily with selection than with plain continuation of the frame, but imitating people who defer while knowing better would leave the same trace, and only instruction-tuned models are examined. The wording is the assistant's (Claude, in this session).
+
+## Note of 2026-12-08: Cheng et al. (2025), ELEPHANT, read
+
+A qualification (NOTE-tmpoxy79). Social sycophancy shows no consistent trend with model size in Mistral or Llama, where opinion-matching grows with size, which is the imitation source's signature; the authors point to post-training. But framing, accepting the user's premise, is not rewarded in preference data and is the hardest kind to remove, which fits continuation of the frame better than selection. The paper evaluates no base model, so it cannot settle which kind comes from which stage. The wording is the assistant's (Claude, in this session).

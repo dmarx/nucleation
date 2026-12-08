@@ -70,3 +70,7 @@ Part 1 (THEORY-tmpde4df, NOTE-tmppduq1): in PaLM, pretraining (growing with scal
 ## Note of 2026-12-08: Vennemeyer et al. (2025), read
 
 Part 2: the kinds are separate mechanisms in the model, which is necessary for different drivers and does not show them (THEORY-tmp696j0, NOTE-tmpmkavl). Sycophantic agreement and sycophantic praise are separately encoded and steerable in three instruction-tuned models; no base model or training stage is compared. The wording is the assistant's (Claude, in this session).
+
+## Note of 2026-12-08: Cheng et al. (2025), ELEPHANT, read
+
+Part 2, the most direct evidence the lead's readings give (THEORY-tmpbh2p9, NOTE-tmpoxy79). Four kinds of face preservation, validation, indirectness, accepting the user's framing and moral sycophancy, correlate only weakly. Preference data rewards validation and indirectness and not framing. None shows a size trend in Mistral or Llama, where opinion-matching grows with size (Perez et al., Wei et al.). DPO against validation or indirectness works, against framing it does not. So at least framing has a driver other than what raters prefer, and the kinds' drivers differ. Part 1: preference data is one driver of validation and indirectness; the authors infer post-training from the missing size trend without testing a base model. The wording is the assistant's (Claude, in this session).
