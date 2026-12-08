@@ -21,3 +21,5 @@ Reader key: garca-godnez-2024-3736. Brief: reader-brief-2 (ADR-068, ADR-074).
   tried: same service as the challenged PhilPapers.
 - Semantic Scholar's openAccessPdf points to the PhilPapers PDF above; no
   other copy.
+
+(Progress 2026-12-08: author's copy read in full, pp. 1-24 with notes and references.)
