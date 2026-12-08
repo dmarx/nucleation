@@ -45,7 +45,6 @@ summary: >-
   (ChatGPT, at A43 of the exchange "Contemporary Advertising Ecosystem");
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1453 — Proposed; the platform requirement this claim makes concrete -->
 
 # CLAIM-1866: Paying curators in proportion to the revenue of the advertisers they approve rewards approval
 

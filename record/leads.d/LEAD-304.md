@@ -35,7 +35,6 @@ summary: >-
   under these disturbances." It tests the requirements A15 derives
   ([CLAIM-1453](../claims.d/CLAIM-1453.md)) for the owner's U8 ([QUESTION-545](../questions.d/QUESTION-545.md)). The wording is A's (ChatGPT, in the exchange "Alignment consequences brainstorm"); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1453 — new or Proposed; the question and claim it tests, the companion lead and the held simulation design it could use -->
 
 # LEAD-304: Test institutional architectures matched on ordinary performance against a battery of deliberate disturbances
 
