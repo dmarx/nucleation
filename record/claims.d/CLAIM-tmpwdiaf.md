@@ -23,11 +23,11 @@ line:
 complements:
 - CLAIM-tmpizy65
 summary: >-
-  The owner's, 2026-12-08, on what negating CLAIM-1184 ("Standing matters
+  The owner's, 2026-12-08, on what negating [CLAIM-1184](CLAIM-1184.md) ("Standing matters
   only through harm") comes to: "being a subject of a harm is not the only
   source of standing to contest the harm. someone who is unharmed by the
   contentious activity can still have standing to contest it." It is a
-  different claim from CLAIM-tmpizy65, filed beside it. That claim says
+  different claim from [CLAIM-tmpizy65](CLAIM-tmpizy65.md), filed beside it. That claim says
   defeating standing wrongs beyond the harm, which is about what standing
   is worth. This one says who has standing, which is about where standing
   comes from. Left Proposed at the owner's word.
@@ -37,24 +37,24 @@ summary: >-
 
 ## The claim
 
-The owner's reading of the negation of CLAIM-1184, in the owner's words:
+The owner's reading of the negation of [CLAIM-1184](CLAIM-1184.md), in the owner's words:
 "being a subject of a harm is not the only source of standing to contest
 the harm. someone who is unharmed by the contentious activity can still
 have standing to contest it."
 
-CLAIM-1184 tied standing to harm in two ways. It said standing is valuable
+[CLAIM-1184](CLAIM-1184.md) tied standing to harm in two ways. It said standing is valuable
 only as a means against harm, and it assumed the one with standing is the
-one harmed. CLAIM-tmpizy65 denies the first. This claim denies the second.
+one harmed. [CLAIM-tmpizy65](CLAIM-tmpizy65.md) denies the first. This claim denies the second.
 The two are independent: either can hold without the other.
 
 ## Why it is Proposed
 
 The record has neighbours and no case that settles it:
 
-- CLAIM-1252 grounds standing in having claims that can constrain what
+- [CLAIM-1252](CLAIM-1252.md) grounds standing in having claims that can constrain what
   an agent is entitled to optimize, not in being harmed.
-- CLAIM-1320 separates standing from authority.
-- TERM-083's moral standing is being owed consideration for one's own
+- [CLAIM-1320](CLAIM-1320.md) separates standing from authority.
+- [TERM-083](../terms.d/TERM-083.md)'s moral standing is being owed consideration for one's own
   sake.
 
 None of these shows an unharmed party contesting in their own right
