@@ -9,3 +9,6 @@ Psychology 26(4), 325-352 (2014), doi:10.1080/10407413.2014.958035.
   challenge; the authorized Russian translation (Sociology of Power 36(2),
   2024, CC BY, host states publisher's permission and the authors'
   agreement) was fetched. Reading it next.
+- 2026-12-08: read pp. 170-190 of the translation (intro; "Embedding
+  affordances in forms of life"; "The normativity of affordances"; "The
+  reality of affordances"). Reading the rest.
