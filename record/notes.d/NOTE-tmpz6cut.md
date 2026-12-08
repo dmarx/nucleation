@@ -27,7 +27,7 @@ summary: >-
   negotiate roles and status) and the culture (they shape identities,
   socialize norms, perpetuate power structures), and warn that functional
   explanation weakens from selected function to interpretive fit as the
-  level rises. For CLAIM-1437 it supplies levels at which a communicated
+  level rises. For [CLAIM-1437](../claims.d/CLAIM-1437.md) it supplies levels at which a communicated
   claim can sit, and a bound: "designed to influence" is safe for
   organisms, weaker for groups and organizations.
 ---
@@ -118,50 +118,50 @@ function for, and so does how strong a functional claim can be.
 
 ## Connections
 
-Van Kleef (2009; LIT-3286, NOTE-tmphg1e2) roots the EASI model in it and
+Van Kleef (2009; [LIT-3286](../literature.d/LIT-3286.md), [NOTE-tmphg1e2](NOTE-tmphg1e2.md)) roots the EASI model in it and
 recommends it; EASI is a model of its dyadic level. Scarantino (2017;
-LIT-3285, NOTE-tmp3b3br) works at the dyadic level only.
+[LIT-3285](../literature.d/LIT-3285.md), [NOTE-tmp3b3br](NOTE-tmp3b3br.md)) works at the dyadic level only.
 
 ## Bearing on the record
 
-- **THEORY-2314, the expected account, is confirmed, with two
+- **[THEORY-2314](../theory.d/THEORY-2314.md), the expected account, is confirmed, with two
   corrections.** The four levels and their functions are stated (results
   1-4). The group level's functions are boundaries, roles and status, and
   helping a group meet shared goals; "coordinating action" is the dyad's
   phrase ("rapidly coordinating social interactions", ms. p. 5). The
   cultural level adds ideology and power. And the expected statement
   leaves out the paper's second thesis, graded functionalism, filed as
-  THEORY-tmprrt7e.
-- **CLAIM-1437: a frame and a bound, not support or rival.** The paper
+  [THEORY-tmprrt7e](../theory.d/THEORY-tmprrt7e.md).
+- **[CLAIM-1437](../claims.d/CLAIM-1437.md): a frame and a bound, not support or rival.** The paper
   does not treat emotion as a communicative act; it treats expression as
   one of emotion's functions, at the dyadic level, and states emotions as
   "relatively automatic, involuntary" responses (ms. p. 4). Two bearings.
-  The levels give CLAIM-1437's addressees places: the individual level,
+  The levels give [CLAIM-1437](../claims.d/CLAIM-1437.md)'s addressees places: the individual level,
   where feeling "inform[s] the individual" and emotions act as
   "interrupts" that prioritize goals, is the internal addressee, though in
   the paper it is informing, not a claim on a grantor; the group level,
   where displays negotiate roles and status, is where an organization's
   claims to precedence sit, and embarrassment's display is a concession of
-  standing. The bound: the thin sense of communicating that CLAIM-1437
+  standing. The bound: the thin sense of communicating that [CLAIM-1437](../claims.d/CLAIM-1437.md)
   needs, a signal whose function is to obtain authority, is a functional
   claim, and the paper holds that such claims are firm where selection
-  shapes the trait and only interpretive where it does not. CLAIM-1437's
+  shapes the trait and only interpretive where it does not. [CLAIM-1437](../claims.d/CLAIM-1437.md)'s
   addressees are an organization's processes; whether their signals are
-  "designed" (THEORY-tmplm3bk) is the question the paper says cannot be
-  assumed. The same bound applies to CLAIM-tmpzanrt.
-- **CLAIM-1471.** Parallel, no edge: the paper's levels are levels of the
+  "designed" ([THEORY-tmplm3bk](../theory.d/THEORY-tmplm3bk.md)) is the question the paper says cannot be
+  assumed. The same bound applies to [CLAIM-tmpzanrt](../claims.d/CLAIM-tmpzanrt.md).
+- **[CLAIM-1471](../claims.d/CLAIM-1471.md).** Parallel, no edge: the paper's levels are levels of the
   system a function is for, not of affect, and it expects functions at
-  adjoining levels to work together, while CLAIM-1471 says affect at one
+  adjoining levels to work together, while [CLAIM-1471](../claims.d/CLAIM-1471.md) says affect at one
   level is not inherited by another. The paper's "possible in principle"
-  conflict across levels is CLAIM-1471's case.
-- **CLAIM-439.** A report to governors is a group- or culture-level
+  conflict across levels is [CLAIM-1471](../claims.d/CLAIM-1471.md)'s case.
+- **[CLAIM-439](../claims.d/CLAIM-439.md).** A report to governors is a group- or culture-level
   emotional display on the paper's map; the paper's cultural level, where
   emotional constructions "reify and perpetuate cultural ideologies and
   power structures", is the place for a misreport that serves those who
   govern. Parallel, no edge.
-- **CLAIM-431.** Embarrassment's display signals "commitment to social
+- **[CLAIM-431](../claims.d/CLAIM-431.md).** Embarrassment's display signals "commitment to social
   norms" (ms. p. 9) whatever the embarrassed person's motive, which is
-  CLAIM-431's difficulty restated for persons. Parallel, no edge.
+  [CLAIM-431](../claims.d/CLAIM-431.md)'s difficulty restated for persons. Parallel, no edge.
 - **No instruction for machine-learning practice.**
 
 ## Limitations

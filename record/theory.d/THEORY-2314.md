@@ -54,7 +54,7 @@ reading confirm the work states this account.
 ## Note of 2026-12-08: Keltner and Haidt (1999), read
 
 Confirmation of the expected reading, with two corrections. Read in full in
-NOTE-tmpz6cut, from the authors' final manuscript (pages are the
+[NOTE-tmpz6cut](../notes.d/NOTE-tmpz6cut.md), from the authors' final manuscript (pages are the
 manuscript's). The four levels are stated (ms. pp. 2-3), with functions at
 each: the individual is informed ("Affect is a kind of information",
 ms. p. 5) and prepared; in the dyad "emotional expressions help
@@ -73,6 +73,6 @@ filed this account; promotion is the owner's.
 
 The paper's second thesis, that functional explanation weakens from
 selected function to interpretive fit as the level rises, is filed as
-THEORY-tmprrt7e. The "Bearing on the record" above holds with that bound:
+[THEORY-tmprrt7e](THEORY-tmprrt7e.md). The "Bearing on the record" above holds with that bound:
 the group level is where an organization's communicated claims would sit,
 and it is also where calling them designed to influence stops being safe.

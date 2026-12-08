@@ -25,10 +25,10 @@ line:
 - organizational-affect
 summary: >-
   A support judgement made when Scarantino (2017) was read
-  (NOTE-tmp3b3br) for LEAD-313, for the `corroborates` edge from
-  THEORY-tmplm3bk to CLAIM-1437. Partial: the reading carries three of the
+  ([NOTE-tmp3b3br](../notes.d/NOTE-tmp3b3br.md)) for [LEAD-313](../leads.d/LEAD-313.md), for the `corroborates` edge from
+  [THEORY-tmplm3bk](../theory.d/THEORY-tmplm3bk.md) to [CLAIM-1437](../claims.d/CLAIM-1437.md). Partial: the reading carries three of the
   claim's parts and is against a fourth. Where its naming differs, the
-  alternative that keeps Scarantino's names is CLAIM-tmpzanrt. Proposed:
+  alternative that keeps Scarantino's names is [CLAIM-tmpzanrt](../claims.d/CLAIM-tmpzanrt.md). Proposed:
   the inference holds for the parts named; whether partial support should
   stand as support for the whole claim is the owner's call. The wording is
   the assistant's (Claude, in this session).
@@ -40,7 +40,7 @@ summary: >-
 
 ## The inference
 
-CLAIM-1437 has four parts that a communicative account could bear on: a
+[CLAIM-1437](../claims.d/CLAIM-1437.md) has four parts that a communicative account could bear on: a
 state kept apart from the act that communicates it; a thin, non-intentional
 sense of "communicating" that does not count every influential state;
 misreport; and the naming, on which the act is the emotion and the state
@@ -53,9 +53,9 @@ others.
 - **The thin sense.** "communication is not merely natural information
   transfer but natural information transfer designed to influence
   recipients" (p. 169), designed by intention or by selection, and no
-  uptake is needed (n. 7, p. 169). CLAIM-1437's sense, "a signal whose
+  uptake is needed (n. 7, p. 169). [CLAIM-1437](../claims.d/CLAIM-1437.md)'s sense, "a signal whose
   function is to obtain authority", is this notion with its influence
-  specified. Supported, and it answers the second clause of CLAIM-1437's
+  specified. Supported, and it answers the second clause of [CLAIM-1437](../claims.d/CLAIM-1437.md)'s
   defeater: a state whose influence was not selected or produced for is
   not communication.
 - **Misreport.** Bared teeth "naturally mean anger and consequently express
@@ -64,7 +64,7 @@ others.
 - **The naming.** For Scarantino the emotion is the state and the
   expression the act, and an emotion can go unexpressed (p. 169, the
   bowlers). The reading is against calling the act the emotion, and gives
-  no internal addressee. Not supported; CLAIM-tmpzanrt holds the
+  no internal addressee. Not supported; [CLAIM-tmpzanrt](../claims.d/CLAIM-tmpzanrt.md) holds the
   alternative.
 
 ## Critical questions

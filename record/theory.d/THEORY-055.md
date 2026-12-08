@@ -217,12 +217,12 @@ well as substance.
 
 ## Note of 2026-12-08: Scarantino (2017), read
 
-A use, no edge. Scarantino (NOTE-tmp3b3br, for LEAD-313) lists Frijda's
+A use, no edge. Scarantino ([NOTE-tmp3b3br](../notes.d/NOTE-tmp3b3br.md), for [LEAD-313](../leads.d/LEAD-313.md)) lists Frijda's
 identification of emotions with action tendencies as one of three live
 accounts, beside emotions causing or containing them, and does not choose
 (p. 172). He relies on control precedence to explain why an emotional
 expression commits the expresser: "It is the presence of control
 precedence that justifies the claim that emotions lead to commitments to
-actions" (p. 180; THEORY-tmp9pyba). A communicative account can therefore
-keep Frijda's readiness as what is communicated, which was LEAD-313's
+actions" (p. 180; [THEORY-tmp9pyba](THEORY-tmp9pyba.md)). A communicative account can therefore
+keep Frijda's readiness as what is communicated, which was [LEAD-313](../leads.d/LEAD-313.md)'s
 first question.

@@ -185,19 +185,19 @@ A12 §16 (ChatGPT) proposes "a counterfactual test of organizational concern" th
 
 ## Note of 2026-12-08: Scarantino (2017), Van Kleef (2009) and Keltner and Haidt (1999), read
 
-Qualifies, no edge. LEAD-313 asked what honest and dishonest emotional
-signalling look like beside Trivers (THEORY-663). Scarantino (NOTE-tmp3b3br)
+Qualifies, no edge. [LEAD-313](../leads.d/LEAD-313.md) asked what honest and dishonest emotional
+signalling look like beside Trivers ([THEORY-663](../theory.d/THEORY-663.md)). Scarantino ([NOTE-tmp3b3br](../notes.d/NOTE-tmp3b3br.md))
 separates two things this claim runs together. Sincerity: an expression's
 moves "are both sincere just in case the agent is angry" (p. 176), and an
 expression expresses an emotion whether or not it is there (p. 177).
 Credibility: a commitment conveyed by an expression is credible to the
 degree an internal mechanism surrenders control, and reputational costs
-add to it (pp. 180-181; THEORY-tmp9pyba). For a corporation's expressed
+add to it (pp. 180-181; [THEORY-tmp9pyba](../theory.d/THEORY-tmp9pyba.md)). For a corporation's expressed
 remorse, credibility is observable (procedures that bind its future
 conduct, costs of backing out), and sincerity is this claim's question. So
 the claim's objection stands for sincerity and does not reach
 credibility: a corporation's remorse can be a credible commitment however
-it came to be put there. Van Kleef (NOTE-tmphg1e2) shows receivers
+it came to be put there. Van Kleef ([NOTE-tmphg1e2](../notes.d/NOTE-tmphg1e2.md)) shows receivers
 responding to scripted, insincere emotion, and Keltner and Haidt
-(NOTE-tmpz6cut) that an embarrassment display signals "commitment to
+([NOTE-tmpz6cut](../notes.d/NOTE-tmpz6cut.md)) that an embarrassment display signals "commitment to
 social norms" (ms. p. 9) whatever the motive behind it.

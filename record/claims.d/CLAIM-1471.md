@@ -129,7 +129,7 @@ case for self-governance).
 
 ## Note of 2026-12-08: Keltner and Haidt (1999), read
 
-A parallel, no edge. Keltner and Haidt (NOTE-tmpz6cut, for LEAD-313)
+A parallel, no edge. Keltner and Haidt ([NOTE-tmpz6cut](../notes.d/NOTE-tmpz6cut.md), for [LEAD-313](../leads.d/LEAD-313.md))
 sort emotion's social functions by four levels, individual, dyad, group
 and culture, each the system the function is for. Their levels are of
 function, not of affect, and they expect functions at adjoining levels to
@@ -137,5 +137,5 @@ function, not of affect, and they expect functions at adjoining levels to
 claim's case, an event significant with one sign at one level and the
 other at another, is that possible conflict. Their warning that functional
 explanation weakens from selected function to interpretive fit as the
-level rises (THEORY-tmprrt7e) applies to any function this claim
+level rises ([THEORY-tmprrt7e](../theory.d/THEORY-tmprrt7e.md)) applies to any function this claim
 attributes at an organization's level.

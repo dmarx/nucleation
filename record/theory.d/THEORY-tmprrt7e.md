@@ -38,13 +38,13 @@ defeated_if: >-
 bears_on:
 - QUESTION-544
 summary: >-
-  Keltner and Haidt (1999), read in full in NOTE-tmpz6cut: "because there
+  Keltner and Haidt (1999), read in full in [NOTE-tmpz6cut](../notes.d/NOTE-tmpz6cut.md): "because there
   is no over-arching selection mechanism culling out inefficient or poorly
   adapted cultures", "Functionalist approaches to the emotions should
   therefore vary by level of analysis as well" (ms. p. 3); socially
   constructed emotions fit social structures "from an interpretive
   viewpoint, rather than an efficiency viewpoint" (ms. p. 4). It bounds
-  the use of "designed to influence" (THEORY-tmplm3bk) for an
+  the use of "designed to influence" ([THEORY-tmplm3bk](THEORY-tmplm3bk.md)) for an
   organization's processes. The group level, between dyad and culture, is
   not placed on the gradient by the paper.
 ---
@@ -53,7 +53,7 @@ summary: >-
 
 # THEORY-tmprrt7e: Functional explanation of emotion weakens from selected function to interpretive fit as the level of analysis rises
 
-Dacher Keltner and Jonathan Haidt (1999), LIT-3300.
+Dacher Keltner and Jonathan Haidt (1999), [LIT-3300](../literature.d/LIT-3300.md).
 
 ## The account
 
@@ -71,16 +71,16 @@ viewpoint, rather than an efficiency viewpoint" (ms. p. 4).
 
 ## Bearing on the record
 
-CLAIM-1437 needs "communicating" in a thin, functional sense, a signal
+[CLAIM-1437](../claims.d/CLAIM-1437.md) needs "communicating" in a thin, functional sense, a signal
 whose function is to obtain authority, and Scarantino's notion
-(THEORY-tmplm3bk) makes that function a matter of design by intention or
+([THEORY-tmplm3bk](THEORY-tmplm3bk.md)) makes that function a matter of design by intention or
 selection. For an organization's processes neither is given: there is no
 natural selection among them, and intention is what the thin sense was
 meant to avoid. On this reading, a function claim about an organization's
 affective signals is interpretive unless the record names what selects
 them, such as the organization's revision of its own procedures. The same
-holds for CLAIM-tmpzanrt. A dated note on CLAIM-1437 records this; no
-`bounds` edge, since CLAIM-1437's text does not cite a limit of its scope
+holds for [CLAIM-tmpzanrt](../claims.d/CLAIM-tmpzanrt.md). A dated note on [CLAIM-1437](../claims.d/CLAIM-1437.md) records this; no
+`bounds` edge, since [CLAIM-1437](../claims.d/CLAIM-1437.md)'s text does not cite a limit of its scope
 here.
 
 ## What it does not show

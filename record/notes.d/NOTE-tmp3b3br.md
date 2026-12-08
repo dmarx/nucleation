@@ -27,7 +27,7 @@ summary: >-
   four speech-act analogues: it expresses the emotion, demands something
   of the recipient, represents the world, and commits the expresser, the
   last because the emotion's action tendency has Frijda's control
-  precedence. For CLAIM-1437 it is the closest support: it keeps the
+  precedence. For [CLAIM-1437](../claims.d/CLAIM-1437.md) it is the closest support: it keeps the
   state and the communicative act apart, gives "communicating" the thin,
   non-intentional sense the claim needs, and makes misreport possible; but
   it calls the act the expression and leaves the emotion the state.
@@ -151,61 +151,61 @@ communicative intention.
 
 ## Connections
 
-Takes Van Kleef's EASI paths (LIT-3286, NOTE-tmphg1e2) as the
+Takes Van Kleef's EASI paths ([LIT-3286](../literature.d/LIT-3286.md), [NOTE-tmphg1e2](NOTE-tmphg1e2.md)) as the
 communicative effects. Cites Keltner and colleagues' later social-
-functional work, not Keltner and Haidt 1999 (LIT-3300, NOTE-tmpz6cut).
-Builds on Fridlund 1994 (LIT-3301, unread) by reworking his Table of
+functional work, not Keltner and Haidt 1999 ([LIT-3300](../literature.d/LIT-3300.md), [NOTE-tmpz6cut](NOTE-tmpz6cut.md)).
+Builds on Fridlund 1994 ([LIT-3301](../literature.d/LIT-3301.md), unread) by reworking his Table of
 "declarations".
 
 ## Bearing on the record
 
-- **THEORY-2311, the expected account, is confirmed** (results 3, 6, 7),
+- **[THEORY-2311](../theory.d/THEORY-2311.md), the expected account, is confirmed** (results 3, 6, 7),
   with two precisions: the moves are performed by natural information,
   not intention, and the directive move is called "Imperative" and its
   content a "demand", not a request.
-- **CLAIM-1437: the closest support, with a relabelling.** The lead asks
+- **[CLAIM-1437](../claims.d/CLAIM-1437.md): the closest support, with a relabelling.** The lead asks
   whether a communicative account can keep Frijda's action readiness as
   the content communicated. Scarantino's does: the commissive move conveys
   the emotion's action tendency, and its credibility depends on that
   tendency's control precedence (result 7). He also supplies the thin
-  sense of "communicating" CLAIM-1437 says it needs, a signal "designed to
+  sense of "communicating" [CLAIM-1437](../claims.d/CLAIM-1437.md) says it needs, a signal "designed to
   influence recipients", by selection or by intention, with no intention
   to inform required and no uptake required (Assumptions). That answers
-  the second clause of CLAIM-1437's defeater: not every influential state
+  the second clause of [CLAIM-1437](../claims.d/CLAIM-1437.md)'s defeater: not every influential state
   is communication, only one whose influence by information is what it was
   selected or produced for. Misreport is built in (result 5) and sincerity
   is the presence of the emotion (result 4). But the arrangement differs:
   for Scarantino the emotion is the state (an action tendency, or what has
-  one) and the expression is the act. CLAIM-1437 calls the state affect
+  one) and the expression is the act. [CLAIM-1437](../claims.d/CLAIM-1437.md) calls the state affect
   and the act emotion. The reading supports the split; it does not support
   naming the act "emotion", and it gives no addressee inside the
   expresser. The alternative that keeps Scarantino's names is filed as
-  CLAIM-tmpzanrt; the support judgement is ARG-tmpyoh21.
-- **CLAIM-283: mapping, partial.** The lead asks whether TAP maps onto the
+  [CLAIM-tmpzanrt](../claims.d/CLAIM-tmpzanrt.md); the support judgement is [ARG-tmpyoh21](../arguments.d/ARG-tmpyoh21.md).
+- **[CLAIM-283](../claims.d/CLAIM-283.md): mapping, partial.** The lead asks whether TAP maps onto the
   claim and the grant as directive and uptake. Only in part. The
   imperative move is the directive, and a recipient's compliance is a
   communicative effect, the analogue of a perlocution, not uptake in
   Austin's sense. The precedence lives in the commissive move, inside the
   expresser: the emotion surrenders control and the expression makes that
   public. So TAP places claimed precedence in the expresser and a grant,
-  if any, in the recipient's effects, which is CLAIM-283's distinction
-  across two agents. Result 8 is CLAIM-283 inside one agent: the
+  if any, in the recipient's effects, which is [CLAIM-283](../claims.d/CLAIM-283.md)'s distinction
+  across two agents. Result 8 is [CLAIM-283](../claims.d/CLAIM-283.md) inside one agent: the
   emotion's commitment does not settle whether the agent escalates, which
   waits on the recipient's reaction.
-- **CLAIM-442.** Its "a perspective's valence is read on its claims",
-  which CLAIM-1437 needs read epistemically, matches TAP: expressions carry
+- **[CLAIM-442](../claims.d/CLAIM-442.md).** Its "a perspective's valence is read on its claims",
+  which [CLAIM-1437](../claims.d/CLAIM-1437.md) needs read epistemically, matches TAP: expressions carry
   natural information about a prior state (result 5).
-- **CLAIM-431 and THEORY-663.** TAP separates sincerity (is the emotion
+- **[CLAIM-431](../claims.d/CLAIM-431.md) and [THEORY-663](../theory.d/THEORY-663.md).** TAP separates sincerity (is the emotion
   there) from credibility (is control surrendered, and are there
   reputational costs). For a corporation's expressed remorse, the second is
-  observable and the first is CLAIM-431's question; TAP says a commitment
+  observable and the first is [CLAIM-431](../claims.d/CLAIM-431.md)'s question; TAP says a commitment
   can be credible without settling sincerity. It qualifies the objection
   by giving honest signalling a test that does not need the remorse to be
   remorse. A parallel to Trivers's sham emotions, no edge.
-- **CLAIM-1479.** TAP's moves are fixed in content (result 9); an
+- **[CLAIM-1479](../claims.d/CLAIM-1479.md).** TAP's moves are fixed in content (result 9); an
   expression cannot reshape the receiver's evaluative apparatus except by
   the fixed demand it carries. A contrast, no edge.
-- **THEORY-055.** Scarantino relies on Frijda's control precedence and
+- **[THEORY-055](../theory.d/THEORY-055.md).** Scarantino relies on Frijda's control precedence and
   lists Frijda's identification of emotions with action tendencies as one
   of three live accounts (p. 172), without choosing.
 - **No instruction for machine-learning practice.**
@@ -224,5 +224,5 @@ states" without benefit to the signaler, p. 178) is stated, not tested.
 Whether a move of an organization's process toward another process,
 designed by an organization's selection of its own procedures rather than
 by natural selection, counts as a signal in this sense; Keltner and Haidt
-(NOTE-tmpz6cut) warn that function at the group and cultural levels is
+([NOTE-tmpz6cut](NOTE-tmpz6cut.md)) warn that function at the group and cultural levels is
 weaker than selected function.

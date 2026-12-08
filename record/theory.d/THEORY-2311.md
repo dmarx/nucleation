@@ -53,7 +53,7 @@ reading confirm the work states this account.
 
 ## Note of 2026-12-08: Scarantino (2017), read
 
-Confirmation of the expected reading. Read in full in NOTE-tmp3b3br, the
+Confirmation of the expected reading. Read in full in [NOTE-tmp3b3br](../notes.d/NOTE-tmp3b3br.md), the
 work states each clause: "the core tenet of TAP is that emotional
 expressions are a means not only of expressing what's inside but also of
 directing other people's behavior, of representing what the world is like
@@ -69,12 +69,12 @@ reading independent of the prior knowledge that filed this account;
 promotion is the owner's.
 
 The "Bearing on the record" above needs one correction. Its directive
-function is the nearest candidate for CLAIM-1437's claim to precedence
+function is the nearest candidate for [CLAIM-1437](../claims.d/CLAIM-1437.md)'s claim to precedence
 only in part: the precedence lives in the commissive move, which commits
 the expresser because the emotion's action tendency has control
-precedence (THEORY-tmp9pyba), while the imperative move demands of the
+precedence ([THEORY-tmp9pyba](THEORY-tmp9pyba.md)), while the imperative move demands of the
 receiver. And Scarantino's uptake is not a grant: a receiver's compliance
 is a communicative effect, the analogue of a perlocution (p. 175).
-Scarantino's notion of communication is filed as THEORY-tmplm3bk; the
-support judgement for CLAIM-1437 is ARG-tmpyoh21, and the alternative that
-keeps his naming of state and act is CLAIM-tmpzanrt.
+Scarantino's notion of communication is filed as [THEORY-tmplm3bk](THEORY-tmplm3bk.md); the
+support judgement for [CLAIM-1437](../claims.d/CLAIM-1437.md) is [ARG-tmpyoh21](../arguments.d/ARG-tmpyoh21.md), and the alternative that
+keeps his naming of state and act is [CLAIM-tmpzanrt](../claims.d/CLAIM-tmpzanrt.md).

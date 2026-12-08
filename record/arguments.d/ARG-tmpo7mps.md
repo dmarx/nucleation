@@ -22,8 +22,8 @@ line:
 - organizational-affect
 summary: >-
   A support judgement made when Van Kleef (2009) was read
-  (NOTE-tmphg1e2), for the `corroborates` edge from THEORY-2328 to
-  CLAIM-1468. The evidence is for one of the claim's separations, the
+  ([NOTE-tmphg1e2](../notes.d/NOTE-tmphg1e2.md)), for the `corroborates` edge from [THEORY-2328](../theory.d/THEORY-2328.md) to
+  [CLAIM-1468](../claims.d/CLAIM-1468.md). The evidence is for one of the claim's separations, the
   receiver's affective uptake against the grant, between persons; the
   claim's other separations and its intra-organizational case are not
   touched. Proposed: the inference holds for interpersonal expression;
@@ -37,9 +37,9 @@ summary: >-
 
 ## The inference
 
-CLAIM-1468 holds that an affective communication can reach a receiver,
+[CLAIM-1468](../claims.d/CLAIM-1468.md) holds that an affective communication can reach a receiver,
 change its affect, and still obtain no authority over what it asked for.
-THEORY-2328 reads Van Kleef as holding that an emotional expression moves
+[THEORY-2328](../theory.d/THEORY-2328.md) reads Van Kleef as holding that an emotional expression moves
 an observer by two paths that can diverge. The reading reports both
 outcomes from the same expressed emotion. By the inferential path,
 negotiators "with an angry opponent made larger concessions" (p. 185),
@@ -60,7 +60,7 @@ not granted. Uptake and grant come apart.
   and exclusion (p. 186; coalition exclusion, citing Van Beest et al.
   2008) run against it.
 - **Does it tell the hypothesis apart from its rivals?** Against the rival
-  that uptake is grant (CLAIM-1437 before its version 2), yes. It does not
+  that uptake is grant ([CLAIM-1437](../claims.d/CLAIM-1437.md) before its version 2), yes. It does not
   separate the claim's finer stages (transmission, interpretive uptake,
   practical efficacy) from one another; it reports inference and affective
   reaction, which map onto the claim's interpretive and affective uptake.

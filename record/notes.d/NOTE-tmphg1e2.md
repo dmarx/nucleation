@@ -23,9 +23,9 @@ summary: >-
   appraisals and intentions, and affective reactions (contagion, liking),
   which can converge or pull opposite ways; thorough information processing
   favours inference, and social-relational factors that make the expression
-  (in)appropriate shift the balance. For CLAIM-1437 it is evidence, from the
+  (in)appropriate shift the balance. For [CLAIM-1437](../claims.d/CLAIM-1437.md) it is evidence, from the
   receiver's side, that an emotional expression can be taken up without
-  being granted (CLAIM-1468), and that scripted expressions with no emotion
+  being granted ([CLAIM-1468](../claims.d/CLAIM-1468.md)), and that scripted expressions with no emotion
   behind them still move receivers, so that a misreport works.
 ---
 <!-- inactive-ok-file: CLAIM-1437 THEORY-2328 CLAIM-431 THEORY-663 CLAIM-442 CLAIM-439 — Proposed; the claims and readings this reading is set against -->
@@ -115,42 +115,42 @@ can diverge, and which one wins depends on the observer and the setting.
 ## Connections
 
 Builds on Schwarz and Clore's affect-as-information and on Keltner and
-Haidt (1999), which it recommends (LIT-3300, read in
-NOTE-tmpz6cut). Scarantino (2017; LIT-3285, NOTE-tmp3b3br) takes the
+Haidt (1999), which it recommends ([LIT-3300](../literature.d/LIT-3300.md), read in
+[NOTE-tmpz6cut](NOTE-tmpz6cut.md)). Scarantino (2017; [LIT-3285](../literature.d/LIT-3285.md), [NOTE-tmp3b3br](NOTE-tmp3b3br.md)) takes the
 two paths as the "communicative effects" of an expression, the analogue of
 perlocutionary effects.
 
 ## Bearing on the record
 
-- **THEORY-2328, the expected account, is confirmed.** Each clause is
+- **[THEORY-2328](../theory.d/THEORY-2328.md), the expected account, is confirmed.** Each clause is
   stated: the two routes (result 1), the inferential content (feelings,
   appraisals, intentions), and the moderators, information processing and
   social-relational factors acting through perceived appropriateness
   (result 6).
-- **CLAIM-1437: supporting on the receiver side, bounding on its
+- **[CLAIM-1437](../claims.d/CLAIM-1437.md): supporting on the receiver side, bounding on its
   addressee.** EASI is a model of uptake, and its uptake is not one thing.
   A concession to an angry counterpart (result 2) is a grant in
-  CLAIM-1437's sense, made on an inference. The same anger can instead
+  [CLAIM-1437](../claims.d/CLAIM-1437.md)'s sense, made on an inference. The same anger can instead
   change the receiver's own affect and lead to retaliation or exclusion
-  (results 4 and 6). That is the separation CLAIM-1468 makes, that
+  (results 4 and 6). That is the separation [CLAIM-1468](../claims.d/CLAIM-1468.md) makes, that
   affective uptake is not a grant, and EASI gives it experimental footing.
   The concessions in result 2 were made to scripted verbal emotion from a
   simulated opponent with no emotion behind it, and result 3 reports
   strategic display: an expression that misreports works on its receiver,
-  as CLAIM-1437's "an emotion can misreport the affect it communicates"
+  as [CLAIM-1437](../claims.d/CLAIM-1437.md)'s "an emotion can misreport the affect it communicates"
   needs. The bound: EASI's observer is always another person, and its
   content is information, not a claim; it neither supports nor refutes an
   internal addressee, and it describes what the observer does with the
   expression, not what the expression asks for.
-- **CLAIM-442's epistemic reading.** CLAIM-1437 asks that "a perspective's
+- **[CLAIM-442](../claims.d/CLAIM-442.md)'s epistemic reading.** [CLAIM-1437](../claims.d/CLAIM-1437.md) asks that "a perspective's
   valence is read on its claims" be epistemic. EASI's inferential path is
   that reading in an observer: the expression is evidence about a state
   prior to it.
-- **CLAIM-431 and THEORY-663.** EASI does not ask whether an
+- **[CLAIM-431](../claims.d/CLAIM-431.md) and [THEORY-663](../theory.d/THEORY-663.md).** EASI does not ask whether an
   expression is sincere. Its observers respond to what they infer and
   react to, so a corporation's expressed remorse would work by the same
   paths whether or not it is remorse; this neither answers nor sharpens
-  CLAIM-431's objection. Parallel, no edge.
+  [CLAIM-431](../claims.d/CLAIM-431.md)'s objection. Parallel, no edge.
 - **No instruction for machine-learning practice.**
 
 ## Limitations
@@ -168,4 +168,4 @@ accurately" (p. 187) it marks as an open empirical question.
 
 Whether the two paths and their moderators hold when the expresser is a
 group or an organization and the observer a governing body, which is
-CLAIM-1437's system-level case (CLAIM-439's report to governors).
+[CLAIM-1437](../claims.d/CLAIM-1437.md)'s system-level case ([CLAIM-439](../claims.d/CLAIM-439.md)'s report to governors).

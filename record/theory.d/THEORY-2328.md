@@ -55,7 +55,7 @@ reading confirm the work states this account.
 
 ## Note of 2026-12-08: Van Kleef (2009), read
 
-Confirmation of the expected reading. Read in full in NOTE-tmphg1e2, the
+Confirmation of the expected reading. Read in full in [NOTE-tmphg1e2](../notes.d/NOTE-tmphg1e2.md), the
 work states each clause: expressions affect observers "by triggering
 inferential processes and/or affective reactions in them" (p. 184); the
 inferences are about the expresser's "feelings, attitudes, relational
@@ -69,10 +69,10 @@ well as contagion (p. 186). The promote_when is met, by a reading
 independent of the prior knowledge that filed this account; promotion is
 the owner's.
 
-`corroborates` CLAIM-1468 is added: anger drew concession by the
+`corroborates` [CLAIM-1468](../claims.d/CLAIM-1468.md) is added: anger drew concession by the
 inferential path and, by the affective path, reciprocal anger, dislike and
 retaliation (pp. 185-187), so an expression's uptake can change the
-receiver's affect and grant nothing (ARG-tmpo7mps). The "Bearing on the
+receiver's affect and grant nothing ([ARG-tmpo7mps](../arguments.d/ARG-tmpo7mps.md)). The "Bearing on the
 record" above holds: the inferential route is the observer-side
-counterpart of CLAIM-1437's uptake, and a grant made on it is one kind of
+counterpart of [CLAIM-1437](../claims.d/CLAIM-1437.md)'s uptake, and a grant made on it is one kind of
 uptake among others.

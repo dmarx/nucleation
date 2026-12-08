@@ -97,26 +97,26 @@ A5 §8 (ChatGPT, 2026-11-28) says its first two candidates "bear most directly o
 
 ## Note of 2026-12-08: the communicative accounts of emotion, read
 
-LEAD-313's three non-book works were read for alternative D,
-CLAIM-1437: Scarantino (2017, NOTE-tmp3b3br), Van Kleef (2009,
-NOTE-tmphg1e2) and Keltner and Haidt (1999, NOTE-tmpz6cut). Fridlund's
-book (LIT-3301) is out of the run's scope.
+[LEAD-313](../leads.d/LEAD-313.md)'s three non-book works were read for alternative D,
+[CLAIM-1437](../claims.d/CLAIM-1437.md): Scarantino (2017, [NOTE-tmp3b3br](../notes.d/NOTE-tmp3b3br.md)), Van Kleef (2009,
+[NOTE-tmphg1e2](../notes.d/NOTE-tmphg1e2.md)) and Keltner and Haidt (1999, [NOTE-tmpz6cut](../notes.d/NOTE-tmpz6cut.md)). Fridlund's
+book ([LIT-3301](../literature.d/LIT-3301.md)) is out of the run's scope.
 
 - A communicative account can keep Frijda's action readiness as the
   content communicated: Scarantino's does, and needs it, since an
   expression's commitment is credible because the emotion's tendency has
-  control precedence (THEORY-tmp9pyba).
+  control precedence ([THEORY-tmp9pyba](../theory.d/THEORY-tmp9pyba.md)).
 - It does so with the state named the emotion and the act named the
   expression. That arrangement is filed as an alternative beside D,
-  CLAIM-tmpzanrt, which keeps D's split without splitting TERM-094. The
+  [CLAIM-tmpzanrt](../claims.d/CLAIM-tmpzanrt.md), which keeps D's split without splitting [TERM-094](../terms.d/TERM-094.md). The
   owner chooses between them, or neither.
 - A grant is one kind of an expression's effect among others (Van Kleef's
-  inference and affective reaction; THEORY-2328, ARG-tmpo7mps for
-  CLAIM-1468).
+  inference and affective reaction; [THEORY-2328](../theory.d/THEORY-2328.md), [ARG-tmpo7mps](../arguments.d/ARG-tmpo7mps.md) for
+  [CLAIM-1468](../claims.d/CLAIM-1468.md)).
 - "Communicating" has a worked thin sense, designed by intention or
-  selection to influence through information (THEORY-tmplm3bk), but for an
+  selection to influence through information ([THEORY-tmplm3bk](../theory.d/THEORY-tmplm3bk.md)), but for an
   organization's processes the design must be argued, not assumed
-  (THEORY-tmprrt7e).
+  ([THEORY-tmprrt7e](../theory.d/THEORY-tmprrt7e.md)).
 
 The readings bear on D and its variant; they say nothing for or against
 A, B or C.

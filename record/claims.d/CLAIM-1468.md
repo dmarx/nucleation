@@ -101,13 +101,13 @@ coincide; the claim is only that they need not.
 
 ## Note of 2026-12-08: Van Kleef (2009), read
 
-Evidence, with an edge. Van Kleef's EASI model (THEORY-2328, read in
-NOTE-tmphg1e2 for LEAD-313) reports that the same expressed anger can draw
+Evidence, with an edge. Van Kleef's EASI model ([THEORY-2328](../theory.d/THEORY-2328.md), read in
+[NOTE-tmphg1e2](../notes.d/NOTE-tmphg1e2.md) for [LEAD-313](../leads.d/LEAD-313.md)) reports that the same expressed anger can draw
 a concession by the inferential path and, by the affective path,
 reciprocal anger, dislike, and retaliation when it is judged
 inappropriate (pp. 185-187): the receiver's affect is changed and nothing
-is granted. THEORY-2328 now `corroborates` this claim; the support
-judgement is ARG-tmpo7mps, for interpersonal expression only. Scarantino
-(NOTE-tmp3b3br) agrees in his terms: an expression's effects on a
+is granted. [THEORY-2328](../theory.d/THEORY-2328.md) now `corroborates` this claim; the support
+judgement is [ARG-tmpo7mps](../arguments.d/ARG-tmpo7mps.md), for interpersonal expression only. Scarantino
+([NOTE-tmp3b3br](../notes.d/NOTE-tmp3b3br.md)) agrees in his terms: an expression's effects on a
 receiver, inference and affective reaction among them, are not its moves
 (p. 177).

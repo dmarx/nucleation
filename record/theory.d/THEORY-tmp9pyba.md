@@ -39,20 +39,20 @@ defeated_if: >-
 bears_on:
 - QUESTION-544
 summary: >-
-  Scarantino (2017), read in full in NOTE-tmp3b3br, pp. 180-181: "It is
+  Scarantino (2017), read in full in [NOTE-tmp3b3br](../notes.d/NOTE-tmp3b3br.md), pp. 180-181: "It is
   the presence of control precedence that justifies the claim that
   emotions lead to commitments to actions"; "emotions commit you but
   without the settledness of full-fledged intentions". It joins Frijda's
-  control precedence (THEORY-055) to a communicative act: the precedence
+  control precedence ([THEORY-055](THEORY-055.md)) to a communicative act: the precedence
   is inside the expresser, and the expression makes it public. A note on
-  CLAIM-283, which separates claimed precedence from granted authority,
+  [CLAIM-283](../claims.d/CLAIM-283.md), which separates claimed precedence from granted authority,
   says how far it bears there.
 ---
 <!-- inactive-ok-file: THEORY-055 CLAIM-1437 — Proposed; Frijda's account, which this reading uses, and the claim it bears on -->
 
 # THEORY-tmp9pyba: Emotional expressions commit the expresser because the emotion's action tendency has control precedence
 
-Andrea Scarantino (2017), LIT-3285.
+Andrea Scarantino (2017), [LIT-3285](../literature.d/LIT-3285.md).
 
 ## The account
 
@@ -75,10 +75,10 @@ expression" (p. 181).
 
 It is the lead's first question answered for one account: a communicative
 account that keeps Frijda's action readiness as the content communicated,
-and needs it there. For CLAIM-1437 it is support with a difference of
+and needs it there. For [CLAIM-1437](../claims.d/CLAIM-1437.md) it is support with a difference of
 names: what the expression communicates is the emotion's readiness, as
-CLAIM-1437's affect is communicated, but Scarantino calls the
-communicated state the emotion. For CLAIM-283 it places claimed
+[CLAIM-1437](../claims.d/CLAIM-1437.md)'s affect is communicated, but Scarantino calls the
+communicated state the emotion. For [CLAIM-283](../claims.d/CLAIM-283.md) it places claimed
 precedence in the expresser, and the escalation that waits on the
 receiver shows that the precedence an emotion claims does not by itself
 settle what the expresser does.

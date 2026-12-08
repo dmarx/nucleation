@@ -68,38 +68,38 @@ Each work is one reading. Delegating the reading waits for the owner.
 
 A delegated run read in full the three works this lead names that are not
 books, and filed each by the read-and-file procedure. Fridlund's book
-(LIT-3301) was outside the run and stays Deferred; Scarantino quotes it,
+([LIT-3301](../literature.d/LIT-3301.md)) was outside the run and stays Deferred; Scarantino quotes it,
 noted there.
 
-- **Scarantino 2017** (LIT-3285, NOTE-tmp3b3br), from the author's own
-  site. Supports CLAIM-1437's split of state from communicative act, its
-  thin sense of communicating (THEORY-tmplm3bk, which corroborates it) and
+- **Scarantino 2017** ([LIT-3285](../literature.d/LIT-3285.md), [NOTE-tmp3b3br](../notes.d/NOTE-tmp3b3br.md)), from the author's own
+  site. Supports [CLAIM-1437](../claims.d/CLAIM-1437.md)'s split of state from communicative act, its
+  thin sense of communicating ([THEORY-tmplm3bk](../theory.d/THEORY-tmplm3bk.md), which corroborates it) and
   its misreport, and is against its naming of the act as the emotion
-  (ARG-tmpyoh21). It keeps Frijda's readiness as the content communicated:
+  ([ARG-tmpyoh21](../arguments.d/ARG-tmpyoh21.md)). It keeps Frijda's readiness as the content communicated:
   an expression commits because the emotion's tendency has control
-  precedence (THEORY-tmp9pyba). The alternative with Scarantino's names is
-  CLAIM-tmpzanrt, for the owner's choice. Its mapping onto CLAIM-283 is
+  precedence ([THEORY-tmp9pyba](../theory.d/THEORY-tmp9pyba.md)). The alternative with Scarantino's names is
+  [CLAIM-tmpzanrt](../claims.d/CLAIM-tmpzanrt.md), for the owner's choice. Its mapping onto [CLAIM-283](../claims.d/CLAIM-283.md) is
   partial: the precedence sits in the commissive move, inside the
   expresser, and a receiver's compliance is a communicative effect, not
   uptake.
-- **Van Kleef 2009** (LIT-3286, NOTE-tmphg1e2), from the University of
+- **Van Kleef 2009** ([LIT-3286](../literature.d/LIT-3286.md), [NOTE-tmphg1e2](../notes.d/NOTE-tmphg1e2.md)), from the University of
   Amsterdam's repository. Supports the receiver side: inference and
   affective reaction can diverge, so a grant is one kind of uptake
-  (ARG-tmpo7mps, for CLAIM-1468); scripted emotion works on receivers.
-- **Keltner and Haidt 1999** (LIT-3300, NOTE-tmpz6cut), from the authors'
+  ([ARG-tmpo7mps](../arguments.d/ARG-tmpo7mps.md), for [CLAIM-1468](../claims.d/CLAIM-1468.md)); scripted emotion works on receivers.
+- **Keltner and Haidt 1999** ([LIT-3300](../literature.d/LIT-3300.md), [NOTE-tmpz6cut](../notes.d/NOTE-tmpz6cut.md)), from the authors'
   manuscript on a USC course page. A frame (levels for the claim's
   addressees) and a bound: functional claims weaken above the dyad
-  (THEORY-tmprrt7e), so an organization's signals are "designed" only if
+  ([THEORY-tmprrt7e](../theory.d/THEORY-tmprrt7e.md)), so an organization's signals are "designed" only if
   the record names what selects them.
-- **Honest and dishonest signalling**, for CLAIM-431 beside THEORY-663:
+- **Honest and dishonest signalling**, for [CLAIM-431](../claims.d/CLAIM-431.md) beside [THEORY-663](../theory.d/THEORY-663.md):
   Scarantino separates sincerity (the emotion is present) from credibility
-  (control surrendered, reputational costs); a dated note on CLAIM-431
+  (control surrendered, reputational costs); a dated note on [CLAIM-431](../claims.d/CLAIM-431.md)
   says how far that qualifies the objection.
 
-The expected readings THEORY-2311, THEORY-2328 and THEORY-2314 are
+The expected readings [THEORY-2311](../theory.d/THEORY-2311.md), [THEORY-2328](../theory.d/THEORY-2328.md) and [THEORY-2314](../theory.d/THEORY-2314.md) are
 confirmed, with corrections noted on each; their promote_when is met by
 independent readings, and promotion is the owner's. What remains: the
-choice between CLAIM-1437 and CLAIM-tmpzanrt; Fridlund's book; and
+choice between [CLAIM-1437](../claims.d/CLAIM-1437.md) and [CLAIM-tmpzanrt](../claims.d/CLAIM-tmpzanrt.md); Fridlund's book; and
 whether an organization's revision of its own procedures counts as the
 selection that makes its signals designed. Status and stage are the
 owner's.

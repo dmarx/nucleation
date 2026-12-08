@@ -162,7 +162,7 @@ quantity from what one motive claims.
 ## Note of 2026-12-08: Scarantino (2017), read
 
 A parallel, no edge. Scarantino's theory of affective pragmatics, read
-in NOTE-tmp3b3br for LEAD-313, maps this claim's distinction onto
+in [NOTE-tmp3b3br](../notes.d/NOTE-tmp3b3br.md) for [LEAD-313](../leads.d/LEAD-313.md), maps this claim's distinction onto
 expression only in part. The lead asked whether the claim and the grant
 map onto a directive and its uptake. In Scarantino the directive move (an
 "Imperative", whose content is a demand) is addressed to the receiver,
@@ -170,7 +170,7 @@ and the receiver's compliance is a communicative effect, the analogue of a
 perlocution, not uptake (p. 175). The precedence sits elsewhere, in the
 commissive move: an expression commits the expresser because the
 emotion's action tendency has control precedence, "the more intense the
-emotion, the more control is surrendered" (p. 180; THEORY-tmp9pyba). He
+emotion, the more control is surrendered" (p. 180; [THEORY-tmp9pyba](../theory.d/THEORY-tmp9pyba.md)). He
 does not separate claimed from granted precedence inside the expresser;
 he writes as if the emotion's precedence were effective. But he also
 holds that the commitment lacks an intention's settledness: "my decision

@@ -40,13 +40,13 @@ bears_on:
 corroborates:
 - CLAIM-1437
 summary: >-
-  Scarantino (2017), read in full in NOTE-tmp3b3br: "communication is not
+  Scarantino (2017), read in full in [NOTE-tmp3b3br](../notes.d/NOTE-tmp3b3br.md): "communication is not
   merely natural information transfer but natural information transfer
   designed to influence recipients" (p. 169), the design "voluntarily by
   means of individual intentions or involuntarily by means of selective
   pressures like natural or even cultural selection" (p. 169), and with no
   uptake required (n. 7, p. 169). It is the thin sense of "communicating"
-  CLAIM-1437 says it needs, and its line against "every influential
+  [CLAIM-1437](../claims.d/CLAIM-1437.md) says it needs, and its line against "every influential
   state". Scarantino states it as the currently dominant notion and cites
   his own earlier work (2013) for it; he does not argue it here.
 ---
@@ -54,7 +54,7 @@ summary: >-
 
 # THEORY-tmplm3bk: Communication is information transfer designed to influence, by intention or by selection
 
-Andrea Scarantino (2017), LIT-3285.
+Andrea Scarantino (2017), [LIT-3285](../literature.d/LIT-3285.md).
 
 ## The account
 
@@ -71,14 +71,14 @@ picks up such information and is influenced by it" (n. 7, p. 169).
 
 ## Bearing on the record
 
-CLAIM-1437 says "communicating" needs "a thin sense": "a signal whose
+[CLAIM-1437](../claims.d/CLAIM-1437.md) says "communicating" needs "a thin sense": "a signal whose
 function is to obtain authority from processes able to grant it", not an
 intention to inform, and fears that too thin a sense would count every
 influential state. This notion is that thin sense with a line drawn: an
 influential state is communication only if influence through its
 information is what it was selected or produced for. A state that merely
 has effects on other processes is not. That is the `corroborates` edge,
-argued in ARG-tmpyoh21. Its "no uptake required" matches CLAIM-1437's
+argued in [ARG-tmpyoh21](../arguments.d/ARG-tmpyoh21.md). Its "no uptake required" matches [CLAIM-1437](../claims.d/CLAIM-1437.md)'s
 "a claim can be heard without being granted" and goes further: it can be
 unheard.
 
