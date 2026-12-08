@@ -6,3 +6,4 @@
 
 - [CLAIM-tmpb6gpn](record/claims.d/CLAIM-tmpb6gpn.md) no longer attributes its integration-and-autonomy sentence to Slaby: it is ChatGPT's, and Slaby's paper supports only its shape.
 - The filer's brief is persisted as `file-reading` v1, and the read-and-file skill names it.
+- The `register-works` brief is at v6: OpenAlex comes before Crossref, and a set of NOTEs can be its source, for the works a reading quotes at second hand.
