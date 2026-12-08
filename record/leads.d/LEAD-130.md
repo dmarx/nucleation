@@ -62,9 +62,9 @@ the record did are cited; ones that object are filed as objections.
 
 ## Note of 2026-12-08: the readings run
 
-Sought: Berenstain (LIT-2264), Dotson (LIT-2261), MacLean and Behnam
-(LIT-2247), then Harding (LIT-1322) and Rubel (LIT-2659); Medina
-(LIT-2251), a book, was out of the run's scope. None of the articles could
+Sought: Berenstain ([LIT-2264](../literature.d/LIT-2264.md)), Dotson ([LIT-2261](../literature.d/LIT-2261.md)), MacLean and Behnam
+([LIT-2247](../literature.d/LIT-2247.md)), then Harding ([LIT-1322](../literature.d/LIT-1322.md)) and Rubel ([LIT-2659](../literature.d/LIT-2659.md)); Medina
+([LIT-2251](../literature.d/LIT-2251.md)), a book, was out of the run's scope. None of the articles could
 be read lawfully from this client.
 
 - **Berenstain**: Unfetched. Ergo's own copy (quod.lib.umich.edu) and
@@ -78,16 +78,16 @@ be read lawfully from this client.
   upload, both challenged).
 - **Harding** and **Rubel**: no new route; not retried.
 
-Read instead: Applebaum 2021 (LIT-tmptk6qe, NOTE-tmp3q88g,
-THEORY-tmppez48), a neighbour that restates Berenstain and Dotson.
+Read instead: Applebaum 2021 ([LIT-tmptk6qe](../literature.d/LIT-tmptk6qe.md), [NOTE-tmp3q88g](../notes.d/NOTE-tmp3q88g.md),
+[THEORY-tmppez48](../theory.d/THEORY-tmppez48.md)), a neighbour that restates Berenstain and Dotson.
 
 **What would count, so far.** On the restatement, neither Berenstain nor
-Dotson states CLAIM-624's duty or QUESTION-468's distinction before the
+Dotson states [CLAIM-624](../claims.d/CLAIM-624.md)'s duty or [QUESTION-468](../questions.d/QUESTION-468.md)'s distinction before the
 record did, and neither objects. They give parallels at the level of
 knowers and groups: the cost of correction falls on the harmed
-(CLAIM-624's claimant side), dominant frameworks are protected from
-challenge (CLAIM-025), and uptake is blocked after admission (CLAIM-403,
-CLAIM-406). For QUESTION-468's part 1 they give a candidate mark, benefit
+([CLAIM-624](../claims.d/CLAIM-624.md)'s claimant side), dominant frameworks are protected from
+challenge ([CLAIM-025](../claims.d/CLAIM-025.md)), and uptake is blocked after admission ([CLAIM-403](../claims.d/CLAIM-403.md),
+[CLAIM-406](../claims.d/CLAIM-406.md)). For [QUESTION-468](../questions.d/QUESTION-468.md)'s part 1 they give a candidate mark, benefit
 together with control of the terms, not a test. These answers are
 provisional until the originals are read. MacLean and Behnam, the one
 organizational work and the likeliest to state the duty's organizational

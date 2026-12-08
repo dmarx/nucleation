@@ -273,7 +273,7 @@ this claim.
 
 ## Note of 2026-12-08: Applebaum, read
 
-Applebaum 2021 (LIT-tmptk6qe, NOTE-tmp3q88g), read for LEAD-130, describes
+Applebaum 2021 ([LIT-tmptk6qe](../literature.d/LIT-tmptk6qe.md), [NOTE-tmp3q88g](../notes.d/NOTE-tmp3q88g.md)), read for [LEAD-130](../leads.d/LEAD-130.md), describes
 withdrawal as a response to anticipated non-uptake (Dotson's testimonial
 smothering, pp. 63 and 71) and to Berenstain's "default skepticism of the
 privileged" (p. 69). Silence chosen because uptake is not expected keeps

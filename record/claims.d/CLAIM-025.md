@@ -238,7 +238,7 @@ capacity. No status change. The wording of this note is the assistant's (Claude,
 
 ## Note of 2026-12-08: Applebaum, read
 
-Applebaum 2021 (LIT-tmptk6qe, NOTE-tmp3q88g), read for LEAD-130, gives the
+Applebaum 2021 ([LIT-tmptk6qe](../literature.d/LIT-tmptk6qe.md), [NOTE-tmp3q88g](../notes.d/NOTE-tmp3q88g.md)), read for [LEAD-130](../leads.d/LEAD-130.md), gives the
 note "Organized ignorance" a further statement from the epistemic-injustice
 literature, after Dotson: "dominant systems of meaning ... contain the
 'seeds of their own preservation'" (p. 66), sustained by willful
@@ -247,5 +247,5 @@ because it is buttressed by dominant epistemic frames" (p. 68). As with
 A24's account, the source of the insulation is social position, not
 defensive routine, and the subject is dominant knowers, not an
 organization's regime. A parallel; no relation written. Dotson 2012
-(LIT-2261), which the note's line of thought would most want, was not
+([LIT-2261](../literature.d/LIT-2261.md)), which the note's line of thought would most want, was not
 reached. No status change.

@@ -4,7 +4,7 @@ status_note: >-
   Read 2026-12-08 in full (pp. 60–77, notes included) from the publisher's
   free PDF, which the DOI resolves to (the Philosophy of Education
   Society's site, hosted on filesusr.com). Registered as a stand-in for
-  Berenstain 2016 (LIT-2264) and Dotson 2012 (LIT-2261), neither of which
+  Berenstain 2016 ([LIT-2264](LIT-2264.md)) and Dotson 2012 ([LIT-2261](LIT-2261.md)), neither of which
   could be read: it restates Berenstain's epistemic exploitation and
   Dotson's contributory injustice, at second hand.
 title: 'Racial Battle Fatigue, Epistemic Exploitation and Willful Ignorance'
@@ -76,9 +76,9 @@ Applebaum, B. (2021). "Racial Battle Fatigue, Epistemic Exploitation and Willful
 
 ## Standing in the record
 
-A neighbour read in place of Berenstain 2016 (LIT-2264) and Dotson
-2012 (LIT-2261), for LEAD-130. It restates both in paraphrase,
+A neighbour read in place of Berenstain 2016 ([LIT-2264](LIT-2264.md)) and Dotson
+2012 ([LIT-2261](LIT-2261.md)), for [LEAD-130](../leads.d/LEAD-130.md). It restates both in paraphrase,
 with one short quotation from Berenstain (p. 578) and none from Dotson
 2012, so it stands in for what each is cited for, not for their
 arguments. It also restates Pohlhaus's willful hermeneutical ignorance
-(LIT-1311, Unavailable).
+([LIT-1311](LIT-1311.md), Unavailable).

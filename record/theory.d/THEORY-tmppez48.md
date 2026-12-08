@@ -42,7 +42,7 @@ bears_on:
 
 # THEORY-tmppez48: Epistemic exploitation and contributory injustice are willful ignorance
 
-Applebaum (2021), LIT-tmptk6qe; read in NOTE-tmp3q88g.
+Applebaum (2021), [LIT-tmptk6qe](../literature.d/LIT-tmptk6qe.md); read in [NOTE-tmp3q88g](../notes.d/NOTE-tmp3q88g.md).
 
 ## The account
 
@@ -53,12 +53,12 @@ refusal that does not seem like a refusal at all because it is
 buttressed by dominant epistemic frames" (p. 68). Two forms are named
 from others' work.
 
-- **Epistemic exploitation** (Berenstain, LIT-2264): "the unremunerated
+- **Epistemic exploitation** (Berenstain, [LIT-2264](../literature.d/LIT-2264.md)): "the unremunerated
   labor that the marginalized are expected to provide" to educate the
   privileged, and "the 'default skepticism of the privileged'", by which
   demanded testimony is doubted "in a way that keeps the rules of the game
   in dominantly situated knowers' hands" (p. 69).
-- **Contributory injustice** (Dotson, LIT-2261): "the persistent
+- **Contributory injustice** (Dotson, [LIT-2261](../literature.d/LIT-2261.md)): "the persistent
   deference to dominant hermeneutical resources that prevents the proper
   uptake of the resources that the oppressed have developed", in which the
   privileged are "actively and collectively complicit" (p. 66).
@@ -77,11 +77,11 @@ described that persist under genuine engagement.
 ## What it does not support
 
 - It is an account of dominant knowers and groups, not of organizations.
-  It does not state CLAIM-624's second-order duty of answerability, nor a
+  It does not state [CLAIM-624](../claims.d/CLAIM-624.md)'s second-order duty of answerability, nor a
   feasibility condition, and does not say who owes a remedy beyond
   educators' self-questioning.
 - It does not tell exploitation from dependence or domination
-  (QUESTION-468, part 1): the marks it gives, benefit to the privileged
+  ([QUESTION-468](../questions.d/QUESTION-468.md), part 1): the marks it gives, benefit to the privileged
   and their control of the terms of uptake, are offered as features of
   one phenomenon, not as a test, and no standard of fair exchange is
   declared (part 2).

@@ -503,11 +503,11 @@ the assistant would propose for the owner, not made here. The wording of the not
 
 ## Note of 2026-12-08: Applebaum, read, for the unread Berenstain and Dotson
 
-LEAD-130 asked whether Berenstain 2016 (LIT-2264), Dotson 2012 (LIT-2261)
-and MacLean and Behnam 2010 (LIT-2247) state this claim's duty before the
+[LEAD-130](../leads.d/LEAD-130.md) asked whether Berenstain 2016 ([LIT-2264](../literature.d/LIT-2264.md)), Dotson 2012 ([LIT-2261](../literature.d/LIT-2261.md))
+and MacLean and Behnam 2010 ([LIT-2247](../literature.d/LIT-2247.md)) state this claim's duty before the
 record did, or object to it. None of the three could be read (Berenstain
 and MacLean Unfetched, Dotson Unavailable; their LITs say why). Applebaum
-2021 (LIT-tmptk6qe, NOTE-tmp3q88g, THEORY-tmppez48), read as a neighbour,
+2021 ([LIT-tmptk6qe](../literature.d/LIT-tmptk6qe.md), [NOTE-tmp3q88g](../notes.d/NOTE-tmp3q88g.md), [THEORY-tmppez48](../theory.d/THEORY-tmppez48.md)), read as a neighbour,
 restates the first two. On that restatement neither states the duty:
 epistemic exploitation is dominant knowers' demand for unpaid educational
 labour met with "default skepticism", which keeps "the rules of the game in
@@ -515,8 +515,8 @@ dominantly situated knowers' hands" (Applebaum, p. 69), and contributory
 injustice is collective blocking of uptake (p. 66). Both are parallels at
 the level of knowers and groups: a framework protected from challenge, with
 the cost of correction falling on the harmed, which is this claim's
-claimant side (CLAIM-1155). Neither is an organization's duty, and neither
+claimant side ([CLAIM-1155](CLAIM-1155.md)). Neither is an organization's duty, and neither
 has a feasibility condition. No objection. An analogy, so no relation is
 written. Whether the originals say more stays open; MacLean and Behnam,
-the one organizational work, remains the comparison ARG-070 defers. No
+the one organizational work, remains the comparison [ARG-070](../arguments.d/ARG-070.md) defers. No
 status change.

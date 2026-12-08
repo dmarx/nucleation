@@ -30,9 +30,9 @@ summary: >-
 
 # NOTE-tmp3q88g: Applebaum (2021) — Racial Battle Fatigue, Epistemic Exploitation and Willful Ignorance
 
-Applebaum (2021), LIT-tmptk6qe. Read as a neighbour of Berenstain's
-"Epistemic Exploitation" (LIT-2264) and Dotson's "A Cautionary Tale"
-(LIT-2261), for LEAD-130.
+Applebaum (2021), [LIT-tmptk6qe](../literature.d/LIT-tmptk6qe.md). Read as a neighbour of Berenstain's
+"Epistemic Exploitation" ([LIT-2264](../literature.d/LIT-2264.md)) and Dotson's "A Cautionary Tale"
+([LIT-2261](../literature.d/LIT-2261.md)), for [LEAD-130](../leads.d/LEAD-130.md).
 
 ## Contribution
 
@@ -97,34 +97,34 @@ seeds of their own preservation" (p. 66, after Dotson).
 
 Racial battle fatigue; testimonial, hermeneutical and contributory
 injustice; testimonial quieting and smothering (Dotson 2011, not the 2012
-paper); willful hermeneutical ignorance (Pohlhaus, LIT-1311); white
+paper); willful hermeneutical ignorance (Pohlhaus, [LIT-1311](../literature.d/LIT-1311.md)); white
 ignorance (Mills); meta-ignorance and epistemic friction (Medina,
-LIT-2251); epistemic exploitation (Berenstain, LIT-2264).
+[LIT-2251](../literature.d/LIT-2251.md)); epistemic exploitation (Berenstain, [LIT-2264](../literature.d/LIT-2264.md)).
 
 ## Bearing on the record
 
-- **The reflexive wrong (CLAIM-624).** A parallel at the level of
+- **The reflexive wrong ([CLAIM-624](../claims.d/CLAIM-624.md)).** A parallel at the level of
   dominant knowers, not organizations: a framework protected from
   challenge by demanding testimony and then discounting it is
   self-immunization of a sort, and the cost of correction falls on the
-  harmed, which is CLAIM-624's claimant side (CLAIM-1155). The paper
+  harmed, which is [CLAIM-624](../claims.d/CLAIM-624.md)'s claimant side ([CLAIM-1155](../claims.d/CLAIM-1155.md)). The paper
   states no duty to maintain means for violations to become knowable,
   contestable and correctable, and no feasibility condition. Analogy;
   no relation written.
-- **Organized ignorance (CLAIM-025).** "Dominant systems of meaning
+- **Organized ignorance ([CLAIM-025](../claims.d/CLAIM-025.md)).** "Dominant systems of meaning
   contain the seeds of their own preservation" (p. 66) is the note
   "Organized ignorance" with social position as the source of the
   insulation, as that note already says of A24's account. Parallel.
-- **Exploitation (QUESTION-468).** Berenstain's exploitation, as restated,
+- **Exploitation ([QUESTION-468](../questions.d/QUESTION-468.md)).** Berenstain's exploitation, as restated,
   is identified by uncompensated labour extracted for the benefit of the
   privileged, together with a skepticism that keeps the terms under their
   control. It does not separate exploitation from dependence or
   domination, and names no standard. Bears on part 1 as a candidate mark
   (benefit plus control of the terms), not a test.
-- **Inclusion (CLAIM-403).** Contributory injustice is a failure at the
+- **Inclusion ([CLAIM-403](../claims.d/CLAIM-403.md)).** Contributory injustice is a failure at the
   ladder's last stage, the contributor's part in revising the standards
   of uptake, with admission granted. Parallel.
-- **Pre-emptive testimonial injustice (CLAIM-406).** Smothering and
+- **Pre-emptive testimonial injustice ([CLAIM-406](../claims.d/CLAIM-406.md)).** Smothering and
   withdrawal, anticipated non-uptake leading to silence, keep an exclusion
   going with no new prejudiced act. Parallel.
 
