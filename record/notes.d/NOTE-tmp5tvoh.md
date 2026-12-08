@@ -30,16 +30,15 @@ summary: >-
   participation in a society's evolving normative order.
 ---
 
-<!-- inactive-ok-file: THEORY-tmp0z4r9 THEORY-2403 THEORY-2548 — Proposed or new; the reading this note files and the readings beside it -->
-<!-- inactive-ok-file: CLAIM-1601 CLAIM-1630 CLAIM-1398 CLAIM-1635 CLAIM-1664 — Proposed; the claims the reading bears on -->
-<!-- inactive-ok-file: LIT-3365 LIT-3379 — Deferred; the alignment works the essay sets itself against -->
+<!-- inactive-ok-file: THEORY-tmp0z4r9 THEORY-2548 — Proposed or new; the reading this note files and the readings beside it -->
+<!-- inactive-ok-file: CLAIM-1601 CLAIM-1630 CLAIM-1398 CLAIM-1664 — Proposed; the claims the reading bears on -->
 
 # NOTE-tmp5tvoh: Hadfield, Trivedi and Hadfield-Menell — AI agents aligned by participating in a dynamic democratic normative order, with normative competence and digital classification institutions
 
 ## Contribution
 
 The essay turns the closing conjecture of Hadfield-Menell and Hadfield
-(2018, NOTE-tmp1rot6) into a research agenda for agentic AI. Its thesis
+(2018, [NOTE-tmp1rot6](NOTE-tmp1rot6.md)) into a research agenda for agentic AI. Its thesis
 (§1): "Democracy is ultimately an alignment process", and "AI must be
 aligned, not with individual preferences or laws and norms per se, but
 equipped with the computational capacity to interpret and participate in
@@ -146,7 +145,7 @@ order; and it sees alignment as maintained by a population of agents
 together ("a population of normatively competent AI agents give these
 institutions power", §5.3).
 
-Against CLAIM-1601's three elements:
+Against [CLAIM-1601](../claims.d/CLAIM-1601.md)'s three elements:
 - **Jurisdiction of objectives**: reached, at the level of society. Which
   community's classifications govern which domain, and who may set an
   agent's normative standards (democratically selected MSIs, not
@@ -169,7 +168,7 @@ organization to the democratic social order. The organization in which a
 model's capabilities become consequential is the setting of its examples,
 not its object.
 
-**Risks held new in kind** (QUESTION-568): scale and substitution.
+**Risks held new in kind** ([QUESTION-568](../questions.d/QUESTION-568.md)): scale and substitution.
 "hundreds of millions, billions, of AI agents" (§4) acting at a speed and
 scale human institutions cannot classify for; and AI partners replacing
 human ones in the decentralized punishment that sustains the order. Both
@@ -179,36 +178,36 @@ model, in new institutions.
 ## Connections
 
 - Takes up the question Hadfield-Menell and Hadfield (2018,
-  NOTE-tmp1rot6) left "for another day": institutions that resolve
+  [NOTE-tmp1rot6](NOTE-tmp1rot6.md)) left "for another day": institutions that resolve
   ambiguity for AI. The remedy moves from the model alone to the model
   and its institutions.
-- Positions itself against Constitutional AI (LIT-3365), Collective
-  Constitutional AI (LIT-3379), pluralistic and social-choice alignment
+- Positions itself against Constitutional AI ([LIT-3365](../literature.d/LIT-3365.md)), Collective
+  Constitutional AI ([LIT-3379](../literature.d/LIT-3379.md)), pluralistic and social-choice alignment
   and law-following AI.
-- Compare Krier (2026, THEORY-2548): both place part of the remedy in
+- Compare Krier (2026, [THEORY-2548](../theory.d/THEORY-2548.md)): both place part of the remedy in
   institutions around agents; Krier limits authority, this essay makes
   agents participants in sanctioning.
 
 ## Bearing on the record
 
-- **THEORY-tmp0z4r9** (filed from this reading): the essay's central
+- **[THEORY-tmp0z4r9](../theory.d/THEORY-tmp0z4r9.md)** (filed from this reading): the essay's central
   account.
-- **CLAIM-1630**: the strongest support of the works read for its first
+- **[CLAIM-1630](../claims.d/CLAIM-1630.md)**: the strongest support of the works read for its first
   clause, "research on normative competence and normative institutions";
-  `corroborates` from THEORY-tmp0z4r9. It also bears on the narrowing
+  `corroborates` from [THEORY-tmp0z4r9](../theory.d/THEORY-tmp0z4r9.md). It also bears on the narrowing
   clause: the essay integrates development, but of the democratic order,
   not of the deploying organization.
-- **CLAIM-1601**: the nearest of the works read to meeting its first
+- **[CLAIM-1601](../claims.d/CLAIM-1601.md)**: the nearest of the works read to meeting its first
   defeater, which the ARG of this run takes up. Read strictly ("the
   organization in which a model's capabilities are exercised"), the
   defeater is not met; read loosely, as any organization of which AI is
   part, it is met for the democratic order.
-- **CLAIM-1664**: a parallel. "Democracy is ultimately an alignment
+- **[CLAIM-1664](../claims.d/CLAIM-1664.md)**: a parallel. "Democracy is ultimately an alignment
   process" makes alignment a property of a human order older than AI, as
   the claim's first clause does for organizations.
-- **CLAIM-1398**: a parallel. The essay asks who may set agents' normative
+- **[CLAIM-1398](../claims.d/CLAIM-1398.md)**: a parallel. The essay asks who may set agents' normative
   standards, a question of jurisdiction, at the level of communities.
-- **QUESTION-568**: as answered above.
+- **[QUESTION-568](../questions.d/QUESTION-568.md)**: as answered above.
 
 ## Limitations
 

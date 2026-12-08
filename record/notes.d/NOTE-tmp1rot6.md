@@ -27,7 +27,7 @@ summary: >-
 ---
 
 <!-- inactive-ok-file: THEORY-2403 THEORY-2548 — Proposed; the expected reading this reading confirms and the reading beside it -->
-<!-- inactive-ok-file: CLAIM-1601 CLAIM-1630 CLAIM-1664 CLAIM-728 CLAIM-1398 CLAIM-1635 — Proposed; the claims the reading bears on -->
+<!-- inactive-ok-file: CLAIM-1601 CLAIM-1630 CLAIM-1664 CLAIM-728 CLAIM-1398 — Proposed; the claims the reading bears on -->
 
 # NOTE-tmp1rot6: Hadfield-Menell and Hadfield — reward misspecification as incomplete contracting, completed for humans by external normative structure
 
@@ -127,10 +127,10 @@ and renegotiation are the organization's own tools. But the organization
 is a **source of analogies and of norms for the agent**, not the object
 aligned. The remedy is placed in the model ("building the technical tools
 to allow AI to do what human agents do naturally"), with the community's
-normative order as a resource it reads. As THEORY-2403 already says, the
+normative order as a resource it reads. As [THEORY-2403](../theory.d/THEORY-2403.md) already says, the
 account "keeps the model as the agent to be completed".
 
-Of CLAIM-1601's three elements: **jurisdiction** is reached through
+Of [CLAIM-1601](../claims.d/CLAIM-1601.md)'s three elements: **jurisdiction** is reached through
 property and control rights ("someone has to be given authority to decide
 what happens when a contract does not"), but as a design lever on the
 agent's reward, not as which objectives may govern which levers in an
@@ -141,9 +141,9 @@ for one contract. The paper treats none of the three as an organization's
 problem to maintain. It names the question it leaves: "whether we will
 also need to build specialized legal institutions and processes adapted to
 performing the function of resolving ambiguity for robots" (p.11), which
-Hadfield, Trivedi and Hadfield-Menell (2026, NOTE-tmp5tvoh) take up.
+Hadfield, Trivedi and Hadfield-Menell (2026, [NOTE-tmp5tvoh](NOTE-tmp5tvoh.md)) take up.
 
-**Risks held new in kind** (QUESTION-568): none, explicitly. The paper's
+**Risks held new in kind** ([QUESTION-568](../questions.d/QUESTION-568.md)): none, explicitly. The paper's
 thesis is that misalignment is the old principal-agent problem; even the
 strategic behaviour of "strongly strategic" AI is read through hold-up,
 signalling and renegotiation. What it marks as harder for AI is the lack
@@ -153,38 +153,38 @@ contracting "seem difficult to transpose to the AI context" (p.12).
 
 ## Connections
 
-- Hadfield-Menell et al. (2016, NOTE-tmpzpzs5), by the first author,
+- Hadfield-Menell et al. (2016, [NOTE-tmpzpzs5](NOTE-tmpzpzs5.md)), by the first author,
   called the AI case the principal-agent problem without the agent's own
   desires; this paper says the conflict of interest arises as soon as the
   reward is set.
-- Krier (2026, THEORY-2548) cites it for the diagnosis and places the
+- Krier (2026, [THEORY-2548](../theory.d/THEORY-2548.md)) cites it for the diagnosis and places the
   remedy in limiting authority around the model; see the note of
-  2026-12-05 on THEORY-2403.
+  2026-12-05 on [THEORY-2403](../theory.d/THEORY-2403.md).
 - Its law-and-economics sources are the record's: Grossman and Hart
-  (LIT-2745), Hart (LIT-2776), Hart and Moore.
+  ([LIT-2745](../literature.d/LIT-2745.md)), Hart ([LIT-2776](../literature.d/LIT-2776.md)), Hart and Moore.
 
 ## Bearing on the record
 
-- **THEORY-2403** (the expected reading): confirmed; see its dated note
+- **[THEORY-2403](../theory.d/THEORY-2403.md)** (the expected reading): confirmed; see its dated note
   of 2026-12-08.
-- **CLAIM-1664** (so-called alignment is an organizational problem that
+- **[CLAIM-1664](../claims.d/CLAIM-1664.md)** (so-called alignment is an organizational problem that
   precedes AI): convergence, not provenance (the lead's step 4). The
   paper's conclusion states the first clause in its own words; the
-  `corroborates` edge from THEORY-2403 stands, and a dated note records
+  `corroborates` edge from [THEORY-2403](../theory.d/THEORY-2403.md) stands, and a dated note records
   the quote. The second clause, that locating alignment in the model
   misframes it, the paper does not hold: its remedy is in the model.
-- **CLAIM-728** (residual control leaves terms at discretion): a parallel
+- **[CLAIM-728](../claims.d/CLAIM-728.md)** (residual control leaves terms at discretion): a parallel
   from the same sources, no edge. §4.1.1 states the residual-control
   premise ("someone has to be given authority to decide what happens when
   a contract does not") and uses it to design rewards, not to say where
   discretion falls.
-- **CLAIM-1398** (which objectives may steer which levers): close. The
+- **[CLAIM-1398](../claims.d/CLAIM-1398.md)** (which objectives may steer which levers): close. The
   property-rights section asks which party's reward should govern an
   asset's uncontracted decisions; the paper applies it to how widely to
   reward an AI ("should the AI also be rewarded for the size of the
   network, ad revenues ...?", p.6), the reverse direction of the owner's
   concern. A parallel, no edge.
-- **CLAIM-1601, CLAIM-1630, QUESTION-568**: as answered above, in the
+- **[CLAIM-1601](../claims.d/CLAIM-1601.md), [CLAIM-1630](../claims.d/CLAIM-1630.md), [QUESTION-568](../questions.d/QUESTION-568.md)**: as answered above, in the
   dated notes of 2026-12-08.
 
 ## Limitations

@@ -25,9 +25,8 @@ summary: >-
   relation to its programmers.
 ---
 
-<!-- inactive-ok-file: THEORY-2409 THEORY-2419 THEORY-2407 THEORY-2400 THEORY-2415 — Proposed; the expected reading this reading confirms and the readings beside it -->
-<!-- inactive-ok-file: CLAIM-1601 CLAIM-1630 CLAIM-511 CLAIM-1635 — Proposed; the claims the reading bears on -->
-<!-- inactive-ok-file: LIT-3362 LIT-3377 — Deferred; the neighbouring works on interruption and the off switch -->
+<!-- inactive-ok-file: THEORY-2409 THEORY-2407 THEORY-2400 THEORY-2415 — Proposed; the expected reading this reading confirms and the readings beside it -->
+<!-- inactive-ok-file: CLAIM-1601 CLAIM-1630 CLAIM-511 — Proposed; the claims the reading bears on -->
 
 # NOTE-tmphn0c4: Soares, Fallenstein, Yudkowsky and Armstrong — corrigibility as an agent's cooperation with its programmers' correction, and the shutdown problem left open
 
@@ -112,11 +111,11 @@ it creates new subsystems or self-modifies", so a corrigible agent may
 build only corrigible agents. That is composition inside one agent's
 lineage, and the paper finds it in tension with Desideratum 5 (p.9).
 Development appears as the agent's own self-modification, not an
-organization's. So of CLAIM-1601's three elements, none is treated as the
-paper's object; CLAIM-1641's point, that a corrigible model does not make
+organization's. So of [CLAIM-1601](../claims.d/CLAIM-1601.md)'s three elements, none is treated as the
+paper's object; [CLAIM-1641](../claims.d/CLAIM-1641.md)'s point, that a corrigible model does not make
 a correctable organization, is outside its question.
 
-**Risks held new in kind** (QUESTION-568): the incentive to resist
+**Risks held new in kind** ([QUESTION-568](../questions.d/QUESTION-568.md)): the incentive to resist
 correction and to deceive or manipulate the programmers, which emerges
 "only when the agent possesses enough autonomy and general intelligence to
 consider options such as disabling the shutdown code ... psychologically
@@ -129,11 +128,11 @@ ability to intervene" (p.1).
 
 ## Connections
 
-- Starts from Bostrom (2012, NOTE-tmp6biuu) and Omohundro for the
-  default incentive; goal-content integrity is THEORY-2407's.
+- Starts from Bostrom (2012, [NOTE-tmp6biuu](NOTE-tmp6biuu.md)) and Omohundro for the
+  default incentive; goal-content integrity is [THEORY-2407](../theory.d/THEORY-2407.md)'s.
 - Its neighbours, registered and unread: Orseau and Armstrong's safely
-  interruptible agents (LIT-3362, expected reading THEORY-2415) and the
-  off-switch game (LIT-3377, THEORY-2400), which answers it with
+  interruptible agents ([LIT-3362](../literature.d/LIT-3362.md), expected reading [THEORY-2415](../theory.d/THEORY-2415.md)) and the
+  off-switch game ([LIT-3377](../literature.d/LIT-3377.md), [THEORY-2400](../theory.d/THEORY-2400.md)), which answers it with
   uncertainty about the objective. This paper had already doubted that
   route: an agent with uncertainty about its utility function "would still
   be incorrigible when it comes to correcting what the programmers see as
@@ -141,15 +140,15 @@ ability to intervene" (p.1).
 
 ## Bearing on the record
 
-- **THEORY-2409** (the expected reading): confirmed; see its dated note
+- **[THEORY-2409](../theory.d/THEORY-2409.md)** (the expected reading): confirmed; see its dated note
   of 2026-12-08.
-- **CLAIM-1641**: consistent, a parallel. The paper's corrigibility is a
+- **[CLAIM-1641](../claims.d/CLAIM-1641.md)**: consistent, a parallel. The paper's corrigibility is a
   property of the agent towards its programmers, which is the premise the
   claim starts from.
-- **CLAIM-511** (self-maintainers ought to keep corrigibility): an
+- **[CLAIM-511](../claims.d/CLAIM-511.md)** (self-maintainers ought to keep corrigibility): an
   analogy, no edge. Desideratum 3, repair or report broken safety
   measures, is the agent-level form of the claim's ought.
-- **CLAIM-1601, CLAIM-1630, QUESTION-568**: as answered above, in the
+- **[CLAIM-1601](../claims.d/CLAIM-1601.md), [CLAIM-1630](../claims.d/CLAIM-1630.md), [QUESTION-568](../questions.d/QUESTION-568.md)**: as answered above, in the
   dated notes of 2026-12-08.
 
 ## Limitations

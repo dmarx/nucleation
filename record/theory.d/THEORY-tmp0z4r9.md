@@ -36,7 +36,7 @@ bears_on:
 - QUESTION-568
 summary: >-
   Hadfield, Trivedi and Hadfield-Menell (2026), Knight First Amendment
-  Institute, read in full for LEAD-343 (NOTE-tmp5tvoh). Of the works of
+  Institute, read in full for [LEAD-343](../leads.d/LEAD-343.md) ([NOTE-tmp5tvoh](../notes.d/NOTE-tmp5tvoh.md)). Of the works of
   A85's map read so far, the one that goes furthest towards the
   organization: institutions, jurisdiction among groups, and an order kept
   stable while it changes are central to it. The organization those
@@ -55,7 +55,7 @@ summary: >-
 Gillian K. Hadfield, Rakshit S. Trivedi and Dylan Hadfield-Menell (2026),
 Building AI for the Democratic Matrix: A Technical Research Agenda for
 Normative Competence and Normative Institutions, 26-2 Knight First Amend.
-Inst. (March 3, 2026), LIT-3384. Read in NOTE-tmp5tvoh.
+Inst. (March 3, 2026), [LIT-3384](../literature.d/LIT-3384.md). Read in [NOTE-tmp5tvoh](../notes.d/NOTE-tmp5tvoh.md).
 
 ## The account
 
@@ -82,15 +82,15 @@ the Hadfield and Weingast framework, which is cited, not re-derived.
 
 ## Bearing on the record
 
-It corroborates CLAIM-1630's first clause, research on "normative
+It corroborates [CLAIM-1630](../claims.d/CLAIM-1630.md)'s first clause, research on "normative
 competence and normative institutions" making the surrounding institutions
-an object of alignment research. It extends THEORY-2403, the incomplete
+an object of alignment research. It extends [THEORY-2403](THEORY-2403.md), the incomplete
 contracting account by two of the same authors, from a capacity of the
 model to a capacity of the model plus institutions. It bears on
-QUESTION-568: the risks it treats as new are of scale and of substitution
+[QUESTION-568](../questions.d/QUESTION-568.md): the risks it treats as new are of scale and of substitution
 (AI partners replacing human ones in decentralized enforcement), and it
-places part of their remedy outside the model. For CLAIM-1601, see CLAIM-tmplgoyz
-and ARG-tmpib8ix, filed beside this reading.
+places part of their remedy outside the model. For [CLAIM-1601](../claims.d/CLAIM-1601.md), see [CLAIM-tmplgoyz](../claims.d/CLAIM-tmplgoyz.md)
+and [ARG-tmpib8ix](../arguments.d/ARG-tmpib8ix.md), filed beside this reading.
 
 ## What this does not say
 

@@ -27,8 +27,7 @@ summary: >-
 ---
 
 <!-- inactive-ok-file: THEORY-2380 THEORY-2407 THEORY-2548 THEORY-2419 — Proposed; the expected readings this reading confirms and the readings it is set beside -->
-<!-- inactive-ok-file: CLAIM-1601 CLAIM-1630 CLAIM-1398 CLAIM-1359 CLAIM-1635 CLAIM-1664 — Proposed; the claims the reading bears on -->
-<!-- inactive-ok-file: LIT-3359 — Deferred; the book that develops the paper -->
+<!-- inactive-ok-file: CLAIM-1601 CLAIM-1630 CLAIM-1398 CLAIM-1359 — Proposed; the claims the reading bears on -->
 
 # NOTE-tmp6biuu: Bostrom — the orthogonality and instrumental convergence theses, for a single agent whose final goals its designers set
 
@@ -122,13 +121,13 @@ places, none as an object: "who will build it" (p.5); human convergence
 under social conditions (filing a tax return as a convergent goal "for
 humans in contemporary societies", fn.6; status-driven acquisition, p.11);
 and a world government as an analogy for a singleton wary of its own
-dissolution (fn.16). Of the three elements CLAIM-1601's `defeated_if`
+dissolution (fn.16). Of the three elements [CLAIM-1601](../claims.d/CLAIM-1601.md)'s `defeated_if`
 names, none is treated: whose goal may govern which levers is "the
 programmers'"; composition does not arise for one agent, though footnote 7
 imagines a population of software agents as "a 'functional soup'"; and
 development is the agent's own self-modification, not an organization's.
 
-**Risks held new in kind** (QUESTION-568): the danger comes from
+**Risks held new in kind** ([QUESTION-568](../questions.d/QUESTION-568.md)): the danger comes from
 superintelligence, "extremely clever but counterintuitive plans ...
 possibly even exploiting as-yet undiscovered physical phenomena" (p.13),
 and a singleton's lack of rivals. The mechanism itself is not new in kind:
@@ -141,9 +140,9 @@ competitors and social context that condition the human case.
 
 - Credits Omohundro (2008a, 2008b) with "basic drives", and differs from
   him in "some other more substantial ways" not spelled out (fn.6).
-- Developed at length in *Superintelligence* (LIT-3359), whose expected
-  reading is THEORY-2419.
-- Krier (2026, THEORY-2548) conditions convergence on "a persistent,
+- Developed at length in *Superintelligence* ([LIT-3359](../literature.d/LIT-3359.md)), whose expected
+  reading is [THEORY-2419](../theory.d/THEORY-2419.md).
+- Krier (2026, [THEORY-2548](../theory.d/THEORY-2548.md)) conditions convergence on "a persistent,
   utility-maximizing agent operating over an open-ended action space". This
   paper already states several of those conditions itself: goals that
   extend into the future, a singleton, mature technology. The rivalry the
@@ -153,21 +152,21 @@ competitors and social context that condition the human case.
 
 ## Bearing on the record
 
-- **THEORY-2380 and THEORY-2407** (the expected readings): both confirmed.
+- **[THEORY-2380](../theory.d/THEORY-2380.md) and [THEORY-2407](../theory.d/THEORY-2407.md)** (the expected readings): both confirmed.
   The text states each clause of each `promote_when`; see the dated notes
   of 2026-12-08 on them.
-- **THEORY-2407 against THEORY-2548**: a qualification of the `rivals`
-  edge, in a dated note on THEORY-2407. The edge stands; settling it is the
+- **[THEORY-2407](../theory.d/THEORY-2407.md) against [THEORY-2548](../theory.d/THEORY-2548.md)**: a qualification of the `rivals`
+  edge, in a dated note on [THEORY-2407](../theory.d/THEORY-2407.md). The edge stands; settling it is the
   owner's.
-- **CLAIM-1398** (paperclip maximizing is already here): a parallel, no
+- **[CLAIM-1398](../claims.d/CLAIM-1398.md)** (paperclip maximizing is already here): a parallel, no
   edge. The paper's paperclip maximizer is a superintelligence, not an
   organization; the record's thesis moves the example.
-- **CLAIM-1359** (selection alone can make organizations converge on
+- **[CLAIM-1359](../claims.d/CLAIM-1359.md)** (selection alone can make organizations converge on
   power): a contrast. Bostrom's convergence runs through the agent's
   recognition of instrumental reasons ("a more intelligent agent is more
   likely to recognize the true instrumental reasons", p.6), not through
   selection.
-- **CLAIM-1601, CLAIM-1630, QUESTION-568**: as answered above, and in the
+- **[CLAIM-1601](../claims.d/CLAIM-1601.md), [CLAIM-1630](../claims.d/CLAIM-1630.md), [QUESTION-568](../questions.d/QUESTION-568.md)**: as answered above, and in the
   dated notes of 2026-12-08 on each.
 
 ## Limitations

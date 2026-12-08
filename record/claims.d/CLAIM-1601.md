@@ -127,24 +127,24 @@ Partial support, no edge. Krier (2026), read in full ([NOTE-2450](../notes.d/NOT
 
 ## Note of 2026-12-08: seven works of A85's map, read
 
-<!-- inactive-ok-file: CLAIM-tmplgoyz ARG-tmpib8ix THEORY-tmp0z4r9 THEORY-2404 THEORY-2403 LIT-3371 — Proposed, new or Unfetched; the finding, its argument and the readings this note names -->
+<!-- inactive-ok-file: CLAIM-tmplgoyz ARG-tmpib8ix THEORY-tmp0z4r9 THEORY-2404 THEORY-2403 — Proposed, new or Unfetched; the finding, its argument and the readings this note names -->
 
-LEAD-343 read seven works of A85's map in full: Bostrom (2012),
+[LEAD-343](../leads.d/LEAD-343.md) read seven works of A85's map in full: Bostrom (2012),
 Hadfield-Menell et al. (2016), Soares et al. (2015), Greenblatt et al.
 (2024), Gabriel (2020), Hadfield-Menell and Hadfield (2018) and Hadfield,
-Trivedi and Hadfield-Menell (2026); Gabriel and Keeling (2025, LIT-3371)
+Trivedi and Hadfield-Menell (2026); Gabriel and Keeling (2025, [LIT-3371](../literature.d/LIT-3371.md))
 could not be fetched. None takes as its object of alignment the
 organization in which a model's capabilities are exercised. The finding is
-CLAIM-tmplgoyz, argued by ARG-tmpib8ix, and it corroborates this claim:
+[CLAIM-tmplgoyz](CLAIM-tmplgoyz.md), argued by [ARG-tmpib8ix](../arguments.d/ARG-tmpib8ix.md), and it corroborates this claim:
 read strictly, the first defeater is not met by these works. Two come
-near. AI control (THEORY-2404) designs an organization of labour around a
+near. AI control ([THEORY-2404](../theory.d/THEORY-2404.md)) designs an organization of labour around a
 model but holds the developer's objectives fixed and treats development
 only as a widening capability gap, A85 §17.1's "restricted conception of
-development". Hadfield, Trivedi and Hadfield-Menell (THEORY-tmp0z4r9)
+development". Hadfield, Trivedi and Hadfield-Menell ([THEORY-tmp0z4r9](../theory.d/THEORY-tmp0z4r9.md))
 treat jurisdiction, composition and maintenance under change as central,
 for a democracy rather than the deploying organization; read loosely, as
 any organization of which AI is part, the defeater is met by that work.
 Which reading this claim intends is the owner's. Nothing read bears on the
 second defeater, that organizational problems reduce to model-level ones,
-except that Hadfield-Menell and Hadfield (THEORY-2403) argue the reverse:
+except that Hadfield-Menell and Hadfield ([THEORY-2403](../theory.d/THEORY-2403.md)) argue the reverse:
 model-level misalignment is an instance of the organizational problem.

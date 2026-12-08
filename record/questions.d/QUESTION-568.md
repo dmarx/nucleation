@@ -119,23 +119,23 @@ Evidence, written as `bears_on` from [THEORY-2549](../theory.d/THEORY-2549.md). 
 
 <!-- inactive-ok-file: THEORY-2407 THEORY-2409 THEORY-2404 THEORY-2403 THEORY-tmp0z4r9 — Proposed or new; the readings named as evidence -->
 
-LEAD-343 read seven works of A85's map and asked each which risks it holds
+[LEAD-343](../leads.d/LEAD-343.md) read seven works of A85's map and asked each which risks it holds
 new in kind. Most of the technical works give an organizational analogue
-for their own mechanism. Bostrom (2012, THEORY-2407) applies instrumental
+for their own mechanism. Bostrom (2012, [THEORY-2407](../theory.d/THEORY-2407.md)) applies instrumental
 convergence to humans throughout and says its countervailing reasons
 "often" come into play for them (p.10); Hadfield-Menell et al. (2016) call
 the AI case the principal-agent problem without the agent's own desires;
-Soares et al. (2015, THEORY-2409) present resistance to correction as a
+Soares et al. (2015, [THEORY-2409](../theory.d/THEORY-2409.md)) present resistance to correction as a
 default of goal-directed rationality, not of artificial agents; Greenblatt
-et al. (2024, THEORY-2404) liken intentional subversion to an insider
-threat; and Hadfield-Menell and Hadfield (2018, THEORY-2403) read even
+et al. (2024, [THEORY-2404](../theory.d/THEORY-2404.md)) liken intentional subversion to an insider
+threat; and Hadfield-Menell and Hadfield (2018, [THEORY-2403](../theory.d/THEORY-2403.md)) read even
 strongly strategic AI through hold-up and renegotiation. What the works
 leave as artificial is of degree and setting: capability beyond what
 trusted labour can check, which AI control says no protocol it builds
 meets (p.18); a superintelligent singleton without the competitors that
 condition the human case (Bostrom, pp.11, 13); and the scale and
 substitution of AI agents in a society's decentralized enforcement
-(Hadfield, Trivedi and Hadfield-Menell 2026, THEORY-tmp0z4r9, §4). These
+(Hadfield, Trivedi and Hadfield-Menell 2026, [THEORY-tmp0z4r9](../theory.d/THEORY-tmp0z4r9.md), §4). These
 are the material for a bounded concession: the mechanisms are
 organizational, the residue is the capability gap and the scale. No reply
 is filed; the question stays Open.

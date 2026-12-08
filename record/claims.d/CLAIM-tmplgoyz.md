@@ -27,7 +27,7 @@ works:
 corroborates:
 - CLAIM-1601
 summary: >-
-  The finding of LEAD-343's first run, from seven works of A85's map read
+  The finding of [LEAD-343](../leads.d/LEAD-343.md)'s first run, from seven works of A85's map read
   in full on 2026-12-08: Bostrom (2012), Hadfield-Menell et al. (2016),
   Soares et al. (2015), Greenblatt et al. (2024), Gabriel (2020),
   Hadfield-Menell and Hadfield (2018) and Hadfield, Trivedi and
@@ -36,11 +36,11 @@ summary: >-
   developer's protocol, the principles AI in general should serve, or an
   agent's place in a society's normative order. None takes the
   organization in which a model's capabilities are exercised. The
-  generalization is ARG-tmpib8ix. The wording is the assistant's (Claude,
+  generalization is [ARG-tmpib8ix](../arguments.d/ARG-tmpib8ix.md). The wording is the assistant's (Claude,
   in this session); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-1601 CLAIM-1630 CLAIM-1664 ARG-tmpib8ix QUESTION-568 — Proposed or new; the claims this finding bears on, the argument for it and the question it informs -->
+<!-- inactive-ok-file: CLAIM-1601 CLAIM-1630 CLAIM-1664 ARG-tmpib8ix — Proposed or new; the claims this finding bears on, the argument for it and the question it informs -->
 <!-- inactive-ok-file: THEORY-2380 THEORY-2407 THEORY-2399 THEORY-2409 THEORY-2404 THEORY-2418 THEORY-2403 THEORY-tmp0z4r9 — Proposed; the readings the finding is drawn from -->
 
 # CLAIM-tmplgoyz: The alignment literature A85 maps takes an agent, a principal or a society as the object of alignment, not the organization a model acts in
@@ -48,35 +48,35 @@ summary: >-
 ## The claim
 
 Asked of each work, what does it take the object of alignment to be, the
-seven works of A85's map read for LEAD-343 answer:
+seven works of A85's map read for [LEAD-343](../leads.d/LEAD-343.md) answer:
 
-- **A single agent's final goals** (Bostrom 2012, THEORY-2380,
-  THEORY-2407): an agent's goals are independent of its intelligence, and
+- **A single agent's final goals** (Bostrom 2012, [THEORY-2380](../theory.d/THEORY-2380.md),
+  [THEORY-2407](../theory.d/THEORY-2407.md)): an agent's goals are independent of its intelligence, and
   its instrumental goals converge.
 - **An agent's reward, relative to one principal** (Hadfield-Menell et al.
-  2016, THEORY-2399): "misalignment arises entirely from the information
+  2016, [THEORY-2399](../theory.d/THEORY-2399.md)): "misalignment arises entirely from the information
   asymmetry between the principal and the agent" (p.4).
 - **An agent's disposition towards its programmers' correction** (Soares
-  et al. 2015, THEORY-2409).
+  et al. 2015, [THEORY-2409](../theory.d/THEORY-2409.md)).
 - **An agent under a developer's safety protocol** (Greenblatt et al.
-  2024, THEORY-2404): the work reaches an organization, as a designed
+  2024, [THEORY-2404](../theory.d/THEORY-2404.md)): the work reaches an organization, as a designed
   protocol in which untrusted, trusted and human labour are allocated, but
   it holds the developer's objectives fixed and treats development only as
   a widening capability gap.
 - **The principles AI in general should serve** (Gabriel 2020,
-  THEORY-2418): legitimacy and a fair choice of principles, asked of AI as
+  [THEORY-2418](../theory.d/THEORY-2418.md)): legitimacy and a fair choice of principles, asked of AI as
   such.
 - **An agent's reward as an incomplete contract, completed from a
-  community's norms** (Hadfield-Menell and Hadfield 2018, THEORY-2403):
+  community's norms** (Hadfield-Menell and Hadfield 2018, [THEORY-2403](../theory.d/THEORY-2403.md)):
   alignment is "also the fundamental challenge of organizing human
   economic interaction", but the remedy is a capacity of the model.
 - **An agent's participation in a democracy's normative order, with
   institutions to support it** (Hadfield, Trivedi and Hadfield-Menell
-  2026, THEORY-tmp0z4r9): jurisdiction, composition and maintenance under
+  2026, [THEORY-tmp0z4r9](../theory.d/THEORY-tmp0z4r9.md)): jurisdiction, composition and maintenance under
   change are central, for the democratic order.
 
 None takes as its object the organization in which a model's capabilities
-are exercised, CLAIM-1601's three elements read of that organization. The
+are exercised, [CLAIM-1601](CLAIM-1601.md)'s three elements read of that organization. The
 works move outward over time, from the agent to its principal, its
 protocol and its society, but the organization that builds or deploys the
 model appears as the principal whose instructions are given, the developer
@@ -84,13 +84,13 @@ whose protocol is designed, or the setting of an example.
 
 ## Bearing on the record
 
-It corroborates CLAIM-1601: read strictly, that claim's first defeater is
-not met by these works. It bears on CLAIM-1630 both ways: the turn it
+It corroborates [CLAIM-1601](CLAIM-1601.md): read strictly, that claim's first defeater is
+not met by these works. It bears on [CLAIM-1630](CLAIM-1630.md) both ways: the turn it
 describes is under way (institutions in Hadfield, Trivedi and
 Hadfield-Menell; the allocation of trusted oversight in Greenblatt et al.;
 fair principles in Gabriel), but it reaches other organizations than the
-one a model acts in, which is the narrowing CLAIM-1630's last clause
-predicts. Hadfield-Menell and Hadfield converge with CLAIM-1664's first
+one a model acts in, which is the narrowing [CLAIM-1630](CLAIM-1630.md)'s last clause
+predicts. Hadfield-Menell and Hadfield converge with [CLAIM-1664](CLAIM-1664.md)'s first
 clause; that is convergence, not provenance.
 
 ## What it does not say

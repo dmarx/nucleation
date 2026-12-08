@@ -136,21 +136,21 @@ The paper belongs in the survey. Krier (2026), read in full ([NOTE-2450](../note
 
 ## Note of 2026-12-08: first run, seven works read
 
-<!-- inactive-ok-file: CLAIM-1601 CLAIM-1630 CLAIM-tmplgoyz ARG-tmpib8ix LIT-3371 LIT-3377 LIT-3362 — Proposed, new, Deferred or Unfetched; the claims, the finding and the works this note names -->
+<!-- inactive-ok-file: CLAIM-tmplgoyz ARG-tmpib8ix — Proposed, new, Deferred or Unfetched; the claims, the finding and the works this note names -->
 
-A delegated run read seven works of A85's map in full: LIT-3309 (Bostrom
-2012), LIT-3361 (CIRL), LIT-3366 (Corrigibility), LIT-3355 (AI Control),
-LIT-3368 (Gabriel 2020), LIT-3375 (Hadfield-Menell and Hadfield 2018) and
-LIT-3384 (Hadfield, Trivedi and Hadfield-Menell 2026), each now Active with
+A delegated run read seven works of A85's map in full: [LIT-3309](../literature.d/LIT-3309.md) (Bostrom
+2012), [LIT-3361](../literature.d/LIT-3361.md) (CIRL), [LIT-3366](../literature.d/LIT-3366.md) (Corrigibility), [LIT-3355](../literature.d/LIT-3355.md) (AI Control),
+[LIT-3368](../literature.d/LIT-3368.md) (Gabriel 2020), [LIT-3375](../literature.d/LIT-3375.md) (Hadfield-Menell and Hadfield 2018) and
+[LIT-3384](../literature.d/LIT-3384.md) (Hadfield, Trivedi and Hadfield-Menell 2026), each now Active with
 a NOTE; six confirm their expected readings, and the seventh is filed as
-THEORY-tmp0z4r9. LIT-3371 (Gabriel and Keeling 2025) answered a bot
+[THEORY-tmp0z4r9](../theory.d/THEORY-tmp0z4r9.md). [LIT-3371](../literature.d/LIT-3371.md) (Gabriel and Keeling 2025) answered a bot
 challenge and is Unfetched. No work needed registering. The finding is
-CLAIM-tmplgoyz, argued by ARG-tmpib8ix: none of the seven takes as its
+[CLAIM-tmplgoyz](../claims.d/CLAIM-tmplgoyz.md), argued by [ARG-tmpib8ix](../arguments.d/ARG-tmpib8ix.md): none of the seven takes as its
 object the organization in which a model's capabilities are exercised,
-which corroborates CLAIM-1601 read strictly and bears out CLAIM-1630's
-narrowing; the dated notes of 2026-12-08 on CLAIM-1601, CLAIM-1630 and
-QUESTION-568 give the detail. What remains: the twenty-one other works the
-lead names, among them the Off-Switch Game (LIT-3377) and Safely
-Interruptible Agents (LIT-3362), the sociotechnical discourse, LIT-3371 by
+which corroborates [CLAIM-1601](../claims.d/CLAIM-1601.md) read strictly and bears out [CLAIM-1630](../claims.d/CLAIM-1630.md)'s
+narrowing; the dated notes of 2026-12-08 on [CLAIM-1601](../claims.d/CLAIM-1601.md), [CLAIM-1630](../claims.d/CLAIM-1630.md) and
+[QUESTION-568](../questions.d/QUESTION-568.md) give the detail. What remains: the twenty-one other works the
+lead names, among them the Off-Switch Game ([LIT-3377](../literature.d/LIT-3377.md)) and Safely
+Interruptible Agents ([LIT-3362](../literature.d/LIT-3362.md)), the sociotechnical discourse, [LIT-3371](../literature.d/LIT-3371.md) by
 a human reader, and step 5, testing the map row by row. The lead's status
 and stage are unchanged.

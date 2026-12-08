@@ -27,8 +27,7 @@ summary: >-
 ---
 
 <!-- inactive-ok-file: THEORY-2399 THEORY-2387 THEORY-2400 — Proposed; the expected reading this reading confirms and the readings beside it -->
-<!-- inactive-ok-file: CLAIM-1601 CLAIM-1630 CLAIM-1626 CLAIM-1664 CLAIM-1398 CLAIM-1635 — Proposed; the claims the reading bears on -->
-<!-- inactive-ok-file: LIT-3372 LIT-3377 — Deferred; the later works of the same programme -->
+<!-- inactive-ok-file: CLAIM-1601 CLAIM-1630 CLAIM-1626 CLAIM-1664 CLAIM-1398 — Proposed; the claims the reading bears on -->
 
 # NOTE-tmpzpzs5: Hadfield-Menell, Dragan, Abbeel and Russell — value alignment formalized as a cooperative game between one human and one robot over a static reward parameter
 
@@ -103,14 +102,14 @@ organization is not reached.** The paper names the organizational analogue
 (the principal-agent problem in firms, Kerr's folly) and sets it aside:
 in people, misalignment comes from their own desires; in AI, "entirely"
 from information asymmetry. That is the opposite of the record's thesis
-(CLAIM-1664, CLAIM-1398), which holds the problem organizational and
+([CLAIM-1664](../claims.d/CLAIM-1664.md), [CLAIM-1398](../claims.d/CLAIM-1398.md)), which holds the problem organizational and
 prior to AI; here it is a gap in what one machine knows about one
-person's reward. Of CLAIM-1601's three elements: jurisdiction is not
+person's reward. Of [CLAIM-1601](../claims.d/CLAIM-1601.md)'s three elements: jurisdiction is not
 asked (whose reward counts is the human's by definition); composition is
 the two-player team and, as future work, many humans; development is
-excluded by the static θ, which is what CLAIM-1626 says.
+excluded by the static θ, which is what [CLAIM-1626](../claims.d/CLAIM-1626.md) says.
 
-**Risks held new in kind** (QUESTION-568): none. The paper's examples
+**Risks held new in kind** ([QUESTION-568](../questions.d/QUESTION-568.md)): none. The paper's examples
 (Midas, the vacuum robot that dumps and re-cleans dirt, p.1) are
 misspecification, and its claim is that the AI case is the principal-agent
 case minus the agent's own desires. That is a reason the paper gives for
@@ -118,12 +117,12 @@ calling the AI case easier in kind, not harder.
 
 ## Connections
 
-- Its successors, registered and unread: The Off-Switch Game (LIT-3377,
-  expected reading THEORY-2400) and multi-principal assistance games
-  (LIT-3372), the "group of Hs" this paper defers.
-- THEORY-2387, the same group's later treatment of changing and
+- Its successors, registered and unread: The Off-Switch Game ([LIT-3377](../literature.d/LIT-3377.md),
+  expected reading [THEORY-2400](../theory.d/THEORY-2400.md)) and multi-principal assistance games
+  ([LIT-3372](../literature.d/LIT-3372.md)), the "group of Hs" this paper defers.
+- [THEORY-2387](../theory.d/THEORY-2387.md), the same group's later treatment of changing and
   influenceable rewards, relaxes the static θ.
-- Hadfield-Menell and Hadfield (2018, NOTE-tmp1rot6), by the same first
+- Hadfield-Menell and Hadfield (2018, [NOTE-tmp1rot6](NOTE-tmp1rot6.md)), by the same first
   author two years later, takes the principal-agent analogy the other way:
   misspecification is routine, and the agent's reward, once set, gives it
   interests of its own ("the potential for a conflict of interest and
@@ -131,16 +130,16 @@ calling the AI case easier in kind, not harder.
 
 ## Bearing on the record
 
-- **THEORY-2399** (the expected reading): confirmed, every clause; see the
+- **[THEORY-2399](../theory.d/THEORY-2399.md)** (the expected reading): confirmed, every clause; see the
   dated note of 2026-12-08 on it.
-- **CLAIM-1626**: its first clause is confirmed. "Θ a set of possible
+- **[CLAIM-1626](../claims.d/CLAIM-1626.md)**: its first clause is confirmed. "Θ a set of possible
   static reward parameters" (p.4) is the fixed parameter the claim names,
   and the paper's conclusion asks for machines that "converge to the right
   purpose", one already there. The reading is already in its `grounds`;
   a dated note says it is now confirmed.
-- **CLAIM-1664 and CLAIM-1398**: a contrast, no edge. The paper grants the
+- **[CLAIM-1664](../claims.d/CLAIM-1664.md) and [CLAIM-1398](../claims.d/CLAIM-1398.md)**: a contrast, no edge. The paper grants the
   organizational analogue and denies it carries over.
-- **CLAIM-1601, CLAIM-1630, QUESTION-568**: as answered above, in the
+- **[CLAIM-1601](../claims.d/CLAIM-1601.md), [CLAIM-1630](../claims.d/CLAIM-1630.md), [QUESTION-568](../questions.d/QUESTION-568.md)**: as answered above, in the
   dated notes of 2026-12-08.
 
 ## Limitations
@@ -153,5 +152,5 @@ calling the AI case easier in kind, not harder.
 ## Open questions
 
 - What happens to the formalism when θ is not static, or not the human's
-  to know? Later work (THEORY-2387) takes up the first.
+  to know? Later work ([THEORY-2387](../theory.d/THEORY-2387.md)) takes up the first.
 - Who is H when the robot serves an organization? The paper does not ask.

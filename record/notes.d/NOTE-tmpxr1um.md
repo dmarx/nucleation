@@ -26,8 +26,7 @@ summary: >-
 ---
 
 <!-- inactive-ok-file: THEORY-2418 THEORY-2389 — Proposed; the expected reading this reading confirms and the expected reading of the later paper -->
-<!-- inactive-ok-file: CLAIM-1601 CLAIM-1630 CLAIM-1398 CLAIM-1635 — Proposed; the claims the reading bears on -->
-<!-- inactive-ok-file: LIT-3371 — Unfetched; the later paper this one prepares -->
+<!-- inactive-ok-file: CLAIM-1601 CLAIM-1630 CLAIM-1398 — Proposed; the claims the reading bears on -->
 
 # NOTE-tmpxr1um: Gabriel — the goal of alignment distinguished from instructions to values, and the choice of principles made a political question of fairness under pluralism
 
@@ -120,7 +119,7 @@ and the observation that most AI ethics codes "came from corporations and
 private industry" (§4.2), a problem for consensus. None makes the
 organization that deploys AI an object of alignment.
 
-Of CLAIM-1601's three elements: **the jurisdiction of objectives is
+Of [CLAIM-1601](../claims.d/CLAIM-1601.md)'s three elements: **the jurisdiction of objectives is
 central**, in the form "who has the right to make decisions about AI
 alignment and on what basis", though for AI as a whole, not for which
 objectives may govern which levers inside an organization. Composition is
@@ -130,7 +129,7 @@ paper ends that "the development of different forms of AI is not
 inevitable". So the paper holds the choice of principles open to
 revision; it does not treat how an organization maintains them.
 
-**Risks held new in kind** (QUESTION-568): the paper names reward hacking
+**Risks held new in kind** ([QUESTION-568](../questions.d/QUESTION-568.md)): the paper names reward hacking
 and the evaluation of agents "whose cognitive abilities potentially
 significantly exceed our own" (§1) as particular to powerful agents, and
 "forms of domination" if one group's morality is encoded in a powerful
@@ -139,29 +138,29 @@ paper itself places outside the model.
 
 ## Connections
 
-- Gabriel and Keeling (2025, LIT-3371, unread) develops the third
+- Gabriel and Keeling (2025, [LIT-3371](../literature.d/LIT-3371.md), unread) develops the third
   proposition into alignment as the fair treatment of claims; its expected
-  reading is THEORY-2389. This paper is the nearest read neighbour: it
+  reading is [THEORY-2389](../theory.d/THEORY-2389.md). This paper is the nearest read neighbour: it
   carries the move from fidelity to one party to fair principles chosen
   among parties, but not the paper's account of claims.
-- Cites Hadfield-Menell and Hadfield (2018, NOTE-tmp1rot6) for the point
+- Cites Hadfield-Menell and Hadfield (2018, [NOTE-tmp1rot6](NOTE-tmp1rot6.md)) for the point
   that grasping an intention may need "an understanding of the culture,
   institutions, and practices" behind it (§3), and Hadfield-Menell et al.
-  (2016, NOTE-tmpzpzs5) as the revealed-preference approach.
+  (2016, [NOTE-tmpzpzs5](NOTE-tmpzpzs5.md)) as the revealed-preference approach.
 
 ## Bearing on the record
 
-- **THEORY-2418** (the expected reading): confirmed; see its dated note
+- **[THEORY-2418](../theory.d/THEORY-2418.md)** (the expected reading): confirmed; see its dated note
   of 2026-12-08.
-- **CLAIM-1630**: supports the clause on "the justification owed to
-  affected parties", as THEORY-2418's `corroborates` already says; the
+- **[CLAIM-1630](../claims.d/CLAIM-1630.md)**: supports the clause on "the justification owed to
+  affected parties", as [THEORY-2418](../theory.d/THEORY-2418.md)'s `corroborates` already says; the
   paper's legitimacy is that of principles for AI in general, chosen by
   political procedures, not of an organization's arrangements.
-- **CLAIM-1398** (which objectives may steer which levers): a parallel, no
+- **[CLAIM-1398](../claims.d/CLAIM-1398.md)** (which objectives may steer which levers): a parallel, no
   edge. Gabriel asks who may choose AI's principles; the owner's thesis
   asks which objectives may govern which levers. The first is a question
   about AI as a technology; the second about the organization.
-- **CLAIM-1601, QUESTION-568**: as answered above, in the dated notes of
+- **[CLAIM-1601](../claims.d/CLAIM-1601.md), [QUESTION-568](../questions.d/QUESTION-568.md)**: as answered above, in the dated notes of
   2026-12-08.
 
 ## Limitations

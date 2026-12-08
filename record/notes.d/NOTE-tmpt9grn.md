@@ -27,9 +27,8 @@ summary: >-
   system"; the organization enters as the lab whose insider the model is.
 ---
 
-<!-- inactive-ok-file: THEORY-2404 THEORY-2548 — Proposed; the expected reading this reading confirms and the reading beside it -->
-<!-- inactive-ok-file: CLAIM-1601 CLAIM-1630 CLAIM-1635 CLAIM-1701 — Proposed; the claims the reading bears on -->
-<!-- inactive-ok-file: LIT-3373 LIT-3382 — Deferred; the scalable-oversight works the paper cites -->
+<!-- inactive-ok-file: THEORY-2404 — Proposed; the expected reading this reading confirms and the reading beside it -->
+<!-- inactive-ok-file: CLAIM-1601 CLAIM-1630 CLAIM-1701 — Proposed; the claims the reading bears on -->
 
 # NOTE-tmpt9grn: Greenblatt, Shlegeris, Sachan and Roger — safety sought from protocols around an untrusted model, evaluated against a red team that plays it
 
@@ -110,7 +109,7 @@ organizations' security, siloing between projects). What it holds fixed
 is the rest of the organization: the developer's objective is given
 (useful code, no backdoors), the blue team "is standing in for the
 developers", and the trusted parties are trusted by stipulation. Of
-CLAIM-1601's three elements: the jurisdiction of objectives is not asked
+[CLAIM-1601](../claims.d/CLAIM-1601.md)'s three elements: the jurisdiction of objectives is not asked
 (the developer's goal governs every lever); composition is the paper's
 very subject, but only as safety from composition (a weak trusted part
 and a strong untrusted part made safe together), not whether aligned
@@ -119,7 +118,7 @@ will make control "decreasingly effective", not as the organization
 developing. That is A85 §17.1's "restricted conception of development",
 here in the paper's own words.
 
-**Risks held new in kind** (QUESTION-568): intentional subversion by the
+**Risks held new in kind** ([QUESTION-568](../questions.d/QUESTION-568.md)): intentional subversion by the
 model, which the paper itself likens to an insider threat; and the
 capability gap between untrusted models and trusted labour, which is what
 sets control's limit. The first has an organizational analogue the
@@ -129,29 +128,29 @@ progress and not met by any protocol it builds.
 ## Connections
 
 - Cites scalable oversight and debate as related ways of helping weaker
-  overseers (Irving et al. 2018, LIT-3382; Bowman et al.); Christiano and
-  colleagues' amplification (LIT-3373) is not cited.
-- Krier (2026, NOTE-2450) endorses the control agenda by name, through the
+  overseers (Irving et al. 2018, [LIT-3382](../literature.d/LIT-3382.md); Bowman et al.); Christiano and
+  colleagues' amplification ([LIT-3373](../literature.d/LIT-3373.md)) is not cited.
+- Krier (2026, [NOTE-2450](NOTE-2450.md)) endorses the control agenda by name, through the
   later GDM roadmap rather than this paper; his ground differs (see the
-  note of 2026-12-05 on THEORY-2404).
+  note of 2026-12-05 on [THEORY-2404](../theory.d/THEORY-2404.md)).
 
 ## Bearing on the record
 
-- **THEORY-2404** (the expected reading): confirmed, with one precision:
+- **[THEORY-2404](../theory.d/THEORY-2404.md)** (the expected reading): confirmed, with one precision:
   the "trusted human auditing" is simulated by GPT-4. See its dated note
   of 2026-12-08.
-- **CLAIM-1630**: supports the first clause, the surrounding organization
+- **[CLAIM-1630](../claims.d/CLAIM-1630.md)**: supports the first clause, the surrounding organization
   as an object of safety research, and the narrowing it predicts: the
   organization is a protocol designed by a developer whose objectives are
-  fixed. Already written as `corroborates` from THEORY-2404.
-- **CLAIM-1390** (alignment can be distributed across a governed
+  fixed. Already written as `corroborates` from [THEORY-2404](../theory.d/THEORY-2404.md).
+- **[CLAIM-1390](../claims.d/CLAIM-1390.md)** (alignment can be distributed across a governed
   organization): consistent; oversight is kept outside the model. Already
-  written from THEORY-2404.
-- **CLAIM-1701** (that a risk is new in kind does not place its remedy at
+  written from [THEORY-2404](../theory.d/THEORY-2404.md).
+- **[CLAIM-1701](../claims.d/CLAIM-1701.md)** (that a risk is new in kind does not place its remedy at
   the model): an instance. Subversion, the family the rival calls
   strategic behaviour, is met here by a remedy at the protocol, not the
   model.
-- **CLAIM-1601, QUESTION-568**: as answered above, in the dated notes of
+- **[CLAIM-1601](../claims.d/CLAIM-1601.md), [QUESTION-568](../questions.d/QUESTION-568.md)**: as answered above, in the dated notes of
   2026-12-08.
 
 ## Limitations
