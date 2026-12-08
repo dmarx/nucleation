@@ -346,3 +346,160 @@ Not needed: the work itself was read in full.
 - Theory held and found wrong: I expected, from the LIT summary, a SIF
   paper. It is a critique and extension of SIF from outside it.
 - Nothing went wrong.
+
+## Filing (2026-12-08, in /home/user/nucleation on claude/read-hurley-batch-2; nothing committed there)
+
+FILES CREATED
+record/notes.d/NOTE-tmpjojae.md
+record/theory.d/THEORY-tmpt7tsp.md
+record/literature.d/LIT-tmp2mafi.md
+record/literature.d/LIT-tmpzxl1s.md
+record/literature.d/LIT-tmpxdq7w.md
+record/literature.d/LIT-tmpf5sqp.md
+
+FILES EDITED
+record/literature.d/LIT-3730.md
+record/questions.d/QUESTION-259.md
+record/terms.d/TERM-072.md
+record/theory.d/THEORY-tmpl0jzg.md
+record/theory.d/THEORY-tmpx84ix.md
+record/claims.d/CLAIM-1961.md
+record/terms.d/TERM-237.md
+record/claims.d/CLAIM-430.md
+record/claims.d/CLAIM-417.md
+
+### What was filed
+
+- **NOTE-tmpjojae** (status Read) on LIT-3730. Its history names the copy: the
+  Utrecht publisher version, CC BY, by the DSpace REST API (ADR-101), with
+  the HTTP 500 at the web page, and the two copies not tried, and why.
+- **THEORY-tmpt7tsp**, Proposed, interpretive, with `source: LIT-3730`,
+  `promote_when` and `defeated_if`. It has no relations: every bearing is a
+  parallel or background.
+- **LIT-3730**: Deferred → **Active**. The lead's "Status Read" is applied
+  as NOTE status Read; `Read` is not in the LIT vocabulary (lit-statuses).
+  `status_note` is corrected to the publisher's version (not a submitted
+  version). History v2 is added; the summary, key takeaways and standing are
+  rewritten; the A4 characterization is corrected (the paper criticizes the
+  Skilled Intentionality Framework from outside it).
+  There is an inactive-ok directive for CLAIM-1961.
+- **Deferred LITs for quoted works (ADR-114)**. Each was searched for first, in
+  the tree and in every remote head's literature blobs (8,164 blobs not on
+  staging), by DOI and title; none was held.
+  - LIT-tmp2mafi: Jacobs & Michaels 2007, "Direct Learning",
+    doi:10.1080/10407410701432337.
+  - LIT-tmpzxl1s: Rietveld 2008, "Situated Normativity",
+    doi:10.1093/mind/fzn050.
+  - LIT-tmpxdq7w: Ember 1973, "Feminine Task Assignment and the Social Behavior
+    of Boys", doi:10.1525/eth.1973.1.4.02a00050.
+  - LIT-tmpf5sqp: Reed 1993, "The Intention to Use a Specific Affordance".
+    The DOI is that of the 2014 Psychology Press reissue,
+    10.4324/9781315807379-9, from OpenAlex W2902041771. The 1993 year is
+    LIT-3730's, and the `published` day is a placeholder. LIT-3730 quotes
+    Reed (1993) but omits it from its bibliography.
+  - Held already and cited by code: Dewey, LIT-3279 (Deferred); Rietveld &
+    Kiverstein 2014, LIT-3748 (Unfetched).
+- **Dated notes** ("Note of 2026-12-08: Segundo-Ortin (2022), read") were
+  appended below the existing notes. Each file was re-read just before
+  writing, and other filers had added notes to several of them.
+  - QUESTION-259: a parallel for part 1, background for part 2.
+  - TERM-072: a parallel.
+  - THEORY-tmpl0jzg: corroborates in part as a secondary report and does not
+    meet its promote_when. It names R&K 2014 as SIF (p. 6), and the note
+    gives both English quotations of R&K p. 331. The note answers that
+    reading's bullets without editing them.
+  - THEORY-tmpx84ix: a parallel, convergent, differing on where a norm is.
+  - CLAIM-1961: the "permitted" set, a parallel at the individual level, no
+    edge.
+  - TERM-237: a parallel and a contrast.
+  - CLAIM-430: a parallel, with Ember's case at second hand.
+  - CLAIM-417: background, on its habitus rival's side.
+
+### Quotes the filing leans on (journal pages)
+
+- THEORY title and statement:
+  - p. 8: "intention is educated when the individual learns what affordances
+    are appropriate to seek and actualize given the situation".
+  - p. 15: "individuals do not learn to behave normatively by internalizing
+    norms in the form of mental representations. Instead, they do so by
+    developing habit-based preferences and attention habits".
+  - p. 12: "By actively participating in social roles, individuals educate
+    their intention according to what is socially expected from them".
+  - p. 8: "the information that specifies climbability is equally present in
+    all circumstances. What changes, I hold, is our tendency to seek this
+    information in different situations".
+- What the THEORY does not say:
+  - p. 16: "nothing requires that we assume the existence of
+    representations".
+  - p. 14: "The medium of habit filters all the materials that reaches our
+    perception".
+  - p. 3: norms "may be sub-consciously represented".
+- The R&K note:
+  - p. 6: "the Skilled Intentionality Framework, of SIF (Rietveld &
+    Kiverstein, 2014; van Dijk & Rietveld, 2017)".
+  - R&K p. 331, quoted pp. 6-7 and p. 8 (two quotations, given in full in the
+    note).
+- The CLAIM-1961 note:
+  - p. 8: "what affordances we are allowed to take advantage of".
+  - Reed (1993), quoted p. 4: "what affordances can be utilized, by whom, and
+    when".
+
+Every quote was checked by script against the extracted text, with
+whitespace and hyphenation normalized. One punctuation slip was fixed in the
+SIF quotation ("van Dijk & Rietveld, 2017").
+
+### promote_when
+
+None met. THEORY-tmpl0jzg asks for a reading of the English original
+(LIT-3748); this paper reports the account and does not quote the
+definition. That is said in the note.
+
+### ARGs
+
+None filed. Each bearing is filed as a parallel, a contrast or background,
+with no edge written and none removed. The reading does not narrow or
+contest any support the record cites it for, since nothing cited it before
+it was read. The "does not show norms are unrepresented" gap is the work's
+own, and it is in the NOTE's Limitations (step 9a, single work).
+
+### Bearings left out, and why
+
+- CLAIM-689 (Social origin does not discredit a want): too loose. The paper
+  does not separate origin from worth.
+- THEORY-667 and THEORY-575 (Haslanger): Haslanger appears only through
+  Ayala and one quotation, with no bearing.
+- CLAIM-470, -1036, -1423, -1445 and THEORY-2392 (Dewey hits): these are
+  about inquiry and ends-in-view, not habit.
+- No relation was written to QUESTION-259 or CLAIM-1961. The evidence is at
+  the individual level, the claim is about organizations, and the cases are
+  at second hand. Note that THEORY-tmpl0jzg does carry `corroborates`
+  CLAIM-1961 on comparable individual-level evidence. The lead may want the
+  two treated alike.
+
+### Works quoted or relied on and not registered
+
+These are mentions under ADR-114 point 3; none is quoted in the filing in
+its own words.
+- Rogoff 2003 and Rogoff et al. 2011: guided participation is attributed to
+  them by name. The Luo case quotation is Segundo-Ortin's sentence, and Ember
+  is registered.
+- van Dijk & Rietveld 2017: it appears only inside a quoted citation.
+- Zipoli Caiani 2021, Borghi 2018, Costall, Heft, Ayala and Haslanger: named
+  only.
+
+No work quoted was left unidentified.
+
+### For the retro (filing)
+
+- Went right: the remote-head search was done by blob. Listing the
+  literature blobs of every remote ref, subtracting staging's and grepping
+  the rest took seconds. The per-ref `git grep` over 1,086 refs did not
+  finish in 5 minutes and was stopped. The brief could name the blob method.
+- Went wrong, slightly: the lead's "Status Read" does not fit the LIT
+  vocabulary, so it was read as the NOTE's status and the LIT went Active.
+  Worth wording precisely in {CHANGES}.
+- Unclear: whether batch-1 temporary codes (THEORY-tmpl0jzg, -tmpx84ix) need
+  inactive-ok directives. I followed the brief ("Temporary codes of entries
+  filed in this run ... need none") and left them out. If docs-check flags
+  them, add `THEORY-tmpl0jzg THEORY-tmpx84ix` to the directives in
+  NOTE-tmpjojae, THEORY-tmpt7tsp and LIT-3730.
