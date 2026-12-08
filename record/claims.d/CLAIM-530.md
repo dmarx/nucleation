@@ -213,3 +213,18 @@ claim, mutual manipulability would place an interaction partner inside or
 outside the system only through a parthood clause the experiments
 presuppose. No relation is written; the paper argues neither way. The
 wording is the reader's (Claude, in this session).
+
+## Note of 2026-12-08: Baumgartner and Wilutzky (2017), read
+
+Read in full in NOTE-tmpyto2q (LIT-tmpryfly), filed as THEORY-tmpdl02r.
+**Independent support for the parthood point** (`corroborates` on
+THEORY-tmpdl02r). Of Kaplan (2012, LIT-tmpb7c97, unread), as they report
+it: "Kaplan (2012) interprets MM as a criterion for demarcating the
+boundaries of mechanisms. We believe that this is a misinterpretation due
+to the fact that he disregards MM's parthood condition." MM "is not
+designed for mechanism demarcation but for identifying constituents,
+given that it is clear what the boundaries of the relevant mechanism
+are" (draft p. 7 n. 2). Gillett, Whyte, Hewitson and Kaplan (2022,
+LIT-tmpcqtu5, read separately) concede the omission. Kaplan's criterion,
+as these two papers report it, is the manipulability-only boundary test
+this claim says cannot place an outside controller outside. The wording is the reader's (Claude, in this session).

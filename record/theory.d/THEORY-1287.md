@@ -111,3 +111,17 @@ read in [NOTE-1491](../notes.d/NOTE-1491.md).
   note of 2026-10-26 already records for [CASE-161](../cases.d/CASE-161.md) and [CASE-163](../cases.d/CASE-163.md).
 - **[THEORY-1289](THEORY-1289.md).** Bechtel and Abrahamsen's clamping test is a fifth,
   model-based experiment of this family, with the same limit.
+
+## Note of 2026-12-08: Baumgartner and Wilutzky (2017), read
+
+Read in full in NOTE-tmpyto2q (LIT-tmpryfly), filed as THEORY-tmpdl02r.
+**Supports, and checks second-hand a reading this entry left unchecked.**
+"What this does not say" reports that mutual manipulability adds a
+parthood condition and that neither text was reached. Baumgartner and
+Wilutzky state MM with "(i) the instances of Φ are spatiotemporal parts
+of instances of Ψ" as its first condition, after Craver (2007, 159)
+(draft p. 5), and say MM "is not designed for mechanism demarcation but
+for identifying constituents, given that it is clear what the boundaries
+of the relevant mechanism are" (p. 7 n. 2). That is their report of
+Craver, not Craver's text, so the reading stays checked only at one
+remove. No relation is written: both are readings. The wording is the reader's (Claude, in this session).

@@ -60,3 +60,20 @@ literature A cites is held in part ([LIT-832](../literature.d/LIT-832.md), [LIT-
 out of the design, and an answer that needs it goes by [QUESTION-tmpm1lkd](../questions.d/QUESTION-tmpm1lkd.md)'s
 route or [CLAIM-528](../claims.d/CLAIM-528.md)'s own defeater. The wording of this section is the
 assistant's (Claude, in this session).
+
+## Note of 2026-12-08: Baumgartner and Wilutzky (2017), read
+
+Read in full in NOTE-tmpyto2q (LIT-tmpryfly), filed as THEORY-tmpdl02r.
+**Qualifies; it supports leaving "realize" out.** It is the critique of
+the mutual-manipulability literature A4 §6 hoped would make the roles
+experimentally tractable, applied to Kaplan (2012, LIT-tmpb7c97, as
+Baumgartner and Wilutzky reconstruct it): no experiment establishes that
+a process constitutes a cognitive one (draft p. 16), so realization at a
+time is not a role an intervention can show. What it allows is
+refutation by surgical, independent manipulation (p. 17), which is the
+form the lead's "enabling" test would take: a precondition whose removal
+stops the perspective, shown surgical and not common-cause. The reply
+that recasts top-down experiments as interventions on the phenomenon's
+input (Gillett et al. 2022, LIT-tmpcqtu5, being read separately) is a
+possible template for the diachronic roles; this reading does not
+address it. The wording is the reader's (Claude, in this session).

@@ -134,3 +134,18 @@ of the whole that leaves all parts alone.
 - **[CLAIM-388](../claims.d/CLAIM-388.md), [CLAIM-386](../claims.d/CLAIM-386.md).** Tests of a collective variable's closure use
   micro changes that leave the aggregate fixed, the surgical bottom-up
   interventions the asymmetry above allows.
+
+## Note of 2026-12-08: Baumgartner and Wilutzky (2017), read
+
+Read in full in NOTE-tmpyto2q (LIT-tmpryfly), filed as THEORY-tmpdl02r.
+**Supports; the same result, by the same first author, applied to
+cognition.** "every cause of a cognitive phenomenon necessarily is a
+common cause of that phenomenon and at least one of its constituents.
+Hence, (ideal) top-down interventions on cognitive mechanisms are
+downright impossible (cf. Baumgartner and Gebharter 2015)" (draft p. 10);
+with Woodward's 2015 interventions, "To every model featuring
+constitutive dependencies there exists an experimentally equivalent pure
+common-cause model" (p. 14). It is not independent of this account's
+sources, so no relation is written. Its target is Kaplan's criterion
+(LIT-tmpb7c97), as Baumgartner and Wilutzky reconstruct it; Gillett
+et al. 2022 (LIT-tmpcqtu5, read separately) reply to it. The wording is the reader's (Claude, in this session).

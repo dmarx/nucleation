@@ -129,3 +129,16 @@ across expansions the relation holds throughout or not at all.
 - **[CLAIM-515](../claims.d/CLAIM-515.md)**: on this account, "realized" in the synchronic sense is
   inferred by abduction, not shown by discriminating interventions
   ([CLAIM-528](../claims.d/CLAIM-528.md)).
+
+## Note of 2026-12-08: Baumgartner and Wilutzky (2017), read
+
+Read in full in NOTE-tmpyto2q (LIT-tmpryfly), filed as THEORY-tmpdl02r.
+**A parallel and a further statement of this account**, by the same
+first author, applied to cognition: constitution relates levels "in such
+a way that they can only be manipulated with a fat hand" (draft p. 16);
+the criterion "is of universal logical form" and can "only be
+inductively corroborated" (p. 17); and a constitutive model is preferred
+to its common-cause twin because it "explains why there do not exist
+surgical causes of Ψ" (p. 18). It reconstructs no inference from
+practice and runs no operationalized test, so it does not meet this
+entry's promote_when. The wording is the reader's (Claude, in this session).

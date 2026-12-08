@@ -65,3 +65,15 @@ the answer.
 Every route here presupposes the boundary and the level hierarchy. Where a
 boundary comes from, and whether constituting relations fix a relatum's
 identity at all, stays with [QUESTION-284](QUESTION-284.md).
+
+## Note of 2026-12-08: Baumgartner and Wilutzky (2017), read
+
+Read in full in NOTE-tmpyto2q (LIT-tmpryfly), filed as THEORY-tmpdl02r
+(`bears_on` this question). **Supports the answer "in general, no"**, for
+cognitive phenomena: "There cannot exist an experimentum crucis for
+constitution" (draft p. 16). It adds an asymmetry the answer does not
+state: an experiment can refute a specific constitutive claim, by showing
+that part and phenomenon "can be surgically manipulated independently of
+one another" (p. 17), but cannot establish one. It leaves the answer's
+qualification (THEORY-1293) untouched; it does not discuss a single
+intervention given known levels. The wording is the reader's (Claude, in this session).

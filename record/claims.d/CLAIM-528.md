@@ -185,3 +185,21 @@ constitution is diachronic; read synchronically it is the view this claim
 denies. None of the defeated_if conditions is met. QUESTION-tmpm1lkd's note
 of the same date records the concession. The wording is the reader's
 (Claude, in this session).
+
+## Note of 2026-12-08: Baumgartner and Wilutzky (2017), read
+
+Read in full in NOTE-tmpyto2q (LIT-tmpryfly), from the authors'
+penultimate draft; filed as THEORY-tmpdl02r. **Independent evidence for
+the claim's second sense, by application** (`corroborates` on
+THEORY-tmpdl02r). Baumgartner and Wilutzky run the common-cause argument
+on the case Kaplan (2012, LIT-tmpb7c97, unread) used for extended
+cognition, as they reconstruct it: if saccades constitute block copying,
+engaging subjects "causes the cognitive phenomenon on a first path and
+the neural activity with ensuing saccades on a second path" (draft p. 8),
+and on a cerebral model the same holds of the neural processes
+(pp. 9–10). With fat-handed interventions, "To every model featuring
+constitutive dependencies there exists an experimentally equivalent pure
+common-cause model" (p. 14). Their footnote 4 matches the claim's first
+sense: a causal chain A → B → C shows that A is no constituent of C, so
+only the common-cause structure is indistinguishable from constitution.
+None of the defeated_if conditions is met. The wording is the reader's (Claude, in this session).
