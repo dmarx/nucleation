@@ -1,6 +1,6 @@
 ---
 number: 257
-status: Proposed
+status: Active
 formerly:
 - CASE-tmpwmg3h
 title: 'Public theatres of colonial Saint-Domingue'

@@ -1,6 +1,6 @@
 ---
 number: 2328
-status: Proposed
+status: Active
 formerly:
 - THEORY-tmpxb38s
 promote_when: >-

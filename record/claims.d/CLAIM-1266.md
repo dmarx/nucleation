@@ -1,6 +1,6 @@
 ---
 number: 1266
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmpdzcj6
 title: 'Conservatism is a presumption under uncertainty'

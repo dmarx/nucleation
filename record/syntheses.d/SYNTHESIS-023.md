@@ -1,6 +1,6 @@
 ---
 number: 23
-status: Proposed
+status: Current
 formerly:
 - SYNTHESIS-tmpt247p
 title: 'Authenticity, deferred, gains non-domination'

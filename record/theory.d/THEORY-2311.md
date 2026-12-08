@@ -1,6 +1,6 @@
 ---
 number: 2311
-status: Proposed
+status: Active
 formerly:
 - THEORY-tmp4sgi7
 promote_when: >-

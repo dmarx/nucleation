@@ -1,6 +1,6 @@
 ---
 number: 1287
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmpjnly0
 version: 3

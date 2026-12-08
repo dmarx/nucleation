@@ -1,6 +1,6 @@
 ---
 number: 1114
-status: Proposed
+status: Active
 status_note: >-
   On 2026-10-29: No study that varies only the comparative frame has
   been read. Oakes, Turner & Haslam 1991 (LIT-1726) and Haslam et al.

@@ -1,6 +1,6 @@
 ---
 number: 295
-status: Proposed
+status: Active
 status_note: >-
   On 2026-10-29: The informational clauses are carried by CLAIM-294 and
   CLAIM-300, both Active. The computational clause has only A10's

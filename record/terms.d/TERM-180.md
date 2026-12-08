@@ -1,6 +1,6 @@
 ---
 number: 180
-status: Proposed
+status: Active
 formerly:
 - TERM-tmp35z0s
 title: 'constitutional capability'

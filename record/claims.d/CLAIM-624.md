@@ -1,6 +1,6 @@
 ---
 number: 624
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmptfuky
 title: 'A second-order duty of answerability'

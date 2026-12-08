@@ -1,6 +1,6 @@
 ---
 number: 1534
-status: Proposed
+status: Active
 formerly:
 - THEORY-tmpw943u
 promote_when: >-

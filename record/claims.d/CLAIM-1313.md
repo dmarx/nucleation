@@ -1,6 +1,6 @@
 ---
 number: 1313
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmpqhxsz
 title: 'Unitarism rests on vesting and accountability'

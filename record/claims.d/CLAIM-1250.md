@@ -1,6 +1,6 @@
 ---
 number: 1250
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmp9v9yl
 title: 'Conservative theories can fall short of themselves'

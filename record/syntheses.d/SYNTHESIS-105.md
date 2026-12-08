@@ -1,6 +1,6 @@
 ---
 number: 105
-status: Proposed
+status: Current
 formerly:
 - SYNTHESIS-tmpfhzxg
 title: 'Learning changes what can still be learned'

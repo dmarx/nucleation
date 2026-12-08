@@ -1,6 +1,6 @@
 ---
 number: 3
-status: Proposed
+status: Active
 formerly:
 - DISTINCTION-tmpnbw70
 title: 'The Goodhart effect corrupts the measure; the Campbell effect corrupts the measured'

@@ -1,6 +1,6 @@
 ---
 number: 427
-status: Proposed
+status: Active
 formerly:
 - CASE-tmptpna1
 title: 'Priority inversion on one processor'

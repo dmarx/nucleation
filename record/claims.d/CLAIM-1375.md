@@ -1,6 +1,6 @@
 ---
 number: 1375
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmp826ap
 title: 'A governing metric can fail in four distinct ways'

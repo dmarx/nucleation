@@ -1,6 +1,6 @@
 ---
 number: 167
-status: Proposed
+status: Active
 formerly:
 - TERM-tmpz28l1
 title: 'reorganization viability kernel'

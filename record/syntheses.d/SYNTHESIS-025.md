@@ -1,6 +1,6 @@
 ---
 number: 25
-status: Proposed
+status: Current
 formerly:
 - SYNTHESIS-tmp3crnp
 title: 'When a distinction becomes a concept is open'

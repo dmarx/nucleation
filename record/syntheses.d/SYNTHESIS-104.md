@@ -1,6 +1,6 @@
 ---
 number: 104
-status: Proposed
+status: Current
 formerly:
 - SYNTHESIS-tmpzqep9
 title: 'Accountability without blame is proposed'

@@ -1,6 +1,6 @@
 ---
 number: 315
-status: Proposed
+status: Active
 status_note: >-
   On 2026-10-29: Its readings are held, but its second clause asserts
   what THEORY-335 says is not shown: that anchor-consistent knowledge

@@ -1,6 +1,6 @@
 ---
 number: 1309
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmppx64t
 title: 'Exploitation can reveal tacit expectations'

@@ -1,6 +1,6 @@
 ---
 number: 1363
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmp4h4ce
 title: 'What generalizes to reward tampering is specification gaming, not influence over the evaluator'

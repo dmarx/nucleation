@@ -1,6 +1,6 @@
 ---
 number: 1259
-status: Proposed
+status: Active
 status_note: >-
   On 2026-11-24: A derivation of the ordering, or a sweep of CASE-343's
   model over horizons and over B̄ and the commitment ramp, is missing;

@@ -1,6 +1,6 @@
 ---
 number: 164
-status: Proposed
+status: Active
 formerly:
 - TERM-tmpu5k0o
 title: 'destructive lock-in'

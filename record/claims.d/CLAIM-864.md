@@ -1,6 +1,6 @@
 ---
 number: 864
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmpylhdj
 title: 'Cited claims are revised more, not less'

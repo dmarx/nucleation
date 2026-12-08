@@ -1,6 +1,6 @@
 ---
 number: 1280
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmpisfi1
 title: 'Resolving ambiguity forms a contract'

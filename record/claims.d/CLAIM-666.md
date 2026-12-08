@@ -1,6 +1,6 @@
 ---
 number: 666
-status: Proposed
+status: Active
 status_note: >-
   On 2026-11-18: Its premise CLAIM-250 stays Proposed at this review, as
   a normative proposal not adopted. Beyond it, the claim has one

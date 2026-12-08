@@ -1,6 +1,6 @@
 ---
 number: 710
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmpuiaop
 title: 'Removing friction can remove interruptibility'

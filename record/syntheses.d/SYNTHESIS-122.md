@@ -1,6 +1,6 @@
 ---
 number: 122
-status: Proposed
+status: Current
 formerly:
 - SYNTHESIS-tmp4zamw
 title: 'First Contact RL exchange: the self thesis mapped'

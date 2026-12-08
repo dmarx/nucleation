@@ -1,6 +1,6 @@
 ---
 number: 1108
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmphjm0q
 title: 'No optimum until commitments are declared'

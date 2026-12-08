@@ -1,6 +1,6 @@
 ---
 number: 752
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmpabj0z
 title: 'Comply and support may be one duty'

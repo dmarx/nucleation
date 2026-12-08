@@ -1,6 +1,6 @@
 ---
 number: 1674
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmpbqq0r
 title: 'Answerability can enable conduct as well as correct violations'

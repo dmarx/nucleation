@@ -1,6 +1,6 @@
 ---
 number: 1628
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmpap8r1
 title: 'The capacities support must preserve are the governing ones'

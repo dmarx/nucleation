@@ -1,6 +1,6 @@
 ---
 number: 72
-status: Proposed
+status: Active
 status_note: >-
   On 2026-10-30: The two analyses the promote_when asks for are undone:
   no canonical dissipative structure has been analysed under Definitions

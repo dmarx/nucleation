@@ -1,6 +1,6 @@
 ---
 number: 1060
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmpagnsw
 title: 'Governance allocates resources across time'

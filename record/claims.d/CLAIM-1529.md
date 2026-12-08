@@ -1,6 +1,6 @@
 ---
 number: 1529
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmpe8qb2
 title: 'The coupled relations compose into one ecology; they are not reducible to one fundamental dyad'

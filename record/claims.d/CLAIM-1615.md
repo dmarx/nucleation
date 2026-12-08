@@ -1,6 +1,6 @@
 ---
 number: 1615
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmp20lmg
 title: 'Where no relationship yet fixes the act, preference inference has no target, and prediction cannot stand in for forming the relationship'

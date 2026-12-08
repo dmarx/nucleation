@@ -1,6 +1,6 @@
 ---
 number: 1270
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmpersgx
 title: 'Process contracts hide in ordinary behaviour'

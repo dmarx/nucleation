@@ -1,6 +1,6 @@
 ---
 number: 77
-status: Proposed
+status: Current
 formerly:
 - SYNTHESIS-tmpdbary
 title: 'Invariants forget; identifiability comes first'

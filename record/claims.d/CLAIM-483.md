@@ -1,6 +1,6 @@
 ---
 number: 483
-status: Proposed
+status: Active
 status_note: >-
   On 2026-10-29: The comparison was counted in one exchange and the
   population is one owner and one assistant family. It waits on the

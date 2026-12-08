@@ -1,6 +1,6 @@
 ---
 number: 96
-status: Proposed
+status: Current
 formerly:
 - SYNTHESIS-tmp42cg7
 title: 'What a learned system retains is reader-relative'

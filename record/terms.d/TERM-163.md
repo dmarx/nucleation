@@ -1,6 +1,6 @@
 ---
 number: 163
-status: Proposed
+status: Active
 formerly:
 - TERM-tmpqixg8
 title: 'adaptive inquiry readiness'

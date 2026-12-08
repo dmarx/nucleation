@@ -1,6 +1,6 @@
 ---
 number: 1209
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmp05a1l
 title: 'Reliance exposes the party who relies'
