@@ -1,6 +1,6 @@
 ---
 status: Open
-title: 'Find or run an intervention on members'' access to a collective variable, such as what new members are told about a rivalry or what is published about a reputation, for CLAIM-327''s defeated_if'
+title: 'Find or run an intervention on members'' access to a collective variable, such as what new members are told about a rivalry or what is published about a reputation'
 version: 1
 stage: idea
 delegation: human
@@ -26,7 +26,7 @@ summary: >-
   192353).
 ---
 
-# LEAD-tmpofbog: Find or run an intervention on members' access to a collective variable, such as what new members are told about a rivalry or what is published about a reputation, for [CLAIM-327](../claims.d/CLAIM-327.md)'s defeated_if
+# LEAD-tmpofbog: Find or run an intervention on members' access to a collective variable, such as what new members are told about a rivalry or what is published about a reputation
 
 ## The plan
 
