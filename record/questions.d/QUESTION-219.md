@@ -118,7 +118,7 @@ solution to zero: a transfer with no spatial pattern and no persistence,
 which fails A5's conditions outright.
 
 ## Note of 2026-11-15: a soliton as a candidate, and what the flux criterion would still need
-<!-- inactive-ok-file: CLAIM-606 CLAIM-694 — Proposed or new; claims cited in the note of 2026-11-15 -->
+<!-- inactive-ok-file: CLAIM-694 — Proposed or new; claims cited in the note of 2026-11-15 -->
 
 A4 of the exchange "Explain String Theory" offers a soliton as "a candidate individual whose identity is carried by a spatially extended pattern rather than a fixed set of constituents", with the caution that whether it meets this question's flux criterion "would still require measuring a conserved quantity's transport and showing more than mere throughput".
 

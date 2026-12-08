@@ -79,7 +79,7 @@ summary: >-
   owner's call.
 ---
 <!-- inactive-ok-file: CLAIM-877 — new; the rival reading, filed with this one for LEAD-131 -->
-<!-- inactive-ok-file: ARG-114 ARG-109 SYNTHESIS-092 TERM-124 TERM-129 TERM-063 SYNTHESIS-093 — Proposed; cited with their standing -->
+<!-- inactive-ok-file: ARG-114 SYNTHESIS-092 TERM-124 TERM-063 SYNTHESIS-093 — Proposed; cited with their standing -->
 
 # CLAIM-876: Answerability duty falls on controllers
 

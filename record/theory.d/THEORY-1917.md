@@ -47,7 +47,7 @@ corroborates:
 bears_on:
 - QUESTION-472
 ---
-<!-- inactive-ok-file: ARG-115 CLAIM-708 CLAIM-726 — Proposed or Unfetched; entries the second reading bears on, cited with their standing -->
+<!-- inactive-ok-file: ARG-115 CLAIM-708 — Proposed or Unfetched; entries the second reading bears on, cited with their standing -->
 <!-- unresolved-ok-file: THEORY-tmpg9i9l — removed at the reconciliation of 2026-11-18; named for provenance -->
 # THEORY-1917: Fiduciaries are exposed to moral blackmail
 

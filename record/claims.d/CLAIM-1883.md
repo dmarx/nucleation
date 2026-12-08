@@ -44,7 +44,6 @@ summary: >-
   the exchange "Contemporary Advertising Ecosystem"); adopting it is the
   owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1443 — Proposed; the neighbouring pathology -->
 
 # CLAIM-1883: Verification passes supplied by the provider of what they verify are not independently governed
 

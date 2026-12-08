@@ -33,7 +33,7 @@ summary: >-
   owner's call.
 ---
 <!-- inactive-ok-file: THEORY-2619 ARG-292 ARG-306 — Proposed, Rejected or new; entries the readings run of 2026-12-08 cites -->
-<!-- inactive-ok-file: THEORY-2420 THEORY-2449 — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- inactive-ok-file: THEORY-2449 — Proposed, Rejected or new; entries this filing cites as open -->
 
 # CLAIM-1749: A benchmark's depreciation tracks the community's adaptive exposure to it better than its calendar age
 

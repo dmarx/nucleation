@@ -54,7 +54,7 @@ summary: >-
   setting ([ARG-298](../arguments.d/ARG-298.md)). The wording is the assistant's (Claude, in this
   session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: THEORY-2498 ARG-298 — Proposed or new; the expected reading this one corrects, and the support judgement for the corroboration -->
+<!-- inactive-ok-file: ARG-298 — Proposed or new; the expected reading this one corrects, and the support judgement for the corroboration -->
 
 # THEORY-2631: Minimal autocatalytic motifs are strongly connected cycles of five types, and their survival depends on rates and type
 

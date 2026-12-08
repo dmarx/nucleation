@@ -60,7 +60,6 @@ summary: >-
   call.
 ---
 <!-- inactive-ok-file: THEORY-2148 ARG-151 — Proposed; the readings and argument of 2026-11-21 -->
-<!-- inactive-ok-file: CLAIM-807 TERM-137 CLAIM-828 — new and Proposed or Open; filed from the exchange "Rich Get Richer Power Laws" on 2026-11-21 -->
 <!-- inactive-ok-file: ARG-188 — Proposed, Deferred or new; the readings of 2026-11-22 (Wang, Wu and Fan; Yang, Steinhardt and Hu; Ansuini and colleagues; Cai and colleagues; Martínez-Sánchez and colleagues), their arguments, and the entries they bear on -->
 
 # CLAIM-837: Active features hide in the noise bulk

@@ -79,7 +79,7 @@ summary: >-
 ---
 <!-- inactive-ok-file: THEORY-1861 CLAIM-603 — Proposed; cited in the note of 2026-12-02 -->
 <!-- inactive-ok-file: THEORY-1839 THEORY-1863 THEORY-1859 THEORY-1848 THEORY-1856 — filed from the stand-ins of 2026-11-13, Proposed -->
-<!-- inactive-ok-file: ARG-109 THEORY-1849 THEORY-1854 THEORY-1862 — filed from the exchange "Analyze technological civilization trap" or its readings of 2026-11-13, Proposed -->
+<!-- inactive-ok-file: THEORY-1849 THEORY-1854 THEORY-1862 — filed from the exchange "Analyze technological civilization trap" or its readings of 2026-11-13, Proposed -->
 <!-- inactive-ok-file: CLAIM-670 — Proposed; the record's nearest claims, cited with their standing -->
 
 

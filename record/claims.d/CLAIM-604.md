@@ -71,7 +71,6 @@ summary: >-
   signatures. The wording is the assistant's (Claude, in this session);
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-606 — new; the assistant's soliton claim, cited as open -->
 
 # CLAIM-604: Flux-repaired structures have an ignition point
 

@@ -203,7 +203,7 @@ summary: >-
   its components'.
 ---
 <!-- inactive-ok-file: SYNTHESIS-095 SYNTHESIS-092 SYNTHESIS-093 — Proposed; the split and its line rule, and the new line's account and part accounts, cited at version 5 -->
-<!-- inactive-ok-file: ARG-063 CASE-241 CLAIM-511 CLAIM-650 — Proposed; decisions, components and citations, with their standing -->
+<!-- inactive-ok-file: ARG-063 CASE-241 CLAIM-511 — Proposed; decisions, components and citations, with their standing -->
 <!-- inactive-ok-file: SYNTHESIS-091 SYNTHESIS-094 — Proposed; the part accounts this account is built over -->
 <!-- inactive-ok-file: CLAIM-648 TERM-122 TERM-124 — Proposed; components and citations, with their standing -->
 <!-- inactive-ok-file: SYNTHESIS-102 SYNTHESIS-099 SYNTHESIS-101 SYNTHESIS-098 SYNTHESIS-103 — filed at the interim synthesis review of 2026-11-17, Proposed -->

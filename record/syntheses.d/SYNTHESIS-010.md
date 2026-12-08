@@ -108,7 +108,7 @@ summary: >-
   this session); adopting it is the owner's call. Moved into the SYNTHESIS scheme on 2026-11-07,
   keeping the standing the status review of 2026-11-06 gave it under the rulings the owner delegated.
 ---
-<!-- inactive-ok-file: CLAIM-603 CLAIM-606 — Proposed; components and readings cited with their standing -->
+<!-- inactive-ok-file: CLAIM-603 — Proposed; components and readings cited with their standing -->
 
 # SYNTHESIS-010: When transient support can be withdrawn safely
 

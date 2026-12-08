@@ -71,7 +71,6 @@ summary: >-
 <!-- inactive-ok-file: CLAIM-1387 — Proposed; named as an entry a reading corrected -->
 <!-- inactive-ok-file: CLAIM-441 — Proposed; named as the claim a lead tested -->
 <!-- inactive-ok-file: RETRO-018 — Draft; the previous retrospective -->
-<!-- inactive-ok-file: THEORY-2462 — Proposed; named as waiting on promotion -->
 <!-- inactive-ok-file: THEORY-2586 — Rejected; named as a status choice put to the owner -->
 
 # RETRO-019: The session of 2026-12-08: an exchange filed, two reading batches, and fourteen LEAD runs by delegated workers

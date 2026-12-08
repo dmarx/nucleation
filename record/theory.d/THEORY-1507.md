@@ -78,7 +78,6 @@ summary: >-
   not part of this account. A neighbour of Copeland, Gleiser & Müller
   (1995), [LIT-2200](../literature.d/LIT-2200.md), for the protection oscillons lack.
 ---
-<!-- inactive-ok-file: CLAIM-606 — Proposed; the claim whose topological route waits on this reading -->
 
 # THEORY-1507: Topological charge bounds soliton energy
 

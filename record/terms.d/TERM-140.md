@@ -110,7 +110,7 @@ summary: >-
   manifold; versions 2 and 3 record what they say. The wording is the assistant's (Claude, in this
   session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: TERM-137 CLAIM-820 CLAIM-848 TERM-142 — Proposed, Deferred or new; the entries this term defines a word for, and the unread works it comes from -->
+<!-- inactive-ok-file: CLAIM-820 CLAIM-848 TERM-142 — Proposed, Deferred or new; the entries this term defines a word for, and the unread works it comes from -->
 <!-- inactive-ok-file: THEORY-2154 THEORY-2165 THEORY-2163 ARG-160 — Proposed or Rejected entries filed on 2026-11-21 from the exchange "Rich Get Richer Power Laws" and from the readings of its works, or Deferred works not yet read -->
 
 <!-- inactive-ok-file: THEORY-2167 — Proposed or new; the 2023 review's reading, filed 2026-11-22 -->

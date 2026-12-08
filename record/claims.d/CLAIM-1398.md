@@ -55,7 +55,7 @@ summary: >-
   granted "jurisdiction over an insufficiently bounded domain" ([TERM-181](../terms.d/TERM-181.md),
   [CLAIM-1400](CLAIM-1400.md)). How far the analogy carries is [ARG-264](../arguments.d/ARG-264.md).
 ---
-<!-- inactive-ok-file: CLAIM-1443 CLAIM-1704 — Proposed; cited in the note of 2026-12-06 -->
+<!-- inactive-ok-file: CLAIM-1704 — Proposed; cited in the note of 2026-12-06 -->
 <!-- inactive-ok-file: CLAIM-1808 CLAIM-1810 — Proposed, Rejected or new; entries this filing cites as open -->
 
 <!-- inactive-ok-file: CLAIM-1359 — filed with this claim from the same exchange, Proposed or Deferred -->

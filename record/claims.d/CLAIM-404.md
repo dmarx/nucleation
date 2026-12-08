@@ -514,7 +514,6 @@ feel they have (the mediation was not significant). This is an empirical instanc
 p < .10 in places), of governing through the criteria a procedure uses. The fit is partial: CLAIM-404 is about governance from outside the organization, and INSPECT is the organization's own system. Relation: bears_on, weakly; the filer may prefer none.
 
 ## Note of 2026-11-17: reflexive control again, for moral conditions, from "Assess Depp Heard Abuse"
-<!-- inactive-ok-file: CLAIM-726 — filed from the exchange "Assess Depp Heard Abuse" on 2026-11-17 -->
 
 The owner returned to reflexive control at U6 of the exchange "Assess Depp
 Heard Abuse" (2026-11-15): "this reminds me of russian work on "reflexive

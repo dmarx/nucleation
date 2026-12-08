@@ -27,7 +27,7 @@ summary: >-
   wording is the assistant's (Claude, in this session); adopting it is the
   owner's call.
 ---
-<!-- inactive-ok-file: THEORY-1868 THEORY-1869 CLAIM-606 — Proposed or new; the readings that raise the question and the entries it bears on -->
+<!-- inactive-ok-file: THEORY-1868 THEORY-1869 — Proposed or new; the readings that raise the question and the entries it bears on -->
 
 # QUESTION-469: When a localized pattern persists on a carrier that is itself a persisting structure, as a soliton on a vortex filament or a vortex line on its worldsheet, can a model derive both persistences together, and does the pattern's identity then depend on the carrier's?
 

@@ -25,7 +25,7 @@ bears_on:
 - QUESTION-485
 - QUESTION-486
 ---
-<!-- inactive-ok-file: TERM-129 CLAIM-734 ARG-203 CLAIM-913 CLAIM-911 CLAIM-912 ARG-118 CLAIM-750 CLAIM-1274 CLAIM-1254 CLAIM-1315 CLAIM-1295 CLAIM-1294 ARG-260 CLAIM-1398 CLAIM-1457 CLAIM-1359 — Proposed; entries the summary reports, cited where it reports them -->
+<!-- inactive-ok-file: CLAIM-734 ARG-203 CLAIM-913 CLAIM-911 CLAIM-912 ARG-118 CLAIM-750 CLAIM-1274 CLAIM-1254 CLAIM-1315 CLAIM-1295 CLAIM-1294 ARG-260 CLAIM-1398 CLAIM-1457 CLAIM-1359 — Proposed; entries the summary reports, cited where it reports them -->
 <!-- inactive-ok-file: ARG-258 ARG-259 — Rejected; arguments the summary reports as rejected -->
 
 # EXEC-018: Rightful power: restriction, answerability and rights

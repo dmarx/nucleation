@@ -344,7 +344,7 @@ Four links version 1 listed here have since been stated, by notes of
 
 ## Note of 2026-12-02: the exchange "Propose Executive Summaries", A18 §6
 
-<!-- inactive-ok-block: SYNTHESIS-128 CLAIM-837 CLAIM-1086 CLAIM-1028 CLAIM-1406 CASE-399 — Proposed; the components the draft adds -->
+<!-- inactive-ok-block: SYNTHESIS-128 CLAIM-1086 CLAIM-1028 CLAIM-1406 CASE-399 — Proposed; the components the draft adds -->
 
 A18 §6 (ChatGPT, 2026-11-30) drafts a section for this account, "The
 acquisition, detection and grounding of distinctions", integrating

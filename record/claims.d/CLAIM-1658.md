@@ -58,7 +58,6 @@ summary: >-
 ---
 
 
-<!-- inactive-ok-file: CLAIM-1443 — Proposed; the pathological-optimization stages and common-mode checks, cited as neighbours -->
 
 # CLAIM-1658: A service that supplies the means of its own evaluation
 

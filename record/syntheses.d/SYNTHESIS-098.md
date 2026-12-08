@@ -97,7 +97,7 @@ summary: >-
   Every claim is Proposed. The account adds nothing of its own; its
   standing is its components'.
 ---
-<!-- inactive-ok-file: CLAIM-670 CLAIM-701 CLAIM-708 CLAIM-711 CLAIM-715 CLAIM-726 CLAIM-728 CLAIM-730 CLAIM-734 CLAIM-747 SYNTHESIS-095 SYNTHESIS-099 SYNTHESIS-103 TERM-124 THEORY-1923 THEORY-1938 THEORY-1947 THEORY-1962 THEORY-1966 THEORY-1981 — Proposed; components, citations and the readings that support them, with their standing -->
+<!-- inactive-ok-file: CLAIM-670 CLAIM-701 CLAIM-708 CLAIM-711 CLAIM-715 CLAIM-728 CLAIM-730 CLAIM-734 CLAIM-747 SYNTHESIS-095 SYNTHESIS-099 SYNTHESIS-103 TERM-124 THEORY-1923 THEORY-1938 THEORY-1947 THEORY-1962 THEORY-1966 THEORY-1981 — Proposed; components, citations and the readings that support them, with their standing -->
 
 # SYNTHESIS-098: Faits accomplis foreclose remedies before review
 

@@ -261,7 +261,6 @@ has no outside reset beside it, so it illustrates only that dependence,
 not [CLAIM-456](../claims.d/CLAIM-456.md)'s comparison with outside reset, which rests on [CASE-161](CASE-161.md).
 
 ## Note of 2026-11-24: from the revision of the manuscript governance-of-becoming, Part I
-<!-- inactive-ok-file: CLAIM-606 — Proposed; cited with its standing -->
 
 The manuscript's first draft (Article 1, §1.4) read Construction 2 as of
 [CLAIM-604](../claims.d/CLAIM-604.md)'s kind. The independent reader of its joins (J1.4) found that

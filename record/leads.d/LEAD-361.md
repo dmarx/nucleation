@@ -33,7 +33,7 @@ summary: >-
   factorization's components. The wording is A's; adopting it is the
   owner's call.
 ---
-<!-- inactive-ok-file: ARG-292 ARG-306 CLAIM-1749 THEORY-2420 THEORY-2449 THEORY-2579 THEORY-2608 THEORY-2619 THEORY-2634 — Proposed, Rejected or new; entries the readings run of 2026-12-08 cites -->
+<!-- inactive-ok-file: ARG-292 ARG-306 CLAIM-1749 THEORY-2449 THEORY-2579 THEORY-2608 THEORY-2619 THEORY-2634 — Proposed, Rejected or new; entries the readings run of 2026-12-08 cites -->
 
 # LEAD-361: Reconstruct benchmark histories, starting with ImageNet and Kaggle, to separate capability development, adaptive depreciation and resolution exhaustion, and test whether exposure predicts depreciation better than age
 

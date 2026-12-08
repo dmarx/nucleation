@@ -44,7 +44,7 @@ summary: >-
   behind [CLAIM-1249](../claims.d/CLAIM-1249.md) (manufactured doubt raises the action threshold); it
   held no case of the industry. The wording is A's (ChatGPT, in the exchange "Alignment consequences brainstorm"); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1430 CLAIM-1443 CLAIM-1398 — Proposed or new; the claims this case illustrates, the owner's thesis it answers and held entries it is set beside -->
+<!-- inactive-ok-file: CLAIM-1430 CLAIM-1398 — Proposed or new; the claims this case illustrates, the owner's thesis it answers and held entries it is set beside -->
 
 # CASE-428: The tobacco industry's management of demand and doubt
 
