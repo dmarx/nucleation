@@ -232,7 +232,7 @@ for Hi-Lo, Recanati, subject of intention or agency transformation. Held entries
   self-transformation.
 - TERM-080 (Proposed), "collective intention": lists Bratman's and Tuomela's criteria as rivals to be
   preserved, Tuomela via LIT-476 (Unavailable). Petersson is a held-able secondary reading of Tuomela 2007
-  and 2013, quoting the WI and WMI definitions verbatim (§4, pp. 207-209).
+  and 2013, quoting the WI and WMI definitions verbatim (§4, pp. 208-209).
 - LEAD-448 (Open), matched-outcome contrast for group agency: Petersson's Hi-Lo (team benefactor vs
   team reasoner on identical individual payoffs) is a ready-made matched-payoff contrast in which outcomes
   differ.
