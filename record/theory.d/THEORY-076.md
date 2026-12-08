@@ -163,7 +163,8 @@ positive model, with the denials kept at the strength the essay gives them.
   by an end of self-governance. The précis returns the challenge: it
   suggests Bratman's "resolute choice" "may turn out to be another name for
   intertemporal bargaining" ([NOTE-443](../notes.d/NOTE-443.md)). Neither tests the other. The
-  `rivals` relation should be declared once that theory is complete.
+  `rivals` relation is declared; whether the two are rivals is before the
+  owner.
 - **[THEORY-029](THEORY-029.md)** (the regress). Bratman's stopping point is structural: a
   coherent standpoint plus a reflexive end. Because the end can be
   outweighed, it is one weight among others and not a guarantor of

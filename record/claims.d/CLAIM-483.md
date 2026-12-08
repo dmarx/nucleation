@@ -14,6 +14,11 @@ status_note: >-
   not whether such an argument fails mainly at identity. The
   move-by-move reading of a second exchange, and of one with another
   owner or assistant family, is still not in the record.
+
+  On 2026-12-08: Promoted at the promotion review of that day. The
+  move-by-move reading of a second exchange, and of one with another
+  owner or assistant family, is no longer a hold: under the owner's
+  ruling of 2026-12-07 it is LEAD-079.
 formerly:
 - CLAIM-tmpuhp12
 title: 'Memoryless collaboration fails at identity'

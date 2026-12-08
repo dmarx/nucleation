@@ -48,8 +48,9 @@ The paper reads a reaction network as a Petri net, with species as places
 and reactions as transitions, and uses the Petri net notion of a siphon: a
 set of species such that every reaction producing one of them consumes one
 of them, so that once all are absent none can be made again. Extinction of
-species, in a network with bounded trajectories, can only happen along such
-a set. If every siphon contains the support of a positive conservation law,
+species, under monotone real-analytic kinetics, can only happen along such
+a set (Prop. 5.4, which needs neither conservation nor bounded
+trajectories). If every siphon contains the support of a positive conservation law,
 a weighted sum of species that the reactions leave unchanged, then no siphon
 can be emptied, and the network is persistent for all positive kinetics in a
 broad class. The condition is checked on the network's graph, not by solving
