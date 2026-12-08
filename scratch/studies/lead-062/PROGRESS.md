@@ -46,3 +46,24 @@
   question for the same reason.
 - Author names on the three Law LITs are given as Europe PMC gives them,
   initials only.
+
+# Run of 2026-12-08: readings
+
+- Branch: claude/lead-062-readings (from origin/staging)
+- Task: the reading part only, no study design. Read LIT-3083 (Law,
+  Syropoulos, Young & O'Connor 2025, Sci Rep, PMC12569012) by the
+  pmc-oa-opendata bucket or nature.com's open PDF, once each; then
+  LIT-3084 (Law, Young & Syropoulos 2026, PsyArXiv) via the OSF API; then
+  the lead's other named, unread, non-book works. For each: does it
+  measure the self's extent apart from caring, and test whether concern
+  for future people and for one's legacy follows it?
+- The lead names four works (LIT-3081..3084); LIT-3081 and LIT-3082 are
+  read, so the run's works are LIT-3083 and LIT-3084.
+
+## Done (this run)
+
+## Next (this run)
+
+- Locate and read LIT-3083.
+- Locate and read LIT-3084.
+- File NOTE, THEORY, LIT updates, dated notes; changelog fragment.
