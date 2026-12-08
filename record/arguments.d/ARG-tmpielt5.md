@@ -36,7 +36,7 @@ status_note: >-
   and whether a partial ground should stand as support for the claim is
   the owner's call.
 ---
-<!-- inactive-ok-file: THEORY-tmpkmqfx — new; the reading the inference is from -->
+<!-- inactive-ok-file: THEORY-tmpkmqfx NOTE-tmp7aw1i — new; the reading the inference is from, and its note -->
 
 # ARG-tmpielt5: Korn and colleagues' lorazepam trial, as evidence, shows defensive caution moving while rated threat probability does not, but not apart from the represented cost of capture
 

@@ -37,7 +37,7 @@ status_note: >-
   supports is already held from other studies (THEORY-901); whether this
   partial ground should stand as support is the owner's call.
 ---
-<!-- inactive-ok-file: THEORY-tmpt0qjn — new; the reading the inference is from -->
+<!-- inactive-ok-file: THEORY-tmpt0qjn NOTE-tmpq1qj8 — new; the reading the inference is from, and its note -->
 
 # ARG-tmpxapk4: Pittig and Wong's incentive and instruction arms, as evidence, show avoidance given up with threat expectancy unchanged and then corrected by the evidence approach admits, but not a change in the defence's authority
 

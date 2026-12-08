@@ -26,6 +26,7 @@ summary: >-
   Two Proposed claims, one with dependants, wait on it. Named in
   [CLAIM-446](../claims.d/CLAIM-446.md). Filed by the backlog audit of 2026-11-19.
 ---
+<!-- inactive-ok-file: NOTE-tmp7aw1i NOTE-tmpq1qj8 NOTE-tmptfhv1 THEORY-tmpkmqfx THEORY-tmpt0qjn THEORY-tmp4kk3w ARG-tmpielt5 ARG-tmpxapk4 ARG-tmpfm1ej — new or Rejected; filed by the lead's run of 2026-12-08 -->
 
 # LEAD-047: Find a study that measures a defensive process's authority apart from threat belief, intervening on its authority or evidence access while the represented threat stays fixed
 
@@ -89,3 +90,57 @@ answer. The design the lead asks for looks unrun: an approach-avoidance
 task with stated, not learned, threat probabilities, rated each block,
 crossed with an intervention on the weight of the defensive response.
 The stage and status are the owner's.
+
+## Note of 2026-12-08: the remaining reads, done where a copy could be fetched
+
+The reads the note of 2026-11-22 left were taken in its order on
+2026-12-08 (branch claude/lead-047-readings; scratch/studies/lead-047/PROGRESS.md).
+Each was read for this lead's question: does the study measure or
+manipulate a defensive process's authority apart from the threat the
+person represents?
+
+- **Korn et al. (2017), LIT-3078: partly.** Read in NOTE-tmp7aw1i
+  (THEORY-tmpkmqfx). Lorazepam, randomized and double-blind, reduced
+  loss-adaptive caution in the approach-avoidance conflict game while
+  post-task ratings of the predator's probability "did not differ"
+  (p. 525: "There was no group difference in explicit ratings of predator
+  probability"), and the effect survived covarying them. So the
+  represented threat probability is measured and unchanged while the
+  defensive policy moves: the nearest design yet. It does not measure the
+  represented cost of capture, salience or affect, lorazepam is not an
+  intervention on authority as such, and the game withholds no evidence
+  from an avoider. ARG-tmpielt5 (Proposed) judges it weak evidence for
+  CLAIM-446's dissociation of policy from probability belief, and
+  `corroborates` is written for that much.
+- **Pittig & Wong (2021), LIT-3075: no.** Read from the preprint in
+  NOTE-tmpq1qj8 (THEORY-tmpt0qjn). An incentive or an instruction ended
+  avoidance while US expectancy stayed at its acquisition level; the
+  approach then extinguished it, and fear did not return, as it did when
+  avoidance was left alone. That shows CLAIM-446's evidence-access step in
+  people, but the manipulation changes the payoff or adds a request, not
+  the defence's weight (ARG-tmpxapk4, Proposed; `corroborates` for the
+  evidence-access step only).
+- **Vervliet & Indekeu (2015), LIT-3074: no.** Read in NOTE-tmptfhv1
+  (THEORY-tmp4kk3w). Avoidance returned after extinction with response
+  prevention, but extinction "was not complete" (p. 6), so the note of
+  2026-11-22 above cited it for more than it shows: avoidance outlasting
+  a reduced, not a corrected, belief (ARG-tmpfm1ej, Rejected).
+- **Leissner, Benke & Melzig (2026), LIT-3073, and Pittig et al. (2021),
+  LIT-3077: Unfetched.** Both are CC BY at the publisher (ScienceDirect;
+  Wiley Online Library), hosts this session met with bot challenges and
+  did not retry; Elsevier's article API gives metadata only without a key;
+  no other copy was found. The note above cited both for avoidance
+  outlasting a corrected belief from their abstracts; that stays
+  unverified, and Leissner et al.'s abstract says participants "consistently
+  reported greater fear of the CS+ than the CS-".
+
+**What remains.** Reading LIT-3073 and LIT-3077 when the owner or a
+browser can open the publisher copies; rerunning the two failed Europe PMC
+query families and Semantic Scholar, which this run did not attempt. The
+design the lead asks for is still unfound. Korn et al. come closest and
+suggest its form: the same game with threat probabilities stated rather
+than learned, a rating each block of both the probability and how bad
+capture would be, crossed with a manipulation of the defence's weight.
+Bearings left without a note: none of the five works bears on another
+held entry closely enough to say anything beyond these notes. The stage
+and status are the owner's.

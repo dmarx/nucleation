@@ -30,10 +30,16 @@
   for pages; corrigendum PMC7947886). NOTE-tmptfhv1, THEORY-tmp4kk3w (no
   edge), ARG-tmpfm1ej Rejected (cited for avoidance outlasting a corrected
   belief; extinction was incomplete), LIT Active, note on CLAIM-446. Answer: no.
+- LIT-3073 Leissner et al. 2026: Unfetched (CC BY at ScienceDirect, host
+  challenged earlier in the session, not retried; Elsevier API metadata only).
+- LIT-3077 Pittig et al. 2021: Unfetched (CC BY at Wiley, host challenged
+  earlier in the session, not retried; OPUS Wuerzburg searched).
+- Dated notes on QUESTION-325, CLAIM-445, LEAD-047; changelog fragment
+  record/changelog.d/lead-047.md. Excuse lines checked.
 
 ## Next
 
-- LIT-3073 Leissner, Benke & Melzig 2026
+- Nothing in this run's part. Report to the lead.
 
 ## Choices
 

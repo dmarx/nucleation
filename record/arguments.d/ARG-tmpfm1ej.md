@@ -29,7 +29,7 @@ summary: >-
   which no reading of this run shows false. The wording is the
   assistant's (Claude, in this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: THEORY-tmp4kk3w — new; the reading the inference is from -->
+<!-- inactive-ok-file: THEORY-tmp4kk3w NOTE-tmptfhv1 — new; the reading the inference is from, and its note -->
 
 # ARG-tmpfm1ej: Vervliet and Indekeu's return of avoidance after response prevention, as evidence, does not show avoidance outlasting a corrected threat belief, since extinction was incomplete
 

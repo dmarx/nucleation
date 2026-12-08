@@ -22,7 +22,7 @@ summary: >-
   Extinction was incomplete, so the return is not shown to outlast a
   corrected belief. Proposed until replicated.
 ---
-<!-- inactive-ok-file: NOTE-tmptfhv1 — new; this reading's note -->
+<!-- inactive-ok-file: NOTE-tmptfhv1 ARG-tmpfm1ej — new or Rejected; this reading's note and support judgement -->
 
 # THEORY-tmp4kk3w: Low-cost avoidance returns when it becomes available again after extinction with response prevention
 
