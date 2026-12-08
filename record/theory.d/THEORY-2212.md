@@ -85,3 +85,13 @@ attachment.
 - **Not a robust moderation.** The moderated mediation departed from the
   preregistration, and attachment here merges love of the nation with its
   glorification, which is closer to caring than to the self's extent.
+
+## Note of 2026-12-08: Sani, Herrera and Bowe (2009), read
+
+From the reading in NOTE-tmpzpfr9 (LIT-tmpmt0id; THEORY-tmp859oj), read as a stand-in for Sani 2025 (LIT-tmp0lc87, Unfetched) for its perceived-persistence half only.
+**The past counterpart.** Perceived collective continuity, the construct
+NOTE-2302 calls past collective continuity "in Sani et al.'s sense", is
+defined in this reading by norms "seen as transmitted from one generation
+to another" and periods "seen as causally interconnected" (p. 5), and it
+loads apart from identification (p. 7). This account's future collective
+continuity looks forward instead. No relation; no status change.

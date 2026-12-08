@@ -328,3 +328,13 @@ names, but none of her cases is a succession in which nothing of the
 organization was transmitted, so it does not meet the defeater. No
 `corroborates` is written, for the reason given on CLAIM-329. The claim is
 unchanged.
+
+## Note of 2026-12-08: Sani, Herrera and Bowe (2009), read
+
+From the reading in NOTE-tmpzpfr9 (LIT-tmpmt0id; THEORY-tmp859oj), read as a stand-in for Sani 2025 (LIT-tmp0lc87, Unfetched) for its perceived-persistence half only.
+**Background.** The cultural dimension of perceived collective continuity
+is norms "seen as transmitted from one generation to another" (p. 5): the
+represented counterpart of this claim's transmission, for norms rather than
+for the organization that sustains a repertoire. Nothing on structure
+changing, which is this claim's step beyond CLAIM-329. No relation. The
+claim is unchanged.

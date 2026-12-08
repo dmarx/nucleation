@@ -352,3 +352,17 @@ of the world" (p. 107). No case in the paper is a continuation without a
 causal path, so it does not meet this claim's defeater. No `corroborates`
 is written: the reading supports the premise the claim shares with it, not
 the claim's thesis, on which it offers a rival. The claim is unchanged.
+
+## Note of 2026-12-08: Sani, Herrera and Bowe (2009), read
+
+From the reading in NOTE-tmpzpfr9 (LIT-tmpmt0id; THEORY-tmp859oj), read as a stand-in for Sani 2025 (LIT-tmp0lc87, Unfetched) for its perceived-persistence half only.
+**A parallel, on the represented side.** Sani's perceived collective
+continuity is defined in this claim's terms and not by resemblance:
+"perceived cultural continuity", group norms "seen as transmitted from one
+generation to another", and "perceived historical continuity", periods
+"seen as causally interconnected and as forming a coherent and
+intelligible narrative" (p. 5). So the measure of how members see their
+group's persistence asks about transmission and causal connection. It is
+members' perception, measured by agreement with statements, so it is no
+evidence on what persistence through turnover consists in, and it does not
+meet the defeater. No `corroborates` is written. The claim is unchanged.

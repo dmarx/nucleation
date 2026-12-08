@@ -163,3 +163,14 @@ Beatles–Queen) and lets "intention and interest" (p. 107) pick which is
 meant. That is many entities, not many successor relations of one
 collective, so it neither supports this claim nor meets its defeater. No
 relation. The claim is unchanged.
+
+## Note of 2026-12-08: Sani, Herrera and Bowe (2009), read
+
+From the reading in NOTE-tmpzpfr9 (LIT-tmpmt0id; THEORY-tmp859oj), read as a stand-in for Sani 2025 (LIT-tmp0lc87, Unfetched) for its perceived-persistence half only.
+**Background only.** The reading measures one group's perceived continuity
+and has nothing on plural succession. Sani 2025's schism half, which would
+bear here, was not reached; its model was seen only in the abstract of Sani
+and Reicher 2000 (LIT-tmp03k8l, Deferred), where opponents of women priests
+construe the Church's essence as changed "both on a structural level ...
+and doctrinally" while it continues institutionally. Unread, that grounds
+nothing. No relation. The claim is unchanged.

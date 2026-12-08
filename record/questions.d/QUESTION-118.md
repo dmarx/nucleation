@@ -315,3 +315,17 @@ in the question's sense that formal structure cannot exclude; and the
 Sugababes, cited as a real case of gradual total turnover, "the Ship of
 Theseus problem for groups", left open (fn 44, p. 113). The question is
 unchanged and stays Open.
+
+## Note of 2026-12-08: Sani, Herrera and Bowe (2009), read
+
+From the reading in NOTE-tmpzpfr9 (LIT-tmpmt0id; THEORY-tmp859oj), read as a stand-in for Sani 2025 (LIT-tmp0lc87, Unfetched) for its perceived-persistence half only.
+**Background.** It offers a validated measure for one of the competing
+answers A5 named, "participant recognition": a 12-item scale of how
+continuous members see their group, in two dimensions, norms "seen as
+transmitted from one generation to another" and periods "seen as causally
+interconnected" (p. 5), distinct from identification (p. 7). It says
+nothing about branching or which successor continues. Sani 2025, whose
+schism half bears on the branching part, was not reached; Sani and Reicher
+2000 (LIT-tmp03k8l), which states the schism model ("lack of consensus
+indicates the existence of different groups", in its abstract), is
+registered Deferred. No relation. The question stays Open.

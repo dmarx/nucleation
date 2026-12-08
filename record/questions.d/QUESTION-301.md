@@ -219,3 +219,17 @@ backward counterpart of acting for one's legacy, and found none ([LEAD-156](../l
 note of today). The works read concern biological and family routes and
 do not bear on legacy as self-interest. Nothing is filed against this
 question.
+
+## Note of 2026-12-08: Sani, Herrera and Bowe (2009), read
+
+From the reading in NOTE-tmpzpfr9 (LIT-tmpmt0id; THEORY-tmp859oj), read as a stand-in for Sani 2025 (LIT-tmp0lc87, Unfetched) for its perceived-persistence half only.
+**Evidence on it, weak.** The authors' conclusion is the question's move
+in time: "fear of death encourages an individual to become part of
+something larger than him or herself, something that includes and
+temporally extends the self, in order to achieve a more continuous
+existence and defy death" (p. 10). Their evidence is that a death reminder
+raised perceived continuity of the national group and, through it,
+identification (pp. 7–8). That a group's continuity is valued as an
+extension of the self is their interpretation; no measure of self-extension
+or of legacy was taken. THEORY-tmp859oj `bears_on` this question. It stays
+Open.
