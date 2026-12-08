@@ -67,7 +67,12 @@
   (is_pmc_openaccess true, CC BY-NC-ND), 2026-12-08, first try. Not the
   lead's test: no measure of the self's extent or felt connection at all;
   the intervention is MacAskill's glass-shards exercise plus three
-  longtermist principles; outcomes are concern (IIBI, MES). Not yet filed.
+  longtermist principles; outcomes are concern (IIBI, MES). Filed:
+  NOTE-tmp9t2w8 (Read), THEORY-tmpyw6zp (Proposed, bears_on QUESTION-299),
+  LIT-3083 Unfetched -> Active.
+- LIT-3084 located: OSF API, preprint e4y58 (v1, CC BY 4.0), file
+  "IGC & FSC_CFC Preprint 5-12-26.pdf", https://osf.io/download/apj2z/;
+  read in full. Not yet filed.
 
 ## Next (this run)
 
