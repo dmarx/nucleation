@@ -44,6 +44,7 @@ bears_on:
 <!-- ref::uses-file: TERM-031 — stated in "frame, as a measurement context"; the body applies the term without naming it -->
 <!-- inactive-ok-file: THEORY-013 — Proposed; open, and cited as open: the claim, argument or reading is under test, not settled -->
 <!-- inactive-ok-file: CLAIM-115 — Superseded by CLAIM-220; cited as it stood, not as what the record now holds -->
+<!-- inactive-ok-file: CLAIM-tmp52ucw — Proposed; filed by the lead's readings run of 2026-12-08 -->
 
 # CLAIM-009: Pragmatic judgements may be contextual
 
@@ -102,3 +103,12 @@ system, and a population can be contextual through pooling when no
 respondent is ([CLAIM-895](CLAIM-895.md)). A positive result would support the
 claim about "context-relative distributions", not about any one
 interpreter.
+
+## Note of 2026-12-08: the readings the lead named, done
+
+[LEAD-182](../leads.d/LEAD-182.md)'s remaining readings are filed ([NOTE-tmpkhoif](../notes.d/NOTE-tmpkhoif.md), [NOTE-tmprtimq](../notes.d/NOTE-tmprtimq.md),
+[NOTE-tmpwaapn](../notes.d/NOTE-tmpwaapn.md)). None is the analysis this claim waits on. One constraint
+for the test that would be: a format that forces the two answers of a
+context to differ makes a four-context design unable to show
+contextuality at all ([CLAIM-tmp52ucw](CLAIM-tmp52ucw.md)); the free-answer design of [CASE-329](../cases.d/CASE-329.md)
+is not of that kind.
