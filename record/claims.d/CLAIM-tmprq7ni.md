@@ -1,81 +1,84 @@
 ---
-# Don't copy this file by hand — run `luria new claim`, which assigns the
-# code. A CLAIM is the record's OWN proposition, not a reading of someone
-# else's: a reading is a THEORY, and a claim rests on it (ADR-032).
-
-# Active | Proposed | Deferred | Superseded | Rejected — whether the record
-# BELIEVES it. Same words and meanings as a THEORY's. An answered objection
-# is a counter that went Rejected. A conceded one is recorded by its
-# target's revision, and keeps the status its own evidence gives it (ADR-059).
 status: Proposed
-
-# One sentence, stated as a finding. Repeat it as the `# CLAIM-…:` heading.
-title: "The moment lemma under the STOC paper's transfer theorems is false as stated, though the theorems' conclusions survive a numeric check"
-
-version: 1
-
-# thesis | counter | granted | disclaimed | supposed — whose voice this is
-# in. Independent of status; the mismatched pairs are the information.
+title: 'The moment lemma in the written proofs of the STOC paper''s moment-method transfer theorems is false as stated'
+statement: >-
+  Lemma 30 of Dwork and colleagues' STOC paper (arXiv:1411.2664v3), that
+  the k-th moment of a binomial proportion satisfies M_k[B(n, p)] ≤ p^k +
+  (k ln n + 1)(k/n)^k, is false: at k = 2, n = 10,000, p = 0.5 the moment
+  is 0.250025 and the bound 0.2500008, and its proof's step ln(1 + γ0) ≤
+  ln(k/(np)) fails whenever k/(np) is below about e, the regime the
+  paper's Theorems 9 and 10 use through Lemma 31. Their written proofs
+  therefore have a gap, though their conclusions hold at the values the
+  record tested; the pure-privacy transfer by McDiarmid's inequality
+  (Theorem 11), which carries Thresholdout's guarantee, does not use the
+  lemma
 role: thesis
-
-# demonstrated | empirical | interpretive — how the claim AS STATED is
-# supported (ADR-043): by proof or construction, by observation, or by
-# argument and synthesis. Independent of status and role: a theorem whose
-# reading is disputed is demonstrated and Proposed. Never inherited: a claim
-# resting on a demonstrated one is not demonstrated for that. If parts of the
-# claim are warranted differently, split it; do not pick one. REQUIRED.
-warrant: interpretive
-
-# REQUIRED for a thesis: what would defeat it. A kind of result or argument,
-# stated so that the wrong kind cannot satisfy it.
+warrant: demonstrated
 defeated_if: >-
-  The kind of result or argument that would defeat this.
-
+  A misreading of Lemma 30's statement, such that the lemma as the paper
+  states it does not assert the inequality computed here; the exact
+  binomial moment at the stated values is a calculation, not an estimate
 tags:
-- agency
-
+- mathematical-statistics
+- learning-theory
 date: '2026-12-08'
-
-# REQUIRED: the line or lines of inquiry, from `lines` in luria.yaml. The
-# claims index is grouped by it, and the `argument` chain reports a
-# `rests_on` step that crosses from one line to another (ADR-032). A general
-# result that rests on no claim may also hold `formal-apparatus`, so that
-# setting its first line aside does not retire it (ADR-040).
 line:
-- will-organization
-
-# Optional. The manuscript(s) this claim is marshalled into.
-# works:
-# - organization-of-will
-
-# Relations, each optional; converses are written by `luria link --fix`.
-# `rests_on` names the record's own claims this one could not stand without —
-# the spine the `argument` chain walks. `grounds` names evidence from outside
-# it: THEORY (a reading), CASE, or LIT (a work cited without a reading, the
-# weakest). `objects_to` names a CLAIM (rebut or undermine) and is the thread
-# the `dialectic` view reads; `denies` names a THEORY this claim holds false; `undercuts` names an ARG whose inference this
-# denies.
-# Before filing a counter, ask: does it say the conclusion is false, or that
-# something does not show it? The second is not a claim but an ARG from the
-# premises to the conclusion, Rejected or Proposed (ADR-061).
-# answers: [QUESTION-000]
-# rests_on: [CLAIM-000]
-# grounds: [THEORY-000]
-# objects_to: [CLAIM-000]
-# undercuts: [ARG-000]
-# complements: [CLAIM-000]
-# uses: [TERM-000]
-
+- formal-apparatus
+- gamed-evaluators
+bears_on:
+- QUESTION-196
+grounds:
+- THEORY-2463
+- CASE-tmp0g74f
+summary: >-
+  Found in LEAD-362's reading of the STOC paper on 2026-12-08
+  (NOTE-tmpojvg0) and checked in CASE-tmp0g74f. The record has not read
+  later work that may have noted or repaired it. The wording is the
+  assistant's (Claude, in this session); adopting it is the owner's call.
 ---
+<!-- inactive-ok-file: THEORY-2463 — Proposed; the expected reading of the work whose lemma this is -->
 
-<!-- unresolved-ok-file: QUESTION-000, THEORY-000, CLAIM-000, TERM-000, ARG-000 — the placeholders a new document replaces -->
-
-# CLAIM-tmprq7ni: The moment lemma under the STOC paper's transfer theorems is false as stated, though the theorems' conclusions survive a numeric check
+# CLAIM-tmprq7ni: The moment lemma in the written proofs of the STOC paper's moment-method transfer theorems is false as stated
 
 ## The claim
 
-The claim in a paragraph, and the argument for it if no ARG carries it.
+The STOC paper ([NOTE-tmpojvg0](../notes.d/NOTE-tmpojvg0.md)) proves its statistical-query transfer
+theorems, Theorem 9 for pure privacy and Theorem 10 for approximate
+privacy, by moments: privacy keeps the k-th moment of a chosen query's
+empirical mean within e^{kε} of a fresh sample's (Lemma 8), a fresh
+sample's moment is at most the binomial moment M_k[B(n, p)] (Lemma 29),
+and Lemma 31 turns that into a tail bound using Lemma 30's estimate of
+M_k. Lemma 30 is false.
+
+For k = 2 the binomial moment is exactly p² + p(1 − p)/n. Lemma 30
+bounds it by p² + (2 ln n + 1)·4/n², which is smaller once n is in the
+thousands: at n = 10,000, p = 0.5, 0.250025 against 0.2500008. The
+proof goes wrong where it bounds the maximizer: from (1 + γ0) ln(1 + γ0)
+= k/(np) it infers ln(1 + γ0) ≤ ln(k/(np)), which holds only when k/(np)
+is at least about e. Theorems 9 and 10 take k of order ln(1/β)/τ and n of
+order ln(1/β)/τ², so k/(np) is small, and there the exact moment
+exceeds the lemma's bound by 10 to 44% at the values tested.
+
+The theorems' conclusions are not shown false. With exact moments in
+place of Lemma 30, the step of Theorem 10 that needs Lemma 31 holds with
+much room at the three (τ, β) pairs tested ([CASE-tmp0g74f](../cases.d/CASE-tmp0g74f.md)). What
+fails is the written proof.
+
+## Where it meets the record
+
+- The Supplementary Material's Theorem 8 ([LIT-964](../literature.d/LIT-964.md), [THEORY-318](../theory.d/THEORY-318.md)) is this
+  Theorem 10; [QUESTION-196](../questions.d/QUESTION-196.md) asked for its proof. Its standing is now:
+  stated, conclusion plausible, proof with a gap.
+- Thresholdout's guarantee ([CLAIM-tmpoc5ie](CLAIM-tmpoc5ie.md)) does not depend on it: its
+  pure branch uses Theorem 11, by McDiarmid, and its approximate branch
+  uses Nissim and Stemmer's theorem.
 
 ## What it does not say
 
-The stronger reading it invites and does not support.
+- Not that Theorems 9 or 10 are false.
+- Not that later work has left the gap open; the record has not read the
+  sharper approximate-privacy transfers of Bassily and colleagues or of
+  Nissim and Stemmer, which take another route.
+
+The wording is the assistant's (Claude, in this session); adopting it is
+the owner's call.
