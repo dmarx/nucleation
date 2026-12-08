@@ -87,17 +87,17 @@ a kernel computation that a given model passes or fails.
 
 ## Note of 2026-12-08: the companion papers, from their abstracts, and Brown and Vittadello
 
-LEAD-393's run could not read Segura's second paper (LIT-3532, Unfetched:
+[LEAD-393](../leads.d/LEAD-393.md)'s run could not read Segura's second paper ([LIT-3532](../literature.d/LIT-3532.md), Unfetched:
 SSRN's Cloudflare challenge, 2026-12-08) and did not retry the probes paper
-(LIT-1030). Their abstracts, read through PubMed and Europe PMC, say how the
+([LIT-1030](../literature.d/LIT-1030.md)). Their abstracts, read through PubMed and Europe PMC, say how the
 author places this definition. The second paper takes AP1–AP4 as given and
 asks a "second-stage question", whether a repair relation calibrated in one
 context stays adequate in another, "deliberately stopping short of claiming
 full AP1-AP4 validation". The probes paper calls its result "not an
 observational redefinition of autopoiesis". Neither abstract bears on this
-theory's `promote_when`, which needs the full text of LIT-3515.
+theory's `promote_when`, which needs the full text of [LIT-3515](../literature.d/LIT-3515.md).
 
-Brown and Vittadello (LIT-3538, NOTE-tmp04ler) make closure relative to the
+Brown and Vittadello ([LIT-3538](../literature.d/LIT-3538.md), [NOTE-tmp04ler](../notes.d/NOTE-tmp04ler.md)) make closure relative to the
 grain of a model, as this definition makes it relative to the viability
 topology j: in both, a system can fail closure at one level of description
 and meet it at another (their autocatalytic set at two grains; the worked

@@ -270,7 +270,7 @@ where such a protocol would be.
 
 ## Note of 2026-12-08: the Segura condition confirmed from the abstract, and two readings
 
-**A correction.** This question says of Segura 2026 (LIT-1030) that the
+**A correction.** This question says of Segura 2026 ([LIT-1030](../literature.d/LIT-1030.md)) that the
 condition on assay sets is "reported, unconfirmed (its abstract does not say
 it)". The full abstract, read through Europe PMC on 2026-12-08 (PMID
 42637075), does say it: "Equivalence of restricted profiles establishes
@@ -281,16 +281,16 @@ unread. Its worked example "discriminate[s] highly resilient from fragile
 self-maintaining organizations while the causal closure remains defined by
 the reaction network itself": perturbation profiles separate organizations
 by resilience, and closure is not read off the profile. Segura's second paper
-(LIT-3532, Unfetched) reports, from its abstract, a separation that bears on
+([LIT-3532](../literature.d/LIT-3532.md), Unfetched) reports, from its abstract, a separation that bears on
 "by what intervention": failure of a repair relation calibrated in one
 context "does not imply absence of a shared relation".
 
-**Two readings, background.** Brown and Vittadello (LIT-3538,
-NOTE-tmp04ler) define each edge of a closure graph by the counterfactual
+**Two readings, background.** Brown and Vittadello ([LIT-3538](../literature.d/LIT-3538.md),
+[NOTE-tmp04ler](../notes.d/NOTE-tmp04ler.md)) define each edge of a closure graph by the counterfactual
 removal of a process (Definition 2.5), the intervention this question asks
 to go beyond, and show that two models of one system can differ in whether
-they realise closure. Montévil and Mossio (2020; LIT-3545, NOTE-tmp3uhm0,
-THEORY-tmpfqcv8) fix the identity of organisms by an explicit partial
+they realise closure. Montévil and Mossio (2020; [LIT-3545](../literature.d/LIT-3545.md), [NOTE-tmp3uhm0](../notes.d/NOTE-tmp3uhm0.md),
+[THEORY-tmpfqcv8](../theory.d/THEORY-tmpfqcv8.md)) fix the identity of organisms by an explicit partial
 closure plus genealogical control of everything the model leaves out, the
 part written χ, which is assumed rather than tested. Neither names an
 intervention that separates a self-maintained from an externally maintained

@@ -47,7 +47,7 @@ across the class.
 
 ## Assumptions
 
-- Closure of constraints as in LIT-582, restated informally in §2.2: a set
+- Closure of constraints as in [LIT-582](../literature.d/LIT-582.md), restated informally in §2.2: a set
   of constraints that are both "generative" and "dependent".
 - The principle of variation (Montévil et al. 2016): organisms undergo
   unpredictable, qualitatively new variation, so "there is no invariant
@@ -109,29 +109,29 @@ across the class.
 
 ## Connections
 
-It applies LIT-582's closure to the identity of organisms in practice,
+It applies [LIT-582](../literature.d/LIT-582.md)'s closure to the identity of organisms in practice,
 cites DiFrisco and Mossio on diachronic identity as "organizational
 continuity", and takes the principle of variation from Montévil, Mossio,
-Pocheville and Longo (2016). LIT-1888 (Mossio, Montévil and Longo 2016),
+Pocheville and Longo (2016). [LIT-1888](../literature.d/LIT-1888.md) (Mossio, Montévil and Longo 2016),
 which the record holds, states closure as a principle beside variation.
 
 ## Bearing on the record
 
-- **QUESTION-086.** The paper's answer to what a model of closure can
+- **[QUESTION-086](../questions.d/QUESTION-086.md).** The paper's answer to what a model of closure can
   establish is the relative one: an explicit partial closure fixes identity
   only together with genealogical control of everything the model leaves
   out. That is the same shape as the condition Segura's probes paper states
-  in its abstract (LIT-1030): agreement on a restricted family of tests
+  in its abstract ([LIT-1030](../literature.d/LIT-1030.md)): agreement on a restricted family of tests
   fixes organisation only relative to a class of candidate models. Neither
   names an intervention that would tell a self-maintained constraint from an
   externally maintained one; this paper's χ marks exactly the part that is
   assumed rather than tested. Background, no edge.
-- **CLAIM-516, CLAIM-395.** No formal result, so it neither proves nor
+- **[CLAIM-516](../claims.d/CLAIM-516.md), [CLAIM-395](../claims.d/CLAIM-395.md).** No formal result, so it neither proves nor
   contradicts either. Its fourth tenet, that closure restores constraints
   whose regenerating constraints are unaffected, is the informal side of the
   repair the record models; it is a claim about dynamics the paper does not
   model.
-- **THEORY-2443.** Segura makes closure relative to a declared scale of
+- **[THEORY-2443](../theory.d/THEORY-2443.md).** Segura makes closure relative to a declared scale of
   viability; this paper makes identity relative to a declared partial model
   plus history. Both put the observer's choice inside the definition, for
   different reasons. Parallel, no edge.

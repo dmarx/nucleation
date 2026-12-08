@@ -36,11 +36,11 @@ bears_on:
 - QUESTION-580
 - QUESTION-086
 summary: >-
-  Brown and Vittadello (2025), read in NOTE-tmp04ler from the arXiv
+  Brown and Vittadello (2025), read in [NOTE-tmp04ler](../notes.d/NOTE-tmp04ler.md) from the arXiv
   version. The graph theorems are proved; the comparative claims rest on
   edges argued case by case. It is weaker than Montévil and Mossio's
   closure in three ways: processes for constraints, no time scales, and a
-  self-loop counts as closed. Filed by LEAD-393's run of 2026-12-08.
+  self-loop counts as closed. Filed by [LEAD-393](../leads.d/LEAD-393.md)'s run of 2026-12-08.
 ---
 
 # THEORY-tmpc3uo3: Organisational closure of processes is a property of process-enablement graphs, whose strictly closed subgraphs are their cycles
@@ -49,7 +49,7 @@ summary: >-
 
 Emmy Brown and Sean T. Vittadello (2025), "Studying organisational closure
 in biological systems with process-enablement graphs", *BioSystems* 257,
-105567, LIT-3538, read in NOTE-tmp04ler.
+105567, [LIT-3538](../literature.d/LIT-3538.md), read in [NOTE-tmp04ler](../notes.d/NOTE-tmp04ler.md).
 
 ## What was actually shown
 
@@ -74,11 +74,11 @@ refinement.
 
 - **Nothing about persistence or time.** The graphs are static. That a
   cycle is necessary for closure here is a fact about graphs, not the
-  dynamical result of CLAIM-516, that capacities without a productive cycle
+  dynamical result of [CLAIM-516](../claims.d/CLAIM-516.md), that capacities without a productive cycle
   among their ancestors decay.
 - **Not Montévil and Mossio's closure.** It drops constraints as a separate
   kind, time scales, and the requirement that the enabler be another member,
-  so the two-member and slow-and-fast results of CLAIM-395 do not hold in
+  so the two-member and slow-and-fast results of [CLAIM-395](../claims.d/CLAIM-395.md) do not hold in
   it.
 - **Not that closure is subjective.** The perspective dependence is
   dependence on the grain of a model; each edge still claims "a genuine

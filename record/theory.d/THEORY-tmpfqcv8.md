@@ -32,10 +32,10 @@ source:
 bears_on:
 - QUESTION-086
 summary: >-
-  Montévil and Mossio (2020), read in NOTE-tmp3uhm0. A conceptual account
+  Montévil and Mossio (2020), read in [NOTE-tmp3uhm0](../notes.d/NOTE-tmp3uhm0.md). A conceptual account
   with a first notation, not a formal result: χ is a symbol, not a variable,
   and the claim that closure restores constraints is asserted, not
-  modelled. Filed by LEAD-393's run of 2026-12-08.
+  modelled. Filed by [LEAD-393](../leads.d/LEAD-393.md)'s run of 2026-12-08.
 ---
 
 # THEORY-tmpfqcv8: The identity of organisms in experimental practice is hybrid and bounded: an explicit partial closure completed by a genealogical term
@@ -44,7 +44,7 @@ summary: >-
 
 Maël Montévil and Matteo Mossio (2020), "The Identity of Organisms in
 Scientific Practice: Integrating Historical and Relational Conceptions",
-*Frontiers in Physiology* 11, 611, LIT-3545, read in NOTE-tmp3uhm0.
+*Frontiers in Physiology* 11, 611, [LIT-3545](../literature.d/LIT-3545.md), read in [NOTE-tmp3uhm0](../notes.d/NOTE-tmp3uhm0.md).
 
 ## What was actually shown
 

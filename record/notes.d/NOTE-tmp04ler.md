@@ -132,55 +132,55 @@ the family of descriptions and the maps between them.
 
 ## Connections
 
-It takes Montévil and Mossio's Definition 4 (LIT-582) as its model and
+It takes Montévil and Mossio's Definition 4 ([LIT-582](../literature.d/LIT-582.md)) as its model and
 relaxes it, in two ways the authors name (processes for constraints, no
 time scales) and one they do not (a vertex may enable itself, so the
 "other" of Definition 4 is dropped). It uses Vittadello and Stumpf's
-model-comparison programme and Hofmeyr's (F, A)-systems (LIT-3577),
+model-comparison programme and Hofmeyr's (F, A)-systems ([LIT-3577](../literature.d/LIT-3577.md)),
 which the record holds Deferred. It cites Cusimano and Sterner (2020) for
 perspective dependence, which it reads as an advantage rather than a
 failure of objectivity.
 
 ## Bearing on the record
 
-- **CLAIM-516 (production-cycle result).** Theorem 3.3 is the static,
+- **[CLAIM-516](../claims.d/CLAIM-516.md) (production-cycle result).** Theorem 3.3 is the static,
   combinatorial core of the claim's induction: a finite graph in which
   every vertex has a parent contains a cycle, equivalently an acyclic
   graph has a vertex without parents. The paper has no dynamics, no
   turnover and no decay, so it neither proves nor generalizes
-  CLAIM-516's dynamical result, which is what the claim adds. Its RAF
+  [CLAIM-516](../claims.d/CLAIM-516.md)'s dynamical result, which is what the claim adds. Its RAF
   example does make the claim's turnover hypothesis visible from the
   other side: a reaction enables another only if the intermediate
   degrades, as d₀ > 0 requires, and a stockpiled intermediate removes the
   edge.
-- **CLAIM-395 (two members, one slow and one fast dependence).** The
-  paper's closure is weaker in exactly the respects CLAIM-395 uses. It
+- **[CLAIM-395](../claims.d/CLAIM-395.md) (two members, one slow and one fast dependence).** The
+  paper's closure is weaker in exactly the respects [CLAIM-395](../claims.d/CLAIM-395.md) uses. It
   admits a one-vertex loop as strictly closed (Theorem 3.4) and has no
-  time scales, so neither part 1 nor part 2 of CLAIM-395 holds for it.
-  That is not a contradiction: CLAIM-395 is stated for Montévil and
+  time scales, so neither part 1 nor part 2 of [CLAIM-395](../claims.d/CLAIM-395.md) holds for it.
+  That is not a contradiction: [CLAIM-395](../claims.d/CLAIM-395.md) is stated for Montévil and
   Mossio's definition, and the paper reads a loop as shorthand for an
   unpacked graph with a cycle (p. 9), which under Montévil and Mossio's
-  definition would have at least two members. The step in CLAIM-395's
+  definition would have at least two members. The step in [CLAIM-395](../claims.d/CLAIM-395.md)'s
   proof that iterating a generator map on a finite set returns to a cycle
   is Theorem 3.3's argument in another form.
-- **QUESTION-580 (catalytic and organizational closure).** The RAF
+- **[QUESTION-580](../questions.d/QUESTION-580.md) (catalytic and organizational closure).** The RAF
   example is a collectively autocatalytic set whose graph, at the grain of
   single reactions, has no cycle and so fails the paper's closure, while a
   coarser graph has one. It answers the question only for closure of
   processes and only relative to a grain; it does not test Montévil and
   Mossio's closure of constraints.
-- **QUESTION-086 (telling self-maintained from externally maintained).**
+- **[QUESTION-086](../questions.d/QUESTION-086.md) (telling self-maintained from externally maintained).**
   The paper's edge test is the counterfactual removal of a process (p. 4),
-  the intervention QUESTION-086 asks to go beyond. Two models of one system
+  the intervention [QUESTION-086](../questions.d/QUESTION-086.md) asks to go beyond. Two models of one system
   can differ in their cycles (R1 and R2), which makes a verdict of closure
-  relative to the model, as Segura's viability modality does (THEORY-2443).
-- **THEORY-221 and THEORY-2471.** The perspective dependence sits between
+  relative to the model, as Segura's viability modality does ([THEORY-2443](../theory.d/THEORY-2443.md)).
+- **[THEORY-221](../theory.d/THEORY-221.md) and [THEORY-2471](../theory.d/THEORY-2471.md).** The perspective dependence sits between
   them: a RAF set's loops need not show at every grain.
 
 ## Limitations
 
 - Static: no account of how a cycle maintains anything over time, which is
-  what CLAIM-516 and Montévil and Mossio's time scales are about.
+  what [CLAIM-516](../claims.d/CLAIM-516.md) and Montévil and Mossio's time scales are about.
 - Every edge rests on a counterfactual ("if p had not happened") that the
   paper asserts case by case from biological knowledge (pp. 23–25) and
   never tests.

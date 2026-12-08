@@ -47,10 +47,10 @@ teleological but also as acting teleologically" (p. 10).
 
 ## Assumptions
 
-- Montévil and Mossio's constraint and closure (LIT-582), restated
+- Montévil and Mossio's constraint and closure ([LIT-582](../literature.d/LIT-582.md)), restated
   informally (pp. 4–5); no definition is changed.
 - Bich, Mossio, Ruiz-Mirazo and Moreno's (2016) account of regulation as
-  second-order control (THEORY-2221), taken over without restatement of
+  second-order control ([THEORY-2221](../theory.d/THEORY-2221.md)), taken over without restatement of
   its requirements.
 - That an "organisation requires 'internal division of labor whereby
   different components perform different causal roles'" (p. 11, quoting
@@ -121,42 +121,42 @@ teleological but also as acting teleologically" (p. 10).
 ## Connections
 
 It revises Mossio and Bich (2017) and builds on Bich et al. (2016)
-(THEORY-2221) and on Bechtel and Bich's work on control mechanisms. It
-takes the Montévil and Mossio closure (LIT-582) as given and changes
+([THEORY-2221](../theory.d/THEORY-2221.md)) and on Bechtel and Bich's work on control mechanisms. It
+takes the Montévil and Mossio closure ([LIT-582](../literature.d/LIT-582.md)) as given and changes
 nothing in its definition: the change is to what teleology is grounded
 in.
 
 ## Bearing on the record
 
-- **THEORY-2475**, the record's expected reading of this work, is
+- **[THEORY-2475](../theory.d/THEORY-2475.md)**, the record's expected reading of this work, is
   confirmed in substance: purposiveness rests on regulatory control and not
   on closure alone. Two corrections: Bich grounds it in regulated closure,
   closure together with control, not in regulation "instead" of closure;
   and his control constraints are "sensitive to the state of the system or
   the environment" (p. 8), not, as the expected reading has it, "triggered
-  by perturbations", which is THEORY-2221's wording for the 2016 paper.
-- **CLAIM-395 (part 3).** Bich states, without derivation, the condition
-  CLAIM-395's third part takes as its hypothesis: "Dissipative structures
-  have only one constraint" (p. 11). He also adds a reason CLAIM-395 does
+  by perturbations", which is [THEORY-2221](../theory.d/THEORY-2221.md)'s wording for the 2016 paper.
+- **[CLAIM-395](../claims.d/CLAIM-395.md) (part 3).** Bich states, without derivation, the condition
+  [CLAIM-395](../claims.d/CLAIM-395.md)'s third part takes as its hypothesis: "Dissipative structures
+  have only one constraint" (p. 11). He also adds a reason [CLAIM-395](../claims.d/CLAIM-395.md) does
   not give: even a self-constraining single-constraint system could not
   have control constraints. Consistent; no edge.
-- **QUESTION-580.** Bich names one architecture closure lacks: regulation.
+- **[QUESTION-580](../questions.d/QUESTION-580.md).** Bich names one architecture closure lacks: regulation.
   He says it of closure of constraints, not of catalytic closure, and his
   ecosystem case (closure without regulation) is the shape of answer the
   question asks for at the next level: a closure shown to lack the further
   architecture. It is reported, not shown.
-- **CLAIM-516 and the record's formal results.** The work has no formal
+- **[CLAIM-516](../claims.d/CLAIM-516.md) and the record's formal results.** The work has no formal
   content, so it neither proves nor contradicts any result the record
   holds.
 
 ## Limitations
 
 - No criterion is given for telling a control constraint from a
-  constitutive one in a given system, which THEORY-2221 notes is the
+  constitutive one in a given system, which [THEORY-2221](../theory.d/THEORY-2221.md) notes is the
   account's known difficulty.
 - "Dissipative structures have only one constraint" is asserted, not
   argued; whether a flame has more than one is contested (Cusimano and
-  Sterner, LIT-3546), and the argument at p. 11 inherits that.
+  Sterner, [LIT-3546](../literature.d/LIT-3546.md)), and the argument at p. 11 inherits that.
 - The ecosystem verdict is reported from another work and left open by the
   author.
 
@@ -164,4 +164,4 @@ in.
 
 What regulated closure would look like as a formal condition on a graph or
 a dynamical system, and whether it could be told from closure by an
-intervention, as QUESTION-086 asks of self-maintenance.
+intervention, as [QUESTION-086](../questions.d/QUESTION-086.md) asks of self-maintenance.

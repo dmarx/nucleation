@@ -79,7 +79,7 @@ its own terms.
 
 ## Note of 2026-12-08: Bich (2024), read
 
-Read in full for LEAD-393 (NOTE-tmpcefmd, from HAL hal-04587178). The
+Read in full for [LEAD-393](../leads.d/LEAD-393.md) ([NOTE-tmpcefmd](../notes.d/NOTE-tmpcefmd.md), from HAL hal-04587178). The
 reading **meets this theory's `promote_when`**: Bich states that biological
 purposiveness rests on regulatory control and not on closure of constraints
 alone ("what is required to achieve so, in addition to closure, is
@@ -95,7 +95,7 @@ Two corrections to the statement as expected:
   the causal regime responsible for self-maintenance" (p. 9). Closure still
   grounds having a goal; regulation adds pursuing it (p. 10).
 - **"triggered by perturbations" is the 2016 paper's wording**
-  (THEORY-2221), not this one's. Here control constraints are "sensitive to
+  ([THEORY-2221](THEORY-2221.md)), not this one's. Here control constraints are "sensitive to
   the state of the system or the environment" and modulate "the activity
   other constraints accordingly" (p. 8); they "evaluate alternative modes
   of operation" (p. 9) and set system-level "agendas" (p. 9).

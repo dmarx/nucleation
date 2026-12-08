@@ -103,7 +103,7 @@ the knockout leaves each Pᵢ vanishing as its remaining parents do.
 ## Note of 2026-12-08: Brown and Vittadello (2025), read
 
 **Consistent; a prior statement of the graph lemma, not of the claim**, no
-edge. Brown and Vittadello (LIT-3538, NOTE-tmp04ler, THEORY-tmpc3uo3) prove
+edge. Brown and Vittadello ([LIT-3538](../literature.d/LIT-3538.md), [NOTE-tmp04ler](../notes.d/NOTE-tmp04ler.md), [THEORY-tmpc3uo3](../theory.d/THEORY-tmpc3uo3.md)) prove
 that a closed process-enablement graph, one in which every process has an
 enabler in the graph, contains a cycle (Theorem 3.3), and that the strictly
 closed graphs are exactly the cycles (Theorem 3.4). The first is the static
@@ -124,6 +124,6 @@ closure, reading it as shorthand for an unpacked network with a cycle
 closure, which agrees with their reading of a loop and not with their
 Definition 3.2 taken literally.
 
-Bich (LIT-3531), Montévil and Mossio (LIT-3545) and, from their abstracts,
-Segura (LIT-3532, LIT-1030) and Ding (LIT-3540) hold no result that bears on
+Bich ([LIT-3531](../literature.d/LIT-3531.md)), Montévil and Mossio ([LIT-3545](../literature.d/LIT-3545.md)) and, from their abstracts,
+Segura ([LIT-3532](../literature.d/LIT-3532.md), [LIT-1030](../literature.d/LIT-1030.md)) and Ding ([LIT-3540](../literature.d/LIT-3540.md)) hold no result that bears on
 this claim's content. The note is the assistant's (Claude, in this session).
