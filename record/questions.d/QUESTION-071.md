@@ -392,3 +392,12 @@ them ([CLAIM-1705](../claims.d/CLAIM-1705.md)). Three arrangements, self-maintai
 externally upheld, can match in performance (the note on [CLAIM-522](../claims.d/CLAIM-522.md) of this
 date). A frames the separating construction as alignment against
 governability.
+
+## Note of 2026-12-08: Slaby (2016), read
+
+From NOTE-tmp5rsca (LIT-tmps1m5i). **A parallel**, from affect: "It can be
+hard to tell, in a given case, what deserves my wholehearted endorsement—and
+what is an unwanted mind invader instead" (Outlook). Slaby's test is
+historical (habituation by a domain, against prior orientations), not
+structural, which is the question's second part; but he says the history
+may leave no unformed baseline to compare. No relation.

@@ -186,3 +186,13 @@ owner's word of 2026-11-13 it is filed as [TERM-121](../terms.d/TERM-121.md), wi
 fixed from A's text (the organizations sharing the perspective, none
 governing it) and this claim's rider kept: the capacity to revise is not
 the capacity to revise well. No change to this claim.
+
+## Note of 2026-12-08: Slaby (2016), read
+
+From NOTE-tmp5rsca (LIT-tmps1m5i). **Presses on it.** Slaby's Outlook: the
+capacity to examine a domain is itself formed by it ("whether there can even
+be so much as a space for critical assessment of those very domains ...
+which have brought about our subjective and evaluative perspectives"),
+answered by a stance, "enlightened involvement", not a mechanism. It
+consists with the claim's rider that the capacity to revise is not the
+capacity to revise well. No relation.

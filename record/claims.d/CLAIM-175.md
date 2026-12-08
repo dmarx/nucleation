@@ -106,3 +106,10 @@ The argument from the record's readings:
   then ask about "self".
 - **What the name is.** "Consort", an extended "coordinative structure"
   and "holon" were discussed in chat. None is adopted.
+
+## Note of 2026-12-08: Slaby (2016), read
+
+From NOTE-tmp5rsca (LIT-tmps1m5i). **Background.** Slaby's footnote 3 favours
+complementarity over parity in extended-mind arguments: agent and machinery
+"form a single integrated system", "a whole new 'agent' or assemblage",
+which fits treating the couple as one combined form. No relation.

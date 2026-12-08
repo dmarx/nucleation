@@ -1,0 +1,125 @@
+---
+status: Proposed
+promote_when: >-
+  A reading of the work confirms that Slaby argues that social domains such
+  as the corporate workplace frame and modulate their members' affectivity
+  from without, and that where this goes against the members' prior
+  orientations and harms their long-run flourishing it is better called
+  mind invasion than mind extension. Whether any workplace meets those
+  conditions is not asserted.
+title: "Affect-intensive social domains invade rather than extend their members' minds"
+statement: >-
+  Slaby argues that the situated-affectivity literature's user/resource
+  model, an individual deliberately coupling to a device to enhance their
+  feeling, misses social domains whose sustained affective arrangements
+  habituate their members' standing dispositions toward the domain's
+  operative goals; that where such framing goes discernibly against the
+  members' prior orientations and is detrimental to their long-run
+  flourishing it is mind invasion, the counterpart of mind extension; and
+  that technology-supported workplace affect, in which augmentation and
+  encroachment come together, is a case
+version: 1
+warrant: interpretive
+defeated_if: >-
+  A showing that the affective shaping Slaby describes is chosen and
+  endorsed by those shaped, so that the user/resource model covers it; or
+  that his two conditions cannot be applied, no prior orientation or
+  standard of flourishing being specifiable apart from the domain's
+  shaping, so that "invasion" marks no class of cases distinct from
+  formation in general.
+tags:
+- emotion-and-affect
+- embodied-cognition
+- self-governance
+date: '2026-12-08'
+source:
+- LIT-tmps1m5i
+corroborates:
+- CLAIM-tmpb6gpn
+bears_on:
+- QUESTION-070
+- QUESTION-260
+summary: >-
+  Slaby (2016), LIT-tmps1m5i, read in full in NOTE-tmp5rsca. Affect-intensive
+  domains, the corporate workplace above all, habituate members toward the
+  domain's goals by contagion, sanctioning, selection for "weak spots" and
+  devices that carry the office into private life; where this runs against
+  prior orientations and harms flourishing, it is "mind invasion" (a phrase
+  taken from Protevi 2013). The sharp edge: it is a conceptual proposal with
+  a sketched case. Slaby concedes there is no clear non-invaded mind, and
+  the selection-for-fit mechanism he describes would fail his own first
+  condition.
+---
+<!-- inactive-ok-file: CLAIM-1628 TERM-066 — Proposed; entries this account bears on, named and not leaned on -->
+
+# THEORY-tmp3zlnh: Affect-intensive social domains invade rather than extend their members' minds
+
+## Source
+
+Slaby (2016), "Mind Invasion: Situated Affectivity and the Corporate Life
+Hack", Frontiers in Psychology 7, 266, LIT-tmps1m5i, read in full in
+NOTE-tmp5rsca from the published version (Europe PMC). The copy has no page
+numbers; references are to sections.
+
+## What was actually shown
+
+An argument, not data. Slaby diagnoses the "user/resource model" in Clark
+and in Colombetti and Krueger: "a fully conscious individual cognizer
+('user') who sets about pursuing a well-defined task through intentional
+employment of a piece of equipment" (Moving beyond the user/resource model).
+Against it he sets an outside-in model: a domain's "affective arrangement
+... regularly evokes both occurrent scenes of affective relatedness (type 1)
+and thereby, over time, habituates individuals' standing capacities or
+dispositions" (Affectivity, affect and emotion).
+
+The definition: "If this goes discernibly against these individuals' prior
+orientations, and if it is in the long run detrimental to their personal
+flourishing, we deal with a case of 'mind invasion'" (Introduction), as
+against "mind extension", where individuals "willingly strife to enlarge
+their mental repertoire".
+
+The case: novices are habituated by "Emotional contagion, various synchronic,
+mimetic responses ... combine with explicit demands and sanctioning";
+selection places people "with the
+right liabilities and 'weak spots'" (The socially invaded mind I); and
+of networked access, "The world of unlimited access, while empowering, also
+encroaches upon various spheres of existence" (The socially invaded mind
+II), drawing on Gregg's "presence
+bleed".
+
+What could have come out otherwise: the workplace examples could have fit
+the handbag pattern, affect under the user's own control. Slaby argues they
+do not: workplace connectedness is "under much less individual control",
+devices "buzzing with customized heteronomy".
+
+## What this does not say
+
+- **Not that integration does not imply autonomy.** That sentence, which
+  CLAIM-tmpb6gpn quotes, is ChatGPT's (A4 of the exchange "Susan Hurley
+  Themes"), not Slaby's. Slaby sets invasion against extension, and doubts
+  there are "fully constituted 'users'—i.e., autonomous individuals—to
+  begin with".
+- **Not that any workplace meets the conditions.** The case is "a rough
+  sketch", resting on Gregg and Berardi.
+- **No standard of flourishing** is given, and the Outlook concedes it is
+  not "clear what a noninvaded mind would look like".
+- **Not whether design matters.** The domain's intentionality "is not the
+  intentionality of the individuals involved", yet the patterns are "often
+  ... deliberately machinated"; the paper does not separate the cases.
+- **Fit is a gap.** Selection "increasingly" places people "where they
+  themselves will likewise tend to feel most fitting and comfortable"; then
+  the first condition fails, and the paper does not say what follows.
+
+## Connections
+
+- **CLAIM-tmpb6gpn** (`corroborates`, partly): the shape of a capacity
+  gained with encroachment on the ends it serves; not its integration and
+  autonomy terms.
+- **QUESTION-070** (`bears_on`): a case of an organized domain whose
+  affective intentionality is not its members', not filed as manipulation.
+- **QUESTION-260** (`bears_on`): a perspective that becomes constitutive by
+  habituation, "they are us".
+- **TERM-193**: a close parallel, affective capture of a person by a
+  domain, with prior orientations as the independent concerns.
+- **CLAIM-1628**, **CLAIM-424**, **QUESTION-071**, **TERM-066**: the
+  formed evaluator; see NOTE-tmp5rsca.

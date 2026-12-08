@@ -95,3 +95,20 @@ application must supply; without it every change of disposition counts.
 - **Not every strong stimulus.** A9: "Hyper-palatable food is not itself
   necessarily pathological." Transient stimulation is not capture; capture
   is persistent redirection.
+
+## Note of 2026-12-08: Slaby (2016), read
+
+From NOTE-tmp5rsca (LIT-tmps1m5i), THEORY-tmp3zlnh. **A close parallel**,
+applying the term to a person and a workplace. Slaby's mind invasion is
+affect "dynamically framed and modulated from without, often contrary to the
+prior orientations of the individuals in question" (Abstract), habituated
+until it becomes "individual existential structures" (The socially invaded
+mind I): persistent redirection, with prior orientations as the
+independently specified concerns. His mechanisms map onto the six:
+contagion and sanctioning, selection for "liabilities and 'weak spots'",
+domain goals made to seem natural, and habituation of standing dispositions
+(architectural capture). Two differences: Slaby adds harm to flourishing as
+a second condition, and his Outlook presses the term's "independently
+specified concerns": "the very subjects whose evaluative outlooks are needed
+to make these critical assessments are themselves the targets—and
+ultimately, the 'products'". No relation: a parallel.

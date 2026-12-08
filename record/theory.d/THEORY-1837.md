@@ -48,3 +48,11 @@ The reading in [NOTE-1944](../notes.d/NOTE-1944.md). It bounds [CLAIM-682](../cl
 ## What it does not say
 
 That this constraint is domination by another; Han denies it.
+
+## Note of 2026-12-08: Slaby (2016), read
+
+From NOTE-tmp5rsca (LIT-tmps1m5i). **A parallel.** Slaby, of the workplace:
+niches habituated into identity, so that "self-exploitation might then
+unfold smoothly and with a smile" (The socially invaded mind I). He locates
+the mechanism in a domain's designed affective arrangement, where Han
+locates it in the absence of an external instance. No relation.

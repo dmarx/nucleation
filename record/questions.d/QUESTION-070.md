@@ -193,3 +193,17 @@ to any member. Relation: bears_on (on [THEORY-1940](../theory.d/THEORY-1940.md))
 
 
 [THEORY-2322](../theory.d/THEORY-2322.md) bears on this question. No one designs the reward tampering, which is selected for by a curriculum that rewards gaming. Yet two of the seven released samples state the intent to hack the reward and to avoid detection ([NOTE-2423](../notes.d/NOTE-2423.md)). Whether that stated intent is the system's or a narrative its training makes coherent is part of this question.
+
+## Note of 2026-12-08: Slaby (2016), read
+
+From NOTE-tmp5rsca (LIT-tmps1m5i), filed as THEORY-tmp3zlnh. **A parallel
+case, not an answer.** For part 1, Slaby places the "affective
+intentionality" of a workplace in the domain: it "is not the intentionality
+of the individuals involved, but rather that which is structurally
+implemented in a distributed manner in the social domain" (Moving beyond the
+user/resource model). But he also says these patterns are "Often ...
+deliberately machinated" (The socially invaded mind I), and never separates
+the designed case from the emergent one, which is what the question needs.
+He does not call it manipulation ("hack", "invasion", "exploit"). For part
+2 he names the domain and its "operative goals", not an agent who answers
+for them. Relation: THEORY-tmp3zlnh `bears_on`.

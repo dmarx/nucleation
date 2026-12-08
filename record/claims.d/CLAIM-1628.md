@@ -157,3 +157,16 @@ and investigative journalism ("It can be a deterioration of society's
 constitutional capabilities"), and is not filed separately. What A adds is
 the agency/autonomy reading of the result ([CLAIM-1813](CLAIM-1813.md)). No change
 proposed. The wording of the note is the assistant's (Claude, in this session); any change it proposes waits on the owner.
+
+## Note of 2026-12-08: Slaby (2016), read
+
+From NOTE-tmp5rsca (LIT-tmps1m5i). **A parallel, and it qualifies.** Slaby's
+"enough of a say in determining the further course that the technical and
+institutional infrastructures will take" (Moving beyond the user/resource
+model) is a governing capacity in this claim's sense. He adds a route the
+claim does not consider: governing capacities can be lost not by
+substitution, as with the calculator, but by the arrangement forming the
+evaluative outlook that would govern it (Outlook: the critics are "the
+'products'" of the domain). An arrangement could keep every governing means
+the claim lists while shaping who uses them. No relation: the claim is not
+about affect and the reading gives no evidence on it as stated.
