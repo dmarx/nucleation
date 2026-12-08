@@ -153,12 +153,12 @@ The companion papers are registered ([LIT-3528](../literature.d/LIT-3528.md), [L
 ## Note of 2026-12-08: Dwork et al. (2015), the STOC and NeurIPS companion papers, read
 
 The deferred proofs are now read. The two results this entry holds are
-Theorems 13 (with β = 0) and 19 of the NeurIPS paper ([NOTE-tmpqes1d](../notes.d/NOTE-tmpqes1d.md)), with
+Theorems 13 (with β = 0) and 19 of the NeurIPS paper ([NOTE-2519](../notes.d/NOTE-2519.md)), with
 the proofs re-derived here on 2026-10-19. Of the "stronger bounds" this
 entry's body lists: Corollary 7 (ε ≤ τ, 6e^{−τ²n}) follows soundly from
 the STOC paper's Theorem 11; Theorem 8 is the STOC Theorem 10, whose
-written proof has a gap ([CLAIM-tmprq7ni](../claims.d/CLAIM-tmprq7ni.md)); Thresholdout's guarantee holds
-as proved ([CLAIM-tmpoc5ie](../claims.d/CLAIM-tmpoc5ie.md)). Two corrections to the body and summary: the
+written proof has a gap ([CLAIM-1970](../claims.d/CLAIM-1970.md)); Thresholdout's guarantee holds
+as proved ([CLAIM-1968](../claims.d/CLAIM-1968.md)). Two corrections to the body and summary: the
 bound's second term is √(B ln(m/β)/τ) in the SM, not √(B ln(m/β))/τ, and
 the paper's own derivation gives √(B ln(m/(τβ))); and the guarantee
 needs m fixed in advance. The NeurIPS paper's Theorem 20 is the sharper

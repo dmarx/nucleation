@@ -77,8 +77,8 @@ nothing on when taking part is rational for a constituent.
 
 A partial answer, no relation. The chapter, [LIT-3728](../literature.d/LIT-3728.md), was not reached
 (Unfetched); this rests on its opening paragraph, served by IDEAS/RePEc, and
-on second-hand reports in Gold and Colman 2018, [LIT-tmpswy0n](../literature.d/LIT-tmpswy0n.md), and
-Schwenkenbecher 2024, [LIT-tmpjpcih](../literature.d/LIT-tmpjpcih.md). On the second half of the question,
+on second-hand reports in Gold and Colman 2018, [LIT-3864](../literature.d/LIT-3864.md), and
+Schwenkenbecher 2024, [LIT-3854](../literature.d/LIT-3854.md). On the second half of the question,
 Hurley's answer is no by design: rationality is claimed for "participation
 in collective units of activity" in Prisoner's Dilemma and Hi-Lo, and her
 topic is "collective activity, not collective intentions or goals; that is,
@@ -89,7 +89,7 @@ paragraph); p. 203, as Gold and Colman quote it, puts it from a
 constituent's preference: "a collective unit of which I am merely a part
 can bring about outcomes that I prefer to any that I could bring about by
 acting as an individual unit". Schwenkenbecher (p. 183) quotes the companion
-article, [LIT-tmp0ji7l](../literature.d/LIT-tmp0ji7l.md), p. 594, to the same effect: "instrumentally rational,
+article, [LIT-3817](../literature.d/LIT-3817.md), p. 594, to the same effect: "instrumentally rational,
 by reference to the ends of a component of the relevant collective". That
 answers "rational given membership" in a form with no collective end. It
 leaves open "rational to take up membership": Gold and Colman (section 7)
@@ -97,12 +97,12 @@ argue Hurley's position faces a bind there, since privileging individual
 preference or an agent-neutral standard gives no instrumentally rational
 choice of the unit. The chapter's own argument, and its case that some
 unit-forming processes need mind-reading, are unread; "Social heuristics"
-([LIT-tmp0ji7l](../literature.d/LIT-tmp0ji7l.md), Deferred, not reached either) is the closest stand-in.
+([LIT-3817](../literature.d/LIT-3817.md), Deferred, not reached either) is the closest stand-in.
 
 ## Note of 2026-12-08: Browne (2018), read
 
 An answer to the second half, for one standard of rationality. Browne
-(2018), [LIT-3747](../literature.d/LIT-3747.md), read in full in [NOTE-tmpyw718](../notes.d/NOTE-tmpyw718.md) ([THEORY-tmp0s0hn](../theory.d/THEORY-tmp0s0hn.md), which
+(2018), [LIT-3747](../literature.d/LIT-3747.md), read in full in [NOTE-2537](../notes.d/NOTE-2537.md) ([THEORY-2576](../theory.d/THEORY-2576.md), which
 now `bears_on` this question), asks whether it is rational for an
 individual to become a team member, and grants Hurley that this can be
 judged by the individual's own preferences. She argues it is rational
@@ -115,7 +115,7 @@ member's mode of reasoning (p. 188), and what she denies is that taking up
 that mode is needed for the payoff advantages. And she reports a third
 answer the question should allow, Sugden's and Bacharach's: that becoming
 a member "is not something that can be rationally evaluated" (p. 191).
-Her rival route, Gauthier's constrained maximization ([LIT-tmpgd2fp](../literature.d/LIT-tmpgd2fp.md)), is
+Her rival route, Gauthier's constrained maximization ([LIT-3849](../literature.d/LIT-3849.md)), is
 not the classical theory either (fn 2), so her result leaves open
 whether rational participation needs a change in how the constituent
 reasons.
@@ -123,7 +123,7 @@ reasons.
 ## Note of 2026-12-08: Hurley (2003), read
 
 A partial answer to the first half, and a correction to the source of the
-second. [LIT-3763](../literature.d/LIT-3763.md), read in full in [NOTE-tmp9nzcv](../notes.d/NOTE-tmp9nzcv.md) ([THEORY-tmp5btet](../theory.d/THEORY-tmp5btet.md)), gives
+second. [LIT-3763](../literature.d/LIT-3763.md), read in full in [NOTE-2484](../notes.d/NOTE-2484.md) ([THEORY-2584](../theory.d/THEORY-2584.md)), gives
 the condition under which taking part is rational for a constituent: "as
 an individual I can recognize that a collective agent, of which I am
 merely a part, can produce results I prefer to any I could bring about by
@@ -141,7 +141,7 @@ agency. "There is no theoretical need to identify the unit of agency with
 the source of evaluations of outcomes; collective agency does not require
 collective preferences" (p. 165). On her account the answer does turn on
 a collective unit of agency operating. Whether it must, on other
-accounts, stays open here; [ARG-tmp55hs1](../arguments.d/ARG-tmp55hs1.md) rejects the inference to
-[CLAIM-418](../claims.d/CLAIM-418.md) built on the misdescription. Relation: [THEORY-tmp5btet](../theory.d/THEORY-tmp5btet.md)
+accounts, stays open here; [ARG-293](../arguments.d/ARG-293.md) rejects the inference to
+[CLAIM-418](../claims.d/CLAIM-418.md) built on the misdescription. Relation: [THEORY-2584](../theory.d/THEORY-2584.md)
 `bears_on`. No status change; the question's wording stays the owner's
 call.

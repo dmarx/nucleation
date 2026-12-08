@@ -39,7 +39,7 @@ Most relied on first; the roots are usually at the top. A work has no questions 
 Members on which three or more entries rest, counted through the chain as
 luria's pending report counts.
 
-- [CLAIM-283](../../record/claims.d/CLAIM-283.md) — Claimed precedence is not granted authority *(Active)*: 152 rest on it, interpretive
+- [CLAIM-283](../../record/claims.d/CLAIM-283.md) — Claimed precedence is not granted authority *(Active)*: 153 rest on it, interpretive
 - [CLAIM-282](../../record/claims.d/CLAIM-282.md) — Self-grant bans do not stop self-amplification *(Active)*: 76 rest on it, demonstrated
 - [CLAIM-277](../../record/claims.d/CLAIM-277.md) — Trust as a regularity of earned grants *(Active)*: 50 rest on it, interpretive
 - [CLAIM-287](../../record/claims.d/CLAIM-287.md) — Persistence is capacity to reinstate *(Active)*: 40 rest on it, interpretive
@@ -94,7 +94,7 @@ through it.
 Signals for reading, not verdicts. Relations are counted both ways; links
 to the readings count as inside.
 
-- [CLAIM-283](../../record/claims.d/CLAIM-283.md): 1 relation(s) inside, 48 outside; also on distributed-agency: Claimed precedence is not granted authority
+- [CLAIM-283](../../record/claims.d/CLAIM-283.md): 1 relation(s) inside, 49 outside; also on distributed-agency: Claimed precedence is not granted authority
 - [CLAIM-122](../../record/claims.d/CLAIM-122.md): 0 relation(s) inside, 17 outside; also on will-organization: Will-organization is no higher-order preference
 - [CLAIM-275](../../record/claims.d/CLAIM-275.md): 0 relation(s) inside, 7 outside; also on distributed-agency: Intervention can precede interpretation
 - [ARG-036](../../record/arguments.d/ARG-036.md): 1 relation(s) inside, 3 outside; also on distributed-agency: Restricted lab models → habit to insight regimes
@@ -108,7 +108,7 @@ lines.
 
 ### CLAIM
 
-- [CLAIM-283](../../record/claims.d/CLAIM-283.md), Active (interpretive, thesis), 152 rest on it: Claimed precedence is not granted authority
+- [CLAIM-283](../../record/claims.d/CLAIM-283.md), Active (interpretive, thesis), 153 rest on it: Claimed precedence is not granted authority
 - [CLAIM-282](../../record/claims.d/CLAIM-282.md), Active (demonstrated, granted), 76 rest on it: Self-grant bans do not stop self-amplification [complements [CLAIM-277](../../record/claims.d/CLAIM-277.md)]
 - [CLAIM-277](../../record/claims.d/CLAIM-277.md), Active (interpretive, thesis), 50 rest on it: Trust as a regularity of earned grants [rests_on [CLAIM-282](../../record/claims.d/CLAIM-282.md); complements [CLAIM-274](../../record/claims.d/CLAIM-274.md), [CLAIM-282](../../record/claims.d/CLAIM-282.md)]
 - [CLAIM-287](../../record/claims.d/CLAIM-287.md), Active (interpretive, thesis), 40 rest on it: Persistence is capacity to reinstate [complements [CLAIM-280](../../record/claims.d/CLAIM-280.md)]

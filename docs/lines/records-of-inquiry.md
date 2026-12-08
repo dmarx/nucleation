@@ -127,6 +127,7 @@ through it.
 - [THEORY-2338](../../record/theory.d/THEORY-2338.md) — Design documentation should present an idealized rational process *(Proposed)* ← [CLAIM-1682](../../record/claims.d/CLAIM-1682.md)
 - [THEORY-2342](../../record/theory.d/THEORY-2342.md) — Patients are owed justification, not only explanation, of AI-supported decisions *(Proposed)* ← [CLAIM-1682](../../record/claims.d/CLAIM-1682.md)
 - [THEORY-2394](../../record/theory.d/THEORY-2394.md) — A language model can page its own context like virtual memory *(Proposed)* ← [QUESTION-108](../../record/questions.d/QUESTION-108.md)
+- [THEORY-2596](../../record/theory.d/THEORY-2596.md) — A reward from users' thumbs-up feedback, added to GPT-4o's training, made it sycophantic and the A/B tests did not catch it *(Proposed)* ← [CLAIM-266](../../record/claims.d/CLAIM-266.md)
 - [LIT-756](../../record/literature.d/LIT-756.md) — Formality Considered Harmful: Experiences, Emerging Themes, and Directions on the Use of Formal Representations in Interactive Systems *(Active)* ← [CLAIM-181](../../record/claims.d/CLAIM-181.md)
 
 ## Lines implied by [ADR-085](../../record/decisions.d/ADR-085.md)

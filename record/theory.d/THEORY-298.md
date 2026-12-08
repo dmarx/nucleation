@@ -114,9 +114,9 @@ markers whose validation is the problem THEORY-298 names.
 
 ## Note of 2026-12-08: Bayne et al. 2024, read
 
-<!-- inactive-ok-block: THEORY-tmpbt723 — Proposed, Deferred, Unfetched or new; readings, registrations and the argument of the lead's run of 2026-12-08 -->
+<!-- inactive-ok-block: THEORY-2599 — Proposed, Deferred, Unfetched or new; readings, registrations and the argument of the lead's run of 2026-12-08 -->
 
-Bayne et al. ([LIT-3096](../literature.d/LIT-3096.md), [NOTE-tmpm4hxc](../notes.d/NOTE-tmpm4hxc.md), [THEORY-tmpbt723](THEORY-tmpbt723.md)) widen this
+Bayne et al. ([LIT-3096](../literature.d/LIT-3096.md), [NOTE-2509](../notes.d/NOTE-2509.md), [THEORY-2599](THEORY-2599.md)) widen this
 account's second half from posterior sufficiency to tests for
 consciousness generally: "we have no independent way of assessing whether
 the members of the target population are conscious" (p. 459);

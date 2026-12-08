@@ -1,11 +1,11 @@
 ### Added
 
 - Readings for [LEAD-182](record/leads.d/LEAD-182.md) of the three works its literature check found:
-  Cervantes and Dzhafarov's Snow Queen study ([NOTE-tmpkhoif](record/notes.d/NOTE-tmpkhoif.md),
-  [THEORY-tmpp8u2h](record/theory.d/THEORY-tmpp8u2h.md)), Wang and Sadrzadeh on garden-path sentences
-  ([NOTE-tmprtimq](record/notes.d/NOTE-tmprtimq.md), [THEORY-tmpnm7xw](record/theory.d/THEORY-tmpnm7xw.md)) and Bruza, Lee and Hoyte on real and
-  fake faces ([NOTE-tmpwaapn](record/notes.d/NOTE-tmpwaapn.md), [THEORY-tmp5j2hn](record/theory.d/THEORY-tmp5j2hn.md), Rejected on recheck).
-- [CLAIM-tmp52ucw](record/claims.d/CLAIM-tmp52ucw.md): a forced one-of-two choice on a four-context cycle
+  Cervantes and Dzhafarov's Snow Queen study ([NOTE-2504](record/notes.d/NOTE-2504.md),
+  [THEORY-2615](record/theory.d/THEORY-2615.md)), Wang and Sadrzadeh on garden-path sentences
+  ([NOTE-2522](record/notes.d/NOTE-2522.md), [THEORY-2614](record/theory.d/THEORY-2614.md)) and Bruza, Lee and Hoyte on real and
+  fake faces ([NOTE-2533](record/notes.d/NOTE-2533.md), [THEORY-2586](record/theory.d/THEORY-2586.md), Rejected on recheck).
+- [CLAIM-1964](record/claims.d/CLAIM-1964.md): a forced one-of-two choice on a four-context cycle
   cannot be contextual, whatever its signalling; checked in
   scratch/studies/lead-182/recheck_readings.py.
 

@@ -134,11 +134,11 @@ that the multiparty section anticipates indirect reciprocity.
 ## Note of 2026-12-08: Scarantino (2017) and Van Kleef (2009), read
 
 A parallel, no edge. For [LEAD-313](../leads.d/LEAD-313.md)'s question of honest and dishonest
-emotional signalling. Scarantino ([NOTE-tmp3b3br](../notes.d/NOTE-tmp3b3br.md)) builds sham emotion into
+emotional signalling. Scarantino ([NOTE-2471](../notes.d/NOTE-2471.md)) builds sham emotion into
 expression: a feigned anger display "naturally mean[s] anger and
 consequently express[es] it, whether or not anger is actually
 instantiated" (p. 177); credibility rests on control precedence and on
 reputational costs (pp. 180-181), which is a mechanism by which sham
-versions can be detected or discounted. Van Kleef ([NOTE-tmphg1e2](../notes.d/NOTE-tmphg1e2.md)) reports
+versions can be detected or discounted. Van Kleef ([NOTE-2497](../notes.d/NOTE-2497.md)) reports
 people using displays of emotion strategically, "such as expressing
 sadness to solicit help" (p. 185).

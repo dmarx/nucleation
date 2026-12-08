@@ -14,11 +14,11 @@ how a perspective is organized, held and changed by an individual or a collectiv
 
 | scheme | in force | Proposed | retired | other | total |
 |---|---|---|---|---|---|
-| CLAIM | 4 | 5 | 0 | 0 | 9 |
+| CLAIM | 4 | 6 | 0 | 0 | 10 |
 | QUESTION | 10 | 0 | 0 | 0 | 10 |
 | TERM | 2 | 2 | 0 | 0 | 4 |
 | CASE | 5 | 1 | 0 | 0 | 6 |
-| ARG | 0 | 3 | 0 | 0 | 3 |
+| ARG | 0 | 5 | 2 | 0 | 7 |
 | LEAD | 8 | 0 | 0 | 0 | 8 |
 
 ## Open questions
@@ -33,7 +33,7 @@ Most relied on first; the roots are usually at the top.
 - [QUESTION-604](../../record/questions.d/QUESTION-604.md) — When does adopting a perspective transform the unit of agency rather than change what an existing agent knows or wants? *(Open)*: no answer offered, no claim bearing on it
 - [QUESTION-605](../../record/questions.d/QUESTION-605.md) — Can the capacity to model another perspective develop out of the capacity to regulate one's own? *(Open)*: no answer offered, no claim bearing on it
 - [QUESTION-606](../../record/questions.d/QUESTION-606.md) — Does interpretation need a condition of correctness, beyond its organization, to constitute meaning? *(Open)*: no answer offered, no claim bearing on it
-- [QUESTION-607](../../record/questions.d/QUESTION-607.md) — Can a history constitute a present perspective rather than only produce it, and what observation would tell the two apart? *(Open)*: no answer offered, no claim bearing on it
+- [QUESTION-607](../../record/questions.d/QUESTION-607.md) — Can a history constitute a present perspective rather than only produce it, and what observation would tell the two apart? *(Open)*: bearing on it: [CLAIM-1971](../../record/claims.d/CLAIM-1971.md)
 - [QUESTION-608](../../record/questions.d/QUESTION-608.md) — Can one mechanism serve as interpretation in one organization of perspective and as action in another? *(Open)*: no answer offered, no claim bearing on it
 
 ## Load-bearing members
@@ -65,8 +65,12 @@ the members they touch. A member linked only through a reading is attached
 through it.
 
 - [THEORY-2568](../../record/theory.d/THEORY-2568.md) — Rietveld and Kiverstein hold that affordances are relations between aspects of the material environment and abilities available in a form of life *(Proposed)* ← [CLAIM-1961](../../record/claims.d/CLAIM-1961.md), [QUESTION-264](../../record/questions.d/QUESTION-264.md), [ARG-289](../../record/arguments.d/ARG-289.md)
+- [THEORY-2624](../../record/theory.d/THEORY-2624.md) — Team reasoning changes the subject of intention *(Proposed)* ← [CLAIM-418](../../record/claims.d/CLAIM-418.md), [QUESTION-604](../../record/questions.d/QUESTION-604.md), [ARG-300](../../record/arguments.d/ARG-300.md)
 - [THEORY-1279](../../record/theory.d/THEORY-1279.md) — Radial categories change as they are applied *(Proposed)* ← [QUESTION-259](../../record/questions.d/QUESTION-259.md), [ARG-044](../../record/arguments.d/ARG-044.md)
 - [THEORY-1284](../../record/theory.d/THEORY-1284.md) — Organization is a secondary effect of change *(Proposed)* ← [QUESTION-259](../../record/questions.d/QUESTION-259.md), [ARG-044](../../record/arguments.d/ARG-044.md)
+- [THEORY-2584](../../record/theory.d/THEORY-2584.md) — Individual rationality can require acting as part of a collective agent *(Proposed)* ← [QUESTION-604](../../record/questions.d/QUESTION-604.md), [ARG-293](../../record/arguments.d/ARG-293.md)
+- [THEORY-2585](../../record/theory.d/THEORY-2585.md) — Phenomenal attunement is constituted diachronically by coupling to cultural practice *(Proposed)* ← [QUESTION-607](../../record/questions.d/QUESTION-607.md), [ARG-291](../../record/arguments.d/ARG-291.md)
+- [THEORY-2635](../../record/theory.d/THEORY-2635.md) — Opportunities are a commons; institutions govern them only by allocating their specification *(Proposed)* ← [CLAIM-1961](../../record/claims.d/CLAIM-1961.md), [ARG-294](../../record/arguments.d/ARG-294.md)
 - [THEORY-060](../../record/theory.d/THEORY-060.md) — Life story is the form of diachronic identity *(Proposed)* ← [CASE-137](../../record/cases.d/CASE-137.md)
 - [THEORY-134](../../record/theory.d/THEORY-134.md) — Viability kernel is the part that can persist *(Active)* ← [TERM-071](../../record/terms.d/TERM-071.md)
 - [THEORY-418](../../record/theory.d/THEORY-418.md) — New individuality needs collaboration and closure *(Proposed)* ← [TERM-071](../../record/terms.d/TERM-071.md)
@@ -81,7 +85,11 @@ through it.
 - [THEORY-2570](../../record/theory.d/THEORY-2570.md) — Affect is patterned in local arrangements whose set-up and live dynamics are one formation *(Proposed)* ← [QUESTION-259](../../record/questions.d/QUESTION-259.md)
 - [THEORY-2572](../../record/theory.d/THEORY-2572.md) — Norms lie in practices, not mental models *(Proposed)* ← [QUESTION-264](../../record/questions.d/QUESTION-264.md)
 - [THEORY-2574](../../record/theory.d/THEORY-2574.md) — Social cognition is constituted over time by reciprocal causation in interaction *(Proposed)* ← [QUESTION-607](../../record/questions.d/QUESTION-607.md)
+- [THEORY-2576](../../record/theory.d/THEORY-2576.md) — Browne argues that the assurance making team reasoning rational makes it unnecessary *(Proposed)* ← [QUESTION-604](../../record/questions.d/QUESTION-604.md)
+- [THEORY-2581](../../record/theory.d/THEORY-2581.md) — Social interaction can be constitutive of social cognition, not only its context or enabling condition *(Proposed)* ← [QUESTION-607](../../record/questions.d/QUESTION-607.md)
+- [THEORY-2598](../../record/theory.d/THEORY-2598.md) — Layered control, mirroring and simulation could enable imitation, deliberation and mindreading *(Proposed)* ← [QUESTION-605](../../record/questions.d/QUESTION-605.md)
 - [LIT-1902](../../record/literature.d/LIT-1902.md) — Agency Without Agents: Affective Forces, Communicative Events, and Organizational Becomings *(Active)* ← [ARG-044](../../record/arguments.d/ARG-044.md)
+- [LIT-3729](../../record/literature.d/LIT-3729.md) — Attuning to the World: The Diachronic Constitution of the Extended Conscious Mind *(Active)* ← [CLAIM-1971](../../record/claims.d/CLAIM-1971.md)
 
 ## Lines implied by [ADR-085](../../record/decisions.d/ADR-085.md)
 
@@ -110,7 +118,6 @@ to the readings count as inside. Members [ADR-085](../../record/decisions.d/ADR-
 - [CASE-143](../../record/cases.d/CASE-143.md): 0 relation(s) inside, 2 outside; also on distributed-agency: Franklin's borrowed book
 - [LEAD-120](../../record/leads.d/LEAD-120.md): 0 relation(s) inside, 2 outside; also on distributed-agency: Read the contact works and search for single studies that contrast extended with direct contact, or the order of cooperation and debate
 - [LEAD-326](../../record/leads.d/LEAD-326.md): 0 relation(s) inside, 2 outside; also on distributed-agency: Test the restorative and evidential readings of shared perspective by introducing deviant content into a feed network
-- [QUESTION-604](../../record/questions.d/QUESTION-604.md): 0 relation(s) inside, 1 outside; also on distributed-agency: When does adopting a perspective transform the unit of agency rather than change what an existing agent knows or wants?
 - [CASE-462](../../record/cases.d/CASE-462.md): 0 relation(s) inside, 1 outside; also on record-as-apparatus: One proposition under five epistemic attitudes: a memory that keeps only the proposition lets an assistant's suggestion pass for the user's belief
 - No relation at all: [QUESTION-562](../../record/questions.d/QUESTION-562.md), [QUESTION-606](../../record/questions.d/QUESTION-606.md), [TERM-121](../../record/terms.d/TERM-121.md), [TERM-256](../../record/terms.d/TERM-256.md)
 
@@ -132,6 +139,7 @@ lines.
 - [CLAIM-1564](../../record/claims.d/CLAIM-1564.md), Proposed (interpretive, thesis), 0 rest on it: Affective governance can transform its members' concerns, not only select among them (also: will-organization, self-correction)
 - [CLAIM-1864](../../record/claims.d/CLAIM-1864.md), Proposed (interpretive, thesis), 0 rest on it: An intermediary can improve access to distributed knowledge while depleting the resource flows that reproduce it (also: dependence-and-domination)
 - [CLAIM-1961](../../record/claims.d/CLAIM-1961.md), Proposed (interpretive, thesis), 0 rest on it: Available, salient and practically effective possibilities need not coincide [bears_on [QUESTION-264](../../record/questions.d/QUESTION-264.md)] (also: governing-possibility)
+- [CLAIM-1971](../../record/claims.d/CLAIM-1971.md), Proposed (interpretive, counter, [ADR-085](../../record/decisions.d/ADR-085.md)), 0 rest on it: A history of coupling can constitute present experience, not only produce it [grounds [LIT-3729](../../record/literature.d/LIT-3729.md); bears_on [QUESTION-607](../../record/questions.d/QUESTION-607.md)] (also: distributed-agency)
 
 ### QUESTION
 
@@ -167,6 +175,10 @@ lines.
 - [ARG-025](../../record/arguments.d/ARG-025.md), Proposed, 0 rest on it: Matched trajectories → organizational self [concludes [CLAIM-417](../../record/claims.d/CLAIM-417.md)] (also: distributed-agency)
 - [ARG-044](../../record/arguments.d/ARG-044.md), Proposed, 0 rest on it: MSF meeting → taking part precedes reframing [grounds [LIT-1902](../../record/literature.d/LIT-1902.md), [THEORY-1279](../../record/theory.d/THEORY-1279.md), [THEORY-1284](../../record/theory.d/THEORY-1284.md)] (also: distributed-agency)
 - [ARG-289](../../record/arguments.d/ARG-289.md), Proposed, 0 rest on it: Rietveld and Kiverstein's landscape of affordances, as evidence, shows that what a form of life affords and what solicits an individual need not coincide [grounds [THEORY-2568](../../record/theory.d/THEORY-2568.md); concludes [CLAIM-1961](../../record/claims.d/CLAIM-1961.md)] (also: governing-possibility)
+- [ARG-291](../../record/arguments.d/ARG-291.md), Rejected, 0 rest on it: Kirchhoff and Kiverstein's neural-duplicate twins, as evidence, show that a history of coupling can constitute present experience, not only produce it [grounds [THEORY-2585](../../record/theory.d/THEORY-2585.md); concludes [CLAIM-1971](../../record/claims.d/CLAIM-1971.md)] (also: distributed-agency)
+- [ARG-293](../../record/arguments.d/ARG-293.md), Rejected, 0 rest on it: Hurley's case for rational participation without collective agency, as a source, shows that a perspective does not make an agent [grounds [THEORY-2584](../../record/theory.d/THEORY-2584.md); concludes [CLAIM-418](../../record/claims.d/CLAIM-418.md)] (also: distributed-agency)
+- [ARG-294](../../record/arguments.d/ARG-294.md), Proposed, 0 rest on it: Werner and Hardt's split of afforded opportunities from allocated realizations, as evidence, shows that what is afforded to a collective and what its members may realize need not coincide [grounds [THEORY-2635](../../record/theory.d/THEORY-2635.md); concludes [CLAIM-1961](../../record/claims.d/CLAIM-1961.md)] (also: governing-possibility)
+- [ARG-300](../../record/arguments.d/ARG-300.md), Proposed, 0 rest on it: Petersson's group-held intention in one head, as an existence case, shows a perspectival boundary apart from the agential bearer [grounds [THEORY-2624](../../record/theory.d/THEORY-2624.md); concludes [CLAIM-418](../../record/claims.d/CLAIM-418.md)] (also: distributed-agency)
 
 ### LEAD
 

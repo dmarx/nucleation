@@ -32,7 +32,7 @@ summary: >-
   factorization's components. The wording is A's; adopting it is the
   owner's call.
 ---
-<!-- inactive-ok-file: THEORY-tmpqeje5 ARG-tmp3l87d ARG-tmpm8jzh — Proposed, Rejected or new; entries the readings run of 2026-12-08 cites -->
+<!-- inactive-ok-file: THEORY-2619 ARG-292 ARG-306 — Proposed, Rejected or new; entries the readings run of 2026-12-08 cites -->
 <!-- inactive-ok-file: THEORY-2420 THEORY-2449 — Proposed, Rejected or new; entries this filing cites as open -->
 
 # CLAIM-1749: A benchmark's depreciation tracks the community's adaptive exposure to it better than its calendar age
@@ -71,25 +71,25 @@ The wording is A's; adopting it is the owner's call.
 ## Note of 2026-12-08: the five works [LEAD-361](../leads.d/LEAD-361.md) names, read
 
 - **The two findings it keeps ([THEORY-2420](../theory.d/THEORY-2420.md), [THEORY-2449](../theory.d/THEORY-2449.md)).** Both hold as
-  constraints. Recht and colleagues ([NOTE-tmpw98xc](../notes.d/NOTE-tmpw98xc.md)): a decade of reuse
+  constraints. Recht and colleagues ([NOTE-2532](../notes.d/NOTE-2532.md)): a decade of reuse
   produced no growing adaptivity gap on ImageNet or CIFAR-10. Roelofs and
-  colleagues ([NOTE-tmp87qpn](../notes.d/NOTE-tmp87qpn.md)): up to 35,000 adaptive submissions per Kaggle
+  colleagues ([NOTE-2482](../notes.d/NOTE-2482.md)): up to 35,000 adaptive submissions per Kaggle
   competition left public–private gaps of about a point or less, often
   detectable at large n. [THEORY-2449](../theory.d/THEORY-2449.md) overstates the Kaggle result
-  ("within sampling noise in most"); [THEORY-tmpqeje5](../theory.d/THEORY-tmpqeje5.md) states it as read,
+  ("within sampling noise in most"); [THEORY-2619](../theory.d/THEORY-2619.md) states it as read,
   and replacing the ground is the owner's call. Both readings fit the
   claim's own caution that counting evaluations overestimates adaptive
   dependence; neither tells exposure from age.
-- **The rival (Akhtar and colleagues).** Read in [NOTE-tmpk9lo8](../notes.d/NOTE-tmpk9lo8.md), it is not
+- **The rival (Akhtar and colleagues).** Read in [NOTE-2503](../notes.d/NOTE-2503.md), it is not
   the rival the claim expected. Its outcome is score compression among
   top models, lost resolution whatever its cause; its age effect is "not
   statistically significant at conventional thresholds" on its own; and
   what it compares with age is adoption (citations, report appearances),
   not exposure in the claim's sense. It neither supports nor tells
-  against the claim ([ARG-tmp3l87d](../arguments.d/ARG-tmp3l87d.md), Rejected).
+  against the claim ([ARG-292](../arguments.d/ARG-292.md), Rejected).
 - **What a test needs.** Roelofs and colleagues' data source, MetaKaggle,
   has per competition both an exposure count (submissions, by team and
   time) and a depreciation measure (private minus public scores), so a
   first test of exposure against age is feasible on it; the fresh-set
   evaluations of the ImageNet line anchor depreciation only in its
-  growth, not its level ([ARG-tmpm8jzh](../arguments.d/ARG-tmpm8jzh.md)).
+  growth, not its level ([ARG-306](../arguments.d/ARG-306.md)).

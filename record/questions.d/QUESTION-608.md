@@ -54,7 +54,7 @@ the world is an interpretation relative to the loop. The wording is the assistan
 
 ## Note of 2026-12-08: Hurley (2008), read
 
-[LIT-3757](../literature.d/LIT-3757.md), read in [NOTE-tmp0bcji](../notes.d/NOTE-tmp0bcji.md). **A parallel, at the subpersonal level.**
+[LIT-3757](../literature.d/LIT-3757.md), read in [NOTE-2466](../notes.d/NOTE-2466.md). **A parallel, at the subpersonal level.**
 The paper's Table 1 (p. 19) has one pair of mechanisms in four roles:
 forward-model prediction serves online control and, with output inhibited,
 deliberation among possible acts; mirroring serves copying and, with output

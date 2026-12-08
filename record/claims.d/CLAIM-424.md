@@ -208,7 +208,7 @@ revising its own standards. No relation.
 
 ## Note of 2026-12-08: Hurley (2008), read
 
-[LIT-3757](../literature.d/LIT-3757.md), read in [NOTE-tmp0bcji](../notes.d/NOTE-tmp0bcji.md). **A contrast, no relation.** The shared
+[LIT-3757](../literature.d/LIT-3757.md), read in [NOTE-2466](../notes.d/NOTE-2466.md). **A contrast, no relation.** The shared
 circuits model's deliberation selects among simulated possible actions
 "for the closest match to a target" (p. 16), and its targets are given, "A
 target or reference signal (e.g., target room temperature for a
@@ -220,4 +220,4 @@ change. The wording is the reader's (Claude, in this session).
 
 ## Note of 2026-12-08: Nave (2022), read
 
-From Nave's 2022 PhD thesis [LIT-tmpzt7uk](../literature.d/LIT-tmpzt7uk.md), skimmed in [NOTE-tmpcmm5g](../notes.d/NOTE-tmpcmm5g.md) as the neighbour of Nave (2026), [LIT-3742](../literature.d/LIT-3742.md), which was not reached; the bearing is the thesis's. **A parallel and a contrast.** Nave puts switching between organizations at the bacterial level: "the organism can also abandon a failing organization in favour of a new one in service of the ultimate norm of self-production" (p. 321), with second-order constraints coordinating "the transition between different constraint-closed organizations" (p. 326). That is [CLAIM-025](CLAIM-025.md)'s regime-switching, not this claim's revision of the standards of evaluation; the ultimate norm itself is not revisable on her account. It fits the claim's view that reflexive governance is not what is basic, and gives no account of revising a standard. No change.
+From Nave's 2022 PhD thesis [LIT-3872](../literature.d/LIT-3872.md), skimmed in [NOTE-2491](../notes.d/NOTE-2491.md) as the neighbour of Nave (2026), [LIT-3742](../literature.d/LIT-3742.md), which was not reached; the bearing is the thesis's. **A parallel and a contrast.** Nave puts switching between organizations at the bacterial level: "the organism can also abandon a failing organization in favour of a new one in service of the ultimate norm of self-production" (p. 321), with second-order constraints coordinating "the transition between different constraint-closed organizations" (p. 326). That is [CLAIM-025](CLAIM-025.md)'s regime-switching, not this claim's revision of the standards of evaluation; the ultimate norm itself is not revisable on her account. It fits the claim's view that reflexive governance is not what is basic, and gives no account of revising a standard. No change.

@@ -46,7 +46,7 @@ Conceptual argument with comparative neurobiology.
 
 ## Note of 2026-12-08: Hurley and Noë (2003), read
 
-[LIT-3754](../literature.d/LIT-3754.md), read in [NOTE-tmpuo5b0](../notes.d/NOTE-tmpuo5b0.md), account [THEORY-tmp6io3w](THEORY-tmp6io3w.md). A parallel on
+[LIT-3754](../literature.d/LIT-3754.md), read in [NOTE-2530](../notes.d/NOTE-2530.md), account [THEORY-2589](THEORY-2589.md). A parallel on
 role against realizer, for which character an experience has: tactile
 vision substitution gives visual-like experience from somatosensory cortex
 (p. 145), and Braille readers' visual cortex gives tactile experience

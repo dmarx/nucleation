@@ -64,7 +64,7 @@ summary: >-
   2026-12-07.
 ---
 
-<!-- inactive-ok-file: THEORY-tmpuhn33 THEORY-tmpqvkna THEORY-tmpmgdt6 THEORY-tmp3qprc CLAIM-tmp02pi0 — Proposed; the readings and claim filed by the lead's run of 2026-12-08 -->
+<!-- inactive-ok-file: THEORY-2627 THEORY-2620 THEORY-2613 THEORY-2582 CLAIM-1963 — Proposed; the readings and claim filed by the lead's run of 2026-12-08 -->
 
 # CLAIM-1212: Reliance alone does not make something owed
 
@@ -154,16 +154,16 @@ What A adds and this claim does not hold is the fourth stage. The ladder here ru
 ## Note of 2026-12-08: the reliance and legitimate-expectations literature, read for [LEAD-395](../leads.d/LEAD-395.md)
 
 Three readings corroborate the claim's second part independently
-(`corroborates` written on each THEORY). Brown ([THEORY-tmpuhn33](../theory.d/THEORY-tmpuhn33.md)) makes it
+(`corroborates` written on each THEORY). Brown ([THEORY-2627](../theory.d/THEORY-2627.md)) makes it
 a thesis for public administration: an expectation is legitimate only if
 the expected party, holding the decision, was responsible for creating it,
 and "A legitimate expectation can never be based on a unilateral leap of
 faith made by the expectation holder" (AM p. 22); his mode of inadvertent
 creation by past practice yields only procedural expectations, which is
-the claim's first part as law treats it. Colla ([THEORY-tmpqvkna](../theory.d/THEORY-tmpqvkna.md)) separates
+the claim's first part as law treats it. Colla ([THEORY-2620](../theory.d/THEORY-2620.md)) separates
 whether an expectation is legitimate from what protection it deserves, so
 expected, relied on and owed come apart even inside the law. Faggion
-([THEORY-tmpmgdt6](../theory.d/THEORY-tmpmgdt6.md)) separates what an induced reasonable expectation makes
+([THEORY-2613](../theory.d/THEORY-2613.md)) separates what an induced reasonable expectation makes
 owed (care, warning, loss prevention) from what an accepted undertaking
 makes owed (performance), which is the claim's distinction between being
 relied on, being committed and owing.
@@ -172,8 +172,8 @@ A's "knowingly induced reasonable reliance" is therefore, on these
 readings, a ground of notice and loss prevention, not of the conduct
 itself; the conduct is owed only with an accepted undertaking or with
 control joined to responsibility for the expectation. The assistant files
-that as [CLAIM-tmp02pi0](CLAIM-tmp02pi0.md), which complements this claim. The vulnerability
-route, read only at second hand ([THEORY-tmp3qprc](../theory.d/THEORY-tmp3qprc.md), restating Goodin), is
+that as [CLAIM-1963](CLAIM-1963.md), which complements this claim. The vulnerability
+route, read only at second hand ([THEORY-2582](../theory.d/THEORY-2582.md), restating Goodin), is
 the one candidate that would approach this claim's second defeater, since
 it sets no condition on how the reliance arose; Goodin's own text remains
 unread. No status change.

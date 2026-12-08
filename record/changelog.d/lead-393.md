@@ -1,9 +1,9 @@
 ### Added
 
 - Three readings for the closure-comparison lead ([LEAD-393](record/leads.d/LEAD-393.md)): Brown and
-  Vittadello's process-enablement graphs ([NOTE-tmp04ler](record/notes.d/NOTE-tmp04ler.md), [THEORY-tmpc3uo3](record/theory.d/THEORY-tmpc3uo3.md)),
-  Bich's regulated closure ([NOTE-tmpcefmd](record/notes.d/NOTE-tmpcefmd.md)), and Montévil and Mossio's
-  hybrid identity of organisms ([NOTE-tmp3uhm0](record/notes.d/NOTE-tmp3uhm0.md), [THEORY-tmpfqcv8](record/theory.d/THEORY-tmpfqcv8.md)).
+  Vittadello's process-enablement graphs ([NOTE-2465](record/notes.d/NOTE-2465.md), [THEORY-2600](record/theory.d/THEORY-2600.md)),
+  Bich's regulated closure ([NOTE-2489](record/notes.d/NOTE-2489.md)), and Montévil and Mossio's
+  hybrid identity of organisms ([NOTE-2473](record/notes.d/NOTE-2473.md), [THEORY-2603](record/theory.d/THEORY-2603.md)).
 
 ### Changed
 

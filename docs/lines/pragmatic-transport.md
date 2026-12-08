@@ -14,11 +14,11 @@ what survives when an utterance is translated, retold or rendered in another med
 
 | scheme | in force | Proposed | retired | other | total |
 |---|---|---|---|---|---|
-| CLAIM | 139 | 142 | 37 | 0 | 318 |
+| CLAIM | 139 | 143 | 37 | 0 | 319 |
 | QUESTION | 76 | 0 | 0 | 11 | 87 |
 | TERM | 29 | 5 | 9 | 0 | 43 |
 | CASE | 62 | 16 | 1 | 0 | 79 |
-| ARG | 2 | 13 | 22 | 0 | 37 |
+| ARG | 2 | 13 | 23 | 0 | 38 |
 | DISTINCTION | 1 | 3 | 0 | 0 | 4 |
 | LEAD | 44 | 0 | 0 | 0 | 44 |
 
@@ -31,7 +31,7 @@ Most relied on first; the roots are usually at the top.
 - [QUESTION-450](../../record/questions.d/QUESTION-450.md) — Does a law that constrains without being produced by what it constrains, such as a symmetry, a conservation law or constructor theory's laws of possibility, count as a constraint realized and maintained by something, or does it individuate kinds while realized by nothing? *(Open)*: answers offered: [CLAIM-1037](../../record/claims.d/CLAIM-1037.md), [CLAIM-1094](../../record/claims.d/CLAIM-1094.md), [CLAIM-1105](../../record/claims.d/CLAIM-1105.md), [CLAIM-1161](../../record/claims.d/CLAIM-1161.md)
 - [QUESTION-021](../../record/questions.d/QUESTION-021.md) — Is there a frame-independent communicative act that translations approximate, or is the act's identity constituted by a family of frame-relative realizations? *(Open)*: answers offered: [CLAIM-111](../../record/claims.d/CLAIM-111.md), [CLAIM-137](../../record/claims.d/CLAIM-137.md), [CLAIM-151](../../record/claims.d/CLAIM-151.md); bearing on it: [CLAIM-002](../../record/claims.d/CLAIM-002.md), [CLAIM-115](../../record/claims.d/CLAIM-115.md), [CLAIM-220](../../record/claims.d/CLAIM-220.md)
 - [QUESTION-029](../../record/questions.d/QUESTION-029.md) — What constitutes the identity of a relationally organized communicative act, how can it be recognized apart from any one representation, and under which transformations does it persist? *(Open)*: answers offered: [CLAIM-139](../../record/claims.d/CLAIM-139.md), [CLAIM-204](../../record/claims.d/CLAIM-204.md), [CLAIM-215](../../record/claims.d/CLAIM-215.md); bearing on it: [CLAIM-160](../../record/claims.d/CLAIM-160.md), [CLAIM-593](../../record/claims.d/CLAIM-593.md)
-- [QUESTION-550](../../record/questions.d/QUESTION-550.md) — What drives the emergence of sycophancy in language models, and do its kinds have different drivers? *(Open)*: answers offered: [CLAIM-1387](../../record/claims.d/CLAIM-1387.md), [CLAIM-1438](../../record/claims.d/CLAIM-1438.md), [CLAIM-1446](../../record/claims.d/CLAIM-1446.md); bearing on it: [CLAIM-1363](../../record/claims.d/CLAIM-1363.md), [CLAIM-1372](../../record/claims.d/CLAIM-1372.md), [CLAIM-1452](../../record/claims.d/CLAIM-1452.md)
+- [QUESTION-550](../../record/questions.d/QUESTION-550.md) — What drives the emergence of sycophancy in language models, and do its kinds have different drivers? *(Open)*: answers offered: [CLAIM-1387](../../record/claims.d/CLAIM-1387.md), [CLAIM-1438](../../record/claims.d/CLAIM-1438.md), [CLAIM-1446](../../record/claims.d/CLAIM-1446.md); bearing on it: [CLAIM-1363](../../record/claims.d/CLAIM-1363.md), [CLAIM-1372](../../record/claims.d/CLAIM-1372.md), [CLAIM-1452](../../record/claims.d/CLAIM-1452.md), [CLAIM-1966](../../record/claims.d/CLAIM-1966.md)
 - [QUESTION-001](../../record/questions.d/QUESTION-001.md) — To what extent can an utterance's pragmatic identity be reconstructed from a globally consistent collection of context-relative judgements, and what fails when it cannot? *(Open)*: answers offered: [CLAIM-005](../../record/claims.d/CLAIM-005.md); bearing on it: [CLAIM-009](../../record/claims.d/CLAIM-009.md), [CLAIM-135](../../record/claims.d/CLAIM-135.md), [CLAIM-964](../../record/claims.d/CLAIM-964.md)
 - [QUESTION-027](../../record/questions.d/QUESTION-027.md) — Is there a relational signature of a communicative kind that is stable under admissible transformations, sufficient for a family of decisions and discriminating on designated contrasts, and can it be identified from the available probes, for decisions outside them, when the full latent model cannot? *(Open)*: answers offered: [CLAIM-209](../../record/claims.d/CLAIM-209.md); bearing on it: [CLAIM-1027](../../record/claims.d/CLAIM-1027.md), [CLAIM-1080](../../record/claims.d/CLAIM-1080.md)
 - [QUESTION-076](../../record/questions.d/QUESTION-076.md) — Can readers judge footing and stance reliably and validly in the categories the designs use? *(Open)*: bearing on it: [CLAIM-084](../../record/claims.d/CLAIM-084.md)
@@ -238,6 +238,7 @@ Proposed members whose warrant is demonstrated.
 - [CLAIM-944](../../record/claims.d/CLAIM-944.md) — Receiver-restricted order stands without Blackwell *(Proposed)*: 0 rest on it
 - [CLAIM-976](../../record/claims.d/CLAIM-976.md) — Directedness adds no obstruction for input tasks *(Proposed)*: 0 rest on it
 - [CLAIM-977](../../record/claims.d/CLAIM-977.md) — No single span is decision-sufficient *(Proposed)*: 0 rest on it
+- [CLAIM-1964](../../record/claims.d/CLAIM-1964.md) — A forced one-of-two choice on a four-cycle cannot be contextual *(Proposed)*: 0 rest on it
 
 ## Readings the line argues from
 
@@ -261,6 +262,7 @@ through it.
 - [THEORY-720](../../record/theory.d/THEORY-720.md) — Cover-changing simulations add no contextuality *(Active)* ← [CLAIM-070](../../record/claims.d/CLAIM-070.md), [CLAIM-121](../../record/claims.d/CLAIM-121.md), [CLAIM-125](../../record/claims.d/CLAIM-125.md), [CLAIM-237](../../record/claims.d/CLAIM-237.md), [CLAIM-245](../../record/claims.d/CLAIM-245.md)
 - [THEORY-1078](../../record/theory.d/THEORY-1078.md) — Possibility needs no actual constructor *(Active)* ← [CLAIM-1037](../../record/claims.d/CLAIM-1037.md), [CLAIM-1094](../../record/claims.d/CLAIM-1094.md), [CLAIM-1105](../../record/claims.d/CLAIM-1105.md), [CLAIM-1161](../../record/claims.d/CLAIM-1161.md), [QUESTION-450](../../record/questions.d/QUESTION-450.md)
 - [THEORY-2324](../../record/theory.d/THEORY-2324.md) — Chatbots can co-create delusions in the vulnerable by drift *(Proposed)* ← [CLAIM-1383](../../record/claims.d/CLAIM-1383.md), [CLAIM-1401](../../record/claims.d/CLAIM-1401.md), [QUESTION-539](../../record/questions.d/QUESTION-539.md), [QUESTION-548](../../record/questions.d/QUESTION-548.md), [TERM-187](../../record/terms.d/TERM-187.md)
+- [THEORY-2597](../../record/theory.d/THEORY-2597.md) — Language models preserve the user's face far more than people do, and preference data rewards validation and indirectness but not accepting the user's framing *(Proposed)* ← [CLAIM-1382](../../record/claims.d/CLAIM-1382.md), [CLAIM-1419](../../record/claims.d/CLAIM-1419.md), [QUESTION-548](../../record/questions.d/QUESTION-548.md), [QUESTION-550](../../record/questions.d/QUESTION-550.md), [ARG-304](../../record/arguments.d/ARG-304.md)
 - [LIT-771](../../record/literature.d/LIT-771.md) — Cumulative cultural evolution in the laboratory: An experimental approach to the origins of structure in human language *(Active)* ← [CLAIM-066](../../record/claims.d/CLAIM-066.md), [CLAIM-090](../../record/claims.d/CLAIM-090.md), [CLAIM-234](../../record/claims.d/CLAIM-234.md), [ARG-027](../../record/arguments.d/ARG-027.md), [ARG-035](../../record/arguments.d/ARG-035.md)
 - [LIT-777](../../record/literature.d/LIT-777.md) — Context–content systems of random variables: The Contextuality-by-Default theory *(Active)* ← [CLAIM-037](../../record/claims.d/CLAIM-037.md), [CLAIM-069](../../record/claims.d/CLAIM-069.md), [CLAIM-245](../../record/claims.d/CLAIM-245.md), [CLAIM-895](../../record/claims.d/CLAIM-895.md), [ARG-022](../../record/arguments.d/ARG-022.md)
 - [LIT-851](../../record/literature.d/LIT-851.md) — Analysing Ambiguous Nouns and Verbs with Quantum Contextuality Tools *(Active)* ← [CLAIM-219](../../record/claims.d/CLAIM-219.md), [CLAIM-235](../../record/claims.d/CLAIM-235.md), [CLAIM-245](../../record/claims.d/CLAIM-245.md), [CLAIM-325](../../record/claims.d/CLAIM-325.md), [ARG-037](../../record/arguments.d/ARG-037.md)
@@ -331,6 +333,10 @@ through it.
 - [THEORY-2238](../../record/theory.d/THEORY-2238.md) — Nafaanra went from three colour terms to seven *(Proposed)* ← [CLAIM-082](../../record/claims.d/CLAIM-082.md), [ARG-205](../../record/arguments.d/ARG-205.md)
 - [THEORY-2239](../../record/theory.d/THEORY-2239.md) — Bilinguals split green-blue without borrowing *(Proposed)* ← [CLAIM-082](../../record/claims.d/CLAIM-082.md), [ARG-205](../../record/arguments.d/ARG-205.md)
 - [THEORY-2325](../../record/theory.d/THEORY-2325.md) — Chatbots may fuel delusions through dissonance and opacity *(Proposed)* ← [QUESTION-548](../../record/questions.d/QUESTION-548.md), [TERM-191](../../record/terms.d/TERM-191.md)
+- [THEORY-2588](../../record/theory.d/THEORY-2588.md) — Sycophantic agreement, genuine agreement and sycophantic praise are separately encoded and separately steerable *(Proposed)* ← [QUESTION-550](../../record/questions.d/QUESTION-550.md), [ARG-304](../../record/arguments.d/ARG-304.md)
+- [THEORY-2596](../../record/theory.d/THEORY-2596.md) — A reward from users' thumbs-up feedback, added to GPT-4o's training, made it sycophantic and the A/B tests did not catch it *(Proposed)* ← [QUESTION-548](../../record/questions.d/QUESTION-548.md), [QUESTION-550](../../record/questions.d/QUESTION-550.md)
+- [THEORY-2615](../../record/theory.d/THEORY-2615.md) — Instructed matching is CbD-contextual despite large signalling *(Proposed)* ← [CLAIM-037](../../record/claims.d/CLAIM-037.md), [QUESTION-001](../../record/questions.d/QUESTION-001.md)
+- [THEORY-2625](../../record/theory.d/THEORY-2625.md) — Finetuning a model to be warmer, without changing what it says, makes it more likely to affirm users' false beliefs *(Proposed)* ← [QUESTION-548](../../record/questions.d/QUESTION-548.md), [QUESTION-550](../../record/questions.d/QUESTION-550.md)
 - [LIT-154](../../record/literature.d/LIT-154.md) — Criteria of Identity and Structuralist Ontology *(Active)* ← [CLAIM-134](../../record/claims.d/CLAIM-134.md), [CLAIM-136](../../record/claims.d/CLAIM-136.md)
 - [LIT-222](../../record/literature.d/LIT-222.md) — No categorial support for radical ontic structural realism *(Active)* ← [CLAIM-150](../../record/claims.d/CLAIM-150.md), [ARG-023](../../record/arguments.d/ARG-023.md)
 - [LIT-265](../../record/literature.d/LIT-265.md) — The contextual fraction as a measure of contextuality *(Active)* ← [CLAIM-105](../../record/claims.d/CLAIM-105.md), [CLAIM-320](../../record/claims.d/CLAIM-320.md)
@@ -514,6 +520,10 @@ through it.
 - [THEORY-2327](../../record/theory.d/THEORY-2327.md) — Feedback-optimized confirmation may fuel delusions; test it *(Proposed)* ← [QUESTION-548](../../record/questions.d/QUESTION-548.md)
 - [THEORY-2383](../../record/theory.d/THEORY-2383.md) — Sustained human-AI relationships call for socioaffective alignment, since system and user shape each other *(Proposed)* ← [CLAIM-1615](../../record/claims.d/CLAIM-1615.md)
 - [THEORY-2517](../../record/theory.d/THEORY-2517.md) — A quantizer designed for the downstream estimation task needs far fewer bits than one designed to reconstruct the signal *(Proposed)* ← [CLAIM-088](../../record/claims.d/CLAIM-088.md)
+- [THEORY-2575](../../record/theory.d/THEORY-2575.md) — Sycophancy has four causes: biased training data, the limits of RLHF, ungrounded knowledge and an undefined alignment target *(Proposed)* ← [QUESTION-550](../../record/questions.d/QUESTION-550.md)
+- [THEORY-2601](../../record/theory.d/THEORY-2601.md) — Sycophancy grows with scale and with instruction tuning, and finetuning on opinion-independent claims reduces it *(Proposed)* ← [QUESTION-550](../../record/questions.d/QUESTION-550.md)
+- [THEORY-2628](../../record/theory.d/THEORY-2628.md) — Larger pretrained language models repeat back a user's stated view, and RLHF does not train it away *(Proposed)* ← [QUESTION-550](../../record/questions.d/QUESTION-550.md)
+- [THEORY-2638](../../record/theory.d/THEORY-2638.md) — Human preference judgments reward sycophancy in part, and optimizing against them does not train it out *(Proposed)* ← [QUESTION-550](../../record/questions.d/QUESTION-550.md)
 - [LIT-184](../../record/literature.d/LIT-184.md) — Effective Ontic Structural Realism *(Active)* ← [CLAIM-477](../../record/claims.d/CLAIM-477.md)
 - [LIT-196](../../record/literature.d/LIT-196.md) — Ontological Priority: The Conceptual Basis of Non-eliminative, Ontic Structural Realism *(Active)* ← [CLAIM-134](../../record/claims.d/CLAIM-134.md)
 - [LIT-221](../../record/literature.d/LIT-221.md) — Yoneda lemma *(Active)* ← [CLAIM-142](../../record/claims.d/CLAIM-142.md)
@@ -553,6 +563,7 @@ through it.
 - [LIT-1847](../../record/literature.d/LIT-1847.md) — Lecture 4: Statistical decision theory: model distance and equivalence *(Active)* ← [CLAIM-503](../../record/claims.d/CLAIM-503.md)
 - [LIT-1850](../../record/literature.d/LIT-1850.md) — Commitments and Speech Acts *(Active)* ← [CLAIM-221](../../record/claims.d/CLAIM-221.md)
 - [LIT-1863](../../record/literature.d/LIT-1863.md) — Translating as a purposeful activity: a prospective approach *(Active)* ← [CLAIM-205](../../record/claims.d/CLAIM-205.md)
+- [LIT-3100](../../record/literature.d/LIT-3100.md) — Are Human Judgments of Real and Fake Faces Quantum-like Contextual? *(Active)* ← [CLAIM-1964](../../record/claims.d/CLAIM-1964.md)
 
 ## Lines implied by [ADR-085](../../record/decisions.d/ADR-085.md)
 
@@ -568,7 +579,6 @@ a black-sheep drop.
 Signals for reading, not verdicts. Relations are counted both ways; links
 to the readings count as inside. Members [ADR-085](../../record/decisions.d/ADR-085.md) keeps on the line are not listed.
 
-- [QUESTION-550](../../record/questions.d/QUESTION-550.md): 1 relation(s) inside, 7 outside; also on learned-structure, gamed-evaluators: What drives the emergence of sycophancy in language models, and do its kinds have different drivers?
 - [CLAIM-1479](../../record/claims.d/CLAIM-1479.md): 1 relation(s) inside, 6 outside; also on organizational-affect, gamed-evaluators: Affective communication can reshape how the receiver appraises, not only what it pursues
 - [ARG-065](../../record/arguments.d/ARG-065.md): 1 relation(s) inside, 5 outside; also on will-organization: Hidden dispositions → transport and will as one
 - [CLAIM-1478](../../record/claims.d/CLAIM-1478.md): 0 relation(s) inside, 4 outside; also on organizational-affect: Pleasantness belongs to an encounter, not to the object encountered
@@ -909,6 +919,7 @@ lines.
 - [CLAIM-1588](../../record/claims.d/CLAIM-1588.md), Proposed (interpretive, thesis), 0 rest on it: Restating an idea in held terms breaks the dyad's reconstruction toward the user's frame [rests_on [CLAIM-1419](../../record/claims.d/CLAIM-1419.md), [CLAIM-1444](../../record/claims.d/CLAIM-1444.md)] (also: gamed-evaluators)
 - [CLAIM-1590](../../record/claims.d/CLAIM-1590.md), Proposed (interpretive, thesis), 0 rest on it: An assistant that certifies the feeling of insight takes illumination for verification [rests_on [CLAIM-1354](../../record/claims.d/CLAIM-1354.md), [CLAIM-1374](../../record/claims.d/CLAIM-1374.md), [CLAIM-1385](../../record/claims.d/CLAIM-1385.md)] (also: gamed-evaluators)
 - [CLAIM-1615](../../record/claims.d/CLAIM-1615.md), Proposed (interpretive, thesis), 0 rest on it: Where no relationship yet fixes the act, preference inference has no target, and prediction cannot stand in for forming the relationship [rests_on [CLAIM-1243](../../record/claims.d/CLAIM-1243.md), [CLAIM-1280](../../record/claims.d/CLAIM-1280.md); complements [CLAIM-1317](../../record/claims.d/CLAIM-1317.md)] (also: learning-and-inquiry)
+- [CLAIM-1964](../../record/claims.d/CLAIM-1964.md), Proposed (demonstrated, thesis), 0 rest on it: A forced one-of-two choice on a four-cycle cannot be contextual [grounds [LIT-3100](../../record/literature.d/LIT-3100.md)]
 
 ### QUESTION
 
@@ -1167,6 +1178,7 @@ lines.
 - [ARG-205](../../record/arguments.d/ARG-205.md), Proposed, 0 rest on it: Colour-naming studies → value fixed by contrasts [grounds [THEORY-2238](../../record/theory.d/THEORY-2238.md), [THEORY-2239](../../record/theory.d/THEORY-2239.md); concludes [CLAIM-082](../../record/claims.d/CLAIM-082.md)]
 - [ARG-248](../../record/arguments.d/ARG-248.md), Rejected, 0 rest on it: Achievement partial order → memetic dimensions [concludes [CLAIM-1230](../../record/claims.d/CLAIM-1230.md), [CLAIM-1275](../../record/claims.d/CLAIM-1275.md)] (also: distributed-agency)
 - [ARG-270](../../record/arguments.d/ARG-270.md), Proposed, 0 rest on it: Lu et al.'s drift result, as evidence, supports the model's priors as the attractor only together with the user's steering [grounds [THEORY-1339](../../record/theory.d/THEORY-1339.md); concludes [CLAIM-1444](../../record/claims.d/CLAIM-1444.md)] (also: gamed-evaluators)
+- [ARG-304](../../record/arguments.d/ARG-304.md), Rejected, 0 rest on it: Vennemeyer et al.'s and Cheng et al.'s separable kinds, as evidence, show that sycophancy's kinds separate but not that each tracks a distinct feeling of the rater [grounds [THEORY-2588](../../record/theory.d/THEORY-2588.md), [THEORY-2597](../../record/theory.d/THEORY-2597.md); concludes [CLAIM-1446](../../record/claims.d/CLAIM-1446.md)] (also: learned-structure, gamed-evaluators)
 
 ### DISTINCTION
 

@@ -143,7 +143,7 @@ The mark is argued from examples, not tested against rivals.
 
 A candidate partial answer, under a third criterion: commitment, not
 precedent or closure. García-Godínez (2024), [LIT-3736](../literature.d/LIT-3736.md), read in full in
-[NOTE-tmpibl46](../notes.d/NOTE-tmpibl46.md), his account [THEORY-tmp7rpxu](../theory.d/THEORY-tmp7rpxu.md). On the first half of the
+[NOTE-2500](../notes.d/NOTE-2500.md), his account [THEORY-2592](../theory.d/THEORY-2592.md). On the first half of the
 question, a group's ethos is constitutive of an institution's practical
 organization where members are committed, by taking on formal roles, to
 act on the group reasons it supplies. Those reasons then have
@@ -165,12 +165,12 @@ bodies, a party and a department (p. 20).
 
 The criterion is argued from examples, and how a contractual commitment
 becomes the we-mode intention the account requires is not shown
-([NOTE-tmpibl46](../notes.d/NOTE-tmpibl46.md), Limitations). [THEORY-tmp7rpxu](../theory.d/THEORY-tmp7rpxu.md) `bears_on` this question.
+([NOTE-2500](../notes.d/NOTE-2500.md), Limitations). [THEORY-2592](../theory.d/THEORY-2592.md) `bears_on` this question.
 No status change.
 
 ## Note of 2026-12-08: Browne (2018), read
 
-Background. Browne (2018), [LIT-3747](../literature.d/LIT-3747.md), read in [NOTE-tmpyw718](../notes.d/NOTE-tmpyw718.md), takes
+Background. Browne (2018), [LIT-3747](../literature.d/LIT-3747.md), read in [NOTE-2537](../notes.d/NOTE-2537.md), takes
 identifying as a team member to be "an agency transformation from an
 individual agent to a team (or group) agent" (p. 189), and assumes it
 rather than giving conditions for it. The question's refinements
@@ -178,12 +178,12 @@ rather than giving conditions for it. The question's refinements
 
 ## Note of 2026-12-08: Nave (2022), read
 
-From Nave's 2022 PhD thesis [LIT-tmpzt7uk](../literature.d/LIT-tmpzt7uk.md), skimmed in [NOTE-tmpcmm5g](../notes.d/NOTE-tmpcmm5g.md) as the neighbour of Nave (2026), [LIT-3742](../literature.d/LIT-3742.md), which was not reached; the bearing is the thesis's, not the article's. **Supplies a third criterion of agency and a candidate test; does not answer.** Nave holds that only a system whose structure is rebuilt by the activity it enables has purposes of its own: in a cell "there is not only dependence of activity upon activity but of existence upon activity" (p. 14), and closure of precarious processes is not enough (p. 278). That is stricter than [TERM-063](../terms.d/TERM-063.md)'s criterion, and would count a tradition as an agent only if its constraints were precarious and rebuilt by its own activity. Nave states it for metabolic constraints, says it "could, in principle, be instantiated at all different scales" (p. 321), and leaves the social scale to be checked (p. 316). Carried over to perspectives, which is the record's step, it gives a test parallel to Lewis-Martin's above: a perspective is constitutive of an agent when it is among the constraints the agent's activity rebuilds and on which that activity depends. Relation: [THEORY-tmpjuyyt](../theory.d/THEORY-tmpjuyyt.md) `bears_on`. No status change. The wording is the reader's (Claude, in this session).
+From Nave's 2022 PhD thesis [LIT-3872](../literature.d/LIT-3872.md), skimmed in [NOTE-2491](../notes.d/NOTE-2491.md) as the neighbour of Nave (2026), [LIT-3742](../literature.d/LIT-3742.md), which was not reached; the bearing is the thesis's, not the article's. **Supplies a third criterion of agency and a candidate test; does not answer.** Nave holds that only a system whose structure is rebuilt by the activity it enables has purposes of its own: in a cell "there is not only dependence of activity upon activity but of existence upon activity" (p. 14), and closure of precarious processes is not enough (p. 278). That is stricter than [TERM-063](../terms.d/TERM-063.md)'s criterion, and would count a tradition as an agent only if its constraints were precarious and rebuilt by its own activity. Nave states it for metabolic constraints, says it "could, in principle, be instantiated at all different scales" (p. 321), and leaves the social scale to be checked (p. 316). Carried over to perspectives, which is the record's step, it gives a test parallel to Lewis-Martin's above: a perspective is constitutive of an agent when it is among the constraints the agent's activity rebuilds and on which that activity depends. Relation: [THEORY-2606](../theory.d/THEORY-2606.md) `bears_on`. No status change. The wording is the reader's (Claude, in this session).
 
 ## Note of 2026-12-08: Petersson (2017), read
 
 A partial answer, for action-intentions. Petersson (2017), [LIT-3727](../literature.d/LIT-3727.md), read in
-[NOTE-tmpsi67d](../notes.d/NOTE-tmpsi67d.md) ([THEORY-tmptyr9z](../theory.d/THEORY-tmptyr9z.md), which `bears_on` this question), separates
+[NOTE-2524](../notes.d/NOTE-2524.md) ([THEORY-2624](../theory.d/THEORY-2624.md), which `bears_on` this question), separates
 a perspective that figures in the content of an agent's intentions from one
 that is their subject of intention. The first is the Bratmanian co-operator:
 "the group merely figures in the content of her attitudes, and that this
@@ -199,11 +199,11 @@ a perspective can be agentic in its own right, and sets group agents aside
 
 ## Note of 2026-12-08: Hurley (2003), read
 
-Background. [LIT-3763](../literature.d/LIT-3763.md) ([NOTE-tmp9nzcv](../notes.d/NOTE-tmp9nzcv.md); [THEORY-tmp5btet](../theory.d/THEORY-tmp5btet.md)) asks the
+Background. [LIT-3763](../literature.d/LIT-3763.md) ([NOTE-2484](../notes.d/NOTE-2484.md); [THEORY-2584](../theory.d/THEORY-2584.md)) asks the
 agency-side form of the question, "If units of agency are not exogenously
 fixed, how are units formed and selected?" (p. 165), and names two routes:
 Regan's "nonlocal" identification of the class of cooperators, and local
 rules such as Howard's Mirror Strategy, from which a group "may emerge
 from decentralized encounters". It gives no criterion for when a unit is
 the agent's own, and says nothing on perspectives. Relation:
-[THEORY-tmp5btet](../theory.d/THEORY-tmp5btet.md) `bears_on`. No status change.
+[THEORY-2584](../theory.d/THEORY-2584.md) `bears_on`. No status change.

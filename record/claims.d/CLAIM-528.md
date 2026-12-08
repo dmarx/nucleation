@@ -238,7 +238,7 @@ is a causal claim: production, on this claim's division. None of the
 
 ## Note of 2026-12-08: Kirchhoff and Kiverstein (2020), read
 
-[LIT-3729](../literature.d/LIT-3729.md), read in [NOTE-tmppdl5b](../notes.d/NOTE-tmppdl5b.md), account [THEORY-tmp5dt0o](../theory.d/THEORY-tmp5dt0o.md). A parallel, on
+[LIT-3729](../literature.d/LIT-3729.md), read in [NOTE-2516](../notes.d/NOTE-2516.md), account [THEORY-2585](../theory.d/THEORY-2585.md). A parallel, on
 this claim's terms. The paper's diachronic constitution is causal,
 "between mere causes and constituent causes" (p. 8), and its criterion for
 a constituent is an intervention that changes the experience (p. 12), so
@@ -253,7 +253,7 @@ reader's (Claude, in this session).
 
 ## Note of 2026-12-08: Hurley (2008), read
 
-[LIT-3757](../literature.d/LIT-3757.md), read in [NOTE-tmp0bcji](../notes.d/NOTE-tmp0bcji.md). **Background, no relation.** The shared
+[LIT-3757](../literature.d/LIT-3757.md), read in [NOTE-2466](../notes.d/NOTE-2466.md). **Background, no relation.** The shared
 circuits model gives the constitutive reading of [QUESTION-605](../questions.d/QUESTION-605.md) its case,
 that understanding another's action is running one's own control circuits
 in reverse with output inhibited (pp. 16-17). It is offered as answering
@@ -265,7 +265,7 @@ conditions is met. The wording is the reader's (Claude, in this session).
 
 ## Note of 2026-12-08: De Jaegher, Di Paolo and Gallagher (2010), read
 
-[LIT-3732](../literature.d/LIT-3732.md), read in full in [NOTE-tmpbletg](../notes.d/NOTE-tmpbletg.md). **A parallel on part 3, a
+[LIT-3732](../literature.d/LIT-3732.md), read in full in [NOTE-2487](../notes.d/NOTE-2487.md). **A parallel on part 3, a
 contrast in definition; no relation, and none of the defeated_if
 conditions is met.** "What exact role (if any) an element plays in X
 depends on how one chooses to describe and observe X" (p. 443) is this
@@ -283,9 +283,9 @@ The wording is the reader's (Claude, in this session).
 
 ## Note of 2026-12-08: Hurley and Noë (2003), read
 
-[LIT-3754](../literature.d/LIT-3754.md), read in [NOTE-tmpuo5b0](../notes.d/NOTE-tmpuo5b0.md). Background. Their best human evidence
+[LIT-3754](../literature.d/LIT-3754.md), read in [NOTE-2530](../notes.d/NOTE-2530.md). Background. Their best human evidence
 for cortical deference is an intervention, TMS to visual cortex of early
-blind Braille readers (p. 139, reporting Cohen et al. 1997, [LIT-tmp4d3s6](../literature.d/LIT-tmp4d3s6.md)),
+blind Braille readers (p. 139, reporting Cohen et al. 1997, [LIT-3828](../literature.d/LIT-3828.md)),
 from which they conclude to the area's "qualitative expression". They do
 not separate production from constitution, and their explanatory claim is
 made compatible with neural supervenience (p. 161), a synchronic relation.
@@ -293,11 +293,11 @@ Nothing here bears on the claim's division. The claim is unchanged.
 
 ## Note of 2026-12-08: Downey (2016), read
 
-Downey's PhD thesis, [LIT-tmpdgpmu](../literature.d/LIT-tmpdgpmu.md), Chapter Four read in [NOTE-tmpglxer](../notes.d/NOTE-tmpglxer.md) (the
-neighbour of [LIT-3746](../literature.d/LIT-3746.md), Unfetched); account [THEORY-tmp7o4p0](../theory.d/THEORY-tmp7o4p0.md). **Background,
+Downey's PhD thesis, [LIT-3840](../literature.d/LIT-3840.md), Chapter Four read in [NOTE-2496](../notes.d/NOTE-2496.md) (the
+neighbour of [LIT-3746](../literature.d/LIT-3746.md), Unfetched); account [THEORY-2591](../theory.d/THEORY-2591.md). **Background,
 no relation; none of the defeated_if conditions is met.** Downey reads two
 interventions as showing constitution: Gazzaniga's head restraint, which
-stopped split-brain monkeys' cross-cueing (thesis p. 129, [LIT-tmp2qhyt](../literature.d/LIT-tmp2qhyt.md)),
+stopped split-brain monkeys' cross-cueing (thesis p. 129, [LIT-3825](../literature.d/LIT-3825.md)),
 and laboratory controls in general, which block the skill and act as "a
 second (temporary) split-brain procedure" (p. 143). From them, and from
 the skill's becoming automatic, he concludes that the cues "should

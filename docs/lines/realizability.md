@@ -18,7 +18,7 @@ what a constrained system can realize, reach, tell apart and become under comput
 | QUESTION | 47 | 0 | 0 | 0 | 47 |
 | TERM | 6 | 5 | 0 | 0 | 11 |
 | CASE | 24 | 20 | 0 | 0 | 44 |
-| ARG | 4 | 15 | 0 | 0 | 19 |
+| ARG | 4 | 16 | 0 | 0 | 20 |
 | LEAD | 26 | 0 | 0 | 0 | 26 |
 
 ## Open questions
@@ -348,6 +348,8 @@ through it.
 - [THEORY-2525](../../record/theory.d/THEORY-2525.md) — With a suitable tokenizer even a unigram model over tokens comes near the optimal loss on Markov data that transformers fail to learn from characters *(Proposed)* ← [CLAIM-761](../../record/claims.d/CLAIM-761.md)
 - [THEORY-2540](../../record/theory.d/THEORY-2540.md) — A program learner that alternates solving tasks with compressing its solutions into a library grows a language in which later tasks are easier to solve *(Proposed)* ← [CLAIM-761](../../record/claims.d/CLAIM-761.md)
 - [THEORY-2573](../../record/theory.d/THEORY-2573.md) — Groups bound by their own precedent are minimal agents *(Proposed)* ← [QUESTION-602](../../record/questions.d/QUESTION-602.md)
+- [THEORY-2618](../../record/theory.d/THEORY-2618.md) — Gene circuits make an active material's motor supply a programmed internal variable *(Proposed)* ← [CLAIM-566](../../record/claims.d/CLAIM-566.md)
+- [THEORY-2635](../../record/theory.d/THEORY-2635.md) — Opportunities are a commons; institutions govern them only by allocating their specification *(Proposed)* ← [ARG-295](../../record/arguments.d/ARG-295.md)
 - [LIT-582](../../record/literature.d/LIT-582.md) — Biological organisation as closure of constraints *(Active)* ← [CLAIM-478](../../record/claims.d/CLAIM-478.md)
 - [LIT-905](../../record/literature.d/LIT-905.md) — The Architecture of Complexity *(Active)* ← [CLAIM-478](../../record/claims.d/CLAIM-478.md)
 
@@ -685,6 +687,7 @@ lines.
 - [ARG-222](../../record/arguments.d/ARG-222.md), Proposed, 0 rest on it: Coverage model → diversity tracks richness [rests_on [CLAIM-1042](../../record/claims.d/CLAIM-1042.md); uses [TERM-158](../../record/terms.d/TERM-158.md); concludes [CLAIM-1038](../../record/claims.d/CLAIM-1038.md)] (also: readiness)
 - [ARG-226](../../record/arguments.d/ARG-226.md), Proposed, 0 rest on it: Zollman → diversity tracks richness [grounds [THEORY-148](../../record/theory.d/THEORY-148.md); uses [TERM-158](../../record/terms.d/TERM-158.md); concludes [CLAIM-1038](../../record/claims.d/CLAIM-1038.md)] (also: distributed-agency)
 - [ARG-227](../../record/arguments.d/ARG-227.md), Proposed, 0 rest on it: Three learners → no scalar learning optimum [rests_on [CLAIM-1197](../../record/claims.d/CLAIM-1197.md); concludes [CLAIM-1036](../../record/claims.d/CLAIM-1036.md), [CLAIM-1130](../../record/claims.d/CLAIM-1130.md)] (also: learned-structure, learning-and-inquiry)
+- [ARG-295](../../record/arguments.d/ARG-295.md), Proposed, 0 rest on it: Werner and Hardt's account of opportunities as a commons, as evidence, shows that untried possibility is governed indirectly, through who may specify it, not left ungoverned [grounds [THEORY-2635](../../record/theory.d/THEORY-2635.md); concludes [CLAIM-1173](../../record/claims.d/CLAIM-1173.md)] (also: governing-possibility)
 
 ### LEAD
 

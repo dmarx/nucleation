@@ -85,7 +85,7 @@ Proposed, in A's voice.
 
 ## Note of 2026-12-08: Werner and Hardt (2026), read
 
-[LIT-3726](../literature.d/LIT-3726.md) ([NOTE-tmpljsb7](../notes.d/NOTE-tmpljsb7.md), [THEORY-tmpyddfn](../theory.d/THEORY-tmpyddfn.md)). A parallel, not evidence: the
+[LIT-3726](../literature.d/LIT-3726.md) ([NOTE-2507](../notes.d/NOTE-2507.md), [THEORY-2635](../theory.d/THEORY-2635.md)). A parallel, not evidence: the
 paper's institutions reach untried possibilities through "a subset
 dedicated to problem-solution specification, thus constraining the
 capability for reaching beyond the existing realizations" (p. 14), as

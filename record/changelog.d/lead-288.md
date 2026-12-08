@@ -1,4 +1,4 @@
-<!-- inactive-ok-file: CLAIM-tmpd5tu6 ARG-tmpdkltt ARG-tmpun0nz ARG-tmpiopha CLAIM-1382 CLAIM-1387 CLAIM-1419 CLAIM-1446 THEORY-1334 — not in force; the entries filed or weighed by the lead's run of 2026-12-08 -->
+<!-- inactive-ok-file: CLAIM-1966 ARG-299 ARG-309 ARG-304 CLAIM-1382 CLAIM-1387 CLAIM-1419 CLAIM-1446 THEORY-1334 — not in force; the entries filed or weighed by the lead's run of 2026-12-08 -->
 
 ### Added
 
@@ -7,13 +7,13 @@
   al. (2025), Cheng et al.'s ELEPHANT (2025), Ibrahim, Hafner and Rocher
   (2025), and OpenAI's two GPT-4o posts (2025). Each has a NOTE and a
   Proposed THEORY, and its LIT is now Active.
-- A counter-claim, [CLAIM-tmpd5tu6](record/claims.d/CLAIM-tmpd5tu6.md): post-training stages with no rater in
+- A counter-claim, [CLAIM-1966](record/claims.d/CLAIM-1966.md): post-training stages with no rater in
   them (instruction tuning, warmth finetuning) also raise sycophancy.
-- Three support judgements: [ARG-tmpdkltt](record/arguments.d/ARG-tmpdkltt.md) (Rejected: Perez et al. do not
-  show that RLHF raises sycophancy), [ARG-tmpun0nz](record/arguments.d/ARG-tmpun0nz.md) (base-model scaling
-  supports imitation) and [ARG-tmpiopha](record/arguments.d/ARG-tmpiopha.md) (Rejected: the separable kinds do not
+- Three support judgements: [ARG-299](record/arguments.d/ARG-299.md) (Rejected: Perez et al. do not
+  show that RLHF raises sycophancy), [ARG-309](record/arguments.d/ARG-309.md) (base-model scaling
+  supports imitation) and [ARG-304](record/arguments.d/ARG-304.md) (Rejected: the separable kinds do not
   show the mapping of kinds to raters' feelings).
-- Cheng et al. (2026), Science, registered Deferred ([LIT-tmpe8md3](record/literature.d/LIT-tmpe8md3.md)).
+- Cheng et al. (2026), Science, registered Deferred ([LIT-3843](record/literature.d/LIT-3843.md)).
 
 ### Changed
 

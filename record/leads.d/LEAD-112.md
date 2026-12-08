@@ -94,17 +94,17 @@ On branch claude/lead-112-readings (progress in
 scratch/studies/lead-112/PROGRESS.md):
 
 - Read and filed four registered works: Phillips 2021 ([LIT-3097](../literature.d/LIT-3097.md),
-  [NOTE-tmpc057s](../notes.d/NOTE-tmpc057s.md), [THEORY-tmp8d1h7](../theory.d/THEORY-tmp8d1h7.md)), Overgaard et al. 2008 ([LIT-3093](../literature.d/LIT-3093.md),
-  [NOTE-tmp8bz6h](../notes.d/NOTE-tmp8bz6h.md), [THEORY-tmplsac6](../theory.d/THEORY-tmplsac6.md)), Canales-Johnson et al. 2023 ([LIT-3092](../literature.d/LIT-3092.md),
-  [NOTE-tmpvrlfx](../notes.d/NOTE-tmpvrlfx.md), [THEORY-tmpdr1tu](../theory.d/THEORY-tmpdr1tu.md)) and Bayne et al. 2024 ([LIT-3096](../literature.d/LIT-3096.md),
-  [NOTE-tmpm4hxc](../notes.d/NOTE-tmpm4hxc.md), [THEORY-tmpbt723](../theory.d/THEORY-tmpbt723.md)); each LIT now Active.
+  [NOTE-2488](../notes.d/NOTE-2488.md), [THEORY-2594](../theory.d/THEORY-2594.md)), Overgaard et al. 2008 ([LIT-3093](../literature.d/LIT-3093.md),
+  [NOTE-2483](../notes.d/NOTE-2483.md), [THEORY-2610](../theory.d/THEORY-2610.md)), Canales-Johnson et al. 2023 ([LIT-3092](../literature.d/LIT-3092.md),
+  [NOTE-2531](../notes.d/NOTE-2531.md), [THEORY-2602](../theory.d/THEORY-2602.md)) and Bayne et al. 2024 ([LIT-3096](../literature.d/LIT-3096.md),
+  [NOTE-2509](../notes.d/NOTE-2509.md), [THEORY-2599](../theory.d/THEORY-2599.md)); each LIT now Active.
 - Could not fetch Lau and Passingham 2006 ([LIT-3088](../literature.d/LIT-3088.md): Europe PMC 503 and
   500, efetch front matter only, PNAS behind a Cloudflare challenge) or
   Dwarakanath et al. ([LIT-3090](../literature.d/LIT-3090.md): bioRxiv full text behind a Cloudflare
   challenge, one try); both now Unfetched.
 - Registered three works Phillips quotes or the record relies on through
-  him, Deferred: [LIT-tmp6nwt0](../literature.d/LIT-tmp6nwt0.md), [LIT-tmp6eldj](../literature.d/LIT-tmp6eldj.md), [LIT-tmp90k2a](../literature.d/LIT-tmp90k2a.md).
-- [ARG-tmpbbaxq](../arguments.d/ARG-tmpbbaxq.md): the four readings support [CLAIM-643](../claims.d/CLAIM-643.md), kind by kind. Dated
+  him, Deferred: [LIT-3833](../literature.d/LIT-3833.md), [LIT-3832](../literature.d/LIT-3832.md), [LIT-3835](../literature.d/LIT-3835.md).
+- [ARG-296](../arguments.d/ARG-296.md): the four readings support [CLAIM-643](../claims.d/CLAIM-643.md), kind by kind. Dated
   notes on [QUESTION-048](../questions.d/QUESTION-048.md), [QUESTION-061](../questions.d/QUESTION-061.md), [CLAIM-003](../claims.d/CLAIM-003.md), [CLAIM-039](../claims.d/CLAIM-039.md), [CLAIM-643](../claims.d/CLAIM-643.md),
   [CLAIM-411](../claims.d/CLAIM-411.md), [CLAIM-1418](../claims.d/CLAIM-1418.md), [THEORY-091](../theory.d/THEORY-091.md), [THEORY-094](../theory.d/THEORY-094.md) and [THEORY-298](../theory.d/THEORY-298.md).
 

@@ -178,6 +178,8 @@ through it.
 - [THEORY-2457](../../record/theory.d/THEORY-2457.md) — ADHD is a deficit of behavioural inhibition that impairs the executive functions through which behaviour is organized across time *(Proposed)* ← [CLAIM-1779](../../record/claims.d/CLAIM-1779.md)
 - [THEORY-2561](../../record/theory.d/THEORY-2561.md) — AI is selected for task performance and human utility, not for its own persistence, so organism-like drives do not arise by default *(Proposed)* ← [CLAIM-1398](../../record/claims.d/CLAIM-1398.md)
 - [THEORY-2567](../../record/theory.d/THEORY-2567.md) — Group agents are operationally closed, precarious systems *(Proposed)* ← [CLAIM-418](../../record/claims.d/CLAIM-418.md)
+- [THEORY-2582](../../record/theory.d/THEORY-2582.md) — Vulnerability to another's choices grounds that agent's obligation to protect *(Proposed)* ← [CLAIM-671](../../record/claims.d/CLAIM-671.md)
+- [THEORY-2624](../../record/theory.d/THEORY-2624.md) — Team reasoning changes the subject of intention *(Proposed)* ← [CLAIM-418](../../record/claims.d/CLAIM-418.md)
 - [LIT-1458](../../record/literature.d/LIT-1458.md) — Levels of valence *(Active)* ← [CLAIM-437](../../record/claims.d/CLAIM-437.md)
 - [LIT-1468](../../record/literature.d/LIT-1468.md) — Deeply Felt Affect: The Emergence of Valence in Deep Active Inference *(Active)* ← [CLAIM-438](../../record/claims.d/CLAIM-438.md)
 - [LIT-3511](../../record/literature.d/LIT-3511.md) — The experience of effort in ADHD: a scoping review *(Deferred)* ← [CLAIM-1769](../../record/claims.d/CLAIM-1769.md)
@@ -188,7 +190,6 @@ through it.
 Signals for reading, not verdicts. Relations are counted both ways; links
 to the readings count as inside.
 
-- [CLAIM-418](../../record/claims.d/CLAIM-418.md): 1 relation(s) inside, 30 outside; also on distributed-agency, organization-of-perspective: A perspective does not make an agent
 - [CLAIM-357](../../record/claims.d/CLAIM-357.md): 1 relation(s) inside, 27 outside; also on distributed-agency, will-organization: Frustration residual and regret are not thwarting
 - [CLAIM-615](../../record/claims.d/CLAIM-615.md): 0 relation(s) inside, 22 outside; also on distributed-agency, realizability: Identity is carried by causal transmission
 - [CLAIM-1561](../../record/claims.d/CLAIM-1561.md): 1 relation(s) inside, 19 outside; also on self-correction, readiness, distributed-agency, will-organization: Suppressing what members say can end in losing what they can know, which lifting the suppression does not restore
@@ -355,4 +356,5 @@ whether or not they carry the work.
 - [ARG-265](../../record/arguments.d/ARG-265.md), Rejected, concludes [CLAIM-1443](../../record/claims.d/CLAIM-1443.md): Six failure cases, by generalization, show that optimization's pathology is eroded evaluation
 - [ARG-273](../../record/arguments.d/ARG-273.md), Rejected, concludes [CLAIM-1491](../../record/claims.d/CLAIM-1491.md): The softmax pursuit model, by formal application, separates feedback strength from its authority
 - [ARG-275](../../record/arguments.d/ARG-275.md), Rejected, concludes [CLAIM-1561](../../record/claims.d/CLAIM-1561.md): The exchange's recursive voice model, by formal application, shows voice recovering slowly after reform
+- [ARG-293](../../record/arguments.d/ARG-293.md), Rejected, concludes [CLAIM-418](../../record/claims.d/CLAIM-418.md): Hurley's case for rational participation without collective agency, as a source, shows that a perspective does not make an agent
 

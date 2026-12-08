@@ -31,7 +31,7 @@ summary: >-
   (Claude, in this session); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: THEORY-tmp3qprc THEORY-tmpuhn33 THEORY-tmpqvkna THEORY-tmpmgdt6 CLAIM-tmp02pi0 — Proposed; the readings and claim filed by the readings run of 2026-12-08 -->
+<!-- inactive-ok-file: THEORY-2582 THEORY-2627 THEORY-2620 THEORY-2613 CLAIM-1963 — Proposed; the readings and claim filed by the readings run of 2026-12-08 -->
 
 # LEAD-395: Read the literature on vulnerability-based obligation and on reasonable reliance, assurance and legitimate expectations, for the ground of an owed reliance
 
@@ -63,12 +63,12 @@ What was done, in the lead's order:
 - **Goodin's article** ([LIT-2535](../literature.d/LIT-2535.md)): tried again, still no lawful copy; the
   1988 restatement's course copy now needs a login. The book ([LIT-2531](../literature.d/LIT-2531.md)) was
   not in scope (no whole books) but its route was checked with the
-  article's. A neighbour was read instead: Adobor 2022 ([THEORY-tmp3qprc](../theory.d/THEORY-tmp3qprc.md)).
+  article's. A neighbour was read instead: Adobor 2022 ([THEORY-2582](../theory.d/THEORY-2582.md)).
 - **Registered and read**, as the works on reliance, assurance and
   legitimate expectations the lead calls for: Brown 2017
-  ([THEORY-tmpuhn33](../theory.d/THEORY-tmpuhn33.md)), Colla 2017 ([THEORY-tmpqvkna](../theory.d/THEORY-tmpqvkna.md)), Faggion 2025
-  ([THEORY-tmpmgdt6](../theory.d/THEORY-tmpmgdt6.md)), and Adobor 2022 above.
-- **Filed**: [CLAIM-tmp02pi0](../claims.d/CLAIM-tmp02pi0.md), the assistant's answer in part to
+  ([THEORY-2627](../theory.d/THEORY-2627.md)), Colla 2017 ([THEORY-2620](../theory.d/THEORY-2620.md)), Faggion 2025
+  ([THEORY-2613](../theory.d/THEORY-2613.md)), and Adobor 2022 above.
+- **Filed**: [CLAIM-1963](../claims.d/CLAIM-1963.md), the assistant's answer in part to
   [QUESTION-538](../questions.d/QUESTION-538.md), and dated notes on [QUESTION-538](../questions.d/QUESTION-538.md), [CLAIM-1212](../claims.d/CLAIM-1212.md), [CLAIM-671](../claims.d/CLAIM-671.md),
   [CLAIM-690](../claims.d/CLAIM-690.md) and [CLAIM-713](../claims.d/CLAIM-713.md).
 

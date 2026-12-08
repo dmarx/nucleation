@@ -57,7 +57,7 @@ as LITs, and follow the read-and-file skill's step 5 on lawful copies.
 
 ## Note of 2026-12-08: Werner and Hardt (2026), read
 
-[LIT-3726](../literature.d/LIT-3726.md), read in full in [NOTE-tmpljsb7](../notes.d/NOTE-tmpljsb7.md) (account [THEORY-tmpyddfn](../theory.d/THEORY-tmpyddfn.md)), partly
+[LIT-3726](../literature.d/LIT-3726.md), read in full in [NOTE-2507](../notes.d/NOTE-2507.md) (account [THEORY-2635](../theory.d/THEORY-2635.md)), partly
 answers item 3. It draws its domain of opportunity after Kauffman's
 adjacent possible but against "one set of adjacent possibilities
 determined by ‘what actually exists,’" and holds that "there is a plurality of

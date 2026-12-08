@@ -293,8 +293,8 @@ A9 §14 proposes as new "Successful interventions can create epistemic dependenc
 
 ## Note of 2026-12-08: [LEAD-047](../leads.d/LEAD-047.md)'s readings of three nearest designs
 
-[LEAD-047](../leads.d/LEAD-047.md)'s readings of 2026-12-08 (Korn et al., [NOTE-tmp7aw1i](../notes.d/NOTE-tmp7aw1i.md); Pittig &
-Wong, [NOTE-tmpq1qj8](../notes.d/NOTE-tmpq1qj8.md); Vervliet & Indekeu, [NOTE-tmptfhv1](../notes.d/NOTE-tmptfhv1.md)) bear on this
+[LEAD-047](../leads.d/LEAD-047.md)'s readings of 2026-12-08 (Korn et al., [NOTE-2478](../notes.d/NOTE-2478.md); Pittig &
+Wong, [NOTE-2518](../notes.d/NOTE-2518.md); Vervliet & Indekeu, [NOTE-2529](../notes.d/NOTE-2529.md)) bear on this
 claim only through its individual-level premise [CLAIM-446](CLAIM-446.md), whose notes of
 that date give each. Pittig & Wong show the mechanism this claim names
 for a person in its plainest form: avoidance left alone kept the threat

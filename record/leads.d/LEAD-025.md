@@ -90,7 +90,7 @@ filed, each asked the lead's question: does the work contain an episode in
 which support was withdrawn, and what happened to the supported process?
 
 - **Koseska, Volkov and Kurths (2013)** ([LIT-2234](../literature.d/LIT-2234.md), Deferred to Active;
-  [NOTE-tmpcg4ae](../notes.d/NOTE-tmpcg4ae.md), Skimmed; [THEORY-tmpwicv1](../theory.d/THEORY-tmpwicv1.md), Proposed). No withdrawal
+  [NOTE-2490](../notes.d/NOTE-2490.md), Skimmed; [THEORY-2630](../theory.d/THEORY-2630.md), Proposed). No withdrawal
   episode: the review's results are bifurcation diagrams in a coupling
   strength, never switched off in time. It confirms the amplitude-death
   and oscillation-death distinction the record cites it for, and that the
@@ -98,14 +98,14 @@ which support was withdrawn, and what happened to the supported process?
   queried (Saxena, Prasad and Ramaswamy) is corrected to Koseska, Volkov
   and Kurths.
 - **Righetti, Buchli and Ijspeert (2006)** ([LIT-2237](../literature.d/LIT-2237.md), Deferred to Active;
-  [NOTE-tmpz0h7w](../notes.d/NOTE-tmpz0h7w.md), Read; [THEORY-tmp2von5](../theory.d/THEORY-tmp2von5.md), Proposed). A withdrawal is
+  [NOTE-2538](../notes.d/NOTE-2538.md), Read; [THEORY-2580](../theory.d/THEORY-2580.md), Proposed). A withdrawal is
   described but not run: the adaptive oscillator keeps its learned
   frequency "even if the input signal disappears", which follows from the
   rule (nothing moves the frequency when the input is zero) and is not
   shown by a simulation. A limit case for the lead's claims: the supported
   unit did all the work throughout, and the learned change has no decay.
 - **Silverman et al. (2026)** ([LIT-2233](../literature.d/LIT-2233.md), Deferred to Active;
-  [NOTE-tmpi0v6j](../notes.d/NOTE-tmpi0v6j.md), Read; [THEORY-tmpqa4cr](../theory.d/THEORY-tmpqa4cr.md), Proposed). The nearest thing to
+  [NOTE-2499](../notes.d/NOTE-2499.md), Read; [THEORY-2618](../theory.d/THEORY-2618.md), Proposed). The nearest thing to
   a withdrawal episode the run found, though unplanned: a batch reaction's
   gene expression stops at ~6 h as shared resources deplete, and the active
   flow persists ~4 h longer on a supplied energy stock it cannot renew.

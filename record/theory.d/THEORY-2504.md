@@ -81,15 +81,15 @@ constraint acting without being consumed is not the same notion, and
 [QUESTION-580](../questions.d/QUESTION-580.md) turns on that difference.
 
 ## Note of 2026-12-08: Deshpande and Gopalkrishnan, read
-<!-- inactive-ok-block: THEORY-tmpq73w6 CLAIM-tmpq6a70 — Proposed or new; the account that corrects this one, and the claim that applies it -->
+<!-- inactive-ok-block: THEORY-2617 CLAIM-1969 — Proposed or new; the account that corrects this one, and the claim that applies it -->
 
-Read from arXiv v4 ([NOTE-tmp20goq](../notes.d/NOTE-tmp20goq.md)). The account needs correcting, and
-[THEORY-tmpq73w6](THEORY-tmpq73w6.md) `corrects` it. The paper proves that a minimal critical
+Read from arXiv v4 ([NOTE-2468](../notes.d/NOTE-2468.md)). The account needs correcting, and
+[THEORY-2617](THEORY-2617.md) `corrects` it. The paper proves that a minimal critical
 siphon is drainable or self-replicable, and that a network with no drainable
 siphon is persistent; the sets that can go extinct together are drainable
 siphons, and autocatalytic (self-replicable) only in consistent networks,
 weakly reversible ones among them. So the title holds for consistent
 networks, and "no autocatalytic siphon" should read "no drainable siphon".
 The bearing on [CLAIM-516](../claims.d/CLAIM-516.md) does not fit its acyclic case, whose extinction
-sets are drained and not self-replicable ([CLAIM-tmpq6a70](../claims.d/CLAIM-tmpq6a70.md)). The
+sets are drained and not self-replicable ([CLAIM-1969](../claims.d/CLAIM-1969.md)). The
 `promote_when` is not met as written.

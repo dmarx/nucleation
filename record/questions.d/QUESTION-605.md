@@ -62,8 +62,8 @@ relation written. The wording is the reader's (Claude, in this session).
 
 ## Note of 2026-12-08: Hurley (2008), read
 
-[LIT-3757](../literature.d/LIT-3757.md), read in [NOTE-tmp0bcji](../notes.d/NOTE-tmp0bcji.md) (the target article; the commentaries were
-not read), filed as [THEORY-tmpbme1p](../theory.d/THEORY-tmpbme1p.md), which `bears_on` this question.
+[LIT-3757](../literature.d/LIT-3757.md), read in [NOTE-2466](../notes.d/NOTE-2466.md) (the target article; the commentaries were
+not read), filed as [THEORY-2598](../theory.d/THEORY-2598.md), which `bears_on` this question.
 **Qualifies it**, as evidence on both readings. The constitutive reading:
 the shared circuits model is a worked "how possibly" case, in which
 understanding another's action is one's own control circuits run in
@@ -86,7 +86,7 @@ question, about action understanding. The question is unchanged. The wording is 
 
 ## Note of 2026-12-08: Hurley (2003), read
 
-Background. [LIT-3763](../literature.d/LIT-3763.md) ([NOTE-tmp9nzcv](../notes.d/NOTE-tmp9nzcv.md)) ties the formation of collective
+Background. [LIT-3763](../literature.d/LIT-3763.md) ([NOTE-2484](../notes.d/NOTE-2484.md)) ties the formation of collective
 units of agency to mind-reading: since "cooperation must be conditioned on
 the methods of choice, not the choices, of others", "Collective action
 would require mindreading, not just smart behavior-reading" (p. 165). It

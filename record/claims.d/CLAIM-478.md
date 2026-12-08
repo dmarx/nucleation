@@ -105,7 +105,7 @@ summary: >-
 bears_on:
 - QUESTION-391
 ---
-<!-- inactive-ok-file: THEORY-tmpqa4cr — Proposed; the readings filed by the lead's run of 2026-12-08, cited in its dated note -->
+<!-- inactive-ok-file: THEORY-2618 — Proposed; the readings filed by the lead's run of 2026-12-08, cited in its dated note -->
 <!-- inactive-ok-file: THEORY-2291 THEORY-2300 THEORY-2301 THEORY-2292 THEORY-2298 THEORY-2279 — Proposed; readings of LEAD-094's batch, 2026-11-22 -->
 <!-- inactive-ok-file: CLAIM-1058 CLAIM-1088 THEORY-2276 ARG-220 — Proposed or new; the reading of Ott and Antonsen for LEAD-094 and the verdict filed from it -->
 <!-- inactive-ok-file: THEORY-2199 — Proposed or Skimmed; the reading of Toner and Tu (1998), 2026-11-22 -->
@@ -733,7 +733,7 @@ Added `grounds: THEORY-2408`, an expected reading filed at the owner's direction
 
 ## Note of 2026-12-08: the gene-driven active-matter platform A offered, read
 
-Silverman et al. (2026) ([LIT-2233](../literature.d/LIT-2233.md), read in full; [THEORY-tmpqa4cr](../theory.d/THEORY-tmpqa4cr.md)),
+Silverman et al. (2026) ([LIT-2233](../literature.d/LIT-2233.md), read in full; [THEORY-2618](../theory.d/THEORY-2618.md)),
 which A offered at A20 section 7 of the exchange "Individuation,
 Possibility, and Disposition" as a platform where control parameters become
 internal variables, was read in the transient-support lead's run

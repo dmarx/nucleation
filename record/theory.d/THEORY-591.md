@@ -139,7 +139,7 @@ either way.
 
 ## Note of 2026-12-08: Gallagher (2013), read
 
-[LIT-3761](../literature.d/LIT-3761.md), read in [NOTE-tmp2ufur](../notes.d/NOTE-tmp2ufur.md) (account [THEORY-tmpy34d4](THEORY-tmpy34d4.md)). **A contrast, not
+[LIT-3761](../literature.d/LIT-3761.md), read in [NOTE-2470](../notes.d/NOTE-2470.md) (account [THEORY-2633](THEORY-2633.md)). **A contrast, not
 a rival.** Gallagher answers the non-derived-content mark by setting the
 question aside: it "is just not the right question" (manuscript p. 12), and
 "Cognition is not about content (whether non-derived or derived) being

@@ -58,7 +58,7 @@ summary: >-
   owner's. The qualification is A's, tied to the record by the reader;
   the wording is A's; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: THEORY-tmpwicv1 THEORY-tmp2von5 — Proposed; the readings filed by the lead's run of 2026-12-08, cited in its dated note -->
+<!-- inactive-ok-file: THEORY-2630 THEORY-2580 — Proposed; the readings filed by the lead's run of 2026-12-08, cited in its dated note -->
 <!-- inactive-ok-file: CLAIM-163 — Superseded; cited as the earlier objection this claim is distinguished from -->
 <!-- inactive-ok-file: ARG-016 — Proposed; cited as the argument that superseded CLAIM-163 -->
 <!-- inactive-ok-file: CLAIM-618 — filed from the same exchange, Proposed -->
@@ -123,13 +123,13 @@ transient-support lead's run ([LEAD-025](../leads.d/LEAD-025.md)), each a parall
 claim's framing without testing it.
 
 - **Koseska, Volkov and Kurths (2013)** ([LIT-2234](../literature.d/LIT-2234.md), read in part;
-  [THEORY-tmpwicv1](../theory.d/THEORY-tmpwicv1.md)): coupling that quenches oscillation is a control held
+  [THEORY-2630](../theory.d/THEORY-2630.md)): coupling that quenches oscillation is a control held
   by the relation, not by either unit, which fits the claim's driven and
   suppressed oscillator. The review frames amplitude death as
   "stabilization control" and says nothing of legitimacy, as the claim
   holds a drive fixes where control lies, not whether it is legitimate.
 - **Righetti, Buchli and Ijspeert (2006)** ([LIT-2237](../literature.d/LIT-2237.md), read;
-  [THEORY-tmp2von5](../theory.d/THEORY-tmp2von5.md)): external forcing for support and dependence, and
+  [THEORY-2580](../theory.d/THEORY-2580.md)): external forcing for support and dependence, and
   entrainment against learning as the route by which forcing leaves a
   lasting change, which is the claim's individuation transition.
 - **Silverman et al. (2026)** ([LIT-2233](../literature.d/LIT-2233.md), read): a material whose activity

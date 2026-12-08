@@ -134,7 +134,7 @@ survey.
 ## Note of 2026-12-08: Dwork et al. (2015), the STOC and NeurIPS companion papers, read
 
 A parallel, no edge. [LEAD-362](../leads.d/LEAD-362.md) asked what [THEORY-318](../theory.d/THEORY-318.md) implies for this
-claim. Thresholdout's guarantee ([CLAIM-tmpoc5ie](CLAIM-tmpoc5ie.md)) is a statement about the
+claim. Thresholdout's guarantee ([CLAIM-1968](CLAIM-1968.md)) is a statement about the
 distribution the holdout is drawn from: a holdout drawn from P′ ≠ P
 certifies answers about P′, however well it is protected and however
 little is disclosed from it. The theorem thus makes formal this claim's

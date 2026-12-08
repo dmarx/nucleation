@@ -153,8 +153,8 @@ out otherwise is only each case's verdict, and these are informal.
 ## Note of 2026-12-08: García-Godínez (2024), read
 
 A contrast on what individuates the group; no relation. García-Godínez
-(2024), [LIT-3736](../literature.d/LIT-3736.md), read in full in [NOTE-tmpibl46](../notes.d/NOTE-tmpibl46.md), his account
-[THEORY-tmp7rpxu](THEORY-tmp7rpxu.md), individuates an institutional group by its formal
+(2024), [LIT-3736](../literature.d/LIT-3736.md), read in full in [NOTE-2500](../notes.d/NOTE-2500.md), his account
+[THEORY-2592](THEORY-2592.md), individuates an institutional group by its formal
 structure, "formal roles associated to deontic powers" entered by
 "formal processes (e.g. elections, appointments)" (p. 14), and says
 nothing of closure or precariousness. The nearest he comes is

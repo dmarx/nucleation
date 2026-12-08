@@ -18,7 +18,7 @@ what could show that a system, organized, non-biological or without a cortex, ha
 | QUESTION | 11 | 0 | 0 | 0 | 11 |
 | TERM | 2 | 1 | 0 | 0 | 3 |
 | CASE | 3 | 3 | 0 | 0 | 6 |
-| ARG | 0 | 1 | 1 | 0 | 2 |
+| ARG | 0 | 2 | 1 | 0 | 3 |
 | LEAD | 4 | 0 | 0 | 0 | 4 |
 
 ## Open questions
@@ -67,6 +67,10 @@ through it.
 - [THEORY-298](../../record/theory.d/THEORY-298.md) — Report can't test posterior sufficiency *(Proposed)* ← [CLAIM-643](../../record/claims.d/CLAIM-643.md), [QUESTION-048](../../record/questions.d/QUESTION-048.md), [CASE-107](../../record/cases.d/CASE-107.md)
 - [THEORY-865](../../record/theory.d/THEORY-865.md) — Verbalizable directions carry verbal report *(Active)* ← [CLAIM-1418](../../record/claims.d/CLAIM-1418.md), [QUESTION-048](../../record/questions.d/QUESTION-048.md), [LEAD-290](../../record/leads.d/LEAD-290.md)
 - [THEORY-1299](../../record/theory.d/THEORY-1299.md) — Pure awareness models tonic alertness, selflessly *(Proposed)* ← [QUESTION-048](../../record/questions.d/QUESTION-048.md), [QUESTION-254](../../record/questions.d/QUESTION-254.md), [QUESTION-368](../../record/questions.d/QUESTION-368.md)
+- [THEORY-2594](../../record/theory.d/THEORY-2594.md) — Blindsight is degraded conscious vision *(Proposed)* ← [CLAIM-643](../../record/claims.d/CLAIM-643.md), [QUESTION-048](../../record/questions.d/QUESTION-048.md), [ARG-296](../../record/arguments.d/ARG-296.md)
+- [THEORY-2599](../../record/theory.d/THEORY-2599.md) — Tests for consciousness are validated by bootstrapping from report *(Proposed)* ← [CLAIM-643](../../record/claims.d/CLAIM-643.md), [QUESTION-048](../../record/questions.d/QUESTION-048.md), [ARG-296](../../record/arguments.d/ARG-296.md)
+- [THEORY-2602](../../record/theory.d/THEORY-2602.md) — Feedback information tracks bistable percepts without report *(Proposed)* ← [CLAIM-643](../../record/claims.d/CLAIM-643.md), [QUESTION-048](../../record/questions.d/QUESTION-048.md), [ARG-296](../../record/arguments.d/ARG-296.md)
+- [THEORY-2610](../../record/theory.d/THEORY-2610.md) — Graded report restores the link between awareness and accuracy in blindsight *(Proposed)* ← [CLAIM-643](../../record/claims.d/CLAIM-643.md), [QUESTION-048](../../record/questions.d/QUESTION-048.md), [ARG-296](../../record/arguments.d/ARG-296.md)
 - [THEORY-023](../../record/theory.d/THEORY-023.md) — Evidence cannot settle AI consciousness *(Proposed)* ← [CLAIM-643](../../record/claims.d/CLAIM-643.md), [QUESTION-048](../../record/questions.d/QUESTION-048.md)
 - [THEORY-043](../../record/theory.d/THEORY-043.md) — Nested-agent minds split on unprincipled criteria *(Proposed)* ← [QUESTION-046](../../record/questions.d/QUESTION-046.md), [CASE-350](../../record/cases.d/CASE-350.md)
 - [THEORY-063](../../record/theory.d/THEORY-063.md) — Unity of experience needs no self-model *(Proposed)* ← [QUESTION-046](../../record/questions.d/QUESTION-046.md), [CASE-350](../../record/cases.d/CASE-350.md)
@@ -111,6 +115,9 @@ through it.
 - [THEORY-2227](../../record/theory.d/THEORY-2227.md) — Frontoparietal rivalry activity tracks report *(Proposed)* ← [QUESTION-048](../../record/questions.d/QUESTION-048.md)
 - [THEORY-2228](../../record/theory.d/THEORY-2228.md) — Prefrontal cortex tracks no-report rivalry *(Proposed)* ← [QUESTION-048](../../record/questions.d/QUESTION-048.md)
 - [THEORY-2229](../../record/theory.d/THEORY-2229.md) — Split-brain splits perception, not responses *(Proposed)* ← [QUESTION-048](../../record/questions.d/QUESTION-048.md)
+- [THEORY-2589](../../record/theory.d/THEORY-2589.md) — Which modality or quality an experience has follows the sensorimotor pattern its neural activity takes part in, not the cortical area active *(Proposed)* ← [QUESTION-254](../../record/questions.d/QUESTION-254.md)
+- [THEORY-2591](../../record/theory.d/THEORY-2591.md) — Split-brain patients learn to unify perception through body and world *(Proposed)* ← [QUESTION-254](../../record/questions.d/QUESTION-254.md)
+- [THEORY-2626](../../record/theory.d/THEORY-2626.md) — Hurley (1994) holds that whether conscious states are co-conscious cannot be settled from the contents of consciousness alone *(Proposed)* ← [QUESTION-254](../../record/questions.d/QUESTION-254.md)
 - [LIT-1451](../../record/literature.d/LIT-1451.md) — Emotions are emergent processes: they require a dynamic computational architecture *(Active)* ← [CLAIM-439](../../record/claims.d/CLAIM-439.md)
 - [LIT-1452](../../record/literature.d/LIT-1452.md) — Conscious emotional experience emerges as a function of multilevel, appraisal-driven response synchronization *(Active)* ← [CLAIM-439](../../record/claims.d/CLAIM-439.md)
 - [LIT-1468](../../record/literature.d/LIT-1468.md) — Deeply Felt Affect: The Emergence of Valence in Deep Active Inference *(Active)* ← [CLAIM-439](../../record/claims.d/CLAIM-439.md)
@@ -191,6 +198,7 @@ lines.
 
 - [ARG-018](../../record/arguments.d/ARG-018.md), Rejected, 0 rest on it: Illusions, reappraisal → experience interpreted [grounds [THEORY-056](../../record/theory.d/THEORY-056.md), [THEORY-680](../../record/theory.d/THEORY-680.md), [THEORY-766](../../record/theory.d/THEORY-766.md), [THEORY-767](../../record/theory.d/THEORY-767.md); concludes [CLAIM-412](../../record/claims.d/CLAIM-412.md)]
 - [ARG-271](../../record/arguments.d/ARG-271.md), Proposed, 0 rest on it: The reflex, by analogy, shows affective communication needs no experience only with functional affect granted [grounds [CASE-434](../../record/cases.d/CASE-434.md); concludes [CLAIM-1472](../../record/claims.d/CLAIM-1472.md)] (also: organizational-affect)
+- [ARG-296](../../record/arguments.d/ARG-296.md), Proposed, 0 rest on it: Four readings of the deficit, no-report and marker kinds, as evidence, leave experience undistinguished from access [grounds [THEORY-2594](../../record/theory.d/THEORY-2594.md), [THEORY-2599](../../record/theory.d/THEORY-2599.md), [THEORY-2602](../../record/theory.d/THEORY-2602.md), [THEORY-2610](../../record/theory.d/THEORY-2610.md); concludes [CLAIM-643](../../record/claims.d/CLAIM-643.md)]
 
 ### LEAD
 

@@ -18,7 +18,7 @@ what organizes practical efficacy in an agent, and how that organization becomes
 | QUESTION | 51 | 0 | 0 | 3 | 54 |
 | TERM | 15 | 14 | 1 | 0 | 30 |
 | CASE | 34 | 13 | 0 | 1 | 48 |
-| ARG | 4 | 10 | 8 | 0 | 22 |
+| ARG | 4 | 13 | 10 | 0 | 27 |
 | DISTINCTION | 0 | 5 | 1 | 0 | 6 |
 | LEAD | 58 | 0 | 0 | 2 | 60 |
 
@@ -88,9 +88,9 @@ luria's pending report counts.
 - [CASE-181](../../record/cases.d/CASE-181.md) — Frankfurt's unwilling addict *(Active)*: 192 rest on it
 - [CLAIM-047](../../record/claims.d/CLAIM-047.md) — Possessing a regime is not its being effective *(Active)*: 191 rest on it, interpretive
 - [CLAIM-080](../../record/claims.d/CLAIM-080.md) — The agent is independently warranted *(Active)*: 191 rest on it, interpretive
+- [TERM-017](../../record/terms.d/TERM-017.md) — precedence, jurisdiction and suspension *(Active)*: 190 rest on it
 - [CLAIM-027](../../record/claims.d/CLAIM-027.md) — Effective regime set by maintained relations *(Active)*: 189 rest on it, interpretive
-- [TERM-017](../../record/terms.d/TERM-017.md) — precedence, jurisdiction and suspension *(Active)*: 189 rest on it
-- [TERM-094](../../record/terms.d/TERM-094.md) — action readiness *(Active)*: 173 rest on it
+- [TERM-094](../../record/terms.d/TERM-094.md) — action readiness *(Active)*: 174 rest on it
 - [TERM-020](../../record/terms.d/TERM-020.md) — protective lock-in *(Active)*: 124 rest on it
 - [CLAIM-368](../../record/claims.d/CLAIM-368.md) — Frustration, not distress, is the primitive *(Active)*: 118 rest on it, interpretive
 - [CLAIM-347](../../record/claims.d/CLAIM-347.md) — Frustration is ordinal before quantitative *(Active)*: 115 rest on it, interpretive
@@ -217,6 +217,8 @@ through it.
 - [THEORY-912](../../record/theory.d/THEORY-912.md) — OCD and PTSD patients over-avoid safety cues *(Active)* ← [CLAIM-446](../../record/claims.d/CLAIM-446.md), [QUESTION-303](../../record/questions.d/QUESTION-303.md), [QUESTION-331](../../record/questions.d/QUESTION-331.md)
 - [THEORY-1117](../../record/theory.d/THEORY-1117.md) — Hyperbolic discounting yields bargaining interests *(Active)* ← [CLAIM-159](../../record/claims.d/CLAIM-159.md), [CLAIM-769](../../record/claims.d/CLAIM-769.md), [LEAD-200](../../record/leads.d/LEAD-200.md)
 - [THEORY-1809](../../record/theory.d/THEORY-1809.md) — IAD analyses rules-in-use at nested levels *(Active)* ← [CLAIM-086](../../record/claims.d/CLAIM-086.md), [CLAIM-410](../../record/claims.d/CLAIM-410.md), [CLAIM-890](../../record/claims.d/CLAIM-890.md)
+- [THEORY-2578](../../record/theory.d/THEORY-2578.md) — Provisional PTSD shortens face-search scanpaths against unexposed controls *(Proposed)* ← [CLAIM-1069](../../record/claims.d/CLAIM-1069.md), [QUESTION-303](../../record/questions.d/QUESTION-303.md), [ARG-312](../../record/arguments.d/ARG-312.md)
+- [THEORY-2605](../../record/theory.d/THEORY-2605.md) — Momentary flow goes with momentary happiness at work *(Proposed)* ← [CLAIM-441](../../record/claims.d/CLAIM-441.md), [CLAIM-872](../../record/claims.d/CLAIM-872.md), [ARG-313](../../record/arguments.d/ARG-313.md)
 - [THEORY-040](../../record/theory.d/THEORY-040.md) — Manipulation cases have no shown historical escape *(Proposed)* ← [QUESTION-071](../../record/questions.d/QUESTION-071.md), [CASE-191](../../record/cases.d/CASE-191.md)
 - [THEORY-050](../../record/theory.d/THEORY-050.md) — Psychological inflexibility is transdiagnostic *(Proposed)* ← [CLAIM-349](../../record/claims.d/CLAIM-349.md), [QUESTION-045](../../record/questions.d/QUESTION-045.md)
 - [THEORY-051](../../record/theory.d/THEORY-051.md) — Self as context is how ACT reduces suffering *(Proposed)* ← [CLAIM-156](../../record/claims.d/CLAIM-156.md), [CLAIM-349](../../record/claims.d/CLAIM-349.md)
@@ -269,6 +271,9 @@ through it.
 - [THEORY-2266](../../record/theory.d/THEORY-2266.md) — Frontal tDCS fails to raise mind-wandering *(Active)* ← [CLAIM-1951](../../record/claims.d/CLAIM-1951.md), [ARG-215](../../record/arguments.d/ARG-215.md)
 - [THEORY-2317](../../record/theory.d/THEORY-2317.md) — Aspiration is rational self-transformation by proleptic reasons *(Proposed)* ← [CLAIM-1806](../../record/claims.d/CLAIM-1806.md), [QUESTION-364](../../record/questions.d/QUESTION-364.md)
 - [THEORY-2424](../../record/theory.d/THEORY-2424.md) — Self-control strategies that act early, by selecting or modifying situations, can work better than willpower exercised against an impulse already under way *(Proposed)* ← [CLAIM-1737](../../record/claims.d/CLAIM-1737.md), [CLAIM-1819](../../record/claims.d/CLAIM-1819.md)
+- [THEORY-2607](../../record/theory.d/THEORY-2607.md) — Lorazepam and amygdala lesions reduce loss-adaptive caution in a human approach-avoidance conflict task *(Proposed)* ← [CLAIM-446](../../record/claims.d/CLAIM-446.md), [ARG-303](../../record/arguments.d/ARG-303.md)
+- [THEORY-2622](../../record/theory.d/THEORY-2622.md) — Incentives and an instruction to test one's expectancy end avoidance before fear falls, and the approach that follows extinguishes it *(Proposed)* ← [CLAIM-446](../../record/claims.d/CLAIM-446.md), [ARG-311](../../record/arguments.d/ARG-311.md)
+- [THEORY-2632](../../record/theory.d/THEORY-2632.md) — Instructed threat search widens scanning of neutral scenes *(Proposed)* ← [CLAIM-1069](../../record/claims.d/CLAIM-1069.md), [QUESTION-303](../../record/questions.d/QUESTION-303.md)
 - [THEORY-025](../../record/theory.d/THEORY-025.md) — Neither utility nor resources track capabilities *(Active)* ← [CLAIM-352](../../record/claims.d/CLAIM-352.md)
 - [THEORY-026](../../record/theory.d/THEORY-026.md) — Only nonpredictive memory wastes driven work *(Active)* ← [CLAIM-1071](../../record/claims.d/CLAIM-1071.md)
 - [THEORY-027](../../record/theory.d/THEORY-027.md) — Liberalism and Pareto clash despite comparability *(Active)* ← [CLAIM-353](../../record/claims.d/CLAIM-353.md)
@@ -427,6 +432,7 @@ through it.
 - [THEORY-2243](../../record/theory.d/THEORY-2243.md) — Threshold autoregression can detect hysteresis *(Proposed)* ← [QUESTION-045](../../record/questions.d/QUESTION-045.md)
 - [THEORY-2244](../../record/theory.d/THEORY-2244.md) — Critical slowing precedes some relapses, weakly *(Proposed)* ← [QUESTION-045](../../record/questions.d/QUESTION-045.md)
 - [THEORY-2264](../../record/theory.d/THEORY-2264.md) — Frontal tDCS raises mind-wandering *(Proposed)* ← [ARG-215](../../record/arguments.d/ARG-215.md)
+- [THEORY-2328](../../record/theory.d/THEORY-2328.md) — Expressed emotions inform observers by inference and by reaction *(Proposed)* ← [CLAIM-1468](../../record/claims.d/CLAIM-1468.md)
 - [THEORY-2334](../../record/theory.d/THEORY-2334.md) — Frijda characterizes emotion as action readiness with control precedence *(Active)* ← [TERM-094](../../record/terms.d/TERM-094.md)
 - [THEORY-2422](../../record/theory.d/THEORY-2422.md) — Attention is the activity of structuring the mind into a priority structure, what is central and what peripheral, rather than a spotlight or a resource *(Proposed)* ← [TERM-237](../../record/terms.d/TERM-237.md)
 - [THEORY-2430](../../record/theory.d/THEORY-2430.md) — In Markov decision processes with suitable symmetries, optimal policies for most reward functions tend to keep options open and avoid states that end them *(Proposed)* ← [CLAIM-1784](../../record/claims.d/CLAIM-1784.md)
@@ -438,6 +444,10 @@ through it.
 - [THEORY-2457](../../record/theory.d/THEORY-2457.md) — ADHD is a deficit of behavioural inhibition that impairs the executive functions through which behaviour is organized across time *(Proposed)* ← [CLAIM-1779](../../record/claims.d/CLAIM-1779.md)
 - [THEORY-2460](../../record/theory.d/THEORY-2460.md) — Some experiences transform what one knows and what one values, so choosing them cannot be done rationally by the standard model of projecting one's present preferences *(Proposed)* ← [CLAIM-1806](../../record/claims.d/CLAIM-1806.md)
 - [THEORY-2473](../../record/theory.d/THEORY-2473.md) — Organisms integrate their mechanisms through an organized control architecture *(Proposed)* ← [QUESTION-090](../../record/questions.d/QUESTION-090.md)
+- [THEORY-2576](../../record/theory.d/THEORY-2576.md) — Browne argues that the assurance making team reasoning rational makes it unnecessary *(Proposed)* ← [QUESTION-603](../../record/questions.d/QUESTION-603.md)
+- [THEORY-2583](../../record/theory.d/THEORY-2583.md) — Low-cost avoidance returns when it becomes available again after extinction with response prevention *(Proposed)* ← [ARG-301](../../record/arguments.d/ARG-301.md)
+- [THEORY-2584](../../record/theory.d/THEORY-2584.md) — Individual rationality can require acting as part of a collective agent *(Proposed)* ← [QUESTION-603](../../record/questions.d/QUESTION-603.md)
+- [THEORY-2593](../../record/theory.d/THEORY-2593.md) — Stimulus discrimination training cuts analogue intrusions against suppression *(Proposed)* ← [QUESTION-303](../../record/questions.d/QUESTION-303.md)
 - [LIT-292](../../record/literature.d/LIT-292.md) — Identification and Identity *(Active)* ← [CLAIM-022](../../record/claims.d/CLAIM-022.md)
 - [LIT-584](../../record/literature.d/LIT-584.md) — Model-based and model-free Pavlovian reward learning: Revaluation, revision, and revelation *(Active)* ← [CLAIM-1939](../../record/claims.d/CLAIM-1939.md)
 - [LIT-692](../../record/literature.d/LIT-692.md) — Freedom of the Will and the Concept of a Person *(Active)* ← [CLAIM-539](../../record/claims.d/CLAIM-539.md)
@@ -512,7 +522,6 @@ to the readings count as inside. Members [ADR-085](../../record/decisions.d/ADR-
 - [CLAIM-1821](../../record/claims.d/CLAIM-1821.md): 0 relation(s) inside, 2 outside; also on learning-and-inquiry: Intelligence can enlarge the regulatory burden it helps to carry, by making more competing inquiries recognizably valuable
 - [CLAIM-1827](../../record/claims.d/CLAIM-1827.md): 1 relation(s) inside, 2 outside; also on distributed-agency: A context's organization, not only its content, fixes the practical authority its contributions have over later activity, so two conversations with the same information can organize intellectual activity differently
 - [CLAIM-1923](../../record/claims.d/CLAIM-1923.md): 1 relation(s) inside, 2 outside; also on rightful-power: Disclosure is adequate only on the timescale of the decision it is meant to govern
-- [QUESTION-603](../../record/questions.d/QUESTION-603.md): 0 relation(s) inside, 2 outside; also on distributed-agency: When is taking part in a collective unit of activity rational for a constituent, and does the answer depend on the unit being an agent?
 - [CASE-127](../../record/cases.d/CASE-127.md): 1 relation(s) inside, 2 outside: United 173 and Crew Resource Management
 - [CASE-134](../../record/cases.d/CASE-134.md): 0 relation(s) inside, 2 outside: Northstar's commander handoff
 - [CASE-435](../../record/cases.d/CASE-435.md): 1 relation(s) inside, 2 outside; also on organizational-affect: Consummatory feedback in a softmax pursuit model
@@ -855,8 +864,8 @@ lines.
 
 - [TERM-023](../../record/terms.d/TERM-023.md), Active, 259 rest on it: will-organization [complements [TERM-100](../../record/terms.d/TERM-100.md)]
 - [TERM-019](../../record/terms.d/TERM-019.md), Active, 194 rest on it: action-generating regime [complements [TERM-118](../../record/terms.d/TERM-118.md)]
-- [TERM-017](../../record/terms.d/TERM-017.md), Active, 189 rest on it: precedence, jurisdiction and suspension [complements [TERM-094](../../record/terms.d/TERM-094.md), [TERM-174](../../record/terms.d/TERM-174.md)]
-- [TERM-094](../../record/terms.d/TERM-094.md), Active, 173 rest on it: action readiness [complements [TERM-017](../../record/terms.d/TERM-017.md); draws_on [THEORY-055](../../record/theory.d/THEORY-055.md), [THEORY-2334](../../record/theory.d/THEORY-2334.md)]
+- [TERM-017](../../record/terms.d/TERM-017.md), Active, 190 rest on it: precedence, jurisdiction and suspension [complements [TERM-094](../../record/terms.d/TERM-094.md), [TERM-174](../../record/terms.d/TERM-174.md)]
+- [TERM-094](../../record/terms.d/TERM-094.md), Active, 174 rest on it: action readiness [complements [TERM-017](../../record/terms.d/TERM-017.md); draws_on [THEORY-055](../../record/theory.d/THEORY-055.md), [THEORY-2334](../../record/theory.d/THEORY-2334.md)]
 - [TERM-020](../../record/terms.d/TERM-020.md), Active, 124 rest on it: protective lock-in
 - [TERM-100](../../record/terms.d/TERM-100.md), Active, 87 rest on it: provenance [complements [TERM-023](../../record/terms.d/TERM-023.md), [TERM-099](../../record/terms.d/TERM-099.md)]
 - [TERM-179](../../record/terms.d/TERM-179.md), Active, 26 rest on it: greedy agency (also: organizational-normativity)
@@ -959,6 +968,11 @@ lines.
 - [ARG-241](../../record/arguments.d/ARG-241.md), Proposed, 0 rest on it: Priority inversion → hidden process contracts [grounds [CASE-427](../../record/cases.d/CASE-427.md); concludes [CLAIM-1270](../../record/claims.d/CLAIM-1270.md)] (also: distributed-agency)
 - [ARG-261](../../record/arguments.d/ARG-261.md), Rejected, 0 rest on it: Coupled interest model → support seeds lasting interest [grounds [CASE-430](../../record/cases.d/CASE-430.md); concludes [CLAIM-1352](../../record/claims.d/CLAIM-1352.md)] (also: transient-support)
 - [ARG-276](../../record/arguments.d/ARG-276.md), Rejected, 0 rest on it: The exchange's regulation model, by formal application, shows an activity producing the demand it relieves [rests_on [CLAIM-1569](../../record/claims.d/CLAIM-1569.md); concludes [CLAIM-1555](../../record/claims.d/CLAIM-1555.md), [CLAIM-1567](../../record/claims.d/CLAIM-1567.md)] (also: formal-apparatus)
+- [ARG-301](../../record/arguments.d/ARG-301.md), Rejected, 0 rest on it: Vervliet and Indekeu's return of avoidance after response prevention, as evidence, does not show avoidance outlasting a corrected threat belief, since extinction was incomplete [grounds [THEORY-2583](../../record/theory.d/THEORY-2583.md); concludes [CLAIM-446](../../record/claims.d/CLAIM-446.md)]
+- [ARG-303](../../record/arguments.d/ARG-303.md), Proposed, 0 rest on it: Korn and colleagues' lorazepam trial, as evidence, shows defensive caution moving while rated threat probability does not, but not apart from the represented cost of capture [grounds [THEORY-2607](../../record/theory.d/THEORY-2607.md); concludes [CLAIM-446](../../record/claims.d/CLAIM-446.md)]
+- [ARG-311](../../record/arguments.d/ARG-311.md), Proposed, 0 rest on it: Pittig and Wong's incentive and instruction arms, as evidence, show avoidance given up with threat expectancy unchanged and then corrected by the evidence approach admits, but not a change in the defence's authority [grounds [THEORY-2622](../../record/theory.d/THEORY-2622.md); concludes [CLAIM-446](../../record/claims.d/CLAIM-446.md)]
+- [ARG-312](../../record/arguments.d/ARG-312.md), Rejected, 0 rest on it: Blekic's scanpaths, as evidence, show PTSD sampling less than trauma-exposed controls [grounds [THEORY-2578](../../record/theory.d/THEORY-2578.md); concludes [CLAIM-1076](../../record/claims.d/CLAIM-1076.md)]
+- [ARG-313](../../record/arguments.d/ARG-313.md), Proposed, 0 rest on it: Vargas et al.'s flow-happiness slope, from a flow score with an enjoyment item, corroborates that flow's positivity is during the episode only weakly [grounds [THEORY-2605](../../record/theory.d/THEORY-2605.md); concludes [CLAIM-872](../../record/claims.d/CLAIM-872.md)] (also: organizational-affect)
 
 ### DISTINCTION
 

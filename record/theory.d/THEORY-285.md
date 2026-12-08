@@ -147,17 +147,17 @@ few studies only. This reading's title asserts only what the simulations
 showed, and is unaffected.
 
 ## Note of 2026-12-08: four near studies read
-<!-- inactive-ok-file: THEORY-tmp1rhvp THEORY-tmpxlei9 THEORY-tmp8bs4c — new; filed by the lead's readings run of 2026-12-08 -->
+<!-- inactive-ok-file: THEORY-2578 THEORY-2632 THEORY-2593 — new; filed by the lead's readings run of 2026-12-08 -->
 
 None tests the model's prediction. Two give contrasts and a parallel.
 Under an instructed expectation of threat, people without PTSD scanned
-ambiguous scenes more widely ([THEORY-tmpxlei9](THEORY-tmpxlei9.md)): the opposite behaviour,
+ambiguous scenes more widely ([THEORY-2632](THEORY-2632.md)): the opposite behaviour,
 under the opposite belief about the value of looking, since there the
 scene was said to hold the threat. Shorter search scanpaths in PTSD
-([THEORY-tmp1rhvp](THEORY-tmp1rhvp.md)) are read by their authors as a lowered detection
+([THEORY-2578](THEORY-2578.md)) are read by their authors as a lowered detection
 threshold, not withheld evidence. Stimulus discrimination training, which
 tells the observer to gather evidence that the present context differs
 from the trauma's, reduced analogue intrusions against suppression
-([THEORY-tmp8bs4c](THEORY-tmp8bs4c.md)): a therapeutic parallel to the evidence the model's
+([THEORY-2593](THEORY-2593.md)): a therapeutic parallel to the evidence the model's
 agent withholds, not a test of the mechanism. This reading's title is
 unaffected.

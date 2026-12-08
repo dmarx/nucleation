@@ -136,16 +136,16 @@ The paper belongs in the survey. Krier (2026), read in full ([NOTE-2450](../note
 
 ## Note of 2026-12-08: first run, seven works read
 
-<!-- inactive-ok-file: CLAIM-tmplgoyz ARG-tmpib8ix — Proposed, new, Deferred or Unfetched; the claims, the finding and the works this note names -->
+<!-- inactive-ok-file: CLAIM-1967 ARG-302 — Proposed, new, Deferred or Unfetched; the claims, the finding and the works this note names -->
 
 A delegated run read seven works of A85's map in full: [LIT-3309](../literature.d/LIT-3309.md) (Bostrom
 2012), [LIT-3361](../literature.d/LIT-3361.md) (CIRL), [LIT-3366](../literature.d/LIT-3366.md) (Corrigibility), [LIT-3355](../literature.d/LIT-3355.md) (AI Control),
 [LIT-3368](../literature.d/LIT-3368.md) (Gabriel 2020), [LIT-3375](../literature.d/LIT-3375.md) (Hadfield-Menell and Hadfield 2018) and
 [LIT-3384](../literature.d/LIT-3384.md) (Hadfield, Trivedi and Hadfield-Menell 2026), each now Active with
 a NOTE; six confirm their expected readings, and the seventh is filed as
-[THEORY-tmp0z4r9](../theory.d/THEORY-tmp0z4r9.md). [LIT-3371](../literature.d/LIT-3371.md) (Gabriel and Keeling 2025) answered a bot
+[THEORY-2577](../theory.d/THEORY-2577.md). [LIT-3371](../literature.d/LIT-3371.md) (Gabriel and Keeling 2025) answered a bot
 challenge and is Unfetched. No work needed registering. The finding is
-[CLAIM-tmplgoyz](../claims.d/CLAIM-tmplgoyz.md), argued by [ARG-tmpib8ix](../arguments.d/ARG-tmpib8ix.md): none of the seven takes as its
+[CLAIM-1967](../claims.d/CLAIM-1967.md), argued by [ARG-302](../arguments.d/ARG-302.md): none of the seven takes as its
 object the organization in which a model's capabilities are exercised,
 which corroborates [CLAIM-1601](../claims.d/CLAIM-1601.md) read strictly and bears out [CLAIM-1630](../claims.d/CLAIM-1630.md)'s
 narrowing; the dated notes of 2026-12-08 on [CLAIM-1601](../claims.d/CLAIM-1601.md), [CLAIM-1630](../claims.d/CLAIM-1630.md) and

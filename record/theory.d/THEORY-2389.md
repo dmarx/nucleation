@@ -97,7 +97,7 @@ design decides much of the result.
 only lawful copy found, answered with a bot challenge, and [LIT-3371](../literature.d/LIT-3371.md) is now
 Unfetched. This account stays unconfirmed, and [CLAIM-1630](../claims.d/CLAIM-1630.md)'s third strand,
 which it grounds, keeps its Proposed standing. Gabriel (2020, [LIT-3368](../literature.d/LIT-3368.md),
-[NOTE-tmpxr1um](../notes.d/NOTE-tmpxr1um.md)), read in the same run, confirms the earlier step of the same
+[NOTE-2534](../notes.d/NOTE-2534.md)), read in the same run, confirms the earlier step of the same
 argument ([THEORY-2418](THEORY-2418.md)): that alignment needs principles chosen by a fair
 process, "political not metaphysical" (§5). It does not carry the claims
 account, nor reach the organization in which a model acts: that paper's

@@ -125,7 +125,7 @@ palaces afford nothing; they reject that consequence as absurd (p.185).
 
 ## Note of 2026-12-08: Segundo-Ortin (2022), read
 
-From [NOTE-tmpjojae](../notes.d/NOTE-tmpjojae.md) ([LIT-3730](../literature.d/LIT-3730.md)), filed as [THEORY-tmpt7tsp](THEORY-tmpt7tsp.md). **Corroborates in
+From [NOTE-2501](../notes.d/NOTE-2501.md) ([LIT-3730](../literature.d/LIT-3730.md)), filed as [THEORY-2623](THEORY-2623.md). **Corroborates in
 part, as a secondary report; it does not meet this reading's
 `promote_when`.** The paper summarizes the account in English: affordances
 "are understood in relation to "forms of life" – viz., the relatively stable

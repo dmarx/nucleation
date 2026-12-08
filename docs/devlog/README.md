@@ -6,6 +6,11 @@ Notes taken during the work, to revisit at the next retrospective (RETRO) - what
 
 ## Currently — [December 2026](2026-12.md)
 
+- [8 Dec 15:40 — Parallel lead runs on neighbouring leads conflict on shared dated notes](2026-12.md#parallel-lead-runs-on-neighbouring-leads-conflict-on-shared-dated-notes)
+- [8 Dec 15:40 — Checking a worker's claim that a published result is wrong, by hand, before filing it](2026-12.md#checking-a-workers-claim-that-a-published-result-is-wrong-by-hand-before-filing-it)
+- [8 Dec 15:40 — Two flaws in the run-lead brief were found by docs-check, one per batch](2026-12.md#two-flaws-in-the-run-lead-brief-were-found-by-docs-check-one-per-batch)
+- [8 Dec 08:24 — Reading batch 2: a third of the works were behind bot checks, and authors' own copies and theses carried most of what was reached](2026-12.md#reading-batch-2-a-third-of-the-works-were-behind-bot-checks-and-authors-own-copies-and-theses-carried-most-of-what-was-reached)
+- [8 Dec 08:24 — Reading batch 2: filers did the whole of step 9, and the lead's shorthand made them stop and ask](2026-12.md#reading-batch-2-filers-did-the-whole-of-step-9-and-the-leads-shorthand-made-them-stop-and-ask)
 - [8 Dec 06:55 — Registering second-hand works: the readers' reference lists did the identification, and the lead's lists over-reached](2026-12.md#registering-second-hand-works-the-readers-reference-lists-did-the-identification-and-the-leads-lists-over-reached)
 - [8 Dec 06:44 — Reading the Hurley batch: an unpersisted filer brief contradicted itself, and the lead filed what it forbade](2026-12.md#reading-the-hurley-batch-an-unpersisted-filer-brief-contradicted-itself-and-the-lead-filed-what-it-forbade)
 - [8 Dec 06:43 — Reading the Hurley batch: what the record said of a work before reading it was wrong eight times in fifteen](2026-12.md#reading-the-hurley-batch-what-the-record-said-of-a-work-before-reading-it-was-wrong-eight-times-in-fifteen)
@@ -32,9 +37,9 @@ Notes taken during the work, to revisit at the next retrospective (RETRO) - what
 
 ## All books
 
-66 entries across 2 books, newest first.
+71 entries across 2 books, newest first.
 
 | Book | Entries | First | Last |
 |---|--:|---|---|
-| [2026-12](2026-12.md) | 23 | 2026-12-02 | 2026-12-08 |
+| [2026-12](2026-12.md) | 28 | 2026-12-02 | 2026-12-08 |
 | [2026-11](2026-11.md) | 43 | 2026-11-21 | 2026-11-30 |

@@ -57,6 +57,11 @@ so an open objection is a counter still Proposed ([ADR-032](../record/decisions.
     - [CLAIM-482](../record/claims.d/CLAIM-482.md) — Revealed preference is fitted to authority *(counter, Active)*
   - [CLAIM-1951](../record/claims.d/CLAIM-1951.md) — Frontal stimulation that leaves meta-awareness unchanged has not blocked the agent model *(thesis, Active)* — through [ARG-215](../record/arguments.d/ARG-215.md)
 
+## From Whole's intention is not members' expectation
+
+- [CLAIM-030](../record/claims.d/CLAIM-030.md) — Whole's intention is not members' expectation *(thesis, Active)*
+  - [CLAIM-1965](../record/claims.d/CLAIM-1965.md) — Coordination and cooperation do not need a transformed unit of agency, so equivalent outcomes defeat strong distributed agency *(counter, Proposed)*
+
 ## From Translation loss is not one-dimensional
 
 - [CLAIM-033](../record/claims.d/CLAIM-033.md) — Translation loss is not one-dimensional *(thesis, Proposed)*
@@ -807,6 +812,11 @@ so an open objection is a counter still Proposed ([ADR-032](../record/decisions.
 - [CLAIM-1352](../record/claims.d/CLAIM-1352.md) — Competence and valuation can sustain an interest *(thesis, Proposed)*
   - [CLAIM-1454](../record/claims.d/CLAIM-1454.md) — Linear coupling leaves support no role in interest *(counter, Proposed)*
 
+## From Sycophancy is imitated in pretraining and selected for in post-training
+
+- [CLAIM-1387](../record/claims.d/CLAIM-1387.md) — Sycophancy is imitated in pretraining and selected for in post-training *(thesis, Proposed)*
+  - [CLAIM-1966](../record/claims.d/CLAIM-1966.md) — Post-training stages with no rater in them also raise sycophancy *(counter, Proposed)*
+
 ## From Retention requirements join over an entry's uses
 
 - [CLAIM-1389](../record/claims.d/CLAIM-1389.md) — Retention requirements join over an entry's uses *(thesis, Proposed)*
@@ -850,6 +860,11 @@ so an open objection is a counter still Proposed ([ADR-032](../record/decisions.
 
 - [CLAIM-1443](../record/claims.d/CLAIM-1443.md) — Optimization turns pathological by eroding its evaluators *(thesis, Proposed)*
   - [CLAIM-1953](../record/claims.d/CLAIM-1953.md) — Cases chosen because they failed cannot show what marks a pathology *(thesis, Active)* — through [ARG-265](../record/arguments.d/ARG-265.md)
+
+## From Sycophancy is optimization of the feelings by which raters approve
+
+- [CLAIM-1446](../record/claims.d/CLAIM-1446.md) — Sycophancy is optimization of the feelings by which raters approve *(thesis, Proposed)*
+  - [CLAIM-1966](../record/claims.d/CLAIM-1966.md) — Post-training stages with no rater in them also raise sycophancy, its thread above
 
 ## From Pleasantness is the pull to pursue again just after consuming
 
@@ -921,3 +936,5 @@ claims that deny it and the claims that rest on it or that it corroborates.
 - [THEORY-2398](../record/theory.d/THEORY-2398.md) — The control problem must be solved in advance, and its lasting part is loading values *(Proposed)*
   - denied by [CLAIM-1860](../record/claims.d/CLAIM-1860.md) — Alignment's lasting part is not loading values into one system before it exists *(thesis, Proposed)*
   - corroborates [CLAIM-1635](../record/claims.d/CLAIM-1635.md) — Some alignment risks are distinctively artificial, so model-level alignment is the hard part of the problem *(counter, Proposed)*
+- [THEORY-2586](../record/theory.d/THEORY-2586.md) — Nine of twenty real-fake face sets reported CbD-contextual *(Rejected)*
+  - denied by [CLAIM-1964](../record/claims.d/CLAIM-1964.md) — A forced one-of-two choice on a four-cycle cannot be contextual *(thesis, Proposed)*

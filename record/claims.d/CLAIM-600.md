@@ -211,7 +211,7 @@ works:
 - governance-of-becoming
 - organizational-origins-of-misalignment
 ---
-<!-- inactive-ok-file: THEORY-tmp2von5 THEORY-tmpqa4cr — Proposed; the readings filed by the lead's run of 2026-12-08, cited in its dated note -->
+<!-- inactive-ok-file: THEORY-2580 THEORY-2618 — Proposed; the readings filed by the lead's run of 2026-12-08, cited in its dated note -->
 <!-- inactive-ok-file: CLAIM-603 CLAIM-606 THEORY-1477 — Proposed; components and readings cited with their standing -->
 
 # CLAIM-600: Safe withdrawal needs a self-sustaining process
@@ -568,14 +568,14 @@ Two of the line's primaries were read in the transient-support lead's run
 need to be tested, and one comes close.
 
 - **Righetti, Buchli and Ijspeert (2006)** ([LIT-2237](../literature.d/LIT-2237.md), read;
-  [THEORY-tmp2von5](../theory.d/THEORY-tmp2von5.md)) is consistent with the conditions and tests none of
+  [THEORY-2580](../theory.d/THEORY-2580.md)) is consistent with the conditions and tests none of
   them. The supported unit did all the work throughout (it oscillates with
   or without input), and the learned change has no decay, so persistence
   after withdrawal is assured by construction and cannot tell a
   self-sustaining process from slow reversion: there is no reversion to
   tell apart. Retention is stated and derived, not shown by a run.
 - **Silverman et al. (2026)** ([LIT-2233](../literature.d/LIT-2233.md), read in full;
-  [THEORY-tmpqa4cr](../theory.d/THEORY-tmpqa4cr.md)) is the nearest thing to a withdrawal episode the run
+  [THEORY-2618](../theory.d/THEORY-2618.md)) is the nearest thing to a withdrawal episode the run
   found, but it is unplanned: a batch reaction's gene expression stops when
   shared resources deplete at ~6 h, and the active flow persists ~4 h
   longer on a supplied energy stock it does not renew. The persistence is

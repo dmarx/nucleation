@@ -18,7 +18,7 @@ how a system that draws distinctions comes to learn and to inquire — distincti
 | QUESTION | 15 | 0 | 0 | 2 | 17 |
 | TERM | 3 | 12 | 0 | 1 | 16 |
 | CASE | 5 | 7 | 0 | 0 | 12 |
-| ARG | 0 | 6 | 2 | 0 | 8 |
+| ARG | 0 | 7 | 2 | 0 | 9 |
 | DISTINCTION | 0 | 1 | 0 | 0 | 1 |
 | LEAD | 40 | 0 | 0 | 0 | 40 |
 
@@ -111,9 +111,11 @@ through it.
 
 - [THEORY-2316](../../record/theory.d/THEORY-2316.md) — Presentation alone costs language models accuracy, and activations tell which presentation it was *(Active)* ← [CLAIM-1408](../../record/claims.d/CLAIM-1408.md), [CLAIM-1424](../../record/claims.d/CLAIM-1424.md)
 - [THEORY-2384](../../record/theory.d/THEORY-2384.md) — Production and consumption produce each other *(Proposed)* ← [CLAIM-1520](../../record/claims.d/CLAIM-1520.md), [QUESTION-555](../../record/questions.d/QUESTION-555.md)
+- [THEORY-2420](../../record/theory.d/THEORY-2420.md) — On new test sets built like the originals, accuracy drops but improvements on CIFAR-10 and ImageNet largely carry over, which points to distribution shift rather than adaptive overfitting *(Proposed)* ← [CLAIM-1801](../../record/claims.d/CLAIM-1801.md), [ARG-306](../../record/arguments.d/ARG-306.md)
 - [THEORY-2423](../../record/theory.d/THEORY-2423.md) — Explaining and predicting are different modelling goals, and a misspecified model can predict better than the true one *(Proposed)* ← [QUESTION-575](../../record/questions.d/QUESTION-575.md), [ARG-285](../../record/arguments.d/ARG-285.md)
 - [THEORY-2469](../../record/theory.d/THEORY-2469.md) — Robustness to every local intervention fixes a causal model of the utility's ancestors, at the level of the policy *(Proposed)* ← [QUESTION-575](../../record/questions.d/QUESTION-575.md), [ARG-284](../../record/arguments.d/ARG-284.md)
 - [THEORY-2538](../../record/theory.d/THEORY-2538.md) — Adapting the geometry of gradient steps to the gradients seen so far achieves regret comparable to the best fixed geometry chosen in hindsight *(Proposed)* ← [CLAIM-1855](../../record/claims.d/CLAIM-1855.md), [CLAIM-1856](../../record/claims.d/CLAIM-1856.md)
+- [THEORY-2619](../../record/theory.d/THEORY-2619.md) — In Kaggle competitions, where the private test split is i.i.d. with the reused public one, adaptive overfitting is small, often detectable but about a percentage point or less *(Proposed)* ← [CLAIM-1801](../../record/claims.d/CLAIM-1801.md), [ARG-306](../../record/arguments.d/ARG-306.md)
 - [LIT-988](../../record/literature.d/LIT-988.md) — Scientific discovery in a model-centric framework: Reproducibility, innovation, and epistemic diversity *(Active)* ← [CLAIM-470](../../record/claims.d/CLAIM-470.md), [ARG-231](../../record/arguments.d/ARG-231.md)
 - [THEORY-169](../../record/theory.d/THEORY-169.md) — In-context conditioning is training, in kind *(Active)* ← [CLAIM-1748](../../record/claims.d/CLAIM-1748.md)
 - [THEORY-225](../../record/theory.d/THEORY-225.md) — No single mechanism defines manipulation *(Active)* ← [CLAIM-1358](../../record/claims.d/CLAIM-1358.md)
@@ -510,6 +512,7 @@ lines.
 - [ARG-284](../../record/arguments.d/ARG-284.md), Rejected, 0 rest on it: Richens and Everitt's theorem, by analogy, shows that predicting formative interventions requires a causal model of development [grounds [THEORY-1249](../../record/theory.d/THEORY-1249.md), [THEORY-2469](../../record/theory.d/THEORY-2469.md); concludes [CLAIM-1776](../../record/claims.d/CLAIM-1776.md)]
 - [ARG-285](../../record/arguments.d/ARG-285.md), Rejected, 0 rest on it: Shmueli's bias–variance argument, as evidence, shows that predicting under an acquisition needs more than observed trajectories [grounds [THEORY-2423](../../record/theory.d/THEORY-2423.md); concludes [CLAIM-1755](../../record/claims.d/CLAIM-1755.md)]
 - [ARG-286](../../record/arguments.d/ARG-286.md), Proposed, 0 rest on it: That no procedure for developing organizations is universally optimal, by contrast, narrows generality in the apparatus to a general capacity, not an optimal procedure [rests_on [CLAIM-1855](../../record/claims.d/CLAIM-1855.md); concludes [CLAIM-1844](../../record/claims.d/CLAIM-1844.md)] (also: learned-structure)
+- [ARG-306](../../record/arguments.d/ARG-306.md), Proposed, 0 rest on it: The ImageNet re-collection and the Kaggle private splits, as evidence, show that fresh evaluations separate capability gains from adaptive depreciation, fully only when the fresh set is i.i.d. with the reused one [grounds [THEORY-2420](../../record/theory.d/THEORY-2420.md), [THEORY-2619](../../record/theory.d/THEORY-2619.md); concludes [CLAIM-1801](../../record/claims.d/CLAIM-1801.md)] (also: gamed-evaluators)
 
 ### DISTINCTION
 

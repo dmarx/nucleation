@@ -81,7 +81,7 @@ summary: >-
   in both systems; only where the mechanism sits relative to the boundary
   differs, which is [CLAIM-194](CLAIM-194.md)'s point about boundaries.
 ---
-<!-- inactive-ok-file: THEORY-tmpwicv1 — Proposed; the readings filed by the lead's run of 2026-12-08, cited in its dated note -->
+<!-- inactive-ok-file: THEORY-2630 — Proposed; the readings filed by the lead's run of 2026-12-08, cited in its dated note -->
 <!-- ref::uses-file: TERM-100 — "where maintenance is realized", by the system's own production or by an outside controller, is TERM-100's maintenance provenance, which recovery under interventions on state cannot show -->
 <!-- inactive-ok-file: THEORY-1560 — Proposed; Thompson's lecture, cited in the note of 2026-11-11 -->
 <!-- inactive-ok-file: CASE-163 — Proposed; cited with its standing -->
@@ -307,7 +307,7 @@ the assistant's (Claude, in this session).
 ## Note of 2026-12-08: the oscillation-quenching review, read
 
 Koseska, Volkov and Kurths (2013) ([LIT-2234](../literature.d/LIT-2234.md), read in part;
-[THEORY-tmpwicv1](../theory.d/THEORY-tmpwicv1.md)), the review behind the suppression row of the
+[THEORY-2630](../theory.d/THEORY-2630.md)), the review behind the suppression row of the
 exchange's regime table, was read in the transient-support lead's run
 ([LEAD-025](../leads.d/LEAD-025.md)). It confirms that coupling quenches oscillation by two distinct
 mechanisms, amplitude death and oscillation death, and that the quenched

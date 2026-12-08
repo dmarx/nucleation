@@ -187,6 +187,9 @@ through it.
 - [THEORY-2358](../../record/theory.d/THEORY-2358.md) — The work ethic should be contested and postwork demands made *(Proposed)* ← [CLAIM-681](../../record/claims.d/CLAIM-681.md)
 - [THEORY-2376](../../record/theory.d/THEORY-2376.md) — Familial relationship goods ground parents' rights and license only the partiality those goods require *(Proposed)* ← [CLAIM-1697](../../record/claims.d/CLAIM-1697.md)
 - [THEORY-2563](../../record/theory.d/THEORY-2563.md) — Death reminders raise perceived group continuity, which raises identification *(Proposed)* ← [QUESTION-301](../../record/questions.d/QUESTION-301.md)
+- [THEORY-2597](../../record/theory.d/THEORY-2597.md) — Language models preserve the user's face far more than people do, and preference data rewards validation and indirectness but not accepting the user's framing *(Proposed)* ← [CLAIM-1382](../../record/claims.d/CLAIM-1382.md)
+- [THEORY-2636](../../record/theory.d/THEORY-2636.md) — Concern for future generations precedes future-self continuity, not the reverse *(Proposed)* ← [QUESTION-301](../../record/questions.d/QUESTION-301.md)
+- [THEORY-2637](../../record/theory.d/THEORY-2637.md) — A brief longtermist reflection extends how many future generations people hold in moral concern *(Proposed)* ← [QUESTION-299](../../record/questions.d/QUESTION-299.md)
 - [LIT-1728](../../record/literature.d/LIT-1728.md) — Reinterpreting the empathy–altruism relationship: When one into one equals oneness *(Active)* ← [CLAIM-491](../../record/claims.d/CLAIM-491.md)
 - [LIT-1729](../../record/literature.d/LIT-1729.md) — Empirical Approaches to Altruism *(Active)* ← [CLAIM-494](../../record/claims.d/CLAIM-494.md)
 

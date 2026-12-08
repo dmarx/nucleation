@@ -110,13 +110,13 @@ identification, a warning for the case's salience arm. The lead's "no study
 separates continuity with future people from caring" stands.
 
 ## Note of 2026-12-08: Law and colleagues 2025 and 2026, read
-<!-- inactive-ok-file: THEORY-tmpyw6zp THEORY-tmpymo8o — new; filed by the lead's readings run of 2026-12-08 -->
+<!-- inactive-ok-file: THEORY-2637 THEORY-2636 — new; filed by the lead's readings run of 2026-12-08 -->
 
 Carried out on 2026-12-08 by a delegated worker, the reading part only; no
 study was designed. The lead names four works; [LIT-3081](../literature.d/LIT-3081.md) and [LIT-3082](../literature.d/LIT-3082.md) were
 read before, so the run read the other two. Neither is the test.
 
-- **[LIT-3083](../literature.d/LIT-3083.md), read in full** ([NOTE-tmp9t2w8](../notes.d/NOTE-tmp9t2w8.md); [THEORY-tmpyw6zp](../theory.d/THEORY-tmpyw6zp.md)), from the
+- **[LIT-3083](../literature.d/LIT-3083.md), read in full** ([NOTE-2485](../notes.d/NOTE-2485.md); [THEORY-2637](../theory.d/THEORY-2637.md)), from the
   PMC Open Access bucket on Amazon S3, after Europe PMC's three failures of
   2026-11-22. **Not the test.** It measures no extent of the self at all.
   The "interconnectedness of people across time" its abstract says the
@@ -126,7 +126,7 @@ read before, so the run read the other two. Neither is the test.
   caring is held apart from nothing; legacy and who will know are absent.
   The note of 2026-11-22 called it the likeliest to hold the test; it does
   not hold it.
-- **[LIT-3084](../literature.d/LIT-3084.md), read in full** ([NOTE-tmpeefsj](../notes.d/NOTE-tmpeefsj.md); [THEORY-tmpymo8o](../theory.d/THEORY-tmpymo8o.md)), from the
+- **[LIT-3084](../literature.d/LIT-3084.md), read in full** ([NOTE-2494](../notes.d/NOTE-2494.md); [THEORY-2636](../theory.d/THEORY-2636.md)), from the
   authors' preprint through the OSF API. **Not the test, but the nearest
   datum.** It measures one extent of the self apart from caring, overlap
   with one's own future self 25 years on, and asks whether concern for

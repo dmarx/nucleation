@@ -74,15 +74,17 @@ Grouped by `line`, which every line holds in common — a line about two things 
 - [CLAIM-1540](../record/claims.d/CLAIM-1540.md) — Overloaded peer review, LLM-written code under review and attention-driven journalism are one curatorial problem *(Active)*
   - [CLAIM-1535](../record/claims.d/CLAIM-1535.md) — Curatorial capacity and the alignment of its objective fail independently *(Active)*
 
+### From Closure needs one slow and one fast dependence
+
+- [CLAIM-395](../record/claims.d/CLAIM-395.md) — Closure needs one slow and one fast dependence *(Active)*
+  - [CLAIM-1972](../record/claims.d/CLAIM-1972.md) — A reaction catalysed only by its own product is a RAF set, so catalytic closure does not bring organizational closure without a second constraint *(Proposed)* — also rests on CLAIM-516
+- [CLAIM-516](../record/claims.d/CLAIM-516.md) — Persistent capacities need a production cycle *(Active)*
+  - [CLAIM-531](../record/claims.d/CLAIM-531.md) — Entrenchment does not give closure *(Active)*
+
 ### From A cut-off search can establish absence
 
 - [CLAIM-311](../record/claims.d/CLAIM-311.md) — A cut-off search can establish absence *(Active)*
   - [CLAIM-312](../record/claims.d/CLAIM-312.md) — Not found by the deadline means unavailable *(Active)*
-
-### From Persistent capacities need a production cycle
-
-- [CLAIM-516](../record/claims.d/CLAIM-516.md) — Persistent capacities need a production cycle *(Active)*
-  - [CLAIM-531](../record/claims.d/CLAIM-531.md) — Entrenchment does not give closure *(Active)*
 
 ## flourishing-and-meaning
 
@@ -1287,6 +1289,7 @@ Grouped by `line`, which every line holds in common — a line about two things 
   - [CLAIM-1805](../record/claims.d/CLAIM-1805.md) — The security problem of in-context learning is that the channels through which a model learns and the channels through which it is governed can be inadequately differentiated, so the remedy is differentiated susceptibility, not insensitivity *(Proposed)*
   - [CLAIM-1827](../record/claims.d/CLAIM-1827.md) — A context's organization, not only its content, fixes the practical authority its contributions have over later activity, so two conversations with the same information can organize intellectual activity differently *(Proposed)*
     - [CLAIM-1812](../record/claims.d/CLAIM-1812.md) — Context construction should aim to keep a learner appropriately responsive to future evidence, not only to maximize immediate task performance *(Proposed)*
+  - [CLAIM-1973](../record/claims.d/CLAIM-1973.md) — The emotion is the state of readiness, and its expression is the claim to precedence *(Proposed)*
   - [CLAIM-484](../record/claims.d/CLAIM-484.md) — Internal conflict as precedence–authority gap *(Active)*
   - [CLAIM-548](../record/claims.d/CLAIM-548.md) — A motive can act without expecting success *(Active)*
     - [CLAIM-1793](../record/claims.d/CLAIM-1793.md) — Some regulatory difficulties are better investigated as the organization of transitions among regimes than as a generic deficit of motivation, with ADHD a candidate domain for testing it *(Proposed)* — also rests on CLAIM-283

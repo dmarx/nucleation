@@ -81,18 +81,18 @@ no open copy found, would complete the near literature. The lead stays
 Open; whether to mark it Done is the owner's.
 
 ## Note of 2026-12-08: the Deferred works read
-<!-- inactive-ok-file: THEORY-tmp1rhvp THEORY-tmpxlei9 THEORY-tmpvprk5 THEORY-tmp8bs4c ARG-tmpxhid2 CLAIM-1076 CLAIM-1069 — new or Proposed; filed by the lead's readings run of 2026-12-08, and the verdict and alternative it bears on -->
+<!-- inactive-ok-file: THEORY-2578 THEORY-2632 THEORY-2629 THEORY-2593 ARG-312 CLAIM-1076 CLAIM-1069 — new or Proposed; filed by the lead's readings run of 2026-12-08, and the verdict and alternative it bears on -->
 
 A readings run on the branch claude/lead-106-readings took the seven
 works registered as Deferred by the note above, in its order, following
 the run-lead and read-and-file skills. No email address was sent to any
 service.
 
-**Read** (four): Blekic and colleagues 2025 ([LIT-3149](../literature.d/LIT-3149.md), [NOTE-tmpdyn4c](../notes.d/NOTE-tmpdyn4c.md),
-[THEORY-tmp1rhvp](../theory.d/THEORY-tmp1rhvp.md)), Kimble and colleagues 2014 ([LIT-3178](../literature.d/LIT-3178.md), [NOTE-tmpy0de3](../notes.d/NOTE-tmpy0de3.md),
-[THEORY-tmpxlei9](../theory.d/THEORY-tmpxlei9.md)), Andrews and colleagues 2023 ([LIT-3180](../literature.d/LIT-3180.md), [NOTE-tmpo32s5](../notes.d/NOTE-tmpo32s5.md),
-[THEORY-tmpvprk5](../theory.d/THEORY-tmpvprk5.md)) and Tyson, Ehlers and Wild 2025 ([LIT-3167](../literature.d/LIT-3167.md),
-[NOTE-tmpaksrp](../notes.d/NOTE-tmpaksrp.md), [THEORY-tmp8bs4c](../theory.d/THEORY-tmp8bs4c.md)). **Not read** (three): Kimble, Cappello
+**Read** (four): Blekic and colleagues 2025 ([LIT-3149](../literature.d/LIT-3149.md), [NOTE-2493](../notes.d/NOTE-2493.md),
+[THEORY-2578](../theory.d/THEORY-2578.md)), Kimble and colleagues 2014 ([LIT-3178](../literature.d/LIT-3178.md), [NOTE-2535](../notes.d/NOTE-2535.md),
+[THEORY-2632](../theory.d/THEORY-2632.md)), Andrews and colleagues 2023 ([LIT-3180](../literature.d/LIT-3180.md), [NOTE-2511](../notes.d/NOTE-2511.md),
+[THEORY-2629](../theory.d/THEORY-2629.md)) and Tyson, Ehlers and Wild 2025 ([LIT-3167](../literature.d/LIT-3167.md),
+[NOTE-2486](../notes.d/NOTE-2486.md), [THEORY-2593](../theory.d/THEORY-2593.md)). **Not read** (three): Kimble, Cappello
 and Fleming 2023 ([LIT-3171](../literature.d/LIT-3171.md)) is Unfetched, its only open copy an SSRN
 preprint behind a Cloudflare challenge; Milanak and colleagues 2018
 ([LIT-3168](../literature.d/LIT-3168.md)) and Sack and colleagues 2016 ([LIT-3146](../literature.d/LIT-3146.md)) are Unavailable, with
@@ -106,7 +106,7 @@ trauma-exposed controls.
   much is scanned, but no recall and no context. Shorter scanpaths in
   PTSD, reliable against unexposed controls only (against trauma-exposed
   controls p = .046, short of the corrected .016). Neither supports nor
-  contradicts the first prediction; [ARG-tmpxhid2](../arguments.d/ARG-tmpxhid2.md) rejects counting it for
+  contradicts the first prediction; [ARG-312](../arguments.d/ARG-312.md) rejects counting it for
   [CLAIM-1076](../claims.d/CLAIM-1076.md).
 - Kimble and colleagues 2014: no PTSD and no recall. Instructed threat
   search widened scanning of ambiguous scenes. Not a test of the first

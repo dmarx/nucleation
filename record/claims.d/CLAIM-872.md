@@ -47,7 +47,7 @@ summary: >-
   adopting it is the owner's call.
 ---
 <!-- inactive-ok-file: CLAIM-441 CLAIM-440 THEORY-2208 THEORY-2207 — Proposed, new or Unfetched; the objection this corroborates, the account it bears on, the readings it rests on and the unread works that could defeat or extend it -->
-<!-- inactive-ok-file: THEORY-tmpjr4yu THEORY-tmp6oh2g ARG-tmpxp12w — new on 2026-12-08; the readings and support judgement filed by the lead's run of that date, cited in the dated note -->
+<!-- inactive-ok-file: THEORY-2605 THEORY-2590 ARG-313 — new on 2026-12-08; the readings and support judgement filed by the lead's run of that date, cited in the dated note -->
 
 # CLAIM-872: Flow's positivity is during, not after
 
@@ -95,12 +95,12 @@ piece of evidence, not two. The unread studies the search registered
 
 ## Note of 2026-12-08: a third in-episode report, and affect after flow ([LEAD-054](../leads.d/LEAD-054.md))
 
-Vargas et al. ([THEORY-tmpjr4yu](../theory.d/THEORY-tmpjr4yu.md)) is a third in-episode report and the first
+Vargas et al. ([THEORY-2605](../theory.d/THEORY-2605.md)) is a third in-episode report and the first
 from a sample other than Potsdam's: within persons momentary flow predicts
 momentary happiness (b = 0.61). It is written as corroborating this claim,
 weakly, since its flow score includes "I enjoy doing this activity" and was
-always asked first ([ARG-tmpxp12w](../arguments.d/ARG-tmpxp12w.md)). On "That nothing follows flow": Ilies et
-al. ([THEORY-tmp6oh2g](../theory.d/THEORY-tmp6oh2g.md)), the stand-in for Fullagar and Kelloway ([LIT-3072](../literature.d/LIT-3072.md),
+always asked first ([ARG-313](../arguments.d/ARG-313.md)). On "That nothing follows flow": Ilies et
+al. ([THEORY-2590](../theory.d/THEORY-2590.md)), the stand-in for Fullagar and Kelloway ([LIT-3072](../literature.d/LIT-3072.md),
 Unavailable), find end-of-day positive affect higher on days with more flow
 (b = .12, 2 per cent of within-person variance), with no affect measured at
 the flow reports and no control for earlier affect. That is not the second

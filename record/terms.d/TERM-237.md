@@ -77,7 +77,7 @@ which is this term's centre. The term is unchanged.
 
 ## Note of 2026-12-08: Segundo-Ortin (2022), read
 
-From [NOTE-tmpjojae](../notes.d/NOTE-tmpjojae.md) ([LIT-3730](../literature.d/LIT-3730.md)). **A parallel and a contrast, no relation.** To
+From [NOTE-2501](../notes.d/NOTE-2501.md) ([LIT-3730](../literature.d/LIT-3730.md)). **A parallel and a contrast, no relation.** To
 the education of attention, which the note on Rietveld and Kiverstein reads
 as others shaping salience, the paper adds that others educate what one
 *seeks*, through roles and a "field of promoted action" (p. 11). The

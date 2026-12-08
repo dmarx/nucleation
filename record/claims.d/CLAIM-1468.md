@@ -51,7 +51,7 @@ summary: >-
   Foods Explained"); adopting it is the owner's call.
 ---
 <!-- inactive-ok-file: THEORY-2328 — Proposed; the reading that corroborates this claim -->
-<!-- inactive-ok-file: ARG-tmpo7mps — new, filed by the lead's run of 2026-12-08 from the reading -->
+<!-- inactive-ok-file: ARG-307 — new, filed by the lead's run of 2026-12-08 from the reading -->
 
 <!-- inactive-ok-file: CLAIM-1437 — Proposed; alternative D, the claim objected to -->
 
@@ -102,12 +102,12 @@ coincide; the claim is only that they need not.
 ## Note of 2026-12-08: Van Kleef (2009), read
 
 Evidence, with an edge. Van Kleef's EASI model ([THEORY-2328](../theory.d/THEORY-2328.md), read in
-[NOTE-tmphg1e2](../notes.d/NOTE-tmphg1e2.md) for [LEAD-313](../leads.d/LEAD-313.md)) reports that the same expressed anger can draw
+[NOTE-2497](../notes.d/NOTE-2497.md) for [LEAD-313](../leads.d/LEAD-313.md)) reports that the same expressed anger can draw
 a concession by the inferential path and, by the affective path,
 reciprocal anger, dislike, and retaliation when it is judged
 inappropriate (pp. 185-187): the receiver's affect is changed and nothing
 is granted. [THEORY-2328](../theory.d/THEORY-2328.md) now `corroborates` this claim; the support
-judgement is [ARG-tmpo7mps](../arguments.d/ARG-tmpo7mps.md), for interpersonal expression only. Scarantino
-([NOTE-tmp3b3br](../notes.d/NOTE-tmp3b3br.md)) agrees in his terms: an expression's effects on a
+judgement is [ARG-307](../arguments.d/ARG-307.md), for interpersonal expression only. Scarantino
+([NOTE-2471](../notes.d/NOTE-2471.md)) agrees in his terms: an expression's effects on a
 receiver, inference and affective reaction among them, are not its moves
 (p. 177).

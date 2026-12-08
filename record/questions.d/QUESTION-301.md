@@ -235,10 +235,10 @@ or of legacy was taken. [THEORY-2563](../theory.d/THEORY-2563.md) `bears_on` thi
 Open.
 
 ## Note of 2026-12-08: Law, Young and Syropoulos's panel, read
-<!-- inactive-ok-file: THEORY-tmpymo8o — new; filed by the lead's readings run of 2026-12-08 -->
+<!-- inactive-ok-file: THEORY-2636 — new; filed by the lead's readings run of 2026-12-08 -->
 
 **Evidence against the bridge from prudence to posterity, now read**
-([LIT-3084](../literature.d/LIT-3084.md), [NOTE-tmpeefsj](../notes.d/NOTE-tmpeefsj.md); [THEORY-tmpymo8o](../theory.d/THEORY-tmpymo8o.md), which `bears_on` this
+([LIT-3084](../literature.d/LIT-3084.md), [NOTE-2494](../notes.d/NOTE-2494.md); [THEORY-2636](../theory.d/THEORY-2636.md), which `bears_on` this
 question). The panel's report, unverified in the notes of 2026-11-22, holds
 in the text: within persons over a year, "IGC predicted increases in FSC
 across waves (β = 0.05, SE = 0.02, p = .025), whereas FSC did not predict
@@ -251,6 +251,6 @@ measured, and the continuity measured is with one's own future self, not
 with future people. Small effects, heavy attrition (2,090 to 613). The
 question stays open.
 
-Law, Syropoulos, Young and O'Connor ([LIT-3083](../literature.d/LIT-3083.md), [NOTE-tmp9t2w8](../notes.d/NOTE-tmp9t2w8.md)), read the
+Law, Syropoulos, Young and O'Connor ([LIT-3083](../literature.d/LIT-3083.md), [NOTE-2485](../notes.d/NOTE-2485.md)), read the
 same day, has no bearing on legacy: its intervention asks what one can do
 for later people, not how one will be remembered.

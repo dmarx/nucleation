@@ -1,12 +1,12 @@
 ### Added
 
-- Readings for [LEAD-047](record/leads.d/LEAD-047.md) of Korn et al. 2017 ([NOTE-tmp7aw1i](record/notes.d/NOTE-tmp7aw1i.md),
-  [THEORY-tmpkmqfx](record/theory.d/THEORY-tmpkmqfx.md)), Pittig & Wong 2021 ([NOTE-tmpq1qj8](record/notes.d/NOTE-tmpq1qj8.md), [THEORY-tmpt0qjn](record/theory.d/THEORY-tmpt0qjn.md))
-  and Vervliet & Indekeu 2015 ([NOTE-tmptfhv1](record/notes.d/NOTE-tmptfhv1.md), [THEORY-tmp4kk3w](record/theory.d/THEORY-tmp4kk3w.md)), each read
+- Readings for [LEAD-047](record/leads.d/LEAD-047.md) of Korn et al. 2017 ([NOTE-2478](record/notes.d/NOTE-2478.md),
+  [THEORY-2607](record/theory.d/THEORY-2607.md)), Pittig & Wong 2021 ([NOTE-2518](record/notes.d/NOTE-2518.md), [THEORY-2622](record/theory.d/THEORY-2622.md))
+  and Vervliet & Indekeu 2015 ([NOTE-2529](record/notes.d/NOTE-2529.md), [THEORY-2583](record/theory.d/THEORY-2583.md)), each read
   for whether it measures or manipulates a defensive process's authority
   apart from the threat represented.
-- Support judgements [ARG-tmpielt5](record/arguments.d/ARG-tmpielt5.md) (Proposed), [ARG-tmpxapk4](record/arguments.d/ARG-tmpxapk4.md) (Proposed)
-  and [ARG-tmpfm1ej](record/arguments.d/ARG-tmpfm1ej.md) (Rejected) on what these readings carry for [CLAIM-446](record/claims.d/CLAIM-446.md).
+- Support judgements [ARG-303](record/arguments.d/ARG-303.md) (Proposed), [ARG-311](record/arguments.d/ARG-311.md) (Proposed)
+  and [ARG-301](record/arguments.d/ARG-301.md) (Rejected) on what these readings carry for [CLAIM-446](record/claims.d/CLAIM-446.md).
 
 ### Changed
 

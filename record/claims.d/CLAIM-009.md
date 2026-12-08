@@ -44,7 +44,7 @@ bears_on:
 <!-- ref::uses-file: TERM-031 — stated in "frame, as a measurement context"; the body applies the term without naming it -->
 <!-- inactive-ok-file: THEORY-013 — Proposed; open, and cited as open: the claim, argument or reading is under test, not settled -->
 <!-- inactive-ok-file: CLAIM-115 — Superseded by CLAIM-220; cited as it stood, not as what the record now holds -->
-<!-- inactive-ok-file: CLAIM-tmp52ucw — Proposed; filed by the lead's readings run of 2026-12-08 -->
+<!-- inactive-ok-file: CLAIM-1964 — Proposed; filed by the lead's readings run of 2026-12-08 -->
 
 # CLAIM-009: Pragmatic judgements may be contextual
 
@@ -106,9 +106,9 @@ interpreter.
 
 ## Note of 2026-12-08: the readings the lead named, done
 
-[LEAD-182](../leads.d/LEAD-182.md)'s remaining readings are filed ([NOTE-tmpkhoif](../notes.d/NOTE-tmpkhoif.md), [NOTE-tmprtimq](../notes.d/NOTE-tmprtimq.md),
-[NOTE-tmpwaapn](../notes.d/NOTE-tmpwaapn.md)). None is the analysis this claim waits on. One constraint
+[LEAD-182](../leads.d/LEAD-182.md)'s remaining readings are filed ([NOTE-2504](../notes.d/NOTE-2504.md), [NOTE-2522](../notes.d/NOTE-2522.md),
+[NOTE-2533](../notes.d/NOTE-2533.md)). None is the analysis this claim waits on. One constraint
 for the test that would be: a format that forces the two answers of a
 context to differ makes a four-context design unable to show
-contextuality at all ([CLAIM-tmp52ucw](CLAIM-tmp52ucw.md)); the free-answer design of [CASE-329](../cases.d/CASE-329.md)
+contextuality at all ([CLAIM-1964](CLAIM-1964.md)); the free-answer design of [CASE-329](../cases.d/CASE-329.md)
 is not of that kind.

@@ -22,7 +22,7 @@ summary: >-
   answers, filed for the owner to choose among.
 ---
 <!-- inactive-ok-file: THEORY-2328 — Proposed; the confirmed reading of Van Kleef -->
-<!-- inactive-ok-file: CLAIM-tmpzanrt THEORY-tmp9pyba THEORY-tmplm3bk THEORY-tmprrt7e ARG-tmpo7mps — new, filed by the lead's run of 2026-12-08 from the readings -->
+<!-- inactive-ok-file: CLAIM-1973 THEORY-2595 THEORY-2609 THEORY-2621 ARG-307 — new, filed by the lead's run of 2026-12-08 from the readings -->
 <!-- inactive-ok-file: CLAIM-440 CLAIM-442 CLAIM-527 CLAIM-435 TERM-076 THEORY-101 — Proposed; the entries this question asks about, with their standing -->
 <!-- inactive-ok-file: CLAIM-1349 CLAIM-1348 CLAIM-1347 CLAIM-1437 CLAIM-1376 — Proposed or new; the alternative answers filed with this question -->
 
@@ -98,25 +98,25 @@ A5 §8 (ChatGPT, 2026-11-28) says its first two candidates "bear most directly o
 ## Note of 2026-12-08: the communicative accounts of emotion, read
 
 [LEAD-313](../leads.d/LEAD-313.md)'s three non-book works were read for alternative D,
-[CLAIM-1437](../claims.d/CLAIM-1437.md): Scarantino (2017, [NOTE-tmp3b3br](../notes.d/NOTE-tmp3b3br.md)), Van Kleef (2009,
-[NOTE-tmphg1e2](../notes.d/NOTE-tmphg1e2.md)) and Keltner and Haidt (1999, [NOTE-tmpz6cut](../notes.d/NOTE-tmpz6cut.md)). Fridlund's
+[CLAIM-1437](../claims.d/CLAIM-1437.md): Scarantino (2017, [NOTE-2471](../notes.d/NOTE-2471.md)), Van Kleef (2009,
+[NOTE-2497](../notes.d/NOTE-2497.md)) and Keltner and Haidt (1999, [NOTE-2539](../notes.d/NOTE-2539.md)). Fridlund's
 book ([LIT-3301](../literature.d/LIT-3301.md)) is out of the run's scope.
 
 - A communicative account can keep Frijda's action readiness as the
   content communicated: Scarantino's does, and needs it, since an
   expression's commitment is credible because the emotion's tendency has
-  control precedence ([THEORY-tmp9pyba](../theory.d/THEORY-tmp9pyba.md)).
+  control precedence ([THEORY-2595](../theory.d/THEORY-2595.md)).
 - It does so with the state named the emotion and the act named the
   expression. That arrangement is filed as an alternative beside D,
-  [CLAIM-tmpzanrt](../claims.d/CLAIM-tmpzanrt.md), which keeps D's split without splitting [TERM-094](../terms.d/TERM-094.md). The
+  [CLAIM-1973](../claims.d/CLAIM-1973.md), which keeps D's split without splitting [TERM-094](../terms.d/TERM-094.md). The
   owner chooses between them, or neither.
 - A grant is one kind of an expression's effect among others (Van Kleef's
-  inference and affective reaction; [THEORY-2328](../theory.d/THEORY-2328.md), [ARG-tmpo7mps](../arguments.d/ARG-tmpo7mps.md) for
+  inference and affective reaction; [THEORY-2328](../theory.d/THEORY-2328.md), [ARG-307](../arguments.d/ARG-307.md) for
   [CLAIM-1468](../claims.d/CLAIM-1468.md)).
 - "Communicating" has a worked thin sense, designed by intention or
-  selection to influence through information ([THEORY-tmplm3bk](../theory.d/THEORY-tmplm3bk.md)), but for an
+  selection to influence through information ([THEORY-2609](../theory.d/THEORY-2609.md)), but for an
   organization's processes the design must be argued, not assumed
-  ([THEORY-tmprrt7e](../theory.d/THEORY-tmprrt7e.md)).
+  ([THEORY-2621](../theory.d/THEORY-2621.md)).
 
 The readings bear on D and its variant; they say nothing for or against
 A, B or C.

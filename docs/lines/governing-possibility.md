@@ -18,7 +18,7 @@ regulation as the governance of which organizations a system can attain, sustain
 | QUESTION | 3 | 0 | 0 | 0 | 3 |
 | TERM | 3 | 8 | 0 | 0 | 11 |
 | CASE | 3 | 0 | 0 | 0 | 3 |
-| ARG | 2 | 1 | 0 | 0 | 3 |
+| ARG | 2 | 3 | 0 | 0 | 5 |
 | DISTINCTION | 0 | 1 | 0 | 0 | 1 |
 | LEAD | 7 | 0 | 0 | 0 | 7 |
 
@@ -63,6 +63,7 @@ THEORY, LIT and NOTE entries a member names, or that name a member, with
 the members they touch. A member linked only through a reading is attached
 through it.
 
+- [THEORY-2635](../../record/theory.d/THEORY-2635.md) — Opportunities are a commons; institutions govern them only by allocating their specification *(Proposed)* ← [CLAIM-1961](../../record/claims.d/CLAIM-1961.md), [ARG-294](../../record/arguments.d/ARG-294.md), [ARG-295](../../record/arguments.d/ARG-295.md)
 - [THEORY-2568](../../record/theory.d/THEORY-2568.md) — Rietveld and Kiverstein hold that affordances are relations between aspects of the material environment and abilities available in a form of life *(Proposed)* ← [CLAIM-1961](../../record/claims.d/CLAIM-1961.md), [ARG-289](../../record/arguments.d/ARG-289.md)
 - [THEORY-153](../../record/theory.d/THEORY-153.md) — Viability needs five recursive subsystems *(Proposed)* ← [CLAIM-099](../../record/claims.d/CLAIM-099.md)
 - [THEORY-1335](../../record/theory.d/THEORY-1335.md) — Enabling constraints yield top-down governance *(Active)* ← [CLAIM-582](../../record/claims.d/CLAIM-582.md)
@@ -196,6 +197,8 @@ lines.
 - [ARG-077](../../record/arguments.d/ARG-077.md), Active, 0 rest on it: Capacity barrier → reaching costs more [grounds [CASE-233](../../record/cases.d/CASE-233.md)] (also: realizability, readiness)
 - [ARG-238](../../record/arguments.d/ARG-238.md), Active, 0 rest on it: Stored work → governance across time [concludes [CLAIM-1060](../../record/claims.d/CLAIM-1060.md)] (also: readiness, realizability)
 - [ARG-289](../../record/arguments.d/ARG-289.md), Proposed, 0 rest on it: Rietveld and Kiverstein's landscape of affordances, as evidence, shows that what a form of life affords and what solicits an individual need not coincide [grounds [THEORY-2568](../../record/theory.d/THEORY-2568.md); concludes [CLAIM-1961](../../record/claims.d/CLAIM-1961.md)] (also: organization-of-perspective)
+- [ARG-294](../../record/arguments.d/ARG-294.md), Proposed, 0 rest on it: Werner and Hardt's split of afforded opportunities from allocated realizations, as evidence, shows that what is afforded to a collective and what its members may realize need not coincide [grounds [THEORY-2635](../../record/theory.d/THEORY-2635.md); concludes [CLAIM-1961](../../record/claims.d/CLAIM-1961.md)] (also: organization-of-perspective)
+- [ARG-295](../../record/arguments.d/ARG-295.md), Proposed, 0 rest on it: Werner and Hardt's account of opportunities as a commons, as evidence, shows that untried possibility is governed indirectly, through who may specify it, not left ungoverned [grounds [THEORY-2635](../../record/theory.d/THEORY-2635.md); concludes [CLAIM-1173](../../record/claims.d/CLAIM-1173.md)] (also: realizability)
 
 ### DISTINCTION
 

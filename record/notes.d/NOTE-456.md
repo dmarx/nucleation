@@ -184,7 +184,7 @@ neither open question: it does not test perceptual crossing. The wording is the 
 
 ## Note of 2026-12-08: De Jaegher, Di Paolo and Gallagher (2010), read
 
-[LIT-3732](../literature.d/LIT-3732.md), read in full in [NOTE-tmpbletg](NOTE-tmpbletg.md). **Background: the same authors'
+[LIT-3732](../literature.d/LIT-3732.md), read in full in [NOTE-2487](NOTE-2487.md). **Background: the same authors'
 restatement, with a role scheme added.** It recasts this paper's
 definition ("see [11], p. 493", p. 443) and answers in part the first open
 question above: Box 1 lists methods for studying interaction (dual EEG,
@@ -193,7 +193,7 @@ proposes a test, "testing the infant's susceptibility to external
 distraction when engaged vs. disengaged from the interaction". It gives the
 figures for the perceptual-crossing result C4 reports (65.9% against 23%
 of clicks; 52.2% against 15.2% of encounters; pp. 444-445), still
-second-hand (Auvray et al. 2009, [LIT-tmp52jl1](../literature.d/LIT-tmp52jl1.md)). It restates C5 more
+second-hand (Auvray et al. 2009, [LIT-3829](../literature.d/LIT-3829.md)). It restates C5 more
 strongly and still without evidence: mirror-neuron activity "might even
 turn out to be epiphenomenal" (p. 445). The coercion exclusion C2 rests on
 is repeated: "The definition excludes such cases, for example situations

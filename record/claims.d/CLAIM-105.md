@@ -102,7 +102,7 @@ bears_on:
 <!-- inactive-ok-file: CLAIM-896 CASE-328 CASE-329 — new; filed by LEAD-182 on 2026-11-22 -->
 <!-- inactive-ok-file: CLAIM-201 — Proposed; the narrowing of the headline after the audit, cited in the history -->
 <!-- inactive-ok-file: CLAIM-005 — Proposed; open, and cited as open: the claim, argument or reading is under test, not settled -->
-<!-- inactive-ok-file: CLAIM-tmp52ucw — Proposed; filed by the lead's readings run of 2026-12-08 -->
+<!-- inactive-ok-file: CLAIM-1964 — Proposed; filed by the lead's readings run of 2026-12-08 -->
 
 # CLAIM-105: Local meanings kept, global structure changed
 
@@ -258,9 +258,9 @@ does. The claim is unchanged.
 
 ## Note of 2026-12-08: still no adequately powered test
 
-The works [LEAD-182](../leads.d/LEAD-182.md)'s search found have been read ([NOTE-tmpkhoif](../notes.d/NOTE-tmpkhoif.md),
-[NOTE-tmprtimq](../notes.d/NOTE-tmprtimq.md), [NOTE-tmpwaapn](../notes.d/NOTE-tmpwaapn.md)). None is a CbD test on pragmatic judgements;
+The works [LEAD-182](../leads.d/LEAD-182.md)'s search found have been read ([NOTE-2504](../notes.d/NOTE-2504.md),
+[NOTE-2522](../notes.d/NOTE-2522.md), [NOTE-2533](../notes.d/NOTE-2533.md)). None is a CbD test on pragmatic judgements;
 the one new test on elicited judgements, on faces, cannot be contextual by
-its design ([CLAIM-tmp52ucw](CLAIM-tmp52ucw.md)). The documentation this claim relies on, that
+its design ([CLAIM-1964](CLAIM-1964.md)). The documentation this claim relies on, that
 no adequately powered CbD test on pragmatic judgements has been run, is
 unchanged.

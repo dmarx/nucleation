@@ -25,7 +25,7 @@ name a work in `works:`. Edit those, not this page.*
 | [Nucleation as a Case Study in Applying Luria beyond Software Development](luria-beyond-software.md) | 7 | 5 | 0 | none yet |
 | [Hyperarticles, Editorial Feeds, and Scientific Publishing over Governed Research Records](hyperarticles.md) | 23 | 7 | 0 | none yet |
 | [Nucleation Hyperarticle Atlas](atlas.md) | 54 | 46 | 18 | none yet |
-| [The Organizational Origins of Misalignment](organizational-origins-of-misalignment.md) | 702 | 494 | 28 | none yet |
+| [The Organizational Origins of Misalignment](organizational-origins-of-misalignment.md) | 704 | 494 | 32 | none yet |
 | [The Identity and Development of Organization](identity-and-development-of-organization.md) | 2 | 2 | 0 | none yet |
 | [A Theory of Distinctions](theory-of-distinctions.md) | 2 | 2 | 0 | none yet |
 | [The Organization of Inquiry](organization-of-inquiry.md) | 1 | 1 | 0 | none yet |

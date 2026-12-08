@@ -160,7 +160,7 @@ account stands as it was. The wording is the reader's (Claude, in this session).
 
 ## Note of 2026-12-08: Kirchhoff and Kiverstein (2020), read
 
-[LIT-3729](../literature.d/LIT-3729.md), read in [NOTE-tmppdl5b](../notes.d/NOTE-tmppdl5b.md), account [THEORY-tmp5dt0o](THEORY-tmp5dt0o.md). Answered, not
+[LIT-3729](../literature.d/LIT-3729.md), read in [NOTE-2516](../notes.d/NOTE-2516.md), account [THEORY-2585](THEORY-2585.md). Answered, not
 refuted, as Jurgens and Kirchhoff (2019) above. The paper meets the
 coupling-constitution charge by rejecting the internalist starting point,
 "Our argument for ECM does not rest on such an internalist starting point"
@@ -172,7 +172,7 @@ premise this account asks for is not supplied. No relation written.
 
 ## Note of 2026-12-08: De Jaegher, Di Paolo and Gallagher (2010), read
 
-[LIT-3732](../literature.d/LIT-3732.md), read in full in [NOTE-tmpbletg](../notes.d/NOTE-tmpbletg.md). **Background: a case of the
+[LIT-3732](../literature.d/LIT-3732.md), read in full in [NOTE-2487](../notes.d/NOTE-2487.md). **Background: a case of the
 inference this account says needs a further premise; no relation.** De
 Jaegher, Di Paolo and Gallagher conclude from the dynamics of coupling in
 perceptual crossing that "the interaction process is not only enabling but
@@ -184,8 +184,8 @@ session).
 
 ## Note of 2026-12-08: Downey (2016), read
 
-Downey's PhD thesis, [LIT-tmpdgpmu](../literature.d/LIT-tmpdgpmu.md), Chapter Four read in [NOTE-tmpglxer](../notes.d/NOTE-tmpglxer.md) (the
-neighbour of [LIT-3746](../literature.d/LIT-3746.md), Unfetched); account [THEORY-tmp7o4p0](THEORY-tmp7o4p0.md). **Background: a
+Downey's PhD thesis, [LIT-3840](../literature.d/LIT-3840.md), Chapter Four read in [NOTE-2496](../notes.d/NOTE-2496.md) (the
+neighbour of [LIT-3746](../literature.d/LIT-3746.md), Unfetched); account [THEORY-2591](THEORY-2591.md). **Background: a
 case of the inference this account says needs a further premise; no
 relation.** Downey argues from split-brain patients' coupling with body
 and world (cross-cueing) to the cues' being "constitutive of experience"
@@ -202,7 +202,7 @@ answered by it. The wording is the reader's (Claude, in this session).
 
 ## Note of 2026-12-08: Gallagher (2013), read
 
-[LIT-3761](../literature.d/LIT-3761.md), read in [NOTE-tmp2ufur](../notes.d/NOTE-tmp2ufur.md) (account [THEORY-tmpy34d4](THEORY-tmpy34d4.md)). **A reply that
+[LIT-3761](../literature.d/LIT-3761.md), read in [NOTE-2470](../notes.d/NOTE-2470.md) (account [THEORY-2633](THEORY-2633.md)). **A reply that
 grants the point.** Gallagher concedes it: "Clearly Adams and Aizawa are
 correct to suggest that some factors are causal and not constitutive"
 (manuscript p. 8). His further premise is a modal test, "The idea that x is

@@ -84,14 +84,14 @@ reactions they constrain ([CLAIM-395](../claims.d/CLAIM-395.md)), and a Petri ne
 catalysts from reactants unless the net is written to.
 
 ## Note of 2026-12-08: what the run did
-<!-- inactive-ok-block: THEORY-tmp5qru2 THEORY-tmpq73w6 THEORY-tmpxaahf THEORY-tmpmatog — Proposed, Rejected or new; entries filed or checked by the lead's run of this date -->
+<!-- inactive-ok-block: THEORY-2587 THEORY-2617 THEORY-2631 THEORY-2612 — Proposed, Rejected or new; entries filed or checked by the lead's run of this date -->
 
 Run on branch claude/lead-399-readings. Read: [LIT-3567](../literature.d/LIT-3567.md) (arXiv preprint, in
-full; [NOTE-tmpy5u9i](../notes.d/NOTE-tmpy5u9i.md), [THEORY-tmp5qru2](../theory.d/THEORY-tmp5qru2.md)), [LIT-3575](../literature.d/LIT-3575.md) (arXiv v4; [NOTE-tmp20goq](../notes.d/NOTE-tmp20goq.md),
-[THEORY-tmpq73w6](../theory.d/THEORY-tmpq73w6.md)), [LIT-3570](../literature.d/LIT-3570.md) (the authors' HAL deposit, Europe PMC having
-answered HTTP 500; [NOTE-tmp7mn5f](../notes.d/NOTE-tmp7mn5f.md), [THEORY-tmpxaahf](../theory.d/THEORY-tmpxaahf.md)). [LIT-3552](../literature.d/LIT-3552.md) is Unfetched:
+full; [NOTE-2536](../notes.d/NOTE-2536.md), [THEORY-2587](../theory.d/THEORY-2587.md)), [LIT-3575](../literature.d/LIT-3575.md) (arXiv v4; [NOTE-2468](../notes.d/NOTE-2468.md),
+[THEORY-2617](../theory.d/THEORY-2617.md)), [LIT-3570](../literature.d/LIT-3570.md) (the authors' HAL deposit, Europe PMC having
+answered HTTP 500; [NOTE-2480](../notes.d/NOTE-2480.md), [THEORY-2631](../theory.d/THEORY-2631.md)). [LIT-3552](../literature.d/LIT-3552.md) is Unfetched:
 its one located copy is behind a Cloudflare challenge; its stand-in,
-Hordijk (2023), [LIT-tmprh06x](../literature.d/LIT-tmprh06x.md), was read ([NOTE-tmpqhuwn](../notes.d/NOTE-tmpqhuwn.md), [THEORY-tmpmatog](../theory.d/THEORY-tmpmatog.md)).
+Hordijk (2023), [LIT-3862](../literature.d/LIT-3862.md), was read ([NOTE-2520](../notes.d/NOTE-2520.md), [THEORY-2612](../theory.d/THEORY-2612.md)).
 
 The lead's question, per work:
 
@@ -102,18 +102,18 @@ The lead's question, per work:
   self-replicable siphon is [CLAIM-516](../claims.d/CLAIM-516.md)'s cycle, their open "competition" is
   its "not sufficient", and their persistence theorem never applies.
 - **Blokhuis, Lacoste and Nghe**: corroborates "necessary, not sufficient"
-  ([ARG-tmpby9ai](../arguments.d/ARG-tmpby9ai.md)); does not test the one-member clause, since no core has a
+  ([ARG-298](../arguments.d/ARG-298.md)); does not test the one-member clause, since no core has a
   self-loop under their convention (the lead's third bullet).
 - **Hordijk and Steel, via Hordijk (2023)**: the maxRAF of the translated
   system is exactly [CLAIM-516](../claims.d/CLAIM-516.md)'s set of capacities with a cycle among their
-  ancestors; structural, not dynamic. [ARG-tmpm6r3x](../arguments.d/ARG-tmpm6r3x.md) (Rejected): the
+  ancestors; structural, not dynamic. [ARG-305](../arguments.d/ARG-305.md) (Rejected): the
   literature does not prove [CLAIM-516](../claims.d/CLAIM-516.md).
 
 The correspondence the lead proposed holds for production that vanishes
 only when every producer does (siphons are exactly the ancestor-closed
-sets) and one way for production needing every producer ([CLAIM-tmpq6a70](../claims.d/CLAIM-tmpq6a70.md),
-[CASE-tmpo6hrx](../cases.d/CASE-tmpo6hrx.md), scratch/studies/lead-399/). [QUESTION-580](../questions.d/QUESTION-580.md) gets a partial
-answer for degenerate RAFs ([CLAIM-tmptl3mq](../claims.d/CLAIM-tmptl3mq.md)). Three expected readings were
+sets) and one way for production needing every producer ([CLAIM-1969](../claims.d/CLAIM-1969.md),
+[CASE-476](../cases.d/CASE-476.md), scratch/studies/lead-399/). [QUESTION-580](../questions.d/QUESTION-580.md) gets a partial
+answer for degenerate RAFs ([CLAIM-1972](../claims.d/CLAIM-1972.md)). Three expected readings were
 checked: [THEORY-2507](../theory.d/THEORY-2507.md) is confirmed and its `promote_when` met; [THEORY-2504](../theory.d/THEORY-2504.md)
 and [THEORY-2498](../theory.d/THEORY-2498.md) are corrected by the new readings; [THEORY-2480](../theory.d/THEORY-2480.md) is
 confirmed at second hand only.

@@ -61,7 +61,7 @@ summary: >-
   the exchange "Hyper Palatable Foods Explained"); adopting it is the
   owner's call.
 ---
-<!-- inactive-ok-file: THEORY-tmprrt7e — new, filed by the lead's run of 2026-12-08 from the reading -->
+<!-- inactive-ok-file: THEORY-2621 — new, filed by the lead's run of 2026-12-08 from the reading -->
 
 <!-- inactive-ok-file: CLAIM-437 CLAIM-1376 CLAIM-1437 CLAIM-661 — Proposed; the held entries this claim is set beside -->
 <!-- inactive-ok-file: CLAIM-1470 TERM-192 CLAIM-1467 CLAIM-1474 — filed from the same exchange, Proposed -->
@@ -129,7 +129,7 @@ case for self-governance).
 
 ## Note of 2026-12-08: Keltner and Haidt (1999), read
 
-A parallel, no edge. Keltner and Haidt ([NOTE-tmpz6cut](../notes.d/NOTE-tmpz6cut.md), for [LEAD-313](../leads.d/LEAD-313.md))
+A parallel, no edge. Keltner and Haidt ([NOTE-2539](../notes.d/NOTE-2539.md), for [LEAD-313](../leads.d/LEAD-313.md))
 sort emotion's social functions by four levels, individual, dyad, group
 and culture, each the system the function is for. Their levels are of
 function, not of affect, and they expect functions at adjoining levels to
@@ -137,5 +137,5 @@ function, not of affect, and they expect functions at adjoining levels to
 claim's case, an event significant with one sign at one level and the
 other at another, is that possible conflict. Their warning that functional
 explanation weakens from selected function to interpretive fit as the
-level rises ([THEORY-tmprrt7e](../theory.d/THEORY-tmprrt7e.md)) applies to any function this claim
+level rises ([THEORY-2621](../theory.d/THEORY-2621.md)) applies to any function this claim
 attributes at an organization's level.

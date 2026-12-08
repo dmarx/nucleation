@@ -82,8 +82,8 @@ reading does not bear on which rival holds. No status changes.
 ## Note of 2026-12-08: three of [LEAD-047](../leads.d/LEAD-047.md)'s nearest designs, read
 
 [LEAD-047](../leads.d/LEAD-047.md)'s readings of 2026-12-08 read Korn et al. (2017; [LIT-3078](../literature.d/LIT-3078.md),
-[NOTE-tmp7aw1i](../notes.d/NOTE-tmp7aw1i.md)), Pittig & Wong (2021; [LIT-3075](../literature.d/LIT-3075.md), [NOTE-tmpq1qj8](../notes.d/NOTE-tmpq1qj8.md)) and
-Vervliet & Indekeu (2015; [LIT-3074](../literature.d/LIT-3074.md), [NOTE-tmptfhv1](../notes.d/NOTE-tmptfhv1.md)). None measures the
+[NOTE-2478](../notes.d/NOTE-2478.md)), Pittig & Wong (2021; [LIT-3075](../literature.d/LIT-3075.md), [NOTE-2518](../notes.d/NOTE-2518.md)) and
+Vervliet & Indekeu (2015; [LIT-3074](../literature.d/LIT-3074.md), [NOTE-2529](../notes.d/NOTE-2529.md)). None measures the
 uncertainty estimate about the avoided states or a belief about one's
 own future avoidance, so none bears on which of this question's two
 rivals holds. Each touches the third alternative, an inflated threat

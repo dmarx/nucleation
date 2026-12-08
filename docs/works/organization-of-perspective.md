@@ -76,6 +76,7 @@ through it.
 - [THEORY-2567](../../record/theory.d/THEORY-2567.md) — Group agents are operationally closed, precarious systems *(Proposed)* ← [CLAIM-418](../../record/claims.d/CLAIM-418.md)
 - [THEORY-2568](../../record/theory.d/THEORY-2568.md) — Rietveld and Kiverstein hold that affordances are relations between aspects of the material environment and abilities available in a form of life *(Proposed)* ← [QUESTION-264](../../record/questions.d/QUESTION-264.md)
 - [THEORY-2572](../../record/theory.d/THEORY-2572.md) — Norms lie in practices, not mental models *(Proposed)* ← [QUESTION-264](../../record/questions.d/QUESTION-264.md)
+- [THEORY-2624](../../record/theory.d/THEORY-2624.md) — Team reasoning changes the subject of intention *(Proposed)* ← [CLAIM-418](../../record/claims.d/CLAIM-418.md)
 
 ## Possible black sheep
 
@@ -128,4 +129,5 @@ argument for a member, a Superseded objection to one. They are listed
 whether or not they carry the work.
 
 - [ARG-047](../../record/arguments.d/ARG-047.md), Rejected, concludes [CLAIM-418](../../record/claims.d/CLAIM-418.md): Bencherki et al. → perspective makes no agent
+- [ARG-293](../../record/arguments.d/ARG-293.md), Rejected, concludes [CLAIM-418](../../record/claims.d/CLAIM-418.md): Hurley's case for rational participation without collective agency, as a source, shows that a perspective does not make an agent
 

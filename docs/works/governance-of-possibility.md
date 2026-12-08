@@ -399,6 +399,7 @@ through it.
 - [THEORY-2520](../../record/theory.d/THEORY-2520.md) — Chunking, which stores the result of each resolved impasse as a production, is a general learning mechanism *(Proposed)* ← [CLAIM-761](../../record/claims.d/CLAIM-761.md)
 - [THEORY-2525](../../record/theory.d/THEORY-2525.md) — With a suitable tokenizer even a unigram model over tokens comes near the optimal loss on Markov data that transformers fail to learn from characters *(Proposed)* ← [CLAIM-761](../../record/claims.d/CLAIM-761.md)
 - [THEORY-2540](../../record/theory.d/THEORY-2540.md) — A program learner that alternates solving tasks with compressing its solutions into a library grows a language in which later tasks are easier to solve *(Proposed)* ← [CLAIM-761](../../record/claims.d/CLAIM-761.md)
+- [THEORY-2618](../../record/theory.d/THEORY-2618.md) — Gene circuits make an active material's motor supply a programmed internal variable *(Proposed)* ← [CLAIM-566](../../record/claims.d/CLAIM-566.md)
 - [LIT-501](../../record/literature.d/LIT-501.md) — Five Rules for the Evolution of Cooperation *(Active)* ← [CLAIM-547](../../record/claims.d/CLAIM-547.md)
 - [LIT-582](../../record/literature.d/LIT-582.md) — Biological organisation as closure of constraints *(Active)* ← [CLAIM-478](../../record/claims.d/CLAIM-478.md)
 - [LIT-1181](../../record/literature.d/LIT-1181.md) — Action and behavior: a free-energy formulation *(Active)* ← [CLAIM-342](../../record/claims.d/CLAIM-342.md)

@@ -161,12 +161,12 @@ status change.
 
 ## Note of 2026-12-08: blindsight's two responses read as one signal
 
-<!-- inactive-ok-block: THEORY-tmp8d1h7 — Proposed, Deferred, Unfetched or new; readings, registrations and the argument of the lead's run of 2026-12-08 -->
+<!-- inactive-ok-block: THEORY-2594 — Proposed, Deferred, Unfetched or new; readings, registrations and the argument of the lead's run of 2026-12-08 -->
 
 From [LEAD-112](../leads.d/LEAD-112.md)'s second readings. Blindsight could be read as a case for
 this question: information available to forced choice and not to the
 yes/no report, one content reaching one consumer and not another.
-Phillips 2021 ([LIT-3097](../literature.d/LIT-3097.md), [NOTE-tmpc057s](../notes.d/NOTE-tmpc057s.md), [THEORY-tmp8d1h7](../theory.d/THEORY-tmp8d1h7.md)) reads it as one
+Phillips 2021 ([LIT-3097](../literature.d/LIT-3097.md), [NOTE-2488](../notes.d/NOTE-2488.md), [THEORY-2594](../theory.d/THEORY-2594.md)) reads it as one
 conscious signal under two criteria: GY's yes/no criterion is highly
 conservative and his forced-choice one unbiased, and for moving stimuli
 the two sensitivities are "perfectly correlated" (pp. 18-19). The
@@ -174,5 +174,5 @@ apparent excess forced-choice sensitivity for static stimuli he puts down
 to an unstable criterion. If that is right, the blindsight pattern is a
 difference of response policy, not of access, and it is no case of a
 compartment. Evidence against one reading of a candidate case;
-[THEORY-tmp8d1h7](../theory.d/THEORY-tmp8d1h7.md) `bears_on` this question. The other readings of the run
+[THEORY-2594](../theory.d/THEORY-2594.md) `bears_on` this question. The other readings of the run
 do not measure access consumer by consumer. The question is unchanged.

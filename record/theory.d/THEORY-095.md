@@ -237,7 +237,7 @@ source: this account would stand without it.
 
 ## Note of 2026-12-08: Kirchhoff and Kiverstein (2020), read
 
-[LIT-3729](../literature.d/LIT-3729.md), read in [NOTE-tmppdl5b](../notes.d/NOTE-tmppdl5b.md), account [THEORY-tmp5dt0o](THEORY-tmp5dt0o.md). A contrast.
+[LIT-3729](../literature.d/LIT-3729.md), read in [NOTE-2516](../notes.d/NOTE-2516.md), account [THEORY-2585](THEORY-2585.md). A contrast.
 Its neural-duplicate twins differ phenomenally by environment (p. 9),
 where on Inverted Earth molecule-identical twins keep qualitative content.
 The two need not collide: the paper argues for an affective structure,
@@ -247,7 +247,7 @@ written.
 
 ## Note of 2026-12-08: Hurley and Noë (2003), read
 
-[LIT-3754](../literature.d/LIT-3754.md), read in [NOTE-tmpuo5b0](../notes.d/NOTE-tmpuo5b0.md), account [THEORY-tmp6io3w](THEORY-tmp6io3w.md). A contrast. On
+[LIT-3754](../literature.d/LIT-3754.md), read in [NOTE-2530](../notes.d/NOTE-2530.md), account [THEORY-2589](THEORY-2589.md). A contrast. On
 their account, which character an experience has follows a sensorimotor
 pattern that runs through the world and the subject's know-how of it, so
 external rerouting (reversing goggles) can change character once the

@@ -146,20 +146,20 @@ could not fetch two. The question each was read for: does it show access
 and experience coming apart, with one kind of evidence following one of
 them? None does.
 
-- **Deficit.** Phillips 2021 ([LIT-3097](../literature.d/LIT-3097.md), [NOTE-tmpc057s](../notes.d/NOTE-tmpc057s.md), [THEORY-tmp8d1h7](../theory.d/THEORY-tmp8d1h7.md))
+- **Deficit.** Phillips 2021 ([LIT-3097](../literature.d/LIT-3097.md), [NOTE-2488](../notes.d/NOTE-2488.md), [THEORY-2594](../theory.d/THEORY-2594.md))
   argues that blindsight is "severely and qualitatively degraded but
   nonetheless conscious vision, unacknowledged due to conservative
   response biases", with the information "clearly available to inform
   voluntary action" (p. 24). Overgaard et al. 2008 ([LIT-3093](../literature.d/LIT-3093.md),
-  [NOTE-tmp8bz6h](../notes.d/NOTE-tmp8bz6h.md), [THEORY-tmplsac6](../theory.d/THEORY-tmplsac6.md)) show it in one patient: under binary
+  [NOTE-2483](../notes.d/NOTE-2483.md), [THEORY-2610](../theory.d/THEORY-2610.md)) show it in one patient: under binary
   report GR has blindsight; on a four-point scale accuracy follows rated
   clarity in the blind field, and no stimulus rated not seen was
   identified. So the deficit evidence that defines blindsight follows the
   report criterion, and access and experience go together in it. The
   kind's starting case for superblindsight is gone ([THEORY-091](../theory.d/THEORY-091.md), note of
   this date). Evidence on the question; each reading `bears_on` it.
-- **No-report.** Canales-Johnson et al. 2023 ([LIT-3092](../literature.d/LIT-3092.md), [NOTE-tmpvrlfx](../notes.d/NOTE-tmpvrlfx.md),
-  [THEORY-tmpdr1tu](../theory.d/THEORY-tmpdr1tu.md)): front-to-back directed information in scalp EEG
+- **No-report.** Canales-Johnson et al. 2023 ([LIT-3092](../literature.d/LIT-3092.md), [NOTE-2531](../notes.d/NOTE-2531.md),
+  [THEORY-2602](../theory.d/THEORY-2602.md)): front-to-back directed information in scalp EEG
   follows a bistable percept with and without report, frontal
   differentiation only with report. That separates report from
   perception. The authors call it a "no-report paradigm" and not "the
@@ -168,11 +168,11 @@ them? None does.
   recording with switches made inconspicuous.
 - **Report.** Lau and Passingham 2006 ([LIT-3088](../literature.d/LIT-3088.md)) could not be fetched
   (Unfetched). Phillips restates its design and Jannati and Di Lollo's
-  criticism ([LIT-tmp90k2a](../literature.d/LIT-tmp90k2a.md)): the two matched-performance conditions give
+  criticism ([LIT-3835](../literature.d/LIT-3835.md)): the two matched-performance conditions give
   different percepts, so reported awareness differs with the percept, not
   at matched access.
-- **Marker.** Bayne et al. 2024 ([LIT-3096](../literature.d/LIT-3096.md), [NOTE-tmpm4hxc](../notes.d/NOTE-tmpm4hxc.md),
-  [THEORY-tmpbt723](../theory.d/THEORY-tmpbt723.md)): "we have no independent way of assessing whether the
+- **Marker.** Bayne et al. 2024 ([LIT-3096](../literature.d/LIT-3096.md), [NOTE-2509](../notes.d/NOTE-2509.md),
+  [THEORY-2599](../theory.d/THEORY-2599.md)): "we have no independent way of assessing whether the
   members of the target population are conscious" (p. 459), and the
   preferred validation starts from a population picked out "first and
   foremost" by report. No marker accepted in advance is offered. Its Box 4
@@ -182,5 +182,5 @@ them? None does.
 - **Architectural.** Nothing read bears on it.
 
 Dwarakanath et al. ([LIT-3090](../literature.d/LIT-3090.md)) could not be fetched; Persaud et al.
-([LIT-3095](../literature.d/LIT-3095.md)) was not looked for again. [ARG-tmpbbaxq](../arguments.d/ARG-tmpbbaxq.md) argues that the four
+([LIT-3095](../literature.d/LIT-3095.md)) was not looked for again. [ARG-296](../arguments.d/ARG-296.md) argues that the four
 readings support [CLAIM-643](../claims.d/CLAIM-643.md) limb by limb. The question is unchanged.

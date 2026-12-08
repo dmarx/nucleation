@@ -66,11 +66,11 @@ at r = .21, and manipulating it does not reliably raise that concern.
 Legacy itself is not measured.
 
 ## Note of 2026-12-08: the same group's longitudinal follow-up, read
-<!-- inactive-ok-file: THEORY-tmpymo8o — new; filed by the lead's readings run of 2026-12-08 -->
+<!-- inactive-ok-file: THEORY-2636 — new; filed by the lead's readings run of 2026-12-08 -->
 
 The `promote_when` names "the same group's longitudinal follow-up, read,
 confirms the direction of the association". That follow-up is [LIT-3084](../literature.d/LIT-3084.md),
-read today ([NOTE-tmpeefsj](../notes.d/NOTE-tmpeefsj.md); [THEORY-tmpymo8o](THEORY-tmpymo8o.md)). Within persons over a year,
+read today ([NOTE-2494](../notes.d/NOTE-2494.md); [THEORY-2636](THEORY-2636.md)). Within persons over a year,
 future-self continuity did not predict later concern for future
 generations (β = 0.01, p = .497); concern predicted later continuity
 (β = 0.05, p = .025). That agrees with this account's "association, not

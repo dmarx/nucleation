@@ -30,7 +30,7 @@ summary: >-
   The wording of the plan is the assistant's (Claude, in this session);
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: THEORY-2475 THEORY-2443 THEORY-tmpc3uo3 THEORY-tmpfqcv8 — Deferred, Unfetched, Proposed or new; entries this filing cites as open -->
+<!-- inactive-ok-file: THEORY-2475 THEORY-2443 THEORY-2600 THEORY-2603 — Deferred, Unfetched, Proposed or new; entries this filing cites as open -->
 
 # LEAD-393: Compare the record's formal account of closure and production cycles with the recent formal and experimental work on organizational closure
 
@@ -62,10 +62,10 @@ A delegated run (branch claude/lead-393-readings) took the lead's works in
 its order, choosing Montévil and Mossio (2020, [LIT-3545](../literature.d/LIT-3545.md)) as the Montévil
 work beyond [LIT-582](../literature.d/LIT-582.md), since it was the record's only Deferred work of his.
 
-- **Read.** Brown and Vittadello ([LIT-3538](../literature.d/LIT-3538.md): [NOTE-tmp04ler](../notes.d/NOTE-tmp04ler.md),
-  [THEORY-tmpc3uo3](../theory.d/THEORY-tmpc3uo3.md)), Bich ([LIT-3531](../literature.d/LIT-3531.md): [NOTE-tmpcefmd](../notes.d/NOTE-tmpcefmd.md); its expected reading
+- **Read.** Brown and Vittadello ([LIT-3538](../literature.d/LIT-3538.md): [NOTE-2465](../notes.d/NOTE-2465.md),
+  [THEORY-2600](../theory.d/THEORY-2600.md)), Bich ([LIT-3531](../literature.d/LIT-3531.md): [NOTE-2489](../notes.d/NOTE-2489.md); its expected reading
   [THEORY-2475](../theory.d/THEORY-2475.md) meets its `promote_when`, with two corrections noted there),
-  Montévil and Mossio 2020 ([LIT-3545](../literature.d/LIT-3545.md): [NOTE-tmp3uhm0](../notes.d/NOTE-tmp3uhm0.md), [THEORY-tmpfqcv8](../theory.d/THEORY-tmpfqcv8.md)).
+  Montévil and Mossio 2020 ([LIT-3545](../literature.d/LIT-3545.md): [NOTE-2473](../notes.d/NOTE-2473.md), [THEORY-2603](../theory.d/THEORY-2603.md)).
 - **Not read.** Segura's second paper ([LIT-3532](../literature.d/LIT-3532.md)) is Unfetched: its one open
   copy, at SSRN, answered with a Cloudflare challenge. The probes paper
   ([LIT-1030](../literature.d/LIT-1030.md)) stays Unfetched, not retried; its full abstract now confirms
@@ -103,10 +103,10 @@ OpenAlex or arXiv knows of. The lead's status and stage are the owner's.
 The note is the assistant's (Claude, in this session).
 
 ## Note of 2026-12-08: reaction-network readings for the comparison
-<!-- inactive-ok-block: THEORY-tmp5qru2 THEORY-tmpq73w6 THEORY-tmpxaahf THEORY-tmpmatog CLAIM-tmpq6a70 — Proposed or new; readings and the claim filed by a reading run of this date -->
+<!-- inactive-ok-block: THEORY-2587 THEORY-2617 THEORY-2631 THEORY-2612 CLAIM-1969 — Proposed or new; readings and the claim filed by a reading run of this date -->
 
 [LEAD-399](LEAD-399.md) read three of the formal works this lead names and a stand-in for
-the fourth ([LIT-3552](../literature.d/LIT-3552.md), Unfetched): [THEORY-tmp5qru2](../theory.d/THEORY-tmp5qru2.md), [THEORY-tmpq73w6](../theory.d/THEORY-tmpq73w6.md),
-[THEORY-tmpxaahf](../theory.d/THEORY-tmpxaahf.md), [THEORY-tmpmatog](../theory.d/THEORY-tmpmatog.md). [CLAIM-tmpq6a70](../claims.d/CLAIM-tmpq6a70.md) states how the record's
+the fourth ([LIT-3552](../literature.d/LIT-3552.md), Unfetched): [THEORY-2587](../theory.d/THEORY-2587.md), [THEORY-2617](../theory.d/THEORY-2617.md),
+[THEORY-2631](../theory.d/THEORY-2631.md), [THEORY-2612](../theory.d/THEORY-2612.md). [CLAIM-1969](../claims.d/CLAIM-1969.md) states how the record's
 production-cycle result sits among them: its necessary condition is their
 structural condition, its extinction result is in none of them.

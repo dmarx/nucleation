@@ -64,7 +64,7 @@ That the work states it, until the work is read; whatever rests on it is as prov
 
 ## Note of 2026-12-08: Dwork et al. (2015), the STOC and NeurIPS companion papers, read
 
-Confirmation of the expected reading. Read in [NOTE-tmpqes1d](../notes.d/NOTE-tmpqes1d.md), the work
+Confirmation of the expected reading. Read in [NOTE-2519](../notes.d/NOTE-2519.md), the work
 states every clause of the statement: max-information is defined
 (Definition 10), bounds the probability of any bad event (Theorem 13),
 is bounded by pure differential privacy (Theorems 19, 20) and by

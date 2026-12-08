@@ -86,8 +86,8 @@ large, impersonal institutions.
 
 A published critique of this account, the one "What it does not show"
 anticipates; note only, since THEORY has no relation for contesting an
-account other than `rivals`, which [THEORY-tmp7rpxu](THEORY-tmp7rpxu.md) carries to this entry.
-García-Godínez (2024), [LIT-3736](../literature.d/LIT-3736.md), read in full in [NOTE-tmpibl46](../notes.d/NOTE-tmpibl46.md), argues
+account other than `rivals`, which [THEORY-2592](THEORY-2592.md) carries to this entry.
+García-Godínez (2024), [LIT-3736](../literature.d/LIT-3736.md), read in full in [NOTE-2500](../notes.d/NOTE-2500.md), argues
 that Bratman's continuity thesis "simply reiterates what was already
 presupposed" (p. 7) and is "unsound—for it in fact requires group agency"
 (p. 22). Shared policies over a group whose members do not know one
@@ -97,7 +97,7 @@ people—whoever they are—conform to R" (p. 12), and people conform to
 institutional rules "because we take those rules, policies, etc. as
 authoritative" (p. 13), not through shared policies. His rival is role
 holders' we-mode intentions under a commitment incurred by taking on a
-role ([THEORY-tmp7rpxu](THEORY-tmp7rpxu.md)).
+role ([THEORY-2592](THEORY-2592.md)).
 
 The paper also quotes Bratman (2022), e.g. "Our shared policy in favor of
 our conforming to R involves my policy/general intention in favor of our

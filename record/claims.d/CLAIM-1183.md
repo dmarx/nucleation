@@ -129,7 +129,7 @@ A boundary, no edge. [LEAD-362](../leads.d/LEAD-362.md) asked what [THEORY-318](
 claim. In the study the beacon events are fresh draws, 300 of them, each
 used once, and accuracy is scored on positions the network did not
 choose, so the network cannot tune itself to a reused reference; the
-depletion the reusable-holdout papers prove ([NOTE-tmpqes1d](../notes.d/NOTE-tmpqes1d.md)) does not
+depletion the reusable-holdout papers prove ([NOTE-2519](../notes.d/NOTE-2519.md)) does not
 arise. The claim's result would need a further check for an anchor
 consulted repeatedly as a fixed set, where an unrewritable, unrefused
 beacon map could still be overfit through what revision learns from it

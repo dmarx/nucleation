@@ -79,7 +79,7 @@ its own terms.
 
 ## Note of 2026-12-08: Bich (2024), read
 
-Read in full for [LEAD-393](../leads.d/LEAD-393.md) ([NOTE-tmpcefmd](../notes.d/NOTE-tmpcefmd.md), from HAL hal-04587178). The
+Read in full for [LEAD-393](../leads.d/LEAD-393.md) ([NOTE-2489](../notes.d/NOTE-2489.md), from HAL hal-04587178). The
 reading **meets this theory's `promote_when`**: Bich states that biological
 purposiveness rests on regulatory control and not on closure of constraints
 alone ("what is required to achieve so, in addition to closure, is

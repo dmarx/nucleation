@@ -396,7 +396,7 @@ session).
 
 ## Note of 2026-12-08: Hurley (2008), read
 
-[LIT-3757](../literature.d/LIT-3757.md), read in [NOTE-tmp0bcji](../notes.d/NOTE-tmp0bcji.md) (the shared circuits model, not the 1998
+[LIT-3757](../literature.d/LIT-3757.md), read in [NOTE-2466](../notes.d/NOTE-2466.md) (the shared circuits model, not the 1998
 book [LIT-3739](../literature.d/LIT-3739.md), which the note above waits on). **A parallel, no relation.**
 The paper restates Hurley's attack on the "classical sandwich" (pp. 2, 19),
 and on the question the note above leaves for the book it answers for

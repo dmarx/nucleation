@@ -235,9 +235,9 @@ A parallel, no edge. [CLAIM-1437](CLAIM-1437.md) needs this claim's "a perspecti
 valence is read on its claims" taken epistemically. Both readings of
 [LEAD-313](../leads.d/LEAD-313.md) take expressions that way. Scarantino: an expression carries
 natural information about an emotion, a probabilistic difference-maker,
-whether or not the emotion is there (p. 177; [NOTE-tmp3b3br](../notes.d/NOTE-tmp3b3br.md)). Van Kleef:
+whether or not the emotion is there (p. 177; [NOTE-2471](../notes.d/NOTE-2471.md)). Van Kleef:
 observers infer the expresser's feelings, appraisals and intentions from
-the expression (p. 185; [NOTE-tmphg1e2](../notes.d/NOTE-tmphg1e2.md)). Neither says anything about
+the expression (p. 185; [NOTE-2497](../notes.d/NOTE-2497.md)). Neither says anything about
 grants, or about the system's valence. The epistemic reading is the one
 the literature on emotional communication uses; the constitutive reading
 has no support in it.

@@ -322,11 +322,11 @@ adopting it is the owner's call.
 
 ## Note of 2026-12-08: Segundo-Ortin (2022), read
 
-From [NOTE-tmpjojae](../notes.d/NOTE-tmpjojae.md) ([LIT-3730](../literature.d/LIT-3730.md)). **A parallel, with a case at second hand; no
+From [NOTE-2501](../notes.d/NOTE-2501.md) ([LIT-3730](../literature.d/LIT-3730.md)). **A parallel, with a case at second hand; no
 relation.** Guided participation is taking on a role before holding its
 norms: "By actively participating in social roles, individuals educate
 their intention according to what is socially expected from them" (p. 12).
-Ember's Luo boys ([LIT-tmpxdq7w](../literature.d/LIT-tmpxdq7w.md), through Rogoff) are a case of an assigned
+Ember's Luo boys ([LIT-3870](../literature.d/LIT-3870.md), through Rogoff) are a case of an assigned
 role changing a disposition: boys "regularly assigned these tasks at home
 were less aggressive than the other boys within the same community" (pp.
 11-12). It is a case for individuals, not for an interaction between

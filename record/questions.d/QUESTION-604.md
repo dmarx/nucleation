@@ -58,7 +58,7 @@ revision. That is the identification problem [LEAD-448](../leads.d/LEAD-448.md) 
 ## Note of 2026-12-08: Browne (2018), read
 
 A parallel and a worked case. Browne (2018), [LIT-3747](../literature.d/LIT-3747.md), read in
-[NOTE-tmpyw718](../notes.d/NOTE-tmpyw718.md) ([THEORY-tmp0s0hn](../theory.d/THEORY-tmp0s0hn.md), which now `bears_on` this question),
+[NOTE-2537](../notes.d/NOTE-2537.md) ([THEORY-2576](../theory.d/THEORY-2576.md), which now `bears_on` this question),
 splits team reasoning into "an agency transformation from an individual
 agent to a team (or group) agent" and a preference transformation, the
 member adopting "the team's preferences as her own" (p. 189). Her second
@@ -74,7 +74,7 @@ apart, so the test in the gap note above is not met or answered there.
 
 An answer for the case of team reasoning, and a correction to this
 question's wording. Petersson (2017), [LIT-3727](../literature.d/LIT-3727.md), read in full in
-[NOTE-tmpsi67d](../notes.d/NOTE-tmpsi67d.md) ([THEORY-tmptyr9z](../theory.d/THEORY-tmptyr9z.md), which `bears_on` this question), holds
+[NOTE-2524](../notes.d/NOTE-2524.md) ([THEORY-2624](../theory.d/THEORY-2624.md), which `bears_on` this question), holds
 that adopting the group's perspective transforms agency when it changes the
 subject of intention: "Switching from I-perspective to we-perspective is a
 genuine agency transformation: it constitutes a change of the subject of
@@ -108,7 +108,7 @@ self-transformation into a member.
 
 ## Note of 2026-12-08: Hurley (2003), read
 
-A parallel, on the agency side. [LIT-3763](../literature.d/LIT-3763.md) ([NOTE-tmp9nzcv](../notes.d/NOTE-tmp9nzcv.md); [THEORY-tmp5btet](../theory.d/THEORY-tmp5btet.md))
+A parallel, on the agency side. [LIT-3763](../literature.d/LIT-3763.md) ([NOTE-2484](../notes.d/NOTE-2484.md); [THEORY-2584](../theory.d/THEORY-2584.md))
 holds that "Persons can and often do participate in different units, and
 so face the question of which unit they should participate in" (p. 165),
 and that acting "as part of a group rather than as an individual" can be
@@ -117,5 +117,5 @@ rational while the source of evaluation stays the individual's:
 that account the change is in the unit whose options are evaluated, not
 in what the agent wants. Unlike Petersson above, Hurley treats which unit
 operates as a question for rationality, which theory "has yet to
-endogenize" (p. 165). Relation: [THEORY-tmp5btet](../theory.d/THEORY-tmp5btet.md) `bears_on`. No status
+endogenize" (p. 165). Relation: [THEORY-2584](../theory.d/THEORY-2584.md) `bears_on`. No status
 change.

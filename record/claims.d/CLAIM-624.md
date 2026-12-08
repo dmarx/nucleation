@@ -143,7 +143,7 @@ summary: >-
   admitted as an independent hypothesis under [ADR-075](../decisions.d/ADR-075.md), and returned to
   CLAIM under its own code on 2026-11-08 (ADR-084).
 ---
-<!-- inactive-ok-file: ARG-070 THEORY-tmppez48 — Deferred or Proposed; cited in the note of 2026-12-08 with their standing -->
+<!-- inactive-ok-file: ARG-070 THEORY-2616 — Deferred or Proposed; cited in the note of 2026-12-08 with their standing -->
 
 <!-- inactive-ok-file: CLAIM-1911 — Proposed or new; cited in the note of 2026-12-06 -->
 
@@ -507,7 +507,7 @@ the assistant would propose for the owner, not made here. The wording of the not
 and MacLean and Behnam 2010 ([LIT-2247](../literature.d/LIT-2247.md)) state this claim's duty before the
 record did, or object to it. None of the three could be read (Berenstain
 and MacLean Unfetched, Dotson Unavailable; their LITs say why). Applebaum
-2021 ([LIT-tmptk6qe](../literature.d/LIT-tmptk6qe.md), [NOTE-tmp3q88g](../notes.d/NOTE-tmp3q88g.md), [THEORY-tmppez48](../theory.d/THEORY-tmppez48.md)), read as a neighbour,
+2021 ([LIT-3865](../literature.d/LIT-3865.md), [NOTE-2472](../notes.d/NOTE-2472.md), [THEORY-2616](../theory.d/THEORY-2616.md)), read as a neighbour,
 restates the first two. On that restatement neither states the duty:
 epistemic exploitation is dominant knowers' demand for unpaid educational
 labour met with "default skepticism", which keeps "the rules of the game in

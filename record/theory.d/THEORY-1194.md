@@ -102,7 +102,7 @@ this session).
 
 ## Note of 2026-12-08: Gallagher (2013), read
 
-[LIT-3761](../literature.d/LIT-3761.md), read in [NOTE-tmp2ufur](../notes.d/NOTE-tmp2ufur.md) (account [THEORY-tmpy34d4](THEORY-tmpy34d4.md)). It qualifies the
+[LIT-3761](../literature.d/LIT-3761.md), read in [NOTE-2470](../notes.d/NOTE-2470.md) (account [THEORY-2633](THEORY-2633.md)). It qualifies the
 account's reach, not its argument, as the 2025 paper does above. The
 criteria that make the belief case clear "seem not just too conservative,
 but wrong-headed" (manuscript p. 3) when generalized to all cognition,

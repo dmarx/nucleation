@@ -81,9 +81,9 @@ over to [CLAIM-516](../claims.d/CLAIM-516.md)'s production graph is a translatio
 to justify.
 
 ## Note of 2026-12-08: Angeli, De Leenheer and Sontag, read
-<!-- inactive-ok-block: THEORY-tmp5qru2 CLAIM-tmpq6a70 — Proposed or new; the account filed from the reading, and the claim that applies it -->
+<!-- inactive-ok-block: THEORY-2587 CLAIM-1969 — Proposed or new; the account filed from the reading, and the claim that applies it -->
 
-Read in full from the arXiv preprint ([NOTE-tmpy5u9i](../notes.d/NOTE-tmpy5u9i.md)). The account is
+Read in full from the arXiv preprint ([NOTE-2536](../notes.d/NOTE-2536.md)). The account is
 confirmed in substance and its `promote_when` is met: Theorem 2 is a
 structural sufficient condition, a conservative network whose every siphon
 contains the support of a P-semiflow being persistent, for any kinetics in
@@ -91,7 +91,7 @@ the paper's class. The reading is independent of this entry, which was
 filed from prior knowledge; promotion is the owner's call. Two precisions:
 the kinetics are monotone real-analytic, not only mass action, and the
 statement that extinction runs along a siphon (Prop. 5.4) needs neither
-conservation nor bounded solutions. [THEORY-tmp5qru2](THEORY-tmp5qru2.md) holds that necessary
+conservation nor bounded solutions. [THEORY-2587](THEORY-2587.md) holds that necessary
 side. The translation this entry left to the record is made in
-[CLAIM-tmpq6a70](../claims.d/CLAIM-tmpq6a70.md): siphons are the ancestor-closed sets, and the sufficient
+[CLAIM-1969](../claims.d/CLAIM-1969.md): siphons are the ancestor-closed sets, and the sufficient
 condition never applies with turnover.

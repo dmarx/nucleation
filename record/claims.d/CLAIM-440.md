@@ -173,7 +173,7 @@ summary: >-
 <!-- inactive-ok-file: THEORY-055 THEORY-056 THEORY-101 TERM-076 — Proposed; the claims, readings and term this claim rests on or is stated in, cited as open; it is Proposed with them -->
 <!-- ref::uses-file: TERM-094 — Frijda's appraisal "eliciting action readiness with control precedence", read as a claim to authority over action, is TERM-094's sense -->
 <!-- inactive-ok-file: CLAIM-872 THEORY-2208 THEORY-2207 — new on 2026-11-22; the LEAD-054 search's readings, claim and registered works, cited in the dated note -->
-<!-- inactive-ok-file: THEORY-tmpjr4yu THEORY-tmp6oh2g ARG-tmpxp12w — new on 2026-12-08; the readings and support judgement filed by the lead's run of that date, cited in the dated note -->
+<!-- inactive-ok-file: THEORY-2605 THEORY-2590 ARG-313 — new on 2026-12-08; the readings and support judgement filed by the lead's run of that date, cited in the dated note -->
 
 # CLAIM-440: Appraisal is negotiation among perspectives
 
@@ -542,10 +542,10 @@ and latent disagreement apart; that is a design, not filed here.
 
 ## Note of 2026-12-08: the flow objection, after a second batch of readings ([LEAD-054](../leads.d/LEAD-054.md))
 
-[CLAIM-441](CLAIM-441.md)'s third exit stays unsupported: Vargas et al. ([THEORY-tmpjr4yu](../theory.d/THEORY-tmpjr4yu.md))
+[CLAIM-441](CLAIM-441.md)'s third exit stays unsupported: Vargas et al. ([THEORY-2605](../theory.d/THEORY-2605.md))
 add a concurrent flow-happiness association in an independent sample,
-weakly ([ARG-tmpxp12w](../arguments.d/ARG-tmpxp12w.md)). One result bears on the first exit and so on this
-claim: in Ilies et al. ([THEORY-tmp6oh2g](../theory.d/THEORY-tmp6oh2g.md)), a third of flow's effect on
+weakly ([ARG-313](../arguments.d/ARG-313.md)). One result bears on the first exit and so on this
+claim: in Ilies et al. ([THEORY-2590](../theory.d/THEORY-2590.md)), a third of flow's effect on
 positive affect after work runs through felt competence at the task ("How
 successful do you feel"), a report that the course in hand is going well.
 That is the shape of goal-conduciveness valence, and it leans against

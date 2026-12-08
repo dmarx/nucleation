@@ -55,9 +55,9 @@ one [NOTE-848](../notes.d/NOTE-848.md) records.
 
 ## Note of 2026-12-08: Dwork et al. (2015), the STOC and NeurIPS companion papers, read
 
-Answered yes, with conditions, by [CLAIM-tmpoc5ie](../claims.d/CLAIM-tmpoc5ie.md); the status change is
+Answered yes, with conditions, by [CLAIM-1968](../claims.d/CLAIM-1968.md); the status change is
 the owner's. Theorem 11 of the Supplementary Material is Theorem 25 of
-the NeurIPS paper ([NOTE-tmpqes1d](../notes.d/NOTE-tmpqes1d.md)), and its proof, with Lemma 10 (there
+the NeurIPS paper ([NOTE-2519](../notes.d/NOTE-2519.md)), and its proof, with Lemma 10 (there
 Lemma 23) and Lemma 24, was checked. This question's title leaves out the
 budget condition: the guarantee is P[∃i: Z_i < B and |a_i − P[φ_i]| ≥ τ]
 ≤ β, so it covers only answers given before B queries have overfit the
@@ -65,10 +65,10 @@ training set by more than τ/2. The number of queries m must be fixed in
 advance. The bound as the record writes it ([NOTE-848](../notes.d/NOTE-848.md), [LIT-964](../literature.d/LIT-964.md), [THEORY-318](../theory.d/THEORY-318.md),
 [LEAD-362](../leads.d/LEAD-362.md)) has τ outside the square root; the SM prints
 √(B ln(m/β)/τ), and the paper's own n0 and n1 give √(B ln(m/(τβ))). The
-record's form is looser and still sufficient ([CASE-tmp0g74f](../cases.d/CASE-tmp0g74f.md)). Of the
+record's form is looser and still sufficient ([CASE-474](../cases.d/CASE-474.md)). Of the
 transfer theorems, the SM's Theorem 6 is the STOC paper's Theorem 11,
-soundly proved ([NOTE-tmpojvg0](../notes.d/NOTE-tmpojvg0.md)); Theorem 8 is the STOC Theorem 10, whose
-written proof rests on a false lemma ([CLAIM-tmprq7ni](../claims.d/CLAIM-tmprq7ni.md)) and which
+soundly proved ([NOTE-2512](../notes.d/NOTE-2512.md)); Theorem 8 is the STOC Theorem 10, whose
+written proof rests on a false lemma ([CLAIM-1970](../claims.d/CLAIM-1970.md)) and which
 Thresholdout does not use. The approximate branch of Lemma 24 uses
 Nissim and Stemmer's theorem, stated in the NeurIPS paper and not read
 here.

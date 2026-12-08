@@ -41,7 +41,7 @@ reported_in:
 <!-- inactive-ok-file: CASE-328 CASE-329 CLAIM-896 — new; filed by LEAD-182 on 2026-11-22 -->
 <!-- inactive-ok-file: CLAIM-201 — Proposed; the narrowing this case is filed for, open, and cited as open -->
 <!-- inactive-ok-file: CLAIM-105 CLAIM-037 — Proposed; open, and cited as open: the claim is under test, not settled -->
-<!-- inactive-ok-file: CLAIM-tmp52ucw — Proposed; filed by the lead's readings run of 2026-12-08 -->
+<!-- inactive-ok-file: CLAIM-1964 — Proposed; filed by the lead's readings run of 2026-12-08 -->
 
 # CASE-053: Contextuality tests on human judgement data
 
@@ -243,7 +243,7 @@ gap is [CASE-329](CASE-329.md).
 [LEAD-182](../leads.d/LEAD-182.md)'s readings run read the three works its search of 2026-11-22
 registered.
 
-**Snow Queen** ([LIT-3099](../literature.d/LIT-3099.md), read in [NOTE-tmpkhoif](../notes.d/NOTE-tmpkhoif.md)). The quotations above
+**Snow Queen** ([LIT-3099](../literature.d/LIT-3099.md), read in [NOTE-2504](../notes.d/NOTE-2504.md)). The quotations above
 are exact, from the arXiv v8 PDF's pages 6 and 9. Two qualifications. The
 0.452 and its interval are for the correct-response system, after about
 8% of respondents who chose against the story were set aside; the paper
@@ -256,16 +256,16 @@ the verdict on that system depends on the marginals alone (the paper's
 expression 4), which sharpens this case's point that the positive does
 not transfer to content where respondents set the correlations.
 
-**The faces study** ([LIT-3100](../literature.d/LIT-3100.md), read in [NOTE-tmpwaapn](../notes.d/NOTE-tmpwaapn.md)). The note of
+**The faces study** ([LIT-3100](../literature.d/LIT-3100.md), read in [NOTE-2533](../notes.d/NOTE-2533.md)). The note of
 2026-11-22 said that, if it held, it would be a second positive off
 content. It does not hold. A forced choice of one face of two makes every
 within-context correlation −1, and a four-cycle of such correlations
-cannot be contextual whatever its signalling ([CLAIM-tmp52ucw](../claims.d/CLAIM-tmp52ucw.md)). The nine
+cannot be contextual whatever its signalling ([CLAIM-1964](../claims.d/CLAIM-1964.md)). The nine
 "contextual" sets come from taking the correlation term as 3 where it is
 2; recomputed, none is. The design cannot tell presence from absence, so
 it is neither a positive nor a null for this case's list.
 
-**The garden-path study** ([LIT-3101](../literature.d/LIT-3101.md), read in [NOTE-tmprtimq](../notes.d/NOTE-tmprtimq.md)) tests no
+**The garden-path study** ([LIT-3101](../literature.d/LIT-3101.md), read in [NOTE-2522](../notes.d/NOTE-2522.md)) tests no
 contextuality: its models are acyclic and its probabilities a language
 model's, as the note of 2026-11-22 said.
 

@@ -88,7 +88,7 @@ summary: >-
 ---
 <!-- inactive-ok-file: CLAIM-1490 — Proposed or new; cited in the note of 2026-11-28 on the exchange "Explain Questions Answer Game" -->
 <!-- inactive-ok-file: CLAIM-872 THEORY-2208 THEORY-2207 — new on 2026-11-22; the LEAD-054 search's readings, claim and registered works, cited in the dated note -->
-<!-- inactive-ok-file: THEORY-tmpjr4yu THEORY-tmp6oh2g ARG-tmpxp12w — new on 2026-12-08; the readings and support judgement filed by the lead's run of that date, cited in the dated note -->
+<!-- inactive-ok-file: THEORY-2605 THEORY-2590 ARG-313 — new on 2026-12-08; the readings and support judgement filed by the lead's run of that date, cited in the dated note -->
 
 # CLAIM-441: Flow tells against no-contest, no-valence
 
@@ -203,12 +203,12 @@ holds; the claim is unchanged.
 ## Note of 2026-12-08: more in-episode reports, and which exit they support ([LEAD-054](../leads.d/LEAD-054.md))
 
 The lead's second batch of readings. Of the seven studies named, one could
-be read: Vargas et al. ([THEORY-tmpjr4yu](../theory.d/THEORY-tmpjr4yu.md), [NOTE-tmpt1jaj](../notes.d/NOTE-tmpt1jaj.md)), with situational flow and happiness at the same momentary
+be read: Vargas et al. ([THEORY-2605](../theory.d/THEORY-2605.md), [NOTE-2527](../notes.d/NOTE-2527.md)), with situational flow and happiness at the same momentary
 report in 64 managers, an independent sample, finds a within-person slope
 of 0.61. Fullagar and Kelloway ([LIT-3072](../literature.d/LIT-3072.md)) has no lawful copy; its abstract
 reports flow "correlated with positive mood" and, cross-lagged, "momentary
 flow was predictive of momentary mood and not vice versa". Ilies et al.
-([THEORY-tmp6oh2g](../theory.d/THEORY-tmp6oh2g.md), [NOTE-tmpsylui](../notes.d/NOTE-tmpsylui.md)), read as its stand-in, find positive affect
+([THEORY-2590](../theory.d/THEORY-2590.md), [NOTE-2526](../notes.d/NOTE-2526.md)), read as its stand-in, find positive affect
 after work higher on days with more flow (b = .12), a third of it through
 felt competence. The other four are Unfetched or Unavailable, read only
 from their abstracts.
@@ -219,7 +219,7 @@ from their abstracts.
   two. Ilies et al. and Fullagar and Kelloway also find positivity after
   flow, which exit 3 predicts, but neither shows it absent during flow;
   together they suggest a positivity that is concurrent and lingers. Vargas
-  et al.'s support is weak ([ARG-tmpxp12w](../arguments.d/ARG-tmpxp12w.md)): their flow score contains an
+  et al.'s support is weak ([ARG-313](../arguments.d/ARG-313.md)): their flow score contains an
   enjoyment item. The first clause of the defeated_if is not met.
 - **Exit 1** (flow's positivity is intrinsic pleasantness) is neither
   shown nor excluded; no study read separates the two valences. The

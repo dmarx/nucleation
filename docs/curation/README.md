@@ -6,6 +6,10 @@ Why things entered this record, and why they left for the anthology or anywhere 
 
 ## Currently — [December 2026](2026-12.md)
 
+- [8 Dec 15:14 — LEAD-106 readings: the Deferred works on context sampling after trauma recall](2026-12.md#lead-106-readings-the-deferred-works-on-context-sampling-after-trauma-recall)
+- [8 Dec 15:11 — Readings for the closure-comparison lead: formal work on organisational closure set against the record's results](2026-12.md#readings-for-the-closure-comparison-lead-formal-work-on-organisational-closure-set-against-the-records-results)
+- [8 Dec 15:08 — The named experience-sampling studies of flow, sought: one read, one stand-in, six left unread with their abstracts, and none of the flow objection's exits supported](2026-12.md#the-named-experience-sampling-studies-of-flow-sought-one-read-one-stand-in-six-left-unread-with-their-abstracts-and-none-of-the-flow-objections-exits-supported)
+- [8 Dec 08:23 — Reading the twenty non-book works left Deferred from "Susan Hurley Themes": eleven read in full, five through a stand-in, four not reached](2026-12.md#reading-the-twenty-non-book-works-left-deferred-from-susan-hurley-themes-eleven-read-in-full-five-through-a-stand-in-four-not-reached)
 - [8 Dec 06:45 — Reading the owner's fifteen from "Susan Hurley Themes": nine read in full, four reached through a stand-in, two not reached](2026-12.md#reading-the-owners-fifteen-from-susan-hurley-themes-nine-read-in-full-four-reached-through-a-stand-in-two-not-reached)
 - [8 Dec 05:13 — The exchange "Susan Hurley Themes" (ChatGPT, 2026-12-08): Hurley, her successors and the enactive social-ontology neighbourhood, 41 works registered Deferred](2026-12.md#the-exchange-susan-hurley-themes-chatgpt-2026-12-08-hurley-her-successors-and-the-enactive-social-ontology-neighbourhood-41-works-registered-deferred)
 - [8 Dec 03:27 — Superseded-decision citations swept from summaries and bodies: 391 fields and paragraphs drop the citation, 11 keep it acknowledged, and decisions and reviews acknowledge theirs](2026-12.md#superseded-decision-citations-swept-from-summaries-and-bodies-391-fields-and-paragraphs-drop-the-citation-11-keep-it-acknowledged-and-decisions-and-reviews-acknowledge-theirs)
@@ -43,11 +47,11 @@ Why things entered this record, and why they left for the anthology or anywhere 
 
 ## All books
 
-400 entries across 4 books, newest first.
+404 entries across 4 books, newest first.
 
 | Book | Entries | First | Last |
 |---|--:|---|---|
-| [2026-12](2026-12.md) | 34 | 2026-12-02 | 2026-12-08 |
+| [2026-12](2026-12.md) | 38 | 2026-12-02 | 2026-12-08 |
 | [2026-11](2026-11.md) | 169 | 2026-11-01 | 2026-11-28 |
 | [2026-10](2026-10.md) | 150 | 2026-10-01 | 2026-10-31 |
 | [2026-09](2026-09.md) | 47 | 2026-09-25 | 2026-09-30 |

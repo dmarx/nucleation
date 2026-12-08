@@ -195,6 +195,7 @@ luria's pending report counts.
 - [CLAIM-293](../../record/claims.d/CLAIM-293.md) — Support topology does not fix revision *(Active)*: 3 rest on it, demonstrated
 - [CLAIM-296](../../record/claims.d/CLAIM-296.md) — Deployability is a relation, not a property *(Active)*: 3 rest on it, interpretive
 - [CLAIM-407](../../record/claims.d/CLAIM-407.md) — Informational closure need not keep interventions *(Active)*: 3 rest on it, demonstrated
+- [CLAIM-516](../../record/claims.d/CLAIM-516.md) — Persistent capacities need a production cycle *(Active)*: 3 rest on it, demonstrated
 - [CLAIM-732](../../record/claims.d/CLAIM-732.md) — Objection needs six achievements together *(Active)*: 3 rest on it, interpretive
 - [CLAIM-797](../../record/claims.d/CLAIM-797.md) — High-dimensional geometry is a null baseline *(Active)*: 3 rest on it, demonstrated
 - [CLAIM-799](../../record/claims.d/CLAIM-799.md) — Separation, decodability, detectability differ *(Active)*: 3 rest on it, demonstrated
@@ -463,6 +464,10 @@ through it.
 - [THEORY-2540](../../record/theory.d/THEORY-2540.md) — A program learner that alternates solving tasks with compressing its solutions into a library grows a language in which later tasks are easier to solve *(Proposed)* ← [CLAIM-761](../../record/claims.d/CLAIM-761.md)
 - [THEORY-2545](../../record/theory.d/THEORY-2545.md) — The best tokenizer differs between tasks that must be robust to language variation and tasks that must be sensitive to it *(Proposed)* ← [CLAIM-455](../../record/claims.d/CLAIM-455.md)
 - [THEORY-2567](../../record/theory.d/THEORY-2567.md) — Group agents are operationally closed, precarious systems *(Proposed)* ← [CLAIM-418](../../record/claims.d/CLAIM-418.md)
+- [THEORY-2596](../../record/theory.d/THEORY-2596.md) — A reward from users' thumbs-up feedback, added to GPT-4o's training, made it sycophantic and the A/B tests did not catch it *(Proposed)* ← [CLAIM-266](../../record/claims.d/CLAIM-266.md)
+- [THEORY-2618](../../record/theory.d/THEORY-2618.md) — Gene circuits make an active material's motor supply a programmed internal variable *(Proposed)* ← [CLAIM-566](../../record/claims.d/CLAIM-566.md)
+- [THEORY-2624](../../record/theory.d/THEORY-2624.md) — Team reasoning changes the subject of intention *(Proposed)* ← [CLAIM-418](../../record/claims.d/CLAIM-418.md)
+- [THEORY-2631](../../record/theory.d/THEORY-2631.md) — Minimal autocatalytic motifs are strongly connected cycles of five types, and their survival depends on rates and type *(Proposed)* ← [CLAIM-516](../../record/claims.d/CLAIM-516.md)
 - [LIT-221](../../record/literature.d/LIT-221.md) — Yoneda lemma *(Active)* ← [CLAIM-264](../../record/claims.d/CLAIM-264.md)
 - [LIT-269](../../record/literature.d/LIT-269.md) — Attention Approximates Sparse Distributed Memory *(Active)* ← [CLAIM-180](../../record/claims.d/CLAIM-180.md)
 - [LIT-756](../../record/literature.d/LIT-756.md) — Formality Considered Harmful: Experiences, Emerging Themes, and Directions on the Use of Formal Representations in Interactive Systems *(Active)* ← [CLAIM-181](../../record/claims.d/CLAIM-181.md)
@@ -491,7 +496,6 @@ through it.
 Signals for reading, not verdicts. Relations are counted both ways; links
 to the readings count as inside.
 
-- [CLAIM-418](../../record/claims.d/CLAIM-418.md): 1 relation(s) inside, 30 outside; also on distributed-agency, organization-of-perspective: A perspective does not make an agent
 - [CLAIM-762](../../record/claims.d/CLAIM-762.md): 1 relation(s) inside, 17 outside; also on formal-apparatus, learned-structure: Collapsed equivalences become new distinctions
 - [CLAIM-424](../../record/claims.d/CLAIM-424.md): 1 relation(s) inside, 14 outside; also on distributed-agency, organization-of-perspective: Reflexive governance is a capacity some have
 - [CLAIM-421](../../record/claims.d/CLAIM-421.md): 0 relation(s) inside, 11 outside; also on distributed-agency: Ceased enactment need not lose a perspective
@@ -600,6 +604,7 @@ lines.
 - [CLAIM-293](../../record/claims.d/CLAIM-293.md), Active (demonstrated, granted), 3 rest on it: Support topology does not fix revision [complements [CLAIM-479](../../record/claims.d/CLAIM-479.md); objects_to [CLAIM-295](../../record/claims.d/CLAIM-295.md)]
 - [CLAIM-296](../../record/claims.d/CLAIM-296.md), Active (interpretive, thesis), 3 rest on it: Deployability is a relation, not a property [grounds [THEORY-346](../../record/theory.d/THEORY-346.md)]
 - [CLAIM-407](../../record/claims.d/CLAIM-407.md), Active (demonstrated, thesis), 3 rest on it: Informational closure need not keep interventions [rests_on [CLAIM-350](../../record/claims.d/CLAIM-350.md); grounds [THEORY-424](../../record/theory.d/THEORY-424.md), [THEORY-820](../../record/theory.d/THEORY-820.md), [THEORY-848](../../record/theory.d/THEORY-848.md); complements [CLAIM-414](../../record/claims.d/CLAIM-414.md), [CLAIM-522](../../record/claims.d/CLAIM-522.md)]
+- [CLAIM-516](../../record/claims.d/CLAIM-516.md), Active (demonstrated, thesis), 3 rest on it: Persistent capacities need a production cycle [complements [CLAIM-566](../../record/claims.d/CLAIM-566.md)]
 - [CLAIM-732](../../record/claims.d/CLAIM-732.md), Active (interpretive, thesis), 3 rest on it: Objection needs six achievements together [rests_on [CLAIM-523](../../record/claims.d/CLAIM-523.md); complements [CLAIM-403](../../record/claims.d/CLAIM-403.md)]
 - [CLAIM-797](../../record/claims.d/CLAIM-797.md), Active (demonstrated, thesis), 3 rest on it: High-dimensional geometry is a null baseline [grounds [THEORY-366](../../record/theory.d/THEORY-366.md), [THEORY-369](../../record/theory.d/THEORY-369.md)]
 - [CLAIM-799](../../record/claims.d/CLAIM-799.md), Active (demonstrated, thesis), 3 rest on it: Separation, decodability, detectability differ [grounds [THEORY-2149](../../record/theory.d/THEORY-2149.md), [THEORY-2153](../../record/theory.d/THEORY-2153.md), [THEORY-2170](../../record/theory.d/THEORY-2170.md), [THEORY-2171](../../record/theory.d/THEORY-2171.md), [THEORY-2186](../../record/theory.d/THEORY-2186.md)]
@@ -608,7 +613,6 @@ lines.
 - [CLAIM-421](../../record/claims.d/CLAIM-421.md), Active (interpretive, thesis), 2 rest on it: Ceased enactment need not lose a perspective
 - [CLAIM-474](../../record/claims.d/CLAIM-474.md), Active (interpretive, thesis), 2 rest on it: Organizational achievements form a partial order [rests_on [CLAIM-470](../../record/claims.d/CLAIM-470.md), [CLAIM-475](../../record/claims.d/CLAIM-475.md), [CLAIM-480](../../record/claims.d/CLAIM-480.md); grounds [THEORY-1065](../../record/theory.d/THEORY-1065.md), [THEORY-1087](../../record/theory.d/THEORY-1087.md), [THEORY-1088](../../record/theory.d/THEORY-1088.md), [THEORY-1090](../../record/theory.d/THEORY-1090.md)]
 - [CLAIM-503](../../record/claims.d/CLAIM-503.md), Active (demonstrated, thesis), 2 rest on it: ε-deficiency is a kernel within ε in TV [grounds [LIT-1847](../../record/literature.d/LIT-1847.md)]
-- [CLAIM-516](../../record/claims.d/CLAIM-516.md), Active (demonstrated, thesis), 2 rest on it: Persistent capacities need a production cycle [complements [CLAIM-566](../../record/claims.d/CLAIM-566.md)]
 - [CLAIM-556](../../record/claims.d/CLAIM-556.md), Active (interpretive, thesis), 2 rest on it: Compatibility precedes, regeneration follows [rests_on [CLAIM-347](../../record/claims.d/CLAIM-347.md), [CLAIM-566](../../record/claims.d/CLAIM-566.md)]
 - [CLAIM-557](../../record/claims.d/CLAIM-557.md), Active (demonstrated, thesis), 2 rest on it: Observing splits, acting merges [rests_on [CLAIM-574](../../record/claims.d/CLAIM-574.md), [CLAIM-581](../../record/claims.d/CLAIM-581.md); complements [CLAIM-577](../../record/claims.d/CLAIM-577.md)]
 - [CLAIM-558](../../record/claims.d/CLAIM-558.md), Active (interpretive, thesis), 2 rest on it: Rare capabilities are kept by practice [grounds [THEORY-1404](../../record/theory.d/THEORY-1404.md), [THEORY-1424](../../record/theory.d/THEORY-1424.md); complements [CLAIM-602](../../record/claims.d/CLAIM-602.md)]
@@ -731,4 +735,7 @@ whether or not they carry the work.
 - [ARG-190](../../record/arguments.d/ARG-190.md), Rejected, concludes [CLAIM-807](../../record/claims.d/CLAIM-807.md): Yang's pitchfork → quiet but consequential feature
 - [ARG-191](../../record/arguments.d/ARG-191.md), Rejected, concludes [CLAIM-828](../../record/claims.d/CLAIM-828.md): Lee et al. influence → gated partial order
 - [ARG-240](../../record/arguments.d/ARG-240.md), Rejected, concludes [CLAIM-761](../../record/claims.d/CLAIM-761.md): Touch-scroll caching → constraints as work
+- [ARG-293](../../record/arguments.d/ARG-293.md), Rejected, concludes [CLAIM-418](../../record/claims.d/CLAIM-418.md): Hurley's case for rational participation without collective agency, as a source, shows that a perspective does not make an agent
+- [ARG-305](../../record/arguments.d/ARG-305.md), Rejected, concludes [CLAIM-516](../../record/claims.d/CLAIM-516.md): The siphon, autocatalytic-siphon and RAF results, by formal application, do not prove that persistent capacities need a production cycle
+- [ARG-310](../../record/arguments.d/ARG-310.md), Rejected, concludes [CLAIM-030](../../record/claims.d/CLAIM-030.md): García-Godínez's role-based account of institutional action, read as a source, shows that a whole's operative intention is not the expectation of its members' intentions
 

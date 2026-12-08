@@ -86,7 +86,7 @@ The refutation condition, equal sampling with the belief kept, is untested.
 The question stays Open.
 
 ## Note of 2026-12-08: the near literature read; neither half answered
-<!-- inactive-ok-file: THEORY-tmp1rhvp THEORY-tmpxlei9 THEORY-tmpvprk5 THEORY-tmp8bs4c CLAIM-1076 CLAIM-1069 — new or Proposed; filed by the lead's readings run of 2026-12-08, and the verdict and alternative it bears on -->
+<!-- inactive-ok-file: THEORY-2578 THEORY-2632 THEORY-2629 THEORY-2593 CLAIM-1076 CLAIM-1069 — new or Proposed; filed by the lead's readings run of 2026-12-08, and the verdict and alternative it bears on -->
 
 [LEAD-106](../leads.d/LEAD-106.md)'s readings run read four of the seven studies the note above
 named from their abstracts; three could not be fetched ([LIT-3171](../literature.d/LIT-3171.md),
@@ -98,19 +98,19 @@ without restored context sampling, so the second does too.
 **First prediction** (less sampling of disambiguating periphery after
 recall in PTSD than in trauma-exposed controls):
 
-- Blekic and colleagues ([THEORY-tmp1rhvp](../theory.d/THEORY-tmp1rhvp.md), evidence, off-design): shorter
+- Blekic and colleagues ([THEORY-2578](../theory.d/THEORY-2578.md), evidence, off-design): shorter
   search scanpaths in PTSD over face arrays, with no recall and no
   context; reliable against unexposed controls only. The note above, from
   the abstract, put it against trauma-exposed controls; read, that
   difference does not survive the authors' correction. Neither supports
   nor contradicts.
-- Kimble and colleagues 2014 ([THEORY-tmpxlei9](../theory.d/THEORY-tmpxlei9.md), evidence, indirect): in
+- Kimble and colleagues 2014 ([THEORY-2632](../theory.d/THEORY-2632.md), evidence, indirect): in
   people without PTSD, an instructed expectation of threat widened
   scanning of ambiguous scenes. It contradicts no prediction, but it
   shows that a threat expectation by itself does not narrow sampling, so
   the account must locate the narrowing in the prior's precision or in a
   learned judgement that looking is uninformative, as the model does.
-- Andrews and colleagues ([THEORY-tmpvprk5](../theory.d/THEORY-tmpvprk5.md), background, no edge): the one
+- Andrews and colleagues ([THEORY-2629](../theory.d/THEORY-2629.md), background, no edge): the one
   design with cued personal recall then a visual stimulus against
   exposed controls, but brain imaging of being looked at, no gaze
   measure. It shows the procedure is feasible.
@@ -118,7 +118,7 @@ recall in PTSD than in trauma-exposed controls):
 **Second prediction** (restoring context sampling during the same
 exposure produces lasting change the exposure alone does not):
 
-- Tyson, Ehlers and Wild ([THEORY-tmp8bs4c](../theory.d/THEORY-tmp8bs4c.md), evidence, weak and analogue):
+- Tyson, Ehlers and Wild ([THEORY-2593](../theory.d/THEORY-2593.md), evidence, weak and analogue):
   with the same trauma films for all, students trained to attend to how
   a present trigger and its context differ from the trauma's had fewer
   intrusions over a week than students trained to suppress. The

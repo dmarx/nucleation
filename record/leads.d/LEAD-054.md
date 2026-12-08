@@ -29,7 +29,7 @@ summary: >-
 ---
 <!-- inactive-ok-file: CLAIM-440 CLAIM-441 — Proposed, Unavailable; cited in the backlog audit of 2026-11-19 -->
 <!-- inactive-ok-file: CLAIM-872 THEORY-2208 THEORY-2207 — new on 2026-11-22; the LEAD-054 search's readings, claim and registered works, cited in the dated note -->
-<!-- inactive-ok-file: THEORY-tmpjr4yu THEORY-tmp6oh2g ARG-tmpxp12w — new on 2026-12-08; the readings and support judgement filed by the run of that date, cited in the dated note -->
+<!-- inactive-ok-file: THEORY-2605 THEORY-2590 ARG-313 — new on 2026-12-08; the readings and support judgement filed by the run of that date, cited in the dated note -->
 
 # LEAD-054: Settle where flow's affect lies: in-episode reports of flow, and a measure that separates intrinsic pleasantness from goal-conduciveness valence
 
@@ -100,12 +100,12 @@ need a design rather than a search.
 
 ## Note of 2026-12-08: the named studies, sought; one read, one stand-in
 
-**Read**: Vargas et al. ([LIT-3067](../literature.d/LIT-3067.md); [NOTE-tmpt1jaj](../notes.d/NOTE-tmpt1jaj.md), [THEORY-tmpjr4yu](../theory.d/THEORY-tmpjr4yu.md)), from
+**Read**: Vargas et al. ([LIT-3067](../literature.d/LIT-3067.md); [NOTE-2527](../notes.d/NOTE-2527.md), [THEORY-2605](../theory.d/THEORY-2605.md)), from
 the preprint through the OSF API: flow and happiness at the same momentary
 report, b = 0.61 within persons, in an independent sample, but with an
-enjoyment item inside the flow score ([ARG-tmpxp12w](../arguments.d/ARG-tmpxp12w.md)). And, as the stand-in
-for Fullagar and Kelloway, Ilies et al. ([LIT-tmpm6wo3](../literature.d/LIT-tmpm6wo3.md); [NOTE-tmpsylui](../notes.d/NOTE-tmpsylui.md),
-[THEORY-tmp6oh2g](../theory.d/THEORY-tmp6oh2g.md)): flow predicts end-of-day positive affect, partly through
+enjoyment item inside the flow score ([ARG-313](../arguments.d/ARG-313.md)). And, as the stand-in
+for Fullagar and Kelloway, Ilies et al. ([LIT-3857](../literature.d/LIT-3857.md); [NOTE-2526](../notes.d/NOTE-2526.md),
+[THEORY-2590](../theory.d/THEORY-2590.md)): flow predicts end-of-day positive affect, partly through
 felt competence.
 
 **Not read** (2026-12-08): Fullagar and Kelloway ([LIT-3072](../literature.d/LIT-3072.md)), no lawful copy,

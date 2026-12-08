@@ -49,7 +49,7 @@ experiments.
 
 A rival route, no relation. [QUESTION-605](../questions.d/QUESTION-605.md) asks whether modelling another
 perspective can develop out of regulating one's own. Hurley's shared
-circuits model ([LIT-3757](../literature.d/LIT-3757.md), read in [NOTE-tmp0bcji](../notes.d/NOTE-tmp0bcji.md)) builds understanding of
+circuits model ([LIT-3757](../literature.d/LIT-3757.md), read in [NOTE-2466](../notes.d/NOTE-2466.md)) builds understanding of
 others' actions from motor control circuits run in reverse, while this
 account builds perspective-taking from joint attention. They need not
 conflict: Hurley's model reaches goals and means of action, and leaves

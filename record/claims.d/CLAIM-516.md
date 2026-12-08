@@ -50,7 +50,7 @@ summary: >-
   self-loop, and a self-loop is not closure in [TERM-070](../terms.d/TERM-070.md)'s sense or
   [CLAIM-395](CLAIM-395.md)'s, which need two or more constraints.
 ---
-<!-- inactive-ok-file: THEORY-tmpc3uo3 — new and Proposed; a reading cited in the note of 2026-12-08, not leaned on -->
+<!-- inactive-ok-file: THEORY-2600 — new and Proposed; a reading cited in the note of 2026-12-08, not leaned on -->
 
 # CLAIM-516: Persistent capacities need a production cycle
 
@@ -103,7 +103,7 @@ the knockout leaves each Pᵢ vanishing as its remaining parents do.
 ## Note of 2026-12-08: Brown and Vittadello (2025), read
 
 **Consistent; a prior statement of the graph lemma, not of the claim**, no
-edge. Brown and Vittadello ([LIT-3538](../literature.d/LIT-3538.md), [NOTE-tmp04ler](../notes.d/NOTE-tmp04ler.md), [THEORY-tmpc3uo3](../theory.d/THEORY-tmpc3uo3.md)) prove
+edge. Brown and Vittadello ([LIT-3538](../literature.d/LIT-3538.md), [NOTE-2465](../notes.d/NOTE-2465.md), [THEORY-2600](../theory.d/THEORY-2600.md)) prove
 that a closed process-enablement graph, one in which every process has an
 enabler in the graph, contains a cycle (Theorem 3.3), and that the strictly
 closed graphs are exactly the cycles (Theorem 3.4). The first is the static
@@ -130,22 +130,22 @@ this claim's content. The note is the assistant's (Claude, in this session).
 
 ## Note of 2026-12-08: the reaction-network persistence and autocatalysis literature, read for [LEAD-399](../leads.d/LEAD-399.md)
 
-[LEAD-399](../leads.d/LEAD-399.md) read Angeli, De Leenheer and Sontag ([LIT-3567](../literature.d/LIT-3567.md), [NOTE-tmpy5u9i](../notes.d/NOTE-tmpy5u9i.md)),
-Deshpande and Gopalkrishnan ([LIT-3575](../literature.d/LIT-3575.md), [NOTE-tmp20goq](../notes.d/NOTE-tmp20goq.md)), Blokhuis, Lacoste and
-Nghe ([LIT-3570](../literature.d/LIT-3570.md), [NOTE-tmp7mn5f](../notes.d/NOTE-tmp7mn5f.md)) and, for Hordijk and Steel ([LIT-3552](../literature.d/LIT-3552.md),
-Unfetched), Hordijk's 2023 restatement of the RAF algorithm ([LIT-tmprh06x](../literature.d/LIT-tmprh06x.md),
-[NOTE-tmpqhuwn](../notes.d/NOTE-tmpqhuwn.md)). None proves this claim, and none contradicts it.
+[LEAD-399](../leads.d/LEAD-399.md) read Angeli, De Leenheer and Sontag ([LIT-3567](../literature.d/LIT-3567.md), [NOTE-2536](../notes.d/NOTE-2536.md)),
+Deshpande and Gopalkrishnan ([LIT-3575](../literature.d/LIT-3575.md), [NOTE-2468](../notes.d/NOTE-2468.md)), Blokhuis, Lacoste and
+Nghe ([LIT-3570](../literature.d/LIT-3570.md), [NOTE-2480](../notes.d/NOTE-2480.md)) and, for Hordijk and Steel ([LIT-3552](../literature.d/LIT-3552.md),
+Unfetched), Hordijk's 2023 restatement of the RAF algorithm ([LIT-3862](../literature.d/LIT-3862.md),
+[NOTE-2520](../notes.d/NOTE-2520.md)). None proves this claim, and none contradicts it.
 
 - **Structure, not dynamics.** Written as a reaction network (one catalytic
   reaction per production edge, decay per capacity), the claim's
   ancestor-closed sets are exactly the siphons, its necessary cycle is
   exactly a self-replicable minimal siphon and exactly the maximal RAF of
-  the translated system ([CLAIM-tmpq6a70](CLAIM-tmpq6a70.md), proved there and checked in
-  [CASE-tmpo6hrx](../cases.d/CASE-tmpo6hrx.md)). Neither persistence theorem applies, since decay
+  the translated system ([CLAIM-1969](CLAIM-1969.md), proved there and checked in
+  [CASE-476](../cases.d/CASE-476.md)). Neither persistence theorem applies, since decay
   conserves nothing and drains everything; and no paper proves the
   extinction of what has no cycle among its ancestors. Angeli, De Leenheer
   and Sontag prove the converse direction: what vanishes at a limit point
-  is a siphon, so takes its producers with it. [ARG-tmpm6r3x](../arguments.d/ARG-tmpm6r3x.md), Rejected,
+  is a siphon, so takes its producers with it. [ARG-305](../arguments.d/ARG-305.md), Rejected,
   records that the literature does not prove the claim. The summary's
   "known in substance from autocatalytic-set theory" is right about the
   structure, not the dynamics.
@@ -153,13 +153,13 @@ Unfetched), Hordijk's 2023 restatement of the RAF algorithm ([LIT-tmprh06x](../l
   "competition between extinction and autocatalytic growth" (Remark 6.4),
   and is corroborated from a stochastic model by Blokhuis, Lacoste and
   Nghe, whose cores all contain a cycle and survive only when production
-  beats degradation ([THEORY-tmpxaahf](../theory.d/THEORY-tmpxaahf.md), [ARG-tmpby9ai](../arguments.d/ARG-tmpby9ai.md)).
+  beats degradation ([THEORY-2631](../theory.d/THEORY-2631.md), [ARG-298](../arguments.d/ARG-298.md)).
 - **The last clause** (a one-member cycle is not closure) is not tested by
   the five autocatalytic core types, as [LEAD-399](../leads.d/LEAD-399.md) hoped: under their
   convention no core has a self-loop, a self-catalysing species being a
   two-species cycle with its bound intermediate, which is not a second
   constraint. On the RAF side, a reaction catalysed by its own product is a
   RAF, so catalytic closure admits the one-member cycle the clause excludes
-  ([CLAIM-tmptl3mq](CLAIM-tmptl3mq.md)).
+  ([CLAIM-1972](CLAIM-1972.md)).
 
 No status change.

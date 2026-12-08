@@ -125,11 +125,11 @@ consumers that can read it. No status change.
 
 ## Note of 2026-12-08: blindsight is not the compartment it might seem
 
-<!-- inactive-ok-block: THEORY-tmp8d1h7 — Proposed, Deferred, Unfetched or new; readings, registrations and the argument of the lead's run of 2026-12-08 -->
+<!-- inactive-ok-block: THEORY-2594 — Proposed, Deferred, Unfetched or new; readings, registrations and the argument of the lead's run of 2026-12-08 -->
 
 From [LEAD-112](../leads.d/LEAD-112.md)'s second readings. A reader might cite blindsight for this
 claim's access half: the same information reaches forced choice and not
-the yes/no report. Phillips 2021 ([THEORY-tmp8d1h7](../theory.d/THEORY-tmp8d1h7.md), [NOTE-tmpc057s](../notes.d/NOTE-tmpc057s.md)) reads
+the yes/no report. Phillips 2021 ([THEORY-2594](../theory.d/THEORY-2594.md), [NOTE-2488](../notes.d/NOTE-2488.md)) reads
 that pattern as one signal under two response criteria, with
 forced-choice and yes/no sensitivity "perfectly correlated" for moving
 stimuli (pp. 18-19). So blindsight is not support for the claim, and the

@@ -109,8 +109,8 @@ person's decision-making vulnerabilities. Working memory is one.
 ## Note of 2026-12-08: Moles Velázquez (2007), read
 
 A parallel, with a rival reading. Moles Velázquez's Warwick thesis,
-[LIT-tmpb7ejk](../literature.d/LIT-tmpb7ejk.md), was skimmed in [NOTE-tmpskl5o](../notes.d/NOTE-tmpskl5o.md) as a neighbour of Hurley 2004,
-and its account is [THEORY-tmpj2cj0](../theory.d/THEORY-tmpj2cj0.md). Like this claim, it marks off influence
+[LIT-3837](../literature.d/LIT-3837.md), was skimmed in [NOTE-2525](../notes.d/NOTE-2525.md) as a neighbour of Hurley 2004,
+and its account is [THEORY-2604](../theory.d/THEORY-2604.md). Like this claim, it marks off influence
 that routes around evaluation: speech that "bypasses" the audience's
 ability to judge it (p. 132). Part of its story is about cost, and so fits
 this claim. Correcting the bias "might prove just too costly; lots of

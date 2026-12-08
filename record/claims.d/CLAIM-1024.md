@@ -138,7 +138,7 @@ is the assistant's (Claude, in this session).
 ## Note of 2026-12-08: Dwork et al. (2015), the STOC and NeurIPS companion papers, read
 
 A parallel, no edge. [LEAD-362](../leads.d/LEAD-362.md) asked what [THEORY-318](../theory.d/THEORY-318.md) implies for this
-claim. The companion papers ([NOTE-tmpqes1d](../notes.d/NOTE-tmpqes1d.md), [NOTE-tmpojvg0](../notes.d/NOTE-tmpojvg0.md)) prove, for
+claim. The companion papers ([NOTE-2519](../notes.d/NOTE-2519.md), [NOTE-2512](../notes.d/NOTE-2512.md)) prove, for
 statistical estimation, that what a system is prevented from rewriting
 or rejecting does not settle its capacity to correct: a protected,
 unrefused reference is still depleted by what is disclosed from it. The

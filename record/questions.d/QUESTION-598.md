@@ -92,7 +92,7 @@ presupposed parthood. No status change.
 
 ## Note of 2026-12-08: De Jaegher, Di Paolo and Gallagher (2010), read
 
-[LIT-3732](../literature.d/LIT-3732.md), read in full in [NOTE-tmpbletg](../notes.d/NOTE-tmpbletg.md). **Background, consistent with the
+[LIT-3732](../literature.d/LIT-3732.md), read in full in [NOTE-2487](../notes.d/NOTE-2487.md). **Background, consistent with the
 answer; not evidence, so no relation.** Its scheme gives
 intervention-shaped tests for two roles only: "F is a contextual factor if
 variations in F produce variations in X, C is an enabling condition if the

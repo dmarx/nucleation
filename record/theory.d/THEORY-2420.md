@@ -39,7 +39,7 @@ summary: >-
   the assistant's (Claude, in this session); adopting it is the owner's
   call.
 ---
-<!-- inactive-ok-file: THEORY-tmpqeje5 ARG-tmpm8jzh — Proposed, Rejected or new; entries the readings run of 2026-12-08 cites -->
+<!-- inactive-ok-file: THEORY-2619 ARG-306 — Proposed, Rejected or new; entries the readings run of 2026-12-08 cites -->
 <!-- inactive-ok-file: CLAIM-1749 CLAIM-1801 — Proposed, Rejected or new; entries this filing cites as open -->
 
 # THEORY-2420: On new test sets built like the originals, accuracy drops but improvements on CIFAR-10 and ImageNet largely carry over, which points to distribution shift rather than adaptive overfitting
@@ -63,7 +63,7 @@ That the work states it, until the work is read; whatever rests on it is as prov
 
 ## Note of 2026-12-08: Recht et al. (2019), read
 
-Confirmation of the expected reading. Read in [NOTE-tmpw98xc](../notes.d/NOTE-tmpw98xc.md), the work
+Confirmation of the expected reading. Read in [NOTE-2532](../notes.d/NOTE-2532.md), the work
 states every clause: drops of 3–15 points on CIFAR-10 and 11–14 on
 ImageNet, the order "almost exactly preserved", new accuracy linear in
 original with slopes 1.69 and 1.11 (bootstrap intervals above 1), and the
@@ -72,10 +72,10 @@ in our experiments points towards the distribution gap as the primary
 reason" (p. 12). One precision the statement leaves out: the authors say
 their experiments "do not exclude all variants" of adaptive overfitting,
 in particular a roughly constant drop for every model (p. 11), and on
-ImageNet the gap is in fact close to constant ([CASE-tmp5in95](../cases.d/CASE-tmp5in95.md)). So the work
+ImageNet the gap is in fact close to constant ([CASE-475](../cases.d/CASE-475.md)). So the work
 shows gains transferred and no growing adaptivity gap, not that the
-adaptivity gap is zero; an i.i.d. split ([THEORY-tmpqeje5](THEORY-tmpqeje5.md)) can show that.
+adaptivity gap is zero; an i.i.d. split ([THEORY-2619](THEORY-2619.md)) can show that.
 The promote_when is met, by a reading independent of the prior knowledge
 that filed this account; promotion is the owner's. `corroborates`
 [CLAIM-1801](../claims.d/CLAIM-1801.md) is added: the reading is independent evidence for the claim's
-requirement of fresh evaluations ([ARG-tmpm8jzh](../arguments.d/ARG-tmpm8jzh.md)).
+requirement of fresh evaluations ([ARG-306](../arguments.d/ARG-306.md)).

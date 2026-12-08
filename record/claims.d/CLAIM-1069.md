@@ -82,13 +82,13 @@ So, on this reading, the record holds no evidence from people on
   instance [QUESTION-045](../questions.d/QUESTION-045.md)'s lock-in, as a separate bearing.
 
 ## Note of 2026-12-08: two of the scanning studies read
-<!-- inactive-ok-file: THEORY-tmp1rhvp THEORY-tmpxlei9 — new; filed by the lead's readings run of 2026-12-08 -->
+<!-- inactive-ok-file: THEORY-2578 THEORY-2632 — new; filed by the lead's readings run of 2026-12-08 -->
 
 [LEAD-106](../leads.d/LEAD-106.md)'s readings run read two of the studies this claim cites from
 their abstracts, and both now corroborate its sentence that the scanning
-studies "point both ways": Blekic and colleagues ([THEORY-tmp1rhvp](../theory.d/THEORY-tmp1rhvp.md))
+studies "point both ways": Blekic and colleagues ([THEORY-2578](../theory.d/THEORY-2578.md))
 on the narrowing side, shorter search scanpaths in PTSD, reliable against
-unexposed controls only; Kimble and colleagues 2014 ([THEORY-tmpxlei9](../theory.d/THEORY-tmpxlei9.md)) on
+unexposed controls only; Kimble and colleagues 2014 ([THEORY-2632](../theory.d/THEORY-2632.md)) on
 the widening side, more and wider fixations under instructed threat
 search in people without PTSD. Both are written as `corroborates` from
 those readings. The claim's `defeated_if` asks whether the studies point

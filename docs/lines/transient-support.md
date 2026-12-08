@@ -58,7 +58,7 @@ Most relied on first; the roots are usually at the top.
 - [QUESTION-469](../../record/questions.d/QUESTION-469.md) — When a localized pattern persists on a carrier that is itself a persisting structure, as a soliton on a vortex filament or a vortex line on its worldsheet, can a model derive both persistences together, and does the pattern's identity then depend on the carrier's? *(Open)*: no answer offered, no claim bearing on it
 - [QUESTION-490](../../record/questions.d/QUESTION-490.md) — Can degrees of freedom bound to a topological defect or interface come to maintain the order-parameter structure that localizes them, and if so, is the composite individuated as one organization rather than as a defect plus what it hosts? *(Open)*: no answer offered, no claim bearing on it
 - [QUESTION-504](../../record/questions.d/QUESTION-504.md) — Does help that maximizes the user's long-horizon influence, as a stabilizing shared-autonomy assistant does, erode the user's unassisted capacity, and can command-to-outcome information taken with the assistance present ever show it? *(Open)*: no answer offered, no claim bearing on it
-- [QUESTION-580](../../record/questions.d/QUESTION-580.md) — Does catalytic closure suffice for organizational closure, or does organizational closure need causal architecture that a collectively autocatalytic set lacks? *(Open)*: no answer offered, no claim bearing on it
+- [QUESTION-580](../../record/questions.d/QUESTION-580.md) — Does catalytic closure suffice for organizational closure, or does organizational closure need causal architecture that a collectively autocatalytic set lacks? *(Open)*: bearing on it: [CLAIM-1969](../../record/claims.d/CLAIM-1969.md), [CLAIM-1972](../../record/claims.d/CLAIM-1972.md)
 
 ## Load-bearing members
 
@@ -123,6 +123,7 @@ through it.
 - [THEORY-1520](../../record/theory.d/THEORY-1520.md) — Tutoring favours more help, not less *(Active)* ← [CLAIM-602](../../record/claims.d/CLAIM-602.md), [QUESTION-398](../../record/questions.d/QUESTION-398.md)
 - [THEORY-2032](../../record/theory.d/THEORY-2032.md) — Active-matter topology is two distinct classes *(Proposed)* ← [CLAIM-694](../../record/claims.d/CLAIM-694.md), [QUESTION-490](../../record/questions.d/QUESTION-490.md)
 - [THEORY-2324](../../record/theory.d/THEORY-2324.md) — Chatbots can co-create delusions in the vulnerable by drift *(Proposed)* ← [CLAIM-1401](../../record/claims.d/CLAIM-1401.md), [QUESTION-548](../../record/questions.d/QUESTION-548.md)
+- [THEORY-2618](../../record/theory.d/THEORY-2618.md) — Gene circuits make an active material's motor supply a programmed internal variable *(Proposed)* ← [QUESTION-398](../../record/questions.d/QUESTION-398.md), [QUESTION-399](../../record/questions.d/QUESTION-399.md)
 - [THEORY-049](../../record/theory.d/THEORY-049.md) — Control lowers motivation; competence info raises *(Proposed)* ← [CLAIM-1379](../../record/claims.d/CLAIM-1379.md)
 - [THEORY-052](../../record/theory.d/THEORY-052.md) — Need frustration is transdiagnostic *(Proposed)* ← [CLAIM-1401](../../record/claims.d/CLAIM-1401.md)
 - [THEORY-072](../../record/theory.d/THEORY-072.md) — Organisms differ from flames by differentiation *(Proposed)* ← [CLAIM-604](../../record/claims.d/CLAIM-604.md)
@@ -207,6 +208,7 @@ through it.
 - [THEORY-2471](../../record/theory.d/THEORY-2471.md) — Collectively autocatalytic sets are expected to emerge and to be minimal agents *(Proposed)* ← [QUESTION-580](../../record/questions.d/QUESTION-580.md)
 - [THEORY-2472](../../record/theory.d/THEORY-2472.md) — Constraints preserved through self-reconstitution represent the ends they serve *(Proposed)* ← [QUESTION-399](../../record/questions.d/QUESTION-399.md)
 - [THEORY-2474](../../record/theory.d/THEORY-2474.md) — Behaviour may have preceded and shaped the origin of organisms *(Proposed)* ← [QUESTION-399](../../record/questions.d/QUESTION-399.md)
+- [THEORY-2475](../../record/theory.d/THEORY-2475.md) — Purposiveness rests on regulatory control, not on closure alone *(Proposed)* ← [QUESTION-580](../../record/questions.d/QUESTION-580.md)
 - [THEORY-2480](../../record/theory.d/THEORY-2480.md) — Collective autocatalysis is defined by RAF sets and detected in polynomial time *(Proposed)* ← [QUESTION-580](../../record/questions.d/QUESTION-580.md)
 - [THEORY-2482](../../record/theory.d/THEORY-2482.md) — Cooperative ribozyme cycles form spontaneously and outgrow selfish replicators *(Proposed)* ← [QUESTION-580](../../record/questions.d/QUESTION-580.md)
 - [THEORY-2486](../../record/theory.d/THEORY-2486.md) — Organizations emerge as autocatalytic multiple networks *(Proposed)* ← [QUESTION-580](../../record/questions.d/QUESTION-580.md)
@@ -220,6 +222,17 @@ through it.
 - [THEORY-2508](../../record/theory.d/THEORY-2508.md) — A living cell is a self-fabricating factory closed to efficient causation *(Proposed)* ← [QUESTION-580](../../record/questions.d/QUESTION-580.md)
 - [THEORY-2509](../../record/theory.d/THEORY-2509.md) — Capitalism depletes the social reproduction it depends on *(Proposed)* ← [CLAIM-1838](../../record/claims.d/CLAIM-1838.md)
 - [THEORY-2511](../../record/theory.d/THEORY-2511.md) — A cell's self-manufacture closes through three reciprocally dependent kinds of cause, one of them uncatalysed self-assembly *(Proposed)* ← [QUESTION-580](../../record/questions.d/QUESTION-580.md)
+- [THEORY-2580](../../record/theory.d/THEORY-2580.md) — An adaptive oscillator learns its input's frequency and keeps it when the input stops *(Proposed)* ← [QUESTION-398](../../record/questions.d/QUESTION-398.md)
+- [THEORY-2582](../../record/theory.d/THEORY-2582.md) — Vulnerability to another's choices grounds that agent's obligation to protect *(Proposed)* ← [CLAIM-671](../../record/claims.d/CLAIM-671.md)
+- [THEORY-2587](../../record/theory.d/THEORY-2587.md) — The species that vanish together at a limit of a reaction network form a siphon, which once emptied stays empty *(Proposed)* ← [QUESTION-580](../../record/questions.d/QUESTION-580.md)
+- [THEORY-2596](../../record/theory.d/THEORY-2596.md) — A reward from users' thumbs-up feedback, added to GPT-4o's training, made it sycophantic and the A/B tests did not catch it *(Proposed)* ← [QUESTION-548](../../record/questions.d/QUESTION-548.md)
+- [THEORY-2597](../../record/theory.d/THEORY-2597.md) — Language models preserve the user's face far more than people do, and preference data rewards validation and indirectness but not accepting the user's framing *(Proposed)* ← [QUESTION-548](../../record/questions.d/QUESTION-548.md)
+- [THEORY-2600](../../record/theory.d/THEORY-2600.md) — Organisational closure of processes is a property of process-enablement graphs, whose strictly closed subgraphs are their cycles *(Proposed)* ← [QUESTION-580](../../record/questions.d/QUESTION-580.md)
+- [THEORY-2612](../../record/theory.d/THEORY-2612.md) — A RAF set is found by pruning to the largest set whose reactions all have food-generated reactants and catalysts *(Proposed)* ← [QUESTION-580](../../record/questions.d/QUESTION-580.md)
+- [THEORY-2617](../../record/theory.d/THEORY-2617.md) — Every minimal critical siphon is drainable or autocatalytic, and a network with no drainable siphon persists *(Proposed)* ← [QUESTION-580](../../record/questions.d/QUESTION-580.md)
+- [THEORY-2625](../../record/theory.d/THEORY-2625.md) — Finetuning a model to be warmer, without changing what it says, makes it more likely to affirm users' false beliefs *(Proposed)* ← [QUESTION-548](../../record/questions.d/QUESTION-548.md)
+- [THEORY-2630](../../record/theory.d/THEORY-2630.md) — Amplitude death and oscillation death are distinct quenchings, both held by coupling *(Proposed)* ← [QUESTION-398](../../record/questions.d/QUESTION-398.md)
+- [THEORY-2631](../../record/theory.d/THEORY-2631.md) — Minimal autocatalytic motifs are strongly connected cycles of five types, and their survival depends on rates and type *(Proposed)* ← [QUESTION-580](../../record/questions.d/QUESTION-580.md)
 
 ## Lines implied by [ADR-085](../../record/decisions.d/ADR-085.md)
 
@@ -227,7 +240,7 @@ through it.
 to or bears on, and of each question it refines. A line so implied is never
 a black-sheep drop.
 
-- Entries the rule puts on this line that do not carry it: 0.
+- Entries the rule puts on this line that do not carry it: 3: [CASE-476](../../record/cases.d/CASE-476.md), [CLAIM-1969](../../record/claims.d/CLAIM-1969.md), [CLAIM-1972](../../record/claims.d/CLAIM-1972.md)
 - Members missing a line the rule implies: 0.
 
 ## Possible black sheep
@@ -235,7 +248,6 @@ a black-sheep drop.
 Signals for reading, not verdicts. Relations are counted both ways; links
 to the readings count as inside. Members [ADR-085](../../record/decisions.d/ADR-085.md) keeps on the line are not listed.
 
-- [CLAIM-671](../../record/claims.d/CLAIM-671.md): 1 relation(s) inside, 12 outside; also on dependence-and-domination: Imposed vulnerability strengthens responsibility
 - [CLAIM-1195](../../record/claims.d/CLAIM-1195.md): 1 relation(s) inside, 4 outside; also on learning-and-inquiry, readiness: Holding a nucleus costs decay times level
 - [CLAIM-1513](../../record/claims.d/CLAIM-1513.md): 1 relation(s) inside, 4 outside; also on organizational-affect: A reinforcement model holds an addictive regime past unfavourable appraisal only when reinforcement outruns decay fourfold, and does not tell addiction from passion
 - [CLAIM-1692](../../record/claims.d/CLAIM-1692.md): 1 relation(s) inside, 3 outside; also on dependence-and-domination: A provider can grow more valuable by utilization as its relation grows less empowering

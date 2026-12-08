@@ -85,8 +85,8 @@ beliefs but conditions on expecting the partner to reason alike.
 
 ## Note of 2026-12-08: Browne (2018), read
 
-A contrast. Browne (2018), [LIT-3747](../literature.d/LIT-3747.md), read in [NOTE-tmpyw718](../notes.d/NOTE-tmpyw718.md)
-([THEORY-tmp0s0hn](THEORY-tmp0s0hn.md)), argues from Sugden's 2003 distinction between the
+A contrast. Browne (2018), [LIT-3747](../literature.d/LIT-3747.md), read in [NOTE-2537](../notes.d/NOTE-2537.md)
+([THEORY-2576](THEORY-2576.md)), argues from Sugden's 2003 distinction between the
 internal and external problem (p. 190) that "the conditions needed to
 give to a team member reason to employ team reasoning make team reasoning
 unnecessary" (p. 197), because given assurance Gauthier's constrained
@@ -98,8 +98,8 @@ is unanswered here; Browne does not discuss Sugden 2015. No change.
 
 ## Note of 2026-12-08: Petersson (2017), read
 
-A contrast. Petersson (2017), [LIT-3727](../literature.d/LIT-3727.md), read in [NOTE-tmpsi67d](../notes.d/NOTE-tmpsi67d.md)
-([THEORY-tmptyr9z](THEORY-tmptyr9z.md)), works with Bacharach's profile-selecting team reasoner,
+A contrast. Petersson (2017), [LIT-3727](../literature.d/LIT-3727.md), read in [NOTE-2524](../notes.d/NOTE-2524.md)
+([THEORY-2624](THEORY-2624.md)), works with Bacharach's profile-selecting team reasoner,
 the version this account sets Sugden's cooperative team reasoning against,
 but puts the difference from the team benefactor in perspective, not in the
 objective: "the concept of team reasoning need not involve any substantial
@@ -108,7 +108,7 @@ p. 216). He cites Sugden only in passing.
 
 ## Note of 2026-12-08: Hurley (2003), read
 
-A parallel. Hurley ([LIT-3763](../literature.d/LIT-3763.md), [NOTE-tmp9nzcv](../notes.d/NOTE-tmp9nzcv.md); [THEORY-tmp5btet](THEORY-tmp5btet.md)) separates
+A parallel. Hurley ([LIT-3763](../literature.d/LIT-3763.md), [NOTE-2484](../notes.d/NOTE-2484.md); [THEORY-2584](THEORY-2584.md)) separates
 the unit of agency from the source of evaluation, "collective agency does
 not require collective preferences" (p. 165), as this account separates
 members' common interests from the team's collective interest. Her

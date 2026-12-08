@@ -57,6 +57,7 @@ through it.
 - [THEORY-691](../../record/theory.d/THEORY-691.md) — The self is a narrative centre of gravity *(Active)* ← [CLAIM-355](../../record/claims.d/CLAIM-355.md)
 - [THEORY-872](../../record/theory.d/THEORY-872.md) — The self is real as a pattern, not a substance *(Proposed)* ← [CLAIM-355](../../record/claims.d/CLAIM-355.md)
 - [THEORY-2567](../../record/theory.d/THEORY-2567.md) — Group agents are operationally closed, precarious systems *(Proposed)* ← [CLAIM-418](../../record/claims.d/CLAIM-418.md)
+- [THEORY-2624](../../record/theory.d/THEORY-2624.md) — Team reasoning changes the subject of intention *(Proposed)* ← [CLAIM-418](../../record/claims.d/CLAIM-418.md)
 - [LIT-1396](../../record/literature.d/LIT-1396.md) — Hyperstition: An Introduction *(Active)* ← [CLAIM-426](../../record/claims.d/CLAIM-426.md)
 - [LIT-1397](../../record/literature.d/LIT-1397.md) — Fallibility, reflexivity, and the human uncertainty principle *(Active)* ← [CLAIM-426](../../record/claims.d/CLAIM-426.md)
 
@@ -96,4 +97,5 @@ argument for a member, a Superseded objection to one. They are listed
 whether or not they carry the work.
 
 - [ARG-047](../../record/arguments.d/ARG-047.md), Rejected, concludes [CLAIM-418](../../record/claims.d/CLAIM-418.md): Bencherki et al. → perspective makes no agent
+- [ARG-293](../../record/arguments.d/ARG-293.md), Rejected, concludes [CLAIM-418](../../record/claims.d/CLAIM-418.md): Hurley's case for rational participation without collective agency, as a source, shows that a perspective does not make an agent
 

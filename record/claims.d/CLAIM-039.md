@@ -207,7 +207,7 @@ which the record has not taken; it is not this claim's.
 
 ## Note of 2026-12-08: Godfrey-Smith (2020), review of Schechter, read
 
-Read as the neighbour of [LIT-3741](../literature.d/LIT-3741.md) ([LIT-tmp0aew4](../literature.d/LIT-tmp0aew4.md), [NOTE-tmpk5in0](../notes.d/NOTE-tmpk5in0.md)).
+Read as the neighbour of [LIT-3741](../literature.d/LIT-3741.md) ([LIT-3816](../literature.d/LIT-3816.md), [NOTE-2502](../notes.d/NOTE-2502.md)).
 Background, no relation. The note of 2026-11-22 found the split brain
 unified "for action control, not affect". The review reports affect
 crossing the split: "A distressing stimulus shown to the nonverbal right

@@ -93,7 +93,7 @@ summary: >-
 <!-- inactive-ok-file: CLAIM-163 — Superseded; the objection as first filed, now ARG-016 -->
 <!-- inactive-ok-file: THEORY-067 — Proposed; the readings this conjecture is set against, with their untested standing stated -->
 <!-- inactive-ok-file: THEORY-2208 THEORY-2207 — new on 2026-11-22; the LEAD-054 search's readings, claim and registered works, cited in the dated note -->
-<!-- inactive-ok-file: THEORY-tmpjr4yu THEORY-tmp6oh2g — new on 2026-12-08; the readings filed by the lead's run of that date, cited in the dated note -->
+<!-- inactive-ok-file: THEORY-2605 THEORY-2590 — new on 2026-12-08; the readings filed by the lead's run of that date, cited in the dated note -->
 
 # CLAIM-162: Flow is effortless because valuations coincide
 
@@ -207,8 +207,8 @@ Proposed). The claim is unchanged.
 
 ## Note of 2026-12-08: the second batch of flow readings ([LEAD-054](../leads.d/LEAD-054.md))
 
-Background, with no edge. Vargas et al. ([THEORY-tmpjr4yu](../theory.d/THEORY-tmpjr4yu.md)) and Ilies et al.
-([THEORY-tmp6oh2g](../theory.d/THEORY-tmp6oh2g.md)) sample flow at work, where the longer-run stake is
+Background, with no edge. Vargas et al. ([THEORY-2605](../theory.d/THEORY-2605.md)) and Ilies et al.
+([THEORY-2590](../theory.d/THEORY-2590.md)) sample flow at work, where the longer-run stake is
 present by design; neither measures whether any interest is overridden, so
 neither tests this conjecture. Ilies et al.'s flow is the challenge-skill
 quadrant, which they call "the conditions that facilitate flow, rather than

@@ -31,7 +31,7 @@ summary: >-
   this session); adopting it is the owner's call.
 ---
 <!-- inactive-ok-file: CLAIM-1437 — Deferred or new; the unread source and the entries the expected account is read against -->
-<!-- inactive-ok-file: ARG-tmpo7mps — new, filed by the lead's run of 2026-12-08; the support judgement for the corroboration -->
+<!-- inactive-ok-file: ARG-307 — new, filed by the lead's run of 2026-12-08; the support judgement for the corroboration -->
 
 # THEORY-2328: Expressed emotions inform observers by inference and by reaction
 
@@ -55,7 +55,7 @@ reading confirm the work states this account.
 
 ## Note of 2026-12-08: Van Kleef (2009), read
 
-Confirmation of the expected reading. Read in full in [NOTE-tmphg1e2](../notes.d/NOTE-tmphg1e2.md), the
+Confirmation of the expected reading. Read in full in [NOTE-2497](../notes.d/NOTE-2497.md), the
 work states each clause: expressions affect observers "by triggering
 inferential processes and/or affective reactions in them" (p. 184); the
 inferences are about the expresser's "feelings, attitudes, relational
@@ -72,7 +72,7 @@ the owner's.
 `corroborates` [CLAIM-1468](../claims.d/CLAIM-1468.md) is added: anger drew concession by the
 inferential path and, by the affective path, reciprocal anger, dislike and
 retaliation (pp. 185-187), so an expression's uptake can change the
-receiver's affect and grant nothing ([ARG-tmpo7mps](../arguments.d/ARG-tmpo7mps.md)). The "Bearing on the
+receiver's affect and grant nothing ([ARG-307](../arguments.d/ARG-307.md)). The "Bearing on the
 record" above holds: the inferential route is the observer-side
 counterpart of [CLAIM-1437](../claims.d/CLAIM-1437.md)'s uptake, and a grant made on it is one kind of
 uptake among others.

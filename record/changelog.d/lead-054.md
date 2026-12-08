@@ -1,14 +1,14 @@
-<!-- inactive-ok-file: THEORY-tmpjr4yu ARG-tmpxp12w THEORY-tmp6oh2g CLAIM-441 CLAIM-872 CLAIM-440 CLAIM-162 — not in force; the entries filed or noted by the lead's run of 2026-12-08 -->
+<!-- inactive-ok-file: THEORY-2605 ARG-313 THEORY-2590 CLAIM-441 CLAIM-872 CLAIM-440 CLAIM-162 — not in force; the entries filed or noted by the lead's run of 2026-12-08 -->
 
 ### Added
 
 - A reading of Vargas et al. (2025) on self-leadership, flow and happiness,
   a third experience-sampling study with flow and affect at the same
-  moment: [NOTE-tmpt1jaj](record/notes.d/NOTE-tmpt1jaj.md), [THEORY-tmpjr4yu](record/theory.d/THEORY-tmpjr4yu.md), and [ARG-tmpxp12w](record/arguments.d/ARG-tmpxp12w.md) on how little its
+  moment: [NOTE-2527](record/notes.d/NOTE-2527.md), [THEORY-2605](record/theory.d/THEORY-2605.md), and [ARG-313](record/arguments.d/ARG-313.md) on how little its
   association carries.
 - Ilies et al. (2016) on flow at work and basic needs, registered and read
-  as the stand-in for Fullagar and Kelloway: [LIT-tmpm6wo3](record/literature.d/LIT-tmpm6wo3.md), [NOTE-tmpsylui](record/notes.d/NOTE-tmpsylui.md),
-  [THEORY-tmp6oh2g](record/theory.d/THEORY-tmp6oh2g.md).
+  as the stand-in for Fullagar and Kelloway: [LIT-3857](record/literature.d/LIT-3857.md), [NOTE-2526](record/notes.d/NOTE-2526.md),
+  [THEORY-2590](record/theory.d/THEORY-2590.md).
 
 ### Changed
 

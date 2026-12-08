@@ -108,7 +108,7 @@ summary: >-
 <!-- inactive-ok-file: ARG-099 — filed from the same exchange, Rejected -->
 <!-- inactive-ok-file: CLAIM-603 — Proposed; cited with their standing -->
 <!-- inactive-ok-file: CLAIM-096 QUESTION-007 — Deferred; the authenticity line's reciprocal agency and its question, cited for the note that interdependence does not entail obligation -->
-<!-- inactive-ok-file: THEORY-tmp3qprc THEORY-tmpuhn33 THEORY-tmpmgdt6 — Proposed; the readings filed by the lead's run of 2026-12-08 -->
+<!-- inactive-ok-file: THEORY-2582 THEORY-2627 THEORY-2613 — Proposed; the readings filed by the lead's run of 2026-12-08 -->
 
 # CLAIM-671: Imposed vulnerability strengthens responsibility
 
@@ -320,7 +320,7 @@ from it carries that condition with it. No change proposed.
 
 Goodin's book and article ([LIT-2531](../literature.d/LIT-2531.md), [LIT-2535](../literature.d/LIT-2535.md)) were tried again on
 2026-12-08 and not reached. A second open restatement was read, Adobor
-(2022), [THEORY-tmp3qprc](../theory.d/THEORY-tmp3qprc.md), which `corroborates` this claim weakly: it
+(2022), [THEORY-2582](../theory.d/THEORY-2582.md), which `corroborates` this claim weakly: it
 confirms at second hand that the supposition is Goodin's ("It is
 dependency and vulnerability rather than voluntary acts of will which give
 rise to. . our most fundamental moral duties", cited to p. 34), that the
@@ -332,8 +332,8 @@ natural" (cited to p. 191), which fits the claim's "imposed" vulnerability.
 It gives no argument for the principle and does not reach "Invulnerability
 as an Alternative" or the criteria of acceptable dependency.
 
-A contrast from the same run: Brown ([THEORY-tmpuhn33](../theory.d/THEORY-tmpuhn33.md)) and Faggion
-([THEORY-tmpmgdt6](../theory.d/THEORY-tmpmgdt6.md)) ground what is owed to a relier without any principle
+A contrast from the same run: Brown ([THEORY-2627](../theory.d/THEORY-2627.md)) and Faggion
+([THEORY-2613](../theory.d/THEORY-2613.md)) ground what is owed to a relier without any principle
 about vulnerability, in the obligated party's responsibility for the
 expectation or undertaking. On them, a transformation that raises a
 constituent's vulnerability strengthens the agent's responsibility only

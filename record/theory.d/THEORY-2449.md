@@ -37,7 +37,7 @@ summary: >-
   the assistant's (Claude, in this session); adopting it is the owner's
   call.
 ---
-<!-- inactive-ok-file: THEORY-tmpqeje5 — Proposed, Rejected or new; entries the readings run of 2026-12-08 cites -->
+<!-- inactive-ok-file: THEORY-2619 — Proposed, Rejected or new; entries the readings run of 2026-12-08 cites -->
 <!-- inactive-ok-file: CLAIM-1749 THEORY-2420 — Proposed, Rejected or new; entries this filing cites as open -->
 
 # THEORY-2449: Across more than a hundred Kaggle competitions, public and private leaderboard scores agree within sampling noise in most, so substantial adaptive overfitting is uncommon
@@ -61,7 +61,7 @@ That the work states it, until the work is read; whatever rests on it is as prov
 
 ## Note of 2026-12-08: Roelofs et al. (2019), read
 
-Confirmed in substance, overstated in one clause. Read in [NOTE-tmp87qpn](../notes.d/NOTE-tmp87qpn.md),
+Confirmed in substance, overstated in one clause. Read in [NOTE-2482](../notes.d/NOTE-2482.md),
 the work finds "little evidence of substantial overfitting" across 120
 competitions, with the large departures in a minority that have small or
 non-i.i.d. test splits: the promote_when is met. But the title's "agree
@@ -72,8 +72,8 @@ under an idealized random-split null, the p-values are near uniform "only
 p-values ... than expected under the null model" (p. 6); the authors call
 the effects small (about one point among top submissions), not absent. A
 one-point gap in competition 3788 is about four null standard deviations
-([CASE-tmp5in95](../cases.d/CASE-tmp5in95.md)). [THEORY-tmpqeje5](THEORY-tmpqeje5.md) states the account as read. Because the
+([CASE-475](../cases.d/CASE-475.md)). [THEORY-2619](THEORY-2619.md) states the account as read. Because the
 promote_when asks less than the title asserts, promoting this entry would
 put the overstated clause in force; the reading recommends that the owner
-supersede it by [THEORY-tmpqeje5](THEORY-tmpqeje5.md) rather than promote it, and move
+supersede it by [THEORY-2619](THEORY-2619.md) rather than promote it, and move
 [CLAIM-1749](../claims.d/CLAIM-1749.md)'s ground accordingly. Both are the owner's calls.

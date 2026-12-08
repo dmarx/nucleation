@@ -113,8 +113,8 @@ A12 §4 (ChatGPT) sets Batson's empathy–altruism hypothesis ([CLAIM-494](../cl
 
 ## Note of 2026-12-08: Law and colleagues 2025 and 2026, read
 
-**No direct bearing**, no edge ([LIT-3083](../literature.d/LIT-3083.md), [NOTE-tmp9t2w8](../notes.d/NOTE-tmp9t2w8.md); [LIT-3084](../literature.d/LIT-3084.md),
-[NOTE-tmpeefsj](../notes.d/NOTE-tmpeefsj.md)). [LIT-3083](../literature.d/LIT-3083.md) moves concern for future people with an argument
+**No direct bearing**, no edge ([LIT-3083](../literature.d/LIT-3083.md), [NOTE-2485](../notes.d/NOTE-2485.md); [LIT-3084](../literature.d/LIT-3084.md),
+[NOTE-2494](../notes.d/NOTE-2494.md)). [LIT-3083](../literature.d/LIT-3083.md) moves concern for future people with an argument
 that has no self in it, but takes no measure of the self's extent, so it
 cannot say the concern moved without one. [LIT-3084](../literature.d/LIT-3084.md) finds that continuity
 with one's own future self does not lead concern for future people over a

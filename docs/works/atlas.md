@@ -179,6 +179,7 @@ through it.
 - [THEORY-2525](../../record/theory.d/THEORY-2525.md) — With a suitable tokenizer even a unigram model over tokens comes near the optimal loss on Markov data that transformers fail to learn from characters *(Proposed)* ← [CLAIM-761](../../record/claims.d/CLAIM-761.md)
 - [THEORY-2540](../../record/theory.d/THEORY-2540.md) — A program learner that alternates solving tasks with compressing its solutions into a library grows a language in which later tasks are easier to solve *(Proposed)* ← [CLAIM-761](../../record/claims.d/CLAIM-761.md)
 - [THEORY-2567](../../record/theory.d/THEORY-2567.md) — Group agents are operationally closed, precarious systems *(Proposed)* ← [CLAIM-418](../../record/claims.d/CLAIM-418.md)
+- [THEORY-2624](../../record/theory.d/THEORY-2624.md) — Team reasoning changes the subject of intention *(Proposed)* ← [CLAIM-418](../../record/claims.d/CLAIM-418.md)
 - [LIT-016](../../record/literature.d/LIT-016.md) — The sheaf-theoretic structure of non-locality and contextuality *(Active)* ← [CLAIM-038](../../record/claims.d/CLAIM-038.md)
 - [LIT-292](../../record/literature.d/LIT-292.md) — Identification and Identity *(Active)* ← [CLAIM-022](../../record/claims.d/CLAIM-022.md)
 - [LIT-312](../../record/literature.d/LIT-312.md) — A theory of concepts and their combinations II: A Hilbert space representation *(Active)* ← [CLAIM-041](../../record/claims.d/CLAIM-041.md)
@@ -197,14 +198,13 @@ through it.
 Signals for reading, not verdicts. Relations are counted both ways; links
 to the readings count as inside.
 
-- [CLAIM-418](../../record/claims.d/CLAIM-418.md): 1 relation(s) inside, 30 outside; also on distributed-agency, organization-of-perspective: A perspective does not make an agent
 - [CLAIM-061](../../record/claims.d/CLAIM-061.md): 1 relation(s) inside, 23 outside; also on pragmatic-transport: Keeping the proposition is not sufficient
 - [CLAIM-577](../../record/claims.d/CLAIM-577.md): 1 relation(s) inside, 21 outside; also on readiness, formal-apparatus, realizability, governing-possibility: Last-peak budgeting shrinks what is reachable
 - [CLAIM-182](../../record/claims.d/CLAIM-182.md): 1 relation(s) inside, 15 outside; also on nucleating-argument: Addressability, not storage, anchors
 - [CLAIM-424](../../record/claims.d/CLAIM-424.md): 0 relation(s) inside, 15 outside; also on distributed-agency, organization-of-perspective: Reflexive governance is a capacity some have
 - [CLAIM-099](../../record/claims.d/CLAIM-099.md): 1 relation(s) inside, 13 outside; also on will-organization, governing-possibility: Acting and governing among regimes differ
+- [CLAIM-1173](../../record/claims.d/CLAIM-1173.md): 0 relation(s) inside, 10 outside; also on realizability, distributed-agency, governing-possibility: Regulation governs possibility
 - [CLAIM-466](../../record/claims.d/CLAIM-466.md): 0 relation(s) inside, 9 outside; also on distributed-agency, self-correction: Selection and self-scoring lock-in need two cures
-- [CLAIM-1173](../../record/claims.d/CLAIM-1173.md): 0 relation(s) inside, 9 outside; also on realizability, distributed-agency, governing-possibility: Regulation governs possibility
 - [CLAIM-1152](../../record/claims.d/CLAIM-1152.md): 0 relation(s) inside, 7 outside; also on realizability, will-organization, governing-possibility: Identity stabilization as temporal filtering
 - [CLAIM-023](../../record/claims.d/CLAIM-023.md): 1 relation(s) inside, 6 outside; also on pragmatic-transport: The contribution: a testable fidelity account
 - [CLAIM-047](../../record/claims.d/CLAIM-047.md): 1 relation(s) inside, 6 outside; also on will-organization: Possessing a regime is not its being effective
@@ -321,6 +321,7 @@ whether or not they carry the work.
 - [ARG-071](../../record/arguments.d/ARG-071.md), Rejected, concludes [CLAIM-624](../../record/claims.d/CLAIM-624.md): Wells Fargo → answerability duty
 - [ARG-215](../../record/arguments.d/ARG-215.md), Rejected, concludes [CLAIM-027](../../record/claims.d/CLAIM-027.md): Frontal tDCS → regime set by maintained relations
 - [ARG-240](../../record/arguments.d/ARG-240.md), Rejected, concludes [CLAIM-761](../../record/claims.d/CLAIM-761.md): Touch-scroll caching → constraints as work
+- [ARG-293](../../record/arguments.d/ARG-293.md), Rejected, concludes [CLAIM-418](../../record/claims.d/CLAIM-418.md): Hurley's case for rational participation without collective agency, as a source, shows that a perspective does not make an agent
 - [CLAIM-010](../../record/claims.d/CLAIM-010.md), Rejected, objects_to [CLAIM-027](../../record/claims.d/CLAIM-027.md): Every control system has a will
 - [CLAIM-053](../../record/claims.d/CLAIM-053.md), Superseded, objects_to [CLAIM-061](../../record/claims.d/CLAIM-061.md): Manuscript omits the unnecessity argument
 - [CLAIM-089](../../record/claims.d/CLAIM-089.md), Rejected, objects_to [CLAIM-027](../../record/claims.d/CLAIM-027.md): Northstar simply prefers speed

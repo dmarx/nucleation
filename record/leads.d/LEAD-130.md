@@ -31,7 +31,7 @@ summary: >-
   Deferred and Unfetched works. Filed by the backlog audit of 2026-11-19.
 ---
 <!-- inactive-ok-file: CLAIM-624 — Deferred, Proposed, Unfetched; cited in the backlog audit of 2026-11-19 -->
-<!-- inactive-ok-file: THEORY-tmppez48 — Proposed; filed by the readings run of 2026-12-08 -->
+<!-- inactive-ok-file: THEORY-2616 — Proposed; filed by the readings run of 2026-12-08 -->
 
 # LEAD-130: Read the works on epistemic oppression and exploitation
 
@@ -78,8 +78,8 @@ be read lawfully from this client.
   upload, both challenged).
 - **Harding** and **Rubel**: no new route; not retried.
 
-Read instead: Applebaum 2021 ([LIT-tmptk6qe](../literature.d/LIT-tmptk6qe.md), [NOTE-tmp3q88g](../notes.d/NOTE-tmp3q88g.md),
-[THEORY-tmppez48](../theory.d/THEORY-tmppez48.md)), a neighbour that restates Berenstain and Dotson.
+Read instead: Applebaum 2021 ([LIT-3865](../literature.d/LIT-3865.md), [NOTE-2472](../notes.d/NOTE-2472.md),
+[THEORY-2616](../theory.d/THEORY-2616.md)), a neighbour that restates Berenstain and Dotson.
 
 **What would count, so far.** On the restatement, neither Berenstain nor
 Dotson states [CLAIM-624](../claims.d/CLAIM-624.md)'s duty or [QUESTION-468](../questions.d/QUESTION-468.md)'s distinction before the

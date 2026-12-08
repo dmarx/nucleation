@@ -28,7 +28,7 @@ summary: >-
   governance emerges from heterogeneous processes; this asks when a nucleus
   becomes one. The wording is A's; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: THEORY-tmpqa4cr — Proposed; the readings filed by the lead's run of 2026-12-08, cited in its dated note -->
+<!-- inactive-ok-file: THEORY-2618 — Proposed; the readings filed by the lead's run of 2026-12-08, cited in its dated note -->
 <!-- inactive-ok-file: CLAIM-956 CLAIM-958 — new, filed under LEAD-093 on 2026-11-22 -->
 <!-- inactive-ok-file: CASE-257 — filed from the exchange of 2026-11-12, Proposed -->
 
@@ -133,7 +133,7 @@ No status changes.
 
 ## Note of 2026-12-08: a gene-driven active material that does not close the loop, read
 
-Silverman et al. (2026) ([LIT-2233](../literature.d/LIT-2233.md), read in full; [THEORY-tmpqa4cr](../theory.d/THEORY-tmpqa4cr.md)),
+Silverman et al. (2026) ([LIT-2233](../literature.d/LIT-2233.md), read in full; [THEORY-2618](../theory.d/THEORY-2618.md)),
 read in the transient-support lead's run ([LEAD-025](../leads.d/LEAD-025.md)), is a negative
 instance of the question's most demanding step. Cell-free gene expression
 inside a microtubule sheet makes the sheet's own motors, cross-linkers and

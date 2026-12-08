@@ -50,7 +50,7 @@ summary: >-
   numbers. A's caveat is kept: none of this says whether the control is
   coercive. The wording is A's; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: THEORY-tmpwicv1 THEORY-tmp2von5 — Proposed; the readings filed by the lead's run of 2026-12-08, cited in its dated note -->
+<!-- inactive-ok-file: THEORY-2630 THEORY-2580 — Proposed; the readings filed by the lead's run of 2026-12-08, cited in its dated note -->
 
 # CASE-225: Forced Stuart–Landau oscillator
 
@@ -119,7 +119,7 @@ Two works this case named were read in the transient-support lead's run
 ([LEAD-025](../leads.d/LEAD-025.md)).
 
 - **Koseska, Volkov and Kurths (2013), the oscillation-quenching review
-  the case cites** ([LIT-2234](../literature.d/LIT-2234.md), read in part; [THEORY-tmpwicv1](../theory.d/THEORY-tmpwicv1.md)). The DOI the
+  the case cites** ([LIT-2234](../literature.d/LIT-2234.md), read in part; [THEORY-2630](../theory.d/THEORY-2630.md)). The DOI the
   case attributes to Saxena, Prasad and Ramaswamy is confirmed as Koseska,
   Volkov and Kurths. The review separates amplitude death (a homogeneous
   steady state, no oscillation left) from oscillation death (an
@@ -128,7 +128,7 @@ Two works this case named were read in the transient-support lead's run
   atrophy, as the case says. Both are held by the coupling: at zero
   coupling each unit is on its own limit cycle.
 - **Righetti, Buchli and Ijspeert (2006)** ([LIT-2237](../literature.d/LIT-2237.md), read;
-  [THEORY-tmp2von5](../theory.d/THEORY-tmp2von5.md)) is the complement the case lacks: an adaptive
+  [THEORY-2580](../theory.d/THEORY-2580.md)) is the complement the case lacks: an adaptive
   oscillator whose drive moves a slow frequency variable, so that
   withdrawing the drive leaves a lasting change behind, where this case's
   withdrawal of the drive alone leaves nothing but the unit's own capacity.

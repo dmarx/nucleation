@@ -2,7 +2,7 @@
 
 # Lines of explanation
 
-247 lines, walked from `extends:` and `corrects:` on THEORY documents. Each step explains itself; this page is the order they came in.
+250 lines, walked from `extends:` and `corrects:` on THEORY documents. Each step explains itself; this page is the order they came in.
 
 Grouped by `tags`, which every line holds in common — a line about two things is listed under both.
 
@@ -470,6 +470,16 @@ Grouped by `tags`, which every line holds in common — a line about two things 
 
 - [THEORY-756](../record/theory.d/THEORY-756.md) — Thermodynamic depth rate depends on macrostates *(Active)*
   - [THEORY-2433](../record/theory.d/THEORY-2433.md) — The causal states of a channel, grouped by future outputs given every future input, are its minimal unique prescient states *(Proposed)*
+
+### From Every autocatalytic network contains one of five kinds of minimal autocatalytic core
+
+- [THEORY-2498](../record/theory.d/THEORY-2498.md) — Every autocatalytic network contains one of five kinds of minimal autocatalytic core *(Proposed)*
+  - [THEORY-2631](../record/theory.d/THEORY-2631.md) — Minimal autocatalytic motifs are strongly connected cycles of five types, and their survival depends on rates and type *(Proposed)*
+
+### From In reaction networks, the species sets that can go extinct together are autocatalytic
+
+- [THEORY-2504](../record/theory.d/THEORY-2504.md) — In reaction networks, the species sets that can go extinct together are autocatalytic *(Proposed)*
+  - [THEORY-2617](../record/theory.d/THEORY-2617.md) — Every minimal critical siphon is drainable or autocatalytic, and a network with no drainable siphon persists *(Proposed)*
 
 ### From Exact dynamical independence is non-generic
 
@@ -1111,6 +1121,13 @@ Grouped by `tags`, which every line holds in common — a line about two things 
 - [THEORY-714](../record/theory.d/THEORY-714.md) — I_ccs fails identity, monotonicity, subsets *(Active)*
   - [THEORY-804](../record/theory.d/THEORY-804.md) — Ince's I_ccs correctly measures redundancy *(Proposed)*
 
+## law
+
+### From AI misalignment is incomplete contracting, which humans complete with external normative structure
+
+- [THEORY-2403](../record/theory.d/THEORY-2403.md) — AI misalignment is incomplete contracting, which humans complete with external normative structure *(Proposed)*
+  - [THEORY-2577](../record/theory.d/THEORY-2577.md) — AI agents are aligned by taking part in a dynamic normative order, not by encoding its values *(Proposed)*
+
 ## learning-and-conditioning
 
 ### From Plasticity needs neuromodulator within seconds
@@ -1568,6 +1585,16 @@ Grouped by `tags`, which every line holds in common — a line about two things 
 - [THEORY-2295](../record/theory.d/THEORY-2295.md) — Ott–Antonsen manifold reduces Kuramoto to ODEs *(Active)*
   - [THEORY-2276](../record/theory.d/THEORY-2276.md) — Ott–Antonsen manifold attracts when Δ > 0 *(Proposed)*
 
+### From Every autocatalytic network contains one of five kinds of minimal autocatalytic core
+
+- [THEORY-2498](../record/theory.d/THEORY-2498.md) — Every autocatalytic network contains one of five kinds of minimal autocatalytic core *(Proposed)*
+  - [THEORY-2631](../record/theory.d/THEORY-2631.md) — Minimal autocatalytic motifs are strongly connected cycles of five types, and their survival depends on rates and type *(Proposed)*
+
+### From In reaction networks, the species sets that can go extinct together are autocatalytic
+
+- [THEORY-2504](../record/theory.d/THEORY-2504.md) — In reaction networks, the species sets that can go extinct together are autocatalytic *(Proposed)*
+  - [THEORY-2617](../record/theory.d/THEORY-2617.md) — Every minimal critical siphon is drainable or autocatalytic, and a network with no drainable siphon persists *(Proposed)*
+
 ### From Exact dynamical independence is non-generic
 
 - [THEORY-733](../record/theory.d/THEORY-733.md) — Exact dynamical independence is non-generic *(Active)*
@@ -1873,6 +1900,16 @@ Grouped by `tags`, which every line holds in common — a line about two things 
 - [THEORY-194](../record/theory.d/THEORY-194.md) — Mutual-information coarse-graining recovers RG *(Active)*
   - [THEORY-789](../record/theory.d/THEORY-789.md) — Max-information coarse-graining finds RG variables *(Proposed)*
 
+### From Every autocatalytic network contains one of five kinds of minimal autocatalytic core
+
+- [THEORY-2498](../record/theory.d/THEORY-2498.md) — Every autocatalytic network contains one of five kinds of minimal autocatalytic core *(Proposed)*
+  - [THEORY-2631](../record/theory.d/THEORY-2631.md) — Minimal autocatalytic motifs are strongly connected cycles of five types, and their survival depends on rates and type *(Proposed)*
+
+### From In reaction networks, the species sets that can go extinct together are autocatalytic
+
+- [THEORY-2504](../record/theory.d/THEORY-2504.md) — In reaction networks, the species sets that can go extinct together are autocatalytic *(Proposed)*
+  - [THEORY-2617](../record/theory.d/THEORY-2617.md) — Every minimal critical siphon is drainable or autocatalytic, and a network with no drainable siphon persists *(Proposed)*
+
 ### From Gene frequencies track inclusive fitness
 
 - [THEORY-408](../record/theory.d/THEORY-408.md) — Gene frequencies track inclusive fitness *(Active)*
@@ -2161,6 +2198,11 @@ Grouped by `tags`, which every line holds in common — a line about two things 
 
 - [THEORY-2345](../record/theory.d/THEORY-2345.md) — Scientific management degrades work by separating conception from execution *(Proposed)*
   - [THEORY-1844](../record/theory.d/THEORY-1844.md) — Work is degraded by removing judgment *(Proposed)*
+
+### From AI misalignment is incomplete contracting, which humans complete with external normative structure
+
+- [THEORY-2403](../record/theory.d/THEORY-2403.md) — AI misalignment is incomplete contracting, which humans complete with external normative structure *(Proposed)*
+  - [THEORY-2577](../record/theory.d/THEORY-2577.md) — AI agents are aligned by taking part in a dynamic normative order, not by encoding its values *(Proposed)*
 
 ### From Sufficiently advanced goal-seeking systems tend, unless counteracted, toward basic drives of self-improvement, rationality, goal preservation, self-protection and resource acquisition
 

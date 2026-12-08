@@ -63,7 +63,7 @@ That the work states it, until the work is read; whatever rests on it is as prov
 
 ## Note of 2026-12-08: Dwork et al. (2015), the STOC and NeurIPS companion papers, read
 
-Confirmation of the expected reading. Read in [NOTE-tmpojvg0](../notes.d/NOTE-tmpojvg0.md), the work
+Confirmation of the expected reading. Read in [NOTE-2512](../notes.d/NOTE-2512.md), the work
 states it: private answers keep adaptively chosen queries valid
 (Theorems 9-11, with post-processing, Fact 13); Laplace noise answers m
 queries for n growing as √m (Theorem 2, Corollary 16), quadratically
@@ -72,6 +72,6 @@ It also gives what the statement omits: an inefficient mechanism
 answering nearly exponentially many queries (Theorem 1), and the
 computational lower bound of others showing about n² is the limit for
 efficient ones. One qualification: the written proofs of Theorems 9 and
-10 rest on a moment lemma that is false as stated ([CLAIM-tmprq7ni](../claims.d/CLAIM-tmprq7ni.md));
+10 rest on a moment lemma that is false as stated ([CLAIM-1970](../claims.d/CLAIM-1970.md));
 Theorem 11, proved by McDiarmid's inequality, is sound. The promote_when
 is met; promotion is the owner's. `bears_on` [QUESTION-196](../questions.d/QUESTION-196.md) is added.

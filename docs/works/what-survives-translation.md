@@ -118,6 +118,7 @@ through it.
 - [THEORY-2238](../../record/theory.d/THEORY-2238.md) — Nafaanra went from three colour terms to seven *(Proposed)* ← [CLAIM-082](../../record/claims.d/CLAIM-082.md)
 - [THEORY-2239](../../record/theory.d/THEORY-2239.md) — Bilinguals split green-blue without borrowing *(Proposed)* ← [CLAIM-082](../../record/claims.d/CLAIM-082.md)
 - [THEORY-2313](../../record/theory.d/THEORY-2313.md) — Trained transformers bind tokens, then optimize in context *(Proposed)* ← [CLAIM-118](../../record/claims.d/CLAIM-118.md)
+- [THEORY-2615](../../record/theory.d/THEORY-2615.md) — Instructed matching is CbD-contextual despite large signalling *(Proposed)* ← [CLAIM-037](../../record/claims.d/CLAIM-037.md)
 - [LIT-265](../../record/literature.d/LIT-265.md) — The contextual fraction as a measure of contextuality *(Active)* ← [CLAIM-105](../../record/claims.d/CLAIM-105.md)
 - [LIT-312](../../record/literature.d/LIT-312.md) — A theory of concepts and their combinations II: A Hilbert space representation *(Active)* ← [CLAIM-041](../../record/claims.d/CLAIM-041.md)
 - [LIT-764](../../record/literature.d/LIT-764.md) — A Mathematical Theory of Communication *(Active)* ← [CLAIM-050](../../record/claims.d/CLAIM-050.md)

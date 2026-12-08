@@ -204,9 +204,9 @@ Frässle et al. 2014 is still unread. No status change.
 
 ## Note of 2026-12-08: Canales-Johnson et al., read
 
-<!-- inactive-ok-block: THEORY-tmpdr1tu — Proposed, Deferred, Unfetched or new; readings, registrations and the argument of the lead's run of 2026-12-08 -->
+<!-- inactive-ok-block: THEORY-2602 — Proposed, Deferred, Unfetched or new; readings, registrations and the argument of the lead's run of 2026-12-08 -->
 
-Canales-Johnson et al. 2023 ([LIT-3092](../literature.d/LIT-3092.md), [NOTE-tmpvrlfx](../notes.d/NOTE-tmpvrlfx.md), [THEORY-tmpdr1tu](THEORY-tmpdr1tu.md))
+Canales-Johnson et al. 2023 ([LIT-3092](../literature.d/LIT-3092.md), [NOTE-2531](../notes.d/NOTE-2531.md), [THEORY-2602](THEORY-2602.md))
 contrast report and passive viewing of a bistable plaid, with percepts
 read from eye movements. A front-to-back information measure follows the
 percept in both; frontal differentiation and frontal theta only with

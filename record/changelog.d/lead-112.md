@@ -1,13 +1,13 @@
 ### Added
 
-- [LEAD-112](record/leads.d/LEAD-112.md)'s second readings run: readings of Phillips 2021 ([NOTE-tmpc057s](record/notes.d/NOTE-tmpc057s.md),
-  [THEORY-tmp8d1h7](record/theory.d/THEORY-tmp8d1h7.md)), Overgaard et al. 2008 ([NOTE-tmp8bz6h](record/notes.d/NOTE-tmp8bz6h.md), [THEORY-tmplsac6](record/theory.d/THEORY-tmplsac6.md)),
-  Canales-Johnson et al. 2023 ([NOTE-tmpvrlfx](record/notes.d/NOTE-tmpvrlfx.md), [THEORY-tmpdr1tu](record/theory.d/THEORY-tmpdr1tu.md)) and Bayne et
-  al. 2024 ([NOTE-tmpm4hxc](record/notes.d/NOTE-tmpm4hxc.md), [THEORY-tmpbt723](record/theory.d/THEORY-tmpbt723.md)). None shows access and
+- [LEAD-112](record/leads.d/LEAD-112.md)'s second readings run: readings of Phillips 2021 ([NOTE-2488](record/notes.d/NOTE-2488.md),
+  [THEORY-2594](record/theory.d/THEORY-2594.md)), Overgaard et al. 2008 ([NOTE-2483](record/notes.d/NOTE-2483.md), [THEORY-2610](record/theory.d/THEORY-2610.md)),
+  Canales-Johnson et al. 2023 ([NOTE-2531](record/notes.d/NOTE-2531.md), [THEORY-2602](record/theory.d/THEORY-2602.md)) and Bayne et
+  al. 2024 ([NOTE-2509](record/notes.d/NOTE-2509.md), [THEORY-2599](record/theory.d/THEORY-2599.md)). None shows access and
   experience coming apart.
-- [ARG-tmpbbaxq](record/arguments.d/ARG-tmpbbaxq.md): the four readings, kind by kind, support [CLAIM-643](record/claims.d/CLAIM-643.md).
-- Three works Phillips quotes, registered Deferred: [LIT-tmp6nwt0](record/literature.d/LIT-tmp6nwt0.md),
-  [LIT-tmp6eldj](record/literature.d/LIT-tmp6eldj.md), [LIT-tmp90k2a](record/literature.d/LIT-tmp90k2a.md).
+- [ARG-296](record/arguments.d/ARG-296.md): the four readings, kind by kind, support [CLAIM-643](record/claims.d/CLAIM-643.md).
+- Three works Phillips quotes, registered Deferred: [LIT-3833](record/literature.d/LIT-3833.md),
+  [LIT-3832](record/literature.d/LIT-3832.md), [LIT-3835](record/literature.d/LIT-3835.md).
 
 ### Changed
 

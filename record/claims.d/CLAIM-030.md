@@ -155,7 +155,7 @@ not say. No change to this claim.
 
 A qualification: a parallel on the negative half and a contrast on the
 positive half. García-Godínez (2024), [LIT-3736](../literature.d/LIT-3736.md), read in full in
-[NOTE-tmpibl46](../notes.d/NOTE-tmpibl46.md), his account [THEORY-tmp7rpxu](../theory.d/THEORY-tmp7rpxu.md). Institutional action needs
+[NOTE-2500](../notes.d/NOTE-2500.md), his account [THEORY-2592](../theory.d/THEORY-2592.md). Institutional action needs
 no shared intention among the members who perform it, "John's intention
 to rule a trial ... need not be the same as the intention of Louise (the
 court registrar) to swear in the jury" (p. 18), and no caring (p. 21); it
@@ -171,7 +171,7 @@ what members intend. Its "expectation" (p. 12) is one member's
 prediction that others conform, not an aggregate over members'
 intentions.
 
-So the reading does not `corroborate` this claim; [ARG-tmpvne69](../arguments.d/ARG-tmpvne69.md), Rejected,
+So the reading does not `corroborate` this claim; [ARG-310](../arguments.d/ARG-310.md), Rejected,
 says why. Its cases, the jury trial among them, are where the claim's
 drift would have to be shown against a role-based rival. No status
 change.
@@ -181,17 +181,17 @@ change.
 Not an objection. The exchange "Susan Hurley Themes" (A3) offered Browne
 (2018), [LIT-3747](../literature.d/LIT-3747.md), as a potential defeater for strong distributed-agency
 hypotheses, and its registration set it against this claim. Read in full
-([NOTE-tmpyw718](../notes.d/NOTE-tmpyw718.md)), it does not bear on the claim. Its "team" is each
+([NOTE-2537](../notes.d/NOTE-2537.md)), it does not bear on the claim. Its "team" is each
 member's mode of reasoning from the team's payoffs (pp. 188-189), its
 question is whether adopting that mode is rational for the individual,
 and it says nothing of organized wholes or of mechanisms that fix a
-whole's operative intention. [ARG-tmpul9cd](../arguments.d/ARG-tmpul9cd.md) files the route as Rejected;
-A's objection itself is held as [CLAIM-tmpakngn](CLAIM-tmpakngn.md), which `objects_to` this
+whole's operative intention. [ARG-308](../arguments.d/ARG-308.md) files the route as Rejected;
+A's objection itself is held as [CLAIM-1965](CLAIM-1965.md), which `objects_to` this
 claim. No change to this claim.
 
 ## Note of 2026-12-08: Petersson (2017), read
 
-Background, no edge. Petersson (2017), [LIT-3727](../literature.d/LIT-3727.md), read in [NOTE-tmpsi67d](../notes.d/NOTE-tmpsi67d.md),
+Background, no edge. Petersson (2017), [LIT-3727](../literature.d/LIT-3727.md), read in [NOTE-2524](../notes.d/NOTE-2524.md),
 works within mental individualism and sets group agents aside (fn. 3,
 p. 201), so it is not about a whole's operative intention. Its nearest
 contact is that a member's intention resting on expectations of the others'
@@ -201,14 +201,14 @@ selects.
 
 ## Note of 2026-12-08: Hurley (2003), read
 
-A parallel. [LIT-3763](../literature.d/LIT-3763.md) ([NOTE-tmp9nzcv](../notes.d/NOTE-tmp9nzcv.md)) holds that "lower-level rationality
+A parallel. [LIT-3763](../literature.d/LIT-3763.md) ([NOTE-2484](../notes.d/NOTE-2484.md)) holds that "lower-level rationality
 (or irrationality) may coexist with, or even explain, higher-level
 irrationality (or rationality)": a group "can behave irrationally as a
 unit, although the agents composing it are individually rational", and
 conversely (p. 164). That speaks to the gap between levels, not to a
 whole's operative intention or the mechanisms producing it, so it is not
 evidence for the claim as stated. Colman's reply (Response, section R8,
-[LIT-tmpoivqc](../literature.d/LIT-tmpoivqc.md)) runs parallel to the claim's grounds [THEORY-127](../theory.d/THEORY-127.md) and
+[LIT-3859](../literature.d/LIT-3859.md)) runs parallel to the claim's grounds [THEORY-127](../theory.d/THEORY-127.md) and
 [THEORY-725](../theory.d/THEORY-725.md) for preferences rather than judgments: by Arrow's theorem
 "there can be no rational collective agency implementing the preferences
 of a group". No relation; no status change.

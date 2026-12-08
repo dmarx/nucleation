@@ -117,7 +117,7 @@ Evidence, written as `bears_on` from [THEORY-2549](../theory.d/THEORY-2549.md). 
 
 ## Note of 2026-12-08: what seven works of A85's map hold new in kind
 
-<!-- inactive-ok-file: THEORY-2407 THEORY-2409 THEORY-2404 THEORY-2403 THEORY-tmp0z4r9 — Proposed or new; the readings named as evidence -->
+<!-- inactive-ok-file: THEORY-2407 THEORY-2409 THEORY-2404 THEORY-2403 THEORY-2577 — Proposed or new; the readings named as evidence -->
 
 [LEAD-343](../leads.d/LEAD-343.md) read seven works of A85's map and asked each which risks it holds
 new in kind. Most of the technical works give an organizational analogue
@@ -135,7 +135,7 @@ trusted labour can check, which AI control says no protocol it builds
 meets (p.18); a superintelligent singleton without the competitors that
 condition the human case (Bostrom, pp.11, 13); and the scale and
 substitution of AI agents in a society's decentralized enforcement
-(Hadfield, Trivedi and Hadfield-Menell 2026, [THEORY-tmp0z4r9](../theory.d/THEORY-tmp0z4r9.md), §4). These
+(Hadfield, Trivedi and Hadfield-Menell 2026, [THEORY-2577](../theory.d/THEORY-2577.md), §4). These
 are the material for a bounded concession: the mechanisms are
 organizational, the residue is the capability gap and the scale. No reply
 is filed; the question stays Open.

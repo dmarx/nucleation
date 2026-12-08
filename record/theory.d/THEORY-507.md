@@ -175,13 +175,13 @@ arguments do not constitute conclusive proof" (§2).
 
 ## Note of 2026-12-08: Hurley and Noë (2003), read
 
-[LIT-3754](../literature.d/LIT-3754.md), read in [NOTE-tmpuo5b0](../notes.d/NOTE-tmpuo5b0.md). A contrast, recorded because the
+[LIT-3754](../literature.d/LIT-3754.md), read in [NOTE-2530](../notes.d/NOTE-2530.md). A contrast, recorded because the
 exchange "Susan Hurley Themes" (A2) listed the paper for "organizational
 invariance across physical realizations". It does not state or argue this
 account's principle and says nothing about fine-grained functional
 isomorphs. Its claim is that which character an experience has follows
 the sensorimotor pattern a cortical area takes part in, not the area
-([THEORY-tmp6io3w](THEORY-tmp6io3w.md)), with neural supervenience kept (p. 161). Experience
+([THEORY-2589](THEORY-2589.md)), with neural supervenience kept (p. 161). Experience
 alike across different cortical areas (tactile vision substitution,
 p. 145) is a sameness of sensorimotor pattern, not of fine-grained
 organization. The account is unchanged; the correction is on [LIT-3754](../literature.d/LIT-3754.md).

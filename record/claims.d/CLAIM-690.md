@@ -89,7 +89,7 @@ summary: >-
 <!-- inactive-ok-file: CLAIM-603 — Proposed; cited in the note of 2026-12-06 -->
 <!-- inactive-ok-file: TERM-124 — filed with this claim, Proposed -->
 <!-- inactive-ok-file: CASE-257 — Proposed; the record's entries this claim joins or sets beside, cited with their standing -->
-<!-- inactive-ok-file: THEORY-tmpuhn33 THEORY-tmpqvkna CLAIM-tmp02pi0 — Proposed; the readings and claim filed by the lead's run of 2026-12-08 -->
+<!-- inactive-ok-file: THEORY-2627 THEORY-2620 CLAIM-1963 — Proposed; the readings and claim filed by the lead's run of 2026-12-08 -->
 
 # CLAIM-690: Control of terms sorts dependence, not magnitude
 
@@ -311,18 +311,18 @@ the assistant's (Claude, in this session), relaying A's text.
 
 ## Note of 2026-12-08: control in the legitimate-expectations literature, read for [LEAD-395](../leads.d/LEAD-395.md)
 
-A parallel, not evidence for the claim's sorting. Brown ([THEORY-tmpuhn33](../theory.d/THEORY-tmpuhn33.md))
+A parallel, not evidence for the claim's sorting. Brown ([THEORY-2627](../theory.d/THEORY-2627.md))
 makes the expected party's role, its "role responsibility, competence, or
 discretion" over the matter, half of what makes an expectation legitimate,
 because the relier then has "no real option but to rely" (AM p. 21); but
 he needs the party's responsibility for creating the expectation as well,
 so on his account control without inducement grounds nothing. Colla
-([THEORY-tmpqvkna](../theory.d/THEORY-tmpqvkna.md)) treats laws imposed on those who cannot choose as
+([THEORY-2620](../theory.d/THEORY-2620.md)) treats laws imposed on those who cannot choose as
 strengthening their expectation, since the authorities "not only propose a
 legal framework, they also impose it. At the same time, they are able to
 modify it" (p. 12), and holds that the authority "should then bear an
 important part of the risks" of changing it (p. 14). Both route the
 obligation through control of the terms, as this claim's last clause does,
-but neither through vulnerability. [CLAIM-tmp02pi0](CLAIM-tmp02pi0.md) files the conjunction
+but neither through vulnerability. [CLAIM-1963](CLAIM-1963.md) files the conjunction
 of control and responsibility as one of two routes by which continued
 conduct is owed.

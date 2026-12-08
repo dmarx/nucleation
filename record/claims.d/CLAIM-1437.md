@@ -58,7 +58,7 @@ summary: >-
   epistemic. The wording is the assistant's, from the owner's proposal;
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-tmpzanrt THEORY-tmplm3bk THEORY-tmp9pyba ARG-tmpyoh21 ARG-tmpo7mps THEORY-tmprrt7e — new, filed by the lead's run of 2026-12-08 from the readings -->
+<!-- inactive-ok-file: CLAIM-1973 THEORY-2609 THEORY-2595 ARG-314 ARG-307 THEORY-2621 — new, filed by the lead's run of 2026-12-08 from the readings -->
 <!-- inactive-ok-file: CLAIM-1479 CLAIM-1492 — Proposed or new; cited in the note of 2026-11-28 on the exchange "Explain Questions Answer Game" -->
 <!-- inactive-ok-file: CLAIM-1349 CLAIM-1348 CLAIM-1347 — new; the question, the sibling alternatives and the reading lead -->
 <!-- inactive-ok-file: CLAIM-431 CLAIM-439 CLAIM-442 CLAIM-1262 THEORY-055 THEORY-663 — Proposed; cited with their standing -->
@@ -156,8 +156,8 @@ defeats the claim.
 ## Note of 2026-12-08: Scarantino (2017), Van Kleef (2009) and Keltner and Haidt (1999), read
 
 The three non-book works [LEAD-313](../leads.d/LEAD-313.md) named were read in full on this date:
-Scarantino in [NOTE-tmp3b3br](../notes.d/NOTE-tmp3b3br.md), Van Kleef in [NOTE-tmphg1e2](../notes.d/NOTE-tmphg1e2.md), Keltner and Haidt
-in [NOTE-tmpz6cut](../notes.d/NOTE-tmpz6cut.md). The lead asked whether each supports, rivals or bounds
+Scarantino in [NOTE-2471](../notes.d/NOTE-2471.md), Van Kleef in [NOTE-2497](../notes.d/NOTE-2497.md), Keltner and Haidt
+in [NOTE-2539](../notes.d/NOTE-2539.md). The lead asked whether each supports, rivals or bounds
 this claim.
 
 - **Scarantino: supports three parts, is against the naming.** His theory
@@ -166,20 +166,20 @@ this claim.
   "designed to influence recipients" by intention or by selection, with no
   uptake required (p. 169), which is the thin sense this claim asks for
   and a line against counting every influential state, answering the
-  second clause of the defeater ([THEORY-tmplm3bk](../theory.d/THEORY-tmplm3bk.md), which now `corroborates`
+  second clause of the defeater ([THEORY-2609](../theory.d/THEORY-2609.md), which now `corroborates`
   this claim); and lets an expression express an emotion that is absent
   (p. 177), which is misreport. It keeps Frijda's readiness as the content
   communicated: the expression commits the expresser because the emotion's
-  action tendency has control precedence ([THEORY-tmp9pyba](../theory.d/THEORY-tmp9pyba.md)). But it calls
+  action tendency has control precedence ([THEORY-2595](../theory.d/THEORY-2595.md)). But it calls
   the state the emotion and the act the expression, and an unexpressed
   emotion is still an emotion; it gives no internal addressee. The support
-  judgement is [ARG-tmpyoh21](../arguments.d/ARG-tmpyoh21.md) (partial). The alternative that keeps
-  Scarantino's names, and so does not split [TERM-094](../terms.d/TERM-094.md), is [CLAIM-tmpzanrt](CLAIM-tmpzanrt.md),
+  judgement is [ARG-314](../arguments.d/ARG-314.md) (partial). The alternative that keeps
+  Scarantino's names, and so does not split [TERM-094](../terms.d/TERM-094.md), is [CLAIM-1973](CLAIM-1973.md),
   filed beside this claim; which naming to adopt is the owner's call.
 - **Van Kleef: supports the receiver side.** An expressed emotion moves an
   observer by inference and by affective reaction, and the same anger can
   draw concession or retaliation (pp. 185-187). A grant is one kind of
-  uptake, as version 2 says; [ARG-tmpo7mps](../arguments.d/ARG-tmpo7mps.md) files the evidence for
+  uptake, as version 2 says; [ARG-307](../arguments.d/ARG-307.md) files the evidence for
   [CLAIM-1468](CLAIM-1468.md). Concessions to scripted anger from a simulated opponent
   (p. 185) show a misreport working. Bounded: the observer is always
   another person, and the expression is information, not a claim.
@@ -187,7 +187,7 @@ this claim.
   claim's addressees: the individual level, where emotions inform and act
   as "interrupts" that prioritize goals (ms. pp. 2, 5), is the internal
   addressee, and the group level, where displays negotiate roles and
-  status (ms. p. 7), is the organization's. The bound is [THEORY-tmprrt7e](../theory.d/THEORY-tmprrt7e.md):
+  status (ms. p. 7), is the organization's. The bound is [THEORY-2621](../theory.d/THEORY-2621.md):
   functional claims are firm where selection shapes the trait and only
   interpretive above the dyad, so "a signal whose function is to obtain
   authority" needs, for an organization's processes, a named mechanism

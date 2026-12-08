@@ -118,7 +118,7 @@ itself.
 
 ## Note of 2026-12-08: Hurley (2008), read
 
-[LIT-3757](../literature.d/LIT-3757.md), read in [NOTE-tmp0bcji](../notes.d/NOTE-tmp0bcji.md). **Background, no relation.** The shared
+[LIT-3757](../literature.d/LIT-3757.md), read in [NOTE-2466](../notes.d/NOTE-2466.md). **Background, no relation.** The shared
 circuits model is one individual's subpersonal architecture, not a
 population generating or reproducing a perspective (part 1). On part 2, its
 only self-directed operation is monitoring whether one's own output is
@@ -130,8 +130,8 @@ governance; the paper does not. The question is unchanged. The wording is the re
 
 ## Note of 2026-12-08: Hurley (1994), read
 
-From Hurley's 1994 lecture "Unity and Objectivity" ([LIT-tmpw84aa](../literature.d/LIT-tmpw84aa.md),
-[NOTE-tmppd0h7](../notes.d/NOTE-tmppd0h7.md)), read as a neighbour of [LIT-3738](../literature.d/LIT-3738.md), her 2003 chapter, which
+From Hurley's 1994 lecture "Unity and Objectivity" ([LIT-3869](../literature.d/LIT-3869.md),
+[NOTE-2515](../notes.d/NOTE-2515.md)), read as a neighbour of [LIT-3738](../literature.d/LIT-3738.md), her 2003 chapter, which
 could not be fetched. It is not a reading of the chapter. **Background, no
 relation.** The lecture concerns the unity of one subject's consciousness
 at a time, not how a population generates, reproduces or governs a
@@ -144,7 +144,7 @@ unchanged.
 
 ## Note of 2026-12-08: Segundo-Ortin (2022), read
 
-From [NOTE-tmpjojae](../notes.d/NOTE-tmpjojae.md) ([LIT-3730](../literature.d/LIT-3730.md)), filed as [THEORY-tmpt7tsp](../theory.d/THEORY-tmpt7tsp.md). **A parallel for
+From [NOTE-2501](../notes.d/NOTE-2501.md) ([LIT-3730](../literature.d/LIT-3730.md)), filed as [THEORY-2623](../theory.d/THEORY-2623.md). **A parallel for
 part 1, at the level of individuals; background for part 2. No relation.**
 The paper gives a mechanism by which a community's norms become its
 members' habits without the members representing them: guided
@@ -162,7 +162,7 @@ p. 16). That is not developed. The question is unchanged.
 
 ## Note of 2026-12-08: Gallagher (2013), read
 
-From [NOTE-tmp2ufur](../notes.d/NOTE-tmp2ufur.md) ([LIT-3761](../literature.d/LIT-3761.md)); its account is [THEORY-tmpy34d4](../theory.d/THEORY-tmpy34d4.md). **Background,
+From [NOTE-2470](../notes.d/NOTE-2470.md) ([LIT-3761](../literature.d/LIT-3761.md)); its account is [THEORY-2633](../theory.d/THEORY-2633.md). **Background,
 part 1, no relation.** Mental institutions are made "via our own (shared)
 mental processes, or we inherit them as products constituted in mental
 processes already accomplished by others" (manuscript p. 6), and the

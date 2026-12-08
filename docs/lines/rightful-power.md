@@ -14,11 +14,11 @@ what makes power over others' capabilities rightful and keeps it so — when a c
 
 | scheme | in force | Proposed | retired | other | total |
 |---|---|---|---|---|---|
-| CLAIM | 72 | 73 | 0 | 0 | 145 |
+| CLAIM | 72 | 74 | 0 | 0 | 146 |
 | QUESTION | 20 | 0 | 0 | 2 | 22 |
 | TERM | 8 | 15 | 0 | 0 | 23 |
 | CASE | 11 | 8 | 0 | 0 | 19 |
-| ARG | 0 | 7 | 2 | 0 | 9 |
+| ARG | 0 | 8 | 2 | 0 | 10 |
 | DISTINCTION | 3 | 1 | 0 | 0 | 4 |
 | LEAD | 22 | 0 | 0 | 1 | 23 |
 
@@ -121,9 +121,14 @@ through it.
 - [THEORY-1997](../../record/theory.d/THEORY-1997.md) — Just-culture sorting can carry blame along power *(Proposed)* ← [CLAIM-750](../../record/claims.d/CLAIM-750.md), [QUESTION-476](../../record/questions.d/QUESTION-476.md)
 - [THEORY-2347](../../record/theory.d/THEORY-2347.md) — Manufacturers control repair through law, contract and design, against owners *(Proposed)* ← [CLAIM-722](../../record/claims.d/CLAIM-722.md), [CLAIM-1667](../../record/claims.d/CLAIM-1667.md)
 - [THEORY-2375](../../record/theory.d/THEORY-2375.md) — Morality is a socially embodied practice of distributing responsibilities, not a theory applied to cases *(Proposed)* ← [CLAIM-739](../../record/claims.d/CLAIM-739.md), [QUESTION-480](../../record/questions.d/QUESTION-480.md)
+- [THEORY-2403](../../record/theory.d/THEORY-2403.md) — AI misalignment is incomplete contracting, which humans complete with external normative structure *(Proposed)* ← [CLAIM-1664](../../record/claims.d/CLAIM-1664.md), [ARG-302](../../record/arguments.d/ARG-302.md)
+- [THEORY-2404](../../record/theory.d/THEORY-2404.md) — Safety can be sought from protocols around a model that may be subverting them *(Proposed)* ← [CLAIM-1630](../../record/claims.d/CLAIM-1630.md), [ARG-302](../../record/arguments.d/ARG-302.md)
+- [THEORY-2407](../../record/theory.d/THEORY-2407.md) — Agents with varied final goals converge on instrumental goals *(Proposed)* ← [CLAIM-1359](../../record/claims.d/CLAIM-1359.md), [ARG-302](../../record/arguments.d/ARG-302.md)
 - [THEORY-2414](../../record/theory.d/THEORY-2414.md) — A model's constitution can be drafted by public deliberation, and a model trained on it performs comparably *(Proposed)* ← [CLAIM-1630](../../record/claims.d/CLAIM-1630.md), [QUESTION-481](../../record/questions.d/QUESTION-481.md)
+- [THEORY-2418](../../record/theory.d/THEORY-2418.md) — Alignment's target is a question of fair principles, not only of technique *(Proposed)* ← [CLAIM-1630](../../record/claims.d/CLAIM-1630.md), [ARG-302](../../record/arguments.d/ARG-302.md)
 - [THEORY-2548](../../record/theory.d/THEORY-2548.md) — Instrumental convergence needs a persistent utility maximizer with an open-ended action space, and what remains is a principal-agent problem met by limiting authority *(Proposed)* ← [CLAIM-1400](../../record/claims.d/CLAIM-1400.md), [CLAIM-1620](../../record/claims.d/CLAIM-1620.md)
 - [THEORY-2552](../../record/theory.d/THEORY-2552.md) — Competition among AI developers and agents is a Darwinian process that favours selfish AI traits and tends toward human disempowerment *(Proposed)* ← [CLAIM-1359](../../record/claims.d/CLAIM-1359.md), [QUESTION-584](../../record/questions.d/QUESTION-584.md)
+- [THEORY-2577](../../record/theory.d/THEORY-2577.md) — AI agents are aligned by taking part in a dynamic normative order, not by encoding its values *(Proposed)* ← [CLAIM-1630](../../record/claims.d/CLAIM-1630.md), [ARG-302](../../record/arguments.d/ARG-302.md)
 - [THEORY-850](../../record/theory.d/THEORY-850.md) — Connected Hungarian outlets got state ads *(Active)* ← [CLAIM-1867](../../record/claims.d/CLAIM-1867.md)
 - [THEORY-885](../../record/theory.d/THEORY-885.md) — Politics is more path dependent than markets *(Active)* ← [CLAIM-1253](../../record/claims.d/CLAIM-1253.md)
 - [THEORY-1652](../../record/theory.d/THEORY-1652.md) — OTOF therapy makes infant genetic testing needed *(Proposed)* ← [QUESTION-454](../../record/questions.d/QUESTION-454.md)
@@ -154,17 +159,16 @@ through it.
 - [THEORY-2345](../../record/theory.d/THEORY-2345.md) — Scientific management degrades work by separating conception from execution *(Proposed)* ← [CLAIM-1693](../../record/claims.d/CLAIM-1693.md)
 - [THEORY-2351](../../record/theory.d/THEORY-2351.md) — Work's visibility is made by its organization, and making it visible cuts both ways *(Proposed)* ← [CLAIM-1693](../../record/claims.d/CLAIM-1693.md)
 - [THEORY-2366](../../record/theory.d/THEORY-2366.md) — The child welfare system polices and separates Black and poor families under a protective mandate, and should be abolished *(Proposed)* ← [CLAIM-727](../../record/claims.d/CLAIM-727.md)
+- [THEORY-2380](../../record/theory.d/THEORY-2380.md) — Any level of intelligence can pursue almost any final goal *(Proposed)* ← [ARG-302](../../record/arguments.d/ARG-302.md)
 - [THEORY-2389](../../record/theory.d/THEORY-2389.md) — Alignment is the fair treatment of the claims of those a system affects, not fidelity to one party *(Proposed)* ← [CLAIM-1630](../../record/claims.d/CLAIM-1630.md)
 - [THEORY-2390](../../record/theory.d/THEORY-2390.md) — Moral obligation is accountability to others with standing to demand *(Proposed)* ← [QUESTION-480](../../record/questions.d/QUESTION-480.md)
 - [THEORY-2395](../../record/theory.d/THEORY-2395.md) — Cooperation among many agents is an open problem for AI, beside aligning one *(Proposed)* ← [CLAIM-1630](../../record/claims.d/CLAIM-1630.md)
 - [THEORY-2397](../../record/theory.d/THEORY-2397.md) — Existential safety research is organized by delegation between humans and AI systems, and multi-multi delegation is most neglected *(Proposed)* ← [CLAIM-1630](../../record/claims.d/CLAIM-1630.md)
-- [THEORY-2403](../../record/theory.d/THEORY-2403.md) — AI misalignment is incomplete contracting, which humans complete with external normative structure *(Proposed)* ← [CLAIM-1664](../../record/claims.d/CLAIM-1664.md)
-- [THEORY-2404](../../record/theory.d/THEORY-2404.md) — Safety can be sought from protocols around a model that may be subverting them *(Proposed)* ← [CLAIM-1630](../../record/claims.d/CLAIM-1630.md)
+- [THEORY-2399](../../record/theory.d/THEORY-2399.md) — Assistance is a cooperative game in which the robot learns a fixed human reward *(Proposed)* ← [ARG-302](../../record/arguments.d/ARG-302.md)
 - [THEORY-2405](../../record/theory.d/THEORY-2405.md) — Fairness abstracted from its sociotechnical system falls into five traps *(Proposed)* ← [CLAIM-1664](../../record/claims.d/CLAIM-1664.md)
-- [THEORY-2407](../../record/theory.d/THEORY-2407.md) — Agents with varied final goals converge on instrumental goals *(Proposed)* ← [CLAIM-1359](../../record/claims.d/CLAIM-1359.md)
+- [THEORY-2409](../../record/theory.d/THEORY-2409.md) — Corrigibility is open, and indifference to the shutdown button does not solve it *(Proposed)* ← [ARG-302](../../record/arguments.d/ARG-302.md)
 - [THEORY-2410](../../record/theory.d/THEORY-2410.md) — Many failures of deep networks are shortcut learning, rules that pass standard tests and fail to transfer *(Proposed)* ← [CLAIM-1457](../../record/claims.d/CLAIM-1457.md)
 - [THEORY-2416](../../record/theory.d/THEORY-2416.md) — Alignment should target standards fitting a system's social role, not preferences *(Proposed)* ← [CLAIM-1630](../../record/claims.d/CLAIM-1630.md)
-- [THEORY-2418](../../record/theory.d/THEORY-2418.md) — Alignment's target is a question of fair principles, not only of technique *(Proposed)* ← [CLAIM-1630](../../record/claims.d/CLAIM-1630.md)
 - [THEORY-2554](../../record/theory.d/THEORY-2554.md) — Least authority is good modular design, so security is not a separable concern *(Proposed)* ← [CLAIM-1400](../../record/claims.d/CLAIM-1400.md)
 - [THEORY-2557](../../record/theory.d/THEORY-2557.md) — What evolution selects for depends on an ecosystem's rules: where encapsulation forbids theft, as in markets and designed computational systems, entities prosper by serving others *(Proposed)* ← [QUESTION-584](../../record/questions.d/QUESTION-584.md)
 - [THEORY-2558](../../record/theory.d/THEORY-2558.md) — Machines, bureaucracies and markets are kindred artificial intelligences, so experience in governing the older two applies to the newest *(Proposed)* ← [CLAIM-1664](../../record/claims.d/CLAIM-1664.md)
@@ -383,6 +387,7 @@ lines.
 - [CLAIM-1937](../../record/claims.d/CLAIM-1937.md), Proposed (interpretive, thesis), 0 rest on it: Under veto-only advertiser controls, a falling rate of creator blocks does not show fewer objectionable placements [rests_on [CLAIM-1894](../../record/claims.d/CLAIM-1894.md)] (also: self-correction)
 - [CLAIM-1947](../../record/claims.d/CLAIM-1947.md), Proposed (interpretive, thesis), 0 rest on it: Independent epistemic institutions make correcting the powerful a path to standing that bypasses incumbent validation [rests_on [CLAIM-1944](../../record/claims.d/CLAIM-1944.md); uses [TERM-260](../../record/terms.d/TERM-260.md)] (also: self-correction)
 - [CLAIM-1950](../../record/claims.d/CLAIM-1950.md), Proposed (interpretive, thesis), 0 rest on it: An organization is deeply misaligned when its members can develop only by protecting the arrangements that frustrate justified claims [rests_on [CLAIM-1942](../../record/claims.d/CLAIM-1942.md), [CLAIM-1944](../../record/claims.d/CLAIM-1944.md)] (also: organizational-normativity)
+- [CLAIM-1967](../../record/claims.d/CLAIM-1967.md), Proposed (interpretive, thesis), 0 rest on it: The alignment literature A85 maps takes an agent, a principal or a society as the object of alignment, not the organization a model acts in [corroborates [CLAIM-1601](../../record/claims.d/CLAIM-1601.md)] (also: distributed-agency)
 
 ### QUESTION
 
@@ -468,6 +473,7 @@ lines.
 - [ARG-259](../../record/arguments.d/ARG-259.md), Rejected, 0 rest on it: Structure, not capacities → endurance not adequacy [rests_on [CLAIM-1253](../../record/claims.d/CLAIM-1253.md); concludes [CLAIM-1294](../../record/claims.d/CLAIM-1294.md)]
 - [ARG-260](../../record/arguments.d/ARG-260.md), Proposed, 0 rest on it: Unity of activity → unitarism overreaches [rests_on [CLAIM-1220](../../record/claims.d/CLAIM-1220.md); concludes [CLAIM-1295](../../record/claims.d/CLAIM-1295.md)]
 - [ARG-264](../../record/arguments.d/ARG-264.md), Proposed, 0 rest on it: The paperclip maximizer, by analogy, carries to the firm and the attention economy for a narrow criterion steering behaviour, not for unbounded maximization [uses [TERM-181](../../record/terms.d/TERM-181.md); concludes [CLAIM-1398](../../record/claims.d/CLAIM-1398.md)] (also: dependence-and-domination)
+- [ARG-302](../../record/arguments.d/ARG-302.md), Proposed, 0 rest on it: From seven readings of A85's map, its alignment literature does not take the organization a model acts in as its object [grounds [THEORY-2380](../../record/theory.d/THEORY-2380.md), [THEORY-2399](../../record/theory.d/THEORY-2399.md), [THEORY-2403](../../record/theory.d/THEORY-2403.md), [THEORY-2404](../../record/theory.d/THEORY-2404.md), [THEORY-2407](../../record/theory.d/THEORY-2407.md), [THEORY-2409](../../record/theory.d/THEORY-2409.md), [THEORY-2418](../../record/theory.d/THEORY-2418.md), [THEORY-2577](../../record/theory.d/THEORY-2577.md); concludes [CLAIM-1967](../../record/claims.d/CLAIM-1967.md)] (also: distributed-agency)
 
 ### DISTINCTION
 

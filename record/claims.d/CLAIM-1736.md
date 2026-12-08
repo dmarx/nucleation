@@ -82,7 +82,7 @@ The wording is A's; adopting it is the owner's call.
 
 ## Note of 2026-12-08: Dwork et al. (2015), the STOC and NeurIPS companion papers, read
 
-Both companion papers read ([NOTE-tmpojvg0](../notes.d/NOTE-tmpojvg0.md), [NOTE-tmpqes1d](../notes.d/NOTE-tmpqes1d.md)); the
+Both companion papers read ([NOTE-2512](../notes.d/NOTE-2512.md), [NOTE-2519](../notes.d/NOTE-2519.md)); the
 expected readings this claim names in `grounds`, [THEORY-2462](../theory.d/THEORY-2462.md) and
 [THEORY-2463](../theory.d/THEORY-2463.md), are confirmed. They carry the thesis for statistical
 estimation by proof (exact answers on a fixed sample can fail after
@@ -90,7 +90,7 @@ linearly many queries, one round of adaptivity enough) and by experiment
 (a reused, unaltered holdout reports 63% accuracy for a classifier at
 chance), and they show the converse the thesis needs: validity is kept by
 limiting what answers reveal, not by protecting the sample. The step from
-there to evaluation channels in general is [ARG-tmpbkk2e](../arguments.d/ARG-tmpbkk2e.md), Proposed: it
+there to evaluation channels in general is [ARG-297](../arguments.d/ARG-297.md), Proposed: it
 needs a reference that samples what it stands for and a process able to
 tune to its particulars. The guarantee's own conditions are in
-[CLAIM-tmpoc5ie](CLAIM-tmpoc5ie.md).
+[CLAIM-1968](CLAIM-1968.md).

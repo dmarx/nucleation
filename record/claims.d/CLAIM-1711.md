@@ -75,7 +75,7 @@ The wording is A's; adopting it is the owner's call.
 ## Note of 2026-12-08: Dwork et al. (2015), the STOC and NeurIPS companion papers, read
 
 Background, no edge. The max-information bound this claim uses is the
-NeurIPS paper's Theorem 13 with β = 0 ([NOTE-tmpqes1d](../notes.d/NOTE-tmpqes1d.md)), as stated here. The
+NeurIPS paper's Theorem 13 with β = 0 ([NOTE-2519](../notes.d/NOTE-2519.md)), as stated here. The
 paper also gives the approximate form, which adds β to the bad-event
 probability, and Theorem 20, which on i.i.d. data bounds the
 β-approximate max-information of an ε-private mechanism by about
@@ -84,7 +84,7 @@ this claim's budget would otherwise use.
 
 ## Note of 2026-12-08: Roelofs et al. (2019), read
 
-A parallel. Read in [NOTE-tmp87qpn](../notes.d/NOTE-tmp87qpn.md), the Kaggle meta-analysis finds the
+A parallel. Read in [NOTE-2482](../notes.d/NOTE-2482.md), the Kaggle meta-analysis finds the
 competitions with large public–private gaps are those with effectively
 small test sets (private splits of 100 to 209 examples, a public split of
 90), and suggests "at least 10,000 examples is a reasonable minimum test

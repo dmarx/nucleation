@@ -238,7 +238,7 @@ capacity. No status change. The wording of this note is the assistant's (Claude,
 
 ## Note of 2026-12-08: Applebaum, read
 
-Applebaum 2021 ([LIT-tmptk6qe](../literature.d/LIT-tmptk6qe.md), [NOTE-tmp3q88g](../notes.d/NOTE-tmp3q88g.md)), read for [LEAD-130](../leads.d/LEAD-130.md), gives the
+Applebaum 2021 ([LIT-3865](../literature.d/LIT-3865.md), [NOTE-2472](../notes.d/NOTE-2472.md)), read for [LEAD-130](../leads.d/LEAD-130.md), gives the
 note "Organized ignorance" a further statement from the epistemic-injustice
 literature, after Dotson: "dominant systems of meaning ... contain the
 'seeds of their own preservation'" (p. 66), sustained by willful

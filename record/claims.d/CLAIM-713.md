@@ -108,7 +108,7 @@ summary: >-
 <!-- inactive-ok-file: TERM-127 — filed from the continuation of the same exchange on 2026-11-17, Proposed -->
 <!-- inactive-ok-file: CLAIM-614 CLAIM-670 — Proposed; the record's nearest entries, cited with their standing -->
 <!-- inactive-ok-file: CLAIM-1554 — Proposed; filed from the exchange "Hyper Palatable Foods Explained" on 2026-11-28 -->
-<!-- inactive-ok-file: THEORY-tmpmgdt6 THEORY-tmpuhn33 CLAIM-tmp02pi0 — Proposed; the readings and claim filed by the lead's run of 2026-12-08 -->
+<!-- inactive-ok-file: THEORY-2613 THEORY-2627 CLAIM-1963 — Proposed; the readings and claim filed by the lead's run of 2026-12-08 -->
 
 # CLAIM-713: Moral commitment is an exploitable resource
 
@@ -302,11 +302,11 @@ the cost, is [CLAIM-1554](CLAIM-1554.md).
 A weak bearing, through [QUESTION-538](../questions.d/QUESTION-538.md)'s remark that if knowing inducement
 grounds an obligation, an institution that induced a member's
 conscientious reliance may owe what it now takes for granted. The readings
-of [LEAD-395](../leads.d/LEAD-395.md) qualify the "if": on Faggion ([THEORY-tmpmgdt6](../theory.d/THEORY-tmpmgdt6.md)), knowingly
+of [LEAD-395](../leads.d/LEAD-395.md) qualify the "if": on Faggion ([THEORY-2613](../theory.d/THEORY-2613.md)), knowingly
 inducing reliance without undertaking anything makes owed notice and the
 prevention of reliance losses, not the conduct relied on; on Brown
-([THEORY-tmpuhn33](../theory.d/THEORY-tmpuhn33.md)), fulfilment is owed prima facie by a party that both
+([THEORY-2627](../theory.d/THEORY-2627.md)), fulfilment is owed prima facie by a party that both
 created the expectation and holds the decision over it, which an
 institution typically does. So the institution's debt, on these readings,
 runs through its control of the terms as well as its inducement. The
-assistant's filing of the two routes is [CLAIM-tmp02pi0](CLAIM-tmp02pi0.md). No status change.
+assistant's filing of the two routes is [CLAIM-1963](CLAIM-1963.md). No status change.

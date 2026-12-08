@@ -120,7 +120,7 @@ and no edge. The wording is the assistant's (Claude, in this session).
 
 ## Note of 2026-12-08: Kirchhoff and Kiverstein (2020), read
 
-[LIT-3729](../literature.d/LIT-3729.md), read in full in [NOTE-tmppdl5b](../notes.d/NOTE-tmppdl5b.md), account [THEORY-tmp5dt0o](../theory.d/THEORY-tmp5dt0o.md), which
+[LIT-3729](../literature.d/LIT-3729.md), read in full in [NOTE-2516](../notes.d/NOTE-2516.md), account [THEORY-2585](../theory.d/THEORY-2585.md), which
 carries `bears_on` to this question. It qualifies the question, and it is
 the paper A3 described. It keeps the concession recorded above from
 Jurgens and Kirchhoff (2019): constitution stays a kind of cause, "the
@@ -138,15 +138,15 @@ history is screened off by its trace in the paper's own terms. Its
 interventions (p. 12) are on present practices or present expectations.
 The history claim proper rests on the dream passage, "indirectly
 constitutively dependent on a history of coupling" (p. 10), asserted. The
-authors' thesis is filed as [CLAIM-tmps0njr](../claims.d/CLAIM-tmps0njr.md) (a counter, which
-`bears_on` this question), and [ARG-tmp3f2v5](../arguments.d/ARG-tmp3f2v5.md) (Rejected) holds that the twin
+authors' thesis is filed as [CLAIM-1971](../claims.d/CLAIM-1971.md) (a counter, which
+`bears_on` this question), and [ARG-291](../arguments.d/ARG-291.md) (Rejected) holds that the twin
 case does not show it. The question stays open. The wording is the
 reader's (Claude, in this session).
 
 ## Note of 2026-12-08: Hurley (1994), read
 
-From Hurley's 1994 lecture "Unity and Objectivity" ([LIT-tmpw84aa](../literature.d/LIT-tmpw84aa.md),
-[NOTE-tmppd0h7](../notes.d/NOTE-tmppd0h7.md)). **A parallel, no relation.** Footnote 14 (p.71) is a
+From Hurley's 1994 lecture "Unity and Objectivity" ([LIT-3869](../literature.d/LIT-3869.md),
+[NOTE-2515](../notes.d/NOTE-2515.md)). **A parallel, no relation.** Footnote 14 (p.71) is a
 hypothetical in which history decides what present integration does.
 External mechanisms of integration might support a unified consciousness
 "for an acallosal who has depended on them since infancy even though they
@@ -160,7 +160,7 @@ open.
 
 ## Note of 2026-12-08: De Jaegher, Di Paolo and Gallagher (2010), read
 
-[LIT-3732](../literature.d/LIT-3732.md), read in full in [NOTE-tmpbletg](../notes.d/NOTE-tmpbletg.md), account [THEORY-tmp2w9og](../theory.d/THEORY-tmp2w9og.md)
+[LIT-3732](../literature.d/LIT-3732.md), read in full in [NOTE-2487](../notes.d/NOTE-2487.md), account [THEORY-2581](../theory.d/THEORY-2581.md)
 (`bears_on` this question). **Qualifies it from the enactive side; it
 gives no observation that answers it.** The programme's own role scheme,
 which Jurgens and Kirchhoff build on, assigns a history to enabling
@@ -178,7 +178,7 @@ is the reader's (Claude, in this session).
 
 ## Note of 2026-12-08: Hurley and Noë (2003), read
 
-[LIT-3754](../literature.d/LIT-3754.md), read in full in [NOTE-tmpuo5b0](../notes.d/NOTE-tmpuo5b0.md). A parallel, on the production
+[LIT-3754](../literature.d/LIT-3754.md), read in full in [NOTE-2530](../notes.d/NOTE-2530.md). A parallel, on the production
 horn, for qualities rather than perspectives. The character of an
 experience depends on sensorimotor know-how acquired by active exploration
 (p. 158), but the authors hold that the rerouting which changes it "may

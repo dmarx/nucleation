@@ -4,7 +4,7 @@
 
 Each claim an argument concludes, its arguments beneath it, and beneath each argument the claims that undercut it. An argument's status is credence in its inference, not in its conclusion ([ADR-059](../record/decisions.d/ADR-059.md)), so a Rejected argument under an Active claim is one route that failed.
 
-**argued_for** · `(c:CLAIM)<-[:concludes]-(g:ARG)` · 309 matches
+**argued_for** · `(c:CLAIM)<-[:concludes]-(g:ARG)` · 333 matches
 
 **argued_for_undercut** · `(c:CLAIM)<-[:concludes]-(g:ARG)<-[:undercuts]-(u:CLAIM)` · 41 matches
 
@@ -20,6 +20,8 @@ Each claim an argument concludes, its arguments beneath it, and beneath each arg
   - [ARG-051](../record/arguments.d/ARG-051.md) — Mind-wandering → regime set by relations *(Proposed, analogy)*
   - [ARG-215](../record/arguments.d/ARG-215.md) — Frontal tDCS → regime set by maintained relations *(Rejected, evidence)*
     - [CLAIM-1951](../record/claims.d/CLAIM-1951.md) — Frontal stimulation that leaves meta-awareness unchanged has not blocked the agent model *(Active, thesis)*
+- [CLAIM-030](../record/claims.d/CLAIM-030.md) — Whole's intention is not members' expectation *(Active, thesis)*
+  - [ARG-310](../record/arguments.d/ARG-310.md) — García-Godínez's role-based account of institutional action, read as a source, shows that a whole's operative intention is not the expectation of its members' intentions *(Rejected, source)*
 - [CLAIM-037](../record/claims.d/CLAIM-037.md) — Contextuality is failure of global extension *(Proposed, thesis)*
   - [ARG-022](../record/arguments.d/ARG-022.md) — Contextuality-by-Default → no global extension *(Rejected, source)*
 - [CLAIM-038](../record/claims.d/CLAIM-038.md) — Communicative objects need no global reading *(Active, thesis)*
@@ -77,6 +79,7 @@ Each claim an argument concludes, its arguments beneath it, and beneath each arg
   - [ARG-238](../record/arguments.d/ARG-238.md) — Stored work → governance across time *(Active, abduction)*
 - [CLAIM-1076](../record/claims.d/CLAIM-1076.md) — PTSD and context sampling: weak support *(Proposed, thesis)*
   - [ARG-224](../record/arguments.d/ARG-224.md) — Zidda's eye-tracking → PTSD context sampling *(Proposed, evidence)*
+  - [ARG-312](../record/arguments.d/ARG-312.md) — Blekic's scanpaths, as evidence, show PTSD sampling less than trauma-exposed controls *(Rejected, evidence)*
 - [CLAIM-1088](../record/claims.d/CLAIM-1088.md) — Phase mixing closes without rate differences *(Proposed, counter)*
   - [ARG-220](../record/arguments.d/ARG-220.md) — Ott–Antonsen → phase mixing closes anyway *(Proposed, existence)*
 - [CLAIM-109](../record/claims.d/CLAIM-109.md) — Pragmatic frame helps determine actual meaning *(Superseded, thesis)*
@@ -101,6 +104,8 @@ Each claim an argument concludes, its arguments beneath it, and beneath each arg
   - [ARG-235](../record/arguments.d/ARG-235.md) — Miscalibrated anchor → physics as quotient *(Proposed, explication)*
 - [CLAIM-1155](../record/claims.d/CLAIM-1155.md) — Suppressing standing wrongs beyond the harm *(Active, thesis)*
   - [ARG-228](../record/arguments.d/ARG-228.md) — Matched outcomes → suppressing standing wrongs *(Active, existence)*
+- [CLAIM-1173](../record/claims.d/CLAIM-1173.md) — Regulation governs possibility *(Active, thesis)*
+  - [ARG-295](../record/arguments.d/ARG-295.md) — Werner and Hardt's account of opportunities as a commons, as evidence, shows that untried possibility is governed indirectly, through who may specify it, not left ungoverned *(Proposed, evidence)*
 - [CLAIM-1181](../record/claims.d/CLAIM-1181.md) — Chesson's overlap is a cosine of niche vectors *(Active, thesis)*
   - [ARG-236](../record/arguments.d/ARG-236.md) — Chesson's measures → overlap as a cosine *(Proposed, source)*
 - [CLAIM-1185](../record/claims.d/CLAIM-1185.md) — A miscalibrated protected beacon bounds correction *(Active, counter)*
@@ -154,6 +159,9 @@ Each claim an argument concludes, its arguments beneath it, and beneath each arg
   - [ARG-267](../record/arguments.d/ARG-267.md) — Matched-age revision rates, as evidence, show reliance and revision coupled *(Proposed, evidence)*
 - [CLAIM-1363](../record/claims.d/CLAIM-1363.md) — What generalizes to reward tampering is specification gaming, not influence over the evaluator *(Proposed, counter)*
   - [ARG-269](../record/arguments.d/ARG-269.md) — Denison et al.'s curriculum results, as evidence, favour specification gaming over influence on the evaluator only through the model's stated reasoning, and do not discriminate between them *(Active, evidence)*
+- [CLAIM-1387](../record/claims.d/CLAIM-1387.md) — Sycophancy is imitated in pretraining and selected for in post-training *(Proposed, thesis)*
+  - [ARG-299](../record/arguments.d/ARG-299.md) — Perez et al.'s RLHF-step results, as evidence, do not show that preference training makes models more sycophantic *(Rejected, evidence)*
+  - [ARG-309](../record/arguments.d/ARG-309.md) — Perez et al.'s and Wei et al.'s base-model scaling, as evidence, supports imitation as a source of sycophancy *(Proposed, evidence)*
 - [CLAIM-139](../record/claims.d/CLAIM-139.md) — Identity in relations; fidelity as what persists *(Superseded, thesis)*
   - [ARG-026](../record/arguments.d/ARG-026.md) — Central defeat test → the central theses *(Rejected, evidence)*
     - [CLAIM-232](../record/claims.d/CLAIM-232.md) — Human stance and fidelity ratings share construal *(Active, counter)*
@@ -165,17 +173,23 @@ Each claim an argument concludes, its arguments beneath it, and beneath each arg
   - [ARG-264](../record/arguments.d/ARG-264.md) — The paperclip maximizer, by analogy, carries to the firm and the attention economy for a narrow criterion steering behaviour, not for unbounded maximization *(Proposed, analogy)*
 - [CLAIM-1403](../record/claims.d/CLAIM-1403.md) — A tier is priced by retrieval noise and recovery *(Proposed, thesis)*
   - [ARG-262](../record/arguments.d/ARG-262.md) — The filing rule, generalized from admission to availability, prices an entry's tier *(Proposed, generalization)*
+- [CLAIM-1437](../record/claims.d/CLAIM-1437.md) — Emotion communicates affect to the grantor *(Proposed, thesis)*
+  - [ARG-314](../record/arguments.d/ARG-314.md) — Scarantino's affective pragmatics, as a source, supports the claim reading's split of state from communicative act and its thin sense of communicating, but not its naming of the act as the emotion *(Proposed, source)*
 - [CLAIM-1443](../record/claims.d/CLAIM-1443.md) — Optimization turns pathological by eroding its evaluators *(Proposed, thesis)*
   - [ARG-265](../record/arguments.d/ARG-265.md) — Six failure cases, by generalization, show that optimization's pathology is eroded evaluation *(Rejected, generalization)*
     - [CLAIM-1953](../record/claims.d/CLAIM-1953.md) — Cases chosen because they failed cannot show what marks a pathology *(Active, thesis)*
 - [CLAIM-1444](../record/claims.d/CLAIM-1444.md) — The model's narrative priors can be the dyad's attractor *(Proposed, thesis)*
   - [ARG-270](../record/arguments.d/ARG-270.md) — Lu et al.'s drift result, as evidence, supports the model's priors as the attractor only together with the user's steering *(Proposed, evidence)*
+- [CLAIM-1446](../record/claims.d/CLAIM-1446.md) — Sycophancy is optimization of the feelings by which raters approve *(Proposed, thesis)*
+  - [ARG-304](../record/arguments.d/ARG-304.md) — Vennemeyer et al.'s and Cheng et al.'s separable kinds, as evidence, show that sycophancy's kinds separate but not that each tracks a distinct feeling of the rater *(Rejected, evidence)*
 - [CLAIM-1449](../record/claims.d/CLAIM-1449.md) — Delegating a record's upkeep can widen its governance *(Proposed, thesis)*
   - [ARG-266](../record/arguments.d/ARG-266.md) — The record's grammar census, as an existence case, shows delegation widening its owner's governance *(Rejected, existence)*
 - [CLAIM-1451](../record/claims.d/CLAIM-1451.md) — A grammar revision can make an inert distinction consequential *(Active, thesis)*
   - [ARG-268](../record/arguments.d/ARG-268.md) — The corroborates decision, as an existence case, shows a grammar revision making a distinction consequential *(Proposed, existence)*
 - [CLAIM-1456](../record/claims.d/CLAIM-1456.md) — Retained-skill models cannot weigh net empowerment *(Active, thesis)*
   - [ARG-263](../record/arguments.d/ARG-263.md) — The record's capacity model, extended to two capacities, supports the Luddite objection for capacity and not for dependency *(Proposed, formal-application)*
+- [CLAIM-1468](../record/claims.d/CLAIM-1468.md) — Uptake of an affective communication is not a grant *(Active, counter)*
+  - [ARG-307](../record/arguments.d/ARG-307.md) — Van Kleef's two paths of an expression's effect, as evidence, show that an affective communication's uptake need not be a grant *(Proposed, evidence)*
 - [CLAIM-147](../record/claims.d/CLAIM-147.md) — Trope as transforms around a preserved core *(Proposed, thesis)*
   - [ARG-014](../record/arguments.d/ARG-014.md) — TV Tropes → trope as transforms of a core *(Rejected, evidence)*
 - [CLAIM-1472](../record/claims.d/CLAIM-1472.md) — Affective communication can be consequential without phenomenal uptake *(Proposed, thesis)*
@@ -215,10 +229,16 @@ Each claim an argument concludes, its arguments beneath it, and beneath each arg
   - [ARG-282](../record/arguments.d/ARG-282.md) — Grudin's capture disparity, by analogy, shows the fairness of justificatory debt is two-sided *(Active, analogy)*
 - [CLAIM-1695](../record/claims.d/CLAIM-1695.md) — Conscientious externalization of a capability can undermine the one who makes it *(Proposed, thesis)*
   - [ARG-283](../record/arguments.d/ARG-283.md) — Control of terms, not supply's erosion of capacity, carries the engineer's loss of bargaining power *(Active, cause-to-effect)*
+- [CLAIM-1736](../record/claims.d/CLAIM-1736.md) — Protecting an evaluation channel from revision does not preserve its corrective capacity, since repeated disclosure can deplete its validity without changing it *(Proposed, thesis)*
+  - [ARG-297](../record/arguments.d/ARG-297.md) — Exact answers from a fixed holdout overfit under adaptive reuse, by generalization from statistical queries, so protecting an evaluation channel does not preserve its validity *(Proposed, generalization)*
+- [CLAIM-1749](../record/claims.d/CLAIM-1749.md) — A benchmark's depreciation tracks the community's adaptive exposure to it better than its calendar age *(Proposed, thesis)*
+  - [ARG-292](../record/arguments.d/ARG-292.md) — Akhtar and colleagues' association of benchmark saturation with age, as evidence, decides whether adaptive depreciation tracks exposure or calendar age *(Rejected, evidence)*
 - [CLAIM-1755](../record/claims.d/CLAIM-1755.md) — Predicting how an inquiry moves under an acquisition is predicting the effect of an intervention *(Proposed, thesis)*
   - [ARG-285](../record/arguments.d/ARG-285.md) — Shmueli's bias–variance argument, as evidence, shows that predicting under an acquisition needs more than observed trajectories *(Rejected, evidence)*
 - [CLAIM-1776](../record/claims.d/CLAIM-1776.md) — Relative to a stably separating family of formative interventions, developmental prediction error bounds the error of the causal model recoverable from the predictions *(Proposed, thesis)*
   - [ARG-284](../record/arguments.d/ARG-284.md) — Richens and Everitt's theorem, by analogy, shows that predicting formative interventions requires a causal model of development *(Rejected, analogy)*
+- [CLAIM-1801](../record/claims.d/CLAIM-1801.md) — A benchmark is part of the organization its community develops around, and its history superimposes capability development, evaluative depreciation and resolution exhaustion *(Proposed, thesis)*
+  - [ARG-306](../record/arguments.d/ARG-306.md) — The ImageNet re-collection and the Kaggle private splits, as evidence, show that fresh evaluations separate capability gains from adaptive depreciation, fully only when the fresh set is i.i.d. with the reused one *(Proposed, evidence)*
 - [CLAIM-1844](../record/claims.d/CLAIM-1844.md) — Generality belongs to an apparatus for developing representational organizations, not to any one substantive organization *(Proposed, thesis)*
   - [ARG-286](../record/arguments.d/ARG-286.md) — That no procedure for developing organizations is universally optimal, by contrast, narrows generality in the apparatus to a general capacity, not an optimal procedure *(Proposed, contrast)*
 - [CLAIM-185](../record/claims.d/CLAIM-185.md) — Nucleation threshold is persistence *(Active, thesis)*
@@ -230,8 +250,15 @@ Each claim an argument concludes, its arguments beneath it, and beneath each arg
   - [ARG-287](../record/arguments.d/ARG-287.md) — Regulatory surplus capture, applied in reverse, does not show that a publisher delegating to an ad intermediary loses capability while the intermediary takes the surplus *(Rejected, analogy)*
 - [CLAIM-1961](../record/claims.d/CLAIM-1961.md) — Available, salient and practically effective possibilities need not coincide *(Proposed, thesis)*
   - [ARG-289](../record/arguments.d/ARG-289.md) — Rietveld and Kiverstein's landscape of affordances, as evidence, shows that what a form of life affords and what solicits an individual need not coincide *(Proposed, evidence)*
+  - [ARG-294](../record/arguments.d/ARG-294.md) — Werner and Hardt's split of afforded opportunities from allocated realizations, as evidence, shows that what is afforded to a collective and what its members may realize need not coincide *(Proposed, evidence)*
 - [CLAIM-1962](../record/claims.d/CLAIM-1962.md) — Greater cognitive integration does not imply greater autonomy for the integrated *(Proposed, thesis)*
   - [ARG-290](../record/arguments.d/ARG-290.md) — Slaby's mind invasion, read as a source, shows that greater cognitive integration does not imply greater autonomy for the integrated *(Rejected, source)*
+- [CLAIM-1965](../record/claims.d/CLAIM-1965.md) — Coordination and cooperation do not need a transformed unit of agency, so equivalent outcomes defeat strong distributed agency *(Proposed, counter)*
+  - [ARG-308](../record/arguments.d/ARG-308.md) — Browne's case against the rationality of team membership, as an objection to the systemic account of group intention, shows that equivalent outcomes need no transformed unit of agency *(Rejected, evidence)*
+- [CLAIM-1967](../record/claims.d/CLAIM-1967.md) — The alignment literature A85 maps takes an agent, a principal or a society as the object of alignment, not the organization a model acts in *(Proposed, thesis)*
+  - [ARG-302](../record/arguments.d/ARG-302.md) — From seven readings of A85's map, its alignment literature does not take the organization a model acts in as its object *(Proposed, generalization)*
+- [CLAIM-1971](../record/claims.d/CLAIM-1971.md) — A history of coupling can constitute present experience, not only produce it *(Proposed, counter)*
+  - [ARG-291](../record/arguments.d/ARG-291.md) — Kirchhoff and Kiverstein's neural-duplicate twins, as evidence, show that a history of coupling can constitute present experience, not only produce it *(Rejected, evidence)*
 - [CLAIM-202](../record/claims.d/CLAIM-202.md) — Context-indexed profile beats static pragmatics *(Proposed, thesis)*
   - [ARG-031](../record/arguments.d/ARG-031.md) — Discriminating study → indexed profile wins *(Rejected, evidence)*
     - [CLAIM-205](../record/claims.d/CLAIM-205.md) — Nida, Nord and Gutt need not fix one context *(Active, counter)*
@@ -261,10 +288,16 @@ Each claim an argument concludes, its arguments beneath it, and beneath each arg
 - [CLAIM-418](../record/claims.d/CLAIM-418.md) — A perspective does not make an agent *(Active, thesis)*
   - [ARG-047](../record/arguments.d/ARG-047.md) — Bencherki et al. → perspective makes no agent *(Rejected, source)*
   - [ARG-048](../record/arguments.d/ARG-048.md) — Tsoukas and Chia → perspective makes no agent *(Proposed, source)*
+  - [ARG-293](../record/arguments.d/ARG-293.md) — Hurley's case for rational participation without collective agency, as a source, shows that a perspective does not make an agent *(Rejected, source)*
+  - [ARG-300](../record/arguments.d/ARG-300.md) — Petersson's group-held intention in one head, as an existence case, shows a perspectival boundary apart from the agential bearer *(Proposed, existence)*
 - [CLAIM-430](../record/claims.d/CLAIM-430.md) — Taking part can precede reinterpretation *(Proposed, thesis)*
   - [ARG-044](../record/arguments.d/ARG-044.md) — MSF meeting → taking part precedes reframing *(Proposed, evidence)*
 - [CLAIM-432](../record/claims.d/CLAIM-432.md) — A corporation can lack remorse functionally *(Proposed, thesis)*
   - [ARG-225](../record/arguments.d/ARG-225.md) — Gallo–Lynch–Tomy → corporation lacks remorse *(Proposed, evidence)*
+- [CLAIM-446](../record/claims.d/CLAIM-446.md) — Anxiety may be governance-maintained *(Active, thesis)*
+  - [ARG-301](../record/arguments.d/ARG-301.md) — Vervliet and Indekeu's return of avoidance after response prevention, as evidence, does not show avoidance outlasting a corrected threat belief, since extinction was incomplete *(Rejected, evidence)*
+  - [ARG-303](../record/arguments.d/ARG-303.md) — Korn and colleagues' lorazepam trial, as evidence, shows defensive caution moving while rated threat probability does not, but not apart from the represented cost of capture *(Proposed, evidence)*
+  - [ARG-311](../record/arguments.d/ARG-311.md) — Pittig and Wong's incentive and instruction arms, as evidence, show avoidance given up with threat expectancy unchanged and then corrected by the evidence approach admits, but not a change in the defence's authority *(Proposed, evidence)*
 - [CLAIM-448](../record/claims.d/CLAIM-448.md) — An acyclic record can be legibility's artifact *(Active, counter)*
   - [ARG-066](../record/arguments.d/ARG-066.md) — Chair's agenda → acyclic record as artifact *(Proposed, existence)*
   - [ARG-073](../record/arguments.d/ARG-073.md) — DeGroot–Friedkin → acyclic record as artifact *(Proposed, existence)*
@@ -283,6 +316,9 @@ Each claim an argument concludes, its arguments beneath it, and beneath each arg
   - [ARG-042](../record/arguments.d/ARG-042.md) — Correction studies → keep corrigibility *(Rejected, evidence)*
     - [CLAIM-1952](../record/claims.d/CLAIM-1952.md) — What a corrective capacity is made of does not settle whether it ought to be kept *(Active, thesis)*
     - [CLAIM-520](../record/claims.d/CLAIM-520.md) — Corrective capacity's value is conditional *(Active, thesis)*
+- [CLAIM-516](../record/claims.d/CLAIM-516.md) — Persistent capacities need a production cycle *(Active, thesis)*
+  - [ARG-298](../record/arguments.d/ARG-298.md) — Blokhuis, Lacoste and Nghe's survival analysis of autocatalytic cores, as evidence, shows that a production cycle is necessary and not sufficient for persistence *(Proposed, evidence)*
+  - [ARG-305](../record/arguments.d/ARG-305.md) — The siphon, autocatalytic-siphon and RAF results, by formal application, do not prove that persistent capacities need a production cycle *(Rejected, formal-application)*
 - [CLAIM-518](../record/claims.d/CLAIM-518.md) — Normative judgments can depend on histories *(Active, thesis)*
   - [ARG-043](../record/arguments.d/ARG-043.md) — Bencherki's checklist → judging by histories *(Proposed, evidence)*
 - [CLAIM-521](../record/claims.d/CLAIM-521.md) — Coupling strength hides maintenance stability *(Active, thesis)*
@@ -334,6 +370,8 @@ Each claim an argument concludes, its arguments beneath it, and beneath each arg
   - [ARG-114](../record/arguments.d/ARG-114.md) — Means-end responsibility → answerability duty *(Proposed, formal-application)*
 - [CLAIM-627](../record/claims.d/CLAIM-627.md) — Jurisdiction partly settles concept compatibility *(Proposed, thesis)*
   - [ARG-057](../record/arguments.d/ARG-057.md) — Northstar classification → jurisdiction *(Rejected, evidence)*
+- [CLAIM-643](../record/claims.d/CLAIM-643.md) — No evidence held separates experience from access *(Proposed, thesis)*
+  - [ARG-296](../record/arguments.d/ARG-296.md) — Four readings of the deficit, no-report and marker kinds, as evidence, leave experience undistinguished from access *(Proposed, evidence)*
 - [CLAIM-646](../record/claims.d/CLAIM-646.md) — Peak thresholds do not fix cumulative costs *(Active, thesis)*
   - [ARG-078](../record/arguments.d/ARG-078.md) — Chain vs complete graph → peaks don't fix costs *(Proposed, existence)*
 - [CLAIM-647](../record/claims.d/CLAIM-647.md) — Reader turnover is a staleness term of its own *(Proposed, thesis)*
@@ -554,6 +592,8 @@ Each claim an argument concludes, its arguments beneath it, and beneath each arg
   - [ARG-174](../record/arguments.d/ARG-174.md) — Park's Fig. 16 → top directions under-trained *(Proposed, analogy)*
 - [CLAIM-856](../record/claims.d/CLAIM-856.md) — Spectral floor may be estimator noise *(Proposed, thesis)*
   - [ARG-173](../record/arguments.d/ARG-173.md) — Stringer's smoothing → spectral floor as noise *(Proposed, analogy)*
+- [CLAIM-872](../record/claims.d/CLAIM-872.md) — Flow's positivity is during, not after *(Proposed, thesis)*
+  - [ARG-313](../record/arguments.d/ARG-313.md) — Vargas et al.'s flow-happiness slope, from a flow score with an enjoyment item, corroborates that flow's positivity is during the episode only weakly *(Proposed, evidence)*
 - [CLAIM-908](../record/claims.d/CLAIM-908.md) — Matched constructions fit reasonable rejection *(Active, thesis)*
   - [ARG-203](../record/arguments.d/ARG-203.md) — Courier constructions → reasonable rejection *(Proposed, formal-application)*
 - [CLAIM-949](../record/claims.d/CLAIM-949.md) — Specification, model-theoretic and typed *(Proposed, thesis)*

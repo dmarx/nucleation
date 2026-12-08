@@ -18,7 +18,7 @@ the separable achievements of recognizing, making legible, acting on and correct
 | QUESTION | 8 | 0 | 0 | 0 | 8 |
 | TERM | 1 | 1 | 0 | 0 | 2 |
 | CASE | 4 | 1 | 0 | 0 | 5 |
-| ARG | 0 | 2 | 1 | 0 | 3 |
+| ARG | 0 | 3 | 1 | 0 | 4 |
 | LEAD | 9 | 0 | 0 | 0 | 9 |
 
 ## Open questions
@@ -68,6 +68,8 @@ through it.
 - [THEORY-318](../../record/theory.d/THEORY-318.md) — DP bounds max-information, hence overfitting *(Active)* ← [CLAIM-1736](../../record/claims.d/CLAIM-1736.md), [CLAIM-1774](../../record/claims.d/CLAIM-1774.md)
 - [THEORY-327](../../record/theory.d/THEORY-327.md) — Testimonial injustice is ingenuous, not deliberate *(Active)* ← [CLAIM-403](../../record/claims.d/CLAIM-403.md), [QUESTION-322](../../record/questions.d/QUESTION-322.md)
 - [THEORY-1968](../../record/theory.d/THEORY-1968.md) — Participation is meaningful as it shifts power *(Proposed)* ← [CLAIM-403](../../record/claims.d/CLAIM-403.md), [CLAIM-523](../../record/claims.d/CLAIM-523.md)
+- [THEORY-2462](../../record/theory.d/THEORY-2462.md) — Bounded max-information between data and an analysis's output bounds overfitting, and a holdout consulted only through noisy thresholds can be reused many times *(Proposed)* ← [CLAIM-1736](../../record/claims.d/CLAIM-1736.md), [ARG-297](../../record/arguments.d/ARG-297.md)
+- [THEORY-2463](../../record/theory.d/THEORY-2463.md) — Answers computed by a differentially private mechanism stay valid for statistical queries chosen adaptively from earlier answers *(Proposed)* ← [CLAIM-1736](../../record/claims.d/CLAIM-1736.md), [ARG-297](../../record/arguments.d/ARG-297.md)
 - [LIT-3342](../../record/literature.d/LIT-3342.md) — Implicit Voice Theories: Taken-for-Granted Rules of Self-Censorship at Work *(Deferred)* ← [CLAIM-1545](../../record/claims.d/CLAIM-1545.md), [CLAIM-1559](../../record/claims.d/CLAIM-1559.md)
 - [LIT-3344](../../record/literature.d/LIT-3344.md) — Employee Voice and Silence: Taking Stock a Decade Later *(Deferred)* ← [CLAIM-1545](../../record/claims.d/CLAIM-1545.md), [CLAIM-1553](../../record/claims.d/CLAIM-1553.md)
 - [THEORY-140](../../record/theory.d/THEORY-140.md) — Columbia repeated Challenger's causes *(Active)* ← [ARG-062](../../record/arguments.d/ARG-062.md)
@@ -92,8 +94,6 @@ through it.
 - [THEORY-1918](../../record/theory.d/THEORY-1918.md) — Platforms cheapen exit, lack effective voice *(Active)* ← [CLAIM-523](../../record/claims.d/CLAIM-523.md)
 - [THEORY-2393](../../record/theory.d/THEORY-2393.md) — Volkswagen's diesel software ran emissions controls only under test *(Proposed)* ← [CASE-431](../../record/cases.d/CASE-431.md)
 - [THEORY-2445](../../record/theory.d/THEORY-2445.md) — Training a model to rank instructions by source privilege makes it more robust to prompt injection while keeping its capabilities *(Proposed)* ← [CLAIM-1805](../../record/claims.d/CLAIM-1805.md)
-- [THEORY-2462](../../record/theory.d/THEORY-2462.md) — Bounded max-information between data and an analysis's output bounds overfitting, and a holdout consulted only through noisy thresholds can be reused many times *(Proposed)* ← [CLAIM-1736](../../record/claims.d/CLAIM-1736.md)
-- [THEORY-2463](../../record/theory.d/THEORY-2463.md) — Answers computed by a differentially private mechanism stay valid for statistical queries chosen adaptively from earlier answers *(Proposed)* ← [CLAIM-1736](../../record/claims.d/CLAIM-1736.md)
 - [THEORY-2470](../../record/theory.d/THEORY-2470.md) — A leaderboard that reports a new score only for a significant improvement keeps its error small under adaptive submissions *(Proposed)* ← [CLAIM-1736](../../record/claims.d/CLAIM-1736.md)
 - [LIT-1823](../../record/literature.d/LIT-1823.md) — Learning from Mistakes is Easier Said Than Done: Group and Organizational Influences on the Detection and Correction of Human Error *(Unfetched)* ← [CLAIM-1544](../../record/claims.d/CLAIM-1544.md)
 - [LIT-3331](../../record/literature.d/LIT-3331.md) — The Risks and Rewards of Speaking Up: Managerial Responses to Employee Voice *(Deferred)* ← [CLAIM-1559](../../record/claims.d/CLAIM-1559.md)
@@ -231,6 +231,7 @@ lines.
 - [ARG-062](../../record/arguments.d/ARG-062.md), Proposed, 0 rest on it: Challenger to Columbia → answerability duty [grounds [CASE-138](../../record/cases.d/CASE-138.md), [THEORY-140](../../record/theory.d/THEORY-140.md)] (also: organizational-normativity)
 - [ARG-275](../../record/arguments.d/ARG-275.md), Rejected, 0 rest on it: The exchange's recursive voice model, by formal application, shows voice recovering slowly after reform [grounds [CASE-437](../../record/cases.d/CASE-437.md); concludes [CLAIM-1561](../../record/claims.d/CLAIM-1561.md)] (also: formal-apparatus)
 - [ARG-277](../../record/arguments.d/ARG-277.md), Proposed, 0 rest on it: Holman and Bruner's funding model, by analogy, shows that the affective consequences of speaking can bias a whole with no member's belief changed [grounds [THEORY-146](../../record/theory.d/THEORY-146.md), [THEORY-242](../../record/theory.d/THEORY-242.md); concludes [CLAIM-1559](../../record/claims.d/CLAIM-1559.md)] (also: distributed-agency)
+- [ARG-297](../../record/arguments.d/ARG-297.md), Proposed, 0 rest on it: Exact answers from a fixed holdout overfit under adaptive reuse, by generalization from statistical queries, so protecting an evaluation channel does not preserve its validity [grounds [THEORY-2462](../../record/theory.d/THEORY-2462.md), [THEORY-2463](../../record/theory.d/THEORY-2463.md); concludes [CLAIM-1736](../../record/claims.d/CLAIM-1736.md)] (also: gamed-evaluators)
 
 ### LEAD
 

@@ -24,7 +24,7 @@ summary: >-
 ---
 
 <!-- inactive-ok-file: TERM-124 — Proposed or Unavailable; the claim whose gap this is, the held supposition on vulnerability, the held claims and term on exploited commitment and control, and Goodin's book -->
-<!-- inactive-ok-file: THEORY-tmp3qprc THEORY-tmpuhn33 THEORY-tmpqvkna THEORY-tmpmgdt6 CLAIM-tmp02pi0 — Proposed; the readings and claim filed by the lead's run of 2026-12-08 -->
+<!-- inactive-ok-file: THEORY-2582 THEORY-2627 THEORY-2620 THEORY-2613 CLAIM-1963 — Proposed; the readings and claim filed by the lead's run of 2026-12-08 -->
 
 # QUESTION-538: When does one party's having come to rely on another's regular conduct make that conduct owed: only when the reliance was knowingly induced, when it was reasonable, when the relied-upon party controls what the reliance now needs, or only under a principle that vulnerability grounds special obligations?
 
@@ -86,22 +86,22 @@ question, plainly:
   dependent gave). Nothing on dependence never consented to is known.
 - **Goodin, Vulnerabilities and Responsibilities** ([LIT-2535](../literature.d/LIT-2535.md)) and the book
   ([LIT-2531](../literature.d/LIT-2531.md)): not read, still no lawful copy. Through a neighbour, Adobor
-  2022 ([THEORY-tmp3qprc](../theory.d/THEORY-tmp3qprc.md)), at second hand: the **vulnerability** ground,
+  2022 ([THEORY-2582](../theory.d/THEORY-2582.md)), at second hand: the **vulnerability** ground,
   "rather than voluntary acts of will", graded by how much one's choices
   affect another's interests and limited by others' readiness to help. No
   condition on how the dependence arose. Unconfirmed until Goodin is read.
-- **Brown 2017** ([THEORY-tmpuhn33](../theory.d/THEORY-tmpuhn33.md)): **inducement**, widened to negligence
+- **Brown 2017** ([THEORY-2627](../theory.d/THEORY-2627.md)): **inducement**, widened to negligence
   and knowing practice, **conjoined with control** (the expected party
   holds the decision, so the relier has "no real option but to rely"). Not
   reasonableness alone, not vulnerability: "A legitimate expectation can
   never be based on a unilateral leap of faith". The obligation is to
   fulfil, prima facie. Argued for public administration.
-- **Colla 2017** ([THEORY-tmpqvkna](../theory.d/THEORY-tmpqvkna.md)): **reasonableness** as the threshold of
+- **Colla 2017** ([THEORY-2620](../theory.d/THEORY-2620.md)): **reasonableness** as the threshold of
   whose expectation counts; **inducement** (incentive laws) and
   **control** (laws imposed on those who cannot choose) as strengtheners.
   What is owed is weighed against loss and competing interests, often a
   phase-in or partial compensation. Argued for changes of law.
-- **Faggion 2025** ([THEORY-tmpmgdt6](../theory.d/THEORY-tmpmgdt6.md)): for promises, performance is owed
+- **Faggion 2025** ([THEORY-2613](../theory.d/THEORY-2613.md)): for promises, performance is owed
   only on an accepted offer of assurance; knowing or negligent inducement
   of a reasonable expectation grounds only care, warning and loss
   prevention (as Faggion reports Scanlon's neighbouring principles).
@@ -109,7 +109,7 @@ question, plainly:
 
 **What this does to the question.** The grounds part company less on
 whether something is owed than on what: notice and loss prevention, or the
-conduct itself. The assistant files that as [CLAIM-tmp02pi0](../claims.d/CLAIM-tmp02pi0.md), answering the
+conduct itself. The assistant files that as [CLAIM-1963](../claims.d/CLAIM-1963.md), answering the
 question in part: inducement and reasonableness reach notice and loss
 prevention; continuation needs an accepted undertaking, or control joined
 to responsibility for the expectation; uncreated reliance makes neither

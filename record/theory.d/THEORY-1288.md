@@ -169,7 +169,7 @@ premises, change the criterion. The two accounts can both be right, so no
 
 ## Note of 2026-12-08: Kirchhoff and Kiverstein (2020), read
 
-[LIT-3729](../literature.d/LIT-3729.md), read in [NOTE-tmppdl5b](../notes.d/NOTE-tmppdl5b.md), account [THEORY-tmp5dt0o](THEORY-tmp5dt0o.md). Background,
+[LIT-3729](../literature.d/LIT-3729.md), read in [NOTE-2516](../notes.d/NOTE-2516.md), account [THEORY-2585](THEORY-2585.md). Background,
 outside this account's scope. The paper rejects for processes the premise
 this result turns on, non-causal synchronic constitution, quoting Bennett
 (2011) and Shapiro (2011) as statements of the standard view (pp. 7-8), and

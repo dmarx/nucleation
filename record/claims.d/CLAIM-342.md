@@ -386,7 +386,7 @@ this claim. The reusable-holdout papers give a case where evidence whose
 arrival and scoring are both independent of the interpretation still
 lets it confirm itself: a fixed holdout, scored by a fixed rule, reported
 exactly, is overfit once the analyst's later choices are made from its
-earlier verdicts ([NOTE-tmpqes1d](../notes.d/NOTE-tmpqes1d.md), §5). The evidence's arrival and scoring
+earlier verdicts ([NOTE-2519](../notes.d/NOTE-2519.md), §5). The evidence's arrival and scoring
 do not pass through the interpretation; the interpretation's next move
 passes through the evidence. So independent arrival and scoring suffice
 for one use, or for fresh evidence each time, and not for evidence

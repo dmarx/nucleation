@@ -126,7 +126,7 @@ report neither.
 ## Note of 2026-12-08: De Jaegher, Di Paolo and Gallagher (2010), read
 
 [LIT-3732](../literature.d/LIT-3732.md), the paper Schönherr and Westra target, read in full in
-[NOTE-tmpbletg](../notes.d/NOTE-tmpbletg.md). **A contrast; the two can both be right, so no `rivals`.**
+[NOTE-2487](../notes.d/NOTE-2487.md). **A contrast; the two can both be right, so no `rivals`.**
 Their quotations check out: the Glossary definition with "their relational
 dynamics acquire an autonomy of their own" is on p. 441, and "complement
 and even replace individual mechanisms" is the abstract (p. 441). The

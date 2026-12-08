@@ -97,7 +97,7 @@ full AP1-AP4 validation". The probes paper calls its result "not an
 observational redefinition of autopoiesis". Neither abstract bears on this
 theory's `promote_when`, which needs the full text of [LIT-3515](../literature.d/LIT-3515.md).
 
-Brown and Vittadello ([LIT-3538](../literature.d/LIT-3538.md), [NOTE-tmp04ler](../notes.d/NOTE-tmp04ler.md)) make closure relative to the
+Brown and Vittadello ([LIT-3538](../literature.d/LIT-3538.md), [NOTE-2465](../notes.d/NOTE-2465.md)) make closure relative to the
 grain of a model, as this definition makes it relative to the viability
 topology j: in both, a system can fail closure at one level of description
 and meet it at another (their autocatalytic set at two grains; the worked

@@ -24,7 +24,7 @@ summary: >-
   that separates the pair, or an argument that none can short of the
   removal.
 ---
-<!-- inactive-ok-file: THEORY-tmpfqcv8 — new or Proposed; readings cited in the note of 2026-12-08, not leaned on -->
+<!-- inactive-ok-file: THEORY-2603 — new or Proposed; readings cited in the note of 2026-12-08, not leaned on -->
 <!-- inactive-ok-file: THEORY-1658 — Proposed; cited in the note of 2026-11-12 from the exchange of 2026-11-11 -->
 <!-- inactive-ok-file: THEORY-2443 — new or Unfetched; cited in the note of 2026-12-04 -->
 <!-- inactive-ok-file: CASE-356 — new; the comparison case and the reading of LIT-2462, cited in the note of 2026-11-22 -->
@@ -286,11 +286,11 @@ by resilience, and closure is not read off the profile. Segura's second paper
 context "does not imply absence of a shared relation".
 
 **Two readings, background.** Brown and Vittadello ([LIT-3538](../literature.d/LIT-3538.md),
-[NOTE-tmp04ler](../notes.d/NOTE-tmp04ler.md)) define each edge of a closure graph by the counterfactual
+[NOTE-2465](../notes.d/NOTE-2465.md)) define each edge of a closure graph by the counterfactual
 removal of a process (Definition 2.5), the intervention this question asks
 to go beyond, and show that two models of one system can differ in whether
-they realise closure. Montévil and Mossio (2020; [LIT-3545](../literature.d/LIT-3545.md), [NOTE-tmp3uhm0](../notes.d/NOTE-tmp3uhm0.md),
-[THEORY-tmpfqcv8](../theory.d/THEORY-tmpfqcv8.md)) fix the identity of organisms by an explicit partial
+they realise closure. Montévil and Mossio (2020; [LIT-3545](../literature.d/LIT-3545.md), [NOTE-2473](../notes.d/NOTE-2473.md),
+[THEORY-2603](../theory.d/THEORY-2603.md)) fix the identity of organisms by an explicit partial
 closure plus genealogical control of everything the model leaves out, the
 part written χ, which is assumed rather than tested. Neither names an
 intervention that separates a self-maintained from an externally maintained
