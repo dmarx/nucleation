@@ -16,6 +16,7 @@ summary: >-
   [THEORY-285](../theory.d/THEORY-285.md)'s moved to [QUESTION-303](QUESTION-303.md). They are the two belief-maintained
   rivals [CLAIM-446](../claims.d/CLAIM-446.md)'s test must hold fixed.
 ---
+<!-- inactive-ok-file: NOTE-tmp7aw1i NOTE-tmpq1qj8 NOTE-tmptfhv1 — new; readings filed by the lead's run of 2026-12-08, cited in the note of that date -->
 
 # QUESTION-325: Is persistent avoidance in anxiety maintained by an inflated uncertainty estimate about the avoided states, as Brown, Price and Dombrovski propose, or by a pessimistic evaluation of one's own future avoidance, as Zorowitz, Momennejad and Daw propose, rather than by an inflated threat value?
 
@@ -78,3 +79,21 @@ read, Sridhar, Biagi & Wake (2026), [NOTE-2299](../notes.d/NOTE-2299.md), and Ve
 down-weighting "uncertain threat cues", which is this question's
 uncertainty side in words, but uncertainty is not estimated, so the
 reading does not bear on which rival holds. No status changes.
+
+## Note of 2026-12-08: three of LEAD-047's nearest designs, read
+
+LEAD-047's readings of 2026-12-08 read Korn et al. (2017; LIT-3078,
+NOTE-tmp7aw1i), Pittig & Wong (2021; LIT-3075, NOTE-tmpq1qj8) and
+Vervliet & Indekeu (2015; LIT-3074, NOTE-tmptfhv1). None measures the
+uncertainty estimate about the avoided states or a belief about one's
+own future avoidance, so none bears on which of this question's two
+rivals holds. Each touches the third alternative, an inflated threat
+value, from one side only. In Korn et al. lorazepam reduced caution while
+post-task ratings of the predator's probability did not differ from
+placebo, which tells against the drug effect being a lower probability
+estimate, not against a lower represented cost. In Pittig & Wong an
+incentive or an instruction ended avoidance with threat expectancy still
+high, which an inflated-value account explains by the alternative's
+value. In Vervliet & Indekeu avoidance returned after incomplete
+extinction, which residual threat value explains. Background only; no
+relation written. No status change.

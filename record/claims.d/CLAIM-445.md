@@ -103,6 +103,7 @@ works:
 - governance-of-becoming
 - organizational-origins-of-misalignment
 ---
+<!-- inactive-ok-file: NOTE-tmp7aw1i NOTE-tmpq1qj8 NOTE-tmptfhv1 — new; readings filed by the lead's run of 2026-12-08, cited in the note of that date -->
 <!-- inactive-ok-file: ARG-025 — Proposed; the argument that holds the grades of evidence CLAIM-427 set out, cited for the grading -->
 <!-- inactive-ok-file: CLAIM-614 — filed from the same exchange, Proposed -->
 <!-- inactive-ok-file: CLAIM-624 — filed from the same exchange, Proposed -->
@@ -290,3 +291,15 @@ account of addiction it belongs to is [CLAIM-1566](CLAIM-1566.md).
 ## Note of 2026-12-02: the exchange "Philosophical Discourse on Care Transfer", A9 §14
 
 A9 §14 proposes as new "Successful interventions can create epistemic dependence", which "Distinguishes intervention-generated dependence from dependence arising through expertise alone". The exchange's form of it, that a successful intervention can conceal the evidence of its own necessity, is filed as [CLAIM-1670](CLAIM-1670.md). Its core is held here. This claim's interventions "shift the evidence used to judge its necessity". The exchange's case is a small one: oxygen given by an EMT, retries disabled by an engineer. Its relevance is that the shift needs no regime that maintains itself and no interest in continuing. The concealment can be a by-product of success in one act handed on, and what is owed is the evidence, to a successor. That is the difference between [CLAIM-1670](CLAIM-1670.md) and this claim. A9 did not cite this claim. No status change. The wording of this note is the assistant's (Claude, in this session); adopting it is the owner's call.
+
+## Note of 2026-12-08: LEAD-047's readings of three nearest designs
+
+LEAD-047's readings of 2026-12-08 (Korn et al., NOTE-tmp7aw1i; Pittig &
+Wong, NOTE-tmpq1qj8; Vervliet & Indekeu, NOTE-tmptfhv1) bear on this
+claim only through its individual-level premise CLAIM-446, whose notes of
+that date give each. Pittig & Wong show the mechanism this claim names
+for a person in its plainest form: avoidance left alone kept the threat
+estimate from being revised, and approach obtained by other means let it
+be. None intervenes on the authority of those who judge the regime's
+necessity, so the premise's distinctive part stays untested. Background;
+no relation written. No status change.
