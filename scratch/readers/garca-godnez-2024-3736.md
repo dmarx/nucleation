@@ -318,3 +318,107 @@ Not needed: the work itself was read in full.
 - Went right: Semantic Scholar's openAccessPdf was checked and only
   duplicated the challenged copy, so no further aggregator was tried.
 - Nothing went wrong. No theory held turned out wrong.
+
+## Filing (2026-12-08, brief file-reading v1)
+
+Filed in /home/user/nucleation on claude/read-hurley-batch-2, uncommitted.
+
+FILES CREATED
+record/notes.d/NOTE-tmpibl46.md
+record/theory.d/THEORY-tmp7rpxu.md
+record/arguments.d/ARG-tmpvne69.md
+
+FILES EDITED
+record/literature.d/LIT-3736.md
+record/claims.d/CLAIM-030.md
+record/claims.d/CLAIM-418.md
+record/questions.d/QUESTION-260.md
+record/theory.d/THEORY-2340.md
+record/terms.d/TERM-080.md
+record/theory.d/THEORY-tmpxw75q.md
+record/theory.d/THEORY-tmpkg428.md
+
+What was filed:
+- NOTE-tmpibl46, status Read, history naming the author's-site copy, the
+  ORCID route and the challenged PhilPapers copy.
+- THEORY-tmp7rpxu, Proposed, interpretive, source LIT-3736, `rivals`
+  THEORY-2340, `bears_on` QUESTION-260.
+- ARG-tmpvne69, form source, Rejected: the reading carries CLAIM-030's
+  negative half only; no `corroborates` written.
+- LIT-3736: Deferred to Active (the LIT vocabulary has no "Read"; Read is
+  the NOTE's status), version 2, status_note naming the author's copy and
+  ORCID route, summary and takeaways rewritten.
+- Dated notes appended (no version bumps, no status changes): CLAIM-030
+  (qualification, points to the ARG), CLAIM-418 (parallel part 1,
+  background part 2), QUESTION-260 (candidate partial answer, commitment
+  criterion), THEORY-2340 (critique; note only, as THEORY has no
+  "contests" relation per docs/record.md; the `rivals` edge is on
+  THEORY-tmp7rpxu), TERM-080 (rival filling of sense 2), THEORY-tmpxw75q
+  and THEORY-tmpkg428 (contrasts).
+- No new LITs: Bratman 2022 is held (LIT-3386, Deferred), Bratman 2014
+  (LIT-488), Tuomela 2013 (LIT-tmptdr78), Ritchie 2013 (LIT-479). Tuomela
+  2012 "Group Reasons" and García-Godínez 2020 "What are Institutional
+  Groups?" are treated as mentions (named, not quoted or leaned on).
+  Remote heads were searched only for Tuomela 2012 and stopped
+  unfinished; it was not registered.
+
+Quotes the filing leans on (THEORY, ARG, title):
+- Th1, p. 14: "Institutional agency (i.e. the capacity of institutional
+  groups to act) depends on individual group members' having appropriate
+  we-intentions towards acting according to their corresponding formal
+  roles."
+- Th2, p. 17: "Institutional group members are collectively committed to
+  participating in the performance of their institutional groups'
+  actions."
+- Th3, p. 19: "Institutional actions consist in collective intentional
+  actions performed by institutional group members that act in
+  accordance with determined rules of conduct associated to specific
+  action-types."
+- p. 7: "does not logically emerge from his analysis and reasoning; it
+  simply reiterates what was already presupposed."
+- p. 22: "is unsound—for it in fact requires group agency".
+- p. 12: "simply is an individual intention with an irrational content,
+  viz., the expectation or prediction that those people—whoever they
+  are—conform to R".
+- p. 13: "because we take those rules, policies, etc. as authoritative".
+- p. 16: "mistaking the reason one may have to take on a role with the
+  reason that follows from taking on the role is precisely what motivates
+  Bratman (and others) to think of 'alienated' participants".
+- p. 17: "does not imply that individual members have the belief or desire
+  that they are doing something for the group"; "mechanisms to ensure
+  that people keep acting on their roles".
+- p. 18: "John's intention to rule a trial, for instance, need not be the
+  same as the intention of Louise (the court registrar) to swear in the
+  jury".
+- p. 21: "is not necessary for their contributing to the group action";
+  "cannot be analysed simply as agglomerations of individual actions";
+  "performed by supra-individual agents".
+- p. 15: "are not phenomenological entities"; "this is no reason against
+  thinking of them as genuine agents"; "we-intentions are intentions of
+  individuals, not of supra-individual entities".
+- p. 11, quoting Bratman 2022: 45: "Our shared policy in favor of our
+  conforming to R involves my policy/general intention in favor of our
+  conformity to R."
+
+promote_when met: none. THEORY-2340's (a reading of Bratman 2022 itself)
+is not met by second-hand quotation; said in its note.
+
+Bearings left out: THEORY-625 (Searle; GG does not cite him, background
+only, kept in the NOTE); QUESTION-093 (GG offers none of its four
+candidates; the contrast is recorded on QUESTION-260 and THEORY-tmpkg428).
+No curation entry written; the lead's.
+
+Works quoted that could not be identified: none.
+
+Judgement calls for the lead: the `rivals` edge THEORY-tmp7rpxu to
+THEORY-2340 (they cannot both be right on whether institutional agency
+needs anything beyond planning agency); LIT status Active rather than the
+"Read" the instructions named.
+
+### For the retro (filing)
+- Went right: re-reading each shared entry's tail just before appending
+  (by a small append script) kept other filers' notes intact.
+- Went wrong: a git grep across all remote heads for prior registrations
+  was too slow (over 2 minutes) and was stopped; the local tree search
+  sufficed here, but the brief's "every remote head" check needs a faster
+  recipe (e.g. diff each head against staging for literature.d only).
