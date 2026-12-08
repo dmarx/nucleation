@@ -43,21 +43,20 @@ history:
   date: '2026-10-20'
   note: >-
     Narrowed and promoted, carrying out the promotion audit's decision for
-    THEORY-194 (batch 061, ADR-047 v3). The title moves from "the
-    renormalization-group relevant one" for the 1D and 2D Ising and 2D
-    dimer models to what LIT-873, read in full in NOTE-674, measured on
-    the two 2D models, with the figures checked against the arXiv PDF. The
-    1D filter comparison is among three candidate filters, so it stays in
-    the body. The closing gloss, that which variables a compression keeps
-    is set by what it must stay informative about, is the record's
-    reading and moves to a dated note. The promote_when moves unchanged to
-    QUESTION-232.
+    THEORY-194 (batch 061). The title moves from "the renormalization-group
+    relevant one" for the 1D and 2D Ising and 2D dimer models to what LIT-873,
+    read in full in NOTE-674, measured on the two 2D models, with the figures
+    checked against the arXiv PDF. The 1D filter comparison is among three
+    candidate filters, so it stays in the body. The closing gloss, that which
+    variables a compression keeps is set by what it must stay informative about,
+    is the record's reading and moves to a dated note. The promote_when moves
+    unchanged to QUESTION-232.
 - version: 5
   date: '2026-10-20'
   note: >-
-    Note of 2026-10-20 added: the wider claim this entry's narrowing
-    dropped is now filed as THEORY-789, Proposed, which extends
-    this one (ADR-047 v4). The title and status are unchanged.
+    Note of 2026-10-20 added: the wider claim this entry's narrowing dropped is
+    now filed as THEORY-789, Proposed, which extends this one. The title and
+    status are unchanged.
 - version: 6
   date: '2026-11-11'
   note: >-

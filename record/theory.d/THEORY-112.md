@@ -18,22 +18,20 @@ history:
 - version: 2
   date: '2026-10-29'
   note: >-
-    Narrowed and promoted by the eleventh status review (ADR-057;
-    ADR-047's evidence ruling). Its five sources were each read in full
-    (NOTE-537, NOTE-532, NOTE-543, NOTE-540, NOTE-528). The title now says
-    what alignment removed in each network measured. It drops "most" as a
-    general claim, since Git Re-Basin gives no fraction at 1× width, and
-    it drops the depth clause, which on straight lines after alignment
-    rests on Entezari et al.'s Fig. 7 and on a sufficient width from
-    Ferbach et al., not on a measurement. The old title: Once the
-    architecture's symmetries are factored out, most of the linear barrier
-    between independently trained solutions disappears; the group that
-    matters is the full one, permutations for MLPs and CNNs but for
-    transformers also an orthogonal map on the residual stream, without
-    which a barrier remains; and the barrier left after alignment falls
-    with width and rises with depth. The promote_when, with the depth
-    clause, moves to QUESTION-317, as THEORY-114's did to
-    QUESTION-312.
+    Narrowed and promoted by the eleventh status review (ADR-057; the evidence
+    ruling). Its five sources were each read in full (NOTE-537, NOTE-532,
+    NOTE-543, NOTE-540, NOTE-528). The title now says what alignment removed in
+    each network measured. It drops "most" as a general claim, since Git
+    Re-Basin gives no fraction at 1× width, and it drops the depth clause, which
+    on straight lines after alignment rests on Entezari et al.'s Fig. 7 and on a
+    sufficient width from Ferbach et al., not on a measurement. The old title:
+    Once the architecture's symmetries are factored out, most of the linear
+    barrier between independently trained solutions disappears; the group that
+    matters is the full one, permutations for MLPs and CNNs but for transformers
+    also an orthogonal map on the residual stream, without which a barrier
+    remains; and the barrier left after alignment falls with width and rises
+    with depth. The promote_when, with the depth clause, moves to QUESTION-317,
+    as THEORY-114's did to QUESTION-312.
 - version: 3
   date: '2026-11-11'
   note: >-

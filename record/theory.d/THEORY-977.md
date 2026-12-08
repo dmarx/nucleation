@@ -19,15 +19,14 @@ history:
 - version: 1
   date: '2026-10-26'
   note: >-
-    Filed Active from NOTE-1189, the reading of Elhage et al. (2021) in
-    full. One model in one study, but the title claims no more than the
-    paper reports for it, with the authors' later correction included,
-    and nothing in the record contradicts it (ADR-047 v3). The claims are
-    taken from the text: the composition diagram, the eigenvalue scatter
-    and the term-importance plots are interactive figures the reading did
-    not see. The induction-head mechanism is corroborated in the record by
-    Olsson et al.'s Argument 5 and Scherlis's replication in two-layer
-    attention-only models (NOTE-1173).
+    Filed Active from NOTE-1189, the reading of Elhage et al. (2021) in full.
+    One model in one study, but the title claims no more than the paper reports
+    for it, with the authors' later correction included, and nothing in the
+    record contradicts it. The claims are taken from the text: the composition
+    diagram, the eigenvalue scatter and the term-importance plots are
+    interactive figures the reading did not see. The induction-head mechanism is
+    corroborated in the record by Olsson et al.'s Argument 5 and Scherlis's
+    replication in two-layer attention-only models (NOTE-1173).
 - version: 2
   date: '2026-11-11'
   note: >-

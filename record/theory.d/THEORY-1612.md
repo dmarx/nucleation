@@ -21,19 +21,17 @@ history:
 - version: 2
   date: '2026-11-11'
   note: >-
-    Promoted at the status review's ruling (the owner delegated these
-    rulings): ADR-065 §2, a reported title read in full in NOTE-1310,
-    nothing in the record contradicting it. Narrowed first. The old
-    title read "Youssef and colleagues review two small parent–child
-    studies and three of stress in pregnancy, report that Holocaust
-    survivors had higher FKBP5 methylation and their offspring lower,
-    and call the evidence that trauma-related methylation changes pass
-    from parent to child accumulating but preliminary". The NOTE's body
-    quotes "accumulating evidence" and the weaknesses the authors name,
-    but not "preliminary", and it finds the conclusion warmer than those
-    weaknesses; the title now says only what the NOTE shows. The dropped
-    word was a mis-statement, so it goes to no new entry (ADR-047's
-    routing, kind 3).
+    Promoted at the status review's ruling (the owner delegated these rulings):
+    ADR-065 §2, a reported title read in full in NOTE-1310, nothing in the
+    record contradicting it. Narrowed first. The old title read "Youssef and
+    colleagues review two small parent–child studies and three of stress in
+    pregnancy, report that Holocaust survivors had higher FKBP5 methylation and
+    their offspring lower, and call the evidence that trauma-related methylation
+    changes pass from parent to child accumulating but preliminary". The NOTE's
+    body quotes "accumulating evidence" and the weaknesses the authors name, but
+    not "preliminary", and it finds the conclusion warmer than those weaknesses;
+    the title now says only what the NOTE shows. The dropped word was a
+    mis-statement, so it goes to no new entry (the routing, kind 3).
 tags:
 - psychopathology-and-treatment
 - natural-sciences

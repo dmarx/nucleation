@@ -16,17 +16,16 @@ history:
 - version: 1
   date: '2026-10-19'
   note: >-
-    Split from THEORY-111 and filed Active at the owner's direction,
-    carrying out the promotion audit's decision
-    (record/promotion-audit/decisions/THEORY-111.yaml, batch 016, ADR-047).
-    THEORY-111's promote_when concerns its empirical regularity outside
-    image classification and the step to many-model averages. The formal
-    results held here were read with their proofs checked: LIT-674's
-    Theorem 1 and Lemma 1 in NOTE-512, and LIT-669's Lemma 2 in NOTE-538.
-    The one-line composition that gives the exact one-hidden-layer case is
-    the record's, and is re-derived step by step under ADR-047 v2 (the
-    owner's rule of 2026-10-19). THEORY-111 keeps the empirical regularity
-    and the averaging clause, and extends this one.
+    Split from THEORY-111 and filed Active at the owner's direction, carrying
+    out the promotion audit's decision
+    (record/promotion-audit/decisions/THEORY-111.yaml, batch 016). THEORY-111's
+    promote_when concerns its empirical regularity outside image classification
+    and the step to many-model averages. The formal results held here were read
+    with their proofs checked: LIT-674's Theorem 1 and Lemma 1 in NOTE-512, and
+    LIT-669's Lemma 2 in NOTE-538. The one-line composition that gives the exact
+    one-hidden-layer case is the record's, and is re-derived step by step (the
+    owner's rule of 2026-10-19). THEORY-111 keeps the empirical regularity and
+    the averaging clause, and extends this one.
 - version: 2
   date: '2026-11-11'
   note: >-

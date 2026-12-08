@@ -15,14 +15,13 @@ history:
 - version: 2
   date: '2026-10-20'
   note: >-
-    Narrowed and promoted, carrying out the promotion audit's decision
-    for THEORY-281 (batch 051, ADR-047 v2). The dated note below
-    re-derives the cap, the necessity of the permutation condition for
-    deterministic erasure, its sufficiency under disjoint groups, and
-    the stochastic attainment condition the body states. The title is
-    narrowed to X of finite support, where every entropy is finite.
-    The promote_when's request for an independent derivation is met by
-    the note.
+    Narrowed and promoted, carrying out the promotion audit's decision for
+    THEORY-281 (batch 051). The dated note below re-derives the cap, the
+    necessity of the permutation condition for deterministic erasure, its
+    sufficiency under disjoint groups, and the stochastic attainment condition
+    the body states. The title is narrowed to X of finite support, where every
+    entropy is finite. The promote_when's request for an independent derivation
+    is met by the note.
 - version: 3
   date: '2026-11-15'
   note: note

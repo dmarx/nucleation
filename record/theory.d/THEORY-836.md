@@ -17,11 +17,10 @@ history:
 - version: 1
   date: '2026-10-21'
   note: >-
-    Filed Active from NOTE-1047, which read the article in full. The
-    title states what the measure recorded, alignment between two poles,
-    and not that the outlets were coerced; nothing in the record
-    contradicts it (ADR-047 v3). The bound of the score in [0, 1] and the
-    paper's weighting example were rechecked.
+    Filed Active from NOTE-1047, which read the article in full. The title
+    states what the measure recorded, alignment between two poles, and not that
+    the outlets were coerced; nothing in the record contradicts it. The bound of
+    the score in [0, 1] and the paper's weighting example were rechecked.
 tags:
 - society-and-governance
 - social-science

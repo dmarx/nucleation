@@ -34,16 +34,15 @@ history:
 - version: 3
   date: '2026-10-19'
   note: >-
-    Split at the owner's direction, carrying out the promotion audit's
-    decision (record/promotion-audit/decisions/CLAIM-228.yaml, batch 014,
-    ADR-047). Its derivations (the across-items exclusion of constant
-    kernels, exact fit as a garbling, and deficiency as a finite
-    linear programme) are now CLAIM-381, demonstrated and Active.
-    This claim rests on it. What it keeps is the proposal that
-    fidelity so restated is informative, and its defeat condition is
-    a study (CASE-055). So its warrant is corrected from demonstrated to
-    empirical (ADR-043). The title, body and defeat condition are
-    unchanged, and the status stays Proposed.
+    Split at the owner's direction, carrying out the promotion audit's decision
+    (record/promotion-audit/decisions/CLAIM-228.yaml, batch 014). Its
+    derivations (the across-items exclusion of constant kernels, exact fit as a
+    garbling, and deficiency as a finite linear programme) are now CLAIM-381,
+    demonstrated and Active. This claim rests on it. What it keeps is the
+    proposal that fidelity so restated is informative, and its defeat condition
+    is a study (CASE-055). So its warrant is corrected from demonstrated to
+    empirical (ADR-043). The title, body and defeat condition are unchanged, and
+    the status stays Proposed.
 - version: 4
   date: '2026-10-28'
   note: >-

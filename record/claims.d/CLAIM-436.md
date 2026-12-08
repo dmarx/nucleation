@@ -28,16 +28,14 @@ history:
 - version: 3
   date: '2026-10-29'
   note: >-
-    The ninth status review (ADR-057; ADR-047's ruling that a checked
-    re-derivation meets a request for a proof). Parts 1, 2, 3, 3b and
-    4 re-derived step by step and found correct. Part 3a said "and the
-    ordering is discontinuous at c*", which fails when f takes its
-    least value all along c = c*; it now says when, with an example,
-    checked again by hand. The defeat condition covered only the
-    finite construction and the lexicographic argument; it was: "An
-    error in the finite construction or in the lexicographic argument
-    below, or a misstatement of Debreu's theorem's hypotheses." Status
-    Proposed to Active.
+    The ninth status review (ADR-057; the ruling that a checked re-derivation
+    meets a request for a proof). Parts 1, 2, 3, 3b and 4 re-derived step by
+    step and found correct. Part 3a said "and the ordering is discontinuous at
+    c*", which fails when f takes its least value all along c = c*; it now says
+    when, with an example, checked again by hand. The defeat condition covered
+    only the finite construction and the lexicographic argument; it was: "An
+    error in the finite construction or in the lexicographic argument below, or
+    a misstatement of Debreu's theorem's hypotheses." Status Proposed to Active.
 - version: 4
   date: '2026-10-30'
   note: >-

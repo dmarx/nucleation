@@ -60,6 +60,7 @@ extends:
 bears_on:
 - QUESTION-204
 ---
+<!-- inactive-ok-file: ADR-047 — Superseded; the rule a history item says this entry was promoted or narrowed under, cited as history -->
 <!-- inactive-ok-file: THEORY-787 — Rejected on 2026-10-30; the causal thesis this bears on, cited as rejected -->
 
 # THEORY-1169: Coarse-graining keeps EI only on causal partition

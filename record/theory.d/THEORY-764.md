@@ -16,14 +16,13 @@ history:
 - version: 1
   date: '2026-10-20'
   note: >-
-    Filed from the reading of Rosas et al. (2020) in NOTE-987. The
-    identity is the record's, derived from the paper's Eq. (10a) and
-    Definition 1. The link to dynamical independence uses Barnett and
-    Seth's definition as THEORY-257 states it. Every step is re-derived
-    below. The identity was checked numerically on random three-bit Markov
-    chains with random features (agreement to 10⁻¹⁰). The four examples
-    were computed exactly, and the AR(1) case was also simulated. Filed
-    Active under ADR-047 v2.
+    Filed from the reading of Rosas et al. (2020) in NOTE-987. The identity is
+    the record's, derived from the paper's Eq. (10a) and Definition 1. The link
+    to dynamical independence uses Barnett and Seth's definition as THEORY-257
+    states it. Every step is re-derived below. The identity was checked
+    numerically on random three-bit Markov chains with random features
+    (agreement to 10⁻¹⁰). The four examples were computed exactly, and the AR(1)
+    case was also simulated. Filed Active.
 tags:
 - complex-systems
 - information-theory

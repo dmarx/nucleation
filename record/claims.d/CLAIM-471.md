@@ -48,28 +48,26 @@ history:
 - version: 5
   date: '2026-10-30'
   note: >-
-    Narrowed and promoted at the twenty-fourth status review (ADR-057),
-    at the status review's ruling (the owner delegated these rulings).
-    "establish" becomes "estimate" in the title and in defeater (b), the
-    way out the notes of 2026-10-29 and 2026-10-30 named: no held case
-    checks a measured correspondence against evidence the measurement did
-    not produce, and an estimate needs none. The stronger form is the
-    record's own and is not shown false, so it is filed as CLAIM-510,
-    Proposed, with the old defeater (b) (ADR-047, kind 2). Version 4's
-    title read: 'Physical interconnection can generate effective
-    constraints on joint behaviour; measurement can establish
-    correspondences among local descriptions; and adaptive apparatuses
-    can revise those correspondences; gluing expresses compatibility
-    under specified relations, but neither the relations' physical
-    generation nor their adequacy follows from gluing alone'. Version 4's
-    defeater (b) read: "(b) Correspondence discovery: that the
-    correspondences measurement establishes cannot be checked against
-    anything but their own consistency, so that "establish" is too
-    strong." CLAIM-480, LIT-1659, LIT-016, THEORY-299 and TERM-093 are
-    Active, no objection is filed, and nothing meets (a), (b) as narrowed
-    or (c): Singer's angles are identifiable from the offsets up to one
-    global phase on a connected graph (NOTE-1224), and THEORY-1088 is one
-    constructed model, not every apparatus.
+    Narrowed and promoted at the twenty-fourth status review (ADR-057), at the
+    status review's ruling (the owner delegated these rulings). "establish"
+    becomes "estimate" in the title and in defeater (b), the way out the notes
+    of 2026-10-29 and 2026-10-30 named: no held case checks a measured
+    correspondence against evidence the measurement did not produce, and an
+    estimate needs none. The stronger form is the record's own and is not shown
+    false, so it is filed as CLAIM-510, Proposed, with the old defeater (b).
+    Version 4's title read: 'Physical interconnection can generate effective
+    constraints on joint behaviour; measurement can establish correspondences
+    among local descriptions; and adaptive apparatuses can revise those
+    correspondences; gluing expresses compatibility under specified relations,
+    but neither the relations' physical generation nor their adequacy follows
+    from gluing alone'. Version 4's defeater (b) read: "(b) Correspondence
+    discovery: that the correspondences measurement establishes cannot be
+    checked against anything but their own consistency, so that "establish" is
+    too strong." CLAIM-480, LIT-1659, LIT-016, THEORY-299 and TERM-093 are
+    Active, no objection is filed, and nothing meets (a), (b) as narrowed or
+    (c): Singer's angles are identifiable from the offsets up to one global
+    phase on a connected graph (NOTE-1224), and THEORY-1088 is one constructed
+    model, not every apparatus.
 role: thesis
 warrant: interpretive
 defeated_if: >-

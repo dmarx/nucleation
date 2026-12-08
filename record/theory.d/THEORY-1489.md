@@ -16,24 +16,21 @@ history:
 - version: 2
   date: '2026-11-06'
   note: >-
-    Narrowed and promoted at the status review's ruling (the owner
-    delegated these rulings); ADR-065, ADR-047: NOTE-1672 reads the
-    article in full. The title read 'Underwood, Silbernagle,
-    Nishimoto and Uyehara report that Hawai'i's endangered Coot,
-    Stilt and Gallinule held stable or rising numbers from 1986 to
-    2007 where invasive plants, predators and water levels are
-    actively managed, and hold that without perpetual management of
-    those wetlands the birds would decline'; the trends it reported
-    are statewide, not for managed wetlands alone, and it dropped
-    the authors' 'likely' (kind 3, note only). Whether the birds
-    would decline without management, the thesis the authors assert,
-    moves to THEORY-1540, which extends this entry and keeps the
-    old condition word for word: 'Monitoring of a Hawaiian wetland
-    where active management of invasive plants, predators and water
-    levels stops records the endangered waterbirds' numbers or
-    reproductive success falling, compared with wetlands where
-    management continues, so that their stability is shown to depend
-    on the management continuing.'
+    Narrowed and promoted at the status review's ruling (the owner delegated
+    these rulings); ADR-065: NOTE-1672 reads the article in full. The title read
+    'Underwood, Silbernagle, Nishimoto and Uyehara report that Hawai'i's
+    endangered Coot, Stilt and Gallinule held stable or rising numbers from 1986
+    to 2007 where invasive plants, predators and water levels are actively
+    managed, and hold that without perpetual management of those wetlands the
+    birds would decline'; the trends it reported are statewide, not for managed
+    wetlands alone, and it dropped the authors' 'likely' (kind 3, note only).
+    Whether the birds would decline without management, the thesis the authors
+    assert, moves to THEORY-1540, which extends this entry and keeps the old
+    condition word for word: 'Monitoring of a Hawaiian wetland where active
+    management of invasive plants, predators and water levels stops records the
+    endangered waterbirds' numbers or reproductive success falling, compared
+    with wetlands where management continues, so that their stability is shown
+    to depend on the management continuing.'
 - version: 3
   date: '2026-11-11'
   note: >-

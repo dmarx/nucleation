@@ -38,13 +38,6 @@ history:
     disposition to be corrected in the ability sense (sense 1), the
     corrective capacity of A's review. The claim, its title and its
     status are unchanged; a dated note says what holds it back.
-- version: 6
-  date: '2026-11-23'
-  note: >-
-    Joins the work governance-of-possibility (ADR-144) at its
-    membership pass of 2026-11-23, under ADR-104's rule: the revised
-    manuscript in scratch/manuscripts/governance-of-possibility/ states
-    its proposition or uses it as a step, in §4.1, §13.3. No other change.
 - version: 9
   date: '2026-12-07'
   note: status

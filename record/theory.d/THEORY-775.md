@@ -17,14 +17,13 @@ history:
 - version: 1
   date: '2026-10-20'
   note: >-
-    Filed Active from NOTE-1015. The KL identity (Eqs. 26–37) and the
-    necessary condition VᵀV = WᵀĊW (Eq. 42, Appendix A) are the paper's,
-    re-derived below with two slips corrected: the constant the paper
-    cancels in Eq. 35, and the sign of the reconstruction error in Eq. 41.
-    The optimum of the linear objective (Steps 4–6) is the record's; the
-    paper does not derive it. Every step is re-derived and checked
-    numerically (scratchpad script sfa_vi_check.py, reported below), which
-    meets the condition for Active under ADR-047 v2.
+    Filed Active from NOTE-1015. The KL identity (Eqs. 26–37) and the necessary
+    condition VᵀV = WᵀĊW (Eq. 42, Appendix A) are the paper's, re-derived below
+    with two slips corrected: the constant the paper cancels in Eq. 35, and the
+    sign of the reconstruction error in Eq. 41. The optimum of the linear
+    objective (Steps 4–6) is the record's; the paper does not derive it. Every
+    step is re-derived and checked numerically (scratchpad script
+    sfa_vi_check.py, reported below), which meets the condition for Active.
 tags:
 - representation-learning
 - probabilistic-modeling

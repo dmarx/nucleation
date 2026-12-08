@@ -24,12 +24,11 @@ history:
 - version: 1
   date: '2026-10-21'
   note: >-
-    Filed Proposed from NOTE-1053. The wide form of the authors'
-    conclusion ("regulatory independence is beneficial when policymakers
-    favor consumers but may be detrimental if they favor the industry"),
-    which the narrowed laboratory result THEORY-856 supports and does
-    not establish; routed under ADR-047 v4 as a generalization the source
-    asserts.
+    Filed Proposed from NOTE-1053. The wide form of the authors' conclusion
+    ("regulatory independence is beneficial when policymakers favor consumers
+    but may be detrimental if they favor the industry"), which the narrowed
+    laboratory result THEORY-856 supports and does not establish; routed as a
+    generalization the source asserts.
 - version: 2
   date: '2026-12-07'
   note: status

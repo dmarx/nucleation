@@ -17,31 +17,27 @@ history:
 - version: 2
   date: '2026-10-30'
   note: >-
-    Narrowed and promoted by the twenty-second status review, at the
-    status review's ruling (the owner delegated these rulings;
-    ADR-065; ADR-047 kind 2): NOTE-1341 read the paper in full, and
-    the title now reports Tables 2a, 4 and 5 and says that the top
-    correlation is partly by construction. Its last clause, the
-    record's reading that the explanation is far more coherent with
-    the score than either is with human judgement, moves to
-    CLAIM-507, Proposed, grounded in this entry, without "far":
-    converted to one scale under normality, Kendall τ of 0.39 to 0.47
-    is Pearson of about 0.58 to 0.67, against the heads' 0.73 to 0.82.
-    The old title: "A translation metric that predicts a sentence
-    score and token-level error spans from one shared encoder reaches
-    segment-level agreement with expert MQM annotation of Kendall τ
-    about 0.4 and span F1 under 0.33, the best among open metrics and
-    GPT-4 prompting at the time, while its score and its own spans
-    agree with each other at Pearson 0.73 to 0.92, so the explanation
-    it gives is far more coherent with its score than either is with
-    the human judgement" The old promote_when: "A held-out evaluation,
-    on expert MQM from a domain and year the metric was not trained
-    near, that reports for the same segments both the agreement
-    between the metric's score and its own error spans and the
-    agreement of each with the human annotation, and finds the first
-    reliably larger than the second; or one that finds them
-    comparable. Further correlations with humans alone do not settle
-    it, since the claim is about the gap."
+    Narrowed and promoted by the twenty-second status review, at the status
+    review's ruling (the owner delegated these rulings; ADR-065): NOTE-1341 read
+    the paper in full, and the title now reports Tables 2a, 4 and 5 and says
+    that the top correlation is partly by construction. Its last clause, the
+    record's reading that the explanation is far more coherent with the score
+    than either is with human judgement, moves to CLAIM-507, Proposed, grounded
+    in this entry, without "far": converted to one scale under normality,
+    Kendall τ of 0.39 to 0.47 is Pearson of about 0.58 to 0.67, against the
+    heads' 0.73 to 0.82. The old title: "A translation metric that predicts a
+    sentence score and token-level error spans from one shared encoder reaches
+    segment-level agreement with expert MQM annotation of Kendall τ about 0.4
+    and span F1 under 0.33, the best among open metrics and GPT-4 prompting at
+    the time, while its score and its own spans agree with each other at Pearson
+    0.73 to 0.92, so the explanation it gives is far more coherent with its
+    score than either is with the human judgement" The old promote_when: "A
+    held-out evaluation, on expert MQM from a domain and year the metric was not
+    trained near, that reports for the same segments both the agreement between
+    the metric's score and its own error spans and the agreement of each with
+    the human annotation, and finds the first reliably larger than the second;
+    or one that finds them comparable. Further correlations with humans alone do
+    not settle it, since the claim is about the gap."
 tags:
 - translation
 date: '2026-10-29'

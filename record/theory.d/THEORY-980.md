@@ -18,13 +18,12 @@ history:
 - version: 1
   date: '2026-10-26'
   note: >-
-    Filed Active from NOTE-1167, the reading of Wang et al. (2022) in
-    full. One study, but the title claims no more than it measured, its
-    design is interventional throughout, and nothing in the record
-    contradicts it (ADR-047 v3); Makelov et al.'s finding of a faithful
-    S-inhibition → name mover direction (LIT-968) agrees with one link of
-    it. The dropout explanation of the backups is the Proposed
-    THEORY-995.
+    Filed Active from NOTE-1167, the reading of Wang et al. (2022) in full. One
+    study, but the title claims no more than it measured, its design is
+    interventional throughout, and nothing in the record contradicts it; Makelov
+    et al.'s finding of a faithful S-inhibition → name mover direction (LIT-968)
+    agrees with one link of it. The dropout explanation of the backups is the
+    Proposed THEORY-995.
 - version: 2
   date: '2026-11-11'
   note: >-

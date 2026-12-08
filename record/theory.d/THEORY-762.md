@@ -17,16 +17,15 @@ history:
 - version: 1
   date: '2026-10-20'
   note: >-
-    Filed Active from NOTE-986. Nadler, Lafon, Coifman and Kevrekidis
-    propose the slow eigenfunctions of the Langevin generator, which the
-    α = 1/2 diffusion map estimates, as reaction coordinates for the coarse
-    long-time dynamics, and they do not say in what sense such a
-    coordinate is closed. The statement and its proof are the record's,
-    written out step by step below. The proof uses only Itô's formula,
-    Lévy's characterization of Brownian motion and the Markov property of
-    solutions unique in law, all standard theorems. That meets the
-    condition for Active under ADR-047 v2. The 2D Ornstein–Uhlenbeck check
-    was run in the scratchpad.
+    Filed Active from NOTE-986. Nadler, Lafon, Coifman and Kevrekidis propose
+    the slow eigenfunctions of the Langevin generator, which the α = 1/2
+    diffusion map estimates, as reaction coordinates for the coarse long-time
+    dynamics, and they do not say in what sense such a coordinate is closed. The
+    statement and its proof are the record's, written out step by step below.
+    The proof uses only Itô's formula, Lévy's characterization of Brownian
+    motion and the Markov property of solutions unique in law, all standard
+    theorems. That meets the condition for Active. The 2D Ornstein–Uhlenbeck
+    check was run in the scratchpad.
 tags:
 - mathematics
 - probabilistic-modeling

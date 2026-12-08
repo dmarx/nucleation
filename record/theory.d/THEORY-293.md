@@ -16,23 +16,22 @@ history:
 - version: 2
   date: '2026-10-19'
   note: >-
-    Narrowed and promoted at the owner's direction, carrying out the
-    promotion audit's decision for THEORY-293 (batch 036, ADR-047 v2 and
-    v3). Theorem 4.3 was re-derived by an exchange argument, in the dated
-    note below. The title now says the facts are learned in full only once
-    capacity exceeds the threshold by their total entropy, as the theorem
-    states, and that the Pythia models show a threshold, not the same
-    threshold: that the networks' thresholds are the optimal learner's
-    rests on one exponent with no interval (NOTE-796). The data are named
-    rather than called such mixtures, since web text is not shown to be
-    orthogonal to the biographies. The former promote_when, the test of
-    that link, moves to QUESTION-176.
+    Narrowed and promoted at the owner's direction, carrying out the promotion
+    audit's decision for THEORY-293 (batch 036). Theorem 4.3 was re-derived by
+    an exchange argument, in the dated note below. The title now says the facts
+    are learned in full only once capacity exceeds the threshold by their total
+    entropy, as the theorem states, and that the Pythia models show a threshold,
+    not the same threshold: that the networks' thresholds are the optimal
+    learner's rests on one exponent with no interval (NOTE-796). The data are
+    named rather than called such mixtures, since web text is not shown to be
+    orthogonal to the biographies. The former promote_when, the test of that
+    link, moves to QUESTION-176.
 - version: 3
   date: '2026-10-20'
   note: >-
-    The narrowing-loss sweep (batch 070, ADR-047 v4) filed THEORY-809,
-    Proposed, to carry what the narrowing dropped. This entry's status,
-    title and claims are unchanged; a dated note says what moved.
+    The narrowing-loss sweep (batch 070) filed THEORY-809, Proposed, to carry
+    what the narrowing dropped. This entry's status, title and claims are
+    unchanged; a dated note says what moved.
 - version: 4
   date: '2026-11-11'
   note: >-

@@ -19,22 +19,8 @@ history:
 - version: 2
   date: '2026-10-30'
   note: >-
-    Narrowed and promoted to Active at the status review's ruling (the
-    owner delegated these rulings), under ADR-065 §5 and §3 and ADR-047's
-    "Where a narrowing's dropped claims go". A second checker (the
-    twenty-fourth status review) followed Theorems 2.1.2 and 2.5.1 and the
-    containment half of Theorem 2.4.24, and checked them by script with
-    controls; the steps are in the note of 2026-10-30. The last clause
-    needs only chain transitivity along the polytope's edges, not the
-    conjugation step. The conjugation serves the converse, that every
-    asymptotically stable sink chain component contains an MCC, which the
-    title does not assert. That converse, which the source asserts, is kept
-    as THEORY-1233, Proposed, which extends this entry and inherits the
-    promote_when (ADR-047, kind 1). The title was narrowed for precision:
-    the limit chain also moves out of transient profiles, so it is not
-    only chains confined to the sinks. The body's "Only the converse is
-    proved" is corrected, since the converse is the half not proved. The
-    old title: The α-Rank chain over pure strategy profiles, built from Fermi-imitation fixation probabilities in finite populations with rare mutation, has a unique stationary distribution at every finite ranking intensity; as the intensity grows without bound its transitions become those of Markov chains confined to the sink strongly connected components of the game's weakly-better-response graph, each of which lies inside a single chain component of the replicator flow. The old promote_when: A checked re-derivation recorded in this file of Theorems 2.1.2 and 2.5.1, which the reading made (NOTE-1156), together with a complete proof of Theorem 2.4.24's conjugation step (the volume-preserving transformation of the interior replicator flow), from the paper's sources or another, read and checked. It is refuted by a finite game in which some asymptotically stable sink chain component of the replicator flow contains no sink strongly connected component of the weakly better-response graph, or by one MCC meeting two chain components. The title says nothing about the limit of the stationary distribution as α grows, nor about invariance to copies. Results on those neither promote nor refute it.
+    Narrowed and promoted to Active at the status review's ruling (the owner delegated these rulings), under ADR-065 §5 and §3 and the "Where a narrowing's dropped claims go". A second checker (the twenty-fourth status review) followed Theorems 2.1.2 and 2.5.1 and the containment half of Theorem 2.4.24, and checked them by script with controls; the steps are in the note of 2026-10-30. The last clause needs only chain transitivity along the polytope's edges, not the conjugation step. The conjugation serves the converse, that every asymptotically stable sink chain component contains an MCC, which the title does not assert. That converse, which the source asserts, is kept as THEORY-1233, Proposed, which extends this entry and inherits the promote_when. The title was narrowed for precision: the limit chain also moves out of transient profiles, so it is not only chains confined to the sinks. The body's "Only the converse is proved" is corrected, since the converse is the half not proved. The old title: The α-Rank chain over pure strategy profiles, built from Fermi-imitation fixation probabilities in finite populations with rare mutation, has a unique stationary distribution at every finite
+    ranking intensity; as the intensity grows without bound its transitions become those of Markov chains confined to the sink strongly connected components of the game's weakly-better-response graph, each of which lies inside a single chain component of the replicator flow. The old promote_when: A checked re-derivation recorded in this file of Theorems 2.1.2 and 2.5.1, which the reading made (NOTE-1156), together with a complete proof of Theorem 2.4.24's conjugation step (the volume-preserving transformation of the interior replicator flow), from the paper's sources or another, read and checked. It is refuted by a finite game in which some asymptotically stable sink chain component of the replicator flow contains no sink strongly connected component of the weakly better-response graph, or by one MCC meeting two chain components. The title says nothing about the limit of the stationary distribution as α grows, nor about invariance to copies. Results on those neither promote nor refute it.
 - version: 3
   date: '2026-11-11'
   note: >-

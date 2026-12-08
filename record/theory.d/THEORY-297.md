@@ -17,17 +17,17 @@ history:
   note: >-
     Narrowed and promoted from Proposed to Active at the owner's direction,
     carrying out the promotion audit's decision
-    (record/promotion-audit/decisions/THEORY-297.yaml, batch 007, ADR-047).
-    The promote_when's first clause asked for an independent statement and
-    proof of Theorem 5.1 and of eigenspace preservation. The record does
-    not hold a second source. The owner ruled on 2026-10-19 that a checked
-    step-by-step re-derivation recorded in the decision file meets such a
-    clause, and the three statements were re-derived there by change of
-    variables and the metric naturality of the Laplacian. The note of
-    2026-10-19 below gives them. "Equivalent" now carries "up to null sets",
-    which a merely measurable bijection needs. The clause on truncation and
-    near-isometries, which the THEORY already disclaimed, moves unchanged to
-    QUESTION-138, and the promote_when is removed.
+    (record/promotion-audit/decisions/THEORY-297.yaml, batch 007). The
+    promote_when's first clause asked for an independent statement and proof of
+    Theorem 5.1 and of eigenspace preservation. The record does not hold a
+    second source. The owner ruled on 2026-10-19 that a checked step-by-step
+    re-derivation recorded in the decision file meets such a clause, and the
+    three statements were re-derived there by change of variables and the metric
+    naturality of the Laplacian. The note of 2026-10-19 below gives them.
+    "Equivalent" now carries "up to null sets", which a merely measurable
+    bijection needs. The clause on truncation and near-isometries, which the
+    THEORY already disclaimed, moves unchanged to QUESTION-138, and the
+    promote_when is removed.
 - version: 3
   date: '2026-11-11'
   note: >-

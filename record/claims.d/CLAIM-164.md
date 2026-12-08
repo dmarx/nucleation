@@ -24,12 +24,12 @@ history:
   date: '2026-10-19'
   note: >-
     Note added, carrying out the promotion audit's decision
-    (record/promotion-audit/decisions/CLAIM-164.yaml, batch 015, ADR-047).
-    THEORY-084, one of this claim's grounds, was split after the note of
-    2026-10-12 described it whole. Its spectral identity is now CLAIM-377,
-    Active; the block inheritance and the threshold stay in THEORY-084,
-    Proposed. The new note says which part is established and what it
-    gives this claim. Grounds and status are unchanged.
+    (record/promotion-audit/decisions/CLAIM-164.yaml, batch 015). THEORY-084,
+    one of this claim's grounds, was split after the note of 2026-10-12
+    described it whole. Its spectral identity is now CLAIM-377, Active; the
+    block inheritance and the threshold stay in THEORY-084, Proposed. The new
+    note says which part is established and what it gives this claim. Grounds
+    and status are unchanged.
 - version: 5
   date: '2026-11-11'
   note: >-

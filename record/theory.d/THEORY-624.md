@@ -17,34 +17,31 @@ history:
 - version: 2
   date: '2026-10-30'
   note: >-
-    Narrowed and promoted by the twenty-fourth status review, at the
-    status review's ruling (the owner delegated these rulings; ADR-065).
-    The title now reports what the paper does and argues, read in full
-    in NOTE-705, and keeps its hedge on the speed prior, which the old
-    title dropped (ADR-047 kind 3; see the note of 2026-10-30). Nothing
-    in the record contradicts the report; Kenton et al. (THEORY-527)
-    dispute it as a criterion of agency, not as a description of the
-    paper. What the condition asked beyond the title, that the
-    comparison be a criterion of agency on real systems, moves to
-    THEORY-1236, Proposed, which extends this entry and keeps the
-    condition word for word (ADR-065 §3), and the rivals edges move with
-    it. The old title: "Whether an identified system is an agent or a
-    device can be cast as Bayesian model comparison between descriptions
-    of the function it optimises and descriptions of its input-output
-    mapping, so the verdict is relative to the observer's prior; on toy
-    gridworld trajectories goal-seeking comes out agent-like and
-    wall-following device-like, and some priors make everything look
-    like an agent". The old promote_when: "The comparison run on systems
-    other than seven gridworld trajectories, with the prior fixed before
-    the data and justified independently of the verdicts it gives:
-    robots, animals or deployed models whose agency is not in dispute
-    and devices whose agency is, with the posterior separating them and
-    staying stable across reasonable priors. It is refuted as a
-    criterion of agency if every reasonable prior can be matched by
-    another that reverses the verdicts on the same behaviour, or if
-    accidentally optimal devices come out as agents where an
-    interventional test says they are not. Further toy trajectories, or
-    the formalism's coherence, cannot settle it."
+    Narrowed and promoted by the twenty-fourth status review, at the status
+    review's ruling (the owner delegated these rulings; ADR-065). The title now
+    reports what the paper does and argues, read in full in NOTE-705, and keeps
+    its hedge on the speed prior, which the old title dropped (see the note of
+    2026-10-30). Nothing in the record contradicts the report; Kenton et al.
+    (THEORY-527) dispute it as a criterion of agency, not as a description of
+    the paper. What the condition asked beyond the title, that the comparison be
+    a criterion of agency on real systems, moves to THEORY-1236, Proposed, which
+    extends this entry and keeps the condition word for word (ADR-065 §3), and
+    the rivals edges move with it. The old title: "Whether an identified system
+    is an agent or a device can be cast as Bayesian model comparison between
+    descriptions of the function it optimises and descriptions of its
+    input-output mapping, so the verdict is relative to the observer's prior; on
+    toy gridworld trajectories goal-seeking comes out agent-like and
+    wall-following device-like, and some priors make everything look like an
+    agent". The old promote_when: "The comparison run on systems other than
+    seven gridworld trajectories, with the prior fixed before the data and
+    justified independently of the verdicts it gives: robots, animals or
+    deployed models whose agency is not in dispute and devices whose agency is,
+    with the posterior separating them and staying stable across reasonable
+    priors. It is refuted as a criterion of agency if every reasonable prior can
+    be matched by another that reverses the verdicts on the same behaviour, or
+    if accidentally optimal devices come out as agents where an interventional
+    test says they are not. Further toy trajectories, or the formalism's
+    coherence, cannot settle it."
 - version: 3
   date: '2026-11-11'
   note: >-

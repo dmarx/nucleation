@@ -25,16 +25,14 @@ history:
 - version: 2
   date: '2026-10-19'
   note: >-
-    Split at the owner's direction, carrying out the promotion audit's
-    decision (record/promotion-audit/decisions/THEORY-325.yaml, batch 006,
-    ADR-047). The deterministic half, necessity of non-normality under
-    uniform stability (eq. 12) and the switched examples, is now
-    THEORY-724, Active. The case stable at every instant, which the
-    paper asserts without showing, is CLAIM-376, the record's own
-    construction. The title is narrowed to the stochastic half, which this
-    THEORY keeps and which extends the new one. The promote_when's
-    condition on the stochastic half is unchanged; the status stays
-    Proposed.
+    Split at the owner's direction, carrying out the promotion audit's decision
+    (record/promotion-audit/decisions/THEORY-325.yaml, batch 006). The
+    deterministic half, necessity of non-normality under uniform stability (eq.
+    12) and the switched examples, is now THEORY-724, Active. The case stable at
+    every instant, which the paper asserts without showing, is CLAIM-376, the
+    record's own construction. The title is narrowed to the stochastic half,
+    which this THEORY keeps and which extends the new one. The promote_when's
+    condition on the stochastic half is unchanged; the status stays Proposed.
 - version: 3
   date: '2026-11-11'
   note: >-

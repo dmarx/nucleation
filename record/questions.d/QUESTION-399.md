@@ -8,16 +8,7 @@ version: 2
 history:
 - version: 2
   date: '2026-11-11'
-  note: >-
-    At the completion of the readiness split (ADR-088,
-    2026-11-11): transient-support is now its first line, in place
-    of realizability: it asks when a partial organization becomes a
-    self-maintaining nucleus, the companion of QUESTION-398 in the
-    withdrawal inquiry, and the round-six count found it, with the
-    claims that bear on it, closed off from the rest of
-    realizability; it no longer carries realizability, which no
-    relation to a realizability-first entry supplies (ADR-085). No
-    other change.
+  note: metadata
 tags:
 - complex-systems
 - natural-sciences

@@ -47,13 +47,6 @@ history:
     (LIT-1830), with its citation corrected; Edmondson 1996
     registered, Unfetched; the RefraMED monograph read
     (NOTE-1421). The claim is unchanged.
-- version: 7
-  date: '2026-11-23'
-  note: >-
-    Joins the work governance-of-possibility (ADR-144) at its
-    membership pass of 2026-11-23, under ADR-104's rule: the revised
-    manuscript in scratch/manuscripts/governance-of-possibility/ states
-    its proposition or uses it as a step, in §10.1. No other change.
 - version: 8
   date: '2026-11-25'
   note: metadata

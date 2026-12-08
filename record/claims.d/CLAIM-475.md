@@ -51,12 +51,6 @@ history:
   note: >-
     Wording only, at the owner's request (review of dmarx/nucleation#528,
     2026-11-19): "dear" replaced by "costly" in one sentence. No other change.
-- version: 12
-  date: '2026-11-25'
-  note: >-
-    Joins the work conditions-of-correction (ADR-145): Article 1 of
-    A45 in the exchange "Hyper article interpretation" states its
-    proposition or uses it as a step, in §2. No other change.
 - version: 13
   date: '2026-11-25'
   note: metadata

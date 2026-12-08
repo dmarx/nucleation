@@ -16,20 +16,18 @@ history:
 - version: 2
   date: '2026-10-29'
   note: >-
-    Promoted by the thirteenth status review (ADR-057; ADR-047's
-    evidence ruling, read in full in NOTE-1136). Narrowed to the paper's
-    simulations, read from text and captions; the code was not run and
-    no data were fitted. The old title: In a Markov decision process, an
-    agent that evaluates actions as if it will fail to avoid danger at
-    later steps, while in fact choosing optimally at each step, spreads
-    threat value to states far from the danger and avoids early and
-    widely, which reproduces qualitatively exaggerated threat appraisal,
-    fear generalization and several laboratory findings associated with
-    anxiety. The promote_when moves unchanged to QUESTION-325, as
-    THEORY-285's did to QUESTION-303. CLAIM-446 no longer lists this
-    reading in grounds, and its converse supports is removed (ADR-058):
-    it is a rival account that its test must exclude. The claim's body
-    still cites it.
+    Promoted by the thirteenth status review (ADR-057; the evidence ruling, read
+    in full in NOTE-1136). Narrowed to the paper's simulations, read from text
+    and captions; the code was not run and no data were fitted. The old title:
+    In a Markov decision process, an agent that evaluates actions as if it will
+    fail to avoid danger at later steps, while in fact choosing optimally at
+    each step, spreads threat value to states far from the danger and avoids
+    early and widely, which reproduces qualitatively exaggerated threat
+    appraisal, fear generalization and several laboratory findings associated
+    with anxiety. The promote_when moves unchanged to QUESTION-325, as
+    THEORY-285's did to QUESTION-303. CLAIM-446 no longer lists this reading in
+    grounds, and its converse supports is removed (ADR-058): it is a rival
+    account that its test must exclude. The claim's body still cites it.
 tags:
 - psychopathology-and-treatment
 - learning-and-conditioning

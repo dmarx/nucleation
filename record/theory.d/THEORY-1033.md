@@ -18,11 +18,10 @@ history:
 - version: 1
   date: '2026-10-27'
   note: >-
-    Filed Active from NOTE-1200, the reading of Geva et al. (2021)
-    in full. One study, but the title claims only what it measured in
-    the one model studied, and nothing in the record contradicts the
-    measurements (ADR-047 v3). The general reading of feed-forward layers
-    as key–value memories is the Proposed THEORY-1030.
+    Filed Active from NOTE-1200, the reading of Geva et al. (2021) in full. One
+    study, but the title claims only what it measured in the one model studied,
+    and nothing in the record contradicts the measurements. The general reading
+    of feed-forward layers as key–value memories is the Proposed THEORY-1030.
 tags:
 - representation-learning
 date: '2026-10-27'

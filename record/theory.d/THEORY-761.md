@@ -16,12 +16,11 @@ history:
 - version: 1
   date: '2026-10-20'
   note: >-
-    Filed Active from NOTE-983. The result is Rahaman et al.'s
-    Lemma 1 and Theorem 1, with Lemma 2 from Diaz, Le and Robins. It is
-    narrowed here to compact support, with O for the paper's Θ and the
-    non-uniform constant stated. Every step is re-derived below, which
-    meets the condition for Active under ADR-047 v2. A numerical check
-    is reported with it.
+    Filed Active from NOTE-983. The result is Rahaman et al.'s Lemma 1 and
+    Theorem 1, with Lemma 2 from Diaz, Le and Robins. It is narrowed here to
+    compact support, with O for the paper's Θ and the non-uniform constant
+    stated. Every step is re-derived below, which meets the condition for
+    Active. A numerical check is reported with it.
 - version: 2
   date: '2026-11-14'
   note: >-

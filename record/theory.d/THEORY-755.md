@@ -16,12 +16,11 @@ history:
 - version: 1
   date: '2026-10-20'
   note: >-
-    Filed Active from NOTE-979. The condition is the paper's
-    (1.10)–(1.11), the spectral inclusion its Theorem 2.1 (cited there from
-    Stadler and Tinhofer). Both are re-derived below step by step, which
-    meets the condition for Active under ADR-047 v2. The example that the
-    blocks may interact strongly, and the identification with THEORY-733,
-    are the record's.
+    Filed Active from NOTE-979. The condition is the paper's (1.10)–(1.11), the
+    spectral inclusion its Theorem 2.1 (cited there from Stadler and Tinhofer).
+    Both are re-derived below step by step, which meets the condition for
+    Active. The example that the blocks may interact strongly, and the
+    identification with THEORY-733, are the record's.
 - version: 2
   date: '2026-10-20'
   note: >-

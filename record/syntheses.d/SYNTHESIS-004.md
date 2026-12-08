@@ -16,7 +16,7 @@ history:
 - version: 1
   date: '2026-11-07'
   note: >-
-    Moved from CLAIM-610 (version 2) into the SYNTHESIS scheme, as ADR-076's demonstration. Its integrating claim, route, defeater and body are carried over unchanged; the claim's own history is kept on CLAIM-610, now Superseded by this entry.
+    Moved from CLAIM-610 (version 2) into the SYNTHESIS scheme, as the demonstration. Its integrating claim, route, defeater and body are carried over unchanged; the claim's own history is kept on CLAIM-610, now Superseded by this entry.
 - version: 2
   date: '2026-11-07'
   note: >-
@@ -27,9 +27,9 @@ history:
 - version: 3
   date: '2026-11-07'
   note: >-
-    CLAIM-474 moved into the SYNTHESIS scheme as SYNTHESIS-006 (ADR-077),
-    so its integrates, premises and defeated_if now name the synthesis. The
-    body's citations of CLAIM-474 are left as they were. No other change.
+    CLAIM-474 moved into the SYNTHESIS scheme as SYNTHESIS-006, so its
+    integrates, premises and defeated_if now name the synthesis. The body's
+    citations of CLAIM-474 are left as they were. No other change.
 - version: 4
   date: '2026-11-08'
   note: >-

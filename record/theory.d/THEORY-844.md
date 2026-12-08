@@ -19,13 +19,12 @@ history:
 - version: 1
   date: '2026-10-21'
   note: >-
-    Filed Active from NOTE-1034. The characterization is Bergemann and
-    Morris's Proposition 1 (proved in their 2016 paper, stated in the
-    survey), the example their §3.1 (Kamenica and Gentzkow's). Both
-    directions of Proposition 1, the example and its informed-receiver
-    extension were re-derived below, and the two-firm case solved by
-    linear programming, which meets the condition for Active under
-    ADR-047 v2.
+    Filed Active from NOTE-1034. The characterization is Bergemann and Morris's
+    Proposition 1 (proved in their 2016 paper, stated in the survey), the
+    example their §3.1 (Kamenica and Gentzkow's). Both directions of Proposition
+    1, the example and its informed-receiver extension were re-derived below,
+    and the two-firm case solved by linear programming, which meets the
+    condition for Active.
 tags:
 - game-theory
 - information-theory

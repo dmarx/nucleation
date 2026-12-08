@@ -52,6 +52,7 @@ summary: >-
 bears_on:
 - QUESTION-150
 ---
+<!-- inactive-ok-file: ADR-047 — Superseded; the rule a history item says this entry was promoted or narrowed under, cited as history -->
 <!-- inactive-ok-file: THEORY-196 — Proposed; the account this was split from and that extends it, cited as open -->
 
 # THEORY-734: Hyperbolic trees need many bits of precision

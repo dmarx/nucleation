@@ -20,34 +20,32 @@ history:
 - version: 2
   date: '2026-11-06'
   note: >-
-    Narrowed and promoted by the thirtieth status review, at the status
-    review's ruling (the owner delegated these rulings; ADR-065; ADR-047's
-    evidence ruling), the book's chapter 12 and pp. 68, 72 and 77 having been
-    read in full and every quotation checked (NOTE-1532, now Read). Narrowed
-    to what Juarrero holds, with her hedges ("typically", "usually") and her
-    attributions restored: the convergence clause is Allen, O'Neill and
-    Hoekstra's (p. 189), the invisible component and the tumour Allen and
-    Starr's (pp. 185, 190). The old title: In hierarchically organized
-    systems, levels are demarcated by sharp discontinuities in characteristic
-    process and relaxation rates, the embedding level being slower than its
-    components, and a level controls another by constraint only while their
-    rates stay separated: when the cycling rates converge, the control
-    asymmetry and the distinction between the levels are lost, whatever the
-    signal amplitude; Juarrero's statement of Salthe's and Allen and Starr's
-    hierarchy theory. The wide form, which the book asserts ("reflects the
-    absence of control constraint by one on the other", p. 190), is kept as
-    THEORY-1558, Proposed, which extends this entry and inherits its
-    promote_when (ADR-047, kind 1). The promote_when deleted here read: A
-    model or measurement in which a slower variable's constraining effect on
-    faster components is quantified as a function of the ratio of their time
-    scales, and the asymmetry of influence (slow on fast against fast on slow,
-    by a directed measure such as a response function or transfer entropy, not
-    only the accuracy of a reduced description) falls away as the ratio
-    approaches one while coupling strength is held fixed. A critical
-    separation below which a singular-perturbation reduction holds (LIT-1292)
-    shows when the reduced description is accurate, not that control is lost
-    when it fails, so it does not settle this alone; nor do institutional or
-    oncological examples.
+    Narrowed and promoted by the thirtieth status review, at the status review's
+    ruling (the owner delegated these rulings; ADR-065; the evidence ruling),
+    the book's chapter 12 and pp. 68, 72 and 77 having been read in full and
+    every quotation checked (NOTE-1532, now Read). Narrowed to what Juarrero
+    holds, with her hedges ("typically", "usually") and her attributions
+    restored: the convergence clause is Allen, O'Neill and Hoekstra's (p. 189),
+    the invisible component and the tumour Allen and Starr's (pp. 185, 190). The
+    old title: In hierarchically organized systems, levels are demarcated by
+    sharp discontinuities in characteristic process and relaxation rates, the
+    embedding level being slower than its components, and a level controls
+    another by constraint only while their rates stay separated: when the
+    cycling rates converge, the control asymmetry and the distinction between
+    the levels are lost, whatever the signal amplitude; Juarrero's statement of
+    Salthe's and Allen and Starr's hierarchy theory. The wide form, which the
+    book asserts ("reflects the absence of control constraint by one on the
+    other", p. 190), is kept as THEORY-1558, Proposed, which extends this entry
+    and inherits its promote_when. The promote_when deleted here read: A model
+    or measurement in which a slower variable's constraining effect on faster
+    components is quantified as a function of the ratio of their time scales,
+    and the asymmetry of influence (slow on fast against fast on slow, by a
+    directed measure such as a response function or transfer entropy, not only
+    the accuracy of a reduced description) falls away as the ratio approaches
+    one while coupling strength is held fixed. A critical separation below which
+    a singular-perturbation reduction holds (LIT-1292) shows when the reduced
+    description is accurate, not that control is lost when it fails, so it does
+    not settle this alone; nor do institutional or oncological examples.
 - version: 3
   date: '2026-11-11'
   note: >-

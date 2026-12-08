@@ -17,19 +17,18 @@ history:
   note: >-
     Narrowed and promoted from Proposed to Active at the owner's direction,
     carrying out the promotion audit's decision
-    (record/promotion-audit/decisions/THEORY-021.yaml, batch 010, ADR-047).
-    The title said "the efficiently packed geometries", which would take in
-    the square antiprism and arbitrary packings. It now lists the
-    configurations whose algebra is checked: regular polygons, the
-    tetrahedron, antipodal pairs, and spanning tegum products of them, with
-    equal norms within each factor. The square antiprism (Dᵢ = 3/8) is
-    excluded, because its symmetry group acts reducibly on ℝ³, so its
-    tightness depends on its vertex heights, and NOTE-278 does not check it.
-    The promote_when said "The algebra is settled for the exact
-    configurations" and asked only whether trained models reach them. That
-    question moves, unchanged, to QUESTION-145. The algebra is
-    re-derived in the note of 2026-10-19 below, which under ADR-047 v2 (the
-    owner's rule of 2026-10-19) meets the condition for the narrowed claim.
+    (record/promotion-audit/decisions/THEORY-021.yaml, batch 010). The title
+    said "the efficiently packed geometries", which would take in the square
+    antiprism and arbitrary packings. It now lists the configurations whose
+    algebra is checked: regular polygons, the tetrahedron, antipodal pairs, and
+    spanning tegum products of them, with equal norms within each factor. The
+    square antiprism (Dᵢ = 3/8) is excluded, because its symmetry group acts
+    reducibly on ℝ³, so its tightness depends on its vertex heights, and
+    NOTE-278 does not check it. The promote_when said "The algebra is settled
+    for the exact configurations" and asked only whether trained models reach
+    them. That question moves, unchanged, to QUESTION-145. The algebra is
+    re-derived in the note of 2026-10-19 below, which (the owner's rule of
+    2026-10-19) meets the condition for the narrowed claim.
 - version: 3
   date: '2026-11-11'
   note: >-

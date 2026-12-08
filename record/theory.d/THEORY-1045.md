@@ -18,12 +18,11 @@ history:
 - version: 1
   date: '2026-10-27'
   note: >-
-    Filed Active from NOTE-1203 under ADR-047's rule for one study read
-    in full, with the title limited to what was measured: Table 1 and
-    §4.1 of Ghahramani and Jordan (1997), read as text in the authors'
-    copy and checked against the publisher's PDF. The structured
-    approximation's one significant difference from exact training is in
-    its favour, at five two-state chains.
+    Filed Active from NOTE-1203 under the rule for one study read in full, with
+    the title limited to what was measured: Table 1 and §4.1 of Ghahramani and
+    Jordan (1997), read as text in the authors' copy and checked against the
+    publisher's PDF. The structured approximation's one significant difference
+    from exact training is in its favour, at five two-state chains.
 tags:
 - probabilistic-modeling
 - representation-learning

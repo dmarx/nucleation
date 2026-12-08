@@ -26,12 +26,11 @@ history:
 - version: 1
   date: '2026-10-26'
   note: >-
-    Filed Proposed from NOTE-1181, as the wider thesis that
-    THEORY-984 and THEORY-1017 leave out (ADR-047 v4). The
-    article's own Limitations section disclaims it: "Our results are only
-    claims about specific examples." After the article was read in full,
-    the medical-diagnosis case was added to what the record holds toward
-    it, and the jailbreak case (THEORY-1018) to what it holds against;
+    Filed Proposed from NOTE-1181, as the wider thesis that THEORY-984 and
+    THEORY-1017 leave out. The article's own Limitations section disclaims it:
+    "Our results are only claims about specific examples." After the article was
+    read in full, the medical-diagnosis case was added to what the record holds
+    toward it, and the jailbreak case (THEORY-1018) to what it holds against;
     the entry was not yet merged, so this was done without a version bump.
 tags:
 - representation-learning

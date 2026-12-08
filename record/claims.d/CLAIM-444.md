@@ -21,25 +21,23 @@ history:
 - version: 3
   date: '2026-11-06'
   note: >-
-    Narrowed and promoted by the twenty-fifth status review (ADR-057),
-    at the status review's ruling (the owner delegated these rulings).
-    The title read: "A replicator dynamic on the distribution of
-    authority among an organization's processes is the special case of
-    the meaning–authority–legibility model in which the organization's
-    interpretation is the authority-weighted mixture of its processes'
-    and evidence reaches scoring without a maintained regime of its
-    own; the replicator tools (Bayesian reading, potential and
-    harmonic games, stochastic stability) then apply, and the record's
-    separate interpretation and legibility states earn their place
-    exactly where interpretation departs from that mixture or
-    legibility keeps a memory of past authority". The note of
-    2026-10-24 found two more conditions the reduction needs, full-
-    information feedback and one scoring standard, and found that it
-    describes expected motion (THEORY-932, THEORY-938; NOTE-1140,
-    NOTE-1149). The title now states them. The wider form was a mis-
-    statement, and that note records it (ADR-047, kind 3). Every
-    premise is Active, no objection is on file, and nothing in the
-    record meets the defeat condition.
+    Narrowed and promoted by the twenty-fifth status review (ADR-057), at the
+    status review's ruling (the owner delegated these rulings). The title read:
+    "A replicator dynamic on the distribution of authority among an
+    organization's processes is the special case of the
+    meaning–authority–legibility model in which the organization's
+    interpretation is the authority-weighted mixture of its processes' and
+    evidence reaches scoring without a maintained regime of its own; the
+    replicator tools (Bayesian reading, potential and harmonic games, stochastic
+    stability) then apply, and the record's separate interpretation and
+    legibility states earn their place exactly where interpretation departs from
+    that mixture or legibility keeps a memory of past authority". The note of
+    2026-10-24 found two more conditions the reduction needs, full- information
+    feedback and one scoring standard, and found that it describes expected
+    motion (THEORY-932, THEORY-938; NOTE-1140, NOTE-1149). The title now states
+    them. The wider form was a mis- statement, and that note records it. Every
+    premise is Active, no objection is on file, and nothing in the record meets
+    the defeat condition.
 - version: 4
   date: '2026-11-11'
   note: >-

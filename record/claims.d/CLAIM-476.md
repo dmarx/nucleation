@@ -62,12 +62,11 @@ history:
 - version: 4
   date: '2026-10-30'
   note: >-
-    Corrected (ADR-047 kind 3) at the status review's ruling (the owner
-    delegated these rulings; ADR-057). The summary said "Barad is unread
-    here", and "What it does not say" said "Barad is unread here
-    (LIT-1653, LIT-1657); the sense of apparatus compared is A4 and A6's
-    account of her." Her 2012 essay is now read (LIT-1869,
-    NOTE-1458). It confirms the cut but gives no general account of
+    Corrected at the status review's ruling (the owner delegated these rulings;
+    ADR-057). The summary said "Barad is unread here", and "What it does not
+    say" said "Barad is unread here (LIT-1653, LIT-1657); the sense of apparatus
+    compared is A4 and A6's account of her." Her 2012 essay is now read
+    (LIT-1869, NOTE-1458). It confirms the cut but gives no general account of
     an apparatus, so it takes no edge (ADR-058). Title, status and edges
     unchanged.
 - version: 5

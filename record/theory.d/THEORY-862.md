@@ -38,6 +38,7 @@ summary: >-
   any school changed, or show that the changes would not have happened
   without the ranking.
 ---
+<!-- inactive-ok-file: ADR-047 — Superseded; the rule a history item says this entry was promoted or narrowed under, cited as history -->
 
 # THEORY-862: Law schools changed to move their U.S. News rank
 

@@ -28,14 +28,13 @@ history:
   date: '2026-10-19'
   note: >-
     At the owner's direction, carrying out the promotion audit's decision
-    (record/promotion-audit/decisions/THEORY-257.yaml, batch 012, ADR-047),
-    the VAR criterion and its genericity are filed apart as
-    THEORY-733, Active. There the count of equations against unknowns
-    is replaced by a proof for order above 1 (ADR-047 v2). The title said
-    "generically none is exact" without qualification. For VAR(1) that is
-    false, since exact coarse-grainings exist on open sets, so the title
-    now restricts it to order above 1. The body's claim that VAR(1) models
-    have exact solutions "at every scale" generically is also false over
+    (record/promotion-audit/decisions/THEORY-257.yaml, batch 012), the VAR
+    criterion and its genericity are filed apart as THEORY-733, Active. There
+    the count of equations against unknowns is replaced by a proof for order
+    above 1. The title said "generically none is exact" without qualification.
+    For VAR(1) that is false, since exact coarse-grainings exist on open sets,
+    so the title now restricts it to order above 1. The body's claim that VAR(1)
+    models have exact solutions "at every scale" generically is also false over
     the reals, and is corrected. The promote_when loses the generic-absence
     clause, which the new entry settles. This THEORY extends it and stays
     Proposed.

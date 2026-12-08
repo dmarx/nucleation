@@ -69,10 +69,10 @@ history:
   date: '2026-11-07'
   note: >-
     Superseded by SYNTHESIS-006, the same synthesis moved into the SYNTHESIS
-    scheme with its standing kept (ADR-077); admitted by hypothesis
-    at the synthesis review of 2026-11-07. Its defeater's exemption for
-    special classes is bounded there. The content here is unchanged, and
-    the claim is kept so that what cites it still resolves.
+    scheme with its standing kept; admitted by hypothesis at the synthesis
+    review of 2026-11-07. Its defeater's exemption for special classes is
+    bounded there. The content here is unchanged, and the claim is kept so that
+    what cites it still resolves.
 - version: 6
   date: '2026-11-08'
   note: >-

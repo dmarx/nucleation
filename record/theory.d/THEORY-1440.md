@@ -17,30 +17,26 @@ history:
 - version: 2
   date: '2026-11-06'
   note: >-
-    Narrowed and promoted at the twenty-ninth status review's ruling
-    (the owner delegated these rulings), under ADR-065: the title
-    reports what Sobczak finds, and NOTE-1644 v2 reads Chapter 3,
-    from which every clause comes, in full; the ruling counts that
-    as read in full, since the unread model chapters do not bear on
-    the title. Narrowed as an overstatement (ADR-047 kind 3): its
-    last clause joined two measurements, persistence of folded
-    objects for two hours above the folding window (p. 22) and no
-    formation of the brick in 48 hours at 56 °C (p. 25), into a
-    result the thesis does not state. The old title was 'Sobczak
-    reports, from work in the Dietz group, that 3D DNA origami folds
-    cooperatively within a structure-specific window of about 5 °C
-    and can be folded at a constant temperature within it, while
-    melting occurs 5–10 °C higher and within seconds against minutes
-    to hours for folding, so that on laboratory timescales there are
-    temperatures at which a folded object persists but does not
-    form'. The condition asked for the 2012 paper or an independent
-    measurement; it moves unchanged to QUESTION-410, which lists it
-    under this entry's code, and this entry bears_on it. The
-    condition was: 'A reading of Sobczak et al. 2012 (Science)
-    itself, or another independent measurement, shows for at least
-    one DNA origami a constant-temperature folding window a few
-    degrees wide and a melting transition at a higher temperature,
-    faster than folding, measured on stated timescales.'
+    Narrowed and promoted at the twenty-ninth status review's ruling (the owner
+    delegated these rulings), under ADR-065: the title reports what Sobczak
+    finds, and NOTE-1644 v2 reads Chapter 3, from which every clause comes, in
+    full; the ruling counts that as read in full, since the unread model
+    chapters do not bear on the title. Narrowed as an overstatement: its last
+    clause joined two measurements, persistence of folded objects for two hours
+    above the folding window (p. 22) and no formation of the brick in 48 hours
+    at 56 °C (p. 25), into a result the thesis does not state. The old title was
+    'Sobczak reports, from work in the Dietz group, that 3D DNA origami folds
+    cooperatively within a structure-specific window of about 5 °C and can be
+    folded at a constant temperature within it, while melting occurs 5–10 °C
+    higher and within seconds against minutes to hours for folding, so that on
+    laboratory timescales there are temperatures at which a folded object
+    persists but does not form'. The condition asked for the 2012 paper or an
+    independent measurement; it moves unchanged to QUESTION-410, which lists it
+    under this entry's code, and this entry bears_on it. The condition was: 'A
+    reading of Sobczak et al. 2012 (Science) itself, or another independent
+    measurement, shows for at least one DNA origami a constant-temperature
+    folding window a few degrees wide and a melting transition at a higher
+    temperature, faster than folding, measured on stated timescales.'
 - version: 3
   date: '2026-11-11'
   note: >-

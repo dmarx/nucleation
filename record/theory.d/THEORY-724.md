@@ -14,17 +14,16 @@ history:
 - version: 1
   date: '2026-10-19'
   note: >-
-    Split from THEORY-325 and filed Active at the owner's direction,
-    carrying out the promotion audit's decision
-    (record/promotion-audit/decisions/THEORY-325.yaml, batch 006, ADR-047).
-    THEORY-325 bundled a deterministic half, which rests on a one-line
-    bound and explicit examples (NOTE-842's claims C2 and C3, both
-    strong), with a stochastic half that rests on cited theorems and
-    numerics. This THEORY holds the deterministic half. Necessity is stated
-    with the uniform condition α(t) ≤ −c < 0, which the bound needs. The
-    stable-at-every-instant case, which the paper asserts without showing,
-    is CLAIM-376, the record's own construction. THEORY-325 keeps
-    the stochastic half and extends this one.
+    Split from THEORY-325 and filed Active at the owner's direction, carrying
+    out the promotion audit's decision
+    (record/promotion-audit/decisions/THEORY-325.yaml, batch 006). THEORY-325
+    bundled a deterministic half, which rests on a one-line bound and explicit
+    examples (NOTE-842's claims C2 and C3, both strong), with a stochastic half
+    that rests on cited theorems and numerics. This THEORY holds the
+    deterministic half. Necessity is stated with the uniform condition α(t) ≤ −c
+    < 0, which the bound needs. The stable-at-every-instant case, which the
+    paper asserts without showing, is CLAIM-376, the record's own construction.
+    THEORY-325 keeps the stochastic half and extends this one.
 - version: 2
   date: '2026-11-11'
   note: >-

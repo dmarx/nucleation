@@ -19,12 +19,12 @@ history:
   date: '2026-12-04'
   note: >-
     Joins the works identity-and-development-of-organization and
-    mathematics-of-governable-organization (ADR-169) at their filing,
-    under ADR-104's rule: the prospectus in ChatGPT's factorization of the
-    research program, pasted 2026-12-04, states its proposition (for
+    mathematics-of-governable-organization (ADR-169) at their filing, under the
+    rule: the prospectus in ChatGPT's factorization of the research program,
+    pasted 2026-12-04, states its proposition (for
     identity-and-development-of-organization, §6, the individuation of
-    obstructions; for mathematics-of-governable-organization, its
-    compatibility geometry). No other change.
+    obstructions; for mathematics-of-governable-organization, its compatibility
+    geometry). No other change.
 - version: 3
   date: '2026-12-07'
   note: status

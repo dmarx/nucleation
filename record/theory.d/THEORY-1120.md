@@ -18,27 +18,24 @@ history:
 - version: 2
   date: '2026-10-30'
   note: >-
-    Narrowed and promoted by the twenty-fourth status review, at the
-    status review's ruling (the owner delegated these rulings; ADR-065).
-    The title now states the study's material and coefficients, read in
-    full in NOTE-1345 from the published Findings paper; nothing in the
-    record contradicts them. The old "better than XCOMET or MetricX" is
-    replaced by the coefficients, since the Pearson margin over XCOMET,
-    0.813 against 0.80, was not tested (ADR-047 kind 3). What the
-    condition asked, an inter-rater ceiling, is a further study, not
-    something the title asserts, and moves to QUESTION-355 (ADR-065
-    §3). The old title: "For LLM translations of culturally loaded Indic
-    utterances into English, the reference-based COMET metric agrees
-    with a native speaker's pragmatic-adequacy rating at r ≈ 0.81
-    overall, better than XCOMET or MetricX, yet scores some
-    pragmatically inverted outputs highly". The old promote_when: "A
-    study in which at least two native raters per language independently
-    score the pragmatic adequacy of the same translations, with their
-    agreement reported, and in which a reference-based metric's
-    correlation with the raters' mean is reported against that
-    inter-rater ceiling, per phenomenon, on items chosen in advance
-    rather than picked after the fact. A correlation with one rater per
-    language does not settle it."
+    Narrowed and promoted by the twenty-fourth status review, at the status
+    review's ruling (the owner delegated these rulings; ADR-065). The title now
+    states the study's material and coefficients, read in full in NOTE-1345 from
+    the published Findings paper; nothing in the record contradicts them. The
+    old "better than XCOMET or MetricX" is replaced by the coefficients, since
+    the Pearson margin over XCOMET, 0.813 against 0.80, was not tested. What the
+    condition asked, an inter-rater ceiling, is a further study, not something
+    the title asserts, and moves to QUESTION-355 (ADR-065 §3). The old title:
+    "For LLM translations of culturally loaded Indic utterances into English,
+    the reference-based COMET metric agrees with a native speaker's
+    pragmatic-adequacy rating at r ≈ 0.81 overall, better than XCOMET or
+    MetricX, yet scores some pragmatically inverted outputs highly". The old
+    promote_when: "A study in which at least two native raters per language
+    independently score the pragmatic adequacy of the same translations, with
+    their agreement reported, and in which a reference-based metric's
+    correlation with the raters' mean is reported against that inter-rater
+    ceiling, per phenomenon, on items chosen in advance rather than picked after
+    the fact. A correlation with one rater per language does not settle it."
 - version: 3
   date: '2026-11-11'
   note: >-

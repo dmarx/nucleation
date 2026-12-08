@@ -50,14 +50,6 @@ history:
     ARG-025's: CLAIM-427 is Superseded by ARG-025, which holds the
     grading. Reported by the synthesis review of 2026-11-11 (seventh
     round). No other change.
-- version: 6
-  date: '2026-11-23'
-  note: >-
-    Joins the work governance-of-possibility (ADR-144) at its
-    membership pass of 2026-11-23, under ADR-104's rule: the revised
-    manuscript in scratch/manuscripts/governance-of-possibility/ states
-    its proposition or uses it as a step, in §11.4, §13.7. No other
-    change.
 - version: 8
   date: '2026-12-07'
   note: status

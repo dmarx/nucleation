@@ -14,39 +14,29 @@ statement: >-
   calibration, at that channel's rate
 version: 5
 history:
-- version: 2
-  date: '2026-11-23'
-  note: >-
-    Joins the work governance-of-possibility (ADR-144) at its
-    membership pass of 2026-11-23, under ADR-104's rule: the revised
-    manuscript in scratch/manuscripts/governance-of-possibility/ states
-    its proposition or uses it as a step, in §13.7. No other change.
 - version: 3
   date: '2026-11-24'
   note: >-
-    Title narrowed at the owner's word of 2026-11-24 ("handle the fixes
-    for the twelve ... use your best judgement", under the dialectic
-    regime; ADR-057, ADR-047's narrowing rule), as the promotion table
-    of that date and the note of 2026-11-23 asked: "only through a
-    further protected channel" and the closing generalization reached
-    beyond the one model, as the body's "What it does not show"
-    conceded. The title now says what the 40-seed study shows, with
-    "bounds" made "can bound". Old title: "What a system is prevented
-    from rewriting or rejecting bounds what it can correct as well as
-    enabling correction: in the record's simulated sensor network a
-    protected beacon that is itself miscalibrated drives the network's
-    error to the beacon's own error while keeping it internally
-    consistent, and the error falls only through a further, rarer
-    protected channel that revises the beacon's calibration, at that
-    channel's rate; so correction is relative to the anchors it answers
-    to, and an anchor's own errors need an anchor of their own". The
-    dropped generalization, "so correction is relative to the anchors it
-    answers to, and an anchor's own errors need an anchor of their own",
-    is the record's own extrapolation and is filed as the Proposed
-    interpretive claim CLAIM-1282, resting on this one, with this
-    entry's old general defeater, "A protected anchor whose own error
-    the system it anchors can detect and correct without any further
-    protected channel" (status-review README, narrowing kind 2). The
+    Title narrowed at the owner's word of 2026-11-24 ("handle the fixes for the
+    twelve ... use your best judgement", under the dialectic regime; ADR-057,
+    the narrowing rule), as the promotion table of that date and the note of
+    2026-11-23 asked: "only through a further protected channel" and the closing
+    generalization reached beyond the one model, as the body's "What it does not
+    show" conceded. The title now says what the 40-seed study shows, with
+    "bounds" made "can bound". Old title: "What a system is prevented from
+    rewriting or rejecting bounds what it can correct as well as enabling
+    correction: in the record's simulated sensor network a protected beacon that
+    is itself miscalibrated drives the network's error to the beacon's own error
+    while keeping it internally consistent, and the error falls only through a
+    further, rarer protected channel that revises the beacon's calibration, at
+    that channel's rate; so correction is relative to the anchors it answers to,
+    and an anchor's own errors need an anchor of their own". The dropped
+    generalization, "so correction is relative to the anchors it answers to, and
+    an anchor's own errors need an anchor of their own", is the record's own
+    extrapolation and is filed as the Proposed interpretive claim CLAIM-1282,
+    resting on this one, with this entry's old general defeater, "A protected
+    anchor whose own error the system it anchors can detect and correct without
+    any further protected channel" (status-review README, narrowing kind 2). The
     defeated_if is restated for the model.
 - version: 4
   date: '2026-11-24'

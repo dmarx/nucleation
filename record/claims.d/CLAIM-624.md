@@ -44,9 +44,9 @@ history:
 - version: 5
   date: '2026-11-07'
   note: >-
-    Superseded by SYNTHESIS-002, the same synthesis moved into the
-    SYNTHESIS scheme (ADR-076). The content is unchanged; the claim
-    is kept so that what cites it still resolves.
+    Superseded by SYNTHESIS-002, the same synthesis moved into the SYNTHESIS
+    scheme. The content is unchanged; the claim is kept so that what cites it
+    still resolves.
 - version: 6
   date: '2026-11-08'
   note: >-

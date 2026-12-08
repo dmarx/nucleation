@@ -28,11 +28,11 @@ history:
 - version: 3
   date: '2026-10-20'
   note: >-
-    The narrowing-loss sweep (batch 066, ADR-047 v4) filed
-    THEORY-794 as a Proposed THEORY that extends this one, to carry
-    what the narrowing dropped: the general claim that diversity of
-    combinations, not data volume, drives compositional generalization
-    in vision models. This entry's status and title are unchanged.
+    The narrowing-loss sweep (batch 066) filed THEORY-794 as a Proposed THEORY
+    that extends this one, to carry what the narrowing dropped: the general
+    claim that diversity of combinations, not data volume, drives compositional
+    generalization in vision models. This entry's status and title are
+    unchanged.
 - version: 4
   date: '2026-11-11'
   note: >-
@@ -64,6 +64,7 @@ bears_on:
 - QUESTION-025
 - QUESTION-207
 ---
+<!-- inactive-ok-file: ADR-047 — Superseded; the rule a history item says this entry was promoted or narrowed under, cited as history -->
 <!-- inactive-ok-file: THEORY-794 — Proposed; the wider claim this account was narrowed from, which extends it and is cited as open -->
 
 # THEORY-117: Pair coverage, not data volume, drives composition

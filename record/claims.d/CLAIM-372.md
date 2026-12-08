@@ -14,15 +14,14 @@ history:
 - version: 1
   date: '2026-10-19'
   note: >-
-    Split from THEORY-165 and filed Active at the owner's direction,
-    carrying out the promotion audit's decision
-    (record/promotion-audit/decisions/THEORY-165.yaml, batch 005, ADR-047).
-    THEORY-165 called piecewise linearity and the Lipschitz bound "the
-    reader's derivation from strong duality, not stated in the paper". A
-    result the record proves belongs in a CLAIM (ADR-032). The proof below
-    was checked for the review. It shows strong duality from feasibility and
-    boundedness, so it does not lean on the paper's supplemental proof.
-    THEORY-165 keeps what LIT-265 proves.
+    Split from THEORY-165 and filed Active at the owner's direction, carrying
+    out the promotion audit's decision
+    (record/promotion-audit/decisions/THEORY-165.yaml, batch 005). THEORY-165
+    called piecewise linearity and the Lipschitz bound "the reader's derivation
+    from strong duality, not stated in the paper". A result the record proves
+    belongs in a CLAIM (ADR-032). The proof below was checked for the review. It
+    shows strong duality from feasibility and boundedness, so it does not lean
+    on the paper's supplemental proof. THEORY-165 keeps what LIT-265 proves.
 role: thesis
 warrant: demonstrated
 defeated_if: >-

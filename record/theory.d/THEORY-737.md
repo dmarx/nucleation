@@ -15,12 +15,12 @@ history:
 - version: 1
   date: '2026-10-19'
   note: >-
-    Split from THEORY-320 and filed Active, carrying out the promotion
-    audit's decision for THEORY-320 (batch 025, ADR-047 v2). THEORY-320's
-    title joins this exact identity to toy results that rest on an
-    appendix the record has not read. NOTE-833 read the identity's proof
-    in C.1, and the three-step derivation below re-derives it. THEORY-320
-    keeps the toy clauses and extends this entry.
+    Split from THEORY-320 and filed Active, carrying out the promotion audit's
+    decision for THEORY-320 (batch 025). THEORY-320's title joins this exact
+    identity to toy results that rest on an appendix the record has not read.
+    NOTE-833 read the identity's proof in C.1, and the three-step derivation
+    below re-derives it. THEORY-320 keeps the toy clauses and extends this
+    entry.
 tags:
 - representation-learning
 - learning-theory

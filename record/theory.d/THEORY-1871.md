@@ -27,10 +27,9 @@ history:
 - version: 1
   date: '2026-11-15'
   note: >-
-    Filed Proposed from NOTE-1988, the reading of Schlag et al.'s main
-    text in full on 2026-11-15. The identity is demonstrated and could be
-    filed Active on re-derivation (ADR-047); the capacity clause rests on
-    toy results.
+    Filed Proposed from NOTE-1988, the reading of Schlag et al.'s main text in
+    full on 2026-11-15. The identity is demonstrated and could be filed Active
+    on re-derivation; the capacity clause rests on toy results.
 tags:
 - representation-learning
 - learning-theory

@@ -35,14 +35,6 @@ history:
     t* = (F − s)μ/(λ − μ), not Fμ/(λ − μ): 9.98 days rather than 10 with the
     example's numbers. Derivation and summary corrected; the title carries no
     formula; the result is unchanged.
-- version: 4
-  date: '2026-11-23'
-  note: >-
-    Joins the work governance-of-possibility (ADR-144) at its
-    membership pass of 2026-11-23, under ADR-104's rule: the revised
-    manuscript in scratch/manuscripts/governance-of-possibility/ states
-    its proposition or uses it as a step, in §10.3, §13.4. No other
-    change.
 - version: 7
   date: '2026-12-07'
   note: status

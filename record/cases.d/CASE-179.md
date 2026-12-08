@@ -22,17 +22,6 @@ history:
     enforces other relations is added. A positive spectral gap is
     distinguished from one large enough for a useful separation of time
     scales.
-- version: 3
-  date: '2026-11-07'
-  note: >-
-    CLAIM-474 moved into the SYNTHESIS scheme as SYNTHESIS-006 (ADR-077),
-    so `illustrates` names the synthesis. No other change.
-- version: 4
-  date: '2026-11-08'
-  note: >-
-    The syntheses this pointed at returned to CLAIM at the decision that
-    a SYNTHESIS is an account (ADR-084), so `illustrates` names
-    CLAIM-474 for SYNTHESIS-006. No other change.
 - version: 5
   date: '2026-11-11'
   note: >-

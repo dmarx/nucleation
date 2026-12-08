@@ -14,15 +14,14 @@ history:
 - version: 1
   date: '2026-10-19'
   note: >-
-    Split from THEORY-109 and filed Active at the owner's direction,
-    carrying out the promotion audit's decision for THEORY-109 (batch 030,
-    ADR-047). THEORY-109 bundled a theorem with an extrapolation its own
-    body disclaims ("'One set' is extrapolated"), and its promote_when tests
-    only the extrapolation. This THEORY holds the theorem. NOTE-544 read
-    the theorem's proof in full (LIT-671, Appendix A), so it meets the
-    standard THEORY-014 was promoted on, a theorem proved in a work the
-    record has read, and no re-derivation was needed. THEORY-109 keeps the
-    rest and extends this one.
+    Split from THEORY-109 and filed Active at the owner's direction, carrying
+    out the promotion audit's decision for THEORY-109 (batch 030). THEORY-109
+    bundled a theorem with an extrapolation its own body disclaims ("'One set'
+    is extrapolated"), and its promote_when tests only the extrapolation. This
+    THEORY holds the theorem. NOTE-544 read the theorem's proof in full
+    (LIT-671, Appendix A), so it meets the standard THEORY-014 was promoted on,
+    a theorem proved in a work the record has read, and no re-derivation was
+    needed. THEORY-109 keeps the rest and extends this one.
 - version: 2
   date: '2026-11-11'
   note: >-

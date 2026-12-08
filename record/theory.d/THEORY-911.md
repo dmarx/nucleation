@@ -16,32 +16,28 @@ history:
 - version: 2
   date: '2026-10-30'
   note: >-
-    Narrowed and promoted by the twenty-second status review, at the
-    status review's ruling (the owner delegated these rulings;
-    ADR-065; ADR-047 kinds 1 and 3): the title reports the paper's
-    counts with its hedge ("reported as unlawful") kept, and NOTE-1125
-    read the working paper in full. The last clause now keeps that
-    hedge and says that the coding builds part of the duration gap in,
-    as the body already did. The demand for the version of record is
-    dropped under ADR-065 §4: no discrepancy between it and the
-    working paper is named. The abstract's thesis moves to
-    THEORY-1198, Proposed, which extends this entry and keeps the
-    rest of the old condition word for word (ADR-047 kind 1). The old
-    title: "Of 853 national states of emergency declared from 1949 to
-    2017, 115 were reported as unlawful in declaration, conduct or
-    duration; 97 of those followed political turmoil and 14 natural
-    disasters, democracies were less likely than autocracies to run
-    one, and unlawful emergencies lasted 321 days on average against
-    115" The old promote_when: "The version of record (Journal of
-    Legal Studies 2022) read and found to report the same counts and
-    duration gap; and an independent coding of lawfulness, by legal
-    sources rather than news searches (court rulings, constitutional
-    texts against decrees), of the same or a comparable universe of
-    national states of emergency that reproduces the two patterns:
-    unlawful ones concentrated after political turmoil rather than
-    natural disasters, and lasting much longer than lawful ones. It is
-    refuted if such a coding finds unlawfulness spread evenly across
-    causes, or the duration gap explained by the coding rule that
+    Narrowed and promoted by the twenty-second status review, at the status
+    review's ruling (the owner delegated these rulings; ADR-065): the title
+    reports the paper's counts with its hedge ("reported as unlawful") kept, and
+    NOTE-1125 read the working paper in full. The last clause now keeps that
+    hedge and says that the coding builds part of the duration gap in, as the
+    body already did. The demand for the version of record is dropped under
+    ADR-065 §4: no discrepancy between it and the working paper is named. The
+    abstract's thesis moves to THEORY-1198, Proposed, which extends this entry
+    and keeps the rest of the old condition word for word. The old title: "Of
+    853 national states of emergency declared from 1949 to 2017, 115 were
+    reported as unlawful in declaration, conduct or duration; 97 of those
+    followed political turmoil and 14 natural disasters, democracies were less
+    likely than autocracies to run one, and unlawful emergencies lasted 321 days
+    on average against 115" The old promote_when: "The version of record
+    (Journal of Legal Studies 2022) read and found to report the same counts and
+    duration gap; and an independent coding of lawfulness, by legal sources
+    rather than news searches (court rulings, constitutional texts against
+    decrees), of the same or a comparable universe of national states of
+    emergency that reproduces the two patterns: unlawful ones concentrated after
+    political turmoil rather than natural disasters, and lasting much longer
+    than lawful ones. It is refuted if such a coding finds unlawfulness spread
+    evenly across causes, or the duration gap explained by the coding rule that
     counts overlong SOEs as unlawful."
 tags:
 - society-and-governance

@@ -17,11 +17,11 @@ history:
 - version: 1
   date: '2026-10-26'
   note: >-
-    Filed Active from NOTE-1174, the reading of Dunefsky, Chlenski and
-    Nanda (2024) in full. The result is their Eq. 7 (App. D.2); the record
-    re-derived it step by step below (ADR-047 v2), and the derivation makes
-    explicit a scalar the paper's Eq. 7 leaves to App. D.4: the later
-    layer's LayerNorm scale, which depends on the input.
+    Filed Active from NOTE-1174, the reading of Dunefsky, Chlenski and Nanda
+    (2024) in full. The result is their Eq. 7 (App. D.2); the record re-derived
+    it step by step below, and the derivation makes explicit a scalar the
+    paper's Eq. 7 leaves to App. D.4: the later layer's LayerNorm scale, which
+    depends on the input.
 - version: 2
   date: '2026-11-11'
   note: >-

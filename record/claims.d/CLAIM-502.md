@@ -15,12 +15,12 @@ history:
 - version: 1
   date: '2026-10-30'
   note: >-
-    Filed Active by the nineteenth status review, at the status review's
-    ruling (the owner delegated these rulings; ADR-057). The eighteenth
-    review found the construction (p18/cluster_da_checks.py, part B); the
-    nineteenth re-derived it and checked it independently, with controls
-    (p19/claim282_loo.py). It shows CLAIM-282's old title false, and
-    CLAIM-282 is narrowed in the same change (ADR-047, kind 3; ADR-059).
+    Filed Active by the nineteenth status review, at the status review's ruling
+    (the owner delegated these rulings; ADR-057). The eighteenth review found
+    the construction (p18/cluster_da_checks.py, part B); the nineteenth
+    re-derived it and checked it independently, with controls
+    (p19/claim282_loo.py). It shows CLAIM-282's old title false, and CLAIM-282
+    is narrowed in the same change (ADR-059).
 - version: 2
   date: '2026-11-04'
   note: >-

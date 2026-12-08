@@ -22,15 +22,14 @@ history:
   note: >-
     Split under ADR-043 at the owner's direction, carrying out the promotion
     audit's decision (record/promotion-audit/decisions/CLAIM-037.yaml, batch
-    002, ADR-047). The coincidence of the two criteria on consistently
-    connected systems, which NOTE-600 states as the reader's inference and
-    which was the second disjunct of the defeat condition, is now
-    CLAIM-374, demonstrated and Active, with a proof. This claim rests
-    on it and keeps the methodological thesis, that formal contextuality
-    "needs Contextuality-by-Default when marginals shift with context".
-    LIT-843's causal-past route contests that "needs", so the warrant is
-    interpretive. The defeat condition keeps its first disjunct. The title is
-    unchanged, and the status stays Proposed.
+    002). The coincidence of the two criteria on consistently connected systems,
+    which NOTE-600 states as the reader's inference and which was the second
+    disjunct of the defeat condition, is now CLAIM-374, demonstrated and Active,
+    with a proof. This claim rests on it and keeps the methodological thesis,
+    that formal contextuality "needs Contextuality-by-Default when marginals
+    shift with context". LIT-843's causal-past route contests that "needs", so
+    the warrant is interpretive. The defeat condition keeps its first disjunct.
+    The title is unchanged, and the status stays Proposed.
 - version: 4
   date: '2026-10-29'
   note: >-

@@ -18,20 +18,20 @@ history:
   date: '2026-10-19'
   note: >-
     Narrowed and promoted, carrying out the promotion audit's decision for
-    THEORY-253 (batch 045, ADR-047 v3): one study read in full, whose text
-    states the results the title uses. "Sequential onset comes from the
-    optimizer" becomes the measured result in the Geometry model, with the
-    misalignment condition the rotated quadratic shows. The two-task and
-    rotated-quadratic results were reproduced by the record (dated note
-    below). The promote_when moves to QUESTION-193.
+    THEORY-253 (batch 045): one study read in full, whose text states the
+    results the title uses. "Sequential onset comes from the optimizer" becomes
+    the measured result in the Geometry model, with the misalignment condition
+    the rotated quadratic shows. The two-task and rotated-quadratic results were
+    reproduced by the record (dated note below). The promote_when moves to
+    QUESTION-193.
 - version: 3
   date: '2026-10-20'
   note: >-
     The wider claim this account dropped when it was narrowed, that sign-
-    descent-like optimizers such as Adam are one source of sequential
-    skill onset in trained networks, as the paper proposes, is filed as
-    the Proposed THEORY-783, which extends this one (ADR-047 v4,
-    narrowing-loss sweep, batch 068). Status and title are unchanged.
+    descent-like optimizers such as Adam are one source of sequential skill
+    onset in trained networks, as the paper proposes, is filed as the Proposed
+    THEORY-783, which extends this one (narrowing-loss sweep, batch 068). Status
+    and title are unchanged.
 - version: 5
   date: '2026-11-11'
   note: >-

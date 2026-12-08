@@ -26,14 +26,13 @@ history:
   date: '2026-10-19'
   note: >-
     At the owner's direction, carrying out the promotion audit's decision
-    (record/promotion-audit/decisions/THEORY-604.yaml, batch 009, ADR-047),
-    the core construction is filed apart as THEORY-729, Active. That
-    construction is that an adjunction into an opposite category restricts
-    to a dual equivalence on its fixed points, with the proof the paper
-    omits re-derived under ADR-047 v2. This THEORY extends it and keeps the
-    breadth thesis and the verdicts on physicists' dualities. The
-    promote_when bears on those and is unchanged, and the status stays
-    Proposed.
+    (record/promotion-audit/decisions/THEORY-604.yaml, batch 009), the core
+    construction is filed apart as THEORY-729, Active. That construction is that
+    an adjunction into an opposite category restricts to a dual equivalence on
+    its fixed points, with the proof the paper omits re-derived. This THEORY
+    extends it and keeps the breadth thesis and the verdicts on physicists'
+    dualities. The promote_when bears on those and is unchanged, and the status
+    stays Proposed.
 tags:
 - philosophy-of-mathematics
 - mathematics

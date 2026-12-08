@@ -19,11 +19,11 @@ history:
 - version: 1
   date: '2026-10-26'
   note: >-
-    Filed Active from NOTE-1177. The result is the paper's Theorem 2,
-    proved in its Appendix D.4. The proof's decomposition and its bound on
-    the scrambled part were checked step by step below, which meets the
-    condition for Active under ADR-047 v2. The reading as a source of
-    sequential onset, and its relation to THEORY-783, are the record's.
+    Filed Active from NOTE-1177. The result is the paper's Theorem 2, proved in
+    its Appendix D.4. The proof's decomposition and its bound on the scrambled
+    part were checked step by step below, which meets the condition for Active.
+    The reading as a source of sequential onset, and its relation to THEORY-783,
+    are the record's.
 - version: 2
   date: '2026-11-11'
   note: >-

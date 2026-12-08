@@ -19,14 +19,13 @@ history:
 - version: 1
   date: '2026-10-26'
   note: >-
-    Filed Active from NOTE-1177. The confinement is the paper's Theorem
-    1 and Corollary 1. Its general form, the fixed-point argument, is
-    re-derived below step by step, and the one-layer token and position
-    commutants were checked numerically, which meets the condition for
-    Active under ADR-047 v2. The explicit multi-layer basis is the paper's
-    computation, followed in its proof and not independently re-derived.
-    The optimizer clause is the record's, checked numerically; the paper
-    does not discuss it.
+    Filed Active from NOTE-1177. The confinement is the paper's Theorem 1 and
+    Corollary 1. Its general form, the fixed-point argument, is re-derived below
+    step by step, and the one-layer token and position commutants were checked
+    numerically, which meets the condition for Active. The explicit multi-layer
+    basis is the paper's computation, followed in its proof and not
+    independently re-derived. The optimizer clause is the record's, checked
+    numerically; the paper does not discuss it.
 - version: 2
   date: '2026-11-11'
   note: >-

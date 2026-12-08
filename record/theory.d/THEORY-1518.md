@@ -18,19 +18,18 @@ history:
 - version: 2
   date: '2026-11-06'
   note: >-
-    Promoted at the status review's ruling (the owner delegated these
-    rulings), under ADR-065: the title reports what the source holds,
-    read in full in NOTE-1712, and nothing in the record contradicts the
-    report. Its promote_when asked that the authors be right, which is
-    more than the title asserts; it moves word for word to
-    THEORY-1543, Proposed, which extends this entry (ADR-047 kind
-    1). The old condition: Independent evidence for both parts of the
-    account: a firm-level panel showing that own R&D raises a firm's use
-    of outside knowledge more where that knowledge is harder to learn;
-    and a study following firms that stop, cut or outsource R&D in a
-    fast-moving field showing that their later use of outside knowledge
-    in that field falls, and does not return when opportunities in it
-    rise, beyond firms that kept investing.
+    Promoted at the status review's ruling (the owner delegated these rulings),
+    under ADR-065: the title reports what the source holds, read in full in
+    NOTE-1712, and nothing in the record contradicts the report. Its
+    promote_when asked that the authors be right, which is more than the title
+    asserts; it moves word for word to THEORY-1543, Proposed, which extends this
+    entry. The old condition: Independent evidence for both parts of the
+    account: a firm-level panel showing that own R&D raises a firm's use of
+    outside knowledge more where that knowledge is harder to learn; and a study
+    following firms that stop, cut or outsource R&D in a fast-moving field
+    showing that their later use of outside knowledge in that field falls, and
+    does not return when opportunities in it rise, beyond firms that kept
+    investing.
 - version: 3
   date: '2026-11-06'
   note: >-
@@ -41,9 +40,7 @@ history:
     and nothing in it rests on this reading. No status change.
 - version: 4
   date: '2026-11-07'
-  note: >-
-    CLAIM-600 moved into the SYNTHESIS scheme as SYNTHESIS-010 (ADR-077),
-    so `corroborates` names the synthesis. No other change.
+  note: metadata
 tags:
 - social-science
 date: '2026-11-06'

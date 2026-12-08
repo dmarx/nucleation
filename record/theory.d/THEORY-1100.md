@@ -28,40 +28,37 @@ history:
 - version: 2
   date: '2026-10-30'
   note: >-
-    Promoted by the twenty-third status review, at the status review's
-    ruling (the owner delegated these rulings; ADR-065), as its siblings
-    were by the twenty-second. The title reports what Sørensen and
-    colleagues' review says; NOTE-1241 read it in full, and nothing in the
-    record contradicts the report (CASE-174 was revised to it). What the
-    condition asked beyond the title, that the authors be right, moves to
-    THEORY-1228, Proposed, which extends this entry and keeps the
-    condition word for word (ADR-065 §3). Narrowed first (ADR-047 kind 3,
-    note below): the review says the imported proteins come "mostly from
-    the host itself", and that some "add novel functionality", so the
-    title no longer says the replacing genes are mostly the host's; it
-    keeps the review's hedge that no EGT "has been found" in the
-    nitroplast; and it gives the authors' definition, essential genes
-    functionally replaced by nuclear genes. The old title: "On Sørensen
-    and colleagues' review, a bacterial endosymbiont becomes genetically
-    integrated, the authors' mark of an organelle, when host proteins
-    imported into it replace genes it has lost, and this does not require
-    gene transfer from the endosymbiont: in the Paulinella chromatophore
-    and the nitroplast, the two systems with hundreds of imported
-    proteins, the replacing genes are mostly the host's own or come from
-    other bacteria". The answers edge on QUESTION-277 is moved to bears_on
-    (ADR-060): the reading is evidence on the question, not an answer to
-    it as posed. The old promote_when: "For each of the two systems with
-    import at scale (the Paulinella chromatophore and the nitroplast), a
-    census of imported proteins that traces each one's gene to the host's
-    own lineage, to a third-party bacterium, or to the endosymbiont, by
-    phylogenies of the nuclear genes, together with evidence that the
-    imported proteins replace functions lost from the endosymbiont genome
-    (a gene absent from it, and the imported protein needed for the
-    function, by knock-down or complementation). More proteomic lists of
-    enriched proteins cannot settle it, since enrichment shows targeting,
-    not replacement. It is refuted if a full census finds most replacing
-    proteins encoded by genes transferred from the endosymbiont, or if no
-    EGT in Braarudosphaera proves to be a failure of detection."
+    Promoted by the twenty-third status review, at the status review's ruling
+    (the owner delegated these rulings; ADR-065), as its siblings were by the
+    twenty-second. The title reports what Sørensen and colleagues' review says;
+    NOTE-1241 read it in full, and nothing in the record contradicts the report
+    (CASE-174 was revised to it). What the condition asked beyond the title,
+    that the authors be right, moves to THEORY-1228, Proposed, which extends
+    this entry and keeps the condition word for word (ADR-065 §3). Narrowed
+    first (note below): the review says the imported proteins come "mostly from
+    the host itself", and that some "add novel functionality", so the title no
+    longer says the replacing genes are mostly the host's; it keeps the review's
+    hedge that no EGT "has been found" in the nitroplast; and it gives the
+    authors' definition, essential genes functionally replaced by nuclear genes.
+    The old title: "On Sørensen and colleagues' review, a bacterial endosymbiont
+    becomes genetically integrated, the authors' mark of an organelle, when host
+    proteins imported into it replace genes it has lost, and this does not
+    require gene transfer from the endosymbiont: in the Paulinella chromatophore
+    and the nitroplast, the two systems with hundreds of imported proteins, the
+    replacing genes are mostly the host's own or come from other bacteria". The
+    answers edge on QUESTION-277 is moved to bears_on (ADR-060): the reading is
+    evidence on the question, not an answer to it as posed. The old
+    promote_when: "For each of the two systems with import at scale (the
+    Paulinella chromatophore and the nitroplast), a census of imported proteins
+    that traces each one's gene to the host's own lineage, to a third-party
+    bacterium, or to the endosymbiont, by phylogenies of the nuclear genes,
+    together with evidence that the imported proteins replace functions lost
+    from the endosymbiont genome (a gene absent from it, and the imported
+    protein needed for the function, by knock-down or complementation). More
+    proteomic lists of enriched proteins cannot settle it, since enrichment
+    shows targeting, not replacement. It is refuted if a full census finds most
+    replacing proteins encoded by genes transferred from the endosymbiont, or if
+    no EGT in Braarudosphaera proves to be a failure of detection."
 tags:
 - endosymbiosis
 - natural-sciences

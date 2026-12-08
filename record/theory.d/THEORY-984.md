@@ -18,13 +18,12 @@ history:
 - version: 1
   date: '2026-10-26'
   note: >-
-    Filed Active from NOTE-1181. One case study, read in full (the
-    section Introductory Example: Multi-step Reasoning with its two
-    validation subsections); the title claims no more than it measured, on
-    one prompt and its five analogues, and nothing in the record
-    contradicts it (ADR-047 v3). The article's general statement that the
-    model routinely reasons in several steps is the Proposed
-    THEORY-982.
+    Filed Active from NOTE-1181. One case study, read in full (the section
+    Introductory Example: Multi-step Reasoning with its two validation
+    subsections); the title claims no more than it measured, on one prompt and
+    its five analogues, and nothing in the record contradicts it. The article's
+    general statement that the model routinely reasons in several steps is the
+    Proposed THEORY-982.
 tags:
 - representation-learning
 - cognition

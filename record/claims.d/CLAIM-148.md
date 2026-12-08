@@ -17,15 +17,15 @@ history:
   date: '2026-10-19'
   note: >-
     Re-grounded, carrying out the promotion audit's decision
-    (record/promotion-audit/decisions/CLAIM-148.yaml, batch 015, ADR-047).
-    The claim cited two Proposed THEORYs for parts that splits have since
-    filed as Active entries. The nuclear-norm minimum of the factor penalty
-    is THEORY-726, split from THEORY-180, which keeps only the spectral law
-    this claim does not use. That no basis or factorisation is
-    distinguished by the space alone is THEORY-721, which THEORY-017 extends
-    with its synthesis across works. The grounds and citations now name the
-    Active entries, and the directive for the two Proposed ones is removed.
-    The minimizer step is added as a note. The claim is unchanged.
+    (record/promotion-audit/decisions/CLAIM-148.yaml, batch 015). The claim
+    cited two Proposed THEORYs for parts that splits have since filed as Active
+    entries. The nuclear-norm minimum of the factor penalty is THEORY-726, split
+    from THEORY-180, which keeps only the spectral law this claim does not use.
+    That no basis or factorisation is distinguished by the space alone is
+    THEORY-721, which THEORY-017 extends with its synthesis across works. The
+    grounds and citations now name the Active entries, and the directive for the
+    two Proposed ones is removed. The minimizer step is added as a note. The
+    claim is unchanged.
 - version: 4
   date: '2026-10-29'
   note: note

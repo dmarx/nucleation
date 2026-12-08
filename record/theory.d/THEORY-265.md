@@ -16,24 +16,22 @@ history:
 - version: 2
   date: '2026-10-29'
   note: >-
-    Promoted by the sixteenth status review, at the status review's
-    ruling (the owner delegated these rulings; ADR-057; ADR-047's ruling
-    on one study): NOTE-773 read the paper in full, the title claims no
-    more than the model showed, and nothing in the record contradicts
-    it. The review re-implemented the model from NOTE-773's equations
-    and reproduced it with controls (note of 2026-10-29). The title now
-    names the paper and its setting. Read as covering any coupling
-    ratio, the old wording is contradicted by the re-run, in which
-    random phases already reach the optimum once across-module coupling
-    is 0.1 or more (ADR-047, kind 3). The old title: In a minimal model
-    of bistable deciders in a modular coordination game, phase
-    synchronisation within strongly coupled modules, driven only by each
-    unit's local payoff, makes each module respond to the others as a
-    single unit, and synchrony matched to the modules is needed: global
-    synchrony does not. The promote_when asks for a replication outside
-    the clean game, which is open scope nobody asserts (kind 4), and
-    moves unchanged to QUESTION-337. Its supports entry for
-    CLAIM-172 becomes corroborates (ADR-058).
+    Promoted by the sixteenth status review, at the status review's ruling (the
+    owner delegated these rulings; ADR-057; the ruling on one study): NOTE-773
+    read the paper in full, the title claims no more than the model showed, and
+    nothing in the record contradicts it. The review re-implemented the model
+    from NOTE-773's equations and reproduced it with controls (note of
+    2026-10-29). The title now names the paper and its setting. Read as covering
+    any coupling ratio, the old wording is contradicted by the re-run, in which
+    random phases already reach the optimum once across-module coupling is 0.1
+    or more. The old title: In a minimal model of bistable deciders in a modular
+    coordination game, phase synchronisation within strongly coupled modules,
+    driven only by each unit's local payoff, makes each module respond to the
+    others as a single unit, and synchrony matched to the modules is needed:
+    global synchrony does not. The promote_when asks for a replication outside
+    the clean game, which is open scope nobody asserts (kind 4), and moves
+    unchanged to QUESTION-337. Its supports entry for CLAIM-172 becomes
+    corroborates (ADR-058).
 - version: 3
   date: '2026-11-11'
   note: >-

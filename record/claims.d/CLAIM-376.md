@@ -15,13 +15,13 @@ history:
 - version: 1
   date: '2026-10-19'
   note: >-
-    Filed Active at the owner's direction, carrying out the promotion
-    audit's decision (record/promotion-audit/decisions/THEORY-325.yaml,
-    batch 006, ADR-047). Farrell & Ioannou state that destabilization
-    persists when the operator is stable at each instant without showing
-    it (NOTE-842). This is the record's own construction that shows it, so
-    it is a CLAIM (ADR-032), applied to the paper's switched oscillator
-    with the Floquet multipliers computed in closed form.
+    Filed Active at the owner's direction, carrying out the promotion audit's
+    decision (record/promotion-audit/decisions/THEORY-325.yaml, batch 006).
+    Farrell & Ioannou state that destabilization persists when the operator is
+    stable at each instant without showing it (NOTE-842). This is the record's
+    own construction that shows it, so it is a CLAIM (ADR-032), applied to the
+    paper's switched oscillator with the Floquet multipliers computed in closed
+    form.
 - version: 2
   date: '2026-11-11'
   note: >-

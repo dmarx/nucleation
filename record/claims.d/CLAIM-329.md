@@ -30,13 +30,6 @@ history:
     narrative and place, not a continuation; and the limit to a
     carrier's persistence, from the note of 2026-10-22, is now stated
     under "What it does not say". The title is unchanged.
-- version: 10
-  date: '2026-11-23'
-  note: >-
-    Joins the work governance-of-possibility (ADR-144) at its
-    membership pass of 2026-11-23, under ADR-104's rule: the revised
-    manuscript in scratch/manuscripts/governance-of-possibility/ states
-    its proposition or uses it as a step, in §3.0. No other change.
 - version: 12
   date: '2026-11-25'
   note: metadata

@@ -16,23 +16,21 @@ history:
 - version: 2
   date: '2026-10-19'
   note: >-
-    Narrowed and promoted at the owner's direction, carrying out the
-    promotion audit's decision for THEORY-229 (batch 036, ADR-047 v2).
-    Propositions 4.1, 4.3 and 5.1 were re-derived, in the dated note
-    below; the minimum-norm step is re-proved by interlacing in place of
-    App. B.1's brief argument. The title now covers initialization aligned
-    with the top eigenvectors at a common small scale, where the dynamics
-    are exact and the order is the eigenvalue order. Generic small
-    initialization rests on Result 4.6, an informal derivation, and the
+    Narrowed and promoted at the owner's direction, carrying out the promotion
+    audit's decision for THEORY-229 (batch 036). Propositions 4.1, 4.3 and 5.1
+    were re-derived, in the dated note below; the minimum-norm step is re-proved
+    by interlacing in place of App. B.1's brief argument. The title now covers
+    initialization aligned with the top eigenvectors at a common small scale,
+    where the dynamics are exact and the order is the eigenvalue order. Generic
+    small initialization rests on Result 4.6, an informal derivation, and the
     former promote_when's request for its proof moves to QUESTION-175.
 - version: 3
   date: '2026-10-20'
   note: >-
-    The narrowing-loss sweep (batch 066, ADR-047 v4) filed
-    THEORY-793 as a Proposed THEORY that extends this one, to carry
-    what the narrowing dropped: the stepwise order from generic small
-    initialization, which the paper derives informally (Result 4.6).
-    This entry's status and title are unchanged.
+    The narrowing-loss sweep (batch 066) filed THEORY-793 as a Proposed THEORY
+    that extends this one, to carry what the narrowing dropped: the stepwise
+    order from generic small initialization, which the paper derives informally
+    (Result 4.6). This entry's status and title are unchanged.
 - version: 4
   date: '2026-11-11'
   note: >-

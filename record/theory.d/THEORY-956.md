@@ -17,12 +17,11 @@ history:
 - version: 1
   date: '2026-10-25'
   note: >-
-    Filed Active from NOTE-1161. The reductions are Chaloner and
-    Verdinelli's §2.2 (after Lindley, Stone, DeGroot and Bernardo), and
-    the remark on sequential design is their §5.5. The displayed formulas
-    were lost in the extraction of the technical report, so all three are
-    re-derived below step by step, which meets the condition for Active
-    under ADR-047 v2.
+    Filed Active from NOTE-1161. The reductions are Chaloner and Verdinelli's
+    §2.2 (after Lindley, Stone, DeGroot and Bernardo), and the remark on
+    sequential design is their §5.5. The displayed formulas were lost in the
+    extraction of the technical report, so all three are re-derived below step
+    by step, which meets the condition for Active.
 tags:
 - mathematical-statistics
 - probabilistic-modeling

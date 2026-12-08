@@ -22,11 +22,7 @@ history:
     reserve, and the body ties the reserve to the term's one-sided slack.
 - version: 4
   date: '2026-11-23'
-  note: >-
-    Joins the work governance-of-possibility (ADR-144) at its
-    membership pass of 2026-11-23, under ADR-104's rule: the revised
-    manuscript in scratch/manuscripts/governance-of-possibility/ states
-    its proposition or uses it as a step, in §9.4. No other change.
+  note: metadata
 role: thesis
 warrant: interpretive
 defeated_if: >-

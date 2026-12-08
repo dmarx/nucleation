@@ -21,19 +21,17 @@ history:
 - version: 2
   date: '2026-11-11'
   note: >-
-    Promoted at the status review's ruling (the owner delegated these
-    rulings): ADR-065 §2, a reported title read in full in NOTE-1307,
-    nothing in the record contradicting it. Narrowed first. The old
-    title read "Danieli, Norris and Engdahl report that, among 422 adult
-    children of Holocaust survivors, parents' wartime internment was
-    linked to the children's reported impacts only through the parents'
-    post-war victim style, that the post-war family milieu weighed more
-    than wartime history, and that rarely counting the murdered
-    grandparents as one's own had the largest total effect". The effect
-    of .21 belongs to a two-item scale of broken generational linkages,
-    of which that item is one, so the title now names the scale. The
-    dropped wording was a mis-statement, so it goes to no new entry
-    (ADR-047's routing, kind 3).
+    Promoted at the status review's ruling (the owner delegated these rulings):
+    ADR-065 §2, a reported title read in full in NOTE-1307, nothing in the
+    record contradicting it. Narrowed first. The old title read "Danieli, Norris
+    and Engdahl report that, among 422 adult children of Holocaust survivors,
+    parents' wartime internment was linked to the children's reported impacts
+    only through the parents' post-war victim style, that the post-war family
+    milieu weighed more than wartime history, and that rarely counting the
+    murdered grandparents as one's own had the largest total effect". The effect
+    of .21 belongs to a two-item scale of broken generational linkages, of which
+    that item is one, so the title now names the scale. The dropped wording was
+    a mis-statement, so it goes to no new entry (the routing, kind 3).
 tags:
 - psychopathology-and-treatment
 - social-identity

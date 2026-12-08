@@ -19,12 +19,12 @@ history:
   date: '2026-10-20'
   note: >-
     Narrowed and promoted, carrying out the promotion audit's decision for
-    THEORY-230 (batch 049). The identification is re-derived in the dated
-    note below (ADR-047 v2). The measurement is one study read in full,
-    with every number in the text or a Supplementary Note (ADR-047 v3).
-    "Ten architectures" becomes ten models of three kinds, "far more"
-    becomes the numbers, and "what the shared laws imply" becomes the
-    displacement-matched null. The promote_when moves to QUESTION-216.
+    THEORY-230 (batch 049). The identification is re-derived in the dated note
+    below. The measurement is one study read in full, with every number in the
+    text or a Supplementary Note. "Ten architectures" becomes ten models of
+    three kinds, "far more" becomes the numbers, and "what the shared laws
+    imply" becomes the displacement-matched null. The promote_when moves to
+    QUESTION-216.
 - version: 3
   date: '2026-11-11'
   note: >-

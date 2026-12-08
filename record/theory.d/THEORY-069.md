@@ -48,18 +48,16 @@ history:
 - version: 3
   date: '2026-10-30'
   note: >-
-    The twenty-first status review, at the status review's ruling (the
-    owner delegated these rulings). Haken, Kelso and Bunz 1985 (LIT-588,
-    NOTE-1424) and Kelso, Scholz and Schöner 1986 (LIT-1851,
-    NOTE-1433), read in full, join source. The text said of
-    hysteresis "That is a consequence of Eq. (1), stated here by the
-    record; the read text does not report the hysteresis data"; HKB 1985
-    reports it from Kelso's experiments and derives it, with no data
-    shown (ADR-047 kind 3). Critical fluctuations are now read
-    first-hand. The summary's "Proposed, because the 1985 paper and the
-    1986 stochastic analysis are unread and the data are held as their
-    author reports them" is replaced. The title and status are
-    unchanged.
+    The twenty-first status review, at the status review's ruling (the owner
+    delegated these rulings). Haken, Kelso and Bunz 1985 (LIT-588, NOTE-1424)
+    and Kelso, Scholz and Schöner 1986 (LIT-1851, NOTE-1433), read in full, join
+    source. The text said of hysteresis "That is a consequence of Eq. (1),
+    stated here by the record; the read text does not report the hysteresis
+    data"; HKB 1985 reports it from Kelso's experiments and derives it, with no
+    data shown. Critical fluctuations are now read first-hand. The summary's
+    "Proposed, because the 1985 paper and the 1986 stochastic analysis are
+    unread and the data are held as their author reports them" is replaced. The
+    title and status are unchanged.
 - version: 4
   date: '2026-10-30'
   note: >-

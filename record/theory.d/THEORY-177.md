@@ -16,13 +16,12 @@ history:
   date: '2026-10-19'
   note: >-
     Narrowed and promoted, carrying out the promotion audit's decision for
-    THEORY-177 (batch 045, ADR-047 v2). The dated note below derives the
-    correspondence between canonical models and couplings from the causal-
-    model side, which the promote_when accepts in place of reading Jones's
-    Proposition 8.4. "The least total direct influence" becomes the sum of
-    per-content minima: one model reaches every content's minimum at once
-    only when the system is noncontextual, so in a contextual system the
-    least total is larger.
+    THEORY-177 (batch 045). The dated note below derives the correspondence
+    between canonical models and couplings from the causal- model side, which
+    the promote_when accepts in place of reading Jones's Proposition 8.4. "The
+    least total direct influence" becomes the sum of per-content minima: one
+    model reaches every content's minimum at once only when the system is
+    noncontextual, so in a contextual system the least total is larger.
 tags:
 - contextuality
 - probabilistic-modeling

@@ -17,31 +17,27 @@ history:
 - version: 2
   date: '2026-11-06'
   note: >-
-    Promoted at the status review's ruling (the owner delegated these
-    rulings), under ADR-065 and ADR-047's one-study rule: the title
-    reports the working paper's reduced-form estimates, and NOTE-1648
-    reads it in full; the discrepancy it names against the AER version
-    is in the model's figures, which the title does not assert. The
-    title now names the copy read, since the reduced-form numbers were
-    not checked against the AER version. The old title read:
-    'Cesarini, Lindqvist, Notowidigdo and Östling find, using lottery
-    prizes randomly assigned among Swedish players, that an
-    unconditional wealth shock reduces the winner's gross labour
-    earnings by about 1.1% of the prize a year, beginning in the year
-    of the win and lasting more than ten years, mostly through fewer
-    hours and varying little with age, sex, education or prize size;
-    non-winning spouses reduce theirs by less than half as much, and
+    Promoted at the status review's ruling (the owner delegated these rulings),
+    under ADR-065 and the one-study rule: the title reports the working paper's
+    reduced-form estimates, and NOTE-1648 reads it in full; the discrepancy it
+    names against the AER version is in the model's figures, which the title
+    does not assert. The title now names the copy read, since the reduced-form
+    numbers were not checked against the AER version. The old title read:
+    'Cesarini, Lindqvist, Notowidigdo and Östling find, using lottery prizes
+    randomly assigned among Swedish players, that an unconditional wealth shock
+    reduces the winner's gross labour earnings by about 1.1% of the prize a
+    year, beginning in the year of the win and lasting more than ten years,
+    mostly through fewer hours and varying little with age, sex, education or
+    prize size; non-winning spouses reduce theirs by less than half as much, and
     the authors call the response modest'. The condition asked for an
-    independent study and moves unchanged to QUESTION-425: 'An
-    independent study of randomly assigned lottery prizes or other
-    unconditional wealth shocks, on the Swedish registers or on
-    another country's administrative data, that finds a reduction in
-    the recipient's labour earnings of the same order (about 1% of the
-    windfall a year), appearing in the year of the shock and lasting
-    at least five years, coming mostly through hours, and smaller for
-    the spouse than for the recipient. The lifetime marginal
-    propensity to earn is not asked for: the title does not assert
-    it.'
+    independent study and moves unchanged to QUESTION-425: 'An independent study
+    of randomly assigned lottery prizes or other unconditional wealth shocks, on
+    the Swedish registers or on another country's administrative data, that
+    finds a reduction in the recipient's labour earnings of the same order
+    (about 1% of the windfall a year), appearing in the year of the shock and
+    lasting at least five years, coming mostly through hours, and smaller for
+    the spouse than for the recipient. The lifetime marginal propensity to earn
+    is not asked for: the title does not assert it.'
 - version: 3
   date: '2026-11-11'
   note: >-

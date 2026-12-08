@@ -21,16 +21,15 @@ history:
 - version: 2
   date: '2026-10-19'
   note: >-
-    Promoted from Proposed to Active at the owner's direction, carrying out
-    the promotion audit's decision (record/promotion-audit/decisions/CLAIM-268.yaml,
-    batch 003, ADR-047). The reconstruction step is now written out as a
-    composition argument and no longer grounded on THEORY-176, which is
-    Proposed only for the measured size of the effect. The claim's "not
-    invariant under invertible reparametrisation" reads "not in general
-    invariant", with a construction. The defeat condition's second disjunct
-    was empirical: agreement on the pairs tested cannot refute a statement
-    about what the penalty guarantees. It is restated as a proof of
-    monotonicity. The claim is otherwise unchanged.
+    Promoted from Proposed to Active at the owner's direction, carrying out the
+    promotion audit's decision (record/promotion-audit/decisions/CLAIM-268.yaml,
+    batch 003). The reconstruction step is now written out as a composition argument
+    and no longer grounded on THEORY-176, which is Proposed only for the measured
+    size of the effect. The claim's "not invariant under invertible
+    reparametrisation" reads "not in general invariant", with a construction. The
+    defeat condition's second disjunct was empirical: agreement on the pairs tested
+    cannot refute a statement about what the penalty guarantees. It is restated as a
+    proof of monotonicity. The claim is otherwise unchanged.
 role: thesis
 warrant: demonstrated
 defeated_if: A representation that a map of the stitching class reproduces

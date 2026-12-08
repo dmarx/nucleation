@@ -17,21 +17,18 @@ history:
 - version: 2
   date: '2026-10-29'
   note: >-
-    Narrowed and promoted by the tenth status review (ADR-057;
-    ADR-047's evidence ruling, read in full in NOTE-1131). "Raised",
-    "lowered" and "halved" stated between-test differences as
-    effects of rehearsing, recording and elaborating, and "keeping a
-    copy to revisit" was the authors' reading of the recording
-    category; the figures were checked against Tables 3 and 4. The
-    old title: Between tests, implementation intentions in the
-    contingent if-then format had larger effects than plans that
-    schedule when, where and what without linking cue to response (d
-    = .43 against .29); rehearsing the plan once raised the effect,
-    keeping a copy to revisit lowered it (.31 against .44), and
-    adding how or for how long to a time-and-place cue roughly
-    halved it. The promote_when moves unchanged to
-    QUESTION-309. CLAIM-443 now lists this reading under
-    corroborated_by, not grounds (ADR-058).
+    Narrowed and promoted by the tenth status review (ADR-057; the evidence
+    ruling, read in full in NOTE-1131). "Raised", "lowered" and "halved" stated
+    between-test differences as effects of rehearsing, recording and
+    elaborating, and "keeping a copy to revisit" was the authors' reading of the
+    recording category; the figures were checked against Tables 3 and 4. The old
+    title: Between tests, implementation intentions in the contingent if-then
+    format had larger effects than plans that schedule when, where and what
+    without linking cue to response (d = .43 against .29); rehearsing the plan
+    once raised the effect, keeping a copy to revisit lowered it (.31 against
+    .44), and adding how or for how long to a time-and-place cue roughly halved
+    it. The promote_when moves unchanged to QUESTION-309. CLAIM-443 now lists
+    this reading under corroborated_by, not grounds (ADR-058).
 tags:
 - motivation
 - behavioral-integration

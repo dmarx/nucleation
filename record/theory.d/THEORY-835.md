@@ -17,13 +17,12 @@ history:
 - version: 1
   date: '2026-10-21'
   note: >-
-    Filed Active from NOTE-1033. The result is Kleinberg and
-    Raghavan's Theorem 1, with identity (3) and Theorem 3. The proof of
-    Theorem 1 and identity (3) were re-derived below, and Mallows
-    instances, including the paper's three-firm example, were recomputed
-    by exact enumeration, which meets the condition for Active under
-    ADR-047 v2. Theorems 2 and 3 are the paper's, the second read in its
-    appendix, the first in statement.
+    Filed Active from NOTE-1033. The result is Kleinberg and Raghavan's Theorem
+    1, with identity (3) and Theorem 3. The proof of Theorem 1 and identity (3)
+    were re-derived below, and Mallows instances, including the paper's
+    three-firm example, were recomputed by exact enumeration, which meets the
+    condition for Active. Theorems 2 and 3 are the paper's, the second read in
+    its appendix, the first in statement.
 tags:
 - game-theory
 - search-and-ranking

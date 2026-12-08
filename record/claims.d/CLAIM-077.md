@@ -14,13 +14,13 @@ history:
   note: >-
     Warrant corrected from demonstrated to interpretive at the owner's
     direction, carrying out the promotion audit's decision
-    (record/promotion-audit/decisions/CLAIM-077.yaml, batch 001, ADR-047).
-    The claim is a proposal for how transport should be defined. Its defeat
-    condition is an impossibility claim that only an argument can meet
-    (CLAIM-238, as narrowed by CLAIM-239), and by ADR-043 a check that turns
-    on how a proposal is read is interpretive. The one mechanical
-    consequence, that the condition excludes constant transports, is now
-    stated in the body. The status stays Proposed. The claim is unchanged.
+    (record/promotion-audit/decisions/CLAIM-077.yaml, batch 001). The claim is a
+    proposal for how transport should be defined. Its defeat condition is an
+    impossibility claim that only an argument can meet (CLAIM-238, as narrowed
+    by CLAIM-239), and by ADR-043 a check that turns on how a proposal is read
+    is interpretive. The one mechanical consequence, that the condition excludes
+    constant transports, is now stated in the body. The status stays Proposed.
+    The claim is unchanged.
 - version: 3
   date: '2026-10-29'
   note: >-

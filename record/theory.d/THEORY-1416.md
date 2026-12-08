@@ -25,24 +25,23 @@ history:
   date: '2026-11-06'
   note: >-
     Narrowed and promoted by the twenty-ninth status review, at the status
-    review's ruling (the owner delegated these rulings); ADR-065; ADR-047,
-    kind 3. NOTE-1577 v2 reads in full the parts of the tutorial the title
-    rests on (§§1, 2.1, 3, 4, 5.1). The title now reports what the tutorial
-    states and attributes, and adds the one result it proves (§2.1,
-    pp. 7–8). The old title asserted Halfin and Whitt's results directly,
-    on the strength of a neighbour's report; the attribution is recorded
-    in LIT-2085's status note, and the original stays unread. The old
-    title: Halfin and Whitt: in a many-server queue with Poisson arrivals
-    and exponential service, the probability that an arrival waits tends to
-    a value strictly between zero and one exactly when the number of
-    servers exceeds the offered load by a multiple of its square root, and
-    the scaled number in system then tends to a diffusion that is a
-    negative-drift Brownian motion above full occupancy and an
-    Ornstein–Uhlenbeck process below it. The old promote_when: "The
-    original (Halfin & Whitt 1981) is read and states the iff condition,
-    the limiting delay probability and the diffusion limit for the M/M/s
-    queue as the tutorial reports them." The body's "The tutorial gives no
-    proof of either" was wrong for the delay limit and is corrected.
+    review's ruling (the owner delegated these rulings); ADR-065. NOTE-1577 v2
+    reads in full the parts of the tutorial the title rests on (§§1, 2.1, 3, 4,
+    5.1). The title now reports what the tutorial states and attributes, and
+    adds the one result it proves (§2.1, pp. 7–8). The old title asserted Halfin
+    and Whitt's results directly, on the strength of a neighbour's report; the
+    attribution is recorded in LIT-2085's status note, and the original stays
+    unread. The old title: Halfin and Whitt: in a many-server queue with Poisson
+    arrivals and exponential service, the probability that an arrival waits
+    tends to a value strictly between zero and one exactly when the number of
+    servers exceeds the offered load by a multiple of its square root, and the
+    scaled number in system then tends to a diffusion that is a negative-drift
+    Brownian motion above full occupancy and an Ornstein–Uhlenbeck process below
+    it. The old promote_when: "The original (Halfin & Whitt 1981) is read and
+    states the iff condition, the limiting delay probability and the diffusion
+    limit for the M/M/s queue as the tutorial reports them." The body's "The
+    tutorial gives no proof of either" was wrong for the delay limit and is
+    corrected.
 - version: 3
   date: '2026-11-11'
   note: >-

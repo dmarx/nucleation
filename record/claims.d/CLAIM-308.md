@@ -19,14 +19,14 @@ history:
   date: '2026-10-19'
   note: >-
     Corrected at the owner's direction, carrying out the promotion audit's
-    decision (record/promotion-audit/decisions/CLAIM-308.yaml, batch 002,
-    ADR-047). The title and the lower-bound sentence dropped THEORY-348's
-    "deterministic": no deterministic rule without foresight guarantees
-    better than 2, but a randomized rule can do better in expectation. The
-    qualifier is restored, and a bullet on randomized rules and on small F
-    relative to the per-use overpayment is added. The upper bound was
-    re-derived for the review and holds. The status stays Proposed: this is
-    a counter, and CLAIM-314's objection to it is open.
+    decision (record/promotion-audit/decisions/CLAIM-308.yaml, batch 002). The
+    title and the lower-bound sentence dropped THEORY-348's "deterministic": no
+    deterministic rule without foresight guarantees better than 2, but a
+    randomized rule can do better in expectation. The qualifier is restored, and
+    a bullet on randomized rules and on small F relative to the per-use
+    overpayment is added. The upper bound was re-derived for the review and
+    holds. The status stays Proposed: this is a counter, and CLAIM-314's
+    objection to it is open.
 - version: 3
   date: '2026-10-30'
   note: >-

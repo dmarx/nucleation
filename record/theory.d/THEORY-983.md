@@ -18,11 +18,10 @@ history:
 - version: 1
   date: '2026-10-26'
   note: >-
-    Filed Active from NOTE-1192, the reading of Geiger et al. (2024)
-    in full. One study; the title claims no more than Tables 1 and 2
-    report, names the training-data scoring, and leaves out the
-    brute-force comparison for MoNLI, whose printed row is a copy of
-    Table 1's (ADR-047 v3).
+    Filed Active from NOTE-1192, the reading of Geiger et al. (2024) in full.
+    One study; the title claims no more than Tables 1 and 2 report, names the
+    training-data scoring, and leaves out the brute-force comparison for MoNLI,
+    whose printed row is a copy of Table 1's.
 - version: 2
   date: '2026-11-11'
   note: >-

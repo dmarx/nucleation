@@ -17,13 +17,12 @@ history:
 - version: 2
   date: '2026-11-06'
   note: >-
-    Narrowed and promoted at the status review's ruling (the owner
-    delegated these rulings; ADR-057, ADR-047 kind 3): the title read
-    "reaching a target within a time budget is not monotone in the
-    resource: the target is reached only in a window of levels that
-    more time widens", a universal its body ("can form a window") and
-    defeated_if do not assert. CASE-216, its one premise, was promoted
-    in the same change.
+    Narrowed and promoted at the status review's ruling (the owner delegated
+    these rulings; ADR-057): the title read "reaching a target within a time
+    budget is not monotone in the resource: the target is reached only in a
+    window of levels that more time widens", a universal its body ("can form a
+    window") and defeated_if do not assert. CASE-216, its one premise, was
+    promoted in the same change.
 - version: 3
   date: '2026-11-11'
   note: >-

@@ -14,13 +14,12 @@ history:
 - version: 2
   date: '2026-10-20'
   note: >-
-    Promoted, carrying out the promotion audit's decision for
-    THEORY-282 (batch 051, ADR-047 v2). The title states a
-    possibility, and the dated note below re-derives the construction
-    that proves it (Eq. 3 and Lemma A.1). The promote_when asked for
-    more than the title claims, a replication and a test of the
-    measured cases against the cancelling-subspaces reading, so it
-    moves to a new QUESTION. The title is unchanged.
+    Promoted, carrying out the promotion audit's decision for THEORY-282 (batch
+    051). The title states a possibility, and the dated note below re-derives
+    the construction that proves it (Eq. 3 and Lemma A.1). The promote_when
+    asked for more than the title claims, a replication and a test of the
+    measured cases against the cancelling-subspaces reading, so it moves to a
+    new QUESTION. The title is unchanged.
 - version: 3
   date: '2026-11-11'
   note: >-

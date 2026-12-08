@@ -18,32 +18,28 @@ history:
 - version: 2
   date: '2026-10-30'
   note: >-
-    Narrowed and promoted by the twenty-second status review, at the
-    status review's ruling (the owner delegated these rulings;
-    ADR-065; ADR-047 kind 3 for the narrowing): the title reports one
-    study with its hedges kept, and NOTE-1334 read the paper in full.
-    "In most cases" is restored from the paper (p. 5), and the main
-    results are plots. The wider thesis the paper asserts, that the
-    gain comes from aligning jointly, moves to THEORY-1210,
-    Proposed, which extends this entry and keeps the old condition
-    (ADR-047 kind 1). The old title: "Aligning three networks jointly,
-    through one multi-marginal fused Gromov–Wasserstein coupling with
-    an anchor-based random-walk cost and a cluster decomposition,
-    finds held-out correspondences better than pairwise and existing
-    multi-network methods, in both pairwise and whole-tuple hits, on
-    benchmarks whose true correspondences are consistent across the
-    three networks by construction; whether the joint coupling itself
-    is the cause is not separated from the new cost and the
+    Narrowed and promoted by the twenty-second status review, at the status
+    review's ruling (the owner delegated these rulings; ADR-065): the title
+    reports one study with its hedges kept, and NOTE-1334 read the paper in
+    full. "In most cases" is restored from the paper (p. 5), and the main
+    results are plots. The wider thesis the paper asserts, that the gain comes
+    from aligning jointly, moves to THEORY-1210, Proposed, which extends this
+    entry and keeps the old condition. The old title: "Aligning three networks
+    jointly, through one multi-marginal fused Gromov–Wasserstein coupling with
+    an anchor-based random-walk cost and a cluster decomposition, finds held-out
+    correspondences better than pairwise and existing multi-network methods, in
+    both pairwise and whole-tuple hits, on benchmarks whose true correspondences
+    are consistent across the three networks by construction; whether the joint
+    coupling itself is the cause is not separated from the new cost and the
     clustering" The old promote_when: "An ablation in which a joint
-    multi-marginal coupling and independently fitted pairwise
-    couplings share the same cost, the same anchors and the same
-    search space, scored on held-out correspondences on two kinds of
-    data: data whose true correspondences are transitive, and data
-    where some are not, such as maps through an intermediate network
-    that loses or merges distinctions. The account is supported if the
-    joint fit wins on the first kind without losing pairwise accuracy
-    on the second; it is weakened if it gains only where the truth is
-    consistent by construction. A further comparison of HOT against
+    multi-marginal coupling and independently fitted pairwise couplings share
+    the same cost, the same anchors and the same search space, scored on
+    held-out correspondences on two kinds of data: data whose true
+    correspondences are transitive, and data where some are not, such as maps
+    through an intermediate network that loses or merges distinctions. The
+    account is supported if the joint fit wins on the first kind without losing
+    pairwise accuracy on the second; it is weakened if it gains only where the
+    truth is consistent by construction. A further comparison of HOT against
     other methods on consistent benchmarks does not settle it."
 tags:
 - network-science

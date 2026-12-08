@@ -17,21 +17,20 @@ history:
 - version: 2
   date: '2026-10-20'
   note: >-
-    Narrowed and promoted, carrying out the promotion audit's decision file
-    for THEORY-083 (batches 044 and 052, ADR-047 v3). The figures were read
-    from the plots, not only their captions (NOTE-476, dated note). The
-    title now claims what the plotted runs show: the direction of every
-    measure in all 21 cells, collapse close to complete on MNIST,
-    Fashion-MNIST, SVHN and CIFAR-10, and partial on ImageNet. The body's
-    "monotone across all 21 cells" is corrected. The promote_when,
-    replication outside this protocol and a gradient-descent derivation,
-    moves unchanged in substance to QUESTION-202.
+    Narrowed and promoted, carrying out the promotion audit's decision file for
+    THEORY-083 (batches 044 and 052). The figures were read from the plots, not
+    only their captions (NOTE-476, dated note). The title now claims what the
+    plotted runs show: the direction of every measure in all 21 cells, collapse
+    close to complete on MNIST, Fashion-MNIST, SVHN and CIFAR-10, and partial on
+    ImageNet. The body's "monotone across all 21 cells" is corrected. The
+    promote_when, replication outside this protocol and a gradient-descent
+    derivation, moves unchanged in substance to QUESTION-202.
 - version: 3
   date: '2026-10-20'
   note: >-
-    Note of 2026-10-20 added: the wider claim this entry's narrowing
-    dropped is now filed as THEORY-788, Proposed, which extends
-    this one (ADR-047 v4). The title and status are unchanged.
+    Note of 2026-10-20 added: the wider claim this entry's narrowing dropped is
+    now filed as THEORY-788, Proposed, which extends this one. The title and
+    status are unchanged.
 - version: 4
   date: '2026-11-11'
   note: >-

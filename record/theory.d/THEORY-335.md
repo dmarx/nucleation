@@ -19,22 +19,20 @@ history:
 - version: 2
   date: '2026-10-29'
   note: >-
-    Promoted by the twelfth status review (ADR-057; ADR-047's evidence
-    ruling, studies read in full for a title that claims no more than
-    they showed). Both sources were read in full (NOTE-877, NOTE-876).
-    The title already claimed only the moderations and the failed test;
-    it now names whose findings each are, and corrects "lexical
-    decision" for the fifth experiment, which used continuous
-    identification. The old title: Selective accessibility, the account
-    that comparing a target with a plausible anchor makes
-    anchor-consistent knowledge more accessible and that this knowledge
-    carries anchoring, fits moderations of the effect by applicability,
-    representativeness and plausibility, but its accessibility step has
-    not been measured: the lexical-decision test of it found nothing in
-    five preregistered experiments, with a task that also missed direct
-    priming. The promote_when asked whether the account is true, which
-    the title does not claim. It moves unchanged to QUESTION-323,
-    as THEORY-285's did to QUESTION-303.
+    Promoted by the twelfth status review (ADR-057; the evidence ruling, studies
+    read in full for a title that claims no more than they showed). Both sources
+    were read in full (NOTE-877, NOTE-876). The title already claimed only the
+    moderations and the failed test; it now names whose findings each are, and
+    corrects "lexical decision" for the fifth experiment, which used continuous
+    identification. The old title: Selective accessibility, the account that
+    comparing a target with a plausible anchor makes anchor-consistent knowledge
+    more accessible and that this knowledge carries anchoring, fits moderations
+    of the effect by applicability, representativeness and plausibility, but its
+    accessibility step has not been measured: the lexical-decision test of it
+    found nothing in five preregistered experiments, with a task that also
+    missed direct priming. The promote_when asked whether the account is true,
+    which the title does not claim. It moves unchanged to QUESTION-323, as
+    THEORY-285's did to QUESTION-303.
 tags:
 - cognition
 - social-science

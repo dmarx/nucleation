@@ -35,14 +35,13 @@ history:
 - version: 3
   date: '2026-10-27'
   note: >-
-    Rejected at the owner's decision (2026-10-27, "make em so"), on the
-    note of version 2. The localization part met the entry's own
-    refutation clause (Hase et al., THEORY-1024). Rejected, not
-    Superseded, because nothing replaces that claim. The conjecture
-    that any middle layer could store a fact equally is split out to
-    THEORY-1039, Proposed, under ADR-047's rule on dropped claims
-    (kind 1). The promote_when now states what would reinstate the
-    entry. Title and body are unchanged.
+    Rejected at the owner's decision (2026-10-27, "make em so"), on the note of
+    version 2. The localization part met the entry's own refutation clause (Hase
+    et al., THEORY-1024). Rejected, not Superseded, because nothing replaces
+    that claim. The conjecture that any middle layer could store a fact equally
+    is split out to THEORY-1039, Proposed, under the rule on dropped claims
+    (kind 1). The promote_when now states what would reinstate the entry. Title
+    and body are unchanged.
 tags:
 - representation-learning
 - causality

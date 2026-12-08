@@ -16,22 +16,20 @@ history:
 - version: 2
   date: '2026-10-20'
   note: >-
-    Narrowed and promoted, carrying out the promotion audit's decision
-    for THEORY-272 (batch 051, ADR-047 v3). Hopfield (1982) was read
-    in full and gives its numbers in the text. The title is narrowed
-    to his simulations at N = 30 and 100. The fusion clause is held to
-    the one design at N = 100, and the overload clause to the measured
-    case, no stored pattern stable at N = 100 and n = 500. The
-    forgetting clause, reported only in words, is dropped. The dated
-    note below checks the energy argument and the crosstalk estimate.
-    The large-N request in the promote_when moves to
-    QUESTION-201.
+    Narrowed and promoted, carrying out the promotion audit's decision for
+    THEORY-272 (batch 051). Hopfield (1982) was read in full and gives its
+    numbers in the text. The title is narrowed to his simulations at N = 30 and
+    100. The fusion clause is held to the one design at N = 100, and the
+    overload clause to the measured case, no stored pattern stable at N = 100
+    and n = 500. The forgetting clause, reported only in words, is dropped. The
+    dated note below checks the energy argument and the crosstalk estimate. The
+    large-N request in the promote_when moves to QUESTION-201.
 - version: 3
   date: '2026-10-20'
   note: >-
-    The narrowing-loss sweep (batch 069, ADR-047 v4) filed THEORY-800,
-    Proposed, to carry what the narrowing dropped. This entry's status,
-    title and claims are unchanged; a dated note says what moved.
+    The narrowing-loss sweep (batch 069) filed THEORY-800, Proposed, to carry
+    what the narrowing dropped. This entry's status, title and claims are
+    unchanged; a dated note says what moved.
 - version: 4
   date: '2026-11-11'
   note: >-

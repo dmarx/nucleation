@@ -17,12 +17,11 @@ history:
 - version: 1
   date: '2026-10-26'
   note: >-
-    Filed Active from NOTE-1178, the reading of Templeton et al. (2024)
-    in full. One study; the title claims what its completeness analysis
-    measured on four categories and three dictionaries, and nothing in the
-    record contradicts it (ADR-047 v3). The extrapolation to "a billion
-    alive features" for a once-in-a-billion concept, and the Zipf
-    speculation, are the authors' and are not claimed.
+    Filed Active from NOTE-1178, the reading of Templeton et al. (2024) in full.
+    One study; the title claims what its completeness analysis measured on four
+    categories and three dictionaries, and nothing in the record contradicts it.
+    The extrapolation to "a billion alive features" for a once-in-a-billion
+    concept, and the Zipf speculation, are the authors' and are not claimed.
 - version: 2
   date: '2026-11-11'
   note: >-

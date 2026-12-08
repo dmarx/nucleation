@@ -23,12 +23,6 @@ history:
     Reading review of 2026-11-11, by question: bears_on QUESTION-258
     added. The question's text, against a connected, well-supported
     subgraph: "CLAIM-299 separates the properties." No other change.
-- version: 6
-  date: '2026-11-25'
-  note: >-
-    Joins the work conditions-of-correction (ADR-145): Article 1 of
-    A45 in the exchange "Hyper article interpretation" states its
-    proposition or uses it as a step, in §3. No other change.
 - version: 8
   date: '2026-11-25'
   note: metadata

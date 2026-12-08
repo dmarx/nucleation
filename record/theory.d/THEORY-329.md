@@ -15,32 +15,28 @@ history:
 - version: 2
   date: '2026-10-30'
   note: >-
-    Narrowed and promoted by the twenty-second status review, at the
-    status review's ruling (the owner delegated these rulings;
-    ADR-065; ADR-047 kinds 1 and 3): NOTE-852 read the paper in full,
-    and the title now says what was measured: 32,479 lexicon-scored
-    posts, the fake set tagged by Weibo's fact-checkers after it had
-    spread and the true set from verified accounts, so that the
-    fake-against-true gap may be selection's as well as falsity's, as
-    the body already said. The paper's thesis, that anger makes fake
-    news viral and that fake news on Weibo is angrier, moves to
-    THEORY-1221, Proposed, which extends this entry and keeps the
-    old condition word for word, its matched-comparison refutation
-    clause included (ADR-047 kind 1). The old title: "On Weibo, fake
-    news carries more anger and less joy than true news, and a post's
-    share of anger words goes with more retweets after controls; that
-    anger causes the spread is not shown" The old promote_when: "A
-    randomized or quasi-experimental study in which the anger
-    expressed in a post is varied while its claim, source and topic
-    are held fixed, and sharing is measured as behaviour, on any
-    platform. It promotes the account if anger raises sharing and
-    lowers it for joy; it refutes the causal half if the effect
-    vanishes. A second observational corpus with more controls, or
-    another lexicon on the same Weibo data, cannot settle it: those
-    only re-establish the association, which is already held. The
-    first half (fake news carries more anger than true news) is
-    refuted on Weibo if fake and true posts matched for author, topic
-    and date show no anger gap."
+    Narrowed and promoted by the twenty-second status review, at the status
+    review's ruling (the owner delegated these rulings; ADR-065): NOTE-852 read
+    the paper in full, and the title now says what was measured: 32,479
+    lexicon-scored posts, the fake set tagged by Weibo's fact-checkers after it
+    had spread and the true set from verified accounts, so that the
+    fake-against-true gap may be selection's as well as falsity's, as the body
+    already said. The paper's thesis, that anger makes fake news viral and that
+    fake news on Weibo is angrier, moves to THEORY-1221, Proposed, which extends
+    this entry and keeps the old condition word for word, its matched-comparison
+    refutation clause included. The old title: "On Weibo, fake news carries more
+    anger and less joy than true news, and a post's share of anger words goes
+    with more retweets after controls; that anger causes the spread is not
+    shown" The old promote_when: "A randomized or quasi-experimental study in
+    which the anger expressed in a post is varied while its claim, source and
+    topic are held fixed, and sharing is measured as behaviour, on any platform.
+    It promotes the account if anger raises sharing and lowers it for joy; it
+    refutes the causal half if the effect vanishes. A second observational
+    corpus with more controls, or another lexicon on the same Weibo data, cannot
+    settle it: those only re-establish the association, which is already held.
+    The first half (fake news carries more anger than true news) is refuted on
+    Weibo if fake and true posts matched for author, topic and date show no
+    anger gap."
 tags:
 - social-science
 - emotion-and-affect

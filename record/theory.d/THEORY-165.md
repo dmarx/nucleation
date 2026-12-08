@@ -16,15 +16,14 @@ history:
   note: >-
     Split and promoted from Proposed to Active at the owner's direction,
     carrying out the promotion audit's decision
-    (record/promotion-audit/decisions/THEORY-165.yaml, batch 005, ADR-047).
-    This THEORY now holds what LIT-265 proves, which NOTE-236 read with the
-    supplemental proofs: NCF as the value of the linear programme (Eq. 3)
-    and convexity of CF under mixing (Theorem 2). Piecewise linearity and
-    the Lipschitz bound were, as the summary said, the reader's derivation.
-    They are now CLAIM-372, demonstrated and Active, with a proof that
-    also shows strong duality without the paper's supplement. That met the
-    promote_when's second option. The title is narrowed to the source's part,
-    and the promote_when is removed.
+    (record/promotion-audit/decisions/THEORY-165.yaml, batch 005). This THEORY
+    now holds what LIT-265 proves, which NOTE-236 read with the supplemental
+    proofs: NCF as the value of the linear programme (Eq. 3) and convexity of CF
+    under mixing (Theorem 2). Piecewise linearity and the Lipschitz bound were,
+    as the summary said, the reader's derivation. They are now CLAIM-372,
+    demonstrated and Active, with a proof that also shows strong duality without
+    the paper's supplement. That met the promote_when's second option. The title
+    is narrowed to the source's part, and the promote_when is removed.
 tags:
 - contextuality
 - mathematics

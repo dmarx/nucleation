@@ -16,18 +16,16 @@ history:
 - version: 2
   date: '2026-10-29'
   note: >-
-    Narrowed and promoted by the tenth status review (ADR-057;
-    ADR-047's evidence ruling, read in full in NOTE-1138, the
-    figures from their captions). The title now claims only what the
-    one task, run once per condition, showed. The old title: In a
-    simulated active inference agent, a habit learned by counting
-    the agent's own state transitions and policy choices emerges
-    from goal-directed behaviour, and once acquired it persists, and
-    reinforces itself, after the reward is devalued, while an agent
-    devalued before acquisition switches at once. The promote_when
-    asked for an empirical test the title never claimed, and moves
-    unchanged to QUESTION-313, as THEORY-285's did to
-    QUESTION-303. CLAIM-443 now lists this reading under
+    Narrowed and promoted by the tenth status review (ADR-057; the evidence
+    ruling, read in full in NOTE-1138, the figures from their captions). The
+    title now claims only what the one task, run once per condition, showed. The
+    old title: In a simulated active inference agent, a habit learned by
+    counting the agent's own state transitions and policy choices emerges from
+    goal-directed behaviour, and once acquired it persists, and reinforces
+    itself, after the reward is devalued, while an agent devalued before
+    acquisition switches at once. The promote_when asked for an empirical test
+    the title never claimed, and moves unchanged to QUESTION-313, as
+    THEORY-285's did to QUESTION-303. CLAIM-443 now lists this reading under
     corroborated_by, not grounds (ADR-058).
 tags:
 - learning-and-conditioning

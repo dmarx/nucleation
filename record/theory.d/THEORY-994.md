@@ -18,13 +18,12 @@ history:
 - version: 1
   date: '2026-10-26'
   note: >-
-    Filed Active from NOTE-1185. One study; the sections that measure
-    this (Evaluating Mechanistic Faithfulness and the appendix Validating
-    the Replacement Model) were read in full. The title claims no more than
-    they measured, on one model, with the authors' qualitative wording kept
-    where the figures could not be read (ADR-047 v3). The two figures the
-    article gives for one-layer agreement disagree, and the title uses
-    neither.
+    Filed Active from NOTE-1185. One study; the sections that measure this
+    (Evaluating Mechanistic Faithfulness and the appendix Validating the
+    Replacement Model) were read in full. The title claims no more than they
+    measured, on one model, with the authors' qualitative wording kept where the
+    figures could not be read. The two figures the article gives for one-layer
+    agreement disagree, and the title uses neither.
 - version: 2
   date: '2026-11-11'
   note: >-

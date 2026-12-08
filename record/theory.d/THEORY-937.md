@@ -19,38 +19,35 @@ history:
 - version: 2
   date: '2026-10-30'
   note: >-
-    Promoted by the twenty-third status review, at the status review's
-    ruling (the owner delegated these rulings; ADR-065). The title's first
-    clause is a derivation: NOTE-1147 and this entry re-derived it when
-    filed, and the review checked it as a second checker, step by step
-    and by finite differences with controls (note below; the script is
-    re-run by another reader before the ruling, ADR-065 §5). The rest
-    reports what one study read in full measured, with its hedges, and
-    nothing in the record contradicts it. Narrowed first, two
-    mis-statements (ADR-047 kind 3, note below): "gains responsibility"
-    holds for the gate's logit, while with more than two experts the
-    mixing proportion of a better-than-average expert can fall; and the
-    backpropagation networks had "roughly equal parameter counts", not an
-    equal size. The old title: "When a mixture of experts is trained on
-    the error of a single expert chosen stochastically by the gate, or on
-    the negative log-likelihood of the mixture, an expert that fits a case
-    better than the gate-weighted average gains responsibility for it; on
-    a four-class vowel task, mixtures of 4 or 8 linear experts learned in
-    about half the epochs of backpropagation networks of equal size, at
-    equal accuracy, and divided the task by class pair, leaving all but 2
-    or 3 experts with mixing proportions effectively zero". What the
-    condition asked beyond the title, a second study on another task,
+    Promoted by the twenty-third status review, at the status review's ruling
+    (the owner delegated these rulings; ADR-065). The title's first clause is a
+    derivation: NOTE-1147 and this entry re-derived it when filed, and the
+    review checked it as a second checker, step by step and by finite
+    differences with controls (note below; the script is re-run by another
+    reader before the ruling, ADR-065 §5). The rest reports what one study read
+    in full measured, with its hedges, and nothing in the record contradicts it.
+    Narrowed first, two mis-statements (note below): "gains responsibility"
+    holds for the gate's logit, while with more than two experts the mixing
+    proportion of a better-than-average expert can fall; and the backpropagation
+    networks had "roughly equal parameter counts", not an equal size. The old
+    title: "When a mixture of experts is trained on the error of a single expert
+    chosen stochastically by the gate, or on the negative log-likelihood of the
+    mixture, an expert that fits a case better than the gate-weighted average
+    gains responsibility for it; on a four-class vowel task, mixtures of 4 or 8
+    linear experts learned in about half the epochs of backpropagation networks
+    of equal size, at equal accuracy, and divided the task by class pair,
+    leaving all but 2 or 3 experts with mixing proportions effectively zero".
+    What the condition asked beyond the title, a second study on another task,
     moves to QUESTION-349 (ADR-065 §3). The old promote_when: "A checked
-    derivation, recorded here, that under the error of Eq. 1.3 the
-    gradient for each expert is its posterior responsibility for the case
-    times its error, and that with a uniform gate and every error above 1
-    the best-fitting expert takes the largest step and under Eq. 1.2 the
-    smallest (made when filed, from NOTE-1147); together with a second
-    study, on another task, in which mixtures trained this way leave most
-    experts with near-zero mixing proportions while matching a dense
-    network of equal size. It is refuted if the gradients differ from
-    those stated, or if the vowel result does not replicate. Whether the
-    idle experts could regain responsibility is a separate question, and a
+    derivation, recorded here, that under the error of Eq. 1.3 the gradient for
+    each expert is its posterior responsibility for the case times its error,
+    and that with a uniform gate and every error above 1 the best-fitting expert
+    takes the largest step and under Eq. 1.2 the smallest (made when filed, from
+    NOTE-1147); together with a second study, on another task, in which mixtures
+    trained this way leave most experts with near-zero mixing proportions while
+    matching a dense network of equal size. It is refuted if the gradients
+    differ from those stated, or if the vowel result does not replicate. Whether
+    the idle experts could regain responsibility is a separate question, and a
     result about it neither promotes nor refutes this."
 tags:
 - learning-theory

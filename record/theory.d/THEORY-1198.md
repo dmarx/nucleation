@@ -22,23 +22,22 @@ history:
 - version: 1
   date: '2026-10-30'
   note: >-
-    Filed by the twenty-second status review, at the status review's
-    ruling (the owner delegated these rulings; ADR-065, ADR-047 kind 1),
-    as the wider thesis of LIT-1473 beside THEORY-911, which was narrowed
-    and promoted. It inherits THEORY-911's old promote_when with its first
-    clause struck under ADR-065 §4: the clause asked for the version of
-    record, and no discrepancy between that version and the working paper
-    read is named. The rest is kept word for word. The old condition in
-    full: "The version of record (Journal of Legal Studies 2022) read and
-    found to report the same counts and duration gap; and an independent
-    coding of lawfulness, by legal sources rather than news searches
-    (court rulings, constitutional texts against decrees), of the same or
-    a comparable universe of national states of emergency that reproduces
-    the two patterns: unlawful ones concentrated after political turmoil
-    rather than natural disasters, and lasting much longer than lawful
-    ones. It is refuted if such a coding finds unlawfulness spread evenly
-    across causes, or the duration gap explained by the coding rule that
-    counts overlong SOEs as unlawful."
+    Filed by the twenty-second status review, at the status review's ruling (the
+    owner delegated these rulings; ADR-065), as the wider thesis of LIT-1473
+    beside THEORY-911, which was narrowed and promoted. It inherits THEORY-911's
+    old promote_when with its first clause struck under ADR-065 §4: the clause
+    asked for the version of record, and no discrepancy between that version and
+    the working paper read is named. The rest is kept word for word. The old
+    condition in full: "The version of record (Journal of Legal Studies 2022)
+    read and found to report the same counts and duration gap; and an
+    independent coding of lawfulness, by legal sources rather than news searches
+    (court rulings, constitutional texts against decrees), of the same or a
+    comparable universe of national states of emergency that reproduces the two
+    patterns: unlawful ones concentrated after political turmoil rather than
+    natural disasters, and lasting much longer than lawful ones. It is refuted
+    if such a coding finds unlawfulness spread evenly across causes, or the
+    duration gap explained by the coding rule that counts overlong SOEs as
+    unlawful."
 tags:
 - society-and-governance
 date: '2026-10-30'

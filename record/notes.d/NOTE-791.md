@@ -19,9 +19,9 @@ history:
   date: '2026-10-19'
   note: >-
     Annotated for the promotion audit's batch 012
-    (record/promotion-audit/decisions/THEORY-257.yaml, ADR-047). C4's
-    p > 1 half is now proved (THEORY-733). Its p = 1 half, exact
-    solutions "at all scales" generically, fails over the reals.
+    (record/promotion-audit/decisions/THEORY-257.yaml). C4's p > 1 half is now
+    proved (THEORY-733). Its p = 1 half, exact solutions "at all scales"
+    generically, fails over the reals.
 date: '2026-10-14'
 summary: >-
   A coarse-graining Y = f(X) is dynamically independent when the

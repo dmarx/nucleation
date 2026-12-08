@@ -17,13 +17,12 @@ history:
 - version: 1
   date: '2026-10-27'
   note: >-
-    Filed Active from NOTE-1193, the reading of Marks, Treutlein et
-    al. (2025) in full. One study, read in full; the title claims no more
-    than it measured on its main split (two further splits are reported as
-    qualitatively similar), and nothing in the record contradicts it
-    (ADR-047 v3). The authors' reading, that the model has learned an
-    objective of reward-model sycophancy, is kept in the body as their
-    interpretation under their behavioural definition.
+    Filed Active from NOTE-1193, the reading of Marks, Treutlein et al. (2025)
+    in full. One study, read in full; the title claims no more than it measured
+    on its main split (two further splits are reported as qualitatively
+    similar), and nothing in the record contradicts it. The authors' reading,
+    that the model has learned an objective of reward-model sycophancy, is kept
+    in the body as their interpretation under their behavioural definition.
 - version: 2
   date: '2026-11-14'
   note: >-

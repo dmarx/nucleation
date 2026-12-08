@@ -17,21 +17,19 @@ history:
   date: '2026-10-19'
   note: >-
     Narrowed and promoted, carrying out the promotion audit's decision for
-    THEORY-181 (batch 043, ADR-047 v2 and v3). The theorem is re-derived
-    in the dated note below and the title names its model: zero training
-    loss and an injective decoder. The critical-fraction clause is held to
-    the one size Liu et al. measured, non-modular addition with p = 10 and
-    1D embeddings. The former promote_when, a test across sizes, moves to
-    QUESTION-199.
+    THEORY-181 (batch 043). The theorem is re-derived in the dated note below
+    and the title names its model: zero training loss and an injective decoder.
+    The critical-fraction clause is held to the one size Liu et al. measured,
+    non-modular addition with p = 10 and 1D embeddings. The former promote_when,
+    a test across sizes, moves to QUESTION-199.
 - version: 3
   date: '2026-10-20'
   note: >-
-    The wider claim this account dropped when it was narrowed, that
-    grokking's critical training fraction is where the training set fixes
-    the representation, for addition at every group size, as the paper
-    proposes, is filed as the Proposed THEORY-782, which extends this
-    one (ADR-047 v4, narrowing-loss sweep, batch 068). Status and title
-    are unchanged.
+    The wider claim this account dropped when it was narrowed, that grokking's
+    critical training fraction is where the training set fixes the
+    representation, for addition at every group size, as the paper proposes, is
+    filed as the Proposed THEORY-782, which extends this one (narrowing-loss
+    sweep, batch 068). Status and title are unchanged.
 - version: 4
   date: '2026-11-11'
   note: >-

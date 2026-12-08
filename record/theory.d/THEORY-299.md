@@ -18,19 +18,18 @@ history:
   note: >-
     Narrowed and promoted from Proposed to Active at the owner's direction,
     carrying out the promotion audit's decision
-    (record/promotion-audit/decisions/THEORY-299.yaml, batch 013, ADR-047).
-    The title said the embeddings are "scored by its Laplacian". That is
-    exact for the squared-Euclidean scores LIT-232 writes throughout, but
-    several of the original models use an unsquared or ℓ1 norm of the same
-    coboundary, for which the per-triple score is still a function of the
-    coboundary while the summed score is not the Laplacian form. The title
-    now says so. The identifications, the zero section and the degeneracy
-    of a positive-only objective are re-derived below. The promote_when's
-    request for a proof or counterexample about bilinear scores tests a
-    claim the title does not make. It moves to QUESTION-148. Under the
-    owner's rule of 2026-10-19 (ADR-047), the re-derivation meets the
-    request for a second check of the identifications. The promote_when is
-    removed.
+    (record/promotion-audit/decisions/THEORY-299.yaml, batch 013). The title
+    said the embeddings are "scored by its Laplacian". That is exact for the
+    squared-Euclidean scores LIT-232 writes throughout, but several of the
+    original models use an unsquared or ℓ1 norm of the same coboundary, for
+    which the per-triple score is still a function of the coboundary while the
+    summed score is not the Laplacian form. The title now says so. The
+    identifications, the zero section and the degeneracy of a positive-only
+    objective are re-derived below. The promote_when's request for a proof or
+    counterexample about bilinear scores tests a claim the title does not make.
+    It moves to QUESTION-148. Under the owner's rule of 2026-10-19, the
+    re-derivation meets the request for a second check of the identifications.
+    The promote_when is removed.
 - version: 3
   date: '2026-11-11'
   note: >-

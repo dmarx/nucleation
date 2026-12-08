@@ -19,21 +19,9 @@ history:
 - version: 2
   date: '2026-10-29'
   note: >-
-    Narrowed and promoted by the fourteenth status review (ADR-057;
-    ADR-047's evidence ruling: the Board's chapter, LIT-734, read in full
-    in NOTE-578, for a title that claims no more than the Board found), at
-    the status review's ruling (the owner delegated these rulings). The
-    title now attributes the finding to the Board, whose evidence lies in
-    parts of the report the record has not read, and says the institutional
-    causes recurred rather than that one cause was shared, as CASE-138 was
-    narrowed on 2026-10-22. The old title: At NASA, as the Columbia Accident Investigation Board found, the Challenger and Columbia accidents had the same organizational cause: evidence that the design was not performing as expected was repeatedly reinterpreted as acceptable, each decision seeming correct in itself and each survived anomaly justifying the next flight, while budget and schedule pressure, consensus sign-off, a hierarchy that kept dissent from rising and a safety organization dependent on the program it oversaw sustained the pattern for twenty years and undid post-Challenger reforms. "The same
-    organizational cause" is not kept as a Proposed entry (ADR-047, kind
-    3): it overstated the Board's own finding that the causes were not
-    fixed. The promote_when asked for evidence beyond NASA that the pattern
-    is general and causal, which the title never claimed, and moves
-    unchanged to QUESTION-334, as THEORY-285's did to QUESTION-303.
-    CLAIM-422 now lists this reading under corroborated_by (ADR-058), and
-    the supports edge to it is removed.
+    Narrowed and promoted by the fourteenth status review (ADR-057; the evidence ruling: the Board's chapter, LIT-734, read in full in NOTE-578, for a title that claims no more than the Board found), at the status review's ruling (the owner delegated these rulings). The title now attributes the finding to the Board, whose evidence lies in parts of the report the record has not read, and says the institutional causes recurred rather than that one cause was shared, as CASE-138 was narrowed on 2026-10-22. The old title: At NASA, as the Columbia Accident Investigation Board found, the Challenger and Columbia
+    accidents had the same organizational cause: evidence that the design was not performing as expected was repeatedly reinterpreted as acceptable, each decision seeming correct in itself and each survived anomaly justifying the next flight, while budget and schedule pressure, consensus sign-off, a hierarchy that kept dissent from rising and a safety organization dependent on the program it oversaw sustained the pattern for twenty years and undid post-Challenger reforms. "The same organizational cause" is not kept as a Proposed entry: it overstated the Board's own finding that the causes were not fixed.
+    The promote_when asked for evidence beyond NASA that the pattern is general and causal, which the title never claimed, and moves unchanged to QUESTION-334, as THEORY-285's did to QUESTION-303. CLAIM-422 now lists this reading under corroborated_by (ADR-058), and the supports edge to it is removed.
 tags:
 - social-science
 - society-and-governance

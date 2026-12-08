@@ -20,23 +20,21 @@ history:
   date: '2026-11-06'
   note: >-
     Narrowed and promoted at the status review's ruling (the owner delegated
-    these rulings), under ADR-065 and ADR-047's routing. NOTE-1614 records
-    the 2^Vi count as numerical for Vi from 2 to 8 on four-boundary-vertex
-    triangulations and proven only for Henneberg-1 triangulations, so "show
-    ... generically" claimed more than the paper shows. The title now says
-    what was computed and proven, and nothing in the record contradicts it.
-    The general thesis moves, without the attribution, to THEORY-1532,
-    which extends this entry and keeps the old condition. The old title:
-    Chen and Santangelo show that a flat triangulated rigid origami sits at
-    a singular point of its configuration space where generically 2^Vi
-    folding branches meet, one pair for each pattern of vertex popping
-    states, so folding from flat is exponentially ambiguous. The old
-    condition: A proof, or an independent computation on generic
-    triangulations that are not H1, that the number of real branches of
+    these rulings), under ADR-065 and the routing. NOTE-1614 records the 2^Vi
+    count as numerical for Vi from 2 to 8 on four-boundary-vertex triangulations
+    and proven only for Henneberg-1 triangulations, so "show ... generically"
+    claimed more than the paper shows. The title now says what was computed and
+    proven, and nothing in the record contradicts it. The general thesis moves,
+    without the attribution, to THEORY-1532, which extends this entry and keeps
+    the old condition. The old title: Chen and Santangelo show that a flat
+    triangulated rigid origami sits at a singular point of its configuration
+    space where generically 2^Vi folding branches meet, one pair for each
+    pattern of vertex popping states, so folding from flat is exponentially
+    ambiguous. The old condition: A proof, or an independent computation on
+    generic triangulations that are not H1, that the number of real branches of
     nearly-flat configurations meeting at the flat state of a
     four-boundary-vertex triangulated rigid origami is 2^Vi, and that the
-    branches pair with the patterns of vertex popping states up to global
-    sign.
+    branches pair with the patterns of vertex popping states up to global sign.
 - version: 3
   date: '2026-11-11'
   note: >-

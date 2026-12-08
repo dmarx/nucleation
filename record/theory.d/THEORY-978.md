@@ -14,10 +14,9 @@ history:
 - version: 1
   date: '2026-10-26'
   note: >-
-    Filed Active from NOTE-1168. It follows from the algorithm as the
-    post defines it, which the authors state as a limitation; the record
-    re-derived it from the pseudocode and checked it in a small simulation
-    (ADR-047 v2).
+    Filed Active from NOTE-1168. It follows from the algorithm as the post
+    defines it, which the authors state as a limitation; the record re-derived
+    it from the pseudocode and checked it in a small simulation.
 - version: 3
   date: '2026-11-11'
   note: >-

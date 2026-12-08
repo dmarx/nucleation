@@ -18,23 +18,20 @@ history:
 - version: 2
   date: '2026-10-29'
   note: >-
-    Narrowed and promoted by the eighth status review (ADR-057;
-    ADR-047's evidence ruling, one study read in full for a title that
-    claims no more than it showed). The model was read in full in
-    version 2 (NOTE-766), without the figures or the supplement;
-    version 3 could not be reached. The title now claims only what the
-    simulations showed: one run per phenotype under the vulnerable
-    weights, and a precision manipulation that makes the attenuation
-    policy less vigorous rather than removing symptoms. The old title:
-    In an active-inference model of post-traumatic context inference,
-    an overly precise prior that one is in a harmful context makes
-    exploratory sampling look uninformative, so the agent attenuates
-    the periphery, never receives the evidence that would correct the
-    prior, and the belief sustains itself; lowering precision removes
-    the symptoms without correcting the prior. The promote_when asked
-    for evidence from people, which the title never claimed, and moves
-    unchanged to QUESTION-303, as THEORY-178's did to
-    QUESTION-172.
+    Narrowed and promoted by the eighth status review (ADR-057; the evidence
+    ruling, one study read in full for a title that claims no more than it
+    showed). The model was read in full in version 2 (NOTE-766), without the
+    figures or the supplement; version 3 could not be reached. The title now
+    claims only what the simulations showed: one run per phenotype under the
+    vulnerable weights, and a precision manipulation that makes the attenuation
+    policy less vigorous rather than removing symptoms. The old title: In an
+    active-inference model of post-traumatic context inference, an overly
+    precise prior that one is in a harmful context makes exploratory sampling
+    look uninformative, so the agent attenuates the periphery, never receives
+    the evidence that would correct the prior, and the belief sustains itself;
+    lowering precision removes the symptoms without correcting the prior. The
+    promote_when asked for evidence from people, which the title never claimed,
+    and moves unchanged to QUESTION-303, as THEORY-178's did to QUESTION-172.
 tags:
 - psychopathology-and-treatment
 - neuroscience

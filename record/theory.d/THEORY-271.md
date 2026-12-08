@@ -14,12 +14,12 @@ history:
 - version: 2
   date: '2026-10-20'
   note: >-
-    Promoted, carrying out the promotion audit's decision for THEORY-271
-    (batch 050, ADR-047 v2). The dated note below proves Theorem 1 for every
-    labelling of subjects to vertices and for any number d of aspects with
-    the full 2^d subjects, which meets both parts of the former
-    promote_when, and checks the three-aspect case numerically over all
-    40,320 labellings. The title is unchanged.
+    Promoted, carrying out the promotion audit's decision for THEORY-271 (batch
+    050). The dated note below proves Theorem 1 for every labelling of subjects
+    to vertices and for any number d of aspects with the full 2^d subjects,
+    which meets both parts of the former promote_when, and checks the
+    three-aspect case numerically over all 40,320 labellings. The title is
+    unchanged.
 - version: 3
   date: '2026-11-11'
   note: >-

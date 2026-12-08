@@ -16,15 +16,14 @@ history:
 - version: 1
   date: '2026-10-27'
   note: >-
-    Filed Active from NOTE-1206, the reading of Olah et al. (2020) in
-    full. The counts were re-derived on 2026-10-27 by parsing the
-    article's neuron grids and checked against the five taxonomy files it
-    offers for download, which agree unit for unit; the rule for a
-    flagged group is stated below, so the count can be repeated. One
-    study, read in full; the title claims no more than the article states
-    and its grids show, and nothing in the record contradicts it
-    (ADR-047 v3). The authors' wider claim, that the families are real
-    and recur across models, is THEORY-1040, Proposed.
+    Filed Active from NOTE-1206, the reading of Olah et al. (2020) in full. The
+    counts were re-derived on 2026-10-27 by parsing the article's neuron grids
+    and checked against the five taxonomy files it offers for download, which
+    agree unit for unit; the rule for a flagged group is stated below, so the
+    count can be repeated. One study, read in full; the title claims no more
+    than the article states and its grids show, and nothing in the record
+    contradicts it. The authors' wider claim, that the families are real and
+    recur across models, is THEORY-1040, Proposed.
 tags:
 - representation-learning
 date: '2026-10-27'

@@ -18,23 +18,22 @@ history:
   date: '2026-10-19'
   note: >-
     Narrowed and promoted from Proposed to Active at the owner's direction,
-    carrying out the promotion audit's decision for THEORY-187 (batch 027,
-    ADR-047). The title stated the depth law for any deep linear network; it
-    now names the start the exact theory covers, whitened inputs and
-    decoupled, balanced initial weights, and how iterations are counted. The
-    mode equations, the finite-depth plateau exponent (N_l − 3)/(N_l − 1) that
-    NOTE-667 did not check, the stable step size and the iteration count are
-    re-derived in the note of 2026-10-19 below (ADR-047 v2). The promote_when
-    asked about starts off the decoupled set, which the body disclaims. It
-    moves, unchanged, to QUESTION-166.
+    carrying out the promotion audit's decision for THEORY-187 (batch 027). The
+    title stated the depth law for any deep linear network; it now names the
+    start the exact theory covers, whitened inputs and decoupled, balanced
+    initial weights, and how iterations are counted. The mode equations, the
+    finite-depth plateau exponent (N_l − 3)/(N_l − 1) that NOTE-667 did not
+    check, the stable step size and the iteration count are re-derived in the
+    note of 2026-10-19 below. The promote_when asked about starts off the
+    decoupled set, which the body disclaims. It moves, unchanged, to
+    QUESTION-166.
 - version: 3
   date: '2026-10-20'
   note: >-
-    The narrowing-loss sweep (batch 066, ADR-047 v4) filed
-    THEORY-792 as a Proposed THEORY that extends this one, to carry
-    what the narrowing dropped: the depth law from generic starts, such
-    as random orthogonal weights, which the paper argues from
-    simulation. This entry's status and title are unchanged.
+    The narrowing-loss sweep (batch 066) filed THEORY-792 as a Proposed THEORY
+    that extends this one, to carry what the narrowing dropped: the depth law
+    from generic starts, such as random orthogonal weights, which the paper
+    argues from simulation. This entry's status and title are unchanged.
 - version: 4
   date: '2026-11-11'
   note: >-

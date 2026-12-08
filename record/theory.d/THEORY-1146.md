@@ -18,33 +18,29 @@ history:
 - version: 2
   date: '2026-10-30'
   note: >-
-    Narrowed and promoted by the twenty-second status review, at the
-    status review's ruling (the owner delegated these rulings;
-    ADR-065; ADR-047 kind 3 for the narrowing): NOTE-1347 read the
-    paper in full. The old title stated universally that under
-    confounding the partitions differ and that the information
-    bottleneck learns useless distinctions and misses causal ones;
-    confounding makes that possible, not necessary, so the title now
-    says "can" and reports what happened in the two confounded toy
-    models. That the causal partition is the optimum is THEORY-1125.
-    Whether search finds it on larger systems moves to
-    QUESTION-346, which this entry now bears on. The old title:
-    "Under confounding the partition of a variable X by what it
-    predicts about a target Y differs from its partition by what
-    setting it does to Y, so the information bottleneck at full
-    sufficiency learns distinctions no intervention could use and
-    misses ones only intervention reveals, while the causal
-    information bottleneck, computed from observational data through a
-    backdoor set, recovers the causal partition; in three toy models
-    projected gradient search found it in 95 to 100 percent of runs"
-    The old promote_when: "Results on causal systems larger than toy
-    SCMs, with confounding and a known causal partition, in which the
-    information bottleneck at full sufficiency recovers the
-    observational partition by p(y | x) and the causal bottleneck,
-    computed through an adjustment set, recovers the partition by p(y
-    | do(x)), reliably and with the optimiser's failure rate reported;
-    or a case where the observational and causal partitions differ and
-    the causal bottleneck does not find the latter."
+    Narrowed and promoted by the twenty-second status review, at the status
+    review's ruling (the owner delegated these rulings; ADR-065): NOTE-1347 read
+    the paper in full. The old title stated universally that under confounding
+    the partitions differ and that the information bottleneck learns useless
+    distinctions and misses causal ones; confounding makes that possible, not
+    necessary, so the title now says "can" and reports what happened in the two
+    confounded toy models. That the causal partition is the optimum is
+    THEORY-1125. Whether search finds it on larger systems moves to
+    QUESTION-346, which this entry now bears on. The old title: "Under
+    confounding the partition of a variable X by what it predicts about a target
+    Y differs from its partition by what setting it does to Y, so the
+    information bottleneck at full sufficiency learns distinctions no
+    intervention could use and misses ones only intervention reveals, while the
+    causal information bottleneck, computed from observational data through a
+    backdoor set, recovers the causal partition; in three toy models projected
+    gradient search found it in 95 to 100 percent of runs" The old promote_when:
+    "Results on causal systems larger than toy SCMs, with confounding and a
+    known causal partition, in which the information bottleneck at full
+    sufficiency recovers the observational partition by p(y | x) and the causal
+    bottleneck, computed through an adjustment set, recovers the partition by
+    p(y | do(x)), reliably and with the optimiser's failure rate reported; or a
+    case where the observational and causal partitions differ and the causal
+    bottleneck does not find the latter."
 tags:
 - causality
 - information-theory

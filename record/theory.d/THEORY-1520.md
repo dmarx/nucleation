@@ -19,20 +19,19 @@ history:
 - version: 2
   date: '2026-11-06'
   note: >-
-    Promoted at the status review's ruling (the owner delegated these
-    rulings), under ADR-065: the title reports what the source holds,
-    read in full in NOTE-1708, and nothing in the record contradicts the
-    report. Its promote_when asked that the authors be right, which is
-    more than the title asserts; it moves word for word to
-    THEORY-1547, Proposed, which extends this entry (ADR-047 kind
-    1). The old condition: A controlled study, or a review of controlled
-    studies, finds that within tutored problem solving, where the
-    learner does the steps and help is added on failure, adding
-    step-level feedback or explanatory help improves post-test learning
-    over withholding it; that support faded with measured competence
-    matches or beats fixed support on post-tests taken without the
-    support; and that learners given control of help seek it less well
-    than a rule set on their measured performance would give it.
+    Promoted at the status review's ruling (the owner delegated these rulings),
+    under ADR-065: the title reports what the source holds, read in full in
+    NOTE-1708, and nothing in the record contradicts the report. Its
+    promote_when asked that the authors be right, which is more than the title
+    asserts; it moves word for word to THEORY-1547, Proposed, which extends this
+    entry. The old condition: A controlled study, or a review of controlled
+    studies, finds that within tutored problem solving, where the learner does
+    the steps and help is added on failure, adding step-level feedback or
+    explanatory help improves post-test learning over withholding it; that
+    support faded with measured competence matches or beats fixed support on
+    post-tests taken without the support; and that learners given control of
+    help seek it less well than a rule set on their measured performance would
+    give it.
 - version: 3
   date: '2026-11-11'
   note: >-

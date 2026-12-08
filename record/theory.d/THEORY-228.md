@@ -15,15 +15,14 @@ history:
 - version: 2
   date: '2026-10-19'
   note: >-
-    Narrowed and promoted, carrying out the promotion audit's decision
-    for THEORY-228 (batch 037, ADR-047 v2). Theorem 3.8 was re-derived
-    step by step on a finite augmentation space, in the dated note below,
-    citing only the higher-order Cheeger inequality. The title now says
-    "on a finite augmentation space" and "up to constant and logarithmic
-    factors", and it names α as Assumption 3.6 does: the error of
-    recovering the label from an augmentation. The promote_when's two
-    further results, a proof off a finite space and a measurement showing
-    the bound non-vacuous, move to QUESTION-183.
+    Narrowed and promoted, carrying out the promotion audit's decision for
+    THEORY-228 (batch 037). Theorem 3.8 was re-derived step by step on a finite
+    augmentation space, in the dated note below, citing only the higher-order
+    Cheeger inequality. The title now says "on a finite augmentation space" and
+    "up to constant and logarithmic factors", and it names α as Assumption 3.6
+    does: the error of recovering the label from an augmentation. The
+    promote_when's two further results, a proof off a finite space and a
+    measurement showing the bound non-vacuous, move to QUESTION-183.
 - version: 3
   date: '2026-11-11'
   note: >-

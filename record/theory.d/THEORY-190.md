@@ -18,18 +18,18 @@ history:
   date: '2026-10-20'
   note: >-
     Narrowed and promoted, carrying out the promotion audit's decision for
-    THEORY-190 (batch 048, ADR-047 v2): the closure is proved at large
-    separation with its error bounded, and an exact computation shows it
-    failing between nearby supernodes, the two outcomes the promote_when
-    allows. "Approximately closed" becomes asymptotic closure with the
-    short-range excess named. The degree flow, which rests on the closure at
-    every separation, leaves the title and moves to QUESTION-203.
+    THEORY-190 (batch 048): the closure is proved at large separation with its
+    error bounded, and an exact computation shows it failing between nearby
+    supernodes, the two outcomes the promote_when allows. "Approximately closed"
+    becomes asymptotic closure with the short-range excess named. The degree
+    flow, which rests on the closure at every separation, leaves the title and
+    moves to QUESTION-203.
 - version: 3
   date: '2026-10-20'
   note: >-
-    The narrowing-loss sweep (batch 069, ADR-047 v4) filed THEORY-799 and THEORY-803,
-    Proposed, to carry what the narrowing dropped. This entry's status,
-    title and claims are unchanged; a dated note says what moved.
+    The narrowing-loss sweep (batch 069) filed THEORY-799 and THEORY-803, Proposed,
+    to carry what the narrowing dropped. This entry's status, title and claims are
+    unchanged; a dated note says what moved.
 - version: 4
   date: '2026-11-11'
   note: >-

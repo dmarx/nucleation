@@ -49,6 +49,7 @@ summary: >-
   that order. Constant metrics, deterministic, and the bound d on how fast
   the manifold moves is needed along the trajectory.
 ---
+<!-- inactive-ok-file: ADR-047 — Superseded; the rule a history item says this entry was promoted or narrowed under, cited as history -->
 <!-- inactive-ok-file: THEORY-2043 — Proposed; cited in this filing of 2026-11-19 -->
 
 # THEORY-773: Slow-manifold error is O(ε) under contraction

@@ -19,11 +19,10 @@ history:
 - version: 1
   date: '2026-10-26'
   note: >-
-    Filed Active from NOTE-1190, the reading of Kramár et al. (2024)
-    in full. One study; the title claims no more than its figures show,
-    with the relative costs read off its bar charts as approximate, and
-    nothing in the record contradicts it (ADR-047 v3). The wider claim
-    that it transfers is THEORY-1000, Proposed.
+    Filed Active from NOTE-1190, the reading of Kramár et al. (2024) in full.
+    One study; the title claims no more than its figures show, with the relative
+    costs read off its bar charts as approximate, and nothing in the record
+    contradicts it. The wider claim that it transfers is THEORY-1000, Proposed.
 - version: 3
   date: '2026-11-11'
   note: >-

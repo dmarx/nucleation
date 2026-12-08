@@ -17,26 +17,24 @@ history:
 - version: 2
   date: '2026-11-06'
   note: >-
-    Narrowed and promoted at the status review's ruling (the owner
-    delegated these rulings), under ADR-065: the title reports what the
-    authors measured, and NOTE-1637 reads the article and its
-    supplementary captions in full. The indistinguishability clause is
-    narrowed to the one bundle tested (ADR-047 kind 3). The old title
-    was 'Wagenbauer, Wachauf and Dietz show that multilayer DNA origami
-    with up to 7% of its staples omitted looks the same as the complete
-    object under negative-stain TEM averaging and agarose-gel mobility,
-    while a gel-based fluorescent de Bruijn probe for unpaired bases
-    tells them apart and estimates that complete reactions still leave
-    44 to 263 of 7,560 bases unpaired, 96.5% to over 99% quality,
-    depending on design and folding schedule'. The condition asked for
-    an independent study by another method, and it moves unchanged to
-    QUESTION-419, which lists it under this entry's code; this
-    entry bears_on it: 'An independent study using a different method,
-    such as single-particle super-resolution imaging or sequencing-based
-    counts of staple incorporation, finds deficits of the same order
-    (about one to six staple equivalents per object) in fully supplied
-    multilayer DNA origami, and finds that TEM-level or gel-level shape
-    checks do not detect a deficit of that size.'
+    Narrowed and promoted at the status review's ruling (the owner delegated
+    these rulings), under ADR-065: the title reports what the authors measured,
+    and NOTE-1637 reads the article and its supplementary captions in full. The
+    indistinguishability clause is narrowed to the one bundle tested. The old
+    title was 'Wagenbauer, Wachauf and Dietz show that multilayer DNA origami
+    with up to 7% of its staples omitted looks the same as the complete object
+    under negative-stain TEM averaging and agarose-gel mobility, while a
+    gel-based fluorescent de Bruijn probe for unpaired bases tells them apart
+    and estimates that complete reactions still leave 44 to 263 of 7,560 bases
+    unpaired, 96.5% to over 99% quality, depending on design and folding
+    schedule'. The condition asked for an independent study by another method,
+    and it moves unchanged to QUESTION-419, which lists it under this entry's
+    code; this entry bears_on it: 'An independent study using a different
+    method, such as single-particle super-resolution imaging or sequencing-based
+    counts of staple incorporation, finds deficits of the same order (about one
+    to six staple equivalents per object) in fully supplied multilayer DNA
+    origami, and finds that TEM-level or gel-level shape checks do not detect a
+    deficit of that size.'
 tags:
 - natural-sciences
 - complex-systems

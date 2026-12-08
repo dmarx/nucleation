@@ -14,14 +14,14 @@ history:
   date: '2026-10-19'
   note: >-
     At the owner's direction, carrying out the promotion audit's decision
-    (record/promotion-audit/decisions/THEORY-168.yaml, batch 005, ADR-047),
-    the proved part is filed apart as THEORY-722, Active: coarse-graining
-    can turn a noncontextual CbD 2.0 system into a contextual one, and CbD 1.0
-    and 2.0 agree on two-variable connections and on consistently connected
-    systems. This THEORY extends it and keeps what is asserted or waiting on a
-    second proof: the disagreement of maximal and multimaximal couplings on
-    larger connections, and Theorem 4.6. The title, the promote_when and the
-    status are unchanged.
+    (record/promotion-audit/decisions/THEORY-168.yaml, batch 005), the proved
+    part is filed apart as THEORY-722, Active: coarse-graining can turn a
+    noncontextual CbD 2.0 system into a contextual one, and CbD 1.0 and 2.0
+    agree on two-variable connections and on consistently connected systems.
+    This THEORY extends it and keeps what is asserted or waiting on a second
+    proof: the disagreement of maximal and multimaximal couplings on larger
+    connections, and Theorem 4.6. The title, the promote_when and the status are
+    unchanged.
 - version: 4
   date: '2026-11-11'
   note: >-

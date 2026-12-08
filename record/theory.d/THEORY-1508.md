@@ -20,25 +20,22 @@ history:
 - version: 2
   date: '2026-11-06'
   note: >-
-    Promoted at the status review's ruling (the owner delegated these
-    rulings), under ADR-065 and ADR-047's one-study rule: the title
-    reports what one study read in NOTE-1695 found, with its hedges
-    kept, and nothing in the record contradicts it. The demand for the
-    AER version of record is dropped: no discrepancy is named, and
-    NOTE-1695 records the copy read (ADR-065, decision 4). The
-    replication and refutation clauses move word for word to
-    QUESTION-426. The old condition: A replication or long-run
-    follow-up of Moving to Opportunity, or of another randomized
-    housing-mobility programme, that reports adult earnings gains for
-    children who moved young, declining with age at move, together with
-    no earnings gain for the adults moved; or the AER version of record
-    read and found to report, as the working paper does, the under-13
-    TOT gain of about 31%, the decline of about $364 per year of age at
-    move, and the adult null. Refuted if a better-powered follow-up of
-    the same children finds no earnings gain for those under 13 at
-    random assignment. That exposure rather than family income is the
-    channel is the authors' conclusion, reported here, and not asked for
-    separately.
+    Promoted at the status review's ruling (the owner delegated these rulings),
+    under ADR-065 and the one-study rule: the title reports what one study read
+    in NOTE-1695 found, with its hedges kept, and nothing in the record
+    contradicts it. The demand for the AER version of record is dropped: no
+    discrepancy is named, and NOTE-1695 records the copy read (ADR-065, decision
+    4). The replication and refutation clauses move word for word to
+    QUESTION-426. The old condition: A replication or long-run follow-up of
+    Moving to Opportunity, or of another randomized housing-mobility programme,
+    that reports adult earnings gains for children who moved young, declining
+    with age at move, together with no earnings gain for the adults moved; or
+    the AER version of record read and found to report, as the working paper
+    does, the under-13 TOT gain of about 31%, the decline of about $364 per year
+    of age at move, and the adult null. Refuted if a better-powered follow-up of
+    the same children finds no earnings gain for those under 13 at random
+    assignment. That exposure rather than family income is the channel is the
+    authors' conclusion, reported here, and not asked for separately.
 tags:
 - social-science
 - society-and-governance

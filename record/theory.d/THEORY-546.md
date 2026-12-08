@@ -31,16 +31,15 @@ history:
   date: '2026-10-19'
   note: >-
     Corrected at the owner's direction, carrying out the promotion audit's
-    decision (record/promotion-audit/decisions/THEORY-546.yaml, batch 020,
-    ADR-047). The title said the criterion meets its charges "only when"
-    recast, "with a clause against branching". The body and its sources
-    report fission as a dilemma: either multiple occupancy or a
-    non-branching clause (NOTE-374 C5). Parfit gives non-branching as a
-    sufficient condition only (NOTE-378 C4). Circularity is answered by
-    quasi-memory, which the title left out. The title now drops the
-    exclusive "only", names quasi-memory and gaps, and gives fission both
-    responses. The promote_when's refuter is adjusted to match. The status
-    stays Proposed.
+    decision (record/promotion-audit/decisions/THEORY-546.yaml, batch 020). The
+    title said the criterion meets its charges "only when" recast, "with a
+    clause against branching". The body and its sources report fission as a
+    dilemma: either multiple occupancy or a non-branching clause (NOTE-374 C5).
+    Parfit gives non-branching as a sufficient condition only (NOTE-378 C4).
+    Circularity is answered by quasi-memory, which the title left out. The title
+    now drops the exclusive "only", names quasi-memory and gaps, and gives
+    fission both responses. The promote_when's refuter is adjusted to match. The
+    status stays Proposed.
 tags:
 - personhood
 - individuation

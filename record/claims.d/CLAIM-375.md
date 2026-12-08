@@ -15,12 +15,12 @@ history:
 - version: 1
   date: '2026-10-19'
   note: >-
-    Split from CLAIM-285 and filed Active at the owner's direction, carrying
-    out the promotion audit's decision (record/promotion-audit/decisions/CLAIM-285.yaml,
-    batch 001, ADR-047). CLAIM-285 was filed as demonstrated, but its body
-    argues in prose, and its defeat condition has an empirical disjunct
-    with no observation under it. This claim is the existence result,
-    written as a construction. CLAIM-285 keeps the rest and rests on it.
+    Split from CLAIM-285 and filed Active at the owner's direction, carrying out the
+    promotion audit's decision (record/promotion-audit/decisions/CLAIM-285.yaml, batch
+    001). CLAIM-285 was filed as demonstrated, but its body argues in prose, and its
+    defeat condition has an empirical disjunct with no observation under it. This claim
+    is the existence result, written as a construction. CLAIM-285 keeps the rest and
+    rests on it.
 - version: 2
   date: '2026-11-04'
   note: >-

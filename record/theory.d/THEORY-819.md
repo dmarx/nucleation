@@ -19,14 +19,13 @@ history:
 - version: 1
   date: '2026-10-20'
   note: >-
-    Filed Active from NOTE-1029. The Dyson formula, the discrete
-    Mori–Zwanzig equation, the collapse under the Wiener projection and the
-    orthogonality of the residual are the paper's §§2.2 and 3.1, re-derived
-    below step by step, which meets the condition for Active under ADR-047
-    v2. The exactness of the rational form in the linear Gaussian VAR(1)
-    class is the record's, derived below from CLAIM-398 and checked
-    numerically. The paper's own step to NARMAX is not claimed: it is
-    heuristic.
+    Filed Active from NOTE-1029. The Dyson formula, the discrete Mori–Zwanzig
+    equation, the collapse under the Wiener projection and the orthogonality of
+    the residual are the paper's §§2.2 and 3.1, re-derived below step by step,
+    which meets the condition for Active. The exactness of the rational form in
+    the linear Gaussian VAR(1) class is the record's, derived below from
+    CLAIM-398 and checked numerically. The paper's own step to NARMAX is not
+    claimed: it is heuristic.
 tags:
 - mathematics
 - probabilistic-modeling

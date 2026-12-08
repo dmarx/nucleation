@@ -24,12 +24,12 @@ history:
 - version: 2
   date: '2026-10-21'
   note: >-
-    The promotion audit (batch 078) split this THEORY's conditional result
-    off as THEORY-829, Active, re-derived from finite subadditivity
-    and Hrbacek's Closure principle (ADR-040, ADR-047 v2). This THEORY
-    keeps Wenmackers's thesis that outright belief works this way and that
-    the Lottery Paradox dissolves; it now extends the split result, stays
-    Proposed, and its promote_when is unchanged. Title unchanged.
+    The promotion audit (batch 078) split this THEORY's conditional result off
+    as THEORY-829, Active, re-derived from finite subadditivity and Hrbacek's
+    Closure principle (ADR-040). This THEORY keeps Wenmackers's thesis that
+    outright belief works this way and that the Lottery Paradox dissolves; it
+    now extends the split result, stays Proposed, and its promote_when is
+    unchanged. Title unchanged.
 tags:
 - epistemology
 - logic

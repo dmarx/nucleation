@@ -17,20 +17,18 @@ history:
 - version: 2
   date: '2026-10-29'
   note: >-
-    Narrowed and promoted by the tenth status review (ADR-057;
-    ADR-047's evidence ruling, read in full in NOTE-1124). The title
-    now says the pools are fixed-effect and uncorrected, names the
-    comparison, and gives the if-component as the composite it is
-    (detection, discrimination, accessibility, attention, memory)
-    rather than accessibility alone. The old title: In small
-    meta-analytic pools, responses specified in if-then plans ran
-    more immediately (d = .77, k = 7), held up under a concurrent
-    cognitive load (d = .85, k = 7) and ran without conscious intent
-    (d = .72, k = 3), and the planned cues became more accessible (d
-    = .80, k = 6); the authors read this as control of the response
-    handed in advance to the cue. The promote_when moves unchanged
-    to QUESTION-308. CLAIM-443 now lists this reading under
-    corroborated_by, not grounds (ADR-058).
+    Narrowed and promoted by the tenth status review (ADR-057; the evidence
+    ruling, read in full in NOTE-1124). The title now says the pools are
+    fixed-effect and uncorrected, names the comparison, and gives the
+    if-component as the composite it is (detection, discrimination,
+    accessibility, attention, memory) rather than accessibility alone. The old
+    title: In small meta-analytic pools, responses specified in if-then plans
+    ran more immediately (d = .77, k = 7), held up under a concurrent cognitive
+    load (d = .85, k = 7) and ran without conscious intent (d = .72, k = 3), and
+    the planned cues became more accessible (d = .80, k = 6); the authors read
+    this as control of the response handed in advance to the cue. The
+    promote_when moves unchanged to QUESTION-308. CLAIM-443 now lists this
+    reading under corroborated_by, not grounds (ADR-058).
 tags:
 - motivation
 - behavioral-integration

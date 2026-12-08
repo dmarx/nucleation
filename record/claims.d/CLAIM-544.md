@@ -21,12 +21,6 @@ history:
     CLAIM-545, which this claim rests on, moved into the SYNTHESIS scheme as
     SYNTHESIS-007 at the first synthesis review of 2026-11-07; `rests_on` now
     names the synthesis (ADR-080). No other change.
-- version: 3
-  date: '2026-11-08'
-  note: >-
-    The syntheses this pointed at returned to CLAIM at the decision that
-    a SYNTHESIS is an account (ADR-084), so `rests_on` names
-    CLAIM-545 for SYNTHESIS-007. No other change.
 - version: 4
   date: '2026-11-10'
   note: metadata

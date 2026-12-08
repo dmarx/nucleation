@@ -15,13 +15,13 @@ history:
   note: >-
     Warrant corrected from demonstrated to interpretive at the owner's
     direction, carrying out the promotion audit's decision
-    (record/promotion-audit/decisions/CLAIM-098.yaml, batch 001, ADR-047).
-    The demonstrated content is held elsewhere. That Markov kernels form a
-    category and that approximate transports compose in total variation is
-    CLAIM-260's, and irreversibility is CLAIM-035's, both Active. What this
-    claim adds is that directed lossy transport is the better model for
-    translation, and its defeat condition is about predictive power, which
-    makes it interpretive. The status stays Proposed. The claim is unchanged.
+    (record/promotion-audit/decisions/CLAIM-098.yaml, batch 001). The
+    demonstrated content is held elsewhere. That Markov kernels form a category
+    and that approximate transports compose in total variation is CLAIM-260's,
+    and irreversibility is CLAIM-035's, both Active. What this claim adds is
+    that directed lossy transport is the better model for translation, and its
+    defeat condition is about predictive power, which makes it interpretive. The
+    status stays Proposed. The claim is unchanged.
 - version: 3
   date: '2026-10-30'
   note: >-

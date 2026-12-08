@@ -16,28 +16,24 @@ history:
 - version: 2
   date: '2026-11-06'
   note: >-
-    Promoted at the status review's ruling (the owner delegated these
-    rulings), under ADR-065 and ADR-047's one-study rule: the title
-    reports what one review measured, with its hedges, and NOTE-1657
-    reads the preprint in full. The condition asked only for the
-    published version or its supplement, with no discrepancy named,
-    and is dropped; the NOTE records the copy read. Resende et al.
-    (2021) is unread and contradicts no held entry. The old condition
-    read: 'The published version of Morris, Brook, Moseby and
-    Johnson's review, or its supplement, is read and confirms, with
-    the sample sizes behind each contrast, that across its
-    terrestrial-vertebrate translocations reported success was similar
-    for captive-bred and wild-sourced stock (76.0% against 70.2%) and
-    for soft and hard release (79.8% against 75.0%), that mean
-    population growth after release was negative for captive-bred
-    stock (−2.8 against +2.2 for wild) and lower for soft than for
-    hard release (−1.3 against +5.6), and that success rose with
-    numbers released up to about 20–50 individuals.'
+    Promoted at the status review's ruling (the owner delegated these rulings),
+    under ADR-065 and the one-study rule: the title reports what one review
+    measured, with its hedges, and NOTE-1657 reads the preprint in full. The
+    condition asked only for the published version or its supplement, with no
+    discrepancy named, and is dropped; the NOTE records the copy read. Resende
+    et al. (2021) is unread and contradicts no held entry. The old condition
+    read: 'The published version of Morris, Brook, Moseby and Johnson's review,
+    or its supplement, is read and confirms, with the sample sizes behind each
+    contrast, that across its terrestrial-vertebrate translocations reported
+    success was similar for captive-bred and wild-sourced stock (76.0% against
+    70.2%) and for soft and hard release (79.8% against 75.0%), that mean
+    population growth after release was negative for captive-bred stock (−2.8
+    against +2.2 for wild) and lower for soft than for hard release (−1.3
+    against +5.6), and that success rose with numbers released up to about 20–50
+    individuals.'
 - version: 3
   date: '2026-11-07'
-  note: >-
-    CLAIM-600 moved into the SYNTHESIS scheme as SYNTHESIS-010 (ADR-077),
-    so `corroborates` names the synthesis. No other change.
+  note: metadata
 tags:
 - ecology
 - natural-sciences

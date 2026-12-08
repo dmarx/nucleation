@@ -16,16 +16,15 @@ history:
 - version: 2
   date: '2026-10-19'
   note: >-
-    Narrowed and promoted, carrying out the promotion audit's decision
-    for THEORY-161 (batch 037, ADR-047 v2). The two identities were
-    re-derived step by step, in the dated note below, which is the second
-    reader's derivation the promote_when allowed. The reading of the field
-    is narrowed to the two frameworks the record read in full, Zhao et
-    al. and Chai et al. Liu, Zhang and Poor's framework, known here only
-    through the survey, and the frameworks of 2021–2025 as a class move to
-    QUESTION-177. "A uniform bound on lost decision value" now says
-    what was shown: a bound on the expected lost value of every
-    bounded-loss decision, at the given prior.
+    Narrowed and promoted, carrying out the promotion audit's decision for
+    THEORY-161 (batch 037). The two identities were re-derived step by step, in
+    the dated note below, which is the second reader's derivation the
+    promote_when allowed. The reading of the field is narrowed to the two
+    frameworks the record read in full, Zhao et al. and Chai et al. Liu, Zhang
+    and Poor's framework, known here only through the survey, and the frameworks
+    of 2021–2025 as a class move to QUESTION-177. "A uniform bound on lost
+    decision value" now says what was shown: a bound on the expected lost value
+    of every bounded-loss decision, at the given prior.
 - version: 3
   date: '2026-11-11'
   note: >-

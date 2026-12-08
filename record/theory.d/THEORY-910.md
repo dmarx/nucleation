@@ -15,12 +15,12 @@ history:
 - version: 2
   date: '2026-10-29'
   note: >-
-    Promoted by the thirteenth status review (ADR-057; ADR-047's
-    evidence ruling, read in full in NOTE-1120). The title claims no
-    more than the source showed and is unchanged. The promote_when moves
-    unchanged to QUESTION-325, as THEORY-285's did to QUESTION-303.
-    CLAIM-446 now lists this reading under corroborated_by, not grounds
-    (ADR-058): the claim's argument does not rest on it.
+    Promoted by the thirteenth status review (ADR-057; the evidence ruling, read
+    in full in NOTE-1120). The title claims no more than the source showed and
+    is unchanged. The promote_when moves unchanged to QUESTION-325, as
+    THEORY-285's did to QUESTION-303. CLAIM-446 now lists this reading under
+    corroborated_by, not grounds (ADR-058): the claim's argument does not rest
+    on it.
 tags:
 - psychopathology-and-treatment
 - learning-and-conditioning

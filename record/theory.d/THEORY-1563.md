@@ -22,19 +22,17 @@ history:
 - version: 2
   date: '2026-11-11'
   note: >-
-    Promoted at the status review's ruling (the owner delegated these
-    rulings): ADR-065 §2, a reported title read in full in NOTE-1308,
-    nothing in the record contradicting it. Narrowed first, under
-    ADR-047 kind 3 (a mis-statement, so a dated note only): the old
-    title said that "the arguments offered for such a time of perils are
-    weak", but Thorstad examines three of them and sets aside the
-    argument from advanced AI (fn. 7), which NOTE-1308 calls the
-    strongest. The old title: "Thorstad argues that on simple models of
-    existential risk higher risk does not raise, and in most variants
-    lowers, the value of reducing it, so that high risk this century is
-    compatible with astronomical value for mitigation only if risk falls
-    soon and stays very low, and that the arguments offered for such a
-    time of perils are weak"
+    Promoted at the status review's ruling (the owner delegated these rulings):
+    ADR-065 §2, a reported title read in full in NOTE-1308, nothing in the
+    record contradicting it. Narrowed first, (a mis-statement, so a dated note
+    only): the old title said that "the arguments offered for such a time of
+    perils are weak", but Thorstad examines three of them and sets aside the
+    argument from advanced AI (fn. 7), which NOTE-1308 calls the strongest. The
+    old title: "Thorstad argues that on simple models of existential risk higher
+    risk does not raise, and in most variants lowers, the value of reducing it,
+    so that high risk this century is compatible with astronomical value for
+    mitigation only if risk falls soon and stays very low, and that the
+    arguments offered for such a time of perils are weak"
 tags:
 - future-generations
 - ethics

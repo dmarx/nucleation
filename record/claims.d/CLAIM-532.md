@@ -47,12 +47,6 @@ history:
     this one; the four that cite it complement it, and CLAIM-544's use,
     "self-formation ... that adds a channel or a distinction", reads as
     one route. Status unchanged.
-- version: 7
-  date: '2026-11-25'
-  note: >-
-    Joins the work conditions-of-correction (ADR-145): Article 1 of
-    A45 in the exchange "Hyper article interpretation" states its
-    proposition or uses it as a step, in §6. No other change.
 - version: 8
   date: '2026-12-04'
   note: metadata

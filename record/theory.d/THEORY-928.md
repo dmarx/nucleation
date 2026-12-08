@@ -18,22 +18,10 @@ history:
 - version: 2
   date: '2026-10-30'
   note: >-
-    Narrowed and promoted to Active at the status review's ruling (the
-    owner delegated these rulings), under ADR-065 §5 and ADR-047's "Where a
-    narrowing's dropped claims go". A second checker (the twenty-fourth
-    status review) re-derived the limit, the dissipation rate and the
-    Hamiltonian structure, and checked them by script with controls; the
-    steps are in the note of 2026-10-30. The title now states the
-    hypotheses the source states and the old title left out: the
-    full-information update, the slow-learning limit and, for the
-    Hamiltonian clause, an interior Nash equilibrium. Without them it is
-    false, as Q-learning shows (THEORY-932). That is routed as kind 3, a
-    mis-statement, in the note of 2026-10-30. The version-of-record demand
-    is dropped under ADR-065 §4. The discrepancy it names is in Eq. 14,
-    the three-agent extension, which the title does not restate, and the
-    derivation fixes Eq. 6's sign independently of any copy. NOTE-1144
-    records the copy read (arXiv v2). The old title: Two softmax reinforcement learners whose reward memories decay at rate α follow coupled replicator equations plus a term α Σ x_j log(x_j / x_i) toward uniform play; without decay the dynamics are conservative, Hamiltonian in zero-sum games, and with decay they are dissipative. The old
-    promote_when: The derivation reproduced independently from the stated update rules (softmax choice over reward memories with decay, every action's memory updated with its average reward, learning slow relative to play), and the version of record checked for the sign of the decay term, which v2 prints inconsistently between Eq. 6 and Eq. 14. It is refuted by an error in the limit. Results for Q-learning in which only the chosen action is updated are a different rule (THEORY-932) and neither promote nor refute this.
+    Narrowed and promoted to Active at the status review's ruling (the owner delegated these rulings), under ADR-065 §5 and the "Where a narrowing's dropped claims go". A second checker (the twenty-fourth status review) re-derived the limit, the dissipation rate and the Hamiltonian structure, and checked them by script with controls; the steps are in the note of 2026-10-30. The title now states the hypotheses the source states and the old title left out: the full-information update, the slow-learning limit and, for
+    the Hamiltonian clause, an interior Nash equilibrium. Without them it is false, as Q-learning shows (THEORY-932). That is routed as kind 3, a mis-statement, in the note of 2026-10-30. The version-of-record demand is dropped under ADR-065 §4. The discrepancy it names is in Eq. 14, the three-agent extension, which the title does not restate, and the derivation fixes Eq. 6's sign independently of any copy. NOTE-1144 records the copy read (arXiv v2). The old title: Two softmax reinforcement learners whose reward
+    memories decay at rate α follow coupled replicator equations plus a term α Σ x_j log(x_j / x_i) toward uniform play; without decay the dynamics are conservative, Hamiltonian in zero-sum games, and with decay they are dissipative. The old promote_when: The derivation reproduced independently from the stated update rules (softmax choice over reward memories with decay, every action's memory updated with its average reward, learning slow relative to play), and the version of record checked for the sign of the decay
+    term, which v2 prints inconsistently between Eq. 6 and Eq. 14. It is refuted by an error in the limit. Results for Q-learning in which only the chosen action is updated are a different rule (THEORY-932) and neither promote nor refute this.
 - version: 3
   date: '2026-11-11'
   note: >-

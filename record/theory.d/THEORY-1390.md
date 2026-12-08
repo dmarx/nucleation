@@ -17,24 +17,10 @@ history:
 - version: 2
   date: '2026-11-06'
   note: >-
-    At the twenty-ninth status review, at the status review's ruling (the
-    owner delegated these rulings; ADR-065), on NOTE-1596 v2: promoted
-    Proposed → Active, and promote_when deleted. Narrowed (kind 3): the
-    third clause said placement "is set by the flexures' stiffness and not
-    by the freedom space alone"; the thesis states the dependence on
-    stiffness (§4.2.1), and the contrast with the freedom space is the
-    record's inference, held by CLAIM-589. The old title was "Hopkins (2010) holds that all freedom–constraint space pairs of a flexure-guided rigid body fall into 50 types, that only those whose constraint space holds enough pure-force lines can be realised by parallel flexures while the rest need modules stacked in series, and that where linear actuators must act to drive the permitted motions without parasitic error is set by the flexures' stiffness and not by the freedom space alone". The
-    old promote_when asked for an independent screw-system classification
-    and a second experiment, which the attribution does not need; it moves
-    word for word to the new THEORY that extends this one and states the
-    theses without attribution (ADR-047 kind 1). It read: "An independent
-    screw-system classification confirms the 50 freedom/constraint space
-    types and the boundary between those parallel flexures can realise and
-    those that need modules stacked in series, and a second experiment or
-    an independent model confirms that, for a fixed freedom space, where
-    linear actuators must act to drive the permitted motions without
-    parasitic error shifts with the flexures' stiffness as the
-    twist–wrench stiffness matrix predicts."
+    At the twenty-ninth status review, at the status review's ruling (the owner delegated these rulings; ADR-065), on NOTE-1596 v2: promoted Proposed → Active, and promote_when deleted. Narrowed (kind 3): the third clause said placement "is set by the flexures' stiffness and not by the freedom space alone"; the thesis states the dependence on stiffness (§4.2.1), and the contrast with the freedom space is the record's inference, held by CLAIM-589. The old title was "Hopkins (2010) holds that
+    all freedom–constraint space pairs of a flexure-guided rigid body fall into 50 types, that only those whose constraint space holds enough pure-force lines can be realised by parallel flexures while the rest need modules stacked in series, and that where linear actuators must act to drive the permitted motions without parasitic error is set by the flexures' stiffness and not by the freedom space alone". The old promote_when asked for an independent screw-system classification and a second
+    experiment, which the attribution does not need; it moves word for word to the new THEORY that extends this one and states the theses without attribution. It read: "An independent screw-system classification confirms the 50 freedom/constraint space types and the boundary between those parallel flexures can realise and those that need modules stacked in series, and a second experiment or an independent model confirms that, for a fixed freedom space, where linear actuators must act to drive
+    the permitted motions without parasitic error shifts with the flexures' stiffness as the twist–wrench stiffness matrix predicts."
 tags:
 - natural-sciences
 - control-theory

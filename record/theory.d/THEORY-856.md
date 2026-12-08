@@ -38,6 +38,7 @@ summary: >-
   groups of three voters. It does not show how capture arises in real
   regulators or that independent agencies entrench it.
 ---
+<!-- inactive-ok-file: ADR-047 — Superseded; the rule a history item says this entry was promoted or narrowed under, cited as history -->
 # THEORY-856: Fixed-price commitment amplifies aligned interests
 
 ## Source

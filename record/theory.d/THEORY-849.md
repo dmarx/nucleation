@@ -19,13 +19,12 @@ history:
 - version: 1
   date: '2026-10-21'
   note: >-
-    Filed Active from NOTE-1032. The equivalence is Beckers and
-    Halpern's Theorem 3.8 with Proposition 3.6, whose countability
-    hypothesis the theorem's statement omits; the strictness of the steps
-    is their Examples 3.4, 3.10, 3.11 and 3.16–3.18. The equivalence is
-    re-derived below step by step, which meets the condition for Active
-    under ADR-047 v2. The last clause is the record's reading, with the
-    hidden bit as its example.
+    Filed Active from NOTE-1032. The equivalence is Beckers and Halpern's
+    Theorem 3.8 with Proposition 3.6, whose countability hypothesis the
+    theorem's statement omits; the strictness of the steps is their Examples
+    3.4, 3.10, 3.11 and 3.16–3.18. The equivalence is re-derived below step by
+    step, which meets the condition for Active. The last clause is the record's
+    reading, with the hidden bit as its example.
 tags:
 - causality
 date: '2026-10-21'

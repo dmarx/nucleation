@@ -36,6 +36,7 @@ summary: >-
   captured: that verdict also needs the paper's historical argument and
   is [THEORY-859](THEORY-859.md), Proposed.
 ---
+<!-- inactive-ok-file: ADR-047 — Superseded; the rule a history item says this entry was promoted or narrowed under, cited as history -->
 # THEORY-833: Public weighs harms beyond price in mergers
 
 ## Source

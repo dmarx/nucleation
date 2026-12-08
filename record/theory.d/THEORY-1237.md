@@ -27,29 +27,27 @@ history:
 - version: 1
   date: '2026-10-30'
   note: >-
-    Filed by the twenty-fourth status review, at the status review's
-    ruling (the owner delegated these rulings), beside THEORY-871, which
-    was narrowed to what Bo et al. measured (ADR-065 §3; ADR-047 kind 1).
-    Title and promote_when are THEORY-871's old ones, except that the
-    condition's version-of-record clause is struck under ADR-065 §4: no
-    discrepancy between the preprint and the version of record is named,
-    and NOTE-1061 records the copy read (bioRxiv version 2) and that the
-    published abstract matches the preprint's. The struck clause governs
-    wherever it appears, as for the wide forms beside THEORY-927 and
-    THEORY-911. THEORY-871's old promote_when, in full: "A replication,
-    with Bayes-factor evidence for the null, in an independent sample or
-    with another reappraisal strategy (distancing as well as
-    reinterpretation), showing that reported negative affect falls while
-    the amygdala, PAG and hypothalamus responses to the same stimuli do
-    not; and the version of record (Nature Neuroscience 2024) read and
-    found to report the same. It is refuted if measures sensitive to
-    fast, small or patterned change (high-field or multivariate analysis
-    within those regions, or intracranial recording) show reappraisal
-    changing their response, or if amygdala reduction under
-    reinterpretation replicates with evidence of the same strength.
-    Whether the unchanged subcortical response is part of the experience
-    is a separate question that this THEORY does not carry, and a result
-    about it neither promotes nor refutes this one."
+    Filed by the twenty-fourth status review, at the status review's ruling (the
+    owner delegated these rulings), beside THEORY-871, which was narrowed to
+    what Bo et al. measured (ADR-065 §3). Title and promote_when are
+    THEORY-871's old ones, except that the condition's version-of-record clause
+    is struck under ADR-065 §4: no discrepancy between the preprint and the
+    version of record is named, and NOTE-1061 records the copy read (bioRxiv
+    version 2) and that the published abstract matches the preprint's. The
+    struck clause governs wherever it appears, as for the wide forms beside
+    THEORY-927 and THEORY-911. THEORY-871's old promote_when, in full: "A
+    replication, with Bayes-factor evidence for the null, in an independent
+    sample or with another reappraisal strategy (distancing as well as
+    reinterpretation), showing that reported negative affect falls while the
+    amygdala, PAG and hypothalamus responses to the same stimuli do not; and the
+    version of record (Nature Neuroscience 2024) read and found to report the
+    same. It is refuted if measures sensitive to fast, small or patterned change
+    (high-field or multivariate analysis within those regions, or intracranial
+    recording) show reappraisal changing their response, or if amygdala
+    reduction under reinterpretation replicates with evidence of the same
+    strength. Whether the unchanged subcortical response is part of the
+    experience is a separate question that this THEORY does not carry, and a
+    result about it neither promotes nor refutes this one."
 tags:
 - emotion-and-affect
 - neuroscience

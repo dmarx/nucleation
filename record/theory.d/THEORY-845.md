@@ -17,11 +17,10 @@ history:
 - version: 1
   date: '2026-10-21'
   note: >-
-    Filed Active from NOTE-1038. The paper finds by simulation (its
-    Fig. 7) that a propagandist with fixed resources does best with the
-    smallest studies. The sufficient statistic and the pathwise
-    domination are the record's, derived below step by step, which meets
-    the condition for Active under ADR-047 v2.
+    Filed Active from NOTE-1038. The paper finds by simulation (its Fig. 7) that
+    a propagandist with fixed resources does best with the smallest studies. The
+    sufficient statistic and the pathwise domination are the record's, derived
+    below step by step, which meets the condition for Active.
 - version: 2
   date: '2026-11-11'
   note: >-

@@ -15,13 +15,12 @@ history:
 - version: 1
   date: '2026-10-19'
   note: >-
-    Split from CLAIM-228 and filed Active at the owner's direction, carrying
-    out the promotion audit's decision (record/promotion-audit/decisions/CLAIM-228.yaml,
-    batch 014, ADR-047). CLAIM-228 was filed as demonstrated, but its defeat
-    condition is a study of whether the restated measure tells procedures
-    apart, which is empirical. These are its derivations, which its own
-    summary calls "elementary". CLAIM-228 keeps the proposal and rests on
-    this claim.
+    Split from CLAIM-228 and filed Active at the owner's direction, carrying out the
+    promotion audit's decision (record/promotion-audit/decisions/CLAIM-228.yaml, batch
+    014). CLAIM-228 was filed as demonstrated, but its defeat condition is a study of
+    whether the restated measure tells procedures apart, which is empirical. These are
+    its derivations, which its own summary calls "elementary". CLAIM-228 keeps the
+    proposal and rests on this claim.
 role: thesis
 warrant: demonstrated
 defeated_if: >-

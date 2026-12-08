@@ -18,13 +18,12 @@ history:
 - version: 2
   date: '2026-10-20'
   note: >-
-    Promoted with a corrected title, carrying out the promotion audit's
-    decision for THEORY-332 (batch 053, ADR-047 v2). The old title left
-    open whether the rule stays within three when every saving is small
-    next to the build cost. A construction shows it does not, for any
-    positive bound on step size: the ratio approaches 3 + 2f. The title
-    now states that lower bound. The promote_when asked for an upper
-    bound, which moves to QUESTION-224.
+    Promoted with a corrected title, carrying out the promotion audit's decision
+    for THEORY-332 (batch 053). The old title left open whether the rule stays
+    within three when every saving is small next to the build cost. A
+    construction shows it does not, for any positive bound on step size: the
+    ratio approaches 3 + 2f. The title now states that lower bound. The
+    promote_when asked for an upper bound, which moves to QUESTION-224.
 - version: 3
   date: '2026-11-11'
   note: >-

@@ -24,24 +24,22 @@ history:
   date: '2026-11-06'
   note: >-
     Narrowed and promoted by the twenty-ninth status review, at the status
-    review's ruling (the owner delegated these rulings); ADR-065; ADR-047,
-    kind 3. NOTE-1604 v2 reads §§1–3 and §6 of the neighbour in full. The
-    title now reports what the neighbour reports of Jordan and Graves and
-    what it proves. The old title's "nearly all the expected sales"
-    overstated even the report, which says "most" and "about 95%". The
-    old title also asserted Jordan and Graves's finding directly; the
-    attribution is recorded in LIT-2045's status note, and the original
-    stays unread. The body's "at least 89% and 96% ... of full
-    flexibility's benefit" conflated the paper's two measures, the ratio
-    of expected sales and the normalized gain over dedicated plants, and
-    is corrected. The old title: Jordan and Graves: in a plant–product
-    network facing uncertain demand, limited flexibility in which each
-    plant makes a few products, configured to chain all plants and
-    products together, gives nearly all the expected sales of full
-    flexibility. The old promote_when: "The original (Jordan & Graves
-    1995) is read and states that a chaining configuration of limited
-    flexibility attains nearly all the expected sales of full flexibility
-    in its simulations."
+    review's ruling (the owner delegated these rulings); ADR-065. NOTE-1604 v2
+    reads §§1–3 and §6 of the neighbour in full. The title now reports what the
+    neighbour reports of Jordan and Graves and what it proves. The old title's
+    "nearly all the expected sales" overstated even the report, which says
+    "most" and "about 95%". The old title also asserted Jordan and Graves's
+    finding directly; the attribution is recorded in LIT-2045's status note, and
+    the original stays unread. The body's "at least 89% and 96% ... of full
+    flexibility's benefit" conflated the paper's two measures, the ratio of
+    expected sales and the normalized gain over dedicated plants, and is
+    corrected. The old title: Jordan and Graves: in a plant–product network
+    facing uncertain demand, limited flexibility in which each plant makes a few
+    products, configured to chain all plants and products together, gives nearly
+    all the expected sales of full flexibility. The old promote_when: "The
+    original (Jordan & Graves 1995) is read and states that a chaining
+    configuration of limited flexibility attains nearly all the expected sales
+    of full flexibility in its simulations."
 - version: 3
   date: '2026-11-11'
   note: >-

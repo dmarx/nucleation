@@ -23,13 +23,12 @@ history:
 - version: 3
   date: '2026-10-19'
   note: >-
-    Promoted under ADR-047 v2, carrying out the promotion audit's batch
-    026 decision for THEORY-231. The promote_when asked for a full reading
-    of LIT-945. The dated note below re-derives each step instead, from
-    the definitions as stated in the sections NOTE-737 read closely: the
-    chain of Eq. 215's first arrow, the consequence that a
-    noncontextuality no-go leaves classical realism standing, and the
-    prepare-measure realizability claim, which the text states without
+    Promoted, carrying out the promotion audit's batch 026 decision for
+    THEORY-231. The promote_when asked for a full reading of LIT-945. The dated
+    note below re-derives each step instead, from the definitions as stated in
+    the sections NOTE-737 read closely: the chain of Eq. 215's first arrow, the
+    consequence that a noncontextuality no-go leaves classical realism standing,
+    and the prepare-measure realizability claim, which the text states without
     derivation. The converse, Conjecture 1′, is still not claimed.
 tags:
 - contextuality

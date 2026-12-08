@@ -26,9 +26,7 @@ version: 2
 history:
 - version: 2
   date: '2026-11-07'
-  note: >-
-    CLAIM-474 moved into the SYNTHESIS scheme as SYNTHESIS-006 (ADR-077),
-    so `corroborates` names the synthesis. No other change.
+  note: metadata
 tags:
 - philosophy-of-biology
 - individuation

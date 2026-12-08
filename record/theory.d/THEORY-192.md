@@ -17,14 +17,14 @@ history:
   note: >-
     Narrowed and promoted from Proposed to Active at the owner's direction,
     carrying out the promotion audit's decision
-    (record/promotion-audit/decisions/THEORY-192.yaml, batch 018). The
-    owner's rule of 2026-10-19 (ADR-047 v3): one study read in full can
-    promote an empirical THEORY whose title claims no more than that study
-    measured. The title is narrowed to the twelve sessions from three data
-    sets, and "the fitted radius grows with" becomes "rose with", the
-    correlation measured (r = 0.85 across days, r = 0.50 within the long
-    track). The promote_when, which asked for a replication and for a flat
-    multiscale null, moves unchanged to QUESTION-153 and is removed.
+    (record/promotion-audit/decisions/THEORY-192.yaml, batch 018). The owner's
+    rule of 2026-10-19: one study read in full can promote an empirical THEORY
+    whose title claims no more than that study measured. The title is narrowed
+    to the twelve sessions from three data sets, and "the fitted radius grows
+    with" becomes "rose with", the correlation measured (r = 0.85 across days, r
+    = 0.50 within the long track). The promote_when, which asked for a
+    replication and for a flat multiscale null, moves unchanged to QUESTION-153
+    and is removed.
 - version: 3
   date: '2026-11-11'
   note: >-

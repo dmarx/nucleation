@@ -17,15 +17,14 @@ history:
 - version: 2
   date: '2026-10-29'
   note: >-
-    Narrowed and promoted by the eleventh status review (ADR-057;
-    ADR-047's evidence ruling). Stoica et al. was read in full (NOTE-523).
-    The title now reports what was measured and gives the no-counterpart
-    explanation as the authors', since no same-task control separates
-    task difference from depth. The old title: Merging models trained on
-    different tasks from different initialisations fails where their
-    features have no counterpart in the other model, and such features
-    grow more common with depth. The promote_when moves unchanged to
-    QUESTION-316, as THEORY-114's did to QUESTION-312.
+    Narrowed and promoted by the eleventh status review (ADR-057; the evidence
+    ruling). Stoica et al. was read in full (NOTE-523). The title now reports
+    what was measured and gives the no-counterpart explanation as the authors',
+    since no same-task control separates task difference from depth. The old
+    title: Merging models trained on different tasks from different
+    initialisations fails where their features have no counterpart in the other
+    model, and such features grow more common with depth. The promote_when moves
+    unchanged to QUESTION-316, as THEORY-114's did to QUESTION-312.
 tags:
 - loss-landscapes
 - representation-learning

@@ -26,19 +26,18 @@ history:
   date: '2026-10-19'
   note: >-
     Narrowed and promoted, carrying out the promotion audit's decision for
-    THEORY-026 (batch 045, ADR-047 v2). The dated note below derives the
-    per-switch identity, proves the nostalgia nonnegative under a Markov
-    drive and the summed bound when each kernel keeps its equilibrium
-    stationary, and recomputes the feedback channel. "Equals" is held to one
-    switch, the two conditions enter the title, and the feedback clause is
-    held to the one proved channel. The rest of the promote_when moves to
-    QUESTION-191.
+    THEORY-026 (batch 045). The dated note below derives the per-switch
+    identity, proves the nostalgia nonnegative under a Markov drive and the
+    summed bound when each kernel keeps its equilibrium stationary, and
+    recomputes the feedback channel. "Equals" is held to one switch, the two
+    conditions enter the title, and the feedback clause is held to the one
+    proved channel. The rest of the promote_when moves to QUESTION-191.
 - version: 4
   date: '2026-10-20'
   note: >-
-    The narrowing-loss sweep (batch 072, ADR-047 v4) filed THEORY-817,
-    Proposed, to carry what the narrowing dropped. This entry's status,
-    title and claims are unchanged; a dated note says what moved.
+    The narrowing-loss sweep (batch 072) filed THEORY-817, Proposed, to carry
+    what the narrowing dropped. This entry's status, title and claims are
+    unchanged; a dated note says what moved.
 - version: 5
   date: '2026-11-11'
   note: >-

@@ -16,40 +16,38 @@ history:
   date: '2026-10-19'
   note: >-
     At the owner's direction, carrying out the promotion audit's decision
-    (record/promotion-audit/decisions/THEORY-304.yaml, batch 013, ADR-047),
-    the lower bounds behind the scalings (growth at least cR, resonance at
-    least cR², a destabilizing perturbation of norm at most CR⁻²) are
-    derived from the streamwise-independent scaling and filed apart as
-    CLAIM-383, demonstrated and Active. That rules out the refuter the promote_when
-    names, growth bounded independently of R. The leading-order
-    scalings and their constants still rest on the source's computation
-    alone, so this THEORY keeps its promote_when unchanged. The status stays
-    Proposed.
+    (record/promotion-audit/decisions/THEORY-304.yaml, batch 013), the lower bounds
+    behind the scalings (growth at least cR, resonance at least cR², a
+    destabilizing perturbation of norm at most CR⁻²) are derived from the
+    streamwise-independent scaling and filed apart as CLAIM-383, demonstrated and
+    Active. That rules out the refuter the promote_when names, growth bounded
+    independently of R. The leading-order scalings and their constants still rest
+    on the source's computation alone, so this THEORY keeps its promote_when
+    unchanged. The status stays Proposed.
 - version: 3
   date: '2026-10-30'
   note: >-
-    Narrowed and promoted to Active under ADR-065, at the status review's
-    ruling (the owner delegated these rulings). The old title read: "In
-    plane Couette and Poiseuille flow the linearized operator is so far from
-    normal that perturbations can grow transiently by O(R) and resonate by
-    O(R²), and operator perturbations of size O(R⁻²) make it
-    eigenvalue-unstable, at Reynolds numbers where eigenvalue analysis
-    predicts stability". Non-normality is norm-relative and every figure is
-    in the energy norm, so the norm is now in the title; the norm-free
-    reading is asserted by no one (ADR-047 kind 3, this note only). The
-    title claims no more than the computation read in full in NOTE-839
-    measured, its lower bounds are CLAIM-383, and nothing in the record
-    contradicts it. The old promote_when read: "An independent computation
-    or review of the linearized plane Couette and Poiseuille operators, such
-    as Reddy & Henningson (1993) or Schmid & Henningson's monograph, read
-    here and reproducing the O(R) transient growth, O(R²) resonance and
-    O(R⁻²) minimal destabilizing perturbation with constants near those of
-    Table 1. It is refuted by a correct computation in the energy norm
+    Narrowed and promoted to Active under ADR-065, at the status review's ruling
+    (the owner delegated these rulings). The old title read: "In plane Couette
+    and Poiseuille flow the linearized operator is so far from normal that
+    perturbations can grow transiently by O(R) and resonate by O(R²), and
+    operator perturbations of size O(R⁻²) make it eigenvalue-unstable, at
+    Reynolds numbers where eigenvalue analysis predicts stability".
+    Non-normality is norm-relative and every figure is in the energy norm, so
+    the norm is now in the title; the norm-free reading is asserted by no one
+    (this note only). The title claims no more than the computation read in full
+    in NOTE-839 measured, its lower bounds are CLAIM-383, and nothing in the
+    record contradicts it. The old promote_when read: "An independent
+    computation or review of the linearized plane Couette and Poiseuille
+    operators, such as Reddy & Henningson (1993) or Schmid & Henningson's
+    monograph, read here and reproducing the O(R) transient growth, O(R²)
+    resonance and O(R⁻²) minimal destabilizing perturbation with constants near
+    those of Table 1. It is refuted by a correct computation in the energy norm
     showing growth bounded independently of R. What cannot settle it:
     experiments on transition, which bear on the conjecture this account
     excludes, not on the linear scalings." Its demand for an independent
-    computation of the same scalings moves to QUESTION-358; the
-    decision of 2026-10-19 to keep this entry Proposed predates ADR-065.
+    computation of the same scalings moves to QUESTION-358; the decision of
+    2026-10-19 to keep this entry Proposed predates ADR-065.
 - version: 4
   date: '2026-11-11'
   note: >-

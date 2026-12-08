@@ -20,22 +20,20 @@ history:
 - version: 2
   date: '2026-10-29'
   note: >-
-    Narrowed and promoted by the tenth status review (ADR-057;
-    ADR-047's evidence ruling, sources read in full in NOTE-1124 and
-    NOTE-1131, for a title that claims no more than they showed).
-    The old title stated the gate as a finding and read the 2024
-    moderator as a plan effect; d = .79 is the difference between
-    strong and weak goal intentions (LIT-1488, pp. 173, 177). The
-    old title: Implementation intentions affect performance only
-    when the goal intention they serve is strong and activated, so
-    the cue-triggered response is gated by the goal and does not
-    fire on the cue alone: a narrative conclusion from a handful of
-    studies in 2006, matched in 2024 by large plan effects under
-    high motivation (d = .79, k = 8) and none for physical activity
-    when intentions were weak. The promote_when, a crossed test of
-    plan against goal, moves unchanged to QUESTION-314, as
-    THEORY-285's did to QUESTION-303. CLAIM-443 now lists this
-    reading under corroborated_by, not grounds (ADR-058).
+    Narrowed and promoted by the tenth status review (ADR-057; the evidence
+    ruling, sources read in full in NOTE-1124 and NOTE-1131, for a title that
+    claims no more than they showed). The old title stated the gate as a finding
+    and read the 2024 moderator as a plan effect; d = .79 is the difference
+    between strong and weak goal intentions (LIT-1488, pp. 173, 177). The old
+    title: Implementation intentions affect performance only when the goal
+    intention they serve is strong and activated, so the cue-triggered response
+    is gated by the goal and does not fire on the cue alone: a narrative
+    conclusion from a handful of studies in 2006, matched in 2024 by large plan
+    effects under high motivation (d = .79, k = 8) and none for physical
+    activity when intentions were weak. The promote_when, a crossed test of plan
+    against goal, moves unchanged to QUESTION-314, as THEORY-285's did to
+    QUESTION-303. CLAIM-443 now lists this reading under corroborated_by, not
+    grounds (ADR-058).
 tags:
 - motivation
 - behavioral-integration

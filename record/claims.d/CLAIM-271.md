@@ -13,16 +13,15 @@ history:
 - version: 2
   date: '2026-10-19'
   note: >-
-    Re-grounded at the owner's direction, carrying out the promotion
-    audit's decision (record/promotion-audit/decisions/CLAIM-271.yaml,
-    batch 021, ADR-047). Step 2 uses List and Pettit for a possibility:
-    majorities on the premises can imply a conclusion that a majority
-    rejects. THEORY-725 proves that for the court agenda (Proposition 1),
-    and it is Active. The ground, step 2, the defeat condition and "What it
-    does not say" now cite THEORY-725. THEORY-127, which keeps the general
-    impossibility the argument does not need, is no longer a ground. The
-    status stays Proposed, because step 3 rests on THEORY-131 and
-    THEORY-139.
+    Re-grounded at the owner's direction, carrying out the promotion audit's
+    decision (record/promotion-audit/decisions/CLAIM-271.yaml, batch 021). Step
+    2 uses List and Pettit for a possibility: majorities on the premises can
+    imply a conclusion that a majority rejects. THEORY-725 proves that for the
+    court agenda (Proposition 1), and it is Active. The ground, step 2, the
+    defeat condition and "What it does not say" now cite THEORY-725. THEORY-127,
+    which keeps the general impossibility the argument does not need, is no
+    longer a ground. The status stays Proposed, because step 3 rests on
+    THEORY-131 and THEORY-139.
 - version: 3
   date: '2026-12-07'
   note: status

@@ -15,16 +15,16 @@ history:
 - version: 1
   date: '2026-10-19'
   note: >-
-    Split from THEORY-323 and filed Active at the owner's direction,
-    carrying out the promotion audit's decision
-    (record/promotion-audit/decisions/THEORY-323.yaml, batch 007, ADR-047).
-    THEORY-323's promote_when asked for a standard reference proving the
-    general statements, which the record does not hold. The owner ruled on
-    2026-10-19 that a checked step-by-step re-derivation recorded in the
-    decision file meets such a clause. Each statement here was checked by
-    its textbook proof, given below, and both sources were read in full.
-    The forced-variance clause, which LIT-931 cites and does not prove,
-    stays in THEORY-323, which extends this one.
+    Split from THEORY-323 and filed Active at the owner's direction, carrying
+    out the promotion audit's decision
+    (record/promotion-audit/decisions/THEORY-323.yaml, batch 007). THEORY-323's
+    promote_when asked for a standard reference proving the general statements,
+    which the record does not hold. The owner ruled on 2026-10-19 that a checked
+    step-by-step re-derivation recorded in the decision file meets such a
+    clause. Each statement here was checked by its textbook proof, given below,
+    and both sources were read in full. The forced-variance clause, which
+    LIT-931 cites and does not prove, stays in THEORY-323, which extends this
+    one.
 - version: 2
   date: '2026-11-11'
   note: >-

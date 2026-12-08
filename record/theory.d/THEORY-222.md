@@ -21,18 +21,18 @@ history:
   date: '2026-10-20'
   note: >-
     Narrowed and promoted, carrying out the promotion audit's decision for
-    THEORY-222 (batch 049, ADR-047 v2). The dated note below gives a
-    four-state construction. The title now names the measure and the
-    intervention distribution; "the scale at which a system's causal
-    structure is most effective" becomes "the level at which effective
-    information is highest". The promote_when, which asks whether the gain
-    survives one distribution at both levels, moves to QUESTION-204.
+    THEORY-222 (batch 049). The dated note below gives a four-state
+    construction. The title now names the measure and the intervention
+    distribution; "the scale at which a system's causal structure is most
+    effective" becomes "the level at which effective information is highest".
+    The promote_when, which asks whether the gain survives one distribution at
+    both levels, moves to QUESTION-204.
 - version: 4
   date: '2026-10-20'
   note: >-
-    Note of 2026-10-20 added: the wider claim this entry's narrowing
-    dropped is now filed as THEORY-787, Proposed, which extends
-    this one (ADR-047 v4). The title and status are unchanged.
+    Note of 2026-10-20 added: the wider claim this entry's narrowing dropped is
+    now filed as THEORY-787, Proposed, which extends this one. The title and
+    status are unchanged.
 - version: 6
   date: '2026-11-11'
   note: >-

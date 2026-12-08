@@ -30,10 +30,10 @@ history:
 - version: 1
   date: '2026-10-27'
   note: >-
-    Filed Proposed from NOTE-1198, as the claim the measured
-    THEORY-1028 leaves out (ADR-047 v4). The authors grade their
-    purity evidence themselves: any secondary function "would need to be
-    rare", and the mechanistic support is promised for the next article.
+    Filed Proposed from NOTE-1198, as the claim the measured THEORY-1028 leaves
+    out. The authors grade their purity evidence themselves: any secondary
+    function "would need to be rare", and the mechanistic support is promised
+    for the next article.
 - version: 2
   date: '2026-10-27'
   note: note

@@ -17,16 +17,15 @@ history:
   date: '2026-10-20'
   note: >-
     Narrowed and promoted, carrying out the promotion audit's decision for
-    THEORY-259 (batch 050, ADR-047 v2). The two facts the former
-    promote_when named, the domination m(D|H) ≥ 2^{−K} Pr(D|H) (eq. 25) and
-    log(m/P) as the universal sum test (Theorem 11), are derived in the
-    dated note below, which meets it. The derivation reduces the Fundamental
-    Inequality to an identity: the gap between the two code lengths is the
-    data's randomness deficiency for the hypothesis. The title is restated
-    as that identity. "Only to within the complexity of the hypothesis's
-    likelihood" is dropped: the paper's α is an upper bound, and the
-    conditional form of domination bounds the slack by the complexity of the
-    likelihood family, a constant over H.
+    THEORY-259 (batch 050). The two facts the former promote_when named, the
+    domination m(D|H) ≥ 2^{−K} Pr(D|H) (eq. 25) and log(m/P) as the universal
+    sum test (Theorem 11), are derived in the dated note below, which meets it.
+    The derivation reduces the Fundamental Inequality to an identity: the gap
+    between the two code lengths is the data's randomness deficiency for the
+    hypothesis. The title is restated as that identity. "Only to within the
+    complexity of the hypothesis's likelihood" is dropped: the paper's α is an
+    upper bound, and the conditional form of domination bounds the slack by the
+    complexity of the likelihood family, a constant over H.
 - version: 3
   date: '2026-11-11'
   note: >-

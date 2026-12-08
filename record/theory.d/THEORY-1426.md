@@ -21,24 +21,22 @@ history:
   date: '2026-11-06'
   note: >-
     Narrowed and promoted by the twenty-ninth status review, at the status
-    review's ruling (the owner delegated these rulings); ADR-065; ADR-047,
-    kind 3. NOTE-1618 v2 reads §§1–3 and the E-Companion's proofs. Theorem 1
-    holds "Under Assumption 3.1", a bound on the rates' spread. The old
-    title followed the abstract and left that condition out. That was a
-    mis-statement, recorded here and in the note below. The title now
-    reports the theorem as the authors state it. The old title: Hua, Luo,
-    Swersey and Wen solve the spatial hypercube queueing model with
-    server-specific service rates exactly, through a birth–death process
-    and an equivalent reformulation whose iteration converges to the
-    stationary distribution at a geometric rate. The old promote_when:
-    "The convergence proof read and checked, confirming that for the
-    spatial hypercube queueing model with server-specific exponential
-    service rates the authors' iteration, built on a birth–death process
-    and an equivalent reformulation, converges to the exact stationary
-    distribution at a geometric rate." It was not met as worded: the proof
-    checks for equal rates and has a gap for unequal ones. Whether the
-    iteration converges for unequal rates, with or without the assumption,
-    is QUESTION-434.
+    review's ruling (the owner delegated these rulings); ADR-065. NOTE-1618 v2
+    reads §§1–3 and the E-Companion's proofs. Theorem 1 holds "Under Assumption
+    3.1", a bound on the rates' spread. The old title followed the abstract and
+    left that condition out. That was a mis-statement, recorded here and in the
+    note below. The title now reports the theorem as the authors state it. The
+    old title: Hua, Luo, Swersey and Wen solve the spatial hypercube queueing
+    model with server-specific service rates exactly, through a birth–death
+    process and an equivalent reformulation whose iteration converges to the
+    stationary distribution at a geometric rate. The old promote_when: "The
+    convergence proof read and checked, confirming that for the spatial
+    hypercube queueing model with server-specific exponential service rates the
+    authors' iteration, built on a birth–death process and an equivalent
+    reformulation, converges to the exact stationary distribution at a geometric
+    rate." It was not met as worded: the proof checks for equal rates and has a
+    gap for unequal ones. Whether the iteration converges for unequal rates,
+    with or without the assumption, is QUESTION-434.
 - version: 3
   date: '2026-11-11'
   note: >-

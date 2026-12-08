@@ -27,18 +27,17 @@ history:
   date: '2026-10-20'
   note: >-
     Narrowed and promoted, carrying out the promotion audit's decision for
-    THEORY-172 (batch 048, ADR-047 v3): two studies read in full, whose text
-    states the results. "Listeners interpret an utterance by inverting a
-    speaker model" becomes the measured match in those games, and "neither
-    the prior nor the literal meaning alone" keeps only the prior, since no
-    likelihood-only model was fitted. The promote_when moves to
-    QUESTION-209.
+    THEORY-172 (batch 048): two studies read in full, whose text states the
+    results. "Listeners interpret an utterance by inverting a speaker model"
+    becomes the measured match in those games, and "neither the prior nor the
+    literal meaning alone" keeps only the prior, since no likelihood-only model
+    was fitted. The promote_when moves to QUESTION-209.
 - version: 4
   date: '2026-10-20'
   note: >-
-    Note of 2026-10-20 added: the wider claim this entry's narrowing
-    dropped is now filed as THEORY-785, Proposed, which extends
-    this one (ADR-047 v4). The title and status are unchanged.
+    Note of 2026-10-20 added: the wider claim this entry's narrowing dropped is
+    now filed as THEORY-785, Proposed, which extends this one. The title and
+    status are unchanged.
 - version: 5
   date: '2026-11-11'
   note: >-

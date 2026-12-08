@@ -20,27 +20,24 @@ history:
 - version: 2
   date: '2026-11-06'
   note: >-
-    Promoted at the status review's ruling (the owner delegated these
-    rulings), under ADR-065: the title reports what the source holds,
-    read in full in NOTE-1688, and nothing in the record contradicts the
-    report. Each clause of the title is the review's, at the pages
-    NOTE-1688 cites. Its promote_when asked that the authors be right,
-    which is more than the title asserts; it moves word for word to
-    THEORY-1548, Proposed, which extends this entry (ADR-047 kind
-    1). The old condition: A reading or computation showing, for the
-    cubic–quintic complex Ginzburg–Landau equation at fixed parameters:
-    (i) that localized initial conditions of differing energy converge
-    to one profile whose energy, shape and chirp do not depend on the
-    initial data; (ii) that the same solution decays when the gain terms
-    are set to zero; (iii) that its phase is non-uniform, with the
-    energy flow running from the regions where gain exceeds loss to
-    those where loss exceeds gain; and (iv) a bound pair whose energy is
-    close to twice the single soliton's. Set against it, the NLSE with
-    the same conservative coefficients should give a family whose
-    amplitude follows the initial data. The evidence should come from
-    the numerical work the review cites (Soto-Crespo, Akhmediev and
-    co-workers) or from a direct simulation, not from the review's own
-    statements.
+    Promoted at the status review's ruling (the owner delegated these rulings),
+    under ADR-065: the title reports what the source holds, read in full in
+    NOTE-1688, and nothing in the record contradicts the report. Each clause of
+    the title is the review's, at the pages NOTE-1688 cites. Its promote_when
+    asked that the authors be right, which is more than the title asserts; it
+    moves word for word to THEORY-1548, Proposed, which extends this entry. The
+    old condition: A reading or computation showing, for the cubic–quintic
+    complex Ginzburg–Landau equation at fixed parameters: (i) that localized
+    initial conditions of differing energy converge to one profile whose energy,
+    shape and chirp do not depend on the initial data; (ii) that the same
+    solution decays when the gain terms are set to zero; (iii) that its phase is
+    non-uniform, with the energy flow running from the regions where gain
+    exceeds loss to those where loss exceeds gain; and (iv) a bound pair whose
+    energy is close to twice the single soliton's. Set against it, the NLSE with
+    the same conservative coefficients should give a family whose amplitude
+    follows the initial data. The evidence should come from the numerical work
+    the review cites (Soto-Crespo, Akhmediev and co-workers) or from a direct
+    simulation, not from the review's own statements.
 tags:
 - natural-sciences
 - complex-systems

@@ -17,14 +17,13 @@ history:
 - version: 2
   date: '2026-10-19'
   note: >-
-    Narrowed and promoted at the owner's direction, carrying out the
-    promotion audit's decision for THEORY-387 (batch 042, ADR-047 v2).
-    The proof of Theorem 7.1 the paper refers to an unseen report was
-    supplied for positive recursive programs by re-derivation, in the
-    dated note below, which meets the former promote_when for that case.
-    The title now asserts the result for positive programs and reports
-    the extension to stratified negation and aggregation as asserted, not
-    shown. That extension and the size of the overestimate move to
+    Narrowed and promoted at the owner's direction, carrying out the promotion
+    audit's decision for THEORY-387 (batch 042). The proof of Theorem 7.1 the
+    paper refers to an unseen report was supplied for positive recursive
+    programs by re-derivation, in the dated note below, which meets the former
+    promote_when for that case. The title now asserts the result for positive
+    programs and reports the extension to stratified negation and aggregation as
+    asserted, not shown. That extension and the size of the overestimate move to
     QUESTION-188.
 - version: 3
   date: '2026-11-11'

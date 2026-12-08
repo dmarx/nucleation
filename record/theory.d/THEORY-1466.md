@@ -19,36 +19,28 @@ history:
 - version: 2
   date: '2026-11-06'
   note: >-
-    Narrowed and promoted at the status review's ruling (the owner
-    delegated these rulings), under ADR-065: the title reports what
-    the review finds, and NOTE-1684 reads the working paper in full.
-    The job-search clause overstated a single result, significant at
-    10 percent and with no earnings outcome (ADR-047 kind 3). The old
-    title read: 'Baird, McKenzie and Özler's structured review of cash
-    transfers in low- and middle-income countries finds that transfers
-    made without an employment focus leave prime-age adults' work and
-    earnings little changed, that pensioners and, in one study,
-    refugees do reduce work, and that transfers tied to job search or
-    business start-up raise work and earnings, which the authors
-    attribute chiefly to easing liquidity and risk constraints; they
-    expect responses to differ where transfers are dependable and
-    permanent'. The condition asked for an independent meta-analysis
-    and moves unchanged to QUESTION-414: 'A systematic review or
-    meta-analysis of experimental and quasi-experimental evaluations
-    in low- and middle-income countries finds, for transfers without
-    an employment focus, pooled effects on prime-age adults'
-    employment and hours near zero, with confidence intervals that
-    exclude a reduction of more than a few percent; finds reduced work
-    among pension-age recipients; and finds positive effects on work
-    or earnings for transfers tied to job search or business start-up.
-    The liquidity and risk attribution and the expectation about
-    dependable, permanent transfers are the authors' reading and are
-    not what this asks to be shown.'
-- version: 3
-  date: '2026-11-07'
-  note: >-
-    CLAIM-600 moved into the SYNTHESIS scheme as SYNTHESIS-010 (ADR-077),
-    so `corroborates` names the synthesis. No other change.
+    Narrowed and promoted at the status review's ruling (the owner delegated
+    these rulings), under ADR-065: the title reports what the review finds, and
+    NOTE-1684 reads the working paper in full. The job-search clause overstated
+    a single result, significant at 10 percent and with no earnings outcome. The
+    old title read: 'Baird, McKenzie and Özler's structured review of cash
+    transfers in low- and middle-income countries finds that transfers made
+    without an employment focus leave prime-age adults' work and earnings little
+    changed, that pensioners and, in one study, refugees do reduce work, and
+    that transfers tied to job search or business start-up raise work and
+    earnings, which the authors attribute chiefly to easing liquidity and risk
+    constraints; they expect responses to differ where transfers are dependable
+    and permanent'. The condition asked for an independent meta-analysis and
+    moves unchanged to QUESTION-414: 'A systematic review or meta-analysis of
+    experimental and quasi-experimental evaluations in low- and middle-income
+    countries finds, for transfers without an employment focus, pooled effects
+    on prime-age adults' employment and hours near zero, with confidence
+    intervals that exclude a reduction of more than a few percent; finds reduced
+    work among pension-age recipients; and finds positive effects on work or
+    earnings for transfers tied to job search or business start-up. The
+    liquidity and risk attribution and the expectation about dependable,
+    permanent transfers are the authors' reading and are not what this asks to
+    be shown.'
 - version: 4
   date: '2026-11-11'
   note: >-

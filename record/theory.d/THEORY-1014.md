@@ -28,11 +28,10 @@ history:
 - version: 1
   date: '2026-10-26'
   note: >-
-    Filed Proposed from NOTE-1187, as the reading of the paper's
-    annotated circuits that THEORY-1007 leaves out (ADR-047 v4). The
-    evidence is the authors' annotation of three circuits (and Gemma's for
-    agreement), at thresholds chosen to keep annotation manageable, with no
-    pathway-level ablation.
+    Filed Proposed from NOTE-1187, as the reading of the paper's annotated
+    circuits that THEORY-1007 leaves out. The evidence is the authors'
+    annotation of three circuits (and Gemma's for agreement), at thresholds
+    chosen to keep annotation manageable, with no pathway-level ablation.
 tags:
 - representation-learning
 - causality

@@ -18,25 +18,24 @@ history:
 - version: 2
   date: '2026-11-24'
   note: >-
-    Title narrowed at the owner's word of 2026-11-24 ("handle the fixes
-    for the twelve ... use your best judgement", under the dialectic
-    regime; ADR-057, ADR-047's narrowing rule), as A53 of the exchange
-    'Memes, Contracts, and Systemic Normativity' asked: the old title's
-    last clause, "loses every other transition whose threshold lies
-    above θ′ and whose least-peak path does not use the redesign", took
-    in thresholds above θ, which the larger reserve never kept either;
-    the derivation's step 3 is about (θ′, θ] only. A correction of
-    wording, so the dropped clause takes a note only (README, narrowing
-    kind 3). The old title in full: "With one capacity that can be
-    brought to bear at every configuration, a reserve held at budget B
-    keeps every transition whose threshold is at most B, while a
-    redesign lowers only the thresholds whose least-peak path can use
-    the redesigned route, so a redesign that lets the reserve fall from
-    θ − h to θ′ − h keeps the redesigned transition and loses every
-    other transition whose threshold lies above θ′ and whose least-peak
-    path does not use the redesign". The check, not kept by the filer,
-    is now scratch/formal/reserve_redesign_scope_check.py, written and
-    run by a session other than the filer's (section The check).
+    Title narrowed at the owner's word of 2026-11-24 ("handle the fixes for the
+    twelve ... use your best judgement", under the dialectic regime; ADR-057,
+    the narrowing rule), as A53 of the exchange 'Memes, Contracts, and Systemic
+    Normativity' asked: the old title's last clause, "loses every other
+    transition whose threshold lies above θ′ and whose least-peak path does not
+    use the redesign", took in thresholds above θ, which the larger reserve
+    never kept either; the derivation's step 3 is about (θ′, θ] only. A
+    correction of wording, so the dropped clause takes a note only (README,
+    narrowing kind 3). The old title in full: "With one capacity that can be
+    brought to bear at every configuration, a reserve held at budget B keeps
+    every transition whose threshold is at most B, while a redesign lowers only
+    the thresholds whose least-peak path can use the redesigned route, so a
+    redesign that lets the reserve fall from θ − h to θ′ − h keeps the
+    redesigned transition and loses every other transition whose threshold lies
+    above θ′ and whose least-peak path does not use the redesign". The check,
+    not kept by the filer, is now
+    scratch/formal/reserve_redesign_scope_check.py, written and run by a session
+    other than the filer's (section The check).
 - version: 3
   date: '2026-11-24'
   note: status

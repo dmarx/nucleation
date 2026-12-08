@@ -18,13 +18,12 @@ history:
 - version: 1
   date: '2026-10-20'
   note: >-
-    Filed Active from NOTE-1018. The identity is implicit in the
-    paper's supplement, Eq. 19, and the scaling is its Eq. 23, obtained
-    there by a series argument that is loose (see below). Both are
-    re-derived here step by step, the scaling with a bound that holds for
-    every k, which meets the condition for Active under ADR-047 v2. The
-    identity was checked numerically to machine precision, and the
-    exponents for N = 3 at t = 20 to 160.
+    Filed Active from NOTE-1018. The identity is implicit in the paper's
+    supplement, Eq. 19, and the scaling is its Eq. 23, obtained there by a
+    series argument that is loose (see below). Both are re-derived here step by
+    step, the scaling with a bound that holds for every k, which meets the
+    condition for Active. The identity was checked numerically to machine
+    precision, and the exponents for N = 3 at t = 20 to 160.
 tags:
 - information-geometry
 - natural-sciences

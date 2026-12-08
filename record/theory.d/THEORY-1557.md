@@ -19,11 +19,11 @@ history:
 - version: 1
   date: '2026-11-06'
   note: >-
-    Filed at the thirtieth status review (ADR-047 kind 1, ADR-065) when
-    THEORY-1381 was narrowed to what the paper derives and promoted. This
-    is the wider clause the narrowing dropped ("and are disconnected when
-    the sector angles do not sum to 2π"), which the paper asserts in §V B.
-    It keeps THEORY-1381's version-1 promote_when word for word.
+    Filed at the thirtieth status review (ADR-065) when THEORY-1381 was narrowed
+    to what the paper derives and promoted. This is the wider clause the
+    narrowing dropped ("and are disconnected when the sector angles do not sum
+    to 2π"), which the paper asserts in §V B. It keeps THEORY-1381's version-1
+    promote_when word for word.
 tags:
 - mathematics
 date: '2026-11-06'

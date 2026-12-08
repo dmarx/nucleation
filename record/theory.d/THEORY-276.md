@@ -14,15 +14,14 @@ history:
 - version: 2
   date: '2026-10-19'
   note: >-
-    Promoted from Proposed to Active at the owner's direction, carrying out
-    the promotion audit's decision (record/promotion-audit/decisions/THEORY-276.yaml,
-    batch 013, ADR-047). The title is a statement about invariant sets, and
-    is re-derived below by the fixed-point-subspace argument, which makes
-    the hypothesis for isolated desynchronization explicit: the factor that
-    moves the cluster moves nothing else. The promote_when asked for a
-    second experiment testing which clusters are seen and when, which is
-    the stability question the title leaves to the dynamics. It moves
-    unchanged to QUESTION-147. The claim is unchanged.
+    Promoted from Proposed to Active at the owner's direction, carrying out the
+    promotion audit's decision (record/promotion-audit/decisions/THEORY-276.yaml,
+    batch 013). The title is a statement about invariant sets, and is re-derived
+    below by the fixed-point-subspace argument, which makes the hypothesis for
+    isolated desynchronization explicit: the factor that moves the cluster moves
+    nothing else. The promote_when asked for a second experiment testing which
+    clusters are seen and when, which is the stability question the title leaves to
+    the dynamics. It moves unchanged to QUESTION-147. The claim is unchanged.
 - version: 3
   date: '2026-11-11'
   note: >-

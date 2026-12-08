@@ -21,13 +21,6 @@ history:
     majorities changed governance in Moscow councils while the regime
     kept the access rules to the larger arrangement, which
     corroborates the claim in both directions it draws.
-- version: 4
-  date: '2026-11-23'
-  note: >-
-    Joins the work governance-of-possibility (ADR-144) at its
-    membership pass of 2026-11-23, under ADR-104's rule: the revised
-    manuscript in scratch/manuscripts/governance-of-possibility/ states
-    its proposition or uses it as a step, in §13.3. No other change.
 - version: 5
   date: '2026-12-07'
   note: status

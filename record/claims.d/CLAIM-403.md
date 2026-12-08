@@ -25,26 +25,6 @@ history:
     Arnstein (1969) read; tokenism is admission without uptake, and
     partnership's fixed ground rules are a part in the standards of
     uptake, which corroborates the claim.
-- version: 7
-  date: '2026-11-23'
-  note: >-
-    Joins the work governance-of-possibility (ADR-144) at its
-    membership pass of 2026-11-23, under ADR-104's rule: the revised
-    manuscript in scratch/manuscripts/governance-of-possibility/ states
-    its proposition or uses it as a step, in §4.1. No other change.
-- version: 8
-  date: '2026-11-25'
-  note: >-
-    Gains the line self-correction (atlas scope 10) under ADR-146:
-    the entry is in that scope's core fiber in the hyperarticle atlas v0.3
-    (scratch/atlas/atlas-v0.3.md), and each atlas scope is documented as a
-    line. No other change.
-- version: 9
-  date: '2026-11-25'
-  note: >-
-    Joins the work conditions-of-correction (ADR-145): Article 1 of
-    A45 in the exchange "Hyper article interpretation" states its
-    proposition or uses it as a step, in §5. No other change.
 - version: 11
   date: '2026-11-28'
   note: note

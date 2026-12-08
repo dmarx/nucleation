@@ -17,21 +17,19 @@ history:
   date: '2026-10-20'
   note: >-
     Narrowed and promoted, carrying out the promotion audit's decision for
-    THEORY-213 (batch 049, ADR-047 v2). The dated note below re-derives
-    Theorem 1's invariance and weight-decay parts and the three corollaries.
-    Dropped: the SGD-noise clause, which rests on a diagonal approximation,
-    and "rescaling symmetry" without the λ = −1 condition, since ReLU's
-    positive rescaling contains no mirror. The promote_when moves to
-    QUESTION-206.
+    THEORY-213 (batch 049). The dated note below re-derives Theorem 1's
+    invariance and weight-decay parts and the three corollaries. Dropped: the
+    SGD-noise clause, which rests on a diagonal approximation, and "rescaling
+    symmetry" without the λ = −1 condition, since ReLU's positive rescaling
+    contains no mirror. The promote_when moves to QUESTION-206.
 - version: 3
   date: '2026-10-20'
   note: >-
-    The wider claim this account dropped when it was narrowed, that strong
-    SGD noise makes a mirror's subspace attracting even at a saddle,
-    giving sparsity, low rank and identical neurons in SGD-trained
-    networks, as the paper argues, is filed as the Proposed
-    THEORY-781, which extends this one (ADR-047 v4, narrowing-loss sweep,
-    batch 068). Status and title are unchanged.
+    The wider claim this account dropped when it was narrowed, that strong SGD
+    noise makes a mirror's subspace attracting even at a saddle, giving
+    sparsity, low rank and identical neurons in SGD-trained networks, as the
+    paper argues, is filed as the Proposed THEORY-781, which extends this one
+    (narrowing-loss sweep, batch 068). Status and title are unchanged.
 - version: 4
   date: '2026-11-11'
   note: >-

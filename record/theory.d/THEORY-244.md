@@ -17,12 +17,12 @@ history:
   date: '2026-10-20'
   note: >-
     Narrowed and promoted, carrying out the promotion audit's decision for
-    THEORY-244 (batch 050, ADR-047 v2). The entropy and mutual-information
-    bridges (Theorems 2.10 and 3.6) are re-derived in the dated note below,
-    which the former promote_when already treated as checked. The
-    distortion-rate bridge (Theorem 6.27), the one clause that promote_when
-    waited on, leaves the title's assertion and is reported as unverified;
-    its clause of the promote_when moves to QUESTION-208.
+    THEORY-244 (batch 050). The entropy and mutual-information bridges (Theorems
+    2.10 and 3.6) are re-derived in the dated note below, which the former
+    promote_when already treated as checked. The distortion-rate bridge (Theorem
+    6.27), the one clause that promote_when waited on, leaves the title's
+    assertion and is reported as unverified; its clause of the promote_when
+    moves to QUESTION-208.
 - version: 3
   date: '2026-11-11'
   note: >-

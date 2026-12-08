@@ -16,12 +16,12 @@ history:
 - version: 1
   date: '2026-11-07'
   note: >-
-    Moved from CLAIM-336 (version 7) at the synthesis review of
-    2026-11-07, admitted by hypothesis; Proposed as a claim, so Proposed
-    here (ADR-077). Title, body and terms carried over; TERM-026, used in
-    the table, added to uses; the defeater's second clause is stated as
-    the held-out test of matched complexity that A55 §7 gave and ARG-065
-    holds, marked. The claim's history stays on CLAIM-336.
+    Moved from CLAIM-336 (version 7) at the synthesis review of 2026-11-07,
+    admitted by hypothesis; Proposed as a claim, so Proposed here. Title, body
+    and terms carried over; TERM-026, used in the table, added to uses; the
+    defeater's second clause is stated as the held-out test of matched
+    complexity that A55 §7 gave and ARG-065 holds, marked. The claim's history
+    stays on CLAIM-336.
 - version: 2
   date: '2026-11-08'
   note: >-

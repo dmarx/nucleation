@@ -42,6 +42,7 @@ summary: >-
 bears_on:
 - QUESTION-067
 ---
+<!-- inactive-ok-file: ADR-047 — Superseded; the rule a history item says this entry was promoted or narrowed under, cited as history -->
 <!-- inactive-ok-file: THEORY-010 CLAIM-009 CLAIM-037 CLAIM-044 CLAIM-142 — Proposed; theories and claims this account bears on, open -->
 
 # THEORY-315: Trade-off form can witness contextuality

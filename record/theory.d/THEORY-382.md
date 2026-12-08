@@ -19,11 +19,11 @@ history:
 - version: 2
   date: '2026-10-19'
   note: >-
-    Promoted, carrying out the promotion audit's decision for THEORY-382
-    (batch 045, ADR-047 v3): one study read in full, and the title already
-    held to it. "Held freshness near the threshold" becomes the authors' own
-    reading of their curves, since the paper gives no data table for it. The
-    promote_when, which the title disclaims, moves to QUESTION-194.
+    Promoted, carrying out the promotion audit's decision for THEORY-382 (batch
+    045): one study read in full, and the title already held to it. "Held
+    freshness near the threshold" becomes the authors' own reading of their
+    curves, since the paper gives no data table for it. The promote_when, which
+    the title disclaims, moves to QUESTION-194.
 - version: 3
   date: '2026-11-11'
   note: >-

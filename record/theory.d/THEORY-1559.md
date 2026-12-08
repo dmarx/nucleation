@@ -26,11 +26,10 @@ history:
   date: '2026-11-06'
   note: >-
     Split from THEORY-1340 by the thirtieth status review, at the status
-    review's ruling (the owner delegated these rulings; ADR-047, kind 1): the
-    wide form that Juarrero's book asserts, kept Proposed while THEORY-1340,
-    narrowed to her reading, went Active. The title is THEORY-1340's old title
-    without its attribution; the promote_when is THEORY-1340's, inherited
-    verbatim.
+    review's ruling (the owner delegated these rulings): the wide form that
+    Juarrero's book asserts, kept Proposed while THEORY-1340, narrowed to her
+    reading, went Active. The title is THEORY-1340's old title without its
+    attribution; the promote_when is THEORY-1340's, inherited verbatim.
 tags:
 - neuroscience
 - agency

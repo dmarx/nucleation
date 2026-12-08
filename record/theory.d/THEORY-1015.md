@@ -16,11 +16,10 @@ history:
 - version: 1
   date: '2026-10-26'
   note: >-
-    Filed Active from NOTE-1171. The construction (8)–(9) and the
-    argument for a discrete base are the paper's §6; the steps are
-    re-derived below from its (2)–(3), which meets the condition for
-    Active under ADR-047 v2. The paper's one classification experiment is
-    reported, not leaned on.
+    Filed Active from NOTE-1171. The construction (8)–(9) and the argument for a
+    discrete base are the paper's §6; the steps are re-derived below from its
+    (2)–(3), which meets the condition for Active. The paper's one
+    classification experiment is reported, not leaned on.
 - version: 2
   date: '2026-11-11'
   note: >-

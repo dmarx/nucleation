@@ -18,14 +18,13 @@ history:
   note: >-
     Narrowed and promoted from Proposed to Active at the owner's direction,
     carrying out the promotion audit's decision
-    (record/promotion-audit/decisions/THEORY-191.yaml, batch 018). The
-    owner's rule of 2026-10-19 (ADR-047 v3): one study read in full can
-    promote an empirical THEORY whose title claims no more than that study
-    measured. The title is narrowed from "in natural odour sources" to the
-    four sources measured and the 127 odorants rated, and "a uniform
-    Euclidean cube" to "any uniform Euclidean cube tried". The promote_when, which
-    asked for a replication and for flat near-spherical nulls, moves
-    unchanged to QUESTION-153 and is removed.
+    (record/promotion-audit/decisions/THEORY-191.yaml, batch 018). The owner's
+    rule of 2026-10-19: one study read in full can promote an empirical THEORY
+    whose title claims no more than that study measured. The title is narrowed
+    from "in natural odour sources" to the four sources measured and the 127
+    odorants rated, and "a uniform Euclidean cube" to "any uniform Euclidean cube
+    tried". The promote_when, which asked for a replication and for flat
+    near-spherical nulls, moves unchanged to QUESTION-153 and is removed.
 - version: 3
   date: '2026-11-11'
   note: >-

@@ -33,15 +33,14 @@ history:
 - version: 4
   date: '2026-10-19'
   note: >-
-    Narrowed and promoted, carrying out the promotion audit's decision
-    for THEORY-185 (batch 037, ADR-047 v2). Eq. 12, Results 1–3 and the
-    Kronecker theorem were re-derived step by step, in the dated note
-    below. The PMI clauses are unchanged. The raw-ratio clause is narrowed
-    to the full, balanced hypercube, and "only when the signals are weak
-    and alike" becomes the exact condition: every attribute mode must
-    outrank every product mode. Equal strengths meet it at any strength.
-    The theorem is conditional on its premise, so the promote_when's
-    request to measure that premise on real text moves to
+    Narrowed and promoted, carrying out the promotion audit's decision for
+    THEORY-185 (batch 037). Eq. 12, Results 1–3 and the Kronecker theorem were
+    re-derived step by step, in the dated note below. The PMI clauses are
+    unchanged. The raw-ratio clause is narrowed to the full, balanced hypercube,
+    and "only when the signals are weak and alike" becomes the exact condition:
+    every attribute mode must outrank every product mode. Equal strengths meet
+    it at any strength. The theorem is conditional on its premise, so the
+    promote_when's request to measure that premise on real text moves to
     QUESTION-178.
 - version: 5
   date: '2026-11-11'

@@ -17,21 +17,19 @@ history:
 - version: 2
   date: '2026-10-29'
   note: >-
-    Narrowed and promoted by the twelfth status review (ADR-057;
-    ADR-047's evidence ruling, a source read in full for a title that
-    claims no more than it showed). Both of Fricker's papers were read
-    in full (NOTE-860, NOTE-853). The title now attributes the account
-    to them rather than stating it of testimonial injustice as such,
-    a term others use more widely (NOTE-1049). The old title:
-    Testimonial injustice is an ingenuous misjudgement of a speaker's
-    credibility caused by prejudice, not a deliberate manipulation of
-    it, and it can be structural and pre-emptive, when a speaker's word
-    is never sought because of a structural prejudice that is no one's
-    fault. The promote_when asked for the book (LIT-1004) and for a
-    counter-case to the account as an account of the wrong, which the
-    narrowed title does not claim. It moves unchanged to
-    QUESTION-322, as THEORY-285's did to QUESTION-303. Bears on
-    QUESTION-072 added, which the body already said (ADR-060).
+    Narrowed and promoted by the twelfth status review (ADR-057; the evidence
+    ruling, a source read in full for a title that claims no more than it
+    showed). Both of Fricker's papers were read in full (NOTE-860, NOTE-853).
+    The title now attributes the account to them rather than stating it of
+    testimonial injustice as such, a term others use more widely (NOTE-1049).
+    The old title: Testimonial injustice is an ingenuous misjudgement of a
+    speaker's credibility caused by prejudice, not a deliberate manipulation of
+    it, and it can be structural and pre-emptive, when a speaker's word is never
+    sought because of a structural prejudice that is no one's fault. The
+    promote_when asked for the book (LIT-1004) and for a counter-case to the
+    account as an account of the wrong, which the narrowed title does not claim.
+    It moves unchanged to QUESTION-322, as THEORY-285's did to QUESTION-303.
+    Bears on QUESTION-072 added, which the body already said (ADR-060).
 - version: 4
   date: '2026-12-02'
   note: >-

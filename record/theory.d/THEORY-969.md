@@ -15,11 +15,10 @@ history:
 - version: 1
   date: '2026-10-26'
   note: >-
-    Filed Active from NOTE-1176. The construction is the paper's §3
-    and §4, and §6.3 states the single-path restriction in words. The
-    consequences are re-derived below from the generative process, and
-    the exchangeability was checked by enumeration. That meets the
-    condition for Active under ADR-047 v2.
+    Filed Active from NOTE-1176. The construction is the paper's §3 and §4, and
+    §6.3 states the single-path restriction in words. The consequences are
+    re-derived below from the generative process, and the exchangeability was
+    checked by enumeration. That meets the condition for Active.
 - version: 2
   date: '2026-11-11'
   note: >-

@@ -41,17 +41,6 @@ history:
     grounds), at the status review's ruling (the owner delegated these
     rulings). The body's citations of NOTE-1688 are unchanged. No status
     changes.
-- version: 3
-  date: '2026-11-11'
-  note: >-
-    At the completion of the readiness split (ADR-088,
-    2026-11-11): transient-support is now its first line, in place
-    of realizability: filed for the withdrawal readings, it bears on
-    QUESTION-398 and QUESTION-399, both now first in
-    transient-support, and on no realizability-first entry, so it no
-    longer carries realizability (ADR-085); it keeps
-    distributed-agency, through QUESTION-085 and QUESTION-281. No
-    other change.
 - version: 5
   date: '2026-11-15'
   note: note

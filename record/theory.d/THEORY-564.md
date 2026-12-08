@@ -37,13 +37,12 @@ history:
 - version: 2
   date: '2026-10-29'
   note: >-
-    Title corrected to Table 1 by the sixteenth status review, at the
-    status review's ruling (the owner delegated these rulings; ADR-047,
-    kind 3): the true number of concepts won in 45–80% of runs for four
-    to seven, never for two or three, as NOTE-485's version 2 and this
-    entry's body already say. Version 1's title ended: "though in a toy
-    concept-learning task it recovers the true number of causes only
-    45–80% of the time unless the likelihood is given". The claim is
+    Title corrected to Table 1 by the sixteenth status review, at the status
+    review's ruling (the owner delegated these rulings): the true number of
+    concepts won in 45–80% of runs for four to seven, never for two or three, as
+    NOTE-485's version 2 and this entry's body already say. Version 1's title
+    ended: "though in a toy concept-learning task it recovers the true number of
+    causes only 45–80% of the time unless the likelihood is given". The claim is
     otherwise unchanged.
 tags:
 - model-comparison

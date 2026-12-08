@@ -76,14 +76,13 @@ history:
   date: '2026-10-19'
   note: >-
     At the owner's direction, carrying out the promotion audit's decision
-    (record/promotion-audit/decisions/THEORY-002.yaml, batch 009, ADR-047),
-    the proved results are filed apart as THEORY-723, Active. These
-    are what the softmax distribution fixes (Thm 2.2) and how closeness
-    depends on the distance (Thm 3.1, Cor. 3.2, Thm 4.7), for the final
-    layer, all read in full in NOTE-738. This THEORY extends it and keeps
-    the Platonic-hypothesis reading, which NOTE-738 calls the record's
-    inference. The promote_when bears on that reading and is unchanged, and
-    the status stays Proposed.
+    (record/promotion-audit/decisions/THEORY-002.yaml, batch 009), the proved
+    results are filed apart as THEORY-723, Active. These are what the softmax
+    distribution fixes (Thm 2.2) and how closeness depends on the distance (Thm
+    3.1, Cor. 3.2, Thm 4.7), for the final layer, all read in full in NOTE-738.
+    This THEORY extends it and keeps the Platonic-hypothesis reading, which
+    NOTE-738 calls the record's inference. The promote_when bears on that
+    reading and is unchanged, and the status stays Proposed.
 - version: 7
   date: '2026-10-29'
   note: >-

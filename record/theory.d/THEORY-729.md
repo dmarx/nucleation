@@ -13,13 +13,13 @@ history:
 - version: 1
   date: '2026-10-19'
   note: >-
-    Split from THEORY-604 and filed Active at the owner's direction,
-    carrying out the promotion audit's decision
-    (record/promotion-audit/decisions/THEORY-604.yaml, batch 009, ADR-047).
-    LIT-115 states the construction (§3, p. 58) without proof. The proof is
-    re-derived below under ADR-047 v2 (the owner's rule of 2026-10-19).
-    THEORY-604 keeps the thesis that most mathematical dualities have this
-    form, and the verdicts on physicists' dualities, and extends this one.
+    Split from THEORY-604 and filed Active at the owner's direction, carrying
+    out the promotion audit's decision
+    (record/promotion-audit/decisions/THEORY-604.yaml, batch 009). LIT-115
+    states the construction (§3, p. 58) without proof. The proof is re-derived
+    below (the owner's rule of 2026-10-19). THEORY-604 keeps the thesis that
+    most mathematical dualities have this form, and the verdicts on physicists'
+    dualities, and extends this one.
 tags:
 - mathematics
 - philosophy-of-mathematics

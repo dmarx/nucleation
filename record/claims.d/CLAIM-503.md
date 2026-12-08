@@ -15,16 +15,15 @@ history:
 - version: 1
   date: '2026-10-30'
   note: >-
-    Filed Active at the twenty-first status review, at the status
-    review's ruling (the owner delegated these rulings). CLAIM-488's note
-    of 2026-10-30 asked for Le Cam's randomization criterion for finite
-    experiments, read or re-derived. Han's lecture (LIT-1847, read
-    in NOTE-1426) states it and sketches the converse; van Rooyen's
-    Theorem 26 (LIT-1859, NOTE-1430) proves it for one fixed
-    prior. The uniform converse is re-derived step by step below, as
-    ADR-047's ruling on re-derivations allows, and checked numerically
-    with controls (p21/claim488_lecam_converse.py), re-run by the
-    coordinator before the ruling.
+    Filed Active at the twenty-first status review, at the status review's
+    ruling (the owner delegated these rulings). CLAIM-488's note of 2026-10-30
+    asked for Le Cam's randomization criterion for finite experiments, read or
+    re-derived. Han's lecture (LIT-1847, read in NOTE-1426) states it and
+    sketches the converse; van Rooyen's Theorem 26 (LIT-1859, NOTE-1430) proves
+    it for one fixed prior. The uniform converse is re-derived step by step
+    below, as the ruling on re-derivations allows, and checked numerically with
+    controls (p21/claim488_lecam_converse.py), re-run by the coordinator before
+    the ruling.
 - version: 2
   date: '2026-11-11'
   note: >-

@@ -15,11 +15,10 @@ history:
 - version: 1
   date: '2026-10-21'
   note: >-
-    Filed Active from NOTE-1037. The first clause is Rubenstein et
-    al.'s Theorem 10, proved in their Appendix B and re-derived below. The
-    second is the record's corollary, with CASE-125's hidden bit as
-    the example, checked below step by step, which meets the condition
-    for Active under ADR-047 v2.
+    Filed Active from NOTE-1037. The first clause is Rubenstein et al.'s Theorem
+    10, proved in their Appendix B and re-derived below. The second is the
+    record's corollary, with CASE-125's hidden bit as the example, checked below
+    step by step, which meets the condition for Active.
 tags:
 - causality
 date: '2026-10-21'

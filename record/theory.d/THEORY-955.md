@@ -38,6 +38,7 @@ summary: >-
   baseline adds k updates at full scale, the two methods keep one
   adapter's scale.
 ---
+<!-- inactive-ok-file: ADR-047 — Superseded; the rule a history item says this entry was promoted or narrowed under, cited as history -->
 
 # THEORY-955: Sampling-time LoRA composition beats merging
 

@@ -17,36 +17,30 @@ history:
 - version: 2
   date: '2026-11-06'
   note: >-
-    Narrowed and promoted at the status review's ruling (the owner
-    delegated these rulings); ADR-065, ADR-047: NOTE-1665 reads
-    Evans in full from the 1997 reprint. The title read 'Evans holds
-    that state-society synergy combines complementarity, in which
-    government dependably supplies inputs citizens cannot produce
-    and citizens supply local knowledge and labour, with
-    embeddedness, in which officials keep everyday ties with the
-    communities they serve, and that small-scale synergy is
-    constructable even in class-divided societies under
-    disorganized, authoritarian governance, the binding limit being
-    scaling up rather than prior stocks of social capital', which
-    dropped Evans's hedge that the limits 'seem to be set' by
-    scaling up (kind 3, note only). The condition asked only for the
-    World Development version of record, with no discrepancy named,
-    and is dropped under ADR-065 §4. It read: 'The World Development
-    version (doi:10.1016/0305-750x(96)00021-6) is read and found to
-    make the same two claims as the 1997 text read: that synergy
-    combines complementarity, government dependably supplying inputs
-    citizens cannot produce while citizens supply local knowledge
-    and labour, with embeddedness, officials' everyday ties with the
-    communities they serve; and that small-scale synergy is
-    constructable in adverse settings, the limit being scaling up
-    rather than prior stocks of social capital. Evidence that
-    synergy does in fact work this way is not asked for, since the
-    title asserts only what Evans holds.'
+    Narrowed and promoted at the status review's ruling (the owner delegated
+    these rulings); ADR-065: NOTE-1665 reads Evans in full from the 1997
+    reprint. The title read 'Evans holds that state-society synergy combines
+    complementarity, in which government dependably supplies inputs citizens
+    cannot produce and citizens supply local knowledge and labour, with
+    embeddedness, in which officials keep everyday ties with the communities
+    they serve, and that small-scale synergy is constructable even in
+    class-divided societies under disorganized, authoritarian governance, the
+    binding limit being scaling up rather than prior stocks of social capital',
+    which dropped Evans's hedge that the limits 'seem to be set' by scaling up
+    (kind 3, note only). The condition asked only for the World Development
+    version of record, with no discrepancy named, and is dropped under ADR-065
+    §4. It read: 'The World Development version
+    (doi:10.1016/0305-750x(96)00021-6) is read and found to make the same two
+    claims as the 1997 text read: that synergy combines complementarity,
+    government dependably supplying inputs citizens cannot produce while
+    citizens supply local knowledge and labour, with embeddedness, officials'
+    everyday ties with the communities they serve; and that small-scale synergy
+    is constructable in adverse settings, the limit being scaling up rather than
+    prior stocks of social capital. Evidence that synergy does in fact work this
+    way is not asked for, since the title asserts only what Evans holds.'
 - version: 3
   date: '2026-11-07'
-  note: >-
-    CLAIM-600 moved into the SYNTHESIS scheme as SYNTHESIS-010 (ADR-077),
-    so `corroborates` names the synthesis. No other change.
+  note: metadata
 tags:
 - society-and-governance
 - social-science

@@ -16,33 +16,29 @@ history:
 - version: 2
   date: '2026-10-30'
   note: >-
-    Promoted by the twenty-fourth status review, at the status review's
-    ruling (the owner delegated these rulings; ADR-065). The title
-    asserts what follows by construction from Bottou and Schölkopf's
-    idealization, which NOTE-102 read in full, and concedes that the
-    idealization does not settle what trained and aligned chat models
-    are, as the essay's own §2 leaves open. A second checker followed
-    the step from the definition: the perfect model's continuation
-    depends only on which plausible texts contain the prefix, the
-    collection is fixed by comprehensibility and so holds plausible
-    falsehoods, so truth is no variable the machine conditions on and a
-    false output is a plausible continuation, a confabulation in the
-    essay's sense. Nothing in the record contradicts it. What the
-    condition asked beyond the title, evidence on deployed models, moves
-    to THEORY-1240, Proposed, which extends this entry and keeps the
-    condition word for word (ADR-065 §3; ADR-047 kind 1). The old
-    promote_when: "Evidence on whether deployed, instruction-tuned and
-    preference-tuned chat models represent truth independently of the
-    framing of the conversation: internal states that track whether a
-    statement is true and that stay fixed when the frame, the role or
-    the story around the question is changed. The account is supported
-    for real models if what they assert follows the frame and no
-    frame-independent truth variable can be found or used to steer them,
-    and refuted for them if such a variable exists and governs what they
-    assert across frames. The idealization itself is a definition and
-    needs no test. Transcripts in which a model confabulates or is
-    talked past a refusal cannot settle it, since both accounts predict
-    that they happen."
+    Promoted by the twenty-fourth status review, at the status review's ruling
+    (the owner delegated these rulings; ADR-065). The title asserts what follows
+    by construction from Bottou and Schölkopf's idealization, which NOTE-102
+    read in full, and concedes that the idealization does not settle what
+    trained and aligned chat models are, as the essay's own §2 leaves open. A
+    second checker followed the step from the definition: the perfect model's
+    continuation depends only on which plausible texts contain the prefix, the
+    collection is fixed by comprehensibility and so holds plausible falsehoods,
+    so truth is no variable the machine conditions on and a false output is a
+    plausible continuation, a confabulation in the essay's sense. Nothing in the
+    record contradicts it. What the condition asked beyond the title, evidence
+    on deployed models, moves to THEORY-1240, Proposed, which extends this entry
+    and keeps the condition word for word (ADR-065 §3). The old promote_when:
+    "Evidence on whether deployed, instruction-tuned and preference-tuned chat
+    models represent truth independently of the framing of the conversation:
+    internal states that track whether a statement is true and that stay fixed
+    when the frame, the role or the story around the question is changed. The
+    account is supported for real models if what they assert follows the frame
+    and no frame-independent truth variable can be found or used to steer them,
+    and refuted for them if such a variable exists and governs what they assert
+    across frames. The idealization itself is a definition and needs no test.
+    Transcripts in which a model confabulates or is talked past a refusal cannot
+    settle it, since both accounts predict that they happen."
 tags:
 - cognition
 - philosophy-of-language

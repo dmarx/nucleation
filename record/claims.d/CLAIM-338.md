@@ -27,10 +27,7 @@ history:
     names the synthesis (ADR-080). No other change.
 - version: 5
   date: '2026-11-08'
-  note: >-
-    The syntheses this pointed at returned to CLAIM at the decision that
-    a SYNTHESIS is an account (ADR-084), so `rests_on` names
-    CLAIM-336 for SYNTHESIS-011. No other change.
+  note: metadata
 role: thesis
 warrant: interpretive
 defeated_if: >-

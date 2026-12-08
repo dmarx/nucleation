@@ -22,14 +22,13 @@ history:
 - version: 2
   date: '2026-10-19'
   note: >-
-    At the owner's direction, carrying out the promotion audit's decision
-    for THEORY-182 (batch 024, ADR-047), the proved part is filed apart as
-    THEORY-739, Active: the quartic proxy's rank-d minimisers and its
-    aligned-initialisation dynamics (LIT-855 Theorem 1 and Proposition 2),
-    re-derived (ADR-047 v2). This THEORY extends it and keeps the
-    random-initialisation derivation and the carry-over to word2vec. Its
-    promote_when already concerned only those and is unchanged. The status
-    stays Proposed.
+    At the owner's direction, carrying out the promotion audit's decision for
+    THEORY-182 (batch 024), the proved part is filed apart as THEORY-739,
+    Active: the quartic proxy's rank-d minimisers and its aligned-initialisation
+    dynamics (LIT-855 Theorem 1 and Proposition 2), re-derived. This THEORY
+    extends it and keeps the random-initialisation derivation and the carry-over
+    to word2vec. Its promote_when already concerned only those and is unchanged.
+    The status stays Proposed.
 tags:
 - representation-learning
 - learning-theory

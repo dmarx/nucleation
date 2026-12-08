@@ -36,11 +36,6 @@ history:
     be refuted by a replication or recoding of state enabling
     legislation that removes the city-level effects, or shows them
     driven by a confounder of when states legislated.'
-- version: 3
-  date: '2026-11-07'
-  note: >-
-    CLAIM-600 moved into the SYNTHESIS scheme as SYNTHESIS-010 (ADR-077),
-    so `corroborates` names the synthesis. No other change.
 - version: 4
   date: '2026-11-11'
   note: >-

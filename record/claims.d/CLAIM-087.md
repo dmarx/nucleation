@@ -34,15 +34,13 @@ history:
 - version: 3
   date: '2026-10-19'
   note: >-
-    Title restated on 2026-10-19 by the promotion audit, batch 034
-    (ADR-047). Version 2 made the defeat condition a prevalence test
-    after CLAIM-238 but left the title saying "can improve", which
-    one item settles and no rate defeats. The first clause now
-    states the prevalence the condition tests; the garbling bound
-    (CLAIM-225) and the defeat condition are unchanged. Version 2's
-    title began: 'Cross-modal reconstruction can improve a
-    receiver's access to an implicit communicative relation, as
-    when'. Status and warrant unchanged.
+    Title restated on 2026-10-19 by the promotion audit, batch 034. Version 2
+    made the defeat condition a prevalence test after CLAIM-238 but left the
+    title saying "can improve", which one item settles and no rate defeats. The
+    first clause now states the prevalence the condition tests; the garbling
+    bound (CLAIM-225) and the defeat condition are unchanged. Version 2's title
+    began: 'Cross-modal reconstruction can improve a receiver's access to an
+    implicit communicative relation, as when'. Status and warrant unchanged.
 - version: 4
   date: '2026-11-11'
   note: >-

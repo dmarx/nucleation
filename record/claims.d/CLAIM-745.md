@@ -19,13 +19,6 @@ history:
     The opinion in CLINIC v. Rubio read; it documents the claim's
     structure in the court's own findings, and its theory is added to
     the claim's grounds beside CASE-289.
-- version: 3
-  date: '2026-11-23'
-  note: >-
-    Joins the work governance-of-possibility (ADR-144) at its
-    membership pass of 2026-11-23, under ADR-104's rule: the revised
-    manuscript in scratch/manuscripts/governance-of-possibility/ states
-    its proposition or uses it as a step, in §4.1, §13.2. No other change.
 - version: 5
   date: '2026-12-07'
   note: status

@@ -17,30 +17,28 @@ history:
   date: '2026-10-19'
   note: >-
     At the owner's direction, carrying out the promotion audit's decision
-    (record/promotion-audit/decisions/THEORY-111.yaml, batch 016, ADR-047),
-    the formal results this account rests on are filed apart as
-    THEORY-732, Active: Zhou et al.'s Theorem 1 and Lemma 1, and the
-    exact one-hidden-layer case from Lubana et al.'s Lemma 2, with the
-    record's composition re-derived (ADR-047 v2). This THEORY extends it
-    and keeps the empirical regularity and the averaging clause. Its
-    promote_when already concerned only those and is unchanged. The claim
-    is unchanged, and the status stays Proposed.
+    (record/promotion-audit/decisions/THEORY-111.yaml, batch 016), the formal
+    results this account rests on are filed apart as THEORY-732, Active: Zhou et
+    al.'s Theorem 1 and Lemma 1, and the exact one-hidden-layer case from Lubana
+    et al.'s Lemma 2, with the record's composition re-derived. This THEORY
+    extends it and keeps the empirical regularity and the averaging clause. Its
+    promote_when already concerned only those and is unchanged. The claim is
+    unchanged, and the status stays Proposed.
 - version: 3
   date: '2026-10-29'
   note: >-
-    Narrowed and promoted by the eleventh status review (ADR-057;
-    ADR-047's evidence ruling, one study read in full for a title that
-    claims no more than it showed). Zhou et al. (NOTE-512) and Lubana et
-    al. (NOTE-538) were each read in full, and the formal results are
-    THEORY-732's. The title now names the networks and the measurement,
-    two endpoints at three interpolation points, and drops the averaging
-    clause, which no source measured. The old title: Along a low-loss
-    linear path between two networks, every layer's features are the
-    interpolation of the endpoints' features, so averaging weights within
-    a basin averages features. The promote_when asked for the measurement
-    outside image classification and on many-model averages, which the
-    narrowed title does not claim. It moves unchanged to
-    QUESTION-318, as THEORY-114's did to QUESTION-312.
+    Narrowed and promoted by the eleventh status review (ADR-057; the evidence
+    ruling, one study read in full for a title that claims no more than it
+    showed). Zhou et al. (NOTE-512) and Lubana et al. (NOTE-538) were each read
+    in full, and the formal results are THEORY-732's. The title now names the
+    networks and the measurement, two endpoints at three interpolation points,
+    and drops the averaging clause, which no source measured. The old title:
+    Along a low-loss linear path between two networks, every layer's features
+    are the interpolation of the endpoints' features, so averaging weights
+    within a basin averages features. The promote_when asked for the measurement
+    outside image classification and on many-model averages, which the narrowed
+    title does not claim. It moves unchanged to QUESTION-318, as THEORY-114's
+    did to QUESTION-312.
 - version: 4
   date: '2026-11-15'
   note: note

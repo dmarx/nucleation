@@ -18,13 +18,12 @@ history:
 - version: 1
   date: '2026-10-21'
   note: >-
-    Filed Active from NOTE-1048. The definitions and the monotonicity
-    used are Xu et al.'s (Definitions 1–3, Proposition 2). The paper
-    argues that computation creates V-information from informal examples;
-    the exact XOR instance, the bound by Shannon information, its
-    condition and the counterexample are the record's, re-derived below
-    and checked numerically, which meets the condition for Active under
-    ADR-047 v2.
+    Filed Active from NOTE-1048. The definitions and the monotonicity used are
+    Xu et al.'s (Definitions 1–3, Proposition 2). The paper argues that
+    computation creates V-information from informal examples; the exact XOR
+    instance, the bound by Shannon information, its condition and the
+    counterexample are the record's, re-derived below and checked numerically,
+    which meets the condition for Active.
 - version: 2
   date: '2026-11-11'
   note: >-

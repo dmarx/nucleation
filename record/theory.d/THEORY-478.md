@@ -18,16 +18,14 @@ history:
 - version: 2
   date: '2026-10-19'
   note: >-
-    Narrowed and promoted under ADR-047 v2, carrying out the promotion
-    audit's batch 026 decision for THEORY-478. The hypothesis "behaves
-    like the heat kernel of a latent tree" is replaced by the two
-    Hellinger bounds the proof uses, and the admissible range becomes
-    α < θ/β. LIT-870's 0 < α < 1/2 is the case β = 2, θ = 1, and
-    NOTE-675's repaired Proposition C.5 gives θ = 1/2, so α < 1/4. The
-    equivalence holds for pairs above the finest scale. The re-derivation
-    is in the dated note below. The promote_when, the tree heat-kernel
-    bounds and the bridge from sampled data, moves unchanged to
-    QUESTION-160.
+    Narrowed and promoted, carrying out the promotion audit's batch 026 decision
+    for THEORY-478. The hypothesis "behaves like the heat kernel of a latent
+    tree" is replaced by the two Hellinger bounds the proof uses, and the
+    admissible range becomes α < θ/β. LIT-870's 0 < α < 1/2 is the case β = 2, θ
+    = 1, and NOTE-675's repaired Proposition C.5 gives θ = 1/2, so α < 1/4. The
+    equivalence holds for pairs above the finest scale. The re-derivation is in
+    the dated note below. The promote_when, the tree heat-kernel bounds and the
+    bridge from sampled data, moves unchanged to QUESTION-160.
 - version: 3
   date: '2026-11-11'
   note: >-

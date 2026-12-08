@@ -17,17 +17,15 @@ history:
   note: >-
     The one-copy condition is added to the title and the arrangement clause,
     answering CLAIM-313, which goes Active in the same change, at the owner's
-    direction (promotion audit, record/promotion-audit/decisions/CLAIM-313.yaml,
-    ADR-047). "A fixed number of bins realizes one partition" holds for items
-    that cannot be copied, such as bricks. It fails for index entries, which
-    can be stored in several bins at once. The description clause, the LEGO
-    case and the defeat condition are unchanged. The status stays Active.
+    direction (promotion audit,
+    record/promotion-audit/decisions/CLAIM-313.yaml). "A fixed number of bins
+    realizes one partition" holds for items that cannot be copied, such as
+    bricks. It fails for index entries, which can be stored in several bins at
+    once. The description clause, the LEGO case and the defeat condition are
+    unchanged. The status stays Active.
 - version: 3
   date: '2026-11-25'
-  note: >-
-    Joins the work conditions-of-correction (ADR-145): Article 1 of
-    A45 in the exchange "Hyper article interpretation" states its
-    proposition without citing it, in §4. No other change.
+  note: metadata
 role: thesis
 warrant: demonstrated
 defeated_if: >-

@@ -15,13 +15,13 @@ history:
 - version: 1
   date: '2026-10-20'
   note: >-
-    Filed Active from NOTE-976. The β → ∞ identification is the
-    paper's, which calls it evident and gives no proof. The proofs below
-    are the record's, written out step by step, which meets the condition
-    for Active under ADR-047 v2. They are the limit against stochastic
-    encoders, the factoring at finite β, the binary symmetric
-    counterexample and the deterministic case. The averaging inequality and
-    the counterexample were also checked numerically in the scratchpad.
+    Filed Active from NOTE-976. The β → ∞ identification is the paper's, which
+    calls it evident and gives no proof. The proofs below are the record's,
+    written out step by step, which meets the condition for Active. They are the
+    limit against stochastic encoders, the factoring at finite β, the binary
+    symmetric counterexample and the deterministic case. The averaging
+    inequality and the counterexample were also checked numerically in the
+    scratchpad.
 - version: 2
   date: '2026-11-11'
   note: >-

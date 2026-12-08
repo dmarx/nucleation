@@ -19,7 +19,7 @@ history:
 - version: 1
   date: '2026-11-07'
   note: >-
-    Moved from CLAIM-615 (version 3) into the SYNTHESIS scheme, as ADR-076's demonstration. Its integrating claim, route, defeater and body are carried over unchanged; the claim's own history is kept on CLAIM-615, now Superseded by this entry.
+    Moved from CLAIM-615 (version 3) into the SYNTHESIS scheme, as the demonstration. Its integrating claim, route, defeater and body are carried over unchanged; the claim's own history is kept on CLAIM-615, now Superseded by this entry.
 - version: 2
   date: '2026-11-08'
   note: >-

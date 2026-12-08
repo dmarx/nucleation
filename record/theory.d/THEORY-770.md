@@ -15,12 +15,11 @@ history:
 - version: 1
   date: '2026-10-20'
   note: >-
-    Split from THEORY-673 by the promotion audit (batch 058, ADR-040 and
-    ADR-047 v2), on the pattern of THEORY-736's split from THEORY-109 and
-    THEORY-741's from THEORY-110. THEORY-673 bundled the Price equation's
-    derivation with Luque's generalization-sketch reading of it. Batch 056
-    re-derived the derivation; this THEORY holds it, and THEORY-673 keeps
-    the reading and extends this one.
+    Split from THEORY-673 by the promotion audit (batch 058, ADR-040), on the
+    pattern of THEORY-736's split from THEORY-109 and THEORY-741's from
+    THEORY-110. THEORY-673 bundled the Price equation's derivation with Luque's
+    generalization-sketch reading of it. Batch 056 re-derived the derivation;
+    this THEORY holds it, and THEORY-673 keeps the reading and extends this one.
 - version: 2
   date: '2026-11-11'
   note: >-

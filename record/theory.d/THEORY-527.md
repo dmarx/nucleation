@@ -19,18 +19,18 @@ history:
   date: '2026-10-20'
   note: >-
     Narrowed and promoted, carrying out the promotion audit's decision for
-    THEORY-527 (batch 055, ADR-047 v2). Theorem 1 and Lemmas 1–2 were
-    re-derived. The verdicts on thermostats, design processes, RL training and
-    learnt policies leave the title: they are argued in prose from the
-    definition and are relative to the variables chosen, not derived. They
-    stay in the body as the authors' arguments. Whether the definition picks
-    out agency, the promote_when, moves to QUESTION-228.
+    THEORY-527 (batch 055). Theorem 1 and Lemmas 1–2 were re-derived. The
+    verdicts on thermostats, design processes, RL training and learnt policies
+    leave the title: they are argued in prose from the definition and are
+    relative to the variables chosen, not derived. They stay in the body as the
+    authors' arguments. Whether the definition picks out agency, the
+    promote_when, moves to QUESTION-228.
 - version: 3
   date: '2026-10-20'
   note: >-
-    The narrowing-loss sweep (batch 069, ADR-047 v4) filed THEORY-801,
-    Proposed, to carry what the narrowing dropped. This entry's status,
-    title and claims are unchanged; a dated note says what moved.
+    The narrowing-loss sweep (batch 069) filed THEORY-801, Proposed, to carry
+    what the narrowing dropped. This entry's status, title and claims are
+    unchanged; a dated note says what moved.
 - version: 4
   date: '2026-10-21'
   note: >-

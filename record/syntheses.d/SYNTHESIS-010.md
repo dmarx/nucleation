@@ -21,13 +21,13 @@ history:
 - version: 1
   date: '2026-11-07'
   note: >-
-    Moved from CLAIM-600 (version 3) at the synthesis review of
-    2026-11-07, admitted by hypothesis; Active as a claim since the status
-    review of 2026-11-06, so Current here (ADR-077). Title, body, grounds
-    and question bearings carried over. Corrected at the move, marked: the
-    conditions are judged before withdrawal, and the defeater's clause on
-    the length of substitutive support, which the title dropped on
-    2026-11-05, is removed. The claim's history stays on CLAIM-600.
+    Moved from CLAIM-600 (version 3) at the synthesis review of 2026-11-07,
+    admitted by hypothesis; Active as a claim since the status review of
+    2026-11-06, so Current here. Title, body, grounds and question bearings
+    carried over. Corrected at the move, marked: the conditions are judged
+    before withdrawal, and the defeater's clause on the length of substitutive
+    support, which the title dropped on 2026-11-05, is removed. The claim's
+    history stays on CLAIM-600.
 - version: 2
   date: '2026-11-08'
   note: >-

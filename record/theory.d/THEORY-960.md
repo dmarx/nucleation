@@ -17,13 +17,12 @@ history:
 - version: 1
   date: '2026-10-25'
   note: >-
-    Filed Active from NOTE-1157, the reading of the copy the owner
-    supplied on 2026-10-25. The conditions are DeGroot's Theorems 1 and 2
-    and his negative statement in §5, and the weights his Theorem 3. The
-    paper states all of them without proof, as standard Markov-chain
-    results. They are re-derived below and checked numerically, which
-    meets the condition for Active under ADR-047 v2. The equivalence of
-    the two theorems, the quantifier "from every start", and the
+    Filed Active from NOTE-1157, the reading of the copy the owner supplied on
+    2026-10-25. The conditions are DeGroot's Theorems 1 and 2 and his negative
+    statement in §5, and the weights his Theorem 3. The paper states all of them
+    without proof, as standard Markov-chain results. They are re-derived below
+    and checked numerically, which meets the condition for Active. The
+    equivalence of the two theorems, the quantifier "from every start", and the
     continuous-time contrast are the record's.
 tags:
 - network-science

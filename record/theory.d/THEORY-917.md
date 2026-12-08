@@ -15,20 +15,19 @@ history:
 - version: 2
   date: '2026-10-29'
   note: >-
-    Promoted by the thirteenth status review (ADR-057; ADR-047's
-    evidence ruling, read in full in NOTE-1127). Narrowed: the pattern
-    is the authors' hedged reading ("may", "could be seen to suggest"),
-    and "shows no relation" becomes what the review reports, no study
-    linking them. The old title: Across computational studies of
-    exploration in reward-based bandit tasks, mostly in sub-clinical
-    samples and not yet replicated, directed exploration tends to rise
-    with trait or cognitive anxiety and to fall with state or somatic
+    Promoted by the thirteenth status review (ADR-057; the evidence ruling, read
+    in full in NOTE-1127). Narrowed: the pattern is the authors' hedged reading
+    ("may", "could be seen to suggest"), and "shows no relation" becomes what
+    the review reports, no study linking them. The old title: Across
+    computational studies of exploration in reward-based bandit tasks, mostly in
+    sub-clinical samples and not yet replicated, directed exploration tends to
+    rise with trait or cognitive anxiety and to fall with state or somatic
     anxiety, and random exploration shows no relation to anxiety. The
-    promote_when moves unchanged to QUESTION-330, as THEORY-285's
-    did to QUESTION-303. CLAIM-446 no longer lists this reading in
-    grounds, and its converse supports is removed (ADR-058): it is a
-    reading that narrows its evidence-acquisition clause rather than
-    supporting it. The claim's body still cites it.
+    promote_when moves unchanged to QUESTION-330, as THEORY-285's did to
+    QUESTION-303. CLAIM-446 no longer lists this reading in grounds, and its
+    converse supports is removed (ADR-058): it is a reading that narrows its
+    evidence-acquisition clause rather than supporting it. The claim's body
+    still cites it.
 tags:
 - psychopathology-and-treatment
 - learning-and-conditioning

@@ -26,23 +26,22 @@ history:
 - version: 2
   date: '2026-10-30'
   note: >-
-    Promoted by the twenty-second status review, at the status review's
-    ruling (the owner delegated these rulings); ADR-065, ADR-057. The title
-    states the estimates conditional on the structural model and its
-    identifying assumptions, as Tables IV and V report them, which is the
-    study's own hedge; NOTE-1039 read the article in full, and nothing in
-    the record contradicts the report (CLAIM-404 treats it as a model
-    counterfactual). The old promote_when asked that the identifying
-    assumptions hold: "Evidence that the identifying assumptions hold, or an
-    estimate that does not need them: a change in the government's reward
-    for slant that is exogenous by construction (a rule change in how state
-    advertising is allocated, say) with the owner unchanged, yielding a
-    positive weight on profit; or an independent measure of the owners'
-    editorial preferences across the episodes showing them constant. A
-    further fit of the same model to the same episodes does not settle it."
-    It moves word for word to THEORY-1217, Proposed, which carries the
-    unconditional finding the paper asserts and extends this entry (ADR-065
-    §3 and §7; ADR-047, kind 1).
+    Promoted by the twenty-second status review, at the status review's ruling
+    (the owner delegated these rulings); ADR-065, ADR-057. The title states the
+    estimates conditional on the structural model and its identifying
+    assumptions, as Tables IV and V report them, which is the study's own hedge;
+    NOTE-1039 read the article in full, and nothing in the record contradicts
+    the report (CLAIM-404 treats it as a model counterfactual). The old
+    promote_when asked that the identifying assumptions hold: "Evidence that the
+    identifying assumptions hold, or an estimate that does not need them: a
+    change in the government's reward for slant that is exogenous by
+    construction (a rule change in how state advertising is allocated, say) with
+    the owner unchanged, yielding a positive weight on profit; or an independent
+    measure of the owners' editorial preferences across the episodes showing
+    them constant. A further fit of the same model to the same episodes does not
+    settle it." It moves word for word to THEORY-1217, Proposed, which carries
+    the unconditional finding the paper asserts and extends this entry (ADR-065
+    §3 and §7).
 - version: 3
   date: '2026-11-11'
   note: >-

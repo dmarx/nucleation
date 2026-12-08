@@ -17,26 +17,24 @@ history:
 - version: 2
   date: '2026-10-30'
   note: >-
-    Promoted by the twenty-second status review, at the status review's
-    ruling (the owner delegated these rulings); ADR-065, ADR-057. The title
-    reports one study with its hedges kept: the mechanism is the authors'
-    attribution, and the fix is measured in one 256-expert model. NOTE-1145
-    read arXiv v1, the only arXiv version, in full, and nothing in the
-    record contradicts the report. The old promote_when: "A study that
-    tracks gate weights over training in a sparsely-gated mixture of experts
-    without balancing losses and shows the concentration arising by the
-    stated route, experts that are selected more being trained more and so
-    selected still more, for example by showing that it depends on early
-    selection and not on differences in initial competence, or that it
-    disappears when experts are trained equally while allocation is left
-    free; and the ICLR 2017 version read and found to report Table 6 as v1
-    does. It is refuted if the concentration proves to track a real
-    difference in what the experts can do, or does not recur across seeds.
+    Promoted by the twenty-second status review, at the status review's ruling
+    (the owner delegated these rulings); ADR-065, ADR-057. The title reports one
+    study with its hedges kept: the mechanism is the authors' attribution, and
+    the fix is measured in one 256-expert model. NOTE-1145 read arXiv v1, the
+    only arXiv version, in full, and nothing in the record contradicts the
+    report. The old promote_when: "A study that tracks gate weights over
+    training in a sparsely-gated mixture of experts without balancing losses and
+    shows the concentration arising by the stated route, experts that are
+    selected more being trained more and so selected still more, for example by
+    showing that it depends on early selection and not on differences in initial
+    competence, or that it disappears when experts are trained equally while
+    allocation is left free; and the ICLR 2017 version read and found to report
+    Table 6 as v1 does. It is refuted if the concentration proves to track a
+    real difference in what the experts can do, or does not recur across seeds.
     Whether the balancing losses produce competent specialists, rather than
     equally used ones, is a separate question." The mechanism study moves to
-    THEORY-1218, Proposed, which extends this entry; the demand for the
-    ICLR version names no discrepancy and is dropped (ADR-065 §3 and §4;
-    ADR-047, kind 1).
+    THEORY-1218, Proposed, which extends this entry; the demand for the ICLR
+    version names no discrepancy and is dropped (ADR-065 §3 and §4).
 - version: 3
   date: '2026-11-11'
   note: >-

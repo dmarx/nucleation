@@ -33,10 +33,10 @@ history:
 - version: 1
   date: '2026-10-27'
   note: >-
-    Filed Proposed from NOTE-1207, as the claim the measured
-    THEORY-1038 leaves out (ADR-047 v4). The authors call their five
-    comparisons "strong evidence these patterns accurately reflect the
-    underlying circuits"; four are figures and the fifth is preliminary.
+    Filed Proposed from NOTE-1207, as the claim the measured THEORY-1038 leaves
+    out. The authors call their five comparisons "strong evidence these patterns
+    accurately reflect the underlying circuits"; four are figures and the fifth
+    is preliminary.
 tags:
 - representation-learning
 date: '2026-10-27'

@@ -17,15 +17,14 @@ history:
 - version: 2
   date: '2026-10-20'
   note: >-
-    Narrowed and promoted from Proposed to Active, carrying out the
-    promotion audit's decision for THEORY-105 (batch 075, ADR-047 v3
-    and v4): one study read in full in NOTE-515. The title now keeps
-    only the results with numbers in the text, for the one model and
-    task type measured, with loss as a linear probe's. The edge
-    clause, which rests on extrapolation curves read only from
-    captions, and the reading of averaging as moving inward leave the
-    title and are filed, with the promote_when unchanged, as the new
-    Proposed THEORY-828, which extends this one.
+    Narrowed and promoted from Proposed to Active, carrying out the promotion
+    audit's decision for THEORY-105 (batch 075): one study read in full in
+    NOTE-515. The title now keeps only the results with numbers in the text, for
+    the one model and task type measured, with loss as a linear probe's. The
+    edge clause, which rests on extrapolation curves read only from captions,
+    and the reading of averaging as moving inward leave the title and are filed,
+    with the promote_when unchanged, as the new Proposed THEORY-828, which
+    extends this one.
 tags:
 - loss-landscapes
 - anthology-candidate

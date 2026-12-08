@@ -19,12 +19,11 @@ history:
 - version: 1
   date: '2026-10-20'
   note: >-
-    Filed Active from NOTE-985. The spectral identity is the paper's
-    Appendix A, whose ψ_l = φ_l/π is a misprint for φ_l/√π. The
-    truncation bound, the 2t-path form, the nesting and the
-    counterexample to "relative accuracy δ" are the record's. Every step
-    is re-derived below, which meets the condition for Active under
-    ADR-047 v2. A numerical check is reported with it.
+    Filed Active from NOTE-985. The spectral identity is the paper's Appendix A,
+    whose ψ_l = φ_l/π is a misprint for φ_l/√π. The truncation bound, the
+    2t-path form, the nesting and the counterexample to "relative accuracy δ"
+    are the record's. Every step is re-derived below, which meets the condition
+    for Active. A numerical check is reported with it.
 tags:
 - mathematics
 - representation-learning

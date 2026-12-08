@@ -17,14 +17,13 @@ history:
 - version: 1
   date: '2026-10-20'
   note: >-
-    Filed Active from NOTE-971. The closed form is the paper's §3,
-    argued there in one paragraph with a citation to Mitchison (1991).
-    The treatment of a singular covariance, the generalized eigenproblem,
-    the uniqueness up to rotation in degenerate eigenspaces, the joint
-    (trace) form, the invariance to the choice of basis, the lag-one
-    identity and the monotonicity across stages are the record's. Every
-    step is re-derived below, which meets the condition for Active under
-    ADR-047 v2. Numerical checks are reported with it.
+    Filed Active from NOTE-971. The closed form is the paper's §3, argued there
+    in one paragraph with a citation to Mitchison (1991). The treatment of a
+    singular covariance, the generalized eigenproblem, the uniqueness up to
+    rotation in degenerate eigenspaces, the joint (trace) form, the invariance
+    to the choice of basis, the lag-one identity and the monotonicity across
+    stages are the record's. Every step is re-derived below, which meets the
+    condition for Active. Numerical checks are reported with it.
 tags:
 - mathematics
 - representation-learning
