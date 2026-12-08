@@ -1,81 +1,104 @@
 ---
-# Don't copy this file by hand — run `luria new claim`, which assigns the
-# code. A CLAIM is the record's OWN proposition, not a reading of someone
-# else's: a reading is a THEORY, and a claim rests on it (ADR-032).
-
-# Active | Proposed | Deferred | Superseded | Rejected — whether the record
-# BELIEVES it. Same words and meanings as a THEORY's. An answered objection
-# is a counter that went Rejected. A conceded one is recorded by its
-# target's revision, and keeps the status its own evidence gives it (ADR-059).
 status: Proposed
-
-# One sentence, stated as a finding. Repeat it as the `# CLAIM-…:` heading.
-title: "Thresholdout's reuse guarantee holds as proved, on conditions the record's statement of it leaves out"
-
-version: 1
-
-# thesis | counter | granted | disclaimed | supposed — whose voice this is
-# in. Independent of status; the mismatched pairs are the information.
+title: 'Thresholdout''s reuse guarantee holds as proved, on conditions the record''s statement of it leaves out'
+statement: >-
+  Thresholdout's guarantee holds as Theorem 25 of the NeurIPS paper
+  proves it: with T = 3τ/4 and σ = τ/(96 ln(4m/β)) fixed in advance, an
+  arbitrary adaptive analyst's m statistical queries are each answered
+  within τ of their true means, with probability 1 − β jointly, for every
+  answer given before B queries have had training estimates more than τ/2
+  off, on an i.i.d. holdout of size O(ln(m/β)/τ²)·min{B, √(B ln(m/(τβ)))}.
+  The record's statement differs in dropping the budget condition from
+  QUESTION-196's title, in not saying that m must be fixed in advance,
+  and in writing the second term of the bound as √(B ln(m/β))/τ, a
+  looser form that remains sufficient
 role: thesis
-
-# demonstrated | empirical | interpretive — how the claim AS STATED is
-# supported (ADR-043): by proof or construction, by observation, or by
-# argument and synthesis. Independent of status and role: a theorem whose
-# reading is disputed is demonstrated and Proposed. Never inherited: a claim
-# resting on a demonstrated one is not demonstrated for that. If parts of the
-# claim are warranted differently, split it; do not pick one. REQUIRED.
-warrant: interpretive
-
-# REQUIRED for a thesis: what would defeat it. A kind of result or argument,
-# stated so that the wrong kind cannot satisfy it.
+warrant: demonstrated
 defeated_if: >-
-  The kind of result or argument that would defeat this.
-
+  An error in the proof of Theorem 25 or of Lemmas 23 and 24 that the
+  slack in its noise bounds does not cover, or an adaptive analyst
+  interacting with Thresholdout at the stated parameters for whom some
+  answer given while Z_i < B misses its true mean by τ with probability
+  above β; or a proof that the transfer theorems Lemma 24 uses (Corollary
+  7, from Theorem 6, and Nissim and Stemmer's Theorem 8) fail as stated
 tags:
-- agency
-
+- mathematical-statistics
+- learning-theory
 date: '2026-12-08'
-
-# REQUIRED: the line or lines of inquiry, from `lines` in luria.yaml. The
-# claims index is grouped by it, and the `argument` chain reports a
-# `rests_on` step that crosses from one line to another (ADR-032). A general
-# result that rests on no claim may also hold `formal-apparatus`, so that
-# setting its first line aside does not retire it (ADR-040).
 line:
-- will-organization
-
-# Optional. The manuscript(s) this claim is marshalled into.
-# works:
-# - organization-of-will
-
-# Relations, each optional; converses are written by `luria link --fix`.
-# `rests_on` names the record's own claims this one could not stand without —
-# the spine the `argument` chain walks. `grounds` names evidence from outside
-# it: THEORY (a reading), CASE, or LIT (a work cited without a reading, the
-# weakest). `objects_to` names a CLAIM (rebut or undermine) and is the thread
-# the `dialectic` view reads; `denies` names a THEORY this claim holds false; `undercuts` names an ARG whose inference this
-# denies.
-# Before filing a counter, ask: does it say the conclusion is false, or that
-# something does not show it? The second is not a claim but an ARG from the
-# premises to the conclusion, Rejected or Proposed (ADR-061).
-# answers: [QUESTION-000]
-# rests_on: [CLAIM-000]
-# grounds: [THEORY-000]
-# objects_to: [CLAIM-000]
-# undercuts: [ARG-000]
-# complements: [CLAIM-000]
-# uses: [TERM-000]
-
+- gamed-evaluators
+- formal-apparatus
+answers:
+- QUESTION-196
+grounds:
+- THEORY-2462
+- THEORY-2463
+- CASE-tmp0g74f
+summary: >-
+  From LEAD-362's reading of the two companion papers on 2026-12-08
+  (NOTE-tmpqes1d, NOTE-tmpojvg0): QUESTION-196 answered yes, with the
+  guarantee's conditions stated and the record's transcription of the
+  bound corrected. The wording is the assistant's (Claude, in this
+  session); adopting it is the owner's call.
 ---
-
-<!-- unresolved-ok-file: QUESTION-000, THEORY-000, CLAIM-000, TERM-000, ARG-000 — the placeholders a new document replaces -->
+<!-- inactive-ok-file: THEORY-2462 THEORY-2463 CLAIM-1736 — Proposed; the expected readings of the two companion papers, whose promote_when this reading meets, and a claim named in prose -->
 
 # CLAIM-tmpoc5ie: Thresholdout's reuse guarantee holds as proved, on conditions the record's statement of it leaves out
 
 ## The claim
 
-The claim in a paragraph, and the argument for it if no ARG carries it.
+[QUESTION-196](../questions.d/QUESTION-196.md) asks whether Thresholdout keeps every one of m adaptively
+chosen statistical queries within τ of its true mean, with probability
+1 − β, on a holdout whose size grows only logarithmically in m. The
+answer is yes, as Theorem 25 of the NeurIPS paper ([NOTE-tmpqes1d](../notes.d/NOTE-tmpqes1d.md))
+proves it, which is the Supplementary Material's Theorem 11 ([LIT-964](../literature.d/LIT-964.md)).
+Its proof was checked step by step: the error splits at 7τ/8 and τ/8;
+the Laplace noise is bounded by a union over its draws; each holdout mean
+is within τ/8 of its true mean by Lemma 24, which comes from the
+privacy of Thresholdout (Lemma 23) through the transfer theorems; and
+every unit of budget spent marks a query whose training estimate is at
+least τ/2 off, so the budget lasts while Z_i < B.
+
+Three conditions the record's statements leave out or misstate:
+
+1. **The budget.** The guarantee is P[∃i: Z_i < B and |a_i − P[φ_i]| ≥ τ]
+   ≤ β. It covers only answers given before B queries have overfit the
+   training set by more than τ/2. [QUESTION-196](../questions.d/QUESTION-196.md)'s title omits this;
+   [NOTE-848](../notes.d/NOTE-848.md) and [THEORY-318](../theory.d/THEORY-318.md) state it. Z_i counts actual training-set
+   errors, not detections: [LIT-964](../literature.d/LIT-964.md)'s summary calls B "the budget of
+   detected overfits", which is how the mechanism spends it, not what the
+   theorem conditions on.
+2. **m in advance.** σ depends on m, so the number of queries must be
+   fixed before the first, and m ≥ B.
+3. **The bound.** The record writes n = O(ln(m/β)/τ²·min{B,
+   √(B ln(m/β))/τ}). The Supplementary Material prints √(B ln(m/β)/τ),
+   with τ under the root; the NeurIPS versions print √(B ln(ln(m/β)/τ));
+   the paper's own n0 and n1 give √(B ln(m/(τβ))). The record's and the
+   SM's forms are looser than the derived one and remain sufficient; the
+   NeurIPS printing is smaller than the derivation and does not follow
+   from it ([CASE-tmp0g74f](../cases.d/CASE-tmp0g74f.md)). On the first branch the size is about
+   1536·B·ln(4m/β)/τ², logarithmic in m for fixed B, so the question's
+   "only logarithmically in m" holds for fixed B, and polylogarithmically
+   on the second branch.
+
+The transfer theorems the question also names: the Supplementary
+Material's Theorem 6 is the STOC paper's Theorem 11, proved soundly by
+McDiarmid's inequality, and Corollary 7 follows from it. Lemma 10 is
+the NeurIPS Lemma 23, proved soundly. Theorem 8 is the STOC Theorem 10,
+whose written proof rests on a false lemma ([CLAIM-tmprq7ni](CLAIM-tmprq7ni.md)); Thresholdout
+does not use it, going through Nissim and Stemmer's theorem instead,
+which the record has not read and which is taken here as stated.
 
 ## What it does not say
 
-The stronger reading it invites and does not support.
+- Not that Thresholdout's constants are practical. The proven holdout
+  beats a fresh holdout per query only once m passes a few thousand times
+  B, and the papers' experiments used parameters "lower than the values
+  necessary for the proof".
+- Not that it covers more than statistical queries in [0, 1] on i.i.d.
+  data, or a holdout drawn from a distribution other than the target.
+- Not anything about evaluations other than statistical estimation,
+  which [CLAIM-1736](CLAIM-1736.md) concerns.
+
+The wording is the assistant's (Claude, in this session); adopting it is
+the owner's call.
