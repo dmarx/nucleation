@@ -48,6 +48,7 @@ works:
 - governance-of-becoming
 - organizational-origins-of-misalignment
 ---
+<!-- inactive-ok-file: CLAIM-1736 — Proposed; named in the dated note of 2026-12-08 on the reusable-holdout readings -->
 
 # CLAIM-1024: Self-correction depends on coupling
 
@@ -133,3 +134,16 @@ in every run, point to the conditions narrowing, not separating. The
 detail is in [LEAD-220](../leads.d/LEAD-220.md)'s note of this date. No change to this claim; the
 concession [CLAIM-1185](CLAIM-1185.md) asks of it is still the owner's to write. The wording
 is the assistant's (Claude, in this session).
+
+## Note of 2026-12-08: Dwork et al. (2015), the STOC and NeurIPS companion papers, read
+
+A parallel, no edge. [LEAD-362](../leads.d/LEAD-362.md) asked what [THEORY-318](../theory.d/THEORY-318.md) implies for this
+claim. The companion papers ([NOTE-tmpqes1d](../notes.d/NOTE-tmpqes1d.md), [NOTE-tmpojvg0](../notes.d/NOTE-tmpojvg0.md)) prove, for
+statistical estimation, that what a system is prevented from rewriting
+or rejecting does not settle its capacity to correct: a protected,
+unrefused reference is still depleted by what is disclosed from it. The
+coupling the claim speaks of then has one more term, the information
+flowing from evidence to the evaluated process, which [CLAIM-1736](CLAIM-1736.md)
+states. The claim's wording, "how evidence, evaluation and authority are
+coupled", can be read to include it; its last clause, on what the system
+is prevented from rewriting or rejecting, does not.
