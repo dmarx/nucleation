@@ -64,3 +64,18 @@ regime and whether they are transmitted to new participants." [LEAD-331](../lead
 already runs the restoration half for epistemic capacities ([CLAIM-1561](../claims.d/CLAIM-1561.md)),
 and [CLAIM-1527](../claims.d/CLAIM-1527.md)'s defeater is the fixed-membership half; the transmission
 half is what neither holds.
+
+## Note of 2026-12-08: the exchange "Susan Hurley Themes", A3
+
+A3, from Nissan-Rozen's development of Hurley's *Natural Reasons* (online
+2021, registered Deferred in this filing), puts the individual form of
+this question: "a distinction between governing someone's actions and
+governing the perspective through which they decide what actions are
+appropriate", by influence over "Which possibilities an individual
+notices", "Which interpretations become available", "Which preferences
+develop" and "Which standards the individual uses to evaluate those
+preferences". This question asks it of a collective's selection; A asks
+it of a person's evaluation, with nudging and recommender systems as cases,
+and leaves open "when that shaping becomes objectionable". A parallel, not
+evidence; no relation is written until the work is read. The wording is
+the assistant's (Claude, in this session).

@@ -127,3 +127,16 @@ Not that genesis is irrelevant to validity: how a norm arose (knowingly
 induced reliance, say) can bear on whether it binds, which is
 [QUESTION-538](../questions.d/QUESTION-538.md)'s question. The distinction says only that answering one
 question does not answer the other.
+
+## Note of 2026-12-08: the exchange "Susan Hurley Themes", A4 §1
+
+A4 §1, from Werner 2024 as A describes it (registered Deferred in this
+filing): "Why does a recurring pattern of interaction become something
+participants experience as authoritative, obligatory, or meaningful? That
+is a much richer question than merely asking why an equilibrium persists."
+On this distinction A's question joins three: "experienced as
+authoritative" is a question about realization, "obligatory" one about
+validity, and "meaningful" neither. The mechanism the record holds for the
+first is reliance ([CLAIM-1284](../claims.d/CLAIM-1284.md), [CLAIM-1326](../claims.d/CLAIM-1326.md)). When Werner is read, the note
+to file is which of the three his account answers. The wording is the
+assistant's (Claude, in this session).

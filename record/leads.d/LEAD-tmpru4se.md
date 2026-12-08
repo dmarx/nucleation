@@ -1,0 +1,62 @@
+---
+status: Open
+title: 'Design interventions that tell influencing, enabling, reproducing and governing a perspective apart'
+version: 1
+stage: idea
+delegation: agent
+method:
+- operationalization
+- conceptual
+tags:
+- causality
+- philosophy-of-science
+- individuation
+date: '2026-12-08'
+line:
+- organization-of-perspective
+- distributed-agency
+advances:
+- QUESTION-260
+- QUESTION-259
+- QUESTION-tmpm1lkd
+summary: >-
+  A4 §6 of the exchange "Susan Hurley Themes" (ChatGPT, 2026-12-08), on the
+  owner's U4: "whether we can use interventions to discriminate among"
+  processes that influence, enable, realize, reproduce and govern a
+  perspective, with the mutual-manipulability literature as the means.
+  [CLAIM-528](../claims.d/CLAIM-528.md) (Active) says interventions cannot show realization at a time,
+  so the lead covers the other four and says why. The wording of the five
+  roles is A's (ChatGPT, at A4); the scoping is the assistant's (Claude, in
+  this session).
+---
+
+# LEAD-tmpru4se: Design interventions that tell influencing, enabling, reproducing and governing a perspective apart
+
+## What it would do
+
+A4 §6 (L860–868) lists five relations a process can bear to a perspective:
+it may "merely influence", "enable", "realize", "reproduce" or "govern" it,
+and hopes interventions can tell them apart, since "The mutual
+manipulability literature is especially attractive because it suggests ways
+of making otherwise philosophical disagreements experimentally tractable."
+
+The lead would say, for each of four of the roles, which intervention on
+the process and which change in the perspective would show it: influence
+(a change in what is significant, the organization unchanged), enabling (a
+precondition whose removal stops the perspective without changing how it
+works while present), reproduction (a change that shows up in the
+perspective's later states and not its present ones, [CLAIM-329](../claims.d/CLAIM-329.md)'s
+transmission), and governance (a change in how the perspective revises
+itself, [CLAIM-424](../claims.d/CLAIM-424.md)).
+
+## Gap filled: why not "realize"
+
+A does not engage the record's [CLAIM-528](../claims.d/CLAIM-528.md), which holds that interventions
+show production over time and not constitution at a time: every
+intervention on a whole that consists in its parts also changes some part
+along another path. [QUESTION-598](../questions.d/QUESTION-598.md) is Answered on the same point, and the
+literature A cites is held in part ([LIT-832](../literature.d/LIT-832.md), [LIT-1925](../literature.d/LIT-1925.md), [LIT-1930](../literature.d/LIT-1930.md), [LIT-1931](../literature.d/LIT-1931.md),
+[LIT-1933](../literature.d/LIT-1933.md), [LIT-1938](../literature.d/LIT-1938.md), mostly Unfetched or Unavailable). So realization is left
+out of the design, and an answer that needs it goes by [QUESTION-tmpm1lkd](../questions.d/QUESTION-tmpm1lkd.md)'s
+route or [CLAIM-528](../claims.d/CLAIM-528.md)'s own defeater. The wording of this section is the
+assistant's (Claude, in this session).

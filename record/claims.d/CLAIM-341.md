@@ -378,3 +378,18 @@ each.
   action, precision and structure learning with no action on the world.
   The claim keeps the disagreement about the diagram, which [CLAIM-337](CLAIM-337.md)
   itself says is all the redescription leaves.
+
+## Note of 2026-12-08: the exchange "Susan Hurley Themes", A1 §2
+
+A1 §2 gives Hurley's *Consciousness in Action* (1998, registered Deferred
+in this filing) as an attack on the "classical sandwich" in which
+"perception and action are mutually dependent rather than merely
+sequential". As A describes it, unread, that is the action–perception
+coupling this claim cuts out of the loop that keeps a model in touch, and
+the most direct challenge to it among the works the exchange names; A did
+not connect them. The filing's reader found the bearing. When the book is
+read, the note to file is whether Hurley's interdependence is a claim about
+where the agent is active (against this claim) or about what perception
+consists in (which this claim leaves open, as it leaves open the
+synchronic form). The wording is the assistant's (Claude, in this
+session).
