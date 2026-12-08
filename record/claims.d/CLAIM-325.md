@@ -114,14 +114,14 @@ of absence.
 
 ## Note of 2026-12-08: the three works the search found, read
 
-Read for LEAD-182: Snow Queen (LIT-3099, NOTE-tmpkhoif), the faces study
-(LIT-3100, NOTE-tmpwaapn) and the garden-path study (LIT-3101,
-NOTE-tmprtimq). None meets this claim's defeat condition. Snow Queen is
+Read for [LEAD-182](../leads.d/LEAD-182.md): Snow Queen ([LIT-3099](../literature.d/LIT-3099.md), [NOTE-tmpkhoif](../notes.d/NOTE-tmpkhoif.md)), the faces study
+([LIT-3100](../literature.d/LIT-3100.md), [NOTE-tmpwaapn](../notes.d/NOTE-tmpwaapn.md)) and the garden-path study ([LIT-3101](../literature.d/LIT-3101.md),
+[NOTE-tmprtimq](../notes.d/NOTE-tmprtimq.md)). None meets this claim's defeat condition. Snow Queen is
 the contextual result on instructed matching that the condition already
 excludes. The garden-path study tests no contextuality and elicits no
 judgement. The faces study, which the note of 2026-11-22 left as a
 possible positive off content, is not one: its design cannot be
-contextual (CLAIM-tmp52ucw). That also means it is no evidence for this
+contextual ([CLAIM-tmp52ucw](CLAIM-tmp52ucw.md)). That also means it is no evidence for this
 claim; a design that cannot show contextuality cannot show its absence.
 No relation is written: none of the three is evidence for or against the
 claim as stated.

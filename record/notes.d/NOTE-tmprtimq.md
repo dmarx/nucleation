@@ -104,13 +104,13 @@ revision cost.
 ## Connections
 
 It extends the authors' presheaf models of lexical ambiguity (Wang,
-Sadrzadeh, Abramsky and Cervantes, LIT-842 and LIT-851, where signalling
+Sadrzadeh, Abramsky and Cervantes, [LIT-842](../literature.d/LIT-842.md) and [LIT-851](../literature.d/LIT-851.md), where signalling
 was also widespread; its refs 6 and 7) to syntactic ambiguity, and the causal-fraction work
-of Abramsky, Barbosa and Searle (LIT-843, its ref 19) to reading order.
+of Abramsky, Barbosa and Searle ([LIT-843](../literature.d/LIT-843.md), its ref 19) to reading order.
 
 ## Bearing on the record
 
-- **The lead's question** (LEAD-182): is it an adequately powered CbD test
+- **The lead's question** ([LEAD-182](../leads.d/LEAD-182.md)): is it an adequately powered CbD test
   on human pragmatic judgements, with signalling accounted for and outcome
   coding fixed in advance? It fails every condition:
   - *Human judgements*: not met. The distributions are BERT's and spaCy's.
@@ -126,7 +126,7 @@ of Abramsky, Barbosa and Searle (LIT-843, its ref 19) to reading order.
     contextuality.
   - *Power and coding fixed in advance*: no power analysis. The outcome
     space, dependency heads, is fixed by the parser.
-- **LIT-3101**'s entry, filed unread, said the paper "finds signalling in
+- **[LIT-3101](../literature.d/LIT-3101.md)**'s entry, filed unread, said the paper "finds signalling in
   syntactic disambiguation and ties its degree to human reading times",
   evidence "that the direct influences a CbD analysis must discount are
   psychologically real". The first half holds. The second carries less
@@ -136,12 +136,12 @@ of Abramsky, Barbosa and Searle (LIT-843, its ref 19) to reading order.
   when another question is asked beside it, the direct influence a CbD
   test on judgements discounts. What links it to readers is a correlation
   with averaged reading times.
-- **CLAIM-037** ("Language data are signalling"): a parallel. The authors
+- **[CLAIM-037](../claims.d/CLAIM-037.md)** ("Language data are signalling"): a parallel. The authors
   say no-signalling is hard to impose on linguistic scenarios and that
   their earlier work used CbD for that reason. Their own models signal by
   construction, since the contexts are different prefixes, so this is
   not new evidence that judgement data signal.
-- **CLAIM-009**: no bearing beyond the above; it tests no contextuality.
+- **[CLAIM-009](../claims.d/CLAIM-009.md)**: no bearing beyond the above; it tests no contextuality.
 
 ## Limitations
 

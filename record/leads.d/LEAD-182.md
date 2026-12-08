@@ -101,22 +101,22 @@ The three works the check of 2026-11-22 registered were read and filed
 (scratch/studies/lead-182/recheck_readings.py recomputes their numbers).
 Against the lead's question:
 
-- **Snow Queen** (LIT-3099, NOTE-tmpkhoif, THEORY-tmpp8u2h): human
+- **Snow Queen** ([LIT-3099](../literature.d/LIT-3099.md), [NOTE-tmpkhoif](../notes.d/NOTE-tmpkhoif.md), [THEORY-tmpp8u2h](../theory.d/THEORY-tmpp8u2h.md)): human
   judgements, signalling accounted for, power for its effect; content not
   pragmatic (instructed matching); coding fixed by design except whether
   to exclude the 8% "incorrect" responses, which the paper leaves open.
-  Its figures and CASE-053's quotations check.
-- **Wang and Sadrzadeh** (LIT-3101, NOTE-tmprtimq, THEORY-tmpnm7xw): fails
+  Its figures and [CASE-053](../cases.d/CASE-053.md)'s quotations check.
+- **Wang and Sadrzadeh** ([LIT-3101](../literature.d/LIT-3101.md), [NOTE-tmprtimq](../notes.d/NOTE-tmprtimq.md), [THEORY-tmpnm7xw](../theory.d/THEORY-tmpnm7xw.md)): fails
   every condition. A language model's parse probabilities, acyclic models
   that cannot be contextual, signalling as the quantity measured.
-- **Bruza, Lee and Hoyte** (LIT-3100, NOTE-tmpwaapn, THEORY-tmp5j2hn,
+- **Bruza, Lee and Hoyte** ([LIT-3100](../literature.d/LIT-3100.md), [NOTE-tmpwaapn](../notes.d/NOTE-tmpwaapn.md), [THEORY-tmp5j2hn](../theory.d/THEORY-tmp5j2hn.md),
   Rejected): read from the PMC Open Access bucket, a route not tried
   before. Human judgements and coding fixed in advance; content
   perceptual, 50 a context, twenty uncorrected tests. Its nine contextual
   sets do not survive: a forced one-of-two choice on a four-cycle cannot
-  be contextual (CLAIM-tmp52ucw), and the paper's criterion takes the
+  be contextual ([CLAIM-tmp52ucw](../claims.d/CLAIM-tmp52ucw.md)), and the paper's criterion takes the
   correlation term as 3 where it is 2.
 
 No adequately powered CbD test on pragmatic judgements is documented.
-What remains is the study of CASE-329 itself, as the note of 2026-11-22
+What remains is the study of [CASE-329](../cases.d/CASE-329.md) itself, as the note of 2026-11-22
 says. No named, unread, non-book work remains in this lead's notes.

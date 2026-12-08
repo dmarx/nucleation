@@ -34,7 +34,7 @@ corroborates:
 bears_on:
 - QUESTION-001
 summary: >-
-  Cervantes and Dzhafarov (2018), LIT-3099, read in NOTE-tmpkhoif. The
+  Cervantes and Dzhafarov (2018), [LIT-3099](../literature.d/LIT-3099.md), read in [NOTE-tmpkhoif](../notes.d/NOTE-tmpkhoif.md). The
   result is theirs; that on the correct responses the verdict turns on the
   marginals alone is their own expression 4, and that this makes the
   instruction, not the content, the source of the effect is the reading's.
@@ -44,7 +44,7 @@ summary: >-
 
 # THEORY-tmpp8u2h: Instructed matching is CbD-contextual despite large signalling
 
-Cervantes and Dzhafarov (2018), LIT-3099, read in NOTE-tmpkhoif.
+Cervantes and Dzhafarov (2018), [LIT-3099](../literature.d/LIT-3099.md), read in [NOTE-tmpkhoif](../notes.d/NOTE-tmpkhoif.md).
 
 ## The account
 
@@ -72,12 +72,12 @@ That pragmatic or meaning judgements are contextual: the content is
 instructed matching. That the effect survives where respondents set the
 correlations themselves. Nor does it settle whether richer
 direct-influence models, outside CbD's definition, explain the data
-(CASE-053 records that dispute).
+([CASE-053](../cases.d/CASE-053.md) records that dispute).
 
 ## Bearing
 
-On CLAIM-037, independent evidence that a criterion allowing signalling
+On [CLAIM-037](../claims.d/CLAIM-037.md), independent evidence that a criterion allowing signalling
 is needed to find contextuality in behavioural data at all: the system
 signals, and only the CbD criterion can give it a verdict. On
-QUESTION-001, the existence of contextual judgement data off pragmatic
+[QUESTION-001](../questions.d/QUESTION-001.md), the existence of contextual judgement data off pragmatic
 content.

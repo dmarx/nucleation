@@ -187,15 +187,15 @@ The claim, its grounds and its status are unchanged.
 
 ## Note of 2026-12-08: two readings that touch "language data are signalling"
 
-- Snow Queen (LIT-3099, THEORY-tmpp8u2h, which corroborates this claim):
+- Snow Queen ([LIT-3099](../literature.d/LIT-3099.md), [THEORY-tmpp8u2h](../theory.d/THEORY-tmpp8u2h.md), which corroborates this claim):
   a behavioural system that signals heavily and can be given a
   contextuality verdict only by a criterion that discounts signalling.
-  CASE-053 already counted it so; the reading confirms the figures.
-- The garden-path study (LIT-3101, NOTE-tmprtimq) is a parallel, with no
+  [CASE-053](../cases.d/CASE-053.md) already counted it so; the reading confirms the figures.
+- The garden-path study ([LIT-3101](../literature.d/LIT-3101.md), [NOTE-tmprtimq](../notes.d/NOTE-tmprtimq.md)) is a parallel, with no
   edge. Its authors say no-signalling "is much harder to impose on
   linguistic scenarios", and their models' signalling fraction tracks
   reading difficulty. But the models are a language model's, the contexts
   differ by the word added, and the scenarios cannot be contextual, so it
   is not evidence that judgement data signal in the sense this claim
-  needs. LIT-3101's entry, filed unread, said more than this; it is
+  needs. [LIT-3101](../literature.d/LIT-3101.md)'s entry, filed unread, said more than this; it is
   corrected there.

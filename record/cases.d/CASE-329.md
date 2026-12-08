@@ -199,12 +199,12 @@ language. The draft fixes none of them.
 
 ## Note of 2026-12-08: a format constraint, met
 
-Reading the faces study (LIT-3100, NOTE-tmpwaapn) showed a constraint on
+Reading the faces study ([LIT-3100](../literature.d/LIT-3100.md), [NOTE-tmpwaapn](../notes.d/NOTE-tmpwaapn.md)) showed a constraint on
 any rank-4 design: if a context's two answers are forced to differ, every
 correlation is −1, the sign pattern is even, and the system cannot be
-contextual (CLAIM-tmp52ucw). This design's free per-question answers meet
+contextual ([CLAIM-tmp52ucw](../claims.d/CLAIM-tmp52ucw.md)). This design's free per-question answers meet
 it; a pilot that settles on a forced-choice format would not. Snow Queen
-(LIT-3099, NOTE-tmpkhoif), the precedent this design takes, reaches its
+([LIT-3099](../literature.d/LIT-3099.md), [NOTE-tmpkhoif](../notes.d/NOTE-tmpkhoif.md)), the precedent this design takes, reaches its
 large effect through correlations the instruction makes perfect with an
 odd pattern; free pragmatic answers will not have them, which is why the
-sample sizes of CASE-328 are as large as they are.
+sample sizes of [CASE-328](CASE-328.md) are as large as they are.

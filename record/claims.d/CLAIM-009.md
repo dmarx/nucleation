@@ -106,9 +106,9 @@ interpreter.
 
 ## Note of 2026-12-08: the readings the lead named, done
 
-LEAD-182's remaining readings are filed (NOTE-tmpkhoif, NOTE-tmprtimq,
-NOTE-tmpwaapn). None is the analysis this claim waits on. One constraint
+[LEAD-182](../leads.d/LEAD-182.md)'s remaining readings are filed ([NOTE-tmpkhoif](../notes.d/NOTE-tmpkhoif.md), [NOTE-tmprtimq](../notes.d/NOTE-tmprtimq.md),
+[NOTE-tmpwaapn](../notes.d/NOTE-tmpwaapn.md)). None is the analysis this claim waits on. One constraint
 for the test that would be: a format that forces the two answers of a
 context to differ makes a four-context design unable to show
-contextuality at all (CLAIM-tmp52ucw); the free-answer design of CASE-329
+contextuality at all ([CLAIM-tmp52ucw](CLAIM-tmp52ucw.md)); the free-answer design of [CASE-329](../cases.d/CASE-329.md)
 is not of that kind.

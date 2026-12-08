@@ -103,10 +103,10 @@ always exists.
 ## Connections
 
 It cites Cervantes and Dzhafarov's line (Basieva et al. 2019 among its
-references) for the criterion. Snow Queen (LIT-3099) also makes the
+references) for the criterion. Snow Queen ([LIT-3099](../literature.d/LIT-3099.md)) also makes the
 within-context correlations perfect, but by a story line with "+1 of Aij
 and +1 of Bij ... associated with a very high probability in three out of
-four pairs ... and with a very low probability in the fourth" (LIT-3099,
+four pairs ... and with a very low probability in the fourth" ([LIT-3099](../literature.d/LIT-3099.md),
 p. 10): an odd sign pattern. The faces design makes all four the same
 way.
 
@@ -123,7 +123,7 @@ way.
   0.26 is 0.28 from its own p's. This is filed as a claim of the
   record's, with the argument that the paper's result does not show what
   it says.
-- **The lead's question** (LEAD-182):
+- **The lead's question** ([LEAD-182](../leads.d/LEAD-182.md)):
   - *Human judgements*: met.
   - *Pragmatic content*: not met; the judgement is perceptual.
   - *Signalling accounted for*: estimated, but on half the CbD scale and
@@ -132,11 +132,11 @@ way.
     no multiplicity correction, no power analysis.
   - *Outcome coding fixed in advance*: met, by the forced choice. That is
     what makes the design unable to be contextual.
-- **CASE-053** and **CLAIM-325**: the record's notes of 2026-11-22 said
+- **[CASE-053](../cases.d/CASE-053.md)** and **[CLAIM-325](../claims.d/CLAIM-325.md)**: the record's notes of 2026-11-22 said
   that, if it held, this was "a second positive off content". It is not a
-  positive. Nor is it a null that counts for CLAIM-325: a design that
+  positive. Nor is it a null that counts for [CLAIM-325](../claims.d/CLAIM-325.md): a design that
   cannot be contextual is no evidence of absence.
-- **CASE-329**: a design constraint its free-answer format already meets.
+- **[CASE-329](../cases.d/CASE-329.md)**: a design constraint its free-answer format already meets.
   A forced choice between the two answers of a context, or any format
   that makes the within-context correlations all −1 (or all +1) on an
   even cycle, cannot test contextuality.

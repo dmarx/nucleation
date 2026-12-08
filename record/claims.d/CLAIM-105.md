@@ -258,9 +258,9 @@ does. The claim is unchanged.
 
 ## Note of 2026-12-08: still no adequately powered test
 
-The works LEAD-182's search found have been read (NOTE-tmpkhoif,
-NOTE-tmprtimq, NOTE-tmpwaapn). None is a CbD test on pragmatic judgements;
+The works [LEAD-182](../leads.d/LEAD-182.md)'s search found have been read ([NOTE-tmpkhoif](../notes.d/NOTE-tmpkhoif.md),
+[NOTE-tmprtimq](../notes.d/NOTE-tmprtimq.md), [NOTE-tmpwaapn](../notes.d/NOTE-tmpwaapn.md)). None is a CbD test on pragmatic judgements;
 the one new test on elicited judgements, on faces, cannot be contextual by
-its design (CLAIM-tmp52ucw). The documentation this claim relies on, that
+its design ([CLAIM-tmp52ucw](CLAIM-tmp52ucw.md)). The documentation this claim relies on, that
 no adequately powered CbD test on pragmatic judgements has been run, is
 unchanged.

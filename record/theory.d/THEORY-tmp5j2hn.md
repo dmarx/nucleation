@@ -5,7 +5,7 @@ status_note: >-
   criterion and by a linear programme for a CbD coupling, none of the
   twenty systems is contextual, and none can be, since a forced choice of
   one face of two on a four-cycle has an even sign pattern
-  (CLAIM-tmp52ucw). The paper takes s_odd as 3 where it is 2. Filed as the
+  ([CLAIM-tmp52ucw](../claims.d/CLAIM-tmp52ucw.md)). The paper takes s_odd as 3 where it is 2. Filed as the
   authors' account so that the record says why it does not hold it.
 title: 'Nine of twenty real-fake face sets reported CbD-contextual'
 statement: >-
@@ -29,7 +29,7 @@ date: '2026-12-08'
 source:
 - LIT-3100
 summary: >-
-  Bruza, Lee and Hoyte (2025), LIT-3100, read in NOTE-tmpwaapn. The
+  Bruza, Lee and Hoyte (2025), [LIT-3100](../literature.d/LIT-3100.md), read in [NOTE-tmpwaapn](../notes.d/NOTE-tmpwaapn.md). The
   account is theirs. That the criterion is misstated and the design
   cannot produce contextuality is the reading's, checked in
   scratch/studies/lead-182/recheck_readings.py.
@@ -38,7 +38,7 @@ summary: >-
 
 # THEORY-tmp5j2hn: Nine of twenty real-fake face sets reported CbD-contextual
 
-Bruza, Lee and Hoyte (2025), LIT-3100, read in NOTE-tmpwaapn.
+Bruza, Lee and Hoyte (2025), [LIT-3100](../literature.d/LIT-3100.md), read in [NOTE-tmpwaapn](../notes.d/NOTE-tmpwaapn.md).
 
 ## The account
 
@@ -60,7 +60,7 @@ correlations with an odd number of minus signs is then 2, which equals
 n − 2, so the criterion's value is minus the signalling and never
 positive. The paper uses 3. Its Table 5 values are 1 − Δ, with Δ in
 probability units; under the criterion they are −2Δ, all at or below
-zero, and a CbD coupling exists for every set (CLAIM-tmp52ucw).
+zero, and a CbD coupling exists for every set ([CLAIM-tmp52ucw](../claims.d/CLAIM-tmp52ucw.md)).
 
 ## What it does not show
 

@@ -31,7 +31,7 @@ date: '2026-12-08'
 source:
 - LIT-3101
 summary: >-
-  Wang and Sadrzadeh (2024), LIT-3101, read in NOTE-tmprtimq. The account
+  Wang and Sadrzadeh (2024), [LIT-3101](../literature.d/LIT-3101.md), read in [NOTE-tmprtimq](../notes.d/NOTE-tmprtimq.md). The account
   is theirs; that its signalling is a language model's, between contexts
   that differ by the word added, and so not the direct influence a CbD
   test on judgements discounts, is the reading's.
@@ -39,7 +39,7 @@ summary: >-
 
 # THEORY-tmpnm7xw: Signalling fraction of language-model parses tracks garden-path difficulty
 
-Wang and Sadrzadeh (2024), LIT-3101, read in NOTE-tmprtimq.
+Wang and Sadrzadeh (2024), [LIT-3101](../literature.d/LIT-3101.md), read in [NOTE-tmprtimq](../notes.d/NOTE-tmprtimq.md).
 
 ## The account
 

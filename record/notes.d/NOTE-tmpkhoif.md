@@ -106,7 +106,7 @@ proper if the correlations are large enough.
 |---|---|---|---|
 | C1 | The correct-response system is CbD-contextual | strong | 0.452, 99.99% bootstrap interval excludes 0; recomputed here |
 | C2 | The all-response system is CbD-contextual | moderate | 0.279, 99.99% interval's lower end 0.008 |
-| C3 | Not all behavioural context-dependence is direct influence | moderate | C1 and C2, on one design; disputed in print (CASE-053) |
+| C3 | Not all behavioural context-dependence is direct influence | moderate | C1 and C2, on one design; disputed in print ([CASE-053](../cases.d/CASE-053.md)) |
 | C4 | The result is not forced by the design | moderate | the Table 4 counterexample and the Monte Carlo figure; see Limitations |
 
 ## Concepts
@@ -122,15 +122,15 @@ proper if the correlations are large enough.
 
 ## Connections
 
-It answers Dzhafarov, Zhang and Kujala's survey (LIT-264), which found no
+It answers Dzhafarov, Zhang and Kujala's survey ([LIT-264](../literature.d/LIT-264.md)), which found no
 behavioural data contextual and proposed that all of it is direct
 influence. That survey is one of the two sources (p. 4) of the
-hypothesis this paper calls falsified. Lo, Sadrzadeh and Mansfield (LIT-3098) cite the
+hypothesis this paper calls falsified. Lo, Sadrzadeh and Mansfield ([LIT-3098](../literature.d/LIT-3098.md)) cite the
 same criterion for their Winograd pair.
 
 ## Bearing on the record
 
-- **The lead's question** (LEAD-182): is it an adequately powered CbD test
+- **The lead's question** ([LEAD-182](../leads.d/LEAD-182.md)): is it an adequately powered CbD test
   on human pragmatic judgements, with signalling accounted for and outcome
   coding fixed in advance?
   - *Human judgements*: met.
@@ -149,16 +149,16 @@ same criterion for their Winograd pair.
     excluding incorrect choices as outliers", p. 9). No preregistration
     is mentioned. Both systems are contextual, but the headline figure is
     the one with the responses excluded.
-- **CASE-053** quotes the paper exactly. Its "about 450 MTurk respondents
+- **[CASE-053](../cases.d/CASE-053.md)** quotes the paper exactly. Its "about 450 MTurk respondents
   per context" is the assigned count; the correct-response system the
   quoted 0.452 is computed on has 388 to 429 a context.
-- **CLAIM-325**: unchanged. The paper is the contextual result on
+- **[CLAIM-325](../claims.d/CLAIM-325.md)**: unchanged. The paper is the contextual result on
   non-pragmatic content that its defeat condition excludes.
-- **CASE-329** and **CASE-328**: the precedent the design takes. The large
+- **[CASE-329](../cases.d/CASE-329.md)** and **[CASE-328](../cases.d/CASE-328.md)**: the precedent the design takes. The large
   effect is bought by perfect correlations, which free pragmatic answers
   will not have; the simulation's sample sizes are for a violation of
   about 0.19, a fraction of this one.
-- **The faces study** (LIT-3100, read beside this one) uses the same kind
+- **The faces study** ([LIT-3100](../literature.d/LIT-3100.md), read beside this one) uses the same kind
   of perfect correlation with an even sign pattern, which this paper's
   template excludes; see its NOTE.
 
@@ -172,7 +172,7 @@ same criterion for their Winograd pair.
   uniform prior on the means, which is not the question of what
   mechanism the respondents follow.
 - One design, one story, one sample. Yearsley and Halliwell's reply to
-  the follow-up study, which CASE-053 read, disputes whether richer
+  the follow-up study, which [CASE-053](../cases.d/CASE-053.md) read, disputes whether richer
   direct-influence models can explain such data; this paper does not
   meet that objection, which postdates it.
 - The exclusion of "incorrect" responses is not fixed in advance.
@@ -182,4 +182,4 @@ same criterion for their Winograd pair.
 Whether CbD contextuality survives in a design where the correlations are
 not imposed by the instruction, so that both the correlations and the
 signalling are free to be what the respondents make them: the design of
-CASE-329.
+[CASE-329](../cases.d/CASE-329.md).
