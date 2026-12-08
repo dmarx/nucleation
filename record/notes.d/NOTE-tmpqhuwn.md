@@ -23,7 +23,7 @@ summary: >-
   RAF in polynomial time. A RAF is a topological property, which may take
   a waiting time to be realized dynamically.
 ---
-<!-- inactive-ok-file: LIT-3552 THEORY-2480 THEORY-tmpmatog CLAIM-tmptl3mq CLAIM-tmpq6a70 — Unfetched, Proposed or new; the work this stands in for, its expected reading, the account filed here, and the claims and check that use it -->
+<!-- inactive-ok-file: THEORY-2480 CLAIM-tmptl3mq CLAIM-tmpq6a70 — Proposed; the expected reading of the work this stands in for, and the claims that use this reading -->
 
 # NOTE-tmpqhuwn: A Concise and Formal Definition of RAF Sets and the RAF Algorithm
 

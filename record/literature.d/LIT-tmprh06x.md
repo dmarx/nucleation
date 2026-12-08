@@ -37,7 +37,6 @@ summary: >-
   "although the RAF set is present topologically", it may take a waiting
   time to be realized dynamically. Read as the stand-in for LIT-3552.
 ---
-<!-- inactive-ok-file: LIT-3552 — Unfetched; the work this note stands in for -->
 
 # LIT-tmprh06x: A Concise and Formal Definition of RAF Sets and the RAF Algorithm
 

@@ -43,7 +43,7 @@ summary: >-
   dynamic. The wording is the assistant's (Claude, in this session);
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: LIT-3552 THEORY-2480 CLAIM-tmpq6a70 CLAIM-tmptl3mq — Unfetched, Proposed or new; the work this stands in for, its expected reading, and the claims that use this account -->
+<!-- inactive-ok-file: THEORY-2480 CLAIM-tmpq6a70 CLAIM-tmptl3mq — Proposed; the expected reading of the work this stands in for, and the claims that use this account -->
 
 # THEORY-tmpmatog: A RAF set is found by pruning to the largest set whose reactions all have food-generated reactants and catalysts
 

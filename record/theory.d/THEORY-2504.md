@@ -79,3 +79,17 @@ here only in outline and are to be taken from the paper. Their autocatalysis
 is stoichiometric, of species producing species; catalysis in the sense of a
 constraint acting without being consumed is not the same notion, and
 [QUESTION-580](../questions.d/QUESTION-580.md) turns on that difference.
+
+## Note of 2026-12-08: Deshpande and Gopalkrishnan, read
+<!-- inactive-ok-block: THEORY-tmpq73w6 CLAIM-tmpq6a70 — Proposed or new; the account that corrects this one, and the claim that applies it -->
+
+Read from arXiv v4 (NOTE-tmp20goq). The account needs correcting, and
+THEORY-tmpq73w6 `corrects` it. The paper proves that a minimal critical
+siphon is drainable or self-replicable, and that a network with no drainable
+siphon is persistent; the sets that can go extinct together are drainable
+siphons, and autocatalytic (self-replicable) only in consistent networks,
+weakly reversible ones among them. So the title holds for consistent
+networks, and "no autocatalytic siphon" should read "no drainable siphon".
+The bearing on CLAIM-516 does not fit its acyclic case, whose extinction
+sets are drained and not self-replicable (CLAIM-tmpq6a70). The
+`promote_when` is not met as written.

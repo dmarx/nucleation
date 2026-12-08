@@ -82,3 +82,44 @@ Whether the record's capacities map onto species or onto catalysts. The
 claim's constraints act like catalysts, conserved at the time scale of the
 reactions they constrain ([CLAIM-395](../claims.d/CLAIM-395.md)), and a Petri net does not separate
 catalysts from reactants unless the net is written to.
+
+## Note of 2026-12-08: what the run did
+<!-- inactive-ok-block: THEORY-tmp5qru2 THEORY-tmpq73w6 THEORY-tmpxaahf THEORY-tmpmatog CLAIM-tmpq6a70 CLAIM-tmptl3mq ARG-tmpm6r3x ARG-tmpby9ai THEORY-2480 THEORY-2498 THEORY-2504 THEORY-2507 — Proposed, Rejected or new; entries filed or checked by the lead's run of this date -->
+
+Run on branch claude/lead-399-readings. Read: LIT-3567 (arXiv preprint, in
+full; NOTE-tmpy5u9i, THEORY-tmp5qru2), LIT-3575 (arXiv v4; NOTE-tmp20goq,
+THEORY-tmpq73w6), LIT-3570 (the authors' HAL deposit, Europe PMC having
+answered HTTP 500; NOTE-tmp7mn5f, THEORY-tmpxaahf). LIT-3552 is Unfetched:
+its one located copy is behind a Cloudflare challenge; its stand-in,
+Hordijk (2023), LIT-tmprh06x, was read (NOTE-tmpqhuwn, THEORY-tmpmatog).
+
+The lead's question, per work:
+
+- **Angeli, De Leenheer and Sontag**: generalizes neither way; proves the
+  converse direction (what vanishes is a siphon), and its sufficient
+  condition never applies with turnover, as the lead expected.
+- **Deshpande and Gopalkrishnan**: neither proves nor contradicts; their
+  self-replicable siphon is CLAIM-516's cycle, their open "competition" is
+  its "not sufficient", and their persistence theorem never applies.
+- **Blokhuis, Lacoste and Nghe**: corroborates "necessary, not sufficient"
+  (ARG-tmpby9ai); does not test the one-member clause, since no core has a
+  self-loop under their convention (the lead's third bullet).
+- **Hordijk and Steel, via Hordijk (2023)**: the maxRAF of the translated
+  system is exactly CLAIM-516's set of capacities with a cycle among their
+  ancestors; structural, not dynamic. ARG-tmpm6r3x (Rejected): the
+  literature does not prove CLAIM-516.
+
+The correspondence the lead proposed holds for production that vanishes
+only when every producer does (siphons are exactly the ancestor-closed
+sets) and one way for production needing every producer (CLAIM-tmpq6a70,
+CASE-tmpo6hrx, scratch/studies/lead-399/). QUESTION-580 gets a partial
+answer for degenerate RAFs (CLAIM-tmptl3mq). Three expected readings were
+checked: THEORY-2507 is confirmed and its `promote_when` met; THEORY-2504
+and THEORY-2498 are corrected by the new readings; THEORY-2480 is
+confirmed at second hand only.
+
+What remains: a copy of LIT-3552 (the owner may supply one); the mapping of
+capacities onto species or catalysts, which the run fixed one way and
+flagged; and whether a RAF of two or more mutually catalysing members can
+meet CLAIM-395's slow and fast dependences. Status and stage are the
+owner's.

@@ -38,9 +38,15 @@ lead's siphon correspondence is welcome.
 - Capacity-to-species mapping: capacities as species, production as
   catalytic reactions; both "or" and "and" readings of production checked.
 
+- Filed (2026-12-08): NOTEs tmpy5u9i (ADS), tmp20goq (DG), tmp7mn5f (BLN),
+  tmpqhuwn (Hordijk 2023); THEORYs tmp5qru2, tmpq73w6 (corrects 2504),
+  tmpxaahf (corrects 2498, corroborates CLAIM-516), tmpmatog; LIT-tmprh06x
+  (stand-in); LIT-3567/3575/3570 to Active; LIT-3552 to Unfetched;
+  CASE-tmpo6hrx; CLAIM-tmpq6a70, CLAIM-tmptl3mq; ARG-tmpm6r3x (Rejected),
+  ARG-tmpby9ai; dated notes on CLAIM-516, CLAIM-604, QUESTION-580,
+  THEORY-2480/2498/2504/2507, LEAD-393, LEAD-399; changelog fragment.
+- Checks: YAML, titles, H1, excuses (tools in scratchpad lead-399/tools).
+
 ## Next
 
-- File NOTE + THEORY + LIT update per work; neighbour LIT/NOTE/THEORY for
-  Hordijk 2023; dated notes on CLAIM-516, QUESTION-580, THEORY-2480,
-  LEAD-399, LEAD-393, CLAIM-604; CASE for the numeric check; ARGs;
-  changelog fragment.
+- Report to the lead. Nothing else planned.

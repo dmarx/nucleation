@@ -26,7 +26,7 @@ summary: >-
   conservative persistent network is consistent (Theorem 1). Kinetics are
   general, not mass-action.
 ---
-<!-- inactive-ok-file: THEORY-2507 THEORY-tmp5qru2 CLAIM-tmpq6a70 — Proposed or new; the expected reading this reading checks, the account it files, and the claim and check built on it -->
+<!-- inactive-ok-file: THEORY-2507 CLAIM-tmpq6a70 — Proposed; the expected reading this reading checks, and the claim built on it -->
 
 # NOTE-tmpy5u9i: A Petri net approach to the study of persistence in chemical reaction networks
 

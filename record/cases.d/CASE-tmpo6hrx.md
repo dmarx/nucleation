@@ -46,7 +46,7 @@ summary: >-
   The wording is the assistant's (Claude, in this session); adopting it is
   the owner's call.
 ---
-<!-- inactive-ok-file: THEORY-tmp5qru2 THEORY-tmpq73w6 THEORY-tmpmatog CLAIM-tmpq6a70 — Proposed; the readings whose definitions the check applies, and the claim it checks -->
+<!-- inactive-ok-file: CLAIM-tmpq6a70 — Proposed; the claim the check checks -->
 
 # CASE-tmpo6hrx: Numeric check of siphons, self-replicable siphons and RAF sets on the production-cycle model
 

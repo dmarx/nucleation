@@ -55,3 +55,12 @@ single work. Whether Ding's two-speed account ([LIT-3540](../literature.d/LIT-35
 with the persisters and overcomers of [THEORY-514](../theory.d/THEORY-514.md). The Segura and
 Brown–Vittadello papers are in BioSystems, and a lawful full text has not
 been looked for.
+
+## Note of 2026-12-08: reaction-network readings for the comparison
+<!-- inactive-ok-block: THEORY-tmp5qru2 THEORY-tmpq73w6 THEORY-tmpxaahf THEORY-tmpmatog CLAIM-tmpq6a70 — Proposed or new; readings and the claim filed by a reading run of this date -->
+
+LEAD-399 read three of the formal works this lead names and a stand-in for
+the fourth (LIT-3552, Unfetched): THEORY-tmp5qru2, THEORY-tmpq73w6,
+THEORY-tmpxaahf, THEORY-tmpmatog. CLAIM-tmpq6a70 states how the record's
+production-cycle result sits among them: its necessary condition is their
+structural condition, its extinction result is in none of them.

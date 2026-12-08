@@ -98,3 +98,40 @@ the knockout leaves each Pᵢ vanishing as its remaining parents do.
   ([THEORY-1248](../theory.d/THEORY-1248.md)). Mossio, Montévil and Longo's closure likewise needs
   another member, and their hydrological cycle is a cycle of processes that
   is not closure ([LIT-1888](../literature.d/LIT-1888.md)).
+
+## Note of 2026-12-08: the reaction-network persistence and autocatalysis literature, read for LEAD-399
+<!-- inactive-ok-block: THEORY-tmpxaahf CLAIM-tmpq6a70 CLAIM-tmptl3mq ARG-tmpm6r3x ARG-tmpby9ai — Proposed, Rejected or new; the reading, claims and support judgements filed by a reading run of this date -->
+
+LEAD-399 read Angeli, De Leenheer and Sontag (LIT-3567, NOTE-tmpy5u9i),
+Deshpande and Gopalkrishnan (LIT-3575, NOTE-tmp20goq), Blokhuis, Lacoste and
+Nghe (LIT-3570, NOTE-tmp7mn5f) and, for Hordijk and Steel (LIT-3552,
+Unfetched), Hordijk's 2023 restatement of the RAF algorithm (LIT-tmprh06x,
+NOTE-tmpqhuwn). None proves this claim, and none contradicts it.
+
+- **Structure, not dynamics.** Written as a reaction network (one catalytic
+  reaction per production edge, decay per capacity), the claim's
+  ancestor-closed sets are exactly the siphons, its necessary cycle is
+  exactly a self-replicable minimal siphon and exactly the maximal RAF of
+  the translated system (CLAIM-tmpq6a70, proved there and checked in
+  CASE-tmpo6hrx). Neither persistence theorem applies, since decay
+  conserves nothing and drains everything; and no paper proves the
+  extinction of what has no cycle among its ancestors. Angeli, De Leenheer
+  and Sontag prove the converse direction: what vanishes at a limit point
+  is a siphon, so takes its producers with it. ARG-tmpm6r3x, Rejected,
+  records that the literature does not prove the claim. The summary's
+  "known in substance from autocatalytic-set theory" is right about the
+  structure, not the dynamics.
+- **"Necessary and not sufficient"** is Deshpande and Gopalkrishnan's open
+  "competition between extinction and autocatalytic growth" (Remark 6.4),
+  and is corroborated from a stochastic model by Blokhuis, Lacoste and
+  Nghe, whose cores all contain a cycle and survive only when production
+  beats degradation (THEORY-tmpxaahf, ARG-tmpby9ai).
+- **The last clause** (a one-member cycle is not closure) is not tested by
+  the five autocatalytic core types, as LEAD-399 hoped: under their
+  convention no core has a self-loop, a self-catalysing species being a
+  two-species cycle with its bound intermediate, which is not a second
+  constraint. On the RAF side, a reaction catalysed by its own product is a
+  RAF, so catalytic closure admits the one-member cycle the clause excludes
+  (CLAIM-tmptl3mq).
+
+No status change.

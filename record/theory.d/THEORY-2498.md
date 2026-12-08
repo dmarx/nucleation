@@ -76,3 +76,19 @@ Stoichiometric autocatalysis, species making species, is not the same notion
 as catalytic closure in the RAF sense or organizational closure among
 constraints; the bearing depends on how the record translates between them.
 The names and drawings of the five types are to be taken from the paper.
+
+## Note of 2026-12-08: Blokhuis, Lacoste and Nghe, read
+<!-- inactive-ok-block: THEORY-tmpxaahf CLAIM-tmptl3mq — Proposed or new; the account that corrects this one, and the claim on catalytic closure -->
+
+Read from the authors' HAL deposit (NOTE-tmp7mn5f). The classification
+into five types, and every autocatalytic network containing a core, are
+confirmed. The smallest type is not "a single reaction that consumes one copy
+of a species and returns two": under the paper's non-ambiguity convention a
+species is never reactant and product of one reaction, reaction graphs have
+no self-loops, and every core is strongly connected, so a self-catalysing
+species is a two-species Type I cycle with its bound intermediate.
+THEORY-tmpxaahf `corrects` this entry. The bearing drawn here, that
+catalytic closure admits cases CLAIM-516 does not count as closure, does
+not follow from the cores; it does follow on the RAF side
+(CLAIM-tmptl3mq). The `promote_when` is met for the definition and the
+five types; promotion is the owner's call.

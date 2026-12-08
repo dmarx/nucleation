@@ -32,7 +32,7 @@ summary: >-
   self-loop, so a self-catalysing species is a cycle of at least two.
   Viability depends on rates and on core type.
 ---
-<!-- inactive-ok-file: THEORY-2498 THEORY-tmpxaahf THEORY-2480 CLAIM-tmptl3mq ARG-tmpby9ai CLAIM-956 CLAIM-958 — Proposed or new; the expected reading this reading corrects, the account it files, the expected RAF reading, the claim on catalytic closure, the support judgement, and the two readings of the closing-nucleus loop -->
+<!-- inactive-ok-file: THEORY-2498 THEORY-2480 CLAIM-tmptl3mq ARG-tmpby9ai CLAIM-956 CLAIM-958 — Proposed or new; the expected reading this reading corrects, the expected RAF reading, the claim on catalytic closure, the support judgement, and the two readings of the closing-nucleus loop -->
 
 # NOTE-tmp7mn5f: Universal motifs and the diversity of autocatalytic systems
 
