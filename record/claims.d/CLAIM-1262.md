@@ -2,22 +2,34 @@
 number: 1262
 status: Proposed
 status_note: >-
-  On 2026-11-29: Its ground, the SRE workbook's Alerting on SLOs
-  ([LIT-3216](../literature.d/LIT-3216.md)), is Deferred and no NOTE reads it, so how burn-rate
-  alerting ranks discrepancies in practice rests on a table checked but
-  not on a reading. Nothing in the record argues from the claim yet:
-  [CLAIM-1493](CLAIM-1493.md) complements it, and [CLAIM-1437](CLAIM-1437.md) and [CLAIM-1465](CLAIM-1465.md) cite it as an
-  example.
+  On 2026-12-08: Its ground LIT-3216 is read (NOTE-tmpfkuhu). The
+  chapter bears out the narrowed statement: an alert fires on a set
+  share of the budget spent per window, and its urgency, page or
+  ticket, follows the rate. The step from a page or ticket to an
+  organization's corrective mobilization in general is the claim's
+  own.
 formerly:
 - CLAIM-tmpcet1g
 title: 'Mobilization scaled by tolerance and horizon'
 statement: >-
-  An organization's corrective mobilization can be scaled by its tolerance
-  and horizon rather than by the bare size of a discrepancy: burn-rate
-  alerting recruits response by how fast an error budget is being spent
-  relative to its window, so that a small sustained discrepancy and a large
-  brief one are ranked by what they cost the allowance
-version: 1
+  An organization's corrective mobilization can be scaled by its
+  tolerance and horizon rather than by the bare size of a discrepancy:
+  burn-rate alerting admits a discrepancy for response once it has
+  spent a set share of an error budget within a window, so that a
+  small sustained discrepancy can recruit response its present size
+  alone would not, and it ranks the urgency of response by how soon
+  the budget would run out at the present rate
+version: 2
+history:
+- version: 2
+  date: '2026-12-08'
+  note: >-
+    Narrowed on the reading of LIT-3216 (NOTE-tmpfkuhu, ARG-tmppihgg),
+    at the owner's word of 2026-12-08 after the promotion review of
+    that day: the chapter does not rank a small sustained discrepancy
+    and a large brief one by what they cost the allowance. Cost
+    decides whether a discrepancy alerts at all, and rate decides how
+    urgently (Tables 5-6 to 5-8). The statement now says so.
 role: thesis
 warrant: interpretive
 defeated_if: >-
