@@ -57,4 +57,4 @@ Face (positive and negative); social sycophancy; validation, indirectness, frami
 - **Preference data analysis is a difference in means** between preferred and dispreferred responses, with no control for other features (unlike Sharma et al.'s regression).
 - **One response per prompt**, and scorers that are themselves LLMs.
 - **A gap in the argument.** "May be due to other factors in post-training" is inferred from the absence of a size trend in instruction-tuned models; no base model is evaluated, so the size result does not separate pretraining from post-training.
-- **The DOI.** The arXiv record carries 10.1126/science.aec8352, which Vennemeyer et al.'s references give to a different paper by the same group ("Sycophantic AI decreases prosocial intentions and promotes dependence", Science, 2026); this note does not use it as ELEPHANT's.
+- **The DOI.** The arXiv record carries 10.1126/science.aec8352, which Vennemeyer et al.'s references give to a different paper by the same group ("Sycophantic AI decreases prosocial intentions and promotes dependence", Science, 2026; registered as LIT-tmpe8md3); this note does not use it as ELEPHANT's.
