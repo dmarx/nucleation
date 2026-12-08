@@ -7,6 +7,12 @@
 
 ## Done
 
+- Copies located 2026-12-08:
+  - LIT-2234 Koseska et al.: author's personal copy (scan, no text layer) on Kurths's PIK publications page, https://www.pik-potsdam.de/members/kurths/publikationen/2013/koseska_phys_rep_531.pdf; read as page images (pp. 173-178, 183-184, 187, 190, 192-194). arXiv API answered 429 (not retried).
+  - LIT-2237 Righetti et al.: SciSpace copy https://scispace.com/pdf/dynamic-hebbian-learning-in-adaptive-frequency-oscillators-1nnwrz7qpp.pdf (published version, 13 pp.). EPFL Infoscience (web and DSpace API) gave an AWS WAF human-verification page; is.mpg.de redirected to /challenge. Neither retried.
+  - LIT-2233 Silverman et al.: Nature open-access PDF, https://www.nature.com/articles/s41563-026-02767-4.pdf (hybrid OA per OpenAlex).
+- LIT-2234 read: no withdrawal episode; quenching is held by coupling, and at d = 0 each oscillator is on its limit cycle with the origin unstable (p. 176).
+
 ## Next
 
 - Locate copies of LIT-2234, LIT-2237, LIT-2233.
