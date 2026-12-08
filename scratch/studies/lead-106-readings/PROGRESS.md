@@ -13,8 +13,26 @@
 
 ## Done
 
+- Copies located (2026-12-08):
+  - LIT-3149: Europe PMC REST fullTextXML PMC11823380, fetched.
+  - LIT-3178: Europe PMC fullTextXML HTTP 500; NCBI efetch db=pmc 4211931
+    (author manuscript), fetched.
+  - LIT-3180: Europe PMC REST fullTextXML PMC10612569, fetched.
+  - LIT-3167: Europe PMC fullTextXML HTTP 500 (after ~60 s); NCBI efetch
+    db=pmc 12498374, fetched.
+  - LIT-3171: only open copy the SSRN preprint (10.2139/ssrn.4035455,
+    papers.ssrn.com abstract_id=4035455): Cloudflare 403 challenge. Stop.
+    -> Unfetched.
+  - LIT-3168: Europe PMC no PMCID; OpenAlex closed (UCF STARS record is
+    metadata only); Semantic Scholar closed. -> Unavailable.
+  - LIT-3146: Europe PMC no PMCID; OpenAlex closed (mediaTUM 1362471 is
+    metadata and abstract only); Semantic Scholar closed. -> Unavailable.
+    Note: the dispatch called it European Journal of Psychotraumatology;
+    it is Psychotherapy and Psychosomatics.
+
 ## Next
 
-- Locate copies (Europe PMC REST first).
+- Read and file LIT-3149, LIT-3178, LIT-3180, LIT-3167 in that order;
+  record LIT-3171 Unfetched, LIT-3168 and LIT-3146 Unavailable.
 
 ## Choices
