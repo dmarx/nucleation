@@ -50,6 +50,7 @@ summary: >-
   self-loop, and a self-loop is not closure in [TERM-070](../terms.d/TERM-070.md)'s sense or
   [CLAIM-395](CLAIM-395.md)'s, which need two or more constraints.
 ---
+<!-- inactive-ok-file: THEORY-tmpc3uo3 — new and Proposed; a reading cited in the note of 2026-12-08, not leaned on -->
 
 # CLAIM-516: Persistent capacities need a production cycle
 
@@ -98,3 +99,31 @@ the knockout leaves each Pᵢ vanishing as its remaining parents do.
   ([THEORY-1248](../theory.d/THEORY-1248.md)). Mossio, Montévil and Longo's closure likewise needs
   another member, and their hydrological cycle is a cycle of processes that
   is not closure ([LIT-1888](../literature.d/LIT-1888.md)).
+
+## Note of 2026-12-08: Brown and Vittadello (2025), read
+
+**Consistent; a prior statement of the graph lemma, not of the claim**, no
+edge. Brown and Vittadello ([LIT-3538](../literature.d/LIT-3538.md), [NOTE-tmp04ler](../notes.d/NOTE-tmp04ler.md), [THEORY-tmpc3uo3](../theory.d/THEORY-tmpc3uo3.md)) prove
+that a closed process-enablement graph, one in which every process has an
+enabler in the graph, contains a cycle (Theorem 3.3), and that the strictly
+closed graphs are exactly the cycles (Theorem 3.4). The first is the static
+combinatorial step inside this claim's induction: a finite graph with no
+cycle has a vertex without parents. Their graphs are static, with no
+turnover, decay or production rates, so they neither prove nor generalize
+what this claim adds, that under uniform turnover and no basal production a
+capacity without a productive cycle among its ancestors decays to zero; nor
+do they contradict it.
+
+Two points of contact. Their autocatalytic-set example makes this claim's
+turnover hypothesis visible from the other side: one reaction enables
+another only if the intermediate "degrades rapidly", and a stockpiled
+intermediate removes the edge (p. 15), as dᵢ ≥ d₀ > 0 is what makes
+production matter here. And they count a self-loop as a cycle and as
+closure, reading it as shorthand for an unpacked network with a cycle
+(p. 9); this claim's "What it does not say" holds the self-loop apart from
+closure, which agrees with their reading of a loop and not with their
+Definition 3.2 taken literally.
+
+Bich ([LIT-3531](../literature.d/LIT-3531.md)), Montévil and Mossio ([LIT-3545](../literature.d/LIT-3545.md)) and, from their abstracts,
+Segura ([LIT-3532](../literature.d/LIT-3532.md), [LIT-1030](../literature.d/LIT-1030.md)) and Ding ([LIT-3540](../literature.d/LIT-3540.md)) hold no result that bears on
+this claim's content. The note is the assistant's (Claude, in this session).
