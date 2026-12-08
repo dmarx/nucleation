@@ -1,0 +1,1 @@
+**A new LEAD searches for a replication of the coverage-over-volume result for compositional generalization.** The replication must choose checkpoints without the unseen pairs. That test is what both THEORY-794 and QUESTION-207 wait on.
