@@ -68,3 +68,116 @@ is mind invasion, by two conditions (against prior orientations,
 detrimental to flourishing). The workplace case is a sketch built on
 cultural-studies sources (Gregg 2011, Berardi 2009, Boltanski and
 Chiapello 2005).
+
+## Key results
+
+1. **Mind invasion, defined.** Introduction, para 5: domains "effectively
+   'seek out' domain-naïve individuals in order to turn them into bona
+   fide exponents of the domain's operative processes"; "If this goes
+   discernibly against these individuals' prior orientations, and if it is
+   in the long run detrimental to their personal flourishing, we deal with
+   a case of 'mind invasion.'" Abstract: "affectivity is dynamically framed
+   and modulated from without, often contrary to the prior orientations of
+   the individuals in question."
+2. **Invasion is the counterpart of extension.** Introduction, para 5:
+   "it might be more accurate to speak of 'mind invasion' than of 'mind
+   extension'"; in extension "individuals ... willingly strife to enlarge
+   their mental repertoire by coupling to external devices". Moving
+   beyond, para 3: "it is exactly not my individual decision to employ a
+   mind tool in the pursuit of my self-avowed goals".
+3. **The user/resource model is a blind spot.** Moving beyond, para 1:
+   the "Baseline mentality" is "a fully conscious individual cognizer
+   ('user') who sets about pursuing a well-defined task through
+   intentional employment of a piece of equipment". Para 7: "there might
+   not be fully constituted 'users'—i.e., autonomous individuals—to begin
+   with".
+4. **Outside-in: three linked kinds of affect.** Affectivity, para 2-3:
+   occurrent episodes, individual dispositions, and "Social-institutional
+   patterns of domain-inherent affectivity"; a domain's "affective
+   arrangement ... regularly evokes both occurrent scenes ... and thereby,
+   over time, habituates individuals' standing capacities".
+5. **The domain's intentionality is not the members'.** Moving beyond,
+   para 4: "the relevant 'affective intentionality' at play ... is not the
+   intentionality of the individuals involved, but rather that which is
+   structurally implemented in a distributed manner in the social domain",
+   and "not just a linear, bottom-up result" of individuals' orientations.
+6. **Yet often designed.** Socially invaded mind I, para 5: "Often, these
+   distributed affective patterns are deliberately machinated so as to help
+   the given domain reach its operative goals"; para 10: workplace affect
+   is "set up with the express purpose of facilitating allegiance".
+7. **Mechanisms of habituation.** Socially invaded mind I, para 8:
+   "Emotional contagion, various synchronic, mimetic responses ... combine
+   with explicit demands and sanctioning"; members "reward with warm
+   connection or punish with subtle hostility".
+8. **Pre-selection targets liabilities, and fit.** Socially invaded mind
+   I, para 9: selection procedures place "individuals with the right
+   inclinations and also with the right liabilities and 'weak spots'";
+   "increasingly also ... people get placed where they themselves will
+   likewise tend to feel most fitting and comfortable." Para 10: the hack
+   "is more than merely a structure that helps corporations exploit their
+   employees"; niches "habituated to become individual existential
+   structures", so "self-exploitation might then unfold smoothly and with
+   a smile".
+9. **The attachments are constitutive.** Socially invaded mind I, last
+   para: "These attachments are complex, ambiguous, and often cruel. They
+   are not easy to shake for the simple reason that they are us (Berlant,
+   2012)."
+10. **Augmentation and encroachment together.** Socially invaded mind II,
+    para 10: networked devices are "part of a mental augmentation structure
+    with a far more wide-ranging, complex and ambivalent character";
+    "While they enable communicative feats ... they establish affective
+    habits of rampant attentiveness"; "The world of unlimited access, while
+    empowering, also encroaches upon various spheres of existence."
+11. **Customized heteronomy.** Socially invaded mind II, para 9: unlike the
+    handbag, "the affects of workplace connectedness are under much less
+    individual control"; devices "are buzzing with customized heteronomy".
+12. **Rewarding and draining at once; members become exponents.**
+    Socially invaded mind II, last para: "a pleasurable, joyful, or
+    otherwise affectively rewarding experience is generated as part of
+    routines that also work in draining, exploitative, anxiety-evoking
+    ways", which may "turn them into prime exponents and 'willing
+    executioners' of the very domains".
+13. **The standard: reflective endorsement, and a say.** Moving beyond,
+    para 6: "Do those affected have, individually or collectively ...
+    enough of a say in determining the further course that the technical
+    and institutional infrastructures will take?"; "'normatively adequate'
+    here means, at the very least: worthy of reflective endorsement by
+    those concerned."
+14. **No clean baseline; the critic is a product.** Outlook, para 1: "as
+    if it was clear what a noninvaded mind would look like"; "the adult
+    human mind is structurally invaded". Para 3: "the very subjects whose
+    evaluative outlooks are needed to make these critical assessments are
+    themselves the targets—and ultimately, the 'products'". Para 2: still,
+    "we can—by means of careful probing and analysis—distinguish enabling
+    from disabling social structures". Para 4: the remedy is "enlightened
+    involvement".
+
+## Assumptions
+
+- That a person's "prior orientations" and "personal flourishing" can be
+  identified well enough to judge a case, though the Outlook denies a
+  clean "true self" baseline.
+- Performativity and practice theory (Butler, Schatzki, Heidegger): norms
+  exist only as enacted, and "there cannot be an individual outside the
+  ambit of socio-normative frameworks" (Socially invaded mind I, para 6).
+- That cultural-studies case work (Gregg, Berardi) is sound evidence of
+  the workplace's affective structure; none is tested here.
+- A domain has an operative "point" or goals (fn 7: "some purposeful
+  organization, temporal sustenance and discernible boundary").
+
+## Concepts
+
+- **mind invasion** (from Protevi 2013, fn 6): defined in result 1.
+- **user/resource model**: result 3.
+- **outside-in model**, **affective arrangement**: result 4.
+- **affective subjectification**; **existential modulation** ("recursive
+  subject-formation", Socially invaded mind I, para 6).
+- **affective life hack**: the domain's targeting of inclinations and
+  liabilities (Introduction, para 5; Socially invaded mind I, para 10).
+- **structure of feeling** (Williams 1977), **presence bleed** (Gregg
+  2011): Socially invaded mind II.
+- **customized heteronomy**: result 11.
+- **social domain** (fn 7, after Schatzki's "social formation").
+- **operative process vs normative status** (after Rouse 2015): Moving
+  beyond, para 5.
+- **political philosophy of mind**; **enlightened involvement**.
