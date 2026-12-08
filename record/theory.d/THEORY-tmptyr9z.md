@@ -45,7 +45,7 @@ bears_on:
 corroborates:
 - CLAIM-418
 summary: >-
-  Petersson (2017), read in full in NOTE-tmpsi67d. A team benefactor asks
+  Petersson (2017), read in full in [NOTE-tmpsi67d](../notes.d/NOTE-tmpsi67d.md). A team benefactor asks
   "What should I do for us?", a team reasoner "What should we do?" and infers
   her part from the best profile. Bratman's shared intention puts the group
   in the content of an attitude held from the individual's perspective, and
@@ -53,12 +53,12 @@ summary: >-
   benefactor. Following Recanati, Petersson adds a subject of intention,
   distinct from the bearer, which fixes an intention's context of
   evaluation; holding it from the group's perspective is the agency
-  transformation. Filed from NOTE-tmpsi67d.
+  transformation. Filed from [NOTE-tmpsi67d](../notes.d/NOTE-tmpsi67d.md).
 ---
 
 # THEORY-tmptyr9z: Team reasoning changes the subject of intention
 
-Björn Petersson (2017), LIT-3727.
+Björn Petersson (2017), [LIT-3727](../literature.d/LIT-3727.md).
 
 ## The account
 
@@ -95,7 +95,7 @@ Conceptual argument, no data. The Hi-Lo construction (§2) shows that a
 preference transformation does not guarantee the better outcome; the
 readings of Bratman (§3) and Tuomela (§4) show their conditions satisfiable
 by a team benefactor. The positive account (§5) is argued by analogy with
-temporal and spatial perspective in Recanati (LIT-tmpu6qy5, unread here),
+temporal and spatial perspective in Recanati ([LIT-tmpu6qy5](../literature.d/LIT-tmpu6qy5.md), unread here),
 and is called "a condensed attempt" (p. 211). Petersson calls it a claim
 about "one essential but particularly elusive condition for team
 reasoning" (§7, p. 216); the causal and epistemic conditions are left open.
@@ -115,16 +115,16 @@ treatment" carries the perspective (§4, p. 210).
 
 ## What it bears on
 
-- QUESTION-604 asks when adopting a perspective transforms the unit of
+- [QUESTION-604](../questions.d/QUESTION-604.md) asks when adopting a perspective transforms the unit of
   agency rather than changes what an agent knows or wants. This is an
   answer for the case of team reasoning: when it changes the subject of
   intention, as against a preference transformation (§2) or a change in
   content (§4). It also corrects the question's attribution: Petersson does
   not call the change one of mode (§5, p. 213).
-- QUESTION-260: a perspective is constitutive of an agent's practical
+- [QUESTION-260](../questions.d/QUESTION-260.md): a perspective is constitutive of an agent's practical
   organization, on this account, when it is the subject of intention of the
   agent's action-intentions, not when it figures in their content.
-- CLAIM-418: a perspectival boundary that does not coincide with the
+- [CLAIM-418](../claims.d/CLAIM-418.md): a perspectival boundary that does not coincide with the
   agential bearer, the group as subject of intention in one individual's
   head (§5, p. 212). Independent evidence for the claim's "need not
-  coincide"; ARG-tmpef1w6 weighs it.
+  coincide"; [ARG-tmpef1w6](../arguments.d/ARG-tmpef1w6.md) weighs it.

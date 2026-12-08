@@ -26,7 +26,7 @@ summary: >-
   mind across the split seems to need Hurley's vehicle externalism, and
   wants more on partial unity, which he suggests may hold in vertebrates
   with little interhemispheric connection. The nearest open statement of
-  the options of LIT-3741.
+  the options of [LIT-3741](../literature.d/LIT-3741.md).
 ---
 <!-- inactive-ok-file: THEORY-2229 CLAIM-003 THEORY-875 — Proposed; entries this reading is near, named and not leaned on -->
 
@@ -35,10 +35,10 @@ summary: >-
 ## Contribution
 
 A review of the first book-length philosophical treatment of the split
-brain (Schechter 2018, LIT-tmp289jc), which defends a two-subjects view.
+brain (Schechter 2018, [LIT-tmp289jc](../literature.d/LIT-tmp289jc.md)), which defends a two-subjects view.
 Godfrey-Smith accepts part of it and presses the options the book sets
 aside: switching between one mind and two, and partial unity. He ties the
-second to non-human animals, the topic of LIT-3741 a year later.
+second to non-human animals, the topic of [LIT-3741](../literature.d/LIT-3741.md) a year later.
 
 ## Key results
 
@@ -56,8 +56,8 @@ second to non-human animals, the topic of LIT-3741 a year later.
    (2018) have noted, what seems to be required is a version of what
    Hurley (1998) has called 'vehicle externalism,' the view that part of
    the material basis for a mind can be external to the body. Downey has
-   endorsed this combination." Downey 2018 is LIT-3746; Hurley 1998 is
-   LIT-3739.
+   endorsed this combination." Downey 2018 is [LIT-3746](../literature.d/LIT-3746.md); Hurley 1998 is
+   [LIT-3739](../literature.d/LIT-3739.md).
 4. **Partial unity defined.** "there is no simple count of subjects or
    minds, even at a given time; the mentality present in an animal or
    other system can be organized in a less discrete way (Lockwood 1989).
@@ -92,27 +92,27 @@ second to non-human animals, the topic of LIT-3741 a year later.
   experiencing subjects, though one person.
 - **Switching**: one mind in daily life, two under lateralized
   presentation.
-- **Vehicle externalism** (Hurley 1998, LIT-3739): part of a mind's
+- **Vehicle externalism** (Hurley 1998, [LIT-3739](../literature.d/LIT-3739.md)): part of a mind's
   material basis outside the body.
 - **Partial unity** (Lockwood 1989; Schechter 2014): co-presence that is
   not transitive, so no definite count of subjects.
 
 ## Bearing on the record
 
-- **QUESTION-254, a parallel.** Result 2 has the individuation of a mind
+- **[QUESTION-254](../questions.d/QUESTION-254.md), a parallel.** Result 2 has the individuation of a mind
   change with the information flow an experiment imposes, anatomy fixed.
   That is the question's perspectival-target problem met from the
   phenomenal side: the intervention chosen changes the count. No
   criterion is offered.
-- **TERM-072, a parallel in sense 3.** Partial unity (result 4) is a
+- **[TERM-072](../terms.d/TERM-072.md), a parallel in sense 3.** Partial unity (result 4) is a
   phenomenal perspective without a definite count, the term's "several
   overlapping, nested, or partially integrated regimes" put for
   experience.
-- **CLAIM-039, background.** Result 5 is about affect shared across the
+- **[CLAIM-039](../claims.d/CLAIM-039.md), background.** Result 5 is about affect shared across the
   split, which the claim's note of 2026-11-22 found no reading on.
-- Also near, not noted: THEORY-2229 (perception split, responding
-  unified), CLAIM-003 (its two-agent reading is the claim's defeater, and
-  result 1 leans to it), QUESTION-255 and THEORY-875 (partial unity is a
+- Also near, not noted: [THEORY-2229](../theory.d/THEORY-2229.md) (perception split, responding
+  unified), [CLAIM-003](../claims.d/CLAIM-003.md) (its two-agent reading is the claim's defeater, and
+  result 1 leans to it), [QUESTION-255](../questions.d/QUESTION-255.md) and [THEORY-875](../theory.d/THEORY-875.md) (partial unity is a
   non-transitive co-presence).
 
 ## Limitations
@@ -126,4 +126,4 @@ second to non-human animals, the topic of LIT-3741 a year later.
 - Partial unity is defined by co-presence among components; nothing says
   how co-presence would be detected, in a patient or an animal, apart
   from report.
-- The review does not say what LIT-3741 concludes.
+- The review does not say what [LIT-3741](../literature.d/LIT-3741.md) concludes.

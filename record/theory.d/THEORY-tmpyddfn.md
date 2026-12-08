@@ -38,7 +38,7 @@ source:
 corroborates:
 - CLAIM-1961
 summary: >-
-  Werner and Hardt (2026), LIT-3726, read in full in NOTE-tmpljsb7 from
+  Werner and Hardt (2026), [LIT-3726](../literature.d/LIT-3726.md), read in full in [NOTE-tmpljsb7](../notes.d/NOTE-tmpljsb7.md) from
   the publisher's open-access PDF. Definition (6) of the institutional
   environment (p. 14) with its goods classification (pp. 10–13). The
   sharp edge: a conceptual argument with illustrations and no criterion
@@ -56,8 +56,8 @@ summary: >-
 ## Source
 
 Werner and Hardt (2026), "Actions, routines, and the common pool of
-opportunities: Defining the institutional environment", LIT-3726, read
-in full in NOTE-tmpljsb7: definitions (1)–(6), pp. 4–14, and the
+opportunities: Defining the institutional environment", [LIT-3726](../literature.d/LIT-3726.md), read
+in full in [NOTE-tmpljsb7](../notes.d/NOTE-tmpljsb7.md): definitions (1)–(6), pp. 4–14, and the
 discussion, pp. 14–17.
 
 ## What was actually shown
@@ -114,12 +114,12 @@ car convertible to a drone, the personal computer); nothing is measured.
 
 ## Connections
 
-- **CLAIM-1961** (`corroborates`, one pair only): the afforded opportunity
-  and its allocated realization come apart. ARG-tmp6gpme gives the
+- **[CLAIM-1961](../claims.d/CLAIM-1961.md)** (`corroborates`, one pair only): the afforded opportunity
+  and its allocated realization come apart. [ARG-tmp6gpme](../arguments.d/ARG-tmp6gpme.md) gives the
   inference and its limits.
-- **CLAIM-1173**: qualifies "no ungoverned possibility"; ARG-tmp7pg0u.
-- **LEAD-335**, item 3: a partial answer, on the dependence of a group's
+- **[CLAIM-1173](../claims.d/CLAIM-1173.md)**: qualifies "no ungoverned possibility"; [ARG-tmp7pg0u](../arguments.d/ARG-tmp7pg0u.md).
+- **[LEAD-335](../leads.d/LEAD-335.md)**, item 3: a partial answer, on the dependence of a group's
   opportunities on its realizations (p. 16).
-- **QUESTION-264**, **QUESTION-562**: background and parallel; no edge.
-- **THEORY-tmpx84ix**: a source of the paper's social affordances (p. 9),
+- **[QUESTION-264](../questions.d/QUESTION-264.md)**, **[QUESTION-562](../questions.d/QUESTION-562.md)**: background and parallel; no edge.
+- **[THEORY-2572](THEORY-2572.md)**: a source of the paper's social affordances (p. 9),
   not a rival.

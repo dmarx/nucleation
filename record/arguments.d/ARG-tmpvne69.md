@@ -21,16 +21,16 @@ line:
 - distributed-agency
 summary: >-
   A support judgement made when García-Godínez (2024) was read in full
-  (NOTE-tmpibl46). Rejected as a source for the claim as stated: the
+  ([NOTE-tmpibl46](../notes.d/NOTE-tmpibl46.md)). Rejected as a source for the claim as stated: the
   reading carries its negative half and not its positive half. It carries
   that an institutional action needs no shared intention, and no caring,
   among the members who perform it, and is not an agglomeration of their
   individual actions. It does not carry that the whole's intention is
   produced by mechanisms that evolve apart from what members intend: the
   account anchors institutional action in members' we-mode intentions to
-  act on their formal roles. So THEORY-tmp7rpxu does not `corroborate`
-  CLAIM-030; it is a qualified parallel, noted on the claim. The claim's
-  standing lives in CLAIM-030 (Active), on its own grounds, which this
+  act on their formal roles. So [THEORY-tmp7rpxu](../theory.d/THEORY-tmp7rpxu.md) does not `corroborate`
+  [CLAIM-030](../claims.d/CLAIM-030.md); it is a qualified parallel, noted on the claim. The claim's
+  standing lives in [CLAIM-030](../claims.d/CLAIM-030.md) (Active), on its own grounds, which this
   leaves untouched. The wording is the assistant's (Claude, in this
   session); adopting it is the owner's call.
 ---
@@ -39,9 +39,9 @@ summary: >-
 
 ## The inference
 
-LIT-3736 was registered from the exchange "Susan Hurley Themes" as bearing
-on CLAIM-030. Premise: THEORY-tmp7rpxu, the record's reading of the paper.
-Conclusion: CLAIM-030, that "An organized whole's operative intention is
+[LIT-3736](../literature.d/LIT-3736.md) was registered from the exchange "Susan Hurley Themes" as bearing
+on [CLAIM-030](../claims.d/CLAIM-030.md). Premise: [THEORY-tmp7rpxu](../theory.d/THEORY-tmp7rpxu.md), the record's reading of the paper.
+Conclusion: [CLAIM-030](../claims.d/CLAIM-030.md), that "An organized whole's operative intention is
 not the expectation of its members' intentions; it is produced by systemic
 mechanisms that can evolve apart from what the members intend".
 
@@ -71,6 +71,6 @@ mechanisms that can evolve apart from what the members intend".
   people keep acting on their roles" (p. 17), which is the opposite
   direction.
 - **Does the claim lean on the reading for more than it holds?** It
-  would, if the reading were cited as grounds. CLAIM-030 does not cite it;
+  would, if the reading were cited as grounds. [CLAIM-030](../claims.d/CLAIM-030.md) does not cite it;
   only the LIT's registration did. Read, the paper is a parallel on the
   negative half and a contrast on the positive one.

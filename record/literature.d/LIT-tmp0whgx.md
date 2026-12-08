@@ -1,8 +1,8 @@
 ---
 status: Deferred
 status_note: >-
-  Registered 2026-12-08 under ADR-114: Hurley's commentary (LIT-3763),
-  read in NOTE-tmp9nzcv, relies on its Mirror Strategy. Not read; no copy
+  Registered 2026-12-08 under [ADR-114](../decisions.d/ADR-114.md): Hurley's commentary ([LIT-3763](LIT-3763.md)),
+  read in [NOTE-tmp9nzcv](../notes.d/NOTE-tmp9nzcv.md), relies on its Mirror Strategy. Not read; no copy
   looked for.
 title: "Cooperation in the Prisoner's Dilemma"
 version: 1
@@ -42,5 +42,5 @@ Howard (1988), Theory and Decision 24: 203-213.
 
 ## Standing in the record
 
-Deferred: registered because the reading of Hurley 2003 (LIT-3763) relies
+Deferred: registered because the reading of Hurley 2003 ([LIT-3763](LIT-3763.md)) relies
 on its Mirror Strategy.

@@ -35,8 +35,8 @@ source:
 bears_on:
 - QUESTION-254
 summary: >-
-  Hurley (1994), "Unity and Objectivity", LIT-tmpw84aa, read in full in
-  NOTE-tmppd0h7 as a neighbour of her 2003 chapter LIT-3738, which could
+  Hurley (1994), "Unity and Objectivity", [LIT-tmpw84aa](../literature.d/LIT-tmpw84aa.md), read in full in
+  [NOTE-tmppd0h7](../notes.d/NOTE-tmppd0h7.md) as a neighbour of her 2003 chapter [LIT-3738](../literature.d/LIT-3738.md), which could
   not be fetched. The account is the 1994 lecture's, not the chapter's.
   It argues only that something beyond content is needed. It does not
   say what that is, beyond a footnote allowing integration outside the
@@ -49,9 +49,9 @@ summary: >-
 ## Source
 
 Susan Hurley, "Unity and Objectivity", Proceedings of the British Academy
-83 (1994), 49-77, LIT-tmpw84aa, read in full in NOTE-tmppd0h7 from the
+83 (1994), 49-77, [LIT-tmpw84aa](../literature.d/LIT-tmpw84aa.md), read in full in [NOTE-tmppd0h7](../notes.d/NOTE-tmppd0h7.md) from the
 British Academy's PDF. Pages are the printed pages. It is read as a
-neighbour of LIT-3738, the 2003 chapter (ADR-114). Nothing here is a
+neighbour of [LIT-3738](../literature.d/LIT-3738.md), the 2003 chapter ([ADR-114](../decisions.d/ADR-114.md)). Nothing here is a
 reading of that chapter.
 
 ## What was actually shown
@@ -96,16 +96,16 @@ Evans's remark (p.67), not an argument of her own.
   states. It uses it as the dilemma's other horn (p.73).
 - It is not the 2003 chapter's account. Whether that chapter supplies the
   objective factor, as dynamical organization or otherwise, is unread
-  (LIT-3738).
+  ([LIT-3738](../literature.d/LIT-3738.md)).
 
 ## Bearing
 
-- QUESTION-254 (`bears_on`): evidence for the question's second contrast.
+- [QUESTION-254](../questions.d/QUESTION-254.md) (`bears_on`): evidence for the question's second contrast.
   A representation of a perspective, here first-person content, cannot by
   itself settle which states form one perspective.
-- TERM-072: it qualifies the term. "Partially integrated regimes" cannot be
+- [TERM-072](../terms.d/TERM-072.md): it qualifies the term. "Partially integrated regimes" cannot be
   told from regimes that duplicate a content without an organizational
   criterion of token identity (p.73).
-- THEORY-2229 is a parallel, not an edge. The lecture offers nontransitivity
+- [THEORY-2229](THEORY-2229.md) is a parallel, not an edge. The lecture offers nontransitivity
   and duplication as rival readings of the split-brain pattern that account
   reports.

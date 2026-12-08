@@ -1,8 +1,8 @@
 ---
 status: Active
 status_note: >-
-  Read in full (NOTE-tmppd0h7) as a neighbour of LIT-3738, Hurley's 2003
-  chapter, whose lawful copy could not be fetched (ADR-114). It is the
+  Read in full ([NOTE-tmppd0h7](../notes.d/NOTE-tmppd0h7.md)) as a neighbour of [LIT-3738](LIT-3738.md), Hurley's 2003
+  chapter, whose lawful copy could not be fetched ([ADR-114](../decisions.d/ADR-114.md)). It is the
   earlier statement of the chapter's unity half. It is worth reading for
   its dilemma: either something outside the contents of consciousness
   fixes which simultaneous conscious states are co-conscious, and whether
@@ -64,7 +64,7 @@ summary: >-
   that causal mechanisms outside the central nervous system could support
   a unified consciousness (n.14, p.71). The close denies that perceptual
   content is independent of intention (pp.76-77). Read as the neighbour
-  of LIT-3738.
+  of [LIT-3738](LIT-3738.md).
 ---
 
 # LIT-tmpw84aa: Unity and Objectivity
@@ -92,10 +92,10 @@ on 13 March 1993.
 
 ## Standing in the record
 
-Read in full in NOTE-tmppd0h7 as a neighbour of LIT-3738, Hurley's 2003
+Read in full in [NOTE-tmppd0h7](../notes.d/NOTE-tmppd0h7.md) as a neighbour of [LIT-3738](LIT-3738.md), Hurley's 2003
 chapter "Action, the Unity of Consciousness, and Vehicle Externalism", which
 could not be fetched. It stands in for that chapter's account of unity only
 in part. It has the co-consciousness, transitivity and partial-unity
 apparatus. It does not have the chapter's vehicle externalism as a thesis,
 its "dynamic singularity", or any dynamical criterion of unity.
-THEORY-tmpu3q7j states its account.
+[THEORY-tmpu3q7j](../theory.d/THEORY-tmpu3q7j.md) states its account.

@@ -122,25 +122,25 @@ only causes the infant's states; the paper does not separate the two.
 
 ## Note of 2026-12-08: Kirchhoff and Kiverstein (2020), read
 
-LIT-3729, now read in NOTE-tmppdl5b, account THEORY-tmp5dt0o. It extends
+[LIT-3729](../literature.d/LIT-3729.md), now read in [NOTE-tmppdl5b](../notes.d/NOTE-tmppdl5b.md), account [THEORY-tmp5dt0o](THEORY-tmp5dt0o.md). It extends
 this account to a structure of conscious experience, phenomenal
 attunement, and keeps its concession: constitution is "between mere
 causes and constituent causes" (p. 8), not beyond causation. It adds a
 twin case and an intervention criterion for constituent causes (p. 12),
 both of which bear on present coupling rather than history
-(ARG-tmp3f2v5). The "unread" in Connections above is superseded by this
+([ARG-tmp3f2v5](../arguments.d/ARG-tmp3f2v5.md)). The "unread" in Connections above is superseded by this
 note.
 
 ## Note of 2026-12-08: De Jaegher, Di Paolo and Gallagher (2010), read
 
-LIT-3732, which Jurgens and Kirchhoff build on, read in full in
-NOTE-tmpbletg. **A contrast on time; no relation.** The 2010 scheme puts
+[LIT-3732](../literature.d/LIT-3732.md), which Jurgens and Kirchhoff build on, read in full in
+[NOTE-tmpbletg](../notes.d/NOTE-tmpbletg.md). **A contrast on time; no relation.** The 2010 scheme puts
 historical necessity under enabling, not constitution: an enabling
 condition is "necessary (either contemporaneously or historically) for X to
 occur", and "A constitutive element is part of the phenomenon (it must be
 present in the same time frame as the phenomenon)" (p. 443). Jurgens and
 Kirchhoff's diachronic constitution departs from their source here, a
-departure their paper, as read in NOTE-tmpc5vbt, does not mark. Their
+departure their paper, as read in [NOTE-2460](../notes.d/NOTE-2460.md), does not mark. Their
 "momentum of its own" is the 2010 Glossary's ("Engagement ... acquires a
 momentum of its own", p. 441). The wording is the reader's (Claude, in this
 session).

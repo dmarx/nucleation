@@ -414,7 +414,7 @@ separate oneness from closeness or from caring in general, which is what
 
 ## Note of 2026-12-08: Petersson (2017), read
 
-Background. Petersson (2017), LIT-3727, read in NOTE-tmpsi67d, gives the
+Background. Petersson (2017), [LIT-3727](../literature.d/LIT-3727.md), read in [NOTE-tmpsi67d](../notes.d/NOTE-tmpsi67d.md), gives the
 same contrast as the note of 2026-10-29 above, from Bacharach, but defines
 the team reasoner by profile selection and a change of the subject of
 intention (§6, p. 214), not by self-transformation, and holds the reasoner
@@ -423,7 +423,7 @@ p. 214). It says nothing on whose good either one aims at.
 
 ## Note of 2026-12-08: Hurley (2003), read
 
-A contrast. In LIT-3763 (NOTE-tmp9nzcv), the participant acts as part of
+A contrast. In [LIT-3763](../literature.d/LIT-3763.md) ([NOTE-tmp9nzcv](../notes.d/NOTE-tmp9nzcv.md)), the participant acts as part of
 a collective agent while the source of evaluation stays her own: "a
 collective agent, of which I am merely a part, can produce results I
 prefer to any I could bring about by acting as an individual" (p. 165).

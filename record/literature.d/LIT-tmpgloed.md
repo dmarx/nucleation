@@ -1,9 +1,9 @@
 ---
 status: Deferred
 status_note: >-
-  Not read. Quoted or relied on at second hand in NOTE-tmppd0h7, the
-  reading of Hurley (1994), LIT-tmpw84aa; registered so the quotation has
-  a home (ADR-114).
+  Not read. Quoted or relied on at second hand in [NOTE-tmppd0h7](../notes.d/NOTE-tmppd0h7.md), the
+  reading of Hurley (1994), [LIT-tmpw84aa](LIT-tmpw84aa.md); registered so the quotation has
+  a home ([ADR-114](../decisions.d/ADR-114.md)).
 title: 'The Varieties of Reference'
 version: 1
 history:
@@ -32,7 +32,7 @@ keywords:
 implementations: []
 summary: >-
   Gareth Evans (1982), The Varieties of Reference, ed. John McDowell,
-  Oxford University Press. Hurley (1994, LIT-tmpw84aa, p.67) quotes p.253
+  Oxford University Press. Hurley (1994, [LIT-tmpw84aa](LIT-tmpw84aa.md), p.67) quotes p.253
   for the claim that a subject cannot know which pain is in question by
   attending to it alone, "unless this provides him with a basis for
   identifying the pain with a pain conceived as an element in the
@@ -48,9 +48,9 @@ Gareth Evans (1982), The Varieties of Reference, ed. John McDowell, Oxford Unive
 ## Key takeaways
 
 - Not read. What the record knows of it is Hurley's report in
-  LIT-tmpw84aa (NOTE-tmppd0h7).
+  [LIT-tmpw84aa](LIT-tmpw84aa.md) ([NOTE-tmppd0h7](../notes.d/NOTE-tmppd0h7.md)).
 
 ## Standing in the record
 
 Deferred: registered as a work quoted at second hand in the reading of
-Hurley (1994), LIT-tmpw84aa. Unread, it grounds nothing.
+Hurley (1994), [LIT-tmpw84aa](LIT-tmpw84aa.md). Unread, it grounds nothing.

@@ -1,8 +1,8 @@
 ---
 status: Active
 status_note: >-
-  Chapter Four read in full, the rest in part (NOTE-tmpglxer). Read as
-  the neighbour of LIT-3746 (Downey's 2017 paper on split-brain syndrome),
+  Chapter Four read in full, the rest in part ([NOTE-tmpglxer](../notes.d/NOTE-tmpglxer.md)). Read as
+  the neighbour of [LIT-3746](LIT-3746.md) (Downey's 2017 paper on split-brain syndrome),
   whose lawful copies could not be fetched; Chapter Four is very probably
   that paper's draft, but the paper's text is unverified. Worth reading for
   the empirical form it gives Hurley's externalist account of split-brain
@@ -57,9 +57,9 @@ summary: >-
   environmental cues come to be constitutive of a unified perceptual field
   in everyday life; laboratory controls block the skill and act as "a
   second (temporary) split-brain procedure" (p. 143). This takes Hurley's
-  possibility claim (LIT-3739) to an empirical hypothesis, on reported
+  possibility claim ([LIT-3739](LIT-3739.md)) to an empirical hypothesis, on reported
   cross-cueing cases and with proposed tests, and is very probably the
-  draft of LIT-3746. Account in THEORY-tmp7o4p0.
+  draft of [LIT-3746](LIT-3746.md). Account in [THEORY-tmp7o4p0](../theory.d/THEORY-tmp7o4p0.md).
 ---
 
 # LIT-tmpdgpmu: Radical Sensorimotor Enactivism
@@ -83,6 +83,6 @@ Online, Figshare item 23442308.
 
 ## Standing in the record
 
-Read as the stand-in for LIT-3746, Downey's published paper on the same
+Read as the stand-in for [LIT-3746](LIT-3746.md), Downey's published paper on the same
 argument, which was not reached. Everything the record takes from it is
 attributed to the 2016 thesis.

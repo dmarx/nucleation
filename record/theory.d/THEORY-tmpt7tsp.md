@@ -43,7 +43,7 @@ source:
 
 Miguel Segundo-Ortin, "Socio-cultural norms in ecological psychology: The
 education of intention", Phenomenology and the Cognitive Sciences 23(1),
-1-19 (online 2022; issue 2024), LIT-3730, read in full in NOTE-tmpjojae
+1-19 (online 2022; issue 2024), [LIT-3730](../literature.d/LIT-3730.md), read in full in [NOTE-tmpjojae](../notes.d/NOTE-tmpjojae.md)
 from the publisher's CC BY version held by the Utrecht University
 Repository. Pages are the journal's.
 
@@ -55,7 +55,7 @@ answer" (p. 2), with no data of its own. Its opponents hold that norms are
 situation affords" (p. 2).
 
 Two theses. First, perceptual learning includes an education of intention
-(after Jacobs and Michaels, LIT-tmp2mafi) as well as of attention:
+(after Jacobs and Michaels, [LIT-tmp2mafi](../literature.d/LIT-tmp2mafi.md)) as well as of attention:
 "intention is educated when the individual learns what affordances are
 appropriate to seek and actualize given the situation" (p. 8). With the
 information held fixed, what changes is what is sought: "the information
@@ -64,9 +64,9 @@ changes, I hold, is our tendency to seek this information in different
 situations" (p. 8). The education is social: "By actively participating in
 social roles, individuals educate their intention according to what is
 socially expected from them" (p. 12), through Rogoff's guided
-participation and Reed's "field of promoted action" (p. 11, LIT-tmpf5sqp).
+participation and Reed's "field of promoted action" (p. 11, [LIT-tmpf5sqp](../literature.d/LIT-tmpf5sqp.md)).
 
-Second, the education is habit, in Dewey's sense (LIT-3279): habits "are
+Second, the education is habit, in Dewey's sense ([LIT-3279](../literature.d/LIT-3279.md)): habits "are
 will", and "The medium of habit filters all the materials that reaches our
 perception" (p. 14). Hence: "individuals do not learn to behave
 normatively by internalizing norms in the form of mental representations.
@@ -104,17 +104,17 @@ at second hand.
 
 ## Connections
 
-- **QUESTION-259**: a parallel for part 1, at the level of individuals;
+- **[QUESTION-259](../questions.d/QUESTION-259.md)**: a parallel for part 1, at the level of individuals;
   background for part 2. Dated note, no edge.
-- **CLAIM-1961**: a parallel at the individual level. The education of
+- **[CLAIM-1961](../claims.d/CLAIM-1961.md)**: a parallel at the individual level. The education of
   intention adds a "permitted" set between available and salient. Dated
   note, no edge.
-- **THEORY-tmpl0jzg** (Rietveld and Kiverstein): this paper reads their
+- **[THEORY-2568](THEORY-2568.md)** (Rietveld and Kiverstein): this paper reads their
   2014 paper as the Skilled Intentionality Framework (p. 6) and answers, in
   part, the selection that reading leaves to grip. Dated note.
-- **THEORY-tmpx84ix** (Petracca and Gallagher): convergent on norms without
+- **[THEORY-2572](THEORY-2572.md)** (Petracca and Gallagher): convergent on norms without
   represented content, habit and explicit rules secondary to practice. It
   differs on where a norm is: here in individuals' habits, there in the
   relation and practice. Not rivals; dated note.
-- **TERM-072**, **TERM-237**, **CLAIM-430**, **CLAIM-417**: parallels or
+- **[TERM-072](../terms.d/TERM-072.md)**, **[TERM-237](../terms.d/TERM-237.md)**, **[CLAIM-430](../claims.d/CLAIM-430.md)**, **[CLAIM-417](../claims.d/CLAIM-417.md)**: parallels or
   background, noted on each, no edge.

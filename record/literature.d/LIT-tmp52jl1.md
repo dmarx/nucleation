@@ -1,8 +1,8 @@
 ---
 status: Deferred
 status_note: >-
-  Registered 2026-12-08 from NOTE-tmpbletg (the reading of De Jaegher, Di
-  Paolo and Gallagher (2010), LIT-3732); not read, because it is
+  Registered 2026-12-08 from [NOTE-tmpbletg](../notes.d/NOTE-tmpbletg.md) (the reading of De Jaegher, Di
+  Paolo and Gallagher (2010), [LIT-3732](LIT-3732.md)); not read, because it is
   reported at second hand in that reading and was not itself read.
   OpenAlex lists no open copy (oa_status closed). No copy was sought
   beyond the identifier lookup.
@@ -39,11 +39,11 @@ summary: >-
   blindfolded participants each move a sensor along a shared virtual line
   and click when they judge they touch the other's sensor rather than a
   static object or a shadow copying it. As De Jaegher, Di Paolo and
-  Gallagher (2010) report it (LIT-3732, read in NOTE-tmpbletg, pp. 444-445),
+  Gallagher (2010) report it ([LIT-3732](LIT-3732.md), read in [NOTE-tmpbletg](../notes.d/NOTE-tmpbletg.md), pp. 444-445),
   65.9% of clicks fall on the partner's sensor and 23% on the shadow, while
   "participants individually cannot tell the difference between touching
   the other's sensor and the other's shadow"; unverified until read. It is
-  the measurement THEORY-520's promote_when asks for, at second hand.
+  the measurement [THEORY-520](../theory.d/THEORY-520.md)'s promote_when asks for, at second hand.
 ---
 
 # LIT-tmp52jl1: Perceptual interactions in a minimalist virtual environment
@@ -52,14 +52,14 @@ Malika Auvray, Charles Lenay and John Stewart (2009), New Ideas in Psychology 27
 
 ## Key takeaways
 
-- Not read. What is known of it comes from what NOTE-tmpbletg reports of De Jaegher, Di Paolo and Gallagher's account of it.
+- Not read. What is known of it comes from what [NOTE-tmpbletg](../notes.d/NOTE-tmpbletg.md) reports of De Jaegher, Di Paolo and Gallagher's account of it.
 
 ## Standing in the record
 
 Deferred. Unread, it grounds nothing. De Jaegher, Di Paolo and Gallagher
-(2010, LIT-3732) rest their constitutive role for interaction on it
+(2010, [LIT-3732](LIT-3732.md)) rest their constitutive role for interaction on it
 (pp. 444-445): sensor-sensor encounters are more frequent (52.2% against
 15.2% for sensor-shadow) because only mutual scanning is stable, and the
 individual strategies "function the same whether scanning sensors or
-shadows". It is the first-hand evidence THEORY-520's promote_when names in
+shadows". It is the first-hand evidence [THEORY-520](../theory.d/THEORY-520.md)'s promote_when names in
 outline, and the one to read before that is judged.

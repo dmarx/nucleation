@@ -82,7 +82,7 @@ the assistant's (Claude, in this session).
 
 ## Note of 2026-12-08: Werner and Hardt (2026), read
 
-LIT-3726, read in full in NOTE-tmpljsb7; its account is THEORY-tmpyddfn.
+[LIT-3726](../literature.d/LIT-3726.md), read in full in [NOTE-tmpljsb7](../notes.d/NOTE-tmpljsb7.md); its account is [THEORY-tmpyddfn](../theory.d/THEORY-tmpyddfn.md).
 A parallel at the level of a collective's options, not evidence; no
 relation. Two passages give routes by which governing allocation reaches
 what a collective can recognize, not only what it selects. Excluding
@@ -100,9 +100,9 @@ wording is the reader's (Claude, in this session).
 ## Note of 2026-12-08: Moles Velázquez (2007), read
 
 A parallel, at the individual level. It comes from a neighbour, not from
-Hurley (2004), LIT-3751, whose text was not reached. Moles Velázquez's
-Warwick thesis, LIT-tmpb7ejk, was skimmed in NOTE-tmpskl5o, and its account
-is THEORY-tmpj2cj0. The thesis gives the individual form of this question,
+Hurley (2004), [LIT-3751](../literature.d/LIT-3751.md), whose text was not reached. Moles Velázquez's
+Warwick thesis, [LIT-tmpb7ejk](../literature.d/LIT-tmpb7ejk.md), was skimmed in [NOTE-tmpskl5o](../notes.d/NOTE-tmpskl5o.md), and its account
+is [THEORY-tmpj2cj0](../theory.d/THEORY-tmpj2cj0.md). The thesis gives the individual form of this question,
 raised in the note above from A3, a criterion. Influence that bypasses the
 judgement a person would exercise differs from influence that passes
 through it: "if speech bypasses that ability (through mental

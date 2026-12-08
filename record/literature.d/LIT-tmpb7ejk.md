@@ -1,10 +1,10 @@
 ---
 status: Active
 status_note: >-
-    Skimmed 2026-12-08 in NOTE-tmpskl5o, as a neighbour for LIT-3751
-    (ADR-114), whose lawful text was not reached. It cites Hurley's 2006
-    chapter (LIT-tmppyzr2), never the 2004 article, so it stands in for
-    LIT-3751 only weakly.
+    Skimmed 2026-12-08 in [NOTE-tmpskl5o](../notes.d/NOTE-tmpskl5o.md), as a neighbour for [LIT-3751](LIT-3751.md)
+    ([ADR-114](../decisions.d/ADR-114.md)), whose lawful text was not reached. It cites Hurley's 2006
+    chapter ([LIT-tmppyzr2](LIT-tmppyzr2.md)), never the 2004 article, so it stands in for
+    [LIT-3751](LIT-3751.md) only weakly.
 title: 'Autonomy, Freedom of Speech and Mental Contamination'
 version: 1
 history:
@@ -52,8 +52,8 @@ summary: >-
   loses the autonomy exception to the harm principle (ch. 3, p. 132,
   after Hurley 2006). Where correcting contamination costs too much,
   controlling exposure to its sources "might be a necessary condition for
-  autonomy" (ch. 2, p. 81). Skimmed in NOTE-tmpskl5o; its account is
-  THEORY-tmpj2cj0.
+  autonomy" (ch. 2, p. 81). Skimmed in [NOTE-tmpskl5o](../notes.d/NOTE-tmpskl5o.md); its account is
+  [THEORY-tmpj2cj0](../theory.d/THEORY-tmpj2cj0.md).
 ---
 
 # LIT-tmpb7ejk: Autonomy, Freedom of Speech and Mental Contamination
@@ -74,7 +74,7 @@ Andrés Moles Velázquez (2007), PhD thesis, University of Warwick. DOI
 ## Standing in the record
 
 Read as a neighbour of Hurley's "Imitation, Media Violence, and Freedom of
-Speech" (LIT-3751), whose text was not reached. The thesis cites Hurley's
-2006 chapter "Bypassing Conscious Control" (LIT-tmppyzr2), not the 2004
+Speech" ([LIT-3751](LIT-3751.md)), whose text was not reached. The thesis cites Hurley's
+2006 chapter "Bypassing Conscious Control" ([LIT-tmppyzr2](LIT-tmppyzr2.md)), not the 2004
 article, and does not restate the article's two media-violence hypotheses.
-It is evidence of the line of argument, not a reading of LIT-3751.
+It is evidence of the line of argument, not a reading of [LIT-3751](LIT-3751.md).

@@ -25,7 +25,7 @@ line:
 - realizability
 summary: >-
   A support judgement made when Werner and Hardt (2026) was read
-  (NOTE-tmpljsb7). The reading supports CLAIM-1173 for untried
+  ([NOTE-tmpljsb7](../notes.d/NOTE-tmpljsb7.md)). The reading supports [CLAIM-1173](../claims.d/CLAIM-1173.md) for untried
   possibilities only in the qualified form that regulation reaches them
   through who may specify them; the authors deny that it reaches the
   realm itself (p. 14), while their p. 16 points the other way. No
@@ -39,7 +39,7 @@ summary: >-
 
 ## The inference
 
-CLAIM-1173 holds that regulation shapes which actions are admissible,
+[CLAIM-1173](../claims.d/CLAIM-1173.md) holds that regulation shapes which actions are admissible,
 attainable, sustainable and revisable, and that "there is no choice
 between governed and ungoverned possibility, only between organizations
 of it". Werner and Hardt divide possible action into realizations, which
@@ -55,7 +55,7 @@ either, only an indirect organization of it.
 The qualification: the authors also say that attempts to exclude groups
 "cannot affect the realm of opportunities itself" (p. 14). On that
 reading, regulation governs access to untried possibility and not which
-possibilities there are, which is less than CLAIM-1173's "shapes which
+possibilities there are, which is less than [CLAIM-1173](../claims.d/CLAIM-1173.md)'s "shapes which
 actions ... are attainable" for that domain. Their p. 16, on which each
 group's opportunity domain is "determined by what problems emerge in the
 domain of realization", supports the stronger form, since realizations
@@ -74,7 +74,7 @@ are institutionally allocated.
   of that rival could cite. The support holds for governance of access,
   not of the realm.
 - **Is the evidence consistent?** No: pp. 14 and 16 pull apart, and the
-  paper does not reconcile them (NOTE-tmpljsb7, Limitations). The
+  paper does not reconcile them ([NOTE-tmpljsb7](../notes.d/NOTE-tmpljsb7.md), Limitations). The
   inference is only as strong as the reading that resolves them.
 
 The wording is the assistant's (Claude, in this session).

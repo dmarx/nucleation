@@ -37,13 +37,13 @@ source:
 bears_on:
 - QUESTION-607
 summary: >-
-  Kirchhoff and Kiverstein (2020), LIT-3729, read in full in
-  NOTE-tmppdl5b. Scoped to phenomenal attunement, the one structure of
+  Kirchhoff and Kiverstein (2020), [LIT-3729](../literature.d/LIT-3729.md), read in full in
+  [NOTE-tmppdl5b](../notes.d/NOTE-tmppdl5b.md). Scoped to phenomenal attunement, the one structure of
   experience the paper argues for, not conscious experience in general. The
   sharp edge: the paper keeps constitution inside causation ("mere causes
   and constituent causes", p. 8), and its neural-duplicate twin case varies
   only the present environment, so it does not show the history to be
-  constitutive (ARG-tmp3f2v5, Rejected). Argued from cases and analogy
+  constitutive ([ARG-tmp3f2v5](../arguments.d/ARG-tmp3f2v5.md), Rejected). Argued from cases and analogy
   (Bénard convection), with no measurement.
 ---
 
@@ -55,8 +55,8 @@ summary: >-
 
 Kirchhoff and Kiverstein (2020), "Attuning to the World: The Diachronic
 Constitution of the Extended Conscious Mind", Frontiers in Psychology 11,
-1966, LIT-3729, read in full from the publisher's CC BY PDF in
-NOTE-tmppdl5b. Pages are the journal's.
+1966, [LIT-3729](../literature.d/LIT-3729.md), read in full from the publisher's CC BY PDF in
+[NOTE-tmppdl5b](../notes.d/NOTE-tmppdl5b.md). Pages are the journal's.
 
 ## What was actually shown
 
@@ -109,16 +109,16 @@ experience.
 
 ## Connections
 
-- **QUESTION-607** (`bears_on`): qualifies; takes the horn on which
+- **[QUESTION-607](../questions.d/QUESTION-607.md)** (`bears_on`): qualifies; takes the horn on which
   diachronic constitution is causation under another name, as Jurgens and
-  Kirchhoff (2019, THEORY-tmpzjlci) did, and offers no observation that
+  Kirchhoff (2019, [THEORY-2574](THEORY-2574.md)) did, and offers no observation that
   separates a history from its present trace.
-- **CLAIM-tmps0njr**: the history claim in the authors' voice;
-  ARG-tmp3f2v5 (Rejected) holds that the twin case does not show it.
-- **THEORY-tmpzjlci**: the same programme for social cognition; this
+- **[CLAIM-tmps0njr](../claims.d/CLAIM-tmps0njr.md)**: the history claim in the authors' voice;
+  [ARG-tmp3f2v5](../arguments.d/ARG-tmp3f2v5.md) (Rejected) holds that the twin case does not show it.
+- **[THEORY-2574](THEORY-2574.md)**: the same programme for social cognition; this
   account extends it to a structure of consciousness.
-- **CLAIM-528**: a parallel; the account's constitution falls on that
+- **[CLAIM-528](../claims.d/CLAIM-528.md)**: a parallel; the account's constitution falls on that
   claim's reading of production over time. No edge.
-- **THEORY-512**: its "absence of any working twin case" meets one here,
-  weak (note of 2026-12-08 on THEORY-512).
-- **THEORY-582**: answered by a difference-making criterion, not refuted.
+- **[THEORY-512](THEORY-512.md)**: its "absence of any working twin case" meets one here,
+  weak (note of 2026-12-08 on [THEORY-512](THEORY-512.md)).
+- **[THEORY-582](THEORY-582.md)**: answered by a difference-making criterion, not refuted.

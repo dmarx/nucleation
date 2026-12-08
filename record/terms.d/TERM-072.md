@@ -319,8 +319,8 @@ does not use "perspective" as a term; Whyte's "Olympian perspective"
 ## Note of 2026-12-08: Hurley (1994), read
 
 This bearing is from Hurley's 1994 lecture "Unity and Objectivity"
-(LIT-tmpw84aa, NOTE-tmppd0h7, THEORY-tmpu3q7j), read as a neighbour of
-LIT-3738, her 2003 chapter, which could not be fetched. It is not a
+([LIT-tmpw84aa](../literature.d/LIT-tmpw84aa.md), [NOTE-tmppd0h7](../notes.d/NOTE-tmppd0h7.md), [THEORY-tmpu3q7j](../theory.d/THEORY-tmpu3q7j.md)), read as a neighbour of
+[LIT-3738](../literature.d/LIT-3738.md), her 2003 chapter, which could not be fetched. It is not a
 reading of the chapter.
 
 **Qualifies** the definition's "several overlapping, nested, or partially
@@ -339,9 +339,9 @@ from individuation. No relation; the term is unchanged.
 
 ## Note of 2026-12-08: Godfrey-Smith (2020), review of Schechter, read
 
-Read as the neighbour of LIT-3741 (Godfrey-Smith 2021), which is
-Unfetched; the bearing is the review's (LIT-tmp0aew4, NOTE-tmpk5in0,
-THEORY-tmplzq1x), not the paper's. A parallel in sense 3, no relation.
+Read as the neighbour of [LIT-3741](../literature.d/LIT-3741.md) (Godfrey-Smith 2021), which is
+Unfetched; the bearing is the review's ([LIT-tmp0aew4](../literature.d/LIT-tmp0aew4.md), [NOTE-tmpk5in0](../notes.d/NOTE-tmpk5in0.md),
+[THEORY-tmplzq1x](../theory.d/THEORY-tmplzq1x.md)), not the paper's. A parallel in sense 3, no relation.
 The definition allows that "several overlapping, nested, or partially
 integrated regimes may exist". The review's partial unity puts that for
 experience: "there is no simple count of subjects or minds, even at a
@@ -355,8 +355,8 @@ unified"). The term is unchanged.
 
 ## Note of 2026-12-08: Downey (2016), read
 
-Downey's PhD thesis, LIT-tmpdgpmu, Chapter Four read in NOTE-tmpglxer, as
-the neighbour of his 2017 paper LIT-3746 (Unfetched); the bearing is the
+Downey's PhD thesis, [LIT-tmpdgpmu](../literature.d/LIT-tmpdgpmu.md), Chapter Four read in [NOTE-tmpglxer](../notes.d/NOTE-tmpglxer.md), as
+the neighbour of his 2017 paper [LIT-3746](../literature.d/LIT-3746.md) (Unfetched); the bearing is the
 thesis's, not the paper's. A parallel, no relation. Sense 1 "can be
 studied through dynamics and interventions without assuming
 consciousness". Downey's split-brain patient is a regime of integration
@@ -377,7 +377,7 @@ consciousness. The term is unchanged.
 
 ## Note of 2026-12-08: Hurley and Noë (2003), read
 
-LIT-3754, read in full in NOTE-tmpuo5b0. A parallel, no relation. The
+[LIT-3754](../literature.d/LIT-3754.md), read in full in [NOTE-tmpuo5b0](../notes.d/NOTE-tmpuo5b0.md). A parallel, no relation. The
 paper does not use "perspective" in any of this term's senses; the word
 appears only as a visual effect ("parallax, perspective, looming",
 p. 144). The parallel is with sense 1's mutual conditioning: a cortical
@@ -386,12 +386,12 @@ relations between mappings" from inputs to cortex and from cortex back out
 to those inputs (p. 146), not on the area. That concerns which character an
 experience has, not a perspective, and the registration's gloss that the
 paper bears on "whether what fixes a perspective's character is its
-organization or its realizer" is corrected on LIT-3754. The term is
+organization or its realizer" is corrected on [LIT-3754](../literature.d/LIT-3754.md). The term is
 unchanged.
 
 ## Note of 2026-12-08: Segundo-Ortin (2022), read
 
-From NOTE-tmpjojae (LIT-3730). **A parallel, no relation.** Sense 1 has
+From [NOTE-tmpjojae](../notes.d/NOTE-tmpjojae.md) ([LIT-3730](../literature.d/LIT-3730.md)). **A parallel, no relation.** Sense 1 has
 availability, significance and efficacy mutually conditioned. The paper
 has, for an individual, significance (educated intention) conditioning
 what becomes perceptually available: with the information held fixed, "What

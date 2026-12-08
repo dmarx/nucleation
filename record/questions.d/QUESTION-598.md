@@ -92,7 +92,7 @@ presupposed parthood. No status change.
 
 ## Note of 2026-12-08: De Jaegher, Di Paolo and Gallagher (2010), read
 
-LIT-3732, read in full in NOTE-tmpbletg. **Background, consistent with the
+[LIT-3732](../literature.d/LIT-3732.md), read in full in [NOTE-tmpbletg](../notes.d/NOTE-tmpbletg.md). **Background, consistent with the
 answer; not evidence, so no relation.** Its scheme gives
 intervention-shaped tests for two roles only: "F is a contextual factor if
 variations in F produce variations in X, C is an enabling condition if the
@@ -103,6 +103,6 @@ comes from analysing the dynamics of two settled participants, not from
 manipulating a part (pp. 444-445). It neither claims nor shows that
 interventions tell constitution at a time from causation, which fits the
 answer's "in general, no" and, loosely, its "given the parts". Correction
-to what the record said of it before it was read (LIT-3732, after A4 §6):
+to what the record said of it before it was read ([LIT-3732](../literature.d/LIT-3732.md), after A4 §6):
 it does not warn against treating causal interdependence as evidence of
 constitution. The wording is the reader's (Claude, in this session).

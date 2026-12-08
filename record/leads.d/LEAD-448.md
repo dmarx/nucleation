@@ -80,7 +80,7 @@ organized members with the same interests would not reach.
 ## Note of 2026-12-08: Browne (2018), read
 
 Supports the motivation, and confirms the gap note. Browne (2018),
-LIT-3747, read in NOTE-tmpyw718 (THEORY-tmp0s0hn): her case is
+[LIT-3747](../literature.d/LIT-3747.md), read in [NOTE-tmpyw718](../notes.d/NOTE-tmpyw718.md) ([THEORY-tmp0s0hn](../theory.d/THEORY-tmp0s0hn.md)): her case is
 outcome-matching only, "the same results can be reached without invoking
 reasoning that is uniquely 'teamish'" (p. 197), with no intervention
 under which team reasoners and constrained maximizers respond
@@ -92,8 +92,8 @@ built from her has two individualist arms, not a group-agent arm.
 
 ## Note of 2026-12-08: Petersson (2017), read
 
-Background for the design. Petersson (2017), LIT-3727, read in
-NOTE-tmpsi67d, has a matched-payoff contrast ready-made: on the same
+Background for the design. Petersson (2017), [LIT-3727](../literature.d/LIT-3727.md), read in
+[NOTE-tmpsi67d](../notes.d/NOTE-tmpsi67d.md), has a matched-payoff contrast ready-made: on the same
 individual payoffs, team benefactors face a Hi-Lo game in which rationality
 does not secure the better outcome, and team reasoners, selecting the
 profile, do (§2, p. 203; §4, p. 209). It is a contrast of reasoning within
@@ -104,7 +104,7 @@ intention in each head (§6, p. 214), not an agent at the collective level.
 
 ## Note of 2026-12-08: Hurley (2003), read
 
-Background for the design. LIT-3763 (NOTE-tmp9nzcv) offers a candidate
+Background for the design. [LIT-3763](../literature.d/LIT-3763.md) ([NOTE-tmp9nzcv](../notes.d/NOTE-tmp9nzcv.md)) offers a candidate
 for what positing a collective agent explains: "the possibility of
 collective agency has explanatory power", accounting for why some cases
 of supposedly evidential reasoning (Newcomb's Problem, Quattrone and

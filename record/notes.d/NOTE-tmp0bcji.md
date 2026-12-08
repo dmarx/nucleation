@@ -156,16 +156,16 @@ All asserted as parts of a model; none is tested in the paper.
 
 The model is a functional cousin of Frith's comparator account of
 self-monitoring (n. 14), which the record holds as Gallagher reports it in
-THEORY-458. Hurley places SCM within simulation-theory accounts of
+[THEORY-458](../theory.d/THEORY-458.md). Hurley places SCM within simulation-theory accounts of
 mindreading (Gallese, Gordon, Goldman) while keeping Meltzoff's stage of
 innate self-other equivalence (pp. 9-11). It extends her own attack on the
 "classical sandwich" (Hurley 1998, p. 2).
 
 ## Bearing on the record
 
-Filed as THEORY-tmpbme1p, which `bears_on` QUESTION-605.
+Filed as [THEORY-tmpbme1p](../theory.d/THEORY-tmpbme1p.md), which `bears_on` [QUESTION-605](../questions.d/QUESTION-605.md).
 
-- **QUESTION-605**: evidence that qualifies it. For the constitutive
+- **[QUESTION-605](../questions.d/QUESTION-605.md)**: evidence that qualifies it. For the constitutive
   reading, SCM is a worked "how possibly" case: understanding another's
   action is one's own control circuits run in reverse with output
   inhibited (pp. 16-17). For the developmental reading the answer splits:
@@ -176,41 +176,41 @@ Filed as THEORY-tmpbme1p, which `bears_on` QUESTION-605.
   "largely heuristic" (p. 19). What comes first is control of movement
   against the world, not regulation of one's own perspective. And what is
   modelled is the means/ends structure of another's action, not a
-  perspective in TERM-072's second sense: false belief needs language
+  perspective in [TERM-072](../terms.d/TERM-072.md)'s second sense: false belief needs language
   (p. 18).
-- **QUESTION-608**: a parallel at the subpersonal level. Table 1 (p. 19)
+- **[QUESTION-608](../questions.d/QUESTION-608.md)**: a parallel at the subpersonal level. Table 1 (p. 19)
   has the same prediction and mirroring circuits serving control or
   copying online and, under monitored inhibition, deliberation or
   understanding of another's action. The role changes with inhibition,
   not with an organization of perspective. No relation.
-- **QUESTION-259**: background. SCM is an individual's subpersonal
+- **[QUESTION-259](../questions.d/QUESTION-259.md)**: background. SCM is an individual's subpersonal
   architecture, not a population generating a perspective, and nothing in
   it governs its own targets. No relation.
-- **CLAIM-424**: a contrast. Deliberation in SCM selects among possible
+- **[CLAIM-424](../claims.d/CLAIM-424.md)**: a contrast. Deliberation in SCM selects among possible
   actions "for the closest match to a target" (p. 16), the target given
   (p. 12): governance of action under a standard, not of the standard. The
   exchange's tie of SCM to a perspective governing itself is not in the
   paper. No relation.
-- **LIT-571**: a contrast. LIT-571 holds that mirror-neuron explanations
+- **[LIT-571](../literature.d/LIT-571.md)**: a contrast. [LIT-571](../literature.d/LIT-571.md) holds that mirror-neuron explanations
   re-describe the "Rear Window" problem at the neural level; SCM is the
   individual-mechanism account the exchange set beside it. It partly
   anticipates the objection (no gap to bridge, p. 17; implementation
   "distributed across neural processes and embodied activity in
   environments, especially social environments", p. 20), but has no
   analogue of the interaction as an organization of its own.
-- **CLAIM-341**: a parallel. The paper restates Hurley's attack on the
-  "classical sandwich" (pp. 2, 19), which CLAIM-341's note names, unread,
+- **[CLAIM-341](../claims.d/CLAIM-341.md)**: a parallel. The paper restates Hurley's attack on the
+  "classical sandwich" (pp. 2, 19), which [CLAIM-341](../claims.d/CLAIM-341.md)'s note names, unread,
   as the most direct challenge to it among the exchange's works. SCM's
   case is subpersonal, so it is no evidence on the claim's loop.
-- **THEORY-458**: consistent background. SCM's layer 2 uses the same
+- **[THEORY-458](../theory.d/THEORY-458.md)**: consistent background. SCM's layer 2 uses the same
   comparator of efference copy against feedback to tell self from world
   (p. 13, n. 14).
-- **THEORY-2103**: a rival route on QUESTION-605's developmental reading,
+- **[THEORY-2103](../theory.d/THEORY-2103.md)**: a rival route on [QUESTION-605](../questions.d/QUESTION-605.md)'s developmental reading,
   perspective-taking from joint attention rather than from control
   circuits. Hurley discusses Meltzoff's "like me" stages (pp. 10-11) but
   not joint attention.
-- **CLAIM-528**: applies to the constitutive reading above. SCM shows no
-  intervention, and on CLAIM-528 one could show only that the mechanism is
+- **[CLAIM-528](../claims.d/CLAIM-528.md)**: applies to the constitutive reading above. SCM shows no
+  intervention, and on [CLAIM-528](../claims.d/CLAIM-528.md) one could show only that the mechanism is
   used, not that the capacity consists in it.
 
 ## Limitations

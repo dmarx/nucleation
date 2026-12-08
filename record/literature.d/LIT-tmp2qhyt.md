@@ -1,8 +1,8 @@
 ---
 status: Deferred
 status_note: >-
-  Registered 2026-12-08 as a work Downey's thesis (LIT-tmpdgpmu) relies on,
-  read at second hand only (ADR-114); no copy was sought.
+  Registered 2026-12-08 as a work Downey's thesis ([LIT-tmpdgpmu](LIT-tmpdgpmu.md)) relies on,
+  read at second hand only ([ADR-114](../decisions.d/ADR-114.md)); no copy was sought.
 title: 'Cross-cuing mechanisms and ipsilateral eye-hand control in split-brain monkeys'
 version: 1
 history:
@@ -25,7 +25,7 @@ keywords: ['cross-cuing', 'split-brain', 'ipsilateral control']
 implementations: []
 summary: >-
   Michael Gazzaniga (1969), Experimental Neurology 23, 11-17. Not
-  read. Downey's thesis (LIT-tmpdgpmu, NOTE-tmpglxer) cites it for
+  read. Downey's thesis ([LIT-tmpdgpmu](LIT-tmpdgpmu.md), [NOTE-tmpglxer](../notes.d/NOTE-tmpglxer.md)) cites it for
   split-brain monkeys that passed information between hemispheres by
   tilting their heads, an ability lost when a restraint held the head
   still, and quotes its conclusion that "The cross-cuing mechanism
@@ -43,5 +43,5 @@ Michael Gazzaniga (1969), Experimental Neurology 23, 11-17.
 
 ## Standing in the record
 
-Deferred. Registered because NOTE-tmpglxer relies on it at second hand,
-through Downey's thesis (LIT-tmpdgpmu).
+Deferred. Registered because [NOTE-tmpglxer](../notes.d/NOTE-tmpglxer.md) relies on it at second hand,
+through Downey's thesis ([LIT-tmpdgpmu](LIT-tmpdgpmu.md)).

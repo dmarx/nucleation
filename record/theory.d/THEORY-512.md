@@ -156,7 +156,7 @@ by an unquoted claim about the opponents; the second by an unshown search.
 
 ## Note of 2026-12-08: Kirchhoff and Kiverstein (2020), read
 
-LIT-3729, read in NOTE-tmppdl5b, account THEORY-tmp5dt0o. A
+[LIT-3729](../literature.d/LIT-3729.md), read in [NOTE-tmppdl5b](../notes.d/NOTE-tmppdl5b.md), account [THEORY-tmp5dt0o](THEORY-tmp5dt0o.md). A
 counter-instance to this account's remark on "the absence of any working
 twin case", and a weak one. Kirchhoff and Kiverstein offer a twin case for
 consciousness: neural duplicates, one in Poland and one in Vancouver,
@@ -176,8 +176,8 @@ this session).
 
 ## Note of 2026-12-08: Downey (2016), read
 
-LIT-tmpdgpmu, Chapter Four read in NOTE-tmpglxer (the neighbour of
-LIT-3746, Downey's 2017 paper, Unfetched); account THEORY-tmp7o4p0. A
+[LIT-tmpdgpmu](../literature.d/LIT-tmpdgpmu.md), Chapter Four read in [NOTE-tmpglxer](../notes.d/NOTE-tmpglxer.md) (the neighbour of
+[LIT-3746](../literature.d/LIT-3746.md), Downey's 2017 paper, Unfetched); account [THEORY-tmp7o4p0](THEORY-tmp7o4p0.md). A
 candidate of the kind this account's consciousness half says would refute
 it, not a defeat. The summary holds that half refuted "by an Olga and Twin
 Olga case: internal duplicates whose experience differs because of a
@@ -198,7 +198,7 @@ relation written. The wording is the reader's (Claude, in this session).
 
 ## Note of 2026-12-08: Hurley and Noë (2003), read
 
-LIT-3754, read in NOTE-tmpuo5b0, account THEORY-tmp6io3w. A contrast. A
+[LIT-3754](../literature.d/LIT-3754.md), read in [NOTE-tmpuo5b0](../notes.d/NOTE-tmpuo5b0.md), account [THEORY-tmp6io3w](THEORY-tmp6io3w.md). A contrast. A
 sensorimotor account of experience, but not of extended consciousness:
 the authors hold that "Qualitative character may supervene on neural
 properties even if the qualitative expression of neural activity is

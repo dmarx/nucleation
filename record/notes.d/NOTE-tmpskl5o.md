@@ -44,9 +44,9 @@ summary: >-
 
 ## Standing as a neighbour
 
-The thesis is read in place of Hurley (2004), LIT-3751, whose text was not
-reached (ADR-114). It stands in weakly. It cites Hurley's 2006 chapter
-"Bypassing Conscious Control" (LIT-tmppyzr2), never the 2004 article: the
+The thesis is read in place of Hurley (2004), [LIT-3751](../literature.d/LIT-3751.md), whose text was not
+reached ([ADR-114](../decisions.d/ADR-114.md)). It stands in weakly. It cites Hurley's 2006 chapter
+"Bypassing Conscious Control" ([LIT-tmppyzr2](../literature.d/LIT-tmppyzr2.md)), never the 2004 article: the
 only *Philosophical Studies* 117 (2004) paper it cites is Hurley's "The
 Social Constitution of Selves". It does not restate the two media-violence
 hypotheses. What it carries is the move the two Hurley works share:
@@ -71,7 +71,7 @@ practice (abstract, p. vii).
   expression of certain views, in particular those which trigger
   processes that bypass rational control."
 - **Bypass removes the autonomy exception** (ch. 3, p. 132, citing Hurley
-  2006, LIT-tmppyzr2, p. 321): "An agent's ability to judge speech
+  2006, [LIT-tmppyzr2](../literature.d/LIT-tmppyzr2.md), p. 321): "An agent's ability to judge speech
   independently is the basis for the special free speech principle.
   However, if speech bypasses that ability (through mental
   contamination), then autonomy cannot be used as an exception to the
@@ -95,14 +95,14 @@ practice (abstract, p. vii).
   autonomy." The thesis delegates the control to "democratic and public
   procedures" (p. 80).
 - **Hurley's counter-speech route, and its limit** (ch. 5, p. 204,
-  quoting Hurley 2006 pp. 322-3, LIT-tmppyzr2): more speech helps "if the
+  quoting Hurley 2006 pp. 322-3, [LIT-tmppyzr2](../literature.d/LIT-tmppyzr2.md)): more speech helps "if the
   additional speech provides people with scientific evidence that their
   behaviour is actually subject to such direct, automatic [...]
   influences [...] so that they can take steps to guard such
   influences". Moles: "people often do not accept that they are
   susceptible to these cognitive biases."
 - **Hurley's programme** (Introduction, p. 5, quoting Hurley 2006 p. 327,
-  LIT-tmppyzr2): "if liberal values are to survive and flourish in the
+  [LIT-tmppyzr2](../literature.d/LIT-tmppyzr2.md)): "if liberal values are to survive and flourish in the
   face of these discoveries, we need to begin to link questions about how
   we make up our minds with questions about how our minds are made up".
 
@@ -126,7 +126,7 @@ Public Ecology of Responsibility" (p. 29 n. 84); ecological autonomy.
 
 ## Bearing on the record
 
-- **QUESTION-562**: a parallel, at the individual level, from this
+- **[QUESTION-562](../questions.d/QUESTION-562.md)**: a parallel, at the individual level, from this
   neighbour, not from Hurley 2004. The question's note of 2026-12-08 asks
   its individual form: governing actions versus governing the perspective
   through which a person decides. The thesis offers a criterion for the
@@ -134,25 +134,25 @@ Public Ecology of Responsibility" (p. 29 n. 84); ecological autonomy.
   exercise, as against influence that passes through it (pp. vii, 132). It
   also offers an intervention, controlling exposure (pp. 80-81). It is not
   evidence about collectives. Dated note there.
-- **CLAIM-1358**: a parallel. Both mark off influence that routes around
+- **[CLAIM-1358](../claims.d/CLAIM-1358.md)**: a parallel. Both mark off influence that routes around
   evaluation. Moles's bypass is partly a cost story: correction needs
   "lots of mental resources" (p. 80). A rival reading also fits the
   passages. The chameleon effect and ideomotor activation (pp. 30, 70) work
   without any shortage of capacity. If so, they are cases of bypass outside
   the claim's load-dependent class, and the claim's restoring-capacity test
   would not sort them. Dated note there.
-- **CLAIM-1409**: a contrast. Moles's defence controls exposure before
+- **[CLAIM-1409](../claims.d/CLAIM-1409.md)**: a contrast. Moles's defence controls exposure before
   contamination, through public procedures (pp. 80-81). Hurley's
   counter-speech (p. 204) informs the person. Neither restores capacity at
   the moment of decision. Moles's reason for exposure control is still a
   cost reason: "saving mental resources for other purposes" (p. 80).
   Dated note there.
-- **Background, no note**: QUESTION-070 (manipulation by an organized whole
+- **Background, no note**: [QUESTION-070](../questions.d/QUESTION-070.md) (manipulation by an organized whole
   with no manipulative intent; Moles's bypassing speech needs no speaker
-  intent either); THEORY-627 and THEORY-1710 (influence that bypasses
+  intent either); [THEORY-627](../theory.d/THEORY-627.md) and [THEORY-1710](../theory.d/THEORY-1710.md) (influence that bypasses
   evaluation, in learned nudges and in neurotechnology governance);
-  CLAIM-680 (nudges and defaults between cultivation and imposition).
-- **CLAIM-329**: no bearing. Nothing read concerns a collective's
+  [CLAIM-680](../claims.d/CLAIM-680.md) (nudges and defaults between cultivation and imposition).
+- **[CLAIM-329](../claims.d/CLAIM-329.md)**: no bearing. Nothing read concerns a collective's
   persistence. Its only contact is the remark that Hurley "refers to the
   importance of imitation in Michael Tomasello" (p. 71 n.), which is too
   thin to note.

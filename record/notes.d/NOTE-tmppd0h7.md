@@ -31,7 +31,7 @@ summary: >-
   this, since telling nontransitivity from the duplication of a token
   state is not open to consciousness either. So the autonomy of the
   subjective faces a dilemma between objectivity and indeterminacy. The
-  lecture is the earlier statement of LIT-3738's unity half. It names no
+  lecture is the earlier statement of [LIT-3738](../literature.d/LIT-3738.md)'s unity half. It names no
   dynamical criterion and leaves the objective unifier open.
 ---
 <!-- inactive-ok-file: THEORY-2229 THEORY-063 THEORY-875 CLAIM-003 — Proposed; entries this reading bears on as parallels, named and not leaned on -->
@@ -75,7 +75,7 @@ settle them, if anything does.
   co-ordination and duplication of information between separate units of
   consciousness, on the one hand, and activity within one such unit, on
   the other hand?"
-- **Sergent's dissociation.** As Hurley reports Sergent (1990), LIT-tmpdkfq2,
+- **Sergent's dissociation.** As Hurley reports Sergent (1990), [LIT-tmpdkfq2](../literature.d/LIT-tmpdkfq2.md),
   the patients were "no better than chance" at same/different comparisons
   across the midline. They found the higher/lower comparison "'very easy'" and
   showed "'no hesitation'" (p.52, quoting Sergent p.547). Hurley then asks:
@@ -93,7 +93,7 @@ settle them, if anything does.
   for two contents to be in separate consciousnesses even though they are
   perfectly consistent with one another logically or normatively ... So
   normative coherence does not entail co-consciousness."
-- **"Just more content".** Built on Williams (1978), LIT-tmp9q2oh. p.61:
+- **"Just more content".** Built on Williams (1978), [LIT-tmp9q2oh](../literature.d/LIT-tmp9q2oh.md). p.61:
   "In the absence of objective context, first-person or 'I' contents do
   not determine the unity of consciousness; they are just more contents
   for which the unity issue arises again." p.62: "the contents of
@@ -105,7 +105,7 @@ settle them, if anything does.
   "'separate-absent-or-nontransitive?'" issue (p.68).
 - **Types, not tokens.** p.67: "What is open to the perspective of
   consciousness in this context is the type of the experience, but not
-  its token identity." The step leans on Evans (1982), LIT-tmpgloed, quoted
+  its token identity." The step leans on Evans (1982), [LIT-tmpgloed](../literature.d/LIT-tmpgloed.md), quoted
   from p.253: a subject cannot know which pain is in question "unless this
   provides him with a basis for identifying the pain with a pain conceived
   as an element in the objective order".
@@ -156,23 +156,23 @@ settle them, if anything does.
 
 ## Connections
 
-It is the earlier statement of the unity half of LIT-3738, Hurley's 2003
+It is the earlier statement of the unity half of [LIT-3738](../literature.d/LIT-3738.md), Hurley's 2003
 chapter "Action, the Unity of Consciousness, and Vehicle Externalism".
 n.14 is a seed of that chapter's vehicle externalism, and pp.76-77 are a
 seed of its account of action. The term "vehicle externalism" does not
 appear, nor does "dynamic singularity", and the lecture offers no dynamical
 criterion. The lecture's "The Reappearing Self (work in progress)" (n.4,
-n.14) became the first part of Consciousness in Action, LIT-3739. Its
+n.14) became the first part of Consciousness in Action, [LIT-3739](../literature.d/LIT-3739.md). Its
 argument against reading content off the brain cites Parfit (1984),
-LIT-469, at p.51 for the view that the unity of consciousness "does not
+[LIT-469](../literature.d/LIT-469.md), at p.51 for the view that the unity of consciousness "does not
 need a deep explanation", as the position it questions.
 
 ## Bearing on the record
 
 All of these bearings come from this 1994 lecture. None is a reading of
-the 2003 chapter, LIT-3738.
+the 2003 chapter, [LIT-3738](../literature.d/LIT-3738.md).
 
-- **QUESTION-254** is a parallel, and it supports the question's second
+- **[QUESTION-254](../questions.d/QUESTION-254.md)** is a parallel, and it supports the question's second
   contrast, perspective against a representation of one. p.61 holds that
   first-person contents "do not determine the unity of consciousness; they
   are just more contents", so a self-representation cannot settle which
@@ -181,38 +181,38 @@ the 2003 chapter, LIT-3738.
   not be read off neuroanatomy" and needs "functional criteria (which
   remain to be specified!)". The lecture names the need, not a criterion,
   so it does not answer the question.
-- **TERM-072** is qualified. Weak unity (p.68, a "branching structure") is
+- **[TERM-072](../terms.d/TERM-072.md)** is qualified. Weak unity (p.68, a "branching structure") is
   a partially integrated organization in the term's phenomenal sense. But
   telling partial integration from two regimes that duplicate a content
   cannot be done from content (p.73). The term's "overlapping, nested, or
   partially integrated regimes" therefore need an organizational criterion
   of token identity before they can be told apart.
-- **QUESTION-259** has background only. n.14's contrast between an
+- **[QUESTION-259](../questions.d/QUESTION-259.md)** has background only. n.14's contrast between an
   acallosal "who has depended on them since infancy" and "a recently
   operated commissurotomy patient" concerns how one subject's unity forms,
   not how a population generates or governs a perspective.
-- **QUESTION-607** is a parallel. n.14 is a hypothetical in which history,
+- **[QUESTION-607](../questions.d/QUESTION-607.md)** is a parallel. n.14 is a hypothetical in which history,
   dependence "since infancy", decides whether the same external integration
   constitutes one consciousness or connects two. Hurley does not say
   whether the history constitutes the unity or only produces it.
-- **THEORY-2229** (de Haan et al. 2020) is a parallel. Its pattern of
+- **[THEORY-2229](../theory.d/THEORY-2229.md)** (de Haan et al. 2020) is a parallel. Its pattern of
   identity not being compared across the midline, while other functions
   stay unified, is Sergent's. Hurley's nontransitive reading and the
   duplication reading are both open readings of it. The lecture argues
   only that content cannot choose between them.
-- **THEORY-063** (Metzinger) is a parallel. Both deny that a
+- **[THEORY-063](../theory.d/THEORY-063.md)** (Metzinger) is a parallel. Both deny that a
   self-representation is what unifies experience. Metzinger says unity comes
   first, and Hurley says first-person contents are "just more contents".
-- **QUESTION-255** is background. p.59 says that contradictory contents
+- **[QUESTION-255](../questions.d/QUESTION-255.md)** is background. p.59 says that contradictory contents
   force separate indices but that "normative coherence does not entail
   co-consciousness". Incompatibility is therefore one route to disunity
   and not its criterion, which agrees with the question's separation of
   conflict from gluing failure.
-- **THEORY-875** and **CLAIM-003** are named here only. THEORY-875
-  formalizes binding as gluing over hemifields, and CLAIM-003 holds that
+- **[THEORY-875](../theory.d/THEORY-875.md)** and **[CLAIM-003](../claims.d/CLAIM-003.md)** are named here only. [THEORY-875](../theory.d/THEORY-875.md)
+  formalizes binding as gluing over hemifields, and [CLAIM-003](../claims.d/CLAIM-003.md) holds that
   access is compartmented. The lecture's transitivity and partial unity
   are near them, and no passage states a bearing.
-- **CLAIM-355** is a parallel. On pp.61-62 an "I" content does not make
+- **[CLAIM-355](../claims.d/CLAIM-355.md)** is a parallel. On pp.61-62 an "I" content does not make
   the states one subject's. That is consistent with the claim that the
   single owner is constructed, and it is not evidence for it.
 

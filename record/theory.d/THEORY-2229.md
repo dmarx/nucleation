@@ -73,9 +73,9 @@ in [ARG-202](../arguments.d/ARG-202.md).
 
 ## Note of 2026-12-08: Hurley (1994), read
 
-From Hurley's 1994 lecture "Unity and Objectivity" (LIT-tmpw84aa,
-NOTE-tmppd0h7, THEORY-tmpu3q7j). **A parallel, no relation.** The lecture
-starts from Sergent's (1990) patients (LIT-tmpdkfq2, Deferred), who were
+From Hurley's 1994 lecture "Unity and Objectivity" ([LIT-tmpw84aa](../literature.d/LIT-tmpw84aa.md),
+[NOTE-tmppd0h7](../notes.d/NOTE-tmppd0h7.md), [THEORY-tmpu3q7j](THEORY-tmpu3q7j.md)). **A parallel, no relation.** The lecture
+starts from Sergent's (1990) patients ([LIT-tmpdkfq2](../literature.d/LIT-tmpdkfq2.md), Deferred), who were
 "no better than chance" at same/different comparisons across the midline
 yet found higher/lower comparisons "'very easy'" (p.52). That is the
 pattern this account reports, identity not compared across the midline
@@ -89,8 +89,8 @@ subject question open. No status changes.
 
 ## Note of 2026-12-08: Downey (2016), read
 
-Downey's PhD thesis, LIT-tmpdgpmu, Chapter Four read in NOTE-tmpglxer (the
-neighbour of LIT-3746, Unfetched); account THEORY-tmp7o4p0. A contrast,
+Downey's PhD thesis, [LIT-tmpdgpmu](../literature.d/LIT-tmpdgpmu.md), Chapter Four read in [NOTE-tmpglxer](../notes.d/NOTE-tmpglxer.md) (the
+neighbour of [LIT-3746](../literature.d/LIT-3746.md), Unfetched); account [THEORY-tmp7o4p0](THEORY-tmp7o4p0.md). A contrast,
 no relation. Downey reads split-brain patients' everyday behavioural
 normality as evidence that their perceptual field is unified outside the
 laboratory (thesis pp. 92, 141), and holds the laboratory split to be the

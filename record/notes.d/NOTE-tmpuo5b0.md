@@ -51,7 +51,7 @@ hypothesis for when each occurs, with its conditions and proposed
 experiments (n. 28). It also divides the explanatory gap into an absolute
 gap and two comparative gaps, intermodal and intramodal, and argues that
 the comparative ones are open to empirical answer. Nothing is measured;
-the cases are reported from others. The account is THEORY-tmp6io3w.
+the cases are reported from others. The account is [THEORY-tmp6io3w](../theory.d/THEORY-tmp6io3w.md).
 
 ## Key insight
 
@@ -74,7 +74,7 @@ is like for the agent" (p. 147).
   questions presuppose it (p. 147), and the absolute gap is "set aside"
   (p. 132).
 - **Self-evidence, not incorrigibility,** of experiential quality, from
-  Hurley (1998, LIT-3739), is used against the dual-illusion reading of
+  Hurley (1998, [LIT-3739](../literature.d/LIT-3739.md)), is used against the dual-illusion reading of
   goggle adaptation (p. 155, n. 24).
 - **Explanatory satisfaction is evidence of a bridge.** The "aha!"
   response is the test (pp. 147, 161); the authors deny that gaps can be
@@ -103,7 +103,7 @@ is like for the agent" (p. 147).
   source of input." The work on rewired ferrets "still leaves room for
   skepticism about whether there has really been an alteration in the qualitative
   expression, as opposed to representational and functional roles"
-  (p. 138). The studies are Cohen et al. (1997, LIT-tmp4d3s6) and the
+  (p. 138). The studies are Cohen et al. (1997, [LIT-tmp4d3s6](../literature.d/LIT-tmp4d3s6.md)) and the
   ferret work of Sur and colleagues.
 - **Two shallow hypotheses (pp. 140-142).** Intermodal deference against
   intramodal dominance fails on synaesthesia; early deference against late
@@ -114,7 +114,7 @@ is like for the agent" (p. 147).
   camera ... If the camera is stationary, or if someone else controls it
   while the subject passively receives tactile inputs from the camera,
   subjects report only tactile sensation." The source is Bach-y-Rita
-  (1984, LIT-tmplnexn).
+  (1984, [LIT-tmplnexn](../literature.d/LIT-tmplnexn.md)).
 - **The hypothesis (p. 146).** Change is driven by "higher-order changes,
   in relations between mappings from various different sources of input
   to different areas of cortex and from cortex back out to effects on
@@ -124,12 +124,12 @@ is like for the agent" (p. 147).
   experience something as visually leftward is for it to present itself to
   you as occupying a certain position in a space of sensorimotor
   possibilities, through which you have the skills to navigate."
-- **Goggles (pp. 151-152).** Taylor's subject (Taylor 1962, LIT-tmpw76ok)
+- **Goggles (pp. 151-152).** Taylor's subject (Taylor 1962, [LIT-tmpw76ok](../literature.d/LIT-tmpw76ok.md))
   came, after long active training, to see leftward objects as leftward;
   adaptation "was modular, and reflected specific practice sessions"
   (p. 151).
 - **Against the dual illusion (pp. 153-157).** On Harris's reading
-  (Harris 1980, LIT-tmpjjzio) proprioception, not vision, adapts, and
+  (Harris 1980, [LIT-tmpjjzio](../literature.d/LIT-tmpjjzio.md)) proprioception, not vision, adapts, and
   the authors answer: "our view predicts that if there were no difference
   in sensorimotor know-how between the dual-illusion view and Taylor's
   view, then there would be no qualitative difference either" (p. 155),
@@ -190,36 +190,36 @@ is like for the agent" (p. 147).
 ## Connections
 
 It applies O'Regan and Noë's sensorimotor account (2001) and Hurley's
-*Consciousness in Action* (1998, LIT-3739, ch. 9; nn. 16, 17, 22) to
+*Consciousness in Action* (1998, [LIT-3739](../literature.d/LIT-3739.md), ch. 9; nn. 16, 17, 22) to
 plasticity. The co-author's companion work on vehicle externalism is
-registered as LIT-3738.
+registered as [LIT-3738](../literature.d/LIT-3738.md).
 
 ## Bearing on the record
 
-- **QUESTION-254**: a parallel that qualifies. It is a worked account of
+- **[QUESTION-254](../questions.d/QUESTION-254.md)**: a parallel that qualifies. It is a worked account of
   the kind the question allows ("counterfactual sensorimotor
   organization"), but of which character experience has, not of whether
   there is a perspective at all (p. 147). Dated note there; `bears_on`
-  from THEORY-tmp6io3w.
-- **TERM-072**: a parallel, no relation. The paper does not use
+  from [THEORY-tmp6io3w](../theory.d/THEORY-tmp6io3w.md).
+- **[TERM-072](../terms.d/TERM-072.md)**: a parallel, no relation. The paper does not use
   "perspective" in the term's senses ("parallax, perspective, looming",
   p. 144). Dated note there.
-- **CLAIM-413**: a parallel. The deference conditions are developmental
+- **[CLAIM-413](../claims.d/CLAIM-413.md)**: a parallel. The deference conditions are developmental
   in that claim's sense and leave current grounding open (the TMS question,
   p. 158). Dated note there.
-- **QUESTION-607**: a parallel, on the production horn, for qualities
+- **[QUESTION-607](../questions.d/QUESTION-607.md)**: a parallel, on the production horn, for qualities
   rather than perspectives (p. 161). Dated note there.
-- **THEORY-512**: a contrast. The paper gives no case of internal
+- **[THEORY-512](../theory.d/THEORY-512.md)**: a contrast. The paper gives no case of internal
   duplicates whose experience differs, and keeps neural supervenience
   (p. 161). Dated note there.
-- **THEORY-507**: a contrast. The paper says nothing about fine-grained
+- **[THEORY-507](../theory.d/THEORY-507.md)**: a contrast. The paper says nothing about fine-grained
   functional isomorphs; its "organization" is a brain-body-world pattern.
-  This corrects the exchange's description of the paper (LIT-3754). Dated
+  This corrects the exchange's description of the paper ([LIT-3754](../literature.d/LIT-3754.md)). Dated
   note there.
-- **THEORY-095**: a contrast on long-arm against internal accounts of
+- **[THEORY-095](../theory.d/THEORY-095.md)**: a contrast on long-arm against internal accounts of
   phenomenal character. Dated note there.
-- **THEORY-2115**: a parallel on role against realizer. Dated note there.
-- **CLAIM-528**: background. Dated note there.
+- **[THEORY-2115](../theory.d/THEORY-2115.md)**: a parallel on role against realizer. Dated note there.
+- **[CLAIM-528](../claims.d/CLAIM-528.md)**: background. Dated note there.
 
 ## Limitations
 

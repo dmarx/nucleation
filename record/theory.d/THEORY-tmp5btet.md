@@ -51,11 +51,11 @@ bears_on:
 - QUESTION-260
 summary: >-
   Hurley 2003, a two-page commentary on Colman's BBS target article, read
-  in full in NOTE-tmp9nzcv. The unit of agency is not the source of
+  in full in [NOTE-tmp9nzcv](../notes.d/NOTE-tmp9nzcv.md). The unit of agency is not the source of
   evaluation: "collective agency does not require collective preferences"
   (p. 165). It does not say that taking part is rational without a
   collective agent; that was ChatGPT's description of the work, and
-  ARG-tmp55hs1 rejects the inference built on it. Colman's reply, from
+  [ARG-tmp55hs1](../arguments.d/ARG-tmp55hs1.md) rejects the inference built on it. Colman's reply, from
   Arrow's theorem, targets preference aggregation, which this account says
   a collective agent does not need.
 ---
@@ -64,7 +64,7 @@ summary: >-
 
 ## Source
 
-Hurley (2003), LIT-3763, read in NOTE-tmp9nzcv.
+Hurley (2003), [LIT-3763](../literature.d/LIT-3763.md), read in [NOTE-tmp9nzcv](../notes.d/NOTE-tmp9nzcv.md).
 
 ## The account
 
@@ -87,7 +87,7 @@ rational" (p. 165).
 ## What was actually shown
 
 An argument, not a result: two pages, no model. The diagnosis rests on
-Hurley 1989 (LIT-3734); the claim that collective agency explains which
+Hurley 1989 ([LIT-3734](../literature.d/LIT-3734.md)); the claim that collective agency explains which
 evidential cases appeal is cited to her other work. Whether a collective
 agent will in fact operate, that enough others play their part, is left to
 the question of how units form, which the commentary poses and does not
@@ -100,17 +100,17 @@ answer.
 - It gives no criterion for when coordinated individuals make a
   collective agent.
 - It does not answer Colman's objection (Response, section R8, in
-  LIT-tmpoivqc) that a collective agent implementing several people's
+  [LIT-tmpoivqc](../literature.d/LIT-tmpoivqc.md)) that a collective agent implementing several people's
   preferences meets Arrow's theorem; it denies, in advance, that a
   collective agent must implement aggregated preferences.
 
 ## What it bears on
 
-- QUESTION-603: a partial answer to when taking part is rational for a
+- [QUESTION-603](../questions.d/QUESTION-603.md): a partial answer to when taking part is rational for a
   constituent, and on its second half, that the answer turns on a
   collective unit of agency, not on that unit's having preferences of its
   own.
-- QUESTION-604: the change in acting as part of a group is in the unit
+- [QUESTION-604](../questions.d/QUESTION-604.md): the change in acting as part of a group is in the unit
   whose options are evaluated, with the evaluator's preferences fixed.
-- QUESTION-260: how units are formed and selected is the agency-side form
+- [QUESTION-260](../questions.d/QUESTION-260.md): how units are formed and selected is the agency-side form
   of the question.

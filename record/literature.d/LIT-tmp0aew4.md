@@ -1,11 +1,11 @@
 ---
 status: Active
 status_note: >-
-  Read in full (NOTE-tmpk5in0). Worth reading as the nearest open
-  statement of the options Godfrey-Smith weighed before LIT-3741, which is
+  Read in full ([NOTE-tmpk5in0](../notes.d/NOTE-tmpk5in0.md)). Worth reading as the nearest open
+  statement of the options Godfrey-Smith weighed before [LIT-3741](LIT-3741.md), which is
   Unfetched: two minds, switching between one mind and two, and partial
   unity, with partial unity extended as a possibility to vertebrates whose
-  hemispheres are little connected. It stands in for LIT-3741's options and
+  hemispheres are little connected. It stands in for [LIT-3741](LIT-3741.md)'s options and
   vocabulary, not for that paper's conclusion. Main limit: a book review,
   whose animal extension is one paragraph, stated as a possibility.
 title: "Review of Elizabeth Schechter, Self-Consciousness and 'Split' Brains: The Minds' I"
@@ -40,15 +40,15 @@ keywords:
 implementations: []
 summary: >-
   Peter Godfrey-Smith, review of Elizabeth Schechter, Self-Consciousness and
-  'Split' Brains: The Minds' I (OUP 2018; LIT-tmp289jc), Notre Dame
+  'Split' Brains: The Minds' I (OUP 2018; [LIT-tmp289jc](LIT-tmp289jc.md)), Notre Dame
   Philosophical Reviews 2020.01.06. He is "partly convinced -- convinced
   that sometimes there are probably two minds there", takes switching
   between one mind and two more seriously than Schechter, notes that it
-  seems to need Hurley's vehicle externalism (LIT-3739), as Downey
-  (LIT-3746) argued, and regrets her neglect of partial unity, which he
+  seems to need Hurley's vehicle externalism ([LIT-3739](LIT-3739.md)), as Downey
+  ([LIT-3746](LIT-3746.md)) argued, and regrets her neglect of partial unity, which he
   suggests "might be present, though even more elusive, in many non-human
   animals" with "much less physical integration between different sides of
-  their brain". A neighbour of LIT-3741.
+  their brain". A neighbour of [LIT-3741](LIT-3741.md).
 ---
 
 # LIT-tmp0aew4: Review of Elizabeth Schechter, Self-Consciousness and 'Split' Brains: The Minds' I
@@ -71,5 +71,5 @@ Minds' I* (Oxford University Press, 2018).
 
 ## Standing in the record
 
-A neighbour of LIT-3741 (ADR-114), read because that paper's copies were
-blocked. Read in NOTE-tmpk5in0; account THEORY-tmplzq1x.
+A neighbour of [LIT-3741](LIT-3741.md) ([ADR-114](../decisions.d/ADR-114.md)), read because that paper's copies were
+blocked. Read in [NOTE-tmpk5in0](../notes.d/NOTE-tmpk5in0.md); account [THEORY-tmplzq1x](../theory.d/THEORY-tmplzq1x.md).

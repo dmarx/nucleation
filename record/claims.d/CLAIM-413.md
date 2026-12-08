@@ -228,7 +228,7 @@ The works the exchange cited for the open objection were read on
 
 ## Note of 2026-12-08: Hurley and Noë (2003), read
 
-LIT-3754, read in full in NOTE-tmpuo5b0, account THEORY-tmp6io3w. A
+[LIT-3754](../literature.d/LIT-3754.md), read in full in [NOTE-tmpuo5b0](../notes.d/NOTE-tmpuo5b0.md), account [THEORY-tmp6io3w](../theory.d/THEORY-tmp6io3w.md). A
 parallel. The paper does not speak of grounding, but its conditions for
 cortical deference fall under this claim's developmental sense: the agent
 must be "able to explore and learn the new operative contingencies"

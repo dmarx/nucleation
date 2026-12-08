@@ -40,7 +40,7 @@ rivals:
 bears_on:
 - QUESTION-260
 summary: >-
-  García-Godínez (2024), LIT-3736, read in full in NOTE-tmpibl46. Half the
+  García-Godínez (2024), [LIT-3736](../literature.d/LIT-3736.md), read in full in [NOTE-tmpibl46](../notes.d/NOTE-tmpibl46.md). Half the
   paper is a critique of Bratman (2022): his sequential planning theory is
   said to presuppose its continuity thesis, to lack an account of common
   knowledge, and to fail its own rationality conditions once shared
@@ -53,14 +53,14 @@ summary: >-
   themselves have intentions. Argued from examples; it measures nothing.
 ---
 
-<!-- inactive-ok-file: THEORY-2340 TERM-080 TERM-063 — Proposed; the rival account, unread at source, and the terms this one is set against, named and not leaned on -->
+<!-- inactive-ok-file: THEORY-2340 TERM-080 — Proposed; the rival account, unread at source, and the terms this one is set against, named and not leaned on -->
 
 # THEORY-tmp7rpxu: Institutional agency rests on role holders' we-mode intentions, not on planning agency
 
 ## Source
 
 García-Godínez (2024), "From group to institutional agency", Inquiry,
-online 1-24, LIT-3736, read in full in NOTE-tmpibl46 from the author's own
+online 1-24, [LIT-3736](../literature.d/LIT-3736.md), read in full in [NOTE-tmpibl46](../notes.d/NOTE-tmpibl46.md) from the author's own
 copy of the published version. Pages are the journal's.
 
 ## What was actually shown
@@ -110,16 +110,16 @@ agency" (p. 22).
   contributing to the group action" (p. 21).
 - **Not an answer to drift.** The account explains institutional action
   by role-following; it has nothing on an institution's course departing
-  from every role-description, which is CLAIM-030's case.
+  from every role-description, which is [CLAIM-030](../claims.d/CLAIM-030.md)'s case.
 - **Not a reading of Bratman (2022).** The paper quotes it; the record's
-  own account of it, THEORY-2340, stays unread at source. The `rivals`
+  own account of it, [THEORY-2340](THEORY-2340.md), stays unread at source. The `rivals`
   edge holds because the two cannot both be right on whether institutional
   agency needs anything beyond planning agency.
 
 ## Bearing on the record
 
-A candidate partial answer to QUESTION-260 under a normative criterion:
+A candidate partial answer to [QUESTION-260](../questions.d/QUESTION-260.md) under a normative criterion:
 commitment incurred by taking on a formal role, as against Rust's
-precedent (THEORY-tmpxw75q) and Lewis-Martin's operational closure
-(THEORY-tmpkg428). A rival filling of TERM-080's sense 2. Its support for
-CLAIM-030 is weighed, and found partial, in ARG-tmpvne69.
+precedent ([THEORY-2573](THEORY-2573.md)) and Lewis-Martin's operational closure
+([THEORY-2567](THEORY-2567.md)). A rival filling of [TERM-080](../terms.d/TERM-080.md)'s sense 2. Its support for
+[CLAIM-030](../claims.d/CLAIM-030.md) is weighed, and found partial, in [ARG-tmpvne69](../arguments.d/ARG-tmpvne69.md).

@@ -1,9 +1,9 @@
 ---
 status: Deferred
 status_note: >-
-  Not read. Quoted or relied on at second hand in NOTE-tmppd0h7, the
-  reading of Hurley (1994), LIT-tmpw84aa; registered so the quotation has
-  a home (ADR-114).
+  Not read. Quoted or relied on at second hand in [NOTE-tmppd0h7](../notes.d/NOTE-tmppd0h7.md), the
+  reading of Hurley (1994), [LIT-tmpw84aa](LIT-tmpw84aa.md); registered so the quotation has
+  a home ([ADR-114](../decisions.d/ADR-114.md)).
 title: 'Descartes: The Project of Pure Enquiry'
 version: 1
 history:
@@ -35,7 +35,7 @@ keywords:
 implementations: []
 summary: >-
   Bernard Williams (1978), Descartes: The Project of Pure Enquiry, Penguin
-  (reissued by Routledge, 2005). As Hurley (1994, LIT-tmpw84aa, pp.56-61)
+  (reissued by Routledge, 2005). As Hurley (1994, [LIT-tmpw84aa](LIT-tmpw84aa.md), pp.56-61)
   reports it, Williams answers Lichtenberg's objection, that Descartes was
   entitled only to "there is thinking going on", by arguing that the
   impersonal conception is too weak to make sense of which thoughts are
@@ -51,9 +51,9 @@ Bernard Williams (1978), Descartes: The Project of Pure Enquiry, Harmondsworth: 
 ## Key takeaways
 
 - Not read. What the record knows of it is Hurley's report in
-  LIT-tmpw84aa (NOTE-tmppd0h7).
+  [LIT-tmpw84aa](LIT-tmpw84aa.md) ([NOTE-tmppd0h7](../notes.d/NOTE-tmppd0h7.md)).
 
 ## Standing in the record
 
 Deferred: registered as a work quoted at second hand in the reading of
-Hurley (1994), LIT-tmpw84aa. Unread, it grounds nothing.
+Hurley (1994), [LIT-tmpw84aa](LIT-tmpw84aa.md). Unread, it grounds nothing.

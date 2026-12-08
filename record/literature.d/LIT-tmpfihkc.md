@@ -1,6 +1,6 @@
 ---
 status: Deferred
-status_note: 'Registered 2026-12-08 as a work the reading of LIT-3761 relies on (ADR-114, point 5); not read. Copies as OpenAlex lists them (closed access; no repository full text known to it): submitted versions recorded at the University of Hertfordshire Research Archive (http://hdl.handle.net/2299/6023), University of Wollongong Research Online (https://ro.uow.edu.au/lhapapers/1138) and UCF STARS (https://stars.library.ucf.edu/facultybib2000/1550); none was fetched.'
+status_note: 'Registered 2026-12-08 as a work the reading of [LIT-3761](LIT-3761.md) relies on ([ADR-114](../decisions.d/ADR-114.md), point 5); not read. Copies as OpenAlex lists them (closed access; no repository full text known to it): submitted versions recorded at the University of Hertfordshire Research Archive (http://hdl.handle.net/2299/6023), University of Wollongong Research Online (https://ro.uow.edu.au/lhapapers/1138) and UCF STARS (https://stars.library.ucf.edu/facultybib2000/1550); none was fetched.'
 title: 'Mental institutions'
 version: 1
 history:
@@ -28,10 +28,10 @@ keywords: ['mental institutions', 'extended mind', 'institutions', 'legal system
 implementations: []
 summary: >-
   Shaun Gallagher and Anthony Crisafi (2009), Topoi 28(1), 45-51. The
-  source of the "mental institution" that LIT-3761 builds the socially
+  source of the "mental institution" that [LIT-3761](LIT-3761.md) builds the socially
   extended mind on: institutions, the legal system the leading example,
   with which cognitive processes are accomplished and without which they
-  would not exist. Described only at second hand, from LIT-3761; unread.
+  would not exist. Described only at second hand, from [LIT-3761](LIT-3761.md); unread.
 ---
 
 # LIT-tmpfihkc: Mental institutions
@@ -45,9 +45,9 @@ Gallagher and Crisafi (2009), Topoi 28(1), 45-51.
 ## Standing in the record
 
 Deferred; unread, it grounds nothing. Registered because the reading of
-LIT-3761 (NOTE-tmp2ufur) relies on it for the notion of a mental
+[LIT-3761](LIT-3761.md) ([NOTE-tmp2ufur](../notes.d/NOTE-tmp2ufur.md)) relies on it for the notion of a mental
 institution, which Gallagher (2013) cites to it and restates: institutions
 "with which we accomplish certain cognitive processes, but also without
-which such cognitive processes would no longer exist" (LIT-3761,
-manuscript p. 4). The later "cognitive institution" papers, LIT-3745 and
-LIT-3744, descend from it.
+which such cognitive processes would no longer exist" ([LIT-3761](LIT-3761.md),
+manuscript p. 4). The later "cognitive institution" papers, [LIT-3745](LIT-3745.md) and
+[LIT-3744](LIT-3744.md), descend from it.

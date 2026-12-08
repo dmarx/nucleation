@@ -41,12 +41,12 @@ source:
 bears_on:
 - QUESTION-607
 summary: >-
-  De Jaegher, Di Paolo and Gallagher (2010), LIT-3732, read in full in
-  NOTE-tmpbletg. A conceptual scheme with one case per role, all reported,
+  De Jaegher, Di Paolo and Gallagher (2010), [LIT-3732](../literature.d/LIT-3732.md), read in full in
+  [NOTE-tmpbletg](../notes.d/NOTE-tmpbletg.md). A conceptual scheme with one case per role, all reported,
   no new data. The sharp edge: the constitutive role has no operational
   test, its verdict in perceptual crossing depends on describing the
   phenomenon as the pair's performance, and the evidence is Auvray et al.
-  (2009, LIT-tmp52jl1) at second hand. It does not warn against reading
+  (2009, [LIT-tmp52jl1](../literature.d/LIT-tmp52jl1.md)) at second hand. It does not warn against reading
   causal interdependence as constitution; it argues from coupling to
   constitution.
 ---
@@ -58,7 +58,7 @@ summary: >-
 
 De Jaegher, Di Paolo and Gallagher (2010), "Can social interaction
 constitute social cognition?", Trends in Cognitive Sciences 14(10),
-441-447, LIT-3732, read in full in NOTE-tmpbletg from the publisher's PDF
+441-447, [LIT-3732](../literature.d/LIT-3732.md), read in full in [NOTE-tmpbletg](../notes.d/NOTE-tmpbletg.md) from the publisher's PDF
 on Di Paolo's faculty pages. Pages are the journal's.
 
 ## What was actually shown
@@ -74,7 +74,7 @@ The account is argued, with reported evidence.
 - **Description-relativity (p. 443).** "What exact role (if any) an element
   plays in X depends on how one chooses to describe and observe X."
 - **The constitutive case (pp. 444-445).** In Auvray et al.'s perceptual
-  crossing (LIT-tmp52jl1), as reported, "participants individually cannot
+  crossing ([LIT-tmp52jl1](../literature.d/LIT-tmp52jl1.md)), as reported, "participants individually cannot
   tell the difference between touching the other's sensor and the other's
   shadow"; more clicks fall on the sensor because sensor-sensor encounters
   are more frequent (52.2% against 15.2%), because only mutual scanning is
@@ -99,20 +99,20 @@ the paper's.
   meant to be normative" (p. 441).
 - **That causal interdependence is not constitution.** The paper does not
   raise the point; that charge is its critics' (Herschbach 2012,
-  LIT-tmpgf8hk; Carruthers 2015, LIT-tmpoxaru), both unread.
+  [LIT-3788](../literature.d/LIT-3788.md); Carruthers 2015, [LIT-3798](../literature.d/LIT-3798.md)), both unread.
 
 ## Connections
 
-- **QUESTION-607** (`bears_on`): the scheme assigns a history to enabling
+- **[QUESTION-607](../questions.d/QUESTION-607.md)** (`bears_on`): the scheme assigns a history to enabling
   conditions, not constitution, so the programme's own vocabulary sides
   with production; it offers no observation that tells the two apart.
-- **THEORY-520**: the same programme's account of the interaction's
+- **[THEORY-520](THEORY-520.md)**: the same programme's account of the interaction's
   autonomy; this one supplies the reported test its promote_when asks for
   and does not meet it.
-- **CLAIM-528**: a parallel on description-relativity (its part 3) and a
+- **[CLAIM-528](../claims.d/CLAIM-528.md)**: a parallel on description-relativity (its part 3) and a
   contrast in definition; no edge, since the paper does not argue about
   interventions' reach.
-- **LEAD-449**: the three roles are A4 §6's influence, enable and realize in
+- **[LEAD-449](../leads.d/LEAD-449.md)**: the three roles are A4 §6's influence, enable and realize in
   outline.
-- **THEORY-tmpzjlci**: Jurgens and Kirchhoff build on this paper and depart
+- **[THEORY-2574](THEORY-2574.md)**: Jurgens and Kirchhoff build on this paper and depart
   from its time condition.

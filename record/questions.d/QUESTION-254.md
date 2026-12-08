@@ -286,8 +286,8 @@ No status, title or warrant changes.
 ## Note of 2026-12-08: Hurley (1994), read
 
 This bearing is from Hurley's 1994 British Academy lecture "Unity and
-Objectivity" (LIT-tmpw84aa, read in full in NOTE-tmppd0h7, account
-THEORY-tmpu3q7j). It was read as a neighbour of her 2003 chapter LIT-3738,
+Objectivity" ([LIT-tmpw84aa](../literature.d/LIT-tmpw84aa.md), read in full in [NOTE-tmppd0h7](../notes.d/NOTE-tmppd0h7.md), account
+[THEORY-tmpu3q7j](../theory.d/THEORY-tmpu3q7j.md)). It was read as a neighbour of her 2003 chapter [LIT-3738](../literature.d/LIT-3738.md),
 which was named here and could not be fetched. It is not a reading of the
 chapter.
 
@@ -309,14 +309,14 @@ broadly functional terms" meeting "the relevant functional criteria (which
 remain to be specified!)". The lecture names the need for a criterion that
 is neither content nor anatomy. It offers none, so it does not answer the
 question. Whether the 2003 chapter supplies one, as dynamical organization
-or otherwise, is unread. THEORY-tmpu3q7j `bears_on` this question. No
+or otherwise, is unread. [THEORY-tmpu3q7j](../theory.d/THEORY-tmpu3q7j.md) `bears_on` this question. No
 status changes.
 
 ## Note of 2026-12-08: Godfrey-Smith (2020), review of Schechter, read
 
-Read as the neighbour of LIT-3741 (Godfrey-Smith 2021), which is
-Unfetched; the bearing is the review's (LIT-tmp0aew4, NOTE-tmpk5in0,
-THEORY-tmplzq1x), not the paper's. A parallel, no relation. The review
+Read as the neighbour of [LIT-3741](../literature.d/LIT-3741.md) (Godfrey-Smith 2021), which is
+Unfetched; the bearing is the review's ([LIT-tmp0aew4](../literature.d/LIT-tmp0aew4.md), [NOTE-tmpk5in0](../notes.d/NOTE-tmpk5in0.md),
+[THEORY-tmplzq1x](../theory.d/THEORY-tmplzq1x.md)), not the paper's. A parallel, no relation. The review
 lets the count of minds in one brain change with the information flow an
 experiment imposes, anatomy fixed: "If a mind is, roughly speaking, a
 pattern of activity, then it seems that it might come into being
@@ -329,9 +329,9 @@ pattern is "of the right kind". The question is unchanged.
 
 ## Note of 2026-12-08: Downey (2016), read
 
-Downey's PhD thesis, LIT-tmpdgpmu, Chapter Four read in NOTE-tmpglxer, as
-the neighbour of his 2017 paper LIT-3746 (Unfetched); the bearing is the
-thesis's, not the paper's. Account THEORY-tmp7o4p0, which now bears on
+Downey's PhD thesis, [LIT-tmpdgpmu](../literature.d/LIT-tmpdgpmu.md), Chapter Four read in [NOTE-tmpglxer](../notes.d/NOTE-tmpglxer.md), as
+the neighbour of his 2017 paper [LIT-3746](../literature.d/LIT-3746.md) (Unfetched); the bearing is the
+thesis's, not the paper's. Account [THEORY-tmp7o4p0](../theory.d/THEORY-tmp7o4p0.md), which now bears on
 this question. A contrast, and background for the organizational half.
 
 - **The perspectival-target problem, in a case.** Downey's verdict on
@@ -362,7 +362,7 @@ session).
 
 ## Note of 2026-12-08: Hurley and Noë (2003), read
 
-LIT-3754, read in full in NOTE-tmpuo5b0, account THEORY-tmp6io3w. A
+[LIT-3754](../literature.d/LIT-3754.md), read in full in [NOTE-tmpuo5b0](../notes.d/NOTE-tmpuo5b0.md), account [THEORY-tmp6io3w](../theory.d/THEORY-tmp6io3w.md). A
 parallel that qualifies. The grounding paragraph above allows a criterion
 to require "the counterfactual sensorimotor organization of the
 interpreting system"; this paper is a worked account of that kind, but
@@ -382,5 +382,5 @@ the grounding condition; read as a learned space of "sensorimotor
 possibilities" (p. 150), it does. That phrase parallels the candidate
 above, an organization of possibilities as well as actual states (A7 §8).
 Its evidence is report, and it gives no verdict on firms or language
-models. THEORY-tmp6io3w carries `bears_on` to this question. The question
+models. [THEORY-tmp6io3w](../theory.d/THEORY-tmp6io3w.md) carries `bears_on` to this question. The question
 is unchanged.

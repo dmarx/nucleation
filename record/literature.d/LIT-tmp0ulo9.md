@@ -1,8 +1,8 @@
 ---
 status: Deferred
 status_note: >-
-  Registered 2026-12-08 as a work Downey's thesis (LIT-tmpdgpmu) relies on,
-  read at second hand only (ADR-114); no copy was sought.
+  Registered 2026-12-08 as a work Downey's thesis ([LIT-tmpdgpmu](LIT-tmpdgpmu.md)) relies on,
+  read at second hand only ([ADR-114](../decisions.d/ADR-114.md)); no copy was sought.
 title: 'Subcortical transfer of higher order information: More illusory than real?'
 version: 1
 history:
@@ -25,7 +25,7 @@ keywords: ['split-brain', 'interhemispheric transfer', 'cross-cueing']
 implementations: []
 summary: >-
   Alan Kingstone and Michael Gazzaniga (1995), Neuropsychology 9(3),
-  321-328. Not read. Downey's thesis (LIT-tmpdgpmu, NOTE-tmpglxer) cites
+  321-328. Not read. Downey's thesis ([LIT-tmpdgpmu](LIT-tmpdgpmu.md), [NOTE-tmpglxer](../notes.d/NOTE-tmpglxer.md)) cites
   it for a split-brain patient who, shown "ten" to one hemisphere and
   "o'clock" to the other, drew a clock at ten o'clock by letting each
   hemisphere control the hand in turn, and quotes the authors that "the
@@ -43,5 +43,5 @@ Alan Kingstone and Michael Gazzaniga (1995), Neuropsychology 9(3), 321-328.
 
 ## Standing in the record
 
-Deferred. Registered because NOTE-tmpglxer relies on it at second hand,
-through Downey's thesis (LIT-tmpdgpmu).
+Deferred. Registered because [NOTE-tmpglxer](../notes.d/NOTE-tmpglxer.md) relies on it at second hand,
+through Downey's thesis ([LIT-tmpdgpmu](LIT-tmpdgpmu.md)).

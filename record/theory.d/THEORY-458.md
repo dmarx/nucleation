@@ -192,7 +192,7 @@ What it does not do:
 ## Note of 2026-12-08: Hurley (2008), read
 
 Consistent background, no relation. Hurley's shared circuits model
-(LIT-3757, read in NOTE-tmp0bcji) uses the same comparator of efference
+([LIT-3757](../literature.d/LIT-3757.md), read in [NOTE-tmp0bcji](../notes.d/NOTE-tmp0bcji.md)) uses the same comparator of efference
 copy against feedback for its layer 2, which gives resources "to
 distinguish the self's activity from environmental events" (p. 13), and
 cites Frith's account of schizophrenic self-monitoring for it (n. 14). It

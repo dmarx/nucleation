@@ -1,8 +1,8 @@
 ---
 status: Deferred
 status_note: >-
-  Registered 2026-12-08 as a work Downey's thesis (LIT-tmpdgpmu) relies on,
-  read at second hand only (ADR-114); no copy was sought.
+  Registered 2026-12-08 as a work Downey's thesis ([LIT-tmpdgpmu](LIT-tmpdgpmu.md)) relies on,
+  read at second hand only ([ADR-114](../decisions.d/ADR-114.md)); no copy was sought.
 title: 'Mental Duality in the Anatomically Intact Cerebrum'
 version: 1
 history:
@@ -31,8 +31,8 @@ implementations: []
 summary: >-
   Joseph Bogen (1990), a chapter in Colwyn Trevarthen (ed.), Brain
   Circuits and Functions of the Mind: Essays in Honor of Roger W. Sperry
-  (Cambridge University Press). Not read. Downey's thesis (LIT-tmpdgpmu,
-  NOTE-tmpglxer) draws most of its split-brain cross-cueing cases from it
+  (Cambridge University Press). Not read. Downey's thesis ([LIT-tmpdgpmu](LIT-tmpdgpmu.md),
+  [NOTE-tmpglxer](../notes.d/NOTE-tmpglxer.md)) draws most of its split-brain cross-cueing cases from it
   (patients N.G., R.M., L.B. and C.C., pp. 219-220 as Downey cites them),
   and quotes Bogen that patients "only rarely if ever [meet] one
   another" (p. 220).
@@ -48,5 +48,5 @@ Joseph Bogen (1990), in Trevarthen (ed.), Brain Circuits and Functions of the Mi
 
 ## Standing in the record
 
-Deferred. Registered because NOTE-tmpglxer relies on it at second hand,
-through Downey's thesis (LIT-tmpdgpmu).
+Deferred. Registered because [NOTE-tmpglxer](../notes.d/NOTE-tmpglxer.md) relies on it at second hand,
+through Downey's thesis ([LIT-tmpdgpmu](LIT-tmpdgpmu.md)).

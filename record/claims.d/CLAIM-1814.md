@@ -67,7 +67,7 @@ The wording is A's; adopting it is the owner's call.
 
 ## Note of 2026-12-08: Werner and Hardt (2026), read
 
-LIT-3726 (NOTE-tmpljsb7, THEORY-tmpyddfn). A parallel, not evidence: the
+[LIT-3726](../literature.d/LIT-3726.md) ([NOTE-tmpljsb7](../notes.d/NOTE-tmpljsb7.md), [THEORY-tmpyddfn](../theory.d/THEORY-tmpyddfn.md)). A parallel, not evidence: the
 authors hold that "institutionalizing the pursuit of
 problem-solution/opportunity specification within collective realizations
 allows for a more organized form of chance" (p. 15), and that without it

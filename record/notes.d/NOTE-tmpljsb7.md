@@ -183,42 +183,42 @@ govern.
 ## Connections
 
 It builds on Petracca and Gallagher's economic cognitive institutions
-(2020; 2025, LIT-3744), reading "individual-institution coupling" as "an
+(2020; 2025, [LIT-3744](../literature.d/LIT-3744.md)), reading "individual-institution coupling" as "an
 identifiable set of everyday objects and institutionalized action
 scenarios" (p. 5), and on Varela's enactivism for affordances (p. 3). It
 cites Werner 2024 only in a list (p. 3); this is not the work that
-DISTINCTION-014's note of 2026-12-08 waits on.
+[DISTINCTION-014](../distinctions.d/DISTINCTION-014.md)'s note of 2026-12-08 waits on.
 
 ## Bearing on the record
 
-Its account is THEORY-tmpyddfn.
+Its account is [THEORY-tmpyddfn](../theory.d/THEORY-tmpyddfn.md).
 
-- **CLAIM-1961**: supports one pair, afforded and realizable. Opportunities
+- **[CLAIM-1961](../claims.d/CLAIM-1961.md)**: supports one pair, afforded and realizable. Opportunities
   afforded to a collective are not fixed by who may realize them (p. 11),
   and the paper adds a set between them, the specifiable: what a member
-  may turn into a problem-solution pair (pp. 12, 14). THEORY-tmpyddfn
-  `corroborates` the claim for that pair; ARG-tmp6gpme says why and how
+  may turn into a problem-solution pair (pp. 12, 14). [THEORY-tmpyddfn](../theory.d/THEORY-tmpyddfn.md)
+  `corroborates` the claim for that pair; [ARG-tmp6gpme](../arguments.d/ARG-tmp6gpme.md) says why and how
   far. Nothing on salience or authorization.
-- **CLAIM-1173**: qualifies. For opportunities, regulation governs access
+- **[CLAIM-1173](../claims.d/CLAIM-1173.md)**: qualifies. For opportunities, regulation governs access
   to possibility (who may specify), and the paper denies that it reaches
-  the possibility itself (p. 14). ARG-tmp7pg0u holds the judgement.
-- **LEAD-335**, item 3 (the adjacent possible): the paper partly answers
+  the possibility itself (p. 14). [ARG-tmp7pg0u](../arguments.d/ARG-tmp7pg0u.md) holds the judgement.
+- **[LEAD-335](../leads.d/LEAD-335.md)**, item 3 (the adjacent possible): the paper partly answers
   it, as an account on which each group's opportunities depend on its
   realizations (p. 16).
-- **QUESTION-264**: background, partial. Nothing on significance; the t–1
+- **[QUESTION-264](../questions.d/QUESTION-264.md)**: background, partial. Nothing on significance; the t–1
   loop (p. 14) is a parallel on persistence.
-- **QUESTION-562**: a parallel. Exclusion from the capability to specify
+- **[QUESTION-562](../questions.d/QUESTION-562.md)**: a parallel. Exclusion from the capability to specify
   (pp. 14–15) and the dependence of opportunity domains on realizations
   (p. 16) are routes by which governing allocation reaches what a
   collective can recognize. No criterion, no restoration or transmission
   test.
-- **CLAIM-1132** and **CLAIM-1814**: parallels, noted on each.
-- **TERM-092** (inquiry frontier) and **CLAIM-1177** (an ecology of
+- **[CLAIM-1132](../claims.d/CLAIM-1132.md)** and **[CLAIM-1814](../claims.d/CLAIM-1814.md)**: parallels, noted on each.
+- **[TERM-092](../terms.d/TERM-092.md)** (inquiry frontier) and **[CLAIM-1177](../claims.d/CLAIM-1177.md)** (an ecology of
   inquiry): looser parallels, named here only: "knowable unknowns"
   (p. 17) beside formulable questions, and the hypothesis that indirect
   institutionalization sustains collective innovation (p. 14) beside
   maintained inquiry capacities.
-- **THEORY-tmpx84ix**, **THEORY-tmpl0jzg**: neighbours. The first is a
+- **[THEORY-2572](../theory.d/THEORY-2572.md)**, **[THEORY-2568](../theory.d/THEORY-2568.md)**: neighbours. The first is a
   source of the paper's social affordances; the second is not cited.
 - **The exchange's description** ("institutions as structures determining
   the possibilities for action") overstates the paper, which puts the

@@ -1,6 +1,6 @@
 ---
 status: Deferred
-status_note: 'Registered 2026-12-08 from the reading of Petersson (2017), NOTE-tmpsi67d, which quotes it; not read, quoted at second hand. Copy: Open (green): HAL, https://hal.science/ijn_00778372/document (repository), as OpenAlex lists it.'
+status_note: 'Registered 2026-12-08 from the reading of Petersson (2017), [NOTE-tmpsi67d](../notes.d/NOTE-tmpsi67d.md), which quotes it; not read, quoted at second hand. Copy: Open (green): HAL, https://hal.science/ijn_00778372/document (repository), as OpenAlex lists it.'
 title: 'Framing Joint Action'
 version: 1
 history:
@@ -25,7 +25,7 @@ keywords: ['joint action', 'team reasoning', 'framing', 'shared intention']
 implementations: []
 summary: >-
   Élisabeth Pacherie (2011), Review of Philosophy and Psychology 2(2), 173-192. Petersson quotes it (pp. 186-187) for the regress argument that adopting a frame cannot be a matter of rational choice: the meta-level game of which question to ask has the same payoff matrix as the original Prisoner's Dilemma (Petersson, Review of Philosophy and Psychology 8, 2017, §6, p. 215). Unverified until read. It bears on the reading of Petersson (2017),
-  LIT-3727, through NOTE-tmpsi67d.
+  [LIT-3727](LIT-3727.md), through [NOTE-tmpsi67d](../notes.d/NOTE-tmpsi67d.md).
 ---
 
 # LIT-tmph1eid: Framing Joint Action

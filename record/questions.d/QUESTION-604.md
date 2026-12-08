@@ -57,8 +57,8 @@ revision. That is the identification problem [LEAD-448](../leads.d/LEAD-448.md) 
 
 ## Note of 2026-12-08: Browne (2018), read
 
-A parallel and a worked case. Browne (2018), LIT-3747, read in
-NOTE-tmpyw718 (THEORY-tmp0s0hn, which now `bears_on` this question),
+A parallel and a worked case. Browne (2018), [LIT-3747](../literature.d/LIT-3747.md), read in
+[NOTE-tmpyw718](../notes.d/NOTE-tmpyw718.md) ([THEORY-tmp0s0hn](../theory.d/THEORY-tmp0s0hn.md), which now `bears_on` this question),
 splits team reasoning into "an agency transformation from an individual
 agent to a team (or group) agent" and a preference transformation, the
 member adopting "the team's preferences as her own" (p. 189). Her second
@@ -73,8 +73,8 @@ apart, so the test in the gap note above is not met or answered there.
 ## Note of 2026-12-08: Petersson (2017), read
 
 An answer for the case of team reasoning, and a correction to this
-question's wording. Petersson (2017), LIT-3727, read in full in
-NOTE-tmpsi67d (THEORY-tmptyr9z, which `bears_on` this question), holds
+question's wording. Petersson (2017), [LIT-3727](../literature.d/LIT-3727.md), read in full in
+[NOTE-tmpsi67d](../notes.d/NOTE-tmpsi67d.md) ([THEORY-tmptyr9z](../theory.d/THEORY-tmptyr9z.md), which `bears_on` this question), holds
 that adopting the group's perspective transforms agency when it changes the
 subject of intention: "Switching from I-perspective to we-perspective is a
 genuine agency transformation: it constitutes a change of the subject of
@@ -102,13 +102,13 @@ part in A,A, and my part in B,B given that you do your part in B,B" (§4,
 p. 209), so only profile selection secures A,A. And he holds that the
 adoption is not chosen: "it is a brute fact that some situations prompt the
 shift of frames that constitutes an agency transformation, rather than a
-matter of rational choice" (§6, p. 215). THEORY-1605 (Salice and Miyazono)
+matter of rational choice" (§6, p. 215). [THEORY-1605](../theory.d/THEORY-1605.md) (Salice and Miyazono)
 draws the line elsewhere, between adopting the perspective and
 self-transformation into a member.
 
 ## Note of 2026-12-08: Hurley (2003), read
 
-A parallel, on the agency side. LIT-3763 (NOTE-tmp9nzcv; THEORY-tmp5btet)
+A parallel, on the agency side. [LIT-3763](../literature.d/LIT-3763.md) ([NOTE-tmp9nzcv](../notes.d/NOTE-tmp9nzcv.md); [THEORY-tmp5btet](../theory.d/THEORY-tmp5btet.md))
 holds that "Persons can and often do participate in different units, and
 so face the question of which unit they should participate in" (p. 165),
 and that acting "as part of a group rather than as an individual" can be
@@ -117,5 +117,5 @@ rational while the source of evaluation stays the individual's:
 that account the change is in the unit whose options are evaluated, not
 in what the agent wants. Unlike Petersson above, Hurley treats which unit
 operates as a question for rationality, which theory "has yet to
-endogenize" (p. 165). Relation: THEORY-tmp5btet `bears_on`. No status
+endogenize" (p. 165). Relation: [THEORY-tmp5btet](../theory.d/THEORY-tmp5btet.md) `bears_on`. No status
 change.

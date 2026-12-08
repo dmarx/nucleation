@@ -43,10 +43,10 @@ summary: >-
 ## Contribution
 
 A direct objection to Bratman's thesis, in *Shared and Institutional
-Agency* (2022, LIT-3386), that institutional agency is continuous with
+Agency* (2022, [LIT-3386](../literature.d/LIT-3386.md)), that institutional agency is continuous with
 individual and shared planning agency, and a sketch of a rival built from
-Ritchie's structuralism about groups (Ritchie 2013, LIT-479) and Tuomela's
-we-mode (Tuomela 2013, LIT-tmptdr78, among others). What is new: separating
+Ritchie's structuralism about groups (Ritchie 2013, [LIT-479](../literature.d/LIT-479.md)) and Tuomela's
+we-mode (Tuomela 2013, [LIT-3807](../literature.d/LIT-3807.md), among others). What is new: separating
 the reasons for taking on a role from the reasons that follow from taking
 it on, which is offered as dissolving Bratman's "alienated participants";
 and requiring common knowledge only of operative members.
@@ -83,9 +83,9 @@ sharing a plan or caring about the outcome.
    "Bratman assumes exactly what he wants to prove".
 3. **Common knowledge.** §2.1 (p. 4): "he does not tell us what 'common
    knowledge' is", though n. 3 notes it "figures always as a necessary
-   condition". The quoted Bratman is Shared Agency (2014, LIT-488),
+   condition". The quoted Bratman is Shared Agency (2014, [LIT-488](../literature.d/LIT-488.md)),
    through this paper.
-4. **Shared policy.** §2.2 (p. 11), quoting Bratman (2022: 45, LIT-3386):
+4. **Shared policy.** §2.2 (p. 11), quoting Bratman (2022: 45, [LIT-3386](../literature.d/LIT-3386.md)):
    "Our shared policy in favor of our conforming to R involves my
    policy/general intention in favor of our conformity to R." GG's reply:
    "R is not the shared policy (which turns out to be prior to the
@@ -129,7 +129,7 @@ sharing a plan or caring about the outcome.
     a trial, for instance, need not be the same as the intention of Louise
     (the court registrar) to swear in the jury", yet their acting within
     their roles amounts to "the jury trial".
-13. **Operative members.** pp. 18-19, after Tuomela (2013, LIT-tmptdr78):
+13. **Operative members.** pp. 18-19, after Tuomela (2013, [LIT-3807](../literature.d/LIT-3807.md)):
     "only operative members need to know what they are doing (and with
     whom) based on the corresponding group reason."
 14. **Th3** (§3.3, p. 19): "Institutional actions consist in collective
@@ -169,16 +169,16 @@ sharing a plan or caring about the outcome.
 
 ## Connections
 
-Answers Bratman (2022, LIT-3386), whose account the record holds unread
-as THEORY-2340. Builds on Tuomela (we-mode, group reasons, operative
-members), Ritchie (2013, LIT-479) on groups as instantiated structures,
+Answers Bratman (2022, [LIT-3386](../literature.d/LIT-3386.md)), whose account the record holds unread
+as [THEORY-2340](../theory.d/THEORY-2340.md). Builds on Tuomela (we-mode, group reasons, operative
+members), Ritchie (2013, [LIT-479](../literature.d/LIT-479.md)) on groups as instantiated structures,
 and the author's earlier chapter on institutional groups (2020, a mention,
 not registered). Shapiro's "massively shared agency" and Ludwig's
 institutional agency are cited in passing (n. 1, n. 12).
 
 ## Bearing on the record
 
-- **CLAIM-030** (Active): a qualification. Parallel on the negative half:
+- **[CLAIM-030](../claims.d/CLAIM-030.md)** (Active): a qualification. Parallel on the negative half:
   institutional action needs no shared intention among the members who
   perform it (p. 18) and no caring (p. 21), and is not an "agglomeration"
   of individual actions (p. 21). Contrast on the positive half: GG anchors
@@ -186,47 +186,47 @@ institutional agency are cited in passing (n. 1, n. 12).
   and in formally specified action-types (Th3), not in mechanisms that
   evolve apart from what members intend; nothing in the paper drifts. His
   "expectation" (p. 12, n. 10) is one member's prediction of others'
-  conformity, not CLAIM-030's aggregate. The support judgement is
-  ARG-tmpvne69.
-- **CLAIM-418** (Active): a parallel for its first part. A group ethos
+  conformity, not [CLAIM-030](../claims.d/CLAIM-030.md)'s aggregate. The support judgement is
+  [ARG-tmpvne69](../arguments.d/ARG-tmpvne69.md).
+- **[CLAIM-418](../claims.d/CLAIM-418.md)** (Active): a parallel for its first part. A group ethos
   gives no group action until members accept it and act in the we-mode
   (the Fency Club, p. 16); in institutions the role commitment does that
   work (Th2). For the second part, background: in the cases treated, the
   agent's boundary is the formal institutional boundary (p. 14), with
   operative and non-operative members inside it (pp. 18-19). The paper
   does not argue that the boundaries must coincide in general.
-- **QUESTION-260** (Open): a candidate partial answer under a third
+- **[QUESTION-260](../questions.d/QUESTION-260.md)** (Open): a candidate partial answer under a third
   criterion. A group ethos is constitutive of an institution's practical
   organization where members are committed by taking on formal roles to
   act on the group reasons it supplies, which then hold "authoritative
   character" in their deliberation (p. 21), whether or not they care
   (p. 17). The mark is normative, not historical and not self-productive.
-  It is stated under neither TERM-044 nor TERM-063. Institutional groups
+  It is stated under neither [TERM-044](../terms.d/TERM-044.md) nor [TERM-063](../terms.d/TERM-063.md). Institutional groups
   "are not phenomenological entities", but "this is no reason against
   thinking of them as genuine agents" (p. 15).
-- **THEORY-tmpxw75q** (Rust, precedent): a contrast. Rust's outlook is the
+- **[THEORY-2573](../theory.d/THEORY-2573.md)** (Rust, precedent): a contrast. Rust's outlook is the
   group's own where it binds present resolution by earlier attitudes;
   GG's ethos binds by present commitment through role-taking. By
   inference, not GG's statement, his criterion admits any formally
   organized group, including the for-profit corporations Rust excludes;
   GG's own examples are "an international organisation", "a political
   party", "a local county", "a philosophy department" (p. 20).
-- **THEORY-tmpkg428** (Lewis-Martin, operational closure): a contrast.
+- **[THEORY-2567](../theory.d/THEORY-2567.md)** (Lewis-Martin, operational closure): a contrast.
   GG individuates the group by formal structure and says nothing of
   closure or precariousness; the nearest is maintenance by design, the
   "mechanisms to ensure that people keep acting on their roles" (p. 17).
-- **THEORY-2340** (Bratman, as expected): this paper is the critique that
+- **[THEORY-2340](../theory.d/THEORY-2340.md)** (Bratman, as expected): this paper is the critique that
   account's "What it does not show" anticipates. It quotes Bratman (2022)
   on shared policies (2022: 45, at p. 11) and describes his "strategy of
   sufficiency" (p. 13). Second-hand quotations corroborate the expected account; they
-  are not a reading of LIT-3386.
-- **TERM-080**, sense 2 ("institutionally constituted intention"): Th1 is
+  are not a reading of [LIT-3386](../literature.d/LIT-3386.md).
+- **[TERM-080](../terms.d/TERM-080.md)**, sense 2 ("institutionally constituted intention"): Th1 is
   a rival filling, role holders' we-mode intentions instead of an
   authorized decision procedure.
-- **THEORY-625** (Searle): background. Roles carry "deontic powers" and
+- **[THEORY-625](../theory.d/THEORY-625.md)** (Searle): background. Roles carry "deontic powers" and
   group reasons bind without caring, close to Searle's desire-independent
   reasons; GG does not cite Searle.
-- **QUESTION-093** (Open): a contrast. GG offers none of its four
+- **[QUESTION-093](../questions.d/QUESTION-093.md)** (Open): a contrast. GG offers none of its four
   candidates; his criterion is formal structure plus commitment.
 
 ## Limitations
@@ -255,4 +255,4 @@ institutional agency are cited in passing (n. 1, n. 12).
 Whether a member who takes on a role and acts on it only for private
 reasons is acting in the we-mode, on GG's definitions; and whether the
 account survives an institution whose operative course departs from every
-role-description, which is where CLAIM-030 places the interesting cases.
+role-description, which is where [CLAIM-030](../claims.d/CLAIM-030.md) places the interesting cases.

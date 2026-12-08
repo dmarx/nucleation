@@ -33,7 +33,7 @@ defeated_if: >-
   which the account says they are not. Not defeated by a showing that some
   external factors are merely causal, which the paper concedes (p. 8).
 summary: >-
-  Gallagher (2013), LIT-3761, read in full in NOTE-tmp2ufur from the
+  Gallagher (2013), [LIT-3761](../literature.d/LIT-3761.md), read in full in [NOTE-tmp2ufur](../notes.d/NOTE-tmp2ufur.md) from the
   author's submitted version (manuscript pages). The paper's own hedge:
   mental institutions "are at least enabling conditions, and on the most
   liberal reading, constitutive" of cognition (p. 4). The sharp edge: a
@@ -49,7 +49,7 @@ summary: >-
 ## Source
 
 Gallagher (2013), "The socially extended mind", Cognitive Systems Research
-25-26, 4-12, LIT-3761, read in full in NOTE-tmp2ufur from the author's
+25-26, 4-12, [LIT-3761](../literature.d/LIT-3761.md), read in full in [NOTE-tmp2ufur](../notes.d/NOTE-tmp2ufur.md) from the author's
 submitted version in the University of Hertfordshire Research Archive.
 Pages are the manuscript's 1-16, not the journal's.
 
@@ -63,7 +63,7 @@ An argument in three steps, with no data of its own.
    from belief to all cognition; on an enactive conception cognition is
    problem solving, interpreting and judging.
 2. **Institutions do cognitive work.** Mental institutions, after
-   LIT-tmpfihkc, are institutions "without which such cognitive processes
+   [LIT-tmpfihkc](../literature.d/LIT-tmpfihkc.md), are institutions "without which such cognitive processes
    would no longer exist. They are at least enabling conditions, and on the
    most liberal reading, constitutive of those processes" (p. 4). In the
    legal examples, "When individuals like Alexis and the experts become
@@ -93,20 +93,20 @@ look for such a case.
   of evidence constitute a *legal* judgment; whether they constitute the
   judging, as a cognitive process, is not argued apart from that.
 - **It is not the trust account.** The paper draws no line between trust
-  and reliability; that is LIT-3745's later move (THEORY-tmpb8wwy).
+  and reliability; that is [LIT-3745](../literature.d/LIT-3745.md)'s later move ([THEORY-2565](THEORY-2565.md)).
 
 ## Connections
 
-- **QUESTION-259**, **QUESTION-264**: background and a parallel, in dated
+- **[QUESTION-259](../questions.d/QUESTION-259.md)**, **[QUESTION-264](../questions.d/QUESTION-264.md)**: background and a parallel, in dated
   notes there; no relation, since the paper offers no evidence on either.
-- **THEORY-582**: the paper grants the coupling-constitution point (p. 8)
+- **[THEORY-582](THEORY-582.md)**: the paper grants the coupling-constitution point (p. 8)
   and replies with a modal test, declining a theory of the cognitive
   (p. 12).
-- **THEORY-591**: a contrast; the paper rejects the mark of the mental as
+- **[THEORY-591](THEORY-591.md)**: a contrast; the paper rejects the mark of the mental as
   "not the right question" (p. 12). Not `rivals`: the paper argues on a
   different conception of cognition, not that brain-bound processes lack
   the marks.
-- **THEORY-1194**: the paper accepts its belief case and rejects its
+- **[THEORY-1194](THEORY-1194.md)**: the paper accepts its belief case and rejects its
   criteria as a test for cognition in general (p. 3).
-- **THEORY-tmpb8wwy** and **THEORY-tmpx84ix**: the same author's later
+- **[THEORY-2565](THEORY-2565.md)** and **[THEORY-2572](THEORY-2572.md)**: the same author's later
   accounts of cognitive institutions, which build on this one.

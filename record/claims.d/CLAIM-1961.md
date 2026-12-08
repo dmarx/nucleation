@@ -128,7 +128,7 @@ available/salient pair only. The claim's status is unchanged.
 
 ## Note of 2026-12-08: Werner and Hardt (2026), read
 
-LIT-3726, read in full in NOTE-tmpljsb7; its account is THEORY-tmpyddfn.
+[LIT-3726](../literature.d/LIT-3726.md), read in full in [NOTE-tmpljsb7](../notes.d/NOTE-tmpljsb7.md); its account is [THEORY-tmpyddfn](../theory.d/THEORY-tmpyddfn.md).
 Supports in part, for one pair, and adds a set. The paper separates what
 is afforded to a collective from what a member may realize: the rules for
 realizing a scenario "are not what constitutes that possibility as such"
@@ -144,14 +144,14 @@ settleable or is a fifth set is left open. Nothing on the significant or
 the authorized: evaluation is set aside (p. 8). One caution: on the
 paper's p. 16 a group's opportunities "are determined by what problems
 emerge in the domain of realization", which would make the afforded set
-partly depend on the realizable one for that group. THEORY-tmpyddfn
+partly depend on the realizable one for that group. [THEORY-tmpyddfn](../theory.d/THEORY-tmpyddfn.md)
 `corroborates` this claim for the afforded/realizable pair only
-(ARG-tmp6gpme). The claim's status is unchanged. The wording is the
+([ARG-tmp6gpme](../arguments.d/ARG-tmp6gpme.md)). The claim's status is unchanged. The wording is the
 reader's (Claude, in this session).
 
 ## Note of 2026-12-08: Segundo-Ortin (2022), read
 
-From NOTE-tmpjojae (LIT-3730), filed as THEORY-tmpt7tsp. **A parallel at the
+From [NOTE-tmpjojae](../notes.d/NOTE-tmpjojae.md) ([LIT-3730](../literature.d/LIT-3730.md)), filed as [THEORY-tmpt7tsp](../theory.d/THEORY-tmpt7tsp.md). **A parallel at the
 individual level, with a further set: the permitted. No edge.** The
 education of intention is learning "what affordances we are allowed to take
 advantage of" (p. 8), "what affordances are appropriate to seek and
@@ -159,7 +159,7 @@ actualize given the situation" (p. 8). That is a normative filter between
 the available and the salient: what one may seek, learned from others. It is
 the individual counterpart of this claim's authorized set, which is an
 organization's. Roles distribute it, constraining "what affordances can be
-utilized, by whom, and when" (Reed 1993, LIT-tmpf5sqp, quoted p. 4). The
+utilized, by whom, and when" (Reed 1993, [LIT-tmpf5sqp](../literature.d/LIT-tmpf5sqp.md), quoted p. 4). The
 paper's cases are of the available and not sought: office tables whose
 climbability is "equally present in all circumstances" (p. 8), and insects
 not perceived as food (pp. 4, 15). They are all at second hand, and all

@@ -293,7 +293,7 @@ A50 §5 adds a "dispositional basis" ([CLAIM-421](CLAIM-421.md)) beside realizat
 
 ## Note of 2026-12-08: Kirchhoff and Kiverstein (2020), read
 
-LIT-3729, read in NOTE-tmppdl5b, account THEORY-tmp5dt0o. A parallel. The
+[LIT-3729](../literature.d/LIT-3729.md), read in [NOTE-tmppdl5b](../notes.d/NOTE-tmppdl5b.md), account [THEORY-tmp5dt0o](../theory.d/THEORY-tmp5dt0o.md). A parallel. The
 paper's individual is shaped by the practices she takes part in: "The
 individual isn't already fully formed but what the individual says and
 does is profoundly shaped and transformed by the practices they take part
@@ -308,7 +308,7 @@ wording is the reader's (Claude, in this session).
 
 ## Note of 2026-12-08: Segundo-Ortin (2022), read
 
-From NOTE-tmpjojae (LIT-3730). **Background, on the side of the rival this
+From [NOTE-tmpjojae](../notes.d/NOTE-tmpjojae.md) ([LIT-3730](../literature.d/LIT-3730.md)). **Background, on the side of the rival this
 claim's status notes keep live; no relation.** The paper explains how
 members come to perceive and act by their community's norms through
 dispositions alone: "habit-based preferences and attention habits" (p. 15),

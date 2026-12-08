@@ -45,7 +45,7 @@ summary: >-
 ## Contribution
 
 The paper is the journal statement of the socially extended mind, built on
-the "mental institution" of Gallagher and Crisafi 2009 (LIT-tmpfihkc). It
+the "mental institution" of Gallagher and Crisafi 2009 ([LIT-tmpfihkc](../literature.d/LIT-tmpfihkc.md)). It
 argues that institutions and social practices can be enabling conditions
 and, on the most liberal reading, constituents of an individual's
 cognition. It answers the three standard objections to extended cognition
@@ -53,7 +53,7 @@ cognition. It answers the three standard objections to extended cognition
 mental) from an enactive conception of cognition, not a functionalist
 one, and proposes the idea as a tool for critical theory. It is an
 argument from examples and borrowed studies, with no data of its own. The
-later "cognitive institution" papers, LIT-3745 and LIT-3744, descend from
+later "cognitive institution" papers, [LIT-3745](../literature.d/LIT-3745.md) and [LIT-3744](../literature.d/LIT-3744.md), descend from
 it.
 
 ## Key insight
@@ -74,7 +74,7 @@ the judicial thing that it needs to be" (p. 9).
    in specific times and places" and "is activated in ways that extend our
    cognitive processes when we engage with them".
 2. **Parity criteria rejected for cognition in general** (p. 3): Clark's
-   three criteria (LIT-412) "seem not just too conservative, but
+   three criteria ([LIT-412](../literature.d/LIT-412.md)) "seem not just too conservative, but
    wrong-headed", because they generalize from belief and a mind
    "constituted by beliefs, desires, and other propositional attitudes".
    Institutional practices "may introduce greater stability than is
@@ -95,7 +95,7 @@ the judicial thing that it needs to be" (p. 9).
 5. **A legal judgment is what it is only in the system** (p. 6): an
    attorney's judgment "is what it is only in that system"; without the
    institution "the system's behavioural competence will drop", quoting
-   Clark and Chalmers (LIT-097).
+   Clark and Chalmers ([LIT-097](../literature.d/LIT-097.md)).
 6. **Made, inherited, and working from outside in** (pp. 6-7): "We create
    these institutions via our own (shared) mental processes, or we inherit
    them as products constituted in mental processes already accomplished
@@ -130,7 +130,7 @@ the judicial thing that it needs to be" (p. 9).
 12. **Participatory sense-making within institutions** (p. 7): interaction
     patterns "can acquire their own form of self-organisation", and
     participatory sense-making "is always shaped by super-individual norms
-    and institutional practices" (after LIT-571 and LIT-3732).
+    and institutional practices" (after [LIT-571](../literature.d/LIT-571.md) and [LIT-3732](../literature.d/LIT-3732.md)).
 13. **The critical turn** (pp. 13-14): institutional and technological
     practices "can allow us to see certain possibilities even as they blind
     us to others"; for critical theory, whether such processes have merely a
@@ -142,7 +142,7 @@ the judicial thing that it needs to be" (p. 9).
 - An enactive conception of cognition, as activity and not states or
   contents (pp. 6, 13). The replies to all three objections depend on it.
 - That the agent is "engaged in the right way" (pp. 4, 5, 10), glossed
-  only by Clark and Chalmers's (LIT-097) "two-way interaction, creating a
+  only by Clark and Chalmers's ([LIT-097](../literature.d/LIT-097.md)) "two-way interaction, creating a
   coupled system" (p. 3).
 - A modal test of constitution, with the cognition individuated by its
   institutional kind: a *legal* judgment (p. 9).
@@ -154,10 +154,10 @@ the judicial thing that it needs to be" (p. 9).
 - **Socially extended mind**: cognitive processes "constituted in various
   social practices that occur within social and cultural institutions"
   (p. 1).
-- **Mental institution** (from LIT-tmpfihkc): result 1. LIT-3745 and
-  LIT-3744 later call it a cognitive institution.
+- **Mental institution** (from [LIT-tmpfihkc](../literature.d/LIT-tmpfihkc.md)): result 1. [LIT-3745](../literature.d/LIT-3745.md) and
+  [LIT-3744](../literature.d/LIT-3744.md) later call it a cognitive institution.
 - **Contextual factor, enabling condition, constitutive process**: the
-  graded distinction Gallagher takes from LIT-3732 (p. 4, n. 1, where it is
+  graded distinction Gallagher takes from [LIT-3732](../literature.d/LIT-3732.md) (p. 4, n. 1, where it is
   cited as "Does social interaction constitute social cognition?").
 - **Lockean ownership**: a cognitive process is the agent's by "the work
   invested" (p. 10).
@@ -166,38 +166,38 @@ the judicial thing that it needs to be" (p. 9).
 
 ## Bearing on the record
 
-- **QUESTION-259**: background, part 1, no relation. Institutions are
+- **[QUESTION-259](../questions.d/QUESTION-259.md)**: background, part 1, no relation. Institutions are
   made "via our own (shared) mental processes" or inherited (p. 6), and
   judgments "contribute to the continued working of the system in the form
   of precedents" (p. 5): reproduction through use, described, not
   explained. On part 2 the paper only asks critical theory to "turn its
   critical reflective eye" on "the instituted practices of such
   reflections" (p. 13), a call, not conditions.
-- **QUESTION-264**: a parallel, no relation. The charity practice (p. 10)
+- **[QUESTION-264](../questions.d/QUESTION-264.md)**: a parallel, no relation. The charity practice (p. 10)
   is causal for donors and constitutive for staff, one practice placed
   differently for different parties; the paper gives no conditions for
   it and says the difference matters less than "the outcome" (p. 14).
-- **THEORY-tmpb8wwy**: background. In 2013 the automatic-endorsement
+- **[THEORY-2565](../theory.d/THEORY-2565.md)**: background. In 2013 the automatic-endorsement
   criterion is "suspect" (p. 3) and institutions may be "even more
   trustworthy or reliable, than biological memory" (p. 3), with no
   distinction between trust and reliability, which is the 2022 paper's
   central move.
-- **THEORY-tmpx84ix**: background, a contrast in emphasis. In 2013 the
+- **[THEORY-2572](../theory.d/THEORY-2572.md)**: background, a contrast in emphasis. In 2013 the
   rules and answer types are "stored in a system ... maintained in
   textual, technological, institutional procedures or cultural practices"
   (p. 5); the 2025 account places norms in practices and not in stored
   content.
-- **THEORY-582**: a reply that grants the point. Gallagher concedes "some
+- **[THEORY-582](../theory.d/THEORY-582.md)**: a reply that grants the point. Gallagher concedes "some
   factors are causal and not constitutive" (p. 8) and supplies a modal test
-  (p. 9), but declines the theory of the cognitive that THEORY-582 says the
+  (p. 9), but declines the theory of the cognitive that [THEORY-582](../theory.d/THEORY-582.md) says the
   argument needs (p. 12).
-- **THEORY-591**: a contrast. The mark of the mental "is just not the right
+- **[THEORY-591](../theory.d/THEORY-591.md)**: a contrast. The mark of the mental "is just not the right
   question" (p. 12), and cognition is not content carried by vehicles
   (p. 13).
-- **THEORY-1194**: qualifies its reach, not its argument: the criteria are
+- **[THEORY-1194](../theory.d/THEORY-1194.md)**: qualifies its reach, not its argument: the criteria are
   "wrong-headed" as a test for cognition in general (p. 3); the paper does
   not dispute them for belief.
-- **CLAIM-418**: a parallel. In the Alexis scenarios one judgment is
+- **[CLAIM-418](../claims.d/CLAIM-418.md)**: a parallel. In the Alexis scenarios one judgment is
   distributed across participants and institution, "where the
   distribution is different in each scenario" (p. 5).
 - No instruction for machine-learning practice.

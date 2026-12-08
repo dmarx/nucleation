@@ -40,8 +40,8 @@ defeated_if: >-
   imposes the distinction instead of finding it. Arguments that organisms
   are mechanisms do not bear on it unless they also give such a case.
 summary: >-
-  Nave (2022), PhD thesis, LIT-tmpzt7uk, skimmed in NOTE-tmpcmm5g as the
-  neighbour of her 2026 article LIT-3742, which was not reached. Against
+  Nave (2022), PhD thesis, [LIT-tmpzt7uk](../literature.d/LIT-tmpzt7uk.md), skimmed in [NOTE-tmpcmm5g](../notes.d/NOTE-tmpcmm5g.md) as the
+  neighbour of her 2026 article [LIT-3742](../literature.d/LIT-3742.md), which was not reached. Against
   the free energy framework and Ashby's homeostasis, and against the
   enactive definition of autonomy as closure of precarious processes (a
   robot and a swingball meet it, p. 278). The sharp edge: argued for cells
@@ -56,9 +56,9 @@ summary: >-
 ## Source
 
 Kathryn Nave (2022), *Every body's gotta eat*, PhD thesis, University of
-Edinburgh, LIT-tmpzt7uk, skimmed in NOTE-tmpcmm5g: the lay summary
+Edinburgh, [LIT-tmpzt7uk](../literature.d/LIT-tmpzt7uk.md), skimmed in [NOTE-tmpcmm5g](../notes.d/NOTE-tmpcmm5g.md): the lay summary
 "Control is not the goal" (pp. 9–17), §§4.3–4.4, 7.4–7.5, 9.2–9.3 and
-9.5.2, and the Conclusion. Read as the neighbour of Nave (2026), LIT-3742,
+9.5.2, and the Conclusion. Read as the neighbour of Nave (2026), [LIT-3742](../literature.d/LIT-3742.md),
 whose abstract names "a thermodynamically-grounded account of the
 purposive agency" as enactivism's task; the article itself was not read,
 so this account rests on the thesis.
@@ -97,18 +97,18 @@ for step 2 as the kind of case that could have gone the other way.
   agents. Nave says only that precarious constraint "could, in principle,
   be instantiated at all different scales" (p. 321), and leaves the social
   scale to be checked (p. 316). Using it to classify perspectives, as
-  QUESTION-260 asks, is the record's step.
-- It does not show that LIT-566's definition fails. Its counterexample is
-  aimed at Di Paolo, Buhrmann and Barandiaran (2017), LIT-tmpuyhhh; that it
-  reaches LIT-566 and its reading THEORY-071 is the filer's inference.
+  [QUESTION-260](../questions.d/QUESTION-260.md) asks, is the record's step.
+- It does not show that [LIT-566](../literature.d/LIT-566.md)'s definition fails. Its counterexample is
+  aimed at Di Paolo, Buhrmann and Barandiaran (2017), [LIT-3808](../literature.d/LIT-3808.md); that it
+  reaches [LIT-566](../literature.d/LIT-566.md) and its reading [THEORY-071](THEORY-071.md) is the filer's inference.
 - Nothing here is a result of the 2026 article, whose argument about
   method (modellers' aims fix signal and noise) the thesis does not make.
 
 ## Relations
 
-`bears_on` QUESTION-260: a third criterion of agency beside TERM-044 and
-TERM-063, and a candidate test for when a perspective is constitutive of
+`bears_on` [QUESTION-260](../questions.d/QUESTION-260.md): a third criterion of agency beside [TERM-044](../terms.d/TERM-044.md) and
+[TERM-063](../terms.d/TERM-063.md), and a candidate test for when a perspective is constitutive of
 an agent (see the note of 2026-12-08 there). It extends the Weber and
-Varela line of THEORY-666 without `extends`, since it rejects that line's
-reading as closure of processes; no `rivals` is written to THEORY-071, as
+Varela line of [THEORY-666](THEORY-666.md) without `extends`, since it rejects that line's
+reading as closure of processes; no `rivals` is written to [THEORY-071](THEORY-071.md), as
 the conflict is inferred, not stated by Nave.

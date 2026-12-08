@@ -1,8 +1,8 @@
 ---
 status: Deferred
 status_note: >-
-  Registered 2026-12-08 as a work quoted at second hand in NOTE-tmpk5in0
-  (Godfrey-Smith's review of it, LIT-tmp0aew4); not read. A whole
+  Registered 2026-12-08 as a work quoted at second hand in [NOTE-tmpk5in0](../notes.d/NOTE-tmpk5in0.md)
+  (Godfrey-Smith's review of it, [LIT-tmp0aew4](LIT-tmp0aew4.md)); not read. A whole
   in-copyright book; no open copy was looked for beyond the review.
 title: "Self-Consciousness and 'Split' Brains: The Minds' I"
 version: 1
@@ -33,7 +33,7 @@ implementations: []
 summary: >-
   Elizabeth Schechter (2018), Self-Consciousness and 'Split' Brains: The
   Minds' I, Oxford University Press. Unread; known here only from
-  Godfrey-Smith's review (LIT-tmp0aew4, NOTE-tmpk5in0), which says it
+  Godfrey-Smith's review ([LIT-tmp0aew4](LIT-tmp0aew4.md), [NOTE-tmpk5in0](../notes.d/NOTE-tmpk5in0.md)), which says it
   defends "a 'two subjects' view: within the body of a split-brain patient,
   in at least some cases, two experiencing subjects exist", combined with
   "the claim that a split-brain patient is just one person". Unverified
@@ -51,5 +51,5 @@ Elizabeth Schechter (2018), Oxford University Press.
 
 ## Standing in the record
 
-Deferred: quoted at second hand in NOTE-tmpk5in0. Unread, it grounds
+Deferred: quoted at second hand in [NOTE-tmpk5in0](../notes.d/NOTE-tmpk5in0.md). Unread, it grounds
 nothing.

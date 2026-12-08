@@ -76,14 +76,14 @@ it.
 
 ## Note of 2026-12-08: Moles Velázquez (2007), read
 
-A contrast. Moles Velázquez's Warwick thesis, LIT-tmpb7ejk, was skimmed
-in NOTE-tmpskl5o as a neighbour of Hurley 2004, and its account is
-THEORY-tmpj2cj0. It answers influence that bypasses judgement with a
+A contrast. Moles Velázquez's Warwick thesis, [LIT-tmpb7ejk](../literature.d/LIT-tmpb7ejk.md), was skimmed
+in [NOTE-tmpskl5o](../notes.d/NOTE-tmpskl5o.md) as a neighbour of Hurley 2004, and its account is
+[THEORY-tmpj2cj0](../theory.d/THEORY-tmpj2cj0.md). It answers influence that bypasses judgement with a
 defence that is not a load intervention at the moment of decision. It
 controls exposure before contamination occurs, delegated to "democratic and
 public procedures" (p. 80): "Controlling exposure to the serious sources of
 biasing might be a necessary condition for autonomy" (p. 81). Hurley's
-counter-speech, as Moles quotes it (Hurley 2006, LIT-tmppyzr2, pp. 322-3,
+counter-speech, as Moles quotes it (Hurley 2006, [LIT-tmppyzr2](../literature.d/LIT-tmppyzr2.md), pp. 322-3,
 at p. 204), informs people that their behaviour is "subject to such
 direct, automatic [...] influences". Neither restores time or capacity
 when the person decides. Moles's reason for exposure control is still

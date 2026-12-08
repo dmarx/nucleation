@@ -40,7 +40,7 @@ source:
 bears_on:
 - QUESTION-605
 summary: >-
-  Hurley (2008), LIT-3757, read in NOTE-tmp0bcji from the whole published
+  Hurley (2008), [LIT-3757](../literature.d/LIT-3757.md), read in [NOTE-tmp0bcji](../notes.d/NOTE-tmp0bcji.md) from the whole published
   BBS treatment on a commentator's faculty page. The shared circuits model,
   in five layers from comparator control to simulated input, offered to
   answer "how possibly?" rather than "how actually?" (p. 3). The sharp edge:
@@ -57,8 +57,8 @@ summary: >-
 
 Susan Hurley (2008), "The shared circuits model (SCM): How control,
 mirroring, and simulation can enable imitation, deliberation, and
-mindreading", Behavioral and Brain Sciences 31(1), 1-22, LIT-3757, read in
-NOTE-tmp0bcji. The target article was read in full; the commentaries were
+mindreading", Behavioral and Brain Sciences 31(1), 1-22, [LIT-3757](../literature.d/LIT-3757.md), read in
+[NOTE-tmp0bcji](../notes.d/NOTE-tmp0bcji.md). The target article was read in full; the commentaries were
 not, and of Kiverstein and Clark's response only its abstract and R1.
 Pages are the journal's.
 
@@ -110,10 +110,10 @@ listed layer by layer (pp. 13-19); none is tested in the paper.
 
 ## Connections
 
-- **QUESTION-605** (`bears_on`): evidence that qualifies it. A worked case
+- **[QUESTION-605](../questions.d/QUESTION-605.md)** (`bears_on`): evidence that qualifies it. A worked case
   of the constitutive reading, and a split answer on the developmental one;
-  see NOTE-tmp0bcji.
-- **THEORY-458**: consistent; layer 2 is the comparator of Frith's account
+  see [NOTE-tmp0bcji](../notes.d/NOTE-tmp0bcji.md).
+- **[THEORY-458](THEORY-458.md)**: consistent; layer 2 is the comparator of Frith's account
   (n. 14).
-- **QUESTION-608**, **CLAIM-424**, **LIT-571**: a parallel, a contrast and
+- **[QUESTION-608](../questions.d/QUESTION-608.md)**, **[CLAIM-424](../claims.d/CLAIM-424.md)**, **[LIT-571](../literature.d/LIT-571.md)**: a parallel, a contrast and
   a contrast, in dated notes on each; no relation.

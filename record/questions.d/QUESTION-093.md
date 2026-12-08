@@ -149,7 +149,7 @@ Evidence on one side of the question. [LIT-3789](../literature.d/LIT-3789.md) ([
 
 ## Note of 2026-12-08: Hurley (2003), read
 
-Background. LIT-3763 (NOTE-tmp9nzcv) treats units of agency as forming at
+Background. [LIT-3763](../literature.d/LIT-3763.md) ([NOTE-tmp9nzcv](../notes.d/NOTE-tmp9nzcv.md)) treats units of agency as forming at
 several levels, "persons-at-times" within a person and "collective agents
 as composed of persons" (p. 164), and offers slime mold, whose cells
 "coalesce into a single larger organism" by "simple local rules"

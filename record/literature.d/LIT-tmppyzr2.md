@@ -1,11 +1,11 @@
 ---
 status: Deferred
 status_note: >-
-    Registered 2026-12-08 because NOTE-tmpskl5o quotes it at second hand,
-    through Moles Velázquez's thesis (LIT-tmpb7ejk) (ADR-114). Not read,
+    Registered 2026-12-08 because [NOTE-tmpskl5o](../notes.d/NOTE-tmpskl5o.md) quotes it at second hand,
+    through Moles Velázquez's thesis ([LIT-tmpb7ejk](LIT-tmpb7ejk.md)) ([ADR-114](../decisions.d/ADR-114.md)). Not read,
     and no lawful copy was sought. A .doc said to be a draft of it is on a
     personal site (unstable.nl). The site's parent pages return 404, so no
-    course or author could be shown to host it (ADR-074), and it was not
+    course or author could be shown to host it ([ADR-074](../decisions.d/ADR-074.md)), and it was not
     fetched.
 title: 'Bypassing Conscious Control: Media Violence, Unconscious Imitation, and Freedom of Speech'
 version: 1
@@ -38,7 +38,7 @@ implementations: []
 summary: >-
   Susan Hurley (2006), a chapter in Pockett, Banks and Gallagher (eds.),
   Does Consciousness Cause Behavior? (MIT Press). Known here only through
-  the passages Moles Velázquez's thesis (LIT-tmpb7ejk) quotes from it. One,
+  the passages Moles Velázquez's thesis ([LIT-tmpb7ejk](LIT-tmpb7ejk.md)) quotes from it. One,
   on counter-speech, says it helps "if the additional speech provides
   people with scientific evidence that their behaviour is actually subject
   to such direct, automatic [...] influences [...] so that they can take
@@ -47,7 +47,7 @@ summary: >-
   in the face of these discoveries, we need to begin to link questions
   about how we make up our minds with questions about how our minds are
   made up" (p. 327, as Moles quotes it, p. 5). Its relation to Hurley's
-  2004 article on the same theme (LIT-3751) has not been checked.
+  2004 article on the same theme ([LIT-3751](LIT-3751.md)) has not been checked.
 ---
 
 # LIT-tmppyzr2: Bypassing Conscious Control: Media Violence, Unconscious Imitation, and Freedom of Speech
@@ -57,11 +57,11 @@ Susan Hurley (2006), in S. Pockett, W. Banks and S. Gallagher (eds.),
 
 ## Key takeaways
 
-- Not read. Quoted at second hand in NOTE-tmpskl5o, through Moles
+- Not read. Quoted at second hand in [NOTE-tmpskl5o](../notes.d/NOTE-tmpskl5o.md), through Moles
   Velázquez (2007).
 
 ## Standing in the record
 
-Deferred. It carries the theme of LIT-3751 (Hurley 2004), whose text was
+Deferred. It carries the theme of [LIT-3751](LIT-3751.md) (Hurley 2004), whose text was
 not reached. A reading should first establish whether it restates the 2004
 article's argument.

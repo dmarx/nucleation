@@ -29,7 +29,7 @@ grounds:
 bears_on:
 - QUESTION-607
 summary: >-
-  Kirchhoff and Kiverstein (2020), LIT-3729, read in NOTE-tmppdl5b: the
+  Kirchhoff and Kiverstein (2020), [LIT-3729](../literature.d/LIT-3729.md), read in [NOTE-tmppdl5b](../notes.d/NOTE-tmppdl5b.md): the
   constitutive basis of a dynamical process "will include ultimate causes
   among its constituent causes" (p. 8), and offline experience is
   "indirectly constitutively dependent on a history of coupling" (p. 10).
@@ -37,8 +37,8 @@ summary: >-
   as "historical processes can be constitutive of present mental
   phenomena, rather than merely their antecedent causes". Filed as a
   counter, on the authors' behalf, so that the support judgement on it has
-  a conclusion to address: ARG-tmp3f2v5 (Rejected) holds that the
-  paper's twin case does not show it. Whether it holds is QUESTION-607's.
+  a conclusion to address: [ARG-tmp3f2v5](../arguments.d/ARG-tmp3f2v5.md) (Rejected) holds that the
+  paper's twin case does not show it. Whether it holds is [QUESTION-607](../questions.d/QUESTION-607.md)'s.
   The wording is the assistant's (Claude, in this session).
 ---
 
@@ -62,8 +62,8 @@ exchange "Susan Hurley Themes" raised it in the general form, for "present
 mental phenomena".
 
 The record holds it as a counter: put forward on the authors' behalf, not
-the record's position. CLAIM-528 divides realization into production over
-time and constitution at a time, and QUESTION-607 asks whether a history
+the record's position. [CLAIM-528](CLAIM-528.md) divides realization into production over
+time and constitution at a time, and [QUESTION-607](../questions.d/QUESTION-607.md) asks whether a history
 can constitute and what would show it.
 
 ## What it does not say
@@ -72,13 +72,13 @@ can constitute and what would show it.
   cause (p. 8).
 - **That history makes a difference beyond its present trace.** That is
   what an argument for the claim would need to show, and what
-  ARG-tmp3f2v5 finds the twin case does not.
+  [ARG-tmp3f2v5](../arguments.d/ARG-tmp3f2v5.md) finds the twin case does not.
 - **That all conscious experience is so constituted.** The paper argues
   for one structure, phenomenal attunement (p. 2).
 
 ## Note of 2026-12-08: De Jaegher, Di Paolo and Gallagher (2010), read
 
-LIT-3732, read in full in NOTE-tmpbletg. **A contrast, from the programme
+[LIT-3732](../literature.d/LIT-3732.md), read in full in [NOTE-tmpbletg](../notes.d/NOTE-tmpbletg.md). **A contrast, from the programme
 the claim's authors build on; no relation.** De Jaegher, Di Paolo and
 Gallagher's role scheme puts historical necessity under enabling, not
 constitution: an enabling condition is "necessary (either contemporaneously

@@ -23,13 +23,13 @@ line:
 - distributed-agency
 summary: >-
   A support judgement made when Kirchhoff and Kiverstein (2020) was read in
-  full (NOTE-tmppdl5b). Rejected: the twins are neural duplicates, so they
+  full ([NOTE-tmppdl5b](../notes.d/NOTE-tmppdl5b.md)). Rejected: the twins are neural duplicates, so they
   share P∗, the present neural trace of their histories, and differ only in
   their present environment. The case can show, at most, dependence on
   present coupling; it cannot tell a history from its present trace. The
-  conclusion's standing lives in CLAIM-tmps0njr, in the authors' voice, and
+  conclusion's standing lives in [CLAIM-tmps0njr](../claims.d/CLAIM-tmps0njr.md), in the authors' voice, and
   the question whether a history can constitute rather than produce is
-  QUESTION-607, Open; the rejection leaves both untouched. The wording is
+  [QUESTION-607](../questions.d/QUESTION-607.md), Open; the rejection leaves both untouched. The wording is
   the assistant's (Claude, in this session).
 ---
 
@@ -48,8 +48,8 @@ for the case of phenomenal attunement to follow from the diachronic
 constitution of phenomenal attunement" (p. 9), and "So even when
 attempting to identify the minimally sufficient constitutive basis for
 certain kinds of conscious experience, one cannot simply separate the
-individual from her history" (p. 11). Premise: THEORY-tmp5dt0o, the
-record's reading of the paper. Conclusion: CLAIM-tmps0njr.
+individual from her history" (p. 11). Premise: [THEORY-tmp5dt0o](../theory.d/THEORY-tmp5dt0o.md), the
+record's reading of the paper. Conclusion: [CLAIM-tmps0njr](../claims.d/CLAIM-tmps0njr.md).
 
 ## Critical questions
 
@@ -80,5 +80,5 @@ record's reading of the paper. Conclusion: CLAIM-tmps0njr.
 
 The inference fails on the first two questions. What the case does carry,
 if its stipulation is granted, is wide dependence of attunement on present
-coupling, which THEORY-tmp5dt0o records. The wording is the assistant's
+coupling, which [THEORY-tmp5dt0o](../theory.d/THEORY-tmp5dt0o.md) records. The wording is the assistant's
 (Claude, in this session).

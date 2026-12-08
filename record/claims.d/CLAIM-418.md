@@ -310,8 +310,8 @@ That is argued from examples. No change to the claim.
 ## Note of 2026-12-08: García-Godínez (2024), read
 
 A parallel for part 1; background for part 2; no relation.
-García-Godínez (2024), LIT-3736, read in full in NOTE-tmpibl46, his
-account THEORY-tmp7rpxu. A group's ethos gives no group action until
+García-Godínez (2024), [LIT-3736](../literature.d/LIT-3736.md), read in full in [NOTE-tmpibl46](../notes.d/NOTE-tmpibl46.md), his
+account [THEORY-tmp7rpxu](../theory.d/THEORY-tmp7rpxu.md). A group's ethos gives no group action until
 members accept it and act for the group's reason, in Tuomela's we-mode
 (the Fency Club, p. 16); in institutions it is the commitment incurred by
 taking on a formal role that does this (p. 17). So an ethos, the paper's
@@ -327,24 +327,24 @@ tell against this part. No change to the claim.
 
 ## Note of 2026-12-08: Nave (2022), read
 
-From Nave's 2022 PhD thesis LIT-tmpzt7uk, skimmed in NOTE-tmpcmm5g as the neighbour of Nave (2026), LIT-3742, which was not reached; the bearing is the thesis's. **Background, consistent with part 1.** On Nave's criterion (THEORY-tmpjuyyt) a system has purposes of its own only when its structure is rebuilt by the activity it enables; a perspective reproduced without its constraints depending for their existence on one system's activity would not be an agent. Nave says nothing of perspectives, and leaves open whether constraints at the social scale can meet the criterion (p. 316), which is the claim's own open point. No relation is written: the thesis is not evidence about perspectives. No change to the claim.
+From Nave's 2022 PhD thesis [LIT-tmpzt7uk](../literature.d/LIT-tmpzt7uk.md), skimmed in [NOTE-tmpcmm5g](../notes.d/NOTE-tmpcmm5g.md) as the neighbour of Nave (2026), [LIT-3742](../literature.d/LIT-3742.md), which was not reached; the bearing is the thesis's. **Background, consistent with part 1.** On Nave's criterion ([THEORY-tmpjuyyt](../theory.d/THEORY-tmpjuyyt.md)) a system has purposes of its own only when its structure is rebuilt by the activity it enables; a perspective reproduced without its constraints depending for their existence on one system's activity would not be an agent. Nave says nothing of perspectives, and leaves open whether constraints at the social scale can meet the criterion (p. 316), which is the claim's own open point. No relation is written: the thesis is not evidence about perspectives. No change to the claim.
 
 ## Note of 2026-12-08: Petersson (2017), read
 
-Supports one half and qualifies the other. Petersson (2017), LIT-3727, read
-in NOTE-tmpsi67d, separates "the bearer of the attitude" from "the subject of
+Supports one half and qualifies the other. Petersson (2017), [LIT-3727](../literature.d/LIT-3727.md), read
+in [NOTE-tmpsi67d](../notes.d/NOTE-tmpsi67d.md), separates "the bearer of the attitude" from "the subject of
 intention" (§5, p. 212) and holds that "there is no contradiction in
 assuming that an intention in the head of an individual can be held from her
 group's perspective" (§5, p. 213): a perspectival boundary that does not
-coincide with the individual who bears it. THEORY-tmptyr9z `corroborates`
+coincide with the individual who bears it. [THEORY-tmptyr9z](../theory.d/THEORY-tmptyr9z.md) `corroborates`
 this claim for that half. On the same account, adopting the perspective "is
 a genuine agency transformation" (§6, p. 214), of the subject of intention,
 not of the ontological subject; it makes no new agent, but it does change
-the agency. ARG-tmpef1w6 weighs how far the case carries.
+the agency. [ARG-tmpef1w6](../arguments.d/ARG-tmpef1w6.md) weighs how far the case carries.
 
 ## Note of 2026-12-08: Hurley (2003), read
 
-Background and a parallel, not support. LIT-3763 (NOTE-tmp9nzcv) says
+Background and a parallel, not support. [LIT-3763](../literature.d/LIT-3763.md) ([NOTE-tmp9nzcv](../notes.d/NOTE-tmp9nzcv.md)) says
 nothing of perspectives. Its nearest points are that units of agency "can
 overlap" and that persons "participate in different units" (p. 165), and
 that the unit of agency need not be the source of evaluation: "collective
@@ -353,12 +353,12 @@ boundaries that need not coincide. ChatGPT (A2 of the exchange "Susan
 Hurley Themes") suggested the work sharpens this claim by showing rational
 participation without a collective agent; it does not show that, since
 Hurley grounds participation in "a collective agent, of which I am merely
-a part" (p. 165). ARG-tmp55hs1 rejects that inference. No relation; no
+a part" (p. 165). [ARG-tmp55hs1](../arguments.d/ARG-tmp55hs1.md) rejects that inference. No relation; no
 status change.
 
 ## Note of 2026-12-08: Gallagher (2013), read
 
-LIT-3761, read in NOTE-tmp2ufur (account THEORY-tmpy34d4). **A parallel, no
+[LIT-3761](../literature.d/LIT-3761.md), read in [NOTE-tmp2ufur](../notes.d/NOTE-tmp2ufur.md) (account [THEORY-tmpy34d4](../theory.d/THEORY-tmpy34d4.md)). **A parallel, no
 relation.** In Gallagher's legal scenarios one judgment runs across a lay
 judge, experts and the institution's rules: "There is a distribution
 across a number of participants – including the experts, where the

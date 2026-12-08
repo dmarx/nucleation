@@ -1,9 +1,9 @@
 ---
 status: Deferred
 status_note: >-
-  Registered 2026-12-08 from the reading of LIT-3728, as its closest
-  neighbour (ADR-114); not read. Its p. 594 is quoted at second hand by
-  Schwenkenbecher 2024 (LIT-tmpjpcih). No open copy found on 2026-12-08:
+  Registered 2026-12-08 from the reading of [LIT-3728](LIT-3728.md), as its closest
+  neighbour ([ADR-114](../decisions.d/ADR-114.md)); not read. Its p. 594 is quoted at second hand by
+  Schwenkenbecher 2024 ([LIT-tmpjpcih](LIT-tmpjpcih.md)). No open copy found on 2026-12-08:
   the publisher's page (tandfonline.com, paywalled) was not fetched;
   OpenAlex and Semantic Scholar list it closed; the University of
   Bristol's Pure record
@@ -33,14 +33,14 @@ keywords: ['social heuristics', 'mirror heuristic', 'units of activity', 'mind r
 implementations: []
 summary: >-
   Susan Hurley (2005), Philosophical Psychology 18(5), 585-612. The
-  journal-article companion of LIT-3728, on the mirror heuristic and units
-  of activity, as Hurley's Shared Circuits Model (LIT-3757, section I.C)
+  journal-article companion of [LIT-3728](LIT-3728.md), on the mirror heuristic and units
+  of activity, as Hurley's Shared Circuits Model ([LIT-3757](LIT-3757.md), section I.C)
   cites it for mind-reading's advantage over behaviour prediction in
-  cooperation. Schwenkenbecher 2024 (LIT-tmpjpcih)
+  cooperation. Schwenkenbecher 2024 ([LIT-tmpjpcih](LIT-tmpjpcih.md))
   quotes p. 594: "Participating in collective activity rather than acting
   as an individual can be instrumentally rational, by reference to the ends
   of a component of the relevant collective." Unverified until read. It
-  bears on QUESTION-603 and beside LIT-3757.
+  bears on [QUESTION-603](../questions.d/QUESTION-603.md) and beside [LIT-3757](LIT-3757.md).
 ---
 
 # LIT-tmp0ji7l: Social heuristics that make us smarter
@@ -53,8 +53,8 @@ Susan Hurley (2005), Philosophical Psychology 18(5), 585-612.
 
 ## Standing in the record
 
-Deferred. The closest neighbour of LIT-3728, whose chapter was not reached;
+Deferred. The closest neighbour of [LIT-3728](LIT-3728.md), whose chapter was not reached;
 reading it would stand in for that chapter's second and third claims (unit
-formation, and mind-reading as needed for it). It bears on QUESTION-603, and
-sits beside the Shared Circuits Model, LIT-3757, which cites it for the
+formation, and mind-reading as needed for it). It bears on [QUESTION-603](../questions.d/QUESTION-603.md), and
+sits beside the Shared Circuits Model, [LIT-3757](LIT-3757.md), which cites it for the
 mirror heuristic.

@@ -1,6 +1,6 @@
 ---
 status: Deferred
-status_note: 'Registered 2026-12-08 from the reading of Petersson (2017), NOTE-tmpsi67d, which quotes it; not read, quoted at second hand. OpenAlex lists no open copy.'
+status_note: 'Registered 2026-12-08 from the reading of Petersson (2017), [NOTE-tmpsi67d](../notes.d/NOTE-tmpsi67d.md), which quotes it; not read, quoted at second hand. OpenAlex lists no open copy.'
 title: 'Interactive team reasoning: A contribution to the theory of co-operation'
 version: 1
 history:
@@ -25,7 +25,7 @@ keywords: ['team reasoning', 'co-operation', 'Hi-Lo', 'agency transformation']
 implementations: []
 summary: >-
   Michael Bacharach (1999), Research in Economics 53(2), 117-147. Petersson quotes it (p. 135) for the difference between the team benefactor's question, what should I do to further the group interest given others' likely choices, and the team reasoner's "what should we do?", read as "a question about the selection of a profile" (Petersson, Review of Philosophy and Psychology 8, 2017, §4, p. 207). Bacharach's own text is unverified until read. It bears on the reading of Petersson (2017),
-  LIT-3727, through NOTE-tmpsi67d.
+  [LIT-3727](LIT-3727.md), through [NOTE-tmpsi67d](../notes.d/NOTE-tmpsi67d.md).
 ---
 
 # LIT-tmpmr6fi: Interactive team reasoning: A contribution to the theory of co-operation

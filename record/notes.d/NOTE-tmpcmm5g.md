@@ -35,7 +35,7 @@ summary: >-
   goals of its own only when its structure is unstable and rebuilt by the
   activity it enables, which closure of constraints read thermodynamically
   captures and closure of precarious processes does not. Read as the
-  neighbour of LIT-3742, for its account of purposive agency, not its
+  neighbour of [LIT-3742](../literature.d/LIT-3742.md), for its account of purposive agency, not its
   argument about method. Its edge: the line between stable and precarious
   parts is not given a timescale, and no test is offered above the cell.
 ---
@@ -70,7 +70,7 @@ a system something at stake. "Control is the means, not the goal" (p. 16).
   purpose a matter of degree or of the observer's interest is rejected for
   failing that aim (p. 135), though Nave also argues against it on its own
   terms (p. 210).
-- Moreno and Mossio's closure of constraints (LIT-536) is taken as the
+- Moreno and Mossio's closure of constraints ([LIT-536](../literature.d/LIT-536.md)) is taken as the
   right theory of biological organization.
 - Agency begins with purposes of one's own; Hurley-style continuity of
   capacities runs upward from there (pp. 322–323).
@@ -106,10 +106,10 @@ a system something at stake. "Control is the means, not the goal" (p. 16).
 - **R8. Closure of precarious processes is too weak** (§9.2, p. 278). A
   robot hitting a swingball is "a precarious and operationally closed
   network of processes"; with adaptive control of its stroke it "starts to
-  look like it meets" Di Paolo, Buhrmann and Barandiaran's (2017, LIT-tmpuyhhh)
+  look like it meets" Di Paolo, Buhrmann and Barandiaran's (2017, [LIT-3808](../literature.d/LIT-3808.md))
   criteria for an agent. "I don't think we should accept this." The
   definition of precariousness at issue is Thompson and Di Paolo's (2014,
-  LIT-tmpcp93z), quoted on p. 277.
+  [LIT-3781](../literature.d/LIT-3781.md)), quoted on p. 277.
 - **R9. What the counterexample lacks** (p. 279). Neither process plays
   "any part in securing or regulating the energy supply that enables them",
   and both structures are "intrinsically stable"; hence closure of
@@ -131,7 +131,7 @@ a system something at stake. "Control is the means, not the goal" (p. 16).
 - **R13. On Hurley** (p. 324). "Hurley points to the requirement for a
   teleological context to ground normative attributions to a control
   hierarchy but does not supply an account of this teleology." The
-  shared circuits model (Hurley 2008, LIT-3757) is offered as a route from
+  shared circuits model (Hurley 2008, [LIT-3757](../literature.d/LIT-3757.md)) is offered as a route from
   motor control to social cognition (p. 323).
 - **R14. The free energy framework kept as an approximation** (p. 327).
   "when in doubt, avoiding surprisal may still help secure it", for
@@ -160,47 +160,47 @@ a system something at stake. "Control is the means, not the goal" (p. 16).
 
 ## Bearing on the record
 
-All from this thesis, not from the 2026 article LIT-3742, whose body was
+All from this thesis, not from the 2026 article [LIT-3742](../literature.d/LIT-3742.md), whose body was
 not read.
 
-- **LIT-566** (Barandiaran, Di Paolo and Rohde 2009): a contrast, close to
+- **[LIT-566](../literature.d/LIT-566.md)** (Barandiaran, Di Paolo and Rohde 2009): a contrast, close to
   an objection. R8–R9 aim at Di Paolo, Buhrmann and Barandiaran (2017)
   and the precariousness definition of Thompson and Di Paolo (2014). That
-  the robot and swingball also meet LIT-566's generative definition is this
+  the robot and swingball also meet [LIT-566](../literature.d/LIT-566.md)'s generative definition is this
   reader's inference: Nave does not name the 2009 paper here. Agreement
-  too: LIT-566 denies agency to systems optimizing an externally fixed
-  function, as R15 does. See THEORY-071, LIT-566's reading.
-- **CLAIM-418**: background, consistent with its first part. On Nave's
+  too: [LIT-566](../literature.d/LIT-566.md) denies agency to systems optimizing an externally fixed
+  function, as R15 does. See [THEORY-071](../theory.d/THEORY-071.md), [LIT-566](../literature.d/LIT-566.md)'s reading.
+- **[CLAIM-418](../claims.d/CLAIM-418.md)**: background, consistent with its first part. On Nave's
   criterion a perspective whose constraints are not rebuilt by its own
   activity would not be an agent. Nave says nothing of perspectives and
   leaves the social scale open (R11).
-- **CLAIM-424**: a parallel and a contrast. R12 puts switching between
+- **[CLAIM-424](../claims.d/CLAIM-424.md)**: a parallel and a contrast. R12 puts switching between
   organizations at the bacterial level, in service of a fixed ultimate
-  norm. That is CLAIM-025's regime-switching, not the revision of the
+  norm. That is [CLAIM-025](../claims.d/CLAIM-025.md)'s regime-switching, not the revision of the
   standards of evaluation the claim is about.
-- **QUESTION-260**: a third criterion of agency beside TERM-044 and
-  TERM-063, and a candidate test for constitution (R2): a perspective
+- **[QUESTION-260](../questions.d/QUESTION-260.md)**: a third criterion of agency beside [TERM-044](../terms.d/TERM-044.md) and
+  [TERM-063](../terms.d/TERM-063.md), and a candidate test for constitution (R2): a perspective
   would be constitutive of an agent when it is among the constraints the
   agent's activity rebuilds and on which that activity depends. Carrying
   the test to perspectives is the record's step; Nave states it for
   metabolic constraints. It parallels Lewis-Martin's test, noted there.
-- **THEORY-666** (Weber and Varela's natural purposes, LIT-1018): Nave
+- **[THEORY-666](../theory.d/THEORY-666.md)** (Weber and Varela's natural purposes, [LIT-1018](../literature.d/LIT-1018.md)): Nave
   endorses that turn (§7.4, pp. 204–206) and adds that self-production
   must be read as dependence of structure on activity, not as closure of
   processes.
-- **THEORY-628** (graded norms need adaptivity): a parallel; Nave reports
+- **[THEORY-628](../theory.d/THEORY-628.md)** (graded norms need adaptivity): a parallel; Nave reports
   Di Paolo's point that autopoiesis is binary (§7.5, p. 208).
-- **THEORY-220** (Bickhard, self-maintenance grounds function): a
+- **[THEORY-220](../theory.d/THEORY-220.md)** (Bickhard, self-maintenance grounds function): a
   parallel; Nave cites Bickhard (2008) for the under-developed energetics
   of autonomy (p. 277).
-- **THEORY-2220** and **THEORY-2221** (Mossio, Moreno and colleagues on
+- **[THEORY-2220](../theory.d/THEORY-2220.md)** and **[THEORY-2221](../theory.d/THEORY-2221.md)** (Mossio, Moreno and colleagues on
   closure and regulation as second-order control): the account R9 and R12
-  adopt. **THEORY-1251** reads closure of constraints as a principle
+  adopt. **[THEORY-1251](../theory.d/THEORY-1251.md)** reads closure of constraints as a principle
   posited a priori; Nave treats it as a finding about organisms.
-- **THEORY-073** (blanket placement is fixed by prior modelling): a
+- **[THEORY-073](../theory.d/THEORY-073.md)** (blanket placement is fixed by prior modelling): a
   parallel to R6, by a different route.
-- An analogy, with no edge: the abstract of LIT-3742, which says
-  modellers' own aims fix signal and noise, sits beside THEORY-073 too.
+- An analogy, with no edge: the abstract of [LIT-3742](../literature.d/LIT-3742.md), which says
+  modellers' own aims fix signal and noise, sits beside [THEORY-073](../theory.d/THEORY-073.md) too.
 
 ## Limitations
 
@@ -217,7 +217,7 @@ not read.
 5. An unstated condition: the line between "intrinsically stable" parts
    and precarious ones depends on timescale. The definition Nave quotes
    concedes "All material processes are precarious if we wait long enough"
-   (Thompson and Di Paolo 2014, LIT-tmpcp93z, quoted p. 277), and the
+   (Thompson and Di Paolo 2014, [LIT-3781](../literature.d/LIT-3781.md), quoted p. 277), and the
    thesis does not say what timescale fixes the line.
 6. R5 rejects gradualism partly because it makes purpose instrumental,
    which presupposes the realism in question.

@@ -152,10 +152,10 @@ no `rivals`. The wording is the reader's (Claude, in this session).
 
 ## Note of 2026-12-08: De Jaegher, Di Paolo and Gallagher (2010), read
 
-LIT-3732, read in full in NOTE-tmpbletg, account THEORY-tmp2w9og.
+[LIT-3732](../literature.d/LIT-3732.md), read in full in [NOTE-tmpbletg](../notes.d/NOTE-tmpbletg.md), account [THEORY-tmp2w9og](THEORY-tmp2w9og.md).
 **Supports by report; promote_when is not met.** The paper reports the
 shape of measurement promote_when asks for, from Auvray, Lenay and
-Stewart's perceptual-crossing experiment (2009, LIT-tmp52jl1, registered
+Stewart's perceptual-crossing experiment (2009, [LIT-tmp52jl1](../literature.d/LIT-tmp52jl1.md), registered
 Deferred, unread): "participants individually cannot tell the difference
 between touching the other's sensor and the other's shadow", individual
 strategies "function the same whether scanning sensors or shadows", and
@@ -164,7 +164,7 @@ differences in the stability of the coupling" (pp. 444-445). That is the
 same individuals succeeding depending on the dynamics of the encounter, but
 it is only reported here, with the figures (65.9% against 23% of clicks;
 52.2% against 15.2% of encounters) and no analysis of its own, so it is not
-the measurement itself; LIT-tmp52jl1 is the one to read before promote_when
+the measurement itself; [LIT-tmp52jl1](../literature.d/LIT-tmp52jl1.md) is the one to read before promote_when
 is judged. The refutation clause is not met. On Schönherr and Westra's
 sharpening (hold fixed the belief of interacting): in this design the
 belief is the same for sensor and shadow contacts, since participants are

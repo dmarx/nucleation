@@ -46,7 +46,7 @@ summary: >-
 ## Contribution
 
 A two-page open-peer commentary on Colman's target article
-(LIT-tmpoivqc). Hurley agrees with Colman on the limits of orthodox
+([LIT-tmpoivqc](../literature.d/LIT-tmpoivqc.md)). Hurley agrees with Colman on the limits of orthodox
 rational choice theory but puts their source in individualism, "which
 holds the unit of rational agency exogenously fixed at the individual"
 (p. 164). It separates the unit of agency from the source of evaluation,
@@ -111,13 +111,13 @@ her own preferences, can rationally act as part of a larger unit:
   participate in." Collective agency explains why some supposedly
   evidential cases (Newcomb's Problem, Quattrone and Tversky's voting
   result) appeal and others (the smoking gene) do not, citing Hurley 1989
-  (LIT-3734), 1991 and 1994.
-- **Forming units, nonlocal or local** (p. 165). Regan's procedure (LIT-tmps9xch) is
+  ([LIT-3734](../literature.d/LIT-3734.md)), 1991 and 1994.
+- **Forming units, nonlocal or local** (p. 165). Regan's procedure ([LIT-tmps9xch](../literature.d/LIT-tmps9xch.md)) is
   "nonlocal, in that cooperators must type-check the whole class of
   potential cooperators", which "could be prohibitive without central
   coordination"; the problem eases for groups preformed by "a common
   problem" (Bacharach 1999). Locally, slime mold coalesces by "simple
-  local rules", and Howard's Mirror Strategy (LIT-tmp0whgx) reads "Cooperate with any
+  local rules", and Howard's Mirror Strategy ([LIT-tmp0whgx](../literature.d/LIT-tmp0whgx.md)) reads "Cooperate with any
   others you encounter who act on this very same rule", so a group "may
   emerge from decentralized encounters".
 - **Mind-reading** (p. 165). "cooperation must be conditioned on the
@@ -125,7 +125,7 @@ her own preferences, can rationally act as part of a larger unit:
   others' mental processes, "Collective action would require mindreading,
   not just smart behavior-reading."
 
-**Colman's reply** (Response, section R8, in LIT-tmpoivqc's treatment).
+**Colman's reply** (Response, section R8, in [LIT-tmpoivqc](../literature.d/LIT-tmpoivqc.md)'s treatment).
 He grants "there is nothing sacrosanct about the individual as the unit of
 agency", but holds that "a collective agent representing or implementing
 the preferences of several individuals needs a method of aggregating their
@@ -153,48 +153,48 @@ that point.
 
 ## Bearing on the record
 
-- **QUESTION-603**, a partial answer to its first half: taking part is
+- **[QUESTION-603](../questions.d/QUESTION-603.md)**, a partial answer to its first half: taking part is
   rational when a collective agent one partly constitutes can produce
   results one prefers to any one could bring about alone, and one's
   individual act would interfere (p. 165). On its second half, the answer
   does turn on a collective unit of agency operating, though not on its
   having preferences of its own. The question's framing of that half
   comes from ChatGPT's A2, which misdescribes the work (see the LIT).
-- **QUESTION-604**, a parallel: acting "as part of a group rather than as
+- **[QUESTION-604](../questions.d/QUESTION-604.md)**, a parallel: acting "as part of a group rather than as
   an individual" changes the unit whose options are evaluated, with the
   evaluator's preferences fixed.
-- **QUESTION-260**, background: "how are units formed and selected?"
+- **[QUESTION-260](../questions.d/QUESTION-260.md)**, background: "how are units formed and selected?"
   (p. 165) is the agency-side form of its question, with candidate
   mechanisms and no criterion for when something is the agent's own.
-- **QUESTION-605**, background: it ties the formation of collective units
-  to mind-reading, the theme Hurley 2005 (LIT-3728) takes up.
-- **QUESTION-093**, background: persons-at-times and slime mold are cases
+- **[QUESTION-605](../questions.d/QUESTION-605.md)**, background: it ties the formation of collective units
+  to mind-reading, the theme Hurley 2005 ([LIT-3728](../literature.d/LIT-3728.md)) takes up.
+- **[QUESTION-093](../questions.d/QUESTION-093.md)**, background: persons-at-times and slime mold are cases
   of units of agency forming at other levels; no criterion is given.
-- **LEAD-448**, background: a candidate answer to test for what a
+- **[LEAD-448](../leads.d/LEAD-448.md)**, background: a candidate answer to test for what a
   collective agent explains, the evidential cases (p. 165), and the
   collective unit's own outcome set (p. 164).
-- **CLAIM-418**, background and a parallel, not support: units "can
+- **[CLAIM-418](../claims.d/CLAIM-418.md)**, background and a parallel, not support: units "can
   overlap" and persons "participate in different units"; the unit of
   agency and the source of evaluation are boundaries that need not
   coincide. ChatGPT's suggestion that the work sharpens the claim by
   showing rational participation without a collective agent does not hold
-  (ARG-tmp55hs1).
-- **CLAIM-030**, a parallel: a group "can behave irrationally as a unit"
+  ([ARG-tmp55hs1](../arguments.d/ARG-tmp55hs1.md)).
+- **[CLAIM-030](../claims.d/CLAIM-030.md)**, a parallel: a group "can behave irrationally as a unit"
   while its members are individually rational (p. 164). It speaks to the
   gap between levels, not to operative intention or the mechanisms that
   produce it, so it is no evidence for the claim as stated. Colman's
-  Arrow reply parallels the claim's grounds THEORY-127 and THEORY-725, for
+  Arrow reply parallels the claim's grounds [THEORY-127](../theory.d/THEORY-127.md) and [THEORY-725](../theory.d/THEORY-725.md), for
   preferences rather than judgments.
-- **LIT-1698 and THEORY-1630** (Sugden 2015), a parallel and an earlier
+- **[LIT-1698](../literature.d/LIT-1698.md) and [THEORY-1630](../theory.d/THEORY-1630.md)** (Sugden 2015), a parallel and an earlier
   precedent: Hurley departs from team preferences in 2003 as Sugden
   departs from Bacharach's team utility; her conditioning on others'
   methods parallels Sugden's reciprocal reason to believe. Her participant
   ranks outcomes by her own preferences; Sugden's aims at each member's
   benefit.
-- **CLAIM-491**, a contrast: the unit of agency extends while the self of
+- **[CLAIM-491](../claims.d/CLAIM-491.md)**, a contrast: the unit of agency extends while the self of
   evaluation stays the individual's, a case beside the claim's team
   reasoner and team benefactor.
-- **THEORY-2120 and THEORY-2123**, a parallel: Hi-Lo is the coordination
+- **[THEORY-2120](../theory.d/THEORY-2120.md) and [THEORY-2123](../theory.d/THEORY-2123.md)**, a parallel: Hi-Lo is the coordination
   problem focal points and team reasoning address.
 
 ## Limitations

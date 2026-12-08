@@ -40,7 +40,7 @@ summary: >-
 ## Contribution
 
 A dilemma against grounding team membership in individual instrumental
-rationality. It is aimed at Hurley (2005, LIT-3728) and generalized to any
+rationality. It is aimed at Hurley (2005, [LIT-3728](../literature.d/LIT-3728.md)) and generalized to any
 account of team reasoning that solves Sugden's "internal problem" by
 assurance. It models "becoming a team member" on Gauthier's "disposing
 oneself" to constrained maximization (fn 2, pp. 186-187).
@@ -51,7 +51,7 @@ oneself" to constrained maximization (fn 2, pp. 186-187).
    has been given of why a rational individual would become a team member.
    Thus, we are left with a gap between reasons for team members and
    reasons for individuals" (§3, p. 190). Browne identifies this with
-   Sugden's "external problem" (pp. 190-191; Sugden 2003, LIT-1782, quoted
+   Sugden's "external problem" (pp. 190-191; Sugden 2003, [LIT-1782](../literature.d/LIT-1782.md), quoted
    at p. 168 via Browne p. 190).
 2. **Two steps.** "In the first step, an individual will identify as a
    member of the team ... This involves an agency transformation from an
@@ -64,7 +64,7 @@ oneself" to constrained maximization (fn 2, pp. 186-187).
    rationality "can sometimes recommend adopting a particular unit of
    agency", on "the better consequences ... for an individual agent in
    particular" (§4, p. 191).
-4. **Hurley's conditions.** Browne quotes Hurley 2005: 203 (LIT-3728): "A
+4. **Hurley's conditions.** Browne quotes Hurley 2005: 203 ([LIT-3728](../literature.d/LIT-3728.md)): "A
    collective unit may thus be able to bring about an outcome that is
    better than any outcome the individual unit can bring about – better
    for that individual, inter alia". She reads it as two conditions:
@@ -93,7 +93,7 @@ oneself" to constrained maximization (fn 2, pp. 186-187).
 8. **Second objection: nothing uniquely teamish.** Given mind-reading,
    "this kind of reasoning is not uniquely available to team reasoners. It
    is, for example, also the kind of reasoning that is available to
-   Gauthier's constrained maximizers" (p. 196; Gauthier 1986, LIT-tmpgd2fp,
+   Gauthier's constrained maximizers" (p. 196; Gauthier 1986, [LIT-tmpgd2fp](../literature.d/LIT-tmpgd2fp.md),
    on translucency, quoted at p. 174 via Browne fn 7). "if team reasoning
    ends up relying on the same assumptions that would be needed to make it
    individually rational to coordinate ... team reasoning will fare no
@@ -142,7 +142,7 @@ oneself" to constrained maximization (fn 2, pp. 186-187).
 
 ## Bearing on the record
 
-- **QUESTION-603** (when taking part in a collective unit is rational for
+- **[QUESTION-603](../questions.d/QUESTION-603.md)** (when taking part in a collective unit is rational for
   a constituent). Direct: one answer to its second half, whether it is
   rational to take up membership. On the individual instrumental standard,
   Browne argues Hurley does not show it (pp. 193-197). The question's gap
@@ -151,39 +151,39 @@ oneself" to constrained maximization (fn 2, pp. 186-187).
   that team membership, a mode of reasoning, is not needed for the payoff
   advantages. Her divide (result 3) adds a third answer the question
   should allow: that the step is not rationally assessable at all.
-- **QUESTION-604** (when adopting a perspective transforms the unit of
+- **[QUESTION-604](../questions.d/QUESTION-604.md)** (when adopting a perspective transforms the unit of
   agency). A parallel and a worked case. Browne separates an agency
   transformation from a preference transformation (p. 189), and her second
   objection is that the transformation's effects are matched by a revised
   individual disposition (p. 196; fn 2). That is the identification
   problem the question names. She gives no test that tells them apart.
-- **LEAD-448** (a matched-outcome contrast for group agency). Supports its
+- **[LEAD-448](../leads.d/LEAD-448.md)** (a matched-outcome contrast for group agency). Supports its
   motivation and confirms its gap note: Browne's case is outcome-matching
   only, "the same results can be reached without invoking reasoning that
   is uniquely 'teamish'" (p. 197), with no intervention under which team
   reasoners and constrained maximizers diverge. Fn 3 suggests one: payoffs
   where the team's average-utility optimum and conditional cooperation
   prescribe differently.
-- **QUESTION-260** (when a perspective is constitutive of an agent).
+- **[QUESTION-260](../questions.d/QUESTION-260.md)** (when a perspective is constitutive of an agent).
   Background: the agency transformation is assumed (p. 189), not analysed.
-- **THEORY-1630** and **LIT-1698** (Sugden 2015). A contrast. Sugden's
+- **[THEORY-1630](../theory.d/THEORY-1630.md)** and **[LIT-1698](../literature.d/LIT-1698.md)** (Sugden 2015). A contrast. Sugden's
   schema binds only given reciprocal reason to believe the others endorse
   it, which is the assurance Browne's generalization says makes team
-  reasoning unnecessary (p. 197). THEORY-1630 holds that team reasoning
+  reasoning unnecessary (p. 197). [THEORY-1630](../theory.d/THEORY-1630.md) holds that team reasoning
   represents trust against social preferences; Browne's rival is
   Gauthier's dispositions, which it does not address. Browne does not
   discuss Sugden 2015.
-- **THEORY-1605** (group identification is two processes). A parallel:
+- **[THEORY-1605](../theory.d/THEORY-1605.md)** (group identification is two processes). A parallel:
   Salice and Miyazono split adopting the group's perspective from
   self-transformation into a member; Browne splits identification from
   preference adoption.
-- **CLAIM-030** (a whole's intention is not its members' expectation).
+- **[CLAIM-030](../claims.d/CLAIM-030.md)** (a whole's intention is not its members' expectation).
   No bearing as an objection, though the exchange set it against it. The
   claim is about an organized whole whose operative intention comes from
   systemic mechanisms; Browne's team choice is computed by each member
   from the team's payoffs (pp. 188-189), and her question is individual
-  rationality. ARG-tmpul9cd files the rejected route.
-- **CLAIM-418** (a perspective does not make an agent). Consistent with
+  rationality. [ARG-tmpul9cd](../arguments.d/ARG-tmpul9cd.md) files the rejected route.
+- **[CLAIM-418](../claims.d/CLAIM-418.md)** (a perspective does not make an agent). Consistent with
   Browne's framing; no relation.
 
 ## Limitations
@@ -202,7 +202,7 @@ oneself" to constrained maximization (fn 2, pp. 186-187).
   individual utility-maximization" (fn 2).
 - **Hurley is reconstructed at the key step** (p. 194), and the
   identification of a collective unit with team reasoning is stipulated
-  (p. 192). Whether Hurley 2005 (LIT-3728) holds the position is not
+  (p. 192). Whether Hurley 2005 ([LIT-3728](../literature.d/LIT-3728.md)) holds the position is not
   checked here.
 - **The Hi-Lo step is quick.** With assurance "best reply reasoning is
   sufficient" (p. 193) treats assurance about the other's mode of

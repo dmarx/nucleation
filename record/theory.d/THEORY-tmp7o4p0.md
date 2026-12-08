@@ -37,8 +37,8 @@ source:
 bears_on:
 - QUESTION-254
 summary: >-
-  Downey's PhD thesis (2016), LIT-tmpdgpmu, Chapter Four read in full in
-  NOTE-tmpglxer, as the neighbour of his 2017 paper LIT-3746, which was
+  Downey's PhD thesis (2016), [LIT-tmpdgpmu](../literature.d/LIT-tmpdgpmu.md), Chapter Four read in full in
+  [NOTE-tmpglxer](../notes.d/NOTE-tmpglxer.md), as the neighbour of his 2017 paper [LIT-3746](../literature.d/LIT-3746.md), which was
   not reached. Taking Hurley's possibility argument to an empirical
   hypothesis, the experiment becomes "a second (temporary) split-brain
   procedure" (p. 143). The sharp edge: the cues' constitutive role is
@@ -49,15 +49,15 @@ summary: >-
 
 # THEORY-tmp7o4p0: Split-brain patients learn to unify perception through body and world
 
-Downey (2016), LIT-tmpdgpmu, Chapter Four; very probably the draft of
-Downey (2017), LIT-3746.
+Downey (2016), [LIT-tmpdgpmu](../literature.d/LIT-tmpdgpmu.md), Chapter Four; very probably the draft of
+Downey (2017), [LIT-3746](../literature.d/LIT-3746.md).
 
 ## The account
 
 After callosotomy the hemispheres can no longer pass information
 directly. Patients compensate by cross-cueing: one hemisphere cues the
 other through movement, touch, speech or the environment (p. 128). At
-first this is deliberate, which on Hurley's criteria (LIT-3739, pp.
+first this is deliberate, which on Hurley's criteria ([LIT-3739](../literature.d/LIT-3739.md), pp.
 192-193, as Downey quotes them on p. 130) marks "two separate centres of
 consciousness ... engaged in co-operation". With practice it becomes
 automatic and sub-personal, staged by Dreyfus's novice-to-mastery scheme

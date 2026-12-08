@@ -1,7 +1,7 @@
 ---
 status: Deferred
 status_note: >-
-  Registered 2026-12-08 as the later work to read in place of LIT-3735,
+  Registered 2026-12-08 as the later work to read in place of [LIT-3735](LIT-3735.md),
   whose full text was not reached; not read. OpenAlex lists it closed;
   the Ghent repository's PDF (biblio.ugent.be/publication/8566642) is
   "UGent only".
@@ -41,10 +41,10 @@ summary: >-
   Dingmar van Eck (2019), Studies in History and Philosophy of Science
   Part A 73, 44-53, doi:10.1016/j.shpsa.2018.05.013. By its abstract, it
   applies the "No De-Coupling" (NDC) theory of constitutive relevance
-  (Baumgartner and Casini's, LIT-1939; THEORY-1294) to two case studies
+  (Baumgartner and Casini's, [LIT-1939](LIT-1939.md); [THEORY-1294](../theory.d/THEORY-1294.md)) to two case studies
   of eye movements in cognitive mechanisms, and argues that NDC "fares
   better than the MM account on both theoretical and empirical grounds".
-  Unread. It is the first author's later position after LIT-3735, which
+  Unread. It is the first author's later position after [LIT-3735](LIT-3735.md), which
   extended mutual manipulability with fat-handedness.
 ---
 <!-- inactive-ok-file: THEORY-1294 — Proposed; named as the account the work applies -->
@@ -61,9 +61,9 @@ Dingmar van Eck (2019). Studies in History and Philosophy of Science Part A 73, 
 
 ## Standing in the record
 
-Deferred. It is the work to read for what LIT-3735's line of argument
+Deferred. It is the work to read for what [LIT-3735](LIT-3735.md)'s line of argument
 became: the abstract says NDC "has been advanced as a framework
 theoretically superior to the mutual manipulability (MM) account" and
 "has not yet been applied to detailed case studies". It bears, unread, on
-THEORY-1294 and on THEORY-tmpdl02r's claim that the extension of
+[THEORY-1294](../theory.d/THEORY-1294.md) and on [THEORY-2566](../theory.d/THEORY-2566.md)'s claim that the extension of
 cognition cannot be settled experimentally.

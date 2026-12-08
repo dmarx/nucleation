@@ -122,7 +122,7 @@ the extended-mind model; the authors show they do not.
 
 ## Note of 2026-12-08: Gallagher (2013), read
 
-LIT-3761, read in NOTE-tmp2ufur from the author's submitted version, is the
+[LIT-3761](../literature.d/LIT-3761.md), read in [NOTE-tmp2ufur](../notes.d/NOTE-tmp2ufur.md) from the author's submitted version, is the
 paper this account's authors cite as the source of the socially extended
 mind. **Background: the trust distinction is absent there.** In 2013
 Gallagher calls Clark's automatic-endorsement criterion "suspect" and says

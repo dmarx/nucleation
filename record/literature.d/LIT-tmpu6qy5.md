@@ -1,6 +1,6 @@
 ---
 status: Deferred
-status_note: 'Registered 2026-12-08 from the reading of Petersson (2017), NOTE-tmpsi67d, which quotes it; not read, quoted at second hand. Copy: Open (green): HAL, https://hal.science/ijn_00094848/document (repository), as OpenAlex lists it; whether it is the whole book was not checked.'
+status_note: 'Registered 2026-12-08 from the reading of Petersson (2017), [NOTE-tmpsi67d](../notes.d/NOTE-tmpsi67d.md), which quotes it; not read, quoted at second hand. Copy: Open (green): HAL, https://hal.science/ijn_00094848/document (repository), as OpenAlex lists it; whether it is the whole book was not checked.'
 title: 'Perspectival Thought: A Plea for (Moderate) Relativism'
 version: 1
 history:
@@ -24,7 +24,7 @@ keywords: ['perspectival thought', 'moderate relativism', 'mode and content', 'c
 implementations: []
 summary: >-
   François Recanati (2007), Perspectival Thought: A Plea for (Moderate) Relativism, Oxford University Press. Petersson builds his account of the we-perspective on it (Petersson, Review of Philosophy and Psychology 8, 2017, §5): essential features of attitudes that belong to their mode, not their content, and a context of evaluation that can come apart from the context in which a state occurs; he quotes it (p. 141) on episodic memory. Unverified until read. It bears on the reading of Petersson (2017),
-  LIT-3727, through NOTE-tmpsi67d.
+  [LIT-3727](LIT-3727.md), through [NOTE-tmpsi67d](../notes.d/NOTE-tmpsi67d.md).
 ---
 
 # LIT-tmpu6qy5: Perspectival Thought: A Plea for (Moderate) Relativism

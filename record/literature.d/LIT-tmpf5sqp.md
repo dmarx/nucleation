@@ -1,7 +1,7 @@
 ---
 status: Deferred
 status_note: >-
-  Registered 2026-12-08 from NOTE-tmpjojae (second-hand quotation in a
+  Registered 2026-12-08 from [NOTE-tmpjojae](../notes.d/NOTE-tmpjojae.md) (second-hand quotation in a
   reading of the batch on the exchange "Susan Hurley Themes"); not read,
   because it is quoted at second hand in a reading and was not itself
   read. OpenAlex (W2902041771) lists no open copy; it lists the chapter in
@@ -44,8 +44,8 @@ implementations: []
 summary: >-
   Edward S. Reed (1993). The Intention to Use a Specific Affordance: A
   Conceptual Framework for Psychology. A book chapter; reissued 2014,
-  doi:10.4324/9781315807379-9. NOTE-tmpjojae quotes it at second hand, as
-  Segundo-Ortin (LIT-3730) quotes it: social roles "produce constraints on
+  doi:10.4324/9781315807379-9. [NOTE-tmpjojae](../notes.d/NOTE-tmpjojae.md) quotes it at second hand, as
+  Segundo-Ortin ([LIT-3730](LIT-3730.md)) quotes it: social roles "produce constraints on
   what affordances can be utilized, by whom, and when" (1993, p. 52,
   quoted p. 4), and the "field of promoted action", the affordances "to
   which an individual attends because of consistent encouragement from
@@ -63,8 +63,8 @@ Edward S. Reed (1993). The Intention to Use a Specific Affordance: A Conceptual 
 ## Standing in the record
 
 Deferred, because it is quoted at second hand in a reading and was not
-itself read. Unread, it grounds nothing. NOTE-tmpjojae quotes it, as
-Segundo-Ortin (LIT-3730) does, for social roles constraining "what
+itself read. Unread, it grounds nothing. [NOTE-tmpjojae](../notes.d/NOTE-tmpjojae.md) quotes it, as
+Segundo-Ortin ([LIT-3730](LIT-3730.md)) does, for social roles constraining "what
 affordances can be utilized, by whom, and when" (p. 52) and for the "field
-of promoted action" (p. 55), the mechanism by which LIT-3730's guided
+of promoted action" (p. 55), the mechanism by which [LIT-3730](LIT-3730.md)'s guided
 participation educates intention.

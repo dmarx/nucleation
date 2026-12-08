@@ -133,7 +133,7 @@ shown; the question is unchanged.
 
 ## Note of 2026-12-08: Werner and Hardt (2026), read
 
-LIT-3726, read in full in NOTE-tmpljsb7; its account is THEORY-tmpyddfn.
+[LIT-3726](../literature.d/LIT-3726.md), read in full in [NOTE-tmpljsb7](../notes.d/NOTE-tmpljsb7.md); its account is [THEORY-tmpyddfn](../theory.d/THEORY-tmpyddfn.md).
 Background, partial, with one parallel; no relation. The paper has
 nothing on what counts as meaningful: it makes "no claims about how
 individuals evaluate, rank, or trade off the scenarios" (p. 8). On the
@@ -147,7 +147,7 @@ session).
 
 ## Note of 2026-12-08: Kirchhoff and Kiverstein (2020), read
 
-LIT-3729, read in NOTE-tmppdl5b. A parallel, one case. Culture shock is a
+[LIT-3729](../literature.d/LIT-3729.md), read in [NOTE-tmppdl5b](../notes.d/NOTE-tmppdl5b.md). A parallel, one case. Culture shock is a
 divergence between the organization that formed what counts for a person
 and the one now operative: Eva's expectations, formed in Warsaw, "fail to
 align with the normative expectations regulative of people's activity in
@@ -160,7 +160,7 @@ in this session).
 
 ## Note of 2026-12-08: Petersson (2017), read
 
-Background. Petersson (2017), LIT-3727, read in NOTE-tmpsi67d, treats one
+Background. Petersson (2017), [LIT-3727](../literature.d/LIT-3727.md), read in [NOTE-tmpsi67d](../notes.d/NOTE-tmpsi67d.md), treats one
 agent's frame and leaves "causal, epistemic etc." conditions for team
 reasoning "to result in decisions and actions" open (§7, p. 216). The split
 between how the situation is framed and what makes it effective is a thin
@@ -169,7 +169,7 @@ nothing on persistence or authority.
 
 ## Note of 2026-12-08: Gallagher (2013), read
 
-From NOTE-tmp2ufur (LIT-3761); its account is THEORY-tmpy34d4. **A parallel,
+From [NOTE-tmp2ufur](../notes.d/NOTE-tmp2ufur.md) ([LIT-3761](../literature.d/LIT-3761.md)); its account is [THEORY-tmpy34d4](../theory.d/THEORY-tmpy34d4.md). **A parallel,
 no relation.** One institutional practice sits differently for different
 parties: a charity's way of presenting an identifiable victim "may play a
 causal role" in how donors decide, while, adopted by the charity, "this

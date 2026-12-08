@@ -22,15 +22,15 @@ line:
 - distributed-agency
 - organization-of-perspective
 summary: >-
-  A support judgement made when Hurley (2003) was read (NOTE-tmp9nzcv).
+  A support judgement made when Hurley (2003) was read ([NOTE-tmp9nzcv](../notes.d/NOTE-tmp9nzcv.md)).
   ChatGPT, at A2 of the exchange "Susan Hurley Themes", said the work holds
   that rational participation need not make the collective an agent, and
-  so "may help sharpen" CLAIM-418. The text says otherwise: participation
+  so "may help sharpen" [CLAIM-418](../claims.d/CLAIM-418.md). The text says otherwise: participation
   is rational because "a collective agent, of which I am merely a part, can
   produce results I prefer" (p. 165), and what a collective agent need not
   have is collective preferences. Rejected as an inference from this
-  work. CLAIM-418's own standing is unchanged and lives in that claim;
-  whether participation needs a collective agent is open in QUESTION-603.
+  work. [CLAIM-418](../claims.d/CLAIM-418.md)'s own standing is unchanged and lives in that claim;
+  whether participation needs a collective agent is open in [QUESTION-603](../questions.d/QUESTION-603.md).
   The wording is the assistant's (Claude, in this session).
 ---
 
@@ -38,9 +38,9 @@ summary: >-
 
 ## The inference
 
-CLAIM-418 holds that a perspective does not establish an agent and that
+[CLAIM-418](../claims.d/CLAIM-418.md) holds that a perspective does not establish an agent and that
 perspectival, agential and institutional boundaries need not coincide.
-The proposed route (A2 §5 of the exchange, as LIT-3763's summary recorded
+The proposed route (A2 §5 of the exchange, as [LIT-3763](../literature.d/LIT-3763.md)'s summary recorded
 it before the reading) was: Hurley shows that a person can rationally
 take part in a collective unit without the collective being an agent, so
 taking part, like sharing a perspective, does not settle where an agent's

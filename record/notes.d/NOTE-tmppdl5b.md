@@ -86,7 +86,7 @@ All argued; none measured.
 - **Hurley as starting point.** "The cognitive agent is what Susan Hurley
   called a dynamical singularity—one that forms out of a field of causal
   flows, some of which loop out into the world through cycles of
-  perception and action" (p. 2), citing Hurley (1998), LIT-3739; the
+  perception and action" (p. 2), citing Hurley (1998), [LIT-3739](../literature.d/LIT-3739.md); the
   conclusion: "conscious beings are extended dynamic singularities"
   (p. 12).
 - **The formal model.** "The experience of phenomenal attunement can be
@@ -96,7 +96,7 @@ All argued; none measured.
   Vancouver "> 0" (p. 12).
 - **The cases.** Eva Hoffman's emigration from Poland to Vancouver, from
   her memoir (as quoted in Wexler 2008), and the corporate intern of Slaby
-  (2016), LIT-3756 (pp. 3-4).
+  (2016), [LIT-3756](../literature.d/LIT-3756.md) (pp. 3-4).
 - **The Pac-Man intuition rejected.** Pac-Man "'eats' up such
   regularities" into an internal model and then "can rely on his
   internally encoded model of his world" (p. 6); "The Pac-Man intuition is
@@ -115,12 +115,12 @@ All argued; none measured.
   causes and constituent causes ... Diachronic constitution as an account
   of the constitution of dynamic phenomena will include ultimate causes
   among its constituent causes" (p. 8). The water example follows Ladyman
-  and Ross (2007), LIT-301 (p. 8).
+  and Ross (2007), [LIT-301](../literature.d/LIT-301.md) (p. 8).
 - **Pluggability fails for attunement.** "One cannot hold the internal
   states of the agent constant while varying the external states of the
   environments without this affecting whether a subject experiences
   phenomenal attunement" (p. 9), agreeing with Hurley (2010),
-  LIT-tmp6s6qr, that a brain not plugged into an environment like mine may
+  [LIT-3774](../literature.d/LIT-3774.md), that a brain not plugged into an environment like mine may
   not produce experiences like mine (p. 9).
 - **Dreams.** Offline experiences "remain indirectly constitutively
   dependent on a history of coupling" because they recycle online
@@ -171,14 +171,14 @@ Builds on Kirchhoff (2015a,b) and Kirchhoff and Kiverstein (2019a), and on
 Hurley (1998, 2010). Against Clark (2008, 2009), Wheeler (2010, 2015) and
 the causal-constitutive objection of Adams and Aizawa (2001). It extends to
 consciousness the programme read for social cognition in Jurgens and
-Kirchhoff (2019), LIT-3733 (NOTE-tmpc5vbt).
+Kirchhoff (2019), [LIT-3733](../literature.d/LIT-3733.md) ([NOTE-2460](NOTE-2460.md)).
 
 ## Bearing on the record
 
-THEORY-tmp5dt0o carries the account, scoped to phenomenal attunement.
+[THEORY-tmp5dt0o](../theory.d/THEORY-tmp5dt0o.md) carries the account, scoped to phenomenal attunement.
 
-- **QUESTION-607** (can a history constitute a present perspective rather
-  than only produce it): qualifies; THEORY-tmp5dt0o `bears_on` it. The
+- **[QUESTION-607](../questions.d/QUESTION-607.md)** (can a history constitute a present perspective rather
+  than only produce it): qualifies; [THEORY-tmp5dt0o](../theory.d/THEORY-tmp5dt0o.md) `bears_on` it. The
   paper keeps the concession recorded from Jurgens and Kirchhoff (2019):
   constitution is a kind of cause ("mere causes and constituent causes",
   p. 8). Its twin case holds the twins' neural states fixed, and with them
@@ -186,46 +186,46 @@ THEORY-tmp5dt0o carries the account, scoped to phenomenal attunement.
   environment, so what it can show is dependence on present coupling, not
   on history. Its interventions (p. 12) are on present Po or present P∗.
   The history claim proper rests on the dream passage (p. 10), asserted.
-  ARG-tmp3f2v5 (Rejected) holds that the twin case does not show
-  CLAIM-tmps0njr, the authors' history claim.
-- **CLAIM-528** (interventions show production, not constitution):
+  [ARG-tmp3f2v5](../arguments.d/ARG-tmp3f2v5.md) (Rejected) holds that the twin case does not show
+  [CLAIM-tmps0njr](../claims.d/CLAIM-tmps0njr.md), the authors' history claim.
+- **[CLAIM-528](../claims.d/CLAIM-528.md)** (interventions show production, not constitution):
   consistent with it, a parallel by the paper's own terms. Its
   constitution is causal and identified by intervention (pp. 8, 12), i.e.
   production over time. Its n. 7, "To say that a system is in some
   particular state X at a particular point in time is to say that the
   average of the system's states during that period of time was X" (p. 8),
   touches the claim's time-resolution clause without stating it.
-- **THEORY-1288**: background, outside its scope; the paper rejects
+- **[THEORY-1288](../theory.d/THEORY-1288.md)**: background, outside its scope; the paper rejects
   non-causal synchronic constitution for processes and does not discuss
   mutual manipulability.
-- **THEORY-1291**: a contrast. The paper calls the relation between
+- **[THEORY-1291](../theory.d/THEORY-1291.md)**: a contrast. The paper calls the relation between
   practices and individual perception-action "a circular causal
   relationship" (p. 7), the "constraint by a containing organization" case
-  THEORY-1291's promote_when names, but asserts it by analogy and does not
+  [THEORY-1291](../theory.d/THEORY-1291.md)'s promote_when names, but asserts it by analogy and does not
   test the translation.
-- **CLAIM-329**, **QUESTION-118**: background only; patterns of practice
+- **[CLAIM-329](../claims.d/CLAIM-329.md)**, **[QUESTION-118](../questions.d/QUESTION-118.md)**: background only; patterns of practice
   "form out of the interactions of individuals over time" (p. 7), and
   nothing is said of a collective's persistence.
-- **CLAIM-417**: a parallel; "The individual isn't already fully formed"
+- **[CLAIM-417](../claims.d/CLAIM-417.md)**: a parallel; "The individual isn't already fully formed"
   (p. 5), and the repertoire cannot be "fully internalized" (p. 6),
   against the internal-deposit reading of habitus the claim adopts.
-- **QUESTION-264**: a parallel, one case. Culture shock is a divergence
+- **[QUESTION-264](../questions.d/QUESTION-264.md)**: a parallel, one case. Culture shock is a divergence
   between the organization that formed what counts for Eva and the one now
   operative: her expectations "fail to align with the normative
   expectations regulative of people's activity in Vancouver" (p. 5).
-- **THEORY-582** (coupling alone does not make cognition extended):
+- **[THEORY-582](../theory.d/THEORY-582.md)** (coupling alone does not make cognition extended):
   answered, not refuted. The paper's reply (pp. 10-12) is a
   difference-making criterion, not a mark of the conscious.
-- **THEORY-512** (extended mind can reach belief, not consciousness): its
+- **[THEORY-512](../theory.d/THEORY-512.md)** (extended mind can reach belief, not consciousness): its
   "absence of any working twin case" meets one here (p. 9), a weak one.
-- **THEORY-095** (Inverted Earth leaves only internal accounts): a
+- **[THEORY-095](../theory.d/THEORY-095.md)** (Inverted Earth leaves only internal accounts): a
   contrast; neural duplicates differ phenomenally here by environment, but
   for an affective structure, not qualitative colour; the paper does not
   engage Inverted Earth.
-- **CLAIM-412**, **CLAIM-478**, **CLAIM-480**: parallels. Attunement as a
+- **[CLAIM-412](../claims.d/CLAIM-412.md)**, **[CLAIM-478](../claims.d/CLAIM-478.md)**, **[CLAIM-480](../claims.d/CLAIM-480.md)**: parallels. Attunement as a
   match of expectations with practice resembles interpretive organization
-  (CLAIM-412); the two-timescale order-parameter picture is a looser
-  statement of CLAIM-478 and CLAIM-480's slow constraint and memory kernel,
+  ([CLAIM-412](../claims.d/CLAIM-412.md)); the two-timescale order-parameter picture is a looser
+  statement of [CLAIM-478](../claims.d/CLAIM-478.md) and [CLAIM-480](../claims.d/CLAIM-480.md)'s slow constraint and memory kernel,
   which the paper does not draw.
 
 Not an instruction for machine-learning practice.

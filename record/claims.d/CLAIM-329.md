@@ -369,7 +369,7 @@ meet the defeater. No `corroborates` is written. The claim is unchanged.
 
 ## Note of 2026-12-08: Kirchhoff and Kiverstein (2020), read
 
-LIT-3729, read in NOTE-tmppdl5b. Background only. The paper is about an
+[LIT-3729](../literature.d/LIT-3729.md), read in [NOTE-tmppdl5b](../notes.d/NOTE-tmppdl5b.md). Background only. The paper is about an
 individual's experience, not a collective's persistence. It rejects
 modelling cultural transmission as "transmission of information among
 individuals" after which "there is no longer any work left for cultural

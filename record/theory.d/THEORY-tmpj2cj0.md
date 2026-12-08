@@ -36,13 +36,13 @@ date: '2026-12-08'
 source:
 - LIT-tmpb7ejk
 summary: >-
-  Andrés Moles Velázquez (2007), LIT-tmpb7ejk, skimmed in NOTE-tmpskl5o, a
+  Andrés Moles Velázquez (2007), [LIT-tmpb7ejk](../literature.d/LIT-tmpb7ejk.md), skimmed in [NOTE-tmpskl5o](../notes.d/NOTE-tmpskl5o.md), a
   Warwick thesis supervised in part by Susan Hurley. The account is ch. 3's
-  (p. 132), after Hurley 2006 (LIT-tmppyzr2), with ch. 2's exposure-control
+  (p. 132), after Hurley 2006 ([LIT-tmppyzr2](../literature.d/LIT-tmppyzr2.md)), with ch. 2's exposure-control
   remedy (pp. 80-81). The sharp edge: the thesis does not show that
   controlling exposure costs autonomy less than the trigger does. Its
   empirical base is the priming literature of 1996-2006, taken at face
-  value. It is a neighbour of Hurley 2004 (LIT-3751), not a reading of it.
+  value. It is a neighbour of Hurley 2004 ([LIT-3751](../literature.d/LIT-3751.md)), not a reading of it.
 ---
 <!-- inactive-ok-file: CLAIM-1358 CLAIM-1409 — Proposed; a parallel and a contrast, named and not leaned on -->
 
@@ -51,8 +51,8 @@ summary: >-
 ## Source
 
 Andrés Moles Velázquez (2007), *Autonomy, Freedom of Speech and Mental
-Contamination*, PhD thesis, University of Warwick (LIT-tmpb7ejk), skimmed
-in NOTE-tmpskl5o.
+Contamination*, PhD thesis, University of Warwick ([LIT-tmpb7ejk](../literature.d/LIT-tmpb7ejk.md)), skimmed
+in [NOTE-tmpskl5o](../notes.d/NOTE-tmpskl5o.md).
 
 ## What was actually shown
 
@@ -82,12 +82,12 @@ the argument would have nothing to apply to.
   subject to such direct, automatic [...] influences" (Hurley 2006, as
   Moles quotes it, p. 204), is set aside only for its "serious
   difficulties" (pp. 204-5).
-- It is not Hurley's 2004 account (LIT-3751), which the thesis does not
+- It is not Hurley's 2004 account ([LIT-3751](../literature.d/LIT-3751.md)), which the thesis does not
   cite. Nor is it independent of Hurley, who supervised the thesis (p. v).
 
 ## Connections
 
-A parallel to QUESTION-562's individual form and to CLAIM-1358, and a
-contrast with CLAIM-1409. The NOTE says how, and dated notes on each
+A parallel to [QUESTION-562](../questions.d/QUESTION-562.md)'s individual form and to [CLAIM-1358](../claims.d/CLAIM-1358.md), and a
+contrast with [CLAIM-1409](../claims.d/CLAIM-1409.md). The NOTE says how, and dated notes on each
 record it. No relation is written, since none of them cites this reading as
 evidence.

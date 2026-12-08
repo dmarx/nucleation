@@ -97,7 +97,7 @@ realization at a time ([CLAIM-528](../claims.d/CLAIM-528.md)). Which reading A m
 
 ## Note of 2026-12-08: De Jaegher, Di Paolo and Gallagher (2010), read
 
-LIT-3732, read in full in NOTE-tmpbletg. **A parallel, and a likely source
+[LIT-3732](../literature.d/LIT-3732.md), read in full in [NOTE-tmpbletg](../notes.d/NOTE-tmpbletg.md). **A parallel, and a likely source
 of A4 §6's roles; no relation.** Its contextual, enabling and constitutive
 roles match A's influence, enable and realize, and its tests for the first
 two are this lead's in outline: "F is a contextual factor if variations in

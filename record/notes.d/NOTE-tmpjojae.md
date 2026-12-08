@@ -49,7 +49,7 @@ only happen if norms are "represented within the individual's mind" and
 used "to infer what the situation affords" (p. 2), which would give up
 direct perception. The author calls his answer "positive but programmatic"
 (p. 2). It adds a second process to the ecological theory of perceptual
-learning, the education of intention (after Jacobs and Michaels, LIT-tmp2mafi),
+learning, the education of intention (after Jacobs and Michaels, [LIT-tmp2mafi](../literature.d/LIT-tmp2mafi.md)),
 names its social mechanism, guided participation (Rogoff), and its vehicle,
 Deweyan habit. Against the Skilled Intentionality Framework, which it calls
 "promising" (p. 6), it says the framework's "exclusive focus" (p. 6) on the
@@ -84,7 +84,7 @@ not as rules.
    learns what affordances are appropriate to seek and actualize given the
    situation" (p. 8); "perceptual learning requires that we learn what
    affordances we are allowed to take advantage of" (p. 8). The concept is
-   Jacobs and Michaels's (LIT-tmp2mafi): improving "in choosing which of the
+   Jacobs and Michaels's ([LIT-tmp2mafi](../literature.d/LIT-tmp2mafi.md)): improving "in choosing which of the
    possible perceptions and actions they intend to actualize" (2007, p. 326,
    quoted pp. 7-8).
 2. **Intention fixes what is perceived, the information held fixed.** "what
@@ -100,17 +100,17 @@ not as rules.
 5. **The education is social, by guided participation.** "By actively
    participating in social roles, individuals educate their intention
    according to what is socially expected from them" (p. 12). Experts create
-   Reed's (LIT-tmpf5sqp) "field of promoted action" (p. 11); novices later take duties
+   Reed's ([LIT-tmpf5sqp](../literature.d/LIT-tmpf5sqp.md)) "field of promoted action" (p. 11); novices later take duties
    "under the supervision of others who will intervene if correction is
    needed" (p. 11).
 6. **An assigned role changes a disposition (second hand).** Ember's Luo
-   boys (LIT-tmpxdq7w), via Rogoff: those "regularly assigned these tasks
+   boys ([LIT-tmpxdq7w](../literature.d/LIT-tmpxdq7w.md)), via Rogoff: those "regularly assigned these tasks
    at home were less aggressive than the other boys within the same
    community" (pp. 11-12).
 7. **Identification, not compliance.** "novices need not be forced to comply
    with certain norms"; perceived value "tends to create an unnoticed
    identification of the individual with the norm" (p. 12).
-8. **Habit is will and filters perception.** Dewey (LIT-3279): habits "are
+8. **Habit is will and filters perception.** Dewey ([LIT-3279](../literature.d/LIT-3279.md)): habits "are
    will. They form our effective desires"; "The medium of habit filters all
    the materials that reaches our perception" (p. 14). Hence "Habit-based
    preferences for particular actions are thus accompanied by attention
@@ -121,12 +121,12 @@ not as rules.
    (p. 15); these may be reflective ("intellectual") or not.
 10. **Explicit norms come after.** "we create the rules in situ as we reflect
     upon our habits, putting them in relation to those of the other members
-    of the community, and enouncing them" (p. 15). Rietveld (LIT-tmpzxl1s):
+    of the community, and enouncing them" (p. 15). Rietveld ([LIT-tmpzxl1s](../literature.d/LIT-tmpzxl1s.md)):
     explicit norms "articulate the regularities that are already manifest in
     the coordinated behaviour of a community of individuals" (2008, p. 988,
     quoted p. 15). Making a norm explicit is also "a way to negotiate the
     situation itself" (fn 13, p. 16).
-11. **Norms are distributed by role.** Reed (LIT-tmpf5sqp; 1993, p. 52, quoted p. 4):
+11. **Norms are distributed by role.** Reed ([LIT-tmpf5sqp](../literature.d/LIT-tmpf5sqp.md); 1993, p. 52, quoted p. 4):
     roles "produce constraints on what affordances can be utilized, by whom,
     and when". Women "systematically use different (and even fewer)
     affordances than men", "partially explained by appealing to the
@@ -141,7 +141,7 @@ not as rules.
   a sought affordance (pp. 6, 8).
 - **guided participation**: Rogoff's learning by taking roles in valued
   community activity (pp. 10-11).
-- **field of promoted action**: Reed's (LIT-tmpf5sqp) affordances "to which an individual
+- **field of promoted action**: Reed's ([LIT-tmpf5sqp](../literature.d/LIT-tmpf5sqp.md)) affordances "to which an individual
   attends because of consistent encouragement from others" (p. 11).
 - **habit-based preference** and **attention habit**: the vehicles of the
   two educations (p. 14).
@@ -153,7 +153,7 @@ not as rules.
 
 ## Connections
 
-It names Rietveld and Kiverstein (2014, LIT-3748) as the Skilled
+It names Rietveld and Kiverstein (2014, [LIT-3748](../literature.d/LIT-3748.md)) as the Skilled
 Intentionality Framework: "the Skilled Intentionality Framework, of SIF
 (Rietveld & Kiverstein, 2014; van Dijk & Rietveld, 2017)" (p. 6). It quotes
 that paper's p. 331 in English twice: "in the process of education of
@@ -165,20 +165,20 @@ to attend to" (p. 8).
 
 ## Bearing on the record
 
-Filed as THEORY-tmpt7tsp. Dated notes, each naming its kind of bearing:
+Filed as [THEORY-tmpt7tsp](../theory.d/THEORY-tmpt7tsp.md). Dated notes, each naming its kind of bearing:
 
-- QUESTION-259: a parallel for part 1 at the level of individuals; background
+- [QUESTION-259](../questions.d/QUESTION-259.md): a parallel for part 1 at the level of individuals; background
   for part 2. No relation.
-- TERM-072: a parallel (significance conditioning availability, for an
+- [TERM-072](../terms.d/TERM-072.md): a parallel (significance conditioning availability, for an
   individual). No relation.
-- THEORY-tmpl0jzg: corroborates in part as a secondary report; does not meet
+- [THEORY-2568](../theory.d/THEORY-2568.md): corroborates in part as a secondary report; does not meet
   its `promote_when`; names R&K 2014 as the Skilled Intentionality Framework.
-- THEORY-tmpx84ix: a parallel, largely convergent, differing on where a norm
+- [THEORY-2572](../theory.d/THEORY-2572.md): a parallel, largely convergent, differing on where a norm
   is located.
-- CLAIM-1961: a parallel at the individual level, with a "permitted" set.
+- [CLAIM-1961](../claims.d/CLAIM-1961.md): a parallel at the individual level, with a "permitted" set.
   No edge.
-- TERM-237: a parallel and a contrast. CLAIM-430: a parallel, with a
-  second-hand case. CLAIM-417: background, on the side of its habitus rival.
+- [TERM-237](../terms.d/TERM-237.md): a parallel and a contrast. [CLAIM-430](../claims.d/CLAIM-430.md): a parallel, with a
+  second-hand case. [CLAIM-417](../claims.d/CLAIM-417.md): background, on the side of its habitus rival.
 
 ## Limitations
 
@@ -205,7 +205,7 @@ Filed as THEORY-tmpt7tsp. Dated notes, each naming its kind of bearing:
 - No account of norm violation or of a wrong education: the STEM and gender
   cases are described as "structural injustices" (p. 9), but whether an
   education is apt is not a question the account can ask.
-- Reed (1993, LIT-tmpf5sqp) is quoted (pp. 4, 11) and cited (p. 7), and absent from the bibliography,
+- Reed (1993, [LIT-tmpf5sqp](../literature.d/LIT-tmpf5sqp.md)) is quoted (pp. 4, 11) and cited (p. 7), and absent from the bibliography,
   which lists only Reed (1996).
 
 ## Open questions

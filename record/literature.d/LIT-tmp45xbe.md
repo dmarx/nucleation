@@ -1,6 +1,6 @@
 ---
 status: Deferred
-status_note: 'Registered 2026-12-08 from the reading of Petersson (2017), NOTE-tmpsi67d, which quotes it; not read, quoted at second hand. OpenAlex lists no open copy.'
+status_note: 'Registered 2026-12-08 from the reading of Petersson (2017), [NOTE-tmpsi67d](../notes.d/NOTE-tmpsi67d.md), which quotes it; not read, quoted at second hand. OpenAlex lists no open copy.'
 title: 'The Philosophy of Sociality: The Shared Point of View'
 version: 1
 history:
@@ -24,7 +24,7 @@ keywords: ['we-mode', 'I-mode', 'we-intention', 'collective intentionality']
 implementations: []
 summary: >-
   Raimo Tuomela (2007), The Philosophy of Sociality: The Shared Point of View, Oxford University Press. Petersson quotes its analysis of we-mode we-intention, (WI), pp. 93-94, in full, and argues that its conditions state only contents and can be met by an agent who frames the choice as a team benefactor (Petersson, Review of Philosophy and Psychology 8, 2017, §4, pp. 208-209). Unverified until read. It bears on the reading of Petersson (2017),
-  LIT-3727, through NOTE-tmpsi67d.
+  [LIT-3727](LIT-3727.md), through [NOTE-tmpsi67d](../notes.d/NOTE-tmpsi67d.md).
 ---
 
 # LIT-tmp45xbe: The Philosophy of Sociality: The Shared Point of View

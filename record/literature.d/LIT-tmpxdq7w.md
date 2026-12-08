@@ -1,7 +1,7 @@
 ---
 status: Deferred
 status_note: >-
-  Registered 2026-12-08 from NOTE-tmpjojae (second-hand quotation in a
+  Registered 2026-12-08 from [NOTE-tmpjojae](../notes.d/NOTE-tmpjojae.md) (second-hand quotation in a
   reading of the batch on the exchange "Susan Hurley Themes"); not read,
   because it is quoted at second hand in a reading and was not itself
   read. OpenAlex (W2016974844) lists no open copy.
@@ -30,7 +30,7 @@ first_author: 'Ember'
 keywords: ['task assignment', 'gender', 'aggression', 'Luo']
 implementations: []
 summary: >-
-  Carol R. Ember (1973). Feminine Task Assignment and the Social Behavior of Boys. Ethos 1(4), 424-439. NOTE-tmpjojae relies on it at second hand, through Rogoff (2003) as Segundo-Ortin reports it (pp. 11-12): Luo boys "regularly assigned these tasks at home were less aggressive than the other boys within the same community". It is the one case LIT-3730 gives of an assigned role changing a disposition. Unverified until read.
+  Carol R. Ember (1973). Feminine Task Assignment and the Social Behavior of Boys. Ethos 1(4), 424-439. [NOTE-tmpjojae](../notes.d/NOTE-tmpjojae.md) relies on it at second hand, through Rogoff (2003) as Segundo-Ortin reports it (pp. 11-12): Luo boys "regularly assigned these tasks at home were less aggressive than the other boys within the same community". It is the one case [LIT-3730](LIT-3730.md) gives of an assigned role changing a disposition. Unverified until read.
 ---
 
 # LIT-tmpxdq7w: Feminine Task Assignment and the Social Behavior of Boys
@@ -44,4 +44,4 @@ Carol R. Ember (1973). Feminine Task Assignment and the Social Behavior of Boys.
 ## Standing in the record
 
 Deferred, because it is quoted at second hand in a reading and was not
-itself read. Unread, it grounds nothing. NOTE-tmpjojae relies on it at second hand, through Rogoff (2003) as Segundo-Ortin reports it (pp. 11-12): Luo boys "regularly assigned these tasks at home were less aggressive than the other boys within the same community". It is the one case LIT-3730 gives of an assigned role changing a disposition.
+itself read. Unread, it grounds nothing. [NOTE-tmpjojae](../notes.d/NOTE-tmpjojae.md) relies on it at second hand, through Rogoff (2003) as Segundo-Ortin reports it (pp. 11-12): Luo boys "regularly assigned these tasks at home were less aggressive than the other boys within the same community". It is the one case [LIT-3730](LIT-3730.md) gives of an assigned role changing a disposition.

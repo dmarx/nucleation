@@ -1,12 +1,12 @@
 ---
 status: Active
 status_note: >-
-  Skimmed (NOTE-tmppcbh7): §2 and the opening of §3 read, as a neighbour of
-  LIT-3741, which it cites for "phenomena involving disunity". Worth
+  Skimmed ([NOTE-tmppcbh7](../notes.d/NOTE-tmppcbh7.md)): §2 and the opening of §3 read, as a neighbour of
+  [LIT-3741](LIT-3741.md), which it cites for "phenomena involving disunity". Worth
   reading for its view of an experiential profile as broad plus focused,
   and for leaving open whether integration is basic to experience or a
   derived trait in animals that are "rather disunified". It stands in
-  only for LIT-3741's framing, not its argument.
+  only for [LIT-3741](LIT-3741.md)'s framing, not its argument.
 title: 'Gradualism and the Evolution of Experience'
 version: 1
 history:
@@ -46,7 +46,7 @@ summary: >-
   different elements", is "related to subjectivity itself", while noting
   that in a rival tradition integration is optional and many animals are
   "rather disunified, with distinct sensory streams, extensive
-  lateralization"; for those phenomena it cites LIT-3741. Skimmed.
+  lateralization"; for those phenomena it cites [LIT-3741](LIT-3741.md). Skimmed.
 ---
 
 # LIT-tmp5frv0: Gradualism and the Evolution of Experience
@@ -58,9 +58,9 @@ Peter Godfrey-Smith (2020), Philosophical Topics 48(1), 201-220.
 - Experience is described as a broad profile with a focus within it, the
   breadth more basic than the focus on the track the paper follows.
 - Whether integration is basic to experience or derived is left open; the
-  disunified, lateralized alternative is referred to LIT-3741.
+  disunified, lateralized alternative is referred to [LIT-3741](LIT-3741.md).
 
 ## Standing in the record
 
-A neighbour of LIT-3741 (ADR-114), skimmed in NOTE-tmppcbh7. No THEORY is
+A neighbour of [LIT-3741](LIT-3741.md) ([ADR-114](../decisions.d/ADR-114.md)), skimmed in [NOTE-tmppcbh7](../notes.d/NOTE-tmppcbh7.md). No THEORY is
 filed from it.

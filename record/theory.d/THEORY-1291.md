@@ -112,7 +112,7 @@ read in [NOTE-1491](../notes.d/NOTE-1491.md).
 
 ## Note of 2026-12-08: Kirchhoff and Kiverstein (2020), read
 
-LIT-3729, read in NOTE-tmppdl5b, account THEORY-tmp5dt0o. A contrast, not
+[LIT-3729](../literature.d/LIT-3729.md), read in [NOTE-tmppdl5b](../notes.d/NOTE-tmppdl5b.md), account [THEORY-tmp5dt0o](THEORY-tmp5dt0o.md). A contrast, not
 a test. The paper calls the relation between patterns of cultural
 practice (slow, macroscopic) and individuals' cycles of perception and
 action (fast) "a circular causal relationship": practices "form out of

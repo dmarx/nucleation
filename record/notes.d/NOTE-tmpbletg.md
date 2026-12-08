@@ -74,8 +74,8 @@ mechanisms" (p. 442).
   observe X" (p. 443). In the constitutive case, X is the pair's click
   distribution, "Social performance" (p. 444).
 - **The reported analyses are right.** The enabling and constitutive cases
-  rest on Di Paolo et al. 2008 (LIT-tmp86nj3) and Auvray et al. 2009
-  (LIT-tmp52jl1), not re-examined here.
+  rest on Di Paolo et al. 2008 ([LIT-tmp86nj3](../literature.d/LIT-tmp86nj3.md)) and Auvray et al. 2009
+  ([LIT-tmp52jl1](../literature.d/LIT-tmp52jl1.md)), not re-examined here.
 - **Not normative**: "This focus is not meant to be normative, as if
   interactive explanations were always preferable" (p. 441).
 
@@ -86,7 +86,7 @@ mechanisms" (p. 442).
   co-regulation and the coupling mutually affect each other, constituting
   an autonomous self-sustaining organization in the domain of relational
   dynamics and (ii) the autonomy of the agents involved is not destroyed",
-  citing LIT-571 ("see [11], p. 493"). The Glossary (p. 441) gives the
+  citing [LIT-571](../literature.d/LIT-571.md) ("see [11], p. 493"). The Glossary (p. 441) gives the
   shorter form Schönherr and Westra quote: "their relational dynamics
   acquire an autonomy of their own".
 - **What the definition excludes (p. 443).** "If one agent becomes the sole
@@ -110,13 +110,13 @@ mechanisms" (p. 442).
   Murray and Trevarthen's double-video result, "interaction is only a
   contextual factor". The notepad-and-pen case is "noninternalist and
   noninteractive".
-- **Enabling (p. 444).** In Di Paolo et al.'s model (LIT-tmp86nj3), agents
+- **Enabling (p. 444).** In Di Paolo et al.'s model ([LIT-tmp86nj3](../literature.d/LIT-tmp86nj3.md)), agents
   disengage from a recording because of "the difference in the stability of
   the coordination pattern in 2-way and 1-way coupling"; "There is no
   internal module for detecting contingencies". Proposed test: "testing the
   infant's susceptibility to external distraction when engaged vs.
   disengaged from the interaction".
-- **Constitutive (pp. 444-445).** In perceptual crossing (LIT-tmp52jl1), as
+- **Constitutive (pp. 444-445).** In perceptual crossing ([LIT-tmp52jl1](../literature.d/LIT-tmp52jl1.md)), as
   reported: 65.9% of clicks on the partner's sensor, 23% on the shadow;
   "participants individually cannot tell the difference between touching
   the other's sensor and the other's shadow"; sensor-sensor encounters
@@ -156,56 +156,56 @@ mechanisms" (p. 442).
 
 ## Connections
 
-It restates the definition of LIT-571 (De Jaegher and Di Paolo 2007, read
-in NOTE-456), adds the role scheme, and takes its cases from Murray and
-Trevarthen (1985, a mention), Di Paolo et al. (2008, LIT-tmp86nj3) and
-Auvray et al. (2009, LIT-tmp52jl1). It is the main target of Schönherr and
-Westra (2017, LIT-3750, read in NOTE-tmp8oih1), whose quotations from it
+It restates the definition of [LIT-571](../literature.d/LIT-571.md) (De Jaegher and Di Paolo 2007, read
+in [NOTE-456](NOTE-456.md)), adds the role scheme, and takes its cases from Murray and
+Trevarthen (1985, a mention), Di Paolo et al. (2008, [LIT-tmp86nj3](../literature.d/LIT-tmp86nj3.md)) and
+Auvray et al. (2009, [LIT-tmp52jl1](../literature.d/LIT-tmp52jl1.md)). It is the main target of Schönherr and
+Westra (2017, [LIT-3750](../literature.d/LIT-3750.md), read in [NOTE-2456](NOTE-2456.md)), whose quotations from it
 check out against this text (the Glossary definition, p. 441; "complement
 and even replace individual mechanisms", abstract, p. 441); its exclusion of
 "strong coercion" (p. 443), which they attack in the 2007 paper, is here
-too. Jurgens and Kirchhoff (2019, LIT-3733, read in NOTE-tmpc5vbt) build on
+too. Jurgens and Kirchhoff (2019, [LIT-3733](../literature.d/LIT-3733.md), read in [NOTE-2460](NOTE-2460.md)) build on
 it, taking "a momentum of its own" from its Glossary. Its critics on
-constitution and causation, Herschbach (2012, LIT-tmpgf8hk) and Carruthers
-(2015, LIT-tmpoxaru), are unread.
+constitution and causation, Herschbach (2012, [LIT-3788](../literature.d/LIT-3788.md)) and Carruthers
+(2015, [LIT-3798](../literature.d/LIT-3798.md)), are unread.
 
 ## Bearing on the record
 
-- **LIT-571 and NOTE-456: background, a restatement.** It answers in part
-  NOTE-456's first open question, what measurement would show an
+- **[LIT-571](../literature.d/LIT-571.md) and [NOTE-456](NOTE-456.md): background, a restatement.** It answers in part
+  [NOTE-456](NOTE-456.md)'s first open question, what measurement would show an
   interaction rather than its participants sustaining a pattern: Box 1
   lists methods (p. 442) and p. 444 proposes one test. It gives figures for
-  the perceptual-crossing result NOTE-456's C4 reports in outline, still
+  the perceptual-crossing result [NOTE-456](NOTE-456.md)'s C4 reports in outline, still
   second-hand.
-- **QUESTION-598: background, consistent with the answer, not evidence.**
+- **[QUESTION-598](../questions.d/QUESTION-598.md): background, consistent with the answer, not evidence.**
   Its tests are intervention-shaped for the contextual and enabling roles
   only; the constitutive verdict is reached by analysing the dynamics given
   settled parts, not by manipulating one (pp. 443-445).
-- **CLAIM-528: a parallel, and a contrast in definition.** "depends on how
+- **[CLAIM-528](../claims.d/CLAIM-528.md): a parallel, and a contrast in definition.** "depends on how
   one chooses to describe and observe X" (p. 443) is the
   description-relativity of the claim's part 3, not tied to time
   resolution. Its constitutive element is "part of the processes that
   produce X" yet "present in the same time frame", straddling the claim's
   readings 1 and 2, with the time frame unspecified. No defeater is met.
-- **THEORY-520: supports by report; promote_when is not met.** It reports
+- **[THEORY-520](../theory.d/THEORY-520.md): supports by report; promote_when is not met.** It reports
   the shape of measurement promote_when asks for (individual strategies the
   same, success varying with coupling stability; p. 445) at second hand.
-  The measurement is Auvray et al. (LIT-tmp52jl1), unread.
-- **THEORY-tmptfjdu: the target text; a contrast.** Perceptual crossing is a
+  The measurement is Auvray et al. ([LIT-tmp52jl1](../literature.d/LIT-tmp52jl1.md)), unread.
+- **[THEORY-2571](../theory.d/THEORY-2571.md): the target text; a contrast.** Perceptual crossing is a
   design in which co-presence, task knowledge and belief stay fixed while
   only coupling differs, but it lies outside the domains Schönherr and
   Westra review, so their defeated_if is not met.
-- **THEORY-tmpzjlci: a contrast on time.** The source Jurgens and Kirchhoff
+- **[THEORY-2574](../theory.d/THEORY-2574.md): a contrast on time.** The source Jurgens and Kirchhoff
   build on assigns historical necessity to enabling conditions and requires
   a constitutive element to be present "in the same time frame" (p. 443).
-- **QUESTION-607: qualifies it from the enactive side**, by the same
+- **[QUESTION-607](../questions.d/QUESTION-607.md): qualifies it from the enactive side**, by the same
   passage; it gives no observation telling a constituting history from a
   producing one.
-- **LEAD-449: a parallel.** Contextual, enabling and constitutive map onto
+- **[LEAD-449](../leads.d/LEAD-449.md): a parallel.** Contextual, enabling and constitutive map onto
   A4's influence, enable and realize; the paper's tests for the first two
   are the lead's in outline, and it has none for the third.
-- **THEORY-582: background.** The Auvray inference, from coupling dynamics
-  to a constitutive role, is the kind THEORY-582 says needs a further
+- **[THEORY-582](../theory.d/THEORY-582.md): background.** The Auvray inference, from coupling dynamics
+  to a constitutive role, is the kind [THEORY-582](../theory.d/THEORY-582.md) says needs a further
   premise; the paper gives none.
 - **Correction:** the record said, after A4 §6, that the paper
   distinguishes the roles "against the danger of treating causal
@@ -231,7 +231,7 @@ constitution and causation, Herschbach (2012, LIT-tmpgf8hk) and Carruthers
   here.
 - **The step from coupling dynamics to constitution is not defended**
   against the objection that coupling does not make for parthood
-  (THEORY-582); the paper does not say what makes the interaction part of
+  ([THEORY-582](../theory.d/THEORY-582.md)); the paper does not say what makes the interaction part of
   the cognitive process rather than its cause.
 - **One case per role**, and the maximal consequence (replacement of
   individual mechanisms) rests on the perceptual-crossing case alone
@@ -241,6 +241,6 @@ constitution and causation, Herschbach (2012, LIT-tmpgf8hk) and Carruthers
 ## Open questions
 
 - Read at first hand, does Auvray et al.'s analysis show that individual
-  responses to sensor and shadow contacts do not differ (LIT-tmp52jl1)?
+  responses to sensor and shadow contacts do not differ ([LIT-tmp52jl1](../literature.d/LIT-tmp52jl1.md))?
 - What would tell an enabling from a constitutive role, given that both are
   necessary and "the same time frame" is unspecified?

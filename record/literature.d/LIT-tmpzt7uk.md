@@ -1,6 +1,6 @@
 ---
 status: Active
-status_note: 'skimmed 2026-12-08 (NOTE-tmpcmm5g): the lay summary, §§4.3–4.5, 7.4–7.5, 9.2–9.3 (opening) and 9.5.2, and the conclusion of Nave''s 2022 Edinburgh PhD thesis, from the university''s own repository. Read as the neighbour of LIT-3742 (Nave 2026, Adaptive Behavior), whose copies were all behind bot checks (ADR-114); it carries that article''s second half, the thermodynamic, organicist account of purposive agency against control, and not its argument about method. Worth reading as a sharp statement that control, however complex, is not purpose, and that closure of precarious processes, the received enactive definition of autonomy, does not mark the difference; closure of constraints, read thermodynamically, does. Chapters 1–3, 5–6, 8 and most of 9 were not read.'
+status_note: 'skimmed 2026-12-08 ([NOTE-tmpcmm5g](../notes.d/NOTE-tmpcmm5g.md)): the lay summary, §§4.3–4.5, 7.4–7.5, 9.2–9.3 (opening) and 9.5.2, and the conclusion of Nave''s 2022 Edinburgh PhD thesis, from the university''s own repository. Read as the neighbour of [LIT-3742](LIT-3742.md) (Nave 2026, Adaptive Behavior), whose copies were all behind bot checks ([ADR-114](../decisions.d/ADR-114.md)); it carries that article''s second half, the thermodynamic, organicist account of purposive agency against control, and not its argument about method. Worth reading as a sharp statement that control, however complex, is not purpose, and that closure of precarious processes, the received enactive definition of autonomy, does not mark the difference; closure of constraints, read thermodynamically, does. Chapters 1–3, 5–6, 8 and most of 9 were not read.'
 title: 'Every body’s gotta eat: why autonomous systems can’t live on prediction-error minimization alone'
 version: 1
 history:
@@ -39,7 +39,7 @@ keywords: ['Cognitive science', 'philosophy', 'Philosophy of Science', 'theoreti
 implementations: []
 summary: >-
   Kathryn Nave (2022), PhD thesis, University of Edinburgh; the neighbour
-  of her 2026 Adaptive Behavior article LIT-3742. Friston's free energy
+  of her 2026 Adaptive Behavior article [LIT-3742](LIT-3742.md). Friston's free energy
   framework reduces life to stability amid perturbation, as Ashby did in
   order to eliminate purpose, so it cannot tell a homeostatic mechanism
   from a self-producing agent; the enactive definition of autonomy as
@@ -76,9 +76,9 @@ Research Archive, handle 1842/39245, DOI 10.7488/era/2496.
 
 ## Standing in the record
 
-Registered as the neighbour of LIT-3742, the article the owner chose to
-read, whose copies were all behind bot checks (ADR-114). It stands in for
+Registered as the neighbour of [LIT-3742](LIT-3742.md), the article the owner chose to
+read, whose copies were all behind bot checks ([ADR-114](../decisions.d/ADR-114.md)). It stands in for
 that article only in part: it carries the account of purposive agency the
 article's abstract names, not the article's argument that cognitive
 scientists' own aims fix their measurements and models. Nothing in
-NOTE-tmpcmm5g is a result of the 2026 article.
+[NOTE-tmpcmm5g](../notes.d/NOTE-tmpcmm5g.md) is a result of the 2026 article.

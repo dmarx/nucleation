@@ -1,9 +1,9 @@
 ---
 status: Deferred
 status_note: >-
-  Not read. Quoted or relied on at second hand in NOTE-tmppd0h7, the
-  reading of Hurley (1994), LIT-tmpw84aa; registered so the quotation has
-  a home (ADR-114).
+  Not read. Quoted or relied on at second hand in [NOTE-tmppd0h7](../notes.d/NOTE-tmppd0h7.md), the
+  reading of Hurley (1994), [LIT-tmpw84aa](LIT-tmpw84aa.md); registered so the quotation has
+  a home ([ADR-114](../decisions.d/ADR-114.md)).
 title: 'Furtive Incursions into Bicameral Minds: Integrative and Coordinating Role of Subcortical Structures'
 version: 1
 history:
@@ -31,8 +31,7 @@ keywords:
 - 'subcortical structures'
 implementations: []
 summary: >-
-  Justine Sergent (1990), Brain 113(2), 537-568. As Hurley (1994, LIT-
-  tmpw84aa, pp.52-53) reports it: commissurotomy patients shown one
+  Justine Sergent (1990), Brain 113(2), 537-568. As Hurley (1994, [LIT-tmpw84aa](LIT-tmpw84aa.md), pp.52-53) reports it: commissurotomy patients shown one
   numeral to each hemisphere were no better than chance at saying whether
   the two were the same or different, but found saying which was higher
   "very easy", with "no hesitation" (p.547), and could also judge equality
@@ -49,9 +48,9 @@ Justine Sergent (1990), Brain 113(2), 537-568.
 ## Key takeaways
 
 - Not read. What the record knows of it is Hurley's report in
-  LIT-tmpw84aa (NOTE-tmppd0h7).
+  [LIT-tmpw84aa](LIT-tmpw84aa.md) ([NOTE-tmppd0h7](../notes.d/NOTE-tmppd0h7.md)).
 
 ## Standing in the record
 
 Deferred: registered as a work quoted at second hand in the reading of
-Hurley (1994), LIT-tmpw84aa. Unread, it grounds nothing.
+Hurley (1994), [LIT-tmpw84aa](LIT-tmpw84aa.md). Unread, it grounds nothing.

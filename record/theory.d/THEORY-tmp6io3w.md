@@ -46,7 +46,7 @@ source:
 bears_on:
 - QUESTION-254
 summary: >-
-  Hurley and Noë (2003), LIT-3754, read in full in NOTE-tmpuo5b0 from the
+  Hurley and Noë (2003), [LIT-3754](../literature.d/LIT-3754.md), read in full in [NOTE-tmpuo5b0](../notes.d/NOTE-tmpuo5b0.md) from the
   publisher's PDF on the co-author's site. The account is about the
   comparative explanatory gaps only, which character an experience has; the
   absolute gap is "set aside" (p. 132), and the comparative questions
@@ -65,7 +65,7 @@ summary: >-
 ## Source
 
 Hurley and Noë (2003), "Neural Plasticity and Consciousness", Biology and
-Philosophy 18: 131-168, LIT-3754, read in full in NOTE-tmpuo5b0 (pp.
+Philosophy 18: 131-168, [LIT-3754](../literature.d/LIT-3754.md), read in full in [NOTE-tmpuo5b0](../notes.d/NOTE-tmpuo5b0.md) (pp.
 131-168, notes included).
 
 ## What was actually shown
@@ -114,16 +114,16 @@ proposed tests (n. 28) could each go against them; none is reported run.
 
 ## Connections
 
-- **QUESTION-254** (`bears_on`): a parallel that qualifies. A worked
+- **[QUESTION-254](../questions.d/QUESTION-254.md)** (`bears_on`): a parallel that qualifies. A worked
   account of the counterfactual sensorimotor kind the question allows,
   limited to which character experience has, not whether there is a
   perspective.
-- **THEORY-507**: a contrast; Chalmers's invariance principle concerns
+- **[THEORY-507](THEORY-507.md)**: a contrast; Chalmers's invariance principle concerns
   fine-grained functional isomorphs, which this account does not address.
-- **THEORY-095**: a contrast; this account makes character follow a
+- **[THEORY-095](THEORY-095.md)**: a contrast; this account makes character follow a
   sensorimotor pattern reaching into the world, while keeping supervenience
   on the brain.
-- **THEORY-512**: a contrast; it supplies no internal duplicates whose
+- **[THEORY-512](THEORY-512.md)**: a contrast; it supplies no internal duplicates whose
   experience differs.
-- Hurley (1998, LIT-3739), ch. 9, is the earlier statement the paper
+- Hurley (1998, [LIT-3739](../literature.d/LIT-3739.md)), ch. 9, is the earlier statement the paper
   draws on.

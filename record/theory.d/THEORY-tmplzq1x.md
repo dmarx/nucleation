@@ -29,8 +29,8 @@ date: '2026-12-08'
 source:
 - LIT-tmp0aew4
 summary: >-
-  Godfrey-Smith's review of Schechter (2020.01.06; LIT-tmp0aew4, read in
-  NOTE-tmpk5in0), filed as the neighbour of LIT-3741, which is Unfetched.
+  Godfrey-Smith's review of Schechter (2020.01.06; [LIT-tmp0aew4](../literature.d/LIT-tmp0aew4.md), read in
+  [NOTE-tmpk5in0](../notes.d/NOTE-tmpk5in0.md)), filed as the neighbour of [LIT-3741](../literature.d/LIT-3741.md), which is Unfetched.
   The sharp edge: it is a suggestion in a book review, not an argument. He
   agrees "the evidence for partial unity seems far from clear", calls
   himself "partly convinced" by a two-minds view, and gives the animal
@@ -42,9 +42,9 @@ summary: >-
 ## Source
 
 Peter Godfrey-Smith, review of Elizabeth Schechter, *Self-Consciousness and
-'Split' Brains: The Minds' I* (LIT-tmp289jc), Notre Dame Philosophical
-Reviews 2020.01.06, LIT-tmp0aew4, read in full in NOTE-tmpk5in0. It stands
-in for the options of LIT-3741 (Godfrey-Smith 2021), whose lawful copies
+'Split' Brains: The Minds' I* ([LIT-tmp289jc](../literature.d/LIT-tmp289jc.md)), Notre Dame Philosophical
+Reviews 2020.01.06, [LIT-tmp0aew4](../literature.d/LIT-tmp0aew4.md), read in full in [NOTE-tmpk5in0](../notes.d/NOTE-tmpk5in0.md). It stands
+in for the options of [LIT-3741](../literature.d/LIT-3741.md) (Godfrey-Smith 2021), whose lawful copies
 were blocked; it does not stand in for that paper's conclusion.
 
 ## What was actually shown
@@ -72,4 +72,4 @@ less physical integration between different sides of their brain."
   convinced that sometimes there are probably two minds there", and
   entertains switching between one mind and two.
 - How co-presence would be detected in an animal without report, or what
-  LIT-3741 concludes.
+  [LIT-3741](../literature.d/LIT-3741.md) concludes.

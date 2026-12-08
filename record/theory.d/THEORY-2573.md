@@ -152,8 +152,8 @@ some groups.
 
 ## Note of 2026-12-08: García-Godínez (2024), read
 
-A contrast; no relation. García-Godínez (2024), LIT-3736, read in full in
-NOTE-tmpibl46, his account THEORY-tmp7rpxu, also makes a group's outlook
+A contrast; no relation. García-Godínez (2024), [LIT-3736](../literature.d/LIT-3736.md), read in full in
+[NOTE-tmpibl46](../notes.d/NOTE-tmpibl46.md), his account [THEORY-tmp7rpxu](THEORY-tmp7rpxu.md), also makes a group's outlook
 bind its members' action, but by present commitment, not by history:
 members are committed by having taken on formal roles to act on the group
 reason, which holds "authoritative character" in their deliberation

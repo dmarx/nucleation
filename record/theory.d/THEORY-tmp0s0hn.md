@@ -40,7 +40,7 @@ bears_on:
 - QUESTION-603
 - QUESTION-604
 summary: >-
-  Browne (2018), LIT-3747, read in full in NOTE-tmpyw718. A normative
+  Browne (2018), [LIT-3747](../literature.d/LIT-3747.md), read in full in [NOTE-tmpyw718](../notes.d/NOTE-tmpyw718.md). A normative
   argument, about individual instrumental rationality in two-person
   one-shot games, that Hurley's case for becoming a team member fails, and
   that any account of team reasoning that answers the internal problem by
@@ -52,7 +52,7 @@ summary: >-
 
 ## Source
 
-Browne (2018), LIT-3747, read in full in NOTE-tmpyw718.
+Browne (2018), [LIT-3747](../literature.d/LIT-3747.md), read in full in [NOTE-tmpyw718](../notes.d/NOTE-tmpyw718.md).
 
 ## The account
 
@@ -80,6 +80,6 @@ That groups are not agents, or that collective outcomes are only the
 expectation of members' intentions: the "team" here is each member's mode
 of reasoning (p. 188). Nor that team reasoning does worse than individual
 reasoning given assurance: only that it is not the only route (p. 196).
-It bears on QUESTION-603, whether it is rational for a constituent to take
-up membership, and on QUESTION-604, where its second objection is a case of
+It bears on [QUESTION-603](../questions.d/QUESTION-603.md), whether it is rational for a constituent to take
+up membership, and on [QUESTION-604](../questions.d/QUESTION-604.md), where its second objection is a case of
 a transformation's effects matched by a revised individual disposition.

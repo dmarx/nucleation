@@ -125,7 +125,7 @@ palaces afford nothing; they reject that consequence as absurd (p.185).
 
 ## Note of 2026-12-08: Segundo-Ortin (2022), read
 
-From NOTE-tmpjojae (LIT-3730), filed as THEORY-tmpt7tsp. **Corroborates in
+From [NOTE-tmpjojae](../notes.d/NOTE-tmpjojae.md) ([LIT-3730](../literature.d/LIT-3730.md)), filed as [THEORY-tmpt7tsp](THEORY-tmpt7tsp.md). **Corroborates in
 part, as a secondary report; it does not meet this reading's
 `promote_when`.** The paper summarizes the account in English: affordances
 "are understood in relation to "forms of life" – viz., the relatively stable
@@ -133,7 +133,7 @@ set of practices and abilities shared by the members of a community", with
 the landscape of affordances against the field of relevant ones (p. 6). It
 does not quote the definition the `promote_when` asks about (the
 translation's p. 183), and it is a report of the paper, not a reading of
-the English original, LIT-3748.
+the English original, [LIT-3748](../literature.d/LIT-3748.md).
 
 It names Rietveld and Kiverstein (2014) as the Skilled Intentionality
 Framework: "the Skilled Intentionality Framework, of SIF (Rietveld &

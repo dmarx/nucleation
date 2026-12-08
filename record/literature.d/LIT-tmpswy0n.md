@@ -2,7 +2,7 @@
 status: Deferred
 status_note: >-
   Registered 2026-12-08 as a work quoted at second hand in the reading of
-  LIT-3728 (ADR-114); not read as a whole. Only its section 7 ("The
+  [LIT-3728](LIT-3728.md) ([ADR-114](../decisions.d/ADR-114.md)); not read as a whole. Only its section 7 ("The
   Rationality of Team Reasoning") was consulted, for its quotation of
   Hurley 2005, from the open copy deposited at the German National
   Library, https://d-nb.info/1167291263/34 (PDF, CC BY 4.0, "© The
@@ -31,13 +31,13 @@ keywords: ['team reasoning', 'payoff dominance', 'Hi-Lo', 'Stag Hunt', 'unit of 
 implementations: []
 summary: >-
   Natalie Gold and Andrew M. Colman (2018), Topoi 39(2), 305-316. Cited for
-  its section 7, which quotes Hurley 2005, LIT-3728, p. 203 ("As an
+  its section 7, which quotes Hurley 2005, [LIT-3728](LIT-3728.md), p. 203 ("As an
   individual I can recognise that a collective unit of which I am merely a
   part can bring about outcomes that I prefer to any that I could bring
   about by acting as an individual unit") and argues that "anyone making an
   argument that it is normatively required to group identify and team
   reason will have to draw on resources other than instrumental
-  rationality". It bears on QUESTION-603. Unverified beyond section 7 until
+  rationality". It bears on [QUESTION-603](../questions.d/QUESTION-603.md). Unverified beyond section 7 until
   read.
 ---
 
@@ -48,14 +48,14 @@ Natalie Gold and Andrew M. Colman (2018), Topoi 39(2), 305-316.
 ## Key takeaways
 
 - Not read as a whole. Section 7 was consulted for its report of Hurley 2005
-  (LIT-3728): it reads Hurley's p. 203 as privileging individual
+  ([LIT-3728](LIT-3728.md)): it reads Hurley's p. 203 as privileging individual
   preference, or else an agent-neutral standard, and finds neither gives an
   instrumentally rational choice of the unit of agency.
 
 ## Standing in the record
 
-Deferred. Registered as the source of a second-hand quotation of LIT-3728,
-whose chapter was not reached. It bears on QUESTION-603, whether taking part
+Deferred. Registered as the source of a second-hand quotation of [LIT-3728](LIT-3728.md),
+whose chapter was not reached. It bears on [QUESTION-603](../questions.d/QUESTION-603.md), whether taking part
 in a collective unit of activity is rational for a constituent: its section 7
 argues that choosing to group-identify cannot be shown instrumentally
 rational.

@@ -1,7 +1,7 @@
 ---
 status: Deferred
 status_note: >-
-  Registered 2026-12-08 on reading LIT-3754 (NOTE-tmpuo5b0), because its claim that quasi-visual perception through tactile vision substitution needs the subject's active control of the camera carries the account's activity condition (p. 142, citing 1984: 149); not read. No copy was looked for.
+  Registered 2026-12-08 on reading [LIT-3754](LIT-3754.md) ([NOTE-tmpuo5b0](../notes.d/NOTE-tmpuo5b0.md)), because its claim that quasi-visual perception through tactile vision substitution needs the subject's active control of the camera carries the account's activity condition (p. 142, citing 1984: 149); not read. No copy was looked for.
 title: 'The Relationship Between Motor Processes and Cognition in Tactile Vision Substitution'
 version: 1
 history:
@@ -19,7 +19,7 @@ first_author: 'Bach-y-Rita'
 keywords: []
 implementations: []
 summary: >-
-  Paul Bach-y-Rita (1984), a chapter in Cognition and Motor Processes, pp. 149-160. Unread. Known here as Hurley and Noë (2003, LIT-3754) cite it (NOTE-tmpuo5b0, p. 142): adaptation to tactile vision substitution, from tactile sensation to quasi-visual perception of objects in space, depends on the subject's active control of the camera. It bears on THEORY-tmp6io3w.
+  Paul Bach-y-Rita (1984), a chapter in Cognition and Motor Processes, pp. 149-160. Unread. Known here as Hurley and Noë (2003, [LIT-3754](LIT-3754.md)) cite it ([NOTE-tmpuo5b0](../notes.d/NOTE-tmpuo5b0.md), p. 142): adaptation to tactile vision substitution, from tactile sensation to quasi-visual perception of objects in space, depends on the subject's active control of the camera. It bears on [THEORY-tmp6io3w](../theory.d/THEORY-tmp6io3w.md).
 ---
 
 # LIT-tmplnexn: The Relationship Between Motor Processes and Cognition in Tactile Vision Substitution
@@ -28,8 +28,8 @@ Paul Bach-y-Rita (1984), in W. Prinz and A.F. Sanders (eds), Cognition and Motor
 
 ## Key takeaways
 
-- Not read. As reported by Hurley and Noë (2003, LIT-3754, p. 142), Bach-y-Rita "emphasizes that the transition to quasi-visual perception depends on the subject's exercising active control of the camera (1984: 149)"; with a stationary or externally controlled camera "subjects report only tactile sensation".
+- Not read. As reported by Hurley and Noë (2003, [LIT-3754](LIT-3754.md), p. 142), Bach-y-Rita "emphasizes that the transition to quasi-visual perception depends on the subject's exercising active control of the camera (1984: 149)"; with a stationary or externally controlled camera "subjects report only tactile sensation".
 
 ## Standing in the record
 
-Deferred: registered as the source of the activity condition in THEORY-tmp6io3w (NOTE-tmpuo5b0). Whether the chapter reports this as a finding or an observation, and with how many subjects, is for a reading of its own.
+Deferred: registered as the source of the activity condition in [THEORY-tmp6io3w](../theory.d/THEORY-tmp6io3w.md) ([NOTE-tmpuo5b0](../notes.d/NOTE-tmpuo5b0.md)). Whether the chapter reports this as a finding or an observation, and with how many subjects, is for a reading of its own.

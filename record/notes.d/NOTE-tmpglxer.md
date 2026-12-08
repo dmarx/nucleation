@@ -50,7 +50,7 @@ summary: >-
 
 ## Contribution
 
-Hurley (LIT-3739, ch. 5, as Downey reports it) argued that a unified
+Hurley ([LIT-3739](../literature.d/LIT-3739.md), ch. 5, as Downey reports it) argued that a unified
 perceptual field achieved through bodily or environmental factors is a
 "nomological possibility" (p. 123). Downey turns this into an empirical
 hypothesis with a mechanism: split-brain patients learn a sensorimotor
@@ -73,7 +73,7 @@ about the patient's everyday consciousness.
 - Parity: an external process that plays the corpus callosum's functional
   role at the sub-personal level is constitutive of the perceptual field
   (pp. 124-125, 131), after Clark and Chalmers.
-- Hurley's criteria (LIT-3739, pp. 192-193, as quoted on p. 130):
+- Hurley's criteria ([LIT-3739](../literature.d/LIT-3739.md), pp. 192-193, as quoted on p. 130):
   deliberate, personal-level use of external factors is "evidence that two
   separate centres of consciousness are engaged in co-operation"; automatic
   use places it "at the sub-personal level".
@@ -104,9 +104,9 @@ about the patient's everyday consciousness.
    pathways are "the most likely explanation" of acallosal unity (p. 124);
    the external route is only possible for them.
 5. **Cross-cueing.** One hemisphere cues the other "by using external
-   factors" (p. 128). The cases are Bogen's patients (LIT-tmpdryz5),
-   Gazzaniga's head-restrained monkeys (LIT-tmp2qhyt), and Kingstone and
-   Gazzaniga's ten o'clock drawing (LIT-tmp0ulo9), all as Downey reports
+   factors" (p. 128). The cases are Bogen's patients ([LIT-tmpdryz5](../literature.d/LIT-tmpdryz5.md)),
+   Gazzaniga's head-restrained monkeys ([LIT-tmp2qhyt](../literature.d/LIT-tmp2qhyt.md)), and Kingstone and
+   Gazzaniga's ten o'clock drawing ([LIT-tmp0ulo9](../literature.d/LIT-tmp0ulo9.md)), all as Downey reports
    them.
 6. **Staged learning.** N.G. is a novice, R.M. (four months after surgery)
    an advanced beginner, Kingstone and Gazzaniga's subject proficient,
@@ -153,7 +153,7 @@ about the patient's everyday consciousness.
 
 ## Bearing on the record
 
-- **QUESTION-254**: a contrast, and background for its organizational
+- **[QUESTION-254](../questions.d/QUESTION-254.md)**: a contrast, and background for its organizational
   half. Downey's verdict depends on a choice of regime (everyday against
   laboratory) and treats the experiment as an intervention, the kind of
   choice the question's perspectival-target problem says must be
@@ -164,24 +164,24 @@ about the patient's everyday consciousness.
   sensorimotor knowledge"), the current coupling the question bars a
   criterion from requiring; the thesis sets the envatted brain aside as
   question-begging (p. 220) rather than covering it.
-- **TERM-072**: a parallel. A regime of integration maintained through
+- **[TERM-072](../terms.d/TERM-072.md)**: a parallel. A regime of integration maintained through
   body and world, broken by an intervention and re-formed, and a test
   (Hurley's) for one regime against two co-operating agents. The group
   cognition and group consciousness split keeps sense 1 from settling
   sense 3, as the term does, but draws the line by attention, not by
   organization.
-- **THEORY-512**: Downey's case is a candidate of the kind its
+- **[THEORY-512](../theory.d/THEORY-512.md)**: Downey's case is a candidate of the kind its
   consciousness half names as a refuter, internally fixed anatomy with a
   unity that varies with coupling; it is not one yet, since the
   constitutive step is the one in question.
-- **CLAIM-528** and **THEORY-582**: Downey's inference from cross-cueing
+- **[CLAIM-528](../claims.d/CLAIM-528.md)** and **[THEORY-582](../theory.d/THEORY-582.md)**: Downey's inference from cross-cueing
   and laboratory blocking to constitution is the inference these hold
   short (Limitations).
-- **THEORY-2229**: a contrast on the premise of everyday unity.
+- **[THEORY-2229](../theory.d/THEORY-2229.md)**: a contrast on the premise of everyday unity.
 
 ## Limitations
 
-- **Not the paper.** Everything here is the 2016 thesis; LIT-3746 is
+- **Not the paper.** Everything here is the 2016 thesis; [LIT-3746](../literature.d/LIT-3746.md) is
   unread.
 - **Constitution is asserted.** Downey concedes Kinsbourne's head-tilt may
   show only "the causal role of exposing each hemisphere to the same

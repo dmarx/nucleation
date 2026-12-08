@@ -91,7 +91,7 @@ subject" (§6, p. 214).
    be a mere preference transformation." Benefactor preferences can turn a
    prisoners' dilemma into a Hi-Lo game in which "rationality will not help
    us achieve what appears to be the collectively best alternative."
-   Bacharach (1999, p. 135, LIT-tmpmr6fi), as Petersson quotes him (§4,
+   Bacharach (1999, p. 135, [LIT-tmpmr6fi](../literature.d/LIT-tmpmr6fi.md)), as Petersson quotes him (§4,
    p. 207): it is "hard to construe "what should we do?", when it is not
    equivalent to the first formulation, other than as a question about the
    selection of a profile."
@@ -101,8 +101,8 @@ subject" (§6, p. 214).
    transformation occurs." This "does not necessarily discredit Bratman's
    theory" (§3, p. 206).
 5. **Tuomela's definitions lack the perspective** (§4, pp. 208-209). He
-   quotes (WI) from Tuomela 2007, pp. 93-94 (LIT-tmp45xbe), and (WMI) from
-   Tuomela 2013, p. 68 (LIT-tmptdr78): "What I find missing in this list of
+   quotes (WI) from Tuomela 2007, pp. 93-94 ([LIT-tmp45xbe](../literature.d/LIT-tmp45xbe.md)), and (WMI) from
+   Tuomela 2013, p. 68 ([LIT-3807](../literature.d/LIT-3807.md)): "What I find missing in this list of
    necessary and sufficient conditions is the perspectival feature that
    plays an important role in Tuomela's applications" (p. 208);
    "rationality will not prevent a group-caring agent in the process of
@@ -132,7 +132,7 @@ subject" (§6, p. 214).
 11. **Not a matter of rational choice** (§6, p. 215): "it is a brute fact
     that some situations prompt the shift of frames that constitutes an
     agency transformation, rather than a matter of rational choice". He
-    leans on Pacherie (2011, pp. 186-187, LIT-tmph1eid), as he quotes her:
+    leans on Pacherie (2011, pp. 186-187, [LIT-tmph1eid](../literature.d/LIT-tmph1eid.md)), as he quotes her:
     "on pain of infinite regress ... the adoption of one mode of reasoning
     over another cannot be a matter of rational choice."
 12. **Scope** (§7, p. 216): "this is a claim about one essential but
@@ -159,63 +159,63 @@ subject" (§6, p. 214).
 
 ## Connections
 
-He quotes Hurley (2004, p. 201; LIT-3728, cited by him as Gold (ed.),
+He quotes Hurley (2004, p. 201; [LIT-3728](../literature.d/LIT-3728.md), cited by him as Gold (ed.),
 Teamwork, 200-215) once, for individualism about rationality as the source
 of coordination problems (§1, p. 200), and qualifies it: "the collective
 move does not really challenge game theory in that respect." Bratman's
-Shared Agency (2014, LIT-488) is quoted for the Intention condition (§3,
+Shared Agency (2014, [LIT-488](../literature.d/LIT-488.md)) is quoted for the Intention condition (§3,
 p. 204) and social rationality norms (p. 206). Recanati's Perspectival
-Thought (LIT-tmpu6qy5, cited as 2009) supplies the framework of §5. Sugden
+Thought ([LIT-tmpu6qy5](../literature.d/LIT-tmpu6qy5.md), cited as 2009) supplies the framework of §5. Sugden
 appears only in passing (the opening list; Gold and Sugden 2007 in fn. 9).
-His own Petersson 2007 (LIT-tmpzn4g1) is cited once, for doubts about
+His own Petersson 2007 ([LIT-3814](../literature.d/LIT-3814.md)) is cited once, for doubts about
 Bratman's anti-circularity move (§3, p. 205); it is a different work.
-Salice and Miyazono (NOTE-1266) cite Petersson for group identification
+Salice and Miyazono ([NOTE-1266](NOTE-1266.md)) cite Petersson for group identification
 through agency transformation.
 
 ## Bearing on the record
 
-- **QUESTION-604**: an answer, and a correction. The question asks when
+- **[QUESTION-604](../questions.d/QUESTION-604.md)**: an answer, and a correction. The question asks when
   adopting a perspective transforms the unit of agency rather than changes
   what an agent knows or wants. Petersson: when it changes the subject of
   intention, against a preference transformation (§2) or a change in
   content (§4, p. 210). The question's summary quotes the exchange's
   description that it "changes the mode of intending"; Petersson declines
   the word "mode" (§5, p. 213). His §6 makes the adoption prompted, not
-  chosen. THEORY-tmptyr9z `bears_on` it.
-- **QUESTION-260**: a partial answer. A perspective is constitutive when it
+  chosen. [THEORY-tmptyr9z](../theory.d/THEORY-tmptyr9z.md) `bears_on` it.
+- **[QUESTION-260](../questions.d/QUESTION-260.md)**: a partial answer. A perspective is constitutive when it
   is the subject of intention of the agent's action-intentions, not when it
   figures in their content (§3, §5). Nothing on whether a perspective can be
   an agent. `bears_on`.
-- **CLAIM-418**: supports the "need not coincide" half (bearer and subject
+- **[CLAIM-418](../claims.d/CLAIM-418.md)**: supports the "need not coincide" half (bearer and subject
   of intention, §5, p. 212) and qualifies the other: adopting the
   perspective is "a genuine agency transformation" (§6, p. 214), though of
   the subject of intention, with no new agent. `corroborates`, weighed in
-  ARG-tmpef1w6.
-- **THEORY-1605** (Salice and Miyazono): a close neighbour and a contrast.
+  [ARG-tmpef1w6](../arguments.d/ARG-tmpef1w6.md).
+- **[THEORY-1605](../theory.d/THEORY-1605.md)** (Salice and Miyazono): a close neighbour and a contrast.
   They separate adopting the group's perspective from self-transformation
   and reserve identification for the second; Petersson makes adopting the
   perspective the agency transformation. Both hold the shift is not under
   rational control. A dated note, no edge.
-- **THEORY-1630** (Sugden): a contrast. Petersson is neutral about what the
+- **[THEORY-1630](../theory.d/THEORY-1630.md)** (Sugden): a contrast. Petersson is neutral about what the
   team reasoner wants ("need not involve any substantial assumptions about
   what exactly the team reasoner wants or prefers", §7, p. 216) and puts the
   difference in perspective, where Sugden puts it in the objective. A note.
-- **CLAIM-491**: background; the same benefactor and reasoner contrast,
+- **[CLAIM-491](../claims.d/CLAIM-491.md)**: background; the same benefactor and reasoner contrast,
   defined by profile selection rather than self-transformation. A note.
-- **TERM-080**: background; a secondary reading of Bratman's and Tuomela's
+- **[TERM-080](../terms.d/TERM-080.md)**: background; a secondary reading of Bratman's and Tuomela's
   criteria, quoting Tuomela's definitions verbatim (§4). A note.
-- **LEAD-448**: background; the Hi-Lo construction is a matched-payoff
+- **[LEAD-448](../leads.d/LEAD-448.md)**: background; the Hi-Lo construction is a matched-payoff
   contrast (team benefactor against team reasoner, same individual payoffs)
   in which outcomes can differ (§2, §4). A note.
-- **QUESTION-264**: background; the paper treats one agent's frame, not
+- **[QUESTION-264](../questions.d/QUESTION-264.md)**: background; the paper treats one agent's frame, not
   authority or persistence; its split between framing and the conditions
   for team reasoning "to result in decisions and actions" (§7, p. 216) is a
   thin parallel. A note.
-- **CLAIM-030**: background. The paper is mentally individualist and sets
+- **[CLAIM-030](../claims.d/CLAIM-030.md)**: background. The paper is mentally individualist and sets
   group agents aside (fn. 3); nearest contact is that a benefactor's
   intention resting on expectations of the others' parts (§3, p. 205) fails
   to reach the team reasoner's profile. A note, no edge.
-- **LIT-3727's earlier description** said the paper situates itself in
+- **[LIT-3727](../literature.d/LIT-3727.md)'s earlier description** said the paper situates itself in
   Hurley's critique and changes "the mode of intending"; both are corrected
   in the LIT.
 

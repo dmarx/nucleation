@@ -23,9 +23,9 @@ line:
 - organization-of-perspective
 summary: >-
   A support judgement made when Werner and Hardt (2026) was read
-  (NOTE-tmpljsb7). The reading is evidence for one of the claim's
+  ([NOTE-tmpljsb7](../notes.d/NOTE-tmpljsb7.md)). The reading is evidence for one of the claim's
   separations, the afforded against the realizable, and the
-  `corroborates` edge from THEORY-tmpyddfn to CLAIM-1961 is for that
+  `corroborates` edge from [THEORY-tmpyddfn](../theory.d/THEORY-tmpyddfn.md) to [CLAIM-1961](../claims.d/CLAIM-1961.md) is for that
   much only. Proposed: the inference holds for the pair; whether a partial
   ground should stand as support for the whole claim is the owner's call.
   The wording is the assistant's (Claude, in this session).
@@ -36,9 +36,9 @@ summary: >-
 
 ## The inference
 
-CLAIM-1961 holds that, for an organization, the afforded, the
+[CLAIM-1961](../claims.d/CLAIM-1961.md) holds that, for an organization, the afforded, the
 significant, the settleable and the realizable actions are four sets,
-none fixed by another. THEORY-tmpyddfn reads Werner and Hardt as holding
+none fixed by another. [THEORY-tmpyddfn](../theory.d/THEORY-tmpyddfn.md) reads Werner and Hardt as holding
 that an opportunity afforded to a collective is non-excludable: "the
 rules governing the realization of a given action scenario are not what
 constitutes that possibility as such" (p. 11), and "Ownership gives one an
@@ -67,7 +67,7 @@ filed here.
 - **Does it tell the hypothesis apart from its rivals?** Only against the
   rival that the afforded and the realizable coincide. It is silent on
   the significant (evaluation is set aside, p. 8) and on authorization as
-  the record's TERM-229 means it.
+  the record's [TERM-229](../terms.d/TERM-229.md) means it.
 - **Does the measure measure what it is said to?** In part. The paper's
   unit is a collective under institutions, which is near the claim's
   organization; but its own p. 16 makes a group's opportunities depend on

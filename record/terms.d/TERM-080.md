@@ -92,8 +92,8 @@ take part in realizing a corporate intention without having it.
 
 A rival filling of sense 2, and a readable use of Tuomela's we-intentions,
 which this term lists only through an Unavailable LIT. García-Godínez
-(2024), LIT-3736, read in full in NOTE-tmpibl46, his account
-THEORY-tmp7rpxu. Where sense 2 has "an authorized decision procedure"
+(2024), [LIT-3736](../literature.d/LIT-3736.md), read in full in [NOTE-tmpibl46](../notes.d/NOTE-tmpibl46.md), his account
+[THEORY-tmp7rpxu](../theory.d/THEORY-tmp7rpxu.md). Where sense 2 has "an authorized decision procedure"
 fix the operative intention, he makes institutional agency depend "on
 individual group members' having appropriate we-intentions towards acting
 according to their corresponding formal roles" (Th1, p. 14), and sets
@@ -103,9 +103,9 @@ need not share an intention for there to be one institutional action
 
 ## Note of 2026-12-08: Petersson (2017), read
 
-Background. Petersson (2017), LIT-3727, read in NOTE-tmpsi67d, is a
+Background. Petersson (2017), [LIT-3727](../literature.d/LIT-3727.md), read in [NOTE-tmpsi67d](../notes.d/NOTE-tmpsi67d.md), is a
 secondary reading of two of the rival criteria listed above. It quotes
 Bratman's Intention condition (2014, p. 103) and Tuomela's analyses of
-we-mode we-intention, (WI) from 2007, pp. 93-94 (LIT-tmp45xbe) and (WMI)
-from 2013, p. 68 (LIT-tmptdr78), verbatim (§3-4, pp. 204-209), and argues
+we-mode we-intention, (WI) from 2007, pp. 93-94 ([LIT-tmp45xbe](../literature.d/LIT-tmp45xbe.md)) and (WMI)
+from 2013, p. 68 ([LIT-3807](../literature.d/LIT-3807.md)), verbatim (§3-4, pp. 204-209), and argues
 that both state the group in the content of the member's attitudes.

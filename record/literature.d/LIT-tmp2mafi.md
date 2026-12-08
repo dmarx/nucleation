@@ -1,7 +1,7 @@
 ---
 status: Deferred
 status_note: >-
-  Registered 2026-12-08 from NOTE-tmpjojae (second-hand quotation in a
+  Registered 2026-12-08 from [NOTE-tmpjojae](../notes.d/NOTE-tmpjojae.md) (second-hand quotation in a
   reading of the batch on the exchange "Susan Hurley Themes"); not read,
   because it is quoted at second hand in a reading and was not itself
   read. OpenAlex (W4248912547) lists no open copy.
@@ -31,7 +31,7 @@ first_author: 'Jacobs'
 keywords: ['direct learning', 'perceptual learning', 'education of intention', 'education of attention', 'ecological psychology']
 implementations: []
 summary: >-
-  David M. Jacobs and Claire F. Michaels (2007). Direct Learning. Ecological Psychology 19(4), 321-349. NOTE-tmpjojae quotes it at second hand: its definition of the "education of intention", improving "in choosing which of the possible perceptions and actions they intend to actualize" (2007, p. 326, as Segundo-Ortin quotes it, pp. 7-8), the concept THEORY-tmpt7tsp's account takes over. Segundo-Ortin also calls it "the most thorough and empirically supported ecological theory of perceptual learning to date" and individualist (fn 8). Unverified until read.
+  David M. Jacobs and Claire F. Michaels (2007). Direct Learning. Ecological Psychology 19(4), 321-349. [NOTE-tmpjojae](../notes.d/NOTE-tmpjojae.md) quotes it at second hand: its definition of the "education of intention", improving "in choosing which of the possible perceptions and actions they intend to actualize" (2007, p. 326, as Segundo-Ortin quotes it, pp. 7-8), the concept [THEORY-tmpt7tsp](../theory.d/THEORY-tmpt7tsp.md)'s account takes over. Segundo-Ortin also calls it "the most thorough and empirically supported ecological theory of perceptual learning to date" and individualist (fn 8). Unverified until read.
 ---
 
 # LIT-tmp2mafi: Direct Learning
@@ -45,4 +45,4 @@ David M. Jacobs and Claire F. Michaels (2007). Direct Learning. Ecological Psych
 ## Standing in the record
 
 Deferred, because it is quoted at second hand in a reading and was not
-itself read. Unread, it grounds nothing. NOTE-tmpjojae quotes it at second hand: its definition of the "education of intention", improving "in choosing which of the possible perceptions and actions they intend to actualize" (2007, p. 326, as Segundo-Ortin quotes it, pp. 7-8), the concept THEORY-tmpt7tsp's account takes over. Segundo-Ortin also calls it "the most thorough and empirically supported ecological theory of perceptual learning to date" and individualist (fn 8).
+itself read. Unread, it grounds nothing. [NOTE-tmpjojae](../notes.d/NOTE-tmpjojae.md) quotes it at second hand: its definition of the "education of intention", improving "in choosing which of the possible perceptions and actions they intend to actualize" (2007, p. 326, as Segundo-Ortin quotes it, pp. 7-8), the concept [THEORY-tmpt7tsp](../theory.d/THEORY-tmpt7tsp.md)'s account takes over. Segundo-Ortin also calls it "the most thorough and empirically supported ecological theory of perceptual learning to date" and individualist (fn 8).

@@ -1,8 +1,8 @@
 ---
 status: Deferred
 status_note: >-
-  Registered 2026-12-08 as a work Browne (2018), LIT-3747, relies on
-  (ADR-114): her second objection to Hurley rests on its constrained
+  Registered 2026-12-08 as a work Browne (2018), [LIT-3747](LIT-3747.md), relies on
+  ([ADR-114](../decisions.d/ADR-114.md)): her second objection to Hurley rests on its constrained
   maximization under translucency. Not read. OpenAlex (W2069551332) lists
   no open copy (closed).
 title: 'Morals by Agreement'
@@ -35,7 +35,7 @@ keywords: ['constrained maximization', 'translucency', 'contractarianism', "Pris
 implementations: []
 summary: >-
   David Gauthier (1986). Morals by Agreement. Oxford: Clarendon Press.
-  Relied on by Browne (2018), LIT-3747: as Browne reports it (p. 196), if
+  Relied on by Browne (2018), [LIT-3747](LIT-3747.md): as Browne reports it (p. 196), if
   dispositions are translucent, "it is rational for an individual to form a
   disposition to conditionally cooperate in Prisoner's Dilemma-type
   situations", and acts a rational disposition recommends are rational, so
@@ -53,7 +53,7 @@ David Gauthier (1986). Morals by Agreement. Oxford: Clarendon Press.
 ## Standing in the record
 
 Deferred: unread, it grounds nothing. Registered because Browne (2018),
-LIT-3747, read in NOTE-tmpyw718, rests her second objection to Hurley on
+[LIT-3747](LIT-3747.md), read in [NOTE-tmpyw718](../notes.d/NOTE-tmpyw718.md), rests her second objection to Hurley on
 it: constrained maximizers under translucency reach the cooperative
 outcome that team reasoning was meant to secure (pp. 196-197), and she
 models "becoming a team member" on its "disposing oneself" to constrained
