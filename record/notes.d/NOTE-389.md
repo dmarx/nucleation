@@ -250,3 +250,18 @@ difference between them is internal versus external structure.
   chromosomes and not on any social relations could be accommodated by a
   structuralist framework." The example is offered as a view the framework
   cannot treat, so "could be accommodated" should read "could not be".
+
+## Note of 2026-12-08: Pham (2025), read
+
+This reading's first open question, "What are the persistence conditions
+of organized social groups through change of structure?", is the question
+of Pham (2025), [LIT-tmpog7d8](../literature.d/LIT-tmpog7d8.md), read in [NOTE-tmp61iea](NOTE-tmp61iea.md). She quotes this
+paper's admission at p. 412 (her p. 101) and offers three answers:
+four-dimensional Realization, three-dimensional Realization and
+Determinable Property (§3). The Realization answers, the ones that fit
+this paper's view, settle which stages make one group only "by
+stipulating, as a fact of the world" (p. 107). So the question is
+addressed, not closed. Her objection that the Beatles–Queen meets
+Ritchie's identity conditions (p. 107) rests on a condition stated "only
+if" (fn 23), as this note records it (p. 412, "a necessary condition
+only"). The reading is unchanged.

@@ -151,3 +151,12 @@ prices both in time alone, and the reading Bogacz's commentary (not read in
 authors' inference. The former promote_when, a powered study with the cost
 of looking and of holding varied independently and total time measured per
 person, moves unchanged to [QUESTION-235](../questions.d/QUESTION-235.md).
+
+## Note of 2026-12-08: Gillett, Whyte, Hewitson and Kaplan (2022), read
+
+Background, secondhand. [LIT-tmpcqtu5](../literature.d/LIT-tmpcqtu5.md) ([NOTE-tmp1kuxg](../notes.d/NOTE-tmp1kuxg.md)) uses the same
+block-copying paradigm, from Ballard et al. 1995, as its worked case for
+mutual manipulability, and relays a control this entry does not report:
+under central fixation the task took "approximately three times longer"
+("Applying the reformulated version of mutual manipulability to the
+extended cognition debate"). The 1995 paper is not held and was not read.

@@ -107,3 +107,53 @@ part of a process. None of the counter-cases is of that kind.
   thesis ([THEORY-512](THEORY-512.md)) rests on parity instead.
 - **Mereology.** It offers no account of parthood for processes; it only
   blocks one route to it ([NOTE-368](../notes.d/NOTE-368.md), Bearing on the record).
+
+## Note of 2026-12-08: Jurgens and Kirchhoff (2019), read
+
+[LIT-tmp7t5yh](../literature.d/LIT-tmp7t5yh.md), read in full in [NOTE-tmpc5vbt](../notes.d/NOTE-tmpc5vbt.md). A contrast that leaves this
+account standing. Jurgens and Kirchhoff answer the coupling-constitution
+fallacy with Hurley (2010, [LIT-tmp6s6qr](../literature.d/LIT-tmp6s6qr.md), unread): it assumes "that only
+constitutive factors are internal to an organism and causal factors are
+external to organism" (n. 13, ms. p. 12). This account does not need that
+assumption: its counter-cases, the thermostat's strip and the kidney, are
+not internal/external splits. The authors concede the missing premise is
+not supplied: "we do not explicitly address this issue here" (n. 12,
+p. 9). Their dancing case grants the point for individuals: "We would not
+want to say that the ontology of the individuals is in question" (p. 9).
+They quote Adams and Aizawa's pendulum reply as from 2008 (p. 11); the
+record holds the 2001 paper and the 2010 reply, not the 2008 book. The
+wording is the reader's (Claude, in this session).
+
+## Note of 2026-12-08: Petracca and Gallagher (2025), read
+
+[LIT-tmpiy5qh](../literature.d/LIT-tmpiy5qh.md), read in full in [NOTE-tmp98gmw](../notes.d/NOTE-tmp98gmw.md). A contrast that leaves this
+account standing. The third-wave reply to cognitive bloat makes engaged
+coupling constitutive: "External resources become cognitive only when
+individuals engage and create the right coupling with the resource"
+(p. 7). That limits extension to engagement; it does not supply the
+premise this account asks for, what makes the engaged process cognitive.
+The wording is the reader's (Claude, in this session).
+
+## Note of 2026-12-08: Gillett, Whyte, Hewitson and Kaplan (2022), read
+
+A contrast. [LIT-tmpcqtu5](../literature.d/LIT-tmpcqtu5.md) ([NOTE-tmp1kuxg](../notes.d/NOTE-tmp1kuxg.md)) offers mutual manipulability as
+the answer to "cognitive bloat" and praises it as requiring "no special
+assumptions about the nature of cognition" (Conclusion, quoting Kaplan
+2012). That is the premise this account says an argument from coupling to
+extended cognition needs. Mutual manipulability with parthood separates
+components from background conditions; it does not say what makes a
+component's process cognitive.
+
+## Note of 2026-12-08: Schönherr and Westra (2017), read
+
+[LIT-tmplxyuz](../literature.d/LIT-tmplxyuz.md), read in full in [NOTE-tmp8oih1](../notes.d/NOTE-tmp8oih1.md), account [THEORY-tmptfjdu](THEORY-tmptfjdu.md).
+A parallel by citation, not evidence. The paper reports the
+interactionist claim that interactions "literally constitute social
+cognition" and says "a number of authors have argued that this claim
+amounts to a confusion of constitution and causation (Herschbach [2012];
+Carruthers [2015])" (p. 6): the social-cognition counterpart of the
+coupling-constitution fallacy. The definition it quotes takes coupling to
+occur "when one autonomous system causally impacts the functioning of
+another" (p. 6). It does not argue the point, does not cite Adams and
+Aizawa, and declines "a final stand" (p. 19). No relation written; the
+account stands as it was. The wording is the reader's (Claude, in this session).

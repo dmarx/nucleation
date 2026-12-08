@@ -140,3 +140,22 @@ validity, and "meaningful" neither. The mechanism the record holds for the
 first is reliance ([CLAIM-1284](../claims.d/CLAIM-1284.md), [CLAIM-1326](../claims.d/CLAIM-1326.md)). When Werner is read, the note
 to file is which of the three his account answers. The wording is the
 assistant's (Claude, in this session).
+
+## Note of 2026-12-08: Petracca and Gallagher (2025), read
+
+[LIT-tmpiy5qh](../literature.d/LIT-tmpiy5qh.md), read in full in [NOTE-tmp98gmw](../notes.d/NOTE-tmp98gmw.md); its account is
+[THEORY-tmpx84ix](../theory.d/THEORY-tmpx84ix.md). It qualifies the distinction. The paper answers genesis
+("rules get primarily established (enacted) in practice; practice comes
+first", p. 11; practices that "may then sediment, becoming
+institutions") and realization, but it fuses realization with existence:
+a norm "does not exist outside of a set of practices that instantiate
+it" (p. 10). On that ontology the distinction's second case, a warranted
+requirement that goes unrealized, has no norm to name. Validity is not
+asked: "normativity" takes in the "cognitive, behavioural, and moral
+dimensions" together (p. 2), and the passer-by's raised hand is said to
+have "a normative effect" (p. 11) with no account of what makes it
+binding. So the reading is a case of the run-together the distinction
+warns against, not a counterexample to it. On the note above: the paper
+cites Werner 2024 (p. 16) only as interest from outside economics, with
+nothing of its content. The wording is the reader's (Claude, in this
+session).

@@ -100,3 +100,22 @@ disqualifies one is not said. That test is [THEORY-219](THEORY-219.md)'s `promot
 and [THEORY-219](THEORY-219.md) stays Proposed until the record holds it. It is a necessary
 condition, not a theory of agency, and it is not minimal agency in
 [THEORY-071](THEORY-071.md)'s sense.
+
+## Note of 2026-12-08: Rust (2025), read
+
+A contrast at a different level, no relation. Rust (2025),
+[LIT-tmpli34g](../literature.d/LIT-tmpli34g.md), read in [NOTE-tmpnpw8t](../notes.d/NOTE-tmpnpw8t.md), grants a group minimal agency when it
+enacts "a temporally inﬂected priority procedure" (p. 47), a standing rule
+by which earlier group attitudes take priority. This proposal would count
+that rule as one of the fixed higher-order criteria that coordinate without
+authoring. The two do not conflict: Rust claims only minimal agency and
+denies it brings responsibility (p. 31), while this proposal concerns
+attributive agency.
+
+Rust's "the capacity to bind itself to a novel policy by exemplarizing an
+initially random response" (p. 52) parallels this proposal's authorship at
+the minimal level, with no condition of breakdown.
+
+Both read Dworkin's community as faithful to principles of its own. Rust
+calls it "a minimal agent" (p. 49). This proposal would ask whether its
+standards are revised from within under breakdown. No change.

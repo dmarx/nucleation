@@ -44,3 +44,15 @@ could acquire both capacities independently and later share mechanisms, or
 share them from the start. An answer says which reading it addresses.
 [CLAIM-528](../claims.d/CLAIM-528.md) bears on the constitutive reading: interventions can show that
 the mechanism is used, not that the capacity consists in it. The wording is the assistant's (Claude, in this session).
+
+## Note of 2026-12-08: Schönherr and Westra (2017), read
+
+[LIT-tmplxyuz](../literature.d/LIT-tmplxyuz.md), read in full in [NOTE-tmp8oih1](../notes.d/NOTE-tmp8oih1.md). Background, reported
+second-hand. It reports Level-2 perspective-taking arising spontaneously
+when a co-present partner with a similar goal sees a numeral differently,
+though "the actions of the other agent were always irrelevant" (p. 13,
+Elekes et al. 2016), and Pickering and Garrod's account of alignment by
+forward models "repurposed for the covert imitation and prediction of
+observed actions" (p. 18). Both concern mechanisms the constitutive
+reading of this question is about; neither addresses development. No
+relation written. The wording is the reader's (Claude, in this session).

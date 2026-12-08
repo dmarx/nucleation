@@ -81,3 +81,12 @@ the distinction and a programme, and gives no criterion of the kind
 [DISTINCTION-020](../distinctions.d/DISTINCTION-020.md) states for telling constitutive autonomy apart in a
 model. Whatever rests on it is as provisional as it is; the `promote_when`
 asks only that a reading confirm the work states this account.
+
+## Note of 2026-12-08: Rust (2025), read
+
+A parallel, no relation. Rust (2025), [LIT-tmpli34g](../literature.d/LIT-tmpli34g.md), read in
+[NOTE-tmpnpw8t](../notes.d/NOTE-tmpnpw8t.md), also keeps a system's own maintenance (operational closure)
+apart from its being a source of activity (interactional asymmetry). He
+notes that autocatalytic sets meet both and are not agents (pp. 33-35). He
+grounds agents' norms in the closed organization, as this account does.
+No change.

@@ -65,3 +65,27 @@ the answer.
 Every route here presupposes the boundary and the level hierarchy. Where a
 boundary comes from, and whether constituting relations fix a relatum's
 identity at all, stays with [QUESTION-284](QUESTION-284.md).
+
+## Note of 2026-12-08: Baumgartner and Wilutzky (2017), read
+
+Read in full in [NOTE-tmpyto2q](../notes.d/NOTE-tmpyto2q.md) ([LIT-tmpryfly](../literature.d/LIT-tmpryfly.md)), filed as [THEORY-tmpdl02r](../theory.d/THEORY-tmpdl02r.md)
+(`bears_on` this question). **Supports the answer "in general, no"**, for
+cognitive phenomena: "There cannot exist an experimentum crucis for
+constitution" (draft p. 16). It adds an asymmetry the answer does not
+state: an experiment can refute a specific constitutive claim, by showing
+that part and phenomenon "can be surgically manipulated independently of
+one another" (p. 17), but cannot establish one. It leaves the answer's
+qualification ([THEORY-1293](../theory.d/THEORY-1293.md)) untouched; it does not discuss a single
+intervention given known levels. The wording is the reader's (Claude, in this session).
+
+## Note of 2026-12-08: Gillett, Whyte, Hewitson and Kaplan (2022), read
+
+Consistent with the answer, from the side that defends mutual
+manipulability (`bears_on` written on [THEORY-tmp8c20u](../theory.d/THEORY-tmp8c20u.md)). [LIT-tmpcqtu5](../literature.d/LIT-tmpcqtu5.md)
+([NOTE-tmp1kuxg](../notes.d/NOTE-tmp1kuxg.md)) recasts the experiments as tests of whether a part lies
+causally between a phenomenon's input and output, a diachronic question,
+and takes parthood as given (fn 1), setting "the distinction of causation
+and constitution" aside (fn 5). It does not claim that interventions tell
+constitution at a time from causation over time, so the answer's "in
+general, no" is untouched, and its "given the parts" matches the paper's
+presupposed parthood. No status change.

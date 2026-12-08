@@ -144,3 +144,10 @@ the paper's "could be accommodated" to "could not be").
 From the reading in [NOTE-1741](../notes.d/NOTE-1741.md) ([LIT-2344](../literature.d/LIT-2344.md)), the reader's assessment as
 checked by the filer: CBS subgroups are feature groups defined by attribute
 values; the authors' §5.4 caution parallels the distinction.
+
+## Note of 2026-12-08: Pham (2025), read
+
+Pham (2025), [LIT-tmpog7d8](../literature.d/LIT-tmpog7d8.md), read in [NOTE-tmp61iea](../notes.d/NOTE-tmp61iea.md), is **background**: she
+restricts her account to organized groups and sets aside larger and
+unorganized collectives (fn 2, p. 93; fn 3), so she neither uses nor tests
+the feature-group half. No relation.

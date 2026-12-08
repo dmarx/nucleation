@@ -95,3 +95,36 @@ application must supply; without it every change of disposition counts.
 - **Not every strong stimulus.** A9: "Hyper-palatable food is not itself
   necessarily pathological." Transient stimulation is not capture; capture
   is persistent redirection.
+
+## Note of 2026-12-08: Slaby (2016), read
+
+From [NOTE-tmp5rsca](../notes.d/NOTE-tmp5rsca.md) ([LIT-tmps1m5i](../literature.d/LIT-tmps1m5i.md)), [THEORY-tmp3zlnh](../theory.d/THEORY-tmp3zlnh.md). **A close parallel**,
+applying the term to a person and a workplace. Slaby's mind invasion is
+affect "dynamically framed and modulated from without, often contrary to the
+prior orientations of the individuals in question" (Abstract), habituated
+until it becomes "individual existential structures" (The socially invaded
+mind I): persistent redirection, with prior orientations as the
+independently specified concerns. His mechanisms map onto the six:
+contagion and sanctioning, selection for "liabilities and 'weak spots'",
+domain goals made to seem natural, and habituation of standing dispositions
+(architectural capture). Two differences: Slaby adds harm to flourishing as
+a second condition, and his Outlook presses the term's "independently
+specified concerns": "the very subjects whose evaluative outlooks are needed
+to make these critical assessments are themselves the targets—and
+ultimately, the 'products'". No relation: a parallel.
+
+## Note of 2026-12-08: Slaby, Mühlhoff and Wüschner (2017), read
+
+From [NOTE-tmp8zo1u](../notes.d/NOTE-tmp8zo1u.md) ([LIT-tmpe8dxl](../literature.d/LIT-tmpe8dxl.md)), filed as [THEORY-tmptao4j](../theory.d/THEORY-tmptao4j.md). **A parallel
+that partly qualifies.** The paper describes organizations arranging the
+affect that work runs on: teamwork arrangements "generate, stabilize, and
+exploit affective relations" (p. 6), with "a backside where pressure is
+exerted or work-related processes get intensified to the point of
+exhaustion" (p. 9), and members' habituation sedimented as "'conservation
+devices'" (p. 8), which is architectural capture's kind. Two
+qualifications. It supplies no independently specified concerns: roles are
+"always to some extent self-alienating" (p. 7), with no standard given. And
+it warns against reading "'purposes,' 'intentions,' or 'strategies'" into
+an arrangement (p. 8), so the "influence ... recruiting" of the definition
+may be no one's: consistent with the term's "whatever the influence's
+origin". No relation: a parallel.

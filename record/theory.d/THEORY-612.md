@@ -146,3 +146,12 @@ setting the other. The argument is that composition rules this out.
   test as the question that Rizi ([LIT-150](../literature.d/LIT-150.md)) and McKenzie ([LIT-141](../literature.d/LIT-141.md)) do not ask of
   "downward causation", and that causal-emergence measures ([LIT-025](../literature.d/LIT-025.md), [LIT-027](../literature.d/LIT-027.md))
   leave open when they quantify macro-level causal power.
+
+## Note of 2026-12-08: Gillett, Whyte, Hewitson and Kaplan (2022), read
+
+A parallel. [LIT-tmpcqtu5](../literature.d/LIT-tmpcqtu5.md) ([NOTE-tmp1kuxg](../notes.d/NOTE-tmp1kuxg.md)) relays Woodward's (2015)
+Independent Fixability, "causal dependency relations satisfy IF, whereas
+non-causal dependency relations such as constitution and supervenience
+manifestly do not" ("Mutual manipulability reformulated"), the principle
+this account uses to deny that a whole and its parts are causally related.
+It is not evidence for the niche-construction argument.

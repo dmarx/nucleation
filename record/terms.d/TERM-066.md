@@ -256,3 +256,31 @@ meaning" is a mild, non-captured cousin; the paper does not claim capture.
 <!-- inactive-ok-block: CLAIM-1438 — new; the claim and its objection filed on 2026-11-27 -->
 
 [CLAIM-1438](../claims.d/CLAIM-1438.md) uses this term for the evaluation in training on human approval, when it is driven by the model being evaluated: by its agreement, its flattery, or its editing of the evaluation's record. No change to this term.
+
+## Note of 2026-12-08: Slaby (2016), read
+
+From [NOTE-tmp5rsca](../notes.d/NOTE-tmp5rsca.md) ([LIT-tmps1m5i](../literature.d/LIT-tmps1m5i.md)). **A weak parallel.** The term concerns an
+organization's evaluation of evidence; Slaby concerns a person's affect. The
+link is the standard from outside the captured process: in Slaby's
+workplace, "the very subjects whose evaluative outlooks are needed to make
+these critical assessments are themselves the targets" (Outlook), so the
+evaluation is formed by the party it would judge. No relation.
+
+## Note of 2026-12-08: Slaby, Mühlhoff and Wüschner (2017), read
+
+From [NOTE-tmp8zo1u](../notes.d/NOTE-tmp8zo1u.md) ([LIT-tmpe8dxl](../literature.d/LIT-tmpe8dxl.md)). **A contrast only.** The paper's nearest
+point is affect allocating influence in a team: "who is—on the level of
+such subliminal affective resonances—able to resonate with others so as to
+influence and control group decisions and implicit norms?" (p. 7). That is
+the channel without an evaluation of evidence or a standard from outside.
+No relation.
+
+## Note of 2026-12-08: Gallagher and Petracca (2022), read
+
+From [NOTE-tmpucw31](../notes.d/NOTE-tmpucw31.md) ([LIT-tmpjh637](../literature.d/LIT-tmpjh637.md)). **Background only.** The paper's rating
+agencies issued high ratings through "organizational imbalances within
+rating agencies" and "an inadequate evaluation model" (p. 18), and their
+ratings "de facto had normative value for investment institutions" (p. 18).
+That is misplaced reliance on an evaluator, not evaluation driven by the
+party evaluated, and the paper does not say which sense of capture, if any,
+applies. No relation.

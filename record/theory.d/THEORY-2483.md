@@ -80,3 +80,13 @@ them) answer that autopoiesis is meant at the level of communication, not
 of physical production, which Mingers's criteria may not fit. Whatever
 rests on it is as provisional as it is; the `promote_when` asks only that
 a reading confirm the work states this account.
+
+## Note of 2026-12-08: Rust (2025), read
+
+A parallel, no relation. Rust (2025), [LIT-tmpli34g](../literature.d/LIT-tmpli34g.md), read in
+[NOTE-tmpnpw8t](../notes.d/NOTE-tmpnpw8t.md), fn 9 (p. 37), following Elder-Vass, grants that Luhmann's
+self-perpetuating communications may meet closure. He says Luhmann's
+account "either struggles to satisfy the second, interactional asymmetry
+condition, or is at least conspicuously silent on how it would do so". It
+is a different ground from Mingers' doubt about literal self-production.
+No change.

@@ -164,3 +164,7 @@ interaction. Normativity is grounded with "Mossio et al. 2009"
   normativity (homeodynamic stability) that would let the definition be
   applied "almost automatically" to a model, which is the test the authors
   set for their own definition.
+
+## Note of 2026-12-08: Lewis-Martin (2023), read
+
+A parallel reading. [LIT-tmpggw76](../literature.d/LIT-tmpggw76.md) ([NOTE-tmp2he7n](NOTE-tmp2he7n.md)) reads this paper's individuality condition the same way: observer-independent, after Jonas, with the agent "defining its environment for itself" (p. 40). It is a worked attempt at the social application that this note records Varela-style autonomy as allowing ("social habits"). That attempt is [THEORY-tmpkg428](../theory.d/THEORY-tmpkg428.md). This reading is unchanged.

@@ -186,3 +186,22 @@ owner's word of 2026-11-13 it is filed as [TERM-121](../terms.d/TERM-121.md), wi
 fixed from A's text (the organizations sharing the perspective, none
 governing it) and this claim's rider kept: the capacity to revise is not
 the capacity to revise well. No change to this claim.
+
+## Note of 2026-12-08: Slaby (2016), read
+
+From [NOTE-tmp5rsca](../notes.d/NOTE-tmp5rsca.md) ([LIT-tmps1m5i](../literature.d/LIT-tmps1m5i.md)). **Presses on it.** Slaby's Outlook: the
+capacity to examine a domain is itself formed by it ("whether there can even
+be so much as a space for critical assessment of those very domains ...
+which have brought about our subjective and evaluative perspectives"),
+answered by a stance, "enlightened involvement", not a mechanism. It
+consists with the claim's rider that the capacity to revise is not the
+capacity to revise well. No relation.
+
+## Note of 2026-12-08: Gallagher and Petracca (2022), read
+
+From [NOTE-tmpucw31](../notes.d/NOTE-tmpucw31.md) ([LIT-tmpjh637](../literature.d/LIT-tmpjh637.md)). **Background.** The paper's nearest
+passage is the 2008 counterfactual, that relational trust could have let
+"dissenting voices about the unreliability of the pricing mechanism" be
+heard (p. 18), which touches an institution's capacity to correct a
+mechanism it relies on. It does not discuss an institution examining or
+revising its own standards. No relation.

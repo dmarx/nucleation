@@ -42,3 +42,23 @@ constraints that maintain it (closure), whether it repairs them
 activity at all (as against being supplied). An answer takes each property
 and says whether an institution or a computational system can have it,
 with a case. The wording is the assistant's (Claude, in this session).
+
+## Note of 2026-12-08: Rust (2025), read
+
+Bears on the question directly. Rust (2025), [LIT-tmpli34g](../literature.d/LIT-tmpli34g.md), read in
+[NOTE-tmpnpw8t](../notes.d/NOTE-tmpnpw8t.md), is an attempt to carry the enactivist marks of biological
+agency over to human institutions, and he says which carry and which do
+not:
+
+- **Closure carries, minus the membrane.** "an ant colony is just an
+  operationally closed system" (fn 5, p. 33).
+- **Normativity carries only on the retentive reading.** That is norms
+  from the group's own history of response. A survival goal does not
+  carry: "a group-level survival goal is not necessary to explain the
+  adaptivity of institutions" (p. 45). Enactivists also have "moral
+  reservations" about it (p. 45).
+- **Causal powers carry by assumption** (p. 39).
+
+It does not say how closure is shown for an institution; see the note of
+2026-12-08 on [DISTINCTION-020](../distinctions.d/DISTINCTION-020.md). Nothing on computational systems.
+[THEORY-tmpxw75q](../theory.d/THEORY-tmpxw75q.md) `bears_on` this question.

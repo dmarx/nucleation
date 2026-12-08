@@ -116,3 +116,12 @@ retained individual competence."
   commensurable and should not simply be added into a single welfare
   score". Which ones matter is the question A4 §12 answers with
   constitutional capability ([TERM-180](../terms.d/TERM-180.md)).
+
+## Note of 2026-12-08: Gallagher and Petracca (2022), read
+
+From [NOTE-tmpucw31](../notes.d/NOTE-tmpucw31.md) ([LIT-tmpjh637](../literature.d/LIT-tmpjh637.md)). **A contrast.** The paper's atrophy
+passage (p. 17) counts only the capacity lost to reliance, although its
+own premise, that cognitive institutions are those "without which some of
+the agents' cognitive processes would not exist or even be possible"
+(p. 5), is the kind of gain this claim says a retained-skill account
+leaves out. No relation.

@@ -52,3 +52,24 @@ one member's payoffs) under which the posit predicts a different response
 from the group than from the aggregate of individually organized agents.
 If no such intervention exists, Browne's objection stands for that case.
 The wording is the assistant's (Claude, in this session).
+
+## Note of 2026-12-08: Lewis-Martin (2023), read
+
+A ready instance of the intervention this lead asks for. In [LIT-tmpggw76](../literature.d/LIT-tmpggw76.md) ([NOTE-tmp2he7n](../notes.d/NOTE-tmp2he7n.md), pp. 56–57), John and Jane form Tuomela's house-painting dyad. Remove John ("due to an injury say") and Jane goes on painting: "Her activity is not sustained by John's activity", so the dyad is no group agent. In the same pair's painting firm, John books the jobs and Jane paints: "If John stops booking jobs, Jane will have nothing to paint", so the firm can be one. The outcome, a painted house, can be matched across the two arrangements, while the response to removing a member differs. That is the second step this lead's contrast needs. The chapter applies it to individuality only ([THEORY-tmpkg428](../theory.d/THEORY-tmpkg428.md)), and leaves open how replaceable members, which it also allows (p. 57), fit the test. The lead is unchanged.
+
+## Note of 2026-12-08: Rust (2025), read
+
+A worked instance from the literature, no relation. Rust
+(2025), [LIT-tmpli34g](../literature.d/LIT-tmpli34g.md), read in [NOTE-tmpnpw8t](../notes.d/NOTE-tmpnpw8t.md), runs this lead's contrast
+against one form of group agency, in §5.2. Messinger read the Townsend
+Organization's turn from pensions to recreation as a group survival goal.
+Rust, after conflict and strategic-contingency theorists, answers that
+"key stakeholders have vested interests in the organization's
+persistence, this is suﬃcient to explain its change in orientation"
+(p. 44). So "a group-level survival goal is not necessary" (p. 45).
+
+Rust does not run the contrast against his own retentive group agency. He
+says only that a judiciary's precedential norms "might run against the
+self-interest of some members" (p. 50). That is where a matched-outcome
+design would bite: a precedent-bound group whose decisions individually
+organized members with the same interests would not reach.

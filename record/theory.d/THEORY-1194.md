@@ -88,3 +88,14 @@ functionalist's level do explanatory work ([LIT-422](../literature.d/LIT-422.md)
 Proposed until the record holds an account of constitution that settles
 it. Nor does this entry say the four features are sufficient, that
 consciousness extends, or that ordinary tools carry their users' beliefs.
+
+## Note of 2026-12-08: Petracca and Gallagher (2025), read
+
+[LIT-tmpiy5qh](../literature.d/LIT-tmpiy5qh.md), read in full in [NOTE-tmp98gmw](../notes.d/NOTE-tmp98gmw.md). It qualifies the account's
+reach, not its argument: Clark's added criteria of availability and
+automatic endorsement: "If applied strictly, however, these additional criteria would rule out
+the very possibility of institutional mind extension: institutions are
+not easily accessible like Otto's pocket notebook, nor immune to critical
+scrutiny" (p. 7). The authors take this as a reason to leave the first
+wave for the third. No change. The wording is the reader's (Claude, in
+this session).

@@ -258,3 +258,14 @@ its constituents' capacities, transform their conditions, model them
 closely and develop their dependence while keeping their justified claims
 practically ineffective. A cites [CLAIM-1548](../claims.d/CLAIM-1548.md) for the separation and
 [CLAIM-1727](../claims.d/CLAIM-1727.md) for its development over time.
+
+## Note of 2026-12-08: Slaby, Mühlhoff and Wüschner (2017), read
+
+From [NOTE-tmp8zo1u](../notes.d/NOTE-tmp8zo1u.md) ([LIT-tmpe8dxl](../literature.d/LIT-tmpe8dxl.md)), filed as [THEORY-tmptao4j](../theory.d/THEORY-tmptao4j.md). **A case, not
+an answer.** In knowledge-work teamwork, members' affect is "a vital
+register fueling work itself" (p. 7), what such constellations "'run
+on'" (p. 6), with "a backside where pressure is exerted" (p. 9): an
+organization depending on contributions it does not let become claims. The
+paper names one counter-move, members' protective "'working arrangements'"
+(p. 9), and no conditions under which dependence becomes authority.
+Relation: [THEORY-tmptao4j](../theory.d/THEORY-tmptao4j.md) `bears_on`. The question is unchanged.

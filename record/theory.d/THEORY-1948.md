@@ -58,3 +58,11 @@ exploitation) and [QUESTION-461](../questions.d/QUESTION-461.md) (why dependence
 - No strong claim about gender exploitation in the care system as a whole (p. 6).
 - Nothing about blame after failure or moral crumple zones.
 - Its account of Tronto is second-hand and brief.
+
+## Note of 2026-12-08: Slaby (2016), read
+
+From [NOTE-tmp5rsca](../notes.d/NOTE-tmp5rsca.md) ([LIT-tmps1m5i](../literature.d/LIT-tmps1m5i.md)). **A parallel** on satisfaction masking
+exploitation: "a pleasurable, joyful, or otherwise affectively rewarding
+experience is generated as part of routines that also work in draining,
+exploitative, anxiety-evoking ways" (The socially invaded mind II), of
+white-collar work, not care. No relation.
