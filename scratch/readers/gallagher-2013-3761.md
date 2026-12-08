@@ -329,3 +329,100 @@ each opened:
   the PDF dates from February 2012, a year before acceptance. Filers should
   take the version label from the landing page, not OpenAlex.
 - ScienceDirect returned 403 to a single plain request; stopped there.
+
+## Filing
+
+Filed 2026-12-08 in /home/user/nucleation (branch claude/read-hurley-batch-2,
+PR #1043), per file-reading v1; nothing committed there.
+
+FILES CREATED
+record/notes.d/NOTE-tmp2ufur.md
+record/theory.d/THEORY-tmpy34d4.md
+record/literature.d/LIT-tmpfihkc.md
+
+FILES EDITED
+record/literature.d/LIT-3761.md
+record/questions.d/QUESTION-259.md
+record/questions.d/QUESTION-264.md
+record/theory.d/THEORY-tmpb8wwy.md
+record/theory.d/THEORY-tmpx84ix.md
+record/theory.d/THEORY-582.md
+record/theory.d/THEORY-591.md
+record/theory.d/THEORY-1194.md
+record/claims.d/CLAIM-418.md
+
+(The edits to the eight held entries are appended dated notes only,
+"## Note of 2026-12-08: Gallagher (2013), read"; other filers' changes in
+the same files are theirs.)
+
+What was filed:
+- NOTE-tmp2ufur, status Read, from the submitted version (manuscript pages),
+  with the history the lead asked for.
+- THEORY-tmpy34d4, Proposed, warrant interpretive, title "Institutions at
+  least enable, and may constitute, the cognition that engages them"; the
+  hedge is in the title, statement and summary. No relations: no bearing
+  was strong enough to name the reading as evidence.
+- LIT-3761: Deferred → Active, version 2; status_note rewritten, with the
+  "accepted manuscript" corrected to the repository's "Submitted Version";
+  summary, keywords, Key takeaways and Standing rewritten; the earlier dated
+  note kept.
+- LIT-tmpfihkc, Deferred: Gallagher & Crisafi 2009, "Mental institutions",
+  Topoi 28(1) 45-51, DOI 10.1007/s11245-008-9045-0 (Crossref; published
+  online 2008-12-20 per OpenAlex). Searched the tree and the 442 distinct
+  literature trees of all remote heads by DOI, title and "Crisafi": not held.
+- No ARG: the filing makes no load-bearing or contested support judgement
+  about a held entry (no claim cited this work for anything).
+
+Quotes the filing leans on (manuscript pages):
+- p. 4: "They are at least enabling conditions, and on the most liberal
+  reading, constitutive of those processes." (THEORY title and statement,
+  LIT status_note)
+- p. 8: rules of evidence "are in fact constitutive: they make the judgment
+  the legal judgment that it is". (THEORY statement)
+- p. 9: "it may not be possible to think that way without x". (THEORY)
+- p. 5: "When individuals like Alexis and the experts become engaged with
+  the system in the right way, the system does some of the cognitive
+  work." (THEORY, CLAIM-418 note)
+- p. 3: criteria "seem not just too conservative, but wrong-headed".
+  (THEORY-1194 note, LIT)
+- p. 12: "the question about the mark of the mental is just not the right
+  question". (THEORY-582, THEORY-591 notes)
+- p. 10: "this instituted practice may help to constitute the way its
+  members or management staff think". (QUESTION-264 note)
+- Page correction against my report above: "are in fact constitutive" is on
+  manuscript p. 8, not p. 9; "sometimes constitute, sometimes facilitate"
+  is p. 6.
+
+promote_when met: none.
+
+Bearings left out, with why:
+- THEORY-579: not noted; THEORY-1194 (split from it) holds the argument
+  Gallagher addresses, and he does not dispute the belief case.
+- CLAIM-175: no passage of the paper bears on it beyond a general parallel;
+  too loose.
+- CLAIM-173: Rejected (retired).
+
+Works quoted or relied on:
+- Held, cited by code: LIT-097 (Clark & Chalmers 1998), LIT-412 (Clark 2008,
+  Unavailable), LIT-3732 (De Jaegher, Di Paolo & Gallagher 2010; Gallagher
+  cites it as "Does social interaction constitute social cognition?"),
+  LIT-571, LIT-3745, LIT-3744.
+- Treated as mentions, no LIT: Danziger et al. 2011 (hungry judges), Slovic
+  2007 and Small, Loewenstein & Slovic 2007 (identifiable victim). The NOTE
+  describes Gallagher's use of them and quotes none of their words; the
+  record rests nothing on their findings. If the lead reads ADR-114 pt 5 as
+  covering them, they need Deferred LITs (not checked against remote heads:
+  a first all-refs search was stopped as too slow; "Psychic numbing" matched
+  a LIT-tmpcbh59 on some remote branch, not opened).
+- No quoted work was unidentifiable.
+
+## For the retro (filing)
+
+- Right: the reader's report had the passages and pages, so the filing was
+  mostly transfer; checking each page against the extracted text found one
+  wrong page (p. 9 for p. 8), caught before filing.
+- Wrong: `git grep` over all 1086 remote refs timed out (>10 min); resolving
+  refs to their distinct `record/literature.d` tree ids (442) with
+  `git cat-file --batch-check` and grepping those took seconds. Worth a line
+  in the register-works brief. A `pkill` to stop the stuck search was
+  refused by the permission system; TaskStop did it.
