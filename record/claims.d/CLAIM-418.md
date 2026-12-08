@@ -324,3 +324,20 @@ with certain formal processes (e.g. elections, appointments)" (p. 14),
 with operative and non-operative members inside it (pp. 18-19). It does
 not argue that the boundaries must coincide in general, so it does not
 tell against this part. No change to the claim.
+
+## Note of 2026-12-08: Nave (2022), read
+
+From Nave's 2022 PhD thesis LIT-tmpzt7uk, skimmed in NOTE-tmpcmm5g as the neighbour of Nave (2026), LIT-3742, which was not reached; the bearing is the thesis's. **Background, consistent with part 1.** On Nave's criterion (THEORY-tmpjuyyt) a system has purposes of its own only when its structure is rebuilt by the activity it enables; a perspective reproduced without its constraints depending for their existence on one system's activity would not be an agent. Nave says nothing of perspectives, and leaves open whether constraints at the social scale can meet the criterion (p. 316), which is the claim's own open point. No relation is written: the thesis is not evidence about perspectives. No change to the claim.
+
+## Note of 2026-12-08: Petersson (2017), read
+
+Supports one half and qualifies the other. Petersson (2017), LIT-3727, read
+in NOTE-tmpsi67d, separates "the bearer of the attitude" from "the subject of
+intention" (§5, p. 212) and holds that "there is no contradiction in
+assuming that an intention in the head of an individual can be held from her
+group's perspective" (§5, p. 213): a perspectival boundary that does not
+coincide with the individual who bears it. THEORY-tmptyr9z `corroborates`
+this claim for that half. On the same account, adopting the perspective "is
+a genuine agency transformation" (§6, p. 214), of the subject of intention,
+not of the ontological subject; it makes no new agent, but it does change
+the agency. ARG-tmpef1w6 weighs how far the case carries.

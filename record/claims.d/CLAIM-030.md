@@ -185,5 +185,16 @@ hypotheses, and its registration set it against this claim. Read in full
 member's mode of reasoning from the team's payoffs (pp. 188-189), its
 question is whether adopting that mode is rational for the individual,
 and it says nothing of organized wholes or of mechanisms that fix a
-whole's operative intention. ARG-tmpul9cd files the route as Rejected.
-No change to this claim.
+whole's operative intention. ARG-tmpul9cd files the route as Rejected;
+A's objection itself is held as CLAIM-tmpakngn, which `objects_to` this
+claim. No change to this claim.
+
+## Note of 2026-12-08: Petersson (2017), read
+
+Background, no edge. Petersson (2017), LIT-3727, read in NOTE-tmpsi67d,
+works within mental individualism and sets group agents aside (fn. 3,
+p. 201), so it is not about a whole's operative intention. Its nearest
+contact is that a member's intention resting on expectations of the others'
+parts ("given beliefs about how others act upon their preferences on behalf
+of the group", §3, p. 205) can fail to reach the profile a team reasoner
+selects.

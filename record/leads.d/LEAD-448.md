@@ -76,3 +76,28 @@ says only that a judiciary's precedential norms "might run against the
 self-interest of some members" (p. 50). That is where a matched-outcome
 design would bite: a precedent-bound group whose decisions individually
 organized members with the same interests would not reach.
+
+## Note of 2026-12-08: Browne (2018), read
+
+Supports the motivation, and confirms the gap note. Browne (2018),
+LIT-3747, read in NOTE-tmpyw718 (THEORY-tmp0s0hn): her case is
+outcome-matching only, "the same results can be reached without invoking
+reasoning that is uniquely 'teamish'" (p. 197), with no intervention
+under which team reasoners and constrained maximizers respond
+differently. Her own fn 3 suggests where one could be found: payoffs where
+the team's optimum, on average utility, and conditional cooperation
+prescribe different acts (p. 189). Her "team" is each member's mode of
+reasoning (p. 188), not a group with mechanisms of its own, so a contrast
+built from her has two individualist arms, not a group-agent arm.
+
+## Note of 2026-12-08: Petersson (2017), read
+
+Background for the design. Petersson (2017), LIT-3727, read in
+NOTE-tmpsi67d, has a matched-payoff contrast ready-made: on the same
+individual payoffs, team benefactors face a Hi-Lo game in which rationality
+does not secure the better outcome, and team reasoners, selecting the
+profile, do (§2, p. 203; §4, p. 209). It is a contrast of reasoning within
+individuals, not of a group agent against individually organized agents;
+Petersson sets group agents aside (fn. 3). It answers Browne's challenge
+only in part, as it stands: the posit it needs is a change of the subject of
+intention in each head (§6, p. 214), not an agent at the collective level.

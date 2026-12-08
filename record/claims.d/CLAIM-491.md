@@ -411,3 +411,12 @@ On [CLAIM-492](CLAIM-492.md), the paper separates oneness from empathic concern:
 of need raised empathic concern and not oneness (p. 491). It does not
 separate oneness from closeness or from caring in general, which is what
 [CLAIM-492](CLAIM-492.md) asks.
+
+## Note of 2026-12-08: Petersson (2017), read
+
+Background. Petersson (2017), LIT-3727, read in NOTE-tmpsi67d, gives the
+same contrast as the note of 2026-10-29 above, from Bacharach, but defines
+the team reasoner by profile selection and a change of the subject of
+intention (§6, p. 214), not by self-transformation, and holds the reasoner
+need not "have a conception of the collective in any important sense" (§6,
+p. 214). It says nothing on whose good either one aims at.

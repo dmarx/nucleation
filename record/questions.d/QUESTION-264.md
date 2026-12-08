@@ -157,3 +157,12 @@ realignment, "Repeated engagement in these practices" (p. 4), not
 conditions under which the organizations coincide or diverge. No
 relation. The question is unchanged. The wording is the reader's (Claude,
 in this session).
+
+## Note of 2026-12-08: Petersson (2017), read
+
+Background. Petersson (2017), LIT-3727, read in NOTE-tmpsi67d, treats one
+agent's frame and leaves "causal, epistemic etc." conditions for team
+reasoning "to result in decisions and actions" open (§7, p. 216). The split
+between how the situation is framed and what makes it effective is a thin
+parallel to this question's split between meaning and effectiveness; it has
+nothing on persistence or authority.

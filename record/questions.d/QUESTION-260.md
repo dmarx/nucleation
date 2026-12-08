@@ -175,3 +175,24 @@ identifying as a team member to be "an agency transformation from an
 individual agent to a team (or group) agent" (p. 189), and assumes it
 rather than giving conditions for it. The question's refinements
 QUESTION-603 and QUESTION-604 carry what she bears on.
+
+## Note of 2026-12-08: Nave (2022), read
+
+From Nave's 2022 PhD thesis LIT-tmpzt7uk, skimmed in NOTE-tmpcmm5g as the neighbour of Nave (2026), LIT-3742, which was not reached; the bearing is the thesis's, not the article's. **Supplies a third criterion of agency and a candidate test; does not answer.** Nave holds that only a system whose structure is rebuilt by the activity it enables has purposes of its own: in a cell "there is not only dependence of activity upon activity but of existence upon activity" (p. 14), and closure of precarious processes is not enough (p. 278). That is stricter than TERM-063's criterion, and would count a tradition as an agent only if its constraints were precarious and rebuilt by its own activity. Nave states it for metabolic constraints, says it "could, in principle, be instantiated at all different scales" (p. 321), and leaves the social scale to be checked (p. 316). Carried over to perspectives, which is the record's step, it gives a test parallel to Lewis-Martin's above: a perspective is constitutive of an agent when it is among the constraints the agent's activity rebuilds and on which that activity depends. Relation: THEORY-tmpjuyyt `bears_on`. No status change. The wording is the reader's (Claude, in this session).
+
+## Note of 2026-12-08: Petersson (2017), read
+
+A partial answer, for action-intentions. Petersson (2017), LIT-3727, read in
+NOTE-tmpsi67d (THEORY-tmptyr9z, which `bears_on` this question), separates
+a perspective that figures in the content of an agent's intentions from one
+that is their subject of intention. The first is the Bratmanian co-operator:
+"the group merely figures in the content of her attitudes, and that this
+content is conceived from an individual perspective. No agency
+transformation occurs" (§3, p. 205). The second is "a collectivistic feature
+of the way in which an intentional state (in the head of an individual) is
+held, rather than just requiring certain kinds of contents in her goals and
+beliefs" (§4, p. 210). On that reading, a perspective is constitutive of the
+agent's practical organization when it is the subject of intention, and
+merely influences it when it figures in content. He says nothing on whether
+a perspective can be agentic in its own right, and sets group agents aside
+(fn. 3).
