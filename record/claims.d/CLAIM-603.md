@@ -103,6 +103,7 @@ works:
 - political-economy-of-alignment
 - organizational-origins-of-misalignment
 ---
+<!-- inactive-ok-file: THEORY-tmpqa4cr — Proposed; the readings filed by the lead's run of 2026-12-08, cited in its dated note -->
 <!-- inactive-ok-file: THEORY-2224 — Proposed; the reading of the 10 Principles, 2026-11-22 -->
 <!-- inactive-ok-file: THEORY-1351 — Skimmed, Proposed or Unavailable; readings cited as open -->
 
@@ -423,3 +424,15 @@ human technological development and biological specialization share an
 identical mechanism".
 
 A misreading corrected and an application filed; the claim is unchanged.
+
+
+## Note of 2026-12-08: a gene-driven active material, read
+
+Silverman et al. (2026) ([LIT-2233](../literature.d/LIT-2233.md), read in full; [THEORY-tmpqa4cr](../theory.d/THEORY-tmpqa4cr.md)),
+read in the transient-support lead's run ([LEAD-025](../leads.d/LEAD-025.md)), is a parallel to the
+claim, not evidence for it. The material's energy and filaments are a
+one-way supply set at assembly, and when the supply is spent the activity
+ends; the material has no way to turn to another source, which is the
+one-way supply the claim contrasts with reciprocity. The connection is the
+reader's; the authors frame the work as programmable active matter. No
+status changes.
