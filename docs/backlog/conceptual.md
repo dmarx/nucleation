@@ -8,7 +8,7 @@ most pressing first: by `priority`, lower first and 50 when unset, then by
 (`agent`) or it needs a person (`human`); blank is not yet judged. Generated from the leads' frontmatter ([ADR-172](../../record/decisions.d/ADR-172.md)). Edit the
 leads, not this page.*
 
-45 Open leads.
+47 Open leads.
 
 | priority | urgency | stage | delegation | lead | advances |
 |---|---|---|---|---|---|
@@ -42,6 +42,8 @@ leads, not this page.*
 | 50 | medium | idea | agent | [LEAD-365](../../record/leads.d/LEAD-365.md): Pilot forecasting the developmental effects of a cohort of the record's own leads before pursuing them, and compare the forecasts with what happened | [QUESTION-558](../../record/questions.d/QUESTION-558.md), [CLAIM-1780](../../record/claims.d/CLAIM-1780.md) |
 | 50 | medium | idea | agent | [LEAD-406](../../record/leads.d/LEAD-406.md): Price representational amendments by the experimental and developmental opportunities they open | [CLAIM-1575](../../record/claims.d/CLAIM-1575.md), [TERM-232](../../record/terms.d/TERM-232.md) |
 | 50 | medium | idea | agent | [LEAD-440](../../record/leads.d/LEAD-440.md): Find a comparison of constrained systems that a process repertoire makes and a costed configuration space with its moves does not | [CLAIM-576](../../record/claims.d/CLAIM-576.md) |
+| 50 | medium | idea | agent | [LEAD-454](../../record/leads.d/LEAD-454.md): Find or construct a pair of histories that the organizational description separates and the standard alone does not | [CLAIM-608](../../record/claims.d/CLAIM-608.md) |
+| 50 | medium | idea | agent | [LEAD-456](../../record/leads.d/LEAD-456.md): Read Cusimano and Sterner (2019) and apply Montévil and Mossio's definitions of closure of constraints to a candle flame, constraint by constraint | [THEORY-072](../../record/theory.d/THEORY-072.md), [THEORY-2479](../../record/theory.d/THEORY-2479.md) |
 | 50 | low | idea | human | [LEAD-304](../../record/leads.d/LEAD-304.md): Test institutional architectures matched on ordinary performance against a battery of deliberate disturbances | [QUESTION-545](../../record/questions.d/QUESTION-545.md), [CLAIM-1453](../../record/claims.d/CLAIM-1453.md) |
 | 50 | low | idea | human | [LEAD-329](../../record/leads.d/LEAD-329.md): Probe whether a whole's choices between performance-equivalent acts favour a constituent's welfare, with reputation, liability and reciprocity held fixed | [CLAIM-431](../../record/claims.d/CLAIM-431.md), [CLAIM-432](../../record/claims.d/CLAIM-432.md), [CLAIM-1551](../../record/claims.d/CLAIM-1551.md) |
 | 50 | low | idea | agent | [LEAD-434](../../record/leads.d/LEAD-434.md): Specify a constitutional capability impact assessment that scores an arrangement on independent evaluation, maintainability, migration, alternatives and contestation beside its present performance | [TERM-180](../../record/terms.d/TERM-180.md), [CLAIM-624](../../record/claims.d/CLAIM-624.md), [CLAIM-1897](../../record/claims.d/CLAIM-1897.md) |

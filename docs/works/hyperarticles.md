@@ -18,7 +18,7 @@ None yet. A work's summary is an EXEC that carries `works: [hyperarticles]`.
 
 | scheme | in force | Proposed | other | total |
 |---|---|---|---|---|
-| CLAIM | 7 | 16 | 0 | 23 |
+| CLAIM | 8 | 15 | 0 | 23 |
 
 ## Open questions
 
@@ -39,13 +39,13 @@ luria's pending report counts.
 - [CLAIM-523](../../record/claims.d/CLAIM-523.md) — Discrepancy to action needs three achievements *(Active)*: 55 rest on it, interpretive
 - [CLAIM-469](../../record/claims.d/CLAIM-469.md) — Luria is an apparatus for a record's objects *(Active)*: 15 rest on it, demonstrated
 - [CLAIM-324](../../record/claims.d/CLAIM-324.md) — The drafted manuscript dropped items unargued *(Active)*: 14 rest on it, empirical
-- [CLAIM-178](../../record/claims.d/CLAIM-178.md) — A manuscript is a view over the argument *(Proposed)*: 13 rest on it, interpretive
+- [CLAIM-178](../../record/claims.d/CLAIM-178.md) — A manuscript is a view over the argument *(Active)*: 13 rest on it, interpretive
 - [CLAIM-1292](../../record/claims.d/CLAIM-1292.md) — One tangle need not be a flood of papers *(Proposed)*: 8 rest on it, interpretive
 - [CLAIM-402](../../record/claims.d/CLAIM-402.md) — Predictive success not via own use warrants kinds *(Active)*: 7 rest on it, interpretive
 - [CLAIM-1258](../../record/claims.d/CLAIM-1258.md) — Legible form is split from productive form *(Proposed)*: 6 rest on it, interpretive
 - [CLAIM-668](../../record/claims.d/CLAIM-668.md) — A shared record shows standing, not belief *(Active)*: 5 rest on it, interpretive
 
-Promotion candidates (Proposed, 5 or more rest on it): [CLAIM-178](../../record/claims.d/CLAIM-178.md), [CLAIM-1258](../../record/claims.d/CLAIM-1258.md), [CLAIM-1292](../../record/claims.d/CLAIM-1292.md).
+Promotion candidates (Proposed, 5 or more rest on it): [CLAIM-1258](../../record/claims.d/CLAIM-1258.md), [CLAIM-1292](../../record/claims.d/CLAIM-1292.md).
 
 ## Derived but not yet adopted
 
@@ -93,11 +93,11 @@ lines.
 - [CLAIM-523](../../record/claims.d/CLAIM-523.md), Active (interpretive, thesis), 55 rest on it: Discrepancy to action needs three achievements
 - [CLAIM-469](../../record/claims.d/CLAIM-469.md), Active (demonstrated, thesis), 15 rest on it: Luria is an apparatus for a record's objects [complements [CLAIM-1226](../../record/claims.d/CLAIM-1226.md)]
 - [CLAIM-324](../../record/claims.d/CLAIM-324.md), Active (empirical, thesis), 14 rest on it: The drafted manuscript dropped items unargued
+- [CLAIM-178](../../record/claims.d/CLAIM-178.md), Active (interpretive, thesis), 13 rest on it: A manuscript is a view over the argument [rests_on [CLAIM-324](../../record/claims.d/CLAIM-324.md); complements [CLAIM-1226](../../record/claims.d/CLAIM-1226.md)]
 - [CLAIM-402](../../record/claims.d/CLAIM-402.md), Active (interpretive, thesis), 7 rest on it: Predictive success not via own use warrants kinds [grounds [THEORY-839](../../record/theory.d/THEORY-839.md), [THEORY-862](../../record/theory.d/THEORY-862.md)]
 - [CLAIM-668](../../record/claims.d/CLAIM-668.md), Active (interpretive, thesis), 5 rest on it: A shared record shows standing, not belief [grounds [THEORY-1732](../../record/theory.d/THEORY-1732.md); complements [CLAIM-1273](../../record/claims.d/CLAIM-1273.md)]
 - [CLAIM-299](../../record/claims.d/CLAIM-299.md), Active (demonstrated, thesis), 0 rest on it: Sufficiency, accountability, correctness split
 - [CLAIM-466](../../record/claims.d/CLAIM-466.md), Active (demonstrated, thesis), 0 rest on it: Selection and self-scoring lock-in need two cures
-- [CLAIM-178](../../record/claims.d/CLAIM-178.md), Proposed (interpretive, thesis), 13 rest on it: A manuscript is a view over the argument [rests_on [CLAIM-324](../../record/claims.d/CLAIM-324.md); complements [CLAIM-1226](../../record/claims.d/CLAIM-1226.md)]
 - [CLAIM-1292](../../record/claims.d/CLAIM-1292.md), Proposed (interpretive, thesis), 8 rest on it: One tangle need not be a flood of papers [rests_on [CLAIM-178](../../record/claims.d/CLAIM-178.md); complements [CLAIM-1224](../../record/claims.d/CLAIM-1224.md), [CLAIM-1283](../../record/claims.d/CLAIM-1283.md), [CLAIM-1306](../../record/claims.d/CLAIM-1306.md)]
 - [CLAIM-1258](../../record/claims.d/CLAIM-1258.md), Proposed (interpretive, thesis), 6 rest on it: Legible form is split from productive form [rests_on [CLAIM-1292](../../record/claims.d/CLAIM-1292.md), [CLAIM-178](../../record/claims.d/CLAIM-178.md)]
 - [CLAIM-1213](../../record/claims.d/CLAIM-1213.md), Proposed (interpretive, thesis), 2 rest on it: Show your work, for educators [rests_on [CLAIM-668](../../record/claims.d/CLAIM-668.md)]

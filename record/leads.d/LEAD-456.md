@@ -1,5 +1,8 @@
 ---
+number: 456
 status: Open
+formerly:
+- LEAD-tmpld774
 title: 'Read Cusimano and Sterner (2019) and apply Montévil and Mossio''s definitions of closure of constraints to a candle flame, constraint by constraint'
 version: 1
 stage: idea
@@ -27,7 +30,7 @@ summary: >-
   192353).
 ---
 
-# LEAD-tmpld774: Read Cusimano and Sterner (2019) and apply Montévil and Mossio's definitions of closure of constraints to a candle flame, constraint by constraint
+# LEAD-456: Read Cusimano and Sterner (2019) and apply Montévil and Mossio's definitions of closure of constraints to a candle flame, constraint by constraint
 
 ## The plan
 

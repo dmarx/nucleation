@@ -4,7 +4,7 @@
 
 Each claim an argument concludes, its arguments beneath it, and beneath each argument the claims that undercut it. An argument's status is credence in its inference, not in its conclusion ([ADR-059](../record/decisions.d/ADR-059.md)), so a Rejected argument under an Active claim is one route that failed.
 
-**argued_for** · `(c:CLAIM)<-[:concludes]-(g:ARG)` · 333 matches
+**argued_for** · `(c:CLAIM)<-[:concludes]-(g:ARG)` · 334 matches
 
 **argued_for_undercut** · `(c:CLAIM)<-[:concludes]-(g:ARG)<-[:undercuts]-(u:CLAIM)` · 41 matches
 
@@ -75,7 +75,7 @@ Each claim an argument concludes, its arguments beneath it, and beneath each arg
 - [CLAIM-105](../record/claims.d/CLAIM-105.md) — Local meanings kept, global structure changed *(Proposed, thesis)*
   - [ARG-032](../record/arguments.d/ARG-032.md) — Parity triangle → global structure changed *(Rejected, evidence)*
     - [CLAIM-219](../record/claims.d/CLAIM-219.md) — Overlap consistency moves by at most 2ε *(Active, counter)*
-- [CLAIM-1060](../record/claims.d/CLAIM-1060.md) — Governance allocates resources across time *(Proposed, thesis)*
+- [CLAIM-1060](../record/claims.d/CLAIM-1060.md) — Governance allocates resources across time *(Active, thesis)*
   - [ARG-238](../record/arguments.d/ARG-238.md) — Stored work → governance across time *(Active, abduction)*
 - [CLAIM-1076](../record/claims.d/CLAIM-1076.md) — PTSD and context sampling: weak support *(Proposed, thesis)*
   - [ARG-224](../record/arguments.d/ARG-224.md) — Zidda's eye-tracking → PTSD context sampling *(Proposed, evidence)*
@@ -128,8 +128,10 @@ Each claim an argument concludes, its arguments beneath it, and beneath each arg
   - [ARG-243](../record/arguments.d/ARG-243.md) — Sanction-lift test → standing limits optimizing *(Active, analogy)*
 - [CLAIM-1256](../record/claims.d/CLAIM-1256.md) — Over-reliable providers lower resilience *(Active, thesis)*
   - [ARG-257](../record/arguments.d/ARG-257.md) — Chubby outage → over-reliance lowers resilience *(Active, evidence)*
-- [CLAIM-1270](../record/claims.d/CLAIM-1270.md) — Process contracts hide in ordinary behaviour *(Proposed, thesis)*
-  - [ARG-241](../record/arguments.d/ARG-241.md) — Priority inversion → hidden process contracts *(Proposed, existence)*
+- [CLAIM-1262](../record/claims.d/CLAIM-1262.md) — Mobilization scaled by tolerance and horizon *(Active, thesis)*
+  - [ARG-315](../record/arguments.d/ARG-315.md) — Alerting on SLOs, read, supports mobilization scaled by tolerance and horizon but not ranking by cost to the allowance *(Proposed, evidence)*
+- [CLAIM-1270](../record/claims.d/CLAIM-1270.md) — Process contracts hide in ordinary behaviour *(Active, thesis)*
+  - [ARG-241](../record/arguments.d/ARG-241.md) — Priority inversion → hidden process contracts *(Active, existence)*
 - [CLAIM-1275](../record/claims.d/CLAIM-1275.md) — Seed, organization and perspective persist apart *(Active, thesis)*
   - [ARG-248](../record/arguments.d/ARG-248.md) — Achievement partial order → memetic dimensions *(Rejected, analogy)*
     - [CLAIM-1955](../record/claims.d/CLAIM-1955.md) — Memetic nucleation needs no order among the properties of memetic success *(Active, thesis)*
@@ -151,13 +153,13 @@ Each claim an argument concludes, its arguments beneath it, and beneath each arg
     - [CLAIM-1957](../record/claims.d/CLAIM-1957.md) — The problems a cooperative solution creates are themselves cooperation problems *(Active, thesis)*
 - [CLAIM-1319](../record/claims.d/CLAIM-1319.md) — Invoking a relationship can change it *(Active, thesis)*
   - [ARG-246](../record/arguments.d/ARG-246.md) — Stored-work cost model → invoking changes relation *(Active, formal-application)*
-- [CLAIM-1343](../record/claims.d/CLAIM-1343.md) — Reliance on restraint makes departures costly *(Proposed, thesis)*
+- [CLAIM-1343](../record/claims.d/CLAIM-1343.md) — Reliance on restraint makes departures costly *(Active, thesis)*
   - [ARG-251](../record/arguments.d/ARG-251.md) — Chubby and two-term norm → reliance on restraint *(Proposed, analogy)*
 - [CLAIM-1352](../record/claims.d/CLAIM-1352.md) — Competence and valuation can sustain an interest *(Proposed, thesis)*
   - [ARG-261](../record/arguments.d/ARG-261.md) — Coupled interest model → support seeds lasting interest *(Rejected, formal-application)*
 - [CLAIM-1362](../record/claims.d/CLAIM-1362.md) — Reliance and revision arrive together here *(Proposed, thesis)*
   - [ARG-267](../record/arguments.d/ARG-267.md) — Matched-age revision rates, as evidence, show reliance and revision coupled *(Proposed, evidence)*
-- [CLAIM-1363](../record/claims.d/CLAIM-1363.md) — What generalizes to reward tampering is specification gaming, not influence over the evaluator *(Proposed, counter)*
+- [CLAIM-1363](../record/claims.d/CLAIM-1363.md) — What generalizes to reward tampering is specification gaming, not influence over the evaluator *(Active, counter)*
   - [ARG-269](../record/arguments.d/ARG-269.md) — Denison et al.'s curriculum results, as evidence, favour specification gaming over influence on the evaluator only through the model's stated reasoning, and do not discriminate between them *(Active, evidence)*
 - [CLAIM-1387](../record/claims.d/CLAIM-1387.md) — Sycophancy is imitated in pretraining and selected for in post-training *(Proposed, thesis)*
   - [ARG-299](../record/arguments.d/ARG-299.md) — Perez et al.'s RLHF-step results, as evidence, do not show that preference training makes models more sycophantic *(Rejected, evidence)*
@@ -170,12 +172,12 @@ Each claim an argument concludes, its arguments beneath it, and beneath each arg
 - [CLAIM-1393](../record/claims.d/CLAIM-1393.md) — A bounded evaluator reads cheap signals, and what is optimized against them learns the signals *(Proposed, thesis)*
   - [ARG-279](../record/arguments.d/ARG-279.md) — The signal-only construction, by existence, shows that raising detection can make substantive work pay, the first remedy for a gamed bounded evaluator, and not that detection is affordable *(Active, existence)*
 - [CLAIM-1398](../record/claims.d/CLAIM-1398.md) — Paperclip maximizing is already here, in which objectives may steer behaviour *(Proposed, thesis)*
-  - [ARG-264](../record/arguments.d/ARG-264.md) — The paperclip maximizer, by analogy, carries to the firm and the attention economy for a narrow criterion steering behaviour, not for unbounded maximization *(Proposed, analogy)*
+  - [ARG-264](../record/arguments.d/ARG-264.md) — The paperclip maximizer, by analogy, carries to the firm and the attention economy for a narrow criterion steering behaviour, not for unbounded maximization *(Active, analogy)*
 - [CLAIM-1403](../record/claims.d/CLAIM-1403.md) — A tier is priced by retrieval noise and recovery *(Proposed, thesis)*
   - [ARG-262](../record/arguments.d/ARG-262.md) — The filing rule, generalized from admission to availability, prices an entry's tier *(Proposed, generalization)*
 - [CLAIM-1437](../record/claims.d/CLAIM-1437.md) — Emotion communicates affect to the grantor *(Proposed, thesis)*
   - [ARG-314](../record/arguments.d/ARG-314.md) — Scarantino's affective pragmatics, as a source, supports the claim reading's split of state from communicative act and its thin sense of communicating, but not its naming of the act as the emotion *(Proposed, source)*
-- [CLAIM-1443](../record/claims.d/CLAIM-1443.md) — Optimization turns pathological by eroding its evaluators *(Proposed, thesis)*
+- [CLAIM-1443](../record/claims.d/CLAIM-1443.md) — Optimization turns pathological by eroding its evaluators *(Active, thesis)*
   - [ARG-265](../record/arguments.d/ARG-265.md) — Six failure cases, by generalization, show that optimization's pathology is eroded evaluation *(Rejected, generalization)*
     - [CLAIM-1953](../record/claims.d/CLAIM-1953.md) — Cases chosen because they failed cannot show what marks a pathology *(Active, thesis)*
 - [CLAIM-1444](../record/claims.d/CLAIM-1444.md) — The model's narrative priors can be the dyad's attractor *(Proposed, thesis)*
@@ -338,13 +340,13 @@ Each claim an argument concludes, its arguments beneath it, and beneath each arg
     - [CLAIM-561](../record/claims.d/CLAIM-561.md) — Mobilize early though cancellation is likely *(Active, thesis)*
 - [CLAIM-588](../record/claims.d/CLAIM-588.md) — Relieve, redistribute, exploit: three targets *(Active, thesis)*
   - [ARG-054](../record/arguments.d/ARG-054.md) — Prestress → relieve, redistribute, exploit *(Active, analogy)*
-- [CLAIM-606](../record/claims.d/CLAIM-606.md) — Three ways a localized structure persists *(Proposed, thesis)*
+- [CLAIM-606](../record/claims.d/CLAIM-606.md) — Three ways a localized structure persists *(Active, thesis)*
   - [ARG-111](../record/arguments.d/ARG-111.md) — Soliton charge sectors → how structures persist *(Proposed, formal-application)*
 - [CLAIM-612](../record/claims.d/CLAIM-612.md) — Survivor statistics settle while failure is sure *(Active, thesis)*
   - [ARG-056](../record/arguments.d/ARG-056.md) — Absorbing chain → survivors settle, failure sure *(Proposed, existence)*
 - [CLAIM-613](../record/claims.d/CLAIM-613.md) — A fork can empower a suppressed disposition *(Proposed, thesis)*
   - [ARG-069](../record/arguments.d/ARG-069.md) — Hirschman's exit → fork empowers the suppressed *(Proposed, analogy)*
-- [CLAIM-614](../record/claims.d/CLAIM-614.md) — Reproducing non-legibility is a further wrong *(Proposed, thesis)*
+- [CLAIM-614](../record/claims.d/CLAIM-614.md) — Reproducing non-legibility is a further wrong *(Active, thesis)*
   - [ARG-228](../record/arguments.d/ARG-228.md) — Matched outcomes → suppressing standing wrongs *(Active, existence)*
 - [CLAIM-615](../record/claims.d/CLAIM-615.md) — Identity is carried by causal transmission *(Active, thesis)*
   - [ARG-075](../record/arguments.d/ARG-075.md) — Isomorphic twins → identity by transmission *(Proposed, analogy)*
@@ -359,7 +361,7 @@ Each claim an argument concludes, its arguments beneath it, and beneath each arg
   - [ARG-070](../record/arguments.d/ARG-070.md) — Pohlhaus → suppressed challenge as success *(Deferred, source)*
 - [CLAIM-623](../record/claims.d/CLAIM-623.md) — Forgetting a mechanism can break gluing *(Proposed, thesis)*
   - [ARG-074](../record/arguments.d/ARG-074.md) — Hidden mode → forgetting breaks gluing *(Proposed, existence)*
-- [CLAIM-624](../record/claims.d/CLAIM-624.md) — A second-order duty of answerability *(Proposed, thesis)*
+- [CLAIM-624](../record/claims.d/CLAIM-624.md) — A second-order duty of answerability *(Active, thesis)*
   - [ARG-055](../record/arguments.d/ARG-055.md) — Institutions A and B → answerability duty *(Active, existence)*
   - [ARG-058](../record/arguments.d/ARG-058.md) — Conditional corrective value → answerability duty *(Proposed, reductio)*
   - [ARG-062](../record/arguments.d/ARG-062.md) — Challenger to Columbia → answerability duty *(Proposed, evidence)*
@@ -382,7 +384,7 @@ Each claim an argument concludes, its arguments beneath it, and beneath each arg
 - [CLAIM-649](../record/claims.d/CLAIM-649.md) — Absent response is diagnostic evidence *(Proposed, thesis)*
   - [ARG-084](../record/arguments.d/ARG-084.md) — Debugger's test → absent response diagnostic *(Proposed, formal-application)*
   - [ARG-085](../record/arguments.d/ARG-085.md) — Fire-alarm probes → absent response diagnostic *(Proposed, evidence)*
-- [CLAIM-650](../record/claims.d/CLAIM-650.md) — A designed alarm's content can be false *(Proposed, thesis)*
+- [CLAIM-650](../record/claims.d/CLAIM-650.md) — A designed alarm's content can be false *(Active, thesis)*
   - [ARG-081](../record/arguments.d/ARG-081.md) — Grice → false alarm content *(Rejected, formal-application)*
   - [ARG-082](../record/arguments.d/ARG-082.md) — Grice's factivity test → steam alarm content *(Proposed, formal-application)*
   - [ARG-204](../record/arguments.d/ARG-204.md) — Millikan → designed alarm can be false *(Proposed, source)*
@@ -403,7 +405,7 @@ Each claim an argument concludes, its arguments beneath it, and beneath each arg
   - [ARG-094](../record/arguments.d/ARG-094.md) — Sickness behaviour → parasite control not agency *(Proposed, contrast)*
 - [CLAIM-663](../record/claims.d/CLAIM-663.md) — PASS@(k,T) is resource-bounded realization *(Proposed, thesis)*
   - [ARG-093](../record/arguments.d/ARG-093.md) — PASS@(k,T) scoring → bounded realization *(Proposed, analogy)*
-- [CLAIM-666](../record/claims.d/CLAIM-666.md) — Faithful migration preserves accountability *(Proposed, thesis)*
+- [CLAIM-666](../record/claims.d/CLAIM-666.md) — Faithful migration preserves accountability *(Active, thesis)*
   - [ARG-096](../record/arguments.d/ARG-096.md) — Unmade inference → migration keeps accountability *(Proposed, existence)*
 - [CLAIM-667](../record/claims.d/CLAIM-667.md) — Governed schema change helps where categories fail *(Active, thesis)*
   - [ARG-098](../record/arguments.d/ARG-098.md) — EvoOntology → governed schema change helps *(Rejected, evidence)*
@@ -429,7 +431,7 @@ Each claim an argument concludes, its arguments beneath it, and beneath each arg
 - [CLAIM-680](../record/claims.d/CLAIM-680.md) — Judged worth licenses cultivation, not coercion *(Proposed, thesis)*
   - [ARG-106](../record/arguments.d/ARG-106.md) — Wolf's Tanner Lectures → three flourishing claims *(Proposed, source)*
 - [CLAIM-682](../record/claims.d/CLAIM-682.md) — Three-condition test for dominating dependence *(Active, thesis)*
-  - [ARG-109](../record/arguments.d/ARG-109.md) — Han, Benjamin, Marcuse → dominating dependence *(Proposed, evidence)*
+  - [ARG-109](../record/arguments.d/ARG-109.md) — Han, Benjamin, Marcuse → dominating dependence *(Active, evidence)*
 - [CLAIM-683](../record/claims.d/CLAIM-683.md) — Targeting measured meaning displaces it *(Proposed, thesis)*
   - [ARG-106](../record/arguments.d/ARG-106.md) — Wolf's Tanner Lectures → three flourishing claims *(Proposed, source)*
 - [CLAIM-684](../record/claims.d/CLAIM-684.md) — Burden rises with durable narrowing *(Active, thesis)*
@@ -442,7 +444,7 @@ Each claim an argument concludes, its arguments beneath it, and beneath each arg
   - [ARG-112](../record/arguments.d/ARG-112.md) — Two hospitals → traceability not attribution *(Proposed, existence)*
 - [CLAIM-720](../record/claims.d/CLAIM-720.md) — Inalienability limits powers, not exercise *(Active, thesis)*
   - [ARG-117](../record/arguments.d/ARG-117.md) — Locke → inalienability limits powers *(Active, source)*
-- [CLAIM-726](../record/claims.d/CLAIM-726.md) — Arranged wrongs: true accusation vindicates none *(Proposed, thesis)*
+- [CLAIM-726](../record/claims.d/CLAIM-726.md) — Arranged wrongs: true accusation vindicates none *(Active, thesis)*
   - [ARG-115](../record/arguments.d/ARG-115.md) — Keller's teachers → arranged wrongs *(Proposed, source)*
 - [CLAIM-728](../record/claims.d/CLAIM-728.md) — Residual control leaves terms at discretion *(Proposed, thesis)*
   - [ARG-116](../record/arguments.d/ARG-116.md) — Grossman and Hart → residual control, discretion *(Proposed, source)*
@@ -496,7 +498,7 @@ Each claim an argument concludes, its arguments beneath it, and beneath each arg
   - [ARG-152](../record/arguments.d/ARG-152.md) — Bialek et al. → criticality not max complexity *(Proposed, evidence)*
 - [CLAIM-806](../record/claims.d/CLAIM-806.md) — Linear attachment is balanced at a boundary *(Proposed, thesis)*
   - [ARG-184](../record/arguments.d/ARG-184.md) — Krapivsky–Redner–Leyvraz → linear at boundary *(Proposed, source)*
-- [CLAIM-807](../record/claims.d/CLAIM-807.md) — Newly active feature is quiet but consequential *(Proposed, thesis)*
+- [CLAIM-807](../record/claims.d/CLAIM-807.md) — Newly active feature is quiet but consequential *(Active, thesis)*
   - [ARG-190](../record/arguments.d/ARG-190.md) — Yang's pitchfork → quiet but consequential feature *(Rejected, evidence)*
 - [CLAIM-808](../record/claims.d/CLAIM-808.md) — Watanabe strata connect to hyperribbons *(Proposed, thesis)*
   - [ARG-131](../record/arguments.d/ARG-131.md) — Transtrum et al. → Watanabe strata, hyperribbons *(Proposed, evidence)*
@@ -510,7 +512,7 @@ Each claim an argument concludes, its arguments beneath it, and beneath each arg
   - [ARG-199](../record/arguments.d/ARG-199.md) — Calvet's Boolean reservoirs → criticality reshapes *(Proposed, evidence)*
 - [CLAIM-810](../record/claims.d/CLAIM-810.md) — Hierarchy of structure is not of causation *(Proposed, thesis)*
   - [ARG-187](../record/arguments.d/ARG-187.md) — SURD on turbulence → structure not causation *(Rejected, evidence)*
-- [CLAIM-811](../record/claims.d/CLAIM-811.md) — Relaxation rate not fixed by learning coefficient *(Proposed, thesis)*
+- [CLAIM-811](../record/claims.d/CLAIM-811.md) — Relaxation rate not fixed by learning coefficient *(Active, thesis)*
   - [ARG-157](../record/arguments.d/ARG-157.md) — Wei et al. first integral → rate not set by LLC *(Rejected, evidence)*
   - [ARG-158](../record/arguments.d/ARG-158.md) — Amari's cubic gradient → rate not set by LLC *(Proposed, evidence)*
 - [CLAIM-812](../record/claims.d/CLAIM-812.md) — Sloppiness and strata meet twice, part once *(Active, thesis)*
@@ -543,7 +545,7 @@ Each claim an argument concludes, its arguments beneath it, and beneath each arg
   - [ARG-135](../record/arguments.d/ARG-135.md) — Benaych-Georges–Nadakuditi → alignment thresholds *(Proposed, formal-application)*
   - [ARG-145](../record/arguments.d/ARG-145.md) — Baik–Ben Arous–Péché → spiked thresholds *(Proposed, source)*
   - [ARG-151](../record/arguments.d/ARG-151.md) — Baik–Silverstein → spiked thresholds extended *(Proposed, formal-application)*
-- [CLAIM-828](../record/claims.d/CLAIM-828.md) — Gated features follow a partial order *(Proposed, thesis)*
+- [CLAIM-828](../record/claims.d/CLAIM-828.md) — Gated features follow a partial order *(Active, thesis)*
   - [ARG-191](../record/arguments.d/ARG-191.md) — Lee et al. influence → gated partial order *(Rejected, evidence)*
 - [CLAIM-829](../record/claims.d/CLAIM-829.md) — Bulk-and-tail as vanishing separating scale *(Proposed, thesis)*
   - [ARG-136](../record/arguments.d/ARG-136.md) — Branching cascades → bulk-and-tail, two readings *(Proposed, evidence)*
@@ -554,7 +556,7 @@ Each claim an argument concludes, its arguments beneath it, and beneath each arg
   - [ARG-161](../record/arguments.d/ARG-161.md) — Transtrum–Qiu → reduction opposes differentiation *(Proposed, evidence)*
 - [CLAIM-835](../record/claims.d/CLAIM-835.md) — Smallness of a direction depends on the metric *(Active, thesis)*
   - [ARG-139](../record/arguments.d/ARG-139.md) — Small spectral directions → metric-relative size *(Proposed, evidence)*
-- [CLAIM-837](../record/claims.d/CLAIM-837.md) — Active features hide in the noise bulk *(Proposed, thesis)*
+- [CLAIM-837](../record/claims.d/CLAIM-837.md) — Active features hide in the noise bulk *(Active, thesis)*
   - [ARG-145](../record/arguments.d/ARG-145.md) — Baik–Ben Arous–Péché → spiked thresholds *(Proposed, source)*
   - [ARG-151](../record/arguments.d/ARG-151.md) — Baik–Silverstein → spiked thresholds extended *(Proposed, formal-application)*
 - [CLAIM-839](../record/claims.d/CLAIM-839.md) — Learning as a branching order of distinctions *(Active, thesis)*
@@ -609,7 +611,7 @@ Each claim an argument concludes, its arguments beneath it, and beneath each arg
   - [ARG-249](../record/arguments.d/ARG-249.md) — Martin-Löf's readings → typed specification *(Proposed, analogy)*
   - [ARG-253](../record/arguments.d/ARG-253.md) — Martin-Löf's subsets → typed specification *(Proposed, analogy)*
   - [ARG-255](../record/arguments.d/ARG-255.md) — Martin-Löf's universes → typed specification *(Proposed, analogy)*
-- [CLAIM-960](../record/claims.d/CLAIM-960.md) — Bare arrangements add no constituent duties *(Proposed, thesis)*
+- [CLAIM-960](../record/claims.d/CLAIM-960.md) — Bare arrangements add no constituent duties *(Active, thesis)*
   - [ARG-207](../record/arguments.d/ARG-207.md) — Member and non-member → no constituent duties *(Active, contrast)*
 - [CLAIM-983](../record/claims.d/CLAIM-983.md) — Maintainer is channel, not content transmitted *(Proposed, thesis)*
   - [ARG-216](../record/arguments.d/ARG-216.md) — Replaced collective → maintainer as channel *(Proposed, analogy)*

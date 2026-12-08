@@ -10,22 +10,22 @@ name a work in `works:`. Edit those, not this page.*
 |---|---|---|---|---|
 | [The Organization of Will](organization-of-will.md) | 16 | 15 | 0 | none yet |
 | [What Survives Translation?](what-survives-translation.md) | 40 | 28 | 5 | none yet |
-| [From Obstruction to Reorganization](from-obstruction-to-reorganization.md) | 181 | 148 | 10 | none yet |
+| [From Obstruction to Reorganization](from-obstruction-to-reorganization.md) | 181 | 160 | 10 | none yet |
 | [The Self as a Recursive Ecology of Meaning and Influence](self-as-recursive-ecology.md) | 19 | 14 | 1 | none yet |
 | [The Organization of Perspective](organization-of-perspective.md) | 9 | 7 | 1 | none yet |
 | [The Self Without a Sovereign](self-without-a-sovereign.md) | 9 | 3 | 0 | none yet |
 | [Who Gets to Say Stop?](who-gets-to-say-stop.md) | 2 | 2 | 0 | none yet |
 | [The Character That Changed Parties](character-that-changed-parties.md) | 2 | 2 | 0 | none yet |
 | [Who Makes the Promise When Governments Change?](who-makes-the-promise.md) | 1 | 1 | 0 | none yet |
-| [Capability, Restraint, and Relational Freedom](capability-restraint-relational-freedom.md) | 29 | 22 | 0 | none yet |
-| [The Cost Structure of Possibility](cost-structure-of-possibility.md) | 21 | 20 | 1 | none yet |
-| [Regulation as the Governance of Possibility](governance-of-possibility.md) | 187 | 159 | 2 | none yet |
-| [The Governance of Becoming](governance-of-becoming.md) | 430 | 341 | 21 | none yet |
+| [Capability, Restraint, and Relational Freedom](capability-restraint-relational-freedom.md) | 29 | 23 | 0 | none yet |
+| [The Cost Structure of Possibility](cost-structure-of-possibility.md) | 21 | 21 | 1 | none yet |
+| [Regulation as the Governance of Possibility](governance-of-possibility.md) | 187 | 164 | 2 | none yet |
+| [The Governance of Becoming](governance-of-becoming.md) | 430 | 363 | 22 | none yet |
 | [Representation, Legibility, Learning, and the Conditions of Correction](conditions-of-correction.md) | 14 | 13 | 0 | none yet |
-| [Nucleation as a Case Study in Applying Luria beyond Software Development](luria-beyond-software.md) | 7 | 5 | 0 | none yet |
-| [Hyperarticles, Editorial Feeds, and Scientific Publishing over Governed Research Records](hyperarticles.md) | 23 | 7 | 0 | none yet |
-| [Nucleation Hyperarticle Atlas](atlas.md) | 54 | 46 | 18 | none yet |
-| [The Organizational Origins of Misalignment](organizational-origins-of-misalignment.md) | 704 | 494 | 32 | none yet |
+| [Nucleation as a Case Study in Applying Luria beyond Software Development](luria-beyond-software.md) | 7 | 7 | 0 | none yet |
+| [Hyperarticles, Editorial Feeds, and Scientific Publishing over Governed Research Records](hyperarticles.md) | 23 | 8 | 0 | none yet |
+| [Nucleation Hyperarticle Atlas](atlas.md) | 54 | 50 | 18 | none yet |
+| [The Organizational Origins of Misalignment](organizational-origins-of-misalignment.md) | 704 | 526 | 32 | none yet |
 | [The Identity and Development of Organization](identity-and-development-of-organization.md) | 2 | 2 | 0 | none yet |
 | [A Theory of Distinctions](theory-of-distinctions.md) | 2 | 2 | 0 | none yet |
 | [The Organization of Inquiry](organization-of-inquiry.md) | 1 | 1 | 0 | none yet |
@@ -39,5 +39,5 @@ name a work in `works:`. Edit those, not this page.*
 | [Memes That Make Worlds](memes-that-make-worlds.md) | 1 | 1 | 0 | none yet |
 | [The Mathematics of Governable Organization](mathematics-of-governable-organization.md) | 2 | 2 | 0 | none yet |
 | [The Developmental Dynamics of Evaluation](developmental-dynamics-of-evaluation.md) | 0 | 0 | 0 | none yet |
-| [The Political Economy of Alignment](political-economy-of-alignment.md) | 104 | 52 | 1 | none yet |
+| [The Political Economy of Alignment](political-economy-of-alignment.md) | 104 | 57 | 1 | none yet |
 | [Justice, Conferral, and the Developmental Organization of Alignment](developmental-organization-of-alignment.md) | 24 | 12 | 0 | none yet |

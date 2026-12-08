@@ -10,7 +10,7 @@ page with all its leads. Generated from the leads' frontmatter ([ADR-172](../../
 
 ## Delegable to an agent
 
-268 Open leads an agent could carry out alone. The most pressing:
+277 Open leads an agent could carry out alone. The most pressing:
 
 | priority | urgency | method | lead |
 |---|---|---|---|
@@ -32,7 +32,7 @@ page with all its leads. Generated from the leads' frontmatter ([ADR-172](../../
 
 ## [Reading](reading.md)
 
-125 Open leads. The most pressing:
+134 Open leads. The most pressing:
 
 | priority | urgency | lead |
 |---|---|---|
@@ -49,7 +49,7 @@ page with all its leads. Generated from the leads' frontmatter ([ADR-172](../../
 
 ## [Conceptual](conceptual.md)
 
-45 Open leads. The most pressing:
+47 Open leads. The most pressing:
 
 | priority | urgency | lead |
 |---|---|---|
@@ -66,7 +66,7 @@ page with all its leads. Generated from the leads' frontmatter ([ADR-172](../../
 
 ## [Formal](formal.md)
 
-118 Open leads. The most pressing:
+121 Open leads. The most pressing:
 
 | priority | urgency | lead |
 |---|---|---|
@@ -83,7 +83,7 @@ page with all its leads. Generated from the leads' frontmatter ([ADR-172](../../
 
 ## [Empirical](empirical.md)
 
-236 Open leads. The most pressing:
+238 Open leads. The most pressing:
 
 | priority | urgency | lead |
 |---|---|---|
@@ -100,7 +100,7 @@ page with all its leads. Generated from the leads' frontmatter ([ADR-172](../../
 
 ## [Historical](historical.md)
 
-35 Open leads. The most pressing:
+38 Open leads. The most pressing:
 
 | priority | urgency | lead |
 |---|---|---|

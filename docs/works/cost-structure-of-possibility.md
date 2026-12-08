@@ -18,7 +18,7 @@ None yet. A work's summary is an EXEC that carries `works: [cost-structure-of-po
 
 | scheme | in force | Proposed | other | total |
 |---|---|---|---|---|
-| CLAIM | 20 | 1 | 0 | 21 |
+| CLAIM | 21 | 0 | 0 | 21 |
 | ARG | 0 | 1 | 0 | 1 |
 
 ## Open questions
@@ -203,7 +203,7 @@ lines.
 - [CLAIM-760](../../record/claims.d/CLAIM-760.md), Active (interpretive, thesis), 2 rest on it: Cheaper is not work saved [rests_on [CLAIM-303](../../record/claims.d/CLAIM-303.md); complements [CLAIM-761](../../record/claims.d/CLAIM-761.md)]
 - [CLAIM-184](../../record/claims.d/CLAIM-184.md), Active (interpretive, counter), 1 rest on it: Anchors entrench early framings [grounds [LIT-920](../../record/literature.d/LIT-920.md), [THEORY-132](../../record/theory.d/THEORY-132.md), [THEORY-136](../../record/theory.d/THEORY-136.md), [THEORY-178](../../record/theory.d/THEORY-178.md)]
 - [CLAIM-762](../../record/claims.d/CLAIM-762.md), Active (interpretive, thesis), 1 rest on it: Collapsed equivalences become new distinctions [rests_on [CLAIM-478](../../record/claims.d/CLAIM-478.md)]
-- [CLAIM-295](../../record/claims.d/CLAIM-295.md), Proposed (interpretive, thesis), 0 rest on it: Records of justification widen sufficiency
+- [CLAIM-295](../../record/claims.d/CLAIM-295.md), Active (interpretive, thesis), 0 rest on it: Records of justification widen sufficiency
 
 ### ARG
 

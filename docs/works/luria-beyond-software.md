@@ -18,7 +18,7 @@ None yet. A work's summary is an EXEC that carries `works: [luria-beyond-softwar
 
 | scheme | in force | Proposed | other | total |
 |---|---|---|---|---|
-| CLAIM | 5 | 2 | 0 | 7 |
+| CLAIM | 7 | 0 | 0 | 7 |
 
 ## Open questions
 
@@ -37,10 +37,10 @@ luria's pending report counts.
 - [CLAIM-177](../../record/claims.d/CLAIM-177.md) — Memoryless collaboration loses the argument *(Active)*: 38 rest on it, empirical
 - [CLAIM-419](../../record/claims.d/CLAIM-419.md) — Ungrammatical moves amend the grammar *(Active)*: 18 rest on it, empirical
 - [CLAIM-324](../../record/claims.d/CLAIM-324.md) — The drafted manuscript dropped items unargued *(Active)*: 14 rest on it, empirical
-- [CLAIM-178](../../record/claims.d/CLAIM-178.md) — A manuscript is a view over the argument *(Proposed)*: 13 rest on it, interpretive
-- [CLAIM-181](../../record/claims.d/CLAIM-181.md) — Record fixes the grammar, not the shape *(Proposed)*: 11 rest on it, interpretive
+- [CLAIM-178](../../record/claims.d/CLAIM-178.md) — A manuscript is a view over the argument *(Active)*: 13 rest on it, interpretive
+- [CLAIM-181](../../record/claims.d/CLAIM-181.md) — Record fixes the grammar, not the shape *(Active)*: 11 rest on it, interpretive
 
-Promotion candidates (Proposed, 5 or more rest on it): [CLAIM-178](../../record/claims.d/CLAIM-178.md), [CLAIM-181](../../record/claims.d/CLAIM-181.md).
+Promotion candidates (Proposed, 5 or more rest on it): none.
 
 ## Derived but not yet adopted
 
@@ -82,9 +82,9 @@ lines.
 - [CLAIM-177](../../record/claims.d/CLAIM-177.md), Active (empirical, thesis), 38 rest on it: Memoryless collaboration loses the argument
 - [CLAIM-419](../../record/claims.d/CLAIM-419.md), Active (empirical, counter), 18 rest on it: Ungrammatical moves amend the grammar [objects_to [CLAIM-181](../../record/claims.d/CLAIM-181.md)]
 - [CLAIM-324](../../record/claims.d/CLAIM-324.md), Active (empirical, thesis), 14 rest on it: The drafted manuscript dropped items unargued
+- [CLAIM-178](../../record/claims.d/CLAIM-178.md), Active (interpretive, thesis), 13 rest on it: A manuscript is a view over the argument [rests_on [CLAIM-177](../../record/claims.d/CLAIM-177.md), [CLAIM-324](../../record/claims.d/CLAIM-324.md)]
+- [CLAIM-181](../../record/claims.d/CLAIM-181.md), Active (interpretive, counter), 11 rest on it: Record fixes the grammar, not the shape [grounds [LIT-756](../../record/literature.d/LIT-756.md); objects_to [CLAIM-178](../../record/claims.d/CLAIM-178.md)]
 - [CLAIM-667](../../record/claims.d/CLAIM-667.md), Active (empirical, thesis), 1 rest on it: Governed schema change helps where categories fail
-- [CLAIM-178](../../record/claims.d/CLAIM-178.md), Proposed (interpretive, thesis), 13 rest on it: A manuscript is a view over the argument [rests_on [CLAIM-177](../../record/claims.d/CLAIM-177.md), [CLAIM-324](../../record/claims.d/CLAIM-324.md)]
-- [CLAIM-181](../../record/claims.d/CLAIM-181.md), Proposed (interpretive, counter), 11 rest on it: Record fixes the grammar, not the shape [grounds [LIT-756](../../record/literature.d/LIT-756.md); objects_to [CLAIM-178](../../record/claims.d/CLAIM-178.md)]
 
 ## Retired, bearing on members
 

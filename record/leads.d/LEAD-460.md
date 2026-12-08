@@ -1,5 +1,8 @@
 ---
+number: 460
 status: Open
+formerly:
+- LEAD-tmpud4qt
 title: 'Read Azam, Devarajan and O''Connell''s own sense of "locally stable" for the high-aid equilibrium, from its phase diagram and Appendix, and square it with the reconstruction'
 version: 1
 stage: idea
@@ -25,7 +28,7 @@ summary: >-
   of 2026-12-08, 192353).
 ---
 
-# LEAD-tmpud4qt: Read Azam, Devarajan and O'Connell's own sense of "locally stable" for the high-aid equilibrium, from its phase diagram and Appendix, and square it with the reconstruction
+# LEAD-460: Read Azam, Devarajan and O'Connell's own sense of "locally stable" for the high-aid equilibrium, from its phase diagram and Appendix, and square it with the reconstruction
 
 ## The plan
 

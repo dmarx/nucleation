@@ -1,5 +1,8 @@
 ---
+number: 450
 status: Open
+formerly:
+- LEAD-tmpdw7fb
 title: 'Measure whether the fans judged most typical shift toward the extreme while a dispute with an outside party is salient'
 version: 1
 stage: idea
@@ -22,7 +25,7 @@ summary: >-
   owner's word.
 ---
 
-# LEAD-tmpdw7fb: Measure whether the fans judged most typical shift toward the extreme while a dispute with an outside party is salient
+# LEAD-450: Measure whether the fans judged most typical shift toward the extreme while a dispute with an outside party is salient
 
 ## The plan
 

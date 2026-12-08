@@ -8,7 +8,7 @@ most pressing first: by `priority`, lower first and 50 when unset, then by
 (`agent`) or it needs a person (`human`); blank is not yet judged. Generated from the leads' frontmatter ([ADR-172](../../record/decisions.d/ADR-172.md)). Edit the
 leads, not this page.*
 
-118 Open leads.
+121 Open leads.
 
 | priority | urgency | stage | delegation | lead | advances |
 |---|---|---|---|---|---|
@@ -97,6 +97,9 @@ leads, not this page.*
 | 50 | low | idea | agent | [LEAD-208](../../record/leads.d/LEAD-208.md): Compute the effective dimensions of the two-dimensional Ising model at and away from its critical point on one set of finite lattices, the stiff Fisher count at several sample sizes, the growth of predictive information, the relevant directions and the cluster dimension, to see which agree | [QUESTION-517](../../record/questions.d/QUESTION-517.md) |
 | 50 | low | idea | agent | [LEAD-405](../../record/leads.d/LEAD-405.md): Construct cases in which density-adaptive, error-adaptive and utility-adaptive allocation of resolution put resources in different places | [CLAIM-1859](../../record/claims.d/CLAIM-1859.md), [CLAIM-1858](../../record/claims.d/CLAIM-1858.md) |
 | 50 | low | idea | human | [LEAD-423](../../record/leads.d/LEAD-423.md): Find observable indicators that an arrangement is approaching a threshold past which gradual reform loses its option value | [QUESTION-597](../../record/questions.d/QUESTION-597.md), [CLAIM-1895](../../record/claims.d/CLAIM-1895.md), [CLAIM-1246](../../record/claims.d/CLAIM-1246.md) |
+| 50 | low | idea | agent | [LEAD-459](../../record/leads.d/LEAD-459.md): Build a version of the slow-register case's arm C with a stated cost of forming the rule, so that the archived rule's saving is computed, not implied | [CLAIM-755](../../record/claims.d/CLAIM-755.md) |
+| 50 | low | idea | agent | [LEAD-460](../../record/leads.d/LEAD-460.md): Read Azam, Devarajan and O'Connell's own sense of "locally stable" for the high-aid equilibrium, from its phase diagram and Appendix, and square it with the reconstruction | [THEORY-1483](../../record/theory.d/THEORY-1483.md) |
+| 50 | low | idea | agent | [LEAD-461](../../record/leads.d/LEAD-461.md): Simulate the cubic–quintic complex Ginzburg–Landau equation, or read the numerical work it rests on, for the four tests its reading names | [THEORY-1548](../../record/theory.d/THEORY-1548.md) |
 | 50 |  | idea | agent | [LEAD-005](../../record/leads.d/LEAD-005.md): Reproduce a known result on the thermodynamics of prediction without feedback, as the first milestone toward asking which memory a costed agent with feedback keeps | [QUESTION-494](../../record/questions.d/QUESTION-494.md) |
 | 50 |  | idea | agent | [LEAD-011](../../record/leads.d/LEAD-011.md): Show which assumptions are needed for a scalar optimum of learning to exist when what is learned changes what can later be learned | [QUESTION-495](../../record/questions.d/QUESTION-495.md) |
 | 50 |  | idea | agent | [LEAD-209](../../record/leads.d/LEAD-209.md): Write and try a protocol that reads which mechanism maintains an observed power law from how its cutoff, its rescaled distributions, its dynamics and its response to a symmetry-breaking field behave | [CLAIM-841](../../record/claims.d/CLAIM-841.md), [CLAIM-829](../../record/claims.d/CLAIM-829.md), [QUESTION-508](../../record/questions.d/QUESTION-508.md) |

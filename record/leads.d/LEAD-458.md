@@ -1,5 +1,8 @@
 ---
+number: 458
 status: Open
+formerly:
+- LEAD-tmpofbog
 title: 'Find or run an intervention on members'' access to a collective variable, such as what new members are told about a rivalry or what is published about a reputation'
 version: 1
 stage: idea
@@ -26,7 +29,7 @@ summary: >-
   192353).
 ---
 
-# LEAD-tmpofbog: Find or run an intervention on members' access to a collective variable, such as what new members are told about a rivalry or what is published about a reputation
+# LEAD-458: Find or run an intervention on members' access to a collective variable, such as what new members are told about a rivalry or what is published about a reputation
 
 ## The plan
 

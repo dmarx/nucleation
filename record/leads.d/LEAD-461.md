@@ -1,5 +1,8 @@
 ---
+number: 461
 status: Open
+formerly:
+- LEAD-tmpyoyej
 title: 'Simulate the cubic–quintic complex Ginzburg–Landau equation, or read the numerical work it rests on, for the four tests its reading names'
 version: 1
 stage: idea
@@ -25,7 +28,7 @@ summary: >-
   192353), which found no LEAD for it.
 ---
 
-# LEAD-tmpyoyej: Simulate the cubic–quintic complex Ginzburg–Landau equation, or read the numerical work it rests on, for the four tests its reading names
+# LEAD-461: Simulate the cubic–quintic complex Ginzburg–Landau equation, or read the numerical work it rests on, for the four tests its reading names
 
 ## The plan
 

@@ -18,7 +18,7 @@ None yet. A work's summary is an EXEC that carries `works: [capability-restraint
 
 | scheme | in force | Proposed | other | total |
 |---|---|---|---|---|
-| CLAIM | 22 | 7 | 0 | 29 |
+| CLAIM | 23 | 6 | 0 | 29 |
 
 ## Open questions
 
@@ -59,7 +59,7 @@ luria's pending report counts.
 - [CLAIM-462](../../record/claims.d/CLAIM-462.md) — Effectiveness can grow as correctability decays *(Active)*: 7 rest on it, interpretive
 - [CLAIM-713](../../record/claims.d/CLAIM-713.md) — Moral commitment is an exploitable resource *(Active)*: 7 rest on it, interpretive
 - [CLAIM-464](../../record/claims.d/CLAIM-464.md) — Interventions can raise the cost of correction *(Active)*: 4 rest on it, interpretive
-- [CLAIM-624](../../record/claims.d/CLAIM-624.md) — A second-order duty of answerability *(Proposed)*: 4 rest on it, interpretive
+- [CLAIM-624](../../record/claims.d/CLAIM-624.md) — A second-order duty of answerability *(Active)*: 4 rest on it, interpretive
 - [CLAIM-708](../../record/claims.d/CLAIM-708.md) — Who structures a wrong answers for it too *(Proposed)*: 4 rest on it, interpretive
 - [CLAIM-737](../../record/claims.d/CLAIM-737.md) — Limiting rightly and who may limit are separate *(Active)*: 3 rest on it, interpretive
 
@@ -157,6 +157,7 @@ lines.
 - [CLAIM-462](../../record/claims.d/CLAIM-462.md), Active (interpretive, thesis), 7 rest on it: Effectiveness can grow as correctability decays [complements [CLAIM-464](../../record/claims.d/CLAIM-464.md)]
 - [CLAIM-713](../../record/claims.d/CLAIM-713.md), Active (interpretive, thesis), 7 rest on it: Moral commitment is an exploitable resource [rests_on [CLAIM-703](../../record/claims.d/CLAIM-703.md); complements [CLAIM-669](../../record/claims.d/CLAIM-669.md), [CLAIM-690](../../record/claims.d/CLAIM-690.md), [CLAIM-707](../../record/claims.d/CLAIM-707.md)]
 - [CLAIM-464](../../record/claims.d/CLAIM-464.md), Active (interpretive, thesis), 4 rest on it: Interventions can raise the cost of correction [complements [CLAIM-462](../../record/claims.d/CLAIM-462.md), [CLAIM-523](../../record/claims.d/CLAIM-523.md), [CLAIM-716](../../record/claims.d/CLAIM-716.md), [CLAIM-723](../../record/claims.d/CLAIM-723.md), [CLAIM-734](../../record/claims.d/CLAIM-734.md)]
+- [CLAIM-624](../../record/claims.d/CLAIM-624.md), Active (interpretive, thesis), 4 rest on it: A second-order duty of answerability [rests_on [CLAIM-462](../../record/claims.d/CLAIM-462.md), [CLAIM-523](../../record/claims.d/CLAIM-523.md); complements [CLAIM-708](../../record/claims.d/CLAIM-708.md), [CLAIM-723](../../record/claims.d/CLAIM-723.md), [CLAIM-727](../../record/claims.d/CLAIM-727.md)]
 - [CLAIM-737](../../record/claims.d/CLAIM-737.md), Active (interpretive, thesis), 3 rest on it: Limiting rightly and who may limit are separate [complements [CLAIM-680](../../record/claims.d/CLAIM-680.md), [CLAIM-727](../../record/claims.d/CLAIM-727.md), [CLAIM-746](../../record/claims.d/CLAIM-746.md)]
 - [CLAIM-669](../../record/claims.d/CLAIM-669.md), Active (interpretive, thesis), 1 rest on it: Exploitation through successful inclusion [complements [CLAIM-670](../../record/claims.d/CLAIM-670.md), [CLAIM-713](../../record/claims.d/CLAIM-713.md)]
 - [CLAIM-676](../../record/claims.d/CLAIM-676.md), Active (interpretive, thesis), 1 rest on it: Same outcome, different participation [complements [CLAIM-675](../../record/claims.d/CLAIM-675.md)]
@@ -169,7 +170,6 @@ lines.
 - [CLAIM-736](../../record/claims.d/CLAIM-736.md), Active (interpretive, thesis), 0 rest on it: Controlled incapacity marks contained opposition
 - [CLAIM-744](../../record/claims.d/CLAIM-744.md), Active (interpretive, thesis), 0 rest on it: Delivery discretion controls others' patience [grounds [THEORY-1963](../../record/theory.d/THEORY-1963.md)]
 - [CLAIM-746](../../record/claims.d/CLAIM-746.md), Active (interpretive, thesis), 0 rest on it: Four distinct judgments about an authority [rests_on [CLAIM-737](../../record/claims.d/CLAIM-737.md); complements [CLAIM-737](../../record/claims.d/CLAIM-737.md)]
-- [CLAIM-624](../../record/claims.d/CLAIM-624.md), Proposed (interpretive, thesis), 4 rest on it: A second-order duty of answerability [rests_on [CLAIM-462](../../record/claims.d/CLAIM-462.md), [CLAIM-523](../../record/claims.d/CLAIM-523.md); complements [CLAIM-708](../../record/claims.d/CLAIM-708.md), [CLAIM-723](../../record/claims.d/CLAIM-723.md), [CLAIM-727](../../record/claims.d/CLAIM-727.md)]
 - [CLAIM-708](../../record/claims.d/CLAIM-708.md), Proposed (interpretive, thesis), 4 rest on it: Who structures a wrong answers for it too [complements [CLAIM-624](../../record/claims.d/CLAIM-624.md), [CLAIM-703](../../record/claims.d/CLAIM-703.md)]
 - [CLAIM-670](../../record/claims.d/CLAIM-670.md), Proposed (interpretive, thesis), 2 rest on it: An arrangement can produce exploitable dependence [complements [CLAIM-669](../../record/claims.d/CLAIM-669.md)]
 - [CLAIM-707](../../record/claims.d/CLAIM-707.md), Proposed (interpretive, thesis), 1 rest on it: Blame can fall where control is least [rests_on [CLAIM-708](../../record/claims.d/CLAIM-708.md); grounds [THEORY-1928](../../record/theory.d/THEORY-1928.md); complements [CLAIM-713](../../record/claims.d/CLAIM-713.md)]

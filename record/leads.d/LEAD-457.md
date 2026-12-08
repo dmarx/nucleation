@@ -1,5 +1,8 @@
 ---
+number: 457
 status: Open
+formerly:
+- LEAD-tmpmxfr1
 title: 'Find what Google''s reviews of repeated incidents and its cross-functional postmortem review produce: whether any finding or action reaches decisions above the teams'
 version: 1
 stage: idea
@@ -27,7 +30,7 @@ summary: >-
   192353).
 ---
 
-# LEAD-tmpmxfr1: Find what Google's reviews of repeated incidents and its cross-functional postmortem review produce: whether any finding or action reaches decisions above the teams
+# LEAD-457: Find what Google's reviews of repeated incidents and its cross-functional postmortem review produce: whether any finding or action reaches decisions above the teams
 
 ## The plan
 

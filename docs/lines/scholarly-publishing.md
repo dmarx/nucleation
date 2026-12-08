@@ -14,7 +14,7 @@ what a research record keeps when publishing separates communication, attributio
 
 | scheme | in force | Proposed | retired | other | total |
 |---|---|---|---|---|---|
-| CLAIM | 12 | 29 | 4 | 0 | 45 |
+| CLAIM | 13 | 28 | 4 | 0 | 45 |
 | QUESTION | 2 | 0 | 0 | 1 | 3 |
 | TERM | 2 | 1 | 1 | 0 | 4 |
 | CASE | 2 | 0 | 0 | 0 | 2 |
@@ -39,13 +39,13 @@ luria's pending report counts.
 - [CASE-131](../../record/cases.d/CASE-131.md) — The graph that asserted an unmade inference *(Active)*: 27 rest on it
 - [CLAIM-469](../../record/claims.d/CLAIM-469.md) — Luria is an apparatus for a record's objects *(Active)*: 15 rest on it, demonstrated
 - [CLAIM-324](../../record/claims.d/CLAIM-324.md) — The drafted manuscript dropped items unargued *(Active)*: 14 rest on it, empirical
-- [CLAIM-178](../../record/claims.d/CLAIM-178.md) — A manuscript is a view over the argument *(Proposed)*: 13 rest on it, interpretive
+- [CLAIM-178](../../record/claims.d/CLAIM-178.md) — A manuscript is a view over the argument *(Active)*: 13 rest on it, interpretive
 - [CLAIM-1292](../../record/claims.d/CLAIM-1292.md) — One tangle need not be a flood of papers *(Proposed)*: 8 rest on it, interpretive
 - [CLAIM-1258](../../record/claims.d/CLAIM-1258.md) — Legible form is split from productive form *(Proposed)*: 6 rest on it, interpretive
 - [CLAIM-1530](../../record/claims.d/CLAIM-1530.md) — Cheap generation moves the work of showing that a problem was solved from the producer to the reviewer *(Active)*: 6 rest on it, interpretive
 - [TERM-202](../../record/terms.d/TERM-202.md) — quality assurance (filtering what is made available) *(Active)*: 5 rest on it
 
-Promotion candidates (Proposed, 5 or more rest on it): [CLAIM-178](../../record/claims.d/CLAIM-178.md), [CLAIM-1258](../../record/claims.d/CLAIM-1258.md), [CLAIM-1292](../../record/claims.d/CLAIM-1292.md).
+Promotion candidates (Proposed, 5 or more rest on it): [CLAIM-1258](../../record/claims.d/CLAIM-1258.md), [CLAIM-1292](../../record/claims.d/CLAIM-1292.md).
 
 ## Derived but not yet adopted
 
@@ -103,6 +103,7 @@ lines.
 - [CLAIM-523](../../record/claims.d/CLAIM-523.md), Active (interpretive, thesis), 55 rest on it: Discrepancy to action needs three achievements [uses [TERM-064](../../record/terms.d/TERM-064.md)] (also: will-organization, distributed-agency, self-correction)
 - [CLAIM-469](../../record/claims.d/CLAIM-469.md), Active (demonstrated, thesis), 15 rest on it: Luria is an apparatus for a record's objects [grounds [CASE-131](../../record/cases.d/CASE-131.md); complements [CLAIM-1226](../../record/claims.d/CLAIM-1226.md)] (also: record-as-apparatus)
 - [CLAIM-324](../../record/claims.d/CLAIM-324.md), Active (empirical, thesis), 14 rest on it: The drafted manuscript dropped items unargued (also: nucleating-argument)
+- [CLAIM-178](../../record/claims.d/CLAIM-178.md), Active (interpretive, thesis), 13 rest on it: A manuscript is a view over the argument [rests_on [CLAIM-324](../../record/claims.d/CLAIM-324.md); complements [CLAIM-1226](../../record/claims.d/CLAIM-1226.md)] (also: records-of-inquiry, nucleating-argument)
 - [CLAIM-1530](../../record/claims.d/CLAIM-1530.md), Active (interpretive, thesis), 6 rest on it: Cheap generation moves the work of showing that a problem was solved from the producer to the reviewer [complements [CLAIM-1524](../../record/claims.d/CLAIM-1524.md), [CLAIM-1540](../../record/claims.d/CLAIM-1540.md)] (also: distributed-agency)
 - [CLAIM-1524](../../record/claims.d/CLAIM-1524.md), Active (interpretive, thesis), 1 rest on it: Evaluation is itself a question–answer game, and quality assurance governs where its recursion stops and who pays to stop it [complements [CLAIM-1530](../../record/claims.d/CLAIM-1530.md)] (also: learning-and-inquiry)
 - [CLAIM-1540](../../record/claims.d/CLAIM-1540.md), Active (interpretive, thesis), 1 rest on it: Overloaded peer review, LLM-written code under review and attention-driven journalism are one curatorial problem [complements [CLAIM-1530](../../record/claims.d/CLAIM-1530.md)] (also: distributed-agency, organizational-normativity)
@@ -112,7 +113,6 @@ lines.
 - [CLAIM-1528](../../record/claims.d/CLAIM-1528.md), Active (interpretive, thesis), 0 rest on it: Upstream assurance is shared capital: displacing it raises every producer's verification cost and draws down the reviewers' capacity [rests_on [CLAIM-1530](../../record/claims.d/CLAIM-1530.md)] (also: distributed-agency)
 - [CLAIM-1535](../../record/claims.d/CLAIM-1535.md), Active (interpretive, thesis), 0 rest on it: Curatorial capacity and the alignment of its objective fail independently [rests_on [CLAIM-1540](../../record/claims.d/CLAIM-1540.md)] (also: organizational-normativity, distributed-agency)
 - [CLAIM-1536](../../record/claims.d/CLAIM-1536.md), Active (interpretive, thesis), 0 rest on it: Correct artifacts do not make an adequate collection [complements [CLAIM-1572](../../record/claims.d/CLAIM-1572.md)] (also: organizational-normativity, records-of-inquiry)
-- [CLAIM-178](../../record/claims.d/CLAIM-178.md), Proposed (interpretive, thesis), 13 rest on it: A manuscript is a view over the argument [rests_on [CLAIM-324](../../record/claims.d/CLAIM-324.md); complements [CLAIM-1226](../../record/claims.d/CLAIM-1226.md)] (also: records-of-inquiry, nucleating-argument)
 - [CLAIM-1292](../../record/claims.d/CLAIM-1292.md), Proposed (interpretive, thesis), 8 rest on it: One tangle need not be a flood of papers [rests_on [CLAIM-178](../../record/claims.d/CLAIM-178.md); complements [CLAIM-1224](../../record/claims.d/CLAIM-1224.md), [CLAIM-1283](../../record/claims.d/CLAIM-1283.md), [CLAIM-1306](../../record/claims.d/CLAIM-1306.md), [CLAIM-1325](../../record/claims.d/CLAIM-1325.md)] (also: record-as-apparatus, records-of-inquiry)
 - [CLAIM-1258](../../record/claims.d/CLAIM-1258.md), Proposed (interpretive, thesis), 6 rest on it: Legible form is split from productive form [rests_on [CLAIM-1292](../../record/claims.d/CLAIM-1292.md), [CLAIM-178](../../record/claims.d/CLAIM-178.md)] (also: record-as-apparatus)
 - [CLAIM-1213](../../record/claims.d/CLAIM-1213.md), Proposed (interpretive, thesis), 2 rest on it: Show your work, for educators (also: records-of-inquiry, record-as-apparatus)

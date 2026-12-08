@@ -1,5 +1,8 @@
 ---
+number: 459
 status: Open
+formerly:
+- LEAD-tmprsv24
 title: 'Build a version of the slow-register case''s arm C with a stated cost of forming the rule, so that the archived rule''s saving is computed, not implied'
 version: 1
 stage: idea
@@ -24,7 +27,7 @@ summary: >-
   filed, and does not build this version.
 ---
 
-# LEAD-tmprsv24: Build a version of the slow-register case's arm C with a stated cost of forming the rule, so that the archived rule's saving is computed, not implied
+# LEAD-459: Build a version of the slow-register case's arm C with a stated cost of forming the rule, so that the archived rule's saving is computed, not implied
 
 ## The plan
 

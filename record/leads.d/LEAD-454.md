@@ -1,5 +1,8 @@
 ---
+number: 454
 status: Open
+formerly:
+- LEAD-tmp43wky
 title: 'Find or construct a pair of histories that the organizational description separates and the standard alone does not'
 version: 1
 stage: idea
@@ -25,7 +28,7 @@ summary: >-
   the test [CASE-110](../cases.d/CASE-110.md) already models for coarse-grainings.
 ---
 
-# LEAD-tmp43wky: Find or construct a pair of histories that the organizational description separates and the standard alone does not
+# LEAD-454: Find or construct a pair of histories that the organizational description separates and the standard alone does not
 
 ## The plan
 

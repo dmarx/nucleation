@@ -1,5 +1,8 @@
 ---
+number: 609
 status: Answered
+formerly:
+- QUESTION-tmpm8dhr
 title: 'When a fanbase is set against an outside party, can a vocal minority fix its public stance through a group process, and not only through a biased sample of who speaks?'
 version: 1
 tags:
@@ -19,7 +22,7 @@ summary: >-
   amplification by an unrepresentative few.
 ---
 
-# QUESTION-tmpm8dhr: When a fanbase is set against an outside party, can a vocal minority fix its public stance through a group process, and not only through a biased sample of who speaks?
+# QUESTION-609: When a fanbase is set against an outside party, can a vocal minority fix its public stance through a group process, and not only through a biased sample of who speaks?
 
 ## Why it is a question
 
@@ -42,4 +45,4 @@ only by who is heard. [CASE-104](../cases.d/CASE-104.md) is the case it was work
 The answer is to the possibility under the stated condition. Whether
 judged typicality does shift toward the extreme in a real fanbase while a
 dispute with its owner is salient is untested. That test is
-[LEAD-tmpdw7fb](../leads.d/LEAD-tmpdw7fb.md). The general criterion stays with [QUESTION-119](QUESTION-119.md).
+[LEAD-450](../leads.d/LEAD-450.md). The general criterion stays with [QUESTION-119](QUESTION-119.md).

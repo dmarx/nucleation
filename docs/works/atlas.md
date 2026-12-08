@@ -18,7 +18,7 @@ None yet. A work's summary is an EXEC that carries `works: [atlas]`.
 
 | scheme | in force | Proposed | other | total |
 |---|---|---|---|---|
-| CLAIM | 46 | 8 | 0 | 54 |
+| CLAIM | 50 | 4 | 0 | 54 |
 | ARG | 5 | 13 | 0 | 18 |
 
 ## Open questions
@@ -80,23 +80,23 @@ luria's pending report counts.
 - [CLAIM-182](../../record/claims.d/CLAIM-182.md) — Addressability, not storage, anchors *(Active)*: 14 rest on it, empirical
 - [CLAIM-324](../../record/claims.d/CLAIM-324.md) — The drafted manuscript dropped items unargued *(Active)*: 14 rest on it, empirical
 - [CLAIM-727](../../record/claims.d/CLAIM-727.md) — Authority over decision is not over challenge *(Active)*: 14 rest on it, interpretive
-- [CLAIM-178](../../record/claims.d/CLAIM-178.md) — A manuscript is a view over the argument *(Proposed)*: 13 rest on it, interpretive
+- [CLAIM-178](../../record/claims.d/CLAIM-178.md) — A manuscript is a view over the argument *(Active)*: 13 rest on it, interpretive
 - [CLAIM-424](../../record/claims.d/CLAIM-424.md) — Reflexive governance is a capacity some have *(Active)*: 13 rest on it, interpretive
 - [CLAIM-061](../../record/claims.d/CLAIM-061.md) — Keeping the proposition is not sufficient *(Active)*: 11 rest on it, interpretive
-- [CLAIM-181](../../record/claims.d/CLAIM-181.md) — Record fixes the grammar, not the shape *(Proposed)*: 11 rest on it, interpretive
+- [CLAIM-181](../../record/claims.d/CLAIM-181.md) — Record fixes the grammar, not the shape *(Active)*: 11 rest on it, interpretive
 - [CLAIM-418](../../record/claims.d/CLAIM-418.md) — A perspective does not make an agent *(Active)*: 11 rest on it, interpretive
 - [CLAIM-703](../../record/claims.d/CLAIM-703.md) — Manipulation can create a genuine obligation *(Active)*: 10 rest on it, interpretive
 - [CLAIM-050](../../record/claims.d/CLAIM-050.md) — Blackwell order bounds report fidelity *(Active)*: 9 rest on it, interpretive
 - [CLAIM-328](../../record/claims.d/CLAIM-328.md) — Unbundled continuities allow many successors *(Active)*: 8 rest on it, interpretive
 - [CLAIM-690](../../record/claims.d/CLAIM-690.md) — Control of terms sorts dependence, not magnitude *(Active)*: 8 rest on it, interpretive
 - [CLAIM-403](../../record/claims.d/CLAIM-403.md) — Five separable stages of epistemic inclusion *(Active)*: 6 rest on it, interpretive
-- [CLAIM-250](../../record/claims.d/CLAIM-250.md) — Preserve accountability, not propositions *(Proposed)*: 5 rest on it, interpretive
+- [CLAIM-250](../../record/claims.d/CLAIM-250.md) — Preserve accountability, not propositions *(Active)*: 5 rest on it, interpretive
 - [CLAIM-577](../../record/claims.d/CLAIM-577.md) — Last-peak budgeting shrinks what is reachable *(Active)*: 5 rest on it, demonstrated
-- [CLAIM-624](../../record/claims.d/CLAIM-624.md) — A second-order duty of answerability *(Proposed)*: 4 rest on it, interpretive
+- [CLAIM-624](../../record/claims.d/CLAIM-624.md) — A second-order duty of answerability *(Active)*: 4 rest on it, interpretive
 - [CLAIM-023](../../record/claims.d/CLAIM-023.md) — The contribution: a testable fidelity account *(Active)*: 3 rest on it, interpretive
 - [CLAIM-293](../../record/claims.d/CLAIM-293.md) — Support topology does not fix revision *(Active)*: 3 rest on it, demonstrated
 
-Promotion candidates (Proposed, 5 or more rest on it): [CLAIM-178](../../record/claims.d/CLAIM-178.md), [CLAIM-181](../../record/claims.d/CLAIM-181.md), [CLAIM-250](../../record/claims.d/CLAIM-250.md).
+Promotion candidates (Proposed, 5 or more rest on it): none.
 
 ## Derived but not yet adopted
 
@@ -254,15 +254,19 @@ lines.
 - [CLAIM-182](../../record/claims.d/CLAIM-182.md), Active (empirical, thesis), 14 rest on it: Addressability, not storage, anchors [rests_on [CLAIM-177](../../record/claims.d/CLAIM-177.md)]
 - [CLAIM-324](../../record/claims.d/CLAIM-324.md), Active (empirical, thesis), 14 rest on it: The drafted manuscript dropped items unargued
 - [CLAIM-727](../../record/claims.d/CLAIM-727.md), Active (interpretive, thesis), 14 rest on it: Authority over decision is not over challenge [complements [CLAIM-624](../../record/claims.d/CLAIM-624.md)]
+- [CLAIM-178](../../record/claims.d/CLAIM-178.md), Active (interpretive, thesis), 13 rest on it: A manuscript is a view over the argument [rests_on [CLAIM-177](../../record/claims.d/CLAIM-177.md), [CLAIM-324](../../record/claims.d/CLAIM-324.md); complements [CLAIM-1226](../../record/claims.d/CLAIM-1226.md)]
 - [CLAIM-424](../../record/claims.d/CLAIM-424.md), Active (interpretive, thesis), 13 rest on it: Reflexive governance is a capacity some have
 - [CLAIM-061](../../record/claims.d/CLAIM-061.md), Active (interpretive, thesis), 11 rest on it: Keeping the proposition is not sufficient
+- [CLAIM-181](../../record/claims.d/CLAIM-181.md), Active (interpretive, counter), 11 rest on it: Record fixes the grammar, not the shape [grounds [LIT-756](../../record/literature.d/LIT-756.md); objects_to [CLAIM-178](../../record/claims.d/CLAIM-178.md)]
 - [CLAIM-418](../../record/claims.d/CLAIM-418.md), Active (interpretive, thesis), 11 rest on it: A perspective does not make an agent
 - [CLAIM-703](../../record/claims.d/CLAIM-703.md), Active (interpretive, thesis), 10 rest on it: Manipulation can create a genuine obligation
 - [CLAIM-050](../../record/claims.d/CLAIM-050.md), Active (interpretive, thesis), 9 rest on it: Blackwell order bounds report fidelity [grounds [LIT-764](../../record/literature.d/LIT-764.md), [LIT-781](../../record/literature.d/LIT-781.md), [THEORY-1096](../../record/theory.d/THEORY-1096.md), [THEORY-602](../../record/theory.d/THEORY-602.md)]
 - [CLAIM-328](../../record/claims.d/CLAIM-328.md), Active (interpretive, thesis), 8 rest on it: Unbundled continuities allow many successors [complements [CLAIM-329](../../record/claims.d/CLAIM-329.md)]
 - [CLAIM-690](../../record/claims.d/CLAIM-690.md), Active (interpretive, thesis), 8 rest on it: Control of terms sorts dependence, not magnitude
 - [CLAIM-403](../../record/claims.d/CLAIM-403.md), Active (interpretive, thesis), 6 rest on it: Five separable stages of epistemic inclusion [rests_on [CLAIM-349](../../record/claims.d/CLAIM-349.md); grounds [THEORY-327](../../record/theory.d/THEORY-327.md)]
+- [CLAIM-250](../../record/claims.d/CLAIM-250.md), Active (interpretive, thesis), 5 rest on it: Preserve accountability, not propositions [complements [CLAIM-299](../../record/claims.d/CLAIM-299.md)]
 - [CLAIM-577](../../record/claims.d/CLAIM-577.md), Active (demonstrated, thesis), 5 rest on it: Last-peak budgeting shrinks what is reachable [rests_on [CLAIM-571](../../record/claims.d/CLAIM-571.md)]
+- [CLAIM-624](../../record/claims.d/CLAIM-624.md), Active (interpretive, thesis), 4 rest on it: A second-order duty of answerability [rests_on [CLAIM-523](../../record/claims.d/CLAIM-523.md); complements [CLAIM-723](../../record/claims.d/CLAIM-723.md), [CLAIM-727](../../record/claims.d/CLAIM-727.md)]
 - [CLAIM-023](../../record/claims.d/CLAIM-023.md), Active (interpretive, disclaimed), 3 rest on it: The contribution: a testable fidelity account [grounds [LIT-835](../../record/literature.d/LIT-835.md)]
 - [CLAIM-293](../../record/claims.d/CLAIM-293.md), Active (demonstrated, granted), 3 rest on it: Support topology does not fix revision
 - [CLAIM-022](../../record/claims.d/CLAIM-022.md), Active (interpretive, disclaimed), 2 rest on it: Efficacy does not settle whose the will is [grounds [LIT-292](../../record/literature.d/LIT-292.md)]
@@ -278,10 +282,6 @@ lines.
 - [CLAIM-646](../../record/claims.d/CLAIM-646.md), Active (demonstrated, thesis), 0 rest on it: Peak thresholds do not fix cumulative costs
 - [CLAIM-751](../../record/claims.d/CLAIM-751.md), Active (interpretive, thesis), 0 rest on it: Provenance can be carried without blame [grounds [THEORY-1932](../../record/theory.d/THEORY-1932.md), [THEORY-1999](../../record/theory.d/THEORY-1999.md)]
 - [CLAIM-1173](../../record/claims.d/CLAIM-1173.md), Active (interpretive, thesis), 0 rest on it: Regulation governs possibility
-- [CLAIM-178](../../record/claims.d/CLAIM-178.md), Proposed (interpretive, thesis), 13 rest on it: A manuscript is a view over the argument [rests_on [CLAIM-177](../../record/claims.d/CLAIM-177.md), [CLAIM-324](../../record/claims.d/CLAIM-324.md); complements [CLAIM-1226](../../record/claims.d/CLAIM-1226.md)]
-- [CLAIM-181](../../record/claims.d/CLAIM-181.md), Proposed (interpretive, counter), 11 rest on it: Record fixes the grammar, not the shape [grounds [LIT-756](../../record/literature.d/LIT-756.md); objects_to [CLAIM-178](../../record/claims.d/CLAIM-178.md)]
-- [CLAIM-250](../../record/claims.d/CLAIM-250.md), Proposed (interpretive, thesis), 5 rest on it: Preserve accountability, not propositions [complements [CLAIM-299](../../record/claims.d/CLAIM-299.md)]
-- [CLAIM-624](../../record/claims.d/CLAIM-624.md), Proposed (interpretive, thesis), 4 rest on it: A second-order duty of answerability [rests_on [CLAIM-523](../../record/claims.d/CLAIM-523.md); complements [CLAIM-723](../../record/claims.d/CLAIM-723.md), [CLAIM-727](../../record/claims.d/CLAIM-727.md)]
 - [CLAIM-670](../../record/claims.d/CLAIM-670.md), Proposed (interpretive, thesis), 2 rest on it: An arrangement can produce exploitable dependence [complements [CLAIM-669](../../record/claims.d/CLAIM-669.md)]
 - [CLAIM-1100](../../record/claims.d/CLAIM-1100.md), Proposed (interpretive, thesis), 0 rest on it: Decodable is stored, not known
 - [CLAIM-1226](../../record/claims.d/CLAIM-1226.md), Proposed (interpretive, thesis), 0 rest on it: Nucleation implements a record, not hyperarticles [complements [CLAIM-1283](../../record/claims.d/CLAIM-1283.md), [CLAIM-178](../../record/claims.d/CLAIM-178.md), [CLAIM-469](../../record/claims.d/CLAIM-469.md)]

@@ -1,5 +1,8 @@
 ---
+number: 2639
 status: Proposed
+formerly:
+- THEORY-tmpry50e
 promote_when: >-
   A second account of SLO alerting in practice, independent of Google's
   SRE books, that reports alerts stated as a share of an error budget
@@ -35,15 +38,15 @@ date: '2026-12-08'
 source:
 - LIT-3216
 summary: >-
-  Thurgood et al. (2018), read in [NOTE-tmpfkuhu](../notes.d/NOTE-tmpfkuhu.md). Proposed: guidance from
+  Thurgood et al. (2018), read in [NOTE-2541](../notes.d/NOTE-2541.md). Proposed: guidance from
   Google's practice, argued by arithmetic on one 99.9%, 30-day example, with
   no data on how the rules performed. [CLAIM-1262](../claims.d/CLAIM-1262.md) grounds on the chapter;
   it supports that claim in a narrower form (ARG filed with this reading).
 ---
 
-# THEORY-tmpry50e: Alerting on the share of an error budget spent per window, at several burn rates, beats alerting on the present error rate
+# THEORY-2639: Alerting on the share of an error budget spent per window, at several burn rates, beats alerting on the present error rate
 
-Thurgood et al. (2018), [LIT-3216](../literature.d/LIT-3216.md), read in [NOTE-tmpfkuhu](../notes.d/NOTE-tmpfkuhu.md).
+Thurgood et al. (2018), [LIT-3216](../literature.d/LIT-3216.md), read in [NOTE-2541](../notes.d/NOTE-2541.md).
 
 ## The account
 
