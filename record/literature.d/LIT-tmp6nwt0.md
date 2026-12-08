@@ -2,8 +2,8 @@
 status: Deferred
 status_note: >-
   filed 2026-12-08, not read. Registered by the second readings run of
-  LEAD-112 because NOTE-tmpc057s, the reading of Phillips 2021, quotes or
-  relies on it (ADR-114). Not fetched.
+  [LEAD-112](../leads.d/LEAD-112.md) because [NOTE-tmpc057s](../notes.d/NOTE-tmpc057s.md), the reading of Phillips 2021, quotes or
+  relies on it ([ADR-114](../decisions.d/ADR-114.md)). Not fetched.
 title: 'Blindsight and Visual Awareness'
 version: 1
 history:
@@ -26,7 +26,7 @@ first_author: Azzopardi
 keywords: []
 implementations: []
 summary: >-
-  Azzopardi & Cowey (1998), Consciousness and Cognition 7(3): 292-311. GY's yes/no and two-interval forced-choice detection compared by signal detection: a highly conservative yes/no criterion (c about 2) against an unbiased forced-choice one, with sensitivity matched for moving stimuli and apparently higher in forced choice for static ones. Known here only as Phillips 2021 (LIT-3097, NOTE-tmpc057s, pp. 17-19, 48) reports and quotes it, for the conservative criterion and the phrase that blindsight for moving stimuli is "nothing more than patient's use of consistently different response criteria" (1998: 302, as Phillips quotes it). Not read.
+  Azzopardi & Cowey (1998), Consciousness and Cognition 7(3): 292-311. GY's yes/no and two-interval forced-choice detection compared by signal detection: a highly conservative yes/no criterion (c about 2) against an unbiased forced-choice one, with sensitivity matched for moving stimuli and apparently higher in forced choice for static ones. Known here only as Phillips 2021 ([LIT-3097](LIT-3097.md), [NOTE-tmpc057s](../notes.d/NOTE-tmpc057s.md), pp. 17-19, 48) reports and quotes it, for the conservative criterion and the phrase that blindsight for moving stimuli is "nothing more than patient's use of consistently different response criteria" (1998: 302, as Phillips quotes it). Not read.
 ---
 
 # LIT-tmp6nwt0: Blindsight and Visual Awareness
@@ -35,4 +35,4 @@ Azzopardi & Cowey (1998), Consciousness and Cognition 7(3): 292-311. DOI 10.1006
 
 ## Standing in the record
 
-GY's yes/no and two-interval forced-choice detection compared by signal detection: a highly conservative yes/no criterion (c about 2) against an unbiased forced-choice one, with sensitivity matched for moving stimuli and apparently higher in forced choice for static ones. Known here only as Phillips 2021 (LIT-3097, NOTE-tmpc057s, pp. 17-19, 48) reports and quotes it, for the conservative criterion and the phrase that blindsight for moving stimuli is "nothing more than patient's use of consistently different response criteria" (1998: 302, as Phillips quotes it). Not read.
+GY's yes/no and two-interval forced-choice detection compared by signal detection: a highly conservative yes/no criterion (c about 2) against an unbiased forced-choice one, with sensitivity matched for moving stimuli and apparently higher in forced choice for static ones. Known here only as Phillips 2021 ([LIT-3097](LIT-3097.md), [NOTE-tmpc057s](../notes.d/NOTE-tmpc057s.md), pp. 17-19, 48) reports and quotes it, for the conservative criterion and the phrase that blindsight for moving stimuli is "nothing more than patient's use of consistently different response criteria" (1998: 302, as Phillips quotes it). Not read.

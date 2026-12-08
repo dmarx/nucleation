@@ -197,9 +197,9 @@ not settled, so the claim's question stays open. No status change.
 
 This claim names blindsight's "apparently unconscious visual
 discrimination" among the processing that meets the broad definition
-without being shown experiential. Phillips 2021 (LIT-3097,
-NOTE-tmpc057s, THEORY-tmp8d1h7) and Overgaard et al. 2008 (LIT-3093,
-NOTE-tmp8bz6h, THEORY-tmplsac6), read for LEAD-112, argue that it is
+without being shown experiential. Phillips 2021 ([LIT-3097](../literature.d/LIT-3097.md),
+[NOTE-tmpc057s](../notes.d/NOTE-tmpc057s.md), [THEORY-tmp8d1h7](../theory.d/THEORY-tmp8d1h7.md)) and Overgaard et al. 2008 ([LIT-3093](../literature.d/LIT-3093.md),
+[NOTE-tmp8bz6h](../notes.d/NOTE-tmp8bz6h.md), [THEORY-tmplsac6](../theory.d/THEORY-tmplsac6.md)), read for [LEAD-112](../leads.d/LEAD-112.md), argue that it is
 degraded conscious vision under a conservative report criterion. The
 qualifier "apparently" already allows for this, and the claim does not
 need blindsight: masked priming, automatic motor control and subpersonal

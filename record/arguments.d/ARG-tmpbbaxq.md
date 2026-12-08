@@ -23,43 +23,42 @@ date: '2026-12-08'
 line:
 - evidence-for-experience
 summary: >-
-  Whether the four works LEAD-112's second readings run read on 2026-12-08
-  support CLAIM-643. Each was a candidate for the case the claim's defeater
+  Whether the four works [LEAD-112](../leads.d/LEAD-112.md)'s second readings run read on 2026-12-08
+  support [CLAIM-643](../claims.d/CLAIM-643.md). Each was a candidate for the case the claim's defeater
   names, and none is one: in blindsight, read by Phillips and in Overgaard
   et al.'s GR, the deficit evidence follows the report criterion while
   access and experience go together; in Canales-Johnson et al. the
   no-report evidence follows the percept with the cognition that tracks it
   left in place; Bayne et al. offer no marker validated without report.
   So they support the claim limb by limb, more strongly for the deficit
-  kind, where they also remove THEORY-091's test case. The wording is the
+  kind, where they also remove [THEORY-091](../theory.d/THEORY-091.md)'s test case. The wording is the
   assistant's (Claude, in this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-643 THEORY-tmp8d1h7 THEORY-tmplsac6 THEORY-tmpdr1tu THEORY-tmpbt723 THEORY-091 THEORY-094 THEORY-298 — Proposed or new; the claim argued for, the readings it starts from and the accounts they bear on -->
-<!-- inactive-ok-file: LIT-3088 — Unfetched; the report-kind design not read by the lead's run of 2026-12-08 -->
+<!-- inactive-ok-file: CLAIM-643 THEORY-tmp8d1h7 THEORY-tmplsac6 THEORY-tmpdr1tu THEORY-tmpbt723 THEORY-091 THEORY-298 — Proposed or new; the claim argued for, the readings it starts from and the accounts they bear on -->
 
 # ARG-tmpbbaxq: Four readings of the deficit, no-report and marker kinds, as evidence, leave experience undistinguished from access
 
 ## The inference
 
-CLAIM-643 holds that no report, no-report, deficit or architectural
+[CLAIM-643](../claims.d/CLAIM-643.md) holds that no report, no-report, deficit or architectural
 evidence the record holds separates experience from access, and is
 defeated by a held case in which the two come apart and one kind of
-evidence follows experience. LEAD-112 registered these four works as the
+evidence follows experience. [LEAD-112](../leads.d/LEAD-112.md) registered these four works as the
 nearest candidates its search found. Read, each falls short of the
 defeater in a way that is an instance of the claim's own diagnosis:
 
-- **Deficit.** THEORY-tmp8d1h7 (Phillips): blindsight is degraded
+- **Deficit.** [THEORY-tmp8d1h7](../theory.d/THEORY-tmp8d1h7.md) (Phillips): blindsight is degraded
   conscious vision under a conservative report criterion, the information
-  "clearly available to inform voluntary action". THEORY-tmplsac6
+  "clearly available to inform voluntary action". [THEORY-tmplsac6](../theory.d/THEORY-tmplsac6.md)
   (Overgaard et al.): in GR, graded report restores the relation between
   rated clarity and accuracy, with no correct identification on trials
   rated "not seen". What came apart from performance is report, which
   followed the criterion.
-- **No-report.** THEORY-tmpdr1tu (Canales-Johnson et al.): a feedback
+- **No-report.** [THEORY-tmpdr1tu](../theory.d/THEORY-tmpdr1tu.md) (Canales-Johnson et al.): a feedback
   measure follows the percept without report, but the authors call the
   design "no-report" and not "no-cognition", and the percept is read
   through a decoder trained on reports.
-- **Marker.** THEORY-tmpbt723 (Bayne et al.): there is "no independent way
+- **Marker.** [THEORY-tmpbt723](../theory.d/THEORY-tmpbt723.md) (Bayne et al.): there is "no independent way
   of assessing" consciousness in a target population, and the preferred
   validation starts from a population picked out "first and foremost" by
   report.
@@ -91,11 +90,11 @@ defeater in a way that is an instance of the claim's own diagnosis:
 
 ## Verdict
 
-Supports CLAIM-643 for the deficit, no-report and marker kinds, each
+Supports [CLAIM-643](../claims.d/CLAIM-643.md) for the deficit, no-report and marker kinds, each
 through one or two readings. For the deficit kind the support is the
-strongest and goes further: it removes THEORY-091's superblindsight test
+strongest and goes further: it removes [THEORY-091](../theory.d/THEORY-091.md)'s superblindsight test
 case, since a blindsight patient without experience is no longer the
-agreed starting point. Bayne et al. share two authors with THEORY-298's
+agreed starting point. Bayne et al. share two authors with [THEORY-298](../theory.d/THEORY-298.md)'s
 source, so for the marker kind the support is partly a restatement. None
 of the four bears on the architectural kind. The relative-blindsight
-design of the report kind (LIT-3088) was not read.
+design of the report kind ([LIT-3088](../literature.d/LIT-3088.md)) was not read.

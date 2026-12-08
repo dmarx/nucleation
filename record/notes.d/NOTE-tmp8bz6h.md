@@ -26,12 +26,11 @@ summary: >-
   the four-point Perceptual Awareness Scale the same relation appears in
   the blind field as in the intact one: no stimulus rated "not seen" was
   identified, and accuracy rose with rated clarity. The authors read the
-  binary result as a report threshold set "too high". For LEAD-112's
+  binary result as a report threshold set "too high". For [LEAD-112](../leads.d/LEAD-112.md)'s
   question: no dissociation of access from experience; what came apart
   from performance was binary report, and it followed the response scale.
 ---
-<!-- inactive-ok-file: THEORY-tmplsac6 THEORY-091 CLAIM-643 — Proposed or new; the account read from this work and the entries it bears on -->
-<!-- inactive-ok-file: LIT-3088 — Unfetched; the work the authors cite for the threshold reading -->
+<!-- inactive-ok-file: THEORY-091 CLAIM-643 — Proposed or new; the account read from this work and the entries it bears on -->
 
 # NOTE-tmp8bz6h: Overgaard et al., patient GR rated on the Perceptual Awareness Scale
 
@@ -41,7 +40,7 @@ The first use of the Perceptual Awareness Scale (PAS) in blindsight. The
 question: "whether blindsight is best described as unconscious vision, or
 rather as conscious, yet severely degraded vision" (Introduction). Binary
 report "may fail to detect weak conscious knowledge". The authors cite Lau
-and Passingham (LIT-3088) for "the similar suggestion that blindsight
+and Passingham ([LIT-3088](../literature.d/LIT-3088.md)) for "the similar suggestion that blindsight
 patients may have conscious vision, but set their threshold for reporting
 awareness too high".
 
@@ -91,18 +90,18 @@ and (by the authors' reading) experience go together; binary report is
 what came apart, and it followed the response scale, not experience. No
 access is shown without experience or experience without access.
 
-- **QUESTION-048** (evidence on the deficit kind). The deficit evidence
+- **[QUESTION-048](../questions.d/QUESTION-048.md)** (evidence on the deficit kind). The deficit evidence
   that defines blindsight, accuracy without acknowledged awareness,
   disappears when the report is graded. So that kind of evidence, as
   usually gathered, follows the report criterion.
-- **THEORY-091** (qualifies its test case, with Phillips). Superblindsight
+- **[THEORY-091](../theory.d/THEORY-091.md)** (qualifies its test case, with Phillips). Superblindsight
   needs a blindsight patient without experience. GR, by binary report a
   textbook case, reports a "weak glimpse" or better on almost every
   blind-field trial when asked on PAS.
-- **CLAIM-643** (corroborates, deficit limb). A first-hand case, read
+- **[CLAIM-643](../claims.d/CLAIM-643.md)** (corroborates, deficit limb). A first-hand case, read
   here, in which the deficit evidence follows report and not experience
-  apart from access. Argued in ARG-tmpbbaxq.
-- **LIT-3097 (Phillips)** cites this study (pp. 33-34) as evidence for
+  apart from access. Argued in [ARG-tmpbbaxq](../arguments.d/ARG-tmpbbaxq.md).
+- **[LIT-3097](../literature.d/LIT-3097.md) (Phillips)** cites this study (pp. 33-34) as evidence for
   degraded conscious vision; the reading confirms that it shows what
   Phillips says it shows, for one patient.
 

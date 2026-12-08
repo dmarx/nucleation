@@ -28,7 +28,7 @@ corroborates:
 - CLAIM-643
 summary: >-
   Canales-Johnson, Beerendonk, Chennu, Davidson, Ince and van Gaal (2023),
-  LIT-3092, read in NOTE-tmpvrlfx. Forty observers; percepts read from the
+  [LIT-3092](../literature.d/LIT-3092.md), read in [NOTE-tmpvrlfx](../notes.d/NOTE-tmpvrlfx.md). Forty observers; percepts read from the
   optokinetic nystagmus. "directed information distinguishes visual
   contents even in the absence of explicit report, while information
   differentiation in anterior locations is dependent upon report." A
@@ -41,7 +41,7 @@ summary: >-
 
 # THEORY-tmpdr1tu: Feedback information tracks bistable percepts without report
 
-Canales-Johnson et al. (2023), LIT-3092, read in NOTE-tmpvrlfx.
+Canales-Johnson et al. (2023), [LIT-3092](../literature.d/LIT-3092.md), read in [NOTE-tmpvrlfx](../notes.d/NOTE-tmpvrlfx.md).
 
 ## The account
 
@@ -66,9 +66,9 @@ directly linked to perception per se".
 
 ## Bearing
 
-On QUESTION-048, no-report kind: one measure follows the percept with or
+On [QUESTION-048](../questions.d/QUESTION-048.md), no-report kind: one measure follows the percept with or
 without report, one follows report. That separates report from
 perception; it does not separate experience from access, since the
 percept is seen and available in both conditions, and the cognition that
-tracks it is not removed (THEORY-094's diagnosis, in the authors' words).
-It corroborates CLAIM-643's no-report limb (ARG-tmpbbaxq).
+tracks it is not removed ([THEORY-094](THEORY-094.md)'s diagnosis, in the authors' words).
+It corroborates [CLAIM-643](../claims.d/CLAIM-643.md)'s no-report limb ([ARG-tmpbbaxq](../arguments.d/ARG-tmpbbaxq.md)).

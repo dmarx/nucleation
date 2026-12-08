@@ -32,22 +32,22 @@ corroborates:
 - CLAIM-643
 summary: >-
   Bayne, Seth, Massimini, Shepherd, Cleeremans, Fleming, Malach,
-  Mattingley, Menon, Owen, Peters, Razi and Mudrik (2024), LIT-3096, read
-  in NOTE-tmpm4hxc. "we have no independent way of assessing whether the
+  Mattingley, Menon, Owen, Peters, Razi and Mudrik (2024), [LIT-3096](../literature.d/LIT-3096.md), read
+  in [NOTE-tmpm4hxc](../notes.d/NOTE-tmpm4hxc.md). "we have no independent way of assessing whether the
   members of the target population are conscious"; the preferred
   iterative natural-kind strategy starts from a consensus population with
   "agreed-upon ways of identifying the presence of consciousness (first
   and foremost, report)". So the field's best route to a marker validates
   it through report. Limit: a review with no data, about whether a system
   is conscious, not about access against experience; it shares two authors
-  with THEORY-298's source.
+  with [THEORY-298](THEORY-298.md)'s source.
 ---
 <!-- inactive-ok-file: CLAIM-643 THEORY-298 — Proposed; the claim this reading corroborates and the account it restates -->
 <!-- inactive-ok-file: ARG-tmpbbaxq — new and Proposed; the argument for the corroboration, filed by the lead's run of 2026-12-08 -->
 
 # THEORY-tmpbt723: Tests for consciousness are validated by bootstrapping from report
 
-Bayne et al. (2024), LIT-3096, read in NOTE-tmpm4hxc.
+Bayne et al. (2024), [LIT-3096](../literature.d/LIT-3096.md), read in [NOTE-tmpm4hxc](../notes.d/NOTE-tmpm4hxc.md).
 
 ## The account
 
@@ -67,14 +67,14 @@ and foremost" by report, and bootstraps outward (Box 3, p. 462).
 - It concerns whether a system is conscious, not whether access and
   experience come apart in one; reportability is named only as a threat
   to construct validity (Box 2).
-- Two of its thirteen authors, Seth and Bayne, wrote LIT-982, the source
-  of THEORY-298.
+- Two of its thirteen authors, Seth and Bayne, wrote [LIT-982](../literature.d/LIT-982.md), the source
+  of [THEORY-298](THEORY-298.md).
 
 ## Bearing
 
-On QUESTION-048, marker kind: no marker accepted in advance by both sides
+On [QUESTION-048](../questions.d/QUESTION-048.md), marker kind: no marker accepted in advance by both sides
 exists, and the preferred route validates through report, so markers it
 yields inherit report's limit. For systems without cortex or biology, the
 review's anthropocentrism worry (Box 4) is the question's second half.
-It restates THEORY-298's second half, not independently. It corroborates
-CLAIM-643's marker limb (ARG-tmpbbaxq).
+It restates [THEORY-298](THEORY-298.md)'s second half, not independently. It corroborates
+[CLAIM-643](../claims.d/CLAIM-643.md)'s marker limb ([ARG-tmpbbaxq](../arguments.d/ARG-tmpbbaxq.md)).

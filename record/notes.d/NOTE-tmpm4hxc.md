@@ -30,11 +30,11 @@ summary: >-
   iterative natural-kind strategy that bootstraps from a consensus
   population identified "first and foremost" by report). It holds that
   most C-tests are of limited use and none exists for many populations
-  that need one. For LEAD-112's question: it offers no marker accepted in
+  that need one. For [LEAD-112](../leads.d/LEAD-112.md)'s question: it offers no marker accepted in
   advance; its preferred route begins from report, so every marker it
   would validate is validated through report at the first step.
 ---
-<!-- inactive-ok-file: THEORY-tmpbt723 THEORY-298 THEORY-023 CLAIM-643 — Proposed or new; the account read from this work and the entries it bears on -->
+<!-- inactive-ok-file: THEORY-298 THEORY-023 CLAIM-643 — Proposed or new; the account read from this work and the entries it bears on -->
 
 # NOTE-tmpm4hxc: Bayne et al., how tests for consciousness could be validated
 
@@ -108,31 +108,31 @@ The lead's question, plainly: **no**. The review does not offer, and says
 the field does not have, a marker validated without report, introspection
 or a contested theory. Its preferred strategy begins with report and the
 redeployment strategy with command following, both markers of access in
-the record's terms (CASE-107 for command following). It also asks about
+the record's terms ([CASE-107](../cases.d/CASE-107.md) for command following). It also asks about
 consciousness as a state of a system, not about whether access and
 experience come apart within one; reportability appears in it only as a
 threat to construct validity.
 
-- **QUESTION-048** (evidence on the marker kind and the second half of
+- **[QUESTION-048](../questions.d/QUESTION-048.md)** (evidence on the marker kind and the second half of
   the question). "A marker both sides accept in advance": none is offered.
   For systems without cortex or biology the review's own worry is the
   question's: tests validated on humans may not transfer, and the
   bootstrapping strategy is "unacceptably anthropocentric" if
   consciousness is multiply realized (Box 4).
-- **THEORY-298** (supports, not independently). Its second half, that no
+- **[THEORY-298](../theory.d/THEORY-298.md)** (supports, not independently). Its second half, that no
   marker that bypasses report has a validation resting neither on
   introspection nor on a contested theory, is restated and widened here:
   redeployment presupposes an accepted test, theory-based validation is
   circular, and the preferred strategy starts from report. Seth and Bayne
-  are among the authors, so this does not meet THEORY-298's promote_when,
+  are among the authors, so this does not meet [THEORY-298](../theory.d/THEORY-298.md)'s promote_when,
   which asks for an independent source.
-- **CLAIM-643** (corroborates, marker limb). The claim says the record
+- **[CLAIM-643](../claims.d/CLAIM-643.md)** (corroborates, marker limb). The claim says the record
   holds no marker of experience validated in advance without report,
   introspection or a contested theory, and its defeater excludes "markers
   validated through report or command-following". This review is the
   field's own statement that the best available route validates through
-  report. Argued in ARG-tmpbbaxq.
-- **THEORY-023** (parallel). Its point that the AI dispute is "over what
+  report. Argued in [ARG-tmpbbaxq](../arguments.d/ARG-tmpbbaxq.md).
+- **[THEORY-023](../theory.d/THEORY-023.md)** (parallel). Its point that the AI dispute is "over what
   counts as evidence as well as the answer" is Box 4's generalization and
   anthropocentrism problem in another key; the review says command
   following would be implausible evidence in AI systems (p. 459).

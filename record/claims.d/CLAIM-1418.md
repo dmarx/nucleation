@@ -149,13 +149,13 @@ has.
 <!-- inactive-ok-block: THEORY-tmp8d1h7 THEORY-tmplsac6 — Proposed, Deferred, Unfetched or new; readings, registrations and the argument of the lead's run of 2026-12-08 -->
 
 The claim's body calls blindsight one of the standard cases of
-"unconscious access". Phillips 2021 (LIT-3097, NOTE-tmpc057s,
-THEORY-tmp8d1h7) and Overgaard et al. 2008 (LIT-3093, NOTE-tmp8bz6h,
-THEORY-tmplsac6), read for LEAD-112, argue that blindsight is degraded
+"unconscious access". Phillips 2021 ([LIT-3097](../literature.d/LIT-3097.md), [NOTE-tmpc057s](../notes.d/NOTE-tmpc057s.md),
+[THEORY-tmp8d1h7](../theory.d/THEORY-tmp8d1h7.md)) and Overgaard et al. 2008 ([LIT-3093](../literature.d/LIT-3093.md), [NOTE-tmp8bz6h](../notes.d/NOTE-tmp8bz6h.md),
+[THEORY-tmplsac6](../theory.d/THEORY-tmplsac6.md)), read for [LEAD-112](../leads.d/LEAD-112.md), argue that blindsight is degraded
 conscious vision, its information available to voluntary choice and its
 reports set by a conservative criterion. If so, it is not a case of use
 without access consciousness, and the claim's format reading would not
 be needed for it. The claim's grounds are the language-model results
-(THEORY-865, THEORY-227), not blindsight, so its thesis is untouched.
+([THEORY-865](../theory.d/THEORY-865.md), [THEORY-227](../theory.d/THEORY-227.md)), not blindsight, so its thesis is untouched.
 Bearing: an example qualified; no relation is written. The claim is
 unchanged.

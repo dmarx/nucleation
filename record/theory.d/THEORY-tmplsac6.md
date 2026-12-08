@@ -31,14 +31,14 @@ bears_on:
 corroborates:
 - CLAIM-643
 summary: >-
-  Overgaard, Fehl, Mouridsen, Bergholt and Cleeremans (2008), LIT-3093,
-  read in NOTE-tmp8bz6h. Patient GR identified 12 of 26 blind-field
+  Overgaard, Fehl, Mouridsen, Bergholt and Cleeremans (2008), [LIT-3093](../literature.d/LIT-3093.md),
+  read in [NOTE-tmp8bz6h](../notes.d/NOTE-tmp8bz6h.md). Patient GR identified 12 of 26 blind-field
   stimuli she reported unseen; on the Perceptual Awareness Scale accuracy
   rose with rated clarity in the blind field as in the intact one, and
   none of the three stimuli rated not seen was identified. "GR is setting
   her threshold for reporting awareness too high under binary report
   conditions." First-hand evidence for Phillips's account
-  (THEORY-tmp8d1h7). Limit: one patient, 33 trials a condition, three
+  ([THEORY-tmp8d1h7](THEORY-tmp8d1h7.md)). Limit: one patient, 33 trials a condition, three
   weeks after injury, lesion not mapped.
 ---
 <!-- inactive-ok-file: CLAIM-643 THEORY-tmp8d1h7 THEORY-091 — Proposed or new; the claim this reading corroborates, the account it supports and the account whose test case it bears on -->
@@ -46,7 +46,7 @@ summary: >-
 
 # THEORY-tmplsac6: Graded report restores the link between awareness and accuracy in blindsight
 
-Overgaard et al. (2008), LIT-3093, read in NOTE-tmp8bz6h.
+Overgaard et al. (2008), [LIT-3093](../literature.d/LIT-3093.md), read in [NOTE-tmp8bz6h](../notes.d/NOTE-tmp8bz6h.md).
 
 ## The account
 
@@ -67,8 +67,8 @@ unconscious vision, but rather degraded, yet conscious vision" (abstract).
 
 ## Bearing
 
-On QUESTION-048, deficit kind: the evidence that defines blindsight
+On [QUESTION-048](../questions.d/QUESTION-048.md), deficit kind: the evidence that defines blindsight
 follows the response scale. Accuracy, graded report and, on the authors'
 reading, experience go together; nothing separates access from
-experience. With THEORY-tmp8d1h7 it removes THEORY-091's starting case for
-GR. It corroborates CLAIM-643's deficit limb (ARG-tmpbbaxq).
+experience. With [THEORY-tmp8d1h7](THEORY-tmp8d1h7.md) it removes [THEORY-091](THEORY-091.md)'s starting case for
+GR. It corroborates [CLAIM-643](../claims.d/CLAIM-643.md)'s deficit limb ([ARG-tmpbbaxq](../arguments.d/ARG-tmpbbaxq.md)).

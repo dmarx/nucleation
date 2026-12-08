@@ -181,10 +181,10 @@ access divides, experience is undetermined. No status change.
 <!-- inactive-ok-block: THEORY-tmp8d1h7 THEORY-tmplsac6 — Proposed, Deferred, Unfetched or new; readings, registrations and the argument of the lead's run of 2026-12-08 -->
 
 The note of 2026-11-22 said blindsight itself is contested. Read now: on
-Phillips's account (LIT-3097, NOTE-tmpc057s, THEORY-tmp8d1h7) blindsight
+Phillips's account ([LIT-3097](../literature.d/LIT-3097.md), [NOTE-tmpc057s](../notes.d/NOTE-tmpc057s.md), [THEORY-tmp8d1h7](THEORY-tmp8d1h7.md)) blindsight
 is degraded conscious vision under conservative report criteria, the
 information "clearly available to inform voluntary action" (p. 24); in
-GR (LIT-3093, NOTE-tmp8bz6h, THEORY-tmplsac6) a graded scale restores the
+GR ([LIT-3093](../literature.d/LIT-3093.md), [NOTE-tmp8bz6h](../notes.d/NOTE-tmp8bz6h.md), [THEORY-tmplsac6](THEORY-tmplsac6.md)) a graded scale restores the
 link between rated clarity and accuracy, with no correct identification
 on trials rated not seen. Phillips also calls the thirsty-patient example
 this account discusses "fanciful", since blindsight lacks form and object

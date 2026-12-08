@@ -204,9 +204,9 @@ Frässle et al. 2014 is still unread. No status change.
 
 ## Note of 2026-12-08: Canales-Johnson et al., read
 
-<!-- inactive-ok-block: LIT-3090 THEORY-tmpdr1tu — Proposed, Deferred, Unfetched or new; readings, registrations and the argument of the lead's run of 2026-12-08 -->
+<!-- inactive-ok-block: THEORY-tmpdr1tu — Proposed, Deferred, Unfetched or new; readings, registrations and the argument of the lead's run of 2026-12-08 -->
 
-Canales-Johnson et al. 2023 (LIT-3092, NOTE-tmpvrlfx, THEORY-tmpdr1tu)
+Canales-Johnson et al. 2023 ([LIT-3092](../literature.d/LIT-3092.md), [NOTE-tmpvrlfx](../notes.d/NOTE-tmpvrlfx.md), [THEORY-tmpdr1tu](THEORY-tmpdr1tu.md))
 contrast report and passive viewing of a bistable plaid, with percepts
 read from eye movements. A front-to-back information measure follows the
 percept in both; frontal differentiation and frontal theta only with
@@ -221,5 +221,5 @@ removing report is the one that would also carry percept-aligned thought,
 and nothing in the design removes it. Scalp EEG and a two-percept
 integration contrast, not percept-specific prefrontal content recorded
 intracranially with switches inconspicuous, so the promote_when is not
-met. Dwarakanath et al. (LIT-3090), the intracranial companion to Kapoor
+met. Dwarakanath et al. ([LIT-3090](../literature.d/LIT-3090.md)), the intracranial companion to Kapoor
 et al., could not be fetched. No relation is written; no status change.

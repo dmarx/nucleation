@@ -32,8 +32,7 @@ summary: >-
   reports follow a response criterion, while access, in the sense of
   availability for voluntary choice, and experience go together.
 ---
-<!-- inactive-ok-file: THEORY-tmp8d1h7 THEORY-091 THEORY-094 CLAIM-003 CLAIM-643 CLAIM-1418 — Proposed or new; the account read from this work and the entries it bears on -->
-<!-- inactive-ok-file: LIT-tmp6nwt0 LIT-tmp6eldj LIT-tmp90k2a LIT-3088 LIT-3095 — Deferred or Unfetched; works this reading quotes or reports, registered or left by the lead's run of 2026-12-08 -->
+<!-- inactive-ok-file: THEORY-091 THEORY-094 CLAIM-003 CLAIM-643 CLAIM-1418 — Proposed or new; the account read from this work and the entries it bears on -->
 
 # NOTE-tmpc057s: Phillips, blindsight read as degraded conscious vision under conservative report criteria
 
@@ -59,14 +58,14 @@ requirements for consciousness" (abstract, p. 2).
   matched across hemifields", so a difference in reported awareness at
   matched sensitivity "may thus simply indicate that blindsight subjects
   adopt a conservative criterion in their 'blind' field".
-- **Relative blindsight** (Lau and Passingham 2006, LIT-3088; pp. 15-16):
+- **Relative blindsight** (Lau and Passingham 2006, [LIT-3088](../literature.d/LIT-3088.md); pp. 15-16):
   "a simpler hypothesis is that criterion contents differ across the two
-  SOAs in question". Following Jannati and Di Lollo (LIT-tmp90k2a), the
+  SOAs in question". Following Jannati and Di Lollo ([LIT-tmp90k2a](../literature.d/LIT-tmp90k2a.md)), the
   target fuses with the mask at 33 ms and is seen apart at 104 ms: "This
   does not reflect different 'levels of consciousness,' but simply
   different percepts."
 - **Forced choice against yes/no** (pp. 18-19). Azzopardi and Cowey
-  (LIT-tmp6nwt0) found GY's yes/no criterion highly conservative (c about
+  ([LIT-tmp6nwt0](../literature.d/LIT-tmp6nwt0.md)) found GY's yes/no criterion highly conservative (c about
   2) against an unbiased forced-choice one, and the two sensitivities
   "perfectly correlated in GY for moving stimuli". The apparent excess
   forced-choice sensitivity for static stimuli is read as criterion
@@ -80,14 +79,14 @@ requirements for consciousness" (abstract, p. 2).
   action", which "strongly suggests that the information does constitute
   personal-level reasons".
 - **Metacognition** (pp. 24-26): the wagering measures in Persaud et al.
-  2007 and 2011 (LIT-3095) "do not deconfound type 2 sensitivity from type
+  2007 and 2011 ([LIT-3095](../literature.d/LIT-3095.md)) "do not deconfound type 2 sensitivity from type
   2 bias", and both payoffs have a dominant strategy "independent of
   metacognitive access".
 - **Awareness acknowledged when the criterion moves** (pp. 30-34). With
   the instruction "press when you are aware of something" instead of
   "press when you see something", GY "acknowledges awareness in substantial
-  regions of his 'blind' field" (Stoerig and Barth 2001, LIT-tmp6eldj). On
-  a four-point scale, Overgaard et al.'s GR (LIT-3093) and Mazzi et al.'s
+  regions of his 'blind' field" (Stoerig and Barth 2001, [LIT-tmp6eldj](../literature.d/LIT-tmp6eldj.md)). On
+  a four-point scale, Overgaard et al.'s GR ([LIT-3093](../literature.d/LIT-3093.md)) and Mazzi et al.'s
   SL classed weak experience as unseen under binary report; for SL, "when
   no experience was reported, there was no evidence of above-chance
   performance".
@@ -139,7 +138,7 @@ degraded, while the yes/no report follows a conservative criterion. So
 deficit evidence of the blindsight kind follows the response criterion,
 not experience and not access.
 
-- **THEORY-091** (deficits; qualifies its test case). Block's superblindsight
+- **[THEORY-091](../theory.d/THEORY-091.md)** (deficits; qualifies its test case). Block's superblindsight
   test presupposes a blindsight patient who has no experience in the blind
   field. If QDC is right, the starting case already has experience, and a
   patient who reasons from blind-field information while denying seeing it
@@ -147,29 +146,29 @@ not experience and not access.
   thirsty-patient example Block discusses "fanciful" (p. 22). It does not
   touch the account's claim, that joint loss does not show a phenomenal
   function; it removes the deficit that was its test.
-- **QUESTION-048** (evidence on the deficit and report kinds). The
+- **[QUESTION-048](../questions.d/QUESTION-048.md)** (evidence on the deficit and report kinds). The
   deficit kind's canonical case does not separate experience from access,
   on either reading. The report kind's matched-performance design (relative
-  blindsight, LIT-3088) is read as a difference of percept, not of
+  blindsight, [LIT-3088](../literature.d/LIT-3088.md)) is read as a difference of percept, not of
   awareness at matched access.
-- **CLAIM-643** (corroborates, deficit limb). Independent of THEORY-091,
+- **[CLAIM-643](../claims.d/CLAIM-643.md)** (corroborates, deficit limb). Independent of [THEORY-091](../theory.d/THEORY-091.md),
   this is a second reason the deficit evidence the record holds does not
-  follow experience apart from access. Argued in ARG-tmpbbaxq.
-- **QUESTION-061 and CLAIM-003** (background, against a reading). The
+  follow experience apart from access. Argued in [ARG-tmpbbaxq](../arguments.d/ARG-tmpbbaxq.md).
+- **[QUESTION-061](../questions.d/QUESTION-061.md) and [CLAIM-003](../claims.d/CLAIM-003.md)** (background, against a reading). The
   blindsight pattern, information available to forced choice and not to
   yes/no report, could be read as one content reaching one consumer and
   not another. Phillips reads it as one signal reaching both, with
   different criteria, and the forced-choice and yes/no sensitivities
   "perfectly correlated" for moving stimuli. So it is not a compartment of
   access; it is a difference of response policy.
-- **CLAIM-1418 and CLAIM-411** (an example qualified). Both use blindsight
+- **[CLAIM-1418](../claims.d/CLAIM-1418.md) and [CLAIM-411](../claims.d/CLAIM-411.md)** (an example qualified). Both use blindsight
   as a standard case of apparently unconscious use. Phillips is the
-  strongest held case against the example; CLAIM-411 already says
-  "apparently", and CLAIM-1418's thesis rests on language-model evidence,
+  strongest held case against the example; [CLAIM-411](../claims.d/CLAIM-411.md) already says
+  "apparently", and [CLAIM-1418](../claims.d/CLAIM-1418.md)'s thesis rests on language-model evidence,
   not on blindsight.
-- **THEORY-094** (parallel). Phillips's "lack of criterion-based,
+- **[THEORY-094](../theory.d/THEORY-094.md)** (parallel). Phillips's "lack of criterion-based,
   post-perceptual cognition" as the rival reading of prefrontal
-  hypoactivation (note 20) is THEORY-094's confound, applied to a deficit.
+  hypoactivation (note 20) is [THEORY-094](../theory.d/THEORY-094.md)'s confound, applied to a deficit.
 
 ## Limitations
 

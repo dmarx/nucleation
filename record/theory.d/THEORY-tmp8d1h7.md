@@ -34,7 +34,7 @@ bears_on:
 corroborates:
 - CLAIM-643
 summary: >-
-  Phillips (2021), LIT-3097, read in NOTE-tmpc057s from the accepted
+  Phillips (2021), [LIT-3097](../literature.d/LIT-3097.md), read in [NOTE-tmpc057s](../notes.d/NOTE-tmpc057s.md) from the accepted
   manuscript. Blindsight is "severely and qualitatively degraded but
   nonetheless conscious vision, unacknowledged due to conservative response
   biases"; on that view it "does not reveal any dissociation between
@@ -49,7 +49,7 @@ summary: >-
 
 # THEORY-tmp8d1h7: Blindsight is degraded conscious vision
 
-Phillips (2021), LIT-3097, read in NOTE-tmpc057s.
+Phillips (2021), [LIT-3097](../literature.d/LIT-3097.md), read in [NOTE-tmpc057s](../notes.d/NOTE-tmpc057s.md).
 
 ## The account
 
@@ -77,11 +77,11 @@ neural or cognitive requirements for consciousness" (abstract).
 
 ## Bearing
 
-On QUESTION-048: the deficit kind's canonical case, read this way,
+On [QUESTION-048](../questions.d/QUESTION-048.md): the deficit kind's canonical case, read this way,
 follows the response criterion; access (availability for voluntary
-choice) and experience go together in it. That removes THEORY-091's test
+choice) and experience go together in it. That removes [THEORY-091](THEORY-091.md)'s test
 case, superblindsight, as a deficit to be found by training access in a
-patient without experience. On QUESTION-061: the blindsight pattern of
+patient without experience. On [QUESTION-061](../questions.d/QUESTION-061.md): the blindsight pattern of
 forced choice without yes/no report is one signal under two criteria, not
 one content reaching one consumer and not another. It corroborates
-CLAIM-643's deficit limb, argued in ARG-tmpbbaxq.
+[CLAIM-643](../claims.d/CLAIM-643.md)'s deficit limb, argued in [ARG-tmpbbaxq](../arguments.d/ARG-tmpbbaxq.md).

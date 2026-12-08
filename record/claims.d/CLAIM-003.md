@@ -127,11 +127,11 @@ consumers that can read it. No status change.
 
 <!-- inactive-ok-block: THEORY-tmp8d1h7 — Proposed, Deferred, Unfetched or new; readings, registrations and the argument of the lead's run of 2026-12-08 -->
 
-From LEAD-112's second readings. A reader might cite blindsight for this
+From [LEAD-112](../leads.d/LEAD-112.md)'s second readings. A reader might cite blindsight for this
 claim's access half: the same information reaches forced choice and not
-the yes/no report. Phillips 2021 (THEORY-tmp8d1h7, NOTE-tmpc057s) reads
+the yes/no report. Phillips 2021 ([THEORY-tmp8d1h7](../theory.d/THEORY-tmp8d1h7.md), [NOTE-tmpc057s](../notes.d/NOTE-tmpc057s.md)) reads
 that pattern as one signal under two response criteria, with
 forced-choice and yes/no sensitivity "perfectly correlated" for moving
 stimuli (pp. 18-19). So blindsight is not support for the claim, and the
 record has not cited it as such. Background; no relation is written. The
-split brain (ARG-202) remains the nearest case. The claim is unchanged.
+split brain ([ARG-202](../arguments.d/ARG-202.md)) remains the nearest case. The claim is unchanged.

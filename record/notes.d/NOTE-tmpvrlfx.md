@@ -29,10 +29,10 @@ summary: >-
   without report; frontal information differentiation, and frontal theta,
   followed the percept only with report. So one measure followed the
   percept and another followed report. The authors concede it is a
-  no-report, not a no-cognition, design. For LEAD-112's question: it
+  no-report, not a no-cognition, design. For [LEAD-112](../leads.d/LEAD-112.md)'s question: it
   separates report from perception, not access from experience.
 ---
-<!-- inactive-ok-file: THEORY-tmpdr1tu THEORY-094 CLAIM-643 — Proposed or new; the account read from this work and the entries it bears on -->
+<!-- inactive-ok-file: THEORY-094 CLAIM-643 — Proposed or new; the account read from this work and the entries it bears on -->
 
 # NOTE-tmpvrlfx: Canales-Johnson et al., front-to-back information flow tracking bistable perception with and without report
 
@@ -105,34 +105,34 @@ designs give. Both percepts are seen and, by the design, available
 throughout, so access and experience are not separated, and the authors
 say thought about the percept is not removed.
 
-- **THEORY-094** (supports, does not meet its promote_when). The authors
-  state THEORY-094's diagnosis in their own words ("no-report" is not
+- **[THEORY-094](../theory.d/THEORY-094.md)** (supports, does not meet its promote_when). The authors
+  state [THEORY-094](../theory.d/THEORY-094.md)'s diagnosis in their own words ("no-report" is not
   "no-cognition") and leave it unaddressed. The measure that survived the
   removal of report is the one that would also carry percept-aligned
   thought; the one that vanished is report-specific. It is scalp EEG and
   a non-content-specific measure, not the intracranial within-study
   contrast with switches made inconspicuous that the promote_when asks
   for.
-- **QUESTION-048** (evidence on the no-report kind). The no-report
+- **[QUESTION-048](../questions.d/QUESTION-048.md)** (evidence on the no-report kind). The no-report
   evidence follows the percept, and with it whatever cognition tracks the
   percept; it does not follow experience apart from access. The percept is
   read from OKN through a decoder trained on report, so the no-report
   marker is validated through report.
-- **CLAIM-643** (corroborates, no-report limb). A held no-report study
+- **[CLAIM-643](../claims.d/CLAIM-643.md)** (corroborates, no-report limb). A held no-report study
   that, by its authors' own account, does not remove differential
-  post-perceptual cognition. Argued in ARG-tmpbbaxq.
-- **NOTE-2317 and NOTE-2318** (context). The Discussion describes
-  Brascamp et al.'s unnoticed switches (LIT-3089), though its reference
+  post-perceptual cognition. Argued in [ARG-tmpbbaxq](../arguments.d/ARG-tmpbbaxq.md).
+- **[NOTE-2317](NOTE-2317.md) and [NOTE-2318](NOTE-2318.md)** (context). The Discussion describes
+  Brascamp et al.'s unnoticed switches ([LIT-3089](../literature.d/LIT-3089.md)), though its reference
   [31] is a different Brascamp paper (Brascamp, Klink and Levelt 2015, on
-  Levelt's propositions) and LIT-3089 is not in the reference list: a
+  Levelt's propositions) and [LIT-3089](../literature.d/LIT-3089.md) is not in the reference list: a
   citation slip. It sets its result beside macaque prefrontal firing
   before switches, citing a 2020 preprint by Kapoor, Dwarakanath et al.,
-  apparently the preprint of LIT-3094. Their frontal
+  apparently the preprint of [LIT-3094](../literature.d/LIT-3094.md). Their frontal
   feedback reading sides with a frontal role in resolving ambiguity, which
   Brascamp et al.'s switch-BOLD result argued against for switch
   transients. The two measure different things and do not conflict
   directly.
-- **QUESTION-061** (left out). Nothing in it measures whether one content
+- **[QUESTION-061](../questions.d/QUESTION-061.md)** (left out). Nothing in it measures whether one content
   reaches one consumer and not another; no bearing is written.
 
 ## Limitations

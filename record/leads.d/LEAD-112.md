@@ -89,25 +89,24 @@ separately beyond the split brain. Status and stage are the owner's.
 
 ## Note of 2026-12-08: the second readings run, what was done and what remains
 
-<!-- inactive-ok-block: ARG-tmpbbaxq CLAIM-1418 CLAIM-643 LIT-3088 LIT-3090 LIT-3095 LIT-tmp6eldj LIT-tmp6nwt0 LIT-tmp90k2a THEORY-091 THEORY-094 THEORY-298 THEORY-tmp8d1h7 THEORY-tmpbt723 THEORY-tmpdr1tu THEORY-tmplsac6 — Proposed, Deferred, Unfetched or new; readings, registrations and the argument of the lead's run of 2026-12-08 -->
 
 On branch claude/lead-112-readings (progress in
 scratch/studies/lead-112/PROGRESS.md):
 
-- Read and filed four registered works: Phillips 2021 (LIT-3097,
-  NOTE-tmpc057s, THEORY-tmp8d1h7), Overgaard et al. 2008 (LIT-3093,
-  NOTE-tmp8bz6h, THEORY-tmplsac6), Canales-Johnson et al. 2023 (LIT-3092,
-  NOTE-tmpvrlfx, THEORY-tmpdr1tu) and Bayne et al. 2024 (LIT-3096,
-  NOTE-tmpm4hxc, THEORY-tmpbt723); each LIT now Active.
-- Could not fetch Lau and Passingham 2006 (LIT-3088: Europe PMC 503 and
+- Read and filed four registered works: Phillips 2021 ([LIT-3097](../literature.d/LIT-3097.md),
+  [NOTE-tmpc057s](../notes.d/NOTE-tmpc057s.md), [THEORY-tmp8d1h7](../theory.d/THEORY-tmp8d1h7.md)), Overgaard et al. 2008 ([LIT-3093](../literature.d/LIT-3093.md),
+  [NOTE-tmp8bz6h](../notes.d/NOTE-tmp8bz6h.md), [THEORY-tmplsac6](../theory.d/THEORY-tmplsac6.md)), Canales-Johnson et al. 2023 ([LIT-3092](../literature.d/LIT-3092.md),
+  [NOTE-tmpvrlfx](../notes.d/NOTE-tmpvrlfx.md), [THEORY-tmpdr1tu](../theory.d/THEORY-tmpdr1tu.md)) and Bayne et al. 2024 ([LIT-3096](../literature.d/LIT-3096.md),
+  [NOTE-tmpm4hxc](../notes.d/NOTE-tmpm4hxc.md), [THEORY-tmpbt723](../theory.d/THEORY-tmpbt723.md)); each LIT now Active.
+- Could not fetch Lau and Passingham 2006 ([LIT-3088](../literature.d/LIT-3088.md): Europe PMC 503 and
   500, efetch front matter only, PNAS behind a Cloudflare challenge) or
-  Dwarakanath et al. (LIT-3090: bioRxiv full text behind a Cloudflare
+  Dwarakanath et al. ([LIT-3090](../literature.d/LIT-3090.md): bioRxiv full text behind a Cloudflare
   challenge, one try); both now Unfetched.
 - Registered three works Phillips quotes or the record relies on through
-  him, Deferred: LIT-tmp6nwt0, LIT-tmp6eldj, LIT-tmp90k2a.
-- ARG-tmpbbaxq: the four readings support CLAIM-643, kind by kind. Dated
-  notes on QUESTION-048, QUESTION-061, CLAIM-003, CLAIM-039, CLAIM-643,
-  CLAIM-411, CLAIM-1418, THEORY-091, THEORY-094 and THEORY-298.
+  him, Deferred: [LIT-tmp6nwt0](../literature.d/LIT-tmp6nwt0.md), [LIT-tmp6eldj](../literature.d/LIT-tmp6eldj.md), [LIT-tmp90k2a](../literature.d/LIT-tmp90k2a.md).
+- [ARG-tmpbbaxq](../arguments.d/ARG-tmpbbaxq.md): the four readings support [CLAIM-643](../claims.d/CLAIM-643.md), kind by kind. Dated
+  notes on [QUESTION-048](../questions.d/QUESTION-048.md), [QUESTION-061](../questions.d/QUESTION-061.md), [CLAIM-003](../claims.d/CLAIM-003.md), [CLAIM-039](../claims.d/CLAIM-039.md), [CLAIM-643](../claims.d/CLAIM-643.md),
+  [CLAIM-411](../claims.d/CLAIM-411.md), [CLAIM-1418](../claims.d/CLAIM-1418.md), [THEORY-091](../theory.d/THEORY-091.md), [THEORY-094](../theory.d/THEORY-094.md) and [THEORY-298](../theory.d/THEORY-298.md).
 
 Found: none of the four shows access and experience coming apart. In
 blindsight the deficit evidence follows the report criterion, with access
@@ -116,7 +115,7 @@ perception; the review of tests for consciousness offers no marker
 validated without report. The superblindsight test now lacks its starting
 case.
 
-Remains: LIT-3088 and LIT-3090 (the owner's copies, or the hosts allowing
-this client); Persaud et al. 2011 (LIT-3095, subscription, not looked for
+Remains: [LIT-3088](../literature.d/LIT-3088.md) and [LIT-3090](../literature.d/LIT-3090.md) (the owner's copies, or the hosts allowing
+this client); Persaud et al. 2011 ([LIT-3095](../literature.d/LIT-3095.md), subscription, not looked for
 again); Pinto et al. 2017 first-hand; Frässle et al. 2014; the wider
 search; and the architectural kind. Status and stage are the owner's.
