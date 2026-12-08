@@ -157,3 +157,34 @@ functional terms". She does not say whether the history constitutes the
 unity or only produced a present functional organization that does. So
 the case poses this question and does not answer it. The question stays
 open.
+
+## Note of 2026-12-08: De Jaegher, Di Paolo and Gallagher (2010), read
+
+LIT-3732, read in full in NOTE-tmpbletg, account THEORY-tmp2w9og
+(`bears_on` this question). **Qualifies it from the enactive side; it
+gives no observation that answers it.** The programme's own role scheme,
+which Jurgens and Kirchhoff build on, assigns a history to enabling
+conditions, not to constitution: an enabling condition is "necessary
+(either contemporaneously or historically) for X to occur", whereas "A
+constitutive element is part of the phenomenon (it must be present in the
+same time frame as the phenomenon)" (p. 443). On that scheme a history that
+is necessary for a present perspective enables it and does not constitute
+it, which is the "production under another name" horn, or less. The paper
+leaves "the same time frame" unspecified, so this question's alternative,
+that the verdict is resolution-relative, is not closed either; and it says
+"What exact role (if any) an element plays in X depends on how one chooses
+to describe and observe X" (p. 443). The question stays open. The wording
+is the reader's (Claude, in this session).
+
+## Note of 2026-12-08: Hurley and Noë (2003), read
+
+LIT-3754, read in full in NOTE-tmpuo5b0. A parallel, on the production
+horn, for qualities rather than perspectives. The character of an
+experience depends on sensorimotor know-how acquired by active exploration
+(p. 158), but the authors hold that the rerouting which changes it "may
+well also induce changes in neural properties at a given locus" (p. 161),
+so present neural traces carry the history and screen it off. Their goggle
+wearer with no aftereffect (n. 22, p. 163), whose one area varies between
+"looks rightward" and "looks leftward", is a case of two learned patterns
+held at once, not of a history that no present trace carries. No
+observation of the kind the question asks for. The question is unchanged.
