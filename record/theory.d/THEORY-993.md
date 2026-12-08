@@ -18,12 +18,11 @@ history:
 - version: 1
   date: '2026-10-26'
   note: >-
-    Filed Active from NOTE-1179. The model and the estimators are the
-    paper's §2–3 and Appendices A–B. The gauge, the confounding of ρ, and
-    the reading of the printed estimator are the record's, re-derived
-    below and checked numerically, which meets the condition for Active
-    under ADR-047 v2. They contradict the paper's §5 statement that B and
-    the memberships do not compete.
+    Filed Active from NOTE-1179. The model and the estimators are the paper's
+    §2–3 and Appendices A–B. The gauge, the confounding of ρ, and the reading of
+    the printed estimator are the record's, re-derived below and checked
+    numerically, which meets the condition for Active. They contradict the
+    paper's §5 statement that B and the memberships do not compete.
 - version: 2
   date: '2026-11-11'
   note: >-

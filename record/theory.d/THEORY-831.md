@@ -18,13 +18,13 @@ history:
 - version: 1
   date: '2026-10-21'
   note: >-
-    Split from THEORY-412 by the promotion audit (batch 077, ADR-040 and
-    ADR-047 v2), on the pattern of THEORY-770's split from THEORY-673.
-    THEORY-412 bundled Perunov, Marsland and England's exact Eq. (8) with
-    the thesis that driven matter tends toward adapted states. This THEORY
-    holds the identity and its equal-terms corollary, re-derived in the
-    review under uniform starting densities; THEORY-412 keeps the thesis
-    and its promote_when, and extends this one.
+    Split from THEORY-412 by the promotion audit (batch 077, ADR-040), on the
+    pattern of THEORY-770's split from THEORY-673. THEORY-412 bundled Perunov,
+    Marsland and England's exact Eq. (8) with the thesis that driven matter
+    tends toward adapted states. This THEORY holds the identity and its
+    equal-terms corollary, re-derived in the review under uniform starting
+    densities; THEORY-412 keeps the thesis and its promote_when, and extends
+    this one.
 - version: 2
   date: '2026-11-11'
   note: >-

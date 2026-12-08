@@ -40,17 +40,16 @@ history:
 - version: 1
   date: '2026-10-20'
   note: >-
-    Filed Proposed from NOTE-1027, a skim of the arXiv v4 text. The
-    existence and nonuniqueness statements are the paper's Theorems 1, 4
-    and 7. That the dissipation measure is a function of time alone, equal
-    to minus the derivative of the total energy, is the record's reading of
-    the construction: (44) and (117) of the Main Lemma's proof and the
-    choice µ̃ = µ − (3/4)∂_t e_Z in Lemma 6.1 were followed, and the
-    integral identity was re-derived. The exponent 1/15 was re-derived
-    from the parameter recursion (291)–(292) with a short numpy check. The
-    estimates of Sections 4.6–4.13 were not checked, so the entry is not
-    Active under ADR-047 v2. The consequence for the local flux is the
-    record's.
+    Filed Proposed from NOTE-1027, a skim of the arXiv v4 text. The existence
+    and nonuniqueness statements are the paper's Theorems 1, 4 and 7. That the
+    dissipation measure is a function of time alone, equal to minus the
+    derivative of the total energy, is the record's reading of the construction:
+    (44) and (117) of the Main Lemma's proof and the choice µ̃ = µ − (3/4)∂_t
+    e_Z in Lemma 6.1 were followed, and the integral identity was re-derived.
+    The exponent 1/15 was re-derived from the parameter recursion (291)–(292)
+    with a short numpy check. The estimates of Sections 4.6–4.13 were not
+    checked, so the entry is not Active. The consequence for the local flux is
+    the record's.
 tags:
 - mathematics
 - natural-sciences

@@ -35,16 +35,15 @@ history:
 - version: 5
   date: '2026-11-06'
   note: >-
-    Narrowed and promoted at the status review's ruling (the owner
-    delegated these rulings; ADR-057, ADR-047 kind 3). The title's last
-    clause read "and the difference between having a capacity and using
-    it is not identified from the outputs"; the note of 2026-10-27
-    (later) shows that under a prior on the activation the data separate
-    them weakly, so the title now names only the two confounds that are
-    exact: absorption of a feature held at constant activation into the
-    member's private map, and coinciding features identified only in
-    sum. Both were re-checked as identities from the body's u. The
-    blocker note of 2026-10-30 asked for this narrowing and nothing else.
+    Narrowed and promoted at the status review's ruling (the owner delegated
+    these rulings; ADR-057). The title's last clause read "and the difference
+    between having a capacity and using it is not identified from the outputs";
+    the note of 2026-10-27 (later) shows that under a prior on the activation
+    the data separate them weakly, so the title now names only the two confounds
+    that are exact: absorption of a feature held at constant activation into the
+    member's private map, and coinciding features identified only in sum. Both
+    were re-checked as identities from the body's u. The blocker note of
+    2026-10-30 asked for this narrowing and nothing else.
 - version: 6
   date: '2026-11-12'
   note: >-

@@ -18,19 +18,17 @@ history:
   date: '2026-10-20'
   note: >-
     Narrowed and promoted, carrying out the promotion audit's decision for
-    THEORY-267 (batch 050, ADR-047 v3): one primary study read in full, with
-    its regression tables. "A prediction-market price" becomes the Manifold
-    experiment's measured persistence, and "because later trading undoes
-    only part of it" becomes the paper's model, reported with the data's
-    inability to tell it from learning. The former promote_when moves to
-    QUESTION-212.
+    THEORY-267 (batch 050): one primary study read in full, with its regression
+    tables. "A prediction-market price" becomes the Manifold experiment's
+    measured persistence, and "because later trading undoes only part of it"
+    becomes the paper's model, reported with the data's inability to tell it
+    from learning. The former promote_when moves to QUESTION-212.
 - version: 3
   date: '2026-10-20'
   note: >-
-    The narrowing-loss sweep (batch 071, ADR-047 v4) filed
-    THEORY-810, Proposed, to carry what the narrowing dropped. This
-    entry's status, title and claims are unchanged; a dated note says what
-    moved.
+    The narrowing-loss sweep (batch 071) filed THEORY-810, Proposed, to carry
+    what the narrowing dropped. This entry's status, title and claims are
+    unchanged; a dated note says what moved.
 - version: 4
   date: '2026-11-11'
   note: >-

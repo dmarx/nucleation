@@ -18,12 +18,12 @@ history:
 - version: 1
   date: '2026-10-27'
   note: >-
-    Filed Active from NOTE-1197, the reading of Meng et al. (2022)
-    in full. One study, but the title claims only what it measured, and
-    nothing in the record contradicts the measurements (ADR-047 v3).
-    The record recomputed the scores of Tables 1 and 2 and checked the
-    update rule numerically. What the result is taken to show about where
-    facts are stored is THEORY-1011, which this does not support.
+    Filed Active from NOTE-1197, the reading of Meng et al. (2022) in full. One
+    study, but the title claims only what it measured, and nothing in the record
+    contradicts the measurements. The record recomputed the scores of Tables 1
+    and 2 and checked the update rule numerically. What the result is taken to
+    show about where facts are stored is THEORY-1011, which this does not
+    support.
 tags:
 - representation-learning
 - causality

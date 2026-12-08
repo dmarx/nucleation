@@ -16,12 +16,12 @@ history:
 - version: 2
   date: '2026-10-20'
   note: >-
-    Narrowed and promoted, carrying out the promotion audit's decision
-    for THEORY-367 (batch 053, ADR-047 v2). The dated note below proves
-    that minimal witnesses are invariant for SPJU queries, the alternative
-    the promote_when named. The rewrite-system clauses rest on rules the
-    paper does not give, and "only for traceable queries" claims more than
-    the paper shows. Both leave the title for QUESTION-225.
+    Narrowed and promoted, carrying out the promotion audit's decision for
+    THEORY-367 (batch 053). The dated note below proves that minimal witnesses
+    are invariant for SPJU queries, the alternative the promote_when named. The
+    rewrite-system clauses rest on rules the paper does not give, and "only for
+    traceable queries" claims more than the paper shows. Both leave the title
+    for QUESTION-225.
 - version: 3
   date: '2026-11-11'
   note: >-

@@ -20,13 +20,12 @@ history:
 - version: 1
   date: '2026-10-20'
   note: >-
-    Filed Active from NOTE-973. The closure is the paper's Eq. 26
-    (with Eqs. 21–22 and the trapezoidal step between them), credited
-    there to Stinis. Its solution as an exponential kernel, the
-    quasi-steady limit, the zero-lag amplitude and the linear test are the
-    record's, re-derived below step by step and checked numerically, which
-    meets the condition for Active under ADR-047 v2. The empirical
-    performance of the closure is a separate account, THEORY-747.
+    Filed Active from NOTE-973. The closure is the paper's Eq. 26 (with Eqs.
+    21–22 and the trapezoidal step between them), credited there to Stinis. Its
+    solution as an exponential kernel, the quasi-steady limit, the zero-lag
+    amplitude and the linear test are the record's, re-derived below step by
+    step and checked numerically, which meets the condition for Active. The
+    empirical performance of the closure is a separate account, THEORY-747.
 tags:
 - mathematics
 - natural-sciences

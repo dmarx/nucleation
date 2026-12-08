@@ -17,26 +17,23 @@ history:
 - version: 2
   date: '2026-10-19'
   note: >-
-    Narrowed and promoted, carrying out the promotion audit's decision
-    for THEORY-278 (batch 038, ADR-047 v2 and v3). The measured half is
-    narrowed to what LIT-974 measured: fifteen cells, balanced ten-class
-    datasets, one run each, with the authors' "negligible" kept as
-    theirs. The derived half (Lemma 1, Proposition 2, Corollaries 1 and
-    2) was re-derived step by step, in the dated note below, and it now
-    says "without weight decay", as the theory assumes. The promote_when
-    asked whether ordinary training follows the renormalized flow, and
-    whether the central path holds in untested settings. This account
-    claims neither, and the request moves unchanged to
-    QUESTION-181.
+    Narrowed and promoted, carrying out the promotion audit's decision for
+    THEORY-278 (batch 038). The measured half is narrowed to what LIT-974
+    measured: fifteen cells, balanced ten-class datasets, one run each, with the
+    authors' "negligible" kept as theirs. The derived half (Lemma 1, Proposition
+    2, Corollaries 1 and 2) was re-derived step by step, in the dated note
+    below, and it now says "without weight decay", as the theory assumes. The
+    promote_when asked whether ordinary training follows the renormalized flow,
+    and whether the central path holds in untested settings. This account claims
+    neither, and the request moves unchanged to QUESTION-181.
 - version: 3
   date: '2026-10-20'
   note: >-
-    Dated note added under ADR-047 v4 (the narrowing-loss sweep, batch
-    067). The wider claim this entry's narrowing dropped, the proposal
-    that trained networks themselves follow the renormalized central-path
-    dynamics to neural collapse, which rests on the unmeasured assumption
-    A3, is now carried by THEORY-797, which extends this entry.
-    Status and title are unchanged.
+    Dated note added (the narrowing-loss sweep, batch 067). The wider claim this
+    entry's narrowing dropped, the proposal that trained networks themselves
+    follow the renormalized central-path dynamics to neural collapse, which
+    rests on the unmeasured assumption A3, is now carried by THEORY-797, which
+    extends this entry. Status and title are unchanged.
 - version: 4
   date: '2026-11-11'
   note: >-

@@ -20,11 +20,10 @@ history:
   date: '2026-10-19'
   note: >-
     Annotated for the promotion audit's batch 012
-    (record/promotion-audit/decisions/THEORY-239.yaml, ADR-047). Theorem
-    3.4's "unique … up to span" is false. A span tilted off μ_d towards
-    μ_{d+2} can tie the worst case (THEORY-239, note of 2026-10-19). The
-    optimal value and the optimality of the top span hold, and were
-    re-derived there.
+    (record/promotion-audit/decisions/THEORY-239.yaml). Theorem 3.4's "unique …
+    up to span" is false. A span tilted off μ_d towards μ_{d+2} can tie the
+    worst case (THEORY-239, note of 2026-10-19). The optimal value and the
+    optimality of the top span hold, and were re-derived there.
 date: '2026-10-14'
 summary: >-
   For any joint law of an input X and a context A, symmetric or not, the

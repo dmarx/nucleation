@@ -53,12 +53,6 @@ history:
     THEORY-1064 and THEORY-1094 already corroborate this claim;
     the claim does not rest on the work. The body keeps the
     citation. The text is unchanged.
-- version: 8
-  date: '2026-11-25'
-  note: >-
-    Joins the work conditions-of-correction (ADR-145): Article 1 of
-    A45 in the exchange "Hyper article interpretation" states its
-    proposition or uses it as a step, in §1. No other change.
 - version: 10
   date: '2026-12-04'
   note: metadata

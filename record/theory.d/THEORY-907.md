@@ -16,17 +16,15 @@ history:
 - version: 2
   date: '2026-10-29'
   note: >-
-    Promoted by the thirteenth status review (ADR-057; ADR-047's
-    evidence ruling, read in full in NOTE-1127). Narrowed: attributed to
-    the review, whose primary studies were not read. The old title: In
-    foraging tasks, higher stress or anxiety goes consistently with less
-    exploration, and in one task with a predator to check for, people
-    higher in somatic anxiety checked less and did worse, a reduction
-    associated with greater aversion to detecting the predator. The
-    promote_when moves unchanged to QUESTION-330, as THEORY-285's
-    did to QUESTION-303. CLAIM-446 now lists this reading under
-    corroborated_by, not grounds (ADR-058): the claim's argument does
-    not rest on it.
+    Promoted by the thirteenth status review (ADR-057; the evidence ruling, read
+    in full in NOTE-1127). Narrowed: attributed to the review, whose primary
+    studies were not read. The old title: In foraging tasks, higher stress or
+    anxiety goes consistently with less exploration, and in one task with a
+    predator to check for, people higher in somatic anxiety checked less and did
+    worse, a reduction associated with greater aversion to detecting the
+    predator. The promote_when moves unchanged to QUESTION-330, as THEORY-285's
+    did to QUESTION-303. CLAIM-446 now lists this reading under corroborated_by,
+    not grounds (ADR-058): the claim's argument does not rest on it.
 tags:
 - psychopathology-and-treatment
 - learning-and-conditioning

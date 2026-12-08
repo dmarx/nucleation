@@ -17,32 +17,27 @@ history:
 - version: 2
   date: '2026-10-30'
   note: >-
-    Promoted by the twenty-second status review, at the status
-    review's ruling (the owner delegated these rulings; ADR-065): the
-    title reports one study's benchmarks and synthetic experiment,
-    with its concession about real graphs kept, and NOTE-1332 read the
-    paper in full. The title now says that most first places are
-    within one standard deviation, as the body already did. The wider
-    thesis the paper asserts, that the model succeeds because it
-    learns the geometry the theory prescribes, moves to
-    THEORY-1220, Proposed, which extends this entry and keeps the
-    old condition (ADR-047 kind 1). The old title: "A graph network
-    that learns its sheaf restriction maps from node features at each
-    layer reaches the top of the standard small heterophilic
-    node-classification benchmarks and stays within about one point of
-    the best on homophilic ones; on a synthetic balanced bipartite
-    graph it learns the negative transport the theory prescribes, but
-    whether the maps it learns on real graphs have the geometry the
-    theory credits for its success has not been examined" The old
-    promote_when: "An inspection of the restriction maps a
-    sheaf-learning model fits on real heterophilic graphs, against a
-    labelling held out from that inspection, showing that the learned
-    transports take the class-aligned form the separation theory
-    prescribes (sign flips or rotations across classes, identity
-    within them) and that accuracy depends on that form, for instance
-    by an ablation that keeps the learned maps' magnitudes and
-    scrambles their alignment. Benchmark accuracy alone, however high,
-    does not settle it."
+    Promoted by the twenty-second status review, at the status review's ruling
+    (the owner delegated these rulings; ADR-065): the title reports one study's
+    benchmarks and synthetic experiment, with its concession about real graphs
+    kept, and NOTE-1332 read the paper in full. The title now says that most
+    first places are within one standard deviation, as the body already did. The
+    wider thesis the paper asserts, that the model succeeds because it learns
+    the geometry the theory prescribes, moves to THEORY-1220, Proposed, which
+    extends this entry and keeps the old condition. The old title: "A graph
+    network that learns its sheaf restriction maps from node features at each
+    layer reaches the top of the standard small heterophilic node-classification
+    benchmarks and stays within about one point of the best on homophilic ones;
+    on a synthetic balanced bipartite graph it learns the negative transport the
+    theory prescribes, but whether the maps it learns on real graphs have the
+    geometry the theory credits for its success has not been examined" The old
+    promote_when: "An inspection of the restriction maps a sheaf-learning model
+    fits on real heterophilic graphs, against a labelling held out from that
+    inspection, showing that the learned transports take the class-aligned form
+    the separation theory prescribes (sign flips or rotations across classes,
+    identity within them) and that accuracy depends on that form, for instance
+    by an ablation that keeps the learned maps' magnitudes and scrambles their
+    alignment. Benchmark accuracy alone, however high, does not settle it."
 tags:
 - representation-learning
 - network-science

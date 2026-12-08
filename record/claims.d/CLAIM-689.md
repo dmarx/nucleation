@@ -15,18 +15,10 @@ history:
 - version: 2
   date: '2026-11-18'
   note: >-
-    Narrowed and promoted at the status review's ruling (the owner
-    delegated these rulings; ADR-057). The argument, that every
-    preference is socially formed, carries only social origin as such,
-    not every manner of formation, so "their origin alone" becomes
-    "their social origin as such", and the defeat condition says the
-    same. The dropped clause, that no account by manner of formation
-    (THEORY-047's introjection) can ground a critique of the wants
-    themselves, is the record's own extrapolation and is filed as
-    CLAIM-753, Proposed, which rests on this claim (ADR-047, kind
-    2). As narrowed, its ground THEORY-1836 is Active, it has no
-    objection, and nothing meets its defeated_if. Interpretive. The old
-    title was "Whether a desire was formed by social influence and whether its object is worth desiring are separate questions; since every preference is socially formed, a critique of produced wants cannot rest on their origin alone, and can ask instead whether satisfying them engages people with anything worthwhile".
+    Narrowed and promoted at the status review's ruling (the owner delegated these rulings; ADR-057). The argument, that every preference is socially formed, carries only social origin as such, not every manner of formation, so "their origin alone" becomes "their social origin as such", and the defeat condition says
+    the same. The dropped clause, that no account by manner of formation (THEORY-047's introjection) can ground a critique of the wants themselves, is the record's own extrapolation and is filed as CLAIM-753, Proposed, which rests on this claim. As narrowed, its ground THEORY-1836 is Active, it has no objection, and
+    nothing meets its defeated_if. Interpretive. The old title was "Whether a desire was formed by social influence and whether its object is worth desiring are separate questions; since every preference is socially formed, a critique of produced wants cannot rest on their origin alone, and can ask instead whether
+    satisfying them engages people with anything worthwhile".
 role: thesis
 warrant: interpretive
 defeated_if: >-

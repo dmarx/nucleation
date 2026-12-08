@@ -16,29 +16,21 @@ history:
 - version: 3
   date: '2026-10-30'
   note: >-
-    Promoted to Active at the eighteenth status review (ADR-057), at the
-    status review's ruling (the owner delegated these rulings). Its
-    premise CLAIM-025 and term TERM-072 are Active. No objection is filed,
-    and CLAIM-288's point is conceded in the title. Nothing in the record
-    meets the defeat condition: CASE-144 is proposed and not run, and the
-    regress is answered in the body. Narrowed, ADR-047 kind 3: "or a self"
-    is dropped. It contradicted Active CLAIM-284 and CLAIM-485, and the
-    body's own reading that this capacity is what the self-governing sense
-    of "self" named. That reading stays in the body, conditional on
-    CLAIM-417. The old title: Reflexive governance of an organization's
-    perspectival arrangements, making the conditions that govern its own
-    interpretation, evaluation and action available for effective
-    examination and revision, is a capacity some organizations of
-    perspective have and others lack, not what makes something a
-    perspective or a self; and the capacity to revise those standards is
-    not the capacity to revise them well. The defeat condition is
-    unchanged.
-- version: 5
-  date: '2026-11-25'
-  note: >-
-    Joins the work conditions-of-correction (ADR-145): Article 1 of
-    A45 in the exchange "Hyper article interpretation" states its
-    proposition or uses it as a step, in §7. No other change.
+    Promoted to Active at the eighteenth status review (ADR-057), at the status
+    review's ruling (the owner delegated these rulings). Its premise CLAIM-025
+    and term TERM-072 are Active. No objection is filed, and CLAIM-288's point
+    is conceded in the title. Nothing in the record meets the defeat condition:
+    CASE-144 is proposed and not run, and the regress is answered in the body.
+    Narrowed: "or a self" is dropped. It contradicted Active CLAIM-284 and
+    CLAIM-485, and the body's own reading that this capacity is what the
+    self-governing sense of "self" named. That reading stays in the body,
+    conditional on CLAIM-417. The old title: Reflexive governance of an
+    organization's perspectival arrangements, making the conditions that govern
+    its own interpretation, evaluation and action available for effective
+    examination and revision, is a capacity some organizations of perspective
+    have and others lack, not what makes something a perspective or a self; and
+    the capacity to revise those standards is not the capacity to revise them
+    well. The defeat condition is unchanged.
 - version: 6
   date: '2026-11-25'
   note: metadata

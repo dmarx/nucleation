@@ -16,29 +16,28 @@ history:
   note: >-
     Narrowed and promoted from Proposed to Active at the owner's direction,
     carrying out the promotion audit's decision
-    (record/promotion-audit/decisions/CLAIM-107.yaml, batch 003, ADR-047).
-    The title said the observable "is conserved", which gave "a Noether-type
-    conservation criterion". Only the mean is conserved. In a walk on
-    {0, …, N} absorbed at the ends, f(x) = x is harmonic while the
-    distribution of f(S_n) spreads to the endpoints. And mean conservation
-    does not make an observable a symmetry. CLAIM-094, Active and granted,
-    holds both points against this claim, and they are now in its
-    statement. The title and the defeat condition are narrowed to mean
-    conservation, the martingale step and the drift bound. THEORY-158 is
-    cited for the continuous-time Noether theorem and no longer grounds the
-    claim. The derivation and the note of 2026-10-10 are unchanged.
+    (record/promotion-audit/decisions/CLAIM-107.yaml, batch 003). The title said
+    the observable "is conserved", which gave "a Noether-type conservation
+    criterion". Only the mean is conserved. In a walk on {0, …, N} absorbed at
+    the ends, f(x) = x is harmonic while the distribution of f(S_n) spreads to
+    the endpoints. And mean conservation does not make an observable a symmetry.
+    CLAIM-094, Active and granted, holds both points against this claim, and
+    they are now in its statement. The title and the defeat condition are
+    narrowed to mean conservation, the martingale step and the drift bound.
+    THEORY-158 is cited for the continuous-time Noether theorem and no longer
+    grounds the claim. The derivation and the note of 2026-10-10 are unchanged.
 - version: 3
   date: '2026-10-19'
   note: >-
     Corrected, carrying out the promotion audit's decision
-    (record/promotion-audit/decisions/CLAIM-107.yaml, batch 015, ADR-047).
-    THEORY-158 was narrowed to the finite state space and promoted to Active
-    after this claim's version 2, so "What it does not say" no longer calls
-    it Proposed, and its inactive-ok directive is removed. Its finite-state
-    equivalence, mean and variance conserved in every state, is the same as
-    the "second moment as well" stated here. It is still cited for the
-    limit on the Noether reading and not leaned on: the three steps use
-    nothing from it. The status is unchanged.
+    (record/promotion-audit/decisions/CLAIM-107.yaml, batch 015). THEORY-158 was
+    narrowed to the finite state space and promoted to Active after this claim's
+    version 2, so "What it does not say" no longer calls it Proposed, and its
+    inactive-ok directive is removed. Its finite-state equivalence, mean and
+    variance conserved in every state, is the same as the "second moment as
+    well" stated here. It is still cited for the limit on the Noether reading
+    and not leaned on: the three steps use nothing from it. The status is
+    unchanged.
 - version: 4
   date: '2026-11-11'
   note: >-

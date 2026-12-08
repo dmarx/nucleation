@@ -30,12 +30,11 @@ history:
   date: '2026-10-19'
   note: >-
     At the owner's direction, carrying out the promotion audit's decision
-    (record/promotion-audit/decisions/THEORY-180.yaml, batch 010, ADR-047),
-    the weight-decay/nuclear-norm identity is filed apart as
-    THEORY-726, Active, sourced to LIT-857's Appendix A and re-derived
-    (ADR-047 v2). This THEORY extends it and keeps the spectral law and the
-    error decomposition. Its promote_when already concerned only the law
-    and is unchanged. The status stays Proposed.
+    (record/promotion-audit/decisions/THEORY-180.yaml, batch 010), the
+    weight-decay/nuclear-norm identity is filed apart as THEORY-726, Active,
+    sourced to LIT-857's Appendix A and re-derived. This THEORY extends it and
+    keeps the spectral law and the error decomposition. Its promote_when already
+    concerned only the law and is unchanged. The status stays Proposed.
 - version: 3
   date: '2026-12-07'
   note: status

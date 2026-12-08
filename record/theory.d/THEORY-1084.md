@@ -17,25 +17,24 @@ history:
 - version: 2
   date: '2026-10-30'
   note: >-
-    Promoted by the twenty-second status review, at the status review's
-    ruling (the owner delegated these rulings); ADR-065, ADR-057. The title
-    reports what Simon proposes, NOTE-1232 read the paper in full from the
-    published article, and nothing in the record contradicts the report. The
-    old promote_when asked that the proposal be right: "A system built only
-    from the components Simon names, a solver working in a locally well
-    structured problem space and a recognition-driven retrieval mechanism
-    that keeps modifying that space from a large memory or from the
-    environment, shown to perform on problems of the ill structured kind
-    (design under requirements that arrive during the work, with no fixed
-    initial solution test) comparably to a system or expert given the full
-    specification at the outset, with the gap traced to the size or content
-    of its memory and not to a missing mechanism. The converse settles it
-    the other way: a class of such problems on which that architecture fails
-    at any memory size and a qualitatively different mechanism succeeds. A
-    system that solves a problem once someone has formalized it does not
-    count, since that is the preparation the claim is about." It moves word
-    for word to THEORY-1216, Proposed, which carries the thesis and
-    extends this entry (ADR-065 §3; ADR-047, kind 1).
+    Promoted by the twenty-second status review, at the status review's ruling
+    (the owner delegated these rulings); ADR-065, ADR-057. The title reports
+    what Simon proposes, NOTE-1232 read the paper in full from the published
+    article, and nothing in the record contradicts the report. The old
+    promote_when asked that the proposal be right: "A system built only from the
+    components Simon names, a solver working in a locally well structured
+    problem space and a recognition-driven retrieval mechanism that keeps
+    modifying that space from a large memory or from the environment, shown to
+    perform on problems of the ill structured kind (design under requirements
+    that arrive during the work, with no fixed initial solution test) comparably
+    to a system or expert given the full specification at the outset, with the
+    gap traced to the size or content of its memory and not to a missing
+    mechanism. The converse settles it the other way: a class of such problems
+    on which that architecture fails at any memory size and a qualitatively
+    different mechanism succeeds. A system that solves a problem once someone
+    has formalized it does not count, since that is the preparation the claim is
+    about." It moves word for word to THEORY-1216, Proposed, which carries the
+    thesis and extends this entry (ADR-065 §3).
 - version: 3
   date: '2026-11-11'
   note: >-

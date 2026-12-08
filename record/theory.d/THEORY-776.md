@@ -33,15 +33,14 @@ history:
 - version: 1
   date: '2026-10-20'
   note: >-
-    Filed Proposed from NOTE-1013, a full reading of the arXiv text.
-    The existence theorem is the paper's Theorem 1.1. Its reduction to the
-    inductive Proposition 2.1, the parameter inequality (2.38)–(2.39), the
-    energy bookkeeping and the time-regularity argument were checked; the
-    estimates of Sections 3–6 were followed and not each re-derived, so the
-    entry is not Active under ADR-047 v2. The consequence for the flux, its
-    sign on every interval, and the limits on what "admissible" means here
-    are the record's, derived from the energy balance re-derived in
-    THEORY-749.
+    Filed Proposed from NOTE-1013, a full reading of the arXiv text. The
+    existence theorem is the paper's Theorem 1.1. Its reduction to the inductive
+    Proposition 2.1, the parameter inequality (2.38)–(2.39), the energy
+    bookkeeping and the time-regularity argument were checked; the estimates of
+    Sections 3–6 were followed and not each re-derived, so the entry is not
+    Active. The consequence for the flux, its sign on every interval, and the
+    limits on what "admissible" means here are the record's, derived from the
+    energy balance re-derived in THEORY-749.
 - version: 2
   date: '2026-10-20'
   note: >-

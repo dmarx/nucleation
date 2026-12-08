@@ -16,17 +16,16 @@ history:
 - version: 2
   date: '2026-10-29'
   note: >-
-    Promoted by the thirteenth status review (ADR-057; ADR-047's
-    evidence ruling, read in full in NOTE-1134). Narrowed: the findings
-    are attributed to the review, whose primary studies were not read,
-    with its ratings and counts. The old title: In laboratory avoidance
-    learning in healthy humans, an avoidance response that remains
-    available during extinction persists, in some participants for
-    hundreds of unpunished trials, and keeps expectancy of the aversive
-    outcome higher than in people denied it; the more effective and the
-    cheaper the response, the slower it extinguishes. The promote_when
-    moves unchanged to QUESTION-327, as THEORY-285's did to
-    QUESTION-303. CLAIM-446 keeps it in grounds.
+    Promoted by the thirteenth status review (ADR-057; the evidence ruling, read
+    in full in NOTE-1134). Narrowed: the findings are attributed to the review,
+    whose primary studies were not read, with its ratings and counts. The old
+    title: In laboratory avoidance learning in healthy humans, an avoidance
+    response that remains available during extinction persists, in some
+    participants for hundreds of unpunished trials, and keeps expectancy of the
+    aversive outcome higher than in people denied it; the more effective and the
+    cheaper the response, the slower it extinguishes. The promote_when moves
+    unchanged to QUESTION-327, as THEORY-285's did to QUESTION-303. CLAIM-446
+    keeps it in grounds.
 tags:
 - learning-and-conditioning
 - psychopathology-and-treatment

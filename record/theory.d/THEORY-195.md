@@ -31,9 +31,9 @@ history:
 - version: 3
   date: '2026-10-20'
   note: >-
-    Note of 2026-10-20 added: the wider claim this entry's narrowing
-    dropped is now filed as THEORY-786, Proposed, which extends
-    this one (ADR-047 v4). The title and status are unchanged.
+    Note of 2026-10-20 added: the wider claim this entry's narrowing dropped is
+    now filed as THEORY-786, Proposed, which extends this one. The title and
+    status are unchanged.
 - version: 4
   date: '2026-11-11'
   note: >-
@@ -61,6 +61,7 @@ summary: >-
 bears_on:
 - QUESTION-165
 ---
+<!-- inactive-ok-file: ADR-047 — Superseded; the rule a history item says this entry was promoted or narrowed under, cited as history -->
 
 <!-- inactive-ok-file: THEORY-786 — Proposed; the wider claim this entry's narrowing dropped, cited as open -->
 <!-- inactive-ok-file: THEORY-186 — Proposed or open; cited as the accounts this one is set beside and the question it does not answer -->

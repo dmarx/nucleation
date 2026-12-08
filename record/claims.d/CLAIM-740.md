@@ -32,13 +32,6 @@ history:
     CLAIM-624's duty is cited for the giving-an-account split, which is
     not in the title; promoted to Active: CLAIM-523 is Active, no
     objection, the defeated_if is not met.
-- version: 4
-  date: '2026-11-23'
-  note: >-
-    Joins the work governance-of-possibility (ADR-144) at its
-    membership pass of 2026-11-23, under ADR-104's rule: the revised
-    manuscript in scratch/manuscripts/governance-of-possibility/ states
-    its proposition or uses it as a step, in §13.3. No other change.
 - version: 5
   date: '2026-12-02'
   note: metadata

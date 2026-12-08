@@ -23,22 +23,21 @@ history:
   date: '2026-10-19'
   note: >-
     Narrowed and promoted, carrying out the promotion audit's decision for
-    THEORY-275 (batch 039, ADR-047 v3). The title moves from "two
-    symmetrically coupled units" to the one bead system LIT-947 studied,
-    read in full in NOTE-788. The strong-drive regime is marked as
-    numerics of the fitted model. The promote_when, a second system with
-    strong drive measured, moves unchanged to QUESTION-186.
+    THEORY-275 (batch 039). The title moves from "two symmetrically coupled
+    units" to the one bead system LIT-947 studied, read in full in NOTE-788. The
+    strong-drive regime is marked as numerics of the fitted model. The
+    promote_when, a second system with strong drive measured, moves unchanged to
+    QUESTION-186.
 - version: 4
   date: '2026-10-20'
   note: >-
-    Dated note added under ADR-047 v4 (the narrowing-loss sweep, batch
-    067). The wider claim this entry's narrowing dropped, the
-    generalization beyond this system, that directional information
-    measures between reciprocally coupled units follow a one-sided drive
-    and not the coupling. The source makes no general claim, so it is
-    filed as the record's own interpretive claim, is now carried by
-    CLAIM-396, which names this entry in its grounds. Status and
-    title are unchanged.
+    Dated note added (the narrowing-loss sweep, batch 067). The wider claim this
+    entry's narrowing dropped, the generalization beyond this system, that
+    directional information measures between reciprocally coupled units follow a
+    one-sided drive and not the coupling. The source makes no general claim, so
+    it is filed as the record's own interpretive claim, is now carried by
+    CLAIM-396, which names this entry in its grounds. Status and title are
+    unchanged.
 - version: 5
   date: '2026-10-23'
   note: >-

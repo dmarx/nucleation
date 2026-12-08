@@ -19,14 +19,13 @@ history:
   date: '2026-10-21'
   note: >-
     Narrowed and promoted, carrying out the promotion audit's decision for
-    THEORY-374 (batch 076, ADR-047 v2). The primary proofs (Abiteboul and
-    Duschka 1998; Duschka, Genesereth and Levy 2000) are unread; the
-    inverse-rules construction, the open-world certain answers and the
-    closed-world co-NP-hardness were re-derived step by step for the
-    review, and the exact-rewriting part is THEORY-389's. The survey's
-    "in many open-world cases" is replaced by the condition re-derived:
-    conjunctive views with a conjunctive or datalog query. The
-    promote_when is removed.
+    THEORY-374 (batch 076). The primary proofs (Abiteboul and Duschka 1998;
+    Duschka, Genesereth and Levy 2000) are unread; the inverse-rules
+    construction, the open-world certain answers and the closed-world
+    co-NP-hardness were re-derived step by step for the review, and the
+    exact-rewriting part is THEORY-389's. The survey's "in many open-world
+    cases" is replaced by the condition re-derived: conjunctive views with a
+    conjunctive or datalog query. The promote_when is removed.
 tags:
 - databases
 - logic

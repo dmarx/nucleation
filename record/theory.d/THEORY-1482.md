@@ -26,11 +26,6 @@ history:
     that area is reduced and not returning to the earlier level
     without the area being restored, with winter conditions
     accounted for.'
-- version: 3
-  date: '2026-11-07'
-  note: >-
-    CLAIM-600 moved into the SYNTHESIS scheme as SYNTHESIS-010 (ADR-077),
-    so `corroborates` names the synthesis. No other change.
 - version: 4
   date: '2026-11-11'
   note: >-

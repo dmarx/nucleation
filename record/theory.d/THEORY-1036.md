@@ -45,6 +45,7 @@ summary: >-
   scrubbing appendix's §6 analyses. It holds for this model and says
   nothing directly about trained networks.
 ---
+<!-- inactive-ok-file: ADR-047 — Superseded; the rule a history item says this entry was promoted or narrowed under, cited as history -->
 <!-- inactive-ok-file: THEORY-1035 — Proposed; the authors' wider account, cited as open -->
 # THEORY-1036: Kurtosis above 3 makes features share neurons
 

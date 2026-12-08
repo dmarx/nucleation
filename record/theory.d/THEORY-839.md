@@ -18,11 +18,10 @@ history:
 - version: 1
   date: '2026-10-21'
   note: >-
-    Filed Active from NOTE-1044. The bound is Perdomo et al.'s
-    Theorem 4.3, the example their Example 2.2, the non-convexity their
-    Proposition 4.2. All three were re-derived below and the example
-    checked numerically, which meets the condition for Active under
-    ADR-047 v2.
+    Filed Active from NOTE-1044. The bound is Perdomo et al.'s Theorem 4.3, the
+    example their Example 2.2, the non-convexity their Proposition 4.2. All
+    three were re-derived below and the example checked numerically, which meets
+    the condition for Active.
 tags:
 - search-and-ranking
 - learning-theory

@@ -25,12 +25,12 @@ history:
   note: >-
     Warrant corrected from demonstrated to interpretive at the owner's
     direction, carrying out the promotion audit's decision
-    (record/promotion-audit/decisions/CLAIM-212.yaml, batch 014, ADR-047).
-    The claim calls itself a proposal. Its defeat condition is a
-    reception study or a classification of the line's central cases,
-    neither of which a derivation settles (ADR-043). Its one worked
-    case is CLAIM-323, which is already demonstrated and Active. The
-    claim is unchanged, and the status stays Proposed.
+    (record/promotion-audit/decisions/CLAIM-212.yaml, batch 014). The claim
+    calls itself a proposal. Its defeat condition is a reception study or a
+    classification of the line's central cases, neither of which a derivation
+    settles (ADR-043). Its one worked case is CLAIM-323, which is already
+    demonstrated and Active. The claim is unchanged, and the status stays
+    Proposed.
 - version: 3
   date: '2026-10-27'
   note: >-

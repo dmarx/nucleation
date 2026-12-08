@@ -20,16 +20,15 @@ history:
 - version: 3
   date: '2026-10-19'
   note: >-
-    Promoted from Proposed to Active at the owner's direction, carrying out
-    the promotion audit's decision (record/promotion-audit/decisions/THEORY-014.yaml,
-    batch 010, ADR-047). Each half of the title is a theorem proved in a work
-    the record has read: LIT-016 Thms 5.4, 5.9 and 8.1 (NOTE-016), LIT-003
-    Thm 2.8, Cor 3.5 and Prop 4.4 with Thm 4.1's proof in App. B (NOTE-017),
-    and LIT-777 Thms 4.1 and 6.1 (NOTE-600). The title states them side by
-    side and adds no step, so no re-derivation was needed. The promote_when
-    asked for something the title does not claim, a map between the
-    formalisms, which "What this does not say" already disclaimed. It moves,
-    unchanged, to QUESTION-146. The claim is unchanged.
+    Promoted from Proposed to Active at the owner's direction, carrying out the
+    promotion audit's decision (record/promotion-audit/decisions/THEORY-014.yaml,
+    batch 010). Each half of the title is a theorem proved in a work the record has
+    read: LIT-016 Thms 5.4, 5.9 and 8.1 (NOTE-016), LIT-003 Thm 2.8, Cor 3.5 and Prop
+    4.4 with Thm 4.1's proof in App. B (NOTE-017), and LIT-777 Thms 4.1 and 6.1
+    (NOTE-600). The title states them side by side and adds no step, so no
+    re-derivation was needed. The promote_when asked for something the title does not
+    claim, a map between the formalisms, which "What this does not say" already
+    disclaimed. It moves, unchanged, to QUESTION-146. The claim is unchanged.
 - version: 4
   date: '2026-11-11'
   note: >-

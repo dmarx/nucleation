@@ -26,27 +26,23 @@ history:
 - version: 3
   date: '2026-10-29'
   note: >-
-    The fifteenth status review (ADR-057, ADR-058), at the status
-    review's ruling (the owner delegated these rulings). THEORY-095
-    moves from grounds to corroborated_by: the body cites Inverted
-    Earth as the record's reading of the same split for content,
-    beside dreams and Putnam's vat, and its directive says nothing
-    here rests on it. The title is corrected to the body, which
-    asserts that grounding comes apart from occurrence only in the
-    current sense and leaves the developmental objection open (A3,
-    A6); the dropped developmental clause overreached the claim's
-    own body (ADR-047, kind 3), so this note is its record. The old
-    title: Grounding is not a property of an experience but a
-    relation among an interpretation, what it purports to be about,
-    and a process that constrains it independently; in its current,
-    developmental and epistemic senses it comes apart from whether
-    the interpretation occurs, so ungrounded is not unconstrained,
-    and what makes an interpretive organization experiential need
-    not be what makes its contents veridical. Status Proposed to
-    Active: its one premise, CLAIM-342, is Active, no objection is
-    filed against it, the developmental objection is conceded by the
-    corrected title, and nothing in the record meets its defeat
-    condition.
+    The fifteenth status review (ADR-057, ADR-058), at the status review's
+    ruling (the owner delegated these rulings). THEORY-095 moves from grounds to
+    corroborated_by: the body cites Inverted Earth as the record's reading of
+    the same split for content, beside dreams and Putnam's vat, and its
+    directive says nothing here rests on it. The title is corrected to the body,
+    which asserts that grounding comes apart from occurrence only in the current
+    sense and leaves the developmental objection open (A3, A6); the dropped
+    developmental clause overreached the claim's own body, so this note is its
+    record. The old title: Grounding is not a property of an experience but a
+    relation among an interpretation, what it purports to be about, and a
+    process that constrains it independently; in its current, developmental and
+    epistemic senses it comes apart from whether the interpretation occurs, so
+    ungrounded is not unconstrained, and what makes an interpretive organization
+    experiential need not be what makes its contents veridical. Status Proposed
+    to Active: its one premise, CLAIM-342, is Active, no objection is filed
+    against it, the developmental objection is conceded by the corrected title,
+    and nothing in the record meets its defeat condition.
 - version: 4
   date: '2026-11-11'
   note: >-

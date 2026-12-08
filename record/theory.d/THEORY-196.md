@@ -25,14 +25,13 @@ history:
   date: '2026-10-19'
   note: >-
     At the owner's direction, carrying out the promotion audit's decision
-    (record/promotion-audit/decisions/THEORY-196.yaml, batch 012, ADR-047),
-    the planar lower bound is filed apart as THEORY-734, Active. It is
-    re-derived there by exact hyperbolic trigonometry, without the
-    small-angle substitution, and with explicit constants (ADR-047 v2).
-    This THEORY extends it and keeps the Θ, whose upper bound rests on
-    Sarkar's construction, which neither record holds. The promote_when
-    narrows to that upper bound. Its extension to H^r for r > 2 is not
-    claimed by the title, and it moves to QUESTION-150. The claim is
+    (record/promotion-audit/decisions/THEORY-196.yaml, batch 012), the planar
+    lower bound is filed apart as THEORY-734, Active. It is re-derived there by
+    exact hyperbolic trigonometry, without the small-angle substitution, and
+    with explicit constants. This THEORY extends it and keeps the Θ, whose upper
+    bound rests on Sarkar's construction, which neither record holds. The
+    promote_when narrows to that upper bound. Its extension to H^r for r > 2 is
+    not claimed by the title, and it moves to QUESTION-150. The claim is
     unchanged, and the status stays Proposed.
 - version: 3
   date: '2026-11-11'

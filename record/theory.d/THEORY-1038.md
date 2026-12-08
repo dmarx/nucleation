@@ -21,14 +21,13 @@ history:
 - version: 1
   date: '2026-10-27'
   note: >-
-    Filed Active from NOTE-1207, the reading of Cammarata et al.
-    (2021) in full. One study, read in full; the title claims no more
-    than the article measured and shows, with its own hedges (by
-    figures, tuned afterwards, preliminary), and nothing in the record
-    contradicts it (ADR-047 v3). The accuracy footnote's arithmetic was
-    checked (2.3% and 1.0% of 2,000 are 46 and 20). The authors' fuller
-    claim, that curve detection is a simple algorithm read off the
-    weights, is THEORY-1047, Proposed.
+    Filed Active from NOTE-1207, the reading of Cammarata et al. (2021) in full.
+    One study, read in full; the title claims no more than the article measured
+    and shows, with its own hedges (by figures, tuned afterwards, preliminary),
+    and nothing in the record contradicts it. The accuracy footnote's arithmetic
+    was checked (2.3% and 1.0% of 2,000 are 46 and 20). The authors' fuller
+    claim, that curve detection is a simple algorithm read off the weights, is
+    THEORY-1047, Proposed.
 tags:
 - representation-learning
 date: '2026-10-27'

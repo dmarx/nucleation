@@ -27,33 +27,30 @@ history:
 - version: 3
   date: '2026-10-30'
   note: >-
-    Narrowed at the nineteenth status review's ruling (the owner delegated
-    these rulings; ADR-057, ADR-058, ADR-047). The title was 'The central
-    theses' defeat conditions pit them only against embedding,
-    propositional or surface similarity, and every rival account the
-    record names (functional equivalence, Gutt's interpretive resemblance,
-    speech-act pragmatics) also predicts that judged pragmatic observables
-    beat text similarity'. What Gutt's account predicts needs Translation
-    and Relevance (LIT-784), which is Unavailable and which no NOTE reads,
-    and an unread work takes no edge; LIT-784 leaves grounds and its
-    supports entry for this claim is removed. Functional equivalence is
-    now held as Nida states it in CASE-056, which joins grounds, and
-    speech-act pragmatics as the proposition-with-force rival the body
-    already argued. The Gutt clause, the record's own extrapolation, is
-    CLAIM-501, Proposed (ADR-047's kind 2). The claim still undercuts
-    ARG-026: one rival that passes the test suffices.
+    Narrowed at the nineteenth status review's ruling (the owner delegated these
+    rulings; ADR-057, ADR-058). The title was 'The central theses' defeat
+    conditions pit them only against embedding, propositional or surface
+    similarity, and every rival account the record names (functional
+    equivalence, Gutt's interpretive resemblance, speech-act pragmatics) also
+    predicts that judged pragmatic observables beat text similarity'. What
+    Gutt's account predicts needs Translation and Relevance (LIT-784), which is
+    Unavailable and which no NOTE reads, and an unread work takes no edge;
+    LIT-784 leaves grounds and its supports entry for this claim is removed.
+    Functional equivalence is now held as Nida states it in CASE-056, which
+    joins grounds, and speech-act pragmatics as the proposition-with-force rival
+    the body already argued. The Gutt clause, the record's own extrapolation, is
+    CLAIM-501, Proposed. The claim still undercuts ARG-026: one rival that
+    passes the test suffices.
 - version: 4
   date: '2026-10-30'
   note: >-
-    At the status review's ruling (the owner delegated these rulings;
-    ADR-058, ADR-047). Nida's "Principles of Correspondence"
-    (LIT-1864) is read in full, and it replaces CASE-056 in grounds,
-    which held Nida's principle only through Marlowe's transcription.
-    "a functional-equivalence account predicts" becomes "Nida's
-    dynamic-equivalence account predicts": Nord (LIT-1863) shows
-    functional accounts are a family, and documentary translation does
-    not aim at the original's effect. The Gutt sentences now cite
-    CLAIM-501 as held.
+    At the status review's ruling (the owner delegated these rulings; ADR-058).
+    Nida's "Principles of Correspondence" (LIT-1864) is read in full, and it
+    replaces CASE-056 in grounds, which held Nida's principle only through
+    Marlowe's transcription. "a functional-equivalence account predicts" becomes
+    "Nida's dynamic-equivalence account predicts": Nord (LIT-1863) shows
+    functional accounts are a family, and documentary translation does not aim
+    at the original's effect. The Gutt sentences now cite CLAIM-501 as held.
 - version: 5
   date: '2026-11-11'
   note: >-

@@ -17,13 +17,12 @@ history:
   date: '2026-10-20'
   note: >-
     Narrowed and promoted, carrying out the promotion audit's decision for
-    THEORY-421 (batch 073, ADR-047 v3 and v4): one study read in full in
-    NOTE-669, with Figure 2's inset statistics and Table 9 re-checked
-    against arXiv:2306.09118v1. The title names HGCN and the two trees,
-    which is all that was measured; the pairwise-distance clause was
-    re-derived in the decision file. The general claim for hyperbolic
-    models, which the paper asserts without data, moves with the old
-    promote_when to THEORY-825.
+    THEORY-421 (batch 073): one study read in full in NOTE-669, with Figure 2's
+    inset statistics and Table 9 re-checked against arXiv:2306.09118v1. The
+    title names HGCN and the two trees, which is all that was measured; the
+    pairwise-distance clause was re-derived in the decision file. The general
+    claim for hyperbolic models, which the paper asserts without data, moves
+    with the old promote_when to THEORY-825.
 - version: 3
   date: '2026-11-11'
   note: >-

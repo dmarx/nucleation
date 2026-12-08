@@ -17,20 +17,18 @@ history:
 - version: 2
   date: '2026-11-06'
   note: >-
-    Promoted at the status review's ruling (the owner delegated these
-    rulings), under ADR-065: the title reports what the source holds,
-    read in full in NOTE-1713, and nothing in the record contradicts the
-    report. The title reports how Ahn reads Bainbridge and his own
-    remedies. Its promote_when asked that the authors be right, which is
-    more than the title asserts; it moves word for word to
-    THEORY-1551, Proposed, which extends this entry (ADR-047 kind
-    1). The old condition: Bainbridge (1983) is read and states, in her
-    own words, that automation leaves the operator the atypical or
-    abnormal cases, recalls the operator at its failure, when the system
-    is least predictable, and leaves the operator's manual and cognitive
-    skills degraded from disuse. The remedies need nothing further, as
-    the title gives them as Ahn's proposals and attributes them to him;
-    whether they work is not what the title asserts.
+    Promoted at the status review's ruling (the owner delegated these rulings),
+    under ADR-065: the title reports what the source holds, read in full in
+    NOTE-1713, and nothing in the record contradicts the report. The title
+    reports how Ahn reads Bainbridge and his own remedies. Its promote_when
+    asked that the authors be right, which is more than the title asserts; it
+    moves word for word to THEORY-1551, Proposed, which extends this entry. The
+    old condition: Bainbridge (1983) is read and states, in her own words, that
+    automation leaves the operator the atypical or abnormal cases, recalls the
+    operator at its failure, when the system is least predictable, and leaves
+    the operator's manual and cognitive skills degraded from disuse. The
+    remedies need nothing further, as the title gives them as Ahn's proposals
+    and attributes them to him; whether they work is not what the title asserts.
 - version: 3
   date: '2026-11-11'
   note: >-

@@ -19,21 +19,19 @@ history:
   date: '2026-10-20'
   note: >-
     Narrowed and promoted, carrying out the promotion audit's decision for
-    THEORY-175 (batch 048): the invariance re-derived (ADR-047 v2, dated note)
-    and the agreement one study read in full (ADR-047 v3). The invariance
-    class is stated as the maps preserving each sample's cosines to the
-    anchors, with the members the derivation fixes, and the agreement is held
-    to Moschella et al.'s experiments. The promote_when moves to
-    QUESTION-211.
+    THEORY-175 (batch 048): the invariance re-derived (dated note) and the
+    agreement one study read in full. The invariance class is stated as the maps
+    preserving each sample's cosines to the anchors, with the members the
+    derivation fixes, and the agreement is held to Moschella et al.'s
+    experiments. The promote_when moves to QUESTION-211.
 - version: 3
   date: '2026-10-20'
   note: >-
-    Dated note added under ADR-047 v4 (the narrowing-loss sweep, batch
-    067). The wider claim this entry's narrowing dropped, the hypothesis
-    that independently trained latent spaces differ mainly by an
-    angle-preserving map, which the source assumes and tests only through
-    its consequences, is now carried by THEORY-798, which extends
-    this entry. Status and title are unchanged.
+    Dated note added (the narrowing-loss sweep, batch 067). The wider claim this
+    entry's narrowing dropped, the hypothesis that independently trained latent
+    spaces differ mainly by an angle-preserving map, which the source assumes
+    and tests only through its consequences, is now carried by THEORY-798, which
+    extends this entry. Status and title are unchanged.
 - version: 4
   date: '2026-11-11'
   note: >-

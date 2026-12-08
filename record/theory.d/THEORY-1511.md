@@ -19,24 +19,21 @@ history:
 - version: 2
   date: '2026-11-06'
   note: >-
-    Promoted at the status review's ruling (the owner delegated these
-    rulings), under ADR-065: the title reports what the source holds,
-    read in full in NOTE-1702, and nothing in the record contradicts the
-    report. The title reports the review's account; the numbers are its
-    restatement of studies not read, which the summary says. Its
-    promote_when asked that the authors be right, which is more than the
-    title asserts; it moves word for word to THEORY-1541, Proposed,
-    which extends this entry (ADR-047 kind 1). The old condition: The
-    primary human studies the review summarizes are read, at least
-    Levine et al. (2008) and one other biopsy series in ventilated
-    brain-dead donors, and confirm diaphragm fibre atrophy with
-    oxidative and proteolytic markers against short-ventilated controls,
-    with no such change in a non-respiratory muscle of the same
-    subjects; a serial study of diaphragm force in ventilated patients
-    is read and confirms a progressive fall over days that grows with
-    the duration of ventilation; and an animal study is read that
-    confirms kept spontaneous effort lessens, without abolishing, the
-    loss of diaphragm force.
+    Promoted at the status review's ruling (the owner delegated these rulings),
+    under ADR-065: the title reports what the source holds, read in full in
+    NOTE-1702, and nothing in the record contradicts the report. The title
+    reports the review's account; the numbers are its restatement of studies not
+    read, which the summary says. Its promote_when asked that the authors be
+    right, which is more than the title asserts; it moves word for word to
+    THEORY-1541, Proposed, which extends this entry. The old condition: The
+    primary human studies the review summarizes are read, at least Levine et al.
+    (2008) and one other biopsy series in ventilated brain-dead donors, and
+    confirm diaphragm fibre atrophy with oxidative and proteolytic markers
+    against short-ventilated controls, with no such change in a non-respiratory
+    muscle of the same subjects; a serial study of diaphragm force in ventilated
+    patients is read and confirms a progressive fall over days that grows with
+    the duration of ventilation; and an animal study is read that confirms kept
+    spontaneous effort lessens, without abolishing, the loss of diaphragm force.
 - version: 3
   date: '2026-11-14'
   note: >-

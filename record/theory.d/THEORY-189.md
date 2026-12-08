@@ -16,12 +16,11 @@ history:
 - version: 2
   date: '2026-10-19'
   note: >-
-    Promoted, carrying out the promotion audit's decision for THEORY-189
-    (batch 043, ADR-047 v2). The source asserts the transitivity of the
-    closed-form family (its Theorem 4) without proof; the proof, for every
-    dimension, is in the dated note below, and meets the promote_when. The
-    bound on K is corrected to ε/(1 − ε²), as the source's Eq. 25 reads.
-    Title unchanged.
+    Promoted, carrying out the promotion audit's decision for THEORY-189 (batch
+    043). The source asserts the transitivity of the closed-form family (its
+    Theorem 4) without proof; the proof, for every dimension, is in the dated
+    note below, and meets the promote_when. The bound on K is corrected to ε/(1
+    − ε²), as the source's Eq. 25 reads. Title unchanged.
 tags:
 - mathematics
 - representation-learning

@@ -117,6 +117,7 @@ complements:
 - CLAIM-476
 - CLAIM-479
 ---
+<!-- inactive-ok-file: ADR-047 — Superseded; the rule a history item says this entry was promoted or narrowed under, cited as history -->
 <!-- inactive-ok-file: CLAIM-1049 — Proposed; filed from the exchange "Explain First Contact RL" of 2026-11-22 and cited in its dated note -->
 
 # CLAIM-181: Record fixes the grammar, not the shape

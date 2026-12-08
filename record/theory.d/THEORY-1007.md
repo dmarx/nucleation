@@ -17,14 +17,13 @@ history:
 - version: 1
   date: '2026-10-26'
   note: >-
-    Filed Active from NOTE-1187, the reading of Marks et al. (2025) in
-    full. One study; the title claims what its Figure 3 measured, read from
-    a page rendering, with the authors' hedge that error nodes cannot
-    fairly be compared with neurons kept, and nothing in the record
-    contradicts it (ADR-047 v3). The paper's 50,000 neurons for Gemma lies
-    beyond the plotted range, so the title says "more than 30,000". The
-    reading that agreement is carried by an arrangement of features across
-    pathways is in THEORY-1014 and the NOTE.
+    Filed Active from NOTE-1187, the reading of Marks et al. (2025) in full. One
+    study; the title claims what its Figure 3 measured, read from a page
+    rendering, with the authors' hedge that error nodes cannot fairly be
+    compared with neurons kept, and nothing in the record contradicts it. The
+    paper's 50,000 neurons for Gemma lies beyond the plotted range, so the title
+    says "more than 30,000". The reading that agreement is carried by an
+    arrangement of features across pathways is in THEORY-1014 and the NOTE.
 - version: 2
   date: '2026-11-11'
   note: >-

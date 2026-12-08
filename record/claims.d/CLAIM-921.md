@@ -21,36 +21,27 @@ history:
   note: >-
     Filed 2026-11-22 by the assistant, carrying out LEAD-036, from the
     study of CASE-343.
-- version: 2
-  date: '2026-11-23'
-  note: >-
-    Joins the work governance-of-possibility (ADR-144) at its
-    membership pass of 2026-11-23, under ADR-104's rule: the revised
-    manuscript in scratch/manuscripts/governance-of-possibility/ states
-    its proposition or uses it as a step, in §9.10. No other change.
 - version: 4
   date: '2026-11-24'
   note: >-
-    Title narrowed at the owner's word of 2026-11-24 ("handle the fixes
-    for the twelve ... use your best judgement", under the dialectic
-    regime; ADR-057, ADR-047's narrowing rule), as A53 of the exchange
-    'Memes, Contracts, and Systemic Normativity' asked: the body derives
-    a lower bound on the chance of loss that rises with rarity (step 2,
-    "a lower bound, loose there"), while the title stated an ordering,
-    "so at the same expected funding a rarer capability is lost sooner".
-    The title now says what is derived. The dropped ordering is the
-    record's own extrapolation, observed in CASE-343 but not derived, so
-    it is filed as the Proposed interpretive claim CLAIM-1259,
-    resting on this one (status-review README, narrowing kind 2). Old
-    title: "Where competence decays without funded maintenance and a
-    capability is committed only when competent enough, a budget that
-    follows observed use has a state in which the capability is never
-    used or funded again whenever the base budget alone sustains
-    competence below that level, any stretch without occasions long
-    enough for competence to decay there reaches it whatever each use
-    was paid, so at the same expected funding a rarer capability is lost
-    sooner, while maintenance funded apart from use, at a level that
-    sustains the threshold, has no such state".
+    Title narrowed at the owner's word of 2026-11-24 ("handle the fixes for the
+    twelve ... use your best judgement", under the dialectic regime; ADR-057,
+    the narrowing rule), as A53 of the exchange 'Memes, Contracts, and Systemic
+    Normativity' asked: the body derives a lower bound on the chance of loss
+    that rises with rarity (step 2, "a lower bound, loose there"), while the
+    title stated an ordering, "so at the same expected funding a rarer
+    capability is lost sooner". The title now says what is derived. The dropped
+    ordering is the record's own extrapolation, observed in CASE-343 but not
+    derived, so it is filed as the Proposed interpretive claim CLAIM-1259,
+    resting on this one (status-review README, narrowing kind 2). Old title:
+    "Where competence decays without funded maintenance and a capability is
+    committed only when competent enough, a budget that follows observed use has
+    a state in which the capability is never used or funded again whenever the
+    base budget alone sustains competence below that level, any stretch without
+    occasions long enough for competence to decay there reaches it whatever each
+    use was paid, so at the same expected funding a rarer capability is lost
+    sooner, while maintenance funded apart from use, at a level that sustains
+    the threshold, has no such state".
 - version: 5
   date: '2026-11-24'
   note: >-

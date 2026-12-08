@@ -15,15 +15,15 @@ history:
 - version: 1
   date: '2026-10-19'
   note: >-
-    Split from THEORY-168 and filed Active at the owner's direction,
-    carrying out the promotion audit's decision
-    (record/promotion-audit/decisions/THEORY-168.yaml, batch 005, ADR-047).
-    THEORY-168's promote_when calls the coarse-graining failure "already
-    proved". It asks for a second proof of the nominal-dominance theorem and
-    a worked CbD 1.0 non-heredity case, neither of which bears on this
-    result. LIT-831's Example 1 was checked again for the split, and a
-    fine-grained witness of the record's own is given below. THEORY-168
-    keeps the asserted parts and extends this one.
+    Split from THEORY-168 and filed Active at the owner's direction, carrying
+    out the promotion audit's decision
+    (record/promotion-audit/decisions/THEORY-168.yaml, batch 005). THEORY-168's
+    promote_when calls the coarse-graining failure "already proved". It asks for
+    a second proof of the nominal-dominance theorem and a worked CbD 1.0
+    non-heredity case, neither of which bears on this result. LIT-831's Example
+    1 was checked again for the split, and a fine-grained witness of the
+    record's own is given below. THEORY-168 keeps the asserted parts and extends
+    this one.
 tags:
 - contextuality
 - mathematics

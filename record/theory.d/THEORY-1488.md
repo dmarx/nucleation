@@ -17,27 +17,20 @@ history:
 - version: 2
   date: '2026-11-06'
   note: >-
-    Promoted at the status review's ruling (the owner delegated
-    these rulings), under ADR-065 and ADR-047's one-study rule: the
-    title claims what this experiment measured, each contrast stated
-    in the article's text, which NOTE-1660 reads in full. The
-    condition's first route, confirmation in Appendix S1, names no
-    discrepancy and is dropped; its second, an independent
-    replicated comparison, moves to QUESTION-411. It read: 'The
-    treatment contrasts are confirmed in this paper's Appendix S1
-    tables, or by an independent replicated comparison of applied
-    nucleation, plantation and natural regeneration at 15 years or
-    more after maintenance ended, showing that both planted
-    treatments raised later-successional seedling and sapling
-    recruitment and lowered among-site compositional variability
-    relative to natural regeneration, while the tree layer in every
-    treatment stayed dominated by a few pioneers and the planted
-    cohort, whose own seedlings seldom reached the sapling layer.'
-- version: 3
-  date: '2026-11-07'
-  note: >-
-    CLAIM-600 moved into the SYNTHESIS scheme as SYNTHESIS-010 (ADR-077),
-    so `corroborates` names the synthesis. No other change.
+    Promoted at the status review's ruling (the owner delegated these rulings),
+    under ADR-065 and the one-study rule: the title claims what this experiment
+    measured, each contrast stated in the article's text, which NOTE-1660 reads
+    in full. The condition's first route, confirmation in Appendix S1, names no
+    discrepancy and is dropped; its second, an independent replicated
+    comparison, moves to QUESTION-411. It read: 'The treatment contrasts are
+    confirmed in this paper's Appendix S1 tables, or by an independent
+    replicated comparison of applied nucleation, plantation and natural
+    regeneration at 15 years or more after maintenance ended, showing that both
+    planted treatments raised later-successional seedling and sapling
+    recruitment and lowered among-site compositional variability relative to
+    natural regeneration, while the tree layer in every treatment stayed
+    dominated by a few pioneers and the planted cohort, whose own seedlings
+    seldom reached the sapling layer.'
 - version: 4
   date: '2026-11-11'
   note: >-

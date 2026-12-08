@@ -33,11 +33,11 @@ history:
   date: '2026-11-18'
   note: >-
     On the owner's decision of 2026-11-18, leaves the work capability-
-    restraint-relational-freedom (ADR-104): A49 §4 uses only its
-    proviso, that a self-binding agent keeps authority over the
-    arrangement's continuation, and never states its proposition that
-    inalienability limits normative powers. The work's curation entry
-    already counts it as holding §4 only in part. No other change.
+    restraint-relational-freedom: A49 §4 uses only its proviso, that a
+    self-binding agent keeps authority over the arrangement's continuation, and
+    never states its proposition that inalienability limits normative powers.
+    The work's curation entry already counts it as holding §4 only in part. No
+    other change.
 - version: 6
   date: '2026-12-07'
   note: status

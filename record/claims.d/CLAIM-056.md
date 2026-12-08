@@ -18,13 +18,12 @@ history:
   note: >-
     Warrant corrected from demonstrated to interpretive at the owner's
     direction, carrying out the promotion audit's decision
-    (record/promotion-audit/decisions/CLAIM-056.yaml, batch 004, ADR-047).
-    The recursion, its three regimes and the total-variation restriction
-    have been CLAIM-267's since the ADR-040 split of 2026-10-13. What this
-    claim adds is that transport errors in serial reconstruction chains
-    behave so, and its defeat condition is empirical with no observation
-    under it, which ADR-043 counts as interpretive. The status stays
-    Proposed.
+    (record/promotion-audit/decisions/CLAIM-056.yaml, batch 004). The recursion,
+    its three regimes and the total-variation restriction have been CLAIM-267's
+    since the ADR-040 split of 2026-10-13. What this claim adds is that
+    transport errors in serial reconstruction chains behave so, and its defeat
+    condition is empirical with no observation under it, which ADR-043 counts as
+    interpretive. The status stays Proposed.
 - version: 3
   date: '2026-10-29'
   note: >-

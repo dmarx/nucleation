@@ -15,25 +15,23 @@ history:
 - version: 2
   date: '2026-11-06'
   note: >-
-    Narrowed and promoted at the twenty-fifth status review (ADR-057), at
-    the status review's ruling (the owner delegated these rulings). Old
-    title: "For a fixed architecture, the resource threshold for reaching
-    a target configuration need not equal the resource requirement of the
-    target: it is the least, over admissible transition paths, of the peak
-    requirement along the path, and it is infinite when no admissible path
-    joins the two". It now says 'one resource that must be held at each
-    moment', which its defeat condition and 'What it does not say' already
-    meant: for a cumulative expenditure the threshold is the least
-    integral, not the least peak (ADR-047 kind 3, noted here only).
-    THEORY-1423 and THEORY-1420 move from grounds to corroborated_by
-    (ADR-058): the body cites them as a case where the threshold is
-    infinite and as the merge level it equals, and the construction uses
-    neither. TERM-106 leaves uses: the claim is not stated in it, and the
-    term is defined from this claim's B*; the body still cites it. The
-    construction was re-derived step by step at the review: r(1/2) = 1.3,
-    every path from 0 to 1 passes 1/2, and the sublevel set at 1.0 has two
-    components with roots (1 ± √½)/2. No objection is on file, and nothing
-    meets the defeat condition.
+    Narrowed and promoted at the twenty-fifth status review (ADR-057), at the
+    status review's ruling (the owner delegated these rulings). Old title: "For
+    a fixed architecture, the resource threshold for reaching a target
+    configuration need not equal the resource requirement of the target: it is
+    the least, over admissible transition paths, of the peak requirement along
+    the path, and it is infinite when no admissible path joins the two". It now
+    says 'one resource that must be held at each moment', which its defeat
+    condition and 'What it does not say' already meant: for a cumulative
+    expenditure the threshold is the least integral, not the least peak (noted
+    here only). THEORY-1423 and THEORY-1420 move from grounds to corroborated_by
+    (ADR-058): the body cites them as a case where the threshold is infinite and
+    as the merge level it equals, and the construction uses neither. TERM-106
+    leaves uses: the claim is not stated in it, and the term is defined from
+    this claim's B*; the body still cites it. The construction was re-derived
+    step by step at the review: r(1/2) = 1.3, every path from 0 to 1 passes 1/2,
+    and the sublevel set at 1.0 has two components with roots (1 ± √½)/2. No
+    objection is on file, and nothing meets the defeat condition.
 - version: 3
   date: '2026-11-06'
   note: >-

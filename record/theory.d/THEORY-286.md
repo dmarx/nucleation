@@ -30,14 +30,13 @@ history:
 - version: 2
   date: '2026-10-19'
   note: >-
-    At the owner's direction, carrying out the promotion audit's decision
-    for THEORY-286 (batch 024, ADR-047), the UF-SVM geometry under step
-    imbalance (LIT-994 Theorem 1 and Corollary 1.3) is filed apart as
-    THEORY-738, Active, re-derived by a dual certificate (ADR-047 v2).
-    This THEORY extends it and keeps the gradient-descent conjecture, the
-    ridge results and the measurements of trained networks. Its
-    promote_when already concerned only those and is unchanged. The status
-    stays Proposed.
+    At the owner's direction, carrying out the promotion audit's decision for
+    THEORY-286 (batch 024), the UF-SVM geometry under step imbalance (LIT-994
+    Theorem 1 and Corollary 1.3) is filed apart as THEORY-738, Active,
+    re-derived by a dual certificate. This THEORY extends it and keeps the
+    gradient-descent conjecture, the ridge results and the measurements of
+    trained networks. Its promote_when already concerned only those and is
+    unchanged. The status stays Proposed.
 tags:
 - representation-learning
 - learning-theory

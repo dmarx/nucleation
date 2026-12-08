@@ -17,12 +17,11 @@ history:
 - version: 1
   date: '2026-10-25'
   note: >-
-    Filed Active from NOTE-1164. The condition is Bartók et al.'s
-    Definitions 5–6 and the first step of their Theorem 4. Both directions
-    are re-derived below step by step, which meets the condition for
-    Active under ADR-047 v2. Its application to the approach–avoid game,
-    and the variants with suppressed feedback and a costly check, are the
-    record's.
+    Filed Active from NOTE-1164. The condition is Bartók et al.'s Definitions
+    5–6 and the first step of their Theorem 4. Both directions are re-derived
+    below step by step, which meets the condition for Active. Its application to
+    the approach–avoid game, and the variants with suppressed feedback and a
+    costly check, are the record's.
 - version: 2
   date: '2026-10-25'
   note: >-

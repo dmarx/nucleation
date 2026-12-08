@@ -16,11 +16,11 @@ history:
 - version: 1
   date: '2026-10-27'
   note: >-
-    Filed Active from NOTE-1196, the reading of the induction-heads
-    post in full. One study, and the title claims only what it measured,
-    in one model, on its token subset and against its own baseline
-    (ADR-047 v3). The baseline arithmetic (0.213 − 0.160 = 0.053) was
-    checked; the percentages cannot be re-computed from what is published.
+    Filed Active from NOTE-1196, the reading of the induction-heads post in
+    full. One study, and the title claims only what it measured, in one model,
+    on its token subset and against its own baseline. The baseline arithmetic
+    (0.213 − 0.160 = 0.053) was checked; the percentages cannot be re-computed
+    from what is published.
 - version: 2
   date: '2026-11-11'
   note: >-

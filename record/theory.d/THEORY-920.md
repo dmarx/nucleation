@@ -17,18 +17,17 @@ history:
 - version: 2
   date: '2026-10-29'
   note: >-
-    Promoted by the thirteenth status review (ADR-057; ADR-047's
-    evidence ruling, read in full in NOTE-1134). Narrowed: attributed to
-    the review; "in the one study that measured them" read more into the
-    review than it says, which reports only that Xia et al. found no
-    change. The old title: In three laboratory studies of healthy
-    humans, offering a costless avoidance response for a stimulus never
-    paired with the aversive outcome led people to use it, and
-    withdrawing the response then raised their expectancy of the outcome
-    for that stimulus, though not their skin conductance or startle in
-    the one study that measured them; signalling of the response is a
-    confound. The promote_when moves unchanged to QUESTION-327, as
-    THEORY-285's did to QUESTION-303. CLAIM-446 keeps it in grounds.
+    Promoted by the thirteenth status review (ADR-057; the evidence ruling, read
+    in full in NOTE-1134). Narrowed: attributed to the review; "in the one study
+    that measured them" read more into the review than it says, which reports
+    only that Xia et al. found no change. The old title: In three laboratory
+    studies of healthy humans, offering a costless avoidance response for a
+    stimulus never paired with the aversive outcome led people to use it, and
+    withdrawing the response then raised their expectancy of the outcome for
+    that stimulus, though not their skin conductance or startle in the one study
+    that measured them; signalling of the response is a confound. The
+    promote_when moves unchanged to QUESTION-327, as THEORY-285's did to
+    QUESTION-303. CLAIM-446 keeps it in grounds.
 tags:
 - learning-and-conditioning
 - psychopathology-and-treatment

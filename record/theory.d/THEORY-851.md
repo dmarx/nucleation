@@ -18,12 +18,11 @@ history:
 - version: 1
   date: '2026-10-21'
   note: >-
-    Filed Active from NOTE-1040, which read the study in full in its
-    NBER working-paper version (revised July 2010). The title claims the
-    association the fixed-effects design measures and no more, and nothing
-    in the record contradicts it (ADR-047 v3). The effect size was
-    rechecked from Table 1. The reading that coverage was traded for
-    advertising is not in the title.
+    Filed Active from NOTE-1040, which read the study in full in its NBER
+    working-paper version (revised July 2010). The title claims the association
+    the fixed-effects design measures and no more, and nothing in the record
+    contradicts it. The effect size was rechecked from Table 1. The reading that
+    coverage was traded for advertising is not in the title.
 tags:
 - society-and-governance
 - social-science

@@ -16,16 +16,9 @@ history:
 - version: 2
   date: '2026-11-06'
   note: >-
-    At the twenty-ninth status review, at the status review's ruling (the
-    owner delegated these rulings; ADR-065), on NOTE-1592 v2: promoted
-    Proposed → Active, and promote_when deleted. The title reports what
-    Hopkins (2007) holds, and the thesis holds each clause. The old
-    promote_when asked for an independent derivation or classification,
-    which the attribution does not need; it moves word for word to the new
-    THEORY that extends this one and states the thesis without attribution
-    (ADR-047 kind 1). It read: "An independent derivation or classification of reciprocal screw systems for ideal pure-force wrenches confirms that a rigid stage's freedom space and its constraint space determine each other one to one, and that the pairs fall into 26 types across one to six non-redundant constraints." Corrected in the body: the
-    one-to-one link is asserted in §5.3, by example, and follows from the
-    reciprocity of §5.2.5.
+    At the twenty-ninth status review, at the status review's ruling (the owner delegated these rulings; ADR-065), on NOTE-1592 v2: promoted Proposed → Active, and promote_when deleted. The title reports what Hopkins (2007) holds, and the thesis holds each clause. The old promote_when asked for an independent derivation or classification, which
+    the attribution does not need; it moves word for word to the new THEORY that extends this one and states the thesis without attribution. It read: "An independent derivation or classification of reciprocal screw systems for ideal pure-force wrenches confirms that a rigid stage's freedom space and its constraint space determine each other one
+    to one, and that the pairs fall into 26 types across one to six non-redundant constraints." Corrected in the body: the one-to-one link is asserted in §5.3, by example, and follows from the reciprocity of §5.2.5.
 - version: 3
   date: '2026-11-11'
   note: >-

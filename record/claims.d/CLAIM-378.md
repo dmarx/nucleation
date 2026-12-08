@@ -14,13 +14,13 @@ history:
 - version: 1
   date: '2026-10-19'
   note: >-
-    Filed Active at the owner's direction, carrying out the promotion
-    audit's decision (record/promotion-audit/decisions/THEORY-236.yaml,
-    batch 006, ADR-047). THEORY-236's promote_when asked for a written
-    version of Kornblith et al.'s Theorem 1 for column-centred
-    representations. The version written here is more general: any two
-    representations with the same column space are related by an invertible
-    linear map. It is the record's own, so it is a CLAIM (ADR-032).
+    Filed Active at the owner's direction, carrying out the promotion audit's
+    decision (record/promotion-audit/decisions/THEORY-236.yaml, batch 006).
+    THEORY-236's promote_when asked for a written version of Kornblith et al.'s
+    Theorem 1 for column-centred representations. The version written here is
+    more general: any two representations with the same column space are related
+    by an invertible linear map. It is the record's own, so it is a CLAIM
+    (ADR-032).
 - version: 2
   date: '2026-11-11'
   note: >-

@@ -17,24 +17,23 @@ history:
 - version: 2
   date: '2026-10-30'
   note: >-
-    Promoted by the twenty-second status review, at the status review's
-    ruling (the owner delegated these rulings); ADR-065, ADR-057. The title
-    reports what the paper computes and that its general claims rest on
-    worked examples computed relative to one outside system; NOTE-1214 read
-    it in full from v2, no clause of the condition asks for v1, and nothing
-    in the record contradicts the report. The old promote_when asked that
-    the general claims be true: "A general result that, for any arrangement
-    of commuting classical subsystems coupled unitarily, the relative facts
-    that the states held relative to two different outside systems assign
-    never conflict about the same variables, with the conditions on
-    "coupling properly" stated; or a scenario meeting those conditions in
-    which they do conflict, which would refute it. Further worked examples
-    computed inside one joint distribution cannot settle it, because there
-    agreement follows from probability theory. Neither can the
-    local-friendliness theorems, which bear on absolute facts, not on
-    agreement between perspectives." It moves word for word to
-    THEORY-1213, Proposed, which carries the general claim and extends
-    this entry (ADR-065 §3; ADR-047, kind 1).
+    Promoted by the twenty-second status review, at the status review's ruling
+    (the owner delegated these rulings); ADR-065, ADR-057. The title reports
+    what the paper computes and that its general claims rest on worked examples
+    computed relative to one outside system; NOTE-1214 read it in full from v2,
+    no clause of the condition asks for v1, and nothing in the record
+    contradicts the report. The old promote_when asked that the general claims
+    be true: "A general result that, for any arrangement of commuting classical
+    subsystems coupled unitarily, the relative facts that the states held
+    relative to two different outside systems assign never conflict about the
+    same variables, with the conditions on "coupling properly" stated; or a
+    scenario meeting those conditions in which they do conflict, which would
+    refute it. Further worked examples computed inside one joint distribution
+    cannot settle it, because there agreement follows from probability theory.
+    Neither can the local-friendliness theorems, which bear on absolute facts,
+    not on agreement between perspectives." It moves word for word to
+    THEORY-1213, Proposed, which carries the general claim and extends this
+    entry (ADR-065 §3).
 - version: 3
   date: '2026-11-14'
   note: >-

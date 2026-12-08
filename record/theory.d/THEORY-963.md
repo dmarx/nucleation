@@ -16,17 +16,16 @@ history:
 - version: 1
   date: '2026-10-25'
   note: >-
-    Filed Active from NOTE-1162: Lattimore and Szepesvári's Theorem 1,
-    which completes Bartók et al.'s classification (THEORY-964) to all
-    games. The condition for Active is met twice over. The reading is of
-    the later complete source that restates the classification with proofs
-    of its two missing or flawed pieces, which is what THEORY-964's
-    promote_when asks for. And each of the four classes is re-derived below
-    step by step, under ADR-047 v2, with two cited pieces (the √n lower
-    bound and the n^2/3 upper bound) re-derived in outline, not checked
-    against their sources. The decision procedure was checked numerically on
-    the paper's games and on CLAIM-446's variants, and the √n upper bound's
-    degenerate case by simulation. That the classes carry over to
+    Filed Active from NOTE-1162: Lattimore and Szepesvári's Theorem 1, which
+    completes Bartók et al.'s classification (THEORY-964) to all games. The
+    condition for Active is met twice over. The reading is of the later complete
+    source that restates the classification with proofs of its two missing or
+    flawed pieces, which is what THEORY-964's promote_when asks for. And each of
+    the four classes is re-derived below step by step,, with two cited pieces
+    (the √n lower bound and the n^2/3 upper bound) re-derived in outline, not
+    checked against their sources. The decision procedure was checked
+    numerically on the paper's games and on CLAIM-446's variants, and the √n
+    upper bound's degenerate case by simulation. That the classes carry over to
     stochastic outcomes is the record's inference.
 - version: 2
   date: '2026-10-29'

@@ -23,17 +23,16 @@ history:
 - version: 2
   date: '2026-10-30'
   note: >-
-    The twenty-third status review, at the status review's ruling (the
-    owner delegated these rulings; ADR-047 kind 3). The title stated
-    without exception what Grudin limits twice (NOTE-835): the problem is
-    "much less likely" where "doing the additional work becomes someone's
-    explicit job", and his one success with non-beneficiaries doing the
-    work, a voice-messaging system, came after management removed the
-    alternative. The promote_when already held mandate apart; the title
-    now does too. The old title: "Groupware that requires extra work from
-    members who do not perceive a direct benefit from it is resisted or
-    goes unused, and the applications that succeed in groups give each
-    user who does the work a benefit of their own". It stays Proposed.
+    The twenty-third status review, at the status review's ruling (the owner
+    delegated these rulings). The title stated without exception what Grudin
+    limits twice (NOTE-835): the problem is "much less likely" where "doing the
+    additional work becomes someone's explicit job", and his one success with
+    non-beneficiaries doing the work, a voice-messaging system, came after
+    management removed the alternative. The promote_when already held mandate
+    apart; the title now does too. The old title: "Groupware that requires extra
+    work from members who do not perceive a direct benefit from it is resisted
+    or goes unused, and the applications that succeed in groups give each user
+    who does the work a benefit of their own". It stays Proposed.
 - version: 3
   date: '2026-12-07'
   note: status

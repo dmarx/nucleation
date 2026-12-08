@@ -18,17 +18,16 @@ history:
   date: '2026-10-19'
   note: >-
     Corrected at the owner's direction, carrying out the promotion audit's
-    decision (record/promotion-audit/decisions/CLAIM-188.yaml, batch 003,
-    ADR-047). The title put the singularity in the model left after the
-    candidate is removed. It is in the model with the candidate, at the
-    parameters where the candidate's contribution is zero: for an MLP, an
-    output weight of zero (THEORY-082). The reduced model is typically
-    regular. The title is restated in that form, and as the conditional the
-    argument supports: it holds where λ < d/2. "Misprices" becomes
-    "overcharges", the direction the body already derives. The sentence on
-    removing blocks is corrected to match. The status stays Proposed until
-    THEORY-087's singular half is held as a proof or the claim's own test is
-    run.
+    decision (record/promotion-audit/decisions/CLAIM-188.yaml, batch 003). The
+    title put the singularity in the model left after the candidate is removed.
+    It is in the model with the candidate, at the parameters where the
+    candidate's contribution is zero: for an MLP, an output weight of zero
+    (THEORY-082). The reduced model is typically regular. The title is restated
+    in that form, and as the conditional the argument supports: it holds where λ
+    < d/2. "Misprices" becomes "overcharges", the direction the body already
+    derives. The sentence on removing blocks is corrected to match. The status
+    stays Proposed until THEORY-087's singular half is held as a proof or the
+    claim's own test is run.
 - version: 3
   date: '2026-10-29'
   note: >-
@@ -40,18 +39,9 @@ history:
 - version: 4
   date: '2026-10-29'
   note: >-
-    Promoted by the eleventh status review (ADR-057; ADR-047's ruling on
-    re-derivations). The status had waited on THEORY-087's singular half
-    or on the claim's own test. THEORY-087 was promoted by the tenth
-    review, and the test is run in the note of this date on CASE-152's
-    model: near the threshold the exact Bayes factor keeps candidates the
-    regular count prunes, at every n from 10² to 10¹². The scripts were
-    written by the reviewer and re-run by the reviewing session, and
-    reproduce the figures. CLAIM-154 is narrowed to write this in. The
-    title adds the log log n term and the multiplicity, and replaces
-    "exact only where that model stays regular", since even in regular
-    models the rule is exact only in the conjugate case. CASE-152 is
-    added under illustrated_by. The old title: Where the model with a candidate structure is singular at the parameters that switch the candidate off, with real log canonical threshold λ below d/2, the reification rule's Gaussian Occam term overcharges keeping the candidate by a term that grows as (d/2 − λ) log n, so the rule is exact only where that model stays regular.
+    Promoted by the eleventh status review (ADR-057; the ruling on re-derivations). The status had waited on THEORY-087's singular half or on the claim's own test. THEORY-087 was promoted by the tenth review, and the test is run in the note of this date on CASE-152's model: near the threshold the exact Bayes factor keeps candidates the regular count prunes, at every n
+    from 10² to 10¹². The scripts were written by the reviewer and re-run by the reviewing session, and reproduce the figures. CLAIM-154 is narrowed to write this in. The title adds the log log n term and the multiplicity, and replaces "exact only where that model stays regular", since even in regular models the rule is exact only in the conjugate case. CASE-152 is added
+    under illustrated_by. The old title: Where the model with a candidate structure is singular at the parameters that switch the candidate off, with real log canonical threshold λ below d/2, the reification rule's Gaussian Occam term overcharges keeping the candidate by a term that grows as (d/2 − λ) log n, so the rule is exact only where that model stays regular.
 role: counter
 warrant: demonstrated
 tags:

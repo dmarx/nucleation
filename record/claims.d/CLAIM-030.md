@@ -14,14 +14,13 @@ history:
   date: '2026-10-19'
   note: >-
     Corrected at the owner's direction, carrying out the promotion audit's
-    decision (record/promotion-audit/decisions/CLAIM-030.yaml, batch 021,
-    ADR-047). The summary credited List and Pettit with the general result
-    that a rational group cannot judge proposition by proposition. That is
-    Propositions 2–3, cited and not proved in the source, and still
-    Proposed in THEORY-127. The claim needs only that such judging can
-    fail, which THEORY-725 (Active) proves for the court agenda. THEORY-725
-    is added as the formal anchor, and the summary says "can fail to". The
-    claim and its status are unchanged.
+    decision (record/promotion-audit/decisions/CLAIM-030.yaml, batch 021). The
+    summary credited List and Pettit with the general result that a rational
+    group cannot judge proposition by proposition. That is Propositions 2–3,
+    cited and not proved in the source, and still Proposed in THEORY-127. The
+    claim needs only that such judging can fail, which THEORY-725 (Active)
+    proves for the court agenda. THEORY-725 is added as the formal anchor, and
+    the summary says "can fail to". The claim and its status are unchanged.
 - version: 3
   date: '2026-11-11'
   note: >-

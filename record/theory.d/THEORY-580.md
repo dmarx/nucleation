@@ -16,12 +16,12 @@ history:
 - version: 2
   date: '2026-10-20'
   note: >-
-    Promoted, carrying out the promotion audit's decision for THEORY-580
-    (batch 055, ADR-047 v2). Its promote_when asked for a full reading that
-    follows the proofs of Theorem 2.25 and Proposition 2.29. Both proofs
-    (Gogioso and Pinzani §§2.10.11–2.10.18) were read and checked against the
-    definitions they use, including those taken from The Topology of
-    Causality. The title is unchanged; the dated note below gives the check.
+    Promoted, carrying out the promotion audit's decision for THEORY-580 (batch
+    055). Its promote_when asked for a full reading that follows the proofs of
+    Theorem 2.25 and Proposition 2.29. Both proofs (Gogioso and Pinzani
+    §§2.10.11–2.10.18) were read and checked against the definitions they use,
+    including those taken from The Topology of Causality. The title is
+    unchanged; the dated note below gives the check.
 tags:
 - causality
 - contextuality

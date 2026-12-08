@@ -15,19 +15,18 @@ history:
 - version: 2
   date: '2026-10-30'
   note: >-
-    Narrowed at the nineteenth status review, at the status review's
-    ruling (the owner delegated these rulings; ADR-057). The old title said
-    "once endorsement can carry authority more than one hop, reciprocal and
-    cyclic endorsements recycle it, and only one-hop allocation within an
-    epoch makes an operator's authority independent of its own
-    endorsements". CLAIM-502 shows both clauses false: leave-one-out
-    delegation carries authority beyond one hop and keeps each operator's
-    authority exactly independent of its own endorsements. The body argued
-    only the damped recursive rule and the one-hop rule, and the title now
-    says only that. The dropped clauses are shown false, so they get this
-    note only (ADR-047, kind 3), and the objection is written in here
-    (ADR-059). The 2026-10-29 note's last sentence is corrected to match.
-    The status stays Active.
+    Narrowed at the nineteenth status review, at the status review's ruling (the
+    owner delegated these rulings; ADR-057). The old title said "once
+    endorsement can carry authority more than one hop, reciprocal and cyclic
+    endorsements recycle it, and only one-hop allocation within an epoch makes
+    an operator's authority independent of its own endorsements". CLAIM-502
+    shows both clauses false: leave-one-out delegation carries authority beyond
+    one hop and keeps each operator's authority exactly independent of its own
+    endorsements. The body argued only the damped recursive rule and the one-hop
+    rule, and the title now says only that. The dropped clauses are shown false,
+    so they get this note only, and the objection is written in here (ADR-059).
+    The 2026-10-29 note's last sentence is corrected to match. The status stays
+    Active.
 - version: 3
   date: '2026-11-04'
   note: >-

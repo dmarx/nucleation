@@ -17,11 +17,10 @@ history:
   date: '2026-10-21'
   note: >-
     Filed Active from NOTE-1039, which read the article in full with the
-    supplement's regression tables. The title states the reduced-form
-    patterns the event comparisons measure, with private advertisers as the
-    control, and nothing in the record contradicts it (ADR-047 v3). The
-    mechanism behind the content favors is filed apart, as THEORY-852,
-    Proposed.
+    supplement's regression tables. The title states the reduced-form patterns
+    the event comparisons measure, with private advertisers as the control, and
+    nothing in the record contradicts it. The mechanism behind the content
+    favors is filed apart, as THEORY-852, Proposed.
 - version: 2
   date: '2026-10-30'
   note: >-

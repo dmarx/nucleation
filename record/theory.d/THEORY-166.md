@@ -17,20 +17,19 @@ history:
   date: '2026-10-20'
   note: >-
     Narrowed and promoted, carrying out the promotion audit's decision for
-    THEORY-166 (batch 048, ADR-047 v3): one study read in full, whose text
-    states the result. "Survey question-order effects" becomes the 66 Pew
-    surveys with nothing read out between the questions. The equality and the
-    classical construction behind the negative clause are worked in a dated
-    note. The promote_when moves to QUESTION-210.
+    THEORY-166 (batch 048): one study read in full, whose text states the
+    result. "Survey question-order effects" becomes the 66 Pew surveys with
+    nothing read out between the questions. The equality and the classical
+    construction behind the negative clause are worked in a dated note. The
+    promote_when moves to QUESTION-210.
 - version: 3
   date: '2026-10-20'
   note: >-
-    Dated note added under ADR-047 v4 (the narrowing-loss sweep, batch
-    067). The wider claim this entry's narrowing dropped, the general law
-    that question-order effects leave the agreement probability unchanged,
-    which the source proposes beyond the surveys it tested, is now carried
-    by THEORY-796, which extends this entry. Status and title are
-    unchanged.
+    Dated note added (the narrowing-loss sweep, batch 067). The wider claim this
+    entry's narrowing dropped, the general law that question-order effects leave
+    the agreement probability unchanged, which the source proposes beyond the
+    surveys it tested, is now carried by THEORY-796, which extends this entry.
+    Status and title are unchanged.
 - version: 4
   date: '2026-11-11'
   note: >-

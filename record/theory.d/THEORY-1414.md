@@ -18,32 +18,29 @@ history:
 - version: 2
   date: '2026-11-06'
   note: >-
-    Narrowed and promoted at the status review's ruling (the owner
-    delegated these rulings), under ADR-065. NOTE-1557 version 2 reads the
-    paper in full, the proofs in Appendices B to D included, and nothing
-    in the record contradicts the report. The localization clause is
-    hedged to the paper's two worked networks, which is all the paper
-    shows; the general clause was the title's overstatement and gets a
-    dated note (ADR-047 kind 3). The old title: Rocks and Mehta show that
-    stating Maxwell–Calladine counting in terms of elastic
+    Narrowed and promoted at the status review's ruling (the owner delegated
+    these rulings), under ADR-065. NOTE-1557 version 2 reads the paper in full,
+    the proofs in Appendices B to D included, and nothing in the record
+    contradicts the report. The localization clause is hedged to the paper's two
+    worked networks, which is all the paper shows; the general clause was the
+    title's overstatement and gets a dated note. The old title: Rocks and Mehta
+    show that stating Maxwell–Calladine counting in terms of elastic
     susceptibilities gives an index theorem that holds with prestress and
-    heterogeneous stiffness, in which the zero-displacement tensions are
-    the states of self-stress while the forces that excite each linear
-    zero mode follow the joint symmetry of geometry and energy, so that
-    prestress breaking a geometric symmetry redirects and localizes those
-    forces without changing the mechanisms. The promote_when asked for an
-    independent derivation, which the title does not assert, and moves
-    unchanged to QUESTION-423. The old condition: An independent
-    derivation or computation, on a network other than the paper's two
-    examples, confirms that the generalized index theorem holds with
-    prestress and heterogeneous stiffness; that the zero-displacement
-    tensions coincide with the states of self-stress; that the forces
-    exciting each linear zero mode follow the symmetry of geometry and
-    energy together; and that prestress breaking a geometric symmetry
-    redirects and localizes those forces while leaving the linear zero
-    modes unchanged. It now corroborates CLAIM-588, from whose grounds it
-    moved under ADR-058, and the status review's own sharpening,
-    CLAIM-609.
+    heterogeneous stiffness, in which the zero-displacement tensions are the
+    states of self-stress while the forces that excite each linear zero mode
+    follow the joint symmetry of geometry and energy, so that prestress breaking
+    a geometric symmetry redirects and localizes those forces without changing
+    the mechanisms. The promote_when asked for an independent derivation, which
+    the title does not assert, and moves unchanged to QUESTION-423. The old
+    condition: An independent derivation or computation, on a network other than
+    the paper's two examples, confirms that the generalized index theorem holds
+    with prestress and heterogeneous stiffness; that the zero-displacement
+    tensions coincide with the states of self-stress; that the forces exciting
+    each linear zero mode follow the symmetry of geometry and energy together;
+    and that prestress breaking a geometric symmetry redirects and localizes
+    those forces while leaving the linear zero modes unchanged. It now
+    corroborates CLAIM-588, from whose grounds it moved under ADR-058, and the
+    status review's own sharpening, CLAIM-609.
 - version: 3
   date: '2026-11-11'
   note: >-

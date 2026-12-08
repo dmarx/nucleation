@@ -16,13 +16,12 @@ history:
 - version: 1
   date: '2026-10-20'
   note: >-
-    Filed Active from NOTE-978. The dive identity is the paper's
-    (12)–(22), and the optimality its Section VII A–C. Each is re-derived
-    below step by step, which meets the condition for Active under ADR-047
-    v2. Prescience is taken at every finite future length, not under the
-    paper's footnote 2, which makes it vacuous. The entropy-rate step
-    replaces the paper's one-step argument, which covers only a Markov
-    rival. Both repairs are the record's.
+    Filed Active from NOTE-978. The dive identity is the paper's (12)–(22), and
+    the optimality its Section VII A–C. Each is re-derived below step by step,
+    which meets the condition for Active. Prescience is taken at every finite
+    future length, not under the paper's footnote 2, which makes it vacuous. The
+    entropy-rate step replaces the paper's one-step argument, which covers only
+    a Markov rival. Both repairs are the record's.
 - version: 2
   date: '2026-11-11'
   note: >-

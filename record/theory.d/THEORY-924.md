@@ -69,6 +69,7 @@ summary: >-
 bears_on:
 - QUESTION-271
 ---
+<!-- inactive-ok-file: ADR-047 — Superseded; the rule a history item says this entry was promoted or narrowed under, cited as history -->
 
 # THEORY-924: Elo fits exactly only acyclic log-odds
 

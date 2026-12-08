@@ -20,13 +20,13 @@ history:
   date: '2026-10-20'
   note: >-
     Narrowed and promoted, carrying out the promotion audit's decision for
-    THEORY-246 (batch 063, ADR-047 v3): one study read in full in NOTE-762,
-    every number in the title from its tables. The lead clause, that
-    objectives which tighten class clusters buy training-class accuracy and
-    pay in new tasks, is a general causal thesis the study measured only as
-    a nine-point correlation, and leaves the title; "fine-tuning removes it"
-    becomes the measured 1.3-point spread. The generality and mechanism
-    requests move unchanged to QUESTION-236.
+    THEORY-246 (batch 063): one study read in full in NOTE-762, every number in
+    the title from its tables. The lead clause, that objectives which tighten
+    class clusters buy training-class accuracy and pay in new tasks, is a
+    general causal thesis the study measured only as a nine-point correlation,
+    and leaves the title; "fine-tuning removes it" becomes the measured
+    1.3-point spread. The generality and mechanism requests move unchanged to
+    QUESTION-236.
 - version: 3
   date: '2026-11-11'
   note: >-

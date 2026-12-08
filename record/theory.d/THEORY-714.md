@@ -17,29 +17,27 @@ history:
 - version: 2
   date: '2026-10-20'
   note: >-
-    Corrected and promoted, carrying out the promotion audit's decision
-    for THEORY-714 (batch 056, ADR-047 v2). The definition and its
-    properties were re-derived from the paper. Subset equality fails:
-    Ince's proof cancels the co-information terms but not the sign
-    condition, which still compares a source with one containing it,
-    and a two-source counterexample gives 0.0272 bit against 0.0073.
-    The title now says so, and no longer claims I_ccs is the right
-    measure or reads its negative atoms. That question, the former
+    Corrected and promoted, carrying out the promotion audit's decision for
+    THEORY-714 (batch 056). The definition and its properties were re-derived
+    from the paper. Subset equality fails: Ince's proof cancels the
+    co-information terms but not the sign condition, which still compares a
+    source with one containing it, and a two-source counterexample gives 0.0272
+    bit against 0.0073. The title now says so, and no longer claims I_ccs is the
+    right measure or reads its negative atoms. That question, the former
     promote_when, moves to QUESTION-223.
 - version: 3
   date: '2026-10-20'
   note: >-
-    The narrowing-loss sweep (batch 069, ADR-047 v4) filed THEORY-804,
-    Proposed, to carry what the narrowing dropped. This entry's status,
-    title and claims are unchanged; a dated note says what moved.
+    The narrowing-loss sweep (batch 069) filed THEORY-804, Proposed, to carry
+    what the narrowing dropped. This entry's status, title and claims are
+    unchanged; a dated note says what moved.
 - version: 4
   date: '2026-11-11'
   note: >-
-    bears_on QUESTION-223: the question was
-    "Filed when the promotion audit (batch 056, ADR-047 v2) corrected
-    and promoted THEORY-714", so the reading is its premise (ADR-060).
-    Reading review of 2026-11-11, moved-condition sweep. No other
-    change.
+    bears_on QUESTION-223: the question was "Filed when the promotion audit
+    (batch 056) corrected and promoted THEORY-714", so the reading is its
+    premise (ADR-060). Reading review of 2026-11-11, moved-condition sweep. No
+    other change.
 tags:
 - information-theory
 - complex-systems

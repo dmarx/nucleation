@@ -26,15 +26,13 @@ history:
   date: '2026-10-19'
   note: >-
     At the owner's direction, carrying out the promotion audit's decision
-    (record/promotion-audit/decisions/THEORY-183.yaml, batch 011, ADR-047),
-    the theorem in the first clause (Propositions 1, 3 and 4 and
-    Corollary 2 of LIT-860, under Assumption B.1) is filed apart as
-    THEORY-730, Active, with Proposition 1 and Corollary 2 re-derived
-    (ADR-047 v2). This THEORY extends it and keeps the empirical account:
-    the symmetry in corpus statistics and its carry-over to trained
-    embeddings and language models. Its promote_when already concerned only
-    that and is unchanged. The claim is unchanged, and the status stays
-    Proposed.
+    (record/promotion-audit/decisions/THEORY-183.yaml, batch 011), the theorem
+    in the first clause (Propositions 1, 3 and 4 and Corollary 2 of LIT-860,
+    under Assumption B.1) is filed apart as THEORY-730, Active, with Proposition
+    1 and Corollary 2 re-derived. This THEORY extends it and keeps the empirical
+    account: the symmetry in corpus statistics and its carry-over to trained
+    embeddings and language models. Its promote_when already concerned only that
+    and is unchanged. The claim is unchanged, and the status stays Proposed.
 tags:
 - representation-learning
 - mathematics

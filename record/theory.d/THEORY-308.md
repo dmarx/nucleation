@@ -16,11 +16,11 @@ history:
   date: '2026-10-19'
   note: >-
     Narrowed and promoted, carrying out the promotion audit's decision for
-    THEORY-308 (batch 025, ADR-047 v2). The promote_when asked for a proof
-    closing NOTE-828's two gaps. Both close, by a re-derivation written out
-    in the decision file and summarised in the note of 2026-10-19 below.
-    The title now names the assumptions of the sample-complexity clause.
-    promote_when is removed.
+    THEORY-308 (batch 025). The promote_when asked for a proof closing
+    NOTE-828's two gaps. Both close, by a re-derivation written out in the
+    decision file and summarised in the note of 2026-10-19 below. The title now
+    names the assumptions of the sample-complexity clause. promote_when is
+    removed.
 tags:
 - information-theory
 - mathematical-statistics

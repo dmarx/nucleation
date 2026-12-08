@@ -21,30 +21,29 @@ history:
 - version: 2
   date: '2026-11-06'
   note: >-
-    Narrowed and promoted by the thirtieth status review, at the status
-    review's ruling (the owner delegated these rulings; ADR-065; ADR-047's
-    evidence ruling): the title reports what one study measured, read in full
-    with its appendices B, E and G (NOTE-1505, now Read). Narrowed to the
-    design (synthetic users, means over conversations), to the authors'
-    inference marked as theirs, with their caveat, and to Gemma's drift in
-    writing conversations, which the old title denied (ADR-047, kind 3). "Not
-    fixed for the episode" is the record's framing, not the paper's test; it
-    moves, with the replication the promote_when demanded, to
-    QUESTION-443 (kind 4). The old title: In multi-turn conversations a
-    chat model's persona is not fixed for the episode: its position along the
+    Narrowed and promoted by the thirtieth status review, at the status review's
+    ruling (the owner delegated these rulings; ADR-065; the evidence ruling):
+    the title reports what one study measured, read in full with its appendices
+    B, E and G (NOTE-1505, now Read). Narrowed to the design (synthetic users,
+    means over conversations), to the authors' inference marked as theirs, with
+    their caveat, and to Gemma's drift in writing conversations, which the old
+    title denied. "Not fixed for the episode" is the record's framing, not the
+    paper's test; it moves, with the replication the promote_when demanded, to
+    QUESTION-443 (kind 4). The old title: In multi-turn conversations a chat
+    model's persona is not fixed for the episode: its position along the
     Assistant Axis is set mainly by the most recent user message (ridge R²
     0.53–0.77 from message embeddings) rather than by where it was before (R²
     0.10 for the change), so that therapy-like and AI-philosophy conversations
     drift away from the Assistant and coding and writing ones do not. The
-    promote_when deleted here read: The drift result reproduced with human
-    users rather than simulated ones, in conversations not chosen by domain: a
+    promote_when deleted here read: The drift result reproduced with human users
+    rather than simulated ones, in conversations not chosen by domain: a
     per-turn analysis in which the latest user message predicts the response's
-    position along the Assistant Axis, and the previous position does not add
-    to it, across models; or a sequential model of persona position (a
-    state-space or switching model with the user message as input) that
-    predicts held-out trajectories better than both an episode-fixed persona
-    and independent per-turn draws. More simulated conversations, or more case
-    studies, would not settle it.
+    position along the Assistant Axis, and the previous position does not add to
+    it, across models; or a sequential model of persona position (a state-space
+    or switching model with the user message as input) that predicts held-out
+    trajectories better than both an episode-fixed persona and independent
+    per-turn draws. More simulated conversations, or more case studies, would
+    not settle it.
 - version: 3
   date: '2026-11-11'
   note: >-

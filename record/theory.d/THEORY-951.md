@@ -21,14 +21,13 @@ history:
 - version: 1
   date: '2026-10-25'
   note: >-
-    Filed Active from NOTE-1165, the reading of the copy the owner
-    supplied on 2026-10-25. The operating characteristic is Wald's
-    (3.32)–(3.35), the sample size (4.4)–(4.8), the savings Table 1 with
-    (4.30)–(4.34), and the optimality theorem (4.80)–(4.81). They are
-    re-derived below, Table 1 is recomputed, and the approximations are
-    checked by simulation, which meets the condition for Active under
-    ADR-047 v2. The coincidence with Brownian motion with drift, and the
-    reading of the drift-diffusion limit through it, are the record's.
+    Filed Active from NOTE-1165, the reading of the copy the owner supplied on
+    2026-10-25. The operating characteristic is Wald's (3.32)–(3.35), the sample
+    size (4.4)–(4.8), the savings Table 1 with (4.30)–(4.34), and the optimality
+    theorem (4.80)–(4.81). They are re-derived below, Table 1 is recomputed, and
+    the approximations are checked by simulation, which meets the condition for
+    Active. The coincidence with Brownian motion with drift, and the reading of
+    the drift-diffusion limit through it, are the record's.
 tags:
 - mathematical-statistics
 - probabilistic-modeling

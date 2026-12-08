@@ -27,12 +27,11 @@ history:
 - version: 1
   date: '2026-10-26'
   note: >-
-    Filed Proposed from NOTE-1191, as the reading of feature splitting
-    that THEORY-991 leaves out (ADR-047 v4). The splitting is
-    observed; that it shows no unique feature set is the authors' own
-    conclusion ("finding the 'correct number of features' may not be
-    well-posed"), reached from examples, and their alternative picture of
-    an idealized feature set is a conjecture.
+    Filed Proposed from NOTE-1191, as the reading of feature splitting that
+    THEORY-991 leaves out. The splitting is observed; that it shows no unique
+    feature set is the authors' own conclusion ("finding the 'correct number of
+    features' may not be well-posed"), reached from examples, and their
+    alternative picture of an idealized feature set is a conjecture.
 - version: 2
   date: '2026-11-11'
   note: >-

@@ -18,32 +18,29 @@ history:
 - version: 2
   date: '2026-10-30'
   note: >-
-    Narrowed and promoted by the twenty-fourth status review, at the
-    status review's ruling (the owner delegated these rulings; ADR-065).
-    The title reports the mapping and its demonstration, read in full in
-    NOTE-028 (arXiv v1, the only version; no journal version found), and
-    nothing in the record contradicts it. Its critique clause is
-    narrowed to what Tables 3–4 show: the old "drops their content"
-    overstated, since the intrusion set keeps a free-text description
-    whose contents in the 118 incidents were not checked (ADR-047 kind
-    3). What the condition asked beyond the title, an independent
-    round-trip test and a deployment study, moves to THEORY-1238,
-    Proposed, which extends this entry and keeps the condition word for
-    word (ADR-065 §3). The old title: "Disinformation incidents labelled
-    with DISARM techniques can be carried in standard STIX 2.1 without
-    extending it, as an intrusion set that uses attack patterns, is
-    attributed to a threat actor and targets locations; the DISINFOX
-    mapping that moved 118 incidents into OpenCTI this way drops their
+    Narrowed and promoted by the twenty-fourth status review, at the status
+    review's ruling (the owner delegated these rulings; ADR-065). The title
+    reports the mapping and its demonstration, read in full in NOTE-028 (arXiv
+    v1, the only version; no journal version found), and nothing in the record
+    contradicts it. Its critique clause is narrowed to what Tables 3–4 show: the
+    old "drops their content" overstated, since the intrusion set keeps a
+    free-text description whose contents in the 118 incidents were not checked.
+    What the condition asked beyond the title, an independent round-trip test
+    and a deployment study, moves to THEORY-1238, Proposed, which extends this
+    entry and keeps the condition word for word (ADR-065 §3). The old title:
+    "Disinformation incidents labelled with DISARM techniques can be carried in
+    standard STIX 2.1 without extending it, as an intrusion set that uses attack
+    patterns, is attributed to a threat actor and targets locations; the
+    DISINFOX mapping that moved 118 incidents into OpenCTI this way drops their
     content, narratives, channels, evidence and the confidence of their
-    attribution". The old promote_when: "Two results, of different
-    kinds. For the representation: an independent round-trip test of the
-    DISINFOX mapping (incidents in, STIX out, back in) that reports what
-    is preserved and lost, and a comparison with the OASIS DAD-CDM model
-    on the same incidents. For the use: a deployment study in which
-    analysts in several organisations consume the shared incidents,
-    measuring whether correlation, exposure or reuse of labels improves.
-    The first kind promotes the representational half; only the second
-    can bear on whether sharing in this form helps. A further count of
+    attribution". The old promote_when: "Two results, of different kinds. For
+    the representation: an independent round-trip test of the DISINFOX mapping
+    (incidents in, STIX out, back in) that reports what is preserved and lost,
+    and a comparison with the OASIS DAD-CDM model on the same incidents. For the
+    use: a deployment study in which analysts in several organisations consume
+    the shared incidents, measuring whether correlation, exposure or reuse of
+    labels improves. The first kind promotes the representational half; only the
+    second can bear on whether sharing in this form helps. A further count of
     incidents ingested cannot settle either."
 tags:
 - society-and-governance

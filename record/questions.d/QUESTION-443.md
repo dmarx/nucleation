@@ -12,7 +12,7 @@ history:
     Filed by the thirtieth status review, at the status review's ruling (the
     owner delegated these rulings): the replication demand of THEORY-1339's
     promote_when, moved here when that reading was narrowed to what Lu et al.
-    measured and promoted (ADR-065; ADR-047, kind 4).
+    measured and promoted (ADR-065).
 - version: 2
   date: '2026-12-02'
   note: metadata

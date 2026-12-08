@@ -15,14 +15,14 @@ history:
 - version: 2
   date: '2026-10-19'
   note: >-
-    Promoted from Proposed to Active at the owner's direction, carrying out
-    the promotion audit's decision for THEORY-176 (batch 027, ADR-047). The
-    title's three clauses follow from the paper's definitions and Blackwell's
-    order. Relations 1, 2 and 4 were derived when the THEORY was filed.
-    Relation 3 is an existence claim, and the note of 2026-10-19 below now
-    shows it with a constructed example, inside the paper's own map class. The
-    promote_when asked for the possibility measured in trained networks, which
-    the title does not claim. It moves, unchanged, to QUESTION-163.
+    Promoted from Proposed to Active at the owner's direction, carrying out the
+    promotion audit's decision for THEORY-176 (batch 027). The title's three
+    clauses follow from the paper's definitions and Blackwell's order. Relations
+    1, 2 and 4 were derived when the THEORY was filed. Relation 3 is an
+    existence claim, and the note of 2026-10-19 below now shows it with a
+    constructed example, inside the paper's own map class. The promote_when
+    asked for the possibility measured in trained networks, which the title does
+    not claim. It moves, unchanged, to QUESTION-163.
 - version: 3
   date: '2026-11-11'
   note: >-

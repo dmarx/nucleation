@@ -20,14 +20,14 @@ history:
   date: '2026-10-20'
   note: >-
     Narrowed and promoted, carrying out the promotion audit's decision for
-    THEORY-548 (batch 055). The delay half is re-derived (ADR-047 v2): the
-    critical-delay formula with the arctan branch fixed, and transversal
-    crossing. The diversity half was re-run at the paper's setting with 20
-    realisations per point against a null of independently time-shifted
-    species (ADR-047 v3); the pattern reproduces and matches the null, which
-    the title now says. "Globally stable" and "sustained oscillation" in
-    general leave the title. The weak-self-regulation, supercriticality and
-    divergence requests move to QUESTION-229.
+    THEORY-548 (batch 055). The delay half is re-derived: the critical-delay
+    formula with the arctan branch fixed, and transversal crossing. The
+    diversity half was re-run at the paper's setting with 20 realisations per
+    point against a null of independently time-shifted species; the pattern
+    reproduces and matches the null, which the title now says. "Globally stable"
+    and "sustained oscillation" in general leave the title. The
+    weak-self-regulation, supercriticality and divergence requests move to
+    QUESTION-229.
 - version: 3
   date: '2026-11-11'
   note: >-

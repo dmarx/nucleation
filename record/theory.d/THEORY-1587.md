@@ -20,18 +20,17 @@ history:
 - version: 2
   date: '2026-11-11'
   note: >-
-    Promoted at the status review's ruling (the owner delegated these
-    rulings): ADR-065 §2, a reported title read in full in NOTE-1296,
-    nothing in the record contradicting it. Narrowed first. The old
-    title read "Jawaid and Mansuy argue that in rodents parental trauma,
-    stress and drugs pass behavioural phenotypes to offspring through
-    the germline, with sperm RNA the best-supported carrier, while
-    granting that how effects pass beyond the first generation is
-    unclear and that germline dependence is not established in humans".
-    The review calls non-coding RNAs "the best described candidates
-    today" (p. 99), not the best-supported carrier, so the title now
-    says that. The dropped wording was a mis-statement, so it goes to no
-    new entry (ADR-047's routing, kind 3).
+    Promoted at the status review's ruling (the owner delegated these rulings):
+    ADR-065 §2, a reported title read in full in NOTE-1296, nothing in the
+    record contradicting it. Narrowed first. The old title read "Jawaid and
+    Mansuy argue that in rodents parental trauma, stress and drugs pass
+    behavioural phenotypes to offspring through the germline, with sperm RNA the
+    best-supported carrier, while granting that how effects pass beyond the
+    first generation is unclear and that germline dependence is not established
+    in humans". The review calls non-coding RNAs "the best described candidates
+    today" (p. 99), not the best-supported carrier, so the title now says that.
+    The dropped wording was a mis-statement, so it goes to no new entry (the
+    routing, kind 3).
 - version: 3
   date: '2026-11-11'
   note: >-

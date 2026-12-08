@@ -16,13 +16,12 @@ history:
 - version: 2
   date: '2026-10-20'
   note: >-
-    Promoted, carrying out the promotion audit's decision for
-    THEORY-284 (batch 051, ADR-047 v2). The dated note below
-    re-derives Theorem 1 in both directions, so infinite and finite
-    lengths correspond, and the shortest-path conclusion for the
-    intrinsic length metric. That is the line-by-line check the
-    promote_when asked for, and it shows the named counterexample
-    cannot exist under the hypotheses. The title is unchanged.
+    Promoted, carrying out the promotion audit's decision for THEORY-284 (batch
+    051). The dated note below re-derives Theorem 1 in both directions, so
+    infinite and finite lengths correspond, and the shortest-path conclusion for
+    the intrinsic length metric. That is the line-by-line check the promote_when
+    asked for, and it shows the named counterexample cannot exist under the
+    hypotheses. The title is unchanged.
 tags:
 - representation-learning
 - mathematics

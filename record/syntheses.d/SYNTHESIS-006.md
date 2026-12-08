@@ -22,13 +22,12 @@ history:
 - version: 1
   date: '2026-11-07'
   note: >-
-    Moved from CLAIM-474 (version 4) at the decision that a migration keeps
-    the claim's standing and relations (ADR-077), as its
-    demonstration. Admitted by hypothesis at the synthesis review of
-    2026-11-07; Active as a claim since the status review of 2026-11-06, so
-    Current here. Title, body, grounds, terms and corroboration carried
-    over; the defeater's exemption for special classes is bounded and
-    marked; the claim's own history stays on CLAIM-474.
+    Moved from CLAIM-474 (version 4) at the decision that a migration keeps the
+    claim's standing and relations, as its demonstration. Admitted by hypothesis
+    at the synthesis review of 2026-11-07; Active as a claim since the status
+    review of 2026-11-06, so Current here. Title, body, grounds, terms and
+    corroboration carried over; the defeater's exemption for special classes is
+    bounded and marked; the claim's own history stays on CLAIM-474.
 - version: 2
   date: '2026-11-08'
   note: >-

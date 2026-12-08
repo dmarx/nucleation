@@ -14,15 +14,15 @@ history:
 - version: 1
   date: '2026-10-19'
   note: >-
-    Split from THEORY-017 and filed Active at the owner's direction,
-    carrying out the promotion audit's decision
-    (record/promotion-audit/decisions/THEORY-017.yaml, batch 005, ADR-047).
-    THEORY-017's promote_when recorded the Coecke–Pavlovic–Vicary condition
-    as met (LIT-274 read in NOTE-247, LIT-275 in NOTE-248), and held the
-    whole entry Proposed only for a per-placement check of its cross-source
-    table. This THEORY holds the mathematics. THEORY-017 keeps the table and
-    its two inferences, and extends this one. The elementary parts and the
-    real-scalar counterexample were checked again for the split.
+    Split from THEORY-017 and filed Active at the owner's direction, carrying
+    out the promotion audit's decision
+    (record/promotion-audit/decisions/THEORY-017.yaml, batch 005). THEORY-017's
+    promote_when recorded the Coecke–Pavlovic–Vicary condition as met (LIT-274
+    read in NOTE-247, LIT-275 in NOTE-248), and held the whole entry Proposed
+    only for a per-placement check of its cross-source table. This THEORY holds
+    the mathematics. THEORY-017 keeps the table and its two inferences, and
+    extends this one. The elementary parts and the real-scalar counterexample
+    were checked again for the split.
 tags:
 - mathematics
 - quantum-foundations

@@ -30,12 +30,11 @@ history:
 - version: 1
   date: '2026-10-30'
   note: >-
-    Filed by the twenty-fourth status review beside THEORY-870, which
-    was narrowed to the one study (ADR-065 §3; ADR-047 kind 1). The
-    title is THEORY-870's old title. The condition is THEORY-870's old
-    one, less its version-of-record route, dropped because no
-    discrepancy is named (ADR-065 §4): "or a first-hand reading of the
-    version of record with its data".
+    Filed by the twenty-fourth status review beside THEORY-870, which was
+    narrowed to the one study (ADR-065 §3). The title is THEORY-870's old title.
+    The condition is THEORY-870's old one, less its version-of-record route,
+    dropped because no discrepancy is named (ADR-065 §4): "or a first-hand
+    reading of the version of record with its data".
 tags:
 - consciousness
 - neuroscience

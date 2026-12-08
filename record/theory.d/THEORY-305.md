@@ -15,12 +15,11 @@ history:
 - version: 2
   date: '2026-10-19'
   note: >-
-    Promoted, carrying out the promotion audit's decision for THEORY-305
-    (batch 043, ADR-047 v2). The identity is re-derived with R(Z) written
-    out, and a finite-graph counterexample shows the exact minimizer
-    outside every bottom-eigenvector span, both in the dated note below;
-    together they meet the promote_when. The counterexample is numerical.
-    Title unchanged.
+    Promoted, carrying out the promotion audit's decision for THEORY-305 (batch
+    043). The identity is re-derived with R(Z) written out, and a finite-graph
+    counterexample shows the exact minimizer outside every bottom-eigenvector
+    span, both in the dated note below; together they meet the promote_when. The
+    counterexample is numerical. Title unchanged.
 tags:
 - representation-learning
 - probabilistic-modeling

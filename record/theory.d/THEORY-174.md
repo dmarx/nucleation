@@ -16,32 +16,30 @@ history:
   date: '2026-10-19'
   note: >-
     At the owner's direction, carrying out the promotion audit's decision
-    (record/promotion-audit/decisions/THEORY-174.yaml, batch 005, ADR-047),
-    the monotonicity half is filed apart as THEORY-720, Active: (a)
-    non-contextual models are those the empty model simulates, (b) NCF
-    cannot fall along a simulation, (c) strong contextuality is reflected
-    backwards, and (d) no cloning. This THEORY extends it and keeps the
-    characterisation half (LIT-845 Theorem 44, as corrected in v2). Its
-    promote_when already concerned only that half; its last sentence now
-    names the split. The claim and the status are unchanged.
+    (record/promotion-audit/decisions/THEORY-174.yaml, batch 005), the
+    monotonicity half is filed apart as THEORY-720, Active: (a) non-contextual
+    models are those the empty model simulates, (b) NCF cannot fall along a
+    simulation, (c) strong contextuality is reflected backwards, and (d) no
+    cloning. This THEORY extends it and keeps the characterisation half (LIT-845
+    Theorem 44, as corrected in v2). Its promote_when already concerned only
+    that half; its last sentence now names the split. The claim and the status
+    are unchanged.
 - version: 3
   date: '2026-10-29'
   note: >-
-    Promoted by the fifteenth status review on a checked re-derivation of
-    the corrected Theorem 44 (ADR-047's evidence ruling: a checked
-    step-by-step re-derivation meets a request for a proof), at the status
-    review's ruling (the owner delegated these rulings). The proof is in
-    the note of 2026-10-29, and a script run at the review checked it on
-    the binary triangle scenario. The old title: Classical simulations
-    between empirical models on different scenarios never create
-    contextuality, and a map between model sets is such a simulation
-    exactly when a non-contextual model of the hom scenario induces it.
-    The title now names no-signalling models and hom models that satisfy
-    the predicate; that corrects an imprecise statement of what the
-    sources prove (ADR-047, kind 3), and nothing is dropped by it. It also
-    narrows the characterisation to non-adaptive procedures. The adaptive
-    analogue, which LIT-845 section 6.2 asserts without proof, is a clause
-    the source asserts (ADR-047, kind 1), so it is filed as
+    Promoted by the fifteenth status review on a checked re-derivation of the
+    corrected Theorem 44 (the evidence ruling: a checked step-by-step
+    re-derivation meets a request for a proof), at the status review's ruling
+    (the owner delegated these rulings). The proof is in the note of 2026-10-29,
+    and a script run at the review checked it on the binary triangle scenario.
+    The old title: Classical simulations between empirical models on different
+    scenarios never create contextuality, and a map between model sets is such a
+    simulation exactly when a non-contextual model of the hom scenario induces
+    it. The title now names no-signalling models and hom models that satisfy the
+    predicate; that corrects an imprecise statement of what the sources prove,
+    and nothing is dropped by it. It also narrows the characterisation to
+    non-adaptive procedures. The adaptive analogue, which LIT-845 section 6.2
+    asserts without proof, is a clause the source asserts, so it is filed as
     THEORY-1170, Proposed, which extends this entry.
 - version: 4
   date: '2026-11-11'

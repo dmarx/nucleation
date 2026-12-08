@@ -23,13 +23,12 @@ history:
   note: >-
     Warrant corrected from demonstrated to interpretive at the owner's
     direction, carrying out the promotion audit's decision
-    (record/promotion-audit/decisions/CLAIM-193.yaml, batch 003, ADR-047).
-    Since the ADR-040 split of 2026-10-13, the demonstrated linear-readout
-    result has been CLAIM-269's, and the first disjunct of this claim's
-    defeat condition was CLAIM-269's, word for word. That disjunct is
-    dropped. What this claim adds is the carry-over to communicative
-    realizations, which the body calls "the filer's step", so it is
-    interpretive (ADR-043). The status stays Proposed.
+    (record/promotion-audit/decisions/CLAIM-193.yaml, batch 003). Since the
+    ADR-040 split of 2026-10-13, the demonstrated linear-readout result has been
+    CLAIM-269's, and the first disjunct of this claim's defeat condition was
+    CLAIM-269's, word for word. That disjunct is dropped. What this claim adds
+    is the carry-over to communicative realizations, which the body calls "the
+    filer's step", so it is interpretive (ADR-043). The status stays Proposed.
 - version: 3
   date: '2026-10-29'
   note: >-

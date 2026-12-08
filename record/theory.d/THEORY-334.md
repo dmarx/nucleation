@@ -20,15 +20,14 @@ history:
   date: '2026-10-20'
   note: >-
     Narrowed and promoted, carrying out the promotion audit's decision for
-    THEORY-334 (batch 063, ADR-047 v3): one study read in full in NOTE-883,
-    its Table 7 and §3.2 re-checked against the same PDF. The title now
-    states only what the article reports observing. The authors' coding of
-    the cycle (one look for colour, one for position), the generalisation
-    that people keep only the property the step needs, and the inference
-    that holding costs more than re-fetching leave it; the inference, which
-    THEORY-346 contests, stays in the body. The request for a powered study
-    with the two costs varied independently moves unchanged to
-    QUESTION-235.
+    THEORY-334 (batch 063): one study read in full in NOTE-883, its Table 7 and
+    §3.2 re-checked against the same PDF. The title now states only what the
+    article reports observing. The authors' coding of the cycle (one look for
+    colour, one for position), the generalisation that people keep only the
+    property the step needs, and the inference that holding costs more than
+    re-fetching leave it; the inference, which THEORY-346 contests, stays in the
+    body. The request for a powered study with the two costs varied
+    independently moves unchanged to QUESTION-235.
 - version: 3
   date: '2026-11-11'
   note: >-

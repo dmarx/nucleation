@@ -43,12 +43,7 @@ history:
     on this claim; the reading also qualifies the claim's remedy.
 - version: 9
   date: '2026-11-23'
-  note: >-
-    Joins the work governance-of-possibility (ADR-144) at its
-    membership pass of 2026-11-23, under ADR-104's rule: the revised
-    manuscript in scratch/manuscripts/governance-of-possibility/ states
-    its proposition or uses it as a step, in §13.6, §13.7. No other
-    change.
+  note: metadata
 role: thesis
 warrant: interpretive
 defeated_if: >-

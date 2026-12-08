@@ -29,12 +29,11 @@ history:
   date: '2026-10-19'
   note: >-
     At the owner's direction, carrying out the promotion audit's decision
-    (record/promotion-audit/decisions/THEORY-288.yaml, batch 013, ADR-047),
-    the symmetry argument behind the ablation, the record's own, is filed
-    apart as CLAIM-382, demonstrated and Active, with its proof and
-    the optimiser condition it needs. This THEORY cites it and keeps its
-    empirical title, whose promote_when is unchanged. The status stays
-    Proposed.
+    (record/promotion-audit/decisions/THEORY-288.yaml, batch 013), the symmetry
+    argument behind the ablation, the record's own, is filed apart as CLAIM-382,
+    demonstrated and Active, with its proof and the optimiser condition it
+    needs. This THEORY cites it and keeps its empirical title, whose
+    promote_when is unchanged. The status stays Proposed.
 - version: 3
   date: '2026-11-11'
   note: >-

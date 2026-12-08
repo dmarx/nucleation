@@ -17,13 +17,13 @@ history:
 - version: 2
   date: '2026-11-06'
   note: >-
-    Narrowed and promoted at the thirtieth status review (ADR-065, ADR-047),
-    at the coordinator's ruling under the owner's delegation. The title was:
-    "Foschi, Hull and Ku give closed-form equations in the tangents of half
-    the folding angles that describe the full configuration space of any
-    degree-4 rigid origami vertex, Euclidean or non-Euclidean, as two
-    folding modes, which meet at the flat state of a developable vertex and
-    are disconnected when the sector angles do not sum to 2π".
+    Narrowed and promoted at the thirtieth status review (ADR-065), at the
+    coordinator's ruling under the owner's delegation. The title was: "Foschi,
+    Hull and Ku give closed-form equations in the tangents of half the folding
+    angles that describe the full configuration space of any degree-4 rigid
+    origami vertex, Euclidean or non-Euclidean, as two folding modes, which meet
+    at the flat state of a developable vertex and are disconnected when the
+    sector angles do not sum to 2π".
 - version: 3
   date: '2026-11-11'
   note: >-

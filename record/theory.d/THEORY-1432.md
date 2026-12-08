@@ -17,26 +17,23 @@ history:
 - version: 2
   date: '2026-11-06'
   note: >-
-    Promoted at the status review's ruling (the owner delegated these
-    rulings; ADR-057, ADR-065 section 2): a reported title, its source
-    read in full in NOTE-1622, whose claims table carries Chow's theorem
-    as recalled and the chained-system steering of Proposition 5 and
-    Algorithm 3. The proofs were read as text but not checked line by
-    line; the title reports what the paper presents. The title was
-    narrowed to the paper's own hedges (local, regular) and to its word
-    "level"; it read "Murray and Sastry show that a driftless system
-    whose input vector fields, with their iterated Lie brackets, span
-    every direction can be steered between configurations even though
-    its constraints forbid instantaneous motion in some directions, and
-    that for first-order, second-order and chained systems sinusoids at
-    integrally related frequencies do the steering, one bracket
-    direction at a time". "One bracket direction" was a mis-statement
-    of the source's bracketing level (ADR-047, kind 3). The condition
-    deleted read "A reading confirms that Chow's theorem as the paper
-    states it (Theorem 1) and Proposition 5 with Algorithm 3 (chained
-    systems steered to an arbitrary configuration) carry this claim as
-    titled, within the paper's assumptions of driftless, regular systems
-    on an open set."
+    Promoted at the status review's ruling (the owner delegated these rulings;
+    ADR-057, ADR-065 section 2): a reported title, its source read in full in
+    NOTE-1622, whose claims table carries Chow's theorem as recalled and the
+    chained-system steering of Proposition 5 and Algorithm 3. The proofs were
+    read as text but not checked line by line; the title reports what the paper
+    presents. The title was narrowed to the paper's own hedges (local, regular)
+    and to its word "level"; it read "Murray and Sastry show that a driftless
+    system whose input vector fields, with their iterated Lie brackets, span
+    every direction can be steered between configurations even though its
+    constraints forbid instantaneous motion in some directions, and that for
+    first-order, second-order and chained systems sinusoids at integrally
+    related frequencies do the steering, one bracket direction at a time". "One
+    bracket direction" was a mis-statement of the source's bracketing level. The
+    condition deleted read "A reading confirms that Chow's theorem as the paper
+    states it (Theorem 1) and Proposition 5 with Algorithm 3 (chained systems
+    steered to an arbitrary configuration) carry this claim as titled, within
+    the paper's assumptions of driftless, regular systems on an open set."
 tags:
 - control-theory
 - mathematics

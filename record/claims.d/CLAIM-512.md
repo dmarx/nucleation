@@ -38,14 +38,13 @@ history:
 - version: 4
   date: '2026-11-06'
   note: >-
-    CLAIM-518's version 3 of this date concedes this objection's broad
-    horn and drops its clause that the diachronic relations add to
-    CLAIM-363's relata. That clause is filed as CLAIM-608, which takes
-    the broad horn as its condition, and objects_to gains CLAIM-608
-    (ADR-059, ADR-047 kind 2), at the status review's ruling (the owner
-    delegated these rulings). Version 3's "Its broad horn stands against
-    the narrowed thesis and is what holds CLAIM-518 back." no longer
-    holds. The claim is unchanged.
+    CLAIM-518's version 3 of this date concedes this objection's broad horn and
+    drops its clause that the diachronic relations add to CLAIM-363's relata.
+    That clause is filed as CLAIM-608, which takes the broad horn as its
+    condition, and objects_to gains CLAIM-608 (ADR-059), at the status review's
+    ruling (the owner delegated these rulings). Version 3's "Its broad horn
+    stands against the narrowed thesis and is what holds CLAIM-518 back." no
+    longer holds. The claim is unchanged.
 - version: 5
   date: '2026-11-11'
   note: metadata

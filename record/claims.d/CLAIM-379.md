@@ -15,13 +15,12 @@ history:
 - version: 1
   date: '2026-10-19'
   note: >-
-    Split from CLAIM-269 and filed Active at the owner's direction,
-    carrying out the promotion audit's decision
-    (record/promotion-audit/decisions/CLAIM-269.yaml, batch 015, ADR-047;
-    batch 004 decided the split and it waited on THEORY-008, Active since
-    #165). The derivation below was re-checked for that decision. CLAIM-269
-    rests on this claim and keeps its clauses grounded on THEORY-002 and
-    THEORY-019, Proposed.
+    Split from CLAIM-269 and filed Active at the owner's direction, carrying out
+    the promotion audit's decision
+    (record/promotion-audit/decisions/CLAIM-269.yaml, batch 015; batch 004
+    decided the split and it waited on THEORY-008, Active since #165). The
+    derivation below was re-checked for that decision. CLAIM-269 rests on this
+    claim and keeps its clauses grounded on THEORY-002 and THEORY-019, Proposed.
 - version: 2
   date: '2026-11-11'
   note: >-

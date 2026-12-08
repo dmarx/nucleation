@@ -20,16 +20,16 @@ history:
 - version: 2
   date: '2026-10-19'
   note: >-
-    Split at the owner's direction, carrying out the promotion audit's
-    decision (record/promotion-audit/decisions/CLAIM-269.yaml, batch 015,
-    ADR-047). The readout result, on a finite set of stimuli, is now
-    CLAIM-379, Active: for ridge b > 0 readouts cannot tell apart
-    exactly the representations related by an orthogonal map, and the CCA
-    member those related by an invertible linear map. This claim rests on
-    it and keeps the two clauses grounded on Proposed THEORYs: that
-    converging kernels fix a representation only up to the symmetry of
-    what is observed (THEORY-002), and that degeneracy does not identify
-    the symmetry (THEORY-019). It stays Proposed until they are settled.
+    Split at the owner's direction, carrying out the promotion audit's decision
+    (record/promotion-audit/decisions/CLAIM-269.yaml, batch 015). The readout
+    result, on a finite set of stimuli, is now CLAIM-379, Active: for ridge b >
+    0 readouts cannot tell apart exactly the representations related by an
+    orthogonal map, and the CCA member those related by an invertible linear
+    map. This claim rests on it and keeps the two clauses grounded on Proposed
+    THEORYs: that converging kernels fix a representation only up to the
+    symmetry of what is observed (THEORY-002), and that degeneracy does not
+    identify the symmetry (THEORY-019). It stays Proposed until they are
+    settled.
 - version: 3
   date: '2026-10-29'
   note: >-

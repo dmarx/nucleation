@@ -19,19 +19,18 @@ history:
   date: '2026-10-19'
   note: >-
     Narrowed and promoted, carrying out the promotion audit's decision for
-    THEORY-391 (batch 025, ADR-047 v3). NOTE-933 read the study in full, and
-    every number the title rests on is in its text and tables. The title now
-    attributes the Gaussian transition to the earlier theorems the paper
-    restates, which the record does not hold. It also says the N^(−1/2)
-    exponent was fitted on the same data. The promote_when, a proof or larger
-    simulations, moves unchanged to QUESTION-168.
+    THEORY-391 (batch 025). NOTE-933 read the study in full, and every number
+    the title rests on is in its text and tables. The title now attributes the
+    Gaussian transition to the earlier theorems the paper restates, which the
+    record does not hold. It also says the N^(−1/2) exponent was fitted on the
+    same data. The promote_when, a proof or larger simulations, moves unchanged
+    to QUESTION-168.
 - version: 3
   date: '2026-10-20'
   note: >-
-    The narrowing-loss sweep (batch 071, ADR-047 v4) filed
-    THEORY-812, Proposed, to carry what the narrowing dropped. This
-    entry's status, title and claims are unchanged; a dated note says what
-    moved.
+    The narrowing-loss sweep (batch 071) filed THEORY-812, Proposed, to carry
+    what the narrowing dropped. This entry's status, title and claims are
+    unchanged; a dated note says what moved.
 - version: 4
   date: '2026-11-11'
   note: >-

@@ -13,12 +13,12 @@ history:
 - version: 1
   date: '2026-10-19'
   note: >-
-    Split from CLAIM-037 and filed Active at the owner's direction, carrying
-    out the promotion audit's decision (record/promotion-audit/decisions/CLAIM-037.yaml,
-    batch 002, ADR-047). CLAIM-037's defeat condition had this as its second
-    disjunct. NOTE-600 states the coincidence as the reader's inference,
-    not the paper's, so it is the record's own result, and it is written out
-    here. CLAIM-037 keeps the methodological thesis and rests on this claim.
+    Split from CLAIM-037 and filed Active at the owner's direction, carrying out the
+    promotion audit's decision (record/promotion-audit/decisions/CLAIM-037.yaml, batch
+    002). CLAIM-037's defeat condition had this as its second disjunct. NOTE-600 states
+    the coincidence as the reader's inference, not the paper's, so it is the record's
+    own result, and it is written out here. CLAIM-037 keeps the methodological thesis
+    and rests on this claim.
 role: thesis
 warrant: demonstrated
 defeated_if: >-

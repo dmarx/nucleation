@@ -15,28 +15,26 @@ history:
   date: '2026-11-06'
   note: >-
     Promoted at the twenty-seventh status review (ADR-057), at the status
-    review's ruling (the owner delegated these rulings): a construction
-    whose facts are its definition (ADR-042). That the two folding modes
-    are the whole configuration space is now derived in the case, by
-    placing crease 3's tip on two circles of the sphere, so the case no
-    longer takes Corollary 1 from NOTE-1606, which is Skimmed; the
-    reading's unread appendices prove theorems the case does not use, and
-    the sentence "the proofs are in appendices it did not read" is
-    corrected. Its computations (closure on both modes, the footprints
-    0.75, 0.875 and 1 + √3/2, the crossings of 1.5 at 54.736°, the maximum
-    at flat, the acting and observing classes and the agreement window
-    under both cost orders, and no self-intersection) were re-run by a
-    second checker in scratch/formal/case206_check.py, with controls, and
-    re-run by the coordinator. That check found a mis-statement, corrected
-    here with a dated record only (ADR-047 kind 3): the case said "On each
-    half-branch the footprint falls steadily from flat (checked at 3,000
-    states per half-branch)", but on mode A the footprint stays at 0.75
-    from about 125° to about 164° of the largest fold, and on both modes it
-    rises again towards the flat-folded limit, to about 0.933. Its maximum
-    on each half-branch is still at flat, and between the shallow and deep
-    states it never exceeds the shallow state's, so no number the case or
-    its dependents use changes. CLAIM-572 and CLAIM-592, which use the
-    vertex as an instance, now take it under illustrates rather than
+    review's ruling (the owner delegated these rulings): a construction whose
+    facts are its definition (ADR-042). That the two folding modes are the whole
+    configuration space is now derived in the case, by placing crease 3's tip on
+    two circles of the sphere, so the case no longer takes Corollary 1 from
+    NOTE-1606, which is Skimmed; the reading's unread appendices prove theorems
+    the case does not use, and the sentence "the proofs are in appendices it did
+    not read" is corrected. Its computations (closure on both modes, the
+    footprints 0.75, 0.875 and 1 + √3/2, the crossings of 1.5 at 54.736°, the
+    maximum at flat, the acting and observing classes and the agreement window
+    under both cost orders, and no self-intersection) were re-run by a second
+    checker in scratch/formal/case206_check.py, with controls, and re-run by the
+    coordinator. That check found a mis-statement, corrected here with a dated
+    record only: the case said "On each half-branch the footprint falls steadily
+    from flat (checked at 3,000 states per half-branch)", but on mode A the
+    footprint stays at 0.75 from about 125° to about 164° of the largest fold,
+    and on both modes it rises again towards the flat-folded limit, to about
+    0.933. Its maximum on each half-branch is still at flat, and between the
+    shallow and deep states it never exceeds the shallow state's, so no number
+    the case or its dependents use changes. CLAIM-572 and CLAIM-592, which use
+    the vertex as an instance, now take it under illustrates rather than
     grounds. Standing fictional is kept.
 - version: 3
   date: '2026-11-11'

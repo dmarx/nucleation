@@ -22,33 +22,30 @@ history:
 - version: 2
   date: '2026-11-06'
   note: >-
-    Narrowed and promoted at the status review's ruling (the owner
-    delegated these rulings), under ADR-065: the title reports what
-    Majikes and colleagues find for one fold and what they propose
-    without testing, and NOTE-1633 reads the manuscript's main text,
-    captions and tables in full. The motif and anneal-rate clauses are
-    narrowed to what was tested and to the authors' report of an unread
-    supplementary control (ADR-047 kind 3). The old title was 'Majikes,
-    Patrone, Kearsley, Zwolak and Liddle find, in a single-fold DNA
-    origami model with a topology-reporting fluorophore and quencher,
-    that the folded-state yield after annealing rises with staple excess
-    to a turnover between about 1x and 5x and then falls, below 50 % at
-    high excess for fold distances of 131, 1187 and 3407 bases,
-    independent of staple motif and unchanged by a twofold slower
-    anneal, as an equilibrium model predicts when each fold domain can
-    be occupied by a separate staple, the blocked state, with folded
-    over blocked equal to the fold's j-factor over the free staple
-    concentration; they propose, without testing it, that whole origami
-    escapes this through cooperativity and strand displacement along a
-    nucleation front'. The condition asked for an independent
-    measurement, and it moves unchanged to QUESTION-410, which
-    lists it under this entry's code; this entry bears_on it: 'An
-    independent measurement of single-fold yield against staple excess,
-    by a second lab or with a reporter that separates the blocked from
-    the unbound scaffold, reproduces the turnover and the decline at
-    high excess, and its independence of anneal rate and staple motif.
-    The proposed whole-origami escape is not part of the claim and needs
-    no test for promotion.'
+    Narrowed and promoted at the status review's ruling (the owner delegated
+    these rulings), under ADR-065: the title reports what Majikes and colleagues
+    find for one fold and what they propose without testing, and NOTE-1633 reads
+    the manuscript's main text, captions and tables in full. The motif and
+    anneal-rate clauses are narrowed to what was tested and to the authors'
+    report of an unread supplementary control. The old title was 'Majikes,
+    Patrone, Kearsley, Zwolak and Liddle find, in a single-fold DNA origami
+    model with a topology-reporting fluorophore and quencher, that the
+    folded-state yield after annealing rises with staple excess to a turnover
+    between about 1x and 5x and then falls, below 50 % at high excess for fold
+    distances of 131, 1187 and 3407 bases, independent of staple motif and
+    unchanged by a twofold slower anneal, as an equilibrium model predicts when
+    each fold domain can be occupied by a separate staple, the blocked state,
+    with folded over blocked equal to the fold's j-factor over the free staple
+    concentration; they propose, without testing it, that whole origami escapes
+    this through cooperativity and strand displacement along a nucleation
+    front'. The condition asked for an independent measurement, and it moves
+    unchanged to QUESTION-410, which lists it under this entry's code; this
+    entry bears_on it: 'An independent measurement of single-fold yield against
+    staple excess, by a second lab or with a reporter that separates the blocked
+    from the unbound scaffold, reproduces the turnover and the decline at high
+    excess, and its independence of anneal rate and staple motif. The proposed
+    whole-origami escape is not part of the claim and needs no test for
+    promotion.'
 tags:
 - natural-sciences
 - thermodynamics

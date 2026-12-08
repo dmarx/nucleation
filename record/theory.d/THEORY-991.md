@@ -18,12 +18,11 @@ history:
 - version: 1
   date: '2026-10-26'
   note: >-
-    Filed Active from NOTE-1191, the reading of Bricken et al. (2023)
-    in full. One study, but the title claims no more than it measured,
-    keeps its hedges (the four detailed features, the zero-ablation
-    baseline), and nothing in the record contradicts it; MIB's result
-    (THEORY-968) is about a different test (ADR-047 v3). The paper's
-    reading of feature splitting is the Proposed THEORY-1016.
+    Filed Active from NOTE-1191, the reading of Bricken et al. (2023) in full.
+    One study, but the title claims no more than it measured, keeps its hedges
+    (the four detailed features, the zero-ablation baseline), and nothing in the
+    record contradicts it; MIB's result (THEORY-968) is about a different test.
+    The paper's reading of feature splitting is the Proposed THEORY-1016.
 - version: 2
   date: '2026-11-11'
   note: >-

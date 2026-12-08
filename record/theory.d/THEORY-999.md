@@ -15,11 +15,10 @@ history:
 - version: 1
   date: '2026-10-26'
   note: >-
-    Filed Active from NOTE-1172. The finite model, its bound (11) and
-    the limit αH_N are the paper's. The finite-K count of occupied
-    features, the inequality and the numbers are the record's, re-derived
-    below step by step and checked numerically, which meets the condition
-    for Active under ADR-047 v2.
+    Filed Active from NOTE-1172. The finite model, its bound (11) and the limit
+    αH_N are the paper's. The finite-K count of occupied features, the
+    inequality and the numbers are the record's, re-derived below step by step
+    and checked numerically, which meets the condition for Active.
 - version: 3
   date: '2026-11-11'
   note: >-

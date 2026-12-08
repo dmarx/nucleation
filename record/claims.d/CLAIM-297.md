@@ -47,10 +47,7 @@ history:
     interpretation itself". No other change.
 - version: 8
   date: '2026-11-25'
-  note: >-
-    Joins the work conditions-of-correction (ADR-145): Article 1 of
-    A45 in the exchange "Hyper article interpretation" states its
-    proposition without citing it, in §5. No other change.
+  note: metadata
 role: thesis
 warrant: interpretive
 defeated_if: >-

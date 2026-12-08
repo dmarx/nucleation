@@ -29,12 +29,11 @@ history:
 - version: 2
   date: '2026-10-19'
   note: >-
-    Carrying out the promotion audit's decision for THEORY-320 (batch 025,
-    ADR-047). The exact residual identity is filed apart as
-    THEORY-737, Active, re-derived in three steps (ADR-047 v2). This
-    THEORY extends it and keeps the toy help-and-harm clauses, which rest
-    on appendix B. A reconstruction of the toy from NOTE-833's description
-    reproduced Theorem 5.2 and not Theorem 5.3 or Lemma 5.4 (note of
+    Carrying out the promotion audit's decision for THEORY-320 (batch 025). The
+    exact residual identity is filed apart as THEORY-737, Active, re-derived in
+    three steps. This THEORY extends it and keeps the toy help-and-harm clauses,
+    which rest on appendix B. A reconstruction of the toy from NOTE-833's
+    description reproduced Theorem 5.2 and not Theorem 5.3 or Lemma 5.4 (note of
     2026-10-19 below). The status stays Proposed, and the promote_when is
     unchanged.
 tags:

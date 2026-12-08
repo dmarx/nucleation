@@ -21,26 +21,24 @@ history:
 - version: 2
   date: '2026-11-06'
   note: >-
-    Promoted at the status review's ruling (the owner delegated these
-    rulings), under ADR-065: the title reports what the source holds,
-    read in full in NOTE-1701, and nothing in the record contradicts the
-    report. The source's abstract says SIMV is the most effective method
-    of weaning after failed trials; its body (twice), its conclusion and
-    the trial figures it gives (Brochard 1994, Esteban 1995) say it is
-    the least, and the title follows them. The 2006 correction
-    (doi:10.1186/cc4996) is unread; settling the discrepancy is left to
-    the wide form. Its promote_when asked that the authors be right,
-    which is more than the title asserts; it moves word for word to
-    THEORY-1552, Proposed, which extends this entry (ADR-047 kind
-    1). The old condition: The randomized trials the review summarizes
-    are read, at least Esteban et al. (1995) and Brochard et al. (1994)
-    and a trial of immediate extubation against gradual withdrawal after
-    a passed trial, and confirm that about three quarters of patients
-    pass a first trial and are extubated, that immediate extubation
-    after a passed trial shortens ventilation compared with gradual
-    withdrawal, and that among patients who fail the first trial SIMV
-    gave slower or less successful weaning than T-tube trials or
-    pressure support in both trials.
+    Promoted at the status review's ruling (the owner delegated these rulings),
+    under ADR-065: the title reports what the source holds, read in full in
+    NOTE-1701, and nothing in the record contradicts the report. The source's
+    abstract says SIMV is the most effective method of weaning after failed
+    trials; its body (twice), its conclusion and the trial figures it gives
+    (Brochard 1994, Esteban 1995) say it is the least, and the title follows
+    them. The 2006 correction (doi:10.1186/cc4996) is unread; settling the
+    discrepancy is left to the wide form. Its promote_when asked that the
+    authors be right, which is more than the title asserts; it moves word for
+    word to THEORY-1552, Proposed, which extends this entry. The old condition:
+    The randomized trials the review summarizes are read, at least Esteban et
+    al. (1995) and Brochard et al. (1994) and a trial of immediate extubation
+    against gradual withdrawal after a passed trial, and confirm that about
+    three quarters of patients pass a first trial and are extubated, that
+    immediate extubation after a passed trial shortens ventilation compared with
+    gradual withdrawal, and that among patients who fail the first trial SIMV
+    gave slower or less successful weaning than T-tube trials or pressure
+    support in both trials.
 tags:
 - natural-sciences
 date: '2026-11-05'

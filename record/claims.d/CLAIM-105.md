@@ -35,17 +35,15 @@ history:
 - version: 3
   date: '2026-10-19'
   note: >-
-    Title restated on 2026-10-19 by the promotion audit, batch 034
-    (ADR-047). Version 2 made the defeat condition a prevalence test
-    over documented chains after CLAIM-238, and the split of
-    2026-10-15 moved the constructed possibility to CLAIM-320, but
-    the title kept the possibility's "may" and "can". It now states
-    the thesis about documented chains that the condition tests; the
-    defeat condition is unchanged. Version 2's title read:
-    'Translation may preserve local meanings while changing the
-    global structure of meaning: reconstruction can keep most local
-    judgements and change their global compatibility'. Status and
-    warrant unchanged.
+    Title restated on 2026-10-19 by the promotion audit, batch 034. Version 2
+    made the defeat condition a prevalence test over documented chains after
+    CLAIM-238, and the split of 2026-10-15 moved the constructed possibility to
+    CLAIM-320, but the title kept the possibility's "may" and "can". It now
+    states the thesis about documented chains that the condition tests; the
+    defeat condition is unchanged. Version 2's title read: 'Translation may
+    preserve local meanings while changing the global structure of meaning:
+    reconstruction can keep most local judgements and change their global
+    compatibility'. Status and warrant unchanged.
 - version: 4
   date: '2026-10-29'
   note: >-

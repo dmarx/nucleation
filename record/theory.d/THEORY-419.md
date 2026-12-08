@@ -18,14 +18,13 @@ history:
 - version: 2
   date: '2026-10-20'
   note: >-
-    Narrowed and promoted, carrying out the promotion audit's decision
-    for THEORY-419 (batch 054, ADR-047 v2). The definition is taken as
-    Pearl gives it in the pages NOTE-696 read in full (§5.3.3 and the
-    Epilogue). Its two consequences are re-derived in the dated note below.
-    The regression clause is stated exactly. The note also corrects the
-    body's quoted parameters for the two models: they agree as quoted only
-    when x = u. The book-wide reading the promote_when asked for moves to
-    QUESTION-226.
+    Narrowed and promoted, carrying out the promotion audit's decision for
+    THEORY-419 (batch 054). The definition is taken as Pearl gives it in the
+    pages NOTE-696 read in full (§5.3.3 and the Epilogue). Its two consequences
+    are re-derived in the dated note below. The regression clause is stated
+    exactly. The note also corrects the body's quoted parameters for the two
+    models: they agree as quoted only when x = u. The book-wide reading the
+    promote_when asked for moves to QUESTION-226.
 - version: 3
   date: '2026-11-11'
   note: >-

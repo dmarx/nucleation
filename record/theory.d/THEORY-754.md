@@ -17,14 +17,13 @@ history:
 - version: 1
   date: '2026-10-20'
   note: >-
-    Filed Active from NOTE-969. The bounds are the paper's (23)–(24)
-    with their supporting estimates (14)–(16) and (20)–(22), which the
-    paper states and refers to Eyink (2005) for proof. Every step is
-    re-derived below from the scaling hypothesis taken as an upper bound,
-    which meets the condition for Active under ADR-047 v2. The result is
-    held as a conditional: whether Navier–Stokes solutions satisfy the
-    hypothesis is not part of it. The general-σ prefactor, and the reading
-    of the decay as banded rather than gapped, are the record's.
+    Filed Active from NOTE-969. The bounds are the paper's (23)–(24) with their
+    supporting estimates (14)–(16) and (20)–(22), which the paper states and
+    refers to Eyink (2005) for proof. Every step is re-derived below from the
+    scaling hypothesis taken as an upper bound, which meets the condition for
+    Active. The result is held as a conditional: whether Navier–Stokes solutions
+    satisfy the hypothesis is not part of it. The general-σ prefactor, and the
+    reading of the decay as banded rather than gapped, are the record's.
 - version: 2
   date: '2026-10-20'
   note: >-

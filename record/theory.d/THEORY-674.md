@@ -18,15 +18,14 @@ history:
   date: '2026-10-20'
   note: >-
     Narrowed and promoted, carrying out the promotion audit's decision for
-    THEORY-674 (batch 074, ADR-047 v3 and v4): one study read in full in
-    NOTE-083, its §3 numbers re-checked against the arXiv v2 text. The title
-    now states what was measured, the output of the authors' extraction
-    pipeline, with the controlled slope the paper reports beside the raw
-    rise. The claim that the share of design-backed claims in economics
-    rose about fourfold leaves the title; the paper asserts it, so under
-    ADR-047 v4 it is filed as a new Proposed THEORY, THEORY-824, which
-    extends this one and takes the promote_when (an edge-level audit
-    against human labels) unchanged.
+    THEORY-674 (batch 074): one study read in full in NOTE-083, its §3 numbers
+    re-checked against the arXiv v2 text. The title now states what was
+    measured, the output of the authors' extraction pipeline, with the
+    controlled slope the paper reports beside the raw rise. The claim that the
+    share of design-backed claims in economics rose about fourfold leaves the
+    title; the paper asserts it, so it is filed as a new Proposed THEORY,
+    THEORY-824, which extends this one and takes the promote_when (an edge-level
+    audit against human labels) unchanged.
 tags:
 - social-science
 - causality

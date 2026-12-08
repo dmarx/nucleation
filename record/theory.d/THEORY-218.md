@@ -18,20 +18,19 @@ history:
 - version: 2
   date: '2026-10-29'
   note: >-
-    Narrowed and promoted by the tenth status review (ADR-057; ADR-047's
-    evidence ruling, one study read in full for a title that claims no
-    more than it showed). NOTE-733 read the paper in full. The title now
-    names the one artwork, and says that whether placers followed the
-    designs was not measured, as the paper says. The old title: The
-    content of a crowd-built r/place artwork is decided off the canvas,
-    in negotiation through shared design images, where a few central
-    members admit or refuse additions, and carried out by placers who
-    mostly never join the discussion, so the placement record shows the
-    outcome of coordination but not who directed it or who cooperated.
-    The promote_when asked for a study across many artworks, which the
-    title never claimed, and moves unchanged to QUESTION-306, as
-    THEORY-285's did to QUESTION-303. CLAIM-274 and CLAIM-279 now cite
-    this reading as corroboration, not grounds (ADR-058).
+    Narrowed and promoted by the tenth status review (ADR-057; the evidence
+    ruling, one study read in full for a title that claims no more than it
+    showed). NOTE-733 read the paper in full. The title now names the one
+    artwork, and says that whether placers followed the designs was not
+    measured, as the paper says. The old title: The content of a crowd-built
+    r/place artwork is decided off the canvas, in negotiation through shared
+    design images, where a few central members admit or refuse additions, and
+    carried out by placers who mostly never join the discussion, so the
+    placement record shows the outcome of coordination but not who directed it
+    or who cooperated. The promote_when asked for a study across many artworks,
+    which the title never claimed, and moves unchanged to QUESTION-306, as
+    THEORY-285's did to QUESTION-303. CLAIM-274 and CLAIM-279 now cite this
+    reading as corroboration, not grounds (ADR-058).
 tags:
 - social-science
 - society-and-governance

@@ -15,23 +15,22 @@ history:
 - version: 2
   date: '2026-10-19'
   note: >-
-    Narrowed and promoted at the owner's direction, carrying out the
-    promotion audit's decision file for THEORY-178 (batch 033, ADR-047
-    v3). The study was read in full, and the title now claims no more
-    than it showed: a model ensemble, not cells. The positive-circuit
-    condition is stated as measured in this network, because as a general
-    law of synchronous Boolean networks it fails. A dated note below gives
-    the counterexample. The promote_when, a transient perturbation in
-    cells with slow return excluded, moves unchanged to QUESTION-172.
+    Narrowed and promoted at the owner's direction, carrying out the promotion
+    audit's decision file for THEORY-178 (batch 033). The study was read in
+    full, and the title now claims no more than it showed: a model ensemble, not
+    cells. The positive-circuit condition is stated as measured in this network,
+    because as a general law of synchronous Boolean networks it fails. A dated
+    note below gives the counterexample. The promote_when, a transient
+    perturbation in cells with slow return excluded, moves unchanged to
+    QUESTION-172.
 - version: 3
   date: '2026-10-20'
   note: >-
     The wider claim this account dropped when it was narrowed, that
-    transcriptional regulation alone can give a bacterium's expression
-    state a memory of a transient disturbance, as the paper predicts for
-    cells, is filed as the Proposed THEORY-780, which extends this
-    one (ADR-047 v4, narrowing-loss sweep, batch 068). Status and title
-    are unchanged.
+    transcriptional regulation alone can give a bacterium's expression state a
+    memory of a transient disturbance, as the paper predicts for cells, is filed
+    as the Proposed THEORY-780, which extends this one (narrowing-loss sweep,
+    batch 068). Status and title are unchanged.
 - version: 4
   date: '2026-11-11'
   note: >-

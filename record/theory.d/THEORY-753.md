@@ -18,7 +18,7 @@ history:
 - version: 1
   date: '2026-10-20'
   note: >-
-    Filed Active from NOTE-981. The equivalences are the paper's Propositions 1, 4 and 8 (Proposition 8 rests on Blackwell's theorem only for its decision-theoretic form, which this entry does not claim). Each step below is re-derived, which meets the condition for Active under ADR-047 v2. The last clause, that a failed hull test on unique optima proves non-refinability, and the convex-envelope certificate of uniqueness are the record's: the paper leaves uniqueness as its Conjecture 1 and treats its failed tests as proxies.
+    Filed Active from NOTE-981. The equivalences are the paper's Propositions 1, 4 and 8 (Proposition 8 rests on Blackwell's theorem only for its decision-theoretic form, which this entry does not claim). Each step below is re-derived, which meets the condition for Active. The last clause, that a failed hull test on unique optima proves non-refinability, and the convex-envelope certificate of uniqueness are the record's: the paper leaves uniqueness as its Conjecture 1 and treats its failed tests as proxies.
 tags:
 - information-theory
 - mathematics

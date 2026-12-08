@@ -17,12 +17,11 @@ history:
 - version: 1
   date: '2026-10-26'
   note: >-
-    Filed Active from NOTE-1185. The argument is the "parallelogram
-    constraint" of Ameisen et al.'s addition case study, stated there in a
-    footnote; the record re-derived it step by step below (ADR-047 v2). The
-    record states the premise as additive separability, which is what the
-    proof uses, where the article says "an affine function of the
-    operands".
+    Filed Active from NOTE-1185. The argument is the "parallelogram constraint"
+    of Ameisen et al.'s addition case study, stated there in a footnote; the
+    record re-derived it step by step below. The record states the premise as
+    additive separability, which is what the proof uses, where the article says
+    "an affine function of the operands".
 tags:
 - representation-learning
 - mathematics

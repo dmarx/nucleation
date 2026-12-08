@@ -18,24 +18,22 @@ history:
 - version: 2
   date: '2026-11-06'
   note: >-
-    Promoted at the status review's ruling (the owner delegated these
-    rulings), under ADR-065 and ADR-047's one-study rule: the title
-    reports what one study read in NOTE-1707 found, with its hedges
-    kept, and nothing in the record contradicts it. The standard error
-    printed as 0.037 and 0.045 for one estimate leaves it significant
-    under either, so no clause of the title turns on it. The replication
-    and refutation clauses move word for word to QUESTION-424. The
-    old condition: A replication, with these instruments or
-    better-justified ones and with first stages reported, on the
-    published 2001 data or an extended ICRG panel, again finds a
-    negative, significant coefficient of mean aid on the change in
-    governance, a larger coefficient for technical assistance than for
-    aid overall, a null interaction of aid with initial governance, and
-    a positive interaction of aid with its variability. A replication in
-    which the aid coefficient becomes insignificant once country panels
-    with fixed effects are used would refute it as a causal reading.
-    Evidence on tax effort or on what follows the withdrawal of aid does
-    not bear on it.
+    Promoted at the status review's ruling (the owner delegated these rulings),
+    under ADR-065 and the one-study rule: the title reports what one study read
+    in NOTE-1707 found, with its hedges kept, and nothing in the record
+    contradicts it. The standard error printed as 0.037 and 0.045 for one
+    estimate leaves it significant under either, so no clause of the title turns
+    on it. The replication and refutation clauses move word for word to
+    QUESTION-424. The old condition: A replication, with these instruments or
+    better-justified ones and with first stages reported, on the published 2001
+    data or an extended ICRG panel, again finds a negative, significant
+    coefficient of mean aid on the change in governance, a larger coefficient
+    for technical assistance than for aid overall, a null interaction of aid
+    with initial governance, and a positive interaction of aid with its
+    variability. A replication in which the aid coefficient becomes
+    insignificant once country panels with fixed effects are used would refute
+    it as a causal reading. Evidence on tax effort or on what follows the
+    withdrawal of aid does not bear on it.
 tags:
 - society-and-governance
 - social-science

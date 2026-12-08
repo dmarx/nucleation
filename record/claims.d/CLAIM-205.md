@@ -25,21 +25,19 @@ history:
 - version: 3
   date: '2026-10-30'
   note: >-
-    Narrowed and promoted at the status review's ruling (the owner
-    delegated these rulings; ADR-057, ADR-047). The title was
-    'Functional and relevance-theoretic accounts of translation need not
-    fix one context or a static stance profile, so their strongest
-    operationalization is a rich contextual baseline of context-response
-    profiles and supervised prediction'. Its blocker note said what the
-    rival accounts license rested on no reading. Nord's article
-    (LIT-1863, NOTE-1448) and Nida's chapter (LIT-1864,
-    NOTE-1451) are read in full, and Gutt's thesis (LIT-1845,
-    NOTE-1435) is skimmed through its account of faithfulness. Each
-    makes what a translation should keep relative to an audience, a
-    purpose or a cognitive environment, and they join grounds. The
-    dropped clause, the interlocutor's proposal for operationalizing the
-    rivals, is CLAIM-504, Proposed (ADR-047's kind 2). The claim
-    still undercuts ARG-031, which is Rejected in the same change.
+    Narrowed and promoted at the status review's ruling (the owner delegated
+    these rulings; ADR-057). The title was 'Functional and relevance-theoretic
+    accounts of translation need not fix one context or a static stance profile,
+    so their strongest operationalization is a rich contextual baseline of
+    context-response profiles and supervised prediction'. Its blocker note said
+    what the rival accounts license rested on no reading. Nord's article
+    (LIT-1863, NOTE-1448) and Nida's chapter (LIT-1864, NOTE-1451) are read in
+    full, and Gutt's thesis (LIT-1845, NOTE-1435) is skimmed through its account
+    of faithfulness. Each makes what a translation should keep relative to an
+    audience, a purpose or a cognitive environment, and they join grounds. The
+    dropped clause, the interlocutor's proposal for operationalizing the rivals,
+    is CLAIM-504, Proposed. The claim still undercuts ARG-031, which is Rejected
+    in the same change.
 role: counter
 warrant: interpretive
 tags:

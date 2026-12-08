@@ -19,23 +19,20 @@ history:
 - version: 2
   date: '2026-10-29'
   note: >-
-    Narrowed and promoted by the tenth status review (ADR-057;
-    ADR-047's evidence ruling, the review read in full in
-    NOTE-1130). The title now reports the delay windows that were
-    measured, attributes the trace and the three-factor reading to
-    the reviewers, and drops "whose sign it can set": in cortex the
-    direction followed the pairing order as well as the modulator,
-    and the one sign reversal of a single protocol, in CA1, took
-    about a minute. The old title: In slices of striatum, visual and
-    prefrontal cortex and hippocampus, Hebbian co-activation leaves
-    a synaptic eligibility trace, lasting about 1 s in striatum, 3
-    to 10 s in cortex and about 2 s in CA1, that a later
-    neuromodulator or plateau potential converts into a weight
-    change and whose sign it can set: experimental support for
-    three-factor learning rules on behavioural time scales. The
-    promote_when asked for evidence in behaving animals, which the
-    title does not claim, and moves unchanged to QUESTION-311.
-    CLAIM-443 now lists this reading under corroborated_by, not
+    Narrowed and promoted by the tenth status review (ADR-057; the evidence
+    ruling, the review read in full in NOTE-1130). The title now reports the
+    delay windows that were measured, attributes the trace and the three-factor
+    reading to the reviewers, and drops "whose sign it can set": in cortex the
+    direction followed the pairing order as well as the modulator, and the one
+    sign reversal of a single protocol, in CA1, took about a minute. The old
+    title: In slices of striatum, visual and prefrontal cortex and hippocampus,
+    Hebbian co-activation leaves a synaptic eligibility trace, lasting about 1 s
+    in striatum, 3 to 10 s in cortex and about 2 s in CA1, that a later
+    neuromodulator or plateau potential converts into a weight change and whose
+    sign it can set: experimental support for three-factor learning rules on
+    behavioural time scales. The promote_when asked for evidence in behaving
+    animals, which the title does not claim, and moves unchanged to
+    QUESTION-311. CLAIM-443 now lists this reading under corroborated_by, not
     grounds (ADR-058).
 tags:
 - neuroscience

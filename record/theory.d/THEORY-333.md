@@ -17,10 +17,10 @@ history:
   date: '2026-10-20'
   note: >-
     Promoted from Proposed to Active, carrying out the promotion audit's
-    decision for THEORY-333 (batch 073, ADR-047 v3): one study read in full
-    in NOTE-892, every number in the title stated in its text, and the title
-    claiming no more than it measured. The promote_when, which asked for an
-    independent measurement, moves unchanged to QUESTION-238.
+    decision for THEORY-333 (batch 073): one study read in full in NOTE-892,
+    every number in the title stated in its text, and the title claiming no more
+    than it measured. The promote_when, which asked for an independent
+    measurement, moves unchanged to QUESTION-238.
 - version: 3
   date: '2026-11-11'
   note: >-

@@ -18,11 +18,10 @@ history:
 - version: 1
   date: '2026-10-21'
   note: >-
-    Filed Active from NOTE-1039. The result is the paper's Propositions
-    1–2 and equation (8), proved in its Appendix A.4; it is re-derived below
-    step by step, which meets the condition for Active under ADR-047 v2.
-    The last clause, that equal gaps can come from different mixes, is the
-    record's reading of (8).
+    Filed Active from NOTE-1039. The result is the paper's Propositions 1–2 and
+    equation (8), proved in its Appendix A.4; it is re-derived below step by
+    step, which meets the condition for Active. The last clause, that equal gaps
+    can come from different mixes, is the record's reading of (8).
 - version: 2
   date: '2026-10-30'
   note: >-

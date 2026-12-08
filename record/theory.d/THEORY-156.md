@@ -24,19 +24,18 @@ history:
 - version: 3
   date: '2026-10-29'
   note: >-
-    Promoted and narrowed by the twelfth status review (ADR-057; ADR-047's
-    ruling that a checked re-derivation meets a request for a proof). The
-    promote_when asked that "A second, independent proof of the general
-    (arbitrary outcome space) case is read and checked, such as the
-    treatment in Torgersen's book or Le Cam's deficiency theory specialised
-    to deficiency zero, or the 1953 proof is checked together with the
-    1951 proofs of the two results it quotes." The note of this date gives
-    one, checked numerically by the reviewing session. Its last step needs
-    a regular conditional distribution, so the title is narrowed to
-    standard Borel outcome spaces. The old title: 'For experiments on a
-    finite parameter set, being at least as informative for every decision
-    problem is the same as being able to simulate the other by a
-    randomisation'. Arbitrary spaces go to QUESTION-321.
+    Promoted and narrowed by the twelfth status review (ADR-057; the ruling that
+    a checked re-derivation meets a request for a proof). The promote_when asked
+    that "A second, independent proof of the general (arbitrary outcome space)
+    case is read and checked, such as the treatment in Torgersen's book or Le
+    Cam's deficiency theory specialised to deficiency zero, or the 1953 proof is
+    checked together with the 1951 proofs of the two results it quotes." The
+    note of this date gives one, checked numerically by the reviewing session.
+    Its last step needs a regular conditional distribution, so the title is
+    narrowed to standard Borel outcome spaces. The old title: 'For experiments
+    on a finite parameter set, being at least as informative for every decision
+    problem is the same as being able to simulate the other by a randomisation'.
+    Arbitrary spaces go to QUESTION-321.
 - version: 4
   date: '2026-11-11'
   note: >-

@@ -18,15 +18,14 @@ history:
   date: '2026-10-19'
   note: >-
     Narrowed and promoted from Proposed to Active at the owner's direction,
-    carrying out the promotion audit's decision for THEORY-169 (batch 024,
-    ADR-047). The title said "linear attention" without qualification; Sun
-    et al.'s identity holds for the unnormalized causal form, and the title
-    now says so and names von Oswald et al.'s construction. The promote_when
-    asked for a check against an independent derivation of the
-    linear-attention/fast-weight correspondence, which the record does not
-    hold; under ADR-047 v2 the three identities are re-derived in the note
-    of 2026-10-19 below. Its scope test, whether the pattern extends to
-    further layer classes, moves unchanged to QUESTION-159.
+    carrying out the promotion audit's decision for THEORY-169 (batch 024). The
+    title said "linear attention" without qualification; Sun et al.'s identity
+    holds for the unnormalized causal form, and the title now says so and names
+    von Oswald et al.'s construction. The promote_when asked for a check against
+    an independent derivation of the linear-attention/fast-weight
+    correspondence, which the record does not hold; the three identities are
+    re-derived in the note of 2026-10-19 below. Its scope test, whether the
+    pattern extends to further layer classes, moves unchanged to QUESTION-159.
 - version: 3
   date: '2026-11-11'
   note: >-

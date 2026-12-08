@@ -19,12 +19,11 @@ history:
 - version: 1
   date: '2026-10-21'
   note: >-
-    Filed Active from NOTE-1052, a full reading of the 1983 IIASA
-    working paper that preceded the article the LIT names; the article
-    itself was not reached. The switching gaps and the absorption
-    probability, garbled in the scan's OCR, are re-derived below, and the
-    regimes were checked by simulation. A checked re-derivation meets the
-    condition for Active under ADR-047 v2. The comparison with
+    Filed Active from NOTE-1052, a full reading of the 1983 IIASA working paper
+    that preceded the article the LIT names; the article itself was not reached.
+    The switching gaps and the absorption probability, garbled in the scan's
+    OCR, are re-derived below, and the regimes were checked by simulation. A
+    checked re-derivation meets the condition for Active. The comparison with
     CLAIM-408 is the record's.
 - version: 2
   date: '2026-11-11'

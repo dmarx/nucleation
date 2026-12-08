@@ -19,16 +19,15 @@ history:
   date: '2026-10-19'
   note: >-
     Narrowed and promoted from Proposed to Active at the owner's direction,
-    carrying out the promotion audit's decision for THEORY-283 (batch 024,
-    ADR-047). The title began "for a two-layer network", which read as a
-    trained network. The thresholds are proved for the Bayes-optimal and
-    spectral estimators, and the network result for Algorithm 1 (spectral
-    first layer, data split, ridge readout); the title now says so and
-    names the target's conditions. The theorems were proved in a work the
-    record has read in full (NOTE-805), so promotion rests on that reading.
-    The promote_when asked for a gradient-descent proof or a second input
-    law, both outside the narrowed title. It moves unchanged to
-    QUESTION-158.
+    carrying out the promotion audit's decision for THEORY-283 (batch 024). The
+    title began "for a two-layer network", which read as a trained network. The
+    thresholds are proved for the Bayes-optimal and spectral estimators, and the
+    network result for Algorithm 1 (spectral first layer, data split, ridge
+    readout); the title now says so and names the target's conditions. The
+    theorems were proved in a work the record has read in full (NOTE-805), so
+    promotion rests on that reading. The promote_when asked for a
+    gradient-descent proof or a second input law, both outside the narrowed
+    title. It moves unchanged to QUESTION-158.
 - version: 3
   date: '2026-11-11'
   note: >-

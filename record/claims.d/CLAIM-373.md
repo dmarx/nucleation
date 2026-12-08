@@ -14,13 +14,13 @@ history:
 - version: 1
   date: '2026-10-19'
   note: >-
-    Split from CLAIM-063 and filed Active at the owner's direction, carrying
-    out the promotion audit's decision (record/promotion-audit/decisions/CLAIM-063.yaml,
-    batch 002, ADR-047). CLAIM-063 was filed as demonstrated, but its defeat
-    condition is about measured order effects in renderings, which is
-    empirical with no observation under it. This claim is the identity the
-    manuscript's §9 states, with its proof. ARG-006 holds the exact case
-    (zero defects). CLAIM-063 keeps the thesis and rests on this claim.
+    Split from CLAIM-063 and filed Active at the owner's direction, carrying out the
+    promotion audit's decision (record/promotion-audit/decisions/CLAIM-063.yaml, batch
+    002). CLAIM-063 was filed as demonstrated, but its defeat condition is about
+    measured order effects in renderings, which is empirical with no observation under
+    it. This claim is the identity the manuscript's §9 states, with its proof. ARG-006
+    holds the exact case (zero defects). CLAIM-063 keeps the thesis and rests on this
+    claim.
 - version: 2
   date: '2026-12-02'
   note: >-

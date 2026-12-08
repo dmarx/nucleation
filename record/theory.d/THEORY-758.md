@@ -20,13 +20,12 @@ history:
 - version: 1
   date: '2026-10-20'
   note: >-
-    Filed Active from NOTE-984. The spectral multiresolution
-    (4.8)–(4.11) and the compressed algorithm (§4.6, Fig. 3) are the
-    paper's. The induction giving the compressed algorithm's threshold, the
-    closure statement and the basis-dependence of localization are the
-    record's. Every step is re-derived below, which meets the condition for
-    Active under ADR-047 v2. A numerical check on the paper's own circle
-    example is reported with it.
+    Filed Active from NOTE-984. The spectral multiresolution (4.8)–(4.11) and
+    the compressed algorithm (§4.6, Fig. 3) are the paper's. The induction
+    giving the compressed algorithm's threshold, the closure statement and the
+    basis-dependence of localization are the record's. Every step is re-derived
+    below, which meets the condition for Active. A numerical check on the
+    paper's own circle example is reported with it.
 - version: 3
   date: '2026-11-23'
   note: note

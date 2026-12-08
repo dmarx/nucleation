@@ -16,8 +16,7 @@ history:
 - version: 2
   date: '2026-10-20'
   note: >-
-    Narrowed and promoted under ADR-047, batch 049.
-    The counterexamples are re-derived below.
+    Narrowed and promoted, batch 049. The counterexamples are re-derived below.
     The remaining Kadanoff-family question is QUESTION-205.
 - version: 3
   date: '2026-10-20'

@@ -17,17 +17,15 @@ history:
 - version: 2
   date: '2026-11-06'
   note: >-
-    Promoted at the status review's ruling (the owner delegated these
-    rulings), under ADR-065 and ADR-047's one-study rule: the title
-    reports what one replication measured, with its hedges, and
-    NOTE-1675 reads the replication report and the original authors'
-    comment in full. The condition asked for a re-analysis or a
-    further replication and moves unchanged to QUESTION-412: 'A
-    re-analysis of the Social Sciences Replication Project's data for
-    this study (osf.io/9fjc4), or a further independent replication of
-    Study 1 of Shah, Mullainathan and Shafir (2012), also finds no
-    poor-versus-rich difference in the original direction on the
-    Dots-Mixed task.'
+    Promoted at the status review's ruling (the owner delegated these rulings),
+    under ADR-065 and the one-study rule: the title reports what one replication
+    measured, with its hedges, and NOTE-1675 reads the replication report and
+    the original authors' comment in full. The condition asked for a re-analysis
+    or a further replication and moves unchanged to QUESTION-412: 'A re-analysis
+    of the Social Sciences Replication Project's data for this study
+    (osf.io/9fjc4), or a further independent replication of Study 1 of Shah,
+    Mullainathan and Shafir (2012), also finds no poor-versus-rich difference in
+    the original direction on the Dots-Mixed task.'
 - version: 3
   date: '2026-11-11'
   note: >-

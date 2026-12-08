@@ -18,16 +18,14 @@ history:
 - version: 2
   date: '2026-10-20'
   note: >-
-    Narrowed and promoted from Proposed to Active, carrying out the
-    promotion audit's decision for THEORY-123 (batch 075, ADR-047 v3
-    and v4): one article read in full in NOTE-551, from the 2001
-    manuscript. The title now names the setting measured, ad hoc
-    student groups in a negotiation, and keeps the spread as
-    experimental and the process link as a correlation with measured
-    contagion. The generalisation to work groups and Barsade's causal
-    reading of the process link leave the title and are filed, with
-    the promote_when unchanged, as the new Proposed THEORY-826,
-    which extends this one.
+    Narrowed and promoted from Proposed to Active, carrying out the promotion
+    audit's decision for THEORY-123 (batch 075): one article read in full in
+    NOTE-551, from the 2001 manuscript. The title now names the setting
+    measured, ad hoc student groups in a negotiation, and keeps the spread as
+    experimental and the process link as a correlation with measured contagion.
+    The generalisation to work groups and Barsade's causal reading of the
+    process link leave the title and are filed, with the promote_when unchanged,
+    as the new Proposed THEORY-826, which extends this one.
 tags:
 - emotion-and-affect
 - social-science

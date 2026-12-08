@@ -16,29 +16,26 @@ history:
 - version: 2
   date: '2026-11-06'
   note: >-
-    The twenty-ninth status review, at the status review's ruling (the
-    owner delegated these rulings). NOTE-1560 is now Read: the
-    effect-size chapter, all moderators, the formula comparison and the
-    publication-bias sections are added. Narrowed under ADR-047, kind 3:
-    the old title's practice clause stated for all measures what Tatel
-    finds for accuracy only, and the code behind it is mostly an earlier
-    retention test. The old title was "Tatel finds that procedural skills
-    with motor components decline roughly linearly with months of
-    non-use, by about 0.06 to 0.08 standard deviations a month, losing
-    about half of training gains within six to fifteen months, and more
-    slowly when occasional practice occurs during the interval".
-    "non-use" becomes Tatel's "infrequent use", and "on average" marks
-    the pooled slopes. Status Proposed → Active under ADR-065: the title
-    reports one meta-analysis, read in full on every part it uses, with
-    its hedges kept. The promote_when, "An independent meta-analysis, or
-    a large longitudinal study, of motor or procedural skill retention
-    over intervals of months finds a monotonic decline of comparable size
-    (on the order of 0.05 to 0.1 standard deviations a month, or about
-    half of training gains lost within six to fifteen months), together
-    with slower decline when intermittent practice occurs during the
-    interval.", moves to a new QUESTION. The body adds the
-    laboratory–real-world difference and the level of the practice
-    moderator.
+    The twenty-ninth status review, at the status review's ruling (the owner
+    delegated these rulings). NOTE-1560 is now Read: the effect-size chapter,
+    all moderators, the formula comparison and the publication-bias sections are
+    added. Narrowed: the old title's practice clause stated for all measures
+    what Tatel finds for accuracy only, and the code behind it is mostly an
+    earlier retention test. The old title was "Tatel finds that procedural
+    skills with motor components decline roughly linearly with months of
+    non-use, by about 0.06 to 0.08 standard deviations a month, losing about
+    half of training gains within six to fifteen months, and more slowly when
+    occasional practice occurs during the interval". "non-use" becomes Tatel's
+    "infrequent use", and "on average" marks the pooled slopes. Status Proposed
+    → Active under ADR-065: the title reports one meta-analysis, read in full on
+    every part it uses, with its hedges kept. The promote_when, "An independent
+    meta-analysis, or a large longitudinal study, of motor or procedural skill
+    retention over intervals of months finds a monotonic decline of comparable
+    size (on the order of 0.05 to 0.1 standard deviations a month, or about half
+    of training gains lost within six to fifteen months), together with slower
+    decline when intermittent practice occurs during the interval.", moves to a
+    new QUESTION. The body adds the laboratory–real-world difference and the
+    level of the practice moderator.
 tags:
 - learning-and-conditioning
 - psychometrics

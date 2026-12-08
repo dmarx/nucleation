@@ -25,40 +25,38 @@ history:
   date: '2026-10-30'
   note: >-
     Narrowed and promoted by the status review of 2026-10-30, at the status
-    review's ruling (the owner delegated these rulings; ADR-065, ADR-057;
-    ADR-047's evidence ruling), the source read in full in NOTE-1069.
-    Narrowed: attributed to the paper, the four models named, the effect
-    sizes given, the selectivity result stated with its sample sizes and its
-    partly definitional split (p. 21), and the band, capacity and broadcast
-    results stated as measured by the lens. Dropped: the claim for Claude
-    language models in general and the unqualified selectivity, which the
-    paper asserts in its title and outlook. The old title: In Claude
-    language models, a sparse set of residual-stream directions that a
-    corpus-averaged Jacobian lens identifies as verbalizable (the J-space)
-    is causally privileged for verbal report, for holding instructed
-    concepts, for unspoken intermediate steps of reasoning and for passing
-    one argument to many functions, while continuation, anomaly detection
-    and line wrapping use the same information without routing through it;
-    it carries workspace-like content only in a middle band of layers, holds
-    on the order of tens of active directions and under a tenth of
-    activation variance, and is amplified and relayed by the weights more
-    than other directions. The old promote_when: An independent replication,
-    by a group other than the authors and on open-weight models, of the two
-    dissociations the account rests on. First, that the component of a
-    concept or intermediate along its verbalizable (J-lens) directions
-    carries most of its causal effect on report and on two-hop answers while
-    the larger orthogonal remainder carries little once those directions are
-    clamped. Second, that a swap along those directions redirects report and
-    flexible inference and leaves automatic uses of the same information
-    unchanged, on a battery of tasks whose automatic or flexible label is
-    fixed before the experiment. It is refuted if the orthogonal remainder,
-    clamped and matched in norm, carries report or reasoning effects
-    comparable to the J-space part; or if, on a pre-specified battery, swaps
-    disrupt the automatic tasks about as often as the flexible ones. More
-    readouts from the lens, or more case studies from one model family,
-    cannot settle it. The wide form, which the source asserts, is kept as
-    THEORY-1226, Proposed, which extends this entry and inherits the
-    promote_when word for word (ADR-047, kind 1).
+    review's ruling (the owner delegated these rulings; ADR-065, ADR-057; the
+    evidence ruling), the source read in full in NOTE-1069. Narrowed: attributed
+    to the paper, the four models named, the effect sizes given, the selectivity
+    result stated with its sample sizes and its partly definitional split (p.
+    21), and the band, capacity and broadcast results stated as measured by the
+    lens. Dropped: the claim for Claude language models in general and the
+    unqualified selectivity, which the paper asserts in its title and outlook.
+    The old title: In Claude language models, a sparse set of residual-stream
+    directions that a corpus-averaged Jacobian lens identifies as verbalizable
+    (the J-space) is causally privileged for verbal report, for holding
+    instructed concepts, for unspoken intermediate steps of reasoning and for
+    passing one argument to many functions, while continuation, anomaly
+    detection and line wrapping use the same information without routing through
+    it; it carries workspace-like content only in a middle band of layers, holds
+    on the order of tens of active directions and under a tenth of activation
+    variance, and is amplified and relayed by the weights more than other
+    directions. The old promote_when: An independent replication, by a group
+    other than the authors and on open-weight models, of the two dissociations
+    the account rests on. First, that the component of a concept or intermediate
+    along its verbalizable (J-lens) directions carries most of its causal effect
+    on report and on two-hop answers while the larger orthogonal remainder
+    carries little once those directions are clamped. Second, that a swap along
+    those directions redirects report and flexible inference and leaves
+    automatic uses of the same information unchanged, on a battery of tasks
+    whose automatic or flexible label is fixed before the experiment. It is
+    refuted if the orthogonal remainder, clamped and matched in norm, carries
+    report or reasoning effects comparable to the J-space part; or if, on a
+    pre-specified battery, swaps disrupt the automatic tasks about as often as
+    the flexible ones. More readouts from the lens, or more case studies from
+    one model family, cannot settle it. The wide form, which the source asserts,
+    is kept as THEORY-1226, Proposed, which extends this entry and inherits the
+    promote_when word for word.
 tags:
 - consciousness
 - cognition

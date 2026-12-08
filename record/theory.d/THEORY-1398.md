@@ -15,24 +15,21 @@ history:
 - version: 2
   date: '2026-11-06'
   note: >-
-    Narrowed and promoted at the status review's ruling (the owner
-    delegated these rulings; ADR-065, ADR-047): read in full in
-    NOTE-1561; the title read "In mesoscopic simulation, DNA origami
-    folds hierarchically: accessible structures collapse into a
-    locally ordered precursor that then crystallizes, while larger
-    structures with interior geometry are often caught in global
-    topological traps that early progress does not predict", which
-    dropped the source's hedge "not a perfect predictor" (kind 3, note
-    only). The promote_when, a demand for an experiment or an
-    independent simulation, moved word for word to QUESTION-402.
-    It read: "An experiment (time-resolved SAXS, fluorescence or
-    arrested AFM) or an independent simulation shows, in an accessible
-    origami design, a collapse into a locally ordered, globally
-    disordered precursor before global ordering, and, in a large
-    interior-heavy design, trapped products with defective interiors
-    whose early folding progress does not predict the final outcome."
-    CLAIM-566 now lists it under corroborated_by, and it lists
-    CLAIM-566 under corroborates.
+    Narrowed and promoted at the status review's ruling (the owner delegated
+    these rulings; ADR-065): read in full in NOTE-1561; the title read "In
+    mesoscopic simulation, DNA origami folds hierarchically: accessible
+    structures collapse into a locally ordered precursor that then crystallizes,
+    while larger structures with interior geometry are often caught in global
+    topological traps that early progress does not predict", which dropped the
+    source's hedge "not a perfect predictor" (kind 3, note only). The
+    promote_when, a demand for an experiment or an independent simulation, moved
+    word for word to QUESTION-402. It read: "An experiment (time-resolved SAXS,
+    fluorescence or arrested AFM) or an independent simulation shows, in an
+    accessible origami design, a collapse into a locally ordered, globally
+    disordered precursor before global ordering, and, in a large interior-heavy
+    design, trapped products with defective interiors whose early folding
+    progress does not predict the final outcome." CLAIM-566 now lists it under
+    corroborated_by, and it lists CLAIM-566 under corroborates.
 - version: 3
   date: '2026-11-11'
   note: >-

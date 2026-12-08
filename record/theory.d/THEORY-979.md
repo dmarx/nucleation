@@ -18,13 +18,13 @@ history:
 - version: 1
   date: '2026-10-26'
   note: >-
-    Filed Active from NOTE-1185, the reading of Ameisen et al. (2025).
-    The first part is the article's construction of the local replacement
-    model and its attribution graph; the second is its own statement in the
-    appendix on steering with cross-layer features. The record re-derived
-    both step by step below (ADR-047 v2). The derivation adds one
-    qualification the article leaves implicit: the guarantee is exact when
-    the normalization denominators are also frozen in the perturbed run.
+    Filed Active from NOTE-1185, the reading of Ameisen et al. (2025). The first
+    part is the article's construction of the local replacement model and its
+    attribution graph; the second is its own statement in the appendix on
+    steering with cross-layer features. The record re-derived both step by step
+    below. The derivation adds one qualification the article leaves implicit:
+    the guarantee is exact when the normalization denominators are also frozen
+    in the perturbed run.
 - version: 2
   date: '2026-11-11'
   note: >-

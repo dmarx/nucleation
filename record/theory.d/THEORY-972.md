@@ -18,11 +18,11 @@ history:
 - version: 1
   date: '2026-10-26'
   note: >-
-    Filed Active from NOTE-1180. The factorization and the special
-    cases are the paper's Appendix C and §6.1–6.2, and the permutation
-    non-identifiability its §3.2. The continuum is the record's, from
-    CLAIM-148's NMF gauge. All of it is re-derived below and checked
-    numerically, which meets the condition for Active under ADR-047 v2.
+    Filed Active from NOTE-1180. The factorization and the special cases are the
+    paper's Appendix C and §6.1–6.2, and the permutation non-identifiability its
+    §3.2. The continuum is the record's, from CLAIM-148's NMF gauge. All of it
+    is re-derived below and checked numerically, which meets the condition for
+    Active.
 - version: 2
   date: '2026-11-11'
   note: >-

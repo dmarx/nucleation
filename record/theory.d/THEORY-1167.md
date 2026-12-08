@@ -63,6 +63,7 @@ bears_on:
 corrects:
 - THEORY-787
 ---
+<!-- inactive-ok-file: ADR-047 — Superseded; the rule a history item says this entry was promoted or narrowed under, cited as history -->
 <!-- inactive-ok-file: THEORY-787 — Rejected on 2026-10-30; the causal thesis whose "in trouble if" clause this meets for EI, and which this corrects -->
 
 # THEORY-1167: EI emergence is a change of distribution

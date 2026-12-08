@@ -30,13 +30,12 @@ history:
 - version: 2
   date: '2026-10-19'
   note: >-
-    Re-grounded at the owner's direction, carrying out the promotion
-    audit's decision (record/promotion-audit/decisions/CLAIM-192.yaml,
-    batch 021, ADR-047). The claim uses List and Pettit for one
-    possibility: a group's judgments can depart from what its members judge
-    on the same proposition while being fixed by their whole judgment
-    sets. That is THEORY-725's weak discontinuity, which is Active. The
-    ground moves there from THEORY-127, which keeps the general
+    Re-grounded at the owner's direction, carrying out the promotion audit's
+    decision (record/promotion-audit/decisions/CLAIM-192.yaml, batch 021). The
+    claim uses List and Pettit for one possibility: a group's judgments can
+    depart from what its members judge on the same proposition while being fixed
+    by their whole judgment sets. That is THEORY-725's weak discontinuity, which
+    is Active. The ground moves there from THEORY-127, which keeps the general
     impossibility the claim does not need. The status stays Proposed.
 role: thesis
 warrant: interpretive

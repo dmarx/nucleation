@@ -44,13 +44,12 @@ history:
 - version: 3
   date: '2026-10-19'
   note: >-
-    At the owner's direction, carrying out the promotion audit's decision
-    for THEORY-186 (batch 024, ADR-047), the exact solution from a
-    decoupled, balanced start and the shallow contrast are filed apart as
-    THEORY-740, Active, re-derived (ADR-047 v2). This THEORY extends
-    it and keeps the claim that small random, unbalanced starts follow the
-    solution. Its promote_when already concerned only that and is
-    unchanged. The status stays Proposed.
+    At the owner's direction, carrying out the promotion audit's decision for
+    THEORY-186 (batch 024), the exact solution from a decoupled, balanced start
+    and the shallow contrast are filed apart as THEORY-740, Active, re-derived.
+    This THEORY extends it and keeps the claim that small random, unbalanced
+    starts follow the solution. Its promote_when already concerned only that and
+    is unchanged. The status stays Proposed.
 - version: 4
   date: '2026-10-29'
   note: >-

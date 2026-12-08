@@ -15,14 +15,13 @@ history:
 - version: 1
   date: '2026-10-19'
   note: >-
-    Split from THEORY-304 and filed Active at the owner's direction,
-    carrying out the promotion audit's decision
-    (record/promotion-audit/decisions/THEORY-304.yaml, batch 013, ADR-047).
-    The lower bounds follow from the streamwise-independent (lift-up)
-    scaling, the record's own derivation, so this is a CLAIM (ADR-032).
-    THEORY-304 keeps the leading-order scalings and their constants, from
-    the source's computation, Proposed, and cites this claim for the lower
-    bounds.
+    Split from THEORY-304 and filed Active at the owner's direction, carrying
+    out the promotion audit's decision
+    (record/promotion-audit/decisions/THEORY-304.yaml, batch 013). The lower
+    bounds follow from the streamwise-independent (lift-up) scaling, the
+    record's own derivation, so this is a CLAIM (ADR-032). THEORY-304 keeps the
+    leading-order scalings and their constants, from the source's computation,
+    Proposed, and cites this claim for the lower bounds.
 - version: 2
   date: '2026-11-11'
   note: >-

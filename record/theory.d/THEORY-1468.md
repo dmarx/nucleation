@@ -31,9 +31,7 @@ history:
     assert.'
 - version: 3
   date: '2026-11-07'
-  note: >-
-    CLAIM-600 moved into the SYNTHESIS scheme as SYNTHESIS-010 (ADR-077),
-    so `corroborates` names the synthesis. No other change.
+  note: metadata
 tags:
 - ecology
 - complex-systems

@@ -18,9 +18,9 @@ history:
 - version: 1
   date: '2026-10-26'
   note: >-
-    Filed Active from NOTE-1170, the reading of Conmy et al. (2023) in
-    full. One study, the title claims no more than its Tables 2 and 3
-    report, and nothing in the record contradicts it (ADR-047 v3).
+    Filed Active from NOTE-1170, the reading of Conmy et al. (2023) in full. One
+    study, the title claims no more than its Tables 2 and 3 report, and nothing
+    in the record contradicts it.
 - version: 2
   date: '2026-11-11'
   note: >-

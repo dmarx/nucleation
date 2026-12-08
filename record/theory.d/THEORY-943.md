@@ -17,38 +17,35 @@ history:
 - version: 2
   date: '2026-10-30'
   note: >-
-    Promoted to Active at the status review's ruling (the owner delegated
-    these rulings), under ADR-065 §5. Narrowed under ADR-047's "Where a
-    narrowing's dropped claims go". A second checker re-derived
-    Proposition 1 and the worked example by script (status review 22). The
-    expected score of a false h was corrected from −0.754 to −0.760;
-    −0.754 is what the posteriors rounded to .54 and .71 give. The last
-    clause of the title was narrowed to the authors' example: stated
-    generally it is false, since under the quadratic rule a four-signal
-    model satisfying every hypothesis has no equilibrium in which all
-    raters report one signal. It is routed as kind 3, a clause shown
-    false, in the note of 2026-10-30. The demand for the version of record
-    (Management Science 2005) is dropped under ADR-065 §4: no discrepancy
-    between versions is named, and NOTE-1139 records the copy read (the
-    January 2005 final pre-publication draft). The old title: "When a
-    center with no ground truth pays each rater a strictly proper scoring
-    rule on the distribution of a reference rater's report implied by her
-    own report, under a common prior and a known signal model in which
-    raters' signals are stochastically relevant to one another, truthful
-    reporting is a strict Nash equilibrium, but not the only one:
-    equilibria in which every rater reports the same signal regardless of
-    what she observed also exist". The old promote_when: The version of
-    record (Management Science 2005) read and found to state Proposition 1
-    and the example's uninformative equilibria as the January 2005 draft
-    does; the proof is two lines and was re-checked when filed, with the
-    worked example's numbers. It is refuted if, under a common prior, a
-    commonly known signal model, stochastic relevance and risk neutrality,
-    some rater facing a truthful reference rater does strictly better in
-    expectation by misreporting under a strictly proper scoring rule.
-    Evidence about whether real raters report truthfully under the scheme,
-    or reach the truthful equilibrium rather than another, neither
-    promotes nor refutes this; it is a result about equilibria, not
-    behaviour.
+    Promoted to Active at the status review's ruling (the owner delegated these
+    rulings), under ADR-065 §5. Narrowed under the "Where a narrowing's dropped
+    claims go". A second checker re-derived Proposition 1 and the worked example
+    by script (status review 22). The expected score of a false h was corrected
+    from −0.754 to −0.760; −0.754 is what the posteriors rounded to .54 and .71
+    give. The last clause of the title was narrowed to the authors' example:
+    stated generally it is false, since under the quadratic rule a four-signal
+    model satisfying every hypothesis has no equilibrium in which all raters
+    report one signal. It is routed as kind 3, a clause shown false, in the note
+    of 2026-10-30. The demand for the version of record (Management Science
+    2005) is dropped under ADR-065 §4: no discrepancy between versions is named,
+    and NOTE-1139 records the copy read (the January 2005 final pre-publication
+    draft). The old title: "When a center with no ground truth pays each rater a
+    strictly proper scoring rule on the distribution of a reference rater's
+    report implied by her own report, under a common prior and a known signal
+    model in which raters' signals are stochastically relevant to one another,
+    truthful reporting is a strict Nash equilibrium, but not the only one:
+    equilibria in which every rater reports the same signal regardless of what
+    she observed also exist". The old promote_when: The version of record
+    (Management Science 2005) read and found to state Proposition 1 and the
+    example's uninformative equilibria as the January 2005 draft does; the proof
+    is two lines and was re-checked when filed, with the worked example's
+    numbers. It is refuted if, under a common prior, a commonly known signal
+    model, stochastic relevance and risk neutrality, some rater facing a
+    truthful reference rater does strictly better in expectation by misreporting
+    under a strictly proper scoring rule. Evidence about whether real raters
+    report truthfully under the scheme, or reach the truthful equilibrium rather
+    than another, neither promotes nor refutes this; it is a result about
+    equilibria, not behaviour.
 - version: 3
   date: '2026-11-11'
   note: >-

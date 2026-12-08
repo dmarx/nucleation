@@ -17,10 +17,9 @@ history:
   date: '2026-10-21'
   note: >-
     Filed Active from NOTE-1031. The condition is the working paper's
-    Proposition 1 and its appendix proof; it is re-derived below step by
-    step, which meets the condition for Active under ADR-047 v2. The
-    observation that capture works without deception, and the contrast
-    with persuasion, are the record's.
+    Proposition 1 and its appendix proof; it is re-derived below step by step,
+    which meets the condition for Active. The observation that capture works
+    without deception, and the contrast with persuasion, are the record's.
 - version: 2
   date: '2026-11-11'
   note: >-

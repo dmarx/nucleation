@@ -17,22 +17,20 @@ history:
 - version: 2
   date: '2026-10-29'
   note: >-
-    Narrowed and promoted by the twelfth status review (ADR-057, ADR-047's
-    evidence ruling, on THEORY-285's precedent). The one study was read in
-    full in NOTE-731 (main text and SI sections 1, 2 and 6; SI 3 to 5
-    skimmed), and the title now claims no more than it measured. Version
-    1's title read: "Crowd-maintained r/place images persist as an
-    equilibrium of attack and repair, and their abrupt overthrow is
-    preceded by several distinct precursors, including the defenders' own
-    conduct, rather than by one generic warning signal, while many
-    overthrows give no warning". "Persist as an equilibrium of attack and
-    repair" is dropped: the state variable presupposes it, and some
-    compositions last through neglect, which is QUESTION-169's question.
-    "The defenders' own conduct" becomes the measured restoring series,
-    since the social readings of the precursors are the authors'
+    Narrowed and promoted by the twelfth status review (ADR-057, the evidence
+    ruling, on THEORY-285's precedent). The one study was read in full in
+    NOTE-731 (main text and SI sections 1, 2 and 6; SI 3 to 5 skimmed), and the
+    title now claims no more than it measured. Version 1's title read:
+    "Crowd-maintained r/place images persist as an equilibrium of attack and
+    repair, and their abrupt overthrow is preceded by several distinct
+    precursors, including the defenders' own conduct, rather than by one generic
+    warning signal, while many overthrows give no warning". "Persist as an
+    equilibrium of attack and repair" is dropped: the state variable presupposes
+    it, and some compositions last through neglect, which is QUESTION-169's
+    question. "The defenders' own conduct" becomes the measured restoring
+    series, since the social readings of the precursors are the authors'
     conjecture from SHAP curves. The promote_when, a second system and the
-    social reading of the precursors, moves unchanged to
-    QUESTION-320.
+    social reading of the precursors, moves unchanged to QUESTION-320.
 - version: 3
   date: '2026-11-11'
   note: >-

@@ -32,17 +32,6 @@ history:
     holdback note of 2026-11-06 is replaced by a note on the full
     reading. The warrant stays interpretive: the third part and the
     extension to organizations are the filer's.
-- version: 4
-  date: '2026-11-07'
-  note: >-
-    CLAIM-600 moved into the SYNTHESIS scheme as SYNTHESIS-010 (ADR-077),
-    so `corroborates` names the synthesis. No other change.
-- version: 5
-  date: '2026-11-08'
-  note: >-
-    The syntheses this pointed at returned to CLAIM at the decision that
-    a SYNTHESIS is an account (ADR-084), so `corroborates` names
-    CLAIM-600 for SYNTHESIS-010. No other change.
 - version: 6
   date: '2026-11-10'
   note: >-
@@ -70,11 +59,7 @@ history:
     of 2026-11-11, by question. No other change.
 - version: 9
   date: '2026-11-23'
-  note: >-
-    Joins the work governance-of-possibility (ADR-144) at its
-    membership pass of 2026-11-23, under ADR-104's rule: the revised
-    manuscript in scratch/manuscripts/governance-of-possibility/ states
-    its proposition or uses it as a step, in §8.5, §9.4. No other change.
+  note: metadata
 role: thesis
 warrant: interpretive
 defeated_if: >-

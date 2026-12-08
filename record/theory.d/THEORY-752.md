@@ -15,12 +15,11 @@ history:
 - version: 1
   date: '2026-10-20'
   note: >-
-    Filed Active from NOTE-975. The t-damping equation is the paper's
-    (26)–(27) and the result its Theorem 8.1, with the paper's proof. Every
-    step is re-derived below, which meets the condition for Active under
-    ADR-047 v2. The check on the model problem and the observation that the
-    true conditional mean's effective energy is not monotone are the
-    record's.
+    Filed Active from NOTE-975. The t-damping equation is the paper's (26)–(27)
+    and the result its Theorem 8.1, with the paper's proof. Every step is
+    re-derived below, which meets the condition for Active. The check on the
+    model problem and the observation that the true conditional mean's effective
+    energy is not monotone are the record's.
 tags:
 - mathematics
 - natural-sciences

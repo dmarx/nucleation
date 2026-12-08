@@ -17,20 +17,18 @@ history:
 - version: 2
   date: '2026-10-29'
   note: >-
-    Narrowed and promoted by the tenth status review (ADR-057;
-    ADR-047's evidence ruling, read in full in NOTE-1131). "Reliably
-    improved behaviour, cognitive performance, affect regulation and
-    social judgement" read the bias-corrected overall result into
-    four outcome estimates that were not corrected (Tables 1–4);
-    within behaviour, vaccination and voting did not differ from
-    zero. The old title: Across 642 experimental tests to September
-    2019, forming implementation intentions reliably improved
-    behaviour, cognitive performance, affect regulation and social
-    judgement, but publication bias was substantial: the pooled d =
-    .36 falls to a model-averaged d = .15 under robust Bayesian
-    meta-analysis, with large heterogeneity. The promote_when moves
-    unchanged to QUESTION-310. CLAIM-443 now lists this reading
-    under corroborated_by, not grounds (ADR-058).
+    Narrowed and promoted by the tenth status review (ADR-057; the evidence
+    ruling, read in full in NOTE-1131). "Reliably improved behaviour, cognitive
+    performance, affect regulation and social judgement" read the bias-corrected
+    overall result into four outcome estimates that were not corrected (Tables
+    1–4); within behaviour, vaccination and voting did not differ from zero. The
+    old title: Across 642 experimental tests to September 2019, forming
+    implementation intentions reliably improved behaviour, cognitive
+    performance, affect regulation and social judgement, but publication bias
+    was substantial: the pooled d = .36 falls to a model-averaged d = .15 under
+    robust Bayesian meta-analysis, with large heterogeneity. The promote_when
+    moves unchanged to QUESTION-310. CLAIM-443 now lists this reading under
+    corroborated_by, not grounds (ADR-058).
 tags:
 - motivation
 - behavioral-integration

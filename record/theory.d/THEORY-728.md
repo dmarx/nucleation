@@ -28,15 +28,14 @@ history:
 - version: 2
   date: '2026-10-30'
   note: >-
-    The twenty-first status review, at the status review's ruling (the
-    owner delegated these rulings). LIT-981 is now read in full with every
-    equation seen (NOTE-1441), which supersedes the skim of NOTE-784.
-    The summary and Source said the paper was "skimmed in NOTE-784"; they
-    now name the full reading, and say that the paper's own diffusion
-    distance is the one its symmetric kernel ã^(m) induces, so that the
-    1/π-weighted definition used here is the companion's (LIT-1246), not
-    the paper's (ADR-047 kind 3). The title and the derivation are
-    unchanged.
+    The twenty-first status review, at the status review's ruling (the owner
+    delegated these rulings). LIT-981 is now read in full with every equation
+    seen (NOTE-1441), which supersedes the skim of NOTE-784. The summary and
+    Source said the paper was "skimmed in NOTE-784"; they now name the full
+    reading, and say that the paper's own diffusion distance is the one its
+    symmetric kernel ã^(m) induces, so that the 1/π-weighted definition used
+    here is the companion's (LIT-1246), not the paper's. The title and the
+    derivation are unchanged.
 tags:
 - mathematics
 - representation-learning
@@ -55,6 +54,7 @@ summary: >-
   1/π, into Euclidean distance exactly. Truncation gives a lower bound. It
   says nothing about the continuum limit, which is [THEORY-565](THEORY-565.md).
 ---
+<!-- inactive-ok-file: ADR-047 — Superseded; the rule a history item says this entry was promoted or narrowed under, cited as history -->
 <!-- inactive-ok-file: THEORY-565 — Proposed; the analytic half this was split from and that extends it, cited as open -->
 <!-- inactive-ok-file: NOTE-784 — Superseded; the skim the construction was first filed from, named as such -->
 

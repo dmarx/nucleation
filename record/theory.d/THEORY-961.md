@@ -17,15 +17,14 @@ history:
 - version: 1
   date: '2026-10-25'
   note: >-
-    Filed Active from NOTE-1162. The convex-combination fact is
-    Lattimore and Szepesvári's Lemma 1, cited from Bartók et al.'s
-    Lemma 11. The kernel correction is their footnote to the proof of
-    Theorem 4. Both are re-derived below step by step, under ADR-047 v2,
-    and the correction is checked on a three-outcome game where it
-    matters. The spam-game boundary case is computed. That forced
-    exploration alone fails for degenerate actions is the paper's
-    remark; the record checked it by simulation, not proof, and holds it
-    in the body, not the title.
+    Filed Active from NOTE-1162. The convex-combination fact is Lattimore and
+    Szepesvári's Lemma 1, cited from Bartók et al.'s Lemma 11. The kernel
+    correction is their footnote to the proof of Theorem 4. Both are re-derived
+    below step by step,, and the correction is checked on a three-outcome game
+    where it matters. The spam-game boundary case is computed. That forced
+    exploration alone fails for degenerate actions is the paper's remark; the
+    record checked it by simulation, not proof, and holds it in the body, not
+    the title.
 - version: 2
   date: '2026-11-11'
   note: >-

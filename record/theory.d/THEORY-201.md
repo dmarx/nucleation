@@ -34,13 +34,13 @@ history:
   date: '2026-10-20'
   note: >-
     The derived statistics of the Random Hierarchy Model (the covariance by
-    depth of common ancestor, the sampling-noise floor and the thresholds
-    P_ℓ) split off into THEORY-778, filed Active, by the promotion
-    audit (batch 063, ADR-040, ADR-047 v2), on the pattern of THEORY-770.
-    This THEORY keeps the learning curves, the representation probes, the
-    character-level test and the argued link, extends the new one, and
-    stays Proposed: its figures were read without plotted values, and its
-    promote_when asks for an intervention or a proof a review cannot supply.
+    depth of common ancestor, the sampling-noise floor and the thresholds P_ℓ)
+    split off into THEORY-778, filed Active, by the promotion audit (batch 063,
+    ADR-040), on the pattern of THEORY-770. This THEORY keeps the learning
+    curves, the representation probes, the character-level test and the argued
+    link, extends the new one, and stays Proposed: its figures were read without
+    plotted values, and its promote_when asks for an intervention or a proof a
+    review cannot supply.
 tags:
 - learning-theory
 - representation-learning

@@ -25,13 +25,12 @@ history:
   date: '2026-10-19'
   note: >-
     Narrowed and promoted, carrying out the promotion audit's decision for
-    THEORY-237 (batch 043, ADR-047 v2). The optimum of each member is
-    derived in the dated note below, including InfoNCE's, which the source
-    cites to Ma & Collins; that meets the promote_when. The title's
-    "tight" did not fit InfoNCE, whose supremum is at most log K and
-    generally below the mutual information, so it now says "attains its
-    supremum", names the members that then equal the mutual information,
-    and states the absolute-continuity condition.
+    THEORY-237 (batch 043). The optimum of each member is derived in the dated
+    note below, including InfoNCE's, which the source cites to Ma & Collins;
+    that meets the promote_when. The title's "tight" did not fit InfoNCE, whose
+    supremum is at most log K and generally below the mutual information, so it
+    now says "attains its supremum", names the members that then equal the
+    mutual information, and states the absolute-continuity condition.
 tags:
 - information-theory
 - representation-learning

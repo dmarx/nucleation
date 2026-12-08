@@ -16,10 +16,10 @@ history:
 - version: 1
   date: '2026-10-26'
   note: >-
-    Filed Active from NOTE-1180, under ADR-047 v3: the title claims no
-    more than §6.4 measured, the reading was in full, and nothing in the
-    record contradicts it. The paper's general explanation of the
-    crossover is in the body, as its explanation.
+    Filed Active from NOTE-1180,: the title claims no more than §6.4 measured,
+    the reading was in full, and nothing in the record contradicts it. The
+    paper's general explanation of the crossover is in the body, as its
+    explanation.
 tags:
 - probabilistic-modeling
 - information-retrieval

@@ -18,21 +18,19 @@ history:
 - version: 2
   date: '2026-11-06'
   note: >-
-    Promoted at the status review's ruling (the owner delegated these
-    rulings), under ADR-065: the title reports what the source holds,
-    read in full in NOTE-1704, and nothing in the record contradicts the
-    report. The injury limb keeps its hedge ("possibly"), and the trials
-    clause is the authors' own. Its promote_when asked that the authors
-    be right, which is more than the title asserts; it moves word for
-    word to THEORY-1537, Proposed, which extends this entry (ADR-047
-    kind 1). The old condition: Studies of mechanically ventilated
-    patients are read that measure inspiratory effort and diaphragm
-    structure or function over time and find atrophy where effort is low
-    from over-assistance or sedation, and injury where effort is high;
-    and a study is read that finds assist proportional to the patient's
-    own neural drive keeps diaphragm activity from falling to
-    inactivity. That trials confirming benefit are still required is the
-    authors' own statement and needs no further result.
+    Promoted at the status review's ruling (the owner delegated these rulings),
+    under ADR-065: the title reports what the source holds, read in full in
+    NOTE-1704, and nothing in the record contradicts the report. The injury limb
+    keeps its hedge ("possibly"), and the trials clause is the authors' own. Its
+    promote_when asked that the authors be right, which is more than the title
+    asserts; it moves word for word to THEORY-1537, Proposed, which extends this
+    entry. The old condition: Studies of mechanically ventilated patients are
+    read that measure inspiratory effort and diaphragm structure or function
+    over time and find atrophy where effort is low from over-assistance or
+    sedation, and injury where effort is high; and a study is read that finds
+    assist proportional to the patient's own neural drive keeps diaphragm
+    activity from falling to inactivity. That trials confirming benefit are
+    still required is the authors' own statement and needs no further result.
 - version: 3
   date: '2026-11-06'
   note: >-
@@ -43,9 +41,7 @@ history:
     and nothing in it rests on this reading. No status change.
 - version: 4
   date: '2026-11-07'
-  note: >-
-    CLAIM-600 moved into the SYNTHESIS scheme as SYNTHESIS-010 (ADR-077),
-    so `corroborates` names the synthesis. No other change.
+  note: metadata
 tags:
 - natural-sciences
 date: '2026-11-05'

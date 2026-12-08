@@ -48,6 +48,7 @@ bears_on:
 bounds:
 - CLAIM-394
 ---
+<!-- inactive-ok-file: ADR-047 — Superseded; the rule a history item says this entry was promoted or narrowed under, cited as history -->
 # THEORY-822: Strong lumpability gives informational closure
 
 ## Source

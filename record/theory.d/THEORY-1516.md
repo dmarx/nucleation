@@ -21,20 +21,18 @@ history:
 - version: 2
   date: '2026-11-06'
   note: >-
-    Promoted at the status review's ruling (the owner delegated these
-    rulings), under ADR-065: the title reports what the source holds,
-    read in full in NOTE-1705, and nothing in the record contradicts the
-    report. Its promote_when asked that the authors be right, which is
-    more than the title asserts; it moves word for word to
-    THEORY-1549, Proposed, which extends this entry (ADR-047 kind
-    1). The old condition: A further independent guideline or systematic
-    review reaches the same four points: that supraphysiologic
-    glucocorticoid doses invariably suppress the HPA axis; that recovery
-    after withdrawal takes months to years and is incomplete in a
-    minority; that no taper is needed under about 3–4 weeks of use; and
-    that no comparative evidence between taper schemes exists.
-    Alternatively, a completed randomized trial such as TOASST reports
-    on abrupt against gradual withdrawal from near-physiologic doses,
+    Promoted at the status review's ruling (the owner delegated these rulings),
+    under ADR-065: the title reports what the source holds, read in full in
+    NOTE-1705, and nothing in the record contradicts the report. Its
+    promote_when asked that the authors be right, which is more than the title
+    asserts; it moves word for word to THEORY-1549, Proposed, which extends this
+    entry. The old condition: A further independent guideline or systematic
+    review reaches the same four points: that supraphysiologic glucocorticoid
+    doses invariably suppress the HPA axis; that recovery after withdrawal takes
+    months to years and is incomplete in a minority; that no taper is needed
+    under about 3–4 weeks of use; and that no comparative evidence between taper
+    schemes exists. Alternatively, a completed randomized trial such as TOASST
+    reports on abrupt against gradual withdrawal from near-physiologic doses,
     which would settle or revise the fourth point.
 - version: 3
   date: '2026-11-11'

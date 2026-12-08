@@ -24,14 +24,14 @@ history:
 - version: 2
   date: '2026-10-19'
   note: >-
-    Split at the owner's direction, carrying out the promotion audit's
-    decision (record/promotion-audit/decisions/THEORY-323.yaml, batch 007,
-    ADR-047). The finite-time growth and resolvent statements, each checked
-    by its textbook proof, are now THEORY-727, Active, which this
-    THEORY extends. What stays is the white-noise variance clause, which
-    LIT-931 eq. 22 cites to Ioannou (1995) and does not prove. The title is
-    restated to that clause, and the promote_when is narrowed to it. The
-    body below is unchanged; the note of 2026-10-19 says which parts moved.
+    Split at the owner's direction, carrying out the promotion audit's decision
+    (record/promotion-audit/decisions/THEORY-323.yaml, batch 007). The
+    finite-time growth and resolvent statements, each checked by its textbook
+    proof, are now THEORY-727, Active, which this THEORY extends. What stays is
+    the white-noise variance clause, which LIT-931 eq. 22 cites to Ioannou
+    (1995) and does not prove. The title is restated to that clause, and the
+    promote_when is narrowed to it. The body below is unchanged; the note of
+    2026-10-19 says which parts moved.
 - version: 3
   date: '2026-11-11'
   note: >-

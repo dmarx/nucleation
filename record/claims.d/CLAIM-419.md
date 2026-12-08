@@ -15,18 +15,17 @@ history:
 - version: 2
   date: '2026-10-29'
   note: >-
-    Tenth status review (ADR-057; ADR-047's evidence rulings). Status
-    Proposed to Active: its ground CASE-131 is Active, no objection is
-    filed against it, and the five decisions it cites (ADR-042,
-    ADR-043, ADR-044, ADR-046, ADR-049) each amended the grammar for a
-    move it could not hold. 'repeatedly' added so the title claims no
-    more than those amendments show, beside ADR-032's recorded refusal
-    to amend. Its concession is written into CLAIM-181. The old title:
-    The record's grammar is fixed at any moment but amendable by
-    decision, and in practice a move that fit no scheme or relation
-    has been treated as a defect of the grammar and answered by
-    amending it, so a move the grammar cannot hold is not only forced
-    or lost; whether every such move is caught is not shown
+    Tenth status review (ADR-057; the evidence rulings). Status Proposed to
+    Active: its ground CASE-131 is Active, no objection is filed against it, and
+    the five decisions it cites (ADR-042, ADR-043, ADR-044, ADR-046, ADR-049)
+    each amended the grammar for a move it could not hold. 'repeatedly' added so
+    the title claims no more than those amendments show, beside ADR-032's
+    recorded refusal to amend. Its concession is written into CLAIM-181. The old
+    title: The record's grammar is fixed at any moment but amendable by
+    decision, and in practice a move that fit no scheme or relation has been
+    treated as a defect of the grammar and answered by amending it, so a move
+    the grammar cannot hold is not only forced or lost; whether every such move
+    is caught is not shown
 - version: 8
   date: '2026-11-26'
   note: note

@@ -35,25 +35,23 @@ history:
 - version: 3
   date: '2026-11-06'
   note: >-
-    Narrowed and promoted to Active at the status review's ruling (the
-    owner delegated these rulings), under ADR-057, ADR-059 and ADR-047, an
-    interpretive ruling listed for the owner. This version concedes the
-    broad horn of CLAIM-512: the claim no longer holds that the diachronic
-    relations it names add anything to CLAIM-363's relata, only that
-    judgments of this kind are not functions of present states or terminal
-    outcomes. With version 2's concessions of the narrow horn and of the
-    distinction between evaluation and prescription, the whole of CLAIM-512
-    is now written in. The defeat condition loses its second clause, which
-    read "or that the diachronic relations the claim names are always
-    recoverable from the standard alone, adding nothing to CLAIM-363's
+    Narrowed and promoted to Active at the status review's ruling (the owner
+    delegated these rulings), under ADR-057, ADR-059, an interpretive ruling
+    listed for the owner. This version concedes the broad horn of CLAIM-512: the
+    claim no longer holds that the diachronic relations it names add anything to
+    CLAIM-363's relata, only that judgments of this kind are not functions of
+    present states or terminal outcomes. With version 2's concessions of the
+    narrow horn and of the distinction between evaluation and prescription, the
+    whole of CLAIM-512 is now written in. The defeat condition loses its second
+    clause, which read "or that the diachronic relations the claim names are
+    always recoverable from the standard alone, adding nothing to CLAIM-363's
     relata". The body's sentence "That is the owner's insight, beside
-    CLAIM-363's standpoint, standard, scale and context." is replaced, and
-    the dropped clause is filed as CLAIM-608, a Proposed interpretive
-    claim resting on this one (ADR-047, kind 2). Both premises, CLAIM-363
-    and CLAIM-350, are Active, and nothing in the record meets the
-    remaining defeat condition: present attribution, ARG-043's rival,
-    accounts for some of the difference in Bencherki's pair but not for
-    A27's working-hours pair. The blocker note of 2026-11-06 is removed,
+    CLAIM-363's standpoint, standard, scale and context." is replaced, and the
+    dropped clause is filed as CLAIM-608, a Proposed interpretive claim resting
+    on this one. Both premises, CLAIM-363 and CLAIM-350, are Active, and nothing
+    in the record meets the remaining defeat condition: present attribution,
+    ARG-043's rival, accounts for some of the difference in Bencherki's pair but
+    not for A27's working-hours pair. The blocker note of 2026-11-06 is removed,
     since what it named is now conceded. The title is unchanged.
 - version: 4
   date: '2026-11-11'

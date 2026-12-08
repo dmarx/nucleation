@@ -19,12 +19,12 @@ history:
   date: '2026-10-20'
   note: >-
     Narrowed and promoted, carrying out the promotion audit's decision for
-    THEORY-376 (batch 073, ADR-047 v3): one simulation study read in full in
-    NOTE-904. The 60% figure now carries the condition under which it was
-    measured (1% queries on an unindexed attribute with a disk cache), and
-    the clustering comparison names the indexes. The promote_when, which
-    asked for an implemented system or a simulation that charges the cache
-    reasoning, moves unchanged to QUESTION-237.
+    THEORY-376 (batch 073): one simulation study read in full in NOTE-904. The
+    60% figure now carries the condition under which it was measured (1% queries
+    on an unindexed attribute with a disk cache), and the clustering comparison
+    names the indexes. The promote_when, which asked for an implemented system
+    or a simulation that charges the cache reasoning, moves unchanged to
+    QUESTION-237.
 - version: 3
   date: '2026-11-11'
   note: >-

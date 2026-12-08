@@ -16,11 +16,11 @@ history:
 - version: 1
   date: '2026-10-21'
   note: >-
-    Filed Active from NOTE-1037. Sufficiency is Rubenstein et al.'s
-    Theorem 11, proved in their Appendix C. The coefficient an/m, the
-    necessity of the column condition and the identification with
-    column-equitability are the record's, re-derived below step by step,
-    which meets the condition for Active under ADR-047 v2.
+    Filed Active from NOTE-1037. Sufficiency is Rubenstein et al.'s Theorem 11,
+    proved in their Appendix C. The coefficient an/m, the necessity of the
+    column condition and the identification with column-equitability are the
+    record's, re-derived below step by step, which meets the condition for
+    Active.
 tags:
 - causality
 - mathematics

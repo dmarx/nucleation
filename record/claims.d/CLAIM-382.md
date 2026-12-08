@@ -17,14 +17,13 @@ history:
 - version: 1
   date: '2026-10-19'
   note: >-
-    Split from THEORY-288 and filed Active at the owner's direction,
-    carrying out the promotion audit's decision
-    (record/promotion-audit/decisions/THEORY-288.yaml, batch 013, ADR-047).
-    THEORY-288's body gave this symmetry argument as the record's own, from
-    the setup, and a result the record proves is a CLAIM (ADR-032). The
-    proof is written out below, with the optimiser condition the argument
-    needs. THEORY-288 keeps its empirical title, Proposed, and cites this
-    claim for the symmetry in law.
+    Split from THEORY-288 and filed Active at the owner's direction, carrying
+    out the promotion audit's decision
+    (record/promotion-audit/decisions/THEORY-288.yaml, batch 013). THEORY-288's
+    body gave this symmetry argument as the record's own, from the setup, and a
+    result the record proves is a CLAIM (ADR-032). The proof is written out
+    below, with the optimiser condition the argument needs. THEORY-288 keeps its
+    empirical title, Proposed, and cites this claim for the symmetry in law.
 - version: 2
   date: '2026-11-11'
   note: >-

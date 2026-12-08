@@ -35,26 +35,24 @@ history:
 - version: 5
   date: '2026-10-30'
   note: >-
-    Promoted to Active at the eighteenth status review (ADR-057), at the
-    status review's ruling (the owner delegated these rulings). Its
-    premises CLAIM-365 and CLAIM-368 and its term TERM-060 are Active, and
-    no objection is filed. The formal clauses were re-derived
-    (p18/cluster_da_checks.py): the counterexample, the identity
-    m(d_actual) > 0 iff Γ > −Φ for Φ ≤ 0, and two systems with equal worst
-    and mean residuals and opposite Φ. "Are not the weights governance
-    assigns" narrowed to "need not be", as A40 says (ADR-047 kind 3). The
-    defeat condition attacked the governance-induced category, which
-    version 2 of the title no longer asserts. It is restated against the
-    title. The old condition read: "A showing that every failure of actual
-    updates to meet satisfiable demands is explained by known optimization
-    mechanisms (step size, curvature, noise, conditioning, a fixed
-    weighting rule) without modelling endorsement or the allocation of
-    authority, so that the governance-induced category adds nothing an
-    optimizer analysis does not already give. Not defeated by the formal
-    facts that Γ ≥ 0 and that Φ certifies infeasibility, which it rests on,
-    nor by cases where the two kinds occur together." That thesis, the
-    record's own, is filed as CLAIM-500 (ADR-047 kind 2) with the old
-    condition.
+    Promoted to Active at the eighteenth status review (ADR-057), at the status
+    review's ruling (the owner delegated these rulings). Its premises CLAIM-365
+    and CLAIM-368 and its term TERM-060 are Active, and no objection is filed.
+    The formal clauses were re-derived (p18/cluster_da_checks.py): the
+    counterexample, the identity m(d_actual) > 0 iff Γ > −Φ for Φ ≤ 0, and two
+    systems with equal worst and mean residuals and opposite Φ. "Are not the
+    weights governance assigns" narrowed to "need not be", as A40 says. The
+    defeat condition attacked the governance-induced category, which version 2
+    of the title no longer asserts. It is restated against the title. The old
+    condition read: "A showing that every failure of actual updates to meet
+    satisfiable demands is explained by known optimization mechanisms (step
+    size, curvature, noise, conditioning, a fixed weighting rule) without
+    modelling endorsement or the allocation of authority, so that the
+    governance-induced category adds nothing an optimizer analysis does not
+    already give. Not defeated by the formal facts that Γ ≥ 0 and that Φ
+    certifies infeasibility, which it rests on, nor by cases where the two kinds
+    occur together." That thesis, the record's own, is filed as CLAIM-500 with
+    the old condition.
 - version: 6
   date: '2026-11-07'
   note: >-
@@ -72,11 +70,7 @@ history:
     frustration seen from the weights". No other change.
 - version: 9
   date: '2026-11-23'
-  note: >-
-    Joins the work governance-of-possibility (ADR-144) at its
-    membership pass of 2026-11-23, under ADR-104's rule: the revised
-    manuscript in scratch/manuscripts/governance-of-possibility/ states
-    its proposition or uses it as a step, in §10.2. No other change.
+  note: metadata
 role: thesis
 warrant: interpretive
 defeated_if: >-

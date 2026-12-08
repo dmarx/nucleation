@@ -29,15 +29,14 @@ history:
 - version: 4
   date: '2026-10-19'
   note: >-
-    Promoted, carrying out the promotion audit's decision for THEORY-197
-    (batch 038, ADR-047 v2). The promote_when asked for a second,
-    independent derivation stating the scope as here. The record already
-    held two sources that state it, added in versions 2 and 3: LIT-887's
-    v2 appendix makes the normalization point, and LIT-891, the mapping's
-    own authors, places its content at the trace condition and withdraws
-    Eq. 8's converse. The identity, the exactness condition and the
-    free-energy point were also re-derived step by step, in the dated
-    note below. The claim is unchanged.
+    Promoted, carrying out the promotion audit's decision for THEORY-197 (batch
+    038). The promote_when asked for a second, independent derivation stating
+    the scope as here. The record already held two sources that state it, added
+    in versions 2 and 3: LIT-887's v2 appendix makes the normalization point,
+    and LIT-891, the mapping's own authors, places its content at the trace
+    condition and withdraws Eq. 8's converse. The identity, the exactness
+    condition and the free-energy point were also re-derived step by step, in
+    the dated note below. The claim is unchanged.
 tags:
 - natural-sciences
 - representation-learning

@@ -15,16 +15,15 @@ history:
 - version: 2
   date: '2026-10-19'
   note: >-
-    Narrowed and promoted at the owner's direction, carrying out the
-    promotion audit's decision for THEORY-280 (batch 042, ADR-047 v2).
-    Theorem 1 of Calo et al. was re-checked against the arXiv text: the
-    kernel-free characterisation, the bound of the error by the duality
-    gap through the rounding lemma, and each player's regret, in the dated
-    note below. The rate holds; the constants carry slips that do not
-    affect it. The title now names the sampling model, the observed finite
-    states, the known bounded cost, the probability 1 − δ and the
-    dependence on 1/(1−γ) and log(1/δ). The former promote_when's request
-    for a matching ε⁻² lower bound moves to QUESTION-190.
+    Narrowed and promoted at the owner's direction, carrying out the promotion
+    audit's decision for THEORY-280 (batch 042). Theorem 1 of Calo et al. was
+    re-checked against the arXiv text: the kernel-free characterisation, the
+    bound of the error by the duality gap through the rounding lemma, and each
+    player's regret, in the dated note below. The rate holds; the constants
+    carry slips that do not affect it. The title now names the sampling model,
+    the observed finite states, the known bounded cost, the probability 1 − δ
+    and the dependence on 1/(1−γ) and log(1/δ). The former promote_when's
+    request for a matching ε⁻² lower bound moves to QUESTION-190.
 - version: 3
   date: '2026-11-11'
   note: >-

@@ -16,19 +16,18 @@ history:
   date: '2026-10-19'
   note: >-
     Narrowed and promoted, carrying out the promotion audit's decision for
-    THEORY-294 (batch 045, ADR-047 v2). The dated note below re-derives
-    Theorem 5.1: both kernels are a constant times x·x′ within a class and
-    zero across, and NC1 is a ratio of linear functionals of the kernel, so
-    it is unchanged. The title is held to that setting; "does not collapse
-    its features" in general and "on two-class Gaussian data" are dropped.
-    The promote_when moves to QUESTION-192.
+    THEORY-294 (batch 045). The dated note below re-derives Theorem 5.1: both
+    kernels are a constant times x·x′ within a class and zero across, and NC1 is
+    a ratio of linear functionals of the kernel, so it is unchanged. The title
+    is held to that setting; "does not collapse its features" in general and "on
+    two-class Gaussian data" are dropped. The promote_when moves to
+    QUESTION-192.
 - version: 3
   date: '2026-10-20'
   note: >-
-    The narrowing-loss sweep (batch 071, ADR-047 v4) filed
-    THEORY-813, Proposed, to carry what the narrowing dropped. This
-    entry's status, title and claims are unchanged; a dated note says what
-    moved.
+    The narrowing-loss sweep (batch 071) filed THEORY-813, Proposed, to carry
+    what the narrowing dropped. This entry's status, title and claims are
+    unchanged; a dated note says what moved.
 - version: 4
   date: '2026-11-11'
   note: >-

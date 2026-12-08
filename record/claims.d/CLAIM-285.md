@@ -39,17 +39,16 @@ history:
 - version: 2
   date: '2026-10-19'
   note: >-
-    Split at the owner's direction, carrying out the promotion audit's
-    decision (record/promotion-audit/decisions/CLAIM-285.yaml, batch 001,
-    ADR-047). The existence result, that under one-hop allocation an
-    operator's authority stays fixed while endorsing a nearer ally raises
-    its objective, is now CLAIM-375, demonstrated and Active, with a
-    construction. This claim rests on it and keeps what its defeat
-    condition was about: that the incentive does work in a population, and
-    that the conditions are not confined to one hop. Neither has a
-    construction or an observation under it, so the warrant is interpretive
-    (ADR-043). The title is restated to lead with that. The defeat condition
-    is unchanged, and the status stays Proposed.
+    Split at the owner's direction, carrying out the promotion audit's decision
+    (record/promotion-audit/decisions/CLAIM-285.yaml, batch 001). The existence
+    result, that under one-hop allocation an operator's authority stays fixed
+    while endorsing a nearer ally raises its objective, is now CLAIM-375,
+    demonstrated and Active, with a construction. This claim rests on it and
+    keeps what its defeat condition was about: that the incentive does work in a
+    population, and that the conditions are not confined to one hop. Neither has
+    a construction or an observation under it, so the warrant is interpretive
+    (ADR-043). The title is restated to lead with that. The defeat condition is
+    unchanged, and the status stays Proposed.
 - version: 3
   date: '2026-10-30'
   note: >-

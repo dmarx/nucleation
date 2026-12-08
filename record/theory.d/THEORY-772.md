@@ -35,15 +35,14 @@ history:
 - version: 1
   date: '2026-10-20'
   note: >-
-    Filed Proposed from NOTE-1022, a skim of the arXiv v3 text. The
-    existence statement is the paper's Theorem 1.1; that the Duchon–Robert
-    measure equals E is read from its proof (Proposition 2.11 and Step 2).
-    The base case (Step 1) and the heuristic exponent counts of §1.2 were
-    re-derived, the first symbolically; the identity of §5.1 and Lemma 6.10
-    carrying E unchanged was followed. The estimates of Sections 3–6 and the
-    companion paper were not checked, so the entry is not Active under
-    ADR-047 v2. The consequence for the local flux, and the limits on what
-    one-signed means here, are the record's.
+    Filed Proposed from NOTE-1022, a skim of the arXiv v3 text. The existence
+    statement is the paper's Theorem 1.1; that the Duchon–Robert measure equals
+    E is read from its proof (Proposition 2.11 and Step 2). The base case (Step
+    1) and the heuristic exponent counts of §1.2 were re-derived, the first
+    symbolically; the identity of §5.1 and Lemma 6.10 carrying E unchanged was
+    followed. The estimates of Sections 3–6 and the companion paper were not
+    checked, so the entry is not Active. The consequence for the local flux, and
+    the limits on what one-signed means here, are the record's.
 - version: 2
   date: '2026-10-20'
   note: >-

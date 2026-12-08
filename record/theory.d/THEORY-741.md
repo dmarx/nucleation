@@ -16,15 +16,14 @@ history:
 - version: 1
   date: '2026-10-19'
   note: >-
-    Split from THEORY-110 at the owner's direction, carrying out the
-    promotion audit's decision for THEORY-110 (batch 044, ADR-040 and
-    ADR-047 v2), on the pattern of THEORY-736's split from THEORY-109.
-    THEORY-110 bundled an empirical conjecture with theorems proved in toy
-    models. NOTE-535 read those proofs for statement and structure only,
-    so the audit re-derived them from LIT-682's Appendices A.1, A.4–A.5 and
-    B.1, as set out below. This THEORY holds the theorems; THEORY-110 keeps
-    the conjecture and extends this one. Lin et al.'s probabilistic
-    Theorem 10 is left out: its bound is not derived.
+    Split from THEORY-110 at the owner's direction, carrying out the promotion
+    audit's decision for THEORY-110 (batch 044, ADR-040), on the pattern of
+    THEORY-736's split from THEORY-109. THEORY-110 bundled an empirical
+    conjecture with theorems proved in toy models. NOTE-535 read those proofs
+    for statement and structure only, so the audit re-derived them from
+    LIT-682's Appendices A.1, A.4–A.5 and B.1, as set out below. This THEORY
+    holds the theorems; THEORY-110 keeps the conjecture and extends this one.
+    Lin et al.'s probabilistic Theorem 10 is left out: its bound is not derived.
 tags:
 - loss-landscapes
 - mathematics

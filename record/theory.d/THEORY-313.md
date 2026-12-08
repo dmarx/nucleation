@@ -18,20 +18,19 @@ history:
   date: '2026-10-19'
   note: >-
     Narrowed and promoted, carrying out the promotion audit's decision for
-    THEORY-313 (batch 043, ADR-047 v2). The sandwich, the equality case
-    and the gap bound are re-derived in the dated note below, the gap
-    bound independently of the source's appendix B. The title now says the
-    bound is tight for every pair only for an orthonormal embedding (a
-    single pair can be tight with any kernel, as at p = q), and names the
-    kernel family and densities the O(σ²) is proved for. The request for a
-    confirmation beyond the torus moves to QUESTION-198.
+    THEORY-313 (batch 043). The sandwich, the equality case and the gap bound
+    are re-derived in the dated note below, the gap bound independently of the
+    source's appendix B. The title now says the bound is tight for every pair
+    only for an orthonormal embedding (a single pair can be tight with any
+    kernel, as at p = q), and names the kernel family and densities the O(σ²) is
+    proved for. The request for a confirmation beyond the torus moves to
+    QUESTION-198.
 - version: 3
   date: '2026-10-20'
   note: >-
-    The narrowing-loss sweep (batch 071, ADR-047 v4) filed
-    THEORY-811, Proposed, to carry what the narrowing dropped. This
-    entry's status, title and claims are unchanged; a dated note says what
-    moved.
+    The narrowing-loss sweep (batch 071) filed THEORY-811, Proposed, to carry
+    what the narrowing dropped. This entry's status, title and claims are
+    unchanged; a dated note says what moved.
 - version: 4
   date: '2026-11-11'
   note: >-

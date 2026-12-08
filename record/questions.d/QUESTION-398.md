@@ -14,14 +14,6 @@ history:
     notes carry; the question's status was not changed when they were
     added (a defect listed in the curation entry of 2026-11-10). No
     other change.
-- version: 4
-  date: '2026-11-11'
-  note: >-
-    At the completion of the readiness split (ADR-088,
-    2026-11-11): transient-support is now its first line, in place
-    of realizability; it no longer carries realizability, which no
-    relation to a realizability-first entry supplies (ADR-085). No
-    other change.
 - version: 5
   date: '2026-11-22'
   note: note

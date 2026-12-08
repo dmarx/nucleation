@@ -17,27 +17,25 @@ history:
 - version: 2
   date: '2026-10-30'
   note: >-
-    Narrowed and promoted to Active by the twenty-third status review, at
-    the status review's ruling (the owner delegated these rulings;
-    ADR-057), an interpretive ruling listed for the owner. Its premise,
-    THEORY-1109, is Active, and no objection is live. Narrowed first: by
-    NOTE-1239 and THEORY-1109 the split counts against one origin in
-    which an archaeal host took up a bacterium with a TCA cycle, a host
-    whose carbon metabolism was replaced by the symbiont's, so the
-    universal clause was too wide (ADR-047 kind 3; dated note below).
-    The old title: "The split of the last eukaryotic common ancestor's
+    Narrowed and promoted to Active by the twenty-third status review, at the
+    status review's ruling (the owner delegated these rulings; ADR-057), an
+    interpretive ruling listed for the owner. Its premise, THEORY-1109, is
+    Active, and no objection is live. Narrowed first: by NOTE-1239 and
+    THEORY-1109 the split counts against one origin in which an archaeal host
+    took up a bacterium with a TCA cycle, a host whose carbon metabolism was
+    replaced by the symbiont's, so the universal clause was too wide (dated note
+    below). The old title: "The split of the last eukaryotic common ancestor's
     central carbon metabolism, archaeal enzymes in the cytosol and
     alphaproteobacterial ones in the mitochondrion, does not single out
-    syntrophy: any origin in which an archaeal host took up a bacterium
-    with a TCA cycle predicts it, including those where the host was
-    already complex and engulfed the bacterium". The defeat condition is
-    fitted to the narrowed scope. The old condition: "A model of an
-    archaeal host and a bacterial endosymbiont, other than syntrophy,
-    that predicts a different split of carbon metabolism by origin and
-    compartment, so that the observed split discriminates between them."
-    Nothing in the record meets the new one: Kay et al. (NOTE-1234) and
-    Imachi et al. (NOTE-1238) offer no non-syntrophic model with a
-    different split.
+    syntrophy: any origin in which an archaeal host took up a bacterium with a
+    TCA cycle predicts it, including those where the host was already complex
+    and engulfed the bacterium". The defeat condition is fitted to the narrowed
+    scope. The old condition: "A model of an archaeal host and a bacterial
+    endosymbiont, other than syntrophy, that predicts a different split of
+    carbon metabolism by origin and compartment, so that the observed split
+    discriminates between them." Nothing in the record meets the new one: Kay et
+    al. (NOTE-1234) and Imachi et al. (NOTE-1238) offer no non-syntrophic model
+    with a different split.
 role: thesis
 warrant: interpretive
 defeated_if: >-

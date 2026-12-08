@@ -18,19 +18,18 @@ history:
 - version: 2
   date: '2026-10-19'
   note: >-
-    Narrowed and promoted to Active at the owner's direction, carrying out
-    the promotion audit's decision
-    (record/promotion-audit/decisions/THEORY-369.yaml, batch 016, ADR-047).
-    The promote_when asked for a proof, using each query's own
-    nearest-neighbour distance, that the expected fraction of convex
-    clusters an optimal search reads tends to one as dimension grows at
-    fixed N. The proof is written out under "The asymptotic statement,
-    proved" and in the decision file, and under ADR-047 v2 (the owner's
-    rule of 2026-10-19) it meets the condition. The title now states the
-    two hypotheses the proof needs: a fixed number of points, and clusters
-    of at least two points. The finite-dimensional crossover figures stay
-    estimates and measurements, as before. promote_when is removed, and the
-    mathematics tag is added.
+    Narrowed and promoted to Active at the owner's direction, carrying out the
+    promotion audit's decision
+    (record/promotion-audit/decisions/THEORY-369.yaml, batch 016). The
+    promote_when asked for a proof, using each query's own nearest-neighbour
+    distance, that the expected fraction of convex clusters an optimal search
+    reads tends to one as dimension grows at fixed N. The proof is written out
+    under "The asymptotic statement, proved" and in the decision file, and (the
+    owner's rule of 2026-10-19) it meets the condition. The title now states the
+    two hypotheses the proof needs: a fixed number of points, and clusters of at
+    least two points. The finite-dimensional crossover figures stay estimates
+    and measurements, as before. promote_when is removed, and the mathematics
+    tag is added.
 tags:
 - databases
 - information-retrieval

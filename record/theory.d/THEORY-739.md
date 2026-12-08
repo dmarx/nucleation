@@ -16,14 +16,13 @@ history:
 - version: 1
   date: '2026-10-19'
   note: >-
-    Split from THEORY-182 and filed Active at the owner's direction,
-    carrying out the promotion audit's decision for THEORY-182 (batch 024,
-    ADR-047). THEORY-182 joined this proved result to a derivation from
-    random initialisation that drops couplings, and to an empirical match
-    with word2vec. This THEORY holds the proved part, LIT-855's Theorem 1
-    and Proposition 2, which NOTE-660 followed step by step. It was
-    re-derived for the split, written out below (ADR-047 v2). THEORY-182
-    keeps the rest and extends this one.
+    Split from THEORY-182 and filed Active at the owner's direction, carrying
+    out the promotion audit's decision for THEORY-182 (batch 024). THEORY-182
+    joined this proved result to a derivation from random initialisation that
+    drops couplings, and to an empirical match with word2vec. This THEORY holds
+    the proved part, LIT-855's Theorem 1 and Proposition 2, which NOTE-660
+    followed step by step. It was re-derived for the split, written out below.
+    THEORY-182 keeps the rest and extends this one.
 - version: 2
   date: '2026-11-11'
   note: >-

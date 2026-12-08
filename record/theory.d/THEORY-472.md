@@ -30,16 +30,15 @@ history:
 - version: 3
   date: '2026-10-20'
   note: >-
-    The narrowing-loss sweep (batch 072, ADR-047 v4) filed THEORY-816,
-    Proposed, to carry what the narrowing dropped. This entry's status,
-    title and claims are unchanged; a dated note says what moved.
+    The narrowing-loss sweep (batch 072) filed THEORY-816, Proposed, to carry
+    what the narrowing dropped. This entry's status, title and claims are
+    unchanged; a dated note says what moved.
 - version: 4
   date: '2026-11-11'
   note: >-
-    bears_on QUESTION-167: the question was
-    "Filed when the promotion audit (batch 025, ADR-047 v3) narrowed and
-    promoted THEORY-472", so the reading is its premise (ADR-060).
-    Reading review of 2026-11-11, moved-condition sweep. No other
+    bears_on QUESTION-167: the question was "Filed when the promotion audit
+    (batch 025) narrowed and promoted THEORY-472", so the reading is its premise
+    (ADR-060). Reading review of 2026-11-11, moved-condition sweep. No other
     change.
 tags:
 - pragmatics
@@ -61,6 +60,7 @@ summary: >-
 bears_on:
 - QUESTION-167
 ---
+<!-- inactive-ok-file: ADR-047 — Superseded; the rule a history item says this entry was promoted or narrowed under, cited as history -->
 <!-- inactive-ok-file: THEORY-816 — Proposed; the wider claim this entry's narrowing dropped, filed beside it and cited as open -->
 
 # THEORY-472: Size principle follows from informative speech

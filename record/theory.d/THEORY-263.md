@@ -14,13 +14,10 @@ history:
 - version: 2
   date: '2026-10-19'
   note: >-
-    Promoted at the owner's direction, carrying out the promotion audit's
-    decision for THEORY-263 (batch 036, ADR-047 v2). The title is
-    unchanged. The promote_when asked for a check that the information-density rate gives the bound at zero distortion, which the paper
-    proves only for finite alphabets; the dated note below re-derives that
-    clause in any measurable space, by the disintegrated change of
-    measure. NOTE-806 followed Theorem 1's proof step by step. The
-    promote_when's request for a second source deriving the bound from a
+    Promoted at the owner's direction, carrying out the promotion audit's decision for THEORY-263 (batch 036). The title is unchanged.
+    The promote_when asked for a check that the information-density rate gives the bound at zero distortion, which the paper proves
+    only for finite alphabets; the dated note below re-derives that clause in any measurable space, by the disintegrated change of
+    measure. NOTE-806 followed Theorem 1's proof step by step. The promote_when's request for a second source deriving the bound from a
     variable-rate covering outside finite alphabets moves to QUESTION-174.
 - version: 3
   date: '2026-11-11'

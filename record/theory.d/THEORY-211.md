@@ -20,23 +20,21 @@ history:
   date: '2026-10-19'
   note: >-
     Narrowed and promoted from Proposed to Active at the owner's direction,
-    carrying out the promotion audit's decision for THEORY-211 (batch 027,
-    ADR-047). The title now names the model the law of balance is proved in,
-    the SDE model of SGD with parameter-dependent noise, and the condition that
-    both groups carry noise. NOTE-714 did not check the paper's proofs; the
-    law, the restoring drift along the orbit and the contrasts with gradient
-    flow and isotropic noise are re-derived in the note of 2026-10-19 below
-    (ADR-047 v2). The promote_when asked for the law measured in a deep
-    network on real data, which the body disclaims. It moves, unchanged, to
-    QUESTION-164.
+    carrying out the promotion audit's decision for THEORY-211 (batch 027). The
+    title now names the model the law of balance is proved in, the SDE model of
+    SGD with parameter-dependent noise, and the condition that both groups carry
+    noise. NOTE-714 did not check the paper's proofs; the law, the restoring
+    drift along the orbit and the contrasts with gradient flow and isotropic
+    noise are re-derived in the note of 2026-10-19 below. The promote_when asked
+    for the law measured in a deep network on real data, which the body
+    disclaims. It moves, unchanged, to QUESTION-164.
 - version: 3
   date: '2026-10-20'
   note: >-
-    The narrowing-loss sweep (batch 066, ADR-047 v4) filed
-    THEORY-790 as a Proposed THEORY that extends this one, to carry
-    what the narrowing dropped: the law of balance in deep networks
-    trained on real data, which the authors present as general. This
-    entry's status and title are unchanged.
+    The narrowing-loss sweep (batch 066) filed THEORY-790 as a Proposed THEORY
+    that extends this one, to carry what the narrowing dropped: the law of
+    balance in deep networks trained on real data, which the authors present as
+    general. This entry's status and title are unchanged.
 - version: 4
   date: '2026-11-11'
   note: >-

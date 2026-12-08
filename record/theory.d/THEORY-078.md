@@ -29,14 +29,13 @@ history:
   date: '2026-10-19'
   note: >-
     Carrying out the promotion audit's decision
-    (record/promotion-audit/decisions/THEORY-078.yaml, batch 017, ADR-047).
-    The exact algebra of LIT-619 (the four-term decomposition, the rank and
-    Gram-matrix statement for the class-centre term, and the eigenvalue
-    inequalities) is filed apart as THEORY-731, Active, with its
-    derivation written out (ADR-047 v2). This THEORY extends it and keeps
-    the measured attribution. Its promote_when already concerned only the
-    attribution and is unchanged. The claim is unchanged, and the status
-    stays Proposed.
+    (record/promotion-audit/decisions/THEORY-078.yaml, batch 017). The exact
+    algebra of LIT-619 (the four-term decomposition, the rank and Gram-matrix
+    statement for the class-centre term, and the eigenvalue inequalities) is
+    filed apart as THEORY-731, Active, with its derivation written out. This
+    THEORY extends it and keeps the measured attribution. Its promote_when
+    already concerned only the attribution and is unchanged. The claim is
+    unchanged, and the status stays Proposed.
 tags:
 - information-geometry
 - representation-learning

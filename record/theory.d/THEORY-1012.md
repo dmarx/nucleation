@@ -18,12 +18,11 @@ history:
 - version: 1
   date: '2026-10-26'
   note: >-
-    Filed Active from NOTE-1184. Proposition 1 and the bound (4) are
-    the paper's, re-derived below. That the condition admits only
-    positive dependence is drawn from the condition and from the paper's
-    own future-work list; the argument, including the exclusion the DP-IBP
-    produces, is set out below. That meets the
-    condition for Active under ADR-047 v2.
+    Filed Active from NOTE-1184. Proposition 1 and the bound (4) are the
+    paper's, re-derived below. That the condition admits only positive
+    dependence is drawn from the condition and from the paper's own future-work
+    list; the argument, including the exclusion the DP-IBP produces, is set out
+    below. That meets the condition for Active.
 - version: 2
   date: '2026-11-11'
   note: >-

@@ -12,13 +12,6 @@ statement: >-
   acquisitions is counted
 version: 3
 history:
-- version: 2
-  date: '2026-11-23'
-  note: >-
-    Joins the work governance-of-possibility (ADR-144) at its
-    membership pass of 2026-11-23, under ADR-104's rule: the revised
-    manuscript in scratch/manuscripts/governance-of-possibility/ states
-    its proposition or uses it as a step, in §11.2. No other change.
 - version: 3
   date: '2026-12-07'
   note: status

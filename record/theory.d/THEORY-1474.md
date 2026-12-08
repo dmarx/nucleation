@@ -17,26 +17,23 @@ history:
 - version: 2
   date: '2026-11-06'
   note: >-
-    Narrowed and promoted at the status review's ruling (the owner
-    delegated these rulings), under ADR-065: NOTE-1679 reads the
-    article in full, and the Marshall Plan case and the kula remedy
-    are Dillon's as the authors report them, so the title now
-    attributes them to him (ADR-047 kind 3). The old title read:
-    'Heins, Unrau and Avram, following Mauss and Dillon, hold that a
-    gift carries no legal guarantee of return yet obliges one, so that
-    an international gift its recipient cannot repay, as with the
-    Marshall Plan in France, leaves the recipient inferior and the
-    relation resentful, and that circular (kula-like) reciprocity that
-    lets the recipient give back is the better design for aid between
-    nations'. Whether the thesis is true moves to THEORY-1550,
-    which extends this entry and keeps the old condition word for
-    word: 'A study of aid relations between nations or societies, read
-    in full, showing that recipients unable to reciprocate report or
-    display lowered standing toward the donor, or resentment, more
-    than comparable recipients who could reciprocate; and showing that
-    aid arranged so the recipient can give back, in kind or onward,
-    reduces that effect. A further restatement of Mauss's argument, or
-    another single case, does not settle it.'
+    Narrowed and promoted at the status review's ruling (the owner delegated
+    these rulings), under ADR-065: NOTE-1679 reads the article in full, and the
+    Marshall Plan case and the kula remedy are Dillon's as the authors report
+    them, so the title now attributes them to him. The old title read: 'Heins,
+    Unrau and Avram, following Mauss and Dillon, hold that a gift carries no
+    legal guarantee of return yet obliges one, so that an international gift its
+    recipient cannot repay, as with the Marshall Plan in France, leaves the
+    recipient inferior and the relation resentful, and that circular (kula-like)
+    reciprocity that lets the recipient give back is the better design for aid
+    between nations'. Whether the thesis is true moves to THEORY-1550, which
+    extends this entry and keeps the old condition word for word: 'A study of
+    aid relations between nations or societies, read in full, showing that
+    recipients unable to reciprocate report or display lowered standing toward
+    the donor, or resentment, more than comparable recipients who could
+    reciprocate; and showing that aid arranged so the recipient can give back,
+    in kind or onward, reduces that effect. A further restatement of Mauss's
+    argument, or another single case, does not settle it.'
 - version: 3
   date: '2026-11-11'
   note: >-

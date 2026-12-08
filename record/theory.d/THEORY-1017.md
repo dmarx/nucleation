@@ -18,12 +18,11 @@ history:
 - version: 1
   date: '2026-10-26'
   note: >-
-    Filed Active from NOTE-1181. One case study, read in full (the
-    section Planning in Poems with its four subsections); the title claims
-    no more than it measured, with the authors' "about half" kept as their
-    count, and nothing in the record contradicts it (ADR-047 v3). The
-    article's general statement that the model plans its outputs is the
-    Proposed THEORY-982.
+    Filed Active from NOTE-1181. One case study, read in full (the section
+    Planning in Poems with its four subsections); the title claims no more than
+    it measured, with the authors' "about half" kept as their count, and nothing
+    in the record contradicts it. The article's general statement that the model
+    plans its outputs is the Proposed THEORY-982.
 tags:
 - representation-learning
 - cognition

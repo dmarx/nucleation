@@ -18,12 +18,12 @@ history:
 - version: 1
   date: '2026-10-20'
   note: >-
-    Split from THEORY-209 by the promotion audit (batch 062, ADR-040 and
-    ADR-047 v2), on the pattern of THEORY-770's split from THEORY-673.
-    THEORY-209 bundled Kunin et al.'s exact linear-regression result with
-    the claim that converged deep networks are in that state. This THEORY
-    holds the model result, re-derived in the review; THEORY-209 keeps the
-    deep-network claim and its promote_when, and extends this one.
+    Split from THEORY-209 by the promotion audit (batch 062, ADR-040), on the
+    pattern of THEORY-770's split from THEORY-673. THEORY-209 bundled Kunin et
+    al.'s exact linear-regression result with the claim that converged deep
+    networks are in that state. This THEORY holds the model result, re-derived
+    in the review; THEORY-209 keeps the deep-network claim and its promote_when,
+    and extends this one.
 - version: 2
   date: '2026-11-11'
   note: >-

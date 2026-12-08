@@ -15,19 +15,18 @@ history:
 - version: 2
   date: '2026-11-06'
   note: >-
-    Promoted at the status review of 2026-11-06, at the status review's
-    ruling (the owner delegated these rulings), under ADR-065 §2. The title
-    reports what Marsden and Zwart propose, NOTE-1602 read the paper in
-    full, and nothing in the record contradicts the report. The old
-    promote_when: "A reading that checks the proofs (in the paper or a full
-    version) confirms that the paper defines resource conversions as
-    categories and profunctors enriched in a commutative quantale, with the
-    Lawvere, interval and multiplicative quantales as examples, and that
-    every endomorphism generates a free internal monad by
-    reflexive–transitive closure (Proposition 37, Corollary 38)." Its
-    definitional part is met by NOTE-1602. The truth of the closure result,
-    which the paper asserts, moves with the condition word for word to
-    THEORY-1527, which extends this entry (ADR-047 kind 1, ADR-065 §3).
+    Promoted at the status review of 2026-11-06, at the status review's ruling
+    (the owner delegated these rulings), under ADR-065 §2. The title reports
+    what Marsden and Zwart propose, NOTE-1602 read the paper in full, and
+    nothing in the record contradicts the report. The old promote_when: "A
+    reading that checks the proofs (in the paper or a full version) confirms
+    that the paper defines resource conversions as categories and profunctors
+    enriched in a commutative quantale, with the Lawvere, interval and
+    multiplicative quantales as examples, and that every endomorphism generates
+    a free internal monad by reflexive–transitive closure (Proposition 37,
+    Corollary 38)." Its definitional part is met by NOTE-1602. The truth of the
+    closure result, which the paper asserts, moves with the condition word for
+    word to THEORY-1527, which extends this entry (ADR-065 §3).
 tags:
 - mathematics
 - operations-research

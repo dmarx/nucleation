@@ -14,15 +14,14 @@ history:
 - version: 2
   date: '2026-10-19'
   note: >-
-    Narrowed and promoted at the owner's direction, carrying out the
-    promotion audit's decision for THEORY-321 (batch 036, ADR-047 v2).
-    Lemma 1 and Proposition 2 were re-derived for a strongly connected
-    society, in the dated note below. The title now says strongly
-    connected: the source's statement allows several closed groups, and
-    the audit's sketch suggests a vanishing largest weight may not then
-    suffice, which was not checked against the paper. The former
-    promote_when, a case outside the model, moves to QUESTION-184
-    with that check.
+    Narrowed and promoted at the owner's direction, carrying out the promotion
+    audit's decision for THEORY-321 (batch 036). Lemma 1 and Proposition 2 were
+    re-derived for a strongly connected society, in the dated note below. The
+    title now says strongly connected: the source's statement allows several
+    closed groups, and the audit's sketch suggests a vanishing largest weight
+    may not then suffice, which was not checked against the paper. The former
+    promote_when, a case outside the model, moves to QUESTION-184 with that
+    check.
 - version: 4
   date: '2026-10-25'
   note: >-

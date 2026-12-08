@@ -19,10 +19,9 @@ history:
 - version: 1
   date: '2026-10-21'
   note: >-
-    Filed Active from NOTE-1045. The definition is the paper's
-    Definition 3.2; the results are its Propositions 3.3, 5.1 and 5.2 and
-    Example 5.3, re-derived below step by step, which meets the condition
-    for Active under ADR-047 v2.
+    Filed Active from NOTE-1045. The definition is the paper's Definition 3.2;
+    the results are its Propositions 3.3, 5.1 and 5.2 and Example 5.3,
+    re-derived below step by step, which meets the condition for Active.
 tags:
 - causality
 date: '2026-10-21'
