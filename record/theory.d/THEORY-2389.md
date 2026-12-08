@@ -41,6 +41,8 @@ summary: >-
   the owner's call.
 ---
 
+<!-- inactive-ok-file: LIT-3371 THEORY-2418 — Unfetched or Proposed; the work this account is drawn from and the reading of its neighbour -->
+
 # THEORY-2389: Alignment is the fair treatment of the claims of those a system affects, not fidelity to one party
 
 Iason Gabriel and Geoff Keeling, "A matter of principle? AI alignment as the
@@ -88,3 +90,16 @@ the paper's argument, not its detail; which fair procedure it adopts, and
 how far it specifies one, is less sure than the thesis. Contractualist
 accounts of this kind face the familiar objection that the procedure's
 design decides much of the result.
+
+## Note of 2026-12-08: the work was not fetched; its promote_when is unmet
+
+LEAD-343 tried the work on 2026-12-08: the publisher's open-access PDF, the
+only lawful copy found, answered with a bot challenge, and LIT-3371 is now
+Unfetched. This account stays unconfirmed, and CLAIM-1630's third strand,
+which it grounds, keeps its Proposed standing. Gabriel (2020, LIT-3368,
+NOTE-tmpxr1um), read in the same run, confirms the earlier step of the same
+argument (THEORY-2418): that alignment needs principles chosen by a fair
+process, "political not metaphysical" (§5). It does not carry the claims
+account, nor reach the organization in which a model acts: that paper's
+legitimacy question is asked of AI in general. A human reader can likely
+open the publisher's copy.
