@@ -119,6 +119,10 @@ From here on, a stop at any moment must lose at most the step in hand.
   - a finding or an argument: a CLAIM (Proposed, a role, a warrant of
     demonstrated, empirical or interpretive, and `defeated_if` for a
     thesis);
+  - a reading: a NOTE and a Proposed THEORY, as read-and-file steps 8
+    and 9 say. A THEORY with `warrant: empirical` must carry
+    `defeated_if`, or lint fails the pull request (luria.yaml,
+    schemes.THEORY; shown by LEAD-047's run);
   - a distinction: a TERM;
   - a load-bearing support judgement: an ARG, whose title names the route
     first (ADR-136).
