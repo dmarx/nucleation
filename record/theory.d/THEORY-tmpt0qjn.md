@@ -19,23 +19,23 @@ source:
 corroborates:
 - CLAIM-446
 summary: >-
-  Pittig & Wong (2021), LIT-3075, read from the preprint in
-  NOTE-tmpq1qj8. Incentive and instruction stop avoidance with threat
+  Pittig & Wong (2021), [LIT-3075](../literature.d/LIT-3075.md), read from the preprint in
+  [NOTE-tmpq1qj8](../notes.d/NOTE-tmpq1qj8.md). Incentive and instruction stop avoidance with threat
   expectancy still high ("fear-opposite actions"); the approach then
   extinguishes expectancy and prevents its return when avoidance is
   removed, while avoidance left alone protects it. Proposed until the
   published text or a replication is checked. The corroborates edge to
-  CLAIM-446 is for its identifiability and evidence-access steps only
-  (ARG-tmpxapk4).
+  [CLAIM-446](../claims.d/CLAIM-446.md) is for its identifiability and evidence-access steps only
+  ([ARG-tmpxapk4](../arguments.d/ARG-tmpxapk4.md)).
 ---
-<!-- inactive-ok-file: NOTE-tmpq1qj8 ARG-tmpxapk4 — new; this reading's note and support judgement -->
+<!-- inactive-ok-file: ARG-tmpxapk4 — new; this reading's note and support judgement -->
 
 # THEORY-tmpt0qjn: Incentives and an instruction to test one's expectancy end avoidance before fear falls, and the approach that follows extinguishes it
 
 ## Source
 
-Pittig & Wong (2021), LIT-3075, read in its PsyArXiv preprint in
-NOTE-tmpq1qj8.
+Pittig & Wong (2021), [LIT-3075](../literature.d/LIT-3075.md), read in its PsyArXiv preprint in
+[NOTE-tmpq1qj8](../notes.d/NOTE-tmpq1qj8.md).
 
 ## The account
 
@@ -62,8 +62,8 @@ motivation after incentives rests on one post-task rating.
 
 ## Standing in the record
 
-Filed by LEAD-047's readings of 2026-12-08. The closest of the search's
-designs to CLAIM-446's evidence-access correction: approach obtained
+Filed by [LEAD-047](../leads.d/LEAD-047.md)'s readings of 2026-12-08. The closest of the search's
+designs to [CLAIM-446](../claims.d/CLAIM-446.md)'s evidence-access correction: approach obtained
 with the represented threat unchanged, and the estimate then corrected by
 what approach reveals. It does not intervene on authority
-(ARG-tmpxapk4).
+([ARG-tmpxapk4](../arguments.d/ARG-tmpxapk4.md)).

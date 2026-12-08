@@ -29,7 +29,7 @@ summary: >-
   return when avoidance was removed, as it did after no intervention. The
   intervention changes what wins the choice, not the threat represented,
   and not, measurably, the defence's own weight. The reading is
-  THEORY-tmpt0qjn.
+  [THEORY-tmpt0qjn](../theory.d/THEORY-tmpt0qjn.md).
 ---
 <!-- inactive-ok-file: THEORY-tmpt0qjn ARG-tmpxapk4 — new; this reading and its support judgement -->
 
@@ -43,7 +43,7 @@ non-avoiding model) with no intervention, for their effect on avoidance
 and on conditioned fear, in one paradigm. Incentive and instruction
 produce "fear-opposite actions": approach while threat expectancy is
 still high, which then lets extinction happen. The reading is
-THEORY-tmpt0qjn.
+[THEORY-tmpt0qjn](../theory.d/THEORY-tmpt0qjn.md).
 
 ## Key results
 
@@ -104,10 +104,10 @@ inferred). Avoidance costs nothing except in the Incentive group.
 
 ## Connections
 
-Sridhar, Biagi & Wake (LIT-3076, NOTE-2299) adapt this instruction; their
+Sridhar, Biagi & Wake ([LIT-3076](../literature.d/LIT-3076.md), [NOTE-2299](NOTE-2299.md)) adapt this instruction; their
 account of this study (incentive and instruction reduce avoidance and
 then lower expectancy) is borne out by the text. The protection from
-extinction in the No-Intervention arm is the finding THEORY-901 holds
+extinction in the No-Intervention arm is the finding [THEORY-901](../theory.d/THEORY-901.md) holds
 from other studies.
 
 ## Bearing on the record
@@ -120,13 +120,13 @@ is unchanged ("as high as at the end of fear acquisition"). But neither
 route changes the defensive process's own weight: an incentive adds value
 to the other option, and an instruction adds a request. An expected-value
 agent with a fixed threat estimate would avoid less when paid not to.
-What the study does show is the other half of CLAIM-446's test, the
+What the study does show is the other half of [CLAIM-446](../claims.d/CLAIM-446.md)'s test, the
 evidence-access step, in people: behaviour moved by non-belief means
 first, then the threat estimate corrected by the evidence approach
 admitted, and no return of fear; without intervention, avoidance
 protected the estimate.
 
-- **CLAIM-446, evidence for the identifiability and evidence-access
+- **[CLAIM-446](../claims.d/CLAIM-446.md), evidence for the identifiability and evidence-access
   steps.** Avoidance kept the threat estimate from being revised
   (No-Intervention), and getting approach by means that leave the
   estimate unchanged let the absence of harm revise it. That is the
@@ -134,12 +134,12 @@ protected the estimate.
   avoidance and its decisive case's "manipulation restoring independent
   evidence", but restored by changing the payoff or by request, not by
   changing which process governs. Item 6 fits "the regime can outlast a
-  corrected belief" without testing why. The judgement is ARG-tmpxapk4;
-  `corroborates` written on THEORY-tmpt0qjn for that much only.
-- **CLAIM-445, background.** The individual-level instance of a
+  corrected belief" without testing why. The judgement is [ARG-tmpxapk4](../arguments.d/ARG-tmpxapk4.md);
+  `corroborates` written on [THEORY-tmpt0qjn](../theory.d/THEORY-tmpt0qjn.md) for that much only.
+- **[CLAIM-445](../claims.d/CLAIM-445.md), background.** The individual-level instance of a
   protective regime whose operation withholds the evidence of its
   necessity; no intervention on authority. No edge.
-- **QUESTION-325, background.** Avoidance falls with expectancy high
+- **[QUESTION-325](../questions.d/QUESTION-325.md), background.** Avoidance falls with expectancy high
   under an incentive, which an inflated-threat-value account handles by
   changing the competing value; uncertainty and beliefs about one's own
   future avoidance were not measured. No edge.

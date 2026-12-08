@@ -24,29 +24,29 @@ date: '2026-12-08'
 line:
 - will-organization
 summary: >-
-  A support judgement made when Pittig & Wong (2021), LIT-3075, was read
-  for LEAD-047 (NOTE-tmpq1qj8). The reading supports two steps of
-  CLAIM-446, that avoidance keeps the threat estimate from being revised
+  A support judgement made when Pittig & Wong (2021), [LIT-3075](../literature.d/LIT-3075.md), was read
+  for [LEAD-047](../leads.d/LEAD-047.md) ([NOTE-tmpq1qj8](../notes.d/NOTE-tmpq1qj8.md)). The reading supports two steps of
+  [CLAIM-446](../claims.d/CLAIM-446.md), that avoidance keeps the threat estimate from being revised
   and that approach, however obtained, lets it be; the corroborates edge
-  from THEORY-tmpt0qjn is for that much only. It does not touch the
+  from [THEORY-tmpt0qjn](../theory.d/THEORY-tmpt0qjn.md) is for that much only. It does not touch the
   claim's distinctive variable, authority, since an incentive and a
   request leave the defence's weight where it was. The wording is the
   assistant's (Claude, in this session); adopting it is the owner's call.
 status_note: >-
   Proposed: read from the preprint, and the identifiability step it
-  supports is already held from other studies (THEORY-901); whether this
+  supports is already held from other studies ([THEORY-901](../theory.d/THEORY-901.md)); whether this
   partial ground should stand as support is the owner's call.
 ---
-<!-- inactive-ok-file: THEORY-tmpt0qjn NOTE-tmpq1qj8 — new; the reading the inference is from, and its note -->
+<!-- inactive-ok-file: THEORY-tmpt0qjn — new; the reading the inference is from, and its note -->
 
 # ARG-tmpxapk4: Pittig and Wong's incentive and instruction arms, as evidence, show avoidance given up with threat expectancy unchanged and then corrected by the evidence approach admits, but not a change in the defence's authority
 
 ## The inference
 
-CLAIM-446 holds that under avoidance the danger and safety hypotheses
+[CLAIM-446](../claims.d/CLAIM-446.md) holds that under avoidance the danger and safety hypotheses
 predict the same observation, so safe episodes do not correct the threat
 estimate, and that a trained defence becomes revisable when independent
-evidence is restored. THEORY-tmpt0qjn reads Pittig and Wong: with shocks
+evidence is restored. [THEORY-tmpt0qjn](../theory.d/THEORY-tmpt0qjn.md) reads Pittig and Wong: with shocks
 withdrawn, the no-intervention group went on avoiding and its expectancy
 rose when the button was removed; in the incentive and instruction
 groups "non-avoidance was performed despite high levels of conditioned
@@ -64,7 +64,7 @@ first changing the estimate let the absent shock revise it.
   the approaching groups. It did.
 - **Does it tell the hypothesis apart from its rivals?** Not for the
   claim's distinctive part. Protection from extinction is predicted by
-  belief-maintained accounts as well (THEORY-901 holds it already), and
+  belief-maintained accounts as well ([THEORY-901](../theory.d/THEORY-901.md) holds it already), and
   an expected-value agent whose threat estimate and its weight are both
   fixed gives up avoidance when paid to, or when asked. The design varies
   the competing value and adds a request; it does not vary the

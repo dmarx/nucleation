@@ -19,23 +19,23 @@ source:
 corroborates:
 - CLAIM-446
 summary: >-
-  Korn et al. (2017), LIT-3078, read in NOTE-tmp7aw1i. In a human
+  Korn et al. (2017), [LIT-3078](../literature.d/LIT-3078.md), read in [NOTE-tmp7aw1i](../notes.d/NOTE-tmp7aw1i.md). In a human
   approach-avoidance conflict game, lorazepam (randomized, double-blind)
   and congenital bilateral amygdala lesions (two patients) reduced the
   growth of caution as tokens at stake accumulated; lorazepam left the
   post-task rated predator probabilities unchanged. Proposed until
-  replicated. The corroborates edge to CLAIM-446 is for its dissociation
+  replicated. The corroborates edge to [CLAIM-446](../claims.d/CLAIM-446.md) is for its dissociation
   of defensive policy from threat-probability belief only
-  (ARG-tmpielt5).
+  ([ARG-tmpielt5](../arguments.d/ARG-tmpielt5.md)).
 ---
-<!-- inactive-ok-file: NOTE-tmp7aw1i ARG-tmpielt5 — new; this reading's note and support judgement -->
+<!-- inactive-ok-file: ARG-tmpielt5 — new; this reading's note and support judgement -->
 
 # THEORY-tmpkmqfx: Lorazepam and amygdala lesions reduce loss-adaptive caution in a human approach-avoidance conflict task
 
 ## Source
 
-Korn, Vunder, Miró, Fuentemilla, Hurlemann & Bach (2017), LIT-3078, read
-in NOTE-tmp7aw1i.
+Korn, Vunder, Miró, Fuentemilla, Hurlemann & Bach (2017), [LIT-3078](../literature.d/LIT-3078.md), read
+in [NOTE-tmp7aw1i](../notes.d/NOTE-tmp7aw1i.md).
 
 ## The account
 
@@ -66,7 +66,7 @@ schedule runs whatever the player does.
 
 ## Standing in the record
 
-Filed by LEAD-047's readings of 2026-12-08: the nearest design found so
+Filed by [LEAD-047](../leads.d/LEAD-047.md)'s readings of 2026-12-08: the nearest design found so
 far to a manipulation of defence with the represented threat probability
 measured and unchanged. It corroborates the dissociation premise of
-CLAIM-446 and nothing of its evidence-access part (ARG-tmpielt5).
+[CLAIM-446](../claims.d/CLAIM-446.md) and nothing of its evidence-access part ([ARG-tmpielt5](../arguments.d/ARG-tmpielt5.md)).

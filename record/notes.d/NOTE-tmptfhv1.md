@@ -27,7 +27,7 @@ summary: >-
   prevented and fell over extinction, but extinction "was not complete",
   and the authors offer residual fear as one explanation of the return. No
   intervention on authority; the belief is only partly corrected. The
-  reading is THEORY-tmp4kk3w.
+  reading is [THEORY-tmp4kk3w](../theory.d/THEORY-tmp4kk3w.md).
 ---
 <!-- inactive-ok-file: THEORY-tmp4kk3w ARG-tmpfm1ej — new; this reading and its support judgement -->
 
@@ -40,7 +40,7 @@ form of exposure with response prevention), and the first human test of
 whether extinguishing fear removes low-cost avoidance. It does not:
 "post-extinction availability of the button caused a significant return
 of avoidant button-clicks" (abstract, p. 1). The reading is
-THEORY-tmp4kk3w.
+[THEORY-tmp4kk3w](../theory.d/THEORY-tmp4kk3w.md).
 
 ## Key results
 
@@ -101,20 +101,20 @@ authority, and the represented threat is not held fixed: it is measured
 trial by trial, but only partly corrected, and while the button is
 available the rating is conditional on having used it.
 
-- **CLAIM-446, less than it was cited for.** LEAD-047's note of
-  2026-11-22 and CLAIM-446's note of that date cite this study for
+- **[CLAIM-446](../claims.d/CLAIM-446.md), less than it was cited for.** [LEAD-047](../leads.d/LEAD-047.md)'s note of
+  2026-11-22 and [CLAIM-446](../claims.d/CLAIM-446.md)'s note of that date cite this study for
   avoidance outlasting a corrected belief. The text supports avoidance
   outlasting a *reduced* belief, after extinction that "was not complete",
   with residual fear an explanation the authors themselves give. The
   ratings' rise and fall with the button's availability fits the claim's
   remark that available avoidance "may itself read as a danger cue", and
   the authors' "avoidance availability signals both safety and threat".
-  The judgement is ARG-tmpfm1ej (Rejected); no edge written.
-- **CLAIM-445, background.** A protective response that returns when it
+  The judgement is [ARG-tmpfm1ej](../arguments.d/ARG-tmpfm1ej.md) (Rejected); no edge written.
+- **[CLAIM-445](../claims.d/CLAIM-445.md), background.** A protective response that returns when it
   is again possible, after its threat has been mostly but not wholly
   extinguished; nothing on the regime shaping its own evidence beyond the
   protection from extinction already held. No edge.
-- **QUESTION-325, background.** Residual fear and context-specific
+- **[QUESTION-325](../questions.d/QUESTION-325.md), background.** Residual fear and context-specific
   extinction are belief-side accounts of the return; uncertainty and
   beliefs about future avoidance were not measured. No edge.
 

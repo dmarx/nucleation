@@ -15,20 +15,20 @@ date: '2026-12-08'
 source:
 - LIT-3074
 summary: >-
-  Vervliet & Indekeu (2015), LIT-3074, read in NOTE-tmptfhv1. In two
+  Vervliet & Indekeu (2015), [LIT-3074](../literature.d/LIT-3074.md), read in [NOTE-tmptfhv1](../notes.d/NOTE-tmptfhv1.md). In two
   small experiments, costless avoidance of a danger cue returned when the
   button came back after extinction with response prevention, less when
   prevention had been by instruction than by removing the button.
   Extinction was incomplete, so the return is not shown to outlast a
   corrected belief. Proposed until replicated.
 ---
-<!-- inactive-ok-file: NOTE-tmptfhv1 ARG-tmpfm1ej — new or Rejected; this reading's note and support judgement -->
+<!-- inactive-ok-file: ARG-tmpfm1ej — new or Rejected; this reading's note and support judgement -->
 
 # THEORY-tmp4kk3w: Low-cost avoidance returns when it becomes available again after extinction with response prevention
 
 ## Source
 
-Vervliet & Indekeu (2015), LIT-3074, read in NOTE-tmptfhv1.
+Vervliet & Indekeu (2015), [LIT-3074](../literature.d/LIT-3074.md), read in [NOTE-tmptfhv1](../notes.d/NOTE-tmptfhv1.md).
 
 ## The account
 
@@ -55,6 +55,6 @@ Samples of 20.
 
 ## Standing in the record
 
-Filed by LEAD-047's readings of 2026-12-08. Cited before it was read, in
-LEAD-047's and CLAIM-446's notes of 2026-11-22, for avoidance outlasting a
-corrected belief; it shows less (ARG-tmpfm1ej).
+Filed by [LEAD-047](../leads.d/LEAD-047.md)'s readings of 2026-12-08. Cited before it was read, in
+[LEAD-047](../leads.d/LEAD-047.md)'s and [CLAIM-446](../claims.d/CLAIM-446.md)'s notes of 2026-11-22, for avoidance outlasting a
+corrected belief; it shows less ([ARG-tmpfm1ej](../arguments.d/ARG-tmpfm1ej.md)).

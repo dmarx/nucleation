@@ -29,7 +29,7 @@ summary: >-
   the result in place. So defensive caution moved while the rated threat
   probability did not; the represented cost of capture, salience and
   anxious affect were not measured. The reading is
-  THEORY-tmpkmqfx.
+  [THEORY-tmpkmqfx](../theory.d/THEORY-tmpkmqfx.md).
 ---
 <!-- inactive-ok-file: THEORY-tmpkmqfx ARG-tmpielt5 — new; this reading and its support judgement -->
 
@@ -41,7 +41,7 @@ The first test of a benzodiazepine, and of human amygdala lesions, on a
 human approach-avoidance conflict game built as an analogue of rodent
 conflict tests. Lorazepam and amygdala lesions both reduced "loss
 adaptation", the increase in caution as the tokens one could lose
-accumulate within an epoch. The reading is THEORY-tmpkmqfx.
+accumulate within an epoch. The reading is [THEORY-tmpkmqfx](../theory.d/THEORY-tmpkmqfx.md).
 
 ## Key results
 
@@ -107,15 +107,15 @@ The lead's question, plainly: **partly.** The study manipulates the
 defensive response (a drug, a lesion) with the objective threat fixed by
 design, and it measures the represented threat probability, once, after
 the game, finding it unchanged by lorazepam while caution falls. That is
-more than Vestring et al. (NOTE-2300) give in the same task. It does
+more than Vestring et al. ([NOTE-2300](NOTE-2300.md)) give in the same task. It does
 not measure the represented cost of capture, so a lower subjective value
 of losing the tokens (an inflated-threat-value account at the level of
 cost, not probability) is not excluded; nor salience or anxious affect,
-which CLAIM-446 counts as separate quantities. And lorazepam is not
+which [CLAIM-446](../claims.d/CLAIM-446.md) counts as separate quantities. And lorazepam is not
 an intervention on authority as such: it acts on whatever weights the
 defence, whichever of those it is.
 
-- **CLAIM-446, evidence for one premise.** The claim's "five quantities,
+- **[CLAIM-446](../claims.d/CLAIM-446.md), evidence for one premise.** The claim's "five quantities,
   not one" says threat belief and defensive authority dissociate. Here,
   between randomized groups, the defensive policy changes while rated
   threat probability does not. That supports the dissociation of policy
@@ -123,11 +123,11 @@ defence, whichever of those it is.
   rating). It carries nothing on the distinctive part, evidence access:
   the predator wakes or not on a preset schedule whatever the player
   does, so avoidance withholds no evidence and the identifiability step is
-  absent. The judgement is ARG-tmpielt5; `corroborates` written on
-  THEORY-tmpkmqfx for that much only.
-- **CLAIM-445 (via CLAIM-446), background.** No regime persists or
-  shifts its own evidence here; no bearing beyond CLAIM-446's.
-- **QUESTION-325, background.** The rival of an inflated threat value
+  absent. The judgement is [ARG-tmpielt5](../arguments.d/ARG-tmpielt5.md); `corroborates` written on
+  [THEORY-tmpkmqfx](../theory.d/THEORY-tmpkmqfx.md) for that much only.
+- **[CLAIM-445](../claims.d/CLAIM-445.md) (via [CLAIM-446](../claims.d/CLAIM-446.md)), background.** No regime persists or
+  shifts its own evidence here; no bearing beyond [CLAIM-446](../claims.d/CLAIM-446.md)'s.
+- **[QUESTION-325](../questions.d/QUESTION-325.md), background.** The rival of an inflated threat value
   is the one the probability ratings address, and only for probability;
   uncertainty and beliefs about one's own future avoidance were not
   measured. No edge.

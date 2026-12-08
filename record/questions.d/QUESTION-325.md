@@ -16,7 +16,6 @@ summary: >-
   [THEORY-285](../theory.d/THEORY-285.md)'s moved to [QUESTION-303](QUESTION-303.md). They are the two belief-maintained
   rivals [CLAIM-446](../claims.d/CLAIM-446.md)'s test must hold fixed.
 ---
-<!-- inactive-ok-file: NOTE-tmp7aw1i NOTE-tmpq1qj8 NOTE-tmptfhv1 — new; readings filed by the lead's run of 2026-12-08, cited in the note of that date -->
 
 # QUESTION-325: Is persistent avoidance in anxiety maintained by an inflated uncertainty estimate about the avoided states, as Brown, Price and Dombrovski propose, or by a pessimistic evaluation of one's own future avoidance, as Zorowitz, Momennejad and Daw propose, rather than by an inflated threat value?
 
@@ -80,11 +79,11 @@ down-weighting "uncertain threat cues", which is this question's
 uncertainty side in words, but uncertainty is not estimated, so the
 reading does not bear on which rival holds. No status changes.
 
-## Note of 2026-12-08: three of LEAD-047's nearest designs, read
+## Note of 2026-12-08: three of [LEAD-047](../leads.d/LEAD-047.md)'s nearest designs, read
 
-LEAD-047's readings of 2026-12-08 read Korn et al. (2017; LIT-3078,
-NOTE-tmp7aw1i), Pittig & Wong (2021; LIT-3075, NOTE-tmpq1qj8) and
-Vervliet & Indekeu (2015; LIT-3074, NOTE-tmptfhv1). None measures the
+[LEAD-047](../leads.d/LEAD-047.md)'s readings of 2026-12-08 read Korn et al. (2017; [LIT-3078](../literature.d/LIT-3078.md),
+[NOTE-tmp7aw1i](../notes.d/NOTE-tmp7aw1i.md)), Pittig & Wong (2021; [LIT-3075](../literature.d/LIT-3075.md), [NOTE-tmpq1qj8](../notes.d/NOTE-tmpq1qj8.md)) and
+Vervliet & Indekeu (2015; [LIT-3074](../literature.d/LIT-3074.md), [NOTE-tmptfhv1](../notes.d/NOTE-tmptfhv1.md)). None measures the
 uncertainty estimate about the avoided states or a belief about one's
 own future avoidance, so none bears on which of this question's two
 rivals holds. Each touches the third alternative, an inflated threat
