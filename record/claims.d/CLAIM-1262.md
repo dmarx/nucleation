@@ -1,6 +1,6 @@
 ---
 number: 1262
-status: Proposed
+status: Active
 status_note: >-
   On 2026-12-08: Its ground LIT-3216 is read (NOTE-tmpfkuhu). The
   chapter bears out the narrowed statement: an alert fires on a set
