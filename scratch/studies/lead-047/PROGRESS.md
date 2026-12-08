@@ -26,10 +26,14 @@
   CLAIM-446), ARG-tmpxapk4, LIT Active, dated note on CLAIM-446. Answer: no;
   incentive and instruction change what wins the choice with expectancy
   unchanged, not the defence's authority; evidence-access step shown.
+- LIT-3074 Vervliet & Indekeu 2015: read (Europe PMC fullTextXML; PMC OA PDF
+  for pages; corrigendum PMC7947886). NOTE-tmptfhv1, THEORY-tmp4kk3w (no
+  edge), ARG-tmpfm1ej Rejected (cited for avoidance outlasting a corrected
+  belief; extinction was incomplete), LIT Active, note on CLAIM-446. Answer: no.
 
 ## Next
 
-- LIT-3074 Vervliet & Indekeu 2015 (PMC4689807)
+- LIT-3073 Leissner, Benke & Melzig 2026
 
 ## Choices
 

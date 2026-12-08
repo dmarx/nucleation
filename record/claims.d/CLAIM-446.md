@@ -148,6 +148,7 @@ bears_on:
 - QUESTION-325
 - QUESTION-045
 ---
+<!-- inactive-ok-file: NOTE-tmptfhv1 THEORY-tmp4kk3w ARG-tmpfm1ej — new or Rejected; the reading of Vervliet and Indekeu filed by the lead's run of 2026-12-08, cited in the note of that date -->
 <!-- inactive-ok-file: NOTE-tmpq1qj8 THEORY-tmpt0qjn ARG-tmpxapk4 — new; the reading of Pittig and Wong filed by the lead's run of 2026-12-08, cited in the note of that date -->
 <!-- inactive-ok-file: NOTE-tmp7aw1i THEORY-tmpkmqfx ARG-tmpielt5 — new; the reading of Korn et al. filed by the lead's run of 2026-12-08, cited in the note of that date -->
 <!-- inactive-ok-file: THEORY-2242 — new; the reading cited in the note of 2026-11-22 (LEAD-032) -->
@@ -537,3 +538,21 @@ with a fixed estimate does the same. The instructed group's motivation to
 avoid, after its expectancy had been extinguished, did not differ from
 the no-intervention group's, which fits "the regime can outlast a
 corrected belief" on one post-task rating. No status change.
+
+## Note of 2026-12-08: Vervliet & Indekeu, "Low-Cost Avoidance Behaviors are Resistant to Fear Extinction in Humans", read
+
+LEAD-047's readings of 2026-12-08 read Vervliet & Indekeu (2015),
+LIT-3074, in NOTE-tmptfhv1 (THEORY-tmp4kk3w). The note of 2026-11-22
+above cited it, from the abstract, among works showing avoidance
+outlasting a corrected or low threat belief. The text shows less:
+costless avoidance of the danger cue returned when the button came back,
+but "extinction was not complete" (p. 6) in both experiments, and the
+authors allow that "the residual fear levels were responsible for the
+subsequent return of avoidance" (p. 11). So it is avoidance outlasting a
+reduced belief, which a belief-maintained account also predicts; the
+inference to this claim's "can outlast a corrected belief" is
+ARG-tmpfm1ej, Rejected. Danger ratings fell when the button returned and
+rose when it was removed again, which fits this claim's remark that
+available avoidance can itself read as a cue; the authors propose that
+"avoidance availability signals both safety and threat" (p. 10). No
+intervention on authority. No relation written; no status change.
