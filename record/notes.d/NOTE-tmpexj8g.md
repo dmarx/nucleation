@@ -23,6 +23,7 @@ summary: >-
   causes of a plateau but has no measurement that tells them apart, and
   says nothing quantitative about adaptive overfitting.
 ---
+<!-- inactive-ok-file: CLAIM-1781 CLAIM-1801 — Proposed; the claims this reading bears on -->
 
 # NOTE-tmpexj8g: Ott et al. — Mapping global dynamics of benchmark creation and saturation
 

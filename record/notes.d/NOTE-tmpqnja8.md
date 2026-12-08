@@ -24,6 +24,7 @@ summary: >-
   whether the advances generalize; overfitting appears once, as a caution
   in the discussion.
 ---
+<!-- inactive-ok-file: CLAIM-1749 CLAIM-1781 CLAIM-1801 — Proposed; the claims this reading bears on -->
 
 # NOTE-tmpqnja8: Martínez-Plumed et al. — Research community dynamics behind popular AI benchmarks
 
