@@ -19,11 +19,15 @@ experience coming apart, with one kind of evidence following one of them?
 
 ## Done
 
-(none yet)
+- Phillips 2021 (LIT-3097): located and read the accepted manuscript on PsyArXiv
+  through the OSF API (api.osf.io/v2/preprints/gdk6m -> primary file
+  "Blindsight is qualitatively degraded conscious vision (accepted version).pdf",
+  download https://osf.io/download/xrha2/, 100 pp., (c) APA 2020, author copy),
+  2026-12-08. Read pp. 1-59 (whole text); references and figure captions skimmed.
 
 ## Next
 
-- Fetch Phillips 2021 from PsyArXiv/OSF.
+- File Phillips (NOTE, THEORY, LIT), then fetch the PMC works through Europe PMC.
 
 ## Choices made
 
