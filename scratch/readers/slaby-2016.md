@@ -181,3 +181,113 @@ Chiapello 2005).
 - **operative process vs normative status** (after Rouse 2015): Moving
   beyond, para 5.
 - **political philosophy of mind**; **enlightened involvement**.
+
+## Verdict on the source's characterization
+
+The LIT summary (A4 §4, as filed) is **partly right**.
+
+- Right: organizations transform members' affective orientations against
+  their prior dispositions (abstract: "often contrary to the prior
+  orientations"), and mind invasion is offered as the counterpart of
+  extension (result 2).
+- Partly right: "an external structure may extend a person's capacities
+  while subordinating them to another organization of practical
+  significance". Slaby has the double edge (result 10: "while empowering,
+  also encroaches") and domain goals made to "seem natural" (Introduction,
+  para 5), but not "subordinating capacities". Mind invasion is not an
+  extension that also subordinates: he sets it against extension.
+- Not in the text: "greater cognitive integration does not necessarily
+  imply greater autonomy for the constituent agents". Slaby never speaks
+  of integration, and he doubts the autonomous baseline (result 3, "not
+  be fully constituted 'users'—i.e., autonomous individuals"). The
+  employee "increasingly effective at recognizing what matters to their
+  employer while becoming less capable of recognizing what matters to
+  themselves" is A's example. Slaby's nearest is the intern vignette
+  (Introduction, para 2: "how firmly employees have subscribed to their
+  divisions' goals"). Both quotes in CLAIM-tmpb6gpn are A's, not Slaby's.
+- Unmentioned by A: the term is Protevi's (fn 6), and the paper's subject
+  is affect and subject formation, not cognition.
+
+## Bearing on each named code
+
+- **CLAIM-tmpb6gpn** (integration does not imply autonomy). **Qualifies.**
+  Result 10 supports its shape, a capacity gained with a loss elsewhere,
+  and result 13 gives the claim's second measure in Slaby's terms ("enough
+  of a say in determining the further course" of the infrastructure).
+  But Slaby's mind invasion is the opposite of an extension, not an
+  extension that subordinates. What it shapes is dispositions and
+  identity, not "capacities". And his criterion is prior orientations
+  and flourishing, not autonomy. The claim's summary and "The claim"
+  section should say the quotes are A's. Slaby is a source for its
+  mechanism (the same structure supplies capacity and significance:
+  result 8, niches "habituated to become individual existential
+  structures"), which the claim's gap section reconstructs.
+- **TERM-193** (affective capture). **A parallel, close; supports its
+  applying to a person and to a workplace.** Mind invasion is near
+  affective capture of a person by a social domain: affect "framed and
+  modulated from without", against "prior orientations" (the independent
+  concerns TERM-193 requires), persistently (habituation into
+  "existential structures"). Slaby's mechanisms map onto the six:
+  contagion and sanctioning (signal amplification, authority), targeting
+  of "liabilities and 'weak spots'" (threshold), domain goals made to
+  "seem natural" (interpretive, evaluative), habituation of standing
+  dispositions (architectural, result 4). Two differences. Slaby adds
+  flourishing as a second condition. And his Outlook (result 14) presses
+  TERM-193's "independently specified concerns": in a formed subject
+  there may be no unformed concern to specify them from.
+- **CLAIM-602** (supplied work erodes learned capacity). **Background,
+  at most a contrast.** Slaby has no capacity lost through disuse. His
+  harm runs through habituated affect, not substituted work. The nearest
+  passage, that devices give "sustained access to a sphere of activity
+  and relatedness that quickly exceeds what an individual employee can
+  reliably process" (Socially invaded mind II, para 10), is overload,
+  not erosion.
+- **QUESTION-070** (manipulation by an organized whole with no intending
+  member). **A parallel case; does not answer it.** Result 5 places the
+  affective intentionality in the domain, not in members, which is part
+  1's shape. But result 6 says the patterns are "often" deliberately
+  designed, and the paper never separates the designed from the emergent
+  case. Slaby does not call it manipulation (he says "hack", "invasion",
+  "exploit"). On part 2 he names the domain and its "operative goals",
+  not an agent to answer for them.
+- **TERM-066** (interpretive capture). **A weak parallel.** Different
+  object: TERM-066 is about an organization's evaluation of evidence and
+  allocation of authority, and Slaby is about a person's affect. The link
+  is TERM-066's need for a standard from outside the captured process:
+  Slaby's Outlook says "the very subjects whose evaluative outlooks are
+  needed to make these critical assessments are themselves the targets",
+  so the evaluation is formed by the party it would judge. He also notes
+  a style that "leaves remarkably little room for voicing dissenting
+  opinion" (Introduction, para 2).
+- **CLAIM-1628** (the capacities support must preserve are the governing
+  ones). **A parallel, and it qualifies.** Result 13's "enough of a say"
+  over the infrastructure is a governing capacity in the claim's sense.
+  Slaby adds a route the claim does not consider: governing capacities
+  can be lost not by substitution (the calculator) but by the arrangement
+  forming the evaluative outlook that would govern it (result 14). An
+  arrangement may preserve every governing means the claim lists while
+  shaping who uses them.
+
+## Limitations
+
+- **The definition and the main mechanism pull apart.** Mind invasion
+  needs shaping "discernibly against" prior orientations. But the life
+  hack works "increasingly" by placing people "where they themselves will
+  likewise tend to feel most fitting and comfortable" (result 8). Where
+  that works, prior orientations are matched, and the first condition
+  fails. Only the flourishing condition remains. The paper does not say
+  whether such cases are invasion.
+- **"Detrimental to flourishing" is never specified**, and the Outlook
+  denies a clear non-invaded baseline. The standard offered, "worthy of
+  reflective endorsement by those concerned", meets the critical-distance
+  problem the paper itself raises, answered only by a stance ("enlightened
+  involvement"), not a criterion.
+- **Design and emergence run together.** "Not the intentionality of the
+  individuals involved" (result 5) and "set up with the express purpose"
+  (result 6) are asserted of the same domains without saying which cases
+  are which, or whether it matters.
+- **Asserted, not shown.** The workplace case is "a rough sketch"
+  (Socially invaded mind II, para 1), resting on Gregg and Berardi. No
+  case is shown to meet the two conditions. That HR selection targets
+  "weak spots" is stated without a source.
+- **Production faults:** two "(see ?)" citations.
