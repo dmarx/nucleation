@@ -23,8 +23,7 @@ Reader key petracca-gallagher-2025. Read 2026-12-08. Read in full.
 |---|---|---|
 | https://www.cambridge.org/core/services/aop-cambridge-core/content/view/942228097E39269C0D399AD0B40AEF63/S174413742510026Xa.pdf/div-class-title-norms-are-relational-cognitive-institutions-practices-and-the-where-question-div.pdf | publisher's open-access PDF (CC BY 4.0) | fetched 2026-12-08, HTTP 200 application/pdf, read in full |
 
-No other copy was sought: the first was the version of record and served
-without a check.
+No other copy sought: the version of record served without a check.
 
 ## Summary
 
@@ -133,34 +132,26 @@ auction).
 
 ## Assumptions
 
-- Enactivism, in its radical (non-representational) form, is the right
-  frame; parsimony is a decisive epistemic merit (p. 11, citing Hutto &
-  Myin, Zednik).
-- A norm is content only if content has a vehicle; the extended-mind
-  content/vehicle framing (n. 6, Hurley 1998) governs the comparison.
+- Radical (non-representational) enactivism is the right frame, and
+  parsimony a decisive merit (p. 11, citing Hutto & Myin, Zednik).
+- A norm as content needs a vehicle; the content/vehicle frame governs
+  the comparison (n. 6, Hurley 1998).
 - Practice can be "meaningful ('contentful') per se" (p. 10), via
-  socialisation and enculturation (Slors's "symbiosis"); not argued
-  beyond the crossroads case and Taylor/Bourdieu (n. 8).
+  socialisation (Slors's "symbiosis"); argued only by the crossroads case
+  and Taylor/Bourdieu (n. 8).
 - "Normativity" covers "cognitive, behavioural, and moral dimensions"
-  (p. 2) taken together.
-- Rationality "criteria or principles" are norms in the same family as
-  social norms (p. 13).
+  together (p. 2); rationality criteria are norms of the same family
+  (p. 13).
 
 ## Concepts
 
-- **cognitive institution**: institutions "whose properties emerge from
-  the agents' engaged actions and interactions, and then loop back,
-  recursively" (p. 7); Frolov's "interactively and polycentrically
-  co-produced cognitive norms (or rules)" (p. 8).
-- **socially extended mind (SEM)**, third wave (Gallagher 2013).
-- **the 'where' question / location problem** (Beck 2024; Hindriks 2013).
-- **emanation principle** vs **parity principle** (p. 4).
-- **rule-in-action** vs rule in action (n. 7, after Malafouris).
-- **inflationary ontology**: multiplied loci of content (pp. 9-11).
-- **symbiotic normativity** (Slors 2020), **sedimentation** (Gallagher
-  2025), **habitus** (n. 8).
-- **methodological vs ontological environment** (Arnau et al. 2014).
-- **coordinative rationality principle** (abstract; p. 16).
+cognitive institution (p. 7; Frolov's "interactively and polycentrically
+co-produced cognitive norms", p. 8); socially extended mind, third wave;
+the 'where' question (Beck 2024; Hindriks 2013); emanation vs parity
+principle (p. 4); rule-in-action (n. 7); inflationary ontology (pp. 9-11);
+symbiotic normativity (Slors 2020); sedimentation; habitus (n. 8);
+methodological vs ontological environment (Arnau et al. 2014);
+coordinative rationality principle (abstract; p. 16).
 
 ## Verdict on the source's characterization
 
