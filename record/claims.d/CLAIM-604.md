@@ -192,3 +192,16 @@ Read in full ([LIT-2169](../literature.d/LIT-2169.md), [NOTE-1700](../notes.d/NO
 <!-- inactive-ok-block: CASE-227 — filed from the same exchange, Proposed -->
 
 In the exchange "Individuation, Possibility, and Disposition" (2026-11-06 to 07; https://chatgpt.com/share/6aee7a9b-f13c-83e9-a865-6a29c2c3ff7e), A29 §2's maintenance law ċ = ε(2.2c²/(1 + c²) − c) has this claim's ignition threshold at c ≈ 0.642: started at 0.6, the capacity decays with nothing removed. [CASE-227](../cases.d/CASE-227.md) is a system of this kind whose kept state sets whether a coordination mode is stable (anti-phase iff c > ½). No status changes.
+
+## Note of 2026-12-08: Angeli, De Leenheer and Sontag, read
+<!-- inactive-ok-block: THEORY-tmp5qru2 — Proposed; the account filed from the reading -->
+
+A parallel, no edge. Angeli, De Leenheer and Sontag prove that a set is a
+siphon, every reaction producing a member consuming one, exactly when the
+state with the set absent cannot be left: "once emptied a siphon will never
+be full again" ([NOTE-tmpy5u9i](../notes.d/NOTE-tmpy5u9i.md), [THEORY-tmp5qru2](../theory.d/THEORY-tmp5qru2.md)). A structure repaired at a
+rate proportional to its intact share has, written as a reaction network,
+its intact parts as a siphon that does not contain the supply, so the
+outage after which restoring the supply does not relight it is the
+emptying of that siphon. The paper says nothing of thresholds or of
+collapse.

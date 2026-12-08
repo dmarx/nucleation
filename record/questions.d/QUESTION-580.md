@@ -84,3 +84,25 @@ Two readings for [LEAD-393](../leads.d/LEAD-393.md) bear on this question; neith
   separation of time scales already listed.
 
 The note is the assistant's (Claude, in this session).
+
+## Note of 2026-12-08: the RAF definition, autocatalytic cores and siphons, read for [LEAD-399](../leads.d/LEAD-399.md)
+<!-- inactive-ok-block: THEORY-tmpmatog CLAIM-tmptl3mq — Proposed or new; the readings and claims filed by the lead's run of this date -->
+
+A partial answer, for the degenerate case. Hordijk's restatement of the RAF
+definition ([THEORY-tmpmatog](../theory.d/THEORY-tmpmatog.md), standing in for [LIT-3552](../literature.d/LIT-3552.md), Unfetched) counts a
+single reaction catalysed by its own product as a RAF, and one catalysed by
+food alone; read with the catalyst as the constraint, neither is closure,
+since [CLAIM-395](../claims.d/CLAIM-395.md) needs two constraints ([CLAIM-tmptl3mq](../claims.d/CLAIM-tmptl3mq.md)). So catalytic closure
+does not by itself bring organizational closure; the missing architecture
+in these cases is a second, mutually dependent constraint. Whether a RAF of
+two or more mutually catalysing members does turns on time scales the RAF
+definition lacks, and remains open.
+
+Blokhuis, Lacoste and Nghe ([THEORY-tmpxaahf](../theory.d/THEORY-tmpxaahf.md)) add two qualifications: whether
+a network is a RAF "is critical" on the level of description, and on their
+convention a catalyst is an allocatalytic cycle of species, which is one
+answer to the record's open choice between mapping constraints onto species
+or onto catalysts. Angeli, De Leenheer and Sontag ([THEORY-tmp5qru2](../theory.d/THEORY-tmp5qru2.md)) and
+Deshpande and Gopalkrishnan ([THEORY-tmpq73w6](../theory.d/THEORY-tmpq73w6.md)) are background here: their
+autocatalysis is stoichiometric and has no time scales. [CLAIM-tmpq6a70](../claims.d/CLAIM-tmpq6a70.md)
+states how the production-cycle result sits in both literatures.
