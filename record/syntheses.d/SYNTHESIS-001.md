@@ -71,23 +71,18 @@ bears_on:
 - QUESTION-118
 - QUESTION-284
 summary: >-
-  The thesis of U14 to U17 of the exchange "Individuation, Possibility,
-  and Disposition" (2026-11-06 to 07), from A32 §12 to A37's "synthesis
-  in one statement", the version filed. Much of it is the owner's. The
-  owner proposed the software product as a model of an individual (U14),
-  PyTorch and "a form of Structuralism" (U15), and the contested-
-  succession study (U16, [CASE-223](../cases.d/CASE-223.md)). A37 tells the structuralism as
-  joint ("What sort of structuralism have we arrived at?") and drops the
-  owner's study design. The integration is A's: the owner's synchronic
-  structural realism ([CLAIM-136](../claims.d/CLAIM-136.md)) is carried to persistence by
+  The thesis of U14 to U17 of the exchange "Individuation, Possibility, and Disposition" (2026-11-06 to 07), from
+  A32 §12 to A37's "synthesis in one statement", the version filed. Much of it is the owner's. The owner proposed
+  the software product as a model of an individual (U14), PyTorch and "a form of Structuralism" (U15), and the
+  contested- succession study (U16, [CASE-223](../cases.d/CASE-223.md)). A37 tells the structuralism as joint
+  ("What sort of structuralism have we arrived at?") and drops the owner's study design. The integration is A's:
+  the owner's synchronic structural realism ([CLAIM-136](../claims.d/CLAIM-136.md)) is carried to persistence by
   [CLAIM-329](../claims.d/CLAIM-329.md)'s transmission criterion, applied to what [SYNTHESIS-003](SYNTHESIS-003.md)
-  says persists. Corrections are marked: "fission" becomes plural
-  succession ([CLAIM-328](../claims.d/CLAIM-328.md)), the owner's contributions are credited, and
-  the held entries the exchange never cited are named. The integration's
-  wording is A's, corrected by the filer; adopting it is the owner's
-  call. Moved from [CLAIM-615](../claims.d/CLAIM-615.md) into the SYNTHESIS scheme on
-  2026-11-07 ([ADR-076](../decisions.d/ADR-076.md)); it was admitted as an independent
-  hypothesis under [ADR-075](../decisions.d/ADR-075.md).
+  says persists. Corrections are marked: "fission" becomes plural succession
+  ([CLAIM-328](../claims.d/CLAIM-328.md)), the owner's contributions are credited, and the held entries the
+  exchange never cited are named. The integration's wording is A's, corrected by the filer; adopting it is the
+  owner's call. Moved from [CLAIM-615](../claims.d/CLAIM-615.md) into the SYNTHESIS scheme on 2026-11-07; it was
+  admitted as an independent hypothesis under [ADR-075](../decisions.d/ADR-075.md).
 ---
 <!-- inactive-ok-file: ADR-076 — filed from the same exchange, Proposed -->
 <!-- inactive-ok-file: SYNTHESIS-003 — filed from the same exchange, Proposed; premise, component and the owner's study -->
