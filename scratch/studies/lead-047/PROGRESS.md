@@ -21,10 +21,15 @@
   LIT Active, dated note on CLAIM-446. Answer: partly; rated threat
   probability measured post-task and unchanged under lorazepam; cost of
   capture, salience, affect not measured; no evidence-access element.
+- LIT-3075 Pittig & Wong 2021: read from the PsyArXiv preprint via the OSF
+  API (osf.io/download/h9bsk). NOTE-tmpq1qj8, THEORY-tmpt0qjn (corroborates
+  CLAIM-446), ARG-tmpxapk4, LIT Active, dated note on CLAIM-446. Answer: no;
+  incentive and instruction change what wins the choice with expectancy
+  unchanged, not the defence's authority; evidence-access step shown.
 
 ## Next
 
-- LIT-3075 Pittig & Wong 2021 (PsyArXiv)
+- LIT-3074 Vervliet & Indekeu 2015 (PMC4689807)
 
 ## Choices
 

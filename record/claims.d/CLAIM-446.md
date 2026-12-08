@@ -148,6 +148,7 @@ bears_on:
 - QUESTION-325
 - QUESTION-045
 ---
+<!-- inactive-ok-file: NOTE-tmpq1qj8 THEORY-tmpt0qjn ARG-tmpxapk4 — new; the reading of Pittig and Wong filed by the lead's run of 2026-12-08, cited in the note of that date -->
 <!-- inactive-ok-file: NOTE-tmp7aw1i THEORY-tmpkmqfx ARG-tmpielt5 — new; the reading of Korn et al. filed by the lead's run of 2026-12-08, cited in the note of that date -->
 <!-- inactive-ok-file: THEORY-2242 — new; the reading cited in the note of 2026-11-22 (LEAD-032) -->
 <!-- inactive-ok-file: ARG-025 — new or Proposed; filed by LEAD-076 on 2026-11-22 and cited in its note of that date, ARG-025 for the grading -->
@@ -516,3 +517,23 @@ represented cost of capture, salience or affect, none of which was
 measured, and the game withholds no evidence from an avoider, so the
 evidence-access part and the test's decisive case are untouched.
 Nothing meets or fails the defeated_if. No status change.
+
+## Note of 2026-12-08: Pittig & Wong, "Incentive-based, instructed, and social observational extinction of avoidance", read
+
+LEAD-047's readings of 2026-12-08 read Pittig & Wong (2021), LIT-3075,
+from its preprint, in NOTE-tmpq1qj8 (THEORY-tmpt0qjn). With shocks
+withdrawn, a small reward for not avoiding or the instruction to stop
+avoiding "to test your expectancy" ended avoidance while US expectancy
+stayed "as high as at the end of fear acquisition" (preprint p. 14);
+expectancy then fell and did not return when the button was removed,
+while avoidance left alone protected it. That is evidence for this
+claim's identifiability step and for its decisive case's restoration of
+evidence: approach obtained without first changing the threat estimate
+lets the absent harm correct it. The `corroborates` edge from
+THEORY-tmpt0qjn is for that much (ARG-tmpxapk4, Proposed). It is not an
+intervention on authority: a reward for the alternative and a request
+leave the defence's own weight where it was, and an expected-value agent
+with a fixed estimate does the same. The instructed group's motivation to
+avoid, after its expectancy had been extinguished, did not differ from
+the no-intervention group's, which fits "the regime can outlast a
+corrected belief" on one post-task rating. No status change.
