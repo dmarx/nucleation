@@ -62,8 +62,14 @@
 
 ## Done (this run)
 
+- LIT-3083 located and read in full: pmc-oa-opendata bucket,
+  https://pmc-oa-opendata.s3.amazonaws.com/PMC12569012.1/PMC12569012.1.xml
+  (is_pmc_openaccess true, CC BY-NC-ND), 2026-12-08, first try. Not the
+  lead's test: no measure of the self's extent or felt connection at all;
+  the intervention is MacAskill's glass-shards exercise plus three
+  longtermist principles; outcomes are concern (IIBI, MES). Not yet filed.
+
 ## Next (this run)
 
-- Locate and read LIT-3083.
 - Locate and read LIT-3084.
 - File NOTE, THEORY, LIT updates, dated notes; changelog fragment.
