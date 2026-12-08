@@ -29,6 +29,10 @@
     metadata and abstract only); Semantic Scholar closed. -> Unavailable.
     Note: the dispatch called it European Journal of Psychotraumatology;
     it is Psychotherapy and Psychosomatics.
+- LIT-3149 (Blekic 2025) read and filed: NOTE-tmpdyn4c, THEORY-tmp1rhvp,
+  ARG-tmpxhid2 (Rejected: does not add to CLAIM-1076), LIT-3149 Active v2.
+  Correction: scanpath and dwell differences significant vs unexposed
+  controls only; vs trauma-exposed p = .046 > Bonferroni .016.
 
 ## Next
 
@@ -36,3 +40,7 @@
   record LIT-3171 Unfetched, LIT-3168 and LIT-3146 Unavailable.
 
 ## Choices
+
+- THEORYs carry warrant empirical with defeated_if.
+- Blekic's THEORY corroborates CLAIM-1069 ("point both ways"); the
+  support judgement on CLAIM-1076 is ARG-tmpxhid2, Rejected.
