@@ -18,6 +18,8 @@ source:
 - LIT-3286
 bears_on:
 - QUESTION-544
+corroborates:
+- CLAIM-1468
 summary: >-
   Van Kleef, the emotions as social information (EASI) model (2009). The account the record expects to draw from the work,
   attributed at the owner's direction of 2026-11-26 ("even deferred, you
@@ -29,6 +31,7 @@ summary: >-
   this session); adopting it is the owner's call.
 ---
 <!-- inactive-ok-file: CLAIM-1437 — Deferred or new; the unread source and the entries the expected account is read against -->
+<!-- inactive-ok-file: ARG-tmpo7mps — new, filed by the lead's run of 2026-12-08; the support judgement for the corroboration -->
 
 # THEORY-2328: Expressed emotions inform observers by inference and by reaction
 
@@ -49,3 +52,27 @@ Its inferential route is the observer-side counterpart of [CLAIM-1437](../claims
 
 That the work states it, until the work is read; whatever rests on it is as provisional as it is. The `promote_when` asks only that a
 reading confirm the work states this account.
+
+## Note of 2026-12-08: Van Kleef (2009), read
+
+Confirmation of the expected reading. Read in full in NOTE-tmphg1e2, the
+work states each clause: expressions affect observers "by triggering
+inferential processes and/or affective reactions in them" (p. 184); the
+inferences are about the expresser's "feelings, attitudes, relational
+orientation, and behavioral intentions" (p. 185); and the two classes of
+moderator are the observer's information processing ("The more thorough
+the information processing, the stronger the predictive power of
+inferences", p. 186) and social-relational factors, which "influence the
+(perceived) appropriateness of emotional expressions" (p. 187). One
+precision: affective reactions include changed liking and impressions as
+well as contagion (p. 186). The promote_when is met, by a reading
+independent of the prior knowledge that filed this account; promotion is
+the owner's.
+
+`corroborates` CLAIM-1468 is added: anger drew concession by the
+inferential path and, by the affective path, reciprocal anger, dislike and
+retaliation (pp. 185-187), so an expression's uptake can change the
+receiver's affect and grant nothing (ARG-tmpo7mps). The "Bearing on the
+record" above holds: the inferential route is the observer-side
+counterpart of CLAIM-1437's uptake, and a grant made on it is one kind of
+uptake among others.

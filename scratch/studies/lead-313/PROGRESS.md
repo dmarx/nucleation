@@ -18,10 +18,26 @@
   (https://people.ict.usc.edu/~gratch/CSCI534/Readings/keltner.haidt.social-functions-at-four-levels.pdf).
   Downloads in the scratchpad's lead-313/dl.
 
+- 2026-12-08: Van Kleef 2009 filed: NOTE-tmphg1e2 (Read), LIT-3286 to
+  Active, dated note on THEORY-2328 (promote_when met; corroborates
+  CLAIM-1468 added), ARG-tmpo7mps (EASI's two paths as evidence for
+  CLAIM-1468).
+- 2026-12-08: Scarantino 2017 and Keltner and Haidt 1999 read in full
+  (texts in scratchpad lead-313/dl); NOTE-tmp3b3br and NOTE-tmpz6cut
+  scaffolded.
+
 ## Next
 
-- Locate lawful copies (authors' pages first).
-- Read and file each: NOTE, LIT update, notes on THEORY-2311/2328/2314 and
+- File Scarantino (NOTE-tmp3b3br, LIT-3285, THEORY-2311 note, new THEORYs
+  for his notion of communication and for commitment via control
+  precedence, ARG to CLAIM-1437) and Keltner and Haidt (NOTE-tmpz6cut,
+  LIT-3300, THEORY-2314 note, THEORY for graded functionalism).
+- Then dated notes: NOTE, LIT update, notes on THEORY-2311/2328/2314 and
   the lead's advances.
 
 ## Choices
+
+- The expected THEORYs (2311, 2328, 2314) are confirmed by dated notes, not
+  duplicated (ADR-072), as LEAD-362's run did for THEORY-2462; promotion
+  left to the owner (run-lead: never change a held entry's status).
+- Bare codes only in new text; CI spells link targets.
