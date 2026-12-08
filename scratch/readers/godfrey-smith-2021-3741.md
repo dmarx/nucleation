@@ -294,3 +294,91 @@ individuality and selection).
   is behind Cloudflare; add it to the known traps.
 - Theory that turned out wrong: that "Preprint here." on an author's list
   means a reachable preprint.
+
+## Filing (2026-12-08, brief file-reading v1, into claude/read-hurley-batch-2)
+
+Done under the lead's {CHANGES} (ADR-114 neighbours). Registration
+searches: record/literature.d on the filing tree, and 8165 literature
+blobs on remote heads that are not on staging, by DOI, ISBN, title and
+address: none of the three new works is held. Downey's thesis was not
+registered (the Downey filer's); the review NOTE does not need it.
+
+FILES CREATED
+record/literature.d/LIT-tmp0aew4.md
+record/literature.d/LIT-tmp5frv0.md
+record/literature.d/LIT-tmp289jc.md
+record/notes.d/NOTE-tmpk5in0.md
+record/notes.d/NOTE-tmppcbh7.md
+record/theory.d/THEORY-tmplzq1x.md
+
+FILES EDITED
+record/literature.d/LIT-3741.md
+record/questions.d/QUESTION-254.md
+record/terms.d/TERM-072.md
+record/claims.d/CLAIM-039.md
+
+What each is:
+- LIT-3741: Deferred to Unfetched (ADR-053), history v2, status_note with
+  the Wiley, Sydney eScholarship and USP addresses, summary rewritten from
+  the abstract; the five-way unity split and "related to Downey's" marked
+  as the exchange's, unverified.
+- LIT-tmp0aew4 (NDPR review, Active) + NOTE-tmpk5in0 (Read) +
+  THEORY-tmplzq1x (Proposed, interpretive): "Godfrey-Smith suggests split
+  brains, and vertebrates with little interhemispheric connection, may
+  have partially unified minds". No relations: every bearing is a
+  parallel or background.
+- LIT-tmp5frv0 ("Gradualism", Active) + NOTE-tmppcbh7 (Skimmed); no THEORY.
+- LIT-tmp289jc (Schechter 2018, Deferred), quoted at second hand.
+- Dated notes "Note of 2026-12-08: Godfrey-Smith (2020), review of
+  Schechter, read" appended at the end of QUESTION-254 (parallel),
+  TERM-072 (parallel in sense 3) and CLAIM-039 (background).
+
+Quotes the filing leans on (NDPR review, HTML, no pages; by paragraph):
+- THEORY title and statement: para. on partial unity, "there is no simple
+  count of subjects or minds, even at a given time ... Perhaps a component
+  of experience E1 can be present with another, E2, and also present with
+  E3, but in a situation E2 and E3 are not present with each other."
+- Animal extension, closing para.: "something like partial unity --
+  revealed to us in human split-brain cases -- might be present, though
+  even more elusive, in many non-human animals. Animals in many cases
+  (including vertebrates -- fish, birds, marsupials) have much less
+  physical integration between different sides of their brain."
+- Hedge, same para.: "I agree that the evidence for partial unity seems
+  far from clear"; two-minds para.: "I am partly convinced -- convinced
+  that sometimes there are probably two minds there."
+- QUESTION-254 note, switching para.: "If a mind is, roughly speaking, a
+  pattern of activity ... divides into two instances."
+- CLAIM-039 note, partial-unity para.: "A distressing stimulus shown to
+  the nonverbal right hemisphere seems to affect the mood of the verbal
+  left hemisphere as well".
+- LIT-3741 summary, abstract (Crossref): "Many vertebrate animals
+  approximate ... the upper parts of the brain"; "two minds within one
+  body"; "considering both at once". The abstract's own characters are
+  curly quotes and U+2010 hyphens ("split‐brain"); the filing writes them
+  as ASCII.
+- Gradualism NOTE: §2 p. 9, §3 pp. 10-11 and 11, preprint pages.
+
+promote_when met: none. LIT-3741's status is the only status changed.
+
+Bearings left out, with why: THEORY-2229, CLAIM-003, QUESTION-255 and
+THEORY-875 (named in the NOTE's Bearing section) get no dated notes:
+the lead's {CHANGES} named QUESTION-254, TERM-072 and CLAIM-039, and each
+of the four is a parallel to a book review's suggestion, not evidence. The
+lead may want a note on QUESTION-255 (partial unity as non-transitive
+co-presence). No ARG: the filing makes no support judgement on a claim.
+
+Works quoted not identified: none. Mentions only (no LIT): Lockwood 1989,
+Bayne 2005, Schechter 2014, Nagel 1971, Marks 1981, Tye 2003, and
+Lesley Rogers 2017 (quoted in Gradualism's footnote 6, not quoted in the
+NOTE).
+
+### For the retro (filing)
+
+- Went right: the blob-level scan of remote heads (literature blobs not
+  on staging, read with one `git cat-file --batch`) took seconds; a
+  per-ref `git grep` over 1086 refs did not finish in two minutes and was
+  stopped.
+- Went wrong: I created the three LIT skeletons before the remote scan
+  had finished; harmless here (no hits), but the order should be scan
+  first.
+- Nothing else to note.
