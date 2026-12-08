@@ -111,7 +111,7 @@ summary: >-
   fixed mechanism ([CLAIM-582](CLAIM-582.md)). No claim joined constraint, amortization and
   capability.
 ---
-<!-- inactive-ok-file: ADR-144 CLAIM-1693 CLAIM-1694 CLAIM-1740 — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- inactive-ok-file: CLAIM-1693 CLAIM-1694 CLAIM-1740 — Proposed, Rejected or new; entries this filing cites as open -->
 <!-- inactive-ok-file: CLAIM-755 — Proposed; cited in this filing of 2026-11-19 -->
 
 # CLAIM-761: Stabilized constraints as stored work

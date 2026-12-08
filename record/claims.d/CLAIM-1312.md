@@ -50,7 +50,7 @@ summary: >-
   this session); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-1261 ADR-146 SYNTHESIS-111 — Proposed or Open; the question, the alternative and the decision that made the lines -->
+<!-- inactive-ok-file: CLAIM-1261 SYNTHESIS-111 — Proposed or Open; the question, the alternative and the decision that made the lines -->
 
 # CLAIM-1312: The atlas as an account over accounts
 

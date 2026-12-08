@@ -97,7 +97,7 @@ summary: >-
   Proposed until the owner reviews the mapping.
 ---
 <!-- inactive-ok-file: CLAIM-666 CASE-254 — filed from the exchange "luria experiment design", Proposed; components with their standing -->
-<!-- inactive-ok-file: CLAIM-1449 ARG-266 TERM-180 TERM-167 SYNTHESIS-012 ADR-151 — Proposed or Rejected; components and citations added at version 3, from the exchange "Alignment consequences brainstorm" of 2026-11-26 and the entries it used -->
+<!-- inactive-ok-file: CLAIM-1449 ARG-266 TERM-180 TERM-167 SYNTHESIS-012 — Proposed or Rejected; components and citations added at version 3, from the exchange "Alignment consequences brainstorm" of 2026-11-26 and the entries it used -->
 
 # SYNTHESIS-090: How the record as apparatus would be tested
 

@@ -3,7 +3,6 @@ name: adoption-review
 description: A review of the record's Proposed decisions (ADRs) for adoption - which are already in force, built into the configuration or tooling or carried as steps in CLAUDE.md or a skill and applied, and which are not; it derives the evidence by script, sorts the decisions into adopt, adopt after a look, and leave, and puts them to the owner as a checklist. Use it when the owner asks to promote decisions that are already adopted, at a status review, or when the decisions index shows many pending. ADR-124 holds the invariants.
 ---
 <!-- .claude/skills/adoption-review/SKILL.md -->
-<!-- inactive-ok-file: ADR-124 — Proposed; the decision this skill carries out, until the owner adopts it -->
 
 # Adoption review
 
@@ -16,11 +15,17 @@ this file holds the steps, and changes when a step proves wrong.
 
 Cut a branch from `staging`. Run
 
-    python3 -I scratch/tools/adoption_signals.py . <scratchpad>/signals.json
+    python3 -I scratch/tools/adoption_signals.py . <scratchpad>/signals.json \
+      --lint=<scratchpad>/lint.log
 
-which prints, for each Proposed ADR: age in days; files citing it;
-`inactive-ok` directives excusing it, and how many say it is being applied;
-and citations from CLAUDE.md, skills, workflows and `luria.yaml`. Keep the
+which prints, for each Proposed ADR: age in days; the sites the lint lists
+as citing it unacknowledged (`unack`); files citing it; `inactive-ok`
+directives excusing it, and how many say it is being applied; and citations
+from CLAUDE.md, skills, workflows and `luria.yaml`. Take the lint log from
+the latest Promote or Docs run on main (`gh api
+repos/<owner>/<repo>/actions/jobs/<lint job id>/logs`). Its count and the
+directives are what the owner sees: adopting a decision clears both, since
+CI's repair prunes a directive that no longer excuses anything. Keep the
 output for the workbench entry. Do not trust the counts as verdicts: a
 decision can be cited often because it is argued over.
 

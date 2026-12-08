@@ -26,7 +26,6 @@ summary: >-
   The record's own tooling, 2026-11-21. Documented in [ADR-116](../decisions.d/ADR-116.md)'s history and
   pull requests 565, 566 and 567.
 ---
-<!-- inactive-ok-file: ADR-116 — Proposed; the decision whose application this is, and the claims it illustrates -->
 
 # CASE-299: The staging branch's unstated requirement
 

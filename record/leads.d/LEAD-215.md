@@ -153,7 +153,7 @@ one attribution corrected. The other four readings remain. Status and
 stage unchanged.
 
 ## Note of 2026-11-25: Martin-Löf, read
-<!-- inactive-ok-file: THEORY-2307 ARG-249 ARG-253 ARG-255 CLAIM-1208 CLAIM-1289 ADR-108 — Proposed or Skimmed; filed from this reading, and the decision on running notes -->
+<!-- inactive-ok-file: THEORY-2307 ARG-249 ARG-253 ARG-255 CLAIM-1208 CLAIM-1289 — Proposed or Skimmed; filed from this reading, and the decision on running notes -->
 
 The third item, Martin-Löf (1984), is read, Skimmed: [LIT-3232](../literature.d/LIT-3232.md),
 [NOTE-2419](../notes.d/NOTE-2419.md), [THEORY-2307](../theory.d/THEORY-2307.md), with [ARG-249](../arguments.d/ARG-249.md), [ARG-253](../arguments.d/ARG-253.md),

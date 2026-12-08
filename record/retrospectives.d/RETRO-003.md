@@ -43,8 +43,8 @@ summary: >-
   [ADR-108](../decisions.d/ADR-108.md) left open.
 ---
 <!-- inactive-ok-file: THEORY-2058 — Proposed; cited as open -->
-<!-- inactive-ok-file: POSTMORTEM-001 ADR-115 — Superseded or Proposed; the postmortem this converts, and the decision converting it -->
-<!-- inactive-ok-file: ADR-108 ADR-110 POSTMORTEM-002 — Proposed or newly filed; the decisions this postmortem reviews -->
+<!-- inactive-ok-file: POSTMORTEM-001 — Superseded or Proposed; the postmortem this converts, and the decision converting it -->
+<!-- inactive-ok-file: POSTMORTEM-002 — Proposed or newly filed; the decisions this postmortem reviews -->
 
 # RETRO-003: The batch of 2026-11-19: pull requests 535 to 540, a stacked series folded top-down
 

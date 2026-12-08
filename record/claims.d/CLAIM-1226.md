@@ -46,7 +46,7 @@ works:
 - hyperarticles
 ---
 
-<!-- inactive-ok-file: CLAIM-178 ADR-143 — Proposed; the manuscript-as-view claim and the manuscript protocol -->
+<!-- inactive-ok-file: CLAIM-178 — Proposed; the manuscript-as-view claim and the manuscript protocol -->
 <!-- inactive-ok-file: CLAIM-1283 — new; the hyperarticle thesis filed from the same exchange -->
 
 # CLAIM-1226: Nucleation implements a record, not hyperarticles

@@ -66,7 +66,7 @@ summary: >-
   return is part of the best policy. The wording is A's with the filer's
   numbers; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: ADR-144 CLAIM-1758 CLAIM-1771 TERM-236 THEORY-2075 THEORY-2318 THEORY-2428 THEORY-2432 THEORY-2444 THEORY-2447 THEORY-2452 THEORY-2455 THEORY-2468 — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- inactive-ok-file: CLAIM-1758 CLAIM-1771 TERM-236 THEORY-2075 THEORY-2318 THEORY-2428 THEORY-2432 THEORY-2444 THEORY-2447 THEORY-2452 THEORY-2455 THEORY-2468 — Proposed, Rejected or new; entries this filing cites as open -->
 <!-- inactive-ok-file: THEORY-2437 — Proposed, Rejected or new; entries this filing cites as open -->
 <!-- inactive-ok-file: THEORY-2046 — Proposed; cited in this filing of 2026-11-19 -->
 <!-- inactive-ok-file: ARG-120 — Proposed; cited in this filing of 2026-11-19 -->

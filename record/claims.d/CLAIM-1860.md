@@ -47,7 +47,7 @@ summary: >-
   owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-1664 CLAIM-1635 THEORY-2398 ADR-175 — Proposed; the claims it rests on, the objection the denied reading corroborates, the reading denied, and the decision this applies -->
+<!-- inactive-ok-file: CLAIM-1664 CLAIM-1635 THEORY-2398 — Proposed; the claims it rests on, the objection the denied reading corroborates, the reading denied, and the decision this applies -->
 
 # CLAIM-1860: Alignment's lasting part is not loading values into one system before it exists
 

@@ -76,7 +76,6 @@ Overconsolidation: [CLAIM-758](CLAIM-758.md). Anchors that entrench: [CLAIM-184]
 
 ## Note of 2026-11-23: the manuscript governance-of-possibility
 
-<!-- inactive-ok-block: ADR-144 — Proposed; the work -->
 Restatement, on the weak reading. The opening puzzle and §15 of the owner's
 manuscript ([ADR-144](../decisions.d/ADR-144.md), A48) state this tension and its dependence on the
 demands' timescales while denying a single-scale trade-off, without naming

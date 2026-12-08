@@ -28,7 +28,7 @@ summary: >-
   owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-1238 ADR-143 — Proposed or new; the coverage claim it would measure, the cycle check and the manuscript protocol -->
+<!-- inactive-ok-file: CLAIM-1238 — Proposed or new; the coverage claim it would measure, the cycle check and the manuscript protocol -->
 
 # LEAD-274: Generate a coverage report of the record's lines against its works, giving for each view the entries it draws on with their standings, whether it has been reviewed, and its missing dependencies, unsupported joins and unchecked overlaps
 

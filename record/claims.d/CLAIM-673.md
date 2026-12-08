@@ -80,7 +80,7 @@ summary: >-
 ---
 
 <!-- inactive-ok-file: CLAIM-1443 CLAIM-1906 CLAIM-1898 — Proposed or new; cited in the note of 2026-12-06 -->
-<!-- inactive-ok-file: ADR-144 CLAIM-1712 — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- inactive-ok-file: CLAIM-1712 — Proposed, Rejected or new; entries this filing cites as open -->
 
 <!-- inactive-ok-file: CLAIM-603 — Proposed; the record's account of dependency against division of labour, cited with its standing -->
 

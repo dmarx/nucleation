@@ -25,7 +25,6 @@ summary: >-
   the strongest candidates." A2 later ranks them below TOPIC. The
   wording is A's; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: ADR-146 ADR-149 — Proposed or new; entries this entry cites as open -->
 
 # LEAD-397: Promote the works and lines vocabularies to WORK and LINE schemes, keeping their pages, chains and slugs
 

@@ -43,7 +43,7 @@ summary: >-
   are declared but never written. Recommendations for one decision, and
   three process rules.
 ---
-<!-- inactive-ok-file: RETRO-004 ADR-115 — Draft or Proposed; the retrospective this was converted to, and the decision converting it -->
+<!-- inactive-ok-file: RETRO-004 — Draft or Proposed; the retrospective this was converted to, and the decision converting it -->
 
 # POSTMORTEM-002: The session's changes to luria.yaml of 2026-11-19: a work for the owner's manuscript, the explication form, and the LEAD scheme
 

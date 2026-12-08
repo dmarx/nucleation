@@ -90,7 +90,6 @@ The pasted synthesis on constraint architectures reads readiness as a resource-c
 
 ## Note of 2026-11-23: the manuscript governance-of-possibility
 
-<!-- inactive-ok-block: ADR-144 — Proposed; the work -->
 Extension. A48 §6 of the owner's manuscript ([ADR-144](../decisions.d/ADR-144.md)) makes this term a
 curve over the deadline, R_i(S, t), and says organizations "need not admit a
 universal ranking" without saying when one exists. Since R_i(S, ·) is the
