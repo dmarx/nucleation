@@ -20,10 +20,16 @@
   - LIT-3447 Recht et al.: arxiv.org/pdf/1902.10811, recht/recht.pdf.
   - LIT-3494 Roelofs et al.: papers.nips.cc proceedings PDF,
     roelofs/roelofs.pdf.
+- All five read 2026-12-08 (main texts; Recht's appendices and Akhtar's
+  per-benchmark appendix skimmed only).
+- Computation: tables.py, test_tables.py, results.json, README.md
+  (three checks from published tables; tests pass).
 
 ## Next
 
-- Read LIT-3453, LIT-3447, LIT-3494; then file NOTE, THEORY, LIT update per work.
+- File per work: NOTE, THEORY (or revise expectation via dated note), LIT update.
+- Dated notes on CLAIM-1749, CLAIM-1801, CLAIM-1781, LEAD-361, THEORY-2420, THEORY-2449.
+- ARGs where support is load-bearing; changelog fragment; curation entry.
 
 ## Choices
 
