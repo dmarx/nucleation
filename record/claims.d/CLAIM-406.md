@@ -270,3 +270,15 @@ prohibitively costly." It keeps this claim's limit, that the loop alone
 earned expertise". The added loop is part of [CLAIM-1565](CLAIM-1565.md); A18 §15's
 credibility made contingent on loyalty is [CLAIM-1568](CLAIM-1568.md). Neither changes
 this claim.
+
+## Note of 2026-12-08: Applebaum, read
+
+Applebaum 2021 ([LIT-tmptk6qe](../literature.d/LIT-tmptk6qe.md), [NOTE-tmp3q88g](../notes.d/NOTE-tmp3q88g.md)), read for [LEAD-130](../leads.d/LEAD-130.md), describes
+withdrawal as a response to anticipated non-uptake (Dotson's testimonial
+smothering, pp. 63 and 71) and to Berenstain's "default skepticism of the
+privileged" (p. 69). Silence chosen because uptake is not expected keeps
+an exclusion going without any new prejudiced act, which is this claim's
+loop seen from the excluded side. A parallel; the paper has no dynamics
+and does not address the claim's point that the loop alone cannot tell
+perpetuated privilege from merited expertise. No relation written. No
+status change.

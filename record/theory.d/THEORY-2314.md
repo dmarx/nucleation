@@ -29,6 +29,8 @@ summary: >-
   this session); adopting it is the owner's call.
 ---
 
+<!-- inactive-ok-file: THEORY-tmprrt7e — new, filed by the lead's run of 2026-12-08 from the reading -->
+
 # THEORY-2314: Emotions have social functions at four levels
 
 Keltner and Haidt, social functions of emotions (1999).
@@ -48,3 +50,29 @@ Its group level, emotions coordinating action and assigning roles, is where an o
 
 That the work states it, until the work is read; whatever rests on it is as provisional as it is. The `promote_when` asks only that a
 reading confirm the work states this account.
+
+## Note of 2026-12-08: Keltner and Haidt (1999), read
+
+Confirmation of the expected reading, with two corrections. Read in full in
+[NOTE-tmpz6cut](../notes.d/NOTE-tmpz6cut.md), from the authors' final manuscript (pages are the
+manuscript's). The four levels are stated (ms. pp. 2-3), with functions at
+each: the individual is informed ("Affect is a kind of information",
+ms. p. 5) and prepared; in the dyad "emotional expressions help
+individuals know others' emotions, beliefs, and intentions, thus rapidly
+coordinating social interactions" (ms. p. 5) and evoke "complementary and
+reciprocal emotions" (ms. p. 6); in the group emotions define boundaries
+(ms. p. 6) and help "define and negotiate group-related roles and
+statuses" (ms. p. 7); in the culture they figure in assuming identities,
+in socializing norms (ms. pp. 7-8), and in ideology. The corrections:
+"coordinating" is the paper's word for the dyad, not the group, whose
+functions are boundaries, roles, status and shared goals; and the cultural
+level includes perpetuating "cultural ideologies and power structures"
+(ms. p. 8), which the statement omits. Neither changes the title. The
+promote_when is met, by a reading independent of the prior knowledge that
+filed this account; promotion is the owner's.
+
+The paper's second thesis, that functional explanation weakens from
+selected function to interpretive fit as the level rises, is filed as
+[THEORY-tmprrt7e](THEORY-tmprrt7e.md). The "Bearing on the record" above holds with that bound:
+the group level is where an organization's communicated claims would sit,
+and it is also where calling them designed to influence stops being safe.

@@ -146,3 +146,13 @@ as `bears_on`. No status change.
 ## Note of 2026-12-08: Lewis-Martin (2023), read
 
 Evidence on one side of the question. [LIT-3789](../literature.d/LIT-3789.md) ([NOTE-2453](../notes.d/NOTE-2453.md); [THEORY-2567](../theory.d/THEORY-2567.md)) argues, from the enactive side, that a group is a candidate agent only if it is self-individuating. Its test is operational closure: "its constitutive processes must collectively actively produce and sustain those self-same processes" (p. 44). The test also takes in precariousness, which the chapter treats as secondary (p. 46). It applies the test to cases. Tuomela's painting dyad fails, and a firm with interdependent roles, a chain of rescuers and a university pass (pp. 56–61). It does not consider predictive or interventional autonomy, so it does not say which of the four a coalition can have without the others. Its closure is mutual production among processes, after Di Paolo and Thompson, not [TERM-070](../terms.d/TERM-070.md)'s closure of constraints. Relation: [THEORY-2567](../theory.d/THEORY-2567.md) `bears_on`. No status change.
+
+## Note of 2026-12-08: Hurley (2003), read
+
+Background. [LIT-3763](../literature.d/LIT-3763.md) ([NOTE-tmp9nzcv](../notes.d/NOTE-tmp9nzcv.md)) treats units of agency as forming at
+several levels, "persons-at-times" within a person and "collective agents
+as composed of persons" (p. 164), and offers slime mold, whose cells
+"coalesce into a single larger organism" by "simple local rules"
+(p. 165), as a unit formed without central coordination. It gives no
+criterion for when a coalition is a higher-level agent. No relation; no
+status change.

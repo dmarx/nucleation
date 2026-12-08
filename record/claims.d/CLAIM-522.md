@@ -81,6 +81,7 @@ summary: >-
   in both systems; only where the mechanism sits relative to the boundary
   differs, which is [CLAIM-194](CLAIM-194.md)'s point about boundaries.
 ---
+<!-- inactive-ok-file: THEORY-tmpwicv1 — Proposed; the readings filed by the lead's run of 2026-12-08, cited in its dated note -->
 <!-- ref::uses-file: TERM-100 — "where maintenance is realized", by the system's own production or by an outside controller, is TERM-100's maintenance provenance, which recovery under interventions on state cannot show -->
 <!-- inactive-ok-file: THEORY-1560 — Proposed; Thompson's lecture, cited in the note of 2026-11-11 -->
 <!-- inactive-ok-file: CASE-163 — Proposed; cited with its standing -->
@@ -301,3 +302,17 @@ no relation is written. [LEAD-398](../leads.d/LEAD-398.md) would read it against
 say whether the conditions under which the literature restores
 identifiability give an intervention design for [QUESTION-086](../questions.d/QUESTION-086.md). The note is
 the assistant's (Claude, in this session).
+
+
+## Note of 2026-12-08: the oscillation-quenching review, read
+
+Koseska, Volkov and Kurths (2013) ([LIT-2234](../literature.d/LIT-2234.md), read in part;
+[THEORY-tmpwicv1](../theory.d/THEORY-tmpwicv1.md)), the review behind the suppression row of the
+exchange's regime table, was read in the transient-support lead's run
+([LEAD-025](../leads.d/LEAD-025.md)). It confirms that coupling quenches oscillation by two distinct
+mechanisms, amplitude death and oscillation death, and that the quenched
+state is held by the coupling with no slow capacity variable, so the output
+alone does not reveal whether the capacity is present or suppressed, only an
+intervention on the coupling does. That is this claim's point in an
+oscillator: recovery under interventions on state cannot locate where the
+capacity lives. No status changes.

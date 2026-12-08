@@ -94,3 +94,17 @@ read as causal betweenness, as the paper reads constitutive relevance,
 realization is testable by intervention and could be a fifth design, with
 parthood stated as an input (fn 1). The exclusion is right only for
 realization at a time ([CLAIM-528](../claims.d/CLAIM-528.md)). Which reading A meant is for the lead.
+
+## Note of 2026-12-08: De Jaegher, Di Paolo and Gallagher (2010), read
+
+[LIT-3732](../literature.d/LIT-3732.md), read in full in [NOTE-tmpbletg](../notes.d/NOTE-tmpbletg.md). **A parallel, and a likely source
+of A4 §6's roles; no relation.** Its contextual, enabling and constitutive
+roles match A's influence, enable and realize, and its tests for the first
+two are this lead's in outline: "F is a contextual factor if variations in
+F produce variations in X, C is an enabling condition if the absence of C
+prevents X from occurring" (p. 443). Its constitutive role ("part of the
+processes that produce X", present "in the same time frame") has no test,
+which agrees with the lead's leaving "realize" out. It puts historical
+necessity under enabling (p. 443), which bears on how the lead's
+"reproduction" would be told from enabling. The wording is the reader's
+(Claude, in this session).

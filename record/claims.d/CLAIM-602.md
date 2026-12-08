@@ -81,6 +81,7 @@ works:
 - from-obstruction-to-reorganization
 - organizational-origins-of-misalignment
 ---
+<!-- inactive-ok-file: THEORY-tmpwicv1 THEORY-tmp2von5 — Proposed; the readings filed by the lead's run of 2026-12-08, cited in its dated note -->
 
 # CLAIM-602: Supplied work erodes learned capacity
 
@@ -299,3 +300,22 @@ claim's erosion, stated as a suspicion ("It is easy to suspect"), without a
 model, a disuse premise or the order-of-use result. It adds that
 "relational capacities would become atrophic as well" (p. 17). No relation:
 the passage is not evidence for the model.
+
+
+## Note of 2026-12-08: the oscillation-quenching and adaptive-oscillator primaries, read
+
+Two works from the suppression material were read in the transient-support
+lead's run ([LEAD-025](../leads.d/LEAD-025.md)), and both land at the claim's boundary rather than
+inside it.
+
+- **Koseska, Volkov and Kurths (2013)** ([LIT-2234](../literature.d/LIT-2234.md), read in part;
+  [THEORY-tmpwicv1](../theory.d/THEORY-tmpwicv1.md)): coupling quenches oscillation with no slow capacity
+  variable, so the quenching is suppression, which the claim's "decays with
+  disuse" leaves outside its scope. The capacity returns when the coupling
+  drops below the bifurcation.
+- **Righetti, Buchli and Ijspeert (2006)** ([LIT-2237](../literature.d/LIT-2237.md), read;
+  [THEORY-tmp2von5](../theory.d/THEORY-tmp2von5.md)): an adaptive oscillator's learned frequency has no
+  restoring or decay term, the mu = 0 boundary of the claim's model, where
+  disuse costs nothing. Neither tests the claim.
+
+No status changes.

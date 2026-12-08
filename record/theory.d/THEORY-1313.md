@@ -83,3 +83,8 @@ without moving the vector. In the reported data they did not.
 
 
 In Gupta, Liu and Zou's steering comparison ([NOTE-2425](../notes.d/NOTE-2425.md)), contrastive activation addition, the difference-of-means method behind persona vectors, gives +0.05 F1 against extraneous load. Directions that predict a trait need not be directions that relieve a load.
+
+## Note of 2026-12-08: Vennemeyer et al. (2025), read
+
+<!-- inactive-ok: THEORY-tmp696j0 — not in force; cited as weighed by the lead's run of 2026-12-08 -->
+A qualification ([THEORY-tmp696j0](THEORY-tmp696j0.md), [NOTE-tmpmkavl](../notes.d/NOTE-tmpmkavl.md)). The persona work treats sycophancy as one trait direction. Vennemeyer and colleagues find at least two, agreement against knowledge and praise, nearly orthogonal and separately steerable. They explain why one coarse vector still steers both: a difference-in-means direction overlaps every admissible encoding of the concepts in its labels (citing Belrose 2023). So "the sycophancy direction" is better read as a mixture, and a finetune that moves it may move one kind more than another. The wording is the assistant's (Claude, in this session).

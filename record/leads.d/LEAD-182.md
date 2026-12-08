@@ -37,6 +37,7 @@ operationalized_in:
 ---
 <!-- inactive-ok-file: CASE-329 CASE-328 CLAIM-895 CLAIM-896 THEORY-2226 — new; what this lead's work filed on 2026-11-22 -->
 <!-- inactive-ok-file: CLAIM-009 CLAIM-105 — Proposed; cited in the backlog audit of 2026-11-19 -->
+<!-- inactive-ok-file: CLAIM-tmp52ucw THEORY-tmp5j2hn THEORY-tmpnm7xw THEORY-tmpp8u2h — Proposed or Rejected; filed by the readings run of 2026-12-08 -->
 
 # LEAD-182: Find or run an adequately powered Contextuality-by-Default test on human pragmatic judgements, with signalling accounted for and outcome coding fixed in advance
 
@@ -93,3 +94,29 @@ pooling counterbalanced cells can manufacture contextuality
 fixing the leans the design lists as the owner's, and a budget for some
 10,000 respondents. Reading Bruza et al. needs a copy the owner supplies
 or a host allowed.
+
+## Note of 2026-12-08: the readings done
+
+The three works the check of 2026-11-22 registered were read and filed
+(scratch/studies/lead-182/recheck_readings.py recomputes their numbers).
+Against the lead's question:
+
+- **Snow Queen** ([LIT-3099](../literature.d/LIT-3099.md), [NOTE-tmpkhoif](../notes.d/NOTE-tmpkhoif.md), [THEORY-tmpp8u2h](../theory.d/THEORY-tmpp8u2h.md)): human
+  judgements, signalling accounted for, power for its effect; content not
+  pragmatic (instructed matching); coding fixed by design except whether
+  to exclude the 8% "incorrect" responses, which the paper leaves open.
+  Its figures and [CASE-053](../cases.d/CASE-053.md)'s quotations check.
+- **Wang and Sadrzadeh** ([LIT-3101](../literature.d/LIT-3101.md), [NOTE-tmprtimq](../notes.d/NOTE-tmprtimq.md), [THEORY-tmpnm7xw](../theory.d/THEORY-tmpnm7xw.md)): fails
+  every condition. A language model's parse probabilities, acyclic models
+  that cannot be contextual, signalling as the quantity measured.
+- **Bruza, Lee and Hoyte** ([LIT-3100](../literature.d/LIT-3100.md), [NOTE-tmpwaapn](../notes.d/NOTE-tmpwaapn.md), [THEORY-tmp5j2hn](../theory.d/THEORY-tmp5j2hn.md),
+  Rejected): read from the PMC Open Access bucket, a route not tried
+  before. Human judgements and coding fixed in advance; content
+  perceptual, 50 a context, twenty uncorrected tests. Its nine contextual
+  sets do not survive: a forced one-of-two choice on a four-cycle cannot
+  be contextual ([CLAIM-tmp52ucw](../claims.d/CLAIM-tmp52ucw.md)), and the paper's criterion takes the
+  correlation term as 3 where it is 2.
+
+No adequately powered CbD test on pragmatic judgements is documented.
+What remains is the study of [CASE-329](../cases.d/CASE-329.md) itself, as the note of 2026-11-22
+says. No named, unread, non-book work remains in this lead's notes.

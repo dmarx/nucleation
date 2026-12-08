@@ -29,3 +29,40 @@
 ## Next
 
 - Report to the lead (no PR; the lead opens it).
+
+# Readings run of 2026-12-08
+
+- Branch: claude/lead-182-readings (cut from origin/staging)
+- Task: the reading part only: LIT-3101, LIT-3099 (check CASE-053's
+  quotes), then other named unread non-book works in the lead's notes
+  (LIT-3100). For each, the lead's question.
+- Downloads: /tmp/claude-0/s/977116762353/scratchpad/lead-182/
+
+## Done (all pushed)
+
+- Copies: LIT-3099 arXiv v8 PDF; LIT-3101 Europe PMC fullTextXML; LIT-3100
+  PMC OA bucket XML (route not tried on 2026-11-22).
+- recheck_readings.py + test_recheck_readings.py (9 pass). Snow Queen
+  reproduces; faces: no coin contextual, none can be (s_odd is 2, not 3).
+- NOTE-tmpkhoif, NOTE-tmprtimq, NOTE-tmpwaapn (Read); THEORY-tmpp8u2h
+  (Proposed, corroborates CLAIM-037), THEORY-tmpnm7xw (Proposed),
+  THEORY-tmp5j2hn (Rejected); CLAIM-tmp52ucw (Proposed, thesis,
+  demonstrated, denies THEORY-tmp5j2hn).
+- LITs 3099, 3100, 3101 to Active, version 2.
+- Dated notes: LEAD-182, CASE-053, CASE-329, CLAIM-009, CLAIM-037,
+  CLAIM-105, CLAIM-325. Changelog fragment.
+
+## Choices
+
+- No ARG filed: the contested judgement (the faces paper does not show
+  contextuality) is about a THEORY, so it went in a dated note and in
+  CLAIM-tmp52ucw's `denies`; LIT-3101 never grounded CLAIM-037, so its
+  weakening is a note, not a moved edge.
+- THEORY-tmp5j2hn filed Rejected (filer's credence after the recheck).
+- CLAIM-219 and CASE-328 get no note: CLAIM-219 is the dilemma resting on
+  CLAIM-325, which the readings leave unchanged; CASE-328's bearing is
+  carried in CASE-329's note.
+
+## Next
+
+- Report to the lead.

@@ -122,3 +122,41 @@ palaces afford nothing; they reject that consequence as absurd (p.185).
   given for their meeting.
 - **[DISTINCTION-009](../distinctions.d/DISTINCTION-009.md)**, **[TERM-237](../terms.d/TERM-237.md)**, **[TERM-072](../terms.d/TERM-072.md)**: parallels, noted on
   each, no edge.
+
+## Note of 2026-12-08: Segundo-Ortin (2022), read
+
+From [NOTE-tmpjojae](../notes.d/NOTE-tmpjojae.md) ([LIT-3730](../literature.d/LIT-3730.md)), filed as [THEORY-tmpt7tsp](THEORY-tmpt7tsp.md). **Corroborates in
+part, as a secondary report; it does not meet this reading's
+`promote_when`.** The paper summarizes the account in English: affordances
+"are understood in relation to "forms of life" – viz., the relatively stable
+set of practices and abilities shared by the members of a community", with
+the landscape of affordances against the field of relevant ones (p. 6). It
+does not quote the definition the `promote_when` asks about (the
+translation's p. 183), and it is a report of the paper, not a reading of
+the English original, [LIT-3748](../literature.d/LIT-3748.md).
+
+It names Rietveld and Kiverstein (2014) as the Skilled Intentionality
+Framework: "the Skilled Intentionality Framework, of SIF (Rietveld &
+Kiverstein, 2014; van Dijk & Rietveld, 2017)" (p. 6). That bears on the
+bullet "Not the 'Skilled Intentionality Framework' by name", which says
+that later work builds on it is not shown here. This later paper shows
+that it does. The bullet is left as filed: it is about what this reading's
+own text says.
+
+It quotes the original's p. 331 in English twice, which can be set beside
+the translation's p. 178:
+
+- "in the process of education of attention the novice is brought to a
+  selected aspect of the world that is of significance to the given
+  practice and shown landmarks that orient his or her activities" (2014,
+  p. 331, quoted pp. 6-7);
+- "in which places in the environment to find the affordances relevant to
+  our concerns and what aspects of the environment to attend to" (2014,
+  p. 331, quoted p. 8).
+
+It also answers, in part, the bullet "No account of selection". It offers
+the education of intention, held as habit, as what makes some affordances
+sought and not others: learning "what affordances are appropriate to seek
+and actualize given the situation" (p. 8). It faults the framework's
+"exclusive focus" on the education of attention (p. 6). The status is
+unchanged.

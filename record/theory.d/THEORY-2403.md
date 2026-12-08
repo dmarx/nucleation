@@ -29,6 +29,8 @@ source:
 - LIT-3375
 corroborates:
 - CLAIM-1664
+bears_on:
+- QUESTION-568
 summary: >-
   Hadfield-Menell and Hadfield, Incomplete Contracting and AI Alignment
   (2019). The account the record expects to draw from the work, attributed
@@ -94,3 +96,9 @@ normative structure.
 <!-- inactive-ok-file: THEORY-2548 — Proposed; the readings filed from Krier (2026) and the entries this note sets beside it -->
 
 Qualifies, no edge. Krier (2026), read in full ([NOTE-2450](../notes.d/NOTE-2450.md)), cites the paper for the diagnosis: "complex human objectives are hard to specify and monitor completely, what Dylan Hadfield-Menell and Gillian Hadfield frame as incomplete contracts" (p.18). That agrees with the expected account's first part, second-hand, so the promote_when is not met. His remedy differs from the second part: not systems able to draw on external normative structure, but "managing discretion structurally, just as law and organizations deal with similar problems" (p.18), by limiting authority ([THEORY-2548](THEORY-2548.md)). The two remedies are compatible; Krier's puts the external structure around the model rather than inside it.
+
+## Note of 2026-12-08: Hadfield-Menell and Hadfield (2018), read
+
+Confirmation of the expected reading. Read in full in [NOTE-tmp1rot6](../notes.d/NOTE-tmp1rot6.md), from arXiv 1804.04268v1, for [LEAD-343](../leads.d/LEAD-343.md). The analogue is the paper's: the alignment problem "has a clear analogue in the human principal-agent problem long studied by economists and legal scholars" (p.1), and misspecification is incompleteness, "routine, predictable, and largely unavoidable" (p.5, Table 1). The completion by external structure is its central claim: "alignment problems cannot be solved without support from external normative structure" (p.9), and "any robust solution to the AI alignment problem will also require the recruitment of normative resources external to the reward structure designed for any particular application" (p.11). One precision for the statement's "systems able to model and draw on that structure": the authors say this is not "embedding into the AI the particular norms and values of a human community", which they call "as impossible a task as writing a complete contract" (p.11); what the AI must learn is to "read and predict the responses of human normative structure, whatever its content" (p.11). The promote_when is met, by a reading independent of the prior knowledge that filed this account; promotion is the owner's.
+
+On the `corroborates` edge to [CLAIM-1664](../claims.d/CLAIM-1664.md): the paper's conclusion states that claim's first clause in its own words, that AI alignment "is also the fundamental challenge of organizing human economic interaction in an economy built on specialization and the division of labor" (p.12). This is convergence, not provenance: nothing on the record shows the paper contributed to the owner's thesis. The "Bearing on the record" above is right that the account keeps the model as the agent to be completed. The wording is the assistant's (Claude, in this session).

@@ -79,3 +79,38 @@ it of a person's evaluation, with nudging and recommender systems as cases,
 and leaves open "when that shaping becomes objectionable". A parallel, not
 evidence; no relation is written until the work is read. The wording is
 the assistant's (Claude, in this session).
+
+## Note of 2026-12-08: Werner and Hardt (2026), read
+
+[LIT-3726](../literature.d/LIT-3726.md), read in full in [NOTE-tmpljsb7](../notes.d/NOTE-tmpljsb7.md); its account is [THEORY-tmpyddfn](../theory.d/THEORY-tmpyddfn.md).
+A parallel at the level of a collective's options, not evidence; no
+relation. Two passages give routes by which governing allocation reaches
+what a collective can recognize, not only what it selects. Excluding
+groups from education and the like affects "their ability to recognize
+problems and solutions" (p. 14), which the authors call an attempt to
+privatize the commons of opportunities "indirectly by excluding certain
+people from the capability to specify opportunities" (p. 15). And a
+group's opportunity domains "are determined by what problems emerge in
+the domain of realization" (p. 16), which institutions allocate. The
+paper offers no criterion separating the three outcomes this question
+asks for, and no restoration or transmission test; the Republic of
+Letters (p. 15) is an illustration. The question is unchanged. The
+wording is the reader's (Claude, in this session).
+
+## Note of 2026-12-08: Moles Velázquez (2007), read
+
+A parallel, at the individual level. It comes from a neighbour, not from
+Hurley (2004), [LIT-3751](../literature.d/LIT-3751.md), whose text was not reached. Moles Velázquez's
+Warwick thesis, [LIT-tmpb7ejk](../literature.d/LIT-tmpb7ejk.md), was skimmed in [NOTE-tmpskl5o](../notes.d/NOTE-tmpskl5o.md), and its account
+is [THEORY-tmpj2cj0](../theory.d/THEORY-tmpj2cj0.md). The thesis gives the individual form of this question,
+raised in the note above from A3, a criterion. Influence that bypasses the
+judgement a person would exercise differs from influence that passes
+through it: "if speech bypasses that ability (through mental
+contamination), then autonomy cannot be used as an exception to the harm
+principle" (p. 132). It also gives an intervention, removing the trigger
+rather than restoring the judgement: "Controlling exposure to the serious
+sources of biasing might be a necessary condition for autonomy" (p. 81).
+Neither is about a collective's selection, and the thesis offers no test
+of whether a changed disposition survives the trigger's removal or passes
+to newcomers. Not evidence; no relation. The question is unchanged. The
+wording is the reader's (Claude, in this session).

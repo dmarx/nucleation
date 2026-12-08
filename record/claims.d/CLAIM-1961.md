@@ -125,3 +125,48 @@ permitted; and vacant buildings await experiment "когда будет откр
 доступ" [once access is opened] (p.201). The paper does not frame either
 as authorization. [THEORY-2568](../theory.d/THEORY-2568.md) `corroborates` this claim for the
 available/salient pair only. The claim's status is unchanged.
+
+## Note of 2026-12-08: Werner and Hardt (2026), read
+
+[LIT-3726](../literature.d/LIT-3726.md), read in full in [NOTE-tmpljsb7](../notes.d/NOTE-tmpljsb7.md); its account is [THEORY-tmpyddfn](../theory.d/THEORY-tmpyddfn.md).
+Supports in part, for one pair, and adds a set. The paper separates what
+is afforded to a collective from what a member may realize: the rules for
+realizing a scenario "are not what constitutes that possibility as such"
+(p. 11), and "Ownership gives one an advantage in realizing the
+affordance, but not in possessing it" (p. 11), while "institutions
+determine who is capable of doing what" (p. 10). That is the afforded,
+not realizable case this claim only stipulated, argued from a
+neighbour's car, not observed. Between the two the paper puts a set this
+claim lacks, the specifiable: "While opportunities themselves are not
+exclusive, their specification is" (p. 12), and institutions govern it
+directly (definition 6b, p. 14). Whether the specifiable belongs with the
+settleable or is a fifth set is left open. Nothing on the significant or
+the authorized: evaluation is set aside (p. 8). One caution: on the
+paper's p. 16 a group's opportunities "are determined by what problems
+emerge in the domain of realization", which would make the afforded set
+partly depend on the realizable one for that group. [THEORY-tmpyddfn](../theory.d/THEORY-tmpyddfn.md)
+`corroborates` this claim for the afforded/realizable pair only
+([ARG-tmp6gpme](../arguments.d/ARG-tmp6gpme.md)). The claim's status is unchanged. The wording is the
+reader's (Claude, in this session).
+
+## Note of 2026-12-08: Segundo-Ortin (2022), read
+
+From [NOTE-tmpjojae](../notes.d/NOTE-tmpjojae.md) ([LIT-3730](../literature.d/LIT-3730.md)), filed as [THEORY-tmpt7tsp](../theory.d/THEORY-tmpt7tsp.md). **A parallel at the
+individual level, with a further set: the permitted. No edge.** The
+education of intention is learning "what affordances we are allowed to take
+advantage of" (p. 8), "what affordances are appropriate to seek and
+actualize given the situation" (p. 8). That is a normative filter between
+the available and the salient: what one may seek, learned from others. It is
+the individual counterpart of this claim's authorized set, which is an
+organization's. Roles distribute it, constraining "what affordances can be
+utilized, by whom, and when" (Reed 1993, [LIT-tmpf5sqp](../literature.d/LIT-tmpf5sqp.md), quoted p. 4). The
+paper's cases are of the available and not sought: office tables whose
+climbability is "equally present in all circumstances" (p. 8), and insects
+not perceived as food (pp. 4, 15). They are all at second hand, and all
+individuals'. They are no case of an organization's sets coming apart, so
+no relation is written. The paper also makes salience follow permission
+("it is only after the individuals know what it is acceptable for them to
+do (education of intention) that they can educate their attention", p. 2).
+That runs against the claim's "none of them is fixed by another" for the
+individual case, but only as an ordering of learning, not a fixing of one
+set by another. The claim is unchanged.

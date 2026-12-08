@@ -149,3 +149,18 @@ some groups.
   attributions "extrinsic" (p. 42).
 - **[QUESTION-260](../questions.d/QUESTION-260.md) and [QUESTION-602](../questions.d/QUESTION-602.md).** Bears on both; see the dated
   notes there.
+
+## Note of 2026-12-08: García-Godínez (2024), read
+
+A contrast; no relation. García-Godínez (2024), [LIT-3736](../literature.d/LIT-3736.md), read in full in
+[NOTE-tmpibl46](../notes.d/NOTE-tmpibl46.md), his account [THEORY-tmp7rpxu](THEORY-tmp7rpxu.md), also makes a group's outlook
+bind its members' action, but by present commitment, not by history:
+members are committed by having taken on formal roles to act on the group
+reason, which holds "authoritative character" in their deliberation
+(p. 21) whether or not they care (p. 17). Precedent plays no part. By
+inference, not his statement, his criterion would admit the for-profit
+corporations this account excludes for want of a binding history; his own
+examples are public bodies, a party and a department (p. 20). The two can
+both be right only if they answer different questions: his is what makes
+an institutional action the group's, this one what makes a group a
+minimal agent.

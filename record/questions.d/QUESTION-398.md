@@ -38,6 +38,7 @@ summary: >-
   establish persists". The wording is A's; adopting it is the owner's
   call.
 ---
+<!-- inactive-ok-file: THEORY-tmp2von5 THEORY-tmpqa4cr — Proposed; the readings filed by the lead's run of 2026-12-08, cited in its dated note -->
 <!-- inactive-ok-file: THEORY-2270 THEORY-2269 — Proposed; LEAD-176's readings of 2026-11-22, cited in its dated note -->
 
 # QUESTION-398: Under what conditions does a partial organization become independent of the intervention that originally established it?
@@ -176,3 +177,25 @@ biology asks this question under the name endogenization.
   state, not D at matched intermediate states.
 
 No status change.
+
+
+## Note of 2026-12-08: the adaptive-oscillator and gene-driven active-matter primaries, read
+
+Two primaries were read in the transient-support lead's run ([LEAD-025](../leads.d/LEAD-025.md)).
+
+- **Righetti, Buchli and Ijspeert (2006)** ([LIT-2237](../literature.d/LIT-2237.md), read;
+  [THEORY-tmp2von5](../theory.d/THEORY-tmp2von5.md)) is a clean limit case. A self-sustained oscillator
+  whose frequency parameter the input drives learns the input's frequency
+  and, the paper states, keeps it "even if the input signal disappears".
+  The learned organization is independent of its establishing input at
+  once, because the unit already ran on its own and the input set only a
+  parameter with no decay. Retention is derived from the rule, not shown by
+  a run.
+- **Silverman et al. (2026)** ([LIT-2233](../literature.d/LIT-2233.md), read;
+  [THEORY-tmpqa4cr](../theory.d/THEORY-tmpqa4cr.md)) shows the question's formation-versus-maintenance
+  split in one system: gene expression sets when the active state emerges,
+  while a supplied energy stock sets how long it persists; the active state
+  becomes independent of the expression that established it for a few
+  hours, while still depending on a flux it cannot renew.
+
+No status changes.

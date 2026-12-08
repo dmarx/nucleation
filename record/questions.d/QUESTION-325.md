@@ -78,3 +78,21 @@ read, Sridhar, Biagi & Wake (2026), [NOTE-2299](../notes.d/NOTE-2299.md), and Ve
 down-weighting "uncertain threat cues", which is this question's
 uncertainty side in words, but uncertainty is not estimated, so the
 reading does not bear on which rival holds. No status changes.
+
+## Note of 2026-12-08: three of [LEAD-047](../leads.d/LEAD-047.md)'s nearest designs, read
+
+[LEAD-047](../leads.d/LEAD-047.md)'s readings of 2026-12-08 read Korn et al. (2017; [LIT-3078](../literature.d/LIT-3078.md),
+[NOTE-tmp7aw1i](../notes.d/NOTE-tmp7aw1i.md)), Pittig & Wong (2021; [LIT-3075](../literature.d/LIT-3075.md), [NOTE-tmpq1qj8](../notes.d/NOTE-tmpq1qj8.md)) and
+Vervliet & Indekeu (2015; [LIT-3074](../literature.d/LIT-3074.md), [NOTE-tmptfhv1](../notes.d/NOTE-tmptfhv1.md)). None measures the
+uncertainty estimate about the avoided states or a belief about one's
+own future avoidance, so none bears on which of this question's two
+rivals holds. Each touches the third alternative, an inflated threat
+value, from one side only. In Korn et al. lorazepam reduced caution while
+post-task ratings of the predator's probability did not differ from
+placebo, which tells against the drug effect being a lower probability
+estimate, not against a lower represented cost. In Pittig & Wong an
+incentive or an instruction ended avoidance with threat expectancy still
+high, which an inflated-value account explains by the alternative's
+value. In Vervliet & Indekeu avoidance returned after incomplete
+extinction, which residual threat value explains. Background only; no
+relation written. No status change.

@@ -120,3 +120,24 @@ Added `grounds: THEORY-2389`, an expected reading filed at the owner's direction
 <!-- inactive-ok-file: THEORY-2549 — Proposed; the readings filed from Krier (2026) and the entries this note sets beside it -->
 
 Evidence, written as `corroborates` from [THEORY-2549](../theory.d/THEORY-2549.md). Krier (2026), read in full ([NOTE-2450](../notes.d/NOTE-2450.md)), is itself an instance of the turn: a researcher at Google DeepMind arguing that safety lies in "enforcing structural limits (e.g. through harnesses) and verifying observable behaviours" (p.8), that "There's still much for the AI safety field to import from organisational management, computer security, game theory, and institutional economics" (p.19), and pointing to GDM's control agenda (Phuong et al. 2026), "which Google DeepMind is actively researching … and implementing" (p.22). It supports the claim's first clause, the surrounding organization as an object of alignment research. It bears on the narrowing clause as the claim predicts: the paper's organization is a harness and an institutional order, and it does not integrate how the organization develops. It is independent of the claim's two grounds. No change to the claim.
+
+## Note of 2026-12-08: the turn's works, read
+
+<!-- inactive-ok-file: CLAIM-tmplgoyz THEORY-tmp0z4r9 THEORY-2404 THEORY-2418 THEORY-2389 — Proposed, new or Unfetched; the finding and the readings this note names -->
+
+[LEAD-343](../leads.d/LEAD-343.md) read, of the works this claim names, AI control (Greenblatt et
+al. 2024, [THEORY-2404](../theory.d/THEORY-2404.md), confirmed), and Hadfield, Trivedi and
+Hadfield-Menell (2026), whose reading [THEORY-tmp0z4r9](../theory.d/THEORY-tmp0z4r9.md) corroborates this
+claim's first clause: "normative competence and normative institutions"
+make institutions an object of alignment research. Gabriel and Keeling
+(2025, [LIT-3371](../literature.d/LIT-3371.md)) could not be fetched, so the "fair treatment of claims"
+strand still rests on the expected reading [THEORY-2389](../theory.d/THEORY-2389.md); Gabriel (2020,
+[THEORY-2418](../theory.d/THEORY-2418.md)), read in its place, carries the move to fair principles for AI
+in general. The turn is under way, as the claim says. But the
+organizations it reaches are a democracy, a market's norms and a
+developer's safety protocol, not the organization in which a model acts,
+and none of the works read integrates that organization's development:
+the narrowing of the claim's last clause is borne out, and the finding is
+[CLAIM-tmplgoyz](CLAIM-tmplgoyz.md). Whether "the organization in which a model acts" in this
+claim's statement should read as the deploying organization, which would
+make its first clause too strong for these works, is the owner's.

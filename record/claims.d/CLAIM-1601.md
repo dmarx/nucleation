@@ -124,3 +124,27 @@ pointer to the paperclip material.
 <!-- inactive-ok-file: CLAIM-1630 THEORY-2549 — Proposed; the readings filed from Krier (2026) and the entries this note sets beside it -->
 
 Partial support, no edge. Krier (2026), read in full ([NOTE-2450](../notes.d/NOTE-2450.md)), finds the discourse misframed: its "dominant ontology" of creatures and "singular unitary rational agents" distorts "threat models, economic analysis, and governance prescriptions" (abstract), and many of its ideas "continue to shape" interpretation though "Most frontier researchers have moved well past the older safety literature" (p.1). His diagnosis is the unitary-agent ontology, not the neglect of the organization's development that this claim names. And the paper is itself evidence for the objection [CLAIM-1630](CLAIM-1630.md) (corroborated by [THEORY-2549](../theory.d/THEORY-2549.md)): it is the discourse taking the institutional turn. Read both ways, it narrows the claim toward "insufficiently central", as [CLAIM-1630](CLAIM-1630.md) does. No change to the claim.
+
+## Note of 2026-12-08: seven works of A85's map, read
+
+<!-- inactive-ok-file: CLAIM-tmplgoyz ARG-tmpib8ix THEORY-tmp0z4r9 THEORY-2404 THEORY-2403 — Proposed, new or Unfetched; the finding, its argument and the readings this note names -->
+
+[LEAD-343](../leads.d/LEAD-343.md) read seven works of A85's map in full: Bostrom (2012),
+Hadfield-Menell et al. (2016), Soares et al. (2015), Greenblatt et al.
+(2024), Gabriel (2020), Hadfield-Menell and Hadfield (2018) and Hadfield,
+Trivedi and Hadfield-Menell (2026); Gabriel and Keeling (2025, [LIT-3371](../literature.d/LIT-3371.md))
+could not be fetched. None takes as its object of alignment the
+organization in which a model's capabilities are exercised. The finding is
+[CLAIM-tmplgoyz](CLAIM-tmplgoyz.md), argued by [ARG-tmpib8ix](../arguments.d/ARG-tmpib8ix.md), and it corroborates this claim:
+read strictly, the first defeater is not met by these works. Two come
+near. AI control ([THEORY-2404](../theory.d/THEORY-2404.md)) designs an organization of labour around a
+model but holds the developer's objectives fixed and treats development
+only as a widening capability gap, A85 §17.1's "restricted conception of
+development". Hadfield, Trivedi and Hadfield-Menell ([THEORY-tmp0z4r9](../theory.d/THEORY-tmp0z4r9.md))
+treat jurisdiction, composition and maintenance under change as central,
+for a democracy rather than the deploying organization; read loosely, as
+any organization of which AI is part, the defeater is met by that work.
+Which reading this claim intends is the owner's. Nothing read bears on the
+second defeater, that organizational problems reduce to model-level ones,
+except that Hadfield-Menell and Hadfield ([THEORY-2403](../theory.d/THEORY-2403.md)) argue the reverse:
+model-level misalignment is an instance of the organizational problem.

@@ -28,6 +28,7 @@ summary: >-
   governance emerges from heterogeneous processes; this asks when a nucleus
   becomes one. The wording is A's; adopting it is the owner's call.
 ---
+<!-- inactive-ok-file: THEORY-tmpqa4cr — Proposed; the readings filed by the lead's run of 2026-12-08, cited in its dated note -->
 <!-- inactive-ok-file: CLAIM-956 CLAIM-958 — new, filed under LEAD-093 on 2026-11-22 -->
 <!-- inactive-ok-file: CASE-257 — filed from the exchange of 2026-11-12, Proposed -->
 
@@ -128,3 +129,19 @@ teacher, and each nucleus, once formed, makes teachers.
   for the owner: [CLAIM-956](../claims.d/CLAIM-956.md) and [CLAIM-958](../claims.d/CLAIM-958.md).
 
 No status changes.
+
+
+## Note of 2026-12-08: a gene-driven active material that does not close the loop, read
+
+Silverman et al. (2026) ([LIT-2233](../literature.d/LIT-2233.md), read in full; [THEORY-tmpqa4cr](../theory.d/THEORY-tmpqa4cr.md)),
+read in the transient-support lead's run ([LEAD-025](../leads.d/LEAD-025.md)), is a negative
+instance of the question's most demanding step. Cell-free gene expression
+inside a microtubule sheet makes the sheet's own motors, cross-linkers and
+regulators, and gene circuits program steady, arrested, pulsed and ~30 min
+oscillatory flows. But the material never becomes self-maintaining: it
+makes its own motors yet not its own energy or filaments, and the flow it
+generates does not feed back on the expression that makes the motors
+(Supplementary Fig. 3). It is a productive partial organization that
+assembles and persists without producing the constraints that would
+regenerate it, the transition the question calls the most demanding. The
+authors claim no closure. No status changes.

@@ -91,6 +91,7 @@ summary: >-
   is the assistant's (Claude, in this session); adopting it is the
   owner's call.
 ---
+<!-- inactive-ok-file: THEORY-tmpqa4cr — Proposed; the readings filed by the lead's run of 2026-12-08, cited in its dated note -->
 
 # CLAIM-597: Independent of founders, never of feeders
 
@@ -189,3 +190,18 @@ No status changes.
 - **Support that never ends.** About half of patients whose weaning fails are still on invasive ventilation at a year (Shah, Hart and Kaltsakas, [NOTE-1706](../notes.d/NOTE-1706.md)).
 
 No status changes.
+
+
+## Note of 2026-12-08: a gene-driven active material, read
+
+Silverman et al. (2026) ([LIT-2233](../literature.d/LIT-2233.md), read in full; [THEORY-tmpqa4cr](../theory.d/THEORY-tmpqa4cr.md)),
+read in the transient-support lead's run ([LEAD-025](../leads.d/LEAD-025.md)), is a parallel, not a
+molecular instance of the model. A microtubule active material becomes
+independent of its founding production, the gene expression that made the
+motors, but not of what feeds it: active flow runs on a supplied energy
+stock and ends once the stock is spent, as the claim's decay on withdrawal
+predicts, though the paper plots no decay curve. The filaments and energy
+are supplied at assembly and never replaced from within, which is the
+claim's "every replacement part is supplied from outside". The parallel is
+the reader's; the authors frame the work as programmable active matter,
+not as a model of dependence. No status changes.

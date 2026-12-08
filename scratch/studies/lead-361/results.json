@@ -1,0 +1,62 @@
+{
+  "akhtar_saturation_index": {
+    "spread=0.02,n=100,alpha=0.5": 0.9798,
+    "spread=0.02,n=100,alpha=1.0": 0.8151,
+    "spread=0.02,n=1000,alpha=0.5": 0.9374,
+    "spread=0.02,n=1000,alpha=1.0": 0.1294,
+    "spread=0.02,n=10000,alpha=0.5": 0.8151,
+    "spread=0.02,n=10000,alpha=1.0": 0.0,
+    "spread=0.05,n=100,alpha=0.5": 0.8914,
+    "spread=0.05,n=100,alpha=1.0": 0.3168,
+    "spread=0.05,n=1000,alpha=0.5": 0.6953,
+    "spread=0.05,n=1000,alpha=1.0": 0.0,
+    "spread=0.05,n=10000,alpha=0.5": 0.3168,
+    "spread=0.05,n=10000,alpha=1.0": 0.0
+  },
+  "recht_fit_gap": {
+    "cifar10": {
+      "60": 31.3,
+      "70": 24.4,
+      "80": 17.5,
+      "90": 10.6
+    },
+    "imagenet": {
+      "60": 13.6,
+      "70": 12.5,
+      "80": 11.4,
+      "90": 10.3
+    }
+  },
+  "recht_gap_slope_table1": {
+    "cifar10": [
+      -0.7334966022416392,
+      75.90568352307837
+    ],
+    "imagenet": [
+      -0.007404168716151,
+      11.997549207142354
+    ]
+  },
+  "roelofs_null_sd": {
+    "3788": {
+      "one_point_in_sd_at_p0.5": 4.1,
+      "sd_pct_at_p0.5": 0.245,
+      "sd_pct_at_p0.9": 0.147
+    },
+    "5275": {
+      "one_point_in_sd_at_p0.5": 7.1,
+      "sd_pct_at_p0.5": 0.142,
+      "sd_pct_at_p0.9": 0.085
+    },
+    "7115": {
+      "one_point_in_sd_at_p0.5": 12.2,
+      "sd_pct_at_p0.5": 0.082,
+      "sd_pct_at_p0.9": 0.049
+    },
+    "7634": {
+      "one_point_in_sd_at_p0.5": 1.1,
+      "sd_pct_at_p0.5": 0.897,
+      "sd_pct_at_p0.9": 0.538
+    }
+  }
+}

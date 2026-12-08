@@ -48,6 +48,7 @@ bears_on:
 - QUESTION-040
 - QUESTION-196
 ---
+<!-- inactive-ok-file: CLAIM-1024 — Proposed; named in the dated note of 2026-12-08 on the reusable-holdout readings -->
 <!-- inactive-ok-file: CLAIM-1711 CLAIM-1736 SYNTHESIS-111 — Proposed, Rejected or new; entries this filing cites as open -->
 
 # THEORY-318: DP bounds max-information, hence overfitting
@@ -148,3 +149,19 @@ be depleted by adaptive reuse, a failure distinct from evaluative capture
 ([CLAIM-1736](../claims.d/CLAIM-1736.md)). [CLAIM-1711](../claims.d/CLAIM-1711.md) combines this entry's two bounds
 with Hoeffding's inequality into a certifiable resolution for a benchmark.
 The companion papers are registered ([LIT-3528](../literature.d/LIT-3528.md), [LIT-3479](../literature.d/LIT-3479.md)).
+
+## Note of 2026-12-08: Dwork et al. (2015), the STOC and NeurIPS companion papers, read
+
+The deferred proofs are now read. The two results this entry holds are
+Theorems 13 (with β = 0) and 19 of the NeurIPS paper ([NOTE-tmpqes1d](../notes.d/NOTE-tmpqes1d.md)), with
+the proofs re-derived here on 2026-10-19. Of the "stronger bounds" this
+entry's body lists: Corollary 7 (ε ≤ τ, 6e^{−τ²n}) follows soundly from
+the STOC paper's Theorem 11; Theorem 8 is the STOC Theorem 10, whose
+written proof has a gap ([CLAIM-tmprq7ni](../claims.d/CLAIM-tmprq7ni.md)); Thresholdout's guarantee holds
+as proved ([CLAIM-tmpoc5ie](../claims.d/CLAIM-tmpoc5ie.md)). Two corrections to the body and summary: the
+bound's second term is √(B ln(m/β)/τ) in the SM, not √(B ln(m/β))/τ, and
+the paper's own derivation gives √(B ln(m/(τβ))); and the guarantee
+needs m fixed in advance. The NeurIPS paper's Theorem 20 is the sharper
+i.i.d. bound on max-information that this entry does not hold. On the
+lead's question, what this entry implies for [CLAIM-342](../claims.d/CLAIM-342.md), [CLAIM-1024](../claims.d/CLAIM-1024.md),
+[CLAIM-1183](../claims.d/CLAIM-1183.md) and [CLAIM-1185](../claims.d/CLAIM-1185.md): see the dated note of this date on each.

@@ -100,3 +100,28 @@ intervention without the matched exposure.
   refutation condition, equal sampling with the belief kept, is untested.
 - Not that the studies pointing the other way are wrong; they measure
   scanning without recall, of ambiguous rather than disambiguating scenes.
+
+## Note of 2026-12-08: the near literature read
+<!-- inactive-ok-file: THEORY-tmp1rhvp THEORY-tmpxlei9 THEORY-tmp8bs4c ARG-tmpxhid2 — new; filed by the lead's readings run of 2026-12-08 -->
+
+[LEAD-106](../leads.d/LEAD-106.md)'s readings run read four of the studies this claim lists as
+registered and unread. Two bear on it.
+
+- **Blekic and colleagues** ([THEORY-tmp1rhvp](../theory.d/THEORY-tmp1rhvp.md)), listed above as shorter
+  scanpaths in PTSD "than in trauma-exposed controls" and "in the same
+  direction": read, the contrast with trauma-exposed controls gave
+  p = .046 against the authors' corrected .016, in a speeded face search
+  with no recall and no context. It does not add to this claim's
+  direction; [ARG-tmpxhid2](../arguments.d/ARG-tmpxhid2.md), Rejected, says why. The claim's own route,
+  through Zidda and colleagues, is untouched, and the claim already
+  calls itself weak.
+- **Kimble and colleagues 2014** ([THEORY-tmpxlei9](../theory.d/THEORY-tmpxlei9.md)): more scanning of
+  ambiguous scenes under instructed threat search, in people without
+  PTSD and without recall. As this claim's `defeated_if` foresees, it
+  does not defeat it.
+
+On the second half, Tyson, Ehlers and Wild ([THEORY-tmp8bs4c](../theory.d/THEORY-tmp8bs4c.md)) read as
+described above, with the refinement that the analogue exposure was the
+same in both arms. Andrews and colleagues, read, had exposed controls
+(screened for potentially morally injurious events) and measured brain
+responses, not gaze; it does not bear on the claim.

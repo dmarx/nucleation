@@ -113,3 +113,7 @@ is the interpretive part, and it is where the record already stands:
 ## Note of 2026-12-02: grounded on an expected reading
 
 Added `grounds: THEORY-2399`, an expected reading filed at the owner's direction of 2026-12-02 ("go ahead and write expected readings where they're still needed"). Its first clause is what the reading holds of CIRL: assistance as a cooperative game in which the robot learns a fixed human reward. Under [ADR-167](../decisions.d/ADR-167.md) the reading's Proposed standing carries to this entry, and the dependence marks the work as one to read sooner. The edge is the assistant's (Claude's).
+
+## Note of 2026-12-08: Hadfield-Menell et al. (2016), read
+
+Support for the first clause, through the existing `grounds`. Read in [NOTE-tmpzpzs5](../notes.d/NOTE-tmpzpzs5.md) for [LEAD-343](../leads.d/LEAD-343.md). The paper's parameter is "static" by definition ("Θ a set of possible static reward parameters, only observed by H", Definition 1, p.4), sampled once, and the conclusion asks for "machines that provably converge to the right purpose as they go along" (p.8), a purpose already determinate and waiting to be learned. Its expected reading, [THEORY-2399](../theory.d/THEORY-2399.md), is confirmed by the reading. The second clause, that representing a change does not say which changes are warranted, is not touched by this paper, which does not represent change at all. The wording is the assistant's (Claude, in this session).

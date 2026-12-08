@@ -99,3 +99,13 @@ not easily accessible like Otto's pocket notebook, nor immune to critical
 scrutiny" (p. 7). The authors take this as a reason to leave the first
 wave for the third. No change. The wording is the reader's (Claude, in
 this session).
+
+## Note of 2026-12-08: Gallagher (2013), read
+
+[LIT-3761](../literature.d/LIT-3761.md), read in [NOTE-tmp2ufur](../notes.d/NOTE-tmp2ufur.md) (account [THEORY-tmpy34d4](THEORY-tmpy34d4.md)). It qualifies the
+account's reach, not its argument, as the 2025 paper does above. The
+criteria that make the belief case clear "seem not just too conservative,
+but wrong-headed" (manuscript p. 3) when generalized to all cognition,
+since "neither the standard belief-desire psychology nor these criteria
+necessarily apply to all cognition" (p. 3). The paper does not dispute
+them for belief. No change.

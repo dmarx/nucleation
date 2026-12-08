@@ -115,3 +115,60 @@ socially extended institutions are "built upon (constituted by) social
 interactions" (p. 6) and organized by task dependency, after Slors (p. 6).
 It says how such an institution is sustained, not how it comes to govern
 itself.
+
+## Note of 2026-12-08: Hurley (2008), read
+
+[LIT-3757](../literature.d/LIT-3757.md), read in [NOTE-tmp0bcji](../notes.d/NOTE-tmp0bcji.md). **Background, no relation.** The shared
+circuits model is one individual's subpersonal architecture, not a
+population generating or reproducing a perspective (part 1). On part 2, its
+only self-directed operation is monitoring whether one's own output is
+inhibited, and its deliberation compares simulated results "for the
+closest match to a target" (p. 16), with the target given (p. 12); nothing
+in it examines or revises its targets. The exchange "Susan Hurley Themes"
+tied the model to how a perspective becomes the object of its own
+governance; the paper does not. The question is unchanged. The wording is the reader's (Claude, in this session).
+
+## Note of 2026-12-08: Hurley (1994), read
+
+From Hurley's 1994 lecture "Unity and Objectivity" ([LIT-tmpw84aa](../literature.d/LIT-tmpw84aa.md),
+[NOTE-tmppd0h7](../notes.d/NOTE-tmppd0h7.md)), read as a neighbour of [LIT-3738](../literature.d/LIT-3738.md), her 2003 chapter, which
+could not be fetched. It is not a reading of the chapter. **Background, no
+relation.** The lecture concerns the unity of one subject's consciousness
+at a time, not how a population generates, reproduces or governs a
+perspective. The nearest passage is footnote 14 (p.71). There the same
+external integration might unify consciousness for an acallosal "who has
+depended on them since infancy" and not for "a recently operated
+commissurotomy patient". That bears on how a single unity forms (see
+[QUESTION-607](QUESTION-607.md)), not on either part of this question. The question is
+unchanged.
+
+## Note of 2026-12-08: Segundo-Ortin (2022), read
+
+From [NOTE-tmpjojae](../notes.d/NOTE-tmpjojae.md) ([LIT-3730](../literature.d/LIT-3730.md)), filed as [THEORY-tmpt7tsp](../theory.d/THEORY-tmpt7tsp.md). **A parallel for
+part 1, at the level of individuals; background for part 2. No relation.**
+The paper gives a mechanism by which a community's norms become its
+members' habits without the members representing them: guided
+participation in roles, "By actively participating in social roles,
+individuals educate their intention according to what is socially expected
+from them" (p. 12), with no forcing, "novices need not be forced to comply
+with certain norms" (p. 12). That fits part 1's reproduction without
+reflexive governance, beside the Lewis-Martin note's reproduction without
+endorsement. It is an account of how individuals acquire norms. It does not
+say how the community's norms persist or change as a whole, or who arranges
+the "field of promoted action" (p. 11). On part 2 it has only a hint:
+explicit norms are made "in situ as we reflect upon our habits" (p. 15), and
+making one explicit is "a way to negotiate the situation itself" (fn 13,
+p. 16). That is not developed. The question is unchanged.
+
+## Note of 2026-12-08: Gallagher (2013), read
+
+From [NOTE-tmp2ufur](../notes.d/NOTE-tmp2ufur.md) ([LIT-3761](../literature.d/LIT-3761.md)); its account is [THEORY-tmpy34d4](../theory.d/THEORY-tmpy34d4.md). **Background,
+part 1, no relation.** Mental institutions are made "via our own (shared)
+mental processes, or we inherit them as products constituted in mental
+processes already accomplished by others" (manuscript p. 6), and the
+judgments made through them "contribute to the continued working of the
+system in the form of precedents" (p. 5): reproduction through use,
+described and not explained. On part 2 the paper only asks critical theory
+to "turn its critical reflective eye" on "the instituted practices of such
+reflections" (p. 13), a call for reflexive scrutiny, not conditions for
+it. The question is unchanged.

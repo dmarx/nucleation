@@ -25,6 +25,8 @@ tags:
 date: '2026-12-05'
 source:
 - LIT-3531
+bears_on:
+- QUESTION-580
 summary: >-
   Bich, Organisational teleology 2.0 (2024). The account the record
   expects to draw from the work, attributed at the owner's direction of
@@ -74,3 +76,32 @@ That the work states it, until the work is read. Whether regulation can be
 told from constitutive feedback in a given organism without already assuming
 the verdict is the account's known difficulty, which [THEORY-2221](THEORY-2221.md) states in
 its own terms.
+
+## Note of 2026-12-08: Bich (2024), read
+
+Read in full for [LEAD-393](../leads.d/LEAD-393.md) ([NOTE-tmpcefmd](../notes.d/NOTE-tmpcefmd.md), from HAL hal-04587178). The
+reading **meets this theory's `promote_when`**: Bich states that biological
+purposiveness rests on regulatory control and not on closure of constraints
+alone ("what is required to achieve so, in addition to closure, is
+regulatory control", p. 8; "in a biological organisation there cannot be
+closure without regulation", p. 8). The reading is independent of the
+filing, which was made before the work was read.
+
+Two corrections to the statement as expected:
+
+- **"instead" overstates it.** Bich does not ground purposiveness in
+  regulation in place of closure, but in "regulated closure", the two
+  together: the account "replaces basic closure with regulated closure as
+  the causal regime responsible for self-maintenance" (p. 9). Closure still
+  grounds having a goal; regulation adds pursuing it (p. 10).
+- **"triggered by perturbations" is the 2016 paper's wording**
+  ([THEORY-2221](THEORY-2221.md)), not this one's. Here control constraints are "sensitive to
+  the state of the system or the environment" and modulate "the activity
+  other constraints accordingly" (p. 8); they "evaluate alternative modes
+  of operation" (p. 9) and set system-level "agendas" (p. 9).
+
+The rest stands: closure accounts for the organism's activity contributing
+to its own conditions and not for its acting under changing conditions, and
+the control constraints are second-order, produced by the organism, acting
+on other constraints. Promotion, and whether to revise the statement first,
+is the owner's call. The note is the assistant's (Claude, in this session).

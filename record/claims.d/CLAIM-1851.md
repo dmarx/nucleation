@@ -40,6 +40,7 @@ summary: >-
   A9 of the exchange "Universal Memory Schema Argument"); adopting it is
   the owner's call.
 ---
+<!-- inactive-ok-file: THEORY-tmpy9u7j — Proposed, Rejected or new; entries the readings run of 2026-12-08 cites -->
 <!-- inactive-ok-file: CLAIM-1801 CLAIM-1711 — Proposed; the premises, and the term for evaluative capability -->
 
 # CLAIM-1851: The development of capabilities must be matched by developing and protecting the resolution of the evaluation that judges them
@@ -77,3 +78,16 @@ capabilities are evaluated.**"
 - "Must" is conditional on wanting to keep telling improvements apart.
   The claim does not say how much evaluative development is enough, or
   who governs the protected evaluation.
+
+## Note of 2026-12-08: Akhtar et al. and Roelofs et al., read
+
+Two parallels. Akhtar and colleagues ([NOTE-tmpk9lo8](../notes.d/NOTE-tmpk9lo8.md)) recommend larger
+test sets, uncertainty-aware reporting and lifecycle criteria because
+saturation is "primarily a structural consequence of exposure dynamics and
+measurement resolution" (p. 7), the claim's two sides; their index's
+dependence on test size is partly built in ([CASE-tmp5in95](../cases.d/CASE-tmp5in95.md)), so the
+empirical support is weaker than it reads ([THEORY-tmpy9u7j](../theory.d/THEORY-tmpy9u7j.md)). Roelofs and
+colleagues ([NOTE-tmp87qpn](../notes.d/NOTE-tmp87qpn.md)) find the Kaggle competitions with large
+public–private gaps are those with small test sets and suggest 10,000
+examples as a minimum, the protection side of the claim in one access
+regime.

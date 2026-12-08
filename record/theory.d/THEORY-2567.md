@@ -149,3 +149,18 @@ out otherwise is only each case's verdict, and these are informal.
   are the mentalistic line the chapter argues against (§§5–6). The chapter
   does not deny that corporations are agents, only that their agency
   consists in having attitudes. It is a dated-note matter, not `rivals`.
+
+## Note of 2026-12-08: García-Godínez (2024), read
+
+A contrast on what individuates the group; no relation. García-Godínez
+(2024), [LIT-3736](../literature.d/LIT-3736.md), read in full in [NOTE-tmpibl46](../notes.d/NOTE-tmpibl46.md), his account
+[THEORY-tmp7rpxu](THEORY-tmp7rpxu.md), individuates an institutional group by its formal
+structure, "formal roles associated to deontic powers" entered by
+"formal processes (e.g. elections, appointments)" (p. 14), and says
+nothing of closure or precariousness. The nearest he comes is
+maintenance by design: institutions are built "to endure over time", with
+"mechanisms to ensure that people keep acting on their roles" (p. 17).
+Both draw on Tuomela, and both count a university among the cases that
+qualify (his researcher, p. 16). They differ on why: for this account a
+university passes because its processes sustain one another, for his
+because its members are committed to their roles.
