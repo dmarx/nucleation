@@ -23,7 +23,7 @@ summary: >-
   The wording is A's; adopting it is the owner's call.
 ---
 <!-- inactive-ok-file: THEORY-2600 — new or Proposed; readings cited in the note of 2026-12-08, not leaned on -->
-<!-- inactive-ok-file: THEORY-2471 THEORY-221 THEORY-072 CLAIM-956 CLAIM-958 — Proposed or new; entries this filing cites as open -->
+<!-- inactive-ok-file: THEORY-2471 THEORY-221 CLAIM-956 CLAIM-958 — Proposed or new; entries this filing cites as open -->
 
 # QUESTION-580: Does catalytic closure suffice for organizational closure, or does organizational closure need causal architecture that a collectively autocatalytic set lacks?
 

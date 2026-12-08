@@ -88,7 +88,6 @@ summary: >-
 ---
 <!-- inactive-ok-file: CLAIM-603 — Proposed; cited in the note of 2026-12-06 -->
 <!-- inactive-ok-file: TERM-124 — filed with this claim, Proposed -->
-<!-- inactive-ok-file: CASE-257 — Proposed; the record's entries this claim joins or sets beside, cited with their standing -->
 <!-- inactive-ok-file: THEORY-2627 THEORY-2620 CLAIM-1963 — Proposed; the readings and claim filed by the lead's run of 2026-12-08 -->
 
 # CLAIM-690: Control of terms sorts dependence, not magnitude

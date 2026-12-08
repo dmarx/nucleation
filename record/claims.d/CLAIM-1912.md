@@ -47,7 +47,6 @@ summary: >-
   Advertising Ecosystem"); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: TERM-180 — Proposed; held neighbours -->
 
 # CLAIM-1912: Epistemic abundance is not epistemic resilience, since generated explanations cannot replace observations nobody collected
 

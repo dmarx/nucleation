@@ -1,6 +1,6 @@
 ---
 number: 1343
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmpzas6q
 title: 'Reliance on restraint makes departures costly'

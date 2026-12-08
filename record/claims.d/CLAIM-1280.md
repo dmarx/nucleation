@@ -1,6 +1,6 @@
 ---
 number: 1280
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmpisfi1
 title: 'Resolving ambiguity forms a contract'
@@ -56,7 +56,6 @@ summary: >-
   how ambiguous the relation was. The wording is the assistant's (Claude,
   in this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1329 CLAIM-1276 — Proposed; the entries joined -->
 
 # CLAIM-1280: Resolving ambiguity forms a contract
 

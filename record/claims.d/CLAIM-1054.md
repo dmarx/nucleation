@@ -50,7 +50,6 @@ summary: >-
   exchange "Explain First Contact RL"); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: TERM-164 — Proposed; the claim this complements, the lock-in it extends and the experiment it restates -->
 
 # CLAIM-1054: Routine queries can set a capability trap
 

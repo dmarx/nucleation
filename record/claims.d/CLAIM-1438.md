@@ -74,7 +74,7 @@ summary: >-
   The wording is the assistant's (Claude, in this session); adopting it is
   the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1287 CLAIM-1363 TERM-066 CLAIM-868 CLAIM-1391 THEORY-1738 THEORY-1801 — Proposed, Open or new; the claims and term it uses, its objection, the question, the lead, and the entries it ties to -->
+<!-- inactive-ok-file: TERM-066 CLAIM-868 CLAIM-1391 THEORY-1738 THEORY-1801 — Proposed, Open or new; the claims and term it uses, its objection, the question, the lead, and the entries it ties to -->
 
 # CLAIM-1438: Sycophancy is reflexive control of the evaluator, and reward tampering is its limit
 

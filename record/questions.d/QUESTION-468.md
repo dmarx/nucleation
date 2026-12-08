@@ -38,7 +38,7 @@ summary: >-
 ---
 <!-- inactive-ok-file: THEORY-2616 — Proposed; filed by the readings run of 2026-12-08 -->
 <!-- inactive-ok-file: TERM-124 — filed with this question, Proposed -->
-<!-- inactive-ok-file: CLAIM-670 CLAIM-603 CLAIM-624 — Proposed; the record's nearest entries, cited with their standing -->
+<!-- inactive-ok-file: CLAIM-670 CLAIM-603 — Proposed; the record's nearest entries, cited with their standing -->
 
 # QUESTION-468: How does the record identify exploitation in an organization: what separates it from dependence and from domination, which declared standard supplies the verdict, and who, if anyone, answers for it when the arrangement is not an agent?
 
@@ -184,7 +184,7 @@ The question stays Open.
 
 ## Note of 2026-11-24: the exchange 'Memes, Contracts, and Systemic Normativity', A22
 
-<!-- inactive-ok-file: CLAIM-1209 CLAIM-1309 CLAIM-1219 — new; the claims filed on 2026-11-24 that bear on this question -->
+<!-- inactive-ok-file: CLAIM-1219 — new; the claims filed on 2026-11-24 that bear on this question -->
 
 A22 §19 (ChatGPT, 2026-11-24) answers the first part of the question, what
 separates exploitation from dependence, with three levels, keeping the

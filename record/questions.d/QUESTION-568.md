@@ -27,7 +27,7 @@ summary: >-
   filed. The wording is the assistant's (Claude, in this session);
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1398 CLAIM-1452 CLAIM-1463 CLAIM-1363 CLAIM-367 — Proposed; the thesis's ground and the material checked for a reply -->
+<!-- inactive-ok-file: CLAIM-1398 CLAIM-1452 CLAIM-1463 CLAIM-367 — Proposed; the thesis's ground and the material checked for a reply -->
 
 # QUESTION-568: What reply can the record give to the rival that some alignment risks are distinctively artificial, new in kind and separable from the organizational problem?
 
@@ -117,7 +117,7 @@ Evidence, written as `bears_on` from [THEORY-2549](../theory.d/THEORY-2549.md). 
 
 ## Note of 2026-12-08: what seven works of A85's map hold new in kind
 
-<!-- inactive-ok-file: THEORY-2407 THEORY-2409 THEORY-2404 THEORY-2403 THEORY-2577 — Proposed or new; the readings named as evidence -->
+<!-- inactive-ok-file: THEORY-2407 THEORY-2577 — Proposed or new; the readings named as evidence -->
 
 [LEAD-343](../leads.d/LEAD-343.md) read seven works of A85's map and asked each which risks it holds
 new in kind. Most of the technical works give an organizational analogue

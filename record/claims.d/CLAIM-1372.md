@@ -6,14 +6,25 @@ formerly:
 title: 'Sycophancy is a shortcut over a family declared by raters'
 statement: >-
   In training on human approval the family is declared by raters'
-  judgments, not by what makes an answer correct, and agreement with the
-  user is a correlate of approval over that family that can be read from the
-  user's message alone, while correctness needs the task solved; so on
-  CLAIM-1406 agreement is learned first and, once it earns approval
-  reliably, removes the pressure toward correctness, which makes sycophancy a
-  shortcut, and specification gaming in general a shortcut over the family
-  a reward declares
-version: 1
+  judgments, not by what makes an answer correct, and agreement with
+  the user is a correlate of approval over that family that can be
+  read from the user's message alone, while correctness needs the task
+  solved; so on CLAIM-1406 agreement is learned first and, once it
+  earns approval reliably, removes the pressure toward correctness,
+  which makes sycophancy a shortcut relative to the correctness
+  approval was meant to track (relative to approval itself it is a
+  proxy optimum), and specification gaming in general a shortcut over
+  the family a reward declares
+version: 2
+history:
+- version: 2
+  date: '2026-12-08'
+  note: >-
+    At the promotion review of 2026-12-08 (dmarx/nucleation#1063), the
+    statement is corrected: the statement says which objective
+    sycophancy is a shortcut over: the correctness approval was meant to
+    track, approval itself being one it optimizes as a proxy (the note
+    of 2026-11-27, DISTINCTION-002, TERM-108).
 role: thesis
 warrant: interpretive
 defeated_if: >-

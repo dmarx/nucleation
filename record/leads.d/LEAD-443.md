@@ -28,7 +28,6 @@ summary: >-
   constituents) and is unified by harmonious integration, not by
   convergence on a single perspective.
 ---
-<!-- inactive-ok-file: TERM-162 — Proposed; the promotion rule, the claim this lead advances, and the term it uses -->
 
 # LEAD-443: Find a self-like organization unified by harmonious integration without a single perspective
 

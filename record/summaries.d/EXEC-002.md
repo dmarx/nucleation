@@ -28,9 +28,9 @@ bears_on:
 - QUESTION-457
 - QUESTION-488
 ---
-<!-- inactive-ok-file: SYNTHESIS-118 SYNTHESIS-109 SYNTHESIS-110 SYNTHESIS-111 SYNTHESIS-112 SYNTHESIS-113 SYNTHESIS-114 SYNTHESIS-115 SYNTHESIS-116 SYNTHESIS-122 SYNTHESIS-125 — Proposed; the account this summarizes, its parts, and the exchange accounts that map the newer threads -->
-<!-- inactive-ok-file: CLAIM-1592 CLAIM-1424 TERM-131 — Proposed; the claim filed for this summary, and the load-bearing entries it names as candidates for promotion -->
-<!-- inactive-ok-file: CLAIM-1228 CLAIM-1404 CLAIM-1529 CLAIM-1577 CLAIM-1578 CLAIM-1579 CLAIM-189 — Proposed; the claims the summary reports, cited where it reports them -->
+<!-- inactive-ok-file: SYNTHESIS-118 SYNTHESIS-109 SYNTHESIS-110 SYNTHESIS-111 SYNTHESIS-112 SYNTHESIS-113 SYNTHESIS-114 SYNTHESIS-115 SYNTHESIS-116 SYNTHESIS-125 — Proposed; the account this summarizes, its parts, and the exchange accounts that map the newer threads -->
+<!-- inactive-ok-file: CLAIM-1592 CLAIM-1424 — Proposed; the claim filed for this summary, and the load-bearing entries it names as candidates for promotion -->
+<!-- inactive-ok-file: CLAIM-1228 CLAIM-1404 CLAIM-1577 CLAIM-1578 CLAIM-1579 CLAIM-189 — Proposed; the claims the summary reports, cited where it reports them -->
 
 # EXEC-002: Learning and inquiry
 

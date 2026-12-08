@@ -36,7 +36,7 @@ summary: >-
   after the turns on autonomy, intention and sovereignty. The wording is
   A's; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1398 CLAIM-1443 — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- inactive-ok-file: CLAIM-1398 — Proposed, Rejected or new; entries this filing cites as open -->
 
 # CLAIM-1808: An intelligent process can contribute to danger by serving the purposes it was recruited for exceptionally well
 

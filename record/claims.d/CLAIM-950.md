@@ -77,7 +77,6 @@ summary: >-
   warrant to demonstrated is the owner's call. The wording is the
   assistant's (Claude, in this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: TERM-129 — Proposed or new; the claim this demonstrates, the term it is stated in, and the study that grounds it -->
 
 # CLAIM-950: The competence-restriction loop is demonstrable
 

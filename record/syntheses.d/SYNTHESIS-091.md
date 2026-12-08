@@ -133,10 +133,9 @@ summary: >-
 ---
 <!-- inactive-ok-file: SYNTHESIS-094 — Proposed; the split of organizational-normativity, and the sibling part account, cited at version 2 -->
 <!-- inactive-ok-file: SYNTHESIS-038 THEORY-464 — Proposed; the line's account, and a citation -->
-<!-- inactive-ok-file: CLAIM-511 CLAIM-608 CLAIM-648 CLAIM-649 CLAIM-650 CASE-240 CASE-241 ARG-043 ARG-082 ARG-083 THEORY-220 THEORY-444 — Proposed; components and citations, with their standing -->
+<!-- inactive-ok-file: CLAIM-511 CLAIM-648 CLAIM-649 CASE-240 CASE-241 ARG-043 ARG-082 ARG-083 THEORY-220 — Proposed; components and citations, with their standing -->
 <!-- inactive-ok-file: ARG-081 — Rejected; a component, with its standing -->
 <!-- inactive-ok-file: CASE-263 — Proposed; citations at version 3, with their standing -->
-<!-- inactive-ok-file: CLAIM-624 — Proposed; a citation, with its standing -->
 
 # SYNTHESIS-091: Viability does not settle what ought to persist
 

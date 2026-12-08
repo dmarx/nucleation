@@ -37,7 +37,6 @@ summary: >-
   the owner's call.
 ---
 <!-- inactive-ok-file: ARG-114 — filed from the exchange "Assess Depp Heard Abuse" (2026-11-17), new and Proposed -->
-<!-- inactive-ok-file: CLAIM-624 — Proposed; the record's nearest entries, cited with their standing -->
 
 # CASE-291: Identical harm, different histories of incapacity
 

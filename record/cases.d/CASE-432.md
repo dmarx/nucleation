@@ -36,7 +36,7 @@ summary: >-
   report, unverified until read. The record held no case of a fishery's
   collapse. The wording is A's (ChatGPT, in the exchange "Alignment consequences brainstorm"); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1443 CLAIM-1359 TERM-167 — Proposed or new; the claim this case illustrates and held entries it is set beside -->
+<!-- inactive-ok-file: CLAIM-1359 — Proposed or new; the claim this case illustrates and held entries it is set beside -->
 
 # CASE-432: The collapse of the northern cod fishery
 

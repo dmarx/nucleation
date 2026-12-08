@@ -41,7 +41,6 @@ summary: >-
   the owner's call.
 ---
 
-<!-- inactive-ok-file: THEORY-2418 — Unfetched or Proposed; the work this account is drawn from and the reading of its neighbour -->
 
 # THEORY-2389: Alignment is the fair treatment of the claims of those a system affects, not fidelity to one party
 

@@ -1,6 +1,6 @@
 ---
 number: 1120
-status: Proposed
+status: Active
 status_note: >-
   On 2026-11-23: CASE-396 is now Active and reproduces, and this claim's
   figures match it. It was filed with CLAIM-997 as alternative answers

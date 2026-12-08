@@ -85,10 +85,9 @@ summary: >-
   marked. The wording is A's; adopting it is the owner's call. Moved from [CLAIM-624](../claims.d/CLAIM-624.md) into the SYNTHESIS scheme on 2026-11-07;
   it was admitted as an independent hypothesis under [ADR-075](../decisions.d/ADR-075.md).
 ---
-<!-- inactive-ok-file: CLAIM-624 — filed from the same exchange, Superseded -->
 <!-- inactive-ok-file: SYNTHESIS-004 SYNTHESIS-003 SYNTHESIS-001 — filed from the same exchange, Proposed or Deferred; cited as filed -->
 <!-- inactive-ok-file: CLAIM-016 TERM-086 — Deferred, Proposed; cited with their standing -->
-<!-- inactive-ok-file: CLAIM-614 SYNTHESIS-005 — filed from the same exchange, Proposed; the owner's thesis, A's companion claim and case, and the descriptive synthesis -->
+<!-- inactive-ok-file: SYNTHESIS-005 — filed from the same exchange, Proposed; the owner's thesis, A's companion claim and case, and the descriptive synthesis -->
 <!-- inactive-ok-file: CLAIM-511 SYNTHESIS-007 CLAIM-472 QUESTION-068 — Proposed, Deferred or Superseded; components and boundaries, cited with their standing -->
 
 # SYNTHESIS-002: The wrong beyond violation breaches answerability

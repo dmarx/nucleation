@@ -61,7 +61,6 @@ summary: >-
   whether to adopt the principle, is the owner's. Interpretive. The wording is
   the assistant's (Claude, in this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-960 — new; the rival reading this one is filed beside -->
 <!-- inactive-ok-file: CLAIM-877 — Proposed or new; the case, the term, the bearer reading and the readings cited, with their standing -->
 
 # CLAIM-959: Thick membership can ground associative duties

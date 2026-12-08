@@ -1,6 +1,6 @@
 ---
 number: 1209
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmp05a1l
 title: 'Reliance exposes the party who relies'
@@ -48,7 +48,7 @@ summary: >-
   for the owner to choose between.
 ---
 
-<!-- inactive-ok-file: CLAIM-670 CLAIM-1309 — Proposed; the held routes to exploitation, the alternative reading, and the claims filed with this from U16–U19 -->
+<!-- inactive-ok-file: CLAIM-670 — Proposed; the held routes to exploitation, the alternative reading, and the claims filed with this from U16–U19 -->
 
 # CLAIM-1209: Reliance exposes the party who relies
 

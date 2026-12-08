@@ -40,7 +40,6 @@ summary: >-
   must be genuinely unhelpful. The wording is the assistant's (Claude, in
   this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CASE-388 — Proposed; cited in prose with their standing, whatever it is -->
 
 # LEAD-275: Run the study of project proposals through centralized review, translation support, protected exploration and distributed evaluation, in simulation with a hidden true value, with a fifth arm of standing budgets under centralized review and tasks in which novel inquiry is genuinely unhelpful
 

@@ -1,6 +1,6 @@
 ---
 number: 180
-status: Proposed
+status: Active
 formerly:
 - TERM-tmp35z0s
 title: 'constitutional capability'
@@ -31,7 +31,6 @@ summary: >-
 ---
 
 
-<!-- inactive-ok-file: SYNTHESIS-105 — Proposed; the held frontier vocabulary and governance of governability -->
 
 # TERM-180: constitutional capability
 

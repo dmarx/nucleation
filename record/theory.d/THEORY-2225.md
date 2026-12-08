@@ -1,6 +1,6 @@
 ---
 number: 2225
-status: Proposed
+status: Active
 formerly:
 - THEORY-tmp4qq57
 title: 'Future-self link to posterity is correlational'

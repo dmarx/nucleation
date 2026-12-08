@@ -96,7 +96,6 @@ summary: >-
 <!-- inactive-ok-file: CLAIM-1906 — Proposed or new; cited in the note of 2026-12-06 -->
 <!-- inactive-ok-file: CASE-261 — filed from or for the exchange "Analyze technological civilization trap" (2026-11-13), Proposed -->
 <!-- inactive-ok-file: CASE-249 — Proposed; cited in the note of 2026-11-12 from the exchange of 2026-11-11 -->
-<!-- inactive-ok-file: CLAIM-624 — filed from the same exchange, Proposed -->
 
 # CLAIM-523: Discrepancy to action needs three achievements
 
@@ -258,7 +257,6 @@ raised by different parties. No change.
 
 ## Note of 2026-11-15: where the occasion for an objection lies, from "Assess Depp Heard Abuse"
 
-<!-- inactive-ok-file: CLAIM-710 — filed from the exchange "Assess Depp Heard Abuse", Proposed -->
 
 The owner, U11 of the exchange "Assess Depp Heard Abuse"
 (https://chatgpt.com/share/6afa2a8d-2598-83ea-8d1a-d9ceb992a99c): "we can

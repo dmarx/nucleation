@@ -33,7 +33,7 @@ summary: >-
   [CLAIM-151](../claims.d/CLAIM-151.md), both Proposed. The wording is the assistant's (Claude, in
   this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: SYNTHESIS-066 SYNTHESIS-068 CLAIM-044 CLAIM-151 CLAIM-1280 — Proposed; cited in prose with their standing, whatever it is -->
+<!-- inactive-ok-file: SYNTHESIS-066 SYNTHESIS-068 CLAIM-044 CLAIM-151 — Proposed; cited in prose with their standing, whatever it is -->
 
 # QUESTION-537: Is the relationship an act invokes, a friendship, an employment or an emergency, a communicative kind in the record's sense, a repeatable relational organization partly constituted by roles, norms and expected uptake and recognized only relative to the probes used, so that invoking a relationship can be misread, translated and transported as a communicative kind can?
 

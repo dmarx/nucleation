@@ -25,7 +25,7 @@ summary: >-
   factorization's components. The wording is A's; adopting it is the
   owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1024 CLAIM-1736 THEORY-2462 THEORY-2463 — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- inactive-ok-file: CLAIM-1024 CLAIM-1736 — Proposed, Rejected or new; entries this filing cites as open -->
 
 # LEAD-362: Read the two companion papers of the reusable holdout and check the deferred proofs of Thresholdout's reuse guarantee
 

@@ -85,7 +85,7 @@ summary: >-
   itself about others' power to intervene. The wording is the assistant's
   (Claude, in this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-710 CLAIM-711 — filed from the exchange "Assess Depp Heard Abuse", Proposed -->
+<!-- inactive-ok-file: CLAIM-711 — filed from the exchange "Assess Depp Heard Abuse", Proposed -->
 <!-- inactive-ok-file: THEORY-1920 THEORY-1938 — filed from the exchange or its readings, Proposed -->
 
 # CLAIM-706: Impedance, constraint and opportunity vary apart

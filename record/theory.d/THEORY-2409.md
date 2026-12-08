@@ -1,6 +1,6 @@
 ---
 number: 2409
-status: Proposed
+status: Active
 formerly:
 - THEORY-tmpp3j2i
 promote_when: >-

@@ -75,7 +75,7 @@ works:
 - governance-of-possibility
 - governance-of-becoming
 ---
-<!-- inactive-ok-file: CLAIM-710 CLAIM-711 CLAIM-730 — Proposed; the design carried out and the entries the result bears on -->
+<!-- inactive-ok-file: CLAIM-711 CLAIM-730 — Proposed; the design carried out and the entries the result bears on -->
 
 # CLAIM-879: Earlier irreversibility erodes oversight gradually
 

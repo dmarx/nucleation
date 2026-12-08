@@ -48,8 +48,7 @@ complements:
 - CLAIM-250
 - CLAIM-299
 ---
-<!-- inactive-ok-file: CLAIM-250 — Proposed; filed 2026-10-12 from the interlocutor's reading as advice, cited in a note as open -->
-<!-- inactive-ok-file: CLAIM-034 CLAIM-178 CLAIM-191 — Proposed; open, and cited as open: under test, not settled -->
+<!-- inactive-ok-file: CLAIM-034 CLAIM-191 — Proposed; open, and cited as open: under test, not settled -->
 
 # CLAIM-189: Arguments need traceability, not fidelity
 

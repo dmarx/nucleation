@@ -49,7 +49,6 @@ summary: >-
 ---
 <!-- inactive-ok-file: THEORY-2217 THEORY-1653 — Proposed; the reading of Dorsch, Coeckelbergh and Vierkant, 2026-11-22, and held evidence set beside it -->
 <!-- inactive-ok-file: THEORY-1824 — Proposed, filed 2026-11-12 -->
-<!-- inactive-ok-file: CLAIM-614 CLAIM-624 — filed from the same exchange, Proposed; the owner's thesis and A's answers -->
 
 # QUESTION-441: What exactly is the counter-normativity committed by a self-maintaining organization that harms and reproduces the representational projections that make the harm non-legible, what makes it reproductive, and when is it the organization's own rather than its participants'?
 

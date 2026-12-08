@@ -1,6 +1,6 @@
 ---
 number: 250
-status: Proposed
+status: Active
 status_note: >-
   On 2026-10-30: It is a normative proposal with no ground or premise of
   its own. The justification its note of 2026-10-15 names, CLAIM-295, is

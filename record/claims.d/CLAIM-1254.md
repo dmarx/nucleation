@@ -47,9 +47,8 @@ summary: >-
   "Memes, Contracts, and Systemic Normativity"); adopting it is the owner's
   call.
 ---
-<!-- inactive-ok-file: CLAIM-1250 — not in force; named in the line-hygiene history note as relation targets -->
 
-<!-- inactive-ok-file: CLAIM-614 CLAIM-624 CLAIM-1274 CLAIM-1313 — Proposed, Deferred or Rejected; filed or cited in the filing of the exchange 'Memes, Contracts, and Systemic Normativity', whatever their standing -->
+<!-- inactive-ok-file: CLAIM-1274 — Proposed, Deferred or Rejected; filed or cited in the filing of the exchange 'Memes, Contracts, and Systemic Normativity', whatever their standing -->
 
 # CLAIM-1254: Three authorities that conservatism conflates
 

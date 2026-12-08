@@ -82,7 +82,7 @@ summary: >-
   The wording is the assistant's (Claude, in this session); adopting it is
   the owner's call.
 ---
-<!-- inactive-ok-file: THEORY-343 CLAIM-314 CLAIM-295 — Proposed; cited as readings and open claims, nothing here rests on their being settled -->
+<!-- inactive-ok-file: THEORY-343 CLAIM-314 — Proposed; cited as readings and open claims, nothing here rests on their being settled -->
 
 # CLAIM-891: One cost model prices bugs, arguments and bins
 

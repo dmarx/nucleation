@@ -59,7 +59,6 @@ works:
 - governance-of-becoming
 - organizational-origins-of-misalignment
 ---
-<!-- inactive-ok-file: CLAIM-624 — Proposed; the record's nearest entries, cited with their standing -->
 
 # CLAIM-725: Satisfaction conditions do not carry warrant
 

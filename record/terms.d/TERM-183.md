@@ -31,7 +31,6 @@ summary: >-
   bind it. The wording is the assistant's (Claude, in this session);
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: DISTINCTION-003 CLAIM-1375 — Proposed or new; the distinction that binds it, the reading lead, and the table of metric failures -->
 
 # TERM-183: Goodhart effect
 

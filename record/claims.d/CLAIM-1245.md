@@ -77,7 +77,7 @@ the narrowing.
 
 ## Note of 2026-11-24: its bearing on the exchange's critique of conservatism, the closing pass
 
-<!-- inactive-ok-file: CLAIM-1294 CLAIM-1266 — Proposed; filed from the same exchange -->
+<!-- inactive-ok-file: CLAIM-1294 — Proposed; filed from the same exchange -->
 
 A38 §3 and A40 §4.2 ([CLAIM-1294](CLAIM-1294.md)) charge strong preservationist
 conservatism with treating "historical endurance as a general presumption

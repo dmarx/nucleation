@@ -1,6 +1,6 @@
 ---
 number: 177
-status: Proposed
+status: Active
 formerly:
 - CASE-tmpx4tix
 title: 'Hodgkinia in cicadas'

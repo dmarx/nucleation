@@ -45,7 +45,7 @@ summary: >-
   session); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-1861 CASE-464 TERM-234 CLAIM-181 — Proposed; the alternative reading, the episode, the term and the claim it is set beside -->
+<!-- inactive-ok-file: CLAIM-1861 CASE-464 TERM-234 — Proposed; the alternative reading, the episode, the term and the claim it is set beside -->
 
 # CLAIM-1862: A constraint that refuses the narrow fix can force a general one
 

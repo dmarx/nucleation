@@ -69,7 +69,6 @@ summary: >-
   the penalty, makes inquiry a loss. The wording is the assistant's
   (Claude, in this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1120 — new; filed by the lead run of 2026-11-23 -->
 
 # CLAIM-997: Violation penalty bites only where inquiry pays
 

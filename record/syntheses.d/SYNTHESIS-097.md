@@ -38,7 +38,7 @@ summary: >-
   2026-11-15 from the continuation of the exchange "Explain String
   Theory", and all are Proposed. It maps them and adds nothing.
 ---
-<!-- inactive-ok-file: SYNTHESIS-026 SYNTHESIS-029 SYNTHESIS-034 SYNTHESIS-096 CLAIM-698 CLAIM-696 CASE-270 CASE-272 CLAIM-263 THEORY-022 THEORY-1872 — Proposed; the components, the entries they cite and the decisions this account follows -->
+<!-- inactive-ok-file: SYNTHESIS-026 SYNTHESIS-029 SYNTHESIS-034 CLAIM-698 CLAIM-696 CASE-270 CASE-272 CLAIM-263 THEORY-022 THEORY-1872 — Proposed; the components, the entries they cite and the decisions this account follows -->
 
 # SYNTHESIS-097: Modes in learned networks: a hypothesis, untested
 

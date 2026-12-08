@@ -30,7 +30,6 @@ summary: >-
   Four of the six were never tried and are cheap. From the record's
   Deferred and Unfetched works. Filed by the backlog audit of 2026-11-19.
 ---
-<!-- inactive-ok-file: CLAIM-624 — Deferred, Proposed, Unfetched; cited in the backlog audit of 2026-11-19 -->
 <!-- inactive-ok-file: THEORY-2616 — Proposed; filed by the readings run of 2026-12-08 -->
 
 # LEAD-130: Read the works on epistemic oppression and exploitation

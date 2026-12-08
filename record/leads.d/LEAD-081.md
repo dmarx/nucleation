@@ -34,7 +34,6 @@ summary: >-
   Named in [CLAIM-500](../claims.d/CLAIM-500.md) and [CLAIM-357](../claims.d/CLAIM-357.md). Filed by the backlog audit of
   2026-11-19.
 ---
-<!-- inactive-ok-file: CLAIM-500 — Proposed; cited in the backlog audit of 2026-11-19 -->
 
 # LEAD-081: Run the discriminating experiment on governance-induced frustration: intervene on the allocation of influence while search and information stay fixed, with declared demands and a feasible-update oracle
 

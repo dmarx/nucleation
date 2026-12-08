@@ -264,7 +264,6 @@ procedure, justifying the resolution, for one measurement practice. The
 question stays Open.
 
 ## Note of 2026-11-23: governance that keeps the demand set small, from [LEAD-181](../leads.d/LEAD-181.md)
-<!-- inactive-ok-file: CLAIM-1120 — new; filed by the lead run of 2026-11-23 -->
 
 [CASE-396](../cases.d/CASE-396.md) models the demand set as fixed and independently specified,
 with the recognized part of it set by the institution's inquiry. Under

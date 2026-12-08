@@ -189,7 +189,6 @@ requirements". [CASE-249](../cases.d/CASE-249.md) gives a design that would test
 incentive produces avoidance of inquiry.
 
 ## Note of 2026-11-23: the incentive in an adaptive institution, from [LEAD-181](../leads.d/LEAD-181.md)
-<!-- inactive-ok-file: CLAIM-1120 — new; filed by the lead run of 2026-11-23 -->
 
 [CASE-396](../cases.d/CASE-396.md) runs [CASE-249](../cases.d/CASE-249.md)'s design. Under this claim's governance the
 institution's optimal and learned inquiry is nil in every setting, while it

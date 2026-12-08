@@ -56,7 +56,7 @@ summary: >-
   call.
 ---
 
-<!-- inactive-ok-file: CLAIM-811 CLAIM-843 — Proposed; claims filed with this one -->
+<!-- inactive-ok-file: CLAIM-843 — Proposed; claims filed with this one -->
 <!-- inactive-ok-file: ARG-137 — new and Proposed or Rejected, filed from the exchange "Rich Get Richer Power Laws" on 2026-11-21 -->
 <!-- inactive-ok-file: THEORY-2163 THEORY-2164 ARG-157 — Proposed or Rejected; filed 2026-11-21 from the readings of Amari, Park & Ozeki and Wei et al. -->
 

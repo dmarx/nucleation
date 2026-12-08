@@ -41,7 +41,6 @@ summary: >-
   after the turns on autonomy, intention and sovereignty. The wording is
   A's; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: TERM-129 — Proposed, Rejected or new; entries this filing cites as open -->
 
 # CLAIM-1741: Capability is what an organization can do, knowledge a truth-connected kind of capability, and intelligence concerns how acquiring capabilities would change its inquiry
 

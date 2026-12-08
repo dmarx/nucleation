@@ -63,7 +63,7 @@ integrates:
 - ARG-041
 - QUESTION-335
 ---
-<!-- inactive-ok-file: ARG-041 CASE-164 CLAIM-142 CLAIM-295 SYNTHESIS-017 SYNTHESIS-029 SYNTHESIS-048 SYNTHESIS-054 SYNTHESIS-064 — Proposed; a component, the claims and case cited as filed, the other lines' accounts that already integrate members, and the decisions this account is drafted under -->
+<!-- inactive-ok-file: ARG-041 CASE-164 CLAIM-142 SYNTHESIS-017 SYNTHESIS-029 SYNTHESIS-048 SYNTHESIS-054 SYNTHESIS-064 — Proposed; a component, the claims and case cited as filed, the other lines' accounts that already integrate members, and the decisions this account is drafted under -->
 <!-- inactive-ok-file: THEORY-787 — Rejected; the account the causal members replace, cited as rejected -->
 <!-- inactive-ok-file: SYNTHESIS-073 SYNTHESIS-088 — Proposed; cited with its standing -->
 <!-- inactive-ok-file: THEORY-2205 — Proposed; the reading of Shalizi and Moore, 2026-11-22 -->

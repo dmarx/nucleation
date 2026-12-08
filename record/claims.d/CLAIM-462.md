@@ -90,7 +90,6 @@ bears_on:
 ---
 <!-- inactive-ok-file: CLAIM-1777 — Proposed, Rejected or new; entries this filing cites as open -->
 <!-- inactive-ok-file: THEORY-1923 — Proposed or Deferred; filed from the exchange "Assess Depp Heard Abuse" or its readings, cited with its standing -->
-<!-- inactive-ok-file: CLAIM-624 — filed from the same exchange, Proposed -->
 
 # CLAIM-462: Effectiveness can grow as correctability decays
 

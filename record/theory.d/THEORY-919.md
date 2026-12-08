@@ -1,6 +1,6 @@
 ---
 number: 919
-status: Proposed
+status: Active
 status_note: >-
   On 2026-10-30: The long-run persistence rests on first stages the
   author concedes are weak (Kleibergen-Paap F 3–8), and the 2015 draft

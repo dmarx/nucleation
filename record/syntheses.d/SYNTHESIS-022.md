@@ -1,6 +1,6 @@
 ---
 number: 22
-status: Proposed
+status: Current
 formerly:
 - SYNTHESIS-tmpkcch3
 title: 'Being felt is held apart from being functional'

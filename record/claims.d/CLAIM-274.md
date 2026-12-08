@@ -61,7 +61,6 @@ summary: >-
   corruption is high early and low late. This is a feedback from pattern to
   flow, and it answers [QUESTION-085](../questions.d/QUESTION-085.md) in part. Untested on the logs.
 ---
-<!-- inactive-ok-file: THEORY-072 — Proposed; claims and readings cited as open -->
 
 # CLAIM-274: A shared canvas sets its own cooling schedule
 

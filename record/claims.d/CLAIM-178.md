@@ -1,6 +1,6 @@
 ---
 number: 178
-status: Proposed
+status: Active
 status_note: >-
   On 2026-10-29: It generalizes from one exchange ([CLAIM-324](CLAIM-324.md)) to any
   draft written straight from an exchange, and the comparison its defeat

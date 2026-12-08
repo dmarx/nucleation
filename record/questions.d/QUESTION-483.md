@@ -39,7 +39,7 @@ summary: >-
   is A's, and adopting it is the owner's call.
 ---
 <!-- inactive-ok-file: CLAIM-747 — filed from the exchange "Assess Depp Heard Abuse" (2026-11-17), new and Proposed -->
-<!-- inactive-ok-file: CLAIM-624 THEORY-122 — Proposed; the record's nearest entries, cited with their standing -->
+<!-- inactive-ok-file: THEORY-122 — Proposed; the record's nearest entries, cited with their standing -->
 
 # QUESTION-483: Does the record's organizational account only supplement contractualism, or does it show an allocation or transformation of normative powers that reasonable rejection cannot explain without importing principles of standing or authority?
 

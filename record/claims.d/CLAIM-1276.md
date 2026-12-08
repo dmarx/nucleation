@@ -1,6 +1,6 @@
 ---
 number: 1276
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmpgx2ej
 title: 'Unresolved misunderstanding can be productive'
@@ -43,7 +43,6 @@ summary: >-
   clarification is one way to manage it. The wording is the assistant's
   (Claude, in this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1329 — not in force; named in the history note of the ADR-085 sweep as the entries this one relates to -->
 
 # CLAIM-1276: Unresolved misunderstanding can be productive
 

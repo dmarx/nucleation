@@ -47,7 +47,6 @@ summary: >-
   adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CASE-388 — Proposed; the claims it would bear on, the studies it is set beside, and the trap and authorization claims -->
 
 # CASE-395: Research organizations facing novel inquiries
 

@@ -40,7 +40,6 @@ summary: >-
 bears_on:
 - QUESTION-007
 ---
-<!-- inactive-ok-file: SYNTHESIS-023 — Proposed; cited in the note of 2026-11-12 -->
 <!-- inactive-ok-file: CLAIM-016 QUESTION-007 — Deferred; set aside, and cited to say what was set aside with it -->
 
 # CLAIM-104: Authenticity grounds normativity downward only

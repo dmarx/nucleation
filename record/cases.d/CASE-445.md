@@ -34,7 +34,6 @@ summary: >-
   is a familiar kind of incident. The construction is A's (ChatGPT, at A5
   of the exchange); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1266 — Proposed; cited as the remover's side of the same situation -->
 
 # CASE-445: The delay removed as unnecessary
 

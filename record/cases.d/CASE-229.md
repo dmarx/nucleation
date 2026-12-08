@@ -48,8 +48,6 @@ summary: >-
   the case, not something it shows any organization has. Proposed. The
   wording is A's; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-624 — filed from the exchange "Individuation, Possibility, and Disposition", Proposed; the claim this case is built for -->
-<!-- inactive-ok-file: CLAIM-614 — filed from the same exchange, Proposed; the owner's thesis whose defeater the case meets -->
 <!-- inactive-ok-file: CLAIM-511 — Proposed; the unconditional duty the record disclaims, and the relational wrong's home, cited with their standing -->
 
 # CASE-229: Institutions A and B under a review duty

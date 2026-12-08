@@ -59,7 +59,6 @@ summary: >-
   session) in the owner's terms; the claim is the owner's.
 ---
 <!-- inactive-ok-file: THEORY-1813 — Proposed, filed 2026-11-12 -->
-<!-- inactive-ok-file: CLAIM-624 — Proposed; the counter-corrective model and occlusion, from which the routes are distinguished -->
 
 # CLAIM-657: Two non-censoring routes to normative ignorance
 

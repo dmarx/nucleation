@@ -48,7 +48,7 @@ summary: >-
   from steam, and the abandoned building. Proposed. The variants'
   wording is A's; adopting them is the owner's call.
 ---
-<!-- inactive-ok-file: THEORY-444 THEORY-220 THEORY-628 THEORY-217 — Proposed; readings cited for what they hold, with their standing -->
+<!-- inactive-ok-file: THEORY-220 THEORY-628 THEORY-217 — Proposed; readings cited for what they hold, with their standing -->
 <!-- inactive-ok-file: CASE-240 — filed from the same exchange, Proposed -->
 
 # CASE-243: Smoke detector in an empty building

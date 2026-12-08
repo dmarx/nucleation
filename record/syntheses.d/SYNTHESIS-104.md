@@ -1,6 +1,6 @@
 ---
 number: 104
-status: Proposed
+status: Current
 formerly:
 - SYNTHESIS-tmpzqep9
 title: 'Accountability without blame is proposed'
@@ -125,7 +125,7 @@ summary: >-
 <!-- inactive-ok-file: TERM-127 CASE-291 — components, filed from the exchange "Assess Depp Heard Abuse" on 2026-11-17, new and Proposed or Open -->
 <!-- inactive-ok-file: CLAIM-712 CASE-277 ARG-112 — components at version 2, filed from the first share of the same exchange on 2026-11-16, Proposed -->
 <!-- inactive-ok-file: CLAIM-707 CLAIM-708 CLAIM-715 CLAIM-729 ARG-114 SYNTHESIS-102 SYNTHESIS-099 SYNTHESIS-094 — filed from the same exchange or its readings, Proposed; citations, and the sibling part account -->
-<!-- inactive-ok-file: CLAIM-624 THEORY-122 THEORY-147 THEORY-207 — Proposed; citations, with their standing -->
+<!-- inactive-ok-file: THEORY-122 THEORY-147 THEORY-207 — Proposed; citations, with their standing -->
 <!-- inactive-ok-file: QUESTION-068 — Deferred; citations, with their standing -->
 <!-- inactive-ok-file: THEORY-1912 THEORY-1942 THEORY-1915 THEORY-1946 THEORY-1958 THEORY-1974 THEORY-1987 — readings of 2026-11-16 or 2026-11-18, Proposed; cited as the support each component has -->
 

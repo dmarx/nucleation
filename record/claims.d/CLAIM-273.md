@@ -115,7 +115,7 @@ summary: >-
   design, not from an instability (CASE-079; Adams et al. corroborate). No
   thermodynamic quantity is defined.
 ---
-<!-- inactive-ok-file: CLAIM-274 THEORY-224 CLAIM-163 THEORY-072 THEORY-220 — Proposed; readings and claims cited as open, nothing here rests on their being settled -->
+<!-- inactive-ok-file: CLAIM-274 THEORY-224 CLAIM-163 THEORY-220 — Proposed; readings and claims cited as open, nothing here rests on their being settled -->
 
 # CLAIM-273: r/place art is an imported dissipative structure
 

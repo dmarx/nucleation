@@ -53,7 +53,6 @@ summary: >-
   manuscript draft on it. The wording is A's (ChatGPT, at A28 of the
   exchange "Propose Executive Summaries"); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1529 — Proposed; the non-composition claim and the distributed-alignment and reciprocal-specification claims this one sits beside -->
 
 # CLAIM-1597: Alignment concerns the organization of a developing service relationship, not only the producer's fidelity
 

@@ -1,6 +1,6 @@
 ---
 number: 87
-status: Proposed
+status: Current
 formerly:
 - SYNTHESIS-tmpsomlg
 title: 'Banning self-grants leaves authority amplifiable'

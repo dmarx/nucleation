@@ -75,7 +75,7 @@ summary: >-
   Propose Executive Summaries"); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-1398 TERM-181 — Proposed; the term it separates, and the claims stated in it -->
+<!-- inactive-ok-file: CLAIM-1398 — Proposed; the term it separates, and the claims stated in it -->
 
 # DISTINCTION-015: A criterion's validated domain, authorized jurisdiction, legitimate jurisdiction and effective reach can each come apart
 

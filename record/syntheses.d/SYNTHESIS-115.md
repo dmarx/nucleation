@@ -77,10 +77,10 @@ integrates:
 - CLAIM-664
 ---
 
-<!-- inactive-ok-file: CLAIM-772 CLAIM-776 CLAIM-768 CLAIM-790 CLAIM-793 CLAIM-789 CLAIM-315 — Proposed or Open; filed on 2026-11-21 and cited in these notes -->
+<!-- inactive-ok-file: CLAIM-772 CLAIM-776 CLAIM-768 CLAIM-790 CLAIM-793 — Proposed or Open; filed on 2026-11-21 and cited in these notes -->
 
 <!-- inactive-ok-file: ARG-035 CLAIM-191 CLAIM-189 SYNTHESIS-066 RETRO-004 — Proposed or Open; components of this account, cited with their standing -->
-<!-- inactive-ok-file: CLAIM-778 CLAIM-180 CLAIM-807 ARG-139 — Proposed; filed or revised 2026-11-21 and cited in the note of that date -->
+<!-- inactive-ok-file: CLAIM-778 CLAIM-180 ARG-139 — Proposed; filed or revised 2026-11-21 and cited in the note of that date -->
 # SYNTHESIS-115: Transmission forgets; records secure traceability
 
 *A thematic account, across lines, of principle P9 of the owner's manuscript (scratch/manuscripts/from-obstruction-to-reorganization/, §7.1, on its own branch). Filed at the owner's direction on 2026-11-20 after an independent reader's audit found the principle to be a conjunction of entries the record holds rather than a claim with content of its own ([ADR-075](../decisions.d/ADR-075.md), step 5; workbench entry of this date). It adds nothing; its standing is its components'. Its scope is a theme, not a line or a part of one, which [ADR-083](../decisions.d/ADR-083.md)'s one account per scope does not anticipate.*

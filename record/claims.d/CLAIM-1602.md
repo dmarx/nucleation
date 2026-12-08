@@ -50,7 +50,6 @@ summary: >-
   not state. The wording is A's (ChatGPT, at A35 of the exchange "Propose
   Executive Summaries"); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-250 — Proposed; the held neighbour on what a revised argument preserves -->
 
 # CLAIM-1602: A memory should keep unresolved obstructions, not only solutions
 

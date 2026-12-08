@@ -215,7 +215,6 @@ Bearing: an extension of the claim's residual control to interprocess
 contracts, and a reading of it as part of an organization's character
 ([CLAIM-1270](CLAIM-1270.md)). The claim is unchanged. The wording of this note is the assistant's (Claude, in this session), reporting A's (ChatGPT's) text; adopting what it reports is the owner's call.
 
-<!-- inactive-ok-file: CLAIM-1270 — Proposed or Deferred; cited in the note of 2026-11-24 from the exchange 'Memes, Contracts, and Systemic Normativity', whatever its standing -->
 
 ## Note of 2026-11-24: the exchange 'Memes, Contracts, and Systemic Normativity', A48 §§7–8
 

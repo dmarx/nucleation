@@ -51,7 +51,7 @@ works:
 - hyperarticles
 - organizational-origins-of-misalignment
 ---
-<!-- inactive-ok-file: CLAIM-178 CLAIM-1325 CLAIM-1283 CLAIM-1306 — Proposed; the premise that a manuscript is a view, the assistant's reading of why audiences need different views, the owner's publishing thesis, and A's rule for when views are separate contributions -->
+<!-- inactive-ok-file: CLAIM-1325 CLAIM-1283 CLAIM-1306 — Proposed; the premise that a manuscript is a view, the assistant's reading of why audiences need different views, the owner's publishing thesis, and A's rule for when views are separate contributions -->
 
 # CLAIM-1292: One tangle need not be a flood of papers
 

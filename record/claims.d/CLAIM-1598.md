@@ -52,7 +52,6 @@ summary: >-
   not written here. The wording is A's (ChatGPT, at A20 of the exchange
   "Propose Executive Summaries"); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1287 — Proposed; the institutional claim this result would serve and its readings -->
 
 # CLAIM-1598: A monotone continuation value makes weakening a constraint instrumentally valuable
 

@@ -193,7 +193,6 @@ No status changes.
 
 [LEAD-036](../leads.d/LEAD-036.md) ran [QUESTION-386](../questions.d/QUESTION-386.md)'s funding loop under A's rule B_{t+1} = B̄ + ηM_t, with competence bought from the budget and a capability committed only when competent enough ([CASE-343](../cases.d/CASE-343.md)). It bears on the scope stated under "What it does not say": a floor B̄ breaks this claim's argument, but where the floor alone sustains competence below the level at which the capability is used, the same loss returns, after a stretch without use set by the decay rate rather than after one held period, and only funding maintenance apart from use prevents it ([CLAIM-921](CLAIM-921.md)). No status changes.
 
-<!-- inactive-ok-file: TERM-167 — Proposed; filed in this filing of 2026-11-22 (second share) -->
 
 ## Note of 2026-11-22: the industrial reading
 

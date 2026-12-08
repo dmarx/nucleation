@@ -46,7 +46,7 @@ summary: >-
   (ChatGPT, at A27 of the exchange "Contemporary Advertising Ecosystem");
   adopting it is the owner's call. A30 restates it (A30 §II.1).
 ---
-<!-- inactive-ok-file: CLAIM-1800 CLAIM-1367 TERM-181 — Proposed; the nearest held mechanisms and the concept A30 invokes -->
+<!-- inactive-ok-file: CLAIM-1800 CLAIM-1367 — Proposed; the nearest held mechanisms and the concept A30 invokes -->
 
 # CLAIM-1884: Selling access to an agent's attention differs from selling influence over authority it delegated for another purpose
 

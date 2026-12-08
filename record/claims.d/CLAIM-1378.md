@@ -56,7 +56,6 @@ summary: >-
   wording is A's; adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: TERM-167 — Proposed; the kernel A5 names -->
 
 # CLAIM-1378: A collective can want a transition and lack the readiness for it
 

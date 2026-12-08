@@ -1,6 +1,6 @@
 ---
 number: 1287
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmpjnly0
 version: 3
@@ -70,7 +70,6 @@ summary: >-
   Normativity"); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-624 — Proposed; the held neighbours, Doctorow's accounts and the term -->
 
 # CLAIM-1287: Narrow optimizers value weakening constraints
 
@@ -148,7 +147,6 @@ session); adopting it is the owner's call.
 
 ## Note of 2026-11-26: the exchange "Alignment consequences brainstorm" (ChatGPT, U6–A11)
 
-<!-- inactive-ok-file: TERM-181 CLAIM-1443 CLAIM-1375 — new; the term and the claims of 2026-11-26 that apply this one -->
 
 Support for an application. A11 §5 calls this claim "the single most
 relevant entry" for the paperclip maximizer, "a much closer sociological

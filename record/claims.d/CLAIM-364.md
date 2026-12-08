@@ -199,7 +199,6 @@ longer objects to [CLAIM-362](CLAIM-362.md), which it never said fails.
 The case is not filed separately. No status changes.
 
 ## Note of 2026-11-17: an institutional instance, from "Assess Depp Heard Abuse"
-<!-- inactive-ok-file: CLAIM-710 — Proposed or Open; filed from the first share of the same exchange (PR 510) and reconciled with this filing on 2026-11-18 -->
 
 A23 §1 of the exchange "Assess Depp Heard Abuse" (2026-11-15): a hiring
 committee needs three meetings before rejecting a candidate, and "An

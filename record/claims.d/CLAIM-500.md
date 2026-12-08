@@ -1,6 +1,6 @@
 ---
 number: 500
-status: Proposed
+status: Active
 status_note: >-
   On 2026-10-30: No case has been tested. The discriminating experiment
   A39 proposed, CASE-099 with declared demands and a feasible-update

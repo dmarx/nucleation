@@ -1,6 +1,6 @@
 ---
 number: 2314
-status: Proposed
+status: Active
 formerly:
 - THEORY-tmpaxrfe
 promote_when: >-
@@ -8,8 +8,22 @@ promote_when: >-
   right is not asserted.
 title: 'Emotions have social functions at four levels'
 statement: >-
-  Keltner and Haidt propose that emotions serve social functions at four levels of analysis: for the individual, informing about social events; in the dyad, communicating states and intentions and evoking responses in others; in the group, defining boundaries, roles and status and coordinating action; and in the culture, marking identity and teaching norms
-version: 1
+  Keltner and Haidt propose that emotions serve social functions at
+  four levels of analysis: for the individual, informing about social
+  events; in the dyad, communicating states and intentions, evoking
+  responses in others and coordinating action; in the group, defining
+  boundaries, roles and status and helping meet shared goals; and in
+  the culture, marking identity, teaching norms and perpetuating
+  cultural ideologies and power structures
+version: 2
+history:
+- version: 2
+  date: '2026-12-08'
+  note: >-
+    At the promotion review of 2026-12-08 (dmarx/nucleation#1063), the
+    statement is corrected: coordinating action moved to the dyad, the
+    group given helping meet shared goals, and ideology and power
+    structures added to the culture, as NOTE-2539 reads the paper.
 tags:
 - emotion-and-affect
 - social-science

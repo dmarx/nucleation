@@ -28,7 +28,7 @@ summary: >-
   the owner's; the comparison class and the test are A's, and adopting
   them is the owner's call.
 ---
-<!-- inactive-ok-file: SYNTHESIS-012 CLAIM-181 — Proposed; the record's own account of its grammar, cited as open -->
+<!-- inactive-ok-file: SYNTHESIS-012 — Proposed; the record's own account of its grammar, cited as open -->
 <!-- inactive-ok-file: ARG-098 THEORY-1726 THEORY-1727 THEORY-1739 THEORY-1742 THEORY-1745 THEORY-1753 THEORY-1756 THEORY-1762 THEORY-1768 THEORY-1774 THEORY-1775 THEORY-1778 THEORY-1783 THEORY-1786 THEORY-1788 THEORY-1796 THEORY-1807 — filed from the exchange "luria experiment design", Proposed or Deferred; cited as filed alongside this entry -->
 
 # QUESTION-458: Is what distinguishes luria from ontology and metamodel evolution the coupling of schema change to recorded decision, migration and executable checks, and does that coupling do work that argumentation-governed or performance-gated evolution does not?

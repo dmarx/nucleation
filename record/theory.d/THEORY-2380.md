@@ -1,6 +1,6 @@
 ---
 number: 2380
-status: Proposed
+status: Active
 formerly:
 - THEORY-tmp16u2z
 promote_when: >-

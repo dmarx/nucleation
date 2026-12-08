@@ -45,7 +45,6 @@ summary: >-
   no case of an optimizer that conditions its behaviour on being evaluated.
   The wording is A's (ChatGPT, in the exchange "Alignment consequences brainstorm"); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1443 — new; the claim this case illustrates -->
 
 # CASE-431: Volkswagen's emissions defeat device
 

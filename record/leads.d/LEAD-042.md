@@ -30,7 +30,6 @@ advances:
 summary: >-
   Named in [CLAIM-315](../claims.d/CLAIM-315.md). Filed by the backlog audit of 2026-11-19.
 ---
-<!-- inactive-ok-file: CLAIM-315 — Proposed; cited in the backlog audit of 2026-11-19 -->
 
 # LEAD-042: Find or run an anchoring design whose retrieval measure is first shown sensitive to direct priming, holding memory and evidence fixed
 

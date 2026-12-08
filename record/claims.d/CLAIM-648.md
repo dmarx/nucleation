@@ -58,7 +58,7 @@ summary: >-
   inference is [ARG-083](../arguments.d/ARG-083.md). The wording is the assistant's (Claude, in
   this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-649 CASE-241 ARG-083 CLAIM-650 CASE-240 — filed in this pull request, Proposed -->
+<!-- inactive-ok-file: CLAIM-649 CASE-241 ARG-083 CASE-240 — filed in this pull request, Proposed -->
 <!-- inactive-ok-file: THEORY-220 THEORY-628 THEORY-217 THEORY-1646 — Proposed; readings cited with their standing -->
 
 # CLAIM-648: Bickhard gives debugging an endogenous norm

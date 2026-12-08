@@ -1,6 +1,6 @@
 ---
 number: 1507
-status: Proposed
+status: Active
 status_note: >-
   On 2026-11-06: NOTE-1694 is Skimmed (four passages of 139 pages), and
   the title is stated for any field theory with a kink, while the parts
@@ -33,14 +33,15 @@ promote_when: >-
 title: 'Topological charge bounds soliton energy'
 statement: >-
   A configuration of finite energy must approach a vacuum at spatial
-  infinity, and the map from the boundary into the vacua falls into homotopy
-  classes that cannot be continuously deformed into one another, so the
-  space of configurations splits into sectors labelled by a topological
-  charge measured at the boundary; the energy, action or tension in a sector
-  is bounded below by that charge and the soliton saturates the bound, and a
-  kink, which interpolates between distinct vacua at its two ends, has its
-  charge fixed by that boundary data
-version: 2
+  infinity, and the map from the boundary into the vacua falls into
+  homotopy classes that cannot be continuously deformed into one
+  another, so the space of configurations splits into sectors labelled
+  by a topological charge measured at the boundary; the energy, action
+  or tension in a sector is bounded below by that charge and a BPS
+  soliton, at critical couplings, saturates it, and a kink, which
+  interpolates between distinct vacua at its two ends, has its charge
+  fixed by that boundary data
+version: 3
 history:
 - version: 2
   date: '2026-11-06'
@@ -54,6 +55,13 @@ history:
     keeps its strict condition). The body's account of what was shown is
     corrected: the domain walls are Tong's kinks, the vortices are added,
     and annihilation is assumed, not shown. No status change.
+- version: 3
+  date: '2026-12-08'
+  note: >-
+    At the promotion review of 2026-12-08 (dmarx/nucleation#1063), the
+    statement is corrected: saturation of the bound is stated for BPS
+    solitons at critical couplings, which is what NOTE-1694 v2 confirms;
+    the general wording is no longer asserted.
 tags:
 - natural-sciences
 - mathematics
@@ -70,7 +78,6 @@ summary: >-
   not part of this account. A neighbour of Copeland, Gleiser & Müller
   (1995), [LIT-2200](../literature.d/LIT-2200.md), for the protection oscillons lack.
 ---
-<!-- inactive-ok-file: CLAIM-606 — Proposed; the claim whose topological route waits on this reading -->
 
 # THEORY-1507: Topological charge bounds soliton energy
 

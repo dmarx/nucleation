@@ -1,6 +1,6 @@
 ---
 number: 295
-status: Proposed
+status: Active
 status_note: >-
   On 2026-10-29: The informational clauses are carried by CLAIM-294 and
   CLAIM-300, both Active. The computational clause has only A10's
@@ -74,7 +74,6 @@ bears_on:
 - QUESTION-108
 - QUESTION-112
 ---
-<!-- inactive-ok-file: CLAIM-250 — Proposed; open claims and accounts cited as open, nothing here rests on their being settled -->
 
 # CLAIM-295: Records of justification widen sufficiency
 

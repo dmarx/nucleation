@@ -57,7 +57,7 @@ history:
   date: '2026-11-25'
   note: status
 ---
-<!-- inactive-ok-file: TERM-167 TERM-159 — Proposed; the construction this rests on, A's claim, the owner's conjecture, the viability kernel, and the joint relation and terms filed beside it -->
+<!-- inactive-ok-file: TERM-159 — Proposed; the construction this rests on, A's claim, the owner's conjecture, the viability kernel, and the joint relation and terms filed beside it -->
 
 # CLAIM-1025: Joint frontier lies between two bounds
 

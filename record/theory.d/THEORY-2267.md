@@ -39,7 +39,7 @@ corroborates:
 bears_on:
 - QUESTION-471
 ---
-<!-- inactive-ok-file: CLAIM-710 CLAIM-715 THEORY-1937 — Proposed; the entries this account bears on -->
+<!-- inactive-ok-file: CLAIM-715 THEORY-1937 — Proposed; the entries this account bears on -->
 
 # THEORY-2267: Mandated digital friction can pass scrutiny
 

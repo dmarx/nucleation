@@ -1,6 +1,6 @@
 ---
 number: 828
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmpl9zw4
 title: 'Gated features follow a partial order'
@@ -66,7 +66,6 @@ summary: >-
   it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-807 — Proposed, filed with this claim -->
 <!-- inactive-ok-file: THEORY-2191 THEORY-2193 ARG-191 — Proposed or Rejected; the readings of Lee et al. and of Yang filed 2026-11-22, and the argument that takes Lee et al. out of the grounds -->
 
 # CLAIM-828: Gated features follow a partial order

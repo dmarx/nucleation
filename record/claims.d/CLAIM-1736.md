@@ -41,7 +41,7 @@ summary: >-
   factorization's components. The wording is A's; adopting it is the
   owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1024 THEORY-2462 THEORY-2463 — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- inactive-ok-file: CLAIM-1024 — Proposed, Rejected or new; entries this filing cites as open -->
 
 # CLAIM-1736: Protecting an evaluation channel from revision does not preserve its corrective capacity, since repeated disclosure can deplete its validity without changing it
 

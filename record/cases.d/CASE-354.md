@@ -59,7 +59,7 @@ summary: >-
   choices and wording are the assistant's (Claude, in this session);
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: THEORY-2003 THEORY-2028 CLAIM-694 THEORY-1507 CLAIM-932 — Proposed or new; cited in this filing of 2026-11-22 -->
+<!-- inactive-ok-file: THEORY-2003 THEORY-2028 CLAIM-694 CLAIM-932 — Proposed or new; cited in this filing of 2026-11-22 -->
 
 # CASE-354: Walls in Z2-symmetric lattices
 

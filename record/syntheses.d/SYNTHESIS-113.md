@@ -40,7 +40,6 @@ integrates:
 - CLAIM-522
 - TERM-100
 ---
-<!-- inactive-ok-file: CLAIM-828 CLAIM-837 CLAIM-807 — Proposed or Open; filed 2026-11-21 from the exchange "Rich Get Richer Power Laws" and cited in the note of that date -->
 
 # SYNTHESIS-113: Kept capacities decay unseen without tests
 

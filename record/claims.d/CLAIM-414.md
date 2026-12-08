@@ -77,7 +77,6 @@ works:
 - from-obstruction-to-reorganization
 - organizational-origins-of-misalignment
 ---
-<!-- inactive-ok-file: SYNTHESIS-023 — Proposed; cited in the note of 2026-11-13 with its standing -->
 
 # CLAIM-414: Matched trajectories can hide efficacy
 

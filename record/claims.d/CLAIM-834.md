@@ -60,7 +60,7 @@ summary: >-
   computes its learning coefficients ([CLAIM-823](CLAIM-823.md), A37's reframing).
 ---
 
-<!-- inactive-ok-file: CLAIM-811 CLAIM-807 CLAIM-802 CLAIM-823 — claims filed with this one -->
+<!-- inactive-ok-file: CLAIM-802 CLAIM-823 — claims filed with this one -->
 <!-- inactive-ok-file: THEORY-2163 THEORY-2164 — Proposed readings, filed 2026-11-21 -->
 
 # CLAIM-834: Singularity theory may explain coarse-to-fine

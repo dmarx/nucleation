@@ -50,7 +50,6 @@ summary: >-
   the exchange "Branch · Branch · Propose Executive Summaries"); adopting
   it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-181 — Proposed; the claim holding Luria's modeling rule, the claim ADR-069 instances, and the standing objection -->
 
 # CLAIM-1661: One status shared by two objects can express only their agreement
 

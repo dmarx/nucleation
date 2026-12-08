@@ -35,7 +35,6 @@ summary: >-
   adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: TERM-181 — Proposed; the term whose senses this one separates -->
 
 # TERM-214: effective reach
 

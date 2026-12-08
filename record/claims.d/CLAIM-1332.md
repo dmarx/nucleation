@@ -64,7 +64,6 @@ summary: >-
   in this session); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-606 — cited with their standing; the claim it corroborates, the split it extends, the limits on what the signatures identify, and the nearest held construction -->
 
 # CLAIM-1332: Maintained connector shows ignition and collapse
 

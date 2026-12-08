@@ -75,7 +75,7 @@ summary: >-
 ---
 <!-- inactive-ok-file: SYNTHESIS-095 — Proposed; the split of organizational-normativity and the new line's account, cited at version 2 -->
 <!-- inactive-ok-file: SYNTHESIS-038 SYNTHESIS-091 SYNTHESIS-092 SYNTHESIS-094 — Proposed; the line's account, the sibling part accounts and a citation -->
-<!-- inactive-ok-file: CLAIM-624 TERM-122 ARG-103 THEORY-1859 — Proposed; components and citations, with their standing -->
+<!-- inactive-ok-file: TERM-122 ARG-103 THEORY-1859 — Proposed; components and citations, with their standing -->
 <!-- inactive-ok-file: TERM-012 — Deferred; the definition TERM-122 rivals, set aside -->
 
 # SYNTHESIS-093: Duties of governing what others depend on

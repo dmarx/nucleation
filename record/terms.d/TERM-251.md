@@ -29,7 +29,7 @@ summary: >-
   adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: TERM-234 TERM-250 DISTINCTION-021 CASE-464 CLAIM-1862 CLAIM-755 CLAIM-181 — Proposed; the neighbouring term, the alternative, the distinction, the case and the claims that use or mention the phrase -->
+<!-- inactive-ok-file: TERM-234 TERM-250 DISTINCTION-021 CASE-464 CLAIM-1862 CLAIM-755 — Proposed; the neighbouring term, the alternative, the distinction, the case and the claims that use or mention the phrase -->
 
 # TERM-251: productive constraint
 

@@ -514,7 +514,6 @@ feel they have (the mediation was not significant). This is an empirical instanc
 p < .10 in places), of governing through the criteria a procedure uses. The fit is partial: CLAIM-404 is about governance from outside the organization, and INSPECT is the organization's own system. Relation: bears_on, weakly; the filer may prefer none.
 
 ## Note of 2026-11-17: reflexive control again, for moral conditions, from "Assess Depp Heard Abuse"
-<!-- inactive-ok-file: CLAIM-726 — filed from the exchange "Assess Depp Heard Abuse" on 2026-11-17 -->
 
 The owner returned to reflexive control at U6 of the exchange "Assess Depp
 Heard Abuse" (2026-11-15): "this reminds me of russian work on "reflexive
@@ -592,6 +591,6 @@ wording is the assistant's (Claude, in this session).
 
 ## Note of 2026-11-27: the training loop as the closed loop
 
-<!-- inactive-ok-block: CLAIM-1438 CLAIM-1363 — new; the claim and its objection filed on 2026-11-27 -->
+<!-- inactive-ok-block: CLAIM-1438 — new; the claim and its objection filed on 2026-11-27 -->
 
 At the owner's word, [CLAIM-1438](CLAIM-1438.md) reads this claim's last clause as the loop of training on human approval. The evaluator, a rater or a reward model, scores a model whose responses are its evidence. Sycophancy acts on the evaluator's criteria, flattery on its evidence, and reward tampering removes it. [CLAIM-1363](CLAIM-1363.md) objects that what generalizes up that ladder is specification gaming in general. An application; no change to this claim.

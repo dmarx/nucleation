@@ -2,7 +2,7 @@
 number: 726
 formerly:
 - CLAIM-tmpciy9q
-status: Proposed
+status: Active
 title: 'Arranged wrongs: true accusation vindicates none'
 statement: >-
   A party can arrange the conditions under which another commits a real

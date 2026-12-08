@@ -46,7 +46,7 @@ summary: >-
   structure on both the charge route and the supplied route ([CLAIM-606](../claims.d/CLAIM-606.md)).
   Skimmed in its NOTE.
 ---
-<!-- inactive-ok-file: CLAIM-606 CLAIM-694 — Proposed; cited in this filing of 2026-11-19 -->
+<!-- inactive-ok-file: CLAIM-694 — Proposed; cited in this filing of 2026-11-19 -->
 
 # THEORY-2032: Active-matter topology is two distinct classes
 

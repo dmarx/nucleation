@@ -39,7 +39,7 @@ summary: >-
   observation, none has a design. The wording is A's; adopting it is the
   owner's call.
 ---
-<!-- inactive-ok-file: CASE-430 CLAIM-1423 CLAIM-1454 SYNTHESIS-105 — Proposed; filed, registered or cited in the filing of 2026-11-26 from the exchange "Alignment consequences brainstorm" -->
+<!-- inactive-ok-file: CASE-430 CLAIM-1423 CLAIM-1454 — Proposed; filed, registered or cited in the filing of 2026-11-26 from the exchange "Alignment consequences brainstorm" -->
 
 # LEAD-285: Run separating cases for potential consequentiality: presently equivalent states that diverge after capability building, equally predictive compressions that differ in later learning cost, jointly but not separately consequential capacities, and a recognized distinction that loses efficacy under a change of authority without becoming less legible
 

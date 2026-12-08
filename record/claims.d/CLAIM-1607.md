@@ -117,7 +117,6 @@ undefined in all of them. [QUESTION-565](../questions.d/QUESTION-565.md) asks wh
 
 ## Note of 2026-12-02: the exchange "Branch · Branch · Propose Executive Summaries", A54 §5.22.3 and "Significance" §2
 
-<!-- inactive-ok-file: CLAIM-624 CLAIM-1628 — Proposed or new; the organizational conception of alignment and the entries filed from A54 this note names -->
 
 A54 of the exchange (ChatGPT, 2026-11-30 to 2026-12-01), the sketch's
 Section 5, restates this claim and adds a third contribution beside it.

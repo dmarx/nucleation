@@ -65,7 +65,6 @@ summary: >-
   owner's call.
 ---
 <!-- inactive-ok-file: THEORY-1844 — filed from the exchange "Analyze technological civilization trap" or its readings of 2026-11-13, Proposed -->
-<!-- inactive-ok-file: CASE-257 — filed from the exchange "About Plantation Paradise" (2026-11-12), Proposed -->
 <!-- inactive-ok-file: CLAIM-603 — Proposed; the claims this one sets beside, cited with their standing -->
 
 # CLAIM-670: An arrangement can produce exploitable dependence

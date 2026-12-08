@@ -42,7 +42,6 @@ summary: >-
   investigating." Stipulated; a constructed case, not an allegation about
   any newsroom. The wording is A's; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-624 — Proposed; the duty of answerability the stipulated commitment would engage -->
 
 # CASE-247: The newsroom that defunds investigations
 

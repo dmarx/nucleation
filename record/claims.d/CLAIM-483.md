@@ -1,6 +1,6 @@
 ---
 number: 483
-status: Proposed
+status: Active
 status_note: >-
   On 2026-10-29: The comparison was counted in one exchange and the
   population is one owner and one assistant family. It waits on the
@@ -55,7 +55,6 @@ summary: >-
 ---
 <!-- inactive-ok-file: CASE-306 — Proposed; the move-by-move study of 2026-11-22 -->
 <!-- inactive-ok-file: CLAIM-176 — Proposed; the dependent whose "exactly" leans on this half -->
-<!-- inactive-ok-file: CASE-254 — filed from the exchange "luria experiment design", Proposed or Deferred; cited in the note of 2026-11-12 -->
 
 # CLAIM-483: Memoryless collaboration fails at identity
 

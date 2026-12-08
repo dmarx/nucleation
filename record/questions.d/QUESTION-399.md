@@ -30,7 +30,6 @@ summary: >-
 ---
 <!-- inactive-ok-file: THEORY-2618 — Proposed; the readings filed by the lead's run of 2026-12-08, cited in its dated note -->
 <!-- inactive-ok-file: CLAIM-956 CLAIM-958 — new, filed under LEAD-093 on 2026-11-22 -->
-<!-- inactive-ok-file: CASE-257 — filed from the exchange of 2026-11-12, Proposed -->
 
 # QUESTION-399: Under what conditions does a productive partial organization become a self-maintaining nucleus, one whose continued operation contributes to regenerating the very constraints that make its productive influence possible?
 

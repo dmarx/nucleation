@@ -1,6 +1,6 @@
 ---
 number: 960
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmpv1jgv
 title: 'Bare arrangements add no constituent duties'

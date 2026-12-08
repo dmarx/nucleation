@@ -43,7 +43,7 @@ summary: >-
   session); adopting it is the owner's call.
 ---
 <!-- inactive-ok-file: TERM-124 — filed with this case, Proposed -->
-<!-- inactive-ok-file: CLAIM-603 CASE-257 — Proposed; the record's entries this case is built against, cited with their standing -->
+<!-- inactive-ok-file: CLAIM-603 — Proposed; the record's entries this case is built against, cited with their standing -->
 
 # CASE-264: Two workshops: withdrawal versus discretion
 

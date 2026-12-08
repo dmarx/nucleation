@@ -26,7 +26,7 @@ summary: >-
   the backlog audit of 2026-11-19.
 ---
 <!-- inactive-ok-file: CASE-306 — Proposed; the move-by-move study of 2026-11-22 -->
-<!-- inactive-ok-file: CLAIM-176 CLAIM-483 — Proposed; cited in the backlog audit of 2026-11-19 -->
+<!-- inactive-ok-file: CLAIM-176 — Proposed; cited in the backlog audit of 2026-11-19 -->
 
 # LEAD-079: Do the move-by-move reading of identity failures against structure failures on a second exchange, and on one with another owner or another assistant family
 

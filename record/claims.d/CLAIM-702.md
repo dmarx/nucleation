@@ -62,7 +62,6 @@ summary: >-
   owner's call.
 ---
 <!-- inactive-ok-file: CLAIM-707 — filed from the exchange "Assess Depp Heard Abuse", Proposed -->
-<!-- inactive-ok-file: CLAIM-614 — Proposed; non-legibility of harm and the Elish reading, cited with their standing -->
 
 # CLAIM-702: Hidden compensation splits credit from blame
 

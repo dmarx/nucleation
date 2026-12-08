@@ -37,7 +37,6 @@ promote_when: >-
 source:
 - LIT-2677
 ---
-<!-- inactive-ok-file: CLAIM-726 — Proposed or Unfetched; entries the second reading bears on, cited with their standing -->
 <!-- unresolved-ok-file: THEORY-tmpybhzw — removed at the reconciliation of 2026-11-18; named for provenance -->
 
 # THEORY-1935: Wrongness and blame judgments barely differ

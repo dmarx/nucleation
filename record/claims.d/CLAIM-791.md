@@ -65,7 +65,7 @@ summary: >-
   session); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-189 CLAIM-666 — Proposed; cited in this filing of 2026-11-20 -->
+<!-- inactive-ok-file: CLAIM-189 — Proposed; cited in this filing of 2026-11-20 -->
 
 # CLAIM-791: No vocabulary term changed meaning in place
 

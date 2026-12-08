@@ -38,7 +38,7 @@ summary: >-
   session), after A's; adopting it is the owner's call.
 ---
 <!-- inactive-ok-file: TERM-124 — filed with this term, Proposed -->
-<!-- inactive-ok-file: CLAIM-670 CLAIM-624 — Proposed; the record's entries that use the word, or that this term relies on, cited with their standing -->
+<!-- inactive-ok-file: CLAIM-670 — Proposed; the record's entries that use the word, or that this term relies on, cited with their standing -->
 
 # TERM-123: exploitation
 

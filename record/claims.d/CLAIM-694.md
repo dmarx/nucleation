@@ -56,7 +56,7 @@ summary: >-
 <!-- inactive-ok-file: THEORY-2206 — Unfetched or new; Kosterlitz and Thouless and the lecture read in their place, 2026-11-22 -->
 <!-- inactive-ok-file: THEORY-2022 THEORY-2026 THEORY-2032 THEORY-2038 — Proposed; cited in this filing of 2026-11-19 -->
 <!-- inactive-ok-file: THEORY-2051 — Proposed; cited in this filing of 2026-11-19 -->
-<!-- inactive-ok-file: CLAIM-606 CASE-266 — Proposed, Skimmed or new; the claim this narrows and the construction and readings it rests on -->
+<!-- inactive-ok-file: CASE-266 — Proposed, Skimmed or new; the claim this narrows and the construction and readings it rests on -->
 
 # CLAIM-694: Topological charge individuates kinds, not tokens
 

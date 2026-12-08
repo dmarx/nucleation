@@ -1,6 +1,6 @@
 ---
 number: 2507
-status: Proposed
+status: Active
 formerly:
 - THEORY-tmpkkngj
 promote_when: >-

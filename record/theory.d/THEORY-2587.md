@@ -51,7 +51,7 @@ summary: >-
   wording is the assistant's (Claude, in this session); adopting it is
   the owner's call.
 ---
-<!-- inactive-ok-file: THEORY-2507 CLAIM-1969 — Proposed or new; the expected reading this one adds to, and the claim that applies it -->
+<!-- inactive-ok-file: CLAIM-1969 — Proposed or new; the expected reading this one adds to, and the claim that applies it -->
 
 # THEORY-2587: The species that vanish together at a limit of a reaction network form a siphon, which once emptied stays empty
 
