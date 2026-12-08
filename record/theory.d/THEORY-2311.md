@@ -44,7 +44,13 @@ work, which is unread.
 
 ## Bearing on the record
 
-Its directive function is the nearest held candidate for [CLAIM-1437](../claims.d/CLAIM-1437.md)'s claim to precedence, and its uptake conditions for [CLAIM-283](../claims.d/CLAIM-283.md)'s grant.
+Its commissive move is the nearest held candidate for CLAIM-1437's claim
+to precedence. It commits the expresser because the emotion's action
+tendency has control precedence (THEORY-2595). The imperative move, by
+contrast, demands of the receiver. Its uptake is not CLAIM-283's grant: a
+receiver's compliance is a communicative effect, the analogue of a
+perlocution (p. 175). Corrected on 2026-12-08, as the note of that date
+says.
 
 ## What it does not show
 

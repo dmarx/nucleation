@@ -65,8 +65,8 @@ summary: >-
   not yet be part of their established way of interpreting the requester."
   It is [CLAIM-275](CLAIM-275.md)'s intervention before interpretation applied between
   people, and a candidate answer to the first half of [QUESTION-259](../questions.d/QUESTION-259.md), how
-  perspectives are generated. The phrase was coined in A3; the record had
-  not used it before.
+  perspectives are generated. The phrase is the owner's (U2); the record
+  had not used it before.
 bears_on:
 - QUESTION-259
 ---
@@ -78,7 +78,8 @@ bears_on:
 The owner, at U2: "interpret the favor as a 'perspectival invitation' in
 the sense that github.com/dmarx/nucleation has used recently." The record
 had not used the phrase; A3 found the nearest entries ([TERM-072](../terms.d/TERM-072.md),
-[CLAIM-275](CLAIM-275.md), [CLAIM-417](CLAIM-417.md), [CLAIM-418](CLAIM-418.md)) and coined it. The claim has three parts.
+[CLAIM-275](CLAIM-275.md), [CLAIM-417](CLAIM-417.md), [CLAIM-418](CLAIM-418.md)) and gave the owner's phrase the sense filed
+here. The claim has three parts.
 
 1. **An invitation, not a persuasion.** Franklin did not argue his rival
    into liking him; he asked to borrow a book ([CASE-143](../cases.d/CASE-143.md)). A3: "The

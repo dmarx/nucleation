@@ -7,6 +7,10 @@ status_note: >-
   the objection is neither answered by a held argument nor shown sound.
   Whether the matched- outcome construction defeats premise 1, and so
   whether this objection goes Rejected, is the owner's call.
+
+  On 2026-12-08: ARG-228, CLAIM-723 and THEORY-1972 are now Active, so
+  the objection is answered by a held argument. Whether it goes
+  Rejected is the owner's call, and the call is now open.
 formerly:
 - CLAIM-tmpvv7fw
 title: 'Standing matters only through harm'
