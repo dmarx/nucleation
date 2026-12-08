@@ -7,13 +7,13 @@ edited; the codes to add are in the table at the end.
 
 ## Counts
 
-- Works quoted or relied on at second hand across the seven NOTEs: 33.
-- Registered, Deferred, new: 21.
+- Works quoted or relied on at second hand across the seven NOTEs: 35 (33, plus Vlainic and Freundlieb registered at the lead's request).
+- Registered, Deferred, new: 23.
 - Held already: 12 (in 11 rows below). Three are not yet coded where quoted: Craver 2007 (LIT-832) in NOTE-tmpyto2q, List and Pettit 2011 (LIT-391) in NOTE-tmp2he7n, Dworkin 1986 (LIT-3240) in NOTE-tmpnpw8t.
 - Not identified: 0.
 - Mentions passed over (ADR-114 point 3): listed below, no entry.
 
-## Registered (21)
+## Registered (23)
 
 | # | temp code | corrected citation | published | source | open copies (OpenAlex) |
 |---|---|---|---|---|---|
@@ -37,6 +37,8 @@ edited; the codes to add are in the table at the end.
 | R | LIT-tmpgf8hk | Herschbach (2012), "On the role of social interaction in social cognition: a mechanistic alternative to enactivism", PCS 11(4), 467-486 | 2011-05-28 | doi 10.1007/s11097-011-9209-z | none |
 | S | LIT-tmpn6vs6 | Sebanz, Knoblich and Prinz (2003), "Representing others' actions: just like one's own?", Cognition 88(3), B11-B21 | 2003-04-23 | doi 10.1016/S0010-0277(03)00043-X | none |
 | T | LIT-tmpt8q0a | Elekes, Varga and Király (2016), "Evidence for spontaneous level-2 perspective taking in adults", Consciousness and Cognition 41, 93-103 | 2016-02-18 | doi 10.1016/j.concog.2016.02.010 | none |
+| V | LIT-tmp3bfo6 | Vlainic, Liepelt, Colzato, Prinz and Hommel (2010), "The Virtual Co-Actor: The Social Simon Effect does not Rely on Online Feedback from the Other", Frontiers in Psychology 1, 208 | 2010-01-01 | doi 10.3389/fpsyg.2010.00208 | publisher, CC BY (Frontiers); PubMed Central PMC3153814; MPG.PuRe submitted version (repositories) |
+| FR | LIT-tmpso9a2 | Freundlieb, Kovács and Sebanz (2016; S&W give 2015), "When do humans spontaneously adopt another's visuospatial perspective?", JEP: HPP 42(3), 401-412 | 2016-03-01 | doi 10.1037/xhp0000153 | none |
 | U | LIT-tmpbrcbh | Matheson, Moore and Akhtar (2013), "The development of social learning in interactive and observational contexts", J. Exp. Child Psychol. 114(2), 161-172 | 2012-11-17 | doi 10.1016/j.jecp.2012.09.003 | none |
 
 ## Held (12)
@@ -78,6 +80,7 @@ LIT-566 in both NOTE-tmp2he7n and NOTE-tmpnpw8t, already coded.
 - Sebanz et al. 2003: Crossref's DOI suffix is 00043-X; issue July 2003,
   OpenAlex 2003-04-23 (used).
 - Carruthers 2015: OpenAlex types it a review; it is the journal item.
+- Freundlieb et al.: Schönherr and Westra give 2015; OpenAlex gives 42(3), 2016-03-01 (used). The 2015 is probably online-first, unconfirmed (Crossref not retried after its 429). The paper's title is about perspective taking; that it shows the Simon-type effect fading with an inactive partner, as reported, is unverified until read.
 
 ## Not registered, and why
 
@@ -95,7 +98,7 @@ LIT-566 in both NOTE-tmp2he7n and NOTE-tmpnpw8t, already coded.
   Kirchhoff 2017, Kirchhoff and Meyer 2017, Meyer 2018, Gallagher 2018,
   Hutchins 2011, Haken, Wasserman 2004, Wilson 2007, Bennett 2011, De
   Jaegher et al. 2010 and Hutto and Myin; in NOTE-tmp8oih1 Vlainic et al.
-  2010 and Freundlieb et al. 2015 (supporting the Sebanz point), Pickering
+  2010 and Freundlieb et al. 2015 (supporting the Sebanz point; registered afterwards at the lead's request, V and FR above), Pickering
   and Garrod, Branigan, Shimpi, Schilbach et al. (no year given); in
   NOTE-tmp61iea Fine (fn 29), Epstein (fn 37), Noyes et al. 2023 ("cited as
   motivation only"), and Ritchie 2013, which the NOTE names only through
@@ -156,6 +159,8 @@ Line numbers are in the shared tree as of this run.
 | NOTE-tmp8oih1 | Sebanz et al. 2003 | LIT-tmpn6vs6 (new) | 108 ("The joint Simon task of Sebanz et") |
 | NOTE-tmp8oih1 | Elekes et al. 2016 | LIT-tmpt8q0a (new) | 115 ("In Elekes et al. 2016") |
 | NOTE-tmp8oih1 | Matheson et al. 2013 | LIT-tmpbrcbh (new) | 122 ("In Matheson et al. 2013") |
+| NOTE-tmp8oih1 | Vlainic et al. 2010 | LIT-tmp3bfo6 (new) | 111 ("(Vlainic et al. 2010)") |
+| NOTE-tmp8oih1 | Freundlieb et al. 2015 | LIT-tmpso9a2 (new) | 111-112 ("(Freundlieb et al. 2015)") |
 | NOTE-tmp8oih1 | Cavallo et al. 2015 | LIT-tmp4gp7j (new) | 134-136 ("Cavallo et al. 2015's live partner"; "(Cavallo et al. [2015], p. 67)") |
 | NOTE-tmp61iea | Ritchie 2020 | LIT-486 (held; already coded at 219) | 93 ("(Ritchie 2020, 412)") |
 
@@ -199,3 +204,5 @@ record/literature.d/LIT-tmpgf8hk.md
 record/literature.d/LIT-tmpn6vs6.md
 record/literature.d/LIT-tmpt8q0a.md
 record/literature.d/LIT-tmpbrcbh.md
+record/literature.d/LIT-tmp3bfo6.md
+record/literature.d/LIT-tmpso9a2.md
