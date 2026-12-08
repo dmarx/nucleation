@@ -168,7 +168,7 @@ it. No status changes.
 
 ## Note of 2026-12-08: Rietveld and Kiverstein (2014), read
 
-Read in full in the authorized Russian translation ([LIT-tmpmsq95](../literature.d/LIT-tmpmsq95.md), [NOTE-tmpb5sww](../notes.d/NOTE-tmpb5sww.md); the original is [LIT-tmplceu3](../literature.d/LIT-tmplceu3.md), Unfetched); quotes are the translation's Russian with the reader's English glosses, pages the translation's. A parallel, no relation. The paper defines affordances
+Read in full in the authorized Russian translation ([LIT-tmpmsq95](../literature.d/LIT-tmpmsq95.md), [NOTE-tmpb5sww](../notes.d/NOTE-tmpb5sww.md); the original is [LIT-3748](../literature.d/LIT-3748.md), Unfetched); quotes are the translation's Russian with the reader's English glosses, pages the translation's. A parallel, no relation. The paper defines affordances
 as relations between aspects of the material environment and the abilities
 available in a form of life (p.183), and separates what a form of life
 affords from what one member can use: an affordance for one skilled agent

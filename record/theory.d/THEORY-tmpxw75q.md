@@ -42,14 +42,14 @@ tags:
 - embodied-cognition
 date: '2026-12-08'
 source:
-- LIT-tmpli34g
+- LIT-3749
 extends:
 - THEORY-1119
 bears_on:
 - QUESTION-260
-- QUESTION-tmp1mwq4
+- QUESTION-602
 summary: >-
-  Rust (2025), [LIT-tmpli34g](../literature.d/LIT-tmpli34g.md), read in full in [NOTE-tmpnpw8t](../notes.d/NOTE-tmpnpw8t.md). He applies
+  Rust (2025), [LIT-3749](../literature.d/LIT-3749.md), read in full in [NOTE-tmpnpw8t](../notes.d/NOTE-tmpnpw8t.md). He applies
   [THEORY-1119](THEORY-1119.md)'s three conditions to human groups and reads them his own
   way. Closure is read off robustness to membership change, asymmetry off
   causal powers, and normativity as retentive. The verdicts: Dworkin's
@@ -67,7 +67,7 @@ summary: >-
 
 ## Source
 
-Rust (2025), "Minimal Group Agency: A Bio-Social Ontology", [LIT-tmpli34g](../literature.d/LIT-tmpli34g.md),
+Rust (2025), "Minimal Group Agency: A Bio-Social Ontology", [LIT-3749](../literature.d/LIT-3749.md),
 read in full in [NOTE-tmpnpw8t](../notes.d/NOTE-tmpnpw8t.md) from the publisher's open-access PDF: §2 (the
 three conditions), §3 (closure), §4 (asymmetry and Petersson), §5 (the two
 normativities, the protentive case and the retentive case), §6 (four
@@ -144,5 +144,5 @@ some groups.
   temporal priority rule. Both can be right.
 - **[CLAIM-174](../claims.d/CLAIM-174.md).** A contrast. The paper calls intentional-stance
   attributions "extrinsic" (p. 42).
-- **[QUESTION-260](../questions.d/QUESTION-260.md) and [QUESTION-tmp1mwq4](../questions.d/QUESTION-tmp1mwq4.md).** Bears on both; see the dated
+- **[QUESTION-260](../questions.d/QUESTION-260.md) and [QUESTION-602](../questions.d/QUESTION-602.md).** Bears on both; see the dated
   notes there.

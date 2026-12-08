@@ -249,7 +249,7 @@ Summaries").
 
 ## Note of 2026-12-08: Petracca and Gallagher (2025), read
 
-[LIT-tmpiy5qh](../literature.d/LIT-tmpiy5qh.md), read in full in [NOTE-tmp98gmw](../notes.d/NOTE-tmp98gmw.md). Background, no edge: the
+[LIT-3744](../literature.d/LIT-3744.md), read in full in [NOTE-tmp98gmw](../notes.d/NOTE-tmp98gmw.md). Background, no edge: the
 paper explains the stability of norms by habit ("at least since Thorstein
 Veblen", p. 12) and by "repeated interactions and sedimentations" into
 "relatively stable formations like habits and routines" (p. 11), and

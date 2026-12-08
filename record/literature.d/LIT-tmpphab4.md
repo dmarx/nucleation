@@ -1,6 +1,6 @@
 ---
 status: Deferred
-status_note: 'Registered 2026-12-08 from [NOTE-tmpc5vbt](../notes.d/NOTE-tmpc5vbt.md) (the reading of Jurgens and Kirchhoff (2019), [LIT-tmp7t5yh](LIT-tmp7t5yh.md)); not read, because it is quoted at second hand in a reading and was not itself read. Open: the author''s submitted version at the University of Hertfordshire Research Archive (repository), https://uhra.herts.ac.uk/id/eprint/2194/1/900134.pdf, as OpenAlex lists it. No copy was sought beyond the identifier lookup.'
+status_note: 'Registered 2026-12-08 from [NOTE-tmpc5vbt](../notes.d/NOTE-tmpc5vbt.md) (the reading of Jurgens and Kirchhoff (2019), [LIT-3733](LIT-3733.md)); not read, because it is quoted at second hand in a reading and was not itself read. Open: the author''s submitted version at the University of Hertfordshire Research Archive (repository), https://uhra.herts.ac.uk/id/eprint/2194/1/900134.pdf, as OpenAlex lists it. No copy was sought beyond the identifier lookup.'
 title: 'Knowing What? Radical Versus Conservative Enactivism'
 version: 1
 history:
@@ -8,7 +8,7 @@ history:
   date: '2026-12-08'
   note: >-
     Filed, not read. Quoted at second hand in NOTE-tmpc5vbt (the reading
-    of Jurgens and Kirchhoff (2019), LIT-tmp7t5yh), filed 2026-12-08 in
+    of Jurgens and Kirchhoff (2019), LIT-3733), filed 2026-12-08 in
     the batch reading the works of the exchange "Susan Hurley Themes";
     ADR-114 point 5 asks that a NOTE quoting another work name its code.
     The record (the working tree of claude/read-hurley-batch-1, and the

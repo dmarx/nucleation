@@ -119,7 +119,7 @@ retained individual competence."
 
 ## Note of 2026-12-08: Gallagher and Petracca (2022), read
 
-From [NOTE-tmpucw31](../notes.d/NOTE-tmpucw31.md) ([LIT-tmpjh637](../literature.d/LIT-tmpjh637.md)). **A contrast.** The paper's atrophy
+From [NOTE-tmpucw31](../notes.d/NOTE-tmpucw31.md) ([LIT-3745](../literature.d/LIT-3745.md)). **A contrast.** The paper's atrophy
 passage (p. 17) counts only the capacity lost to reliance, although its
 own premise, that cognitive institutions are those "without which some of
 the agents' cognitive processes would not exist or even be possible"

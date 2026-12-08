@@ -44,7 +44,7 @@ defeated_if: >-
   that groups lack minds do not bear on it, since it claims no mind.
 summary: >-
   Lewis-Martin (2023), thesis chapter 1, [LIT-tmpggw76](../literature.d/LIT-tmpggw76.md), a version of his
-  Synthese article ([LIT-tmp6s0go](../literature.d/LIT-tmp6s0go.md)), read in [NOTE-tmp2he7n](../notes.d/NOTE-tmp2he7n.md). It applies the
+  Synthese article ([LIT-3731](../literature.d/LIT-3731.md)), read in [NOTE-tmp2he7n](../notes.d/NOTE-tmp2he7n.md). It applies the
   enactive individuality criterion of [LIT-566](../literature.d/LIT-566.md) to groups: a group is an
   individual when its processes are operationally closed and precarious,
   so reading groups and couples held together by shared intention are "mere
@@ -64,7 +64,7 @@ Groups are Group Agents?", [LIT-tmpggw76](../literature.d/LIT-tmpggw76.md), read
 §2 (agency and its three conditions), §3 (the conditions of individuality),
 §4 (the autonomous individuation account), §5 (Rovane and Tuomela), §6
 (cases). The chapter states: "A version of this chapter is published in
-Synthese, 2022. 200(283)" (p. 31). That article, [LIT-tmp6s0go](../literature.d/LIT-tmp6s0go.md), was not
+Synthese, 2022. 200(283)" (p. 31). That article, [LIT-3731](../literature.d/LIT-3731.md), was not
 fetched, and this account rests on the chapter. Page numbers are the
 thesis's.
 

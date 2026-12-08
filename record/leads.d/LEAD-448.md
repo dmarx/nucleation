@@ -63,7 +63,7 @@ A ready instance of the intervention this lead asks for. In [LIT-tmpggw76](../li
 ## Note of 2026-12-08: Rust (2025), read
 
 A worked instance from the literature, no relation. Rust
-(2025), [LIT-tmpli34g](../literature.d/LIT-tmpli34g.md), read in [NOTE-tmpnpw8t](../notes.d/NOTE-tmpnpw8t.md), runs this lead's contrast
+(2025), [LIT-3749](../literature.d/LIT-3749.md), read in [NOTE-tmpnpw8t](../notes.d/NOTE-tmpnpw8t.md), runs this lead's contrast
 against one form of group agency, in §5.2. Messinger read the Townsend
 Organization's turn from pensions to recreation as a group survival goal.
 Rust, after conflict and strategic-contingency theorists, answers that

@@ -29,7 +29,7 @@ tags:
 - metaphysics
 date: '2026-12-08'
 source:
-- LIT-tmpog7d8
+- LIT-3753
 bears_on:
 - QUESTION-118
 warrant: interpretive
@@ -40,7 +40,7 @@ defeated_if: >-
   changes of structure; disagreement with the account's truth does not
   defeat it as a reading.
 summary: >-
-  Pham (2025), [LIT-tmpog7d8](../literature.d/LIT-tmpog7d8.md), read in full in [NOTE-tmp61iea](../notes.d/NOTE-tmp61iea.md) from the
+  Pham (2025), [LIT-3753](../literature.d/LIT-3753.md), read in full in [NOTE-tmp61iea](../notes.d/NOTE-tmp61iea.md) from the
   publisher's open PDF. The taxonomy (Realization against Property, each
   refined) is argued with care; the closing step to goals is a proposal,
   argued from examples, that borrows de re content it has just found
@@ -55,7 +55,7 @@ summary: >-
 ## Source
 
 Pham (2025), "Social Groups, Structure, and Change", Journal of Social
-Ontology 11(1), 92–116, [LIT-tmpog7d8](../literature.d/LIT-tmpog7d8.md), read in full in [NOTE-tmp61iea](../notes.d/NOTE-tmp61iea.md) from
+Ontology 11(1), 92–116, [LIT-3753](../literature.d/LIT-3753.md), read in full in [NOTE-tmp61iea](../notes.d/NOTE-tmp61iea.md) from
 the publisher's PDF: §2 (the challenge), §3 (refinements), §4 (stress
 cases), §5 (essential and functional conceptions), fns 21–23, 34, 37–44.
 

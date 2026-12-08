@@ -34,11 +34,11 @@ tags:
 - metaphysics
 date: '2026-12-08'
 source:
-- LIT-tmp7t5yh
+- LIT-3733
 bears_on:
-- QUESTION-tmpm1lkd
+- QUESTION-607
 summary: >-
-  Jurgens and Kirchhoff (2019), [LIT-tmp7t5yh](../literature.d/LIT-tmp7t5yh.md), read in the accepted
+  Jurgens and Kirchhoff (2019), [LIT-3733](../literature.d/LIT-3733.md), read in the accepted
   manuscript in [NOTE-tmpc5vbt](../notes.d/NOTE-tmpc5vbt.md). Social cognition's relata are processes;
   local and global dynamics co-constitute one another by reciprocal
   causation, after Haken's slaving principle; anticipation is realised in
@@ -54,7 +54,7 @@ summary: >-
 ## Source
 
 Jurgens and Kirchhoff (2019), "Enactive social cognition: Diachronic
-constitution & coupled anticipation", [LIT-tmp7t5yh](../literature.d/LIT-tmp7t5yh.md), read in full in
+constitution & coupled anticipation", [LIT-3733](../literature.d/LIT-3733.md), read in full in
 [NOTE-tmpc5vbt](../notes.d/NOTE-tmpc5vbt.md) from the authors' accepted manuscript: §2 (pp. 4-10, with
 Tables 1-2 and nn. 8-12), §3 (pp. 10-12, n. 13) and §4 (pp. 12-15). Pages
 are the manuscript's.
@@ -103,7 +103,7 @@ only causes the infant's states; the paper does not separate the two.
 
 ## Connections
 
-- **[QUESTION-tmpm1lkd](../questions.d/QUESTION-tmpm1lkd.md)** (`bears_on`): for social cognition, the account
+- **[QUESTION-607](../questions.d/QUESTION-607.md)** (`bears_on`): for social cognition, the account
   takes the horn on which diachronic constitution is production under
   another name, and offers no observation that tells it from diachronic
   causation.
@@ -114,5 +114,5 @@ only causes the infant's states; the paper does not separate the two.
   refuted; the further premise [THEORY-582](THEORY-582.md) asks for is not supplied.
 - **[THEORY-520](THEORY-520.md)**: the same enactive programme's interaction-level
   autonomy; this account adds a metaphysics of constitution to it.
-- Kirchhoff and Kiverstein (2020, [LIT-tmp60pat](../literature.d/LIT-tmp60pat.md)), unread, extends the idea
+- Kirchhoff and Kiverstein (2020, [LIT-3729](../literature.d/LIT-3729.md)), unread, extends the idea
   to conscious experience.

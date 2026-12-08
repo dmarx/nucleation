@@ -1,6 +1,6 @@
 ---
 status: Read
-paper: 'LIT-tmp7t5yh'
+paper: 'LIT-3733'
 title: 'Jurgens and Kirchhoff — Enactive social cognition: Diachronic constitution & coupled anticipation'
 version: 1
 history:
@@ -167,16 +167,16 @@ for synchronic and "Reciprocal causation" for diachronic constitution
 ## Connections
 
 It builds on Kirchhoff (2015, 2017), Gallagher (2018) and De Jaegher, Di
-Paolo and Gallagher (2010, [LIT-tmp7szsv](../literature.d/LIT-tmp7szsv.md)), and borrows its dynamics from
+Paolo and Gallagher (2010, [LIT-3732](../literature.d/LIT-3732.md)), and borrows its dynamics from
 Haken and its account of practice from Hutchins (2011). Its opponents are
 Block (2005), Adams and Aizawa (2001, [LIT-438](../literature.d/LIT-438.md); 2008) and Carruthers (2015).
 Its reply to them is Hurley (2010, [LIT-tmp6s6qr](../literature.d/LIT-tmp6s6qr.md)), read here only as
-quoted. Kirchhoff and Kiverstein (2020, [LIT-tmp60pat](../literature.d/LIT-tmp60pat.md)) is the later
+quoted. Kirchhoff and Kiverstein (2020, [LIT-3729](../literature.d/LIT-3729.md)) is the later
 statement for conscious experience.
 
 ## Bearing on the record
 
-- **[QUESTION-tmpm1lkd](../questions.d/QUESTION-tmpm1lkd.md)** (can a history constitute a present perspective,
+- **[QUESTION-607](../questions.d/QUESTION-607.md)** (can a history constitute a present perspective,
   and what observation tells it from production?): qualifies it, by
   concession on one horn. For social cognition, the authors' diachronic
   constitution is causation by their own statement (n. 9, p. 6), so on

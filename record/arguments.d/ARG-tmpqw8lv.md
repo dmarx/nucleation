@@ -6,14 +6,14 @@ statement: >-
   authorized translation LIT-tmpmsq95), on which most affordances available
   to a form of life at a place and time are irrelevant to a given
   individual there, shows that the afforded and the significant sets of
-  CLAIM-tmp5xjyh come apart; it carries nothing on the authorized or
+  CLAIM-1961 come apart; it carries nothing on the authorized or
   realizable sets
 version: 1
 form: evidence
 grounds:
 - THEORY-tmpl0jzg
 concludes:
-- CLAIM-tmp5xjyh
+- CLAIM-1961
 tags:
 - agency
 - embodied-cognition
@@ -26,7 +26,7 @@ summary: >-
   its authorized Russian translation ([NOTE-tmpb5sww](../notes.d/NOTE-tmpb5sww.md)). The reading is
   evidence for one of the claim's separations, the afforded against the
   significant, and the `corroborates` edge from [THEORY-tmpl0jzg](../theory.d/THEORY-tmpl0jzg.md) to
-  [CLAIM-tmp5xjyh](../claims.d/CLAIM-tmp5xjyh.md) is for that much only. The claim's other two sets,
+  [CLAIM-1961](../claims.d/CLAIM-1961.md) is for that much only. The claim's other two sets,
   authorized and realizable (the assistant's split of A4's third set), and
   its scope over organizations rather than skilled individuals, need other
   evidence. Proposed: the inference holds for the pair; whether a partial
@@ -34,13 +34,13 @@ summary: >-
   The wording is the assistant's (Claude, in this session).
 ---
 
-<!-- inactive-ok-file: THEORY-tmpl0jzg CLAIM-tmp5xjyh — Proposed; the reading and the claim the inference is from and to -->
+<!-- inactive-ok-file: THEORY-tmpl0jzg CLAIM-1961 — Proposed; the reading and the claim the inference is from and to -->
 
 # ARG-tmpqw8lv: Rietveld and Kiverstein's landscape of affordances, as evidence, shows that what a form of life affords and what solicits an individual need not coincide
 
 ## The inference
 
-[CLAIM-tmp5xjyh](../claims.d/CLAIM-tmp5xjyh.md) holds that, for an organization, the afforded, the
+[CLAIM-1961](../claims.d/CLAIM-1961.md) holds that, for an organization, the afforded, the
 significant, the settleable and the realizable actions are four sets, none
 fixed by another. [THEORY-tmpl0jzg](../theory.d/THEORY-tmpl0jzg.md) reads Rietveld and Kiverstein as holding
 that affordances are relations between aspects of the material environment

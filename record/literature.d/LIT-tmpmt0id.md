@@ -2,7 +2,7 @@
 status: Active
 status_note: >-
   Read in full 2026-12-08 ([NOTE-tmpzpfr9](../notes.d/NOTE-tmpzpfr9.md)) from the authors' accepted
-  manuscript on HAL, as a stand-in for Sani 2025 ([LIT-tmp0lc87](LIT-tmp0lc87.md)), whose
+  manuscript on HAL, as a stand-in for Sani 2025 ([LIT-3725](LIT-3725.md)), whose
   open copy could not be fetched; it stands in for the commentary's
   perceived-persistence half only, not for its schism half or its reply to
   Moffett. Worth reading for Sani's definition of perceived collective
@@ -18,7 +18,7 @@ history:
   date: '2026-12-08'
   note: >-
     Registered and read in full the same day, as a stand-in for
-    LIT-tmp0lc87 (Sani 2025) for its perceived-continuity half (read-and-file
+    LIT-3725 (Sani 2025) for its perceived-continuity half (read-and-file
     step 5, ADR-053, ADR-114). Read from the authors' accepted manuscript
     deposited on HAL through the PEER project,
     https://hal.science/hal-00645181v1/file/PEER_stage2_10.1016%252Fj.jesp.2008.07.019.pdf
@@ -76,7 +76,7 @@ Sani, Herrera & Bowe (2009), Journal of Experimental Social Psychology 45(1), 24
 
 ## Standing in the record
 
-Read as a stand-in for Sani 2025 ([LIT-tmp0lc87](LIT-tmp0lc87.md)), a commentary whose open
+Read as a stand-in for Sani 2025 ([LIT-3725](LIT-3725.md)), a commentary whose open
 copy could not be fetched, for its perceived-persistence half only. It
 gives the record Sani's construct of perceived group continuity, which is
 the represented side of the record's questions on collective persistence;

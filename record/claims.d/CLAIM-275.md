@@ -139,7 +139,7 @@ The claim is unchanged.
 
 ## Note of 2026-12-08: Rietveld and Kiverstein (2014), read
 
-Read in full in the authorized Russian translation ([LIT-tmpmsq95](../literature.d/LIT-tmpmsq95.md), [NOTE-tmpb5sww](../notes.d/NOTE-tmpb5sww.md); the original is [LIT-tmplceu3](../literature.d/LIT-tmplceu3.md), Unfetched); quotes are the translation's Russian with the reader's English glosses, pages the translation's. A weak parallel, no relation. The paper holds that an
+Read in full in the authorized Russian translation ([LIT-tmpmsq95](../literature.d/LIT-tmpmsq95.md), [NOTE-tmpb5sww](../notes.d/NOTE-tmpb5sww.md); the original is [LIT-3748](../literature.d/LIT-3748.md), Unfetched); quotes are the translation's Russian with the reader's English glosses, pages the translation's. A weak parallel, no relation. The paper holds that an
 affordance can be available before anyone uses it: given the existing skill
 of binding pigment, drying oils afforded oil paint, "аффорданс или ресурс
 был доступен еще до того, как кто-либо его использовал" [the affordance or

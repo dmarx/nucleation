@@ -261,7 +261,7 @@ practically ineffective. A cites [CLAIM-1548](../claims.d/CLAIM-1548.md) for the
 
 ## Note of 2026-12-08: Slaby, Mühlhoff and Wüschner (2017), read
 
-From [NOTE-tmp8zo1u](../notes.d/NOTE-tmp8zo1u.md) ([LIT-tmpe8dxl](../literature.d/LIT-tmpe8dxl.md)), filed as [THEORY-tmptao4j](../theory.d/THEORY-tmptao4j.md). **A case, not
+From [NOTE-tmp8zo1u](../notes.d/NOTE-tmp8zo1u.md) ([LIT-3743](../literature.d/LIT-3743.md)), filed as [THEORY-tmptao4j](../theory.d/THEORY-tmptao4j.md). **A case, not
 an answer.** In knowledge-work teamwork, members' affect is "a vital
 register fueling work itself" (p. 7), what such constellations "'run
 on'" (p. 6), with "a backside where pressure is exerted" (p. 9): an

@@ -1,6 +1,6 @@
 ---
 status: Read
-paper: LIT-tmpcqtu5
+paper: LIT-3740
 title: 'Gillett, Whyte, Hewitson & Kaplan — Defending the use of the mutual manipulability criterion in the extended cognition debate'
 version: 1
 history:
@@ -52,7 +52,7 @@ its components by another route, so MM settles nothing inside the head or
 out. The paper adds no formal result. Its contribution is a redescription:
 interlevel experiments become causal interventions on a phenomenon's
 input, with a worked case (Ballard et al.'s 1995 block copying). It also
-corrects Kaplan 2012 ([LIT-tmpb7c97](../literature.d/LIT-tmpb7c97.md)), one of its authors' papers, on the
+corrects Kaplan 2012 ([LIT-3737](../literature.d/LIT-3737.md)), one of its authors' papers, on the
 parthood condition.
 
 ## Key insight
@@ -185,14 +185,14 @@ constitutive.
 - **[THEORY-1287](../theory.d/THEORY-1287.md)** (mechanist experiments don't fix boundaries): a parallel.
   The paper assumes a boundary falls wherever the components are
   (Original) and relies on given parthood.
-- **[LEAD-tmpru4se](../leads.d/LEAD-tmpru4se.md)**: background and a contrast on scope. The Ψin/Ψout
+- **[LEAD-449](../leads.d/LEAD-449.md)**: background and a contrast on scope. The Ψin/Ψout
   design is a template for its four roles. If "realize" is read as causal
   betweenness, it is testable by intervention too.
 - **[LEAD-126](../leads.d/LEAD-126.md), [LIT-1931](../literature.d/LIT-1931.md)**: the paper is an open, CC BY, secondhand account
   of Craver, Glennan and Povich's reformulation (pp. 8801, 8812, 8821
   quoted). It stands in for nothing; [LIT-1931](../literature.d/LIT-1931.md) stays unread.
 - **[LIT-1925](../literature.d/LIT-1925.md)** (Krickel 2018): not cited. The paper cites Krickel 2020.
-- **[LIT-tmpb7c97](../literature.d/LIT-tmpb7c97.md)** (Kaplan 2012): a secondhand report by its own author
+- **[LIT-3737](../literature.d/LIT-3737.md)** (Kaplan 2012): a secondhand report by its own author
   among others, with two corrections (fn 1; "his answer was incomplete" on
   arm movements, Applying).
 - **[LIT-tmpryfly](../literature.d/LIT-tmpryfly.md)** (Baumgartner and Wilutzky 2017; [NOTE-tmpyto2q](NOTE-tmpyto2q.md)): the

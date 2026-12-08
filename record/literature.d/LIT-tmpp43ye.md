@@ -1,6 +1,6 @@
 ---
 status: Deferred
-status_note: 'Registered 2026-12-08 from [NOTE-tmpc5vbt](../notes.d/NOTE-tmpc5vbt.md) (the reading of Jurgens and Kirchhoff (2019), [LIT-tmp7t5yh](LIT-tmp7t5yh.md)); not read, because it is quoted at second hand in a reading and was not itself read. OpenAlex lists no open copy. No copy was sought beyond the identifier lookup.'
+status_note: 'Registered 2026-12-08 from [NOTE-tmpc5vbt](../notes.d/NOTE-tmpc5vbt.md) (the reading of Jurgens and Kirchhoff (2019), [LIT-3733](LIT-3733.md)); not read, because it is quoted at second hand in a reading and was not itself read. OpenAlex lists no open copy. No copy was sought beyond the identifier lookup.'
 title: 'Extended Cognition & the Causal-Constitutive Fallacy: In Search for a Diachronic and Dynamical Conception of Constitution'
 version: 1
 history:
@@ -8,7 +8,7 @@ history:
   date: '2026-12-08'
   note: >-
     Filed, not read. Quoted at second hand in NOTE-tmpc5vbt (the reading
-    of Jurgens and Kirchhoff (2019), LIT-tmp7t5yh), filed 2026-12-08 in
+    of Jurgens and Kirchhoff (2019), LIT-3733), filed 2026-12-08 in
     the batch reading the works of the exchange "Susan Hurley Themes";
     ADR-114 point 5 asks that a NOTE quoting another work name its code.
     The record (the working tree of claude/read-hurley-batch-1, and the
@@ -38,7 +38,7 @@ summary: >-
   social cognition, and so the source of what [NOTE-tmpc5vbt](../notes.d/NOTE-tmpc5vbt.md) finds
   conceded: diachronic constitution as "a species of causation" (n. 9).
   The later statement for conscious experience is Kirchhoff and Kiverstein
-  (2020), [LIT-tmp60pat](LIT-tmp60pat.md).
+  (2020), [LIT-3729](LIT-3729.md).
 ---
 
 # LIT-tmpp43ye: Extended Cognition & the Causal-Constitutive Fallacy: In Search for a Diachronic and Dynamical Conception of Constitution
@@ -58,4 +58,4 @@ over time, against synchronic material constitution ([NOTE-tmpc5vbt](../notes.d/
 the conception [THEORY-tmpzjlci](../theory.d/THEORY-tmpzjlci.md) applies to social cognition, and so the
 source of what [NOTE-tmpc5vbt](../notes.d/NOTE-tmpc5vbt.md) finds conceded: diachronic constitution as "a
 species of causation" (n. 9). The later statement for conscious experience
-is Kirchhoff and Kiverstein (2020), [LIT-tmp60pat](LIT-tmp60pat.md).
+is Kirchhoff and Kiverstein (2020), [LIT-3729](LIT-3729.md).

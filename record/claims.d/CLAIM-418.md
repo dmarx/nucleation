@@ -293,7 +293,7 @@ Independent support for part 1, at the level of groups. [LIT-tmpggw76](../litera
 ## Note of 2026-12-08: Rust (2025), read
 
 Consistent, with a parallel; no relation. Rust (2025),
-[LIT-tmpli34g](../literature.d/LIT-tmpli34g.md), read in [NOTE-tmpnpw8t](../notes.d/NOTE-tmpnpw8t.md), needs closure and causal powers as
+[LIT-3749](../literature.d/LIT-3749.md), read in [NOTE-tmpnpw8t](../notes.d/NOTE-tmpnpw8t.md), needs closure and causal powers as
 well as a binding tradition before a group is a minimal agent (§§3-4). So
 a perspective alone is not an agent there either (part 1).
 

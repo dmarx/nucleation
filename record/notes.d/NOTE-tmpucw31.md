@@ -1,6 +1,6 @@
 ---
 status: Read
-paper: LIT-tmpjh637
+paper: LIT-3745
 title: 'Gallagher & Petracca — Trust as the glue of cognitive institutions'
 version: 1
 history:
@@ -149,9 +149,9 @@ institution, and relational trust is what holds it together over time.
 
 ## Connections
 
-It builds on Gallagher 2013 ([LIT-tmpx9no5](../literature.d/LIT-tmpx9no5.md), Deferred, unread) for the SEM
+It builds on Gallagher 2013 ([LIT-3761](../literature.d/LIT-3761.md), Deferred, unread) for the SEM
 institution and on Petracca & Gallagher 2020 for the cognitive institution;
-the same authors' later paper on norms, [LIT-tmpiy5qh](../literature.d/LIT-tmpiy5qh.md) (filed in this batch,
+the same authors' later paper on norms, [LIT-3744](../literature.d/LIT-3744.md) (filed in this batch,
 [NOTE-tmp98gmw](NOTE-tmp98gmw.md)), cites this one only in a list. Clark 2008's criteria are
 quoted from *Supersizing the Mind* ([LIT-412](../literature.d/LIT-412.md), Unavailable), at second hand.
 The other works it quotes (Hawley 2014 and 2017, Slors 2019, Beckert 2005,
@@ -190,7 +190,7 @@ Filed as [THEORY-tmpb8wwy](../theory.d/THEORY-tmpb8wwy.md), which `bears_on` [QU
   mechanisms, likewise unshown.
 - **[LIT-1721](../literature.d/LIT-1721.md)** (León): a parallel; both set interpersonal, non-substitutable
   relations against an impersonal model within the socially extended mind.
-- **[LIT-tmpx9no5](../literature.d/LIT-tmpx9no5.md)** (Gallagher 2013): cited for the SEM institution (pp. 2,
+- **[LIT-3761](../literature.d/LIT-3761.md)** (Gallagher 2013): cited for the SEM institution (pp. 2,
   5), consistent with that LIT's description, at second hand.
 
 No instruction for machine-learning practice appears, so nothing here
@@ -236,4 +236,4 @@ reports them. Each now has an entry, so that the quotation can be traced
 - **Altay et al. 2021**: [LIT-tmps8725](../literature.d/LIT-tmps8725.md), registered Deferred on 2026-12-08, unread.
 - **Denzau & North 1994**: [LIT-tmp362za](../literature.d/LIT-tmp362za.md), registered Deferred on 2026-12-08, unread; named here only in a list.
 - **Clark 2008**: [LIT-412](../literature.d/LIT-412.md), already held, Unavailable.
-- **Gallagher 2013**: [LIT-tmpx9no5](../literature.d/LIT-tmpx9no5.md), already held.
+- **Gallagher 2013**: [LIT-3761](../literature.d/LIT-3761.md), already held.

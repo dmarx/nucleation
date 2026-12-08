@@ -135,7 +135,7 @@ unchanged.
 
 ## Note of 2026-12-08: Pham (2025), read
 
-From the reading in [NOTE-tmp61iea](../notes.d/NOTE-tmp61iea.md) ([LIT-tmpog7d8](../literature.d/LIT-tmpog7d8.md)).
+From the reading in [NOTE-tmp61iea](../notes.d/NOTE-tmp61iea.md) ([LIT-3753](../literature.d/LIT-3753.md)).
 **Qualifies.** Pham's "persistence" is numerical identity over time; the
 Beatles' end is an "existential" change, not a "qualitative" one (p. 107).
 Her persistence-makers are an invariant determinable structure (p. 105)

@@ -36,9 +36,9 @@ tags:
 - embodied-cognition
 date: '2026-12-08'
 source:
-- LIT-tmplxyuz
+- LIT-3750
 summary: >-
-  Schönherr and Westra (2017), [LIT-tmplxyuz](../literature.d/LIT-tmplxyuz.md), read in full in
+  Schönherr and Westra (2017), [LIT-3750](../literature.d/LIT-3750.md), read in full in
   [NOTE-tmp8oih1](../notes.d/NOTE-tmp8oih1.md). A methodological account, argued from four literatures
   (joint Simon, Level-2 perspective-taking, infant imitation,
   conversational alignment) and from gaze fMRI studies, all reported, no
@@ -55,7 +55,7 @@ summary: >-
 
 Schönherr and Westra (2017; BJPS 70(1), 27–52, 2019), "Beyond
 'Interaction': How to Understand Social Effects on Social Cognition",
-[LIT-tmplxyuz](../literature.d/LIT-tmplxyuz.md), read in full in [NOTE-tmp8oih1](../notes.d/NOTE-tmp8oih1.md) from the second author's
+[LIT-3750](../literature.d/LIT-3750.md), read in full in [NOTE-tmp8oih1](../notes.d/NOTE-tmp8oih1.md) from the second author's
 upload of the advance-access article. Pages are the advance-access PDF's.
 
 ## What was actually shown
@@ -117,5 +117,5 @@ report neither.
   contrasts show, [THEORY-520](THEORY-520.md) about what an interaction is, so no `rivals`.
 - Its screening-off move (real interaction as a distal cause screened off
   by the participant's representation, p. 21) has the shape of the test
-  [QUESTION-tmpm1lkd](../questions.d/QUESTION-tmpm1lkd.md) asks for; that link is the assistant's inference and
+  [QUESTION-607](../questions.d/QUESTION-607.md) asks for; that link is the assistant's inference and
   is recorded as a note on the question, not as an edge.

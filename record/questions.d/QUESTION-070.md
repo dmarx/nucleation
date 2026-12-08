@@ -196,7 +196,7 @@ to any member. Relation: bears_on (on [THEORY-1940](../theory.d/THEORY-1940.md))
 
 ## Note of 2026-12-08: Slaby (2016), read
 
-From [NOTE-tmp5rsca](../notes.d/NOTE-tmp5rsca.md) ([LIT-tmps1m5i](../literature.d/LIT-tmps1m5i.md)), filed as [THEORY-tmp3zlnh](../theory.d/THEORY-tmp3zlnh.md). **A parallel
+From [NOTE-tmp5rsca](../notes.d/NOTE-tmp5rsca.md) ([LIT-3756](../literature.d/LIT-3756.md)), filed as [THEORY-tmp3zlnh](../theory.d/THEORY-tmp3zlnh.md). **A parallel
 case, not an answer.** For part 1, Slaby places the "affective
 intentionality" of a workplace in the domain: it "is not the intentionality
 of the individuals involved, but rather that which is structurally
@@ -210,7 +210,7 @@ for them. Relation: [THEORY-tmp3zlnh](../theory.d/THEORY-tmp3zlnh.md) `bears_on`
 
 ## Note of 2026-12-08: Slaby, Mühlhoff and Wüschner (2017), read
 
-From [NOTE-tmp8zo1u](../notes.d/NOTE-tmp8zo1u.md) ([LIT-tmpe8dxl](../literature.d/LIT-tmpe8dxl.md)), filed as [THEORY-tmptao4j](../theory.d/THEORY-tmptao4j.md). **A parallel,
+From [NOTE-tmp8zo1u](../notes.d/NOTE-tmp8zo1u.md) ([LIT-3743](../literature.d/LIT-3743.md)), filed as [THEORY-tmptao4j](../theory.d/THEORY-tmptao4j.md). **A parallel,
 not an answer.** For part 1, the paper describes arrangements that
 "exploit affective relations" (p. 6) while warning that a focus on
 "'purposes,' 'intentions,' or 'strategies'" "risks molding affective

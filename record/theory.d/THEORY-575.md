@@ -147,7 +147,7 @@ values; the authors' §5.4 caution parallels the distinction.
 
 ## Note of 2026-12-08: Pham (2025), read
 
-Pham (2025), [LIT-tmpog7d8](../literature.d/LIT-tmpog7d8.md), read in [NOTE-tmp61iea](../notes.d/NOTE-tmp61iea.md), is **background**: she
+Pham (2025), [LIT-3753](../literature.d/LIT-3753.md), read in [NOTE-tmp61iea](../notes.d/NOTE-tmp61iea.md), is **background**: she
 restricts her account to organized groups and sets aside larger and
 unorganized collectives (fn 2, p. 93; fn 3), so she neither uses nor tests
 the feature-group half. No relation.

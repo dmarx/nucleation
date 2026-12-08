@@ -99,7 +99,7 @@ Thin background, with no relation written. In [LIT-tmpggw76](../literature.d/LIT
 
 ## Note of 2026-12-08: Slaby, Mühlhoff and Wüschner (2017), read
 
-From [NOTE-tmp8zo1u](../notes.d/NOTE-tmp8zo1u.md) ([LIT-tmpe8dxl](../literature.d/LIT-tmpe8dxl.md)), filed as [THEORY-tmptao4j](../theory.d/THEORY-tmptao4j.md). **Supports
+From [NOTE-tmp8zo1u](../notes.d/NOTE-tmp8zo1u.md) ([LIT-3743](../literature.d/LIT-3743.md)), filed as [THEORY-tmptao4j](../theory.d/THEORY-tmptao4j.md). **Supports
 part 1, as a description.** An affective arrangement is a heterogeneous
 ensemble, "persons, things, artifacts, spaces, discourses, behaviors, and
 expressions" (p. 4), that reproduces its patterns through sedimented
@@ -110,7 +110,7 @@ addressed. Relation: [THEORY-tmptao4j](../theory.d/THEORY-tmptao4j.md) `bears_on
 
 ## Note of 2026-12-08: Gallagher and Petracca (2022), read
 
-From [NOTE-tmpucw31](../notes.d/NOTE-tmpucw31.md) ([LIT-tmpjh637](../literature.d/LIT-tmpjh637.md)). **Background, no relation.** The paper's
+From [NOTE-tmpucw31](../notes.d/NOTE-tmpucw31.md) ([LIT-3745](../literature.d/LIT-3745.md)). **Background, no relation.** The paper's
 socially extended institutions are "built upon (constituted by) social
 interactions" (p. 6) and organized by task dependency, after Slors (p. 6).
 It says how such an institution is sustained, not how it comes to govern

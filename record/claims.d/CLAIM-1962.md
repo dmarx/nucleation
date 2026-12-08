@@ -110,7 +110,7 @@ does not imply the second.
 
 ## Note of 2026-12-08: Slaby (2016), read
 
-From Slaby's paper, read in full in [NOTE-tmp5rsca](../notes.d/NOTE-tmp5rsca.md) ([LIT-tmps1m5i](../literature.d/LIT-tmps1m5i.md)), filed as
+From Slaby's paper, read in full in [NOTE-tmp5rsca](../notes.d/NOTE-tmp5rsca.md) ([LIT-3756](../literature.d/LIT-3756.md)), filed as
 [THEORY-tmp3zlnh](../theory.d/THEORY-tmp3zlnh.md). The reading **qualifies** the claim. It supports the shape:
 "The world of unlimited access, while empowering, also encroaches upon
 various spheres of existence" (The socially invaded mind II), and the
@@ -126,7 +126,7 @@ shape only. The attribution is corrected in version 2.
 
 ## Note of 2026-12-08: Slaby, Mühlhoff and Wüschner (2017), read
 
-From [NOTE-tmp8zo1u](../notes.d/NOTE-tmp8zo1u.md) ([LIT-tmpe8dxl](../literature.d/LIT-tmpe8dxl.md)). **Background.** The paper does not state
+From [NOTE-tmp8zo1u](../notes.d/NOTE-tmp8zo1u.md) ([LIT-3743](../literature.d/LIT-3743.md)). **Background.** The paper does not state
 the claim and has no measure of a capacity gained against governance lost.
 The nearest passages: a team coheres through "affective roles which are
 thus always to some extent self-alienating and group dependent" (p. 7), and

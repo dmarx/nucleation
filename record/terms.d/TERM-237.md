@@ -63,7 +63,7 @@ The wording is A's; adopting it is the owner's call.
 
 ## Note of 2026-12-08: Rietveld and Kiverstein (2014), read
 
-Read in full in the authorized Russian translation ([LIT-tmpmsq95](../literature.d/LIT-tmpmsq95.md), [NOTE-tmpb5sww](../notes.d/NOTE-tmpb5sww.md); the original is [LIT-tmplceu3](../literature.d/LIT-tmplceu3.md), Unfetched); quotes are the translation's Russian with the reader's English glosses, pages the translation's. A parallel and a contrast, no relation. The paper's
+Read in full in the authorized Russian translation ([LIT-tmpmsq95](../literature.d/LIT-tmpmsq95.md), [NOTE-tmpb5sww](../notes.d/NOTE-tmpb5sww.md); the original is [LIT-3748](../literature.d/LIT-3748.md), Unfetched); quotes are the translation's Russian with the reader's English glosses, pages the translation's. A parallel and a contrast, no relation. The paper's
 education of attention (p.178), in which experienced practitioners "могут
 избирательно показывать новичку нужные аспекты" [can selectively show the
 novice the relevant aspects], is others shaping what becomes salient as

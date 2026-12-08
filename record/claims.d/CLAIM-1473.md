@@ -121,7 +121,7 @@ not follow the coupling.
 
 ## Note of 2026-12-08: Slaby, Mühlhoff and Wüschner (2017), read
 
-From [NOTE-tmp8zo1u](../notes.d/NOTE-tmp8zo1u.md) ([LIT-tmpe8dxl](../literature.d/LIT-tmpe8dxl.md)), filed as [THEORY-tmptao4j](../theory.d/THEORY-tmptao4j.md). **A parallel.**
+From [NOTE-tmp8zo1u](../notes.d/NOTE-tmp8zo1u.md) ([LIT-3743](../literature.d/LIT-3743.md)), filed as [THEORY-tmptao4j](../theory.d/THEORY-tmptao4j.md). **A parallel.**
 The paper's affective roles are "the dynamically stabilized product of a
 process of relational coconstitution" (p. 7), and arrangements are
 "'conservation devices' in which histories of interaction and of collective

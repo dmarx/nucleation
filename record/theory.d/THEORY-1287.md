@@ -128,7 +128,7 @@ remove. No relation is written: both are readings. The wording is the reader's (
 
 ## Note of 2026-12-08: Gillett, Whyte, Hewitson and Kaplan (2022), read
 
-A parallel. [LIT-tmpcqtu5](../literature.d/LIT-tmpcqtu5.md) ([NOTE-tmp1kuxg](../notes.d/NOTE-tmp1kuxg.md)) defines a boundary by its
+A parallel. [LIT-3740](../literature.d/LIT-3740.md) ([NOTE-tmp1kuxg](../notes.d/NOTE-tmp1kuxg.md)) defines a boundary by its
 components, "under the reasonable assumption that a mechanism or system's
 boundaries fall in such a way as to include all its components"
 ("Original formulation of mutual manipulability"), and makes parthood a

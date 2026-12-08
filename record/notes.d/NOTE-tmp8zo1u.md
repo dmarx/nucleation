@@ -1,6 +1,6 @@
 ---
 status: Read
-paper: LIT-tmpe8dxl
+paper: LIT-3743
 title: 'Slaby, Mühlhoff and Wüschner — Affective Arrangements'
 version: 1
 history:
@@ -158,7 +158,7 @@ Filed as [THEORY-tmptao4j](../theory.d/THEORY-tmptao4j.md). Dated notes on each 
   (only "self-alienating", p. 7), and key result 11 says an arrangement
   may redirect affect with no strategy behind it. Its sedimented
   habituation (key results 12, 14) fits architectural capture.
-- **[CLAIM-tmpb6gpn](../claims.d/CLAIM-tmpb6gpn.md)**: background. The paper does not state it; the nearest
+- **[CLAIM-1962](../claims.d/CLAIM-1962.md)**: background. The paper does not state it; the nearest
   passages are self-alienating roles that make a team cohere (p. 7) and
   opacity of an arrangement's strategy to members (p. 9). No measure of
   capacity gained against governance lost. Working arrangements (p. 9) are

@@ -1,6 +1,6 @@
 ---
 status: Deferred
-status_note: 'Registered 2026-12-08 from [NOTE-tmpc5vbt](../notes.d/NOTE-tmpc5vbt.md) (the reading of Jurgens and Kirchhoff (2019), [LIT-tmp7t5yh](LIT-tmp7t5yh.md)) and [NOTE-tmp8oih1](../notes.d/NOTE-tmp8oih1.md) (the reading of Schönherr and Westra (2017), [LIT-tmplxyuz](LIT-tmplxyuz.md)); not read, because it is quoted at second hand in a reading and was not itself read. OpenAlex lists no open copy. No copy was sought beyond the identifier lookup.'
+status_note: 'Registered 2026-12-08 from [NOTE-tmpc5vbt](../notes.d/NOTE-tmpc5vbt.md) (the reading of Jurgens and Kirchhoff (2019), [LIT-3733](LIT-3733.md)) and [NOTE-tmp8oih1](../notes.d/NOTE-tmp8oih1.md) (the reading of Schönherr and Westra (2017), [LIT-3750](LIT-3750.md)); not read, because it is quoted at second hand in a reading and was not itself read. OpenAlex lists no open copy. No copy was sought beyond the identifier lookup.'
 title: 'Perceiving mental states'
 version: 1
 history:
@@ -8,8 +8,8 @@ history:
   date: '2026-12-08'
   note: >-
     Filed, not read. Quoted at second hand in NOTE-tmpc5vbt (the reading
-    of Jurgens and Kirchhoff (2019), LIT-tmp7t5yh) and NOTE-tmp8oih1
-    (the reading of Schönherr and Westra (2017), LIT-tmplxyuz), filed
+    of Jurgens and Kirchhoff (2019), LIT-3733) and NOTE-tmp8oih1
+    (the reading of Schönherr and Westra (2017), LIT-3750), filed
     2026-12-08 in the batch reading the works of the exchange "Susan
     Hurley Themes"; ADR-114 point 5 asks that a NOTE quoting another
     work name its code. The record (the working tree of

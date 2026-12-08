@@ -2,17 +2,17 @@
 status: Rejected
 title: "Slaby's mind invasion, read as a source, shows that greater cognitive integration does not imply greater autonomy for the integrated"
 statement: >-
-  Slaby's account of mind invasion (THEORY-tmp3zlnh, read from LIT-tmps1m5i)
+  Slaby's account of mind invasion (THEORY-tmp3zlnh, read from LIT-3756)
   shows that greater cognitive integration does not necessarily imply
   greater autonomy for the integrated: so A4 §4 of the exchange "Susan
-  Hurley Themes" cited it, and the first filing of CLAIM-tmpb6gpn repeated
+  Hurley Themes" cited it, and the first filing of CLAIM-1962 repeated
   the citation
 version: 1
 form: source
 grounds:
 - THEORY-tmp3zlnh
 concludes:
-- CLAIM-tmpb6gpn
+- CLAIM-1962
 tags:
 - emotion-and-affect
 - agency
@@ -29,13 +29,13 @@ summary: >-
   rather than counting it as an extension that subordinates. What the
   reading does carry is the claim's shape, augmentation that also
   encroaches against prior orientations, and [THEORY-tmp3zlnh](../theory.d/THEORY-tmp3zlnh.md)
-  `corroborates` [CLAIM-tmpb6gpn](../claims.d/CLAIM-tmpb6gpn.md) for that much. The conclusion's standing
-  lives in [CLAIM-tmpb6gpn](../claims.d/CLAIM-tmpb6gpn.md), in A's voice, now version 2 with the attribution
+  `corroborates` [CLAIM-1962](../claims.d/CLAIM-1962.md) for that much. The conclusion's standing
+  lives in [CLAIM-1962](../claims.d/CLAIM-1962.md), in A's voice, now version 2 with the attribution
   corrected. The wording is the assistant's (Claude, in this session);
   adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: THEORY-tmp3zlnh CLAIM-tmpb6gpn — Proposed; the reading and the claim the inference is from and to -->
+<!-- inactive-ok-file: THEORY-tmp3zlnh CLAIM-1962 — Proposed; the reading and the claim the inference is from and to -->
 
 # ARG-tmprbgqj: Slaby's mind invasion, read as a source, shows that greater cognitive integration does not imply greater autonomy for the integrated
 
@@ -45,9 +45,9 @@ A4 §4 drew on Slaby's "mind invasion" for the sentence "greater cognitive
 integration does not necessarily imply greater autonomy for the
 constituent agents", with an employee who becomes better at recognizing
 what matters to their employer and worse at recognizing what matters to
-themselves. [CLAIM-tmpb6gpn](../claims.d/CLAIM-tmpb6gpn.md), as first filed, cited Slaby (2016) for it.
+themselves. [CLAIM-1962](../claims.d/CLAIM-1962.md), as first filed, cited Slaby (2016) for it.
 Premise: [THEORY-tmp3zlnh](../theory.d/THEORY-tmp3zlnh.md), the record's reading of Slaby. Conclusion:
-[CLAIM-tmpb6gpn](../claims.d/CLAIM-tmpb6gpn.md).
+[CLAIM-1962](../claims.d/CLAIM-1962.md).
 
 ## Critical questions
 

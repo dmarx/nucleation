@@ -283,7 +283,7 @@ the claim is unchanged.
 
 ## Note of 2026-12-08: Slaby (2016), read
 
-From [NOTE-tmp5rsca](../notes.d/NOTE-tmp5rsca.md) ([LIT-tmps1m5i](../literature.d/LIT-tmps1m5i.md)). **Background, at most a contrast.**
+From [NOTE-tmp5rsca](../notes.d/NOTE-tmp5rsca.md) ([LIT-3756](../literature.d/LIT-3756.md)). **Background, at most a contrast.**
 Slaby's harm runs through habituated affect, not through capacity lost to
 substituted work. His nearest passage, that devices give access that
 "quickly exceeds what an individual employee can reliably process" (The
@@ -291,7 +291,7 @@ socially invaded mind II), is overload, not erosion. No relation.
 
 ## Note of 2026-12-08: Gallagher and Petracca (2022), read
 
-From [NOTE-tmpucw31](../notes.d/NOTE-tmpucw31.md) ([LIT-tmpjh637](../literature.d/LIT-tmpjh637.md)), filed as [THEORY-tmpb8wwy](../theory.d/THEORY-tmpb8wwy.md). **A parallel,
+From [NOTE-tmpucw31](../notes.d/NOTE-tmpucw31.md) ([LIT-3745](../literature.d/LIT-3745.md)), filed as [THEORY-tmpb8wwy](../theory.d/THEORY-tmpb8wwy.md). **A parallel,
 qualitative and weaker.** The paper suspects that "a consistent practice of
 automatic endorsement may cause the atrophy of cognitive capacities rather
 than the extension of those capacities" (p. 17): the same direction as this

@@ -1,6 +1,6 @@
 ---
 status: Read
-paper: LIT-tmplxyuz
+paper: LIT-3750
 title: "Schönherr and Westra — Beyond 'Interaction': How to Understand Social Effects on Social Cognition"
 version: 1
 history:
@@ -169,7 +169,7 @@ real and believed interaction have been compared, the belief did the work.
 
 ## Connections
 
-Its target text is De Jaegher, Di Paolo and Gallagher 2010 ([LIT-tmp7szsv](../literature.d/LIT-tmp7szsv.md),
+Its target text is De Jaegher, Di Paolo and Gallagher 2010 ([LIT-3732](../literature.d/LIT-3732.md),
 Deferred), whose definition it quotes (p. 5) and whose replacement claim it
 quotes in n. 7. It cites De Jaegher and Di Paolo 2007 ([LIT-571](../literature.d/LIT-571.md)) for the
 interactive turn and the coercion exclusion. It takes the constitution
@@ -191,11 +191,11 @@ Garrod, Branigan, Schilbach and Cavallo, all reported second-hand here.
   Rejected; the paper bears not on why.
 - **[CLAIM-528](../claims.d/CLAIM-528.md).** Background; §3 is a confounded-causes argument, not one
   about interventions on constitution. No defeater.
-- **[QUESTION-tmpm1lkd](../questions.d/QUESTION-tmpm1lkd.md).** A parallel in structure, in the assistant's
+- **[QUESTION-607](../questions.d/QUESTION-607.md).** A parallel in structure, in the assistant's
   inference: §4 runs a screening-off test on an interaction.
 - **[QUESTION-009](../questions.d/QUESTION-009.md), [CLAIM-172](../claims.d/CLAIM-172.md).** Contrasts: the minimal definition makes
   interaction carry no new system and no collective variable.
-- **[QUESTION-tmpftfip](../questions.d/QUESTION-tmpftfip.md).** Background on perspective-taking and covert
+- **[QUESTION-605](../questions.d/QUESTION-605.md).** Background on perspective-taking and covert
   imitation, reported.
 - Filed as [THEORY-tmptfjdu](../theory.d/THEORY-tmptfjdu.md). No instruction for machine-learning practice.
 

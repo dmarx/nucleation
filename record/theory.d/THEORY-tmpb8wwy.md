@@ -24,7 +24,7 @@ tags:
 - economics
 date: '2026-12-08'
 source:
-- LIT-tmpjh637
+- LIT-3745
 warrant: interpretive
 defeated_if: >-
   A reading of the paper showing that its conclusion is restricted to
@@ -37,7 +37,7 @@ defeated_if: >-
 bears_on:
 - QUESTION-264
 summary: >-
-  Gallagher and Petracca (online 2022), [LIT-tmpjh637](../literature.d/LIT-tmpjh637.md), read in full in
+  Gallagher and Petracca (online 2022), [LIT-3745](../literature.d/LIT-3745.md), read in full in
   [NOTE-tmpucw31](../notes.d/NOTE-tmpucw31.md). Using Hawley's distinction between reliability and trust,
   they argue that the extended-mind criteria for mind extension test only
   reliability, and that cognitive institutions need relational trust to be
@@ -53,7 +53,7 @@ summary: >-
 ## Source
 
 Gallagher and Petracca, "Trust as the glue of cognitive institutions",
-Philosophical Psychology, online 2022-10-16, [LIT-tmpjh637](../literature.d/LIT-tmpjh637.md), read in full in
+Philosophical Psychology, online 2022-10-16, [LIT-3745](../literature.d/LIT-3745.md), read in full in
 [NOTE-tmpucw31](../notes.d/NOTE-tmpucw31.md) from the publisher's version of record. Pages are the
 online-first article's 1-21.
 
@@ -113,6 +113,6 @@ the extended-mind model; the authors show they do not.
 - **[CLAIM-1456](../claims.d/CLAIM-1456.md)**: a contrast; the account counts only loss.
 - **[CLAIM-277](../claims.d/CLAIM-277.md)**: a contrast; trust as a regularity of earned grants is
   reliability in this account's terms.
-- The same authors' later account of norms, from [LIT-tmpiy5qh](../literature.d/LIT-tmpiy5qh.md), is
+- The same authors' later account of norms, from [LIT-3744](../literature.d/LIT-3744.md), is
   [THEORY-tmpx84ix](THEORY-tmpx84ix.md); the two share the SEM frame and neither depends on the
   other.

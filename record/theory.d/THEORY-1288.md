@@ -147,12 +147,12 @@ with Woodward's 2015 interventions, "To every model featuring
 constitutive dependencies there exists an experimentally equivalent pure
 common-cause model" (p. 14). It is not independent of this account's
 sources, so no relation is written. Its target is Kaplan's criterion
-([LIT-tmpb7c97](../literature.d/LIT-tmpb7c97.md)), as Baumgartner and Wilutzky reconstruct it; Gillett
-et al. 2022 ([LIT-tmpcqtu5](../literature.d/LIT-tmpcqtu5.md), read separately) reply to it. The wording is the reader's (Claude, in this session).
+([LIT-3737](../literature.d/LIT-3737.md)), as Baumgartner and Wilutzky reconstruct it; Gillett
+et al. 2022 ([LIT-3740](../literature.d/LIT-3740.md), read separately) reply to it. The wording is the reader's (Claude, in this session).
 
 ## Note of 2026-12-08: Gillett, Whyte, Hewitson and Kaplan (2022), read
 
-Qualifies its reach; does not contradict it. [LIT-tmpcqtu5](../literature.d/LIT-tmpcqtu5.md) ([NOTE-tmp1kuxg](../notes.d/NOTE-tmp1kuxg.md))
+Qualifies its reach; does not contradict it. [LIT-3740](../literature.d/LIT-3740.md) ([NOTE-tmp1kuxg](../notes.d/NOTE-tmp1kuxg.md))
 grants the premise, "one cannot intervene to change the phenomenon (the
 whole) without necessarily changing at least something about the
 components" ("Challenges to mutual manipulability"), and answers by

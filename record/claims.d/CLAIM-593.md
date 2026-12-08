@@ -212,7 +212,7 @@ Background ([NOTE-2110](../notes.d/NOTE-2110.md)). Carnap's isomorphic state-des
 
 ## Note of 2026-12-08: Pham (2025), read
 
-From the reading in [NOTE-tmp61iea](../notes.d/NOTE-tmp61iea.md) ([LIT-tmpog7d8](../literature.d/LIT-tmpog7d8.md)).
+From the reading in [NOTE-tmp61iea](../notes.d/NOTE-tmp61iea.md) ([LIT-3753](../literature.d/LIT-3753.md)).
 **A parallel in the social domain.** Both directions appear for organized
 groups: a court persists through added seats (pp. 100–101), and
 structurally identical dyads are two (pp. 108–109). Pham's conclusion that

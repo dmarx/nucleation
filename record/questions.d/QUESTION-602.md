@@ -48,7 +48,7 @@ with a case. The wording is the assistant's (Claude, in this session).
 
 ## Note of 2026-12-08: Rust (2025), read
 
-Bears on the question directly. Rust (2025), [LIT-tmpli34g](../literature.d/LIT-tmpli34g.md), read in
+Bears on the question directly. Rust (2025), [LIT-3749](../literature.d/LIT-3749.md), read in
 [NOTE-tmpnpw8t](../notes.d/NOTE-tmpnpw8t.md), is an attempt to carry the enactivist marks of biological
 agency over to human institutions, and he says which carry and which do
 not:

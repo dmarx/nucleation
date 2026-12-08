@@ -2,7 +2,7 @@
 status: Deferred
 status_note: >-
   Not read; only its abstract was seen, so it grounds nothing. Found
-  2026-12-08 while looking for a neighbour of Sani 2025 ([LIT-tmp0lc87](LIT-tmp0lc87.md)),
+  2026-12-08 while looking for a neighbour of Sani 2025 ([LIT-3725](LIT-3725.md)),
   whose schism half it would cover. The St Andrews research portal record,
   https://research-portal.st-andrews.ac.uk/en/publications/contested-identities-and-schisms-in-groups-opposing-the-ordinatio/
   (institutional repository), gives the abstract and no file; OpenAlex
@@ -13,7 +13,7 @@ history:
 - version: 1
   date: '2026-12-08'
   note: >-
-    Registered, not read, by the reader of LIT-tmp0lc87 (ADR-114): its
+    Registered, not read, by the reader of LIT-3725 (ADR-114): its
     abstract was read on the St Andrews research portal (HTTP 200, no file
     attached) while looking for an open neighbour of Sani 2025's schism
     half. Only the abstract was seen, so it is not read and grounds
@@ -57,4 +57,4 @@ Sani & Reicher (2000), British Journal of Social Psychology 39(1), 95-112, doi:1
 
 Deferred: only its abstract was seen. It states the social-psychological
 model of schism whose companion papers (Sani & Reicher 1999, Sani 2005)
-Sani 2025 ([LIT-tmp0lc87](LIT-tmp0lc87.md)) cites, and would bear on the branching part of [QUESTION-118](../questions.d/QUESTION-118.md) once read.
+Sani 2025 ([LIT-3725](LIT-3725.md)) cites, and would bear on the branching part of [QUESTION-118](../questions.d/QUESTION-118.md) once read.
