@@ -66,7 +66,6 @@ complements:
 - CLAIM-405
 ---
 <!-- inactive-ok-file: THEORY-2268 THEORY-2274 CLAIM-989 CLAIM-987 CLAIM-988 — Proposed; readings and the constitutivism test filed for LEAD-158 -->
-<!-- inactive-ok-file: CASE-257 — filed from the exchange of 2026-11-12, Proposed -->
 <!-- inactive-ok-file: THEORY-1279 THEORY-1277 — Proposed; Tsoukas and Chia's radial categories and Bencherki and Iliadis's coexisting levels, set beside this claim -->
 
 # CLAIM-363: Fixed relata make judgments definite, not relative

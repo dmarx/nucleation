@@ -50,8 +50,6 @@ summary: >-
   wording is A's; adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: TERM-180 — filed from the same exchange, Proposed -->
-<!-- inactive-ok-file: TERM-167 — Proposed; the kernel whose demand set fixes what is required -->
 
 # CLAIM-1355: Governance can improve and still fall behind what it governs
 

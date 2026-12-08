@@ -35,7 +35,7 @@ summary: >-
   owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-178 CLAIM-1283 TERM-177 — Proposed; the claim the term names the object of, the claim on addressability, the manuscript protocol, the owner's thesis stated in it, the nearest reading, and the owner's feed -->
+<!-- inactive-ok-file: CLAIM-1283 TERM-177 — Proposed; the claim the term names the object of, the claim on addressability, the manuscript protocol, the owner's thesis stated in it, the nearest reading, and the owner's feed -->
 
 # TERM-175: hyperarticle
 

@@ -46,7 +46,7 @@ summary: >-
 draws_on:
 - THEORY-1378
 ---
-<!-- inactive-ok-file: THEORY-1371 CASE-173 — Proposed; an account and a case cited as filed, nothing here rests on their being settled -->
+<!-- inactive-ok-file: THEORY-1371 — Proposed; an account and a case cited as filed, nothing here rests on their being settled -->
 
 # TERM-110: ratchet effect
 

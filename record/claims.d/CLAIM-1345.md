@@ -54,7 +54,6 @@ summary: >-
   (ChatGPT, in the exchange 'Memes, Contracts, and Systemic Normativity');
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CASE-427 — Proposed; cited as filed or held beside this entry, whatever its standing -->
 
 # CLAIM-1345: Distributed pathologies map onto organizations
 

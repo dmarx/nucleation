@@ -111,7 +111,7 @@ summary: >-
 <!-- inactive-ok-file: THEORY-2206 — Unfetched or new; Kosterlitz and Thouless and the lecture read in their place, 2026-11-22 -->
 <!-- inactive-ok-file: THEORY-2010 THEORY-2022 THEORY-2032 THEORY-2040 — Proposed; cited in this filing of 2026-11-19 -->
 <!-- inactive-ok-file: THEORY-2051 — Proposed; cited in this filing of 2026-11-19 -->
-<!-- inactive-ok-file: THEORY-1507 THEORY-1548 THEORY-1555 — Proposed; the readings that hold this claim back, cited as open -->
+<!-- inactive-ok-file: THEORY-1507 THEORY-1555 — Proposed; the readings that hold this claim back, cited as open -->
 <!-- inactive-ok-file: CLAIM-157 — Proposed; claims, a term and readings this one rests on or extends, cited as open -->
 
 # CLAIM-606: Three ways a localized structure persists

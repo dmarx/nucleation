@@ -97,7 +97,7 @@ works:
 - organizational-origins-of-misalignment
 ---
 <!-- inactive-ok-file: THEORY-1824 — Proposed, filed 2026-11-12 -->
-<!-- inactive-ok-file: TERM-118 CLAIM-614 — filed from the same exchange, Proposed; the term it is stated in, A's companion thesis and the owner's question and claim -->
+<!-- inactive-ok-file: TERM-118 — filed from the same exchange, Proposed; the term it is stated in, A's companion thesis and the owner's question and claim -->
 
 # CLAIM-619: Suppressed challenge reads as success
 

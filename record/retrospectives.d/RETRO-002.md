@@ -43,7 +43,6 @@ summary: >-
   the owner on how dated notes are filed, a wording question for [ADR-074](../decisions.d/ADR-074.md),
   and a rule against inferring names.
 ---
-<!-- inactive-ok-file: TERM-131 — Proposed; cited as open -->
 <!-- inactive-ok-file: POSTMORTEM-003 — Superseded or Proposed; the postmortem this converts, and the decision converting it -->
 
 # RETRO-002: The batch of 2026-11-19 and 20: pull requests 541 to 545, parallel pull requests appending notes to the same entries

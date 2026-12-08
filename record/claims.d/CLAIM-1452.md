@@ -62,7 +62,7 @@ summary: >-
   exchange's entries are to be cited once it merges. The wording is the
   assistant's (Claude, in this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1438 CLAIM-1372 CLAIM-1287 CLAIM-1391 CLAIM-1363 — Proposed or Open; the claims it rests on and ties to, and the question -->
+<!-- inactive-ok-file: CLAIM-1438 CLAIM-1372 CLAIM-1391 — Proposed or Open; the claims it rests on and ties to, and the question -->
 
 # CLAIM-1452: The path from sycophancy to subterfuge is the three-stage pathology of optimization
 

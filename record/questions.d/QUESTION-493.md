@@ -26,7 +26,7 @@ summary: >-
   coverage against delivered success ([CLAIM-697](../claims.d/CLAIM-697.md)).
 ---
 <!-- inactive-ok-file: CLAIM-1372 CLAIM-1406 CLAIM-1790 TERM-225 — Proposed, Rejected or new; entries this filing cites as open -->
-<!-- inactive-ok-file: CLAIM-519 TERM-079 TERM-131 THEORY-1737 THEORY-438 — Proposed; cited in this filing of 2026-11-19 -->
+<!-- inactive-ok-file: CLAIM-519 TERM-079 THEORY-1737 THEORY-438 — Proposed; cited in this filing of 2026-11-19 -->
 <!-- inactive-ok-file: CASE-408 CASE-399 CASE-413 CASE-414 CASE-403 CLAIM-1142 CLAIM-1086 CLAIM-1028 CLAIM-1100 CLAIM-1092 CLAIM-1059 CLAIM-1109 — Proposed; filed by the lead run of 2026-11-23 -->
 
 # QUESTION-493: What does it take for a learning system to know something, as distinct from storing the information, believing it, or producing the right answer, and where in a system that samples, adapts at test time, uses a verifier or calls a tool does the knowing sit?

@@ -47,7 +47,6 @@ summary: >-
   assistant family (ChatGPT), so only one half of [LEAD-079](../leads.d/LEAD-079.md) is met; one AI
   coder, no agreement measure, and the coder knew the expected result.
 ---
-<!-- inactive-ok-file: CLAIM-483 — Proposed, Rejected, Deferred or new; the entries this filing made or touched -->
 
 # CASE-306: Coding "Rich Get Richer Power Laws" moves
 

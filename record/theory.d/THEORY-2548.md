@@ -59,7 +59,7 @@ summary: >-
   result, and its case on coherence rests on two blog posts.
 ---
 
-<!-- inactive-ok-file: CLAIM-1620 THEORY-2407 THEORY-2419 THEORY-2403 THEORY-1978 — Proposed; the claims it corroborates and the readings it is set beside -->
+<!-- inactive-ok-file: CLAIM-1620 THEORY-2407 THEORY-2419 THEORY-1978 — Proposed; the claims it corroborates and the readings it is set beside -->
 
 # THEORY-2548: Instrumental convergence needs a persistent utility maximizer with an open-ended action space, and what remains is a principal-agent problem met by limiting authority
 

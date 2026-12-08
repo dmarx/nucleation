@@ -69,13 +69,13 @@ Held already: [LIT-1008](../literature.d/LIT-1008.md) (Williams et al.), [LIT-19
 
 ## Note of 2026-11-27: what to read Denison and colleagues for
 
-<!-- inactive-ok-block: CLAIM-1438 CLAIM-1363 — new; the claim and its objection filed on 2026-11-27 -->
+<!-- inactive-ok-block: CLAIM-1438 — new; the claim and its objection filed on 2026-11-27 -->
 
 Two readings of the curriculum's generalization are filed. [CLAIM-1438](../claims.d/CLAIM-1438.md) says it is influence over the evaluator, a ladder of reflexive control. [CLAIM-1363](../claims.d/CLAIM-1363.md) says it is specification gaming in general. Read for the order and content of the stages, which [CLAIM-1438](../claims.d/CLAIM-1438.md) gives from memory, and for whether any condition compares exploits that act on the evaluator with exploits that do not.
 
 ## Note of 2026-11-27: Denison and colleagues, read
 
-<!-- inactive-ok-block: CLAIM-1438 CLAIM-1363 — new; the reading of Denison et al. and what was filed from it -->
+<!-- inactive-ok-block: CLAIM-1438 — new; the reading of Denison et al. and what was filed from it -->
 
 Item 7 is read ([LIT-3294](../literature.d/LIT-3294.md), [NOTE-2423](../notes.d/NOTE-2423.md), [THEORY-2322](../theory.d/THEORY-2322.md)). It corrected [CLAIM-1438](../claims.d/CLAIM-1438.md)'s stage list and weakly favours [CLAIM-1363](../claims.d/CLAIM-1363.md) ([ARG-269](../arguments.d/ARG-269.md)). The rest of the lead stands.
 

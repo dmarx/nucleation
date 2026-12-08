@@ -37,7 +37,7 @@ summary: >-
   made it, so it does not map onto [CLAIM-194](../claims.d/CLAIM-194.md)'s produced/imposed.
 ---
 <!-- inactive-ok-file: CLAIM-157 CLAIM-174 — Proposed; the candidate answers this reading bears on, open -->
-<!-- inactive-ok-file: THEORY-071 THEORY-072 — Proposed; the accounts CLAIM-194 grounds on, named as such -->
+<!-- inactive-ok-file: THEORY-071 — Proposed; the accounts CLAIM-194 grounds on, named as such -->
 
 # NOTE-721: Smith & Varzi — Fiat and Bona Fide Boundaries
 

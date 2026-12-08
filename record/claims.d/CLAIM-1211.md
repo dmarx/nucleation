@@ -54,7 +54,6 @@ summary: >-
   in the exchange "Memes, Contracts, and Systemic Normativity"); adopting
   it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1343 — not in force; named in the line-hygiene history note as relation targets -->
 
 
 # CLAIM-1211: Emergency regimes are cheaper to enter than leave

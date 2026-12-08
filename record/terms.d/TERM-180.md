@@ -31,7 +31,6 @@ summary: >-
 ---
 
 
-<!-- inactive-ok-file: SYNTHESIS-105 — Proposed; the held frontier vocabulary and governance of governability -->
 
 # TERM-180: constitutional capability
 

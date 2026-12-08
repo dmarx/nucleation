@@ -79,7 +79,6 @@ works:
 - governance-of-becoming
 - organizational-origins-of-misalignment
 ---
-<!-- inactive-ok-file: CLAIM-624 — Proposed; the record's nearest entries, cited with their standing -->
 
 # CLAIM-739: Answerability is directed and role-specific
 

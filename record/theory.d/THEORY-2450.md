@@ -33,7 +33,7 @@ summary: >-
   2026-12-02). The wording is the assistant's (Claude, in this session);
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1814 TERM-131 — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- inactive-ok-file: CLAIM-1814 — Proposed, Rejected or new; entries this filing cites as open -->
 
 # THEORY-2450: When people freely choose among learning activities of varying difficulty, their choices track both their competence and their recent learning progress
 

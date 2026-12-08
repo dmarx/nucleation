@@ -71,7 +71,7 @@ summary: >-
   the name for the account. [CLAIM-464](CLAIM-464.md) holds the timing; the wrong of
   defeating a protected intervention was not held.
 ---
-<!-- inactive-ok-file: CLAIM-624 TERM-124 — Proposed; the record's nearest entries, cited with their standing -->
+<!-- inactive-ok-file: TERM-124 — Proposed; the record's nearest entries, cited with their standing -->
 
 # CLAIM-723: Preempting intervention is a wrong of its own
 

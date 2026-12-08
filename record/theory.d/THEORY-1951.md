@@ -20,7 +20,6 @@ promote_when: >-
 source:
 - LIT-2699
 ---
-<!-- inactive-ok-file: CLAIM-710 — Proposed or Deferred; filed from the exchange "Assess Depp Heard Abuse" or its readings, cited with its standing -->
 # THEORY-1951: Welfare burdens fell but grew more unequal
 
 ## Source

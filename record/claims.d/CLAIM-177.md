@@ -58,7 +58,6 @@ bears_on:
 - QUESTION-037
 ---
 <!-- inactive-ok-file: CASE-306 — Proposed; the move-by-move study of 2026-11-22 -->
-<!-- inactive-ok-file: CLAIM-483 — Proposed or Superseded; cited in the correction of 2026-11-07 -->
 <!-- inactive-ok-file: CLAIM-017 CLAIM-133 — Superseded; cited as the history of a thesis or term, whose change is the point -->
 <!-- inactive-ok-file: CLAIM-004 CLAIM-024 — Proposed; open, and cited as open: the theses and objections of the nucleating-argument line are under test, not settled -->
 <!-- inactive-ok-file: CLAIM-115 CLAIM-139 — Superseded, by CLAIM-220 and CLAIM-204 respectively; cited as they stood, not as what the record now holds -->

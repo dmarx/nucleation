@@ -51,7 +51,6 @@ burden of justification.
 
 ## Note of 2026-11-23: a gap of the manuscript governance-of-possibility
 
-<!-- inactive-ok-file: TERM-131 — Proposed; the consolidation route, its learner and the carry-over remedy -->
 Distinction, the assistant's. A gap of the manuscript governance-of-possibility, §11.3 (GC10). The sense above joins two routes the record holds apart, with different remedies.
 
 - **Lock-in by allocation.** A budget or allocation rule follows use, and the transitions that need slack are priced out ([CLAIM-577](../claims.d/CLAIM-577.md), [CLAIM-679](../claims.d/CLAIM-679.md), Active and demonstrated). No learner is needed. Outside money of at least the slack restores the route ([CLAIM-577](../claims.d/CLAIM-577.md)'s step 4), and a reserve, a floor or carry-over ([CASE-200](../cases.d/CASE-200.md)) prevents the loss.

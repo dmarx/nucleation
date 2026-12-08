@@ -76,7 +76,7 @@ summary: >-
 corroborates:
 - CLAIM-288
 ---
-<!-- inactive-ok-file: THEORY-072 THEORY-071 — Proposed; accounts this one bears on, nothing here rests on their being settled -->
+<!-- inactive-ok-file: THEORY-071 — Proposed; accounts this one bears on, nothing here rests on their being settled -->
 
 # THEORY-221: Organizational closure differs from feedback
 

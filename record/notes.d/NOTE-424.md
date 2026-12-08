@@ -37,7 +37,6 @@ summary: >-
   exchange with the outside. The microscopic §§6–7 is a programme, linked
   to macroscopic thermodynamics only "in the linear region".
 ---
-<!-- inactive-ok-file: THEORY-072 — Proposed; named as the account that now covers this note's candidate, nothing here rests on it -->
 
 # NOTE-424: Time, Structure and Fluctuations
 

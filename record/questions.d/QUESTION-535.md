@@ -24,7 +24,6 @@ summary: >-
   term, since what C ranges over is not fixed. The wording is the
   assistant's (Claude, in this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1270 — Proposed; cited in prose with their standing, whatever it is -->
 
 # QUESTION-535: How is the joint inquiry frontier indexed by the contractual ecology among an organization's processes to be defined, and can changing the contracts alone, with every process's own capabilities held fixed, change which question–answer pairs the organization can bring about?
 

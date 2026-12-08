@@ -39,7 +39,7 @@ summary: 'A narrowed form of the structural answer [CLAIM-1074](CLAIM-1074.md) a
   (Claude, in this session); adopting it is the owner''s call.'
 ---
 
-<!-- inactive-ok-file: CLAIM-327 CLAIM-1168 CLAIM-1153 CLAIM-1074 CLAIM-1172 TERM-166 — Proposed or Open; premises, alternatives and question -->
+<!-- inactive-ok-file: CLAIM-327 CLAIM-1168 CLAIM-1153 CLAIM-1074 CLAIM-1172 — Proposed or Open; premises, alternatives and question -->
 
 # CLAIM-1126: Integration is a variable addressed as the whole's
 

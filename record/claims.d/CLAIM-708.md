@@ -108,7 +108,7 @@ summary: >-
 <!-- unresolved-ok-file: CLAIM-tmpa2l21 — the continuation filing's entries, folded into this record's at the reconciliation of 2026-11-18 and never merged; named for provenance -->
 <!-- inactive-ok-file: THEORY-1919 — Proposed or Deferred; filed from the exchange "Assess Depp Heard Abuse" or its readings, cited with its standing -->
 <!-- inactive-ok-file: TERM-127 — filed from the continuation of the same exchange on 2026-11-17, Proposed -->
-<!-- inactive-ok-file: CLAIM-624 THEORY-147 — Proposed; the neighbours, cited with their standing -->
+<!-- inactive-ok-file: THEORY-147 — Proposed; the neighbours, cited with their standing -->
 
 # CLAIM-708: Who structures a wrong answers for it too
 

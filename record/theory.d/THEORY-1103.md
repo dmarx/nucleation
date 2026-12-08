@@ -65,7 +65,6 @@ summary: >-
   niche: it says nothing of drift.
 ---
 <!-- inactive-ok-file: THEORY-1219 — Proposed; filed beside this reading by the twenty-second status review: the wider thesis it reports -->
-<!-- inactive-ok-file: CASE-173 — Open, Proposed or Unfetched; the question, case, account and unread work this is set beside, nothing here rests on them -->
 # THEORY-1103: Buchnera keeps only what its host lacks
 
 ## Source

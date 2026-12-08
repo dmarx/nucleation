@@ -49,7 +49,6 @@ bears_on:
 ---
 <!-- inactive-ok-file: CLAIM-472 CLAIM-707 — Proposed or Unfetched; entries the second reading bears on, cited with their standing -->
 <!-- unresolved-ok-file: THEORY-tmpwjlal — removed at the reconciliation of 2026-11-18; named for provenance -->
-<!-- inactive-ok-file: CLAIM-624 — Proposed or Deferred; filed from the exchange "Assess Depp Heard Abuse" or its readings, cited with its standing -->
 # THEORY-1946: Agency laundering wrongs accountability
 
 ## Source

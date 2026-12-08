@@ -47,7 +47,6 @@ corroborates:
 - CLAIM-410
 ---
 <!-- unresolved-ok-file: THEORY-tmpd9o6w — removed at the reconciliation of 2026-11-18; named for provenance -->
-<!-- inactive-ok-file: CLAIM-710 — Proposed or Deferred; filed from the exchange "Assess Depp Heard Abuse" or its readings, cited with its standing -->
 # THEORY-1938: ICT moves discretion to system designers
 
 ## Source

@@ -220,8 +220,8 @@ integrates:
 - ARG-256
 ---
 
-<!-- inactive-ok-file: ARG-241 ARG-248 ARG-251 ARG-252 ARG-258 ARG-259 ARG-260 CASE-427 CLAIM-1209 CLAIM-1219 CLAIM-1250 CLAIM-1254 CLAIM-1262 CLAIM-1266 CLAIM-1270 CLAIM-1274 CLAIM-1276 CLAIM-1287 CLAIM-1294 CLAIM-1295 CLAIM-1301 CLAIM-1309 CLAIM-1313 CLAIM-1315 CLAIM-1322 CLAIM-1328 CLAIM-1329 CLAIM-1339 CLAIM-1343 — Proposed or new; filed from the exchange 'Memes, Contracts, and Systemic Normativity' or the owner's sidebars, in this pull request -->
-<!-- inactive-ok-file: CASE-388 CLAIM-683 CLAIM-728 CLAIM-750 — Proposed; held entries the audited syntheses cite or drop -->
+<!-- inactive-ok-file: ARG-248 ARG-251 ARG-252 ARG-258 ARG-259 ARG-260 CLAIM-1219 CLAIM-1254 CLAIM-1262 CLAIM-1274 CLAIM-1294 CLAIM-1295 CLAIM-1315 CLAIM-1322 CLAIM-1328 CLAIM-1339 — Proposed or new; filed from the exchange 'Memes, Contracts, and Systemic Normativity' or the owner's sidebars, in this pull request -->
+<!-- inactive-ok-file: CLAIM-683 CLAIM-728 CLAIM-750 — Proposed; held entries the audited syntheses cite or drop -->
 
 # SYNTHESIS-125: Memes, Contracts exchange: norms from reliance
 
@@ -743,7 +743,7 @@ and four failed as stated, of which J4.1 passed in a corrected form
 adopting it is the owner's call.
 
 ## Note of 2026-11-25: the verdicts on Part I's new joins J1.8 and J1.9
-<!-- inactive-ok-file: CLAIM-417 CASE-177 SYNTHESIS-040 SYNTHESIS-043 SYNTHESIS-047 SYNTHESIS-049 SYNTHESIS-077 — Proposed; cited in the note of 2026-11-25 with the joins reader's verdicts -->
+<!-- inactive-ok-file: CLAIM-417 SYNTHESIS-040 SYNTHESIS-043 SYNTHESIS-047 SYNTHESIS-049 — Proposed; cited in the note of 2026-11-25 with the joins reader's verdicts -->
 
 The refresh of the manuscript governance-of-becoming to A51's order
 (2026-11-25) added two joins to Article 1, which the section "The joins of

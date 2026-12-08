@@ -34,7 +34,6 @@ summary: >-
   it never does ([CLAIM-300](../claims.d/CLAIM-300.md)). What is left is this question. Sufficiency is
   relative to a decision family, and inquiry changes its own family.
 ---
-<!-- inactive-ok-file: CLAIM-295 — Proposed; open claims and accounts cited as open, nothing here rests on their being settled -->
 
 # QUESTION-112: How should the sufficiency of a retained state be judged when the family of future decisions can itself change in response to what the inquiry finds?
 

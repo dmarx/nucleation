@@ -40,7 +40,7 @@ summary: >-
   organisational approach for biology) is only "tempting to suggest", and
   the boundary between the projects is never drawn.
 ---
-<!-- inactive-ok-file: THEORY-071 THEORY-072 THEORY-492 THEORY-532 THEORY-699 — Proposed; related or rival accounts named in Connections, nothing here rests on their being settled -->
+<!-- inactive-ok-file: THEORY-071 THEORY-492 THEORY-532 THEORY-699 — Proposed; related or rival accounts named in Connections, nothing here rests on their being settled -->
 
 # THEORY-658: Teleology line depends on the account's purpose
 

@@ -77,7 +77,6 @@ summary: >-
   bottlenecks and could feed further splitting.
 ---
 <!-- inactive-ok-file: THEORY-1214 — Proposed; filed beside this reading by the twenty-second status review: the wider thesis it reports -->
-<!-- inactive-ok-file: CASE-177 — Open, Proposed or Unfetched; the question, case, account and unread works this is set beside, nothing here rests on them -->
 # THEORY-1106: Hosts raise titre for fragmented Hodgkinia
 
 ## Source

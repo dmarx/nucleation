@@ -104,8 +104,6 @@ works:
 - organizational-origins-of-misalignment
 ---
 <!-- inactive-ok-file: ARG-025 — Proposed; the argument that holds the grades of evidence CLAIM-427 set out, cited for the grading -->
-<!-- inactive-ok-file: CLAIM-614 — filed from the same exchange, Proposed -->
-<!-- inactive-ok-file: CLAIM-624 — filed from the same exchange, Proposed -->
 <!-- inactive-ok-file: CLAIM-1566 — Proposed; filed from the exchange "Hyper Palatable Foods Explained" on 2026-11-28 -->
 
 # CLAIM-445: Protective regimes become self-maintaining

@@ -65,7 +65,6 @@ summary: >-
   that A2's preference falsification and amplification do not need. It
   does not say that the private majority agrees.
 ---
-<!-- inactive-ok-file: THEORY-1114 — Open, Proposed or Deferred; the question answered, the reading and unread work it derives from, and its companion claim -->
 
 # CLAIM-493: Outside conflict makes extremes prototypical
 

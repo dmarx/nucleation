@@ -99,7 +99,7 @@ corroborates:
 bounds:
 - CLAIM-273
 ---
-<!-- inactive-ok-file: THEORY-071 THEORY-072 — Proposed; compared, nothing here rests on them -->
+<!-- inactive-ok-file: THEORY-071 — Proposed; compared, nothing here rests on them -->
 
 # THEORY-220: Self-maintenance grounds intrinsic function
 

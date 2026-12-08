@@ -43,7 +43,6 @@ summary: >-
   reports of 2026; A25's report of a further order of 14 November is
   unverified.
 ---
-<!-- inactive-ok-file: CLAIM-710 — filed from the same exchange, Proposed -->
 
 # CASE-278: East Potomac Golf Links tree cutting, 2026
 

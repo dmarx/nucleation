@@ -39,7 +39,7 @@ summary: >-
   "Hyper article interpretation"); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-1337 CLAIM-1292 TERM-177 CLAIM-1344 CLAIM-1330 CLAIM-1213 CLAIM-472 CLAIM-666 — Proposed or new; the owner's thesis it develops, its test, and the held entries its examples map to -->
+<!-- inactive-ok-file: CLAIM-1337 CLAIM-1292 TERM-177 CLAIM-1344 CLAIM-1330 CLAIM-1213 CLAIM-472 — Proposed or new; the owner's thesis it develops, its test, and the held entries its examples map to -->
 
 # CLAIM-1277: Stable classification lets conflations split
 

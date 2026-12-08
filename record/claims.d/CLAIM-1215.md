@@ -53,7 +53,6 @@ summary: >-
   the exchange "Hyper article interpretation"); adopting it is the
   owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-181 — Proposed; the objection CLAIM-419 answers, and the open hypothesis about governance -->
 
 # CLAIM-1215: Publishing systems fix what counts as work
 

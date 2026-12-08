@@ -42,7 +42,7 @@ summary: >-
   assistant's voice (Claude, in this session); adopting it is the owner's
   call.
 ---
-<!-- inactive-ok-file: CLAIM-1438 CLAIM-1443 CLAIM-1287 CLAIM-1393 CLAIM-1461 — Proposed; the claims it joins -->
+<!-- inactive-ok-file: CLAIM-1438 CLAIM-1443 CLAIM-1393 CLAIM-1461 — Proposed; the claims it joins -->
 
 # CLAIM-1463: Removing the evaluator is the top rung of the sycophancy ladder and the last stage of the pathology
 

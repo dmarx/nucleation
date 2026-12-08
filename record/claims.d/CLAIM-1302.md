@@ -58,7 +58,7 @@ superseded_by:
 <!-- inactive-ok-file: CLAIM-1572 — Proposed or Superseded; the restatements of two hyperarticle claims in the owner's terms of 2026-11-28, and what they replace -->
 
 <!-- inactive-ok-file: TERM-177 until 2027-02-28 — Superseded; a premise this claim depends on (`uses`), replaced by the owner's feed (cache); this claim is itself superseded, by its restatement in the new terms -->
-<!-- inactive-ok-file: CLAIM-250 CLAIM-1321 — Proposed or Superseded; the owner's feed, what a record should preserve through revision, and the assistant's refinement -->
+<!-- inactive-ok-file: CLAIM-1321 — Proposed or Superseded; the owner's feed, what a record should preserve through revision, and the assistant's refinement -->
 
 # CLAIM-1302: A feed's memory is provenance, not cache
 

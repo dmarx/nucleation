@@ -21,7 +21,7 @@ summary: >-
   change is necessary?" The question is the owner's; A30 answers it, and
   its answers are filed as A's.
 ---
-<!-- inactive-ok-file: CLAIM-1294 TERM-167 — Proposed; the conservatism claim and the term A30 cites -->
+<!-- inactive-ok-file: CLAIM-1294 — Proposed; the conservatism claim and the term A30 cites -->
 
 # QUESTION-597: Does the structure of the problem permit incremental reform?
 

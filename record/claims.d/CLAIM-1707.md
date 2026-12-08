@@ -41,7 +41,7 @@ summary: >-
   formalization is A's sketch. The wording is A's; adopting it is the
   owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-765 TERM-131 — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- inactive-ok-file: CLAIM-765 — Proposed, Rejected or new; entries this filing cites as open -->
 
 # CLAIM-1707: Locating learning in a candidate system needs three tests: the experience made a difference, a change persisted in that system's retained organization, and the change contributes to the difference
 

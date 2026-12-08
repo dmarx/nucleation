@@ -60,7 +60,7 @@ summary: >-
   ([CLAIM-624](CLAIM-624.md)). The six cases illustrate it; [ARG-265](../arguments.d/ARG-265.md) says why they
   cannot ground it, and [LEAD-306](../leads.d/LEAD-306.md) is the comparison that could. The wording is A's (ChatGPT, in the exchange "Alignment consequences brainstorm"); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1287 CLAIM-624 ARG-265 CASE-432 CASE-429 CLAIM-1398 ARG-071 — Proposed or new; the claims it rests on and is set beside, the cases it is drawn from, the argument and lead filed with it -->
+<!-- inactive-ok-file: ARG-265 CASE-432 CASE-429 CLAIM-1398 ARG-071 — Proposed or new; the claims it rests on and is set beside, the cases it is drawn from, the argument and lead filed with it -->
 
 # CLAIM-1443: Optimization turns pathological by eroding its evaluators
 

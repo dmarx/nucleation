@@ -53,7 +53,6 @@ works:
 - governance-of-possibility
 - organizational-origins-of-misalignment
 ---
-<!-- inactive-ok-file: CLAIM-1108 — Proposed; filed in this filing of 2026-11-22 -->
 
 # CLAIM-1193: Possibility and realization are separate
 

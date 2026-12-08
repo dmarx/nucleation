@@ -84,7 +84,7 @@ bears_on:
 - QUESTION-032
 ---
 <!-- inactive-ok-file: THEORY-583 — Proposed; Levin's account, a rival, named for the case on which the two disagree -->
-<!-- inactive-ok-file: THEORY-072 THEORY-043 THEORY-029 THEORY-054 THEORY-056 — Proposed; the bearing of this account on them is stated, nothing here rests on them -->
+<!-- inactive-ok-file: THEORY-043 THEORY-029 THEORY-054 THEORY-056 — Proposed; the bearing of this account on them is stated, nothing here rests on them -->
 
 # THEORY-071: Individuality alone is not agency
 

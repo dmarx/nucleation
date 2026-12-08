@@ -29,7 +29,7 @@ summary: >-
   separations, and A6's "direct companion to [CLAIM-181](../claims.d/CLAIM-181.md) and [CLAIM-190](../claims.d/CLAIM-190.md)".
 ---
 <!-- inactive-ok-file: ARG-028 — Proposed or Superseded; cited in the correction of 2026-11-07 -->
-<!-- inactive-ok-file: CLAIM-181 CLAIM-190 — Proposed; open claims and accounts cited as open, nothing here rests on their being settled -->
+<!-- inactive-ok-file: CLAIM-190 — Proposed; open claims and accounts cited as open, nothing here rests on their being settled -->
 
 # CASE-084: The perfectly accountable false theory
 

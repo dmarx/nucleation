@@ -74,7 +74,6 @@ summary: >-
   wording is A's; adopting it is the owner's call.
 ---
 <!-- inactive-ok-file: CLAIM-730 — filed from the continuation of the same exchange on 2026-11-17, Proposed or Open -->
-<!-- inactive-ok-file: CLAIM-710 — filed with this objection, Proposed -->
 
 # CLAIM-711: Frictionless processes can be interruptible
 

@@ -37,7 +37,6 @@ summary: >-
   assistant's (Claude, in this session); adopting it is the owner's
   call.
 ---
-<!-- inactive-ok-file: THEORY-072 — Deferred or Proposed; the unread source and the held accounts the expected account is read against -->
 
 # THEORY-2481: Organisms are processes stabilized at some time scales, not substances
 

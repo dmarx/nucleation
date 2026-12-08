@@ -46,7 +46,7 @@ summary: >-
   defined by a physical property. Proposed: the argument is conceptual and
   the evidence is unpublished.
 ---
-<!-- inactive-ok-file: THEORY-1114 THEORY-126 — Proposed; the account this rivals and a collective-intentionality account it is compared with -->
+<!-- inactive-ok-file: THEORY-126 — Proposed; the account this rivals and a collective-intentionality account it is compared with -->
 
 # THEORY-1112: Groupness needs inferred collective intention
 

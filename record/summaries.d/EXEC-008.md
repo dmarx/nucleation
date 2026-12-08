@@ -27,7 +27,7 @@ bears_on:
 - QUESTION-404
 - QUESTION-546
 ---
-<!-- inactive-ok-file: CLAIM-1085 CLAIM-1204 CLAIM-1205 CLAIM-1090 CLAIM-1078 CLAIM-1160 CLAIM-1107 CLAIM-983 CLAIM-986 TERM-131 CLAIM-1416 CLAIM-1058 CLAIM-1088 TERM-118 CLAIM-969 CLAIM-968 TERM-167 CLAIM-1197 CLAIM-1130 ARG-227 CLAIM-966 CLAIM-1108 CLAIM-1036 — Proposed; the claims, terms, cases and arguments the summary reports, counts as promotion candidates, or names in its membership proposals -->
+<!-- inactive-ok-file: CLAIM-1085 CLAIM-1204 CLAIM-1205 CLAIM-1090 CLAIM-1078 CLAIM-1160 CLAIM-1107 CLAIM-983 CLAIM-986 CLAIM-1416 CLAIM-1058 CLAIM-1088 TERM-118 CLAIM-969 CLAIM-968 CLAIM-1197 CLAIM-1130 ARG-227 CLAIM-966 CLAIM-1036 — Proposed; the claims, terms, cases and arguments the summary reports, counts as promotion candidates, or names in its membership proposals -->
 
 # EXEC-008: Resource-bounded realizability and individuation
 

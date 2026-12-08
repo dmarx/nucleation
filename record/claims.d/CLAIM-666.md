@@ -60,7 +60,6 @@ summary: >-
   ([ARG-096](../arguments.d/ARG-096.md)). The wording is A's; adopting it is the owner's call.
 ---
 <!-- inactive-ok-file: ARG-096 — filed from the same exchange, Proposed -->
-<!-- inactive-ok-file: CLAIM-250 — Proposed; cited for what each holds, not as settled -->
 
 # CLAIM-666: Faithful migration preserves accountability
 

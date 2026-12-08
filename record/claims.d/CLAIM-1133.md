@@ -44,7 +44,7 @@ summary: >-
   the first reading and objected to the second ([CLAIM-1039](CLAIM-1039.md)); its
   narrower restatement is [CLAIM-1128](CLAIM-1128.md).
 ---
-<!-- inactive-ok-file: CLAIM-1039 TERM-166 — Proposed; the objection, the restatement and the term filed from the same turn -->
+<!-- inactive-ok-file: CLAIM-1039 — Proposed; the objection, the restatement and the term filed from the same turn -->
 
 # CLAIM-1133: A team: pseudo-self with separable perspectives
 

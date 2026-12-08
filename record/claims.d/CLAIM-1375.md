@@ -59,7 +59,6 @@ summary: >-
   not hold the four as one division with the measure's accuracy as the
   axis. The wording is A's (ChatGPT, in the exchange "Alignment consequences brainstorm"); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1287 TERM-181 — Proposed or new; the claims it rests on and the term it is stated beside -->
 
 # CLAIM-1375: A governing metric can fail in four distinct ways
 

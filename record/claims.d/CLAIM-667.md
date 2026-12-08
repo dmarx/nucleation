@@ -157,7 +157,6 @@ which complements this claim. No change.
 
 ## Note of 2026-11-26: the exchange "Alignment consequences brainstorm" (ChatGPT, U2–A4)
 
-<!-- inactive-ok-file: TERM-180 — Proposed; the held generalization and the term of 2026-11-26 the variant study measures -->
 
 A4 §4 states this claim's prediction correctly, Δ = (Y_FG − Y_RG) −
 (Y_FU − Y_RU) > 0, with "the outcome ... justified correction without

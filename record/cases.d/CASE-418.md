@@ -40,7 +40,7 @@ summary: >-
   session); adopting it is the owner's call.
 ---
 <!-- inactive-ok-file: CLAIM-750 — Proposed; the claim this illustrates and the pilot it parallels -->
-<!-- inactive-ok-file: ARG-219 CLAIM-1062 — new; the argument for the illustration and the objection filed with it -->
+<!-- inactive-ok-file: ARG-219 — new; the argument for the illustration and the objection filed with it -->
 
 # CASE-418: Google turndown erasure, 11 August 2014
 

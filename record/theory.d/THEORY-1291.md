@@ -46,7 +46,6 @@ summary: >-
   feedback loop crossing the mechanism's boundary changes the analysis,
   and its generality is assumed.
 ---
-<!-- inactive-ok-file: THEORY-072 — Open or Proposed; the question of a higher-level agent and an account of production this reading bears on, cited as open -->
 
 # THEORY-1291: Interlevel causes are mediated by constitution
 

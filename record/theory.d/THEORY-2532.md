@@ -35,7 +35,6 @@ summary: >-
   (the owner, 2026-12-02). The wording is the assistant's (Claude, in
   this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-178 — Deferred or Proposed; the unread source and the entries the expected account is read against -->
 
 # THEORY-2532: The features of a curve can be judged across all smoothing scales at once instead of at one chosen bandwidth
 

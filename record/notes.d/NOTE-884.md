@@ -41,7 +41,6 @@ summary: >-
   test-time compute. One game, small boards, Elo anchored to a perfect player, and
   no uncertainty on the fitted trade-off coefficients.
 ---
-<!-- inactive-ok-file: CLAIM-295 — Proposed; open claims and accounts cited as open, nothing here rests on their being settled -->
 
 # NOTE-884: Jones — Scaling scaling laws with board games
 

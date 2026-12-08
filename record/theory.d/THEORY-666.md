@@ -44,7 +44,7 @@ summary: >-
   self-maintenance to a right to life.
 ---
 <!-- inactive-ok-file: THEORY-628 — Proposed; the rival account, named as one end of the rivalry -->
-<!-- inactive-ok-file: THEORY-071 THEORY-072 THEORY-221 THEORY-622 — Proposed; neighbouring accounts named in Connections, nothing here rests on them -->
+<!-- inactive-ok-file: THEORY-071 THEORY-221 THEORY-622 — Proposed; neighbouring accounts named in Connections, nothing here rests on them -->
 
 # THEORY-666: Autopoiesis gives organisms intrinsic purpose
 

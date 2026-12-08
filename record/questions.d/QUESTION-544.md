@@ -21,7 +21,6 @@ summary: >-
   [CLAIM-1349](../claims.d/CLAIM-1349.md), [CLAIM-1348](../claims.d/CLAIM-1348.md) and [CLAIM-1347](../claims.d/CLAIM-1347.md) are three alternative
   answers, filed for the owner to choose among.
 ---
-<!-- inactive-ok-file: THEORY-2328 — Proposed; the confirmed reading of Van Kleef -->
 <!-- inactive-ok-file: CLAIM-1973 THEORY-2595 THEORY-2609 THEORY-2621 ARG-307 — new, filed by the lead's run of 2026-12-08 from the readings -->
 <!-- inactive-ok-file: CLAIM-440 CLAIM-442 CLAIM-527 CLAIM-435 TERM-076 THEORY-101 — Proposed; the entries this question asks about, with their standing -->
 <!-- inactive-ok-file: CLAIM-1349 CLAIM-1348 CLAIM-1347 CLAIM-1437 CLAIM-1376 — Proposed or new; the alternative answers filed with this question -->

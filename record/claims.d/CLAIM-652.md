@@ -70,7 +70,6 @@ works:
 - organizational-origins-of-misalignment
 - governance-of-becoming
 ---
-<!-- inactive-ok-file: CLAIM-614 CLAIM-624 — Proposed; the active counter-corrective route and the owner's counter-normativity -->
 
 # CLAIM-652: Scoring by present users' reports expands harm
 

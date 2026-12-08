@@ -287,7 +287,7 @@ its grammar. The claim is unchanged.
 
 ## Note of 2026-11-26: the exchange "Alignment consequences brainstorm" (ChatGPT, U7–A13)
 
-<!-- inactive-ok-file: TERM-181 CLAIM-789 CLAIM-1200 — new or Proposed; the term of 2026-11-26 and the held claims the note names -->
+<!-- inactive-ok-file: CLAIM-1200 — new or Proposed; the term of 2026-11-26 and the held claims the note names -->
 
 A qualification, from A13. A cites this claim for the risk that "an
 organization comes to see the world through the categories its

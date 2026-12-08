@@ -64,7 +64,7 @@ summary: >-
 ---
 
 
-<!-- inactive-ok-file: CASE-436 CLAIM-1322 CLAIM-959 CLAIM-960 — Proposed, Deferred, Unfetched or new; filed or cited in the filing of 2026-11-28 from the exchange "Hyper Palatable Foods Explained" -->
+<!-- inactive-ok-file: CASE-436 CLAIM-1322 CLAIM-959 — Proposed, Deferred, Unfetched or new; filed or cited in the filing of 2026-11-28 from the exchange "Hyper Palatable Foods Explained" -->
 
 # CLAIM-1548: Constitutive, affective and normative integration of a part into a whole come apart
 

@@ -54,7 +54,6 @@ bears_on:
 - QUESTION-112
 - QUESTION-359
 ---
-<!-- inactive-ok-file: CLAIM-295 — Proposed; the claims this account bears on, named, not leaned on -->
 
 # THEORY-884: Exact answers under revision can need finer state
 

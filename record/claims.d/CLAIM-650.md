@@ -82,7 +82,7 @@ summary: >-
   session), revised at the review; adopting it is the owner's call.
 ---
 <!-- inactive-ok-file: CLAIM-648 ARG-082 ARG-081 CLAIM-649 — filed in this pull request, Proposed or Rejected -->
-<!-- inactive-ok-file: THEORY-444 THEORY-220 — Proposed; readings cited with their standing -->
+<!-- inactive-ok-file: THEORY-220 — Proposed; readings cited with their standing -->
 
 # CLAIM-650: A designed alarm's content can be false
 

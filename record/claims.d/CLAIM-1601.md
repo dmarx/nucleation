@@ -127,7 +127,7 @@ Partial support, no edge. Krier (2026), read in full ([NOTE-2450](../notes.d/NOT
 
 ## Note of 2026-12-08: seven works of A85's map, read
 
-<!-- inactive-ok-file: CLAIM-1967 ARG-302 THEORY-2577 THEORY-2404 THEORY-2403 — Proposed, new or Unfetched; the finding, its argument and the readings this note names -->
+<!-- inactive-ok-file: CLAIM-1967 ARG-302 THEORY-2577 — Proposed, new or Unfetched; the finding, its argument and the readings this note names -->
 
 [LEAD-343](../leads.d/LEAD-343.md) read seven works of A85's map in full: Bostrom (2012),
 Hadfield-Menell et al. (2016), Soares et al. (2015), Greenblatt et al.

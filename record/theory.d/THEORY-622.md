@@ -41,7 +41,7 @@ summary: >-
   forms as fiat without choosing among them.
 ---
 <!-- inactive-ok-file: CLAIM-157 — Proposed; the record's open claims this reading bears on, cited as open -->
-<!-- inactive-ok-file: THEORY-072 THEORY-589 THEORY-452 — Proposed; neighbouring accounts named for comparison, not leaned on -->
+<!-- inactive-ok-file: THEORY-589 THEORY-452 — Proposed; neighbouring accounts named for comparison, not leaned on -->
 
 # THEORY-622: Wholes of separate bodies are fiat objects
 
