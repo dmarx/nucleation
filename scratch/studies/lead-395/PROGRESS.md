@@ -23,6 +23,7 @@
 
 - Brown filed (LIT, NOTE, THEORY).
 - Colla filed (LIT, NOTE, THEORY).
+- Faggion filed (LIT, NOTE, THEORY).
 
 ## Next
 
