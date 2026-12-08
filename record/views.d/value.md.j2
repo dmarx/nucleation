@@ -1,0 +1,29 @@
+{#- record/views.d/value.md.j2
+    One value's page of a grouped field, at `<view>/<field>/<value>.md`, for
+    every scheme that names it in `templates: {value: ...}`. It replaces
+    luria's shipped `luria:scheme-value.md.j2`, which repeats each entry's
+    full index row, summary included, on every value it holds: past
+    `full_rows_up_to` entries this page lists code, title and status only,
+    and the summaries stay on the entry and the scheme's index. The context
+    is luria's (`count`, `total`, `entries`, `rows`, ...); see the shipped
+    template's header. Codes are linked, and the page stamped, when it renders. -#}
+{%- set full_rows_up_to = 25 -%}
+# {{ prefix }}s with `{{ name }}` `{{ value }}`
+
+{% if about %}
+*{{ about.label }} — {{ about.blurb }}*
+
+{% endif %}
+**{% if link %}[{{ value }}: {{ label }}]({{ link }}){% else %}{{ label }}{% endif %}**{% if blurb %} — {{ blurb }}{% endif %}.
+
+{{ count }} of {{ total }} {{ noun }}{% if default %} — the default when `{{ name }}:` is absent{% endif %}. Back to the [full index](../README.md).
+
+{% if count <= full_rows_up_to -%}
+{{ table_head }}{{ rows | join("\n") }}
+{%- else -%}
+Listed without summaries, which are on each entry and in the [full index](../README.md).
+
+{% for e in entries -%}
+- {{ e.code }} — {{ e.title }}{{ (" · " ~ e.status) if e.status else "" }}
+{% endfor %}
+{%- endif %}
