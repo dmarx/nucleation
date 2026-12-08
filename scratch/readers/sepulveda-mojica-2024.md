@@ -187,3 +187,141 @@ authors argue that participants' responsiveness to plural normative
 dimensions both sustains and transforms behaviour settings. (Filing from
 the abstract alone would be the filer's call; the sentence asserts only
 what the abstract states.)
+
+## Recheck (record searched 2026-12-08 in claims.d, theory.d, questions.d, cases.d, terms.d, distinctions.d, leads.d)
+
+Searched: "behaviour/behavior setting" (none), "Barker" (hits are Wilson
+and Barker on biological individuality, unrelated), "participatory
+sense-making", "dialectic", "normative dimension / plural normativity",
+"Di Paolo", "inhibit", "competing/conflicting norms", "suppress",
+"Skilled Intentionality / Rietveld". Held entries the first search
+missed, opened:
+
+- **CLAIM-349**, "Access, authority and action on a signal separate":
+  "adaptive regulation keeps the first while making the second conditional
+  on evidence; overcontrol, which buys freedom from harmful acts by
+  cutting access or making inhibition unconditional, is a maladaptive
+  regime". The nearest held entry to result 2: the work's inhibition of
+  bodily normative responses to keep a setting's order, "sometimes
+  detrimental", is a candidate instance of the line CLAIM-349 draws, if
+  the text shows the inhibition unconditional. Parallel.
+- **CLAIM-418**, "A perspective does not make an agent":
+  "perspectival, agential and institutional boundaries need not
+  coincide"; it cites participatory sense-making (De Jaegher and Di
+  Paolo). The work's participant-in-a-setting is a case of agential and
+  setting boundaries apart. Background.
+- **CLAIM-430**, "Taking part can precede reinterpretation": "An
+  interaction can make available a way of relating that its participants'
+  operative perspectives did not hold, by giving each a role to enact in
+  it". Parallel to result 3: participation that sustains a setting's
+  order. The work stresses the reverse direction too (participants
+  transforming the setting).
+- **CLAIM-1156**, "Same answers, different effects of answering": an
+  organization "that learns from disagreement and one that suppresses it".
+  Distant parallel to result 4 (tension resolved into transformation vs
+  suppressed). Weak.
+- CLAIM-416, CLAIM-030 and QUESTION-260, named in the LIT summary, opened
+  for their titles and statements: CLAIM-416 concerns competition over
+  evaluative tests, which the abstract does not touch; CLAIM-030 concerns a
+  whole's operative intention against its members', which the abstract
+  does not touch (a behaviour setting is not presented as having an
+  intention); QUESTION-260 asks when an organizational perspective is
+  constitutive of an agent rather than influencing it, and result 2
+  (a setting's order shaping which of a body's norms are acted on) is a
+  case of influence the question could use. All abstract-level.
+
+No held entry on behaviour settings, Barker's ecological psychology or
+enactive dialectics was found.
+
+## Neighbours (the work was not reached)
+
+Neither record holding was found for these (searched record/ for DOI,
+title and author: only LIT-tmpuvl1m and the curation entry of 2026-12-08
+mention Mojica).
+
+### N1. McGann, Lucas, McHugh & Barrett (2024), "People, places, things and communities: expanding behaviour settings theory in the twenty-first century", Phil. Trans. R. Soc. B 379(1910), 20230282, doi:10.1098/rstb.2023.0282, PMC11338565
+
+- Provenance: Europe PMC REST fullTextXML,
+  https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11338565/fullTextXML,
+  HTTP 200, 2026-12-08 (ADR-101 route). Licence in the XML: "Published by
+  the Royal Society under the terms of the Creative Commons Attribution
+  License". Read: only the paragraph citing the work (ref B93) was
+  extracted; the rest of the theme-issue introduction was not read.
+- Summary of what it says of the work: "Sepúlveda-Pedro and Mojica [93]
+  draw on the particular concepts of enactive cognitive science in order
+  to examine the difficulty of conceiving the relationship between
+  behaviour settings and the actions of individual participants.
+  Articulating a common theme in enactive accounts they note how the
+  successful enactment of behaviour settings depends on a balancing of
+  tensions between the demands of the setting and the needs of the
+  participants. In some circumstances, those tensions can result in a
+  disruption or transformation of the setting."
+- How far it stands in: an independent one-paragraph summary by the
+  issue's editors; agrees with abstract results 2 and 4 and adds the
+  framing "demands of the setting" against "needs of the participants".
+  It does not stand in for the argument.
+
+### N2. Mojica (2025), "The concrete life of artifacts: normative sensorimotor environments beyond immediate action", Synthese 206:226, doi:10.1007/s11229-025-05308-9
+
+- Provenance: publisher's open-access PDF (CC BY per OpenAlex),
+  https://link.springer.com/content/pdf/10.1007/s11229-025-05308-9.pdf,
+  HTTP 200, 2026-12-08, 25 pp. Read: abstract (p. 1) and the passages
+  citing the work (pp. 13–14, Sect. 3); searched the whole text for
+  "tension", "inhibit", "dialectic", "transform".
+- What it says of the work, by the second author: p. 13, "Behavior
+  settings are actively sustained and potentially transformed by
+  individuals' activities (Sepúlveda-Pedro & Mojica, 2024), but they do not
+  depend on a particular individual's use. If one person stops using these
+  tools, others can continue to use them, thus keeping the behavior
+  setting functioning. A behavior setting is sustained by skilled
+  participants' ongoing responsiveness to its normative constraints. This
+  responsiveness allows for their continued participation in the setting
+  ... (Sepúlveda-Pedro & Mojica, 2024)."
+- Own contribution (abstract): "a mutual dependency between human
+  sensorimotor agents and artifacts that cannot be analyzed in terms of
+  individual skillful use", unfolding through skill transmission,
+  Simondonian concretization, and integration into socio-material
+  networks.
+- How far it stands in: for result 3 only (sustaining, and that a setting
+  survives any one participant's leaving, which bears on QUESTION-264's
+  persistence clause and DISTINCTION-014's realization). It does not
+  restate result 2 (inhibition) or result 4 (dialectical transformation):
+  the search found "tension", "inhibit" and "dialectic" nowhere in the
+  text.
+- Its own bearing: CLAIM-030 and QUESTION-264's organization of
+  persistence, as a parallel: a setting's norms are maintained by an
+  interchangeable population of skilled participants. Not followed further.
+
+### Not reached
+
+- Sepúlveda-Pedro (2024), "Sense-Making in the Wild", Adaptive Behavior
+  32(2), 117–136, doi:10.1177/10597123231190153 (OpenAlex: hybrid OA,
+  https://journals.sagepub.com/doi/pdf/10.1177/10597123231190153):
+  Cloudflare "Just a moment..." (403), 2026-12-08. Not retried.
+- Pérez-Verdugo, thesis "Personal Autonomy Through Technology" (UPV/EHU,
+  cites the work; OpenAlex location
+  https://addi.ehu.eus/bitstream/10810/79520/1/TESIS%20DE%20MARTA%20P%c3%89REZ%20VERDUGO.pdf):
+  HTTP 404; handle http://hdl.handle.net/10810/79520 gave 403 "Request
+  forbidden by administrative rules". Not retried. Possibly relevant to
+  TERM-237 (autonomy and designed environments).
+
+## Other works read or quoted
+
+N1 and N2 above, each with its provenance. No other.
+
+## For the retro
+
+- Went right: Europe PMC's search API said why the REST route failed
+  (`isOpenAccess: "N"`), which turns a bare 500 into a diagnosis; NCBI
+  efetch gave the abstract lawfully when every web route was challenged;
+  OpenAlex's `cites:` filter found the second author's open restatement
+  and the editors' summary quickly.
+- Went wrong: every route to the one open copy was behind a bot check
+  (PMC reCAPTCHA, europepmc.org and royalsocietypublishing.org
+  Cloudflare). The brief's known route (Europe PMC fullTextXML) only
+  serves the open-access subset, which this article is not in although
+  it is free to read on PMC; the lead's parameter said the route was
+  allowed, not that it would work.
+- Theory that turned out wrong: that "free on PMC" means "in the PMC
+  open-access subset" and so fetchable by the REST route. A brief could
+  say to check `isOpenAccess` first.
