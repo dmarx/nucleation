@@ -44,6 +44,7 @@ summary: >-
 ---
 <!-- inactive-ok-file: THEORY-2226 CLAIM-895 CLAIM-896 CASE-328 — new; the reading, findings and simulation this design rests on -->
 <!-- inactive-ok-file: CLAIM-009 CLAIM-105 — Proposed; the claims this study would test, open -->
+<!-- inactive-ok-file: CLAIM-tmp52ucw — Proposed; filed by the lead's readings run of 2026-12-08 -->
 
 # CASE-329: Contextuality-by-default test, pragmatics
 
@@ -195,3 +196,15 @@ Every number above is a lean: the number of items, the pilot's
 thresholds, α and the correction, the n rule, the replication rule, the
 strata, and whether Family A is run at all. So is the choice of panel and
 language. The draft fixes none of them.
+
+## Note of 2026-12-08: a format constraint, met
+
+Reading the faces study (LIT-3100, NOTE-tmpwaapn) showed a constraint on
+any rank-4 design: if a context's two answers are forced to differ, every
+correlation is −1, the sign pattern is even, and the system cannot be
+contextual (CLAIM-tmp52ucw). This design's free per-question answers meet
+it; a pilot that settles on a forced-choice format would not. Snow Queen
+(LIT-3099, NOTE-tmpkhoif), the precedent this design takes, reaches its
+large effect through correlations the instruction makes perfect with an
+odd pattern; free pragmatic answers will not have them, which is why the
+sample sizes of CASE-328 are as large as they are.

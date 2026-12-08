@@ -80,6 +80,7 @@ complements:
 - CLAIM-310
 ---
 <!-- inactive-ok-file: CASE-417 CLAIM-1176 CLAIM-1164 CLAIM-1166 CLAIM-1207 — new; filed by the lead run of 2026-11-23 -->
+<!-- inactive-ok-file: THEORY-tmpp8u2h — Proposed; filed by the lead's readings run of 2026-12-08 -->
 
 # CLAIM-037: Contextuality is failure of global extension
 
@@ -183,3 +184,18 @@ owner chooses; the lead worker leans to the first.
   to this claim.
 
 The claim, its grounds and its status are unchanged.
+
+## Note of 2026-12-08: two readings that touch "language data are signalling"
+
+- Snow Queen (LIT-3099, THEORY-tmpp8u2h, which corroborates this claim):
+  a behavioural system that signals heavily and can be given a
+  contextuality verdict only by a criterion that discounts signalling.
+  CASE-053 already counted it so; the reading confirms the figures.
+- The garden-path study (LIT-3101, NOTE-tmprtimq) is a parallel, with no
+  edge. Its authors say no-signalling "is much harder to impose on
+  linguistic scenarios", and their models' signalling fraction tracks
+  reading difficulty. But the models are a language model's, the contexts
+  differ by the word added, and the scenarios cannot be contextual, so it
+  is not evidence that judgement data signal in the sense this claim
+  needs. LIT-3101's entry, filed unread, said more than this; it is
+  corrected there.

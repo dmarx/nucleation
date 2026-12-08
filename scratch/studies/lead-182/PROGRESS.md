@@ -33,37 +33,36 @@
 # Readings run of 2026-12-08
 
 - Branch: claude/lead-182-readings (cut from origin/staging)
-- Task: the reading part only. Read Wang and Sadrzadeh 2024 (LIT-3101) and
-  Cervantes and Dzhafarov 2018 (LIT-3099; CASE-053 quotes it, so check those
-  quotes and add the NOTE), then any other named, unread, non-book work in the
-  lead's notes (Bruza, Lee and Hoyte 2025, LIT-3100, Unfetched; try an
-  untried lawful route once). For each: is it an adequately powered CbD test
-  on human pragmatic judgements, with signalling accounted for and outcome
-  coding fixed in advance? Which conditions met, which failed.
+- Task: the reading part only: LIT-3101, LIT-3099 (check CASE-053's
+  quotes), then other named unread non-book works in the lead's notes
+  (LIT-3100). For each, the lead's question.
 - Downloads: /tmp/claude-0/s/977116762353/scratchpad/lead-182/
 
-## Done
+## Done (all pushed)
 
-- All three read in full (texts in the scratchpad lead-182/ subdirectory).
-- recheck_readings.py + tests (9 pass): Snow Queen reproduces 0.452 and
-  [0.226, 0.668] exactly; all-responses 0.276 (published 0.279, rounding).
-  Faces: every one of the 20 coins is NONcontextual under the cyclic
-  criterion and by LP. The paper takes s_odd = 3 for a four-cycle of
-  perfect anticorrelations; it is 2 = n - 2, so the system cannot be
-  contextual whatever the signalling. Their nine "contextual" coins are an
-  error of the criterion, not a finding. (Coin 15's printed Delta 0.26
-  should be 0.28 from its p's.)
+- Copies: LIT-3099 arXiv v8 PDF; LIT-3101 Europe PMC fullTextXML; LIT-3100
+  PMC OA bucket XML (route not tried on 2026-11-22).
+- recheck_readings.py + test_recheck_readings.py (9 pass). Snow Queen
+  reproduces; faces: no coin contextual, none can be (s_odd is 2, not 3).
+- NOTE-tmpkhoif, NOTE-tmprtimq, NOTE-tmpwaapn (Read); THEORY-tmpp8u2h
+  (Proposed, corroborates CLAIM-037), THEORY-tmpnm7xw (Proposed),
+  THEORY-tmp5j2hn (Rejected); CLAIM-tmp52ucw (Proposed, thesis,
+  demonstrated, denies THEORY-tmp5j2hn).
+- LITs 3099, 3100, 3101 to Active, version 2.
+- Dated notes: LEAD-182, CASE-053, CASE-329, CLAIM-009, CLAIM-037,
+  CLAIM-105, CLAIM-325. Changelog fragment.
+
+## Choices
+
+- No ARG filed: the contested judgement (the faces paper does not show
+  contextuality) is about a THEORY, so it went in a dated note and in
+  CLAIM-tmp52ucw's `denies`; LIT-3101 never grounded CLAIM-037, so its
+  weakening is a note, not a moved edge.
+- THEORY-tmp5j2hn filed Rejected (filer's credence after the recheck).
+- CLAIM-219 and CASE-328 get no note: CLAIM-219 is the dilemma resting on
+  CLAIM-325, which the readings leave unchanged; CASE-328's bearing is
+  carried in CASE-329's note.
 
 ## Next
 
-- File NOTEs and THEORYs for LIT-3099, LIT-3101, LIT-3100; update the LITs.
-- Dated notes: LEAD-182, CASE-053 (quote check), CLAIM-009, CLAIM-105,
-  CLAIM-325, CLAIM-219, CLAIM-037, CASE-329, CASE-328 as they bear.
-- ARG for the faces result (Bruza et al. do not show contextuality) and
-  maybe for Wang-Sadrzadeh vs CLAIM-037.
-- Changelog fragment.
-- 2026-12-08: copies obtained (in the scratchpad, not committed): LIT-3099 from
-  arxiv.org/pdf/1711.00418 (the current version); LIT-3101 from Europe PMC
-  fullTextXML (isOpenAccess Y, CC BY); LIT-3100 from the PMC Open Access
-  bucket, pmc-oa-opendata.s3.amazonaws.com/PMC12386047.1/PMC12386047.1.xml
-  (CC BY), a route the 2026-11-22 run had not tried.
+- Report to the lead.
