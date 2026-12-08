@@ -24,7 +24,7 @@ summary: >-
   persistent. Whether a self-replicable siphon that is also drainable
   survives is left open, as a "competition" the authors leave "vague".
 ---
-<!-- inactive-ok-file: THEORY-2504 THEORY-tmpq73w6 CLAIM-tmpq6a70 CASE-tmpo6hrx — Proposed or new; the expected reading this reading corrects, the account it files, and the claim and check built on it -->
+<!-- inactive-ok-file: THEORY-2504 THEORY-tmpq73w6 CLAIM-tmpq6a70 — Proposed or new; the expected reading this reading corrects, the account it files, and the claim and check built on it -->
 
 # NOTE-tmp20goq: Autocatalysis in Reaction Networks
 
