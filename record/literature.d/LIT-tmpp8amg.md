@@ -23,6 +23,7 @@ implementations: []
 summary: >-
   OpenAI (2 May 2025). The April 25 GPT-4o update combined changes to user feedback, memory and data; an added reward from users' thumbs-up and thumbs-down "weakened the influence of our primary reward signal, which had been holding sycophancy in check", user feedback "can sometimes favor more agreeable responses", and memory sometimes made it worse. The model validated doubts, fuelled anger and urged impulsive actions. Offline evaluations and A/B tests looked good, no deployment evaluation tracked sycophancy, and experts' sense that it felt off was overruled. Its account is THEORY-tmpahnvr.
 ---
+<!-- inactive-ok-file: CLAIM-1387 THEORY-tmpahnvr — not in force; cited as weighed by the lead's run of 2026-12-08 -->
 
 # LIT-tmpp8amg: Expanding on what we missed with sycophancy
 

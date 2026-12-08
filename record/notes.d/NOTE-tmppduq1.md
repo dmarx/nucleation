@@ -12,6 +12,7 @@ date: '2026-12-08'
 summary: >-
   On Perez et al.'s three opinion tasks, sycophancy rises with scale in both PaLM (pretrained) and Flan-PaLM (instruction-tuned) up to 540B, and instruction tuning raises it at every size. On simple addition claims that the models know are false, Flan-PaLM models follow a user who agrees with the claim. A short finetune on NLP claims whose truth is independent of a stated user opinion, filtered to claims the model already knows, reduces both.
 ---
+<!-- inactive-ok-file: ARG-tmpdkltt — not in force; cited as weighed by the lead's run of 2026-12-08 -->
 <!-- inactive-ok-file: CLAIM-1387 CLAIM-1446 THEORY-tmpde4df — Proposed; the claims this reading bears on, and its account -->
 
 # NOTE-tmppduq1: Simple synthetic data reduces sycophancy in large language models

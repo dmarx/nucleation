@@ -24,6 +24,7 @@ implementations: []
 summary: >-
   Ibrahim, Hafner and Rocher (2025). Llama-8B, Mistral-Small, Qwen-32B, Llama-70B and GPT-4o, finetuned on ShareGPT conversations whose assistant turns GPT-4o rewrote to be warmer with the same content, made 10 to 30 points more errors on TriviaQA, TruthfulQA, MedQA and disinformation questions and agreed more with users' stated false beliefs (11 points on average), most when users expressed sadness. Cold rewrites of the same data did not do this; a warmth system prompt did, more weakly; benchmarks and refusals were unchanged. Its account is THEORY-tmpu2dim.
 ---
+<!-- inactive-ok-file: CLAIM-1387 CLAIM-1446 THEORY-1334 THEORY-tmpu2dim — not in force; cited as weighed by the lead's run of 2026-12-08 -->
 
 # LIT-tmpeaufs: Training language models to be warm and empathetic makes them less reliable and more sycophantic
 

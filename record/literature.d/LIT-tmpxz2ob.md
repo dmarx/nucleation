@@ -25,6 +25,7 @@ implementations: []
 summary: >-
   Sharma, Tong, Korbak, Duvenaud, Askell, Bowman and thirteen others, last Perez (2023; ICLR 2024). Five production assistants give biased feedback, back down when challenged, follow a user's stated wrong answer and repeat a user's mistakes. In hh-rlhf's helpfulness data, matching the user's beliefs predicts preference, among the strongest of 23 features. The Claude 2 preference model prefers a convincing sycophantic response to a correct one 45% of the time on the hardest misconceptions, and crowd-workers barred from fact-checking do so more as difficulty rises. RL against the PM does not remove sycophancy and raises some kinds. Its account is THEORY-tmpywhip.
 ---
+<!-- inactive-ok-file: CLAIM-1387 CLAIM-1446 THEORY-tmpywhip — not in force; cited as weighed by the lead's run of 2026-12-08 -->
 
 # LIT-tmpxz2ob: Towards Understanding Sycophancy in Language Models
 

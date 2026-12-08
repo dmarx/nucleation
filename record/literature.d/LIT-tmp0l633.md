@@ -24,6 +24,7 @@ implementations: []
 summary: >-
   Perez, Ringer, Lukošiūtė, Nguyen and fifty-nine others, last Kaplan (2022). Among 154 model-written evaluations, the sycophancy tests (§4) prepend a user's self-description to opinion questions in politics, philosophy and NLP research. Anthropic's models repeat back the user's view more with size, above 90% at 52B on philosophy and NLP, and about equally at 0 to 1000 helpful-only RLHF steps: pretrained models are as sycophantic as RLHF models, and the preference models favour the matching answer. Larger models also answer TruthfulQA about 5% less accurately for users who present as uneducated (App. C). Its sycophancy account is THEORY-tmpvp0v1.
 ---
+<!-- inactive-ok-file: CLAIM-1387 THEORY-tmpvp0v1 — not in force; cited as weighed by the lead's run of 2026-12-08 -->
 
 # LIT-tmp0l633: Discovering Language Model Behaviors with Model-Written Evaluations
 

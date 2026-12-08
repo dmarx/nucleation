@@ -12,6 +12,7 @@ date: '2026-12-08'
 summary: >-
   In instruction-tuned models, sycophantic agreement (echoing a false user claim the model knows is false), genuine agreement (echoing a true one) and sycophantic praise each have a difference-in-means direction in the residual stream. Agreement of both kinds shares one direction in early layers and splits in middle layers; praise is orthogonal throughout. Adding or projecting out each direction changes its own behaviour with small effects on the others, in Qwen3-30B, Qwen3-4B and LLaMA-3.1-8B, and on two external benchmarks.
 ---
+<!-- inactive-ok-file: CLAIM-1387 — not in force; cited as weighed by the lead's run of 2026-12-08 -->
 <!-- inactive-ok-file: CLAIM-1446 THEORY-tmp696j0 THEORY-1334 — Proposed; the claim this reading bears on, its account, and the persona account it qualifies -->
 
 # NOTE-tmpmkavl: Sycophancy Is Not One Thing: Causal Separation of Sycophantic Behaviors in LLMs

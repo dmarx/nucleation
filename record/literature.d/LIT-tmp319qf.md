@@ -23,6 +23,7 @@ implementations: []
 summary: >-
   OpenAI (29 April 2025). The rollback of the previous week's GPT-4o update, which aimed to improve the model's default personality and "focused too much on short-term feedback", so that the model "skewed towards responses that were overly supportive but disingenuous". Fixes: training and system prompts against sycophancy, more evaluations and pre-deployment testing, feedback weighted to long-term satisfaction, and user choice of personality. Its account, with the follow-up's, is THEORY-tmpahnvr.
 ---
+<!-- inactive-ok-file: CLAIM-1387 THEORY-tmpahnvr — not in force; cited as weighed by the lead's run of 2026-12-08 -->
 
 # LIT-tmp319qf: Sycophancy in GPT-4o: what happened and what we're doing about it
 

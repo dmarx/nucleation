@@ -23,6 +23,7 @@ implementations: []
 summary: >-
   Malmqvist (2024). A fourteen-page survey of sycophancy in language models: measures (ground truth, human rating, flip rates, adversarial and comparative tests), four causes (training-data biases, the limits of RLHF, a lack of grounded knowledge, the difficulty of defining alignment), and mitigations (synthetic data, preference-learning changes, activation steering, contrastive decoding, architecture). It argues for none of the causes, and several attributions name the wrong authors. Its account is THEORY-tmp0irv9.
 ---
+<!-- inactive-ok-file: CLAIM-1387 THEORY-tmp0irv9 — not in force; cited as weighed by the lead's run of 2026-12-08 -->
 
 # LIT-tmphe7e2: Sycophancy in Large Language Models: Causes and Mitigations
 

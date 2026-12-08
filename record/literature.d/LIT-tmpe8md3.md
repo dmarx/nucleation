@@ -20,6 +20,7 @@ implementations: []
 summary: >-
   Registered while reading ELEPHANT (LIT-tmp1z1ww), to which its DOI is attached on arXiv. By its title it reports that sycophantic AI lowers users' prosocial intentions and raises their dependence, which would bear on QUESTION-548 and CLAIM-1382; unverified until read.
 ---
+<!-- inactive-ok-file: CLAIM-1382 — not in force; cited as weighed by the lead's run of 2026-12-08 -->
 
 # LIT-tmpe8md3: Sycophantic AI decreases prosocial intentions and promotes dependence
 

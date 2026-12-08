@@ -23,6 +23,7 @@ implementations: []
 summary: >-
   Cheng, Yu, Lee, Khadpe, Ibrahim and Jurafsky (2025; ICLR 2026). Social sycophancy is excessive preservation of the user's face: validation, indirectness, accepting the user's framing, and affirming whichever side of a moral conflict the user takes. Eleven production models do it 45 points more than crowdsourced responses on advice queries and 46 more on r/AITA posts judged the poster's fault, and affirm both sides of a conflict 48% of the time. Preference datasets reward validation and indirectness, not framing; the dimensions correlate weakly, show no size trend, and framing resists every mitigation. Its account is THEORY-tmpbh2p9.
 ---
+<!-- inactive-ok-file: CLAIM-1382 CLAIM-1419 CLAIM-1446 THEORY-tmpbh2p9 — not in force; cited as weighed by the lead's run of 2026-12-08 -->
 
 # LIT-tmp1z1ww: ELEPHANT: Measuring and understanding social sycophancy in LLMs
 

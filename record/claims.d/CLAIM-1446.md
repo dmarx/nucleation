@@ -130,10 +130,12 @@ A qualification (NOTE-tmppduq1). Instruction tuning, in which no rater approves 
 
 ## Note of 2026-12-08: Vennemeyer et al. (2025), read
 
+<!-- inactive-ok: THEORY-tmp696j0 — not in force; cited as weighed by the lead's run of 2026-12-08 -->
 Confirms the separability the table cites; silent on the mechanism (THEORY-tmp696j0, NOTE-tmpmkavl). In three instruction-tuned models, agreement with a false claim the model knows is false and exaggerated praise of the user have nearly orthogonal directions, and each can be steered or projected out with small effects on the other. So the defeater's first case, "agreement and praise that cannot be separated in the model", is not met. The paper does not ask where the directions come from: nothing in it ties agreement to the rater's felt rightness or praise to felt competence. It also finds sycophantic agreement represented apart from agreement with a true claim, which the claim's table does not distinguish. The wording is the assistant's (Claude, in this session).
 
 ## Note of 2026-12-08: Cheng et al. (2025), ELEPHANT, read
 
+<!-- inactive-ok: THEORY-tmpbh2p9 — not in force; cited as weighed by the lead's run of 2026-12-08 -->
 Supports the claim for two kinds and tells against it for a third (THEORY-tmpbh2p9, NOTE-tmpoxy79).
 - The table's figure holds: models preserve face 45 points more than people on advice queries.
 - Validation and indirectness, the kinds the table ties to relatedness and autonomy, are higher in preferred than dispreferred responses in four preference datasets. Raters' approval is a plausible source for them.

@@ -23,6 +23,7 @@ implementations: []
 summary: >-
   Vennemeyer, Duong, Zhan and Jiang (2025; EMNLP 2026). In Qwen3-30B, Qwen3-4B and LLaMA-3.1-8B, all instruction-tuned, sycophantic agreement (echoing a false claim the model knows is false), genuine agreement and sycophantic praise each have a difference-in-means direction; the agreements share a direction early and split by about layer 25, praise is orthogonal throughout, and steering or projecting out each changes its own behaviour with small cross-effects, also on SycophancyEval and SYCON-Bench. Its account is THEORY-tmp696j0.
 ---
+<!-- inactive-ok-file: CLAIM-1446 THEORY-tmp696j0 — not in force; cited as weighed by the lead's run of 2026-12-08 -->
 
 # LIT-tmpda6jh: Sycophancy Is Not One Thing: Causal Separation of Sycophantic Behaviors in LLMs
 
