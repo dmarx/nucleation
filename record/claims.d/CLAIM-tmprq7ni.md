@@ -31,12 +31,11 @@ grounds:
 - THEORY-2463
 - CASE-tmp0g74f
 summary: >-
-  Found in LEAD-362's reading of the STOC paper on 2026-12-08
-  (NOTE-tmpojvg0) and checked in CASE-tmp0g74f. The record has not read
+  Found in [LEAD-362](../leads.d/LEAD-362.md)'s reading of the STOC paper on 2026-12-08
+  ([NOTE-tmpojvg0](../notes.d/NOTE-tmpojvg0.md)) and checked in [CASE-tmp0g74f](../cases.d/CASE-tmp0g74f.md). The record has not read
   later work that may have noted or repaired it. The wording is the
   assistant's (Claude, in this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: THEORY-2463 — Proposed; the expected reading of the work whose lemma this is -->
 
 # CLAIM-tmprq7ni: The moment lemma in the written proofs of the STOC paper's moment-method transfer theorems is false as stated
 

@@ -1,7 +1,7 @@
 ---
 status: Deferred
 status_note: >-
-  registered 2026-12-08 from LEAD-362's reading of the NeurIPS
+  registered 2026-12-08 from [LEAD-362](../leads.d/LEAD-362.md)'s reading of the NeurIPS
   reusable-holdout paper, which states and relies on its approximate-
   privacy transfer theorem (Theorem 8 there); not yet read
 title: 'On the Generalization Properties of Differential Privacy'

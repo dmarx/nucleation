@@ -24,8 +24,8 @@ line:
 - gamed-evaluators
 - self-correction
 summary: >-
-  A support judgement made in LEAD-362's reading of the two companion
-  papers on 2026-12-08 (NOTE-tmpqes1d, NOTE-tmpojvg0), which CLAIM-1736
+  A support judgement made in [LEAD-362](../leads.d/LEAD-362.md)'s reading of the two companion
+  papers on 2026-12-08 ([NOTE-tmpqes1d](../notes.d/NOTE-tmpqes1d.md), [NOTE-tmpojvg0](../notes.d/NOTE-tmpojvg0.md)), which [CLAIM-1736](../claims.d/CLAIM-1736.md)
   names in its grounds. Proposed: the papers carry the thesis for
   statistical queries on i.i.d. samples, by proof and by experiment; the
   step to evaluation channels in general, the record's own evaluations

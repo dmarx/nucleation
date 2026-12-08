@@ -35,13 +35,13 @@ grounds:
 - THEORY-2463
 - CASE-tmp0g74f
 summary: >-
-  From LEAD-362's reading of the two companion papers on 2026-12-08
-  (NOTE-tmpqes1d, NOTE-tmpojvg0): QUESTION-196 answered yes, with the
+  From [LEAD-362](../leads.d/LEAD-362.md)'s reading of the two companion papers on 2026-12-08
+  ([NOTE-tmpqes1d](../notes.d/NOTE-tmpqes1d.md), [NOTE-tmpojvg0](../notes.d/NOTE-tmpojvg0.md)): [QUESTION-196](../questions.d/QUESTION-196.md) answered yes, with the
   guarantee's conditions stated and the record's transcription of the
   bound corrected. The wording is the assistant's (Claude, in this
   session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: THEORY-2462 THEORY-2463 CLAIM-1736 — Proposed; the expected readings of the two companion papers, whose promote_when this reading meets, and a claim named in prose -->
+<!-- inactive-ok-file: CLAIM-1736 — Proposed; the expected readings of the two companion papers, whose promote_when this reading meets, and a claim named in prose -->
 
 # CLAIM-tmpoc5ie: Thresholdout's reuse guarantee holds as proved, on conditions the record's statement of it leaves out
 

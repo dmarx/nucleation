@@ -28,11 +28,11 @@ reported_in:
 bears_on:
 - QUESTION-196
 summary: >-
-  Run on 2026-12-08 for LEAD-362 by scratch/studies/lead-362/bounds.py
+  Run on 2026-12-08 for [LEAD-362](../leads.d/LEAD-362.md) by scratch/studies/lead-362/bounds.py
   (tested by test_bounds.py; output in results.txt), CPU, numpy and
   scipy, under a minute. It evaluates the explicit conditions of Theorem
   25 and Lemma 24 of the NeurIPS paper and Theorem 10 and Lemma 30 of the
-  STOC paper, as read in NOTE-tmpqes1d and NOTE-tmpojvg0. Arithmetic on
+  STOC paper, as read in [NOTE-tmpqes1d](../notes.d/NOTE-tmpqes1d.md) and [NOTE-tmpojvg0](../notes.d/NOTE-tmpojvg0.md). Arithmetic on
   the papers' own formulas, not a simulation of Thresholdout. The wording
   is the assistant's (Claude, in this session); adopting it is the
   owner's call.
