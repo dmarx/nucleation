@@ -130,3 +130,17 @@ extension fundamentally unsustainable" (p. 16). So what makes an
 institution effective now (reliable mechanisms) and what reproduces it
 (relational trust) can diverge. Argued from pathologies and cases, not
 shown; the question is unchanged.
+
+## Note of 2026-12-08: Werner and Hardt (2026), read
+
+LIT-3726, read in full in NOTE-tmpljsb7; its account is THEORY-tmpyddfn.
+Background, partial, with one parallel; no relation. The paper has
+nothing on what counts as meaningful: it makes "no claims about how
+individuals evaluate, rank, or trade off the scenarios" (p. 8). On the
+effective side it separates what is afforded to a collective from who
+may realize it, which institutions allocate (pp. 10–11). On persistence,
+a parallel: capacities allocated at one moment were "conditioned by
+institutions at t–1" (p. 14), one organization reproducing the
+conditions of the other. No condition for coincidence or divergence; the
+question is unchanged. The wording is the reader's (Claude, in this
+session).

@@ -64,3 +64,15 @@ the pull request filing the synthesis on the governance of becoming that curiosi
 [THEORY-2450](../theory.d/THEORY-2450.md) is the empirical work on learning progress A draws on.
 
 The wording is A's; adopting it is the owner's call.
+
+## Note of 2026-12-08: Werner and Hardt (2026), read
+
+LIT-3726 (NOTE-tmpljsb7, THEORY-tmpyddfn). A parallel, not evidence: the
+authors hold that "institutionalizing the pursuit of
+problem-solution/opportunity specification within collective realizations
+allows for a more organized form of chance" (p. 15), and that without it
+recognition could not become "organized collective efforts" (p. 14), a
+stated hypothesis, as this claim holds that a protected allocation of
+exploration maintains an organization's intelligence. No relation; the
+claim is unchanged. The wording is the reader's (Claude, in this
+session).

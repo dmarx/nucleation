@@ -125,3 +125,26 @@ permitted; and vacant buildings await experiment "когда будет откр
 доступ" [once access is opened] (p.201). The paper does not frame either
 as authorization. [THEORY-tmpl0jzg](../theory.d/THEORY-tmpl0jzg.md) `corroborates` this claim for the
 available/salient pair only. The claim's status is unchanged.
+
+## Note of 2026-12-08: Werner and Hardt (2026), read
+
+LIT-3726, read in full in NOTE-tmpljsb7; its account is THEORY-tmpyddfn.
+Supports in part, for one pair, and adds a set. The paper separates what
+is afforded to a collective from what a member may realize: the rules for
+realizing a scenario "are not what constitutes that possibility as such"
+(p. 11), and "Ownership gives one an advantage in realizing the
+affordance, but not in possessing it" (p. 11), while "institutions
+determine who is capable of doing what" (p. 10). That is the afforded,
+not realizable case this claim only stipulated, argued from a
+neighbour's car, not observed. Between the two the paper puts a set this
+claim lacks, the specifiable: "While opportunities themselves are not
+exclusive, their specification is" (p. 12), and institutions govern it
+directly (definition 6b, p. 14). Whether the specifiable belongs with the
+settleable or is a fifth set is left open. Nothing on the significant or
+the authorized: evaluation is set aside (p. 8). One caution: on the
+paper's p. 16 a group's opportunities "are determined by what problems
+emerge in the domain of realization", which would make the afforded set
+partly depend on the realizable one for that group. THEORY-tmpyddfn
+`corroborates` this claim for the afforded/realizable pair only
+(ARG-tmp6gpme). The claim's status is unchanged. The wording is the
+reader's (Claude, in this session).

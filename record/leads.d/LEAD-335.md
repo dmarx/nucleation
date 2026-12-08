@@ -54,3 +54,18 @@ summary: >-
 
 The record holds none of these; search it first, register what is found
 as LITs, and follow the read-and-file skill's step 5 on lawful copies.
+
+## Note of 2026-12-08: Werner and Hardt (2026), read
+
+LIT-3726, read in full in NOTE-tmpljsb7 (account THEORY-tmpyddfn), partly
+answers item 3. It draws its domain of opportunity after Kauffman's
+adjacent possible but against "one set of adjacent possibilities
+determined by ‘what actually exists,’" and holds that "there is a plurality of
+opportunity domains. These domains are determined by what problems emerge
+in the domain of realization of a specific agent or group thereof"
+(p. 16). That is an account on which what can be reached next depends on
+what has been reached (routinized), stated conceptually, with no model of
+the dependence. It cites Kauffman (2000; 2019), Gravino, Monechi and
+Loreto (2019), Loreto (2015) and Tria et al. (2014) as the literature for
+the item; none is registered by this filing. The lead stays Open. The
+wording is the reader's (Claude, in this session).
