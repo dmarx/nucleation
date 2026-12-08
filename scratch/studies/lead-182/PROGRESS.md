@@ -29,3 +29,24 @@
 ## Next
 
 - Report to the lead (no PR; the lead opens it).
+
+# Readings run of 2026-12-08
+
+- Branch: claude/lead-182-readings (cut from origin/staging)
+- Task: the reading part only. Read Wang and Sadrzadeh 2024 (LIT-3101) and
+  Cervantes and Dzhafarov 2018 (LIT-3099; CASE-053 quotes it, so check those
+  quotes and add the NOTE), then any other named, unread, non-book work in the
+  lead's notes (Bruza, Lee and Hoyte 2025, LIT-3100, Unfetched; try an
+  untried lawful route once). For each: is it an adequately powered CbD test
+  on human pragmatic judgements, with signalling accounted for and outcome
+  coding fixed in advance? Which conditions met, which failed.
+- Downloads: /tmp/claude-0/s/977116762353/scratchpad/lead-182/
+
+## Done
+
+## Next
+
+- Fetch and read LIT-3099 (arXiv 1711.00418).
+- Fetch and read LIT-3101 (Europe PMC PMC10822712).
+- Try LIT-3100 by the PMC OA bucket once.
+- File NOTEs, THEORYs, LIT updates, dated notes, changelog.
