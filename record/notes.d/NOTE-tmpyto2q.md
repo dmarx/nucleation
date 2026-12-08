@@ -203,8 +203,8 @@ argument never denied.
 
 This reading quotes or relies on the works below only as the work read
 reports them. Each now has an entry, so that the quotation can be traced
-(ADR-114, point 5); none of them was read for this note.
+([ADR-114](../decisions.d/ADR-114.md), point 5); none of them was read for this note.
 
-- **Ballard et al. 1995**: LIT-tmp8a6dg, registered Deferred on 2026-12-08, unread.
-- **Craver 2007**: LIT-832, already held, Unavailable.
-- **Woodward 2015**: LIT-tmpv404y, registered Deferred on 2026-12-08, unread.
+- **Ballard et al. 1995**: [LIT-tmp8a6dg](../literature.d/LIT-tmp8a6dg.md), registered Deferred on 2026-12-08, unread.
+- **Craver 2007**: [LIT-832](../literature.d/LIT-832.md), already held, Unavailable.
+- **Woodward 2015**: [LIT-tmpv404y](../literature.d/LIT-tmpv404y.md), registered Deferred on 2026-12-08, unread.

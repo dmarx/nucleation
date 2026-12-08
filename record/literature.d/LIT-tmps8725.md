@@ -1,7 +1,7 @@
 ---
 status: Deferred
 status_note: >-
-    Registered 2026-12-08 from NOTE-tmpucw31 (second-hand quotation in a
+    Registered 2026-12-08 from [NOTE-tmpucw31](../notes.d/NOTE-tmpucw31.md) (second-hand quotation in a
     reading of the batch on the exchange "Susan Hurley Themes"); not read,
     because it is quoted at second hand in a reading and was not itself
     read. Open: the submitted version on HAL (repository),
@@ -42,16 +42,16 @@ summary: >-
   (2023). Information delivered by a chatbot has a positive impact on
   COVID-19 vaccines attitudes and intentions. Journal of Experimental
   Psychology: Applied 29(1), 52-62; online 2021-10-28. Quoted at second
-  hand in NOTE-tmpucw31 (the reading of Gallagher and Petracca 2022,
+  hand in [NOTE-tmpucw31](../notes.d/NOTE-tmpucw31.md) (the reading of Gallagher and Petracca 2022,
   "Trust as the glue of cognitive institutions"), filed 2026-12-08 in the
-  batch reading the works of the exchange "Susan Hurley Themes"; ADR-114
+  batch reading the works of the exchange "Susan Hurley Themes"; [ADR-114](../decisions.d/ADR-114.md)
   point 5 asks that a NOTE quoting another work name its code.
-  NOTE-tmpucw31 lists Altay et al. 2021 among the works the paper quotes,
+  [NOTE-tmpucw31](../notes.d/NOTE-tmpucw31.md) lists Altay et al. 2021 among the works the paper quotes,
   and its limitations say the paper's remedy, relational trust, rests in
   part on "the vaccine studies, whose chatbot result the authors
   themselves leave as a question (p. 19)". Unverified until read. It is
-  part of the evidence NOTE-tmpucw31's paper offers that relational trust
-  prevents the pathologies of reliance, behind THEORY-tmpb8wwy (reliance
+  part of the evidence [NOTE-tmpucw31](../notes.d/NOTE-tmpucw31.md)'s paper offers that relational trust
+  prevents the pathologies of reliance, behind [THEORY-tmpb8wwy](../theory.d/THEORY-tmpb8wwy.md) (reliance
   alone cannot sustain cognitive institutions; relational trust is their
   glue); the NOTE says the paper leaves its chatbot result as a question.
 ---
@@ -68,11 +68,11 @@ Sacha Altay, Anne-Sophie Hacquin, Coralie Chevallier and Hugo Mercier (2023). In
 
 Deferred, because it is quoted at second hand in a reading and was not
 itself read. Unread, it grounds nothing. Quoted at second hand in
-NOTE-tmpucw31 (the reading of Gallagher and Petracca 2022, "Trust as the
+[NOTE-tmpucw31](../notes.d/NOTE-tmpucw31.md) (the reading of Gallagher and Petracca 2022, "Trust as the
 glue of cognitive institutions"), filed 2026-12-08 in the batch reading
-the works of the exchange "Susan Hurley Themes"; ADR-114 point 5 asks that
+the works of the exchange "Susan Hurley Themes"; [ADR-114](../decisions.d/ADR-114.md) point 5 asks that
 a NOTE quoting another work name its code. It is part of the evidence
-NOTE-tmpucw31's paper offers that relational trust prevents the
-pathologies of reliance, behind THEORY-tmpb8wwy (reliance alone cannot
+[NOTE-tmpucw31](../notes.d/NOTE-tmpucw31.md)'s paper offers that relational trust prevents the
+pathologies of reliance, behind [THEORY-tmpb8wwy](../theory.d/THEORY-tmpb8wwy.md) (reliance alone cannot
 sustain cognitive institutions; relational trust is their glue); the NOTE
 says the paper leaves its chatbot result as a question.

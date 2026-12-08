@@ -1,6 +1,6 @@
 ---
 status: Deferred
-status_note: 'Registered 2026-12-08 from NOTE-tmp2he7n (the reading of Lewis-Martin''s thesis, chapter 1 (2023), LIT-tmpggw76); not read, because it is quoted at second hand in a reading and was not itself read. OpenAlex has no record of the book itself, so no open copy was listed. No copy was sought beyond the identifier lookup.'
+status_note: 'Registered 2026-12-08 from [NOTE-tmp2he7n](../notes.d/NOTE-tmp2he7n.md) (the reading of Lewis-Martin''s thesis, chapter 1 (2023), [LIT-tmpggw76](LIT-tmpggw76.md)); not read, because it is quoted at second hand in a reading and was not itself read. OpenAlex has no record of the book itself, so no open copy was listed. No copy was sought beyond the identifier lookup.'
 title: 'The Phenomenon of Life: Toward a Philosophical Biology'
 version: 1
 history:
@@ -37,8 +37,8 @@ summary: >-
   "needful freedom", the agent that needs its matter and is free of it (p.
   42), and "goal-blind" members who serve a purpose without knowing it (p.
   53), and follows it in reading individuality as observer-independent, as
-  NOTE-tmp2he7n reports it; unverified until read. It supplies two of the
-  concepts by which THEORY-tmpkg428 extends enactive individuality to
+  [NOTE-tmp2he7n](../notes.d/NOTE-tmp2he7n.md) reports it; unverified until read. It supplies two of the
+  concepts by which [THEORY-tmpkg428](../theory.d/THEORY-tmpkg428.md) extends enactive individuality to
   groups, and the goal-blind members on which its case against Tuomela
   turns.
 ---
@@ -49,14 +49,14 @@ Hans Jonas (1966), Harper & Row; reprinted by Northwestern University Press (200
 
 ## Key takeaways
 
-- Not read. What is known of it comes from what NOTE-tmp2he7n reports.
+- Not read. What is known of it comes from what [NOTE-tmp2he7n](../notes.d/NOTE-tmp2he7n.md) reports.
 
 ## Standing in the record
 
 Deferred. Unread, it grounds nothing. Lewis-Martin takes from it "needful
 freedom", the agent that needs its matter and is free of it (p. 42), and
 "goal-blind" members who serve a purpose without knowing it (p. 53), and
-follows it in reading individuality as observer-independent (NOTE-tmp2he7n).
-It supplies two of the concepts by which THEORY-tmpkg428 extends enactive
+follows it in reading individuality as observer-independent ([NOTE-tmp2he7n](../notes.d/NOTE-tmp2he7n.md)).
+It supplies two of the concepts by which [THEORY-tmpkg428](../theory.d/THEORY-tmpkg428.md) extends enactive
 individuality to groups, and the goal-blind members on which its case
 against Tuomela turns.

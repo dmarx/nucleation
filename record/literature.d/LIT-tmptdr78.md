@@ -1,6 +1,6 @@
 ---
 status: Deferred
-status_note: 'Registered 2026-12-08 from NOTE-tmp2he7n (the reading of Lewis-Martin''s thesis, chapter 1 (2023), LIT-tmpggw76); not read, because it is quoted at second hand in a reading and was not itself read. OpenAlex lists no open copy. No copy was sought beyond the identifier lookup.'
+status_note: 'Registered 2026-12-08 from [NOTE-tmp2he7n](../notes.d/NOTE-tmp2he7n.md) (the reading of Lewis-Martin''s thesis, chapter 1 (2023), [LIT-tmpggw76](LIT-tmpggw76.md)); not read, because it is quoted at second hand in a reading and was not itself read. OpenAlex lists no open copy. No copy was sought beyond the identifier lookup.'
 title: 'Social Ontology: Collective Intentionality and Group Agents'
 version: 1
 history:
@@ -32,8 +32,8 @@ summary: >-
   against it that "there need not be anything like a collective acceptance
   of p in order for there to be a group acceptance of p" and that members
   may be goal-blind or absent (p. 53), and says its account implies more
-  group agents than the enactive one (p. 59), as NOTE-tmp2he7n reports it;
-  unverified until read. It is the other rival account THEORY-tmpkg428
+  group agents than the enactive one (p. 59), as [NOTE-tmp2he7n](../notes.d/NOTE-tmp2he7n.md) reports it;
+  unverified until read. It is the other rival account [THEORY-tmpkg428](../theory.d/THEORY-tmpkg428.md)
   claims to beat (result 9 and C3).
 ---
 
@@ -43,7 +43,7 @@ Raimo Tuomela (2013), Oxford University Press.
 
 ## Key takeaways
 
-- Not read. What is known of it comes from what NOTE-tmp2he7n reports.
+- Not read. What is known of it comes from what [NOTE-tmp2he7n](../notes.d/NOTE-tmp2he7n.md) reports.
 
 ## Standing in the record
 
@@ -51,5 +51,5 @@ Deferred. Unread, it grounds nothing. Lewis-Martin argues against it that
 "there need not be anything like a collective acceptance of p in order for
 there to be a group acceptance of p" and that members may be goal-blind or
 absent (p. 53), and says its account implies more group agents than the
-enactive one (p. 59) (NOTE-tmp2he7n). It is the other rival account
-THEORY-tmpkg428 claims to beat (result 9 and C3).
+enactive one (p. 59) ([NOTE-tmp2he7n](../notes.d/NOTE-tmp2he7n.md)). It is the other rival account
+[THEORY-tmpkg428](../theory.d/THEORY-tmpkg428.md) claims to beat (result 9 and C3).

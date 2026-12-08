@@ -1,7 +1,7 @@
 ---
 status: Deferred
 status_note: >-
-    Registered 2026-12-08 from NOTE-tmp98gmw (second-hand quotation in a
+    Registered 2026-12-08 from [NOTE-tmp98gmw](../notes.d/NOTE-tmp98gmw.md) (second-hand quotation in a
     reading of the batch on the exchange "Susan Hurley Themes"); not read,
     because it is quoted at second hand in a reading and was not itself
     read. Open: the publisher's version at Springer (publisher, CC BY-NC),
@@ -37,15 +37,15 @@ implementations: []
 summary: >-
   Frank Hindriks (2013). The location problem in social ontology. Synthese
   190(3), 413-437; online 2011-10-26. Quoted at second hand in
-  NOTE-tmp98gmw (the reading of Petracca and Gallagher 2025, "Norms are
+  [NOTE-tmp98gmw](../notes.d/NOTE-tmp98gmw.md) (the reading of Petracca and Gallagher 2025, "Norms are
   relational"), filed 2026-12-08 in the batch reading the works of the
-  exchange "Susan Hurley Themes"; ADR-114 point 5 asks that a NOTE quoting
-  another work name its code. NOTE-tmp98gmw frames the paper's "where"
+  exchange "Susan Hurley Themes"; [ADR-114](../decisions.d/ADR-114.md) point 5 asks that a NOTE quoting
+  another work name its code. [NOTE-tmp98gmw](../notes.d/NOTE-tmp98gmw.md) frames the paper's "where"
   question, where a norm is located in the ontology of cognitive
   institutions, by Hindriks 2013's location problem (with Beck 2024), and
   notes that it is a different paper from Hindriks and Guala's, cited for
   the location problem. Unverified until read. Its location problem is the
-  question NOTE-tmp98gmw's paper answers, and THEORY-tmpx84ix (norms lie
+  question [NOTE-tmp98gmw](../notes.d/NOTE-tmp98gmw.md)'s paper answers, and [THEORY-tmpx84ix](../theory.d/THEORY-tmpx84ix.md) (norms lie
   in practices, not mental models) is that answer: a norm is in the
   agent-institution relation, in the practice.
 ---
@@ -62,10 +62,10 @@ Frank Hindriks (2013). The location problem in social ontology. Synthese 190(3),
 
 Deferred, because it is quoted at second hand in a reading and was not
 itself read. Unread, it grounds nothing. Quoted at second hand in
-NOTE-tmp98gmw (the reading of Petracca and Gallagher 2025, "Norms are
+[NOTE-tmp98gmw](../notes.d/NOTE-tmp98gmw.md) (the reading of Petracca and Gallagher 2025, "Norms are
 relational"), filed 2026-12-08 in the batch reading the works of the
-exchange "Susan Hurley Themes"; ADR-114 point 5 asks that a NOTE quoting
+exchange "Susan Hurley Themes"; [ADR-114](../decisions.d/ADR-114.md) point 5 asks that a NOTE quoting
 another work name its code. Its location problem is the question
-NOTE-tmp98gmw's paper answers, and THEORY-tmpx84ix (norms lie in
+[NOTE-tmp98gmw](../notes.d/NOTE-tmp98gmw.md)'s paper answers, and [THEORY-tmpx84ix](../theory.d/THEORY-tmpx84ix.md) (norms lie in
 practices, not mental models) is that answer: a norm is in the
 agent-institution relation, in the practice.

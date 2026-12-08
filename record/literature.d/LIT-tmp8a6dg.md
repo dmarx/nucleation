@@ -1,6 +1,6 @@
 ---
 status: Deferred
-status_note: 'Registered 2026-12-08 from NOTE-tmp1kuxg (the reading of Gillett, Whyte, Hewitson and Kaplan (2022), LIT-tmpcqtu5) and NOTE-tmpyto2q (the reading of Baumgartner and Wilutzky (2017), LIT-tmpryfly); not read, because it is quoted at second hand in a reading and was not itself read. OpenAlex lists no open copy. No copy was sought beyond the identifier lookup.'
+status_note: 'Registered 2026-12-08 from [NOTE-tmp1kuxg](../notes.d/NOTE-tmp1kuxg.md) (the reading of Gillett, Whyte, Hewitson and Kaplan (2022), [LIT-tmpcqtu5](LIT-tmpcqtu5.md)) and [NOTE-tmpyto2q](../notes.d/NOTE-tmpyto2q.md) (the reading of Baumgartner and Wilutzky (2017), [LIT-tmpryfly](LIT-tmpryfly.md)); not read, because it is quoted at second hand in a reading and was not itself read. OpenAlex lists no open copy. No copy was sought beyond the identifier lookup.'
 title: 'Memory Representations in Natural Tasks'
 version: 1
 history:
@@ -36,11 +36,11 @@ summary: >-
   and a central-fixation control under which "it took them approximately
   three times longer"; Baumgartner and Wilutzky report it as the
   experiment Kaplan (2012) read as top-down and bottom-up interventions,
-  and call those manipulations fat-handed (pp. 6-8), as NOTE-tmp1kuxg and
-  NOTE-tmpyto2q report it; unverified until read. It is the one
-  experimental case behind THEORY-tmp8c20u and the case on which
-  THEORY-tmpdl02r argues that mutual manipulability cannot settle the
-  extension of cognition. Not Ballard et al. (1997), LIT-1075, the later
+  and call those manipulations fat-handed (pp. 6-8), as [NOTE-tmp1kuxg](../notes.d/NOTE-tmp1kuxg.md) and
+  [NOTE-tmpyto2q](../notes.d/NOTE-tmpyto2q.md) report it; unverified until read. It is the one
+  experimental case behind [THEORY-tmp8c20u](../theory.d/THEORY-tmp8c20u.md) and the case on which
+  [THEORY-tmpdl02r](../theory.d/THEORY-tmpdl02r.md) argues that mutual manipulability cannot settle the
+  extension of cognition. Not Ballard et al. (1997), [LIT-1075](LIT-1075.md), the later
   review of the same paradigm.
 ---
 
@@ -50,7 +50,7 @@ Dana H. Ballard, Mary M. Hayhoe and Jeff B. Pelz (1995), Journal of Cognitive Ne
 
 ## Key takeaways
 
-- Not read. What is known of it comes from what NOTE-tmp1kuxg and NOTE-tmpyto2q report.
+- Not read. What is known of it comes from what [NOTE-tmp1kuxg](../notes.d/NOTE-tmp1kuxg.md) and [NOTE-tmpyto2q](../notes.d/NOTE-tmpyto2q.md) report.
 
 ## Standing in the record
 
@@ -60,8 +60,8 @@ and performance (the "model-pickup-model-drop" strategy), and a
 central-fixation control under which "it took them approximately three times
 longer"; Baumgartner and Wilutzky report it as the experiment Kaplan (2012)
 read as top-down and bottom-up interventions, and call those manipulations
-fat-handed (pp. 6-8) (NOTE-tmp1kuxg, NOTE-tmpyto2q). It is the one
-experimental case behind THEORY-tmp8c20u and the case on which
-THEORY-tmpdl02r argues that mutual manipulability cannot settle the
-extension of cognition. Not Ballard et al. (1997), LIT-1075, the later
+fat-handed (pp. 6-8) ([NOTE-tmp1kuxg](../notes.d/NOTE-tmp1kuxg.md), [NOTE-tmpyto2q](../notes.d/NOTE-tmpyto2q.md)). It is the one
+experimental case behind [THEORY-tmp8c20u](../theory.d/THEORY-tmp8c20u.md) and the case on which
+[THEORY-tmpdl02r](../theory.d/THEORY-tmpdl02r.md) argues that mutual manipulability cannot settle the
+extension of cognition. Not Ballard et al. (1997), [LIT-1075](LIT-1075.md), the later
 review of the same paradigm.

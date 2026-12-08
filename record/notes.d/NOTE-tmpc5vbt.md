@@ -242,12 +242,12 @@ statement for conscious experience.
 
 This reading quotes or relies on the works below only as the work read
 reports them. Each now has an entry, so that the quotation can be traced
-(ADR-114, point 5); none of them was read for this note.
+([ADR-114](../decisions.d/ADR-114.md), point 5); none of them was read for this note.
 
-- **Kirchhoff 2015**: LIT-tmpp43ye, registered Deferred on 2026-12-08, unread.
-- **Carruthers 2015**: LIT-tmpoxaru, registered Deferred on 2026-12-08, unread.
-- **Fuchs and De Jaegher 2009**: LIT-tmpfo2c0, registered Deferred on 2026-12-08, unread.
-- **Tronick et al. 1978**: LIT-tmp2qzn3, registered Deferred on 2026-12-08, unread.
-- **Hutto 2005**: LIT-tmpphab4, registered Deferred on 2026-12-08, unread.
-- **Thompson 2007**: LIT-tmpdjcwa, registered Deferred on 2026-12-08, unread.
-- **Hurley 2010**: LIT-tmp6s6qr, already held.
+- **Kirchhoff 2015**: [LIT-tmpp43ye](../literature.d/LIT-tmpp43ye.md), registered Deferred on 2026-12-08, unread.
+- **Carruthers 2015**: [LIT-tmpoxaru](../literature.d/LIT-tmpoxaru.md), registered Deferred on 2026-12-08, unread.
+- **Fuchs and De Jaegher 2009**: [LIT-tmpfo2c0](../literature.d/LIT-tmpfo2c0.md), registered Deferred on 2026-12-08, unread.
+- **Tronick et al. 1978**: [LIT-tmp2qzn3](../literature.d/LIT-tmp2qzn3.md), registered Deferred on 2026-12-08, unread.
+- **Hutto 2005**: [LIT-tmpphab4](../literature.d/LIT-tmpphab4.md), registered Deferred on 2026-12-08, unread.
+- **Thompson 2007**: [LIT-tmpdjcwa](../literature.d/LIT-tmpdjcwa.md), registered Deferred on 2026-12-08, unread.
+- **Hurley 2010**: [LIT-tmp6s6qr](../literature.d/LIT-tmp6s6qr.md), already held.

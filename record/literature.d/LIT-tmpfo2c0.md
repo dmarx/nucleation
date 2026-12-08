@@ -1,6 +1,6 @@
 ---
 status: Deferred
-status_note: 'Registered 2026-12-08 from NOTE-tmpc5vbt (the reading of Jurgens and Kirchhoff (2019), LIT-tmp7t5yh); not read, because it is quoted at second hand in a reading and was not itself read. OpenAlex lists no open copy. No copy was sought beyond the identifier lookup.'
+status_note: 'Registered 2026-12-08 from [NOTE-tmpc5vbt](../notes.d/NOTE-tmpc5vbt.md) (the reading of Jurgens and Kirchhoff (2019), [LIT-tmp7t5yh](LIT-tmp7t5yh.md)); not read, because it is quoted at second hand in a reading and was not itself read. OpenAlex lists no open copy. No copy was sought beyond the identifier lookup.'
 title: 'Enactive intersubjectivity: Participatory sense-making and mutual incorporation'
 version: 1
 history:
@@ -31,9 +31,9 @@ summary: >-
   Thomas Fuchs and Hanne De Jaegher (2009), Phenomenology and the
   Cognitive Sciences 8(4), 465-486. Jurgens and Kirchhoff cite it (p. 479)
   for the infant-caretaker dyad's "matching affects 30% of the time" (p.
-  14), their evidence that synchrony is imperfect, as NOTE-tmpc5vbt
+  14), their evidence that synchrony is imperfect, as [NOTE-tmpc5vbt](../notes.d/NOTE-tmpc5vbt.md)
   reports it; unverified until read. It is the evidence for the imperfect
-  synchrony on which THEORY-tmpzjlci places anticipation in ongoing
+  synchrony on which [THEORY-tmpzjlci](../theory.d/THEORY-tmpzjlci.md) places anticipation in ongoing
   coupling.
 ---
 
@@ -43,12 +43,12 @@ Thomas Fuchs and Hanne De Jaegher (2009), Phenomenology and the Cognitive Scienc
 
 ## Key takeaways
 
-- Not read. What is known of it comes from what NOTE-tmpc5vbt reports.
+- Not read. What is known of it comes from what [NOTE-tmpc5vbt](../notes.d/NOTE-tmpc5vbt.md) reports.
 
 ## Standing in the record
 
 Deferred. Unread, it grounds nothing. Jurgens and Kirchhoff cite it (p. 479)
 for the infant-caretaker dyad's "matching affects 30% of the time" (p. 14),
-their evidence that synchrony is imperfect (NOTE-tmpc5vbt). It is the
-evidence for the imperfect synchrony on which THEORY-tmpzjlci places
+their evidence that synchrony is imperfect ([NOTE-tmpc5vbt](../notes.d/NOTE-tmpc5vbt.md)). It is the
+evidence for the imperfect synchrony on which [THEORY-tmpzjlci](../theory.d/THEORY-tmpzjlci.md) places
 anticipation in ongoing coupling.

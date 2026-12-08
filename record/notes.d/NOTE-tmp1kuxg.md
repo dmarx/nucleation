@@ -242,9 +242,9 @@ p. 316), Krickel (2020, pp. 548, 554) and Ballard et al. (1995).
 
 This reading quotes or relies on the works below only as the work read
 reports them. Each now has an entry, so that the quotation can be traced
-(ADR-114, point 5); none of them was read for this note.
+([ADR-114](../decisions.d/ADR-114.md), point 5); none of them was read for this note.
 
-- **Woodward 2008**: LIT-tmpapyam, registered Deferred on 2026-12-08, unread.
-- **Woodward 2015**: LIT-tmpv404y, registered Deferred on 2026-12-08, unread.
-- **Krickel 2020**: LIT-tmpeg1pa, registered Deferred on 2026-12-08, unread.
-- **Ballard et al. 1995**: LIT-tmp8a6dg, registered Deferred on 2026-12-08, unread.
+- **Woodward 2008**: [LIT-tmpapyam](../literature.d/LIT-tmpapyam.md), registered Deferred on 2026-12-08, unread.
+- **Woodward 2015**: [LIT-tmpv404y](../literature.d/LIT-tmpv404y.md), registered Deferred on 2026-12-08, unread.
+- **Krickel 2020**: [LIT-tmpeg1pa](../literature.d/LIT-tmpeg1pa.md), registered Deferred on 2026-12-08, unread.
+- **Ballard et al. 1995**: [LIT-tmp8a6dg](../literature.d/LIT-tmp8a6dg.md), registered Deferred on 2026-12-08, unread.

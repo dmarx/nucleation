@@ -1,6 +1,6 @@
 ---
 status: Deferred
-status_note: 'Registered 2026-12-08 from NOTE-tmp8oih1 (the reading of Schönherr and Westra (2017), LIT-tmplxyuz); not read, because it is quoted at second hand in a reading and was not itself read. Open: the publisher''s version under CC BY at Frontiers, https://www.frontiersin.org/articles/10.3389/fpsyg.2010.00208/pdf, the published version at PubMed Central, https://pmc.ncbi.nlm.nih.gov/articles/PMC3153814/ (repository), and a submitted version at MPG.PuRe, http://hdl.handle.net/11858/00-001M-0000-0011-F3ED-B (repository), as OpenAlex lists them. No copy was sought beyond the identifier lookup.'
+status_note: 'Registered 2026-12-08 from [NOTE-tmp8oih1](../notes.d/NOTE-tmp8oih1.md) (the reading of Schönherr and Westra (2017), [LIT-tmplxyuz](LIT-tmplxyuz.md)); not read, because it is quoted at second hand in a reading and was not itself read. Open: the publisher''s version under CC BY at Frontiers, https://www.frontiersin.org/articles/10.3389/fpsyg.2010.00208/pdf, the published version at PubMed Central, https://pmc.ncbi.nlm.nih.gov/articles/PMC3153814/ (repository), and a submitted version at MPG.PuRe, http://hdl.handle.net/11858/00-001M-0000-0011-F3ED-B (repository), as OpenAlex lists them. No copy was sought beyond the identifier lookup.'
 title: 'The Virtual Co-Actor: The Social Simon Effect does not Rely on Online Feedback from the Other'
 version: 1
 history:
@@ -34,9 +34,9 @@ summary: >-
   11-12), part of their case that "simply knowing that another agent is
   acting nearby is enough to alter the way that we respond to our
   environment, even when no interaction—even in the minimal sense—is
-  taking place" (p. 12), as NOTE-tmp8oih1 reports it; unverified until
+  taking place" (p. 12), as [NOTE-tmp8oih1](../notes.d/NOTE-tmp8oih1.md) reports it; unverified until
   read. It is one of the findings behind the co-presence confound of
-  THEORY-tmptfjdu, that interactive-versus-observational contrasts
+  [THEORY-tmptfjdu](../theory.d/THEORY-tmptfjdu.md), that interactive-versus-observational contrasts
   confound interaction with social factors that need no interaction (C1).
 ---
 
@@ -46,7 +46,7 @@ Elize Vlainic, Roman Liepelt, Lorenza S. Colzato, Wolfgang Prinz and Bernhard Ho
 
 ## Key takeaways
 
-- Not read. What is known of it comes from what NOTE-tmp8oih1 reports.
+- Not read. What is known of it comes from what [NOTE-tmp8oih1](../notes.d/NOTE-tmp8oih1.md) reports.
 
 ## Standing in the record
 
@@ -55,7 +55,7 @@ social Simon effect of Sebanz et al. (2003) persists without perceptual
 feedback from the other participant (pp. 11-12), part of their case that
 "simply knowing that another agent is acting nearby is enough to alter the
 way that we respond to our environment, even when no interaction—even in the
-minimal sense—is taking place" (p. 12) (NOTE-tmp8oih1). It is one of the
-findings behind the co-presence confound of THEORY-tmptfjdu, that
+minimal sense—is taking place" (p. 12) ([NOTE-tmp8oih1](../notes.d/NOTE-tmp8oih1.md)). It is one of the
+findings behind the co-presence confound of [THEORY-tmptfjdu](../theory.d/THEORY-tmptfjdu.md), that
 interactive-versus-observational contrasts confound interaction with social
 factors that need no interaction (C1).

@@ -253,17 +253,17 @@ could tell the practice view from a dynamic mental-model view.
 
 This reading quotes or relies on the works below only as the work read
 reports them. Each now has an entry, so that the quotation can be traced
-(ADR-114, point 5); none of them was read for this note.
+([ADR-114](../decisions.d/ADR-114.md), point 5); none of them was read for this note.
 
-- **Frolov 2023a**: LIT-tmpo6iw0, registered Deferred on 2026-12-08, unread; the paper's reference list gives it as "Post-Northian institutional economics", Journal of Institutional Economics 19.
-- **Frolov 2024**: LIT-tmp1q601, registered Deferred on 2026-12-08, unread.
-- **Denzau & North 1994**: LIT-tmp362za, registered Deferred on 2026-12-08, unread.
-- **Beck 2024**: LIT-tmp1gc0g, registered Deferred on 2026-12-08, unread.
-- **Hindriks 2013**: LIT-tmpflyct, registered Deferred on 2026-12-08, unread.
-- **Hurley 1998**: LIT-tmpw0dir, registered Deferred on 2026-12-08, unread.
-- **Gode & Sunder 1993**: LIT-tmpvn1ig, registered Deferred on 2026-12-08, unread.
-- **Clark and Chalmers (the parity criteria)**: LIT-097, already held, Active.
-- **Hindriks & Guala 2015**: LIT-481, already held.
+- **Frolov 2023a**: [LIT-tmpo6iw0](../literature.d/LIT-tmpo6iw0.md), registered Deferred on 2026-12-08, unread; the paper's reference list gives it as "Post-Northian institutional economics", Journal of Institutional Economics 19.
+- **Frolov 2024**: [LIT-tmp1q601](../literature.d/LIT-tmp1q601.md), registered Deferred on 2026-12-08, unread.
+- **Denzau & North 1994**: [LIT-tmp362za](../literature.d/LIT-tmp362za.md), registered Deferred on 2026-12-08, unread.
+- **Beck 2024**: [LIT-tmp1gc0g](../literature.d/LIT-tmp1gc0g.md), registered Deferred on 2026-12-08, unread.
+- **Hindriks 2013**: [LIT-tmpflyct](../literature.d/LIT-tmpflyct.md), registered Deferred on 2026-12-08, unread.
+- **Hurley 1998**: [LIT-tmpw0dir](../literature.d/LIT-tmpw0dir.md), registered Deferred on 2026-12-08, unread.
+- **Gode & Sunder 1993**: [LIT-tmpvn1ig](../literature.d/LIT-tmpvn1ig.md), registered Deferred on 2026-12-08, unread.
+- **Clark and Chalmers (the parity criteria)**: [LIT-097](../literature.d/LIT-097.md), already held, Active.
+- **Hindriks & Guala 2015**: [LIT-481](../literature.d/LIT-481.md), already held.
 
 Not identified, so given no entry: Taylor; Bourdieu. The note names no
 work by title, and the registrar could not settle one from the reference list.

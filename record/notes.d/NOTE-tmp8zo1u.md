@@ -212,10 +212,10 @@ Filed as [THEORY-tmptao4j](../theory.d/THEORY-tmptao4j.md). Dated notes on each 
 
 This reading quotes or relies on the works below only as the work read
 reports them. Each now has an entry, so that the quotation can be traced
-(ADR-114, point 5); none of them was read for this note.
+([ADR-114](../decisions.d/ADR-114.md), point 5); none of them was read for this note.
 
-- **Gregg 2011**: LIT-tmp9pd3i, registered Deferred on 2026-12-08, unread.
-- **Boltanski & Chiapello 2005**: LIT-tmpxcwg7, registered Deferred on 2026-12-08, unread.
+- **Gregg 2011**: [LIT-tmp9pd3i](../literature.d/LIT-tmp9pd3i.md), registered Deferred on 2026-12-08, unread.
+- **Boltanski & Chiapello 2005**: [LIT-tmpxcwg7](../literature.d/LIT-tmpxcwg7.md), registered Deferred on 2026-12-08, unread.
 
 Not identified, so given no entry: Deleuze & Guattari. The note names no
 work by title, and the registrar could not settle one from the reference list.

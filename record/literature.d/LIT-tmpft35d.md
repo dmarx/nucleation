@@ -1,7 +1,7 @@
 ---
 status: Deferred
 status_note: >-
-    Registered 2026-12-08 from NOTE-tmpb5sww (second-hand quotation in a
+    Registered 2026-12-08 from [NOTE-tmpb5sww](../notes.d/NOTE-tmpb5sww.md) (second-hand quotation in a
     reading of the batch on the exchange "Susan Hurley Themes"); not read,
     because it is quoted at second hand in a reading and was not itself
     read. OpenAlex (W1580915421, the bilingual edition) lists no open
@@ -37,16 +37,16 @@ implementations: []
 summary: >-
   Ludwig Wittgenstein (1953). Philosophical Investigations. Translated by
   G. E. M. Anscombe. Basil Blackwell (Oxford); Macmillan (New York).
-  Quoted at second hand in NOTE-tmpb5sww (the reading of Rietveld and
+  Quoted at second hand in [NOTE-tmpb5sww](../notes.d/NOTE-tmpb5sww.md) (the reading of Rietveld and
   Kiverstein's "A Rich Landscape of Affordances", in Russian translation),
   filed 2026-12-08 in the batch reading the works of the exchange "Susan
-  Hurley Themes"; ADR-114 point 5 asks that a NOTE quoting another work
-  name its code. NOTE-tmpb5sww says the paper replaces Gibson's "way of
+  Hurley Themes"; [ADR-114](../decisions.d/ADR-114.md) point 5 asks that a NOTE quoting another work
+  name its code. [NOTE-tmpb5sww](../notes.d/NOTE-tmpb5sww.md) says the paper replaces Gibson's "way of
   life" with Wittgenstein's "form of life", and that it rests the norms of
   a practice on agreement "not in opinions but in form of life" (PI §241,
   quoted p. 182 of the translation). Unverified until read. Its form of
-  life is the unit of NOTE-tmpb5sww's paper, and agreement in form of life
-  is the footing of the norms THEORY-tmpl0jzg's account appeals to; the
+  life is the unit of [NOTE-tmpb5sww](../notes.d/NOTE-tmpb5sww.md)'s paper, and agreement in form of life
+  is the footing of the norms [THEORY-tmpl0jzg](../theory.d/THEORY-tmpl0jzg.md)'s account appeals to; the
   NOTE's limitations say it does not address contested practices.
 ---
 
@@ -62,10 +62,10 @@ Ludwig Wittgenstein (1953). Philosophical Investigations. Translated by G. E. M.
 
 Deferred, because it is quoted at second hand in a reading and was not
 itself read. Unread, it grounds nothing. Quoted at second hand in
-NOTE-tmpb5sww (the reading of Rietveld and Kiverstein's "A Rich Landscape
+[NOTE-tmpb5sww](../notes.d/NOTE-tmpb5sww.md) (the reading of Rietveld and Kiverstein's "A Rich Landscape
 of Affordances", in Russian translation), filed 2026-12-08 in the batch
-reading the works of the exchange "Susan Hurley Themes"; ADR-114 point 5
+reading the works of the exchange "Susan Hurley Themes"; [ADR-114](../decisions.d/ADR-114.md) point 5
 asks that a NOTE quoting another work name its code. Its form of life is
-the unit of NOTE-tmpb5sww's paper, and agreement in form of life is the
-footing of the norms THEORY-tmpl0jzg's account appeals to; the NOTE's
+the unit of [NOTE-tmpb5sww](../notes.d/NOTE-tmpb5sww.md)'s paper, and agreement in form of life is the
+footing of the norms [THEORY-tmpl0jzg](../theory.d/THEORY-tmpl0jzg.md)'s account appeals to; the NOTE's
 limitations say it does not address contested practices.

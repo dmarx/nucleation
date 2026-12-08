@@ -274,9 +274,9 @@ intentionality".
 
 This reading quotes or relies on the works below only as the work read
 reports them. Each now has an entry, so that the quotation can be traced
-(ADR-114, point 5); none of them was read for this note.
+([ADR-114](../decisions.d/ADR-114.md), point 5); none of them was read for this note.
 
-- **Gibson**: LIT-1065, already held, Unavailable.
-- **Wittgenstein, Philosophical Investigations**: LIT-tmpft35d, registered Deferred on 2026-12-08, unread.
-- **Chemero 2003**: LIT-tmphaaz1, registered Deferred on 2026-12-08, unread.
-- **Bruineberg & Rietveld 2014**: LIT-tmpv2ncc, registered Deferred on 2026-12-08, unread.
+- **Gibson**: [LIT-1065](../literature.d/LIT-1065.md), already held, Unavailable.
+- **Wittgenstein, Philosophical Investigations**: [LIT-tmpft35d](../literature.d/LIT-tmpft35d.md), registered Deferred on 2026-12-08, unread.
+- **Chemero 2003**: [LIT-tmphaaz1](../literature.d/LIT-tmphaaz1.md), registered Deferred on 2026-12-08, unread.
+- **Bruineberg & Rietveld 2014**: [LIT-tmpv2ncc](../literature.d/LIT-tmpv2ncc.md), registered Deferred on 2026-12-08, unread.

@@ -272,6 +272,6 @@ Filed from it: [THEORY-tmplre4u](../theory.d/THEORY-tmplre4u.md).
 
 This reading quotes or relies on the works below only as the work read
 reports them. Each now has an entry, so that the quotation can be traced
-(ADR-114, point 5); none of them was read for this note.
+([ADR-114](../decisions.d/ADR-114.md), point 5); none of them was read for this note.
 
-- **Ritchie 2020**: LIT-486, already held.
+- **Ritchie 2020**: [LIT-486](../literature.d/LIT-486.md), already held.

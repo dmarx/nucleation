@@ -1,7 +1,7 @@
 ---
 status: Deferred
 status_note: >-
-    Registered 2026-12-08 from NOTE-tmpucw31 (second-hand quotation in a
+    Registered 2026-12-08 from [NOTE-tmpucw31](../notes.d/NOTE-tmpucw31.md) (second-hand quotation in a
     reading of the batch on the exchange "Susan Hurley Themes"); not read,
     because it is quoted at second hand in a reading and was not itself
     read. Open: the publisher's version at Taylor & Francis (publisher, CC
@@ -39,16 +39,16 @@ implementations: []
 summary: >-
   Marc Slors (2019). Symbiotic cognition as an alternative for socially
   extended cognition. Philosophical Psychology 32(8), 1179-1203. Quoted at
-  second hand in NOTE-tmpucw31 (the reading of Gallagher and Petracca
+  second hand in [NOTE-tmpucw31](../notes.d/NOTE-tmpucw31.md) (the reading of Gallagher and Petracca
   2022, "Trust as the glue of cognitive institutions"), filed 2026-12-08
   in the batch reading the works of the exchange "Susan Hurley Themes";
-  ADR-114 point 5 asks that a NOTE quoting another work name its code.
-  NOTE-tmpucw31 quotes the paper's quotation of its concept of task
+  [ADR-114](../decisions.d/ADR-114.md) point 5 asks that a NOTE quoting another work name its code.
+  [NOTE-tmpucw31](../notes.d/NOTE-tmpucw31.md) quotes the paper's quotation of its concept of task
   dependency (p. 6 of the paper read): "the extent to which the
   intelligibility of a task depends on a larger whole of coordinated
   tasks". Unverified until read. Task dependency is one of the concepts by
-  which NOTE-tmpucw31's paper ties cognitive institutions to interaction,
-  on the way to THEORY-tmpb8wwy (reliance alone cannot sustain cognitive
+  which [NOTE-tmpucw31](../notes.d/NOTE-tmpucw31.md)'s paper ties cognitive institutions to interaction,
+  on the way to [THEORY-tmpb8wwy](../theory.d/THEORY-tmpb8wwy.md) (reliance alone cannot sustain cognitive
   institutions; relational trust is their glue).
 ---
 
@@ -64,10 +64,10 @@ Marc Slors (2019). Symbiotic cognition as an alternative for socially extended c
 
 Deferred, because it is quoted at second hand in a reading and was not
 itself read. Unread, it grounds nothing. Quoted at second hand in
-NOTE-tmpucw31 (the reading of Gallagher and Petracca 2022, "Trust as the
+[NOTE-tmpucw31](../notes.d/NOTE-tmpucw31.md) (the reading of Gallagher and Petracca 2022, "Trust as the
 glue of cognitive institutions"), filed 2026-12-08 in the batch reading
-the works of the exchange "Susan Hurley Themes"; ADR-114 point 5 asks that
+the works of the exchange "Susan Hurley Themes"; [ADR-114](../decisions.d/ADR-114.md) point 5 asks that
 a NOTE quoting another work name its code. Task dependency is one of the
-concepts by which NOTE-tmpucw31's paper ties cognitive institutions to
-interaction, on the way to THEORY-tmpb8wwy (reliance alone cannot sustain
+concepts by which [NOTE-tmpucw31](../notes.d/NOTE-tmpucw31.md)'s paper ties cognitive institutions to
+interaction, on the way to [THEORY-tmpb8wwy](../theory.d/THEORY-tmpb8wwy.md) (reliance alone cannot sustain
 cognitive institutions; relational trust is their glue).

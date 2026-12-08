@@ -1,6 +1,6 @@
 ---
 status: Deferred
-status_note: 'Registered 2026-12-08 from NOTE-tmp1kuxg (the reading of Gillett, Whyte, Hewitson and Kaplan (2022), LIT-tmpcqtu5); not read, because it is quoted at second hand in a reading and was not itself read. OpenAlex lists no open copy. No copy was sought beyond the identifier lookup.'
+status_note: 'Registered 2026-12-08 from [NOTE-tmp1kuxg](../notes.d/NOTE-tmp1kuxg.md) (the reading of Gillett, Whyte, Hewitson and Kaplan (2022), [LIT-tmpcqtu5](LIT-tmpcqtu5.md)); not read, because it is quoted at second hand in a reading and was not itself read. OpenAlex lists no open copy. No copy was sought beyond the identifier lookup.'
 title: 'Invariance, Modularity, and All That: Cartwright on Causation'
 version: 1
 history:
@@ -40,9 +40,9 @@ summary: >-
   quote its definition of a fat-handed intervention (p. 209): one
   affecting "not just X and other variables lying on the route from I to X
   to Y, but also other variables that are not on this route and that
-  affect Y", as NOTE-tmp1kuxg reports it; unverified until read. It
+  affect Y", as [NOTE-tmp1kuxg](../notes.d/NOTE-tmp1kuxg.md) reports it; unverified until read. It
   supplies the definition of the fat-handedness objection that
-  THEORY-tmp8c20u says top-down mutual manipulability experiments escape
+  [THEORY-tmp8c20u](../theory.d/THEORY-tmp8c20u.md) says top-down mutual manipulability experiments escape
   once recast as interventions on a phenomenon's input.
 ---
 
@@ -52,14 +52,14 @@ James Woodward (2008), in Stephan Hartmann, Carl Hoefer and Luc Bovens (eds), Na
 
 ## Key takeaways
 
-- Not read. What is known of it comes from what NOTE-tmp1kuxg reports.
+- Not read. What is known of it comes from what [NOTE-tmp1kuxg](../notes.d/NOTE-tmp1kuxg.md) reports.
 
 ## Standing in the record
 
 Deferred. Unread, it grounds nothing. Gillett et al. quote its definition of
 a fat-handed intervention (p. 209): one affecting "not just X and other
 variables lying on the route from I to X to Y, but also other variables that
-are not on this route and that affect Y" (NOTE-tmp1kuxg). It supplies the
-definition of the fat-handedness objection that THEORY-tmp8c20u says
+are not on this route and that affect Y" ([NOTE-tmp1kuxg](../notes.d/NOTE-tmp1kuxg.md)). It supplies the
+definition of the fat-handedness objection that [THEORY-tmp8c20u](../theory.d/THEORY-tmp8c20u.md) says
 top-down mutual manipulability experiments escape once recast as
 interventions on a phenomenon's input.

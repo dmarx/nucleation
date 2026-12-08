@@ -1,6 +1,6 @@
 ---
 status: Deferred
-status_note: 'Registered 2026-12-08 from NOTE-tmp8oih1 (the reading of Schönherr and Westra (2017), LIT-tmplxyuz); not read, because it is quoted at second hand in a reading and was not itself read. Open: the publisher''s version under CC BY at ScienceDirect, https://www.sciencedirect.com/science/article/pii/S1053811915005285, and a copy under CC BY in the University of Turin''s repository, http://hdl.handle.net/2318/1558650, as OpenAlex lists them; Crossref''s licence field was not read (Crossref refused this registrar''s later calls). No copy was sought beyond the identifier lookup.'
+status_note: 'Registered 2026-12-08 from [NOTE-tmp8oih1](../notes.d/NOTE-tmp8oih1.md) (the reading of Schönherr and Westra (2017), [LIT-tmplxyuz](LIT-tmplxyuz.md)); not read, because it is quoted at second hand in a reading and was not itself read. Open: the publisher''s version under CC BY at ScienceDirect, https://www.sciencedirect.com/science/article/pii/S1053811915005285, and a copy under CC BY in the University of Turin''s repository, http://hdl.handle.net/2318/1558650, as OpenAlex lists them; Crossref''s licence field was not read (Crossref refused this registrar''s later calls). No copy was sought beyond the identifier lookup.'
 title: 'When gaze opens the channel for communication: Integrative role of IFG and MPFC'
 version: 1
 history:
@@ -32,8 +32,8 @@ summary: >-
   and Westra report that with a live partner it was "the 'mere belief of
   being seen' (Cavallo et al. [2015], p. 67) that accounted for the
   distinct pattern of neural activation; actual interaction seemed
-  irrelevant" (p. 20), as NOTE-tmp8oih1 reports it; unverified until read.
-  It is the one within-study result behind THEORY-tmptfjdu's claim that
+  irrelevant" (p. 20), as [NOTE-tmp8oih1](../notes.d/NOTE-tmp8oih1.md) reports it; unverified until read.
+  It is the one within-study result behind [THEORY-tmptfjdu](../theory.d/THEORY-tmptfjdu.md)'s claim that
   represented interaction does as well as real interaction (C2).
 ---
 
@@ -43,13 +43,13 @@ Andrea Cavallo, Ovidiu Lungu, Cristina Becchio, Caterina Ansuini, Aldo Rustichin
 
 ## Key takeaways
 
-- Not read. What is known of it comes from what NOTE-tmp8oih1 reports.
+- Not read. What is known of it comes from what [NOTE-tmp8oih1](../notes.d/NOTE-tmp8oih1.md) reports.
 
 ## Standing in the record
 
 Deferred. Unread, it grounds nothing. Schönherr and Westra report that with
 a live partner it was "the 'mere belief of being seen' (Cavallo et al.
 [2015], p. 67) that accounted for the distinct pattern of neural activation;
-actual interaction seemed irrelevant" (p. 20) (NOTE-tmp8oih1). It is the one
-within-study result behind THEORY-tmptfjdu's claim that represented
+actual interaction seemed irrelevant" (p. 20) ([NOTE-tmp8oih1](../notes.d/NOTE-tmp8oih1.md)). It is the one
+within-study result behind [THEORY-tmptfjdu](../theory.d/THEORY-tmptfjdu.md)'s claim that represented
 interaction does as well as real interaction (C2).

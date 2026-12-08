@@ -1,7 +1,7 @@
 ---
 status: Deferred
 status_note: >-
-    Registered 2026-12-08 from NOTE-tmpucw31 (second-hand quotation in a
+    Registered 2026-12-08 from [NOTE-tmpucw31](../notes.d/NOTE-tmpucw31.md) (second-hand quotation in a
     reading of the batch on the exchange "Susan Hurley Themes"); not read,
     because it is quoted at second hand in a reading and was not itself
     read. Open: the submitted version in the St Andrews Research
@@ -35,18 +35,18 @@ keywords: ['trust', 'distrust', 'reliance', 'commitment']
 implementations: []
 summary: >-
   Katherine Hawley (2014). Trust, Distrust and Commitment. Noûs 48(1),
-  1-20; online 2012-10-25. Quoted at second hand in NOTE-tmpucw31 (the
+  1-20; online 2012-10-25. Quoted at second hand in [NOTE-tmpucw31](../notes.d/NOTE-tmpucw31.md) (the
   reading of Gallagher and Petracca 2022, "Trust as the glue of cognitive
   institutions"), filed 2026-12-08 in the batch reading the works of the
-  exchange "Susan Hurley Themes"; ADR-114 point 5 asks that a NOTE quoting
-  another work name its code. NOTE-tmpucw31 takes the paper's base from
+  exchange "Susan Hurley Themes"; [ADR-114](../decisions.d/ADR-114.md) point 5 asks that a NOTE quoting
+  another work name its code. [NOTE-tmpucw31](../notes.d/NOTE-tmpucw31.md) takes the paper's base from
   "Katherine Hawley's distinction between reliability and trust":
   "reliability applies to impersonal resources ... whereas trustworthiness
   applies to interpersonal relations where some form of assurance,
   responsibility or obligation is involved" (p. 8 of the paper read). The
   NOTE names Hawley without a year; its filer reported Hawley 2014 and
   2017. Unverified until read. Its distinction is the premise of
-  NOTE-tmpucw31's paper and of THEORY-tmpb8wwy (reliance alone cannot
+  [NOTE-tmpucw31](../notes.d/NOTE-tmpucw31.md)'s paper and of [THEORY-tmpb8wwy](../theory.d/THEORY-tmpb8wwy.md) (reliance alone cannot
   sustain cognitive institutions; relational trust is their glue).
 ---
 
@@ -62,9 +62,9 @@ Katherine Hawley (2014). Trust, Distrust and Commitment. Noûs 48(1), 1-20; onli
 
 Deferred, because it is quoted at second hand in a reading and was not
 itself read. Unread, it grounds nothing. Quoted at second hand in
-NOTE-tmpucw31 (the reading of Gallagher and Petracca 2022, "Trust as the
+[NOTE-tmpucw31](../notes.d/NOTE-tmpucw31.md) (the reading of Gallagher and Petracca 2022, "Trust as the
 glue of cognitive institutions"), filed 2026-12-08 in the batch reading
-the works of the exchange "Susan Hurley Themes"; ADR-114 point 5 asks that
+the works of the exchange "Susan Hurley Themes"; [ADR-114](../decisions.d/ADR-114.md) point 5 asks that
 a NOTE quoting another work name its code. Its distinction is the premise
-of NOTE-tmpucw31's paper and of THEORY-tmpb8wwy (reliance alone cannot
+of [NOTE-tmpucw31](../notes.d/NOTE-tmpucw31.md)'s paper and of [THEORY-tmpb8wwy](../theory.d/THEORY-tmpb8wwy.md) (reliance alone cannot
 sustain cognitive institutions; relational trust is their glue).

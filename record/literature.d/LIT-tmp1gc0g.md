@@ -1,7 +1,7 @@
 ---
 status: Deferred
 status_note: >-
-    Registered 2026-12-08 from NOTE-tmp98gmw (second-hand quotation in a
+    Registered 2026-12-08 from [NOTE-tmp98gmw](../notes.d/NOTE-tmp98gmw.md) (second-hand quotation in a
     reading of the batch on the exchange "Susan Hurley Themes"); not read,
     because it is quoted at second hand in a reading and was not itself
     read. Open: the publisher's version at Springer (publisher, CC BY),
@@ -41,14 +41,14 @@ implementations: []
 summary: >-
   Lukas Beck (2024). Why We Need to Talk About Preferences: Economic
   Experiments and the Where-Question. Erkenntnis 89(4), 1435-1455; online
-  2022-07-29. Quoted at second hand in NOTE-tmp98gmw (the reading of
+  2022-07-29. Quoted at second hand in [NOTE-tmp98gmw](../notes.d/NOTE-tmp98gmw.md) (the reading of
   Petracca and Gallagher 2025, "Norms are relational"), filed 2026-12-08
   in the batch reading the works of the exchange "Susan Hurley Themes";
-  ADR-114 point 5 asks that a NOTE quoting another work name its code.
-  NOTE-tmp98gmw names Beck 2024, with Hindriks 2013's location problem, as
+  [ADR-114](../decisions.d/ADR-114.md) point 5 asks that a NOTE quoting another work name its code.
+  [NOTE-tmp98gmw](../notes.d/NOTE-tmp98gmw.md) names Beck 2024, with Hindriks 2013's location problem, as
   the source of the paper's "where" question: where a norm is located in
   the ontology of cognitive institutions. Unverified until read. It poses
-  the "where" question NOTE-tmp98gmw's paper answers, and THEORY-tmpx84ix
+  the "where" question [NOTE-tmp98gmw](../notes.d/NOTE-tmp98gmw.md)'s paper answers, and [THEORY-tmpx84ix](../theory.d/THEORY-tmpx84ix.md)
   (norms lie in practices, not mental models) is that answer.
 ---
 
@@ -64,9 +64,9 @@ Lukas Beck (2024). Why We Need to Talk About Preferences: Economic Experiments a
 
 Deferred, because it is quoted at second hand in a reading and was not
 itself read. Unread, it grounds nothing. Quoted at second hand in
-NOTE-tmp98gmw (the reading of Petracca and Gallagher 2025, "Norms are
+[NOTE-tmp98gmw](../notes.d/NOTE-tmp98gmw.md) (the reading of Petracca and Gallagher 2025, "Norms are
 relational"), filed 2026-12-08 in the batch reading the works of the
-exchange "Susan Hurley Themes"; ADR-114 point 5 asks that a NOTE quoting
-another work name its code. It poses the "where" question NOTE-tmp98gmw's
-paper answers, and THEORY-tmpx84ix (norms lie in practices, not mental
+exchange "Susan Hurley Themes"; [ADR-114](../decisions.d/ADR-114.md) point 5 asks that a NOTE quoting
+another work name its code. It poses the "where" question [NOTE-tmp98gmw](../notes.d/NOTE-tmp98gmw.md)'s
+paper answers, and [THEORY-tmpx84ix](../theory.d/THEORY-tmpx84ix.md) (norms lie in practices, not mental
 models) is that answer.

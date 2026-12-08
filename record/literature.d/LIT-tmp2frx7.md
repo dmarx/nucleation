@@ -1,6 +1,6 @@
 ---
 status: Deferred
-status_note: 'Registered 2026-12-08 from NOTE-tmpnpw8t (the reading of Rust (2025), LIT-tmpli34g); not read, because it is quoted at second hand in a reading and was not itself read. Open: the published version at Europe PMC, https://europepmc.org/articles/PMC528498, and PubMed Central, https://pmc.ncbi.nlm.nih.gov/articles/PMC528498/ (repositories), as OpenAlex lists them. No copy was sought beyond the identifier lookup.'
+status_note: 'Registered 2026-12-08 from [NOTE-tmpnpw8t](../notes.d/NOTE-tmpnpw8t.md) (the reading of Rust (2025), [LIT-tmpli34g](LIT-tmpli34g.md)); not read, because it is quoted at second hand in a reading and was not itself read. Open: the published version at Europe PMC, https://europepmc.org/articles/PMC528498, and PubMed Central, https://pmc.ncbi.nlm.nih.gov/articles/PMC528498/ (repositories), as OpenAlex lists them. No copy was sought beyond the identifier lookup.'
 title: 'Enzyme Induction as an All-Or-None Phenomenon'
 version: 1
 history:
@@ -32,9 +32,9 @@ summary: >-
   work on inbred mice, as the biological evidence for retentive
   normativity, in which "the norms to which the agent is sensitive are a
   function of what it has done in the past under similar circumstances"
-  (pp. 41-43), as NOTE-tmpnpw8t reports it; unverified until read. It is
+  (pp. 41-43), as [NOTE-tmpnpw8t](../notes.d/NOTE-tmpnpw8t.md) reports it; unverified until read. It is
   the evidence for the retentive, precedent-set normativity
-  THEORY-tmpxw75q finds in groups; NOTE-tmpnpw8t records the biological
+  [THEORY-tmpxw75q](../theory.d/THEORY-tmpxw75q.md) finds in groups; [NOTE-tmpnpw8t](../notes.d/NOTE-tmpnpw8t.md) records the biological
   evidence as cited, not shown.
 ---
 
@@ -44,7 +44,7 @@ Aaron Novick and Milton Weiner (1957), Proceedings of the National Academy of Sc
 
 ## Key takeaways
 
-- Not read. What is known of it comes from what NOTE-tmpnpw8t reports.
+- Not read. What is known of it comes from what [NOTE-tmpnpw8t](../notes.d/NOTE-tmpnpw8t.md) reports.
 
 ## Standing in the record
 
@@ -52,6 +52,6 @@ Deferred. Unread, it grounds nothing. Rust cites its E. coli results, with
 work on inbred mice, as the biological evidence for retentive normativity,
 in which "the norms to which the agent is sensitive are a function of what
 it has done in the past under similar circumstances" (pp. 41-43)
-(NOTE-tmpnpw8t). It is the evidence for the retentive, precedent-set
-normativity THEORY-tmpxw75q finds in groups; NOTE-tmpnpw8t records the
+([NOTE-tmpnpw8t](../notes.d/NOTE-tmpnpw8t.md)). It is the evidence for the retentive, precedent-set
+normativity [THEORY-tmpxw75q](../theory.d/THEORY-tmpxw75q.md) finds in groups; [NOTE-tmpnpw8t](../notes.d/NOTE-tmpnpw8t.md) records the
 biological evidence as cited, not shown.

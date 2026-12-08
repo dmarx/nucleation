@@ -1,7 +1,7 @@
 ---
 status: Deferred
 status_note: >-
-    Registered 2026-12-08 from NOTE-tmp98gmw (second-hand quotation in a
+    Registered 2026-12-08 from [NOTE-tmp98gmw](../notes.d/NOTE-tmp98gmw.md) (second-hand quotation in a
     reading of the batch on the exchange "Susan Hurley Themes"); not read,
     because it is quoted at second hand in a reading and was not itself
     read. OpenAlex (W2018567859) lists no open copy.
@@ -34,16 +34,16 @@ summary: >-
   Dhananjay K. Gode and Shyam Sunder (1993). Allocative Efficiency of
   Markets with Zero-Intelligence Traders: Market as a Partial Substitute
   for Individual Rationality. Journal of Political Economy 101(1),
-  119-137. Quoted at second hand in NOTE-tmp98gmw (the reading of Petracca
+  119-137. Quoted at second hand in [NOTE-tmp98gmw](../notes.d/NOTE-tmp98gmw.md) (the reading of Petracca
   and Gallagher 2025, "Norms are relational"), filed 2026-12-08 in the
-  batch reading the works of the exchange "Susan Hurley Themes"; ADR-114
+  batch reading the works of the exchange "Susan Hurley Themes"; [ADR-114](../decisions.d/ADR-114.md)
   point 5 asks that a NOTE quoting another work name its code.
-  NOTE-tmp98gmw reports that Petracca and Gallagher take its
+  [NOTE-tmp98gmw](../notes.d/NOTE-tmp98gmw.md) reports that Petracca and Gallagher take its
   zero-intelligence traders to "experience market rules as behavioural
   constraints to their action, not as pieces of content" (pp. 12-13), and
   that the authors grant Gode and Sunder alone cannot carry their view (p.
-  13). Unverified until read. It is the market case NOTE-tmp98gmw's paper
-  uses for rules as practices, part of the support for THEORY-tmpx84ix
+  13). Unverified until read. It is the market case [NOTE-tmp98gmw](../notes.d/NOTE-tmp98gmw.md)'s paper
+  uses for rules as practices, part of the support for [THEORY-tmpx84ix](../theory.d/THEORY-tmpx84ix.md)
   (norms lie in practices, not mental models); the NOTE's limitations turn
   on how far it carries.
 ---
@@ -60,10 +60,10 @@ Dhananjay K. Gode and Shyam Sunder (1993). Allocative Efficiency of Markets with
 
 Deferred, because it is quoted at second hand in a reading and was not
 itself read. Unread, it grounds nothing. Quoted at second hand in
-NOTE-tmp98gmw (the reading of Petracca and Gallagher 2025, "Norms are
+[NOTE-tmp98gmw](../notes.d/NOTE-tmp98gmw.md) (the reading of Petracca and Gallagher 2025, "Norms are
 relational"), filed 2026-12-08 in the batch reading the works of the
-exchange "Susan Hurley Themes"; ADR-114 point 5 asks that a NOTE quoting
-another work name its code. It is the market case NOTE-tmp98gmw's paper
-uses for rules as practices, part of the support for THEORY-tmpx84ix
+exchange "Susan Hurley Themes"; [ADR-114](../decisions.d/ADR-114.md) point 5 asks that a NOTE quoting
+another work name its code. It is the market case [NOTE-tmp98gmw](../notes.d/NOTE-tmp98gmw.md)'s paper
+uses for rules as practices, part of the support for [THEORY-tmpx84ix](../theory.d/THEORY-tmpx84ix.md)
 (norms lie in practices, not mental models); the NOTE's limitations turn
 on how far it carries.

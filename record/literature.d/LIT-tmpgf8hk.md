@@ -1,6 +1,6 @@
 ---
 status: Deferred
-status_note: 'Registered 2026-12-08 from NOTE-tmp8oih1 (the reading of Schönherr and Westra (2017), LIT-tmplxyuz); not read, because it is quoted at second hand in a reading and was not itself read. OpenAlex lists no open copy. No copy was sought beyond the identifier lookup.'
+status_note: 'Registered 2026-12-08 from [NOTE-tmp8oih1](../notes.d/NOTE-tmp8oih1.md) (the reading of Schönherr and Westra (2017), [LIT-tmplxyuz](LIT-tmplxyuz.md)); not read, because it is quoted at second hand in a reading and was not itself read. OpenAlex lists no open copy. No copy was sought beyond the identifier lookup.'
 title: 'On the role of social interaction in social cognition: a mechanistic alternative to enactivism'
 version: 1
 history:
@@ -32,9 +32,9 @@ summary: >-
   11(4), 467-486. Schönherr and Westra cite it with Carruthers (2015) for
   the charge that the claim that interaction constitutes social cognition
   "amounts to a confusion of constitution and causation" (p. 6), and on
-  that ground keep constitution out of their definition, as NOTE-tmp8oih1
+  that ground keep constitution out of their definition, as [NOTE-tmp8oih1](../notes.d/NOTE-tmp8oih1.md)
   reports it; unverified until read. It is a source of the
-  constitution-causation charge THEORY-tmptfjdu brackets; NOTE-tmp8oih1
+  constitution-causation charge [THEORY-tmptfjdu](../theory.d/THEORY-tmptfjdu.md) brackets; [NOTE-tmp8oih1](../notes.d/NOTE-tmp8oih1.md)
   notes the charge is cited, not argued.
 ---
 
@@ -44,7 +44,7 @@ Mitchell Herschbach (2012), Phenomenology and the Cognitive Sciences 11(4), 467-
 
 ## Key takeaways
 
-- Not read. What is known of it comes from what NOTE-tmp8oih1 reports.
+- Not read. What is known of it comes from what [NOTE-tmp8oih1](../notes.d/NOTE-tmp8oih1.md) reports.
 
 ## Standing in the record
 
@@ -52,6 +52,6 @@ Deferred. Unread, it grounds nothing. Schönherr and Westra cite it with
 Carruthers (2015) for the charge that the claim that interaction constitutes
 social cognition "amounts to a confusion of constitution and causation" (p.
 6), and on that ground keep constitution out of their definition
-(NOTE-tmp8oih1). It is a source of the constitution-causation charge
-THEORY-tmptfjdu brackets; NOTE-tmp8oih1 notes the charge is cited, not
+([NOTE-tmp8oih1](../notes.d/NOTE-tmp8oih1.md)). It is a source of the constitution-causation charge
+[THEORY-tmptfjdu](../theory.d/THEORY-tmptfjdu.md) brackets; [NOTE-tmp8oih1](../notes.d/NOTE-tmp8oih1.md) notes the charge is cited, not
 argued.

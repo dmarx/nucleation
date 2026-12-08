@@ -164,8 +164,8 @@ which the paper does not separate.
 
 This reading quotes or relies on the works below only as the work read
 reports them. Each now has an entry, so that the quotation can be traced
-(ADR-114, point 5); none of them was read for this note.
+([ADR-114](../decisions.d/ADR-114.md), point 5); none of them was read for this note.
 
-- **Sani et al. 2007**: LIT-tmp7529g, registered Deferred on 2026-12-08, unread.
-- **Castano et al. 2002**: LIT-1719, already held, Active.
-- **Sani & Reicher 2000**: LIT-tmp03k8l, already held.
+- **Sani et al. 2007**: [LIT-tmp7529g](../literature.d/LIT-tmp7529g.md), registered Deferred on 2026-12-08, unread.
+- **Castano et al. 2002**: [LIT-1719](../literature.d/LIT-1719.md), already held, Active.
+- **Sani & Reicher 2000**: [LIT-tmp03k8l](../literature.d/LIT-tmp03k8l.md), already held.

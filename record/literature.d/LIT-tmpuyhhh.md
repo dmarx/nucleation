@@ -1,6 +1,6 @@
 ---
 status: Deferred
-status_note: 'Registered 2026-12-08 from NOTE-tmp2he7n (the reading of Lewis-Martin''s thesis, chapter 1 (2023), LIT-tmpggw76) and NOTE-tmpnpw8t (the reading of Rust (2025), LIT-tmpli34g); not read, because it is quoted at second hand in a reading and was not itself read. OpenAlex lists no open copy. No copy was sought beyond the identifier lookup.'
+status_note: 'Registered 2026-12-08 from [NOTE-tmp2he7n](../notes.d/NOTE-tmp2he7n.md) (the reading of Lewis-Martin''s thesis, chapter 1 (2023), [LIT-tmpggw76](LIT-tmpggw76.md)) and [NOTE-tmpnpw8t](../notes.d/NOTE-tmpnpw8t.md) (the reading of Rust (2025), [LIT-tmpli34g](LIT-tmpli34g.md)); not read, because it is quoted at second hand in a reading and was not itself read. OpenAlex lists no open copy. No copy was sought beyond the identifier lookup.'
 title: 'Sensorimotor Life: An Enactive Proposal'
 version: 1
 history:
@@ -34,11 +34,11 @@ summary: >-
   Oxford University Press. Lewis-Martin cites it with Di Paolo and
   Thompson (2014) for the autonomy account; Rust takes from it operational
   closure as a self-producing network of processes, weaker than
-  autopoiesis because it needs no membrane (fn 5), as NOTE-tmp2he7n and
-  NOTE-tmpnpw8t report it; unverified until read. It is a source of the
-  operational closure THEORY-tmpkg428 applies to groups, and of the
-  closure THEORY-tmpxw75q reads off robustness to membership change. Not
-  Linguistic Bodies (2018), LIT-tmptsoaq.
+  autopoiesis because it needs no membrane (fn 5), as [NOTE-tmp2he7n](../notes.d/NOTE-tmp2he7n.md) and
+  [NOTE-tmpnpw8t](../notes.d/NOTE-tmpnpw8t.md) report it; unverified until read. It is a source of the
+  operational closure [THEORY-tmpkg428](../theory.d/THEORY-tmpkg428.md) applies to groups, and of the
+  closure [THEORY-tmpxw75q](../theory.d/THEORY-tmpxw75q.md) reads off robustness to membership change. Not
+  Linguistic Bodies (2018), [LIT-tmptsoaq](LIT-tmptsoaq.md).
 ---
 
 # LIT-tmpuyhhh: Sensorimotor Life: An Enactive Proposal
@@ -47,14 +47,14 @@ Ezequiel A. Di Paolo, Thomas Buhrmann and Xabier E. Barandiaran (2017), Oxford U
 
 ## Key takeaways
 
-- Not read. What is known of it comes from what NOTE-tmp2he7n and NOTE-tmpnpw8t report.
+- Not read. What is known of it comes from what [NOTE-tmp2he7n](../notes.d/NOTE-tmp2he7n.md) and [NOTE-tmpnpw8t](../notes.d/NOTE-tmpnpw8t.md) report.
 
 ## Standing in the record
 
 Deferred. Unread, it grounds nothing. Lewis-Martin cites it with Di Paolo
 and Thompson (2014) for the autonomy account; Rust takes from it operational
 closure as a self-producing network of processes, weaker than autopoiesis
-because it needs no membrane (fn 5) (NOTE-tmp2he7n, NOTE-tmpnpw8t). It is a
-source of the operational closure THEORY-tmpkg428 applies to groups, and of
-the closure THEORY-tmpxw75q reads off robustness to membership change. Not
-Linguistic Bodies (2018), LIT-tmptsoaq.
+because it needs no membrane (fn 5) ([NOTE-tmp2he7n](../notes.d/NOTE-tmp2he7n.md), [NOTE-tmpnpw8t](../notes.d/NOTE-tmpnpw8t.md)). It is a
+source of the operational closure [THEORY-tmpkg428](../theory.d/THEORY-tmpkg428.md) applies to groups, and of
+the closure [THEORY-tmpxw75q](../theory.d/THEORY-tmpxw75q.md) reads off robustness to membership change. Not
+Linguistic Bodies (2018), [LIT-tmptsoaq](LIT-tmptsoaq.md).

@@ -213,10 +213,10 @@ sense.
 
 This reading quotes or relies on the works below only as the work read
 reports them. Each now has an entry, so that the quotation can be traced
-(ADR-114, point 5); none of them was read for this note.
+([ADR-114](../decisions.d/ADR-114.md), point 5); none of them was read for this note.
 
-- **Novick and Weiner 1957**: LIT-tmp2frx7, registered Deferred on 2026-12-08, unread.
-- **Di Paolo, Buhrmann and Barandiaran 2017**: LIT-tmpuyhhh, registered Deferred on 2026-12-08, unread.
-- **Dworkin 1986**: LIT-3240, already held, Deferred.
-- **List and Pettit 2011**: LIT-391, already held.
-- **Bratman 2022**: LIT-3386, already held.
+- **Novick and Weiner 1957**: [LIT-tmp2frx7](../literature.d/LIT-tmp2frx7.md), registered Deferred on 2026-12-08, unread.
+- **Di Paolo, Buhrmann and Barandiaran 2017**: [LIT-tmpuyhhh](../literature.d/LIT-tmpuyhhh.md), registered Deferred on 2026-12-08, unread.
+- **Dworkin 1986**: [LIT-3240](../literature.d/LIT-3240.md), already held, Deferred.
+- **List and Pettit 2011**: [LIT-391](../literature.d/LIT-391.md), already held.
+- **Bratman 2022**: [LIT-3386](../literature.d/LIT-3386.md), already held.

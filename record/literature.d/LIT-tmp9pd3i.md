@@ -1,7 +1,7 @@
 ---
 status: Deferred
 status_note: >-
-    Registered 2026-12-08 from NOTE-tmp8zo1u, NOTE-tmp5rsca (second-hand
+    Registered 2026-12-08 from [NOTE-tmp8zo1u](../notes.d/NOTE-tmp8zo1u.md), [NOTE-tmp5rsca](../notes.d/NOTE-tmp5rsca.md) (second-hand
     quotation in a reading of the batch on the exchange "Susan Hurley
     Themes"); not read, because it is quoted at second hand in a reading
     and was not itself read. OpenAlex (W649462023) lists no open copy.
@@ -35,20 +35,20 @@ keywords: ['presence bleed', 'knowledge work', 'affective labour', 'online techn
 implementations: []
 summary: >-
   Melissa Gregg (2011). Work's Intimacy. Polity Press. Quoted at second
-  hand in NOTE-tmp8zo1u (the reading of Slaby, Mühlhoff and Wüschner,
-  "Affective Arrangements") and NOTE-tmp5rsca (the reading of Slaby 2016,
+  hand in [NOTE-tmp8zo1u](../notes.d/NOTE-tmp8zo1u.md) (the reading of Slaby, Mühlhoff and Wüschner,
+  "Affective Arrangements") and [NOTE-tmp5rsca](../notes.d/NOTE-tmp5rsca.md) (the reading of Slaby 2016,
   "Mind Invasion"), filed 2026-12-08 in the batch reading the works of the
-  exchange "Susan Hurley Themes"; ADR-114 point 5 asks that a NOTE quoting
-  another work name its code. NOTE-tmp8zo1u quotes, "after Gregg (2011)",
+  exchange "Susan Hurley Themes"; [ADR-114](../decisions.d/ADR-114.md) point 5 asks that a NOTE quoting
+  another work name its code. [NOTE-tmp8zo1u](../notes.d/NOTE-tmp8zo1u.md) quotes, "after Gregg (2011)",
   that teamwork settings "both generate, stabilize, and exploit affective
   relations" and says the premise that teamwork engages workers as full
   persons is taken from Gregg and from Boltanski and Chiapello, not shown.
-  NOTE-tmp5rsca says Slaby's workplace case is a sketch built on Gregg
+  [NOTE-tmp5rsca](../notes.d/NOTE-tmp5rsca.md) says Slaby's workplace case is a sketch built on Gregg
   2011, Berardi 2009 and Boltanski and Chiapello 2005, takes Gregg's
   "presence bleed" as a concept, and assumes this case work is sound
   evidence, untested. Unverified until read. It is the case work
-  NOTE-tmp8zo1u's THEORY-tmptao4j (affect is patterned in local
-  arrangements) and NOTE-tmp5rsca's THEORY-tmp3zlnh (affect-intensive
+  [NOTE-tmp8zo1u](../notes.d/NOTE-tmp8zo1u.md)'s [THEORY-tmptao4j](../theory.d/THEORY-tmptao4j.md) (affect is patterned in local
+  arrangements) and [NOTE-tmp5rsca](../notes.d/NOTE-tmp5rsca.md)'s [THEORY-tmp3zlnh](../theory.d/THEORY-tmp3zlnh.md) (affect-intensive
   social domains invade rather than extend their members' minds) take
   their workplace example from; both NOTEs mark it as unshown in the
   papers read.
@@ -66,12 +66,12 @@ Melissa Gregg (2011). Work's Intimacy. Polity Press.
 
 Deferred, because it is quoted at second hand in a reading and was not
 itself read. Unread, it grounds nothing. Quoted at second hand in
-NOTE-tmp8zo1u (the reading of Slaby, Mühlhoff and Wüschner, "Affective
-Arrangements") and NOTE-tmp5rsca (the reading of Slaby 2016, "Mind
+[NOTE-tmp8zo1u](../notes.d/NOTE-tmp8zo1u.md) (the reading of Slaby, Mühlhoff and Wüschner, "Affective
+Arrangements") and [NOTE-tmp5rsca](../notes.d/NOTE-tmp5rsca.md) (the reading of Slaby 2016, "Mind
 Invasion"), filed 2026-12-08 in the batch reading the works of the
-exchange "Susan Hurley Themes"; ADR-114 point 5 asks that a NOTE quoting
-another work name its code. It is the case work NOTE-tmp8zo1u's
-THEORY-tmptao4j (affect is patterned in local arrangements) and
-NOTE-tmp5rsca's THEORY-tmp3zlnh (affect-intensive social domains invade
+exchange "Susan Hurley Themes"; [ADR-114](../decisions.d/ADR-114.md) point 5 asks that a NOTE quoting
+another work name its code. It is the case work [NOTE-tmp8zo1u](../notes.d/NOTE-tmp8zo1u.md)'s
+[THEORY-tmptao4j](../theory.d/THEORY-tmptao4j.md) (affect is patterned in local arrangements) and
+[NOTE-tmp5rsca](../notes.d/NOTE-tmp5rsca.md)'s [THEORY-tmp3zlnh](../theory.d/THEORY-tmp3zlnh.md) (affect-intensive social domains invade
 rather than extend their members' minds) take their workplace example
 from; both NOTEs mark it as unshown in the papers read.

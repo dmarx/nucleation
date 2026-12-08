@@ -1,6 +1,6 @@
 ---
 status: Deferred
-status_note: 'Registered 2026-12-08 from NOTE-tmp8oih1 (the reading of Schönherr and Westra (2017), LIT-tmplxyuz); not read, because it is quoted at second hand in a reading and was not itself read. OpenAlex lists no open copy. No copy was sought beyond the identifier lookup.'
+status_note: 'Registered 2026-12-08 from [NOTE-tmp8oih1](../notes.d/NOTE-tmp8oih1.md) (the reading of Schönherr and Westra (2017), [LIT-tmplxyuz](LIT-tmplxyuz.md)); not read, because it is quoted at second hand in a reading and was not itself read. OpenAlex lists no open copy. No copy was sought beyond the identifier lookup.'
 title: 'When do humans spontaneously adopt another''s visuospatial perspective?'
 version: 1
 history:
@@ -36,9 +36,9 @@ summary: >-
   when the other is co-present but inactive, or busy with a task the
   subject does not know (pp. 11-12), part of their case that "simply
   knowing that another agent is acting nearby is enough to alter the way
-  that we respond to our environment" (p. 12), as NOTE-tmp8oih1 reports
+  that we respond to our environment" (p. 12), as [NOTE-tmp8oih1](../notes.d/NOTE-tmp8oih1.md) reports
   it; unverified until read. It is one of the findings behind the
-  co-presence confound of THEORY-tmptfjdu (C1). Whether this
+  co-presence confound of [THEORY-tmptfjdu](../theory.d/THEORY-tmptfjdu.md) (C1). Whether this
   perspective-taking study bears out the point exactly as reported is
   unchecked until read.
 ---
@@ -49,7 +49,7 @@ Martin Freundlieb, Ágnes M. Kovács and Natalie Sebanz (2016), Journal of Exper
 
 ## Key takeaways
 
-- Not read. What is known of it comes from what NOTE-tmp8oih1 reports.
+- Not read. What is known of it comes from what [NOTE-tmp8oih1](../notes.d/NOTE-tmp8oih1.md) reports.
 
 ## Standing in the record
 
@@ -57,7 +57,7 @@ Deferred. Unread, it grounds nothing. Schönherr and Westra report that the
 effect of a co-actor fades when the other is co-present but inactive, or
 busy with a task the subject does not know (pp. 11-12), part of their case
 that "simply knowing that another agent is acting nearby is enough to alter
-the way that we respond to our environment" (p. 12) (NOTE-tmp8oih1). It is
-one of the findings behind the co-presence confound of THEORY-tmptfjdu (C1).
+the way that we respond to our environment" (p. 12) ([NOTE-tmp8oih1](../notes.d/NOTE-tmp8oih1.md)). It is
+one of the findings behind the co-presence confound of [THEORY-tmptfjdu](../theory.d/THEORY-tmptfjdu.md) (C1).
 Whether this perspective-taking study bears out the point exactly as
 reported is unchecked until read.

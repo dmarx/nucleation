@@ -1,6 +1,6 @@
 ---
 status: Deferred
-status_note: 'Registered 2026-12-08 from NOTE-tmp2he7n (the reading of Lewis-Martin''s thesis, chapter 1 (2023), LIT-tmpggw76); not read, because it is quoted at second hand in a reading and was not itself read. Open: a preprint of the same title by the same authors at MindRxiv (OSF Preprints; repository, submitted version, public domain as Crossref and OpenAlex give its licence), DOI 10.31231/osf.io/3vraf, https://osf.io/3vraf, posted 2017-11-06; whether it matches the published text was not checked. No copy was sought beyond the identifier lookup.'
+status_note: 'Registered 2026-12-08 from [NOTE-tmp2he7n](../notes.d/NOTE-tmp2he7n.md) (the reading of Lewis-Martin''s thesis, chapter 1 (2023), [LIT-tmpggw76](LIT-tmpggw76.md)); not read, because it is quoted at second hand in a reading and was not itself read. Open: a preprint of the same title by the same authors at MindRxiv (OSF Preprints; repository, submitted version, public domain as Crossref and OpenAlex give its licence), DOI 10.31231/osf.io/3vraf, https://osf.io/3vraf, posted 2017-11-06; whether it matches the published text was not checked. No copy was sought beyond the identifier lookup.'
 title: 'The Enactive Approach'
 version: 1
 history:
@@ -39,10 +39,10 @@ summary: >-
   the enabling relations established by the operationally closed network,
   a process belonging to the network will stop or run down" (p. 46), and
   takes it with Di Paolo et al. (2017) as the source of the autonomy
-  condition, as NOTE-tmp2he7n reports it; unverified until read. It
-  supplies the precariousness condition of THEORY-tmpkg428, which the
+  condition, as [NOTE-tmp2he7n](../notes.d/NOTE-tmp2he7n.md) reports it; unverified until read. It
+  supplies the precariousness condition of [THEORY-tmpkg428](../theory.d/THEORY-tmpkg428.md), which the
   chapter calls secondary (p. 46) and then uses against the dyad (p. 56).
-  Distinct from Barandiaran, Di Paolo and Rohde (2009), LIT-566.
+  Distinct from Barandiaran, Di Paolo and Rohde (2009), [LIT-566](LIT-566.md).
 ---
 
 # LIT-tmpcp93z: The Enactive Approach
@@ -51,7 +51,7 @@ Ezequiel Di Paolo and Evan Thompson (2014), in Lawrence Shapiro (ed.), The Routl
 
 ## Key takeaways
 
-- Not read. What is known of it comes from what NOTE-tmp2he7n reports.
+- Not read. What is known of it comes from what [NOTE-tmp2he7n](../notes.d/NOTE-tmp2he7n.md) reports.
 
 ## Standing in the record
 
@@ -59,7 +59,7 @@ Deferred. Unread, it grounds nothing. Lewis-Martin quotes its definition of
 precariousness: "in the absence of the enabling relations established by the
 operationally closed network, a process belonging to the network will stop
 or run down" (p. 46), and takes it with Di Paolo et al. (2017) as the source
-of the autonomy condition (NOTE-tmp2he7n). It supplies the precariousness
-condition of THEORY-tmpkg428, which the chapter calls secondary (p. 46) and
+of the autonomy condition ([NOTE-tmp2he7n](../notes.d/NOTE-tmp2he7n.md)). It supplies the precariousness
+condition of [THEORY-tmpkg428](../theory.d/THEORY-tmpkg428.md), which the chapter calls secondary (p. 46) and
 then uses against the dyad (p. 56). Distinct from Barandiaran, Di Paolo and
-Rohde (2009), LIT-566.
+Rohde (2009), [LIT-566](LIT-566.md).

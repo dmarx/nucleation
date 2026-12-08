@@ -1,6 +1,6 @@
 ---
 status: Deferred
-status_note: 'Registered 2026-12-08 from NOTE-tmpc5vbt (the reading of Jurgens and Kirchhoff (2019), LIT-tmp7t5yh); not read, because it is quoted at second hand in a reading and was not itself read. Open: the author''s submitted version at the University of Hertfordshire Research Archive (repository), https://uhra.herts.ac.uk/id/eprint/2194/1/900134.pdf, as OpenAlex lists it. No copy was sought beyond the identifier lookup.'
+status_note: 'Registered 2026-12-08 from [NOTE-tmpc5vbt](../notes.d/NOTE-tmpc5vbt.md) (the reading of Jurgens and Kirchhoff (2019), [LIT-tmp7t5yh](LIT-tmp7t5yh.md)); not read, because it is quoted at second hand in a reading and was not itself read. Open: the author''s submitted version at the University of Hertfordshire Research Archive (repository), https://uhra.herts.ac.uk/id/eprint/2194/1/900134.pdf, as OpenAlex lists it. No copy was sought beyond the identifier lookup.'
 title: 'Knowing What? Radical Versus Conservative Enactivism'
 version: 1
 history:
@@ -30,9 +30,9 @@ summary: >-
   Daniel D. Hutto (2005), Phenomenology and the Cognitive Sciences 4(4),
   389-405. Jurgens and Kirchhoff quote it against Carruthers on
   anticipation (p. 14), in place of showing how sensorimotor dependencies
-  handle context sensitivity, as NOTE-tmpc5vbt reports it; unverified
-  until read. It carries THEORY-tmpzjlci's reply to the anticipation
-  objection (C5, rated weak in NOTE-tmpc5vbt).
+  handle context sensitivity, as [NOTE-tmpc5vbt](../notes.d/NOTE-tmpc5vbt.md) reports it; unverified
+  until read. It carries [THEORY-tmpzjlci](../theory.d/THEORY-tmpzjlci.md)'s reply to the anticipation
+  objection (C5, rated weak in [NOTE-tmpc5vbt](../notes.d/NOTE-tmpc5vbt.md)).
 ---
 
 # LIT-tmpphab4: Knowing What? Radical Versus Conservative Enactivism
@@ -41,12 +41,12 @@ Daniel D. Hutto (2005), Phenomenology and the Cognitive Sciences 4(4), 389-405.
 
 ## Key takeaways
 
-- Not read. What is known of it comes from what NOTE-tmpc5vbt reports.
+- Not read. What is known of it comes from what [NOTE-tmpc5vbt](../notes.d/NOTE-tmpc5vbt.md) reports.
 
 ## Standing in the record
 
 Deferred. Unread, it grounds nothing. Jurgens and Kirchhoff quote it against
 Carruthers on anticipation (p. 14), in place of showing how sensorimotor
-dependencies handle context sensitivity (NOTE-tmpc5vbt). It carries
-THEORY-tmpzjlci's reply to the anticipation objection (C5, rated weak in
-NOTE-tmpc5vbt).
+dependencies handle context sensitivity ([NOTE-tmpc5vbt](../notes.d/NOTE-tmpc5vbt.md)). It carries
+[THEORY-tmpzjlci](../theory.d/THEORY-tmpzjlci.md)'s reply to the anticipation objection (C5, rated weak in
+[NOTE-tmpc5vbt](../notes.d/NOTE-tmpc5vbt.md)).

@@ -1,6 +1,6 @@
 ---
 status: Deferred
-status_note: 'Registered 2026-12-08 from NOTE-tmpc5vbt (the reading of Jurgens and Kirchhoff (2019), LIT-tmp7t5yh); not read, because it is quoted at second hand in a reading and was not itself read. OpenAlex lists no open copy. No copy was sought beyond the identifier lookup.'
+status_note: 'Registered 2026-12-08 from [NOTE-tmpc5vbt](../notes.d/NOTE-tmpc5vbt.md) (the reading of Jurgens and Kirchhoff (2019), [LIT-tmp7t5yh](LIT-tmp7t5yh.md)); not read, because it is quoted at second hand in a reading and was not itself read. OpenAlex lists no open copy. No copy was sought beyond the identifier lookup.'
 title: 'The Infant''s Response to Entrapment between Contradictory Messages in Face-to-Face Interaction'
 version: 1
 history:
@@ -34,8 +34,8 @@ summary: >-
   17(1), 1-13. Jurgens and Kirchhoff use its still-face experiment as a
   lesion of the coupling relation: "any attempt to lesion or destroy the
   coupling relation effectively disrupts or terminates the anticipatory
-  process" (p. 14), as NOTE-tmpc5vbt reports it; unverified until read. It
-  is the one test THEORY-tmpzjlci cites, which NOTE-tmpc5vbt reads as a
+  process" (p. 14), as [NOTE-tmpc5vbt](../notes.d/NOTE-tmpc5vbt.md) reports it; unverified until read. It
+  is the one test [THEORY-tmpzjlci](../theory.d/THEORY-tmpzjlci.md) cites, which [NOTE-tmpc5vbt](../notes.d/NOTE-tmpc5vbt.md) reads as a
   causal intervention that does not tell constitution from production.
 ---
 
@@ -45,13 +45,13 @@ Edward Tronick, Heidelise Als, Lauren Adamson, Susan Wise and T. Berry Brazelton
 
 ## Key takeaways
 
-- Not read. What is known of it comes from what NOTE-tmpc5vbt reports.
+- Not read. What is known of it comes from what [NOTE-tmpc5vbt](../notes.d/NOTE-tmpc5vbt.md) reports.
 
 ## Standing in the record
 
 Deferred. Unread, it grounds nothing. Jurgens and Kirchhoff use its
 still-face experiment as a lesion of the coupling relation: "any attempt to
 lesion or destroy the coupling relation effectively disrupts or terminates
-the anticipatory process" (p. 14) (NOTE-tmpc5vbt). It is the one test
-THEORY-tmpzjlci cites, which NOTE-tmpc5vbt reads as a causal intervention
+the anticipatory process" (p. 14) ([NOTE-tmpc5vbt](../notes.d/NOTE-tmpc5vbt.md)). It is the one test
+[THEORY-tmpzjlci](../theory.d/THEORY-tmpzjlci.md) cites, which [NOTE-tmpc5vbt](../notes.d/NOTE-tmpc5vbt.md) reads as a causal intervention
 that does not tell constitution from production.

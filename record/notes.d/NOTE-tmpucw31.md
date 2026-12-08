@@ -227,13 +227,13 @@ institutions would bear on both.
 
 This reading quotes or relies on the works below only as the work read
 reports them. Each now has an entry, so that the quotation can be traced
-(ADR-114, point 5); none of them was read for this note.
+([ADR-114](../decisions.d/ADR-114.md), point 5); none of them was read for this note.
 
-- **Hawley 2014**: LIT-tmp8m8ti, registered Deferred on 2026-12-08, unread.
-- **Hawley 2017**: LIT-tmp6476c, registered Deferred on 2026-12-08, unread.
-- **Petracca & Gallagher 2020**: LIT-tmpmi4fo, registered Deferred on 2026-12-08, unread.
-- **Slors 2019**: LIT-tmpg4js6, registered Deferred on 2026-12-08, unread.
-- **Altay et al. 2021**: LIT-tmps8725, registered Deferred on 2026-12-08, unread.
-- **Denzau & North 1994**: LIT-tmp362za, registered Deferred on 2026-12-08, unread; named here only in a list.
-- **Clark 2008**: LIT-412, already held, Unavailable.
-- **Gallagher 2013**: LIT-tmpx9no5, already held.
+- **Hawley 2014**: [LIT-tmp8m8ti](../literature.d/LIT-tmp8m8ti.md), registered Deferred on 2026-12-08, unread.
+- **Hawley 2017**: [LIT-tmp6476c](../literature.d/LIT-tmp6476c.md), registered Deferred on 2026-12-08, unread.
+- **Petracca & Gallagher 2020**: [LIT-tmpmi4fo](../literature.d/LIT-tmpmi4fo.md), registered Deferred on 2026-12-08, unread.
+- **Slors 2019**: [LIT-tmpg4js6](../literature.d/LIT-tmpg4js6.md), registered Deferred on 2026-12-08, unread.
+- **Altay et al. 2021**: [LIT-tmps8725](../literature.d/LIT-tmps8725.md), registered Deferred on 2026-12-08, unread.
+- **Denzau & North 1994**: [LIT-tmp362za](../literature.d/LIT-tmp362za.md), registered Deferred on 2026-12-08, unread; named here only in a list.
+- **Clark 2008**: [LIT-412](../literature.d/LIT-412.md), already held, Unavailable.
+- **Gallagher 2013**: [LIT-tmpx9no5](../literature.d/LIT-tmpx9no5.md), already held.

@@ -1,6 +1,6 @@
 ---
 status: Deferred
-status_note: 'Registered 2026-12-08 from NOTE-tmpc5vbt (the reading of Jurgens and Kirchhoff (2019), LIT-tmp7t5yh); not read, because it is quoted at second hand in a reading and was not itself read. OpenAlex lists no open copy. No copy was sought beyond the identifier lookup.'
+status_note: 'Registered 2026-12-08 from [NOTE-tmpc5vbt](../notes.d/NOTE-tmpc5vbt.md) (the reading of Jurgens and Kirchhoff (2019), [LIT-tmp7t5yh](LIT-tmp7t5yh.md)); not read, because it is quoted at second hand in a reading and was not itself read. OpenAlex lists no open copy. No copy was sought beyond the identifier lookup.'
 title: 'Extended Cognition & the Causal-Constitutive Fallacy: In Search for a Diachronic and Dynamical Conception of Constitution'
 version: 1
 history:
@@ -33,12 +33,12 @@ summary: >-
   90(2), 320-360. Jurgens and Kirchhoff state its diachronic conception of
   constitution for social cognition: process relata, local and global
   dynamics determining each other by reciprocal causation over time,
-  against synchronic material constitution, as NOTE-tmpc5vbt reports it;
-  unverified until read. It is the conception THEORY-tmpzjlci applies to
-  social cognition, and so the source of what NOTE-tmpc5vbt finds
+  against synchronic material constitution, as [NOTE-tmpc5vbt](../notes.d/NOTE-tmpc5vbt.md) reports it;
+  unverified until read. It is the conception [THEORY-tmpzjlci](../theory.d/THEORY-tmpzjlci.md) applies to
+  social cognition, and so the source of what [NOTE-tmpc5vbt](../notes.d/NOTE-tmpc5vbt.md) finds
   conceded: diachronic constitution as "a species of causation" (n. 9).
   The later statement for conscious experience is Kirchhoff and Kiverstein
-  (2020), LIT-tmp60pat.
+  (2020), [LIT-tmp60pat](LIT-tmp60pat.md).
 ---
 
 # LIT-tmpp43ye: Extended Cognition & the Causal-Constitutive Fallacy: In Search for a Diachronic and Dynamical Conception of Constitution
@@ -47,15 +47,15 @@ Michael D. Kirchhoff (2015), Philosophy and Phenomenological Research 90(2), 320
 
 ## Key takeaways
 
-- Not read. What is known of it comes from what NOTE-tmpc5vbt reports.
+- Not read. What is known of it comes from what [NOTE-tmpc5vbt](../notes.d/NOTE-tmpc5vbt.md) reports.
 
 ## Standing in the record
 
 Deferred. Unread, it grounds nothing. Jurgens and Kirchhoff state its
 diachronic conception of constitution for social cognition: process relata,
 local and global dynamics determining each other by reciprocal causation
-over time, against synchronic material constitution (NOTE-tmpc5vbt). It is
-the conception THEORY-tmpzjlci applies to social cognition, and so the
-source of what NOTE-tmpc5vbt finds conceded: diachronic constitution as "a
+over time, against synchronic material constitution ([NOTE-tmpc5vbt](../notes.d/NOTE-tmpc5vbt.md)). It is
+the conception [THEORY-tmpzjlci](../theory.d/THEORY-tmpzjlci.md) applies to social cognition, and so the
+source of what [NOTE-tmpc5vbt](../notes.d/NOTE-tmpc5vbt.md) finds conceded: diachronic constitution as "a
 species of causation" (n. 9). The later statement for conscious experience
-is Kirchhoff and Kiverstein (2020), LIT-tmp60pat.
+is Kirchhoff and Kiverstein (2020), [LIT-tmp60pat](LIT-tmp60pat.md).

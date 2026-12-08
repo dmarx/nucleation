@@ -1,6 +1,6 @@
 ---
 status: Deferred
-status_note: 'Registered 2026-12-08 from NOTE-tmp8oih1 (the reading of Schönherr and Westra (2017), LIT-tmplxyuz); not read, because it is quoted at second hand in a reading and was not itself read. OpenAlex lists no open copy. No copy was sought beyond the identifier lookup.'
+status_note: 'Registered 2026-12-08 from [NOTE-tmp8oih1](../notes.d/NOTE-tmp8oih1.md) (the reading of Schönherr and Westra (2017), [LIT-tmplxyuz](LIT-tmplxyuz.md)); not read, because it is quoted at second hand in a reading and was not itself read. OpenAlex lists no open copy. No copy was sought beyond the identifier lookup.'
 title: 'The development of social learning in interactive and observational contexts'
 version: 1
 history:
@@ -33,10 +33,10 @@ summary: >-
   report that 18-month-olds imitated more in the interactive than the
   observational-non-communicative condition, "but not significantly more
   than in the observational-communicative condition", with no differences
-  at 24 months (pp. 14-16), as NOTE-tmp8oih1 reports it; unverified until
-  read. It is the infant-learning case behind THEORY-tmptfjdu's conclusion
+  at 24 months (pp. 14-16), as [NOTE-tmp8oih1](../notes.d/NOTE-tmp8oih1.md) reports it; unverified until
+  read. It is the infant-learning case behind [THEORY-tmptfjdu](../theory.d/THEORY-tmptfjdu.md)'s conclusion
   that "the importance of interaction in imitative learning thus appears
-  to be overstated"; NOTE-tmp8oih1 notes that a non-significant difference
+  to be overstated"; [NOTE-tmp8oih1](../notes.d/NOTE-tmp8oih1.md) notes that a non-significant difference
   is read there as absence.
 ---
 
@@ -46,7 +46,7 @@ Heath Matheson, Chris Moore and Nameera Akhtar (2013), Journal of Experimental C
 
 ## Key takeaways
 
-- Not read. What is known of it comes from what NOTE-tmp8oih1 reports.
+- Not read. What is known of it comes from what [NOTE-tmp8oih1](../notes.d/NOTE-tmp8oih1.md) reports.
 
 ## Standing in the record
 
@@ -54,7 +54,7 @@ Deferred. Unread, it grounds nothing. Schönherr and Westra report that
 18-month-olds imitated more in the interactive than the
 observational-non-communicative condition, "but not significantly more than
 in the observational-communicative condition", with no differences at 24
-months (pp. 14-16) (NOTE-tmp8oih1). It is the infant-learning case behind
-THEORY-tmptfjdu's conclusion that "the importance of interaction in
-imitative learning thus appears to be overstated"; NOTE-tmp8oih1 notes that
+months (pp. 14-16) ([NOTE-tmp8oih1](../notes.d/NOTE-tmp8oih1.md)). It is the infant-learning case behind
+[THEORY-tmptfjdu](../theory.d/THEORY-tmptfjdu.md)'s conclusion that "the importance of interaction in
+imitative learning thus appears to be overstated"; [NOTE-tmp8oih1](../notes.d/NOTE-tmp8oih1.md) notes that
 a non-significant difference is read there as absence.

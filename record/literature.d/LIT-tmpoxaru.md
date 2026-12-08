@@ -1,6 +1,6 @@
 ---
 status: Deferred
-status_note: 'Registered 2026-12-08 from NOTE-tmpc5vbt (the reading of Jurgens and Kirchhoff (2019), LIT-tmp7t5yh) and NOTE-tmp8oih1 (the reading of Schönherr and Westra (2017), LIT-tmplxyuz); not read, because it is quoted at second hand in a reading and was not itself read. OpenAlex lists no open copy. No copy was sought beyond the identifier lookup.'
+status_note: 'Registered 2026-12-08 from [NOTE-tmpc5vbt](../notes.d/NOTE-tmpc5vbt.md) (the reading of Jurgens and Kirchhoff (2019), [LIT-tmp7t5yh](LIT-tmp7t5yh.md)) and [NOTE-tmp8oih1](../notes.d/NOTE-tmp8oih1.md) (the reading of Schönherr and Westra (2017), [LIT-tmplxyuz](LIT-tmplxyuz.md)); not read, because it is quoted at second hand in a reading and was not itself read. OpenAlex lists no open copy. No copy was sought beyond the identifier lookup.'
 title: 'Perceiving mental states'
 version: 1
 history:
@@ -37,11 +37,11 @@ summary: >-
   the interactional stimulus" (pp. 3, 13); Schönherr and Westra cite it
   with Herschbach (2012) for the charge that the claim that interaction
   constitutes social cognition "amounts to a confusion of constitution and
-  causation" (p. 6), as NOTE-tmpc5vbt and NOTE-tmp8oih1 report it;
-  unverified until read. It is the objection THEORY-tmpzjlci answers, and
+  causation" (p. 6), as [NOTE-tmpc5vbt](../notes.d/NOTE-tmpc5vbt.md) and [NOTE-tmp8oih1](../notes.d/NOTE-tmp8oih1.md) report it;
+  unverified until read. It is the objection [THEORY-tmpzjlci](../theory.d/THEORY-tmpzjlci.md) answers, and
   one of the two sources for the constitution-causation charge that
-  THEORY-tmptfjdu brackets rather than argues. Not Carruthers's
-  encyclopedia entry on higher-order theories, LIT-1362.
+  [THEORY-tmptfjdu](../theory.d/THEORY-tmptfjdu.md) brackets rather than argues. Not Carruthers's
+  encyclopedia entry on higher-order theories, [LIT-1362](LIT-1362.md).
 ---
 
 # LIT-tmpoxaru: Perceiving mental states
@@ -50,7 +50,7 @@ Peter Carruthers (2015), Consciousness and Cognition 36, 498-507.
 
 ## Key takeaways
 
-- Not read. What is known of it comes from what NOTE-tmpc5vbt and NOTE-tmp8oih1 report.
+- Not read. What is known of it comes from what [NOTE-tmpc5vbt](../notes.d/NOTE-tmpc5vbt.md) and [NOTE-tmp8oih1](../notes.d/NOTE-tmp8oih1.md) report.
 
 ## Standing in the record
 
@@ -59,8 +59,8 @@ its argument that anticipation in social interaction needs a tacit theory,
 which they call the "poverty of the interactional stimulus" (pp. 3, 13);
 Schönherr and Westra cite it with Herschbach (2012) for the charge that the
 claim that interaction constitutes social cognition "amounts to a confusion
-of constitution and causation" (p. 6) (NOTE-tmpc5vbt, NOTE-tmp8oih1). It is
-the objection THEORY-tmpzjlci answers, and one of the two sources for the
-constitution-causation charge that THEORY-tmptfjdu brackets rather than
+of constitution and causation" (p. 6) ([NOTE-tmpc5vbt](../notes.d/NOTE-tmpc5vbt.md), [NOTE-tmp8oih1](../notes.d/NOTE-tmp8oih1.md)). It is
+the objection [THEORY-tmpzjlci](../theory.d/THEORY-tmpzjlci.md) answers, and one of the two sources for the
+constitution-causation charge that [THEORY-tmptfjdu](../theory.d/THEORY-tmptfjdu.md) brackets rather than
 argues. Not Carruthers's encyclopedia entry on higher-order theories,
-LIT-1362.
+[LIT-1362](LIT-1362.md).

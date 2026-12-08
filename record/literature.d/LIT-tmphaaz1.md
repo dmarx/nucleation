@@ -1,7 +1,7 @@
 ---
 status: Deferred
 status_note: >-
-    Registered 2026-12-08 from NOTE-tmpb5sww (second-hand quotation in a
+    Registered 2026-12-08 from [NOTE-tmpb5sww](../notes.d/NOTE-tmpb5sww.md) (second-hand quotation in a
     reading of the batch on the exchange "Susan Hurley Themes"); not read,
     because it is quoted at second hand in a reading and was not itself
     read. OpenAlex (W1992903142) lists no open copy.
@@ -36,16 +36,16 @@ implementations: []
 summary: >-
   Anthony Chemero (2003). An Outline of a Theory of Affordances.
   Ecological Psychology 15(2), 181-195. Quoted at second hand in
-  NOTE-tmpb5sww (the reading of Rietveld and Kiverstein's "A Rich
+  [NOTE-tmpb5sww](../notes.d/NOTE-tmpb5sww.md) (the reading of Rietveld and Kiverstein's "A Rich
   Landscape of Affordances", in Russian translation), filed 2026-12-08 in
   the batch reading the works of the exchange "Susan Hurley Themes";
-  ADR-114 point 5 asks that a NOTE quoting another work name its code.
-  NOTE-tmpb5sww says Rietveld and Kiverstein redefine affordances "against
+  [ADR-114](../decisions.d/ADR-114.md) point 5 asks that a NOTE quoting another work name its code.
+  [NOTE-tmpb5sww](../notes.d/NOTE-tmpb5sww.md) says Rietveld and Kiverstein redefine affordances "against
   Chemero", as relations to the abilities available in a form of life
   rather than an individual's here and now, and write "aspects", not
   Chemero's "features" (p. 183 of the translation). Unverified until read.
-  It is the relational account NOTE-tmpb5sww's paper revises into
-  THEORY-tmpl0jzg (affordances are relations between aspects of the
+  It is the relational account [NOTE-tmpb5sww](../notes.d/NOTE-tmpb5sww.md)'s paper revises into
+  [THEORY-tmpl0jzg](../theory.d/THEORY-tmpl0jzg.md) (affordances are relations between aspects of the
   material environment and abilities available in a form of life).
 ---
 
@@ -61,10 +61,10 @@ Anthony Chemero (2003). An Outline of a Theory of Affordances. Ecological Psycho
 
 Deferred, because it is quoted at second hand in a reading and was not
 itself read. Unread, it grounds nothing. Quoted at second hand in
-NOTE-tmpb5sww (the reading of Rietveld and Kiverstein's "A Rich Landscape
+[NOTE-tmpb5sww](../notes.d/NOTE-tmpb5sww.md) (the reading of Rietveld and Kiverstein's "A Rich Landscape
 of Affordances", in Russian translation), filed 2026-12-08 in the batch
-reading the works of the exchange "Susan Hurley Themes"; ADR-114 point 5
+reading the works of the exchange "Susan Hurley Themes"; [ADR-114](../decisions.d/ADR-114.md) point 5
 asks that a NOTE quoting another work name its code. It is the relational
-account NOTE-tmpb5sww's paper revises into THEORY-tmpl0jzg (affordances
+account [NOTE-tmpb5sww](../notes.d/NOTE-tmpb5sww.md)'s paper revises into [THEORY-tmpl0jzg](../theory.d/THEORY-tmpl0jzg.md) (affordances
 are relations between aspects of the material environment and abilities
 available in a form of life).

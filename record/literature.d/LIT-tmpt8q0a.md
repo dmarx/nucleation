@@ -1,6 +1,6 @@
 ---
 status: Deferred
-status_note: 'Registered 2026-12-08 from NOTE-tmp8oih1 (the reading of Schönherr and Westra (2017), LIT-tmplxyuz); not read, because it is quoted at second hand in a reading and was not itself read. OpenAlex lists no open copy. No copy was sought beyond the identifier lookup.'
+status_note: 'Registered 2026-12-08 from [NOTE-tmp8oih1](../notes.d/NOTE-tmp8oih1.md) (the reading of Schönherr and Westra (2017), [LIT-tmplxyuz](LIT-tmplxyuz.md)); not read, because it is quoted at second hand in a reading and was not itself read. OpenAlex lists no open copy. No copy was sought beyond the identifier lookup.'
 title: 'Evidence for spontaneous level-2 perspective taking in adults'
 version: 1
 history:
@@ -31,9 +31,9 @@ summary: >-
   needed a live partner, a believed similar goal and a divergent
   perspective, though "the actions of the other agent were always
   irrelevant" (p. 13), so that "many of the constituents of this
-  interaction are indeed isolable", as NOTE-tmp8oih1 reports it;
+  interaction are indeed isolable", as [NOTE-tmp8oih1](../notes.d/NOTE-tmp8oih1.md) reports it;
   unverified until read. It is the case of level-2 perspective taking in
-  THEORY-tmptfjdu's argument that an interaction's constituents can be
+  [THEORY-tmptfjdu](../theory.d/THEORY-tmptfjdu.md)'s argument that an interaction's constituents can be
   studied apart (C1).
 ---
 
@@ -43,7 +43,7 @@ Fruzsina Elekes, Máté Varga and Ildikó Király (2016), Consciousness and Cogn
 
 ## Key takeaways
 
-- Not read. What is known of it comes from what NOTE-tmp8oih1 reports.
+- Not read. What is known of it comes from what [NOTE-tmp8oih1](../notes.d/NOTE-tmp8oih1.md) reports.
 
 ## Standing in the record
 
@@ -51,6 +51,6 @@ Deferred. Unread, it grounds nothing. Schönherr and Westra report that
 interference needed a live partner, a believed similar goal and a divergent
 perspective, though "the actions of the other agent were always irrelevant"
 (p. 13), so that "many of the constituents of this interaction are indeed
-isolable" (NOTE-tmp8oih1). It is the case of level-2 perspective taking in
-THEORY-tmptfjdu's argument that an interaction's constituents can be studied
+isolable" ([NOTE-tmp8oih1](../notes.d/NOTE-tmp8oih1.md)). It is the case of level-2 perspective taking in
+[THEORY-tmptfjdu](../theory.d/THEORY-tmptfjdu.md)'s argument that an interaction's constituents can be studied
 apart (C1).

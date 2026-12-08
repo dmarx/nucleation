@@ -1,7 +1,7 @@
 ---
 status: Deferred
 status_note: >-
-    Registered 2026-12-08 from NOTE-tmp98gmw (second-hand quotation in a
+    Registered 2026-12-08 from [NOTE-tmp98gmw](../notes.d/NOTE-tmp98gmw.md) (second-hand quotation in a
     reading of the batch on the exchange "Susan Hurley Themes"); not read,
     because it is quoted at second hand in a reading and was not itself
     read. OpenAlex (W4297880215) lists no open copy.
@@ -42,17 +42,17 @@ summary: >-
   Daniil P. Frolov (2023). Post-Northian institutional economics: a
   research agenda for cognitive institutions. Journal of Institutional
   Economics 19(2), 175-191; online 2022-09-21. Quoted at second hand in
-  NOTE-tmp98gmw (the reading of Petracca and Gallagher 2025, "Norms are
+  [NOTE-tmp98gmw](../notes.d/NOTE-tmp98gmw.md) (the reading of Petracca and Gallagher 2025, "Norms are
   relational"), filed 2026-12-08 in the batch reading the works of the
-  exchange "Susan Hurley Themes"; ADR-114 point 5 asks that a NOTE quoting
-  another work name its code. NOTE-tmp98gmw says Frolov (2023a; 2024)
+  exchange "Susan Hurley Themes"; [ADR-114](../decisions.d/ADR-114.md) point 5 asks that a NOTE quoting
+  another work name its code. [NOTE-tmp98gmw](../notes.d/NOTE-tmp98gmw.md) says Frolov (2023a; 2024)
   brought North's "rules of the game" back into post-Northian
   institutional economics by treating norms as content (mental models)
   co-produced in shared processes (form), and quotes Frolov's
   "interactively and polycentrically co-produced cognitive norms (or
   rules)" (p. 8 of the paper read). Unverified until read. It is the
-  account Petracca and Gallagher argue against: NOTE-tmp98gmw and its
-  THEORY-tmpx84ix (norms lie in practices, not mental models) are set
+  account Petracca and Gallagher argue against: [NOTE-tmp98gmw](../notes.d/NOTE-tmp98gmw.md) and its
+  [THEORY-tmpx84ix](../theory.d/THEORY-tmpx84ix.md) (norms lie in practices, not mental models) are set
   against Frolov's mental-model view of norms.
 ---
 
@@ -68,9 +68,9 @@ Daniil P. Frolov (2023). Post-Northian institutional economics: a research agend
 
 Deferred, because it is quoted at second hand in a reading and was not
 itself read. Unread, it grounds nothing. Quoted at second hand in
-NOTE-tmp98gmw (the reading of Petracca and Gallagher 2025, "Norms are
+[NOTE-tmp98gmw](../notes.d/NOTE-tmp98gmw.md) (the reading of Petracca and Gallagher 2025, "Norms are
 relational"), filed 2026-12-08 in the batch reading the works of the
-exchange "Susan Hurley Themes"; ADR-114 point 5 asks that a NOTE quoting
+exchange "Susan Hurley Themes"; [ADR-114](../decisions.d/ADR-114.md) point 5 asks that a NOTE quoting
 another work name its code. It is the account Petracca and Gallagher argue
-against: NOTE-tmp98gmw and its THEORY-tmpx84ix (norms lie in practices,
+against: [NOTE-tmp98gmw](../notes.d/NOTE-tmp98gmw.md) and its [THEORY-tmpx84ix](../theory.d/THEORY-tmpx84ix.md) (norms lie in practices,
 not mental models) are set against Frolov's mental-model view of norms.

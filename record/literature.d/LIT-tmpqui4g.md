@@ -1,6 +1,6 @@
 ---
 status: Deferred
-status_note: 'Registered 2026-12-08 from NOTE-tmp2he7n (the reading of Lewis-Martin''s thesis, chapter 1 (2023), LIT-tmpggw76); not read, because it is quoted at second hand in a reading and was not itself read. OpenAlex lists no open copy. No copy was sought beyond the identifier lookup.'
+status_note: 'Registered 2026-12-08 from [NOTE-tmp2he7n](../notes.d/NOTE-tmp2he7n.md) (the reading of Lewis-Martin''s thesis, chapter 1 (2023), [LIT-tmpggw76](LIT-tmpggw76.md)); not read, because it is quoted at second hand in a reading and was not itself read. OpenAlex lists no open copy. No copy was sought beyond the identifier lookup.'
 title: 'Is group agency a social phenomenon?'
 version: 1
 history:
@@ -34,8 +34,8 @@ summary: >-
   against it that agency is not mindedness ("Agents are not necessarily
   mental beings", p. 48) and that its notion of commitment cannot "allow
   for a demarcation between genuine members of the group ... and
-  interested parties" (p. 50), as NOTE-tmp2he7n reports it; unverified
-  until read. It is one of the two rival accounts THEORY-tmpkg428 claims
+  interested parties" (p. 50), as [NOTE-tmp2he7n](../notes.d/NOTE-tmp2he7n.md) reports it; unverified
+  until read. It is one of the two rival accounts [THEORY-tmpkg428](../theory.d/THEORY-tmpkg428.md) claims
   to beat (results 8 and C3).
 ---
 
@@ -45,7 +45,7 @@ Carol Rovane (2019), Synthese 196(12), 4869-4898.
 
 ## Key takeaways
 
-- Not read. What is known of it comes from what NOTE-tmp2he7n reports.
+- Not read. What is known of it comes from what [NOTE-tmp2he7n](../notes.d/NOTE-tmp2he7n.md) reports.
 
 ## Standing in the record
 
@@ -53,5 +53,5 @@ Deferred. Unread, it grounds nothing. Lewis-Martin argues against it that
 agency is not mindedness ("Agents are not necessarily mental beings", p. 48)
 and that its notion of commitment cannot "allow for a demarcation between
 genuine members of the group ... and interested parties" (p. 50)
-(NOTE-tmp2he7n). It is one of the two rival accounts THEORY-tmpkg428 claims
+([NOTE-tmp2he7n](../notes.d/NOTE-tmp2he7n.md)). It is one of the two rival accounts [THEORY-tmpkg428](../theory.d/THEORY-tmpkg428.md) claims
 to beat (results 8 and C3).
