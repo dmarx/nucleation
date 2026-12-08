@@ -82,7 +82,6 @@ of payoffs and equilibrium in the non-adversarial forms is open
 
 ## Note of 2026-11-28: the exchange "Explain Questions Answer Game", U2–A3
 
-<!-- inactive-ok-file: CLAIM-1529 — Proposed, Deferred or new; the entries this note of 2026-11-28 names -->
 
 An extension, in A's voice. The owner asked whether production and
 consumption, "another pair of tightly coupled, resource-bounded

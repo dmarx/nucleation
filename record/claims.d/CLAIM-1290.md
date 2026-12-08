@@ -47,7 +47,7 @@ summary: >-
   (Claude, in this session); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-789 CLAIM-1226 CLAIM-1273 CLAIM-1304 CLAIM-1283 — Proposed; the claim on exact copying, A45's reference-implementation claim, A's claims on citing and tagging a version, and the owner's thesis -->
+<!-- inactive-ok-file: CLAIM-1226 CLAIM-1273 CLAIM-1304 CLAIM-1283 — Proposed; the claim on exact copying, A45's reference-implementation claim, A's claims on citing and tagging a version, and the owner's thesis -->
 
 # CLAIM-1290: Code citations resolve to the current version
 

@@ -46,7 +46,7 @@ summary: >-
   interpretation"); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-1335 CLAIM-1277 ARG-250 CLAIM-1238 CLAIM-666 CLAIM-137 — Proposed, Open or new; the owner's thesis, A47's account, the argument from the case, the gap fill and question, and held entries it maps to -->
+<!-- inactive-ok-file: CLAIM-1335 CLAIM-1277 ARG-250 CLAIM-1238 CLAIM-137 — Proposed, Open or new; the owner's thesis, A47's account, the argument from the case, the gap fill and question, and held entries it maps to -->
 
 # CLAIM-1297: Inquiry as an atlas of partial representations
 

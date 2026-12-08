@@ -68,7 +68,6 @@ summary: >-
   reproducing. Weak: it may be [CLAIM-280](CLAIM-280.md) restated. The wording is A's;
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CASE-222 — filed from the same exchange, Proposed -->
 
 # CLAIM-621: An expression can outlive agreement on its concept
 

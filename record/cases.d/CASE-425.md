@@ -37,7 +37,6 @@ summary: >-
   Normativity"); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-1343 — Proposed, Deferred or new; filed or registered with the exchange 'Memes, Contracts, and Systemic Normativity', cited whatever their standing -->
 
 # CASE-425: The presidential two-term tradition
 

@@ -74,7 +74,7 @@ summary: >-
 ---
 <!-- inactive-ok-file: TERM-127 — filed from the exchange "Assess Depp Heard Abuse" (2026-11-17), new and Proposed -->
 <!-- inactive-ok-file: QUESTION-068 — Deferred; the record's nearest entries, cited with their standing -->
-<!-- inactive-ok-file: CLAIM-624 THEORY-122 THEORY-147 THEORY-207 — Proposed; the record's nearest entries, cited with their standing -->
+<!-- inactive-ok-file: THEORY-122 THEORY-147 THEORY-207 — Proposed; the record's nearest entries, cited with their standing -->
 
 # CLAIM-742: Blame and accountability are not the same
 

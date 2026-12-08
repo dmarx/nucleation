@@ -40,7 +40,7 @@ summary: >-
   [QUESTION-493](../questions.d/QUESTION-493.md)'s question of where knowing sits. The wording is A's;
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1744 TERM-131 TERM-225 — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- inactive-ok-file: CLAIM-1744 TERM-225 — Proposed, Rejected or new; entries this filing cites as open -->
 
 # CLAIM-1790: The loci where learning is performed, retained, developed, made effective and governed can come apart, so one organization can learn from another's activity without the capabilities or authority passing to it
 

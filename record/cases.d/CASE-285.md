@@ -46,7 +46,6 @@ summary: >-
   measures out from A's text and added nothing else. The wording is A's;
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-710 — Proposed or Open; filed from the first share of the same exchange (PR 510) and reconciled with this filing on 2026-11-18 -->
 <!-- inactive-ok-file: CLAIM-730 — filed from the exchange "Assess Depp Heard Abuse" on 2026-11-17 -->
 
 # CASE-285: Oversight against speed of irreversibility

@@ -34,7 +34,7 @@ summary: >-
   "Explain First Contact RL"); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-1102 CLAIM-1106 CLAIM-1134 TERM-159 TERM-167 THEORY-092 THEORY-402 — Proposed; entries filed from this exchange or neighbours cited, not leaned on as in force -->
+<!-- inactive-ok-file: CLAIM-1102 CLAIM-1106 CLAIM-1134 TERM-159 THEORY-092 THEORY-402 — Proposed; entries filed from this exchange or neighbours cited, not leaned on as in force -->
 
 # TERM-157: epistemic ecological intelligence
 

@@ -48,7 +48,7 @@ summary: >-
   Ecosystem"); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: TERM-181 CLAIM-1516 — Proposed; the standing claim, the jurisdiction term and the centralities A23 §II applies -->
+<!-- inactive-ok-file: CLAIM-1516 — Proposed; the standing claim, the jurisdiction term and the centralities A23 §II applies -->
 
 # CLAIM-1925: Commercial influence over an assistant that interprets and carries out intentions acts inside the user's pursuit, not beside it
 

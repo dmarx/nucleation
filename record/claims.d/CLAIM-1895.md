@@ -58,7 +58,7 @@ summary: >-
   (ChatGPT, at A30 of the exchange "Contemporary Advertising Ecosystem");
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1294 TERM-167 — Proposed; the conservatism claim A30 cites and the term of its formal criterion -->
+<!-- inactive-ok-file: CLAIM-1294 — Proposed; the conservatism claim A30 cites and the term of its formal criterion -->
 
 # CLAIM-1895: Incremental reform is viable only while the capability to reform is reproduced
 

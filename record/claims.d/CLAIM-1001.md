@@ -58,7 +58,7 @@ summary: >-
 ---
 
 <!-- inactive-ok-file: CLAIM-1720 — Proposed; the record-as-apparatus claim this note sets beside -->
-<!-- inactive-ok-file: CLAIM-181 THEORY-446 THEORY-612 TERM-162 — Proposed; the shared epistemic state this is stated in, the grammar claim it complements, the readings on niche construction, and the term filed with it on 2026-11-22 -->
+<!-- inactive-ok-file: THEORY-446 THEORY-612 — Proposed; the shared epistemic state this is stated in, the grammar claim it complements, the readings on niche construction, and the term filed with it on 2026-11-22 -->
 
 # CLAIM-1001: A governed record can build epistemic niches
 

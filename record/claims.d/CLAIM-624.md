@@ -150,7 +150,7 @@ summary: >-
 <!-- inactive-ok-file: ADR-076 — filed from the same exchange, Proposed -->
 <!-- inactive-ok-file: CLAIM-610 — filed from the same exchange, Proposed or Deferred; cited as filed -->
 <!-- inactive-ok-file: CLAIM-016 TERM-086 — Deferred, Proposed; cited with their standing -->
-<!-- inactive-ok-file: CLAIM-614 CLAIM-620 — filed from the same exchange, Proposed; the owner's thesis, A's companion claim and case, and the descriptive synthesis -->
+<!-- inactive-ok-file: CLAIM-620 — filed from the same exchange, Proposed; the owner's thesis, A's companion claim and case, and the descriptive synthesis -->
 <!-- inactive-ok-file: CLAIM-511 CLAIM-472 QUESTION-068 — Proposed, Deferred or Superseded; components and boundaries, cited with their standing -->
 
 # CLAIM-624: A second-order duty of answerability

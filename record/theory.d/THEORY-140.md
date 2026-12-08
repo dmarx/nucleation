@@ -44,7 +44,6 @@ bears_on:
 - QUESTION-334
 ---
 <!-- inactive-ok-file: ARG-062 — filed from the same exchange, Proposed -->
-<!-- inactive-ok-file: CLAIM-624 — filed from the same exchange, Proposed -->
 <!-- inactive-ok-file: THEORY-144 — Proposed; Rasmussen, named for comparison -->
 
 # THEORY-140: Columbia repeated Challenger's causes

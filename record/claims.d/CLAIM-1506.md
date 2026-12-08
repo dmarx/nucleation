@@ -52,7 +52,7 @@ summary: >-
   case. A cites the owner's claim and the term by their default-branch
   codes. The wording is A's (ChatGPT, in the exchange "Explain Questions Answer Game"); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1496 CLAIM-1398 CLAIM-1430 CLAIM-1518 TERM-181 — Proposed, Deferred or new; held and new entries cited from the exchange "Explain Questions Answer Game" -->
+<!-- inactive-ok-file: CLAIM-1496 CLAIM-1398 CLAIM-1430 CLAIM-1518 — Proposed, Deferred or new; held and new entries cited from the exchange "Explain Questions Answer Game" -->
 
 # CLAIM-1506: Governing feed dynamics governs affective organization without governing anyone's affect
 

@@ -78,7 +78,6 @@ capacity is lost, with K read off the case and not chosen. What the rule
 leaves is the agent's boundary, filed as two readings for the owner,
 [CLAIM-917](CLAIM-917.md) and [CLAIM-915](CLAIM-915.md). The claim is unchanged.
 
-<!-- inactive-ok-file: TERM-167 — Proposed; filed in this filing of 2026-11-22 (second share) -->
 
 ## Note of 2026-11-22: a formal reading for an industrial ecosystem
 

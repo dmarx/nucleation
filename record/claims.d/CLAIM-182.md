@@ -54,7 +54,7 @@ complements:
 - CLAIM-185
 ---
 <!-- inactive-ok-file: CLAIM-1023 CLAIM-1291 CLAIM-1405 — Proposed; cited in the note of 2026-12-02 for what they hold on discoverability, separable guarantees and legibility cost -->
-<!-- inactive-ok-file: CLAIM-004 CLAIM-178 — Proposed; open, and cited as open: the theses and objections of the nucleating-argument line are under test, not settled -->
+<!-- inactive-ok-file: CLAIM-004 — Proposed; open, and cited as open: the theses and objections of the nucleating-argument line are under test, not settled -->
 <!-- inactive-ok-file: CLAIM-017 — Superseded; cited as the history of a thesis, whose change is the point -->
 <!-- inactive-ok-file: ARG-004 — Rejected; cited as an analogy that came back after it was rejected, which is the point -->
 

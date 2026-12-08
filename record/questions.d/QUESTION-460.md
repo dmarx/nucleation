@@ -71,8 +71,7 @@ summary: >-
 <!-- inactive-ok-file: THEORY-1822 THEORY-1821 — Proposed, filed 2026-11-12; the readings this note places -->
 <!-- inactive-ok-file: ARG-099 — filed 2026-11-12, Rejected -->
 <!-- inactive-ok-file: CLAIM-104 QUESTION-007 — Deferred; the set-aside authenticity line, cited for the direction it named -->
-<!-- inactive-ok-file: SYNTHESIS-023 — Proposed; the authenticity line's account, cited for what it leaves open -->
-<!-- inactive-ok-file: CLAIM-511 CLAIM-624 — Proposed; cited as the record's nearest entries, nothing here rests on them -->
+<!-- inactive-ok-file: CLAIM-511 — Proposed; cited as the record's nearest entries, nothing here rests on them -->
 
 # QUESTION-460: Does an organized whole ground norms concerning its own constituent parts, and if it does, who bears the obligations those norms establish: the whole, where it is the kind of thing that can owe, or the agents and roles that maintain, control or benefit from the arrangement; and on what ground: that the parts constitute it, contribute to it, are vulnerable to it or are governed by it, its commitments to them, or its history with them?
 

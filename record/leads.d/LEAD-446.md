@@ -24,7 +24,7 @@ summary: >-
   or only on request, beside this record's second-occurrence rule, and
   check whether the drift sits mostly in things said only once.
 ---
-<!-- inactive-ok-file: CLAIM-176 CLAIM-483 CLAIM-776 — Proposed; the promotion rule, the claim this lead advances, its premise, and the qualification it names -->
+<!-- inactive-ok-file: CLAIM-176 CLAIM-776 — Proposed; the promotion rule, the claim this lead advances, its premise, and the qualification it names -->
 
 # LEAD-446: Compare drift and filing cost under first-occurrence and second-occurrence coding
 

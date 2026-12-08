@@ -123,7 +123,7 @@ Evidence, written as `corroborates` from [THEORY-2549](../theory.d/THEORY-2549.m
 
 ## Note of 2026-12-08: the turn's works, read
 
-<!-- inactive-ok-file: CLAIM-1967 THEORY-2577 THEORY-2404 THEORY-2418 THEORY-2389 — Proposed, new or Unfetched; the finding and the readings this note names -->
+<!-- inactive-ok-file: CLAIM-1967 THEORY-2577 THEORY-2389 — Proposed, new or Unfetched; the finding and the readings this note names -->
 
 [LEAD-343](../leads.d/LEAD-343.md) read, of the works this claim names, AI control (Greenblatt et
 al. 2024, [THEORY-2404](../theory.d/THEORY-2404.md), confirmed), and Hadfield, Trivedi and

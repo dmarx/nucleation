@@ -91,7 +91,7 @@ summary: >-
   authors take the model as a null: a transition "is far from an
   inevitable outcome of the existence of a higher level of selection".
 ---
-<!-- inactive-ok-file: THEORY-141 THEORY-443 CASE-173 CASE-177 — Open or Proposed; the question, accounts and cases this is set beside, nothing here rests on them -->
+<!-- inactive-ok-file: THEORY-141 THEORY-443 — Open or Proposed; the question, accounts and cases this is set beside, nothing here rests on them -->
 # THEORY-1051: Mutual dependence is parameter-bound, not default
 
 ## Source

@@ -51,7 +51,6 @@ Where the record names it:
 Less inquiry under the penalty supports [CLAIM-662](../claims.d/CLAIM-662.md); none defeats it.
 
 ## Note of 2026-11-23: the simulation built and run
-<!-- inactive-ok-file: CLAIM-1120 — new; filed by the lead run of 2026-11-23 -->
 
 Carried out by the assistant. [CASE-396](../cases.d/CASE-396.md) builds [CASE-249](../cases.d/CASE-249.md)'s institution
 (scratch/studies/lead-181/): 30 fixed requirements, 20 of them found only by

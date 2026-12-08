@@ -53,7 +53,6 @@ summary: >-
   r). The wording is A's; adopting it is the owner's call.
 ---
 <!-- inactive-ok-file: ARG-114 CASE-291 — filed from the exchange "Assess Depp Heard Abuse" (2026-11-17), new and Proposed -->
-<!-- inactive-ok-file: CLAIM-614 CLAIM-624 — Proposed; the record's nearest entries, cited with their standing -->
 
 # CLAIM-714: Self-made incapacity does not excuse
 

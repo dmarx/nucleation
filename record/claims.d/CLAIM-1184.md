@@ -47,7 +47,6 @@ summary: >-
   answered, and so goes Rejected, is the owner's call. The wording is the
   assistant's (Claude, in this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-614 CLAIM-624 — Proposed or new; the claims objected to, the held form of the wrong, and the reading the reply uses -->
 
 # CLAIM-1184: Standing matters only through harm
 

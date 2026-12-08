@@ -53,7 +53,6 @@ summary: >-
   formulating and answering ([CLAIM-1115](CLAIM-1115.md)). The wording is the assistant's (Claude, in this session); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CASE-388 — Proposed; the premises, the composition this joins and A58's joint relation -->
 
 # CLAIM-1016: Standing grants change the unit of authorization
 

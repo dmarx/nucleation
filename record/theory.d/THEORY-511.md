@@ -47,7 +47,7 @@ summary: >-
 bears_on:
 - QUESTION-073
 ---
-<!-- inactive-ok-file: CLAIM-151 CLAIM-221 THEORY-444 — Proposed; the claims this account bears on and the account it extends, cited as open -->
+<!-- inactive-ok-file: CLAIM-151 CLAIM-221 — Proposed; the claims this account bears on and the account it extends, cited as open -->
 
 # THEORY-511: Non-conventional illocutions are overt intentions
 

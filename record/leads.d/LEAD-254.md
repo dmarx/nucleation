@@ -230,7 +230,6 @@ owner's call.
 
 ## Note of 2026-11-26: the exchange "Alignment consequences brainstorm" (ChatGPT, U2–A4, U3–A5)
 
-<!-- inactive-ok-file: TERM-167 — Proposed; the kernel A4 indexes and the held claim the orders of power sit near -->
 
 **What the exchange adds.** A4 §5 makes this lead's object an alignment
 one: "for alignment, *whose policy* matters. ... The AI's ability to

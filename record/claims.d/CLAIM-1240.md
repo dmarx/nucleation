@@ -59,7 +59,6 @@ summary: >-
   reader's, filed by the assistant (Claude, in this session); adopting
   it, and its membership, is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1329 CLAIM-1280 — Proposed; the components and the owner's thesis it qualifies -->
 
 # CLAIM-1240: Clarifying helps only where situations conflated
 

@@ -27,7 +27,6 @@ summary: 'A gap of the manuscript governance-of-possibility, §8.6 (GA3): the se
   is the assistant''s (Claude, in this session); adopting it is the owner''s call.'
 ---
 
-<!-- inactive-ok-file: TERM-167 — Proposed or Open; the construction this extends and the simulator that could test it -->
 
 # QUESTION-528: What object secures readiness again after each retuning, a family of demand specifications closed under the move from D to each alternative with readiness for the family required again from there, or a viability kernel defined recursively over sequences of changes, and do the two coincide?
 

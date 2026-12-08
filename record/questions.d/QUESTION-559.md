@@ -41,7 +41,7 @@ summary: >-
   question of what being felt is, which those presuppose. Filed in the
   owner's voice.
 ---
-<!-- inactive-ok-file: CLAIM-439 TERM-082 SYNTHESIS-022 — Proposed; the record's functional sense of felt, its term for consciousness, and the accounts that use them -->
+<!-- inactive-ok-file: CLAIM-439 TERM-082 — Proposed; the record's functional sense of felt, its term for consciousness, and the accounts that use them -->
 
 # QUESTION-559: What is it for a state to be felt
 

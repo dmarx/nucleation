@@ -38,7 +38,6 @@ summary: >-
   (ChatGPT, in the exchange 'Memes, Contracts, and Systemic Normativity');
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: ARG-241 CLAIM-1270 — Proposed; cited as filed or held beside this entry, whatever its standing -->
 
 # CASE-427: Priority inversion on one processor
 

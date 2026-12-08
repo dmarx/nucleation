@@ -63,7 +63,7 @@ bounds:
 - CLAIM-337
 ---
 <!-- inactive-ok-file: CLAIM-337 — Proposed; the claim this reading bounds, cited in the history note, nothing here rests on it -->
-<!-- inactive-ok-file: THEORY-072 THEORY-071 THEORY-043 — Proposed; named as the accounts this one bears on, not leaned on -->
+<!-- inactive-ok-file: THEORY-071 THEORY-043 — Proposed; named as the accounts this one bears on, not leaned on -->
 
 # THEORY-073: Blanket placement is fixed by prior modelling
 

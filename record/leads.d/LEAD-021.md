@@ -30,7 +30,6 @@ operationalized_in:
 summary: >-
   Named in [CASE-254](../cases.d/CASE-254.md). Filed by the backlog audit of 2026-11-19.
 ---
-<!-- inactive-ok-file: CASE-254 — Proposed; cited in the backlog audit of 2026-11-19 -->
 
 # LEAD-021: Run diagnose-before-repair under a probe budget
 

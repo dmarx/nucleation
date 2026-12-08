@@ -43,7 +43,6 @@ summary: >-
   wording is A's (ChatGPT, at A7 of the exchange "Philosophical Discourse
   on Care Transfer"); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-250 — Proposed; the claim this one complements -->
 
 # CLAIM-1684: A later reconstruction told as the original reasoning conceals
 

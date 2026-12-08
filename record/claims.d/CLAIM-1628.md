@@ -58,9 +58,9 @@ summary: >-
   Executive Summaries"); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: TERM-180 CLAIM-1813 — Proposed or new; cited in the note of 2026-12-06 -->
+<!-- inactive-ok-file: CLAIM-1813 — Proposed or new; cited in the note of 2026-12-06 -->
 
-<!-- inactive-ok-file: CLAIM-624 CLAIM-1449 — Proposed; the duty of answerability, the constitutional-capability term and the claims on assisted capacity and memory, cited with their standing -->
+<!-- inactive-ok-file: CLAIM-1449 — Proposed; the duty of answerability, the constitutional-capability term and the claims on assisted capacity and memory, cited with their standing -->
 
 # CLAIM-1628: The capacities support must preserve are the governing ones
 

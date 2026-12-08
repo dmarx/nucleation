@@ -38,7 +38,7 @@ summary: >-
   genealogy is historical; the non-computability and AI verdicts are
   asserted or argued from Rosen, not demonstrated.
 ---
-<!-- inactive-ok-file: THEORY-072 THEORY-071 — Proposed; open claims and accounts this reading bears on, nothing here rests on their being settled -->
+<!-- inactive-ok-file: THEORY-071 — Proposed; open claims and accounts this reading bears on, nothing here rests on their being settled -->
 
 # NOTE-727: Rubin, Roli, Stano & Damiano — Genealogies of organizational closure
 

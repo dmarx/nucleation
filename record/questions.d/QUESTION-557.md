@@ -38,7 +38,7 @@ summary: >-
   taken it up. The wording is A's (ChatGPT, in the exchange "Hyper
   Palatable Foods Explained"); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-624 CLAIM-1564 CLAIM-614 — Proposed; the held claims it extends and limits, and the claims filed from the same exchange that raise it -->
+<!-- inactive-ok-file: CLAIM-1564 — Proposed; the held claims it extends and limits, and the claims filed from the same exchange that raise it -->
 
 # QUESTION-557: When does an organization's control over the consequences of its members' epistemic activity make it responsible for preserving their independent epistemic capacities?
 

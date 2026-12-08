@@ -54,7 +54,7 @@ summary: >-
   Systemic Normativity'); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-315 CLAIM-298 — Proposed, Deferred or new; the held anchoring and framing claims, the framing work and the test -->
+<!-- inactive-ok-file: CLAIM-298 — Proposed, Deferred or new; the held anchoring and framing claims, the framing work and the test -->
 
 # CLAIM-1272: Anchoring by nucleation outlasts the anchor
 

@@ -40,7 +40,7 @@ summary: >-
   reason to read the work sooner (the owner, 2026-12-02). The wording is the assistant's (Claude, in this
   session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1364 THEORY-1534 — Deferred, Proposed or Open; the unread source and the entries the expected account is read against -->
+<!-- inactive-ok-file: CLAIM-1364 — Deferred, Proposed or Open; the unread source and the entries the expected account is read against -->
 
 # THEORY-2346: Alienation from technology is culture's exclusion of technical reality
 

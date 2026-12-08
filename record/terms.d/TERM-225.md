@@ -24,7 +24,7 @@ summary: >-
   and maintenance provenance of [TERM-100](TERM-100.md) from capacities to will. The
   wording is A's; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1790 TERM-131 — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- inactive-ok-file: CLAIM-1790 — Proposed, Rejected or new; entries this filing cites as open -->
 
 # TERM-225: volitional provenance
 

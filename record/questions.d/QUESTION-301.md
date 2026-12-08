@@ -29,7 +29,6 @@ summary: >-
   interests that outlast death (Pitcher), and dependence on a future we
   will not see (Scheffler).
 ---
-<!-- inactive-ok-file: THEORY-2225 — Proposed; the reading of Syropoulos, Law, Coleman and Young, 2026-11-22 -->
 <!-- inactive-ok-file: CLAIM-491 THEORY-464 — Proposed, Deferred or Unavailable; the thesis, claims and works the question is organised around, cited as open -->
 
 # QUESTION-301: Is acting for one's legacy, for how one is remembered or for people who will live after one's death, self-interest on a self extended in time, as collectivism on the owner's thesis is self-interest on a self extended across people?

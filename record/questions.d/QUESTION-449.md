@@ -40,8 +40,6 @@ summary: >-
   institutional systems whose standards are "authored elsewhere". This
   asks which way the organizational case goes.
 ---
-<!-- inactive-ok-file: CASE-257 — filed from the exchange of 2026-11-12, Proposed -->
-<!-- inactive-ok-file: CLAIM-624 — Proposed; A's answer to the question this refines, cited for the standard its verdict needs -->
 <!-- inactive-ok-file: THEORY-040 THEORY-328 — Proposed; the two sides of TERM-100's open dispute, cited as such -->
 <!-- inactive-ok-file: THEORY-1560 THEORY-1561 — Proposed; the readings filed with this entry, cited with their standing -->
 

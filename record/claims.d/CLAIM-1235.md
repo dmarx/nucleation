@@ -52,7 +52,6 @@ summary: >-
   The wording is the assistant's (Claude, in this session); adopting it
   is the owner's call.
 ---
-<!-- inactive-ok-file: CASE-388 — Proposed; cited in prose with their standing, whatever it is -->
 
 # CLAIM-1235: Neither-permission-nor-evidence state absorbs
 

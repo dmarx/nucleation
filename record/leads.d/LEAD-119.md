@@ -34,7 +34,6 @@ summary: >-
   [CLAIM-750](../claims.d/CLAIM-750.md) and [QUESTION-476](../questions.d/QUESTION-476.md). Filed by the backlog audit of 2026-11-19.
 ---
 <!-- inactive-ok-file: CASE-293 CLAIM-750 — Proposed; cited in the backlog audit of 2026-11-19 -->
-<!-- inactive-ok-file: CLAIM-1062 — Proposed; the objection to the unit of coding, cited in the note of 2026-12-02 -->
 
 # LEAD-119: Code a corpus of public postmortems for the highest organizational level named among contributing causes and for action items above the reviewing team's authority, internal reviews against independent ones
 

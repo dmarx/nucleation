@@ -52,7 +52,7 @@ summary: >-
 <!-- inactive-ok-file: CLAIM-603 THEORY-1351 — new or Proposed; the assistant's claim on specialization and dependency and a reading it cites, cited as open -->
 
 <!-- inactive-ok-file: THEORY-141 THEORY-418 THEORY-443 — Proposed; accounts the question would test, cited as open -->
-<!-- inactive-ok-file: CASE-173 CASE-171 CASE-177 — Deferred works and Proposed cases of the second pass, cited in the note of 2026-10-27 (later), nothing here rests on them -->
+<!-- inactive-ok-file: CASE-171 — Deferred works and Proposed cases of the second pass, cited in the note of 2026-10-27 (later), nothing here rests on them -->
 
 # QUESTION-277: When formerly autonomous partners come to depend on one another, which of mutual dependence, reproductive cohesion, the distribution of essential functions across genomes, the host's regulatory control and the alignment of selection does each route to dependence bring about, and which of them, alone or together, make the partnership a new evolutionary individual?
 

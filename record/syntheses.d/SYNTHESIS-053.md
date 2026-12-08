@@ -48,7 +48,7 @@ integrates:
 - CASE-174
 - CASE-177
 ---
-<!-- inactive-ok-file: CASE-171 CASE-173 CASE-177 CLAIM-603 — Proposed; components and citations, with their standing -->
+<!-- inactive-ok-file: CASE-171 CLAIM-603 — Proposed; components and citations, with their standing -->
 
 # SYNTHESIS-053: When dependent partners become one is open
 

@@ -39,7 +39,7 @@ summary: One of two answers to the owner's question of 2026-11-23 ([QUESTION-521
   in this session); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-327 TERM-166 CLAIM-1153 — Proposed; the premises, the term and the alternative -->
+<!-- inactive-ok-file: CLAIM-327 CLAIM-1153 — Proposed; the premises, the term and the alternative -->
 
 # CLAIM-1074: Integration is a regenerated whole-level variable
 

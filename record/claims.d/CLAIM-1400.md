@@ -65,8 +65,7 @@ summary: >-
   untested; A says so. The wording is A's; adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-1398 TERM-181 — filed from the same exchange, Proposed -->
-<!-- inactive-ok-file: CLAIM-1287 — Proposed; the held neighbours -->
+<!-- inactive-ok-file: CLAIM-1398 — filed from the same exchange, Proposed -->
 
 # CLAIM-1400: Effective reach, not the objective, sets what an optimizer can harm
 

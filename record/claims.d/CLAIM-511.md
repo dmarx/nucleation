@@ -50,7 +50,6 @@ summary: >-
   and [QUESTION-129](../questions.d/QUESTION-129.md) ask.
 ---
 <!-- inactive-ok-file: ARG-058 — filed from the same exchange, Proposed -->
-<!-- inactive-ok-file: CLAIM-624 — filed from the same exchange, Proposed -->
 
 # CLAIM-511: Self-maintainers ought to keep corrigibility
 

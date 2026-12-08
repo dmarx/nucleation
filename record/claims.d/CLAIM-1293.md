@@ -54,7 +54,7 @@ summary: >-
   ([CLAIM-1239](CLAIM-1239.md)) and the contractual ecology as character
   ([CLAIM-1270](CLAIM-1270.md)). Filed in the owner's voice.
 ---
-<!-- inactive-ok-file: CASE-427 CLAIM-728 CLAIM-1270 — Proposed; cited as filed or held beside this entry, whatever its standing -->
+<!-- inactive-ok-file: CLAIM-728 — Proposed; cited as filed or held beside this entry, whatever its standing -->
 
 # CLAIM-1293: Contracts can form between processes
 

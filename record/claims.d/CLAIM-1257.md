@@ -60,7 +60,7 @@ summary: >-
   that the exclusion is knowingly maintained. Filed in the owner's voice.
 ---
 
-<!-- inactive-ok-file: CLAIM-624 CLAIM-1322 — Proposed or Unavailable; the held neighbours and the claims A48's reply was filed in -->
+<!-- inactive-ok-file: CLAIM-1322 — Proposed or Unavailable; the held neighbours and the claims A48's reply was filed in -->
 
 # CLAIM-1257: Shareholder value as willful ignorance
 

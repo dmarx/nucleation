@@ -102,7 +102,7 @@ summary: >-
   violations contestable; this says who may set the terms of contest. The
   wording is A's; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-624 TERM-124 — Proposed; the record's nearest entries, cited with their standing -->
+<!-- inactive-ok-file: TERM-124 — Proposed; the record's nearest entries, cited with their standing -->
 
 # CLAIM-727: Authority over decision is not over challenge
 

@@ -134,7 +134,6 @@ Deferred; A44's account of them is unverified.
 
 ## Note of 2026-11-26: the exchange "Alignment consequences brainstorm" (ChatGPT, U6–A11, U7–A13)
 
-<!-- inactive-ok-file: CLAIM-1375 — new; the claims of 2026-11-26 that apply this one -->
 
 Two applications, filed as claims of their own.
 

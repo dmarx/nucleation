@@ -97,7 +97,6 @@ summary: >-
   left. The wording is A's; adopting it is the owner's call.
 ---
 <!-- inactive-ok-file: CLAIM-683 — filed from the exchange "Analyze technological civilization trap" or its readings of 2026-11-13, Proposed -->
-<!-- inactive-ok-file: CLAIM-624 — Proposed; the record's nearest entries, cited with their standing -->
 
 # CLAIM-687: Accountability rises with indispensability
 

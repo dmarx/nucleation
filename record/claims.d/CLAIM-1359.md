@@ -53,7 +53,6 @@ summary: >-
 <!-- inactive-ok-file: THEORY-2430 — Proposed, Rejected or new; entries this filing cites as open -->
 
 <!-- inactive-ok-file: CLAIM-1398 — filed from the same exchange, Proposed or Deferred -->
-<!-- inactive-ok-file: SYNTHESIS-087 CLAIM-1287 — Proposed; the held neighbours -->
 
 # CLAIM-1359: Selection alone can make organizations converge on power
 

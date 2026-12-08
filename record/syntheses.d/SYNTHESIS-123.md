@@ -92,7 +92,7 @@ summary: >-
   call.
 ---
 
-<!-- inactive-ok-file: TERM-164 CLAIM-711 TERM-167 SYNTHESIS-122 SYNTHESIS-124 — Proposed; components and neighbouring accounts, cited with their standing -->
+<!-- inactive-ok-file: CLAIM-711 SYNTHESIS-124 — Proposed; components and neighbouring accounts, cited with their standing -->
 
 # SYNTHESIS-123: Response speed is set by chains, not slow parts
 

@@ -43,7 +43,7 @@ summary: >-
   "Contemporary Advertising Ecosystem"); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-1643 TERM-181 — Proposed; neighbours cited as open -->
+<!-- inactive-ok-file: CLAIM-1643 — Proposed; neighbours cited as open -->
 
 # CLAIM-1873: Curators can pool evaluative knowledge without pooling the authority to act on it
 

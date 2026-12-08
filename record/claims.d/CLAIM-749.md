@@ -68,7 +68,7 @@ works:
 - governance-of-becoming
 - organizational-origins-of-misalignment
 ---
-<!-- inactive-ok-file: ARG-058 CLAIM-624 TERM-124 — Proposed; the record's nearest entries, cited with their standing -->
+<!-- inactive-ok-file: ARG-058 TERM-124 — Proposed; the record's nearest entries, cited with their standing -->
 
 # CLAIM-749: Influence alone grounds no duty to answer
 

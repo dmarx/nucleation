@@ -57,7 +57,6 @@ summary: >-
 ---
 
 <!-- inactive-ok-file: CLAIM-1398 — filed from the same exchange, Proposed -->
-<!-- inactive-ok-file: SYNTHESIS-087 — Proposed; the held mechanism A2 §8 cites -->
 
 # CLAIM-1357: Aligning each component does not align what they compose
 

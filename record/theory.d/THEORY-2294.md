@@ -54,7 +54,7 @@ summary: >-
   owner's call.
 ---
 <!-- inactive-ok-file: CLAIM-750 THEORY-2000 — Proposed; the claims this corroborates and the reading of the earlier chapter -->
-<!-- inactive-ok-file: CLAIM-1062 CASE-418 — new; the objection and the specimen filed from the reading -->
+<!-- inactive-ok-file: CASE-418 — new; the objection and the specimen filed from the reading -->
 
 # THEORY-2294: Leaders keep postmortems blameless
 

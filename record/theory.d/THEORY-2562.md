@@ -53,7 +53,7 @@ summary: >-
   the selection-for-fit mechanism he describes would fail his own first
   condition.
 ---
-<!-- inactive-ok-file: CLAIM-1628 TERM-066 — Proposed; entries this account bears on, named and not leaned on -->
+<!-- inactive-ok-file: TERM-066 — Proposed; entries this account bears on, named and not leaned on -->
 
 # THEORY-2562: Affect-intensive social domains invade rather than extend their members' minds
 

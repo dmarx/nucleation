@@ -33,8 +33,7 @@ summary: >-
 <!-- inactive-ok-file: CLAIM-1727 — Proposed, Rejected or new; entries this filing cites as open -->
 <!-- inactive-ok-file: CASE-261 — filed on 2026-11-13 from the remaining items of the exchange "Analyze technological civilization trap", Proposed -->
 <!-- inactive-ok-file: THEORY-1820 THEORY-1816 — Proposed, filed 2026-11-12 -->
-<!-- inactive-ok-file: CLAIM-603 CLAIM-614 CLAIM-624 — Proposed; the record's nearest claims, cited with their standing -->
-<!-- inactive-ok-file: CASE-257 — filed from the same exchange, Proposed -->
+<!-- inactive-ok-file: CLAIM-603 — Proposed; the record's nearest claims, cited with their standing -->
 
 # QUESTION-461: When an organization comes to depend on the contributions of participants it subordinates, under what conditions does that dependence increase their effective authority over it, and under what conditions does the organization instead reproduce the arrangements that keep their indispensable contributions from becoming effective claims on it?
 

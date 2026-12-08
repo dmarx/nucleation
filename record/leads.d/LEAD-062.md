@@ -35,7 +35,6 @@ summary: >-
   [QUESTION-301](../questions.d/QUESTION-301.md), [QUESTION-299](../questions.d/QUESTION-299.md) and [NOTE-1280](../notes.d/NOTE-1280.md). Filed by the backlog audit of
   2026-11-19.
 ---
-<!-- inactive-ok-file: THEORY-2225 — Proposed; the reading of Syropoulos, Law, Coleman and Young, 2026-11-22 -->
 
 # LEAD-062: Find or design a study that measures the self's extent apart from caring and tests whether concern for future people and for one's legacy follows it, including legacy priming where no one will know
 

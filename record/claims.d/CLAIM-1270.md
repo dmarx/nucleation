@@ -66,7 +66,6 @@ summary: >-
   is A's (ChatGPT, in the exchange 'Memes, Contracts, and Systemic
   Normativity'); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: ARG-241 CASE-427 — Proposed; cited as filed or held beside this entry, whatever its standing -->
 
 # CLAIM-1270: Process contracts hide in ordinary behaviour
 

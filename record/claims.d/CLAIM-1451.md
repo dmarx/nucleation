@@ -53,7 +53,7 @@ summary: >-
   question". The wording is A's (ChatGPT, in the exchange of 2026-11-26);
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: ARG-268 CLAIM-472 CLAIM-181 — Proposed; the argument filed beside this claim, and held claims cited -->
+<!-- inactive-ok-file: ARG-268 CLAIM-472 — Proposed; the argument filed beside this claim, and held claims cited -->
 
 # CLAIM-1451: A grammar revision can make an inert distinction consequential
 

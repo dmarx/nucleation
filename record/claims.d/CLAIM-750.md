@@ -163,7 +163,7 @@ The first coded corpus bearing on this claim's prediction is [CASE-335](../cases
 No status changes.
 
 ## Note of 2026-11-22: the SRE workbook read: the mechanism corroborated, an exemplar that fits, and an objection to the unit
-<!-- inactive-ok-file: THEORY-2285 CASE-418 ARG-219 CLAIM-1062 — new; filed by the lead run on 2026-11-22 -->
+<!-- inactive-ok-file: THEORY-2285 CASE-418 ARG-219 — new; filed by the lead run on 2026-11-22 -->
 
 Read for [LEAD-189](../leads.d/LEAD-189.md) on 2026-11-22: Google's SRE workbook chapter on postmortem culture ([THEORY-2294](../theory.d/THEORY-2294.md), [NOTE-2391](../notes.d/NOTE-2391.md)), which now `corroborates` this claim, and the SRE book's example postmortem ([THEORY-2285](../theory.d/THEORY-2285.md), [NOTE-2386](../notes.d/NOTE-2386.md)).
 

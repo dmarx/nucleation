@@ -57,7 +57,7 @@ summary: >-
   and predicts that motivation follows that criterion and not caring
   alone.
 ---
-<!-- inactive-ok-file: CLAIM-491 THEORY-1114 — Proposed, Open or Deferred; the thesis objected to, its question, an unread work and a reading named as an example -->
+<!-- inactive-ok-file: CLAIM-491 — Proposed, Open or Deferred; the thesis objected to, its question, an unread work and a reading named as an example -->
 
 # CLAIM-492: Self-interest by definition rules nothing out
 

@@ -51,7 +51,6 @@ summary: >-
   criteria are the assistant's (Claude, in this session), and adopting
   them is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-250 — Proposed, or cited for what it holds; the hypothesis tested and the limits the test must respect, cited on 2026-11-26 -->
 
 # LEAD-293: Pilot synthesis-mediated compaction on one mature argument cluster: a compact working representation of what its synthesis integrates, tested on understanding, applying, challenging and revising after a premise is withdrawn
 

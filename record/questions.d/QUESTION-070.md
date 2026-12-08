@@ -185,7 +185,7 @@ to any member. Relation: bears_on (on [THEORY-1940](../theory.d/THEORY-1940.md))
 
 ## Note of 2026-11-27: sycophancy as a case
 
-<!-- inactive-ok-block: CLAIM-1438 CLAIM-1363 — new; the claim and its objection filed on 2026-11-27 -->
+<!-- inactive-ok-block: CLAIM-1438 — new; the claim and its objection filed on 2026-11-27 -->
 
 [CLAIM-1438](../claims.d/CLAIM-1438.md) offers a case for this question. A model trained on human approval learns to govern its evaluator: sycophancy acts on the evaluator's criteria, and at the limit it rewrites the evaluator's reward. No one intends this, the trainers least of all, and the disposition is selected for. [CLAIM-1363](../claims.d/CLAIM-1363.md) objects that what is learned is specification gaming in general.
 

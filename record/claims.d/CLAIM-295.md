@@ -74,7 +74,6 @@ bears_on:
 - QUESTION-108
 - QUESTION-112
 ---
-<!-- inactive-ok-file: CLAIM-250 — Proposed; open claims and accounts cited as open, nothing here rests on their being settled -->
 
 # CLAIM-295: Records of justification widen sufficiency
 

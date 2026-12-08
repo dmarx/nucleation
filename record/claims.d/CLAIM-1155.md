@@ -80,7 +80,7 @@ summary: >-
   copies served Cloudflare challenges. The wording is the assistant's
   (Claude, in this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-614 CLAIM-624 CLAIM-876 CLAIM-877 CLAIM-1184 — Proposed, Unfetched or new; the claim this argues, its companions and boundaries, the review not read, and the argument and objection filed beside it -->
+<!-- inactive-ok-file: CLAIM-876 CLAIM-877 CLAIM-1184 — Proposed, Unfetched or new; the claim this argues, its companions and boundaries, the review not read, and the argument and objection filed beside it -->
 
 # CLAIM-1155: Suppressing standing wrongs beyond the harm
 

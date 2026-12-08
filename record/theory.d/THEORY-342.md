@@ -61,7 +61,6 @@ bears_on:
 - QUESTION-338
 ---
 <!-- inactive-ok-file: THEORY-331 — Proposed, Rejected or new; entries this filing cites as open -->
-<!-- inactive-ok-file: CLAIM-295 — Proposed; open claims and accounts cited as open, nothing here rests on their being settled -->
 
 # THEORY-342: Training and search compute trade log-linearly
 

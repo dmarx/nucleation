@@ -35,7 +35,6 @@ summary: >-
   depends on one constraint; closure is the mutual dependence of several.
   A stand-in, in part, for [LIT-536](../literature.d/LIT-536.md).
 ---
-<!-- inactive-ok-file: THEORY-072 — Proposed; the account this one bears on -->
 
 # THEORY-2221: Regulation is second-order control
 

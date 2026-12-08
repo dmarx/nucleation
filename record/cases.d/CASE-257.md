@@ -80,7 +80,6 @@ summary: >-
   whether seating, casting and colonial law kept the contributions from
   giving standing, as an interpretation for QUESTION-461 to test.
 ---
-<!-- inactive-ok-file: CLAIM-614 CLAIM-624 — Proposed; the claims A6 §5 read the case against, cited with their standing -->
 
 # CASE-257: Public theatres of colonial Saint-Domingue
 

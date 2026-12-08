@@ -52,7 +52,7 @@ works:
 - organizational-origins-of-misalignment
 ---
 
-<!-- inactive-ok-file: CLAIM-711 TERM-167 — Proposed; cited in this filing of 2026-11-23 (third share) -->
+<!-- inactive-ok-file: CLAIM-711 — Proposed; cited in this filing of 2026-11-23 (third share) -->
 
 # CLAIM-1070: Governance includes temporal response structure
 

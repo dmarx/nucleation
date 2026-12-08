@@ -21,7 +21,6 @@ summary: >-
   filed beside it, Proposed ([TERM-098](../terms.d/TERM-098.md)); this question asks what would settle it.
 ---
 <!-- inactive-ok-file: CASE-331 — new; the run of LEAD-172, filed 2026-11-22 -->
-<!-- inactive-ok-file: TERM-131 — Proposed; cited in this filing of 2026-11-19 -->
 <!-- inactive-ok-file: CASE-409 CASE-394 CASE-403 CLAIM-1092 CLAIM-1059 — Proposed; filed by the lead run of 2026-11-23 -->
 
 # QUESTION-360: When does a learned distinction become a concept rather than a discriminator or a habit (by being reused systematically, transferring to counterfactual cases, integrating with other capacities, or being correctable), is the transition graded or categorical, and how is a concept told apart from the organization that realizes it and from the thing it is about?

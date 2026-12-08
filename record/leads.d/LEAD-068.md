@@ -38,7 +38,6 @@ summary: >-
   on it. Named in [CLAIM-464](../claims.d/CLAIM-464.md) and [CASE-285](../cases.d/CASE-285.md). Filed by the backlog audit of
   2026-11-19.
 ---
-<!-- inactive-ok-file: CLAIM-710 — Proposed; cited in the backlog audit of 2026-11-19 -->
 
 # LEAD-068: Compare two arrangements whose overseer has the same authority and resources and that differ only in how fast the acting institution can act
 

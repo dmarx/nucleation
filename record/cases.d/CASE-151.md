@@ -46,7 +46,6 @@ reported_in:
 ---
 <!-- inactive-ok-file: ARG-071 — filed from the same exchange, Proposed -->
 <!-- inactive-ok-file: CLAIM-432 — Proposed; cited in the note of 2026-11-07 -->
-<!-- inactive-ok-file: CLAIM-624 — filed from the same exchange, Proposed -->
 
 # CASE-151: Wells Fargo's Community Bank, 2002–2016
 

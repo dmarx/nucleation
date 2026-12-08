@@ -66,7 +66,7 @@ summary: >-
   any institution. The wording is the assistant's (Claude, in this
   session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-710 CLAIM-711 CLAIM-730 — Proposed; the design this study carries out and the entries it bears on -->
+<!-- inactive-ok-file: CLAIM-711 CLAIM-730 — Proposed; the design this study carries out and the entries it bears on -->
 
 # CASE-316: Oversight against acting speed, queueing run
 

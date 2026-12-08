@@ -38,7 +38,6 @@ summary: >-
   defining it. The sense is the assistant's assembly of those entries;
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1270 CLAIM-1280 — Proposed; the entries the term assembles -->
 
 # TERM-176: organizational contract
 
