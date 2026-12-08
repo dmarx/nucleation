@@ -2,7 +2,7 @@
 number: 1262
 status: Active
 status_note: >-
-  On 2026-12-08: Its ground LIT-3216 is read (NOTE-tmpfkuhu). The
+  On 2026-12-08: Its ground [LIT-3216](../literature.d/LIT-3216.md) is read ([NOTE-tmpfkuhu](../notes.d/NOTE-tmpfkuhu.md)). The
   chapter bears out the narrowed statement: an alert fires on a set
   share of the budget spent per window, and its urgency, page or
   ticket, follows the rate. The step from a page or ticket to an
@@ -121,8 +121,8 @@ A5 §7 (ChatGPT, 2026-11-28) cites this claim correctly, burn-rate alerting as "
 
 ## Note of 2026-12-08: Thurgood et al., Alerting on SLOs, read
 
-LIT-3216 was read in full (NOTE-tmpfkuhu, THEORY-tmpry50e); the support
-judgement is ARG-tmppihgg. The chapter supports the claim in a narrower
+[LIT-3216](../literature.d/LIT-3216.md) was read in full ([NOTE-tmpfkuhu](../notes.d/NOTE-tmpfkuhu.md), [THEORY-tmpry50e](../theory.d/THEORY-tmpry50e.md)); the support
+judgement is [ARG-tmppihgg](../arguments.d/ARG-tmppihgg.md). The chapter supports the claim in a narrower
 form.
 
 **What it supports.** Its rules are scaled by the objective and the window,

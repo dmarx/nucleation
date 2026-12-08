@@ -26,25 +26,25 @@ line:
 works:
 - governance-of-becoming
 summary: >-
-  A support judgement made when LIT-3216 was read for CLAIM-1262, which
-  rests on it alone (NOTE-tmpfkuhu). The chapter carries the claim's first
+  A support judgement made when [LIT-3216](../literature.d/LIT-3216.md) was read for [CLAIM-1262](../claims.d/CLAIM-1262.md), which
+  rests on it alone ([NOTE-tmpfkuhu](../notes.d/NOTE-tmpfkuhu.md)). The chapter carries the claim's first
   clause and its mechanism, and not its last clause as worded; the
   narrower wording it does carry is in the claim's dated note of
-  2026-12-08. The claim's standing lives on CLAIM-1262. The wording is the
+  2026-12-08. The claim's standing lives on [CLAIM-1262](../claims.d/CLAIM-1262.md). The wording is the
   assistant's (Claude, in this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: THEORY-tmpry50e CLAIM-1262 — Proposed or new; the reading and the claim it concludes -->
+<!-- inactive-ok-file: THEORY-tmpry50e — Proposed or new; the reading and the claim it concludes -->
 
 # ARG-tmppihgg: Alerting on SLOs, read, supports mobilization scaled by tolerance and horizon but not ranking by cost to the allowance
 
 ## The inference
 
-CLAIM-1262 says corrective mobilization "can be scaled by its tolerance
+[CLAIM-1262](../claims.d/CLAIM-1262.md) says corrective mobilization "can be scaled by its tolerance
 and horizon rather than by the bare size of a discrepancy", that burn-rate
 alerting "recruits response by how fast an error budget is being spent
 relative to its window", and that "a small sustained discrepancy and a
 large brief one are ranked by what they cost the allowance". The chapter
-(THEORY-tmpry50e) gives:
+([THEORY-tmpry50e](../theory.d/THEORY-tmpry50e.md)) gives:
 
 - the scaling: "Burn rate is how fast, relative to the SLO, the service
   consumes the error budget"; "Five percent of a 30-day error budget spend
@@ -89,4 +89,4 @@ So the first two clauses of the claim are what the chapter recommends.
 
 The inference holds for the claim's first two clauses and its mechanism,
 and fails for its last clause as worded. It supports a narrower claim,
-stated in CLAIM-1262's dated note of 2026-12-08.
+stated in [CLAIM-1262](../claims.d/CLAIM-1262.md)'s dated note of 2026-12-08.

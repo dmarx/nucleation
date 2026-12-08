@@ -35,16 +35,15 @@ date: '2026-12-08'
 source:
 - LIT-3216
 summary: >-
-  Thurgood et al. (2018), read in NOTE-tmpfkuhu. Proposed: guidance from
+  Thurgood et al. (2018), read in [NOTE-tmpfkuhu](../notes.d/NOTE-tmpfkuhu.md). Proposed: guidance from
   Google's practice, argued by arithmetic on one 99.9%, 30-day example, with
-  no data on how the rules performed. CLAIM-1262 grounds on the chapter;
+  no data on how the rules performed. [CLAIM-1262](../claims.d/CLAIM-1262.md) grounds on the chapter;
   it supports that claim in a narrower form (ARG filed with this reading).
 ---
-<!-- inactive-ok-file: CLAIM-1262 — Proposed; the claim the reading bears on -->
 
 # THEORY-tmpry50e: Alerting on the share of an error budget spent per window, at several burn rates, beats alerting on the present error rate
 
-Thurgood et al. (2018), LIT-3216, read in NOTE-tmpfkuhu.
+Thurgood et al. (2018), [LIT-3216](../literature.d/LIT-3216.md), read in [NOTE-tmpfkuhu](../notes.d/NOTE-tmpfkuhu.md).
 
 ## The account
 

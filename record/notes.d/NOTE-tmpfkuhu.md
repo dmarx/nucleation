@@ -152,7 +152,7 @@ with very high objectives.
 
 ## Bearing on the record
 
-- **CLAIM-1262** (grounded on this chapter alone): supported in a narrower
+- **[CLAIM-1262](../claims.d/CLAIM-1262.md)** (grounded on this chapter alone): supported in a narrower
   form; see its dated note of 2026-12-08 and the argument filed with this
   reading. What the chapter supports: alerting is scaled by tolerance and
   horizon rather than by the bare present error rate (C2, C3; the 0.02%
@@ -166,11 +166,11 @@ with very high objectives.
   fill (that the rules do not use the remaining budget) is borne out: no
   rule in the chapter mentions it, and "exhaust the error budget" is
   always the whole window's budget at the present rate.
-- **CLAIM-1262's "corrective mobilization"** is, in the chapter, a
+- **[CLAIM-1262](../claims.d/CLAIM-1262.md)'s "corrective mobilization"** is, in the chapter, a
   notification to a human, page or ticket (footnote 2). Its "the
   requirements of the organization" (Table 5-9) is the nearest the chapter
   comes to the organizational reading, which is the claim's own.
-- The reading is filed as THEORY-tmpry50e, Proposed; the support judgement on CLAIM-1262 as ARG-tmppihgg.
+- The reading is filed as [THEORY-tmpry50e](../theory.d/THEORY-tmpry50e.md), Proposed; the support judgement on [CLAIM-1262](../claims.d/CLAIM-1262.md) as [ARG-tmppihgg](../arguments.d/ARG-tmppihgg.md).
 
 ## Limitations
 
@@ -189,5 +189,5 @@ with very high objectives.
 
 - Whether organizations using these rules in fact respond in the order the
   rules rank, and whether the error-budget policy (Appendix B of the
-  workbook, LIT-3260) is where the remaining budget enters, as CLAIM-1262's
+  workbook, [LIT-3260](../literature.d/LIT-3260.md)) is where the remaining budget enters, as [CLAIM-1262](../claims.d/CLAIM-1262.md)'s
   gap fill supposes.

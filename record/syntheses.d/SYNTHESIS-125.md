@@ -220,7 +220,7 @@ integrates:
 - ARG-256
 ---
 
-<!-- inactive-ok-file: ARG-248 ARG-251 ARG-252 ARG-258 ARG-259 ARG-260 CLAIM-1219 CLAIM-1254 CLAIM-1262 CLAIM-1274 CLAIM-1294 CLAIM-1295 CLAIM-1315 CLAIM-1322 CLAIM-1328 CLAIM-1339 — Proposed or new; filed from the exchange 'Memes, Contracts, and Systemic Normativity' or the owner's sidebars, in this pull request -->
+<!-- inactive-ok-file: ARG-248 ARG-251 ARG-252 ARG-258 ARG-259 ARG-260 CLAIM-1219 CLAIM-1254 CLAIM-1274 CLAIM-1294 CLAIM-1295 CLAIM-1315 CLAIM-1322 CLAIM-1328 CLAIM-1339 — Proposed or new; filed from the exchange 'Memes, Contracts, and Systemic Normativity' or the owner's sidebars, in this pull request -->
 <!-- inactive-ok-file: CLAIM-683 CLAIM-728 CLAIM-750 — Proposed; held entries the audited syntheses cite or drop -->
 
 # SYNTHESIS-125: Memes, Contracts exchange: norms from reliance
