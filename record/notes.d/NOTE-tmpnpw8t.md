@@ -208,3 +208,15 @@ Whether membership robustness can ever be told from supplied maintenance
 without a production graph of the group's constraints. Whether a norm with
 no failure condition is intrinsic normativity in the source conditions'
 sense.
+
+## Note of 2026-12-08: the works it quotes at second hand, now held
+
+This reading quotes or relies on the works below only as the work read
+reports them. Each now has an entry, so that the quotation can be traced
+(ADR-114, point 5); none of them was read for this note.
+
+- **Novick and Weiner 1957**: LIT-tmp2frx7, registered Deferred on 2026-12-08, unread.
+- **Di Paolo, Buhrmann and Barandiaran 2017**: LIT-tmpuyhhh, registered Deferred on 2026-12-08, unread.
+- **Dworkin 1986**: LIT-3240, already held, Deferred.
+- **List and Pettit 2011**: LIT-391, already held.
+- **Bratman 2022**: LIT-3386, already held.

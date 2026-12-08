@@ -237,3 +237,17 @@ statement for conscious experience.
   present anticipation rather than causing present traces that do?
 - At what separation of time scales does the paper's local-global
   reciprocal causation become the slaving it cites?
+
+## Note of 2026-12-08: the works it quotes at second hand, now held
+
+This reading quotes or relies on the works below only as the work read
+reports them. Each now has an entry, so that the quotation can be traced
+(ADR-114, point 5); none of them was read for this note.
+
+- **Kirchhoff 2015**: LIT-tmpp43ye, registered Deferred on 2026-12-08, unread.
+- **Carruthers 2015**: LIT-tmpoxaru, registered Deferred on 2026-12-08, unread.
+- **Fuchs and De Jaegher 2009**: LIT-tmpfo2c0, registered Deferred on 2026-12-08, unread.
+- **Tronick et al. 1978**: LIT-tmp2qzn3, registered Deferred on 2026-12-08, unread.
+- **Hutto 2005**: LIT-tmpphab4, registered Deferred on 2026-12-08, unread.
+- **Thompson 2007**: LIT-tmpdjcwa, registered Deferred on 2026-12-08, unread.
+- **Hurley 2010**: LIT-tmp6s6qr, already held.

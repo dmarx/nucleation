@@ -198,3 +198,13 @@ mechanism once its parthood condition is set aside.
 Whether an input-side top-down experiment (Ψin to Ψout) escapes the
 common-cause argument, or only shows causal betweenness, which the
 argument never denied.
+
+## Note of 2026-12-08: the works it quotes at second hand, now held
+
+This reading quotes or relies on the works below only as the work read
+reports them. Each now has an entry, so that the quotation can be traced
+(ADR-114, point 5); none of them was read for this note.
+
+- **Ballard et al. 1995**: LIT-tmp8a6dg, registered Deferred on 2026-12-08, unread.
+- **Craver 2007**: LIT-832, already held, Unavailable.
+- **Woodward 2015**: LIT-tmpv404y, registered Deferred on 2026-12-08, unread.

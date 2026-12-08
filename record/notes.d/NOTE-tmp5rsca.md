@@ -216,3 +216,13 @@ No instruction for machine-learning practice.
 
 What would separate invasion from formation a person would endorse on
 reflection, when the endorsing outlook is itself formed by the domain.
+
+## Note of 2026-12-08: the works it quotes at second hand, now held
+
+This reading quotes or relies on the works below only as the work read
+reports them. Each now has an entry, so that the quotation can be traced
+(ADR-114, point 5); none of them was read for this note.
+
+- **Gregg 2011**: LIT-tmp9pd3i, registered Deferred on 2026-12-08, unread.
+- **Berardi 2009**: LIT-tmpk0qrt, registered Deferred on 2026-12-08, unread.
+- **Boltanski & Chiapello 2005**: LIT-tmpxcwg7, registered Deferred on 2026-12-08, unread.

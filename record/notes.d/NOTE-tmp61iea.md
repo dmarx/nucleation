@@ -267,3 +267,11 @@ Filed from it: [THEORY-tmplre4u](../theory.d/THEORY-tmplre4u.md).
   the group does not already do?
 - What are the persistence conditions through gradual total turnover
   (fn 44)?
+
+## Note of 2026-12-08: the works it quotes at second hand, now held
+
+This reading quotes or relies on the works below only as the work read
+reports them. Each now has an entry, so that the quotation can be traced
+(ADR-114, point 5); none of them was read for this note.
+
+- **Ritchie 2020**: LIT-486, already held.

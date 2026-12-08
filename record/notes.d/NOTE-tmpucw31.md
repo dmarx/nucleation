@@ -222,3 +222,18 @@ Whether institutions run on reliance alone decline faster than comparable
 ones with relational trust, and whether atrophy of cognitive or relational
 capacities is the route, are left open; a longitudinal comparison of such
 institutions would bear on both.
+
+## Note of 2026-12-08: the works it quotes at second hand, now held
+
+This reading quotes or relies on the works below only as the work read
+reports them. Each now has an entry, so that the quotation can be traced
+(ADR-114, point 5); none of them was read for this note.
+
+- **Hawley 2014**: LIT-tmp8m8ti, registered Deferred on 2026-12-08, unread.
+- **Hawley 2017**: LIT-tmp6476c, registered Deferred on 2026-12-08, unread.
+- **Petracca & Gallagher 2020**: LIT-tmpmi4fo, registered Deferred on 2026-12-08, unread.
+- **Slors 2019**: LIT-tmpg4js6, registered Deferred on 2026-12-08, unread.
+- **Altay et al. 2021**: LIT-tmps8725, registered Deferred on 2026-12-08, unread.
+- **Denzau & North 1994**: LIT-tmp362za, registered Deferred on 2026-12-08, unread; named here only in a list.
+- **Clark 2008**: LIT-412, already held, Unavailable.
+- **Gallagher 2013**: LIT-tmpx9no5, already held.

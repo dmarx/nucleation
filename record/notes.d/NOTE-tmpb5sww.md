@@ -269,3 +269,14 @@ intentionality".
 - The applied conclusions move from "the affordance exists" to "resources
   are wasted" (vacant buildings, pp.185, 201) without the step on access.
 - Read in translation; the English wording is not checked here.
+
+## Note of 2026-12-08: the works it quotes at second hand, now held
+
+This reading quotes or relies on the works below only as the work read
+reports them. Each now has an entry, so that the quotation can be traced
+(ADR-114, point 5); none of them was read for this note.
+
+- **Gibson**: LIT-1065, already held, Unavailable.
+- **Wittgenstein, Philosophical Investigations**: LIT-tmpft35d, registered Deferred on 2026-12-08, unread.
+- **Chemero 2003**: LIT-tmphaaz1, registered Deferred on 2026-12-08, unread.
+- **Bruineberg & Rietveld 2014**: LIT-tmpv2ncc, registered Deferred on 2026-12-08, unread.

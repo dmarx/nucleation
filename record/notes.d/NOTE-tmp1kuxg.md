@@ -237,3 +237,14 @@ p. 316), Krickel (2020, pp. 548, 554) and Ballard et al. (1995).
   slows the task shows saccades matter causally; the step to "component"
   rests on the parthood condition.
 - **The 2021 arguments are reported, not reproduced.**
+
+## Note of 2026-12-08: the works it quotes at second hand, now held
+
+This reading quotes or relies on the works below only as the work read
+reports them. Each now has an entry, so that the quotation can be traced
+(ADR-114, point 5); none of them was read for this note.
+
+- **Woodward 2008**: LIT-tmpapyam, registered Deferred on 2026-12-08, unread.
+- **Woodward 2015**: LIT-tmpv404y, registered Deferred on 2026-12-08, unread.
+- **Krickel 2020**: LIT-tmpeg1pa, registered Deferred on 2026-12-08, unread.
+- **Ballard et al. 1995**: LIT-tmp8a6dg, registered Deferred on 2026-12-08, unread.

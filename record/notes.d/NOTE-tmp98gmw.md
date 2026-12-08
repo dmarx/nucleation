@@ -248,3 +248,22 @@ How a practice with no represented rule fixes what counts as a mistake;
 what would make coordination a criterion rather than a description; and
 whether an empirical contrast (rule knowledge among expert traders, say)
 could tell the practice view from a dynamic mental-model view.
+
+## Note of 2026-12-08: the works it quotes at second hand, now held
+
+This reading quotes or relies on the works below only as the work read
+reports them. Each now has an entry, so that the quotation can be traced
+(ADR-114, point 5); none of them was read for this note.
+
+- **Frolov 2023a**: LIT-tmpo6iw0, registered Deferred on 2026-12-08, unread; the paper's reference list gives it as "Post-Northian institutional economics", Journal of Institutional Economics 19.
+- **Frolov 2024**: LIT-tmp1q601, registered Deferred on 2026-12-08, unread.
+- **Denzau & North 1994**: LIT-tmp362za, registered Deferred on 2026-12-08, unread.
+- **Beck 2024**: LIT-tmp1gc0g, registered Deferred on 2026-12-08, unread.
+- **Hindriks 2013**: LIT-tmpflyct, registered Deferred on 2026-12-08, unread.
+- **Hurley 1998**: LIT-tmpw0dir, registered Deferred on 2026-12-08, unread.
+- **Gode & Sunder 1993**: LIT-tmpvn1ig, registered Deferred on 2026-12-08, unread.
+- **Clark and Chalmers (the parity criteria)**: LIT-097, already held, Active.
+- **Hindriks & Guala 2015**: LIT-481, already held.
+
+Not identified, so given no entry: Taylor; Bourdieu. The note names no
+work by title, and the registrar could not settle one from the reference list.

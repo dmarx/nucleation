@@ -281,3 +281,16 @@ chapter quotes them.
 - Does a group that passes individuality also pass asymmetry and
   normativity? Chapter 2 ("The Normativity of Group Agents"), unread, may
   take this up.
+
+## Note of 2026-12-08: the works it quotes at second hand, now held
+
+This reading quotes or relies on the works below only as the work read
+reports them. Each now has an entry, so that the quotation can be traced
+(ADR-114, point 5); none of them was read for this note.
+
+- **Di Paolo and Thompson 2014**: LIT-tmpcp93z, registered Deferred on 2026-12-08, unread.
+- **Di Paolo et al. 2017**: LIT-tmpuyhhh, registered Deferred on 2026-12-08, unread.
+- **Jonas 1966**: LIT-tmppy3x5, registered Deferred on 2026-12-08, unread.
+- **Rovane 2019**: LIT-tmpqui4g, registered Deferred on 2026-12-08, unread.
+- **Tuomela 2013**: LIT-tmptdr78, registered Deferred on 2026-12-08, unread.
+- **List and Pettit 2011**: LIT-391, already held, Unavailable.

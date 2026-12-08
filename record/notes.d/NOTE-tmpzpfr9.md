@@ -159,3 +159,13 @@ interconnected" (p. 5), not by the group's resemblance to its past.
 Whether a preregistered replication finds the effect on PCC and the
 mediation; whether the cultural or the historical dimension carries it,
 which the paper does not separate.
+
+## Note of 2026-12-08: the works it quotes at second hand, now held
+
+This reading quotes or relies on the works below only as the work read
+reports them. Each now has an entry, so that the quotation can be traced
+(ADR-114, point 5); none of them was read for this note.
+
+- **Sani et al. 2007**: LIT-tmp7529g, registered Deferred on 2026-12-08, unread.
+- **Castano et al. 2002**: LIT-1719, already held, Active.
+- **Sani & Reicher 2000**: LIT-tmp03k8l, already held.

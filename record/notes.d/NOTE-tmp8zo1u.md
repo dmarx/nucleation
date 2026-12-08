@@ -207,3 +207,15 @@ Filed as [THEORY-tmptao4j](../theory.d/THEORY-tmptao4j.md). Dated notes on each 
 - The relation between the two planes is stated by analogy to Deleuze and
   Guattari (note 13), not shown.
 - The "critical purpose" it announces (p. 7) is not carried out here.
+
+## Note of 2026-12-08: the works it quotes at second hand, now held
+
+This reading quotes or relies on the works below only as the work read
+reports them. Each now has an entry, so that the quotation can be traced
+(ADR-114, point 5); none of them was read for this note.
+
+- **Gregg 2011**: LIT-tmp9pd3i, registered Deferred on 2026-12-08, unread.
+- **Boltanski & Chiapello 2005**: LIT-tmpxcwg7, registered Deferred on 2026-12-08, unread.
+
+Not identified, so given no entry: Deleuze & Guattari. The note names no
+work by title, and the registrar could not settle one from the reference list.
