@@ -1,6 +1,6 @@
 ---
 number: 1184
-status: Proposed
+status: Superseded
 status_note: >-
   On 2026-11-23: The argument that answers it, ARG-228, is Proposed, and
   it rests on CLAIM-723 and grounds on THEORY-1972, both Proposed. So
@@ -11,6 +11,11 @@ status_note: >-
   On 2026-12-08: ARG-228, CLAIM-723 and THEORY-1972 are now Active, so
   the objection is answered by a held argument. Whether it goes
   Rejected is the owner's call, and the call is now open.
+
+  On 2026-12-08: Superseded by its negation, CLAIM-tmpizy65, held at
+  the owner's word: "the demonstrated rejection of claim-1184 is
+  sufficiently significant that we should supersede it with its
+  negation as a held claim". ARG-228's construction answers it.
 formerly:
 - CLAIM-tmpvv7fw
 title: 'Standing matters only through harm'
@@ -20,7 +25,14 @@ statement: >-
   harm it lets continue or risks, and where the harm's course is fixed by
   causes contest could not touch, reproducing the projections that defeat it
   adds no wrong beyond the harm
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-08'
+  note: >-
+    Superseded by CLAIM-tmpizy65, its negation, at the owner's word of
+    2026-12-08; `superseded_by` added. The objection's statement is
+    unchanged.
 role: counter
 warrant: interpretive
 tags:
@@ -33,6 +45,8 @@ line:
 works:
 - governance-of-becoming
 - organizational-origins-of-misalignment
+superseded_by:
+- CLAIM-tmpizy65
 objects_to:
 - CLAIM-1155
 - CLAIM-614
