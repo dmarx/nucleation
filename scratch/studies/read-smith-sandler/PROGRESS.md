@@ -60,7 +60,8 @@
 
 ## Next
 
-- ARGs: Smith (via review) for CLAIM-tmp6xlma; Sandler for CLAIM-tmpu0paj.
+- ARGs filed: ARG-tmpxdaig (Smith via review, source, to CLAIM-tmp6xlma),
+  ARG-tmp71xxl (Sandler, source, to CLAIM-tmpu0paj), both Proposed.
 - Dated notes: CLAIM-tmp6xlma, CLAIM-tmpu0paj, QUESTION-tmpd5714; also
   QUESTION-tmph7lpw, THEORY-tmpt5rac, THEORY-tmph2pur, CLAIM-1991,
   LEAD-tmphpys4.
