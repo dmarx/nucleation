@@ -25,3 +25,19 @@ the form).
 `results.jsonl` is append-only, one line per item; a rerun skips the items
 already there. Delete it to start over. `summarize.py` prints the tables
 the CASE quotes.
+
+## Run of 2026-12-09: the threshold τ, and a measured closure
+
+`tau.py` reads τ's candidates against the forms (see its docstring):
+the null of ρ over 2000 random member sets of the form's size, swaps of
+cluster members for drifting ones, the two halves of the realized window,
+the kink's best segment against the best vacuum segment of the same
+length, and a cross-validated linear-Gaussian transfer entropy into each
+form's macro variable with weak noise added. Results go to
+`tau_results.jsonl` (append-only, resumable); `summarize_tau.py` prints
+the tables into `tau_summary.txt`. The `te|*` and `teco|*` items are
+first passes kept for the record; the CASE reports the `tepca|*` items.
+
+    python3 -m pytest -q test_tau.py        # 7 tests
+    python3 -I tau.py                       # about 10 minutes on one core
+    python3 -I summarize_tau.py > tau_summary.txt

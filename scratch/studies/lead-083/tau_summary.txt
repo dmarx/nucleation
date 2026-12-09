@@ -1,0 +1,48 @@
+Kuramoto: form against 2000 random sets of its size
+  B structural       form      1.883  null q50 1.883 q95 1.883 q99 1.883 max 1.883  p 0.6482  passes tau^2=ln n for n<=34; singled out: none
+  B realized_signed  form      0.814  null q50 0.253 q95 0.295 q99 0.311 max 0.325  p 0.0005  passes tau^2=ln n for n<=1; singled out: none
+  B realized_abs     form      1.458  null q50 1.234 q95 1.281 q99 1.304 max 1.334  p 0.0005  passes tau^2=ln n for n<=8; singled out: n in [6, 8]
+  C structural       form     40.000  null q50 0.164 q95 0.401 q99 0.484 max 0.660  p 0.0005  passes tau^2=ln n for n<=any; singled out: n >= 2
+  C realized_signed  form  10780.751  null q50 0.154 q95 0.403 q99 0.498 max 0.679  p 0.0005  passes tau^2=ln n for n<=any; singled out: n >= 2
+  C realized_abs     form     46.705  null q50 0.156 q95 0.398 q99 0.492 max 0.671  p 0.0005  passes tau^2=ln n for n<=any; singled out: n >= 2
+
+Kink: best segment holding it against best vacuum segment of the same length
+  h 1.0   length 2.0   kink 2.506 vacuum 2.000 ratio 1.25  singled out under tau^2=ln n: n in [55, 534]
+  h 1.0   length 3.0   kink 1.852 vacuum 1.414 ratio 1.31  singled out under tau^2=ln n: n in [8, 30]
+  h 1.0   length 4.0   kink 1.657 vacuum 1.000 ratio 1.66  singled out under tau^2=ln n: n in [3, 15]
+  h 1.0   length 6.0   kink 1.577 vacuum 0.555 ratio 2.84  singled out under tau^2=ln n: n in [2, 12]
+  h 1.0   length 8.0   kink 1.567 vacuum 0.347 ratio 4.51  singled out under tau^2=ln n: n in [2, 11]
+  h 1.0   length 12.0  kink 1.565 vacuum 0.171 ratio 9.15  singled out under tau^2=ln n: n in [2, 11]
+  h 0.5   length 1.0   kink 2.006 vacuum 2.000 ratio 1.00  singled out under tau^2=ln n: n in [55, 55]
+  h 0.5   length 2.0   kink 1.071 vacuum 1.000 ratio 1.07  singled out under tau^2=ln n: n in [3, 3]
+  h 0.5   length 3.0   kink 0.673 vacuum 0.555 ratio 1.21  singled out under tau^2=ln n: none
+  h 0.5   length 4.0   kink 0.518 vacuum 0.347 ratio 1.49  singled out under tau^2=ln n: none
+  h 0.5   length 6.0   kink 0.438 vacuum 0.171 ratio 2.56  singled out under tau^2=ln n: none
+  h 0.5   length 8.0   kink 0.428 vacuum 0.101 ratio 4.24  singled out under tau^2=ln n: none
+  h 0.5   length 12.0  kink 0.427 vacuum 0.047 ratio 9.07  singled out under tau^2=ln n: none
+  h 0.25  length 0.5   kink 2.000 vacuum 2.000 ratio 1.00  singled out under tau^2=ln n: none
+  h 0.25  length 1.0   kink 1.005 vacuum 1.000 ratio 1.01  singled out under tau^2=ln n: none
+  h 0.25  length 2.0   kink 0.362 vacuum 0.347 ratio 1.04  singled out under tau^2=ln n: none
+  h 0.25  length 3.0   kink 0.198 vacuum 0.171 ratio 1.16  singled out under tau^2=ln n: none
+  h 0.25  length 4.0   kink 0.140 vacuum 0.101 ratio 1.39  singled out under tau^2=ln n: none
+  h 0.25  length 6.0   kink 0.113 vacuum 0.047 ratio 2.39  singled out under tau^2=ln n: none
+  h 0.25  length 8.0   kink 0.109 vacuum 0.027 ratio 4.02  singled out under tau^2=ln n: none
+  h 0.25  length 12.0  kink 0.108 vacuum 0.012 ratio 8.77  singled out under tau^2=ln n: none
+
+Swap: cluster with k members swapped for drifting ones (median rho)
+  k 1   signed 0.051 (max 0.175)  abs 1.442
+  k 2   signed 0.052 (max 0.198)  abs 1.438
+  k 5   signed 0.090 (max 0.165)  abs 1.418
+  k 10  signed 0.139 (max 0.219)  abs 1.377
+  k 20  signed 0.202 (max 0.246)  abs 1.306
+  k 44  signed 0.285 (max 0.301)  abs 1.211
+Window halves: {'first_half': {'signed': 0.7892786644932227, 'abs': 1.454460445822404}, 'second_half': {'signed': 0.837211811916434, 'abs': 1.4612834430108064}, 'whole': {'signed': 0.8135656648946372, 'abs': 1.458117925580305}}
+
+Transfer entropy, PCA-reduced source (nats)
+  tepca|B|0.005: form from rest 0.125; random sets [0.027, -0.007, -0.005, 0.018, -0.002]; members still locked 150/156
+  tepca|C|0.005: form from rest 0.267; random sets [0.614, 0.217, 0.405, 0.592, 0.389]; members still locked 50/50
+  tepca|B|0.05: form from rest 0.128; random sets [0.029, 0.026, 0.006, 0.006, 0.012]; members still locked 117/156
+  tepca|C|0.05: form from rest 0.085; random sets [0.567, 0.106, 0.372, 0.527, 0.365]; members still locked 50/50
+  tepca|A|0.05|0.5: kink X 0.086; field 1 from centre -0.003; vacuum segment -0.009; X range [-8.081766435223003, 10.485489422941093]
+  tepca|A|0.02|0.5: kink X 0.097; field 1 from centre 0.009; vacuum segment -0.011; X range [-6.969168968192957, 7.535179213535364]
+  tepca|A|0.05|0.1: kink X 0.035; field 1 from centre 0.031; vacuum segment 0.000; X range [-8.081766435223003, 10.569467792047785]
