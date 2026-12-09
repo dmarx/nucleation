@@ -248,3 +248,16 @@ sufficient for (iii) where a common cause may be present
 ([CLAIM-910](../claims.d/CLAIM-910.md), Proposed). It is a negative answer for this family
 only; a joint state-space fit, nonlinear coupling and team records remain.
 No status changes.
+
+## Note of 2026-12-09: the joint fit, run
+
+<!-- inactive-ok-block: CASE-tmpp4s8z CLAIM-tmpkngzj — new; the run of this date and its finding -->
+[LEAD-144](../leads.d/LEAD-144.md)'s joint state-space arm ([CASE-tmpp4s8z](../cases.d/CASE-tmpp4s8z.md), [CLAIM-tmpkngzj](../claims.d/CLAIM-tmpkngzj.md)):
+features fitted together with the communication graph, as persistent
+latent drivers, meet condition (ii) in a linear family, but as a detector
+of the common cause, since they are what the shared-driver world has and
+the coupled world lacks. Condition (iii) is met in that family with 2,400
+days of observation (pulses, and cuts nearly), not with 600. So a structure
+under an Indian buffet prior can improve on the relations alone at
+predicting interventions when fitted with them, by absorbing what is not
+interaction. No status change.

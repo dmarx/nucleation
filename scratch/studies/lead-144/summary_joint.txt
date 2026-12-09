@@ -1,0 +1,47 @@
+dropped seeds (coupled world not stationary): [5]
+
+## coupled (n = 7 seeds)
+  true within-group corr 0.303; true cut change -0.286; true |spill| h=1 0.0175
+  pulse_rmse_heldout: F-raw/exo 0.040±0.001; F-raw/con 0.055±0.015; F-self 0.040±0.001; R 0.015±0.001; FR 0.016±0.002; FR-oracle 0.015±0.001; R-int 0.023±0.003; J 0.019±0.001; J-avg 0.015±0.002
+  cut_mae: F-raw/exo 0.286±0.024; F-raw/con 0.240±0.048; F-self 0.286±0.024; R 0.035±0.022; FR 0.030±0.010; FR-oracle 0.039±0.023; R-int 0.042±0.016; J 0.049±0.024; J-avg 0.034±0.021
+  pred_cut_mean: F-raw/exo 0.000±0.000; F-raw/con -0.046±0.034; F-self 0.000±0.000; R -0.258±0.017; FR -0.274±0.027; FR-oracle -0.253±0.017; R-int -0.264±0.046; J -0.275±0.054; J-avg -0.266±0.015
+  r2_onestep: F-raw 0.177±0.048; F-self 0.328±0.039; R 0.368±0.044; FR 0.365±0.044; J 0.364±0.045; J-avg 0.369±0.044
+  n_features: F-raw 8.714±1.976; F-self 4.286±1.976; FR 3.571±1.272; J 0.571±0.787; J-avg 0.800±0.355
+  group_jaccard: F-raw 0.444±0.073; F-self 0.179±0.071; FR 0.189±0.028; J 0.042±0.059; J-avg 0.052±0.021
+  offdiag_abs_mean: R 0.017±0.000; FR 0.018±0.000; FR-oracle 0.018±0.000; R-int 0.018±0.000; J 0.018±0.001; J-avg 0.018±0.000; truth 0.017±0.000
+  feat_var_share: J 0.082±0.021; J-avg 0.082±0.024
+  within_group_A: R 0.064±0.003; FR 0.064±0.002; FR-oracle 0.065±0.003; R-int 0.064±0.003; J 0.065±0.003; J-avg 0.066±0.004; truth 0.065±0.002
+  joint_chain_cut_mae: graph 0.046±0.019; self 0.040±0.009; features-first 0.065±0.031
+  joint chain kept: {'features-first': 1, 'graph': 2, 'self': 4}
+  best chain log-lik minus the true model's: 23.9±8.1; spread between chains: 6.1±3.1
+
+## driver (n = 7 seeds)
+  true within-group corr 0.303; true cut change +0.000; true |spill| h=1 0.0000
+  pulse_rmse_heldout: F-raw/exo 0.000±0.000; F-raw/con 0.050±0.017; F-self 0.000±0.000; R 0.037±0.005; FR 0.037±0.005; FR-oracle 0.013±0.002; R-int 0.049±0.006; J 0.026±0.007; J-avg 0.023±0.008
+  cut_mae: F-raw/exo 0.000±0.000; F-raw/con 0.250±0.066; F-self 0.000±0.000; R 0.183±0.030; FR 0.207±0.029; FR-oracle 0.006±0.001; R-int 0.149±0.025; J 0.104±0.054; J-avg 0.097±0.055
+  pred_cut_mean: F-raw/exo 0.000±0.000; F-raw/con -0.249±0.067; F-self 0.000±0.000; R -0.183±0.030; FR -0.207±0.029; FR-oracle -0.002±0.001; R-int -0.149±0.025; J -0.095±0.064; J-avg -0.091±0.059
+  r2_onestep: F-raw 0.239±0.032; F-self 0.423±0.038; R 0.438±0.043; FR 0.435±0.044; J 0.432±0.043; J-avg 0.439±0.043
+  n_features: F-raw 11.143±2.610; F-self 6.714±1.113; FR 7.571±1.618; J 6.571±0.787; J-avg 6.657±0.775
+  group_jaccard: F-raw 0.719±0.099; F-self 0.751±0.129; FR 0.723±0.127; J 0.817±0.134; J-avg 0.817±0.126
+  offdiag_abs_mean: R 0.014±0.001; FR 0.014±0.001; FR-oracle 0.007±0.000; R-int 0.014±0.001; J 0.013±0.002; J-avg 0.011±0.002; truth 0.000±0.000
+  feat_var_share: J 0.362±0.079; J-avg 0.370±0.078
+  within_group_A: R 0.049±0.002; FR 0.048±0.002; FR-oracle 0.002±0.001; R-int 0.043±0.004; J 0.024±0.015; J-avg 0.023±0.015; truth 0.000±0.000
+  joint_chain_cut_mae: graph 0.159±0.034; self 0.142±0.041; features-first 0.083±0.038
+  joint chain kept: {'graph': 2, 'self': 2, 'features-first': 3}
+  best chain log-lik minus the true model's: 19.7±16.7; spread between chains: 16.5±6.9
+
+## mixed (n = 7 seeds)
+  true within-group corr 0.303; true cut change -0.137; true |spill| h=1 0.0087
+  pulse_rmse_heldout: F-raw/exo 0.015±0.001; F-raw/con 0.039±0.009; F-self 0.015±0.001; R 0.028±0.004; FR 0.028±0.003; FR-oracle 0.013±0.001; R-int 0.036±0.002; J 0.027±0.004; J-avg 0.025±0.004
+  cut_mae: F-raw/exo 0.137±0.005; F-raw/con 0.108±0.022; F-self 0.137±0.005; R 0.107±0.040; FR 0.120±0.036; FR-oracle 0.077±0.006; R-int 0.050±0.010; J 0.086±0.029; J-avg 0.099±0.032
+  pred_cut_mean: F-raw/exo 0.000±0.000; F-raw/con -0.185±0.062; F-self 0.000±0.000; R -0.245±0.044; FR -0.257±0.040; FR-oracle -0.060±0.003; R-int -0.179±0.012; J -0.223±0.034; J-avg -0.236±0.035
+  r2_onestep: F-raw 0.232±0.032; F-self 0.401±0.035; R 0.430±0.039; FR 0.427±0.039; J 0.423±0.040; J-avg 0.430±0.040
+  n_features: F-raw 10.143±1.345; F-self 6.286±2.138; FR 5.429±1.718; J 4.143±1.069; J-avg 3.314±1.242
+  group_jaccard: F-raw 0.634±0.058; F-self 0.395±0.073; FR 0.412±0.083; J 0.339±0.120; J-avg 0.290±0.151
+  offdiag_abs_mean: R 0.016±0.001; FR 0.016±0.000; FR-oracle 0.011±0.000; R-int 0.015±0.000; J 0.017±0.001; J-avg 0.016±0.001; truth 0.009±0.000
+  feat_var_share: J 0.221±0.081; J-avg 0.189±0.077
+  within_group_A: R 0.059±0.002; FR 0.058±0.001; FR-oracle 0.034±0.001; R-int 0.053±0.002; J 0.057±0.006; J-avg 0.058±0.004; truth 0.032±0.001
+  joint_chain_cut_mae: graph 0.090±0.039; self 0.092±0.033; features-first 0.092±0.037
+  joint chain kept: {'features-first': 4, 'self': 2, 'graph': 1}
+  best chain log-lik minus the true model's: -10.0±12.0; spread between chains: 12.4±5.8
+

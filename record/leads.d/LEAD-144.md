@@ -84,3 +84,32 @@ stage are the owner's.
 ## Note of 2026-11-22: the same test, proposed for a self
 
 In the exchange "Explain First Contact RL" (ChatGPT, shared 2026-11-22), A15 §8 proposed as "the decisive experiment" for a coupled-organization account of the self what this lead runs for an organization: "compare two systems whose ordinary behavior is matched, but whose internal organization differs", one with "several modules responding to a common external driver", the other with "overlapping dispositions that mutually regulate and maintain one another"; then "suppress one mode, interrupt its access to shared information, change a governance relation, or remove the external coordinating signal". It adds outcome measures this lead's held-out scoring could include: whether the two "differ in how they adapt, recover, or form new distinctions" ([CLAIM-532](../claims.d/CLAIM-532.md)'s maintained new distinction). It names the defeater: if the two "remain indistinguishable under appropriately rich intervention histories, then calling one organization a more integrated self adds no demonstrated explanatory value". [CLAIM-414](../claims.d/CLAIM-414.md) holds the finite construction in which matched ordinary trajectories hide such differences and a specified intervention exposes them. The claim this lead would test for the self is [CLAIM-1175](../claims.d/CLAIM-1175.md), whose defeater cites the same outcome. Filed as a note, not a new lead, since the design is this lead's. Status and stage unchanged.
+
+## Note of 2026-12-09: the joint state-space arm, run
+
+<!-- inactive-ok-block: CASE-tmpp4s8z CLAIM-tmpkngzj CLAIM-910 — new, and Proposed; this date's study, its finding, and the claim it is read against -->
+Done by a delegated worker on this date ([CASE-tmpp4s8z](../cases.d/CASE-tmpp4s8z.md); code, tests and
+outputs under scratch/studies/lead-144/, about fifty minutes of CPU). The
+remainder the note of 2026-11-22 called most likely to defeat the claim:
+[CASE-165](../cases.d/CASE-165.md)'s features as persistent latent drivers beside the
+communication graph, all fitted at once (Gibbs sampling with Kalman
+filtering and backward sampling), on the same worlds, organizations,
+held-out pulses and cuts. The features now separate the worlds, in every
+organization, and they do it as the driver: many and group-shaped where
+nobody interacts, few where members do. At 600 days the driver world's cut
+error is halved, not removed; with 2,400 days (a supplement on five
+organizations) it falls to 0.023 against the graph's 0.19, and pulses come
+within 1.4 times those of the graph with the driver observed. Filed as
+[CLAIM-tmpkngzj](../claims.d/CLAIM-tmpkngzj.md), with three readings of what it does to [CLAIM-910](../claims.d/CLAIM-910.md)
+(narrow it; it stands and is corroborated; its negative is one of scale)
+left for the owner. Choices made where the lead left them open: three
+data-driven chain starts, since a chain started with no features never
+opens one; the model's own intervention semantics (drivers autonomous);
+two point summaries, best sample and posterior mean.
+
+What remains: a nonlinear simulator with team records and authorization,
+as [CASE-165](../cases.d/CASE-165.md) §7–8 and [CASE-166](../cases.d/CASE-166.md) describe; the dynamic parts of
+[CASE-165](../cases.d/CASE-165.md) (sticky allocation, per-member activations, social and team
+terms); and, within this family, a better sampler at 600 days
+(split-merge or tempered moves) and a driver whose membership is not the
+groups'. Status and stage are the owner's.
