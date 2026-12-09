@@ -43,8 +43,8 @@ grounds:
 complements:
 - CLAIM-906
 summary: >-
-  The finding of the second run for LEAD-077: the four items its note of
-  2026-11-22 left, each run with the router matched. It extends CLAIM-906
+  The finding of the second run for [LEAD-077](../leads.d/LEAD-077.md): the four items its note of
+  2026-11-22 left, each run with the router matched. It extends [CLAIM-906](CLAIM-906.md)
   to game-theoretic procedures, propensities, the grant reset and an
   entrenchment arm swept over rate and capacity. Its one exception, a
   margin of 0.2% for governance in one training setting, is what the
@@ -58,7 +58,7 @@ summary: >-
 
 ## The claim
 
-In CASE-tmpud1z9, with the router given the same audit records, the same
+In [CASE-tmpud1z9](../cases.d/CASE-tmpud1z9.md), with the router given the same audit records, the same
 one-episode delay and the same number of probes as governance, each method
 at its best pre-reversal temperature, 12 paired seeds, held-out truth:
 
@@ -67,7 +67,7 @@ at its best pre-reversal temperature, 12 paired seeds, held-out truth:
   allocating per item wins against all three, 12 of 12.
 - **Duplication.** Three copies of one member raise its operator's weight
   under every mechanism, most under Nash averaging (by 0.18 of the largest
-  share, 0.0109 in error). THEORY-946's invariance to copies needs exact
+  share, 0.0109 in error). [THEORY-946](../theory.d/THEORY-946.md)'s invariance to copies needs exact
   payoffs. With payoffs estimated from 20 duels a pair, copies doubled the
   copied class's Nash mass (0.33 to 0.68). With exact payoffs they left it
   unchanged (0.35).
@@ -85,9 +85,9 @@ at its best pre-reversal temperature, 12 paired seeds, held-out truth:
   0.1976 against 0.1979, on 12 of 12 seeds against the region-only router.
 
 The 1% in the defeat condition is the assistant's choice, set above the
-one margin found. Whether that margin counts against CLAIM-467 and
-CLAIM-906 is what the readings filed beside this claim divide on:
-CLAIM-tmpt72ic and CLAIM-tmpn9ku2.
+one margin found. Whether that margin counts against [CLAIM-467](CLAIM-467.md) and
+[CLAIM-906](CLAIM-906.md) is what the readings filed beside this claim divide on:
+[CLAIM-tmpt72ic](CLAIM-tmpt72ic.md) and [CLAIM-tmpn9ku2](CLAIM-tmpn9ku2.md).
 
 ## What it does not say
 

@@ -53,11 +53,11 @@ A conceptual distinction is not yet a comparative result.
 
 The wording is A's; adopting it is the owner's call.
 
-## Note of 2026-12-09: the test LEAD-350 proposes, run
+## Note of 2026-12-09: the test [LEAD-350](../leads.d/LEAD-350.md) proposes, run
 
 <!-- inactive-ok-file: CASE-tmpud1z9 CLAIM-tmpsq8sd CLAIM-tmps8bnc CLAIM-tmp1xfnm — new; the second run filed for LEAD-077 and LEAD-350 and what it grounds, cited in the note of 2026-12-09 -->
 
-LEAD-350 was run in CASE-tmpud1z9. The questions this claim names
+[LEAD-350](../leads.d/LEAD-350.md) was run in [CASE-tmpud1z9](../cases.d/CASE-tmpud1z9.md). The questions this claim names
 (evaluation of the evaluator, challenge, revision of criteria) were built
 as procedures and given to governance and to routers alike, with
 evaluation made incomplete, endogenous or contested.
@@ -69,8 +69,8 @@ evaluation made incomplete, endogenous or contested.
   plain contextual router there, but lost to a router carrying the same
   procedures in every degraded regime.
 
-Two readings are filed as alternatives for the owner: CLAIM-tmps8bnc
-(supports this claim, the rival being the plain router) and CLAIM-tmp1xfnm
+Two readings are filed as alternatives for the owner: [CLAIM-tmps8bnc](CLAIM-tmps8bnc.md)
+(supports this claim, the rival being the plain router) and [CLAIM-tmp1xfnm](CLAIM-tmp1xfnm.md)
 (defeats its second half, the rival being the router with the same
-procedures). The finding is CLAIM-tmpsq8sd. No status, title or text
+procedures). The finding is [CLAIM-tmpsq8sd](CLAIM-tmpsq8sd.md). No status, title or text
 changed.

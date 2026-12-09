@@ -214,11 +214,11 @@ reading: see [CLAIM-906](../claims.d/CLAIM-906.md).
 
 <!-- inactive-ok-file: CASE-tmpud1z9 CLAIM-tmp099ie — new; the second run filed for LEAD-077 and LEAD-350 and what it grounds, cited in the note of 2026-12-09 -->
 
-The second run on this simulator (CASE-tmpud1z9) took up "What it cannot
+The second run on this simulator ([CASE-tmpud1z9](CASE-tmpud1z9.md)) took up "What it cannot
 show": alpha-Rank and Nash averaging, duplication, the entrenchment loop
-with rate and capacity swept, and CASE-158's grant reset. It also added
-unknown and zero audit propensities and LEAD-350's degraded evaluation.
+with rate and capacity swept, and [CASE-158](CASE-158.md)'s grant reset. It also added
+unknown and zero audit propensities and [LEAD-350](../leads.d/LEAD-350.md)'s degraded evaluation.
 It found the pattern of this run again: what helps is a property of the
 evaluation, which a router can carry. The one exception is a 0.2% margin
-for governance in one training setting (CLAIM-tmp099ie). The case is
+for governance in one training setting ([CLAIM-tmp099ie](../claims.d/CLAIM-tmp099ie.md)). The case is
 unchanged.

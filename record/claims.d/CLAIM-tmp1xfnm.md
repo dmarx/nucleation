@@ -32,7 +32,7 @@ grounds:
 objects_to:
 - CLAIM-1754
 summary: >-
-  Reading B of the LEAD-350 arms. It is an alternative to CLAIM-tmps8bnc;
+  Reading B of the [LEAD-350](../leads.d/LEAD-350.md) arms. It is an alternative to [CLAIM-tmps8bnc](CLAIM-tmps8bnc.md);
   the owner chooses. The wording is the assistant's (Claude, in this
   session); adopting it is the owner's call.
 ---
@@ -43,13 +43,13 @@ summary: >-
 
 ## The reading (alternative B)
 
-LEAD-350 asks for "matched routing and governance systems". It asks
+[LEAD-350](../leads.d/LEAD-350.md) asks for "matched routing and governance systems". It asks
 whether "the extra governing organization improves performance on
 independently specified criteria". A router not given the procedures is
 matched on records, delay and cost, but not on organization. The
 comparison that isolates governance is then the one in which both carry
-the same procedures. CLAIM-906 drew the same line for
-self-standardization and the audit floor. In CASE-tmpud1z9 the router that
+the same procedures. [CLAIM-906](CLAIM-906.md) drew the same line for
+self-standardization and the audit floor. In [CASE-tmpud1z9](../cases.d/CASE-tmpud1z9.md) the router that
 sees only the region id, carrying all three procedures, had lower held-out
 error than every governance variant on at least 11 of 12 seeds in each of
 the six degraded regimes (incomplete, endogenous and contested, each with
@@ -58,14 +58,14 @@ lower than that of governance carrying all three, on 11 or 12 of 12 seeds. Given
 everyone, revision, left governance behind the router on 8 of 8 and 7 of 8
 seeds.
 
-CLAIM-1754 is defeated if governing organization "fails to outperform
+[CLAIM-1754](CLAIM-1754.md) is defeated if governing organization "fails to outperform
 [routing] where evaluation is incomplete, endogenous or contested". On
 this reading the condition is met in all three regimes. What paid was
 never governance as against routing but the procedures, which are
-properties of the evaluation. CLAIM-1754 would need restating as a claim
+properties of the evaluation. [CLAIM-1754](CLAIM-1754.md) would need restating as a claim
 about evaluation procedures, whichever allocator carries them.
 
 ## Against it
 
-CLAIM-tmps8bnc holds that a router carrying the procedures is itself
-governed, and that CLAIM-1754's rival is the plain contextual router.
+[CLAIM-tmps8bnc](CLAIM-tmps8bnc.md) holds that a router carrying the procedures is itself
+governed, and that [CLAIM-1754](CLAIM-1754.md)'s rival is the plain contextual router.

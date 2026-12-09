@@ -38,7 +38,7 @@ grounds:
 corroborates:
 - CLAIM-1754
 summary: >-
-  Reading A of the LEAD-350 arms. It is an alternative to CLAIM-tmp1xfnm;
+  Reading A of the [LEAD-350](../leads.d/LEAD-350.md) arms. It is an alternative to [CLAIM-tmp1xfnm](CLAIM-tmp1xfnm.md);
   the owner chooses. The wording is the assistant's (Claude, in this
   session); adopting it is the owner's call.
 ---
@@ -49,15 +49,15 @@ summary: >-
 
 ## The reading (alternative A)
 
-CLAIM-1754: "Governing organization should outperform a contextual router
+[CLAIM-1754](CLAIM-1754.md): "Governing organization should outperform a contextual router
 only where evaluation is incomplete, endogenous or contested; under
 full-information independent evaluation the router suffices." It names
 governing organization by its questions: "who evaluates the router,
 whether specialists can challenge, whether criteria can be revised". The
-run of CASE-tmpud1z9 gives those questions procedural answers: trust
+run of [CASE-tmpud1z9](../cases.d/CASE-tmpud1z9.md) gives those questions procedural answers: trust
 earned against independent audits, challenge, and revision. Governance
 carrying them was set against the plain contextual router, the rival
-CLAIM-1754 names, at the same records, delay and cost. Paired seeds out of
+[CLAIM-1754](CLAIM-1754.md) names, at the same records, delay and cost. Paired seeds out of
 12, at each method's best pre-reversal temperature:
 
 | Evaluation | Two independent slots | Scarce independent slots |
@@ -68,19 +68,19 @@ CLAIM-1754 names, at the same records, delay and cost. Paired seeds out of
 | contested | 0/12 | 0/12 |
 
 Under full evaluation the procedures change nothing at all
-(CLAIM-tmpsq8sd). Where evaluation is incomplete or endogenous, the
+([CLAIM-tmpsq8sd](CLAIM-tmpsq8sd.md)). Where evaluation is incomplete or endogenous, the
 governed system beats the router. Contestation as built, evaluators
 funded by the allocation and distorting by half, rarely reversed a
 ranking, so it is not a test of the contested case. On this reading the
-run supports CLAIM-1754 for two of its three regimes, and leaves the third
+run supports [CLAIM-1754](CLAIM-1754.md) for two of its three regimes, and leaves the third
 open.
 
 That a router carrying the same procedures does better still is, on this
 reading, no objection. A router that is evaluated, can be challenged and
-has its criteria revised is governed; CLAIM-1754 says when that
+has its criteria revised is governed; [CLAIM-1754](CLAIM-1754.md) says when that
 organization pays, not which allocator should carry it.
 
 ## Against it
 
-CLAIM-tmp1xfnm holds that the matched rival is the router carrying the
+[CLAIM-tmp1xfnm](CLAIM-tmp1xfnm.md) holds that the matched rival is the router carrying the
 same procedures.

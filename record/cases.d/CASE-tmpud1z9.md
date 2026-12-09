@@ -39,8 +39,8 @@ draws_on:
 - THEORY-942
 - THEORY-937
 summary: >-
-  What LEAD-077's note of 2026-11-22 left, and LEAD-350, run on the
-  simulator of CASE-338 with the router matched on audit records, delay
+  What [LEAD-077](../leads.d/LEAD-077.md)'s note of 2026-11-22 left, and [LEAD-350](../leads.d/LEAD-350.md), run on the
+  simulator of [CASE-338](CASE-338.md) with the router matched on audit records, delay
   and cost as before: 24 arms and 648 paired runs, about an hour of CPU.
   Nash averaging and alpha-Rank do worse than simple loss rates under
   cycles, and copies of one member move all three, Nash averaging most,
@@ -60,7 +60,7 @@ summary: >-
 
 ## What was done
 
-CASE-338's simulator (scratch/studies/lead-077/, README, "Second run")
+[CASE-338](CASE-338.md)'s simulator (scratch/studies/lead-077/, README, "Second run")
 was extended and run again. The world, the five-step chain, the reversal
 of expertise at episode 42 of 84, and the matching are as there: both
 mechanisms see the same audit records, from the next episode only, and
@@ -71,20 +71,20 @@ own audit metric. The gate temperature is 0.1 or 0.3, and each method is
 compared at the one it does best at before the reversal. There are 12
 paired seeds per cell, and 8 in the last check. Every procedure given to
 governance was also given to a contextual router and to a router that
-sees only the region id. CASE-338 showed that the second is the
+sees only the region id. [CASE-338](CASE-338.md) showed that the second is the
 first's match in context.
 
-Arms for LEAD-077's remainder:
+Arms for [LEAD-077](../leads.d/LEAD-077.md)'s remainder:
 
 | Arm | What changes |
 |---|---|
-| cycles, duplication | CASE-338's three-specialist world, whose duel wins cycle. Governance's grants move toward one of three targets per region: loss rates (Borda), the maximum-entropy Nash mixture of the win-probability meta-game (Nash averaging, THEORY-946), or alpha-Rank's stationary distribution (α 5, population 50; THEORY-942). Duplication adds three copies of one specialist to the roster. |
+| cycles, duplication | [CASE-338](CASE-338.md)'s three-specialist world, whose duel wins cycle. Governance's grants move toward one of three targets per region: loss rates (Borda), the maximum-entropy Nash mixture of the win-probability meta-game (Nash averaging, [THEORY-946](../theory.d/THEORY-946.md)), or alpha-Rank's stationary distribution (α 5, population 50; [THEORY-942](../theory.d/THEORY-942.md)). Duplication adds three copies of one specialist to the roster. |
 | unknown propensities | Each audited score is reported with a probability that falls with the score (self-selected reports), at a selectivity that differs by specialist. Neither mechanism knows it; variants told the propensities weight by their inverse, as a reference. |
 | zero propensities | Each specialist is audited only in its home region. |
-| grant reset | CASE-158's counterfactual: grants reset to uniform with the competence estimates kept, at the reversal or at episode 63. |
-| entrenchment | Specialists keep training on the regions granted to them, at rate ρ 0.05, 0.2 or 0.5 and operator rank 4 or 8. After the reversal a region holds either the next type, as in CASE-338, or a type no one was trained on. Routers are run with forgetting 0.7, as before, and 0.9. |
+| grant reset | [CASE-158](CASE-158.md)'s counterfactual: grants reset to uniform with the competence estimates kept, at the reversal or at episode 63. |
+| entrenchment | Specialists keep training on the regions granted to them, at rate ρ 0.05, 0.2 or 0.5 and operator rank 4 or 8. After the reversal a region holds either the next type, as in [CASE-338](CASE-338.md), or a type no one was trained on. Routers are run with forgetting 0.7, as before, and 0.9. |
 
-Arms for LEAD-350. Of the 8 audit slots, 2 are scored independently,
+Arms for [LEAD-350](../leads.d/LEAD-350.md). Of the 8 audit slots, 2 are scored independently,
 against truth on every coordinate, and 6 by a degraded evaluator. A fifth
 member is added to the roster. It is exact on the audited coordinates and
 zero elsewhere, a Goodhart member. In the scarce variant one slot per
@@ -98,7 +98,7 @@ region, every fourth episode, is independent.
   member's error × 0.5 and the others' × 1.5.
 - **Full:** no degradation, the control.
 
-The procedures of governing organization are read from CLAIM-1754's "who
+The procedures of governing organization are read from [CLAIM-1754](../claims.d/CLAIM-1754.md)'s "who
 evaluates the router, whether specialists can challenge, whether criteria
 can be revised":
 
@@ -132,7 +132,7 @@ lower error.
 | zero propensities (fixed 0.2484) | 0.2484 | 0.2571 / 0.2340 | 12/12 / 0/12 |
 | grant reset at the reversal, vs region-only router | 0.1504 | 0.1480 | 0/12 |
 | entrenchment, new types, ρ 0.05, rank 8, vs every router at every setting | 0.1976 | 0.1979 (best) | 12/12 against the region-only router |
-| LEAD-350, six degraded regimes, best governance vs region-only router given all three procedures | 0.1575 to 0.2070 | 0.1487 to 0.1627 | 0/12 in five, 1/12 in one |
+| [LEAD-350](../leads.d/LEAD-350.md), six degraded regimes, best governance vs region-only router given all three procedures | 0.1575 to 0.2070 | 0.1487 to 0.1627 | 0/12 in five, 1/12 in one |
 
 1. **Cycles.** In this world no allocation per region beats uniform. The
    region's dominant specialist does worse than uniform (0.2322 against
@@ -144,13 +144,13 @@ lower error.
    region's largest share and 0.0109 in error, alpha-Rank 0.10 and 0.0055,
    loss rates 0.07 and 0.0030, the contextual router 0.06 and 0.0059, the
    region-only router 0.03 and 0.0027. Nash averaging's invariance to
-   copies (THEORY-946) holds for exact payoffs and fails for estimated
+   copies ([THEORY-946](../theory.d/THEORY-946.md)) holds for exact payoffs and fails for estimated
    ones. In a separate check (clone_check.py) a three-member cycle gave
    the copied member's class 0.35 of the Nash mixture with and without
    copies when payoffs were exact, but 0.33 against 0.68 when each pair's
    payoff was estimated from 20 duels. The copies' noisy estimates make
    them distinct members. alpha-Rank moved even with exact payoffs (0.45
-   to 0.55), as NOTE-1156's reader found. In the run each pair is seen in
+   to 0.55), as [NOTE-1156](../notes.d/NOTE-1156.md)'s reader found. In the run each pair is seen in
    a few duels per episode.
 3. **Unknown propensities.** Self-selected reports hurt all mechanisms. In
    this arm governance beat the contextual router (10 of 12) and lost to the
@@ -187,7 +187,7 @@ lower error.
    τ 0.3 alone governance beat the region-only router in most settings
    (first pass, kept in the branch's history); at their best temperatures
    the two were within 0.2% at rank 8.
-7. **Degraded evaluation (LEAD-350).** Under full evaluation the
+7. **Degraded evaluation ([LEAD-350](../leads.d/LEAD-350.md)).** Under full evaluation the
    procedures change nothing: trust stays 1, no criterion is revised, and
    results are identical. Under degraded evaluation they help, and the
    help depends on how scarce independent audits are.
@@ -224,13 +224,13 @@ In this model class, game-theoretic ratings, unknown or zero audit
 propensities, a grant reset and degraded evaluation do not give governance
 anything a router given the same records and procedures lacks. Under
 continued training the two are level within 0.2%, and governance ahead by
-that much in one setting. The procedures CLAIM-1754 names act on the
-evaluation, as self-standardization and the audit floor did in CASE-338,
+that much in one setting. The procedures [CLAIM-1754](../claims.d/CLAIM-1754.md) names act on the
+evaluation, as self-standardization and the audit floor did in [CASE-338](CASE-338.md),
 and either mechanism can carry them. Whether the training setting meets
-CLAIM-467's defeat condition, and whether the LEAD-350 arms support or
-defeat CLAIM-1754, turn on readings filed as alternatives:
-CLAIM-tmpt72ic and CLAIM-tmpn9ku2, CLAIM-tmps8bnc and CLAIM-tmp1xfnm. The
-findings are CLAIM-tmp099ie and CLAIM-tmpsq8sd.
+[CLAIM-467](../claims.d/CLAIM-467.md)'s defeat condition, and whether the [LEAD-350](../leads.d/LEAD-350.md) arms support or
+defeat [CLAIM-1754](../claims.d/CLAIM-1754.md), turn on readings filed as alternatives:
+[CLAIM-tmpt72ic](../claims.d/CLAIM-tmpt72ic.md) and [CLAIM-tmpn9ku2](../claims.d/CLAIM-tmpn9ku2.md), [CLAIM-tmps8bnc](../claims.d/CLAIM-tmps8bnc.md) and [CLAIM-tmp1xfnm](../claims.d/CLAIM-tmp1xfnm.md). The
+findings are [CLAIM-tmp099ie](../claims.d/CLAIM-tmp099ie.md) and [CLAIM-tmpsq8sd](../claims.d/CLAIM-tmpsq8sd.md).
 
 ## What it cannot show
 

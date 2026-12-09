@@ -124,15 +124,15 @@ title or text changed.
 
 <!-- inactive-ok-file: CASE-tmpud1z9 CLAIM-tmpt72ic CLAIM-tmpn9ku2 — new; the second run filed for LEAD-077 and LEAD-350 and what it grounds, cited in the note of 2026-12-09 -->
 
-LEAD-077's remainder (CASE-tmpud1z9) ran this claim's test further, with
+[LEAD-077](../leads.d/LEAD-077.md)'s remainder ([CASE-tmpud1z9](../cases.d/CASE-tmpud1z9.md)) ran this claim's test further, with
 the router matched on records, delay and cost. Nash averaging and
 alpha-Rank as governance's procedure, unknown and zero audit propensities,
-and CASE-158's grant reset all left a router matching or beating the best
+and [CASE-158](../cases.d/CASE-158.md)'s grant reset all left a router matching or beating the best
 governance. With competence frozen, that held in every arm. With continued
 training, in one setting of twelve, governance had lower error than every
 router at every setting tried, by 0.2% (0.1976 against 0.1979), on 12 of 12
 seeds. Whether that meets the defeat condition is filed as two
-alternatives for the owner: CLAIM-tmpt72ic reads it as met, since the
-condition names no margin; CLAIM-tmpn9ku2 as not met, since the design
+alternatives for the owner: [CLAIM-tmpt72ic](CLAIM-tmpt72ic.md) reads it as met, since the
+condition names no margin; [CLAIM-tmpn9ku2](CLAIM-tmpn9ku2.md) as not met, since the design
 freezes competence and the margin is a match. No status, title or text
 changed.

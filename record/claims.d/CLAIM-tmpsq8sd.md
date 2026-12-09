@@ -42,13 +42,13 @@ bears_on:
 grounds:
 - CASE-tmpud1z9
 summary: >-
-  The finding of the run for LEAD-350. It builds the comparison the lead
+  The finding of the run for [LEAD-350](../leads.d/LEAD-350.md). It builds the comparison the lead
   asks for: matched routing and governance, evaluation degraded three
   ways, scored on held-out truth and the worst region's error, never on an
-  arm's own audit. The procedures CLAIM-1754 names do what it says, and
+  arm's own audit. The procedures [CLAIM-1754](CLAIM-1754.md) names do what it says, and
   only where it says. They are properties of the evaluation that either
   mechanism can carry, and the router carrying them wins. Whether that
-  supports or defeats CLAIM-1754 is set out in two readings filed beside
+  supports or defeats [CLAIM-1754](CLAIM-1754.md) is set out in two readings filed beside
   it. The wording is the assistant's (Claude, in this session); adopting it
   is the owner's call.
 ---
@@ -59,7 +59,7 @@ summary: >-
 
 ## The claim
 
-In CASE-tmpud1z9, each of 8 audit slots per region and episode is scored
+In [CASE-tmpud1z9](../cases.d/CASE-tmpud1z9.md), each of 8 audit slots per region and episode is scored
 either independently (truth, every coordinate) or by a degraded evaluator:
 
 - **incomplete:** half the coordinates;
@@ -103,9 +103,9 @@ router and to a router seeing only the region id.
 So what pays under degraded evaluation is a property of the evaluation:
 who checks the evaluator, which verdicts are rechecked, and whether the
 criterion changes. A router can be built with it as well as governance can,
-as with self-standardization and the audit floor in CASE-338. Whether
-that supports or defeats CLAIM-1754 is set out in CLAIM-tmps8bnc and
-CLAIM-tmp1xfnm, as alternatives.
+as with self-standardization and the audit floor in [CASE-338](../cases.d/CASE-338.md). Whether
+that supports or defeats [CLAIM-1754](CLAIM-1754.md) is set out in [CLAIM-tmps8bnc](CLAIM-tmps8bnc.md) and
+[CLAIM-tmp1xfnm](CLAIM-tmp1xfnm.md), as alternatives.
 
 ## What it does not say
 

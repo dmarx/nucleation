@@ -220,7 +220,7 @@ counterfactual was not run. The case is unchanged.
 
 The counterfactual this case lists, resetting only the learned grants and
 keeping the competence estimates, environment and audits, was run for
-LEAD-077 in CASE-tmpud1z9. Under full audits a reset at the reversal
+[LEAD-077](../leads.d/LEAD-077.md) in [CASE-tmpud1z9](CASE-tmpud1z9.md). Under full audits a reset at the reversal
 improved governance on 12 of 12 seeds (0.1559 to 0.1504) and still left it
 behind a router that sees only the region id (0.1480, 12 of 12). A reset
 at episode 63 cost 0.0128 over the rest of the run, and every region's top

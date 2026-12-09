@@ -92,12 +92,12 @@ cycles and duplication; unknown or zero audit propensities; an
 entrenchment arm with the training rate and capacity swept; [CASE-158](../cases.d/CASE-158.md)'s
 grant-reset counterfactual. The status and stage are the owner's.
 
-## Note of 2026-12-09: the remainder run, with LEAD-350
+## Note of 2026-12-09: the remainder run, with [LEAD-350](LEAD-350.md)
 
 <!-- inactive-ok-file: CASE-tmpud1z9 CLAIM-tmp099ie CLAIM-tmpt72ic CLAIM-tmpn9ku2 — new; the second run filed for LEAD-077 and LEAD-350 and what it grounds, cited in the note of 2026-12-09 -->
 
 The four items of the note of 2026-11-22 were run on 2026-12-09, with
-LEAD-350, as one study (CASE-tmpud1z9; scratch/studies/lead-077/, "Second
+[LEAD-350](LEAD-350.md), as one study ([CASE-tmpud1z9](../cases.d/CASE-tmpud1z9.md); scratch/studies/lead-077/, "Second
 run"). Each was run with the router matched on records, delay and cost, and
 compared with a region-only router.
 
@@ -109,12 +109,12 @@ compared with a region-only router.
 - **Entrenchment, with rate and capacity swept.** Both mechanisms
   entrenched alike. Governance was ahead of every router in one setting of
   twelve, by 0.2%.
-- **CASE-158's grant reset.** Grants carry inertia only: a reset at the
+- **[CASE-158](../cases.d/CASE-158.md)'s grant reset.** Grants carry inertia only: a reset at the
   reversal helps governance and leaves it behind the router.
 
-The finding is CLAIM-tmp099ie. Whether the 0.2% meets CLAIM-467's defeat
-condition is set out as two alternatives for the owner, CLAIM-tmpt72ic (met)
-and CLAIM-tmpn9ku2 (not met).
+The finding is [CLAIM-tmp099ie](../claims.d/CLAIM-tmp099ie.md). Whether the 0.2% meets [CLAIM-467](../claims.d/CLAIM-467.md)'s defeat
+condition is set out as two alternatives for the owner, [CLAIM-tmpt72ic](../claims.d/CLAIM-tmpt72ic.md) (met)
+and [CLAIM-tmpn9ku2](../claims.d/CLAIM-tmpn9ku2.md) (not met).
 
 What remains: the entrenchment loop in which access is the only way to
 competence and the right member cannot be found without it; game-theoretic

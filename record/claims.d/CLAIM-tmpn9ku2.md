@@ -39,7 +39,7 @@ corroborates:
 - CLAIM-467
 summary: >-
   Reading B of the one training setting in which governance came out
-  ahead. It is an alternative to CLAIM-tmpt72ic; the owner chooses. The
+  ahead. It is an alternative to [CLAIM-tmpt72ic](CLAIM-tmpt72ic.md); the owner chooses. The
   wording is the assistant's (Claude, in this session); adopting it is the
   owner's call.
 ---
@@ -49,22 +49,22 @@ summary: >-
 
 ## The reading (alternative B)
 
-CLAIM-467's defeat condition speaks of "CASE-158's design", whose
+[CLAIM-467](CLAIM-467.md)'s defeat condition speaks of "[CASE-158](../cases.d/CASE-158.md)'s design", whose
 operators are "trained beforehand and frozen while governance adapts". Its
 gloss is "governance using something a router trained on the audits
-cannot". The arms of CASE-tmpud1z9 that keep that design are cycles,
-duplication, propensities, the grant reset and every LEAD-350 regime. In
+cannot". The arms of [CASE-tmpud1z9](../cases.d/CASE-tmpud1z9.md) that keep that design are cycles,
+duplication, propensities, the grant reset and every [LEAD-350](../leads.d/LEAD-350.md) regime. In
 each of them a router given the same records, delay, cost and context
 matched or beat the best governance: the contextual router in cycles and
 duplication, the region-only router everywhere else. The one setting in which
 governance was ahead lets the specialists keep training, which is outside
 the design, and the lead is 0.0003 in error. In the rank-8 training
 settings, a router's error moved by more than that between its two
-forgetting rates. On this reading the run supports CLAIM-467 and extends
+forgetting rates. On this reading the run supports [CLAIM-467](CLAIM-467.md) and extends
 it, and the 1% in the defeat condition above is a choice offered to the
 owner, not a fact the run fixes.
 
 ## Against it
 
 The condition names no margin, and 12 of 12 seeds is not noise.
-CLAIM-tmpt72ic reads the result that way.
+[CLAIM-tmpt72ic](CLAIM-tmpt72ic.md) reads the result that way.
