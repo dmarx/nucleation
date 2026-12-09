@@ -59,5 +59,5 @@ Birch's work on sentience asks whose suffering counts.
 
 ## Where it touches the record
 
-QUESTION-tmpd5714 asks what may be done about a harmful species. Its
+[QUESTION-tmpd5714](QUESTION-tmpd5714.md) asks what may be done about a harmful species. Its
 weighing needs this question's answer to parts 1 and 2.

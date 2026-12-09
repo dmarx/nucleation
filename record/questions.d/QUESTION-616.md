@@ -94,8 +94,8 @@ question about the relationship.
 "What it does not ask" sets aside whether parasitic species should be
 conserved or eradicated, as "a policy question about kinds". At the
 owner's "sure, add lines and leads as you see fit", that question now has
-the line harmful-species (ADR-tmpid10p) and an entry of its own,
-QUESTION-tmpd5714. Part 2 of QUESTION-tmpd5714 asks whether being harmful
+the line harmful-species ([ADR-tmpid10p](../decisions.d/ADR-tmpid10p.md)) and an entry of its own,
+[QUESTION-tmpd5714](QUESTION-tmpd5714.md). Part 2 of [QUESTION-tmpd5714](QUESTION-tmpd5714.md) asks whether being harmful
 but innocent bears on whether a kind may be eliminated. It uses part 3 of
 this question, on the exploited party's standing, from the other side:
 there the innocent exploiter faces the host's defence, here the species

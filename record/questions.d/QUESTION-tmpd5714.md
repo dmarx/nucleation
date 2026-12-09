@@ -16,7 +16,7 @@ summary: >-
   conflict between the moral value of existence and the moral value of
   preventing harm" and lists the problems it raises. The record held no
   line for it, so A13 was left unfiled. This question opens the line
-  harmful-species. QUESTION-616 sets the question of kinds aside, as a
+  harmful-species. [QUESTION-616](QUESTION-616.md) sets the question of kinds aside, as a
   policy question rather than one about the relationship. The topic is
   the owner's; the wording is the assistant's (Claude, in this session),
   from A13.
@@ -56,7 +56,7 @@ unread.
    members, so that extinction is a wrong of its own, and how that value
    is weighed against harm prevented.
 2. **The standing of the harmful organism.** Whether being harmful but
-   innocent, in the sense QUESTION-616 asks about, bears on whether its
+   innocent, in the sense [QUESTION-616](QUESTION-616.md) asks about, bears on whether its
    kind may be eliminated.
 3. **Scope.** Whether a right to protect oneself from a species extends to
    eliminating it everywhere, or only where it harms; and whether ending a
@@ -70,8 +70,8 @@ grounds.
 
 ## Where it touches the record
 
-- QUESTION-616 asks whether necessity changes the verdict on a parasite's
+- [QUESTION-616](QUESTION-616.md) asks whether necessity changes the verdict on a parasite's
   relationship to its host. This question asks what may be done to the
   parasite's kind.
-- QUESTION-tmph7lpw, filed with this one, asks whether harm built into a
+- [QUESTION-tmph7lpw](QUESTION-tmph7lpw.md), filed with this one, asks whether harm built into a
   way of life is an evil. Its answer bears on part 1.

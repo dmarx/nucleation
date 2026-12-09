@@ -27,7 +27,7 @@ summary: >-
 ## Context
 
 A line is "a named line of the record's own argument, so that a line can be
-set aside as a whole and what depends on it can be found" (ADR-032). An
+set aside as a whole and what depends on it can be found" ([ADR-032](ADR-032.md)). An
 entry's question needs a `line:`.
 
 The exchange "Parasitic life strategies" (ChatGPT, 2026-12-08) answered
@@ -44,8 +44,8 @@ two of the owner's prompts that no line fitted:
 
 The filing left both unfiled for want of a line. Its curation entry put
 "whether extinction ethics gets a line" to the owner. The reading-leads
-batch (#1081) left their 33 works without a lead for the same reason.
-QUESTION-616, on dependence-and-domination, sets the question of kinds
+batch ([#1081](https://github.com/dmarx/nucleation/issues/1081)) left their 33 works without a lead for the same reason.
+[QUESTION-616](../questions.d/QUESTION-616.md), on dependence-and-domination, sets the question of kinds
 aside as "a policy question about kinds, not a question about the
 relationship". The owner answered: "sure, add lines and leads as you see
 fit".
@@ -61,16 +61,16 @@ fit".
   response to them.
 - **Two questions open it**, one per prompt, each in the owner's topic and
   the assistant's wording:
-  - QUESTION-tmpd5714 (U7): when, if ever, deliberate extinction of a
+  - [QUESTION-tmpd5714](../questions.d/QUESTION-tmpd5714.md) (U7): when, if ever, deliberate extinction of a
     harmful species is permissible, and whether local or global
     elimination matters;
-  - QUESTION-tmph7lpw (U6): whether harm built into a way of life is an
+  - [QUESTION-tmph7lpw](../questions.d/QUESTION-tmph7lpw.md) (U6): whether harm built into a way of life is an
     evil, and at what level harm and value are reckoned.
 - **Reading leads** rank the 33 registered works on the two questions.
-  QUESTION-616 gets a dated note pointing to the new line.
+  [QUESTION-616](../questions.d/QUESTION-616.md) gets a dated note pointing to the new line.
 - **No existing entry moves.** Searching the claims, cases, questions and
   theories for eradication, extinction, natural evil, parasitoids and gene
-  drives found no member. QUESTION-616's exclusion of the topic is what
+  drives found no member. [QUESTION-616](../questions.d/QUESTION-616.md)'s exclusion of the topic is what
   this line takes up.
 
 ## Alternatives considered
@@ -78,7 +78,7 @@ fit".
 - **Put the questions on dependence-and-domination.** That line's subject
   is what parties in a dependence owe each other and when the dependence
   becomes domination. Whether to end a kind, and whether nature's harms
-  are evils, are not questions between parties. QUESTION-616 already
+  are evils, are not questions between parties. [QUESTION-616](../questions.d/QUESTION-616.md) already
   draws that boundary.
 - **A line for extinction ethics alone,** as the choice was put. This
   would leave A11's natural evil without a home. Its answer is also a
@@ -93,10 +93,10 @@ fit".
 ## Consequences
 
 - **First application, in this pull request:** the line, the two
-  questions, their reading leads, and a dated note on QUESTION-616.
+  questions, their reading leads, and a dated note on [QUESTION-616](../questions.d/QUESTION-616.md).
 - **A15's "radical" traditions** (Ligotti, Bataille, Mainländer, Zapffe,
   Whitehead, Girard) are read into the line only if a lead finds that one
-  bears on QUESTION-tmph7lpw. A15 itself calls them interpretive frames.
+  bears on [QUESTION-tmph7lpw](../questions.d/QUESTION-tmph7lpw.md). A15 itself calls them interpretive frames.
 - **Still without a line or question:** replaceability and incompatible
   flourishing, from the same filing. They are about killing and about
   capabilities incompatible across beings, which no entry asks about.

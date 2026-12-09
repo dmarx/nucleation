@@ -27,7 +27,7 @@ summary: >-
   tsetse fly and the Guinea worm, and asks "Who possesses the moral
   authority to make an irreversible decision on behalf of the
   biosphere?" These five works are its sources on how far elimination
-  may reach and on irreversibility, QUESTION-tmpd5714 parts 3 and 4. All
+  may reach and on irreversibility, [QUESTION-tmpd5714](../questions.d/QUESTION-tmpd5714.md) parts 3 and 4. All
   are registered Deferred and unread. Ranked third: Bouyer et al. bear
   directly on the local-against-global contrast in the question's title,
   but the parts it serves take the weighing of part 1 as given, and four
@@ -39,14 +39,14 @@ summary: >-
 
 ## The plan
 
-QUESTION-tmpd5714 part 3 asks whether a right to protect oneself from a
+[QUESTION-tmpd5714](../questions.d/QUESTION-tmpd5714.md) part 3 asks whether a right to protect oneself from a
 species extends to eliminating it everywhere or only where it harms, and
 whether ending a harmful relationship (blocking transmission) is to be
 preferred to ending the organisms. Part 4 asks who may decide an
 irreversible change, and what irreversibility adds to the weighing.
 
 1. Bouyer, Carter, Batavia and Nelson (2019), "The Ethics of Eliminating
-   Harmful Species: The Case of the Tsetse Fly" (LIT-3912). Open: the
+   Harmful Species: The Case of the Tsetse Fly" ([LIT-3912](../literature.d/LIT-3912.md)). Open: the
    publisher's copy (CC BY-NC) and PubMed Central. A13 §5: localized
    elimination can be justified while global extinction is not, a
    hierarchy of intervention. Say on what ground the line falls between
@@ -54,21 +54,21 @@ irreversible change, and what irreversibility adds to the weighing.
    irreversibility), and whether the hierarchy ranks ending transmission
    above ending the fly.
 2. Kaebnick, Collins, Jayaram et al. (2025), "Deliberate extinction by
-   genome modification" (LIT-4022). No open copy known. A13 §1: whether
+   genome modification" ([LIT-4022](../literature.d/LIT-4022.md)). No open copy known. A13 §1: whether
    deliberately extinguishing a species can be permissible, with the New
    World screwworm, an obligate parasite, as a principal example. Say
    what conditions the authors set, and whether any concerns who decides.
 3. Callies and Rohwer (2022), "Justifying an Intentional Species
-   Extinction: The Case of Anopheles gambiae" (LIT-4039). No open copy
+   Extinction: The Case of Anopheles gambiae" ([LIT-4039](../literature.d/LIT-4039.md)). No open copy
    known. A13 §2: an explicit justification that distinguishes
    instrumental, subjective final and objective final value. Say whether
    the justification is global or holds only where the mosquito
    transmits malaria, and which kind of value it finds outweighed.
-4. Koplow (2003), Smallpox (LIT-3958). No open copy known. A13: the
+4. Koplow (2003), Smallpox ([LIT-3958](../literature.d/LIT-3958.md)). No open copy known. A13: the
    ethical, legal and scientific arguments over destroying the last
    smallpox stocks. Read for part 4: who claimed authority to decide, by
    what process, and how irreversibility was argued on each side.
-5. Preston (2018), The Synthetic Age (LIT-3954). No open copy known. A15:
+5. Preston (2018), The Synthetic Age ([LIT-3954](../literature.d/LIT-3954.md)). No open copy known. A15:
    whether a capacity to redesign the relations by which life sustains
    itself creates a duty to intervene or a duty of restraint. Read the
    chapters on gene drives and de-extinction for part 4.
