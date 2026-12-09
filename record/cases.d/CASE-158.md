@@ -213,3 +213,17 @@ were run, 12 paired seeds each, at three gate temperatures.
 So "If it never does, the objection stands for this model class" is what
 the run found, with the qualifications [CLAIM-906](../claims.d/CLAIM-906.md) sets out. The grant-reset
 counterfactual was not run. The case is unchanged.
+
+## Note of 2026-12-09: the grant-reset counterfactual, run
+
+<!-- inactive-ok-file: CASE-tmpud1z9 — new; the second run filed for LEAD-077 and LEAD-350 and what it grounds, cited in the note of 2026-12-09 -->
+
+The counterfactual this case lists, resetting only the learned grants and
+keeping the competence estimates, environment and audits, was run for
+[LEAD-077](../leads.d/LEAD-077.md) in [CASE-tmpud1z9](CASE-tmpud1z9.md). Under full audits a reset at the reversal
+improved governance on 12 of 12 seeds (0.1559 to 0.1504) and still left it
+behind a router that sees only the region id (0.1480, 12 of 12). A reset
+at episode 63 cost 0.0128 over the rest of the run, and every region's top
+member returned. With continued training too the top member returned in
+83% to 100% of regions. With competence frozen, the grants carry inertia
+and nothing else. The case is unchanged.

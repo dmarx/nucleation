@@ -54,3 +54,55 @@ reversal. 12 paired seeds per (arm, τ).
     python3 -m pytest -q test_model.py
 
 The whole grid (8 arms × 3 τ × 12 seeds) took about 20 minutes on a loaded machine. `full_rr` was added after the first seven arms had run, to test where governance's steady-state edge over the contextual router came from.
+
+## Second run (2026-12-09): LEAD-077's remainder and LEAD-350
+
+`model2.py`, `study2.py`, `analyze2.py`, `test_model2.py`; results in
+`results/runs2.jsonl.gz` (gzipped to stay under 1 MB) and
+`results/summary2.md`; `clone_check.py` writes `results/clone_check.json`.
+Same world, chain, audit delay (next episode) and audit count (8 probes per
+region and episode) as the first run; gate temperature τ ∈ {0.1, 0.3}; 12
+paired seeds (8 in the `_each` arms). Every method is scored on held-out truth (MSE of the final
+denoised image, all coordinates) and on the worst region's MSE; neither is
+any arm's own audit metric. Every procedure given to governance is also
+given to a contextual router and to a router that sees only the region id.
+
+| arm | lead | what changes |
+|---|---|---|
+| cycles_g | 077 | the cycles world of the first run; governance by loss rate (Borda), by Nash averaging (grants toward the maximum-entropy Nash mixture of the per-region win-probability meta-game) and by α-Rank (single population, α 5, Moran population 50; grants toward its stationary distribution) |
+| cycles_dup | 077 | the same with three clones of specialist 0 added to the roster (duplication) |
+| mnar | 077 | unknown propensities: each audited score is reported with a probability that falls with the score (selectivity 0, 1, 2, 4 by specialist; floor 0.02); `_ipw` variants are told the propensities (a reference, not a matched arm) |
+| zero | 077 | zero propensities: each specialist is audited only in its home region |
+| full_reset | 077 | CASE-158's counterfactual: grants reset to uniform, competence estimates kept, at the reversal (`gov_reset_rev`) or at episode 63 (`gov_reset_mid`) |
+| train_{shift,novel}_r{ρ}_c{cap} | 077 | entrenchment: specialists keep training on the regions granted them at rate ρ ∈ {0.05, 0.2, 0.5} with operator rank cap ∈ {4, 8}; after the reversal regions hold the next type (`shift`, as the first run) or a type no one was trained on (`novel`); grant reset at 63, with whether each region's top member returns; routers also with slower forgetting (0.9, `_slow`) |
+| eval_{full,incomplete,endogenous,contested} | 350 | 6 of the 8 audit slots scored by a degraded evaluator, 2 independently (truth, all coordinates); a fifth "Goodhart" member on the roster, exact on the audited coordinates and zero elsewhere |
+| eval_…_scarce | 350 | the same with independent audits scarce: one slot per region every fourth episode, all others degraded |
+| eval_…_scarce_each | 350 | the degraded scarce regimes with each procedure alone, given to governance, the contextual router and the region-only router (8 seeds) |
+
+Order of the runs: the main grid first (training arms at τ 0.3 only); the
+`_scarce` arms were added after the main LEAD-350 arms showed that two
+independent slots let gold-only allocators match every procedure; the
+training arms were then rerun at both τ with the `_slow` routers (replacing
+their first rows), after governance beat the region-only router there at
+τ 0.3; the `_each` arms last, after governance with revision alone beat the
+router the protocol chose in the incomplete scarce regime.
+
+LEAD-350's evaluators: *incomplete* scores half the coordinates;
+*endogenous* scores against 0.3 × truth + 0.7 × the system's own combined
+output; *contested* draws the evaluator of each slot in proportion to the
+allocation (the funded evaluator), and it reports its own member's error
+× 0.5 and the others' × 1.5. The procedures of governing organization
+(CLAIM-1754): *meta-evaluation* weights the degraded records by trust, an
+exponential average of the chance that the degraded evaluator, breaking ties
+at random, picks the member the independent evaluator scores best on the
+probes both scored; *challenge* sends the two independent scorings to the
+probes on which the incumbent's margin under the degraded evaluator is
+largest, in place of two random ones (same count); *revision* replaces the
+criterion once trust falls below 0.7 after episode 5 (all coordinates;
+truth weight 0.7; recusal of an evaluator from its own member). `_org` =
+all three; `gov_meta`, `gov_chal`, `gov_rev` one each; `_gold` uses the
+independent records only; `_naive` all records at full weight.
+
+    python3 -I study2.py        # unpacks results/runs2.jsonl.gz if needed, appends, resumes
+    python3 -I analyze2.py      # writes results/summary2.md
+    python3 -m pytest -q test_model2.py
