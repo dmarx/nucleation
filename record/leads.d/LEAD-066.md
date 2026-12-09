@@ -79,5 +79,5 @@ does not touch.
 
 ## Note of 2026-12-09: done
 
-<!-- inactive-ok-block: CASE-358 CLAIM-938 ADR-tmpzir9r — Proposed or new; the evidence the closing cites, and the decision on pre-registration -->
-Marked Done at the owner's word of 2026-12-09, in the closing of the leads whose own "What would count" the triage of that date found met: its criterion was met in a simulation, run before ADR-tmpzir9r required a pre-registration, so closing it records that the work was done and promotes nothing. Evidence: CLAIM-938 (demonstrated), CASE-358. What remains: Moving-operator order; other losses and optimizers. Further work on it would be a new lead.
+<!-- inactive-ok-block: ADR-tmpzir9r — Proposed or new; the evidence the closing cites, and the decision on pre-registration -->
+Marked Done at the owner's word of 2026-12-09, in the closing of the leads whose own "What would count" the triage of that date found met: its criterion was met in a simulation, run before [ADR-tmpzir9r](../decisions.d/ADR-tmpzir9r.md) required a pre-registration, so closing it records that the work was done and promotes nothing. Evidence: [CLAIM-938](../claims.d/CLAIM-938.md) (demonstrated), [CASE-358](../cases.d/CASE-358.md). What remains: Moving-operator order; other losses and optimizers. Further work on it would be a new lead.

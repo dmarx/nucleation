@@ -93,5 +93,5 @@ The status and stage are left to the owner.
 
 ## Note of 2026-12-09: done
 
-<!-- inactive-ok-block: CASE-344 ADR-tmpzir9r — Proposed or new; the evidence the closing cites, and the decision on pre-registration -->
-Marked Done at the owner's word of 2026-12-09, in the closing of the leads whose own "What would count" the triage of that date found met: its criterion was met in a simulation, run before ADR-tmpzir9r required a pre-registration, so closing it records that the work was done and promotes nothing. Evidence: CLAIM-902 (demonstrated), CASE-344. What remains: Intervention arm of QUESTION-178; frequency control. Further work on it would be a new lead.
+<!-- inactive-ok-block: ADR-tmpzir9r — Proposed or new; the evidence the closing cites, and the decision on pre-registration -->
+Marked Done at the owner's word of 2026-12-09, in the closing of the leads whose own "What would count" the triage of that date found met: its criterion was met in a simulation, run before [ADR-tmpzir9r](../decisions.d/ADR-tmpzir9r.md) required a pre-registration, so closing it records that the work was done and promotes nothing. Evidence: [CLAIM-902](../claims.d/CLAIM-902.md) (demonstrated), [CASE-344](../cases.d/CASE-344.md). What remains: Intervention arm of [QUESTION-178](../questions.d/QUESTION-178.md); frequency control. Further work on it would be a new lead.

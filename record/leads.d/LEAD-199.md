@@ -99,5 +99,5 @@ over staging's commits. This lead's status is unchanged.
 
 ## Note of 2026-12-09: done
 
-<!-- inactive-ok-block: CLAIM-778 ADR-tmpzir9r — Proposed or new; the evidence the closing cites, and the decision on pre-registration -->
-Marked Done at the owner's word of 2026-12-09, in the closing of the leads whose own "What would count" the triage of that date found met: its criterion was met in a simulation, run before ADR-tmpzir9r required a pre-registration, so closing it records that the work was done and promotes nothing. Evidence: CASE-307; CLAIM-864, CLAIM-863; meets CLAIM-778 defeater (a). What remains: Remainder is LEAD-201's retention measure; LEAD-305 extends. Further work on it would be a new lead.
+<!-- inactive-ok-block: ADR-tmpzir9r — Proposed or new; the evidence the closing cites, and the decision on pre-registration -->
+Marked Done at the owner's word of 2026-12-09, in the closing of the leads whose own "What would count" the triage of that date found met: its criterion was met in a simulation, run before [ADR-tmpzir9r](../decisions.d/ADR-tmpzir9r.md) required a pre-registration, so closing it records that the work was done and promotes nothing. Evidence: [CASE-307](../cases.d/CASE-307.md); [CLAIM-864](../claims.d/CLAIM-864.md), [CLAIM-863](../claims.d/CLAIM-863.md); meets [CLAIM-778](../claims.d/CLAIM-778.md) defeater (a). What remains: Remainder is [LEAD-201](LEAD-201.md)'s retention measure; [LEAD-305](LEAD-305.md) extends. Further work on it would be a new lead.

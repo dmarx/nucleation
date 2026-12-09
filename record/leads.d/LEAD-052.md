@@ -74,5 +74,5 @@ and the three-layer linear network's heavier weighting of target strength.
 
 ## Note of 2026-12-09: done
 
-<!-- inactive-ok-block: CASE-351 CLAIM-929 CLAIM-930 ADR-tmpzir9r — Proposed or new; the evidence the closing cites, and the decision on pre-registration -->
-Marked Done at the owner's word of 2026-12-09, in the closing of the leads whose own "What would count" the triage of that date found met: its criterion was met in a simulation, run before ADR-tmpzir9r required a pre-registration, so closing it records that the work was done and promotes nothing. Evidence: CASE-351, CLAIM-929, CLAIM-930. What remains: Off-symmetry data, larger trees and networks. Further work on it would be a new lead.
+<!-- inactive-ok-block: ADR-tmpzir9r — Proposed or new; the evidence the closing cites, and the decision on pre-registration -->
+Marked Done at the owner's word of 2026-12-09, in the closing of the leads whose own "What would count" the triage of that date found met: its criterion was met in a simulation, run before [ADR-tmpzir9r](../decisions.d/ADR-tmpzir9r.md) required a pre-registration, so closing it records that the work was done and promotes nothing. Evidence: [CASE-351](../cases.d/CASE-351.md), [CLAIM-929](../claims.d/CLAIM-929.md), [CLAIM-930](../claims.d/CLAIM-930.md). What remains: Off-symmetry data, larger trees and networks. Further work on it would be a new lead.

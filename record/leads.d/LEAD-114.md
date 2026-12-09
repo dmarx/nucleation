@@ -70,5 +70,5 @@ stage left for the owner.
 
 ## Note of 2026-12-09: done
 
-<!-- inactive-ok-block: CASE-378 CLAIM-972 CLAIM-973 ADR-tmpzir9r — Proposed or new; the evidence the closing cites, and the decision on pre-registration -->
-Marked Done at the owner's word of 2026-12-09, in the closing of the leads whose own "What would count" the triage of that date found met: its criterion was met in a simulation, run before ADR-tmpzir9r required a pre-registration, so closing it records that the work was done and promotes nothing. Evidence: CASE-378, CLAIM-972, CLAIM-973. What remains: Larger groups; mechanism. Further work on it would be a new lead.
+<!-- inactive-ok-block: ADR-tmpzir9r — Proposed or new; the evidence the closing cites, and the decision on pre-registration -->
+Marked Done at the owner's word of 2026-12-09, in the closing of the leads whose own "What would count" the triage of that date found met: its criterion was met in a simulation, run before [ADR-tmpzir9r](../decisions.d/ADR-tmpzir9r.md) required a pre-registration, so closing it records that the work was done and promotes nothing. Evidence: [CASE-378](../cases.d/CASE-378.md), [CLAIM-972](../claims.d/CLAIM-972.md), [CLAIM-973](../claims.d/CLAIM-973.md). What remains: Larger groups; mechanism. Further work on it would be a new lead.
