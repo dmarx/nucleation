@@ -15,6 +15,18 @@
 
 ## Done
 
+- Darwin (LIT-4091): read in full, Darwin Correspondence Project page
+  https://www.darwinproject.ac.uk/view/letters/DCP-LETT-2814 (2026-12-09).
+- Nagasawa (LIT-4102): OUP PDF (academic.oup.com) answered 403 with a
+  Cloudflare "Just a moment..." challenge; stopped. Read the publisher's
+  PDF (CC BY-NC-ND) from the Birmingham repository,
+  https://pure-oai.bham.ac.uk/ws/files/302374041/NagasawaY2024Problem.pdf:
+  ch. 5 (pp. 117-132) and ch. 7 (pp. 154-169) in full, §§1.2, 1.5-1.5.2.
+  Key: axiological vs deontological evil (pp. 20-21); systemic evil for
+  modest optimists does not mention God (p. 156); pessimists such as
+  Schopenhauer escape it (p. 157). The source's "chapter 5" is ch. 5 for
+  traditional theists; the atheist version is ch. 7 (LIT history to correct).
+
 ## Next
 
 - Darwin, Nagasawa, Birch (open copies)
