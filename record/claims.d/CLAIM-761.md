@@ -317,3 +317,33 @@ does not state: the stored work changes the language later work is
 expressed in, as well as what that work costs. Neither is a reading yet;
 both would be grounds once read. No change proposed. The note is the
 assistant's (Claude, in this session); adopting it is the owner's call.
+
+## Note of 2026-12-09: the exchange "Paper Neighborhood Overview", A10 §4 and §8
+
+A10 §4 of the exchange "Paper Neighborhood Overview" (ChatGPT,
+2026-12-09) reports Chen, Papadimitriou and Peng, "Memory Bounds for
+Continual Learning" (FOCS 2022, arXiv 2204.10830, unread here): "worst-case
+memory requirements grow at least linearly with the number of tasks, even
+when improper learning is permitted". A calls it "a particularly important
+qualification of the stored-work thesis. A system cannot necessarily
+consolidate an indefinitely growing repertoire into a bounded
+representation while preserving all prior competences."
+
+That overstates its bearing on this claim. This claim does not say a
+growing repertoire fits in bounded memory; its guards make the gain depend
+on construction, retention, retrieval, verification and revision costs.
+The bound marks a limit of scope: where tasks lack the structure A says
+decides it ("Whether it can depends on structural relations among the
+tasks"), stored work for every past task must grow with the tasks. Once
+read, the work would be a reading that `bounds` this claim, not one that
+it `denies`.
+
+A10 §8 adds two works on how stored work forms, both unread here. On
+Wong, Ellis, Tenenbaum and Andreas (ICML 2021): "an interaction may
+transmit more than a solution. It may change the recipient's future
+search space." On Palmarini and colleagues (ICML 2024): "The authors
+distinguish the reduction of search breadth through amortized knowledge
+from the reduction of search depth through reusable abstractions." The
+second split is a finer cut of this claim's "cheaper operations" than the
+claim makes. No change proposed. The note is the assistant's (Claude, in
+this session), reporting A's (ChatGPT's) text.
