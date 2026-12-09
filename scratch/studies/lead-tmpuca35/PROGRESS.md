@@ -27,6 +27,15 @@
   Schopenhauer escape it (p. 157). The source's "chapter 5" is ch. 5 for
   traditional theists; the atheist version is ch. 7 (LIT history to correct).
 
+- Birch (LIT-3949): not held through LIT-166 (a review). Publisher's PDF
+  (CC BY-NC-ND) from LSE Research Online,
+  https://researchonline.lse.ac.uk/id/eprint/126246/1/9780192697684_web.pdf.
+  Read: Summary of the Framework and Proposals; §§6.3-6.4 (bridging
+  concepts, framework principles); end of ch. 12; ch. 13 §§13.1-13.4
+  (insects; larvae investigation priorities, p. 272, Proposal 18 p. 284);
+  ch. 14 pp. 285-287, 295. Key: Proposal 18 adults candidates, larvae
+  investigation priorities; precautions concern "human activities".
+
 ## Next
 
 - Darwin, Nagasawa, Birch (open copies)
