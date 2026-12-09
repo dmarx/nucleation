@@ -50,6 +50,8 @@ summary: >-
   contributions, the threshold's value is left open, and so the line
   between distributed morality and a sum of loaded acts is a free
   parameter. Responsibility for such outcomes is not given here.
+bears_on:
+- QUESTION-tmpuiadc
 ---
 <!-- inactive-ok-file: THEORY-207 — Proposed; related or rival accounts named in Connections, nothing here rests on their being settled -->
 <!-- inactive-ok-file: QUESTION-009 — Deferred; the open question this account bears on, cited as such -->
@@ -139,3 +141,34 @@ tested.
   Pettit's supervenience result ([THEORY-127](THEORY-127.md)), on which the aggregation used
   can make a group depart from what every member holds. Floridi does not
   take that step.
+
+## Note of 2026-12-09: the exchange "Parasitic life strategies", A7 §§4 and IV
+
+A7 of the exchange (ChatGPT, 2026-12-08), at the owner's U4 on
+micropredation, reads Parfit's Harmless Torturers as showing that
+"individually negligible harms can collectively constitute serious moral
+wrongdoing", and draws three configurations: "Concentrated harm: One agent,
+one victim", "Distributed harm: One agent, many victims", "Accumulated
+harm: Many agents, one victim". Its taxonomy (A7 §IV, A's own framework)
+names "Subthreshold exploitation: Keeping individual harm below a
+noticeable or actionable threshold".
+
+The point that follows is the assistant's (Claude, in this session). This
+reading treats the configuration of many agents whose small effects sum,
+and its programme asks us to "fragment possible evils" so that they stay
+below threshold, where environments are "morally resilient". A
+micropredator is the converse configuration, one agent whose effects are
+fragmented over many victims, and it does the fragmenting itself, for its
+own benefit. So the same thresholds that make an environment tolerant of
+small evils give an agent a strategy: split its harm finely enough and
+each part falls below what any victim can register or act on. Whether the
+total is then an evil the model counts, and of whom, the reading does not
+say; it sums impact over a system of agents, not over one agent's victims.
+[CASE-tmpodqth](../cases.d/CASE-tmpodqth.md) (a million one-dollar extractions) draws on this reading, and
+[QUESTION-tmpuiadc](../questions.d/QUESTION-tmpuiadc.md) asks what the victims of such fragmentation may do. A's
+attribution to Parfit puts his case as A7 §4 describes it, "individuals
+who each inflict almost imperceptible increments of suffering upon
+numerous victims": many agents and many victims, so neither of A's last two
+configurations exactly.
+
+No change to the reading is proposed.

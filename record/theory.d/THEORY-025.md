@@ -72,6 +72,8 @@ corroborates:
 - CLAIM-060
 - CLAIM-352
 - CLAIM-674
+bears_on:
+- QUESTION-tmp0c365
 ---
 <!-- inactive-ok-file: THEORY-1845 THEORY-1849 — filed from the exchange "Analyze technological civilization trap" or its readings of 2026-11-13, Proposed -->
 <!-- inactive-ok-file: THEORY-411 — Proposed; named in Connections as the positive structure, nothing here rests on it -->

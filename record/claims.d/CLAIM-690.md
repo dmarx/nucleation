@@ -325,3 +325,28 @@ obligation through control of the terms, as this claim's last clause does,
 but neither through vulnerability. [CLAIM-1963](CLAIM-1963.md) files the conjunction
 of control and responsibility as one of two routes by which continued
 conduct is owed.
+
+## Note of 2026-12-09: the exchange "Parasitic life strategies", A17 §II.1, §III.5 and §VII
+
+A17 (ChatGPT, 2026-12-08) gives this claim a biological instance without
+citing it. Darwin's slave-making ant, it says, "is absolutely dependent on
+its numerous slaves". Hegel's lord depends on the bondsman's labour. A
+draws the "paradox of domination": "dependence and domination can develop
+together rather than standing in opposition", and "Dominance is not
+equivalent to independence." A stops there. This claim gives the step A
+leaves out. The dominator's dependence is a magnitude, and it becomes the
+captured workers' hold only if they can withdraw or renegotiate, which
+captive workers cannot. So the dependence running to the dominator leaves
+the domination where it was.
+
+A17 §VII reports that captured workers resist (Czechowski and Godzińska,
+2015, as A describes them; the record has not read the work). A notes
+only that "subordinated participants can retain capacities that conflict
+with the interests of the system appropriating their labor". On this claim
+and [CLAIM-682](CLAIM-682.md), resistance short of exit or renegotiation does not change
+who controls the terms.
+
+The dulotic colony as a case belongs to another filing of this exchange.
+[CASE-tmpaokvl](../cases.d/CASE-tmpaokvl.md), a parasite that sustains the society it controls,
+illustrates this claim. No change proposed. The note is the assistant's
+(Claude, in this session).

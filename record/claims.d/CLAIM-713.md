@@ -310,3 +310,22 @@ created the expectation and holds the decision over it, which an
 institution typically does. So the institution's debt, on these readings,
 runs through its control of the terms as well as its inducement. The
 assistant's filing of the two routes is [CLAIM-1963](CLAIM-1963.md). No status change.
+
+## Note of 2026-12-09: the exchange "Parasitic life strategies", A9 §V and §8
+
+A9 of the exchange (ChatGPT, 2026-12-08), on brood parasitism, restates this
+claim in a biological frame without citing it. A9 §V's taxonomy, which A
+says is "my synthesis, not an established classification", names one form
+"normative brood parasitism", whose object of exploitation is "Moral duties
+toward dependent beings". It "could arise only in a system containing agents
+capable of recognizing moral obligations", and "The exploiter benefits from
+the fact that another agent will act morally even when the exploiter does
+not." A9 §8 (on Singer) concludes: "Moral obligations can themselves become
+resources that others exploit." These map onto this claim and add no
+evidence for it. Two things are new. The leverage is the need of an
+innocent dependent placed in the carer's charge. In the biological case the
+exploiter need not be an agent, which agrees with this claim's "What it does
+not say" that the institution need not intend it. A9 §6 and A25 §V ask
+whether a commitment can be protected without being weakened, and the
+assistant filed that as [QUESTION-tmpjtcy2](../questions.d/QUESTION-tmpjtcy2.md). Map only. The wording quoted is
+A's. No status change.

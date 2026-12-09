@@ -248,3 +248,31 @@ hierarchy.
 <!-- inactive-ok-file: CLAIM-1474 — filed from the exchange "Hyper Palatable Foods Explained" on 2026-11-28, Proposed or Open -->
 
 A9 §7 (ChatGPT, 2026-11-28) cites this claim correctly, "suppressing or removing a demand does not constitute relief of its frustration", with [CLAIM-550](CLAIM-550.md), and extends it across levels as "**affective invisibility**": "A concern can remain active and consequential at its originating level while becoming effectively invisible to another level", a company whose employees stop complaining, a regulatory problem that stays subjectively imperceptible. "Affective silence is not evidence of satisfaction": an organization can improve the constituent's conditions or "change its sensitivity to the constituent's communication", and both reduce observable distress. That is this claim's suppression judged at the receiving level, with A's exclusion ([CLAIM-1474](CLAIM-1474.md)'s taxonomy) as one route. Held here, not filed separately; the observational side is the note of the same date on [QUESTION-063](../questions.d/QUESTION-063.md). No change.
+
+## Note of 2026-12-09: the exchange "Parasitic life strategies", A25 §IX
+
+A25 §IX (ChatGPT, 2026-12-08), on parasitoids and hyperparasitoids, without
+citing this claim:
+
+> If an organization's own viability depends upon a harmful relationship,
+> what does it mean to resolve that organization's frustration?
+>
+> Relieving the parasitoid's developmental constraint could intensify the
+> host's suffering. Relieving the host's constraint could prevent the
+> parasitoid's development.
+>
+> Frustration relief is consequently not sufficient as an unqualified
+> normative objective. The standpoint whose feasibility is expanded
+> matters.
+
+This claim already requires relief to be judged "for an identified
+organization", so A's last sentence follows from it. What A adds is the
+case where two identified organizations' reliefs are opposed by
+construction, so that indexing relief settles whose relief it is and not
+which to pursue; the choice then needs a standard, which [CLAIM-363](CLAIM-363.md) says
+must be fixed with the organization, scale and context. A25 §XV's claim
+filed from the same exchange ([CLAIM-tmp48a4h](CLAIM-tmp48a4h.md)) complements this one: a
+relationship can transform the parties whose interests supply its
+evaluation, and this claim's fixed reference set is one answer to that.
+No change proposed. The note is the assistant's (Claude, in this session),
+reporting A's (ChatGPT's) text.
