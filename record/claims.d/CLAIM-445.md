@@ -13,7 +13,7 @@ statement: >-
   original threat was real and the first protection apt, and it is a failure
   only where the regime has become less responsive to evidence that it is no
   longer needed
-version: 8
+version: 9
 history:
 - version: 2
   date: '2026-10-30'
@@ -53,6 +53,13 @@ history:
 - version: 8
   date: '2026-12-07'
   note: status
+- version: 9
+  date: '2026-12-09'
+  note: >-
+    Stated in TERM-tmpkm87d as its protective-regime case, at the owner's
+    ruling on the workshop of the term "recursive misalignment" (the
+    workbench of 2026-12-09, "as recommended"). The statement is
+    unchanged; the note of 2026-12-09 records it.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -73,6 +80,7 @@ line:
 - will-organization
 uses:
 - TERM-020
+- TERM-tmpkm87d
 rests_on:
 - CLAIM-446
 complements:
@@ -105,6 +113,7 @@ works:
 ---
 <!-- inactive-ok-file: ARG-025 — Proposed; the argument that holds the grades of evidence CLAIM-427 set out, cited for the grading -->
 <!-- inactive-ok-file: CLAIM-1566 — Proposed; filed from the exchange "Hyper Palatable Foods Explained" on 2026-11-28 -->
+<!-- inactive-ok-file: CLAIM-tmp0y8ic TERM-tmpkm87d — Proposed; the claim and term of the exchange "Academic Research on Prisons", named in the notes of 2026-12-08 and 2026-12-09 -->
 
 # CLAIM-445: Protective regimes become self-maintaining
 
@@ -343,3 +352,15 @@ participates in producing the evidence that could justify the continuation
 of its own activity". A3 §5's feedback through constituents' capacities is
 filed as [CLAIM-tmprjdj1](CLAIM-tmprjdj1.md), which rests on this claim. No status change. The
 wording of this note is the assistant's (Claude, in this session).
+
+## Note of 2026-12-09: the owner's ruling on the alternative of 2026-12-08
+
+The note of 2026-12-08 put two readings of the thesis of the exchange
+"Academic Research on Prisons" to the owner: as a widening of this claim
+beyond protective regimes, or as a claim of its own. The owner answered on
+2026-12-09: "keep [CLAIM-tmp0y8ic](CLAIM-tmp0y8ic.md)". This claim's statement is not widened.
+[CLAIM-tmp0y8ic](CLAIM-tmp0y8ic.md) holds that the process is not confined to protective
+regimes. The term it is stated in, [TERM-tmpkm87d](../terms.d/TERM-tmpkm87d.md), is being workshopped
+(`record/workbench.d/2026/12/09/020421.md`); one option there would make
+this claim its protective-regime case. No status change. The wording of
+this note is the assistant's (Claude, in this session).
