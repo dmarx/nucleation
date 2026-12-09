@@ -4,7 +4,15 @@ status: Open
 formerly:
 - QUESTION-tmp9eh28
 title: "Does it change whether a relationship is exploitation, whether it is excused, or what the exploited may do, when exploiting the other is a precondition of the exploiter's existence?"
-version: 1
+version: 2
+history:
+- version: 1
+  date: '2026-12-09'
+  note: Filed.
+- version: 2
+  date: '2026-12-09'
+  note: >-
+    Dated note: the question of kinds this question sets aside now has a line, harmful-species, and a question of its own.
 tags:
 - ethics
 - philosophy-of-biology
@@ -80,3 +88,16 @@ feature changes the verdict, and under which declared standard.
 Whether parasitic species should be conserved or eradicated: that is the
 exchange's U7 and A5 §§5 and 8, a policy question about kinds, not a
 question about the relationship.
+
+## Note of 2026-12-09: the question of kinds has a line
+
+"What it does not ask" sets aside whether parasitic species should be
+conserved or eradicated, as "a policy question about kinds". At the
+owner's "sure, add lines and leads as you see fit", that question now has
+the line harmful-species ([ADR-tmpid10p](../decisions.d/ADR-tmpid10p.md)) and an entry of its own,
+[QUESTION-tmpd5714](QUESTION-tmpd5714.md). Part 2 of [QUESTION-tmpd5714](QUESTION-tmpd5714.md) asks whether being harmful
+but innocent bears on whether a kind may be eliminated. It uses part 3 of
+this question, on the exploited party's standing, from the other side:
+there the innocent exploiter faces the host's defence, here the species
+faces elimination. The boundary drawn here stands. The relationship stays
+on this line, and the kind goes to the new one.

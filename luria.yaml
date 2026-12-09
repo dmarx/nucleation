@@ -1072,6 +1072,15 @@ vocabularies:
           odour
           space and hippocampal place cells, and in hyperbolic neural networks; what the geometry costs and
           what evidence separates it from a flat code (the decision adding this line)
+      harmful-species:
+        label: Harmful species, natural evil and eradication
+        blurb: how harms built into a way of life in nature (parasitism, parasitoidism, disease vectors) are
+          to be judged, and whether and when deliberately eliminating such a species, locally or everywhere,
+          is permissible — whether such harm is an evil or nature is nonmoral, the level of organization at
+          which harm and value are reckoned, the value of a species or lineage against the suffering its way
+          of life causes, the standing of a harmful but innocent organism, and local elimination against
+          global extinction. The relationship between a parasite and its host is dependence-and-domination's;
+          this line asks about kinds and about our response to them (the decision adding this line)
   works:
     label: Works
     blurb: A manuscript the record's claims are marshalled into. Membership says a claim is in the work;
