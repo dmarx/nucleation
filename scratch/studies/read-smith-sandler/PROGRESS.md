@@ -58,11 +58,14 @@
   (also_citable), so they are not excused; relation-field codes are not
   excused.
 
+- Dated notes filed (version bumped, history entry): CLAIM-tmp6xlma,
+  CLAIM-tmpu0paj, QUESTION-tmpd5714, QUESTION-tmph7lpw, THEORY-tmpt5rac,
+  THEORY-tmph2pur, CLAIM-1991 (parallel, no relation), LEAD-tmphpys4. No
+  status changed on any held entry.
+- Hand-written link targets stripped to bare codes in all new files.
+
 ## Next
 
 - ARGs filed: ARG-tmpxdaig (Smith via review, source, to CLAIM-tmp6xlma),
   ARG-tmp71xxl (Sandler, source, to CLAIM-tmpu0paj), both Proposed.
-- Dated notes: CLAIM-tmp6xlma, CLAIM-tmpu0paj, QUESTION-tmpd5714; also
-  QUESTION-tmph7lpw, THEORY-tmpt5rac, THEORY-tmph2pur, CLAIM-1991,
-  LEAD-tmphpys4.
 - Curation entry, changelog fragment record/changelog.d/read-smith-sandler.md.

@@ -17,7 +17,7 @@ statement: >-
   functional equivalent can conserve the capability and lose that value,
   so the rule for industrial ecosystems does not carry to biological
   conservation without qualification
-version: 2
+version: 3
 history:
 - version: 1
   date: '2026-12-09'
@@ -27,6 +27,11 @@ history:
   note: >-
     Dated note: Rolston read; the premise attributed to him is
     confirmed, with a qualification.
+- version: 3
+  date: '2026-12-09'
+  note: >-
+    Dated note: Smith and Sandler read; a parallel and a contrast, no
+    relation.
 role: counter
 warrant: interpretive
 defeated_if: >-
@@ -117,3 +122,14 @@ that process, which is what the claim needs. The premise is now read,
 but it is Rolston's, and his step from a lineage's identity to its value
 is asserted rather than argued; [CLAIM-tmp6xlma](CLAIM-tmp6xlma.md) and its alternative
 [CLAIM-tmpu0paj](CLAIM-tmpu0paj.md), filed in the same run, put that premise to the owner.
+
+## Note of 2026-12-09: Smith and Sandler, read (background)
+
+Smith's case, through Donhauser's review (NOTE-tmp4juri), is the humpback
+chub, a species with no ecosystemic, aesthetic or useful value whose
+preservation he defends on its intrinsic value alone: an account on which
+a lineage has value its functions do not exhaust, which is this claim's
+antecedent. Sandler (NOTE-tmpo21no) denies species any objective value, so
+on his account the antecedent fails and a functional substitute loses
+only what valuers valued. A parallel and a contrast; no relation is
+written.

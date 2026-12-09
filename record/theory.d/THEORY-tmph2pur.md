@@ -17,7 +17,16 @@ statement: >-
   agreement that extinctions are in most cases wrong except planned
   extinctions for human and nonhuman health, such as of disease vectors,
   which even strong defenders of species value allow
-version: 1
+version: 2
+history:
+- version: 1
+  date: '2026-12-09'
+  note: Filed.
+- version: 2
+  date: '2026-12-09'
+  note: >-
+    Dated note: Smith and Sandler read in part; both halves supported,
+    not promoted.
 warrant: interpretive
 defeated_if: >-
   A reading of the field showing that most accounts ground the badness of
@@ -72,3 +81,16 @@ That any ground is right, or how a species' value, where it is granted,
 is weighed against harm. It reports the exceptions for disease vectors
 without saying how each account grounds them. The account of the field is
 the authors' and is limited to the Western analytic literature.
+
+## Note of 2026-12-09: Smith and Sandler, read in part
+
+Two of the accounts `promote_when` names were read, neither whole.
+Sandler's book (NOTE-tmpo21no) confirms the survey's report of him from its
+own Conclusion: instrumental and subjective final value, no objective
+value, so his account too locates the value outside the species itself.
+Smith, through Donhauser's review (NOTE-tmp4juri), confirms that a defender of
+a species' own value allows the exception, and states it more widely and
+more strongly than the survey: where preserving a species threatens human
+survival, letting it go extinct is required. Both halves of the account
+are supported by these readings; the readings are partial and from the
+same batch of requests, so it is not promoted here.

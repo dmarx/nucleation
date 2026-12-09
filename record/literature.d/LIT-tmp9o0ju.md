@@ -12,8 +12,8 @@ status_note: >-
   was found, and the search stopped there. His articles on the account
   (Environmental Ethics 32(2), 2010; Ethics, Policy and Environment
   20(1), 2017) are closed on OpenAlex. Stand-in: Donhauser's review essay
-  ([LIT-tmpbio9n](LIT-tmpbio9n.md)), read in full, which reports the argument with page
-  references ([THEORY-tmpgepks](../theory.d/THEORY-tmpgepks.md)). A copy supplied by the owner, or of the Utah
+  (LIT-tmpbio9n), read in full, which reports the argument with page
+  references (THEORY-tmpgepks). A copy supplied by the owner, or of the Utah
   dissertation, would return it to reading.
 title: 'The Intrinsic Value of Endangered Species'
 version: 2
@@ -53,7 +53,7 @@ keywords: ['endangered species', 'intrinsic value', 'species concepts', 'Hennigi
 implementations: []
 summary: >-
   Ian A. Smith (2016), Routledge. Unread; as Donhauser's review
-  ([LIT-tmpbio9n](LIT-tmpbio9n.md)) reports it, a species on the Hennigian concept is a real
+  (LIT-tmpbio9n) reports it, a species on the Hennigian concept is a real
   individual whose intrinsic goods are its abilities to flourish, so its
   persistence is intrinsically good; we ought to preserve the species we
   endangered, from humility and for our own flourishing; and where saving
@@ -71,7 +71,7 @@ York: Routledge. DOI 10.4324/9781315748405.
 
 ## Key takeaways
 
-*Unread. From Donhauser's review ([NOTE-tmp4juri](../notes.d/NOTE-tmp4juri.md)), with the book's pages as the
+*Unread. From Donhauser's review (NOTE-tmp4juri), with the book's pages as the
 review gives them, and from the publisher's chapter abstracts.*
 
 - **What a species is.** The Hennigian species concept: a reproductively
@@ -91,14 +91,14 @@ review gives them, and from the publisher's chapter abstracts.*
 ## Standing in the record
 
 Registered for the owner's reading request of 2026-12-09, after the run
-of [LEAD-tmphpys4](../leads.d/LEAD-tmphpys4.md) named it as a test of [CLAIM-tmp6xlma](../claims.d/CLAIM-tmp6xlma.md)'s unargued step,
+of LEAD-tmphpys4 named it as a test of CLAIM-tmp6xlma's unargued step,
 Rolston's step from a lineage's identity to its value. Unread; Donhauser
-2019 ([LIT-tmpbio9n](LIT-tmpbio9n.md)) stands in for it as far as a review can: the species
+2019 (LIT-tmpbio9n) stands in for it as far as a review can: the species
 concept, the critiques of Rolston, Johnson and Callicott, the premise
 and conclusion of the positive account, and the exception. It does not
 stand in for chapter 6's argument, chapter 8's reply to Sandler or
-chapter 9's treatment of mosquitoes. [THEORY-tmpgepks](../theory.d/THEORY-tmpgepks.md), filed from the
-review, corroborates [CLAIM-tmp6xlma](../claims.d/CLAIM-tmp6xlma.md) and gives [CLAIM-tmpu0paj](../claims.d/CLAIM-tmpu0paj.md) an account
+chapter 9's treatment of mosquitoes. THEORY-tmpgepks, filed from the
+review, corroborates CLAIM-tmp6xlma and gives CLAIM-tmpu0paj an account
 to answer. Not held in the
 Anthology of the SOTA; it carries no instruction for machine-learning
 practice.

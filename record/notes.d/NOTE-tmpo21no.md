@@ -118,35 +118,35 @@ species, calling it "a typology of value, not the typology" (p. 16).
 
 ## Connections
 
-The neighbour [NOTE-tmptsegm](NOTE-tmptsegm.md) (Sandler's article of the same year) gives the
+The neighbour NOTE-tmptsegm (Sandler's article of the same year) gives the
 reasons for the two denials in a sentence each. Smith 2016's chapter 8,
-reported in [NOTE-tmp4juri](NOTE-tmp4juri.md), answers "a problem raised by Ronald Sandler" in
+reported in NOTE-tmp4juri, answers "a problem raised by Ronald Sandler" in
 this book.
 
 ## Bearing on the record
 
-- **[CLAIM-tmpu0paj](../claims.d/CLAIM-tmpu0paj.md) (evidence).** Sandler's own words confirm what the
-  survey ([NOTE-tmptcw3c](NOTE-tmptcw3c.md)) reported: species have value conferred by valuers and
+- **CLAIM-tmpu0paj (evidence).** Sandler's own words confirm what the
+  survey (NOTE-tmptcw3c) reported: species have value conferred by valuers and
   instrumental value, and neither kind of objective value; and they are not
   sacred, so letting one go extinct is sometimes permissible or required.
   That is the counter's position, held by an argued account rather than
   only by Pugh's doubt; the argument itself (chapter 2) was not read.
-- **[CLAIM-tmp6xlma](../claims.d/CLAIM-tmp6xlma.md) (objection).** Sandler denies the step the thesis needs:
+- **CLAIM-tmp6xlma (objection).** Sandler denies the step the thesis needs:
   "Species should not be regarded as possessing natural historical
   objective final value", which is Rolston's value. Note the difference of
   object: Sandler's species is a form of life, "not genes or lineages", so
   his verdict meets Rolston's lineage through Rolston's account (indexed at
   pp. 27-38), not by a shared species concept.
-- **[QUESTION-tmpd5714](../questions.d/QUESTION-tmpd5714.md), part 1 (evidence).** On Sandler's account a harmful
+- **QUESTION-tmpd5714, part 1 (evidence).** On Sandler's account a harmful
   species' extinction loses at most its instrumental and subjective value,
   both of which most species have little of; nothing in the read text or
   the index addresses deliberate extinction of a harmful species.
-- **[QUESTION-tmph7lpw](../questions.d/QUESTION-tmph7lpw.md), part 2 (evidence).** Inherent worth is reckoned at
+- **QUESTION-tmph7lpw, part 2 (evidence).** Inherent worth is reckoned at
   the individual living thing and "some (nonspecies) collectives", not the
   species.
-- **[THEORY-tmph2pur](../theory.d/THEORY-tmph2pur.md) (evidence for its first half).** The survey's report of
+- **THEORY-tmph2pur (evidence for its first half).** The survey's report of
   Sandler is confirmed from the book's Conclusion.
-- [THEORY-tmpux3x9](../theory.d/THEORY-tmpux3x9.md) is filed from this reading. It does not carry an
+- THEORY-tmpux3x9 is filed from this reading. It does not carry an
   instruction for machine-learning practice.
 
 ## Limitations
@@ -155,4 +155,4 @@ A skim of previews: the theses as the book states them, not the arguments
 for them, which are in chapter 2 (pp. 16-46) and were not reached. What
 "integral value" means in the book was not read; the survey's gloss is the
 only one on the record. The book's treatment of Rolston (pp. 27-38),
-which is where it meets [CLAIM-tmp6xlma](../claims.d/CLAIM-tmp6xlma.md)'s step directly, was not read.
+which is where it meets CLAIM-tmp6xlma's step directly, was not read.

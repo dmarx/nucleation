@@ -4,11 +4,11 @@ status_note: >-
   No lawful copy of the whole book reached, sought 2026-12-09 (ADR-041):
   OpenAlex reports it closed with no repository copy, and no author's,
   course or open copy was found. The publisher's free previews were read
-  as a skim ([NOTE-tmpo21no](../notes.d/NOTE-tmpo21no.md)): the front matter, chapter 1 pp. 1-10 and the
+  as a skim (NOTE-tmpo21no): the front matter, chapter 1 pp. 1-10 and the
   index from assets.cambridge.org, and the opening page of each chapter
   on Cambridge Core, which includes the Conclusion's list of theses.
   Chapter 2's arguments (pp. 16-46) were not reached. Neighbour: Sandler's
-  2012 Nature Education Knowledge article ([LIT-tmpzctuq](LIT-tmpzctuq.md)), read in full,
+  2012 Nature Education Knowledge article (LIT-tmpzctuq), read in full,
   which gives the reasons in brief. His 2010 Conservation Biology article
   on the value of species was not reached either (a catalogue page at
   rngr.net with no copy; the Georgetown handle answers 404). Worth
@@ -71,7 +71,7 @@ Cambridge: Cambridge University Press. DOI 10.1017/cbo9781139151221.
 
 ## Key takeaways
 
-*From the skim of the publisher's previews, [NOTE-tmpo21no](../notes.d/NOTE-tmpo21no.md).*
+*From the skim of the publisher's previews, NOTE-tmpo21no.*
 
 - **Not sacred.** "species are not sacred. They do not have absolute or
   unconditional value, and they are not untouchable" (Preface, p. xi).
@@ -88,12 +88,12 @@ Cambridge: Cambridge University Press. DOI 10.1017/cbo9781139151221.
 ## Standing in the record
 
 Registered for the owner's reading request of 2026-12-09, after the run
-of [LEAD-tmphpys4](../leads.d/LEAD-tmphpys4.md) named it as a test of [CLAIM-tmp6xlma](../claims.d/CLAIM-tmp6xlma.md)'s unargued step from
-the side that denies it. [CLAIM-tmpu0paj](../claims.d/CLAIM-tmpu0paj.md) cites it, from the survey, for
+of LEAD-tmphpys4 named it as a test of CLAIM-tmp6xlma's unargued step from
+the side that denies it. CLAIM-tmpu0paj cites it, from the survey, for
 the view that species have only the value people place on them; the skim
-confirms that from the book's own Conclusion, and [THEORY-tmpux3x9](../theory.d/THEORY-tmpux3x9.md),
+confirms that from the book's own Conclusion, and THEORY-tmpux3x9,
 filed from it, corroborates that claim. The arguments are unread;
-Sandler's 2012 article ([LIT-tmpzctuq](LIT-tmpzctuq.md)) stands in for their reasons, not
+Sandler's 2012 article (LIT-tmpzctuq) stands in for their reasons, not
 their detail. The book does not, on its index, take up harmful species.
 Not held
 in the Anthology of the SOTA; it carries no instruction for

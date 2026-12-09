@@ -1,8 +1,8 @@
 ---
 status: Active
 status_note: >-
-  Read 2026-12-09 in full ([NOTE-tmp4juri](../notes.d/NOTE-tmp4juri.md)) from the journal's own open PDF.
-  Registered as a stand-in for Smith 2016 ([LIT-tmp9o0ju](LIT-tmp9o0ju.md)), of which no lawful
+  Read 2026-12-09 in full (NOTE-tmp4juri) from the journal's own open PDF.
+  Registered as a stand-in for Smith 2016 (LIT-tmp9o0ju), of which no lawful
   copy was reached (ADR-114). Worth reading as the one open account of
   Smith's argument chapter by chapter, with page references to the book.
   Read it knowing that it is a reviewer's report: it declines to restate
@@ -61,7 +61,7 @@ Value of Endangered Species*. *Humanimalia* 10(2), 237-249. DOI
 
 ## Key takeaways
 
-*From the reading, [NOTE-tmp4juri](../notes.d/NOTE-tmp4juri.md). Page numbers in quotations of Smith are
+*From the reading, NOTE-tmp4juri. Page numbers in quotations of Smith are
 the book's, as the review gives them.*
 
 - **Smith's species is a real individual.** On the Hennigian species
@@ -80,7 +80,7 @@ the book's, as the review gives them.*
 
 ## Standing in the record
 
-A stand-in for Smith 2016 ([LIT-tmp9o0ju](LIT-tmp9o0ju.md)), for the parts of the book it
+A stand-in for Smith 2016 (LIT-tmp9o0ju), for the parts of the book it
 reports (ADR-114). Read for the owner's request of 2026-12-09 to read
 Smith and Sandler. Not held in the Anthology of the SOTA; it carries no
 instruction for machine-learning practice.

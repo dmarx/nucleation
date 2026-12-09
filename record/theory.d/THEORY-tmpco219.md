@@ -38,7 +38,7 @@ corroborates:
 - CLAIM-tmpu0paj
 summary: >-
   Sandler (2012), "Intrinsic Value, Ecology, and Conservation",
-  [LIT-tmpzctuq](../literature.d/LIT-tmpzctuq.md), read in full in [NOTE-tmptsegm](../notes.d/NOTE-tmptsegm.md). Interpretive: a short
+  LIT-tmpzctuq, read in full in NOTE-tmptsegm. Interpretive: a short
   philosophical survey with verdicts. It is the open statement of the
   reasons behind The Ethics of Species' denials, and the sharpest form on
   the record of the objection to a species' own value.
@@ -50,7 +50,7 @@ summary: >-
 ## Source
 
 Ronald Sandler (2012), "Intrinsic Value, Ecology, and Conservation",
-*Nature Education Knowledge* 3(10):4, [LIT-tmpzctuq](../literature.d/LIT-tmpzctuq.md). Read in [NOTE-tmptsegm](../notes.d/NOTE-tmptsegm.md).
+*Nature Education Knowledge* 3(10):4, LIT-tmpzctuq. Read in NOTE-tmptsegm.
 
 ## The account
 

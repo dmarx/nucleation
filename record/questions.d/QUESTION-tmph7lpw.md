@@ -1,7 +1,7 @@
 ---
 status: Open
 title: 'Is harm built into a way of life, as in parasitoidism, an evil, and at what level of organization are its harm and its value to be reckoned?'
-version: 2
+version: 3
 history:
 - version: 1
   date: '2026-12-09'
@@ -11,6 +11,10 @@ history:
   note: >-
     Dated note: Rolston read; his answer to part 2 is that the
     lineage is a level of reckoning.
+- version: 3
+  date: '2026-12-09'
+  note: >-
+    Dated note: Smith and Sandler on the level of reckoning.
 tags:
 - ethics
 - philosophy-of-biology
@@ -91,3 +95,14 @@ the lineage, and Brown et al. ([NOTE-tmp78ef6](../notes.d/NOTE-tmp78ef6.md)) mak
 parasites together a unit of conservation. [CLAIM-tmp6xlma](../claims.d/CLAIM-tmp6xlma.md), filed with
 these readings, makes the lineage a level of reckoning without making it
 the privileged one.
+
+## Note of 2026-12-09: Smith and Sandler, read on the level of reckoning
+
+For part 2. Smith (through Donhauser's review, NOTE-tmp4juri) makes the
+species a level at which good is reckoned: a Hennigian species is a real
+individual whose flourishing is its own good, though it has no
+interests; he extends the account to clades in his last chapter.
+Sandler (NOTE-tmpo21no, NOTE-tmptsegm) reckons inherent worth at "All individual
+living things ... as do some (nonspecies) collectives", not at the
+species, whose apparent good is its members' aggregate. The two
+alternatives on QUESTION-tmpd5714 part 1 divide on this question.

@@ -16,7 +16,16 @@ statement: >-
   of individuals; and that the duty not to cause extinction is prima
   facie, can be overridden for pests or disease organisms, and puts the
   burden of proof on whoever would deliberately extinguish a species
-version: 1
+version: 2
+history:
+- version: 1
+  date: '2026-12-09'
+  note: Filed.
+- version: 2
+  date: '2026-12-09'
+  note: >-
+    Dated note: Smith's and Sandler's criticisms of Rolston;
+    promote_when not met.
 warrant: interpretive
 defeated_if: >-
   An argument the record accepts that a lineage cannot bear value apart
@@ -82,3 +91,19 @@ extinction is a wrong: in nature extinction "is no evil in the system"
   account "evaluates species as process, product, and instrument in the
   larger drama", so the value is in part relational, though not to the
   functions a substitute could perform.
+
+## Note of 2026-12-09: Smith and Sandler on Rolston
+
+Both books criticize this account; neither was read whole. Smith, through
+Donhauser's review (NOTE-tmp4juri), finds Rolston's species concept unclear
+between the ecological and the evolutionary (book pp. 48-50) and charges
+that "he jumps the 'good to ought' gap without sufficient argumentation"
+(p. 53): a different gap from the one the record found, which is from
+identity to value. Sandler concludes that species "should not be regarded
+as possessing natural historical objective final value" (NOTE-tmpo21no,
+p. 198), and in his article names Rolston as the source of that view and
+finds it "difficult to justify" (NOTE-tmptsegm). On `promote_when`: Smith
+offers the kind of argument it asks for, value attaching to a species
+without a self, sentience or interests (he denies species interests),
+answering the aggregate objection in a chapter not read. The record does
+not hold that argument, so the condition is not met.
