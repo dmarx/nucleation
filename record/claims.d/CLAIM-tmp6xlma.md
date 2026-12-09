@@ -13,7 +13,17 @@ statement: >-
   preventing serious harm, as from a disease vector, can outweigh it, and
   when it does the loss of that value remains to be acknowledged rather
   than being cancelled
-version: 1
+version: 2
+history:
+- version: 1
+  date: '2026-12-09'
+  note: Filed.
+- version: 2
+  date: '2026-12-09'
+  note: >-
+    Dated note: Smith (through a review) and Sandler (in part) read;
+    the unargued step now has an argument for it and one against,
+    meeting at whether a species has a good of its own.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -50,6 +60,7 @@ summary: >-
 ---
 
 <!-- inactive-ok-file: ARG-tmpm8hl0 CLAIM-tmpu0paj THEORY-tmp6484v THEORY-tmph2pur THEORY-tmpt5rac — Proposed, Deferred or new; filed or cited by the lead's run of 2026-12-09 -->
+<!-- inactive-ok-file: ARG-tmpxdaig THEORY-tmpco219 THEORY-tmpgepks THEORY-tmpux3x9 — Proposed or new; filed or cited by the run of 2026-12-09 that read Smith and Sandler -->
 
 # CLAIM-tmp6xlma: Deliberately extinguishing a species is a distinct but defeasible wrong, and preventing serious harm can outweigh it without cancelling the loss
 
@@ -100,3 +111,43 @@ weighs the same (Rolston allows "not with equal intensity"). It does not
 say that natural extinction is a wrong (Rolston denies it). It does not
 settle whether a gene drive that kills no member is to be preferred to
 killing, which is part 2's and part 3's.
+
+## Note of 2026-12-09: Smith and Sandler, read (Smith through a review, Sandler in part)
+
+At the owner's request, Smith 2016 ([LIT-tmp9o0ju](../literature.d/LIT-tmp9o0ju.md)) and Sandler 2012
+([LIT-tmpaf5gt](../literature.d/LIT-tmpaf5gt.md)), the two works the run of [LEAD-tmphpys4](../leads.d/LEAD-tmphpys4.md) said would test
+this claim's unargued step, were sought. Neither book was reached whole
+from a lawful copy, and both are Unavailable. Smith was read through
+Donhauser's review essay ([NOTE-tmp4juri](../notes.d/NOTE-tmp4juri.md), [THEORY-tmpgepks](../theory.d/THEORY-tmpgepks.md)); Sandler from
+the publisher's previews ([NOTE-tmpo21no](../notes.d/NOTE-tmpo21no.md), Skimmed; [THEORY-tmpux3x9](../theory.d/THEORY-tmpux3x9.md)) and
+his article of the same year ([NOTE-tmptsegm](../notes.d/NOTE-tmptsegm.md), [THEORY-tmpco219](../theory.d/THEORY-tmpco219.md)).
+
+- **The step from a lineage's identity to its value.** Smith argues for a
+  value of the species itself, by a route that is not Rolston's: a
+  species is a real Hennigian individual, its intrinsic goods are its
+  abilities to flourish, and its persistence is good because "life is
+  apparently valuable" (as the review reports pp. 77-78). Smith also
+  faults Rolston, though for a gap from good to ought rather than from
+  identity to value. Sandler denies the step: species "do not have
+  interest-based objective final value (i.e., inherent worth)" and
+  "should not be regarded as possessing natural historical objective
+  final value" (p. 198), the second being Rolston's kind; against the
+  first his reason is that a species' apparent good is "a by-product,
+  average, or aggregate" of its members'. So the step is no longer only
+  asserted on one side: it has an argument for it and an argument
+  against, and they meet at one question, whether a species has a good
+  of its own beyond its members' aggregate. Smith's answer to Sandler
+  (his chapter 8) and Sandler's full argument (his chapter 2) were not
+  read, so the record cannot yet say which holds. [ARG-tmpxdaig](../arguments.d/ARG-tmpxdaig.md) holds
+  Smith's support, conditional on that question; [THEORY-tmpgepks](../theory.d/THEORY-tmpgepks.md)
+  corroborates this claim.
+- **Defeasibility.** Both readings support it, Smith more strongly than
+  the claim needs: where saving a species threatens human survival "we
+  are morally required to let them go extinct" (review, pp. 245-246).
+  Sandler: species "are not sacred", and it is "sometimes permissible to
+  let them go extinct" (p. xi). Neither, in what was read, says whether a
+  loss remains to be acknowledged after a justified extinction, the
+  claim's third element.
+- **Status.** Unchanged. Neither reading meets the claim's `defeated_if`:
+  Sandler's denial is held as a Proposed reading, not accepted, and
+  Smith's value is outweighable.

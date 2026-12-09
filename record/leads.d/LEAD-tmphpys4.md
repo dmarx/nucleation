@@ -1,7 +1,7 @@
 ---
 status: Open
 title: 'Read Wienhues et al.''s survey of extinction ethics, then Rolston, Pugh, Wienhues and Brown et al., for whether a species has value beyond its members that weighs against eliminating a harmful one'
-version: 2
+version: 3
 history:
 - version: 1
   date: '2026-12-09'
@@ -11,6 +11,11 @@ history:
   note: >-
     Dated note: the five works read and filed; the outcome filed as
     two alternative claims; what remains.
+- version: 3
+  date: '2026-12-09'
+  note: >-
+    Dated note: Smith 2016 and Sandler 2012 sought at the owner's
+    request and read in part.
 stage: specified
 method:
 - reading
@@ -41,6 +46,7 @@ summary: >-
 ---
 
 <!-- inactive-ok-file: ARG-tmpiypc1 ARG-tmpm8hl0 CLAIM-1984 CLAIM-1991 CLAIM-tmp6xlma CLAIM-tmpu0paj THEORY-tmp6484v THEORY-tmp6yl09 THEORY-tmph2pur THEORY-tmpt5rac THEORY-tmpy0ydd — Proposed, Deferred or new; filed or cited by the lead's run of 2026-12-09 -->
+<!-- inactive-ok-file: ARG-tmp71xxl ARG-tmpxdaig — Proposed or new; filed or cited by the run of 2026-12-09 that read Smith and Sandler -->
 
 # LEAD-tmphpys4: Read Wienhues et al.'s survey of extinction ethics, then Rolston, Pugh, Wienhues and Brown et al., for whether a species has value beyond its members that weighs against eliminating a harmful one
 
@@ -164,3 +170,17 @@ What remains:
   only his 2019 book, [LIT-4105](../literature.d/LIT-4105.md)), and Monaghan 2018.
   Smith 2016 and Sandler 2012 would test the thesis's unargued step from
   different sides.
+
+## Note of 2026-12-09: Smith 2016 and Sandler 2012, sought and read in part
+
+At the owner's request ("register smith and sandler and read them"), the
+two works this run said would test [CLAIM-tmp6xlma](../claims.d/CLAIM-tmp6xlma.md)'s unargued step were
+registered and sought: Smith 2016 ([LIT-tmp9o0ju](../literature.d/LIT-tmp9o0ju.md)) and Sandler 2012
+([LIT-tmpaf5gt](../literature.d/LIT-tmpaf5gt.md)), both now Unavailable. Smith was read through Donhauser's
+review ([LIT-tmpbio9n](../literature.d/LIT-tmpbio9n.md)); Sandler from the publisher's previews and his 2012
+article ([LIT-tmpzctuq](../literature.d/LIT-tmpzctuq.md)). The outcome is in the dated notes on
+[CLAIM-tmp6xlma](../claims.d/CLAIM-tmp6xlma.md), [CLAIM-tmpu0paj](../claims.d/CLAIM-tmpu0paj.md) and [QUESTION-tmpd5714](../questions.d/QUESTION-tmpd5714.md), with [ARG-tmpxdaig](../arguments.d/ARG-tmpxdaig.md) and
+[ARG-tmp71xxl](../arguments.d/ARG-tmp71xxl.md). The choice between the two claims remains the owner's; it now
+turns on whether a species has a good of its own beyond its members'
+aggregate, which Smith's chapter 8 and Sandler's chapter 2, unread, argue
+on opposite sides.

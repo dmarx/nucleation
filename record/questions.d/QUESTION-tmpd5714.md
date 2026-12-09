@@ -1,7 +1,7 @@
 ---
 status: Open
 title: 'When, if ever, is it permissible to deliberately drive a harmful species extinct, and does it matter whether the elimination is local or global?'
-version: 2
+version: 3
 history:
 - version: 1
   date: '2026-12-09'
@@ -12,6 +12,12 @@ history:
     Dated note: the five works of the lead on a species' value read,
     with what each says on the four parts, and the two alternative
     claims filed for part 1.
+- version: 3
+  date: '2026-12-09'
+  note: >-
+    Dated note: Smith and Sandler read as far as lawful copies allow;
+    part 1's choice narrows to whether a species has a good of its
+    own.
 tags:
 - ethics
 - ecology
@@ -33,6 +39,7 @@ summary: >-
 ---
 
 <!-- inactive-ok-file: ARG-tmpiypc1 ARG-tmpm8hl0 CLAIM-tmp6xlma CLAIM-tmpu0paj THEORY-tmp6484v THEORY-tmp6yl09 THEORY-tmph2pur THEORY-tmpt5rac THEORY-tmpy0ydd — Proposed, Deferred or new; filed or cited by the lead's run of 2026-12-09 -->
+<!-- inactive-ok-file: ARG-tmp71xxl ARG-tmpxdaig THEORY-tmpco219 THEORY-tmpgepks THEORY-tmpux3x9 — Proposed or new; filed or cited by the run of 2026-12-09 that read Smith and Sandler -->
 
 # QUESTION-tmpd5714: When, if ever, is it permissible to deliberately drive a harmful species extinct, and does it matter whether the elimination is local or global?
 
@@ -127,3 +134,41 @@ The five works of [LEAD-tmphpys4](../leads.d/LEAD-tmphpys4.md) were read in full
   extrinsic reason, met with data and attention to probabilities;
   Wienhues 2021 counts irreversibility as a risk and names group consent
   and political legitimacy as the questions of authority.
+
+## Note of 2026-12-09: Smith and Sandler, read (Smith through a review, Sandler in part)
+
+The two works the run of [LEAD-tmphpys4](../leads.d/LEAD-tmphpys4.md) named as tests of part 1 were sought
+at the owner's request. Neither book was reached whole from a lawful copy
+([LIT-tmp9o0ju](../literature.d/LIT-tmp9o0ju.md), [LIT-tmpaf5gt](../literature.d/LIT-tmpaf5gt.md), both Unavailable). Smith was read through
+Donhauser's review ([NOTE-tmp4juri](../notes.d/NOTE-tmp4juri.md), [THEORY-tmpgepks](../theory.d/THEORY-tmpgepks.md)); Sandler from the
+publisher's previews ([NOTE-tmpo21no](../notes.d/NOTE-tmpo21no.md), [THEORY-tmpux3x9](../theory.d/THEORY-tmpux3x9.md)) and his 2012 article
+([NOTE-tmptsegm](../notes.d/NOTE-tmptsegm.md), [THEORY-tmpco219](../theory.d/THEORY-tmpco219.md)).
+
+- **Part 1, the value lost.** Smith gives an argument, not only an
+  assertion, that a species bears value its members' value does not
+  exhaust: an objective, intrinsic good of the species as a real
+  Hennigian individual, its flourishing, grounded in the premise that
+  life is valuable. He holds it outweighable: where preserving a species
+  threatens human survival, letting it go extinct is required. Sandler
+  gives an argument that it does not: species have instrumental value and
+  subjective final value (preference and integral), which valuers confer
+  and most species have little of, but no inherent worth, their apparent
+  good being their members' aggregate, and no natural historical value.
+  Their value is therefore conditional, and species "are not sacred".
+  Neither book, in what was read, treats the deliberate extinction of a
+  disease vector in detail (Smith's chapter 9 takes up mosquitoes, unread;
+  Sandler's index has no entry for it).
+- **What this does to the choice.** The alternatives filed for part 1,
+  [CLAIM-tmp6xlma](../claims.d/CLAIM-tmp6xlma.md) and [CLAIM-tmpu0paj](../claims.d/CLAIM-tmpu0paj.md), now each have an argued account
+  behind their contested premise ([ARG-tmpxdaig](../arguments.d/ARG-tmpxdaig.md) for Smith's support of the
+  first, [ARG-tmp71xxl](../arguments.d/ARG-tmp71xxl.md) for Sandler's of the second). The choice between them
+  narrows to one question: whether a species has a good of its own
+  beyond the aggregate of its members' goods. Smith's chapter 8 answers
+  Sandler on exactly this; it is unread. On the practical verdict for a
+  harmful species the readings agree with both alternatives: a disease
+  vector's extinction can be justified. The choice is the owner's.
+- **Part 2, the harmful organism.** Sandler gives every individual living
+  thing inherent worth, so a vector's members have it whatever the
+  species has; Smith ranks human beings first as "the only species capable
+  of doing virtuous, moral, things" (the review's words).
+- **Parts 3 and 4.** Nothing read bears on them.

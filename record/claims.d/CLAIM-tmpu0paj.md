@@ -14,7 +14,17 @@ statement: >-
   so deliberately extinguishing it is wrong, where it is, only through
   those, and differs from the killing of every member only in its
   consequences
-version: 1
+version: 2
+history:
+- version: 1
+  date: '2026-12-09'
+  note: Filed.
+- version: 2
+  date: '2026-12-09'
+  note: >-
+    Dated note: Sandler read in part and Smith through a review;
+    Sandler's denial confirmed and given reasons, Smith named as the
+    account the counter must answer.
 role: counter
 warrant: interpretive
 defeated_if: >-
@@ -49,6 +59,7 @@ summary: >-
 ---
 
 <!-- inactive-ok-file: ARG-tmpiypc1 CLAIM-tmp6xlma THEORY-tmp6yl09 THEORY-tmph2pur — Proposed, Deferred or new; filed or cited by the lead's run of 2026-12-09 -->
+<!-- inactive-ok-file: ARG-tmp71xxl THEORY-tmpco219 THEORY-tmpux3x9 — Proposed or new; filed or cited by the run of 2026-12-09 that read Smith and Sandler -->
 
 # CLAIM-tmpu0paj: Extinction differs from killing every member of a species only in its consequences
 
@@ -83,3 +94,37 @@ That extinction is never wrong: on this view it is often wrong, through
 its consequences. Nor that a harmful species may be eliminated whatever
 the method: harm to members, which a gene drive may avoid and killing
 does not, still counts.
+
+## Note of 2026-12-09: Smith and Sandler, read (Smith through a review, Sandler in part)
+
+Read at the owner's request; neither book was reached whole (see
+[LIT-tmp9o0ju](../literature.d/LIT-tmp9o0ju.md) and [LIT-tmpaf5gt](../literature.d/LIT-tmpaf5gt.md)).
+
+- **Sandler, confirmed and given reasons.** The survey's report that
+  Sandler grants species only the value people place on them is
+  confirmed from the book's own Conclusion ([NOTE-tmpo21no](../notes.d/NOTE-tmpo21no.md), p. 198):
+  instrumental value and "preference and integral subjective final
+  value", no inherent worth, and no natural historical value; and from
+  the Preface, species "are not sacred". The list matches this claim's
+  statement item for item. His article of the same year
+  ([NOTE-tmptsegm](../notes.d/NOTE-tmptsegm.md)) gives the reasons, aimed at the thesis's step: a
+  species' apparent good is its members' aggregate, and natural-historical
+  value is "difficult to justify". [ARG-tmp71xxl](../arguments.d/ARG-tmp71xxl.md) finds that this supports
+  the counter as a reasoned denial that a species' own value has been
+  shown, more than [ARG-tmpiypc1](../arguments.d/ARG-tmpiypc1.md)'s grounds did, but not as a proof that none
+  could be; the book's chapter 2 was not read. [THEORY-tmpux3x9](../theory.d/THEORY-tmpux3x9.md) and
+  [THEORY-tmpco219](../theory.d/THEORY-tmpco219.md) corroborate this claim.
+- **Smith, the account the counter must answer.** Smith ([NOTE-tmp4juri](../notes.d/NOTE-tmp4juri.md), via
+  Donhauser's review) offers the kind of ground this claim's
+  `defeated_if` names: value a species bears as a flourishing individual,
+  not reducible to its members' interests (he denies species have
+  interests at all), and defended in his chapter 8 against Sandler's
+  objection. The defence is unread and the record does not accept the
+  ground, so the `defeated_if` is not met; but the counter now faces an
+  argued account, not only Rolston's assertion.
+- **Harmful species.** Neither reading puts the counter to a disease
+  vector: Sandler's index has no entry for disease, pests or
+  eradication. Smith, on the other side, holds that a species threatening
+  human survival must be let go, so on the case of a vector the two
+  alternatives and the two authors agree on the verdict.
+- **Status.** Unchanged.
