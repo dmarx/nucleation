@@ -12,6 +12,7 @@ line:
 - dependence-and-domination
 bears_on:
 - QUESTION-tmpuiadc
+- QUESTION-tmp89zdr
 draws_on:
 - THEORY-561
 summary: >-

@@ -12,6 +12,7 @@ line:
 - dependence-and-domination
 bears_on:
 - QUESTION-tmp9eh28
+- QUESTION-tmpmm6v3
 draws_on:
 - THEORY-1914
 illustrates:
