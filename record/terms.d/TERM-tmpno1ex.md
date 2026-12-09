@@ -6,9 +6,9 @@ statement: >-
   for a purpose justified independently of it (a contribution to make or
   a threat to avert): the conversion of capabilities that its exercise of
   that authority yields into authority over the conditions of its own
-  continuation, namely the evidence by which it is judged, the authority
-  of those who judge it, the capacities of those it affects and its
-  further authorization; a description of what the authority comes to
+  continuation, namely the need its warrant answers, the evidence by
+  which it is judged, the authority of those who judge it, the
+  capacities of those it affects and its further authorization; a description of what the authority comes to
   bear on, not a verdict that the conversion is unwarranted
 version: 1
 tags:
@@ -28,7 +28,7 @@ summary: >-
   authorization" and A4's criterion 3, "recursive conversion", from the
   exchange "Academic Research on Prisons" (ChatGPT, 2026-12-08). The wording is the assistant's (Claude, in this session).
 ---
-<!-- inactive-ok-file: TERM-tmpkm87d CLAIM-tmpjf4m6 CLAIM-1933 — Proposed; the term that refines this one and the claims on conversion between kinds of authority -->
+<!-- inactive-ok-file: TERM-tmpkm87d CLAIM-tmpjf4m6 CLAIM-1933 THEORY-1927 — Proposed; the term that refines this one and the claims on conversion between kinds of authority -->
 
 # TERM-tmpno1ex: warrant conversion
 
@@ -37,8 +37,13 @@ summary: >-
 Authority delegated for a purpose is warranted by that purpose. Exercising it
 yields capabilities: revenue, expertise, infrastructure, relationships, and
 others' dependence. Warrant conversion is those capabilities coming to bear on
-what decides whether the authority continues. There are four objects, after
-[CLAIM-445](../claims.d/CLAIM-445.md)'s list:
+what decides whether the authority continues. There are five objects: the
+four of [CLAIM-445](../claims.d/CLAIM-445.md)'s list, with "the threat environment itself" widened to the
+need any warrant answers, and A3's "further authorization":
+
+- **the need its warrant answers**: predictive policing, whose deployment
+  shapes the crime it later observes ([THEORY-1927](../theory.d/THEORY-1927.md)), and, for a protective
+  regime, the threat environment itself ([CLAIM-445](../claims.d/CLAIM-445.md));
 
 - **the evidence by which it is judged**: the disciplinary record in the
   Mississippi prisons ([CASE-tmptk933](../cases.d/CASE-tmptk933.md)), diagnostic coding in Medicare

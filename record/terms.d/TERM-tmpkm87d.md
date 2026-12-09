@@ -6,9 +6,10 @@ statement: >-
   delegated for a purpose justified independently of it (a contribution
   to make or a threat to avert): the developmental process in which the
   exercise of that authority yields capabilities convertible into
-  authority over the conditions of its own continuation, the evidence by
-  which it is judged, the authority of those who judge it, the capacities
-  of those it affects and its further authorization, while its effective
+  authority over the conditions of its own continuation, the need its
+  warrant answers, the evidence by which it is judged, the authority of
+  those who judge it, the capacities of those it affects and its further
+  authorization, while its effective
   answerability (TERM-126) to those whose purposes warrant it fails to
   grow with the authority converted, so that it tends toward effective
   sovereignty (TERM-248) over its own renewal; a trajectory, not a
@@ -31,7 +32,12 @@ history:
     distinctions ... that clarified its relationship to unhealthy
     endorsement cycles"), it also refines TERM-260: it is the unhealthy
     regime of an endorsement cycle in delegated authority, as A3 §3, A4 §IV
-    and A6 §3 of the exchange draw it.
+    and A6 §3 of the exchange draw it. A correction the same day, before
+    the term merged: the list of what authority comes to bear on gains
+    "the need its warrant answers". The version the owner chose had left
+    out CLAIM-445's fourth object, the threat environment, though the
+    term now covers protective regimes. A4's demand amplification is that
+    object.
 refines:
 - TERM-tmpno1ex
 - TERM-260
