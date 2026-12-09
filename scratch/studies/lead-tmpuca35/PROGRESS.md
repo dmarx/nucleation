@@ -61,12 +61,7 @@
 
 ## Next
 
-- File: NOTEs/THEORYs/LIT updates; new LIT for Rolston 1991; dated notes
-  on QUESTION-tmph7lpw, QUESTION-tmpd5714, the lead; claims/ARGs;
-  changelog; curation entry.
-
-- Darwin, Nagasawa, Birch (open copies)
-- Search: Schopenhauer (Haldane & Kemp), Gould, Leopold, Rolston 1988, Wille
+- Done. Report via SubagentHandback.
 
 ## Choices
 
@@ -87,3 +82,8 @@ Filed: Gould and Wille Unavailable; Rolston 1988 Unavailable with neighbour LIT-
 Filed: Rolston 1991 (LIT, NOTE, THEORY).
 Filed: Leopold (NOTE, THEORY, LIT-4071 v2).
 Filed: Birch (NOTE, THEORY, LIT-3949 v2).
+Filed: claims CLAIM-tmptmnkt, CLAIM-tmp4wvfv, CLAIM-tmpo25j2, CLAIM-tmpic1lg, CLAIM-tmpla60c.
+Filed: ARGs ARG-tmpsjc1y, ARG-tmpcc771, ARG-tmpn2a7o, ARG-tmptn7mq (none for CLAIM-tmpic1lg).
+Filed: dated notes on QUESTION-tmph7lpw (v4), QUESTION-tmpd5714 (v4), LEAD-tmpuca35 (v2).
+Filed: curation entry record/curation.d/2026/12/09/164938.md; changelog record/changelog.d/lead-tmpuca35.md.
+Filed: excuse audit with luria.ref_status.scan on the branch's files: no unexcused or stale directive left (bar each entry's own H1, as on staging).
