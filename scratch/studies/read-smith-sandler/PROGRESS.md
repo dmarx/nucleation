@@ -64,8 +64,10 @@
   status changed on any held entry.
 - Hand-written link targets stripped to bare codes in all new files.
 
+- Curation entry record/curation.d/2026/12/09/154336.md and changelog
+  fragment record/changelog.d/read-smith-sandler.md filed.
+
 ## Next
 
-- ARGs filed: ARG-tmpxdaig (Smith via review, source, to CLAIM-tmp6xlma),
-  ARG-tmp71xxl (Sandler, source, to CLAIM-tmpu0paj), both Proposed.
-- Curation entry, changelog fragment record/changelog.d/read-smith-sandler.md.
+- Report to the lead. Nothing else remains on the branch unless the owner
+  supplies a copy of either book or allows the Utah repository.
