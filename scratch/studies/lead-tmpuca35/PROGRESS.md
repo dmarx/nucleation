@@ -42,8 +42,28 @@
   ichneumon in §27 as the will's "variance with itself"; §65 good/bad
   "essentially relative"; "böse" for conscious beings; §63 "The inflicter
   of suffering and the sufferer are one".
+- Gould (LIT-3889): no lawful copy found (web searches for course/faculty
+  copies; Iowa course page has study questions only,
+  victorianfboos.studio.uiowa.edu/node/1726). -> Unavailable.
+- Wille (LIT-3887): Cambridge Core: abstract only, "Get access" (closed);
+  OpenAlex closed; dissertation (U Chicago 2015) not found in UChicago
+  Knowledge API. -> Unavailable.
+- Leopold (LIT-4071): "The Land Ethic" read in full from LSU faculty page
+  https://faculty.lsu.edu/kharms/files/leopold_1949.pdf (14 pp.), checked
+  against CU Boulder PHIL 308 course copy
+  https://rintintin.colorado.edu/~vancecd/phil308/Leopold.pdf (abridged).
+- Rolston 1988 (LIT-3885): Mountain Scholar hdl 10217/37694 holds only
+  covers, contents and critical notices ("Not digitized"). -> Unavailable.
+  Neighbour: Rolston 1991, "Environmental Ethics: Values in and Duties to
+  the Natural World", in Bormann & Kellert (eds), Ecology, Economics,
+  Ethics: The Broken Circle, Yale UP, pp. 73-96; Mountain Scholar hdl
+  10217/37180, read in full.
 
 ## Next
+
+- File: NOTEs/THEORYs/LIT updates; new LIT for Rolston 1991; dated notes
+  on QUESTION-tmph7lpw, QUESTION-tmpd5714, the lead; claims/ARGs;
+  changelog; curation entry.
 
 - Darwin, Nagasawa, Birch (open copies)
 - Search: Schopenhauer (Haldane & Kemp), Gould, Leopold, Rolston 1988, Wille
