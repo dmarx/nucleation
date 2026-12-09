@@ -1,3 +1,22 @@
+# LEAD-362 progress, second run (2026-12-09): the transfer theorem
+
+- Branch: claude/lead-362-transfer-theorem (cut from origin/staging)
+- Task: read LIT-3838 (Nissim and Stemmer 2015, arXiv:1504.05800); find the
+  theorem Dwork et al. state as their Theorem 8 (NeurIPS arXiv v2); check
+  (a) its statement constant by constant, by version; (b) its proof, step
+  by step; (c) that Lemma 24 uses it within its hypotheses. File a NOTE,
+  LIT-3838 to Active, a THEORY if called for, a CLAIM only if the check
+  finds something new, dated notes on LEAD-362, CLAIM-1968, QUESTION-196,
+  changelog fragment lead-362-transfer.md.
+
+## Done (second run)
+
+## Next (second run)
+
+- Fetch arXiv:1504.05800 versions into the scratchpad.
+
+---
+
 # LEAD-362 progress
 
 - Lead: LEAD-362
