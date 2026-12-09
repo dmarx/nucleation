@@ -25,19 +25,19 @@ bears_on:
 - QUESTION-218
 - QUESTION-035
 summary: >-
-  LEAD-083's run of CASE-tmpxzjhu, the pre-registration the owner
-  reviewed on 2026-12-09, under ADR-tmpzir9r. Weak noise was added to
-  CASE-334's kink, cluster and two-block control, and to a one-way drive
+  [LEAD-083](../leads.d/LEAD-083.md)'s run of [CASE-tmpxzjhu](CASE-tmpxzjhu.md), the pre-registration the owner
+  reviewed on 2026-12-09, under [ADR-tmpzir9r](../decisions.d/ADR-tmpzir9r.md). Weak noise was added to
+  [CASE-334](CASE-334.md)'s kink, cluster and two-block control, and to a one-way drive
   and a diffusive block. The interaction matrix was estimated from one
   window of 200 time units, which gives the block ratio ρ̂ a variance and
-  CLAIM-154's threshold τ a value. Every arm is inconclusive, because a
+  [CLAIM-154](../claims.d/CLAIM-154.md)'s threshold τ a value. Every arm is inconclusive, because a
   positive control failed in each. The two-block control compensates
   (κ ≈ 1.00 in 36 of 36 runs) but clears τ in 1 of 36. The one-way drive
   clears in none. The block control is separated from random groups in
   only 4 of 12 seeds at the lowest noise. On the oscillator models,
   estimation noise inflates the cross-coupling norm ε̂ about fifty-fold.
   The kink's interaction is estimated well (ρ̂ ≈ 0.09 at h = 0.25, as
-  CASE-334's noise-free 0.11). It fails τ ≈ 3 in every seed, and it is
+  [CASE-334](CASE-334.md)'s noise-free 0.11). It fails τ ≈ 3 in every seed, and it is
   separated from the vacuum in at least 10 of 12 seeds at both lengths
   and every noise level. These results decide nothing, since the controls
   failed. The study and its wording are the assistant's (Claude, in this
@@ -49,12 +49,12 @@ summary: >-
 
 ## The case
 
-**What was run.** CASE-tmpxzjhu, as written, with its Review recording the
+**What was run.** [CASE-tmpxzjhu](CASE-tmpxzjhu.md), as written, with its Review recording the
 owner's approval of 2026-12-09. It has three arms:
-- **Arm 1:** CLAIM-157's necessity half, read absolutely against
-  CLAIM-154's threshold.
-- **Arm 2:** CLAIM-tmplvfgm, relative separation against random groups.
-- **Arm 3:** CLAIM-tmpktvg0, a diffusive block that should clear the
+- **Arm 1:** [CLAIM-157](../claims.d/CLAIM-157.md)'s necessity half, read absolutely against
+  [CLAIM-154](../claims.d/CLAIM-154.md)'s threshold.
+- **Arm 2:** [CLAIM-tmplvfgm](../claims.d/CLAIM-tmplvfgm.md), relative separation against random groups.
+- **Arm 3:** [CLAIM-tmpktvg0](../claims.d/CLAIM-tmpktvg0.md), a diffusive block that should clear the
   threshold without compensating.
 
 The pre-registration fixed the models, the noise criteria, the estimate,
@@ -78,7 +78,7 @@ choice was stated in `PROGRESS.md` before any outcome statistic was seen
 **Noise levels, set by a pilot** that read only the locked count and the
 kink's wander:
 - **Oscillator models** (from the cluster): D = 0.0128, 0.0032 and
-  0.0008. At 0.0128, CASE-334's population kept 144 to 147 of its 156
+  0.0008. At 0.0128, [CASE-334](CASE-334.md)'s population kept 144 to 147 of its 156
   locked oscillators; at 0.0256 one pilot seed kept 135, below the
   floor of 141.
 - **Kink** (all three spacings): D = 0.0008, 0.0002 and 0.00005. At
@@ -88,7 +88,7 @@ kink's wander:
 all, in about 14 minutes on 4 cores.
 - **The estimate.** Each member's increment was regressed on all
   members' states over 200 time units, giving the estimate Â.
-- **The ratio.** ρ̂ = δ̂/ε̂ is CASE-334's block test applied to Â. Its
+- **The ratio.** ρ̂ = δ̂/ε̂ is [CASE-334](CASE-334.md)'s block test applied to Â. Its
   variance σ² came by the delta method, checked against a parametric
   bootstrap of 200 draws.
 - **The prior.** s² is the variance of Â's off-diagonal entries.
@@ -96,7 +96,7 @@ all, in about 14 minutes on 4 cores.
 - **The null.** 2000 random groups of the form's size; for the kink,
   every vacuum segment of the same length more than 5 units from its
   centre.
-- **Compensation.** κ as in CASE-334, under a sustained load, with the
+- **Compensation.** κ as in [CASE-334](CASE-334.md), under a sustained load, with the
   loaded and unloaded runs sharing their noise.
 
 Code, tests and results are in `scratch/studies/lead-083/` (`arms.py`,
@@ -143,7 +143,7 @@ The forms, reported only:
 
 **Arm 3: inconclusive.** Its positive control is arm 1's two-block
 control, which clears and compensates in 1, 0 and 0 seeds. The diffusive
-block does what CLAIM-tmpktvg0 predicts on compensation: κ = −15.8 in
+block does what [CLAIM-tmpktvg0](../claims.d/CLAIM-tmpktvg0.md) predicts on compensation: κ = −15.8 in
 every run, as the free members drift toward the held one. But on the
 estimate it clears τ in only 4, 2 and 2 seeds. Its noise-free ρ is 40.
 Read under the arm's own rule, it is "not supported by this arm", and
@@ -202,7 +202,7 @@ before the pilot (items 1–15 there):
 **Deviation found during the run.** 40 of 288 runs crashed: 11 of the
 cluster, 26 of the negative control and 3 of the block control. In each,
 the two slowest eigenvalues of Â[G,G] were a complex-conjugate pair, so
-δ̂ = 0 under CASE-334's definition and the delta-method variance was 0.
+δ̂ = 0 under [CASE-334](CASE-334.md)'s definition and the delta-method variance was 0.
 The fix sets τ = ∞ when σ² = 0, and the runs were repeated unchanged. It
 cannot move a verdict: ρ̂ = 0 fails under any τ and is never above a
 null's percentile. The definition of δ was not changed.
@@ -225,8 +225,8 @@ null's percentile. The definition of δ was not changed.
   seeds and is separated in 8 to 12. At h = 1 its verdict "depends on
   the prior" in 11 or 12, and it is separated in 11 or 12.
 - **The best-placed segment.** The best kink segment containing the
-  centre scores 0.11 to 0.12 at h = 0.25, about CASE-334's 0.11.
-- **Not run.** Transfer entropy, the flux arm of QUESTION-219 and the
+  centre scores 0.11 to 0.12 at h = 0.25, about [CASE-334](CASE-334.md)'s 0.11.
+- **Not run.** Transfer entropy, the flux arm of [QUESTION-219](../questions.d/QUESTION-219.md) and the
   kink's shape-mode timing, all of which the pre-registration listed as
   exploratory.
 
@@ -235,16 +235,16 @@ null's percentile. The definition of δ was not changed.
 - **Within these controls, a negative.** The pre-registered test cannot
   confirm that a known two-block control, or a one-way drive, is a block.
   Its verdicts on necessity and sufficiency are therefore inconclusive
-  for CLAIM-157's necessity half, CLAIM-tmplvfgm and CLAIM-tmpktvg0.
+  for [CLAIM-157](../claims.d/CLAIM-157.md)'s necessity half, [CLAIM-tmplvfgm](../claims.d/CLAIM-tmplvfgm.md) and [CLAIM-tmpktvg0](../claims.d/CLAIM-tmpktvg0.md).
 - **The kink, measured.** Its block ratio on estimated interaction
-  matches its noise-free value, which is far below CLAIM-154's τ. Yet it
+  matches its noise-free value, which is far below [CLAIM-154](../claims.d/CLAIM-154.md)'s τ. Yet it
   stands out from the vacuum. Those are the numbers arms 1 and 2 would
   have read had the controls passed.
 
 ## What it cannot show
 
 - **Any verdict on the three claims.** Every arm failed a control, and
-  under ADR-tmpzir9r a failed control makes the run inconclusive. Nothing
+  under [ADR-tmpzir9r](../decisions.d/ADR-tmpzir9r.md) a failed control makes the run inconclusive. Nothing
   here moves a status.
 - **That the block test fails on blocks in general.** The failure is that
   of one estimator, one window length and N² free coefficients. A longer

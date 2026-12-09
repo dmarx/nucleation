@@ -197,13 +197,13 @@ superseded by [CLAIM-tmplvfgm](../claims.d/CLAIM-tmplvfgm.md) and [CLAIM-tmpktvg
 
 Reviewed by the owner on 2026-12-09: "the three arms look fine, go ahead
 and supersede claim-157 and launch the new experiment". The main run may
-start. Under ADR-tmpzir9r, the executed study cites this design and
+start. Under [ADR-tmpzir9r](../decisions.d/ADR-tmpzir9r.md), the executed study cites this design and
 reports every deviation from it.
 
 ## Note of 2026-12-09: run, all three arms inconclusive
 
 <!-- inactive-ok-block: CASE-tmp762d6 — new; the executed study, filed by the lead's run of 2026-12-09 -->
-CASE-tmp762d6 is the run of this design. Each arm's positive control failed:
+[CASE-tmp762d6](CASE-tmp762d6.md) is the run of this design. Each arm's positive control failed:
 - **Arm 1.** The two-block control clears in 1, 0 and 0 seeds of 12, and
   the one-way drive in 0, 0 and 0.
 - **Arm 2.** The block control is separated in 11, 11 and 4 seeds. The

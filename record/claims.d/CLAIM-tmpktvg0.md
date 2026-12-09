@@ -102,7 +102,7 @@ show point 4 in general.
 ## Note of 2026-12-09: the diffusive block, run
 
 <!-- inactive-ok-block: CASE-tmp762d6 — new; the executed study, filed by the lead's run of 2026-12-09 -->
-CASE-tmp762d6 ran arm 3 of CASE-tmpxzjhu, and the arm is inconclusive:
+[CASE-tmp762d6](../cases.d/CASE-tmp762d6.md) ran arm 3 of [CASE-tmpxzjhu](../cases.d/CASE-tmpxzjhu.md), and the arm is inconclusive:
 its positive control, the two-block control, clears τ in 1, 0 and 0
 seeds of 12.
 

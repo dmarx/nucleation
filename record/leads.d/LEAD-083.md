@@ -100,23 +100,23 @@ The owner reviews it before the run. Status and stage unchanged.
 ## Note of 2026-12-09: the three arms run
 
 <!-- inactive-ok-block: CASE-tmp762d6 CASE-tmpxzjhu CLAIM-tmplvfgm CLAIM-tmpktvg0 — new; the executed study, its pre-registration and the claims it tests, filed by the lead's run of 2026-12-09 -->
-CASE-tmp762d6 ran CASE-tmpxzjhu as written, in about 14 minutes on
+[CASE-tmp762d6](../cases.d/CASE-tmp762d6.md) ran [CASE-tmpxzjhu](../cases.d/CASE-tmpxzjhu.md) as written, in about 14 minutes on
 4 cores. It covered 288 runs: eight model settings, 12 seeds and three
 noise levels set by the pilot. Every arm is inconclusive under its own
 rule, because a positive control failed in each. The two-block control
-compensates in every run but clears CLAIM-154's τ in 1 of 36, and the
+compensates in every run but clears [CLAIM-154](../claims.d/CLAIM-154.md)'s τ in 1 of 36, and the
 one-way drive clears in none. Estimated from one window of 200 time units,
 the oscillator models' interaction matrices are noise-dominated, and that
 noise inflates the cross-coupling norm about fifty-fold. The kink's
 interaction is estimated well. It fails τ in every seed and is separated
 from the vacuum at both lengths, but those numbers decide nothing, since
-the controls failed. Nothing here moves CLAIM-tmplvfgm or CLAIM-tmpktvg0.
+the controls failed. Nothing here moves [CLAIM-tmplvfgm](../claims.d/CLAIM-tmplvfgm.md) or [CLAIM-tmpktvg0](../claims.d/CLAIM-tmpktvg0.md).
 
 What remains:
 - A design whose controls can pass, such as a longer window or an
   estimate that uses the model's structure. That needs a new
   pre-registration and the owner's review.
 - The exploratory items the design listed: transfer entropy, the flux
-  arm of QUESTION-219, and the kink's shape-mode timing.
+  arm of [QUESTION-219](../questions.d/QUESTION-219.md), and the kink's shape-mode timing.
 
 Status and stage unchanged.

@@ -159,13 +159,13 @@ level, so it leaves the block side where [NOTE-984](../notes.d/NOTE-984.md) left
 ## Note of 2026-12-09: the block test with noise, inconclusive
 
 <!-- inactive-ok-block: CASE-tmp762d6 CASE-tmpxzjhu — new; the executed study and its pre-registration, filed by the lead's run of 2026-12-09 -->
-CASE-tmp762d6 ran CASE-tmpxzjhu's three arms, with noise added so that
-CLAIM-154's threshold has a value. Every arm is inconclusive, because the
+[CASE-tmp762d6](../cases.d/CASE-tmp762d6.md) ran [CASE-tmpxzjhu](../cases.d/CASE-tmpxzjhu.md)'s three arms, with noise added so that
+[CLAIM-154](../claims.d/CLAIM-154.md)'s threshold has a value. Every arm is inconclusive, because the
 estimated block test failed its positive controls: a known two-block
 control clears τ in 1 of 36 runs. The kink's marks are measured again
 under noise:
 - it compensates (κ ≈ 1 at its core in every run);
-- its block ratio on the estimated interaction matches CASE-334's
+- its block ratio on the estimated interaction matches [CASE-334](../cases.d/CASE-334.md)'s
   noise-free value, far below τ;
 - it stands out from the vacuum.
 
