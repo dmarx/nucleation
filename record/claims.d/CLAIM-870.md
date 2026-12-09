@@ -53,7 +53,7 @@ summary: >-
   the owner's call.
 ---
 <!-- inactive-ok-file: CASE-311 CLAIM-871 CLAIM-869 — new; the study and the claims filed with this one -->
-<!-- inactive-ok-file: CLAIM-157 — Proposed; the criterion this reading takes and the constructions it is applied to -->
+<!-- inactive-ok-file: CLAIM-157 until 2027-03-09 — Superseded 2026-12-09 by the split into necessity and sufficiency; this claim needs another route -->
 
 # CLAIM-870: Life constructions fail the individuation half
 
@@ -102,3 +102,13 @@ the test, a case of the kind its `defeated_if` names.
 
 The wording is the assistant's (Claude, in this session); adopting it is
 the owner's call.
+
+## Note of 2026-12-09: premise superseded
+
+<!-- inactive-ok-block: CLAIM-tmplvfgm CLAIM-tmpktvg0 — new; the claims that superseded this one's premise -->
+CLAIM-157, which this claim rests on, was superseded on 2026-12-09 by
+CLAIM-tmplvfgm (relative separation on realized interaction is necessary for
+a combined form) and CLAIM-tmpktvg0 (a gap-isolated block is not
+sufficient). Which of them, if either, this claim can rest on instead is the
+owner's call. Until then it keeps its premise, acknowledged until
+2027-03-09.

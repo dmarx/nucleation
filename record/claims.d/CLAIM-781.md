@@ -77,7 +77,8 @@ works:
 - organizational-origins-of-misalignment
 ---
 <!-- inactive-ok-file: CLAIM-772 — Proposed; filed in this contribution or the one it builds on -->
-<!-- inactive-ok-file: CLAIM-157 SYNTHESIS-048 SYNTHESIS-108 CLAIM-755 — Proposed or Unfetched; the claims and readings this joins -->
+<!-- inactive-ok-file: SYNTHESIS-048 SYNTHESIS-108 CLAIM-755 — Proposed or Unfetched; the claims and readings this joins -->
+<!-- inactive-ok-file: CLAIM-157 until 2027-03-09 — Superseded 2026-12-09 by the split into necessity and sufficiency; this claim needs another route -->
 
 # CLAIM-781: Rate ratios close levels and space the tree
 
@@ -175,3 +176,13 @@ the single cells need to reach local equilibrium" (p. 2), so the fast
 level equilibrates and the slow one supplies the spread that is averaged
 over. That is this claim's separation of rates between levels, in physics,
 with two levels and no tree. The claim is unchanged.
+
+## Note of 2026-12-09: premise superseded
+
+<!-- inactive-ok-block: CLAIM-tmplvfgm CLAIM-tmpktvg0 — new; the claims that superseded this one's premise -->
+CLAIM-157, which this claim rests on, was superseded on 2026-12-09 by
+CLAIM-tmplvfgm (relative separation on realized interaction is necessary for
+a combined form) and CLAIM-tmpktvg0 (a gap-isolated block is not
+sufficient). Which of them, if either, this claim can rest on instead is the
+owner's call. Until then it keeps its premise, acknowledged until
+2027-03-09.
