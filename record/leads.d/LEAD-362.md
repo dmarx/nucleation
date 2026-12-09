@@ -88,4 +88,4 @@ lead: the promotions and [QUESTION-196](../questions.d/QUESTION-196.md)'s status
 
 ## Note of 2026-12-09: done
 
-Marked Done at the owner's word of 2026-12-09, after the transfer theorem was read and checked. Nothing remains in the lead. Promotions and QUESTION-196's status are the owner's.
+Marked Done at the owner's word of 2026-12-09, after the transfer theorem was read and checked. Nothing remains in the lead. Promotions and [QUESTION-196](../questions.d/QUESTION-196.md)'s status are the owner's.
