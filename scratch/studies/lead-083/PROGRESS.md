@@ -74,9 +74,21 @@ modes. Flux arm, breather, noise sweeps stay remaining.
 
 ## Done
 
+- Read CLAIM-157, CLAIM-154, TERM-046, CASE-334, CLAIM-904, QUESTION-218,
+  CASE-347 (its ln n price), CASE-311 (tau "not set for Life").
+- Decision: tau is not derivable for a noise-free model (needs a posterior
+  and a prior, TERM-046's "not shown in general"); it is the owner's.
+  Filed two principled alternatives, picked none.
+- tau.py, test_tau.py (7 tests pass), tau_results.jsonl, summarize_tau.py,
+  tau_summary.txt. About 15 min CPU total.
+- TE first passes (te|*, teco|*) kept; lattice-frame kink regression was
+  non-stationary and all-feature fits overfit, so the reported estimator
+  is tepca|* (co-moving kink frame, source reduced to 40 PCs).
+- Filed CASE-tmpcoxc6, CLAIM-tmpe4geg (alt A), CLAIM-tmpeiyb7 (alt B);
+  dated notes on LEAD-083, CLAIM-157, CLAIM-904, CASE-334, QUESTION-218;
+  changelog fragment record/changelog.d/lead-083.md.
+
 ## Next
 
-- Read the defining entries; decide derivable vs owner's.
-- Null distribution of ρ (random same-size sets), kink against vacuum.
-- Transfer-entropy closure, both modes.
-- File: CASE (executed-study), dated notes; report.
+- Report. Remaining for the lead: flux arm, breather/shape-mode
+  entrainment, noise/load/coupling sweeps, owner's choice of A or B.
