@@ -2,7 +2,7 @@
 
 - The exchange "Academic Research on Prisons" (ChatGPT, 2026-12-08), filed
   with 63 works registered Deferred and none read. A new term, "recursive
-  misalignment" (TERM-tmpkm87d), names the process by which authority
+  misalignment" ([TERM-tmpkm87d](record/terms.d/TERM-tmpkm87d.md)), names the process by which authority
   warranted by a contribution becomes authority over its own evaluation and
   renewal while the capacity to govern it lags. A's thesis is filed as
   [CLAIM-tmp0y8ic](record/claims.d/CLAIM-tmp0y8ic.md): this can befall any such authority, not only protective

@@ -26,7 +26,7 @@ summary: >-
   misalignment' probably merits a TERM". The phrase is A's, from A3 §8
   ("An institution becomes recursively misaligned when...") and A4 §VI
   ("Recursive institutional misalignment is a developmental process in
-  which..."), which CLAIM-tmp0y8ic files as a thesis. The definition's
+  which..."), which [CLAIM-tmp0y8ic](../claims.d/CLAIM-tmp0y8ic.md) files as a thesis. The definition's
   wording is the assistant's (Claude, in this session), fixed on A4's
   refined form; adopting it is the owner's call.
 ---
@@ -65,19 +65,19 @@ not an institution's incentives diverging from its delegated purposes, which
 better contracts, metrics or oversight can address, but its accumulated
 authority changing "the processes through which its purposes, incentives,
 performance and legitimacy are subsequently determined". The record holds
-the parts: CLAIM-445 holds the conversion for protective regimes,
-CLAIM-1443 holds its stages, and CLAIM-1355 holds the lag. Until now there
+the parts: [CLAIM-445](../claims.d/CLAIM-445.md) holds the conversion for protective regimes,
+[CLAIM-1443](../claims.d/CLAIM-1443.md) holds its stages, and [CLAIM-1355](../claims.d/CLAIM-1355.md) holds the lag. Until now there
 was no word for the two together, or for that process outside protective
-regimes. CLAIM-tmp0y8ic is stated in the term, and says that it occurs.
-CLAIM-tmpjf4m6 factors its conversion by the kinds of authority crossed
-(epistemic, allocative, constitutional; compare CLAIM-1933).
+regimes. [CLAIM-tmp0y8ic](../claims.d/CLAIM-tmp0y8ic.md) is stated in the term, and says that it occurs.
+[CLAIM-tmpjf4m6](../claims.d/CLAIM-tmpjf4m6.md) factors its conversion by the kinds of authority crossed
+(epistemic, allocative, constitutional; compare [CLAIM-1933](../claims.d/CLAIM-1933.md)).
 
 **What it is not.** It is not the growth of an institution's authority, nor
-self-reinforcement as such: CLAIM-1943 and A4 §IV hold that a positive
-feedback loop and durability do not establish capture (CASE-tmp8nltq,
+self-reinforcement as such: [CLAIM-1943](../claims.d/CLAIM-1943.md) and A4 §IV hold that a positive
+feedback loop and durability do not establish capture ([CASE-tmp8nltq](../cases.d/CASE-tmp8nltq.md),
 Social Security). Nor is it a verdict of injustice. An institution can be
 recursively misaligned and serve just purposes, or be well governed and
-unjust, as CLAIM-1942 separates health from justice.
+unjust, as [CLAIM-1942](../claims.d/CLAIM-1942.md) separates health from justice.
 
 ## Distinctions
 
@@ -86,10 +86,10 @@ unjust, as CLAIM-1942 separates health from justice.
   one is filed, its criterion would be whether the processes that set the
   purposes and judge the performance are themselves changed, and it would
   be told apart by whether better contracts or metrics restore alignment.
-- **CLAIM-1778's "first-order" and "second-order"** name influence on a
+- **[CLAIM-1778](../claims.d/CLAIM-1778.md)'s "first-order" and "second-order"** name influence on a
   person: on what they do, and on which influences become effective on
   them. That is a different sense; this term does not borrow those words.
-- **Capture** in CLAIM-947 and CLAIM-1000 is a regime of the meaning and
+- **Capture** in [CLAIM-947](../claims.d/CLAIM-947.md) and [CLAIM-1000](../claims.d/CLAIM-1000.md) is a regime of the meaning and
   influence models, in which authority locks onto one interpretation.
   Recursive misalignment is the developmental path that can lead into it,
   and it also covers dependency (A4's F-35 case) with no lock-in on an
@@ -98,7 +98,7 @@ unjust, as CLAIM-1942 separates health from justice.
 ## What would settle it
 
 The owner adopts it or not. A rival definition would be conversion alone,
-without the lag; no entry holds it, and CLAIM-tmpjf4m6 says only that the
+without the lag; no entry holds it, and [CLAIM-tmpjf4m6](../claims.d/CLAIM-tmpjf4m6.md) says only that the
 pathology is "partly" conversion. On that definition the term would cover
 cases where the governing capacity keeps pace, which A4's "commensurately"
 was added to exclude.
