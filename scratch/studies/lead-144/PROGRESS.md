@@ -25,13 +25,17 @@
 - Main run launched: `study.py results_joint.jsonl 8 <world> 300`, one
   process per world (about 60 s per item alone).
 
+- Main run done: results_joint.jsonl (8 seeds x 3 worlds), summary_joint.txt.
+- Long-run supplement done: results_long.jsonl (T = 2400, seeds 0-4, three
+  worlds), summary_long.txt.
+- Filed CASE-tmpp4s8z (executed-study), CLAIM-tmpkngzj (Proposed, thesis,
+  empirical; three readings for CLAIM-910 as alternatives), dated notes on
+  LEAD-144, CLAIM-910, CASE-337, QUESTION-276; changelog fragment lead-144.md;
+  README section.
+
 ## Next
 
-- Finish main run; summarize (summarize.py on results_joint.jsonl).
-- Small long-run supplement (T = 2400, two seeds, driver and coupled) to
-  tell a finite-sample failure from a structural one.
-- File CASE (executed-study) + CLAIM with alternatives, dated notes on
-  LEAD-144, CLAIM-910, CASE-337, QUESTION-276; changelog fragment.
+- Report (no pull request; the lead opens it).
 
 ## Choices (2026-12-09 run)
 

@@ -103,3 +103,16 @@ not say.
 - That inferred features are useless. They are exactly right about the
   driver world when read as causes; what they cannot do is say which world
   they are in.
+
+## Note of 2026-12-09: the joint fit its defeater names, run
+
+<!-- inactive-ok-block: CASE-tmpp4s8z CLAIM-tmpkngzj — new; the run of this date and its finding -->
+The arm this claim's defeater calls "the obvious candidate for (b)" was run
+([CASE-tmpp4s8z](../cases.d/CASE-tmpp4s8z.md)). Fitted jointly with the graph, the features separated
+coupled from driver worlds in all seven organizations, but larger under the
+driver, which is not defeat (a) as worded. At 600 days (b) is not met (cut
+error about fifteen times the observed driver's); at 2,400 days pulses are
+within twice the observed driver's and cuts are not, by ratio, though
+within 0.023 of the truth where the graph alone errs by 0.19. What this
+does to the claim is filed as three alternatives in [CLAIM-tmpkngzj](CLAIM-tmpkngzj.md),
+for the owner. No status change.

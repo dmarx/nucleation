@@ -215,3 +215,15 @@ it is not enough; in a driver world it is wrong too.
   per-member activations, social and team terms in the transition) would
   behave like the static allocation fitted here.
 - That any firm's members hold such features.
+
+## Note of 2026-12-09: the joint arm, and a flaw in the ceiling
+
+<!-- inactive-ok-block: CASE-tmpp4s8z — new; the run of this date -->
+The joint state-space fit this case names as "the natural next arm" was
+run as [CASE-tmpp4s8z](CASE-tmpp4s8z.md), on the same organizations and interventions
+(every arm here recomputed and reproduced exactly). That run found a flaw
+in this case's FR-oracle cut: it is computed from the fitted coupling
+alone, leaving the observed driver out of the covariance. In the driver
+world, where the true cut effect is zero, this costs little (0.006); in the
+mixed world it makes the ceiling's cut error 0.077, which a fit without the
+driver observed can beat. Finding 4 and the driver-world numbers stand.
