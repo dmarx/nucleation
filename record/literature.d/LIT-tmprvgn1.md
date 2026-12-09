@@ -35,8 +35,8 @@ summary: >-
   arXiv 1904.08544. Named in the exchange "Paper Neighborhood Overview"
   (ChatGPT, 2026-12-09), A10, line 2961: as showing that memory
   constraints change achievable learning rates even in classical
-  regression. It bears on resource bounds as necessities (CLAIM-571) and
-  on what a learner must retain (QUESTION-105). What the source says of
+  regression. It bears on resource bounds as necessities ([CLAIM-571](../claims.d/CLAIM-571.md)) and
+  on what a learner must retain ([QUESTION-105](../questions.d/QUESTION-105.md)). What the source says of
   the work is unverified until read.
 ---
 
@@ -52,6 +52,6 @@ Vatsal Sharan, Aaron Sidford and Gregory Valiant (2019), STOC 2019; arXiv 1904.0
 
 Deferred: registered from A10 of the exchange "Paper Neighborhood Overview"
 and not read, pending the owner's choice of which to read; unread, it
-grounds nothing. It bears on resource bounds as necessities (CLAIM-571) and
-on what a learner must retain (QUESTION-105). The summary gives what A10
+grounds nothing. It bears on resource bounds as necessities ([CLAIM-571](../claims.d/CLAIM-571.md)) and
+on what a learner must retain ([QUESTION-105](../questions.d/QUESTION-105.md)). The summary gives what A10
 says of the work, unverified until read.

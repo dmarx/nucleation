@@ -39,7 +39,7 @@ summary: >-
   mapping the field and its computational, statistical and operational
   constraints. It is the entry point to active feature acquisition for
   the cost of recovering a distinction against observing it
-  (QUESTION-110). What the source says of the work is unverified until
+  ([QUESTION-110](../questions.d/QUESTION-110.md)). What the source says of the work is unverified until
   read.
 ---
 
@@ -56,5 +56,5 @@ Linus Aronsson, Arman Rahbar and Morteza Haghir Chehreghani (2026), IJCAI 2026; 
 Deferred: registered from A10 of the exchange "Paper Neighborhood Overview"
 and not read, pending the owner's choice of which to read; unread, it
 grounds nothing. It is the entry point to active feature acquisition for the
-cost of recovering a distinction against observing it (QUESTION-110). The
+cost of recovering a distinction against observing it ([QUESTION-110](../questions.d/QUESTION-110.md)). The
 summary gives what A10 says of the work, unverified until read.

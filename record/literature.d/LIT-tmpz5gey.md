@@ -35,8 +35,8 @@ summary: >-
   Neighborhood Overview" (ChatGPT, 2026-12-09), A10, line 2847: for the
   conditions under which compressed summaries can be combined, under
   "distributed inquiry and composition". It bears on condensation that
-  composes across parts (CLAIM-1427) and on the lead on
-  correction-relative compression (LEAD-tmpj01op); A10 reports that
+  composes across parts ([CLAIM-1427](../claims.d/CLAIM-1427.md)) and on the lead on
+  correction-relative compression ([LEAD-tmpj01op](../leads.d/LEAD-tmpj01op.md)); A10 reports that
   Cherapanamjeri et al. relate version-space compression to mergeable
   compression. What the source says of the work is unverified until
   read.
@@ -55,7 +55,7 @@ Pankaj K. Agarwal, Graham Cormode, Zengfeng Huang, Jeff M. Phillips, Zhewei Wei 
 Deferred: registered from A10 of the exchange "Paper Neighborhood Overview"
 and not read, pending the owner's choice of which to read; unread, it
 grounds nothing. It bears on condensation that composes across parts
-(CLAIM-1427) and on the lead on correction-relative compression
-(LEAD-tmpj01op); A10 reports that Cherapanamjeri et al. relate version-space
+([CLAIM-1427](../claims.d/CLAIM-1427.md)) and on the lead on correction-relative compression
+([LEAD-tmpj01op](../leads.d/LEAD-tmpj01op.md)); A10 reports that Cherapanamjeri et al. relate version-space
 compression to mergeable compression. The summary gives what A10 says of the
 work, unverified until read.

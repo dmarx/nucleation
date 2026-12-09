@@ -44,9 +44,9 @@ summary: >-
   streaming-space lower bounds parameterized by deletion budgets, by
   communication complexity and compression arguments, where relaxing the
   guarantee substantially changes the achievable memory. It bears on the
-  correction-budget hierarchy claim this filing adds (CLAIM-tmp6fddv),
+  correction-budget hierarchy claim this filing adds ([CLAIM-tmp6fddv](../claims.d/CLAIM-tmp6fddv.md)),
   which also indexes memory by a deletion budget, and on the lead on
-  dynamic streaming (LEAD-tmpczttv). What the source says of the work is
+  dynamic streaming ([LEAD-tmpczttv](../leads.d/LEAD-tmpczttv.md)). What the source says of the work is
   unverified until read.
 ---
 
@@ -63,6 +63,6 @@ Sanjeev Khanna, Christian Konrad and Jacques Dark (2025), ICALP 2025; arXiv 2502
 Deferred: registered from A10 of the exchange "Paper Neighborhood Overview"
 and not read, pending the owner's choice of which to read; unread, it
 grounds nothing. It bears on the correction-budget hierarchy claim this
-filing adds (CLAIM-tmp6fddv), which also indexes memory by a deletion
-budget, and on the lead on dynamic streaming (LEAD-tmpczttv). The summary
+filing adds ([CLAIM-tmp6fddv](../claims.d/CLAIM-tmp6fddv.md)), which also indexes memory by a deletion
+budget, and on the lead on dynamic streaming ([LEAD-tmpczttv](../leads.d/LEAD-tmpczttv.md)). The summary
 gives what A10 says of the work, unverified until read.

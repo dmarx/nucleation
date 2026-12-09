@@ -40,9 +40,9 @@ summary: >-
   (ChatGPT, 2026-12-09), A10, line 3001-3009, 3238: as considering
   adversaries that are themselves resource-bounded, so that boundedness
   applies to both participants of an interactive model; A10 ranks it
-  eighth for reading, anchored to QUESTION-524. It bears on the
-  query-target game with both sides bounded (QUESTION-524) and on the
-  lead on dynamic streaming (LEAD-tmpczttv). What the source says of the
+  eighth for reading, anchored to [QUESTION-524](../questions.d/QUESTION-524.md). It bears on the
+  query-target game with both sides bounded ([QUESTION-524](../questions.d/QUESTION-524.md)) and on the
+  lead on dynamic streaming ([LEAD-tmpczttv](../leads.d/LEAD-tmpczttv.md)). What the source says of the
   work is unverified until read.
 ---
 
@@ -59,5 +59,5 @@ Omri Ben-Eliezer, Krzysztof Onak and Sandeep Silwal (2026), ITCS 2026; arXiv 251
 Deferred: registered from A10 of the exchange "Paper Neighborhood Overview"
 and not read, pending the owner's choice of which to read; unread, it
 grounds nothing. It bears on the query-target game with both sides bounded
-(QUESTION-524) and on the lead on dynamic streaming (LEAD-tmpczttv). The
+([QUESTION-524](../questions.d/QUESTION-524.md)) and on the lead on dynamic streaming ([LEAD-tmpczttv](../leads.d/LEAD-tmpczttv.md)). The
 summary gives what A10 says of the work, unverified until read.

@@ -35,9 +35,9 @@ summary: >-
   literatures named for the trade-off between expanding a system's
   operational vocabulary and conserving the resources to maintain it. It
   bears on the claim that reaching a target can cost more than holding
-  it (CLAIM-571) and on optimal learning when learning changes what can
-  later be learned (QUESTION-495). The record holds Lieder and
-  Griffiths's later resource-rational analysis as LIT-1071. What the
+  it ([CLAIM-571](../claims.d/CLAIM-571.md)) and on optimal learning when learning changes what can
+  later be learned ([QUESTION-495](../questions.d/QUESTION-495.md)). The record holds Lieder and
+  Griffiths's later resource-rational analysis as [LIT-1071](LIT-1071.md). What the
   source says of the work is unverified until read.
 ---
 
@@ -54,7 +54,7 @@ Thomas L. Griffiths, Falk Lieder and Noah D. Goodman (2015), Topics in Cognitive
 Deferred: registered from A6 of the exchange "Paper Neighborhood Overview"
 and not read, pending the owner's choice of which to read; unread, it
 grounds nothing. It bears on the claim that reaching a target can cost more
-than holding it (CLAIM-571) and on optimal learning when learning changes
-what can later be learned (QUESTION-495). The record holds Lieder and
-Griffiths's later resource-rational analysis as LIT-1071. The summary gives
+than holding it ([CLAIM-571](../claims.d/CLAIM-571.md)) and on optimal learning when learning changes
+what can later be learned ([QUESTION-495](../questions.d/QUESTION-495.md)). The record holds Lieder and
+Griffiths's later resource-rational analysis as [LIT-1071](LIT-1071.md). The summary gives
 what A6 says of the work, unverified until read.

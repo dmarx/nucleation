@@ -38,8 +38,8 @@ summary: >-
   3027-3033: as a July 2026 survey of methods and open problems in
   adaptive streaming, sketching, privacy and robustness, a useful entry
   point to the neighborhood. It is the entry point for the lead on
-  dynamic streaming (LEAD-tmpczttv) and bears on the query-target game
-  with a responsive environment (QUESTION-524). What the source says of
+  dynamic streaming ([LEAD-tmpczttv](../leads.d/LEAD-tmpczttv.md)) and bears on the query-target game
+  with a responsive environment ([QUESTION-524](../questions.d/QUESTION-524.md)). What the source says of
   the work is unverified until read.
 ---
 
@@ -56,6 +56,6 @@ David P. Woodruff and Samson Zhou (2026), Foundations and Trends in Theoretical 
 Deferred: registered from A10 of the exchange "Paper Neighborhood Overview"
 and not read, pending the owner's choice of which to read; unread, it
 grounds nothing. It is the entry point for the lead on dynamic streaming
-(LEAD-tmpczttv) and bears on the query-target game with a responsive
-environment (QUESTION-524). The summary gives what A10 says of the work,
+([LEAD-tmpczttv](../leads.d/LEAD-tmpczttv.md)) and bears on the query-target game with a responsive
+environment ([QUESTION-524](../questions.d/QUESTION-524.md)). The summary gives what A10 says of the work,
 unverified until read.

@@ -37,7 +37,7 @@ summary: >-
   (ChatGPT, 2026-12-09), A6, line 1392: for "combinatorial mixing" as a
   tool for memory lower bounds on learning. It bears on the
   resource-boundedness argument through what memory a learner needs at
-  all (CLAIM-571, QUESTION-105). What the source says of the work is
+  all ([CLAIM-571](../claims.d/CLAIM-571.md), [QUESTION-105](../questions.d/QUESTION-105.md)). What the source says of the work is
   unverified until read.
 ---
 
@@ -54,5 +54,5 @@ Michal Moshkovitz and Dana Moshkovitz (2017), ECCC TR17-017; COLT 2017, PMLR 65.
 Deferred: registered from A6 of the exchange "Paper Neighborhood Overview"
 and not read, pending the owner's choice of which to read; unread, it
 grounds nothing. It bears on the resource-boundedness argument through what
-memory a learner needs at all (CLAIM-571, QUESTION-105). The summary gives
+memory a learner needs at all ([CLAIM-571](../claims.d/CLAIM-571.md), [QUESTION-105](../questions.d/QUESTION-105.md)). The summary gives
 what A6 says of the work, unverified until read.

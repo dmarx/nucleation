@@ -39,9 +39,9 @@ summary: >-
   observations are deleted, with space-efficient schemes for thresholds,
   parities and intersection-closed classes; A10 draws the point that the
   resources a system needs to be correctable need not all belong to it.
-  It bears on correction-safe condensation (CLAIM-1427), on the least an
-  inquiry must retain (QUESTION-105) and on the lead on
-  correction-relative compression (LEAD-tmpj01op). What the source says
+  It bears on correction-safe condensation ([CLAIM-1427](../claims.d/CLAIM-1427.md)), on the least an
+  inquiry must retain ([QUESTION-105](../questions.d/QUESTION-105.md)) and on the lead on
+  correction-relative compression ([LEAD-tmpj01op](../leads.d/LEAD-tmpj01op.md)). What the source says
   of the work is unverified until read.
 ---
 
@@ -57,7 +57,7 @@ Badih Ghazi, Pritish Kamath, Ravi Kumar, Pasin Manurangsi, Ayush Sekhari and Chi
 
 Deferred: registered from A10 of the exchange "Paper Neighborhood Overview"
 and not read, pending the owner's choice of which to read; unread, it
-grounds nothing. It bears on correction-safe condensation (CLAIM-1427), on
-the least an inquiry must retain (QUESTION-105) and on the lead on
-correction-relative compression (LEAD-tmpj01op). The summary gives what A10
+grounds nothing. It bears on correction-safe condensation ([CLAIM-1427](../claims.d/CLAIM-1427.md)), on
+the least an inquiry must retain ([QUESTION-105](../questions.d/QUESTION-105.md)) and on the lead on
+correction-relative compression ([LEAD-tmpj01op](../leads.d/LEAD-tmpj01op.md)). The summary gives what A10
 says of the work, unverified until read.

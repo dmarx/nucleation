@@ -36,12 +36,12 @@ summary: >-
   Omega((TB)^alpha K^(1-alpha)), alpha = 2^B/(2^(B+1)-1), over B passes,
   nearly matched by an algorithm with constant arm memory. Unverified
   until read. It bears on the record's argument on resource-boundedness:
-  on bounded memory, CLAIM-1427 (a condensation is correction-safe only
-  if no correction separates what it merges), CLAIM-761 (stabilized
-  constraints as stored work), QUESTION-105 (the least an evolving
+  on bounded memory, [CLAIM-1427](../claims.d/CLAIM-1427.md) (a condensation is correction-safe only
+  if no correction separates what it merges), [CLAIM-761](../claims.d/CLAIM-761.md) (stabilized
+  constraints as stored work), [QUESTION-105](../questions.d/QUESTION-105.md) (the least an evolving
   inquiry must retain to support a stated family of future revisions),
-  QUESTION-112 (judging a retained state's sufficiency when the family
-  of future decisions can change) and QUESTION-tmp4emv9 (whether a
+  [QUESTION-112](../questions.d/QUESTION-112.md) (judging a retained state's sufficiency when the family
+  of future decisions can change) and [QUESTION-tmp4emv9](../questions.d/QUESTION-tmp4emv9.md) (whether a
   memory can be held to keeping what it can infer, and what it must keep
   besides for its conclusions to stay revisable).
 ---
@@ -64,11 +64,11 @@ cannot all be remembered; a worst-case regret lower bound
 Omega((TB)^alpha K^(1-alpha)), alpha = 2^B/(2^(B+1)-1), over B passes,
 nearly matched by an algorithm with constant arm memory; unverified
 until read. It bears on the record's argument on resource-boundedness:
-on bounded memory, CLAIM-1427 (a condensation is correction-safe only if
-no correction separates what it merges), CLAIM-761 (stabilized
-constraints as stored work), QUESTION-105 (the least an evolving inquiry
+on bounded memory, [CLAIM-1427](../claims.d/CLAIM-1427.md) (a condensation is correction-safe only if
+no correction separates what it merges), [CLAIM-761](../claims.d/CLAIM-761.md) (stabilized
+constraints as stored work), [QUESTION-105](../questions.d/QUESTION-105.md) (the least an evolving inquiry
 must retain to support a stated family of future revisions),
-QUESTION-112 (judging a retained state's sufficiency when the family of
-future decisions can change) and QUESTION-tmp4emv9 (whether a memory can
+[QUESTION-112](../questions.d/QUESTION-112.md) (judging a retained state's sufficiency when the family of
+future decisions can change) and [QUESTION-tmp4emv9](../questions.d/QUESTION-tmp4emv9.md) (whether a memory can
 be held to keeping what it can infer, and what it must keep besides for
 its conclusions to stay revisable).

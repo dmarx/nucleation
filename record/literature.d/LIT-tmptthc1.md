@@ -32,7 +32,7 @@ summary: >-
   Named in the exchange "Paper Neighborhood Overview" (ChatGPT,
   2026-12-09), A10, line 2963: as sharpening achievable resource
   trade-offs. It bears on the cost of holding alternatives
-  (QUESTION-105). What the source says of the work is unverified until
+  ([QUESTION-105](../questions.d/QUESTION-105.md)). What the source says of the work is unverified until
   read.
 ---
 
@@ -49,5 +49,5 @@ Binghui Peng and Aviad Rubinstein (2023), FOCS 2023; arXiv 2303.01673.
 Deferred: registered from A10 of the exchange "Paper Neighborhood Overview"
 and not read, pending the owner's choice of which to read; unread, it
 grounds nothing. It bears on the cost of holding alternatives
-(QUESTION-105). The summary gives what A10 says of the work, unverified
+([QUESTION-105](../questions.d/QUESTION-105.md)). The summary gives what A10 says of the work, unverified
 until read.

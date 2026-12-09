@@ -34,10 +34,10 @@ summary: >-
   communication complexity to show that worst-case memory for continual
   learning grows at least linearly with the number of tasks, even for
   improper learners; A10 calls it a qualification of the stored-work
-  thesis and names CLAIM-761, CLAIM-758, CLAIM-576 and QUESTION-362. It
-  bears on stored work (CLAIM-761), on overconsolidation (CLAIM-758) and
+  thesis and names [CLAIM-761](../claims.d/CLAIM-761.md), [CLAIM-758](../claims.d/CLAIM-758.md), [CLAIM-576](../claims.d/CLAIM-576.md) and [QUESTION-362](../questions.d/QUESTION-362.md). It
+  bears on stored work ([CLAIM-761](../claims.d/CLAIM-761.md)), on overconsolidation ([CLAIM-758](../claims.d/CLAIM-758.md)) and
   on which capabilities can be maintained under actual resource limits
-  (QUESTION-362). What the source says of the work is unverified until
+  ([QUESTION-362](../questions.d/QUESTION-362.md)). What the source says of the work is unverified until
   read.
 ---
 
@@ -53,7 +53,7 @@ Xi Chen, Christos Papadimitriou and Binghui Peng (2022), FOCS 2022; arXiv 2204.1
 
 Deferred: registered from A10 of the exchange "Paper Neighborhood Overview"
 and not read, pending the owner's choice of which to read; unread, it
-grounds nothing. It bears on stored work (CLAIM-761), on overconsolidation
-(CLAIM-758) and on which capabilities can be maintained under actual
-resource limits (QUESTION-362). The summary gives what A10 says of the work,
+grounds nothing. It bears on stored work ([CLAIM-761](../claims.d/CLAIM-761.md)), on overconsolidation
+([CLAIM-758](../claims.d/CLAIM-758.md)) and on which capabilities can be maintained under actual
+resource limits ([QUESTION-362](../questions.d/QUESTION-362.md)). The summary gives what A10 says of the work,
 unverified until read.

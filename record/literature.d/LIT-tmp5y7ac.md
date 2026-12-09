@@ -39,8 +39,8 @@ summary: >-
   of the Annual Meeting of the Cognitive Science Society 44. Named in
   the exchange "Paper Neighborhood Overview" (ChatGPT, 2026-12-09), A10,
   line 3122: for the related problem of constructing new goals. It bears
-  on the inquiry frontier (TERM-092) and on optimal learning when
-  learning changes what can later be asked (QUESTION-495). What the
+  on the inquiry frontier ([TERM-092](../terms.d/TERM-092.md)) and on optimal learning when
+  learning changes what can later be asked ([QUESTION-495](../questions.d/QUESTION-495.md)). What the
   source says of the work is unverified until read.
 ---
 
@@ -56,6 +56,6 @@ Guy Davidson, Todd M. Gureckis and Brenden M. Lake (2022), Proceedings of the An
 
 Deferred: registered from A10 of the exchange "Paper Neighborhood Overview"
 and not read, pending the owner's choice of which to read; unread, it
-grounds nothing. It bears on the inquiry frontier (TERM-092) and on optimal
-learning when learning changes what can later be asked (QUESTION-495). The
+grounds nothing. It bears on the inquiry frontier ([TERM-092](../terms.d/TERM-092.md)) and on optimal
+learning when learning changes what can later be asked ([QUESTION-495](../questions.d/QUESTION-495.md)). The
 summary gives what A10 says of the work, unverified until read.

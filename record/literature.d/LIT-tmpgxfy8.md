@@ -43,20 +43,20 @@ summary: >-
   with logarithmic query complexity, and that whether finite inference
   dimension implies lossless compression is left open (Appendix C).
   Unverified until read. It bears on the record's argument on
-  resource-boundedness: on bounded memory, CLAIM-1427 (a condensation is
+  resource-boundedness: on bounded memory, [CLAIM-1427](../claims.d/CLAIM-1427.md) (a condensation is
   correction-safe only if no correction separates what it merges),
-  CLAIM-761 (stabilized constraints as stored work), QUESTION-105 (the
+  [CLAIM-761](../claims.d/CLAIM-761.md) (stabilized constraints as stored work), [QUESTION-105](../questions.d/QUESTION-105.md) (the
   least an evolving inquiry must retain to support a stated family of
-  future revisions), QUESTION-112 (judging a retained state's
+  future revisions), [QUESTION-112](../questions.d/QUESTION-112.md) (judging a retained state's
   sufficiency when the family of future decisions can change) and
-  QUESTION-tmp4emv9 (whether a memory can be held to keeping what it can
+  [QUESTION-tmp4emv9](../questions.d/QUESTION-tmp4emv9.md) (whether a memory can be held to keeping what it can
   infer, and what it must keep besides for its conclusions to stay
-  revisable); on query efficiency, CLAIM-571 (reaching a target can cost
-  more than holding it), CLAIM-475 (specifying is resource-bounded
-  realization), CLAIM-1157 (bounded asking and answering need not
-  compete) and QUESTION-110 (how to define the cost of recovering a
+  revisable); on query efficiency, [CLAIM-571](../claims.d/CLAIM-571.md) (reaching a target can cost
+  more than holding it), [CLAIM-475](../claims.d/CLAIM-475.md) (specifying is resource-bounded
+  realization), [CLAIM-1157](../claims.d/CLAIM-1157.md) (bounded asking and answering need not
+  compete) and [QUESTION-110](../questions.d/QUESTION-110.md) (how to define the cost of recovering a
   distinction from a representation); and on budgets of correction,
-  CLAIM-tmp6fddv (exact threshold inference under at most r named
+  [CLAIM-tmp6fddv](../claims.d/CLAIM-tmp6fddv.md) (exact threshold inference under at most r named
   deletions needs the r+1 largest observations: a hierarchy of
   correction budgets).
 ---
@@ -82,18 +82,18 @@ the same labels as the whole sample, giving reliable (RPU) active
 learning in bounded memory with logarithmic query complexity, and that
 whether finite inference dimension implies lossless compression is left
 open (Appendix C); unverified until read. It bears on the record's
-argument on resource-boundedness: on bounded memory, CLAIM-1427 (a
+argument on resource-boundedness: on bounded memory, [CLAIM-1427](../claims.d/CLAIM-1427.md) (a
 condensation is correction-safe only if no correction separates what it
-merges), CLAIM-761 (stabilized constraints as stored work), QUESTION-105
+merges), [CLAIM-761](../claims.d/CLAIM-761.md) (stabilized constraints as stored work), [QUESTION-105](../questions.d/QUESTION-105.md)
 (the least an evolving inquiry must retain to support a stated family of
-future revisions), QUESTION-112 (judging a retained state's sufficiency
-when the family of future decisions can change) and QUESTION-tmp4emv9
+future revisions), [QUESTION-112](../questions.d/QUESTION-112.md) (judging a retained state's sufficiency
+when the family of future decisions can change) and [QUESTION-tmp4emv9](../questions.d/QUESTION-tmp4emv9.md)
 (whether a memory can be held to keeping what it can infer, and what it
 must keep besides for its conclusions to stay revisable); on query
-efficiency, CLAIM-571 (reaching a target can cost more than holding it),
-CLAIM-475 (specifying is resource-bounded realization), CLAIM-1157
-(bounded asking and answering need not compete) and QUESTION-110 (how to
+efficiency, [CLAIM-571](../claims.d/CLAIM-571.md) (reaching a target can cost more than holding it),
+[CLAIM-475](../claims.d/CLAIM-475.md) (specifying is resource-bounded realization), [CLAIM-1157](../claims.d/CLAIM-1157.md)
+(bounded asking and answering need not compete) and [QUESTION-110](../questions.d/QUESTION-110.md) (how to
 define the cost of recovering a distinction from a representation); and
-on budgets of correction, CLAIM-tmp6fddv (exact threshold inference
+on budgets of correction, [CLAIM-tmp6fddv](../claims.d/CLAIM-tmp6fddv.md) (exact threshold inference
 under at most r named deletions needs the r+1 largest observations: a
 hierarchy of correction budgets).

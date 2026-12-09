@@ -44,11 +44,11 @@ summary: >-
   space while central learning-unlearning can need memory linear in the
   dataset, calls this prior art for the exchange's threshold
   construction, and says the paper does not cite Hopkins et al. (2021).
-  It bears directly on correction-safe condensation (CLAIM-1427), on the
-  least an inquiry must retain (QUESTION-105), on the correction-budget
-  hierarchy claim this filing adds (CLAIM-tmp6fddv) as possible prior
+  It bears directly on correction-safe condensation ([CLAIM-1427](../claims.d/CLAIM-1427.md)), on the
+  least an inquiry must retain ([QUESTION-105](../questions.d/QUESTION-105.md)), on the correction-budget
+  hierarchy claim this filing adds ([CLAIM-tmp6fddv](../claims.d/CLAIM-tmp6fddv.md)) as possible prior
   art, and on the lead on correction-relative compression
-  (LEAD-tmpj01op). What the source says of the work is unverified until
+  ([LEAD-tmpj01op](../leads.d/LEAD-tmpj01op.md)). What the source says of the work is unverified until
   read.
 ---
 
@@ -65,8 +65,8 @@ Yeshwanth Cherapanamjeri, Sumegha Garg, Nived Rajaraman, Ayush Sekhari and Abhis
 Deferred: registered from A10 of the exchange "Paper Neighborhood Overview"
 and not read, pending the owner's choice of which to read; unread, it
 grounds nothing. It bears directly on correction-safe condensation
-(CLAIM-1427), on the least an inquiry must retain (QUESTION-105), on the
-correction-budget hierarchy claim this filing adds (CLAIM-tmp6fddv) as
+([CLAIM-1427](../claims.d/CLAIM-1427.md)), on the least an inquiry must retain ([QUESTION-105](../questions.d/QUESTION-105.md)), on the
+correction-budget hierarchy claim this filing adds ([CLAIM-tmp6fddv](../claims.d/CLAIM-tmp6fddv.md)) as
 possible prior art, and on the lead on correction-relative compression
-(LEAD-tmpj01op). The summary gives what A10 says of the work, unverified
+([LEAD-tmpj01op](../leads.d/LEAD-tmpj01op.md)). The summary gives what A10 says of the work, unverified
 until read.

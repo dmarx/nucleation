@@ -46,8 +46,8 @@ summary: >-
   from exploration over environments and learning opportunities, arguing
   that open-ended learning needs the scope of exploration widened beyond
   a fixed task; A10 ties it to the record's endogenous inquiry
-  frontiers. It bears on the inquiry frontier (TERM-092) and on learning
-  that changes what can later be learned (QUESTION-495). What the source
+  frontiers. It bears on the inquiry frontier ([TERM-092](../terms.d/TERM-092.md)) and on learning
+  that changes what can later be learned ([QUESTION-495](../questions.d/QUESTION-495.md)). What the source
   says of the work is unverified until read.
 ---
 
@@ -63,6 +63,6 @@ Minqi Jiang, Tim Rocktäschel and Edward Grefenstette (2023), Royal Society Open
 
 Deferred: registered from A10 of the exchange "Paper Neighborhood Overview"
 and not read, pending the owner's choice of which to read; unread, it
-grounds nothing. It bears on the inquiry frontier (TERM-092) and on learning
-that changes what can later be learned (QUESTION-495). The summary gives
+grounds nothing. It bears on the inquiry frontier ([TERM-092](../terms.d/TERM-092.md)) and on learning
+that changes what can later be learned ([QUESTION-495](../questions.d/QUESTION-495.md)). The summary gives
 what A10 says of the work, unverified until read.

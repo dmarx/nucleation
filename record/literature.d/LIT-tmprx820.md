@@ -38,10 +38,10 @@ summary: >-
   log(1/(epsilon delta))) queries but not of general multivariate ones:
   a positive and a separation result, citing Hopkins et al. (2021).
   Unverified until read. It bears on the record's argument on
-  resource-boundedness: on query efficiency, CLAIM-571 (reaching a
-  target can cost more than holding it), CLAIM-475 (specifying is
-  resource-bounded realization), CLAIM-1157 (bounded asking and
-  answering need not compete) and QUESTION-110 (how to define the cost
+  resource-boundedness: on query efficiency, [CLAIM-571](../claims.d/CLAIM-571.md) (reaching a
+  target can cost more than holding it), [CLAIM-475](../claims.d/CLAIM-475.md) (specifying is
+  resource-bounded realization), [CLAIM-1157](../claims.d/CLAIM-1157.md) (bounded asking and
+  answering need not compete) and [QUESTION-110](../questions.d/QUESTION-110.md) (how to define the cost
   of recovering a distinction from a representation).
 ---
 
@@ -63,7 +63,7 @@ polynomial threshold functions in O~(d^3 log(1/(epsilon delta))) queries
 but not of general multivariate ones: a positive and a separation
 result, citing Hopkins et al. (2021); unverified until read. It bears on
 the record's argument on resource-boundedness: on query efficiency,
-CLAIM-571 (reaching a target can cost more than holding it), CLAIM-475
-(specifying is resource-bounded realization), CLAIM-1157 (bounded asking
-and answering need not compete) and QUESTION-110 (how to define the cost
+[CLAIM-571](../claims.d/CLAIM-571.md) (reaching a target can cost more than holding it), [CLAIM-475](../claims.d/CLAIM-475.md)
+(specifying is resource-bounded realization), [CLAIM-1157](../claims.d/CLAIM-1157.md) (bounded asking
+and answering need not compete) and [QUESTION-110](../questions.d/QUESTION-110.md) (how to define the cost
 of recovering a distinction from a representation).

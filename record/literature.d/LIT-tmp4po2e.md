@@ -34,9 +34,9 @@ summary: >-
   Yuxin Chen and Andreas Krause (2013), ICML 2013, PMLR 28. Named in the
   exchange "Paper Neighborhood Overview" (ChatGPT, 2026-12-09), A10,
   line 3101: as one of three papers extending the neighborhood of
-  Adaptive Submodularity (LIT-3466), toward parallel inquiry. It bears
-  on the query side of a query-target game (QUESTION-524) and on bounded
-  asking (CLAIM-1157). What the source says of the work is unverified
+  Adaptive Submodularity ([LIT-3466](LIT-3466.md)), toward parallel inquiry. It bears
+  on the query side of a query-target game ([QUESTION-524](../questions.d/QUESTION-524.md)) and on bounded
+  asking ([CLAIM-1157](../claims.d/CLAIM-1157.md)). What the source says of the work is unverified
   until read.
 ---
 
@@ -53,5 +53,5 @@ Yuxin Chen and Andreas Krause (2013), ICML 2013, PMLR 28.
 Deferred: registered from A10 of the exchange "Paper Neighborhood Overview"
 and not read, pending the owner's choice of which to read; unread, it
 grounds nothing. It bears on the query side of a query-target game
-(QUESTION-524) and on bounded asking (CLAIM-1157). The summary gives what
+([QUESTION-524](../questions.d/QUESTION-524.md)) and on bounded asking ([CLAIM-1157](../claims.d/CLAIM-1157.md)). The summary gives what
 A10 says of the work, unverified until read.

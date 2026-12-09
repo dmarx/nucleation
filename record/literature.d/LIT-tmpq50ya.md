@@ -41,9 +41,9 @@ summary: >-
   O(m log(m/gamma)) seed queries; it cites both Hopkins et al. (2021)
   and the margin-based clustering paper. Unverified until read. It bears
   on the record's argument on resource-boundedness: on query efficiency,
-  CLAIM-571 (reaching a target can cost more than holding it), CLAIM-475
-  (specifying is resource-bounded realization), CLAIM-1157 (bounded
-  asking and answering need not compete) and QUESTION-110 (how to define
+  [CLAIM-571](../claims.d/CLAIM-571.md) (reaching a target can cost more than holding it), [CLAIM-475](../claims.d/CLAIM-475.md)
+  (specifying is resource-bounded realization), [CLAIM-1157](../claims.d/CLAIM-1157.md) (bounded
+  asking and answering need not compete) and [QUESTION-110](../questions.d/QUESTION-110.md) (how to define
   the cost of recovering a distinction from a representation).
 ---
 
@@ -66,7 +66,7 @@ classifiers are learned in polynomial time with O(m^2 log n) label and
 O(m log(m/gamma)) seed queries; it cites both Hopkins et al. (2021) and
 the margin-based clustering paper; unverified until read. It bears on
 the record's argument on resource-boundedness: on query efficiency,
-CLAIM-571 (reaching a target can cost more than holding it), CLAIM-475
-(specifying is resource-bounded realization), CLAIM-1157 (bounded asking
-and answering need not compete) and QUESTION-110 (how to define the cost
+[CLAIM-571](../claims.d/CLAIM-571.md) (reaching a target can cost more than holding it), [CLAIM-475](../claims.d/CLAIM-475.md)
+(specifying is resource-bounded realization), [CLAIM-1157](../claims.d/CLAIM-1157.md) (bounded asking
+and answering need not compete) and [QUESTION-110](../questions.d/QUESTION-110.md) (how to define the cost
 of recovering a distinction from a representation).

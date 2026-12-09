@@ -42,9 +42,9 @@ summary: >-
   "Paper Neighborhood Overview" (ChatGPT, 2026-12-09), A10, line
   2744-2754: as giving minimax upper and lower bounds on the
   computational cost of unlearning, on when modifying a trained system
-  beats rebuilding it; A10 names CLAIM-571, CLAIM-761 and CLAIM-1639. It
+  beats rebuilding it; A10 names [CLAIM-571](../claims.d/CLAIM-571.md), [CLAIM-761](../claims.d/CLAIM-761.md) and [CLAIM-1639](../claims.d/CLAIM-1639.md). It
   bears on the claim that reaching can cost more than holding
-  (CLAIM-571), on stored work (CLAIM-761), and on the economics of
+  ([CLAIM-571](../claims.d/CLAIM-571.md)), on stored work ([CLAIM-761](../claims.d/CLAIM-761.md)), and on the economics of
   revising a stabilized structure against rebuilding it. What the source
   says of the work is unverified until read.
 ---
@@ -62,6 +62,6 @@ Martin Van Waerebeke, Marco Lorenzi, Giovanni Neglia and Kevin Scaman (2025), IC
 Deferred: registered from A10 of the exchange "Paper Neighborhood Overview"
 and not read, pending the owner's choice of which to read; unread, it
 grounds nothing. It bears on the claim that reaching can cost more than
-holding (CLAIM-571), on stored work (CLAIM-761), and on the economics of
+holding ([CLAIM-571](../claims.d/CLAIM-571.md)), on stored work ([CLAIM-761](../claims.d/CLAIM-761.md)), and on the economics of
 revising a stabilized structure against rebuilding it. The summary gives
 what A10 says of the work, unverified until read.

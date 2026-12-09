@@ -35,7 +35,7 @@ summary: >-
   of the Annual Meeting of the Cognitive Science Society 41. Named in
   the exchange "Paper Neighborhood Overview" (ChatGPT, 2026-12-09), A10,
   line 3119: for how question formulation changes with the goals of
-  inquiry. It bears on the inquiry frontier (TERM-092). What the source
+  inquiry. It bears on the inquiry frontier ([TERM-092](../terms.d/TERM-092.md)). What the source
   says of the work is unverified until read.
 ---
 
@@ -51,5 +51,5 @@ Anselm Rothe, Brenden M. Lake and Todd M. Gureckis (2019), Proceedings of the An
 
 Deferred: registered from A10 of the exchange "Paper Neighborhood Overview"
 and not read, pending the owner's choice of which to read; unread, it
-grounds nothing. It bears on the inquiry frontier (TERM-092). The summary
+grounds nothing. It bears on the inquiry frontier ([TERM-092](../terms.d/TERM-092.md)). The summary
 gives what A10 says of the work, unverified until read.

@@ -32,8 +32,8 @@ summary: >-
   Steve Hanneke (2024), COLT 2024, PMLR 247. Named in the exchange
   "Paper Neighborhood Overview" (ChatGPT, 2026-12-09), A10, line 2914,
   3235: for relations among combinatorial dimensions of disagreement;
-  A10 ranks it fourth for reading, anchored to QUESTION-110. It bears on
-  the cost of recovering a distinction (QUESTION-110), with eluder
+  A10 ranks it fourth for reading, anchored to [QUESTION-110](../questions.d/QUESTION-110.md). It bears on
+  the cost of recovering a distinction ([QUESTION-110](../questions.d/QUESTION-110.md)), with eluder
   dimension for acquiring distinctions and star numbers for the
   structure of alternatives. What the source says of the work is
   unverified until read.
@@ -52,6 +52,6 @@ Steve Hanneke (2024), COLT 2024, PMLR 247.
 Deferred: registered from A10 of the exchange "Paper Neighborhood Overview"
 and not read, pending the owner's choice of which to read; unread, it
 grounds nothing. It bears on the cost of recovering a distinction
-(QUESTION-110), with eluder dimension for acquiring distinctions and star
+([QUESTION-110](../questions.d/QUESTION-110.md)), with eluder dimension for acquiring distinctions and star
 numbers for the structure of alternatives. The summary gives what A10 says
 of the work, unverified until read.

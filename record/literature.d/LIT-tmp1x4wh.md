@@ -40,12 +40,12 @@ summary: >-
   Alessandro B. Palmarini, Christopher G. Lucas and N. Siddharth (2024),
   ICML 2024, PMLR 235; arXiv 2306.07856. Named in the exchange "Paper
   Neighborhood Overview" (ChatGPT, 2026-12-09), A10, line 3154-3166,
-  3237: as extending DreamCoder (LIT-3619) by extracting reusable
+  3237: as extending DreamCoder ([LIT-3619](LIT-3619.md)) by extracting reusable
   symbolic components from knowledge already in a neural search policy,
   distinguishing reduction of search breadth by amortized knowledge from
-  reduction of search depth by abstractions; A10 names CLAIM-761 and
-  CLAIM-1639 and ranks it ninth for reading. It bears on stored work
-  (CLAIM-761), a mechanism by which implicit competence is reorganized
+  reduction of search depth by abstractions; A10 names [CLAIM-761](../claims.d/CLAIM-761.md) and
+  [CLAIM-1639](../claims.d/CLAIM-1639.md) and ranks it ninth for reading. It bears on stored work
+  ([CLAIM-761](../claims.d/CLAIM-761.md)), a mechanism by which implicit competence is reorganized
   into reusable structure. What the source says of the work is
   unverified until read.
 ---
@@ -62,6 +62,6 @@ Alessandro B. Palmarini, Christopher G. Lucas and N. Siddharth (2024), ICML 2024
 
 Deferred: registered from A10 of the exchange "Paper Neighborhood Overview"
 and not read, pending the owner's choice of which to read; unread, it
-grounds nothing. It bears on stored work (CLAIM-761), a mechanism by which
+grounds nothing. It bears on stored work ([CLAIM-761](../claims.d/CLAIM-761.md)), a mechanism by which
 implicit competence is reorganized into reusable structure. The summary
 gives what A10 says of the work, unverified until read.

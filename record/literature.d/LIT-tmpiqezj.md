@@ -39,11 +39,11 @@ summary: >-
   that Hopkins et al. (2021) assume correct answers, so combining the
   two is a natural direction. Unverified until read. It bears on the
   record's argument on resource-boundedness: on query efficiency,
-  CLAIM-571 (reaching a target can cost more than holding it), CLAIM-475
-  (specifying is resource-bounded realization), CLAIM-1157 (bounded
-  asking and answering need not compete) and QUESTION-110 (how to define
+  [CLAIM-571](../claims.d/CLAIM-571.md) (reaching a target can cost more than holding it), [CLAIM-475](../claims.d/CLAIM-475.md)
+  (specifying is resource-bounded realization), [CLAIM-1157](../claims.d/CLAIM-1157.md) (bounded
+  asking and answering need not compete) and [QUESTION-110](../questions.d/QUESTION-110.md) (how to define
   the cost of recovering a distinction from a representation); and on
-  budgets of correction, CLAIM-tmp6fddv (exact threshold inference under
+  budgets of correction, [CLAIM-tmp6fddv](../claims.d/CLAIM-tmp6fddv.md) (exact threshold inference under
   at most r named deletions needs the r+1 largest observations: a
   hierarchy of correction budgets).
 ---
@@ -65,10 +65,10 @@ studies reliable active learning with comparisons under Massart and
 generalized Tsybakov noise; A2 notes that Hopkins et al. (2021) assume
 correct answers, so combining the two is a natural direction; unverified
 until read. It bears on the record's argument on resource-boundedness:
-on query efficiency, CLAIM-571 (reaching a target can cost more than
-holding it), CLAIM-475 (specifying is resource-bounded realization),
-CLAIM-1157 (bounded asking and answering need not compete) and
-QUESTION-110 (how to define the cost of recovering a distinction from a
-representation); and on budgets of correction, CLAIM-tmp6fddv (exact
+on query efficiency, [CLAIM-571](../claims.d/CLAIM-571.md) (reaching a target can cost more than
+holding it), [CLAIM-475](../claims.d/CLAIM-475.md) (specifying is resource-bounded realization),
+[CLAIM-1157](../claims.d/CLAIM-1157.md) (bounded asking and answering need not compete) and
+[QUESTION-110](../questions.d/QUESTION-110.md) (how to define the cost of recovering a distinction from a
+representation); and on budgets of correction, [CLAIM-tmp6fddv](../claims.d/CLAIM-tmp6fddv.md) (exact
 threshold inference under at most r named deletions needs the r+1
 largest observations: a hierarchy of correction budgets).

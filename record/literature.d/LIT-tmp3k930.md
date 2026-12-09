@@ -32,8 +32,8 @@ summary: >-
   Lior Friedman and Ron Meir (2026), ICLR 2026. Named in the exchange
   "Paper Neighborhood Overview" (ChatGPT, 2026-12-09), A10, line 2965:
   for general upper bounds concerning learning plasticity. It bears on
-  overconsolidation (CLAIM-758) and on optimal learning when learning
-  changes what can later be learned (QUESTION-495). What the source says
+  overconsolidation ([CLAIM-758](../claims.d/CLAIM-758.md)) and on optimal learning when learning
+  changes what can later be learned ([QUESTION-495](../questions.d/QUESTION-495.md)). What the source says
   of the work is unverified until read.
 ---
 
@@ -49,6 +49,6 @@ Lior Friedman and Ron Meir (2026), ICLR 2026.
 
 Deferred: registered from A10 of the exchange "Paper Neighborhood Overview"
 and not read, pending the owner's choice of which to read; unread, it
-grounds nothing. It bears on overconsolidation (CLAIM-758) and on optimal
-learning when learning changes what can later be learned (QUESTION-495). The
+grounds nothing. It bears on overconsolidation ([CLAIM-758](../claims.d/CLAIM-758.md)) and on optimal
+learning when learning changes what can later be learned ([QUESTION-495](../questions.d/QUESTION-495.md)). The
 summary gives what A10 says of the work, unverified until read.

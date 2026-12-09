@@ -40,9 +40,9 @@ summary: >-
   oppositely: a foundation for learning from counterexamples and
   counterfactual feedback. Unverified until read. It bears on the
   record's argument on resource-boundedness: on query efficiency,
-  CLAIM-571 (reaching a target can cost more than holding it), CLAIM-475
-  (specifying is resource-bounded realization), CLAIM-1157 (bounded
-  asking and answering need not compete) and QUESTION-110 (how to define
+  [CLAIM-571](../claims.d/CLAIM-571.md) (reaching a target can cost more than holding it), [CLAIM-475](../claims.d/CLAIM-475.md)
+  (specifying is resource-bounded realization), [CLAIM-1157](../claims.d/CLAIM-1157.md) (bounded
+  asking and answering need not compete) and [QUESTION-110](../questions.d/QUESTION-110.md) (how to define
   the cost of recovering a distinction from a representation).
 ---
 
@@ -63,7 +63,7 @@ formal models in which the learner is given contrasting examples,
 differing slightly but labelled oppositely: a foundation for learning
 from counterexamples and counterfactual feedback; unverified until read.
 It bears on the record's argument on resource-boundedness: on query
-efficiency, CLAIM-571 (reaching a target can cost more than holding it),
-CLAIM-475 (specifying is resource-bounded realization), CLAIM-1157
-(bounded asking and answering need not compete) and QUESTION-110 (how to
+efficiency, [CLAIM-571](../claims.d/CLAIM-571.md) (reaching a target can cost more than holding it),
+[CLAIM-475](../claims.d/CLAIM-475.md) (specifying is resource-bounded realization), [CLAIM-1157](../claims.d/CLAIM-1157.md)
+(bounded asking and answering need not compete) and [QUESTION-110](../questions.d/QUESTION-110.md) (how to
 define the cost of recovering a distinction from a representation).

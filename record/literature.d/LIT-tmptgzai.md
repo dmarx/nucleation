@@ -39,9 +39,9 @@ summary: >-
   example of Hopkins et al. (2021), where the annotator names the
   feature behind a negative label. Unverified until read. It bears on
   the record's argument on resource-boundedness: on query efficiency,
-  CLAIM-571 (reaching a target can cost more than holding it), CLAIM-475
-  (specifying is resource-bounded realization), CLAIM-1157 (bounded
-  asking and answering need not compete) and QUESTION-110 (how to define
+  [CLAIM-571](../claims.d/CLAIM-571.md) (reaching a target can cost more than holding it), [CLAIM-475](../claims.d/CLAIM-475.md)
+  (specifying is resource-bounded realization), [CLAIM-1157](../claims.d/CLAIM-1157.md) (bounded
+  asking and answering need not compete) and [QUESTION-110](../questions.d/QUESTION-110.md) (how to define
   the cost of recovering a distinction from a representation).
 ---
 
@@ -62,8 +62,8 @@ teacher explains which features distinguish examples instead of only
 supplying labels, close to the rectangle example of Hopkins et al.
 (2021), where the annotator names the feature behind a negative label;
 unverified until read. It bears on the record's argument on
-resource-boundedness: on query efficiency, CLAIM-571 (reaching a target
-can cost more than holding it), CLAIM-475 (specifying is
-resource-bounded realization), CLAIM-1157 (bounded asking and answering
-need not compete) and QUESTION-110 (how to define the cost of recovering
+resource-boundedness: on query efficiency, [CLAIM-571](../claims.d/CLAIM-571.md) (reaching a target
+can cost more than holding it), [CLAIM-475](../claims.d/CLAIM-475.md) (specifying is
+resource-bounded realization), [CLAIM-1157](../claims.d/CLAIM-1157.md) (bounded asking and answering
+need not compete) and [QUESTION-110](../questions.d/QUESTION-110.md) (how to define the cost of recovering
 a distinction from a representation).

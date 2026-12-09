@@ -35,8 +35,8 @@ summary: >-
   STOC 2022; arXiv 2204.09837. Named in the exchange "Paper Neighborhood
   Overview" (ChatGPT, 2026-12-09), A10, line 2962: as quantifying the
   trade-off between retaining alternatives and regret. It bears on the
-  cost of holding alternatives (QUESTION-105) and on reaching against
-  holding (CLAIM-571). What the source says of the work is unverified
+  cost of holding alternatives ([QUESTION-105](../questions.d/QUESTION-105.md)) and on reaching against
+  holding ([CLAIM-571](../claims.d/CLAIM-571.md)). What the source says of the work is unverified
   until read.
 ---
 
@@ -52,6 +52,6 @@ Vaidehi Srinivas, David P. Woodruff, Ziyu Xu and Samson Zhou (2022), STOC 2022; 
 
 Deferred: registered from A10 of the exchange "Paper Neighborhood Overview"
 and not read, pending the owner's choice of which to read; unread, it
-grounds nothing. It bears on the cost of holding alternatives (QUESTION-105)
-and on reaching against holding (CLAIM-571). The summary gives what A10 says
+grounds nothing. It bears on the cost of holding alternatives ([QUESTION-105](../questions.d/QUESTION-105.md))
+and on reaching against holding ([CLAIM-571](../claims.d/CLAIM-571.md)). The summary gives what A10 says
 of the work, unverified until read.

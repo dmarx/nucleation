@@ -37,18 +37,18 @@ summary: >-
   examples can be deduced from queries on others, and finite inference
   dimension gives exponentially better query complexity. Unverified
   until read. It bears on the record's argument on resource-boundedness:
-  on bounded memory, CLAIM-1427 (a condensation is correction-safe only
-  if no correction separates what it merges), CLAIM-761 (stabilized
-  constraints as stored work), QUESTION-105 (the least an evolving
+  on bounded memory, [CLAIM-1427](../claims.d/CLAIM-1427.md) (a condensation is correction-safe only
+  if no correction separates what it merges), [CLAIM-761](../claims.d/CLAIM-761.md) (stabilized
+  constraints as stored work), [QUESTION-105](../questions.d/QUESTION-105.md) (the least an evolving
   inquiry must retain to support a stated family of future revisions),
-  QUESTION-112 (judging a retained state's sufficiency when the family
-  of future decisions can change) and QUESTION-tmp4emv9 (whether a
+  [QUESTION-112](../questions.d/QUESTION-112.md) (judging a retained state's sufficiency when the family
+  of future decisions can change) and [QUESTION-tmp4emv9](../questions.d/QUESTION-tmp4emv9.md) (whether a
   memory can be held to keeping what it can infer, and what it must keep
   besides for its conclusions to stay revisable); and on query
-  efficiency, CLAIM-571 (reaching a target can cost more than holding
-  it), CLAIM-475 (specifying is resource-bounded realization),
-  CLAIM-1157 (bounded asking and answering need not compete) and
-  QUESTION-110 (how to define the cost of recovering a distinction from
+  efficiency, [CLAIM-571](../claims.d/CLAIM-571.md) (reaching a target can cost more than holding
+  it), [CLAIM-475](../claims.d/CLAIM-475.md) (specifying is resource-bounded realization),
+  [CLAIM-1157](../claims.d/CLAIM-1157.md) (bounded asking and answering need not compete) and
+  [QUESTION-110](../questions.d/QUESTION-110.md) (how to define the cost of recovering a distinction from
   a representation).
 ---
 
@@ -69,15 +69,15 @@ closest predecessor of Hopkins et al. (2021): it introduces inference
 dimension, under which the labels of some examples can be deduced from
 queries on others, and finite inference dimension gives exponentially
 better query complexity; unverified until read. It bears on the record's
-argument on resource-boundedness: on bounded memory, CLAIM-1427 (a
+argument on resource-boundedness: on bounded memory, [CLAIM-1427](../claims.d/CLAIM-1427.md) (a
 condensation is correction-safe only if no correction separates what it
-merges), CLAIM-761 (stabilized constraints as stored work), QUESTION-105
+merges), [CLAIM-761](../claims.d/CLAIM-761.md) (stabilized constraints as stored work), [QUESTION-105](../questions.d/QUESTION-105.md)
 (the least an evolving inquiry must retain to support a stated family of
-future revisions), QUESTION-112 (judging a retained state's sufficiency
-when the family of future decisions can change) and QUESTION-tmp4emv9
+future revisions), [QUESTION-112](../questions.d/QUESTION-112.md) (judging a retained state's sufficiency
+when the family of future decisions can change) and [QUESTION-tmp4emv9](../questions.d/QUESTION-tmp4emv9.md)
 (whether a memory can be held to keeping what it can infer, and what it
 must keep besides for its conclusions to stay revisable); and on query
-efficiency, CLAIM-571 (reaching a target can cost more than holding it),
-CLAIM-475 (specifying is resource-bounded realization), CLAIM-1157
-(bounded asking and answering need not compete) and QUESTION-110 (how to
+efficiency, [CLAIM-571](../claims.d/CLAIM-571.md) (reaching a target can cost more than holding it),
+[CLAIM-475](../claims.d/CLAIM-475.md) (specifying is resource-bounded realization), [CLAIM-1157](../claims.d/CLAIM-1157.md)
+(bounded asking and answering need not compete) and [QUESTION-110](../questions.d/QUESTION-110.md) (how to
 define the cost of recovering a distinction from a representation).

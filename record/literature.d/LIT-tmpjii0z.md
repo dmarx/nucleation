@@ -39,8 +39,8 @@ summary: >-
   in the exchange "Paper Neighborhood Overview" (ChatGPT, 2026-12-09),
   A10, line 2843: as bounding the additional cost of querying revised
   historical states, under "provenance and revision". It bears on what
-  supporting revision of history costs (QUESTION-105) and on reaching
-  against holding (CLAIM-571). What the source says of the work is
+  supporting revision of history costs ([QUESTION-105](../questions.d/QUESTION-105.md)) and on reaching
+  against holding ([CLAIM-571](../claims.d/CLAIM-571.md)). What the source says of the work is
   unverified until read.
 ---
 
@@ -57,5 +57,5 @@ Lijie Chen, Erik D. Demaine, Yuzhou Gu, Virginia Vassilevska Williams, Yinzhan X
 Deferred: registered from A10 of the exchange "Paper Neighborhood Overview"
 and not read, pending the owner's choice of which to read; unread, it
 grounds nothing. It bears on what supporting revision of history costs
-(QUESTION-105) and on reaching against holding (CLAIM-571). The summary
+([QUESTION-105](../questions.d/QUESTION-105.md)) and on reaching against holding ([CLAIM-571](../claims.d/CLAIM-571.md)). The summary
 gives what A10 says of the work, unverified until read.

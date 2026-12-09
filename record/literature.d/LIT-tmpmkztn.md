@@ -39,8 +39,8 @@ summary: >-
   Overview" (ChatGPT, 2026-12-09), A10, line 3087: for sequential
   information gathering that accounts for future acquisitions. It bears
   on the cost of recovering a distinction against observing it
-  (QUESTION-110) and on the query side of a query-target game
-  (QUESTION-524). What the source says of the work is unverified until
+  ([QUESTION-110](../questions.d/QUESTION-110.md)) and on the query side of a query-target game
+  ([QUESTION-524](../questions.d/QUESTION-524.md)). What the source says of the work is unverified until
   read.
 ---
 
@@ -57,6 +57,6 @@ Michael Valancius, Max Lennon and Junier B. Oliva (2024), ICML 2024, PMLR 235; a
 Deferred: registered from A10 of the exchange "Paper Neighborhood Overview"
 and not read, pending the owner's choice of which to read; unread, it
 grounds nothing. It bears on the cost of recovering a distinction against
-observing it (QUESTION-110) and on the query side of a query-target game
-(QUESTION-524). The summary gives what A10 says of the work, unverified
+observing it ([QUESTION-110](../questions.d/QUESTION-110.md)) and on the query side of a query-target game
+([QUESTION-524](../questions.d/QUESTION-524.md)). The summary gives what A10 says of the work, unverified
 until read.

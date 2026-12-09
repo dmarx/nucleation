@@ -44,7 +44,7 @@ summary: >-
   inputs depend on earlier outputs; A10 ties the
   fixed/responsive-environment distinction to the record's query-target
   game. It bears on the query-target game when the environment responds
-  (QUESTION-524) and on the lead on dynamic streaming (LEAD-tmpczttv).
+  ([QUESTION-524](../questions.d/QUESTION-524.md)) and on the lead on dynamic streaming ([LEAD-tmpczttv](../leads.d/LEAD-tmpczttv.md)).
   What the source says of the work is unverified until read.
 ---
 
@@ -61,6 +61,6 @@ Omri Ben-Eliezer, Rajesh Jayaram, David P. Woodruff and Eylon Yogev (2020), PODS
 Deferred: registered from A10 of the exchange "Paper Neighborhood Overview"
 and not read, pending the owner's choice of which to read; unread, it
 grounds nothing. It bears on the query-target game when the environment
-responds (QUESTION-524) and on the lead on dynamic streaming
-(LEAD-tmpczttv). The summary gives what A10 says of the work, unverified
+responds ([QUESTION-524](../questions.d/QUESTION-524.md)) and on the lead on dynamic streaming
+([LEAD-tmpczttv](../leads.d/LEAD-tmpczttv.md)). The summary gives what A10 says of the work, unverified
 until read.

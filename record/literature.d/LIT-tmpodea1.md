@@ -35,9 +35,9 @@ summary: >-
   between insertion-only and unrestricted insertion-deletion streams,
   whose memory needs vary with a quantitative measure of how much is
   deleted. It bears on the correction-budget hierarchy claim this filing
-  adds (CLAIM-tmp6fddv), a hierarchy of the same shape between
+  adds ([CLAIM-tmp6fddv](../claims.d/CLAIM-tmp6fddv.md)), a hierarchy of the same shape between
   insertion-only and unbounded deletion, and on the lead on dynamic
-  streaming (LEAD-tmpczttv). What the source says of the work is
+  streaming ([LEAD-tmpczttv](../leads.d/LEAD-tmpczttv.md)). What the source says of the work is
   unverified until read.
 ---
 
@@ -54,7 +54,7 @@ Rajesh Jayaram and David P. Woodruff (2018), PODS 2018; arXiv 1803.08777.
 Deferred: registered from A10 of the exchange "Paper Neighborhood Overview"
 and not read, pending the owner's choice of which to read; unread, it
 grounds nothing. It bears on the correction-budget hierarchy claim this
-filing adds (CLAIM-tmp6fddv), a hierarchy of the same shape between
+filing adds ([CLAIM-tmp6fddv](../claims.d/CLAIM-tmp6fddv.md)), a hierarchy of the same shape between
 insertion-only and unbounded deletion, and on the lead on dynamic streaming
-(LEAD-tmpczttv). The summary gives what A10 says of the work, unverified
+([LEAD-tmpczttv](../leads.d/LEAD-tmpczttv.md)). The summary gives what A10 says of the work, unverified
 until read.
