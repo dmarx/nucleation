@@ -76,24 +76,24 @@ families. Readings are filed as THEORY with their notes.
 The works A10 named are now registered, all Deferred and unread. Read
 them in this order:
 
-1. Cherapanamjeri et al., LIT-4028 (arXiv 2506.13048). Read it first: it
-   decides whether CLAIM-1978's count is already known, which the owner's
+1. Cherapanamjeri et al., [LIT-4028](../literature.d/LIT-4028.md) (arXiv 2506.13048). Read it first: it
+   decides whether [CLAIM-1978](../claims.d/CLAIM-1978.md)'s count is already known, which the owner's
    choice on that claim waits on.
-2. Ghazi et al., LIT-3894.
-3. "Data Streams with Bounded Deletions", LIT-4070, and "Streaming Maximal
-   Matching with Bounded Deletions", LIT-3978.
-4. Mirzasoleiman, Karbasi and Krause, LIT-4069, and "Coresets Remembered
-   and Items Forgotten", LIT-4006.
+2. Ghazi et al., [LIT-3894](../literature.d/LIT-3894.md).
+3. "Data Streams with Bounded Deletions", [LIT-4070](../literature.d/LIT-4070.md), and "Streaming Maximal
+   Matching with Bounded Deletions", [LIT-3978](../literature.d/LIT-3978.md).
+4. Mirzasoleiman, Karbasi and Krause, [LIT-4069](../literature.d/LIT-4069.md), and "Coresets Remembered
+   and Items Forgotten", [LIT-4006](../literature.d/LIT-4006.md).
 
-Read these only if the first four leave CLAIM-1978's count or
-QUESTION-105's bounds open: LIT-4002 (deletion-robust submodular
-maximization over matroids), LIT-4157 (mergeable summaries), and the
-adversarially robust streaming papers LIT-4044, LIT-4159, LIT-4004 and
-LIT-3876. Demaine, Iacono and Langerman (LIT-3969) is read under
-LEAD-tmpmnalw, which plans the retroactive data structures.
+Read these only if the first four leave [CLAIM-1978](../claims.d/CLAIM-1978.md)'s count or
+[QUESTION-105](../questions.d/QUESTION-105.md)'s bounds open: [LIT-4002](../literature.d/LIT-4002.md) (deletion-robust submodular
+maximization over matroids), [LIT-4157](../literature.d/LIT-4157.md) (mergeable summaries), and the
+adversarially robust streaming papers [LIT-4044](../literature.d/LIT-4044.md), [LIT-4159](../literature.d/LIT-4159.md), [LIT-4004](../literature.d/LIT-4004.md) and
+[LIT-3876](../literature.d/LIT-3876.md). Demaine, Iacono and Langerman ([LIT-3969](../literature.d/LIT-3969.md)) is read under
+[LEAD-tmpmnalw](LEAD-tmpmnalw.md), which plans the retroactive data structures.
 
-Priority 12 puts this lead just after the Hopkins lead (LEAD-tmp1d2jf,
+Priority 12 puts this lead just after the Hopkins lead ([LEAD-tmp1d2jf](LEAD-tmp1d2jf.md),
 priority 10) among the reading leads for this exchange. Urgency is high
-because CLAIM-1978's standing waits on step 1. The plan and the ranking
+because [CLAIM-1978](../claims.d/CLAIM-1978.md)'s standing waits on step 1. The plan and the ranking
 are the assistant's (Claude, in this session), at the owner's "file LEADs
 to prioritize readings of the recently added literature".

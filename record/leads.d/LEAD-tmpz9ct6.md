@@ -33,8 +33,8 @@ summary: >-
   through its host, and Dawkins (1982, 1990) on the extended phenotype of
   manipulating parasites. All four are registered Deferred and unread. The
   curation left Fulda's distinction unfiled for want of relata. Ranked
-  after the empirical lead on the same fungus, LEAD-tmp6u1dh, because these
-  readings settle what QUESTION-455 means by a goal rather than what
+  after the empirical lead on the same fungus, [LEAD-tmp6u1dh](LEAD-tmp6u1dh.md), because these
+  readings settle what [QUESTION-455](../questions.d/QUESTION-455.md) means by a goal rather than what
   happens in the ant, and two of them wait on copies. The plan is the
   assistant's (Claude, in this session).
 ---
@@ -48,51 +48,51 @@ summary: >-
 
 ## The plan
 
-QUESTION-455 asks whether a manipulating parasite sets the ends its
-host's machinery pursues, "and in what sense of goal". CLAIM-660 answers
-half of it: selected adaptations, not represented goals. CLAIM-661 holds
+[QUESTION-455](../questions.d/QUESTION-455.md) asks whether a manipulating parasite sets the ends its
+host's machinery pursues, "and in what sense of goal". [CLAIM-660](../claims.d/CLAIM-660.md) answers
+half of it: selected adaptations, not represented goals. [CLAIM-661](../claims.d/CLAIM-661.md) holds
 that where an influence came from, what governs its efficacy and whose
 interests it serves are three questions. Read in this order:
 
-1. Fulda (2023), LIT-4124, Evolution & Development. Open: the publisher's
+1. Fulda (2023), [LIT-4124](../literature.d/LIT-4124.md), Evolution & Development. Open: the publisher's
    PDF (CC BY-NC-ND). A reports a distinction between causal independence
    and agential autonomy: a parasite causally dependent yet agentially
    autonomous, a host that keeps its metabolism while its actions stop
    serving it. Say what Fulda's criterion of agential autonomy is and
-   whether it separates CLAIM-661's three questions or merges two of them.
+   whether it separates [CLAIM-661](../claims.d/CLAIM-661.md)'s three questions or merges two of them.
    Say whether the distinction has a criterion and an observation that
    tells its sides apart. If it has both, it can be filed as a
    DISTINCTION between two TERMs.
-2. Parise, Tibbett and Pickles (2025), LIT-4068, Topics in Cognitive
+2. Parise, Tibbett and Pickles (2025), [LIT-4068](../literature.d/LIT-4068.md), Topics in Cognitive
    Science. Open: the publisher's PDF (CC BY) and an accepted version at
    CentAUR. A reports a hypothesis that a non-neural organism extends its
    cognition through its host's nervous system, separating control of
    movement from incorporation of sensory capacities. Say whether the
-   argument rests on coupling alone, which THEORY-582 holds is not enough,
+   argument rests on coupling alone, which [THEORY-582](../theory.d/THEORY-582.md) holds is not enough,
    or names a further premise about what makes a process cognitive.
-3. Dawkins (1990), LIT-3956, Parasitology. No open copy known. Look for
+3. Dawkins (1990), [LIT-3956](../literature.d/LIT-3956.md), Parasitology. No open copy known. Look for
    the "paradox of the organism": the host's phenotype as an outcome
    shaped by parasite genes as well as its own. Say whether Dawkins states
-   manipulation as the parasite's selected adaptation, as CLAIM-660 does,
+   manipulation as the parasite's selected adaptation, as [CLAIM-660](../claims.d/CLAIM-660.md) does,
    and whether he anywhere speaks of the parasite's goals as more than a
    figure of speech.
-4. Dawkins (1982), LIT-3959. No open copy known. Only its chapters on
+4. Dawkins (1982), [LIT-3959](../literature.d/LIT-3959.md). No open copy known. Only its chapters on
    host phenotypes of parasite genes and on action at a distance, and only
    if the 1990 paper leaves the argument unclear.
 
 ## Outcomes
 
-- Fulda's distinction holds with a criterion: QUESTION-455 gets its sense
-  of goal (agential, not causal), and CLAIM-661 gets a source for keeping
+- Fulda's distinction holds with a criterion: [QUESTION-455](../questions.d/QUESTION-455.md) gets its sense
+  of goal (agential, not causal), and [CLAIM-661](../claims.d/CLAIM-661.md) gets a source for keeping
   efficacy apart from whose interests are served. If Fulda's criterion
-  makes origin decide autonomy, that is one of CLAIM-661's defeaters.
+  makes origin decide autonomy, that is one of [CLAIM-661](../claims.d/CLAIM-661.md)'s defeaters.
 - Parise names a premise beyond coupling: a reading to set against
-  THEORY-582, filed as such. Parise argues from coupling alone: the
-  reading falls to THEORY-582, and a note says so.
+  [THEORY-582](../theory.d/THEORY-582.md), filed as such. Parise argues from coupling alone: the
+  reading falls to [THEORY-582](../theory.d/THEORY-582.md), and a note says so.
 - In Parise's account the host's capacities are extended but turned to
-  the fungus's ends: a biological instance of CLAIM-1962, and of the
-  third and fourth degrees of CASE-485.
+  the fungus's ends: a biological instance of [CLAIM-1962](../claims.d/CLAIM-1962.md), and of the
+  third and fourth degrees of [CASE-485](../cases.d/CASE-485.md).
 - Dawkins states manipulation as parasite adaptation without represented
-  goals: support for both halves of CLAIM-660 from its main source. A
+  goals: support for both halves of [CLAIM-660](../claims.d/CLAIM-660.md) from its main source. A
   passage that gives parasites represented goals would bear on the second
   half's defeater.

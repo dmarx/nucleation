@@ -38,10 +38,10 @@ summary: >-
 
 ## The plan
 
-CASE-496 reports, from A, that people held in Mississippi's per-diem
+[CASE-496](../cases.d/CASE-496.md) reports, from A, that people held in Mississippi's per-diem
 private prisons served about 90 more days than comparable people in
 public prisons, with more disciplinary violations bearing on early
-release. ARG-316 reads the case as evidence for CLAIM-1334's first
+release. [ARG-316](../arguments.d/ARG-316.md) reads the case as evidence for [CLAIM-1334](../claims.d/CLAIM-1334.md)'s first
 safeguard (keep the authority to define success apart from the authority
 to pursue it), but only if the operator's own staff write the conduct
 record. A never says so; the filing marked that step as the assistant's,
@@ -49,7 +49,7 @@ record. A never says so; the filing marked that step as the assistant's,
 
 Read in this order:
 
-1. Mukherjee (2021), LIT-3972. Copy: the SSRN submitted version, doi
+1. Mukherjee (2021), [LIT-3972](../literature.d/LIT-3972.md). Copy: the SSRN submitted version, doi
    10.2139/ssrn.2523238. Look for: (a) who writes and who adjudicates
    conduct violations in Mississippi's private facilities, and whether
    the state reviews them; (b) whether the paper attributes the extra
@@ -57,10 +57,10 @@ Read in this order:
    parole hearings), or leaves the route open; (c) the 90 days, the
    4.8% and "about half the savings", checked against the paper; (d) how
    the paper says it extends Hart, Shleifer and Vishny (A2's claim). Say,
-   on reading, whether CASE-496's statement stands as written, and file a
+   on reading, whether [CASE-496](../cases.d/CASE-496.md)'s statement stands as written, and file a
    reading for the work.
 2. U.S. Department of Justice, Office of the Inspector General (2016),
-   LIT-4107. Copy: the OIG's own page links the report's PDF; OpenAlex
+   [LIT-4107](../literature.d/LIT-4107.md). Copy: the OIG's own page links the report's PDF; OpenAlex
    has no record of it. Look for: whether the higher rates of
    "disciplinary findings" in contract prisons are findings written by
    contractor staff or by the Bureau, and what the report says about the
@@ -71,15 +71,15 @@ Read in this order:
 ## Outcomes
 
 - Operator staff write and adjudicate the violations, with no
-  independent review: ARG-316's pending step holds, CASE-496 stands, and
-  the case supports CLAIM-1334 and gives CLAIM-1692 a measured instance
+  independent review: [ARG-316](../arguments.d/ARG-316.md)'s pending step holds, [CASE-496](../cases.d/CASE-496.md) stands, and
+  the case supports [CLAIM-1334](../claims.d/CLAIM-1334.md) and gives [CLAIM-1692](../claims.d/CLAIM-1692.md) a measured instance
   (a provider whose billed quantity grows with conduct it records).
-  QUESTION-617 gains a concrete design target: move the conduct record
+  [QUESTION-617](../questions.d/QUESTION-617.md) gains a concrete design target: move the conduct record
   out of the payee's hands.
 - The state writes or reviews the record, or the extra days come by a
-  route the operator does not record: ARG-316 is defeated as stated and
-  CASE-496's last clause is withdrawn; the case then bears on
-  CLAIM-1692 only through occupancy, not through the evidence.
+  route the operator does not record: [ARG-316](../arguments.d/ARG-316.md) is defeated as stated and
+  [CASE-496](../cases.d/CASE-496.md)'s last clause is withdrawn; the case then bears on
+  [CLAIM-1692](../claims.d/CLAIM-1692.md) only through occupancy, not through the evidence.
 - The Inspector General finds contractor-written discipline records the
   Bureau did not check: the step generalizes beyond one state, which
-  strengthens the case for CLAIM-1334.
+  strengthens the case for [CLAIM-1334](../claims.d/CLAIM-1334.md).

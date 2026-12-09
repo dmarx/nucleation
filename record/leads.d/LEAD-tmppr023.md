@@ -41,37 +41,37 @@ summary: >-
 
 ## The plan
 
-QUESTION-617 asks whether a provider paid per unit of a coercive service
+[QUESTION-617](../questions.d/QUESTION-617.md) asks whether a provider paid per unit of a coercive service
 can be aligned with reducing the need for it; its gloss says the
 difficulty comes from per-unit payment and coercion together, not from
-ownership. CLAIM-1974 says recursive misalignment needs no private
-ownership. CLAIM-1692 gives the mark of the misalignment. The works below
+ownership. [CLAIM-1974](../claims.d/CLAIM-1974.md) says recursive misalignment needs no private
+ownership. [CLAIM-1692](../claims.d/CLAIM-1692.md) gives the mark of the misalignment. The works below
 separate ownership, profit and payment.
 
 Read in this order:
 
-1. Bayer and Pozen (2005), LIT-4094. Copy: the 2003 working paper, at
+1. Bayer and Pozen (2005), [LIT-4094](../literature.d/LIT-4094.md). Copy: the 2003 working paper, at
    AgEcon Search, Columbia's scholarship repository, SSRN and DukeSpace.
    Look for: whether for-profit facilities do worse than nonprofit ones
    paid the same way, which isolates profit from ownership by a private
    party, and how the facilities were paid.
-2. Burkhardt (2019), LIT-3929. Copy: SocArXiv, doi 10.31235/osf.io/dfex5.
+2. Burkhardt (2019), [LIT-3929](../literature.d/LIT-3929.md). Copy: SocArXiv, doi 10.31235/osf.io/dfex5.
    Look for: the evidence that public bodies, guard unions among them,
    hold interests in sustaining incarceration, and how those interests
    are tied to budgets or staffing (a per-unit tie in public form).
-3. Dippel and Poyker (2023), LIT-4015. Copy: the NBER working paper
+3. Dippel and Poyker (2023), [LIT-4015](../literature.d/LIT-4015.md). Copy: the NBER working paper
    w25715. Look for: the route by which a private opening could lengthen
    sentences (judges do not pay the operator; the curation left this
    mechanism as a question to file once read), and whether public
    openings, which A says had no effect, were paid differently.
-4. Galinato and Rohla (2020), LIT-4135. No open copy known; read it if a
+4. Galinato and Rohla (2020), [LIT-4135](../literature.d/LIT-4135.md). No open copy known; read it if a
    copy can be had. Look for: whether the effect of private capacity on
    incarceration rates differs by contract terms (occupancy guarantees,
    per-diem rates).
-5. Swanson and Katzenstein (2021), LIT-3952. No open copy known; read it
+5. Swanson and Katzenstein (2021), [LIT-3952](../literature.d/LIT-3952.md). No open copy known; read it
    if a copy can be had. Look for: whether the payers of commercial
    services in public prisons can go elsewhere or set terms, the step
-   CASE-495 marks as the assistant's, and whether the public prison
+   [CASE-495](../cases.d/CASE-495.md) marks as the assistant's, and whether the public prison
    shares in the revenue.
 
 File a reading for each work read.
@@ -82,10 +82,10 @@ File a reading for each work read.
   ones, or public bodies with a per-unit tie (guard unions, revenue-
   sharing prisons) share the interest: support for a claim that the
   incentive attaches to payment, which would be filed then, and for
-  CLAIM-1974's clause that ownership is not needed.
+  [CLAIM-1974](../claims.d/CLAIM-1974.md)'s clause that ownership is not needed.
 - For-profit providers diverge from nonprofit ones paid the same way:
   profit adds something payment does not, a qualification to that claim
-  and to QUESTION-617's gloss.
+  and to [QUESTION-617](../questions.d/QUESTION-617.md)'s gloss.
 - A mechanism from capacity to sentencing that runs through no payment
   (for example, judges responding to available beds) would make the
-  sentencing evidence a capacity effect, not CLAIM-1692's mark.
+  sentencing evidence a capacity effect, not [CLAIM-1692](../claims.d/CLAIM-1692.md)'s mark.

@@ -33,9 +33,9 @@ summary: >-
   an animal (A21), and Palmer (1997, 2010) on obligations from a
   dependence that was produced (A19; A25 ranks the 1997 paper fourth). All
   five are registered Deferred and unread. Ranked seventh: the readings
-  set four grounds of obligation side by side, which QUESTION-532 and
-  QUESTION-538 ask between. The record holds one of those grounds already,
-  Goodin's vulnerability (THEORY-2406), unread. The plan is the
+  set four grounds of obligation side by side, which [QUESTION-532](../questions.d/QUESTION-532.md) and
+  [QUESTION-538](../questions.d/QUESTION-538.md) ask between. The record holds one of those grounds already,
+  Goodin's vulnerability ([THEORY-2406](../theory.d/THEORY-2406.md)), unread. The plan is the
   assistant's (Claude, in this session).
 ---
 
@@ -48,30 +48,30 @@ summary: >-
 ## The plan
 
 A brood parasite creates a dependent and leaves its care to a host
-(CASE-480). A domesticated animal depends on a keeper because breeding
-produced the dependence (CLAIM-670). The record asks whether control over
+([CASE-480](../cases.d/CASE-480.md)). A domesticated animal depends on a keeper because breeding
+produced the dependence ([CLAIM-670](../claims.d/CLAIM-670.md)). The record asks whether control over
 another's essential conditions grounds obligations beyond what the other's
-vulnerability grounds (QUESTION-532), and when reliance makes conduct owed
-(QUESTION-538). CLAIM-671 holds that imposed vulnerability strengthens a
+vulnerability grounds ([QUESTION-532](../questions.d/QUESTION-532.md)), and when reliance makes conduct owed
+([QUESTION-538](../questions.d/QUESTION-538.md)). [CLAIM-671](../claims.d/CLAIM-671.md) holds that imposed vulnerability strengthens a
 responsible agent's responsibilities under an independent principle.
-CLAIM-703 holds that manipulation can create a genuine obligation. The
+[CLAIM-703](../claims.d/CLAIM-703.md) holds that manipulation can create a genuine obligation. The
 works give four grounds. Read in this order:
 
-1. Porter (2014), LIT-4046, Journal of Social Philosophy. Open: the
+1. Porter (2014), [LIT-4046](../literature.d/LIT-4046.md), Journal of Social Philosophy. Open: the
    publisher's copy (CC BY) and PubMed Central. A causal account: those
    responsible for creating offspring owe their care. Say whether it puts
    the duty on the creator alone, or leaves one with whoever is left to
    meet the need.
-2. Brake (2010), LIT-4104. No open copy known. A voluntarist account:
+2. Brake (2010), [LIT-4104](../literature.d/LIT-4104.md). No open copy known. A voluntarist account:
    parental obligations come from voluntarily taking up the role. The host
    never took it up. Say whether Brake leaves room for a duty that is not
    parental, such as a duty of rescue.
-3. Burgess-Jackson (1998), LIT-4161, The Journal of Ethics. No open copy
+3. Burgess-Jackson (1998), [LIT-4161](../literature.d/LIT-4161.md), The Journal of Ethics. No open copy
    known. Taking responsibility for an animal creates special positive
    obligations. A voluntarist ground for the keeper, set against Goodin's
-   vulnerability (THEORY-2406).
-4. Palmer (1997), LIT-3975, Environmental Values; then Palmer (2010),
-   LIT-4149, the chapters on domesticated against wild animals. No open
+   vulnerability ([THEORY-2406](../theory.d/THEORY-2406.md)).
+4. Palmer (1997), [LIT-3975](../literature.d/LIT-3975.md), Environmental Values; then Palmer (2010),
+   [LIT-4149](../literature.d/LIT-4149.md), the chapters on domesticated against wild animals. No open
    copy known. Look for what grounds the obligation to an animal whose
    dependence humans produced: having produced it, the animal's
    vulnerability, or a contract. Say how a contract can be framed with a
@@ -80,16 +80,16 @@ works give four grounds. Read in this order:
 ## Outcomes
 
 - Palmer grounds the obligation in having produced the dependence, not in
-  vulnerability alone: a reading for QUESTION-532's "beyond", and for the
-  principle CLAIM-671 needs. If her ground reduces to vulnerability,
-  THEORY-2406 holds it, and CLAIM-671 stands as stated.
+  vulnerability alone: a reading for [QUESTION-532](../questions.d/QUESTION-532.md)'s "beyond", and for the
+  principle [CLAIM-671](../claims.d/CLAIM-671.md) needs. If her ground reduces to vulnerability,
+  [THEORY-2406](../theory.d/THEORY-2406.md) holds it, and [CLAIM-671](../claims.d/CLAIM-671.md) stands as stated.
 - Porter's account leaves the host owing nothing as a parent: the host's
-  obligation in CLAIM-703's brood case must then come from a general duty
-  of rescue. A dated note on CLAIM-703 says which ground it uses.
+  obligation in [CLAIM-703](../claims.d/CLAIM-703.md)'s brood case must then come from a general duty
+  of rescue. A dated note on [CLAIM-703](../claims.d/CLAIM-703.md) says which ground it uses.
 - A voluntarist account on which only taking up a role binds, with no
   general duty to the needy, would leave the host no genuine obligation.
-  That is CLAIM-703's defeater in that case, filed as an objection if a
+  That is [CLAIM-703](../claims.d/CLAIM-703.md)'s defeater in that case, filed as an objection if a
   work argues it.
 - Burgess-Jackson against Goodin: a split between voluntarist and
-  vulnerability grounds for QUESTION-538, to be filed as a DISTINCTION if
+  vulnerability grounds for [QUESTION-538](../questions.d/QUESTION-538.md), to be filed as a DISTINCTION if
   some case separates them.

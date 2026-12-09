@@ -31,8 +31,8 @@ summary: >-
   however benevolent the owner, Cochrane (2014) for whether liberty is
   intrinsically or only instrumentally valuable to animals, and Porcher
   (2017) for husbandry as shared work. All five are registered Deferred and
-  unread. The record holds two alternative readings, CLAIM-911 and
-  CLAIM-913, which split on whether sole say over a person is less
+  unread. The record holds two alternative readings, [CLAIM-911](../claims.d/CLAIM-911.md) and
+  [CLAIM-913](../claims.d/CLAIM-913.md), which split on whether sole say over a person is less
   legitimate when its use is fixed and known. These works argue the same
   split for animals. Ranked fifth: the readings do not decide the
   alternatives, which concern persons, but test whether the status reason
@@ -49,31 +49,31 @@ summary: >-
 
 ## The plan
 
-CASE-336's variants hold fixed and known what the holder of a power will
-do, and give the subjects no share in reviewing or revising it. CLAIM-911
+[CASE-336](../cases.d/CASE-336.md)'s variants hold fixed and known what the holder of a power will
+do, and give the subjects no share in reviewing or revising it. [CLAIM-911](../claims.d/CLAIM-911.md)
 says such an arrangement is still less legitimate, for a personal reason
-of status. CLAIM-913 says it is not, and that the sense of a defect is a
-residue of protective reasons that no longer apply. TERM-124 counts
+of status. [CLAIM-913](../claims.d/CLAIM-913.md) says it is not, and that the sense of a defect is a
+residue of protective reasons that no longer apply. [TERM-124](../terms.d/TERM-124.md) counts
 domination as a capacity, used or not. Read in this order:
 
-1. Francione (2021), LIT-4024, "Is the Domestication of Animals Morally
+1. Francione (2021), [LIT-4024](../literature.d/LIT-4024.md), "Is the Domestication of Animals Morally
    Justifiable?". Open on the author's site. Read for the shape of the
    argument.
-2. Francione (1995), LIT-4065. No open copy known. A reports that the
+2. Francione (1995), [LIT-4065](../literature.d/LIT-4065.md). No open copy known. A reports that the
    injustice lies in the animal's status as property, so that benevolent
    ownership remains domination. Say whether the argument is from status
    (the owner's legal power is wrong whatever its use) or protective
    (under property law the owner's interests win every conflict). The
-   first is CLAIM-911's kind of reason; the second is the residue
-   CLAIM-913 discounts.
-3. Francione (2008), LIT-4158. Only if the 1995 book leaves that question
+   first is [CLAIM-911](../claims.d/CLAIM-911.md)'s kind of reason; the second is the residue
+   [CLAIM-913](../claims.d/CLAIM-913.md) discounts.
+3. Francione (2008), [LIT-4158](../literature.d/LIT-4158.md). Only if the 1995 book leaves that question
    open.
-4. Cochrane (2014), LIT-4133. No open copy known. A reports four readings
+4. Cochrane (2014), [LIT-4133](../literature.d/LIT-4133.md). No open copy known. A reports four readings
    of domestication, judged by whether liberty is intrinsically or only
    instrumentally valuable to animals. Say which Cochrane holds and why.
    An animal whose keeper's use of power is fixed to its good loses
    nothing on the instrumental view.
-5. Porcher (2017), LIT-3890. No open copy known. The counter-reading:
+5. Porcher (2017), [LIT-3890](../literature.d/LIT-3890.md). No open copy known. The counter-reading:
    husbandry as shared work, to be transformed rather than ended. Say
    whether Porcher holds domination absent, or present and outweighed,
    and whether her shared work gives the animal any say over its terms.
@@ -81,16 +81,16 @@ domination as a capacity, used or not. Read in this order:
 ## Outcomes
 
 - Francione's argument proves to be from status, with no protective
-  premise: a reading for CLAIM-911's kind of reason, from outside the
-  courier case, filed as a note on CLAIM-911. It also matches TERM-124's
-  "used or not". If it is protective, it is a note on CLAIM-913 instead.
+  premise: a reading for [CLAIM-911](../claims.d/CLAIM-911.md)'s kind of reason, from outside the
+  courier case, filed as a note on [CLAIM-911](../claims.d/CLAIM-911.md). It also matches [TERM-124](../terms.d/TERM-124.md)'s
+  "used or not". If it is protective, it is a note on [CLAIM-913](../claims.d/CLAIM-913.md) instead.
 - Cochrane holds liberty only instrumental for animals: a reading on
-  which CLAIM-913's verdict holds for beings without a status interest.
-  The record then has to say whether CLAIM-911's reason needs a party able
+  which [CLAIM-913](../claims.d/CLAIM-913.md)'s verdict holds for beings without a status interest.
+  The record then has to say whether [CLAIM-911](../claims.d/CLAIM-911.md)'s reason needs a party able
   to hold a share of power. That question goes to the owner with the two
   alternatives.
 - The alternatives stay the owner's to choose. These readings give each a
   non-human case. They do not decide between them.
 - Porcher's relation produces the dependence it governs, and she holds it
-  just: a case against which to read CLAIM-670's claim that produced
+  just: a case against which to read [CLAIM-670](../claims.d/CLAIM-670.md)'s claim that produced
   dependence is exploitable.

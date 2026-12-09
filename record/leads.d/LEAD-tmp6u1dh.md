@@ -26,9 +26,9 @@ summary: >-
   as treating the zombie-ant's behaviour as an adaptive extended phenotype
   of the fungus. Both are registered Deferred and unread; both have open
   copies. Ranked first of this exchange's leads because the first is the
-  primary report behind CASE-244's "physically uninvaded" and may meet half
-  of THEORY-1716's promote_when, and the second bears on the first half of
-  CLAIM-660's defeater; neither needs a copy from the owner. The plan is
+  primary report behind [CASE-244](../cases.d/CASE-244.md)'s "physically uninvaded" and may meet half
+  of [THEORY-1716](../theory.d/THEORY-1716.md)'s promote_when, and the second bears on the first half of
+  [CLAIM-660](../claims.d/CLAIM-660.md)'s defeater; neither needs a copy from the owner. The plan is
   the assistant's (Claude, in this session).
 ---
 
@@ -40,18 +40,18 @@ summary: >-
 
 ## The plan
 
-THEORY-1716 holds van Roosmalen and de Bekker's review: Ophiocordyceps
+[THEORY-1716](../theory.d/THEORY-1716.md) holds van Roosmalen and de Bekker's review: Ophiocordyceps
 steers carpenter ants while leaving their nervous tissue intact. Its
 promote_when asks for two things: a functional experiment tying a named
 effector or clock disruption to summiting or biting, and one independent
 study confirming that nervous tissue stays intact during manipulation.
-CLAIM-660 holds that manipulating parasites show one organism's selected
+[CLAIM-660](../claims.d/CLAIM-660.md) holds that manipulating parasites show one organism's selected
 adaptations controlling another's behaviour through the host's own
 machinery. The first half of its defeater is that the behaviour is
 explained by nonspecific pathology, with no parasite adaptation that
 selectively alters behaviour to favour transmission. Read in this order:
 
-1. Fredericksen et al. (2017), LIT-3980, PNAS. Open: the publisher's
+1. Fredericksen et al. (2017), [LIT-3980](../literature.d/LIT-3980.md), PNAS. Open: the publisher's
    version (CC BY-NC-ND) and PubMed Central. Look for what tissue was
    imaged, at which stage of manipulation, and what "not invaded" rests
    on. The absence of fungal cells in the brain is not the same finding as
@@ -59,29 +59,29 @@ selectively alters behaviour to favour transmission. Read in this order:
    the 2024 review rests on this study. If it does, the study is the
    evidence reviewed, not the independent confirmation the promote_when
    asks for.
-2. Andersen et al. (2009), LIT-4031, The American Naturalist. Open: the
+2. Andersen et al. (2009), [LIT-4031](../literature.d/LIT-4031.md), The American Naturalist. Open: the
    published version in the University of Groningen's research database.
    Look for the test of adaptiveness: whether the fungus's growth or spore
    release is shown to depend on where and how the ant dies, by
    transplanting or by comparing sites. That is the fitness link
-   CLAIM-660's first half needs. A description of stereotyped behaviour
+   [CLAIM-660](../claims.d/CLAIM-660.md)'s first half needs. A description of stereotyped behaviour
    without it does not supply the link.
 
-File a NOTE and a THEORY for each once read, and a dated note on CASE-244
+File a NOTE and a THEORY for each once read, and a dated note on [CASE-244](../cases.d/CASE-244.md)
 saying what its "physically uninvaded" now rests on.
 
 ## Outcomes
 
 - Fredericksen shows nervous tissue undamaged, not only uninvaded, and is
-  independent of the review: the second half of THEORY-1716's promote_when
+  independent of the review: the second half of [THEORY-1716](../theory.d/THEORY-1716.md)'s promote_when
   is met. The effector half stays open, so the theory stays Proposed.
 - Fredericksen shows only that no hyphae were found in the brain:
-  CASE-244's wording is narrowed to that in a dated note, and THEORY-1716's
+  [CASE-244](../cases.d/CASE-244.md)'s wording is narrowed to that in a dated note, and [THEORY-1716](../theory.d/THEORY-1716.md)'s
   promote_when is unchanged.
 - Andersen ties the fungus's fitness to the manipulated death site:
-  support for the first half of CLAIM-660. Andersen finds the position
+  support for the first half of [CLAIM-660](../claims.d/CLAIM-660.md). Andersen finds the position
   explained without a fitness benefit to the fungus: a step toward that
   half's defeater, filed as such.
 - Neither paper speaks to whether the fungus represents goals, so neither
-  moves CLAIM-660's second half. In what sense the fungus sets the ant's
-  ends (QUESTION-455) is LEAD-tmpz9ct6's question.
+  moves [CLAIM-660](../claims.d/CLAIM-660.md)'s second half. In what sense the fungus sets the ant's
+  ends ([QUESTION-455](../questions.d/QUESTION-455.md)) is [LEAD-tmpz9ct6](LEAD-tmpz9ct6.md)'s question.
