@@ -85,5 +85,4 @@ for the owner. The lead's status and stage are the owner's to change.
 
 ## Note of 2026-12-09: done
 
-<!-- inactive-ok-block: ARG-236 — Proposed or new; the evidence the closing cites, and the decision on pre-registration -->
-Marked Done at the owner's word of 2026-12-09, in the closing of the leads whose own "What would count" the triage of that date found met: its criterion was met by derivation, construction or reading. Evidence: LIT-3154 read; CLAIM-1181, ARG-236 ("They do"). What remains: Chesson 1990 and 1994 need copies. Further work on it would be a new lead.
+Marked Done at the owner's word of 2026-12-09, in the closing of the leads whose own "What would count" the triage of that date found met: its criterion was met by derivation, construction or reading. Evidence: [LIT-3154](../literature.d/LIT-3154.md) read; [CLAIM-1181](../claims.d/CLAIM-1181.md), [ARG-236](../arguments.d/ARG-236.md) ("They do"). What remains: Chesson 1990 and 1994 need copies. Further work on it would be a new lead.

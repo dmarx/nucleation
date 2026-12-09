@@ -72,5 +72,4 @@ would say where real cases fall. Status and stage are left to the owner.
 
 ## Note of 2026-12-09: done
 
-<!-- inactive-ok-block: CASE-350 CLAIM-927 — Proposed or new; the evidence the closing cites, and the decision on pre-registration -->
-Marked Done at the owner's word of 2026-12-09, in the closing of the leads whose own "What would count" the triage of that date found met: its criterion was met by derivation, construction or reading. Evidence: CASE-350, CLAIM-927: verdicts on both, Phi_AR. What remains: Other measures (beyond the lead's "one measure"). Further work on it would be a new lead.
+Marked Done at the owner's word of 2026-12-09, in the closing of the leads whose own "What would count" the triage of that date found met: its criterion was met by derivation, construction or reading. Evidence: [CASE-350](../cases.d/CASE-350.md), [CLAIM-927](../claims.d/CLAIM-927.md): verdicts on both, Phi_AR. What remains: Other measures (beyond the lead's "one measure"). Further work on it would be a new lead.

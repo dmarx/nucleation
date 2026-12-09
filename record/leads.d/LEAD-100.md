@@ -73,5 +73,4 @@ of this date). The status and stage are unchanged.
 
 ## Note of 2026-12-09: done
 
-<!-- inactive-ok-block: CASE-361 CLAIM-944 TERM-150 — Proposed or new; the evidence the closing cites, and the decision on pre-registration -->
-Marked Done at the owner's word of 2026-12-09, in the closing of the leads whose own "What would count" the triage of that date found met: its criterion was met by derivation, construction or reading. Evidence: TERM-150, CLAIM-944 (six results), CASE-361. What remains: Second (empirical) route; deficiency version. Further work on it would be a new lead.
+Marked Done at the owner's word of 2026-12-09, in the closing of the leads whose own "What would count" the triage of that date found met: its criterion was met by derivation, construction or reading. Evidence: [TERM-150](../terms.d/TERM-150.md), [CLAIM-944](../claims.d/CLAIM-944.md) (six results), [CASE-361](../cases.d/CASE-361.md). What remains: Second (empirical) route; deficiency version. Further work on it would be a new lead.

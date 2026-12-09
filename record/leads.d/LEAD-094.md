@@ -129,5 +129,4 @@ status and stage of this lead are unchanged.
 
 ## Note of 2026-12-09: done
 
-<!-- inactive-ok-block: ARG-220 CLAIM-1058 CLAIM-1088 LIT-2254 LIT-2255 — Proposed or new; the evidence the closing cites, and the decision on pre-registration -->
-Marked Done at the owner's word of 2026-12-09, in the closing of the leads whose own "What would count" the triage of that date found met: its criterion was met by derivation, construction or reading. Evidence: Read; ARG-220 with CLAIM-1058 / CLAIM-1088 alternatives. What remains: Owner's choice; LIT-2254, LIT-2255 no lawful copy. Further work on it would be a new lead.
+Marked Done at the owner's word of 2026-12-09, in the closing of the leads whose own "What would count" the triage of that date found met: its criterion was met by derivation, construction or reading. Evidence: Read; [ARG-220](../arguments.d/ARG-220.md) with [CLAIM-1058](../claims.d/CLAIM-1058.md) / [CLAIM-1088](../claims.d/CLAIM-1088.md) alternatives. What remains: Owner's choice; [LIT-2254](../literature.d/LIT-2254.md), [LIT-2255](../literature.d/LIT-2255.md) no lawful copy. Further work on it would be a new lead.

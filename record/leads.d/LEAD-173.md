@@ -72,5 +72,4 @@ the owner's to change.
 
 ## Note of 2026-12-09: done
 
-<!-- inactive-ok-block: CLAIM-893 CLAIM-894 — Proposed or new; the evidence the closing cites, and the decision on pre-registration -->
-Marked Done at the owner's word of 2026-12-09, in the closing of the leads whose own "What would count" the triage of that date found met: its criterion was met by derivation, construction or reading. Evidence: CLAIM-893, CLAIM-894 for VAR(1), VAR(2). What remains: Approximate versions; wider classes. Further work on it would be a new lead.
+Marked Done at the owner's word of 2026-12-09, in the closing of the leads whose own "What would count" the triage of that date found met: its criterion was met by derivation, construction or reading. Evidence: [CLAIM-893](../claims.d/CLAIM-893.md), [CLAIM-894](../claims.d/CLAIM-894.md) for VAR(1), VAR(2). What remains: Approximate versions; wider classes. Further work on it would be a new lead.

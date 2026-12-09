@@ -73,4 +73,4 @@ Whether [CLAIM-404](../claims.d/CLAIM-404.md)'s warrant should move from interpr
 
 ## Note of 2026-12-09: done
 
-Marked Done at the owner's word of 2026-12-09, in the closing of the leads whose own "What would count" the triage of that date found met: its criterion was met by derivation, construction or reading. Evidence: CASE-401, CLAIM-1000: condition derived (demonstrated), 1,802/1,802 checks. What remains: Oscillatory-instability condition, capture basins; owner rules on CLAIM-404's warrant. Further work on it would be a new lead.
+Marked Done at the owner's word of 2026-12-09, in the closing of the leads whose own "What would count" the triage of that date found met: its criterion was met by derivation, construction or reading. Evidence: [CASE-401](../cases.d/CASE-401.md), [CLAIM-1000](../claims.d/CLAIM-1000.md): condition derived (demonstrated), 1,802/1,802 checks. What remains: Oscillatory-instability condition, capture basins; owner rules on [CLAIM-404](../claims.d/CLAIM-404.md)'s warrant. Further work on it would be a new lead.

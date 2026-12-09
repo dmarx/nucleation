@@ -98,5 +98,4 @@ The status and stage are the owner's.
 
 ## Note of 2026-12-09: done
 
-<!-- inactive-ok-block: CLAIM-956 CLAIM-958 — Proposed or new; the evidence the closing cites, and the decision on pre-registration -->
-Marked Done at the owner's word of 2026-12-09, in the closing of the leads whose own "What would count" the triage of that date found met: its criterion was met by derivation, construction or reading. Evidence: CASE-365, CLAIM-953, CLAIM-957. What remains: Owner's choice CLAIM-956 vs CLAIM-958; inherited teaching error. Further work on it would be a new lead.
+Marked Done at the owner's word of 2026-12-09, in the closing of the leads whose own "What would count" the triage of that date found met: its criterion was met by derivation, construction or reading. Evidence: [CASE-365](../cases.d/CASE-365.md), [CLAIM-953](../claims.d/CLAIM-953.md), [CLAIM-957](../claims.d/CLAIM-957.md). What remains: Owner's choice [CLAIM-956](../claims.d/CLAIM-956.md) vs [CLAIM-958](../claims.d/CLAIM-958.md); inherited teaching error. Further work on it would be a new lead.

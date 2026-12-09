@@ -59,4 +59,4 @@ Run by a delegated worker on branch claude/lead-075-staging-state. The model ([C
 
 ## Note of 2026-12-09: done
 
-Marked Done at the owner's word of 2026-12-09, in the closing of the leads whose own "What would count" the triage of that date found met: its criterion was met by derivation, construction or reading. Evidence: CASE-345, CLAIM-922: all four kinds occur. What remains: Other policies, several resources. Further work on it would be a new lead.
+Marked Done at the owner's word of 2026-12-09, in the closing of the leads whose own "What would count" the triage of that date found met: its criterion was met by derivation, construction or reading. Evidence: [CASE-345](../cases.d/CASE-345.md), [CLAIM-922](../claims.d/CLAIM-922.md): all four kinds occur. What remains: Other policies, several resources. Further work on it would be a new lead.

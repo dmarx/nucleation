@@ -191,5 +191,4 @@ on opposite sides.
 
 ## Note of 2026-12-09: done
 
-<!-- inactive-ok-block: CLAIM-tmp6xlma CLAIM-tmpu0paj — Proposed or new; the evidence the closing cites, and the decision on pre-registration -->
-Marked Done at the owner's word of 2026-12-09, in the closing of the leads whose own "What would count" the triage of that date found met: its criterion was met by derivation, construction or reading. Evidence: All five read; CLAIM-tmp6xlma / CLAIM-tmpu0paj alternatives. What remains: Owner's choice between the claims. Further work on it would be a new lead.
+Marked Done at the owner's word of 2026-12-09, in the closing of the leads whose own "What would count" the triage of that date found met: its criterion was met by derivation, construction or reading. Evidence: All five read; [CLAIM-tmp6xlma](../claims.d/CLAIM-tmp6xlma.md) / [CLAIM-tmpu0paj](../claims.d/CLAIM-tmpu0paj.md) alternatives. What remains: Owner's choice between the claims. Further work on it would be a new lead.

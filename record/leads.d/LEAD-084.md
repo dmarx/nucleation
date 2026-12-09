@@ -80,5 +80,4 @@ What remains:
 
 ## Note of 2026-12-09: done
 
-<!-- inactive-ok-block: CASE-349 CLAIM-925 — Proposed or new; the evidence the closing cites, and the decision on pre-registration -->
-Marked Done at the owner's word of 2026-12-09, in the closing of the leads whose own "What would count" the triage of that date found met: its criterion was met by derivation, construction or reading. Evidence: CLAIM-925 (demonstrated), CASE-349, VAR(1). What remains: Owner ruling on levels; Hankel-rank proof; wider classes. Further work on it would be a new lead.
+Marked Done at the owner's word of 2026-12-09, in the closing of the leads whose own "What would count" the triage of that date found met: its criterion was met by derivation, construction or reading. Evidence: [CLAIM-925](../claims.d/CLAIM-925.md) (demonstrated), [CASE-349](../cases.d/CASE-349.md), VAR(1). What remains: Owner ruling on levels; Hankel-rank proof; wider classes. Further work on it would be a new lead.

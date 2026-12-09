@@ -94,5 +94,5 @@ the owner supplies would let it be read.
 
 ## Note of 2026-12-09: done
 
-<!-- inactive-ok-block: ARG-217 CLAIM-987 CLAIM-988 CLAIM-989 LIT-1228 — Proposed or new; the evidence the closing cites, and the decision on pre-registration -->
-Marked Done at the owner's word of 2026-12-09, in the closing of the leads whose own "What would count" the triage of that date found met: its criterion was met by derivation, construction or reading. Evidence: ARG-217; CLAIM-987, CLAIM-988, CLAIM-989 alternatives. What remains: Massimi's book (LIT-1228) unfetched; owner's choice. Further work on it would be a new lead.
+<!-- inactive-ok-block: ARG-217 CLAIM-987 CLAIM-988 CLAIM-989 — Proposed or new; the evidence the closing cites, and the decision on pre-registration -->
+Marked Done at the owner's word of 2026-12-09, in the closing of the leads whose own "What would count" the triage of that date found met: its criterion was met by derivation, construction or reading. Evidence: [ARG-217](../arguments.d/ARG-217.md); [CLAIM-987](../claims.d/CLAIM-987.md), [CLAIM-988](../claims.d/CLAIM-988.md), [CLAIM-989](../claims.d/CLAIM-989.md) alternatives. What remains: Massimi's book ([LIT-1228](../literature.d/LIT-1228.md)) unfetched; owner's choice. Further work on it would be a new lead.

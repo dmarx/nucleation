@@ -90,4 +90,4 @@ The lead's status and stage are left for the owner.
 ## Note of 2026-12-09: done
 
 <!-- inactive-ok-block: CLAIM-964 — Proposed or new; the evidence the closing cites, and the decision on pre-registration -->
-Marked Done at the owner's word of 2026-12-09, in the closing of the leads whose own "What would count" the triage of that date found met: its criterion was met by derivation, construction or reading. Evidence: CLAIM-964, CASE-370: inequality derived and verified. What remains: Noise-robust version; Kunjwal-Spekkens unread. Further work on it would be a new lead.
+Marked Done at the owner's word of 2026-12-09, in the closing of the leads whose own "What would count" the triage of that date found met: its criterion was met by derivation, construction or reading. Evidence: [CLAIM-964](../claims.d/CLAIM-964.md), [CASE-370](../cases.d/CASE-370.md): inequality derived and verified. What remains: Noise-robust version; Kunjwal-Spekkens unread. Further work on it would be a new lead.

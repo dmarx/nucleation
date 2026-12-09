@@ -61,5 +61,4 @@ were not checked). Status and stage are the owner's to set.
 
 ## Note of 2026-12-09: done
 
-<!-- inactive-ok-block: CASE-340 CLAIM-914 — Proposed or new; the evidence the closing cites, and the decision on pre-registration -->
-Marked Done at the owner's word of 2026-12-09, in the closing of the leads whose own "What would count" the triage of that date found met: its criterion was met by derivation, construction or reading. Evidence: CASE-340, CLAIM-914: "only if" holds, "if" fails. What remains: Theorem 4 extension; erratum check. Further work on it would be a new lead.
+Marked Done at the owner's word of 2026-12-09, in the closing of the leads whose own "What would count" the triage of that date found met: its criterion was met by derivation, construction or reading. Evidence: [CASE-340](../cases.d/CASE-340.md), [CLAIM-914](../claims.d/CLAIM-914.md): "only if" holds, "if" fails. What remains: Theorem 4 extension; erratum check. Further work on it would be a new lead.

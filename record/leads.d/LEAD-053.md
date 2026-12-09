@@ -76,5 +76,4 @@ owner's.
 
 ## Note of 2026-12-09: done
 
-<!-- inactive-ok-block: CLAIM-915 CLAIM-917 — Proposed or new; the evidence the closing cites, and the decision on pre-registration -->
-Marked Done at the owner's word of 2026-12-09, in the closing of the leads whose own "What would count" the triage of that date found met: its criterion was met by derivation, construction or reading. Evidence: CLAIM-916 rule, CASE-342 test. What remains: Owner's boundary choice (CLAIM-915 vs CLAIM-917); a measured case. Further work on it would be a new lead.
+Marked Done at the owner's word of 2026-12-09, in the closing of the leads whose own "What would count" the triage of that date found met: its criterion was met by derivation, construction or reading. Evidence: [CLAIM-916](../claims.d/CLAIM-916.md) rule, [CASE-342](../cases.d/CASE-342.md) test. What remains: Owner's boundary choice ([CLAIM-915](../claims.d/CLAIM-915.md) vs [CLAIM-917](../claims.d/CLAIM-917.md)); a measured case. Further work on it would be a new lead.

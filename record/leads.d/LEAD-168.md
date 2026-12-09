@@ -72,5 +72,4 @@ stage changed.
 
 ## Note of 2026-12-09: done
 
-<!-- inactive-ok-block: CLAIM-978 CLAIM-979 — Proposed or new; the evidence the closing cites, and the decision on pre-registration -->
-Marked Done at the owner's word of 2026-12-09, in the closing of the leads whose own "What would count" the triage of that date found met: its criterion was met by derivation, construction or reading. Evidence: CASE-380, CLAIM-978, CLAIM-979. What remains: Owner's choice of reading; calibration. Further work on it would be a new lead.
+Marked Done at the owner's word of 2026-12-09, in the closing of the leads whose own "What would count" the triage of that date found met: its criterion was met by derivation, construction or reading. Evidence: [CASE-380](../cases.d/CASE-380.md), [CLAIM-978](../claims.d/CLAIM-978.md), [CLAIM-979](../claims.d/CLAIM-979.md). What remains: Owner's choice of reading; calibration. Further work on it would be a new lead.

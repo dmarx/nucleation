@@ -73,4 +73,4 @@ The status and stage are the owner's to change.
 ## Note of 2026-12-09: done
 
 <!-- inactive-ok-block: ARG-204 CLAIM-648 CLAIM-920 — Proposed or new; the evidence the closing cites, and the decision on pre-registration -->
-Marked Done at the owner's word of 2026-12-09, in the closing of the leads whose own "What would count" the triage of that date found met: its criterion was met by derivation, construction or reading. Evidence: ARG-204 (for CLAIM-650); CLAIM-920 objection to CLAIM-648. What remains: Neander 2017 and derived proper functions for artefacts unread. Further work on it would be a new lead.
+Marked Done at the owner's word of 2026-12-09, in the closing of the leads whose own "What would count" the triage of that date found met: its criterion was met by derivation, construction or reading. Evidence: [ARG-204](../arguments.d/ARG-204.md) (for [CLAIM-650](../claims.d/CLAIM-650.md)); [CLAIM-920](../claims.d/CLAIM-920.md) objection to [CLAIM-648](../claims.d/CLAIM-648.md). What remains: Neander 2017 and derived proper functions for artefacts unread. Further work on it would be a new lead.
