@@ -103,7 +103,8 @@ outcome statistic was seen.
     quantile population (noise-free count 156): locked count under noise
     in [141, 156] (90%–100%) in all 4 pilot seeds. Kink pilot: max over
     the window of |X(t) − X(0)| < 2 at h = 1, 0.5 and 0.25 in all 4
-    pilot seeds, X = −(h/2)Σφ (tau.py's estimator). D_max = the largest
+    pilot seeds, X = −(h/2)Σφ (tau.py's estimator), read every 0.5
+    time units (tau.py's sample interval). D_max = the largest
     grid value passing; levels D_max, D_max/4, D_max/16. One set of
     levels for the oscillator models, the negative control, the one-way
     drive and the diffusive block (from the cluster criterion), one for
@@ -117,9 +118,12 @@ outcome statistic was seen.
   CLAIM-tmplvfgm, CLAIM-tmpktvg0, CLAIM-157, CLAIM-154, CLAIM-167,
   CLAIM-904, CASE-334, ADR-tmpzir9r, LEAD-083, study.py and tau.py.
 
+- arms.py and test_arms.py written; 9 tests pass. Pace (one core): a
+  cluster item about 20 s (the 2000-group null dominates), kink items
+  under 5 s; the main run is about 30 CPU-minutes.
+
 ### Next
 
-- Write arms.py and test_arms.py; run tests; measure pace.
 - Pilot; fix levels in this file before the main run.
 - Main run, per item to arms_results.jsonl.
 - File the CASE, dated notes, changelog.
