@@ -47,6 +47,7 @@ summary: >-
   is the owner's call.
 ---
 <!-- inactive-ok-file: CLAIM-1790 — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- inactive-ok-file: TERM-tmpkm87d TERM-tmpno1ex — Proposed terms the dated note of 2026-12-09 links this claim to -->
 
 # CLAIM-1744: A narrowly governed institutional purpose that acquires developmental foresight about others can come to govern the formative relationships through which they develop without becoming susceptible to the claims those transformations occasion
 
@@ -96,3 +97,11 @@ the second clause of this claim. It is a further reason to mark the claim
 a member of `organizational-origins-of-misalignment` in `works`; the
 change is proposed and waits on the owner. The note is the assistant's
 (Claude, in this session), reporting A's (ChatGPT's) text.
+
+The institution in this claim holds delegated authority, so its case is in
+the scope of recursive misalignment (TERM-tmpkm87d), as the parasitism
+cases are not: A25 §XV's "effective optimization without corresponding
+answerability" is that term's lag, and the capacities this claim says the
+institution comes to shape are the fifth object of warrant conversion
+(TERM-tmpno1ex), "the capacities of those it affects". No relation is
+written; the link is noted for the owner.
