@@ -192,3 +192,10 @@ Reported, and deciding nothing:
 
 The claims' statuses afterwards are the owner's. So is whether [CLAIM-157](../claims.d/CLAIM-157.md) is
 superseded by [CLAIM-tmplvfgm](../claims.d/CLAIM-tmplvfgm.md) and [CLAIM-tmpktvg0](../claims.d/CLAIM-tmpktvg0.md).
+
+## Review
+
+Reviewed by the owner on 2026-12-09: "the three arms look fine, go ahead
+and supersede claim-157 and launch the new experiment". The main run may
+start. Under ADR-tmpzir9r, the executed study cites this design and
+reports every deviation from it.

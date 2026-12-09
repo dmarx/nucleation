@@ -1,6 +1,9 @@
 ---
 number: 157
-status: Proposed
+status: Superseded
+superseded_by:
+- CLAIM-tmplvfgm
+- CLAIM-tmpktvg0
 status_note: >-
   On 2026-10-29: Its `defeated_if` makes clearing the threshold
   necessary for one system, not only sufficient, and that half is
@@ -23,6 +26,15 @@ status_note: >-
   QUESTION-218 is still Open on whether such a mode is one system, and
   QUESTION-116 leaves to the owner whether CASE-347's lagged test
   answers it. The duration clause still has no window or tolerance.
+
+  On 2026-12-09: Superseded at the owner's word ("go ahead and supersede
+  claim-157"), by the owner's split of its biconditional into necessity
+  and sufficiency. CLAIM-tmpktvg0 denies that the block is sufficient,
+  since a passive criterion cannot certify interventional marks of unity.
+  CLAIM-tmplvfgm proposes relative separation on realized interaction, not
+  the absolute gap, as necessary. Neither carries the duration clause.
+  The claims that rest on this one (CLAIM-174, CLAIM-781, CLAIM-870,
+  CLAIM-1153) need another route.
 formerly:
 - CLAIM-tmp8tsw5
 title: 'A combined form is a gap-isolated block'
@@ -31,7 +43,7 @@ statement: >-
   dynamics are nearly decomposable with the form as a block whose gap beats
   the Occam factor, and it lasts as long as that block persists; the unit is
   the gap-isolated block, not any member
-version: 12
+version: 13
 history:
 - version: 2
   date: '2026-10-11'
@@ -94,6 +106,11 @@ history:
 - version: 12
   date: '2026-11-22'
   note: note
+- version: 13
+  date: '2026-12-09'
+  note: >-
+    Superseded by CLAIM-tmplvfgm and CLAIM-tmpktvg0, the owner's split
+    into necessity and sufficiency.
 role: thesis
 warrant: interpretive
 defeated_if: >-
