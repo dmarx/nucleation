@@ -28,6 +28,7 @@ advances:
 operationalized_in:
 - CASE-165
 - CASE-337
+- CASE-tmphll8a
 summary: >-
   The question states that recovery under the model's own prior is not
   enough. Named in [QUESTION-276](../questions.d/QUESTION-276.md). Filed by the backlog audit of 2026-11-19.
@@ -84,3 +85,15 @@ stage are the owner's.
 ## Note of 2026-11-22: the same test, proposed for a self
 
 In the exchange "Explain First Contact RL" (ChatGPT, shared 2026-11-22), A15 §8 proposed as "the decisive experiment" for a coupled-organization account of the self what this lead runs for an organization: "compare two systems whose ordinary behavior is matched, but whose internal organization differs", one with "several modules responding to a common external driver", the other with "overlapping dispositions that mutually regulate and maintain one another"; then "suppress one mode, interrupt its access to shared information, change a governance relation, or remove the external coordinating signal". It adds outcome measures this lead's held-out scoring could include: whether the two "differ in how they adapt, recover, or form new distinctions" ([CLAIM-532](../claims.d/CLAIM-532.md)'s maintained new distinction). It names the defeater: if the two "remain indistinguishable under appropriately rich intervention histories, then calling one organization a more integrated self adds no demonstrated explanatory value". [CLAIM-414](../claims.d/CLAIM-414.md) holds the finite construction in which matched ordinary trajectories hide such differences and a specified intervention exposes them. The claim this lead would test for the self is [CLAIM-1175](../claims.d/CLAIM-1175.md), whose defeater cites the same outcome. Filed as a note, not a new lead, since the design is this lead's. Status and stage unchanged.
+
+## Note of 2026-12-09: the design pre-registered
+
+<!-- inactive-ok-block: CASE-tmphll8a ADR-tmpzir9r — new; the pre-registration and the decision it applies -->
+The joint state-space arm run on this date (pull request
+dmarx/nucleation#1083, not yet merged) was fitted to worlds its own model
+generated, and no world held a perspective realized by its members. Its
+pre-registration for the next run, under [ADR-tmpzir9r](../decisions.d/ADR-tmpzir9r.md), is [CASE-tmphll8a](../cases.d/CASE-tmphll8a.md). It
+adds a realized-perspective world, generates every world by mechanisms none of
+the fitted models shares, and fixes the interventions that tell a realized
+perspective from a shared driver. The owner reviews it before the run. Status
+and stage unchanged.

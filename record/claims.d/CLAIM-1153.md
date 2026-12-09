@@ -37,7 +37,8 @@ summary: 'One of two answers to the owner''s question of 2026-11-23 ([QUESTION-5
   in this session); adopting it is the owner''s call.'
 ---
 
-<!-- inactive-ok-file: CLAIM-157 CLAIM-1074 — Proposed; the premise, the term and the alternative -->
+<!-- inactive-ok-file: CLAIM-1074 — Proposed; the premise, the term and the alternative -->
+<!-- inactive-ok-file: CLAIM-157 until 2027-03-09 — Superseded 2026-12-09 by the split into necessity and sufficiency; this claim needs another route -->
 
 # CLAIM-1153: Pseudo-self or ecosystem is regime-relative
 
@@ -71,3 +72,13 @@ shows no threshold when a shared standard is adopted at a fixed horizon.
 - Not that [CLAIM-1074](CLAIM-1074.md)'s variable is irrelevant: on this reading it is one
   of the things whose timescale decides at which horizon the whole becomes a
   block.
+
+## Note of 2026-12-09: premise superseded
+
+<!-- inactive-ok-block: CLAIM-tmplvfgm CLAIM-tmpktvg0 — new; the claims that superseded this one's premise -->
+[CLAIM-157](CLAIM-157.md), which this claim rests on, was superseded on 2026-12-09 by
+[CLAIM-tmplvfgm](CLAIM-tmplvfgm.md) (relative separation on realized interaction is necessary for
+a combined form) and [CLAIM-tmpktvg0](CLAIM-tmpktvg0.md) (a gap-isolated block is not
+sufficient). Which of them, if either, this claim can rest on instead is the
+owner's call. Until then it keeps its premise, acknowledged until
+2027-03-09.
