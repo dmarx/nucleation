@@ -52,7 +52,7 @@ summary: >-
 
 # THEORY-tmp56jtl: An approximately differentially private algorithm cannot output a predicate that overfits its sample, except with probability of order δ/ε up to a log factor
 
-Nissim and Stemmer (2015), LIT-3838, read in NOTE-tmpd9zw6.
+Nissim and Stemmer (2015), [LIT-3838](../literature.d/LIT-3838.md), read in [NOTE-tmpd9zw6](../notes.d/NOTE-tmpd9zw6.md).
 
 ## The account
 
@@ -71,14 +71,14 @@ confidence O(δ) is out of reach (Theorem 4.1).
 
 ## Evidence
 
-The proofs, checked step by step in NOTE-tmpd9zw6; the probability
+The proofs, checked step by step in [NOTE-tmpd9zw6](../notes.d/NOTE-tmpd9zw6.md); the probability
 budget of Lemma 3.5 checked numerically, with ℓ rounded up, over a grid
-of ε and δ (CASE-tmppc6z4).
+of ε and δ ([CASE-tmppc6z4](../cases.d/CASE-tmppc6z4.md)).
 
 ## Scope
 
 Predicates on i.i.d. data, as stated. The extension to functions into
-[0, 1], which Dwork and colleagues state, holds step by step (NOTE-tmpd9zw6)
+[0, 1], which Dwork and colleagues state, holds step by step ([NOTE-tmpd9zw6](../notes.d/NOTE-tmpd9zw6.md))
 but is not the authors' statement. The paper was withdrawn on arXiv and
-subsumed by LIT-tmpb4p9r, which states a successor with different
+subsumed by [LIT-tmpb4p9r](../literature.d/LIT-tmpb4p9r.md), which states a successor with different
 constants.

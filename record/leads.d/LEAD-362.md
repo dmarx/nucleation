@@ -64,17 +64,17 @@ are the owner's.
 
 Run on 2026-12-09 on branch claude/lead-362-transfer-theorem. The item
 the note of 2026-12-08 left, Nissim and Stemmer's approximate-privacy
-transfer, is read from arXiv:1504.05800v1 (NOTE-tmpd9zw6); LIT-3838 is
-Active, its account THEORY-tmp56jtl, and the withdrawn paper's merged
-successor is registered Deferred as LIT-tmpb4p9r. Verdict
-(CLAIM-tmp54sd0): the theorem holds as Thresholdout uses it. Theorem 8
+transfer, is read from arXiv:1504.05800v1 ([NOTE-tmpd9zw6](../notes.d/NOTE-tmpd9zw6.md)); [LIT-3838](../literature.d/LIT-3838.md) is
+Active, its account [THEORY-tmp56jtl](../theory.d/THEORY-tmp56jtl.md), and the withdrawn paper's merged
+successor is registered Deferred as [LIT-tmpb4p9r](../literature.d/LIT-tmpb4p9r.md). Verdict
+([CLAIM-tmp54sd0](../claims.d/CLAIM-tmp54sd0.md)): the theorem holds as Thresholdout uses it. Theorem 8
 of the NeurIPS paper has its constants; its proof was checked step by
 step and carries over from predicates to functions into [0, 1]; Lemma
 24's ε and δ give exactly τ and β. The one defect is Lemma 24's explicit
 n1: its side condition is unstated and its constant 80 short, which
 inside Theorem 25 matters only for budgets of 10⁵ or more, by at most
-8.5%; 87 covers it (CASE-tmppc6z4, scratch/studies/lead-362/transfer.py).
+8.5%; 87 covers it ([CASE-tmppc6z4](../cases.d/CASE-tmppc6z4.md), scratch/studies/lead-362/transfer.py).
 Remark 3.2 of the paper misprints its δ; Thresholdout does not use it.
 Left unchecked: the paper's many-query results (Lemma 3.6, Lemma 5.1,
 Corollary 5.2), which Thresholdout does not use. What remains of the
-lead: the promotions and QUESTION-196's status, the owner's.
+lead: the promotions and [QUESTION-196](../questions.d/QUESTION-196.md)'s status, the owner's.

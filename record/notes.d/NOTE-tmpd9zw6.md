@@ -41,11 +41,11 @@ A transfer theorem from approximate differential privacy to
 generalization, for an algorithm that outputs one predicate: privacy
 keeps the predicate's empirical mean on the sample close to its mean on
 the distribution, with high probability. It improves the confidence of
-Dwork and colleagues' STOC result (LIT-3528, Theorem 10 there) from a
+Dwork and colleagues' STOC result ([LIT-3528](../literature.d/LIT-3528.md), Theorem 10 there) from a
 δ-dependence of order δ^ε to δ/ε up to a log factor, holds for every
 (ε, δ)-private algorithm, and is shown tight up to log factors. The
 paper was withdrawn on arXiv in November 2015 as "merged with another
-manuscript and is now subsumed by arXiv:1511.02513" (LIT-tmpb4p9r).
+manuscript and is now subsumed by arXiv:1511.02513" ([LIT-tmpb4p9r](../literature.d/LIT-tmpb4p9r.md)).
 
 ## Key insight
 
@@ -71,7 +71,7 @@ expectation bound.
   and in the step that uses Claim 3.4 δ < ε/2; e^ε ≤ 1 + 2ε, which needs
   ε ≤ 1.25. Where any of these fails the theorem's bound is at least 1 or
   its accuracy 13ε at least 1, so it says nothing, and with ℓ = ⌈ε/δ⌉ the
-  proof's budget still closes (CASE-tmppc6z4).
+  proof's budget still closes ([CASE-tmppc6z4](../cases.d/CASE-tmppc6z4.md)).
 
 ## Key results
 
@@ -134,15 +134,15 @@ expectation bound.
 ## Connections
 
 It improves the approximate-privacy transfer of the STOC paper
-(LIT-3528, Theorem 10; NOTE-2512), and compares itself with Bassily,
+([LIT-3528](../literature.d/LIT-3528.md), Theorem 10; [NOTE-2512](NOTE-2512.md)), and compares itself with Bassily,
 Smith, Steinke and Ullman (arXiv:1503.04843), with which it was merged
-into LIT-tmpb4p9r. The NeurIPS paper (LIT-3479, NOTE-2519) states its
+into [LIT-tmpb4p9r](../literature.d/LIT-tmpb4p9r.md). The NeurIPS paper ([LIT-3479](../literature.d/LIT-3479.md), [NOTE-2519](NOTE-2519.md)) states its
 theorem as Theorem 8 and uses it in Lemma 24 for the second branch of
 Thresholdout's guarantee.
 
 ## Bearing on the record
 
-- **Theorem 8 of the NeurIPS paper** (NOTE-2519) is Theorem 3.1 here,
+- **Theorem 8 of the NeurIPS paper** ([NOTE-2519](NOTE-2519.md)) is Theorem 3.1 here,
   constant for constant: 13ε, n ≥ 2 ln(8/δ)/ε², and (2δ/ε) ln(2/ε), in
   both arXiv versions of the NeurIPS paper. It differs in two
   transcriptions, both covered. It states the result for functions into
@@ -156,27 +156,27 @@ Thresholdout's guarantee.
   its contradiction with room, so the weak inequality holds too.
 - **Lemma 24 of the NeurIPS paper**, the second branch of Thresholdout's
   guarantee, uses it within its hypotheses but for one constant
-  (CLAIM-tmp54sd0, CASE-tmppc6z4). Its ε = τ/13 and δ = βτ/(26 ln(26/τ))
+  ([CLAIM-tmp54sd0](../claims.d/CLAIM-tmp54sd0.md), [CASE-tmppc6z4](../cases.d/CASE-tmppc6z4.md)). Its ε = τ/13 and δ = βτ/(26 ln(26/τ))
   give exactly 13ε = τ and (2δ/ε) ln(2/ε) = β. Each query φ_i is a
   post-processing of Thresholdout's transcript, which Lemma 23 makes
   (√(32B ln(2/δ))/(σn), δ)-private in the holdout, and maps into [0, 1].
   Lemma 24 omits Theorem 8's side condition n ≥ 2 ln(8/δ)/ε², which never
   decides Theorem 25's condition, and its constant 80 is short where the
   n1 branch is the smaller one.
-- **QUESTION-196 and CLAIM-1968.** The transfer theorem CLAIM-1968
+- **[QUESTION-196](../questions.d/QUESTION-196.md) and [CLAIM-1968](../claims.d/CLAIM-1968.md).** The transfer theorem [CLAIM-1968](../claims.d/CLAIM-1968.md)
   took as stated is now read and checked; the second branch stands,
   in O-form unchanged.
-- **CLAIM-1970.** This paper's route does not use moments, but it does
+- **[CLAIM-1970](../claims.d/CLAIM-1970.md).** This paper's route does not use moments, but it does
   not repair the STOC Theorem 10 the claim concerns: at that theorem's
-  ε = τ/4 it gives accuracy 13τ/4, not τ. The bearing on THEORY-2463, the
+  ε = τ/4 it gives accuracy 13τ/4, not τ. The bearing on [THEORY-2463](../theory.d/THEORY-2463.md), the
   STOC paper's expected reading, is the same contrast and is carried by
-  the dated note on CLAIM-1970.
+  the dated note on [CLAIM-1970](../claims.d/CLAIM-1970.md).
 - The theorems are mathematics of statistical validity; no instruction
   for machine-learning practice is drawn from them here.
 
 ## Limitations
 
-- Withdrawn on arXiv and subsumed by LIT-tmpb4p9r; the record holds the
+- Withdrawn on arXiv and subsumed by [LIT-tmpb4p9r](../literature.d/LIT-tmpb4p9r.md); the record holds the
   version Dwork and colleagues cite.
 - Stated for predicates only; the [0, 1] form the NeurIPS paper uses is
   the reader's extension, checked step by step, not the authors'.

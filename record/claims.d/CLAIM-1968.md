@@ -111,14 +111,14 @@ the owner's call.
 ## Note of 2026-12-09: Nissim and Stemmer (2015), read
 
 The transfer theorem this claim took as stated, Nissim and Stemmer's,
-which Lemma 24 uses for the second branch, is now read (NOTE-tmpd9zw6,
-THEORY-tmp56jtl, added to this claim's grounds as the reading it
+which Lemma 24 uses for the second branch, is now read ([NOTE-tmpd9zw6](../notes.d/NOTE-tmpd9zw6.md),
+[THEORY-tmp56jtl](../theory.d/THEORY-tmp56jtl.md), added to this claim's grounds as the reading it
 needs). It holds as Dwork and colleagues use it: Theorem 8 has its
 constants, the proof holds and carries over from predicates to functions
 into [0, 1], and Lemma 24's parameters give exactly accuracy τ and
-confidence β (CLAIM-tmp54sd0). One qualification of this claim's
+confidence β ([CLAIM-tmp54sd0](CLAIM-tmp54sd0.md)). One qualification of this claim's
 "Lemma 24 with a union bound": Lemma 24's explicit n1 omits Theorem 8's
 side condition and its constant 80 is short; inside Theorem 25 this
 matters only where n1 < n0, for budgets B of 10⁵ or more, by at most
-8.5%, and 87 covers it (CASE-tmppc6z4). The O-form this claim states is
+8.5%, and 87 covers it ([CASE-tmppc6z4](../cases.d/CASE-tmppc6z4.md)). The O-form this claim states is
 unaffected, and the clause "taken here as stated" is discharged.
