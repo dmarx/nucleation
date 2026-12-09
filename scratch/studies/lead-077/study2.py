@@ -40,7 +40,8 @@ TAUS = [0.1, 0.3]
 
 TRAIN = [f'train_{c}_r{r}_c{k}' for c in ('shift', 'novel') for r in (0.05, 0.2, 0.5) for k in (4, 8)]
 EVAL = ['eval_full', 'eval_incomplete', 'eval_endogenous', 'eval_contested']
-ARMS = ['cycles_g', 'cycles_dup', 'mnar', 'zero', 'full_reset'] + EVAL + TRAIN
+SCARCE = [a + '_scarce' for a in EVAL]
+ARMS = ['cycles_g', 'cycles_dup', 'mnar', 'zero', 'full_reset'] + EVAL + TRAIN + SCARCE
 ARM_TAUS = {a: [0.3] for a in TRAIN}
 
 BETA = np.array([0.0, 1.0, 2.0, 4.0])   # mnar: selectivity of each specialist's reports
@@ -239,7 +240,7 @@ def audit(arm, m, s_, e, seed, probes, U, used, ops, roster, aud, feats, R, M, K
         elif arm == 'zero':
             S = np.where(np.arange(M)[None] == r, S, np.nan)
         elif arm.startswith('eval'):
-            S, W, ag = eval_records(arm, m, s_, r, Xp, Yp, sg, P, S, U[r], used[r], F, router, gov)
+            S, W, ag = eval_records(arm, m, s_, r, Xp, Yp, sg, P, S, U[r], used[r], F, router, gov, e)
             agree.extend(ag)
         for j in range(NPROBE):
             regs.append(r); Fs.append(F[j]); Ss.append(S[j]); Ws.append(W[j])
@@ -255,22 +256,26 @@ def audit(arm, m, s_, e, seed, probes, U, used, ops, roster, aud, feats, R, M, K
         fl = org_flags(m)
         # meta-evaluation: how often the degraded evaluator picks the same best
         # member as the independent one, on the probes both scored
-        s_['trust'] = 0.7 * s_['trust'] + 0.3 * float(np.mean(agree))
+        if agree:
+            s_['trust'] = 0.7 * s_['trust'] + 0.3 * float(np.mean(agree))
         s_['trust_curve'].append(s_['trust'])
         if fl['rev'] and not s_['revised'] and e >= 5 and s_['trust'] < REVISE_AT:
             s_['revised'], s_['revised_at'] = True, e
 
 
-def eval_records(arm, m, s_, r, Xp, Yp, sg, P, S_true, u, used_r, F, router, gov):
+def eval_records(arm, m, s_, r, Xp, Yp, sg, P, S_true, u, used_r, F, router, gov, e=0):
     """LEAD-350's evaluator. Slots 0..5 are scored by the degraded evaluator
     of the regime, slots 6..7 independently (truth, every coordinate). With
     challenge, the two independent scorings go instead to the two degraded
     records the incumbent's margin most depends on. Returns the records'
     scores and weights, and for each independently scored probe whether the
     degraded evaluator, which scored it too, picked the same best member
-    (for meta-evaluation)."""
+    (for meta-evaluation). In the `_scarce` arms one slot per region, every
+    fourth episode, is scored independently, and all the others by the
+    degraded evaluator."""
     fl = org_flags(m)
-    regime = arm[5:]
+    regime = arm.split('_')[1]
+    n_gold = (1 if e % 4 == 0 else 0) if arm.endswith('_scarce') else N_GOLD
     rev = s_['revised']
     n = len(Xp)
     if regime == 'full':
@@ -298,14 +303,14 @@ def eval_records(arm, m, s_, r, Xp, Yp, sg, P, S_true, u, used_r, F, router, gov
         inc = int(np.argmax(used_r))
         Dc = np.where(np.isnan(D), np.inf, D)
         margin = np.min(np.delete(Dc, inc, 1), 1) - Dc[:, inc]
-        gold[np.argsort(-margin, kind='stable')[:N_GOLD]] = True
+        gold[np.argsort(-margin, kind='stable')[:n_gold]] = True
     else:
-        gold[n - N_GOLD:] = True
+        gold[n - n_gold:n] = n_gold > 0
     deg = ~gold
     S = np.where(gold[:, None], S_true, D)
     W = np.ones_like(S)
     W[deg] = 0.0 if fl['gold'] else (s_['trust'] if fl['meta'] else 1.0)
-    return S, W, pick_agreement(D[gold], S_true[gold]).tolist()
+    return S, W, (pick_agreement(D[gold], S_true[gold]).tolist() if gold.any() else [])
 
 
 def pick_agreement(D, T):

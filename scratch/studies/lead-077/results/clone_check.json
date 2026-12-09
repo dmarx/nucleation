@@ -1,0 +1,30 @@
+[
+ {
+  "duels_per_pair": 20,
+  "nash": 0.329,
+  "nash_clones": 0.676,
+  "arank": 0.368,
+  "arank_clones": 0.74
+ },
+ {
+  "duels_per_pair": 80,
+  "nash": 0.381,
+  "nash_clones": 0.566,
+  "arank": 0.482,
+  "arank_clones": 0.647
+ },
+ {
+  "duels_per_pair": 320,
+  "nash": 0.384,
+  "nash_clones": 0.418,
+  "arank": 0.479,
+  "arank_clones": 0.6
+ },
+ {
+  "duels_per_pair": 100000,
+  "nash": 0.348,
+  "nash_clones": 0.35,
+  "arank": 0.447,
+  "arank_clones": 0.553
+ }
+]

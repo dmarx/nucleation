@@ -3,7 +3,7 @@
 Every comparison is paired by seed, each method at the gate temperature it
 does best at BEFORE the reversal (chosen on pre-reversal error, never on the
 scored post-reversal window). "A wins" counts seeds on which A had the lower
-error; p is a two-sided sign test. The "best" of a family is the member with
+error; p is a two-sided sign test over the seeds that are not tied. The "best" of a family is the member with
 the lowest pre-reversal error, each at its own best temperature.
 """
 import json
@@ -47,9 +47,11 @@ def pair(ar, a, b, key='post'):
     A, Bv = vals(ar, a, key), vals(ar, b, key)
     s = sorted(set(A) & set(Bv))
     d = np.array([A[i] - Bv[i] for i in s])
-    w = int(np.sum(d < 0))
+    w, t = int(np.sum(d < -1e-12)), int(np.sum(np.abs(d) <= 1e-12))
+    p = sign_p(w, len(d) - t) if len(d) > t else 1.0
+    ties = f' ({t} tied)' if t else ''
     return (f'| {a} (τ {best_tau(ar, a)}) | {b} (τ {best_tau(ar, b)}) | {key} | {np.mean([A[i] for i in s]):.4f} | '
-            f'{np.mean([Bv[i] for i in s]):.4f} | {w}/{len(d)} | {d.mean():+.4f} | {sign_p(w, len(d)):.3g} |')
+            f'{np.mean([Bv[i] for i in s]):.4f} | {w}/{len(d)}{ties} | {d.mean():+.4f} | {p:.3g} |')
 
 
 HEAD = ['| A | B | criterion | A mean | B mean | A wins | mean A−B | p |', '|---|---|---|---|---|---|---|---|']
@@ -150,7 +152,7 @@ summary350 = ['## LEAD-350 at a glance (each at its best pre-reversal τ)', '',
               '| regime | best governance | best plain router | best router with the procedures | '
               'gov_org vs gov_naive | gov_org vs best plain router | best gov vs best plain router | '
               'best gov vs best router with procedures |', '|---|---|---|---|---|---|---|---|']
-for arm in ('eval_full', 'eval_incomplete', 'eval_endogenous', 'eval_contested'):
+for arm in [a + sfx for sfx in ('', '_scarce') for a in ('eval_full', 'eval_incomplete', 'eval_endogenous', 'eval_contested')]:
     if arm not in by_arm:
         continue
     ar = by_arm[arm]
@@ -159,7 +161,8 @@ for arm in ('eval_full', 'eval_incomplete', 'eval_endogenous', 'eval_contested')
     out += comps(arm, [('gov_org', 'gov_naive'), ('gov_meta', 'gov_naive'), ('gov_chal', 'gov_naive'),
                        ('gov_rev', 'gov_naive'), ('gov_gold', 'gov_naive'), ('gov_org', br), ('gov_org', 'router_org'),
                        ('gov_org', 'router_region_org'), ('router_org', 'router_naive'),
-                       ('router_region_org', 'router_region_naive'), (bg, br), (bg, bro)])
+                       ('router_region_org', 'router_region_naive'), ('gov_org', 'gov_gold'),
+                       ('router_region_org', 'router_region_gold'), (bg, br), (bg, bro)])
     rev = [r[m]['revised_at'] for r in ar for m in GOV + ROUT_ORG if m.endswith(('_org', '_rev'))]
     out += [f'Revisions: {sum(x is not None for x in rev)} of {len(rev)} runs of the methods that may revise; '
             f'median episode {np.median([x for x in rev if x is not None]) if any(x is not None for x in rev) else "—"}.', '']
