@@ -27,9 +27,14 @@ history:
     answerability (TERM-126). The endpoint, effective sovereignty
     (TERM-248) over its own renewal, is named. The conversion half is a
     term of its own, TERM-tmpno1ex, which this one refines. The name is
-    kept.
+    kept. On the owner's pointer the same day ("the conversation included
+    distinctions ... that clarified its relationship to unhealthy
+    endorsement cycles"), it also refines TERM-260: it is the unhealthy
+    regime of an endorsement cycle in delegated authority, as A3 §3, A4 §IV
+    and A6 §3 of the exchange draw it.
 refines:
 - TERM-tmpno1ex
+- TERM-260
 tags:
 - society-and-governance
 - self-governance
@@ -115,6 +120,56 @@ verdict of injustice. An agent can be recursively misaligned and serve
 just purposes, or be answerable and unjust, as [CLAIM-1942](../claims.d/CLAIM-1942.md) separates health
 from justice.
 
+## Its place in the endorsement cycle
+
+An endorsement cycle (TERM-260) is the loop in which conferral shapes whose
+later evaluations count. CLAIM-1943 holds that recursive conferral can
+produce two regimes. In one, authority "helps reproduce the conditions of
+its own warranted evaluation". In the other, it "acquires control over
+them". What tells them apart is "whether accumulated authority stays
+answerable to the evaluations it derives from, so that it can become
+durable without becoming sovereign over the conditions of its own renewal".
+Recursive misalignment is the second regime, as it runs in authority
+delegated for a purpose. Its lag is CLAIM-1943's criterion, and its
+endpoint is CLAIM-1943's "sovereign over the conditions of its own
+renewal". Hence `refines` TERM-260.
+
+The exchange draws the relation in three places:
+
+- **A3 §3** sets "Two possible institutional development cycles", as a
+  "Proposed application of Nucleation's endorsement-cycle framework". In
+  the purpose-oriented cycle, independent assessment of needs leads to
+  warranted delegation, contribution, independent reevaluation, and
+  "Authority remains conditional". In the self-reinforcing cycle,
+  delegation leads to accumulation of resources and influence, "Influence
+  over demand and evaluation", "Apparent justification for expansion",
+  and "Authority reinforces itself". The second is recursive
+  misalignment; the first is the healthy regime in delegated authority.
+- **A4 §IV** rules out the wrong criterion. Libraries, peer review,
+  unions, social insurance and open source are self-reinforcing and
+  healthy: "Neither the presence of a positive feedback loop nor the
+  durability of an institution establishes capture. The important
+  distinction is what happens to the governing capabilities of its
+  constituents." Social Security, which built the participation that
+  sustains it (CASE-tmp8nltq), is set against incarceration, which
+  diminishes the participation of those subject to it (CLAIM-tmprjdj1).
+- **A6 §3** names the two "reciprocal development" and "appropriative
+  development", after the record's reciprocal and appropriative
+  individuation (CLAIM-1943's body, from A55 §2 of the exchange
+  "Contemporary Advertising Ecosystem"). It rules out two more wrong
+  criteria: "The distinction is not whether an institution accumulates
+  power" and "Nor is dependency intrinsically pathological. ... The
+  problem arises when dependency develops without corresponding
+  answerability." That last sentence is this term's lag.
+
+So accumulation, durability, positive feedback, dependency and warrant
+conversion (TERM-tmpno1ex) all occur in both regimes. What separates them
+is whether answerability grows with the authority. A5 §4.4 gives a healthy
+cycle that builds answerability: Fox's "Voice needs teeth to have bite –
+but teeth may not bite without voice" (LIT-tmp1d9s7), in which
+constituents' organizing makes challenges consequential and the
+institution's responses make participation worthwhile.
+
 ## Distinctions
 
 - **Interpretive capture ([TERM-066](TERM-066.md))**: [DISTINCTION-tmp06c44](../distinctions.d/DISTINCTION-tmp06c44.md). Interpretive
@@ -128,9 +183,8 @@ from justice.
   person: on what they do, and on which influences become effective on
   them. That is a different sense, and this term does not borrow those
   words.
-- **An unhealthy endorsement cycle ([TERM-260](TERM-260.md))**: the same loop among
-  evaluators. This term adds delegation, a warrant, and the lag of those
-  whose purposes warrant it. No relation is written yet; see the workshop.
+- **The healthy regime of an endorsement cycle.** No term holds it;
+  CLAIM-1943 states it, and the section above gives its criterion.
 
 ## The workshop
 
