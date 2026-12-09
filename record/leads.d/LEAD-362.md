@@ -1,9 +1,16 @@
 ---
 number: 362
-status: Open
+status: Done
 formerly:
 - LEAD-tmpgxgcj
 title: 'Read the two companion papers of the reusable holdout and check the deferred proofs of Thresholdout''s reuse guarantee'
+version: 2
+history:
+- version: 2
+  date: '2026-12-09'
+  note: >-
+    Done at the owner's word of 2026-12-09 ("mark LEAD-362 done"): both
+    companion papers and the transfer theorem they rely on are read and checked.
 stage: idea
 delegation: agent
 urgency: high
@@ -78,3 +85,7 @@ Remark 3.2 of the paper misprints its δ; Thresholdout does not use it.
 Left unchecked: the paper's many-query results (Lemma 3.6, Lemma 5.1,
 Corollary 5.2), which Thresholdout does not use. What remains of the
 lead: the promotions and QUESTION-196's status, the owner's.
+
+## Note of 2026-12-09: done
+
+Marked Done at the owner's word of 2026-12-09, after the transfer theorem was read and checked. Nothing remains in the lead. Promotions and QUESTION-196's status are the owner's.

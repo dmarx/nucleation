@@ -9,3 +9,4 @@
 
 - Nissim and Stemmer's paper is now Active, read from the version Thresholdout's analysis cites.
 - Dated notes on the reusable-holdout question, its answering claim, the claim on the STOC paper's moment lemma, and the lead say what the reading settles.
+- The lead to read the reusable holdout's companion papers is Done.
