@@ -1,14 +1,18 @@
 ---
 number: 135
-status: Open
+status: Done
 formerly:
 - LEAD-tmpoe54n
 title: 'Run individuation by probing at rising budgets'
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-12-05'
   note: metadata
+- version: 3
+  date: '2026-12-09'
+  note: >-
+    Done at the owner's word of 2026-12-09: its criterion was met in a simulation, run before ADR-tmpzir9r required a pre-registration, so closing it records that the work was done and promotes nothing.
 stage: specified
 delegation: agent
 urgency: medium
@@ -65,3 +69,8 @@ stabilization budget is the support for [CLAIM-583](../claims.d/CLAIM-583.md) th
 names. Not run: [CASE-202](../cases.d/CASE-202.md)'s maintenance ([CLAIM-566](../claims.d/CLAIM-566.md)) and
 architecture-change readouts, and a destructive probe for the control; these
 remain. Status and stage unchanged; the owner marks the lead.
+
+## Note of 2026-12-09: done
+
+<!-- inactive-ok-block: CASE-373 CLAIM-968 ADR-tmpzir9r — Proposed or new; the evidence the closing cites, and the decision on pre-registration -->
+Marked Done at the owner's word of 2026-12-09, in the closing of the leads whose own "What would count" the triage of that date found met: its criterion was met in a simulation, run before ADR-tmpzir9r required a pre-registration, so closing it records that the work was done and promotes nothing. Evidence: CASE-373, CLAIM-968: stabilizes at budget one. What remains: Maintenance and architecture readouts. Further work on it would be a new lead.

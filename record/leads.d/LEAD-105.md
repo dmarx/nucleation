@@ -1,14 +1,18 @@
 ---
 number: 105
-status: Open
+status: Done
 formerly:
 - LEAD-tmpi9mte
 title: 'Run the crossed intervention on a conventionally trained network: change the optimizer with the network fixed, and disrupt a learned state with the optimizer fixed'
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-12-05'
   note: metadata
+- version: 3
+  date: '2026-12-09'
+  note: >-
+    Done at the owner's word of 2026-12-09: its criterion was met in a simulation, run before ADR-tmpzir9r required a pre-registration, so closing it records that the work was done and promotes nothing.
 stage: idea
 delegation: agent
 urgency: medium
@@ -73,3 +77,8 @@ What remains: a larger network, stochastic batches, and a conflict that
 persists; a disruption aimed at a representation the network uses to
 regulate updates, which needs [CASE-113](../cases.d/CASE-113.md)'s System B or C built; and a
 disruption control matched on activity as well as on number.
+
+## Note of 2026-12-09: done
+
+<!-- inactive-ok-block: CASE-404 CLAIM-1030 CLAIM-1138 CLAIM-1199 ADR-tmpzir9r — Proposed or new; the evidence the closing cites, and the decision on pre-registration -->
+Marked Done at the owner's word of 2026-12-09, in the closing of the leads whose own "What would count" the triage of that date found met: its criterion was met in a simulation, run before ADR-tmpzir9r required a pre-registration, so closing it records that the work was done and promotes nothing. Evidence: CASE-404, CLAIM-1030: defeat not met; CLAIM-1138 / CLAIM-1199. What remains: Larger network; System B or C disruption. Further work on it would be a new lead.

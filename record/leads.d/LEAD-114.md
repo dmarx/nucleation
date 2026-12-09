@@ -1,14 +1,18 @@
 ---
 number: 114
-status: Open
+status: Done
 formerly:
 - LEAD-tmpjnlxv
 title: 'Learn a non-abelian task with no matrix representation imposed, and recover its irreducibles from the weights without supplying the group, or show them unrecoverable'
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-12-05'
   note: metadata
+- version: 3
+  date: '2026-12-09'
+  note: >-
+    Done at the owner's word of 2026-12-09: its criterion was met in a simulation, run before ADR-tmpzir9r required a pre-registration, so closing it records that the work was done and promotes nothing.
 stage: idea
 delegation: agent
 urgency: medium
@@ -63,3 +67,8 @@ per-element matrices. What remains: larger non-abelian groups, the mechanism by
 which a generalising network comes to compute a valid group, and whether
 explicit `ρ(g)` matrices can be pinned beyond a per-block basis. Status and
 stage left for the owner.
+
+## Note of 2026-12-09: done
+
+<!-- inactive-ok-block: CASE-378 CLAIM-972 CLAIM-973 ADR-tmpzir9r — Proposed or new; the evidence the closing cites, and the decision on pre-registration -->
+Marked Done at the owner's word of 2026-12-09, in the closing of the leads whose own "What would count" the triage of that date found met: its criterion was met in a simulation, run before ADR-tmpzir9r required a pre-registration, so closing it records that the work was done and promotes nothing. Evidence: CASE-378, CLAIM-972, CLAIM-973. What remains: Larger groups; mechanism. Further work on it would be a new lead.

@@ -1,14 +1,18 @@
 ---
 number: 199
-status: Open
+status: Done
 formerly:
 - LEAD-tmp6do6f
 title: 'Count, from the record''s git history, how often each claim takes a substantive revision before and after its first inbound rests_on or grounds edge, to see whether entries settle as relations accrue'
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-11-26'
   note: note
+- version: 3
+  date: '2026-12-09'
+  note: >-
+    Done at the owner's word of 2026-12-09: its criterion was met in a simulation, run before ADR-tmpzir9r required a pre-registration, so closing it records that the work was done and promotes nothing.
 stage: specified
 delegation: agent
 urgency: medium
@@ -92,3 +96,8 @@ status and the other schemes, and its first check is to reproduce [CASE-307](../
 this lead's window. A33's suggested extraction, `git log main --first-parent`,
 would see only the nightly promotions, so the new lead keeps this lead's walk
 over staging's commits. This lead's status is unchanged.
+
+## Note of 2026-12-09: done
+
+<!-- inactive-ok-block: CLAIM-778 ADR-tmpzir9r — Proposed or new; the evidence the closing cites, and the decision on pre-registration -->
+Marked Done at the owner's word of 2026-12-09, in the closing of the leads whose own "What would count" the triage of that date found met: its criterion was met in a simulation, run before ADR-tmpzir9r required a pre-registration, so closing it records that the work was done and promotes nothing. Evidence: CASE-307; CLAIM-864, CLAIM-863; meets CLAIM-778 defeater (a). What remains: Remainder is LEAD-201's retention measure; LEAD-305 extends. Further work on it would be a new lead.
