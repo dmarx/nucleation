@@ -54,3 +54,44 @@ reversal. 12 paired seeds per (arm, τ).
     python3 -m pytest -q test_model.py
 
 The whole grid (8 arms × 3 τ × 12 seeds) took about 20 minutes on a loaded machine. `full_rr` was added after the first seven arms had run, to test where governance's steady-state edge over the contextual router came from.
+
+## Second run (2026-12-09): LEAD-077's remainder and LEAD-350
+
+`model2.py`, `study2.py`, `analyze2.py`, `test_model2.py`; results in
+`results/runs2.jsonl` and `results/summary2.md`. Same world, chain, audit
+delay (next episode) and audit count (8 probes per region and episode) as
+the first run; gate temperature τ ∈ {0.1, 0.3} (training arms 0.3 only);
+12 paired seeds. Every method is scored on held-out truth (MSE of the final
+denoised image, all coordinates) and on the worst region's MSE; neither is
+any arm's own audit metric. Every procedure given to governance is also
+given to a contextual router and to a router that sees only the region id.
+
+| arm | lead | what changes |
+|---|---|---|
+| cycles_g | 077 | the cycles world of the first run; governance by loss rate (Borda), by Nash averaging (grants toward the maximum-entropy Nash mixture of the per-region win-probability meta-game) and by α-Rank (single population, α 5, Moran population 50; grants toward its stationary distribution) |
+| cycles_dup | 077 | the same with three clones of specialist 0 added to the roster (duplication) |
+| mnar | 077 | unknown propensities: each audited score is reported with a probability that falls with the score (selectivity 0, 1, 2, 4 by specialist; floor 0.02); `_ipw` variants are told the propensities (a reference, not a matched arm) |
+| zero | 077 | zero propensities: each specialist is audited only in its home region |
+| full_reset | 077 | CASE-158's counterfactual: grants reset to uniform, competence estimates kept, at the reversal (`gov_reset_rev`) or at episode 63 (`gov_reset_mid`) |
+| train_{shift,novel}_r{ρ}_c{cap} | 077 | entrenchment: specialists keep training on the regions granted them at rate ρ ∈ {0.05, 0.2, 0.5} with operator rank cap ∈ {4, 8}; after the reversal regions hold the next type (`shift`, as the first run) or a type no one was trained on (`novel`); grant reset at 63, with whether each region's top member returns |
+| eval_{full,incomplete,endogenous,contested} | 350 | 6 of the 8 audit slots scored by a degraded evaluator, 2 independently (truth, all coordinates); a fifth "Goodhart" member on the roster, exact on the audited coordinates and zero elsewhere |
+
+LEAD-350's evaluators: *incomplete* scores half the coordinates;
+*endogenous* scores against 0.3 × truth + 0.7 × the system's own combined
+output; *contested* draws the evaluator of each slot in proportion to the
+allocation (the funded evaluator), and it reports its own member's error
+× 0.5 and the others' × 1.5. The procedures of governing organization
+(CLAIM-1754): *meta-evaluation* weights the degraded records by trust, an
+exponential average of the chance that the degraded evaluator, breaking ties
+at random, picks the member the independent evaluator scores best on the
+probes both scored; *challenge* sends the two independent scorings to the
+probes on which the incumbent's margin under the degraded evaluator is
+largest, in place of two random ones (same count); *revision* replaces the
+criterion once trust falls below 0.7 after episode 5 (all coordinates;
+truth weight 0.7; recusal of an evaluator from its own member). `_org` =
+all three; `gov_meta`, `gov_chal`, `gov_rev` one each; `_gold` uses the
+independent records only; `_naive` all records at full weight.
+
+    python3 -I study2.py        # appends to results/runs2.jsonl, resumes
+    python3 -I analyze2.py      # writes results/summary2.md
+    python3 -m pytest -q test_model2.py
