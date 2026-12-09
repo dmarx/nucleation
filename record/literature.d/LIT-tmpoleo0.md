@@ -30,7 +30,7 @@ keywords: ['land ethic', 'ecological integrity', 'conservation']
 implementations: []
 summary: >-
   Aldo Leopold (1949), New York: Oxford University Press. Named in the
-  exchange "Parasitic life strategies" (2026-12-09), A11 §11 (line
+  exchange "Parasitic life strategies" (2026-12-08), A11 §11 (line
   1693): read with Rolston for ecocentric ethics, value in
   communities, processes and relations, on which parasitoids and
   hyperparasitoids cannot be judged only by the immediate harm they

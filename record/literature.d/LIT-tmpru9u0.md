@@ -28,7 +28,7 @@ keywords: ['killing', 'self-defense', 'moral status', 'liability']
 implementations: []
 summary: >-
   Jeff McMahan (2002), Oxford University Press. Named in the exchange
-  "Parasitic life strategies" (2026-12-09), A11 §9 (line 1611): it
+  "Parasitic life strategies" (2026-12-08), A11 §9 (line 1611): it
   pairs the book with "The Moral Problem of Predation" as a framework
   for a host, a parasitoid that needs its death and a hyperparasitoid
   that needs the parasitoid's: whether the parasitoid's harmful

@@ -35,7 +35,7 @@ implementations: []
 summary: >-
   Martin Abbott and Daniel Large (2021), chapter in *The Imposter as
   Social Theory*, Bristol: Policy Press, 127-146. Named in the
-  exchange "Parasitic life strategies" (2026-12-09), A9 §2 (line
+  exchange "Parasitic life strategies" (2026-12-08), A9 §2 (line
   1079): it calls the chapter the most directly relevant
   social-theoretical examination of brood parasitism: how hard it is
   to describe the cuckoo without importing cheating, invasion and

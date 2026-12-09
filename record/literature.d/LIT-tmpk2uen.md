@@ -41,7 +41,7 @@ summary: >-
   Timothy Ray Brown, Alison M. Dunn, Rupert Julian Quinnell, Ellen
   Clarke, Andrew A. Cunningham and Simon J. Goodman (2025),
   *Conservation Biology* 39. Named in the exchange "Parasitic life
-  strategies" (2026-12-09), A13 §7 (line 1995): coauthored by the
+  strategies" (2026-12-08), A13 §7 (line 1995): coauthored by the
   philosopher of biology Ellen Clarke, it argues that excluding
   parasites from conservation is inconsistent with treating
   biodiversity as intrinsically valuable and with how conservationists

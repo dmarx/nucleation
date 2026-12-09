@@ -32,7 +32,7 @@ keywords: ['environmental ethics', 'intrinsic value', 'ecosystems', 'species']
 implementations: []
 summary: >-
   Holmes Rolston III (1988), Philadelphia: Temple University Press.
-  Named in the exchange "Parasitic life strategies" (2026-12-09), A11
+  Named in the exchange "Parasitic life strategies" (2026-12-08), A11
   §11 (line 1693): read with Leopold for ecocentric ethics, on which
   the destruction parasitoids do is weighed within ecological
   integrity. It bears on the parasitoid part of the exchange; the

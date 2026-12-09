@@ -33,7 +33,7 @@ implementations: []
 summary: >-
   Arthur Schopenhauer, *Die Welt als Wille und Vorstellung* (1819);
   volume I, §27. Named in the exchange "Parasitic life strategies"
-  (2026-12-09), A11 §3 (line 1463): Schopenhauer reads biological
+  (2026-12-08), A11 §3 (line 1463): Schopenhauer reads biological
   competition as the Will consuming its own manifestations;
   parasitoids and hyperparasitoids show one striving realized through
   another's destruction, and compassion comes from recognizing the

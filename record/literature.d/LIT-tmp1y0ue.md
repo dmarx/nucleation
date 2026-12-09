@@ -36,7 +36,7 @@ implementations: []
 summary: >-
   Stephen Jay Gould, "Nonmoral Nature", collected in *Hen's Teeth and
   Horse's Toes*, W. W. Norton, 1983. Named in the exchange "Parasitic
-  life strategies" (2026-12-09), A11 §4 (line 1483): Gould examines
+  life strategies" (2026-12-08), A11 §4 (line 1483): Gould examines
   the ichneumon wasps and natural theology's discomfort with them, and
   declines to read their behaviour as either good or evil: selection
   works by reproductive consequence, not ethical principle; the

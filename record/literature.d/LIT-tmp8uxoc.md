@@ -30,7 +30,7 @@ implementations: []
 summary: >-
   David Benatar (2015), chapter in *Permissible Progeny?*, Oxford
   University Press, 34-64. Named in the exchange "Parasitic life
-  strategies" (2026-12-09), A13 §11 (line 2061): Benatar's argument
+  strategies" (2026-12-08), A13 §11 (line 2061): Benatar's argument
   against procreation from the harm new beings will do to others,
   applied by the exchange to obligately parasitic life: whether there
   is reason to bring into existence members whose lives will impose

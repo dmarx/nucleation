@@ -39,7 +39,7 @@ implementations: []
 summary: >-
   Anna Wienhues, Patrik Baard, Alfonso Donoso and Markku Oksanen
   (2023), *Cambridge Prisms: Extinction*. Named in the exchange
-  "Parasitic life strategies" (2026-12-09), A13 summary table (line
+  "Parasitic life strategies" (2026-12-08), A13 summary table (line
   2252): listed as a comprehensive philosophical literature review on
   the ethics of species extinctions. It bears on the exchange's part
   on the deliberate extinction of a parasitic species. Extinction

@@ -28,7 +28,7 @@ draws_on:
 - THEORY-2379
 summary: >-
   A21 §VIII of the exchange "Parasitic life strategies" (ChatGPT,
-  2026-12-09), on the owner's U11, "philosophical examinations of pet
+  2026-12-08), on the owner's U11, "philosophical examinations of pet
   keeping". A's conclusion is that "the thought experiment can eliminate
   suffering without necessarily eliminating domination", which is
   CLAIM-1656's point (benign operation cannot show the absence of

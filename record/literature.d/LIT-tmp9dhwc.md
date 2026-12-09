@@ -32,7 +32,7 @@ implementations: []
 summary: >-
   Jeff McMahan (2010), "The Meat Eaters", On the Human forum, National
   Humanities Center; also in the New York Times's The Stone. Named in
-  the exchange "Parasitic life strategies" (2026-12-09), A13 §9 (line
+  the exchange "Parasitic life strategies" (2026-12-08), A13 §9 (line
   2031): McMahan asks whether the controlled extinction of carnivorous
   species would be good if it prevented suffering without worse
   ecological consequences; the exchange applies it to obligate

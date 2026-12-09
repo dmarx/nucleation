@@ -31,7 +31,7 @@ keywords: ['gene drive', 'mosquito eradication', 'moral status of species', 'ext
 implementations: []
 summary: >-
   Jonathan Pugh (2016), *Journal of Medical Ethics*. Named in the
-  exchange "Parasitic life strategies" (2026-12-09), A13 §4 (line
+  exchange "Parasitic life strategies" (2026-12-08), A13 §4 (line
   1934): Pugh argues, partly from Singer, that objections from the
   sanctity of life or the intrinsic wrongness of extinction do not
   establish a decisive prohibition, though ecological uncertainty

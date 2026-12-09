@@ -33,7 +33,7 @@ implementations: []
 summary: >-
   Charles Darwin to Asa Gray, 22 May [1860], Darwin Correspondence
   Project, letter DCP-LETT-2814. Named in the exchange "Parasitic life
-  strategies" (2026-12-09), A11 §1 (line 1421): the letter in which
+  strategies" (2026-12-08), A11 §1 (line 1421): the letter in which
   Darwin could not reconcile a benevolent, omnipotent creator with the
   Ichneumonidae, made "with the express intention of their feeding
   within the living bodies of caterpillars"; the exchange says it

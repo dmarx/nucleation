@@ -30,7 +30,7 @@ implementations: []
 summary: >-
   Daniel Edward Callies and Yasha Rohwer (2022), *Environmental
   Values* 31(2), 193-210. Named in the exchange "Parasitic life
-  strategies" (2026-12-09), A13 §2 (line 1891): an explicit
+  strategies" (2026-12-08), A13 §2 (line 1891): an explicit
   justification for possibly extinguishing a malaria-transmitting
   mosquito, distinguishing instrumental value, subjective final value
   and objective final value. It bears on the exchange's part on the

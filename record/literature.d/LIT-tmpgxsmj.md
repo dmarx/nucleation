@@ -29,7 +29,7 @@ keywords: ['fleas', 'satire', 'hyperparasitism']
 implementations: []
 summary: >-
   Jonathan Swift (1733), *On Poetry: A Rapsody*. Named in the exchange
-  "Parasitic life strategies" (2026-12-09), A11 §8 (line 1588): the
+  "Parasitic life strategies" (2026-12-08), A11 §8 (line 1588): the
   source quotes the fleas that have smaller fleas to bite them "ad
   infinitum", satire that anticipates hyperparasitism: a position of
   advantage confers no immunity, every exploiter can become another's

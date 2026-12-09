@@ -30,7 +30,7 @@ implementations: []
 summary: >-
   Sheila Wille (2015), *The British Journal for the History of
   Science*. Named in the exchange "Parasitic life strategies"
-  (2026-12-09), A11 §5 (line 1505): a historian of science shows
+  (2026-12-08), A11 §5 (line 1505): a historian of science shows
   eighteenth-century naturalists reading parasitoids as evidence of
   providential order, regulating insect populations and so
   agricultural productivity, and tying them to problems of scarcity,

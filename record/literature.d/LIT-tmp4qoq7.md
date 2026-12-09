@@ -38,7 +38,7 @@ summary: >-
   Anna Wienhues (2021), chapter in Marcus Hall and Dan Tamir (eds.),
   *Mosquitopia: The Place of Pests in a Healthy World*, Routledge,
   195-210. Named in the exchange "Parasitic life strategies"
-  (2026-12-09), A13 §3 (line 1913): a biocentric examination of
+  (2026-12-08), A13 §3 (line 1913): a biocentric examination of
   deliberate extinction, using "specicide" for the intentional
   disappearance of a species, with four grounds for resisting
   eradication, among them the standing of individual organisms and the

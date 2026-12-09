@@ -30,7 +30,7 @@ keywords: ['parasitology', 'theodicy', 'science and religion', 'parasitoids']
 implementations: []
 summary: >-
   Jeremy D. Blaschke (2022), *Zygon*. Named in the exchange "Parasitic
-  life strategies" (2026-12-09), A11 §5 (line 1530): Blaschke, a
+  life strategies" (2026-12-08), A11 §5 (line 1530): Blaschke, a
   researcher of parasitoid behaviour, asks whether the apparent
   cruelty of parasitic organisms can be reconciled with religious
   belief and how biological research might inform the competing

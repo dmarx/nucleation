@@ -31,7 +31,7 @@ keywords: ['endangered species', 'value of species', 'evolutionary lineage', 'ex
 implementations: []
 summary: >-
   Holmes Rolston III (1985), *BioScience* 35(11), 718-726. Named in
-  the exchange "Parasitic life strategies" (2026-12-09), A13 §6 (line
+  the exchange "Parasitic life strategies" (2026-12-08), A13 §6 (line
   1974): species have a value not reducible to their members' welfare,
   as historically developed forms of life, so extinction ends an
   evolutionary process; applied to parasites, even a harmful species

@@ -29,7 +29,7 @@ implementations: []
 summary: >-
   Jeff McMahan (2015), chapter in *Philosophy Comes to Dinner*,
   Routledge, 268-293. Named in the exchange "Parasitic life
-  strategies" (2026-12-09), A11 §9 (line 1611) and A13 §9 (line 2031):
+  strategies" (2026-12-08), A11 §9 (line 1611) and A13 §9 (line 2031):
   in A11, a framework for hyperparasitoids, whether a harmful
   organism's claim to protection is diminished; in A13, McMahan
   considers whether preventing suffering could outweigh the impersonal

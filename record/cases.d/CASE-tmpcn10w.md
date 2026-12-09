@@ -30,7 +30,7 @@ draws_on:
 - THEORY-1118
 summary: >-
   A23 §VIII of the exchange "Parasitic life strategies" (ChatGPT,
-  2026-12-09), on the owner's U12, "philosophical examinations of
+  2026-12-08), on the owner's U12, "philosophical examinations of
   cordyceps". A grades the dispossession of a conscious host in four
   degrees and names a harm "potentially distinct from physical suffering or
   death: agential dispossession". Degrees three and four are the

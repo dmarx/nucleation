@@ -32,7 +32,7 @@ keywords: ['natural selection', 'instinct', 'brood parasitism', 'cuckoo']
 implementations: []
 summary: >-
   Charles Darwin (1859); the chapter on instinct. Named in the
-  exchange "Parasitic life strategies" (2026-12-09), A9 §1 (line
+  exchange "Parasitic life strategies" (2026-12-08), A9 §1 (line
   1061): it names the chapter on instinct, where Darwin discusses
   cuckoos, cowbirds and parasitic bees, calls the young cuckoo's
   ejection of its foster siblings a "strange and odious instinct" and

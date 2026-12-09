@@ -38,7 +38,7 @@ implementations: []
 summary: >-
   Jérémy Bouyer, Neil H. Carter, Chelsea Batavia and Michael Paul
   Nelson (2019), *BioScience* 69(2), 125-. Named in the exchange
-  "Parasitic life strategies" (2026-12-09), A13 §5 (line 1950): the
+  "Parasitic life strategies" (2026-12-08), A13 §5 (line 1950): the
   authors argue that localized elimination of the tsetse fly can be
   justified while global extinction is not, a hierarchy of
   intervention. It bears on the exchange's part on the deliberate

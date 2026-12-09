@@ -30,7 +30,7 @@ implementations: []
 summary: >-
   James P. Sterba (2019 online; 2020 in print), *Sophia* 59(3),
   501-512. Named in the exchange "Parasitic life strategies"
-  (2026-12-09), A11 §5 (line 1534): Sterba examines the moral
+  (2026-12-08), A11 §5 (line 1534): Sterba examines the moral
   principles that might govern human and divine relations with the
   natural world, answering Darwin's problem of natural evil; the
   exchange asks whether a being that designs parasitoidism is

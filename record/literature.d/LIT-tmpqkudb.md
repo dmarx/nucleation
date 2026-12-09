@@ -28,7 +28,7 @@ keywords: ['wild animal suffering', 'intervention in nature', 'sentientism']
 implementations: []
 summary: >-
   Catia Faria (2023), Cambridge University Press. Named in the
-  exchange "Parasitic life strategies" (2026-12-09), A13 §10 (line
+  exchange "Parasitic life strategies" (2026-12-08), A13 §10 (line
   2045): suffering from natural processes deserves no less
   consideration than suffering humans cause, so parasitic infection
   matters whether or not a parasite threatens human interests; a

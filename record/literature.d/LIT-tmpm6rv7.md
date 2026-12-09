@@ -32,7 +32,7 @@ keywords: ['causal account of parenthood', 'parental obligations', 'procreation'
 implementations: []
 summary: >-
   Lindsey Porter (2014), *Journal of Social Philosophy*. Named in the
-  exchange "Parasitic life strategies" (2026-12-09), A9 §7 (line
+  exchange "Parasitic life strategies" (2026-12-08), A9 §7 (line
   1205): Porter defends a modified causal account on which those
   responsible for creating offspring have duties to ensure their care;
   the exchange sets it against Brake's voluntarism for the case where

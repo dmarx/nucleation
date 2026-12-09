@@ -33,7 +33,7 @@ implementations: []
 summary: >-
   Michel Serres (1980), *Le Parasite*, Grasset; in English as *The
   Parasite*, Johns Hopkins University Press, 1982. Named in the
-  exchange "Parasitic life strategies" (2026-12-09), A9 §10 (line
+  exchange "Parasitic life strategies" (2026-12-08), A9 §10 (line
   1273) and A11 §7 (line 1548): in A9, the brood parasite intercepts
   the flow of resources, protection and attention between host and
   offspring rather than consuming the host; in A11, Serres's parasitic
@@ -45,6 +45,9 @@ summary: >-
   parasites that redirect a host. In A9 it bears on CLAIM-713 and
   CLAIM-703, exploited care. What the source says of the work is
   unverified until read.
+  It is also named in A3 (Serres on parasitism as the ground of relation),
+  A5 (dependency preceding autonomy), A7 (the parasite as interceptor of
+  flows) and A25; all unverified until read.
 ---
 
 <!-- inactive-ok-file: CASE-244 — Proposed; the record's nearest case on parasites that redirect a host, cited with its standing -->

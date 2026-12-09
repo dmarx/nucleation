@@ -32,7 +32,7 @@ summary: >-
   Gregory E. Kaebnick, James P. Collins, Athmeya Jayaram and sixteen
   others, Clare Palmer among them (2025), *Science* 388(6748),
   707-709. Named in the exchange "Parasitic life strategies"
-  (2026-12-09), A13 §1 (line 1870): environmental philosophers,
+  (2026-12-08), A13 §1 (line 1870): environmental philosophers,
   bioethicists and conservation biologists ask whether deliberately
   extinguishing a species can be permissible, with the New World
   screwworm, an obligate parasite of warm-blooded animals, as a

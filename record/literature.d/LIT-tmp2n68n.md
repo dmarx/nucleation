@@ -29,7 +29,7 @@ keywords: ['trust', 'vulnerability', 'goodwill', 'exploitation']
 implementations: []
 summary: >-
   Annette C. Baier (1986), *Ethics* 96(2). Named in the exchange
-  "Parasitic life strategies" (2026-12-09), A9 §6 (line 1185): Baier
+  "Parasitic life strategies" (2026-12-08), A9 §6 (line 1185): Baier
   treats trust as vulnerability to another's conduct and goodwill,
   which makes cooperation possible and opens it to exploitation; the
   exchange reads brood parasitism as its biological analogue, care

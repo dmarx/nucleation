@@ -30,7 +30,7 @@ implementations: []
 summary: >-
   Elizabeth Brake (2010), chapter in *Procreation and Parenthood*,
   Oxford University Press, 151-177. Named in the exchange "Parasitic
-  life strategies" (2026-12-09), A9 §7 (line 1205): it pairs Brake's
+  life strategies" (2026-12-08), A9 §7 (line 1205): it pairs Brake's
   voluntarist account, on which parental obligations come from
   voluntarily taking up the role, with Porter's causal account, and
   says brood parasitism separates creating a dependent from providing

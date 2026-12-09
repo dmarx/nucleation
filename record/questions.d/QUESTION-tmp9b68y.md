@@ -10,7 +10,7 @@ line:
 - dependence-and-domination
 - transient-support
 summary: >-
-  A21 §X of the exchange "Parasitic life strategies" (ChatGPT, 2026-12-09),
+  A21 §X of the exchange "Parasitic life strategies" (ChatGPT, 2026-12-08),
   closing its answer to the owner's U11, "philosophical examinations of
   pet keeping": "Can one desire another being's happiness for its own sake
   while simultaneously desiring that its happiness remain dependent upon

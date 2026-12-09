@@ -33,7 +33,7 @@ implementations: []
 summary: >-
   Paul W. Taylor (1986), Princeton University Press; 25th anniversary
   edition, 2011. Named in the exchange "Parasitic life strategies"
-  (2026-12-09), A13 §8 (line 2013): organisms are teleological centres
+  (2026-12-08), A13 §8 (line 2013): organisms are teleological centres
   of life with a good of their own, conscious or not, so a tapeworm or
   parasitic wasp counts morally apart from its usefulness; Taylor's
   principles of self-defence and priority still allow protecting

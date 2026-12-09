@@ -37,7 +37,7 @@ summary: >-
   Peter Singer (1972), *Philosophy & Public Affairs* 1(3), 229-243;
   reprinted in *International Ethics*, Princeton University Press,
   247-262. Named in the exchange "Parasitic life strategies"
-  (2026-12-09), A9 §8 (line 1229): Singer's principle, that one ought
+  (2026-12-08), A9 §8 (line 1229): Singer's principle, that one ought
   to prevent serious harm when it costs nothing comparably
   significant, suggests the unwilling caregiver of an abandoned
   dependent acquires some duty to help, so the parasite exploits not

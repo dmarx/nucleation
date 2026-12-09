@@ -32,7 +32,7 @@ keywords: ['smallpox', 'eradication', 'virus stocks', 'deliberate extinction']
 implementations: []
 summary: >-
   David A. Koplow (2003), Berkeley: University of California Press.
-  Named in the exchange "Parasitic life strategies" (2026-12-09), A13
+  Named in the exchange "Parasitic life strategies" (2026-12-08), A13
   (line 2131): an extensive treatment of the ethical, legal and
   scientific arguments over deliberate viral extinction, the
   destruction of the remaining smallpox stocks. It bears on the

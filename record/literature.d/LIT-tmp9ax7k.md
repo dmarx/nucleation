@@ -33,7 +33,7 @@ keywords: ['sentience', 'precaution', 'invertebrates', 'moral uncertainty']
 implementations: []
 summary: >-
   Jonathan Birch (2024), Oxford University Press. Named in the
-  exchange "Parasitic life strategies" (2026-12-09), A11 §12 (line
+  exchange "Parasitic life strategies" (2026-12-08), A11 §12 (line
   1717): named for moral uncertainty about insect suffering: neither
   attributing severe suffering to a parasitized caterpillar or wasp
   nor dismissing it is justified, which matters when humans release

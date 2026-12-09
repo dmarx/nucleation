@@ -28,7 +28,7 @@ keywords: ['conservation killing', 'brown-headed cowbird', 'Kirtland''s warbler'
 implementations: []
 summary: >-
   John A. Vucetich and Michael Paul Nelson (2007), *Oikos*. Named in
-  the exchange "Parasitic life strategies" (2026-12-09), A9 §3 (line
+  the exchange "Parasitic life strategies" (2026-12-08), A9 §3 (line
   1103): a conservation scientist and an environmental philosopher
   examine killing animals for conservation, among their cases the
   killing of brown-headed cowbirds to protect Kirtland's warblers from

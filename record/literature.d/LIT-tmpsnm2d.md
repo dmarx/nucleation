@@ -38,7 +38,7 @@ keywords: ['problem of evil', 'systemic evil', 'atheism', 'existential optimism'
 implementations: []
 summary: >-
   Yujin Nagasawa (2024), Oxford University Press. Named in the
-  exchange "Parasitic life strategies" (2026-12-09), A11 §2 (line
+  exchange "Parasitic life strategies" (2026-12-08), A11 §2 (line
   1439): its chapter 5, "The Problem of Systemic Evil", discusses
   ichneumon wasps to develop systemic evil, suffering built into the
   organization of biological processes rather than harmful events, a
