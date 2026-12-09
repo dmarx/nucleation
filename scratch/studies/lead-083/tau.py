@@ -121,7 +121,7 @@ def run_kink_rel():
 
 
 # --------------------------------------------------- transfer entropy
-def lin_te_cv(y, own, src):
+def lin_te_cv(y, own, src, max_src=None):
     """Cross-validated linear-Gaussian transfer entropy, in nats.
 
     y: target future, shape (n, dy). own: the target's own past, (n, do).
@@ -132,6 +132,17 @@ def lin_te_cv(y, own, src):
     """
     n = len(y)
     h = n // 2
+    if max_src is not None and src.shape[1] > max_src:
+        # reduce the source to its leading principal components, fitted on
+        # the training half only, so the held-out score stays honest and
+        # near-collinear features (phi and phi^3 in the vacuum) cannot blow
+        # up the fit
+        mu = src[:h].mean(axis=0)
+        sd = src[:h].std(axis=0)
+        sd[sd < 1e-12] = 1.0
+        Z = (src - mu) / sd
+        _, _, Vt = np.linalg.svd(Z[:h], full_matrices=False)
+        src = Z @ Vt[:max_src].T
 
     def resid_cov(X):
         X = np.column_stack([np.ones(n), X])
@@ -173,7 +184,7 @@ def macro_phase(rec, G):
     return R, psi
 
 
-def te_for_group(rec, G, env, own_lags=2):
+def te_for_group(rec, G, env, own_lags=2, max_src=None):
     """TE into the macro variable (R_G, dpsi_G) of group G, from env and
     from the whole micro state. Source features: cos and sin of each
     oscillator's phase relative to psi_G, at the previous sample."""
@@ -186,12 +197,12 @@ def te_for_group(rec, G, env, own_lags=2):
     L = own_lags
     y = V[L:]
     own = lagged(V, L)
-    return dict(from_rest=lin_te_cv(y, own, feat_env[L - 1:-1]),
-                from_micro=lin_te_cv(y, own, feat_all[L - 1:-1]),
+    return dict(from_rest=lin_te_cv(y, own, feat_env[L - 1:-1], max_src),
+                from_micro=lin_te_cv(y, own, feat_all[L - 1:-1], max_src),
                 n=int(len(y)))
 
 
-def run_te_osc(arm, D=0.005, T=2000.0, dt=0.05, every=10, ncontrast=5):
+def run_te_osc(arm, D=0.005, T=2000.0, dt=0.05, every=10, ncontrast=5, max_src=None):
     omega, Kmat, th1, full, freq, _, _ = study.baseline(arm)
     N = len(omega)
     F = study.forms(arm, freq, omega)
@@ -204,11 +215,11 @@ def run_te_osc(arm, D=0.005, T=2000.0, dt=0.05, every=10, ncontrast=5):
     still = int(np.sum(np.abs(f[F] - Om) < 0.01))
     res = dict(D=D, T=T, sample_interval=dt * every, form_size=int(len(F)),
                form_members_still_locked=still,
-               form=te_for_group(rec, F, rest))
+               max_src=max_src, form=te_for_group(rec, F, rest, max_src=max_src))
     rr = []
     for _ in range(ncontrast):
         G = np.sort(rng.choice(N, len(F), replace=False))
-        rr.append(te_for_group(rec, G, np.setdiff1d(np.arange(N), G)))
+        rr.append(te_for_group(rec, G, np.setdiff1d(np.arange(N), G), max_src=max_src))
     res["random_same_size"] = dict(
         from_rest=[r["from_rest"] for r in rr], from_micro=[r["from_micro"] for r in rr])
     return res
@@ -251,6 +262,10 @@ def te_scalar(k, rec, macro, own_lags=2):
 
 
 def run_te_kink(h=0.5, Tn=0.05, T=2000.0, every_t=0.5):
+    """First pass, kept for the record: features in the lattice frame.
+    The kink wanders (X over [-3.7, 15.2] at Tn = 0.05), so the regression
+    on fixed sites is not stationary and the held-out half scores it
+    below the own-past model (negative TE). Superseded by run_te_kink_co."""
     rng = np.random.default_rng(30)
     k, rec = kink_sde(h, Tn, T, every_t, rng)
     X = kink_position(k, rec)
@@ -268,9 +283,61 @@ def run_te_kink(h=0.5, Tn=0.05, T=2000.0, every_t=0.5):
                 n=int(len(X) - 3))
 
 
+def comoving(k, rec, X, offsets):
+    """The field at x = X_t + offsets, by linear interpolation, per sample."""
+    xs = np.concatenate(([-k.L / 2], k.x, [k.L / 2]))
+    out = np.empty((len(rec), len(offsets)))
+    for t, phi in enumerate(rec):
+        p = np.concatenate(([-1.0], phi, [1.0]))
+        out[t] = np.interp(X[t] + offsets, xs, p)
+    return out
+
+
+def te_from(macro, feat, own_lags=2, max_src=None):
+    V = np.column_stack([macro[1:], np.diff(macro)])
+    f = feat[1:]
+    L = own_lags
+    return lin_te_cv(V[L:, 1:], lagged(V, L), f[L - 1:-1], max_src)
+
+
+def run_te_kink_co(h=0.5, Tn=0.05, T=2000.0, every_t=0.5, max_src=None):
+    """TE into the kink's position from the field around it, read in the
+    kink's own frame (stationary), against two variables that are not
+    modes: the field one unit from the centre, also co-moving, and the
+    integral of the field over a segment that stays in the vacuum."""
+    rng = np.random.default_rng(31)
+    k, rec = kink_sde(h, Tn, T, every_t, rng)
+    X = kink_position(k, rec)
+    off = np.arange(-8.0, 8.0 + 1e-9, h)
+    co = comoving(k, rec, X, off)
+    feat_co = np.column_stack([co, co ** 3])
+    i1 = int(np.argmin(np.abs(off - 1.0)))
+    near = co[:, i1]
+    others = np.delete(np.arange(len(off)), i1)
+    feat_near = np.column_stack([co[:, others], co[:, others] ** 3])
+    lo = -18.0 if X.min() > -10 else 12.0
+    vac = (k.x >= lo) & (k.x <= lo + 6.0)
+    Yvac = k.h * rec[:, vac].sum(axis=1)
+    feat_all = np.column_stack([rec, rec ** 3])
+    feat_all_minus = feat_all[:, np.r_[~vac, ~vac]]
+    return dict(h=h, Tn=Tn, T=T, sample_interval=every_t,
+                X_range=[float(X.min()), float(X.max())], vacuum_segment=[lo, lo + 6.0],
+                max_src=max_src,
+                te_kink_position_from_field=te_from(X, feat_co, max_src=max_src),
+                te_field_one_unit_from_centre_from_rest=te_from(near, feat_near, max_src=max_src),
+                te_vacuum_segment_from_rest_of_field=te_from(Yvac, feat_all_minus, max_src=max_src),
+                n=int(len(X) - 3))
+
+
 # ------------------------------------------------------------------ driver
 ITEMS = [("null", "B"), ("null", "C"), ("swap", "B"), ("window", "B"),
-         ("kink", "rel"), ("te", "B"), ("te", "C"), ("te", "A")]
+         ("kink", "rel"), ("te", "B"), ("te", "C"), ("te", "A"),
+         ("te", "B|0.05"), ("te", "C|0.05"), ("teco", "A|0.05"), ("teco", "A|0.02"),
+         # second pass: source reduced to 40 principal components (fitted
+         # on the training half), the estimator the CASE reports
+         ("tepca", "B|0.005"), ("tepca", "C|0.005"), ("tepca", "B|0.05"),
+         ("tepca", "C|0.05"), ("tepca", "A|0.05|0.5"), ("tepca", "A|0.02|0.5"),
+         ("tepca", "A|0.05|0.1")]
 
 
 def run(kind, arg):
@@ -283,7 +350,17 @@ def run(kind, arg):
     if kind == "kink":
         return run_kink_rel()
     if kind == "te":
-        return run_te_kink() if arg == "A" else run_te_osc(arg)
+        if arg == "A":
+            return run_te_kink()
+        a, _, D = arg.partition("|")
+        return run_te_osc(a, D=float(D)) if D else run_te_osc(a)
+    if kind == "tepca":
+        parts = arg.split("|")
+        if parts[0] == "A":
+            return run_te_kink_co(Tn=float(parts[1]), every_t=float(parts[2]), max_src=40)
+        return run_te_osc(parts[0], D=float(parts[1]), max_src=40)
+    if kind == "teco":
+        return run_te_kink_co(Tn=float(arg.split("|")[1]))
 
 
 def main(only=None):

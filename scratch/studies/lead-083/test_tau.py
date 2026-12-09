@@ -50,3 +50,27 @@ def test_lagged_aligns_rows():
     L = tau.lagged(x, 2)
     assert L.shape == (8, 2)
     assert L[0].tolist() == [1.0, 0.0]
+
+
+def test_comoving_reads_the_profile_in_the_kink_frame():
+    k = study.Kink(0.5)
+    X = np.array([-2.0, 3.0])
+    rec = np.array([np.tanh((k.x - x) / np.sqrt(2)) for x in X])
+    off = np.array([-1.0, 0.0, 1.0])
+    co = tau.comoving(k, rec, X, off)
+    want = np.tanh(off / np.sqrt(2))
+    assert np.allclose(co[0], want, atol=0.02) and np.allclose(co[1], want, atol=0.02)
+
+
+def test_te_pca_reduction_keeps_a_real_source():
+    c = 0.8
+    x, y = _var(20000, c, seed=1)
+    rng = np.random.default_rng(2)
+    # 60 junk columns of rank 5 plus faint noise: the leading 10 principal
+    # components hold the junk's 5 directions and x's own
+    latent = rng.standard_normal((len(x) - 1, 5))
+    junk = latent @ rng.standard_normal((5, 60)) + 0.01 * rng.standard_normal((len(x) - 1, 60))
+    src = np.column_stack([x[:-1], junk])
+    te_full = tau.lin_te_cv(y[1:, None], y[:-1, None], x[:-1, None])
+    te_pca = tau.lin_te_cv(y[1:, None], y[:-1, None], src, max_src=10)
+    assert abs(te_pca - te_full) < 0.02
