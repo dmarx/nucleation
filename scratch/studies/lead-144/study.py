@@ -294,7 +294,7 @@ def recovery(B, M):
     return nfeat, float(np.mean(js))
 
 
-def run_item(world, seed):
+def run_item(world, seed, joint_iters=0):
     rng = np.random.default_rng(seed)
     M, Adj = make_org(rng)
     c, g = world_params(world, Adj, M)
@@ -465,6 +465,64 @@ def run_item(world, seed):
     cuts = {"F-raw/exo": np.zeros(G), "F-raw/con": con_cuts, "F-self": np.zeros(G),
             "R": r_cuts, "FR": fr_cuts, "FR-oracle": or_cuts, "R-int": int_cuts}
     preds = {"F-raw": pred_raw, "F-self": pred_self, "R": pred_r, "FR": pred_fr}
+    nfeat = {"F-raw": nfeat_raw, "F-self": nfeat_self, "FR": nfeat_fr}
+    jacs = {"F-raw": jac_raw, "F-self": jac_self, "FR": jac_fr}
+    offd = {"R": Ar, "FR": Afr, "FR-oracle": Aor, "R-int": Aint}
+    extra = {}
+    if joint_iters:
+        # run of 2026-12-09: the joint state-space arm, on its own generator so
+        # every arm above is as in the run of 2026-11-22
+        import joint
+        rngj = np.random.default_rng(10_000 + seed)
+        tj = time.time()
+        jm = joint.fit_joint(Xtr, mask, rngj, Ar, fr["A0"], iters=joint_iters)
+        def j_cuts(m):
+            S0 = joint.joint_cov(m)
+            out_ = []
+            for gr in range(G):
+                mem = np.flatnonzero(M[:, gr])
+                A2 = m["A"].copy()
+                for i in mem:
+                    for j in mem:
+                        if i != j:
+                            A2[i, j] = 0
+                out_.append(within_corr(joint.joint_cov(m, A2), mem) - within_corr(S0, mem))
+            return np.array(out_)
+
+        def feat_share(m):
+            S0 = joint.joint_cov(m)
+            S_nf = joint.joint_cov(dict(m, Lam=m["Lam"][:, :0], phi=m["phi"][:0]))
+            return float(1 - np.trace(S_nf) / np.trace(S0))
+
+        imp["J"] = impulse(jm["A"])
+        cuts["J"] = j_cuts(jm)
+        preds["J"] = joint.joint_pred(jm, Xte)
+        nfeat["J"], jacs["J"] = recovery(jm["B"], M)
+        offd["J"] = jm["A"]
+        smp = jm["samples"]
+        imp["J-avg"] = np.mean([impulse(m["A"]) for m in smp], 0)
+        cuts["J-avg"] = np.mean([j_cuts(m) for m in smp], 0)
+        preds["J-avg"] = np.mean([joint.joint_pred(m, Xte) for m in smp], 0)
+        nfeat["J-avg"] = float(np.mean([recovery(m["B"], M)[0] for m in smp]))
+        jacs["J-avg"] = float(np.mean([recovery(m["B"], M)[1] for m in smp]))
+        offd["J-avg"] = np.mean([m["A"] for m in smp], 0)
+        extra["feat_var_share"] = {"J": feat_share(jm),
+                                   "J-avg": float(np.mean([feat_share(m) for m in smp]))}
+        wg = ((M @ M.T) > 0) & ~np.eye(N, dtype=bool)
+        extra["within_group_A"] = dict(
+            {k: float(v[wg].mean()) for k, v in offd.items()},
+            truth=float(A_true[wg].mean()))
+        extra["joint_chain_cut_mae"] = {n: float(np.mean(np.abs(j_cuts(c) - true_cuts)))
+                                        for n, c in jm["chains"].items()}
+        # the true model's marginal likelihood in the joint model's own terms
+        # (driver d = 0.6 s, so Lam = 0.6 g M / sd), beside the chains'
+        Lam_t = (0.6 * g * M / sd[:, None]) if g > 0 else np.zeros((N, 0))
+        Yt = Xtr[1:] - Xtr[:-1] @ A_true.T
+        extra["joint_ll_truth"] = float(joint.kalman(Yt, Lam_t, 1 / sd ** 2,
+                                                     np.full(Lam_t.shape[1], PHI_D))[0])
+        extra["joint_chain"] = jm["chain"]
+        extra["joint_ll_chains"] = jm["ll_chains"]
+        extra["joint_secs"] = time.time() - tj
 
     out = {
         "world": world, "seed": seed, "c": c, "g": g,
@@ -477,20 +535,18 @@ def run_item(world, seed):
         "cut_mae": {k: float(np.mean(np.abs(v - true_cuts))) for k, v in cuts.items()},
         "pred_cut_mean": {k: float(v.mean()) for k, v in cuts.items()},
         "r2_onestep": {k: float(one_step_r2(Xte, v)) for k, v in preds.items()},
-        "n_features": {"F-raw": nfeat_raw, "F-self": nfeat_self, "FR": nfeat_fr},
-        "group_jaccard": {"F-raw": jac_raw, "F-self": jac_self, "FR": jac_fr},
-        "offdiag_abs_mean": {
-            "R": float(np.abs(Ar[~np.eye(N, dtype=bool)]).mean()),
-            "FR": float(np.abs(Afr[~np.eye(N, dtype=bool)]).mean()),
-            "FR-oracle": float(np.abs(Aor[~np.eye(N, dtype=bool)]).mean()),
-            "R-int": float(np.abs(Aint[~np.eye(N, dtype=bool)]).mean()),
-            "truth": float(np.abs(A_true[~np.eye(N, dtype=bool)]).mean())},
+        "n_features": nfeat,
+        "group_jaccard": jacs,
+        "offdiag_abs_mean": dict(
+            {k: float(np.abs(v[~np.eye(N, dtype=bool)]).mean()) for k, v in offd.items()},
+            truth=float(np.abs(A_true[~np.eye(N, dtype=bool)]).mean())),
         "secs": time.time() - t0,
     }
+    out.update(extra)
     return out
 
 
-def main(path, worlds, seeds):
+def main(path, worlds, seeds, joint_iters=0):
     done = set()
     if os.path.exists(path):
         with open(path) as fh:
@@ -502,7 +558,7 @@ def main(path, worlds, seeds):
         for w in worlds:
             if (w, seed) in done:
                 continue
-            r = run_item(w, seed)
+            r = run_item(w, seed, joint_iters)
             with open(path, "a") as fh:
                 fh.write(json.dumps(r) + "\n")
             print(w, seed, round(r["secs"], 1), flush=True)
@@ -512,4 +568,5 @@ if __name__ == "__main__":
     path = sys.argv[1]
     nseeds = int(sys.argv[2]) if len(sys.argv) > 2 else 8
     worlds = sys.argv[3].split(",") if len(sys.argv) > 3 else ["coupled", "driver", "mixed"]
-    main(path, worlds, range(nseeds))
+    joint_iters = int(sys.argv[4]) if len(sys.argv) > 4 else 0
+    main(path, worlds, range(nseeds), joint_iters)
