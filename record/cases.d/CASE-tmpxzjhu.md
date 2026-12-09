@@ -199,3 +199,24 @@ Reviewed by the owner on 2026-12-09: "the three arms look fine, go ahead
 and supersede claim-157 and launch the new experiment". The main run may
 start. Under ADR-tmpzir9r, the executed study cites this design and
 reports every deviation from it.
+
+## Note of 2026-12-09: run, all three arms inconclusive
+
+<!-- inactive-ok-block: CASE-tmp762d6 — new; the executed study, filed by the lead's run of 2026-12-09 -->
+CASE-tmp762d6 is the run of this design. Each arm's positive control failed:
+- **Arm 1.** The two-block control clears in 1, 0 and 0 seeds of 12, and
+  the one-way drive in 0, 0 and 0.
+- **Arm 2.** The block control is separated in 11, 11 and 4 seeds. The
+  negative control's κ < 0.5 holds in 9, 5 and 7.
+- **Arm 3.** Its control is arm 1's block.
+
+So under this design's rules every arm is inconclusive. The open
+parameters were fixed before the run, and the executed study lists them.
+One crash was fixed and the crashed runs repeated: a conjugate eigenvalue
+pair gives δ̂ = 0, and that fix cannot move a verdict.
+
+The run also brought two features of the design to light. Neither was
+changed:
+- s² and σ² are in different units, so τ depends on the time unit.
+- One 200-unit window leaves each coefficient of an N × N estimate with
+  more noise than the oscillators' couplings carry.

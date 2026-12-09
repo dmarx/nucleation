@@ -158,9 +158,15 @@ outcome statistic was seen.
   fact: estimation noise inflates ε̂ on the oscillator models (block
   control ε̂ about 2.6 to 5 against a true 0.05).
 
+- Filed: CASE-tmp762d6 (executed-study, documented, variant_of
+  CASE-334); dated notes on LEAD-083, CASE-tmpxzjhu, CLAIM-tmplvfgm,
+  CLAIM-tmpktvg0, QUESTION-218; changelog fragment
+  record/changelog.d/lead-083-three-arms.md. No new claim: no verdict
+  says anything the existing claims do not. No status changed.
+
 ### Next
 
-- File the CASE, dated notes, changelog.
+- Report to the caller. Nothing else on this branch.
 
 ## Earlier run (2026-11-22, branch claude/lead-083-closed-mode)
 

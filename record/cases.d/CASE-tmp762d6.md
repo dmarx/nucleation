@@ -43,7 +43,7 @@ summary: >-
   failed. The study and its wording are the assistant's (Claude, in this
   session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CASE-334 CASE-tmpxzjhu ADR-tmpzir9r CLAIM-157 CLAIM-904 CLAIM-167 CLAIM-tmplvfgm CLAIM-tmpktvg0 — Proposed, Superseded or new; the study this reruns, its pre-registration and the decision it applies, and the claims tested or used as controls -->
+<!-- inactive-ok-file: CASE-334 CASE-tmpxzjhu ADR-tmpzir9r CLAIM-157 CLAIM-tmplvfgm CLAIM-tmpktvg0 — Proposed, Superseded or new; the study this reruns, its pre-registration and the decision it applies, and the claims tested or used as controls -->
 
 # CASE-tmp762d6: Three arms of the block test with noise: necessity and sufficiency
 
