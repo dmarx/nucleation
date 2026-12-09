@@ -63,3 +63,25 @@
 ## Next
 
 - Report to the lead. No pull request (the lead opens it).
+
+# Second run: LEAD-077's remainder and LEAD-350 (2026-12-09)
+
+- Leads: LEAD-077 (remainder of its note of 2026-11-22) and LEAD-350, run as
+  one study.
+- Branch: claude/lead-077-350-router-governance (from origin/staging).
+- Task: (1) LEAD-077's remainder: governance whose procedure is alpha-Rank or
+  Nash averaging under cycles and duplication; unknown or zero audit
+  propensities; an entrenchment arm with training rate and capacity swept;
+  CASE-158's grant-reset counterfactual. (2) LEAD-350: matched routing and
+  governance where evaluation is incomplete, endogenous or contested, scored
+  on independently specified criteria (held-out truth), router matched on
+  information, delay and cost. File results; dated notes on both leads; no
+  status or stage change; alternatives for CLAIM-467 / CLAIM-1754 readings.
+- Checked before building: no filing after 2026-11-22 on CLAIM-467,
+  CLAIM-906, CLAIM-1754, CASE-158 or QUESTION-271 does any of this.
+
+## Done (second run)
+
+## Next (second run)
+
+- Design and code the new arms (study2.py), tests, smoke, grid, analysis.
