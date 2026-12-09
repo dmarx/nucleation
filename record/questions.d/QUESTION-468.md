@@ -230,3 +230,43 @@ test. Part 3 is untouched: the paper asks educators to question
 themselves and names no bearer of a remedy. Relation written: bears_on
 from [THEORY-2616](../theory.d/THEORY-2616.md). Whether Berenstain's own text says what makes the
 labour exploitation rather than merely unpaid stays open until it is read.
+
+## Note of 2026-12-09: the exchange "Parasitic life strategies", A3 §8 and "Toward a philosophy of parasitism"
+
+A3 of the exchange (ChatGPT, 2026-12-08), at the owner's U2, "tell me
+about philosophers who have applied moral analyses to these
+relationships", bears on two parts of this question.
+
+**A candidate standard (part 2).** A3 §8 reads van Donselaar's *The Right
+to Exploit: Parasitism, Scarcity, Basic Income* (2009) as examining
+"situations in which someone benefits from another person's existence or
+activities while making that person worse off than they would otherwise
+have been", with the example of "someone acquiring control over a
+resource they do not actually need, solely because they know someone else
+will pay them for access". That is a counterfactual standard, the other
+party's position had the beneficiary been absent, of the kind TERM-123
+asks to be declared with each judgment. A's gloss, "A morally problematic
+form of parasitism occurs when someone manufactures or exploits another's
+dependency for personal gain", joins it to CLAIM-670's mechanism. The
+work is unregistered and unread here; whether van Donselaar states the
+baseline so is for its reading.
+
+**What separates exploitation from dependence (part 1).** A3's synthesis,
+which A labels "my synthesis rather than an established philosophical
+taxonomy", tabulates mutualism, commensalism, parasitism, altruism and
+spite by who benefits and who is harmed, then says "biological outcomes
+alone cannot capture intention, consent, responsibility, fairness or
+autonomy": "a child depends extensively on its parents' resources, but we
+would not ordinarily consider that dependence immoral. Conversely, an
+exploitative commercial arrangement might benefit both parties and still
+be unjust because of the unequal distribution of power." It ends on this
+question's first part in other words: "**At what point does the
+unavoidable interdependence of living beings become morally unjustifiable
+exploitation?**" A gives no answer. The pair of examples supports what
+the record already holds, that the mark is not the size or the
+direction of benefit (CLAIM-690's control of the terms); A adds no test.
+
+QUESTION-tmp9eh28, filed from A5 of the same exchange, refines this
+question for the case where the exploiter cannot leave the relationship.
+The connections are the assistant's (Claude, in this session). The
+question stays Open.
