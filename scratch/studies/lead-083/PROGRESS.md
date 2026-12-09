@@ -112,6 +112,20 @@ outcome statistic was seen.
 15. **Main seeds** 1–12; rng = default_rng([model, seed, level]) for
     noise, default_rng([model, seed]) for frequencies.
 
+### Deviations found during the run
+
+1. **δ̂ = 0 crashed 40 of 288 items** (ZeroDivisionError: 11 cluster, 26
+   negative-control, 3 block-control items). In those the two slowest
+   eigenvalues of the estimated Â[G,G] were a complex-conjugate pair, so
+   δ̂ = 0 under study.py's definition (real parts, a pair counted as two),
+   ρ̂ = 0, the delta-method gradient vanishes and σ² = 0. The fix sets
+   τ = ∞ when σ² = 0. It cannot move a verdict: ρ̂ = 0 is "fails" under
+   any τ ≥ 0 and is never above a null's 99th percentile. The errored
+   items were rerun unchanged (same seeds; the first lines stay in
+   arms_results.jsonl and the later line for a key is the one read).
+   The definition of δ was not changed. Seen after the first outcome
+   statistics; it decides no verdict.
+
 ### Done
 
 - Read the skill (from this branch), CASE-tmpxzjhu with its Review,

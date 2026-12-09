@@ -140,7 +140,13 @@ def boot_var(A, G, s2, C, rng, ndraw=NBOOT):
 
 def tau(prior_var, sigma2):
     """CLAIM-154's threshold, tau^2 = ln(s^2 / sigma^2); taken as 0 where the
-    data add no information (s^2 <= sigma^2), PROGRESS.md choice 6."""
+    data add no information (s^2 <= sigma^2), PROGRESS.md choice 6.
+    sigma2 = 0 happens only where the delta method breaks down, at
+    delta-hat = 0 (the two slowest eigenvalues a conjugate pair); tau is
+    then infinite. Since rho-hat = 0 there, the verdict is "fails" for any
+    sigma2, so this only stops the crash (PROGRESS.md, deviation 1)."""
+    if sigma2 <= 0:
+        return float("inf")
     return float(np.sqrt(max(np.log(prior_var / sigma2), 0.0)))
 
 
@@ -568,12 +574,16 @@ def run_main(procs=4):
 
 # ================================================================ io
 def _keys(path):
+    """Keys already written without an error; an errored item is rerun and
+    its new line, written later, is the one readers keep (last line wins)."""
     keys = set()
     if os.path.exists(path):
         with open(path) as fh:
             for line in fh:
                 if line.strip():
-                    keys.add(json.loads(line)["key"])
+                    d = json.loads(line)
+                    if "error" not in d["result"]:
+                        keys.add(d["key"])
     return keys
 
 
