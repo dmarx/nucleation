@@ -69,3 +69,15 @@
 - Search: Schopenhauer (Haldane & Kemp), Gould, Leopold, Rolston 1988, Wille
 
 ## Choices
+
+## Codes opened (luria new)
+
+LIT-tmpqoeh9 Rolston 1991; NOTEs: tmpg4925 Darwin, tmpn5bx1 Nagasawa,
+tmpnj3oy Schopenhauer, tmpi4ntl Leopold, tmp90v1q Rolston 1991, tmp5zvz4
+Birch; THEORYs: tmpidt1t Darwin, tmpvxx9c Nagasawa, tmpztk04 Schopenhauer,
+tmppp3o8 Leopold, tmpyedz7 Rolston 1991, tmp5t6fj Birch; CLAIMs: tmptmnkt
+(part 1: axiological evil without chooser), tmp4wvfv (part 1: only a
+harm, evil needs chooser or expectation), tmpo25j2 (part 2: system
+privileged in wild nature, Rolston), tmpic1lg (part 2: no privileged
+level), tmpla60c (part 3: Birch); ARGs tmpsjc1y, tmpcc771, tmpn2a7o,
+tmptn7mq. Filed: Darwin (NOTE, THEORY, LIT-4091 v2).
