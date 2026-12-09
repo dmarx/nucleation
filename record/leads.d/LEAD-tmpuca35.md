@@ -17,11 +17,9 @@ method:
 delegation: human
 blocked_on: >-
   Copies of Gould's "Nonmoral Nature" (Hen's Teeth and Horse's Toes,
-  1983), Leopold's A Sand County Almanac (1949), Rolston's Environmental
-  Ethics (1988) and Wille (2015), for which no open copy is known, and an
-  English translation of Schopenhauer's World as Will and Representation
-  vol. I §27. Darwin's letter, Nagasawa (2024) and Birch (2024) are open
-  and can be read first.
+  1983), Rolston's Environmental Ethics (1988) and Wille (2015), for which
+  no lawful copy was found on 2026-12-09. Leopold's essay and Haldane and
+  Kemp's Schopenhauer were found and read.
 urgency: high
 priority: 15
 tags:
