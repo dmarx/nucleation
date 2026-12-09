@@ -31,7 +31,7 @@ summary: >-
   Theorem 8 of Dwork and colleagues' NeurIPS paper, constant for constant,
   and Lemma 24 there uses it within its hypotheses but for one constant.
 ---
-<!-- inactive-ok-file: CLAIM-1968 CLAIM-1970 THEORY-tmp56jtl CLAIM-tmp54sd0 — Proposed; the claims and the expected reading this reading bears on -->
+<!-- inactive-ok-file: CLAIM-1968 CLAIM-1970 CLAIM-tmp54sd0 — Proposed; the claims this reading bears on -->
 
 # NOTE-tmpd9zw6: Nissim and Stemmer — On the generalization properties of differential privacy
 
