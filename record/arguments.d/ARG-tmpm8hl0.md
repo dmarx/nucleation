@@ -23,7 +23,7 @@ date: '2026-12-09'
 line:
 - harmful-species
 summary: >-
-  The support for CLAIM-tmp6xlma, filed by the lead's run of 2026-12-09.
+  The support for [CLAIM-tmp6xlma](../claims.d/CLAIM-tmp6xlma.md), filed by the lead's run of 2026-12-09.
   The works say what the claim needs, in context and in scope; but the
   claim leans on Rolston for the step from a lineage's identity to its
   value, which he asserts, and the survey only shows the position is
@@ -38,14 +38,14 @@ summary: >-
 
 ## The inference
 
-Rolston (THEORY-tmpt5rac) holds that a species is a lineage whose value
+Rolston ([THEORY-tmpt5rac](../theory.d/THEORY-tmpt5rac.md)) holds that a species is a lineage whose value
 its members do not exhaust, that extinction is "a kind of superkilling",
 and that the duty not to cause it "can be overridden, for example with
-pests or disease organisms". Wienhues (THEORY-tmp6484v) holds that even a
+pests or disease organisms". Wienhues ([THEORY-tmp6484v](../theory.d/THEORY-tmp6484v.md)) holds that even a
 justified eradication of a vector loses "something of moral value ...
 (e.g. in terms of the species)", distinct from the members' standing. The
-survey (THEORY-tmph2pur) reports the same exception allowed by Rolston
-(2001) and Smith (2016). Together they state CLAIM-tmp6xlma: distinct,
+survey ([THEORY-tmph2pur](../theory.d/THEORY-tmph2pur.md)) reports the same exception allowed by Rolston
+(2001) and Smith (2016). Together they state [CLAIM-tmp6xlma](../claims.d/CLAIM-tmp6xlma.md): distinct,
 defeasible, with a residue.
 
 ## Critical questions
@@ -69,6 +69,6 @@ defeasible, with a residue.
   survey do not supply the missing argument; they report Rolston and
   Smith. So the inference is good as far as "the strongest pro-species
   account, and a later biocentric one, hold this", and the claim is as
-  strong as that account. Pugh (THEORY-tmp6yl09) gives the defeasibility
+  strong as that account. Pugh ([THEORY-tmp6yl09](../theory.d/THEORY-tmp6yl09.md)) gives the defeasibility
   no independent support: he grants the value only "even if we accept"
   it.

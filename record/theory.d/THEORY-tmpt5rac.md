@@ -38,7 +38,7 @@ bears_on:
 corroborates:
 - CLAIM-1991
 summary: >-
-  Rolston (1985), LIT-4016, read in full in NOTE-tmpkz0u2 from a scan of the
+  Rolston (1985), [LIT-4016](../literature.d/LIT-4016.md), read in full in [NOTE-tmpkz0u2](../notes.d/NOTE-tmpkz0u2.md) from a scan of the
   published article in Colorado State's repository. Interpretive: a
   philosophical argument from the biology of species, whose step from a
   lineage's biological identity to its value is asserted rather than
@@ -47,14 +47,13 @@ summary: >-
   value, and its value can be outweighed.
 ---
 
-<!-- inactive-ok-file: CLAIM-1991 — Proposed, Deferred or new; filed or cited by the lead's run of 2026-12-09 -->
 
 # THEORY-tmpt5rac: A species is a lineage that bears value its members do not exhaust, and the duty not to end one is prima facie, overridable for pests and disease organisms
 
 ## Source
 
 Holmes Rolston III (1985), "Duties to Endangered Species", *BioScience*
-35(11), 718-726, LIT-4016. Read in NOTE-tmpkz0u2.
+35(11), 718-726, [LIT-4016](../literature.d/LIT-4016.md). Read in [NOTE-tmpkz0u2](../notes.d/NOTE-tmpkz0u2.md).
 
 ## The account
 

@@ -22,12 +22,12 @@ date: '2026-12-09'
 line:
 - harmful-species
 summary: >-
-  The support for CLAIM-tmpu0paj, filed by the lead's run of 2026-12-09.
+  The support for [CLAIM-tmpu0paj](../claims.d/CLAIM-tmpu0paj.md), filed by the lead's run of 2026-12-09.
   The works say less than the counter: Pugh doubts holistic moral status
   and argues any species value is outweighed, without denying it; the
   survey reports where most accounts locate value, without refuting the
   accounts that locate it in the species. The counter's own standing
-  lives in CLAIM-tmpu0paj and the thesis it objects to, CLAIM-tmp6xlma.
+  lives in [CLAIM-tmpu0paj](../claims.d/CLAIM-tmpu0paj.md) and the thesis it objects to, [CLAIM-tmp6xlma](../claims.d/CLAIM-tmp6xlma.md).
   The wording is the assistant's (Claude, in this session); adopting it
   is the owner's call.
 ---
@@ -38,15 +38,15 @@ summary: >-
 
 ## The inference
 
-Pugh (THEORY-tmp6yl09): a species' holistic sanctity is "a highly
+Pugh ([THEORY-tmp6yl09](../theory.d/THEORY-tmp6yl09.md)): a species' holistic sanctity is "a highly
 contestable mereological view; how could moral status be an emergent
 property of a species whose members do not have moral status?" The survey
-(THEORY-tmph2pur): "most arguments pertaining to the wrongness or badness
+([THEORY-tmph2pur](../theory.d/THEORY-tmph2pur.md)): "most arguments pertaining to the wrongness or badness
 of species extinctions are not primarily concerned with 'species' as
 such", Feinberg held the duty is owed to future humans, and Sandler grants
 species only the value people place on them. If no ground for a species'
 own value survives, what extinction loses is lost to members, variety,
-the future or valuers, which is CLAIM-tmpu0paj.
+the future or valuers, which is [CLAIM-tmpu0paj](../claims.d/CLAIM-tmpu0paj.md).
 
 ## Critical questions
 
@@ -65,5 +65,5 @@ the future or valuers, which is CLAIM-tmpu0paj.
 - **Does the claim lean on the reading for more than it holds?** Yes. The
   readings support "the denial is held, and the main affirmative account
   has an unargued step", not "no ground survives". The inference is
-  therefore weaker than ARG-tmpm8hl0's; it is filed so that the owner's
+  therefore weaker than [ARG-tmpm8hl0](ARG-tmpm8hl0.md)'s; it is filed so that the owner's
   choice between the two alternatives can see both supports.

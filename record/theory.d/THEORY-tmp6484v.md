@@ -34,7 +34,7 @@ source:
 bears_on:
 - QUESTION-tmpd5714
 summary: >-
-  Wienhues (2021), LIT-3918, read in full in NOTE-tmp8eh01 from the
+  Wienhues (2021), [LIT-3918](../literature.d/LIT-3918.md), read in full in [NOTE-tmp8eh01](../notes.d/NOTE-tmp8eh01.md) from the
   publisher's open-access chapter. Interpretive: a map of considerations
   from a biocentric standpoint, with no verdict. Of its four grounds one
   turns on the species and one on the members; the self-defence section,
@@ -48,7 +48,7 @@ summary: >-
 
 Anna Wienhues (2021), "The innocent mosquito? The environmental ethics of
 mosquito eradication", in Marcus Hall and Dan Tamir (eds.),
-*Mosquitopia*, Routledge, 195-210, LIT-3918. Read in NOTE-tmp8eh01.
+*Mosquitopia*, Routledge, 195-210, [LIT-3918](../literature.d/LIT-3918.md). Read in [NOTE-tmp8eh01](../notes.d/NOTE-tmp8eh01.md).
 
 ## The account
 

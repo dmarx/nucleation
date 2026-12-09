@@ -98,24 +98,24 @@ sentient, or not enough to matter against the disease burden.
 
 ## Bearing on the record
 
-- **QUESTION-tmpd5714, part 1 (evidence, and less than the lead
+- **[QUESTION-tmpd5714](../questions.d/QUESTION-tmpd5714.md), part 1 (evidence, and less than the lead
   expected).** The lead asked what Pugh concedes to the intrinsic value of
   a species. He concedes nothing outright. He doubts holistic moral status,
   allows "some reason to conserve" only as a supposition, and holds that
   reason outweighed for disease vectors by human health. He does not say
   the reason is real, so he is not a witness that extinction is a distinct
   but defeasible wrong; he is a witness that, if it is one, it is defeated
-  here. THEORY-tmp6yl09 is filed from it.
-- **QUESTION-tmpd5714, part 2 (evidence).** He separates the standing of
+  here. [THEORY-tmp6yl09](../theory.d/THEORY-tmp6yl09.md) is filed from it.
+- **[QUESTION-tmpd5714](../questions.d/QUESTION-tmpd5714.md), part 2 (evidence).** He separates the standing of
   the members (sentience) from any value of the species, and the killing
   of members from the phasing out of a species by infertility. The LIT's
   summary, from A13 §4 of the exchange "Parasitic life strategies", has
   the distinction drawn between an individual's right to live and a
   species' supposed right to exist; that is close, but Pugh speaks of
   moral status and reasons, not rights.
-- **QUESTION-tmpd5714, part 4 (evidence).** Irreversibility and uncertainty
+- **[QUESTION-tmpd5714](../questions.d/QUESTION-tmpd5714.md), part 4 (evidence).** Irreversibility and uncertainty
   enter only as an extrinsic reason, to be weighed with probabilities.
-- **QUESTION-tmpd5714, part 3 (background).** He considers eradication
+- **[QUESTION-tmpd5714](../questions.d/QUESTION-tmpd5714.md), part 3 (background).** He considers eradication
   only, and prefers pathogen resistance if it is as effective and less
   risky (p. 6): ending the relationship over ending the organism, as the
   question's part 3 asks, but on grounds of risk alone.

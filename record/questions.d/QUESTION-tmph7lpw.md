@@ -75,19 +75,19 @@ weighing needs this question's answer to parts 1 and 2.
 
 ## Note of 2026-12-09: Rolston, read on the level of reckoning
 
-Rolston (1985), read in NOTE-tmpkz0u2 for LEAD-tmphpys4, answers part 2
+Rolston (1985), read in [NOTE-tmpkz0u2](../notes.d/NOTE-tmpkz0u2.md) for [LEAD-tmphpys4](../leads.d/LEAD-tmphpys4.md), answers part 2
 for his position: the lineage, not only the organism, bears value. "The
 appropriate survival unit is the appropriate level of moral concern" and
 "The individual is subordinate to the species" (p. 724), and the value
 is placed partly in the species "in the system" and its speciating
 process (pp. 724-725), so he names more than one level and ranks them.
-THEORY-tmpt5rac is filed from it. For part 1, by contrast, Rolston holds
+[THEORY-tmpt5rac](../theory.d/THEORY-tmpt5rac.md) is filed from it. For part 1, by contrast, Rolston holds
 that extinction in nature "is no evil in the system; it is rather the key
 to tomorrow" (p. 724): harm to a species from nature is not an evil on
 his account, only human-caused extinction is a wrong. The survey
-(THEORY-tmph2pur) adds that most accounts of extinction's badness reckon
+([THEORY-tmph2pur](../theory.d/THEORY-tmph2pur.md)) adds that most accounts of extinction's badness reckon
 the loss at the individual, the variety or the relationship rather than
-the lineage, and Brown et al. (NOTE-tmp78ef6) make the host and its
-parasites together a unit of conservation. CLAIM-tmp6xlma, filed with
+the lineage, and Brown et al. ([NOTE-tmp78ef6](../notes.d/NOTE-tmp78ef6.md)) make the host and its
+parasites together a unit of conservation. [CLAIM-tmp6xlma](../claims.d/CLAIM-tmp6xlma.md), filed with
 these readings, makes the lineage a level of reckoning without making it
 the privileged one.

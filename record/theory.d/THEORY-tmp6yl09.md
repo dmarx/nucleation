@@ -32,7 +32,7 @@ source:
 bears_on:
 - QUESTION-tmpd5714
 summary: >-
-  Pugh (2016), LIT-4162, read in full in NOTE-tmpjb123 from the accepted
+  Pugh (2016), [LIT-4162](../literature.d/LIT-4162.md), read in full in [NOTE-tmpjb123](../notes.d/NOTE-tmpjb123.md) from the accepted
   manuscript in ORA. Interpretive: applied-ethics argument. It concedes a
   species' value only as a supposition ("even if we accept that we might
   have some reason to conserve a species"), so it is evidence that such
@@ -45,7 +45,7 @@ summary: >-
 
 Jonathan Pugh (2016), "Driven to extinction? The ethics of eradicating
 mosquitoes with gene-drive technologies", *Journal of Medical Ethics*,
-LIT-4162. Read in NOTE-tmpjb123 (accepted manuscript; pages cited are its
+[LIT-4162](../literature.d/LIT-4162.md). Read in [NOTE-tmpjb123](../notes.d/NOTE-tmpjb123.md) (accepted manuscript; pages cited are its
 own).
 
 ## The account

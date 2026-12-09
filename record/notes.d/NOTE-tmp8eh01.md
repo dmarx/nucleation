@@ -109,30 +109,30 @@ other chapters of the volume make, and says its verdict is
 
 ## Bearing on the record
 
-- **QUESTION-tmpd5714, part 1 (evidence).** Ground (2) gives a species
+- **[QUESTION-tmpd5714](../questions.d/QUESTION-tmpd5714.md), part 1 (evidence).** Ground (2) gives a species
   value distinct from its members' standing (endnote 3) and holds it
   defeasible, with Rolston, for disease organisms. The upshot says what is
-  lost is lost even when the loss is justified. THEORY-tmp6484v is filed
-  from it, and grounds CLAIM-tmp6xlma.
-- **QUESTION-tmpd5714, part 2 (evidence, for LEAD-tmpeumwb).** Ground (1)
+  lost is lost even when the loss is justified. [THEORY-tmp6484v](../theory.d/THEORY-tmp6484v.md) is filed
+  from it, and grounds [CLAIM-tmp6xlma](../claims.d/CLAIM-tmp6xlma.md).
+- **[QUESTION-tmpd5714](../questions.d/QUESTION-tmpd5714.md), part 2 (evidence, for [LEAD-tmpeumwb](../leads.d/LEAD-tmpeumwb.md)).** Ground (1)
   and the self-defence section turn on the members. The two senses of
   innocence are a direct answer to part 2's "harmful but innocent": on
   the hostage framing the harm is the pathogen's, which raises the bar for
   eliminating the vector.
-- **QUESTION-tmpd5714, part 3 (evidence).** The hostage framing names the
+- **[QUESTION-tmpd5714](../questions.d/QUESTION-tmpd5714.md), part 3 (evidence).** The hostage framing names the
   relationship (vector and pathogen) rather than the organism as the
   source of harm, and Monaghan's biocentric demand for
   "programs which make the mosquitoes malaria-resistant, if it is at all
   a possibility" (p. 204) prefers ending the relationship. Scope:
   defence by affected communities is narrower than "humanity"'s (p. 206).
-- **QUESTION-tmpd5714, part 4 (evidence).** Legitimacy and group consent
+- **[QUESTION-tmpd5714](../questions.d/QUESTION-tmpd5714.md), part 4 (evidence).** Legitimacy and group consent
   (p. 197), and irreversibility as a risk (p. 202).
-- **CLAIM-1984 (parallel).** It holds that innocence bears on blame and
+- **[CLAIM-1984](../claims.d/CLAIM-1984.md) (parallel).** It holds that innocence bears on blame and
   harm on the state of affairs, so neither settles the other. Wienhues's
   mosquito is innocent and harmful at once, and her hostage case adds a
   third party: the harm can belong to another organism using the
   innocent one. An analogy, so no relation is written.
-- **QUESTION-616, part 3 (parallel).** The host's defence against an
+- **[QUESTION-616](../questions.d/QUESTION-616.md), part 3 (parallel).** The host's defence against an
   innocent threat is the question's case seen from the defender's side;
   Wienhues reports the view that self-defence against innocent threats is
   contested (p. 205, endnote 8).

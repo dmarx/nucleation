@@ -119,7 +119,7 @@ value is given a footnote only.
 
 ## Bearing on the record
 
-- **QUESTION-tmpd5714, part 1 (evidence, the map).** It answers the
+- **[QUESTION-tmpd5714](../questions.d/QUESTION-tmpd5714.md), part 1 (evidence, the map).** It answers the
   lead's first request: the grounds the field recognizes are intrinsic
   (objective: Rolston, Smith; species' interests: Johnson), subjective
   final (Sandler), instrumental (variety, ecosystem function, future
@@ -128,23 +128,23 @@ value is given a footnote only.
   the survey's own reading most grounds, not only theirs, locate the value
   elsewhere. It places deliberate extinction of a harmful species as the
   standard exception, granted even by Rolston (2001) and Smith (2016).
-  THEORY-tmph2pur is filed from it.
-- **QUESTION-tmpd5714, part 3 (background).** The local and global
+  [THEORY-tmph2pur](../theory.d/THEORY-tmph2pur.md) is filed from it.
+- **[QUESTION-tmpd5714](../questions.d/QUESTION-tmpd5714.md), part 3 (background).** The local and global
   distinction is drawn, and local extinction of invasives is the survey's
   other justified case; it says nothing about the scope of a right of
   defence.
-- **QUESTION-tmph7lpw, part 2 (background).** Its conclusion bears on the
+- **[QUESTION-tmph7lpw](../questions.d/QUESTION-tmph7lpw.md), part 2 (background).** Its conclusion bears on the
   level of reckoning: the value lost in an extinction is reckoned at the
   individual, the relationship or the variety more often than at the
   lineage. Rolston is the exception.
-- **CLAIM-1991 (background).** Rolston's and Smith's accounts are the
-  ones on which a lineage has value its functions do not exhaust; NOTE-tmpkz0u2
+- **[CLAIM-1991](../claims.d/CLAIM-1991.md) (background).** Rolston's and Smith's accounts are the
+  ones on which a lineage has value its functions do not exhaust; [NOTE-tmpkz0u2](NOTE-tmpkz0u2.md)
   reads Rolston directly.
 - **Works it treats as central that the record does not hold**: Rolston
   1995 ("superkilling"), Rolston 2001 (the exception for pests and
   disease organisms), Smith 2016, Sandler 2012 (*The Ethics of Species*),
   Johnson 1991, Agar 2001, and Russow 1981 (which Pugh also cites).
-  Callies and Rohwer 2022 is held as LIT-4039 and Taylor 1986 as LIT-3893.
+  Callies and Rohwer 2022 is held as [LIT-4039](../literature.d/LIT-4039.md) and Taylor 1986 as [LIT-3893](../literature.d/LIT-3893.md).
 
 ## Limitations
 

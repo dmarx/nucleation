@@ -108,7 +108,7 @@ on this line, and the kind goes to the new one.
 
 ## Note of 2026-12-09: Wienhues on defence against an innocent threat, a parallel
 
-Wienhues (2021), read in NOTE-tmp8eh01 for the line harmful-species,
+Wienhues (2021), read in [NOTE-tmp8eh01](../notes.d/NOTE-tmp8eh01.md) for the line harmful-species,
 asks of a disease-vector mosquito the question part 3 asks of a host:
 whether defence against an innocent threat is self-defence. She reports
 Sterba's principle allowing it, the view that self-defence against

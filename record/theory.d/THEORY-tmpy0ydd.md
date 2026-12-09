@@ -34,7 +34,7 @@ source:
 bears_on:
 - QUESTION-tmpd5714
 summary: >-
-  Brown et al. (2025), LIT-4030, read in NOTE-tmp78ef6 from the Europe PMC
+  Brown et al. (2025), [LIT-4030](../literature.d/LIT-4030.md), read in [NOTE-tmp78ef6](../notes.d/NOTE-tmp78ef6.md) from the Europe PMC
   copy. Interpretive: a perspective. The argument is one of consistency,
   conditional on a premise the authors hold open, objective intrinsic
   value, which "it is likely rash to give up on" but which they do not
@@ -49,7 +49,7 @@ summary: >-
 Timothy M. Brown, Alison M. Dunn, Rupert J. Quinnell, Ellen Clarke,
 Andrew A. Cunningham and Simon J. Goodman (2025), "An interdisciplinary
 approach to improving conservation outcomes for parasites", *Conservation
-Biology* 39, e14431, LIT-4030. Read in NOTE-tmp78ef6.
+Biology* 39, e14431, [LIT-4030](../literature.d/LIT-4030.md). Read in [NOTE-tmp78ef6](../notes.d/NOTE-tmp78ef6.md).
 
 ## The account
 

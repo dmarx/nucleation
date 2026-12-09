@@ -107,14 +107,14 @@ sentience or interests. That species are objectively real, at least as
 
 ## Bearing on the record
 
-- **QUESTION-tmpd5714, part 1 (answers it for the strongest pro-existence
+- **[QUESTION-tmpd5714](../questions.d/QUESTION-tmpd5714.md), part 1 (answers it for the strongest pro-existence
   position).** Rolston makes the lineage the bearer of value, and allows
   that value to be outweighed, naming pests and disease organisms. On his
   account extinction is a distinct wrong (a superkilling, not the sum of
   killings) and a defeasible one (prima facie, with the burden on the
-  extinguisher). THEORY-tmpt5rac is filed from it, and grounds
-  CLAIM-tmp6xlma.
-- **QUESTION-tmph7lpw, part 2 (evidence).** For Rolston the organism is
+  extinguisher). [THEORY-tmpt5rac](../theory.d/THEORY-tmpt5rac.md) is filed from it, and grounds
+  [CLAIM-tmp6xlma](../claims.d/CLAIM-tmp6xlma.md).
+- **[QUESTION-tmph7lpw](../questions.d/QUESTION-tmph7lpw.md), part 2 (evidence).** For Rolston the organism is
   not the only level at which value is reckoned: "The appropriate
   survival unit is the appropriate level of moral concern." He also ranks
   the levels, the species over the individual, and places the species'
@@ -122,7 +122,7 @@ sentience or interests. That species are objectively real, at least as
   extinction in nature "is no evil in the system" bears on part 1 of the
   same question, as a contrast: harm to a species from nature is not an
   evil on his account, only human-caused harm is a wrong.
-- **CLAIM-1991 (supplies its unread premise).** Its status note says it
+- **[CLAIM-1991](../claims.d/CLAIM-1991.md) (supplies its unread premise).** Its status note says it
   "rests on a premise the record holds no reading of: that a lineage has
   value its ecological functions do not exhaust", attributed to Rolston.
   The reading confirms the attribution: the value is in the lineage and
@@ -131,9 +131,9 @@ sentience or interests. That species are objectively real, at least as
   on p. 725 Rolston values species "as process, product, and instrument in
   the larger drama", so the value is relational to the evolutionary
   system, though not to the functions a substitute could perform.
-- **CLAIM-075 (contrast).** Rolston argues directly from what a species is
+- **[CLAIM-075](../claims.d/CLAIM-075.md) (contrast).** Rolston argues directly from what a species is
   to the conclusion "that a species ought to continue" (p. 723), the step
-  CLAIM-075 says viability does not settle.
+  [CLAIM-075](../claims.d/CLAIM-075.md) says viability does not settle.
 
 ## Limitations
 

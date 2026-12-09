@@ -111,7 +111,7 @@ further.
 
 ## Bearing on the record
 
-- **QUESTION-tmpd5714, part 1 (evidence, weaker than A13 put it).** The
+- **[QUESTION-tmpd5714](../questions.d/QUESTION-tmpd5714.md), part 1 (evidence, weaker than A13 put it).** The
   lead asked whether the argument is one of consistency only or gives
   parasites a value of their own. It is consistency: conditional on the
   premise that species are intrinsically valuable, harmful species have
@@ -119,14 +119,14 @@ further.
   The authors hold objective value open, not established. What the paper
   adds to part 1 is that harmfulness does not remove whatever value a
   species has, so the weighing, not exclusion, is the right form.
-  THEORY-tmpy0ydd is filed from it.
-- **QUESTION-tmpd5714, part 3 (background).** Its subject is conservation,
+  [THEORY-tmpy0ydd](../theory.d/THEORY-tmpy0ydd.md) is filed from it.
+- **[QUESTION-tmpd5714](../questions.d/QUESTION-tmpd5714.md), part 3 (background).** Its subject is conservation,
   not eradication, but it sets risk management against extinction:
   "other actions can be done to mitigate risk rather than allowing species
   to become extinct".
-- **QUESTION-tmph7lpw, part 2 (background).** Holobiont thinking makes the
+- **[QUESTION-tmph7lpw](../questions.d/QUESTION-tmph7lpw.md), part 2 (background).** Holobiont thinking makes the
   host-parasite system, not the organism, a unit of conservation.
-- **CLAIM-1984 and QUESTION-616 (background).** "Parasites harm their
+- **[CLAIM-1984](../claims.d/CLAIM-1984.md) and [QUESTION-616](../questions.d/QUESTION-616.md) (background).** "Parasites harm their
   hosts by definition": the paper reads that harm ecologically, as part
   of the parasite's role, not as a wrong.
 

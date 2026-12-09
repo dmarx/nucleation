@@ -35,8 +35,8 @@ bears_on:
 - QUESTION-tmpd5714
 - QUESTION-tmph7lpw
 summary: >-
-  Wienhues, Baard, Donoso and Oksanen (2023), LIT-3981, read in full in
-  NOTE-tmptcw3c from the Europe PMC copy. Interpretive: a review that maps
+  Wienhues, Baard, Donoso and Oksanen (2023), [LIT-3981](../literature.d/LIT-3981.md), read in full in
+  [NOTE-tmptcw3c](../notes.d/NOTE-tmptcw3c.md) from the Europe PMC copy. Interpretive: a review that maps
   positions and endorses none. It answers the lead's request for the map
   of grounds for a species' value; its own conclusion is that the map
   mostly points away from the species.
@@ -48,7 +48,7 @@ summary: >-
 
 Anna Wienhues, Patrik Baard, Alfonso Donoso and Markku Oksanen (2023),
 "The ethics of species extinctions", *Cambridge Prisms: Extinction*,
-LIT-3981. Read in NOTE-tmptcw3c.
+[LIT-3981](../literature.d/LIT-3981.md). Read in [NOTE-tmptcw3c](../notes.d/NOTE-tmptcw3c.md).
 
 ## The account
 

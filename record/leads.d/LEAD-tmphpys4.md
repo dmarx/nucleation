@@ -119,14 +119,14 @@ Done by the lead worker's run of 2026-12-09, on branch
 `claude/lead-hpys4`:
 
 - **All five read in full from lawful copies**, none blocked: Wienhues et
-  al. 2023 and Brown et al. 2025 through the Europe PMC REST API (ADR-101);
+  al. 2023 and Brown et al. 2025 through the Europe PMC REST API ([ADR-101](../decisions.d/ADR-101.md));
   Rolston 1985 from a scan of the published article in Colorado State's
   repository; Pugh 2016 from the accepted manuscript in ORA; Wienhues 2021
   from the publisher's open-access chapter. A NOTE and a Proposed THEORY
-  were filed for each (NOTE-tmptcw3c and THEORY-tmph2pur; NOTE-tmpkz0u2 and
-  THEORY-tmpt5rac; NOTE-tmpjb123 and THEORY-tmp6yl09; NOTE-tmp8eh01 and
-  THEORY-tmp6484v; NOTE-tmp78ef6 and THEORY-tmpy0ydd), and each LIT moved to
-  Active with a new history version. LIT-4030's first author is corrected
+  were filed for each ([NOTE-tmptcw3c](../notes.d/NOTE-tmptcw3c.md) and [THEORY-tmph2pur](../theory.d/THEORY-tmph2pur.md); [NOTE-tmpkz0u2](../notes.d/NOTE-tmpkz0u2.md) and
+  [THEORY-tmpt5rac](../theory.d/THEORY-tmpt5rac.md); [NOTE-tmpjb123](../notes.d/NOTE-tmpjb123.md) and [THEORY-tmp6yl09](../theory.d/THEORY-tmp6yl09.md); [NOTE-tmp8eh01](../notes.d/NOTE-tmp8eh01.md) and
+  [THEORY-tmp6484v](../theory.d/THEORY-tmp6484v.md); [NOTE-tmp78ef6](../notes.d/NOTE-tmp78ef6.md) and [THEORY-tmpy0ydd](../theory.d/THEORY-tmpy0ydd.md)), and each LIT moved to
+  Active with a new history version. [LIT-4030](../literature.d/LIT-4030.md)'s first author is corrected
   to Timothy M. Brown.
 - **What the plan asked of each.** The survey's map: intrinsic (Rolston,
   Smith, Johnson), subjective final (Sandler), instrumental and
@@ -141,26 +141,26 @@ Done by the lead worker's run of 2026-12-09, on branch
   first outcome expected. Wienhues 2021's four grounds: individual
   mosquitoes (members), the species' value (species), character (us), risk
   (consequences); her self-defence section, on the members, is for
-  LEAD-tmpeumwb. Brown et al.'s argument is one of consistency, conditional
+  [LEAD-tmpeumwb](LEAD-tmpeumwb.md). Brown et al.'s argument is one of consistency, conditional
   on intrinsic value they hold open.
 - **Outcome.** The readings support both outcomes the plan named, so both
   were filed as Proposed alternatives in the assistant's voice:
-  CLAIM-tmp6xlma (thesis: a distinct but defeasible wrong, with a residue),
-  argued by ARG-tmpm8hl0, and CLAIM-tmpu0paj (counter: extinction differs
+  [CLAIM-tmp6xlma](../claims.d/CLAIM-tmp6xlma.md) (thesis: a distinct but defeasible wrong, with a residue),
+  argued by [ARG-tmpm8hl0](../arguments.d/ARG-tmpm8hl0.md), and [CLAIM-tmpu0paj](../claims.d/CLAIM-tmpu0paj.md) (counter: extinction differs
   from killing every member only in its consequences), argued more weakly
-  by ARG-tmpiypc1. Dated notes went on QUESTION-tmpd5714 (all four parts),
-  QUESTION-tmph7lpw (part 2, Rolston's answer), CLAIM-1991 (its unread
+  by [ARG-tmpiypc1](../arguments.d/ARG-tmpiypc1.md). Dated notes went on [QUESTION-tmpd5714](../questions.d/QUESTION-tmpd5714.md) (all four parts),
+  [QUESTION-tmph7lpw](../questions.d/QUESTION-tmph7lpw.md) (part 2, Rolston's answer), [CLAIM-1991](../claims.d/CLAIM-1991.md) (its unread
   premise, now read), and, as parallels or contrasts without relations,
-  CLAIM-1984, CLAIM-075 and QUESTION-616.
+  [CLAIM-1984](../claims.d/CLAIM-1984.md), [CLAIM-075](../claims.d/CLAIM-075.md) and [QUESTION-616](../questions.d/QUESTION-616.md).
 
 What remains:
 
-- **The owner's choice** between CLAIM-tmp6xlma and CLAIM-tmpu0paj.
+- **The owner's choice** between [CLAIM-tmp6xlma](../claims.d/CLAIM-tmp6xlma.md) and [CLAIM-tmpu0paj](../claims.d/CLAIM-tmpu0paj.md).
 - **Works the survey and the chapters treat as central that the record
   does not hold**, not registered by this run: Rolston 1995 (the
   "superkilling" entry) and 2001 (the override for pests and disease
   organisms, which Wienhues 2021 quotes), Smith 2016, Sandler 2012 (*The
   Ethics of Species*), Johnson 1991, Agar 2001, Russow 1981, Sterba 1998 and 2005 (the record holds
-  only his 2019 book, LIT-4105), and Monaghan 2018.
+  only his 2019 book, [LIT-4105](../literature.d/LIT-4105.md)), and Monaghan 2018.
   Smith 2016 and Sandler 2012 would test the thesis's unargued step from
   different sides.

@@ -104,7 +104,7 @@ side: that a lineage can persist does not show it ought to.
 The status note says the claim rests on "a premise the record holds no
 reading of", that a lineage has value its ecological functions do not
 exhaust, attributed to Rolston. Rolston (1985) is now read
-(NOTE-tmpkz0u2), and THEORY-tmpt5rac, filed from it, corroborates this
+([NOTE-tmpkz0u2](../notes.d/NOTE-tmpkz0u2.md)), and [THEORY-tmpt5rac](../theory.d/THEORY-tmpt5rac.md), filed from it, corroborates this
 claim. The attribution is confirmed: the value lies in "a living
 historical form", "the type is more important than the token", and
 reasons from a species' uses (rivets, resources) are "submoral". It
@@ -115,5 +115,5 @@ not to the functions a substitute could perform. A functional equivalent
 that kept the ecosystem's functions would not keep the lineage's place in
 that process, which is what the claim needs. The premise is now read,
 but it is Rolston's, and his step from a lineage's identity to its value
-is asserted rather than argued; CLAIM-tmp6xlma and its alternative
-CLAIM-tmpu0paj, filed in the same run, put that premise to the owner.
+is asserted rather than argued; [CLAIM-tmp6xlma](CLAIM-tmp6xlma.md) and its alternative
+[CLAIM-tmpu0paj](CLAIM-tmpu0paj.md), filed in the same run, put that premise to the owner.
