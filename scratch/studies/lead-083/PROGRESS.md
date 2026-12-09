@@ -56,3 +56,27 @@ and dated notes on LEAD-083, QUESTION-218 and CLAIM-157.
 - Block test: spectral rho = delta/eps for the group, plus entrywise ratio;
   for Kuramoto read three ways (structural K, realized mean signed
   Jacobian, realized mean absolute).
+
+# Run of 2026-12-09: setting τ
+
+Branch: claude/lead-083-tau (cut from origin/staging)
+
+## Task as understood
+
+LEAD-083's note of 2026-11-22 says the Kuramoto cluster's realized ratio
+0.81 "has no verdict" until τ is set. Find where τ is defined (CLAIM-157,
+CLAIM-154, TERM-046, CASE-334, CLAIM-904, QUESTION-218/219). If the record
+fixes τ or it can be derived, derive it and give the verdict on the
+cluster and the kink; if it is a convention the record leaves open, file
+the principled candidates as alternatives with the verdict under each,
+and pick none. If cheap, a measured closure (transfer entropy) for both
+modes. Flux arm, breather, noise sweeps stay remaining.
+
+## Done
+
+## Next
+
+- Read the defining entries; decide derivable vs owner's.
+- Null distribution of ρ (random same-size sets), kink against vacuum.
+- Transfer-entropy closure, both modes.
+- File: CASE (executed-study), dated notes; report.
