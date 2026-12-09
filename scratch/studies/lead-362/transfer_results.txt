@@ -18,6 +18,12 @@
     0.001     1e-12     1e+09      0.5000   4.88e-40    0.1250     0.6250      1.0000
 grid: 3600 (eps, delta) pairs, eps in [1e-5, 1/13], delta up to the nontrivial limit; conditions failing at 0
 
+1b. NS15 Remark 3.2: the confidence its delta actually gives, over beta
+alpha=0.5: 1.2433  (n condition covers Theorem 3.1's: True)
+alpha=0.1: 1.1615  (n condition covers Theorem 3.1's: True)
+alpha=0.01: 1.1091  (n condition covers Theorem 3.1's: True)
+alpha=0.0001: 1.0661  (n condition covers Theorem 3.1's: True)
+
 2. Lemma 24's NS parameters reproduce beta exactly
 tau=0.1 beta=0.05: 13 eps=0.1  (2 delta/eps) ln(2/eps)=0.05
 tau=0.01 beta=1e-06: 13 eps=0.01  (2 delta/eps) ln(2/eps)=1e-06

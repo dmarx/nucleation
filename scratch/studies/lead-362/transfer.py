@@ -89,6 +89,23 @@ def nontrivial_delta_max(eps):
     return eps / (2.0 * math.log(2.0 / eps))
 
 
+def remark32_confidence(alpha, beta):
+    """NS15 Remark 3.2 sets eps = alpha/13 and delta = alpha beta /
+    (26 ln(12/alpha)); Theorem 3.1 then gives the two-sided confidence
+    (2 delta/eps) ln(2/eps) = beta ln(26/alpha)/ln(12/alpha), not beta."""
+    eps = alpha / 13.0
+    delta = alpha * beta / (26.0 * math.log(12.0 / alpha))
+    return 2.0 * ns_confidence(eps, delta)
+
+
+def remark32_n_ok(alpha, beta):
+    """Remark 3.2's n >= (676/alpha^2) ln(74/(alpha beta)) covers Theorem
+    3.1's n >= (2/eps^2) ln(8/delta) at its eps and delta."""
+    eps = alpha / 13.0
+    delta = alpha * beta / (26.0 * math.log(12.0 / alpha))
+    return 676.0 / alpha ** 2 * math.log(74.0 / (alpha * beta)) >= ns_min_n(eps, delta)
+
+
 # ---------------------------------------------------------------------------
 # NeurIPS Lemma 24: the route through Theorem 8 (NS15).
 # ---------------------------------------------------------------------------
@@ -161,6 +178,12 @@ def main():
             grid_fail += not lemma35_holds(float(eps), float(delta))
     p(f"grid: {count} (eps, delta) pairs, eps in [1e-5, 1/13], delta up to the "
       f"nontrivial limit; conditions failing at {grid_fail}")
+    p("")
+
+    p("1b. NS15 Remark 3.2: the confidence its delta actually gives, over beta")
+    for alpha in (0.5, 0.1, 0.01, 1e-4):
+        p(f"alpha={alpha:g}: {remark32_confidence(alpha, 0.01) / 0.01:.4f}  "
+          f"(n condition covers Theorem 3.1's: {remark32_n_ok(alpha, 0.01)})")
     p("")
 
     p("2. Lemma 24's NS parameters reproduce beta exactly")

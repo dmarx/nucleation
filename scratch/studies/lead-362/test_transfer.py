@@ -70,3 +70,12 @@ def test_thm25_small_B_covered_large_B_short():
     r = transfer.thm25_route_check(10 ** 6, 10 ** 6, 0.05, 0.05)
     assert r["n1"] < r["n0"]
     assert 1.0 < r["gap"] < 1.1
+
+
+def test_remark32_delta_overshoots_beta():
+    # ln(12/alpha) where ln(26/alpha) is needed: confidence exceeds beta.
+    for alpha in (0.5, 0.1, 0.01):
+        r = transfer.remark32_confidence(alpha, 0.01) / 0.01
+        assert r == pytest.approx(math.log(26 / alpha) / math.log(12 / alpha), rel=1e-12)
+        assert 1.0 < r < 1.4
+        assert transfer.remark32_n_ok(alpha, 0.01)
