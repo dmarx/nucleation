@@ -18,6 +18,7 @@ summary: >-
   privacy bounds max-information. The holdout clause, and the former promote_when's request for
   the deferred proofs, are held here.
 ---
+<!-- inactive-ok-file: CLAIM-tmp54sd0 THEORY-tmp56jtl — Proposed; the reading and claim filed by the lead's run of 2026-12-09 -->
 
 # QUESTION-196: Does Thresholdout keep every one of m adaptively chosen statistical queries within τ of its true mean, with probability 1 − β, on a holdout whose size grows only logarithmically in m, as Dwork and co-authors' Theorem 11 states?
 
@@ -72,3 +73,17 @@ written proof rests on a false lemma ([CLAIM-1970](../claims.d/CLAIM-1970.md)) a
 Thresholdout does not use. The approximate branch of Lemma 24 uses
 Nissim and Stemmer's theorem, stated in the NeurIPS paper and not read
 here.
+
+## Note of 2026-12-09: Nissim and Stemmer (2015), read
+
+The approximate branch of Lemma 24, the one piece the note of 2026-12-08
+left unread, is now checked. Nissim and Stemmer's theorem
+([NOTE-tmpd9zw6](../notes.d/NOTE-tmpd9zw6.md), [THEORY-tmp56jtl](../theory.d/THEORY-tmp56jtl.md), which bears on this question) is the
+NeurIPS paper's Theorem 8 constant for constant, its proof holds, and it
+carries over to the functions into [0, 1] that Thresholdout's queries
+are. Lemma 24 uses it within its hypotheses except that its explicit n1
+constant, 80, is short by up to 8.5% where that branch is the smaller,
+which needs a budget of 10⁵ or more; 87 covers it ([CLAIM-tmp54sd0](../claims.d/CLAIM-tmp54sd0.md),
+[CASE-tmppc6z4](../cases.d/CASE-tmppc6z4.md)). The answer [CLAIM-1968](../claims.d/CLAIM-1968.md) gives stands, in O-form unchanged,
+with both branches of the bound now checked. The paper was withdrawn on
+arXiv and merged into [LIT-tmpb4p9r](../literature.d/LIT-tmpb4p9r.md). The status change is the owner's.

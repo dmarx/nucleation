@@ -1,14 +1,19 @@
 ---
 number: 80
-status: Open
+status: Done
 formerly:
 - LEAD-tmpdnvzr
 title: 'Run the readiness simulator twice, with each period''s budget set to the last period''s peak spending and with carry-over'
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-12-05'
   note: metadata
+- version: 3
+  date: '2026-12-09'
+  note: >-
+    Done at the owner's word of 2026-12-09 ("mark those four leads
+    done"): its "what would count" was met.
 stage: specified
 delegation: agent
 urgency: high
@@ -55,3 +60,7 @@ The simulator [QUESTION-394](../questions.d/QUESTION-394.md) records from A was 
 Parallel. A48 §9.6 of the owner's manuscript ([ADR-144](../decisions.d/ADR-144.md)) proposes,
 without a design, the study this lead partly ran ([CASE-315](../cases.d/CASE-315.md)); its redesign
 and novel-harm arms are new, and are [LEAD-226](LEAD-226.md).
+
+## Note of 2026-12-09: done
+
+Marked Done at the owner's word of 2026-12-09. [CASE-315](../cases.d/CASE-315.md) met its "what would count": under spend-matching the heavy rescue squad is lost for good, and under full carry-over it is kept in every run. Its redesign and novel-harm arms are [LEAD-226](LEAD-226.md). Extensions, if wanted, are new leads.

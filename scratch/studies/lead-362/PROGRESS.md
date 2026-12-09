@@ -1,3 +1,54 @@
+# LEAD-362 progress, second run (2026-12-09): the transfer theorem
+
+- Branch: claude/lead-362-transfer-theorem (cut from origin/staging)
+- Task: read LIT-3838 (Nissim and Stemmer 2015, arXiv:1504.05800); find the
+  theorem Dwork et al. state as their Theorem 8 (NeurIPS arXiv v2); check
+  (a) its statement constant by constant, by version; (b) its proof, step
+  by step; (c) that Lemma 24 uses it within its hypotheses. File a NOTE,
+  LIT-3838 to Active, a THEORY if called for, a CLAIM only if the check
+  finds something new, dated notes on LEAD-362, CLAIM-1968, QUESTION-196,
+  changelog fragment lead-362-transfer.md.
+
+## Done (second run)
+
+- arXiv:1504.05800: v1 (22 Apr 2015, 11 pp.) read in full; v2 (10 Nov
+  2015) is a withdrawal: "merged with another manuscript and is now
+  subsumed by arXiv:1511.02513" (Bassily, Nissim, Smith, Steinke, Stemmer,
+  Ullman, Algorithmic Stability for Adaptive Data Analysis). So v1 is the
+  only version with content and the one Dwork et al. cite. Downloads in
+  the scratchpad's lead-362-transfer/ (not committed).
+- 1511.02513v1: abstract page, comments line and Theorem 7.2's statement
+  read (not the proofs). Not on the record (checked tree and all refs).
+- NeurIPS arXiv v2 re-fetched for Theorem 8, Lemmas 23-24, Theorem 25.
+- Checks: Theorem 8 = NS Theorem 1.2/3.1 constant by constant; two
+  transcription differences (output class [0,1] vs {0,1}; >= vs >), both
+  covered by the proof. Proof of Lemma 3.3, Claim 3.4, Lemma 3.5 checked
+  line by line; unstated conditions (integer ell, delta < eps/2, l d + 4
+  eps <= 1, eps <= 1.256) all hold or are trivial where they fail. Lower
+  tail by post-processing (1 - h). Lemma 24: parameters exact; side
+  condition unstated; constant 80 short by at most 8.5%, and only where
+  n1 < n0 (B >= 1e5).
+- transfer.py, test_transfer.py (8 pass), transfer_results.txt, README.
+
+- Remark 3.2 of NS misprints delta (ln(12/alpha) for ln(26/alpha));
+  checked against the rendered page; not used by Dwork et al.
+- Filed: NOTE-tmpd9zw6 (Read, LIT-3838); LIT-3838 Active v2;
+  THEORY-tmp56jtl (Proposed, demonstrated); CASE-tmppc6z4 (executed
+  study); CLAIM-tmp54sd0 (thesis, demonstrated, complements CLAIM-1968);
+  LIT-tmpb4p9r (arXiv:1511.02513, Deferred); dated notes on CLAIM-1968
+  (+ grounds THEORY-tmp56jtl), QUESTION-196, CLAIM-1970, LEAD-362;
+  changelog fragment lead-362-transfer.md.
+- Choices: a CASE for the new script rather than a note on CASE-474 (a
+  new run); the merged successor registered Deferred, relied on for
+  nothing; no note on THEORY-2463 (its bearing is the contrast noted on
+  CLAIM-1970, said in the NOTE).
+
+## Next (second run)
+
+- Report to the lead. Nothing else pending.
+
+---
+
 # LEAD-362 progress
 
 - Lead: LEAD-362
