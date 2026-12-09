@@ -48,9 +48,20 @@
     publisher abstracts); a Skimmed NOTE for Sandler's previews. Both LITs
     to Unavailable (ADR-041).
 
+- Steps 5-8 filed: Smith LIT-tmp9o0ju and Sandler LIT-tmpaf5gt v2,
+  Unavailable. Neighbours: Donhauser 2019 LIT-tmpbio9n (NOTE-tmp4juri Read,
+  THEORY-tmpgepks); Sandler 2012 NEK LIT-tmpzctuq (NOTE-tmptsegm Read,
+  THEORY-tmpco219). Sandler book previews: NOTE-tmpo21no (Skimmed),
+  THEORY-tmpux3x9. No NOTE for Smith (unread). Quotes rechecked by script
+  against the extracted texts (scripts in the scratchpad, not committed).
+- Excuses: Unavailable LITs and Skimmed NOTEs are citable in luria
+  (also_citable), so they are not excused; relation-field codes are not
+  excused.
+
 ## Next
 
-- Register neighbours: LIT-tmpbio9n (Donhauser 2019), LIT-tmpzctuq
-  (Sandler 2012 NEK).
-- Update the Smith and Sandler LITs to v2 (Unavailable).
-- File NOTEs and THEORYs; dated notes and ARGs; curation; changelog.
+- ARGs: Smith (via review) for CLAIM-tmp6xlma; Sandler for CLAIM-tmpu0paj.
+- Dated notes: CLAIM-tmp6xlma, CLAIM-tmpu0paj, QUESTION-tmpd5714; also
+  QUESTION-tmph7lpw, THEORY-tmpt5rac, THEORY-tmph2pur, CLAIM-1991,
+  LEAD-tmphpys4.
+- Curation entry, changelog fragment record/changelog.d/read-smith-sandler.md.
