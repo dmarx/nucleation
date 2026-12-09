@@ -56,6 +56,7 @@ summary: >-
   it; the owner may demote it.
 ---
 <!-- inactive-ok-file: SYNTHESIS-050 CLAIM-1933 CLAIM-1903 — Proposed; the model and the delegation claims -->
+<!-- inactive-ok-file: TERM-248 — Proposed; the term whose body names the divergence the note of 2026-12-08 cites -->
 
 # CLAIM-1943: An endorsement cycle is healthy when its authority stays answerable to the processes it derives from, which its topology cannot show
 
@@ -96,3 +97,57 @@ three powers: authority stays answerable while it does not control the rules by 
 of rival evaluators, or the adjudication of challenges against it. A55 §8 names the same three ("the curators
 must not acquire authority over the conditions of their own evaluation, the admission of competitors or the
 legitimacy of challenges against them"). The claim is read with that specification; the filer's, not A's.
+
+## Note of 2026-12-08: the exchange "Academic Research on Prisons", A4 §IV, A5 §4.4
+
+Two passages of the exchange, both A's, support the claim and put a
+second criterion beside answerability. No change to the claim.
+
+**A4 §IV, capability beside answerability.** "The thesis would be too
+broad if it treated every self-reinforcing institution as pathological."
+A cites Campbell (2003, [LIT-tmpbcxau](../literature.d/LIT-tmpbcxau.md),
+registered, unread): Social Security "helped develop the political
+participation of senior citizens, including people with relatively
+limited incomes. This political participation in turn helped sustain the
+program." That is filed as a case illustrating this claim,
+[CASE-tmp8nltq](../cases.d/CASE-tmp8nltq.md). A's conclusion, "Neither the presence of a positive
+feedback loop nor the durability of an institution establishes capture",
+is this claim's "durable without becoming sovereign". But A's criterion
+is not answerability: "The important distinction is what happens to the
+**governing capabilities of its constituents** during institutional
+development."
+
+The two can come apart. Answerability, as the "Gap filled" section reads
+it, is a property of the authority: it does not control its scoring
+rule, the entry of rivals or the adjudication of challenges. A's
+criterion is a property of the constituents: whether their capacity to
+evaluate and contest grows or withers. An authority can leave all three
+powers open while those entitled to use them lose the capacity to (the
+divergence [TERM-248](../terms.d/TERM-248.md)'s body names, where an institution "can formally
+reserve ultimate authority to its members while its practical
+organization leaves them unable to use it");
+and constituents can grow more capable while the authority holds the
+adjudication of challenges against itself. A's criterion is the
+developmental side, close to [CLAIM-1355](CLAIM-1355.md)'s commensurate development and to
+[TERM-180](../terms.d/TERM-180.md)'s constitutional capabilities; answerability is the structural
+side. The filer reads them as joint conditions of a healthy cycle, not
+rivals. Whether to add the capability criterion to the statement, or to
+file it as a claim that complements this one, waits on the owner.
+
+**A5 §4.4, Fox's voice and teeth.** A reads Fox (2015, [LIT-tmp1d9s7](../literature.d/LIT-tmp1d9s7.md),
+registered, unread), "Social Accountability: What Does the Evidence
+Really Say?", as "the closest empirical-policy literature to Nucleation's
+idea of healthy endorsement cycles", quoting "Voice needs teeth to have
+bite – but teeth may not bite without voice." More promising
+interventions "combine public voice with enforceable institutional
+responsiveness, potentially establishing positive feedback between the
+two." A's loop: "Constituents acquire greater capacity to organize",
+"Institutional challenges become consequential", "Institutions respond
+and develop accountability", "Participation becomes more worthwhile",
+"Further constituent capability development". A calls it "substantially
+closer to Nucleation's proposed **reciprocal individuation**", this
+claim's A55 §2 term, which is accurate. Fox's loop has both criteria in
+it: voice is the constituents' capability, teeth the authority's
+answerability, and the feedback runs only when both are present. It is a
+healthy positive feedback as A4 §IV's Social Security is, and the
+evidence is Fox's as A reports it, unverified until read.

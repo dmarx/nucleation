@@ -13,7 +13,7 @@ statement: >-
   original threat was real and the first protection apt, and it is a failure
   only where the regime has become less responsive to evidence that it is no
   longer needed
-version: 8
+version: 9
 history:
 - version: 2
   date: '2026-10-30'
@@ -53,6 +53,13 @@ history:
 - version: 8
   date: '2026-12-07'
   note: status
+- version: 9
+  date: '2026-12-09'
+  note: >-
+    Stated in TERM-tmpkm87d as its protective-regime case, at the owner's
+    ruling on the workshop of the term "recursive misalignment" (the
+    workbench of 2026-12-09, "as recommended"). The statement is
+    unchanged; the note of 2026-12-09 records it.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -73,6 +80,7 @@ line:
 - will-organization
 uses:
 - TERM-020
+- TERM-tmpkm87d
 rests_on:
 - CLAIM-446
 complements:
@@ -105,6 +113,7 @@ works:
 ---
 <!-- inactive-ok-file: ARG-025 — Proposed; the argument that holds the grades of evidence CLAIM-427 set out, cited for the grading -->
 <!-- inactive-ok-file: CLAIM-1566 — Proposed; filed from the exchange "Hyper Palatable Foods Explained" on 2026-11-28 -->
+<!-- inactive-ok-file: CLAIM-tmp0y8ic TERM-tmpkm87d — Proposed; the claim and term of the exchange "Academic Research on Prisons", named in the notes of 2026-12-08 and 2026-12-09 -->
 
 # CLAIM-445: Protective regimes become self-maintaining
 
@@ -299,3 +308,59 @@ estimate from being revised, and approach obtained by other means let it
 be. None intervenes on the authority of those who judge the regime's
 necessity, so the premise's distinctive part stays untested. Background;
 no relation written. No status change.
+
+## Note of 2026-12-08: the exchange "Academic Research on Prisons", A3 §8 and A4 §VI
+
+A3 §8 of the exchange "Academic Research on Prisons" (ChatGPT, 2026-12-08)
+offers, as "a candidate thesis connecting the two domains" of advertising and
+prison privatization, that "An institution becomes recursively misaligned
+when the exercise of its delegated authority generates capabilities through
+which it increasingly governs the conditions of its own evaluation,
+reproduction and further authorization, while diminishing the effective
+authority of the processes whose purposes originally warranted its
+existence". A4 §VI refines it into authority "warranted by an organization's
+contribution to independently justified purposes" becoming "convertible into
+authority over the conditions of its own reproduction", while the
+capabilities to govern it "fail to develop commensurately or are actively
+diminished".
+
+Two readings, for the owner to choose between:
+
+- **A widening of this claim.** Its mechanism is this claim's: interventions
+  that shift the evidence, the judges and the constituents' capacities in
+  favour of continuation. What A3 changes is the scope, from protective
+  regimes, warranted by a threat, to any delegated authority, warranted by a
+  purpose. On this reading the change would be a revision of this claim's
+  statement to name delegated authority generally, with A4 §0's five
+  diagnostic criteria (original warrant, accumulation, recursive conversion,
+  evaluative capture, impaired contestability) as a coding scheme for its
+  test. A4 gives no rule for scoring a case on them, and says "Ordinary
+  conflicts of interest need not satisfy all five."
+- **A new claim resting on this one.** [CLAIM-tmp0y8ic](CLAIM-tmp0y8ic.md) files the refined
+  thesis in A's voice, resting on this claim, [CLAIM-1443](CLAIM-1443.md), [CLAIM-1355](CLAIM-1355.md) and
+  [CLAIM-1943](CLAIM-1943.md). Its own content is the joint statement, conversion together
+  with the lag of the capacity to govern it, and the extension beyond
+  protective regimes.
+
+The second is filed; the first would be a change to this claim's
+statement, and waits on the owner. A3 opened "Having read the relevant entries"
+and cited neither this claim, which already holds most of its §§3, 5 and 8,
+including Pierson's policy feedback that A3 §6 calls "a theoretical
+precursor", nor [CLAIM-1946](CLAIM-1946.md), which holds dependent endorsement read as
+independent evidence, the shape of A3 §3's point that "the institution
+participates in producing the evidence that could justify the continuation
+of its own activity". A3 §5's feedback through constituents' capacities is
+filed as [CLAIM-tmprjdj1](CLAIM-tmprjdj1.md), which rests on this claim. No status change. The
+wording of this note is the assistant's (Claude, in this session).
+
+## Note of 2026-12-09: the owner's ruling on the alternative of 2026-12-08
+
+The note of 2026-12-08 put two readings of the thesis of the exchange
+"Academic Research on Prisons" to the owner: as a widening of this claim
+beyond protective regimes, or as a claim of its own. The owner answered on
+2026-12-09: "keep [CLAIM-tmp0y8ic](CLAIM-tmp0y8ic.md)". This claim's statement is not widened.
+[CLAIM-tmp0y8ic](CLAIM-tmp0y8ic.md) holds that the process is not confined to protective
+regimes. The term it is stated in, [TERM-tmpkm87d](../terms.d/TERM-tmpkm87d.md), is being workshopped
+(`record/workbench.d/2026/12/09/020421.md`); one option there would make
+this claim its protective-regime case. No status change. The wording of
+this note is the assistant's (Claude, in this session).

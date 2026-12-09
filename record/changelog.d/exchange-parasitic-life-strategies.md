@@ -1,0 +1,1 @@
+- Filed the exchange "Parasitic life strategies" (philosophical examinations of parasitism, social parasitism, domestication, pet keeping and cordyceps, and their contact with the record): nine questions, ten cases, four claims and a distinction on exploitation, dependence and agency, eighteen dated notes, and 136 works registered Deferred.

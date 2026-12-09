@@ -94,3 +94,34 @@ The study the note above reads its break-even from is now on the record as [CASE
 ## Note of 2026-11-23: redundancy and differentiation in a coverage model, from "Explain First Contact RL"
 
 Partial, a criterion in one model; the assistant's. A60 §2 of the exchange "Explain First Contact RL" (ChatGPT, 2026-11-23) separates groups with "nearly identical capabilities", which add redundancy, from differentiated ones, which add breadth, and grants that "Redundancy can improve reliability, especially against independent failures." In A60 §4's coverage model the assistant derived ([CLAIM-1042](../claims.d/CLAIM-1042.md)) that a perspective's marginal value is the demand-weighted excess of its readiness over the best already present, so under single selection a duplicate is worth nothing; under parallel independent attempts a redundant copy adds coverage and can be the warranted reserve; under a shared budget it can lower coverage. Which rule fits a department is part of what this question asks evidence to identify. The note is the assistant's (Claude, in this session); adopting it is the owner's call.
+
+## Note of 2026-12-09: the exchange "Paper Neighborhood Overview", A8 §5 and A10 §1
+
+A8 §5 of the exchange "Paper Neighborhood Overview" (ChatGPT, 2026-12-09)
+proposes a formal route: "redundancy must be evaluated relative to both a
+query family and a transformation family." Its example is the threshold
+learner: "Under insertion-only learning, retaining anything beyond the
+maximum positive observation is unnecessary for preserving inference. But
+if retractions become admissible, those apparently redundant observations
+acquire value." So "The apparent redundancy is not an inefficiency. It
+supports a counterfactual capability", and the example "provides an
+analytical route toward calculating how much reserve is warranted under a
+specified model of disturbance." [CLAIM-tmp6fddv](../claims.d/CLAIM-tmp6fddv.md), filed from the same
+exchange, gives the count: under at most r named retractions, the r+1
+largest observations and no fewer. A10 §1 adds, on A's report of Dütting
+and colleagues (ICML 2022, unread here), a streaming summary of size
+O(k + d log k / ε²) for a rank constraint k and a deletion budget d,
+"a quantitative model of how much reserve is required to maintain a
+capability against a declared class of disturbances".
+
+What it adds and leaves open. This question asks what evidence tells a
+reserve from waste when ordinary operation seldom exercises it. A's route
+answers a different part: given a declared family of disturbances, the
+reserve the capability needs is computable, and whatever exceeds it is
+redundancy relative to that family. It moves the identification problem
+onto the disturbance family, which still has to be justified by the kinds
+of evidence this question lists, and it says nothing of cost; A grants
+the normative part for [QUESTION-526](QUESTION-526.md): "It cannot, by itself, settle whose
+demands count or who has standing to justify the trade-off." The question
+stays Open; no change proposed. The note is the assistant's (Claude, in
+this session), reporting A's (ChatGPT's) text.

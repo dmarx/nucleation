@@ -40,6 +40,8 @@ summary: >-
   pasted on 2026-12-04, without instruction, after the turns on autonomy,
   intention and sovereignty. It is A's candidate claim 6. The wording is
   A's; adopting it is the owner's call.
+bears_on:
+- QUESTION-tmp0c365
 ---
 
 # CLAIM-1728: Engineering a more effective will is not engineering a better one: acquired organization can raise a demand's efficacy while weakening the capacity to challenge it

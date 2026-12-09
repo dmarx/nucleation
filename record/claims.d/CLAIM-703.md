@@ -299,3 +299,24 @@ Keller's definition requires a wrongful act, and his victim is pressed to do wha
 Berge & Kuyper ([LIT-2732](../literature.d/LIT-2732.md)), the claim's other registered source, is Unfetched; nothing of it was read.
 
 No status changes.
+
+## Note of 2026-12-09: the exchange "Parasitic life strategies", A9 §8
+
+A9 §8 of the exchange (ChatGPT, 2026-12-08) applies Singer to a conscious
+brood parasite that "abandons its offspring with an unwilling caregiver".
+The caregiver "did not create the offspring, consent to its presence or
+cause its vulnerability", yet Singer's principle "suggests that the
+caregiver could acquire some duty to help", so "the biological parent may
+exploit not merely the caregiver's instincts but the caregiver's genuine
+moral obligations", and "The caregiver's decision to refuse the imposed
+responsibility may primarily harm the innocent dependent rather than the
+original exploiter." This is this claim's structure: a wrongfully created
+circumstance, a genuine obligation, and a target who does right and is
+still wronged. It is close to Keller's dog case, which the 2026-11-17 note
+records. A9 does not cite the claim. The passage adds no evidence and no
+limit; it maps the claim onto a biological frame. A9 §7 asks the
+companion question, whether the parasite can "satisfy its obligations to
+its offspring by wrongfully imposing burdens on another party", and
+answers that "Fulfilling an obligation to one being does not necessarily
+justify violating one's obligations to another." That is the claim's "still wronged" from the imposer's side.
+Map only. The wording quoted is A's. No status change.

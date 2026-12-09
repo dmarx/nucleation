@@ -1,0 +1,3 @@
+**[CLAIM-1184](record/claims.d/CLAIM-1184.md) is superseded by its negation, a new claim held at the owner's word.** [CLAIM-1184](record/claims.d/CLAIM-1184.md) was the objection that standing to contest a harm matters only through the harm. The new claim says standing to contest a harm is not only a means against the harm: defeating it wrongs those affected even where actual and expected harm are matched. It rests on [CLAIM-1155](record/claims.d/CLAIM-1155.md) and [CLAIM-723](record/claims.d/CLAIM-723.md).
+
+**New, Proposed: being harmed is not the only source of standing to contest an activity.** This is the owner's reading of the negation, filed as a separate claim beside the held one.

@@ -323,3 +323,47 @@ Run again with the readings. No candidate passes.
   by the works they cite: the readings say they are not.
 - That [QUESTION-478](../questions.d/QUESTION-478.md) has a general answer.
 - Anything with standing of its own.
+
+## Note of 2026-12-08: the exchange "Academic Research on Prisons", A2 intro and close
+
+A2, answering the owner's request for work "responding to" Hart,
+Shleifer and Vishny (1997) "directly" (U2), sorts the responses into two
+kinds: "**criticisms of their economic model** and **criticisms of the
+premise that incarceration should be evaluated through such a model in
+the first place.**" It closes on the same split: "The most intellectually
+interesting distinction here, I think, is between **market failure and
+the inappropriate application of markets**. HSV largely investigates
+whether a market arrangement can deliver a government service without
+generating unacceptable inefficiencies. The more fundamental critics
+investigate whether applying a market framework to certain human
+relationships and exercises of political power fundamentally changes
+their nature. Those are two very different research questions, and
+answering the former does not resolve the latter." The wording is A's
+(ChatGPT, at A2 of the exchange "Academic Research on Prisons").
+
+What it bears on here. This account's first clause, that the grounds of
+a restriction are kept apart from the authority to impose it, is
+[CLAIM-737](../claims.d/CLAIM-737.md)'s: that a limit is warranted and that a given party may impose
+it are separate conclusions. A2's split is the same separation applied
+to who may exercise a coercive power rather than who may restrict one:
+that a private operator can deliver incarceration as well as, or better
+than, a public one (the market-failure question) does not settle whether
+it may punish (the legitimacy question). A2 §3 puts the second in
+Dorfman and Harel's terms: "even if a private corporation could
+incarcerate people more cheaply, safely and effectively, would that
+establish its legitimate authority to punish them?" [CLAIM-1949](../claims.d/CLAIM-1949.md), that
+effective influence can neither establish nor extinguish justified
+claims, is the near neighbour on the side of those governed.
+
+What it leaves open. A gives no criterion for which activities are
+inappropriate for markets, and defers to Dorfman and Harel, "The Case
+Against Privatization" (2013), registered Deferred and unread
+([LIT-tmp3s3je](../literature.d/LIT-tmp3s3je.md)). That reading is the outside work that would ground the
+second kind of critique; read, it would be a THEORY this account cites
+as support for the [CLAIM-737](../claims.d/CLAIM-737.md) clause, in the way the version 2 readings
+support their components. A test the assistant proposes (Claude, in this
+session) for telling the two critiques apart: an objection of the first
+kind lapses if contracting were perfect and outcomes equal; one of the
+second kind survives it. Nothing is filed as a component; whether the
+split becomes a DISTINCTION between two claims waits on the reading and
+on the owner.

@@ -308,3 +308,21 @@ and [CLAIM-1018](CLAIM-1018.md). Nothing meets the defeat condition. The claim i
 
 
 A14 §10 (ChatGPT) cites this claim, [CASE-108](../cases.d/CASE-108.md) and [NOTE-1404](../notes.d/NOTE-1404.md) accurately and restates the tension as "analogous to immunity and autoimmunity", from "Insufficient safeguards: Manipulation and authority capture" to "Independent, revisable safeguards: Protection combined with corrective capacity". It adds a condition this claim implies and does not state: "Psychological safety does not require indiscriminately trusting or empowering all contributions. It requires distinguishing the interpersonal treatment of the contributor from the evaluation of the contribution", that is, [CLAIM-349](CLAIM-349.md)'s access kept with authority conditional on evidence, applied to the contributor. A16 §13 draws from the same point that independent recourse is part of self-governance where the authority challenged controls the challenger's safety ([CLAIM-1550](CLAIM-1550.md)). A14 §14 proposes extending [CASE-108](../cases.d/CASE-108.md) "to distinguish adversarial contributions from legitimate dissent" (in [LEAD-330](../leads.d/LEAD-330.md)). The reading is the assistant's (Claude, in this session). No status change.
+
+## Note of 2026-12-09: the exchange "Parasitic life strategies", A17 §VI.12
+
+A17 (ChatGPT, 2026-12-08) applies Esposito's *Communitas* and *Immunitas*,
+which the record has not read, to the defences that societies of social
+insects evolve against social parasites. "Absolute openness can render
+cooperation vulnerable. Absolute protection can undermine the relationships
+that make communal life possible." Its central insight is that "The
+mechanisms protecting a community can, when taken sufficiently far, negate
+the conditions of community itself." A marks this as "an interpretive
+application of Esposito's philosophy, rather than a direct analysis of
+insect parasitism".
+
+This is this claim's trade-off between safeguards against capture and the
+openness self-governance needs, carried from compromised constituents to
+outside exploiters. A14's immune analogy, noted above, is the same trade-off
+seen from inside. It adds an analogy, not evidence, and no relation is
+proposed. The note is the assistant's (Claude, in this session).

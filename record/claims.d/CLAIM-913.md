@@ -139,3 +139,22 @@ holds the power to revise), and this note's "standing to be heard is not
 a share of a power to revise" separates [ARG-228](../arguments.d/ARG-228.md) from C4* only. No change
 of status. The wording is the assistant's (Claude, in this session);
 adopting it is the owner's call.
+
+## Note of 2026-12-09: the exchange "Parasitic life strategies", A19 §II.6
+
+A19 (ChatGPT, 2026-12-08) reports Cochrane ("Born in Chains? The Ethics
+of Animal Domestication", 2014; not held) as questioning "whether all
+animals possess an intrinsic interest in liberty independent of the
+opportunities and welfare that liberty provides". Cochrane "distinguishes
+freedom as an intrinsic good from freedom as a means of satisfying an
+animal's interests". Its central insight: "The morality of captivity
+depends partly upon whether autonomy is independently valuable or valuable
+principally through what it enables."
+
+The instrumental side of that dispute is this reading's position moved to
+captive animals. Where the keeper's use of power is fixed and good, and
+liberty matters only through what it enables, nothing is left to object
+to. Francione and Pepper and Healey, in [CLAIM-911](CLAIM-911.md)'s note of today, take
+the other side. The dispute between the two readings recurs in the
+literature on animal domestication with the same structure. No change
+proposed. The note is the assistant's (Claude, in this session).

@@ -351,3 +351,28 @@ learner's developmental predictions to familiar families, or cut them off
 from use ([CLAIM-1822](CLAIM-1822.md)). In self-play, equal Elo can hide different
 developmental organization, so A's measures go beyond strength
 ([LEAD-359](../leads.d/LEAD-359.md)).
+
+## Note of 2026-12-09: the exchange "Paper Neighborhood Overview", A7 §3
+
+A7 §3 carries the claim to condensation. After the threshold example
+([CASE-tmpujtz6](../cases.d/CASE-tmpujtz6.md)), it says "The same compression can be: Optimal for the
+current inquiry. Lossless under its current query family. Cheap to
+maintain. Destructive of capabilities needed under later corrections", and
+proposes "a candidate quantitative measure of overconsolidation: the
+increase in minimum resources required to accommodate a later family of
+queries or corrections following condensation". It describes this claim
+correctly as "concerned with the costs of acquiring later capabilities
+while maintaining existing ones". The wording is A's (ChatGPT, at A7).
+
+The fit is a question of scope, in the assistant's voice (Claude, in this
+session). This claim is about continued stabilization of a learner raising
+the budget to acquire a declared later family; A's case is one
+condensation, with no trajectory, and its later demand is a correction,
+not an acquisition. As filed it is [CLAIM-1427](CLAIM-1427.md)'s unsafe condensation, and
+[CLAIM-tmp6fddv](CLAIM-tmp6fddv.md) prices it: n+1 states suffice for insertions, while
+deletions need up to 2^n. It would become an instance of this claim only
+if the condensation coarsened as stabilization went on, so that the
+memory needed to recover the corrected answers rose while the present
+answers stayed exact. Whether the claim's "later acquisitions" should
+include later corrections of what was condensed is left for the owner; no
+change to the statement is proposed here, and the claim is unchanged.

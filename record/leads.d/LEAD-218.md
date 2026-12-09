@@ -61,3 +61,30 @@ target's success, occurs at all beyond the fixed-family lock-in; and how
 large the independent share must be, which is [QUESTION-395](../questions.d/QUESTION-395.md)'s question of
 what evidence can tell a warranted reserve from waste when ordinary
 operation seldom exercises it.
+
+## Note of 2026-12-09: the exchange "Paper Neighborhood Overview", A8 §7 and A10 §5
+
+A8 §7 of the exchange "Paper Neighborhood Overview" (ChatGPT, 2026-12-09)
+names this lead and offers literatures for its design: "Active learning,
+exploration–exploitation theory, and streaming bandits could help
+specify: How much independent exploration is required. What kinds of
+queries reveal otherwise hidden deterioration. Whether a fixed
+exploration budget is sufficient. How query-selection policies interact
+with capability maintenance. When forgetting makes previously detectable
+failures undetectable." The third is this lead's anchored questioner, its
+stress-test share asked as a budget. A's caution: "standard active
+learning assumes a fixed target, whereas Nucleation is often concerned
+with targets that develop in response to being interrogated", which this
+lead's target, keeping capacities in proportion to how often they are
+queried, already is.
+
+A10 §5 adds the adversarially robust streaming literature, on inputs that
+depend on a system's earlier outputs, and says it "would help separate
+failures caused by limited memory from failures caused by the coupling of
+a system to an adaptive environment". For this lead that suggests a
+control: the same target under the reinforced questioner with an
+unbounded capacity budget, so that narrowing caused by the coupling can
+be told from decay caused by the budget. No work is read and none is
+named for the bandit or exploration parts. No change proposed. The note
+is the assistant's (Claude, in this session), reporting A's (ChatGPT's)
+text.
