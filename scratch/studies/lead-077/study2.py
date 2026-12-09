@@ -41,7 +41,8 @@ TAUS = [0.1, 0.3]
 TRAIN = [f'train_{c}_r{r}_c{k}' for c in ('shift', 'novel') for r in (0.05, 0.2, 0.5) for k in (4, 8)]
 EVAL = ['eval_full', 'eval_incomplete', 'eval_endogenous', 'eval_contested']
 SCARCE = [a + '_scarce' for a in EVAL]
-ARMS = ['cycles_g', 'cycles_dup', 'mnar', 'zero', 'full_reset'] + EVAL + TRAIN + SCARCE
+EACH = [a + '_scarce_each' for a in EVAL[1:]]   # each procedure alone, given to all three
+ARMS = ['cycles_g', 'cycles_dup', 'mnar', 'zero', 'full_reset'] + EVAL + TRAIN + SCARCE + EACH
 ARM_TAUS = {}
 
 BETA = np.array([0.0, 1.0, 2.0, 4.0])   # mnar: selectivity of each specialist's reports
@@ -64,15 +65,17 @@ def methods_for(arm):
         return base + ['gov', 'gov_reset_rev', 'gov_reset_mid', 'router', 'router_region']
     if arm.startswith('train'):
         return ['fixed', 'gov', 'gov_reset_mid', 'router', 'router_region', 'router_slow', 'router_region_slow']
+    if arm.endswith('_each'):
+        return base + [f'{a}_{p}' for p in ('meta', 'chal', 'rev') for a in ('gov', 'router', 'router_region')]
     return base + ['router_naive', 'router_gold', 'router_org', 'router_region_naive', 'router_region_gold',
                    'router_region_org', 'gov_naive', 'gov_gold', 'gov_org', 'gov_meta', 'gov_chal', 'gov_rev']
 
 
 def org_flags(m):
     """LEAD-350 procedures: meta-evaluated trust, challenge, revision; gold only."""
-    return dict(meta=m.endswith('_org') or m == 'gov_meta',
-                chal=m.endswith('_org') or m == 'gov_chal',
-                rev=m.endswith('_org') or m == 'gov_rev',
+    return dict(meta=m.endswith(('_org', '_meta')),
+                chal=m.endswith(('_org', '_chal')),
+                rev=m.endswith(('_org', '_rev')),
                 gold=m.endswith('_gold'))
 
 
@@ -275,7 +278,7 @@ def eval_records(arm, m, s_, r, Xp, Yp, sg, P, S_true, u, used_r, F, router, gov
     degraded evaluator."""
     fl = org_flags(m)
     regime = arm.split('_')[1]
-    n_gold = (1 if e % 4 == 0 else 0) if arm.endswith('_scarce') else N_GOLD
+    n_gold = (1 if e % 4 == 0 else 0) if '_scarce' in arm else N_GOLD
     rev = s_['revised']
     n = len(Xp)
     if regime == 'full':

@@ -187,5 +187,14 @@ for arm in [a + sfx for sfx in ('', '_scarce') for a in ('eval_full', 'eval_inco
     summary350.append(f'| {arm[5:]} | {bg} {mp(bg):.4f} | {br} {mp(br):.4f} | {bro} {mp(bro):.4f} | '
                       f'{short("gov_org", "gov_naive")} | {short("gov_org", br)} | {short(bg, br)} | {short(bg, bro)} |')
 out += summary350 + ['']
+
+# ---- LEAD-350: each procedure alone, given to governance and to both routers
+each = [a for a in by_arm if a.endswith('_each')]
+if each:
+    out += ['## Each procedure alone, scarce independent audits (8 seeds)', '']
+    for arm in sorted(each):
+        out += table(arm, ['trust_post'])
+        out += comps(arm, [(f'gov_{p}', f'{r}_{p}') for p in ('meta', 'chal', 'rev') for r in ('router', 'router_region')])
+
 open(os.path.join(HERE, 'results', 'summary2.md'), 'w').write('\n'.join(out) + '\n')
 print('\n'.join(out))
