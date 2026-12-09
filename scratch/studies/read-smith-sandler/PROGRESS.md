@@ -23,8 +23,34 @@
   CLAIM-tmp6xlma, CLAIM-tmpu0paj, THEORY-tmph2pur, THEORY-tmpt5rac,
   THEORY-tmp6484v, THEORY-tmpy0ydd, QUESTION-tmpd5714, QUESTION-tmph7lpw.
 
+- Step 3: identifiers verified. Smith: Crossref monograph, Routledge, DOI
+  10.4324/9781315748405, online 2016-01-08. Sandler: Crossref monograph,
+  CUP, DOI 10.1017/cbo9781139151221, print 2012-09-20.
+- Step 4: registered Smith as LIT-tmp9o0ju, Sandler as LIT-tmpaf5gt
+  (Deferred, v1).
+- Step 5 (searched, 2026-12-09; see LIT v2 when written):
+  - Sandler: no lawful whole copy (OpenAlex closed). Lawful partial copies
+    read: CUP's free excerpt pp. 1-10, front matter (contents, preface),
+    partial index (assets.cambridge.org), and Cambridge Core's first-page
+    previews of chapters 2-9 (ch. 9 = Conclusion, with his list of
+    verdicts). Neighbour: Sandler 2012 "Intrinsic Value, Ecology, and
+    Conservation", Nature Education Knowledge (Scitable, open). Sandler
+    2010 Conservation Biology: no lawful copy (rngr.net catalogue page
+    only; Georgetown handle 404).
+  - Smith: no lawful copy. Taylor & Francis page gives chapter abstracts
+    only. Smith's 2007 Utah dissertation ("The Intrinsic Value of Species:
+    Why Save the Humpback Chub?"): collections.lib.utah.edu answered a
+    search with HTTP 418 and a JavaScript challenge; stopped, no retry.
+    Smith's articles (Environmental Ethics 2010, EPE 2017, 2018) closed.
+    Neighbour: Donhauser 2019 review essay, Humanimalia 10(2) 237-249,
+    DOI 10.52537/humanimalia.9514 (open, journal's PDF).
+  - Choice: no NOTE for Smith (nothing of the book itself was read beyond
+    publisher abstracts); a Skimmed NOTE for Sandler's previews. Both LITs
+    to Unavailable (ADR-041).
+
 ## Next
 
-- Verify identifiers (Crossref, OpenAlex).
-- Register both LITs (Deferred).
-- Seek lawful copies.
+- Register neighbours: LIT-tmpbio9n (Donhauser 2019), LIT-tmpzctuq
+  (Sandler 2012 NEK).
+- Update the Smith and Sandler LITs to v2 (Unavailable).
+- File NOTEs and THEORYs; dated notes and ARGs; curation; changelog.
