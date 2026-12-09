@@ -8,7 +8,7 @@ most pressing first: by `priority`, lower first and 50 when unset, then by
 (`agent`) or it needs a person (`human`); blank is not yet judged. Generated from the leads' frontmatter ([ADR-172](../../record/decisions.d/ADR-172.md)). Edit the
 leads, not this page.*
 
-47 Open leads.
+48 Open leads.
 
 | priority | urgency | stage | delegation | lead | advances |
 |---|---|---|---|---|---|
@@ -59,3 +59,4 @@ leads, not this page.*
 | 50 |  | idea | agent | [LEAD-445](../../record/leads.d/LEAD-445.md): Find a result that holds of reciprocal specification–realization processes and fails of coupled processes under budgets in general | [CLAIM-1520](../../record/claims.d/CLAIM-1520.md) |
 | 50 |  | idea | agent | [LEAD-448](../../record/leads.d/LEAD-448.md): Design a matched-outcome contrast for group agency | [CLAIM-418](../../record/claims.d/CLAIM-418.md), [QUESTION-260](../../record/questions.d/QUESTION-260.md), [QUESTION-603](../../record/questions.d/QUESTION-603.md) |
 | 50 |  | idea | agent | [LEAD-449](../../record/leads.d/LEAD-449.md): Design interventions that tell influencing, enabling, reproducing and governing a perspective apart | [QUESTION-260](../../record/questions.d/QUESTION-260.md), [QUESTION-259](../../record/questions.d/QUESTION-259.md), [QUESTION-607](../../record/questions.d/QUESTION-607.md) |
+| 50 |  | idea | agent | [LEAD-466](../../record/leads.d/LEAD-466.md): Define the cost of recovering a distinction as an upward-closed region of resource budgets, and show that it recovers the rule-class and the computational case | [QUESTION-110](../../record/questions.d/QUESTION-110.md), [CLAIM-585](../../record/claims.d/CLAIM-585.md) |

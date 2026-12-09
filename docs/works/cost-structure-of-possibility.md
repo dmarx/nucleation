@@ -46,7 +46,7 @@ Most relied on first; the roots are usually at the top. A work has no questions 
 Members on which three or more entries rest, counted through the chain as
 luria's pending report counts.
 
-- [CLAIM-152](../../record/claims.d/CLAIM-152.md) — Sufficiency-based boundaries are target-relative *(Active)*: 98 rest on it, demonstrated
+- [CLAIM-152](../../record/claims.d/CLAIM-152.md) — Sufficiency-based boundaries are target-relative *(Active)*: 99 rest on it, demonstrated
 - [CLAIM-475](../../record/claims.d/CLAIM-475.md) — Specifying is resource-bounded realization *(Active)*: 82 rest on it, interpretive
 - [CLAIM-303](../../record/claims.d/CLAIM-303.md) — Filing is worth it only when reuse covers cost *(Active)*: 55 rest on it, interpretive
 - [CLAIM-582](../../record/claims.d/CLAIM-582.md) — Hard constraints cannot enlarge reach *(Active)*: 36 rest on it, demonstrated
@@ -183,7 +183,7 @@ lines.
 
 ### CLAIM
 
-- [CLAIM-152](../../record/claims.d/CLAIM-152.md), Active (demonstrated, thesis), 98 rest on it: Sufficiency-based boundaries are target-relative [grounds [THEORY-066](../../record/theory.d/THEORY-066.md), [THEORY-073](../../record/theory.d/THEORY-073.md), [THEORY-194](../../record/theory.d/THEORY-194.md), [THEORY-202](../../record/theory.d/THEORY-202.md)]
+- [CLAIM-152](../../record/claims.d/CLAIM-152.md), Active (demonstrated, thesis), 99 rest on it: Sufficiency-based boundaries are target-relative [grounds [THEORY-066](../../record/theory.d/THEORY-066.md), [THEORY-073](../../record/theory.d/THEORY-073.md), [THEORY-194](../../record/theory.d/THEORY-194.md), [THEORY-202](../../record/theory.d/THEORY-202.md)]
 - [CLAIM-475](../../record/claims.d/CLAIM-475.md), Active (interpretive, thesis), 82 rest on it: Specifying is resource-bounded realization [complements [CLAIM-478](../../record/claims.d/CLAIM-478.md)]
 - [CLAIM-303](../../record/claims.d/CLAIM-303.md), Active (interpretive, thesis), 55 rest on it: Filing is worth it only when reuse covers cost [grounds [THEORY-386](../../record/theory.d/THEORY-386.md), [THEORY-389](../../record/theory.d/THEORY-389.md)]
 - [CLAIM-582](../../record/claims.d/CLAIM-582.md), Active (demonstrated, thesis), 36 rest on it: Hard constraints cannot enlarge reach [complements [CLAIM-354](../../record/claims.d/CLAIM-354.md), [CLAIM-567](../../record/claims.d/CLAIM-567.md), [CLAIM-576](../../record/claims.d/CLAIM-576.md)]

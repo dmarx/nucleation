@@ -8,7 +8,7 @@ most pressing first: by `priority`, lower first and 50 when unset, then by
 (`agent`) or it needs a person (`human`); blank is not yet judged. Generated from the leads' frontmatter ([ADR-172](../../record/decisions.d/ADR-172.md)). Edit the
 leads, not this page.*
 
-134 Open leads.
+138 Open leads.
 
 | priority | urgency | stage | delegation | lead | advances |
 |---|---|---|---|---|---|
@@ -146,3 +146,7 @@ leads, not this page.*
 | 50 |  | specified | agent | [LEAD-444](../../record/leads.d/LEAD-444.md): Compute the lazy-regime Gauss–Newton spectrum of wide ReLU networks on the sphere and test whether thresholds are stable only at gaps between harmonic blocks | [THEORY-084](../../record/theory.d/THEORY-084.md) |
 | 50 |  | idea | human | [LEAD-447](../../record/leads.d/LEAD-447.md): Test whether obligation-specific behaviours track joint commitment rather than collaboration before age three and in non-WEIRD samples | [THEORY-495](../../record/theory.d/THEORY-495.md) |
 | 50 |  | idea | agent | [LEAD-448](../../record/leads.d/LEAD-448.md): Design a matched-outcome contrast for group agency | [CLAIM-418](../../record/claims.d/CLAIM-418.md), [QUESTION-260](../../record/questions.d/QUESTION-260.md), [QUESTION-603](../../record/questions.d/QUESTION-603.md) |
+| 50 |  | idea | agent | [LEAD-464](../../record/leads.d/LEAD-464.md): Read the dynamic-streaming, deletion-robust and learning-unlearning literature for memory bounds under deletion | [QUESTION-105](../../record/questions.d/QUESTION-105.md), [CLAIM-1427](../../record/claims.d/CLAIM-1427.md), [CLAIM-1978](../../record/claims.d/CLAIM-1978.md) |
+| 50 |  | idea | agent | [LEAD-465](../../record/leads.d/LEAD-465.md): Model a public-interest third party in the two-institution evaluator model, as tripartism proposes | [QUESTION-623](../../record/questions.d/QUESTION-623.md), [CLAIM-1202](../../record/claims.d/CLAIM-1202.md), [CLAIM-404](../../record/claims.d/CLAIM-404.md) |
+| 50 |  | idea | agent | [LEAD-467](../../record/leads.d/LEAD-467.md): Read the democratic-resilience works for the split between onset and breakdown resilience | [QUESTION-623](../../record/questions.d/QUESTION-623.md), [CLAIM-1975](../../record/claims.d/CLAIM-1975.md) |
+| 50 |  | idea |  | [LEAD-469](../../record/leads.d/LEAD-469.md): Compare organizations that resisted oligarchization with those that did not, from Voss and Sherman and from Osterman | [QUESTION-623](../../record/questions.d/QUESTION-623.md), [CLAIM-1943](../../record/claims.d/CLAIM-1943.md) |

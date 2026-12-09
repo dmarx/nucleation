@@ -105,12 +105,12 @@ second criterion beside answerability. No change to the claim.
 
 **A4 §IV, capability beside answerability.** "The thesis would be too
 broad if it treated every self-reinforcing institution as pathological."
-A cites Campbell (2003, [LIT-tmpbcxau](../literature.d/LIT-tmpbcxau.md),
+A cites Campbell (2003, [LIT-3967](../literature.d/LIT-3967.md),
 registered, unread): Social Security "helped develop the political
 participation of senior citizens, including people with relatively
 limited incomes. This political participation in turn helped sustain the
 program." That is filed as a case illustrating this claim,
-[CASE-tmp8nltq](../cases.d/CASE-tmp8nltq.md). A's conclusion, "Neither the presence of a positive
+[CASE-481](../cases.d/CASE-481.md). A's conclusion, "Neither the presence of a positive
 feedback loop nor the durability of an institution establishes capture",
 is this claim's "durable without becoming sovereign". But A's criterion
 is not answerability: "The important distinction is what happens to the
@@ -134,7 +134,7 @@ side. The filer reads them as joint conditions of a healthy cycle, not
 rivals. Whether to add the capability criterion to the statement, or to
 file it as a claim that complements this one, waits on the owner.
 
-**A5 §4.4, Fox's voice and teeth.** A reads Fox (2015, [LIT-tmp1d9s7](../literature.d/LIT-tmp1d9s7.md),
+**A5 §4.4, Fox's voice and teeth.** A reads Fox (2015, [LIT-3884](../literature.d/LIT-3884.md),
 registered, unread), "Social Accountability: What Does the Evidence
 Really Say?", as "the closest empirical-policy literature to Nucleation's
 idea of healthy endorsement cycles", quoting "Voice needs teeth to have

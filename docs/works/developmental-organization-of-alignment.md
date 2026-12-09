@@ -34,12 +34,13 @@ Most relied on first; the roots are usually at the top. A work has no questions 
 Members on which three or more entries rest, counted through the chain as
 luria's pending report counts.
 
-- [CLAIM-277](../../record/claims.d/CLAIM-277.md) — Trust as a regularity of earned grants *(Active)*: 50 rest on it, interpretive
+- [CLAIM-277](../../record/claims.d/CLAIM-277.md) — Trust as a regularity of earned grants *(Active)*: 52 rest on it, interpretive
 - [CLAIM-738](../../record/claims.d/CLAIM-738.md) — Rights, demands and commitments are distinct *(Active)*: 12 rest on it, interpretive
 - [CLAIM-1896](../../record/claims.d/CLAIM-1896.md) — An environment of immediately available options short-circuits an endorsed pursuit *(Proposed)*: 6 rest on it, interpretive
 - [CLAIM-1252](../../record/claims.d/CLAIM-1252.md) — Standing constrains what an agent may optimize *(Active)*: 4 rest on it, interpretive
 - [CLAIM-1604](../../record/claims.d/CLAIM-1604.md) — Alignment is the maintenance of just cooperation through organizational development *(Active)*: 4 rest on it, interpretive
 - [CLAIM-1941](../../record/claims.d/CLAIM-1941.md) — A healthy endorsement cycle rewards making failures legible, and a coerced one punishes it *(Active)*: 3 rest on it, interpretive
+- [CLAIM-1943](../../record/claims.d/CLAIM-1943.md) — An endorsement cycle is healthy when its authority stays answerable to the processes it derives from, which its topology cannot show *(Active)*: 3 rest on it, interpretive
 
 Promotion candidates (Proposed, 5 or more rest on it): [CLAIM-1896](../../record/claims.d/CLAIM-1896.md).
 
@@ -83,12 +84,12 @@ lines.
 
 ### CLAIM
 
-- [CLAIM-277](../../record/claims.d/CLAIM-277.md), Active (interpretive, thesis), 50 rest on it: Trust as a regularity of earned grants
+- [CLAIM-277](../../record/claims.d/CLAIM-277.md), Active (interpretive, thesis), 52 rest on it: Trust as a regularity of earned grants
 - [CLAIM-738](../../record/claims.d/CLAIM-738.md), Active (interpretive, thesis), 12 rest on it: Rights, demands and commitments are distinct [complements [CLAIM-1252](../../record/claims.d/CLAIM-1252.md)]
 - [CLAIM-1252](../../record/claims.d/CLAIM-1252.md), Active (interpretive, thesis), 4 rest on it: Standing constrains what an agent may optimize [complements [CLAIM-1949](../../record/claims.d/CLAIM-1949.md), [CLAIM-738](../../record/claims.d/CLAIM-738.md)]
 - [CLAIM-1604](../../record/claims.d/CLAIM-1604.md), Active (interpretive, thesis), 4 rest on it: Alignment is the maintenance of just cooperation through organizational development
 - [CLAIM-1941](../../record/claims.d/CLAIM-1941.md), Active (interpretive, thesis), 3 rest on it: A healthy endorsement cycle rewards making failures legible, and a coerced one punishes it
-- [CLAIM-1943](../../record/claims.d/CLAIM-1943.md), Active (interpretive, thesis), 2 rest on it: An endorsement cycle is healthy when its authority stays answerable to the processes it derives from, which its topology cannot show [rests_on [CLAIM-277](../../record/claims.d/CLAIM-277.md); complements [CLAIM-1903](../../record/claims.d/CLAIM-1903.md), [CLAIM-1933](../../record/claims.d/CLAIM-1933.md)]
+- [CLAIM-1943](../../record/claims.d/CLAIM-1943.md), Active (interpretive, thesis), 3 rest on it: An endorsement cycle is healthy when its authority stays answerable to the processes it derives from, which its topology cannot show [rests_on [CLAIM-277](../../record/claims.d/CLAIM-277.md); complements [CLAIM-1903](../../record/claims.d/CLAIM-1903.md), [CLAIM-1933](../../record/claims.d/CLAIM-1933.md)]
 - [CLAIM-1944](../../record/claims.d/CLAIM-1944.md), Active (interpretive, thesis), 2 rest on it: A conferral regime selects for transparency or opacity by what exposing a failure does to the exposer's standing [rests_on [CLAIM-1941](../../record/claims.d/CLAIM-1941.md)]
 - [CLAIM-1607](../../record/claims.d/CLAIM-1607.md), Active (interpretive, thesis), 1 rest on it: Justice includes developing an organization that relieves conflicts among justified demands
 - [CLAIM-1942](../../record/claims.d/CLAIM-1942.md), Active (interpretive, thesis), 1 rest on it: A healthy endorsement cycle can sustain injustice toward those outside it [rests_on [CLAIM-1604](../../record/claims.d/CLAIM-1604.md), [CLAIM-1943](../../record/claims.d/CLAIM-1943.md)]
@@ -116,5 +117,5 @@ that still argue about a member, by a relation that tolerates retirement
 argument for a member, a Superseded objection to one. They are listed
 whether or not they carry the work.
 
-None.
+- [ARG-317](../../record/arguments.d/ARG-317.md), Rejected, concludes [CLAIM-1869](../../record/claims.d/CLAIM-1869.md): Per-diem private incarceration, by analogy with programmatic allocation, does not show alienated conferral
 

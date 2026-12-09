@@ -266,7 +266,7 @@ exploitation?**" A gives no answer. The pair of examples supports what
 the record already holds, that the mark is not the size or the
 direction of benefit ([CLAIM-690](../claims.d/CLAIM-690.md)'s control of the terms); A adds no test.
 
-[QUESTION-tmp9eh28](QUESTION-tmp9eh28.md), filed from A5 of the same exchange, refines this
+[QUESTION-616](QUESTION-616.md), filed from A5 of the same exchange, refines this
 question for the case where the exploiter cannot leave the relationship.
 The connections are the assistant's (Claude, in this session). The
 question stays Open.

@@ -14,10 +14,10 @@ regulation as the governance of which organizations a system can attain, sustain
 
 | scheme | in force | Proposed | retired | other | total |
 |---|---|---|---|---|---|
-| CLAIM | 28 | 12 | 0 | 0 | 40 |
-| QUESTION | 2 | 0 | 0 | 1 | 3 |
+| CLAIM | 28 | 13 | 0 | 0 | 41 |
+| QUESTION | 3 | 0 | 0 | 1 | 4 |
 | TERM | 6 | 5 | 0 | 0 | 11 |
-| CASE | 3 | 0 | 0 | 0 | 3 |
+| CASE | 3 | 1 | 0 | 0 | 4 |
 | ARG | 2 | 3 | 0 | 0 | 5 |
 | DISTINCTION | 0 | 1 | 0 | 0 | 1 |
 | LEAD | 7 | 0 | 0 | 0 | 7 |
@@ -28,6 +28,7 @@ Most relied on first; the roots are usually at the top.
 
 - [QUESTION-528](../../record/questions.d/QUESTION-528.md) — What object secures readiness again after each retuning, a family of demand specifications closed under the move from D to each alternative with readiness for the family required again from there, or a viability kernel defined recursively over sequences of changes, and do the two coincide? *(Open)*: no answer offered, no claim bearing on it
 - [QUESTION-546](../../record/questions.d/QUESTION-546.md) — How are the record's several geometries of possibility related, and can a modal logic whose accessibility is indexed by resources, actors and authority state them in one language, including changes of the language itself? *(Open)*: bearing on it: [CLAIM-1439](../../record/claims.d/CLAIM-1439.md)
+- [QUESTION-622](../../record/questions.d/QUESTION-622.md) — Do the objectives organizing a relationship become increasingly represented in the constitution of its participants? *(Open)*: no answer offered, no claim bearing on it
 
 ## Load-bearing members
 
@@ -42,8 +43,8 @@ luria's pending report counts.
 - [CLAIM-1104](../../record/claims.d/CLAIM-1104.md) — Revisable constraints matched to demand timescales *(Active)*: 7 rest on it, interpretive
 - [CLAIM-1132](../../record/claims.d/CLAIM-1132.md) — Possibility is shaped by affordable legibility *(Active)*: 6 rest on it, interpretive
 - [TERM-167](../../record/terms.d/TERM-167.md) — reorganization viability kernel *(Active)*: 6 rest on it
+- [TERM-180](../../record/terms.d/TERM-180.md) — constitutional capability *(Active)*: 6 rest on it
 - [CLAIM-577](../../record/claims.d/CLAIM-577.md) — Last-peak budgeting shrinks what is reachable *(Active)*: 5 rest on it, demonstrated
-- [TERM-180](../../record/terms.d/TERM-180.md) — constitutional capability *(Active)*: 5 rest on it
 - [CLAIM-1066](../../record/claims.d/CLAIM-1066.md) — Slow modes carry identity, must stay controllable *(Active)*: 4 rest on it, interpretive
 - [TERM-164](../../record/terms.d/TERM-164.md) — destructive lock-in *(Active)*: 3 rest on it
 - [TERM-231](../../record/terms.d/TERM-231.md) — susceptibility *(Proposed)*: 3 rest on it
@@ -103,6 +104,7 @@ to the readings count as inside. Members [ADR-085](../../record/decisions.d/ADR-
 - [LEAD-256](../../record/leads.d/LEAD-256.md): 0 relation(s) inside, 4 outside; also on distributed-agency, dependence-and-domination, readiness: Put the exchange's testbeds on one organizational state, participants, contracts, capabilities, authority, monitoring and resources, whose transition returns the organization its own activity changed, with normative evaluation kept outside the monitoring it changes, so the six experiment families extend one architecture and each compares regimes matched on ordinary performance by their divergence under perturbation of the governing relationships
 - [CLAIM-1794](../../record/claims.d/CLAIM-1794.md): 1 relation(s) inside, 3 outside; also on learning-and-inquiry: Governing how one learns differs from being able to learn: an organization's realization, its susceptibility and the development of its susceptibility are three orders of achievement, each with its own control problem
 - [CASE-315](../../record/cases.d/CASE-315.md): 1 relation(s) inside, 3 outside; also on readiness, formal-apparatus, realizability: Readiness simulator: spend-matching, carry-over
+- [CASE-486](../../record/cases.d/CASE-486.md): 1 relation(s) inside, 3 outside; also on dependence-and-domination: Domestication transforms which capacities the domesticated have
 - [LEAD-234](../../record/leads.d/LEAD-234.md): 0 relation(s) inside, 3 outside; also on distributed-agency, realizability: Build a model industrial ecosystem with heterogeneous producers, a shared infrastructure bottleneck, an externality and a few declared public demands, and compare an unregulated baseline, a uniform conduct constraint and a regime that also changes infrastructure access, measuring the compatibility complex, realized violations and the recovery of rare capabilities
 - [CLAIM-1414](../../record/claims.d/CLAIM-1414.md): 1 relation(s) inside, 2 outside; also on realizability, formal-apparatus: Entrenchment needs one-way moves or a lower budget
 - [CLAIM-1763](../../record/claims.d/CLAIM-1763.md): 0 relation(s) inside, 2 outside; also on learning-and-inquiry: Intelligence can be read as an adequate model of an inquiry's developmental response operators, how each encounter changes the questions it will reach, and of their composition over time
@@ -113,7 +115,7 @@ to the readings count as inside. Members [ADR-085](../../record/decisions.d/ADR-
 - [ARG-238](../../record/arguments.d/ARG-238.md): 1 relation(s) inside, 2 outside; also on readiness, realizability: Stored work → governance across time
 - [QUESTION-546](../../record/questions.d/QUESTION-546.md): 0 relation(s) inside, 1 outside; also on realizability, formal-apparatus: How are the record's several geometries of possibility related, and can a modal logic whose accessibility is indexed by resources, actors and authority state them in one language, including changes of the language itself?
 - [TERM-164](../../record/terms.d/TERM-164.md): 0 relation(s) inside, 1 outside; also on readiness, realizability: destructive lock-in
-- No relation at all: [QUESTION-528](../../record/questions.d/QUESTION-528.md), [TERM-223](../../record/terms.d/TERM-223.md), [TERM-240](../../record/terms.d/TERM-240.md)
+- No relation at all: [CLAIM-1991](../../record/claims.d/CLAIM-1991.md), [QUESTION-528](../../record/questions.d/QUESTION-528.md), [TERM-223](../../record/terms.d/TERM-223.md), [TERM-240](../../record/terms.d/TERM-240.md)
 
 ## All members
 
@@ -134,6 +136,7 @@ lines.
 - [CLAIM-1135](../../record/claims.d/CLAIM-1135.md), Active (interpretive, thesis), 1 rest on it: Identity and adaptability are two achievements [rests_on [CLAIM-099](../../record/claims.d/CLAIM-099.md), [CLAIM-1104](../../record/claims.d/CLAIM-1104.md); complements [CLAIM-1070](../../record/claims.d/CLAIM-1070.md)] (also: will-organization, realizability)
 - [CLAIM-1152](../../record/claims.d/CLAIM-1152.md), Active (demonstrated, thesis), 1 rest on it: Identity stabilization as temporal filtering [complements [CLAIM-1070](../../record/claims.d/CLAIM-1070.md), [CLAIM-1104](../../record/claims.d/CLAIM-1104.md)] (also: realizability, will-organization)
 - [CLAIM-1350](../../record/claims.d/CLAIM-1350.md), Active (interpretive, thesis), 1 rest on it: An unconstituted purpose is not an inaccessible one (also: learning-and-inquiry, distributed-agency)
+- [CLAIM-1355](../../record/claims.d/CLAIM-1355.md), Active (interpretive, thesis), 1 rest on it: Governance can improve and still fall behind what it governs [uses [TERM-180](../../record/terms.d/TERM-180.md); complements [CLAIM-1651](../../record/claims.d/CLAIM-1651.md)] (also: readiness)
 - [CLAIM-1356](../../record/claims.d/CLAIM-1356.md), Active (interpretive, thesis), 1 rest on it: Closing a possibility can foreclose a valuing [complements [CLAIM-1173](../../record/claims.d/CLAIM-1173.md), [CLAIM-1432](../../record/claims.d/CLAIM-1432.md)] (also: flourishing-and-meaning)
 - [CLAIM-1370](../../record/claims.d/CLAIM-1370.md), Active (interpretive, thesis), 1 rest on it: Consequentiality can need jointly acquired capacities [uses [TERM-185](../../record/terms.d/TERM-185.md)] (also: realizability)
 - [CLAIM-1432](../../record/claims.d/CLAIM-1432.md), Active (interpretive, thesis), 1 rest on it: Axiological and constitutional frontiers move apart [complements [CLAIM-1356](../../record/claims.d/CLAIM-1356.md)] (also: learned-structure, flourishing-and-meaning)
@@ -146,7 +149,6 @@ lines.
 - [CLAIM-1137](../../record/claims.d/CLAIM-1137.md), Active (demonstrated, thesis), 0 rest on it: Adaptation speed times passed noise is constant [rests_on [CLAIM-1152](../../record/claims.d/CLAIM-1152.md); uses [TERM-115](../../record/terms.d/TERM-115.md); complements [CLAIM-1010](../../record/claims.d/CLAIM-1010.md)] (also: realizability, readiness)
 - [CLAIM-1173](../../record/claims.d/CLAIM-1173.md), Active (interpretive, thesis), 0 rest on it: Regulation governs possibility [complements [CLAIM-1356](../../record/claims.d/CLAIM-1356.md)] (also: realizability, distributed-agency)
 - [CLAIM-1177](../../record/claims.d/CLAIM-1177.md), Active (interpretive, thesis), 0 rest on it: Adaptive governance maintains an inquiry ecology (also: learning-and-inquiry, distributed-agency, readiness)
-- [CLAIM-1355](../../record/claims.d/CLAIM-1355.md), Active (interpretive, thesis), 0 rest on it: Governance can improve and still fall behind what it governs [uses [TERM-180](../../record/terms.d/TERM-180.md); complements [CLAIM-1651](../../record/claims.d/CLAIM-1651.md)] (also: readiness)
 - [CLAIM-1453](../../record/claims.d/CLAIM-1453.md), Active (interpretive, thesis, [ADR-085](../../record/decisions.d/ADR-085.md)), 0 rest on it: A platform for institutional alignment must govern development [answers [QUESTION-545](../../record/questions.d/QUESTION-545.md)] (also: organizational-normativity, record-as-apparatus)
 - [CLAIM-1593](../../record/claims.d/CLAIM-1593.md), Active (interpretive, thesis), 0 rest on it: Securing reach does not secure what a system can become [rests_on [CLAIM-099](../../record/claims.d/CLAIM-099.md), [CLAIM-1350](../../record/claims.d/CLAIM-1350.md), [CLAIM-1356](../../record/claims.d/CLAIM-1356.md), [CLAIM-1432](../../record/claims.d/CLAIM-1432.md); uses [TERM-185](../../record/terms.d/TERM-185.md), [TERM-189](../../record/terms.d/TERM-189.md)]
 - [CLAIM-1628](../../record/claims.d/CLAIM-1628.md), Active (interpretive, thesis), 0 rest on it: The capacities support must preserve are the governing ones [uses [TERM-180](../../record/terms.d/TERM-180.md)] (also: dependence-and-domination)
@@ -164,11 +166,13 @@ lines.
 - [CLAIM-1868](../../record/claims.d/CLAIM-1868.md), Proposed (interpretive, thesis), 0 rest on it: An aligned organization reproduces the conditions under which its alignment can continue to be legitimately determined [uses [TERM-189](../../record/terms.d/TERM-189.md)] (also: organizational-normativity)
 - [CLAIM-1904](../../record/claims.d/CLAIM-1904.md), Proposed (interpretive, thesis), 0 rest on it: A reform is constitutionally promising when it keeps or enlarges the set of viable reorganizations reachable within budget and deadline [uses [TERM-167](../../record/terms.d/TERM-167.md)] (also: readiness, realizability)
 - [CLAIM-1961](../../record/claims.d/CLAIM-1961.md), Proposed (interpretive, thesis), 0 rest on it: Available, salient and practically effective possibilities need not coincide (also: organization-of-perspective)
+- [CLAIM-1991](../../record/claims.d/CLAIM-1991.md), Proposed (interpretive, counter), 0 rest on it: Conserving a capability need not conserve what is valuable in a lineage (also: organizational-normativity)
 
 ### QUESTION
 
 - [QUESTION-528](../../record/questions.d/QUESTION-528.md), Open, 0 rest on it: What object secures readiness again after each retuning, a family of demand specifications closed under the move from D to each alternative with readiness for the family required again from there, or a viability kernel defined recursively over sequences of changes, and do the two coincide? (also: realizability, readiness)
 - [QUESTION-546](../../record/questions.d/QUESTION-546.md), Open, 0 rest on it: How are the record's several geometries of possibility related, and can a modal logic whose accessibility is indexed by resources, actors and authority state them in one language, including changes of the language itself? (also: realizability, formal-apparatus)
+- [QUESTION-622](../../record/questions.d/QUESTION-622.md), Open, 0 rest on it: Do the objectives organizing a relationship become increasingly represented in the constitution of its participants? (also: dependence-and-domination)
 - [QUESTION-545](../../record/questions.d/QUESTION-545.md), Answered, 0 rest on it: What would a platform for governing an institution's alignment and ongoing development have to do, on the record's account, if it were designed without Luria as a model? (also: record-as-apparatus, organizational-normativity)
 
 ### TERM
@@ -176,7 +180,7 @@ lines.
 - [TERM-185](../../record/terms.d/TERM-185.md), Active, 11 rest on it: potential consequentiality (also: realizability, learned-structure)
 - [TERM-115](../../record/terms.d/TERM-115.md), Active, 10 rest on it: scenario-conditioned readiness [complements [TERM-167](../../record/terms.d/TERM-167.md)] (also: readiness)
 - [TERM-167](../../record/terms.d/TERM-167.md), Active, 6 rest on it: reorganization viability kernel [complements [TERM-115](../../record/terms.d/TERM-115.md)] (also: realizability, readiness)
-- [TERM-180](../../record/terms.d/TERM-180.md), Active, 5 rest on it: constitutional capability (also: dependence-and-domination, rightful-power)
+- [TERM-180](../../record/terms.d/TERM-180.md), Active, 6 rest on it: constitutional capability (also: dependence-and-domination, rightful-power)
 - [TERM-164](../../record/terms.d/TERM-164.md), Active, 3 rest on it: destructive lock-in (also: readiness, realizability)
 - [TERM-189](../../record/terms.d/TERM-189.md), Active, 2 rest on it: institutional developmental freedom (also: organizational-normativity)
 - [TERM-231](../../record/terms.d/TERM-231.md), Proposed, 3 rest on it: susceptibility (also: will-organization)
@@ -190,6 +194,7 @@ lines.
 - [CASE-233](../../record/cases.d/CASE-233.md), Active, 94 rest on it: A transition with a capacity barrier (also: realizability, readiness)
 - [CASE-315](../../record/cases.d/CASE-315.md), Active, 1 rest on it: Readiness simulator: spend-matching, carry-over [illustrates [CLAIM-577](../../record/claims.d/CLAIM-577.md)] (also: readiness, formal-apparatus, realizability)
 - [CASE-412](../../record/cases.d/CASE-412.md), Active, 0 rest on it: Regulation model under six budget regimes [illustrates [CLAIM-577](../../record/claims.d/CLAIM-577.md)] (also: readiness, formal-apparatus, realizability)
+- [CASE-486](../../record/cases.d/CASE-486.md), Proposed, 0 rest on it: Domestication transforms which capacities the domesticated have [bears_on [QUESTION-622](../../record/questions.d/QUESTION-622.md)] (also: dependence-and-domination)
 
 ### ARG
 

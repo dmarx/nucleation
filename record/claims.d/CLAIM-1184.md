@@ -12,7 +12,7 @@ status_note: >-
   the objection is answered by a held argument. Whether it goes
   Rejected is the owner's call, and the call is now open.
 
-  On 2026-12-08: Superseded by its negation, CLAIM-tmpizy65, held at
+  On 2026-12-08: Superseded by its negation, CLAIM-1981, held at
   the owner's word: "the demonstrated rejection of claim-1184 is
   sufficiently significant that we should supersede it with its
   negation as a held claim". ARG-228's construction answers it.
@@ -30,7 +30,7 @@ history:
 - version: 2
   date: '2026-12-08'
   note: >-
-    Superseded by CLAIM-tmpizy65, its negation, at the owner's word of
+    Superseded by CLAIM-1981, its negation, at the owner's word of
     2026-12-08; `superseded_by` added. The objection's statement is
     unchanged.
 role: counter
@@ -46,7 +46,7 @@ works:
 - governance-of-becoming
 - organizational-origins-of-misalignment
 superseded_by:
-- CLAIM-tmpizy65
+- CLAIM-1981
 objects_to:
 - CLAIM-1155
 - CLAIM-614

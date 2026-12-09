@@ -347,6 +347,6 @@ and [CLAIM-682](CLAIM-682.md), resistance short of exit or renegotiation does no
 who controls the terms.
 
 The dulotic colony as a case belongs to another filing of this exchange.
-[CASE-tmpaokvl](../cases.d/CASE-tmpaokvl.md), a parasite that sustains the society it controls,
+[CASE-482](../cases.d/CASE-482.md), a parasite that sustains the society it controls,
 illustrates this claim. No change proposed. The note is the assistant's
 (Claude, in this session).

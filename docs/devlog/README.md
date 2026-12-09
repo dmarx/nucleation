@@ -6,6 +6,11 @@ Notes taken during the work, to revisit at the next retrospective (RETRO) - what
 
 ## Currently — [December 2026](2026-12.md)
 
+- [9 Dec 03:15 — Filing the exchange "Parasitic life strategies": what the readers, filers and registrars found going right and wrong](2026-12.md#filing-the-exchange-parasitic-life-strategies-what-the-readers-filers-and-registrars-found-going-right-and-wrong)
+- [9 Dec 03:05 — Filing the exchange "Paper Neighborhood Overview": what the readers and filers found going right and wrong](2026-12.md#filing-the-exchange-paper-neighborhood-overview-what-the-readers-and-filers-found-going-right-and-wrong)
+- [9 Dec 00:33 — Filers who reread the exchange caught where their assignments overstated A](2026-12.md#filers-who-reread-the-exchange-caught-where-their-assignments-overstated-a)
+- [9 Dec 00:33 — Choices for the owner were written to a promotion pull request that had already merged](2026-12.md#choices-for-the-owner-were-written-to-a-promotion-pull-request-that-had-already-merged)
+- [8 Dec 22:22 — A pull request merged on a red docs-check, because the merge command did not read the check's conclusion](2026-12.md#a-pull-request-merged-on-a-red-docs-check-because-the-merge-command-did-not-read-the-checks-conclusion)
 - [8 Dec 15:40 — Parallel lead runs on neighbouring leads conflict on shared dated notes](2026-12.md#parallel-lead-runs-on-neighbouring-leads-conflict-on-shared-dated-notes)
 - [8 Dec 15:40 — Checking a worker's claim that a published result is wrong, by hand, before filing it](2026-12.md#checking-a-workers-claim-that-a-published-result-is-wrong-by-hand-before-filing-it)
 - [8 Dec 15:40 — Two flaws in the run-lead brief were found by docs-check, one per batch](2026-12.md#two-flaws-in-the-run-lead-brief-were-found-by-docs-check-one-per-batch)
@@ -37,9 +42,9 @@ Notes taken during the work, to revisit at the next retrospective (RETRO) - what
 
 ## All books
 
-71 entries across 2 books, newest first.
+76 entries across 2 books, newest first.
 
 | Book | Entries | First | Last |
 |---|--:|---|---|
-| [2026-12](2026-12.md) | 28 | 2026-12-02 | 2026-12-08 |
+| [2026-12](2026-12.md) | 33 | 2026-12-02 | 2026-12-09 |
 | [2026-11](2026-11.md) | 43 | 2026-11-21 | 2026-11-30 |

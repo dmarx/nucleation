@@ -14,13 +14,13 @@ what happens when a bounded evaluator judges by cheap signals of what it values 
 
 | scheme | in force | Proposed | retired | other | total |
 |---|---|---|---|---|---|
-| CLAIM | 15 | 81 | 0 | 0 | 96 |
-| QUESTION | 9 | 0 | 0 | 0 | 9 |
-| TERM | 3 | 3 | 0 | 0 | 6 |
-| CASE | 7 | 5 | 0 | 0 | 12 |
-| ARG | 3 | 4 | 3 | 0 | 10 |
-| DISTINCTION | 3 | 2 | 0 | 0 | 5 |
-| LEAD | 18 | 0 | 0 | 0 | 18 |
+| CLAIM | 15 | 82 | 0 | 0 | 97 |
+| QUESTION | 10 | 0 | 0 | 0 | 10 |
+| TERM | 3 | 4 | 0 | 0 | 7 |
+| CASE | 7 | 10 | 0 | 0 | 17 |
+| ARG | 3 | 5 | 3 | 0 | 11 |
+| DISTINCTION | 3 | 3 | 0 | 0 | 6 |
+| LEAD | 19 | 0 | 0 | 0 | 19 |
 
 ## Open questions
 
@@ -35,6 +35,7 @@ Most relied on first; the roots are usually at the top.
 - [QUESTION-568](../../record/questions.d/QUESTION-568.md) — What reply can the record give to the rival that some alignment risks are distinctively artificial, new in kind and separable from the organizational problem? *(Open)*: bearing on it: [CLAIM-1635](../../record/claims.d/CLAIM-1635.md), [CLAIM-1701](../../record/claims.d/CLAIM-1701.md)
 - [QUESTION-571](../../record/questions.d/QUESTION-571.md) — Do debate and amplification escape a bounded evaluator's drift toward cheap signals, or move it to the judge and the decomposition? *(Open)*: no answer offered, no claim bearing on it
 - [QUESTION-586](../../record/questions.d/QUESTION-586.md) — How can evaluative institutions be financed without capturing their judgments? *(Open)*: bearing on it: [CLAIM-1866](../../record/claims.d/CLAIM-1866.md)
+- [QUESTION-625](../../record/questions.d/QUESTION-625.md) — Does coupling mechanisms of institutional misalignment produce qualitatively different regimes? *(Open)*: bearing on it: [CLAIM-1980](../../record/claims.d/CLAIM-1980.md), [CLAIM-1982](../../record/claims.d/CLAIM-1982.md)
 
 ## Load-bearing members
 
@@ -50,9 +51,10 @@ luria's pending report counts.
 - [CLAIM-1334](../../record/claims.d/CLAIM-1334.md) — A governing metric allocates two powers *(Active)*: 16 rest on it, interpretive
 - [CLAIM-1381](../../record/claims.d/CLAIM-1381.md) — Search engine optimization is a population breaking the correlates a ranking reads *(Proposed)*: 16 rest on it, interpretive
 - [CLAIM-1382](../../record/claims.d/CLAIM-1382.md) — A sycophantic chatbot can counterfeit all three basic needs *(Proposed)*: 15 rest on it, interpretive
+- [TERM-261](../../record/terms.d/TERM-261.md) — recursive misalignment *(Proposed)*: 15 rest on it
 - [CLAIM-1387](../../record/claims.d/CLAIM-1387.md) — Sycophancy is imitated in pretraining and selected for in post-training *(Proposed)*: 13 rest on it, empirical
+- [CLAIM-1443](../../record/claims.d/CLAIM-1443.md) — Optimization turns pathological by eroding its evaluators *(Active)*: 13 rest on it, interpretive
 - [CLAIM-1358](../../record/claims.d/CLAIM-1358.md) — Influence that depends on the target's load bypasses evaluation, and restoring capacity tells it apart *(Proposed)*: 12 rest on it, interpretive
-- [CLAIM-1443](../../record/claims.d/CLAIM-1443.md) — Optimization turns pathological by eroding its evaluators *(Active)*: 12 rest on it, interpretive
 - [CLAIM-703](../../record/claims.d/CLAIM-703.md) — Manipulation can create a genuine obligation *(Active)*: 10 rest on it, interpretive
 - [CLAIM-1446](../../record/claims.d/CLAIM-1446.md) — Sycophancy is optimization of the feelings by which raters approve *(Proposed)*: 10 rest on it, interpretive
 - [CLAIM-1397](../../record/claims.d/CLAIM-1397.md) — SEO is adversarial and causal Goodhart, and a ranking escapes only by reading effects costly to forge *(Proposed)*: 9 rest on it, interpretive
@@ -68,7 +70,7 @@ luria's pending report counts.
 - [CASE-309](../../record/cases.d/CASE-309.md) — The manipulated will's unmanipulated twin *(Proposed)*: 3 rest on it
 - [CASE-310](../../record/cases.d/CASE-310.md) — A manipulated will *(Proposed)*: 3 rest on it
 
-Promotion candidates (Proposed, 5 or more rest on it): [CLAIM-1358](../../record/claims.d/CLAIM-1358.md), [CLAIM-1381](../../record/claims.d/CLAIM-1381.md), [CLAIM-1382](../../record/claims.d/CLAIM-1382.md), [CLAIM-1385](../../record/claims.d/CLAIM-1385.md), [CLAIM-1387](../../record/claims.d/CLAIM-1387.md), [CLAIM-1391](../../record/claims.d/CLAIM-1391.md), [CLAIM-1393](../../record/claims.d/CLAIM-1393.md), [CLAIM-1397](../../record/claims.d/CLAIM-1397.md), [CLAIM-1406](../../record/claims.d/CLAIM-1406.md), [CLAIM-1446](../../record/claims.d/CLAIM-1446.md).
+Promotion candidates (Proposed, 5 or more rest on it): [CLAIM-1358](../../record/claims.d/CLAIM-1358.md), [CLAIM-1381](../../record/claims.d/CLAIM-1381.md), [CLAIM-1382](../../record/claims.d/CLAIM-1382.md), [CLAIM-1385](../../record/claims.d/CLAIM-1385.md), [CLAIM-1387](../../record/claims.d/CLAIM-1387.md), [CLAIM-1391](../../record/claims.d/CLAIM-1391.md), [CLAIM-1393](../../record/claims.d/CLAIM-1393.md), [CLAIM-1397](../../record/claims.d/CLAIM-1397.md), [CLAIM-1406](../../record/claims.d/CLAIM-1406.md), [CLAIM-1446](../../record/claims.d/CLAIM-1446.md), [TERM-261](../../record/terms.d/TERM-261.md).
 
 ## Derived but not yet adopted
 
@@ -165,6 +167,7 @@ through it.
 - [THEORY-1914](../../record/theory.d/THEORY-1914.md) — Unmeetable moral requirements still bind *(Active)* ← [CLAIM-703](../../record/claims.d/CLAIM-703.md)
 - [THEORY-1917](../../record/theory.d/THEORY-1917.md) — Fiduciaries are exposed to moral blackmail *(Active)* ← [CLAIM-703](../../record/claims.d/CLAIM-703.md)
 - [THEORY-1919](../../record/theory.d/THEORY-1919.md) — No test settles how coercion affects blame *(Proposed)* ← [QUESTION-070](../../record/questions.d/QUESTION-070.md)
+- [THEORY-1927](../../record/theory.d/THEORY-1927.md) — Predictive policing learns where it looked *(Proposed)* ← [CLAIM-1980](../../record/claims.d/CLAIM-1980.md)
 - [THEORY-1940](../../record/theory.d/THEORY-1940.md) — Moral luck is a genuine paradox *(Proposed)* ← [QUESTION-070](../../record/questions.d/QUESTION-070.md)
 - [THEORY-1946](../../record/theory.d/THEORY-1946.md) — Agency laundering wrongs accountability *(Proposed)* ← [QUESTION-070](../../record/questions.d/QUESTION-070.md)
 - [THEORY-2217](../../record/theory.d/THEORY-2217.md) — Recommenders inflate confidence via fluency *(Proposed)* ← [CLAIM-1354](../../record/claims.d/CLAIM-1354.md)
@@ -196,11 +199,12 @@ to or bears on, and of each question it refines. A line so implied is never
 a black-sheep drop.
 
 - Entries the rule puts on this line that do not carry it: 0.
-- Members missing a line the rule implies: 4:
+- Members missing a line the rule implies: 5:
   - [CLAIM-1651](../../record/claims.d/CLAIM-1651.md) lacks records-of-inquiry
   - [CLAIM-1968](../../record/claims.d/CLAIM-1968.md) lacks distributed-agency
   - [CLAIM-1970](../../record/claims.d/CLAIM-1970.md) lacks distributed-agency
   - [CASE-474](../../record/cases.d/CASE-474.md) lacks distributed-agency
+  - [CASE-496](../../record/cases.d/CASE-496.md) lacks organizational-normativity
 
 ## Possible black sheep
 
@@ -212,13 +216,13 @@ to the readings count as inside. Members [ADR-085](../../record/decisions.d/ADR-
 - [CLAIM-1479](../../record/claims.d/CLAIM-1479.md): 1 relation(s) inside, 6 outside; also on organizational-affect, pragmatic-transport: Affective communication can reshape how the receiver appraises, not only what it pursues
 - [CLAIM-1087](../../record/claims.d/CLAIM-1087.md): 1 relation(s) inside, 5 outside; also on readiness, formal-apparatus: Co-adapting standard converges to no target
 - [CLAIM-1476](../../record/claims.d/CLAIM-1476.md): 0 relation(s) inside, 5 outside; also on transient-support, organizational-affect, dependence-and-domination: Curation can substitute for its receivers' appraisal or develop it
-- [CLAIM-1866](../../record/claims.d/CLAIM-1866.md): 1 relation(s) inside, 4 outside; also on organizational-normativity: Paying curators in proportion to the revenue of the advertisers they approve rewards approval
 - [CLAIM-1909](../../record/claims.d/CLAIM-1909.md): 0 relation(s) inside, 4 outside; also on dependence-and-domination: Where deception raises private margins, assurance must constrain the ad auction rather than enter it as one performance signal
 - [CLAIM-683](../../record/claims.d/CLAIM-683.md): 1 relation(s) inside, 3 outside; also on flourishing-and-meaning: Targeting measured meaning displaces it
 - [CLAIM-1223](../../record/claims.d/CLAIM-1223.md): 1 relation(s) inside, 3 outside; also on record-as-apparatus, scholarly-publishing: Record-based counts reproduce the proxy problem
 - [CLAIM-1492](../../record/claims.d/CLAIM-1492.md): 0 relation(s) inside, 3 outside; also on organizational-affect, distributed-agency: A recommendation is a claim to preferential consumption
 - [CASE-041](../../record/cases.d/CASE-041.md): 1 relation(s) inside, 3 outside; also on pragmatic-transport: FID and Projected GANs
 - [CASE-429](../../record/cases.d/CASE-429.md): 0 relation(s) inside, 3 outside; also on distributed-agency, organizational-normativity: Facebook's meaningful-interactions ranking, 2018
+- [CASE-484](../../record/cases.d/CASE-484.md): 1 relation(s) inside, 3 outside; also on scholarly-publishing: Journals influencing the citation metrics that justify their prestige
 - [LEAD-097](../../record/leads.d/LEAD-097.md): 0 relation(s) inside, 3 outside; also on organizational-normativity, distributed-agency: State the wrong of reproducing projections apart from the harm, and read the gaslighting review proposed as a boundary test
 - [LEAD-408](../../record/leads.d/LEAD-408.md): 1 relation(s) inside, 3 outside; also on learning-and-inquiry: Measure the mismatch among the resolutions of observation, representation, evaluation and transformation in one learning system
 - [CLAIM-1050](../../record/claims.d/CLAIM-1050.md): 1 relation(s) inside, 2 outside; also on readiness, formal-apparatus: Weak anchoring shows compliance before adequacy
@@ -227,6 +231,7 @@ to the readings count as inside. Members [ADR-085](../../record/decisions.d/ADR-
 - [CLAIM-1754](../../record/claims.d/CLAIM-1754.md): 1 relation(s) inside, 2 outside; also on will-organization: Governing organization should add value over routing only where evaluation is incomplete, endogenous or contested
 - [CLAIM-1781](../../record/claims.d/CLAIM-1781.md): 1 relation(s) inside, 2 outside; also on learning-and-inquiry: Benchmark succession is a candidate instance of requirements developing through a community's own activity
 - [TERM-173](../../record/terms.d/TERM-173.md): 1 relation(s) inside, 2 outside; also on organizational-normativity: measurement naivety
+- [LEAD-465](../../record/leads.d/LEAD-465.md): 1 relation(s) inside, 2 outside; also on rightful-power: Model a public-interest third party in the two-institution evaluator model, as tripartism proposes
 - [CLAIM-1373](../../record/claims.d/CLAIM-1373.md): 0 relation(s) inside, 1 outside; also on flourishing-and-meaning, distributed-agency: Felt need satisfaction from a chatbot is need satisfaction
 - [CLAIM-1586](../../record/claims.d/CLAIM-1586.md): 0 relation(s) inside, 1 outside; also on pragmatic-transport: Fit with the conversation is not support for an idea
 
@@ -243,7 +248,7 @@ lines.
 - [CLAIM-1374](../../record/claims.d/CLAIM-1374.md), Active (interpretive, thesis), 18 rest on it: The felt quality of insight is a rise in inferred precision credited to the content [grounds [THEORY-662](../../record/theory.d/THEORY-662.md); bears_on [QUESTION-547](../../record/questions.d/QUESTION-547.md)] (also: pragmatic-transport)
 - [CLAIM-266](../../record/claims.d/CLAIM-266.md), Active (interpretive, thesis), 16 rest on it: Optimization games the probes that train it [grounds [CASE-041](../../record/cases.d/CASE-041.md); complements [CLAIM-1645](../../record/claims.d/CLAIM-1645.md)] (also: formal-apparatus, records-of-inquiry)
 - [CLAIM-1334](../../record/claims.d/CLAIM-1334.md), Active (interpretive, thesis), 16 rest on it: A governing metric allocates two powers [grounds [CASE-151](../../record/cases.d/CASE-151.md)] (also: dependence-and-domination, organizational-normativity)
-- [CLAIM-1443](../../record/claims.d/CLAIM-1443.md), Active (interpretive, thesis), 12 rest on it: Optimization turns pathological by eroding its evaluators (also: organizational-normativity, dependence-and-domination)
+- [CLAIM-1443](../../record/claims.d/CLAIM-1443.md), Active (interpretive, thesis), 13 rest on it: Optimization turns pathological by eroding its evaluators (also: organizational-normativity, dependence-and-domination)
 - [CLAIM-703](../../record/claims.d/CLAIM-703.md), Active (interpretive, thesis), 10 rest on it: Manipulation can create a genuine obligation [bears_on [QUESTION-071](../../record/questions.d/QUESTION-071.md); complements [CLAIM-1307](../../record/claims.d/CLAIM-1307.md), [CLAIM-404](../../record/claims.d/CLAIM-404.md)] (also: organizational-normativity, dependence-and-domination, will-organization, rightful-power)
 - [CLAIM-1087](../../record/claims.d/CLAIM-1087.md), Active (demonstrated, thesis), 6 rest on it: Co-adapting standard converges to no target (also: readiness, formal-apparatus)
 - [CLAIM-1375](../../record/claims.d/CLAIM-1375.md), Active (interpretive, thesis), 1 rest on it: A governing metric can fail in four distinct ways [rests_on [CLAIM-1334](../../record/claims.d/CLAIM-1334.md); uses [TERM-173](../../record/terms.d/TERM-173.md)] (also: dependence-and-domination, organizational-normativity)
@@ -335,6 +340,7 @@ lines.
 - [CLAIM-1966](../../record/claims.d/CLAIM-1966.md), Proposed (empirical, counter), 0 rest on it: Post-training stages with no rater in them also raise sycophancy [grounds [THEORY-2601](../../record/theory.d/THEORY-2601.md), [THEORY-2625](../../record/theory.d/THEORY-2625.md); bears_on [QUESTION-550](../../record/questions.d/QUESTION-550.md); objects_to [CLAIM-1387](../../record/claims.d/CLAIM-1387.md), [CLAIM-1446](../../record/claims.d/CLAIM-1446.md)] (also: learned-structure)
 - [CLAIM-1968](../../record/claims.d/CLAIM-1968.md), Proposed (demonstrated, thesis), 0 rest on it: Thresholdout's reuse guarantee holds as proved, on conditions the record's statement of it leaves out [grounds [CASE-474](../../record/cases.d/CASE-474.md), [THEORY-2462](../../record/theory.d/THEORY-2462.md), [THEORY-2463](../../record/theory.d/THEORY-2463.md)] (also: formal-apparatus)
 - [CLAIM-1970](../../record/claims.d/CLAIM-1970.md), Proposed (demonstrated, thesis), 0 rest on it: The moment lemma in the written proofs of the STOC paper's moment-method transfer theorems is false as stated [grounds [CASE-474](../../record/cases.d/CASE-474.md), [THEORY-2463](../../record/theory.d/THEORY-2463.md)] (also: formal-apparatus)
+- [CLAIM-1980](../../record/claims.d/CLAIM-1980.md), Proposed (interpretive, thesis), 0 rest on it: The mechanisms of recursive misalignment are told apart by which test of continued delegation they act on [grounds [CASE-478](../../record/cases.d/CASE-478.md), [CASE-484](../../record/cases.d/CASE-484.md), [CASE-487](../../record/cases.d/CASE-487.md), [CASE-491](../../record/cases.d/CASE-491.md), [THEORY-1927](../../record/theory.d/THEORY-1927.md); uses [TERM-261](../../record/terms.d/TERM-261.md); bears_on [QUESTION-625](../../record/questions.d/QUESTION-625.md)] (also: organizational-normativity, dependence-and-domination)
 
 ### QUESTION
 
@@ -347,12 +353,14 @@ lines.
 - [QUESTION-568](../../record/questions.d/QUESTION-568.md), Open, 0 rest on it: What reply can the record give to the rival that some alignment risks are distinctively artificial, new in kind and separable from the organizational problem? (also: distributed-agency)
 - [QUESTION-571](../../record/questions.d/QUESTION-571.md), Open, 0 rest on it: Do debate and amplification escape a bounded evaluator's drift toward cheap signals, or move it to the judge and the decomposition?
 - [QUESTION-586](../../record/questions.d/QUESTION-586.md), Open, 0 rest on it: How can evaluative institutions be financed without capturing their judgments? (also: organizational-normativity)
+- [QUESTION-625](../../record/questions.d/QUESTION-625.md), Open, 0 rest on it: Does coupling mechanisms of institutional misalignment produce qualitatively different regimes? (also: organizational-normativity, dependence-and-domination)
 
 ### TERM
 
 - [TERM-183](../../record/terms.d/TERM-183.md), Active, 3 rest on it: Goodhart effect (also: organizational-normativity)
 - [TERM-173](../../record/terms.d/TERM-173.md), Active, 2 rest on it: measurement naivety (also: organizational-normativity)
 - [TERM-190](../../record/terms.d/TERM-190.md), Active, 2 rest on it: Campbell effect (also: organizational-normativity)
+- [TERM-261](../../record/terms.d/TERM-261.md), Proposed, 15 rest on it: recursive misalignment (also: organizational-normativity, dependence-and-domination)
 - [TERM-184](../../record/terms.d/TERM-184.md), Proposed, 0 rest on it: shortcut (in a learning system) [draws_on [THEORY-279](../../record/theory.d/THEORY-279.md)] (also: learned-structure)
 - [TERM-187](../../record/terms.d/TERM-187.md), Proposed, 0 rest on it: delusion co-created with a chatbot [draws_on [THEORY-2324](../../record/theory.d/THEORY-2324.md)] (also: pragmatic-transport)
 - [TERM-191](../../record/terms.d/TERM-191.md), Proposed, 0 rest on it: delusion about a chatbot [draws_on [THEORY-2325](../../record/theory.d/THEORY-2325.md)] (also: pragmatic-transport)
@@ -369,7 +377,12 @@ lines.
 - [CASE-309](../../record/cases.d/CASE-309.md), Proposed, 3 rest on it: The manipulated will's unmanipulated twin [bears_on [QUESTION-071](../../record/questions.d/QUESTION-071.md); illustrates [CLAIM-868](../../record/claims.d/CLAIM-868.md); draws_on [THEORY-328](../../record/theory.d/THEORY-328.md)] (also: will-organization)
 - [CASE-310](../../record/cases.d/CASE-310.md), Proposed, 3 rest on it: A manipulated will [bears_on [QUESTION-071](../../record/questions.d/QUESTION-071.md); illustrates [CLAIM-868](../../record/claims.d/CLAIM-868.md); draws_on [THEORY-047](../../record/theory.d/THEORY-047.md), [THEORY-1118](../../record/theory.d/THEORY-1118.md), [THEORY-328](../../record/theory.d/THEORY-328.md)] (also: will-organization)
 - [CASE-429](../../record/cases.d/CASE-429.md), Proposed, 2 rest on it: Facebook's meaningful-interactions ranking, 2018 (also: distributed-agency, organizational-normativity)
+- [CASE-484](../../record/cases.d/CASE-484.md), Proposed, 2 rest on it: Journals influencing the citation metrics that justify their prestige (also: scholarly-publishing)
+- [CASE-496](../../record/cases.d/CASE-496.md), Proposed, 2 rest on it: Mississippi's per-diem private prisons and the conduct violations that lengthen stays [illustrates [CLAIM-1334](../../record/claims.d/CLAIM-1334.md)] (also: dependence-and-domination)
 - [CASE-468](../../record/cases.d/CASE-468.md), Proposed, 1 rest on it: The supplement investigator whose ad breaks sell supplements (also: distributed-agency)
+- [CASE-478](../../record/cases.d/CASE-478.md), Proposed, 1 rest on it: Medicare Advantage insurers shaping the diagnoses their payments are indexed to (also: organizational-normativity)
+- [CASE-487](../../record/cases.d/CASE-487.md), Proposed, 1 rest on it: Credit rating agencies under issuer-pays and regulatory reliance [bears_on [QUESTION-625](../../record/questions.d/QUESTION-625.md); illustrates [CLAIM-1334](../../record/claims.d/CLAIM-1334.md), [CLAIM-1866](../../record/claims.d/CLAIM-1866.md)] (also: organizational-normativity)
+- [CASE-491](../../record/cases.d/CASE-491.md), Proposed, 1 rest on it: For-profit colleges managing the default rates that keep their aid [bears_on [QUESTION-625](../../record/questions.d/QUESTION-625.md); illustrates [CLAIM-1334](../../record/claims.d/CLAIM-1334.md), [CLAIM-1443](../../record/claims.d/CLAIM-1443.md)] (also: organizational-normativity)
 - [CASE-250](../../record/cases.d/CASE-250.md), Proposed, 0 rest on it: Engagement design against users' commitments [illustrates [CLAIM-404](../../record/claims.d/CLAIM-404.md)] (also: will-organization, distributed-agency)
 
 ### ARG
@@ -384,6 +397,7 @@ lines.
 - [ARG-304](../../record/arguments.d/ARG-304.md), Rejected, 0 rest on it: Vennemeyer et al.'s and Cheng et al.'s separable kinds, as evidence, show that sycophancy's kinds separate but not that each tracks a distinct feeling of the rater [grounds [THEORY-2588](../../record/theory.d/THEORY-2588.md), [THEORY-2597](../../record/theory.d/THEORY-2597.md); concludes [CLAIM-1446](../../record/claims.d/CLAIM-1446.md)] (also: learned-structure, pragmatic-transport)
 - [ARG-306](../../record/arguments.d/ARG-306.md), Proposed, 0 rest on it: The ImageNet re-collection and the Kaggle private splits, as evidence, show that fresh evaluations separate capability gains from adaptive depreciation, fully only when the fresh set is i.i.d. with the reused one [grounds [CASE-475](../../record/cases.d/CASE-475.md), [THEORY-2420](../../record/theory.d/THEORY-2420.md), [THEORY-2619](../../record/theory.d/THEORY-2619.md); concludes [CLAIM-1801](../../record/claims.d/CLAIM-1801.md)] (also: learning-and-inquiry)
 - [ARG-309](../../record/arguments.d/ARG-309.md), Proposed, 0 rest on it: Perez et al.'s and Wei et al.'s base-model scaling, as evidence, supports imitation as a source of sycophancy [grounds [THEORY-2601](../../record/theory.d/THEORY-2601.md), [THEORY-2628](../../record/theory.d/THEORY-2628.md); concludes [CLAIM-1387](../../record/claims.d/CLAIM-1387.md)] (also: learned-structure)
+- [ARG-316](../../record/arguments.d/ARG-316.md), Proposed, 0 rest on it: The Mississippi per-diem prisons, as an instance, show one controller holding the power to pursue a metric and part of the power to define it [grounds [CASE-496](../../record/cases.d/CASE-496.md); concludes [CLAIM-1334](../../record/claims.d/CLAIM-1334.md)] (also: dependence-and-domination)
 
 ### DISTINCTION
 
@@ -392,6 +406,7 @@ lines.
 - [DISTINCTION-003](../../record/distinctions.d/DISTINCTION-003.md), Active, 0 rest on it: The Goodhart effect corrupts the measure; the Campbell effect corrupts the measured [rests_on [CLAIM-1375](../../record/claims.d/CLAIM-1375.md); bears_on [QUESTION-549](../../record/questions.d/QUESTION-549.md); between [TERM-183](../../record/terms.d/TERM-183.md), [TERM-190](../../record/terms.d/TERM-190.md)] (also: organizational-normativity, learned-structure)
 - [DISTINCTION-005](../../record/distinctions.d/DISTINCTION-005.md), Proposed, 0 rest on it: Three sources of a co-created delusion's themes [bears_on [QUESTION-548](../../record/questions.d/QUESTION-548.md); between [CLAIM-1383](../../record/claims.d/CLAIM-1383.md), [CLAIM-1419](../../record/claims.d/CLAIM-1419.md), [CLAIM-1444](../../record/claims.d/CLAIM-1444.md)] (also: pragmatic-transport, distributed-agency)
 - [DISTINCTION-006](../../record/distinctions.d/DISTINCTION-006.md), Proposed, 0 rest on it: A delusion about a chatbot is not one co-created with it [bears_on [QUESTION-548](../../record/questions.d/QUESTION-548.md); between [TERM-187](../../record/terms.d/TERM-187.md), [TERM-191](../../record/terms.d/TERM-191.md)] (also: pragmatic-transport)
+- [DISTINCTION-026](../../record/distinctions.d/DISTINCTION-026.md), Proposed, 0 rest on it: Recursive misalignment against interpretive capture [between [TERM-261](../../record/terms.d/TERM-261.md)] (also: organizational-normativity)
 
 ### LEAD
 
@@ -413,6 +428,7 @@ lines.
 - [LEAD-408](../../record/leads.d/LEAD-408.md), Open, 0 rest on it: Measure the mismatch among the resolutions of observation, representation, evaluation and transformation in one learning system [advances [CLAIM-1801](../../record/claims.d/CLAIM-1801.md)] (also: learning-and-inquiry)
 - [LEAD-416](../../record/leads.d/LEAD-416.md), Open, 0 rest on it: Measure whether health-claim and supplement advertising on video platforms has grown [advances [CLAIM-1901](../../record/claims.d/CLAIM-1901.md), [CLAIM-1911](../../record/claims.d/CLAIM-1911.md)]
 - [LEAD-428](../../record/leads.d/LEAD-428.md), Open, 0 rest on it: Compare advertising arrangements that vary only the governance of admissibility, by adjudicated misleading claims per impression [advances [CLAIM-1921](../../record/claims.d/CLAIM-1921.md)] (also: distributed-agency)
+- [LEAD-465](../../record/leads.d/LEAD-465.md), Open, 0 rest on it: Model a public-interest third party in the two-institution evaluator model, as tripartism proposes [advances [CLAIM-404](../../record/claims.d/CLAIM-404.md)] (also: rightful-power)
 
 ## Existing accounts
 

@@ -56,7 +56,7 @@ history:
 - version: 9
   date: '2026-12-09'
   note: >-
-    Stated in TERM-tmpkm87d as its protective-regime case, at the owner's
+    Stated in TERM-261 as its protective-regime case, at the owner's
     ruling on the workshop of the term "recursive misalignment" (the
     workbench of 2026-12-09, "as recommended"). The statement is
     unchanged; the note of 2026-12-09 records it.
@@ -80,7 +80,7 @@ line:
 - will-organization
 uses:
 - TERM-020
-- TERM-tmpkm87d
+- TERM-261
 rests_on:
 - CLAIM-446
 complements:
@@ -113,7 +113,7 @@ works:
 ---
 <!-- inactive-ok-file: ARG-025 — Proposed; the argument that holds the grades of evidence CLAIM-427 set out, cited for the grading -->
 <!-- inactive-ok-file: CLAIM-1566 — Proposed; filed from the exchange "Hyper Palatable Foods Explained" on 2026-11-28 -->
-<!-- inactive-ok-file: CLAIM-tmp0y8ic TERM-tmpkm87d — Proposed; the claim and term of the exchange "Academic Research on Prisons", named in the notes of 2026-12-08 and 2026-12-09 -->
+<!-- inactive-ok-file: CLAIM-1974 TERM-261 — Proposed; the claim and term of the exchange "Academic Research on Prisons", named in the notes of 2026-12-08 and 2026-12-09 -->
 
 # CLAIM-445: Protective regimes become self-maintaining
 
@@ -336,7 +336,7 @@ Two readings, for the owner to choose between:
   evaluative capture, impaired contestability) as a coding scheme for its
   test. A4 gives no rule for scoring a case on them, and says "Ordinary
   conflicts of interest need not satisfy all five."
-- **A new claim resting on this one.** [CLAIM-tmp0y8ic](CLAIM-tmp0y8ic.md) files the refined
+- **A new claim resting on this one.** [CLAIM-1974](CLAIM-1974.md) files the refined
   thesis in A's voice, resting on this claim, [CLAIM-1443](CLAIM-1443.md), [CLAIM-1355](CLAIM-1355.md) and
   [CLAIM-1943](CLAIM-1943.md). Its own content is the joint statement, conversion together
   with the lag of the capacity to govern it, and the extension beyond
@@ -350,7 +350,7 @@ precursor", nor [CLAIM-1946](CLAIM-1946.md), which holds dependent endorsement r
 independent evidence, the shape of A3 §3's point that "the institution
 participates in producing the evidence that could justify the continuation
 of its own activity". A3 §5's feedback through constituents' capacities is
-filed as [CLAIM-tmprjdj1](CLAIM-tmprjdj1.md), which rests on this claim. No status change. The
+filed as [CLAIM-1987](CLAIM-1987.md), which rests on this claim. No status change. The
 wording of this note is the assistant's (Claude, in this session).
 
 ## Note of 2026-12-09: the owner's ruling on the alternative of 2026-12-08
@@ -358,9 +358,9 @@ wording of this note is the assistant's (Claude, in this session).
 The note of 2026-12-08 put two readings of the thesis of the exchange
 "Academic Research on Prisons" to the owner: as a widening of this claim
 beyond protective regimes, or as a claim of its own. The owner answered on
-2026-12-09: "keep [CLAIM-tmp0y8ic](CLAIM-tmp0y8ic.md)". This claim's statement is not widened.
-[CLAIM-tmp0y8ic](CLAIM-tmp0y8ic.md) holds that the process is not confined to protective
-regimes. The term it is stated in, [TERM-tmpkm87d](../terms.d/TERM-tmpkm87d.md), is being workshopped
+2026-12-09: "keep [CLAIM-1974](CLAIM-1974.md)". This claim's statement is not widened.
+[CLAIM-1974](CLAIM-1974.md) holds that the process is not confined to protective
+regimes. The term it is stated in, [TERM-261](../terms.d/TERM-261.md), is being workshopped
 (`record/workbench.d/2026/12/09/020421.md`); one option there would make
 this claim its protective-regime case. No status change. The wording of
 this note is the assistant's (Claude, in this session).

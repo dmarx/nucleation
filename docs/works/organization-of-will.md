@@ -33,10 +33,10 @@ Most relied on first; the roots are usually at the top. A work has no questions 
 Members on which three or more entries rest, counted through the chain as
 luria's pending report counts.
 
-- [CLAIM-047](../../record/claims.d/CLAIM-047.md) — Possessing a regime is not its being effective *(Active)*: 191 rest on it, interpretive
-- [CLAIM-080](../../record/claims.d/CLAIM-080.md) — The agent is independently warranted *(Active)*: 191 rest on it, interpretive
-- [CLAIM-027](../../record/claims.d/CLAIM-027.md) — Effective regime set by maintained relations *(Active)*: 189 rest on it, interpretive
-- [CLAIM-025](../../record/claims.d/CLAIM-025.md) — Regime, governance and capacity fail separately *(Active)*: 111 rest on it, interpretive
+- [CLAIM-047](../../record/claims.d/CLAIM-047.md) — Possessing a regime is not its being effective *(Active)*: 194 rest on it, interpretive
+- [CLAIM-080](../../record/claims.d/CLAIM-080.md) — The agent is independently warranted *(Active)*: 194 rest on it, interpretive
+- [CLAIM-027](../../record/claims.d/CLAIM-027.md) — Effective regime set by maintained relations *(Active)*: 192 rest on it, interpretive
+- [CLAIM-025](../../record/claims.d/CLAIM-025.md) — Regime, governance and capacity fail separately *(Active)*: 114 rest on it, interpretive
 - [CLAIM-079](../../record/claims.d/CLAIM-079.md) — Stability does not entail viability *(Active)*: 60 rest on it, demonstrated
 - [CLAIM-075](../../record/claims.d/CLAIM-075.md) — Viability does not settle what ought to persist *(Active)*: 25 rest on it, interpretive
 - [CLAIM-057](../../record/claims.d/CLAIM-057.md) — Precedence, jurisdiction, suspension vary apart *(Active)*: 24 rest on it, demonstrated
@@ -95,10 +95,10 @@ lines.
 
 ### CLAIM
 
-- [CLAIM-047](../../record/claims.d/CLAIM-047.md), Active (interpretive, thesis), 191 rest on it: Possessing a regime is not its being effective
-- [CLAIM-080](../../record/claims.d/CLAIM-080.md), Active (interpretive, supposed), 191 rest on it: The agent is independently warranted
-- [CLAIM-027](../../record/claims.d/CLAIM-027.md), Active (interpretive, thesis), 189 rest on it: Effective regime set by maintained relations [rests_on [CLAIM-047](../../record/claims.d/CLAIM-047.md), [CLAIM-080](../../record/claims.d/CLAIM-080.md)]
-- [CLAIM-025](../../record/claims.d/CLAIM-025.md), Active (interpretive, thesis), 111 rest on it: Regime, governance and capacity fail separately
+- [CLAIM-047](../../record/claims.d/CLAIM-047.md), Active (interpretive, thesis), 194 rest on it: Possessing a regime is not its being effective
+- [CLAIM-080](../../record/claims.d/CLAIM-080.md), Active (interpretive, supposed), 194 rest on it: The agent is independently warranted
+- [CLAIM-027](../../record/claims.d/CLAIM-027.md), Active (interpretive, thesis), 192 rest on it: Effective regime set by maintained relations [rests_on [CLAIM-047](../../record/claims.d/CLAIM-047.md), [CLAIM-080](../../record/claims.d/CLAIM-080.md)]
+- [CLAIM-025](../../record/claims.d/CLAIM-025.md), Active (interpretive, thesis), 114 rest on it: Regime, governance and capacity fail separately
 - [CLAIM-079](../../record/claims.d/CLAIM-079.md), Active (demonstrated, thesis), 60 rest on it: Stability does not entail viability [grounds [THEORY-132](../../record/theory.d/THEORY-132.md), [THEORY-134](../../record/theory.d/THEORY-134.md)]
 - [CLAIM-075](../../record/claims.d/CLAIM-075.md), Active (interpretive, disclaimed), 25 rest on it: Viability does not settle what ought to persist
 - [CLAIM-057](../../record/claims.d/CLAIM-057.md), Active (demonstrated, thesis), 24 rest on it: Precedence, jurisdiction, suspension vary apart

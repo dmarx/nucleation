@@ -14,8 +14,8 @@ what a constrained system can realize, reach, tell apart and become under comput
 
 | scheme | in force | Proposed | retired | other | total |
 |---|---|---|---|---|---|
-| CLAIM | 114 | 40 | 0 | 0 | 154 |
-| QUESTION | 47 | 0 | 0 | 0 | 47 |
+| CLAIM | 114 | 41 | 0 | 0 | 155 |
+| QUESTION | 48 | 0 | 0 | 0 | 48 |
 | TERM | 9 | 2 | 0 | 0 | 11 |
 | CASE | 24 | 20 | 0 | 0 | 44 |
 | ARG | 4 | 16 | 0 | 0 | 20 |
@@ -72,13 +72,14 @@ Most relied on first; the roots are usually at the top.
 - [QUESTION-546](../../record/questions.d/QUESTION-546.md) — How are the record's several geometries of possibility related, and can a modal logic whose accessibility is indexed by resources, actors and authority state them in one language, including changes of the language itself? *(Open)*: bearing on it: [CLAIM-1439](../../record/claims.d/CLAIM-1439.md)
 - [QUESTION-564](../../record/questions.d/QUESTION-564.md) — Is migrating a record's grammar a transition whose least peak cost exceeds what holding the grammar costs, so that an effort budget set by use loses migrations? *(Open)*: no answer offered, no claim bearing on it
 - [QUESTION-602](../../record/questions.d/QUESTION-602.md) — Which properties of biological self-constitution carry over to institutions and computational systems? *(Open)*: no answer offered, no claim bearing on it
+- [QUESTION-612](../../record/questions.d/QUESTION-612.md) — Under what structural conditions does one organization of distinctions confer a resource advantage over others that are equally sufficient for the same task and budget? *(Open)*: no answer offered, no claim bearing on it
 
 ## Load-bearing members
 
 Members on which three or more entries rest, counted through the chain as
 luria's pending report counts.
 
-- [CLAIM-025](../../record/claims.d/CLAIM-025.md) — Regime, governance and capacity fail separately *(Active)*: 111 rest on it, interpretive
+- [CLAIM-025](../../record/claims.d/CLAIM-025.md) — Regime, governance and capacity fail separately *(Active)*: 114 rest on it, interpretive
 - [CASE-233](../../record/cases.d/CASE-233.md) — A transition with a capacity barrier *(Active)*: 94 rest on it
 - [CLAIM-571](../../record/claims.d/CLAIM-571.md) — Reaching a target can cost more than holding it *(Active)*: 92 rest on it, demonstrated
 - [TERM-105](../../record/terms.d/TERM-105.md) — resource constraint *(Active)*: 40 rest on it
@@ -389,7 +390,7 @@ to the readings count as inside. Members [ADR-085](../../record/decisions.d/ADR-
 - [QUESTION-522](../../record/questions.d/QUESTION-522.md): 0 relation(s) inside, 1 outside; also on organizational-normativity: By what mechanism is an organization's classification of signal against noise revised, and what observation would measure its responsiveness to reasons for revising that classification, apart from its responsiveness within it?
 - [TERM-164](../../record/terms.d/TERM-164.md): 0 relation(s) inside, 1 outside; also on readiness, governing-possibility: destructive lock-in
 - [CASE-201](../../record/cases.d/CASE-201.md): 0 relation(s) inside, 1 outside; also on readiness: Fixed material, variable usable capacity
-- No relation at all: [QUESTION-528](../../record/questions.d/QUESTION-528.md), [QUESTION-564](../../record/questions.d/QUESTION-564.md)
+- No relation at all: [CLAIM-1977](../../record/claims.d/CLAIM-1977.md), [QUESTION-528](../../record/questions.d/QUESTION-528.md), [QUESTION-564](../../record/questions.d/QUESTION-564.md), [QUESTION-612](../../record/questions.d/QUESTION-612.md)
 
 ## All members
 
@@ -400,7 +401,7 @@ lines.
 
 ### CLAIM
 
-- [CLAIM-025](../../record/claims.d/CLAIM-025.md), Active (interpretive, thesis, [ADR-085](../../record/decisions.d/ADR-085.md)), 111 rest on it: Regime, governance and capacity fail separately [bears_on [QUESTION-388](../../record/questions.d/QUESTION-388.md); complements [CLAIM-1173](../../record/claims.d/CLAIM-1173.md), [CLAIM-1555](../../record/claims.d/CLAIM-1555.md), [CLAIM-566](../../record/claims.d/CLAIM-566.md)] (also: will-organization)
+- [CLAIM-025](../../record/claims.d/CLAIM-025.md), Active (interpretive, thesis, [ADR-085](../../record/decisions.d/ADR-085.md)), 114 rest on it: Regime, governance and capacity fail separately [bears_on [QUESTION-388](../../record/questions.d/QUESTION-388.md); complements [CLAIM-1173](../../record/claims.d/CLAIM-1173.md), [CLAIM-1555](../../record/claims.d/CLAIM-1555.md), [CLAIM-566](../../record/claims.d/CLAIM-566.md)] (also: will-organization)
 - [CLAIM-571](../../record/claims.d/CLAIM-571.md), Active (demonstrated, thesis), 92 rest on it: Reaching a target can cost more than holding it [grounds [CASE-233](../../record/cases.d/CASE-233.md); complements [CLAIM-563](../../record/claims.d/CLAIM-563.md), [CLAIM-575](../../record/claims.d/CLAIM-575.md), [CLAIM-591](../../record/claims.d/CLAIM-591.md)] (also: readiness, formal-apparatus)
 - [CLAIM-582](../../record/claims.d/CLAIM-582.md), Active (demonstrated, thesis, [ADR-085](../../record/decisions.d/ADR-085.md)), 36 rest on it: Hard constraints cannot enlarge reach [bears_on [QUESTION-378](../../record/questions.d/QUESTION-378.md); complements [CLAIM-567](../../record/claims.d/CLAIM-567.md), [CLAIM-576](../../record/claims.d/CLAIM-576.md), [CLAIM-589](../../record/claims.d/CLAIM-589.md)] (also: formal-apparatus, governing-possibility)
 - [CLAIM-1042](../../record/claims.d/CLAIM-1042.md), Active (demonstrated, thesis, [ADR-085](../../record/decisions.d/ADR-085.md)), 34 rest on it: Duplicate perspectives add no coverage [bears_on [QUESTION-529](../../record/questions.d/QUESTION-529.md); complements [CLAIM-1118](../../record/claims.d/CLAIM-1118.md)] (also: readiness, formal-apparatus)
@@ -554,6 +555,7 @@ lines.
 - [CLAIM-1644](../../record/claims.d/CLAIM-1644.md), Proposed (interpretive, thesis), 0 rest on it: Available relief bears on present burdens through a duty to help establish what is needed [rests_on [CLAIM-1607](../../record/claims.d/CLAIM-1607.md); grounds [THEORY-1977](../../record/theory.d/THEORY-1977.md); answers [QUESTION-565](../../record/questions.d/QUESTION-565.md); complements [CLAIM-560](../../record/claims.d/CLAIM-560.md)] (also: rightful-power, organizational-normativity)
 - [CLAIM-1764](../../record/claims.d/CLAIM-1764.md), Proposed (interpretive, thesis), 0 rest on it: A community's generational development can be measured by how fast the least cost of a fixed target falls, kept apart from capability expansion and developmental acceleration [grounds [THEORY-2421](../../record/theory.d/THEORY-2421.md), [THEORY-2458](../../record/theory.d/THEORY-2458.md); complements [CLAIM-761](../../record/claims.d/CLAIM-761.md)] (also: learning-and-inquiry)
 - [CLAIM-1904](../../record/claims.d/CLAIM-1904.md), Proposed (interpretive, thesis), 0 rest on it: A reform is constitutionally promising when it keeps or enlarges the set of viable reorganizations reachable within budget and deadline [uses [TERM-167](../../record/terms.d/TERM-167.md)] (also: readiness, governing-possibility)
+- [CLAIM-1977](../../record/claims.d/CLAIM-1977.md), Proposed (interpretive, thesis), 0 rest on it: Resource-bounded learning trades queries, memory, computation, query language and adaptive rounds against one another, so its object is the frontier of what is jointly achievable (also: learning-and-inquiry)
 
 ### QUESTION
 
@@ -604,6 +606,7 @@ lines.
 - [QUESTION-564](../../record/questions.d/QUESTION-564.md), Open, 0 rest on it: Is migrating a record's grammar a transition whose least peak cost exceeds what holding the grammar costs, so that an effort budget set by use loses migrations? (also: record-as-apparatus)
 - [QUESTION-565](../../record/questions.d/QUESTION-565.md), Open, 0 rest on it: Why does the availability of proportionate relief bear on whether the burdens of a present incompatibility are justified? (also: rightful-power)
 - [QUESTION-602](../../record/questions.d/QUESTION-602.md), Open, 0 rest on it: Which properties of biological self-constitution carry over to institutions and computational systems? (also: distributed-agency)
+- [QUESTION-612](../../record/questions.d/QUESTION-612.md), Open, 0 rest on it: Under what structural conditions does one organization of distinctions confer a resource advantage over others that are equally sufficient for the same task and budget? (also: learned-structure)
 
 ### TERM
 

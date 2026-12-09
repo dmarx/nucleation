@@ -15,7 +15,7 @@ when support that establishes or sustains a party can be withdrawn without its d
 | scheme | in force | Proposed | retired | other | total |
 |---|---|---|---|---|---|
 | CLAIM | 30 | 22 | 0 | 0 | 52 |
-| QUESTION | 34 | 0 | 0 | 0 | 34 |
+| QUESTION | 35 | 0 | 0 | 0 | 35 |
 | TERM | 1 | 1 | 0 | 0 | 2 |
 | CASE | 8 | 6 | 0 | 0 | 14 |
 | ARG | 0 | 3 | 1 | 0 | 4 |
@@ -59,6 +59,7 @@ Most relied on first; the roots are usually at the top.
 - [QUESTION-490](../../record/questions.d/QUESTION-490.md) — Can degrees of freedom bound to a topological defect or interface come to maintain the order-parameter structure that localizes them, and if so, is the composite individuated as one organization rather than as a defect plus what it hosts? *(Open)*: no answer offered, no claim bearing on it
 - [QUESTION-504](../../record/questions.d/QUESTION-504.md) — Does help that maximizes the user's long-horizon influence, as a stabilizing shared-autonomy assistant does, erode the user's unassisted capacity, and can command-to-outcome information taken with the assistance present ever show it? *(Open)*: no answer offered, no claim bearing on it
 - [QUESTION-580](../../record/questions.d/QUESTION-580.md) — Does catalytic closure suffice for organizational closure, or does organizational closure need causal architecture that a collectively autocatalytic set lacks? *(Open)*: bearing on it: [CLAIM-1969](../../record/claims.d/CLAIM-1969.md), [CLAIM-1972](../../record/claims.d/CLAIM-1972.md)
+- [QUESTION-615](../../record/questions.d/QUESTION-615.md) — Can one want another being's happiness for its own sake while wanting that happiness to stay dependent on oneself? *(Open)*: no answer offered, no claim bearing on it
 
 ## Load-bearing members
 
@@ -250,11 +251,12 @@ to the readings count as inside. Members [ADR-085](../../record/decisions.d/ADR-
 
 - [CLAIM-1195](../../record/claims.d/CLAIM-1195.md): 1 relation(s) inside, 4 outside; also on learning-and-inquiry, readiness: Holding a nucleus costs decay times level
 - [CLAIM-1513](../../record/claims.d/CLAIM-1513.md): 1 relation(s) inside, 4 outside; also on organizational-affect: A reinforcement model holds an addictive regime past unfavourable appraisal only when reinforcement outruns decay fourfold, and does not tell addiction from passion
-- [CLAIM-1692](../../record/claims.d/CLAIM-1692.md): 1 relation(s) inside, 3 outside; also on dependence-and-domination: A provider can grow more valuable by utilization as its relation grows less empowering
+- [CLAIM-1692](../../record/claims.d/CLAIM-1692.md): 1 relation(s) inside, 4 outside; also on dependence-and-domination: A provider can grow more valuable by utilization as its relation grows less empowering
 - [CASE-449](../../record/cases.d/CASE-449.md): 1 relation(s) inside, 3 outside; also on dependence-and-domination: Two engineers, one automates
 - [QUESTION-504](../../record/questions.d/QUESTION-504.md): 0 relation(s) inside, 2 outside; also on will-organization, distributed-agency: Does help that maximizes the user's long-horizon influence, as a stabilizing shared-autonomy assistant does, erode the user's unassisted capacity, and can command-to-outcome information taken with the assistance present ever show it?
 - [LEAD-260](../../record/leads.d/LEAD-260.md): 1 relation(s) inside, 2 outside; also on distributed-agency, pragmatic-transport: Design a memetic nucleation study that varies the seed and the receiving organization separately, withdraws the seed once organization forms, interrupts its endogenous reinforcement, and measures new persistent relations among participants against a threshold-contagion baseline
 - [LEAD-324](../../record/leads.d/LEAD-324.md): 1 relation(s) inside, 2 outside; also on organizational-affect, learning-and-inquiry: Test whether curation develops evaluative capability rather than transmitting preference, by transfer to new objects after the curator is withdrawn
+- No relation at all: [QUESTION-615](../../record/questions.d/QUESTION-615.md)
 
 ## All members
 
@@ -354,6 +356,7 @@ lines.
 - [QUESTION-548](../../record/questions.d/QUESTION-548.md), Open, 0 rest on it: What makes extended conversation with a language model reinforce delusional belief in some users, where does the belief's content come from, and does the belief outlast the conversations? (also: pragmatic-transport, distributed-agency, gamed-evaluators)
 - [QUESTION-551](../../record/questions.d/QUESTION-551.md), Open, 0 rest on it: Does the record's account of supplied work eroding capacity commit a Luddite fallacy: how does it account for technological history, in which unaided competence fell while what people could do rose? (also: dependence-and-domination)
 - [QUESTION-580](../../record/questions.d/QUESTION-580.md), Open, 0 rest on it: Does catalytic closure suffice for organizational closure, or does organizational closure need causal architecture that a collectively autocatalytic set lacks? (also: distributed-agency)
+- [QUESTION-615](../../record/questions.d/QUESTION-615.md), Open, 0 rest on it: Can one want another being's happiness for its own sake while wanting that happiness to stay dependent on oneself? (also: dependence-and-domination)
 
 ### TERM
 

@@ -6,6 +6,9 @@ Why things entered this record, and why they left for the anthology or anywhere 
 
 ## Currently — [December 2026](2026-12.md)
 
+- [9 Dec 03:04 — The exchange "Parasitic life strategies" (ChatGPT, 2026-12-08): philosophical examinations of parasitic, social-parasitic, domesticating and pet-keeping relations, and their points of contact with the record; 136 works registered Deferred](2026-12.md#the-exchange-parasitic-life-strategies-chatgpt-2026-12-08-philosophical-examinations-of-parasitic-social-parasitic-domesticating-and-pet-keeping-relations-and-their-points-of-contact-with-the-record-136-works-registered-deferred)
+- [9 Dec 02:59 — The exchange "Paper Neighborhood Overview" (ChatGPT, 2026-12-09): bounded-memory active learning, its citation neighbourhood, and what it offers the record on resource boundedness; 93 works registered Deferred](2026-12.md#the-exchange-paper-neighborhood-overview-chatgpt-2026-12-09-bounded-memory-active-learning-its-citation-neighbourhood-and-what-it-offers-the-record-on-resource-boundedness-93-works-registered-deferred)
+- [8 Dec 23:49 — The exchange "Academic Research on Prisons" (ChatGPT, 2026-12-08): prison privatization, recursive institutional misalignment, and how capture is prevented or reversed; 63 works registered Deferred](2026-12.md#the-exchange-academic-research-on-prisons-chatgpt-2026-12-08-prison-privatization-recursive-institutional-misalignment-and-how-capture-is-prevented-or-reversed-63-works-registered-deferred)
 - [8 Dec 19:23 — Promotion review of 2026-12-08: the manuscript-cited entries, their blocking premises, and the THEORYs read today](2026-12.md#promotion-review-of-2026-12-08-the-manuscript-cited-entries-their-blocking-premises-and-the-theorys-read-today)
 - [8 Dec 15:14 — LEAD-106 readings: the Deferred works on context sampling after trauma recall](2026-12.md#lead-106-readings-the-deferred-works-on-context-sampling-after-trauma-recall)
 - [8 Dec 15:11 — Readings for the closure-comparison lead: formal work on organisational closure set against the record's results](2026-12.md#readings-for-the-closure-comparison-lead-formal-work-on-organisational-closure-set-against-the-records-results)
@@ -48,11 +51,11 @@ Why things entered this record, and why they left for the anthology or anywhere 
 
 ## All books
 
-405 entries across 4 books, newest first.
+408 entries across 4 books, newest first.
 
 | Book | Entries | First | Last |
 |---|--:|---|---|
-| [2026-12](2026-12.md) | 39 | 2026-12-02 | 2026-12-08 |
+| [2026-12](2026-12.md) | 42 | 2026-12-02 | 2026-12-09 |
 | [2026-11](2026-11.md) | 169 | 2026-11-01 | 2026-11-28 |
 | [2026-10](2026-10.md) | 150 | 2026-10-01 | 2026-10-31 |
 | [2026-09](2026-09.md) | 47 | 2026-09-25 | 2026-09-30 |

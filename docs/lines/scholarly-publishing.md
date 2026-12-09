@@ -17,8 +17,8 @@ what a research record keeps when publishing separates communication, attributio
 | CLAIM | 13 | 28 | 4 | 0 | 45 |
 | QUESTION | 2 | 0 | 0 | 1 | 3 |
 | TERM | 2 | 1 | 1 | 0 | 4 |
-| CASE | 2 | 0 | 0 | 0 | 2 |
-| ARG | 0 | 1 | 0 | 0 | 1 |
+| CASE | 2 | 1 | 0 | 0 | 3 |
+| ARG | 0 | 2 | 0 | 0 | 2 |
 | DISTINCTION | 0 | 1 | 0 | 0 | 1 |
 | LEAD | 6 | 0 | 0 | 0 | 6 |
 
@@ -34,8 +34,8 @@ Most relied on first; the roots are usually at the top.
 Members on which three or more entries rest, counted through the chain as
 luria's pending report counts.
 
-- [TERM-064](../../record/terms.d/TERM-064.md) — legibility *(Active)*: 186 rest on it
-- [CLAIM-523](../../record/claims.d/CLAIM-523.md) — Discrepancy to action needs three achievements *(Active)*: 55 rest on it, interpretive
+- [TERM-064](../../record/terms.d/TERM-064.md) — legibility *(Active)*: 187 rest on it
+- [CLAIM-523](../../record/claims.d/CLAIM-523.md) — Discrepancy to action needs three achievements *(Active)*: 56 rest on it, interpretive
 - [CASE-131](../../record/cases.d/CASE-131.md) — The graph that asserted an unmade inference *(Active)*: 27 rest on it
 - [CLAIM-469](../../record/claims.d/CLAIM-469.md) — Luria is an apparatus for a record's objects *(Active)*: 15 rest on it, demonstrated
 - [CLAIM-324](../../record/claims.d/CLAIM-324.md) — The drafted manuscript dropped items unargued *(Active)*: 14 rest on it, empirical
@@ -87,6 +87,7 @@ to the readings count as inside. Members [ADR-085](../../record/decisions.d/ADR-
 
 - [CASE-131](../../record/cases.d/CASE-131.md): 1 relation(s) inside, 10 outside; also on record-as-apparatus: The graph that asserted an unmade inference
 - [CLAIM-299](../../record/claims.d/CLAIM-299.md): 1 relation(s) inside, 7 outside; also on records-of-inquiry: Sufficiency, accountability, correctness split
+- [CASE-484](../../record/cases.d/CASE-484.md): 1 relation(s) inside, 3 outside; also on gamed-evaluators: Journals influencing the citation metrics that justify their prestige
 - [CLAIM-324](../../record/claims.d/CLAIM-324.md): 1 relation(s) inside, 2 outside; also on nucleating-argument: The drafted manuscript dropped items unargued
 - [CASE-084](../../record/cases.d/CASE-084.md): 1 relation(s) inside, 2 outside; also on records-of-inquiry: The perfectly accountable false theory
 - No relation at all: [CLAIM-1338](../../record/claims.d/CLAIM-1338.md)
@@ -100,7 +101,7 @@ lines.
 
 ### CLAIM
 
-- [CLAIM-523](../../record/claims.d/CLAIM-523.md), Active (interpretive, thesis), 55 rest on it: Discrepancy to action needs three achievements [uses [TERM-064](../../record/terms.d/TERM-064.md)] (also: will-organization, distributed-agency, self-correction)
+- [CLAIM-523](../../record/claims.d/CLAIM-523.md), Active (interpretive, thesis), 56 rest on it: Discrepancy to action needs three achievements [uses [TERM-064](../../record/terms.d/TERM-064.md)] (also: will-organization, distributed-agency, self-correction)
 - [CLAIM-469](../../record/claims.d/CLAIM-469.md), Active (demonstrated, thesis), 15 rest on it: Luria is an apparatus for a record's objects [grounds [CASE-131](../../record/cases.d/CASE-131.md); complements [CLAIM-1226](../../record/claims.d/CLAIM-1226.md)] (also: record-as-apparatus)
 - [CLAIM-324](../../record/claims.d/CLAIM-324.md), Active (empirical, thesis), 14 rest on it: The drafted manuscript dropped items unargued (also: nucleating-argument)
 - [CLAIM-178](../../record/claims.d/CLAIM-178.md), Active (interpretive, thesis), 13 rest on it: A manuscript is a view over the argument [rests_on [CLAIM-324](../../record/claims.d/CLAIM-324.md); complements [CLAIM-1226](../../record/claims.d/CLAIM-1226.md)] (also: records-of-inquiry, nucleating-argument)
@@ -154,7 +155,7 @@ lines.
 
 ### TERM
 
-- [TERM-064](../../record/terms.d/TERM-064.md), Active, 186 rest on it: legibility [draws_on [THEORY-1342](../../record/theory.d/THEORY-1342.md), [THEORY-836](../../record/theory.d/THEORY-836.md), [THEORY-840](../../record/theory.d/THEORY-840.md), [THEORY-842](../../record/theory.d/THEORY-842.md), [THEORY-846](../../record/theory.d/THEORY-846.md)] (also: distributed-agency, self-correction)
+- [TERM-064](../../record/terms.d/TERM-064.md), Active, 187 rest on it: legibility [draws_on [THEORY-1342](../../record/theory.d/THEORY-1342.md), [THEORY-836](../../record/theory.d/THEORY-836.md), [THEORY-840](../../record/theory.d/THEORY-840.md), [THEORY-842](../../record/theory.d/THEORY-842.md), [THEORY-846](../../record/theory.d/THEORY-846.md)] (also: distributed-agency, self-correction)
 - [TERM-202](../../record/terms.d/TERM-202.md), Active, 5 rest on it: quality assurance (filtering what is made available) (also: distributed-agency)
 - [TERM-177](../../record/terms.d/TERM-177.md), Superseded, 2 rest on it: feed [complements [TERM-175](../../record/terms.d/TERM-175.md)] (also: records-of-inquiry)
 - [TERM-175](../../record/terms.d/TERM-175.md), Proposed, 1 rest on it: hyperarticle [complements [TERM-177](../../record/terms.d/TERM-177.md)] (also: records-of-inquiry)
@@ -163,10 +164,12 @@ lines.
 
 - [CASE-131](../../record/cases.d/CASE-131.md), Active, 27 rest on it: The graph that asserted an unmade inference (also: record-as-apparatus)
 - [CASE-084](../../record/cases.d/CASE-084.md), Active, 1 rest on it: The perfectly accountable false theory (also: records-of-inquiry)
+- [CASE-484](../../record/cases.d/CASE-484.md), Proposed, 2 rest on it: Journals influencing the citation metrics that justify their prestige (also: gamed-evaluators)
 
 ### ARG
 
 - [ARG-272](../../record/arguments.d/ARG-272.md), Proposed, 0 rest on it: The evaluation-budget toy, by formal application, shows assurance crowding out richer appraisal [rests_on [CLAIM-1483](../../record/claims.d/CLAIM-1483.md); concludes [CLAIM-1485](../../record/claims.d/CLAIM-1485.md)] (also: formal-apparatus)
+- [ARG-318](../../record/arguments.d/ARG-318.md), Proposed, 0 rest on it: Journals influencing their own citation metrics, by analogy with programmatic allocation, show alienated conferral in coercive citation [grounds [CASE-484](../../record/cases.d/CASE-484.md)] (also: distributed-agency)
 
 ### DISTINCTION
 

@@ -2,7 +2,7 @@
 
 # How the claims changed
 
-19 lines, walked from `supersedes_claim` (`(c:CLAIM)-[:supersedes]->(p:CLAIM)`) on CLAIM documents. Each step explains itself; this page is the order they came in.
+20 lines, walked from `supersedes_claim` (`(c:CLAIM)-[:supersedes]->(p:CLAIM)`) on CLAIM documents. Each step explains itself; this page is the order they came in.
 
 ## From Translations differ by delivery frame
 
@@ -78,6 +78,11 @@
 
 - [CLAIM-100](../record/claims.d/CLAIM-100.md) — Changing-cover transport is the open problem *(Superseded)*
   - [CLAIM-125](../record/claims.d/CLAIM-125.md) — Two open problems for cover-changing transport *(Active)*
+
+## From Standing matters only through harm
+
+- [CLAIM-1184](../record/claims.d/CLAIM-1184.md) — Standing matters only through harm *(Superseded)*
+  - [CLAIM-1981](../record/claims.d/CLAIM-1981.md) — Standing to contest a harm is not only a means against the harm *(Active)*
 
 ## From Implicit contracts can't be read off behaviour
 

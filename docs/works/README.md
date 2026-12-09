@@ -19,13 +19,13 @@ name a work in `works:`. Edit those, not this page.*
 | [Who Makes the Promise When Governments Change?](who-makes-the-promise.md) | 1 | 1 | 0 | none yet |
 | [Capability, Restraint, and Relational Freedom](capability-restraint-relational-freedom.md) | 29 | 23 | 0 | none yet |
 | [The Cost Structure of Possibility](cost-structure-of-possibility.md) | 21 | 21 | 1 | none yet |
-| [Regulation as the Governance of Possibility](governance-of-possibility.md) | 187 | 164 | 2 | none yet |
-| [The Governance of Becoming](governance-of-becoming.md) | 430 | 363 | 22 | none yet |
+| [Regulation as the Governance of Possibility](governance-of-possibility.md) | 188 | 164 | 2 | none yet |
+| [The Governance of Becoming](governance-of-becoming.md) | 431 | 364 | 22 | none yet |
 | [Representation, Legibility, Learning, and the Conditions of Correction](conditions-of-correction.md) | 14 | 13 | 0 | none yet |
 | [Nucleation as a Case Study in Applying Luria beyond Software Development](luria-beyond-software.md) | 7 | 7 | 0 | none yet |
 | [Hyperarticles, Editorial Feeds, and Scientific Publishing over Governed Research Records](hyperarticles.md) | 23 | 8 | 0 | none yet |
 | [Nucleation Hyperarticle Atlas](atlas.md) | 54 | 50 | 18 | none yet |
-| [The Organizational Origins of Misalignment](organizational-origins-of-misalignment.md) | 704 | 526 | 32 | none yet |
+| [The Organizational Origins of Misalignment](organizational-origins-of-misalignment.md) | 706 | 527 | 32 | none yet |
 | [The Identity and Development of Organization](identity-and-development-of-organization.md) | 2 | 2 | 0 | none yet |
 | [A Theory of Distinctions](theory-of-distinctions.md) | 2 | 2 | 0 | none yet |
 | [The Organization of Inquiry](organization-of-inquiry.md) | 1 | 1 | 0 | none yet |
@@ -39,5 +39,5 @@ name a work in `works:`. Edit those, not this page.*
 | [Memes That Make Worlds](memes-that-make-worlds.md) | 1 | 1 | 0 | none yet |
 | [The Mathematics of Governable Organization](mathematics-of-governable-organization.md) | 2 | 2 | 0 | none yet |
 | [The Developmental Dynamics of Evaluation](developmental-dynamics-of-evaluation.md) | 0 | 0 | 0 | none yet |
-| [The Political Economy of Alignment](political-economy-of-alignment.md) | 104 | 57 | 1 | none yet |
+| [The Political Economy of Alignment](political-economy-of-alignment.md) | 106 | 57 | 1 | none yet |
 | [Justice, Conferral, and the Developmental Organization of Alignment](developmental-organization-of-alignment.md) | 24 | 12 | 0 | none yet |

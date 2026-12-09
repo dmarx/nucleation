@@ -14,8 +14,8 @@ how a system that draws distinctions comes to learn and to inquire — distincti
 
 | scheme | in force | Proposed | retired | other | total |
 |---|---|---|---|---|---|
-| CLAIM | 54 | 114 | 1 | 0 | 169 |
-| QUESTION | 15 | 0 | 0 | 2 | 17 |
+| CLAIM | 54 | 115 | 1 | 0 | 170 |
+| QUESTION | 16 | 0 | 0 | 2 | 18 |
 | TERM | 4 | 11 | 0 | 1 | 16 |
 | CASE | 6 | 6 | 0 | 0 | 12 |
 | ARG | 0 | 7 | 2 | 0 | 9 |
@@ -41,6 +41,7 @@ Most relied on first; the roots are usually at the top.
 - [QUESTION-578](../../record/questions.d/QUESTION-578.md) — Under what conditions does a system itself acquire and maintain a representation of a persistent obstruction, and does that representation enable transferable relief beyond what local repair or ordinary adaptation achieves? *(Open)*: no answer offered, no claim bearing on it
 - [QUESTION-581](../../record/questions.d/QUESTION-581.md) — Does supplying a composite as a primitive erode a system's capacity to compose it, as supplied work erodes learned capacity? *(Open)*: bearing on it: [CLAIM-1839](../../record/claims.d/CLAIM-1839.md)
 - [QUESTION-582](../../record/questions.d/QUESTION-582.md) — How much of a transformer's early-layer computation compensates for its tokenizer, and does adapting the tokenizer move that work? *(Open)*: no answer offered, no claim bearing on it
+- [QUESTION-611](../../record/questions.d/QUESTION-611.md) — Can a memory be held to keeping what it can infer, and what must it keep besides for its conclusions to stay revisable? *(Open)*: no answer offered, no claim bearing on it
 
 ## Load-bearing members
 
@@ -266,8 +267,9 @@ to the readings count as inside. Members [ADR-085](../../record/decisions.d/ADR-
 - [QUESTION-533](../../record/questions.d/QUESTION-533.md): 0 relation(s) inside, 2 outside; also on distributed-agency: What is a transactive capacity of an organization, a competence usable only through what its members know of who can do what, of what is legible to whom and of who may authorize its use, and can the same competences be differently usable under different governance arrangements while the members' own capabilities are unchanged?
 - [TERM-238](../../record/terms.d/TERM-238.md): 1 relation(s) inside, 2 outside; also on readiness: developmental causal resolution
 - [CASE-388](../../record/cases.d/CASE-388.md): 1 relation(s) inside, 2 outside; also on distributed-agency: Proposal review regimes compared
+- [QUESTION-611](../../record/questions.d/QUESTION-611.md): 0 relation(s) inside, 1 outside; also on records-of-inquiry: Can a memory be held to keeping what it can infer, and what must it keep besides for its conclusions to stay revisable?
 - [LEAD-403](../../record/leads.d/LEAD-403.md): 0 relation(s) inside, 1 outside; also on learned-structure: Specialize a tokenizer step by step and measure at each step the cost of acquiring a held-out task family with held capabilities kept above a floor
-- No relation at all: [CLAIM-1235](../../record/claims.d/CLAIM-1235.md), [QUESTION-535](../../record/questions.d/QUESTION-535.md), [QUESTION-578](../../record/questions.d/QUESTION-578.md), [TERM-233](../../record/terms.d/TERM-233.md), [TERM-236](../../record/terms.d/TERM-236.md)
+- No relation at all: [CLAIM-1235](../../record/claims.d/CLAIM-1235.md), [CLAIM-1977](../../record/claims.d/CLAIM-1977.md), [QUESTION-535](../../record/questions.d/QUESTION-535.md), [QUESTION-578](../../record/questions.d/QUESTION-578.md), [TERM-233](../../record/terms.d/TERM-233.md), [TERM-236](../../record/terms.d/TERM-236.md)
 
 ## All members
 
@@ -447,6 +449,7 @@ lines.
 - [CLAIM-1857](../../record/claims.d/CLAIM-1857.md), Proposed (interpretive, thesis), 0 rest on it: Representational development is the selective reallocation of resolution, refining in some places and coarsening in others, not monotone consolidation [grounds [LIT-3586](../../record/literature.d/LIT-3586.md), [THEORY-2526](../../record/theory.d/THEORY-2526.md)] (also: learned-structure)
 - [CLAIM-1858](../../record/claims.d/CLAIM-1858.md), Proposed (interpretive, thesis), 0 rest on it: No allocation of representational or computational resolution is optimal independently of the activities, resources, acquired organization and trajectory of the system that uses it [rests_on [CLAIM-1611](../../record/claims.d/CLAIM-1611.md)] (also: learned-structure)
 - [CLAIM-1865](../../record/claims.d/CLAIM-1865.md), Proposed (interpretive, thesis), 0 rest on it: Commercial selection favors questions with purchasable answers [rests_on [CLAIM-1500](../../record/claims.d/CLAIM-1500.md); complements [CLAIM-1003](../../record/claims.d/CLAIM-1003.md)] (also: distributed-agency)
+- [CLAIM-1977](../../record/claims.d/CLAIM-1977.md), Proposed (interpretive, thesis), 0 rest on it: Resource-bounded learning trades queries, memory, computation, query language and adaptive rounds against one another, so its object is the frontier of what is jointly achievable (also: realizability)
 
 ### QUESTION
 
@@ -465,6 +468,7 @@ lines.
 - [QUESTION-578](../../record/questions.d/QUESTION-578.md), Open, 0 rest on it: Under what conditions does a system itself acquire and maintain a representation of a persistent obstruction, and does that representation enable transferable relief beyond what local repair or ordinary adaptation achieves? (also: formal-apparatus)
 - [QUESTION-581](../../record/questions.d/QUESTION-581.md), Open, 0 rest on it: Does supplying a composite as a primitive erode a system's capacity to compose it, as supplied work erodes learned capacity? (also: learned-structure)
 - [QUESTION-582](../../record/questions.d/QUESTION-582.md), Open, 0 rest on it: How much of a transformer's early-layer computation compensates for its tokenizer, and does adapting the tokenizer move that work? (also: learned-structure)
+- [QUESTION-611](../../record/questions.d/QUESTION-611.md), Open, 0 rest on it: Can a memory be held to keeping what it can infer, and what must it keep besides for its conclusions to stay revisable? (also: records-of-inquiry)
 - [QUESTION-520](../../record/questions.d/QUESTION-520.md), Answered, 0 rest on it: Since asking a question and answering it are each resource-bounded, do the two compete for related resources, or is the coupling between them, through time as a shared resource, already shown? (also: readiness)
 - [QUESTION-600](../../record/questions.d/QUESTION-600.md), Answered ([ADR-085](../../record/decisions.d/ADR-085.md)), 0 rest on it: Can the analysis of the record's question–answer game be applied to the production–consumption relationship, as a coupling of resource-bounded processes that specify and realize each other? [refines [QUESTION-555](../../record/questions.d/QUESTION-555.md)] (also: distributed-agency)
 

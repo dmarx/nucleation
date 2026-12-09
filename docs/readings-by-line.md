@@ -26,7 +26,7 @@ serve none.
 | Distributed agency | 431 |
 | Will-organization | 78 |
 | Normative judgment about organizations | 35 |
-| Wholes, parts and dependence | 29 |
+| Wholes, parts and dependence | 30 |
 | Rightful power: restriction, answerability and rights | 15 |
 | Organizational affect | 19 |
 | Authenticity and concordance | 6 |
@@ -53,7 +53,7 @@ serve none.
 ## Distributed agency
 
 - [THEORY-004](../record/theory.d/THEORY-004.md): Centred kernel fixes representation up to rotation *(used by 6; also pragmatic-transport, formal-apparatus, learned-structure)*
-- [THEORY-025](../record/theory.d/THEORY-025.md): Neither utility nor resources track capabilities *(used by 3; also will-organization, flourishing-and-meaning)*
+- [THEORY-025](../record/theory.d/THEORY-025.md): Neither utility nor resources track capabilities *(used by 4; also will-organization, flourishing-and-meaning, dependence-and-domination)*
 - [THEORY-027](../record/theory.d/THEORY-027.md): Liberalism and Pareto clash despite comparability *(used by 5; also will-organization, organizational-affect, formal-apparatus, authenticity)*
 - [THEORY-028](../record/theory.d/THEORY-028.md): Generalisation error ≤ √(2σ²·I) *(used by 1)*
 - [THEORY-031](../record/theory.d/THEORY-031.md): Detection criteria differ only in threshold *(used by 3; also formal-apparatus)*
@@ -486,7 +486,7 @@ serve none.
 
 ## Will-organization
 
-- [THEORY-025](../record/theory.d/THEORY-025.md): Neither utility nor resources track capabilities *(used by 3; also distributed-agency, flourishing-and-meaning)*
+- [THEORY-025](../record/theory.d/THEORY-025.md): Neither utility nor resources track capabilities *(used by 4; also distributed-agency, flourishing-and-meaning, dependence-and-domination)*
 - [THEORY-026](../record/theory.d/THEORY-026.md): Only nonpredictive memory wastes driven work *(used by 5; also learned-structure, formal-apparatus)*
 - [THEORY-027](../record/theory.d/THEORY-027.md): Liberalism and Pareto clash despite comparability *(used by 5; also distributed-agency, organizational-affect, formal-apparatus, authenticity)*
 - [THEORY-046](../record/theory.d/THEORY-046.md): Expected engagement rewards lower later interest *(used by 1)*
@@ -539,7 +539,7 @@ serve none.
 - [THEORY-1096](../record/theory.d/THEORY-1096.md): Garbling never improves attainable risk *(used by 14; also pragmatic-transport)*
 - [THEORY-1110](../record/theory.d/THEORY-1110.md): dACC specifies control by its expected value *(used by 2)*
 - [THEORY-1117](../record/theory.d/THEORY-1117.md): Hyperbolic discounting yields bargaining interests *(used by 2; also formal-apparatus)*
-- [THEORY-1118](../record/theory.d/THEORY-1118.md): Mesh accounts must accept manipulees or history *(used by 6; also authenticity, organizational-normativity)*
+- [THEORY-1118](../record/theory.d/THEORY-1118.md): Mesh accounts must accept manipulees or history *(used by 7; also authenticity, organizational-normativity)*
 - [THEORY-1254](../record/theory.d/THEORY-1254.md): Uniformly safe controllers forfeit committed value *(used by 1)*
 - [THEORY-1256](../record/theory.d/THEORY-1256.md): Confidence-bound control stays safe, nears oracle *(used by 1)*
 - [THEORY-1264](../record/theory.d/THEORY-1264.md): Escape barriers are bracketed by entropy *(used by 2; also distributed-agency)*
@@ -576,7 +576,7 @@ serve none.
 - [THEORY-480](../record/theory.d/THEORY-480.md): Google must share search data, not models *(used by 2; also distributed-agency)*
 - [THEORY-495](../record/theory.d/THEORY-495.md): Obligation is internalized joint-agent pressure *(used by 2)*
 - [THEORY-835](../record/theory.d/THEORY-835.md): Firms adopt a shared ranking that hurts both *(used by 1)*
-- [THEORY-1118](../record/theory.d/THEORY-1118.md): Mesh accounts must accept manipulees or history *(used by 6; also authenticity, will-organization)*
+- [THEORY-1118](../record/theory.d/THEORY-1118.md): Mesh accounts must accept manipulees or history *(used by 7; also authenticity, will-organization)*
 - [THEORY-1119](../record/theory.d/THEORY-1119.md): Minimal agency needs three sufficient marks *(used by 7; also distributed-agency, dependence-and-domination)*
 - [THEORY-1165](../record/theory.d/THEORY-1165.md): Agency needs a self-revising standpoint *(used by 3; also distributed-agency)*
 - [THEORY-1285](../record/theory.d/THEORY-1285.md): Whose action it is results from individuation *(used by 5; also distributed-agency, authenticity, will-organization)*
@@ -584,14 +584,14 @@ serve none.
 - [THEORY-1814](../record/theory.d/THEORY-1814.md): Group obligations pass to successor agents *(used by 4; also dependence-and-domination, distributed-agency)*
 - [THEORY-1818](../record/theory.d/THEORY-1818.md): Universal vulnerability makes states answerable *(used by 3; also dependence-and-domination)*
 - [THEORY-1819](../record/theory.d/THEORY-1819.md): Organizations lack moral status; members have it *(used by 3; also dependence-and-domination, distributed-agency)*
-- [THEORY-1914](../record/theory.d/THEORY-1914.md): Unmeetable moral requirements still bind *(used by 4; also rightful-power, dependence-and-domination)*
+- [THEORY-1914](../record/theory.d/THEORY-1914.md): Unmeetable moral requirements still bind *(used by 5; also rightful-power, dependence-and-domination)*
 - [THEORY-1917](../record/theory.d/THEORY-1917.md): Fiduciaries are exposed to moral blackmail *(used by 6; also dependence-and-domination)*
 - [THEORY-1928](../record/theory.d/THEORY-1928.md): Operators absorb blame as moral crumple zones *(used by 3; also rightful-power, dependence-and-domination)*
 - [THEORY-1932](../record/theory.d/THEORY-1932.md): Uber safety culture contributed to Tempe crash *(used by 6; also rightful-power)*
 - [THEORY-1952](../record/theory.d/THEORY-1952.md): Nationality visa ban vacated as unlawful *(used by 1)*
 - [THEORY-1967](../record/theory.d/THEORY-1967.md): Contractualism explains rights' Hohfeldian form *(used by 5; also rightful-power, distributed-agency)*
 - [THEORY-1971](../record/theory.d/THEORY-1971.md): Wrongness is what unrejectable principles forbid *(used by 6; also rightful-power)*
-- [THEORY-1972](../record/theory.d/THEORY-1972.md): Seizure without prior hearing denies due process *(used by 4; also dependence-and-domination)*
+- [THEORY-1972](../record/theory.d/THEORY-1972.md): Seizure without prior hearing denies due process *(used by 5; also dependence-and-domination)*
 - [THEORY-1975](../record/theory.d/THEORY-1975.md): Obligation needs no second-personal authority *(used by 3; also dependence-and-domination, rightful-power)*
 - [THEORY-1977](../record/theory.d/THEORY-1977.md): Failing to help establish needed norms is a wrong *(used by 6; also rightful-power)*
 - [THEORY-1984](../record/theory.d/THEORY-1984.md): Legal rights reduce to eight Hohfeldian relations *(used by 3; also rightful-power)*
@@ -605,6 +605,7 @@ serve none.
 
 ## Wholes, parts and dependence
 
+- [THEORY-025](../record/theory.d/THEORY-025.md): Neither utility nor resources track capabilities *(used by 4; also distributed-agency, will-organization, flourishing-and-meaning)*
 - [THEORY-150](../record/theory.d/THEORY-150.md): Platforms decay in three stages *(used by 3; also organizational-normativity, distributed-agency)*
 - [THEORY-152](../record/theory.d/THEORY-152.md): Exit and voice both aid recovery *(used by 4; also will-organization, distributed-agency)*
 - [THEORY-225](../record/theory.d/THEORY-225.md): No single mechanism defines manipulation *(used by 1)*
@@ -623,14 +624,14 @@ serve none.
 - [THEORY-1843](../record/theory.d/THEORY-1843.md): Neoliberal power seduces rather than represses *(used by 3; also will-organization)*
 - [THEORY-1851](../record/theory.d/THEORY-1851.md): New tech deepens racial hierarchies *(used by 2)*
 - [THEORY-1853](../record/theory.d/THEORY-1853.md): False needs let administration contain change *(used by 10; also flourishing-and-meaning, distributed-agency, will-organization, authenticity)*
-- [THEORY-1914](../record/theory.d/THEORY-1914.md): Unmeetable moral requirements still bind *(used by 4; also rightful-power, organizational-normativity)*
+- [THEORY-1914](../record/theory.d/THEORY-1914.md): Unmeetable moral requirements still bind *(used by 5; also rightful-power, organizational-normativity)*
 - [THEORY-1917](../record/theory.d/THEORY-1917.md): Fiduciaries are exposed to moral blackmail *(used by 6; also organizational-normativity)*
 - [THEORY-1928](../record/theory.d/THEORY-1928.md): Operators absorb blame as moral crumple zones *(used by 3; also organizational-normativity, rightful-power)*
 - [THEORY-1957](../record/theory.d/THEORY-1957.md): Property rights unbundle into five rights *(used by 3; also rightful-power)*
 - [THEORY-1959](../record/theory.d/THEORY-1959.md): Legislative power is fiduciary, never arbitrary *(used by 4)*
 - [THEORY-1960](../record/theory.d/THEORY-1960.md): Legitimacy requires popular control of the state *(used by 2)*
 - [THEORY-1963](../record/theory.d/THEORY-1963.md): Marshmallow waits track the reward's reliability *(used by 1)*
-- [THEORY-1972](../record/theory.d/THEORY-1972.md): Seizure without prior hearing denies due process *(used by 4; also organizational-normativity)*
+- [THEORY-1972](../record/theory.d/THEORY-1972.md): Seizure without prior hearing denies due process *(used by 5; also organizational-normativity)*
 - [THEORY-1975](../record/theory.d/THEORY-1975.md): Obligation needs no second-personal authority *(used by 3; also organizational-normativity, rightful-power)*
 - [THEORY-1979](../record/theory.d/THEORY-1979.md): Asset owners hold residual control rights *(used by 3)*
 - [THEORY-1985](../record/theory.d/THEORY-1985.md): Integrate when one side's investment dominates *(used by 3)*
@@ -638,7 +639,7 @@ serve none.
 ## Rightful power: restriction, answerability and rights
 
 - [THEORY-885](../record/theory.d/THEORY-885.md): Politics is more path dependent than markets *(used by 2; also distributed-agency)*
-- [THEORY-1914](../record/theory.d/THEORY-1914.md): Unmeetable moral requirements still bind *(used by 4; also organizational-normativity, dependence-and-domination)*
+- [THEORY-1914](../record/theory.d/THEORY-1914.md): Unmeetable moral requirements still bind *(used by 5; also dependence-and-domination, organizational-normativity)*
 - [THEORY-1928](../record/theory.d/THEORY-1928.md): Operators absorb blame as moral crumple zones *(used by 3; also organizational-normativity, dependence-and-domination)*
 - [THEORY-1932](../record/theory.d/THEORY-1932.md): Uber safety culture contributed to Tempe crash *(used by 6; also organizational-normativity)*
 - [THEORY-1957](../record/theory.d/THEORY-1957.md): Property rights unbundle into five rights *(used by 3; also dependence-and-domination)*
@@ -680,7 +681,7 @@ serve none.
 - [THEORY-027](../record/theory.d/THEORY-027.md): Liberalism and Pareto clash despite comparability *(used by 5; also distributed-agency, will-organization, organizational-affect, formal-apparatus)*
 - [THEORY-047](../record/theory.d/THEORY-047.md): Controlled internalization yields introjection *(used by 5; also will-organization, learned-structure)*
 - [THEORY-121](../record/theory.d/THEORY-121.md): Guidance control suffices for responsibility *(used by 5; also will-organization, organizational-normativity)*
-- [THEORY-1118](../record/theory.d/THEORY-1118.md): Mesh accounts must accept manipulees or history *(used by 6; also will-organization, organizational-normativity)*
+- [THEORY-1118](../record/theory.d/THEORY-1118.md): Mesh accounts must accept manipulees or history *(used by 7; also will-organization, organizational-normativity)*
 - [THEORY-1285](../record/theory.d/THEORY-1285.md): Whose action it is results from individuation *(used by 5; also distributed-agency, organizational-normativity, will-organization)*
 - [THEORY-1853](../record/theory.d/THEORY-1853.md): False needs let administration contain change *(used by 10; also flourishing-and-meaning, distributed-agency, dependence-and-domination, will-organization)*
 
@@ -1378,7 +1379,7 @@ serve none.
 
 ## Flourishing and meaning in life
 
-- [THEORY-025](../record/theory.d/THEORY-025.md): Neither utility nor resources track capabilities *(used by 3; also distributed-agency, will-organization)*
+- [THEORY-025](../record/theory.d/THEORY-025.md): Neither utility nor resources track capabilities *(used by 4; also distributed-agency, will-organization, dependence-and-domination)*
 - [THEORY-1836](../record/theory.d/THEORY-1836.md): Meaning is loving worthy objects actively *(used by 6)*
 - [THEORY-1847](../record/theory.d/THEORY-1847.md): Automated warfare risks moral deskilling *(used by 2; also transient-support)*
 - [THEORY-1853](../record/theory.d/THEORY-1853.md): False needs let administration contain change *(used by 10; also distributed-agency, dependence-and-domination, will-organization, authenticity)*

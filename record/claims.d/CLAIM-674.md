@@ -53,7 +53,7 @@ complements:
 bears_on:
 - QUESTION-465
 - QUESTION-369
-- QUESTION-tmp0c365
+- QUESTION-610
 summary: >-
   A's, from the exchange "Analyze technological civilization trap"
   (2026-11-13), A9 §III after the owner asked to "weave in susan wolf"

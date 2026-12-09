@@ -106,7 +106,7 @@ if retractions become admissible, those apparently redundant observations
 acquire value." So "The apparent redundancy is not an inefficiency. It
 supports a counterfactual capability", and the example "provides an
 analytical route toward calculating how much reserve is warranted under a
-specified model of disturbance." [CLAIM-tmp6fddv](../claims.d/CLAIM-tmp6fddv.md), filed from the same
+specified model of disturbance." [CLAIM-1978](../claims.d/CLAIM-1978.md), filed from the same
 exchange, gives the count: under at most r named retractions, the r+1
 largest observations and no fewer. A10 §1 adds, on A's report of Dütting
 and colleagues (ICML 2022, unread here), a streaming summary of size

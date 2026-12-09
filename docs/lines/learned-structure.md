@@ -15,7 +15,7 @@ why trained networks come to have the structure they have, which features, symme
 | scheme | in force | Proposed | retired | other | total |
 |---|---|---|---|---|---|
 | CLAIM | 58 | 125 | 0 | 0 | 183 |
-| QUESTION | 78 | 0 | 0 | 8 | 86 |
+| QUESTION | 79 | 0 | 0 | 8 | 87 |
 | TERM | 8 | 5 | 0 | 0 | 13 |
 | CASE | 9 | 38 | 0 | 0 | 47 |
 | ARG | 4 | 40 | 9 | 0 | 53 |
@@ -104,6 +104,7 @@ Most relied on first; the roots are usually at the top.
 - [QUESTION-581](../../record/questions.d/QUESTION-581.md) — Does supplying a composite as a primitive erode a system's capacity to compose it, as supplied work erodes learned capacity? *(Open)*: bearing on it: [CLAIM-1839](../../record/claims.d/CLAIM-1839.md)
 - [QUESTION-582](../../record/questions.d/QUESTION-582.md) — How much of a transformer's early-layer computation compensates for its tokenizer, and does adapting the tokenizer move that work? *(Open)*: no answer offered, no claim bearing on it
 - [QUESTION-583](../../record/questions.d/QUESTION-583.md) — When the vocabulary budget for one fixed corpus is raised, does the optimal tokenization move token boundaries rather than only add them, under a downstream objective and for vocabularies built by merges? *(Open)*: bearing on it: [CLAIM-1850](../../record/claims.d/CLAIM-1850.md)
+- [QUESTION-612](../../record/questions.d/QUESTION-612.md) — Under what structural conditions does one organization of distinctions confer a resource advantage over others that are equally sufficient for the same task and budget? *(Open)*: no answer offered, no claim bearing on it
 
 ## Load-bearing members
 
@@ -621,7 +622,7 @@ to the readings count as inside. Members [ADR-085](../../record/decisions.d/ADR-
 - [CLAIM-1163](../../record/claims.d/CLAIM-1163.md): 1 relation(s) inside, 3 outside; also on formal-apparatus: Linear tests see only the mean representation
 - [ARG-286](../../record/arguments.d/ARG-286.md): 0 relation(s) inside, 2 outside; also on learning-and-inquiry: That no procedure for developing organizations is universally optimal, by contrast, narrows generality in the apparatus to a general capacity, not an optimal procedure
 - [LEAD-400](../../record/leads.d/LEAD-400.md): 1 relation(s) inside, 2 outside; also on learning-and-inquiry: Compare parametric, representational and combined adaptation of one pretrained model at matched budgets, with a size control, by what each costs to reach a declared target
-- No relation at all: [CLAIM-1739](../../record/claims.d/CLAIM-1739.md)
+- No relation at all: [CLAIM-1739](../../record/claims.d/CLAIM-1739.md), [QUESTION-612](../../record/questions.d/QUESTION-612.md)
 
 ## All members
 
@@ -896,6 +897,7 @@ lines.
 - [QUESTION-581](../../record/questions.d/QUESTION-581.md), Open, 0 rest on it: Does supplying a composite as a primitive erode a system's capacity to compose it, as supplied work erodes learned capacity? (also: learning-and-inquiry)
 - [QUESTION-582](../../record/questions.d/QUESTION-582.md), Open, 0 rest on it: How much of a transformer's early-layer computation compensates for its tokenizer, and does adapting the tokenizer move that work? (also: learning-and-inquiry)
 - [QUESTION-583](../../record/questions.d/QUESTION-583.md), Open, 0 rest on it: When the vocabulary budget for one fixed corpus is raised, does the optimal tokenization move token boundaries rather than only add them, under a downstream objective and for vocabularies built by merges? (also: formal-apparatus)
+- [QUESTION-612](../../record/questions.d/QUESTION-612.md), Open, 0 rest on it: Under what structural conditions does one organization of distinctions confer a resource advantage over others that are equally sufficient for the same task and budget? (also: realizability)
 - [QUESTION-025](../../record/questions.d/QUESTION-025.md), Answered, 0 rest on it: Do correlated or hierarchical attributes in co-occurrence statistics still give linear attribute directions in an embedding, and with them a concept lattice that is not Boolean? (also: pragmatic-transport)
 - [QUESTION-244](../../record/questions.d/QUESTION-244.md), Answered ([ADR-085](../../record/decisions.d/ADR-085.md)), 0 rest on it: Must the optimal representations of an information-bottleneck objective at two budgets be nested, so that the coarser optimum is a (possibly noisy) function of the finer? [refines [QUESTION-220](../../record/questions.d/QUESTION-220.md)]
 - [QUESTION-286](../../record/questions.d/QUESTION-286.md), Answered ([ADR-085](../../record/decisions.d/ADR-085.md)), 0 rest on it: Under smooth invertible changes of the parameter coordinates, which first-order frustration diagnoses among a learner's demands are invariant: pairwise Euclidean gradient angles, common strict first-order descent, or budgeted feasibility with the update geometry transported? [refines [QUESTION-127](../../record/questions.d/QUESTION-127.md)]

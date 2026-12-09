@@ -327,5 +327,5 @@ innocent dependent placed in the carer's charge. In the biological case the
 exploiter need not be an agent, which agrees with this claim's "What it does
 not say" that the institution need not intend it. A9 §6 and A25 §V ask
 whether a commitment can be protected without being weakened, and the
-assistant filed that as [QUESTION-tmpjtcy2](../questions.d/QUESTION-tmpjtcy2.md). Map only. The wording quoted is
+assistant filed that as [QUESTION-619](../questions.d/QUESTION-619.md). Map only. The wording quoted is
 A's. No status change.

@@ -8,7 +8,7 @@ most pressing first: by `priority`, lower first and 50 when unset, then by
 (`agent`) or it needs a person (`human`); blank is not yet judged. Generated from the leads' frontmatter ([ADR-172](../../record/decisions.d/ADR-172.md)). Edit the
 leads, not this page.*
 
-238 Open leads.
+240 Open leads.
 
 | priority | urgency | stage | delegation | lead | advances |
 |---|---|---|---|---|---|
@@ -250,3 +250,5 @@ leads, not this page.*
 | 50 |  | specified | agent | [LEAD-444](../../record/leads.d/LEAD-444.md): Compute the lazy-regime Gauss–Newton spectrum of wide ReLU networks on the sphere and test whether thresholds are stable only at gaps between harmonic blocks | [THEORY-084](../../record/theory.d/THEORY-084.md) |
 | 50 |  | idea | agent | [LEAD-446](../../record/leads.d/LEAD-446.md): Compare drift and filing cost under first-occurrence and second-occurrence coding | [CLAIM-176](../../record/claims.d/CLAIM-176.md) |
 | 50 |  | idea | human | [LEAD-447](../../record/leads.d/LEAD-447.md): Test whether obligation-specific behaviours track joint commitment rather than collaboration before age three and in non-WEIRD samples | [THEORY-495](../../record/theory.d/THEORY-495.md) |
+| 50 |  | idea |  | [LEAD-462](../../record/leads.d/LEAD-462.md): Test whether endogenous evaluation, authority conversion, dependency and constituent disempowerment predict entrenchment | [CLAIM-1982](../../record/claims.d/CLAIM-1982.md), [CLAIM-1443](../../record/claims.d/CLAIM-1443.md) |
+| 50 |  | idea |  | [LEAD-463](../../record/leads.d/LEAD-463.md): Validate the eight candidate leading indicators of unhealthy institutional development against independently assessed outcomes | [QUESTION-623](../../record/questions.d/QUESTION-623.md), [CLAIM-1988](../../record/claims.d/CLAIM-1988.md) |

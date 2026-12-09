@@ -14,12 +14,12 @@ the separable achievements of recognizing, making legible, acting on and correct
 
 | scheme | in force | Proposed | retired | other | total |
 |---|---|---|---|---|---|
-| CLAIM | 25 | 28 | 0 | 0 | 53 |
+| CLAIM | 26 | 30 | 0 | 0 | 56 |
 | QUESTION | 8 | 0 | 0 | 0 | 8 |
 | TERM | 1 | 1 | 0 | 0 | 2 |
 | CASE | 4 | 1 | 0 | 0 | 5 |
 | ARG | 0 | 3 | 1 | 0 | 4 |
-| LEAD | 9 | 0 | 0 | 0 | 9 |
+| LEAD | 10 | 0 | 0 | 0 | 10 |
 
 ## Open questions
 
@@ -39,12 +39,12 @@ Most relied on first; the roots are usually at the top.
 Members on which three or more entries rest, counted through the chain as
 luria's pending report counts.
 
-- [TERM-064](../../record/terms.d/TERM-064.md) — legibility *(Active)*: 186 rest on it
-- [CLAIM-523](../../record/claims.d/CLAIM-523.md) — Discrepancy to action needs three achievements *(Active)*: 55 rest on it, interpretive
+- [TERM-064](../../record/terms.d/TERM-064.md) — legibility *(Active)*: 187 rest on it
+- [CLAIM-523](../../record/claims.d/CLAIM-523.md) — Discrepancy to action needs three achievements *(Active)*: 56 rest on it, interpretive
 - [CLAIM-535](../../record/claims.d/CLAIM-535.md) — Policy needs one action per observation class *(Active)*: 33 rest on it, demonstrated
 - [CASE-138](../../record/cases.d/CASE-138.md) — Challenger to Columbia *(Active)*: 14 rest on it
-- [CLAIM-403](../../record/claims.d/CLAIM-403.md) — Five separable stages of epistemic inclusion *(Active)*: 6 rest on it, interpretive
-- [CLAIM-1559](../../record/claims.d/CLAIM-1559.md) — Affective consequences of speaking can change what a whole knows with no member changing a belief *(Active)*: 5 rest on it, interpretive
+- [CLAIM-403](../../record/claims.d/CLAIM-403.md) — Five separable stages of epistemic inclusion *(Active)*: 7 rest on it, interpretive
+- [CLAIM-1559](../../record/claims.d/CLAIM-1559.md) — Affective consequences of speaking can change what a whole knows with no member changing a belief *(Active)*: 6 rest on it, interpretive
 - [CLAIM-1371](../../record/claims.d/CLAIM-1371.md) — A purpose can govern its own reconsideration *(Active)*: 4 rest on it, interpretive
 - [CLAIM-1544](../../record/claims.d/CLAIM-1544.md) — A count of reports cannot tell fewer problems from less reporting *(Active)*: 3 rest on it, demonstrated
 - [CLAIM-1941](../../record/claims.d/CLAIM-1941.md) — A healthy endorsement cycle rewards making failures legible, and a coerced one punishes it *(Active)*: 3 rest on it, interpretive
@@ -103,6 +103,7 @@ through it.
 - [LIT-3347](../../record/literature.d/LIT-3347.md) — Safe Among the Unsafe: Psychological Safety Climate Strength Matters for Team Performance *(Deferred)* ← [CLAIM-1546](../../record/claims.d/CLAIM-1546.md)
 - [LIT-3348](../../record/literature.d/LIT-3348.md) — Organizational Silence: A Barrier to Change and Development in a Pluralistic World *(Deferred)* ← [CLAIM-1559](../../record/claims.d/CLAIM-1559.md)
 - [LIT-3351](../../record/literature.d/LIT-3351.md) — The case for motivated reasoning *(Deferred)* ← [CLAIM-1556](../../record/claims.d/CLAIM-1556.md)
+- [LIT-3894](../../record/literature.d/LIT-3894.md) — Ticketed Learning-Unlearning Schemes *(Deferred)* ← [CLAIM-1985](../../record/claims.d/CLAIM-1985.md)
 
 ## Lines implied by [ADR-085](../../record/decisions.d/ADR-085.md)
 
@@ -111,10 +112,12 @@ to or bears on, and of each question it refines. A line so implied is never
 a black-sheep drop.
 
 - Entries the rule puts on this line that do not carry it: 0.
-- Members missing a line the rule implies: 3:
+- Members missing a line the rule implies: 5:
   - [CLAIM-1651](../../record/claims.d/CLAIM-1651.md) lacks records-of-inquiry
   - [CLAIM-1718](../../record/claims.d/CLAIM-1718.md) lacks realizability
+  - [CLAIM-1728](../../record/claims.d/CLAIM-1728.md) lacks dependence-and-domination
   - [CLAIM-1937](../../record/claims.d/CLAIM-1937.md) lacks distributed-agency
+  - [CLAIM-1985](../../record/claims.d/CLAIM-1985.md) lacks records-of-inquiry
 
 ## Possible black sheep
 
@@ -129,13 +132,17 @@ to the readings count as inside. Members [ADR-085](../../record/decisions.d/ADR-
 - [CLAIM-1641](../../record/claims.d/CLAIM-1641.md): 1 relation(s) inside, 4 outside; also on distributed-agency: A corrigible model does not make a correctable organization
 - [CLAIM-1740](../../record/claims.d/CLAIM-1740.md): 0 relation(s) inside, 4 outside; also on record-as-apparatus: A governed record should compile the recurring regulatory operation, not the assumption that executing it settles the question that motivated it
 - [CLAIM-1906](../../record/claims.d/CLAIM-1906.md): 1 relation(s) inside, 4 outside; also on distributed-agency, rightful-power: Inquiry, civic coordination and contestation institutions realize legibility, efficacy and correctability
+- [CLAIM-1979](../../record/claims.d/CLAIM-1979.md): 0 relation(s) inside, 4 outside; also on records-of-inquiry: Correcting a present judgment does not require being able to reconstruct the corrected history
 - [CLAIM-1645](../../record/claims.d/CLAIM-1645.md): 1 relation(s) inside, 2 outside; also on gamed-evaluators: An evaluation the evaluated process can detect cannot exclude a policy that complies only when it detects one
 - [CLAIM-1752](../../record/claims.d/CLAIM-1752.md): 1 relation(s) inside, 2 outside; also on gamed-evaluators: The same research activity can build a community's productive capacity while depleting its evaluative capacity
 - [CLAIM-1832](../../record/claims.d/CLAIM-1832.md): 0 relation(s) inside, 2 outside; also on learning-and-inquiry: Developmental guidance can be compiled into an organization's dispositions, which then serve without the model that produced them, so intelligence can make itself obsolete unless the organization stays susceptible to evidence that its compiled guidance has failed
 - [CLAIM-1883](../../record/claims.d/CLAIM-1883.md): 0 relation(s) inside, 2 outside; also on dependence-and-domination: Verification passes supplied by the provider of what they verify are not independently governed
+- [CLAIM-1985](../../record/claims.d/CLAIM-1985.md): 1 relation(s) inside, 2 outside; also on distributed-agency: The resources that make a system correctable need not be held by the system
+- [LEAD-463](../../record/leads.d/LEAD-463.md): 0 relation(s) inside, 2 outside; also on rightful-power: Validate the eight candidate leading indicators of unhealthy institutional development against independently assessed outcomes
 - [CLAIM-1718](../../record/claims.d/CLAIM-1718.md): 0 relation(s) inside, 1 outside; also on will-organization: Reconfiguration, endogenous reconfiguration, reflexive evaluation, self-governance and legitimate self-governance are distinct achievements
 - [CLAIM-1812](../../record/claims.d/CLAIM-1812.md): 0 relation(s) inside, 1 outside; also on record-as-apparatus: Context construction should aim to keep a learner appropriately responsive to future evidence, not only to maximize immediate task performance
 - [CLAIM-1815](../../record/claims.d/CLAIM-1815.md): 0 relation(s) inside, 1 outside; also on record-as-apparatus: Recursive developmental improvement needs no weight update, since an organization can retain its contextual achievements and build later contexts from them, so the safety question is whether improving its learning preserves its capacity to govern the conditions of that improvement
+- [CLAIM-1986](../../record/claims.d/CLAIM-1986.md): 0 relation(s) inside, 1 outside; also on rightful-power: Defending against known mechanisms of capture is not the capacity to detect unrecognized ones
 - [LEAD-413](../../record/leads.d/LEAD-413.md): 0 relation(s) inside, 1 outside; also on rightful-power: Compare the donor disclosure available before and after consequential political decisions, measuring reconstructible provenance and capacity for scrutiny
 - No relation at all: [CLAIM-1723](../../record/claims.d/CLAIM-1723.md), [CLAIM-1756](../../record/claims.d/CLAIM-1756.md), [QUESTION-562](../../record/questions.d/QUESTION-562.md), [QUESTION-572](../../record/questions.d/QUESTION-572.md), [QUESTION-574](../../record/questions.d/QUESTION-574.md), [QUESTION-585](../../record/questions.d/QUESTION-585.md)
 
@@ -148,16 +155,16 @@ lines.
 
 ### CLAIM
 
-- [CLAIM-523](../../record/claims.d/CLAIM-523.md), Active (interpretive, thesis), 55 rest on it: Discrepancy to action needs three achievements [uses [TERM-064](../../record/terms.d/TERM-064.md); complements [CLAIM-1225](../../record/claims.d/CLAIM-1225.md), [CLAIM-1545](../../record/claims.d/CLAIM-1545.md), [CLAIM-535](../../record/claims.d/CLAIM-535.md)] (also: will-organization, distributed-agency, scholarly-publishing)
+- [CLAIM-523](../../record/claims.d/CLAIM-523.md), Active (interpretive, thesis), 56 rest on it: Discrepancy to action needs three achievements [uses [TERM-064](../../record/terms.d/TERM-064.md); complements [CLAIM-1225](../../record/claims.d/CLAIM-1225.md), [CLAIM-1545](../../record/claims.d/CLAIM-1545.md), [CLAIM-535](../../record/claims.d/CLAIM-535.md)] (also: will-organization, distributed-agency, scholarly-publishing)
 - [CLAIM-535](../../record/claims.d/CLAIM-535.md), Active (demonstrated, thesis), 33 rest on it: Policy needs one action per observation class [grounds [THEORY-1096](../../record/theory.d/THEORY-1096.md); uses [TERM-064](../../record/terms.d/TERM-064.md); complements [CLAIM-523](../../record/claims.d/CLAIM-523.md)] (also: will-organization, formal-apparatus, distributed-agency, learning-and-inquiry)
-- [CLAIM-403](../../record/claims.d/CLAIM-403.md), Active (interpretive, thesis), 6 rest on it: Five separable stages of epistemic inclusion [grounds [THEORY-327](../../record/theory.d/THEORY-327.md); complements [CLAIM-1545](../../record/claims.d/CLAIM-1545.md), [CLAIM-1546](../../record/claims.d/CLAIM-1546.md), [CLAIM-1550](../../record/claims.d/CLAIM-1550.md)] (also: distributed-agency)
-- [CLAIM-1559](../../record/claims.d/CLAIM-1559.md), Active (interpretive, thesis), 5 rest on it: Affective consequences of speaking can change what a whole knows with no member changing a belief [grounds [LIT-3331](../../record/literature.d/LIT-3331.md), [LIT-3342](../../record/literature.d/LIT-3342.md), [LIT-3348](../../record/literature.d/LIT-3348.md), [THEORY-146](../../record/theory.d/THEORY-146.md), [THEORY-1808](../../record/theory.d/THEORY-1808.md), [THEORY-242](../../record/theory.d/THEORY-242.md); complements [CLAIM-1544](../../record/claims.d/CLAIM-1544.md), [CLAIM-1553](../../record/claims.d/CLAIM-1553.md), [CLAIM-1563](../../record/claims.d/CLAIM-1563.md)] (also: organizational-affect, distributed-agency)
+- [CLAIM-403](../../record/claims.d/CLAIM-403.md), Active (interpretive, thesis), 7 rest on it: Five separable stages of epistemic inclusion [grounds [THEORY-327](../../record/theory.d/THEORY-327.md); complements [CLAIM-1545](../../record/claims.d/CLAIM-1545.md), [CLAIM-1546](../../record/claims.d/CLAIM-1546.md), [CLAIM-1550](../../record/claims.d/CLAIM-1550.md)] (also: distributed-agency)
+- [CLAIM-1559](../../record/claims.d/CLAIM-1559.md), Active (interpretive, thesis), 6 rest on it: Affective consequences of speaking can change what a whole knows with no member changing a belief [grounds [LIT-3331](../../record/literature.d/LIT-3331.md), [LIT-3342](../../record/literature.d/LIT-3342.md), [LIT-3348](../../record/literature.d/LIT-3348.md), [THEORY-146](../../record/theory.d/THEORY-146.md), [THEORY-1808](../../record/theory.d/THEORY-1808.md), [THEORY-242](../../record/theory.d/THEORY-242.md); complements [CLAIM-1544](../../record/claims.d/CLAIM-1544.md), [CLAIM-1553](../../record/claims.d/CLAIM-1553.md), [CLAIM-1563](../../record/claims.d/CLAIM-1563.md)] (also: organizational-affect, distributed-agency)
 - [CLAIM-1371](../../record/claims.d/CLAIM-1371.md), Active (interpretive, thesis), 4 rest on it: A purpose can govern its own reconsideration [complements [CLAIM-1550](../../record/claims.d/CLAIM-1550.md), [CLAIM-1610](../../record/claims.d/CLAIM-1610.md)] (also: organizational-normativity, rightful-power)
 - [CLAIM-1544](../../record/claims.d/CLAIM-1544.md), Active (demonstrated, thesis), 3 rest on it: A count of reports cannot tell fewer problems from less reporting [grounds [LIT-1823](../../record/literature.d/LIT-1823.md); complements [CLAIM-1553](../../record/claims.d/CLAIM-1553.md), [CLAIM-1559](../../record/claims.d/CLAIM-1559.md), [CLAIM-466](../../record/claims.d/CLAIM-466.md)] (also: distributed-agency)
 - [CLAIM-1941](../../record/claims.d/CLAIM-1941.md), Active (interpretive, thesis), 3 rest on it: A healthy endorsement cycle rewards making failures legible, and a coerced one punishes it (also: rightful-power)
 - [CLAIM-1558](../../record/claims.d/CLAIM-1558.md), Active (interpretive, thesis), 2 rest on it: Displaced corrective burdens can deplete the capacity by which a whole corrects itself [complements [CLAIM-1561](../../record/claims.d/CLAIM-1561.md), [CLAIM-1944](../../record/claims.d/CLAIM-1944.md)] (also: dependence-and-domination)
+- [CLAIM-1561](../../record/claims.d/CLAIM-1561.md), Active (interpretive, thesis), 2 rest on it: Suppressing what members say can end in losing what they can know, which lifting the suppression does not restore [rests_on [CLAIM-1559](../../record/claims.d/CLAIM-1559.md); complements [CLAIM-1558](../../record/claims.d/CLAIM-1558.md), [CLAIM-1564](../../record/claims.d/CLAIM-1564.md)] (also: readiness, distributed-agency, will-organization)
 - [CLAIM-1944](../../record/claims.d/CLAIM-1944.md), Active (interpretive, thesis), 2 rest on it: A conferral regime selects for transparency or opacity by what exposing a failure does to the exposer's standing [rests_on [CLAIM-1941](../../record/claims.d/CLAIM-1941.md); complements [CLAIM-1558](../../record/claims.d/CLAIM-1558.md), [CLAIM-1634](../../record/claims.d/CLAIM-1634.md), [CLAIM-1948](../../record/claims.d/CLAIM-1948.md)] (also: rightful-power)
-- [CLAIM-1561](../../record/claims.d/CLAIM-1561.md), Active (interpretive, thesis), 1 rest on it: Suppressing what members say can end in losing what they can know, which lifting the suppression does not restore [rests_on [CLAIM-1559](../../record/claims.d/CLAIM-1559.md); complements [CLAIM-1558](../../record/claims.d/CLAIM-1558.md), [CLAIM-1564](../../record/claims.d/CLAIM-1564.md)] (also: readiness, distributed-agency, will-organization)
 - [CLAIM-1610](../../record/claims.d/CLAIM-1610.md), Active (interpretive, thesis), 1 rest on it: An agent can execute and question a constitution without authority to amend it [complements [CLAIM-1371](../../record/claims.d/CLAIM-1371.md)] (also: rightful-power)
 - [CLAIM-1634](../../record/claims.d/CLAIM-1634.md), Active (interpretive, thesis), 1 rest on it: Displaced corrective burdens lower reporting, so the count of reports improves while the arrangement's correction fails [rests_on [CLAIM-1544](../../record/claims.d/CLAIM-1544.md), [CLAIM-1558](../../record/claims.d/CLAIM-1558.md); complements [CLAIM-1571](../../record/claims.d/CLAIM-1571.md), [CLAIM-1944](../../record/claims.d/CLAIM-1944.md)] (also: gamed-evaluators, distributed-agency)
 - [CLAIM-466](../../record/claims.d/CLAIM-466.md), Active (demonstrated, thesis), 0 rest on it: Selection and self-scoring lock-in need two cures [complements [CLAIM-1544](../../record/claims.d/CLAIM-1544.md)] (also: distributed-agency)
@@ -173,6 +180,7 @@ lines.
 - [CLAIM-1651](../../record/claims.d/CLAIM-1651.md), Active (interpretive, thesis), 0 rest on it: Misalignment can be the uneven development of an organization's functions, none of them defective (also: governing-possibility, gamed-evaluators)
 - [CLAIM-1657](../../record/claims.d/CLAIM-1657.md), Active (demonstrated, thesis), 0 rest on it: Substitutive assistance makes weakening the governing capacity pay, without anyone intending it (also: dependence-and-domination, formal-apparatus)
 - [CLAIM-1948](../../record/claims.d/CLAIM-1948.md), Active (empirical, thesis), 0 rest on it: Protecting a reporter's identity can make an organization's operation more transparent [complements [CLAIM-1944](../../record/claims.d/CLAIM-1944.md)] (also: rightful-power)
+- [CLAIM-1979](../../record/claims.d/CLAIM-1979.md), Active (demonstrated, thesis), 0 rest on it: Correcting a present judgment does not require being able to reconstruct the corrected history (also: records-of-inquiry)
 - [CLAIM-1895](../../record/claims.d/CLAIM-1895.md), Proposed (interpretive, thesis), 2 rest on it: Incremental reform is viable only while the capability to reform is reproduced [answers [QUESTION-597](../../record/questions.d/QUESTION-597.md)] (also: readiness, dependence-and-domination)
 - [CLAIM-1728](../../record/claims.d/CLAIM-1728.md), Proposed (interpretive, thesis), 1 rest on it: Engineering a more effective will is not engineering a better one: acquired organization can raise a demand's efficacy while weakening the capacity to challenge it [rests_on [CLAIM-523](../../record/claims.d/CLAIM-523.md); complements [CLAIM-1774](../../record/claims.d/CLAIM-1774.md)] (also: will-organization)
 - [CLAIM-1736](../../record/claims.d/CLAIM-1736.md), Proposed (interpretive, thesis), 1 rest on it: Protecting an evaluation channel from revision does not preserve its corrective capacity, since repeated disclosure can deplete its validity without changing it [grounds [THEORY-2462](../../record/theory.d/THEORY-2462.md), [THEORY-2463](../../record/theory.d/THEORY-2463.md), [THEORY-2470](../../record/theory.d/THEORY-2470.md), [THEORY-318](../../record/theory.d/THEORY-318.md)] (also: gamed-evaluators)
@@ -201,6 +209,8 @@ lines.
 - [CLAIM-1936](../../record/claims.d/CLAIM-1936.md), Proposed (interpretive, thesis), 0 rest on it: Under an arrangement that erodes the capability to reform it, the parts of that capability exercised only at a transition are lost first [rests_on [CLAIM-1895](../../record/claims.d/CLAIM-1895.md); bears_on [QUESTION-597](../../record/questions.d/QUESTION-597.md)] (also: readiness, dependence-and-domination)
 - [CLAIM-1937](../../record/claims.d/CLAIM-1937.md), Proposed (interpretive, thesis), 0 rest on it: Under veto-only advertiser controls, a falling rate of creator blocks does not show fewer objectionable placements [rests_on [CLAIM-1544](../../record/claims.d/CLAIM-1544.md), [CLAIM-1634](../../record/claims.d/CLAIM-1634.md)] (also: rightful-power)
 - [CLAIM-1947](../../record/claims.d/CLAIM-1947.md), Proposed (interpretive, thesis), 0 rest on it: Independent epistemic institutions make correcting the powerful a path to standing that bypasses incumbent validation [rests_on [CLAIM-1944](../../record/claims.d/CLAIM-1944.md)] (also: rightful-power)
+- [CLAIM-1985](../../record/claims.d/CLAIM-1985.md), Proposed (interpretive, thesis), 0 rest on it: The resources that make a system correctable need not be held by the system [grounds [LIT-3894](../../record/literature.d/LIT-3894.md)] (also: distributed-agency)
+- [CLAIM-1986](../../record/claims.d/CLAIM-1986.md), Proposed (interpretive, thesis), 0 rest on it: Defending against known mechanisms of capture is not the capacity to detect unrecognized ones (also: rightful-power)
 
 ### QUESTION
 
@@ -215,7 +225,7 @@ lines.
 
 ### TERM
 
-- [TERM-064](../../record/terms.d/TERM-064.md), Active, 186 rest on it: legibility [draws_on [THEORY-1342](../../record/theory.d/THEORY-1342.md), [THEORY-836](../../record/theory.d/THEORY-836.md), [THEORY-840](../../record/theory.d/THEORY-840.md), [THEORY-842](../../record/theory.d/THEORY-842.md), [THEORY-846](../../record/theory.d/THEORY-846.md)] (also: distributed-agency, scholarly-publishing)
+- [TERM-064](../../record/terms.d/TERM-064.md), Active, 187 rest on it: legibility [draws_on [THEORY-1342](../../record/theory.d/THEORY-1342.md), [THEORY-836](../../record/theory.d/THEORY-836.md), [THEORY-840](../../record/theory.d/THEORY-840.md), [THEORY-842](../../record/theory.d/THEORY-842.md), [THEORY-846](../../record/theory.d/THEORY-846.md)] (also: distributed-agency, scholarly-publishing)
 - [TERM-206](../../record/terms.d/TERM-206.md), Proposed, 0 rest on it: contestable fluency (also: dependence-and-domination, will-organization)
 
 ### CASE
@@ -244,6 +254,7 @@ lines.
 - [LEAD-417](../../record/leads.d/LEAD-417.md), Open, 0 rest on it: Compare cases with different combinations of commercial, political and technological selection for non-additive erosion of independent capability [advances [CLAIM-1927](../../record/claims.d/CLAIM-1927.md)] (also: dependence-and-domination)
 - [LEAD-438](../../record/leads.d/LEAD-438.md), Open, 0 rest on it: Sort attempted gradual reforms by which capabilities were still present when they began [advances [CLAIM-1936](../../record/claims.d/CLAIM-1936.md), [QUESTION-597](../../record/questions.d/QUESTION-597.md)] (also: readiness)
 - [LEAD-439](../../record/leads.d/LEAD-439.md), Open, 0 rest on it: Compare the career consequences of accurate negative evaluation under transparency- and opacity-reinforcing regimes [advances [CLAIM-1941](../../record/claims.d/CLAIM-1941.md), [CLAIM-1944](../../record/claims.d/CLAIM-1944.md)] (also: rightful-power)
+- [LEAD-463](../../record/leads.d/LEAD-463.md), Open, 0 rest on it: Validate the eight candidate leading indicators of unhealthy institutional development against independently assessed outcomes (also: rightful-power)
 
 ## Existing accounts
 

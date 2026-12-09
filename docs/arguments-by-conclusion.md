@@ -4,7 +4,7 @@
 
 Each claim an argument concludes, its arguments beneath it, and beneath each argument the claims that undercut it. An argument's status is credence in its inference, not in its conclusion ([ADR-059](../record/decisions.d/ADR-059.md)), so a Rejected argument under an Active claim is one route that failed.
 
-**argued_for** · `(c:CLAIM)<-[:concludes]-(g:ARG)` · 334 matches
+**argued_for** · `(c:CLAIM)<-[:concludes]-(g:ARG)` · 337 matches
 
 **argued_for_undercut** · `(c:CLAIM)<-[:concludes]-(g:ARG)<-[:undercuts]-(u:CLAIM)` · 41 matches
 
@@ -153,6 +153,8 @@ Each claim an argument concludes, its arguments beneath it, and beneath each arg
     - [CLAIM-1957](../record/claims.d/CLAIM-1957.md) — The problems a cooperative solution creates are themselves cooperation problems *(Active, thesis)*
 - [CLAIM-1319](../record/claims.d/CLAIM-1319.md) — Invoking a relationship can change it *(Active, thesis)*
   - [ARG-246](../record/arguments.d/ARG-246.md) — Stored-work cost model → invoking changes relation *(Active, formal-application)*
+- [CLAIM-1334](../record/claims.d/CLAIM-1334.md) — A governing metric allocates two powers *(Active, thesis)*
+  - [ARG-316](../record/arguments.d/ARG-316.md) — The Mississippi per-diem prisons, as an instance, show one controller holding the power to pursue a metric and part of the power to define it *(Proposed, evidence)*
 - [CLAIM-1343](../record/claims.d/CLAIM-1343.md) — Reliance on restraint makes departures costly *(Active, thesis)*
   - [ARG-251](../record/arguments.d/ARG-251.md) — Chubby and two-term norm → reliance on restraint *(Proposed, analogy)*
 - [CLAIM-1352](../record/claims.d/CLAIM-1352.md) — Competence and valuation can sustain an interest *(Proposed, thesis)*
@@ -248,6 +250,9 @@ Each claim an argument concludes, its arguments beneath it, and beneath each arg
   - [ARG-045](../record/arguments.d/ARG-045.md) — Simondon → nucleation threshold is persistence *(Rejected, analogy)*
 - [CLAIM-186](../record/claims.d/CLAIM-186.md) — Drift tracks arrival rate over anchoring rate *(Active, thesis)*
   - [ARG-028](../record/arguments.d/ARG-028.md) — Anchoring measures → persistence and drift *(Proposed, evidence)*
+- [CLAIM-1869](../record/claims.d/CLAIM-1869.md) — Programmatic allocation alienates the conferral a creator's work generates *(Proposed, thesis)*
+  - [ARG-317](../record/arguments.d/ARG-317.md) — Per-diem private incarceration, by analogy with programmatic allocation, does not show alienated conferral *(Rejected, analogy)*
+  - [ARG-318](../record/arguments.d/ARG-318.md) — Journals influencing their own citation metrics, by analogy with programmatic allocation, show alienated conferral in coercive citation *(Proposed, analogy)*
 - [CLAIM-1915](../record/claims.d/CLAIM-1915.md) — Delegating regulatory work to an intermediary can leave it the surplus and the delegator without the capability to renegotiate *(Proposed, thesis)*
   - [ARG-287](../record/arguments.d/ARG-287.md) — Regulatory surplus capture, applied in reverse, does not show that a publisher delegating to an ad intermediary loses capability while the intermediary takes the surplus *(Rejected, analogy)*
 - [CLAIM-1961](../record/claims.d/CLAIM-1961.md) — Available, salient and practically effective possibilities need not coincide *(Proposed, thesis)*

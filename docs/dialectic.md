@@ -531,7 +531,7 @@ so an open objection is a counter still Proposed ([ADR-032](../record/decisions.
 ## From Reproducing non-legibility is a further wrong
 
 - [CLAIM-614](../record/claims.d/CLAIM-614.md) — Reproducing non-legibility is a further wrong *(thesis, Active)*
-  - [CLAIM-1184](../record/claims.d/CLAIM-1184.md) — Standing matters only through harm *(counter, Proposed)*
+  - [CLAIM-1184](../record/claims.d/CLAIM-1184.md) — Standing matters only through harm *(counter, Superseded)*
 
 ## From A second-order duty of answerability
 

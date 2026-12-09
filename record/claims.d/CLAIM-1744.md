@@ -47,7 +47,7 @@ summary: >-
   is the owner's call.
 ---
 <!-- inactive-ok-file: CLAIM-1790 — Proposed, Rejected or new; entries this filing cites as open -->
-<!-- inactive-ok-file: TERM-tmpkm87d TERM-tmpno1ex — Proposed terms the dated note of 2026-12-09 links this claim to -->
+<!-- inactive-ok-file: TERM-261 TERM-262 — Proposed terms the dated note of 2026-12-09 links this claim to -->
 
 # CLAIM-1744: A narrowly governed institutional purpose that acquires developmental foresight about others can come to govern the formative relationships through which they develop without becoming susceptible to the claims those transformations occasion
 
@@ -74,7 +74,7 @@ summary: >-
 ## Note of 2026-12-09: the exchange "Parasitic life strategies", A25 §VI
 
 A25 §VI (ChatGPT, 2026-12-08) sets this claim beside domestication
-([CASE-tmpimi7r](../cases.d/CASE-tmpimi7r.md)), giving its status rightly as Proposed: an institution
+([CASE-486](../cases.d/CASE-486.md)), giving its status rightly as Proposed: an institution
 equipped with AI "could become increasingly effective at shaping the
 conditions under which people learn, attend, evaluate and form intentions,
 without becoming correspondingly susceptible to their claims". Its table
@@ -84,11 +84,11 @@ with "Institutional purposes govern optimization", and disclaims the
 strong reading: "These are analogies between mechanisms of formative
 influence, not claims that AI systems literally domesticate humans or that
 such an outcome is inevitable." A's "more precise research question" is
-filed from the same exchange as [QUESTION-tmpsrpbf](../questions.d/QUESTION-tmpsrpbf.md).
+filed from the same exchange as [QUESTION-622](../questions.d/QUESTION-622.md).
 
 What the exchange adds: a case where the formative power this claim
 describes has run its course, across generations, so that the governed
-party's dispositions came to serve the governing purpose ([CASE-tmpimi7r](../cases.d/CASE-tmpimi7r.md)),
+party's dispositions came to serve the governing purpose ([CASE-486](../cases.d/CASE-486.md)),
 and A's placing of it in the manuscript on the organizational origins of
 misalignment: "That would make domestication highly relevant to The
 Organizational Origins of Misalignment", whose concern A25 §XV gives as
@@ -99,9 +99,9 @@ change is proposed and waits on the owner. The note is the assistant's
 (Claude, in this session), reporting A's (ChatGPT's) text.
 
 The institution in this claim holds delegated authority, so its case is in
-the scope of recursive misalignment ([TERM-tmpkm87d](../terms.d/TERM-tmpkm87d.md)), as the parasitism
+the scope of recursive misalignment ([TERM-261](../terms.d/TERM-261.md)), as the parasitism
 cases are not: A25 §XV's "effective optimization without corresponding
 answerability" is that term's lag, and the capacities this claim says the
 institution comes to shape are the fifth object of warrant conversion
-([TERM-tmpno1ex](../terms.d/TERM-tmpno1ex.md)), "the capacities of those it affects". No relation is
+([TERM-262](../terms.d/TERM-262.md)), "the capacities of those it affects". No relation is
 written; the link is noted for the owner.

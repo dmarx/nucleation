@@ -108,7 +108,7 @@ learner must balance deductive redundancy against the future value of
 retained information." A proposes the combination and does not build it.
 
 What it leaves open is this question's own difficulty: neither end handles
-a family that changes with what the inquiry finds. [QUESTION-tmp4emv9](QUESTION-tmp4emv9.md) asks
+a family that changes with what the inquiry finds. [QUESTION-611](QUESTION-611.md) asks
 the narrower part, what an inference-preserving memory must keep besides
 for its conclusions to stay revisable. The readings are A's (ChatGPT, at A2
 and A4 of the exchange "Paper Neighborhood Overview"); the placing of them

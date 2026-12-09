@@ -139,5 +139,5 @@ the record has not registered or read. A reading of Fredericksen et al.
 promote_when, which asks for an independent study confirming nervous tissue
 intact during manipulation. Proposed change, waiting on the owner: add
 Fredericksen et al. (2017) to `reported_in` once it is registered. The
-conscious-host thought experiment filed from the same turn, [CASE-tmpcn10w](CASE-tmpcn10w.md),
+conscious-host thought experiment filed from the same turn, [CASE-485](CASE-485.md),
 bears on the same question as this case.

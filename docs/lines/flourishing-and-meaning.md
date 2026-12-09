@@ -15,7 +15,7 @@ what makes a life go well for the one living it and what makes it meaningful —
 | scheme | in force | Proposed | retired | other | total |
 |---|---|---|---|---|---|
 | CLAIM | 11 | 15 | 0 | 0 | 26 |
-| QUESTION | 7 | 0 | 0 | 0 | 7 |
+| QUESTION | 8 | 0 | 0 | 0 | 8 |
 | TERM | 1 | 1 | 0 | 0 | 2 |
 | CASE | 0 | 3 | 0 | 0 | 3 |
 | ARG | 0 | 7 | 0 | 0 | 7 |
@@ -32,6 +32,7 @@ Most relied on first; the roots are usually at the top.
 - [QUESTION-451](../../record/questions.d/QUESTION-451.md) — Is need frustration, as self-determination theory measures it, a process distinct from low need satisfaction, or does the evidence for the distinction rest on item keying and correlations that a single dimension would also produce? *(Open)*: no answer offered, no claim bearing on it
 - [QUESTION-462](../../record/questions.d/QUESTION-462.md) — Can arrangements make gains in people's capabilities self-reinforcing, so that security, credible refusal, wider participation and more accountable institutions each raise the next and the dependency ratchet runs the other way, and if so past what threshold and on what continuing supply? *(Open)*: bearing on it: [CLAIM-600](../../record/claims.d/CLAIM-600.md), [CLAIM-677](../../record/claims.d/CLAIM-677.md)
 - [QUESTION-465](../../record/questions.d/QUESTION-465.md) — Can the standard that an arrangement, a technology among them, succeeds insofar as it widens people's substantive freedom to pursue worthwhile lives without domination be stated so that some outcome would count against it, and how are its parts weighed when capability, worth and non-domination conflict? *(Open)*: bearing on it: [CLAIM-674](../../record/claims.d/CLAIM-674.md), [CLAIM-676](../../record/claims.d/CLAIM-676.md), [CLAIM-680](../../record/claims.d/CLAIM-680.md), [CLAIM-681](../../record/claims.d/CLAIM-681.md), [CLAIM-683](../../record/claims.d/CLAIM-683.md)
+- [QUESTION-610](../../record/questions.d/QUESTION-610.md) — If an arrangement alters a party's constitution so that it no longer suffers under, or registers, conditions that frustrated it, has it removed the wrong of those conditions or only the party's capacity to register it? *(Open)*: bearing on it: [CLAIM-1656](../../record/claims.d/CLAIM-1656.md), [CLAIM-1728](../../record/claims.d/CLAIM-1728.md), [CLAIM-674](../../record/claims.d/CLAIM-674.md)
 
 ## Load-bearing members
 
@@ -60,8 +61,8 @@ through it.
 - [THEORY-1836](../../record/theory.d/THEORY-1836.md) — Meaning is loving worthy objects actively *(Active)* ← [CLAIM-674](../../record/claims.d/CLAIM-674.md), [CLAIM-680](../../record/claims.d/CLAIM-680.md), [CLAIM-683](../../record/claims.d/CLAIM-683.md), [CLAIM-689](../../record/claims.d/CLAIM-689.md), [TERM-120](../../record/terms.d/TERM-120.md), [ARG-106](../../record/arguments.d/ARG-106.md)
 - [THEORY-1853](../../record/theory.d/THEORY-1853.md) — False needs let administration contain change *(Active)* ← [CLAIM-674](../../record/claims.d/CLAIM-674.md), [CLAIM-677](../../record/claims.d/CLAIM-677.md), [ARG-102](../../record/arguments.d/ARG-102.md), [ARG-108](../../record/arguments.d/ARG-108.md)
 - [THEORY-1861](../../record/theory.d/THEORY-1861.md) — Tools replacing labour enslave their users *(Proposed)* ← [CLAIM-674](../../record/claims.d/CLAIM-674.md), [CLAIM-675](../../record/claims.d/CLAIM-675.md), [CLAIM-677](../../record/claims.d/CLAIM-677.md), [ARG-102](../../record/arguments.d/ARG-102.md)
+- [THEORY-025](../../record/theory.d/THEORY-025.md) — Neither utility nor resources track capabilities *(Active)* ← [CLAIM-352](../../record/claims.d/CLAIM-352.md), [CLAIM-674](../../record/claims.d/CLAIM-674.md), [QUESTION-610](../../record/questions.d/QUESTION-610.md)
 - [THEORY-1609](../../record/theory.d/THEORY-1609.md) — Low future-self similarity predicts impatience *(Active)* ← [QUESTION-299](../../record/questions.d/QUESTION-299.md), [QUESTION-301](../../record/questions.d/QUESTION-301.md), [CASE-323](../../record/cases.d/CASE-323.md)
-- [THEORY-025](../../record/theory.d/THEORY-025.md) — Neither utility nor resources track capabilities *(Active)* ← [CLAIM-352](../../record/claims.d/CLAIM-352.md), [CLAIM-674](../../record/claims.d/CLAIM-674.md)
 - [THEORY-052](../../record/theory.d/THEORY-052.md) — Need frustration is transdiagnostic *(Proposed)* ← [CLAIM-1382](../../record/claims.d/CLAIM-1382.md), [CLAIM-1401](../../record/claims.d/CLAIM-1401.md)
 - [THEORY-863](../../record/theory.d/THEORY-863.md) — Increasing returns lock in a random winner *(Active)* ← [CLAIM-677](../../record/claims.d/CLAIM-677.md), [ARG-104](../../record/arguments.d/ARG-104.md)
 - [THEORY-1574](../../record/theory.d/THEORY-1574.md) — Existential risk reduction is a global priority *(Active)* ← [CLAIM-491](../../record/claims.d/CLAIM-491.md), [QUESTION-299](../../record/questions.d/QUESTION-299.md)
@@ -200,7 +201,8 @@ to or bears on, and of each question it refines. A line so implied is never
 a black-sheep drop.
 
 - Entries the rule puts on this line that do not carry it: 0.
-- Members missing a line the rule implies: 0.
+- Members missing a line the rule implies: 1:
+  - [CLAIM-674](../../record/claims.d/CLAIM-674.md) lacks dependence-and-domination
 
 ## Possible black sheep
 
@@ -228,7 +230,7 @@ lines.
 - [CLAIM-1432](../../record/claims.d/CLAIM-1432.md), Active (interpretive, thesis), 1 rest on it: Axiological and constitutional frontiers move apart [complements [CLAIM-1356](../../record/claims.d/CLAIM-1356.md)] (also: learned-structure, governing-possibility)
 - [CLAIM-492](../../record/claims.d/CLAIM-492.md), Active (interpretive, counter), 0 rest on it: Self-interest by definition rules nothing out [bears_on [QUESTION-300](../../record/questions.d/QUESTION-300.md); objects_to [CLAIM-491](../../record/claims.d/CLAIM-491.md)] (also: distributed-agency)
 - [CLAIM-600](../../record/claims.d/CLAIM-600.md), Active (interpretive, thesis, [ADR-085](../../record/decisions.d/ADR-085.md)), 0 rest on it: Safe withdrawal needs a self-sustaining process [grounds [THEORY-1461](../../record/theory.d/THEORY-1461.md), [THEORY-1465](../../record/theory.d/THEORY-1465.md), [THEORY-1492](../../record/theory.d/THEORY-1492.md); bears_on [QUESTION-462](../../record/questions.d/QUESTION-462.md); complements [CLAIM-1352](../../record/claims.d/CLAIM-1352.md)] (also: transient-support)
-- [CLAIM-674](../../record/claims.d/CLAIM-674.md), Active (interpretive, thesis, [ADR-085](../../record/decisions.d/ADR-085.md)), 0 rest on it: Satisfied preferences do not show better lives [grounds [THEORY-1836](../../record/theory.d/THEORY-1836.md); bears_on [QUESTION-369](../../record/questions.d/QUESTION-369.md), [QUESTION-465](../../record/questions.d/QUESTION-465.md); complements [CLAIM-1356](../../record/claims.d/CLAIM-1356.md), [CLAIM-1382](../../record/claims.d/CLAIM-1382.md), [CLAIM-677](../../record/claims.d/CLAIM-677.md)] (also: distributed-agency)
+- [CLAIM-674](../../record/claims.d/CLAIM-674.md), Active (interpretive, thesis, [ADR-085](../../record/decisions.d/ADR-085.md)), 0 rest on it: Satisfied preferences do not show better lives [grounds [THEORY-1836](../../record/theory.d/THEORY-1836.md); bears_on [QUESTION-369](../../record/questions.d/QUESTION-369.md), [QUESTION-465](../../record/questions.d/QUESTION-465.md), [QUESTION-610](../../record/questions.d/QUESTION-610.md); complements [CLAIM-1356](../../record/claims.d/CLAIM-1356.md), [CLAIM-1382](../../record/claims.d/CLAIM-1382.md), [CLAIM-677](../../record/claims.d/CLAIM-677.md)] (also: distributed-agency)
 - [CLAIM-677](../../record/claims.d/CLAIM-677.md), Active (interpretive, thesis, [ADR-085](../../record/decisions.d/ADR-085.md)), 0 rest on it: Technology can become compulsory without a rule [grounds [THEORY-863](../../record/theory.d/THEORY-863.md); bears_on [QUESTION-462](../../record/questions.d/QUESTION-462.md); complements [CLAIM-1691](../../record/claims.d/CLAIM-1691.md), [CLAIM-674](../../record/claims.d/CLAIM-674.md)] (also: distributed-agency)
 - [CLAIM-1691](../../record/claims.d/CLAIM-1691.md), Active (interpretive, thesis), 0 rest on it: A relationship can become more valuable as it becomes less compulsory [uses [TERM-220](../../record/terms.d/TERM-220.md); complements [CLAIM-677](../../record/claims.d/CLAIM-677.md)] (also: dependence-and-domination)
 - [CLAIM-1382](../../record/claims.d/CLAIM-1382.md), Proposed (interpretive, thesis), 15 rest on it: A sycophantic chatbot can counterfeit all three basic needs [grounds [THEORY-052](../../record/theory.d/THEORY-052.md), [THEORY-1319](../../record/theory.d/THEORY-1319.md); bears_on [QUESTION-369](../../record/questions.d/QUESTION-369.md); complements [CLAIM-674](../../record/claims.d/CLAIM-674.md)] (also: distributed-agency, pragmatic-transport, gamed-evaluators)
@@ -256,6 +258,7 @@ lines.
 - [QUESTION-451](../../record/questions.d/QUESTION-451.md), Open, 0 rest on it: Is need frustration, as self-determination theory measures it, a process distinct from low need satisfaction, or does the evidence for the distinction rest on item keying and correlations that a single dimension would also produce? (also: distributed-agency)
 - [QUESTION-462](../../record/questions.d/QUESTION-462.md), Open, 0 rest on it: Can arrangements make gains in people's capabilities self-reinforcing, so that security, credible refusal, wider participation and more accountable institutions each raise the next and the dependency ratchet runs the other way, and if so past what threshold and on what continuing supply? (also: transient-support)
 - [QUESTION-465](../../record/questions.d/QUESTION-465.md), Open, 0 rest on it: Can the standard that an arrangement, a technology among them, succeeds insofar as it widens people's substantive freedom to pursue worthwhile lives without domination be stated so that some outcome would count against it, and how are its parts weighed when capability, worth and non-domination conflict?
+- [QUESTION-610](../../record/questions.d/QUESTION-610.md), Open, 0 rest on it: If an arrangement alters a party's constitution so that it no longer suffers under, or registers, conditions that frustrated it, has it removed the wrong of those conditions or only the party's capacity to register it? (also: dependence-and-domination)
 
 ### TERM
 

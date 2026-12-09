@@ -2,7 +2,7 @@
 
 # Lines of argument
 
-83 lines, walked from `rests_on:` and `argued_from` (`(c:CLAIM)<-[:concludes]-(g:ARG)-[:rests_on]->(p:CLAIM) WHERE NOT (g {status: 'Rejected'})`) on CLAIM documents. Each step explains itself; this page is the order they came in.
+86 lines, walked from `rests_on:` and `argued_from` (`(c:CLAIM)<-[:concludes]-(g:ARG)-[:rests_on]->(p:CLAIM) WHERE NOT (g {status: 'Rejected'})`) on CLAIM documents. Each step explains itself; this page is the order they came in.
 
 Grouped by `line`, which every line holds in common — a line about two things is listed under both.
 
@@ -15,6 +15,11 @@ Grouped by `line`, which every line holds in common — a line about two things 
   - [CLAIM-104](../record/claims.d/CLAIM-104.md) — Authenticity grounds normativity downward only *(Deferred)*
 
 ## dependence-and-domination
+
+### From Morality is not cooperation
+
+- [CLAIM-1316](../record/claims.d/CLAIM-1316.md) — Morality is not cooperation *(Active)*
+  - [CLAIM-1976](../record/claims.d/CLAIM-1976.md) — A relationship can transform the parties whose interests supply its evaluation *(Proposed)*
 
 ### From An inherited arrangement can carry epistemic, justificatory and governing debt, which vary apart
 
@@ -128,6 +133,11 @@ Grouped by `line`, which every line holds in common — a line about two things 
 
 - [CLAIM-1333](../record/claims.d/CLAIM-1333.md) — Circulation amplifies realization if gains win *(Active)*
   - [CLAIM-1305](../record/claims.d/CLAIM-1305.md) — Coupling alone cannot outlast representation *(Active)*
+
+### From A condensation is correction-safe only if no correction separates what it merges
+
+- [CLAIM-1427](../record/claims.d/CLAIM-1427.md) — A condensation is correction-safe only if no correction separates what it merges *(Active)*
+  - [CLAIM-1978](../record/claims.d/CLAIM-1978.md) — Exact threshold inference under at most r named deletions needs the r+1 largest observations and no fewer: n+1 states with insertions alone, all 2^n with deletion unbounded *(Proposed)*
 
 ### From Adjoint kernel is the conjugate transpose
 
@@ -296,6 +306,11 @@ Grouped by `line`, which every line holds in common — a line about two things 
 
 - [CLAIM-1255](../record/claims.d/CLAIM-1255.md) — Specification fidelity can coexist with drift *(Active)*
   - [CLAIM-1315](../record/claims.d/CLAIM-1315.md) — Originalism errs in assuming exhaustiveness *(Proposed)*
+
+### From Morality is not cooperation
+
+- [CLAIM-1316](../record/claims.d/CLAIM-1316.md) — Morality is not cooperation *(Active)*
+  - [CLAIM-1976](../record/claims.d/CLAIM-1976.md) — A relationship can transform the parties whose interests supply its evaluation *(Proposed)*
 
 ### From Overloaded peer review, LLM-written code under review and attention-driven journalism are one curatorial problem
 
@@ -491,6 +506,11 @@ Grouped by `line`, which every line holds in common — a line about two things 
 - [CLAIM-1344](../record/claims.d/CLAIM-1344.md) — A journal can be a feed over editors *(Proposed)*
   - [CLAIM-1346](../record/claims.d/CLAIM-1346.md) — Hosting supplies only access *(Proposed)*
 
+### From A condensation is correction-safe only if no correction separates what it merges
+
+- [CLAIM-1427](../record/claims.d/CLAIM-1427.md) — A condensation is correction-safe only if no correction separates what it merges *(Active)*
+  - [CLAIM-1978](../record/claims.d/CLAIM-1978.md) — Exact threshold inference under at most r named deletions needs the r+1 largest observations and no fewer: n+1 states with insertions alone, all 2^n with deletion unbounded *(Proposed)*
+
 ### From Integration is assembly, not co-location
 
 - [CLAIM-1582](../record/claims.d/CLAIM-1582.md) — Integration is assembly, not co-location *(Active)*
@@ -503,6 +523,11 @@ Grouped by `line`, which every line holds in common — a line about two things 
 - [CLAIM-300](../record/claims.d/CLAIM-300.md) — Sufficiency voids history until it lapses *(Active)*
 
 ## rightful-power
+
+### From Emergency regimes are cheaper to enter than leave
+
+- [CLAIM-1211](../record/claims.d/CLAIM-1211.md) — Emergency regimes are cheaper to enter than leave *(Active)*
+  - [CLAIM-1975](../record/claims.d/CLAIM-1975.md) — Preventing, detecting and reversing capture are distinct problems *(Proposed)*
 
 ### From Specification fidelity can coexist with drift
 
@@ -651,6 +676,7 @@ Grouped by `line`, which every line holds in common — a line about two things 
       - [CLAIM-1873](../record/claims.d/CLAIM-1873.md) — Curators can pool evaluative knowledge without pooling the authority to act on it *(Proposed)*
       - [CLAIM-403](../record/claims.d/CLAIM-403.md) — Five separable stages of epistemic inclusion *(Active)*
         - [CLAIM-1155](../record/claims.d/CLAIM-1155.md) — Suppressing standing wrongs beyond the harm *(Active)* — also rests on CLAIM-348, CLAIM-523; also argued from CLAIM-348, CLAIM-523, CLAIM-723
+          - [CLAIM-1981](../record/claims.d/CLAIM-1981.md) — Standing to contest a harm is not only a means against the harm *(Active)* — also rests on CLAIM-723
         - [CLAIM-1605](../record/claims.d/CLAIM-1605.md) — An inadequate representational grammar can obstruct the effective realization of standing *(Active)* — also rests on CLAIM-523, CLAIM-535
           - [CLAIM-1654](../record/claims.d/CLAIM-1654.md) — A model of the user is not a memory governed with the user *(Active)*
             - [CLAIM-1649](../record/claims.d/CLAIM-1649.md) — Personal LLM alignment is not preference prediction *(Active)* — also rests on CLAIM-1597
@@ -661,6 +687,8 @@ Grouped by `line`, which every line holds in common — a line about two things 
           - [CLAIM-1496](../record/claims.d/CLAIM-1496.md) — An addictive regime's maintenance can be distributed across person, feed and institution *(Proposed)* — also rests on CLAIM-1398, CLAIM-1512
             - [CLAIM-1499](../record/claims.d/CLAIM-1499.md) — Relapse can be a dormant regime reinstated by re-encountering an external memory *(Proposed)* — also rests on CLAIM-287, CLAIM-421
           - [CLAIM-1692](../record/claims.d/CLAIM-1692.md) — A provider can grow more valuable by utilization as its relation grows less empowering *(Active)*
+          - [CLAIM-1974](../record/claims.d/CLAIM-1974.md) — Recursive misalignment can befall any authority warranted by a contribution, not only protective regimes *(Proposed)* — also rests on CLAIM-1355, CLAIM-1443, CLAIM-1943
+          - [CLAIM-1987](../record/claims.d/CLAIM-1987.md) — Incarceration can weaken the capacity to contest incarceration *(Proposed)*
           - [CLAIM-624](../record/claims.d/CLAIM-624.md) — A second-order duty of answerability *(Active)* — through [ARG-064](../record/arguments.d/ARG-064.md) — also rests on CLAIM-348, CLAIM-462, CLAIM-523, CLAIM-614; also argued from CLAIM-520, CLAIM-523, CLAIM-535, CLAIM-727
             - [CLAIM-1628](../record/claims.d/CLAIM-1628.md) — The capacities support must preserve are the governing ones *(Active)* — also rests on CLAIM-673, CLAIM-676
             - [CLAIM-1674](../record/claims.d/CLAIM-1674.md) — Answerability can enable conduct as well as correct violations *(Active)*
@@ -1021,6 +1049,7 @@ Grouped by `line`, which every line holds in common — a line about two things 
     - [CLAIM-543](../record/claims.d/CLAIM-543.md) — Hierarchy is not what sets personas apart *(Active)* — also rests on CLAIM-135, CLAIM-414
 - [CLAIM-1350](../record/claims.d/CLAIM-1350.md) — An unconstituted purpose is not an inaccessible one *(Active)*
 - [CLAIM-1352](../record/claims.d/CLAIM-1352.md) — Competence and valuation can sustain an interest *(Proposed)*
+- [CLAIM-1355](../record/claims.d/CLAIM-1355.md) — Governance can improve and still fall behind what it governs *(Active)*
 - [CLAIM-1356](../record/claims.d/CLAIM-1356.md) — Closing a possibility can foreclose a valuing *(Active)*
 - [CLAIM-1357](../record/claims.d/CLAIM-1357.md) — Aligning each component does not align what they compose *(Active)*
   - [CLAIM-1606](../record/claims.d/CLAIM-1606.md) — Alignment names six questions, and the first three do not settle the rest *(Active)*
@@ -1134,6 +1163,7 @@ Grouped by `line`, which every line holds in common — a line about two things 
 - [CLAIM-1559](../record/claims.d/CLAIM-1559.md) — Affective consequences of speaking can change what a whole knows with no member changing a belief *(Active)*
   - [CLAIM-1556](../record/claims.d/CLAIM-1556.md) — An interpretation's evidential, motivational, governance and reproductive fitness can diverge *(Proposed)*
   - [CLAIM-1561](../record/claims.d/CLAIM-1561.md) — Suppressing what members say can end in losing what they can know, which lifting the suppression does not restore *(Active)*
+    - [CLAIM-1988](../record/claims.d/CLAIM-1988.md) — Capture is cheaper to prevent than to reverse where its regimes are bistable *(Proposed)* — also rests on CLAIM-948
   - [CLAIM-1564](../record/claims.d/CLAIM-1564.md) — Affective governance can transform its members' concerns, not only select among them *(Proposed)*
   - [CLAIM-1568](../record/claims.d/CLAIM-1568.md) — An organization's epistemic pathology can be the collapse of distinct selection criteria into compatibility with its governance *(Proposed)*
 - [CLAIM-1577](../record/claims.d/CLAIM-1577.md) — Intelligence outruns predictions of its own inquiry *(Proposed)*
@@ -1675,6 +1705,7 @@ Grouped by `line`, which every line holds in common — a line about two things 
     - [CLAIM-1021](../record/claims.d/CLAIM-1021.md) — Party resources act beyond first order *(Active)*
     - [CLAIM-1202](../record/claims.d/CLAIM-1202.md) — Weak return channels prevent evaluator capture *(Active)*
       - [CLAIM-1024](../record/claims.d/CLAIM-1024.md) — Self-correction depends on coupling *(Proposed)* — also rests on CLAIM-1029, CLAIM-1183, CLAIM-1194, CLAIM-342
+- [CLAIM-948](../record/claims.d/CLAIM-948.md) — Two-specialist model is stubborn-source averaging *(Active)*
 
 ### From Approximate intertwiners carry commutators
 

@@ -99,5 +99,5 @@ Moran and Zhang (FOCS 2017, "Active Classification with Comparison
 Queries", arXiv 1704.03564), is not registered. The wording is A's (ChatGPT, at A8).
 
 None of this meets the answer condition: no distribution, cost model or
-target is fixed, and neither special case is recovered. [LEAD-tmpg314i](../leads.d/LEAD-tmpg314i.md) is
+target is fixed, and neither special case is recovered. [LEAD-466](../leads.d/LEAD-466.md) is
 the work. The question stays Open.

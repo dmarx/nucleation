@@ -8,7 +8,7 @@ most pressing first: by `priority`, lower first and 50 when unset, then by
 (`agent`) or it needs a person (`human`); blank is not yet judged. Generated from the leads' frontmatter ([ADR-172](../../record/decisions.d/ADR-172.md)). Edit the
 leads, not this page.*
 
-121 Open leads.
+124 Open leads.
 
 | priority | urgency | stage | delegation | lead | advances |
 |---|---|---|---|---|---|
@@ -133,3 +133,6 @@ leads, not this page.*
 | 50 |  | specified | agent | [LEAD-441](../../record/leads.d/LEAD-441.md): Simulate Ott–Grebogi–Yorke control on the Hénon map, holding an unstable orbit with small timed perturbations and losing it when control stops | [CLAIM-541](../../record/claims.d/CLAIM-541.md) |
 | 50 |  | specified | agent | [LEAD-444](../../record/leads.d/LEAD-444.md): Compute the lazy-regime Gauss–Newton spectrum of wide ReLU networks on the sphere and test whether thresholds are stable only at gaps between harmonic blocks | [THEORY-084](../../record/theory.d/THEORY-084.md) |
 | 50 |  | idea | agent | [LEAD-445](../../record/leads.d/LEAD-445.md): Find a result that holds of reciprocal specification–realization processes and fails of coupled processes under budgets in general | [CLAIM-1520](../../record/claims.d/CLAIM-1520.md) |
+| 50 |  | idea | agent | [LEAD-465](../../record/leads.d/LEAD-465.md): Model a public-interest third party in the two-institution evaluator model, as tripartism proposes | [QUESTION-623](../../record/questions.d/QUESTION-623.md), [CLAIM-1202](../../record/claims.d/CLAIM-1202.md), [CLAIM-404](../../record/claims.d/CLAIM-404.md) |
+| 50 |  | idea | agent | [LEAD-466](../../record/leads.d/LEAD-466.md): Define the cost of recovering a distinction as an upward-closed region of resource budgets, and show that it recovers the rule-class and the computational case | [QUESTION-110](../../record/questions.d/QUESTION-110.md), [CLAIM-585](../../record/claims.d/CLAIM-585.md) |
+| 50 |  | idea | agent | [LEAD-468](../../record/leads.d/LEAD-468.md): Characterize the memory a correction-safe condensation needs as a function of its declared correction family and correction budget, beyond the threshold class | [QUESTION-105](../../record/questions.d/QUESTION-105.md), [CLAIM-1427](../../record/claims.d/CLAIM-1427.md), [CLAIM-1978](../../record/claims.d/CLAIM-1978.md) |

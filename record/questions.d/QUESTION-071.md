@@ -421,7 +421,7 @@ for this question's second part:
 and: "The problem is not necessarily that an animal's desires are false
 or inauthentic. It is that the conditions governing what it can become may
 be determined by another party." The history that would tell such a will
-apart is here heritable as well as developmental ([CASE-tmpimi7r](../cases.d/CASE-tmpimi7r.md)), so a
+apart is here heritable as well as developmental ([CASE-486](../cases.d/CASE-486.md)), so a
 record of the individual's own past would not contain it. That sharpens
 the second part: the history that matters can predate the agent. A cites
 [CLAIM-1356](../claims.d/CLAIM-1356.md) for it. No change proposed. The note is the assistant's

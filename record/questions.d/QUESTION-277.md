@@ -440,7 +440,7 @@ co-reproduction as its plainest separating case; and [CLAIM-474](../claims.d/CLA
 order (no achievement implies the next) put biologically. A gives no
 reading for it; the five-outcome list is asserted, one case per outcome
 not supplied. The domestication case filed from the same exchange
-([CASE-tmpimi7r](../cases.d/CASE-tmpimi7r.md)) is a sixth configuration: a dependence across generations
+([CASE-486](../cases.d/CASE-486.md)) is a sixth configuration: a dependence across generations
 whose reproduction one partner controls, without a shared individual. No
 change proposed. The note is the assistant's (Claude, in this session),
 reporting A's (ChatGPT's) text.

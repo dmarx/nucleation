@@ -14,13 +14,13 @@ what makes power over others' capabilities rightful and keeps it so — when a c
 
 | scheme | in force | Proposed | retired | other | total |
 |---|---|---|---|---|---|
-| CLAIM | 79 | 67 | 0 | 0 | 146 |
-| QUESTION | 20 | 0 | 0 | 2 | 22 |
+| CLAIM | 79 | 74 | 0 | 0 | 153 |
+| QUESTION | 22 | 0 | 0 | 2 | 24 |
 | TERM | 11 | 12 | 0 | 0 | 23 |
-| CASE | 11 | 8 | 0 | 0 | 19 |
-| ARG | 1 | 7 | 2 | 0 | 10 |
+| CASE | 11 | 10 | 0 | 0 | 21 |
+| ARG | 1 | 7 | 3 | 0 | 11 |
 | DISTINCTION | 3 | 1 | 0 | 0 | 4 |
-| LEAD | 23 | 0 | 0 | 1 | 24 |
+| LEAD | 28 | 0 | 0 | 1 | 29 |
 
 ## Open questions
 
@@ -46,26 +46,28 @@ Most relied on first; the roots are usually at the top.
 - [QUESTION-594](../../record/questions.d/QUESTION-594.md) — Who has rightful authority to allocate influence that emerges from a relationship to which several parties contributed? *(Open)*: no answer offered, no claim bearing on it
 - [QUESTION-595](../../record/questions.d/QUESTION-595.md) — When does shared evaluation become coordinated exclusion? *(Open)*: bearing on it: [CLAIM-1942](../../record/claims.d/CLAIM-1942.md)
 - [QUESTION-596](../../record/questions.d/QUESTION-596.md) — When does delegation increase rather than reduce distributed intelligence? *(Open)*: bearing on it: [CLAIM-1892](../../record/claims.d/CLAIM-1892.md)
+- [QUESTION-621](../../record/questions.d/QUESTION-621.md) — Do institutions with comparable immediate performance follow different long-term alignment trajectories depending on how their delegated authority feeds back into their evaluation? *(Open)*: bearing on it: [CLAIM-1974](../../record/claims.d/CLAIM-1974.md)
+- [QUESTION-623](../../record/questions.d/QUESTION-623.md) — How do institutions pass between healthy and unhealthy regimes, and how can the emergence of the mechanisms that drive the passage be mitigated preventively or defensively? *(Open)*: bearing on it: [CLAIM-1975](../../record/claims.d/CLAIM-1975.md), [CLAIM-1986](../../record/claims.d/CLAIM-1986.md), [CLAIM-1988](../../record/claims.d/CLAIM-1988.md), [CLAIM-1990](../../record/claims.d/CLAIM-1990.md)
 
 ## Load-bearing members
 
 Members on which three or more entries rest, counted through the chain as
 luria's pending report counts.
 
-- [TERM-181](../../record/terms.d/TERM-181.md) — optimization jurisdiction *(Active)*: 31 rest on it
-- [TERM-214](../../record/terms.d/TERM-214.md) — effective reach *(Active)*: 19 rest on it
-- [CLAIM-1702](../../record/claims.d/CLAIM-1702.md) — Authorization bears on what a process can harm only through the reach it governs *(Active)*: 17 rest on it, interpretive
-- [CLAIM-1400](../../record/claims.d/CLAIM-1400.md) — Effective reach, not the objective, sets what an optimizer can harm *(Active)*: 16 rest on it, interpretive
+- [TERM-181](../../record/terms.d/TERM-181.md) — optimization jurisdiction *(Active)*: 32 rest on it
+- [TERM-214](../../record/terms.d/TERM-214.md) — effective reach *(Active)*: 20 rest on it
+- [CLAIM-1702](../../record/claims.d/CLAIM-1702.md) — Authorization bears on what a process can harm only through the reach it governs *(Active)*: 18 rest on it, interpretive
+- [CLAIM-1400](../../record/claims.d/CLAIM-1400.md) — Effective reach, not the objective, sets what an optimizer can harm *(Active)*: 17 rest on it, interpretive
 - [CLAIM-727](../../record/claims.d/CLAIM-727.md) — Authority over decision is not over challenge *(Active)*: 14 rest on it, interpretive
 - [CLAIM-725](../../record/claims.d/CLAIM-725.md) — Satisfaction conditions do not carry warrant *(Active)*: 13 rest on it, interpretive
 - [CLAIM-703](../../record/claims.d/CLAIM-703.md) — Manipulation can create a genuine obligation *(Active)*: 10 rest on it, interpretive
 - [CLAIM-1398](../../record/claims.d/CLAIM-1398.md) — Paperclip maximizing is already here, in which objectives may steer behaviour *(Proposed)*: 10 rest on it, interpretive
 - [TERM-129](../../record/terms.d/TERM-129.md) — capability *(Active)*: 8 rest on it
+- [TERM-260](../../record/terms.d/TERM-260.md) — endorsement cycle *(Active)*: 7 rest on it
 - [CLAIM-1681](../../record/claims.d/CLAIM-1681.md) — A duty to a common beneficiary can ground a duty to a co-provider *(Active)*: 6 rest on it, interpretive
-- [TERM-260](../../record/terms.d/TERM-260.md) — endorsement cycle *(Active)*: 6 rest on it
+- [TERM-180](../../record/terms.d/TERM-180.md) — constitutional capability *(Active)*: 6 rest on it
 - [CASE-336](../../record/cases.d/CASE-336.md) — Courier platform matched constructions *(Active)*: 6 rest on it
 - [CLAIM-1894](../../record/claims.d/CLAIM-1894.md) — Display advertising ignores the creator's standing over which advertisers they platform *(Proposed)*: 5 rest on it, interpretive
-- [TERM-180](../../record/terms.d/TERM-180.md) — constitutional capability *(Active)*: 5 rest on it
 - [CLAIM-1220](../../record/claims.d/CLAIM-1220.md) — Unity of activity is not unity of authority *(Active)*: 4 rest on it, interpretive
 - [CLAIM-1252](../../record/claims.d/CLAIM-1252.md) — Standing constrains what an agent may optimize *(Active)*: 4 rest on it, interpretive
 - [CLAIM-1357](../../record/claims.d/CLAIM-1357.md) — Aligning each component does not align what they compose *(Active)*: 4 rest on it, interpretive
@@ -80,6 +82,7 @@ luria's pending report counts.
 - [CLAIM-1359](../../record/claims.d/CLAIM-1359.md) — Selection alone can make organizations converge on power *(Proposed)*: 3 rest on it, interpretive
 - [CLAIM-1605](../../record/claims.d/CLAIM-1605.md) — An inadequate representational grammar can obstruct the effective realization of standing *(Active)*: 3 rest on it, interpretive
 - [CLAIM-1941](../../record/claims.d/CLAIM-1941.md) — A healthy endorsement cycle rewards making failures legible, and a coerced one punishes it *(Active)*: 3 rest on it, interpretive
+- [CLAIM-1943](../../record/claims.d/CLAIM-1943.md) — An endorsement cycle is healthy when its authority stays answerable to the processes it derives from, which its topology cannot show *(Active)*: 3 rest on it, interpretive
 
 Promotion candidates (Proposed, 5 or more rest on it): [CLAIM-1398](../../record/claims.d/CLAIM-1398.md), [CLAIM-1894](../../record/claims.d/CLAIM-1894.md).
 
@@ -210,17 +213,16 @@ a black-sheep drop.
 Signals for reading, not verdicts. Relations are counted both ways; links
 to the readings count as inside. Members [ADR-085](../../record/decisions.d/ADR-085.md) keeps on the line are not listed.
 
-- [CLAIM-1867](../../record/claims.d/CLAIM-1867.md): 1 relation(s) inside, 8 outside; also on dependence-and-domination: Authoritarian susceptibility can rise without a change in democratic commitments
 - [CLAIM-1660](../../record/claims.d/CLAIM-1660.md): 1 relation(s) inside, 6 outside; also on organizational-normativity, distributed-agency: Joint realizability of demands that include rights over choices is a question about policies, not histories
 - [CLAIM-1919](../../record/claims.d/CLAIM-1919.md): 1 relation(s) inside, 6 outside; also on dependence-and-domination: Producing a candidate contribution confers no entitlement to the receiver's capacity to evaluate it
 - [CLAIM-1926](../../record/claims.d/CLAIM-1926.md): 0 relation(s) inside, 6 outside; also on will-organization: Influence can reach the expression, the organization or the development of a population's will
 - [DISTINCTION-012](../../record/distinctions.d/DISTINCTION-012.md): 1 relation(s) inside, 6 outside; also on dependence-and-domination: Moral, relational and operational standing differ in what grounds them
 - [CLAIM-1654](../../record/claims.d/CLAIM-1654.md): 1 relation(s) inside, 5 outside; also on record-as-apparatus: A model of the user is not a memory governed with the user
 - [CLAIM-1658](../../record/claims.d/CLAIM-1658.md): 1 relation(s) inside, 5 outside; also on dependence-and-domination: A service that supplies the means of its own evaluation
+- [CLAIM-1744](../../record/claims.d/CLAIM-1744.md): 1 relation(s) inside, 5 outside; also on dependence-and-domination: A narrowly governed institutional purpose that acquires developmental foresight about others can come to govern the formative relationships through which they develop without becoming susceptible to the claims those transformations occasion
 - [CLAIM-1880](../../record/claims.d/CLAIM-1880.md): 1 relation(s) inside, 5 outside; also on dependence-and-domination: Collective autonomy requires reproducing the capabilities through which agents govern their interdependence, and productive arrangements can erode them
 - [TERM-210](../../record/terms.d/TERM-210.md): 1 relation(s) inside, 5 outside; also on dependence-and-domination: relational normative standing
 - [DISTINCTION-014](../../record/distinctions.d/DISTINCTION-014.md): 1 relation(s) inside, 5 outside; also on organizational-normativity: How a norm arose, whether it binds and whether it is effective are three questions
-- [CLAIM-1744](../../record/claims.d/CLAIM-1744.md): 1 relation(s) inside, 4 outside; also on dependence-and-domination: A narrowly governed institutional purpose that acquires developmental foresight about others can come to govern the formative relationships through which they develop without becoming susceptible to the claims those transformations occasion
 - [CLAIM-1900](../../record/claims.d/CLAIM-1900.md): 1 relation(s) inside, 4 outside; also on dependence-and-domination: A reform introduced without its complements can raise legibility without raising autonomy
 - [CLAIM-1906](../../record/claims.d/CLAIM-1906.md): 1 relation(s) inside, 4 outside; also on distributed-agency, self-correction: Inquiry, civic coordination and contestation institutions realize legibility, efficacy and correctability
 - [CLAIM-1934](../../record/claims.d/CLAIM-1934.md): 0 relation(s) inside, 4 outside; also on dependence-and-domination: Eliminating disagreement is not evidence of alignment
@@ -231,6 +233,7 @@ to the readings count as inside. Members [ADR-085](../../record/decisions.d/ADR-
 - [TERM-130](../../record/terms.d/TERM-130.md): 1 relation(s) inside, 2 outside; also on dependence-and-domination: protected contestability
 - [TERM-253](../../record/terms.d/TERM-253.md): 1 relation(s) inside, 2 outside; also on distributed-agency: Associational autonomy
 - [LEAD-411](../../record/leads.d/LEAD-411.md): 1 relation(s) inside, 2 outside; also on dependence-and-domination: In controlled settings vary an assistant's commercial objective with user requirements held fixed, and assess omissions, dependency graphs, portability and independently judged suitability
+- [LEAD-465](../../record/leads.d/LEAD-465.md): 1 relation(s) inside, 2 outside; also on gamed-evaluators: Model a public-interest third party in the two-institution evaluator model, as tripartism proposes
 - No relation at all: [CLAIM-1661](../../record/claims.d/CLAIM-1661.md), [QUESTION-585](../../record/questions.d/QUESTION-585.md), [TERM-223](../../record/terms.d/TERM-223.md), [TERM-235](../../record/terms.d/TERM-235.md), [TERM-243](../../record/terms.d/TERM-243.md), [TERM-254](../../record/terms.d/TERM-254.md)
 
 ## All members
@@ -242,8 +245,8 @@ lines.
 
 ### CLAIM
 
-- [CLAIM-1702](../../record/claims.d/CLAIM-1702.md), Active (interpretive, thesis), 17 rest on it: Authorization bears on what a process can harm only through the reach it governs [uses [TERM-181](../../record/terms.d/TERM-181.md), [TERM-214](../../record/terms.d/TERM-214.md); complements [CLAIM-1398](../../record/claims.d/CLAIM-1398.md), [CLAIM-1800](../../record/claims.d/CLAIM-1800.md)] (also: organizational-normativity)
-- [CLAIM-1400](../../record/claims.d/CLAIM-1400.md), Active (interpretive, thesis), 16 rest on it: Effective reach, not the objective, sets what an optimizer can harm [rests_on [CLAIM-1702](../../record/claims.d/CLAIM-1702.md); uses [TERM-181](../../record/terms.d/TERM-181.md), [TERM-214](../../record/terms.d/TERM-214.md); complements [CLAIM-1398](../../record/claims.d/CLAIM-1398.md), [CLAIM-1457](../../record/claims.d/CLAIM-1457.md)] (also: organizational-normativity)
+- [CLAIM-1702](../../record/claims.d/CLAIM-1702.md), Active (interpretive, thesis), 18 rest on it: Authorization bears on what a process can harm only through the reach it governs [uses [TERM-181](../../record/terms.d/TERM-181.md), [TERM-214](../../record/terms.d/TERM-214.md); complements [CLAIM-1398](../../record/claims.d/CLAIM-1398.md), [CLAIM-1800](../../record/claims.d/CLAIM-1800.md)] (also: organizational-normativity)
+- [CLAIM-1400](../../record/claims.d/CLAIM-1400.md), Active (interpretive, thesis), 17 rest on it: Effective reach, not the objective, sets what an optimizer can harm [rests_on [CLAIM-1702](../../record/claims.d/CLAIM-1702.md); uses [TERM-181](../../record/terms.d/TERM-181.md), [TERM-214](../../record/terms.d/TERM-214.md); complements [CLAIM-1398](../../record/claims.d/CLAIM-1398.md), [CLAIM-1457](../../record/claims.d/CLAIM-1457.md)] (also: organizational-normativity)
 - [CLAIM-727](../../record/claims.d/CLAIM-727.md), Active (interpretive, thesis, [ADR-085](../../record/decisions.d/ADR-085.md)), 14 rest on it: Authority over decision is not over challenge [bears_on [QUESTION-479](../../record/questions.d/QUESTION-479.md), [QUESTION-480](../../record/questions.d/QUESTION-480.md), [QUESTION-482](../../record/questions.d/QUESTION-482.md); complements [CLAIM-1231](../../record/claims.d/CLAIM-1231.md), [CLAIM-1295](../../record/claims.d/CLAIM-1295.md), [CLAIM-1371](../../record/claims.d/CLAIM-1371.md), [CLAIM-1616](../../record/claims.d/CLAIM-1616.md), [CLAIM-720](../../record/claims.d/CLAIM-720.md), [CLAIM-737](../../record/claims.d/CLAIM-737.md), [CLAIM-739](../../record/claims.d/CLAIM-739.md)] (also: dependence-and-domination, organizational-normativity)
 - [CLAIM-725](../../record/claims.d/CLAIM-725.md), Active (interpretive, thesis, [ADR-085](../../record/decisions.d/ADR-085.md)), 13 rest on it: Satisfaction conditions do not carry warrant [bears_on [QUESTION-485](../../record/questions.d/QUESTION-485.md)] (also: organizational-normativity)
 - [CLAIM-703](../../record/claims.d/CLAIM-703.md), Active (interpretive, thesis), 10 rest on it: Manipulation can create a genuine obligation (also: organizational-normativity, dependence-and-domination, will-organization, gamed-evaluators)
@@ -259,15 +262,16 @@ lines.
 - [CLAIM-742](../../record/claims.d/CLAIM-742.md), Active (interpretive, thesis), 3 rest on it: Blame and accountability are not the same (also: organizational-normativity, distributed-agency, authenticity)
 - [CLAIM-1605](../../record/claims.d/CLAIM-1605.md), Active (interpretive, thesis), 3 rest on it: An inadequate representational grammar can obstruct the effective realization of standing [complements [CLAIM-1629](../../record/claims.d/CLAIM-1629.md)] (also: record-as-apparatus)
 - [CLAIM-1941](../../record/claims.d/CLAIM-1941.md), Active (interpretive, thesis), 3 rest on it: A healthy endorsement cycle rewards making failures legible, and a coerced one punishes it (also: self-correction)
+- [CLAIM-1943](../../record/claims.d/CLAIM-1943.md), Active (interpretive, thesis), 3 rest on it: An endorsement cycle is healthy when its authority stays answerable to the processes it derives from, which its topology cannot show [uses [TERM-260](../../record/terms.d/TERM-260.md); complements [CLAIM-1903](../../record/claims.d/CLAIM-1903.md), [CLAIM-1933](../../record/claims.d/CLAIM-1933.md)] (also: organizational-normativity)
 - [CLAIM-720](../../record/claims.d/CLAIM-720.md), Active (interpretive, thesis, [ADR-085](../../record/decisions.d/ADR-085.md)), 2 rest on it: Inalienability limits powers, not exercise [bears_on [QUESTION-454](../../record/questions.d/QUESTION-454.md), [QUESTION-481](../../record/questions.d/QUESTION-481.md), [QUESTION-486](../../record/questions.d/QUESTION-486.md); complements [CLAIM-722](../../record/claims.d/CLAIM-722.md), [CLAIM-727](../../record/claims.d/CLAIM-727.md), [CLAIM-741](../../record/claims.d/CLAIM-741.md)] (also: dependence-and-domination, organizational-normativity)
+- [CLAIM-723](../../record/claims.d/CLAIM-723.md), Active (interpretive, thesis), 2 rest on it: Preempting intervention is a wrong of its own [grounds [THEORY-1972](../../record/theory.d/THEORY-1972.md); complements [CLAIM-716](../../record/claims.d/CLAIM-716.md), [CLAIM-734](../../record/claims.d/CLAIM-734.md), [CLAIM-748](../../record/claims.d/CLAIM-748.md)] (also: dependence-and-domination)
 - [CLAIM-741](../../record/claims.d/CLAIM-741.md), Active (demonstrated, thesis, [ADR-085](../../record/decisions.d/ADR-085.md)), 2 rest on it: Respecting a right is a property of policy [bears_on [QUESTION-486](../../record/questions.d/QUESTION-486.md); complements [CLAIM-1336](../../record/claims.d/CLAIM-1336.md), [CLAIM-1653](../../record/claims.d/CLAIM-1653.md), [CLAIM-720](../../record/claims.d/CLAIM-720.md)] (also: organizational-normativity, will-organization)
 - [CLAIM-1253](../../record/claims.d/CLAIM-1253.md), Active (interpretive, thesis), 2 rest on it: Preserving structure does not preserve capacities (also: organizational-normativity, readiness)
 - [CLAIM-1255](../../record/claims.d/CLAIM-1255.md), Active (interpretive, thesis), 2 rest on it: Specification fidelity can coexist with drift [bears_on [QUESTION-481](../../record/questions.d/QUESTION-481.md)] (also: organizational-normativity, dependence-and-domination)
-- [CLAIM-1943](../../record/claims.d/CLAIM-1943.md), Active (interpretive, thesis), 2 rest on it: An endorsement cycle is healthy when its authority stays answerable to the processes it derives from, which its topology cannot show [uses [TERM-260](../../record/terms.d/TERM-260.md); complements [CLAIM-1903](../../record/claims.d/CLAIM-1903.md), [CLAIM-1933](../../record/claims.d/CLAIM-1933.md)] (also: organizational-normativity)
 - [CLAIM-1944](../../record/claims.d/CLAIM-1944.md), Active (interpretive, thesis), 2 rest on it: A conferral regime selects for transparency or opacity by what exposing a failure does to the exposer's standing [rests_on [CLAIM-1941](../../record/claims.d/CLAIM-1941.md); uses [TERM-260](../../record/terms.d/TERM-260.md); complements [CLAIM-1948](../../record/claims.d/CLAIM-1948.md)] (also: self-correction)
 - [CLAIM-704](../../record/claims.d/CLAIM-704.md), Active (demonstrated, thesis), 1 rest on it: Under overload, scheduling distributes rights [rests_on [CLAIM-705](../../record/claims.d/CLAIM-705.md); complements [CLAIM-1638](../../record/claims.d/CLAIM-1638.md)] (also: distributed-agency)
-- [CLAIM-723](../../record/claims.d/CLAIM-723.md), Active (interpretive, thesis), 1 rest on it: Preempting intervention is a wrong of its own [grounds [THEORY-1972](../../record/theory.d/THEORY-1972.md); complements [CLAIM-716](../../record/claims.d/CLAIM-716.md), [CLAIM-734](../../record/claims.d/CLAIM-734.md), [CLAIM-748](../../record/claims.d/CLAIM-748.md)] (also: dependence-and-domination)
 - [CLAIM-908](../../record/claims.d/CLAIM-908.md), Active (interpretive, thesis, [ADR-085](../../record/decisions.d/ADR-085.md)), 1 rest on it: Matched constructions fit reasonable rejection [grounds [CASE-336](../../record/cases.d/CASE-336.md), [THEORY-1971](../../record/theory.d/THEORY-1971.md); bears_on [QUESTION-481](../../record/questions.d/QUESTION-481.md), [QUESTION-483](../../record/questions.d/QUESTION-483.md)] (also: organizational-normativity, dependence-and-domination)
+- [CLAIM-1211](../../record/claims.d/CLAIM-1211.md), Active (interpretive, thesis), 1 rest on it: Emergency regimes are cheaper to enter than leave [grounds [LIT-3218](../../record/literature.d/LIT-3218.md); complements [CLAIM-1343](../../record/claims.d/CLAIM-1343.md)] (also: organizational-affect)
 - [CLAIM-1607](../../record/claims.d/CLAIM-1607.md), Active (interpretive, thesis, [ADR-085](../../record/decisions.d/ADR-085.md)), 1 rest on it: Justice includes developing an organization that relieves conflicts among justified demands [bears_on [QUESTION-565](../../record/questions.d/QUESTION-565.md)] (also: realizability)
 - [CLAIM-1610](../../record/claims.d/CLAIM-1610.md), Active (interpretive, thesis), 1 rest on it: An agent can execute and question a constitution without authority to amend it [rests_on [CLAIM-727](../../record/claims.d/CLAIM-727.md); complements [CLAIM-1371](../../record/claims.d/CLAIM-1371.md)] (also: self-correction)
 - [CLAIM-1616](../../record/claims.d/CLAIM-1616.md), Active (interpretive, thesis), 1 rest on it: Formal amendment authority and constitutional reach can diverge [complements [CLAIM-727](../../record/claims.d/CLAIM-727.md)] (also: governing-possibility, dependence-and-domination)
@@ -293,7 +297,6 @@ lines.
 - [CLAIM-1005](../../record/claims.d/CLAIM-1005.md), Active (empirical, thesis, [ADR-085](../../record/decisions.d/ADR-085.md)), 0 rest on it: Tempe: criminal law convicted only the operator [grounds [CASE-292](../../record/cases.d/CASE-292.md), [THEORY-1932](../../record/theory.d/THEORY-1932.md), [THEORY-2289](../../record/theory.d/THEORY-2289.md); bears_on [QUESTION-476](../../record/questions.d/QUESTION-476.md); complements [CLAIM-751](../../record/claims.d/CLAIM-751.md)] (also: organizational-normativity)
 - [CLAIM-1033](../../record/claims.d/CLAIM-1033.md), Active (interpretive, counter, [ADR-085](../../record/decisions.d/ADR-085.md)), 0 rest on it: Tempe contrast is criminal law vs investigation [grounds [THEORY-2289](../../record/theory.d/THEORY-2289.md); bears_on [QUESTION-476](../../record/questions.d/QUESTION-476.md); objects_to [CLAIM-1005](../../record/claims.d/CLAIM-1005.md)] (also: organizational-normativity)
 - [CLAIM-1062](../../record/claims.d/CLAIM-1062.md), Active (interpretive, counter, [ADR-085](../../record/decisions.d/ADR-085.md)), 0 rest on it: One postmortem is the wrong unit [grounds [THEORY-2294](../../record/theory.d/THEORY-2294.md); bears_on [QUESTION-476](../../record/questions.d/QUESTION-476.md); objects_to [CLAIM-750](../../record/claims.d/CLAIM-750.md)] (also: organizational-normativity)
-- [CLAIM-1211](../../record/claims.d/CLAIM-1211.md), Active (interpretive, thesis), 0 rest on it: Emergency regimes are cheaper to enter than leave [grounds [LIT-3218](../../record/literature.d/LIT-3218.md); complements [CLAIM-1343](../../record/claims.d/CLAIM-1343.md)] (also: organizational-affect)
 - [CLAIM-1231](../../record/claims.d/CLAIM-1231.md), Active (interpretive, thesis), 0 rest on it: Normative capture is self-sealing [complements [CLAIM-727](../../record/claims.d/CLAIM-727.md)] (also: dependence-and-domination)
 - [CLAIM-1241](../../record/claims.d/CLAIM-1241.md), Active (interpretive, thesis), 0 rest on it: Independent checks can fail in common mode [grounds [LIT-3239](../../record/literature.d/LIT-3239.md); bears_on [QUESTION-482](../../record/questions.d/QUESTION-482.md); complements [CLAIM-1220](../../record/claims.d/CLAIM-1220.md)] (also: distributed-agency, dependence-and-domination)
 - [CLAIM-1250](../../record/claims.d/CLAIM-1250.md), Active (interpretive, thesis), 0 rest on it: Conservative theories can fall short of themselves [complements [CLAIM-1254](../../record/claims.d/CLAIM-1254.md), [CLAIM-1274](../../record/claims.d/CLAIM-1274.md)]
@@ -359,7 +362,7 @@ lines.
 - [CLAIM-1744](../../record/claims.d/CLAIM-1744.md), Proposed (interpretive, thesis), 0 rest on it: A narrowly governed institutional purpose that acquires developmental foresight about others can come to govern the formative relationships through which they develop without becoming susceptible to the claims those transformations occasion [rests_on [CLAIM-1371](../../record/claims.d/CLAIM-1371.md)] (also: dependence-and-domination)
 - [CLAIM-1760](../../record/claims.d/CLAIM-1760.md), Proposed (interpretive, thesis), 0 rest on it: Self-governability is not legitimate governability: an organization can govern its own development well while disregarding others' claims [complements [CLAIM-1727](../../record/claims.d/CLAIM-1727.md)] (also: organizational-normativity)
 - [CLAIM-1860](../../record/claims.d/CLAIM-1860.md), Proposed (interpretive, thesis), 0 rest on it: Alignment's lasting part is not loading values into one system before it exists [rests_on [CLAIM-1640](../../record/claims.d/CLAIM-1640.md), [CLAIM-1664](../../record/claims.d/CLAIM-1664.md)] (also: distributed-agency)
-- [CLAIM-1867](../../record/claims.d/CLAIM-1867.md), Proposed (interpretive, thesis), 0 rest on it: Authoritarian susceptibility can rise without a change in democratic commitments [grounds [THEORY-850](../../record/theory.d/THEORY-850.md)] (also: dependence-and-domination)
+- [CLAIM-1867](../../record/claims.d/CLAIM-1867.md), Proposed (interpretive, thesis), 0 rest on it: Authoritarian susceptibility can rise without a change in democratic commitments [grounds [THEORY-850](../../record/theory.d/THEORY-850.md); complements [CLAIM-1987](../../record/claims.d/CLAIM-1987.md)] (also: dependence-and-domination)
 - [CLAIM-1870](../../record/claims.d/CLAIM-1870.md), Proposed (interpretive, thesis), 0 rest on it: Quality assurance governs an optimizer only as an admissibility threshold, not as a compensable cost in its objective [uses [TERM-181](../../record/terms.d/TERM-181.md); complements [CLAIM-1252](../../record/claims.d/CLAIM-1252.md)] (also: organizational-normativity)
 - [CLAIM-1873](../../record/claims.d/CLAIM-1873.md), Proposed (interpretive, thesis), 0 rest on it: Curators can pool evaluative knowledge without pooling the authority to act on it [complements [CLAIM-1875](../../record/claims.d/CLAIM-1875.md)]
 - [CLAIM-1876](../../record/claims.d/CLAIM-1876.md), Proposed (interpretive, thesis), 0 rest on it: Delegation can pass four separable things: access to a judgment, authority to act on it, a part in collective decisions, and authority to revise the organization [grounds [THEORY-1957](../../record/theory.d/THEORY-1957.md); complements [CLAIM-1933](../../record/claims.d/CLAIM-1933.md)] (also: distributed-agency)
@@ -382,12 +385,19 @@ lines.
 - [CLAIM-1923](../../record/claims.d/CLAIM-1923.md), Proposed (interpretive, thesis), 0 rest on it: Disclosure is adequate only on the timescale of the decision it is meant to govern [uses [TERM-257](../../record/terms.d/TERM-257.md)] (also: will-organization)
 - [CLAIM-1926](../../record/claims.d/CLAIM-1926.md), Proposed (interpretive, thesis), 0 rest on it: Influence can reach the expression, the organization or the development of a population's will (also: will-organization)
 - [CLAIM-1932](../../record/claims.d/CLAIM-1932.md), Proposed (interpretive, thesis), 0 rest on it: Advertising judgment can be delegated by domain and revoked without ending the subscription (also: distributed-agency)
-- [CLAIM-1933](../../record/claims.d/CLAIM-1933.md), Proposed (interpretive, thesis), 0 rest on it: Evaluative influence gained by delegation should not convert into constitutional authority [complements [CLAIM-1875](../../record/claims.d/CLAIM-1875.md), [CLAIM-1876](../../record/claims.d/CLAIM-1876.md), [CLAIM-1892](../../record/claims.d/CLAIM-1892.md), [CLAIM-1943](../../record/claims.d/CLAIM-1943.md)] (also: dependence-and-domination)
+- [CLAIM-1933](../../record/claims.d/CLAIM-1933.md), Proposed (interpretive, thesis), 0 rest on it: Evaluative influence gained by delegation should not convert into constitutional authority [complements [CLAIM-1875](../../record/claims.d/CLAIM-1875.md), [CLAIM-1876](../../record/claims.d/CLAIM-1876.md), [CLAIM-1892](../../record/claims.d/CLAIM-1892.md), [CLAIM-1943](../../record/claims.d/CLAIM-1943.md), [CLAIM-1982](../../record/claims.d/CLAIM-1982.md)] (also: dependence-and-domination)
 - [CLAIM-1934](../../record/claims.d/CLAIM-1934.md), Proposed (interpretive, thesis), 0 rest on it: Eliminating disagreement is not evidence of alignment (also: dependence-and-domination)
 - [CLAIM-1937](../../record/claims.d/CLAIM-1937.md), Proposed (interpretive, thesis), 0 rest on it: Under veto-only advertiser controls, a falling rate of creator blocks does not show fewer objectionable placements [rests_on [CLAIM-1894](../../record/claims.d/CLAIM-1894.md)] (also: self-correction)
 - [CLAIM-1947](../../record/claims.d/CLAIM-1947.md), Proposed (interpretive, thesis), 0 rest on it: Independent epistemic institutions make correcting the powerful a path to standing that bypasses incumbent validation [rests_on [CLAIM-1944](../../record/claims.d/CLAIM-1944.md); uses [TERM-260](../../record/terms.d/TERM-260.md)] (also: self-correction)
 - [CLAIM-1950](../../record/claims.d/CLAIM-1950.md), Proposed (interpretive, thesis), 0 rest on it: An organization is deeply misaligned when its members can develop only by protecting the arrangements that frustrate justified claims [rests_on [CLAIM-1942](../../record/claims.d/CLAIM-1942.md), [CLAIM-1944](../../record/claims.d/CLAIM-1944.md)] (also: organizational-normativity)
 - [CLAIM-1967](../../record/claims.d/CLAIM-1967.md), Proposed (interpretive, thesis), 0 rest on it: The alignment literature A85 maps takes an agent, a principal or a society as the object of alignment, not the organization a model acts in [corroborates [CLAIM-1601](../../record/claims.d/CLAIM-1601.md)] (also: distributed-agency)
+- [CLAIM-1974](../../record/claims.d/CLAIM-1974.md), Proposed (interpretive, thesis), 0 rest on it: Recursive misalignment can befall any authority warranted by a contribution, not only protective regimes [rests_on [CLAIM-1943](../../record/claims.d/CLAIM-1943.md); bears_on [QUESTION-621](../../record/questions.d/QUESTION-621.md)] (also: organizational-normativity, dependence-and-domination)
+- [CLAIM-1975](../../record/claims.d/CLAIM-1975.md), Proposed (interpretive, thesis, [ADR-085](../../record/decisions.d/ADR-085.md)), 0 rest on it: Preventing, detecting and reversing capture are distinct problems [rests_on [CLAIM-1211](../../record/claims.d/CLAIM-1211.md); bears_on [QUESTION-623](../../record/questions.d/QUESTION-623.md)] (also: organizational-normativity)
+- [CLAIM-1982](../../record/claims.d/CLAIM-1982.md), Proposed (interpretive, thesis), 0 rest on it: Recursive misalignment is partly unwarranted conversion between kinds of authority [complements [CLAIM-1933](../../record/claims.d/CLAIM-1933.md)] (also: organizational-normativity, dependence-and-domination)
+- [CLAIM-1986](../../record/claims.d/CLAIM-1986.md), Proposed (interpretive, thesis, [ADR-085](../../record/decisions.d/ADR-085.md)), 0 rest on it: Defending against known mechanisms of capture is not the capacity to detect unrecognized ones [bears_on [QUESTION-623](../../record/questions.d/QUESTION-623.md)] (also: self-correction)
+- [CLAIM-1987](../../record/claims.d/CLAIM-1987.md), Proposed (interpretive, thesis), 0 rest on it: Incarceration can weaken the capacity to contest incarceration [complements [CLAIM-1867](../../record/claims.d/CLAIM-1867.md)] (also: dependence-and-domination)
+- [CLAIM-1988](../../record/claims.d/CLAIM-1988.md), Proposed (interpretive, thesis, [ADR-085](../../record/decisions.d/ADR-085.md)), 0 rest on it: Capture is cheaper to prevent than to reverse where its regimes are bistable [bears_on [QUESTION-623](../../record/questions.d/QUESTION-623.md)] (also: organizational-normativity)
+- [CLAIM-1990](../../record/claims.d/CLAIM-1990.md), Proposed (interpretive, thesis, [ADR-085](../../record/decisions.d/ADR-085.md)), 0 rest on it: A remedy for an institutional pathology must target the mechanism by which it persists, not its symptoms [bears_on [QUESTION-623](../../record/questions.d/QUESTION-623.md)] (also: organizational-normativity)
 
 ### QUESTION
 
@@ -411,16 +421,18 @@ lines.
 - [QUESTION-594](../../record/questions.d/QUESTION-594.md), Open, 0 rest on it: Who has rightful authority to allocate influence that emerges from a relationship to which several parties contributed? (also: distributed-agency)
 - [QUESTION-595](../../record/questions.d/QUESTION-595.md), Open, 0 rest on it: When does shared evaluation become coordinated exclusion? (also: dependence-and-domination)
 - [QUESTION-596](../../record/questions.d/QUESTION-596.md), Open, 0 rest on it: When does delegation increase rather than reduce distributed intelligence? (also: distributed-agency)
+- [QUESTION-621](../../record/questions.d/QUESTION-621.md), Open, 0 rest on it: Do institutions with comparable immediate performance follow different long-term alignment trajectories depending on how their delegated authority feeds back into their evaluation? (also: organizational-normativity)
+- [QUESTION-623](../../record/questions.d/QUESTION-623.md), Open, 0 rest on it: How do institutions pass between healthy and unhealthy regimes, and how can the emergence of the mechanisms that drive the passage be mitigated preventively or defensively? (also: organizational-normativity)
 - [QUESTION-478](../../record/questions.d/QUESTION-478.md), Answered, 0 rest on it: Under what conditions should a capability be restricted, and who may restrict it? (also: dependence-and-domination, organizational-normativity)
 - [QUESTION-480](../../record/questions.d/QUESTION-480.md), Answered, 0 rest on it: When is answerability required of an authority or governing capability: under what conditions is justification owed, to whom, and why? (also: dependence-and-domination, organizational-normativity)
 
 ### TERM
 
-- [TERM-181](../../record/terms.d/TERM-181.md), Active, 31 rest on it: optimization jurisdiction (also: dependence-and-domination, organizational-normativity)
-- [TERM-214](../../record/terms.d/TERM-214.md), Active, 19 rest on it: effective reach (also: organizational-normativity)
+- [TERM-181](../../record/terms.d/TERM-181.md), Active, 32 rest on it: optimization jurisdiction (also: dependence-and-domination, organizational-normativity)
+- [TERM-214](../../record/terms.d/TERM-214.md), Active, 20 rest on it: effective reach (also: organizational-normativity)
 - [TERM-129](../../record/terms.d/TERM-129.md), Active, 8 rest on it: capability (also: dependence-and-domination)
-- [TERM-260](../../record/terms.d/TERM-260.md), Active, 6 rest on it: endorsement cycle (also: organizational-normativity)
-- [TERM-180](../../record/terms.d/TERM-180.md), Active, 5 rest on it: constitutional capability (also: dependence-and-domination, governing-possibility)
+- [TERM-260](../../record/terms.d/TERM-260.md), Active, 7 rest on it: endorsement cycle (also: organizational-normativity)
+- [TERM-180](../../record/terms.d/TERM-180.md), Active, 6 rest on it: constitutional capability (also: dependence-and-domination, governing-possibility)
 - [TERM-126](../../record/terms.d/TERM-126.md), Active, 1 rest on it: answerability (also: dependence-and-domination)
 - [TERM-130](../../record/terms.d/TERM-130.md), Active, 1 rest on it: protected contestability (also: dependence-and-domination)
 - [TERM-210](../../record/terms.d/TERM-210.md), Active, 1 rest on it: relational normative standing (also: dependence-and-domination)
@@ -454,6 +466,7 @@ lines.
 - [CASE-442](../../record/cases.d/CASE-442.md), Active, 0 rest on it: A faithful component raises an unjustified burden [illustrates [CLAIM-1357](../../record/claims.d/CLAIM-1357.md)] (also: distributed-agency)
 - [CASE-443](../../record/cases.d/CASE-443.md), Active ([ADR-085](../../record/decisions.d/ADR-085.md)), 0 rest on it: Two manufacturers, one keeps repair open [bears_on [QUESTION-480](../../record/questions.d/QUESTION-480.md); illustrates [CLAIM-1656](../../record/claims.d/CLAIM-1656.md)] (also: dependence-and-domination)
 - [CASE-418](../../record/cases.d/CASE-418.md), Proposed ([ADR-085](../../record/decisions.d/ADR-085.md)), 1 rest on it: Google turndown erasure, 11 August 2014 [bears_on [QUESTION-476](../../record/questions.d/QUESTION-476.md); illustrates [CLAIM-750](../../record/claims.d/CLAIM-750.md)] (also: organizational-normativity)
+- [CASE-492](../../record/cases.d/CASE-492.md), Proposed, 1 rest on it: A confined person's compelled contribution to the operator's revenue [illustrates [CLAIM-1946](../../record/claims.d/CLAIM-1946.md)] (also: dependence-and-domination)
 - [CASE-293](../../record/cases.d/CASE-293.md), Proposed ([ADR-085](../../record/decisions.d/ADR-085.md)), 0 rest on it: Postmortems coded for organizational level [bears_on [QUESTION-476](../../record/questions.d/QUESTION-476.md); illustrates [CLAIM-750](../../record/claims.d/CLAIM-750.md); draws_on [THEORY-2000](../../record/theory.d/THEORY-2000.md)]
 - [CASE-465](../../record/cases.d/CASE-465.md), Proposed ([ADR-085](../../record/decisions.d/ADR-085.md)), 0 rest on it: Four ad-selection arrangements matched on ads, revenue and behaviour [bears_on [QUESTION-594](../../record/questions.d/QUESTION-594.md); illustrates [CLAIM-911](../../record/claims.d/CLAIM-911.md)] (also: dependence-and-domination)
 - [CASE-466](../../record/cases.d/CASE-466.md), Proposed, 0 rest on it: A volunteer-maintained library becomes critical infrastructure [illustrates [CLAIM-1919](../../record/claims.d/CLAIM-1919.md)] (also: dependence-and-domination)
@@ -461,6 +474,7 @@ lines.
 - [CASE-469](../../record/cases.d/CASE-469.md), Proposed, 0 rest on it: Advertiser pools as views over a shared evaluative commons [illustrates [CLAIM-1873](../../record/claims.d/CLAIM-1873.md), [CLAIM-1875](../../record/claims.d/CLAIM-1875.md)]
 - [CASE-471](../../record/cases.d/CASE-471.md), Proposed, 0 rest on it: AI developers fund rival campaigns over the regulation of AI [illustrates [CLAIM-1371](../../record/claims.d/CLAIM-1371.md)] (also: dependence-and-domination)
 - [CASE-472](../../record/cases.d/CASE-472.md), Proposed, 0 rest on it: Liquid-democratic YouTube advertising: scoped delegation of advertising judgment and an auction confined to the authorized set [bears_on [QUESTION-588](../../record/questions.d/QUESTION-588.md); illustrates [CLAIM-1252](../../record/claims.d/CLAIM-1252.md), [CLAIM-1887](../../record/claims.d/CLAIM-1887.md), [CLAIM-1905](../../record/claims.d/CLAIM-1905.md), [CLAIM-1910](../../record/claims.d/CLAIM-1910.md), [CLAIM-1932](../../record/claims.d/CLAIM-1932.md), [CLAIM-1933](../../record/claims.d/CLAIM-1933.md)] (also: distributed-agency)
+- [CASE-481](../../record/cases.d/CASE-481.md), Proposed, 0 rest on it: Social Security building the participation of the seniors who sustain it [illustrates [CLAIM-1943](../../record/claims.d/CLAIM-1943.md)] (also: organizational-normativity)
 
 ### ARG
 
@@ -474,6 +488,7 @@ lines.
 - [ARG-259](../../record/arguments.d/ARG-259.md), Rejected, 0 rest on it: Structure, not capacities → endurance not adequacy [rests_on [CLAIM-1253](../../record/claims.d/CLAIM-1253.md); concludes [CLAIM-1294](../../record/claims.d/CLAIM-1294.md)]
 - [ARG-260](../../record/arguments.d/ARG-260.md), Proposed, 0 rest on it: Unity of activity → unitarism overreaches [rests_on [CLAIM-1220](../../record/claims.d/CLAIM-1220.md); concludes [CLAIM-1295](../../record/claims.d/CLAIM-1295.md)]
 - [ARG-302](../../record/arguments.d/ARG-302.md), Proposed, 0 rest on it: From seven readings of A85's map, its alignment literature does not take the organization a model acts in as its object [grounds [THEORY-2380](../../record/theory.d/THEORY-2380.md), [THEORY-2399](../../record/theory.d/THEORY-2399.md), [THEORY-2403](../../record/theory.d/THEORY-2403.md), [THEORY-2404](../../record/theory.d/THEORY-2404.md), [THEORY-2407](../../record/theory.d/THEORY-2407.md), [THEORY-2409](../../record/theory.d/THEORY-2409.md), [THEORY-2418](../../record/theory.d/THEORY-2418.md), [THEORY-2577](../../record/theory.d/THEORY-2577.md); concludes [CLAIM-1967](../../record/claims.d/CLAIM-1967.md)] (also: distributed-agency)
+- [ARG-317](../../record/arguments.d/ARG-317.md), Rejected, 0 rest on it: Per-diem private incarceration, by analogy with programmatic allocation, does not show alienated conferral [grounds [CASE-492](../../record/cases.d/CASE-492.md); concludes [CLAIM-1869](../../record/claims.d/CLAIM-1869.md)] (also: distributed-agency, dependence-and-domination)
 
 ### DISTINCTION
 
@@ -507,6 +522,11 @@ lines.
 - [LEAD-434](../../record/leads.d/LEAD-434.md), Open, 0 rest on it: Specify a constitutional capability impact assessment that scores an arrangement on independent evaluation, maintainability, migration, alternatives and contestation beside its present performance [advances [CLAIM-1897](../../record/claims.d/CLAIM-1897.md), [TERM-180](../../record/terms.d/TERM-180.md)] (also: dependence-and-domination)
 - [LEAD-439](../../record/leads.d/LEAD-439.md), Open, 0 rest on it: Compare the career consequences of accurate negative evaluation under transparency- and opacity-reinforcing regimes [advances [CLAIM-1941](../../record/claims.d/CLAIM-1941.md), [CLAIM-1944](../../record/claims.d/CLAIM-1944.md)] (also: self-correction)
 - [LEAD-457](../../record/leads.d/LEAD-457.md), Open, 0 rest on it: Find what Google's reviews of repeated incidents and its cross-functional postmortem review produce: whether any finding or action reaches decisions above the teams [advances [CLAIM-1062](../../record/claims.d/CLAIM-1062.md)] (also: organizational-normativity)
+- [LEAD-462](../../record/leads.d/LEAD-462.md), Open, 0 rest on it: Test whether endogenous evaluation, authority conversion, dependency and constituent disempowerment predict entrenchment [advances [CLAIM-1982](../../record/claims.d/CLAIM-1982.md)] (also: organizational-normativity, dependence-and-domination)
+- [LEAD-463](../../record/leads.d/LEAD-463.md), Open, 0 rest on it: Validate the eight candidate leading indicators of unhealthy institutional development against independently assessed outcomes [advances [CLAIM-1988](../../record/claims.d/CLAIM-1988.md), [QUESTION-623](../../record/questions.d/QUESTION-623.md)] (also: self-correction)
+- [LEAD-465](../../record/leads.d/LEAD-465.md), Open, 0 rest on it: Model a public-interest third party in the two-institution evaluator model, as tripartism proposes [advances [QUESTION-623](../../record/questions.d/QUESTION-623.md)] (also: gamed-evaluators)
+- [LEAD-467](../../record/leads.d/LEAD-467.md), Open, 0 rest on it: Read the democratic-resilience works for the split between onset and breakdown resilience [advances [CLAIM-1975](../../record/claims.d/CLAIM-1975.md), [QUESTION-623](../../record/questions.d/QUESTION-623.md)] (also: organizational-normativity)
+- [LEAD-469](../../record/leads.d/LEAD-469.md), Open, 0 rest on it: Compare organizations that resisted oligarchization with those that did not, from Voss and Sherman and from Osterman [advances [CLAIM-1943](../../record/claims.d/CLAIM-1943.md), [QUESTION-623](../../record/questions.d/QUESTION-623.md)] (also: dependence-and-domination)
 - [LEAD-104](../../record/leads.d/LEAD-104.md), Done, 0 rest on it: Write the model of the competence-restriction loop, with reinstatement made a threshold on capacity [advances [CLAIM-721](../../record/claims.d/CLAIM-721.md)] (also: dependence-and-domination, transient-support)
 
 ## Existing accounts

@@ -358,7 +358,7 @@ claims, is the near neighbour on the side of those governed.
 What it leaves open. A gives no criterion for which activities are
 inappropriate for markets, and defers to Dorfman and Harel, "The Case
 Against Privatization" (2013), registered Deferred and unread
-([LIT-tmp3s3je](../literature.d/LIT-tmp3s3je.md)). That reading is the outside work that would ground the
+([LIT-3907](../literature.d/LIT-3907.md)). That reading is the outside work that would ground the
 second kind of critique; read, it would be a THEORY this account cites
 as support for the [CLAIM-737](../claims.d/CLAIM-737.md) clause, in the way the version 2 readings
 support their components. A test the assistant proposes (Claude, in this

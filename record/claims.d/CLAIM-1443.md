@@ -220,12 +220,12 @@ criteria and allocations that sustain it". That moves part of what this
 claim puts in its third stage (compromising the mechanisms that could
 identify or constrain the consequences) into the second, and drops reach
 from the sequence. A does not argue the change. The A4 cases filed with
-it (credit ratings, [CASE-tmpjjvty](../cases.d/CASE-tmpjjvty.md); for-profit colleges, [CASE-tmpoy3g4](../cases.d/CASE-tmpoy3g4.md);
-Medicare Advantage, [CASE-tmp2wxw7](../cases.d/CASE-tmp2wxw7.md)) fit evaluative entrenchment better
+it (credit ratings, [CASE-487](../cases.d/CASE-487.md); for-profit colleges, [CASE-491](../cases.d/CASE-491.md);
+Medicare Advantage, [CASE-478](../cases.d/CASE-478.md)) fit evaluative entrenchment better
 than jurisdictional expansion, which is some reason to think the claim
 may want a fourth stage or a split second one. That revision waits on
 the owner; the claim is unchanged.
 
-A4 §V's research hypotheses, filed as [LEAD-tmp6zwbf](../leads.d/LEAD-tmp6zwbf.md), advance this claim;
-the for-profit college case ([CASE-tmpoy3g4](../cases.d/CASE-tmpoy3g4.md)) illustrates it; and A4's own caveat, "a selective
+A4 §V's research hypotheses, filed as [LEAD-462](../leads.d/LEAD-462.md), advance this claim;
+the for-profit college case ([CASE-491](../cases.d/CASE-491.md)) illustrates it; and A4's own caveat, "a selective
 collection rather than a systematic comparative study", is [ARG-265](../arguments.d/ARG-265.md)'s.

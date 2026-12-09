@@ -8,7 +8,7 @@ most pressing first: by `priority`, lower first and 50 when unset, then by
 (`agent`) or it needs a person (`human`); blank is not yet judged. Generated from the leads' frontmatter ([ADR-172](../../record/decisions.d/ADR-172.md)). Edit the
 leads, not this page.*
 
-38 Open leads.
+40 Open leads.
 
 | priority | urgency | stage | delegation | lead | advances |
 |---|---|---|---|---|---|
@@ -50,3 +50,5 @@ leads, not this page.*
 | 50 |  | idea | agent | [LEAD-331](../../record/leads.d/LEAD-331.md): Remove a biased selection regime after varying periods and measure whether the organization's epistemic capacities recover at once or must be rebuilt | [CLAIM-1561](../../record/claims.d/CLAIM-1561.md), [CLAIM-1559](../../record/claims.d/CLAIM-1559.md), [CLAIM-1527](../../record/claims.d/CLAIM-1527.md) |
 | 50 |  | idea |  | [LEAD-375](../../record/leads.d/LEAD-375.md): Compute the record's topic co-occurrence graph and reconstruct the history of its splits, and compare them | [CLAIM-1836](../../record/claims.d/CLAIM-1836.md), [CLAIM-1835](../../record/claims.d/CLAIM-1835.md), [CLAIM-1833](../../record/claims.d/CLAIM-1833.md) |
 | 50 |  | idea |  | [LEAD-417](../../record/leads.d/LEAD-417.md): Compare cases with different combinations of commercial, political and technological selection for non-additive erosion of independent capability | [CLAIM-1927](../../record/claims.d/CLAIM-1927.md) |
+| 50 |  | idea |  | [LEAD-462](../../record/leads.d/LEAD-462.md): Test whether endogenous evaluation, authority conversion, dependency and constituent disempowerment predict entrenchment | [CLAIM-1982](../../record/claims.d/CLAIM-1982.md), [CLAIM-1443](../../record/claims.d/CLAIM-1443.md) |
+| 50 |  | idea |  | [LEAD-469](../../record/leads.d/LEAD-469.md): Compare organizations that resisted oligarchization with those that did not, from Voss and Sherman and from Osterman | [QUESTION-623](../../record/questions.d/QUESTION-623.md), [CLAIM-1943](../../record/claims.d/CLAIM-1943.md) |

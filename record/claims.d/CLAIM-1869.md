@@ -118,7 +118,7 @@ appropriated is "the creator's capacity to confer influence". In A3 the
 party in that place is either the polity, which does grant ([TERM-101](../terms.d/TERM-101.md)), by
 delegation, so that nothing of its conferral is alienated unless the
 delegation outruns its maintained relation; or the confined person, who
-contributes causally and is compelled. [CASE-tmpr0hf2](../cases.d/CASE-tmpr0hf2.md) files the second as a
+contributes causally and is compelled. [CASE-492](../cases.d/CASE-492.md) files the second as a
 boundary case: under [TERM-103](../terms.d/TERM-103.md) conferral runs from "an intervention available
 to" the one who confers, and confinement is not the confined person's
 intervention, so whether the person confers or is simply extracted from is
