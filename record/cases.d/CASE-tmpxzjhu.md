@@ -17,12 +17,12 @@ bears_on:
 - QUESTION-218
 - QUESTION-035
 summary: >-
-  The pre-registration of LEAD-083's next run, under ADR-tmpzir9r. It
-  follows the owner's split of CLAIM-157 into a necessity claim and a
+  The pre-registration of [LEAD-083](../leads.d/LEAD-083.md)'s next run, under [ADR-tmpzir9r](../decisions.d/ADR-tmpzir9r.md). It
+  follows the owner's split of [CLAIM-157](../claims.d/CLAIM-157.md) into a necessity claim and a
   sufficiency claim, and tests three things. Is an absolute gap at
-  CLAIM-154's threshold necessary for a combined form? Is relative
-  separation on realized interaction necessary (CLAIM-tmplvfgm)? Is a gap
-  sufficient (CLAIM-tmpktvg0)? It reruns CASE-334's kink, Kuramoto cluster
+  [CLAIM-154](../claims.d/CLAIM-154.md)'s threshold necessary for a combined form? Is relative
+  separation on realized interaction necessary ([CLAIM-tmplvfgm](../claims.d/CLAIM-tmplvfgm.md))? Is a gap
+  sufficient ([CLAIM-tmpktvg0](../claims.d/CLAIM-tmpktvg0.md))? It reruns [CASE-334](CASE-334.md)'s kink, Kuramoto cluster
   and block control with weak noise, so that the interaction is estimated
   and τ is defined, and it adds a diffusive block as the test of
   sufficiency. Each arm fixes its rule, its controls and its prediction in
@@ -35,8 +35,8 @@ summary: >-
 
 ## Why a second design
 
-CASE-334 measured κ and the block ratio ρ on noise-free models. CLAIM-157
-asks whether ρ clears τ, and CLAIM-154 defines τ through the variance of an
+[CASE-334](CASE-334.md) measured κ and the block ratio ρ on noise-free models. [CLAIM-157](../claims.d/CLAIM-157.md)
+asks whether ρ clears τ, and [CLAIM-154](../claims.d/CLAIM-154.md) defines τ through the variance of an
 estimate, τ² = ln(s²/σ²). A noise-free model has no estimate, so τ was
 undefined. The run of 2026-12-09 (pull request dmarx/nucleation#1082) had
 to propose two thresholds after the ratios were known.
@@ -47,26 +47,26 @@ to fix, and it is fixed here before the run.
 
 **Why this pre-registration replaces a single verdict with three arms.**
 The two thresholds of 2026-12-09 answer different questions. On 2026-12-09
-the owner split CLAIM-157 into a necessity claim and a sufficiency claim,
-on the ground that a passive witness can judge only necessity (CLAIM-414,
-CLAIM-1175). Each threshold now has its own claim and its own arm.
+the owner split [CLAIM-157](../claims.d/CLAIM-157.md) into a necessity claim and a sufficiency claim,
+on the ground that a passive witness can judge only necessity ([CLAIM-414](../claims.d/CLAIM-414.md),
+[CLAIM-1175](../claims.d/CLAIM-1175.md)). Each threshold now has its own claim and its own arm.
 
 ## Claims tested
 
-- **Arm 1:** CLAIM-157's necessity half, read absolutely. A combined form
-  clears CLAIM-154's threshold on its realized interaction.
-- **Arm 2:** CLAIM-tmplvfgm. A combined form is more separated on realized
+- **Arm 1:** [CLAIM-157](../claims.d/CLAIM-157.md)'s necessity half, read absolutely. A combined form
+  clears [CLAIM-154](../claims.d/CLAIM-154.md)'s threshold on its realized interaction.
+- **Arm 2:** [CLAIM-tmplvfgm](../claims.d/CLAIM-tmplvfgm.md). A combined form is more separated on realized
   interaction than random groups of its size.
-- **Arm 3:** CLAIM-tmpktvg0. Clearing the threshold is not sufficient: a
+- **Arm 3:** [CLAIM-tmpktvg0](../claims.d/CLAIM-tmpktvg0.md). Clearing the threshold is not sufficient: a
   gap-isolated block can fail to compensate.
 
-The competing accounts are the negations, and CLAIM-904's reading for
+The competing accounts are the negations, and [CLAIM-904](../claims.d/CLAIM-904.md)'s reading for
 arm 1.
 
 ## Fixed in advance
 
 **Models.**
-- CASE-334's three, with its parameters:
+- [CASE-334](CASE-334.md)'s three, with its parameters:
   - N = 200 Kuramoto oscillators at K = 1.9;
   - the overdamped φ⁴ lattice on [−20, 20] at h = 1, 0.5 and 0.25;
   - the two-block control, at 4/N inside and 0.1/N across.
@@ -99,16 +99,16 @@ Three levels are set in a pilot, which reads only these quantities:
 
 **Null (arm 2).** 2000 random member groups of the form's size, drawn
 from the same population. For the kink, the segments are 6 and 12 units
-long, set here because CASE-334's short segments and the longer ones of
+long, set here because [CASE-334](CASE-334.md)'s short segments and the longer ones of
 2026-12-09 disagreed. Each segment is compared with the vacuum segments of
 the same length.
 
-**Compensation.** κ as in CASE-334, with "compensates" meaning κ ≥ 0.5.
-That is CLAIM-904's cutoff.
+**Compensation.** κ as in [CASE-334](CASE-334.md), with "compensates" meaning κ ≥ 0.5.
+That is [CLAIM-904](../claims.d/CLAIM-904.md)'s cutoff.
 
 **Replicates.** 12 seeds per model and noise level. A seed draws the noise
 and, for the oscillators, natural frequencies from a unit Gaussian in place
-of CASE-334's quantiles.
+of [CASE-334](CASE-334.md)'s quantiles.
 
 **Budget.** Under one hour of CPU in all.
 
@@ -127,7 +127,7 @@ of CASE-334's quantiles.
   clears in at least 10 of 12 seeds at every noise level.
 - **Otherwise** the arm is inconclusive for that form.
 
-**Predicted.** CLAIM-904's reading predicts defeat for the cluster. From
+**Predicted.** [CLAIM-904](../claims.d/CLAIM-904.md)'s reading predicts defeat for the cluster. From
 its noise-free ratio of 0.81 the cluster clears τ only if s²/σ² < 1.9, and
 a window of 200 time units should shrink σ² far below that.
 
@@ -136,7 +136,7 @@ two-block control must also compensate. If either fails, the arm is
 inconclusive.
 - the two-block control;
 - a one-way drive: ten oscillators driving ten others with no return
-  coupling, which CLAIM-157 lets pass (CLAIM-167).
+  coupling, which [CLAIM-157](../claims.d/CLAIM-157.md) lets pass ([CLAIM-167](../claims.d/CLAIM-167.md)).
 
 ## Arm 2: is relative separation necessary?
 
@@ -144,7 +144,7 @@ inconclusive.
 99th percentile of the null.
 
 **Decision.**
-- **CLAIM-tmplvfgm is defeated** if the cluster or the kink at either
+- **[CLAIM-tmplvfgm](../claims.d/CLAIM-tmplvfgm.md) is defeated** if the cluster or the kink at either
   segment length has κ ≥ 0.5 and is not separated, in at least 10 of 12
   seeds at every noise level.
 - **It is supported** if both forms are separated in at least 10 of 12
@@ -156,7 +156,7 @@ K = 0.5, below the locking threshold, take the 156 oscillators nearest in
 natural frequency. They are selected by a dynamic criterion and are not a
 form. They must show κ < 0.5, and must fail to be separated in at least 10
 of 12 seeds. If they are separated as often as the forms, the condition
-rules nothing out. Then CLAIM-tmplvfgm is withdrawn as uninformative, not
+rules nothing out. Then [CLAIM-tmplvfgm](../claims.d/CLAIM-tmplvfgm.md) is withdrawn as uninformative, not
 defeated, as its own `defeated_if` says.
 
 **Positive control.** The two-block control must be separated in at least
@@ -168,7 +168,7 @@ defeated, as its own `defeated_if` says.
 clears τ (arm 1's rule) and has κ < 0.5.
 
 **Decision.**
-- **CLAIM-tmpktvg0 is supported** if the diffusive block is a
+- **[CLAIM-tmpktvg0](../claims.d/CLAIM-tmpktvg0.md) is supported** if the diffusive block is a
   counterexample in at least 10 of 12 seeds at every noise level.
 - **It is not supported by this arm** if the block compensates or fails to
   clear τ. That does not defeat it, since one model class cannot show
@@ -185,10 +185,10 @@ others toward it.
 
 Reported, and deciding nothing:
 - transfer entropy as a closure measure;
-- the flux arm of QUESTION-219;
+- the flux arm of [QUESTION-219](../questions.d/QUESTION-219.md);
 - the kink's shape mode as a timing for entrainment.
 
 ## What is not decided here
 
-The claims' statuses afterwards are the owner's. So is whether CLAIM-157 is
-superseded by CLAIM-tmplvfgm and CLAIM-tmpktvg0.
+The claims' statuses afterwards are the owner's. So is whether [CLAIM-157](../claims.d/CLAIM-157.md) is
+superseded by [CLAIM-tmplvfgm](../claims.d/CLAIM-tmplvfgm.md) and [CLAIM-tmpktvg0](../claims.d/CLAIM-tmpktvg0.md).
