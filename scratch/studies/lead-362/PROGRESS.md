@@ -30,11 +30,22 @@
   n1 < n0 (B >= 1e5).
 - transfer.py, test_transfer.py (8 pass), transfer_results.txt, README.
 
+- Remark 3.2 of NS misprints delta (ln(12/alpha) for ln(26/alpha));
+  checked against the rendered page; not used by Dwork et al.
+- Filed: NOTE-tmpd9zw6 (Read, LIT-3838); LIT-3838 Active v2;
+  THEORY-tmp56jtl (Proposed, demonstrated); CASE-tmppc6z4 (executed
+  study); CLAIM-tmp54sd0 (thesis, demonstrated, complements CLAIM-1968);
+  LIT-tmpb4p9r (arXiv:1511.02513, Deferred); dated notes on CLAIM-1968
+  (+ grounds THEORY-tmp56jtl), QUESTION-196, CLAIM-1970, LEAD-362;
+  changelog fragment lead-362-transfer.md.
+- Choices: a CASE for the new script rather than a note on CASE-474 (a
+  new run); the merged successor registered Deferred, relied on for
+  nothing; no note on THEORY-2463 (its bearing is the contrast noted on
+  CLAIM-1970, said in the NOTE).
+
 ## Next (second run)
 
-- File: NOTE for LIT-3838, LIT-3838 to Active v2, THEORY, CLAIM on the
-  second branch, LIT for 1511.02513 (Deferred), dated notes on LEAD-362,
-  CLAIM-1968, QUESTION-196, changelog fragment.
+- Report to the lead. Nothing else pending.
 
 ---
 
