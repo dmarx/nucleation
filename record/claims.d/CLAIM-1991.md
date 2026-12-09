@@ -17,7 +17,16 @@ statement: >-
   functional equivalent can conserve the capability and lose that value,
   so the rule for industrial ecosystems does not carry to biological
   conservation without qualification
-version: 1
+version: 2
+history:
+- version: 1
+  date: '2026-12-09'
+  note: Filed.
+- version: 2
+  date: '2026-12-09'
+  note: >-
+    Dated note: Rolston read; the premise attributed to him is
+    confirmed, with a qualification.
 role: counter
 warrant: interpretive
 defeated_if: >-
@@ -45,6 +54,8 @@ summary: >-
   statement is confined to industrial ecosystems. The wording is A's
   (ChatGPT, at A25 of the exchange "Parasitic life strategies").
 ---
+
+<!-- inactive-ok-file: CLAIM-tmp6xlma CLAIM-tmpu0paj THEORY-tmpt5rac — Proposed, Deferred or new; filed or cited by the lead's run of 2026-12-09 -->
 
 # CLAIM-1991: Conserving a capability need not conserve what is valuable in a lineage
 
@@ -87,3 +98,22 @@ deliberate extinction is wrong; nor that [CLAIM-1198](CLAIM-1198.md) is wrong fo
 industrial cases it is stated for. [CLAIM-075](CLAIM-075.md) (disclaimed: viability does
 not settle what ought to persist) leaves the same gap open from the other
 side: that a lineage can persist does not show it ought to.
+
+## Note of 2026-12-09: Rolston, read
+
+The status note says the claim rests on "a premise the record holds no
+reading of", that a lineage has value its ecological functions do not
+exhaust, attributed to Rolston. Rolston (1985) is now read
+([NOTE-tmpkz0u2](../notes.d/NOTE-tmpkz0u2.md)), and [THEORY-tmpt5rac](../theory.d/THEORY-tmpt5rac.md), filed from it, corroborates this
+claim. The attribution is confirmed: the value lies in "a living
+historical form", "the type is more important than the token", and
+reasons from a species' uses (rivets, resources) are "submoral". It
+needs one qualification: Rolston also values species "as process,
+product, and instrument in the larger drama" (p. 725), so the value is
+relational to the evolutionary system and its speciating process, though
+not to the functions a substitute could perform. A functional equivalent
+that kept the ecosystem's functions would not keep the lineage's place in
+that process, which is what the claim needs. The premise is now read,
+but it is Rolston's, and his step from a lineage's identity to its value
+is asserted rather than argued; [CLAIM-tmp6xlma](CLAIM-tmp6xlma.md) and its alternative
+[CLAIM-tmpu0paj](CLAIM-tmpu0paj.md), filed in the same run, put that premise to the owner.
