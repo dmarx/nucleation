@@ -1,10 +1,15 @@
 ---
 number: 66
-status: Open
+status: Done
 formerly:
 - LEAD-tmpazs93
 title: 'Bound the commutator of Conjecture A''s kind for the hierarchy question, reading Nadler and colleagues first'
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-09'
+  note: >-
+    Done at the owner's word of 2026-12-09: its criterion was met by a derivation (a demonstrated bound), checked numerically in a study run before ADR-tmpzir9r required a pre-registration; closing it promotes nothing.
 stage: idea
 delegation: agent
 urgency: medium
@@ -72,3 +77,7 @@ squared loss and plain gradient descent, deviations from the tree that are
 structured rather than Gaussian, and the relevance order, which this bound
 does not touch.
 
+## Note of 2026-12-09: done
+
+<!-- inactive-ok-block: ADR-tmpzir9r — Proposed or new; the evidence the closing cites, and the decision on pre-registration -->
+Marked Done at the owner's word of 2026-12-09, in the closing of the leads whose own "What would count" the triage of that date found met: its criterion was met in a simulation, run before [ADR-tmpzir9r](../decisions.d/ADR-tmpzir9r.md) required a pre-registration, so closing it records that the work was done and promotes nothing. Evidence: [CLAIM-938](../claims.d/CLAIM-938.md) (demonstrated), [CASE-358](../cases.d/CASE-358.md). What remains: Moving-operator order; other losses and optimizers. Further work on it would be a new lead.

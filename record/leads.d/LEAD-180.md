@@ -1,14 +1,18 @@
 ---
 number: 180
-status: Open
+status: Done
 formerly:
 - LEAD-tmpw70h3
 title: 'Run the robust-governance study: four governance architectures over cooperative, honestly dissenting and adversarial specialists, including an evaluator-capture variant'
-version: 3
+version: 4
 history:
 - version: 3
   date: '2026-12-05'
   note: metadata
+- version: 4
+  date: '2026-12-09'
+  note: >-
+    Done at the owner's word of 2026-12-09: its criterion was met in a simulation, run before ADR-tmpzir9r required a pre-registration, so closing it records that the work was done and promotes nothing.
 stage: specified
 delegation: agent
 urgency: medium
@@ -85,3 +89,8 @@ novel task that looks like an attack, outside the mimic's mirror); a
 real federated testbed; evaluators whose honesty and jurisdiction are
 not given by stipulation; and adaptive governance that revises its own
 rules and not only its parameters. Status and stage are the owner's.
+
+## Note of 2026-12-09: done
+
+<!-- inactive-ok-block: CLAIM-1018 CLAIM-1091 ADR-tmpzir9r — Proposed or new; the evidence the closing cites, and the decision on pre-registration -->
+Marked Done at the owner's word of 2026-12-09, in the closing of the leads whose own "What would count" the triage of that date found met: its criterion was met in a simulation, run before [ADR-tmpzir9r](../decisions.d/ADR-tmpzir9r.md) required a pre-registration, so closing it records that the work was done and promotes nothing. Evidence: [CASE-415](../cases.d/CASE-415.md), [CLAIM-1194](../claims.d/CLAIM-1194.md), [CLAIM-1077](../claims.d/CLAIM-1077.md). What remains: Owner's choice [CLAIM-1091](../claims.d/CLAIM-1091.md) vs [CLAIM-1018](../claims.d/CLAIM-1018.md); real testbed. Further work on it would be a new lead.

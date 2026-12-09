@@ -1,10 +1,15 @@
 ---
 number: 90
-status: Open
+status: Done
 formerly:
 - LEAD-tmpfk582
 title: 'Build the coupled meaning-influence model with its linearization, and place a reduced form of it inside its predecessor models or find a phenomenon it produces that they cannot'
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-09'
+  note: >-
+    Done at the owner's word of 2026-12-09: its criterion was met in a simulation, run before ADR-tmpzir9r required a pre-registration, so closing it records that the work was done and promotes nothing.
 stage: specified
 delegation: agent
 urgency: medium
@@ -66,3 +71,8 @@ status or stage is changed here.
 ## Note of 2026-11-22: built, linearized and compared, in [CASE-363](../cases.d/CASE-363.md)
 
 The lead was carried out the same day. [CASE-363](../cases.d/CASE-363.md) writes [CASE-092](../cases.d/CASE-092.md)'s model as an agent-level simulation and reduces it to its mean field (code and tests in scratch/studies/lead-090/). Its linearization is [CASE-099](../cases.d/CASE-099.md)'s, with the threshold gσ² > 2(1 − φ(1 − ε)), free of the conferral memory and the meaning rate ([CLAIM-947](../claims.d/CLAIM-947.md)). The reduced form is exactly a weighted-averaging model with two stubborn sources and weights adapting toward an agreement kernel, smooth bounded confidence on a balanced corpus; against fixed-weight models, DeGroot–Friedkin, Friedkin 2011 and Gaussian bounded confidence it produces authority chosen by the initial interpretation and switched by the evidence with hysteresis ([CLAIM-948](../claims.d/CLAIM-948.md)). Both halves of "What would count" are met, for different predecessors; which one answers [QUESTION-117](../questions.d/QUESTION-117.md) depends on whether its "adaptive networks" names the class or the read works, set out in [CLAIM-948](../claims.d/CLAIM-948.md) for the owner. What the reduction leaves out (role-indexed authority, turnover, more operators) is not done here. No status or stage is changed.
+
+## Note of 2026-12-09: done
+
+<!-- inactive-ok-block: ADR-tmpzir9r — Proposed or new; the evidence the closing cites, and the decision on pre-registration -->
+Marked Done at the owner's word of 2026-12-09, in the closing of the leads whose own "What would count" the triage of that date found met: its criterion was met in a simulation, run before [ADR-tmpzir9r](../decisions.d/ADR-tmpzir9r.md) required a pre-registration, so closing it records that the work was done and promotes nothing. Evidence: [CASE-363](../cases.d/CASE-363.md), [CLAIM-947](../claims.d/CLAIM-947.md), [CLAIM-948](../claims.d/CLAIM-948.md): both halves met. What remains: Owner reads "adaptive networks"; omitted features. Further work on it would be a new lead.
