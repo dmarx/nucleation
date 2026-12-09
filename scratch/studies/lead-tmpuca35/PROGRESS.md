@@ -83,3 +83,4 @@ level), tmpla60c (part 3: Birch); ARGs tmpsjc1y, tmpcc771, tmpn2a7o,
 tmptn7mq. Filed: Darwin (NOTE, THEORY, LIT-4091 v2).
 Filed: Nagasawa (NOTE, THEORY, LIT-4102 v2).
 Filed: Schopenhauer (NOTE, THEORY, LIT-3962 v2).
+Filed: Gould and Wille Unavailable; Rolston 1988 Unavailable with neighbour LIT-tmpqoeh9 (to file).
