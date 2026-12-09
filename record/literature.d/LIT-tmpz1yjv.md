@@ -36,9 +36,9 @@ summary: >-
   pervasive networks of dependence and appropriation agents exist
   within, and argues that their ubiquity warrants hesitation before
   condemning parasitic relations, which are not thereby all justified.
-  Unverified until read. It bears on CLAIM-690 (control of terms sorts
-  dependence), QUESTION-468 (how the record identifies exploitation)
-  and QUESTION-tmp9eh28 (whether exploitation as a precondition of the
+  Unverified until read. It bears on [CLAIM-690](../claims.d/CLAIM-690.md) (control of terms sorts
+  dependence), [QUESTION-468](../questions.d/QUESTION-468.md) (how the record identifies exploitation)
+  and [QUESTION-tmp9eh28](../questions.d/QUESTION-tmp9eh28.md) (whether exploitation as a precondition of the
   exploiter's existence changes the verdict), the temporary codes
   being entries this filing adds.
 ---
@@ -60,8 +60,8 @@ calls it particularly relevant: building on Serres, it treats general
 parasitism, the pervasive networks of dependence and appropriation
 agents exist within, and argues that their ubiquity warrants hesitation
 before condemning parasitic relations, which are not thereby all
-justified; unverified until read. It bears on CLAIM-690 (control of
-terms sorts dependence), QUESTION-468 (how the record identifies
-exploitation) and QUESTION-tmp9eh28 (whether exploitation as a
+justified; unverified until read. It bears on [CLAIM-690](../claims.d/CLAIM-690.md) (control of
+terms sorts dependence), [QUESTION-468](../questions.d/QUESTION-468.md) (how the record identifies
+exploitation) and [QUESTION-tmp9eh28](../questions.d/QUESTION-tmp9eh28.md) (whether exploitation as a
 precondition of the exploiter's existence changes the verdict), the
 temporary codes being entries this filing adds.

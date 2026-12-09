@@ -99,8 +99,8 @@ proliferates while the organism fails, and "What constitutes success at one
 level can constitute catastrophic failure at another."
 
 The whole in A19 is a lineage, an evolutionary population and not an
-organization in TERM-074's first sense, so the instance widens this claim's
-range of wholes rather than adding to its support. CLAIM-075's disclaimer
+organization in [TERM-074](../terms.d/TERM-074.md)'s first sense, so the instance widens this claim's
+range of wholes rather than adding to its support. [CLAIM-075](CLAIM-075.md)'s disclaimer
 (viability does not settle what ought to persist) covers A's "moral
 legitimacy" half. No change proposed. The note is the assistant's (Claude,
 in this session).

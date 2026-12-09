@@ -32,7 +32,7 @@ summary: >-
   (chiefly "Estranged Labour") alienation as productive activity directed
   toward purposes not experienced or controlled as one's own, an analogue
   the source draws; unverified until read. It bears, as an analogy, on
-  CLAIM-1962 and on CASE-tmpcn10w (the conscious host).
+  [CLAIM-1962](../claims.d/CLAIM-1962.md) and on [CASE-tmpcn10w](../cases.d/CASE-tmpcn10w.md) (the conscious host).
 ---
 
 <!-- inactive-ok-file: CLAIM-1962 — Proposed; cited as what the unread work bears on, nothing rests on it -->
@@ -52,4 +52,4 @@ nothing. In the exchange "Parasitic life strategies" (A23) the assistant
 names it as reporting (chiefly "Estranged Labour") alienation as productive
 activity directed toward purposes not experienced or controlled as one's
 own, an analogue the source draws; unverified until read. It bears, as an
-analogy, on CLAIM-1962 and on CASE-tmpcn10w (the conscious host).
+analogy, on [CLAIM-1962](../claims.d/CLAIM-1962.md) and on [CASE-tmpcn10w](../cases.d/CASE-tmpcn10w.md) (the conscious host).

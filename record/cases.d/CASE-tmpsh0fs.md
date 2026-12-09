@@ -22,11 +22,11 @@ summary: >-
   at the owner's U3: a morally conscious obligate parasite must either
   harm its host or die. A frames it with "ought implies can" and labels it
   an application of Kant's framework, not Kant's. The record holds a
-  reading that denies that frame in the relevant form, THEORY-1914
+  reading that denies that frame in the relevant form, [THEORY-1914](../theory.d/THEORY-1914.md)
   (Tessman), and the case reads differently under it; that reading, in
   "What it can show", is the assistant's. The case is A's. The wording is
   A's (ChatGPT, at A5 of the exchange "Parasitic life strategies"), except
-  the section on THEORY-1914, which is the assistant's (Claude, in this
+  the section on [THEORY-1914](../theory.d/THEORY-1914.md), which is the assistant's (Claude, in this
   session).
 ---
 
@@ -56,7 +56,7 @@ obligation to do both, and A concludes: "Biological necessity may excuse
 certain conduct without establishing that the conduct is morally
 permissible."
 
-The record holds a reading that cuts this frame differently. THEORY-1914
+The record holds a reading that cuts this frame differently. [THEORY-1914](../theory.d/THEORY-1914.md)
 (Tessman) holds that "Nonnegotiable moral requirements remain binding even
 when they become impossible to fulfill", and that a party bound by one
 "may rightly put her own needs first, at the cost of unavoidable failure".
@@ -70,5 +70,5 @@ this; the reading is the assistant's.
 
 Fictional standing: the case shows what follows from stipulations, not
 that any organism is in this predicament. Real obligate parasites are not
-morally conscious, and whether a host has the standing TERM-123 requires
-is a further question (QUESTION-tmp9eh28).
+morally conscious, and whether a host has the standing [TERM-123](../terms.d/TERM-123.md) requires
+is a further question ([QUESTION-tmp9eh28](../questions.d/QUESTION-tmp9eh28.md)).

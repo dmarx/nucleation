@@ -13,10 +13,6 @@ bears_on:
 - QUESTION-tmp9eh28
 illustrates:
 - CLAIM-tmppbia4
-witnesses:
-- DISTINCTION-tmpt6bmi
-variants:
-- CASE-tmpnx3am
 summary: >-
   A5 of the exchange "Parasitic life strategies" (ChatGPT, 2026-12-08), "A
   further thought experiment: the ethical vampire", at the owner's U3: a
@@ -25,7 +21,7 @@ summary: >-
   seven traditions' possible answers, labelled hypothetical, and
   concludes that the vampire is innocent, harmful, justified in wanting to
   live and without an unconditional right to the means. A7 §V varies it
-  (CASE-tmpnx3am). The wording is A's (ChatGPT, at A5 of the exchange
+  ([CASE-tmpnx3am](CASE-tmpnx3am.md)). The wording is A's (ChatGPT, at A5 of the exchange
   "Parasitic life strategies").
 ---
 
@@ -56,9 +52,9 @@ means of that survival.**"
 ## What it can show
 
 It is the case on which need and entitlement to take come apart
-(DISTINCTION-tmpt6bmi): the vampire's need is as great as need can be,
+([DISTINCTION-tmpt6bmi](../distinctions.d/DISTINCTION-tmpt6bmi.md)): the vampire's need is as great as need can be,
 and A's verdict is that it still holds no unconditional claim to the
-blood. It illustrates CLAIM-tmppbia4, that the four descriptions are
+blood. It illustrates [CLAIM-tmppbia4](../claims.d/CLAIM-tmppbia4.md), that the four descriptions are
 consistent.
 
 It cannot show which tradition is right: the case is built so that every

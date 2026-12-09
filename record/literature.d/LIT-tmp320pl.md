@@ -32,8 +32,8 @@ summary: >-
   relations, whose object is productive agency rather than its products;
   the exchange keeps dependency, exploitation, domination, exploitative
   domination and structural exploitation apart; unverified until read. It
-  bears on TERM-123 and TERM-124 (domination as a capacity to set terms,
-  used or not), CLAIM-682 (the three-condition test for dominating
+  bears on [TERM-123](../terms.d/TERM-123.md) and [TERM-124](../terms.d/TERM-124.md) (domination as a capacity to set terms,
+  used or not), [CLAIM-682](../claims.d/CLAIM-682.md) (the three-condition test for dominating
   dependence) and the claim this filing adds, that a relation can be
   stably mutualistic and still dominating.
 ---
@@ -57,7 +57,7 @@ instrumentalization of another's vulnerability within systematic power
 relations, whose object is productive agency rather than its products; the
 exchange keeps dependency, exploitation, domination, exploitative domination
 and structural exploitation apart; unverified until read. It bears on
-TERM-123 and TERM-124 (domination as a capacity to set terms, used or not),
-CLAIM-682 (the three-condition test for dominating dependence) and the claim
+[TERM-123](../terms.d/TERM-123.md) and [TERM-124](../terms.d/TERM-124.md) (domination as a capacity to set terms, used or not),
+[CLAIM-682](../claims.d/CLAIM-682.md) (the three-condition test for dominating dependence) and the claim
 this filing adds, that a relation can be stably mutualistic and still
 dominating.

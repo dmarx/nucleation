@@ -37,10 +37,10 @@ summary: >-
   what defensive harm may be inflicted on someone responsible for such
   distributed injuries; A25 pairs it with Parfit's "Five Mistakes in
   Moral Mathematics" as the normative side of distributed harm.
-  Unverified until read. It bears on QUESTION-tmpuiadc (a joint right
-  of defence against negligible harms), CASE-tmpodqth (a million
-  one-dollar extractions), THEORY-561 (moral thresholds make group
-  good non-additive) and QUESTION-tmp89zdr (whether the scale at which
+  Unverified until read. It bears on [QUESTION-tmpuiadc](../questions.d/QUESTION-tmpuiadc.md) (a joint right
+  of defence against negligible harms), [CASE-tmpodqth](../cases.d/CASE-tmpodqth.md) (a million
+  one-dollar extractions), [THEORY-561](../theory.d/THEORY-561.md) (moral thresholds make group
+  good non-additive) and [QUESTION-tmp89zdr](../questions.d/QUESTION-tmp89zdr.md) (whether the scale at which
   harms are represented decides whether they constrain), the temporary
   codes being entries this filing adds.
 ---
@@ -65,9 +65,9 @@ asks whether negligible harms to each of many can be as serious as a
 substantial harm to one, and what defensive harm may be inflicted on
 someone responsible for such distributed injuries; A25 pairs it with
 Parfit's "Five Mistakes in Moral Mathematics" as the normative side of
-distributed harm; unverified until read. It bears on QUESTION-tmpuiadc
-(a joint right of defence against negligible harms), CASE-tmpodqth (a
-million one-dollar extractions), THEORY-561 (moral thresholds make group
-good non-additive) and QUESTION-tmp89zdr (whether the scale at which
+distributed harm; unverified until read. It bears on [QUESTION-tmpuiadc](../questions.d/QUESTION-tmpuiadc.md)
+(a joint right of defence against negligible harms), [CASE-tmpodqth](../cases.d/CASE-tmpodqth.md) (a
+million one-dollar extractions), [THEORY-561](../theory.d/THEORY-561.md) (moral thresholds make group
+good non-additive) and [QUESTION-tmp89zdr](../questions.d/QUESTION-tmp89zdr.md) (whether the scale at which
 harms are represented decides whether they constrain), the temporary
 codes being entries this filing adds.

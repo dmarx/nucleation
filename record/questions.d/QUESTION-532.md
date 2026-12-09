@@ -89,11 +89,11 @@ question's second ground, control over essential conditions, joined to a
 third the question does not name, voluntary assumption.
 
 **Leaves open.** Adopting a companion animal cannot be the matched pair the
-question asks for in the manner of CASE-256: the keeper's control is what
+question asks for in the manner of [CASE-256](../cases.d/CASE-256.md): the keeper's control is what
 makes the animal vulnerable to the keeper, so control, assumption and
 vulnerability rise together, and the same duties follow on Goodin's
-vulnerability ground (THEORY-2406) and on Collins's dependency principle
-(THEORY-2372), and on CLAIM-671's strengthened responsibility where an
+vulnerability ground ([THEORY-2406](../theory.d/THEORY-2406.md)) and on Collins's dependency principle
+([THEORY-2372](../theory.d/THEORY-2372.md)), and on [CLAIM-671](../claims.d/CLAIM-671.md)'s strengthened responsibility where an
 agent increases another's vulnerability. A test would need control or
 assumption without added vulnerability (a keeper whose control leaves the
 animal's alternatives as they were), which A does not supply. No change

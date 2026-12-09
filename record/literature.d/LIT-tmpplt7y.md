@@ -36,10 +36,10 @@ summary: >-
   the Collège de France, 1977-78. Ed. Michel Senellart. Palgrave
   Macmillan. In the exchange "Parasitic life strategies", A25 ranks it
   ninth, for pastoral power and governance through the maintenance of
-  life. Unverified until read. It bears on CLAIM-1656 (benign
-  operation cannot show the absence of domination), QUESTION-tmpmm6v3
+  life. Unverified until read. It bears on [CLAIM-1656](../claims.d/CLAIM-1656.md) (benign
+  operation cannot show the absence of domination), [QUESTION-tmpmm6v3](../questions.d/QUESTION-tmpmm6v3.md)
   (a relationship that makes itself necessary while weakening its
-  participants' control of its terms) and CLAIM-tmp48a4h (a
+  participants' control of its terms) and [CLAIM-tmp48a4h](../claims.d/CLAIM-tmp48a4h.md) (a
   relationship can transform the parties whose interests supply its
   evaluation), the temporary codes being entries this filing adds.
 ---
@@ -58,9 +58,9 @@ Collège de France, 1977-78. Ed. Michel Senellart. Palgrave Macmillan.
 Deferred, pending the owner's choice of which to read. Unread, it
 grounds nothing. In the exchange "Parasitic life strategies" (A25), A25
 ranks it ninth, for pastoral power and governance through the
-maintenance of life; unverified until read. It bears on CLAIM-1656
+maintenance of life; unverified until read. It bears on [CLAIM-1656](../claims.d/CLAIM-1656.md)
 (benign operation cannot show the absence of domination),
-QUESTION-tmpmm6v3 (a relationship that makes itself necessary while
-weakening its participants' control of its terms) and CLAIM-tmp48a4h (a
+[QUESTION-tmpmm6v3](../questions.d/QUESTION-tmpmm6v3.md) (a relationship that makes itself necessary while
+weakening its participants' control of its terms) and [CLAIM-tmp48a4h](../claims.d/CLAIM-tmp48a4h.md) (a
 relationship can transform the parties whose interests supply its
 evaluation), the temporary codes being entries this filing adds.

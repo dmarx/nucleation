@@ -31,12 +31,12 @@ summary: >-
   behavioural manipulation fungal cells had extensively invaded the ant's
   body and formed interconnected networks around muscle tissue but had not
   physically invaded its brain; unverified until read. It is the primary
-  report behind CASE-244's "physically uninvaded" and bears on THEORY-1716
+  report behind [CASE-244](../cases.d/CASE-244.md)'s "physically uninvaded" and bears on [THEORY-1716](../theory.d/THEORY-1716.md)
   (Ophiocordyceps steers ants without neural damage), whose promote_when
   asks for an independent study confirming intact nervous tissue; and on
-  QUESTION-455 (can one organism impose its goals on another; the
-  owner's), CASE-244 (Toxoplasma gondii and ant-manipulating fungi),
-  CLAIM-660, and CASE-tmpcn10w (the conscious host).
+  [QUESTION-455](../questions.d/QUESTION-455.md) (can one organism impose its goals on another; the
+  owner's), [CASE-244](../cases.d/CASE-244.md) (Toxoplasma gondii and ant-manipulating fungi),
+  [CLAIM-660](../claims.d/CLAIM-660.md), and [CASE-tmpcn10w](../cases.d/CASE-tmpcn10w.md) (the conscious host).
 ---
 
 <!-- inactive-ok-file: CASE-244 — Proposed; cited as what the unread work bears on, nothing rests on it -->
@@ -58,9 +58,9 @@ nothing. In the exchange "Parasitic life strategies" (A23) the assistant
 names it as reporting that at the stage of behavioural manipulation fungal
 cells had extensively invaded the ant's body and formed interconnected
 networks around muscle tissue but had not physically invaded its brain;
-unverified until read. It is the primary report behind CASE-244's
-"physically uninvaded" and bears on THEORY-1716 (Ophiocordyceps steers ants
+unverified until read. It is the primary report behind [CASE-244](../cases.d/CASE-244.md)'s
+"physically uninvaded" and bears on [THEORY-1716](../theory.d/THEORY-1716.md) (Ophiocordyceps steers ants
 without neural damage), whose promote_when asks for an independent study
-confirming intact nervous tissue; and on QUESTION-455 (can one organism
-impose its goals on another; the owner's), CASE-244 (Toxoplasma gondii and
-ant-manipulating fungi), CLAIM-660, and CASE-tmpcn10w (the conscious host).
+confirming intact nervous tissue; and on [QUESTION-455](../questions.d/QUESTION-455.md) (can one organism
+impose its goals on another; the owner's), [CASE-244](../cases.d/CASE-244.md) (Toxoplasma gondii and
+ant-manipulating fungi), [CLAIM-660](../claims.d/CLAIM-660.md), and [CASE-tmpcn10w](../cases.d/CASE-tmpcn10w.md) (the conscious host).

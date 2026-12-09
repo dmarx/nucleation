@@ -30,9 +30,9 @@ summary: >-
   as reporting forms of power that produce useful capacities while
   subordinating the beings that have them, power that organizes and
   appropriates capacities rather than destroying them; unverified until
-  read. It bears, as an analogy the source flags as such, on CLAIM-404
-  (governed from outside without decisions made for it), on CLAIM-1962,
-  and on CASE-tmpcn10w (the conscious host).
+  read. It bears, as an analogy the source flags as such, on [CLAIM-404](../claims.d/CLAIM-404.md)
+  (governed from outside without decisions made for it), on [CLAIM-1962](../claims.d/CLAIM-1962.md),
+  and on [CASE-tmpcn10w](../cases.d/CASE-tmpcn10w.md) (the conscious host).
 ---
 
 <!-- inactive-ok-file: CLAIM-1962 — Proposed; cited as what the unread work bears on, nothing rests on it -->
@@ -52,6 +52,6 @@ nothing. In the exchange "Parasitic life strategies" (A23) the assistant
 names it as reporting forms of power that produce useful capacities while
 subordinating the beings that have them, power that organizes and
 appropriates capacities rather than destroying them; unverified until read.
-It bears, as an analogy the source flags as such, on CLAIM-404 (governed
-from outside without decisions made for it), on CLAIM-1962, and on
-CASE-tmpcn10w (the conscious host).
+It bears, as an analogy the source flags as such, on [CLAIM-404](../claims.d/CLAIM-404.md) (governed
+from outside without decisions made for it), on [CLAIM-1962](../claims.d/CLAIM-1962.md), and on
+[CASE-tmpcn10w](../cases.d/CASE-tmpcn10w.md) (the conscious host).

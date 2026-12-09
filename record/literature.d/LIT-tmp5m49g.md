@@ -43,10 +43,10 @@ summary: >-
   value, host dependence to workers' dependence on access to
   productive resources), concluding that parasitic relations can be
   embedded in institutions independently of individual intentions.
-  Unverified until read. It bears on TERM-123 (exploitation, relative
-  to a declared standard), CLAIM-670 (an arrangement can produce
-  exploitable dependence), CLAIM-1656 (benign operation cannot show
-  the absence of domination) and CASE-tmp1kjs3 (the ethical vampire),
+  Unverified until read. It bears on [TERM-123](../terms.d/TERM-123.md) (exploitation, relative
+  to a declared standard), [CLAIM-670](../claims.d/CLAIM-670.md) (an arrangement can produce
+  exploitable dependence), [CLAIM-1656](../claims.d/CLAIM-1656.md) (benign operation cannot show
+  the absence of domination) and [CASE-tmp1kjs3](../cases.d/CASE-tmp1kjs3.md) (the ethical vampire),
   the temporary codes being entries this filing adds.
 ---
 
@@ -71,8 +71,8 @@ draws a table of analogies (host metabolism to productive labour,
 nutrient extraction to appropriation of surplus value, host dependence
 to workers' dependence on access to productive resources), concluding
 that parasitic relations can be embedded in institutions independently
-of individual intentions; unverified until read. It bears on TERM-123
-(exploitation, relative to a declared standard), CLAIM-670 (an
-arrangement can produce exploitable dependence), CLAIM-1656 (benign
-operation cannot show the absence of domination) and CASE-tmp1kjs3 (the
+of individual intentions; unverified until read. It bears on [TERM-123](../terms.d/TERM-123.md)
+(exploitation, relative to a declared standard), [CLAIM-670](../claims.d/CLAIM-670.md) (an
+arrangement can produce exploitable dependence), [CLAIM-1656](../claims.d/CLAIM-1656.md) (benign
+operation cannot show the absence of domination) and [CASE-tmp1kjs3](../cases.d/CASE-tmp1kjs3.md) (the
 ethical vampire), the temporary codes being entries this filing adds.

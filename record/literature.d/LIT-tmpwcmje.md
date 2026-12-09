@@ -30,7 +30,7 @@ summary: >-
   as an evolutionary bargain rather than a unilateral human conquest; the
   exchange's own point is that a lineage's success does not establish the
   legitimacy of its members' conditions; unverified until read. It bears
-  on CLAIM-060 (a whole's success does not establish its parts' good),
+  on [CLAIM-060](../claims.d/CLAIM-060.md) (a whole's success does not establish its parts' good),
   which states the exchange's point.
 ---
 
@@ -49,5 +49,5 @@ nothing. In the exchange "Parasitic life strategies" (A19, line 3210), the
 primary reading for domestication as an evolutionary bargain rather than a
 unilateral human conquest; the exchange's own point is that a lineage's
 success does not establish the legitimacy of its members' conditions;
-unverified until read. It bears on CLAIM-060 (a whole's success does not
+unverified until read. It bears on [CLAIM-060](../claims.d/CLAIM-060.md) (a whole's success does not
 establish its parts' good), which states the exchange's point.

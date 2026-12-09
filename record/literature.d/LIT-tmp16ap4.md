@@ -32,8 +32,8 @@ summary: >-
   the Other Animals. Oxford University Press. In the exchange
   "Parasitic life strategies", A25 ranks it tenth, for creation ethics
   and authority over forms of existence. Unverified until read. It
-  bears on CASE-tmpimi7r (domestication transforms the capacities of
-  the domesticated) and CLAIM-tmp48a4h (a relationship can transform
+  bears on [CASE-tmpimi7r](../cases.d/CASE-tmpimi7r.md) (domestication transforms the capacities of
+  the domesticated) and [CLAIM-tmp48a4h](../claims.d/CLAIM-tmp48a4h.md) (a relationship can transform
   the parties whose interests supply its evaluation), the temporary
   codes being entries this filing adds.
 ---
@@ -52,8 +52,8 @@ Other Animals. Oxford University Press.
 Deferred, pending the owner's choice of which to read. Unread, it
 grounds nothing. In the exchange "Parasitic life strategies" (A25), A25
 ranks it tenth, for creation ethics and authority over forms of
-existence; unverified until read. It bears on CASE-tmpimi7r
+existence; unverified until read. It bears on [CASE-tmpimi7r](../cases.d/CASE-tmpimi7r.md)
 (domestication transforms the capacities of the domesticated) and
-CLAIM-tmp48a4h (a relationship can transform the parties whose interests
+[CLAIM-tmp48a4h](../claims.d/CLAIM-tmp48a4h.md) (a relationship can transform the parties whose interests
 supply its evaluation), the temporary codes being entries this filing
 adds.

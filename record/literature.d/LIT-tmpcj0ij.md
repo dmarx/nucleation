@@ -44,7 +44,7 @@ summary: >-
   the ethics of species extinctions. It bears on the exchange's part
   on the deliberate extinction of a parasitic species. Extinction
   ethics has no line on the record; the nearest entries are the
-  dependence-and-domination line's CLAIM-713 and CLAIM-690, on what a
+  dependence-and-domination line's [CLAIM-713](../claims.d/CLAIM-713.md) and [CLAIM-690](../claims.d/CLAIM-690.md), on what a
   parasite takes from a host. What the source says of the work is
   unverified until read.
 ---
@@ -62,5 +62,5 @@ Anna Wienhues, Patrik Baard, Alfonso Donoso and Markku Oksanen (2023), *Cambridg
 Deferred. Unread, it grounds nothing. Named in A13 summary table (line
 2252). It bears on the exchange's part on the deliberate extinction of a
 parasitic species. Extinction ethics has no line on the record; the nearest
-entries are the dependence-and-domination line's CLAIM-713 and CLAIM-690, on
+entries are the dependence-and-domination line's [CLAIM-713](../claims.d/CLAIM-713.md) and [CLAIM-690](../claims.d/CLAIM-690.md), on
 what a parasite takes from a host.

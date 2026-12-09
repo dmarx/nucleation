@@ -35,7 +35,7 @@ summary: >-
   advantage confers no immunity, every exploiter can become another's
   resource. It bears on the hyperparasitoid part of the exchange,
   nested exploitation, and through it on the dependence-and-domination
-  line: CLAIM-713 and CLAIM-690, and QUESTION-455 and CASE-244 on
+  line: [CLAIM-713](../claims.d/CLAIM-713.md) and [CLAIM-690](../claims.d/CLAIM-690.md), and [QUESTION-455](../questions.d/QUESTION-455.md) and [CASE-244](../cases.d/CASE-244.md) on
   parasites that redirect a host. What the source says of the work is
   unverified until read.
 ---
@@ -54,5 +54,5 @@ Jonathan Swift (1733), *On Poetry: A Rapsody*.
 
 Deferred. Unread, it grounds nothing. Named in A11 §8 (line 1588). It bears
 on the hyperparasitoid part of the exchange, nested exploitation, and
-through it on the dependence-and-domination line: CLAIM-713 and CLAIM-690,
-and QUESTION-455 and CASE-244 on parasites that redirect a host.
+through it on the dependence-and-domination line: [CLAIM-713](../claims.d/CLAIM-713.md) and [CLAIM-690](../claims.d/CLAIM-690.md),
+and [QUESTION-455](../questions.d/QUESTION-455.md) and [CASE-244](../cases.d/CASE-244.md) on parasites that redirect a host.

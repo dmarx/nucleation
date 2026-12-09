@@ -33,9 +33,9 @@ summary: >-
   Environmental Values 6(4): 411-425. In the exchange "Parasitic life
   strategies", A25 ranks it fourth among the works to read, for
   historically produced dependency and the obligations it brings.
-  Unverified until read. It bears on CLAIM-670 (an arrangement can
-  produce exploitable dependence), CASE-tmpimi7r (domestication
-  transforms the capacities of the domesticated) and QUESTION-tmpmm6v3
+  Unverified until read. It bears on [CLAIM-670](../claims.d/CLAIM-670.md) (an arrangement can
+  produce exploitable dependence), [CASE-tmpimi7r](../cases.d/CASE-tmpimi7r.md) (domestication
+  transforms the capacities of the domesticated) and [QUESTION-tmpmm6v3](../questions.d/QUESTION-tmpmm6v3.md)
   (a relationship that makes itself necessary while weakening its
   participants' control of its terms), the temporary codes being
   entries this filing adds.
@@ -58,8 +58,8 @@ Deferred, pending the owner's choice of which to read. Unread, it
 grounds nothing. In the exchange "Parasitic life strategies" (A25), A25
 ranks it fourth among the works to read, for historically produced
 dependency and the obligations it brings; unverified until read. It
-bears on CLAIM-670 (an arrangement can produce exploitable dependence),
-CASE-tmpimi7r (domestication transforms the capacities of the
-domesticated) and QUESTION-tmpmm6v3 (a relationship that makes itself
+bears on [CLAIM-670](../claims.d/CLAIM-670.md) (an arrangement can produce exploitable dependence),
+[CASE-tmpimi7r](../cases.d/CASE-tmpimi7r.md) (domestication transforms the capacities of the
+domesticated) and [QUESTION-tmpmm6v3](../questions.d/QUESTION-tmpmm6v3.md) (a relationship that makes itself
 necessary while weakening its participants' control of its terms), the
 temporary codes being entries this filing adds.

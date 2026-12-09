@@ -42,8 +42,8 @@ summary: >-
   extending Serres's account of dependence to humanity's dependence on
   the natural world, whose problem is not how to become independent
   but how to turn destructive dependency into sustainable reciprocity.
-  Unverified until read. It bears on CLAIM-690 (control of terms sorts
-  dependence) and QUESTION-468 (how the record identifies
+  Unverified until read. It bears on [CLAIM-690](../claims.d/CLAIM-690.md) (control of terms sorts
+  dependence) and [QUESTION-468](../questions.d/QUESTION-468.md) (how the record identifies
   exploitation).
 ---
 
@@ -65,5 +65,5 @@ A3 names it beside The Parasite; A5 reads it as extending Serres's
 account of dependence to humanity's dependence on the natural world,
 whose problem is not how to become independent but how to turn
 destructive dependency into sustainable reciprocity; unverified until
-read. It bears on CLAIM-690 (control of terms sorts dependence) and
-QUESTION-468 (how the record identifies exploitation).
+read. It bears on [CLAIM-690](../claims.d/CLAIM-690.md) (control of terms sorts dependence) and
+[QUESTION-468](../questions.d/QUESTION-468.md) (how the record identifies exploitation).

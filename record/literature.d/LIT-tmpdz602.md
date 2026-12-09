@@ -30,9 +30,9 @@ summary: >-
   attachment and parental-care mechanisms (infantile features, affiliative
   signals), so that pet keeping may be maladaptive; the source itself
   flags that no conscious manipulation is implied and that this is not a
-  moral verdict; unverified until read. It bears on CLAIM-660 (parasite
+  moral verdict; unverified until read. It bears on [CLAIM-660](../claims.d/CLAIM-660.md) (parasite
   control through the host's machinery is not intentional agency), whose
-  shape Archer's hypothesis has, on CLAIM-1656, and on CASE-tmpskphs (the
+  shape Archer's hypothesis has, on [CLAIM-1656](../claims.d/CLAIM-1656.md), and on [CASE-tmpskphs](../cases.d/CASE-tmpskphs.md) (the
   perfect pet keeper).
 ---
 
@@ -54,7 +54,7 @@ names it as reporting that pets may act as social parasites exploiting human
 attachment and parental-care mechanisms (infantile features, affiliative
 signals), so that pet keeping may be maladaptive; the source itself flags
 that no conscious manipulation is implied and that this is not a moral
-verdict; unverified until read. It bears on CLAIM-660 (parasite control
+verdict; unverified until read. It bears on [CLAIM-660](../claims.d/CLAIM-660.md) (parasite control
 through the host's machinery is not intentional agency), whose shape
-Archer's hypothesis has, on CLAIM-1656, and on CASE-tmpskphs (the perfect
+Archer's hypothesis has, on [CLAIM-1656](../claims.d/CLAIM-1656.md), and on [CASE-tmpskphs](../cases.d/CASE-tmpskphs.md) (the perfect
 pet keeper).

@@ -37,10 +37,10 @@ summary: >-
   2026-12-08), at the owner's U4 on micropredation: "**sustainable
   exploitation is not necessarily ethical exploitation**", made concrete by
   a vampire that feeds under five harm-minimizing constraints
-  (CASE-tmpnx3am). The record holds the sustainability half: CLAIM-075,
+  ([CASE-tmpnx3am](../cases.d/CASE-tmpnx3am.md)). The record holds the sustainability half: [CLAIM-075](CLAIM-075.md),
   that viability does not establish what ought to persist. It holds the
-  standard-relativity this claim's last clause uses in TERM-123, and the
-  structural parallel for domination in CLAIM-1656, that a benign record
+  standard-relativity this claim's last clause uses in [TERM-123](../terms.d/TERM-123.md), and the
+  structural parallel for domination in [CLAIM-1656](CLAIM-1656.md), that a benign record
   of operation cannot show its absence. None of them states the claim
   about harm. The last clause, tying the verdict to a declared standard, is
   the assistant's (Claude, in this session). The wording is A's (ChatGPT,
@@ -67,7 +67,7 @@ necessarily resolved its relationship to the autonomy of others."
 
 ## What the record adds
 
-TERM-123 makes an exploitation verdict relative to a standard declared
+[TERM-123](../terms.d/TERM-123.md) makes an exploitation verdict relative to a standard declared
 with it. Under a standard of consent or of entitlement the constrained
 vampire's feeding can fail however small the harm; under a standard of
 harm alone it may pass. So the claim is not that minimal-harm taking is
@@ -76,7 +76,7 @@ assistant's.
 
 ## On the record
 
-CLAIM-075 holds the same for viability: "Viability does not establish
-what ought to persist". CLAIM-1656 holds that a record of
+[CLAIM-075](CLAIM-075.md) holds the same for viability: "Viability does not establish
+what ought to persist". [CLAIM-1656](CLAIM-1656.md) holds that a record of
 benign operation cannot show the absence of domination. This claim adds
 the harm case.

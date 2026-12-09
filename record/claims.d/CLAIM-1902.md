@@ -94,9 +94,9 @@ elsewhere, taxed in delivery by the party that controls the route. A
 supplies a name and a lineage for the mechanism (Serres, unregistered
 here) and a general form, not evidence. Its last step, that embedded
 interception can stop being recognized as exploitation, is near
-CLAIM-614 (reproducing the non-legibility of a harm is a further wrong),
+[CLAIM-614](CLAIM-614.md) (reproducing the non-legibility of a harm is a further wrong),
 which the claim does not cite. A does not answer its own question; under
-TERM-123 the answer is relative to a declared standard, which this claim
+[TERM-123](../terms.d/TERM-123.md) the answer is relative to a declared standard, which this claim
 does not declare. The wording quoted is A's (ChatGPT, at A7); the
 connections are the assistant's (Claude, in this session). No change to
 the claim is proposed.

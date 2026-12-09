@@ -25,7 +25,7 @@ implementations: []
 summary: >-
   Tatjana Višak (2013), Palgrave Macmillan. In the exchange "Parasitic
   life strategies" (A19, line 3533), named on the replaceability argument;
-  unverified until read. It bears on THEORY-1610.
+  unverified until read. It bears on [THEORY-1610](../theory.d/THEORY-1610.md).
 ---
 
 # LIT-tmpli6bq: Killing Happy Animals: Explorations in Utilitarian Ethics
@@ -41,4 +41,4 @@ Tatjana Višak (2013), Palgrave Macmillan.
 Deferred, pending the owner's choice of which to read. Unread, it grounds
 nothing. In the exchange "Parasitic life strategies" (A19, line 3533), named
 on the replaceability argument; unverified until read. It bears on
-THEORY-1610.
+[THEORY-1610](../theory.d/THEORY-1610.md).

@@ -33,7 +33,7 @@ summary: >-
   harmful and culpable are four classifications that are not
   interchangeable, and an organism's legitimacy may be judged by history,
   behaviour or consequences; unverified until read. It bears by analogy on
-  CLAIM-661 (origin does not settle self-governance).
+  [CLAIM-661](../claims.d/CLAIM-661.md) (origin does not settle self-governance).
 ---
 
 <!-- inactive-ok-file: CLAIM-661 — Proposed; cited as what the unread work bears on, nothing rests on it -->
@@ -54,4 +54,4 @@ as essential reading on the philosophy of invasion biology, where
 non-native, invasive, harmful and culpable are four classifications that are
 not interchangeable, and an organism's legitimacy may be judged by history,
 behaviour or consequences; unverified until read. It bears by analogy on
-CLAIM-661 (origin does not settle self-governance).
+[CLAIM-661](../claims.d/CLAIM-661.md) (origin does not settle self-governance).

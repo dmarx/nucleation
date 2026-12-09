@@ -32,7 +32,7 @@ summary: >-
   Meet as primary reading for domestication as something not simply
   imposed by an already constituted humanity on other species, but a
   relation that transforms both; unverified until read. It bears on
-  CLAIM-1316.
+  [CLAIM-1316](../claims.d/CLAIM-1316.md).
 ---
 
 # LIT-tmpsmpod: The Companion Species Manifesto: Dogs, People, and Significant Otherness
@@ -50,4 +50,4 @@ nothing. In the exchange "Parasitic life strategies" (A19, line 3381), named
 with When Species Meet as primary reading for domestication as something not
 simply imposed by an already constituted humanity on other species, but a
 relation that transforms both; unverified until read. It bears on
-CLAIM-1316.
+[CLAIM-1316](../claims.d/CLAIM-1316.md).

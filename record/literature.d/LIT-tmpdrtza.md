@@ -31,7 +31,7 @@ summary: >-
   3485), recommended reading on "engineered compliance", an animal
   modified so that it no longer suffers in frustrating conditions, which
   raises whether welfare was improved or constitution altered to suit the
-  institution; unverified until read. It bears on CLAIM-674 (satisfied
+  institution; unverified until read. It bears on [CLAIM-674](../claims.d/CLAIM-674.md) (satisfied
   preferences do not show better lives).
 ---
 
@@ -50,5 +50,5 @@ nothing. In the exchange "Parasitic life strategies" (A19, line 3485),
 recommended reading on "engineered compliance", an animal modified so that
 it no longer suffers in frustrating conditions, which raises whether welfare
 was improved or constitution altered to suit the institution; unverified
-until read. It bears on CLAIM-674 (satisfied preferences do not show better
+until read. It bears on [CLAIM-674](../claims.d/CLAIM-674.md) (satisfied preferences do not show better
 lives).

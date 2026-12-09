@@ -28,12 +28,10 @@ summary: >-
   Robert Nozick (1974), Basic Books. In the exchange "Parasitic life
   strategies" (A17, line 2883), named against Hart on fair play:
   benefiting from a cooperative scheme without consenting to it is not
-  wrong in itself; unverified until read. It bears on QUESTION-538 and
-  LEAD-259, beside the held LIT-3223 and LIT-3206.
+  wrong in itself; unverified until read. It bears on [QUESTION-538](../questions.d/QUESTION-538.md) and
+  [LEAD-259](../leads.d/LEAD-259.md), beside the held [LIT-3223](LIT-3223.md) and [LIT-3206](LIT-3206.md).
 ---
 
-<!-- inactive-ok-file: LIT-3206 — Deferred; cited as what the unread work bears on, nothing rests on it -->
-<!-- inactive-ok-file: LIT-3223 — Deferred; cited as what the unread work bears on, nothing rests on it -->
 
 # LIT-tmph7478: Anarchy, State, and Utopia
 
@@ -49,4 +47,4 @@ Deferred, pending the owner's choice of which to read. Unread, it grounds
 nothing. In the exchange "Parasitic life strategies" (A17, line 2883), named
 against Hart on fair play: benefiting from a cooperative scheme without
 consenting to it is not wrong in itself; unverified until read. It bears on
-QUESTION-538 and LEAD-259, beside the held LIT-3223 and LIT-3206.
+[QUESTION-538](../questions.d/QUESTION-538.md) and [LEAD-259](../leads.d/LEAD-259.md), beside the held [LIT-3223](LIT-3223.md) and [LIT-3206](LIT-3206.md).

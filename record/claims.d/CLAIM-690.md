@@ -343,10 +343,10 @@ A17 §VII reports that captured workers resist (Czechowski and Godzińska,
 2015, as A describes them; the record has not read the work). A notes
 only that "subordinated participants can retain capacities that conflict
 with the interests of the system appropriating their labor". On this claim
-and CLAIM-682, resistance short of exit or renegotiation does not change
+and [CLAIM-682](CLAIM-682.md), resistance short of exit or renegotiation does not change
 who controls the terms.
 
 The dulotic colony as a case belongs to another filing of this exchange.
-CASE-tmpaokvl, a parasite that sustains the society it controls,
+[CASE-tmpaokvl](../cases.d/CASE-tmpaokvl.md), a parasite that sustains the society it controls,
 illustrates this claim. No change proposed. The note is the assistant's
 (Claude, in this session).

@@ -35,8 +35,8 @@ summary: >-
   cordyceps". A grades the dispossession of a conscious host in four
   degrees and names a harm "potentially distinct from physical suffering or
   death: agential dispossession". Degrees three and four are the
-  manipulation cases of THEORY-1118 and CASE-310 carried across an organism
-  boundary, where QUESTION-455 asks whether one organism can set another's
+  manipulation cases of [THEORY-1118](../theory.d/THEORY-1118.md) and [CASE-310](CASE-310.md) carried across an organism
+  boundary, where [QUESTION-455](../questions.d/QUESTION-455.md) asks whether one organism can set another's
   ends. The wording is A's (ChatGPT, at A23 of the exchange "Parasitic life
   strategies").
 ---
@@ -74,11 +74,11 @@ distinct from physical suffering or death: agential dispossession."
 That the destruction of an organism and the appropriation of its agency
 come apart, and that the second comes in degrees by which level of the
 host's control is lost: movement, action, motivation, self-identification.
-The fourth degree is the case THEORY-1118 says a mesh account must accept
-as free or exclude by history, and CASE-310 is the record's construction of
-it for a person; CLAIM-868 holds that at that degree only a formation record
-can tell the manipulated host from its twin. QUESTION-071 asks what such a
-record would have to hold. CLAIM-660 and CASE-244 are the real parasites,
+The fourth degree is the case [THEORY-1118](../theory.d/THEORY-1118.md) says a mesh account must accept
+as free or exclude by history, and [CASE-310](CASE-310.md) is the record's construction of
+it for a person; [CLAIM-868](../claims.d/CLAIM-868.md) holds that at that degree only a formation record
+can tell the manipulated host from its twin. [QUESTION-071](../questions.d/QUESTION-071.md) asks what such a
+record would have to hold. [CLAIM-660](../claims.d/CLAIM-660.md) and [CASE-244](CASE-244.md) are the real parasites,
 where control is shown and intentional agency is not.
 
 ## What it cannot show
@@ -88,4 +88,4 @@ parasite reaches degrees three or four, is open, as A says. Nor does it
 show that the harm it names is a harm: at the fourth degree the host may
 feel and endorse nothing amiss, and the case needs an account of interest
 that does not read the host's interests off its present endorsement, which
-is CLAIM-661's caution ("independently specified" interests).
+is [CLAIM-661](../claims.d/CLAIM-661.md)'s caution ("independently specified" interests).

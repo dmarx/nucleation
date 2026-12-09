@@ -30,9 +30,9 @@ summary: >-
   "Parasitic life strategies" (A21), the assistant names it as reporting
   that pedigree breeding fixes future beings' constitution by human
   aesthetic preference (brachycephaly, the Scottish Fold), a case of
-  creation ethics; unverified until read. It bears on CLAIM-1656 (benign
+  creation ethics; unverified until read. It bears on [CLAIM-1656](../claims.d/CLAIM-1656.md) (benign
   operation cannot show the absence of domination) and on the case this
-  filing adds, CASE-tmpskphs (the perfect pet keeper).
+  filing adds, [CASE-tmpskphs](../cases.d/CASE-tmpskphs.md) (the perfect pet keeper).
 ---
 
 # LIT-tmpvekbo: Our Whimsy, Their Welfare: On the Ethics of Pedigree-Breeding
@@ -50,5 +50,5 @@ nothing. In the exchange "Parasitic life strategies" (A21) the assistant
 names it as reporting that pedigree breeding fixes future beings'
 constitution by human aesthetic preference (brachycephaly, the Scottish
 Fold), a case of creation ethics; unverified until read. It bears on
-CLAIM-1656 (benign operation cannot show the absence of domination) and on
-the case this filing adds, CASE-tmpskphs (the perfect pet keeper).
+[CLAIM-1656](../claims.d/CLAIM-1656.md) (benign operation cannot show the absence of domination) and on
+the case this filing adds, [CASE-tmpskphs](../cases.d/CASE-tmpskphs.md) (the perfect pet keeper).

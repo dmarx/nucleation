@@ -34,7 +34,7 @@ summary: >-
   3417), the primary reading (English edition, 2016) against accounts in
   which domesticated animals are passive products of human intention:
   dependence does not eliminate agency, though some forms suppress it;
-  unverified until read. It bears on CLAIM-690 (control of terms sorts
+  unverified until read. It bears on [CLAIM-690](../claims.d/CLAIM-690.md) (control of terms sorts
   dependence, not magnitude) at a distance; "agency" is undefined in the
   exchange.
 ---
@@ -54,5 +54,5 @@ nothing. In the exchange "Parasitic life strategies" (A19, line 3417), the
 primary reading (English edition, 2016) against accounts in which
 domesticated animals are passive products of human intention: dependence
 does not eliminate agency, though some forms suppress it; unverified until
-read. It bears on CLAIM-690 (control of terms sorts dependence, not
+read. It bears on [CLAIM-690](../claims.d/CLAIM-690.md) (control of terms sorts dependence, not
 magnitude) at a distance; "agency" is undefined in the exchange.

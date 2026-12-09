@@ -58,6 +58,8 @@ summary: >-
   constraints on the controller, is the assistant's addition. The wording
   is A's (ChatGPT, at A54 of the exchange "Branch · Branch · Propose
   Executive Summaries"); adopting it is the owner's call.
+bears_on:
+- QUESTION-tmp0c365
 ---
 
 <!-- inactive-ok-file: TERM-124 — Proposed; the record's dispositional reading of domination and its policy-level construction, cited with their standing -->

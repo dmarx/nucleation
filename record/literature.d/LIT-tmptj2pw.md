@@ -30,9 +30,9 @@ summary: >-
   moral independence, self-determination and vulnerability, concluding
   that there are strong reasons to abolish it, the injustice lying in the
   distribution of power rather than in how benevolently it is exercised;
-  unverified until read. It bears on CLAIM-1656 (benign operation cannot
+  unverified until read. It bears on [CLAIM-1656](../claims.d/CLAIM-1656.md) (benign operation cannot
   show the absence of domination) and on the case this filing adds,
-  CASE-tmpskphs (the perfect pet keeper), and on THEORY-2379 (Pettit's
+  [CASE-tmpskphs](../cases.d/CASE-tmpskphs.md) (the perfect pet keeper), and on [THEORY-2379](../theory.d/THEORY-2379.md) (Pettit's
   kindly master).
 ---
 
@@ -54,7 +54,7 @@ names it as reporting pet keeping as a political institution open to
 objections from moral independence, self-determination and vulnerability,
 concluding that there are strong reasons to abolish it, the injustice lying
 in the distribution of power rather than in how benevolently it is
-exercised; unverified until read. It bears on CLAIM-1656 (benign operation
+exercised; unverified until read. It bears on [CLAIM-1656](../claims.d/CLAIM-1656.md) (benign operation
 cannot show the absence of domination) and on the case this filing adds,
-CASE-tmpskphs (the perfect pet keeper), and on THEORY-2379 (Pettit's kindly
+[CASE-tmpskphs](../cases.d/CASE-tmpskphs.md) (the perfect pet keeper), and on [THEORY-2379](../theory.d/THEORY-2379.md) (Pettit's kindly
 master).

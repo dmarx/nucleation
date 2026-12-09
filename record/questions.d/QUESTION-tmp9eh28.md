@@ -18,7 +18,7 @@ summary: >-
   exploitation cannot be given up without giving up existence, and lists
   the problems it raises; its six-proposition "paradox" and A7's closing
   contrast with micropredation are folded in here. The record's terms for
-  exploitation (TERM-123) and domination (TERM-124) were written for
+  exploitation ([TERM-123](../terms.d/TERM-123.md)) and domination ([TERM-124](../terms.d/TERM-124.md)) were written for
   arrangements among parties with standing, and neither says what follows
   when the exploiting party has no alternative. The cases filed with this
   question bear on it. The wording is A's (ChatGPT, at A5 of the exchange
@@ -53,16 +53,16 @@ everyone's expense, provided that no single individual pays too much?**"
 The question has three parts, which can come apart:
 
 1. **Classification.** Whether a relationship that the exploiter cannot
-   leave is exploitation at all. Under TERM-123 the verdict needs a
+   leave is exploitation at all. Under [TERM-123](../terms.d/TERM-123.md) the verdict needs a
    beneficiary, a party exploited with standing, terms and a declared
    standard; nothing in it turns on whether the beneficiary could do
-   otherwise. A biological host may lack the standing TERM-123 requires,
+   otherwise. A biological host may lack the standing [TERM-123](../terms.d/TERM-123.md) requires,
    so the question is sharpest for a conscious exploiter of a party with
    standing, as in the cases filed with it.
 2. **Excuse.** Whether necessity excuses the exploiter, and whether an
    excused exploiter acts permissibly. A5 §3 says necessity "may excuse
    certain conduct without establishing that the conduct is morally
-   permissible"; THEORY-1914 (Tessman) holds that a requirement can bind
+   permissible"; [THEORY-1914](../theory.d/THEORY-1914.md) (Tessman) holds that a requirement can bind
    where it cannot be met, which separates the two further.
 3. **The exploited party's standing.** Whether the exploiter's necessity
    narrows what the exploited may do in defence. A5 §4 reads Thomson's

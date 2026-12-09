@@ -32,9 +32,9 @@ summary: >-
   understood through their conatus, their striving to persevere; the
   distinction of activity from passivity, movement not being
   self-determination; unverified until read. It bears, as an analogy the
-  source draws, on QUESTION-455 (can one organism impose its goals on
-  another; the owner's), CASE-244 (Toxoplasma gondii and ant-manipulating
-  fungi) and on CASE-tmpcn10w (the conscious host).
+  source draws, on [QUESTION-455](../questions.d/QUESTION-455.md) (can one organism impose its goals on
+  another; the owner's), [CASE-244](../cases.d/CASE-244.md) (Toxoplasma gondii and ant-manipulating
+  fungi) and on [CASE-tmpcn10w](../cases.d/CASE-tmpcn10w.md) (the conscious host).
 ---
 
 <!-- inactive-ok-file: CASE-244 — Proposed; cited as what the unread work bears on, nothing rests on it -->
@@ -54,6 +54,6 @@ nothing. In the exchange "Parasitic life strategies" (A23) the assistant
 names it as reporting (Parts III and IV) beings understood through their
 conatus, their striving to persevere; the distinction of activity from
 passivity, movement not being self-determination; unverified until read. It
-bears, as an analogy the source draws, on QUESTION-455 (can one organism
-impose its goals on another; the owner's), CASE-244 (Toxoplasma gondii and
-ant-manipulating fungi) and on CASE-tmpcn10w (the conscious host).
+bears, as an analogy the source draws, on [QUESTION-455](../questions.d/QUESTION-455.md) (can one organism
+impose its goals on another; the owner's), [CASE-244](../cases.d/CASE-244.md) (Toxoplasma gondii and
+ant-manipulating fungi) and on [CASE-tmpcn10w](../cases.d/CASE-tmpcn10w.md) (the conscious host).

@@ -11,7 +11,7 @@ line:
 summary: >-
   A's, A25 §VIII of the exchange "Parasitic life strategies" (ChatGPT,
   2026-12-08), drawn from micropredation, whose harm is spread over many
-  hosts, each bearing little. It asks where CLAIM-523's legibility and
+  hosts, each bearing little. It asks where [CLAIM-523](../claims.d/CLAIM-523.md)'s legibility and
   efficacy fail for a harm that exists only in aggregate. The wording is
   A's (ChatGPT, at A25 of the exchange "Parasitic life strategies").
 ---
@@ -29,10 +29,10 @@ A25 §VIII:
 > effective authority over decisions.
 
 A's "Candidate research question" is this question, with "upon" for "on".
-CLAIM-523 holds that a discrepancy needs legibility, volitional efficacy and
+[CLAIM-523](../claims.d/CLAIM-523.md) holds that a discrepancy needs legibility, volitional efficacy and
 correctability to change what an organization does, and that any can fail.
 It does not say whether the grain at which harms are represented decides
-the first two for a harm small at each instance. THEORY-207 (Proposed) reads
+the first two for a harm small at each instance. [THEORY-207](../theory.d/THEORY-207.md) (Proposed) reads
 an allocation of network harms without fault, a different question:
 who answers, not whether the harm registers.
 
@@ -42,4 +42,4 @@ A case where the same aggregate harm becomes a constraint when represented
 at one grain and not at another, with everything else fixed. A25 names
 Parfit's "Five Mistakes in Moral Mathematics" and McMahan's "Defence
 Against Parfit's Torturers" as the normative literature; neither is
-registered. Parfit's Reasons and Persons is LIT-469, unavailable.
+registered. Parfit's Reasons and Persons is [LIT-469](../literature.d/LIT-469.md), unavailable.

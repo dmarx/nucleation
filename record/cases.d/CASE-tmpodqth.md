@@ -52,8 +52,8 @@ and that "Actual harms may not be linear".
 
 It holds the total fixed and lets the per-victim harm fall toward zero, so
 it separates the measures of a wrong (total, per victim) and the
-permissions of defence (individual, joint) that QUESTION-tmpuiadc asks
+permissions of defence (individual, joint) that [QUESTION-tmpuiadc](../questions.d/QUESTION-tmpuiadc.md) asks
 about. It is the one-agent, many-victims configuration; Parfit's Harmless
 Torturers, which A7 §4 cites alongside it, is many agents and many
-victims, and THEORY-561 (Floridi) treats many agents' small effects. It
+victims, and [THEORY-561](../theory.d/THEORY-561.md) (Floridi) treats many agents' small effects. It
 cannot say which measure is right.

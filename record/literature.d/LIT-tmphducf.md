@@ -29,7 +29,7 @@ summary: >-
   (A15, line 2430), named as essential reading on compassionate
   conservation, whether compassion for individual organisms can coexist
   with destroying organisms for ecological ends; unverified until read. It
-  bears on CLAIM-060 (a whole's success does not establish its parts'
+  bears on [CLAIM-060](../claims.d/CLAIM-060.md) (a whole's success does not establish its parts'
   good), here a population's good against its members'.
 ---
 
@@ -47,6 +47,6 @@ Deferred, pending the owner's choice of which to read. Unread, it grounds
 nothing. In the exchange "Parasitic life strategies" (A15, line 2430), named
 as essential reading on compassionate conservation, whether compassion for
 individual organisms can coexist with destroying organisms for ecological
-ends; unverified until read. It bears on CLAIM-060 (a whole's success does
+ends; unverified until read. It bears on [CLAIM-060](../claims.d/CLAIM-060.md) (a whole's success does
 not establish its parts' good), here a population's good against its
 members'.

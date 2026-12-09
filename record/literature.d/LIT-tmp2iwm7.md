@@ -40,7 +40,7 @@ summary: >-
   oneself. It bears on the exchange's part on the deliberate
   extinction of a parasitic species. Extinction ethics has no line on
   the record; the nearest entries are the dependence-and-domination
-  line's CLAIM-713 and CLAIM-690, on what a parasite takes from a
+  line's [CLAIM-713](../claims.d/CLAIM-713.md) and [CLAIM-690](../claims.d/CLAIM-690.md), on what a parasite takes from a
   host. What the source says of the work is unverified until read.
 ---
 
@@ -57,5 +57,5 @@ Paul W. Taylor (1986), Princeton University Press; 25th anniversary edition, 201
 Deferred. Unread, it grounds nothing. Named in A13 §8 (line 2013). It bears
 on the exchange's part on the deliberate extinction of a parasitic species.
 Extinction ethics has no line on the record; the nearest entries are the
-dependence-and-domination line's CLAIM-713 and CLAIM-690, on what a parasite
+dependence-and-domination line's [CLAIM-713](../claims.d/CLAIM-713.md) and [CLAIM-690](../claims.d/CLAIM-690.md), on what a parasite
 takes from a host.

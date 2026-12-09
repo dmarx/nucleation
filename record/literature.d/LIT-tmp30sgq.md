@@ -29,9 +29,9 @@ summary: >-
   comprehensive ethics of pet keeping, holding that loving animals and
   giving them ethically adequate conditions are different achievements,
   with an institutional critique of the pet trade; unverified until read.
-  It bears on CLAIM-1656 (benign operation cannot show the absence of
-  domination) and on the case this filing adds, CASE-tmpskphs (the perfect
-  pet keeper), and on CLAIM-1552.
+  It bears on [CLAIM-1656](../claims.d/CLAIM-1656.md) (benign operation cannot show the absence of
+  domination) and on the case this filing adds, [CASE-tmpskphs](../cases.d/CASE-tmpskphs.md) (the perfect
+  pet keeper), and on [CLAIM-1552](../claims.d/CLAIM-1552.md).
 ---
 
 # LIT-tmp30sgq: Run, Spot, Run: The Ethics of Keeping Pets
@@ -49,6 +49,6 @@ nothing. In the exchange "Parasitic life strategies" (A21) the assistant
 names it as reporting a comprehensive ethics of pet keeping, holding that
 loving animals and giving them ethically adequate conditions are different
 achievements, with an institutional critique of the pet trade; unverified
-until read. It bears on CLAIM-1656 (benign operation cannot show the absence
-of domination) and on the case this filing adds, CASE-tmpskphs (the perfect
-pet keeper), and on CLAIM-1552.
+until read. It bears on [CLAIM-1656](../claims.d/CLAIM-1656.md) (benign operation cannot show the absence
+of domination) and on the case this filing adds, [CASE-tmpskphs](../cases.d/CASE-tmpskphs.md) (the perfect
+pet keeper), and on [CLAIM-1552](../claims.d/CLAIM-1552.md).

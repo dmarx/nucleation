@@ -32,11 +32,11 @@ summary: >-
   reporting the extended phenotype: a gene's effects need not stop at the
   body of the organism carrying it, so that a parasite's genes can be
   expressed in its host's behaviour; anatomical ownership and evolutionary
-  function need not coincide; unverified until read. It bears on CLAIM-660
+  function need not coincide; unverified until read. It bears on [CLAIM-660](../claims.d/CLAIM-660.md)
   (selected adaptations of one organism controlling another's behaviour
-  through the host's machinery), on QUESTION-455 (can one organism impose
-  its goals on another; the owner's), CASE-244 (Toxoplasma gondii and
-  ant-manipulating fungi), and on CASE-tmpcn10w (the conscious host).
+  through the host's machinery), on [QUESTION-455](../questions.d/QUESTION-455.md) (can one organism impose
+  its goals on another; the owner's), [CASE-244](../cases.d/CASE-244.md) (Toxoplasma gondii and
+  ant-manipulating fungi), and on [CASE-tmpcn10w](../cases.d/CASE-tmpcn10w.md) (the conscious host).
 ---
 
 <!-- inactive-ok-file: CASE-244 — Proposed; cited as what the unread work bears on, nothing rests on it -->
@@ -57,8 +57,8 @@ nothing. In the exchange "Parasitic life strategies" (A23) the assistant
 names it as reporting the extended phenotype: a gene's effects need not stop
 at the body of the organism carrying it, so that a parasite's genes can be
 expressed in its host's behaviour; anatomical ownership and evolutionary
-function need not coincide; unverified until read. It bears on CLAIM-660
+function need not coincide; unverified until read. It bears on [CLAIM-660](../claims.d/CLAIM-660.md)
 (selected adaptations of one organism controlling another's behaviour
-through the host's machinery), on QUESTION-455 (can one organism impose its
-goals on another; the owner's), CASE-244 (Toxoplasma gondii and
-ant-manipulating fungi), and on CASE-tmpcn10w (the conscious host).
+through the host's machinery), on [QUESTION-455](../questions.d/QUESTION-455.md) (can one organism impose its
+goals on another; the owner's), [CASE-244](../cases.d/CASE-244.md) (Toxoplasma gondii and
+ant-manipulating fungi), and on [CASE-tmpcn10w](../cases.d/CASE-tmpcn10w.md) (the conscious host).

@@ -32,7 +32,7 @@ summary: >-
   necessarily entail philosophical justice". A21 §II and §VIII reach the
   same verdict for pet keeping ("A biologically mutualistic relationship
   can still be philosophically unjust"). The verdict is a corollary of
-  CLAIM-690 and CLAIM-1656, which the case illustrates. The construction
+  [CLAIM-690](../claims.d/CLAIM-690.md) and [CLAIM-1656](../claims.d/CLAIM-1656.md), which the case illustrates. The construction
   is A's (ChatGPT, at A17 of the exchange "Parasitic life strategies").
 ---
 
@@ -87,13 +87,13 @@ mutualism is either a fact about how the relation operates or a magnitude
 of dependence:
 
 - **Net benefit, persistence and stability** describe a record of
-  operation. CLAIM-1656 holds that no record in which the dependent party
+  operation. [CLAIM-1656](../claims.d/CLAIM-1656.md) holds that no record in which the dependent party
   never refuses or contests can show the absence of domination, since a
   controller bound not to alter its terms and one free to alter them that
-  refrains leave the same record. Domination there is TERM-124's
+  refrains leave the same record. Domination there is [TERM-124](../terms.d/TERM-124.md)'s
   capacity, "used or not".
 - **Host dependence on the parasite** is dependence running the other way.
-  CLAIM-690 holds that the same magnitude of dependence can run either way
+  [CLAIM-690](../claims.d/CLAIM-690.md) holds that the same magnitude of dependence can run either way
   and that who controls the terms sorts it. The whole's need of a part
   becomes the part's hold only when the part can withdraw or renegotiate.
   The parasite's need of its host gives the host no hold while the
@@ -102,17 +102,17 @@ of dependence:
 Nothing in the case touches control of the terms, so the record's own
 entries already deliver A's verdict, restated for domination: mutualism
 does not settle domination. The case makes that vivid for a relation that
-biology would call mutualism; CLAIM-546 draws the parallel separation
+biology would call mutualism; [CLAIM-546](../claims.d/CLAIM-546.md) draws the parallel separation
 between coexistence and cooperation.
 
 Two limits:
 
 - **A's word is "justice", not domination.** The record's exploitation is
-  relative to a declared standard (TERM-123). A declares no interspecies
+  relative to a declared standard ([TERM-123](../terms.d/TERM-123.md)). A declares no interspecies
   standard of justice. The case illustrates the domination reading only.
 - **Whether a host society can be a party.** A does not ask whether a
   host society of non-human organisms can be a party whose terms are set
-  "not answerable to the party" (TERM-124), so the case is fictional in
+  "not answerable to the party" ([TERM-124](../terms.d/TERM-124.md)), so the case is fictional in
   that respect too. It illustrates the structure; it is not evidence that
   any insect society is dominated. The analysis is the assistant's (Claude,
   in this session).

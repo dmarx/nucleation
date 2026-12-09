@@ -44,8 +44,8 @@ summary: >-
   organization of biological processes rather than harmful events, a
   problem for atheists who hold an affirmative attitude toward
   existence as well as for theists. It bears on the parasitoid part of
-  the exchange; the record's nearest entries are QUESTION-455 (whether
-  one organism can impose its goals on another) and CASE-244
+  the exchange; the record's nearest entries are [QUESTION-455](../questions.d/QUESTION-455.md) (whether
+  one organism can impose its goals on another) and [CASE-244](../cases.d/CASE-244.md)
   (Toxoplasma gondii and ant-manipulating fungi). The record has no
   line on natural evil. What the source says of the work is unverified
   until read.
@@ -65,6 +65,6 @@ Yujin Nagasawa (2024), Oxford University Press.
 
 Deferred. Unread, it grounds nothing. Named in A11 §2 (line 1439). It bears
 on the parasitoid part of the exchange; the record's nearest entries are
-QUESTION-455 (whether one organism can impose its goals on another) and
-CASE-244 (Toxoplasma gondii and ant-manipulating fungi). The record has no
+[QUESTION-455](../questions.d/QUESTION-455.md) (whether one organism can impose its goals on another) and
+[CASE-244](../cases.d/CASE-244.md) (Toxoplasma gondii and ant-manipulating fungi). The record has no
 line on natural evil.

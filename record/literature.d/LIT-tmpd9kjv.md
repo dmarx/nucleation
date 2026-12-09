@@ -1,6 +1,6 @@
 ---
 status: Deferred
-status_note: 'Registered 2026-12-09 from the exchange "Parasitic life strategies" (A17); not read, pending the owner''s choice of which to read. OpenAlex holds no record of the book. Project Gutenberg''s eBook #833, a public-domain text, was consulted only to check the exchange''s quotation.'
+status_note: 'Registered 2026-12-09 from the exchange "Parasitic life strategies" (A17); not read, pending the owner''s choice of which to read. OpenAlex holds no record of the book. Project Gutenberg''s eBook [#833](https://github.com/dmarx/nucleation/issues/833), a public-domain text, was consulted only to check the exchange''s quotation.'
 title: 'The Theory of the Leisure Class: An Economic Study in the Evolution of Institutions'
 version: 1
 history:
@@ -34,8 +34,8 @@ summary: >-
   institutions can turn appropriation into status, separating productive
   labour from prestigious non-productive activity; the exchange quotes
   "The leisure class lives by the industrial community rather than in
-  it."; unverified until read. No held entry states it (CLAIM-1284 cites
-  another Veblen work); it bears on CLAIM-669 (exploitation through
+  it."; unverified until read. No held entry states it ([CLAIM-1284](../claims.d/CLAIM-1284.md) cites
+  another Veblen work); it bears on [CLAIM-669](../claims.d/CLAIM-669.md) (exploitation through
   successful inclusion) at a distance.
 ---
 
@@ -54,6 +54,6 @@ nothing. In the exchange "Parasitic life strategies" (A17, lines 2855-2873),
 the primary reading for how institutions can turn appropriation into status,
 separating productive labour from prestigious non-productive activity; the
 exchange quotes "The leisure class lives by the industrial community rather
-than in it."; unverified until read. No held entry states it (CLAIM-1284
-cites another Veblen work); it bears on CLAIM-669 (exploitation through
+than in it."; unverified until read. No held entry states it ([CLAIM-1284](../claims.d/CLAIM-1284.md)
+cites another Veblen work); it bears on [CLAIM-669](../claims.d/CLAIM-669.md) (exploitation through
 successful inclusion) at a distance.

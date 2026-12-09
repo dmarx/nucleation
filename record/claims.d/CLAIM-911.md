@@ -138,6 +138,6 @@ These are this reading's position, with fixed and known benign use, moved
 to owners and animals. The objection is to another's sole say however it
 is used. Whether reasonable rejection can carry a reason of status for a
 party that cannot reason about principles is a further step that neither A
-nor this reading takes. CLAIM-913's note of today gives the rival
+nor this reading takes. [CLAIM-913](CLAIM-913.md)'s note of today gives the rival
 instrumental view. No change proposed. The note is the assistant's (Claude,
 in this session).

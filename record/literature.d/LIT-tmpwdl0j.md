@@ -27,8 +27,8 @@ summary: >-
   "Parasitic life strategies" (A21), the assistant names it as reporting
   whether humans and animals can be friends without equal capacities, the
   central question being whether reciprocal concern suffices; unverified
-  until read. It bears on CLAIM-1656 (benign operation cannot show the
-  absence of domination) and on the case this filing adds, CASE-tmpskphs
+  until read. It bears on [CLAIM-1656](../claims.d/CLAIM-1656.md) (benign operation cannot show the
+  absence of domination) and on the case this filing adds, [CASE-tmpskphs](../cases.d/CASE-tmpskphs.md)
   (the perfect pet keeper).
 ---
 
@@ -46,6 +46,6 @@ Deferred, pending the owner's choice of which to read. Unread, it grounds
 nothing. In the exchange "Parasitic life strategies" (A21) the assistant
 names it as reporting whether humans and animals can be friends without
 equal capacities, the central question being whether reciprocal concern
-suffices; unverified until read. It bears on CLAIM-1656 (benign operation
+suffices; unverified until read. It bears on [CLAIM-1656](../claims.d/CLAIM-1656.md) (benign operation
 cannot show the absence of domination) and on the case this filing adds,
-CASE-tmpskphs (the perfect pet keeper).
+[CASE-tmpskphs](../cases.d/CASE-tmpskphs.md) (the perfect pet keeper).

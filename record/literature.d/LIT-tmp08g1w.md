@@ -28,10 +28,10 @@ summary: >-
   "Parasitic life strategies" (A23), the assistant names it as reporting
   that the caterpillar fungus (O. sinensis) is constructed differently by
   Chinese medicine and European natural history, its individuality being
-  partly conceptual; unverified until read. It bears on QUESTION-455 (can
-  one organism impose its goals on another; the owner's), CASE-244
+  partly conceptual; unverified until read. It bears on [QUESTION-455](../questions.d/QUESTION-455.md) (can
+  one organism impose its goals on another; the owner's), [CASE-244](../cases.d/CASE-244.md)
   (Toxoplasma gondii and ant-manipulating fungi) (in what sense the fungus
-  and its host are individuals) and on CLAIM-661.
+  and its host are individuals) and on [CLAIM-661](../claims.d/CLAIM-661.md).
 ---
 
 <!-- inactive-ok-file: CASE-244 — Proposed; cited as what the unread work bears on, nothing rests on it -->
@@ -52,6 +52,6 @@ nothing. In the exchange "Parasitic life strategies" (A23) the assistant
 names it as reporting that the caterpillar fungus (O. sinensis) is
 constructed differently by Chinese medicine and European natural history,
 its individuality being partly conceptual; unverified until read. It bears
-on QUESTION-455 (can one organism impose its goals on another; the owner's),
-CASE-244 (Toxoplasma gondii and ant-manipulating fungi) (in what sense the
-fungus and its host are individuals) and on CLAIM-661.
+on [QUESTION-455](../questions.d/QUESTION-455.md) (can one organism impose its goals on another; the owner's),
+[CASE-244](../cases.d/CASE-244.md) (Toxoplasma gondii and ant-manipulating fungi) (in what sense the
+fungus and its host are individuals) and on [CLAIM-661](../claims.d/CLAIM-661.md).

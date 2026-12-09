@@ -28,7 +28,7 @@ summary: >-
   "Parasitic life strategies" (A17, line 2959), named on the
   superorganism, for whether a colony is a Darwinian individual whose
   exploitation is exploitation of a higher-order individual; unverified
-  until read. It bears on CLAIM-060 and QUESTION-460.
+  until read. It bears on [CLAIM-060](../claims.d/CLAIM-060.md) and [QUESTION-460](../questions.d/QUESTION-460.md).
 ---
 
 # LIT-tmpjbhlk: Darwinian Populations and Natural Selection
@@ -45,4 +45,4 @@ Deferred, pending the owner's choice of which to read. Unread, it grounds
 nothing. In the exchange "Parasitic life strategies" (A17, line 2959), named
 on the superorganism, for whether a colony is a Darwinian individual whose
 exploitation is exploitation of a higher-order individual; unverified until
-read. It bears on CLAIM-060 and QUESTION-460.
+read. It bears on [CLAIM-060](../claims.d/CLAIM-060.md) and [QUESTION-460](../questions.d/QUESTION-460.md).

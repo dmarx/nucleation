@@ -26,9 +26,9 @@ summary: >-
   the exchange "Parasitic life strategies" (A21), the assistant names it
   as reporting that the value of companionship can lie in the particular
   individual's identity, so that replacing an animal does not preserve
-  what mattered; unverified until read. It bears on CLAIM-1656 (benign
+  what mattered; unverified until read. It bears on [CLAIM-1656](../claims.d/CLAIM-1656.md) (benign
   operation cannot show the absence of domination) and on the case this
-  filing adds, CASE-tmpskphs (the perfect pet keeper), and on CLAIM-690
+  filing adds, [CASE-tmpskphs](../cases.d/CASE-tmpskphs.md) (the perfect pet keeper), and on [CLAIM-690](../claims.d/CLAIM-690.md)
   (what sorts dependence is control of its terms).
 ---
 
@@ -46,7 +46,7 @@ Deferred, pending the owner's choice of which to read. Unread, it grounds
 nothing. In the exchange "Parasitic life strategies" (A21) the assistant
 names it as reporting that the value of companionship can lie in the
 particular individual's identity, so that replacing an animal does not
-preserve what mattered; unverified until read. It bears on CLAIM-1656
+preserve what mattered; unverified until read. It bears on [CLAIM-1656](../claims.d/CLAIM-1656.md)
 (benign operation cannot show the absence of domination) and on the case
-this filing adds, CASE-tmpskphs (the perfect pet keeper), and on CLAIM-690
+this filing adds, [CASE-tmpskphs](../cases.d/CASE-tmpskphs.md) (the perfect pet keeper), and on [CLAIM-690](../claims.d/CLAIM-690.md)
 (what sorts dependence is control of its terms).

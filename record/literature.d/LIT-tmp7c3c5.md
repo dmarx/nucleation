@@ -36,9 +36,9 @@ summary: >-
   Good and Evil and reads its ascetic priest, who gains influence by
   interpreting suffering and redirecting resentment, as a form of
   psychological or cultural parasitism. Unverified until read. It
-  bears on TERM-123 (exploitation, relative to a declared standard),
-  CLAIM-713 (moral commitment is an exploitable resource) and
-  QUESTION-468 (how the record identifies exploitation).
+  bears on [TERM-123](../terms.d/TERM-123.md) (exploitation, relative to a declared standard),
+  [CLAIM-713](../claims.d/CLAIM-713.md) (moral commitment is an exploitable resource) and
+  [QUESTION-468](../questions.d/QUESTION-468.md) (how the record identifies exploitation).
 ---
 
 # LIT-tmp7c3c5: On the Genealogy of Morality
@@ -57,6 +57,6 @@ grounds nothing. In the exchange "Parasitic life strategies" (A3), A3
 names it beside Beyond Good and Evil and reads its ascetic priest, who
 gains influence by interpreting suffering and redirecting resentment, as
 a form of psychological or cultural parasitism; unverified until read.
-It bears on TERM-123 (exploitation, relative to a declared standard),
-CLAIM-713 (moral commitment is an exploitable resource) and QUESTION-468
+It bears on [TERM-123](../terms.d/TERM-123.md) (exploitation, relative to a declared standard),
+[CLAIM-713](../claims.d/CLAIM-713.md) (moral commitment is an exploitable resource) and [QUESTION-468](../questions.d/QUESTION-468.md)
 (how the record identifies exploitation).

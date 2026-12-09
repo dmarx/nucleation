@@ -29,7 +29,7 @@ summary: >-
   the exchange "Parasitic life strategies" (A17, line 2957), named on the
   superorganism, for whether the entity a social parasite exploits is the
   workers, the lineage or the colony; unverified until read. It bears on
-  CLAIM-060 and QUESTION-460.
+  [CLAIM-060](../claims.d/CLAIM-060.md) and [QUESTION-460](../questions.d/QUESTION-460.md).
 ---
 
 # LIT-tmpmiup3: The ant-colony as an organism
@@ -46,4 +46,4 @@ Deferred, pending the owner's choice of which to read. Unread, it grounds
 nothing. In the exchange "Parasitic life strategies" (A17, line 2957), named
 on the superorganism, for whether the entity a social parasite exploits is
 the workers, the lineage or the colony; unverified until read. It bears on
-CLAIM-060 and QUESTION-460.
+[CLAIM-060](../claims.d/CLAIM-060.md) and [QUESTION-460](../questions.d/QUESTION-460.md).

@@ -31,9 +31,9 @@ summary: >-
   strategies" (A21), the assistant names it as reporting pet keeping as a
   case of maladaptive behaviour, pets exploiting mechanisms of human
   attachment and parental care, a form of social parasitism; unverified
-  until read. It bears on CLAIM-660, whose shape (manipulation through the
+  until read. It bears on [CLAIM-660](../claims.d/CLAIM-660.md), whose shape (manipulation through the
   host's machinery without represented goals) Archer's hypothesis has, on
-  CLAIM-1656, and on CASE-tmpskphs (the perfect pet keeper).
+  [CLAIM-1656](../claims.d/CLAIM-1656.md), and on [CASE-tmpskphs](../cases.d/CASE-tmpskphs.md) (the perfect pet keeper).
 ---
 
 <!-- inactive-ok-file: CLAIM-660 — Proposed; cited as what the unread work bears on, nothing rests on it -->
@@ -52,7 +52,7 @@ Deferred, pending the owner's choice of which to read. Unread, it grounds
 nothing. In the exchange "Parasitic life strategies" (A21) the assistant
 names it as reporting pet keeping as a case of maladaptive behaviour, pets
 exploiting mechanisms of human attachment and parental care, a form of
-social parasitism; unverified until read. It bears on CLAIM-660, whose shape
+social parasitism; unverified until read. It bears on [CLAIM-660](../claims.d/CLAIM-660.md), whose shape
 (manipulation through the host's machinery without represented goals)
-Archer's hypothesis has, on CLAIM-1656, and on CASE-tmpskphs (the perfect
+Archer's hypothesis has, on [CLAIM-1656](../claims.d/CLAIM-1656.md), and on [CASE-tmpskphs](../cases.d/CASE-tmpskphs.md) (the perfect
 pet keeper).

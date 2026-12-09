@@ -20,9 +20,9 @@ defeated_if: >-
   existence cannot be harmful in the sense that matters.
 status_note: >-
   The record's live disagreement over what need grounds bears on the
-  third clause: CLAIM-1698 holds that dependence one is well placed to
+  third clause: [CLAIM-1698](CLAIM-1698.md) holds that dependence one is well placed to
   meet grounds a duty to meet it. The claim needs that duty to be one of
-  providing, not a licence to take, which DISTINCTION-tmpt6bmi states and
+  providing, not a licence to take, which [DISTINCTION-tmpt6bmi](../distinctions.d/DISTINCTION-tmpt6bmi.md) states and
   no reading has yet tested.
 tags:
 - ethics
@@ -39,7 +39,7 @@ uses:
 - DISTINCTION-tmpt6bmi
 summary: >-
   A5 of the exchange "Parasitic life strategies" (ChatGPT, 2026-12-08), the
-  conclusion of its ethical-vampire thought experiment (CASE-tmp1kjs3), at
+  conclusion of its ethical-vampire thought experiment ([CASE-tmp1kjs3](../cases.d/CASE-tmp1kjs3.md)), at
   the owner's U3 on obligate parasitism. A integrates three of its readings:
   Schopenhauer's "An existence can be tragic without being morally
   culpable", McMahan's "A morally innocent organism can participate in a
@@ -76,7 +76,7 @@ whether the being is to blame for being what it is. Harm in existence
 answers whether the state of affairs that includes it is worse for it. A
 justified desire to survive answers whether its wanting to live is
 reasonable. Entitlement answers what it may take without consent. A
-consistent assignment exists (CASE-tmp1kjs3 is one), so the conjunction is
+consistent assignment exists ([CASE-tmp1kjs3](../cases.d/CASE-tmp1kjs3.md) is one), so the conjunction is
 not a contradiction, which A's word "tension" leaves open. That analysis is
 the assistant's.
 
@@ -85,4 +85,4 @@ the assistant's.
 That the being must die, or may live: the claim is about consistency, not
 about which way the conflict goes. A5's six-proposition "paradox" is
 consistent in the same way; the record files its question as
-QUESTION-tmp9eh28, not as a paradox.
+[QUESTION-tmp9eh28](../questions.d/QUESTION-tmp9eh28.md), not as a paradox.

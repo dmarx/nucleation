@@ -36,9 +36,9 @@ summary: >-
   says brood parasitism separates creating a dependent from providing
   its care. It bears on the brood-parasitism part of the exchange and
   the record's dependence-and-domination line on exploited care:
-  CLAIM-703 (manipulation can create a genuine obligation) and
-  CLAIM-713 (moral commitment is an exploitable resource), CLAIM-690
-  (control of terms sorts dependence, not magnitude) and QUESTION-472
+  [CLAIM-703](../claims.d/CLAIM-703.md) (manipulation can create a genuine obligation) and
+  [CLAIM-713](../claims.d/CLAIM-713.md) (moral commitment is an exploitable resource), [CLAIM-690](../claims.d/CLAIM-690.md)
+  (control of terms sorts dependence, not magnitude) and [QUESTION-472](../questions.d/QUESTION-472.md)
   (whether activating another's obligations is control over the terms
   of their dependence). What the source says of the work is unverified
   until read.
@@ -56,8 +56,8 @@ Elizabeth Brake (2010), chapter in *Procreation and Parenthood*, Oxford Universi
 
 Deferred. Unread, it grounds nothing. Named in A9 §7 (line 1205). It bears
 on the brood-parasitism part of the exchange and the record's
-dependence-and-domination line on exploited care: CLAIM-703 (manipulation
-can create a genuine obligation) and CLAIM-713 (moral commitment is an
-exploitable resource), CLAIM-690 (control of terms sorts dependence, not
-magnitude) and QUESTION-472 (whether activating another's obligations is
+dependence-and-domination line on exploited care: [CLAIM-703](../claims.d/CLAIM-703.md) (manipulation
+can create a genuine obligation) and [CLAIM-713](../claims.d/CLAIM-713.md) (moral commitment is an
+exploitable resource), [CLAIM-690](../claims.d/CLAIM-690.md) (control of terms sorts dependence, not
+magnitude) and [QUESTION-472](../questions.d/QUESTION-472.md) (whether activating another's obligations is
 control over the terms of their dependence).

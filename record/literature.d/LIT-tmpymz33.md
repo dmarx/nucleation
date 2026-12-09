@@ -29,14 +29,12 @@ summary: >-
   life strategies" (A17, line 2882), named with Hart and Nozick on
   free-riding and the obligation to reciprocate, where the exchange tables
   five situations and says dependency (children, the incapacitated) is not
-  parasitism; unverified until read. It bears on QUESTION-538 (when
-  reliance makes conduct owed) and LEAD-259 (read the works on associative
-  obligation and fair play), beside the held LIT-3206 (Rawls on fair play)
-  and LIT-3223 (Hart).
+  parasitism; unverified until read. It bears on [QUESTION-538](../questions.d/QUESTION-538.md) (when
+  reliance makes conduct owed) and [LEAD-259](../leads.d/LEAD-259.md) (read the works on associative
+  obligation and fair play), beside the held [LIT-3206](LIT-3206.md) (Rawls on fair play)
+  and [LIT-3223](LIT-3223.md) (Hart).
 ---
 
-<!-- inactive-ok-file: LIT-3206 — Deferred; cited as what the unread work bears on, nothing rests on it -->
-<!-- inactive-ok-file: LIT-3223 — Deferred; cited as what the unread work bears on, nothing rests on it -->
 
 # LIT-tmpymz33: A Theory of Justice
 
@@ -53,6 +51,6 @@ nothing. In the exchange "Parasitic life strategies" (A17, line 2882), named
 with Hart and Nozick on free-riding and the obligation to reciprocate, where
 the exchange tables five situations and says dependency (children, the
 incapacitated) is not parasitism; unverified until read. It bears on
-QUESTION-538 (when reliance makes conduct owed) and LEAD-259 (read the works
-on associative obligation and fair play), beside the held LIT-3206 (Rawls on
-fair play) and LIT-3223 (Hart).
+[QUESTION-538](../questions.d/QUESTION-538.md) (when reliance makes conduct owed) and [LEAD-259](../leads.d/LEAD-259.md) (read the works
+on associative obligation and fair play), beside the held [LIT-3206](LIT-3206.md) (Rawls on
+fair play) and [LIT-3223](LIT-3223.md) (Hart).

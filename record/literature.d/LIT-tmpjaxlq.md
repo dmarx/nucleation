@@ -29,7 +29,7 @@ summary: >-
   exchange "Parasitic life strategies" (A19, line 3281), named with
   Francione's books as primary reading for domestication as
   institutionalized domination; unverified until read. It bears on
-  TERM-124, CLAIM-911 and CLAIM-913.
+  [TERM-124](../terms.d/TERM-124.md), [CLAIM-911](../claims.d/CLAIM-911.md) and [CLAIM-913](../claims.d/CLAIM-913.md).
 ---
 
 <!-- inactive-ok-file: CLAIM-911 — Proposed; cited as what the unread work bears on, nothing rests on it -->
@@ -49,5 +49,5 @@ Gary L. Francione (2021), The Abolitionist Approach (blog).
 Deferred, pending the owner's choice of which to read. Unread, it grounds
 nothing. In the exchange "Parasitic life strategies" (A19, line 3281), named
 with Francione's books as primary reading for domestication as
-institutionalized domination; unverified until read. It bears on TERM-124,
-CLAIM-911 and CLAIM-913.
+institutionalized domination; unverified until read. It bears on [TERM-124](../terms.d/TERM-124.md),
+[CLAIM-911](../claims.d/CLAIM-911.md) and [CLAIM-913](../claims.d/CLAIM-913.md).

@@ -39,10 +39,10 @@ summary: >-
   Capitalism Unjust. Oxford University Press. In the exchange
   "Parasitic life strategies", A25 ranks it fifteenth, for the
   appropriation of productive agency through social power. Unverified
-  until read. It bears on TERM-123 (exploitation, relative to a
-  declared standard), CLAIM-690 (control of terms sorts dependence),
-  CLAIM-670 (an arrangement can produce exploitable dependence) and
-  QUESTION-468 (how the record identifies exploitation).
+  until read. It bears on [TERM-123](../terms.d/TERM-123.md) (exploitation, relative to a
+  declared standard), [CLAIM-690](../claims.d/CLAIM-690.md) (control of terms sorts dependence),
+  [CLAIM-670](../claims.d/CLAIM-670.md) (an arrangement can produce exploitable dependence) and
+  [QUESTION-468](../questions.d/QUESTION-468.md) (how the record identifies exploitation).
 ---
 
 <!-- inactive-ok-file: CLAIM-670 — Proposed; cited as what this Deferred work bears on -->
@@ -61,7 +61,7 @@ Capitalism Unjust. Oxford University Press.
 Deferred, pending the owner's choice of which to read. Unread, it
 grounds nothing. In the exchange "Parasitic life strategies" (A25), A25
 ranks it fifteenth, for the appropriation of productive agency through
-social power; unverified until read. It bears on TERM-123 (exploitation,
-relative to a declared standard), CLAIM-690 (control of terms sorts
-dependence), CLAIM-670 (an arrangement can produce exploitable
-dependence) and QUESTION-468 (how the record identifies exploitation).
+social power; unverified until read. It bears on [TERM-123](../terms.d/TERM-123.md) (exploitation,
+relative to a declared standard), [CLAIM-690](../claims.d/CLAIM-690.md) (control of terms sorts
+dependence), [CLAIM-670](../claims.d/CLAIM-670.md) (an arrangement can produce exploitable
+dependence) and [QUESTION-468](../questions.d/QUESTION-468.md) (how the record identifies exploitation).

@@ -408,8 +408,8 @@ A25 §VII (ChatGPT, 2026-12-08) calls pet keeping "an excellent neighboring
 case for the record's QUESTION-071", after a table of two relationships
 alike in welfare, attachment and the keeper's benevolence and unlike in
 "Opportunities for refusal", "Control over conditions" and "Response to
-unexpected preferences" (CLAIM-1656's constrained and refraining
-controllers; CLAIM-364's silenced and negotiating processes). Then a case
+unexpected preferences" ([CLAIM-1656](../claims.d/CLAIM-1656.md)'s constrained and refraining
+controllers; [CLAIM-364](../claims.d/CLAIM-364.md)'s silenced and negotiating processes). Then a case
 for this question's second part:
 
 > What if an animal's attachment to human beings is itself partly a
@@ -421,8 +421,8 @@ for this question's second part:
 and: "The problem is not necessarily that an animal's desires are false
 or inauthentic. It is that the conditions governing what it can become may
 be determined by another party." The history that would tell such a will
-apart is here heritable as well as developmental (CASE-tmpimi7r), so a
+apart is here heritable as well as developmental ([CASE-tmpimi7r](../cases.d/CASE-tmpimi7r.md)), so a
 record of the individual's own past would not contain it. That sharpens
 the second part: the history that matters can predate the agent. A cites
-CLAIM-1356 for it. No change proposed. The note is the assistant's
+[CLAIM-1356](../claims.d/CLAIM-1356.md) for it. No change proposed. The note is the assistant's
 (Claude, in this session), reporting A's (ChatGPT's) text.

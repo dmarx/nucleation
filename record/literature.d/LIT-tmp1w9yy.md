@@ -36,8 +36,8 @@ summary: >-
   agricultural productivity, and tying them to problems of scarcity,
   famine and governance, a reversal of the Darwinian reading. It bears
   on the parasitoid part of the exchange; the record's nearest entries
-  are QUESTION-455 (whether one organism can impose its goals on
-  another) and CASE-244 (Toxoplasma gondii and ant-manipulating
+  are [QUESTION-455](../questions.d/QUESTION-455.md) (whether one organism can impose its goals on
+  another) and [CASE-244](../cases.d/CASE-244.md) (Toxoplasma gondii and ant-manipulating
   fungi). The record has no line on natural evil. What the source says
   of the work is unverified until read.
 ---
@@ -56,6 +56,6 @@ Sheila Wille (2015), *The British Journal for the History of Science*.
 
 Deferred. Unread, it grounds nothing. Named in A11 §5 (line 1505). It bears
 on the parasitoid part of the exchange; the record's nearest entries are
-QUESTION-455 (whether one organism can impose its goals on another) and
-CASE-244 (Toxoplasma gondii and ant-manipulating fungi). The record has no
+[QUESTION-455](../questions.d/QUESTION-455.md) (whether one organism can impose its goals on another) and
+[CASE-244](../cases.d/CASE-244.md) (Toxoplasma gondii and ant-manipulating fungi). The record has no
 line on natural evil.

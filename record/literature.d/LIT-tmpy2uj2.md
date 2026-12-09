@@ -30,10 +30,9 @@ summary: >-
   whether destructive relationships can be acknowledged as necessary
   without treating their participants as morally disposable; unverified
   until read. No held entry states this; it is named beside the held
-  LIT-3399.
+  [LIT-3399](LIT-3399.md).
 ---
 
-<!-- inactive-ok-file: LIT-3399 — Deferred; cited as what the unread work bears on, nothing rests on it -->
 
 # LIT-tmpy2uj2: Flight Ways: Life and Loss at the Edge of Extinction
 
@@ -51,4 +50,4 @@ with Haraway as essential reading in multispecies philosophy and extinction
 studies, for whether destructive relationships can be acknowledged as
 necessary without treating their participants as morally disposable;
 unverified until read. No held entry states this; it is named beside the
-held LIT-3399.
+held [LIT-3399](LIT-3399.md).

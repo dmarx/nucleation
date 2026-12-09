@@ -36,9 +36,9 @@ summary: >-
   threatens the host, setting the individual animal against the
   species. It bears on the brood-parasitism part of the exchange and
   the record's dependence-and-domination line on exploited care:
-  CLAIM-703 (manipulation can create a genuine obligation) and
-  CLAIM-713 (moral commitment is an exploitable resource), CLAIM-690
-  (control of terms sorts dependence, not magnitude) and QUESTION-472
+  [CLAIM-703](../claims.d/CLAIM-703.md) (manipulation can create a genuine obligation) and
+  [CLAIM-713](../claims.d/CLAIM-713.md) (moral commitment is an exploitable resource), [CLAIM-690](../claims.d/CLAIM-690.md)
+  (control of terms sorts dependence, not magnitude) and [QUESTION-472](../questions.d/QUESTION-472.md)
   (whether activating another's obligations is control over the terms
   of their dependence). It bears too on the exchange's part on
   deliberate extinction, which has no line on the record. What the
@@ -57,9 +57,9 @@ John A. Vucetich and Michael Paul Nelson (2007), *Oikos*.
 
 Deferred. Unread, it grounds nothing. Named in A9 §3 (line 1103). It bears
 on the brood-parasitism part of the exchange and the record's
-dependence-and-domination line on exploited care: CLAIM-703 (manipulation
-can create a genuine obligation) and CLAIM-713 (moral commitment is an
-exploitable resource), CLAIM-690 (control of terms sorts dependence, not
-magnitude) and QUESTION-472 (whether activating another's obligations is
+dependence-and-domination line on exploited care: [CLAIM-703](../claims.d/CLAIM-703.md) (manipulation
+can create a genuine obligation) and [CLAIM-713](../claims.d/CLAIM-713.md) (moral commitment is an
+exploitable resource), [CLAIM-690](../claims.d/CLAIM-690.md) (control of terms sorts dependence, not
+magnitude) and [QUESTION-472](../questions.d/QUESTION-472.md) (whether activating another's obligations is
 control over the terms of their dependence). It bears too on the exchange's
 part on deliberate extinction, which has no line on the record.

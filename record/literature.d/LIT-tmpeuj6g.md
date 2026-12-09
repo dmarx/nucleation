@@ -30,8 +30,8 @@ summary: >-
   names it as reporting a popular summary of the authors' argument that
   the injustice of pet keeping lies in the distribution of power, not in
   how benevolently it is exercised; unverified until read. It bears on
-  CLAIM-1656 (benign operation cannot show the absence of domination) and
-  on the case this filing adds, CASE-tmpskphs (the perfect pet keeper). It
+  [CLAIM-1656](../claims.d/CLAIM-1656.md) (benign operation cannot show the absence of domination) and
+  on the case this filing adds, [CASE-tmpskphs](../cases.d/CASE-tmpskphs.md) (the perfect pet keeper). It
   summarizes the authors' Philosophers' Imprint article "Pets, Power, and
   Legitimacy", registered in this run.
 ---
@@ -50,8 +50,8 @@ Deferred, pending the owner's choice of which to read. Unread, it grounds
 nothing. In the exchange "Parasitic life strategies" (A21) the assistant
 names it as reporting a popular summary of the authors' argument that the
 injustice of pet keeping lies in the distribution of power, not in how
-benevolently it is exercised; unverified until read. It bears on CLAIM-1656
+benevolently it is exercised; unverified until read. It bears on [CLAIM-1656](../claims.d/CLAIM-1656.md)
 (benign operation cannot show the absence of domination) and on the case
-this filing adds, CASE-tmpskphs (the perfect pet keeper). It summarizes the
+this filing adds, [CASE-tmpskphs](../cases.d/CASE-tmpskphs.md) (the perfect pet keeper). It summarizes the
 authors' Philosophers' Imprint article "Pets, Power, and Legitimacy",
 registered in this run.

@@ -44,10 +44,10 @@ summary: >-
   otherwise be, as when someone acquires a resource they do not need
   because another will pay for access, so that the wrong lies in
   manufacturing or exploiting another's dependency. Unverified until
-  read. It bears on CLAIM-670 (an arrangement can produce exploitable
-  dependence), CLAIM-603 (the supply, not the loss, decides
-  dependency), TERM-123 (exploitation, relative to a declared
-  standard) and QUESTION-468 (how the record identifies exploitation).
+  read. It bears on [CLAIM-670](../claims.d/CLAIM-670.md) (an arrangement can produce exploitable
+  dependence), [CLAIM-603](../claims.d/CLAIM-603.md) (the supply, not the loss, decides
+  dependency), [TERM-123](../terms.d/TERM-123.md) (exploitation, relative to a declared
+  standard) and [QUESTION-468](../questions.d/QUESTION-468.md) (how the record identifies exploitation).
 ---
 
 <!-- inactive-ok-file: CLAIM-670 — Proposed; cited as what this Deferred work bears on -->
@@ -71,7 +71,7 @@ benefiting from another's existence or activity while leaving them worse
 off than they would otherwise be, as when someone acquires a resource
 they do not need because another will pay for access, so that the wrong
 lies in manufacturing or exploiting another's dependency; unverified
-until read. It bears on CLAIM-670 (an arrangement can produce
-exploitable dependence), CLAIM-603 (the supply, not the loss, decides
-dependency), TERM-123 (exploitation, relative to a declared standard)
-and QUESTION-468 (how the record identifies exploitation).
+until read. It bears on [CLAIM-670](../claims.d/CLAIM-670.md) (an arrangement can produce
+exploitable dependence), [CLAIM-603](../claims.d/CLAIM-603.md) (the supply, not the loss, decides
+dependency), [TERM-123](../terms.d/TERM-123.md) (exploitation, relative to a declared standard)
+and [QUESTION-468](../questions.d/QUESTION-468.md) (how the record identifies exploitation).

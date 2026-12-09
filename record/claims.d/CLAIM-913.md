@@ -154,7 +154,7 @@ principally through what it enables."
 The instrumental side of that dispute is this reading's position moved to
 captive animals. Where the keeper's use of power is fixed and good, and
 liberty matters only through what it enables, nothing is left to object
-to. Francione and Pepper and Healey, in CLAIM-911's note of today, take
+to. Francione and Pepper and Healey, in [CLAIM-911](CLAIM-911.md)'s note of today, take
 the other side. The dispute between the two readings recurs in the
 literature on animal domestication with the same structure. No change
 proposed. The note is the assistant's (Claude, in this session).

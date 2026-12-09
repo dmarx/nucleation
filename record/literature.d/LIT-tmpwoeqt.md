@@ -32,8 +32,8 @@ summary: >-
   3301-3318), the primary reading, under the title "Born in Chains? The
   Ethics of Animal Domestication", for whether liberty is intrinsically or
   instrumentally valuable to animals, with four readings of domestication
-  evaluated; unverified until read. It bears on the alternatives CLAIM-911
-  (status reasons) and CLAIM-913 (protective reasons).
+  evaluated; unverified until read. It bears on the alternatives [CLAIM-911](../claims.d/CLAIM-911.md)
+  (status reasons) and [CLAIM-913](../claims.d/CLAIM-913.md) (protective reasons).
 ---
 
 <!-- inactive-ok-file: CLAIM-911 — Proposed; cited as what the unread work bears on, nothing rests on it -->
@@ -54,5 +54,5 @@ nothing. In the exchange "Parasitic life strategies" (A19, lines 3301-3318),
 the primary reading, under the title "Born in Chains? The Ethics of Animal
 Domestication", for whether liberty is intrinsically or instrumentally
 valuable to animals, with four readings of domestication evaluated;
-unverified until read. It bears on the alternatives CLAIM-911 (status
-reasons) and CLAIM-913 (protective reasons).
+unverified until read. It bears on the alternatives [CLAIM-911](../claims.d/CLAIM-911.md) (status
+reasons) and [CLAIM-913](../claims.d/CLAIM-913.md) (protective reasons).

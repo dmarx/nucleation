@@ -31,7 +31,7 @@ summary: >-
   production, and his idea of telos: legitimate husbandry accommodates the
   animal's nature, not only its productivity, traditional husbandry being
   an implicit compact; unverified until read. No held entry holds telos;
-  it bears on CLAIM-671 (imposed vulnerability strengthens responsibility)
+  it bears on [CLAIM-671](../claims.d/CLAIM-671.md) (imposed vulnerability strengthens responsibility)
   at a distance.
 ---
 
@@ -51,5 +51,5 @@ primary reading for Rollin's distinction between traditional husbandry and
 industrial production, and his idea of telos: legitimate husbandry
 accommodates the animal's nature, not only its productivity, traditional
 husbandry being an implicit compact; unverified until read. No held entry
-holds telos; it bears on CLAIM-671 (imposed vulnerability strengthens
+holds telos; it bears on [CLAIM-671](../claims.d/CLAIM-671.md) (imposed vulnerability strengthens
 responsibility) at a distance.

@@ -8,8 +8,6 @@ tags:
 date: '2026-12-09'
 line:
 - dependence-and-domination
-bearing:
-- THEORY-561
 summary: >-
   A7 §5 of the exchange "Parasitic life strategies" (ChatGPT, 2026-12-08),
   answering the owner's U4, "philosophical examinations of micropredation",
@@ -17,7 +15,7 @@ summary: >-
   whether the victims of an agent that takes a little from each of many
   "collectively possess defensive rights that none possesses individually".
   The record holds a reading on the non-additivity of small harms
-  (THEORY-561) and nothing on defence against them. The wording is A's
+  ([THEORY-561](../theory.d/THEORY-561.md)) and nothing on defence against them. The wording is A's
   (ChatGPT, at A7 of the exchange "Parasitic life strategies").
 ---
 <!-- inactive-ok-file: THEORY-561 — Proposed; the record's nearest reading on small harms -->
@@ -49,7 +47,7 @@ license against the agent.
 
 ## Bearing
 
-THEORY-561 (Floridi) holds that moral thresholds make an environment
+[THEORY-561](../theory.d/THEORY-561.md) (Floridi) holds that moral thresholds make an environment
 "tolerant of small evils"; this question asks what the tolerated may do.
 A7's contractualist section (§6) puts the converse weighing: "Can one
 being's fundamental interests justify imposing minor involuntary burdens

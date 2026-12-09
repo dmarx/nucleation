@@ -35,10 +35,10 @@ summary: >-
   exchange reads brood parasitism as its biological analogue, care
   mechanisms activated from outside the relation they evolved for. It
   bears on the brood-parasitism part of the exchange and the record's
-  dependence-and-domination line on exploited care: CLAIM-703
-  (manipulation can create a genuine obligation) and CLAIM-713 (moral
-  commitment is an exploitable resource), CLAIM-690 (control of terms
-  sorts dependence, not magnitude) and QUESTION-472 (whether
+  dependence-and-domination line on exploited care: [CLAIM-703](../claims.d/CLAIM-703.md)
+  (manipulation can create a genuine obligation) and [CLAIM-713](../claims.d/CLAIM-713.md) (moral
+  commitment is an exploitable resource), [CLAIM-690](../claims.d/CLAIM-690.md) (control of terms
+  sorts dependence, not magnitude) and [QUESTION-472](../questions.d/QUESTION-472.md) (whether
   activating another's obligations is control over the terms of their
   dependence). What the source says of the work is unverified until
   read.
@@ -56,8 +56,8 @@ Annette C. Baier (1986), *Ethics* 96(2).
 
 Deferred. Unread, it grounds nothing. Named in A9 §6 (line 1185). It bears
 on the brood-parasitism part of the exchange and the record's
-dependence-and-domination line on exploited care: CLAIM-703 (manipulation
-can create a genuine obligation) and CLAIM-713 (moral commitment is an
-exploitable resource), CLAIM-690 (control of terms sorts dependence, not
-magnitude) and QUESTION-472 (whether activating another's obligations is
+dependence-and-domination line on exploited care: [CLAIM-703](../claims.d/CLAIM-703.md) (manipulation
+can create a genuine obligation) and [CLAIM-713](../claims.d/CLAIM-713.md) (moral commitment is an
+exploitable resource), [CLAIM-690](../claims.d/CLAIM-690.md) (control of terms sorts dependence, not
+magnitude) and [QUESTION-472](../questions.d/QUESTION-472.md) (whether activating another's obligations is
 control over the terms of their dependence).

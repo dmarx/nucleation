@@ -41,9 +41,9 @@ summary: >-
   reversed and an entity takes from one being while providing for
   another. It bears on the hyperparasitoid part of the exchange,
   nested exploitation, and through it on the dependence-and-domination
-  line: CLAIM-713 and CLAIM-690, and QUESTION-455 and CASE-244 on
-  parasites that redirect a host. In A9 it bears on CLAIM-713 and
-  CLAIM-703, exploited care. What the source says of the work is
+  line: [CLAIM-713](../claims.d/CLAIM-713.md) and [CLAIM-690](../claims.d/CLAIM-690.md), and [QUESTION-455](../questions.d/QUESTION-455.md) and [CASE-244](../cases.d/CASE-244.md) on
+  parasites that redirect a host. In A9 it bears on [CLAIM-713](../claims.d/CLAIM-713.md) and
+  [CLAIM-703](../claims.d/CLAIM-703.md), exploited care. What the source says of the work is
   unverified until read.
   It is also named in A3 (Serres on parasitism as the ground of relation),
   A5 (dependency preceding autonomy), A7 (the parasite as interceptor of
@@ -65,5 +65,5 @@ Michel Serres (1980), *Le Parasite*, Grasset; in English as *The Parasite*, John
 Deferred. Unread, it grounds nothing. Named in A9 §10 (line 1273) and A11 §7
 (line 1548). It bears on the hyperparasitoid part of the exchange, nested
 exploitation, and through it on the dependence-and-domination line:
-CLAIM-713 and CLAIM-690, and QUESTION-455 and CASE-244 on parasites that
-redirect a host. In A9 it bears on CLAIM-713 and CLAIM-703, exploited care.
+[CLAIM-713](../claims.d/CLAIM-713.md) and [CLAIM-690](../claims.d/CLAIM-690.md), and [QUESTION-455](../questions.d/QUESTION-455.md) and [CASE-244](../cases.d/CASE-244.md) on parasites that
+redirect a host. In A9 it bears on [CLAIM-713](../claims.d/CLAIM-713.md) and [CLAIM-703](../claims.d/CLAIM-703.md), exploited care.

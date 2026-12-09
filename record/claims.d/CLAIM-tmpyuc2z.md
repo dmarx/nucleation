@@ -36,9 +36,9 @@ works:
 summary: >-
   A's, A25 §X of the exchange "Parasitic life strategies" (ChatGPT,
   2026-12-08), on deliberate extinction (the owner's U7), offered as "a
-  useful challenge to extending CLAIM-1198's industrial-ecosystem
+  useful challenge to extending [CLAIM-1198](CLAIM-1198.md)'s industrial-ecosystem
   reasoning into biological conservation without qualification". It
-  objects to an extension of CLAIM-1198, not to CLAIM-1198, whose
+  objects to an extension of [CLAIM-1198](CLAIM-1198.md), not to [CLAIM-1198](CLAIM-1198.md), whose
   statement is confined to industrial ecosystems. The wording is A's
   (ChatGPT, at A25 of the exchange "Parasitic life strategies").
 ---
@@ -61,26 +61,26 @@ relationships and of possibility. Then:
 > therefore conserve a capability without conserving everything valuable
 > about the original species.
 >
-> That would be a useful challenge to extending CLAIM-1198's
+> That would be a useful challenge to extending [CLAIM-1198](CLAIM-1198.md)'s
 > industrial-ecosystem reasoning into biological conservation without
 > qualification.
 
-CLAIM-1198 says what regulation should conserve "in an industrial
+[CLAIM-1198](CLAIM-1198.md) says what regulation should conserve "in an industrial
 ecosystem" is often a capability and not the organization performing it.
 Its reason is that the capability is what the ecosystem needs and the
-occupant one way to keep it (its body; it rests on CLAIM-556 and
-CLAIM-075). That reason assumes that what is valued is the function. This
+occupant one way to keep it (its body; it rests on [CLAIM-556](CLAIM-556.md) and
+[CLAIM-075](CLAIM-075.md)). That reason assumes that what is valued is the function. This
 claim denies the assumption for lineages, so the rule needs a premise of
 its own wherever the performer may be valued for itself.
 
 It is a counter in the record's voice: an objection at full strength to
-reading CLAIM-1198 as a general rule of conservation. It carries no
-`objects_to`, since CLAIM-1198 as stated does not make that reading.
+reading [CLAIM-1198](CLAIM-1198.md) as a general rule of conservation. It carries no
+`objects_to`, since [CLAIM-1198](CLAIM-1198.md) as stated does not make that reading.
 
 ## What it does not say
 
 It does not say lineage value outweighs the harm a species does, nor that
-deliberate extinction is wrong; nor that CLAIM-1198 is wrong for the
-industrial cases it is stated for. CLAIM-075 (disclaimed: viability does
+deliberate extinction is wrong; nor that [CLAIM-1198](CLAIM-1198.md) is wrong for the
+industrial cases it is stated for. [CLAIM-075](CLAIM-075.md) (disclaimed: viability does
 not settle what ought to persist) leaves the same gap open from the other
 side: that a lineage can persist does not show it ought to.

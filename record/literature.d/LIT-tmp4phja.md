@@ -42,11 +42,11 @@ summary: >-
   analytic moral philosophy: a right to life need not entail a right
   to continued use of another's body, so a parasite's dependence may
   be involuntary and its need absolute without giving it a claim on
-  its host. Unverified until read. It bears on DISTINCTION-tmpt6bmi
+  its host. Unverified until read. It bears on [DISTINCTION-tmpt6bmi](../distinctions.d/DISTINCTION-tmpt6bmi.md)
   (need, entitlement to take and obligation to provide),
-  CLAIM-tmppbia4 (innocence of constitution, harm in existence and no
+  [CLAIM-tmppbia4](../claims.d/CLAIM-tmppbia4.md) (innocence of constitution, harm in existence and no
   entitlement to the means of survival can hold together) and
-  CASE-tmpsh0fs (a conscious obligate parasite with no non-parasitic
+  [CASE-tmpsh0fs](../cases.d/CASE-tmpsh0fs.md) (a conscious obligate parasite with no non-parasitic
   alternative), the temporary codes being entries this filing adds.
 ---
 
@@ -69,8 +69,8 @@ obligate parasitism in analytic moral philosophy: a right to life need
 not entail a right to continued use of another's body, so a parasite's
 dependence may be involuntary and its need absolute without giving it a
 claim on its host; unverified until read. It bears on
-DISTINCTION-tmpt6bmi (need, entitlement to take and obligation to
-provide), CLAIM-tmppbia4 (innocence of constitution, harm in existence
+[DISTINCTION-tmpt6bmi](../distinctions.d/DISTINCTION-tmpt6bmi.md) (need, entitlement to take and obligation to
+provide), [CLAIM-tmppbia4](../claims.d/CLAIM-tmppbia4.md) (innocence of constitution, harm in existence
 and no entitlement to the means of survival can hold together) and
-CASE-tmpsh0fs (a conscious obligate parasite with no non-parasitic
+[CASE-tmpsh0fs](../cases.d/CASE-tmpsh0fs.md) (a conscious obligate parasite with no non-parasitic
 alternative), the temporary codes being entries this filing adds.

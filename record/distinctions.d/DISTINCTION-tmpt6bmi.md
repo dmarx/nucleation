@@ -37,12 +37,12 @@ defeated_if: >-
   need never grounds either, so that the distinction separates nothing the
   record uses.
 status_note: >-
-  Its three relata disagree about the middle relation: CLAIM-1698 has
-  well-placed dependence ground a duty to provide, CLAIM-1678 has
+  Its three relata disagree about the middle relation: [CLAIM-1698](../claims.d/CLAIM-1698.md) has
+  well-placed dependence ground a duty to provide, [CLAIM-1678](../claims.d/CLAIM-1678.md) has
   dependence fix only the content of a duty grounded elsewhere. The
   distinction holds on either, but no reading the record has read argues
   the entitlement side directly; Thomson (1971) is held only through a
-  survey (THEORY-1696).
+  survey ([THEORY-1696](../theory.d/THEORY-1696.md)).
 version: 1
 tags:
 - ethics
@@ -58,7 +58,7 @@ summary: >-
   automatically establish the second or third." A treats entitlement and
   obligation as two consequences need might have; that they run in
   opposite directions, and that the record's claims on dependence
-  (CLAIM-1698, CLAIM-1678) concern only obligation while CLAIM-tmppbia4
+  ([CLAIM-1698](../claims.d/CLAIM-1698.md), [CLAIM-1678](../claims.d/CLAIM-1678.md)) concern only obligation while [CLAIM-tmppbia4](../claims.d/CLAIM-tmppbia4.md)
   concerns entitlement, is the assistant's (Claude, in this session). The
   table is A's (ChatGPT, at A5 of the exchange "Parasitic life
   strategies"); the binding, criterion and observation are the
@@ -70,21 +70,21 @@ summary: >-
 
 ## The sides
 
-- **Entitlement to take** (CLAIM-tmppbia4): A5's ethical vampire needs
+- **Entitlement to take** ([CLAIM-tmppbia4](../claims.d/CLAIM-tmppbia4.md)): A5's ethical vampire needs
   blood absolutely and is "without an unconditional right to the means of
   that survival". Need does not give the needy party a claim it may
   enforce by taking.
-- **Obligation to provide, grounded by the dependence** (CLAIM-1698):
+- **Obligation to provide, grounded by the dependence** ([CLAIM-1698](../claims.d/CLAIM-1698.md)):
   "Where an important interest of another depends on an agent, in that the
   agent is well placed to meet it and can do so at reasonable cost, that
   dependence itself grounds a defeasible duty to meet it."
 - **Obligation to provide, specified but not grounded by the dependence**
-  (CLAIM-1678): dependence "need not ground an obligation of its own";
+  ([CLAIM-1678](../claims.d/CLAIM-1678.md)): dependence "need not ground an obligation of its own";
   where an obligation is independently warranted, dependence "can
   determine what adequately fulfilling the obligation requires".
 
-CLAIM-1698 and CLAIM-1678 disagree with each other about the ground of the
-duty to provide; neither says anything about taking. CLAIM-tmppbia4 says
+[CLAIM-1698](../claims.d/CLAIM-1698.md) and [CLAIM-1678](../claims.d/CLAIM-1678.md) disagree with each other about the ground of the
+duty to provide; neither says anything about taking. [CLAIM-tmppbia4](../claims.d/CLAIM-tmppbia4.md) says
 something about taking and nothing about providing. The distinction is
 what lets all three stand.
 
@@ -93,7 +93,7 @@ what lets all three stand.
 Fix the need and vary the holder's response. A refusal that the needy
 party may override marks entitlement; a refusal that wrongs the needy
 party but may not be overridden marks obligation only; a refusal that
-wrongs no one marks neither. On THEORY-1696's reading of Thomson the
+wrongs no one marks neither. On [THEORY-1696](../theory.d/THEORY-1696.md)'s reading of Thomson the
 violinist's need is total and the person connected to him neither owes
 continued aid nor may be held to it: neither relation. In the vampire
 case each unwilling donor may refuse, and whatever they owe, the vampire
@@ -104,6 +104,6 @@ claim upon its host."
 
 ## What it does not say
 
-Which of CLAIM-1698 and CLAIM-1678 is right, or when, if ever, need does
+Which of [CLAIM-1698](../claims.d/CLAIM-1698.md) and [CLAIM-1678](../claims.d/CLAIM-1678.md) is right, or when, if ever, need does
 ground a right to take (the necessity defences of law are the obvious
 place to look, and the record holds no reading of them).

@@ -269,9 +269,9 @@ This claim already requires relief to be judged "for an identified
 organization", so A's last sentence follows from it. What A adds is the
 case where two identified organizations' reliefs are opposed by
 construction, so that indexing relief settles whose relief it is and not
-which to pursue; the choice then needs a standard, which CLAIM-363 says
+which to pursue; the choice then needs a standard, which [CLAIM-363](CLAIM-363.md) says
 must be fixed with the organization, scale and context. A25 §XV's claim
-filed from the same exchange (CLAIM-tmp48a4h) complements this one: a
+filed from the same exchange ([CLAIM-tmp48a4h](CLAIM-tmp48a4h.md)) complements this one: a
 relationship can transform the parties whose interests supply its
 evaluation, and this claim's fixed reference set is one answer to that.
 No change proposed. The note is the assistant's (Claude, in this session),

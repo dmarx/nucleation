@@ -50,8 +50,8 @@ the care. A:
 
 ## What it can show
 
-The structure of CLAIM-713, a commitment exploited by whoever controls the
-circumstances that trigger it, and of CLAIM-703, a wrongful arrangement
+The structure of [CLAIM-713](../claims.d/CLAIM-713.md), a commitment exploited by whoever controls the
+circumstances that trigger it, and of [CLAIM-703](../claims.d/CLAIM-703.md), a wrongful arrangement
 that brings about a genuine need, with the caregiver doing right by
 responding. A25's figure caption: "The dependent's need can be genuine
 even when its circumstances have been exploitatively arranged."
@@ -60,5 +60,5 @@ It cannot show anything about moral obligation. A says so: "A
 philosophically significant difference remains between the evolutionary
 exploitation of caregiving dispositions and the intentional exploitation of
 moral obligations." The host bird has a disposition, not an obligation, and
-the cuckoo has no intent. The case is an analogue for QUESTION-472, not
+the cuckoo has no intent. The case is an analogue for [QUESTION-472](../questions.d/QUESTION-472.md), not
 evidence on it.

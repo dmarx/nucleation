@@ -29,12 +29,11 @@ summary: >-
   reading on cancer as multilevel conflict (A15), where success at one
   level is failure at another, and on the superorganism (A17), for whether
   a social parasite exploits the workers, the lineage or the colony;
-  unverified until read. It bears on CLAIM-060 and QUESTION-460 (whether a
+  unverified until read. It bears on [CLAIM-060](../claims.d/CLAIM-060.md) and [QUESTION-460](../questions.d/QUESTION-460.md) (whether a
   whole grounds norms concerning its parts), beside the held Okasha papers
-  LIT-749 and LIT-201.
+  [LIT-749](LIT-749.md) and [LIT-201](LIT-201.md).
 ---
 
-<!-- inactive-ok-file: LIT-201 — Unavailable; cited as what the unread work bears on, nothing rests on it -->
 
 # LIT-tmp8vd7f: Evolution and the Levels of Selection
 
@@ -51,6 +50,6 @@ nothing. In the exchange "Parasitic life strategies" (A15 and A17, lines
 2493, 2959), named as essential reading on cancer as multilevel conflict
 (A15), where success at one level is failure at another, and on the
 superorganism (A17), for whether a social parasite exploits the workers, the
-lineage or the colony; unverified until read. It bears on CLAIM-060 and
-QUESTION-460 (whether a whole grounds norms concerning its parts), beside
-the held Okasha papers LIT-749 and LIT-201.
+lineage or the colony; unverified until read. It bears on [CLAIM-060](../claims.d/CLAIM-060.md) and
+[QUESTION-460](../questions.d/QUESTION-460.md) (whether a whole grounds norms concerning its parts), beside
+the held Okasha papers [LIT-749](LIT-749.md) and [LIT-201](LIT-201.md).

@@ -30,7 +30,7 @@ summary: >-
   Michel Foucault (lectures 1979), in The Tanner Lectures on Human Values,
   vol. 2 (1981). In the exchange "Parasitic life strategies" (A19, line
   3435), named with Security, Territory, Population for pastoral power;
-  unverified until read. It bears on CASE-451.
+  unverified until read. It bears on [CASE-451](../cases.d/CASE-451.md).
 ---
 
 # LIT-tmpakjqn: Omnes et Singulatim: Towards a Criticism of Political Reason
@@ -46,4 +46,4 @@ Michel Foucault (lectures 1979), in The Tanner Lectures on Human Values, vol. 2 
 Deferred, pending the owner's choice of which to read. Unread, it grounds
 nothing. In the exchange "Parasitic life strategies" (A19, line 3435), named
 with Security, Territory, Population for pastoral power; unverified until
-read. It bears on CASE-451.
+read. It bears on [CASE-451](../cases.d/CASE-451.md).

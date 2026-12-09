@@ -28,9 +28,9 @@ summary: >-
   the exchange "Parasitic life strategies" (A21), the assistant names it
   as reporting three separate questions (caring for existing pets,
   producing more, continuing the institution), so that one can affirm the
-  first and deny the second; unverified until read. It bears on CLAIM-1656
+  first and deny the second; unverified until read. It bears on [CLAIM-1656](../claims.d/CLAIM-1656.md)
   (benign operation cannot show the absence of domination) and on the case
-  this filing adds, CASE-tmpskphs (the perfect pet keeper).
+  this filing adds, [CASE-tmpskphs](../cases.d/CASE-tmpskphs.md) (the perfect pet keeper).
 ---
 
 # LIT-tmpngrmn: Reproducing Companion Animals
@@ -47,6 +47,6 @@ Deferred, pending the owner's choice of which to read. Unread, it grounds
 nothing. In the exchange "Parasitic life strategies" (A21) the assistant
 names it as reporting three separate questions (caring for existing pets,
 producing more, continuing the institution), so that one can affirm the
-first and deny the second; unverified until read. It bears on CLAIM-1656
+first and deny the second; unverified until read. It bears on [CLAIM-1656](../claims.d/CLAIM-1656.md)
 (benign operation cannot show the absence of domination) and on the case
-this filing adds, CASE-tmpskphs (the perfect pet keeper).
+this filing adds, [CASE-tmpskphs](../cases.d/CASE-tmpskphs.md) (the perfect pet keeper).

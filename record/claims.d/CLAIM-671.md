@@ -341,7 +341,7 @@ where the agent also created the expectation or holds the decision, which
 is [CLAIM-690](CLAIM-690.md)'s condition. No status change.
 
 ## Note of 2026-12-09: the exchange "Parasitic life strategies", A19 §II.4
-<!-- inactive-ok-file: CLAIM-670 LIT-2531 — Proposed or Unavailable; the neighbouring claim and Goodin's book, cited with their standing -->
+<!-- inactive-ok-file: CLAIM-670 — Proposed or Unavailable; the neighbouring claim and Goodin's book, cited with their standing -->
 
 A19 (ChatGPT, 2026-12-08) reports Clare Palmer ("The Idea of the
 Domesticated Animal Contract", 1997, and *Animal Ethics in Context*, 2010;
@@ -353,7 +353,7 @@ dependency creates responsibilities, not necessarily entitlements."
 
 This is this claim's supposition with a different ground. Here the
 obligation rests on causal responsibility for the vulnerability, where this
-claim takes it from Goodin's vulnerability principle (LIT-2531,
+claim takes it from Goodin's vulnerability principle ([LIT-2531](../literature.d/LIT-2531.md),
 Unavailable). Two things follow:
 
 - Palmer's paper, once registered and read, could give the supposition's
@@ -364,6 +364,6 @@ Unavailable). Two things follow:
   it, and A gives no argument for it.
 
 A21 §III.8 of the same exchange gives a third ground: Burgess-Jackson's
-voluntary assumption of responsibility. CLAIM-670, on an arrangement
+voluntary assumption of responsibility. [CLAIM-670](CLAIM-670.md), on an arrangement
 producing the dependence it exploits, is the neighbour. No change
 proposed. The note is the assistant's (Claude, in this session).

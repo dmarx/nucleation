@@ -27,7 +27,7 @@ summary: >-
   "Parasitic life strategies" (A19, line 3532), named on the
   replaceability argument, the "logic of the larder": whether creating a
   worthwhile life licenses ending it; unverified until read. It bears on
-  THEORY-1610 (being caused to exist with a worthwhile life is a benefit);
+  [THEORY-1610](../theory.d/THEORY-1610.md) (being caused to exist with a worthwhile life is a benefit);
   nothing held addresses killing.
 ---
 
@@ -45,5 +45,5 @@ Deferred, pending the owner's choice of which to read. Unread, it grounds
 nothing. In the exchange "Parasitic life strategies" (A19, line 3532), named
 on the replaceability argument, the "logic of the larder": whether creating
 a worthwhile life licenses ending it; unverified until read. It bears on
-THEORY-1610 (being caused to exist with a worthwhile life is a benefit);
+[THEORY-1610](../theory.d/THEORY-1610.md) (being caused to exist with a worthwhile life is a benefit);
 nothing held addresses killing.

@@ -30,7 +30,7 @@ summary: >-
   (1999), Animal Welfare 8(4), 313-328. In the exchange "Parasitic life
   strategies" (A19, line 3485), recommended reading on selective breeding
   and animal integrity, for "engineered compliance"; unverified until
-  read. It bears on CLAIM-674.
+  read. It bears on [CLAIM-674](../claims.d/CLAIM-674.md).
 ---
 
 # LIT-tmpbe9wt: Staying Good While Playing God - The Ethics of Breeding Farm Animals
@@ -46,4 +46,4 @@ Peter Sandøe, Birte Lindstrøm Nielsen, L. G. Christensen and P. Sørensen (199
 Deferred, pending the owner's choice of which to read. Unread, it grounds
 nothing. In the exchange "Parasitic life strategies" (A19, line 3485),
 recommended reading on selective breeding and animal integrity, for
-"engineered compliance"; unverified until read. It bears on CLAIM-674.
+"engineered compliance"; unverified until read. It bears on [CLAIM-674](../claims.d/CLAIM-674.md).

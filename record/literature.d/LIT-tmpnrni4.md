@@ -27,10 +27,10 @@ summary: >-
   Pereboom's Living Without Free Will, the manipulation argument: whether
   an agent can be responsible for actions arising from processes another
   deliberately imposed on it; unverified until read. It bears on
-  QUESTION-071 (whether a will can be manipulated without its present
-  structure showing it), on THEORY-1118, on CLAIM-1962, on QUESTION-455,
-  and on CASE-tmpcn10w (the conscious host). The record reads Mele's
-  manipulation cases through LIT-1045.
+  [QUESTION-071](../questions.d/QUESTION-071.md) (whether a will can be manipulated without its present
+  structure showing it), on [THEORY-1118](../theory.d/THEORY-1118.md), on [CLAIM-1962](../claims.d/CLAIM-1962.md), on [QUESTION-455](../questions.d/QUESTION-455.md),
+  and on [CASE-tmpcn10w](../cases.d/CASE-tmpcn10w.md) (the conscious host). The record reads Mele's
+  manipulation cases through [LIT-1045](LIT-1045.md).
 ---
 
 <!-- inactive-ok-file: CLAIM-1962 — Proposed; cited as what the unread work bears on, nothing rests on it -->
@@ -50,7 +50,7 @@ nothing. In the exchange "Parasitic life strategies" (A23) the assistant
 names it as reporting with Pereboom's Living Without Free Will, the
 manipulation argument: whether an agent can be responsible for actions
 arising from processes another deliberately imposed on it; unverified until
-read. It bears on QUESTION-071 (whether a will can be manipulated without
-its present structure showing it), on THEORY-1118, on CLAIM-1962, on
-QUESTION-455, and on CASE-tmpcn10w (the conscious host). The record reads
-Mele's manipulation cases through LIT-1045.
+read. It bears on [QUESTION-071](../questions.d/QUESTION-071.md) (whether a will can be manipulated without
+its present structure showing it), on [THEORY-1118](../theory.d/THEORY-1118.md), on [CLAIM-1962](../claims.d/CLAIM-1962.md), on
+[QUESTION-455](../questions.d/QUESTION-455.md), and on [CASE-tmpcn10w](../cases.d/CASE-tmpcn10w.md) (the conscious host). The record reads
+Mele's manipulation cases through [LIT-1045](LIT-1045.md).

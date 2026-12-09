@@ -29,10 +29,10 @@ summary: >-
   Press. In the exchange "Parasitic life strategies" (A21), the assistant
   names it as reporting a reciprocal reading of the human-pet relationship
   as emotional mutualism, against Archer's social-parasite hypothesis;
-  unverified until read. It bears on CLAIM-1656 and CLAIM-546 (coexistence
+  unverified until read. It bears on [CLAIM-1656](../claims.d/CLAIM-1656.md) and [CLAIM-546](../claims.d/CLAIM-546.md) (coexistence
   does not make cooperation): the source's line that a biologically
   mutualistic relationship can still be philosophically unjust rests on
-  the contrast between Serpell and Archer; and on CASE-tmpskphs (the
+  the contrast between Serpell and Archer; and on [CASE-tmpskphs](../cases.d/CASE-tmpskphs.md) (the
   perfect pet keeper).
 ---
 
@@ -50,7 +50,7 @@ Deferred, pending the owner's choice of which to read. Unread, it grounds
 nothing. In the exchange "Parasitic life strategies" (A21) the assistant
 names it as reporting a reciprocal reading of the human-pet relationship as
 emotional mutualism, against Archer's social-parasite hypothesis; unverified
-until read. It bears on CLAIM-1656 and CLAIM-546 (coexistence does not make
+until read. It bears on [CLAIM-1656](../claims.d/CLAIM-1656.md) and [CLAIM-546](../claims.d/CLAIM-546.md) (coexistence does not make
 cooperation): the source's line that a biologically mutualistic relationship
 can still be philosophically unjust rests on the contrast between Serpell
-and Archer; and on CASE-tmpskphs (the perfect pet keeper).
+and Archer; and on [CASE-tmpskphs](../cases.d/CASE-tmpskphs.md) (the perfect pet keeper).

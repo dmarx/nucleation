@@ -30,9 +30,9 @@ summary: >-
   Francione's view that the injustice of domestication lies in treating
   sentient beings as property, so that benevolent ownership remains
   domination, and that we should care for existing domesticated animals
-  and stop breeding them; unverified until read. It bears on TERM-124
+  and stop breeding them; unverified until read. It bears on [TERM-124](../terms.d/TERM-124.md)
   (domination as a capacity, used or not) and on the alternatives
-  CLAIM-911 and CLAIM-913, which split on whether sole say is less
+  [CLAIM-911](../claims.d/CLAIM-911.md) and [CLAIM-913](../claims.d/CLAIM-913.md), which split on whether sole say is less
   legitimate when its use is fixed.
 ---
 
@@ -55,7 +55,7 @@ nothing. In the exchange "Parasitic life strategies" (A19, line 3281), a
 primary reading for Francione's view that the injustice of domestication
 lies in treating sentient beings as property, so that benevolent ownership
 remains domination, and that we should care for existing domesticated
-animals and stop breeding them; unverified until read. It bears on TERM-124
-(domination as a capacity, used or not) and on the alternatives CLAIM-911
-and CLAIM-913, which split on whether sole say is less legitimate when its
+animals and stop breeding them; unverified until read. It bears on [TERM-124](../terms.d/TERM-124.md)
+(domination as a capacity, used or not) and on the alternatives [CLAIM-911](../claims.d/CLAIM-911.md)
+and [CLAIM-913](../claims.d/CLAIM-913.md), which split on whether sole say is less legitimate when its
 use is fixed.

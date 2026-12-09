@@ -38,9 +38,9 @@ summary: >-
   because nature kills; torture because nature tortures ...") as
   rejecting the inference from what nature does to what is right, and
   so separating a strategy's biological effectiveness from its moral
-  legitimacy. Unverified until read. It bears on TERM-123
+  legitimacy. Unverified until read. It bears on [TERM-123](../terms.d/TERM-123.md)
   (exploitation, relative to a declared standard) and
-  QUESTION-tmp9eh28 (whether exploitation as a precondition of the
+  [QUESTION-tmp9eh28](../questions.d/QUESTION-tmp9eh28.md) (whether exploitation as a precondition of the
   exploiter's existence changes the verdict), the temporary codes
   being entries this filing adds.
 ---
@@ -62,7 +62,7 @@ quotes it ("Either it is right that we should kill because nature kills;
 torture because nature tortures ...") as rejecting the inference from
 what nature does to what is right, and so separating a strategy's
 biological effectiveness from its moral legitimacy; unverified until
-read. It bears on TERM-123 (exploitation, relative to a declared
-standard) and QUESTION-tmp9eh28 (whether exploitation as a precondition
+read. It bears on [TERM-123](../terms.d/TERM-123.md) (exploitation, relative to a declared
+standard) and [QUESTION-tmp9eh28](../questions.d/QUESTION-tmp9eh28.md) (whether exploitation as a precondition
 of the exploiter's existence changes the verdict), the temporary codes
 being entries this filing adds.

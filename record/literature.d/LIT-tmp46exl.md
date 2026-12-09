@@ -36,7 +36,7 @@ summary: >-
   between the openness a community needs for cooperation and the
   protection it needs against exploitation, protection taken far enough
   negating community, an application the exchange says is its own;
-  unverified until read. It bears on CLAIM-359 (safeguards against capture
+  unverified until read. It bears on [CLAIM-359](../claims.d/CLAIM-359.md) (safeguards against capture
   can also restrict the disagreement and revision self-governance needs).
 ---
 
@@ -59,5 +59,5 @@ exclusion and negation (A15), and with Communitas (A17) for the tension
 between the openness a community needs for cooperation and the protection it
 needs against exploitation, protection taken far enough negating community,
 an application the exchange says is its own; unverified until read. It bears
-on CLAIM-359 (safeguards against capture can also restrict the disagreement
+on [CLAIM-359](../claims.d/CLAIM-359.md) (safeguards against capture can also restrict the disagreement
 and revision self-governance needs).

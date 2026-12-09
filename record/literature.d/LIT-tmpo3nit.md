@@ -37,8 +37,8 @@ summary: >-
   non-killing constrains the response to creatures that harm and
   favours prevention and avoidance, keeping the harmer's vulnerability
   relevant during the harm. Unverified until read. It bears on
-  CASE-tmpnx3am (the conscientious micropredator) and
-  QUESTION-tmpuiadc (a joint right of defence against negligible
+  [CASE-tmpnx3am](../cases.d/CASE-tmpnx3am.md) (the conscientious micropredator) and
+  [QUESTION-tmpuiadc](../questions.d/QUESTION-tmpuiadc.md) (a joint right of defence against negligible
   harms), the temporary codes being entries this filing adds.
 ---
 
@@ -59,6 +59,6 @@ recommends it for the Buddhist monastic rules on mosquitoes and biting
 insects, where non-killing constrains the response to creatures that
 harm and favours prevention and avoidance, keeping the harmer's
 vulnerability relevant during the harm; unverified until read. It bears
-on CASE-tmpnx3am (the conscientious micropredator) and QUESTION-tmpuiadc
+on [CASE-tmpnx3am](../cases.d/CASE-tmpnx3am.md) (the conscientious micropredator) and [QUESTION-tmpuiadc](../questions.d/QUESTION-tmpuiadc.md)
 (a joint right of defence against negligible harms), the temporary codes
 being entries this filing adds.

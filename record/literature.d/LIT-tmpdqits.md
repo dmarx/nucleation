@@ -26,9 +26,9 @@ summary: >-
   "Parasitic life strategies" (A21), the assistant names it as reporting
   the ethics of feeding animals, including the third-party costs of
   sustaining companion animals on other animals; unverified until read. It
-  bears on CLAIM-1656 (benign operation cannot show the absence of
-  domination) and on the case this filing adds, CASE-tmpskphs (the perfect
-  pet keeper), and on TERM-123.
+  bears on [CLAIM-1656](../claims.d/CLAIM-1656.md) (benign operation cannot show the absence of
+  domination) and on the case this filing adds, [CASE-tmpskphs](../cases.d/CASE-tmpskphs.md) (the perfect
+  pet keeper), and on [TERM-123](../terms.d/TERM-123.md).
 ---
 
 # LIT-tmpdqits: Just Fodder: The Ethics of Feeding Animals
@@ -45,6 +45,6 @@ Deferred, pending the owner's choice of which to read. Unread, it grounds
 nothing. In the exchange "Parasitic life strategies" (A21) the assistant
 names it as reporting the ethics of feeding animals, including the
 third-party costs of sustaining companion animals on other animals;
-unverified until read. It bears on CLAIM-1656 (benign operation cannot show
-the absence of domination) and on the case this filing adds, CASE-tmpskphs
-(the perfect pet keeper), and on TERM-123.
+unverified until read. It bears on [CLAIM-1656](../claims.d/CLAIM-1656.md) (benign operation cannot show
+the absence of domination) and on the case this filing adds, [CASE-tmpskphs](../cases.d/CASE-tmpskphs.md)
+(the perfect pet keeper), and on [TERM-123](../terms.d/TERM-123.md).

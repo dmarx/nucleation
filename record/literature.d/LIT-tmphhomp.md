@@ -30,7 +30,7 @@ summary: >-
   exchange "Parasitic life strategies" (A17, line 2731), named, as
   Anarchist Morality, with Mutual Aid as primary reading on cooperation as
   an evolutionary and ethical principle; unverified until read. It bears
-  on CLAIM-1316.
+  on [CLAIM-1316](../claims.d/CLAIM-1316.md).
 ---
 
 # LIT-tmphhomp: La morale anarchiste
@@ -47,4 +47,4 @@ Deferred, pending the owner's choice of which to read. Unread, it grounds
 nothing. In the exchange "Parasitic life strategies" (A17, line 2731),
 named, as Anarchist Morality, with Mutual Aid as primary reading on
 cooperation as an evolutionary and ethical principle; unverified until read.
-It bears on CLAIM-1316.
+It bears on [CLAIM-1316](../claims.d/CLAIM-1316.md).

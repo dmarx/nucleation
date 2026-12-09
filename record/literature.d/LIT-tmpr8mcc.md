@@ -39,8 +39,8 @@ summary: >-
   within the living bodies of caterpillars"; the exchange says it
   expresses uncertainty rather than a rejection of theism. It bears on
   the parasitoid part of the exchange; the record's nearest entries
-  are QUESTION-455 (whether one organism can impose its goals on
-  another) and CASE-244 (Toxoplasma gondii and ant-manipulating
+  are [QUESTION-455](../questions.d/QUESTION-455.md) (whether one organism can impose its goals on
+  another) and [CASE-244](../cases.d/CASE-244.md) (Toxoplasma gondii and ant-manipulating
   fungi). The record has no line on natural evil. What the source says
   of the work is unverified until read.
 ---
@@ -59,6 +59,6 @@ Charles Darwin to Asa Gray, 22 May [1860], Darwin Correspondence Project, letter
 
 Deferred. Unread, it grounds nothing. Named in A11 §1 (line 1421). It bears
 on the parasitoid part of the exchange; the record's nearest entries are
-QUESTION-455 (whether one organism can impose its goals on another) and
-CASE-244 (Toxoplasma gondii and ant-manipulating fungi). The record has no
+[QUESTION-455](../questions.d/QUESTION-455.md) (whether one organism can impose its goals on another) and
+[CASE-244](../cases.d/CASE-244.md) (Toxoplasma gondii and ant-manipulating fungi). The record has no
 line on natural evil.

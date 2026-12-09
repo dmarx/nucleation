@@ -38,8 +38,8 @@ summary: >-
   parasitoids and hyperparasitoids show one striving realized through
   another's destruction, and compassion comes from recognizing the
   unity beneath separate beings. It bears on the parasitoid part of
-  the exchange; the record's nearest entries are QUESTION-455 (whether
-  one organism can impose its goals on another) and CASE-244
+  the exchange; the record's nearest entries are [QUESTION-455](../questions.d/QUESTION-455.md) (whether
+  one organism can impose its goals on another) and [CASE-244](../cases.d/CASE-244.md)
   (Toxoplasma gondii and ant-manipulating fungi). The record has no
   line on natural evil. What the source says of the work is unverified
   until read.
@@ -59,6 +59,6 @@ Arthur Schopenhauer, *Die Welt als Wille und Vorstellung* (1819); volume I, §27
 
 Deferred. Unread, it grounds nothing. Named in A11 §3 (line 1463). It bears
 on the parasitoid part of the exchange; the record's nearest entries are
-QUESTION-455 (whether one organism can impose its goals on another) and
-CASE-244 (Toxoplasma gondii and ant-manipulating fungi). The record has no
+[QUESTION-455](../questions.d/QUESTION-455.md) (whether one organism can impose its goals on another) and
+[CASE-244](../cases.d/CASE-244.md) (Toxoplasma gondii and ant-manipulating fungi). The record has no
 line on natural evil.

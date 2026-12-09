@@ -33,7 +33,7 @@ summary: >-
   sovereignty against intervention: whether respecting the autonomy of
   wild communities, as Zoopolis proposes, requires tolerating the
   suffering within them, a debate the exchange likens to humanitarian
-  intervention; unverified until read. It bears on TERM-124 (domination as
+  intervention; unverified until read. It bears on [TERM-124](../terms.d/TERM-124.md) (domination as
   a capacity to set terms) by the sovereignty question, at a distance from
   the line.
 ---
@@ -56,5 +56,5 @@ named, without a year, as essential reading on animal sovereignty against
 intervention: whether respecting the autonomy of wild communities, as
 Zoopolis proposes, requires tolerating the suffering within them, a debate
 the exchange likens to humanitarian intervention; unverified until read. It
-bears on TERM-124 (domination as a capacity to set terms) by the sovereignty
+bears on [TERM-124](../terms.d/TERM-124.md) (domination as a capacity to set terms) by the sovereignty
 question, at a distance from the line.

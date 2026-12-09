@@ -9,11 +9,6 @@ date: '2026-12-09'
 line:
 - dependence-and-domination
 - flourishing-and-meaning
-bearing:
-- CLAIM-1656
-- CLAIM-674
-- CLAIM-1728
-- THEORY-025
 summary: >-
   A's question at A19 §V of the exchange "Parasitic life strategies"
   (ChatGPT, 2026-12-08), on breeding or modifying an animal so that it no
@@ -21,7 +16,7 @@ summary: >-
   "Is eliminating a being's capacity to experience an injustice equivalent
   to eliminating the injustice itself?" A19 §VIII calls it "Engineered
   compliance". Generalized from animals to any party an arrangement can
-  reconstitute. CLAIM-1656 answers the domination part of the question,
+  reconstitute. [CLAIM-1656](../claims.d/CLAIM-1656.md) answers the domination part of the question,
   which is why the title asks about the remaining wrongs. The wording is
   the assistant's (Claude, in this session).
 ---
@@ -52,20 +47,20 @@ animals?" A leaves the question there.
 
 ## What the record already settles, and what it does not
 
-- **Domination: settled.** On TERM-124, domination is a capacity to set
-  another's terms, "used or not". CLAIM-1656 holds that no record in which
+- **Domination: settled.** On [TERM-124](../terms.d/TERM-124.md), domination is a capacity to set
+  another's terms, "used or not". [CLAIM-1656](../claims.d/CLAIM-1656.md) holds that no record in which
   the dependent party never refuses or contests can show the absence of
   domination. Reconstituting the party so that it does not contest leaves
   the controller's capacity where it was. All it changes is the record of
   contest, which could not show anything either way.
-- **Well-being: in part.** CLAIM-674 holds that satisfying preferences more
+- **Well-being: in part.** [CLAIM-674](../claims.d/CLAIM-674.md) holds that satisfying preferences more
   fully, and raising reported well-being, does not show that a life is
-  going better. THEORY-025 (Sen) holds that utility "adapts to
+  going better. [THEORY-025](../theory.d/THEORY-025.md) (Sen) holds that utility "adapts to
   deprivation". Both concern preferences shaped by circumstance. Neither
   addresses a party whose capacity to be frustrated was removed by
   design, by the party who benefits.
-- **Agency.** CLAIM-1728 holds that engineering a more effective will is not
-  engineering a better or more governable one. QUESTION-071 asks whether
+- **Agency.** [CLAIM-1728](../claims.d/CLAIM-1728.md) holds that engineering a more effective will is not
+  engineering a better or more governable one. [QUESTION-071](QUESTION-071.md) asks whether
   manipulation can be told from present structure at all.
 
 Still open is the wrong of the conditions themselves: frustrated behavioural

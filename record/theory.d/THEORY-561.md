@@ -50,6 +50,8 @@ summary: >-
   contributions, the threshold's value is left open, and so the line
   between distributed morality and a sum of loaded acts is a free
   parameter. Responsibility for such outcomes is not given here.
+bears_on:
+- QUESTION-tmpuiadc
 ---
 <!-- inactive-ok-file: THEORY-207 — Proposed; related or rival accounts named in Connections, nothing here rests on their being settled -->
 <!-- inactive-ok-file: QUESTION-009 — Deferred; the open question this account bears on, cited as such -->
@@ -162,8 +164,8 @@ small evils give an agent a strategy: split its harm finely enough and
 each part falls below what any victim can register or act on. Whether the
 total is then an evil the model counts, and of whom, the reading does not
 say; it sums impact over a system of agents, not over one agent's victims.
-CASE-tmpodqth (a million one-dollar extractions) draws on this reading, and
-QUESTION-tmpuiadc asks what the victims of such fragmentation may do. A's
+[CASE-tmpodqth](../cases.d/CASE-tmpodqth.md) (a million one-dollar extractions) draws on this reading, and
+[QUESTION-tmpuiadc](../questions.d/QUESTION-tmpuiadc.md) asks what the victims of such fragmentation may do. A's
 attribution to Parfit puts his case as A7 §4 describes it, "individuals
 who each inflict almost imperceptible increments of suffering upon
 numerous victims": many agents and many victims, so neither of A's last two

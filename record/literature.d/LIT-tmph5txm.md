@@ -29,9 +29,9 @@ summary: >-
   life strategies" (A21), the assistant names it as reporting that
   affection can be one of the forms through which domination operates,
   pairing expressions of affection with expressions of domination;
-  unverified until read. It bears on CLAIM-1656 (benign operation cannot
+  unverified until read. It bears on [CLAIM-1656](../claims.d/CLAIM-1656.md) (benign operation cannot
   show the absence of domination) and on the case this filing adds,
-  CASE-tmpskphs (the perfect pet keeper), and on CLAIM-1552 and TERM-124.
+  [CASE-tmpskphs](../cases.d/CASE-tmpskphs.md) (the perfect pet keeper), and on [CLAIM-1552](../claims.d/CLAIM-1552.md) and [TERM-124](../terms.d/TERM-124.md).
 ---
 
 <!-- inactive-ok-file: TERM-124 — Proposed; cited as what the unread work bears on, nothing rests on it -->
@@ -50,6 +50,6 @@ Deferred, pending the owner's choice of which to read. Unread, it grounds
 nothing. In the exchange "Parasitic life strategies" (A21) the assistant
 names it as reporting that affection can be one of the forms through which
 domination operates, pairing expressions of affection with expressions of
-domination; unverified until read. It bears on CLAIM-1656 (benign operation
+domination; unverified until read. It bears on [CLAIM-1656](../claims.d/CLAIM-1656.md) (benign operation
 cannot show the absence of domination) and on the case this filing adds,
-CASE-tmpskphs (the perfect pet keeper), and on CLAIM-1552 and TERM-124.
+[CASE-tmpskphs](../cases.d/CASE-tmpskphs.md) (the perfect pet keeper), and on [CLAIM-1552](../claims.d/CLAIM-1552.md) and [TERM-124](../terms.d/TERM-124.md).

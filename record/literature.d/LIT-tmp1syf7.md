@@ -38,15 +38,14 @@ summary: >-
   Press (Posthumanities). In the exchange "Parasitic life strategies",
   A25 ranks it eleventh, for the reciprocal constitution of the
   participants in a relationship. Unverified until read. It bears on
-  CLAIM-tmp48a4h (a relationship can transform the parties whose
-  interests supply its evaluation), QUESTION-tmpsrpbf (whether a
+  [CLAIM-tmp48a4h](../claims.d/CLAIM-tmp48a4h.md) (a relationship can transform the parties whose
+  interests supply its evaluation), [QUESTION-tmpsrpbf](../questions.d/QUESTION-tmpsrpbf.md) (whether a
   relationship's objectives come to be represented in its
-  participants) and CASE-tmpimi7r (domestication transforms the
+  participants) and [CASE-tmpimi7r](../cases.d/CASE-tmpimi7r.md) (domestication transforms the
   capacities of the domesticated), the temporary codes being entries
   this filing adds.
 ---
 
-<!-- inactive-ok-file: LIT-3399 — Deferred; named only to say it is a different work -->
 
 # LIT-tmp1syf7: When Species Meet
 
@@ -62,9 +61,9 @@ Press (Posthumanities).
 Deferred, pending the owner's choice of which to read. Unread, it
 grounds nothing. In the exchange "Parasitic life strategies" (A25), A25
 ranks it eleventh, for the reciprocal constitution of the participants
-in a relationship; unverified until read. It bears on CLAIM-tmp48a4h (a
+in a relationship; unverified until read. It bears on [CLAIM-tmp48a4h](../claims.d/CLAIM-tmp48a4h.md) (a
 relationship can transform the parties whose interests supply its
-evaluation), QUESTION-tmpsrpbf (whether a relationship's objectives come
-to be represented in its participants) and CASE-tmpimi7r (domestication
+evaluation), [QUESTION-tmpsrpbf](../questions.d/QUESTION-tmpsrpbf.md) (whether a relationship's objectives come
+to be represented in its participants) and [CASE-tmpimi7r](../cases.d/CASE-tmpimi7r.md) (domestication
 transforms the capacities of the domesticated), the temporary codes
 being entries this filing adds.

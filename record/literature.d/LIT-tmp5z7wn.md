@@ -31,9 +31,9 @@ summary: >-
   on exploitation as unfair advantage-taking, for the exchange's question
   whether turning a harmful dependence into a beneficial exchange resolves
   its moral problem, or whether exploitation can persist within mutualism;
-  unverified until read. It bears on TERM-123 (exploitation relative to a
+  unverified until read. It bears on [TERM-123](../terms.d/TERM-123.md) (exploitation relative to a
   declared standard, so that a benefit to both does not decide it),
-  CLAIM-669 (exploitation through successful inclusion) and the claim this
+  [CLAIM-669](../claims.d/CLAIM-669.md) (exploitation through successful inclusion) and the claim this
   filing adds, that a relation can be stably mutualistic and still
   dominating.
 ---
@@ -53,8 +53,8 @@ nothing. In the exchange "Parasitic life strategies" (A15, line 2341), named
 as essential reading on exploitation as unfair advantage-taking, for the
 exchange's question whether turning a harmful dependence into a beneficial
 exchange resolves its moral problem, or whether exploitation can persist
-within mutualism; unverified until read. It bears on TERM-123 (exploitation
+within mutualism; unverified until read. It bears on [TERM-123](../terms.d/TERM-123.md) (exploitation
 relative to a declared standard, so that a benefit to both does not decide
-it), CLAIM-669 (exploitation through successful inclusion) and the claim
+it), [CLAIM-669](../claims.d/CLAIM-669.md) (exploitation through successful inclusion) and the claim
 this filing adds, that a relation can be stably mutualistic and still
 dominating.

@@ -135,9 +135,9 @@ adds that this "does not mean that the brain's functioning remains
 unaffected, nor does it establish that the ant remains consciously aware of
 its predicament." **Supports** the case's report, in A's voice, from a work
 the record has not registered or read. A reading of Fredericksen et al.
-(2017) would check it at first hand, and could meet in part THEORY-1716's
+(2017) would check it at first hand, and could meet in part [THEORY-1716](../theory.d/THEORY-1716.md)'s
 promote_when, which asks for an independent study confirming nervous tissue
 intact during manipulation. Proposed change, waiting on the owner: add
 Fredericksen et al. (2017) to `reported_in` once it is registered. The
-conscious-host thought experiment filed from the same turn, CASE-tmpcn10w,
+conscious-host thought experiment filed from the same turn, [CASE-tmpcn10w](CASE-tmpcn10w.md),
 bears on the same question as this case.

@@ -38,10 +38,10 @@ summary: >-
   ejection of its foster siblings a "strange and odious instinct" and
   explains it by natural selection. It bears on the brood-parasitism
   part of the exchange and the record's dependence-and-domination line
-  on exploited care: CLAIM-703 (manipulation can create a genuine
-  obligation) and CLAIM-713 (moral commitment is an exploitable
-  resource), CLAIM-690 (control of terms sorts dependence, not
-  magnitude) and QUESTION-472 (whether activating another's
+  on exploited care: [CLAIM-703](../claims.d/CLAIM-703.md) (manipulation can create a genuine
+  obligation) and [CLAIM-713](../claims.d/CLAIM-713.md) (moral commitment is an exploitable
+  resource), [CLAIM-690](../claims.d/CLAIM-690.md) (control of terms sorts dependence, not
+  magnitude) and [QUESTION-472](../questions.d/QUESTION-472.md) (whether activating another's
   obligations is control over the terms of their dependence). What the
   source says of the work is unverified until read.
 ---
@@ -58,8 +58,8 @@ Charles Darwin (1859); the chapter on instinct.
 
 Deferred. Unread, it grounds nothing. Named in A9 §1 (line 1061). It bears
 on the brood-parasitism part of the exchange and the record's
-dependence-and-domination line on exploited care: CLAIM-703 (manipulation
-can create a genuine obligation) and CLAIM-713 (moral commitment is an
-exploitable resource), CLAIM-690 (control of terms sorts dependence, not
-magnitude) and QUESTION-472 (whether activating another's obligations is
+dependence-and-domination line on exploited care: [CLAIM-703](../claims.d/CLAIM-703.md) (manipulation
+can create a genuine obligation) and [CLAIM-713](../claims.d/CLAIM-713.md) (moral commitment is an
+exploitable resource), [CLAIM-690](../claims.d/CLAIM-690.md) (control of terms sorts dependence, not
+magnitude) and [QUESTION-472](../questions.d/QUESTION-472.md) (whether activating another's obligations is
 control over the terms of their dependence).

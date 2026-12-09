@@ -30,10 +30,10 @@ summary: >-
   reporting a distinction between causal independence and agential
   autonomy: a parasite is causally dependent yet agentially autonomous,
   and a host keeps its metabolism while its actions stop serving it;
-  unverified until read. It bears on QUESTION-455 (can one organism impose
-  its goals on another; the owner's), CASE-244 (Toxoplasma gondii and
-  ant-manipulating fungi) (in what sense of goal), on CLAIM-690
-  (dependence and control of terms), on CLAIM-661, and on CASE-tmpcn10w
+  unverified until read. It bears on [QUESTION-455](../questions.d/QUESTION-455.md) (can one organism impose
+  its goals on another; the owner's), [CASE-244](../cases.d/CASE-244.md) (Toxoplasma gondii and
+  ant-manipulating fungi) (in what sense of goal), on [CLAIM-690](../claims.d/CLAIM-690.md)
+  (dependence and control of terms), on [CLAIM-661](../claims.d/CLAIM-661.md), and on [CASE-tmpcn10w](../cases.d/CASE-tmpcn10w.md)
   (the conscious host).
 ---
 
@@ -55,7 +55,7 @@ nothing. In the exchange "Parasitic life strategies" (A23) the assistant
 names it as reporting a distinction between causal independence and agential
 autonomy: a parasite is causally dependent yet agentially autonomous, and a
 host keeps its metabolism while its actions stop serving it; unverified
-until read. It bears on QUESTION-455 (can one organism impose its goals on
-another; the owner's), CASE-244 (Toxoplasma gondii and ant-manipulating
-fungi) (in what sense of goal), on CLAIM-690 (dependence and control of
-terms), on CLAIM-661, and on CASE-tmpcn10w (the conscious host).
+until read. It bears on [QUESTION-455](../questions.d/QUESTION-455.md) (can one organism impose its goals on
+another; the owner's), [CASE-244](../cases.d/CASE-244.md) (Toxoplasma gondii and ant-manipulating
+fungi) (in what sense of goal), on [CLAIM-690](../claims.d/CLAIM-690.md) (dependence and control of
+terms), on [CLAIM-661](../claims.d/CLAIM-661.md), and on [CASE-tmpcn10w](../cases.d/CASE-tmpcn10w.md) (the conscious host).

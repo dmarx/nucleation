@@ -2,7 +2,7 @@
 status: Proposed
 status_note: >-
   The case needs the animal to be a party with terms it could contest,
-  which CLAIM-1656's test (how the arrangement responds when the party
+  which [CLAIM-1656](../claims.d/CLAIM-1656.md)'s test (how the arrangement responds when the party
   exercises its powers) presupposes; A does not say what makes a
   non-linguistic animal such a party, and the record holds nothing on it.
 title: 'The perfect pet keeper'
@@ -31,9 +31,9 @@ summary: >-
   2026-12-08), on the owner's U11, "philosophical examinations of pet
   keeping". A's conclusion is that "the thought experiment can eliminate
   suffering without necessarily eliminating domination", which is
-  CLAIM-1656's point (benign operation cannot show the absence of
+  [CLAIM-1656](../claims.d/CLAIM-1656.md)'s point (benign operation cannot show the absence of
   domination) with welfare in place of a record of operation, and
-  THEORY-2379's kindly master. The wording is A's (ChatGPT, at A21 of the
+  [THEORY-2379](../theory.d/THEORY-2379.md)'s kindly master. The wording is A's (ChatGPT, at A21 of the
   exchange "Parasitic life strategies").
 ---
 <!-- inactive-ok-file: THEORY-2379 TERM-124 — Proposed; Pettit's non-domination as filed, and the record's term for domination -->
@@ -71,25 +71,25 @@ is pushed to its limit: the animal's welfare and attachment.
 
 That welfare at its best leaves the keeper's discretion where it was, so
 that a welfare verdict and a domination verdict can come apart on one
-arrangement. That is CLAIM-1656 in a domestic setting: a keeper who would
+arrangement. That is [CLAIM-1656](../claims.d/CLAIM-1656.md) in a domestic setting: a keeper who would
 never use the authority and one who would give the same record while the
 animal thrives. Each slogan has a held counterpart:
 
-- "Attachment is not necessarily consent": CLAIM-1946, an endorsement given
+- "Attachment is not necessarily consent": [CLAIM-1946](../claims.d/CLAIM-1946.md), an endorsement given
   where access to resources or protection depends on endorsing reports the
   dependence, not a judgment.
-- "Dependency is not necessarily legitimacy": CLAIM-690, what sorts a
+- "Dependency is not necessarily legitimacy": [CLAIM-690](../claims.d/CLAIM-690.md), what sorts a
   dependence is who controls its terms, not its magnitude.
-- "Love is not necessarily justice": CLAIM-1552, concern for a constituent
+- "Love is not necessarily justice": [CLAIM-1552](../claims.d/CLAIM-1552.md), concern for a constituent
   and the constituent's authority over the conditions of care vary
   independently.
-- "Happiness is not necessarily freedom": THEORY-2379, the kindly master;
-  TERM-124 states domination as a capacity "used or not".
+- "Happiness is not necessarily freedom": [THEORY-2379](../theory.d/THEORY-2379.md), the kindly master;
+  [TERM-124](../terms.d/TERM-124.md) states domination as a capacity "used or not".
 
 ## What it cannot show
 
 Being fictional, nothing about real pet keeping. It also cannot by itself
-show that the animal is dominated: on TERM-124 domination is relative to a
+show that the animal is dominated: on [TERM-124](../terms.d/TERM-124.md) domination is relative to a
 declared standard of answerability, and the case declares none, nor says
 how an animal that cannot contest in words would exercise the powers
-CLAIM-1656's test watches for.
+[CLAIM-1656](../claims.d/CLAIM-1656.md)'s test watches for.

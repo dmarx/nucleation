@@ -38,10 +38,10 @@ summary: >-
   repeatedly and so taking an interest in its productivity, which A7
   compares to the ecological distinction between transient
   exploitation and persistent host dependency. Unverified until read.
-  It bears on CLAIM-tmpm8n37 (minimizing the harm of an extraction
-  does not settle its legitimacy), CASE-tmpodqth (a million one-dollar
-  extractions), CLAIM-1656 (benign operation cannot show the absence
-  of domination) and CLAIM-690 (control of terms sorts dependence),
+  It bears on [CLAIM-tmpm8n37](../claims.d/CLAIM-tmpm8n37.md) (minimizing the harm of an extraction
+  does not settle its legitimacy), [CASE-tmpodqth](../cases.d/CASE-tmpodqth.md) (a million one-dollar
+  extractions), [CLAIM-1656](../claims.d/CLAIM-1656.md) (benign operation cannot show the absence
+  of domination) and [CLAIM-690](../claims.d/CLAIM-690.md) (control of terms sorts dependence),
   the temporary codes being entries this filing adds.
 ---
 
@@ -63,8 +63,8 @@ victims for immediate returns and the other remaining with a population,
 extracting repeatedly and so taking an interest in its productivity,
 which A7 compares to the ecological distinction between transient
 exploitation and persistent host dependency; unverified until read. It
-bears on CLAIM-tmpm8n37 (minimizing the harm of an extraction does not
-settle its legitimacy), CASE-tmpodqth (a million one-dollar
-extractions), CLAIM-1656 (benign operation cannot show the absence of
-domination) and CLAIM-690 (control of terms sorts dependence), the
+bears on [CLAIM-tmpm8n37](../claims.d/CLAIM-tmpm8n37.md) (minimizing the harm of an extraction does not
+settle its legitimacy), [CASE-tmpodqth](../cases.d/CASE-tmpodqth.md) (a million one-dollar
+extractions), [CLAIM-1656](../claims.d/CLAIM-1656.md) (benign operation cannot show the absence of
+domination) and [CLAIM-690](../claims.d/CLAIM-690.md) (control of terms sorts dependence), the
 temporary codes being entries this filing adds.

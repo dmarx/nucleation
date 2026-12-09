@@ -35,9 +35,9 @@ summary: >-
   cat's gaze as an occasion to question the philosophical privilege
   accorded to human subjectivity, the animal observing and encountering
   him rather than only being observed and possessed; unverified until
-  read. It bears on CASE-tmpskphs (the perfect pet keeper), whose standing
+  read. It bears on [CASE-tmpskphs](../cases.d/CASE-tmpskphs.md) (the perfect pet keeper), whose standing
   presupposes the animal is a party with terms of its own, and on
-  CLAIM-1656.
+  [CLAIM-1656](../claims.d/CLAIM-1656.md).
 ---
 
 # LIT-tmpayvnu: The Animal That Therefore I Am
@@ -55,6 +55,6 @@ nothing. In the exchange "Parasitic life strategies" (A21) the assistant
 names it as reporting Derrida's encounter with his cat's gaze as an occasion
 to question the philosophical privilege accorded to human subjectivity, the
 animal observing and encountering him rather than only being observed and
-possessed; unverified until read. It bears on CASE-tmpskphs (the perfect pet
+possessed; unverified until read. It bears on [CASE-tmpskphs](../cases.d/CASE-tmpskphs.md) (the perfect pet
 keeper), whose standing presupposes the animal is a party with terms of its
-own, and on CLAIM-1656.
+own, and on [CLAIM-1656](../claims.d/CLAIM-1656.md).

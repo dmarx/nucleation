@@ -27,10 +27,10 @@ summary: >-
   The American Naturalist 174(3), 424-433. In the exchange "Parasitic life
   strategies" (A23), the assistant names it as reporting zombie-ant
   behaviour investigated as the expression of an adaptive extended
-  phenotype of the fungus; unverified until read. It bears on CLAIM-660,
-  on QUESTION-455 (can one organism impose its goals on another; the
-  owner's), CASE-244 (Toxoplasma gondii and ant-manipulating fungi), on
-  THEORY-1716, and on CASE-tmpcn10w (the conscious host).
+  phenotype of the fungus; unverified until read. It bears on [CLAIM-660](../claims.d/CLAIM-660.md),
+  on [QUESTION-455](../questions.d/QUESTION-455.md) (can one organism impose its goals on another; the
+  owner's), [CASE-244](../cases.d/CASE-244.md) (Toxoplasma gondii and ant-manipulating fungi), on
+  [THEORY-1716](../theory.d/THEORY-1716.md), and on [CASE-tmpcn10w](../cases.d/CASE-tmpcn10w.md) (the conscious host).
 ---
 
 <!-- inactive-ok-file: CASE-244 — Proposed; cited as what the unread work bears on, nothing rests on it -->
@@ -51,6 +51,6 @@ Deferred, pending the owner's choice of which to read. Unread, it grounds
 nothing. In the exchange "Parasitic life strategies" (A23) the assistant
 names it as reporting zombie-ant behaviour investigated as the expression of
 an adaptive extended phenotype of the fungus; unverified until read. It
-bears on CLAIM-660, on QUESTION-455 (can one organism impose its goals on
-another; the owner's), CASE-244 (Toxoplasma gondii and ant-manipulating
-fungi), on THEORY-1716, and on CASE-tmpcn10w (the conscious host).
+bears on [CLAIM-660](../claims.d/CLAIM-660.md), on [QUESTION-455](../questions.d/QUESTION-455.md) (can one organism impose its goals on
+another; the owner's), [CASE-244](../cases.d/CASE-244.md) (Toxoplasma gondii and ant-manipulating
+fungi), on [THEORY-1716](../theory.d/THEORY-1716.md), and on [CASE-tmpcn10w](../cases.d/CASE-tmpcn10w.md) (the conscious host).

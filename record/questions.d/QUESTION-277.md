@@ -419,7 +419,7 @@ the definitions and adds no inference. No change of status. The wording is the a
 
 A25 §III (ChatGPT, 2026-12-08), mapping obligate parasitism onto this
 record, names the obligate parasite as the case this question's last
-clause needs on the negative side. After THEORY-1048 and THEORY-1051:
+clause needs on the negative side. After [THEORY-1048](../theory.d/THEORY-1048.md) and [THEORY-1051](../theory.d/THEORY-1051.md):
 "Endosymbiosis can also produce higher-order biological individuals whose
 constituents cannot independently survive", while "the same general
 process — increasing coupling accompanied by declining independent
@@ -436,11 +436,11 @@ domestication, obligate mutualism and higher-order individuation. Hence:
 
 That is this question's distinction between routes to dependence and a new
 evolutionary individual, with total one-way dependence and no
-co-reproduction as its plainest separating case; and CLAIM-474's partial
+co-reproduction as its plainest separating case; and [CLAIM-474](../claims.d/CLAIM-474.md)'s partial
 order (no achievement implies the next) put biologically. A gives no
 reading for it; the five-outcome list is asserted, one case per outcome
 not supplied. The domestication case filed from the same exchange
-(CASE-tmpimi7r) is a sixth configuration: a dependence across generations
+([CASE-tmpimi7r](../cases.d/CASE-tmpimi7r.md)) is a sixth configuration: a dependence across generations
 whose reproduction one partner controls, without a shared individual. No
 change proposed. The note is the assistant's (Claude, in this session),
 reporting A's (ChatGPT's) text.

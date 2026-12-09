@@ -29,7 +29,7 @@ summary: >-
   Nicolas Delon (2016), in Encyclopedia of Food and Agricultural Ethics,
   Springer Netherlands, 1-7. In the exchange "Parasitic life strategies"
   (A19, line 3534), named on the replaceability argument; unverified until
-  read. It bears on THEORY-1610.
+  read. It bears on [THEORY-1610](../theory.d/THEORY-1610.md).
 ---
 
 # LIT-tmpc1wyt: The Replaceability Argument in the Ethics of Animal Husbandry
@@ -45,4 +45,4 @@ Nicolas Delon (2016), in Encyclopedia of Food and Agricultural Ethics, Springer 
 Deferred, pending the owner's choice of which to read. Unread, it grounds
 nothing. In the exchange "Parasitic life strategies" (A19, line 3534), named
 on the replaceability argument; unverified until read. It bears on
-THEORY-1610.
+[THEORY-1610](../theory.d/THEORY-1610.md).

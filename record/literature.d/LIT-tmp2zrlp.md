@@ -28,9 +28,9 @@ summary: >-
   "Parasitic life strategies" (A21), the assistant names it as reporting
   that routine sterilization may be justified by others' interests rather
   than the animal's, care not conferring authority over its reproductive
-  future; unverified until read. It bears on CLAIM-1656 (benign operation
+  future; unverified until read. It bears on [CLAIM-1656](../claims.d/CLAIM-1656.md) (benign operation
   cannot show the absence of domination) and on the case this filing adds,
-  CASE-tmpskphs (the perfect pet keeper), and on CLAIM-1552 (concern and
+  [CASE-tmpskphs](../cases.d/CASE-tmpskphs.md) (the perfect pet keeper), and on [CLAIM-1552](../claims.d/CLAIM-1552.md) (concern and
   authority over the conditions of care vary independently).
 ---
 
@@ -48,7 +48,7 @@ Deferred, pending the owner's choice of which to read. Unread, it grounds
 nothing. In the exchange "Parasitic life strategies" (A21) the assistant
 names it as reporting that routine sterilization may be justified by others'
 interests rather than the animal's, care not conferring authority over its
-reproductive future; unverified until read. It bears on CLAIM-1656 (benign
+reproductive future; unverified until read. It bears on [CLAIM-1656](../claims.d/CLAIM-1656.md) (benign
 operation cannot show the absence of domination) and on the case this filing
-adds, CASE-tmpskphs (the perfect pet keeper), and on CLAIM-1552 (concern and
+adds, [CASE-tmpskphs](../cases.d/CASE-tmpskphs.md) (the perfect pet keeper), and on [CLAIM-1552](../claims.d/CLAIM-1552.md) (concern and
 authority over the conditions of care vary independently).

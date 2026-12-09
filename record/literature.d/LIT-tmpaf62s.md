@@ -28,10 +28,10 @@ summary: >-
   Dawkins, R. (1990). Parasitology 100(S1), S63-S73. In the exchange
   "Parasitic life strategies" (A23), the assistant names it as reporting a
   development of the extended phenotype for parasites that manipulate
-  their hosts; unverified until read. It bears on CLAIM-660, on
-  QUESTION-455 (can one organism impose its goals on another; the
-  owner's), CASE-244 (Toxoplasma gondii and ant-manipulating fungi), and
-  on CASE-tmpcn10w (the conscious host).
+  their hosts; unverified until read. It bears on [CLAIM-660](../claims.d/CLAIM-660.md), on
+  [QUESTION-455](../questions.d/QUESTION-455.md) (can one organism impose its goals on another; the
+  owner's), [CASE-244](../cases.d/CASE-244.md) (Toxoplasma gondii and ant-manipulating fungi), and
+  on [CASE-tmpcn10w](../cases.d/CASE-tmpcn10w.md) (the conscious host).
 ---
 
 <!-- inactive-ok-file: CASE-244 — Proposed; cited as what the unread work bears on, nothing rests on it -->
@@ -50,7 +50,7 @@ Dawkins, R. (1990). Parasitology 100(S1), S63-S73.
 Deferred, pending the owner's choice of which to read. Unread, it grounds
 nothing. In the exchange "Parasitic life strategies" (A23) the assistant
 names it as reporting a development of the extended phenotype for parasites
-that manipulate their hosts; unverified until read. It bears on CLAIM-660,
-on QUESTION-455 (can one organism impose its goals on another; the owner's),
-CASE-244 (Toxoplasma gondii and ant-manipulating fungi), and on
-CASE-tmpcn10w (the conscious host).
+that manipulate their hosts; unverified until read. It bears on [CLAIM-660](../claims.d/CLAIM-660.md),
+on [QUESTION-455](../questions.d/QUESTION-455.md) (can one organism impose its goals on another; the owner's),
+[CASE-244](../cases.d/CASE-244.md) (Toxoplasma gondii and ant-manipulating fungi), and on
+[CASE-tmpcn10w](../cases.d/CASE-tmpcn10w.md) (the conscious host).

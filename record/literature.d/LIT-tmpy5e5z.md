@@ -27,8 +27,8 @@ summary: >-
   Clare Palmer (2010), Columbia University Press. In the exchange
   "Parasitic life strategies" (A19, line 3248), named with the 1997
   article as primary reading for the moral consequences of manufactured
-  dependency; unverified until read. It bears on CLAIM-671, CLAIM-670 and
-  QUESTION-538.
+  dependency; unverified until read. It bears on [CLAIM-671](../claims.d/CLAIM-671.md), [CLAIM-670](../claims.d/CLAIM-670.md) and
+  [QUESTION-538](../questions.d/QUESTION-538.md).
 ---
 
 <!-- inactive-ok-file: CLAIM-670 — Proposed; cited as what the unread work bears on, nothing rests on it -->
@@ -46,5 +46,5 @@ Clare Palmer (2010), Columbia University Press.
 Deferred, pending the owner's choice of which to read. Unread, it grounds
 nothing. In the exchange "Parasitic life strategies" (A19, line 3248), named
 with the 1997 article as primary reading for the moral consequences of
-manufactured dependency; unverified until read. It bears on CLAIM-671,
-CLAIM-670 and QUESTION-538.
+manufactured dependency; unverified until read. It bears on [CLAIM-671](../claims.d/CLAIM-671.md),
+[CLAIM-670](../claims.d/CLAIM-670.md) and [QUESTION-538](../questions.d/QUESTION-538.md).

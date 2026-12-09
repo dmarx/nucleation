@@ -18,7 +18,7 @@ bears_on:
 summary: >-
   A7 §V of the exchange "Parasitic life strategies" (ChatGPT, 2026-12-08),
   at the owner's U4, "philosophical examinations of micropredation": the
-  ethical vampire of CASE-tmp1kjs3 under five constraints that minimize the
+  ethical vampire of [CASE-tmp1kjs3](CASE-tmp1kjs3.md) under five constraints that minimize the
   harm of its feeding, still without its victims' consent. Varies the
   vampire in one respect, harm: the need and the absence of consent are
   kept. The wording is A's (ChatGPT, at A7 of the exchange "Parasitic life
@@ -40,7 +40,7 @@ vampire, imagine one that operates under five constraints:
 
 Would such a being be morally justified in feeding without consent?"
 
-Held fixed, from CASE-tmp1kjs3: total need, unwilling sources. Changed:
+Held fixed, from [CASE-tmp1kjs3](CASE-tmp1kjs3.md): total need, unwilling sources. Changed:
 the harm to each victim is made as small as the vampire can make it, and
 no victim's capacity is depleted.
 
@@ -55,7 +55,7 @@ exploitation." It concludes: "A micropredatory relationship can be
 biologically sustainable, practically tolerable and mutually compatible
 with survival while remaining morally objectionable."
 
-The case illustrates CLAIM-tmpm8n37, that minimizing harm does not settle
+The case illustrates [CLAIM-tmpm8n37](../claims.d/CLAIM-tmpm8n37.md), that minimizing harm does not settle
 legitimacy. It does not show that the feeding is wrong: that needs a
-standard declared with the judgment (TERM-123), such as consent; under a
+standard declared with the judgment ([TERM-123](../terms.d/TERM-123.md)), such as consent; under a
 standard of harm alone the constrained vampire may pass.

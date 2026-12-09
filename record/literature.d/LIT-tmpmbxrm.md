@@ -30,11 +30,11 @@ summary: >-
   strategies" (A23), the assistant names it as reporting (chapter 4,
   "Mycelial Minds") the infected ant as animal, habitat, resource and
   apparatus at once, its functional identity not matching its anatomical
-  boundary; unverified until read. It bears on CLAIM-661 (origin,
+  boundary; unverified until read. It bears on [CLAIM-661](../claims.d/CLAIM-661.md) (origin,
   governance and whose interests are served are separate questions), on
-  QUESTION-455 (can one organism impose its goals on another; the
-  owner's), CASE-244 (Toxoplasma gondii and ant-manipulating fungi), and
-  on CASE-tmpcn10w (the conscious host).
+  [QUESTION-455](../questions.d/QUESTION-455.md) (can one organism impose its goals on another; the
+  owner's), [CASE-244](../cases.d/CASE-244.md) (Toxoplasma gondii and ant-manipulating fungi), and
+  on [CASE-tmpcn10w](../cases.d/CASE-tmpcn10w.md) (the conscious host).
 ---
 
 <!-- inactive-ok-file: CASE-244 — Proposed; cited as what the unread work bears on, nothing rests on it -->
@@ -55,7 +55,7 @@ nothing. In the exchange "Parasitic life strategies" (A23) the assistant
 names it as reporting (chapter 4, "Mycelial Minds") the infected ant as
 animal, habitat, resource and apparatus at once, its functional identity not
 matching its anatomical boundary; unverified until read. It bears on
-CLAIM-661 (origin, governance and whose interests are served are separate
-questions), on QUESTION-455 (can one organism impose its goals on another;
-the owner's), CASE-244 (Toxoplasma gondii and ant-manipulating fungi), and
-on CASE-tmpcn10w (the conscious host).
+[CLAIM-661](../claims.d/CLAIM-661.md) (origin, governance and whose interests are served are separate
+questions), on [QUESTION-455](../questions.d/QUESTION-455.md) (can one organism impose its goals on another;
+the owner's), [CASE-244](../cases.d/CASE-244.md) (Toxoplasma gondii and ant-manipulating fungi), and
+on [CASE-tmpcn10w](../cases.d/CASE-tmpcn10w.md) (the conscious host).

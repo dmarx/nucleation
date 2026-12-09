@@ -32,7 +32,7 @@ summary: >-
   life strategies" (A15, line 2341), named as essential reading beside
   Wertheimer and Goodin on exploitation and vulnerability, for the
   question whether exploitation can persist within mutualism; unverified
-  until read. It bears on TERM-123, CLAIM-669 and the claim this filing
+  until read. It bears on [TERM-123](../terms.d/TERM-123.md), [CLAIM-669](../claims.d/CLAIM-669.md) and the claim this filing
   adds, that a relation can be stably mutualistic and still dominating.
 ---
 
@@ -50,6 +50,6 @@ Deferred, pending the owner's choice of which to read. Unread, it grounds
 nothing. In the exchange "Parasitic life strategies" (A15, line 2341), named
 as essential reading beside Wertheimer and Goodin on exploitation and
 vulnerability, for the question whether exploitation can persist within
-mutualism; unverified until read. It bears on TERM-123, CLAIM-669 and the
+mutualism; unverified until read. It bears on [TERM-123](../terms.d/TERM-123.md), [CLAIM-669](../claims.d/CLAIM-669.md) and the
 claim this filing adds, that a relation can be stably mutualistic and still
 dominating.

@@ -1,8 +1,8 @@
 ---
 status: Proposed
 status_note: >-
-  It may restate what CLAIM-361 (relief judged against fixed original
-  demands) and CLAIM-1356 (closing a possibility can foreclose a valuing)
+  It may restate what [CLAIM-361](CLAIM-361.md) (relief judged against fixed original
+  demands) and [CLAIM-1356](CLAIM-1356.md) (closing a possibility can foreclose a valuing)
   already hold between them; what it adds is the general form, for any
   evaluation of a relationship by its parties' interests.
 title: 'A relationship can transform the parties whose interests supply its evaluation'
@@ -70,18 +70,18 @@ Which organizational level exercises governing authority." Then:
 
 ## How it rests
 
-On CLAIM-1316: cooperation "transforms its participants and creates new
+On [CLAIM-1316](CLAIM-1316.md): cooperation "transforms its participants and creates new
 dependencies, vulnerabilities and claims", so that morality evaluates the
 terms on which cooperation is formed, maintained and transformed. This
 claim draws the consequence for the evaluator's baseline: if the parties
 are transformed, their present interests are not a fixed measure.
 
-CLAIM-361 answers a different part of the same problem for frustration
+[CLAIM-361](CLAIM-361.md) answers a different part of the same problem for frustration
 relief: relief is judged against a fixed reference set of original
 demands, and an endogenous revision of what the organization maintains is
 a transformation, not relief. That is one way to evaluate despite the
 transformation; this claim says why some such way is needed. A's cases are
-domestication (CASE-tmpimi7r) and the trajectory A25 §XV draws from
+domestication ([CASE-tmpimi7r](../cases.d/CASE-tmpimi7r.md)) and the trajectory A25 §XV draws from
 "Initially distinct organizations" to exploitative dependency, integrated
 individuality or reciprocal partnership.
 
@@ -90,7 +90,7 @@ individuality or reciprocal partnership.
 A25 does not say what goes wrong if evaluation uses present interests. The
 statement's last clause fills it: a relationship that produced the
 interests it satisfies passes an evaluation by those interests whether or
-not it wronged the party in producing them (CLAIM-1356's high reported
+not it wronged the party in producing them ([CLAIM-1356](CLAIM-1356.md)'s high reported
 satisfaction under narrowed possibilities is one instance). This is the
 assistant's (Claude, in this session).
 
@@ -98,4 +98,4 @@ assistant's (Claude, in this session).
 
 That transformed interests are inauthentic, or that the original parties'
 interests are the right baseline. A25 itself says the normative standard
-"still needs the independent justification that QUESTION-468 seeks".
+"still needs the independent justification that [QUESTION-468](../questions.d/QUESTION-468.md) seeks".

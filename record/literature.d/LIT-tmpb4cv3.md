@@ -39,7 +39,7 @@ summary: >-
   powerful as competition, so that parasitic exploitation is one
   organizational strategy among several and mutualism can be as
   successful or more resilient. Unverified until read. It bears on
-  CLAIM-690 (control of terms sorts dependence) and QUESTION-468 (how
+  [CLAIM-690](../claims.d/CLAIM-690.md) (control of terms sorts dependence) and [QUESTION-468](../questions.d/QUESTION-468.md) (how
   the record identifies exploitation).
 ---
 
@@ -59,6 +59,6 @@ grounds nothing. In the exchange "Parasitic life strategies" (A3), A3
 reads it as making cooperation and reciprocity evolutionary forces as
 powerful as competition, so that parasitic exploitation is one
 organizational strategy among several and mutualism can be as successful
-or more resilient; unverified until read. It bears on CLAIM-690 (control
-of terms sorts dependence) and QUESTION-468 (how the record identifies
+or more resilient; unverified until read. It bears on [CLAIM-690](../claims.d/CLAIM-690.md) (control
+of terms sorts dependence) and [QUESTION-468](../questions.d/QUESTION-468.md) (how the record identifies
 exploitation).

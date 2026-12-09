@@ -244,10 +244,10 @@ activities while making that person worse off than they would otherwise
 have been", with the example of "someone acquiring control over a
 resource they do not actually need, solely because they know someone else
 will pay them for access". That is a counterfactual standard, the other
-party's position had the beneficiary been absent, of the kind TERM-123
+party's position had the beneficiary been absent, of the kind [TERM-123](../terms.d/TERM-123.md)
 asks to be declared with each judgment. A's gloss, "A morally problematic
 form of parasitism occurs when someone manufactures or exploits another's
-dependency for personal gain", joins it to CLAIM-670's mechanism. The
+dependency for personal gain", joins it to [CLAIM-670](../claims.d/CLAIM-670.md)'s mechanism. The
 work is unregistered and unread here; whether van Donselaar states the
 baseline so is for its reading.
 
@@ -264,9 +264,9 @@ question's first part in other words: "**At what point does the
 unavoidable interdependence of living beings become morally unjustifiable
 exploitation?**" A gives no answer. The pair of examples supports what
 the record already holds, that the mark is not the size or the
-direction of benefit (CLAIM-690's control of the terms); A adds no test.
+direction of benefit ([CLAIM-690](../claims.d/CLAIM-690.md)'s control of the terms); A adds no test.
 
-QUESTION-tmp9eh28, filed from A5 of the same exchange, refines this
+[QUESTION-tmp9eh28](QUESTION-tmp9eh28.md), filed from A5 of the same exchange, refines this
 question for the case where the exploiter cannot leave the relationship.
 The connections are the assistant's (Claude, in this session). The
 question stays Open.

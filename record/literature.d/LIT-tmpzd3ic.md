@@ -28,10 +28,10 @@ summary: >-
   exchange "Parasitic life strategies" (A21), the assistant names it as
   reporting that voluntarily taking responsibility for an animal creates
   special positive obligations toward it beyond the general duty not to
-  harm; unverified until read. It bears on QUESTION-532 (whether control
-  over another's essential conditions grounds obligations), on THEORY-2406
+  harm; unverified until read. It bears on [QUESTION-532](../questions.d/QUESTION-532.md) (whether control
+  over another's essential conditions grounds obligations), on [THEORY-2406](../theory.d/THEORY-2406.md)
   (Goodin: special responsibilities rest on vulnerability, a rival
-  ground), on CLAIM-671, and on CASE-tmpskphs (the perfect pet keeper).
+  ground), on [CLAIM-671](../claims.d/CLAIM-671.md), and on [CASE-tmpskphs](../cases.d/CASE-tmpskphs.md) (the perfect pet keeper).
 ---
 
 <!-- inactive-ok-file: THEORY-2406 — Proposed; cited as what the unread work bears on, nothing rests on it -->
@@ -50,7 +50,7 @@ Deferred, pending the owner's choice of which to read. Unread, it grounds
 nothing. In the exchange "Parasitic life strategies" (A21) the assistant
 names it as reporting that voluntarily taking responsibility for an animal
 creates special positive obligations toward it beyond the general duty not
-to harm; unverified until read. It bears on QUESTION-532 (whether control
-over another's essential conditions grounds obligations), on THEORY-2406
+to harm; unverified until read. It bears on [QUESTION-532](../questions.d/QUESTION-532.md) (whether control
+over another's essential conditions grounds obligations), on [THEORY-2406](../theory.d/THEORY-2406.md)
 (Goodin: special responsibilities rest on vulnerability, a rival ground), on
-CLAIM-671, and on CASE-tmpskphs (the perfect pet keeper).
+[CLAIM-671](../claims.d/CLAIM-671.md), and on [CASE-tmpskphs](../cases.d/CASE-tmpskphs.md) (the perfect pet keeper).

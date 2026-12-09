@@ -51,9 +51,9 @@ summary: >-
   dependence on a constituent without that constituent's gaining
   authority over it "essentially the organizational problem raised by
   Hegel's lordship and bondage dialectic". Unverified until read. It
-  bears on CLAIM-690 (control of terms sorts dependence),
-  CASE-tmpc6c8o (Amazon ants dependent on the workers they capture)
-  and CLAIM-1656 (benign operation cannot show the absence of
+  bears on [CLAIM-690](../claims.d/CLAIM-690.md) (control of terms sorts dependence),
+  [CASE-tmpc6c8o](../cases.d/CASE-tmpc6c8o.md) (Amazon ants dependent on the workers they capture)
+  and [CLAIM-1656](../claims.d/CLAIM-1656.md) (benign operation cannot show the absence of
   domination), the temporary codes being entries this filing adds.
 ---
 
@@ -78,7 +78,7 @@ material dependency alone; A25 calls an organization's complete
 dependence on a constituent without that constituent's gaining authority
 over it "essentially the organizational problem raised by Hegel's
 lordship and bondage dialectic"; unverified until read. It bears on
-CLAIM-690 (control of terms sorts dependence), CASE-tmpc6c8o (Amazon
-ants dependent on the workers they capture) and CLAIM-1656 (benign
+[CLAIM-690](../claims.d/CLAIM-690.md) (control of terms sorts dependence), [CASE-tmpc6c8o](../cases.d/CASE-tmpc6c8o.md) (Amazon
+ants dependent on the workers they capture) and [CLAIM-1656](../claims.d/CLAIM-1656.md) (benign
 operation cannot show the absence of domination), the temporary codes
 being entries this filing adds.

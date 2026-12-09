@@ -28,9 +28,9 @@ summary: >-
   "Parasitic life strategies" (A21), the assistant names it as reporting
   that feeding companion animals harms food animals, so that a mutually
   beneficial relationship can externalize costs on third parties;
-  unverified until read. It bears on CLAIM-1656 (benign operation cannot
+  unverified until read. It bears on [CLAIM-1656](../claims.d/CLAIM-1656.md) (benign operation cannot
   show the absence of domination) and on the case this filing adds,
-  CASE-tmpskphs (the perfect pet keeper), and on TERM-123 (exploitation
+  [CASE-tmpskphs](../cases.d/CASE-tmpskphs.md) (the perfect pet keeper), and on [TERM-123](../terms.d/TERM-123.md) (exploitation
   relative to a declared standard), whose verdict is per party.
 ---
 
@@ -48,7 +48,7 @@ Deferred, pending the owner's choice of which to read. Unread, it grounds
 nothing. In the exchange "Parasitic life strategies" (A21) the assistant
 names it as reporting that feeding companion animals harms food animals, so
 that a mutually beneficial relationship can externalize costs on third
-parties; unverified until read. It bears on CLAIM-1656 (benign operation
+parties; unverified until read. It bears on [CLAIM-1656](../claims.d/CLAIM-1656.md) (benign operation
 cannot show the absence of domination) and on the case this filing adds,
-CASE-tmpskphs (the perfect pet keeper), and on TERM-123 (exploitation
+[CASE-tmpskphs](../cases.d/CASE-tmpskphs.md) (the perfect pet keeper), and on [TERM-123](../terms.d/TERM-123.md) (exploitation
 relative to a declared standard), whose verdict is per party.

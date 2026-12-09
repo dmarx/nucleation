@@ -29,9 +29,9 @@ summary: >-
   anthropomorphic selection: humans select companion animals for traits
   that invite anthropomorphic reading, the relationship being an
   evolutionary emotional exchange; unverified until read. It bears on
-  CLAIM-1656 and CLAIM-546: the source's line that a biologically
+  [CLAIM-1656](../claims.d/CLAIM-1656.md) and [CLAIM-546](../claims.d/CLAIM-546.md): the source's line that a biologically
   mutualistic relationship can still be philosophically unjust rests on
-  the contrast between Serpell and Archer; and on CASE-tmpskphs (the
+  the contrast between Serpell and Archer; and on [CASE-tmpskphs](../cases.d/CASE-tmpskphs.md) (the
   perfect pet keeper).
 ---
 
@@ -50,6 +50,6 @@ nothing. In the exchange "Parasitic life strategies" (A21) the assistant
 names it as reporting anthropomorphic selection: humans select companion
 animals for traits that invite anthropomorphic reading, the relationship
 being an evolutionary emotional exchange; unverified until read. It bears on
-CLAIM-1656 and CLAIM-546: the source's line that a biologically mutualistic
+[CLAIM-1656](../claims.d/CLAIM-1656.md) and [CLAIM-546](../claims.d/CLAIM-546.md): the source's line that a biologically mutualistic
 relationship can still be philosophically unjust rests on the contrast
-between Serpell and Archer; and on CASE-tmpskphs (the perfect pet keeper).
+between Serpell and Archer; and on [CASE-tmpskphs](../cases.d/CASE-tmpskphs.md) (the perfect pet keeper).

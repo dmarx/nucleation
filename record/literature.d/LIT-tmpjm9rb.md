@@ -28,8 +28,8 @@ summary: >-
   relationships between humans and companion animals can involve genuine
   friendship, and that affection can be authentic within an unequal
   relationship without justifying all of it; unverified until read. It
-  bears on CLAIM-1656 (benign operation cannot show the absence of
-  domination) and on the case this filing adds, CASE-tmpskphs (the perfect
+  bears on [CLAIM-1656](../claims.d/CLAIM-1656.md) (benign operation cannot show the absence of
+  domination) and on the case this filing adds, [CASE-tmpskphs](../cases.d/CASE-tmpskphs.md) (the perfect
   pet keeper).
 ---
 
@@ -48,6 +48,6 @@ nothing. In the exchange "Parasitic life strategies" (A21) the assistant
 names it as reporting that relationships between humans and companion
 animals can involve genuine friendship, and that affection can be authentic
 within an unequal relationship without justifying all of it; unverified
-until read. It bears on CLAIM-1656 (benign operation cannot show the absence
-of domination) and on the case this filing adds, CASE-tmpskphs (the perfect
+until read. It bears on [CLAIM-1656](../claims.d/CLAIM-1656.md) (benign operation cannot show the absence
+of domination) and on the case this filing adds, [CASE-tmpskphs](../cases.d/CASE-tmpskphs.md) (the perfect
 pet keeper).

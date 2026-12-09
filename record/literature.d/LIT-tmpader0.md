@@ -28,7 +28,7 @@ summary: >-
   life strategies" (A15, line 2563), named as essential reading on
   ecological engineering, whether a capacity to redesign the relations by
   which life sustains itself creates a duty to intervene or a duty of
-  restraint; unverified until read. It bears on CLAIM-1253 (preserving
+  restraint; unverified until read. It bears on [CLAIM-1253](../claims.d/CLAIM-1253.md) (preserving
   structure does not preserve capacities), against a presumption that
   restraint is a cost-free default.
 ---
@@ -48,5 +48,5 @@ nothing. In the exchange "Parasitic life strategies" (A15, line 2563), named
 as essential reading on ecological engineering, whether a capacity to
 redesign the relations by which life sustains itself creates a duty to
 intervene or a duty of restraint; unverified until read. It bears on
-CLAIM-1253 (preserving structure does not preserve capacities), against a
+[CLAIM-1253](../claims.d/CLAIM-1253.md) (preserving structure does not preserve capacities), against a
 presumption that restraint is a cost-free default.

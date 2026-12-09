@@ -37,9 +37,9 @@ summary: >-
   strategies", A3 quotes §259, that "exploitation" belongs to the
   nature of the living being as a primary organic function, and reads
   it as making exploitation possibly constitutive of life rather than
-  a corruption of it. Unverified until read. It bears on TERM-123
-  (exploitation, relative to a declared standard), QUESTION-468 (how
-  the record identifies exploitation) and CASE-tmp1kjs3 (the ethical
+  a corruption of it. Unverified until read. It bears on [TERM-123](../terms.d/TERM-123.md)
+  (exploitation, relative to a declared standard), [QUESTION-468](../questions.d/QUESTION-468.md) (how
+  the record identifies exploitation) and [CASE-tmp1kjs3](../cases.d/CASE-tmp1kjs3.md) (the ethical
   vampire), the temporary codes being entries this filing adds.
 ---
 
@@ -60,7 +60,7 @@ grounds nothing. In the exchange "Parasitic life strategies" (A3), A3
 quotes §259, that "exploitation" belongs to the nature of the living
 being as a primary organic function, and reads it as making exploitation
 possibly constitutive of life rather than a corruption of it; unverified
-until read. It bears on TERM-123 (exploitation, relative to a declared
-standard), QUESTION-468 (how the record identifies exploitation) and
-CASE-tmp1kjs3 (the ethical vampire), the temporary codes being entries
+until read. It bears on [TERM-123](../terms.d/TERM-123.md) (exploitation, relative to a declared
+standard), [QUESTION-468](../questions.d/QUESTION-468.md) (how the record identifies exploitation) and
+[CASE-tmp1kjs3](../cases.d/CASE-tmp1kjs3.md) (the ethical vampire), the temporary codes being entries
 this filing adds.

@@ -13,7 +13,7 @@ line:
 summary: >-
   A's, A25 §VI of the exchange "Parasitic life strategies" (ChatGPT,
   2026-12-08), from its comparison of domestication with AI-mediated
-  formative influence (CLAIM-1744). A calls it "the more precise research
+  formative influence ([CLAIM-1744](../claims.d/CLAIM-1744.md)). A calls it "the more precise research
   question" behind the analogy. The wording is A's (ChatGPT, at A25 of
   the exchange "Parasitic life strategies").
 ---
@@ -37,11 +37,11 @@ disclaims the strong reading:
 > organizing a relationship become increasingly represented in the
 > constitution of its participants**.
 
-CLAIM-1744 holds that an institution can come to govern the formative
-relationships through which others develop; TERM-230 names changing the
+[CLAIM-1744](../claims.d/CLAIM-1744.md) holds that an institution can come to govern the formative
+relationships through which others develop; [TERM-230](../terms.d/TERM-230.md) names changing the
 mechanisms through which influences transform an organization. Neither asks
 whether, over time, the participant comes to carry the relationship's
-objective in its own dispositions. CASE-tmpimi7r (domestication) is the
+objective in its own dispositions. [CASE-tmpimi7r](../cases.d/CASE-tmpimi7r.md) (domestication) is the
 case where it plainly has, across generations.
 
 ## What would count as an answer

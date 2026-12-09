@@ -24,7 +24,7 @@ bears_on:
 summary: >-
   A's report, A17 §1 of the exchange "Parasitic life strategies"
   (ChatGPT, 2026-12-08), at the owner's U9 (social parasitism), used at
-  A25 §IV as the biological case of CLAIM-690: a colony that depends
+  A25 §IV as the biological case of [CLAIM-690](../claims.d/CLAIM-690.md): a colony that depends
   almost wholly on captured workers without those workers gaining any
   hold on its terms.
 ---
@@ -50,11 +50,11 @@ political institutions."
 ## What it can show
 
 A whole's near-total dependence on a class of contributors that gives them
-no hold on its terms: CLAIM-690's point that magnitude does not sort a
+no hold on its terms: [CLAIM-690](../claims.d/CLAIM-690.md)'s point that magnitude does not sort a
 dependence, control of the terms does. The captured workers cannot
 withdraw or renegotiate, and each is replaced by further raids, which is
-CLAIM-1924's case of collective indispensability with individual
-substitutability. It bears on QUESTION-461, when a subordinated party's
+[CLAIM-1924](../claims.d/CLAIM-1924.md)'s case of collective indispensability with individual
+substitutability. It bears on [QUESTION-461](../questions.d/QUESTION-461.md), when a subordinated party's
 indispensable contribution becomes a claim on the organization.
 
 It cannot show anything about authority in a normative sense: the workers

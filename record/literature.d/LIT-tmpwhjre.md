@@ -29,9 +29,9 @@ summary: >-
   (restrictions on freedom, treatment as property, created dependency),
   the property objection supports abolishing ownership, not keeping;
   abolishing ownership need not entail abolishing companionship;
-  unverified until read. It bears on CLAIM-1656 (benign operation cannot
+  unverified until read. It bears on [CLAIM-1656](../claims.d/CLAIM-1656.md) (benign operation cannot
   show the absence of domination) and on the case this filing adds,
-  CASE-tmpskphs (the perfect pet keeper), and on CLAIM-690 and CLAIM-720.
+  [CASE-tmpskphs](../cases.d/CASE-tmpskphs.md) (the perfect pet keeper), and on [CLAIM-690](../claims.d/CLAIM-690.md) and [CLAIM-720](../claims.d/CLAIM-720.md).
 ---
 
 # LIT-tmpwhjre: Is Having Pets Morally Permissible?
@@ -50,6 +50,6 @@ names it as reporting that of three objections to pet keeping (restrictions
 on freedom, treatment as property, created dependency), the property
 objection supports abolishing ownership, not keeping; abolishing ownership
 need not entail abolishing companionship; unverified until read. It bears on
-CLAIM-1656 (benign operation cannot show the absence of domination) and on
-the case this filing adds, CASE-tmpskphs (the perfect pet keeper), and on
-CLAIM-690 and CLAIM-720.
+[CLAIM-1656](../claims.d/CLAIM-1656.md) (benign operation cannot show the absence of domination) and on
+the case this filing adds, [CASE-tmpskphs](../cases.d/CASE-tmpskphs.md) (the perfect pet keeper), and on
+[CLAIM-690](../claims.d/CLAIM-690.md) and [CLAIM-720](../claims.d/CLAIM-720.md).

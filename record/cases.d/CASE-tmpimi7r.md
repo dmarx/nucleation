@@ -26,7 +26,7 @@ summary: >-
   of the exchange "Parasitic life strategies" (ChatGPT, 2026-12-08). A25
   calls domestication "an unusually concrete biological realization" of
   relationships transforming their participants, and an instance of
-  TERM-230's engineering of susceptibility "across generations".
+  [TERM-230](../terms.d/TERM-230.md)'s engineering of susceptibility "across generations".
 ---
 <!-- inactive-ok-file: CLAIM-670 CLAIM-1744 TERM-230 — Proposed; the claims the case illustrates and the term A maps it to -->
 
@@ -60,14 +60,14 @@ generations").
 ## What it can show
 
 That the party whose terms are set can be made, across generations, into a
-party that needs the relationship: CLAIM-670's produced dependence, carried
+party that needs the relationship: [CLAIM-670](../claims.d/CLAIM-670.md)'s produced dependence, carried
 past the individual into heredity. It is the case A25 sets beside
-CLAIM-1744's institution acquiring power over others' formative
-relationships, and it is the plainest case of TERM-230's engineering of
-susceptibility done by another party. TERM-230's statement names
+[CLAIM-1744](../claims.d/CLAIM-1744.md)'s institution acquiring power over others' formative
+relationships, and it is the plainest case of [TERM-230](../terms.d/TERM-230.md)'s engineering of
+susceptibility done by another party. [TERM-230](../terms.d/TERM-230.md)'s statement names
 "acquired dispositions" and environments, not heritable ones; whether the
 term covers generational change is not settled by its wording.
 
 It cannot show that an AI-mediated relationship does the same. A25 says its
 table of analogies is "not claims that AI systems literally domesticate
-humans". It bears on QUESTION-tmpsrpbf and QUESTION-tmpmm6v3.
+humans". It bears on [QUESTION-tmpsrpbf](../questions.d/QUESTION-tmpsrpbf.md) and [QUESTION-tmpmm6v3](../questions.d/QUESTION-tmpmm6v3.md).

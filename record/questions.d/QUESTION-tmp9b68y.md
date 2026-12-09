@@ -35,15 +35,15 @@ and one whose object is that the good stay routed through oneself.
 
 The record holds the parts on either side and not the question:
 
-- CLAIM-1552: concern for a constituent's well-being and the constituent's
+- [CLAIM-1552](../claims.d/CLAIM-1552.md): concern for a constituent's well-being and the constituent's
   authority over the conditions of care vary independently, and concern
   can be "autonomy-supporting" rather than "assimilative". The question
   asks whether the second desire makes the first assimilative, or only
   paternalistic.
-- TERM-219: making oneself unnecessary, as an ideal, "the reduction of
+- [TERM-219](../terms.d/TERM-219.md): making oneself unnecessary, as an ideal, "the reduction of
   avoidable personal indispensability". The second desire is the opposite
   ideal: indispensability kept on purpose.
-- CLAIM-600: transient support can be withdrawn safely only under stated
+- [CLAIM-600](../claims.d/CLAIM-600.md): transient support can be withdrawn safely only under stated
   conditions, and "inputs the party cannot produce must stay supplied as a
   standing part of the arrangement". Where the dependence cannot be
   unwound (a domesticated animal, a lasting disability), wanting it kept
@@ -61,6 +61,6 @@ The record holds the parts on either side and not the question:
   concern to be for one's own part in the good.
 - **Dissolved**: a showing that where dependence is unavoidable the second
   desire has no content apart from the first, and where it is avoidable the
-  question is CLAIM-1552's paternalism case.
+  question is [CLAIM-1552](../claims.d/CLAIM-1552.md)'s paternalism case.
 
-CASE-tmpskphs, the perfect pet keeper, is the setting A draws it from.
+[CASE-tmpskphs](../cases.d/CASE-tmpskphs.md), the perfect pet keeper, is the setting A draws it from.

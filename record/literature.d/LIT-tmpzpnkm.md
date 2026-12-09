@@ -29,9 +29,9 @@ summary: >-
   reporting domesticated animals as members of a multispecies political
   community, dependency being no bar to membership: a dependent being can
   belong to a community without belonging to another individual;
-  unverified until read. It bears on CLAIM-1656 (benign operation cannot
+  unverified until read. It bears on [CLAIM-1656](../claims.d/CLAIM-1656.md) (benign operation cannot
   show the absence of domination) and on the case this filing adds,
-  CASE-tmpskphs (the perfect pet keeper), and on CLAIM-690 and CLAIM-959.
+  [CASE-tmpskphs](../cases.d/CASE-tmpskphs.md) (the perfect pet keeper), and on [CLAIM-690](../claims.d/CLAIM-690.md) and [CLAIM-959](../claims.d/CLAIM-959.md).
 ---
 
 <!-- inactive-ok-file: CLAIM-959 — Proposed; cited as what the unread work bears on, nothing rests on it -->
@@ -51,6 +51,6 @@ nothing. In the exchange "Parasitic life strategies" (A21) the assistant
 names it as reporting domesticated animals as members of a multispecies
 political community, dependency being no bar to membership: a dependent
 being can belong to a community without belonging to another individual;
-unverified until read. It bears on CLAIM-1656 (benign operation cannot show
-the absence of domination) and on the case this filing adds, CASE-tmpskphs
-(the perfect pet keeper), and on CLAIM-690 and CLAIM-959.
+unverified until read. It bears on [CLAIM-1656](../claims.d/CLAIM-1656.md) (benign operation cannot show
+the absence of domination) and on the case this filing adds, [CASE-tmpskphs](../cases.d/CASE-tmpskphs.md)
+(the perfect pet keeper), and on [CLAIM-690](../claims.d/CLAIM-690.md) and [CLAIM-959](../claims.d/CLAIM-959.md).

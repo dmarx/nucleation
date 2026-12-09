@@ -35,8 +35,8 @@ summary: >-
   natural world, answering Darwin's problem of natural evil; the
   exchange asks whether a being that designs parasitoidism is
   responsible for it. It bears on the parasitoid part of the exchange;
-  the record's nearest entries are QUESTION-455 (whether one organism
-  can impose its goals on another) and CASE-244 (Toxoplasma gondii and
+  the record's nearest entries are [QUESTION-455](../questions.d/QUESTION-455.md) (whether one organism
+  can impose its goals on another) and [CASE-244](../cases.d/CASE-244.md) (Toxoplasma gondii and
   ant-manipulating fungi). The record has no line on natural evil.
   What the source says of the work is unverified until read.
 ---
@@ -55,6 +55,6 @@ James P. Sterba (2019 online; 2020 in print), *Sophia* 59(3), 501-512.
 
 Deferred. Unread, it grounds nothing. Named in A11 §5 (line 1534). It bears
 on the parasitoid part of the exchange; the record's nearest entries are
-QUESTION-455 (whether one organism can impose its goals on another) and
-CASE-244 (Toxoplasma gondii and ant-manipulating fungi). The record has no
+[QUESTION-455](../questions.d/QUESTION-455.md) (whether one organism can impose its goals on another) and
+[CASE-244](../cases.d/CASE-244.md) (Toxoplasma gondii and ant-manipulating fungi). The record has no
 line on natural evil.

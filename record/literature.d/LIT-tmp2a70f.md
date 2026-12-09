@@ -31,7 +31,7 @@ summary: >-
   exploitative relation and transforming it into an ethical one are
   different aims; unverified until read. It bears on the claim this filing
   adds, that a relation can be stably mutualistic and still dominating,
-  and on CLAIM-670 (an arrangement can produce the dependence it
+  and on [CLAIM-670](../claims.d/CLAIM-670.md) (an arrangement can produce the dependence it
   exploits).
 ---
 
@@ -53,5 +53,5 @@ primary reading for husbandry as shared interspecies work, against treating
 animals as industrial production units; the exchange draws that ending an
 exploitative relation and transforming it into an ethical one are different
 aims; unverified until read. It bears on the claim this filing adds, that a
-relation can be stably mutualistic and still dominating, and on CLAIM-670
+relation can be stably mutualistic and still dominating, and on [CLAIM-670](../claims.d/CLAIM-670.md)
 (an arrangement can produce the dependence it exploits).

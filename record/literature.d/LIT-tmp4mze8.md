@@ -32,7 +32,7 @@ summary: >-
   undermines the parasite colony's reproductive success; the exchange
   draws analogues in La Boétie, Foucault, Scott, Pettit and Hirschman
   while disclaiming intent in insects; unverified until read. It bears on
-  CLAIM-682 and CLAIM-686 (efficacy failures dominate only with failed
+  [CLAIM-682](../claims.d/CLAIM-682.md) and [CLAIM-686](../claims.d/CLAIM-686.md) (efficacy failures dominate only with failed
   exit).
 ---
 
@@ -52,5 +52,5 @@ to review behavioural resistance by enslaved ants, including aggression
 against the parasites, their own reproduction and behaviour that undermines
 the parasite colony's reproductive success; the exchange draws analogues in
 La Boétie, Foucault, Scott, Pettit and Hirschman while disclaiming intent in
-insects; unverified until read. It bears on CLAIM-682 and CLAIM-686
+insects; unverified until read. It bears on [CLAIM-682](../claims.d/CLAIM-682.md) and [CLAIM-686](../claims.d/CLAIM-686.md)
 (efficacy failures dominate only with failed exit).

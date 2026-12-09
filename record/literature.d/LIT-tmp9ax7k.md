@@ -38,10 +38,10 @@ summary: >-
   attributing severe suffering to a parasitized caterpillar or wasp
   nor dismissing it is justified, which matters when humans release
   parasitoids for pest control. It bears on the parasitoid part of the
-  exchange; the record's nearest entries are QUESTION-455 (whether one
-  organism can impose its goals on another) and CASE-244 (Toxoplasma
+  exchange; the record's nearest entries are [QUESTION-455](../questions.d/QUESTION-455.md) (whether one
+  organism can impose its goals on another) and [CASE-244](../cases.d/CASE-244.md) (Toxoplasma
   gondii and ant-manipulating fungi). The record has no line on
-  natural evil. The record holds a review of the book, LIT-166, not
+  natural evil. The record holds a review of the book, [LIT-166](LIT-166.md), not
   the book. What the source says of the work is unverified until read.
 ---
 
@@ -59,7 +59,7 @@ Jonathan Birch (2024), Oxford University Press.
 
 Deferred. Unread, it grounds nothing. Named in A11 §12 (line 1717). It bears
 on the parasitoid part of the exchange; the record's nearest entries are
-QUESTION-455 (whether one organism can impose its goals on another) and
-CASE-244 (Toxoplasma gondii and ant-manipulating fungi). The record has no
-line on natural evil. The record holds a review of the book, LIT-166, not
+[QUESTION-455](../questions.d/QUESTION-455.md) (whether one organism can impose its goals on another) and
+[CASE-244](../cases.d/CASE-244.md) (Toxoplasma gondii and ant-manipulating fungi). The record has no
+line on natural evil. The record holds a review of the book, [LIT-166](LIT-166.md), not
 the book.

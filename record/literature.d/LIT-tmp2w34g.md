@@ -34,7 +34,7 @@ summary: >-
   interspecies justice and incompatible flourishing: whether a just
   distribution of the conditions of existence is possible when one being's
   conditions of flourishing frustrate another's; unverified until read. It
-  bears on THEORY-025 (capabilities against utility and resources), which
+  bears on [THEORY-025](../theory.d/THEORY-025.md) (capabilities against utility and resources), which
   holds nothing on capabilities incompatible across beings.
 ---
 
@@ -53,5 +53,5 @@ nothing. In the exchange "Parasitic life strategies" (A15, line 2398), named
 as essential reading on interspecies justice and incompatible flourishing:
 whether a just distribution of the conditions of existence is possible when
 one being's conditions of flourishing frustrate another's; unverified until
-read. It bears on THEORY-025 (capabilities against utility and resources),
+read. It bears on [THEORY-025](../theory.d/THEORY-025.md) (capabilities against utility and resources),
 which holds nothing on capabilities incompatible across beings.

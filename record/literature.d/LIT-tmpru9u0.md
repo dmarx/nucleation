@@ -34,8 +34,8 @@ summary: >-
   that needs the parasitoid's: whether the parasitoid's harmful
   behaviour diminishes its claim to protection. It bears on the
   hyperparasitoid part of the exchange, nested exploitation, and
-  through it on the dependence-and-domination line: CLAIM-713 and
-  CLAIM-690, and QUESTION-455 and CASE-244 on parasites that redirect
+  through it on the dependence-and-domination line: [CLAIM-713](../claims.d/CLAIM-713.md) and
+  [CLAIM-690](../claims.d/CLAIM-690.md), and [QUESTION-455](../questions.d/QUESTION-455.md) and [CASE-244](../cases.d/CASE-244.md) on parasites that redirect
   a host. What the source says of the work is unverified until read.
 ---
 
@@ -53,5 +53,5 @@ Jeff McMahan (2002), Oxford University Press.
 
 Deferred. Unread, it grounds nothing. Named in A11 §9 (line 1611). It bears
 on the hyperparasitoid part of the exchange, nested exploitation, and
-through it on the dependence-and-domination line: CLAIM-713 and CLAIM-690,
-and QUESTION-455 and CASE-244 on parasites that redirect a host.
+through it on the dependence-and-domination line: [CLAIM-713](../claims.d/CLAIM-713.md) and [CLAIM-690](../claims.d/CLAIM-690.md),
+and [QUESTION-455](../questions.d/QUESTION-455.md) and [CASE-244](../cases.d/CASE-244.md) on parasites that redirect a host.

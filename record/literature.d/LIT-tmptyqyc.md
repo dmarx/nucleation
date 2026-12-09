@@ -30,7 +30,7 @@ summary: >-
   Anna Wienhues (2020), Bristol University Press. In the exchange
   "Parasitic life strategies" (A15, line 2398), named as essential reading
   beside Nussbaum on interspecies justice and incompatible flourishing;
-  unverified until read. It bears on THEORY-025, which holds nothing on
+  unverified until read. It bears on [THEORY-025](../theory.d/THEORY-025.md), which holds nothing on
   capabilities incompatible across beings.
 ---
 
@@ -47,5 +47,5 @@ Anna Wienhues (2020), Bristol University Press.
 Deferred, pending the owner's choice of which to read. Unread, it grounds
 nothing. In the exchange "Parasitic life strategies" (A15, line 2398), named
 as essential reading beside Nussbaum on interspecies justice and
-incompatible flourishing; unverified until read. It bears on THEORY-025,
+incompatible flourishing; unverified until read. It bears on [THEORY-025](../theory.d/THEORY-025.md),
 which holds nothing on capabilities incompatible across beings.

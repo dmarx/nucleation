@@ -31,7 +31,7 @@ summary: >-
   named with Immunitas for the tension between the obligations and
   exposures that constitute communal life and the mechanisms by which
   communities protect themselves; unverified until read. It bears on
-  CLAIM-359.
+  [CLAIM-359](../claims.d/CLAIM-359.md).
 ---
 
 # LIT-tmpz007e: Communitas: The Origin and Destiny of Community
@@ -48,4 +48,4 @@ Deferred, pending the owner's choice of which to read. Unread, it grounds
 nothing. In the exchange "Parasitic life strategies" (A17, line 2998), named
 with Immunitas for the tension between the obligations and exposures that
 constitute communal life and the mechanisms by which communities protect
-themselves; unverified until read. It bears on CLAIM-359.
+themselves; unverified until read. It bears on [CLAIM-359](../claims.d/CLAIM-359.md).

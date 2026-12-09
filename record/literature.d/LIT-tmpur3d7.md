@@ -30,9 +30,9 @@ summary: >-
   an anthology of philosophical examinations of breeding, cloning,
   adoption, sterilization, training, feeding, friendship, dependency and
   euthanasia, which the source calls particularly valuable as a research
-  resource; unverified until read. It bears on CLAIM-1656 (benign
+  resource; unverified until read. It bears on [CLAIM-1656](../claims.d/CLAIM-1656.md) (benign
   operation cannot show the absence of domination) and on the case this
-  filing adds, CASE-tmpskphs (the perfect pet keeper). Five of its
+  filing adds, [CASE-tmpskphs](../cases.d/CASE-tmpskphs.md) (the perfect pet keeper). Five of its
   chapters (Townley; du Toit and Benatar; Rossi; Wayne; Milburn) are
   registered in this run.
 ---
@@ -52,7 +52,7 @@ nothing. In the exchange "Parasitic life strategies" (A21) the assistant
 names it as reporting an anthology of philosophical examinations of
 breeding, cloning, adoption, sterilization, training, feeding, friendship,
 dependency and euthanasia, which the source calls particularly valuable as a
-research resource; unverified until read. It bears on CLAIM-1656 (benign
+research resource; unverified until read. It bears on [CLAIM-1656](../claims.d/CLAIM-1656.md) (benign
 operation cannot show the absence of domination) and on the case this filing
-adds, CASE-tmpskphs (the perfect pet keeper). Five of its chapters (Townley;
+adds, [CASE-tmpskphs](../cases.d/CASE-tmpskphs.md) (the perfect pet keeper). Five of its chapters (Townley;
 du Toit and Benatar; Rossi; Wayne; Milburn) are registered in this run.
