@@ -56,3 +56,48 @@ the paper names (its §3.3) and proves nothing about. Its PAC bound
 complexity, which is a cost of measuring it, not of recovering the
 distinction. So it is one of the "nearest existing tools", not an answer.
 The question stays Open.
+
+## Note of 2026-12-09: the exchange "Paper Neighborhood Overview", A7 §5 and A8 §2
+
+**A budget-vector form (A7 §5).** "Rather than define a single scalar
+quantity immediately, define a **recovery resource region**": for a
+distinction D, representation R, procedure family Π and tolerance ε, the
+budgets b = (memory, time, queries, energy) for which some π in Π has cost
+C(π) ⪯ b and Pr[π(R) ≠ D] ≤ ε. A says this "treats recoverability as an
+upward-closed region of budgets when extra resources may be left unused,
+rather than as a binary property", and states what it still lacks against
+this question's answer condition: "it needs a precise distribution, cost
+model, target variable and demonstrations of its claimed special cases."
+It places [CLAIM-199](../claims.d/CLAIM-199.md), [CLAIM-304](../claims.d/CLAIM-304.md), [CLAIM-697](../claims.d/CLAIM-697.md), [CLAIM-571](../claims.d/CLAIM-571.md), [CLAIM-1157](../claims.d/CLAIM-1157.md) and
+[CLAIM-1427](../claims.d/CLAIM-1427.md) in the region. The wording is A's (ChatGPT, at A7).
+
+**The region is [CLAIM-585](../claims.d/CLAIM-585.md)'s kind of set** (the assistant's, Claude, in
+this session; A did not cite it). [CLAIM-585](../claims.d/CLAIM-585.md) shows for transitions that the
+sufficient budgets form an upward-closed set, the union of the up-sets of
+the paths' peak vectors, with a Pareto frontier, which need not be convex. A7's
+region is the same construction with procedures in place of paths: the
+union over π of the up-sets of C(π). So [CLAIM-585](../claims.d/CLAIM-585.md)'s toy carries over word
+for word: two recovery procedures costing (3, 1) and (1, 3) leave (2, 2)
+outside the region though it has the same total, and no weighted total
+describes the region. A18's scalar C_ε(D | M), an infimum of one cost,
+is the region read through one weighting: an answer that is one number
+must fix that weighting and say what it loses, or the answer is the
+frontier. A also separates the peak memory to use a representation for a
+query, M_use(R, q), from the memory to hold it and the least peak to build
+it (A7 §6); the last two are [CLAIM-571](../claims.d/CLAIM-571.md)'s, and M_use is this question's
+cost at a peak-memory coordinate.
+
+**Inference dimension is relative to the questions (A8 §2).** A offers it
+as "a concrete example of the kind of quantity Nucleation might need": "It
+measures the redundancy available to a learner relative to its permitted
+questions. Crucially, it is not an intrinsic property of the objects being
+distinguished. It depends on the relations the learner can interrogate."
+That makes the query family a parameter of recovery cost beside this
+question's three (encoding, procedures, success criterion), or a part of
+"a class of procedures". The paper that defines it, Kane, Lovett,
+Moran and Zhang (FOCS 2017, "Active Classification with Comparison
+Queries", arXiv 1704.03564), is not registered. The wording is A's (ChatGPT, at A8).
+
+None of this meets the answer condition: no distribution, cost model or
+target is fixed, and neither special case is recovered. [LEAD-tmpg314i](../leads.d/LEAD-tmpg314i.md) is
+the work. The question stays Open.

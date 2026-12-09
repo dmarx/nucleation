@@ -306,3 +306,32 @@ transition. This produces contractual lock-in without requiring any
 preference for the existing arrangement", and "renegotiation readiness
 might itself need to be maintained as an organizational capacity." An
 application that supports the claim's reading; no change. The wording of this note is the assistant's (Claude, in this session), reporting A's (ChatGPT's) text; adopting what it reports is the owner's call.
+
+## Note of 2026-12-09: the exchange "Paper Neighborhood Overview", A8 §3
+
+A8 §3 of the exchange "Paper Neighborhood Overview" (ChatGPT, 2026-12-09)
+presents as a separation the record lacks: "**A solution can be compactly
+representable without being efficiently discoverable.**" It sets
+"Representational complexity", "How much does holding the solution
+cost?", above "Acquisition complexity", "How much does finding or
+constructing it cost?", and two more (operational and developmental
+accessibility), each with "Does not guarantee" between them. A cites
+[CLAIM-567](CLAIM-567.md) and [CLAIM-1639](CLAIM-1639.md) but not this claim.
+
+The first separation is this claim's: holding a target costs r of it,
+reaching it costs the bottleneck budget along the admissible paths, and
+the two differ. A's example fits it: "parity learning offers a setting
+where the target itself has a compact description, but learning that
+description efficiently under severe memory constraints is impossible in
+a specified streaming model" (no work named). There the peak resource is
+memory during learning and the held state is the parity vector.
+
+What A adds is the kind of result: "lower bounds that apply to entire
+classes of admissible procedures, rather than only establishing
+inadequacy for particular architectures". This claim fixes one
+architecture and its declared transformations; a memory–sample lower
+bound quantifies over every learner in a model. A also orders the four
+costs as a chain; of its three gaps, this claim holds the first and
+[CLAIM-1639](CLAIM-1639.md) the last, and the operational one has no construction in the
+record. No change proposed. The note is the assistant's (Claude, in this
+session), reporting A's (ChatGPT's) text.

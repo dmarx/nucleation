@@ -172,3 +172,23 @@ Readings filed on 2026-11-15 give the claim machine-learning cases on each side 
 - **The test.** ProRL ([THEORY-1908](../theory.d/THEORY-1908.md), [CLAIM-695](CLAIM-695.md)) reports new strategies under prolonged RL, with pass@k rising from zero on some tasks. It does not settle the matter, since "zero" is read at k ≤ 128 from a distilled start.
 
 The claim's question, whether a change makes a process possible or only cheaper, is here answered per training run, by matched-budget coverage. None of these readings is listed as corroborating the architecture clause: whether a change of weights is a change of architecture in this claim's sense is the claim's own question, and they do not answer it. No status change.
+
+## Note of 2026-12-09: the exchange "Paper Neighborhood Overview", A8 §3
+
+A8 §3 of the exchange "Paper Neighborhood Overview" (ChatGPT, 2026-12-09)
+says resource-bounded learning theory "gives a rigorous way to
+distinguish: An unrealized possibility. An inefficiently accessible
+possibility. A possibility inaccessible under the declared resource
+regime. A possibility that becomes accessible through reorganizing the
+regime." The last is this claim's third way, an architectural change
+that alters the repertoire; the second and third sit inside its first
+way, a budget that makes an existing transformation affordable or not.
+
+What it adds and leaves open. A gives no criterion between "inefficiently
+accessible" and "inaccessible under the declared resource regime". One is
+in the record: [CLAIM-571](CLAIM-571.md)'s bottleneck budget, the least peak resource of
+an admissible path, against which a possibility is accessible at a budget
+or not, with the inefficient ones those whose bottleneck sits near the
+budget. A's grades are a scale on this claim's repertoire, not a change
+to it. No change proposed. The note is the assistant's (Claude, in this
+session), reporting A's (ChatGPT's) text.

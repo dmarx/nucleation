@@ -19,9 +19,11 @@ summary: >-
   names several things. This question separates them so that the record
   can investigate each without presupposing that one is fundamental.
 ---
+
+<!-- inactive-ok-file: CASE-384 — Proposed; cited as the study A names, nothing here rests on its result -->
 <!-- inactive-ok-file: CLAIM-1776 CLAIM-1710 — Proposed or new; entries filed on 2026-12-03 and 2026-12-04 -->
 <!-- inactive-ok-file: ARG-284 THEORY-2469 — Proposed, Rejected or new; the entries of the filing of 2026-12-03 cited in its dated note -->
-<!-- inactive-ok-file: CASE-384 CLAIM-991 CLAIM-990 — new or Proposed; the LEAD-160 study and claims cited in the note of 2026-11-22 -->
+<!-- inactive-ok-file: CLAIM-991 CLAIM-990 — new or Proposed; the LEAD-160 study and claims cited in the note of 2026-11-22 -->
 <!-- inactive-ok-file: CLAIM-519 TERM-086 — Proposed; the thesis and the term this question sorts, cited as open -->
 
 # QUESTION-362: Which predictive and causal query capabilities are implied by competence across specified goal families, which are available to the agent under its actual resource constraints, and which require distinct internal modeling mechanisms; and under what conditions can those mechanisms and capabilities be maintained, revised or reconstructed endogenously?
@@ -159,3 +161,29 @@ the model is realized inside the learner. In endogenous cultivation, the
 learner chooses its acquisitions by that model. The first two are
 [CLAIM-1776](../claims.d/CLAIM-1776.md)'s. The step from them to the third is [QUESTION-577](QUESTION-577.md),
 and the fourth is [CLAIM-1710](../claims.d/CLAIM-1710.md)'s hypothesis.
+
+## Note of 2026-12-09: the exchange "Paper Neighborhood Overview", A8 §8
+
+A8 §8 of the exchange "Paper Neighborhood Overview" (ChatGPT, 2026-12-09)
+takes this question up. On "The bounded-memory language-generation
+papers" (not named or cited further): "They provide additional examples of
+capabilities that can be realized without complete identification of
+their targets", so the inference from competent performance to
+comprehensive internal identification "does not hold generally". A
+proposes characterizing internal models "by their **query-relative
+operational capabilities**, rather than by whether they contain a
+particular kind of representation", says [CASE-384](../cases.d/CASE-384.md) "has already begun to
+operationalize this distinction", and lists six competences (constructive,
+discriminative, predictive, causal, inquiry, developmental) that "need
+not share the same sufficient representation or scale similarly with
+resources".
+
+What it adds. The question's first two parts already separate what
+competence implies from what is available under resources; A adds
+generation without identification as a further instance of the gap, from
+a literature the record does not hold. A's table is headed "Associated
+resource requirement" but its right column names competences, not
+resources, so it states no scaling. Its works should be named and read
+before they ground anything. The question stays Open; no change
+proposed. The note is the assistant's (Claude, in this session),
+reporting A's (ChatGPT's) text.

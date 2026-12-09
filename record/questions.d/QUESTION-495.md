@@ -162,3 +162,28 @@ fix what it asks about.
 The assistant's [CLAIM-1758](../claims.d/CLAIM-1758.md) turns that condition into a bound on what
 foresight adds. [CLAIM-1775](../claims.d/CLAIM-1775.md) says when "what the learner can later
 learn" is already fixed by its beliefs.
+
+## Note of 2026-12-09: the exchange "Paper Neighborhood Overview", A8 closing and A10 closing
+
+The exchange "Paper Neighborhood Overview" (ChatGPT, 2026-12-09) states
+this question twice in its own terms. A8, under "a complexity theory of
+becoming": "**How does accomplishing a task reorganize the resource
+requirements of accomplishing other tasks, including tasks that the
+system could not previously formulate?**", which "involves the endogenous
+transformation of the conditions under which those problems are posed".
+A10's closing splits resource boundedness into "five formally distinct
+resource requirements", C_acquire, C_retain, C_recover, C_revise and
+C_extend ("acquiring further distinctions"), and judges: "There are
+already sophisticated mathematical literatures for the first four. The
+fifth—especially where acquisition changes the very repertoire of
+distinctions that a system can formulate—appears more fragmented."
+
+What it adds. C_extend is this question's "what the learner can later
+learn, ask and afford"; the other four have homes in the record
+([QUESTION-110](QUESTION-110.md) for recovering, [QUESTION-105](QUESTION-105.md) and [CLAIM-1427](../claims.d/CLAIM-1427.md) for retaining
+and revising, [CLAIM-571](../claims.d/CLAIM-571.md) for acquiring against holding). A asserts the five
+are "formally distinct" without showing it, and its "complexity theory"
+names no measure. A's own caveat: "My assessment is based on selected
+readings of the repository rather than an exhaustive audit". The
+question stays Open; no change proposed. The note is the assistant's
+(Claude, in this session), reporting A's (ChatGPT's) text.
