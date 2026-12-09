@@ -1,0 +1,1 @@
+- Filed a claim that sorts the nine mechanisms of recursive misalignment from the exchange "Academic Research on Prisons" by which test of continued delegation each acts on, with a prediction that blocked conversion shifts within a test first, and noted it on the taxonomy workbench.
