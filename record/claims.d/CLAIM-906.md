@@ -114,3 +114,18 @@ the contextual router on 12 of 12 seeds.
   unknown audit propensities, and an entrenchment loop that binds before
   the right specialist can be found were not run.
 - Anything about real diffusion models or organizations.
+
+## Note of 2026-12-09: the regimes this claim left untried
+
+<!-- inactive-ok-file: CASE-tmpud1z9 CLAIM-tmp099ie CLAIM-tmpt72ic CLAIM-tmpn9ku2 — new; the second run filed for LEAD-077 and LEAD-350 and what it grounds, cited in the note of 2026-12-09 -->
+
+The second run (CASE-tmpud1z9, CLAIM-tmp099ie) tried what "What it does not
+say" lists: alpha-Rank and Nash averaging, duplication, unknown audit
+propensities, and an entrenchment arm with rate and capacity swept. A
+router given the same records, delay, cost and context matched or beat the
+best governance in each, except one training setting in which governance
+was ahead by 0.2% on 12 of 12 seeds, against every router at every
+temperature and forgetting rate tried. That meets this claim's defeat
+condition as worded. CLAIM-tmpt72ic reads it so; CLAIM-tmpn9ku2 reads the
+margin as a match. The choice is the owner's. No status, title or text
+changed.

@@ -119,3 +119,20 @@ since the edge was the contextual router's noisy context. The run also
 found no regime among [QUESTION-271](../questions.d/QUESTION-271.md)'s four in which the best governance
 beat the best router, which extends this claim's second half. No status,
 title or text changed.
+
+## Note of 2026-12-09: the second run of the matched design
+
+<!-- inactive-ok-file: CASE-tmpud1z9 CLAIM-tmpt72ic CLAIM-tmpn9ku2 — new; the second run filed for LEAD-077 and LEAD-350 and what it grounds, cited in the note of 2026-12-09 -->
+
+LEAD-077's remainder (CASE-tmpud1z9) ran this claim's test further, with
+the router matched on records, delay and cost. Nash averaging and
+alpha-Rank as governance's procedure, unknown and zero audit propensities,
+and CASE-158's grant reset all left a router matching or beating the best
+governance. With competence frozen, that held in every arm. With continued
+training, in one setting of twelve, governance had lower error than every
+router at every setting tried, by 0.2% (0.1976 against 0.1979), on 12 of 12
+seeds. Whether that meets the defeat condition is filed as two
+alternatives for the owner: CLAIM-tmpt72ic reads it as met, since the
+condition names no margin; CLAIM-tmpn9ku2 as not met, since the design
+freezes competence and the margin is a match. No status, title or text
+changed.

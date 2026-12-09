@@ -217,3 +217,26 @@ admission against protected commissioning values, but did not find one
 that moved an already selective rate from 0.1 to 0.05. An evaluation
 calibrated on the arrangement it tests inherits that arrangement's capture.
 The question stays Open.
+
+## Note of 2026-12-09: alpha-Rank, Nash averaging and propensities, run
+
+<!-- inactive-ok-file: CASE-tmpud1z9 — new; the second run filed for LEAD-077 and LEAD-350 and what it grounds, cited in the note of 2026-12-09 -->
+
+The candidates this question lists were run as governance's procedure,
+with a router matched on records, delay and cost (CASE-tmpud1z9).
+
+- **Cycles (1).** Grants toward the Nash mixture or alpha-Rank's
+  distribution did worse than grants by loss rate, and than uniform
+  allocation; routing per item won.
+- **Copies (3).** THEORY-946's guarantee needs the meta-game's payoffs
+  exactly. Estimated from 20 duels a pair, three copies of one member
+  doubled its class's Nash mass (0.33 to 0.68), where exact payoffs left it
+  at 0.35. In the run Nash averaging was moved more by copies than loss
+  rates were. alpha-Rank moved even with exact payoffs, as NOTE-1156's
+  reader found.
+- **Bandit feedback (4).** With propensities that depend on the score and
+  are unknown, no correction is possible. Told the propensities, inverse
+  weighting helped governance slightly and hurt a ridge router through its
+  variance. With zero propensities nothing learns.
+
+The question is unchanged.
