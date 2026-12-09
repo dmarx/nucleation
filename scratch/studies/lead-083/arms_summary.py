@@ -38,7 +38,7 @@ def instances(rows):
                     kappa=r["compensation"]["kappa"], rho=f["form"]["rho"],
                     tau_lo=f["form"]["tau_lo"], tau_hi=f["form"]["tau_hi"],
                     sd=np.sqrt(f["form"]["var_delta"]),
-                    boot_ratio=f["form"]["var_boot"] / f["form"]["var_delta"],
+                    boot_ratio=(f["form"]["var_boot"] / f["form"]["var_delta"]) if f["form"]["var_delta"] > 0 else float("nan"),
                     s2=f["form"]["s2_prior"], q99=f["null"]["q99"], nnull=f["null"]["n"],
                     maxcont=f["max_containing_exploratory"],
                     vboot=f["form"]["verdict_with_boot_var_exploratory"],
@@ -49,7 +49,7 @@ def instances(rows):
                 seed=r["seed"], verdict=fm["verdict"], separated=r.get("separated"),
                 kappa=r.get("compensation", {}).get("kappa"), rho=fm["rho"],
                 tau_lo=fm["tau_lo"], tau_hi=fm["tau_hi"], sd=np.sqrt(fm["var_delta"]),
-                boot_ratio=fm["var_boot"] / fm["var_delta"], s2=fm["s2_prior"],
+                boot_ratio=(fm["var_boot"] / fm["var_delta"]) if fm["var_delta"] > 0 else float("nan"), s2=fm["s2_prior"],
                 q99=r.get("null", {}).get("q99"), size=r["form_size"],
                 n_locked=r.get("n_locked"), vboot=fm["verdict_with_boot_var_exploratory"],
                 D=r["D"], true_rho=r.get("true_rho")))
@@ -77,7 +77,7 @@ def main():
             rs = inst[(n, li)]
             if not rs:
                 continue
-            med = lambda f: float(np.median([r[f] for r in rs if r[f] is not None])) if any(r[f] is not None for r in rs) else None
+            med = lambda f: float(np.nanmedian([r[f] for r in rs if r[f] is not None])) if any(r[f] is not None for r in rs) else None
             vc = {v: count(rs, lambda r, v=v: r["verdict"] == v) for v in ("clears", "depends", "fails")}
             sep = count(rs, lambda r: r["separated"]) if rs[0]["separated"] is not None else None
             k5 = count(rs, lambda r: r["kappa"] is not None and r["kappa"] >= 0.5) if rs[0]["kappa"] is not None else None

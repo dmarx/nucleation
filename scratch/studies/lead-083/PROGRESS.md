@@ -144,9 +144,22 @@ outcome statistic was seen.
   below the grid for the kink and was piloted separately; every level
   used meets both criteria in all four pilot seeds.
 
+- **Main run done**: 288 items (8 models × 12 seeds × 3 levels),
+  arms_results.jsonl; verdicts in arms_summary.txt. About 12 minutes on
+  4 cores, plus 2 for the rerun of the 40 errored items.
+- Verdicts under the pre-registered rules: every arm is **inconclusive**,
+  because a positive control failed in each. Arm 1: the two-block control
+  clears in 1, 0 and 0 seeds of 12 and the one-way drive in 0, 0, 0
+  (though the block compensates, 12/12). Arm 2: the block is separated in
+  11, 11 and 4. Arm 3: its control is arm 1's block. The defeat condition
+  of arm 1 is met for the cluster and the kink at h = 0.25, and the
+  diffusive block is a counterexample in only 4, 2, 2 seeds; neither
+  decides anything, the controls having failed. Cause, read after the
+  fact: estimation noise inflates ε̂ on the oscillator models (block
+  control ε̂ about 2.6 to 5 against a true 0.05).
+
 ### Next
 
-- Main run, per item to arms_results.jsonl.
 - File the CASE, dated notes, changelog.
 
 ## Earlier run (2026-11-22, branch claude/lead-083-closed-mode)

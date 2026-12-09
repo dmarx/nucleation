@@ -25,3 +25,23 @@ the form).
 `results.jsonl` is append-only, one line per item; a rerun skips the items
 already there. Delete it to start over. `summarize.py` prints the tables
 the CASE quotes.
+
+## Run of 2026-12-09: the three pre-registered arms (CASE-tmpxzjhu)
+
+`arms.py` runs the pre-registration CASE-tmpxzjhu as written, with the
+choices it left open stated in `PROGRESS.md` before the run. Weak noise on
+every model; the interaction matrix estimated by least squares from one
+200-unit window; ρ̂ with its delta-method variance (and a 200-draw
+parametric bootstrap); τ across the prior band s²/10 to 10 s²; a 2000-group
+random null (vacuum segments for the kink); κ under a sustained load with
+common random numbers.
+
+    python3 -I -m pytest -q test_arms.py   # 9 tests
+    python3 -I arms.py pilot               # ~3 min; arms_pilot.jsonl, arms_levels.json
+    python3 -I arms.py main 4              # ~12 min on 4 cores; arms_results.jsonl
+    python3 -I arms_summary.py             # tables and verdicts (arms_summary.txt)
+
+Set OMP_NUM_THREADS=1 (and the OpenBLAS and MKL equivalents). Results are
+append-only, one line per item (model|seed|level); a rerun skips items
+already written without an error, and the last line for a key is the one
+read.
