@@ -3,8 +3,9 @@ status: Proposed
 status_note: >-
   Filed by the lead's run of 2026-12-09 as an application of Birch's
   framework to parasitoidism; the application is the assistant's, not
-  Birch's, who does not discuss parasitoids. One alternative only: the
-  reading did not support another.
+  Birch's, who mentions parasitoids only in a quoted observation and
+  does not rule on them. One alternative only: the reading did not
+  support another.
 title: 'Under Birch''s framework, the parasitized caterpillar and the parasitoid larva are investigation priorities and the adult wasp a sentience candidate, and precaution binds only harm people cause'
 statement: >-
   Applied to parasitoidism, Birch's framework makes the adult parasitoid,
@@ -62,10 +63,18 @@ a larva; only the egg-laying adult is a candidate. His precautions are
 owed "where human activities create risks", so they bear on releasing
 parasitoids as biocontrol, and not on parasitism no one causes.
 
+The one place Birch touches the case is a quotation (pp. 263-264) from
+Eisemann and colleagues, of "caterpillars which continue to feed whilst
+tachinid larvae bore into them; many insects which go about their normal
+life whilst being eaten by large internal parasitoids", offered as the
+old evidence that insects feel no pain. He warns "we should be wary of
+drawing any sweeping conclusion that insects do not feel pain": a host's
+going on feeding does not settle whether it suffers.
+
 ## How the readings support it
 
 ARG-tmptn7mq holds the support, as a source argument. Its weakest step is
-the application: Birch does not name parasitoids, and an investigation
+the application: Birch does not rule on parasitoids, and an investigation
 priority is not a finding that the larva does not suffer, only that the
 evidence is not yet enough for candidacy.
 
