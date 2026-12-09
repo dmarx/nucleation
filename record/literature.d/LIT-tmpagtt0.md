@@ -1,0 +1,74 @@
+---
+status: Deferred
+status_note: >-
+  Registered 2026-12-09 from the exchange "Paper Neighborhood Overview"
+  (A2); not read, pending the owner's choice of which to read. Open
+  copies as OpenAlex lists them: arXiv (repository),
+  http://arxiv.org/abs/1503.06960.
+title: 'Sample Compression Schemes for VC Classes'
+version: 1
+history:
+- version: 1
+  date: '2026-12-09'
+  note: >-
+    Filed, not read. The record (this tree, with the work in progress of
+    the other registrar, and the literature files the heads of the 1,139
+    remote branches add or change against staging) was searched by
+    identifier, title and first author and holds no entry. The arXiv API
+    gives v1 of 2015-03-24, the `published:` date; OpenAlex gives the
+    JACM DOI, 63(3), dated 2016-06-17. The source has the attribution
+    right; the preprint is of 2015. No email address was sent to any
+    service.
+tags:
+- learning-theory
+- anthology-candidate
+date: '2026-12-09'
+published: '2015-03-24'
+arxiv: '1503.06960'
+doi: '10.1145/2890490'
+first_author: 'Moran'
+keywords: ['sample compression', 'VC dimension', 'compression schemes']
+implementations: []
+summary: >-
+  Shay Moran and Amir Yehudayoff (2016), Journal of the ACM 63(3). Named
+  in A2 (lines 365-371, 642) of the exchange "Paper Neighborhood
+  Overview" (ChatGPT, 2026-12-09). What the exchange says of it: every
+  binary class of VC dimension d has a compression scheme of size
+  2^O(d), a central result, though ordinary sample compression does not
+  give the bounded-memory RPU guarantees. Unverified until read. It
+  bears on the record's argument on resource-boundedness: on bounded
+  memory, CLAIM-1427 (a condensation is correction-safe only if no
+  correction separates what it merges), CLAIM-761 (stabilized
+  constraints as stored work), QUESTION-105 (the least an evolving
+  inquiry must retain to support a stated family of future revisions),
+  QUESTION-112 (judging a retained state's sufficiency when the family
+  of future decisions can change) and QUESTION-tmp4emv9 (whether a
+  memory can be held to keeping what it can infer, and what it must keep
+  besides for its conclusions to stay revisable).
+---
+
+# LIT-tmpagtt0: Sample Compression Schemes for VC Classes
+
+Shay Moran and Amir Yehudayoff (2016), Journal of the ACM 63(3).
+
+## Key takeaways
+
+- Not read.
+
+## Standing in the record
+
+Deferred: registered from A2 (lines 365-371, 642) of the exchange "Paper
+Neighborhood Overview" and not read, pending the owner's choice of which
+to read; unread, it grounds nothing. What the exchange says of it: every
+binary class of VC dimension d has a compression scheme of size 2^O(d),
+a central result, though ordinary sample compression does not give the
+bounded-memory RPU guarantees; unverified until read. It bears on the
+record's argument on resource-boundedness: on bounded memory, CLAIM-1427
+(a condensation is correction-safe only if no correction separates what
+it merges), CLAIM-761 (stabilized constraints as stored work),
+QUESTION-105 (the least an evolving inquiry must retain to support a
+stated family of future revisions), QUESTION-112 (judging a retained
+state's sufficiency when the family of future decisions can change) and
+QUESTION-tmp4emv9 (whether a memory can be held to keeping what it can
+infer, and what it must keep besides for its conclusions to stay
+revisable).
