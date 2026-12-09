@@ -56,7 +56,7 @@ summary: >-
   2026-12-08 found missing: each acts on one of six tests on which delegated
   authority is renewed, matched to the objects of warrant conversion. It
   explains the workbench's two unresolved pairs as routes on one test, names
-  the delegator's own stake (Ferguson's fines) as an object CLAIM-445's list
+  the delegator's own stake (Ferguson's fines) as an object [CLAIM-445](CLAIM-445.md)'s list
   lacked, and predicts that blocked conversion shifts within a test before it
   shifts across tests. Filed at the owner's word, "file the taxonomy claim".
   The wording is the assistant's (Claude, in this session).
@@ -75,7 +75,7 @@ sufficiency ("These mechanisms are neither mutually exclusive nor
 necessarily sufficient on their own"). The workbench that holds it
 (`record/workbench.d/2026/12/08/233947.md`) found that "No criterion
 separates the mechanisms". This claim supplies one, from warrant conversion
-(TERM-tmpno1ex).
+([TERM-tmpno1ex](../terms.d/TERM-tmpno1ex.md)).
 
 Delegated authority continues because those who delegated it renew it, and
 renewal turns on a few tests: is the agent still needed, how is it judged to
@@ -84,14 +84,14 @@ and does the delegator have its own reason to continue. A mechanism of
 recursive misalignment is the agent's authority coming to bear on one of
 these tests. The six tests sort A4's nine mechanisms:
 
-| Test of continued delegation | Object of conversion (TERM-tmpno1ex) | A4's mechanisms | Case |
+| Test of continued delegation | Object of conversion ([TERM-tmpno1ex](../terms.d/TERM-tmpno1ex.md)) | A4's mechanisms | Case |
 |---|---|---|---|
-| Is it needed? | the need its warrant answers | demand amplification | predictive policing (THEORY-1927) |
-| How does it perform, or how much does it need? | the evidence by which it is judged | metric capture; epistemic capture; need representation; accountability displacement | CASE-tmpcf5g7; CASE-428; CASE-tmp2wxw7; CASE-tmpoy3g4 |
-| Who judges? | the authority of those who judge it | none of A4's; issuer-pays ratings in part | CASE-tmpjjvty |
-| Could it be replaced? | its further authorization | dependency accumulation (by capability); regulatory embedding (by rule) | CASE-tmpnadyi; CASE-tmpjjvty |
-| Can those it affects contest it? | the capacities of those it affects | constituent disempowerment | CLAIM-tmprjdj1 |
-| Has the delegator its own reason to continue? | its further authorization | coercive self-financing | CASE-tmp4b55d |
+| Is it needed? | the need its warrant answers | demand amplification | predictive policing ([THEORY-1927](../theory.d/THEORY-1927.md)) |
+| How does it perform, or how much does it need? | the evidence by which it is judged | metric capture; epistemic capture; need representation; accountability displacement | [CASE-tmpcf5g7](../cases.d/CASE-tmpcf5g7.md); [CASE-428](../cases.d/CASE-428.md); [CASE-tmp2wxw7](../cases.d/CASE-tmp2wxw7.md); [CASE-tmpoy3g4](../cases.d/CASE-tmpoy3g4.md) |
+| Who judges? | the authority of those who judge it | none of A4's; issuer-pays ratings in part | [CASE-tmpjjvty](../cases.d/CASE-tmpjjvty.md) |
+| Could it be replaced? | its further authorization | dependency accumulation (by capability); regulatory embedding (by rule) | [CASE-tmpnadyi](../cases.d/CASE-tmpnadyi.md); [CASE-tmpjjvty](../cases.d/CASE-tmpjjvty.md) |
+| Can those it affects contest it? | the capacities of those it affects | constituent disempowerment | [CLAIM-tmprjdj1](CLAIM-tmprjdj1.md) |
+| Has the delegator its own reason to continue? | its further authorization | coercive self-financing | [CASE-tmp4b55d](../cases.d/CASE-tmp4b55d.md) |
 
 The criterion explains the workbench's two unresolved pairs. Metric capture,
 epistemic capture and need representation "differ only in what is
@@ -106,11 +106,11 @@ across tests they are different mechanisms.
 - **A criterion.** Each mechanism is placed by the test it acts on, so a new
   case can be sorted. A4's labels alone could not do that.
 - **An object the record's lists missed.** Coercive self-financing works on
-  none of CLAIM-445's four objects. Ferguson's fines did not change the
+  none of [CLAIM-445](CLAIM-445.md)'s four objects. Ferguson's fines did not change the
   evidence, the judges, the need or the residents' capacities as such.
   They made the city's budget depend on the enforcement it had delegated,
   so the delegator acquired its own reason to continue. This claim
-  separates that from replaceability, though both fall under TERM-tmpno1ex's
+  separates that from replaceability, though both fall under [TERM-tmpno1ex](../terms.d/TERM-tmpno1ex.md)'s
   "further authorization".
 - **A prediction.** Mechanisms that act on the same test can stand in for
   one another, and those on different tests cannot. When a safeguard
@@ -118,8 +118,8 @@ across tests they are different mechanisms.
   agent's conversion should shift to another route on the same test more
   readily than to a different test: from metric capture to need
   representation, or from dependency to regulatory embedding. This is the
-  form CLAIM-tmpr28wz's co-evolution of capture and prevention should
-  take, and it is why CLAIM-tmpxn42j's remedy must restore the test, not
+  form [CLAIM-tmpr28wz](CLAIM-tmpr28wz.md)'s co-evolution of capture and prevention should
+  take, and it is why [CLAIM-tmpxn42j](CLAIM-tmpxn42j.md)'s remedy must restore the test, not
   block one route.
 
 ## What it does not say
@@ -129,11 +129,11 @@ across tests they are different mechanisms.
   of continued delegation.
 - That any mechanism suffices for recursive misalignment. A mechanism is
   conversion; recursive misalignment needs the lag as well
-  (TERM-tmpkm87d, QUESTION-tmp8ue1z).
-- How often each occurs, or how they couple. Coupling is QUESTION-tmpwc2c3,
-  and coding cases on the tests is what LEAD-306's design would do for its
+  ([TERM-tmpkm87d](../terms.d/TERM-tmpkm87d.md), [QUESTION-tmp8ue1z](../questions.d/QUESTION-tmp8ue1z.md)).
+- How often each occurs, or how they couple. Coupling is [QUESTION-tmpwc2c3](../questions.d/QUESTION-tmpwc2c3.md),
+  and coding cases on the tests is what [LEAD-306](../leads.d/LEAD-306.md)'s design would do for its
   six.
 
 The criterion and the prediction are the assistant's (Claude, in this
-session), filling the gap the workbench names (ADR-137). The nine
+session), filling the gap the workbench names ([ADR-137](../decisions.d/ADR-137.md)). The nine
 mechanisms and their cases are A's.
