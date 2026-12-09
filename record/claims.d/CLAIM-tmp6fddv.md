@@ -51,9 +51,9 @@ summary: >-
   with a lower-bound sketch; A10 named Cherapanamjeri et al. (COLT 2025) as
   close prior art. The run below checks all of it for n ≤ 7. The
   assistant adds that the budget-r indistinguishability is not a
-  congruence, so this case lies outside CLAIM-1427's frame of all
+  congruence, so this case lies outside [CLAIM-1427](CLAIM-1427.md)'s frame of all
   correction sequences, and states the invariant a budgeted state keeps.
-  CASE-tmpujtz6 is its n = 3 seed. The wording of the hierarchy and the
+  [CASE-tmpujtz6](../cases.d/CASE-tmpujtz6.md) is its n = 3 seed. The wording of the hierarchy and the
   count is A's (ChatGPT, at A7 and A8 of the exchange "Paper Neighborhood
   Overview"); the non-congruence and the invariant are the assistant's
   (Claude, in this session).
@@ -87,7 +87,7 @@ r deletions remove them, and then the query at x answers yes for one record
 and no for the other. A8 §9: "Select the largest observation on which they
 differ and delete all common observations above it. At most \(r\)
 deletions suffice to expose a difference in their inferable positive
-regions." By CLAIM-1427, a condensation is safe only if it never merges
+regions." By [CLAIM-1427](CLAIM-1427.md), a condensation is safe only if it never merges
 records some admissible sequence and query tell apart; so the states are
 at least the sets of at most r+1 points, N(n, r) = Σ_{j ≤ min(r+1, n)}
 C(n, j), and A8's fixed-width memory M*(n, r) = ⌈log₂ N(n, r)⌉ bits.
@@ -101,15 +101,15 @@ remaining records are now distinguishable by the query at \(x\)" (A7 §2),
 so 2^n states, n bits. That bound is the size of the raw record: under
 unbounded deletion no condensation of this family saves anything.
 
-**The gap: a budget is not a correction family.** CLAIM-1427 and
-THEORY-884 quantify over every finite sequence of declared corrections, and
+**The gap: a budget is not a correction family.** [CLAIM-1427](CLAIM-1427.md) and
+[THEORY-884](../theory.d/THEORY-884.md) quantify over every finite sequence of declared corrections, and
 the least safe condensation is a quotient by an indistinguishability that
 every correction preserves. "At most r deletions" is not such a family. The
 budget-r indistinguishability is not preserved by a deletion when
 r < n−1 (the run checks it): two records alike in their r+1 largest
 observations, after one deletion, need only agree in their r largest, and
-can differ in the (r+1)-th. So the result is not an instance of CLAIM-1427
-as stated. It rests on CLAIM-1427's "only if" half, applied to the
+can differ in the (r+1)-th. So the result is not an instance of [CLAIM-1427](CLAIM-1427.md)
+as stated. It rests on [CLAIM-1427](CLAIM-1427.md)'s "only if" half, applied to the
 sequences the budget admits, and its sufficiency needs a state that
 carries the remaining budget d, as the invariant above does: the condensed
 form at budget r moves to the form at budget r−1, not to itself.
@@ -144,7 +144,7 @@ pairs (n, r).
 
 - Nothing beyond the threshold class, exact answers, deterministic states
   and these queries. With fewer queries the classes coarsen; with a
-  tolerance the count changes. The general question is QUESTION-105's.
+  tolerance the count changes. The general question is [QUESTION-105](../questions.d/QUESTION-105.md)'s.
 - Not a claim about Hopkins et al.: A7 §2, "This is a candidate
   demonstration for the record, not a theorem claimed by Hopkins et al."
 - Not new for one-dimensional thresholds, possibly. A10: Cherapanamjeri
@@ -156,4 +156,4 @@ pairs (n, r).
   space under unlearning, here exact positive inference under a deletion
   budget); the comparison waits on reading the paper.
 - Counts states, not the work of updating them, nor the peak memory of an
-  update (CLAIM-571's question for transitions).
+  update ([CLAIM-571](CLAIM-571.md)'s question for transitions).

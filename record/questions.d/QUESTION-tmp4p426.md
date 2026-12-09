@@ -29,11 +29,11 @@ sets the aim: "The objective would not be to establish that all systems
 minimize memory. Rather, it would be to identify conditions under which
 certain organizational forms confer a demonstrable resource advantage."
 
-CLAIM-152 makes a sufficiency-based boundary relative to its target; it
+[CLAIM-152](../claims.d/CLAIM-152.md) makes a sufficiency-based boundary relative to its target; it
 does not choose among boundaries sufficient for the same target. A:
 "Instead of merely saying that a boundary is sufficient relative to a
 task, one could investigate the minimum cost of realizing and maintaining
-that boundary." CLAIM-761's stored work says an organization that is kept
+that boundary." [CLAIM-761](../claims.d/CLAIM-761.md)'s stored work says an organization that is kept
 can make later tasks cheaper; it does not say which organization.
 
 A's table pairs structures with representations under the heading "Potentially economical

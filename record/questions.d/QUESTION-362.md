@@ -23,7 +23,7 @@ summary: >-
 <!-- inactive-ok-file: CASE-384 — Proposed; cited as the study A names, nothing here rests on its result -->
 <!-- inactive-ok-file: CLAIM-1776 CLAIM-1710 — Proposed or new; entries filed on 2026-12-03 and 2026-12-04 -->
 <!-- inactive-ok-file: ARG-284 THEORY-2469 — Proposed, Rejected or new; the entries of the filing of 2026-12-03 cited in its dated note -->
-<!-- inactive-ok-file: CASE-384 CLAIM-991 CLAIM-990 — new or Proposed; the LEAD-160 study and claims cited in the note of 2026-11-22 -->
+<!-- inactive-ok-file: CLAIM-991 CLAIM-990 — new or Proposed; the LEAD-160 study and claims cited in the note of 2026-11-22 -->
 <!-- inactive-ok-file: CLAIM-519 TERM-086 — Proposed; the thesis and the term this question sorts, cited as open -->
 
 # QUESTION-362: Which predictive and causal query capabilities are implied by competence across specified goal families, which are available to the agent under its actual resource constraints, and which require distinct internal modeling mechanisms; and under what conditions can those mechanisms and capabilities be maintained, revised or reconstructed endogenously?
@@ -172,7 +172,7 @@ their targets", so the inference from competent performance to
 comprehensive internal identification "does not hold generally". A
 proposes characterizing internal models "by their **query-relative
 operational capabilities**, rather than by whether they contain a
-particular kind of representation", says CASE-384 "has already begun to
+particular kind of representation", says [CASE-384](../cases.d/CASE-384.md) "has already begun to
 operationalize this distinction", and lists six competences (constructive,
 discriminative, predictive, causal, inquiry, developmental) that "need
 not share the same sufficient representation or scale similarly with

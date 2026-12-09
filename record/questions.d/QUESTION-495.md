@@ -180,8 +180,8 @@ distinctions that a system can formulate—appears more fragmented."
 
 What it adds. C_extend is this question's "what the learner can later
 learn, ask and afford"; the other four have homes in the record
-(QUESTION-110 for recovering, QUESTION-105 and CLAIM-1427 for retaining
-and revising, CLAIM-571 for acquiring against holding). A asserts the five
+([QUESTION-110](QUESTION-110.md) for recovering, [QUESTION-105](QUESTION-105.md) and [CLAIM-1427](../claims.d/CLAIM-1427.md) for retaining
+and revising, [CLAIM-571](../claims.d/CLAIM-571.md) for acquiring against holding). A asserts the five
 are "formally distinct" without showing it, and its "complexity theory"
 names no measure. A's own caveat: "My assessment is based on selected
 readings of the repository rather than an exhaustive audit". The

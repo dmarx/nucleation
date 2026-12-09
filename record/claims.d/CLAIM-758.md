@@ -355,7 +355,7 @@ developmental organization, so A's measures go beyond strength
 ## Note of 2026-12-09: the exchange "Paper Neighborhood Overview", A7 §3
 
 A7 §3 carries the claim to condensation. After the threshold example
-(CASE-tmpujtz6), it says "The same compression can be: Optimal for the
+([CASE-tmpujtz6](../cases.d/CASE-tmpujtz6.md)), it says "The same compression can be: Optimal for the
 current inquiry. Lossless under its current query family. Cheap to
 maintain. Destructive of capabilities needed under later corrections", and
 proposes "a candidate quantitative measure of overconsolidation: the
@@ -368,8 +368,8 @@ The fit is a question of scope, in the assistant's voice (Claude, in this
 session). This claim is about continued stabilization of a learner raising
 the budget to acquire a declared later family; A's case is one
 condensation, with no trajectory, and its later demand is a correction,
-not an acquisition. As filed it is CLAIM-1427's unsafe condensation, and
-CLAIM-tmp6fddv prices it: n+1 states suffice for insertions, while
+not an acquisition. As filed it is [CLAIM-1427](CLAIM-1427.md)'s unsafe condensation, and
+[CLAIM-tmp6fddv](CLAIM-tmp6fddv.md) prices it: n+1 states suffice for insertions, while
 deletions need up to 2^n. It would become an instance of this claim only
 if the condensation coarsened as stabilization went on, so that the
 memory needed to recover the corrected answers rose while the present

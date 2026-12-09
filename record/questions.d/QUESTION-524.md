@@ -72,13 +72,13 @@ the answer makes possible to investigate", since "A query might have
 little immediate informational benefit while introducing a distinction
 that makes an entire subsequent inquiry economically feasible." The second
 is the developmental form's payoff that this question asks for; the
-record's nearest entries are CLAIM-754's three learner frontiers and
-CLAIM-1059's reading of understanding as developmental value.
+record's nearest entries are [CLAIM-754](../claims.d/CLAIM-754.md)'s three learner frontiers and
+[CLAIM-1059](../claims.d/CLAIM-1059.md)'s reading of understanding as developmental value.
 
 A10 §5 places the game in a two-by-two: fixed or adaptive query family
 against passive or adaptive target. "Classical learning and streaming",
 "Robust streaming" and "Active learning" fill three cells; the fourth,
-"Reciprocal learning and query–target games", is CLAIM-1031's game, and A
+"Reciprocal learning and query–target games", is [CLAIM-1031](../claims.d/CLAIM-1031.md)'s game, and A
 says the literature "offers substantial machinery for the first three
 cells" only.
 

@@ -18,10 +18,10 @@ summary: >-
   sample compression's criterion: keep a small set whose answers infer
   everything the whole history infers. The criterion is stated for a
   correct oracle and a realizable target, where nothing is ever revised;
-  CLAIM-294 holds that current conclusions are not a sufficient state for
-  revision, and THEORY-1780 reports agent memories failing exactly there.
+  [CLAIM-294](../claims.d/CLAIM-294.md) holds that current conclusions are not a sufficient state for
+  revision, and [THEORY-1780](../theory.d/THEORY-1780.md) reports agent memories failing exactly there.
   The question asks what the criterion must add. It is a case of
-  QUESTION-112. The question's framing is A's (ChatGPT, at A2 and A4 of the
+  [QUESTION-112](QUESTION-112.md). The question's framing is A's (ChatGPT, at A2 and A4 of the
   exchange "Paper Neighborhood Overview"); the revisability gap is the
   assistant's (Claude, in this session).
 ---
@@ -67,11 +67,11 @@ the hypothesis class" and "Correct oracle answers: Arbitrarily noisy
 feedback is not covered." Under them no conclusion is ever withdrawn, so a
 memory that keeps the inference region loses nothing. An agent's or a
 record's conclusions are withdrawn: a source is discredited, an answer was
-wrong, a premise changes. CLAIM-294 holds that "Two inquiry histories can
+wrong, a premise changes. [CLAIM-294](../claims.d/CLAIM-294.md) holds that "Two inquiry histories can
 agree on every current conclusion and still call for different revisions of
 it, so a current marginal belief is not a sufficient state for updating on
 evidence about what it depended on". A memory compressed to keep only its
-inference region is such a current state. THEORY-1780 reports the failure
+inference region is such a current state. [THEORY-1780](../theory.d/THEORY-1780.md) reports the failure
 in practice: agent memories that store a dependency rule and a later change
 to its premise still answer with the pre-change value, 3% on propagating the
 change.
@@ -93,15 +93,15 @@ the question.
 
 ## Where it sits
 
-It is a case of QUESTION-112, which asks how to judge the sufficiency of a
+It is a case of [QUESTION-112](QUESTION-112.md), which asks how to judge the sufficiency of a
 retained state when the family of decisions changes. Lossless compression
 is sufficiency for a fixed, exhaustive family (every label query over the
 instance space) under a deductive rule. Revision changes the family, since
 a retracted answer asks the memory a question it was not compressed for.
-CLAIM-300 states the general form: a sufficient state voids history
+[CLAIM-300](../claims.d/CLAIM-300.md) states the general form: a sufficient state voids history
 "until it lapses", and "it can stop being sufficient when a source is
 discredited, the model is revised or the decisions change". A4's
-regret-based contrast is the other regime of QUESTION-112: value under an
+regret-based contrast is the other regime of [QUESTION-112](QUESTION-112.md): value under an
 unknown future stream rather than sufficiency for a known family, as
-CLAIM-1575 measures a capability by coverage under the questions an
+[CLAIM-1575](../claims.d/CLAIM-1575.md) measures a capability by coverage under the questions an
 inquiry will reach.

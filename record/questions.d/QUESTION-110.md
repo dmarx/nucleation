@@ -68,15 +68,15 @@ upward-closed region of budgets when extra resources may be left unused,
 rather than as a binary property", and states what it still lacks against
 this question's answer condition: "it needs a precise distribution, cost
 model, target variable and demonstrations of its claimed special cases."
-It places CLAIM-199, CLAIM-304, CLAIM-697, CLAIM-571, CLAIM-1157 and
-CLAIM-1427 in the region. The wording is A's (ChatGPT, at A7).
+It places [CLAIM-199](../claims.d/CLAIM-199.md), [CLAIM-304](../claims.d/CLAIM-304.md), [CLAIM-697](../claims.d/CLAIM-697.md), [CLAIM-571](../claims.d/CLAIM-571.md), [CLAIM-1157](../claims.d/CLAIM-1157.md) and
+[CLAIM-1427](../claims.d/CLAIM-1427.md) in the region. The wording is A's (ChatGPT, at A7).
 
-**The region is CLAIM-585's kind of set** (the assistant's, Claude, in
-this session; A did not cite it). CLAIM-585 shows for transitions that the
+**The region is [CLAIM-585](../claims.d/CLAIM-585.md)'s kind of set** (the assistant's, Claude, in
+this session; A did not cite it). [CLAIM-585](../claims.d/CLAIM-585.md) shows for transitions that the
 sufficient budgets form an upward-closed set, the union of the up-sets of
 the paths' peak vectors, with a Pareto frontier, which need not be convex. A7's
 region is the same construction with procedures in place of paths: the
-union over π of the up-sets of C(π). So CLAIM-585's toy carries over word
+union over π of the up-sets of C(π). So [CLAIM-585](../claims.d/CLAIM-585.md)'s toy carries over word
 for word: two recovery procedures costing (3, 1) and (1, 3) leave (2, 2)
 outside the region though it has the same total, and no weighted total
 describes the region. A18's scalar C_ε(D | M), an infimum of one cost,
@@ -84,7 +84,7 @@ is the region read through one weighting: an answer that is one number
 must fix that weighting and say what it loses, or the answer is the
 frontier. A also separates the peak memory to use a representation for a
 query, M_use(R, q), from the memory to hold it and the least peak to build
-it (A7 §6); the last two are CLAIM-571's, and M_use is this question's
+it (A7 §6); the last two are [CLAIM-571](../claims.d/CLAIM-571.md)'s, and M_use is this question's
 cost at a peak-memory coordinate.
 
 **Inference dimension is relative to the questions (A8 §2).** A offers it
@@ -99,5 +99,5 @@ Moran and Zhang (FOCS 2017, "Active Classification with Comparison
 Queries", arXiv 1704.03564), is not registered. The wording is A's (ChatGPT, at A8).
 
 None of this meets the answer condition: no distribution, cost model or
-target is fixed, and neither special case is recovered. LEAD-tmpg314i is
+target is fixed, and neither special case is recovered. [LEAD-tmpg314i](../leads.d/LEAD-tmpg314i.md) is
 the work. The question stays Open.
