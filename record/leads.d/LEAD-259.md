@@ -31,6 +31,14 @@ summary: >-
   theory of associative or special obligation and no principle of fair
   play. The wording is the assistant's (Claude, in this session);
   adopting it is the owner's call.
+history:
+- version: 1
+  date: '2026-11-25'
+  note: Filed.
+- version: 2
+  date: '2026-12-09'
+  note: >-
+    Added a dated note naming Nozick (LIT-4011) and Rawls's A Theory of Justice (LIT-4153), registered by the exchange "Parasitic life strategies", as works this lead should read on fair play.
 ---
 <!-- inactive-ok-file: CLAIM-959 — Proposed or Unavailable; the alternatives that need the principle, the claim resting on Goodin's, Goodin's work, and the lead whose result is conditional on the principle -->
 

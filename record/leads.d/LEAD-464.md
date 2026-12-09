@@ -33,6 +33,14 @@ summary: >-
   condensation"; A10 §§1, 2 and 5 then listed works in it. None is
   registered. The wording is A's (ChatGPT, at A7 and A10 of the exchange
   "Paper Neighborhood Overview").
+history:
+- version: 1
+  date: '2026-12-09'
+  note: Filed.
+- version: 2
+  date: '2026-12-09'
+  note: >-
+    Cited the works by their codes, now registered; set the reading order with Cherapanamjeri et al. first; stage specified, urgency high, priority 12, at the owner's "file LEADs to prioritize readings of the recently added literature".
 ---
 
 <!-- inactive-ok-file: CLAIM-1978 — Proposed; the claim whose novelty check this lead carries -->
