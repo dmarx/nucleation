@@ -1,16 +1,17 @@
 ---
 status: Proposed
-title: 'Authority warranted by contribution can become authority over the conditions of its own reproduction while the capacity to govern it lags'
+title: 'Recursive misalignment can befall any authority warranted by a contribution, not only protective regimes'
 statement: >-
-  An institution's authority, warranted by its contribution to purposes
-  justified independently of it, can become convertible into authority over
-  the conditions of its own reproduction, the evidence by which it is
+  Recursive misalignment occurs in authority delegated to an institution
+  for its contribution to purposes justified independently of it, not
+  only in protective regimes whose warrant is a threat: such authority
+  can become authority over the conditions of its own evaluation,
+  reproduction and further authorization, the evidence by which it is
   judged, the authority of those who judge it and the capacities of its
-  constituents, while the processes that warranted it, and the capabilities
-  through which those it affects can evaluate, contest and reorganize it,
-  fail to develop commensurately or are diminished; this holds of delegated
-  authority generally, not only of protective regimes, and needs no
-  malice, private ownership or poor present performance
+  constituents, while the capabilities through which those it affects
+  can evaluate, contest and reorganize it fail to develop commensurately
+  or are diminished; it needs no malice, private ownership or poor
+  present performance
 version: 1
 role: thesis
 warrant: interpretive
@@ -25,8 +26,9 @@ defeated_if: >-
   of the governing capacity, so that the second conjunct adds nothing to
   the first and the claim is CLAIM-445's mechanism restated.
 status_note: >-
-  Proposed: the joint statement has no premise that conversion and the
-  lag of governing capacity co-occur rather than happening to coincide; no
+  Proposed: nothing on the record argues that conversion and the lag of
+  governing capacity, which TERM-tmpkm87d joins, co-occur rather than
+  happen to coincide; no
   coding rule scores a case on A4's five criteria; and the widening beyond
   protective regimes rests on cases A gave from works the record has not
   read.
@@ -42,6 +44,8 @@ line:
 works:
 - organizational-origins-of-misalignment
 - political-economy-of-alignment
+uses:
+- TERM-tmpkm87d
 rests_on:
 - CLAIM-445
 - CLAIM-1443
@@ -63,13 +67,14 @@ summary: >-
   for protective regimes; erosion of independent evaluators is [CLAIM-1443](CLAIM-1443.md);
   the lag of governing capacity behind what it governs is [CLAIM-1355](CLAIM-1355.md); and
   answerability as what separates durable from sovereign authority is
-  [CLAIM-1943](CLAIM-1943.md). Its own content is the joint statement and the extension to
-  any delegated authority. The wording is A's (ChatGPT, at A3 and A4 of the
+  [CLAIM-1943](CLAIM-1943.md). Its own content is the extension to any authority delegated for a
+  contribution; the joint process is named by TERM-tmpkm87d, which the
+  owner proposed on 2026-12-09, and the claim is stated in it. The wording is A's (ChatGPT, at A3 and A4 of the
   exchange "Academic Research on Prisons").
 ---
 <!-- inactive-ok-file: CLAIM-1778 — Proposed; cited for a name collision, nothing here rests on it -->
 
-# CLAIM-tmp0y8ic: Authority warranted by contribution can become authority over the conditions of its own reproduction while the capacity to govern it lags
+# CLAIM-tmp0y8ic: Recursive misalignment can befall any authority warranted by a contribution, not only protective regimes
 
 ## The claim
 

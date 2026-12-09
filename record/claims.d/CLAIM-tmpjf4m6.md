@@ -5,7 +5,7 @@ status_note: >-
   authority at once, is the harm, and labels the overlap of the three
   kinds "a hypothesized entrenchment regime"; [CLAIM-1933](CLAIM-1933.md), its nearest
   premise-like neighbour, is Proposed.
-title: 'Recursive misalignment is unwarranted conversion between kinds of authority'
+title: 'Recursive misalignment is partly unwarranted conversion between kinds of authority'
 statement: >-
   An institution's authority is of three kinds, epistemic (over what it
   recognizes as true, valuable, successful or necessary), allocative (over
@@ -37,6 +37,8 @@ line:
 - rightful-power
 - organizational-normativity
 - dependence-and-domination
+uses:
+- TERM-tmpkm87d
 complements:
 - CLAIM-1933
 - CLAIM-1334
@@ -55,7 +57,7 @@ summary: >-
 ---
 <!-- inactive-ok-file: CLAIM-1933 TERM-248 CLAIM-1903 — Proposed; the claims it complements or sits beside and the term whose triple it is compared with -->
 
-# CLAIM-tmpjf4m6: Recursive misalignment is unwarranted conversion between kinds of authority
+# CLAIM-tmpjf4m6: Recursive misalignment is partly unwarranted conversion between kinds of authority
 
 ## The claim
 
