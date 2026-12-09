@@ -27,6 +27,8 @@ line:
 advances:
 - CLAIM-1754
 - CLAIM-467
+operationalized_in:
+- CASE-tmpsjfcm
 summary: >-
   A's, from the turn re-auditing the program's open problems against
   staging of the four turns of A the owner pasted on 2026-12-04 with the
@@ -46,3 +48,15 @@ revised) starts to pay only there. [CASE-325](../cases.d/CASE-325.md)'s Northsta
 [CLAIM-1202](../claims.d/CLAIM-1202.md)'s evaluator-capture model are the nearest constructions.
 
 The wording is A's; adopting it is the owner's call.
+
+## Note of 2026-12-09: the design pre-registered
+
+<!-- inactive-ok-block: CASE-tmpsjfcm ADR-tmpzir9r — new; the pre-registration and the decision it applies -->
+Run on this date with LEAD-077 (pull request dmarx/nucleation#1085, not yet
+merged). That design tested the allocation rule a second time, not
+CLAIM-1754's governing organization, which any allocator can carry. Its
+pre-registration for the next run, under ADR-tmpzir9r, is CASE-tmpsjfcm. It
+makes the procedures a factor of their own, crossed with the allocator and the
+evaluation regime, with a placebo of equal cost and a check that each degraded
+regime degrades. The owner reviews it before the run. Status and stage
+unchanged.

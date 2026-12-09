@@ -26,6 +26,8 @@ advances:
 - QUESTION-218
 - QUESTION-219
 - CLAIM-157
+operationalized_in:
+- CASE-tmpxzjhu
 summary: >-
   The direct defeat test of [CLAIM-157](../claims.d/CLAIM-157.md). Named in [QUESTION-218](../questions.d/QUESTION-218.md) and
   [QUESTION-219](../questions.d/QUESTION-219.md). Filed by the backlog audit of 2026-11-19.
@@ -72,3 +74,14 @@ shape mode or a breather; noise, other load sizes and coupling
 strengths; a measured closure (transfer entropy) for both modes; and
 setting τ, without which the cluster's realized ratio of 0.81 has no
 verdict. The lead's status and stage are the owner's.
+
+## Note of 2026-12-09: the design pre-registered
+
+<!-- inactive-ok-block: CASE-tmpxzjhu ADR-tmpzir9r — new; the pre-registration and the decision it applies -->
+The run of this date (pull request dmarx/nucleation#1082, not yet merged) found
+that τ is undefined for CASE-334's noise-free models, and could only offer two
+thresholds after the ratios were in. Its pre-registration for the next run,
+under ADR-tmpzir9r, is CASE-tmpxzjhu. It adds weak noise, so that CLAIM-154's
+threshold is measured rather than chosen, and it fixes the prior band, the
+decision rule and the controls before the run. The owner reviews it before
+the run. Status and stage unchanged.
