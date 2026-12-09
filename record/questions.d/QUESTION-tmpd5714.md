@@ -45,7 +45,7 @@ summary: >-
 
 <!-- inactive-ok-file: ARG-tmpiypc1 ARG-tmpm8hl0 CLAIM-tmp6xlma CLAIM-tmpu0paj THEORY-tmp6484v THEORY-tmp6yl09 THEORY-tmph2pur THEORY-tmpt5rac THEORY-tmpy0ydd — Proposed, Deferred or new; filed or cited by the lead's run of 2026-12-09 -->
 <!-- inactive-ok-file: ARG-tmp71xxl ARG-tmpxdaig THEORY-tmpco219 THEORY-tmpgepks THEORY-tmpux3x9 — Proposed or new; filed or cited by the run of 2026-12-09 that read Smith and Sandler -->
-<!-- inactive-ok-file: CLAIM-tmp4wvfv CLAIM-tmpla60c CLAIM-tmpo25j2 CLAIM-tmptmnkt NOTE-tmp5zvz4 NOTE-tmpi4ntl THEORY-tmp5t6fj THEORY-tmppp3o8 THEORY-tmpyedz7 — Proposed, Skimmed or new; filed by the lead's run of 2026-12-09 on natural evil -->
+<!-- inactive-ok-file: CLAIM-tmp4wvfv CLAIM-tmpla60c CLAIM-tmpo25j2 CLAIM-tmptmnkt THEORY-tmp5t6fj THEORY-tmppp3o8 THEORY-tmpyedz7 — Proposed or new; filed by the lead's run of 2026-12-09 on natural evil -->
 
 # QUESTION-tmpd5714: When, if ever, is it permissible to deliberately drive a harmful species extinct, and does it matter whether the elimination is local or global?
 

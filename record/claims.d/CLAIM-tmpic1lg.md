@@ -47,7 +47,7 @@ summary: >-
   (Claude, in this session); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-tmpo25j2 LIT-3887 THEORY-tmp5t6fj THEORY-tmppp3o8 THEORY-tmpyedz7 — Proposed, Unavailable or new; filed or sought by the lead's run of 2026-12-09 on natural evil -->
+<!-- inactive-ok-file: CLAIM-tmpo25j2 THEORY-tmp5t6fj THEORY-tmppp3o8 THEORY-tmpyedz7 — Proposed or new; filed or sought by the lead's run of 2026-12-09 on natural evil -->
 
 # CLAIM-tmpic1lg: No level of reckoning is privileged, and no general rule settles conflicts between levels
 

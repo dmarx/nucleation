@@ -35,7 +35,7 @@ summary: >-
   call.
 ---
 
-<!-- inactive-ok-file: CLAIM-tmp4wvfv LIT-3889 THEORY-tmpidt1t THEORY-tmpvxx9c THEORY-tmpztk04 — Proposed, Unavailable or new; filed or sought by the lead's run of 2026-12-09 on natural evil -->
+<!-- inactive-ok-file: CLAIM-tmp4wvfv THEORY-tmpidt1t THEORY-tmpvxx9c THEORY-tmpztk04 — Proposed or new; filed or sought by the lead's run of 2026-12-09 on natural evil -->
 
 # ARG-tmpcc771: Darwin's difficulty for design, Schopenhauer's relative good and Nagasawa's pessimist, as sources, support the counter that agentless harm is no evil, more weakly than it reads them
 

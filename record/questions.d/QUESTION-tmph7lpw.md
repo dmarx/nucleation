@@ -39,7 +39,7 @@ summary: >-
 ---
 
 <!-- inactive-ok-file: CLAIM-tmp6xlma THEORY-tmph2pur THEORY-tmpt5rac — Proposed, Deferred or new; filed or cited by the lead's run of 2026-12-09 -->
-<!-- inactive-ok-file: ARG-tmpcc771 ARG-tmpn2a7o ARG-tmpsjc1y ARG-tmptn7mq CLAIM-tmp4wvfv CLAIM-tmpic1lg CLAIM-tmpla60c CLAIM-tmpo25j2 CLAIM-tmptmnkt LIT-3885 LIT-3887 LIT-3889 NOTE-tmp5zvz4 NOTE-tmpi4ntl NOTE-tmpn5bx1 NOTE-tmpnj3oy THEORY-tmp5t6fj THEORY-tmpidt1t THEORY-tmppp3o8 THEORY-tmpvxx9c THEORY-tmpyedz7 THEORY-tmpztk04 — Proposed, Skimmed, Unavailable or new; filed or sought by the lead's run of 2026-12-09 on natural evil -->
+<!-- inactive-ok-file: ARG-tmpcc771 ARG-tmpn2a7o ARG-tmpsjc1y ARG-tmptn7mq CLAIM-tmp4wvfv CLAIM-tmpic1lg CLAIM-tmpla60c CLAIM-tmpo25j2 CLAIM-tmptmnkt THEORY-tmp5t6fj THEORY-tmpidt1t THEORY-tmppp3o8 THEORY-tmpvxx9c THEORY-tmpyedz7 THEORY-tmpztk04 — Proposed or new; filed or sought by the lead's run of 2026-12-09 on natural evil -->
 
 # QUESTION-tmph7lpw: Is harm built into a way of life, as in parasitoidism, an evil, and at what level of organization are its harm and its value to be reckoned?
 

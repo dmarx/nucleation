@@ -52,7 +52,7 @@ summary: >-
   adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: ARG-tmpsjc1y CLAIM-tmp4wvfv LIT-3889 THEORY-tmpvxx9c THEORY-tmpyedz7 THEORY-tmpztk04 — Proposed, Unavailable or new; filed or sought by the lead's run of 2026-12-09 on natural evil -->
+<!-- inactive-ok-file: ARG-tmpsjc1y CLAIM-tmp4wvfv CLAIM-tmpo25j2 THEORY-tmpvxx9c THEORY-tmpyedz7 THEORY-tmpztk04 — Proposed or new; filed or sought by the lead's run of 2026-12-09 on natural evil -->
 
 # CLAIM-tmptmnkt: Harm built into a way of life, as in parasitoidism, is an evil in the axiological sense, bad without anyone who chose it, though no one's wrong
 

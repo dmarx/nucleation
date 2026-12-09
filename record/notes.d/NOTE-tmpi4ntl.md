@@ -36,7 +36,7 @@ summary: >-
   gives no rule for when a member's good and the community's conflict.
 ---
 
-<!-- inactive-ok-file: CLAIM-tmpic1lg CLAIM-tmpo25j2 LIT-3887 THEORY-tmppp3o8 — Proposed, Unavailable or new; filed or sought by the lead's run of 2026-12-09 on natural evil -->
+<!-- inactive-ok-file: CLAIM-tmpic1lg CLAIM-tmpo25j2 THEORY-tmppp3o8 — Proposed or new; filed or sought by the lead's run of 2026-12-09 on natural evil -->
 
 # NOTE-tmpi4ntl: Leopold, "The Land Ethic" — right and wrong are reckoned by the integrity, stability and beauty of the biotic community, with respect owed to its members and to the community as such
 

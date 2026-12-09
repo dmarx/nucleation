@@ -52,7 +52,7 @@ summary: >-
   assistant's (Claude, in this session); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: ARG-tmpn2a7o CLAIM-tmpic1lg LIT-3885 LIT-3887 THEORY-tmppp3o8 THEORY-tmpt5rac THEORY-tmpyedz7 — Proposed, Unavailable or new; filed or sought by the lead's run of 2026-12-09 on natural evil -->
+<!-- inactive-ok-file: ARG-tmpn2a7o CLAIM-tmpic1lg THEORY-tmppp3o8 THEORY-tmpt5rac THEORY-tmpyedz7 — Proposed or new; filed or sought by the lead's run of 2026-12-09 on natural evil -->
 
 # CLAIM-tmpo25j2: In wild nature the readings rank the system and the species above the individual's pain, and leave no level privileged only across the line between nature and culture
 

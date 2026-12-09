@@ -49,7 +49,7 @@ summary: >-
   assistant's (Claude, in this session); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: ARG-tmpcc771 CLAIM-tmptmnkt LIT-3889 THEORY-tmpidt1t THEORY-tmpvxx9c THEORY-tmpztk04 — Proposed, Unavailable or new; filed or sought by the lead's run of 2026-12-09 on natural evil -->
+<!-- inactive-ok-file: ARG-tmpcc771 CLAIM-tmptmnkt THEORY-tmpidt1t THEORY-tmpvxx9c THEORY-tmpztk04 — Proposed or new; filed or sought by the lead's run of 2026-12-09 on natural evil -->
 
 # CLAIM-tmp4wvfv: Harm no one chose and no one could have chosen otherwise is a harm, not an evil
 

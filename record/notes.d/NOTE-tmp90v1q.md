@@ -31,7 +31,7 @@ summary: >-
   rescues them only to keep a species.
 ---
 
-<!-- inactive-ok-file: CLAIM-tmpic1lg CLAIM-tmpo25j2 CLAIM-tmptmnkt LIT-3885 THEORY-tmpyedz7 — Proposed, Unavailable or new; filed by the lead's run of 2026-12-09 on natural evil -->
+<!-- inactive-ok-file: CLAIM-tmpic1lg CLAIM-tmpo25j2 CLAIM-tmptmnkt THEORY-tmpt5rac THEORY-tmpyedz7 — Proposed or new; filed or cited by the lead's run of 2026-12-09 on natural evil -->
 
 # NOTE-tmp90v1q: Rolston 1991 — value at four levels, systemic at the ecosystem, with wild pain instrumental and a parasite a bad kind only from its victim's narrow perspective
 

@@ -38,7 +38,7 @@ summary: >-
   (Claude, in this session); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-tmpic1lg CLAIM-tmpo25j2 LIT-3885 LIT-3887 THEORY-tmp5t6fj THEORY-tmppp3o8 THEORY-tmpt5rac THEORY-tmpyedz7 — Proposed, Unavailable or new; filed or sought by the lead's run of 2026-12-09 on natural evil -->
+<!-- inactive-ok-file: CLAIM-tmpic1lg CLAIM-tmpo25j2 THEORY-tmp5t6fj THEORY-tmppp3o8 THEORY-tmpt5rac THEORY-tmpyedz7 — Proposed or new; filed or sought by the lead's run of 2026-12-09 on natural evil -->
 
 # ARG-tmpn2a7o: Rolston's Yellowstone cases, generalized with Leopold's land community, rank the system and species above individual pain in the wild, though the cases are one author's and the ranking his premise
 

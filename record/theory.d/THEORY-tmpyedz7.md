@@ -44,7 +44,7 @@ summary: >-
   nature and culture.
 ---
 
-<!-- inactive-ok-file: CLAIM-tmpo25j2 LIT-3885 — Proposed or Unavailable; filed or sought by the lead's run of 2026-12-09 on natural evil -->
+<!-- inactive-ok-file: CLAIM-tmpo25j2 — Proposed or Unavailable; filed or sought by the lead's run of 2026-12-09 on natural evil -->
 
 # THEORY-tmpyedz7: Value lies at the organism, the species and the ecosystem, where it is systemic, and in wild nature conflicts are resolved toward the species and the system, pain there being instrumental and a parasite a bad kind only narrowly
 

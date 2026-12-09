@@ -50,7 +50,7 @@ summary: >-
   course for the system's sake. Read as a neighbour of his 1988 book.
 ---
 
-<!-- inactive-ok-file: LIT-3885 — Unavailable; the 1988 book this chapter stands in for, filed by the lead's run of 2026-12-09 on natural evil -->
+<!-- inactive-ok-file: THEORY-tmpyedz7 — Proposed; filed by the lead's run of 2026-12-09 on natural evil -->
 
 # LIT-tmpqoeh9: Environmental Ethics: Values in and Duties to the Natural World
 
