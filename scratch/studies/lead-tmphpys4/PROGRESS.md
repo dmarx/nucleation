@@ -32,7 +32,7 @@
 
 ## Next
 
-- Final checks and report.
+- Report to the lead (checks passed: frontmatter, titles, H1s, narrow ref scan). Owner: choose between the two alternative claims; the lead opens the PR.
 
 ## Choices made
 
