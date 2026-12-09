@@ -20,6 +20,8 @@ history:
     The owner's ruling of 2026-12-09 on the alternative in CLAIM-445's note
     of 2026-12-08: "keep CLAIM-tmp0y8ic". The body records it; the
     statement is unchanged.
+    At the owner's ruling on the workshop of the term the same day, its
+    status_note names QUESTION-tmp8ue1z, which it now bears on.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -33,9 +35,9 @@ defeated_if: >-
   of the governing capacity, so that the second conjunct adds nothing to
   the first and the claim is CLAIM-445's mechanism restated.
 status_note: >-
-  Proposed: nothing on the record argues that conversion and the lag of
-  governing capacity, which TERM-tmpkm87d joins, co-occur rather than
-  happen to coincide; no
+  Proposed: nothing on the record argues that warrant conversion and the
+  lag in answerability, which TERM-tmpkm87d joins, co-occur rather than
+  happen to coincide (QUESTION-tmp8ue1z); no
   coding rule scores a case on A4's five criteria; and the widening beyond
   protective regimes rests on cases A gave from works the record has not
   read.
@@ -60,6 +62,7 @@ rests_on:
 - CLAIM-1943
 bears_on:
 - QUESTION-tmpqh8ru
+- QUESTION-tmp8ue1z
 summary: >-
   A3 §8 of the exchange "Academic Research on Prisons" (ChatGPT,
   2026-12-08), offered as "a candidate thesis connecting the two domains,

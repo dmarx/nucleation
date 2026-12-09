@@ -13,8 +13,15 @@ statement: >-
   original threat was real and the first protection apt, and it is a failure
   only where the regime has become less responsive to evidence that it is no
   longer needed
-version: 8
+version: 9
 history:
+- version: 9
+  date: '2026-12-09'
+  note: >-
+    Stated in TERM-tmpkm87d as its protective-regime case, at the owner's
+    ruling on the workshop of the term "recursive misalignment" (the
+    workbench of 2026-12-09, "as recommended"). The statement is
+    unchanged; the note of 2026-12-09 records it.
 - version: 2
   date: '2026-10-30'
   note: >-
@@ -73,6 +80,7 @@ line:
 - will-organization
 uses:
 - TERM-020
+- TERM-tmpkm87d
 rests_on:
 - CLAIM-446
 complements:
