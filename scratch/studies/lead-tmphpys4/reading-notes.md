@@ -111,3 +111,37 @@
   of moral status has potentially been harmed (that is, individual
   mosquitoes)". Footnote 3: species value not identical to individuals'
   moral status (Sandler 2012).
+
+## 5. Brown, Dunn, Quinnell, Clarke, Cunningham and Goodman 2025 (LIT-4030)
+
+- Copy: Europe PMC REST fullTextXML for PMC11780194, fetched 2026-12-09,
+  HTTP 200, CC BY; body read in full (Table 1 and figures as captions
+  only); references not read.
+- First author is Timothy M. Brown (the LIT says "Timothy Ray Brown":
+  correct it).
+- "Revisiting the philosophy of parasite conservation": two problems.
+  (a) Contradictory exclusions: Carlson et al. 2020 exclude parasites
+  risky to humans or to host conservation; "overcautious relative to
+  mainstream conservation practice, given the numerous examples of
+  vertebrate species that pose a threat to human health and livelihoods
+  and are considered conservation flagship species, including many wild
+  carnivore species"; "if the argument is made that species themselves
+  are intrinsically valuable, there is little justification for
+  excluding pathogenic parasites as these possess the same intrinsic
+  value as their hosts and less harmful parasites (Lymbery & Smit,
+  2023)". (b) Biodiversity used without values: need to show how the
+  values apply to parasites; may identify "parasite species that have
+  little conservation value". Third: holobiont / unitization; "false
+  antagonism".
+- On value of their own: subjective vs objective intrinsic value
+  (Sandler 2012); "there remains no commonly accepted base property on
+  which such value might exist"; "it is likely rash to give up on
+  objective intrinsic value altogether". So: consistency, conditional on
+  the premise, plus instrumental/ecological; no positive argument that
+  parasites have value of their own.
+- Case-by-case weighing: "acknowledges that harmful parasite species can
+  also be ecologically important or possess intrinsic value"; "with due
+  consideration to who or what is at risk and the importance of all
+  human life".
+- Mostly macroparasites; microparasites "might present a greater threat
+  to human health".

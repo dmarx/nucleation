@@ -20,9 +20,10 @@
   repository (scan of the published article).
 - Pugh 2016 (LIT-4162): read in full from ORA (accepted manuscript).
 - Wienhues 2021 (LIT-3918): read in full from the publisher's OA chapter PDF.
+- Brown et al. 2025 (LIT-4030): read from the Europe PMC REST API (PMC11780194).
 
 ## Next
 
-- Fetch lawful copies of the five works.
+- Recheck the record; file NOTEs, THEORYs, LIT versions, dated notes, claim.
 
 ## Choices made
