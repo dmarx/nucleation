@@ -1,14 +1,19 @@
 ---
 number: 95
-status: Open
+status: Done
 formerly:
 - LEAD-tmphc6xs
 title: 'Build a small stochastic assembly model in which support can be withdrawn at chosen intermediate states and the nucleus''s relations switched on as a state and as a rate modifier separately'
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-12-05'
   note: metadata
+- version: 3
+  date: '2026-12-09'
+  note: >-
+    Done at the owner's word of 2026-12-09 ("mark those four leads
+    done"): its "what would count" was met.
 stage: idea
 delegation: agent
 urgency: high
@@ -71,3 +76,7 @@ What remains:
 - any measured system.
 
 The lead stays Open.
+
+## Note of 2026-12-09: done
+
+Marked Done at the owner's word of 2026-12-09. [CASE-308](../cases.d/CASE-308.md) built and solved the chain exactly. A difference that persists after withdrawal occurs, and the nucleus's state and rate effects were switched on separately; [CLAIM-865](../claims.d/CLAIM-865.md) states the identity behind both. Other kinds of support, withdrawals of finite length and a measured system remain as extensions. Extensions, if wanted, are new leads.
