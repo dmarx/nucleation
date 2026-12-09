@@ -32,3 +32,27 @@
   ("superkilling"), Rolston 2001 (mosquito exception), Rolston 1994
   quote, Smith 2016, Sandler 2012, Johnson 1991, Agar 2001, Callies and
   Rohwer 2022, Sandler and Crane 2006.
+
+## 2. Rolston 1985 (LIT-4016)
+
+- Copy: Colorado State University's repository Mountain Scholar
+  (hdl.handle.net/10217/37103 -> mountainscholar.org/items/4ea30529-...;
+  bitstream fe4cd567-.../download), fetched 2026-12-09, HTTP 200, 9-page
+  PDF, a scan of the published article (OCR by Acrobat Paper Capture),
+  not a submitted manuscript as OpenAlex says. Read in full, pp. 718-726.
+- Bearer: the species as "a living historical form", "a lineage";
+  "the type is more important than the token" (723); "The individual is
+  subordinate to the species" (724); "The appropriate survival unit is
+  the appropriate level of moral concern" (724). Also: value is in the
+  speciating process and species-in-ecosystem ("not preservation of
+  species but of species in the system", 724; "What is valuable about
+  species is not to be isolated in them ...", 725).
+- Defeasible: "The duty to species can be overridden, for example with
+  pests or disease organisms. But a prima facie duty stands
+  nevertheless." (723); "ought not to superkill the species, without
+  superjustification" (723); burden of proof on those who would
+  deliberately extinguish (723).
+- Natural vs anthropogenic: natural extinction "no evil in the system";
+  anthropogenic like murder (724).
+- Gap: the step from biological identity to value ("a kind of value")
+  is asserted; is/ought acknowledged but not bridged.

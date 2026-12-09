@@ -16,6 +16,8 @@
 
 - Wienhues et al. 2023 (LIT-3981): read in full from the Europe PMC REST
   API (PMC11895738); notes in reading-notes.md.
+- Rolston 1985 (LIT-4016): read in full from Colorado State's
+  repository (scan of the published article).
 
 ## Next
 
