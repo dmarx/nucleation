@@ -18,6 +18,7 @@
   API (PMC11895738); notes in reading-notes.md.
 - Rolston 1985 (LIT-4016): read in full from Colorado State's
   repository (scan of the published article).
+- Pugh 2016 (LIT-4162): read in full from ORA (accepted manuscript).
 
 ## Next
 

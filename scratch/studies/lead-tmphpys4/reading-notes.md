@@ -56,3 +56,28 @@
   anthropogenic like murder (724).
 - Gap: the step from biological identity to value ("a kind of value")
   is asserted; is/ought acknowledged but not bridged.
+
+## 3. Pugh 2016 (LIT-4162)
+
+- Copy: ORA, accepted manuscript ("Pre-Publication Version"),
+  https://ora.ox.ac.uk/objects/uuid:0cc29a1c-1920-4661-8654-00bcb7c069ea/files/m58677109dde2f5b5db08ce20e9370ac3,
+  fetched 2026-12-09, HTTP 200, 8 pp.; read in full. Page numbers are the
+  manuscript's.
+- Two objections dispelled: sanctity of life (II) and playing God (III).
+- Species value: holistic sanctity is "a highly contestable
+  mereological view; how could moral status be an emergent property of a
+  species whose members do not have moral status?" (p. 3); Russow 1981
+  against species rights/interests. Concession is conditional only:
+  "even if we accept that we might have some reason to conserve a species
+  whose individual members lack moral status, to claim that this reason
+  would outweigh our reasons safeguard human health is inconsistent with"
+  smallpox eradication (p. 3). Reductio: 'speciecide' of variola.
+- Onus: objector must say why the reason applies to mosquitoes not
+  viruses, which needs moral status, not sanctity of life per se (p. 3).
+- Gene drive kills no individual prematurely; prior-existence
+  utilitarians could not object; total utilitarians outweighed (p. 4).
+- Uncertainty gives "an extrinsic reason not to use the technology"
+  (p. 5); epistemic humility; more data needed.
+- A13 says Pugh "separates an individual's right to live from a species'
+  supposed right to exist": partly; he separates individual moral status
+  from holistic status, and killing members from phasing out a species.
