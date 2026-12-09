@@ -38,7 +38,7 @@ summary: >-
   owner's call.
 ---
 <!-- inactive-ok-file: CLAIM-906 — Proposed; the first run's finding, which this reading would defeat as stated -->
-<!-- inactive-ok-file: CASE-tmpud1z9 CLAIM-tmpn9ku2 CLAIM-tmp099ie — new; the run, the alternative reading and the finding filed with this one -->
+<!-- inactive-ok-file: CASE-tmpud1z9 CLAIM-tmpn9ku2 — new; the run and the alternative reading filed with this one -->
 
 # CLAIM-tmpt72ic: Continued training lets governance narrowly beat every matched router
 

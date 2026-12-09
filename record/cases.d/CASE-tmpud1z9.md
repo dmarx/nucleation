@@ -53,7 +53,7 @@ summary: >-
   router carrying them wins. The wording is the assistant's (Claude, in
   this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CASE-338 CLAIM-906 CLAIM-1754 — Proposed; the first run, its claim, and the claim the second half tests -->
+<!-- inactive-ok-file: CASE-338 CLAIM-1754 — Proposed; the first run, and the claim the second half tests -->
 <!-- inactive-ok-file: CLAIM-tmp099ie CLAIM-tmpsq8sd CLAIM-tmpt72ic CLAIM-tmpn9ku2 CLAIM-tmps8bnc CLAIM-tmp1xfnm — new; the findings and readings filed from this run -->
 
 # CASE-tmpud1z9: Game-theoretic governance, entrenchment and degraded evaluation against matched routers

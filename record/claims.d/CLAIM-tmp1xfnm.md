@@ -36,8 +36,8 @@ summary: >-
   the owner chooses. The wording is the assistant's (Claude, in this
   session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1754 — Proposed; the claim this reading objects to -->
-<!-- inactive-ok-file: CASE-tmpud1z9 CLAIM-tmps8bnc CLAIM-tmpsq8sd — new; the run, the alternative reading and the finding filed with this one -->
+<!-- inactive-ok-file: CLAIM-1754 CLAIM-906 — Proposed; the claim this reading objects to, and the first run's finding -->
+<!-- inactive-ok-file: CASE-tmpud1z9 CLAIM-tmps8bnc — new; the run and the alternative reading filed with this one -->
 
 # CLAIM-tmp1xfnm: Governance carrying the procedures still loses to a router carrying them
 
@@ -53,8 +53,8 @@ self-standardization and the audit floor. In CASE-tmpud1z9 the router that
 sees only the region id, carrying all three procedures, had lower held-out
 error than every governance variant on at least 11 of 12 seeds in each of
 the six degraded regimes (incomplete, endogenous and contested, each with
-two independent slots or scarce ones). It also had a lower worst-region
-error. Given each procedure alone, the procedure that did best for
+two independent slots or scarce ones). Its worst-region error was also
+lower than that of governance carrying all three, on 11 or 12 of 12 seeds. Given each procedure alone, the procedure that did best for
 everyone, revision, left governance behind the router on 8 of 8 and 7 of 8
 seeds.
 

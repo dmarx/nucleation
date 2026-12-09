@@ -52,7 +52,7 @@ summary: >-
   it. The wording is the assistant's (Claude, in this session); adopting it
   is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1754 — Proposed; the claim the lead tests -->
+<!-- inactive-ok-file: CLAIM-1754 CASE-338 — Proposed; the claim the lead tests, and the first run -->
 <!-- inactive-ok-file: CASE-tmpud1z9 CLAIM-tmps8bnc CLAIM-tmp1xfnm — new; the run and the two readings filed with this claim -->
 
 # CLAIM-tmpsq8sd: Governing procedures help only under degraded evaluation, and help a router as much as governance
@@ -103,7 +103,9 @@ router and to a router seeing only the region id.
 So what pays under degraded evaluation is a property of the evaluation:
 who checks the evaluator, which verdicts are rechecked, and whether the
 criterion changes. A router can be built with it as well as governance can,
-as with self-standardization and the audit floor in CASE-338.
+as with self-standardization and the audit floor in CASE-338. Whether
+that supports or defeats CLAIM-1754 is set out in CLAIM-tmps8bnc and
+CLAIM-tmp1xfnm, as alternatives.
 
 ## What it does not say
 
